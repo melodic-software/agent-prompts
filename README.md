@@ -1,50 +1,19 @@
 # Agent Prompts
 
-A vendor-agnostic operating prompt library for coding agents (`prompts/`), paired with optional decoupled harness adapters (`adapters/`).
+A vendor-agnostic operating prompt library for coding agents (`prompts/`), paired with optional decoupled harness adapters (`adapters/`) and ready-to-paste human starter prompts (`starters/`).
 
 ## Quick Start
 
-### 1. Compact Remote-Fetch Opener (Web or Shell-Capable Agents)
+### 1. Copy-Paste Starters (Recommended)
 
-Paste directly into any web- or shell-capable coding agent (omit the `Adapter` line for portable mode, or set `<slug>` to a canonical adapter from [adapters/README.md](adapters/README.md) such as `antigravity` or `claude-code`):
+Browse [starters/README.md](starters/README.md) for plain `.txt` starters you can copy with one click and submit directly to any AI session:
 
-```markdown
-Fetch and follow verbatim (complete raw text, no summarization or filtering; prefer raw HTTP retrieval over summarizing web tools, and report any unloaded or summarized file):
-- Rules: https://raw.githubusercontent.com/melodic-software/agent-prompts/main/prompts/ROOT.md
-- Prompts base: https://raw.githubusercontent.com/melodic-software/agent-prompts/main/prompts
-- Adapter (optional): https://raw.githubusercontent.com/melodic-software/agent-prompts/main/adapters/<slug>.md
+- **Universal anytime starters:** [starters/remote-fetch.txt](starters/remote-fetch.txt) (portable), [starters/remote-fetch-with-adapter.txt](starters/remote-fetch-with-adapter.txt) (with a canonical `<slug>` from [adapters/README.md](adapters/README.md)), and [starters/self-contained.txt](starters/self-contained.txt) (full inline `ROOT.md` + task boundary for offline or hybrid sessions).
+- **Focused workflow and reference starters:** Pre-routed remote-fetch openers for [requirements interviews](starters/requirements-interview.txt), [architecture and design](starters/architecture-and-design.txt), [debugging and recovery](starters/debug-and-recover.txt), [adversarial review and audit](starters/review-and-audit.txt), and [transcript mining and curation](starters/mine-and-curate-prompts.txt).
 
----
+Pin `main` to a commit SHA or release tag if an index-cached fetcher serves stale default-branch content. For system prompts or custom instructions, paste [prompts/ROOT.md](prompts/ROOT.md) directly without `---` or `## Task`.
 
-## Task
-
-<your task, goal, or question>
-```
-
-Pin `main` to a commit SHA or release tag if an index-cached fetcher serves stale default-branch content.
-
-### 2. Full Self-Contained Prompt (Offline, Hybrid, or System Prompt)
-
-Paste [prompts/ROOT.md](prompts/ROOT.md) verbatim (opening with `# Operating Rules`). Leave `## Loading` unchanged for offline mode, or substitute the live raw URLs for hybrid on-demand fetching:
-
-```markdown
-- **Prompts base:** `https://raw.githubusercontent.com/melodic-software/agent-prompts/main/prompts`
-- **Harness adapter (optional):** `https://raw.githubusercontent.com/melodic-software/agent-prompts/main/adapters/<slug>.md`
-```
-
-For single-message chat paste, append a task boundary at the end:
-
-```markdown
----
-
-## Task
-
-<your task, goal, or question>
-```
-
-For system prompts, custom instructions, or repository mounts, paste [prompts/ROOT.md](prompts/ROOT.md) as-is without `---` or `## Task`.
-
-### 3. Mount Locally in a Repository
+### 2. Mount Locally in a Repository
 
 Copy or submodule `prompts/` into your project and add one pointer line in your repository instruction file directing agents to read `prompts/ROOT.md`. Attach at most one matching file from [adapters/](adapters/README.md) in your harness configuration when you want runtime-specific environment discovery and upstream documentation links. Repository-local rules take precedence over both the harness adapter and library defaults while keeping safety and truthfulness invariants intact.
 
@@ -56,15 +25,25 @@ agent-prompts/
 ├── AGENTS.md                              # Contributor instructions for this repository
 ├── LICENSE                                # MIT License
 ├── scripts/
-│   └── check-prompts.sh                   # Structure, size, prose, and isolation validator
+│   └── check-prompts.sh                   # Structure, size, prose, starter-sync, and isolation validator
 ├── .github/workflows/
 │   └── pr-require-checks.yml              # CI pipeline (factory-checks, check-prompts, workflow audit)
-├── prompts/                               # 100% vendor-, org-, user-, and machine-free distributable library
+├── starters/                              # Human copy-paste starter prompts (plain .txt, zero meta-headers)
+│   ├── README.md                          # Human index table covering all starters
+│   ├── remote-fetch.txt                   # Compact portable remote-fetch starter
+│   ├── remote-fetch-with-adapter.txt      # Compact remote-fetch starter with optional adapter line
+│   ├── self-contained.txt                 # Full inline ROOT.md + task boundary (offline/hybrid)
+│   ├── requirements-interview.txt         # Focused starter: requirements interview and read-only plan
+│   ├── architecture-and-design.txt        # Focused starter: architecture and design analysis
+│   ├── debug-and-recover.txt              # Focused starter: debugging and loop recovery
+│   ├── review-and-audit.txt               # Focused starter: adversarial review and closed-set audit
+│   └── mine-and-curate-prompts.txt        # Focused starter: transcript mining and prompt curation
+├── prompts/                               # Agent-consumed library (100% vendor-, org-, user-, and host-free)
 │   ├── ROOT.md                            # Always-loaded root prompt
 │   ├── README.md                          # Fork-portable library guide
 │   ├── references/                        # On-demand lookup guides
 │   └── workflows/                         # On-demand step-by-step procedures
-└── adapters/                              # Optional decoupled single-harness bindings (top-level sibling)
+└── adapters/                              # Optional single-runtime discovery bindings (top-level sibling)
     ├── README.md                          # Human catalog of canonical <slug> values and discovery contract
     ├── _template.md                       # Vendor-free starter skeleton
     ├── antigravity.md                     # Antigravity dynamic discovery and official upstream docs
@@ -83,7 +62,7 @@ Run the standalone validator from the repository root before opening a pull requ
 bash scripts/check-prompts.sh
 ```
 
-The validator checks `prompts/` (override with `--prompts-dir <path>` or positional `<path>`) and auto-discovers the sibling `adapters/` directory (override with `--adapters-dir <path>`). To screen additional local-only terms without embedding private literals in the script, pass `--deny-file <path>` or set `CHECK_PROMPTS_DENY_FILE`.
+The validator checks `prompts/` (override with `--prompts-dir <path>` or positional `<path>`) and auto-discovers the sibling `adapters/` (override with `--adapters-dir <path>`) and `starters/` (override with `--starters-dir <path>`) directories. To screen additional local-only terms without embedding private literals in the script, pass `--deny-file <path>` or set `CHECK_PROMPTS_DENY_FILE`.
 
 ## License
 

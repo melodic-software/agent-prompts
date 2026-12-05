@@ -1,13 +1,14 @@
 # Contributing to `agent-prompts`
 
-Repository-local instructions for editing and validating this prompt library and its optional harness adapters.
+Repository-local instructions for editing and validating this prompt library, its optional harness adapters, and its human copy-paste starters.
 
 ## Repository Boundaries
 
 - Keep the distributable prompt library inside `prompts/` 100% free of vendor, harness, model, tool, organization, personal, operating-system, and host-path literals.
 - Keep optional single-harness adapters in the top-level sibling `adapters/` directory outside `prompts/` so consumers can copy or fetch `prompts/` directly with zero vendor files.
+- Keep human copy-paste starter prompts in the top-level sibling `starters/` directory (plain `.txt` files plus `starters/README.md`) outside `prompts/`.
 - Keep repository-specific files (`README.md`, `AGENTS.md`, `LICENSE`, `scripts/`, `.github/`) outside `prompts/`.
-- Keep `scripts/check-prompts.sh` standalone, executable (git mode `100755`), ShellCheck-clean against `standards/.shellcheckrc`, and free of private usernames, organization names, or host paths.
+- Keep `scripts/check-prompts.sh` standalone, executable (git mode `100755`), ShellCheck-clean against `standards/.shellcheckrc`, and free of private usernames or host paths.
 
 ## Structure and Size Contracts
 
@@ -15,6 +16,12 @@ Repository-local instructions for editing and validating this prompt library and
 - **Generic adapter hook:** Keep the adapter pointer in `prompts/ROOT.md` under `## Loading` only (not in the task-triggered `## Read When` table) as a backticked token (`` `adapters/<slug>.md` ``), never a Markdown link containing `<...>`.
 - **Spoke and adapter budgets:** Target under 75 lines for `prompts/references/*.md`, under 45 lines for `prompts/workflows/*.md`, and 12–22 lines (editorial target; validator notice above 100 lines) for `adapters/<slug>.md` (hard cap 500 lines). Any reference, workflow, or adapter exceeding 100 lines requires a Markdown table of contents with at least three `](#` anchor links in its first 40 lines.
 - **Prose rules:** Use active voice, precise conditions, bold for structural lead-in labels or first-use terms only, and zero all-caps shouting markers (`IMPORTANT`, `MUST`, `NEVER`, `CRITICAL`, `ALWAYS`).
+
+## Starters Sync Contract
+
+- **Verbatim self-contained sync:** `starters/self-contained.txt` must stay byte-for-byte synced with `prompts/ROOT.md` (with every `<PROMPTS_BASE_URL>` replaced by `https://raw.githubusercontent.com/melodic-software/agent-prompts/main/prompts`) followed by the exact `\n---\n\n## Task\n\n<your task, goal, or question>\n` footer. Update `starters/self-contained.txt` in the same commit whenever `prompts/ROOT.md` changes.
+- **Live raw URL resolution:** Every `https://raw.githubusercontent.com/melodic-software/agent-prompts/main/<path>` URL inside `starters/*.txt` (ignoring `<...>` placeholders such as `<slug>` or `<path>`) must resolve to an existing file or directory in this repository.
+- **Complete catalog:** Every `starters/*.txt` file must be linked in `starters/README.md` with zero uncataloged starters and zero meta-cruft headers in `.txt` files.
 
 ## Core Zero-Leak vs. Adapter Isolation
 
