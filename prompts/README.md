@@ -1,22 +1,45 @@
-# Universal Agent Operating Prompts
+# Agent Operating Prompts
 
 A portable prompt library for software engineering, research, architecture, review, and maintenance. Every file inside `prompts/` (`ROOT.md`, `README.md`, `references/`, and `workflows/`) contains zero vendor, model, tool, repository, organization, operating-system, or personal literals.
 
 ## Quick Start
 
-### Option 1: Paste Standalone (No Hosting Needed)
+### Form A: Compact Remote-Fetch Opener (Web or Shell-Capable Agents)
 
-1. Copy [ROOT.md](ROOT.md) into your agent's system prompt, custom instructions, or conversation opener.
-2. Leave **Prompts base** and **Harness adapter** under `## Loading` unchanged to use the inline invariants and boundaries directly.
+Host `prompts/` (and optionally a sibling `adapters/` directory) in a public git repository, then paste this opener with your raw URLs (omit `Adapter` for portable mode):
 
-### Option 2: Host in Any Public Git Repository (Paste + On-Demand Fetch)
+```markdown
+Fetch and follow verbatim (complete raw text, no summarization or filtering; prefer raw HTTP retrieval over summarizing web tools, and report any unloaded or summarized file):
+- Rules: https://<raw-host>/<owner>/<repo>/<ref>/prompts/ROOT.md
+- Prompts base: https://<raw-host>/<owner>/<repo>/<ref>/prompts
+- Adapter (optional): https://<raw-host>/<owner>/<repo>/<ref>/adapters/<slug>.md
 
-1. Copy `prompts/` (and optionally a sibling `adapters/` directory) into a public git repository.
-2. Under `## Loading` in [ROOT.md](ROOT.md), set **Prompts base** (`<PROMPTS_BASE_URL>`) to the raw base URL of `prompts/` without a trailing slash (for example, `https://<raw-host>/<owner>/<repo>/<ref>/prompts`).
-3. Optionally set **Harness adapter** (`<HARNESS_ADAPTER>`) to `<REPO_BASE_URL>/adapters/<slug>.md`, or leave it unset for portable mode.
-4. Paste the updated [ROOT.md](ROOT.md) into any web-capable agent; matching rows in `## Read When` fetch `<PROMPTS_BASE_URL>/<path>` on demand.
+---
 
-### Option 3: Mount Locally in a Repository
+## Task
+
+<your task, goal, or question>
+```
+
+Pin `<ref>` to a commit SHA or release tag if an index-cached fetcher serves stale default-branch content.
+
+### Form B: Full Self-Contained Prompt (Offline, Hybrid, or System Prompt)
+
+Copy [ROOT.md](ROOT.md) verbatim (opening with `# Operating Rules`). Leave **Prompts base** and **Harness adapter** under `## Loading` unchanged for offline mode, or substitute your raw `https://<raw-host>/<owner>/<repo>/<ref>/prompts` base URL (and optional raw adapter URL) for hybrid mode so matching rows in `## Read When` fetch on demand.
+
+For single-message chat paste, append a task boundary at the end:
+
+```markdown
+---
+
+## Task
+
+<your task, goal, or question>
+```
+
+For system prompts or custom instructions, paste [ROOT.md](ROOT.md) as-is without `---` or `## Task`.
+
+### Mount Locally in a Repository
 
 1. Copy or submodule `prompts/` into your project.
 2. Add one pointer line in your repository instruction file directing agents to read [ROOT.md](ROOT.md).

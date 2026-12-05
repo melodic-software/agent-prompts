@@ -11,7 +11,3 @@ Optional session-start binding for `<slug>` (precedence rank 3: yields to reposi
 ## Canonical Upstream Documentation
 
 - Verify current `<Harness Display Name>` features, runtime modes, permissions, tools, and configuration directly from `<OFFICIAL_DOCS_URL>` rather than relying on hardcoded command or tool lists.
-
-## Attachment
-
-- Attach `prompts/ROOT.md` and `adapters/<slug>.md` in your `<Harness Display Name>` instruction configuration, or set **Harness adapter** under `## Loading` in `ROOT.md`.

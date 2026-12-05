@@ -11,7 +11,3 @@ Optional session-start binding for `claude-code` (precedence rank 3: yields to r
 ## Canonical Upstream Documentation
 
 - Verify current Claude Code features, runtime modes, permissions, hooks, tools, and configuration directly from [Claude Code Documentation](https://code.claude.com/docs) rather than relying on memorized behavior.
-
-## Attachment
-
-- Attach `prompts/ROOT.md` and `adapters/claude-code.md` in your Claude Code instruction configuration, or set **Harness adapter** under `## Loading` in `ROOT.md`.

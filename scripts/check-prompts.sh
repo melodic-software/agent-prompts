@@ -2,30 +2,68 @@
 # Validate progressive-disclosure structure, size budgets, prose rules, and isolation for prompts/ and optional sibling adapters/.
 set -euo pipefail
 
+readonly EXIT_OK=0
+readonly EXIT_FAIL=1
+readonly EXIT_USAGE=2
+
+readonly ROOT_MAX_LINES=150
+readonly ROOT_TARGET_LINES=120
+readonly SPOKE_MAX_LINES=500
+readonly TOC_REQUIRED_LINES=100
+readonly ADAPTER_TARGET_LINES=100
+readonly TOC_SCAN_LINES=40
+readonly TOC_MIN_LINKS=3
+
+readonly DEFAULT_PROMPTS_DIR="prompts"
+readonly ROOT_FILENAME="ROOT.md"
+readonly ADAPTERS_DIRNAME="adapters"
+readonly ADAPTERS_CATALOG_FILENAME="README.md"
+readonly ADAPTER_TEMPLATE_FILENAME="_template.md"
+
+readonly TOC_ANCHOR_MARKER='](#'
+# shellcheck disable=SC2016  # literal backticks match the documented generic adapter token
+readonly ADAPTER_LOAD_TOKEN='`adapters/<slug>.md`'
+readonly ADAPTER_FORBIDDEN_LINK='](adapters/<slug>.md)'
+readonly ADAPTER_SLUG_RE='^[a-z0-9]+(-[a-z0-9]+)*\.md$'
+readonly SHOUTING_RE='\b(IMPORTANT|MUST|NEVER|CRITICAL|ALWAYS)\b'
+# Character-class delimiters avoid matching host-path scanners on this script itself.
+readonly HOST_PATH_RE='([/](home|Users)[/][A-Za-z0-9._-]+|[A-Za-z]:[\\]Users[\\][A-Za-z0-9._-]+|[/]mnt[/][a-z][/]Users[/])'
+
+declare -rA VENDOR_GROUPS=(
+  [antigravity]='antigravity|gemini|google|grill-me'
+  ['claude-code']='claude|anthropic'
+  [codex]='codex|openai|chatgpt'
+  [cursor]='cursor'
+  [grok]='grok|xai'
+  [windsurf]='windsurf'
+  [copilot]='copilot'
+  ['host-config']='chezmoi'
+)
+
 usage() {
-  cat <<'USAGE'
+  cat <<USAGE
 Usage: check-prompts.sh [prompts-dir] [--prompts-dir <path>] [--adapters-dir <path>] [--deny-file <path>]
 
-Validate an operating prompts directory (default: prompts) and its optional
-top-level sibling adapters directory (auto-discovered at <parent>/adapters):
+Validate an operating prompts directory (default: ${DEFAULT_PROMPTS_DIR}) and its optional
+top-level sibling ${ADAPTERS_DIRNAME} directory (auto-discovered at <parent>/${ADAPTERS_DIRNAME}):
   1. All relative Markdown and backticked .md pointers resolve (unresolved = 0).
-  2. Core spokes (references/, workflows/) are linked in 1 hop from ROOT.md (orphans = 0,
-     chains = 0); prompts/ contains no nested adapters/ directory.
-  3. Optional harness adapters (adapters/<slug>.md) use lowercase hyphenated filenames,
-     have chains = 0, are cataloged in adapters/README.md, and pair with `adapters/<slug>.md`
-     in ROOT.md.
-  4. ROOT.md <= 150 lines (notice > 120); spokes and adapters <= 500 lines and have >= 3 TOC
-     anchor links in the first 40 lines whenever > 100 lines.
+  2. Core spokes (references/, workflows/) are linked in 1 hop from ${ROOT_FILENAME} (orphans = 0,
+     chains = 0); ${DEFAULT_PROMPTS_DIR}/ contains no nested ${ADAPTERS_DIRNAME}/ directory.
+  3. Optional harness adapters (${ADAPTERS_DIRNAME}/<slug>.md) use lowercase hyphenated filenames,
+     have chains = 0, are cataloged in ${ADAPTERS_DIRNAME}/${ADAPTERS_CATALOG_FILENAME}, and pair with ${ADAPTER_LOAD_TOKEN}
+     in ${ROOT_FILENAME}.
+  4. ${ROOT_FILENAME} <= ${ROOT_MAX_LINES} lines (notice > ${ROOT_TARGET_LINES}); spokes and adapters <= ${SPOKE_MAX_LINES} lines (adapter
+     notice > ${ADAPTER_TARGET_LINES}) and have >= ${TOC_MIN_LINKS} TOC anchor links in the first ${TOC_SCAN_LINES} lines whenever > ${TOC_REQUIRED_LINES} lines.
   5. Zero all-caps shouting markers (IMPORTANT, MUST, NEVER, CRITICAL, ALWAYS).
-  6. Core files (all files under prompts/ plus adapters/_template.md) contain zero vendor,
-     tool, or model tokens; adapters/<slug>.md allows only its own vendor group (zero
+  6. Core files (all files under ${DEFAULT_PROMPTS_DIR}/ plus ${ADAPTERS_DIRNAME}/${ADAPTER_TEMPLATE_FILENAME}) contain zero vendor,
+     tool, or model tokens; ${ADAPTERS_DIRNAME}/<slug>.md allows only its own vendor group (zero
      cross-vendor bleed); all files contain zero host paths and zero --deny-file matches.
 
-Exit: 0 on pass, 1 on validation failure, 2 on usage error.
+Exit: ${EXIT_OK} on pass, ${EXIT_FAIL} on validation failure, ${EXIT_USAGE} on usage error.
 USAGE
 }
 
-PROMPTS_DIR="prompts"
+PROMPTS_DIR="$DEFAULT_PROMPTS_DIR"
 ADAPTERS_DIR=""
 ADAPTERS_EXPLICIT=0
 DENY_FILE="${CHECK_PROMPTS_DENY_FILE:-}"
@@ -35,16 +73,16 @@ while [[ $# -gt 0 ]]; do
   case "$1" in
     -h | --help)
       usage
-      exit 0
+      exit "$EXIT_OK"
       ;;
     --prompts-dir)
       if [[ $# -lt 2 ]]; then
         echo "check-prompts.sh: --prompts-dir requires a path" >&2
-        exit 2
+        exit "$EXIT_USAGE"
       fi
       if [[ "$PROMPTS_SET" -eq 1 ]]; then
         echo "check-prompts.sh: prompts directory specified more than once" >&2
-        exit 2
+        exit "$EXIT_USAGE"
       fi
       PROMPTS_DIR="$2"
       PROMPTS_SET=1
@@ -53,7 +91,7 @@ while [[ $# -gt 0 ]]; do
     --adapters-dir)
       if [[ $# -lt 2 ]]; then
         echo "check-prompts.sh: --adapters-dir requires a path" >&2
-        exit 2
+        exit "$EXIT_USAGE"
       fi
       ADAPTERS_DIR="$2"
       ADAPTERS_EXPLICIT=1
@@ -62,19 +100,19 @@ while [[ $# -gt 0 ]]; do
     --deny-file)
       if [[ $# -lt 2 ]]; then
         echo "check-prompts.sh: --deny-file requires a path" >&2
-        exit 2
+        exit "$EXIT_USAGE"
       fi
       DENY_FILE="$2"
       shift 2
       ;;
     --*)
       echo "check-prompts.sh: unknown option: $1" >&2
-      exit 2
+      exit "$EXIT_USAGE"
       ;;
     *)
       if [[ "$PROMPTS_SET" -eq 1 ]]; then
         echo "check-prompts.sh: unexpected positional argument: $1" >&2
-        exit 2
+        exit "$EXIT_USAGE"
       fi
       PROMPTS_DIR="$1"
       PROMPTS_SET=1
@@ -86,27 +124,27 @@ done
 PROMPTS_DIR="${PROMPTS_DIR%/}"
 if [[ ! -d "$PROMPTS_DIR" ]]; then
   echo "check-prompts.sh: prompts directory not found: $PROMPTS_DIR" >&2
-  exit 2
+  exit "$EXIT_USAGE"
 fi
 
-ROOT_FILE="$PROMPTS_DIR/ROOT.md"
+ROOT_FILE="$PROMPTS_DIR/$ROOT_FILENAME"
 if [[ ! -f "$ROOT_FILE" ]]; then
   echo "check-prompts.sh: missing root prompt: $ROOT_FILE" >&2
-  exit 1
+  exit "$EXIT_FAIL"
 fi
 
 if [[ "$ADAPTERS_EXPLICIT" -eq 1 ]]; then
   ADAPTERS_DIR="${ADAPTERS_DIR%/}"
   if [[ ! -d "$ADAPTERS_DIR" ]]; then
     echo "check-prompts.sh: adapters directory not found: $ADAPTERS_DIR" >&2
-    exit 2
+    exit "$EXIT_USAGE"
   fi
 else
   prompts_parent="$(dirname "$PROMPTS_DIR")"
   if [[ "$prompts_parent" == "." ]]; then
-    sibling_adapters="adapters"
+    sibling_adapters="$ADAPTERS_DIRNAME"
   else
-    sibling_adapters="$prompts_parent/adapters"
+    sibling_adapters="$prompts_parent/$ADAPTERS_DIRNAME"
   fi
   if [[ -d "$sibling_adapters" ]]; then
     ADAPTERS_DIR="$sibling_adapters"
@@ -115,7 +153,7 @@ fi
 
 if [[ -n "$DENY_FILE" && ! -f "$DENY_FILE" ]]; then
   echo "check-prompts.sh: deny file not found: $DENY_FILE" >&2
-  exit 2
+  exit "$EXIT_USAGE"
 fi
 
 failures=0
@@ -148,14 +186,10 @@ normalize_path() {
   )
 }
 
-has_toc() {
-  local n
-  n="$(head -n 40 "$1" 2>/dev/null | grep -o '](#' | wc -l | tr -d '[:space:]')"
-  if ((${n:-0} >= 3)); then
-    printf 'yes'
-  else
-    printf 'no'
-  fi
+count_toc_links() {
+  local count
+  count="$(head -n "$TOC_SCAN_LINES" "$1" 2>/dev/null | { grep -F -o "$TOC_ANCHOR_MARKER" || true; } | wc -l | tr -d '[:space:]')"
+  printf '%s' "${count:-0}"
 }
 
 extract_md_links() {
@@ -210,8 +244,8 @@ fi
 ALL_MD=("${PROMPTS_MD[@]}" "${ADAPTER_MD[@]}")
 
 # Disallow legacy adapters/ nested inside the vendor-free prompt library.
-if [[ -d "$PROMPTS_DIR/adapters" ]]; then
-  fail "legacy nested adapters directory not permitted inside $PROMPTS_DIR (move to sibling adapters/)"
+if [[ -d "$PROMPTS_DIR/$ADAPTERS_DIRNAME" ]]; then
+  fail "legacy nested ${ADAPTERS_DIRNAME} directory not permitted inside $PROMPTS_DIR (move to sibling ${ADAPTERS_DIRNAME}/)"
 fi
 
 # 1. Pointer resolution across prompt library and optional adapter Markdown files
@@ -284,7 +318,7 @@ done
 # 3. Optional top-level adapters/ catalog, naming, and chain checks
 adapters=0
 if [[ -n "$ADAPTERS_DIR" ]]; then
-  ADAPTERS_README="$ADAPTERS_DIR/README.md"
+  ADAPTERS_README="$ADAPTERS_DIR/$ADAPTERS_CATALOG_FILENAME"
   declare -A adapter_catalog_targets=()
   if [[ -f "$ADAPTERS_README" ]]; then
     while IFS=$'\t' read -r _ln target; do
@@ -300,10 +334,10 @@ if [[ -n "$ADAPTERS_DIR" ]]; then
     rel="${f#"$ADAPTERS_DIR"/}"
     norm="$(normalize_path "$f")"
     case "$rel" in
-      README.md)
+      "$ADAPTERS_CATALOG_FILENAME")
         continue
         ;;
-      _template.md)
+      "$ADAPTER_TEMPLATE_FILENAME")
         while IFS=$'\t' read -r ln target; do
           [[ -z "${target:-}" ]] && continue
           chains=$((chains + 1))
@@ -311,10 +345,10 @@ if [[ -n "$ADAPTERS_DIR" ]]; then
         done < <(extract_md_links "$f")
         ;;
       */*)
-        fail "nested adapter path not permitted (expected adapters/<slug>.md): $f"
+        fail "nested adapter path not permitted (expected ${ADAPTERS_DIRNAME}/<slug>.md): $f"
         ;;
       *)
-        if [[ ! "$rel" =~ ^[a-z0-9]+(-[a-z0-9]+)*\.md$ ]]; then
+        if [[ ! "$rel" =~ $ADAPTER_SLUG_RE ]]; then
           fail "invalid adapter filename (expected lowercase hyphenated <slug>.md): $f"
         fi
         adapters=$((adapters + 1))
@@ -334,38 +368,37 @@ if [[ -n "$ADAPTERS_DIR" ]]; then
     if [[ ! -f "$ADAPTERS_README" ]]; then
       fail "missing adapter catalog: $ADAPTERS_README"
     fi
-    # shellcheck disable=SC2016  # literal backticks match the documented generic adapter token
-    if ! grep -Fq '`adapters/<slug>.md`' "$ROOT_FILE"; then
-      fail "$ROOT_FILE missing generic adapter loading directive (\`adapters/<slug>.md\`)"
+    if ! grep -Fq "$ADAPTER_LOAD_TOKEN" "$ROOT_FILE"; then
+      fail "$ROOT_FILE missing generic adapter loading directive ($ADAPTER_LOAD_TOKEN)"
     fi
   fi
 fi
 
-if grep -Fq '](adapters/<slug>.md)' "$ROOT_FILE"; then
-  fail "$ROOT_FILE must use backticked \`adapters/<slug>.md\` instead of a Markdown link with <...>"
+if grep -Fq "$ADAPTER_FORBIDDEN_LINK" "$ROOT_FILE"; then
+  fail "$ROOT_FILE must use backticked $ADAPTER_LOAD_TOKEN instead of a Markdown link with <...>"
 fi
 
 # 4. Line caps and spoke/adapter TOC rule
 root_lines="$(wc -l <"$ROOT_FILE" | tr -d '[:space:]')"
-if ((root_lines > 150)); then
-  fail "$ROOT_FILE exceeds hard 150-line cap ($root_lines lines)"
-elif ((root_lines > 120)); then
-  notice "$ROOT_FILE exceeds 120-line target ($root_lines lines; hard cap 150)"
+if ((root_lines > ROOT_MAX_LINES)); then
+  fail "$ROOT_FILE exceeds hard ${ROOT_MAX_LINES}-line cap ($root_lines lines)"
+elif ((root_lines > ROOT_TARGET_LINES)); then
+  notice "$ROOT_FILE exceeds ${ROOT_TARGET_LINES}-line target ($root_lines lines; hard cap ${ROOT_MAX_LINES})"
 fi
 
 check_length_and_toc() {
-  local f="$1" is_adapter="$2" lines toc_status
+  local f="$1" is_adapter="$2" lines toc_links
   lines="$(wc -l <"$f" | tr -d '[:space:]')"
-  if ((lines > 500)); then
-    fail "file exceeds 500-line cap: $f ($lines lines)"
+  if ((lines > SPOKE_MAX_LINES)); then
+    fail "file exceeds ${SPOKE_MAX_LINES}-line cap: $f ($lines lines)"
   fi
-  if ((lines > 100)); then
-    if [[ "$is_adapter" == "yes" ]]; then
-      notice "adapter exceeds 100-line lean target: $f ($lines lines)"
-    fi
-    toc_status="$(has_toc "$f")"
-    if [[ "$toc_status" != "yes" ]]; then
-      fail "file over 100 lines missing TOC (>=3 anchor links in first 40 lines): $f ($lines lines)"
+  if ((is_adapter == 1 && lines > ADAPTER_TARGET_LINES)); then
+    notice "adapter exceeds ${ADAPTER_TARGET_LINES}-line lean target: $f ($lines lines)"
+  fi
+  if ((lines > TOC_REQUIRED_LINES)); then
+    toc_links="$(count_toc_links "$f")"
+    if ((toc_links < TOC_MIN_LINKS)); then
+      fail "file over ${TOC_REQUIRED_LINES} lines missing TOC (>=${TOC_MIN_LINKS} anchor links in first ${TOC_SCAN_LINES} lines): $f ($lines lines)"
     fi
   fi
 }
@@ -373,37 +406,30 @@ check_length_and_toc() {
 for f in "${PROMPTS_MD[@]}"; do
   rel="${f#"$PROMPTS_DIR"/}"
   [[ "$rel" == */* ]] || continue
-  check_length_and_toc "$f" "no"
+  check_length_and_toc "$f" 0
 done
 
 for f in "${ADAPTER_MD[@]}"; do
   rel="${f#"$ADAPTERS_DIR"/}"
   case "$rel" in
-    README.md | _template.md) check_length_and_toc "$f" "no" ;;
-    *) check_length_and_toc "$f" "yes" ;;
+    "$ADAPTERS_CATALOG_FILENAME" | "$ADAPTER_TEMPLATE_FILENAME")
+      check_length_and_toc "$f" 0
+      ;;
+    *)
+      check_length_and_toc "$f" 1
+      ;;
   esac
 done
 
 # 5. Zero all-caps shouting markers
-shouting_re='\b(IMPORTANT|MUST|NEVER|CRITICAL|ALWAYS)\b'
 for f in "${ALL_MD[@]}"; do
   while IFS= read -r hit; do
     [[ -z "$hit" ]] && continue
     fail "all-caps shouting marker in $f:$hit"
-  done < <(grep -n -E "$shouting_re" "$f" 2>/dev/null || true)
+  done < <(grep -n -E "$SHOUTING_RE" "$f" 2>/dev/null || true)
 done
 
 # 6. Vendor-group isolation (100% vendor-free prompts/ + self-only adapter isolation) and host-path guard
-declare -A VENDOR_GROUPS=(
-  [antigravity]='antigravity|gemini|google|grill-me'
-  ['claude-code']='claude|anthropic'
-  [codex]='codex|openai|chatgpt'
-  [cursor]='cursor'
-  [windsurf]='windsurf'
-  [copilot]='copilot'
-  ['host-config']='chezmoi'
-)
-
 build_vendor_re() {
   local exclude="${1:-}" key
   local -a parts=()
@@ -420,8 +446,6 @@ build_vendor_re() {
 }
 
 all_vendors_re="$(build_vendor_re)"
-# Character-class delimiters avoid matching host-path scanners on this script itself.
-host_path_re='([/](home|Users)[/][A-Za-z0-9._-]+|[A-Za-z]:[\\]Users[\\][A-Za-z0-9._-]+|[/]mnt[/][a-z][/]Users[/])'
 
 for f in "${PROMPTS_MD[@]}"; do
   while IFS= read -r hit; do
@@ -433,10 +457,10 @@ done
 for f in "${ADAPTER_MD[@]}"; do
   rel="${f#"$ADAPTERS_DIR"/}"
   case "$rel" in
-    README.md)
+    "$ADAPTERS_CATALOG_FILENAME")
       # Human catalog intentionally lists available harness names.
       ;;
-    _template.md)
+    "$ADAPTER_TEMPLATE_FILENAME")
       while IFS= read -r hit; do
         [[ -z "$hit" ]] && continue
         fail "vendor or tool reference in $f:$hit"
@@ -458,7 +482,7 @@ for f in "${ALL_MD[@]}"; do
   while IFS= read -r hit; do
     [[ -z "$hit" ]] && continue
     fail "host filesystem path in $f:$hit"
-  done < <(grep -n -E "$host_path_re" "$f" 2>/dev/null || true)
+  done < <(grep -n -E "$HOST_PATH_RE" "$f" 2>/dev/null || true)
 done
 
 if [[ -n "$DENY_FILE" ]]; then
@@ -477,4 +501,7 @@ fi
 printf 'summary\tfiles=%s\tadapters=%s\tpointers=%s\tunresolved=%s\torphans=%s\tchains=%s\troot_lines=%s\tfailures=%s\n' \
   "${#ALL_MD[@]}" "$adapters" "$pointers" "$unresolved" "$orphans" "$chains" "$root_lines" "$failures"
 
-((failures == 0))
+if ((failures == 0)); then
+  exit "$EXIT_OK"
+fi
+exit "$EXIT_FAIL"

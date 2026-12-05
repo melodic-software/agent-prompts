@@ -22,7 +22,7 @@ Apply this placement ladder in order, stopping at the first layer that solves th
 
 1. **Deterministic mechanism (outside prose):** Code design, static analyzer, formatter, hook, or automated test when a machine can decide the rule.
 2. **Existing reference or workflow:** Add or refine one concise bullet inside the single owning file.
-3. **New on-demand reference or workflow:** Create a new spoke only when a coherent, recurring concern does not fit an existing file, and add one trigger-first row in the root `Read when` table.
+3. **New on-demand reference or workflow:** Create a new spoke only when a coherent, recurring concern does not fit an existing file, and add one trigger-first row in the root `Read When` table.
 4. **Root prompt:** Promote to the always-loaded root only if the rule applies to virtually every session and its removal causes repeatable mistakes.
 
 ## Step 4: Prune, De-Conflict, and Verify
