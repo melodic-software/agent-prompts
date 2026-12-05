@@ -1,10 +1,10 @@
-# Mining Transcripts and Curating the Prompt Pack
+# Mining Transcripts and Curating Operating Prompts
 
-Run periodically or after major sessions to turn recurring user corrections, expectations, and failure modes into lean, contradiction-free updates to this prompt pack.
+Run periodically or after major sessions to turn recurring user corrections, expectations, and failure modes into lean, contradiction-free updates to this prompt library.
 
 ## Step 1: Extract and De-Identify Raw Prompts
 
-1. Gather user prompts, multi-turn corrections, interview answers, and review feedback from recent session transcripts into a scratch extract outside the prompt pack.
+1. Gather user prompts, multi-turn corrections, interview answers, and review feedback from recent session transcripts into a scratch extract outside the prompt library.
 2. Exclude synthetic test runs from recurrence counts so probe volume does not skew signal frequency.
 3. Strip all personal names, usernames, organization names, repository names, AI vendor or model names, and host paths, mapping each concrete term to a strictly generic concept.
 4. Done when: every extracted prompt is accounted for, deduplicated by exact text, and free of identifying or vendor-specific literals.

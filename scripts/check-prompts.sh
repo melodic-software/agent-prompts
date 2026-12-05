@@ -4,10 +4,10 @@ set -euo pipefail
 
 usage() {
   cat <<'USAGE'
-Usage: check-prompts.sh [pack-dir] [--adapters-dir <path>] [--deny-file <path>]
+Usage: check-prompts.sh [prompts-dir] [--prompts-dir <path>] [--adapters-dir <path>] [--deny-file <path>]
 
-Validate a progressive-disclosure prompt pack directory (default: prompts) and its
-optional top-level sibling adapters directory (auto-discovered at <parent>/adapters):
+Validate an operating prompts directory (default: prompts) and its optional
+top-level sibling adapters directory (auto-discovered at <parent>/adapters):
   1. All relative Markdown and backticked .md pointers resolve (unresolved = 0).
   2. Core spokes (references/, workflows/) are linked in 1 hop from ROOT.md (orphans = 0,
      chains = 0); prompts/ contains no nested adapters/ directory.
@@ -25,17 +25,30 @@ Exit: 0 on pass, 1 on validation failure, 2 on usage error.
 USAGE
 }
 
-PACK_DIR="prompts"
+PROMPTS_DIR="prompts"
 ADAPTERS_DIR=""
 ADAPTERS_EXPLICIT=0
 DENY_FILE="${CHECK_PROMPTS_DENY_FILE:-}"
-PACK_SET=0
+PROMPTS_SET=0
 
 while [[ $# -gt 0 ]]; do
   case "$1" in
     -h | --help)
       usage
       exit 0
+      ;;
+    --prompts-dir)
+      if [[ $# -lt 2 ]]; then
+        echo "check-prompts.sh: --prompts-dir requires a path" >&2
+        exit 2
+      fi
+      if [[ "$PROMPTS_SET" -eq 1 ]]; then
+        echo "check-prompts.sh: prompts directory specified more than once" >&2
+        exit 2
+      fi
+      PROMPTS_DIR="$2"
+      PROMPTS_SET=1
+      shift 2
       ;;
     --adapters-dir)
       if [[ $# -lt 2 ]]; then
@@ -59,24 +72,24 @@ while [[ $# -gt 0 ]]; do
       exit 2
       ;;
     *)
-      if [[ "$PACK_SET" -eq 1 ]]; then
+      if [[ "$PROMPTS_SET" -eq 1 ]]; then
         echo "check-prompts.sh: unexpected positional argument: $1" >&2
         exit 2
       fi
-      PACK_DIR="$1"
-      PACK_SET=1
+      PROMPTS_DIR="$1"
+      PROMPTS_SET=1
       shift
       ;;
   esac
 done
 
-PACK_DIR="${PACK_DIR%/}"
-if [[ ! -d "$PACK_DIR" ]]; then
-  echo "check-prompts.sh: pack directory not found: $PACK_DIR" >&2
+PROMPTS_DIR="${PROMPTS_DIR%/}"
+if [[ ! -d "$PROMPTS_DIR" ]]; then
+  echo "check-prompts.sh: prompts directory not found: $PROMPTS_DIR" >&2
   exit 2
 fi
 
-ROOT_FILE="$PACK_DIR/ROOT.md"
+ROOT_FILE="$PROMPTS_DIR/ROOT.md"
 if [[ ! -f "$ROOT_FILE" ]]; then
   echo "check-prompts.sh: missing root prompt: $ROOT_FILE" >&2
   exit 1
@@ -89,11 +102,11 @@ if [[ "$ADAPTERS_EXPLICIT" -eq 1 ]]; then
     exit 2
   fi
 else
-  pack_parent="$(dirname "$PACK_DIR")"
-  if [[ "$pack_parent" == "." ]]; then
+  prompts_parent="$(dirname "$PROMPTS_DIR")"
+  if [[ "$prompts_parent" == "." ]]; then
     sibling_adapters="adapters"
   else
-    sibling_adapters="$pack_parent/adapters"
+    sibling_adapters="$prompts_parent/adapters"
   fi
   if [[ -d "$sibling_adapters" ]]; then
     ADAPTERS_DIR="$sibling_adapters"
@@ -188,20 +201,20 @@ collect_md_files() {
   done
 }
 
-mapfile -t PACK_MD < <(collect_md_files "$PACK_DIR")
+mapfile -t PROMPTS_MD < <(collect_md_files "$PROMPTS_DIR")
 ADAPTER_MD=()
 if [[ -n "$ADAPTERS_DIR" ]]; then
   mapfile -t ADAPTER_MD < <(collect_md_files "$ADAPTERS_DIR")
 fi
 
-ALL_MD=("${PACK_MD[@]}" "${ADAPTER_MD[@]}")
+ALL_MD=("${PROMPTS_MD[@]}" "${ADAPTER_MD[@]}")
 
-# Disallow legacy adapters/ nested inside the vendor-free prompt pack.
-if [[ -d "$PACK_DIR/adapters" ]]; then
-  fail "legacy nested adapters directory not permitted inside $PACK_DIR (move to sibling adapters/)"
+# Disallow legacy adapters/ nested inside the vendor-free prompt library.
+if [[ -d "$PROMPTS_DIR/adapters" ]]; then
+  fail "legacy nested adapters directory not permitted inside $PROMPTS_DIR (move to sibling adapters/)"
 fi
 
-# 1. Pointer resolution across pack and optional adapter Markdown files
+# 1. Pointer resolution across prompt library and optional adapter Markdown files
 pointers=0
 unresolved=0
 
@@ -229,8 +242,8 @@ check_pointers_in_file() {
   )
 }
 
-for f in "${PACK_MD[@]}"; do
-  check_pointers_in_file "$f" "$PACK_DIR" ""
+for f in "${PROMPTS_MD[@]}"; do
+  check_pointers_in_file "$f" "$PROMPTS_DIR" ""
 done
 
 repo_root=""
@@ -245,7 +258,7 @@ fi
 declare -A root_targets=()
 while IFS=$'\t' read -r _ln target; do
   [[ -z "${target:-}" ]] && continue
-  norm="$(normalize_path "$PACK_DIR/$target")"
+  norm="$(normalize_path "$PROMPTS_DIR/$target")"
   if [[ -n "$norm" && -f "$norm" ]]; then
     root_targets[$norm]=1
   fi
@@ -253,8 +266,8 @@ done < <(extract_md_links "$ROOT_FILE")
 
 orphans=0
 chains=0
-for f in "${PACK_MD[@]}"; do
-  rel="${f#"$PACK_DIR"/}"
+for f in "${PROMPTS_MD[@]}"; do
+  rel="${f#"$PROMPTS_DIR"/}"
   [[ "$rel" == */* ]] || continue
   norm="$(normalize_path "$f")"
   if [[ -z "${root_targets[$norm]:-}" ]]; then
@@ -357,8 +370,8 @@ check_length_and_toc() {
   fi
 }
 
-for f in "${PACK_MD[@]}"; do
-  rel="${f#"$PACK_DIR"/}"
+for f in "${PROMPTS_MD[@]}"; do
+  rel="${f#"$PROMPTS_DIR"/}"
   [[ "$rel" == */* ]] || continue
   check_length_and_toc "$f" "no"
 done
@@ -410,7 +423,7 @@ all_vendors_re="$(build_vendor_re)"
 # Character-class delimiters avoid matching host-path scanners on this script itself.
 host_path_re='([/](home|Users)[/][A-Za-z0-9._-]+|[A-Za-z]:[\\]Users[\\][A-Za-z0-9._-]+|[/]mnt[/][a-z][/]Users[/])'
 
-for f in "${PACK_MD[@]}"; do
+for f in "${PROMPTS_MD[@]}"; do
   while IFS= read -r hit; do
     [[ -z "$hit" ]] && continue
     fail "vendor or tool reference in core file $f:$hit"
