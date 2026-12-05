@@ -1,0 +1,33 @@
+# Debugging, Root-Cause Isolation, and Loop Recovery
+
+Run when investigating a bug, failing check, flaky test, or stalled retry loop.
+
+## Step 1: Stop Retrying and Capture Raw Evidence
+
+1. Halt repeated identical retries immediately after a failure repeats.
+2. Read the complete raw error message, exit code, stack trace, or failing assertion directly from tool output or logs.
+3. Confirm the active branch, working directory, runtime version, and read-only or sandbox constraints so environment drift is ruled out first.
+4. Before repeating any side-effecting command or external call, inspect live state to verify whether the prior attempt already took effect so recovery stays idempotent.
+5. Done when: the exact failing symptom, command, and environment state are recorded verbatim.
+
+## Step 2: Reproduce Deterministically
+
+1. Construct the smallest isolated command or test that reproduces the failure reliably.
+2. If the failure is intermittent, run targeted repetitions and log the pass/fail ratio and variance trigger (timing, concurrency, port contention, clock boundary, or stale cache).
+3. If the failure cannot be reproduced, label the gap `UNVERIFIED`, list the exact conditions tested, and report what missing log or environment access blocks reproduction.
+4. Done when: the failure reproduces on demand or the exact reproduction blocker is documented.
+
+## Step 3: Isolate the Root Cause
+
+1. Trace the failing execution path in live code and cite exact `path:line` evidence for each causal step.
+2. Separate proven cause from hypotheses; test hypotheses one at a time against live code or isolated probes rather than stacking speculative edits.
+3. Classify the fault accurately before editing: production code bug, test or assertion defect, stale cache or fixture, configuration mismatch, or environment/permission refusal.
+4. Done when: the root cause is proven at `path:line` with no competing unexplained symptoms.
+
+## Step 4: Apply Minimal Fix and Prove Recovery
+
+1. Write a failing-first test capturing the concrete failing input or boundary condition (confirm red).
+2. Apply the smallest targeted fix to the proven root cause, preserving unrelated code and formatting.
+3. Run the targeted test, related suite, and project linters; confirm green with verbatim output.
+4. For timing or flake fixes, run the test multiple consecutive times (for example, 5x in a row) and report every run's result.
+5. Done when: the new regression test, existing checks, and repeat-run verification all pass on the final workspace state.

@@ -1,0 +1,38 @@
+* text=auto eol=lf
+
+*.md    diff=markdown
+*.sh    diff=bash
+*.bash  diff=bash
+
+*.ps1   text eol=lf
+*.psm1  text eol=lf
+*.psd1  text eol=lf
+
+*.cmd   text eol=crlf
+*.bat   text eol=crlf
+
+package-lock.json   linguist-generated
+packages.lock.json  linguist-generated
+*.lock              linguist-generated
+
+scripts/affected-tests-no-suite.txt   merge=union
+scripts/em-dash-purged-paths.txt      merge=union
+scripts/fragment-plugins.txt          merge=union
+scripts/outside-node-packages.txt     merge=union
+scripts/shared-copies.txt             merge=union
+scripts/skill-leaf-name-registry.txt  merge=union
+
+*.png    binary
+*.jpg    binary
+*.jpeg   binary
+*.gif    binary
+*.ico    binary
+*.webp   binary
+*.pdf    binary
+*.zip    binary
+*.gz     binary
+*.7z     binary
+*.woff   binary
+*.woff2  binary
+*.ttf    binary
+*.otf    binary

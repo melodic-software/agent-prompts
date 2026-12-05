@@ -1,0 +1,116 @@
+name: PR Require Checks
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    types: [opened, synchronize, reopened, ready_for_review, edited, labeled, unlabeled]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: >-
+    ${{ (github.event.pull_request.head.repo.full_name == github.repository &&
+    (contains(fromJSON('["labeled","unlabeled"]'), github.event.action) ||
+    (github.event.action == 'edited' && !github.event.changes.base)))
+    && format('ci-contract-{0}-{1}', github.event.pull_request.number, github.run_id)
+    || format('{0}-{1}', github.workflow, github.event.pull_request.number || github.run_id) }}
+  cancel-in-progress: true
+
+jobs:
+  factory-checks:
+    name: Factory Checks
+    if: ${{ !(github.event.pull_request.head.repo.full_name == github.repository && (contains(fromJSON('["labeled","unlabeled"]'), github.event.action) || (github.event.action == 'edited' && !github.event.changes.base))) }}
+    permissions:
+      contents: read
+      pull-requests: read
+    uses: melodic-software/ci-workflows/.github/workflows/factory-checks.yml@main
+    with:
+      runner: ubuntu-24.04
+      filters: |
+        markdown:
+          **/*.md
+          .markdownlint-cli2.jsonc
+          .github/**
+        lychee-offline:
+          **/*.md
+          lychee.toml
+          .github/**
+        shellcheck:
+          **/*.sh
+          .shellcheckrc
+          .github/**
+        actionlint:
+          .github/workflows/**
+        typos:
+          **/*
+        gitleaks:
+          **/*
+        editorconfig:
+          **/*
+        exec-bit:
+          **/*.sh
+        machine-specific-paths:
+          **/*
+        eol-renormalize:
+          **/*
+        comment-hygiene:
+          **/*
+        comment-lint:
+          **/*.sh
+          .github/**
+
+  check-prompts:
+    name: Check Prompts
+    if: ${{ !(github.event.pull_request.head.repo.full_name == github.repository && (contains(fromJSON('["labeled","unlabeled"]'), github.event.action) || (github.event.action == 'edited' && !github.event.changes.base))) }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Check out
+        uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Check progressive disclosure, line caps, and zero leaks
+        run: bash scripts/check-prompts.sh
+
+  pr-audit-workflows:
+    name: PR Audit Workflows
+    if: ${{ !(github.event.pull_request.head.repo.full_name == github.repository && (contains(fromJSON('["labeled","unlabeled"]'), github.event.action) || (github.event.action == 'edited' && !github.event.changes.base))) }}
+    permissions:
+      contents: read
+    uses: melodic-software/ci-workflows/.github/workflows/pr-audit-workflows.yml@main
+    with:
+      runner: ubuntu-24.04
+      paths: .
+      fail-on-severity: low
+
+  ci-status:
+    name: CI Status
+    if: ${{ !cancelled() }}
+    needs:
+      - factory-checks
+      - check-prompts
+      - pr-audit-workflows
+    runs-on: ubuntu-24.04
+    timeout-minutes: 3
+    permissions:
+      actions: write
+      contents: read
+      pull-requests: write
+      statuses: write
+    steps:
+      - name: Aggregate lane results
+        id: report
+        uses: melodic-software/ci-workflows/.github/actions/pr-require-checks/report-ci-status@main
+        with:
+          step-name: Aggregate lane results
+          results: ${{ join(needs.*.result, ' ') }}
+          exempt-authors: 'dependabot[bot],melodic-standards-sync[bot]'
+          draft: allow
+          treat-skipped-as: pass
+      - name: Fail on the contract or draft policy
+        if: ${{ !cancelled() && (steps.report.outputs.contract != 'success' || steps.report.outputs.draft != 'success') }}
+        run: |
+          echo "::error::ci-status: the pull-request contract or the draft policy failed; see the step above."
+          exit 1
