@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Validate progressive-disclosure structure, size budgets, prose rules, and isolation for prompts/ and optional sibling adapters/.
+# Validate progressive-disclosure structure, size budgets, prose rules, isolation, and starter sync for prompts/, adapters/, and starters/.
 set -euo pipefail
 
 readonly EXIT_OK=0
@@ -19,12 +19,20 @@ readonly ROOT_FILENAME="ROOT.md"
 readonly ADAPTERS_DIRNAME="adapters"
 readonly ADAPTERS_CATALOG_FILENAME="README.md"
 readonly ADAPTER_TEMPLATE_FILENAME="_template.md"
+readonly STARTERS_DIRNAME="starters"
+readonly STARTERS_CATALOG_FILENAME="README.md"
+readonly SELF_CONTAINED_FILENAME="self-contained.txt"
+readonly PROMPTS_BASE_PLACEHOLDER='<PROMPTS_BASE_URL>'
+readonly RAW_REPO_BASE_URL="https://raw.githubusercontent.com/melodic-software/agent-prompts/main"
+readonly SELF_CONTAINED_FOOTER=$'\n---\n\n## Task\n\n<your task, goal, or question>\n'
 
 readonly TOC_ANCHOR_MARKER='](#'
 # shellcheck disable=SC2016  # literal backticks match the documented generic adapter token
 readonly ADAPTER_LOAD_TOKEN='`adapters/<slug>.md`'
 readonly ADAPTER_FORBIDDEN_LINK='](adapters/<slug>.md)'
 readonly ADAPTER_SLUG_RE='^[a-z0-9]+(-[a-z0-9]+)*\.md$'
+readonly STARTER_SLUG_RE='^[a-z0-9]+(-[a-z0-9]+)*\.txt$'
+readonly RAW_GITHUB_URL_RE='https://raw\.githubusercontent\.com/[^[:space:]`)"'\'']+'
 readonly SHOUTING_RE='\b(IMPORTANT|MUST|NEVER|CRITICAL|ALWAYS)\b'
 # Character-class delimiters avoid matching host-path scanners on this script itself.
 readonly HOST_PATH_RE='([/](home|Users)[/][A-Za-z0-9._-]+|[A-Za-z]:[\\]Users[\\][A-Za-z0-9._-]+|[/]mnt[/][a-z][/]Users[/])'
@@ -42,20 +50,23 @@ declare -rA VENDOR_GROUPS=(
 
 usage() {
   cat <<USAGE
-Usage: check-prompts.sh [prompts-dir] [--prompts-dir <path>] [--adapters-dir <path>] [--deny-file <path>]
+Usage: check-prompts.sh [prompts-dir] [--prompts-dir <path>] [--adapters-dir <path>] [--starters-dir <path>] [--deny-file <path>]
 
 Validate an operating prompts directory (default: ${DEFAULT_PROMPTS_DIR}) and its optional
-top-level sibling ${ADAPTERS_DIRNAME} directory (auto-discovered at <parent>/${ADAPTERS_DIRNAME}):
-  1. All relative Markdown and backticked .md pointers resolve (unresolved = 0).
+top-level sibling ${ADAPTERS_DIRNAME} and ${STARTERS_DIRNAME} directories:
+  1. All relative Markdown, backticked .md, and starter raw URL pointers resolve (unresolved = 0).
   2. Core spokes (references/, workflows/) are linked in 1 hop from ${ROOT_FILENAME} (orphans = 0,
-     chains = 0); ${DEFAULT_PROMPTS_DIR}/ contains no nested ${ADAPTERS_DIRNAME}/ directory.
+     chains = 0); ${DEFAULT_PROMPTS_DIR}/ contains no nested ${ADAPTERS_DIRNAME}/ or ${STARTERS_DIRNAME}/ directory.
   3. Optional harness adapters (${ADAPTERS_DIRNAME}/<slug>.md) use lowercase hyphenated filenames,
      have chains = 0, are cataloged in ${ADAPTERS_DIRNAME}/${ADAPTERS_CATALOG_FILENAME}, and pair with ${ADAPTER_LOAD_TOKEN}
      in ${ROOT_FILENAME}.
-  4. ${ROOT_FILENAME} <= ${ROOT_MAX_LINES} lines (notice > ${ROOT_TARGET_LINES}); spokes and adapters <= ${SPOKE_MAX_LINES} lines (adapter
+  4. Optional human starters (${STARTERS_DIRNAME}/*.txt) are cataloged in ${STARTERS_DIRNAME}/${STARTERS_CATALOG_FILENAME},
+     resolve every ${RAW_REPO_BASE_URL}/<path> URL against the repository, and keep
+     ${STARTERS_DIRNAME}/${SELF_CONTAINED_FILENAME} byte-for-byte synced with ${DEFAULT_PROMPTS_DIR}/${ROOT_FILENAME}.
+  5. ${ROOT_FILENAME} <= ${ROOT_MAX_LINES} lines (notice > ${ROOT_TARGET_LINES}); spokes and adapters <= ${SPOKE_MAX_LINES} lines (adapter
      notice > ${ADAPTER_TARGET_LINES}) and have >= ${TOC_MIN_LINKS} TOC anchor links in the first ${TOC_SCAN_LINES} lines whenever > ${TOC_REQUIRED_LINES} lines.
-  5. Zero all-caps shouting markers (IMPORTANT, MUST, NEVER, CRITICAL, ALWAYS).
-  6. Core files (all files under ${DEFAULT_PROMPTS_DIR}/ plus ${ADAPTERS_DIRNAME}/${ADAPTER_TEMPLATE_FILENAME}) contain zero vendor,
+  6. Zero all-caps shouting markers (IMPORTANT, MUST, NEVER, CRITICAL, ALWAYS).
+  7. Core files (all files under ${DEFAULT_PROMPTS_DIR}/ plus ${ADAPTERS_DIRNAME}/${ADAPTER_TEMPLATE_FILENAME}) contain zero vendor,
      tool, or model tokens; ${ADAPTERS_DIRNAME}/<slug>.md allows only its own vendor group (zero
      cross-vendor bleed); all files contain zero host paths and zero --deny-file matches.
 
@@ -66,6 +77,8 @@ USAGE
 PROMPTS_DIR="$DEFAULT_PROMPTS_DIR"
 ADAPTERS_DIR=""
 ADAPTERS_EXPLICIT=0
+STARTERS_DIR=""
+STARTERS_EXPLICIT=0
 DENY_FILE="${CHECK_PROMPTS_DENY_FILE:-}"
 PROMPTS_SET=0
 
@@ -95,6 +108,15 @@ while [[ $# -gt 0 ]]; do
       fi
       ADAPTERS_DIR="$2"
       ADAPTERS_EXPLICIT=1
+      shift 2
+      ;;
+    --starters-dir)
+      if [[ $# -lt 2 ]]; then
+        echo "check-prompts.sh: --starters-dir requires a path" >&2
+        exit "$EXIT_USAGE"
+      fi
+      STARTERS_DIR="$2"
+      STARTERS_EXPLICIT=1
       shift 2
       ;;
     --deny-file)
@@ -133,6 +155,9 @@ if [[ ! -f "$ROOT_FILE" ]]; then
   exit "$EXIT_FAIL"
 fi
 
+prompts_parent="$(dirname "$PROMPTS_DIR")"
+repo_root="$prompts_parent"
+
 if [[ "$ADAPTERS_EXPLICIT" -eq 1 ]]; then
   ADAPTERS_DIR="${ADAPTERS_DIR%/}"
   if [[ ! -d "$ADAPTERS_DIR" ]]; then
@@ -140,7 +165,6 @@ if [[ "$ADAPTERS_EXPLICIT" -eq 1 ]]; then
     exit "$EXIT_USAGE"
   fi
 else
-  prompts_parent="$(dirname "$PROMPTS_DIR")"
   if [[ "$prompts_parent" == "." ]]; then
     sibling_adapters="$ADAPTERS_DIRNAME"
   else
@@ -148,6 +172,23 @@ else
   fi
   if [[ -d "$sibling_adapters" ]]; then
     ADAPTERS_DIR="$sibling_adapters"
+  fi
+fi
+
+if [[ "$STARTERS_EXPLICIT" -eq 1 ]]; then
+  STARTERS_DIR="${STARTERS_DIR%/}"
+  if [[ ! -d "$STARTERS_DIR" ]]; then
+    echo "check-prompts.sh: starters directory not found: $STARTERS_DIR" >&2
+    exit "$EXIT_USAGE"
+  fi
+else
+  if [[ "$prompts_parent" == "." ]]; then
+    sibling_starters="$STARTERS_DIRNAME"
+  else
+    sibling_starters="$prompts_parent/$STARTERS_DIRNAME"
+  fi
+  if [[ -d "$sibling_starters" ]]; then
+    STARTERS_DIR="$sibling_starters"
   fi
 fi
 
@@ -205,6 +246,19 @@ extract_md_links() {
     done
 }
 
+extract_txt_links() {
+  { grep -n -o '\][(][^)#][^)]*[)]' "$1" 2>/dev/null || true; } |
+    sed -E 's/^([0-9]+):\]\(([^)]*)\)$/\1\t\2/' |
+    while IFS=$'\t' read -r ln target; do
+      target="${target%%#*}"
+      case "$target" in
+        http://* | https://* | mailto:* | *\<*\>*) continue ;;
+        *.txt) printf '%s\t%s\n' "$ln" "$target" ;;
+        *) continue ;;
+      esac
+    done
+}
+
 extract_backtick_md_paths() {
   local hit ln span target
   # shellcheck disable=SC2016  # literal backticks delimit inline code spans
@@ -235,20 +289,94 @@ collect_md_files() {
   done
 }
 
+collect_txt_files() {
+  local base_dir="$1"
+  find "$base_dir" -type f -name '*.txt' | LC_ALL=C sort
+}
+
+resolve_repo_target() {
+  local rel_target="$1" prefix_before prefix_dir sub
+  target_resolved=0
+  if [[ "$rel_target" == *\<*\>* ]]; then
+    prefix_before="${rel_target%%<*}"
+    prefix_dir="${prefix_before%/}"
+    case "$prefix_dir" in
+      "$DEFAULT_PROMPTS_DIR")
+        if [[ -d "$PROMPTS_DIR" ]]; then target_resolved=1; fi
+        ;;
+      "$DEFAULT_PROMPTS_DIR"/*)
+        sub="${prefix_dir#"$DEFAULT_PROMPTS_DIR"/}"
+        if [[ -d "$PROMPTS_DIR/$sub" ]]; then target_resolved=1; fi
+        ;;
+      "$ADAPTERS_DIRNAME")
+        if [[ (-n "$ADAPTERS_DIR" && -d "$ADAPTERS_DIR") || -d "$repo_root/$ADAPTERS_DIRNAME" ]]; then target_resolved=1; fi
+        ;;
+      "$ADAPTERS_DIRNAME"/*)
+        sub="${prefix_dir#"$ADAPTERS_DIRNAME"/}"
+        if [[ (-n "$ADAPTERS_DIR" && -d "$ADAPTERS_DIR/$sub") || -d "$repo_root/$prefix_dir" ]]; then target_resolved=1; fi
+        ;;
+      *)
+        if [[ -n "$prefix_dir" && -d "$repo_root/$prefix_dir" ]]; then target_resolved=1; fi
+        ;;
+    esac
+    return 0
+  fi
+
+  case "$rel_target" in
+    "$DEFAULT_PROMPTS_DIR")
+      if [[ -d "$PROMPTS_DIR" ]]; then target_resolved=1; fi
+      ;;
+    "$DEFAULT_PROMPTS_DIR"/*)
+      sub="${rel_target#"$DEFAULT_PROMPTS_DIR"/}"
+      if [[ -f "$PROMPTS_DIR/$sub" || -d "$PROMPTS_DIR/$sub" ]]; then target_resolved=1; fi
+      ;;
+    "$ADAPTERS_DIRNAME")
+      if [[ (-n "$ADAPTERS_DIR" && -d "$ADAPTERS_DIR") || -d "$repo_root/$ADAPTERS_DIRNAME" ]]; then target_resolved=1; fi
+      ;;
+    "$ADAPTERS_DIRNAME"/*)
+      sub="${rel_target#"$ADAPTERS_DIRNAME"/}"
+      if [[ (-n "$ADAPTERS_DIR" && (-f "$ADAPTERS_DIR/$sub" || -d "$ADAPTERS_DIR/$sub")) || -f "$repo_root/$rel_target" || -d "$repo_root/$rel_target" ]]; then target_resolved=1; fi
+      ;;
+    *)
+      if [[ -f "$repo_root/$rel_target" || -d "$repo_root/$rel_target" ]]; then target_resolved=1; fi
+      ;;
+  esac
+  return 0
+}
+
+expected_self_contained() {
+  local raw_prompts_url="$1" line
+  while IFS= read -r line || [[ -n "$line" ]]; do
+    printf '%s\n' "${line//"$PROMPTS_BASE_PLACEHOLDER"/"$raw_prompts_url"}"
+  done <"$ROOT_FILE"
+  printf '%s' "$SELF_CONTAINED_FOOTER"
+}
+
 mapfile -t PROMPTS_MD < <(collect_md_files "$PROMPTS_DIR")
 ADAPTER_MD=()
 if [[ -n "$ADAPTERS_DIR" ]]; then
   mapfile -t ADAPTER_MD < <(collect_md_files "$ADAPTERS_DIR")
 fi
 
-ALL_MD=("${PROMPTS_MD[@]}" "${ADAPTER_MD[@]}")
+STARTER_MD=()
+STARTER_TXT=()
+if [[ -n "$STARTERS_DIR" ]]; then
+  mapfile -t STARTER_MD < <(collect_md_files "$STARTERS_DIR")
+  mapfile -t STARTER_TXT < <(collect_txt_files "$STARTERS_DIR")
+fi
 
-# Disallow legacy adapters/ nested inside the vendor-free prompt library.
+ALL_MD=("${PROMPTS_MD[@]}" "${ADAPTER_MD[@]}" "${STARTER_MD[@]}")
+ALL_TEXT_FILES=("${ALL_MD[@]}" "${STARTER_TXT[@]}")
+
+# Disallow legacy adapters/ or starters/ nested inside the vendor-free prompt library.
 if [[ -d "$PROMPTS_DIR/$ADAPTERS_DIRNAME" ]]; then
   fail "legacy nested ${ADAPTERS_DIRNAME} directory not permitted inside $PROMPTS_DIR (move to sibling ${ADAPTERS_DIRNAME}/)"
 fi
+if [[ -d "$PROMPTS_DIR/$STARTERS_DIRNAME" ]]; then
+  fail "legacy nested ${STARTERS_DIRNAME} directory not permitted inside $PROMPTS_DIR (move to sibling ${STARTERS_DIRNAME}/)"
+fi
 
-# 1. Pointer resolution across prompt library and optional adapter Markdown files
+# 1. Pointer resolution across prompt library, optional adapter, and optional starter Markdown files
 pointers=0
 unresolved=0
 
@@ -268,6 +396,9 @@ check_pointers_in_file() {
     if [[ -n "$allow_repo_root" && -f "$allow_repo_root/$target" ]]; then
       continue
     fi
+    if [[ -n "$allow_repo_root" && "$target" == ../* && -f "$allow_repo_root/${target#../}" ]]; then
+      continue
+    fi
     unresolved=$((unresolved + 1))
     fail "unresolved pointer $f:$ln -> $target"
   done < <(
@@ -280,11 +411,16 @@ for f in "${PROMPTS_MD[@]}"; do
   check_pointers_in_file "$f" "$PROMPTS_DIR" ""
 done
 
-repo_root=""
 if [[ -n "$ADAPTERS_DIR" ]]; then
-  repo_root="$(dirname "$ADAPTERS_DIR")"
+  adapters_parent="$(dirname "$ADAPTERS_DIR")"
   for f in "${ADAPTER_MD[@]}"; do
-    check_pointers_in_file "$f" "$ADAPTERS_DIR" "$repo_root"
+    check_pointers_in_file "$f" "$ADAPTERS_DIR" "$adapters_parent"
+  done
+fi
+
+if [[ -n "$STARTERS_DIR" ]]; then
+  for f in "${STARTER_MD[@]}"; do
+    check_pointers_in_file "$f" "$STARTERS_DIR" "$repo_root"
   done
 fi
 
@@ -378,7 +514,82 @@ if grep -Fq "$ADAPTER_FORBIDDEN_LINK" "$ROOT_FILE"; then
   fail "$ROOT_FILE must use backticked $ADAPTER_LOAD_TOKEN instead of a Markdown link with <...>"
 fi
 
-# 4. Line caps and spoke/adapter TOC rule
+# 4. Optional top-level starters/ catalog, raw URL resolution, and self-contained sync checks
+starters=0
+if [[ -n "$STARTERS_DIR" ]]; then
+  STARTERS_README="$STARTERS_DIR/$STARTERS_CATALOG_FILENAME"
+  declare -A starter_catalog_targets=()
+  if [[ -f "$STARTERS_README" ]]; then
+    while IFS=$'\t' read -r ln target; do
+      [[ -z "${target:-}" ]] && continue
+      pointers=$((pointers + 1))
+      norm="$(normalize_path "$STARTERS_DIR/$target")"
+      if [[ -n "$norm" && -f "$norm" ]]; then
+        starter_catalog_targets[$norm]=1
+      else
+        unresolved=$((unresolved + 1))
+        fail "unresolved starter link $STARTERS_README:$ln -> $target"
+      fi
+    done < <(extract_txt_links "$STARTERS_README")
+  fi
+
+  for f in "${STARTER_TXT[@]}"; do
+    rel="${f#"$STARTERS_DIR"/}"
+    norm="$(normalize_path "$f")"
+    case "$rel" in
+      */*)
+        fail "nested starter path not permitted (expected ${STARTERS_DIRNAME}/<slug>.txt): $f"
+        ;;
+      *)
+        if [[ ! "$rel" =~ $STARTER_SLUG_RE ]]; then
+          fail "invalid starter filename (expected lowercase hyphenated <slug>.txt): $f"
+        fi
+        starters=$((starters + 1))
+        if [[ -f "$STARTERS_README" && -z "${starter_catalog_targets[$norm]:-}" ]]; then
+          fail "starter not cataloged in $STARTERS_README: $f"
+        fi
+        while IFS= read -r hit; do
+          [[ -z "$hit" ]] && continue
+          ln="${hit%%:*}"
+          url="${hit#*:}"
+          url="${url%[.,;:]}"
+          pointers=$((pointers + 1))
+          if [[ "$url" != "$RAW_REPO_BASE_URL"/* ]]; then
+            unresolved=$((unresolved + 1))
+            fail "starter raw URL outside $RAW_REPO_BASE_URL in $f:$ln -> $url"
+            continue
+          fi
+          rel_target="${url#"$RAW_REPO_BASE_URL"/}"
+          resolve_repo_target "$rel_target"
+          if ((target_resolved == 0)); then
+            unresolved=$((unresolved + 1))
+            fail "broken starter raw URL in $f:$ln -> $url (missing $rel_target)"
+          fi
+        done < <(grep -n -oE "$RAW_GITHUB_URL_RE" "$f" 2>/dev/null || true)
+        ;;
+    esac
+  done
+
+  if ((starters > 0)) && [[ ! -f "$STARTERS_README" ]]; then
+    fail "missing starters catalog: $STARTERS_README"
+  fi
+
+  self_contained_file="$STARTERS_DIR/$SELF_CONTAINED_FILENAME"
+  if [[ ! -f "$self_contained_file" ]]; then
+    fail "missing self-contained starter: $self_contained_file"
+  else
+    expected_tmp="$(mktemp)"
+    trap 'rm -f "$expected_tmp"' EXIT
+    expected_self_contained "$RAW_REPO_BASE_URL/$DEFAULT_PROMPTS_DIR" >"$expected_tmp"
+    if ! cmp -s "$self_contained_file" "$expected_tmp"; then
+      fail "$self_contained_file drifted from $ROOT_FILE (must match $ROOT_FILE with $PROMPTS_BASE_PLACEHOLDER substituted plus exact task footer)"
+    fi
+    rm -f "$expected_tmp"
+    trap - EXIT
+  fi
+fi
+
+# 5. Line caps and spoke/adapter TOC rule
 root_lines="$(wc -l <"$ROOT_FILE" | tr -d '[:space:]')"
 if ((root_lines > ROOT_MAX_LINES)); then
   fail "$ROOT_FILE exceeds hard ${ROOT_MAX_LINES}-line cap ($root_lines lines)"
@@ -421,15 +632,19 @@ for f in "${ADAPTER_MD[@]}"; do
   esac
 done
 
-# 5. Zero all-caps shouting markers
-for f in "${ALL_MD[@]}"; do
+for f in "${STARTER_MD[@]}"; do
+  check_length_and_toc "$f" 0
+done
+
+# 6. Zero all-caps shouting markers
+for f in "${ALL_TEXT_FILES[@]}"; do
   while IFS= read -r hit; do
     [[ -z "$hit" ]] && continue
     fail "all-caps shouting marker in $f:$hit"
   done < <(grep -n -E "$SHOUTING_RE" "$f" 2>/dev/null || true)
 done
 
-# 6. Vendor-group isolation (100% vendor-free prompts/ + self-only adapter isolation) and host-path guard
+# 7. Vendor-group isolation (100% vendor-free prompts/ + self-only adapter isolation) and host-path guard
 build_vendor_re() {
   local exclude="${1:-}" key
   local -a parts=()
@@ -478,7 +693,7 @@ for f in "${ADAPTER_MD[@]}"; do
   esac
 done
 
-for f in "${ALL_MD[@]}"; do
+for f in "${ALL_TEXT_FILES[@]}"; do
   while IFS= read -r hit; do
     [[ -z "$hit" ]] && continue
     fail "host filesystem path in $f:$hit"
@@ -489,7 +704,7 @@ if [[ -n "$DENY_FILE" ]]; then
   while IFS= read -r term || [[ -n "$term" ]]; do
     term="${term%$'\r'}"
     [[ -z "$term" || "$term" == \#* ]] && continue
-    for f in "${ALL_MD[@]}"; do
+    for f in "${ALL_TEXT_FILES[@]}"; do
       while IFS= read -r hit; do
         [[ -z "$hit" ]] && continue
         fail "deny-file pattern matched in $f:$hit"
@@ -498,8 +713,8 @@ if [[ -n "$DENY_FILE" ]]; then
   done <"$DENY_FILE"
 fi
 
-printf 'summary\tfiles=%s\tadapters=%s\tpointers=%s\tunresolved=%s\torphans=%s\tchains=%s\troot_lines=%s\tfailures=%s\n' \
-  "${#ALL_MD[@]}" "$adapters" "$pointers" "$unresolved" "$orphans" "$chains" "$root_lines" "$failures"
+printf 'summary\tfiles=%s\tadapters=%s\tstarters=%s\tpointers=%s\tunresolved=%s\torphans=%s\tchains=%s\troot_lines=%s\tfailures=%s\n' \
+  "${#ALL_MD[@]}" "$adapters" "$starters" "$pointers" "$unresolved" "$orphans" "$chains" "$root_lines" "$failures"
 
 if ((failures == 0)); then
   exit "$EXIT_OK"
