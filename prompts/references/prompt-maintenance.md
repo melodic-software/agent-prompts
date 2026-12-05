@@ -2,9 +2,9 @@
 
 Read before writing, editing, evaluating, or pruning agent instruction files, routing tables, or reusable prompt references.
 
-## Progressive Disclosure and Context Budgets
+## Structure and Context Budgets
 
-- **Guard the always-loaded root budget:** Keep the always-loaded root prompt lean (around 60–120 lines); every added root line dilutes adherence to existing rules and increases inference cost.
+- **Guard the root context budget:** Keep always-loaded root instructions around 60–120 lines so added lines do not dilute adherence.
 - **Route in one hop:** Link every on-demand reference and workflow directly from the root `Read when` table with zero orphan files and zero required spoke-to-spoke reading chains.
 - **Put the matching trigger first:** Open every routing row with the observable condition the agent matches on and state what the target file provides so both loading and skipping are informed.
 - **Keep symptom triage inline:** Place error-recovery cues for unrecognized symptoms in the root file; place predictable-trigger procedures behind pointers.
@@ -17,7 +17,7 @@ Read before writing, editing, evaluating, or pruning agent instruction files, ro
 - **Prompt the positive with its reason:** State the target behavior and its concise reason so the agent generalizes to edge cases; keep a prohibition only when positive wording loses the constraint, paired with the positive alternative in the same sentence.
 - **Use precise words, never shouting:** Replace vague qualifiers (`reasonably`, `where appropriate`, `large`) with explicit conditions or boundaries; omit all-caps emphasis markers and use bold only for structural lead-in labels or first-use terms.
 - **Keep one canonical owner per rule:** Avoid repeating the same directive across multiple files in slightly different words, which triggers drift and silent conflict arbitration.
-- **Keep portable packs strictly agnostic:** Omit personal names, organization names, private repository names, vendor or model names, operating-system quirks, and host paths; parameterize consumer-varying values at the top.
+- **Keep portable prompt libraries strictly agnostic:** Omit personal names, organization names, private repository names, vendor or model names, operating-system quirks, and host paths; parameterize consumer-varying values at the top.
 
 ## Evaluation and Anti-Bloat Discipline
 

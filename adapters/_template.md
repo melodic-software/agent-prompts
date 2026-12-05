@@ -1,20 +1,17 @@
 # `<Harness Display Name>` Adapter
 
-Optional session-start bindings for `<slug>` (precedence rank 3: yields to repository or task instructions and never weakens `ROOT.md` safety, truthfulness, or write-fence invariants).
+Optional session-start binding for `<slug>` (precedence rank 3: yields to repository or task instructions and never weakens `ROOT.md` safety, truthfulness, or write-fence invariants).
 
-## Runtime Discovery Order
+## Dynamic Environment Discovery
 
-1. **Inspect active session capabilities first:** Check the tools, loaded skills or plugins, slash commands, hooks, and MCP servers actually declared in the current session; never assume an unlisted capability is enabled.
-2. **Defer to matching active skills or native primitives:** When an active skill, plugin, MCP tool, or native mode covers the task, read and follow it directly instead of duplicating core workflow steps.
-3. **Fall back to core pack when absent:** Load the matching core reference or workflow from `ROOT.md` whenever no active skill or native primitive covers the task, or when headless or restricted mode omits interactive tools.
+1. **Inspect active session capabilities:** Check the live runtime environment—declared tools, slash commands, loaded skills, enabled plugins, hooks, connected MCP servers, and local instruction files—before loading core workflows; never assume an unlisted capability is enabled.
+2. **Defer to discovered native capabilities:** Follow any matching active skill, plugin, hook, MCP server, or native tool directly without duplicating its steps; honor active runtime invocation and permission boundaries.
+3. **Fall back to core prompts when absent:** Load the matching reference or workflow from `ROOT.md` whenever no discovered native capability covers the task or when running in a headless or constrained session.
 
-## Harness-Specific Mechanics
+## Canonical Upstream Documentation
 
-- **Invocation boundaries:** Note which harness primitives are user-only shortcuts (recommend by name) versus agent-callable tools.
-- **Permission and sandbox model:** Note harness-specific execution defaults and minimal-elevation rules beyond `ROOT.md`.
-- **Interactive vs. constrained modes:** List concrete interactive versus headless or subagent differences that change fallback behavior.
-- **Scoped instruction surfaces:** Name the harness's native always-loaded versus path- or task-scoped rule and skill surfaces so always-loaded files stay lean.
+- Verify current `<Harness Display Name>` features, runtime modes, permissions, tools, and configuration directly from `<OFFICIAL_DOCS_URL>` rather than relying on hardcoded command or tool lists.
 
 ## Attachment
 
-- Show the minimal 1–2 line snippet that attaches `ROOT.md` and `adapters/<slug>.md` in `<Harness Display Name>`, or sets **Harness adapter** under `## Pack Loading` in `ROOT.md`.
+- Attach `prompts/ROOT.md` and `adapters/<slug>.md` in your `<Harness Display Name>` instruction configuration, or set **Harness adapter** under `## Loading` in `ROOT.md`.

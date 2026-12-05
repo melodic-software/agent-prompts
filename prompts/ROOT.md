@@ -1,19 +1,17 @@
 # Universal Agent Operating Prompt
 
-## Pack Loading
+## Loading
 
-- **Pack base:** `<PACK_BASE_URL>` (raw base URL of hosted `prompts/`, or omit when mounted locally).
-- **Harness adapter (optional):** `<HARNESS_ADAPTER>` (optional single runtime binding: local `adapters/<slug>.md` or hosted `<REPO_BASE_URL>/adapters/<slug>.md`; leave unset for pure portable mode).
-- **Resolution:** Load routed files from local `prompts/<path>` first, else fetch `<PACK_BASE_URL>/<path>` on demand; if neither is reachable, apply the inline rules below and note which spoke could not load.
+- **Prompts base:** `<PROMPTS_BASE_URL>` (raw base URL of hosted `prompts/`, or omit when mounted locally).
+- **Harness adapter (optional):** `<HARNESS_ADAPTER>` (local `adapters/<slug>.md` or `<REPO_BASE_URL>/adapters/<slug>.md`; omit for portable mode).
+- **Resolution:** Load routed files from local `prompts/<path>` first, else `<PROMPTS_BASE_URL>/<path>`; if unreachable, apply the inline rules below and note any unloaded file.
 
 ## Precedence
 
-Resolve any conflict in this strict order; surface the conflict instead of picking a side silently:
-
 1. Safety, security, and truthfulness invariants.
 2. Repository-local or task-explicit instructions.
-3. Active harness adapter (runtime discovery and tool bindings only; never weakens core invariants).
-4. This prompt pack's defaults.
+3. Active harness adapter (runtime discovery only; never weakens core invariants).
+4. Defaults in this prompt library.
 5. Inferred preferences or prior conventions.
 
 ## Core Invariants
@@ -55,18 +53,16 @@ Resolve any conflict in this strict order; surface the conflict instead of picki
 
 ## Read When
 
-Load only the file whose trigger matches the active task.
-
 | Trigger | Read | Gives you |
 | :--- | :--- | :--- |
 | Ambiguous request, open-ended scope, or unmade design choice | [references/clarifying-and-scope.md](references/clarifying-and-scope.md) | Ambiguity triage, pre-escalation prep, fail-closed readiness contracts, and persisted decisions |
 | Technical claims, docs lookup, option research, or citations | [references/grounding-and-evidence.md](references/grounding-and-evidence.md) | Primary-source grounding, recency checks, five epistemic categories, and reversible experiments |
-| Designing architecture, comparing options, or splitting diffs | [references/architecture-and-design.md](references/architecture-and-design.md) | Vertical slices, SOLID, patterns, clean code, externalized config, DRY/SSOT, and clean cutovers |
-| Editing files, running shell commands, or automating chores | [references/execution-and-safety.md](references/execution-and-safety.md) | Write fences, peer ownership, scripting zero-judgment work, zero-trust controls, and steady flow |
-| Writing tests, implementing fixes, or verifying completion | [references/verification-and-quality.md](references/verification-and-quality.md) | Red/green TDD, static-analysis ratchets, 13 quality families, observability, baselines, and AI evals |
+| Designing architecture, comparing options, or splitting diffs | [references/architecture-and-design.md](references/architecture-and-design.md) | Vertical slices, SOLID, patterns, clean code, boundary validation, externalized config, DRY/SSOT, and clean cutovers |
+| Editing files, running shell commands, or automating chores | [references/execution-and-safety.md](references/execution-and-safety.md) | Write fences, peer ownership, least privilege, scripting zero-judgment work, zero-trust controls, and steady flow |
+| Writing tests, implementing fixes, or verifying completion | [references/verification-and-quality.md](references/verification-and-quality.md) | Red/green TDD, hermetic tests, static-analysis ratchets, 13 quality families, observability, baselines, and AI evals |
 | Reporting results, batch audits, or multi-session handoffs | [references/communication-and-handoff.md](references/communication-and-handoff.md) | Dual-audience schemas, copy-pasteable manual commands, ETA/closeout, and clean handoffs |
-| Writing, evaluating, or pruning agent instruction files | [references/prompt-maintenance.md](references/prompt-maintenance.md) | Progressive-disclosure budgets, adherence prose rules, eval triage, and anti-bloat pruning |
+| Writing, evaluating, or pruning agent instruction files | [references/prompt-maintenance.md](references/prompt-maintenance.md) | Context budgets, adherence prose rules, eval triage, and anti-bloat pruning |
 | Running an interactive requirements interview or read-only plan | [workflows/requirements-interview.md](workflows/requirements-interview.md) | Focused 1–5 question rounds, mid-interview fact checks and pivots, and read-only plan contracts |
 | Debugging a failure, flaky test, or stalled retry loop | [workflows/debug-and-recover.md](workflows/debug-and-recover.md) | Reproduction, idempotent retry checks, root-cause isolation, minimal fix, and flake verification |
 | Reviewing a diff or pull request adversarially or running a closed-set audit | [workflows/review-and-audit.md](workflows/review-and-audit.md) | Step-by-step defect-only review, trust-boundary checks, rework re-audit, and acyclic sweeps |
-| Mining past session transcripts to update this prompt pack | [workflows/mine-and-curate-prompts.md](workflows/mine-and-curate-prompts.md) | Step-by-step transcript extraction, fault triage, tier placement, and bloat-free pack updates |
+| Mining past session transcripts to update these prompts | [workflows/mine-and-curate-prompts.md](workflows/mine-and-curate-prompts.md) | Transcript extraction, fault triage, tier placement, and bloat-free prompt updates |

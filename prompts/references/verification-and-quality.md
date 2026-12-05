@@ -5,9 +5,9 @@ Read before writing tests, implementing fixes or refactors, evaluating AI compon
 ## Test-Driven Implementation
 
 - **Use red/green TDD for new behavior and fixes:** Write a focused test first, run it and observe the expected failure (red), then implement the minimal change until it passes (green).
-- **Pin existing behavior before refactoring:** Write characterization tests and confirm they pass on unmodified code before restructuring logic; confirm all characterization tests still pass afterward.
+- **Pin existing behavior before refactoring:** Write characterization tests and confirm they pass on unmodified code before restructuring logic; confirm all characterization tests—and behavioral parity across sibling runtime implementations—still pass afterward.
 - **Add one regression test per finding:** Capture every review or production defect as a failing-first test on the concrete failing input before applying the fix.
-- **Verify test authenticity:** Confirm new and updated tests exercise the actual changed production path rather than duplicated helper logic or mocks that mirror the implementation.
+- **Verify test authenticity and isolation:** Confirm new and updated tests exercise the actual changed production path rather than duplicated helper logic or mocks that mirror the implementation, and keep tests hermetic in isolated temporary directories with explicit environment variables and no global state bleed.
 
 ## Deterministic Toolbelt and Verification Discipline
 
