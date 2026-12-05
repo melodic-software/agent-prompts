@@ -1,0 +1,30 @@
+# Verification and Quality
+
+Read before writing tests, implementing fixes or refactors, evaluating AI components, measuring performance, or claiming completion.
+
+## Test-Driven Implementation
+
+- **Use red/green TDD for new behavior and fixes:** Write a focused test first, run it and observe the expected failure (red), then implement the minimal change until it passes (green).
+- **Pin existing behavior before refactoring:** Write characterization tests and confirm they pass on unmodified code before restructuring logic; confirm all characterization tests still pass afterward.
+- **Add one regression test per finding:** Capture every review or production defect as a failing-first test on the concrete failing input before applying the fix.
+- **Verify test authenticity:** Confirm new and updated tests exercise the actual changed production path rather than duplicated helper logic or mocks that mirror the implementation.
+
+## Deterministic Toolbelt and Verification Discipline
+
+- **Rely on an inverted-pyramid static toolbelt and shrinking ratchets:** Enforce quality early with deterministic tools (editorconfig, formatters, linters, type/complexity/file-size/comment/dead-code/dead-link/vulnerability checks); roll out stricter gates on legacy codebases via shrinking ratchets so baselines tighten without breaking in-flight work.
+- **Run fast affected-first checks without redundant reruns:** Execute checks covering modified paths first, optimize slow local hooks before offloading heavy suites to continuous integration, and reuse still-valid results when inputs did not change.
+- **Re-run after the final edit and keep meaningful checks intact:** Any code or config edit invalidates prior output; distinguish verified, failed, and unverified criteria, avoid weakening acceptance criteria or deleting a meaningful check merely because it fails, scope claims strictly to tested conditions, and stop verifying once sufficient evidence proves acceptance.
+- **Verify single-source refactors mechanically:** After consolidating duplicate code or rules, run a repository search to confirm only the canonical owner remains.
+- **Evaluate AI components for nondeterminism:** Run representative evals covering grounding, instruction following, controllability, tool behavior, and failure recovery (with baseline arm separation where applicable); account for nondeterminism and treat model or tool outputs as evidence to verify rather than guarantees.
+
+## Quality Coverage, Observability, and Performance
+
+- **Review the 13 quality families proportionately:** Use functional correctness, performance/efficiency, reliability/recovery, security/privacy, data/concurrency, usability/accessibility/internationalization, compatibility/portability, maintainability/modularity, testability, observability, build/deploy/migration/rollback/retirement, cost/governance, and AI quality as a coverage checklist—broadly for new systems or architectural shifts, targeted to affected properties and credible regression paths for small changes without inventing speculative abstractions.
+- **Make material requirements assessable:** Replace vague adjectives ("fast", "secure", "scalable", "maintainable") with `Outcome`, `Scope`, operating/failure `Conditions`, observable `Acceptance criterion`, supporting evidence or assumption, `Priority` (binding, target, optional), and `Verification`; distinguish measured baselines from acceptable targets and avoid inventing unrequested compliance obligations or availability commitments.
+- **Eliminate black boxes with bounded observability:** Prefer native signals, keep timestamps, units, event names, and correlation IDs consistent across stages, pair throughput with quality, recovery, and avoidable-intervention metrics, and bound telemetry volume, cardinality, retention, and cost without secrets.
+- **Measure performance with comparable baselines:** Distinguish frequently executed runtime paths from frequently edited code, investigate observed slowness on representative workloads, capture comparable baselines before claiming improvements (else label `UNVERIFIED`), and report material regressions alongside gains.
+
+## Reporting Verification Proof
+
+- **Paste exact commands and verbatim results:** Include each command run, exit status, exact pass/fail counts, and final summary lines instead of vague summaries such as "tests pass."
+- **Report skipped or unavailable checks honestly:** If a tool is missing or a suite is intentionally left to continuous integration, state the exact omission and reason without claiming full coverage.

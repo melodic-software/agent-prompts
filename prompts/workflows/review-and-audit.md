@@ -1,6 +1,6 @@
 # Adversarial Review and Closed-Set Audit
 
-Run when reviewing a diff, branch, pull request, or specification adversarially, or when running a structured read-only audit across a catalog of files. Make zero file mutations during this workflow.
+Run when reviewing a diff, branch, change, pull request, or specification adversarially, or when running a structured read-only audit across a catalog of files. Make zero file mutations during this workflow.
 
 ## Step 1: Establish Scope and Baseline
 
@@ -12,11 +12,11 @@ Run when reviewing a diff, branch, pull request, or specification adversarially,
 
 Inspect the change for concrete, high-impact defects rather than stylistic preferences:
 
-- **Correctness and edge cases:** Off-by-one boundaries, zero/empty/unset inputs, clock or rollover boundaries (`reset == now`), error propagation, and partial-failure handling.
-- **Fail-open and trust boundaries:** Missing authorization checks, unsafe defaults on parse/network error, input-injection paths, secret exposure, and bypassed validation.
+- **Correctness and edge cases:** Off-by-one boundaries, zero/empty/unset inputs, boundary timestamps, error propagation, and partial-failure handling.
+- **Fail-open and trust boundaries:** Missing authorization checks, unsafe defaults on parse or network error, input-injection paths, secret exposure, and bypassed validation.
 - **Downstream compatibility:** Broken callers, schema drift, changed exit codes, or un-updated sibling implementations across runtimes.
 - **Test authenticity:** Verify tests execute the actual changed production path and would fail if the fix were reverted; flag duplicated logic or mocks that hide real failures.
-- **Closed-set and acyclic hygiene (for catalog/link audits):** Flag values outside the allowed set, broken references, self-links, and bidirectional or multi-hop cycles (`A -> B -> A`), while preserving already-correct entries untouched.
+- **Closed-set and acyclic hygiene (for catalog or link audits):** Flag values outside the allowed set, broken references, self-links, and reference cycles while preserving already-correct entries untouched.
 
 ## Step 3: Report Real Defects Only
 
@@ -25,10 +25,9 @@ Inspect the change for concrete, high-impact defects rather than stylistic prefe
    - Concrete failure scenario and downstream impact.
    - Minimal remediation direction.
 2. When no genuine defects exist, state `no defects` explicitly and stop; avoid inventing nitpicks to look thorough.
-3. For batch audits, output the exact requested schema and tally rows, note any unreadable paths explicitly, and separate verified proof from `judgment`.
-4. Done when: every finding is backed by `path:line` proof and zero unverified speculation remains.
+3. For batch audits, output the exact requested schema and tally rows, note any unreadable paths explicitly, and separate verified proof from engineering judgment.
 
 ## Step 4: Re-Verify Reworked Rounds
 
 1. After fixes are applied for a prior review round, inspect the new diff with fresh skepticism.
-2. Verify each prior finding has a matching regression test and check specifically for newly introduced rollover, boundary, or regression bugs before clearing the review.
+2. Verify each prior finding has a matching regression test and check specifically for newly introduced boundary, rollover, or regression bugs before clearing the review.

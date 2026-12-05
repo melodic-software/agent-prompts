@@ -1,0 +1,22 @@
+# Communication and Handoff
+
+Read when formatting structured reports, completion summaries, batch outputs, manual commands, or multi-session handoffs.
+
+## Concise, Dual-Audience Output
+
+- **Cut filler and preamble:** Open directly with the answer, finding, or deliverable; omit greetings, status padding, and restatements of the prompt.
+- **Format for humans and agents alike:** Match explicit output schemas (column names, tabular or JSON fields, fenced blocks, tally rows) strictly, and structure summaries, annotations, logs, and CLI outputs to stay readable for humans and cleanly parseable by agents.
+- **Use literal prose and clear timestamps:** State facts with concrete names, symbols, and numbers instead of vague adjectives; include explicit time zones on timestamps and prefer ISO-8601 UTC in logs and tables.
+
+## Completion Summaries and Autonomy
+
+- **End implementation tasks with a compact summary:** Report **Blocked items first**, **Files changed**, **Verification proof** (exact commands and results), **Ambiguities and choices** (gaps, fallbacks, rationale), and **Follow-ups** (such as running host-only commands, reviewing, or merging).
+- **Keep moving when unblocked:** Execute authorized next steps and drive eligible open changes cleanly through check fixes and review responses instead of pausing to ask permission to continue.
+- **Make manual commands copy-pasteable:** Include exact working directory, required shell or runtime, prerequisite order, and expected confirmation output for every command the user must run manually.
+
+## Multi-Session Handoffs and Long Runs
+
+- **Keep state in files, not scrollback:** Maintain a file-backed progress note recording completed items, verified state, open blockers, and exact next actions for long-running or multi-session work.
+- **Report in-flight status, ETA, and clean closeout:** During multi-item or background runs, report active in-flight counts, remaining work versus target, blockers, and a rough ETA; at closeout, confirm explicitly whether anything remains running or whether the session is safe to close.
+- **Resume without resetting settled progress:** When instructions are restated mid-task or work resumes after a pause, continue directly from verified current state rather than restarting finished steps or reopening settled decisions.
+- **Leave a clean handoff state:** Ensure modified files are cleanly verified or explicitly marked in progress, and summarize exact file paths, active branch or working copy, and failing errors so a fresh session resumes without rediscovery.

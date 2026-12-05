@@ -5,7 +5,7 @@ Run periodically or after major sessions to turn recurring user corrections, exp
 ## Step 1: Extract and De-Identify Raw Prompts
 
 1. Gather user prompts, multi-turn corrections, interview answers, and review feedback from recent session transcripts into a scratch extract outside the prompt pack.
-2. Separate genuine work sessions from synthetic smoke tests or routing probes so probe volume does not skew recurrence counts.
+2. Exclude synthetic test runs from recurrence counts so probe volume does not skew signal frequency.
 3. Strip all personal names, usernames, organization names, repository names, AI vendor or model names, and host paths, mapping each concrete term to a strictly generic concept.
 4. Done when: every extracted prompt is accounted for, deduplicated by exact text, and free of identifying or vendor-specific literals.
 
@@ -21,17 +21,13 @@ Run periodically or after major sessions to turn recurring user corrections, exp
 Apply this placement ladder in order, stopping at the first layer that solves the problem:
 
 1. **Deterministic mechanism (outside prose):** Code design, static analyzer, formatter, hook, or automated test when a machine can decide the rule.
-2. **Existing module or workflow:** Add or refine one concise bullet inside the single owning module or workflow file.
-3. **New on-demand module or workflow:** Create a new spoke only when a coherent, recurring concern does not fit an existing file, and add one trigger-first row in the root `Read when` table.
+2. **Existing reference or workflow:** Add or refine one concise bullet inside the single owning file.
+3. **New on-demand reference or workflow:** Create a new spoke only when a coherent, recurring concern does not fit an existing file, and add one trigger-first row in the root `Read when` table.
 4. **Root prompt:** Promote to the always-loaded root only if the rule applies to virtually every session and its removal causes repeatable mistakes.
 
-## Step 4: Prune, De-Conflict, and Verify Budgets
+## Step 4: Prune, De-Conflict, and Verify
 
-1. Check for overlaps or contradictions across every file in the pack; consolidate duplicates into one canonical owner and delete stale or redundant lines.
+1. Consolidate overlaps or contradictions into one canonical owner and delete stale or redundant lines.
 2. Re-test older guardrails after model upgrades and remove rules that current models follow reliably without prompting.
-3. Verify every structural invariant before committing:
-   - Root prompt stays within 70–120 lines (strictly under 150 lines).
-   - Every module and workflow is directly linked in one hop from the root table (zero orphan spokes, zero broken links, zero required spoke-to-spoke chains).
-   - Any file over 100 lines includes a Markdown table of contents with at least three `](#` links in its first 40 lines.
-   - Zero vendor, tool, organization, user, repository, or host-path leaks in core files (and zero cross-vendor or private/host-path leaks in optional `adapters/`), with zero all-caps emphasis markers anywhere in `prompts/`.
-4. Done when: link checks, leak checks, line-count checks, and contradiction checks all pass with zero defects.
+3. Verify every structural invariant before committing: one-hop routing (zero orphans, zero broken links, zero spoke-to-spoke chains), root and spoke size budgets (with a table of contents for any long spoke), zero vendor/private/host-path leaks in core files, and zero all-caps emphasis markers.
+4. Done when: link, leak, size, and contradiction checks all pass with zero defects.
