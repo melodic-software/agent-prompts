@@ -11,7 +11,7 @@ Human catalog of optional, single-runtime adapter files for the operating prompt
 
 ## Enabling an Adapter
 
-1. **Remote paste:** Under `## Loading` in `prompts/ROOT.md`, set **Prompts base** (`<PROMPTS_BASE_URL>`) to the hosted `prompts/` URL and **Harness adapter** (`<HARNESS_ADAPTER>`) to `<REPO_BASE_URL>/adapters/<slug>.md` (or leave it unset for portable mode).
+1. **Remote paste:** Include the raw adapter URL in the compact remote-fetch opener, or under `## Loading` in `prompts/ROOT.md` set **Prompts base** (`<PROMPTS_BASE_URL>`) to the hosted `prompts/` URL and **Harness adapter** (`<HARNESS_ADAPTER>`) to the raw adapter URL (for example, `https://<raw-host>/<owner>/<repo>/<ref>/adapters/<slug>.md`; leave unset for portable mode).
 2. **Local mount:** Attach `prompts/ROOT.md` plus the matching `adapters/<slug>.md` in your runtime's instruction configuration, or copy `prompts/` alone without `adapters/` for portable mode.
 
 ## Dynamic Discovery Contract
@@ -27,4 +27,4 @@ Copy [_template.md](_template.md) to `<slug>.md` (lowercase hyphenated filename)
 - **Evergreen discovery only:** Use dynamic environment discovery and link only verified official upstream docs; omit hardcoded slash commands, tool names, skill names, and plugin lists that drift across releases.
 - **Invariant safety:** Operate at precedence rank 3—yield to repository-local instructions and never weaken `ROOT.md` safety, truthfulness, or write-fence invariants.
 - **Strict isolation:** Name only the target harness family (zero cross-vendor mentions), include zero `.md` links (`chains = 0`), and exclude personal, organization, repository, operating-system, and host-path literals.
-- **Lean size and prose:** Target 14–22 lines (strictly under 100 lines without a table of contents) and omit all-caps emphasis markers.
+- **Lean size and prose:** Target 12–22 lines (validator notice above 100 lines; strictly under 100 lines without a table of contents) and omit all-caps emphasis markers.

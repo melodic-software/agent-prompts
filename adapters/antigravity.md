@@ -11,7 +11,3 @@ Optional session-start binding for `antigravity` (precedence rank 3: yields to r
 ## Canonical Upstream Documentation
 
 - Verify current Antigravity features, runtime modes, sandboxing, tools, and configuration directly from [Antigravity Documentation Index](https://antigravity.google/llms.txt) rather than relying on memorized behavior.
-
-## Attachment
-
-- Attach `prompts/ROOT.md` and `adapters/antigravity.md` in your Antigravity instruction configuration, or set **Harness adapter** under `## Loading` in `ROOT.md`.

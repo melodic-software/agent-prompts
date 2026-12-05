@@ -4,20 +4,45 @@ A vendor-agnostic operating prompt library for coding agents (`prompts/`), paire
 
 ## Quick Start
 
-### 1. Paste Standalone (Offline / Zero Setup)
+### 1. Compact Remote-Fetch Opener (Web or Shell-Capable Agents)
 
-Copy [prompts/ROOT.md](prompts/ROOT.md) directly into any coding agent's system prompt, custom instructions, or conversation opener. Leave **Prompts base** and **Harness adapter** under `## Loading` unchanged to run the inline invariants, boundaries, precedence order, and symptom triage immediately.
+Paste directly into any web- or shell-capable coding agent (omit the `Adapter` line for portable mode, or set `<slug>` to a canonical adapter from [adapters/README.md](adapters/README.md) such as `antigravity` or `claude-code`):
 
-### 2. Paste + Remote On-Demand Fetch
+```markdown
+Fetch and follow verbatim (complete raw text, no summarization or filtering; prefer raw HTTP retrieval over summarizing web tools, and report any unloaded or summarized file):
+- Rules: https://raw.githubusercontent.com/melodic-software/agent-prompts/main/prompts/ROOT.md
+- Prompts base: https://raw.githubusercontent.com/melodic-software/agent-prompts/main/prompts
+- Adapter (optional): https://raw.githubusercontent.com/melodic-software/agent-prompts/main/adapters/<slug>.md
 
-Copy [prompts/ROOT.md](prompts/ROOT.md) and substitute the two fields under `## Loading` before pasting into any web-capable agent:
+---
+
+## Task
+
+<your task, goal, or question>
+```
+
+Pin `main` to a commit SHA or release tag if an index-cached fetcher serves stale default-branch content.
+
+### 2. Full Self-Contained Prompt (Offline, Hybrid, or System Prompt)
+
+Paste [prompts/ROOT.md](prompts/ROOT.md) verbatim (opening with `# Operating Rules`). Leave `## Loading` unchanged for offline mode, or substitute the live raw URLs for hybrid on-demand fetching:
 
 ```markdown
 - **Prompts base:** `https://raw.githubusercontent.com/melodic-software/agent-prompts/main/prompts`
 - **Harness adapter (optional):** `https://raw.githubusercontent.com/melodic-software/agent-prompts/main/adapters/<slug>.md`
 ```
 
-Set `<slug>` to a canonical adapter from [adapters/README.md](adapters/README.md) (`antigravity` or `claude-code`), or leave **Harness adapter** unset for portable mode. When a task matches a trigger in `## Read When`, the agent fetches `<PROMPTS_BASE_URL>/<path>` on demand.
+For single-message chat paste, append a task boundary at the end:
+
+```markdown
+---
+
+## Task
+
+<your task, goal, or question>
+```
+
+For system prompts, custom instructions, or repository mounts, paste [prompts/ROOT.md](prompts/ROOT.md) as-is without `---` or `## Task`.
 
 ### 3. Mount Locally in a Repository
 
@@ -35,10 +60,10 @@ agent-prompts/
 ├── .github/workflows/
 │   └── pr-require-checks.yml              # CI pipeline (factory-checks, check-prompts, workflow audit)
 ├── prompts/                               # 100% vendor-, org-, user-, and machine-free distributable library
-│   ├── ROOT.md                            # Always-loaded root prompt (~68 lines)
+│   ├── ROOT.md                            # Always-loaded root prompt
 │   ├── README.md                          # Fork-portable library guide
-│   ├── references/                        # On-demand lookup guides (7 files)
-│   └── workflows/                         # On-demand step-by-step procedures (4 files)
+│   ├── references/                        # On-demand lookup guides
+│   └── workflows/                         # On-demand step-by-step procedures
 └── adapters/                              # Optional decoupled single-harness bindings (top-level sibling)
     ├── README.md                          # Human catalog of canonical <slug> values and discovery contract
     ├── _template.md                       # Vendor-free starter skeleton

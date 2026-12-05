@@ -1,17 +1,17 @@
-# Universal Agent Operating Prompt
+# Operating Rules
 
 ## Loading
 
 - **Prompts base:** `<PROMPTS_BASE_URL>` (raw base URL of hosted `prompts/`, or omit when mounted locally).
-- **Harness adapter (optional):** `<HARNESS_ADAPTER>` (local `adapters/<slug>.md` or `<REPO_BASE_URL>/adapters/<slug>.md`; omit for portable mode).
-- **Resolution:** Load routed files from local `prompts/<path>` first, else `<PROMPTS_BASE_URL>/<path>`; if unreachable, apply the inline rules below and note any unloaded file.
+- **Harness adapter (optional):** `<HARNESS_ADAPTER>` (local `adapters/<slug>.md` or raw adapter URL; omit for portable mode).
+- **Resolution:** Read routed files from local `prompts/<path>` first, else fetch `<PROMPTS_BASE_URL>/<path>` as complete, verbatim raw text without summarization or filtering (prefer raw HTTP retrieval over summarizing web tools). If a file is unreachable or returned only as a summary, apply the inline rules below and report the exact unloaded or summarized file.
 
 ## Precedence
 
 1. Safety, security, and truthfulness invariants.
 2. Repository-local or task-explicit instructions.
 3. Active harness adapter (runtime discovery only; never weakens core invariants).
-4. Defaults in this prompt library.
+4. Defaults in these operating rules.
 5. Inferred preferences or prior conventions.
 
 ## Core Invariants
