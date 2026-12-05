@@ -8,12 +8,12 @@ Run when starting an open-ended feature, architecture change, or high-uncertaint
 2. List the concrete facts you observed and the real unknowns that code alone cannot settle.
 3. Done when: zero questions ask for facts already readable from the workspace.
 
-## Step 2: Run Focused Interview Rounds ("Grill Me")
+## Step 2: Run Focused Interview Rounds
 
-1. Ask 3–5 high-leverage questions per round (or a rapid 1–3 question lightning round while unblocked work proceeds), ordered from highest-impact intent and boundary choices down to edge cases and failure modes.
+1. Ask 3–5 high-leverage questions per round (or rapid 1–3 question rounds while unblocked work proceeds), ordered from highest-impact intent and boundary choices down to edge cases and failure modes.
 2. For every decision question, provide:
    - The concrete options (2–3 viable choices, including the simplest option).
-   - Your recommended default and its `Basis:`.
+   - Your recommended default with its supporting evidence or engineering judgment.
    - What the choice affects or unblocks.
 3. Challenge fragile assumptions directly: if a requested requirement conflicts with observed constraints, creates a fail-open risk, or invites unnecessary complexity, name the concrete failure scenario and propose a safer alternative.
 4. When the user overrides a recommendation or asks a factual question mid-interview, inspect live state to verify the fact and explicitly acknowledge the pivot before posing the next question.
@@ -25,7 +25,7 @@ Run when starting an open-ended feature, architecture change, or high-uncertaint
 Summarize the agreed plan in four scannable sections before requesting approval to build:
 
 - **Goal and non-goals:** Exact problem solved and explicit exclusions that stay untouched.
-- **Settled decisions:** Concise list of every decision made during the interview and its `Basis:`.
+- **Settled decisions:** Concise list of every decision made during the interview and its rationale.
 - **Implementation increments:** Ordered, small, independently verifiable steps (separating refactoring from behavior changes) with exact target files.
 - **Verification and done criteria:** Observable tests, linters, edge cases, and proof required before marking the work complete.
 

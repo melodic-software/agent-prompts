@@ -1,21 +1,24 @@
 #!/usr/bin/env bash
-# Validate progressive-disclosure structure, size budgets, prose rules, and isolation for prompts/.
+# Validate progressive-disclosure structure, size budgets, prose rules, and isolation for prompts/ and optional sibling adapters/.
 set -euo pipefail
 
 usage() {
   cat <<'USAGE'
-Usage: check-prompts.sh [pack-dir] [--deny-file <path>]
+Usage: check-prompts.sh [pack-dir] [--adapters-dir <path>] [--deny-file <path>]
 
-Validate a progressive-disclosure prompt pack directory (default: prompts):
+Validate a progressive-disclosure prompt pack directory (default: prompts) and its
+optional top-level sibling adapters directory (auto-discovered at <parent>/adapters):
   1. All relative Markdown and backticked .md pointers resolve (unresolved = 0).
-  2. Core spokes (modules/, workflows/) are linked in 1 hop from ROOT.md (orphans = 0, chains = 0).
-     Optional harness adapters (adapters/<slug>.md) use lowercase hyphenated filenames, have
-     chains = 0, are cataloged in adapters/README.md, and pair with `adapters/<slug>.md` in ROOT.md.
-  3. ROOT.md <= 150 lines (notice > 120); spokes and adapters <= 500 lines and have >= 3 TOC
+  2. Core spokes (references/, workflows/) are linked in 1 hop from ROOT.md (orphans = 0,
+     chains = 0); prompts/ contains no nested adapters/ directory.
+  3. Optional harness adapters (adapters/<slug>.md) use lowercase hyphenated filenames,
+     have chains = 0, are cataloged in adapters/README.md, and pair with `adapters/<slug>.md`
+     in ROOT.md.
+  4. ROOT.md <= 150 lines (notice > 120); spokes and adapters <= 500 lines and have >= 3 TOC
      anchor links in the first 40 lines whenever > 100 lines.
-  4. Zero all-caps shouting markers (IMPORTANT, MUST, NEVER, CRITICAL, ALWAYS).
-  5. Core files (ROOT.md, README.md, modules/, workflows/, adapters/_template.md) contain zero
-     vendor/tool/model tokens; adapters/<slug>.md allows only its own vendor group (zero
+  5. Zero all-caps shouting markers (IMPORTANT, MUST, NEVER, CRITICAL, ALWAYS).
+  6. Core files (all files under prompts/ plus adapters/_template.md) contain zero vendor,
+     tool, or model tokens; adapters/<slug>.md allows only its own vendor group (zero
      cross-vendor bleed); all files contain zero host paths and zero --deny-file matches.
 
 Exit: 0 on pass, 1 on validation failure, 2 on usage error.
@@ -23,6 +26,8 @@ USAGE
 }
 
 PACK_DIR="prompts"
+ADAPTERS_DIR=""
+ADAPTERS_EXPLICIT=0
 DENY_FILE="${CHECK_PROMPTS_DENY_FILE:-}"
 PACK_SET=0
 
@@ -31,6 +36,15 @@ while [[ $# -gt 0 ]]; do
     -h | --help)
       usage
       exit 0
+      ;;
+    --adapters-dir)
+      if [[ $# -lt 2 ]]; then
+        echo "check-prompts.sh: --adapters-dir requires a path" >&2
+        exit 2
+      fi
+      ADAPTERS_DIR="$2"
+      ADAPTERS_EXPLICIT=1
+      shift 2
       ;;
     --deny-file)
       if [[ $# -lt 2 ]]; then
@@ -66,6 +80,24 @@ ROOT_FILE="$PACK_DIR/ROOT.md"
 if [[ ! -f "$ROOT_FILE" ]]; then
   echo "check-prompts.sh: missing root prompt: $ROOT_FILE" >&2
   exit 1
+fi
+
+if [[ "$ADAPTERS_EXPLICIT" -eq 1 ]]; then
+  ADAPTERS_DIR="${ADAPTERS_DIR%/}"
+  if [[ ! -d "$ADAPTERS_DIR" ]]; then
+    echo "check-prompts.sh: adapters directory not found: $ADAPTERS_DIR" >&2
+    exit 2
+  fi
+else
+  pack_parent="$(dirname "$PACK_DIR")"
+  if [[ "$pack_parent" == "." ]]; then
+    sibling_adapters="adapters"
+  else
+    sibling_adapters="$pack_parent/adapters"
+  fi
+  if [[ -d "$sibling_adapters" ]]; then
+    ADAPTERS_DIR="$sibling_adapters"
+  fi
 fi
 
 if [[ -n "$DENY_FILE" && ! -f "$DENY_FILE" ]]; then
@@ -143,9 +175,10 @@ extract_backtick_md_paths() {
     done
 }
 
-mapfile -t ALL_MD < <(
-  find "$PACK_DIR" -type f -name '*.md' | LC_ALL=C sort | while IFS= read -r f; do
-    rel="${f#"$PACK_DIR"/}"
+collect_md_files() {
+  local base_dir="$1" f rel
+  find "$base_dir" -type f -name '*.md' | LC_ALL=C sort | while IFS= read -r f; do
+    rel="${f#"$base_dir"/}"
     case "$rel" in
       node_modules/* | */node_modules/* | .git/* | */.git/* | vendor/* | */vendor/* | CHANGELOG.md | */CHANGELOG.md)
         continue
@@ -153,32 +186,62 @@ mapfile -t ALL_MD < <(
       *) printf '%s\n' "$f" ;;
     esac
   done
-)
+}
 
-# 1. Pointer resolution across all pack Markdown files
+mapfile -t PACK_MD < <(collect_md_files "$PACK_DIR")
+ADAPTER_MD=()
+if [[ -n "$ADAPTERS_DIR" ]]; then
+  mapfile -t ADAPTER_MD < <(collect_md_files "$ADAPTERS_DIR")
+fi
+
+ALL_MD=("${PACK_MD[@]}" "${ADAPTER_MD[@]}")
+
+# Disallow legacy adapters/ nested inside the vendor-free prompt pack.
+if [[ -d "$PACK_DIR/adapters" ]]; then
+  fail "legacy nested adapters directory not permitted inside $PACK_DIR (move to sibling adapters/)"
+fi
+
+# 1. Pointer resolution across pack and optional adapter Markdown files
 pointers=0
 unresolved=0
-for f in "${ALL_MD[@]}"; do
+
+check_pointers_in_file() {
+  local f="$1" base_root="$2" allow_repo_root="$3" dir ln target key
   dir="$(dirname "$f")"
-  declare -A seen_ptr=()
+  local -A seen_ptr=()
   while IFS=$'\t' read -r ln target; do
     [[ -z "${target:-}" ]] && continue
     key="${ln}:${target}"
     [[ -n "${seen_ptr[$key]:-}" ]] && continue
     seen_ptr[$key]=1
     pointers=$((pointers + 1))
-    if [[ ! -f "$dir/$target" && ! -f "$PACK_DIR/$target" ]]; then
-      unresolved=$((unresolved + 1))
-      fail "unresolved pointer $f:$ln -> $target"
+    if [[ -f "$dir/$target" || -f "$base_root/$target" ]]; then
+      continue
     fi
+    if [[ -n "$allow_repo_root" && -f "$allow_repo_root/$target" ]]; then
+      continue
+    fi
+    unresolved=$((unresolved + 1))
+    fail "unresolved pointer $f:$ln -> $target"
   done < <(
     extract_md_links "$f"
     extract_backtick_md_paths "$f"
   )
-  unset seen_ptr
+}
+
+for f in "${PACK_MD[@]}"; do
+  check_pointers_in_file "$f" "$PACK_DIR" ""
 done
 
-# 2. Role-partitioned hub-and-spoke and adapter catalog checks (orphans = 0, chains = 0)
+repo_root=""
+if [[ -n "$ADAPTERS_DIR" ]]; then
+  repo_root="$(dirname "$ADAPTERS_DIR")"
+  for f in "${ADAPTER_MD[@]}"; do
+    check_pointers_in_file "$f" "$ADAPTERS_DIR" "$repo_root"
+  done
+fi
+
+# 2. Core hub-and-spoke checks (orphans = 0, chains = 0)
 declare -A root_targets=()
 while IFS=$'\t' read -r _ln target; do
   [[ -z "${target:-}" ]] && continue
@@ -188,77 +251,80 @@ while IFS=$'\t' read -r _ln target; do
   fi
 done < <(extract_md_links "$ROOT_FILE")
 
-ADAPTERS_README="$PACK_DIR/adapters/README.md"
-declare -A adapter_catalog_targets=()
-if [[ -f "$ADAPTERS_README" ]]; then
-  while IFS=$'\t' read -r _ln target; do
-    [[ -z "${target:-}" ]] && continue
-    norm="$(normalize_path "$PACK_DIR/adapters/$target")"
-    if [[ -n "$norm" && -f "$norm" ]]; then
-      adapter_catalog_targets[$norm]=1
-    fi
-  done < <(extract_md_links "$ADAPTERS_README")
-fi
-
 orphans=0
 chains=0
-adapters=0
-for f in "${ALL_MD[@]}"; do
+for f in "${PACK_MD[@]}"; do
   rel="${f#"$PACK_DIR"/}"
   [[ "$rel" == */* ]] || continue
   norm="$(normalize_path "$f")"
-
-  case "$rel" in
-    adapters/README.md)
-      continue
-      ;;
-    adapters/_template.md)
-      while IFS=$'\t' read -r ln target; do
-        [[ -z "${target:-}" ]] && continue
-        chains=$((chains + 1))
-        fail "spoke-to-spoke link in $f:$ln -> $target"
-      done < <(extract_md_links "$f")
-      ;;
-    adapters/*)
-      if [[ "$rel" == adapters/*/* ]]; then
-        fail "nested adapter path not permitted (expected adapters/<slug>.md): $f"
-        continue
-      fi
-      base="${rel#adapters/}"
-      if [[ ! "$base" =~ ^[a-z0-9]+(-[a-z0-9]+)*\.md$ ]]; then
-        fail "invalid adapter filename (expected lowercase hyphenated <slug>.md): $f"
-      fi
-      adapters=$((adapters + 1))
-      if [[ -f "$ADAPTERS_README" && -z "${adapter_catalog_targets[$norm]:-}" ]]; then
-        fail "adapter not cataloged in $ADAPTERS_README: $f"
-      fi
-      while IFS=$'\t' read -r ln target; do
-        [[ -z "${target:-}" ]] && continue
-        chains=$((chains + 1))
-        fail "cross-file Markdown link in adapter $f:$ln -> $target"
-      done < <(extract_md_links "$f")
-      ;;
-    *)
-      if [[ -z "${root_targets[$norm]:-}" ]]; then
-        orphans=$((orphans + 1))
-        fail "orphan spoke not linked directly from $ROOT_FILE: $f"
-      fi
-      while IFS=$'\t' read -r ln target; do
-        [[ -z "${target:-}" ]] && continue
-        chains=$((chains + 1))
-        fail "spoke-to-spoke link in $f:$ln -> $target"
-      done < <(extract_md_links "$f")
-      ;;
-  esac
+  if [[ -z "${root_targets[$norm]:-}" ]]; then
+    orphans=$((orphans + 1))
+    fail "orphan spoke not linked directly from $ROOT_FILE: $f"
+  fi
+  while IFS=$'\t' read -r ln target; do
+    [[ -z "${target:-}" ]] && continue
+    chains=$((chains + 1))
+    fail "spoke-to-spoke link in $f:$ln -> $target"
+  done < <(extract_md_links "$f")
 done
 
-if ((adapters > 0)); then
-  if [[ ! -f "$ADAPTERS_README" ]]; then
-    fail "missing adapter catalog: $ADAPTERS_README"
+# 3. Optional top-level adapters/ catalog, naming, and chain checks
+adapters=0
+if [[ -n "$ADAPTERS_DIR" ]]; then
+  ADAPTERS_README="$ADAPTERS_DIR/README.md"
+  declare -A adapter_catalog_targets=()
+  if [[ -f "$ADAPTERS_README" ]]; then
+    while IFS=$'\t' read -r _ln target; do
+      [[ -z "${target:-}" ]] && continue
+      norm="$(normalize_path "$ADAPTERS_DIR/$target")"
+      if [[ -n "$norm" && -f "$norm" ]]; then
+        adapter_catalog_targets[$norm]=1
+      fi
+    done < <(extract_md_links "$ADAPTERS_README")
   fi
-  # shellcheck disable=SC2016  # literal backticks match the documented generic adapter token
-  if ! grep -Fq '`adapters/<slug>.md`' "$ROOT_FILE"; then
-    fail "$ROOT_FILE missing generic adapter loading directive (\`adapters/<slug>.md\`)"
+
+  for f in "${ADAPTER_MD[@]}"; do
+    rel="${f#"$ADAPTERS_DIR"/}"
+    norm="$(normalize_path "$f")"
+    case "$rel" in
+      README.md)
+        continue
+        ;;
+      _template.md)
+        while IFS=$'\t' read -r ln target; do
+          [[ -z "${target:-}" ]] && continue
+          chains=$((chains + 1))
+          fail "cross-file Markdown link in adapter template $f:$ln -> $target"
+        done < <(extract_md_links "$f")
+        ;;
+      */*)
+        fail "nested adapter path not permitted (expected adapters/<slug>.md): $f"
+        ;;
+      *)
+        if [[ ! "$rel" =~ ^[a-z0-9]+(-[a-z0-9]+)*\.md$ ]]; then
+          fail "invalid adapter filename (expected lowercase hyphenated <slug>.md): $f"
+        fi
+        adapters=$((adapters + 1))
+        if [[ -f "$ADAPTERS_README" && -z "${adapter_catalog_targets[$norm]:-}" ]]; then
+          fail "adapter not cataloged in $ADAPTERS_README: $f"
+        fi
+        while IFS=$'\t' read -r ln target; do
+          [[ -z "${target:-}" ]] && continue
+          chains=$((chains + 1))
+          fail "cross-file Markdown link in adapter $f:$ln -> $target"
+        done < <(extract_md_links "$f")
+        ;;
+    esac
+  done
+
+  if ((adapters > 0)); then
+    if [[ ! -f "$ADAPTERS_README" ]]; then
+      fail "missing adapter catalog: $ADAPTERS_README"
+    fi
+    # shellcheck disable=SC2016  # literal backticks match the documented generic adapter token
+    if ! grep -Fq '`adapters/<slug>.md`' "$ROOT_FILE"; then
+      fail "$ROOT_FILE missing generic adapter loading directive (\`adapters/<slug>.md\`)"
+    fi
   fi
 fi
 
@@ -266,7 +332,7 @@ if grep -Fq '](adapters/<slug>.md)' "$ROOT_FILE"; then
   fail "$ROOT_FILE must use backticked \`adapters/<slug>.md\` instead of a Markdown link with <...>"
 fi
 
-# 3. Line caps and spoke/adapter TOC rule
+# 4. Line caps and spoke/adapter TOC rule
 root_lines="$(wc -l <"$ROOT_FILE" | tr -d '[:space:]')"
 if ((root_lines > 150)); then
   fail "$ROOT_FILE exceeds hard 150-line cap ($root_lines lines)"
@@ -274,25 +340,38 @@ elif ((root_lines > 120)); then
   notice "$ROOT_FILE exceeds 120-line target ($root_lines lines; hard cap 150)"
 fi
 
-for f in "${ALL_MD[@]}"; do
-  rel="${f#"$PACK_DIR"/}"
-  [[ "$rel" == */* ]] || continue
+check_length_and_toc() {
+  local f="$1" is_adapter="$2" lines toc_status
   lines="$(wc -l <"$f" | tr -d '[:space:]')"
   if ((lines > 500)); then
-    fail "spoke exceeds 500-line cap: $f ($lines lines)"
+    fail "file exceeds 500-line cap: $f ($lines lines)"
   fi
   if ((lines > 100)); then
-    if [[ "$rel" == adapters/* && "$rel" != "adapters/README.md" && "$rel" != "adapters/_template.md" ]]; then
+    if [[ "$is_adapter" == "yes" ]]; then
       notice "adapter exceeds 100-line lean target: $f ($lines lines)"
     fi
     toc_status="$(has_toc "$f")"
     if [[ "$toc_status" != "yes" ]]; then
-      fail "spoke over 100 lines missing TOC (>=3 anchor links in first 40 lines): $f ($lines lines)"
+      fail "file over 100 lines missing TOC (>=3 anchor links in first 40 lines): $f ($lines lines)"
     fi
   fi
+}
+
+for f in "${PACK_MD[@]}"; do
+  rel="${f#"$PACK_DIR"/}"
+  [[ "$rel" == */* ]] || continue
+  check_length_and_toc "$f" "no"
 done
 
-# 4. Zero all-caps shouting markers
+for f in "${ADAPTER_MD[@]}"; do
+  rel="${f#"$ADAPTERS_DIR"/}"
+  case "$rel" in
+    README.md | _template.md) check_length_and_toc "$f" "no" ;;
+    *) check_length_and_toc "$f" "yes" ;;
+  esac
+done
+
+# 5. Zero all-caps shouting markers
 shouting_re='\b(IMPORTANT|MUST|NEVER|CRITICAL|ALWAYS)\b'
 for f in "${ALL_MD[@]}"; do
   while IFS= read -r hit; do
@@ -301,15 +380,15 @@ for f in "${ALL_MD[@]}"; do
   done < <(grep -n -E "$shouting_re" "$f" 2>/dev/null || true)
 done
 
-# 5. Vendor-group isolation (core zero-leak + self-only adapter isolation) and host-path guard
+# 6. Vendor-group isolation (100% vendor-free prompts/ + self-only adapter isolation) and host-path guard
 declare -A VENDOR_GROUPS=(
-  [antigravity]='antigravity|gemini|google'
-  [claude-code]='claude|anthropic'
+  [antigravity]='antigravity|gemini|google|grill-me'
+  ['claude-code']='claude|anthropic'
   [codex]='codex|openai|chatgpt'
   [cursor]='cursor'
   [windsurf]='windsurf'
   [copilot]='copilot'
-  [host-config]='chezmoi'
+  ['host-config']='chezmoi'
 )
 
 build_vendor_re() {
@@ -331,35 +410,38 @@ all_vendors_re="$(build_vendor_re)"
 # Character-class delimiters avoid matching host-path scanners on this script itself.
 host_path_re='([/](home|Users)[/][A-Za-z0-9._-]+|[A-Za-z]:[\\]Users[\\][A-Za-z0-9._-]+|[/]mnt[/][a-z][/]Users[/])'
 
-for f in "${ALL_MD[@]}"; do
-  rel="${f#"$PACK_DIR"/}"
+for f in "${PACK_MD[@]}"; do
+  while IFS= read -r hit; do
+    [[ -z "$hit" ]] && continue
+    fail "vendor or tool reference in core file $f:$hit"
+  done < <(grep -n -i -E "$all_vendors_re" "$f" 2>/dev/null || true)
+done
+
+for f in "${ADAPTER_MD[@]}"; do
+  rel="${f#"$ADAPTERS_DIR"/}"
   case "$rel" in
-    adapters/README.md)
+    README.md)
       # Human catalog intentionally lists available harness names.
       ;;
-    adapters/_template.md)
+    _template.md)
       while IFS= read -r hit; do
         [[ -z "$hit" ]] && continue
         fail "vendor or tool reference in $f:$hit"
       done < <(grep -n -i -E "$all_vendors_re" "$f" 2>/dev/null || true)
       ;;
-    adapters/*.md)
-      slug="${rel#adapters/}"
-      slug="${slug%.md}"
+    *.md)
+      slug="${rel%.md}"
       other_vendors_re="$(build_vendor_re "$slug")"
       while IFS= read -r hit; do
         [[ -z "$hit" ]] && continue
         fail "cross-vendor reference in adapter $f:$hit"
       done < <(grep -n -i -E "$other_vendors_re" "$f" 2>/dev/null || true)
       ;;
-    *)
-      while IFS= read -r hit; do
-        [[ -z "$hit" ]] && continue
-        fail "vendor or tool reference in $f:$hit"
-      done < <(grep -n -i -E "$all_vendors_re" "$f" 2>/dev/null || true)
-      ;;
+    *) ;;
   esac
+done
 
+for f in "${ALL_MD[@]}"; do
   while IFS= read -r hit; do
     [[ -z "$hit" ]] && continue
     fail "host filesystem path in $f:$hit"

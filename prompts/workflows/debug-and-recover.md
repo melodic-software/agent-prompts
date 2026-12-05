@@ -7,7 +7,7 @@ Run when investigating a bug, failing check, flaky test, or stalled retry loop.
 1. Halt repeated identical retries immediately after a failure repeats.
 2. Read the complete raw error message, exit code, stack trace, or failing assertion directly from tool output or logs.
 3. Confirm the active branch, working directory, runtime version, and read-only or sandbox constraints so environment drift is ruled out first.
-4. Before repeating any side-effecting command or external call, inspect live state to verify whether the prior attempt already took effect so recovery stays idempotent.
+4. Inspect live state before repeating any side-effecting command so recovery stays idempotent.
 5. Done when: the exact failing symptom, command, and environment state are recorded verbatim.
 
 ## Step 2: Reproduce Deterministically
@@ -27,7 +27,6 @@ Run when investigating a bug, failing check, flaky test, or stalled retry loop.
 ## Step 4: Apply Minimal Fix and Prove Recovery
 
 1. Write a failing-first test capturing the concrete failing input or boundary condition (confirm red).
-2. Apply the smallest targeted fix to the proven root cause, preserving unrelated code and formatting.
+2. Apply the minimal fix to the proven root cause.
 3. Run the targeted test, related suite, and project linters; confirm green with verbatim output.
-4. For timing or flake fixes, run the test multiple consecutive times (for example, 5x in a row) and report every run's result.
-5. Done when: the new regression test, existing checks, and repeat-run verification all pass on the final workspace state.
+4. For timing or flake fixes, run the test multiple consecutive times (for example, 5 consecutive passes) and report every run's result.
