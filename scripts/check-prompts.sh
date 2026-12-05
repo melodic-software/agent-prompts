@@ -91,7 +91,7 @@ normalize_path() {
     case "$seg" in
       '' | '.') continue ;;
       '..')
-        ((${#out[@]})) || return 1
+        ((${#out[@]})) || return 0
         out=("${out[@]:0:${#out[@]}-1}")
         ;;
       *) out+=("$seg") ;;
@@ -106,7 +106,11 @@ normalize_path() {
 has_toc() {
   local n
   n="$(head -n 40 "$1" 2>/dev/null | grep -o '](#' | wc -l | tr -d '[:space:]')"
-  [[ "${n:-0}" -ge 3 ]]
+  if ((${n:-0} >= 3)); then
+    printf 'yes'
+  else
+    printf 'no'
+  fi
 }
 
 extract_md_links() {
@@ -178,7 +182,7 @@ done
 declare -A root_targets=()
 while IFS=$'\t' read -r _ln target; do
   [[ -z "${target:-}" ]] && continue
-  norm="$(normalize_path "$PACK_DIR/$target" || true)"
+  norm="$(normalize_path "$PACK_DIR/$target")"
   if [[ -n "$norm" && -f "$norm" ]]; then
     root_targets[$norm]=1
   fi
@@ -189,7 +193,7 @@ declare -A adapter_catalog_targets=()
 if [[ -f "$ADAPTERS_README" ]]; then
   while IFS=$'\t' read -r _ln target; do
     [[ -z "${target:-}" ]] && continue
-    norm="$(normalize_path "$PACK_DIR/adapters/$target" || true)"
+    norm="$(normalize_path "$PACK_DIR/adapters/$target")"
     if [[ -n "$norm" && -f "$norm" ]]; then
       adapter_catalog_targets[$norm]=1
     fi
@@ -281,7 +285,8 @@ for f in "${ALL_MD[@]}"; do
     if [[ "$rel" == adapters/* && "$rel" != "adapters/README.md" && "$rel" != "adapters/_template.md" ]]; then
       notice "adapter exceeds 100-line lean target: $f ($lines lines)"
     fi
-    if ! has_toc "$f"; then
+    toc_status="$(has_toc "$f")"
+    if [[ "$toc_status" != "yes" ]]; then
       fail "spoke over 100 lines missing TOC (>=3 anchor links in first 40 lines): $f ($lines lines)"
     fi
   fi
