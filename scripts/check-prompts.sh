@@ -367,7 +367,8 @@ for f in "${ALL_MD[@]}"; do
 done
 
 if [[ -n "$DENY_FILE" ]]; then
-  while IFS= read -r term; do
+  while IFS= read -r term || [[ -n "$term" ]]; do
+    term="${term%$'\r'}"
     [[ -z "$term" || "$term" == \#* ]] && continue
     for f in "${ALL_MD[@]}"; do
       while IFS= read -r hit; do
