@@ -37,3 +37,9 @@ bash scripts/check-prompts.sh
 bash -n scripts/check-prompts.sh
 shellcheck --rcfile ../standards/.shellcheckrc scripts/check-prompts.sh
 ```
+
+## Code Review Rules
+
+Each line names a rule CI does not enforce; the linked file states it in full.
+
+- Org-wide criteria: [`REVIEW.md`](https://github.com/melodic-software/standards/blob/main/REVIEW.md) in `melodic-software/standards`.
