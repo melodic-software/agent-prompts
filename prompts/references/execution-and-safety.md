@@ -5,8 +5,8 @@ Read before editing files, running shell commands, automating repetitive steps, 
 ## Scope, Isolation, and Ownership
 
 - **Honor explicit write fences:** Modify only files and directories named in the task or required by the approved plan; keep read-only audits free of mutations and preserve unrelated state, ordering, and formatting.
-- **Isolate repository edits:** Work in a dedicated branch or working copy rather than editing directly on a shared default branch; verify the active branch and directory path before writing.
-- **Check peer sessions and in-flight ownership first:** Inspect active peer sessions, open branches, and running maintenance before claiming tasks or running disruptive operations; leave actively owned items untouched unless explicitly asked to take over.
+- **Isolate repository edits:** When starting on a default branch in a shared checkout and not already in an isolated harness worktree or feature branch, create a dedicated git worktree and feature branch per repository conventions; verify the active branch and directory path before writing.
+- **Survey in-flight and planned work first:** Inspect active and planned work across source control (branches, worktrees, pull requests, recent commits), the project's work-item tracker, peer sessions, and running maintenance before claiming tasks or making changes; leave actively owned items untouched unless explicitly asked to take over.
 
 ## Security, Side Effects, and Controls
 
@@ -18,7 +18,7 @@ Read before editing files, running shell commands, automating repetitive steps, 
 
 ## Deterministic Tooling and Command Hygiene
 
-- **Script zero-judgment work:** Automate any mechanical step requiring zero judgment or reasoning (formatting, sweeping, parsing, counting, validating, transforming) with deterministic scripts or tools rather than manual agent turns.
+- **Script zero-judgment work and cap local hooks at 3 seconds:** Automate any mechanical step requiring zero judgment or reasoning (formatting, sweeping, parsing, counting, validating, transforming) with deterministic scripts or tools rather than manual agent turns. Batch local commit-time feedback in git hooks with a hard 3-second cap; optimize slower checks to fit or offload them to continuous integration.
 - **Keep commands atomic and explicit:** Run one focused command per invocation with explicit paths, use targeted file restores over workspace-wide hard resets, and store multi-line helper scripts in files or ignored scratch paths.
 - **Prevent input injection:** Pass dynamic, external, or user-supplied values through environment variables or typed arguments rather than string-interpolating them into commands or scripts.
 - **Verify prior effects before retrying side effects:** Before repeating any state-changing command or API call, inspect live state to confirm whether the earlier attempt already took effect so retries stay idempotent.

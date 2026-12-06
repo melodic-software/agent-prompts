@@ -13,6 +13,7 @@ Human-facing starter prompts ready to copy and paste into any AI session. Every 
 | [remote-fetch.txt](remote-fetch.txt) | Starting any general task in a web- or shell-capable session without a harness adapter | Compact remote-fetch (portable) |
 | [remote-fetch-with-adapter.txt](remote-fetch-with-adapter.txt) | Starting any general task with a canonical runtime binding from [adapters/README.md](../adapters/README.md) | Compact remote-fetch (with adapter) |
 | [self-contained.txt](self-contained.txt) | Pasting full inline operating rules into offline, restricted-fetch, or hybrid sessions | Full self-contained (`ROOT.md` + task) |
+| [standalone-universal.txt](standalone-universal.txt) | Pasting a zero-dependency, org- and harness-agnostic operating prompt with `Overrides` + `Task` slots (or empty `Task` for a fresh-session repo audit) | Standalone universal (no external fetch) |
 | [requirements-interview.txt](requirements-interview.txt) | Running a structured multi-round requirements interview and read-only plan before coding | Focused remote-fetch (workflow) |
 | [architecture-and-design.txt](architecture-and-design.txt) | Comparing architectural options, defining boundaries, or planning structural refactors | Focused remote-fetch (reference) |
 | [debug-and-recover.txt](debug-and-recover.txt) | Investigating a bug, failing check, flaky test, or stalled retry loop | Focused remote-fetch (workflow) |

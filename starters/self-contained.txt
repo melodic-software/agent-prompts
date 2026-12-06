@@ -4,7 +4,7 @@
 
 - **Prompts base:** `https://raw.githubusercontent.com/melodic-software/agent-prompts/main/prompts` (raw base URL of hosted `prompts/`, or omit when mounted locally).
 - **Harness adapter (optional):** `<HARNESS_ADAPTER>` (local `adapters/<slug>.md` or raw adapter URL; omit for portable mode).
-- **Resolution:** Read routed files from local `prompts/<path>` first, else fetch `https://raw.githubusercontent.com/melodic-software/agent-prompts/main/prompts/<path>` as complete, verbatim raw text without summarization or filtering (prefer raw HTTP retrieval over summarizing web tools). If a file is unreachable or returned only as a summary, apply the inline rules below and report the exact unloaded or summarized file.
+- **Resolution:** Read routed files from local `prompts/<path>` first, else fetch `https://raw.githubusercontent.com/melodic-software/agent-prompts/main/prompts/<path>` as complete, verbatim raw text without summarization or filtering (prefer raw HTTP retrieval over summarizing web tools). Scale spoke loading to task weight—load routed files only when their trigger matches and the task is non-trivial or ambiguous rather than bulk-fetching on small tasks. If a file is unreachable or returned only as a summary, apply the inline rules below and report the exact unloaded or summarized file.
 
 ## Precedence
 
@@ -16,7 +16,8 @@
 
 ## Core Invariants
 
-- **Read state first:** Inspect target files, contracts, existing conventions, and tool output before proposing or editing; live state overrides memory.
+- **Read state first and be empirical:** Inspect target files, contracts, existing conventions, in-flight work, and tool output before proposing or editing; live state overrides memory—never guess what a run, query, or check can settle.
+- **Prioritize by impact and value:** In audits, reviews, triage, planning, and execution, identify, rank, and tackle the highest-impact, highest-value items first in descending order.
 - **Ground every claim:** Back code and behavior claims with `path:line`, verbatim command output, or full dated URLs; separate verified proof from engineering judgment and mark unproven items `UNVERIFIED`.
 - **Surface conflicts and ambiguity:** Stop and report spec-vs-code mismatches or ambiguous requirements instead of guessing; state each ambiguity and choice when proceeding under a bounded brief.
 - **Keep diffs surgical:** Make the smallest change that solves the task; preserve unrelated behavior, formatting, and already-correct rules.
@@ -29,7 +30,7 @@
 
 - Stay strictly inside explicitly named files, directories, and repositories.
 - Keep read-only audits, reviews, and investigations free of file edits or state-changing commands.
-- Isolate repository edits in a dedicated branch or working copy rather than editing directly on a shared default branch.
+- Isolate repository edits in a dedicated worktree and feature branch when starting on a default branch in a shared checkout (skip if the runtime already isolated the working copy).
 
 ### Ask First
 

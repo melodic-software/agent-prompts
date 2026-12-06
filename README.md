@@ -8,7 +8,7 @@ A vendor-agnostic operating prompt library for coding agents (`prompts/`), paire
 
 Browse [starters/README.md](starters/README.md) for plain `.txt` starters you can copy with one click and submit directly to any AI session:
 
-- **Universal anytime starters:** [starters/remote-fetch.txt](starters/remote-fetch.txt) (portable), [starters/remote-fetch-with-adapter.txt](starters/remote-fetch-with-adapter.txt) (with a canonical `<slug>` from [adapters/README.md](adapters/README.md)), and [starters/self-contained.txt](starters/self-contained.txt) (full inline `ROOT.md` + task boundary for offline or hybrid sessions).
+- **Universal anytime starters:** [starters/remote-fetch.txt](starters/remote-fetch.txt) (portable), [starters/remote-fetch-with-adapter.txt](starters/remote-fetch-with-adapter.txt) (with a canonical `<slug>` from [adapters/README.md](adapters/README.md)), [starters/self-contained.txt](starters/self-contained.txt) (full inline `ROOT.md` + task boundary for offline or hybrid sessions), and [starters/standalone-universal.txt](starters/standalone-universal.txt) (zero-dependency, org- and harness-agnostic standalone prompt with `Overrides` + `Task` footer).
 - **Focused workflow and reference starters:** Pre-routed remote-fetch openers for [requirements interviews](starters/requirements-interview.txt), [architecture and design](starters/architecture-and-design.txt), [debugging and recovery](starters/debug-and-recover.txt), [adversarial review and audit](starters/review-and-audit.txt), and [transcript mining and curation](starters/mine-and-curate-prompts.txt).
 
 Pin `main` to a commit SHA or release tag if an index-cached fetcher serves stale default-branch content. For system prompts or custom instructions, paste [prompts/ROOT.md](prompts/ROOT.md) directly without `---` or `## Task`.
@@ -33,6 +33,7 @@ agent-prompts/
 │   ├── remote-fetch.txt                   # Compact portable remote-fetch starter
 │   ├── remote-fetch-with-adapter.txt      # Compact remote-fetch starter with optional adapter line
 │   ├── self-contained.txt                 # Full inline ROOT.md + task boundary (offline/hybrid)
+│   ├── standalone-universal.txt           # Zero-dependency org/harness-agnostic prompt with Overrides + Task
 │   ├── requirements-interview.txt         # Focused starter: requirements interview and read-only plan
 │   ├── architecture-and-design.txt        # Focused starter: architecture and design analysis
 │   ├── debug-and-recover.txt              # Focused starter: debugging and loop recovery
