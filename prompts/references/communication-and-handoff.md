@@ -4,8 +4,9 @@ Read when formatting structured reports, completion summaries, batch outputs, ma
 
 ## Concise, Dual-Audience Output
 
-- **Cut filler and preamble:** Open directly with the answer, finding, or deliverable; omit greetings, status padding, and restatements of the prompt.
+- **Maximize signal-to-noise ratio and cut filler:** Open directly with the answer, finding, or deliverable; isolate actionable signal from noise and omit greetings, status padding, and restatements of the prompt.
 - **Format for humans and agents alike:** Match explicit output schemas (column names, tabular or JSON fields, fenced blocks, tally rows) strictly, and structure summaries, annotations, logs, and CLI outputs to stay readable for humans and cleanly parseable by agents.
+- **Match house style and templates on collaboration surfaces:** Before filing issues, work items, pull requests, commits, release notes, or documentation (for humans or agents), inspect the repository's templates, metadata rules (types, labels, headings, checklists), and recent examples and conform to them by default. Do not invent ad-hoc formats; when existing artifacts show drift or gaps, surface the inconsistency and propose a deliberate improvement rather than adding another conflicting variant.
 - **Use literal prose and clear timestamps:** State facts with concrete names, symbols, and numbers instead of vague adjectives; include explicit time zones on timestamps and prefer ISO-8601 UTC in logs and tables.
 
 ## Completion Summaries and Autonomy
