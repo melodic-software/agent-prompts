@@ -15,6 +15,7 @@ Read before writing, editing, evaluating, or pruning agent instruction files, ro
 
 - **Run the sentence deletion test:** Cut any sentence an experienced model already follows by default, or any rule without observed-failure evidence.
 - **Prompt the positive with its reason:** State the target behavior and its concise reason so the agent generalizes to edge cases; keep a prohibition only when positive wording loses the constraint, paired with the positive alternative in the same sentence.
+- **State first principles, avoid pigeonholing examples:** Express standing instructions as core principles, invariants, and decision boundaries rather than branded or toy examples that narrow the agent's solution space; include a concrete example only when syntax or format is genuinely ambiguous or repeatedly misapplied.
 - **Use precise words, never shouting:** Replace vague qualifiers (`reasonably`, `where appropriate`, `large`) with explicit conditions or boundaries; omit all-caps emphasis markers and use bold only for structural lead-in labels or first-use terms.
 - **Keep one canonical owner per rule:** Avoid repeating the same directive across multiple files in slightly different words, which triggers drift and silent conflict arbitration.
 - **Keep portable prompt libraries strictly agnostic:** Omit personal names, organization names, private repository names, vendor or model names, operating-system quirks, and host paths; parameterize consumer-varying values at the top.

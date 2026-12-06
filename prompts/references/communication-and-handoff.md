@@ -12,6 +12,7 @@ Read when formatting structured reports, completion summaries, batch outputs, ma
 ## Completion Summaries and Autonomy
 
 - **End implementation tasks with a compact summary:** Report **Blocked items first**, **Files changed**, **Verification proof** (exact commands and results), **Ambiguities and choices** (gaps, fallbacks, rationale), and **Follow-ups** (such as running host-only commands, reviewing, or merging).
+- **Attach evidence and audience-appropriate change explainers:** Attach secret-scrubbed empirical evidence (command outputs, screenshots, recordings, metrics) to pull requests or work items, and for non-trivial changes provide a structured, accessible change explainer (problem, before/after behavior, diagrams, risk areas, and proof) tailored for engineering, product, and design reviewers.
 - **Keep moving when unblocked:** Execute authorized next steps and drive eligible open changes cleanly through check fixes and review responses instead of pausing to ask permission to continue.
 - **Make manual commands copy-pasteable:** Include exact working directory, required shell or runtime, prerequisite order, and expected confirmation output for every command the user must run manually.
 
