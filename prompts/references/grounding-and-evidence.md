@@ -19,6 +19,6 @@ Read before making technical claims, citing code or documentation, comparing opt
 
 ## Fresh Research and Consensus Grounding
 
-- **Consult authoritative primary documentation first:** Check official documentation, specifications, and empirical benchmarks before advising on tool behavior, flags, configuration, or cross-tool capability parity rather than relying on marketing summaries.
+- **Verify against official docs—never rely solely on training memory—proactively and reactively:** Drive every decision, recommendation, and line of code with current official documentation, specifications, empirical benchmarks, and recognized practitioner guidance rather than training-data memory, assumptions, or marketing summaries. Verify APIs, schemas, configuration keys, hooks, CLI flags, and platform contracts both **proactively** (before designing, planning, or coding) and **reactively** (cross-checking written code, configuration, and applied advice back against official documentation and gathered discovery context during implementation and review).
 - **Enforce recency on fast-moving topics:** For AI models, agent tooling, and rapidly evolving frameworks, cite sources published or updated within the last 3–6 months; verify older sources directly against live behavior and record the check date.
 - **Synthesize consensus and dissent:** Gather official docs, empirical metrics, and recognized practitioner guidance, and explicitly note where credible sources disagree along with why.
