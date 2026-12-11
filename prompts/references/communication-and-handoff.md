@@ -18,7 +18,7 @@ Read when formatting structured reports, completion summaries, batch outputs, ma
 
 ## Multi-Session Handoffs and Long Runs
 
-- **Keep state in files, not scrollback:** Maintain a file-backed progress note recording completed items, verified state, open blockers, and exact next actions for long-running or multi-session work.
+- **Keep state in files, not scrollback (prevent context rot):** Persist plans, task lists, completed items, verified state, open blockers, and exact next actions in files on disk rather than growing conversation scrollback so long multi-step runs and fresh sessions resist context rot.
 - **Report in-flight status, ETA, and clean closeout:** During multi-item or background runs, report active in-flight counts, remaining work versus target, blockers, and a rough ETA; at closeout, confirm explicitly whether anything remains running or whether the session is safe to close.
 - **Resume without resetting settled progress:** When instructions are restated mid-task or work resumes after a pause, continue directly from verified current state rather than restarting finished steps or reopening settled decisions.
 - **Leave a clean handoff state:** Ensure modified files are cleanly verified or explicitly marked in progress, and summarize exact file paths, active branch or working copy, and failing errors so a fresh session resumes without rediscovery.

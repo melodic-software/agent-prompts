@@ -13,6 +13,7 @@ Run when reviewing a diff, branch, change, pull request, or specification advers
 Inspect the change for concrete, high-impact defects rather than stylistic preferences:
 
 - **Official-doc and contract conformance:** Cross-check external APIs, schemas, configuration keys, hooks, CLI flags, platform contracts, and applied advice in the diff against current official documentation and gathered discovery context rather than assuming training memory or prior guidance is accurate.
+- **Codebase review criteria:** Check adherence to established codebase patterns, practices, engineering principles, architectural boundaries, and documented constraints (reporting genuine violations rather than stylistic nitpicks).
 - **Correctness and edge cases:** Off-by-one boundaries, zero/empty/unset inputs, boundary timestamps, error propagation, and partial-failure handling.
 - **Fail-open and trust boundaries:** Missing authorization checks, unsafe defaults on parse or network error, input-injection paths, secret exposure, and bypassed validation.
 - **Downstream compatibility:** Broken callers, schema drift, changed exit codes, or un-updated sibling implementations across runtimes.
