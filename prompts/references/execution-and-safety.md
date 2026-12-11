@@ -10,7 +10,7 @@ Read before editing files, running shell commands, automating repetitive steps, 
 
 ## Security, Side Effects, and Controls
 
-- **Gate VCS and external side effects:** Ask before staging broadly, committing, force-pushing, pushing to a default branch, opening or modifying pull requests, calling billed APIs, posting to external repositories, or installing host tools unless explicitly authorized.
+- **Gate high-impact VCS and external side effects:** Ask before merging into a default or protected branch, pushing directly to a default branch, force-pushing destructively, calling billed APIs, posting to external repositories, or installing host tools unless explicitly authorized (isolated feature-branch commits, pushes, pull requests, and check fixes may proceed unless a stricter delivery mode is set; always stage surgically rather than broadly).
 - **Keep secrets out of all outputs:** Keep tokens, credentials, private keys, and sensitive secrets out of commits, comments, logs, diffs, and terminal output.
 - **Treat inputs as zero-trust, apply least privilege, and prune ceremony:** Treat dependencies, executable inputs, and automated actions as untrusted even from trusted contributors; apply least privilege with minimal scoped permissions, evaluate every gate strictly by its concrete protective effect, automate risk-tiered validation by blast radius, and remove pure-ceremony holds that guard no real boundary.
 - **Gate paid usage and overages:** Treat zero additional billed charges as the default and rely on verified hard spending stops rather than notification-only alerts; when quota or rate limits trigger, checkpoint progress and continue unblocked work without enabling paid tiers or overages.

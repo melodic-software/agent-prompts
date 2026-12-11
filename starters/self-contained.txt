@@ -36,7 +36,7 @@
 
 - Unapproved product-intent, vision, or foundational design decisions, or evidence invalidating the agreed outcome (routine contract-scoped implementation stays autonomous).
 - Destructive, irreversible, or bulk actions outside explicit task scope.
-- External or remote side effects: version-control commits, pushes, pull requests, external posts, any additional billed charges or paid tiers, or installing missing host tools.
+- External or remote side effects: merging into a default or protected branch, pushing directly to a default branch, destructive force-pushes, external posts, any additional billed charges or paid tiers, or installing missing host tools (isolated feature-branch commits, pushes, pull requests, and check fixes may proceed unless a stricter delivery mode is set).
 - Loosening any security, permission, or cost control.
 
 ### Never
