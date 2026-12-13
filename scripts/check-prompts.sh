@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
-# Validate progressive-disclosure structure, size budgets, prose rules, isolation, and starter sync for prompts/, adapters/, and starters/.
+# Validate progressive-disclosure structure, size budgets, prose rules, isolation, starter sync, and task slices for prompts/, adapters/, starters/, and tasks/.
 set -euo pipefail
+shopt -s inherit_errexit
 
 readonly EXIT_OK=0
 readonly EXIT_FAIL=1
@@ -22,6 +23,11 @@ readonly ADAPTER_TEMPLATE_FILENAME="_template.md"
 readonly STARTERS_DIRNAME="starters"
 readonly STARTERS_CATALOG_FILENAME="README.md"
 readonly SELF_CONTAINED_FILENAME="self-contained.txt"
+readonly TASKS_DIRNAME="tasks"
+readonly TASKS_CATALOG_FILENAME="README.md"
+readonly TASK_HARNESSES_DIRNAME="harnesses"
+readonly TASK_PROMPT_FILENAME="prompt.txt"
+readonly TASK_VERBATIM_FILENAME="verbatim.txt"
 readonly PROMPTS_BASE_PLACEHOLDER='<PROMPTS_BASE_URL>'
 readonly RAW_REPO_BASE_URL="https://raw.githubusercontent.com/melodic-software/agent-prompts/main"
 readonly SELF_CONTAINED_FOOTER=$'\n---\n\n## Task\n\n<your task, goal, or question>\n'
@@ -32,6 +38,7 @@ readonly ADAPTER_LOAD_TOKEN='`adapters/<slug>.md`'
 readonly ADAPTER_FORBIDDEN_LINK='](adapters/<slug>.md)'
 readonly ADAPTER_SLUG_RE='^[a-z0-9]+(-[a-z0-9]+)*\.md$'
 readonly STARTER_SLUG_RE='^[a-z0-9]+(-[a-z0-9]+)*\.txt$'
+readonly TASK_SLUG_RE='^[a-z0-9]+(-[a-z0-9]+)*$'
 readonly RAW_GITHUB_URL_RE='https://raw\.githubusercontent\.com/[^[:space:]`)"'\'']+'
 readonly SHOUTING_RE='\b(IMPORTANT|MUST|NEVER|CRITICAL|ALWAYS)\b'
 # Character-class delimiters avoid matching host-path scanners on this script itself.
@@ -50,25 +57,29 @@ declare -rA VENDOR_GROUPS=(
 
 usage() {
   cat <<USAGE
-Usage: check-prompts.sh [prompts-dir] [--prompts-dir <path>] [--adapters-dir <path>] [--starters-dir <path>] [--deny-file <path>]
+Usage: check-prompts.sh [prompts-dir] [--prompts-dir <path>] [--adapters-dir <path>] [--starters-dir <path>] [--tasks-dir <path>] [--deny-file <path>]
 
 Validate an operating prompts directory (default: ${DEFAULT_PROMPTS_DIR}) and its optional
-top-level sibling ${ADAPTERS_DIRNAME} and ${STARTERS_DIRNAME} directories:
+top-level sibling ${ADAPTERS_DIRNAME}, ${STARTERS_DIRNAME}, and ${TASKS_DIRNAME} directories:
   1. All relative Markdown, backticked .md, and starter raw URL pointers resolve (unresolved = 0).
   2. Core spokes (references/, workflows/) are linked in 1 hop from ${ROOT_FILENAME} (orphans = 0,
-     chains = 0); ${DEFAULT_PROMPTS_DIR}/ contains no nested ${ADAPTERS_DIRNAME}/ or ${STARTERS_DIRNAME}/ directory.
+     chains = 0); ${DEFAULT_PROMPTS_DIR}/ contains no nested ${ADAPTERS_DIRNAME}/, ${STARTERS_DIRNAME}/, or ${TASKS_DIRNAME}/ directory.
   3. Optional harness adapters (${ADAPTERS_DIRNAME}/<slug>.md) use lowercase hyphenated filenames,
      have chains = 0, are cataloged in ${ADAPTERS_DIRNAME}/${ADAPTERS_CATALOG_FILENAME}, and pair with ${ADAPTER_LOAD_TOKEN}
      in ${ROOT_FILENAME}.
   4. Optional human starters (${STARTERS_DIRNAME}/*.txt) are cataloged in ${STARTERS_DIRNAME}/${STARTERS_CATALOG_FILENAME},
      resolve every ${RAW_REPO_BASE_URL}/<path> URL against the repository, and keep
      ${STARTERS_DIRNAME}/${SELF_CONTAINED_FILENAME} byte-for-byte synced with ${DEFAULT_PROMPTS_DIR}/${ROOT_FILENAME}.
-  5. ${ROOT_FILENAME} <= ${ROOT_MAX_LINES} lines (notice > ${ROOT_TARGET_LINES}); spokes and adapters <= ${SPOKE_MAX_LINES} lines (adapter
+  5. Optional task slices (${TASKS_DIRNAME}/<slug>/) are cataloged in ${TASKS_DIRNAME}/${TASKS_CATALOG_FILENAME},
+     contain README.md plus ${TASK_PROMPT_FILENAME} and/or ${TASK_VERBATIM_FILENAME}, enforce vendor-free
+     ${TASK_PROMPT_FILENAME} and single-vendor ${TASK_HARNESSES_DIRNAME}/<runtime>.md overlays, and exempt
+     ${TASK_VERBATIM_FILENAME} from vendor and shouting checks while still screening host paths.
+  6. ${ROOT_FILENAME} <= ${ROOT_MAX_LINES} lines (notice > ${ROOT_TARGET_LINES}); spokes and adapters <= ${SPOKE_MAX_LINES} lines (adapter
      notice > ${ADAPTER_TARGET_LINES}) and have >= ${TOC_MIN_LINKS} TOC anchor links in the first ${TOC_SCAN_LINES} lines whenever > ${TOC_REQUIRED_LINES} lines.
-  6. Zero all-caps shouting markers (IMPORTANT, MUST, NEVER, CRITICAL, ALWAYS).
-  7. Core files (all files under ${DEFAULT_PROMPTS_DIR}/ plus ${ADAPTERS_DIRNAME}/${ADAPTER_TEMPLATE_FILENAME}) contain zero vendor,
-     tool, or model tokens; ${ADAPTERS_DIRNAME}/<slug>.md allows only its own vendor group (zero
-     cross-vendor bleed); all files contain zero host paths and zero --deny-file matches.
+  7. Zero all-caps shouting markers (IMPORTANT, MUST, NEVER, CRITICAL, ALWAYS) outside ${TASK_VERBATIM_FILENAME}.
+  8. Core files (all files under ${DEFAULT_PROMPTS_DIR}/, ${ADAPTERS_DIRNAME}/${ADAPTER_TEMPLATE_FILENAME}, and ${TASKS_DIRNAME}/*/${TASK_PROMPT_FILENAME})
+     contain zero vendor, tool, or model tokens; ${ADAPTERS_DIRNAME}/<slug>.md and ${TASKS_DIRNAME}/*/${TASK_HARNESSES_DIRNAME}/<slug>.md
+     allow only their own vendor group (zero cross-vendor bleed); all files contain zero host paths and zero --deny-file matches.
 
 Exit: ${EXIT_OK} on pass, ${EXIT_FAIL} on validation failure, ${EXIT_USAGE} on usage error.
 USAGE
@@ -79,6 +90,8 @@ ADAPTERS_DIR=""
 ADAPTERS_EXPLICIT=0
 STARTERS_DIR=""
 STARTERS_EXPLICIT=0
+TASKS_DIR=""
+TASKS_EXPLICIT=0
 DENY_FILE="${CHECK_PROMPTS_DENY_FILE:-}"
 PROMPTS_SET=0
 
@@ -117,6 +130,15 @@ while [[ $# -gt 0 ]]; do
       fi
       STARTERS_DIR="$2"
       STARTERS_EXPLICIT=1
+      shift 2
+      ;;
+    --tasks-dir)
+      if [[ $# -lt 2 ]]; then
+        echo "check-prompts.sh: --tasks-dir requires a path" >&2
+        exit "$EXIT_USAGE"
+      fi
+      TASKS_DIR="$2"
+      TASKS_EXPLICIT=1
       shift 2
       ;;
     --deny-file)
@@ -189,6 +211,23 @@ else
   fi
   if [[ -d "$sibling_starters" ]]; then
     STARTERS_DIR="$sibling_starters"
+  fi
+fi
+
+if [[ "$TASKS_EXPLICIT" -eq 1 ]]; then
+  TASKS_DIR="${TASKS_DIR%/}"
+  if [[ ! -d "$TASKS_DIR" ]]; then
+    echo "check-prompts.sh: tasks directory not found: $TASKS_DIR" >&2
+    exit "$EXIT_USAGE"
+  fi
+else
+  if [[ "$prompts_parent" == "." ]]; then
+    sibling_tasks="$TASKS_DIRNAME"
+  else
+    sibling_tasks="$prompts_parent/$TASKS_DIRNAME"
+  fi
+  if [[ -d "$sibling_tasks" ]]; then
+    TASKS_DIR="$sibling_tasks"
   fi
 fi
 
@@ -365,15 +404,28 @@ if [[ -n "$STARTERS_DIR" ]]; then
   mapfile -t STARTER_TXT < <(collect_txt_files "$STARTERS_DIR")
 fi
 
-ALL_MD=("${PROMPTS_MD[@]}" "${ADAPTER_MD[@]}" "${STARTER_MD[@]}")
-ALL_TEXT_FILES=("${ALL_MD[@]}" "${STARTER_TXT[@]}")
+TASK_MD=()
+TASK_TXT=()
+TASK_PROMPT_TXT=()
+TASK_VERBATIM_TXT=()
+TASK_HARNESS_MD=()
+if [[ -n "$TASKS_DIR" ]]; then
+  mapfile -t TASK_MD < <(collect_md_files "$TASKS_DIR")
+  mapfile -t TASK_TXT < <(collect_txt_files "$TASKS_DIR")
+fi
 
-# Disallow legacy adapters/ or starters/ nested inside the vendor-free prompt library.
+ALL_MD=("${PROMPTS_MD[@]}" "${ADAPTER_MD[@]}" "${STARTER_MD[@]}" "${TASK_MD[@]}")
+ALL_TEXT_FILES=("${ALL_MD[@]}" "${STARTER_TXT[@]}" "${TASK_TXT[@]}")
+
+# Disallow legacy adapters/, starters/, or tasks/ nested inside the vendor-free prompt library.
 if [[ -d "$PROMPTS_DIR/$ADAPTERS_DIRNAME" ]]; then
   fail "legacy nested ${ADAPTERS_DIRNAME} directory not permitted inside $PROMPTS_DIR (move to sibling ${ADAPTERS_DIRNAME}/)"
 fi
 if [[ -d "$PROMPTS_DIR/$STARTERS_DIRNAME" ]]; then
   fail "legacy nested ${STARTERS_DIRNAME} directory not permitted inside $PROMPTS_DIR (move to sibling ${STARTERS_DIRNAME}/)"
+fi
+if [[ -d "$PROMPTS_DIR/$TASKS_DIRNAME" ]]; then
+  fail "legacy nested ${TASKS_DIRNAME} directory not permitted inside $PROMPTS_DIR (move to sibling ${TASKS_DIRNAME}/)"
 fi
 
 # 1. Pointer resolution across prompt library, optional adapter, and optional starter Markdown files
@@ -421,6 +473,12 @@ fi
 if [[ -n "$STARTERS_DIR" ]]; then
   for f in "${STARTER_MD[@]}"; do
     check_pointers_in_file "$f" "$STARTERS_DIR" "$repo_root"
+  done
+fi
+
+if [[ -n "$TASKS_DIR" ]]; then
+  for f in "${TASK_MD[@]}"; do
+    check_pointers_in_file "$f" "$TASKS_DIR" "$repo_root"
   done
 fi
 
@@ -589,6 +647,109 @@ if [[ -n "$STARTERS_DIR" ]]; then
   fi
 fi
 
+# 5. Optional top-level tasks/ vertical slices, catalog, prompt/verbatim contracts, and harness overlays
+tasks=0
+if [[ -n "$TASKS_DIR" ]]; then
+  TASKS_README="$TASKS_DIR/$TASKS_CATALOG_FILENAME"
+  declare -A task_catalog_targets=()
+  if [[ -f "$TASKS_README" ]]; then
+    while IFS=$'\t' read -r _ln target; do
+      [[ -z "${target:-}" ]] && continue
+      norm="$(normalize_path "$TASKS_DIR/$target")"
+      if [[ -n "$norm" && -f "$norm" ]]; then
+        task_catalog_targets[$norm]=1
+      fi
+    done < <(extract_md_links "$TASKS_README")
+  fi
+
+  mapfile -t TASK_SLICE_DIRS < <(find "$TASKS_DIR" -mindepth 1 -maxdepth 1 -type d | LC_ALL=C sort)
+  for slice_dir in "${TASK_SLICE_DIRS[@]}"; do
+    slice_slug="${slice_dir#"$TASKS_DIR"/}"
+    if [[ ! "$slice_slug" =~ $TASK_SLUG_RE ]]; then
+      fail "invalid task slice directory (expected lowercase hyphenated <slug>): $slice_dir"
+      continue
+    fi
+    tasks=$((tasks + 1))
+    slice_readme="$slice_dir/$TASKS_CATALOG_FILENAME"
+    if [[ ! -f "$slice_readme" ]]; then
+      fail "task slice missing ${TASKS_CATALOG_FILENAME}: $slice_dir"
+    else
+      norm_readme="$(normalize_path "$slice_readme")"
+      if [[ -f "$TASKS_README" && -z "${task_catalog_targets[$norm_readme]:-}" ]]; then
+        orphans=$((orphans + 1))
+        fail "task slice not cataloged in $TASKS_README: $slice_dir"
+      fi
+      while IFS=$'\t' read -r ln target; do
+        [[ -z "${target:-}" ]] && continue
+        pointers=$((pointers + 1))
+        norm_txt="$(normalize_path "$slice_dir/$target")"
+        if [[ -z "$norm_txt" || ! -f "$norm_txt" ]]; then
+          unresolved=$((unresolved + 1))
+          fail "unresolved task text link $slice_readme:$ln -> $target"
+        fi
+      done < <(extract_txt_links "$slice_readme")
+    fi
+
+    has_prompt=0
+    if [[ -f "$slice_dir/$TASK_PROMPT_FILENAME" ]]; then
+      has_prompt=1
+      TASK_PROMPT_TXT+=("$slice_dir/$TASK_PROMPT_FILENAME")
+    fi
+    if [[ -f "$slice_dir/$TASK_VERBATIM_FILENAME" ]]; then
+      has_prompt=1
+      TASK_VERBATIM_TXT+=("$slice_dir/$TASK_VERBATIM_FILENAME")
+    fi
+    if ((has_prompt == 0)); then
+      fail "task slice missing ${TASK_PROMPT_FILENAME} or ${TASK_VERBATIM_FILENAME}: $slice_dir"
+    fi
+
+    harnesses_dir="$slice_dir/$TASK_HARNESSES_DIRNAME"
+    if [[ -d "$harnesses_dir" ]]; then
+      declare -A slice_harness_targets=()
+      if [[ -f "$slice_readme" ]]; then
+        while IFS=$'\t' read -r _ln target; do
+          [[ -z "${target:-}" ]] && continue
+          norm_h="$(normalize_path "$slice_dir/$target")"
+          if [[ -n "$norm_h" && -f "$norm_h" ]]; then
+            slice_harness_targets[$norm_h]=1
+          fi
+        done < <(extract_md_links "$slice_readme")
+      fi
+      mapfile -t SLICE_HARNESS_FILES < <(find "$harnesses_dir" -type f -name '*.md' | LC_ALL=C sort)
+      for hf in "${SLICE_HARNESS_FILES[@]}"; do
+        hrel="${hf#"$harnesses_dir"/}"
+        if [[ "$hrel" == */* || ! "$hrel" =~ $ADAPTER_SLUG_RE ]]; then
+          fail "invalid task harness overlay filename (expected ${TASK_HARNESSES_DIRNAME}/<slug>.md): $hf"
+          continue
+        fi
+        TASK_HARNESS_MD+=("$hf")
+        norm_hf="$(normalize_path "$hf")"
+        if [[ -f "$slice_readme" && -z "${slice_harness_targets[$norm_hf]:-}" ]]; then
+          orphans=$((orphans + 1))
+          fail "task harness overlay not linked in $slice_readme: $hf"
+        fi
+        while IFS=$'\t' read -r ln target; do
+          [[ -z "${target:-}" ]] && continue
+          chains=$((chains + 1))
+          fail "cross-file Markdown link in task harness overlay $hf:$ln -> $target"
+        done < <(extract_md_links "$hf")
+      done
+      unset slice_harness_targets
+    fi
+  done
+
+  for tf in "${TASK_TXT[@]}"; do
+    base_tf="$(basename "$tf")"
+    if [[ "$base_tf" != "$TASK_PROMPT_FILENAME" && "$base_tf" != "$TASK_VERBATIM_FILENAME" ]]; then
+      fail "unexpected .txt file in ${TASKS_DIRNAME}/ (expected ${TASK_PROMPT_FILENAME} or ${TASK_VERBATIM_FILENAME}): $tf"
+    fi
+  done
+
+  if ((tasks > 0)) && [[ ! -f "$TASKS_README" ]]; then
+    fail "missing tasks catalog: $TASKS_README"
+  fi
+fi
+
 # 5. Line caps and spoke/adapter TOC rule
 root_lines="$(wc -l <"$ROOT_FILE" | tr -d '[:space:]')"
 if ((root_lines > ROOT_MAX_LINES)); then
@@ -636,8 +797,18 @@ for f in "${STARTER_MD[@]}"; do
   check_length_and_toc "$f" 0
 done
 
-# 6. Zero all-caps shouting markers
+for f in "${TASK_MD[@]}"; do
+  check_length_and_toc "$f" 0
+done
+
+# 7. Zero all-caps shouting markers (verbatim.txt exempt to preserve untouched third-party captures)
+declare -A verbatim_set=()
+for vf in "${TASK_VERBATIM_TXT[@]}"; do
+  verbatim_set[$vf]=1
+done
+
 for f in "${ALL_TEXT_FILES[@]}"; do
+  [[ -n "${verbatim_set[$f]:-}" ]] && continue
   while IFS= read -r hit; do
     [[ -z "$hit" ]] && continue
     fail "all-caps shouting marker in $f:$hit"
@@ -662,11 +833,20 @@ build_vendor_re() {
 
 all_vendors_re="$(build_vendor_re)"
 
-for f in "${PROMPTS_MD[@]}"; do
+for f in "${PROMPTS_MD[@]}" "${TASK_PROMPT_TXT[@]}"; do
   while IFS= read -r hit; do
     [[ -z "$hit" ]] && continue
     fail "vendor or tool reference in core file $f:$hit"
   done < <(grep -n -i -E "$all_vendors_re" "$f" 2>/dev/null || true)
+done
+
+for f in "${TASK_HARNESS_MD[@]}"; do
+  slug="$(basename "$f" .md)"
+  other_vendors_re="$(build_vendor_re "$slug")"
+  while IFS= read -r hit; do
+    [[ -z "$hit" ]] && continue
+    fail "cross-vendor reference in task harness overlay $f:$hit"
+  done < <(grep -n -i -E "$other_vendors_re" "$f" 2>/dev/null || true)
 done
 
 for f in "${ADAPTER_MD[@]}"; do
@@ -713,8 +893,8 @@ if [[ -n "$DENY_FILE" ]]; then
   done <"$DENY_FILE"
 fi
 
-printf 'summary\tfiles=%s\tadapters=%s\tstarters=%s\tpointers=%s\tunresolved=%s\torphans=%s\tchains=%s\troot_lines=%s\tfailures=%s\n' \
-  "${#ALL_MD[@]}" "$adapters" "$starters" "$pointers" "$unresolved" "$orphans" "$chains" "$root_lines" "$failures"
+printf 'summary\tfiles=%s\tadapters=%s\tstarters=%s\ttasks=%s\tpointers=%s\tunresolved=%s\torphans=%s\tchains=%s\troot_lines=%s\tfailures=%s\n' \
+  "${#ALL_MD[@]}" "$adapters" "$starters" "$tasks" "$pointers" "$unresolved" "$orphans" "$chains" "$root_lines" "$failures"
 
 if ((failures == 0)); then
   exit "$EXIT_OK"

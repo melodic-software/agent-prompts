@@ -1,12 +1,13 @@
 # Contributing to `agent-prompts`
 
-Repository-local instructions for editing and validating this prompt library, its optional harness adapters, and its human copy-paste starters.
+Repository-local instructions for editing and validating this prompt library, its optional harness adapters, its human copy-paste starters, and its saved task prompt slices.
 
 ## Repository Boundaries
 
 - Keep the distributable prompt library inside `prompts/` 100% free of vendor, harness, model, tool, organization, personal, operating-system, and host-path literals.
 - Keep optional single-harness adapters in the top-level sibling `adapters/` directory outside `prompts/` so consumers can copy or fetch `prompts/` directly with zero vendor files.
 - Keep human copy-paste starter prompts in the top-level sibling `starters/` directory (plain `.txt` files plus `starters/README.md`) outside `prompts/`.
+- Keep saved, source-attributed task and audit prompts in the top-level sibling `tasks/` directory as vertical slices (`tasks/<slug>/`) outside `prompts/`.
 - Keep repository-specific files (`README.md`, `AGENTS.md`, `LICENSE`, `scripts/`, `.github/`) outside `prompts/`.
 - Keep `scripts/check-prompts.sh` standalone, executable (git mode `100755`), ShellCheck-clean against `standards/.shellcheckrc`, and free of private usernames or host paths.
 
@@ -23,10 +24,11 @@ Repository-local instructions for editing and validating this prompt library, it
 - **Live raw URL resolution:** Every `https://raw.githubusercontent.com/melodic-software/agent-prompts/main/<path>` URL inside `starters/*.txt` (ignoring `<...>` placeholders such as `<slug>` or `<path>`) must resolve to an existing file or directory in this repository.
 - **Complete catalog:** Every `starters/*.txt` file must be linked in `starters/README.md` with zero uncataloged starters and zero meta-cruft headers in `.txt` files.
 
-## Core Zero-Leak vs. Adapter Isolation
+## Core Zero-Leak vs. Adapter and Task Isolation
 
-- **Core files (`prompts/**` and `adapters/_template.md`):** Zero vendor, harness, model, tool, organization, personal, operating-system, or host-path literals.
+- **Core files (`prompts/**`, `adapters/_template.md`, and `tasks/*/prompt.txt`):** Zero vendor, harness, model, tool, organization, personal, operating-system, or host-path literals.
 - **Harness adapters (`adapters/<slug>.md`):** Use lowercase hyphenated filenames, follow dynamic environment discovery plus canonical upstream documentation links (zero hardcoded slash commands, tool names, skill names, or plugin lists), name only the target harness family (zero cross-vendor bleed), include zero `.md` links (`chains = 0`), operate at precedence rank 3 without weakening `ROOT.md` invariants, and stay cataloged in `adapters/README.md`.
+- **Saved task slices (`tasks/<slug>/`):** Use lowercase imperative `<verb>-<noun>` directory names, catalog every slice in `tasks/README.md` (`orphans = 0`), include `README.md` (attribution, parameter enum table, harness overlay index) plus `prompt.txt` (portable parameterized core) and/or `verbatim.txt` (untouched third-party capture exempt from vendor/shouting bans while still screened for host paths), and keep optional task-specific native capability bindings in `harnesses/<slug>.md` with zero cross-vendor bleed and zero cross-file `.md` links (`chains = 0`).
 
 ## Verification
 

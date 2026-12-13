@@ -1,6 +1,6 @@
 # Agent Prompts
 
-A vendor-agnostic operating prompt library for coding agents (`prompts/`), paired with optional decoupled harness adapters (`adapters/`) and ready-to-paste human starter prompts (`starters/`).
+A vendor-agnostic operating prompt library for coding agents (`prompts/`), paired with optional decoupled harness adapters (`adapters/`), ready-to-paste human starter prompts (`starters/`), and isolated, source-attributed saved task prompts (`tasks/`).
 
 ## Quick Start
 
@@ -10,6 +10,7 @@ Browse [starters/README.md](starters/README.md) for plain `.txt` starters you ca
 
 - **Universal anytime starters:** [starters/remote-fetch.txt](starters/remote-fetch.txt) (portable), [starters/remote-fetch-with-adapter.txt](starters/remote-fetch-with-adapter.txt) (with a canonical `<slug>` from [adapters/README.md](adapters/README.md)), [starters/self-contained.txt](starters/self-contained.txt) (full inline `ROOT.md` + task boundary for offline or hybrid sessions), and [starters/standalone-universal.txt](starters/standalone-universal.txt) (zero-dependency, org- and harness-agnostic standalone prompt with `Overrides` + `Task` footer).
 - **Focused workflow and reference starters:** Pre-routed remote-fetch openers for [requirements interviews](starters/requirements-interview.txt), [architecture and design](starters/architecture-and-design.txt), [debugging and recovery](starters/debug-and-recover.txt), [adversarial review and audit](starters/review-and-audit.txt), and [transcript mining and curation](starters/mine-and-curate-prompts.txt).
+- **Saved task prompts:** Browse [tasks/README.md](tasks/README.md) for isolated, source-attributed task and audit prompts (`prompt.txt` portable parameterized cores, optional `verbatim.txt` originals, and optional `harnesses/<slug>.md` native capability overlays).
 
 Pin `main` to a commit SHA or release tag if an index-cached fetcher serves stale default-branch content. For system prompts or custom instructions, paste [prompts/ROOT.md](prompts/ROOT.md) directly without `---` or `## Task`.
 
@@ -44,11 +45,15 @@ agent-prompts/
 │   ├── README.md                          # Fork-portable library guide
 │   ├── references/                        # On-demand lookup guides
 │   └── workflows/                         # On-demand step-by-step procedures
-└── adapters/                              # Optional single-runtime discovery bindings (top-level sibling)
-    ├── README.md                          # Human catalog of canonical <slug> values and discovery contract
-    ├── _template.md                       # Vendor-free starter skeleton
-    ├── antigravity.md                     # Antigravity dynamic discovery and official upstream docs
-    └── claude-code.md                     # Claude Code dynamic discovery and official upstream docs
+├── adapters/                              # Optional single-runtime discovery bindings (top-level sibling)
+│   ├── README.md                          # Human catalog of canonical <slug> values and discovery contract
+│   ├── _template.md                       # Vendor-free starter skeleton
+│   ├── antigravity.md                     # Antigravity dynamic discovery and official upstream docs
+│   └── claude-code.md                     # Claude Code dynamic discovery and official upstream docs
+└── tasks/                                 # Saved task and audit prompts (vertical slices, source-attributed)
+    ├── README.md                          # Master catalog of saved task slices
+    ├── ablate-agent-text/                 # Blinded agent-text ablation audit (prompt.txt + verbatim.txt + harnesses/)
+    └── drain-repository-backlog/          # Configurable PR & work-item drain (prompt.txt + harnesses/)
 ```
 
 ## Optional Harness Adapters
@@ -63,7 +68,7 @@ Run the standalone validator from the repository root before opening a pull requ
 bash scripts/check-prompts.sh
 ```
 
-The validator checks `prompts/` (override with `--prompts-dir <path>` or positional `<path>`) and auto-discovers the sibling `adapters/` (override with `--adapters-dir <path>`) and `starters/` (override with `--starters-dir <path>`) directories. To screen additional local-only terms without embedding private literals in the script, pass `--deny-file <path>` or set `CHECK_PROMPTS_DENY_FILE`.
+The validator checks `prompts/` (override with `--prompts-dir <path>` or positional `<path>`) and auto-discovers the sibling `adapters/` (override with `--adapters-dir <path>`), `starters/` (override with `--starters-dir <path>`), and `tasks/` (override with `--tasks-dir <path>`) directories. To screen additional local-only terms without embedding private literals in the script, pass `--deny-file <path>` or set `CHECK_PROMPTS_DENY_FILE`.
 
 ## License
 
