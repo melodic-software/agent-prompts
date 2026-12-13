@@ -42,9 +42,17 @@ export function createGeneralSessionItem(headSha: string): PromptItem {
       {
         name: "TASK_BRIEF",
         default: "",
-        allowed: "Optional task, goal, or audit request (leave blank for default posture)",
+        allowed: "Optional task, goal, or audit request (leave blank to use Empty task behavior)",
         kind: "textarea",
         options: [],
+        presets: [],
+      },
+      {
+        name: "EMPTY_TASK_MODE",
+        default: "apply-to-session",
+        allowed: "`apply-to-session` | `omit` | `audit-repo`",
+        kind: "segmented",
+        options: ["apply-to-session", "omit", "audit-repo"],
         presets: [],
       },
     ],

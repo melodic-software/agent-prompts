@@ -174,6 +174,39 @@ function renderParameterizedBody(
   return result.trim();
 }
 
+const GENERAL_EMPTY_TASK_DIRECTIVES: Record<string, string> = {
+  "apply-to-session":
+    "Apply these operating rules to the active work in this session and all subsequent turns. On an existing session, preserve verified progress and settled decisions and continue without restarting; on a fresh session with no active task yet, acknowledge readiness briefly and await the next instruction without inventing work.",
+  "audit-repo":
+    "Run a read-only, impact-ranked audit of the current repository covering friction, hotspots, overengineering, duplication, weak or tautological tests, embedded scripts or mixed formats, brittle cross-boundary paths, style/template drift, unjustified suppressions, performance/token/hook bottlenecks, dead code, missing determinism, and rule gaps. Make no edits until findings are approved.",
+};
+
+function resolveGeneralTaskSection(
+  item: PromptItem,
+  paramValues: ParamValuesMap,
+  profile: Profile,
+  sessionOverrides: SessionOverrides,
+): string {
+  const brief = getParamValue(item, "TASK_BRIEF", paramValues, profile, sessionOverrides).trim();
+  if (brief) return brief;
+  const mode = getParamValue(
+    item,
+    "EMPTY_TASK_MODE",
+    paramValues,
+    profile,
+    sessionOverrides,
+  ).trim();
+  if (mode === "omit") return "";
+  return GENERAL_EMPTY_TASK_DIRECTIVES[mode] ?? GENERAL_EMPTY_TASK_DIRECTIVES["apply-to-session"];
+}
+
+function stripStandalonePlaceholderFooter(standalone: string): string {
+  const withoutFooter = standalone.replace(/\n+(?:---\n+)?## Overrides[\s\S]*$/, "");
+  if (withoutFooter !== standalone) return withoutFooter.trim();
+  const taskIdx = standalone.lastIndexOf("\n## Task");
+  return taskIdx > 0 ? standalone.slice(0, taskIdx).trim() : standalone.trim();
+}
+
 function applyStandaloneEffectiveDefaults(
   standalone: string,
   effective: EffectiveSettings,
@@ -217,18 +250,12 @@ export function buildAssembledPrompt(options: {
 
   if (effective.outputMode === "task-only") {
     if (item.kind === "general") {
-      let baseDoc = applyStandaloneEffectiveDefaults(manifest.standalone, effective);
-      const brief = getParamValue(
-        item,
-        "TASK_BRIEF",
-        paramValues,
-        profile,
-        sessionOverrides,
-      ).trim();
-      if (brief) {
-        const taskIdx = baseDoc.lastIndexOf("\n## Task");
-        if (taskIdx > 0) baseDoc = baseDoc.slice(0, taskIdx).trim();
-        baseDoc = `${baseDoc}\n\n## Task\n\n${brief}`;
+      let baseDoc = stripStandalonePlaceholderFooter(
+        applyStandaloneEffectiveDefaults(manifest.standalone, effective),
+      );
+      const taskBody = resolveGeneralTaskSection(item, paramValues, profile, sessionOverrides);
+      if (taskBody) {
+        baseDoc = `${baseDoc}\n\n---\n\n## Task\n\n${taskBody}`;
       }
       return { text: baseDoc, effective };
     }
@@ -287,7 +314,12 @@ export function buildAssembledPrompt(options: {
     }
 
     const customParams = item.params.filter((p) => {
-      if (p.name === "HARNESS_OVERLAY" || p.name === "DELIVERY_MODE" || p.name === "TASK_BRIEF") {
+      if (
+        p.name === "HARNESS_OVERLAY" ||
+        p.name === "DELIVERY_MODE" ||
+        p.name === "TASK_BRIEF" ||
+        p.name === "EMPTY_TASK_MODE"
+      ) {
         return false;
       }
       return getParamValue(item, p.name, paramValues, profile, sessionOverrides) !== p.default;
@@ -301,7 +333,10 @@ export function buildAssembledPrompt(options: {
       }
     }
 
-    if (item.kind === "general" || item.kind === "workflow") {
+    if (item.kind === "general") {
+      const taskBody = resolveGeneralTaskSection(item, paramValues, profile, sessionOverrides);
+      if (taskBody) lines.push("", "## Task", "", taskBody);
+    } else if (item.kind === "workflow") {
       const brief = getParamValue(
         item,
         "TASK_BRIEF",
@@ -323,9 +358,9 @@ export function buildAssembledPrompt(options: {
 
   const sections: string[] = [];
   if (effective.wrapperOn) {
-    let baseDoc = applyStandaloneEffectiveDefaults(manifest.standalone, effective);
-    const taskIdx = baseDoc.lastIndexOf("\n## Task");
-    if (taskIdx > 0) baseDoc = baseDoc.slice(0, taskIdx).trim();
+    const baseDoc = stripStandalonePlaceholderFooter(
+      applyStandaloneEffectiveDefaults(manifest.standalone, effective),
+    );
     sections.push(baseDoc);
   } else {
     const defs = [
@@ -358,8 +393,8 @@ export function buildAssembledPrompt(options: {
   if (overrideBlocks.length > 0) sections.push(`## Overrides\n\n${overrideBlocks.join("\n\n")}`);
 
   if (item.kind === "general") {
-    const brief = getParamValue(item, "TASK_BRIEF", paramValues, profile, sessionOverrides).trim();
-    if (brief) sections.push(`## Task\n\n${brief}`);
+    const taskBody = resolveGeneralTaskSection(item, paramValues, profile, sessionOverrides);
+    if (taskBody) sections.push(`## Task\n\n${taskBody}`);
   } else if (!(isOverrideSlot && effective.wrapperOn)) {
     sections.push(
       `## Task\n\n${renderParameterizedBody(item, effective, paramValues, profile, sessionOverrides)}`,
