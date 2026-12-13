@@ -59,91 +59,38 @@ declare -rA VENDOR_GROUPS=(
   ['host-config']='chezmoi'
 )
 
-declare -rA GOOGLE_ALLOWED_SLUGS=(
-  [antigravity]=1
-  [gemini]=1
-)
+declare -rA GOOGLE_ALLOWED_SLUGS=([antigravity]=1 [gemini]=1)
 
 readonly CURSOR_CASE_RE='\bCursor\b'
 readonly CURSOR_ICASE_RE='(\.cursor(/|rules)|\bcursorrules\b|\.mdc\b|\bcursor[[:space:]-]+(ide|editor|rules|skills|agent|composer)\b)'
 readonly GOOGLE_ICASE_RE='\bgoogle\b'
 
-declare -rA VALID_TASK_CATEGORIES=(
-  ['Code Quality']=1
-  ['Performance']=1
-  ['Testing']=1
-  ['UX & Copy']=1
-  ['Agent Ops']=1
-  ['Backlog']=1
-)
-
-declare -rA VALID_TASK_SLOTS=(
-  ['Task']=1
-  ['Overrides / Standalone']=1
-)
+declare -rA VALID_TASK_CATEGORIES=(['Code Quality']=1 ['Performance']=1 ['Testing']=1 ['UX & Copy']=1 ['Agent Ops']=1 ['Backlog']=1)
+declare -rA VALID_TASK_SLOTS=(['Task']=1 ['Overrides / Standalone']=1)
 
 PROMPTS_DIR="$DEFAULT_PROMPTS_DIR"
-ADAPTERS_DIR=""
-ADAPTERS_EXPLICIT=0
-STARTERS_DIR=""
-STARTERS_EXPLICIT=0
-TASKS_DIR=""
-TASKS_EXPLICIT=0
+ADAPTERS_DIR="" STARTERS_DIR="" TASKS_DIR="" ROOT_FILE="" repo_root=""
+ADAPTERS_EXPLICIT=0 STARTERS_EXPLICIT=0 TASKS_EXPLICIT=0 PROMPTS_SET=0
 DENY_FILE="${CHECK_PROMPTS_DENY_FILE:-}"
-PROMPTS_SET=0
-ROOT_FILE=""
-repo_root=""
+failures=0 pointers=0 unresolved=0 orphans=0 chains=0 adapters=0 starters=0 tasks=0 root_lines=0 target_resolved=0
 
-failures=0
-pointers=0
-unresolved=0
-orphans=0
-chains=0
-adapters=0
-starters=0
-tasks=0
-root_lines=0
-target_resolved=0
-
-PROMPTS_MD=()
-ADAPTER_MD=()
-STARTER_MD=()
-STARTER_FILES=()
-TASK_MD=()
-TASK_PROMPT_MD=()
-TASK_VERBATIM_MD=()
-TASK_HARNESS_MD=()
-TASK_README_MD=()
-ALL_MD=()
+declare -a PROMPTS_MD=() ADAPTER_MD=() STARTER_MD=() STARTER_FILES=() TASK_MD=()
+declare -a TASK_PROMPT_MD=() TASK_VERBATIM_MD=() TASK_HARNESS_MD=() TASK_README_MD=() ALL_MD=()
+declare -A MD_LINKS_CACHE=() BT_PATHS_CACHE=() TOC_COUNT_CACHE=()
 
 usage() {
   cat <<USAGE
 Usage: check-prompts.sh [prompts-dir] [--prompts-dir <path>] [--adapters-dir <path>] [--starters-dir <path>] [--tasks-dir <path>] [--deny-file <path>]
 
-Validate an operating prompts directory (default: ${DEFAULT_PROMPTS_DIR}) and its optional
-top-level sibling ${ADAPTERS_DIRNAME}, ${STARTERS_DIRNAME}, and ${TASKS_DIRNAME} directories:
-  1. All relative Markdown, backticked .md, and raw URL pointers resolve (unresolved = 0).
-  2. Core spokes (references/, workflows/) are linked in 1 hop from ${ROOT_FILENAME} (orphans = 0,
-     chains = 0); ${DEFAULT_PROMPTS_DIR}/ contains no nested ${ADAPTERS_DIRNAME}/, ${STARTERS_DIRNAME}/, or ${TASKS_DIRNAME}/ directory.
-  3. Optional harness adapters (${ADAPTERS_DIRNAME}/<slug>.md) use registered lowercase hyphenated
-     filenames, have chains = 0, are cataloged in ${ADAPTERS_DIRNAME}/${ADAPTERS_CATALOG_FILENAME}, and pair with ${ADAPTER_LOAD_TOKEN}
-     in ${ROOT_FILENAME}.
-  4. Optional human starters (${STARTERS_DIRNAME}/*.md) are cataloged in ${STARTERS_DIRNAME}/${STARTERS_CATALOG_FILENAME},
-     resolve every ${RAW_REPO_BASE_URL}/<path> URL against the repository, keep
-     ${STARTERS_DIRNAME}/${SELF_CONTAINED_FILENAME} byte-for-byte synced with ${DEFAULT_PROMPTS_DIR}/${ROOT_FILENAME}, and keep
-     ${STARTERS_DIRNAME}/${STANDALONE_UNIVERSAL_FILENAME} free of vendor, model, URL, and org/repo leaks.
-  5. Optional task slices (${TASKS_DIRNAME}/<slug>/) follow the exact file whitelist, are cataloged in
-     ${TASKS_DIRNAME}/${TASKS_CATALOG_FILENAME} with closed-set Category and Slot values, validate raw URLs and
-     parameter parity between README.md and ${TASK_PROMPT_FILENAME}, enforce vendor-free ${TASK_PROMPT_FILENAME} and
-     single-vendor ${TASK_HARNESSES_DIRNAME}/<registered-slug>.md overlays, and exempt ${TASK_VERBATIM_FILENAME} from
-     vendor, model, length, and shouting checks while still screening host paths.
-  6. ${ROOT_FILENAME} <= ${ROOT_MAX_LINES} lines (notice > ${ROOT_TARGET_LINES}); checked files <= ${SPOKE_MAX_LINES} lines
-     (adapter/overlay notice > ${ADAPTER_TARGET_LINES}) and require >= ${TOC_MIN_LINKS} TOC anchor links in the first ${TOC_SCAN_LINES}
-     lines whenever > ${TOC_REQUIRED_LINES} lines.
+Checks operating prompts (${DEFAULT_PROMPTS_DIR}/) and optional sibling ${ADAPTERS_DIRNAME}/, ${STARTERS_DIRNAME}/, ${TASKS_DIRNAME}/:
+  1. Markdown, backticked .md, and raw ${RAW_REPO_BASE_URL}/... pointers resolve (unresolved = 0).
+  2. Core spokes link in 1 hop from ${ROOT_FILENAME} (orphans = 0, chains = 0); no nested siblings inside ${DEFAULT_PROMPTS_DIR}/.
+  3. Adapters use registered slugs, chains = 0, catalog entry in ${ADAPTERS_DIRNAME}/${ADAPTERS_CATALOG_FILENAME}, and ${ADAPTER_LOAD_TOKEN} in ${ROOT_FILENAME}.
+  4. Starters are cataloged in ${STARTERS_DIRNAME}/${STARTERS_CATALOG_FILENAME}, sync ${SELF_CONTAINED_FILENAME}, and keep ${STANDALONE_UNIVERSAL_FILENAME} leak-free.
+  5. Task slices follow allowed files, catalog/Category/Slot sets, README<->${TASK_PROMPT_FILENAME} param parity, and ${TASK_HARNESSES_DIRNAME}/ isolation.
+  6. ${ROOT_FILENAME} <= ${ROOT_MAX_LINES} lines (notice > ${ROOT_TARGET_LINES}); files <= ${SPOKE_MAX_LINES} lines (notice > ${ADAPTER_TARGET_LINES}); TOC required > ${TOC_REQUIRED_LINES} lines.
   7. Zero all-caps shouting markers (IMPORTANT, MUST, NEVER, CRITICAL, ALWAYS) outside ${TASK_VERBATIM_FILENAME}.
-  8. Core files contain zero vendor, model, or host-path tokens; adapters and task harness overlays allow
-     only their own vendor group (zero cross-vendor bleed, zero static model tokens); all files contain
-     zero host paths and zero --deny-file matches.
+  8. Core zero vendor/model/host-path leaks; overlays single-vendor; all files pass host-path and --deny-file screens.
 
 Exit: ${EXIT_OK} on pass, ${EXIT_FAIL} on validation failure, ${EXIT_USAGE} on usage error.
 USAGE
@@ -158,67 +105,104 @@ notice() {
   echo "NOTICE: $*" >&2
 }
 
-trim_ws() {
+trim_ws_var() {
   local s="$1"
   s="${s#"${s%%[![:space:]]*}"}"
-  s="${s%"${s##*[![:space:]]}"}"
-  printf '%s' "$s"
+  REPLY="${s%"${s##*[![:space:]]}"}"
 }
 
-normalize_path() {
+normalize_path_var() {
   local raw="$1" seg prefix=""
   [[ "$raw" == /* ]] && prefix="/"
-  local -a out=()
-  while IFS= read -r seg; do
+  local -a segs=() out=()
+  local IFS=/
+  read -ra segs <<<"$raw"
+  for seg in "${segs[@]}"; do
     case "$seg" in
       '' | '.') continue ;;
       '..')
-        ((${#out[@]})) || return 0
+        ((${#out[@]})) || {
+          REPLY=""
+          return 0
+        }
         out=("${out[@]:0:${#out[@]}-1}")
         ;;
       *) out+=("$seg") ;;
     esac
-  done < <(printf '%s\n' "${raw//\//$'\n'}")
-  (
-    IFS=/
-    printf '%s%s' "$prefix" "${out[*]}"
+  done
+  REPLY="${prefix}${out[*]}"
+}
+
+preload_link_caches() {
+  ((${#ALL_MD[@]} > 0)) || return 0
+  local kind file ln target
+  # shellcheck disable=SC2016  # awk program uses literal $0 and markdown backticks
+  while IFS=$'\034' read -r kind file ln target; do
+    case "$kind" in
+      M) MD_LINKS_CACHE[$file]+="${ln}"$'\t'"${target}"$'\n' ;;
+      B) BT_PATHS_CACHE[$file]+="${ln}"$'\t'"${target}"$'\n' ;;
+      T) TOC_COUNT_CACHE[$file]="$ln" ;;
+      *) ;;
+    esac
+  done < <(
+    LC_ALL=C awk -v toc_max="$TOC_SCAN_LINES" -v toc_pat="$TOC_ANCHOR_MARKER" '
+      {
+        s = $0
+        while (match(s, /\]\([^)#][^)]*\)/)) {
+          t = substr(s, RSTART + 2, RLENGTH - 3)
+          s = substr(s, RSTART + RLENGTH)
+          sub(/#.*/, "", t)
+          if (t !~ /^(http:\/\/|https:\/\/|mailto:)/ && t !~ /<.*>/ && t ~ /\.md$/) {
+            printf "M\034%s\034%d\034%s\n", FILENAME, FNR, t
+          }
+        }
+        s = $0
+        while (match(s, /`[^`[:space:]]+`/)) {
+          t = substr(s, RSTART + 1, RLENGTH - 2)
+          s = substr(s, RSTART + RLENGTH)
+          sub(/#.*/, "", t)
+          if (substr(t, 1, 1) != "/" && t !~ /<.*>/ && t !~ /[^A-Za-z0-9._+\/-]/ && index(t, "/") > 0 && t ~ /\.md$/) {
+            printf "B\034%s\034%d\034%s\n", FILENAME, FNR, t
+          }
+        }
+        if (FNR <= toc_max) {
+          s = $0
+          while ((idx = index(s, toc_pat)) > 0) {
+            toc[FILENAME]++
+            s = substr(s, idx + length(toc_pat))
+          }
+        }
+      }
+      END {
+        for (f in toc) {
+          printf "T\034%s\034%d\034\n", f, toc[f]
+        }
+      }
+    ' "${ALL_MD[@]}"
   )
 }
 
-count_toc_links() {
-  local count
-  count="$(head -n "$TOC_SCAN_LINES" "$1" 2>/dev/null | { grep -F -o "$TOC_ANCHOR_MARKER" || true; } | wc -l | tr -d '[:space:]')"
-  printf '%s' "${count:-0}"
+collect_linked_targets() {
+  local _clt_src="$1" _clt_base="$2" _clt_map="$3" _clt_ln _clt_target
+  local -n _clt_out="$_clt_map"
+  [[ -n "${MD_LINKS_CACHE[$_clt_src]:-}" ]] || return 0
+  while IFS=$'\t' read -r _clt_ln _clt_target; do
+    [[ -z "${_clt_target:-}" ]] && continue
+    normalize_path_var "$_clt_base/$_clt_target"
+    if [[ -n "$REPLY" && -f "$REPLY" ]]; then
+      _clt_out["$REPLY"]=1
+    fi
+  done <<<"${MD_LINKS_CACHE[$_clt_src]}"
 }
 
-extract_md_links() {
-  { grep -n -o '\][(][^)#][^)]*[)]' "$1" 2>/dev/null || true; } |
-    sed -E 's/^([0-9]+):\]\(([^)]*)\)$/\1\t\2/' |
-    while IFS=$'\t' read -r ln target; do
-      target="${target%%#*}"
-      case "$target" in
-        http://* | https://* | mailto:* | *\<*\>*) continue ;;
-        *.md) printf '%s\t%s\n' "$ln" "$target" ;;
-        *) continue ;;
-      esac
-    done
-}
-
-extract_backtick_md_paths() {
-  local hit ln span target
-  # shellcheck disable=SC2016  # literal backticks delimit inline code spans
-  { grep -n -oE '`[^`[:space:]]+`' "$1" 2>/dev/null || true; } |
-    while IFS= read -r hit; do
-      ln="${hit%%:*}"
-      span="${hit#*:}"
-      span="${span//\`/}"
-      target="${span%%#*}"
-      case "$target" in
-        /* | *\<*\>* | *[!A-Za-z0-9._+/-]*) continue ;;
-        */*.md) printf '%s\t%s\n' "$ln" "$target" ;;
-        *) continue ;;
-      esac
-    done
+reject_cross_file_links() {
+  local f="$1" label="$2" ln target
+  [[ -n "${MD_LINKS_CACHE[$f]:-}" ]] || return 0
+  while IFS=$'\t' read -r ln target; do
+    [[ -z "${target:-}" ]] && continue
+    chains=$((chains + 1))
+    fail "${label} $f:$ln -> $target"
+  done <<<"${MD_LINKS_CACHE[$f]}"
 }
 
 collect_md_files() {
@@ -235,128 +219,36 @@ collect_md_files() {
 }
 
 resolve_repo_target() {
-  local rel_target="$1" prefix_before prefix_dir sub
+  local rel_target="$1" lookup base top check_path
   target_resolved=0
   if [[ "$rel_target" == *\<*\>* ]]; then
-    prefix_before="${rel_target%%<*}"
-    prefix_dir="${prefix_before%/}"
-    case "$prefix_dir" in
-      "$DEFAULT_PROMPTS_DIR")
-        if [[ -d "$PROMPTS_DIR" ]]; then target_resolved=1; fi
-        ;;
-      "$DEFAULT_PROMPTS_DIR"/*)
-        sub="${prefix_dir#"$DEFAULT_PROMPTS_DIR"/}"
-        if [[ -d "$PROMPTS_DIR/$sub" ]]; then target_resolved=1; fi
-        ;;
-      "$ADAPTERS_DIRNAME")
-        if [[ -n "$ADAPTERS_DIR" ]]; then
-          if [[ -d "$ADAPTERS_DIR" ]]; then target_resolved=1; fi
-        elif [[ -d "$repo_root/$ADAPTERS_DIRNAME" ]]; then
-          target_resolved=1
-        fi
-        ;;
-      "$ADAPTERS_DIRNAME"/*)
-        sub="${prefix_dir#"$ADAPTERS_DIRNAME"/}"
-        if [[ -n "$ADAPTERS_DIR" ]]; then
-          if [[ -d "$ADAPTERS_DIR/$sub" ]]; then target_resolved=1; fi
-        elif [[ -d "$repo_root/$prefix_dir" ]]; then
-          target_resolved=1
-        fi
-        ;;
-      "$STARTERS_DIRNAME")
-        if [[ -n "$STARTERS_DIR" ]]; then
-          if [[ -d "$STARTERS_DIR" ]]; then target_resolved=1; fi
-        elif [[ -d "$repo_root/$STARTERS_DIRNAME" ]]; then
-          target_resolved=1
-        fi
-        ;;
-      "$STARTERS_DIRNAME"/*)
-        sub="${prefix_dir#"$STARTERS_DIRNAME"/}"
-        if [[ -n "$STARTERS_DIR" ]]; then
-          if [[ -d "$STARTERS_DIR/$sub" ]]; then target_resolved=1; fi
-        elif [[ -d "$repo_root/$prefix_dir" ]]; then
-          target_resolved=1
-        fi
-        ;;
-      "$TASKS_DIRNAME")
-        if [[ -n "$TASKS_DIR" ]]; then
-          if [[ -d "$TASKS_DIR" ]]; then target_resolved=1; fi
-        elif [[ -d "$repo_root/$TASKS_DIRNAME" ]]; then
-          target_resolved=1
-        fi
-        ;;
-      "$TASKS_DIRNAME"/*)
-        sub="${prefix_dir#"$TASKS_DIRNAME"/}"
-        if [[ -n "$TASKS_DIR" ]]; then
-          if [[ -d "$TASKS_DIR/$sub" ]]; then target_resolved=1; fi
-        elif [[ -d "$repo_root/$prefix_dir" ]]; then
-          target_resolved=1
-        fi
-        ;;
-      *)
-        if [[ -n "$prefix_dir" && -d "$repo_root/$prefix_dir" ]]; then target_resolved=1; fi
-        ;;
-    esac
-    return 0
+    lookup="${rel_target%%<*}"
+    lookup="${lookup%/}"
+    [[ -n "$lookup" ]] || return 0
+  else
+    lookup="$rel_target"
   fi
 
-  case "$rel_target" in
-    "$DEFAULT_PROMPTS_DIR")
-      if [[ -d "$PROMPTS_DIR" ]]; then target_resolved=1; fi
-      ;;
-    "$DEFAULT_PROMPTS_DIR"/*)
-      sub="${rel_target#"$DEFAULT_PROMPTS_DIR"/}"
-      if [[ -f "$PROMPTS_DIR/$sub" || -d "$PROMPTS_DIR/$sub" ]]; then target_resolved=1; fi
-      ;;
-    "$ADAPTERS_DIRNAME")
-      if [[ -n "$ADAPTERS_DIR" ]]; then
-        if [[ -d "$ADAPTERS_DIR" ]]; then target_resolved=1; fi
-      elif [[ -d "$repo_root/$ADAPTERS_DIRNAME" ]]; then
-        target_resolved=1
-      fi
-      ;;
-    "$ADAPTERS_DIRNAME"/*)
-      sub="${rel_target#"$ADAPTERS_DIRNAME"/}"
-      if [[ -n "$ADAPTERS_DIR" ]]; then
-        if [[ -f "$ADAPTERS_DIR/$sub" || -d "$ADAPTERS_DIR/$sub" ]]; then target_resolved=1; fi
-      elif [[ -f "$repo_root/$rel_target" || -d "$repo_root/$rel_target" ]]; then
-        target_resolved=1
-      fi
-      ;;
-    "$STARTERS_DIRNAME")
-      if [[ -n "$STARTERS_DIR" ]]; then
-        if [[ -d "$STARTERS_DIR" ]]; then target_resolved=1; fi
-      elif [[ -d "$repo_root/$STARTERS_DIRNAME" ]]; then
-        target_resolved=1
-      fi
-      ;;
-    "$STARTERS_DIRNAME"/*)
-      sub="${rel_target#"$STARTERS_DIRNAME"/}"
-      if [[ -n "$STARTERS_DIR" ]]; then
-        if [[ -f "$STARTERS_DIR/$sub" || -d "$STARTERS_DIR/$sub" ]]; then target_resolved=1; fi
-      elif [[ -f "$repo_root/$rel_target" || -d "$repo_root/$rel_target" ]]; then
-        target_resolved=1
-      fi
-      ;;
-    "$TASKS_DIRNAME")
-      if [[ -n "$TASKS_DIR" ]]; then
-        if [[ -d "$TASKS_DIR" ]]; then target_resolved=1; fi
-      elif [[ -d "$repo_root/$TASKS_DIRNAME" ]]; then
-        target_resolved=1
-      fi
-      ;;
-    "$TASKS_DIRNAME"/*)
-      sub="${rel_target#"$TASKS_DIRNAME"/}"
-      if [[ -n "$TASKS_DIR" ]]; then
-        if [[ -f "$TASKS_DIR/$sub" || -d "$TASKS_DIR/$sub" ]]; then target_resolved=1; fi
-      elif [[ -f "$repo_root/$rel_target" || -d "$repo_root/$rel_target" ]]; then
-        target_resolved=1
-      fi
-      ;;
-    *)
-      if [[ -f "$repo_root/$rel_target" || -d "$repo_root/$rel_target" ]]; then target_resolved=1; fi
-      ;;
+  top="${lookup%%/*}"
+  case "$top" in
+    "$DEFAULT_PROMPTS_DIR") base="$PROMPTS_DIR" ;;
+    "$ADAPTERS_DIRNAME") base="${ADAPTERS_DIR:-$repo_root/$ADAPTERS_DIRNAME}" ;;
+    "$STARTERS_DIRNAME") base="${STARTERS_DIR:-$repo_root/$STARTERS_DIRNAME}" ;;
+    "$TASKS_DIRNAME") base="${TASKS_DIR:-$repo_root/$TASKS_DIRNAME}" ;;
+    *) base="$repo_root/$top" ;;
   esac
+
+  if [[ "$lookup" == */* ]]; then
+    check_path="$base/${lookup#*/}"
+  else
+    check_path="$base"
+  fi
+
+  if [[ "$rel_target" == *\<*\>* || ("$lookup" != */* && ("$top" == "$DEFAULT_PROMPTS_DIR" || "$top" == "$ADAPTERS_DIRNAME" || "$top" == "$STARTERS_DIRNAME" || "$top" == "$TASKS_DIRNAME")) ]]; then
+    [[ -d "$check_path" ]] && target_resolved=1
+  else
+    [[ -f "$check_path" || -d "$check_path" ]] && target_resolved=1
+  fi
   return 0
 }
 
@@ -368,6 +260,22 @@ expected_self_contained() {
   printf '%s' "$SELF_CONTAINED_FOOTER"
 }
 
+usage_err() {
+  echo "check-prompts.sh: $*" >&2
+  exit "$EXIT_USAGE"
+}
+
+require_opt_arg() {
+  (($2 < 2)) && usage_err "$1 requires a path"
+  return 0
+}
+
+set_prompts_dir() {
+  [[ "$PROMPTS_SET" -eq 1 ]] && usage_err "$2"
+  PROMPTS_DIR="$1"
+  PROMPTS_SET=1
+}
+
 parse_args() {
   while [[ $# -gt 0 ]]; do
     case "$1" in
@@ -376,64 +284,36 @@ parse_args() {
         exit "$EXIT_OK"
         ;;
       --prompts-dir)
-        if [[ $# -lt 2 ]]; then
-          echo "check-prompts.sh: --prompts-dir requires a path" >&2
-          exit "$EXIT_USAGE"
-        fi
-        if [[ "$PROMPTS_SET" -eq 1 ]]; then
-          echo "check-prompts.sh: prompts directory specified more than once" >&2
-          exit "$EXIT_USAGE"
-        fi
-        PROMPTS_DIR="$2"
-        PROMPTS_SET=1
+        require_opt_arg "$1" "$#"
+        set_prompts_dir "$2" "prompts directory specified more than once"
         shift 2
         ;;
       --adapters-dir)
-        if [[ $# -lt 2 ]]; then
-          echo "check-prompts.sh: --adapters-dir requires a path" >&2
-          exit "$EXIT_USAGE"
-        fi
+        require_opt_arg "$1" "$#"
         ADAPTERS_DIR="$2"
         ADAPTERS_EXPLICIT=1
         shift 2
         ;;
       --starters-dir)
-        if [[ $# -lt 2 ]]; then
-          echo "check-prompts.sh: --starters-dir requires a path" >&2
-          exit "$EXIT_USAGE"
-        fi
+        require_opt_arg "$1" "$#"
         STARTERS_DIR="$2"
         STARTERS_EXPLICIT=1
         shift 2
         ;;
       --tasks-dir)
-        if [[ $# -lt 2 ]]; then
-          echo "check-prompts.sh: --tasks-dir requires a path" >&2
-          exit "$EXIT_USAGE"
-        fi
+        require_opt_arg "$1" "$#"
         TASKS_DIR="$2"
         TASKS_EXPLICIT=1
         shift 2
         ;;
       --deny-file)
-        if [[ $# -lt 2 ]]; then
-          echo "check-prompts.sh: --deny-file requires a path" >&2
-          exit "$EXIT_USAGE"
-        fi
+        require_opt_arg "$1" "$#"
         DENY_FILE="$2"
         shift 2
         ;;
-      --*)
-        echo "check-prompts.sh: unknown option: $1" >&2
-        exit "$EXIT_USAGE"
-        ;;
+      --*) usage_err "unknown option: $1" ;;
       *)
-        if [[ "$PROMPTS_SET" -eq 1 ]]; then
-          echo "check-prompts.sh: unexpected positional argument: $1" >&2
-          exit "$EXIT_USAGE"
-        fi
-        PROMPTS_DIR="$1"
-        PROMPTS_SET=1
+        set_prompts_dir "$1" "unexpected positional argument: $1"
         shift
         ;;
     esac
@@ -444,30 +324,18 @@ resolve_sibling_dir() {
   local explicit="$1" current="$2" name="$3" label="$4" parent="$5" sibling
   if [[ "$explicit" -eq 1 ]]; then
     current="${current%/}"
-    if [[ ! -d "$current" ]]; then
-      echo "check-prompts.sh: ${label} directory not found: $current" >&2
-      exit "$EXIT_USAGE"
-    fi
+    [[ -d "$current" ]] || usage_err "${label} directory not found: $current"
     printf '%s' "$current"
     return 0
   fi
-  if [[ "$parent" == "." ]]; then
-    sibling="$name"
-  else
-    sibling="$parent/$name"
-  fi
-  if [[ -d "$sibling" ]]; then
-    printf '%s' "$sibling"
-  fi
+  if [[ "$parent" == "." ]]; then sibling="$name"; else sibling="$parent/$name"; fi
+  if [[ -d "$sibling" ]]; then printf '%s' "$sibling"; fi
 }
 
 resolve_directories() {
   local prompts_parent
   PROMPTS_DIR="${PROMPTS_DIR%/}"
-  if [[ ! -d "$PROMPTS_DIR" ]]; then
-    echo "check-prompts.sh: prompts directory not found: $PROMPTS_DIR" >&2
-    exit "$EXIT_USAGE"
-  fi
+  [[ -d "$PROMPTS_DIR" ]] || usage_err "prompts directory not found: $PROMPTS_DIR"
 
   ROOT_FILE="$PROMPTS_DIR/$ROOT_FILENAME"
   if [[ ! -f "$ROOT_FILE" ]]; then
@@ -477,15 +345,10 @@ resolve_directories() {
 
   prompts_parent="$(dirname "$PROMPTS_DIR")"
   repo_root="$prompts_parent"
-
   ADAPTERS_DIR="$(resolve_sibling_dir "$ADAPTERS_EXPLICIT" "$ADAPTERS_DIR" "$ADAPTERS_DIRNAME" "adapters" "$prompts_parent")"
   STARTERS_DIR="$(resolve_sibling_dir "$STARTERS_EXPLICIT" "$STARTERS_DIR" "$STARTERS_DIRNAME" "starters" "$prompts_parent")"
   TASKS_DIR="$(resolve_sibling_dir "$TASKS_EXPLICIT" "$TASKS_DIR" "$TASKS_DIRNAME" "tasks" "$prompts_parent")"
-
-  if [[ -n "$DENY_FILE" && ! -f "$DENY_FILE" ]]; then
-    echo "check-prompts.sh: deny file not found: $DENY_FILE" >&2
-    exit "$EXIT_USAGE"
-  fi
+  if [[ -n "$DENY_FILE" && ! -f "$DENY_FILE" ]]; then usage_err "deny file not found: $DENY_FILE"; fi
 }
 
 collect_inventory() {
@@ -503,99 +366,82 @@ collect_inventory() {
 }
 
 validate_no_nested_siblings() {
-  if [[ -d "$PROMPTS_DIR/$ADAPTERS_DIRNAME" ]]; then
-    fail "legacy nested ${ADAPTERS_DIRNAME} directory not permitted inside $PROMPTS_DIR (move to sibling ${ADAPTERS_DIRNAME}/)"
-  fi
-  if [[ -d "$PROMPTS_DIR/$STARTERS_DIRNAME" ]]; then
-    fail "legacy nested ${STARTERS_DIRNAME} directory not permitted inside $PROMPTS_DIR (move to sibling ${STARTERS_DIRNAME}/)"
-  fi
-  if [[ -d "$PROMPTS_DIR/$TASKS_DIRNAME" ]]; then
-    fail "legacy nested ${TASKS_DIRNAME} directory not permitted inside $PROMPTS_DIR (move to sibling ${TASKS_DIRNAME}/)"
-  fi
+  local sub
+  for sub in "$ADAPTERS_DIRNAME" "$STARTERS_DIRNAME" "$TASKS_DIRNAME"; do
+    if [[ -d "$PROMPTS_DIR/$sub" ]]; then
+      fail "legacy nested ${sub} directory not permitted inside $PROMPTS_DIR (move to sibling ${sub}/)"
+    fi
+  done
 }
 
-parent_prefix_to_repo_root() {
-  local dir="$1" base_root="$2" rel_dir rest prefix="../"
+parent_prefix_to_repo_root_var() {
+  local dir="$1" base_root="$2" rest prefix="../"
   if [[ "$dir" != "$base_root" ]]; then
-    rel_dir="${dir#"$base_root"/}"
     prefix="../../"
-    rest="$rel_dir"
+    rest="${dir#"$base_root"/}"
     while [[ "$rest" == */* ]]; do
       prefix+="../"
       rest="${rest#*/}"
     done
   fi
-  printf '%s' "$prefix"
+  REPLY="$prefix"
+}
+
+check_allow_repo_root() {
+  local target="$1" allow_repo_root="$2" parent_prefix="$3" repo_rel
+  target_resolved=0
+  [[ -n "$allow_repo_root" && "$target" == "$parent_prefix"* ]] || return 0
+  repo_rel="${target#"$parent_prefix"}"
+  [[ "$repo_rel" != ../* ]] || return 0
+  resolve_repo_target "$repo_rel"
+}
+
+resolve_non_local_pointer() {
+  local base_root="$1" allow_repo_root="$2" parent_prefix="$3" target="$4" is_bt="$5"
+  target_resolved=0
+  if ((is_bt == 0)) || [[ "$target" == ../* ]]; then
+    check_allow_repo_root "$target" "$allow_repo_root" "$parent_prefix"
+    return 0
+  fi
+  if [[ -f "$base_root/$target" || (-n "$allow_repo_root" && -f "$allow_repo_root/$target") ]]; then
+    target_resolved=1
+    return 0
+  fi
+  if [[ -n "$allow_repo_root" ]]; then
+    resolve_repo_target "$target"
+  fi
+}
+
+scan_pointer_cache() {
+  local dir="$1" base_root="$2" allow_repo_root="$3" parent_prefix="$4" f="$5" cache_str="$6" is_bt="$7" _spc_seen="$8"
+  local -n seen_ref="$_spc_seen"
+  local ln target key
+  [[ -n "$cache_str" ]] || return 0
+  while IFS=$'\t' read -r ln target; do
+    [[ -z "${target:-}" ]] && continue
+    key="${ln}:${target}"
+    [[ -n "${seen_ref[$key]:-}" ]] && continue
+    seen_ref["$key"]=1
+    pointers=$((pointers + 1))
+    [[ -f "$dir/$target" ]] && continue
+    resolve_non_local_pointer "$base_root" "$allow_repo_root" "$parent_prefix" "$target" "$is_bt"
+    ((target_resolved == 1)) && continue
+    unresolved=$((unresolved + 1))
+    fail "unresolved pointer $f:$ln -> $target"
+  done <<<"$cache_str"
 }
 
 check_pointers_in_file() {
-  local f="$1" base_root="$2" allow_repo_root="$3" dir ln target key parent_prefix="" repo_rel
-  dir="$(dirname "$f")"
+  local f="$1" base_root="$2" allow_repo_root="$3" dir parent_prefix=""
+  # shellcheck disable=SC2034  # passed by name to scan_pointer_cache across both pointer types
+  local -A seen=()
+  if [[ "$f" == */* ]]; then dir="${f%/*}"; else dir="."; fi
   if [[ -n "$allow_repo_root" ]]; then
-    parent_prefix="$(parent_prefix_to_repo_root "$dir" "$base_root")"
+    parent_prefix_to_repo_root_var "$dir" "$base_root"
+    parent_prefix="$REPLY"
   fi
-  local -A seen_md=()
-  while IFS=$'\t' read -r ln target; do
-    [[ -z "${target:-}" ]] && continue
-    key="${ln}:${target}"
-    [[ -n "${seen_md[$key]:-}" ]] && continue
-    seen_md[$key]=1
-    pointers=$((pointers + 1))
-    if [[ -f "$dir/$target" ]]; then
-      continue
-    fi
-    if [[ -n "$allow_repo_root" && "$target" == "$parent_prefix"* ]]; then
-      repo_rel="${target#"$parent_prefix"}"
-      if [[ "$repo_rel" != ../* ]]; then
-        resolve_repo_target "$repo_rel"
-        if ((target_resolved == 1)); then
-          continue
-        fi
-      fi
-    fi
-    unresolved=$((unresolved + 1))
-    fail "unresolved pointer $f:$ln -> $target"
-  done < <(extract_md_links "$f")
-
-  local -A seen_bt=()
-  while IFS=$'\t' read -r ln target; do
-    [[ -z "${target:-}" ]] && continue
-    key="${ln}:${target}"
-    [[ -n "${seen_bt[$key]:-}" || -n "${seen_md[$key]:-}" ]] && continue
-    seen_bt[$key]=1
-    pointers=$((pointers + 1))
-    if [[ -f "$dir/$target" ]]; then
-      continue
-    fi
-    if [[ "$target" == ../* ]]; then
-      if [[ -n "$allow_repo_root" && "$target" == "$parent_prefix"* ]]; then
-        repo_rel="${target#"$parent_prefix"}"
-        if [[ "$repo_rel" != ../* ]]; then
-          resolve_repo_target "$repo_rel"
-          if ((target_resolved == 1)); then
-            continue
-          fi
-        fi
-      fi
-      unresolved=$((unresolved + 1))
-      fail "unresolved pointer $f:$ln -> $target"
-      continue
-    fi
-    if [[ -f "$base_root/$target" ]]; then
-      continue
-    fi
-    if [[ -n "$allow_repo_root" ]]; then
-      if [[ -f "$allow_repo_root/$target" ]]; then
-        continue
-      fi
-      resolve_repo_target "$target"
-      if ((target_resolved == 1)); then
-        continue
-      fi
-    fi
-    unresolved=$((unresolved + 1))
-    fail "unresolved pointer $f:$ln -> $target"
-  done < <(extract_backtick_md_paths "$f")
+  scan_pointer_cache "$dir" "$base_root" "$allow_repo_root" "$parent_prefix" "$f" "${MD_LINKS_CACHE[$f]:-}" 0 seen
+  scan_pointer_cache "$dir" "$base_root" "$allow_repo_root" "$parent_prefix" "$f" "${BT_PATHS_CACHE[$f]:-}" 1 seen
 }
 
 validate_raw_urls_in_file() {
@@ -622,128 +468,88 @@ validate_raw_urls_in_file() {
 
 validate_pointers() {
   local f adapters_parent rel
-  for f in "${PROMPTS_MD[@]}"; do
-    check_pointers_in_file "$f" "$PROMPTS_DIR" ""
-  done
-
+  for f in "${PROMPTS_MD[@]}"; do check_pointers_in_file "$f" "$PROMPTS_DIR" ""; done
   if [[ -n "$ADAPTERS_DIR" ]]; then
-    adapters_parent="$(dirname "$ADAPTERS_DIR")"
-    for f in "${ADAPTER_MD[@]}"; do
-      check_pointers_in_file "$f" "$ADAPTERS_DIR" "$adapters_parent"
-    done
+    if [[ "$ADAPTERS_DIR" == */* ]]; then adapters_parent="${ADAPTERS_DIR%/*}"; else adapters_parent="."; fi
+    for f in "${ADAPTER_MD[@]}"; do check_pointers_in_file "$f" "$ADAPTERS_DIR" "$adapters_parent"; done
   fi
-
   if [[ -n "$STARTERS_DIR" ]]; then
     for f in "${STARTER_MD[@]}"; do
       rel="${f#"$STARTERS_DIR"/}"
-      if [[ "$rel" == "$SELF_CONTAINED_FILENAME" ]]; then
-        continue
-      fi
+      [[ "$rel" == "$SELF_CONTAINED_FILENAME" ]] && continue
       check_pointers_in_file "$f" "$STARTERS_DIR" "$repo_root"
     done
   fi
-
   if [[ -n "$TASKS_DIR" ]]; then
     for f in "${TASK_MD[@]}"; do
-      if [[ "$(basename "$f")" == "$TASK_VERBATIM_FILENAME" ]]; then
-        continue
-      fi
+      [[ "${f##*/}" == "$TASK_VERBATIM_FILENAME" ]] && continue
       check_pointers_in_file "$f" "$TASKS_DIR" "$repo_root"
     done
   fi
 }
 
 validate_core_hub_and_spoke() {
-  local _ln target norm f rel ln
+  local f rel
   local -A root_targets=()
-  while IFS=$'\t' read -r _ln target; do
-    [[ -z "${target:-}" ]] && continue
-    norm="$(normalize_path "$PROMPTS_DIR/$target")"
-    if [[ -n "$norm" && -f "$norm" ]]; then
-      root_targets[$norm]=1
-    fi
-  done < <(extract_md_links "$ROOT_FILE")
-
+  collect_linked_targets "$ROOT_FILE" "$PROMPTS_DIR" root_targets
   for f in "${PROMPTS_MD[@]}"; do
     rel="${f#"$PROMPTS_DIR"/}"
     [[ "$rel" == */* ]] || continue
-    norm="$(normalize_path "$f")"
-    if [[ -z "${root_targets[$norm]:-}" ]]; then
+    normalize_path_var "$f"
+    if [[ -z "${root_targets[$REPLY]:-}" ]]; then
       orphans=$((orphans + 1))
       fail "orphan spoke not linked directly from $ROOT_FILE: $f"
     fi
-    while IFS=$'\t' read -r ln target; do
-      [[ -z "${target:-}" ]] && continue
-      chains=$((chains + 1))
-      fail "spoke-to-spoke link in $f:$ln -> $target"
-    done < <(extract_md_links "$f")
+    reject_cross_file_links "$f" "spoke-to-spoke link in"
   done
 }
 
+check_registered_slug() {
+  local kind="$1" slug="$2" f="$3"
+  if [[ -z "${VENDOR_GROUPS[$slug]:-}" || "$slug" == "host-config" ]]; then
+    fail "unregistered ${kind} slug '$slug': $f"
+  fi
+}
+
 validate_adapters() {
-  local adapters_readme _ln target norm f rel ln slug
+  local adapters_readme f rel slug
   if [[ -n "$ADAPTERS_DIR" ]]; then
     adapters_readme="$ADAPTERS_DIR/$ADAPTERS_CATALOG_FILENAME"
     local -A adapter_catalog_targets=()
     if [[ -f "$adapters_readme" ]]; then
-      while IFS=$'\t' read -r _ln target; do
-        [[ -z "${target:-}" ]] && continue
-        norm="$(normalize_path "$ADAPTERS_DIR/$target")"
-        if [[ -n "$norm" && -f "$norm" ]]; then
-          adapter_catalog_targets[$norm]=1
-        fi
-      done < <(extract_md_links "$adapters_readme")
+      collect_linked_targets "$adapters_readme" "$ADAPTERS_DIR" adapter_catalog_targets
     fi
 
     for f in "${ADAPTER_MD[@]}"; do
       rel="${f#"$ADAPTERS_DIR"/}"
-      norm="$(normalize_path "$f")"
+      normalize_path_var "$f"
       case "$rel" in
-        "$ADAPTERS_CATALOG_FILENAME")
-          continue
-          ;;
-        "$ADAPTER_TEMPLATE_FILENAME")
-          while IFS=$'\t' read -r ln target; do
-            [[ -z "${target:-}" ]] && continue
-            chains=$((chains + 1))
-            fail "cross-file Markdown link in adapter template $f:$ln -> $target"
-          done < <(extract_md_links "$f")
-          ;;
-        */*)
-          fail "nested adapter path not permitted (expected ${ADAPTERS_DIRNAME}/<slug>.md): $f"
-          ;;
+        "$ADAPTERS_CATALOG_FILENAME") continue ;;
+        "$ADAPTER_TEMPLATE_FILENAME") reject_cross_file_links "$f" "cross-file Markdown link in adapter template" ;;
+        */*) fail "nested adapter path not permitted (expected ${ADAPTERS_DIRNAME}/<slug>.md): $f" ;;
         *)
           if [[ ! "$rel" =~ $ADAPTER_SLUG_RE ]]; then
             fail "invalid adapter filename (expected lowercase hyphenated <slug>.md): $f"
             continue
           fi
           slug="${rel%.md}"
-          if [[ -z "${VENDOR_GROUPS[$slug]:-}" || "$slug" == "host-config" ]]; then
-            fail "unregistered adapter harness slug '$slug': $f"
-          fi
+          check_registered_slug "adapter harness" "$slug" "$f"
           adapters=$((adapters + 1))
-          if [[ -f "$adapters_readme" && -z "${adapter_catalog_targets[$norm]:-}" ]]; then
+          if [[ -f "$adapters_readme" && -z "${adapter_catalog_targets[$REPLY]:-}" ]]; then
             fail "adapter not cataloged in $adapters_readme: $f"
           fi
-          while IFS=$'\t' read -r ln target; do
-            [[ -z "${target:-}" ]] && continue
-            chains=$((chains + 1))
-            fail "cross-file Markdown link in adapter $f:$ln -> $target"
-          done < <(extract_md_links "$f")
+          reject_cross_file_links "$f" "cross-file Markdown link in adapter"
           ;;
       esac
     done
 
     if ((adapters > 0)); then
-      if [[ ! -f "$adapters_readme" ]]; then
-        fail "missing adapter catalog: $adapters_readme"
-      fi
+      if [[ ! -f "$adapters_readme" ]]; then fail "missing adapter catalog: $adapters_readme"; fi
       if ! grep -Fq "$ADAPTER_LOAD_TOKEN" "$ROOT_FILE"; then
         fail "$ROOT_FILE missing generic adapter loading directive ($ADAPTER_LOAD_TOKEN)"
       fi
     fi
   fi
-
   if grep -Fq "$ADAPTER_FORBIDDEN_LINK" "$ROOT_FILE"; then
     fail "$ROOT_FILE must use backticked $ADAPTER_LOAD_TOKEN instead of a Markdown link with <...>"
   fi
@@ -751,17 +557,11 @@ validate_adapters() {
 
 validate_starters() {
   [[ -n "$STARTERS_DIR" ]] || return 0
-  local starters_readme _ln target norm f rel self_contained_file expected_tmp
+  local starters_readme f rel self_contained_file expected_tmp
   starters_readme="$STARTERS_DIR/$STARTERS_CATALOG_FILENAME"
   local -A starter_catalog_targets=()
   if [[ -f "$starters_readme" ]]; then
-    while IFS=$'\t' read -r _ln target; do
-      [[ -z "${target:-}" ]] && continue
-      norm="$(normalize_path "$STARTERS_DIR/$target")"
-      if [[ -n "$norm" && -f "$norm" ]]; then
-        starter_catalog_targets[$norm]=1
-      fi
-    done < <(extract_md_links "$starters_readme")
+    collect_linked_targets "$starters_readme" "$STARTERS_DIR" starter_catalog_targets
   fi
 
   local -a all_starter_files=()
@@ -769,9 +569,7 @@ validate_starters() {
   for f in "${all_starter_files[@]}"; do
     rel="${f#"$STARTERS_DIR"/}"
     case "$rel" in
-      "$STARTERS_CATALOG_FILENAME")
-        continue
-        ;;
+      "$STARTERS_CATALOG_FILENAME") continue ;;
       */*)
         fail "nested starter path not permitted (expected ${STARTERS_DIRNAME}/<slug>.md): $f"
         continue
@@ -783,8 +581,8 @@ validate_starters() {
         fi
         STARTER_FILES+=("$f")
         starters=$((starters + 1))
-        norm="$(normalize_path "$f")"
-        if [[ -f "$starters_readme" && -z "${starter_catalog_targets[$norm]:-}" ]]; then
+        normalize_path_var "$f"
+        if [[ -f "$starters_readme" && -z "${starter_catalog_targets[$REPLY]:-}" ]]; then
           fail "starter not cataloged in $starters_readme: $f"
         fi
         validate_raw_urls_in_file "$f" "starter"
@@ -792,9 +590,7 @@ validate_starters() {
     esac
   done
 
-  if ((starters > 0)) && [[ ! -f "$starters_readme" ]]; then
-    fail "missing starters catalog: $starters_readme"
-  fi
+  if ((starters > 0)) && [[ ! -f "$starters_readme" ]]; then fail "missing starters catalog: $starters_readme"; fi
 
   self_contained_file="$STARTERS_DIR/$SELF_CONTAINED_FILENAME"
   if [[ ! -f "$self_contained_file" ]]; then
@@ -812,21 +608,23 @@ validate_starters() {
 }
 
 validate_task_catalog_metadata() {
-  local tasks_readme="$1" line ln=0 target norm rest col_cat col_slot
+  local tasks_readme="$1" line ln=0 target rest col_cat col_slot
   local catalog_row_re='^\|[[:space:]]*\[[^]]+\]\(([^)]+/README\.md)\)[[:space:]]*\|'
   while IFS= read -r line || [[ -n "$line" ]]; do
     ln=$((ln + 1))
     [[ "$line" =~ $catalog_row_re ]] || continue
     target="${BASH_REMATCH[1]}"
-    norm="$(normalize_path "$TASKS_DIR/$target")"
-    if [[ -n "$norm" && -f "$norm" ]]; then
-      task_catalog_targets[$norm]=1
+    normalize_path_var "$TASKS_DIR/$target"
+    if [[ -n "$REPLY" && -f "$REPLY" ]]; then
+      task_catalog_targets[$REPLY]=1
     fi
     rest="${line#|}"
     rest="${rest#*|}"
-    col_cat="$(trim_ws "${rest%%|*}")"
+    trim_ws_var "${rest%%|*}"
+    col_cat="$REPLY"
     rest="${rest#*|}"
-    col_slot="$(trim_ws "${rest%%|*}")"
+    trim_ws_var "${rest%%|*}"
+    col_slot="$REPLY"
     if [[ -z "${VALID_TASK_CATEGORIES[$col_cat]:-}" ]]; then
       fail "invalid task category '$col_cat' in $tasks_readme:$ln (allowed: Code Quality, Performance, Testing, UX & Copy, Agent Ops, Backlog)"
     fi
@@ -836,10 +634,33 @@ validate_task_catalog_metadata() {
   done <"$tasks_readme"
 }
 
+parse_task_param_section() {
+  local _ptp_file="$1" _ptp_pat="$2" _ptp_any_pat="$3" _ptp_err="$4" _ptp_unescape="$5" _ptp_map="$6"
+  local -n _ptp_out="$_ptp_map"
+  local line in_section=0 name default
+  while IFS= read -r line || [[ -n "$line" ]]; do
+    if [[ "$line" == "## Parameters" ]]; then
+      in_section=1
+      continue
+    elif ((in_section == 1)) && [[ "$line" == "## "* ]]; then
+      break
+    fi
+    if ((in_section == 1)); then
+      if [[ "$line" =~ $_ptp_pat ]]; then
+        name="${BASH_REMATCH[1]}"
+        default="${BASH_REMATCH[2]}"
+        ((_ptp_unescape == 1)) && default="${default//\\|/|}"
+        _ptp_out["$name"]="$default"
+      elif [[ "$line" =~ $_ptp_any_pat ]]; then
+        fail "${_ptp_err} $_ptp_file (expected backticked name and default): $line"
+      fi
+    fi
+  done <"$_ptp_file"
+}
+
 validate_task_parameter_parity() {
-  local slice_readme="$1" prompt_file="$2" line in_section=0 name default
-  local -A prompt_params=()
-  local -A readme_params=()
+  local slice_readme="$1" prompt_file="$2" name
+  local -A prompt_params=() readme_params=()
   # shellcheck disable=SC2016  # backticks match literal Markdown inline code delimiters
   local prompt_param_re='^-[[:space:]]+`([A-Z][A-Z0-9_]*)`:[[:space:]]+`([^`]+)`'
   # shellcheck disable=SC2016  # backticks match literal Markdown inline code delimiters
@@ -849,43 +670,8 @@ validate_task_parameter_parity() {
   # shellcheck disable=SC2016  # backticks match literal Markdown inline code delimiters
   local readme_param_any_re='^\|[[:space:]]*`([A-Z][A-Z0-9_]*)`[[:space:]]*\|'
 
-  while IFS= read -r line || [[ -n "$line" ]]; do
-    if [[ "$line" == "## Parameters" ]]; then
-      in_section=1
-      continue
-    elif [[ "$in_section" -eq 1 && "$line" == "## "* ]]; then
-      break
-    fi
-    if [[ "$in_section" -eq 1 ]]; then
-      if [[ "$line" =~ $prompt_param_re ]]; then
-        name="${BASH_REMATCH[1]}"
-        default="${BASH_REMATCH[2]}"
-        prompt_params[$name]="$default"
-      elif [[ "$line" =~ $prompt_param_any_re ]]; then
-        fail "malformed parameter entry in $prompt_file (expected backticked name and default): $line"
-      fi
-    fi
-  done <"$prompt_file"
-
-  in_section=0
-  while IFS= read -r line || [[ -n "$line" ]]; do
-    if [[ "$line" == "## Parameters" ]]; then
-      in_section=1
-      continue
-    elif [[ "$in_section" -eq 1 && "$line" == "## "* ]]; then
-      break
-    fi
-    if [[ "$in_section" -eq 1 ]]; then
-      if [[ "$line" =~ $readme_param_re ]]; then
-        name="${BASH_REMATCH[1]}"
-        default="${BASH_REMATCH[2]}"
-        default="${default//\\|/|}"
-        readme_params[$name]="$default"
-      elif [[ "$line" =~ $readme_param_any_re ]]; then
-        fail "malformed parameter table row in $slice_readme (expected backticked name and default): $line"
-      fi
-    fi
-  done <"$slice_readme"
+  parse_task_param_section "$prompt_file" "$prompt_param_re" "$prompt_param_any_re" "malformed parameter entry in" 0 prompt_params
+  parse_task_param_section "$slice_readme" "$readme_param_re" "$readme_param_any_re" "malformed parameter table row in" 1 readme_params
 
   for name in "${!prompt_params[@]}"; do
     if [[ ! -v "readme_params[$name]" ]]; then
@@ -902,22 +688,29 @@ validate_task_parameter_parity() {
   done
 }
 
+verify_slice_member_linked() {
+  local _vsm_doc="$1" _vsm_readme="$2" _vsm_label="$3" _vsm_map="$4"
+  local -n _vsm_targets="$_vsm_map"
+  [[ -f "$_vsm_readme" ]] || return 0
+  normalize_path_var "$_vsm_doc"
+  if [[ -z "${_vsm_targets[$REPLY]:-}" ]]; then
+    orphans=$((orphans + 1))
+    fail "${_vsm_label} not linked in $_vsm_readme: $_vsm_doc"
+  fi
+}
+
 validate_tasks() {
   [[ -n "$TASKS_DIR" ]] || return 0
-  local tasks_readme _ln target norm f rel slice_slug rest hslug
+  local tasks_readme f rel slice_slug rest hslug
   tasks_readme="$TASKS_DIR/$TASKS_CATALOG_FILENAME"
   local -A task_catalog_targets=()
-  if [[ -f "$tasks_readme" ]]; then
-    validate_task_catalog_metadata "$tasks_readme"
-  fi
+  if [[ -f "$tasks_readme" ]]; then validate_task_catalog_metadata "$tasks_readme"; fi
 
   local -a all_task_files=()
   mapfile -t all_task_files < <(find "$TASKS_DIR" -type f | LC_ALL=C sort)
   for f in "${all_task_files[@]}"; do
     rel="${f#"$TASKS_DIR"/}"
-    if [[ "$rel" == "$TASKS_CATALOG_FILENAME" ]]; then
-      continue
-    fi
+    [[ "$rel" == "$TASKS_CATALOG_FILENAME" ]] && continue
     if [[ "$rel" != */* ]]; then
       fail "unexpected file in ${TASKS_DIRNAME}/ root (expected ${TASKS_CATALOG_FILENAME} or <slug>/...): $f"
       continue
@@ -929,8 +722,7 @@ validate_tasks() {
       continue
     fi
     case "$rest" in
-      "$TASKS_CATALOG_FILENAME" | "$TASK_PROMPT_FILENAME" | "$TASK_VERBATIM_FILENAME")
-        ;;
+      "$TASKS_CATALOG_FILENAME" | "$TASK_PROMPT_FILENAME" | "$TASK_VERBATIM_FILENAME") ;;
       "$TASK_HARNESSES_DIRNAME"/*.md)
         hslug="${rest#"$TASK_HARNESSES_DIRNAME"/}"
         if [[ "$hslug" == */* || ! "$hslug" =~ $ADAPTER_SLUG_RE ]]; then
@@ -938,19 +730,15 @@ validate_tasks() {
           continue
         fi
         hslug="${hslug%.md}"
-        if [[ -z "${VENDOR_GROUPS[$hslug]:-}" || "$hslug" == "host-config" ]]; then
-          fail "unregistered task harness overlay slug '$hslug': $f"
-        fi
+        check_registered_slug "task harness overlay" "$hslug" "$f"
         ;;
-      *)
-        fail "unexpected file path in task slice (allowed: README.md, ${TASK_PROMPT_FILENAME}, ${TASK_VERBATIM_FILENAME}, ${TASK_HARNESSES_DIRNAME}/<slug>.md): $f"
-        ;;
+      *) fail "unexpected file path in task slice (allowed: README.md, ${TASK_PROMPT_FILENAME}, ${TASK_VERBATIM_FILENAME}, ${TASK_HARNESSES_DIRNAME}/<slug>.md): $f" ;;
     esac
   done
 
   local -a task_slice_dirs=()
   mapfile -t task_slice_dirs < <(find "$TASKS_DIR" -mindepth 1 -maxdepth 1 -type d | LC_ALL=C sort)
-  local slice_dir slice_readme norm_readme has_prompt prompt_file verbatim_file harnesses_dir hf norm_hf ln
+  local slice_dir slice_readme has_prompt prompt_file verbatim_file harnesses_dir hf
   for slice_dir in "${task_slice_dirs[@]}"; do
     slice_slug="${slice_dir#"$TASKS_DIR"/}"
     if [[ ! "$slice_slug" =~ $TASK_SLUG_RE ]]; then
@@ -959,23 +747,18 @@ validate_tasks() {
     fi
     tasks=$((tasks + 1))
     slice_readme="$slice_dir/$TASKS_CATALOG_FILENAME"
+    # shellcheck disable=SC2034  # passed by name to collect_linked_targets and verify_slice_member_linked
     local -A slice_readme_targets=()
     if [[ ! -f "$slice_readme" ]]; then
       fail "task slice missing ${TASKS_CATALOG_FILENAME}: $slice_dir"
     else
       TASK_README_MD+=("$slice_readme")
-      norm_readme="$(normalize_path "$slice_readme")"
-      if [[ -f "$tasks_readme" && -z "${task_catalog_targets[$norm_readme]:-}" ]]; then
+      normalize_path_var "$slice_readme"
+      if [[ -f "$tasks_readme" && -z "${task_catalog_targets[$REPLY]:-}" ]]; then
         orphans=$((orphans + 1))
         fail "task slice not cataloged in $tasks_readme: $slice_dir"
       fi
-      while IFS=$'\t' read -r _ln target; do
-        [[ -z "${target:-}" ]] && continue
-        norm="$(normalize_path "$slice_dir/$target")"
-        if [[ -n "$norm" && -f "$norm" ]]; then
-          slice_readme_targets[$norm]=1
-        fi
-      done < <(extract_md_links "$slice_readme")
+      collect_linked_targets "$slice_readme" "$slice_dir" slice_readme_targets
       validate_raw_urls_in_file "$slice_readme" "task"
     fi
 
@@ -985,25 +768,13 @@ validate_tasks() {
     if [[ -f "$prompt_file" ]]; then
       has_prompt=1
       TASK_PROMPT_MD+=("$prompt_file")
-      if [[ -f "$slice_readme" ]]; then
-        norm="$(normalize_path "$prompt_file")"
-        if [[ -z "${slice_readme_targets[$norm]:-}" ]]; then
-          orphans=$((orphans + 1))
-          fail "task prompt not linked in $slice_readme: $prompt_file"
-        fi
-        validate_task_parameter_parity "$slice_readme" "$prompt_file"
-      fi
+      verify_slice_member_linked "$prompt_file" "$slice_readme" "task prompt" slice_readme_targets
+      if [[ -f "$slice_readme" ]]; then validate_task_parameter_parity "$slice_readme" "$prompt_file"; fi
     fi
     if [[ -f "$verbatim_file" ]]; then
       has_prompt=1
       TASK_VERBATIM_MD+=("$verbatim_file")
-      if [[ -f "$slice_readme" ]]; then
-        norm="$(normalize_path "$verbatim_file")"
-        if [[ -z "${slice_readme_targets[$norm]:-}" ]]; then
-          orphans=$((orphans + 1))
-          fail "task verbatim prompt not linked in $slice_readme: $verbatim_file"
-        fi
-      fi
+      verify_slice_member_linked "$verbatim_file" "$slice_readme" "task verbatim prompt" slice_readme_targets
     fi
     if ((has_prompt == 0)); then
       fail "task slice missing ${TASK_PROMPT_FILENAME} or ${TASK_VERBATIM_FILENAME}: $slice_dir"
@@ -1014,34 +785,21 @@ validate_tasks() {
       local -a slice_harness_files=()
       mapfile -t slice_harness_files < <(find "$harnesses_dir" -mindepth 1 -maxdepth 1 -type f -name '*.md' | LC_ALL=C sort)
       for hf in "${slice_harness_files[@]}"; do
-        hslug="$(basename "$hf" .md)"
-        if [[ ! "$(basename "$hf")" =~ $ADAPTER_SLUG_RE ]]; then
-          continue
-        fi
+        hslug="${hf##*/}"
+        [[ "$hslug" =~ $ADAPTER_SLUG_RE ]] || continue
         TASK_HARNESS_MD+=("$hf")
-        norm_hf="$(normalize_path "$hf")"
-        if [[ -f "$slice_readme" && -z "${slice_readme_targets[$norm_hf]:-}" ]]; then
-          orphans=$((orphans + 1))
-          fail "task harness overlay not linked in $slice_readme: $hf"
-        fi
-        while IFS=$'\t' read -r ln target; do
-          [[ -z "${target:-}" ]] && continue
-          chains=$((chains + 1))
-          fail "cross-file Markdown link in task harness overlay $hf:$ln -> $target"
-        done < <(extract_md_links "$hf")
+        verify_slice_member_linked "$hf" "$slice_readme" "task harness overlay" slice_readme_targets
+        reject_cross_file_links "$hf" "cross-file Markdown link in task harness overlay"
       done
     fi
     unset slice_readme_targets
   done
 
-  if ((tasks > 0)) && [[ ! -f "$tasks_readme" ]]; then
-    fail "missing tasks catalog: $tasks_readme"
-  fi
+  if ((tasks > 0)) && [[ ! -f "$tasks_readme" ]]; then fail "missing tasks catalog: $tasks_readme"; fi
 }
 
 check_length_and_toc() {
-  local f="$1" is_adapter="$2" lines toc_links
-  lines="$(wc -l <"$f" | tr -d '[:space:]')"
+  local f="$1" is_adapter="$2" lines="$3" toc_links
   if ((lines > SPOKE_MAX_LINES)); then
     fail "file exceeds ${SPOKE_MAX_LINES}-line cap: $f ($lines lines)"
   fi
@@ -1049,7 +807,7 @@ check_length_and_toc() {
     notice "adapter exceeds ${ADAPTER_TARGET_LINES}-line lean target: $f ($lines lines)"
   fi
   if ((lines > TOC_REQUIRED_LINES)); then
-    toc_links="$(count_toc_links "$f")"
+    toc_links="${TOC_COUNT_CACHE[$f]:-0}"
     if ((toc_links < TOC_MIN_LINKS)); then
       fail "file over ${TOC_REQUIRED_LINES} lines missing TOC (>=${TOC_MIN_LINKS} anchor links in first ${TOC_SCAN_LINES} lines): $f ($lines lines)"
     fi
@@ -1057,8 +815,16 @@ check_length_and_toc() {
 }
 
 validate_line_caps_and_toc() {
-  local f rel
-  root_lines="$(wc -l <"$ROOT_FILE" | tr -d '[:space:]')"
+  local f rel line_cnt wc_file
+  local -A file_lines=() task_harness_set=() task_verbatim_set=()
+  if ((${#ALL_MD[@]} > 0)); then
+    while read -r line_cnt wc_file; do
+      [[ -n "${wc_file:-}" && "$wc_file" != "total" ]] || continue
+      file_lines[$wc_file]="$line_cnt"
+    done < <(wc -l -- "${ALL_MD[@]}")
+  fi
+
+  root_lines="${file_lines[$ROOT_FILE]:-0}"
   if ((root_lines > ROOT_MAX_LINES)); then
     fail "$ROOT_FILE exceeds hard ${ROOT_MAX_LINES}-line cap ($root_lines lines)"
   elif ((root_lines > ROOT_TARGET_LINES)); then
@@ -1066,43 +832,22 @@ validate_line_caps_and_toc() {
   fi
 
   for f in "${PROMPTS_MD[@]}"; do
-    rel="${f#"$PROMPTS_DIR"/}"
-    [[ "$rel" == "$ROOT_FILENAME" ]] && continue
-    check_length_and_toc "$f" 0
+    [[ "${f#"$PROMPTS_DIR"/}" == "$ROOT_FILENAME" ]] && continue
+    check_length_and_toc "$f" 0 "${file_lines[$f]:-0}"
   done
-
   for f in "${ADAPTER_MD[@]}"; do
     rel="${f#"$ADAPTERS_DIR"/}"
     case "$rel" in
-      "$ADAPTERS_CATALOG_FILENAME" | "$ADAPTER_TEMPLATE_FILENAME")
-        check_length_and_toc "$f" 0
-        ;;
-      *)
-        check_length_and_toc "$f" 1
-        ;;
+      "$ADAPTERS_CATALOG_FILENAME" | "$ADAPTER_TEMPLATE_FILENAME") check_length_and_toc "$f" 0 "${file_lines[$f]:-0}" ;;
+      *) check_length_and_toc "$f" 1 "${file_lines[$f]:-0}" ;;
     esac
   done
-
-  for f in "${STARTER_MD[@]}"; do
-    check_length_and_toc "$f" 0
-  done
-
-  local -A task_harness_set=()
-  local -A task_verbatim_set=()
-  for f in "${TASK_HARNESS_MD[@]}"; do
-    task_harness_set[$f]=1
-  done
-  for f in "${TASK_VERBATIM_MD[@]}"; do
-    task_verbatim_set[$f]=1
-  done
-
+  for f in "${STARTER_MD[@]}"; do check_length_and_toc "$f" 0 "${file_lines[$f]:-0}"; done
+  for f in "${TASK_HARNESS_MD[@]}"; do task_harness_set["$f"]=1; done
+  for f in "${TASK_VERBATIM_MD[@]}"; do task_verbatim_set["$f"]=1; done
   for f in "${TASK_MD[@]}"; do
     [[ -n "${task_verbatim_set[$f]:-}" ]] && continue
-    if [[ -n "${task_harness_set[$f]:-}" ]]; then
-      check_length_and_toc "$f" 1
-    else
-      check_length_and_toc "$f" 0
-    fi
+    check_length_and_toc "$f" "${task_harness_set[$f]:-0}" "${file_lines[$f]:-0}"
   done
 }
 
@@ -1113,129 +858,108 @@ build_word_vendor_re() {
     [[ "$key" == "$exclude" || "$key" == "cursor" ]] && continue
     parts+=("${VENDOR_GROUPS[$key]}")
   done
-  local joined
-  joined="$(
-    IFS='|'
-    printf '%s' "${parts[*]}"
-  )"
-  printf '\\b(%s)\\b' "$joined"
+  local IFS='|'
+  REPLY="\\b(${parts[*]})\\b"
 }
 
-check_vendor_leaks_in_file() {
-  local f="$1" exclude="$2" msg_prefix="$3" word_re hit
-  word_re="$(build_word_vendor_re "$exclude")"
+batch_grep_fail() {
+  local mode="$1" pattern="$2" msg_prefix="$3" hit
+  shift 3
+  (($# > 0)) || return 0
+  local -a opts=(-n -H -E)
+  [[ "$mode" == *i* ]] && opts+=(-i)
   while IFS= read -r hit; do
     [[ -z "$hit" ]] && continue
-    fail "${msg_prefix} $f:$hit"
-  done < <(grep -n -i -E "$word_re" "$f" 2>/dev/null || true)
+    fail "${msg_prefix} $hit"
+  done < <(grep "${opts[@]}" -- "$pattern" "$@" 2>/dev/null || true)
+}
 
+check_vendor_leaks_files() {
+  local exclude="$1" msg_prefix="$2" word_re
+  shift 2
+  (($# > 0)) || return 0
+  build_word_vendor_re "$exclude"
+  word_re="$REPLY"
+  batch_grep_fail "i" "$word_re" "$msg_prefix" "$@"
   if [[ "$exclude" != "cursor" ]]; then
-    while IFS= read -r hit; do
-      [[ -z "$hit" ]] && continue
-      fail "${msg_prefix} $f:$hit"
-    done < <(grep -n -i -E "$CURSOR_ICASE_RE" "$f" 2>/dev/null || true)
-    while IFS= read -r hit; do
-      [[ -z "$hit" ]] && continue
-      fail "${msg_prefix} $f:$hit"
-    done < <(grep -n -E "$CURSOR_CASE_RE" "$f" 2>/dev/null || true)
+    batch_grep_fail "i" "$CURSOR_ICASE_RE" "$msg_prefix" "$@"
+    batch_grep_fail "" "$CURSOR_CASE_RE" "$msg_prefix" "$@"
   fi
-
   if [[ -z "$exclude" || -z "${GOOGLE_ALLOWED_SLUGS[$exclude]:-}" ]]; then
-    while IFS= read -r hit; do
-      [[ -z "$hit" ]] && continue
-      fail "${msg_prefix} $f:$hit"
-    done < <(grep -n -i -E "$GOOGLE_ICASE_RE" "$f" 2>/dev/null || true)
+    batch_grep_fail "i" "$GOOGLE_ICASE_RE" "$msg_prefix" "$@"
   fi
 }
 
-check_model_tokens_in_file() {
-  local f="$1" hit
-  while IFS= read -r hit; do
-    [[ -z "$hit" ]] && continue
-    fail "static model token in $f:$hit"
-  done < <(grep -n -i -E "$MODEL_TOKENS_RE" "$f" 2>/dev/null || true)
+check_grouped_vendor_leaks() {
+  local msg_prefix="$1" _cgv_map="$2" slug
+  local -n _cgv_groups="$_cgv_map"
+  local -a group_files=()
+  for slug in "${!_cgv_groups[@]}"; do
+    mapfile -t group_files <<<"${_cgv_groups[$slug]}"
+    check_vendor_leaks_files "$slug" "$msg_prefix" "${group_files[@]}"
+  done
 }
 
 validate_isolation() {
-  local f rel slug hit term standalone_file
-  local -A verbatim_set=()
-  for f in "${TASK_VERBATIM_MD[@]}"; do
-    verbatim_set[$f]=1
-  done
+  local f rel slug term standalone_file
+  # shellcheck disable=SC2034  # harness_groups and adapter_groups pass by name to check_grouped_vendor_leaks
+  local -A verbatim_set=() harness_groups=() adapter_groups=()
+  local -a non_verbatim_md=() adapter_templates=() model_check_files=()
 
-  for f in "${ALL_MD[@]}"; do
-    [[ -n "${verbatim_set[$f]:-}" ]] && continue
-    while IFS= read -r hit; do
-      [[ -z "$hit" ]] && continue
-      fail "all-caps shouting marker in $f:$hit"
-    done < <(grep -n -E "$SHOUTING_RE" "$f" 2>/dev/null || true)
-  done
+  for f in "${TASK_VERBATIM_MD[@]}"; do verbatim_set["$f"]=1; done
+  for f in "${ALL_MD[@]}"; do [[ -n "${verbatim_set[$f]:-}" ]] || non_verbatim_md+=("$f"); done
+  batch_grep_fail "" "$SHOUTING_RE" "all-caps shouting marker in" "${non_verbatim_md[@]}"
 
-  for f in "${PROMPTS_MD[@]}" "${TASK_PROMPT_MD[@]}"; do
-    check_vendor_leaks_in_file "$f" "" "vendor or tool reference in core file"
-    check_model_tokens_in_file "$f"
-  done
+  local -a core_files=("${PROMPTS_MD[@]}" "${TASK_PROMPT_MD[@]}")
+  check_vendor_leaks_files "" "vendor or tool reference in core file" "${core_files[@]}"
+  model_check_files+=("${core_files[@]}")
 
   for f in "${TASK_HARNESS_MD[@]}"; do
-    slug="$(basename "$f" .md)"
-    check_vendor_leaks_in_file "$f" "$slug" "cross-vendor reference in task harness overlay"
-    check_model_tokens_in_file "$f"
+    slug="${f##*/}"
+    slug="${slug%.md}"
+    harness_groups["$slug"]="${harness_groups[$slug]:+${harness_groups[$slug]}$'\n'}$f"
+    model_check_files+=("$f")
   done
+  check_grouped_vendor_leaks "cross-vendor reference in task harness overlay" harness_groups
 
   for f in "${ADAPTER_MD[@]}"; do
     rel="${f#"$ADAPTERS_DIR"/}"
     case "$rel" in
-      "$ADAPTERS_CATALOG_FILENAME")
-        ;;
+      "$ADAPTERS_CATALOG_FILENAME") ;;
       "$ADAPTER_TEMPLATE_FILENAME")
-        check_vendor_leaks_in_file "$f" "" "vendor or tool reference in"
-        check_model_tokens_in_file "$f"
+        adapter_templates+=("$f")
+        model_check_files+=("$f")
         ;;
       *.md)
         slug="${rel%.md}"
-        check_vendor_leaks_in_file "$f" "$slug" "cross-vendor reference in adapter"
-        check_model_tokens_in_file "$f"
+        adapter_groups["$slug"]="${adapter_groups[$slug]:+${adapter_groups[$slug]}$'\n'}$f"
+        model_check_files+=("$f")
         ;;
       *) ;;
     esac
   done
+  check_vendor_leaks_files "" "vendor or tool reference in" "${adapter_templates[@]}"
+  check_grouped_vendor_leaks "cross-vendor reference in adapter" adapter_groups
 
-  for f in "${STARTER_FILES[@]}"; do
-    check_model_tokens_in_file "$f"
-  done
+  model_check_files+=("${STARTER_FILES[@]}")
+  batch_grep_fail "i" "$MODEL_TOKENS_RE" "static model token in" "${model_check_files[@]}"
 
   if [[ -n "$STARTERS_DIR" ]]; then
     standalone_file="$STARTERS_DIR/$STANDALONE_UNIVERSAL_FILENAME"
     if [[ -f "$standalone_file" ]]; then
-      check_vendor_leaks_in_file "$standalone_file" "" "vendor or tool reference in standalone starter"
-      while IFS= read -r hit; do
-        [[ -z "$hit" ]] && continue
-        fail "external URL in standalone starter $standalone_file:$hit"
-      done < <(grep -n -i -E "$STANDALONE_URL_RE" "$standalone_file" 2>/dev/null || true)
-      while IFS= read -r hit; do
-        [[ -z "$hit" ]] && continue
-        fail "org or repository literal in standalone starter $standalone_file:$hit"
-      done < <(grep -n -i -E "$STANDALONE_ORG_RE" "$standalone_file" 2>/dev/null || true)
+      check_vendor_leaks_files "" "vendor or tool reference in standalone starter" "$standalone_file"
+      batch_grep_fail "i" "$STANDALONE_URL_RE" "external URL in standalone starter" "$standalone_file"
+      batch_grep_fail "i" "$STANDALONE_ORG_RE" "org or repository literal in standalone starter" "$standalone_file"
     fi
   fi
 
-  for f in "${ALL_MD[@]}"; do
-    while IFS= read -r hit; do
-      [[ -z "$hit" ]] && continue
-      fail "host filesystem path in $f:$hit"
-    done < <(grep -n -E "$HOST_PATH_RE" "$f" 2>/dev/null || true)
-  done
+  batch_grep_fail "" "$HOST_PATH_RE" "host filesystem path in" "${ALL_MD[@]}"
 
   if [[ -n "$DENY_FILE" ]]; then
     while IFS= read -r term || [[ -n "$term" ]]; do
       term="${term%$'\r'}"
       [[ -z "$term" || "$term" == \#* ]] && continue
-      for f in "${ALL_MD[@]}"; do
-        while IFS= read -r hit; do
-          [[ -z "$hit" ]] && continue
-          fail "deny-file pattern matched in $f:$hit"
-        done < <(grep -n -i -E "$term" "$f" 2>/dev/null || true)
-      done
+      batch_grep_fail "i" "$term" "deny-file pattern matched in" "${ALL_MD[@]}"
     done <"$DENY_FILE"
   fi
 }
@@ -1249,6 +973,7 @@ main() {
   parse_args "$@"
   resolve_directories
   collect_inventory
+  preload_link_caches
   validate_no_nested_siblings
   validate_pointers
   validate_core_hub_and_spoke
@@ -1258,9 +983,7 @@ main() {
   validate_line_caps_and_toc
   validate_isolation
   print_summary
-  if ((failures == 0)); then
-    exit "$EXIT_OK"
-  fi
+  ((failures == 0)) && exit "$EXIT_OK"
   exit "$EXIT_FAIL"
 }
 

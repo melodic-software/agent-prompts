@@ -99,7 +99,7 @@ jobs:
         run: npm run typecheck
       - name: Run web domain and architecture tests
         run: npm test
-      - name: Build production Pages bundle
+      - name: Build production pages bundle
         env:
           VITE_BASE_PATH: /agent-prompts/
         run: npm run build
@@ -115,6 +115,19 @@ jobs:
       paths: .
       fail-on-severity: low
 
+  check-workflow-naming:
+    name: Check Workflow Naming
+    if: ${{ !(github.event.pull_request.head.repo.full_name == github.repository && (contains(fromJSON('["labeled","unlabeled"]'), github.event.action) || (github.event.action == 'edited' && !github.event.changes.base))) }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - name: Check out
+        uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Check workflow and action naming
+        uses: melodic-software/ci-workflows/.github/actions/check-workflow-naming@main
+
   ci-status:
     name: CI Status
     if: ${{ !cancelled() }}
@@ -122,6 +135,7 @@ jobs:
       - factory-checks
       - check-prompts
       - check-web
+      - check-workflow-naming
       - pr-audit-workflows
     runs-on: ubuntu-24.04
     timeout-minutes: 3

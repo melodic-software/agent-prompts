@@ -93,4 +93,44 @@ describe("web architecture invariants", () => {
 
     assert.deepEqual(manifestTaskSlugs, taskDirs);
   });
+
+  test("generated manifest covers every adapters/<slug>.md file 1:1", () => {
+    const adapterSlugs = fs
+      .readdirSync(path.join(repoDir, "adapters"), { withFileTypes: true })
+      .filter(
+        (d) =>
+          d.isFile() &&
+          d.name.endsWith(".md") &&
+          d.name !== "README.md" &&
+          d.name !== "_template.md",
+      )
+      .map((d) => d.name.slice(0, -3))
+      .sort((a, b) => a.localeCompare(b));
+
+    assert.deepEqual(
+      Object.keys(manifest.adapters).sort((a, b) => a.localeCompare(b)),
+      adapterSlugs,
+    );
+    assert.ok(adapterSlugs.includes("codex"));
+    assert.ok(adapterSlugs.includes("gemini"));
+
+    const adapterRules = manifest.rulesDocs
+      .filter((doc) => doc.group === "Adapters")
+      .map((doc) => ({ path: doc.path, bindAction: doc.bindAction }))
+      .sort((a, b) => a.path.localeCompare(b.path));
+
+    assert.deepEqual(
+      adapterRules,
+      adapterSlugs
+        .map((slug) => ({
+          path: `adapters/${slug}.md`,
+          bindAction: {
+            type: "use-adapter",
+            slug,
+            label: `Use ${slug} adapter`,
+          },
+        }))
+        .sort((a, b) => a.path.localeCompare(b.path)),
+    );
+  });
 });
