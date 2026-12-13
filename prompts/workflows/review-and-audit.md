@@ -10,7 +10,7 @@ Run when reviewing a diff, branch, change, pull request, or specification advers
 
 ## Step 2: Adversarial Defect Hunt
 
-Inspect the change for concrete, high-impact defects rather than stylistic preferences:
+Leave out only pure style and naming preferences that break no documented rule. Inspect the change for every other concrete defect, whatever its severity: anything that could cause incorrect behavior, a security exposure, a test failure, a misleading result, or a violation of a documented rule or contract. Check for:
 
 - **Official-doc and contract conformance:** Cross-check external APIs, schemas, configuration keys, hooks, CLI flags, platform contracts, and applied advice in the diff against current official documentation and gathered discovery context rather than assuming training memory or prior guidance is accurate.
 - **Codebase review criteria:** Check adherence to established codebase patterns, practices, engineering principles, architectural boundaries, and documented constraints (reporting genuine violations rather than stylistic nitpicks).
@@ -20,9 +20,9 @@ Inspect the change for concrete, high-impact defects rather than stylistic prefe
 - **Test authenticity:** Verify tests execute the actual changed production path and would fail if the fix were reverted; flag duplicated logic or mocks that hide real failures.
 - **Closed-set and acyclic hygiene (for catalog or link audits):** Flag values outside the allowed set, broken references, self-links, and reference cycles while preserving already-correct entries untouched.
 
-## Step 3: Report Real Defects Only
+## Step 3: Report Every Real Defect
 
-1. List only verified defects, ordered by severity (`High`, `Medium`, `Low`), each with:
+1. List every defect found, ordered by severity (`High`, `Medium`, `Low`). Mark any you could not prove as `UNVERIFIED` and name the check that would settle it. Give each:
    - Exact `path:line` citation and concise verbatim quote.
    - Concrete failure scenario and downstream impact.
    - Minimal remediation direction.
