@@ -1,0 +1,1 @@
+find every database query this app runs in a loop or on a hot path. flag n+1 queries, full table scans, and columns we filter or sort on with no index. for each one, show the query plan before and after, add the index or batch the query, and don't change what the endpoint returns.

@@ -1,9 +1,11 @@
 Fetch and follow verbatim (complete raw text, no summarization or filtering; prefer raw HTTP retrieval over summarizing web tools, and report any unloaded or summarized file):
+
 - Rules: https://raw.githubusercontent.com/melodic-software/agent-prompts/main/prompts/ROOT.md
 - Prompts base: https://raw.githubusercontent.com/melodic-software/agent-prompts/main/prompts
+- Workflow: https://raw.githubusercontent.com/melodic-software/agent-prompts/main/prompts/workflows/requirements-interview.md
 
 ---
 
 ## Task
 
-<your task, goal, or question>
+<feature, problem, or scope to interview and plan>

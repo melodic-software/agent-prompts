@@ -1,6 +1,6 @@
 # Claude Code Harness Overlay: Ablate Agent Text
 
-Single-runtime capability binding for Claude Code alongside `prompt.txt`.
+Single-runtime capability binding for Claude Code alongside `prompt.md`.
 
 ## Native Capabilities and Pitfalls
 

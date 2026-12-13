@@ -1,6 +1,6 @@
 # Antigravity Harness Overlay: Ablate Agent Text
 
-Single-runtime capability binding for Antigravity alongside `prompt.txt`.
+Single-runtime capability binding for Antigravity alongside `prompt.md`.
 
 ## Native Capabilities and Pitfalls
 

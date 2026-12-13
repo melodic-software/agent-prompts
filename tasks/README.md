@@ -1,25 +1,38 @@
 # Saved Task Prompts
 
-Isolated, source-attributed task and audit prompts organized as self-contained vertical slices (`tasks/<slug>/`). Paste a slice's `prompt.txt` standalone or under `## Task` in any starter from [starters/README.md](../starters/README.md).
+Isolated, source-attributed task and audit prompts organized as self-contained vertical slices (`tasks/<slug>/`). Paste a slice's `prompt.md` standalone, hand its `## Quick Use` raw URL to any agent, or compose it via [starters/remote-fetch-task.md](../starters/remote-fetch-task.md) or [starters/README.md](../starters/README.md).
 
 ## Slice Structure
 
 Each slice uses a lowercase imperative `<verb>-<noun>` directory name and separates concerns by filename contract:
 
-- **`README.md`** — Attribution (author, source URL), parameter enum reference, and harness overlay index.
-- **`prompt.txt`** — Layer-1 portable, parameterized core prompt (100% vendor-, harness-, model-, org-, and shouting-free; one-click **Copy raw file**).
-- **`verbatim.txt`** — Optional untouched third-party prompt capture preserved verbatim for provenance or verbatim-only saves (exempt from vendor/shouting checks, screened for host paths and secrets).
-- **`harnesses/<slug>.md`** — Optional Layer-2 single-harness capability overlay that binds explicit native commands, skills, rule paths, or runtime pitfalls without duplicating `prompt.txt` or bleeding across runtimes.
+- **`README.md`** — `Quick Use` raw URLs, standardized attribution (`Author`, optional `Date`, `Source`, `Mode`), parameter enum reference, optional execution notes, and harness overlay index.
+- **`prompt.md`** — Layer-1 portable, parameterized core prompt (100% vendor-, harness-, model-, org-, and shouting-free; linted Markdown with one-click **Copy raw file**).
+- **`verbatim.md`** — Optional untouched third-party prompt capture preserved verbatim for provenance or verbatim-only saves (exempt from vendor, shouting, and markdownlint checks; screened for host paths and secrets).
+- **`harnesses/<slug>.md`** — Optional Layer-2 single-harness capability overlay that binds explicit native commands, skills, rule paths, or runtime pitfalls without duplicating `prompt.md` or bleeding across runtimes.
 
 ## Task Catalog
 
-| Task Slice | Category | Files | Key Parameters | Harness Overlays | Source |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| [ablate-agent-text](ablate-agent-text/README.md) | Audit & Eval | `prompt.txt`, `verbatim.txt` | `SCOPE`, `TASK_COUNT`, `REPLICATES`, `PRUNE_RULE`, `CONDITIONS` | `antigravity`, `claude-code`, `cursor` | Lauren Tan (`@poteto`) |
-| [drain-repository-backlog](drain-repository-backlog/README.md) | Backlog Execution | `prompt.txt` | `TARGET`, `WORK_SCOPE`, `PULL_REQUEST_POLICY`, `WORK_ITEM_FILTER`, `UNCLEAR_ITEM_ACTION`, `DELIVERY_MODE` | `antigravity`, `claude-code` | Original (`agent-prompts`) |
+Closed category set: `Code Quality`, `Performance`, `Testing`, `UX & Copy`, `Agent Ops`, `Backlog`. Closed slot set: `Task`, `Overrides / Standalone`.
+
+| Task Slice | Category | Slot | Files | Key Parameters | Harness Overlays | Source |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| [ablate-agent-text](ablate-agent-text/README.md) | Agent Ops | Task | `prompt.md`, `verbatim.md` | `SCOPE`, `TASK_COUNT`, `REPLICATES`, `PRUNE_RULE`, `CONDITIONS`, `OUTPUT_MODE` | `antigravity`, `claude-code`, `cursor` | Lauren Tan (`@poteto`) |
+| [apply-simplified-technical-english](apply-simplified-technical-english/README.md) | UX & Copy | Overrides / Standalone | `verbatim.md` | None (verbatim) | None | Thomas Yu (`@tommyyu`) / `@karpathy` |
+| [audit-codebase-simplification](audit-codebase-simplification/README.md) | Code Quality | Task | `prompt.md`, `verbatim.md` | `SCOPE`, `STACK_FOCUS`, `OUTPUT_MODE` | None | Jakub Krehel (`@jakubkrehel`) |
+| [audit-dependencies](audit-dependencies/README.md) | Code Quality | Task | `prompt.md`, `verbatim.md` | `SCOPE`, `OPTIMIZE_FOR`, `OUTPUT_MODE` | None | Chris (`@_khrus`) |
+| [audit-hot-path-queries](audit-hot-path-queries/README.md) | Performance | Task | `prompt.md`, `verbatim.md` | `SCOPE`, `DATA_STORE`, `OUTPUT_MODE` | None | Mohak Bajaj (`@MohakBajaj5`) |
+| [audit-unbounded-queries](audit-unbounded-queries/README.md) | Performance | Task | `prompt.md`, `verbatim.md` | `SCOPE`, `PAGINATION_STYLE`, `MAX_PAGE_SIZE`, `SEED_ROW_COUNT`, `OUTPUT_MODE` | None | Mohak Bajaj (`@MohakBajaj5`) |
+| [drain-repository-backlog](drain-repository-backlog/README.md) | Backlog | Task | `prompt.md` | `TARGET`, `WORK_SCOPE`, `STALE_PR_POLICY`, `WORK_ITEM_FILTER`, `UNCLEAR_ITEM_ACTION`, `DELIVERY_MODE` | `antigravity`, `claude-code` | Original (`agent-prompts`) |
+| [eliminate-layout-shifts](eliminate-layout-shifts/README.md) | UX & Copy | Task | `prompt.md`, `verbatim.md` | `APP_TARGET`, `VIEWPORTS`, `NETWORK_PROFILE`, `OUTPUT_MODE` | `antigravity`, `claude-code` | Emil Kowalski (`@emilkowalski`) |
+| [optimize-slow-tests](optimize-slow-tests/README.md) | Testing | Task | `prompt.md`, `verbatim.md` | `SCOPE`, `TOP_N`, `OUTPUT_MODE` | None | Chris (`@_khrus`) |
+| [prune-low-value-tests](prune-low-value-tests/README.md) | Testing | Task | `prompt.md`, `verbatim.md` | `SCOPE`, `OUTPUT_MODE` | None | Pontus Abrahamsson (`@pontusab`) |
+| [rethink-project](rethink-project/README.md) | Code Quality | Task | `verbatim.md` | None (verbatim) | `antigravity`, `claude-code` | Gabriel (`@gabriel1`) via Owen Gretzinger |
+| [tighten-copywriting](tighten-copywriting/README.md) | UX & Copy | Task | `prompt.md`, `verbatim.md` | `SCOPE`, `AUDIENCE`, `OUTPUT_MODE` | None | Dave Jeffery (`@DaveJ`) |
 
 ## Usage Notes
 
-1. Open the target slice's `prompt.txt` (or `verbatim.txt` for untouched original text), click **Copy raw file**, and set any parameter values you want to override.
-2. When running in a harness listed under `harnesses/`, pass or let the agent load the matching `harnesses/<slug>.md` overlay so native commands, skills, and rule paths are used without losing portability in `prompt.txt`.
-3. Every slice directory under `tasks/` must be listed in this catalog (`orphans = 0`).
+1. Open any slice's `README.md` to copy its 1-click `## Quick Use` raw-URL snippet, or open `prompt.md` (or `verbatim.md`) and click **Copy raw file**.
+2. To compose a saved task with full operating rules and an optional session adapter, use [starters/remote-fetch-task.md](../starters/remote-fetch-task.md) (and optionally paste `tasks/apply-simplified-technical-english/verbatim.md` under `## Overrides`).
+3. When running in a harness listed under `harnesses/`, pass or let the agent load the matching `harnesses/<slug>.md` overlay so native commands, skills, and rule paths are used without losing portability in `prompt.md`.
+4. Every slice directory under `tasks/` must be listed in this catalog (`orphans = 0`) using a valid closed-set `Category` and `Slot`.

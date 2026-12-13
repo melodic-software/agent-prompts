@@ -1,0 +1,19 @@
+{
+  "$schema": "https://raw.githubusercontent.com/DavidAnson/markdownlint-cli2/main/schema/markdownlint-cli2-config-schema.json",
+  "ignores": [
+    "tasks/*/verbatim.md"
+  ],
+  "overrides": [
+    {
+      "filter": [
+        "starters/*.md",
+        "!starters/README.md",
+        "tasks/*/prompt.md"
+      ],
+      "config": {
+        "MD041": false
+      },
+      "combine": "merge"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 # Cursor Harness Overlay: Ablate Agent Text
 
-Single-runtime capability binding for Cursor alongside `prompt.txt`.
+Single-runtime capability binding for Cursor alongside `prompt.md`.
 
 ## Native Capabilities and Pitfalls
 

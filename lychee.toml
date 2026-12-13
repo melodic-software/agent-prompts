@@ -1,0 +1,4 @@
+exclude_path = [
+  '(^|/)starters/self-contained\.md$',
+  '(^|/)tasks/[^/]+/verbatim\.md$',
+]
