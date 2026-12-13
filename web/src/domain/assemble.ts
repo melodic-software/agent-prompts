@@ -63,9 +63,7 @@ export function resolveEffectiveSettings(
   const scope = sessionOverrides.scope ?? profile.defaultScope;
 
   const taskDeliverySpec = item.params.find((p) => p.name === "DELIVERY_MODE");
-  const taskVal = taskDeliverySpec
-    ? getParamValue(item, "DELIVERY_MODE", paramValues, profile, sessionOverrides)
-    : "";
+  const savedTaskDelivery = paramValues[item.slug]?.DELIVERY_MODE;
 
   let deliveryMode: DeliveryMode = profile.deliveryMode;
   let deliverySource = "profile default";
@@ -73,8 +71,12 @@ export function resolveEffectiveSettings(
   if (sessionOverrides.deliveryMode !== null) {
     deliveryMode = sessionOverrides.deliveryMode;
     deliverySource = "session override";
-  } else if (taskDeliverySpec && taskVal !== taskDeliverySpec.default && isDeliveryMode(taskVal)) {
-    deliveryMode = taskVal;
+  } else if (
+    taskDeliverySpec &&
+    savedTaskDelivery !== undefined &&
+    isDeliveryMode(savedTaskDelivery)
+  ) {
+    deliveryMode = savedTaskDelivery;
     deliverySource = "task parameter";
   } else if (
     profile.builtin &&
@@ -172,6 +174,25 @@ function renderParameterizedBody(
   return result.trim();
 }
 
+function applyStandaloneEffectiveDefaults(
+  standalone: string,
+  effective: EffectiveSettings,
+): string {
+  let baseDoc = standalone.trim();
+  baseDoc = baseDoc.replace(
+    /-\s*`DELIVERY_MODE`:\s*`[^`]+`/,
+    `- \`DELIVERY_MODE\`: \`${effective.deliveryMode}\``,
+  );
+  baseDoc = baseDoc.replace(
+    /-\s*`CONTEXT_LOADING`:\s*`[^`]+`/,
+    `- \`CONTEXT_LOADING\`: \`${effective.contextLoading}\``,
+  );
+  if (effective.scope.trim()) {
+    baseDoc = baseDoc.replace(/-\s*`SCOPE`:.*$/m, `- \`SCOPE\`: \`${effective.scope.trim()}\``);
+  }
+  return baseDoc;
+}
+
 export function buildAssembledPrompt(options: {
   readonly manifest: Manifest;
   readonly item: PromptItem;
@@ -195,7 +216,22 @@ export function buildAssembledPrompt(options: {
   const applyVoiceSte = Boolean(effective.voiceSteOn && steItem && item.slug !== steItem.slug);
 
   if (effective.outputMode === "task-only") {
-    if (item.kind === "general") return { text: manifest.standalone.trim(), effective };
+    if (item.kind === "general") {
+      let baseDoc = applyStandaloneEffectiveDefaults(manifest.standalone, effective);
+      const brief = getParamValue(
+        item,
+        "TASK_BRIEF",
+        paramValues,
+        profile,
+        sessionOverrides,
+      ).trim();
+      if (brief) {
+        const taskIdx = baseDoc.lastIndexOf("\n## Task");
+        if (taskIdx > 0) baseDoc = baseDoc.slice(0, taskIdx).trim();
+        baseDoc = `${baseDoc}\n\n## Task\n\n${brief}`;
+      }
+      return { text: baseDoc, effective };
+    }
     let rawText = renderParameterizedBody(item, effective, paramValues, profile, sessionOverrides);
     if (taskOverlay) {
       rawText += `\n\n## Harness overlay (${effective.harness})\n\n${taskOverlay.trim()}`;
@@ -285,18 +321,7 @@ export function buildAssembledPrompt(options: {
 
   const sections: string[] = [];
   if (effective.wrapperOn) {
-    let baseDoc = manifest.standalone.trim();
-    baseDoc = baseDoc.replace(
-      /-\s*`DELIVERY_MODE`:\s*`[^`]+`/,
-      `- \`DELIVERY_MODE\`: \`${effective.deliveryMode}\``,
-    );
-    baseDoc = baseDoc.replace(
-      /-\s*`CONTEXT_LOADING`:\s*`[^`]+`/,
-      `- \`CONTEXT_LOADING\`: \`${effective.contextLoading}\``,
-    );
-    if (effective.scope.trim()) {
-      baseDoc = baseDoc.replace(/-\s*`SCOPE`:.*$/m, `- \`SCOPE\`: \`${effective.scope.trim()}\``);
-    }
+    let baseDoc = applyStandaloneEffectiveDefaults(manifest.standalone, effective);
     const taskIdx = baseDoc.lastIndexOf("\n## Task");
     if (taskIdx > 0) baseDoc = baseDoc.slice(0, taskIdx).trim();
     sections.push(baseDoc);

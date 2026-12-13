@@ -165,4 +165,58 @@ describe("prompt assembly", () => {
     assert.ok(files["verbatim.md"]);
     assert.equal(files["prompt.md"], undefined);
   });
+
+  test("preserves general-session brief and effective settings in task-only mode", () => {
+    const general = createGeneralSessionItem(manifest.headSha);
+    const out = buildAssembledPrompt({
+      manifest,
+      item: general,
+      profile: {
+        ...createDefaultUniversalProfile(),
+        id: "audit-profile",
+        name: "Audit",
+        builtin: false,
+        deliveryMode: "read-only",
+        contextLoading: "exhaustive",
+        defaultScope: "src/billing/",
+      },
+      overridesOn: false,
+      sessionOverrides: {
+        ...EMPTY_SESSION_OVERRIDES,
+        outputMode: "task-only",
+      },
+      paramValues: {
+        [general.slug]: { TASK_BRIEF: "Audit invoice reconciliation invariants." },
+      },
+    });
+
+    assert.match(out.text, /- `DELIVERY_MODE`: `read-only`/);
+    assert.match(out.text, /- `CONTEXT_LOADING`: `exhaustive`/);
+    assert.match(out.text, /- `SCOPE`: `src\/billing\/`/);
+    assert.match(out.text, /## Task\n\nAudit invoice reconciliation invariants\./);
+  });
+
+  test("honors explicit DELIVERY_MODE parameter matching task default over custom profile default", () => {
+    const item = findPrompt("drain-repository-backlog");
+    const out = buildAssembledPrompt({
+      manifest,
+      item,
+      profile: {
+        ...createDefaultUniversalProfile(),
+        id: "strict-readonly",
+        name: "Strict Read-Only",
+        builtin: false,
+        deliveryMode: "read-only",
+      },
+      overridesOn: false,
+      sessionOverrides: EMPTY_SESSION_OVERRIDES,
+      paramValues: {
+        "drain-repository-backlog": { DELIVERY_MODE: "end-to-end" },
+      },
+    });
+
+    assert.equal(out.effective.deliveryMode, "end-to-end");
+    assert.equal(out.effective.deliverySource, "task parameter");
+    assert.match(out.text, /- `DELIVERY_MODE`: `end-to-end`/);
+  });
 });
