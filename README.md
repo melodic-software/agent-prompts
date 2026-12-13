@@ -53,7 +53,10 @@ agent-prompts/
 │   ├── README.md                          # Human catalog of canonical <slug> values and discovery contract
 │   ├── _template.md                       # Vendor-free starter skeleton
 │   ├── antigravity.md                     # Antigravity dynamic discovery and official upstream docs
-│   └── claude-code.md                     # Claude Code dynamic discovery and official upstream docs
+│   ├── claude-code.md                     # Claude Code dynamic discovery and official upstream docs
+│   ├── codex.md                           # Codex dynamic discovery and official upstream docs
+│   ├── cursor.md                          # Cursor dynamic discovery and official upstream docs
+│   └── gemini.md                          # Gemini CLI dynamic discovery and official upstream docs
 └── tasks/                                 # Saved task and audit prompts (vertical slices, source-attributed)
     ├── README.md                          # Sole catalog SSOT of all saved task slices
     └── <slug>/                            # Imperative <verb>-<noun> vertical slice

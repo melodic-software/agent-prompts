@@ -8,6 +8,9 @@ Human catalog of optional, single-runtime adapter files for the operating prompt
 | :--- | :--- | :--- | :--- |
 | `antigravity` | [antigravity.md](antigravity.md) | Antigravity | [antigravity.google/llms.txt](https://antigravity.google/llms.txt) |
 | `claude-code` | [claude-code.md](claude-code.md) | Claude Code | [code.claude.com/docs](https://code.claude.com/docs) |
+| `codex` | [codex.md](codex.md) | Codex | [learn.chatgpt.com/docs/codex/cli](https://learn.chatgpt.com/docs/codex/cli) |
+| `cursor` | [cursor.md](cursor.md) | Cursor | [cursor.com/docs](https://cursor.com/docs) |
+| `gemini` | [gemini.md](gemini.md) | Gemini CLI | [geminicli.com/docs](https://geminicli.com/docs/) |
 
 ## Enabling an Adapter
 
