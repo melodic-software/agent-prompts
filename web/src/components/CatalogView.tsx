@@ -212,7 +212,8 @@ export function CatalogView(props: CatalogViewProps) {
           {paged.pageItems.map((item) => {
             const isPinned = pinned.has(item.slug);
             const paramCount = item.params.filter(
-              (p) => p.kind !== "harness" && p.name !== "TASK_BRIEF",
+              (p) =>
+                p.kind !== "harness" && p.name !== "TASK_BRIEF" && p.name !== "EMPTY_TASK_MODE",
             ).length;
             const copied = copiedSlug === item.slug;
 

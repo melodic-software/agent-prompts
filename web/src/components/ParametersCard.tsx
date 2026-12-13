@@ -22,6 +22,12 @@ interface ParametersCardProps {
   readonly onResetParams: (slug: string) => void;
 }
 
+const EMPTY_TASK_OPTION_LABELS: Record<string, string> = {
+  "apply-to-session": "Apply to session",
+  omit: "Omit",
+  "audit-repo": "Audit repo",
+};
+
 export function ParametersCard(props: ParametersCardProps) {
   const {
     item,
@@ -35,6 +41,12 @@ export function ParametersCard(props: ParametersCardProps) {
   } = props;
 
   const [open, setOpen] = useState(true);
+  const taskBriefFilled =
+    getParamValue(item, "TASK_BRIEF", paramValues, activeProfile, sessionOverrides).trim().length >
+    0;
+  const renderedParams = visibleParams.filter(
+    (param) => !(param.name === "EMPTY_TASK_MODE" && taskBriefFilled),
+  );
 
   return (
     <div className="collapse-card" data-testid="params-card">
@@ -46,8 +58,8 @@ export function ParametersCard(props: ParametersCardProps) {
         onClick={() => setOpen((v) => !v)}
       >
         <span className="collapse-summary">
-          <strong>Parameters</strong> · {visibleParams.length} field
-          {visibleParams.length === 1 ? "" : "s"}
+          <strong>Parameters</strong> · {renderedParams.length} field
+          {renderedParams.length === 1 ? "" : "s"}
         </span>
         <span
           style={{
@@ -67,7 +79,7 @@ export function ParametersCard(props: ParametersCardProps) {
       <div id="paramsRegion" className={`collapse-region ${open ? "open" : ""}`} inert={!open}>
         <div className="collapse-inner">
           <div className="collapse-body">
-            {visibleParams.map((param) => {
+            {renderedParams.map((param) => {
               const val =
                 param.name === "DELIVERY_MODE"
                   ? effective.deliveryMode
@@ -75,10 +87,12 @@ export function ParametersCard(props: ParametersCardProps) {
               const id = `param-${param.name}`;
 
               if (param.kind === "segmented") {
+                const isEmptyTaskMode = param.name === "EMPTY_TASK_MODE";
+                const labelText = isEmptyTaskMode ? "When Task brief is blank" : param.name;
                 return (
                   <div key={param.name} className="field">
-                    <span className="field-label">{param.name}</span>
-                    <fieldset className="segmented" aria-label={param.name}>
+                    <span className="field-label">{labelText}</span>
+                    <fieldset className="segmented" aria-label={labelText}>
                       {param.options.map((opt) => (
                         <button
                           key={opt}
@@ -86,7 +100,7 @@ export function ParametersCard(props: ParametersCardProps) {
                           aria-pressed={val === opt}
                           onClick={() => onSetParam(item.slug, param.name, opt)}
                         >
-                          {opt}
+                          {isEmptyTaskMode ? (EMPTY_TASK_OPTION_LABELS[opt] ?? opt) : opt}
                         </button>
                       ))}
                     </fieldset>

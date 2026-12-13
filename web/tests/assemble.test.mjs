@@ -241,7 +241,29 @@ describe("prompt assembly", () => {
       paramValues: {},
     });
     assert.match(inlineOut.text, /## Overrides/);
+    assert.equal((inlineOut.text.match(/^## Overrides$/gm) ?? []).length, 1);
     assert.match(inlineOut.text, /Keep hooks under 3 seconds\./);
+
+    const generalInlineOut = buildAssembledPrompt({
+      manifest,
+      item: createGeneralSessionItem(manifest.headSha),
+      profile: optInProfile,
+      overridesOn: true,
+      sessionOverrides: { ...EMPTY_SESSION_OVERRIDES, outputMode: "inline" },
+      paramValues: {},
+    });
+    assert.equal((generalInlineOut.text.match(/^## Overrides$/gm) ?? []).length, 1);
+    assert.doesNotMatch(generalInlineOut.text, /## Overrides\s*\n+---\s*\n+## Overrides/);
+
+    const universalGeneralOut = buildAssembledPrompt({
+      manifest,
+      item: createGeneralSessionItem(manifest.headSha),
+      profile: createDefaultUniversalProfile(),
+      overridesOn: false,
+      sessionOverrides: { ...EMPTY_SESSION_OVERRIDES, outputMode: "inline" },
+      paramValues: {},
+    });
+    assert.equal((universalGeneralOut.text.match(/^## Overrides$/gm) ?? []).length, 0);
 
     const compactOut = buildAssembledPrompt({
       manifest,
@@ -256,5 +278,56 @@ describe("prompt assembly", () => {
       /- Profile overrides: https:\/\/example\.org\/agent-prompt-overrides\.md/,
     );
     assert.doesNotMatch(compactOut.text, /Keep hooks under 3 seconds\./);
+  });
+
+  test("honors General session EMPTY_TASK_MODE across apply-to-session, omit, and audit-repo", () => {
+    const general = createGeneralSessionItem(manifest.headSha);
+    const profile = createDefaultUniversalProfile();
+
+    const defaultOut = buildAssembledPrompt({
+      manifest,
+      item: general,
+      profile,
+      overridesOn: false,
+      sessionOverrides: EMPTY_SESSION_OVERRIDES,
+      paramValues: {},
+    });
+    assert.match(
+      defaultOut.text,
+      /## Task\n\nApply these operating rules to the active work in this session/,
+    );
+
+    const omitOut = buildAssembledPrompt({
+      manifest,
+      item: general,
+      profile,
+      overridesOn: false,
+      sessionOverrides: EMPTY_SESSION_OVERRIDES,
+      paramValues: { [general.slug]: { EMPTY_TASK_MODE: "omit" } },
+    });
+    assert.doesNotMatch(omitOut.text, /\n## Task\n/);
+
+    const auditCompactOut = buildAssembledPrompt({
+      manifest,
+      item: general,
+      profile,
+      overridesOn: false,
+      sessionOverrides: { ...EMPTY_SESSION_OVERRIDES, outputMode: "compact" },
+      paramValues: { [general.slug]: { EMPTY_TASK_MODE: "audit-repo" } },
+    });
+    assert.match(auditCompactOut.text, /## Task\n\nRun a read-only, impact-ranked audit/);
+    assert.doesNotMatch(auditCompactOut.text, /EMPTY_TASK_MODE/);
+
+    const briefWinsOut = buildAssembledPrompt({
+      manifest,
+      item: general,
+      profile,
+      overridesOn: false,
+      sessionOverrides: EMPTY_SESSION_OVERRIDES,
+      paramValues: {
+        [general.slug]: { EMPTY_TASK_MODE: "omit", TASK_BRIEF: "Review auth middleware." },
+      },
+    });
+    assert.match(briefWinsOut.text, /## Task\n\nReview auth middleware\./);
   });
 });
