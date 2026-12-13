@@ -1,10 +1,10 @@
-import { createDefaultUniversalProfile } from "../domain/assemble.ts";
+import { createDefaultUniversalProfile } from "../domain/sources.ts";
 import type { Profile, PromptItem, ThemeMode } from "../domain/types.ts";
 
 const STATE_KEY = "agent_prompts_state_v1";
 const PREFS_KEY = "agent_prompts_prefs_v1";
 
-export interface PersistedState {
+interface PersistedState {
   readonly selectedSlug: string;
   readonly pinned: readonly string[];
   readonly universalProfile: Profile;
@@ -15,7 +15,7 @@ export interface PersistedState {
   readonly localPrompts: readonly PromptItem[];
 }
 
-export interface PersistedPrefs {
+interface PersistedPrefs {
   readonly themeMode: ThemeMode;
 }
 
@@ -55,7 +55,7 @@ export function loadPersistedState(): PersistedState {
         typeof parsed.activeProfileId === "string" && parsed.activeProfileId
           ? parsed.activeProfileId
           : "universal",
-      overridesOn: parsed.overridesOn !== undefined ? Boolean(parsed.overridesOn) : true,
+      overridesOn: parsed.overridesOn === undefined ? true : Boolean(parsed.overridesOn),
       localPrompts: Array.isArray(parsed.localPrompts) ? parsed.localPrompts : [],
     };
   } catch {
@@ -67,7 +67,7 @@ export function savePersistedState(state: PersistedState): void {
   try {
     localStorage.setItem(STATE_KEY, JSON.stringify(state));
   } catch {
-    // Ignore storage quota or private-mode errors
+    return;
   }
 }
 
@@ -93,7 +93,7 @@ export function saveThemeMode(themeMode: ThemeMode): void {
   try {
     localStorage.setItem(PREFS_KEY, JSON.stringify({ themeMode }));
   } catch {
-    // Ignore storage quota or private-mode errors
+    return;
   }
 }
 
@@ -118,8 +118,7 @@ export async function copyToClipboard(text: string): Promise<boolean> {
     const ta = document.createElement("textarea");
     ta.value = text;
     ta.setAttribute("readonly", "");
-    ta.style.cssText =
-      "position:fixed;top:-9999px;left:-9999px;opacity:0;pointer-events:none;";
+    ta.style.cssText = "position:fixed;top:-9999px;left:-9999px;opacity:0;pointer-events:none;";
     document.body.appendChild(ta);
     ta.select();
     document.execCommand("copy");
@@ -137,7 +136,7 @@ export function getOptInOrgProfileUrl(): string {
 
 export function createOptInOrgProfile(url: string): Profile {
   return {
-    id: "deploy-org-optin",
+    id: "deploy-org-opt-in",
     name: "Organization default (opt-in)",
     optInDeploy: true,
     deliveryMode: "ask-before-merge",

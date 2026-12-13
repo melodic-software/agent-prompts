@@ -1,7 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 
 import type { ContextLoading, DeliveryMode, OutputMode, Profile } from "../domain/types.ts";
-
 import { Icon } from "./Icons.tsx";
 
 interface ProfileDialogProps {
@@ -149,9 +148,7 @@ export function ProfileDialog(props: ProfileDialogProps) {
                       }}
                       onClick={() => selectProfileToEdit(p.id)}
                     >
-                      <span style={{ overflow: "hidden", textOverflow: "ellipsis" }}>
-                        {p.name}
-                      </span>
+                      <span style={{ overflow: "hidden", textOverflow: "ellipsis" }}>{p.name}</span>
                     </button>
                   );
                 })}
@@ -361,7 +358,8 @@ export function ProfileDialog(props: ProfileDialogProps) {
 
                 <div className="field">
                   <label className="field-label" htmlFor="pfBody">
-                    Overrides Markdown <span className="field-hint">Injected into ## Overrides</span>
+                    Overrides Markdown{" "}
+                    <span className="field-hint">Injected into ## Overrides</span>
                   </label>
                   <textarea
                     id="pfBody"

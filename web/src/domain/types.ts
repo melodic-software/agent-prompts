@@ -1,8 +1,4 @@
-export type DeliveryMode =
-  | "ask-before-merge"
-  | "end-to-end"
-  | "ask-before-commit"
-  | "read-only";
+export type DeliveryMode = "ask-before-merge" | "end-to-end" | "ask-before-commit" | "read-only";
 
 export type ContextLoading = "progressive" | "exhaustive";
 export type OutputMode = "inline" | "compact" | "task-only";
@@ -11,14 +7,7 @@ export type RenderView = "rendered" | "raw";
 export type SortMode = "pinned" | "az" | "updated";
 export type RefPin = "main" | "sha";
 
-export type ParamKind =
-  | "segmented"
-  | "select"
-  | "hybrid"
-  | "number"
-  | "textarea"
-  | "text"
-  | "harness";
+type ParamKind = "segmented" | "select" | "hybrid" | "number" | "textarea" | "text" | "harness";
 
 export interface ParamSpec {
   readonly name: string;
@@ -29,7 +18,7 @@ export interface ParamSpec {
   readonly presets: readonly string[];
 }
 
-export interface PromptReference {
+interface PromptReference {
   readonly path: string;
   readonly content: string;
 }
@@ -59,7 +48,7 @@ export interface PromptItem {
   readonly isLocal?: boolean;
 }
 
-export interface AdapterDoc {
+interface AdapterDoc {
   readonly slug: string;
   readonly path: string;
   readonly updatedAt: string;

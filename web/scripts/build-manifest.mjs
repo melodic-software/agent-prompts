@@ -47,8 +47,7 @@ function classifyParam(name, defaultValue, allowed) {
   }
 
   const pipeSegments = allowed.split("|").map((s) => s.trim());
-  const isPipeEnum =
-    pipeSegments.length >= 2 && pipeSegments.every((seg) => /^`[^`]+`$/.test(seg));
+  const isPipeEnum = pipeSegments.length >= 2 && pipeSegments.every((seg) => /^`[^`]+`$/.test(seg));
 
   if (isPipeEnum) {
     const opts = pipeSegments.map((seg) => seg.slice(1, -1));
@@ -145,7 +144,10 @@ function parseSimpleMetaYaml(filePath) {
       continue;
     }
     if (inRefs && trimmed.startsWith("- ")) {
-      const val = trimmed.slice(2).trim().replace(/^["']|["']$/g, "");
+      const val = trimmed
+        .slice(2)
+        .trim()
+        .replace(/^["']|["']$/g, "");
       if (val) references.push(val);
       continue;
     }

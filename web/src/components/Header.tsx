@@ -1,7 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 
 import type { Profile, ThemeMode } from "../domain/types.ts";
-
 import { Icon } from "./Icons.tsx";
 
 interface HeaderProps {
@@ -131,10 +130,7 @@ export function Header(props: HeaderProps) {
               data-testid="profile-trigger"
               onClick={() => setPopoverOpen((v) => !v)}
             >
-              <span
-                className={`status-dot ${overridesEffective ? "on" : ""}`}
-                aria-hidden="true"
-              />
+              <span className={`status-dot ${overridesEffective ? "on" : ""}`} aria-hidden="true" />
               <span className="truncate">{triggerLabel}</span>
               <Icon name="chevronDown" small />
             </button>
@@ -191,9 +187,7 @@ export function Header(props: HeaderProps) {
                         setPopoverOpen(false);
                       }}
                     >
-                      <span style={{ overflow: "hidden", textOverflow: "ellipsis" }}>
-                        {p.name}
-                      </span>
+                      <span style={{ overflow: "hidden", textOverflow: "ellipsis" }}>{p.name}</span>
                       {selected ? <Icon name="check" small /> : null}
                     </button>
                   );
@@ -255,7 +249,7 @@ export function Header(props: HeaderProps) {
             </div>
           </div>
 
-          <div className="segmented" role="group" aria-label="Color theme" data-testid="theme-switcher">
+          <fieldset className="segmented" aria-label="Color theme" data-testid="theme-switcher">
             {(["system", "light", "dark"] as const).map((mode) => (
               <button
                 key={mode}
@@ -266,7 +260,7 @@ export function Header(props: HeaderProps) {
                 {mode.charAt(0).toUpperCase() + mode.slice(1)}
               </button>
             ))}
-          </div>
+          </fieldset>
 
           <button
             type="button"

@@ -3,7 +3,6 @@ import { useEffect, useRef, useState } from "react";
 import { filterAndSortPrompts, getCategories, paginateItems } from "../domain/filter.ts";
 import { formatInlineCodeHtml } from "../domain/markdown.ts";
 import type { Profile, PromptItem, SortMode } from "../domain/types.ts";
-
 import { Icon } from "./Icons.tsx";
 
 interface CatalogViewProps {
@@ -139,11 +138,7 @@ export function CatalogView(props: CatalogViewProps) {
           </span>
         </div>
 
-        <button
-          type="button"
-          className="btn btn-secondary btn-sm"
-          onClick={onNewLocalPrompt}
-        >
+        <button type="button" className="btn btn-secondary btn-sm" onClick={onNewLocalPrompt}>
           <Icon name="plus" small /> New local prompt
         </button>
 
@@ -198,7 +193,7 @@ export function CatalogView(props: CatalogViewProps) {
         </div>
       </div>
 
-      <div className="chip-row" role="group" aria-label="Filter by category">
+      <fieldset className="chip-row" aria-label="Filter by category">
         {categories.map((cat) => (
           <button
             key={cat}
@@ -210,7 +205,7 @@ export function CatalogView(props: CatalogViewProps) {
             {cat}
           </button>
         ))}
-      </div>
+      </fieldset>
 
       {paged.pageItems.length > 0 ? (
         <ul className="catalog-grid" data-testid="catalog-grid">
@@ -231,7 +226,6 @@ export function CatalogView(props: CatalogViewProps) {
                   <span className="catalog-card-title">{item.title}</span>
                   <span
                     className="catalog-card-summary"
-                    // biome-ignore lint/security/noDangerouslySetInnerHtml: HTML-escaped inline code only
                     dangerouslySetInnerHTML={{ __html: formatInlineCodeHtml(item.summary) }}
                   />
                 </button>
@@ -250,7 +244,7 @@ export function CatalogView(props: CatalogViewProps) {
                   </div>
 
                   <div className="card-actions">
-                    {item.slug !== "__general__" ? (
+                    {item.slug === "__general__" ? null : (
                       <button
                         type="button"
                         className="pin-btn"
@@ -261,7 +255,7 @@ export function CatalogView(props: CatalogViewProps) {
                       >
                         <Icon name="pin" small />
                       </button>
-                    ) : null}
+                    )}
 
                     <button
                       type="button"

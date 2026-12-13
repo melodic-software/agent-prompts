@@ -2,10 +2,10 @@ import { useCallback, useEffect, useMemo, useState } from "react";
 
 import {
   buildAssembledPrompt,
-  createGeneralSessionItem,
   EMPTY_SESSION_OVERRIDES,
   resolveEffectiveSettings,
 } from "../domain/assemble.ts";
+import { createGeneralSessionItem } from "../domain/sources.ts";
 import type {
   Manifest,
   ParamValuesMap,
@@ -17,7 +17,6 @@ import type {
   SortMode,
   ThemeMode,
 } from "../domain/types.ts";
-
 import { buildLocalPromptItem, exportBackupJson, readBackupJsonFile } from "./backup.ts";
 import {
   applyDocumentTheme,
@@ -203,7 +202,12 @@ export function useAppState(manifest: Manifest) {
 
   function saveSessionToProfile() {
     if (activeProfile.optInDeploy) return;
-    const eff = resolveEffectiveSettings(selectedItem, activeProfile, sessionOverrides, paramValues);
+    const eff = resolveEffectiveSettings(
+      selectedItem,
+      activeProfile,
+      sessionOverrides,
+      paramValues,
+    );
     const updated: Profile = {
       ...activeProfile,
       wrapperOn: eff.wrapperOn,
@@ -247,9 +251,7 @@ export function useAppState(manifest: Manifest) {
     } else {
       setCustomProfiles((prev) => {
         const exists = prev.some((p) => p.id === updated.id);
-        return exists
-          ? prev.map((p) => (p.id === updated.id ? updated : p))
-          : [...prev, updated];
+        return exists ? prev.map((p) => (p.id === updated.id ? updated : p)) : [...prev, updated];
       });
     }
     setActiveProfileId(updated.id);

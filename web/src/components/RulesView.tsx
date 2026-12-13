@@ -1,8 +1,9 @@
-import { githubBlobUrl, rawBaseUrl } from "../domain/assemble.ts";
+import { useEffect, useRef } from "react";
+
 import { filterRulesDocs } from "../domain/filter.ts";
 import { renderMarkdownHtml } from "../domain/markdown.ts";
+import { githubBlobUrl, rawBaseUrl } from "../domain/sources.ts";
 import type { Manifest, RefPin, RenderView, RuleBindAction } from "../domain/types.ts";
-
 import { Icon } from "./Icons.tsx";
 
 interface RulesViewProps {
@@ -37,12 +38,19 @@ export function RulesView(props: RulesViewProps) {
     filtered.find((d) => d.id === selectedRuleId) ?? filtered[0] ?? manifest.rulesDocs[0] ?? null;
   const groups = Array.from(new Set(filtered.map((d) => d.group)));
   const blobBase = githubBlobUrl(manifest, refPin, "").replace(/\/$/, "");
+  const viewportRef = useRef<HTMLDivElement>(null);
 
-  function handleMarkdownClick(event: React.MouseEvent<HTMLDivElement>) {
-    const btn = (event.target as HTMLElement).closest<HTMLElement>("[data-open-rule]");
-    const ruleId = btn?.dataset.openRule;
-    if (ruleId) onSelectRule(ruleId);
-  }
+  useEffect(() => {
+    const el = viewportRef.current;
+    if (!el) return;
+    const onClick = (event: MouseEvent) => {
+      const btn = (event.target as HTMLElement).closest<HTMLElement>("[data-open-rule]");
+      const ruleId = btn?.dataset.openRule;
+      if (ruleId) onSelectRule(ruleId);
+    };
+    el.addEventListener("click", onClick);
+    return () => el.removeEventListener("click", onClick);
+  }, [onSelectRule, selected?.id, renderView]);
 
   return (
     <div className="rules-grid">
@@ -126,7 +134,7 @@ export function RulesView(props: RulesViewProps) {
             </div>
 
             <div className="composer-actions">
-              <div className="segmented" role="group" aria-label="Markdown display mode">
+              <fieldset className="segmented" aria-label="Markdown display mode">
                 <button
                   type="button"
                   aria-pressed={renderView === "rendered"}
@@ -141,7 +149,7 @@ export function RulesView(props: RulesViewProps) {
                 >
                   Raw
                 </button>
-              </div>
+              </fieldset>
 
               {selected.bindAction ? (
                 <button
@@ -178,17 +186,15 @@ export function RulesView(props: RulesViewProps) {
             </div>
           </div>
 
-          {/* biome-ignore lint/a11y/useKeyWithClickEvents: delegated click for in-app buttons */}
           <div
             className="doc-viewport"
             style={{ maxHeight: "calc(100dvh - 245px)" }}
             data-testid="rules-doc-viewport"
-            onClick={handleMarkdownClick}
+            ref={viewportRef}
           >
             {renderView === "rendered" ? (
               <div
                 className="md-view"
-                // biome-ignore lint/security/noDangerouslySetInnerHtml: sanitized HTML-escaped Markdown
                 dangerouslySetInnerHTML={{
                   __html: renderMarkdownHtml(selected.content, manifest.rulesDocs, blobBase),
                 }}

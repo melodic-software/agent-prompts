@@ -1,7 +1,7 @@
-import { createDefaultUniversalProfile } from "../domain/assemble.ts";
+import { createDefaultUniversalProfile } from "../domain/sources.ts";
 import type { Profile, PromptItem } from "../domain/types.ts";
 
-export interface BackupPayload {
+interface BackupPayload {
   readonly version: number;
   readonly universalProfile: Profile;
   readonly customProfiles: readonly Profile[];

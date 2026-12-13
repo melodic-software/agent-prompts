@@ -1,6 +1,6 @@
 import type { RuleDoc } from "./types.ts";
 
-export function escapeHtml(value: string): string {
+function escapeHtml(value: string): string {
   return value
     .replaceAll("&", "&amp;")
     .replaceAll("<", "&lt;")
@@ -12,10 +12,7 @@ export function formatInlineCodeHtml(text: string): string {
   return escapeHtml(text).replace(/`([^`]+)`/g, '<code class="inline-code">$1</code>');
 }
 
-export function resolveRuleIdFromRelative(
-  href: string,
-  rulesDocs: readonly RuleDoc[],
-): string | null {
+function resolveRuleIdFromRelative(href: string, rulesDocs: readonly RuleDoc[]): string | null {
   const clean = href.replace(/^\.\//, "").replace(/^\/+/, "");
   const candidates = [clean, `prompts/${clean}`, clean.replace(/^\.\.\//, "")];
   for (const candidate of candidates) {
@@ -34,7 +31,7 @@ function renderInlineMarkdown(
   let s = escapedLine.replace(/`([^`]+)`/g, (_, content: string) => {
     const idx = codeSlots.length;
     codeSlots.push(`<code>${content}</code>`);
-    return `\u0000CODE${idx}\u0000`;
+    return `%%MDCODE${idx}%%`;
   });
 
   s = s.replace(
@@ -58,7 +55,7 @@ function renderInlineMarkdown(
     '$1<a href="$2" target="_blank" rel="noopener noreferrer">$2</a>',
   );
 
-  return s.replace(/\u0000CODE(\d+)\u0000/g, (_, idx: string) => codeSlots[Number(idx)] ?? "");
+  return s.replace(/%%MDCODE(\d+)%%/g, (_, idx: string) => codeSlots[Number(idx)] ?? "");
 }
 
 function splitTableRow(row: string): string[] {
@@ -131,10 +128,7 @@ export function renderMarkdownHtml(
     }
 
     const nextLine = lines[i + 1] ?? "";
-    if (
-      line.includes("|") &&
-      /^\s*\|?\s*:?-{3,}:?\s*(\|\s*:?-{3,}:?\s*)+\|?\s*$/.test(nextLine)
-    ) {
+    if (line.includes("|") && /^\s*\|?\s*:?-{3,}:?\s*(\|\s*:?-{3,}:?\s*)+\|?\s*$/.test(nextLine)) {
       const headers = splitTableRow(line);
       i += 2;
       const rows: string[][] = [];

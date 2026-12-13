@@ -10,14 +10,6 @@ import type {
   SessionOverrides,
 } from "./types.ts";
 
-export {
-  buildSourceFilesMap,
-  createDefaultUniversalProfile,
-  createGeneralSessionItem,
-  githubBlobUrl,
-  rawBaseUrl,
-} from "./sources.ts";
-
 export const EMPTY_SESSION_OVERRIDES: SessionOverrides = {
   wrapperOn: null,
   outputMode: null,
@@ -123,7 +115,7 @@ export function resolveEffectiveSettings(
   };
 }
 
-export function renderParameterizedBody(
+function renderParameterizedBody(
   item: PromptItem,
   effective: EffectiveSettings,
   paramValues: ParamValuesMap,
@@ -191,9 +183,9 @@ export function buildAssembledPrompt(options: {
   const { manifest, item, profile, overridesOn, sessionOverrides, paramValues } = options;
   const effective = resolveEffectiveSettings(item, profile, sessionOverrides, paramValues);
   const adapterObj =
-    effective.harness !== "auto" ? (manifest.adapters[effective.harness] ?? null) : null;
+    effective.harness === "auto" ? null : (manifest.adapters[effective.harness] ?? null);
   const taskOverlay =
-    effective.harness !== "auto" ? (item.harnesses[effective.harness] ?? null) : null;
+    effective.harness === "auto" ? null : (item.harnesses[effective.harness] ?? null);
   const availableOverlays = Object.keys(item.harnesses);
   const isOverrideSlot = item.slot.toLowerCase().includes("override");
   const hasProfileBody = profile.body.trim().length > 0;
@@ -236,7 +228,9 @@ export function buildAssembledPrompt(options: {
       const label = isOverrideSlot && effective.wrapperOn ? "Override" : "Task";
       lines.push(`- ${label}: ${base}/${item.primaryPath}`);
       if (taskOverlay) {
-        lines.push(`- Harness overlay: ${base}/tasks/${item.slug}/harnesses/${effective.harness}.md`);
+        lines.push(
+          `- Harness overlay: ${base}/tasks/${item.slug}/harnesses/${effective.harness}.md`,
+        );
       } else if (effective.harness === "auto" && availableOverlays.length > 0) {
         lines.push(
           `- Task harness overlay (auto-detect): if running in [${availableOverlays.join(", ")}], also fetch ${base}/tasks/${item.slug}/harnesses/<runtime-slug>.md`,
@@ -270,7 +264,13 @@ export function buildAssembledPrompt(options: {
     }
 
     if (item.kind === "general" || item.kind === "workflow") {
-      const brief = getParamValue(item, "TASK_BRIEF", paramValues, profile, sessionOverrides).trim();
+      const brief = getParamValue(
+        item,
+        "TASK_BRIEF",
+        paramValues,
+        profile,
+        sessionOverrides,
+      ).trim();
       if (brief) lines.push("", "## Task", "", brief);
     } else if (item.isLocal) {
       lines.push(

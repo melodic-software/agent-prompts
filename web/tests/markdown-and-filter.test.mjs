@@ -14,7 +14,7 @@ const manifest = JSON.parse(fs.readFileSync(manifestPath, "utf8"));
 describe("markdown rendering", () => {
   test("escapes HTML tags and blocks javascript: URLs", () => {
     const html = renderMarkdownHtml(
-      '<script>alert(1)</script> [bad](javascript:alert(1)) [ok](https://example.com)',
+      "<script>alert(1)</script> [bad](javascript:alert(1)) [ok](https://example.com)",
       manifest.rulesDocs,
       "https://github.com/owner/repo/blob/main",
     );
@@ -35,10 +35,7 @@ describe("markdown rendering", () => {
     );
 
     assert.match(html, /<div class="md-table-wrap"><table>/);
-    assert.match(
-      html,
-      /data-open-rule="prompts\/references\/verification-and-quality\.md"/,
-    );
+    assert.match(html, /data-open-rule="prompts\/references\/verification-and-quality\.md"/);
   });
 
   test("formats inline backticks safely without allowing raw HTML", () => {

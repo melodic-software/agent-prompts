@@ -9,7 +9,6 @@ import type {
   PromptItem,
   SessionOverrides,
 } from "../domain/types.ts";
-
 import { Icon } from "./Icons.tsx";
 
 interface ParametersCardProps {
@@ -79,7 +78,7 @@ export function ParametersCard(props: ParametersCardProps) {
                 return (
                   <div key={param.name} className="field">
                     <span className="field-label">{param.name}</span>
-                    <div className="segmented" role="group" aria-label={param.name}>
+                    <fieldset className="segmented" aria-label={param.name}>
                       {param.options.map((opt) => (
                         <button
                           key={opt}
@@ -90,7 +89,7 @@ export function ParametersCard(props: ParametersCardProps) {
                           {opt}
                         </button>
                       ))}
-                    </div>
+                    </fieldset>
                   </div>
                 );
               }

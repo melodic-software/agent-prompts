@@ -4,13 +4,12 @@ import path from "node:path";
 import { describe, test } from "node:test";
 import { fileURLToPath } from "node:url";
 
+import { buildAssembledPrompt, EMPTY_SESSION_OVERRIDES } from "../src/domain/assemble.ts";
 import {
-  buildAssembledPrompt,
   buildSourceFilesMap,
   createDefaultUniversalProfile,
   createGeneralSessionItem,
-  EMPTY_SESSION_OVERRIDES,
-} from "../src/domain/assemble.ts";
+} from "../src/domain/sources.ts";
 
 const testDir = path.dirname(fileURLToPath(import.meta.url));
 const manifestPath = path.resolve(testDir, "../src/generated/manifest.json");
@@ -80,7 +79,12 @@ describe("prompt assembly", () => {
       paramValues: {},
     });
 
-    assert.match(out.text, new RegExp(`- Prompts base: https://raw\\.githubusercontent\\.com/.+/${manifest.headSha}/prompts`));
+    assert.match(
+      out.text,
+      new RegExp(
+        `- Prompts base: https://raw\\.githubusercontent\\.com/.+/${manifest.headSha}/prompts`,
+      ),
+    );
     assert.match(out.text, /adapters\/claude-code\.md/);
     assert.match(out.text, /tasks\/drain-repository-backlog\/harnesses\/claude-code\.md/);
     assert.match(out.text, /- `DELIVERY_MODE`: `end-to-end`/);

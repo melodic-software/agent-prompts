@@ -1,15 +1,8 @@
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 
-import { githubBlobUrl } from "../domain/sources.ts";
 import { renderMarkdownHtml } from "../domain/markdown.ts";
-import type {
-  Manifest,
-  OutputMode,
-  RefPin,
-  RenderView,
-  SourceFileEntry,
-} from "../domain/types.ts";
-
+import { githubBlobUrl } from "../domain/sources.ts";
+import type { Manifest, OutputMode, RefPin, RenderView, SourceFileEntry } from "../domain/types.ts";
 import { Icon } from "./Icons.tsx";
 
 interface PreviewPaneProps {
@@ -42,6 +35,7 @@ export function PreviewPane(props: PreviewPaneProps) {
   const [composeTab, setComposeTab] = useState<"assembled" | "source">("assembled");
   const [sourceFileKey, setSourceFileKey] = useState("");
   const [wrapLines, setWrapLines] = useState(true);
+  const viewportRef = useRef<HTMLDivElement>(null);
 
   const fileKeys = Object.keys(filesMap);
   const activeSourceKey = filesMap[sourceFileKey] ? sourceFileKey : (fileKeys[0] ?? "");
@@ -52,11 +46,17 @@ export function PreviewPane(props: PreviewPaneProps) {
   const estTokens = Math.ceil(chars / 4);
   const blobBase = githubBlobUrl(manifest, refPin, "").replace(/\/$/, "");
 
-  function handleMarkdownClick(event: React.MouseEvent<HTMLDivElement>) {
-    const btn = (event.target as HTMLElement).closest<HTMLElement>("[data-open-rule]");
-    const ruleId = btn?.dataset.openRule;
-    if (ruleId) onOpenRule(ruleId);
-  }
+  useEffect(() => {
+    const el = viewportRef.current;
+    if (!el) return;
+    const onClick = (event: MouseEvent) => {
+      const btn = (event.target as HTMLElement).closest<HTMLElement>("[data-open-rule]");
+      const ruleId = btn?.dataset.openRule;
+      if (ruleId) onOpenRule(ruleId);
+    };
+    el.addEventListener("click", onClick);
+    return () => el.removeEventListener("click", onClick);
+  }, [onOpenRule, composeTab, renderView]);
 
   return (
     <div style={{ display: "flex", flexDirection: "column", gap: 12, minWidth: 0 }}>
@@ -92,12 +92,7 @@ export function PreviewPane(props: PreviewPaneProps) {
           }}
         >
           {composeTab === "assembled" ? (
-            <div
-              className="segmented"
-              role="group"
-              aria-label="Output format"
-              data-testid="output-mode"
-            >
+            <fieldset className="segmented" aria-label="Output format" data-testid="output-mode">
               {(
                 [
                   ["inline", "Inline"],
@@ -114,7 +109,7 @@ export function PreviewPane(props: PreviewPaneProps) {
                   {label}
                 </button>
               ))}
-            </div>
+            </fieldset>
           ) : (
             <>
               <button
@@ -141,9 +136,8 @@ export function PreviewPane(props: PreviewPaneProps) {
             </>
           )}
 
-          <div
+          <fieldset
             className="segmented"
-            role="group"
             aria-label="Markdown display mode"
             data-testid="render-mode"
           >
@@ -161,7 +155,7 @@ export function PreviewPane(props: PreviewPaneProps) {
             >
               Raw
             </button>
-          </div>
+          </fieldset>
         </div>
       </div>
 
@@ -188,16 +182,10 @@ export function PreviewPane(props: PreviewPaneProps) {
             )}
           </div>
 
-          {/* biome-ignore lint/a11y/useKeyWithClickEvents: delegated click for in-app buttons */}
-          <div
-            className="doc-viewport"
-            data-testid="prompt-preview"
-            onClick={handleMarkdownClick}
-          >
+          <div className="doc-viewport" data-testid="prompt-preview" ref={viewportRef}>
             {renderView === "rendered" ? (
               <div
                 className="md-view"
-                // biome-ignore lint/security/noDangerouslySetInnerHtml: sanitized HTML-escaped Markdown
                 dangerouslySetInnerHTML={{
                   __html: renderMarkdownHtml(assembledText, manifest.rulesDocs, blobBase),
                 }}
@@ -223,16 +211,10 @@ export function PreviewPane(props: PreviewPaneProps) {
             ))}
           </div>
 
-          {/* biome-ignore lint/a11y/useKeyWithClickEvents: delegated click for in-app buttons */}
-          <div
-            className="doc-viewport"
-            data-testid="source-preview"
-            onClick={handleMarkdownClick}
-          >
+          <div className="doc-viewport" data-testid="source-preview" ref={viewportRef}>
             {renderView === "rendered" ? (
               <div
                 className="md-view"
-                // biome-ignore lint/security/noDangerouslySetInnerHtml: sanitized HTML-escaped Markdown
                 dangerouslySetInnerHTML={{
                   __html: renderMarkdownHtml(
                     activeSourceFile?.content ?? "",

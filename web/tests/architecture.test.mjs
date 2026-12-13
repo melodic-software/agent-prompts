@@ -61,13 +61,21 @@ describe("web architecture invariants", () => {
     }
   });
 
-  test("caps every TypeScript source module under 450 lines", () => {
+  test("caps every TypeScript source module under 450 lines and CSS under 700 lines", () => {
     const tsFiles = walkFiles(srcDir, [".ts", ".tsx"]);
     for (const file of tsFiles) {
       const lineCount = fs.readFileSync(file, "utf8").split("\n").length;
       assert.ok(
         lineCount <= 450,
         `${path.relative(repoDir, file)} has ${lineCount} lines (cap 450)`,
+      );
+    }
+    const cssFiles = walkFiles(srcDir, [".css"]);
+    for (const file of cssFiles) {
+      const lineCount = fs.readFileSync(file, "utf8").split("\n").length;
+      assert.ok(
+        lineCount <= 700,
+        `${path.relative(repoDir, file)} has ${lineCount} lines (cap 700)`,
       );
     }
   });

@@ -13,7 +13,6 @@ import type {
   SessionOverrides,
   SortMode,
 } from "../domain/types.ts";
-
 import { Icon } from "./Icons.tsx";
 import { ParametersCard } from "./ParametersCard.tsx";
 import { PreviewPane } from "./PreviewPane.tsx";
@@ -153,7 +152,11 @@ export function ComposerView(props: ComposerViewProps) {
 
       <div className={`composer-layout ${railOpen ? "with-rail" : ""}`}>
         {railOpen ? (
-          <aside className="side-rail" aria-label="Prompt switcher rail" data-testid="composer-rail">
+          <aside
+            className="side-rail"
+            aria-label="Prompt switcher rail"
+            data-testid="composer-rail"
+          >
             <div className="search-wrap">
               <label htmlFor="railSearch" className="sr-only">
                 Filter prompts
@@ -205,7 +208,6 @@ export function ComposerView(props: ComposerViewProps) {
               <p
                 className="page-sub"
                 style={{ marginTop: 0 }}
-                // biome-ignore lint/security/noDangerouslySetInnerHtml: HTML-escaped inline code only
                 dangerouslySetInnerHTML={{ __html: formatInlineCodeHtml(item.summary) }}
               />
               <div className="composer-meta-line">
@@ -215,7 +217,6 @@ export function ComposerView(props: ComposerViewProps) {
                 {item.sourceUrl ? (
                   <a href={item.sourceUrl} target="_blank" rel="noopener noreferrer">
                     <span
-                      // biome-ignore lint/security/noDangerouslySetInnerHtml: HTML-escaped inline code only
                       dangerouslySetInnerHTML={{
                         __html: formatInlineCodeHtml(item.sourceLabel || "Source"),
                       }}
@@ -224,7 +225,6 @@ export function ComposerView(props: ComposerViewProps) {
                   </a>
                 ) : (
                   <span
-                    // biome-ignore lint/security/noDangerouslySetInnerHtml: HTML-escaped inline code only
                     dangerouslySetInnerHTML={{
                       __html: formatInlineCodeHtml(item.sourceLabel || "Built-in"),
                     }}
@@ -243,7 +243,7 @@ export function ComposerView(props: ComposerViewProps) {
                   Edit
                 </button>
               ) : null}
-              {item.slug !== "__general__" ? (
+              {item.slug === "__general__" ? null : (
                 <button
                   type="button"
                   className="btn-icon"
@@ -255,7 +255,7 @@ export function ComposerView(props: ComposerViewProps) {
                 >
                   <Icon name="pin" />
                 </button>
-              ) : null}
+              )}
               {canCopyUrl ? (
                 <button
                   type="button"

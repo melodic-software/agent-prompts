@@ -9,7 +9,6 @@ import type {
   PromptItem,
   SessionOverrides,
 } from "../domain/types.ts";
-
 import { Icon } from "./Icons.tsx";
 
 interface SessionDefaultsCardProps {
@@ -57,7 +56,9 @@ export function SessionDefaultsCard(props: SessionDefaultsCardProps) {
       >
         <span className="collapse-summary">
           <strong>Session defaults</strong>
-          {effective.isModifiedFromProfile ? <span className="tag tag-accent">Modified</span> : null}
+          {effective.isModifiedFromProfile ? (
+            <span className="tag tag-accent">Modified</span>
+          ) : null}
           <span>{summaryParts.join(" · ")}</span>
         </span>
         <span
@@ -122,9 +123,7 @@ export function SessionDefaultsCard(props: SessionDefaultsCardProps) {
                   id="optDelivery"
                   className="select"
                   value={effective.deliveryMode}
-                  onChange={(e) =>
-                    onPatchSession({ deliveryMode: e.target.value as DeliveryMode })
-                  }
+                  onChange={(e) => onPatchSession({ deliveryMode: e.target.value as DeliveryMode })}
                 >
                   <option value="ask-before-merge">ask-before-merge</option>
                   <option value="end-to-end">end-to-end</option>
@@ -135,7 +134,7 @@ export function SessionDefaultsCard(props: SessionDefaultsCardProps) {
 
               <div className="field">
                 <span className="field-label">Context loading</span>
-                <div className="segmented" role="group" aria-label="Context loading">
+                <fieldset className="segmented" aria-label="Context loading">
                   {(["progressive", "exhaustive"] as const).map((ctx: ContextLoading) => (
                     <button
                       key={ctx}
@@ -146,7 +145,7 @@ export function SessionDefaultsCard(props: SessionDefaultsCardProps) {
                       {ctx.charAt(0).toUpperCase() + ctx.slice(1)}
                     </button>
                   ))}
-                </div>
+                </fieldset>
               </div>
 
               <div className="field">
@@ -165,7 +164,7 @@ export function SessionDefaultsCard(props: SessionDefaultsCardProps) {
                 />
               </div>
 
-              {item.slug !== "apply-simplified-technical-english" ? (
+              {item.slug === "apply-simplified-technical-english" ? null : (
                 <div className="switch-row">
                   <div>
                     <div style={{ fontWeight: 500 }}>80% STE voice override</div>
@@ -180,7 +179,7 @@ export function SessionDefaultsCard(props: SessionDefaultsCardProps) {
                     onClick={() => onPatchSession({ voiceSteOn: !effective.voiceSteOn })}
                   />
                 </div>
-              ) : null}
+              )}
 
               {effective.outputMode === "compact" ? (
                 <div className="switch-row">

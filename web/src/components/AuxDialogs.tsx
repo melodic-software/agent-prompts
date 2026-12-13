@@ -1,7 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 
 import type { PromptItem } from "../domain/types.ts";
-
 import { Icon } from "./Icons.tsx";
 
 interface LocalPromptDialogProps {
@@ -242,7 +241,8 @@ export function QuickPickerDialog(props: QuickPickerDialogProps) {
   const filtered = prompts.filter((p) => {
     if (!showDeprecated && p.status === "deprecated") return false;
     if (terms.length === 0) return true;
-    const hay = `${p.title} ${p.category} ${p.summary} ${p.params.map((x) => x.name).join(" ")}`.toLowerCase();
+    const hay =
+      `${p.title} ${p.category} ${p.summary} ${p.params.map((x) => x.name).join(" ")}`.toLowerCase();
     return terms.every((word) => hay.includes(word));
   });
 

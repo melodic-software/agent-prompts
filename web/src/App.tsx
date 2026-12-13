@@ -1,16 +1,15 @@
 import { useState } from "react";
 
-import { buildAssembledPrompt } from "./domain/assemble.ts";
-import type { Manifest, PromptItem } from "./domain/types.ts";
-import rawManifest from "./generated/manifest.json";
-import { useAppState } from "./state/useAppState.ts";
-
 import { LocalPromptDialog, QuickPickerDialog, ShortcutsDialog } from "./components/AuxDialogs.tsx";
 import { CatalogView } from "./components/CatalogView.tsx";
 import { ComposerView } from "./components/ComposerView.tsx";
 import { Header } from "./components/Header.tsx";
 import { ProfileDialog } from "./components/ProfileDialog.tsx";
 import { RulesView } from "./components/RulesView.tsx";
+import { buildAssembledPrompt } from "./domain/assemble.ts";
+import type { Manifest, PromptItem } from "./domain/types.ts";
+import rawManifest from "./generated/manifest.json";
+import { useAppState } from "./state/useAppState.ts";
 
 const manifest = rawManifest as unknown as Manifest;
 const IS_MAC =
