@@ -22,6 +22,8 @@ import {
   applyDocumentTheme,
   copyToClipboard,
   createOptInOrgProfile,
+  fetchRemoteOverrides,
+  getOptInOrgProfileName,
   getOptInOrgProfileUrl,
   loadPersistedState,
   loadThemeMode,
@@ -31,6 +33,7 @@ import {
 import { useToast } from "./useToast.ts";
 
 const OPT_IN_ORG_URL = getOptInOrgProfileUrl();
+const OPT_IN_ORG_NAME = getOptInOrgProfileName();
 
 export function useAppState(manifest: Manifest) {
   const initial = useMemo(() => loadPersistedState(), []);
@@ -53,6 +56,7 @@ export function useAppState(manifest: Manifest) {
   const [orgOptInEnabled, setOrgOptInEnabled] = useState(
     Boolean(OPT_IN_ORG_URL && initial.orgOptInEnabled),
   );
+  const [optInOrgBody, setOptInOrgBody] = useState("");
   const [activeProfileId, setActiveProfileId] = useState(initial.activeProfileId);
   const [overridesOn, setOverridesOn] = useState(initial.overridesOn);
   const [sessionOverrides, setSessionOverrides] =
@@ -64,9 +68,19 @@ export function useAppState(manifest: Manifest) {
   const [pickerOpen, setPickerOpen] = useState(false);
 
   const optInOrgProfile = useMemo(
-    () => (OPT_IN_ORG_URL ? createOptInOrgProfile(OPT_IN_ORG_URL) : null),
-    [],
+    () =>
+      OPT_IN_ORG_URL ? createOptInOrgProfile(OPT_IN_ORG_URL, OPT_IN_ORG_NAME, optInOrgBody) : null,
+    [optInOrgBody],
   );
+
+  useEffect(() => {
+    if (!OPT_IN_ORG_URL || !orgOptInEnabled) return;
+    const ctrl = new AbortController();
+    void fetchRemoteOverrides(OPT_IN_ORG_URL, ctrl.signal).then((text) => {
+      if (!ctrl.signal.aborted && text) setOptInOrgBody(text);
+    });
+    return () => ctrl.abort();
+  }, [orgOptInEnabled]);
 
   const allProfiles = useMemo<readonly Profile[]>(() => {
     const list: Profile[] = [universalProfile];
@@ -245,6 +259,22 @@ export function useAppState(manifest: Manifest) {
     return id;
   }
 
+  function duplicateProfile(source: Profile): Profile {
+    const id = `custom-${Date.now()}`;
+    const copy: Profile = {
+      ...source,
+      id,
+      name: `${source.name.replace(/\s*\(opt-in\)$/i, "")} (custom)`,
+      builtin: false,
+      optInDeploy: false,
+    };
+    setCustomProfiles((prev) => [...prev, copy]);
+    setActiveProfileId(id);
+    setSessionOverrides(EMPTY_SESSION_OVERRIDES);
+    toast.showToast(`Created editable copy "${copy.name}"`);
+    return copy;
+  }
+
   function saveProfile(updated: Profile) {
     if (updated.builtin) {
       setUniversalProfile(updated);
@@ -407,6 +437,7 @@ export function useAppState(manifest: Manifest) {
     resetParams,
     saveSessionToProfile,
     createProfile,
+    duplicateProfile,
     saveProfile,
     deleteProfile,
     handleExportJson,

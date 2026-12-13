@@ -10,6 +10,7 @@ interface ProfileDialogProps {
   readonly adapterSlugs: readonly string[];
   readonly onClose: () => void;
   readonly onCreateProfile: () => string;
+  readonly onDuplicateProfile: (source: Profile) => Profile;
   readonly onSaveProfile: (updated: Profile) => void;
   readonly onDeleteProfile: (profileId: string) => void;
   readonly onExportJson: () => void;
@@ -24,6 +25,7 @@ export function ProfileDialog(props: ProfileDialogProps) {
     adapterSlugs,
     onClose,
     onCreateProfile,
+    onDuplicateProfile,
     onSaveProfile,
     onDeleteProfile,
     onExportJson,
@@ -35,7 +37,9 @@ export function ProfileDialog(props: ProfileDialogProps) {
   const [confirmDelete, setConfirmDelete] = useState(false);
 
   const selected = profiles.find((p) => p.id === editingId) ?? profiles[0];
-  const [draft, setDraft] = useState<Profile | null>(selected ?? null);
+  const [editedDraft, setDraft] = useState<Profile | null>(selected ?? null);
+  const draft =
+    editedDraft?.optInDeploy && selected?.id === editedDraft.id ? selected : editedDraft;
 
   useEffect(() => {
     const dlg = dialogRef.current;
@@ -115,17 +119,7 @@ export function ProfileDialog(props: ProfileDialogProps) {
               <div
                 style={{ display: "flex", alignItems: "center", justifyContent: "space-between" }}
               >
-                <span
-                  style={{
-                    fontSize: "0.75rem",
-                    fontWeight: 600,
-                    textTransform: "uppercase",
-                    letterSpacing: "0.04em",
-                    color: "var(--ink-muted)",
-                  }}
-                >
-                  Profiles
-                </span>
+                <span className="field-label">Profiles</span>
                 <button type="button" className="btn btn-quiet btn-sm" onClick={handleCreate}>
                   + New
                 </button>
@@ -408,7 +402,19 @@ export function ProfileDialog(props: ProfileDialogProps) {
                     paddingTop: 4,
                   }}
                 >
-                  {readOnly || isBuiltin ? (
+                  {readOnly ? (
+                    <button
+                      type="button"
+                      className="btn btn-secondary btn-sm"
+                      onClick={() => {
+                        const copy = onDuplicateProfile(selected ?? draft);
+                        setEditingId(copy.id);
+                        setDraft({ ...copy });
+                      }}
+                    >
+                      Duplicate to custom
+                    </button>
+                  ) : isBuiltin ? (
                     <span />
                   ) : (
                     <button

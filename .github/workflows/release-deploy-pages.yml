@@ -49,6 +49,7 @@ jobs:
         env:
           VITE_BASE_PATH: /agent-prompts/
           VITE_OPT_IN_ORG_PROFILE_URL: ${{ vars.OPT_IN_ORG_PROFILE_URL }}
+          VITE_OPT_IN_ORG_PROFILE_NAME: ${{ vars.OPT_IN_ORG_PROFILE_NAME }}
         run: npm run build
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v5
