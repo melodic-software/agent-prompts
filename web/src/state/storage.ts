@@ -134,10 +134,25 @@ export function getOptInOrgProfileUrl(): string {
   return raw && /^https:\/\//.test(raw) ? raw : "";
 }
 
-export function createOptInOrgProfile(url: string): Profile {
+export function getOptInOrgProfileName(): string {
+  return (import.meta.env.VITE_OPT_IN_ORG_PROFILE_NAME as string | undefined)?.trim() ?? "";
+}
+
+export async function fetchRemoteOverrides(url: string, signal: AbortSignal): Promise<string> {
+  try {
+    const res = await fetch(url, { signal });
+    if (!res.ok) return "";
+    return (await res.text()).trim();
+  } catch {
+    return "";
+  }
+}
+
+export function createOptInOrgProfile(url: string, name = "", body = ""): Profile {
+  const cleanName = name.trim();
   return {
     id: "deploy-org-opt-in",
-    name: "Organization default (opt-in)",
+    name: cleanName ? `${cleanName} (opt-in)` : "Organization default (opt-in)",
     optInDeploy: true,
     deliveryMode: "ask-before-merge",
     contextLoading: "progressive",
@@ -147,6 +162,6 @@ export function createOptInOrgProfile(url: string): Profile {
     wrapperOn: true,
     voiceSteOn: false,
     url,
-    body: "",
+    body,
   };
 }

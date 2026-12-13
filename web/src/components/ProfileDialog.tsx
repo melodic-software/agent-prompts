@@ -10,6 +10,7 @@ interface ProfileDialogProps {
   readonly adapterSlugs: readonly string[];
   readonly onClose: () => void;
   readonly onCreateProfile: () => string;
+  readonly onDuplicateProfile: (source: Profile) => Profile;
   readonly onSaveProfile: (updated: Profile) => void;
   readonly onDeleteProfile: (profileId: string) => void;
   readonly onExportJson: () => void;
@@ -24,6 +25,7 @@ export function ProfileDialog(props: ProfileDialogProps) {
     adapterSlugs,
     onClose,
     onCreateProfile,
+    onDuplicateProfile,
     onSaveProfile,
     onDeleteProfile,
     onExportJson,
@@ -408,7 +410,19 @@ export function ProfileDialog(props: ProfileDialogProps) {
                     paddingTop: 4,
                   }}
                 >
-                  {readOnly || isBuiltin ? (
+                  {readOnly ? (
+                    <button
+                      type="button"
+                      className="btn btn-secondary btn-sm"
+                      onClick={() => {
+                        const copy = onDuplicateProfile(draft);
+                        setEditingId(copy.id);
+                        setDraft({ ...copy });
+                      }}
+                    >
+                      Duplicate to custom
+                    </button>
+                  ) : isBuiltin ? (
                     <span />
                   ) : (
                     <button

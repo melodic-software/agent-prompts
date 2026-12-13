@@ -11,6 +11,7 @@ interface HeaderProps {
   readonly activeProfile: Profile;
   readonly overridesOn: boolean;
   readonly optInOrgAvailable: boolean;
+  readonly optInOrgLabel: string;
   readonly orgOptInEnabled: boolean;
   readonly onGoHome: () => void;
   readonly onSelectNav: (nav: "prompts" | "rules") => void;
@@ -32,6 +33,7 @@ export function Header(props: HeaderProps) {
     activeProfile,
     overridesOn,
     optInOrgAvailable,
+    optInOrgLabel,
     orgOptInEnabled,
     onGoHome,
     onSelectNav,
@@ -221,7 +223,7 @@ export function Header(props: HeaderProps) {
                 {optInOrgAvailable ? (
                   <div className="switch-row">
                     <div>
-                      <div style={{ fontWeight: 500 }}>Opt-in org profile</div>
+                      <div style={{ fontWeight: 500 }}>{optInOrgLabel || "Opt-in org profile"}</div>
                       <div className="field-hint">Deploy-time URL (OFF by default)</div>
                     </div>
                     <button

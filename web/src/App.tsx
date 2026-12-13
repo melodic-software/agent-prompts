@@ -38,6 +38,7 @@ export function App() {
         activeProfile={app.activeProfile}
         overridesOn={app.overridesOn}
         optInOrgAvailable={Boolean(app.optInOrgProfile)}
+        optInOrgLabel={app.optInOrgProfile?.name ?? ""}
         orgOptInEnabled={app.orgOptInEnabled}
         onGoHome={() => {
           app.setNav("prompts");
@@ -168,6 +169,7 @@ export function App() {
         adapterSlugs={Object.keys(manifest.adapters)}
         onClose={() => setProfileDialogOpen(false)}
         onCreateProfile={app.createProfile}
+        onDuplicateProfile={app.duplicateProfile}
         onSaveProfile={app.saveProfile}
         onDeleteProfile={app.deleteProfile}
         onExportJson={app.handleExportJson}

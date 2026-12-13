@@ -219,4 +219,41 @@ describe("prompt assembly", () => {
     assert.equal(out.effective.deliverySource, "task parameter");
     assert.match(out.text, /- `DELIVERY_MODE`: `end-to-end`/);
   });
+
+  test("embeds fetched opt-in org overrides inline and references URL in compact mode", () => {
+    const item = findPrompt("ablate-agent-text");
+    const optInProfile = {
+      ...createDefaultUniversalProfile(),
+      id: "deploy-org-opt-in",
+      name: "Example Org (opt-in)",
+      builtin: false,
+      optInDeploy: true,
+      url: "https://example.org/agent-prompt-overrides.md",
+      body: "# Org Overrides\n\n- Keep hooks under 3 seconds.",
+    };
+
+    const inlineOut = buildAssembledPrompt({
+      manifest,
+      item,
+      profile: optInProfile,
+      overridesOn: true,
+      sessionOverrides: { ...EMPTY_SESSION_OVERRIDES, outputMode: "inline" },
+      paramValues: {},
+    });
+    assert.match(inlineOut.text, /## Overrides/);
+    assert.match(inlineOut.text, /Keep hooks under 3 seconds\./);
+
+    const compactOut = buildAssembledPrompt({
+      manifest,
+      item,
+      profile: optInProfile,
+      overridesOn: true,
+      sessionOverrides: { ...EMPTY_SESSION_OVERRIDES, outputMode: "compact" },
+      paramValues: {},
+    });
+    assert.match(
+      compactOut.text,
+      /- Profile overrides: https:\/\/example\.org\/agent-prompt-overrides\.md/,
+    );
+  });
 });
