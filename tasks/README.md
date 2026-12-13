@@ -28,6 +28,7 @@ Closed category set: `Code Quality`, `Performance`, `Testing`, `UX & Copy`, `Age
 | [optimize-slow-tests](optimize-slow-tests/README.md) | Testing | Task | `prompt.md`, `verbatim.md` | `SCOPE`, `TOP_N`, `OUTPUT_MODE` | None | Chris (`@_khrus`) |
 | [prune-low-value-tests](prune-low-value-tests/README.md) | Testing | Task | `prompt.md`, `verbatim.md` | `SCOPE`, `OUTPUT_MODE` | None | Pontus Abrahamsson (`@pontusab`) |
 | [rethink-project](rethink-project/README.md) | Code Quality | Task | `verbatim.md` | None (verbatim) | `antigravity`, `claude-code` | Gabriel (`@gabriel1`) via Owen Gretzinger |
+| [simplify-repository](simplify-repository/README.md) | Code Quality | Task | `prompt.md` | `SCOPE`, `INCLUDE_DOCS`, `VERIFY_LEVEL`, `DELIVERY_MODE`, `HARNESS_OVERLAY` | `antigravity`, `claude-code` | Original (`agent-prompts`) |
 | [tighten-copywriting](tighten-copywriting/README.md) | UX & Copy | Task | `prompt.md`, `verbatim.md` | `SCOPE`, `AUDIENCE`, `OUTPUT_MODE` | None | Dave Jeffery (`@DaveJ`) |
 
 ## Usage Notes
