@@ -1,0 +1,1 @@
+find every endpoint, query and background job in this codebase that loads a list with no limit: no pagination, no take or limit, select * into memory. for each one, say how many rows it could return in production a year from now. add a max page size and cursor pagination, and add a test that seeds 50k rows and checks the response stays fast with bounded memory.

@@ -73,6 +73,8 @@ jobs:
           persist-credentials: false
       - name: Check progressive disclosure, line caps, and zero leaks
         run: bash scripts/check-prompts.sh
+      - name: Run validator regression tests
+        run: bash scripts/check-prompts.test.sh
 
   pr-audit-workflows:
     name: PR Audit Workflows
