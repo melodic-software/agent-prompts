@@ -353,7 +353,9 @@ export function ProfileDialog(props: ProfileDialogProps) {
                 <div className="field">
                   <label className="field-label" htmlFor="pfBody">
                     Overrides Markdown{" "}
-                    <span className="field-hint">Injected into ## Overrides</span>
+                    <span className="field-hint">
+                      {readOnly ? "Fetched live from deploy URL" : "Injected into ## Overrides"}
+                    </span>
                   </label>
                   <textarea
                     id="pfBody"
