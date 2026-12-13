@@ -512,6 +512,50 @@ test_explicit_tasks_dir_flag() {
     --tasks-dir "$alt_tasks2"
 }
 
+add_codex_adapter_fixture() {
+  local dir="$1"
+  cat >"$dir/adapters/codex.md" <<'EOF'
+# Codex Adapter
+
+Verify current OpenAI Codex CLI and ChatGPT docs before relying on flags.
+EOF
+  printf -- '- [codex.md](codex.md)\n' >>"$dir/adapters/README.md"
+}
+
+test_codex_and_gemini_adapter_isolation() {
+  local dir
+  dir="$(run_case_dir codex-baseline)"
+  add_codex_adapter_fixture "$dir"
+  assert_pass "codex adapter referencing OpenAI, ChatGPT, and Codex passes" \
+    --prompts-dir "$dir/prompts"
+
+  dir="$(run_case_dir codex-vendor-leak)"
+  printf '\nRun openai or chatgpt or codex here.\n' >>"$dir/tasks/sample-task/prompt.md"
+  assert_fail_match "codex/openai/chatgpt leak in prompt.md fails" \
+    "vendor or tool reference in core file" \
+    --prompts-dir "$dir/prompts"
+
+  dir="$(run_case_dir codex-mentions-gemini)"
+  add_codex_adapter_fixture "$dir"
+  printf '\nDo not mention gemini here.\n' >>"$dir/adapters/codex.md"
+  assert_fail_match "codex adapter mentioning gemini fails" \
+    "cross-vendor reference in adapter" \
+    --prompts-dir "$dir/prompts"
+
+  dir="$(run_case_dir codex-mentions-google)"
+  add_codex_adapter_fixture "$dir"
+  printf '\nDo not reference google here.\n' >>"$dir/adapters/codex.md"
+  assert_fail_match "codex adapter mentioning google fails" \
+    "cross-vendor reference in adapter" \
+    --prompts-dir "$dir/prompts"
+
+  dir="$(run_case_dir gemini-mentions-codex)"
+  printf '\nDo not mention openai or codex here.\n' >>"$dir/adapters/gemini.md"
+  assert_fail_match "gemini adapter mentioning openai or codex fails" \
+    "cross-vendor reference in adapter" \
+    --prompts-dir "$dir/prompts"
+}
+
 main() {
   test_clean_repository
   test_clean_baseline_and_cursor_pagination
@@ -519,6 +563,7 @@ main() {
   test_cursorrules_and_cursor_ide_catch
   test_static_model_tokens
   test_antigravity_gemini_mutual_isolation
+  test_codex_and_gemini_adapter_isolation
   test_cross_vendor_bleed_in_harness
   test_unregistered_harness_slug
   test_uncataloged_slice
