@@ -1,0 +1,18 @@
+{
+  "name": "agent-prompts-workspace",
+  "private": true,
+  "engines": {
+    "node": ">=24"
+  },
+  "workspaces": [
+    "web"
+  ],
+  "scripts": {
+    "manifest": "npm --workspace web run manifest",
+    "dev": "npm --workspace web run dev",
+    "typecheck": "npm --workspace web run typecheck",
+    "test": "npm --workspace web run test",
+    "build": "npm --workspace web run build",
+    "preview": "npm --workspace web run preview"
+  }
+}

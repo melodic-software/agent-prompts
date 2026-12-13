@@ -1,0 +1,152 @@
+import { createDefaultUniversalProfile } from "../domain/sources.ts";
+import type { Profile, PromptItem, ThemeMode } from "../domain/types.ts";
+
+const STATE_KEY = "agent_prompts_state_v1";
+const PREFS_KEY = "agent_prompts_prefs_v1";
+
+interface PersistedState {
+  readonly selectedSlug: string;
+  readonly pinned: readonly string[];
+  readonly universalProfile: Profile;
+  readonly customProfiles: readonly Profile[];
+  readonly orgOptInEnabled: boolean;
+  readonly activeProfileId: string;
+  readonly overridesOn: boolean;
+  readonly localPrompts: readonly PromptItem[];
+}
+
+interface PersistedPrefs {
+  readonly themeMode: ThemeMode;
+}
+
+export function loadPersistedState(): PersistedState {
+  const fallback: PersistedState = {
+    selectedSlug: "ablate-agent-text",
+    pinned: ["ablate-agent-text", "drain-repository-backlog"],
+    universalProfile: createDefaultUniversalProfile(),
+    customProfiles: [],
+    orgOptInEnabled: false,
+    activeProfileId: "universal",
+    overridesOn: true,
+    localPrompts: [],
+  };
+
+  try {
+    const raw = localStorage.getItem(STATE_KEY);
+    if (!raw) return fallback;
+    const parsed = JSON.parse(raw) as Partial<PersistedState>;
+    const universalProfile: Profile = {
+      ...createDefaultUniversalProfile(),
+      ...(parsed.universalProfile ?? {}),
+      id: "universal",
+      name: "Universal",
+      builtin: true,
+    };
+    return {
+      selectedSlug:
+        typeof parsed.selectedSlug === "string" && parsed.selectedSlug
+          ? parsed.selectedSlug
+          : fallback.selectedSlug,
+      pinned: Array.isArray(parsed.pinned) ? parsed.pinned : fallback.pinned,
+      universalProfile,
+      customProfiles: Array.isArray(parsed.customProfiles) ? parsed.customProfiles : [],
+      orgOptInEnabled: Boolean(parsed.orgOptInEnabled),
+      activeProfileId:
+        typeof parsed.activeProfileId === "string" && parsed.activeProfileId
+          ? parsed.activeProfileId
+          : "universal",
+      overridesOn: parsed.overridesOn === undefined ? true : Boolean(parsed.overridesOn),
+      localPrompts: Array.isArray(parsed.localPrompts) ? parsed.localPrompts : [],
+    };
+  } catch {
+    return fallback;
+  }
+}
+
+export function savePersistedState(state: PersistedState): void {
+  try {
+    localStorage.setItem(STATE_KEY, JSON.stringify(state));
+  } catch {
+    return;
+  }
+}
+
+export function loadThemeMode(): ThemeMode {
+  try {
+    const raw = localStorage.getItem(PREFS_KEY);
+    if (!raw) return "system";
+    const parsed = JSON.parse(raw) as Partial<PersistedPrefs>;
+    if (
+      parsed.themeMode === "system" ||
+      parsed.themeMode === "light" ||
+      parsed.themeMode === "dark"
+    ) {
+      return parsed.themeMode;
+    }
+    return "system";
+  } catch {
+    return "system";
+  }
+}
+
+export function saveThemeMode(themeMode: ThemeMode): void {
+  try {
+    localStorage.setItem(PREFS_KEY, JSON.stringify({ themeMode }));
+  } catch {
+    return;
+  }
+}
+
+export function applyDocumentTheme(themeMode: ThemeMode, instant: boolean): void {
+  const prefersDark =
+    typeof window !== "undefined" &&
+    Boolean(window.matchMedia?.("(prefers-color-scheme: dark)").matches);
+  const dark = themeMode === "dark" || (themeMode === "system" && prefersDark);
+  if (instant) document.documentElement.classList.add("no-transitions");
+  document.documentElement.dataset.theme = dark ? "dark" : "light";
+  document.documentElement.dataset.themeMode = themeMode;
+  if (instant) {
+    requestAnimationFrame(() => document.documentElement.classList.remove("no-transitions"));
+  }
+}
+
+export async function copyToClipboard(text: string): Promise<boolean> {
+  try {
+    await navigator.clipboard.writeText(text);
+    return true;
+  } catch {
+    const ta = document.createElement("textarea");
+    ta.value = text;
+    ta.setAttribute("readonly", "");
+    ta.style.cssText = "position:fixed;top:-9999px;left:-9999px;opacity:0;pointer-events:none;";
+    document.body.appendChild(ta);
+    ta.select();
+    document.execCommand("copy");
+    document.body.removeChild(ta);
+    const sel = window.getSelection?.();
+    if (sel) sel.removeAllRanges();
+    return true;
+  }
+}
+
+export function getOptInOrgProfileUrl(): string {
+  const raw = (import.meta.env.VITE_OPT_IN_ORG_PROFILE_URL as string | undefined)?.trim();
+  return raw && /^https:\/\//.test(raw) ? raw : "";
+}
+
+export function createOptInOrgProfile(url: string): Profile {
+  return {
+    id: "deploy-org-opt-in",
+    name: "Organization default (opt-in)",
+    optInDeploy: true,
+    deliveryMode: "ask-before-merge",
+    contextLoading: "progressive",
+    defaultScope: "",
+    harness: "auto",
+    outputMode: "inline",
+    wrapperOn: true,
+    voiceSteOn: false,
+    url,
+    body: "",
+  };
+}

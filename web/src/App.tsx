@@ -1,0 +1,216 @@
+import { useState } from "react";
+
+import { LocalPromptDialog, QuickPickerDialog, ShortcutsDialog } from "./components/AuxDialogs.tsx";
+import { CatalogView } from "./components/CatalogView.tsx";
+import { ComposerView } from "./components/ComposerView.tsx";
+import { Header } from "./components/Header.tsx";
+import { ProfileDialog } from "./components/ProfileDialog.tsx";
+import { RulesView } from "./components/RulesView.tsx";
+import { buildAssembledPrompt } from "./domain/assemble.ts";
+import type { Manifest, PromptItem } from "./domain/types.ts";
+import rawManifest from "./generated/manifest.json";
+import { useAppState } from "./state/useAppState.ts";
+
+const manifest = rawManifest as unknown as Manifest;
+const IS_MAC =
+  typeof navigator !== "undefined" &&
+  /Mac|iPhone|iPad/i.test(navigator.platform || navigator.userAgent || "");
+const MOD_KEY = IS_MAC ? "Cmd" : "Ctrl";
+
+export function App() {
+  const app = useAppState(manifest);
+  const [profileDialogOpen, setProfileDialogOpen] = useState(false);
+  const [localDialogOpen, setLocalDialogOpen] = useState(false);
+  const [editingLocalPrompt, setEditingLocalPrompt] = useState<PromptItem | null>(null);
+  const [shortcutsOpen, setShortcutsOpen] = useState(false);
+
+  return (
+    <>
+      <a href="#main-content" className="skip-link">
+        Skip to content
+      </a>
+
+      <Header
+        nav={app.nav}
+        modKey={MOD_KEY}
+        themeMode={app.themeMode}
+        profiles={app.allProfiles}
+        activeProfile={app.activeProfile}
+        overridesOn={app.overridesOn}
+        optInOrgAvailable={Boolean(app.optInOrgProfile)}
+        orgOptInEnabled={app.orgOptInEnabled}
+        onGoHome={() => {
+          app.setNav("prompts");
+          app.setView("catalog");
+        }}
+        onSelectNav={app.setNav}
+        onOpenPicker={() => app.setPickerOpen(true)}
+        onSelectProfile={app.selectProfile}
+        onToggleOverrides={() => app.setOverridesOn((v) => !v)}
+        onToggleOrgOptIn={app.toggleOrgOptIn}
+        onOpenProfileDialog={() => setProfileDialogOpen(true)}
+        onSelectTheme={app.setThemeMode}
+        onOpenShortcuts={() => setShortcutsOpen(true)}
+      />
+
+      <main id="main-content" tabIndex={-1}>
+        {app.nav === "rules" ? (
+          <RulesView
+            manifest={manifest}
+            selectedRuleId={app.selectedRuleId}
+            search={app.ruleSearch}
+            renderView={app.renderView}
+            refPin={app.sessionOverrides.refPin}
+            onSearchChange={app.setRuleSearch}
+            onSelectRule={app.setSelectedRuleId}
+            onRenderViewChange={app.setRenderView}
+            onBindAction={app.applyRuleBindAction}
+            onCopyText={app.copyText}
+          />
+        ) : app.view === "catalog" ? (
+          <CatalogView
+            prompts={app.allPrompts}
+            activeProfile={app.activeProfile}
+            search={app.search}
+            category={app.category}
+            sort={app.sort}
+            showDeprecated={app.showDeprecated}
+            page={app.page}
+            pageSize={18}
+            pinned={app.pinned}
+            onSearchChange={(val) => {
+              app.setSearch(val);
+              app.setPage(1);
+            }}
+            onCategoryChange={(cat) => {
+              app.setCategory(cat);
+              app.setPage(1);
+            }}
+            onSortChange={(s) => {
+              app.setSort(s);
+              app.setPage(1);
+            }}
+            onToggleDeprecated={() => {
+              app.setShowDeprecated((v) => !v);
+              app.setPage(1);
+            }}
+            onPageChange={app.setPage}
+            onOpenPrompt={(slug) => {
+              app.setSelectedSlug(slug);
+              app.setView("composer");
+            }}
+            onTogglePin={app.togglePin}
+            onQuickCopy={async (item) => {
+              const { text } = buildAssembledPrompt({
+                manifest,
+                item,
+                profile: app.activeProfile,
+                overridesOn: app.overridesOn,
+                sessionOverrides: app.sessionOverrides,
+                paramValues: app.paramValues,
+              });
+              await app.copyText(text, `Copied "${item.title}"`);
+            }}
+            onNewLocalPrompt={() => {
+              setEditingLocalPrompt(null);
+              setLocalDialogOpen(true);
+            }}
+            onClearFilters={() => {
+              app.setSearch("");
+              app.setCategory("All");
+              app.setPage(1);
+            }}
+          />
+        ) : (
+          <ComposerView
+            manifest={manifest}
+            prompts={app.allPrompts}
+            item={app.selectedItem}
+            activeProfile={app.activeProfile}
+            overridesOn={app.overridesOn}
+            sessionOverrides={app.sessionOverrides}
+            paramValues={app.paramValues}
+            pinned={app.pinned}
+            search={app.search}
+            sort={app.sort}
+            showDeprecated={app.showDeprecated}
+            renderView={app.renderView}
+            railOpen={app.railOpen}
+            modKey={MOD_KEY}
+            onBackToCatalog={() => app.setView("catalog")}
+            onToggleRail={() => app.setRailOpen((v) => !v)}
+            onSearchChange={app.setSearch}
+            onSelectPrompt={app.setSelectedSlug}
+            onTogglePin={app.togglePin}
+            onEditLocalPrompt={(item) => {
+              setEditingLocalPrompt(item);
+              setLocalDialogOpen(true);
+            }}
+            onSetParam={app.setParam}
+            onResetParams={app.resetParams}
+            onPatchSession={app.patchSession}
+            onResetSession={app.resetSession}
+            onSaveSessionToProfile={app.saveSessionToProfile}
+            onRenderViewChange={app.setRenderView}
+            onCopyText={app.copyText}
+            onOpenRule={(ruleId) => {
+              app.setSelectedRuleId(ruleId);
+              app.setNav("rules");
+            }}
+          />
+        )}
+      </main>
+
+      <ProfileDialog
+        open={profileDialogOpen}
+        profiles={app.allProfiles}
+        activeProfileId={app.activeProfile.id}
+        adapterSlugs={Object.keys(manifest.adapters)}
+        onClose={() => setProfileDialogOpen(false)}
+        onCreateProfile={app.createProfile}
+        onSaveProfile={app.saveProfile}
+        onDeleteProfile={app.deleteProfile}
+        onExportJson={app.handleExportJson}
+        onImportJson={app.handleImportJson}
+      />
+
+      <LocalPromptDialog
+        open={localDialogOpen}
+        existing={editingLocalPrompt}
+        onClose={() => setLocalDialogOpen(false)}
+        onSave={app.saveLocalPrompt}
+        onDelete={app.deleteLocalPrompt}
+      />
+
+      <QuickPickerDialog
+        open={app.pickerOpen}
+        prompts={app.allPrompts}
+        selectedSlug={app.selectedSlug}
+        inComposer={app.nav === "prompts" && app.view === "composer"}
+        showDeprecated={app.showDeprecated}
+        onClose={() => app.setPickerOpen(false)}
+        onSelect={(slug) => {
+          app.setSelectedSlug(slug);
+          app.setNav("prompts");
+          app.setView("composer");
+        }}
+      />
+
+      <ShortcutsDialog
+        open={shortcutsOpen}
+        modKey={MOD_KEY}
+        onClose={() => setShortcutsOpen(false)}
+      />
+
+      <div
+        className={`toast ${app.toast.visible ? "show" : ""}`}
+        role="status"
+        aria-live="polite"
+        onMouseEnter={app.toast.onMouseEnter}
+        onMouseLeave={app.toast.onMouseLeave}
+      >
+        {app.toast.message}
+      </div>
+    </>
+  );
+}
