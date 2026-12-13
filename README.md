@@ -6,7 +6,7 @@ A vendor-agnostic operating prompt library for coding agents (`prompts/`), paire
 
 ### 0. Prompt Composer Web App (Hosted on GitHub Pages)
 
-Browse, filter, configure parameters, preview rendered or raw Markdown, manage local browser profiles and defaults, and copy prompts in one click at [melodic-software.github.io/agent-prompts](https://melodic-software.github.io/agent-prompts/) (built from `web/` with zero server state; custom profiles and local prompts stay strictly in your browser).
+Browse, filter, configure parameters, preview rendered or raw Markdown, manage local browser profiles and defaults, and copy prompts in one click at [melodic-software.github.io/agent-prompts](https://melodic-software.github.io/agent-prompts/) (built from `web/` with zero server state; custom profiles and local prompts stay strictly in your browser). Downstream deployments may optionally expose a read-only opt-in organization profile (OFF by default) by setting repository Actions variables `OPT_IN_ORG_PROFILE_URL` (public `https://` raw Markdown URL) and optional `OPT_IN_ORG_PROFILE_NAME`.
 
 ### 1. Copy-Paste Starters (Recommended)
 
