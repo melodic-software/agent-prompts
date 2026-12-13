@@ -282,7 +282,9 @@ export function buildAssembledPrompt(options: {
     lines.push(`- \`DELIVERY_MODE\`: \`${effective.deliveryMode}\``);
     lines.push(`- \`CONTEXT_LOADING\`: \`${effective.contextLoading}\``);
     if (effective.scope.trim()) lines.push(`- \`SCOPE\`: \`${effective.scope.trim()}\``);
-    if (profileActive && hasProfileBody) lines.push("", profile.body.trim());
+    if (profileActive && hasProfileBody && !(profile.optInDeploy && hasProfileUrl)) {
+      lines.push("", profile.body.trim());
+    }
 
     const customParams = item.params.filter((p) => {
       if (p.name === "HARNESS_OVERLAY" || p.name === "DELIVERY_MODE" || p.name === "TASK_BRIEF") {

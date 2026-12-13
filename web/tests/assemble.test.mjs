@@ -255,5 +255,6 @@ describe("prompt assembly", () => {
       compactOut.text,
       /- Profile overrides: https:\/\/example\.org\/agent-prompt-overrides\.md/,
     );
+    assert.doesNotMatch(compactOut.text, /Keep hooks under 3 seconds\./);
   });
 });
