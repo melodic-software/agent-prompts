@@ -279,6 +279,12 @@ test_static_model_tokens() {
   assert_fail_match "unhyphenated gpt4 static model token in prompt.md fails" \
     "static model token" \
     --prompts-dir "$dir/prompts"
+
+  dir="$(run_case_dir model-token-fable)"
+  printf '\nUse claude-fable-5-2 as the judge.\n' >>"$dir/tasks/sample-task/harnesses/claude-code.md"
+  assert_fail_match "Fable model ID in claude-code harness overlay fails" \
+    "static model token" \
+    --prompts-dir "$dir/prompts"
 }
 
 test_antigravity_gemini_mutual_isolation() {
