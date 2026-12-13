@@ -174,9 +174,11 @@ function renderParameterizedBody(
   return result.trim();
 }
 
+const DEFAULT_GENERAL_EMPTY_TASK_DIRECTIVE =
+  "Apply these operating rules to the active work in this session and all subsequent turns. On an existing session, preserve verified progress and settled decisions and continue without restarting; on a fresh session with no active task yet, acknowledge readiness briefly and await the next instruction without inventing work.";
+
 const GENERAL_EMPTY_TASK_DIRECTIVES: Record<string, string> = {
-  "apply-to-session":
-    "Apply these operating rules to the active work in this session and all subsequent turns. On an existing session, preserve verified progress and settled decisions and continue without restarting; on a fresh session with no active task yet, acknowledge readiness briefly and await the next instruction without inventing work.",
+  "apply-to-session": DEFAULT_GENERAL_EMPTY_TASK_DIRECTIVE,
   "audit-repo":
     "Run a read-only, impact-ranked audit of the current repository covering friction, hotspots, overengineering, duplication, weak or tautological tests, embedded scripts or mixed formats, brittle cross-boundary paths, style/template drift, unjustified suppressions, performance/token/hook bottlenecks, dead code, missing determinism, and rule gaps. Make no edits until findings are approved.",
 };
@@ -197,7 +199,7 @@ function resolveGeneralTaskSection(
     sessionOverrides,
   ).trim();
   if (mode === "omit") return "";
-  return GENERAL_EMPTY_TASK_DIRECTIVES[mode] ?? GENERAL_EMPTY_TASK_DIRECTIVES["apply-to-session"];
+  return GENERAL_EMPTY_TASK_DIRECTIVES[mode] ?? DEFAULT_GENERAL_EMPTY_TASK_DIRECTIVE;
 }
 
 function stripStandalonePlaceholderFooter(standalone: string): string {
