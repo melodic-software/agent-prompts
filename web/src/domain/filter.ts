@@ -1,0 +1,96 @@
+import type { PromptItem, RuleDoc, SortMode } from "./types.ts";
+
+export function filterAndSortPrompts(options: {
+  readonly prompts: readonly PromptItem[];
+  readonly search: string;
+  readonly category: string;
+  readonly sort: SortMode;
+  readonly showDeprecated: boolean;
+  readonly pinned: ReadonlySet<string>;
+}): PromptItem[] {
+  const { prompts, search, category, sort, showDeprecated, pinned } = options;
+  const terms = search.trim().toLowerCase().split(/\s+/).filter(Boolean);
+
+  const filtered = prompts.filter((p) => {
+    if (!showDeprecated && p.status === "deprecated") return false;
+    if (category === "Pinned" && !pinned.has(p.slug)) return false;
+    if (category !== "All" && category !== "Pinned" && p.category !== category) return false;
+    if (terms.length > 0) {
+      const haystack = [
+        p.title,
+        p.slug,
+        p.summary,
+        p.category,
+        p.sourceLabel,
+        ...p.params.map((x) => x.name),
+      ]
+        .join(" ")
+        .toLowerCase();
+      if (!terms.every((word) => haystack.includes(word))) return false;
+    }
+    return true;
+  });
+
+  return [...filtered].sort((a, b) => {
+    if (a.slug === "__general__") return -1;
+    if (b.slug === "__general__") return 1;
+    if (sort === "pinned") {
+      const pa = pinned.has(a.slug) ? 0 : 1;
+      const pb = pinned.has(b.slug) ? 0 : 1;
+      if (pa !== pb) return pa - pb;
+      return a.title.localeCompare(b.title);
+    }
+    if (sort === "updated") {
+      return b.updatedAt.localeCompare(a.updatedAt) || a.title.localeCompare(b.title);
+    }
+    return a.title.localeCompare(b.title);
+  });
+}
+
+export function getCategories(
+  prompts: readonly PromptItem[],
+  pinned: ReadonlySet<string>,
+): string[] {
+  const present = Array.from(new Set(prompts.map((p) => p.category))).sort((a, b) =>
+    a.localeCompare(b),
+  );
+  const base = ["All"];
+  if (pinned.size > 0) base.push("Pinned");
+  return [...base, ...present];
+}
+
+export function paginateItems<T>(
+  items: readonly T[],
+  page: number,
+  pageSize: number,
+): {
+  readonly pageItems: readonly T[];
+  readonly currentPage: number;
+  readonly totalPages: number;
+  readonly startIndex: number;
+  readonly endIndex: number;
+  readonly showPager: boolean;
+} {
+  const totalPages = Math.max(1, Math.ceil(items.length / pageSize));
+  const currentPage = Math.min(Math.max(1, page), totalPages);
+  const startIndex = (currentPage - 1) * pageSize;
+  const pageItems = items.slice(startIndex, startIndex + pageSize);
+  const endIndex = Math.min(items.length, startIndex + pageSize);
+  return {
+    pageItems,
+    currentPage,
+    totalPages,
+    startIndex,
+    endIndex,
+    showPager: items.length > pageSize,
+  };
+}
+
+export function filterRulesDocs(docs: readonly RuleDoc[], search: string): RuleDoc[] {
+  const terms = search.trim().toLowerCase().split(/\s+/).filter(Boolean);
+  if (terms.length === 0) return [...docs];
+  return docs.filter((d) => {
+    const hay = `${d.title} ${d.path} ${d.group}`.toLowerCase();
+    return terms.every((word) => hay.includes(word));
+  });
+}

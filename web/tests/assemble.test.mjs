@@ -1,0 +1,164 @@
+import assert from "node:assert/strict";
+import fs from "node:fs";
+import path from "node:path";
+import { describe, test } from "node:test";
+import { fileURLToPath } from "node:url";
+
+import {
+  buildAssembledPrompt,
+  buildSourceFilesMap,
+  createDefaultUniversalProfile,
+  createGeneralSessionItem,
+  EMPTY_SESSION_OVERRIDES,
+} from "../src/domain/assemble.ts";
+
+const testDir = path.dirname(fileURLToPath(import.meta.url));
+const manifestPath = path.resolve(testDir, "../src/generated/manifest.json");
+const manifest = JSON.parse(fs.readFileSync(manifestPath, "utf8"));
+
+function findPrompt(slug) {
+  const found = manifest.prompts.find((p) => p.slug === slug);
+  assert.ok(found, `Expected prompt ${slug} in generated manifest`);
+  return found;
+}
+
+describe("prompt assembly", () => {
+  test("substitutes backticked task parameters and preserves escaped CONDITIONS", () => {
+    const item = findPrompt("ablate-agent-text");
+    const out = buildAssembledPrompt({
+      manifest,
+      item,
+      profile: createDefaultUniversalProfile(),
+      overridesOn: true,
+      sessionOverrides: EMPTY_SESSION_OVERRIDES,
+      paramValues: {
+        "ablate-agent-text": {
+          OUTPUT_MODE: "apply",
+          REPLICATES: "5",
+        },
+      },
+    });
+
+    assert.match(out.text, /- `OUTPUT_MODE`: `apply`/);
+    assert.match(out.text, /- `REPLICATES`: `5`/);
+    assert.match(
+      out.text,
+      /A: full current instructions\/skills \| B: domain-only instructions \| C: minimal root instructions only/,
+    );
+  });
+
+  test("routes Overrides/Standalone verbatim tasks into ## Overrides instead of ## Task", () => {
+    const item = findPrompt("apply-simplified-technical-english");
+    const out = buildAssembledPrompt({
+      manifest,
+      item,
+      profile: createDefaultUniversalProfile(),
+      overridesOn: true,
+      sessionOverrides: EMPTY_SESSION_OVERRIDES,
+      paramValues: {},
+    });
+
+    assert.equal(item.primaryFile, "verbatim.md");
+    assert.match(out.text, /## Overrides/);
+    assert.match(out.text, /ASD-STE100/);
+    assert.doesNotMatch(out.text, /\n## Task\n/);
+  });
+
+  test("emits Prompts base, adapter, task overlay, and SHA pin in Compact URLs mode", () => {
+    const item = findPrompt("drain-repository-backlog");
+    const out = buildAssembledPrompt({
+      manifest,
+      item,
+      profile: createDefaultUniversalProfile(),
+      overridesOn: true,
+      sessionOverrides: {
+        ...EMPTY_SESSION_OVERRIDES,
+        outputMode: "compact",
+        harness: "claude-code",
+        refPin: "sha",
+      },
+      paramValues: {},
+    });
+
+    assert.match(out.text, new RegExp(`- Prompts base: https://raw\\.githubusercontent\\.com/.+/${manifest.headSha}/prompts`));
+    assert.match(out.text, /adapters\/claude-code\.md/);
+    assert.match(out.text, /tasks\/drain-repository-backlog\/harnesses\/claude-code\.md/);
+    assert.match(out.text, /- `DELIVERY_MODE`: `end-to-end`/);
+  });
+
+  test("includes adapter symmetrically in Inline mode and composes 80% STE voice", () => {
+    const item = findPrompt("audit-dependencies");
+    const out = buildAssembledPrompt({
+      manifest,
+      item,
+      profile: {
+        ...createDefaultUniversalProfile(),
+        id: "custom-1",
+        name: "Custom",
+        builtin: false,
+        deliveryMode: "read-only",
+        body: "- Custom override bullet",
+      },
+      overridesOn: true,
+      sessionOverrides: {
+        ...EMPTY_SESSION_OVERRIDES,
+        harness: "codex",
+        voiceSteOn: true,
+      },
+      paramValues: {},
+    });
+
+    assert.match(out.text, /## Harness adapter \(codex\)/);
+    assert.match(out.text, /- `DELIVERY_MODE`: `read-only`/);
+    assert.match(out.text, /- Custom override bullet/);
+    assert.match(out.text, /ASD-STE100/);
+  });
+
+  test("supports local {{PARAM}} substitution and URL-only profile fallback", () => {
+    const localItem = {
+      ...createGeneralSessionItem(manifest.headSha),
+      slug: "local-check",
+      kind: "task",
+      slot: "Task",
+      isLocal: true,
+      promptMd: "Inspect {{SERVICE}} safely.",
+      params: [
+        {
+          name: "SERVICE",
+          default: "api",
+          allowed: "name",
+          kind: "text",
+          options: [],
+          presets: [],
+        },
+      ],
+    };
+
+    const out = buildAssembledPrompt({
+      manifest,
+      item: localItem,
+      profile: {
+        ...createDefaultUniversalProfile(),
+        id: "url-only",
+        name: "URL Profile",
+        builtin: false,
+        url: "https://example.com/overrides.md",
+        body: "",
+      },
+      overridesOn: true,
+      sessionOverrides: EMPTY_SESSION_OVERRIDES,
+      paramValues: { "local-check": { SERVICE: "billing" } },
+    });
+
+    assert.match(out.text, /Inspect billing safely\./);
+    assert.match(out.text, /https:\/\/example\.com\/overrides\.md/);
+  });
+
+  test("exposes verbatim.md as primary source file on verbatim-only tasks", () => {
+    const item = findPrompt("rethink-project");
+    const files = buildSourceFilesMap(manifest, item);
+    assert.equal(item.primaryFile, "verbatim.md");
+    assert.ok(files["verbatim.md"]);
+    assert.equal(files["prompt.md"], undefined);
+  });
+});

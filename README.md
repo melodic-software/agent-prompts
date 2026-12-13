@@ -4,6 +4,10 @@ A vendor-agnostic operating prompt library for coding agents (`prompts/`), paire
 
 ## Quick Start
 
+### 0. Prompt Composer Web App (Hosted on GitHub Pages)
+
+Browse, filter, configure parameters, preview rendered or raw Markdown, manage local browser profiles and defaults, and copy prompts in one click at [melodic-software.github.io/agent-prompts](https://melodic-software.github.io/agent-prompts/) (built from `web/` with zero server state; custom profiles and local prompts stay strictly in your browser).
+
 ### 1. Copy-Paste Starters (Recommended)
 
 Browse [starters/README.md](starters/README.md) for clean `.md` starters you can copy with one click and submit directly to any AI session:
@@ -31,7 +35,9 @@ agent-prompts/
 │   ├── check-prompts.sh                   # Structure, size, prose, starter-sync, and isolation validator
 │   └── check-prompts.test.sh              # Hermetic positive/negative test suite for check-prompts.sh
 ├── .github/workflows/
-│   └── pr-require-checks.yml              # CI pipeline (factory-checks, check-prompts, workflow audit)
+│   ├── pr-require-checks.yml              # CI pipeline (factory-checks, check-prompts, check-web, workflow audit)
+│   └── release-deploy-pages.yml           # Builds web/ and publishes the static Composer to GitHub Pages
+├── web/                                   # Static Prompt Composer app (Vite + React + strict TS, zero server state)
 ├── starters/                              # Human copy-paste starter prompts (.md, zero meta-headers)
 │   ├── README.md                          # Human index table covering all starters
 │   ├── remote-fetch.md                    # Compact portable remote-fetch starter

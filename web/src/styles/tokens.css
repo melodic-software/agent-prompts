@@ -1,0 +1,133 @@
+[hidden] {
+  display: none !important;
+}
+
+html {
+  color-scheme: light;
+  scrollbar-gutter: stable;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Inter", Roboto, Helvetica, Arial,
+    sans-serif;
+  font-synthesis: none;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  --mono: ui-monospace, "SFMono-Regular", Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --hairline: 1px;
+}
+
+@media (min-resolution: 2dppx) {
+  html {
+    --hairline: 0.5px;
+  }
+}
+
+html[data-theme="light"] {
+  color-scheme: light;
+  --bg: oklch(0.98 0.003 245);
+  --surface: oklch(1 0 none);
+  --surface-subtle: oklch(0.956 0.004 245);
+  --surface-hover: oklch(0.938 0.005 245);
+  --code-bg: oklch(0.966 0.004 245);
+  --ink: oklch(0.195 0.01 250);
+  --ink-muted: oklch(0.45 0.009 250);
+  --ink-faint: oklch(0.56 0.007 250);
+  --border: oklch(0 0 none / 0.09);
+  --border-strong: oklch(0 0 none / 0.17);
+  --scroll-thumb: oklch(0 0 none / 0.18);
+  --scroll-thumb-hover: oklch(0 0 none / 0.3);
+  --accent: oklch(0.45 0.105 200);
+  --accent-hover: oklch(0.39 0.105 200);
+  --accent-soft: oklch(0.942 0.024 200);
+  --accent-ink: oklch(0.99 0 none);
+  --focus: oklch(0.47 0.115 200);
+  --warn: oklch(0.52 0.14 66);
+  --warn-soft: oklch(0.955 0.038 80);
+  --danger: oklch(0.52 0.18 25);
+  --danger-soft: oklch(0.955 0.035 25);
+  --ok: oklch(0.45 0.13 152);
+  --shadow-sm: 0 1px 2px oklch(0 0 none / 0.045), 0 1px 1px oklch(0 0 none / 0.025);
+  --shadow-md: 0 6px 20px oklch(0 0 none / 0.08), 0 1px 3px oklch(0 0 none / 0.045);
+  --shadow-lg: 0 16px 40px oklch(0 0 none / 0.14), 0 2px 8px oklch(0 0 none / 0.06);
+}
+
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: oklch(0.16 0.006 250);
+  --surface: oklch(0.202 0.007 250);
+  --surface-subtle: oklch(0.238 0.008 250);
+  --surface-hover: oklch(0.275 0.009 250);
+  --code-bg: oklch(0.175 0.007 250);
+  --ink: oklch(0.942 0.005 245);
+  --ink-muted: oklch(0.71 0.007 250);
+  --ink-faint: oklch(0.58 0.007 250);
+  --border: oklch(0.295 0.008 250);
+  --border-strong: oklch(0.39 0.009 250);
+  --scroll-thumb: oklch(1 0 none / 0.16);
+  --scroll-thumb-hover: oklch(1 0 none / 0.28);
+  --accent: oklch(0.7 0.095 200);
+  --accent-hover: oklch(0.76 0.095 200);
+  --accent-soft: oklch(0.265 0.032 200);
+  --accent-ink: oklch(0.14 0.012 200);
+  --focus: oklch(0.74 0.105 200);
+  --warn: oklch(0.78 0.12 75);
+  --warn-soft: oklch(0.265 0.04 75);
+  --danger: oklch(0.72 0.14 25);
+  --danger-soft: oklch(0.265 0.045 25);
+  --ok: oklch(0.72 0.115 152);
+  --shadow-sm: 0 0 0 1px oklch(1 0 none / 0.075);
+  --shadow-md: 0 0 0 1px oklch(1 0 none / 0.1), 0 10px 28px oklch(0 0 none / 0.42);
+  --shadow-lg: 0 0 0 1px oklch(1 0 none / 0.12), 0 20px 48px oklch(0 0 none / 0.56);
+}
+
+html.no-transitions *,
+html.no-transitions *::before,
+html.no-transitions *::after {
+  transition: none !important;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+*::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+*::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+*::-webkit-scrollbar-thumb {
+  background: var(--scroll-thumb);
+  border-radius: 999px;
+  border: 2px solid transparent;
+  background-clip: content-box;
+}
+
+*::-webkit-scrollbar-thumb:hover {
+  background: var(--scroll-thumb-hover);
+  border: 2px solid transparent;
+  background-clip: content-box;
+}
+
+*::-webkit-scrollbar-button {
+  display: none;
+  width: 0;
+  height: 0;
+}
+
+*::-webkit-scrollbar-corner {
+  background: transparent;
+}
+
+@supports not selector(::-webkit-scrollbar) {
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: var(--scroll-thumb) transparent;
+  }
+}
