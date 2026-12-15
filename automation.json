@@ -140,13 +140,6 @@
       "allowedEffects": ["read-only", "merge-queue"]
     }
   },
-  "reviewers": {
-    "trustedBots": [
-      "github-actions[bot]",
-      "dependabot[bot]",
-      "chatgpt-codex-connector[bot]"
-    ]
-  },
   "telemetry": {
     "otel": true,
     "stepSummary": true,
