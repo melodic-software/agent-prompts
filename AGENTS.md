@@ -8,7 +8,8 @@ Repository-local instructions for editing and validating this prompt library, it
 - Keep optional single-harness adapters in the top-level sibling `adapters/` directory outside `prompts/` so consumers can copy or fetch `prompts/` directly with zero vendor files.
 - Keep human copy-paste starter prompts in the top-level sibling `starters/` directory (`.md` files plus `starters/README.md`) outside `prompts/`.
 - Keep saved, source-attributed task and audit prompts in the top-level sibling `tasks/` directory as vertical slices (`tasks/<slug>/`) outside `prompts/`.
-- Keep repository-specific files (`README.md`, `AGENTS.md`, `LICENSE`, `.markdownlint-cli2.jsonc`, `lychee.toml`, `lefthook.yml`, `package.json`, `knip.json`, `docs/`, `web/`, `scripts/`, `.github/`) outside `prompts/`.
+- Keep repository-specific files (`README.md`, `AGENTS.md`, `LICENSE`, `.markdownlint-cli2.jsonc`, `lychee.toml`, `lefthook.yml`, `package.json`, `knip.json`, `automation.json`, `docs/`, `web/`, `scripts/`, `.github/`) outside `prompts/`.
+- Automation config: [`automation.json`](automation.json) configures checks, ratchets, and review stages under `schemas/v1/automation.schema.json`.
 - Keep the static Prompt Composer web app (`web/src/`) 100% free of organization, user, day-job, private-stack, or external CDN literals; derive repository slugs at build time in `web/scripts/build-manifest.mjs`, keep all custom profiles and local prompts strictly in browser `localStorage`, and treat any deploy-time org profile URL (`VITE_OPT_IN_ORG_PROFILE_URL`) as strictly opt-in (OFF by default).
 - Keep `scripts/check-prompts.sh` and `scripts/check-prompts.test.sh` standalone, executable (git mode `100755`), ShellCheck-clean against `standards/.shellcheckrc`, comment-lint clean, and free of private usernames or host paths.
 
