@@ -19,15 +19,25 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  factory-checks:
-    name: Factory Checks
+  run-checks:
+    name: Run Checks
     if: ${{ !(github.event.pull_request.head.repo.full_name == github.repository && (contains(fromJSON('["labeled","unlabeled"]'), github.event.action) || (github.event.action == 'edited' && !github.event.changes.base))) }}
     permissions:
       contents: read
       pull-requests: read
-    uses: melodic-software/ci-workflows/.github/workflows/factory-checks.yml@main
+    uses: melodic-software/ci-workflows/.github/workflows/run-checks.yml@main
     with:
       runner: ubuntu-24.04
+      config-path: automation.json
+      comment-lint: true
+      policy-ratchets: true
+      check-jsonschema: true
+      check-jsonschema-files: .github/workflows/*.yml
+      check-jsonschema-builtin-schema: vendor.github-workflows
+      biome: false
+      ruff: false
+      golangci: false
+      vulture: false
       filters: |
         markdown:
           **/*.md
@@ -42,6 +52,8 @@ jobs:
           .shellcheckrc
           .github/**
         actionlint:
+          .github/workflows/**
+        check-jsonschema:
           .github/workflows/**
         typos:
           **/*
@@ -59,7 +71,27 @@ jobs:
           **/*
         comment-lint:
           **/*.sh
-          web/**/*.{ts,tsx,mjs}
+          web/**/*.ts
+          web/**/*.tsx
+          web/**/*.mjs
+          .github/**
+        policy-ratchets:
+          **/*
+        max-file-lines:
+          **/*
+        knip:
+          package.json
+          package-lock.json
+          knip.json
+          web/**
+          .github/**
+        ast-grep:
+          web/**/*.ts
+          web/**/*.tsx
+          web/**/*.mjs
+          .github/**
+        osv-scanner:
+          package-lock.json
           .github/**
 
   check-prompts:
@@ -68,10 +100,15 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 5
     steps:
-      - name: Check out
+      - name: Check out repository
         uses: actions/checkout@v7
         with:
           persist-credentials: false
+      - name: Validate automation configuration
+        uses: melodic-software/ci-workflows/.github/actions/check-jsonschema@main
+        with:
+          files: automation.json
+          schemafile: https://raw.githubusercontent.com/melodic-software/ci-workflows/main/schemas/v1/automation.schema.json
       - name: Check progressive disclosure, line caps, and zero leaks
         run: bash scripts/check-prompts.sh
       - name: Run validator regression tests
@@ -83,7 +120,7 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:
-      - name: Check out
+      - name: Check out repository
         uses: actions/checkout@v7
         with:
           fetch-depth: 0
@@ -121,7 +158,7 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:
-      - name: Check out
+      - name: Check out repository
         uses: actions/checkout@v7
         with:
           persist-credentials: false
@@ -132,12 +169,12 @@ jobs:
     name: CI Status
     if: ${{ !cancelled() }}
     needs:
-      - factory-checks
+      - run-checks
       - check-prompts
       - check-web
       - check-workflow-naming
       - pr-audit-workflows
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-slim
     timeout-minutes: 3
     permissions:
       actions: write
