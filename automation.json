@@ -77,7 +77,7 @@
         "escalateOn": ["findings"],
         "maxTurns": 25
       },
-      "specVerify": {
+      "spec-verify": {
         "enabled": false,
         "profile": {
           "workType": "review",
@@ -100,27 +100,11 @@
   },
   "stages": {
     "checks": { "enabled": true },
-    "code-review": {
-      "enabled": true,
-      "mode": "enforcing",
-      "escalateOn": ["findings"]
-    },
-    "security-review": {
-      "enabled": true,
-      "mode": "enforcing",
-      "escalateOn": ["findings"]
-    },
     "merge-risk": {
       "enabled": true,
       "mode": "tiered",
       "escalateOn": ["security-path", "billing"]
-    },
-    "specVerify": {
-      "enabled": false,
-      "mode": "off"
-    },
-    "pull-request-unblocking": { "enabled": false },
-    "pull-request-merging": { "enabled": false }
+    }
   },
   "capabilities": {
     "run-checks": {
