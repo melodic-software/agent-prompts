@@ -35,7 +35,7 @@ agent-prompts/
 │   ├── check-prompts.sh                   # Structure, size, prose, starter-sync, and isolation validator
 │   └── check-prompts.test.sh              # Hermetic positive/negative test suite for check-prompts.sh
 ├── .github/workflows/
-│   ├── pr-require-checks.yml              # CI pipeline (factory-checks, check-prompts, check-web, workflow audit)
+│   ├── pr-require-checks.yml              # CI pipeline (run-checks, check-prompts, check-web, workflow audit)
 │   └── release-deploy-pages.yml           # Builds web/ and publishes the static Composer to GitHub Pages
 ├── web/                                   # Static Prompt Composer app (Vite + React + strict TS, zero server state)
 ├── starters/                              # Human copy-paste starter prompts (.md, zero meta-headers)
