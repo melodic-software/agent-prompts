@@ -34,7 +34,7 @@ jobs:
       check-jsonschema: true
       check-jsonschema-files: .github/workflows/*.yml
       check-jsonschema-builtin-schema: vendor.github-workflows
-      biome: false
+      biome: true
       ruff: false
       golangci: false
       vulture: false
