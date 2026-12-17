@@ -34,7 +34,19 @@
       "ast-grep",
       "osv-scanner"
     ],
+    "runChecks": {
+      "commentLint": true,
+      "policyRatchets": true,
+      "checkJsonschema": true,
+      "checkJsonschemaFiles": ".github/workflows/*.yml",
+      "checkJsonschemaBuiltinSchema": "vendor.github-workflows",
+      "biome": true,
+      "ruff": false,
+      "golangci": false,
+      "vulture": false
+    },
     "ratchets": {
+      "mode": "auto",
       "maxInlineRunLines": 25,
       "maxParams": 5,
       "bidiUnicode": "error",
