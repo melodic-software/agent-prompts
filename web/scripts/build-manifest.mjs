@@ -85,10 +85,26 @@ function classifyParam(name, defaultValue, allowed) {
   return { kind: "text", options: [], presets: [] };
 }
 
+function parseSourceField(rawSrc) {
+  const linkMatch = /\[([^\]]+)\]\((https?:\/\/[^)]+)\)/.exec(rawSrc);
+  if (linkMatch?.[1] && linkMatch[2]) {
+    return { sourceLabel: linkMatch[1], sourceUrl: linkMatch[2] };
+  }
+  return { sourceLabel: rawSrc, sourceUrl: "" };
+}
+
+function formatAttributionLabel(author, sourceLabel) {
+  const shouldQualify =
+    Boolean(author && sourceLabel) &&
+    !sourceLabel.includes(author) &&
+    !sourceLabel.startsWith("Original");
+  if (shouldQualify) return `${author} (${sourceLabel})`;
+  return sourceLabel || author || "Original";
+}
+
 function parseAttribution(readme) {
   let author = "";
-  let sourceLabel = "";
-  let sourceUrl = "";
+  let source = { sourceLabel: "", sourceUrl: "" };
   let inAttr = false;
 
   for (const rawLine of readme.split(/\r?\n/)) {
@@ -101,61 +117,43 @@ function parseAttribution(readme) {
 
     const trimmed = rawLine.trim();
     const authorMatch = /^-\s*\*\*Author:\*\*\s*(.+)$/.exec(trimmed);
-    if (authorMatch?.[1]) {
-      author = authorMatch[1].trim();
-    }
+    if (authorMatch?.[1]) author = authorMatch[1].trim();
     const srcMatch = /^-\s*\*\*Source:\*\*\s*(.+)$/.exec(trimmed);
-    if (srcMatch?.[1]) {
-      const rawSrc = srcMatch[1].trim();
-      const linkMatch = /\[([^\]]+)\]\((https?:\/\/[^)]+)\)/.exec(rawSrc);
-      if (linkMatch?.[1] && linkMatch[2]) {
-        sourceLabel = linkMatch[1];
-        sourceUrl = linkMatch[2];
-      } else {
-        sourceLabel = rawSrc;
-      }
-    }
+    if (srcMatch?.[1]) source = parseSourceField(srcMatch[1].trim());
   }
 
-  let label = sourceLabel || author || "Original";
-  if (
-    author &&
-    sourceLabel &&
-    !sourceLabel.includes(author) &&
-    !sourceLabel.startsWith("Original")
-  ) {
-    label = `${author} (${sourceLabel})`;
+  return {
+    sourceLabel: formatAttributionLabel(author, source.sourceLabel),
+    sourceUrl: source.sourceUrl,
+  };
+}
+
+function stripQuotes(value) {
+  return value.trim().replace(/^["']|["']$/g, "");
+}
+
+function parseMetaEntry(trimmed, meta, references, inRefs) {
+  if (trimmed === "references:") return true;
+  if (inRefs && trimmed.startsWith("- ")) {
+    const val = stripQuotes(trimmed.slice(2));
+    if (val) references.push(val);
+    return true;
   }
-  return { sourceLabel: label, sourceUrl };
+  const kv = /^([a-zA-Z0-9_]+):\s*(.+)$/.exec(trimmed);
+  if (kv?.[1] && kv[2]) meta[kv[1]] = stripQuotes(kv[2]);
+  return false;
 }
 
 function parseSimpleMetaYaml(filePath) {
   if (!fs.existsSync(filePath)) return {};
-  const text = fs.readFileSync(filePath, "utf8");
   const meta = {};
   const references = [];
   let inRefs = false;
 
-  for (const line of text.split(/\r?\n/)) {
+  for (const line of fs.readFileSync(filePath, "utf8").split(/\r?\n/)) {
     const trimmed = line.trim();
     if (!trimmed || trimmed.startsWith("#")) continue;
-    if (trimmed === "references:") {
-      inRefs = true;
-      continue;
-    }
-    if (inRefs && trimmed.startsWith("- ")) {
-      const val = trimmed
-        .slice(2)
-        .trim()
-        .replace(/^["']|["']$/g, "");
-      if (val) references.push(val);
-      continue;
-    }
-    inRefs = false;
-    const kv = /^([a-zA-Z0-9_]+):\s*(.+)$/.exec(trimmed);
-    if (kv?.[1] && kv[2]) {
-      meta[kv[1]] = kv[2].trim().replace(/^["']|["']$/g, "");
-    }
+    inRefs = parseMetaEntry(trimmed, meta, references, inRefs);
   }
   if (references.length > 0) meta.references = references;
   return meta;
@@ -165,13 +163,7 @@ function readText(relPath) {
   return fs.readFileSync(path.join(repoDir, relPath), "utf8");
 }
 
-function buildManifest() {
-  const repoSlug = detectRepoSlug();
-  const headSha = runGit(["rev-parse", "--short", "HEAD"]) || "main";
-  const standalone = readText("starters/standalone-universal.md");
-  const selfContained = readText("starters/self-contained.md");
-  const remoteTask = readText("starters/remote-fetch-task.md");
-
+function readCategoryMap() {
   const catMap = new Map();
   for (const line of readText("tasks/README.md").split(/\r?\n/)) {
     if (!line.startsWith("| [")) continue;
@@ -184,151 +176,158 @@ function buildManifest() {
       });
     }
   }
+  return catMap;
+}
 
-  const prompts = [];
-  const tasksRoot = path.join(repoDir, "tasks");
-  const taskDirs = fs
-    .readdirSync(tasksRoot, { withFileTypes: true })
-    .filter((d) => d.isDirectory())
-    .map((d) => d.name)
-    .sort((a, b) => a.localeCompare(b));
-
-  for (const slug of taskDirs) {
-    const dir = path.join(tasksRoot, slug);
-    const readme = fs.readFileSync(path.join(dir, "README.md"), "utf8");
-    const readmeLines = readme.split(/\r?\n/);
-    const title = (readmeLines[0] ?? slug).replace(/^#\s*/, "").trim();
-    let summary = "";
-    for (const ln of readmeLines.slice(1)) {
-      const trimmed = ln.trim();
-      if (trimmed && !trimmed.startsWith("#")) {
-        summary = trimmed;
-        break;
-      }
-    }
-
-    const promptPath = path.join(dir, "prompt.md");
-    const verbatimPath = path.join(dir, "verbatim.md");
-    const hasPrompt = fs.existsSync(promptPath);
-    const hasVerbatim = fs.existsSync(verbatimPath);
-    const promptMd = hasPrompt ? fs.readFileSync(promptPath, "utf8") : null;
-    const verbatimMd = hasVerbatim ? fs.readFileSync(verbatimPath, "utf8") : null;
-    const primaryFile = hasPrompt ? "prompt.md" : "verbatim.md";
-    const primaryPath = `tasks/${slug}/${primaryFile}`;
-
-    const harnesses = {};
-    const harnessesDir = path.join(dir, "harnesses");
-    if (fs.existsSync(harnessesDir) && fs.statSync(harnessesDir).isDirectory()) {
-      const hFiles = fs
-        .readdirSync(harnessesDir)
-        .filter((f) => f.endsWith(".md"))
-        .sort((a, b) => a.localeCompare(b));
-      for (const hf of hFiles) {
-        const hSlug = hf.slice(0, -3);
-        harnesses[hSlug] = fs.readFileSync(path.join(harnessesDir, hf), "utf8");
-      }
-    }
-
-    const params = [];
-    let inParams = false;
-    for (const ln of readmeLines) {
-      if (ln.startsWith("## Parameters")) {
-        inParams = true;
-        continue;
-      }
-      if (inParams && ln.startsWith("## ")) break;
-      if (inParams && ln.startsWith("| `")) {
-        const cols = splitMarkdownRow(ln);
-        if (cols.length >= 3) {
-          const name = (cols[0] ?? "").replaceAll("`", "");
-          const defaultValue = (cols[1] ?? "").replace(/^`|`$/g, "");
-          const allowed = cols[2] ?? "";
-          const info = classifyParam(name, defaultValue, allowed);
-          params.push({
-            name,
-            default: defaultValue,
-            allowed,
-            kind: info.kind,
-            options: info.options,
-            presets: info.presets,
-          });
-        }
-      }
-    }
-
-    const { sourceLabel, sourceUrl } = parseAttribution(readme);
-    const catInfo = catMap.get(slug) ?? { category: "Other", slot: "Task" };
-    const meta = parseSimpleMetaYaml(path.join(dir, "meta.yaml"));
-    const references = Array.isArray(meta.references)
-      ? meta.references
-          .map((refRel) => {
-            const abs = path.join(dir, refRel);
-            if (!fs.existsSync(abs)) return null;
-            return { path: `tasks/${slug}/${refRel}`, content: fs.readFileSync(abs, "utf8") };
-          })
-          .filter(Boolean)
-      : [];
-
-    prompts.push({
-      slug,
-      kind: "task",
-      title,
-      summary,
-      category: catInfo.category,
-      slot: catInfo.slot,
-      status: meta.status === "deprecated" ? "deprecated" : "active",
-      supersededBy: meta.supersededBy ?? null,
-      deprecationNote: meta.deprecationNote ?? null,
-      sourceLabel,
-      sourceUrl,
-      updatedAt: gitLastDate(`tasks/${slug}`),
-      primaryFile,
-      primaryPath,
-      readmeMd: readme,
-      promptMd,
-      verbatimMd,
-      harnesses,
-      params,
-      references,
-    });
+function parseReadmeSummary(readmeLines) {
+  for (const ln of readmeLines.slice(1)) {
+    const trimmed = ln.trim();
+    if (trimmed && !trimmed.startsWith("#")) return trimmed;
   }
+  return "";
+}
 
-  const focusedWorkflows = [
-    [
-      "requirements-interview",
-      "Requirements interview",
-      "Interview to clarify intent, goals, and edge cases before designing or coding.",
-      "prompts/workflows/requirements-interview.md",
-    ],
-    [
-      "architecture-and-design",
-      "Architecture and design",
-      "Design interfaces, module boundaries, contracts, and tradeoffs before implementation.",
-      "prompts/references/architecture-and-design.md",
-    ],
-    [
-      "debug-and-recover",
-      "Debug and recover",
-      "Reproduce, isolate root cause with evidence, fix minimally, and add regression coverage.",
-      "prompts/workflows/debug-and-recover.md",
-    ],
-    [
-      "review-and-audit",
-      "Review and audit",
-      "Audit a repository or diff for highest-impact correctness, friction, and reliability issues.",
-      "prompts/workflows/review-and-audit.md",
-    ],
-    [
-      "mine-and-curate-prompts",
-      "Mine and curate prompts",
-      "Extract reusable instructions from recent work without bloating root docs.",
-      "prompts/workflows/mine-and-curate-prompts.md",
-    ],
-  ];
+function readTaskHarnesses(dir) {
+  const harnesses = {};
+  const harnessesDir = path.join(dir, "harnesses");
+  if (!fs.existsSync(harnessesDir) || !fs.statSync(harnessesDir).isDirectory()) return harnesses;
+  const hFiles = fs
+    .readdirSync(harnessesDir)
+    .filter((f) => f.endsWith(".md"))
+    .sort((a, b) => a.localeCompare(b));
+  for (const hf of hFiles) {
+    harnesses[hf.slice(0, -3)] = fs.readFileSync(path.join(harnessesDir, hf), "utf8");
+  }
+  return harnesses;
+}
 
-  for (const [slug, title, summary, workflowRef] of focusedWorkflows) {
+function parseParamRow(ln) {
+  const cols = splitMarkdownRow(ln);
+  if (cols.length < 3) return null;
+  const name = (cols[0] ?? "").replaceAll("`", "");
+  const defaultValue = (cols[1] ?? "").replace(/^`|`$/g, "");
+  const allowed = cols[2] ?? "";
+  const info = classifyParam(name, defaultValue, allowed);
+  return {
+    name,
+    default: defaultValue,
+    allowed,
+    kind: info.kind,
+    options: info.options,
+    presets: info.presets,
+  };
+}
+
+function parseReadmeParams(readmeLines) {
+  const params = [];
+  let inParams = false;
+  for (const ln of readmeLines) {
+    if (ln.startsWith("## Parameters")) {
+      inParams = true;
+      continue;
+    }
+    if (inParams && ln.startsWith("## ")) break;
+    if (!inParams || !ln.startsWith("| `")) continue;
+    const parsed = parseParamRow(ln);
+    if (parsed) params.push(parsed);
+  }
+  return params;
+}
+
+function readTaskReferences(dir, slug, rawRefs) {
+  if (!Array.isArray(rawRefs)) return [];
+  return rawRefs
+    .map((refRel) => {
+      const abs = path.join(dir, refRel);
+      if (!fs.existsSync(abs)) return null;
+      return { path: `tasks/${slug}/${refRel}`, content: fs.readFileSync(abs, "utf8") };
+    })
+    .filter(Boolean);
+}
+
+function buildTaskPrompt(tasksRoot, slug, catMap) {
+  const dir = path.join(tasksRoot, slug);
+  const readme = fs.readFileSync(path.join(dir, "README.md"), "utf8");
+  const readmeLines = readme.split(/\r?\n/);
+  const title = (readmeLines[0] ?? slug).replace(/^#\s*/, "").trim();
+  const promptPath = path.join(dir, "prompt.md");
+  const verbatimPath = path.join(dir, "verbatim.md");
+  const hasPrompt = fs.existsSync(promptPath);
+  const hasVerbatim = fs.existsSync(verbatimPath);
+  const primaryFile = hasPrompt ? "prompt.md" : "verbatim.md";
+  const { sourceLabel, sourceUrl } = parseAttribution(readme);
+  const catInfo = catMap.get(slug) ?? { category: "Other", slot: "Task" };
+  const meta = parseSimpleMetaYaml(path.join(dir, "meta.yaml"));
+
+  return {
+    slug,
+    kind: "task",
+    title,
+    summary: parseReadmeSummary(readmeLines),
+    category: catInfo.category,
+    slot: catInfo.slot,
+    status: meta.status === "deprecated" ? "deprecated" : "active",
+    supersededBy: meta.supersededBy ?? null,
+    deprecationNote: meta.deprecationNote ?? null,
+    sourceLabel,
+    sourceUrl,
+    updatedAt: gitLastDate(`tasks/${slug}`),
+    primaryFile,
+    primaryPath: `tasks/${slug}/${primaryFile}`,
+    readmeMd: readme,
+    promptMd: hasPrompt ? fs.readFileSync(promptPath, "utf8") : null,
+    verbatimMd: hasVerbatim ? fs.readFileSync(verbatimPath, "utf8") : null,
+    harnesses: readTaskHarnesses(dir),
+    params: parseReadmeParams(readmeLines),
+    references: readTaskReferences(dir, slug, meta.references),
+  };
+}
+
+const FOCUSED_WORKFLOWS = [
+  [
+    "requirements-interview",
+    "Requirements interview",
+    "Interview to clarify intent, goals, and edge cases before designing or coding.",
+    "prompts/workflows/requirements-interview.md",
+  ],
+  [
+    "architecture-and-design",
+    "Architecture and design",
+    "Design interfaces, module boundaries, contracts, and tradeoffs before implementation.",
+    "prompts/references/architecture-and-design.md",
+  ],
+  [
+    "debug-and-recover",
+    "Debug and recover",
+    "Reproduce, isolate root cause with evidence, fix minimally, and add regression coverage.",
+    "prompts/workflows/debug-and-recover.md",
+  ],
+  [
+    "review-and-audit",
+    "Review and audit",
+    "Audit a repository or diff for highest-impact correctness, friction, and reliability issues.",
+    "prompts/workflows/review-and-audit.md",
+  ],
+  [
+    "mine-and-curate-prompts",
+    "Mine and curate prompts",
+    "Extract reusable instructions from recent work without bloating root docs.",
+    "prompts/workflows/mine-and-curate-prompts.md",
+  ],
+];
+
+const WRAPPER_TEMPLATES = [
+  ["standalone-universal.md", "Standalone universal starter"],
+  ["self-contained.md", "Self-contained operating rules starter"],
+  ["remote-fetch.md", "Remote fetch starter"],
+  ["remote-fetch-with-adapter.md", "Remote fetch with adapter starter"],
+  ["remote-fetch-task.md", "Remote fetch task starter"],
+];
+
+function buildWorkflowPrompts() {
+  return FOCUSED_WORKFLOWS.map(([slug, title, summary, workflowRef]) => {
     const starterPath = `starters/${slug}.md`;
-    prompts.push({
+    return {
       slug: `workflow-${slug}`,
       kind: "workflow",
       title,
@@ -359,16 +358,12 @@ function buildManifest() {
         },
       ],
       references: [],
-    });
-  }
+    };
+  });
+}
 
+function readAdapters(adapterFiles) {
   const adapters = {};
-  const adaptersDir = path.join(repoDir, "adapters");
-  const adapterFiles = fs
-    .readdirSync(adaptersDir)
-    .filter((f) => f.endsWith(".md") && f !== "README.md" && f !== "_template.md")
-    .sort((a, b) => a.localeCompare(b));
-
   for (const file of adapterFiles) {
     const slug = file.slice(0, -3);
     adapters[slug] = {
@@ -378,77 +373,94 @@ function buildManifest() {
       content: readText(`adapters/${file}`),
     };
   }
+  return adapters;
+}
 
-  const rulesDocs = [];
-  function addRule(relPath, group, customTitle, bindAction) {
-    const abs = path.join(repoDir, relPath);
-    const content = fs.readFileSync(abs, "utf8");
-    const lines = content.split(/\r?\n/);
-    const first = (lines[0] ?? path.basename(relPath, ".md")).replace(/^#\s*/, "").trim();
-    const title = customTitle ?? first;
-    rulesDocs.push({
-      id: relPath,
-      title,
-      path: relPath,
-      group,
-      lines: lines.length,
-      bytes: fs.statSync(abs).size,
-      updatedAt: gitLastDate(relPath),
-      content,
-      bindAction: bindAction ?? null,
-    });
-  }
+function readRuleDoc(relPath, group, customTitle, bindAction) {
+  const abs = path.join(repoDir, relPath);
+  const content = fs.readFileSync(abs, "utf8");
+  const lines = content.split(/\r?\n/);
+  const first = (lines[0] ?? path.basename(relPath, ".md")).replace(/^#\s*/, "").trim();
+  return {
+    id: relPath,
+    title: customTitle ?? first,
+    path: relPath,
+    group,
+    lines: lines.length,
+    bytes: fs.statSync(abs).size,
+    updatedAt: gitLastDate(relPath),
+    content,
+    bindAction: bindAction ?? null,
+  };
+}
 
-  addRule("prompts/ROOT.md", "Core rules", null, null);
-
-  const refFiles = fs
-    .readdirSync(path.join(repoDir, "prompts/references"))
+function listSortedMarkdown(relDir) {
+  return fs
+    .readdirSync(path.join(repoDir, relDir))
     .filter((f) => f.endsWith(".md"))
     .sort((a, b) => a.localeCompare(b));
-  for (const f of refFiles) {
-    addRule(`prompts/references/${f}`, "References", null, null);
-  }
+}
 
-  const wfFiles = fs
-    .readdirSync(path.join(repoDir, "prompts/workflows"))
-    .filter((f) => f.endsWith(".md"))
-    .sort((a, b) => a.localeCompare(b));
-  for (const f of wfFiles) {
+function buildRulesDocs(adapterFiles) {
+  const rulesDocs = [readRuleDoc("prompts/ROOT.md", "Core rules", null, null)];
+  for (const f of listSortedMarkdown("prompts/references")) {
+    rulesDocs.push(readRuleDoc(`prompts/references/${f}`, "References", null, null));
+  }
+  for (const f of listSortedMarkdown("prompts/workflows")) {
     const stem = f.slice(0, -3);
-    addRule(`prompts/workflows/${f}`, "Workflows", null, {
-      type: "open-prompt",
-      slug: `workflow-${stem}`,
-      label: "Compose this workflow",
-    });
+    rulesDocs.push(
+      readRuleDoc(`prompts/workflows/${f}`, "Workflows", null, {
+        type: "open-prompt",
+        slug: `workflow-${stem}`,
+        label: "Compose this workflow",
+      }),
+    );
   }
-
   for (const file of adapterFiles) {
     const slug = file.slice(0, -3);
-    addRule(`adapters/${file}`, "Adapters", null, {
-      type: "use-adapter",
-      slug,
-      label: `Use ${slug} adapter`,
-    });
+    rulesDocs.push(
+      readRuleDoc(`adapters/${file}`, "Adapters", null, {
+        type: "use-adapter",
+        slug,
+        label: `Use ${slug} adapter`,
+      }),
+    );
   }
+  for (const [name, customTitle] of WRAPPER_TEMPLATES) {
+    rulesDocs.push(readRuleDoc(`starters/${name}`, "Wrapper templates", customTitle, null));
+  }
+  return rulesDocs;
+}
 
-  const wrapperTemplates = [
-    ["standalone-universal.md", "Standalone universal starter"],
-    ["self-contained.md", "Self-contained operating rules starter"],
-    ["remote-fetch.md", "Remote fetch starter"],
-    ["remote-fetch-with-adapter.md", "Remote fetch with adapter starter"],
-    ["remote-fetch-task.md", "Remote fetch task starter"],
+function buildManifest() {
+  const repoSlug = detectRepoSlug();
+  const headSha = runGit(["rev-parse", "--short", "HEAD"]) || "main";
+  const catMap = readCategoryMap();
+  const tasksRoot = path.join(repoDir, "tasks");
+  const taskDirs = fs
+    .readdirSync(tasksRoot, { withFileTypes: true })
+    .filter((d) => d.isDirectory())
+    .map((d) => d.name)
+    .sort((a, b) => a.localeCompare(b));
+
+  const prompts = [
+    ...taskDirs.map((slug) => buildTaskPrompt(tasksRoot, slug, catMap)),
+    ...buildWorkflowPrompts(),
   ];
-  for (const [name, customTitle] of wrapperTemplates) {
-    addRule(`starters/${name}`, "Wrapper templates", customTitle, null);
-  }
 
+  const adapterFiles = fs
+    .readdirSync(path.join(repoDir, "adapters"))
+    .filter((f) => f.endsWith(".md") && f !== "README.md" && f !== "_template.md")
+    .sort((a, b) => a.localeCompare(b));
+
+  const rulesDocs = buildRulesDocs(adapterFiles);
   const manifest = {
     repo: repoSlug,
     headSha,
-    standalone,
-    selfContained,
-    remoteTask,
-    adapters,
+    standalone: readText("starters/standalone-universal.md"),
+    selfContained: readText("starters/self-contained.md"),
+    remoteTask: readText("starters/remote-fetch-task.md"),
+    adapters: readAdapters(adapterFiles),
     prompts,
     rulesDocs,
   };

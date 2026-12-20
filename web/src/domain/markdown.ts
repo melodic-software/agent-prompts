@@ -67,132 +67,141 @@ function splitTableRow(row: string): string[] {
     .map((cell) => cell.trim().replaceAll("\\|", "|"));
 }
 
+const TABLE_DIVIDER_RE = /^\s*\|?\s*:?-{3,}:?\s*(\|\s*:?-{3,}:?\s*)+\|?\s*$/;
+
+function isParagraphBoundary(cur: string): boolean {
+  return (
+    !cur.trim() ||
+    /^```/.test(cur) ||
+    /^(#{1,4})\s+/.test(cur) ||
+    /^(\s*[-*_]\s*){3,}$/.test(cur) ||
+    /^\s*[-*]\s+/.test(cur) ||
+    /^\s*\d+\.\s+/.test(cur) ||
+    cur.startsWith("&gt; ")
+  );
+}
+
+function consumeFence(lines: readonly string[], start: number): { html: string; next: number } {
+  const buf: string[] = [];
+  let i = start + 1;
+  while (i < lines.length && !/^```\s*$/.test(lines[i] ?? "")) {
+    buf.push(lines[i] ?? "");
+    i++;
+  }
+  return { html: `<pre><code>${buf.join("\n")}</code></pre>`, next: i + 1 };
+}
+
+function consumeQuote(
+  lines: readonly string[],
+  start: number,
+  inline: (s: string) => string,
+): { html: string; next: number } {
+  const buf: string[] = [];
+  let i = start;
+  while (i < lines.length && (lines[i] ?? "").startsWith("&gt;")) {
+    buf.push((lines[i] ?? "").replace(/^&gt;\s?/, ""));
+    i++;
+  }
+  return {
+    html: `<blockquote>${buf.map((b) => `<p>${inline(b)}</p>`).join("")}</blockquote>`,
+    next: i,
+  };
+}
+
+function consumeTable(
+  lines: readonly string[],
+  start: number,
+  inline: (s: string) => string,
+): { html: string; next: number } {
+  const headers = splitTableRow(lines[start] ?? "");
+  let i = start + 2;
+  const rows: string[][] = [];
+  while (i < lines.length && (lines[i] ?? "").includes("|") && (lines[i] ?? "").trim()) {
+    rows.push(splitTableRow(lines[i] ?? ""));
+    i++;
+  }
+  const headHtml = headers.map((h) => `<th>${inline(h)}</th>`).join("");
+  const bodyHtml = rows
+    .map((r) => `<tr>${r.map((c) => `<td>${inline(c)}</td>`).join("")}</tr>`)
+    .join("");
+  return {
+    html: `<div class="md-table-wrap"><table><thead><tr>${headHtml}</tr></thead><tbody>${bodyHtml}</tbody></table></div>`,
+    next: i,
+  };
+}
+
+function consumeList(
+  lines: readonly string[],
+  start: number,
+  ordered: boolean,
+  inline: (s: string) => string,
+): { html: string; next: number } {
+  const pattern = ordered ? /^\s*\d+\.\s+/ : /^\s*[-*]\s+/;
+  const tag = ordered ? "ol" : "ul";
+  const items: string[] = [];
+  let i = start;
+  while (i < lines.length && pattern.test(lines[i] ?? "")) {
+    items.push((lines[i] ?? "").replace(pattern, ""));
+    i++;
+  }
+  return {
+    html: `<${tag}>${items.map((it) => `<li>${inline(it)}</li>`).join("")}</${tag}>`,
+    next: i,
+  };
+}
+
+function consumeParagraph(
+  lines: readonly string[],
+  start: number,
+  inline: (s: string) => string,
+): { html: string; next: number } {
+  const pLines: string[] = [];
+  let i = start;
+  while (i < lines.length && !isParagraphBoundary(lines[i] ?? "")) {
+    pLines.push(lines[i] ?? "");
+    i++;
+  }
+  return { html: `<p>${inline(pLines.join(" "))}</p>`, next: i };
+}
+
+function consumeBlock(
+  lines: readonly string[],
+  i: number,
+  inline: (s: string) => string,
+): { html: string | null; next: number } {
+  const line = lines[i] ?? "";
+  if (/^```(\S*)\s*$/.test(line)) return consumeFence(lines, i);
+  if (!line.trim()) return { html: null, next: i + 1 };
+  if (/^(\s*[-*_]\s*){3,}$/.test(line)) return { html: "<hr />", next: i + 1 };
+  const headingMatch = /^(#{1,4})\s+(.+)$/.exec(line);
+  if (headingMatch?.[1] && headingMatch[2]) {
+    const lvl = headingMatch[1].length;
+    return { html: `<h${lvl}>${inline(headingMatch[2])}</h${lvl}>`, next: i + 1 };
+  }
+  if (line.startsWith("&gt; ")) return consumeQuote(lines, i, inline);
+  if (line.includes("|") && TABLE_DIVIDER_RE.test(lines[i + 1] ?? "")) {
+    return consumeTable(lines, i, inline);
+  }
+  if (/^\s*[-*]\s+/.test(line)) return consumeList(lines, i, false, inline);
+  if (/^\s*\d+\.\s+/.test(line)) return consumeList(lines, i, true, inline);
+  return consumeParagraph(lines, i, inline);
+}
+
 export function renderMarkdownHtml(
   rawMd: string,
   rulesDocs: readonly RuleDoc[],
   githubBaseBlobUrl: string,
 ): string {
   if (!rawMd.trim()) return '<p class="field-hint">Empty document.</p>';
-
-  const escaped = escapeHtml(rawMd.replaceAll("\r\n", "\n"));
-  const lines = escaped.split("\n");
+  const inline = (s: string) => renderInlineMarkdown(s, rulesDocs, githubBaseBlobUrl);
+  const lines = escapeHtml(rawMd.replaceAll("\r\n", "\n")).split("\n");
   const out: string[] = [];
   let i = 0;
 
   while (i < lines.length) {
-    const line = lines[i] ?? "";
-
-    if (/^```(\S*)\s*$/.test(line)) {
-      const buf: string[] = [];
-      i++;
-      while (i < lines.length && !/^```\s*$/.test(lines[i] ?? "")) {
-        buf.push(lines[i] ?? "");
-        i++;
-      }
-      i++;
-      out.push(`<pre><code>${buf.join("\n")}</code></pre>`);
-      continue;
-    }
-
-    if (!line.trim()) {
-      i++;
-      continue;
-    }
-
-    if (/^(\s*[-*_]\s*){3,}$/.test(line)) {
-      out.push("<hr />");
-      i++;
-      continue;
-    }
-
-    const headingMatch = /^(#{1,4})\s+(.+)$/.exec(line);
-    if (headingMatch?.[1] && headingMatch[2]) {
-      const lvl = headingMatch[1].length;
-      out.push(
-        `<h${lvl}>${renderInlineMarkdown(headingMatch[2], rulesDocs, githubBaseBlobUrl)}</h${lvl}>`,
-      );
-      i++;
-      continue;
-    }
-
-    if (line.startsWith("&gt; ")) {
-      const buf: string[] = [];
-      while (i < lines.length && (lines[i] ?? "").startsWith("&gt;")) {
-        buf.push((lines[i] ?? "").replace(/^&gt;\s?/, ""));
-        i++;
-      }
-      out.push(
-        `<blockquote>${buf.map((b) => `<p>${renderInlineMarkdown(b, rulesDocs, githubBaseBlobUrl)}</p>`).join("")}</blockquote>`,
-      );
-      continue;
-    }
-
-    const nextLine = lines[i + 1] ?? "";
-    if (line.includes("|") && /^\s*\|?\s*:?-{3,}:?\s*(\|\s*:?-{3,}:?\s*)+\|?\s*$/.test(nextLine)) {
-      const headers = splitTableRow(line);
-      i += 2;
-      const rows: string[][] = [];
-      while (i < lines.length && (lines[i] ?? "").includes("|") && (lines[i] ?? "").trim()) {
-        rows.push(splitTableRow(lines[i] ?? ""));
-        i++;
-      }
-      const headHtml = headers
-        .map((h) => `<th>${renderInlineMarkdown(h, rulesDocs, githubBaseBlobUrl)}</th>`)
-        .join("");
-      const bodyHtml = rows
-        .map(
-          (r) =>
-            `<tr>${r.map((c) => `<td>${renderInlineMarkdown(c, rulesDocs, githubBaseBlobUrl)}</td>`).join("")}</tr>`,
-        )
-        .join("");
-      out.push(
-        `<div class="md-table-wrap"><table><thead><tr>${headHtml}</tr></thead><tbody>${bodyHtml}</tbody></table></div>`,
-      );
-      continue;
-    }
-
-    if (/^\s*[-*]\s+/.test(line)) {
-      const items: string[] = [];
-      while (i < lines.length && /^\s*[-*]\s+/.test(lines[i] ?? "")) {
-        items.push((lines[i] ?? "").replace(/^\s*[-*]\s+/, ""));
-        i++;
-      }
-      out.push(
-        `<ul>${items.map((it) => `<li>${renderInlineMarkdown(it, rulesDocs, githubBaseBlobUrl)}</li>`).join("")}</ul>`,
-      );
-      continue;
-    }
-
-    if (/^\s*\d+\.\s+/.test(line)) {
-      const items: string[] = [];
-      while (i < lines.length && /^\s*\d+\.\s+/.test(lines[i] ?? "")) {
-        items.push((lines[i] ?? "").replace(/^\s*\d+\.\s+/, ""));
-        i++;
-      }
-      out.push(
-        `<ol>${items.map((it) => `<li>${renderInlineMarkdown(it, rulesDocs, githubBaseBlobUrl)}</li>`).join("")}</ol>`,
-      );
-      continue;
-    }
-
-    const pLines: string[] = [];
-    while (i < lines.length) {
-      const cur = lines[i] ?? "";
-      if (
-        !cur.trim() ||
-        /^```/.test(cur) ||
-        /^(#{1,4})\s+/.test(cur) ||
-        /^(\s*[-*_]\s*){3,}$/.test(cur) ||
-        /^\s*[-*]\s+/.test(cur) ||
-        /^\s*\d+\.\s+/.test(cur) ||
-        cur.startsWith("&gt; ")
-      ) {
-        break;
-      }
-      pLines.push(cur);
-      i++;
-    }
-    out.push(`<p>${renderInlineMarkdown(pLines.join(" "), rulesDocs, githubBaseBlobUrl)}</p>`);
+    const block = consumeBlock(lines, i, inline);
+    if (block.html !== null) out.push(block.html);
+    i = block.next;
   }
 
   return out.join("\n");

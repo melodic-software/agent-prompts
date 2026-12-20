@@ -70,59 +70,53 @@ export function githubBlobUrl(manifest: Manifest, refPin: RefPin, relPath: strin
   return `https://github.com/${manifest.repo}/blob/${ref}/${relPath}`;
 }
 
-export function buildSourceFilesMap(
-  manifest: Manifest,
-  item: PromptItem,
-): Record<string, SourceFileEntry> {
-  const map: Record<string, SourceFileEntry> = {};
-  if (item.kind === "general") {
-    map["standalone-universal.md"] = {
+function buildGeneralSourceFiles(manifest: Manifest): Record<string, SourceFileEntry> {
+  return {
+    "standalone-universal.md": {
       path: "starters/standalone-universal.md",
       content: manifest.standalone,
-    };
-    map["self-contained.md"] = {
+    },
+    "self-contained.md": {
       path: "starters/self-contained.md",
       content: manifest.selfContained,
-    };
-    map["remote-fetch-task.md"] = {
+    },
+    "remote-fetch-task.md": {
       path: "starters/remote-fetch-task.md",
       content: manifest.remoteTask,
-    };
-    return map;
-  }
-  if (item.kind === "workflow") {
-    map[item.primaryFile] = { path: item.primaryPath, content: item.promptMd ?? "" };
-    if (item.starterPath) {
-      map["starter.md"] = { path: item.starterPath, content: item.readmeMd };
-    }
-    return map;
-  }
-  if (item.promptMd) {
-    map["prompt.md"] = {
-      path: item.isLocal ? null : `tasks/${item.slug}/prompt.md`,
-      content: item.promptMd,
-    };
-  }
+    },
+  };
+}
+
+function buildTaskSourceFiles(item: PromptItem): Record<string, SourceFileEntry> {
+  const map: Record<string, SourceFileEntry> = {};
+  const taskPath = (rel: string) => (item.isLocal ? null : `tasks/${item.slug}/${rel}`);
+  if (item.promptMd) map["prompt.md"] = { path: taskPath("prompt.md"), content: item.promptMd };
   if (item.verbatimMd) {
-    map["verbatim.md"] = {
-      path: item.isLocal ? null : `tasks/${item.slug}/verbatim.md`,
-      content: item.verbatimMd,
-    };
+    map["verbatim.md"] = { path: taskPath("verbatim.md"), content: item.verbatimMd };
   }
-  if (item.readmeMd) {
-    map["README.md"] = {
-      path: item.isLocal ? null : `tasks/${item.slug}/README.md`,
-      content: item.readmeMd,
-    };
-  }
+  if (item.readmeMd) map["README.md"] = { path: taskPath("README.md"), content: item.readmeMd };
   for (const [slug, content] of Object.entries(item.harnesses)) {
-    map[`harnesses/${slug}.md`] = {
-      path: item.isLocal ? null : `tasks/${item.slug}/harnesses/${slug}.md`,
-      content,
-    };
+    map[`harnesses/${slug}.md`] = { path: taskPath(`harnesses/${slug}.md`), content };
   }
   for (const ref of item.references) {
     map[ref.path] = { path: item.isLocal ? null : ref.path, content: ref.content };
   }
   return map;
+}
+
+export function buildSourceFilesMap(
+  manifest: Manifest,
+  item: PromptItem,
+): Record<string, SourceFileEntry> {
+  if (item.kind === "general") return buildGeneralSourceFiles(manifest);
+  if (item.kind === "workflow") {
+    const map: Record<string, SourceFileEntry> = {
+      [item.primaryFile]: { path: item.primaryPath, content: item.promptMd ?? "" },
+    };
+    if (item.starterPath) {
+      map["starter.md"] = { path: item.starterPath, content: item.readmeMd };
+    }
+    return map;
+  }
+  return buildTaskSourceFiles(item);
 }

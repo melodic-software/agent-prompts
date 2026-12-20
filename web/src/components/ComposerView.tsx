@@ -2,7 +2,6 @@ import { useEffect, useRef, useState } from "react";
 
 import { buildAssembledPrompt } from "../domain/assemble.ts";
 import { filterAndSortPrompts } from "../domain/filter.ts";
-import { formatInlineCodeHtml } from "../domain/markdown.ts";
 import { buildSourceFilesMap, rawBaseUrl } from "../domain/sources.ts";
 import type {
   Manifest,
@@ -14,6 +13,7 @@ import type {
   SortMode,
 } from "../domain/types.ts";
 import { Icon } from "./Icons.tsx";
+import { InlineCodeText } from "./MarkdownContent.tsx";
 import { ParametersCard } from "./ParametersCard.tsx";
 import { PreviewPane } from "./PreviewPane.tsx";
 import { SessionDefaultsCard } from "./SessionDefaultsCard.tsx";
@@ -47,6 +47,199 @@ interface ComposerViewProps {
   readonly onRenderViewChange: (mode: RenderView) => void;
   readonly onCopyText: (text: string, toastMessage?: string) => Promise<void>;
   readonly onOpenRule: (ruleId: string) => void;
+}
+
+interface ComposerRailProps {
+  readonly items: readonly PromptItem[];
+  readonly activeSlug: string;
+  readonly search: string;
+  readonly onSearchChange: (value: string) => void;
+  readonly onSelectPrompt: (slug: string) => void;
+}
+
+function ComposerRail(props: ComposerRailProps) {
+  const { items, activeSlug, search, onSearchChange, onSelectPrompt } = props;
+  return (
+    <aside className="side-rail" aria-label="Prompt switcher rail" data-testid="composer-rail">
+      <div className="search-wrap">
+        <label htmlFor="railSearch" className="sr-only">
+          Filter prompts
+        </label>
+        <span className="search-icon">
+          <Icon name="search" small />
+        </span>
+        <input
+          id="railSearch"
+          type="search"
+          autoComplete="off"
+          spellCheck={false}
+          className="input"
+          placeholder="Filter…"
+          value={search}
+          onChange={(e) => onSearchChange(e.target.value)}
+        />
+      </div>
+
+      <div className="side-rail-scroll">
+        <ul className="prompt-list">
+          {items.map((p) => {
+            const active = p.slug === activeSlug;
+            return (
+              <li key={p.slug} className={`prompt-row ${active ? "active" : ""}`}>
+                <button
+                  type="button"
+                  className="prompt-row-select"
+                  aria-current={active ? "true" : undefined}
+                  onClick={() => onSelectPrompt(p.slug)}
+                >
+                  <span className="prompt-row-title">{p.title}</span>
+                  <span className="prompt-row-meta">{p.category}</span>
+                </button>
+              </li>
+            );
+          })}
+        </ul>
+      </div>
+    </aside>
+  );
+}
+
+interface ComposerHeaderProps {
+  readonly item: PromptItem;
+  readonly isPinned: boolean;
+  readonly copiedPrompt: boolean;
+  readonly modKey: string;
+  readonly rawUrl: string;
+  readonly onEditLocalPrompt: (item: PromptItem) => void;
+  readonly onTogglePin: (slug: string) => void;
+  readonly onCopyUrl: (url: string) => void;
+  readonly onCopyPrompt: () => void;
+}
+
+function ComposerActions(props: ComposerHeaderProps) {
+  const {
+    item,
+    isPinned,
+    copiedPrompt,
+    modKey,
+    rawUrl,
+    onEditLocalPrompt,
+    onTogglePin,
+    onCopyUrl,
+    onCopyPrompt,
+  } = props;
+  const pinLabel = isPinned ? "Unpin" : "Pin";
+
+  return (
+    <div className="composer-actions">
+      {item.isLocal ? (
+        <button
+          type="button"
+          className="btn btn-secondary btn-sm"
+          onClick={() => onEditLocalPrompt(item)}
+        >
+          Edit
+        </button>
+      ) : null}
+      {item.slug === "__general__" ? null : (
+        <button
+          type="button"
+          className="btn-icon"
+          aria-pressed={isPinned}
+          aria-label={`${pinLabel} prompt`}
+          title={pinLabel}
+          style={isPinned ? { color: "var(--warn)" } : undefined}
+          onClick={() => onTogglePin(item.slug)}
+        >
+          <Icon name="pin" />
+        </button>
+      )}
+      {!item.isLocal ? (
+        <button
+          type="button"
+          className="btn btn-secondary"
+          data-testid="copy-url-btn"
+          onClick={() => onCopyUrl(rawUrl)}
+        >
+          <Icon name="link" small /> Copy URL
+        </button>
+      ) : null}
+      <button
+        type="button"
+        className="btn btn-primary"
+        data-testid="copy-prompt-btn"
+        title={`Copy prompt (${modKey}+Shift+C)`}
+        onClick={onCopyPrompt}
+      >
+        <Icon name={copiedPrompt ? "check" : "copy"} small />
+        {copiedPrompt ? "Copied" : "Copy prompt"}
+      </button>
+    </div>
+  );
+}
+
+function ComposerHeader(props: ComposerHeaderProps) {
+  const { item } = props;
+  const sourceLabel = item.sourceLabel || (item.sourceUrl ? "Source" : "Built-in");
+
+  return (
+    <div className="composer-head">
+      <div className="composer-title-block">
+        <h1 className="page-h1" data-testid="composer-title">
+          {item.title}
+        </h1>
+        <p className="page-sub" style={{ marginTop: 0 }}>
+          <InlineCodeText text={item.summary} />
+        </p>
+        <div className="composer-meta-line">
+          <span className="tag">{item.category}</span>
+          {item.isLocal ? <span className="tag tag-warn">Local only</span> : null}
+          {item.updatedAt ? <span className="tabular">Updated {item.updatedAt}</span> : null}
+          {item.sourceUrl ? (
+            <a href={item.sourceUrl} target="_blank" rel="noopener noreferrer">
+              <span>
+                <InlineCodeText text={sourceLabel} />
+              </span>
+              <Icon name="external" small />
+            </a>
+          ) : (
+            <span>
+              <InlineCodeText text={sourceLabel} />
+            </span>
+          )}
+        </div>
+      </div>
+
+      <ComposerActions {...props} />
+    </div>
+  );
+}
+
+function DeprecationCallout({
+  item,
+  onSelectPrompt,
+}: {
+  readonly item: PromptItem;
+  readonly onSelectPrompt: (slug: string) => void;
+}) {
+  if (item.status !== "deprecated") return null;
+  const replacement = item.supersededBy;
+  return (
+    <div className="callout" data-testid="deprecation-callout">
+      <div>
+        <strong>Deprecated:</strong> {item.deprecationNote ?? "Superseded by a newer prompt."}
+      </div>
+      {replacement ? (
+        <button
+          type="button"
+          className="btn btn-secondary btn-sm"
+          onClick={() => onSelectPrompt(replacement)}
+        >
+          Open replacement
+        </button>
+      ) : null}
+    </div>
+  );
 }
 
 export function ComposerView(props: ComposerViewProps) {
@@ -101,9 +294,6 @@ export function ComposerView(props: ComposerViewProps) {
   const eff = assembled.effective;
   const filesMap = buildSourceFilesMap(manifest, item);
   const visibleParams = item.params.filter((p) => p.kind !== "harness");
-  const isPinned = pinned.has(item.slug);
-  const canCopyUrl = !item.isLocal;
-
   const railItems = railOpen
     ? filterAndSortPrompts({
         prompts,
@@ -152,157 +342,29 @@ export function ComposerView(props: ComposerViewProps) {
 
       <div className={`composer-layout ${railOpen ? "with-rail" : ""}`}>
         {railOpen ? (
-          <aside
-            className="side-rail"
-            aria-label="Prompt switcher rail"
-            data-testid="composer-rail"
-          >
-            <div className="search-wrap">
-              <label htmlFor="railSearch" className="sr-only">
-                Filter prompts
-              </label>
-              <span className="search-icon">
-                <Icon name="search" small />
-              </span>
-              <input
-                id="railSearch"
-                type="search"
-                autoComplete="off"
-                spellCheck={false}
-                className="input"
-                placeholder="Filter…"
-                value={search}
-                onChange={(e) => onSearchChange(e.target.value)}
-              />
-            </div>
-
-            <div className="side-rail-scroll">
-              <ul className="prompt-list">
-                {railItems.map((p) => {
-                  const active = p.slug === item.slug;
-                  return (
-                    <li key={p.slug} className={`prompt-row ${active ? "active" : ""}`}>
-                      <button
-                        type="button"
-                        className="prompt-row-select"
-                        aria-current={active ? "true" : undefined}
-                        onClick={() => onSelectPrompt(p.slug)}
-                      >
-                        <span className="prompt-row-title">{p.title}</span>
-                        <span className="prompt-row-meta">{p.category}</span>
-                      </button>
-                    </li>
-                  );
-                })}
-              </ul>
-            </div>
-          </aside>
+          <ComposerRail
+            items={railItems}
+            activeSlug={item.slug}
+            search={search}
+            onSearchChange={onSearchChange}
+            onSelectPrompt={onSelectPrompt}
+          />
         ) : null}
 
         <section className="composer-surface" aria-label="Prompt composer">
-          <div className="composer-head">
-            <div className="composer-title-block">
-              <h1 className="page-h1" data-testid="composer-title">
-                {item.title}
-              </h1>
-              <p
-                className="page-sub"
-                style={{ marginTop: 0 }}
-                dangerouslySetInnerHTML={{ __html: formatInlineCodeHtml(item.summary) }}
-              />
-              <div className="composer-meta-line">
-                <span className="tag">{item.category}</span>
-                {item.isLocal ? <span className="tag tag-warn">Local only</span> : null}
-                {item.updatedAt ? <span className="tabular">Updated {item.updatedAt}</span> : null}
-                {item.sourceUrl ? (
-                  <a href={item.sourceUrl} target="_blank" rel="noopener noreferrer">
-                    <span
-                      dangerouslySetInnerHTML={{
-                        __html: formatInlineCodeHtml(item.sourceLabel || "Source"),
-                      }}
-                    />
-                    <Icon name="external" small />
-                  </a>
-                ) : (
-                  <span
-                    dangerouslySetInnerHTML={{
-                      __html: formatInlineCodeHtml(item.sourceLabel || "Built-in"),
-                    }}
-                  />
-                )}
-              </div>
-            </div>
+          <ComposerHeader
+            item={item}
+            isPinned={pinned.has(item.slug)}
+            copiedPrompt={copiedPrompt}
+            modKey={modKey}
+            rawUrl={`${rawBaseUrl(manifest, eff.refPin)}/${item.primaryPath}`}
+            onEditLocalPrompt={onEditLocalPrompt}
+            onTogglePin={onTogglePin}
+            onCopyUrl={(url) => void onCopyText(url, "Copied raw GitHub URL")}
+            onCopyPrompt={handleCopyPrompt}
+          />
 
-            <div className="composer-actions">
-              {item.isLocal ? (
-                <button
-                  type="button"
-                  className="btn btn-secondary btn-sm"
-                  onClick={() => onEditLocalPrompt(item)}
-                >
-                  Edit
-                </button>
-              ) : null}
-              {item.slug === "__general__" ? null : (
-                <button
-                  type="button"
-                  className="btn-icon"
-                  aria-pressed={isPinned}
-                  aria-label={isPinned ? "Unpin prompt" : "Pin prompt"}
-                  title={isPinned ? "Unpin" : "Pin"}
-                  style={isPinned ? { color: "var(--warn)" } : undefined}
-                  onClick={() => onTogglePin(item.slug)}
-                >
-                  <Icon name="pin" />
-                </button>
-              )}
-              {canCopyUrl ? (
-                <button
-                  type="button"
-                  className="btn btn-secondary"
-                  data-testid="copy-url-btn"
-                  onClick={() =>
-                    void onCopyText(
-                      `${rawBaseUrl(manifest, eff.refPin)}/${item.primaryPath}`,
-                      "Copied raw GitHub URL",
-                    )
-                  }
-                >
-                  <Icon name="link" small /> Copy URL
-                </button>
-              ) : null}
-              <button
-                type="button"
-                className="btn btn-primary"
-                data-testid="copy-prompt-btn"
-                title={`Copy prompt (${modKey}+Shift+C)`}
-                onClick={handleCopyPrompt}
-              >
-                <Icon name={copiedPrompt ? "check" : "copy"} small />
-                {copiedPrompt ? "Copied" : "Copy prompt"}
-              </button>
-            </div>
-          </div>
-
-          {item.status === "deprecated" ? (
-            <div className="callout" data-testid="deprecation-callout">
-              <div>
-                <strong>Deprecated:</strong>{" "}
-                {item.deprecationNote ?? "Superseded by a newer prompt."}
-              </div>
-              {item.supersededBy ? (
-                <button
-                  type="button"
-                  className="btn btn-secondary btn-sm"
-                  onClick={() => {
-                    if (item.supersededBy) onSelectPrompt(item.supersededBy);
-                  }}
-                >
-                  Open replacement
-                </button>
-              ) : null}
-            </div>
-          ) : null}
+          <DeprecationCallout item={item} onSelectPrompt={onSelectPrompt} />
 
           <SessionDefaultsCard
             manifest={manifest}

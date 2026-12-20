@@ -1,9 +1,9 @@
 import { useEffect, useRef, useState } from "react";
 
 import { filterAndSortPrompts, getCategories, paginateItems } from "../domain/filter.ts";
-import { formatInlineCodeHtml } from "../domain/markdown.ts";
 import type { Profile, PromptItem, SortMode } from "../domain/types.ts";
 import { Icon } from "./Icons.tsx";
+import { InlineCodeText } from "./MarkdownContent.tsx";
 
 interface CatalogViewProps {
   readonly prompts: readonly PromptItem[];
@@ -25,6 +25,75 @@ interface CatalogViewProps {
   readonly onQuickCopy: (item: PromptItem) => Promise<void>;
   readonly onNewLocalPrompt: () => void;
   readonly onClearFilters: () => void;
+}
+
+interface CatalogCardProps {
+  readonly item: PromptItem;
+  readonly isPinned: boolean;
+  readonly copied: boolean;
+  readonly onOpenPrompt: (slug: string) => void;
+  readonly onTogglePin: (slug: string) => void;
+  readonly onQuickCopy: (item: PromptItem) => void;
+}
+
+function countVisibleParams(item: PromptItem): number {
+  return item.params.filter(
+    (p) => p.kind !== "harness" && p.name !== "TASK_BRIEF" && p.name !== "EMPTY_TASK_MODE",
+  ).length;
+}
+
+function CatalogCard(props: CatalogCardProps) {
+  const { item, isPinned, copied, onOpenPrompt, onTogglePin, onQuickCopy } = props;
+  const paramCount = countVisibleParams(item);
+  const pinAction = isPinned ? "Unpin" : "Pin";
+
+  return (
+    <li className="catalog-card" data-card-slug={item.slug}>
+      <button type="button" className="catalog-card-body" onClick={() => onOpenPrompt(item.slug)}>
+        <span className="catalog-card-title">{item.title}</span>
+        <span className="catalog-card-summary">
+          <InlineCodeText text={item.summary} />
+        </span>
+      </button>
+      <div className="catalog-card-foot">
+        <div className="card-meta">
+          <span className="tag">{item.category}</span>
+          {paramCount > 0 ? (
+            <span className="tabular">
+              {paramCount} param{paramCount === 1 ? "" : "s"}
+            </span>
+          ) : null}
+          {item.status === "deprecated" ? <span className="tag tag-warn">Deprecated</span> : null}
+          {item.isLocal ? <span className="tag tag-warn">Local</span> : null}
+        </div>
+
+        <div className="card-actions">
+          {item.slug === "__general__" ? null : (
+            <button
+              type="button"
+              className="pin-btn"
+              aria-pressed={isPinned}
+              aria-label={`${pinAction} ${item.title}`}
+              title={pinAction}
+              onClick={() => onTogglePin(item.slug)}
+            >
+              <Icon name="pin" small />
+            </button>
+          )}
+
+          <button
+            type="button"
+            className="btn btn-secondary btn-sm card-copy-btn"
+            aria-label={`Copy ${item.title} with current defaults`}
+            onClick={() => onQuickCopy(item)}
+          >
+            <Icon name={copied ? "check" : "copy"} small />
+            {copied ? "Copied" : "Copy"}
+          </button>
+        </div>
+      </div>
+    </li>
+  );
 }
 
 export function CatalogView(props: CatalogViewProps) {
@@ -209,69 +278,17 @@ export function CatalogView(props: CatalogViewProps) {
 
       {paged.pageItems.length > 0 ? (
         <ul className="catalog-grid" data-testid="catalog-grid">
-          {paged.pageItems.map((item) => {
-            const isPinned = pinned.has(item.slug);
-            const paramCount = item.params.filter(
-              (p) =>
-                p.kind !== "harness" && p.name !== "TASK_BRIEF" && p.name !== "EMPTY_TASK_MODE",
-            ).length;
-            const copied = copiedSlug === item.slug;
-
-            return (
-              <li key={item.slug} className="catalog-card" data-card-slug={item.slug}>
-                <button
-                  type="button"
-                  className="catalog-card-body"
-                  onClick={() => onOpenPrompt(item.slug)}
-                >
-                  <span className="catalog-card-title">{item.title}</span>
-                  <span
-                    className="catalog-card-summary"
-                    dangerouslySetInnerHTML={{ __html: formatInlineCodeHtml(item.summary) }}
-                  />
-                </button>
-                <div className="catalog-card-foot">
-                  <div className="card-meta">
-                    <span className="tag">{item.category}</span>
-                    {paramCount > 0 ? (
-                      <span className="tabular">
-                        {paramCount} param{paramCount === 1 ? "" : "s"}
-                      </span>
-                    ) : null}
-                    {item.status === "deprecated" ? (
-                      <span className="tag tag-warn">Deprecated</span>
-                    ) : null}
-                    {item.isLocal ? <span className="tag tag-warn">Local</span> : null}
-                  </div>
-
-                  <div className="card-actions">
-                    {item.slug === "__general__" ? null : (
-                      <button
-                        type="button"
-                        className="pin-btn"
-                        aria-pressed={isPinned}
-                        aria-label={`${isPinned ? "Unpin" : "Pin"} ${item.title}`}
-                        title={isPinned ? "Unpin" : "Pin"}
-                        onClick={() => onTogglePin(item.slug)}
-                      >
-                        <Icon name="pin" small />
-                      </button>
-                    )}
-
-                    <button
-                      type="button"
-                      className="btn btn-secondary btn-sm card-copy-btn"
-                      aria-label={`Copy ${item.title} with current defaults`}
-                      onClick={() => handleQuickCopy(item)}
-                    >
-                      <Icon name={copied ? "check" : "copy"} small />
-                      {copied ? "Copied" : "Copy"}
-                    </button>
-                  </div>
-                </div>
-              </li>
-            );
-          })}
+          {paged.pageItems.map((item) => (
+            <CatalogCard
+              key={item.slug}
+              item={item}
+              isPinned={pinned.has(item.slug)}
+              copied={copiedSlug === item.slug}
+              onOpenPrompt={onOpenPrompt}
+              onTogglePin={onTogglePin}
+              onQuickCopy={handleQuickCopy}
+            />
+          ))}
         </ul>
       ) : (
         <div className="empty-state" data-testid="empty-state">

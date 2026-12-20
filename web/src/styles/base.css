@@ -219,7 +219,7 @@ button:disabled {
   }
 
   .hide-mobile {
-    display: none !important;
+    display: none;
   }
 }
 
@@ -242,7 +242,9 @@ button:disabled {
   font-weight: 500;
   color: var(--ink-muted);
   min-height: 28px;
-  transition: background 140ms ease, color 140ms ease;
+  transition:
+    background 140ms ease,
+    color 140ms ease;
   white-space: nowrap;
 }
 
@@ -269,7 +271,10 @@ button:disabled {
   font-size: 0.875rem;
   font-weight: 500;
   white-space: nowrap;
-  transition: background 140ms ease, transform 160ms ease-out, border-color 140ms ease;
+  transition:
+    background 140ms ease,
+    transform 160ms ease-out,
+    border-color 140ms ease;
 }
 
 .btn:active:not(:disabled) {
