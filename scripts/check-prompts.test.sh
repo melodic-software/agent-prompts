@@ -209,12 +209,60 @@ run_case_dir() {
   printf '%s' "$dir"
 }
 
+replace_literal_in_file() {
+  local file="$1" old="$2" new="$3" tmp="$1.tmp"
+  # shellcheck disable=SC2016  # awk program uses literal $0
+  OLD_STR="$old" NEW_STR="$new" awk '
+    BEGIN { old = ENVIRON["OLD_STR"]; new = ENVIRON["NEW_STR"]; olen = length(old) }
+    {
+      line = $0
+      if (olen > 0 && (idx = index(line, old)) > 0) {
+        line = substr(line, 1, idx - 1) new substr(line, idx + olen)
+      }
+      print line
+    }
+  ' "$file" >"$tmp"
+  mv "$tmp" "$file"
+}
+
+insert_after_literal_in_file() {
+  local file="$1" needle="$2" addition="$3" tmp="$1.tmp"
+  # shellcheck disable=SC2016  # awk program uses literal $0
+  NEEDLE="$needle" ADDITION="$addition" awk '
+    BEGIN { needle = ENVIRON["NEEDLE"]; addition = ENVIRON["ADDITION"] }
+    { print; if (index($0, needle) > 0) print addition }
+  ' "$file" >"$tmp"
+  mv "$tmp" "$file"
+}
+
+delete_lines_containing() {
+  local file="$1" needle="$2" tmp="$1.tmp"
+  # shellcheck disable=SC2016  # awk program uses literal $0
+  NEEDLE="$needle" awk '
+    BEGIN { needle = ENVIRON["NEEDLE"] }
+    index($0, needle) == 0 { print }
+  ' "$file" >"$tmp"
+  mv "$tmp" "$file"
+}
+
+truncate_from_line() {
+  local file="$1" heading="$2" tmp="$1.tmp"
+  # shellcheck disable=SC2016  # awk program uses literal $0
+  HEADING="$heading" awk '
+    BEGIN { heading = ENVIRON["HEADING"] }
+    $0 == heading { exit }
+    { print }
+  ' "$file" >"$tmp"
+  mv "$tmp" "$file"
+}
+
 test_clean_repository() {
   assert_pass "real repository passes validator" \
     --prompts-dir "$REPO_ROOT/prompts" \
     --adapters-dir "$REPO_ROOT/adapters" \
     --starters-dir "$REPO_ROOT/starters" \
-    --tasks-dir "$REPO_ROOT/tasks"
+    --tasks-dir "$REPO_ROOT/tasks" \
+    --guides-dir "$REPO_ROOT/guides"
 }
 
 test_clean_baseline_and_cursor_pagination() {
@@ -387,23 +435,23 @@ test_parameter_parity_drift() {
   local dir
   dir="$(run_case_dir param-default-drift)"
   # shellcheck disable=SC2016  # backticks match literal Markdown inline code delimiters
-  sed -i 's/`read-only` | `read-only`/`apply` | `read-only`/' "$dir/tasks/sample-task/README.md"
+  replace_literal_in_file "$dir/tasks/sample-task/README.md" '`read-only` | `read-only`' '`apply` | `read-only`'
   assert_fail_match "parameter default drift between README.md and prompt.md fails" \
     "parameter OUTPUT_MODE default drift" \
     --prompts-dir "$dir/prompts"
 
   dir="$(run_case_dir param-missing-readme)"
   # shellcheck disable=SC2016  # backticks match literal Markdown inline code delimiters
-  sed -i '/^## Parameters$/a - `EXTRA_FLAG`: `false`' "$dir/tasks/sample-task/prompt.md"
+  insert_after_literal_in_file "$dir/tasks/sample-task/prompt.md" '## Parameters' '- `EXTRA_FLAG`: `false`'
   assert_fail_match "parameter missing from slice README.md fails" \
     "parameter EXTRA_FLAG in .* missing from" \
     --prompts-dir "$dir/prompts"
 
   dir="$(run_case_dir param-malformed-unbackticked)"
   # shellcheck disable=SC2016  # backticks match literal Markdown inline code delimiters
-  sed -i 's/- `OUTPUT_MODE`: `read-only`/- `OUTPUT_MODE`: read-only/' "$dir/tasks/sample-task/prompt.md"
+  replace_literal_in_file "$dir/tasks/sample-task/prompt.md" '- `OUTPUT_MODE`: `read-only`' '- `OUTPUT_MODE`: read-only'
   # shellcheck disable=SC2016  # backticks match literal Markdown inline code delimiters
-  sed -i 's/| `OUTPUT_MODE` | `read-only` |/| `OUTPUT_MODE` | apply |/' "$dir/tasks/sample-task/README.md"
+  replace_literal_in_file "$dir/tasks/sample-task/README.md" '| `OUTPUT_MODE` | `read-only` |' '| `OUTPUT_MODE` | apply |'
   assert_fail_match "unbackticked parameter default drift fails" \
     "malformed parameter" \
     --prompts-dir "$dir/prompts"
@@ -448,13 +496,13 @@ test_standalone_universal_leaks() {
 test_closed_set_category_and_slot() {
   local dir
   dir="$(run_case_dir bad-category)"
-  sed -i 's/| Performance | Task |/| Ad-Hoc Stuff | Task |/' "$dir/tasks/README.md"
+  replace_literal_in_file "$dir/tasks/README.md" '| Performance | Task |' '| Ad-Hoc Stuff | Task |'
   assert_fail_match "invalid category in tasks/README.md fails" \
     "invalid task category" \
     --prompts-dir "$dir/prompts"
 
   dir="$(run_case_dir bad-slot)"
-  sed -i 's/| Performance | Task |/| Performance | Sidebar |/' "$dir/tasks/README.md"
+  replace_literal_in_file "$dir/tasks/README.md" '| Performance | Task |' '| Performance | Sidebar |'
   assert_fail_match "invalid slot in tasks/README.md fails" \
     "invalid task slot" \
     --prompts-dir "$dir/prompts"
@@ -473,7 +521,7 @@ EOF
 test_slice_readme_unlinked_prompt() {
   local dir
   dir="$(run_case_dir unlinked-prompt)"
-  sed -i 's/\[verbatim\.md\](verbatim\.md)/verbatim/' "$dir/tasks/sample-task/README.md"
+  replace_literal_in_file "$dir/tasks/sample-task/README.md" '[verbatim.md](verbatim.md)' 'verbatim'
   assert_fail_match "unlinked verbatim.md in slice README.md fails" \
     "task verbatim prompt not linked" \
     --prompts-dir "$dir/prompts"
@@ -556,6 +604,281 @@ test_codex_and_gemini_adapter_isolation() {
     --prompts-dir "$dir/prompts"
 }
 
+sync_fixture_self_contained() {
+  local dir="$1"
+  sed "s|<PROMPTS_BASE_URL>|${RAW_BASE}/prompts|g" "$dir/prompts/ROOT.md" >"$dir/starters/self-contained.md"
+  printf '\n---\n\n## Task\n\n<your task, goal, or question>\n' >>"$dir/starters/self-contained.md"
+}
+
+add_vocabulary_fixture() {
+  local dir="$1"
+  mkdir -p "$dir/prompts/vocabulary"
+  printf '| Domain | [vocabulary/README.md](vocabulary/README.md) |\n' >>"$dir/prompts/ROOT.md"
+  sync_fixture_self_contained "$dir"
+
+  cat >"$dir/prompts/vocabulary/README.md" <<'EOF'
+# Domain Vocabulary Index
+
+## Domain Index
+
+| Title | File | When to Load |
+| :--- | :--- | :--- |
+| Typography | [typography.md](typography.md) | Type scales and rhythm |
+| Color Design | [color-design.md](color-design.md) | Palettes and contrast |
+
+## Presets
+
+| Preset | Summary | Vocabularies |
+| :--- | :--- | :--- |
+| UI Craft | Visual fundamentals | `typography`, `color-design` |
+EOF
+
+  cat >"$dir/prompts/vocabulary/typography.md" <<'EOF'
+# Typography
+
+## Scale
+
+- Modular scale
+- Optical sizing
+EOF
+
+  cat >"$dir/prompts/vocabulary/color-design.md" <<'EOF'
+# Color Design
+
+## Contrast
+
+- Perceptual contrast
+- Semantic tokens
+EOF
+}
+
+test_controlled_two_hop_vocabulary() {
+  local dir
+  dir="$(run_case_dir vocab-two-hop-pass)"
+  add_vocabulary_fixture "$dir"
+  assert_pass "controlled 2-hop vocabulary index, atomic slices, and Presets pass" \
+    --prompts-dir "$dir/prompts"
+
+  dir="$(run_case_dir vocab-index-unlinked-from-root)"
+  add_vocabulary_fixture "$dir"
+  delete_lines_containing "$dir/prompts/ROOT.md" 'vocabulary/README.md'
+  sync_fixture_self_contained "$dir"
+  assert_fail_match "vocabulary/README.md not linked from ROOT.md fails" \
+    "orphan spoke not linked directly from" \
+    --prompts-dir "$dir/prompts"
+
+  dir="$(run_case_dir vocab-index-escapes-dir)"
+  add_vocabulary_fixture "$dir"
+  printf '\nSee [guide](../references/guide.md).\n' >>"$dir/prompts/vocabulary/README.md"
+  assert_fail_match "vocabulary/README.md linking outside vocabulary/<slug>.md fails" \
+    "vocabulary index link outside vocabulary/<slug>.md" \
+    --prompts-dir "$dir/prompts"
+
+  dir="$(run_case_dir vocab-core-vendor-leak)"
+  add_vocabulary_fixture "$dir"
+  printf '\n- Claude styling token\n' >>"$dir/prompts/vocabulary/typography.md"
+  assert_fail_match "vocabulary slice stays inside core_files vendor checks" \
+    "vendor or tool reference in core file" \
+    --prompts-dir "$dir/prompts"
+
+  dir="$(run_case_dir vocab-core-shouting)"
+  add_vocabulary_fixture "$dir"
+  printf '\n- ALWAYS set line height\n' >>"$dir/prompts/vocabulary/typography.md"
+  assert_fail_match "vocabulary slice stays inside core_files shouting checks" \
+    "all-caps shouting marker" \
+    --prompts-dir "$dir/prompts"
+}
+
+test_vocabulary_compound_filename_rejection() {
+  local dir
+  dir="$(run_case_dir vocab-compound-and)"
+  add_vocabulary_fixture "$dir"
+  cat >"$dir/prompts/vocabulary/foo-and-bar.md" <<'EOF'
+# Foo and Bar
+
+- Term one
+EOF
+  insert_after_literal_in_file "$dir/prompts/vocabulary/README.md" 'color-design.md' '| Foo and Bar | [foo-and-bar.md](foo-and-bar.md) | Compound |'
+  assert_fail_match "compound vocabulary filename with -and- fails" \
+    "compound vocabulary filename not permitted" \
+    --prompts-dir "$dir/prompts"
+
+  dir="$(run_case_dir vocab-compound-or)"
+  add_vocabulary_fixture "$dir"
+  cat >"$dir/prompts/vocabulary/foo-or-bar.md" <<'EOF'
+# Foo or Bar
+
+- Term one
+EOF
+  insert_after_literal_in_file "$dir/prompts/vocabulary/README.md" 'color-design.md' '| Foo or Bar | [foo-or-bar.md](foo-or-bar.md) | Compound |'
+  assert_fail_match "compound vocabulary filename with -or- fails" \
+    "compound vocabulary filename not permitted" \
+    --prompts-dir "$dir/prompts"
+}
+
+test_vocabulary_presets_validation() {
+  local dir
+  dir="$(run_case_dir vocab-preset-escaped-pipe)"
+  add_vocabulary_fixture "$dir"
+  replace_literal_in_file "$dir/prompts/vocabulary/README.md" 'Visual fundamentals' 'Visual \| layout fundamentals'
+  assert_pass "escaped pipe in ## Presets summary column parses cleanly" \
+    --prompts-dir "$dir/prompts"
+
+  dir="$(run_case_dir vocab-preset-unknown-slug)"
+  add_vocabulary_fixture "$dir"
+  # shellcheck disable=SC2016  # backticks match literal Markdown inline code delimiters
+  replace_literal_in_file "$dir/prompts/vocabulary/README.md" '`color-design`' '`missing-domain`'
+  assert_fail_match "unknown slug in vocabulary/README.md ## Presets fails" \
+    "unknown vocabulary preset slug 'missing-domain'" \
+    --prompts-dir "$dir/prompts"
+
+  dir="$(run_case_dir vocab-preset-empty-col)"
+  add_vocabulary_fixture "$dir"
+  # shellcheck disable=SC2016  # backticks match literal Markdown inline code delimiters
+  replace_literal_in_file "$dir/prompts/vocabulary/README.md" '`typography`, `color-design`' ''
+  assert_fail_match "empty Vocabularies column in ## Presets fails" \
+    "preset row missing vocabulary slugs" \
+    --prompts-dir "$dir/prompts"
+
+  dir="$(run_case_dir vocab-preset-missing-section)"
+  add_vocabulary_fixture "$dir"
+  truncate_from_line "$dir/prompts/vocabulary/README.md" '## Presets'
+  assert_fail_match "missing ## Presets section in vocabulary/README.md fails" \
+    "missing or empty ## Presets table" \
+    --prompts-dir "$dir/prompts"
+}
+
+test_vocabulary_orphan_and_cross_link() {
+  local dir
+  dir="$(run_case_dir vocab-orphan-slice)"
+  add_vocabulary_fixture "$dir"
+  cat >"$dir/prompts/vocabulary/layout.md" <<'EOF'
+# Layout
+
+- Spatial rhythm
+EOF
+  assert_fail_match "orphan prompts/vocabulary/<slug>.md not linked in vocabulary/README.md fails" \
+    "orphan vocabulary slice not linked from" \
+    --prompts-dir "$dir/prompts"
+
+  dir="$(run_case_dir vocab-cross-file-link)"
+  add_vocabulary_fixture "$dir"
+  printf '\n- See [color-design.md](color-design.md)\n' >>"$dir/prompts/vocabulary/typography.md"
+  assert_fail_match "cross-file link inside prompts/vocabulary/<slug>.md fails" \
+    "spoke-to-spoke link in" \
+    --prompts-dir "$dir/prompts"
+}
+
+test_guides_catalog_and_boundary_exemption() {
+  local dir
+  dir="$(run_case_dir guides-exempt-pass)"
+  mkdir -p "$dir/guides"
+  cat >"$dir/guides/README.md" <<'EOF'
+# Operator Guides
+
+| Guide | Summary |
+| :--- | :--- |
+| [Operator Playbook](operator-playbook.md) | Human practices |
+EOF
+  cat >"$dir/guides/operator-playbook.md" <<'EOF'
+# Operator Playbook
+
+IMPORTANT: ALWAYS verify Claude, Cursor, and sonnet outputs in human-facing guides.
+EOF
+  assert_pass "linked guides/ catalog passes and stays exempt from agent-prompt vendor/shouting checks" \
+    --prompts-dir "$dir/prompts"
+
+  dir="$(run_case_dir guides-broken-link)"
+  mkdir -p "$dir/guides"
+  cat >"$dir/guides/README.md" <<'EOF'
+# Operator Guides
+
+- [Missing Guide](missing-guide.md)
+EOF
+  assert_fail_match "broken link in guides/README.md fails" \
+    "unresolved pointer" \
+    --prompts-dir "$dir/prompts"
+
+  dir="$(run_case_dir guides-orphan-file)"
+  mkdir -p "$dir/guides"
+  cat >"$dir/guides/README.md" <<'EOF'
+# Operator Guides
+
+- [Playbook](playbook.md)
+EOF
+  printf '# Playbook\n\nContent.\n' >"$dir/guides/playbook.md"
+  printf '# Unlisted\n\nOrphan guide.\n' >"$dir/guides/unlisted.md"
+  assert_fail_match "orphan guides/*.md not linked in guides/README.md fails" \
+    "orphan guide not linked" \
+    --prompts-dir "$dir/prompts"
+
+  dir="$(run_case_dir guides-missing-readme)"
+  mkdir -p "$dir/guides"
+  printf '# Playbook\n\nContent.\n' >"$dir/guides/playbook.md"
+  assert_fail_match "missing guides/README.md fails when guides/ exists" \
+    "missing guides catalog" \
+    --prompts-dir "$dir/prompts"
+}
+
+add_linked_guide_fixture() {
+  local dir="$1"
+  mkdir -p "$dir/guides"
+  cat >"$dir/guides/README.md" <<'EOF'
+# Operator Guides
+
+- [Foo Guide](foo.md)
+EOF
+  cat >"$dir/guides/foo.md" <<'EOF'
+# Foo Guide
+
+Human operator guidance.
+EOF
+}
+
+test_guides_safety_and_links() {
+  local dir
+  dir="$(run_case_dir guides-host-path)"
+  add_linked_guide_fixture "$dir"
+  printf '\nInspect %s/alice/private.txt locally.\n' "/home" >>"$dir/guides/foo.md"
+  assert_fail_match "host path inside guides/foo.md fails" \
+    "host filesystem path" \
+    --prompts-dir "$dir/prompts"
+
+  dir="$(run_case_dir guides-deny-file)"
+  add_linked_guide_fixture "$dir"
+  printf '\nInternal project: acme-secret-token.\n' >>"$dir/guides/foo.md"
+  printf 'acme-secret-token\n' >"$dir/deny.txt"
+  assert_fail_match "--deny-file token inside guides/foo.md fails" \
+    "deny-file pattern matched" \
+    --prompts-dir "$dir/prompts" \
+    --deny-file "$dir/deny.txt"
+
+  dir="$(run_case_dir guides-broken-relative-link)"
+  add_linked_guide_fixture "$dir"
+  printf '\nSee [Missing Vocab](../prompts/vocabulary/missing.md).\n' >>"$dir/guides/foo.md"
+  assert_fail_match "broken relative .md link inside guides/foo.md fails" \
+    "unresolved pointer" \
+    --prompts-dir "$dir/prompts"
+
+  dir="$(run_case_dir guides-valid-relative-vocab-link)"
+  add_vocabulary_fixture "$dir"
+  add_linked_guide_fixture "$dir"
+  printf '\nSee [prompts/vocabulary/README.md](../prompts/vocabulary/README.md).\n' >>"$dir/guides/foo.md"
+  assert_pass "valid relative .md link from guides/foo.md to ../prompts/vocabulary/README.md passes" \
+    --prompts-dir "$dir/prompts"
+
+  local alt_guides
+  dir="$(run_case_dir guides-explicit-dir-relative-link)"
+  add_vocabulary_fixture "$dir"
+  add_linked_guide_fixture "$dir"
+  printf '\nSee [prompts/vocabulary/README.md](../prompts/vocabulary/README.md).\n' >>"$dir/guides/foo.md"
+  alt_guides="$TMP_ROOT/external-guides"
+  mv "$dir/guides" "$alt_guides"
+  assert_pass "explicit --guides-dir resolves valid relative .md link to ../prompts/vocabulary/README.md via repo_root" \
+    --prompts-dir "$dir/prompts" \
+    --guides-dir "$alt_guides"
+}
+
 main() {
   test_clean_repository
   test_clean_baseline_and_cursor_pagination
@@ -577,6 +900,12 @@ main() {
   test_slice_readme_unlinked_prompt
   test_prompts_readme_toc_check
   test_explicit_tasks_dir_flag
+  test_controlled_two_hop_vocabulary
+  test_vocabulary_compound_filename_rejection
+  test_vocabulary_presets_validation
+  test_vocabulary_orphan_and_cross_link
+  test_guides_catalog_and_boundary_exemption
+  test_guides_safety_and_links
 
   printf 'test-summary\tpassed=%s\tfailed=%s\n' "$passed" "$failed"
   if ((failed == 0)); then

@@ -10,6 +10,7 @@ on:
       - "starters/**"
       - "adapters/**"
       - "tasks/**"
+      - "guides/**"
       - "package.json"
       - "package-lock.json"
       - ".github/workflows/release-deploy-pages.yml"
