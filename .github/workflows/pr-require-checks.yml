@@ -40,10 +40,15 @@ jobs:
           **/*.sh
           .shellcheckrc
           .github/**
+        shfmt:
+          **/*.sh
+          .github/**
         actionlint:
           .github/workflows/**
         check-jsonschema:
           .github/workflows/**
+          .github/dependabot.yml
+          automation.json
         typos:
           **/*
         gitleaks:
@@ -68,6 +73,16 @@ jobs:
           **/*
         max-file-lines:
           **/*
+        biome:
+          biome.json
+          package.json
+          web/**
+          .github/**
+        tsc:
+          package.json
+          package-lock.json
+          web/**
+          .github/**
         knip:
           package.json
           package-lock.json
@@ -82,10 +97,59 @@ jobs:
         osv-scanner:
           package-lock.json
           .github/**
+        yamlfmt:
+          **/*.yml
+          **/*.yaml
+          .github/**
+        yamllint:
+          **/*.yml
+          **/*.yaml
+          .github/**
+        ruff:
+          **/*.py
+        pyright:
+          **/*.py
+        ty:
+          **/*.py
+        vulture:
+          **/*.py
+        golangci:
+          **/*.go
+        hadolint:
+          **/Dockerfile*
+        tombi:
+          **/*.toml
+        psscriptanalyzer:
+          **/*.ps1
+          **/*.psm1
+          **/*.psd1
+        dotnet-format:
+          **/*.cs
+          **/*.csproj
+        prompts:
+          prompts/**
+          adapters/**
+          starters/**
+          tasks/**
+          scripts/**
+          automation.json
+          .github/workflows/pr-require-checks.yml
+        web:
+          web/**
+          prompts/**
+          adapters/**
+          starters/**
+          tasks/**
+          package.json
+          package-lock.json
+          .github/workflows/pr-require-checks.yml
+        workflows:
+          .github/**
 
   check-prompts:
     name: Check Prompts
-    if: ${{ !(github.event.pull_request.head.repo.full_name == github.repository && contains(',labeled:false,unlabeled:false,edited:false,', format(',{0}:{1},', github.event.action, github.event.changes.base != null))) }}
+    needs: run-checks
+    if: ${{ !cancelled() && needs.run-checks.result != 'skipped' && !contains(needs.run-checks.outputs.results, '"prompts":"false"') }}
     runs-on: ubuntu-24.04
     timeout-minutes: 5
     steps:
@@ -105,14 +169,15 @@ jobs:
 
   check-web:
     name: Check Web App
-    if: ${{ !(github.event.pull_request.head.repo.full_name == github.repository && contains(',labeled:false,unlabeled:false,edited:false,', format(',{0}:{1},', github.event.action, github.event.changes.base != null))) }}
+    needs: run-checks
+    if: ${{ !cancelled() && needs.run-checks.result != 'skipped' && !contains(needs.run-checks.outputs.results, '"web":"false"') }}
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:
       - name: Check out repository
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
-          fetch-depth: 0
+          fetch-depth: 1
           persist-credentials: false
       - name: Set up Node
         uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
@@ -132,7 +197,8 @@ jobs:
 
   pr-audit-workflows:
     name: PR Audit Workflows
-    if: ${{ !(github.event.pull_request.head.repo.full_name == github.repository && contains(',labeled:false,unlabeled:false,edited:false,', format(',{0}:{1},', github.event.action, github.event.changes.base != null))) }}
+    needs: run-checks
+    if: ${{ !cancelled() && needs.run-checks.result != 'skipped' && !contains(needs.run-checks.outputs.results, '"workflows":"false"') }}
     permissions:
       contents: read
     uses: melodic-software/ci-workflows/.github/workflows/pr-audit-workflows.yml@main
@@ -143,7 +209,8 @@ jobs:
 
   check-workflow-naming:
     name: Check Workflow Naming
-    if: ${{ !(github.event.pull_request.head.repo.full_name == github.repository && contains(',labeled:false,unlabeled:false,edited:false,', format(',{0}:{1},', github.event.action, github.event.changes.base != null))) }}
+    needs: run-checks
+    if: ${{ !cancelled() && needs.run-checks.result != 'skipped' && !contains(needs.run-checks.outputs.results, '"workflows":"false"') }}
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:
