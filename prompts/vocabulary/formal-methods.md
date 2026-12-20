@@ -1,0 +1,48 @@
+# Formal Methods
+
+## Design by Contract
+
+- Preconditions and postconditions
+- Class invariants and loop invariants
+- Loop variants (termination measures)
+- Vacuously true assertions
+- Liskov behavioral subtyping
+- Frame conditions
+
+## Specification and Model Checking
+
+- TLA+ temporal specification and action systems
+- Alloy relational logic and structural modeling
+- Safety invariants and liveness properties
+- Weak fairness vs. strong fairness
+- State-space explosion and symmetry reduction
+- Bounded model checking and small-scope hypothesis
+- Counterexample-guided abstraction refinement (CEGAR)
+- Minimal counterexample traces
+- Refinement mapping and stuttering invariance
+- Abstract state machines and protocol specifications
+
+## Automata and Temporal Logic
+
+- Deterministic and nondeterministic finite automata (DFA / NFA)
+- Myhill-Nerode equivalence
+- Büchi automata (omega-regular acceptance)
+- Linear Temporal Logic (LTL)
+- Computation Tree Logic (CTL)
+- Modal mu-calculus
+- Parity games
+- Bisimulation and stuttering simulation
+
+## Solvers, Program Logics, and Proofs
+
+- Boolean satisfiability (SAT) solving
+- Satisfiability Modulo Theories (SMT) solving
+- Symbolic execution and path-constraint generation
+- Concolic testing
+- Hoare logic (Hoare triples `{P} C {Q}`, weakest preconditions)
+- Separation logic (heap and concurrent ownership)
+- Rely-guarantee reasoning
+- Coinductive reasoning and logical relations
+- Interactive theorem provers and deductive verification
+- Proof-carrying code
+- Trace validation and model-code conformance

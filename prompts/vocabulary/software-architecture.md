@@ -1,0 +1,74 @@
+# Software Architecture
+
+## Complexity and Module Depth
+
+- Composable primitives
+- Deep vs. shallow modules
+- Information hiding vs. information leakage
+- Conceptual vs. temporal decomposition
+- Pulling complexity downward
+- Pass-through method and variable elimination
+- General-purpose vs. special-purpose interfaces
+- Tactical vs. strategic programming
+- Cognitive load
+- Change amplification
+- Unknown unknowns
+
+## Coupling and Cohesion
+
+- Static connascence (name, type, meaning, position, algorithm)
+- Dynamic connascence (execution, timing, value, identity)
+- Afferent vs. efferent coupling
+- Instability vs. abstractness (zone of pain, zone of uselessness)
+- Cohesion spectrum (functional through coincidental)
+- Law of Demeter
+- Encapsulation
+- Minimal stable public surfaces
+- Dependency inversion
+- Acyclic dependency principle
+
+## Modular and Distributed Topologies
+
+- Layered architecture (closed vs. open layers, sinkhole anti-pattern)
+- Hexagonal / Ports and Adapters
+- Onion / Clean Architecture (dependency rule)
+- Modular monolith
+- Vertical slice architecture
+- Microkernel / plugin architecture
+- Pipes-and-filters / pipeline
+- Blackboard architecture
+- Monolith vs. microservices
+- Service-based architecture
+- Event-driven architecture (mediator vs. broker topology)
+- Cell-based architecture
+- Space-based architecture
+- Backend-for-Frontend (BFF)
+- Sidecar, ambassador, and adapter topologies
+- Control plane vs. data plane
+- API composition and gateway aggregation
+
+## Governance and Contracts
+
+- Quality attributes (ISO/IEC 25010)
+- Architectural quantum
+- Evolutionary fitness functions (atomic, holistic, triggered, continuous)
+- C4 abstraction levels (Context, Container, Component, Code)
+- Conway's Law and Inverse Conway Maneuver
+- Stream-aligned team cognitive boundaries
+- Contract-first design
+- Schema compatibility modes (backward, forward, full)
+- Consumer-driven contracts
+- Hot-swappable adapter seams
+
+## Brownfield Modernization
+
+- Code seams (object, link, preprocessing)
+- Strangler Fig
+- Branch by Abstraction
+- Parallel run / shadow traffic (dark launching)
+- Expand-and-contract (parallel change)
+- Sprout and Wrap method/class
+- Characterization / approval pinning
+- Chesterton's Fence
+- Incremental boundary hardening
+- Hybrid architectural drift prevention

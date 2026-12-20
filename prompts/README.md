@@ -63,24 +63,7 @@ For system prompts or custom instructions, paste [ROOT.md](ROOT.md) as-is withou
 
 ### Domain Vocabularies (`vocabulary/`)
 
-- [vocabulary/product-discovery-and-requirements.md](vocabulary/product-discovery-and-requirements.md) — Problem framing, opportunity trees, risk/scoping, specifications, and experimentation.
-- [vocabulary/ux-psychology-ia-and-flows.md](vocabulary/ux-psychology-ia-and-flows.md) — Cognitive laws, usability heuristics, information architecture, navigation, forms, and microcopy.
-- [vocabulary/visual-design-and-layout.md](vocabulary/visual-design-and-layout.md) — Gestalt hierarchy, spatial rhythm, typography, color contrast, responsive layout, and data visualization.
-- [vocabulary/interaction-motion-and-ui-states.md](vocabulary/interaction-motion-and-ui-states.md) — Affordances, responsiveness thresholds, motion physics, pointer/overlay ergonomics, and UI state matrices.
-- [vocabulary/accessibility-i18n-and-ethics.md](vocabulary/accessibility-i18n-and-ethics.md) — POUR/WCAG 2.2, assistive tech, keyboard mechanics, i18n/RTL, and deceptive-pattern prevention.
-- [vocabulary/design-systems-and-visual-qa.md](vocabulary/design-systems-and-visual-qa.md) — Design tokens, headless component APIs, brownfield governance, and visual regression QA.
-- [vocabulary/software-architecture-and-domain-modeling.md](vocabulary/software-architecture-and-domain-modeling.md) — Deep modules, architectural styles, strategic and tactical DDD, and brownfield modernization.
-- [vocabulary/concurrency-and-runtime-performance.md](vocabulary/concurrency-and-runtime-performance.md) — Concurrency hazards, deterministic state, latency/scalability laws, hardware sympathy, and profiling.
-- [vocabulary/distributed-systems-and-data-storage.md](vocabulary/distributed-systems-and-data-storage.md) — Consensus, consistency, transactions, storage engines, caching, search, and event streaming.
-- [vocabulary/security-and-trust-boundaries.md](vocabulary/security-and-trust-boundaries.md) — Threat modeling, identity/authz, applied cryptography, vulnerability classes, isolation, and supply chain.
-- [vocabulary/reliability-sre-and-observability.md](vocabulary/reliability-sre-and-observability.md) — SLOs, resilience patterns, telemetry, progressive delivery, capacity/FinOps, DR, and incidents.
-- [vocabulary/dx-apis-clis-and-docs.md](vocabulary/dx-apis-clis-and-docs.md) — API/protocol contracts, SDK ergonomics, CLI craft, diagnostics, and Diátaxis documentation.
-- [vocabulary/testing-verification-and-formal-methods.md](vocabulary/testing-verification-and-formal-methods.md) — Test architecture, fuzz/property/mutation/contract/simulation testing, static analysis, and formal specs.
-- [vocabulary/ai-agent-engineering-and-evals.md](vocabulary/ai-agent-engineering-and-evals.md) — Error analysis, judge calibration, agent tool/context engineering, RAG evaluation, and AI reliability.
-- [vocabulary/images-and-color-science.md](vocabulary/images-and-color-science.md) — Colorimetry, raster sampling/compositing, HDR codecs, streaming video, and computational imaging.
-- [vocabulary/realtime-graphics.md](vocabulary/realtime-graphics.md) — GPU pipeline budgets, global illumination, shadows, PBR materials, post-processing, and XR rendering.
-- [vocabulary/audio-and-acoustics.md](vocabulary/audio-and-acoustics.md) — Spatial 3D audio, acoustic propagation, adaptive/procedural sound, loudness standards, and real-time DSP.
-- [vocabulary/video-games.md](vocabulary/video-games.md) — Game feel, animation, loops, game AI, physics/collision, multiplayer netcode, and game QA.
+- [vocabulary/README.md](vocabulary/README.md) — Single source of truth for all atomic domain term lists, usage framing, and curated presets across visual design, UX, product, DX, SDLC, AI, languages, architecture, data, systems, security, operations, games, graphics, imaging, video, and audio.
 
 ### Step-by-Step Workflows (`workflows/`)
 

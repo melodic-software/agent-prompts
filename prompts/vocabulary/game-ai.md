@@ -1,0 +1,59 @@
+# Game AI
+
+## Decision Architectures
+
+- Finite state machines (FSM)
+- Hierarchical state machines (HFSM)
+- Behavior trees (selector, sequence, parallel, decorator)
+- Blackboard memory
+- Utility AI (response curves, consideration scoring)
+- Utility hysteresis / inertia
+- Goal-oriented action planning (GOAP)
+- Hierarchical task networks (HTN)
+- Rule-based systems
+- Monte Carlo tree search (MCTS)
+- Minimax / alpha-beta pruning
+- Scripted encounter triggers
+
+## Perception, Memory, and Group Tactics
+
+- Sight cones / peripheral detection
+- Line-of-sight checks
+- Sound propagation sensing
+- Awareness states (unaware, suspicious, alerted)
+- Memory decay / last-known position
+- AI director / pacing manager
+- Combat tokens / attack slots
+- Squad coordination
+- Flanking / suppression
+- Tactical position queries
+- Cover evaluation
+- Threat assessment / aggro tables
+
+## Navigation and Pathfinding
+
+- Navigation mesh (NavMesh)
+- Off-mesh links
+- Dynamic carving / obstacle cutting
+- Nav-tile streaming and rebuilds
+- `A*` search
+- Jump Point Search (JPS)
+- Hierarchical pathfinding (`HPA*`)
+- Any-angle pathfinding (`Theta*`)
+- Dijkstra maps
+- Flow fields / vector fields
+- Potential fields
+- Path smoothing / funnel algorithm (string pulling)
+
+## Steering and Crowd Simulation
+
+- Seek / flee / arrive steering
+- Pursue / evade / wander steering
+- Obstacle avoidance / wall following
+- Path following
+- Flocking / boids (separation, alignment, cohesion)
+- Reciprocal velocity obstacles (RVO)
+- Optimal reciprocal collision avoidance (ORCA)
+- Influence maps
+- Spatial heat / desirability grids
+- Crowd density management
