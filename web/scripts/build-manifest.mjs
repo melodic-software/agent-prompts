@@ -406,6 +406,9 @@ function buildRulesDocs(adapterFiles) {
   for (const f of listSortedMarkdown("prompts/references")) {
     rulesDocs.push(readRuleDoc(`prompts/references/${f}`, "References", null, null));
   }
+  for (const f of listSortedMarkdown("prompts/vocabulary")) {
+    rulesDocs.push(readRuleDoc(`prompts/vocabulary/${f}`, "Vocabulary", null, null));
+  }
   for (const f of listSortedMarkdown("prompts/workflows")) {
     const stem = f.slice(0, -3);
     rulesDocs.push(

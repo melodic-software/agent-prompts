@@ -54,6 +54,7 @@ agent-prompts/
 │   ├── ROOT.md                            # Always-loaded root prompt
 │   ├── README.md                          # Fork-portable library guide
 │   ├── references/                        # On-demand lookup guides
+│   ├── vocabulary/                        # On-demand concern-scoped domain vocabularies
 │   └── workflows/                         # On-demand step-by-step procedures
 ├── adapters/                              # Optional single-runtime discovery bindings (top-level sibling)
 │   ├── README.md                          # Human catalog of canonical <slug> values and discovery contract
@@ -74,7 +75,7 @@ agent-prompts/
 
 ## Optional Harness Adapters
 
-Every file under `prompts/` (`ROOT.md`, `README.md`, `references/`, and `workflows/`) is strictly vendor-, tool-, model-, organization-, user-, and host-agnostic. Optional single-harness bindings live outside `prompts/` under [adapters/](adapters/README.md) at precedence rank 3, using dynamic environment discovery plus canonical upstream documentation links with zero hardcoded command or tool lists, zero cross-vendor bleed, and zero weakening of core invariants.
+Every file under `prompts/` (`ROOT.md`, `README.md`, `references/`, `vocabulary/`, and `workflows/`) is strictly vendor-, tool-, model-, organization-, user-, and host-agnostic. Optional single-harness bindings live outside `prompts/` under [adapters/](adapters/README.md) at precedence rank 3, using dynamic environment discovery plus canonical upstream documentation links with zero hardcoded command or tool lists, zero cross-vendor bleed, and zero weakening of core invariants.
 
 ## Local Validation
 
