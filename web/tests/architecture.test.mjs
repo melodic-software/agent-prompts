@@ -133,4 +133,20 @@ describe("web architecture invariants", () => {
         .sort((a, b) => a.path.localeCompare(b.path)),
     );
   });
+
+  test("generated manifest covers every prompts/vocabulary/*.md file 1:1", () => {
+    const vocabPaths = fs
+      .readdirSync(path.join(repoDir, "prompts", "vocabulary"), { withFileTypes: true })
+      .filter((d) => d.isFile() && d.name.endsWith(".md"))
+      .map((d) => `prompts/vocabulary/${d.name}`)
+      .sort((a, b) => a.localeCompare(b));
+
+    const manifestVocabPaths = manifest.rulesDocs
+      .filter((doc) => doc.group === "Vocabulary")
+      .map((doc) => doc.path)
+      .sort((a, b) => a.localeCompare(b));
+
+    assert.ok(vocabPaths.length > 0);
+    assert.deepEqual(manifestVocabPaths, vocabPaths);
+  });
 });
