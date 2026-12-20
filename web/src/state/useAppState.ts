@@ -34,6 +34,8 @@ import { useToast } from "./useToast.ts";
 
 const OPT_IN_ORG_URL = getOptInOrgProfileUrl();
 const OPT_IN_ORG_NAME = getOptInOrgProfileName();
+const FIELD_TAGS = new Set(["INPUT", "TEXTAREA", "SELECT"]);
+const SEARCH_INPUT_IDS = ["catalogSearch", "railSearch", "rulesSearch"];
 
 export function useAppState(manifest: Manifest) {
   const initial = useMemo(() => loadPersistedState(), []);
@@ -153,9 +155,9 @@ export function useAppState(manifest: Manifest) {
 
   useEffect(() => {
     function onKeyDown(event: KeyboardEvent) {
-      const tag = document.activeElement?.tagName ?? "";
-      const inField = tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT";
-      if ((event.metaKey || event.ctrlKey) && event.shiftKey && event.key.toLowerCase() === "c") {
+      const mod = event.metaKey || event.ctrlKey;
+      const key = event.key.toLowerCase();
+      if (mod && event.shiftKey && key === "c") {
         event.preventDefault();
         const { text } = buildAssembledPrompt({
           manifest,
@@ -168,18 +170,16 @@ export function useAppState(manifest: Manifest) {
         void copyText(text, `Copied "${selectedItem.title}"`);
         return;
       }
-      if ((event.metaKey || event.ctrlKey) && event.key.toLowerCase() === "k") {
+      if (mod && key === "k") {
         event.preventDefault();
         setPickerOpen(true);
         return;
       }
-      if (!inField && event.key === "/") {
+      if (event.key === "/" && !FIELD_TAGS.has(document.activeElement?.tagName ?? "")) {
         event.preventDefault();
-        const target =
-          document.getElementById("catalogSearch") ??
-          document.getElementById("railSearch") ??
-          document.getElementById("rulesSearch");
-        target?.focus();
+        SEARCH_INPUT_IDS.map((id) => document.getElementById(id))
+          .find(Boolean)
+          ?.focus();
       }
     }
     window.addEventListener("keydown", onKeyDown);

@@ -16,13 +16,7 @@
     "tokenBrokerRunner": "ubuntu-slim"
   },
   "checks": {
-    "languages": [
-      "markdown",
-      "yaml",
-      "typescript",
-      "javascript",
-      "shell"
-    ],
+    "languages": ["markdown", "yaml", "typescript", "javascript", "shell"],
     "tools": [
       "typos",
       "gitleaks",
@@ -34,6 +28,9 @@
       "ast-grep",
       "osv-scanner"
     ],
+    "staticAnalysis": {
+      "mode": "enforcing"
+    },
     "runChecks": {
       "commentLint": true,
       "policyRatchets": true,
@@ -136,23 +133,11 @@
     },
     "review-pull-request": {
       "enabled": true,
-      "allowedEffects": [
-        "read-only",
-        "comment",
-        "label",
-        "issue-write",
-        "pull-request-write"
-      ]
+      "allowedEffects": ["read-only", "comment", "label", "issue-write", "pull-request-write"]
     },
     "unblock-pull-request": {
       "enabled": false,
-      "allowedEffects": [
-        "read-only",
-        "comment",
-        "label",
-        "branch-push",
-        "pull-request-write"
-      ]
+      "allowedEffects": ["read-only", "comment", "label", "branch-push", "pull-request-write"]
     },
     "merge-pull-request": {
       "enabled": false,

@@ -17,6 +17,10 @@ interface ProfileDialogProps {
   readonly onImportJson: (file: File) => void;
 }
 
+function findProfile(profiles: readonly Profile[], id: string): Profile | null {
+  return profiles.find((p) => p.id === id) ?? profiles[0] ?? null;
+}
+
 export function ProfileDialog(props: ProfileDialogProps) {
   const {
     open,
@@ -36,8 +40,8 @@ export function ProfileDialog(props: ProfileDialogProps) {
   const [editingId, setEditingId] = useState(activeProfileId);
   const [confirmDelete, setConfirmDelete] = useState(false);
 
-  const selected = profiles.find((p) => p.id === editingId) ?? profiles[0];
-  const [editedDraft, setDraft] = useState<Profile | null>(selected ?? null);
+  const selected = findProfile(profiles, editingId);
+  const [editedDraft, setDraft] = useState<Profile | null>(selected);
   const draft =
     editedDraft?.optInDeploy && selected?.id === editedDraft.id ? selected : editedDraft;
 
@@ -46,7 +50,7 @@ export function ProfileDialog(props: ProfileDialogProps) {
     if (!dlg) return;
     if (open && !dlg.open) {
       setEditingId(activeProfileId);
-      const initial = profiles.find((p) => p.id === activeProfileId) ?? profiles[0] ?? null;
+      const initial = findProfile(profiles, activeProfileId);
       setDraft(initial ? { ...initial } : null);
       setConfirmDelete(false);
       dlg.showModal();
@@ -57,7 +61,7 @@ export function ProfileDialog(props: ProfileDialogProps) {
 
   function selectProfileToEdit(profileId: string) {
     setEditingId(profileId);
-    const found = profiles.find((p) => p.id === profileId) ?? profiles[0] ?? null;
+    const found = findProfile(profiles, profileId);
     setDraft(found ? { ...found } : null);
     setConfirmDelete(false);
   }
@@ -96,6 +100,7 @@ export function ProfileDialog(props: ProfileDialogProps) {
 
   const readOnly = Boolean(draft?.optInDeploy);
   const isBuiltin = Boolean(draft?.builtin);
+  const locked = readOnly || isBuiltin;
 
   return (
     <dialog ref={dialogRef} aria-labelledby="profileDialogTitle" onClose={onClose}>
@@ -189,7 +194,7 @@ export function ProfileDialog(props: ProfileDialogProps) {
                     id="pfName"
                     type="text"
                     required
-                    disabled={readOnly || isBuiltin}
+                    disabled={locked}
                     className="input"
                     placeholder="e.g., Team conventions"
                     value={draft.name}
@@ -342,7 +347,7 @@ export function ProfileDialog(props: ProfileDialogProps) {
                   <input
                     id="pfUrl"
                     type="url"
-                    disabled={readOnly || isBuiltin}
+                    disabled={locked}
                     className="input input-mono"
                     placeholder="https://raw.githubusercontent.com/<org>/<repo>/main/overrides.md"
                     value={draft.url}
@@ -359,7 +364,7 @@ export function ProfileDialog(props: ProfileDialogProps) {
                   </label>
                   <textarea
                     id="pfBody"
-                    disabled={readOnly || isBuiltin}
+                    disabled={locked}
                     className="textarea"
                     rows={4}
                     placeholder={

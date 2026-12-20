@@ -217,10 +217,6 @@ button:disabled {
   .nav-tab[aria-current="page"]::after {
     display: none;
   }
-
-  .hide-mobile {
-    display: none !important;
-  }
 }
 
 .segmented {
@@ -242,7 +238,9 @@ button:disabled {
   font-weight: 500;
   color: var(--ink-muted);
   min-height: 28px;
-  transition: background 140ms ease, color 140ms ease;
+  transition:
+    background 140ms ease,
+    color 140ms ease;
   white-space: nowrap;
 }
 
@@ -269,7 +267,10 @@ button:disabled {
   font-size: 0.875rem;
   font-weight: 500;
   white-space: nowrap;
-  transition: background 140ms ease, transform 160ms ease-out, border-color 140ms ease;
+  transition:
+    background 140ms ease,
+    transform 160ms ease-out,
+    border-color 140ms ease;
 }
 
 .btn:active:not(:disabled) {
@@ -628,4 +629,10 @@ main {
 .tag-warn {
   background: var(--warn-soft);
   color: var(--warn);
+}
+
+@media (max-width: 780px) {
+  :root .hide-mobile {
+    display: none;
+  }
 }

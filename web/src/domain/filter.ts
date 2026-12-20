@@ -1,5 +1,25 @@
 import type { PromptItem, RuleDoc, SortMode } from "./types.ts";
 
+function comparePrompts(
+  a: PromptItem,
+  b: PromptItem,
+  sort: SortMode,
+  pinned: ReadonlySet<string>,
+): number {
+  if (a.slug === "__general__") return -1;
+  if (b.slug === "__general__") return 1;
+  if (sort === "pinned") {
+    const pa = pinned.has(a.slug) ? 0 : 1;
+    const pb = pinned.has(b.slug) ? 0 : 1;
+    if (pa !== pb) return pa - pb;
+    return a.title.localeCompare(b.title);
+  }
+  if (sort === "updated") {
+    return b.updatedAt.localeCompare(a.updatedAt) || a.title.localeCompare(b.title);
+  }
+  return a.title.localeCompare(b.title);
+}
+
 export function filterAndSortPrompts(options: {
   readonly prompts: readonly PromptItem[];
   readonly search: string;
@@ -31,20 +51,7 @@ export function filterAndSortPrompts(options: {
     return true;
   });
 
-  return [...filtered].sort((a, b) => {
-    if (a.slug === "__general__") return -1;
-    if (b.slug === "__general__") return 1;
-    if (sort === "pinned") {
-      const pa = pinned.has(a.slug) ? 0 : 1;
-      const pb = pinned.has(b.slug) ? 0 : 1;
-      if (pa !== pb) return pa - pb;
-      return a.title.localeCompare(b.title);
-    }
-    if (sort === "updated") {
-      return b.updatedAt.localeCompare(a.updatedAt) || a.title.localeCompare(b.title);
-    }
-    return a.title.localeCompare(b.title);
-  });
+  return [...filtered].sort((a, b) => comparePrompts(a, b, sort, pinned));
 }
 
 export function getCategories(

@@ -1,10 +1,10 @@
 import { useEffect, useRef } from "react";
 
 import { filterRulesDocs } from "../domain/filter.ts";
-import { renderMarkdownHtml } from "../domain/markdown.ts";
 import { githubBlobUrl, rawBaseUrl } from "../domain/sources.ts";
 import type { Manifest, RefPin, RenderView, RuleBindAction } from "../domain/types.ts";
 import { Icon } from "./Icons.tsx";
+import { MarkdownView } from "./MarkdownContent.tsx";
 
 interface RulesViewProps {
   readonly manifest: Manifest;
@@ -50,10 +50,10 @@ export function RulesView(props: RulesViewProps) {
     };
     el.addEventListener("click", onClick);
     return () => el.removeEventListener("click", onClick);
-  }, [onSelectRule, selected?.id, renderView]);
+  }, [onSelectRule]);
 
   return (
-    <div className="rules-grid">
+    <div className="rules-grid" ref={viewportRef}>
       <aside className="side-rail" aria-label="Rules library">
         <div className="search-wrap">
           <label htmlFor="rulesSearch" className="sr-only">
@@ -190,14 +190,12 @@ export function RulesView(props: RulesViewProps) {
             className="doc-viewport"
             style={{ maxHeight: "calc(100dvh - 245px)" }}
             data-testid="rules-doc-viewport"
-            ref={viewportRef}
           >
             {renderView === "rendered" ? (
-              <div
-                className="md-view"
-                dangerouslySetInnerHTML={{
-                  __html: renderMarkdownHtml(selected.content, manifest.rulesDocs, blobBase),
-                }}
+              <MarkdownView
+                content={selected.content}
+                rulesDocs={manifest.rulesDocs}
+                blobBase={blobBase}
               />
             ) : (
               <pre className="code-pre">{selected.content}</pre>
