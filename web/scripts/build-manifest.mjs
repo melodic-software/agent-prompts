@@ -439,49 +439,70 @@ function slugifyId(value) {
     .replace(/(^-|-$)/g, "");
 }
 
-function parseVocabularyReadme(readmeContent) {
-  const entries = new Map();
-  const order = [];
-  const presets = [];
-  let section = "";
-  let currentCluster = "";
+function parseVocabIndexRow(line, currentCluster) {
+  if (!line.startsWith("|") || line.startsWith("| :---") || line.startsWith("| Title")) {
+    return null;
+  }
+  const cols = splitMarkdownRow(line);
+  const linkMatch = /\[([^\]]+)\]\(([^)\s]+\.md)\)/.exec(cols[1] ?? "");
+  if (!linkMatch?.[2]) return null;
+  const slug = path.basename(linkMatch[2], ".md");
+  return {
+    title: (cols[0] ?? slug).trim(),
+    slug,
+    cluster: currentCluster || "General",
+    summary: (cols[2] ?? "").trim(),
+  };
+}
 
+function parseVocabPresetRow(line) {
+  if (!line.startsWith("|") || line.startsWith("| :---") || line.startsWith("| Preset")) {
+    return null;
+  }
+  const cols = splitMarkdownRow(line);
+  const name = (cols[0] ?? "").trim();
+  const summary = (cols[1] ?? "").trim();
+  const slugs = Array.from((cols[2] ?? "").matchAll(/`([a-z0-9-]+)`/g))
+    .map((m) => m[1])
+    .filter(Boolean);
+  if (!name || slugs.length === 0) return null;
+  return { id: slugifyId(name), name, summary, slugs };
+}
+
+function parseVocabSectionLines(readmeContent, targetSection) {
+  const lines = [];
+  let active = false;
   for (const rawLine of readmeContent.split(/\r?\n/)) {
     const line = rawLine.trim();
     if (line.startsWith("## ")) {
-      section = line.slice(3).trim();
-      currentCluster = "";
+      active = line.slice(3).trim() === targetSection;
       continue;
     }
-    if (section === "Domain Index") {
-      if (line.startsWith("### ")) {
-        currentCluster = line.slice(4).trim();
-        continue;
-      }
-      if (!line.startsWith("|") || line.startsWith("| :---") || line.startsWith("| Title"))
-        continue;
-      const cols = splitMarkdownRow(line);
-      const linkMatch = /\[([^\]]+)\]\(([^)\s]+\.md)\)/.exec(cols[1] ?? "");
-      if (!linkMatch?.[2]) continue;
-      const slug = path.basename(linkMatch[2], ".md");
-      const title = (cols[0] ?? slug).trim();
-      const summary = (cols[2] ?? "").trim();
-      entries.set(slug, { title, slug, cluster: currentCluster || "General", summary });
-      order.push(slug);
-    } else if (section === "Presets") {
-      if (!line.startsWith("|") || line.startsWith("| :---") || line.startsWith("| Preset"))
-        continue;
-      const cols = splitMarkdownRow(line);
-      const name = (cols[0] ?? "").trim();
-      const summary = (cols[1] ?? "").trim();
-      const slugs = Array.from((cols[2] ?? "").matchAll(/`([a-z0-9-]+)`/g))
-        .map((m) => m[1])
-        .filter(Boolean);
-      if (name && slugs.length > 0) {
-        presets.push({ id: slugifyId(name), name, summary, slugs });
-      }
+    if (active) lines.push(line);
+  }
+  return lines;
+}
+
+function parseVocabularyReadme(readmeContent) {
+  const entries = new Map();
+  const order = [];
+  let currentCluster = "";
+
+  for (const line of parseVocabSectionLines(readmeContent, "Domain Index")) {
+    if (line.startsWith("### ")) {
+      currentCluster = line.slice(4).trim();
+      continue;
+    }
+    const entry = parseVocabIndexRow(line, currentCluster);
+    if (entry) {
+      entries.set(entry.slug, entry);
+      order.push(entry.slug);
     }
   }
+
+  const presets = parseVocabSectionLines(readmeContent, "Presets")
+    .map(parseVocabPresetRow)
+    .filter(Boolean);
 
   return { entries, order, presets };
 }

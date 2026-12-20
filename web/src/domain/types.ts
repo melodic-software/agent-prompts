@@ -99,7 +99,7 @@ export interface VocabPreset {
   readonly isCustom?: boolean;
 }
 
-export interface GuideDoc {
+interface GuideDoc {
   readonly id: string;
   readonly slug: string;
   readonly title: string;

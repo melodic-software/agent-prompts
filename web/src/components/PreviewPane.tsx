@@ -158,7 +158,7 @@ export function PreviewPane(props: PreviewPaneProps) {
   const activeSourceFile = filesMap[activeSourceKey];
   const blobBase = githubBlobUrl(manifest, refPin, "").replace(/\/$/, "");
 
-  useMarkdownNavigation(viewportRef, onOpenDoc);
+  useMarkdownNavigation({ containerRef: viewportRef, onOpenDoc });
 
   return (
     <div

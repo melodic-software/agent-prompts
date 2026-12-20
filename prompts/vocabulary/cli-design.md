@@ -8,7 +8,7 @@
 - TTY detection (`isatty`)
 - Strict stream separation (`stdout` data vs. `stderr` diagnostics)
 - Pipe composability
-- Unix filter ergonomics
+- Stream-filter ergonomics
 
 ## Grammar, Configuration, and Exit Codes
 

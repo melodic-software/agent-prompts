@@ -56,41 +56,56 @@ function isActiveTab(value: string): value is ActiveTab {
   return value === "prompts" || value === "rules" || value === "vocabulary" || value === "guides";
 }
 
-export function useMarkdownNavigation(
-  containerRef: RefObject<HTMLElement | null>,
+interface MarkdownNavigationOptions {
+  readonly containerRef: RefObject<HTMLElement | null>;
+  readonly onOpenDoc: (tab: ActiveTab, id: string, hash?: string) => void;
+  readonly pendingHash?: PendingDocHash | null;
+  readonly currentTab?: ActiveTab;
+  readonly currentDocId?: string;
+  readonly onConsumeHash?: () => void;
+}
+
+function handleAnchorClick(
+  event: MouseEvent,
+  origin: HTMLElement,
+  container: HTMLElement,
+): boolean {
+  const anchor = origin.closest<HTMLAnchorElement>("a.md-anchor-link");
+  if (!anchor) return false;
+  const href = anchor.getAttribute("href") ?? "";
+  if (href.startsWith("#")) {
+    event.preventDefault();
+    scrollToAnchorInContainer(container, href);
+  }
+  return true;
+}
+
+function handleDocOpenClick(
+  origin: HTMLElement,
   onOpenDoc: (tab: ActiveTab, id: string, hash?: string) => void,
-  pendingHash?: PendingDocHash | null,
-  currentTab?: ActiveTab,
-  currentDocId?: string,
-  onConsumeHash?: () => void,
 ): void {
+  const btn = origin.closest<HTMLElement>("[data-open-doc]");
+  const spec = btn?.dataset.openDoc;
+  if (!spec) return;
+  const sep = spec.indexOf(":");
+  if (sep <= 0) return;
+  const tab = spec.slice(0, sep);
+  const id = spec.slice(sep + 1);
+  if (isActiveTab(tab) && id) {
+    onOpenDoc(tab, id, btn.dataset.openHash || undefined);
+  }
+}
+
+export function useMarkdownNavigation(options: MarkdownNavigationOptions): void {
+  const { containerRef, onOpenDoc, pendingHash, currentTab, currentDocId, onConsumeHash } = options;
+
   useEffect(() => {
     const el = containerRef.current;
     if (!el) return;
     const onClick = (event: MouseEvent) => {
       const origin = event.target as HTMLElement | null;
-      if (!origin) return;
-
-      const anchor = origin.closest<HTMLAnchorElement>("a.md-anchor-link");
-      if (anchor) {
-        const href = anchor.getAttribute("href") ?? "";
-        if (href.startsWith("#")) {
-          event.preventDefault();
-          scrollToAnchorInContainer(el, href);
-        }
-        return;
-      }
-
-      const btn = origin.closest<HTMLElement>("[data-open-doc]");
-      const spec = btn?.dataset.openDoc;
-      if (!spec) return;
-      const sep = spec.indexOf(":");
-      if (sep <= 0) return;
-      const tab = spec.slice(0, sep);
-      const id = spec.slice(sep + 1);
-      if (isActiveTab(tab) && id) {
-        onOpenDoc(tab, id, btn.dataset.openHash || undefined);
-      }
+      if (!origin || handleAnchorClick(event, origin, el)) return;
+      handleDocOpenClick(origin, onOpenDoc);
     };
     el.addEventListener("click", onClick);
     return () => el.removeEventListener("click", onClick);

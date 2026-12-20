@@ -47,6 +47,58 @@ function isDeliveryMode(value: string): value is DeliveryMode {
   );
 }
 
+function getBuiltinTaskDelivery(item: PromptItem, profile: Profile): DeliveryMode | null {
+  if (!profile.builtin) return null;
+  const spec = item.params.find((p) => p.name === "DELIVERY_MODE");
+  return spec && isDeliveryMode(spec.default) ? spec.default : null;
+}
+
+function resolveDeliverySetting(
+  item: PromptItem,
+  profile: Profile,
+  sessionOverrides: SessionOverrides,
+  paramValues: ParamValuesMap,
+): {
+  readonly deliveryMode: DeliveryMode;
+  readonly deliverySource: string;
+  readonly baselineDelivery: DeliveryMode;
+} {
+  const builtinTaskDelivery = getBuiltinTaskDelivery(item, profile);
+  const baselineDelivery = builtinTaskDelivery ?? profile.deliveryMode;
+
+  if (sessionOverrides.deliveryMode !== null) {
+    return {
+      deliveryMode: sessionOverrides.deliveryMode,
+      deliverySource: "session override",
+      baselineDelivery,
+    };
+  }
+
+  const hasTaskDeliverySpec = item.params.some((p) => p.name === "DELIVERY_MODE");
+  const savedTaskDelivery = paramValues[item.slug]?.DELIVERY_MODE;
+  if (hasTaskDeliverySpec && savedTaskDelivery !== undefined && isDeliveryMode(savedTaskDelivery)) {
+    return {
+      deliveryMode: savedTaskDelivery,
+      deliverySource: "task parameter",
+      baselineDelivery,
+    };
+  }
+
+  if (builtinTaskDelivery !== null && profile.deliveryMode === "ask-before-merge") {
+    return {
+      deliveryMode: builtinTaskDelivery,
+      deliverySource: "task default",
+      baselineDelivery,
+    };
+  }
+
+  return {
+    deliveryMode: profile.deliveryMode,
+    deliverySource: "profile default",
+    baselineDelivery,
+  };
+}
+
 export function resolveEffectiveSettings(
   item: PromptItem,
   profile: Profile,
@@ -62,36 +114,12 @@ export function resolveEffectiveSettings(
   const profileVocabs = profile.defaultVocabs ?? [];
   const vocabSlugs = sessionOverrides.vocabs ?? profileVocabs;
 
-  const taskDeliverySpec = item.params.find((p) => p.name === "DELIVERY_MODE");
-  const savedTaskDelivery = paramValues[item.slug]?.DELIVERY_MODE;
-
-  let deliveryMode: DeliveryMode = profile.deliveryMode;
-  let deliverySource = "profile default";
-
-  if (sessionOverrides.deliveryMode !== null) {
-    deliveryMode = sessionOverrides.deliveryMode;
-    deliverySource = "session override";
-  } else if (
-    taskDeliverySpec &&
-    savedTaskDelivery !== undefined &&
-    isDeliveryMode(savedTaskDelivery)
-  ) {
-    deliveryMode = savedTaskDelivery;
-    deliverySource = "task parameter";
-  } else if (
-    profile.builtin &&
-    taskDeliverySpec &&
-    isDeliveryMode(taskDeliverySpec.default) &&
-    profile.deliveryMode === "ask-before-merge"
-  ) {
-    deliveryMode = taskDeliverySpec.default;
-    deliverySource = "task default";
-  }
-
-  const baselineDelivery =
-    profile.builtin && taskDeliverySpec && isDeliveryMode(taskDeliverySpec.default)
-      ? taskDeliverySpec.default
-      : profile.deliveryMode;
+  const { deliveryMode, deliverySource, baselineDelivery } = resolveDeliverySetting(
+    item,
+    profile,
+    sessionOverrides,
+    paramValues,
+  );
 
   const explicitVocabsInTaskOnly =
     outputMode === "task-only" && sessionOverrides.vocabs !== null && vocabSlugs.length > 0;
@@ -177,9 +205,28 @@ function buildTaskOnlyPrompt(ctx: AssemblyContext): string {
   return body;
 }
 
+function appendCompactTaskSources(lines: string[], ctx: AssemblyContext, base: string): void {
+  const { item, effective, taskOverlay, availableOverlays, isOverrideSlot } = ctx;
+  if (item.kind === "workflow") {
+    lines.push(`- Workflow: ${base}/${item.primaryPath}`);
+    return;
+  }
+  if (item.kind !== "task" || item.isLocal) return;
+
+  const label = isOverrideSlot && effective.wrapperOn ? "Override" : "Task";
+  lines.push(`- ${label}: ${base}/${item.primaryPath}`);
+  if (taskOverlay) {
+    lines.push(`- Harness overlay: ${base}/tasks/${item.slug}/harnesses/${effective.harness}.md`);
+  } else if (effective.harness === "auto" && availableOverlays.length > 0) {
+    lines.push(
+      `- Task harness overlay (auto-detect): if running in [${availableOverlays.join(", ")}], also fetch ${base}/tasks/${item.slug}/harnesses/<runtime-slug>.md`,
+    );
+  }
+  for (const ref of item.references) lines.push(`- Reference: ${base}/${ref.path}`);
+}
+
 function appendCompactSources(lines: string[], ctx: AssemblyContext, base: string): void {
-  const { manifest, item, effective, adapterObj, taskOverlay, availableOverlays, isOverrideSlot } =
-    ctx;
+  const { manifest, effective, adapterObj } = ctx;
   if (effective.wrapperOn) {
     lines.push(`- Rules: ${base}/prompts/ROOT.md`, `- Prompts base: ${base}/prompts`);
   }
@@ -191,20 +238,7 @@ function appendCompactSources(lines: string[], ctx: AssemblyContext, base: strin
       `- Adapter (auto-detect): if running in one of [${slugs}], also fetch ${base}/adapters/<runtime-slug>.md`,
     );
   }
-  if (item.kind === "workflow") {
-    lines.push(`- Workflow: ${base}/${item.primaryPath}`);
-  } else if (item.kind === "task" && !item.isLocal) {
-    const label = isOverrideSlot && effective.wrapperOn ? "Override" : "Task";
-    lines.push(`- ${label}: ${base}/${item.primaryPath}`);
-    if (taskOverlay) {
-      lines.push(`- Harness overlay: ${base}/tasks/${item.slug}/harnesses/${effective.harness}.md`);
-    } else if (effective.harness === "auto" && availableOverlays.length > 0) {
-      lines.push(
-        `- Task harness overlay (auto-detect): if running in [${availableOverlays.join(", ")}], also fetch ${base}/tasks/${item.slug}/harnesses/<runtime-slug>.md`,
-      );
-    }
-    for (const ref of item.references) lines.push(`- Reference: ${base}/${ref.path}`);
-  }
+  appendCompactTaskSources(lines, ctx, base);
   for (const vocab of ctx.vocabDocs) {
     if (!vocab.isLocal && vocab.path) lines.push(`- Vocabulary: ${base}/${vocab.path}`);
   }

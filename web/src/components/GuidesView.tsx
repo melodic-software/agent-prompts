@@ -53,14 +53,14 @@ export function GuidesView(props: GuidesViewProps) {
   const blobBase = githubBlobUrl(manifest, refPin, "").replace(/\/$/, "");
   const containerRef = useRef<HTMLDivElement>(null);
 
-  useMarkdownNavigation(
+  useMarkdownNavigation({
     containerRef,
     onOpenDoc,
     pendingHash,
-    "guides",
-    selected?.slug,
+    currentTab: "guides",
+    currentDocId: selected?.slug,
     onConsumeHash,
-  );
+  });
 
   return (
     <div className="rules-grid" ref={containerRef}>

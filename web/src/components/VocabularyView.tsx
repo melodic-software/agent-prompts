@@ -72,39 +72,216 @@ function buildVocabCopyOutput(
   return buildVocabTermSnippet(docs);
 }
 
+function formatVocabActionSummary(
+  selectedCount: number,
+  estTokens: number,
+  activeVocab: VocabDoc | null,
+  allVocabsCount: number,
+): string {
+  if (selectedCount > 0) {
+    return `${selectedCount} selected · ~${estTokens.toLocaleString()} tokens`;
+  }
+  if (activeVocab) {
+    return `Viewing ${activeVocab.title} (${activeVocab.termCount} terms)`;
+  }
+  return `${allVocabsCount} atomic domain lists`;
+}
+
+function buildVocabCopyMessage(docs: readonly VocabDoc[], copyMode: VocabCopyMode): string {
+  const modeLabel = COPY_MODES.find(([m]) => m === copyMode)?.[1] ?? "Snippet";
+  if (docs.length === 1 && docs[0]) {
+    return `Copied "${docs[0].title}" (${modeLabel})`;
+  }
+  return `Copied ${docs.length} vocabulary lists (${modeLabel})`;
+}
+
+interface VocabActionBarProps {
+  readonly summaryText: string;
+  readonly copyMode: VocabCopyMode;
+  readonly copiedAction: boolean;
+  readonly selectedCount: number;
+  readonly actionDocs: readonly VocabDoc[];
+  readonly savingPreset: boolean;
+  readonly presetName: string;
+  readonly onCopyModeChange: (mode: VocabCopyMode) => void;
+  readonly onPrimaryCopy: () => void;
+  readonly onAttachToComposer: (slugs: readonly string[]) => void;
+  readonly onToggleSavePreset: () => void;
+  readonly onClearSelection: () => void;
+  readonly onPresetNameChange: (value: string) => void;
+  readonly onSavePresetSubmit: (event: React.FormEvent<HTMLFormElement>) => void;
+  readonly onCancelSavePreset: () => void;
+}
+
+function VocabActionBar(props: VocabActionBarProps) {
+  return (
+    <>
+      <div className="vocab-action-bar" data-testid="vocab-action-bar">
+        <div className="vocab-action-summary">
+          <strong className="tabular">{props.summaryText}</strong>
+        </div>
+
+        <div className="vocab-action-controls">
+          <fieldset className="segmented" aria-label="Vocabulary copy mode">
+            {COPY_MODES.map(([mode, label]) => (
+              <button
+                key={mode}
+                type="button"
+                aria-pressed={props.copyMode === mode}
+                onClick={() => props.onCopyModeChange(mode)}
+              >
+                {label}
+              </button>
+            ))}
+          </fieldset>
+
+          <button
+            type="button"
+            className="btn btn-primary btn-sm"
+            data-testid="vocab-copy-btn"
+            onClick={props.onPrimaryCopy}
+          >
+            <Icon name={props.copiedAction ? "check" : "copy"} small />
+            {props.copiedAction ? "Copied" : "Copy"}
+          </button>
+
+          <button
+            type="button"
+            className="btn btn-secondary btn-sm"
+            data-testid="vocab-attach-btn"
+            disabled={props.actionDocs.length === 0}
+            onClick={() => props.onAttachToComposer(props.actionDocs.map((d) => d.slug))}
+          >
+            Attach to Composer
+          </button>
+
+          {props.selectedCount > 0 ? (
+            <>
+              <button
+                type="button"
+                className="btn btn-secondary btn-sm"
+                onClick={props.onToggleSavePreset}
+              >
+                Save preset
+              </button>
+              <button
+                type="button"
+                className="btn btn-quiet btn-sm"
+                onClick={props.onClearSelection}
+              >
+                Clear
+              </button>
+            </>
+          ) : null}
+        </div>
+      </div>
+
+      {props.savingPreset && props.selectedCount > 0 ? (
+        <form className="vocab-save-preset-bar" onSubmit={props.onSavePresetSubmit}>
+          <input
+            type="text"
+            required
+            aria-label="Preset name"
+            className="input"
+            placeholder="Preset name (e.g., Payments & Security)"
+            value={props.presetName}
+            onChange={(e) => props.onPresetNameChange(e.target.value)}
+          />
+          <button type="submit" className="btn btn-primary btn-sm">
+            Save ({props.selectedCount})
+          </button>
+          <button type="button" className="btn btn-quiet btn-sm" onClick={props.onCancelSavePreset}>
+            Cancel
+          </button>
+        </form>
+      ) : null}
+    </>
+  );
+}
+
+interface VocabDocHeaderProps {
+  readonly title: string;
+  readonly path: string;
+  readonly lines: number;
+  readonly isIndexActive: boolean;
+  readonly activeVocab: VocabDoc | null;
+  readonly renderView: RenderView;
+  readonly rawBase: string;
+  readonly onEditLocalVocab: (doc: VocabDoc) => void;
+  readonly onRenderViewChange: (mode: RenderView) => void;
+  readonly onCopyText: (text: string, toastMessage?: string) => Promise<void>;
+}
+
+function VocabDocHeader(props: VocabDocHeaderProps) {
+  const { activeVocab } = props;
+  return (
+    <div className="composer-head">
+      <div className="composer-title-block">
+        <h1 className="page-h1" data-testid="vocab-doc-title">
+          {props.title}
+        </h1>
+        {activeVocab?.summary ? (
+          <p className="page-sub" style={{ marginTop: 0 }}>
+            {activeVocab.summary}
+          </p>
+        ) : null}
+        <div className="composer-meta-line">
+          <span className="tag">{props.isIndexActive ? "Index" : activeVocab?.cluster}</span>
+          {activeVocab?.isLocal ? (
+            <span className="tag tag-warn">Local only</span>
+          ) : (
+            <span className="input-mono">{props.path}</span>
+          )}
+          {activeVocab ? <span className="tabular">{activeVocab.termCount} terms</span> : null}
+          <span className="tabular">{props.lines} lines</span>
+        </div>
+      </div>
+
+      <div className="composer-actions">
+        {activeVocab?.isLocal ? (
+          <button
+            type="button"
+            className="btn btn-secondary btn-sm"
+            onClick={() => props.onEditLocalVocab(activeVocab)}
+          >
+            Edit
+          </button>
+        ) : null}
+        <fieldset className="segmented" aria-label="Markdown display mode">
+          <button
+            type="button"
+            aria-pressed={props.renderView === "rendered"}
+            onClick={() => props.onRenderViewChange("rendered")}
+          >
+            Rendered
+          </button>
+          <button
+            type="button"
+            aria-pressed={props.renderView === "raw"}
+            onClick={() => props.onRenderViewChange("raw")}
+          >
+            Raw
+          </button>
+        </fieldset>
+        {props.path ? (
+          <button
+            type="button"
+            className="btn btn-secondary btn-sm"
+            onClick={() =>
+              void props.onCopyText(`${props.rawBase}/${props.path}`, "Copied raw GitHub URL")
+            }
+          >
+            <Icon name="link" small /> Copy URL
+          </button>
+        ) : null}
+      </div>
+    </div>
+  );
+}
+
 export function VocabularyView(props: VocabularyViewProps) {
-  const {
-    manifest,
-    allVocabs,
-    allPresets,
-    selectedVocabIds,
-    selectedVocabSet,
-    selectedVocabs,
-    activeVocabId,
-    search,
-    cluster,
-    copyMode,
-    renderView,
-    refPin,
-    docsByPath,
-    pendingHash,
-    onConsumeHash,
-    onSearchChange,
-    onClusterChange,
-    onCopyModeChange,
-    onSelectActiveDoc,
-    onToggleSelect,
-    onClearSelection,
-    onApplyPreset,
-    onSaveCustomPreset,
-    onDeleteCustomPreset,
-    onAttachToComposer,
-    onNewLocalVocab,
-    onEditLocalVocab,
-    onRenderViewChange,
-    onCopyText,
-    onOpenDoc,
-  } = props;
+  const { manifest, allVocabs, selectedVocabSet, selectedVocabs, activeVocabId, search, cluster } =
+    props;
 
   const [savingPreset, setSavingPreset] = useState(false);
   const [presetName, setPresetName] = useState("");
@@ -132,25 +309,31 @@ export function VocabularyView(props: VocabularyViewProps) {
       filtered[0] ??
       null);
   const currentDocId = isIndexActive ? "__index__" : (activeVocab?.slug ?? "__index__");
-  const activeTitle = isIndexActive ? manifest.vocabularyIndex.title : (activeVocab?.title ?? "");
-  const activePath = isIndexActive ? manifest.vocabularyIndex.path : (activeVocab?.path ?? "");
-  const activeContent = isIndexActive
-    ? manifest.vocabularyIndex.content
-    : (activeVocab?.content ?? "");
+  const activeDoc = isIndexActive ? manifest.vocabularyIndex : activeVocab;
+  const activeTitle = activeDoc?.title ?? "";
+  const activePath = activeDoc?.path ?? "";
+  const activeContent = activeDoc?.content ?? "";
+  const activeLines = activeDoc?.lines ?? 0;
 
   const actionDocs = selectedVocabs.length > 0 ? selectedVocabs : activeVocab ? [activeVocab] : [];
   const estTokens = useMemo(() => estimateVocabTokens(selectedVocabs), [selectedVocabs]);
-  const rawBase = rawBaseUrl(manifest, refPin);
-  const blobBase = githubBlobUrl(manifest, refPin, "").replace(/\/$/, "");
-
-  useMarkdownNavigation(
-    containerRef,
-    onOpenDoc,
-    pendingHash,
-    "vocabulary",
-    currentDocId,
-    onConsumeHash,
+  const rawBase = rawBaseUrl(manifest, props.refPin);
+  const blobBase = githubBlobUrl(manifest, props.refPin, "").replace(/\/$/, "");
+  const summaryText = formatVocabActionSummary(
+    selectedVocabs.length,
+    estTokens,
+    activeVocab,
+    allVocabs.length,
   );
+
+  useMarkdownNavigation({
+    containerRef,
+    onOpenDoc: props.onOpenDoc,
+    pendingHash: props.pendingHash,
+    currentTab: "vocabulary",
+    currentDocId,
+    onConsumeHash: props.onConsumeHash,
+  });
 
   function triggerCopiedFeedback() {
     setCopiedAction(true);
@@ -159,25 +342,21 @@ export function VocabularyView(props: VocabularyViewProps) {
   }
 
   function handlePrimaryCopy() {
-    if (actionDocs.length === 0) {
-      void onCopyText(manifest.vocabularyIndex.content, "Copied Vocabulary Index").then(
-        triggerCopiedFeedback,
-      );
-      return;
-    }
-    const text = buildVocabCopyOutput(actionDocs, copyMode, rawBase);
-    const modeLabel = COPY_MODES.find(([m]) => m === copyMode)?.[1] ?? "Snippet";
+    const text =
+      actionDocs.length === 0
+        ? manifest.vocabularyIndex.content
+        : buildVocabCopyOutput(actionDocs, props.copyMode, rawBase);
     const msg =
-      actionDocs.length === 1 && actionDocs[0]
-        ? `Copied "${actionDocs[0].title}" (${modeLabel})`
-        : `Copied ${actionDocs.length} vocabulary lists (${modeLabel})`;
-    void onCopyText(text, msg).then(triggerCopiedFeedback);
+      actionDocs.length === 0
+        ? "Copied Vocabulary Index"
+        : buildVocabCopyMessage(actionDocs, props.copyMode);
+    void props.onCopyText(text, msg).then(triggerCopiedFeedback);
   }
 
   function handleSavePresetSubmit(event: React.FormEvent<HTMLFormElement>) {
     event.preventDefault();
-    if (!presetName.trim() || selectedVocabIds.length === 0) return;
-    onSaveCustomPreset(presetName, selectedVocabIds);
+    if (!presetName.trim() || props.selectedVocabIds.length === 0) return;
+    props.onSaveCustomPreset(presetName, props.selectedVocabIds);
     setPresetName("");
     setSavingPreset(false);
   }
@@ -189,189 +368,66 @@ export function VocabularyView(props: VocabularyViewProps) {
         localCount={localCount}
         selectedCount={selectedVocabs.length}
         clusters={clusters}
-        allPresets={allPresets}
+        allPresets={props.allPresets}
         filtered={filtered}
         selectedVocabSet={selectedVocabSet}
         isIndexActive={isIndexActive}
         activeVocabSlug={activeVocab?.slug ?? null}
         search={search}
         cluster={cluster}
-        onSearchChange={onSearchChange}
-        onClusterChange={onClusterChange}
-        onSelectActiveDoc={onSelectActiveDoc}
-        onToggleSelect={onToggleSelect}
-        onApplyPreset={onApplyPreset}
-        onDeleteCustomPreset={onDeleteCustomPreset}
-        onNewLocalVocab={onNewLocalVocab}
+        onSearchChange={props.onSearchChange}
+        onClusterChange={props.onClusterChange}
+        onSelectActiveDoc={props.onSelectActiveDoc}
+        onToggleSelect={props.onToggleSelect}
+        onApplyPreset={props.onApplyPreset}
+        onDeleteCustomPreset={props.onDeleteCustomPreset}
+        onNewLocalVocab={props.onNewLocalVocab}
       />
 
       <section className="composer-surface vocab-surface" aria-label="Vocabulary workspace">
-        <div className="vocab-action-bar" data-testid="vocab-action-bar">
-          <div className="vocab-action-summary">
-            <strong className="tabular">
-              {selectedVocabs.length > 0
-                ? `${selectedVocabs.length} selected · ~${estTokens.toLocaleString()} tokens`
-                : activeVocab
-                  ? `Viewing ${activeVocab.title} (${activeVocab.termCount} terms)`
-                  : `${allVocabs.length} atomic domain lists`}
-            </strong>
-          </div>
+        <VocabActionBar
+          summaryText={summaryText}
+          copyMode={props.copyMode}
+          copiedAction={copiedAction}
+          selectedCount={selectedVocabs.length}
+          actionDocs={actionDocs}
+          savingPreset={savingPreset}
+          presetName={presetName}
+          onCopyModeChange={props.onCopyModeChange}
+          onPrimaryCopy={handlePrimaryCopy}
+          onAttachToComposer={props.onAttachToComposer}
+          onToggleSavePreset={() => setSavingPreset((v) => !v)}
+          onClearSelection={() => {
+            props.onClearSelection();
+            setSavingPreset(false);
+          }}
+          onPresetNameChange={setPresetName}
+          onSavePresetSubmit={handleSavePresetSubmit}
+          onCancelSavePreset={() => setSavingPreset(false)}
+        />
 
-          <div className="vocab-action-controls">
-            <fieldset className="segmented" aria-label="Vocabulary copy mode">
-              {COPY_MODES.map(([mode, label]) => (
-                <button
-                  key={mode}
-                  type="button"
-                  aria-pressed={copyMode === mode}
-                  onClick={() => onCopyModeChange(mode)}
-                >
-                  {label}
-                </button>
-              ))}
-            </fieldset>
-
-            <button
-              type="button"
-              className="btn btn-primary btn-sm"
-              data-testid="vocab-copy-btn"
-              onClick={handlePrimaryCopy}
-            >
-              <Icon name={copiedAction ? "check" : "copy"} small />
-              {copiedAction ? "Copied" : "Copy"}
-            </button>
-
-            <button
-              type="button"
-              className="btn btn-secondary btn-sm"
-              data-testid="vocab-attach-btn"
-              disabled={actionDocs.length === 0}
-              onClick={() => onAttachToComposer(actionDocs.map((d) => d.slug))}
-            >
-              Attach to Composer
-            </button>
-
-            {selectedVocabs.length > 0 ? (
-              <>
-                <button
-                  type="button"
-                  className="btn btn-secondary btn-sm"
-                  onClick={() => setSavingPreset((v) => !v)}
-                >
-                  Save preset
-                </button>
-                <button
-                  type="button"
-                  className="btn btn-quiet btn-sm"
-                  onClick={() => {
-                    onClearSelection();
-                    setSavingPreset(false);
-                  }}
-                >
-                  Clear
-                </button>
-              </>
-            ) : null}
-          </div>
-        </div>
-
-        {savingPreset && selectedVocabs.length > 0 ? (
-          <form className="vocab-save-preset-bar" onSubmit={handleSavePresetSubmit}>
-            <input
-              type="text"
-              required
-              aria-label="Preset name"
-              className="input"
-              placeholder="Preset name (e.g., Payments & Security)"
-              value={presetName}
-              onChange={(e) => setPresetName(e.target.value)}
-            />
-            <button type="submit" className="btn btn-primary btn-sm">
-              Save ({selectedVocabs.length})
-            </button>
-            <button
-              type="button"
-              className="btn btn-quiet btn-sm"
-              onClick={() => setSavingPreset(false)}
-            >
-              Cancel
-            </button>
-          </form>
-        ) : null}
-
-        <div className="composer-head">
-          <div className="composer-title-block">
-            <h1 className="page-h1" data-testid="vocab-doc-title">
-              {activeTitle}
-            </h1>
-            {activeVocab?.summary ? (
-              <p className="page-sub" style={{ marginTop: 0 }}>
-                {activeVocab.summary}
-              </p>
-            ) : null}
-            <div className="composer-meta-line">
-              <span className="tag">{isIndexActive ? "Index" : activeVocab?.cluster}</span>
-              {activeVocab?.isLocal ? (
-                <span className="tag tag-warn">Local only</span>
-              ) : (
-                <span className="input-mono">{activePath}</span>
-              )}
-              {activeVocab ? <span className="tabular">{activeVocab.termCount} terms</span> : null}
-              <span className="tabular">
-                {isIndexActive
-                  ? `${manifest.vocabularyIndex.lines} lines`
-                  : `${activeVocab?.lines ?? 0} lines`}
-              </span>
-            </div>
-          </div>
-
-          <div className="composer-actions">
-            {activeVocab?.isLocal ? (
-              <button
-                type="button"
-                className="btn btn-secondary btn-sm"
-                onClick={() => onEditLocalVocab(activeVocab)}
-              >
-                Edit
-              </button>
-            ) : null}
-            <fieldset className="segmented" aria-label="Markdown display mode">
-              <button
-                type="button"
-                aria-pressed={renderView === "rendered"}
-                onClick={() => onRenderViewChange("rendered")}
-              >
-                Rendered
-              </button>
-              <button
-                type="button"
-                aria-pressed={renderView === "raw"}
-                onClick={() => onRenderViewChange("raw")}
-              >
-                Raw
-              </button>
-            </fieldset>
-            {activePath ? (
-              <button
-                type="button"
-                className="btn btn-secondary btn-sm"
-                onClick={() => void onCopyText(`${rawBase}/${activePath}`, "Copied raw GitHub URL")}
-              >
-                <Icon name="link" small /> Copy URL
-              </button>
-            ) : null}
-          </div>
-        </div>
+        <VocabDocHeader
+          title={activeTitle}
+          path={activePath}
+          lines={activeLines}
+          isIndexActive={isIndexActive}
+          activeVocab={activeVocab}
+          renderView={props.renderView}
+          rawBase={rawBase}
+          onEditLocalVocab={props.onEditLocalVocab}
+          onRenderViewChange={props.onRenderViewChange}
+          onCopyText={props.onCopyText}
+        />
 
         <div
           className="doc-viewport"
           style={{ maxHeight: "calc(100dvh - 300px)" }}
           data-testid="vocab-doc-viewport"
         >
-          {renderView === "rendered" ? (
+          {props.renderView === "rendered" ? (
             <MarkdownView
               content={activeContent}
-              docsByPath={docsByPath}
+              docsByPath={props.docsByPath}
               currentDocPath={activePath || undefined}
               blobBase={blobBase}
             />

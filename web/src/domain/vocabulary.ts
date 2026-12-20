@@ -1,6 +1,6 @@
 import type { VocabDoc } from "./types.ts";
 
-export const VOCAB_INLINE_FRAMING =
+const VOCAB_INLINE_FRAMING =
   "Apply these domain terms as precision hooks—not checklists: align with existing brownfield systems and local glossaries first, apply proactively on greenfield work, and challenge established patterns when evidence proves a better alternative outweighs migration cost.";
 
 const DIAGNOSTIC_PROMPT_LEAD =
@@ -86,6 +86,27 @@ export function buildVocabCompactUrls(docs: readonly VocabDoc[], baseUrl: string
   return parts.join("\n\n").trim();
 }
 
+function matchesVocabCluster(
+  doc: VocabDoc,
+  cluster: string,
+  selectedIds: ReadonlySet<string>,
+  onlyLocal: boolean,
+): boolean {
+  if (onlyLocal && !doc.isLocal) return false;
+  if (cluster === "Local") return Boolean(doc.isLocal);
+  if (cluster === "Selected") return selectedIds.has(doc.slug) || selectedIds.has(doc.id);
+  if (cluster === "All") return true;
+  return doc.cluster === cluster;
+}
+
+function matchesVocabTerms(doc: VocabDoc, terms: readonly string[]): boolean {
+  if (terms.length === 0) return true;
+  const haystack = [doc.title, doc.slug, doc.cluster, doc.summary, ...doc.headings, doc.content]
+    .join(" ")
+    .toLowerCase();
+  return terms.every((word) => haystack.includes(word));
+}
+
 export function filterVocabDocs(
   docs: readonly VocabDoc[],
   query: string,
@@ -94,24 +115,10 @@ export function filterVocabDocs(
   onlyLocal = false,
 ): VocabDoc[] {
   const terms = query.trim().toLowerCase().split(/\s+/).filter(Boolean);
-
-  return docs.filter((doc) => {
-    if (onlyLocal && !doc.isLocal) return false;
-    if (cluster === "Local" && !doc.isLocal) return false;
-    if (cluster === "Selected" && !selectedIds.has(doc.slug) && !selectedIds.has(doc.id)) {
-      return false;
-    }
-    if (cluster !== "All" && cluster !== "Selected" && cluster !== "Local") {
-      if (doc.cluster !== cluster) return false;
-    }
-    if (terms.length > 0) {
-      const haystack = [doc.title, doc.slug, doc.cluster, doc.summary, ...doc.headings, doc.content]
-        .join(" ")
-        .toLowerCase();
-      if (!terms.every((word) => haystack.includes(word))) return false;
-    }
-    return true;
-  });
+  return docs.filter(
+    (doc) =>
+      matchesVocabCluster(doc, cluster, selectedIds, onlyLocal) && matchesVocabTerms(doc, terms),
+  );
 }
 
 export function estimateVocabTokens(docs: readonly VocabDoc[]): number {
@@ -141,6 +148,20 @@ export function resolveVocabDocs(
   return resolved;
 }
 
+function countUtf8Bytes(text: string): number {
+  let bytes = 0;
+  for (let i = 0; i < text.length; i++) {
+    const code = text.charCodeAt(i);
+    if (code < 0x80) bytes += 1;
+    else if (code < 0x800) bytes += 2;
+    else if (code >= 0xd800 && code <= 0xdbff) {
+      bytes += 4;
+      i += 1;
+    } else bytes += 3;
+  }
+  return bytes;
+}
+
 export function extractVocabMetadata(content: string): {
   readonly headings: readonly string[];
   readonly termCount: number;
@@ -162,16 +183,10 @@ export function extractVocabMetadata(content: string): {
     }
   }
 
-  let bytes = 0;
-  for (let i = 0; i < normalized.length; i++) {
-    const code = normalized.charCodeAt(i);
-    if (code < 0x80) bytes += 1;
-    else if (code < 0x800) bytes += 2;
-    else if (code >= 0xd800 && code <= 0xdbff) {
-      bytes += 4;
-      i += 1;
-    } else bytes += 3;
-  }
-
-  return { headings, termCount, lines: splitLines.length, bytes };
+  return {
+    headings,
+    termCount,
+    lines: splitLines.length,
+    bytes: countUtf8Bytes(normalized),
+  };
 }

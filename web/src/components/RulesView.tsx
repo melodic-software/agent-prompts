@@ -56,7 +56,14 @@ export function RulesView(props: RulesViewProps) {
   const blobBase = githubBlobUrl(manifest, refPin, "").replace(/\/$/, "");
   const viewportRef = useRef<HTMLDivElement>(null);
 
-  useMarkdownNavigation(viewportRef, onOpenDoc, pendingHash, "rules", selected?.id, onConsumeHash);
+  useMarkdownNavigation({
+    containerRef: viewportRef,
+    onOpenDoc,
+    pendingHash,
+    currentTab: "rules",
+    currentDocId: selected?.id,
+    onConsumeHash,
+  });
 
   return (
     <div className="rules-grid" ref={viewportRef}>
