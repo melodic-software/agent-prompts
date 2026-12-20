@@ -217,10 +217,6 @@ button:disabled {
   .nav-tab[aria-current="page"]::after {
     display: none;
   }
-
-  .hide-mobile {
-    display: none;
-  }
 }
 
 .segmented {
@@ -633,4 +629,10 @@ main {
 .tag-warn {
   background: var(--warn-soft);
   color: var(--warn);
+}
+
+@media (max-width: 780px) {
+  :root .hide-mobile {
+    display: none;
+  }
 }

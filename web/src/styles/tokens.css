@@ -1,4 +1,4 @@
-[hidden] {
+:root [hidden][hidden] {
   display: none;
 }
 
@@ -87,9 +87,9 @@ html[data-theme="dark"] {
   box-sizing: border-box;
 }
 
-html.no-transitions *,
-html.no-transitions *::before,
-html.no-transitions *::after {
+:root.no-transitions *,
+:root.no-transitions *::before,
+:root.no-transitions *::after {
   transition: none;
 }
 
