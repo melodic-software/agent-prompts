@@ -5,6 +5,7 @@ import "./styles/tokens.css";
 import "./styles/base.css";
 import "./styles/views.css";
 import "./styles/markdown.css";
+import "./styles/vocabulary.css";
 
 import { App } from "./App.tsx";
 

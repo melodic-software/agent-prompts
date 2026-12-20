@@ -25,7 +25,7 @@ describe("markdown rendering", () => {
     assert.match(html, /href="https:\/\/example\.com"/);
   });
 
-  test("renders tables inside scrollable wrapper and converts relative .md links to rule buttons", () => {
+  test("renders tables inside scrollable wrapper and converts relative .md links to doc buttons", () => {
     const rootDoc = manifest.rulesDocs.find((d) => d.id === "prompts/ROOT.md");
     assert.ok(rootDoc);
     const html = renderMarkdownHtml(
@@ -35,7 +35,7 @@ describe("markdown rendering", () => {
     );
 
     assert.match(html, /<div class="md-table-wrap"><table>/);
-    assert.match(html, /data-open-rule="prompts\/references\/verification-and-quality\.md"/);
+    assert.match(html, /data-open-doc="rules:prompts\/references\/verification-and-quality\.md"/);
   });
 
   test("formats inline backticks safely without allowing raw HTML", () => {

@@ -165,12 +165,18 @@
   border-bottom: var(--hairline) solid var(--border);
   border-right: var(--hairline) solid var(--border);
   vertical-align: top;
-  word-break: break-word;
+  word-break: normal;
+  overflow-wrap: normal;
 }
 
 .md-view th {
   background: var(--surface-subtle);
   font-weight: 600;
+}
+
+.md-view th:first-child,
+.md-view td:first-child {
+  min-width: 140px;
 }
 
 .md-view th:last-child,

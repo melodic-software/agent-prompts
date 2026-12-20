@@ -1,20 +1,23 @@
 import { useEffect, useRef, useState } from "react";
 
-import type { Profile, ThemeMode } from "../domain/types.ts";
+import type { ActiveTab, Profile, ThemeMode, VocabDoc } from "../domain/types.ts";
+import { resolveVocabDocs } from "../domain/vocabulary.ts";
 import { Icon } from "./Icons.tsx";
 
 interface HeaderProps {
-  readonly nav: "prompts" | "rules";
+  readonly nav: ActiveTab;
+  readonly hasGuides: boolean;
   readonly modKey: string;
   readonly themeMode: ThemeMode;
   readonly profiles: readonly Profile[];
   readonly activeProfile: Profile;
+  readonly allVocabs: readonly VocabDoc[];
   readonly overridesOn: boolean;
   readonly optInOrgAvailable: boolean;
   readonly optInOrgLabel: string;
   readonly orgOptInEnabled: boolean;
   readonly onGoHome: () => void;
-  readonly onSelectNav: (nav: "prompts" | "rules") => void;
+  readonly onSelectNav: (nav: ActiveTab) => void;
   readonly onOpenPicker: () => void;
   readonly onSelectProfile: (profileId: string) => void;
   readonly onToggleOverrides: () => void;
@@ -24,13 +27,22 @@ interface HeaderProps {
   readonly onOpenShortcuts: () => void;
 }
 
+const NAV_TABS: readonly (readonly [ActiveTab, string])[] = [
+  ["prompts", "Prompts"],
+  ["rules", "Rules"],
+  ["vocabulary", "Vocabulary"],
+  ["guides", "Guides"],
+];
+
 export function Header(props: HeaderProps) {
   const {
     nav,
+    hasGuides,
     modKey,
     themeMode,
     profiles,
     activeProfile,
+    allVocabs,
     overridesOn,
     optInOrgAvailable,
     optInOrgLabel,
@@ -75,6 +87,8 @@ export function Header(props: HeaderProps) {
       : overridesOn
         ? activeProfile.name
         : `${activeProfile.name} (off)`;
+  const visibleTabs = hasGuides ? NAV_TABS : NAV_TABS.filter(([tab]) => tab !== "guides");
+  const defaultVocabCount = resolveVocabDocs(allVocabs, activeProfile.defaultVocabs ?? []).length;
 
   return (
     <header className="app-header">
@@ -91,22 +105,18 @@ export function Header(props: HeaderProps) {
           </button>
 
           <nav className="top-nav" aria-label="Primary navigation">
-            <button
-              type="button"
-              className="nav-tab"
-              aria-current={nav === "prompts" ? "page" : undefined}
-              onClick={() => onSelectNav("prompts")}
-            >
-              Prompts
-            </button>
-            <button
-              type="button"
-              className="nav-tab"
-              aria-current={nav === "rules" ? "page" : undefined}
-              onClick={() => onSelectNav("rules")}
-            >
-              Rules
-            </button>
+            {visibleTabs.map(([tabId, label]) => (
+              <button
+                key={tabId}
+                type="button"
+                className="nav-tab"
+                data-testid={`nav-tab-${tabId}`}
+                aria-current={nav === tabId ? "page" : undefined}
+                onClick={() => onSelectNav(tabId)}
+              >
+                {label}
+              </button>
+            ))}
           </nav>
         </div>
 
@@ -246,6 +256,7 @@ export function Header(props: HeaderProps) {
                 >
                   Defaults: {activeProfile.deliveryMode} · {activeProfile.contextLoading} ·{" "}
                   {activeProfile.harness} · {activeProfile.outputMode}
+                  {defaultVocabCount > 0 ? ` · ${defaultVocabCount} vocab` : ""}
                 </div>
               </div>
             </div>

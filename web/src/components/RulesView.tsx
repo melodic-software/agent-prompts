@@ -1,10 +1,18 @@
-import { useEffect, useRef } from "react";
+import { useRef } from "react";
 
 import { filterRulesDocs } from "../domain/filter.ts";
 import { githubBlobUrl, rawBaseUrl } from "../domain/sources.ts";
-import type { Manifest, RefPin, RenderView, RuleBindAction } from "../domain/types.ts";
+import type {
+  ActiveTab,
+  DocLinkTarget,
+  Manifest,
+  RefPin,
+  RenderView,
+  RuleBindAction,
+} from "../domain/types.ts";
+import type { PendingDocHash } from "../state/useAppState.ts";
 import { Icon } from "./Icons.tsx";
-import { MarkdownView } from "./MarkdownContent.tsx";
+import { MarkdownView, useMarkdownNavigation } from "./MarkdownContent.tsx";
 
 interface RulesViewProps {
   readonly manifest: Manifest;
@@ -12,11 +20,15 @@ interface RulesViewProps {
   readonly search: string;
   readonly renderView: RenderView;
   readonly refPin: RefPin;
+  readonly docsByPath: ReadonlyMap<string, DocLinkTarget>;
+  readonly pendingHash: PendingDocHash | null;
+  readonly onConsumeHash: () => void;
   readonly onSearchChange: (value: string) => void;
   readonly onSelectRule: (ruleId: string) => void;
   readonly onRenderViewChange: (mode: RenderView) => void;
   readonly onBindAction: (action: RuleBindAction) => void;
   readonly onCopyText: (text: string, toastMessage?: string) => Promise<void>;
+  readonly onOpenDoc: (tab: ActiveTab, id: string, hash?: string) => void;
 }
 
 export function RulesView(props: RulesViewProps) {
@@ -26,11 +38,15 @@ export function RulesView(props: RulesViewProps) {
     search,
     renderView,
     refPin,
+    docsByPath,
+    pendingHash,
+    onConsumeHash,
     onSearchChange,
     onSelectRule,
     onRenderViewChange,
     onBindAction,
     onCopyText,
+    onOpenDoc,
   } = props;
 
   const filtered = filterRulesDocs(manifest.rulesDocs, search);
@@ -40,17 +56,7 @@ export function RulesView(props: RulesViewProps) {
   const blobBase = githubBlobUrl(manifest, refPin, "").replace(/\/$/, "");
   const viewportRef = useRef<HTMLDivElement>(null);
 
-  useEffect(() => {
-    const el = viewportRef.current;
-    if (!el) return;
-    const onClick = (event: MouseEvent) => {
-      const btn = (event.target as HTMLElement).closest<HTMLElement>("[data-open-rule]");
-      const ruleId = btn?.dataset.openRule;
-      if (ruleId) onSelectRule(ruleId);
-    };
-    el.addEventListener("click", onClick);
-    return () => el.removeEventListener("click", onClick);
-  }, [onSelectRule]);
+  useMarkdownNavigation(viewportRef, onOpenDoc, pendingHash, "rules", selected?.id, onConsumeHash);
 
   return (
     <div className="rules-grid" ref={viewportRef}>
@@ -194,7 +200,8 @@ export function RulesView(props: RulesViewProps) {
             {renderView === "rendered" ? (
               <MarkdownView
                 content={selected.content}
-                rulesDocs={manifest.rulesDocs}
+                docsByPath={docsByPath}
+                currentDocPath={selected.path}
                 blobBase={blobBase}
               />
             ) : (

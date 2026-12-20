@@ -134,19 +134,57 @@ describe("web architecture invariants", () => {
     );
   });
 
-  test("generated manifest covers every prompts/vocabulary/*.md file 1:1", () => {
-    const vocabPaths = fs
+  test("generated manifest covers every atomic prompts/vocabulary/*.md file, presets, and guides 1:1", () => {
+    const vocabFiles = fs
       .readdirSync(path.join(repoDir, "prompts", "vocabulary"), { withFileTypes: true })
-      .filter((d) => d.isFile() && d.name.endsWith(".md"))
+      .filter((d) => d.isFile() && d.name.endsWith(".md") && d.name !== "README.md")
       .map((d) => `prompts/vocabulary/${d.name}`)
       .sort((a, b) => a.localeCompare(b));
 
-    const manifestVocabPaths = manifest.rulesDocs
-      .filter((doc) => doc.group === "Vocabulary")
+    assert.equal(
+      manifest.rulesDocs.filter((doc) => doc.group === "Vocabulary").length,
+      0,
+      "Vocabulary files must live in manifest.vocabularies, not manifest.rulesDocs",
+    );
+    assert.equal(manifest.vocabularyIndex?.path, "prompts/vocabulary/README.md");
+
+    const manifestVocabPaths = manifest.vocabularies
       .map((doc) => doc.path)
       .sort((a, b) => a.localeCompare(b));
+    assert.equal(vocabFiles.length, 83);
+    assert.deepEqual(manifestVocabPaths, vocabFiles);
 
-    assert.ok(vocabPaths.length > 0);
-    assert.deepEqual(manifestVocabPaths, vocabPaths);
+    for (const vocab of manifest.vocabularies) {
+      assert.doesNotMatch(
+        vocab.slug,
+        /(^|-)and(-|$)|(^|-)or(-|$)/,
+        `Vocabulary slug "${vocab.slug}" must stay single-concern (no compound and/or)`,
+      );
+      assert.ok(vocab.termCount > 0, `${vocab.slug} must have parsed terms`);
+    }
+
+    assert.equal(manifest.vocabPresets.length, 9);
+    const vocabSlugSet = new Set(manifest.vocabularies.map((v) => v.slug));
+    for (const preset of manifest.vocabPresets) {
+      assert.ok(preset.slugs.length > 0, `Preset ${preset.id} must include slugs`);
+      for (const slug of preset.slugs) {
+        assert.ok(
+          vocabSlugSet.has(slug),
+          `Preset "${preset.name}" references unknown vocabulary slug "${slug}"`,
+        );
+      }
+    }
+
+    const guideFiles = fs
+      .readdirSync(path.join(repoDir, "guides"), { withFileTypes: true })
+      .filter((d) => d.isFile() && d.name.endsWith(".md") && d.name !== "README.md")
+      .map((d) => `guides/${d.name}`)
+      .sort((a, b) => a.localeCompare(b));
+    const manifestGuidePaths = manifest.guides
+      .map((g) => g.path)
+      .sort((a, b) => a.localeCompare(b));
+
+    assert.ok(guideFiles.length >= 1, "Expected at least one operator guide under guides/");
+    assert.deepEqual(manifestGuidePaths, guideFiles);
   });
 });

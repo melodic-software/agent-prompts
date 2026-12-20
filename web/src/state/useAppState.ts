@@ -5,8 +5,10 @@ import {
   EMPTY_SESSION_OVERRIDES,
   resolveEffectiveSettings,
 } from "../domain/assemble.ts";
+import { buildDocsByPath } from "../domain/markdown.ts";
 import { createGeneralSessionItem } from "../domain/sources.ts";
 import type {
+  ActiveTab,
   Manifest,
   ParamValuesMap,
   Profile,
@@ -17,32 +19,42 @@ import type {
   SortMode,
   ThemeMode,
 } from "../domain/types.ts";
+import { resolveVocabDocs } from "../domain/vocabulary.ts";
 import { buildLocalPromptItem, exportBackupJson, readBackupJsonFile } from "./backup.ts";
 import {
   applyDocumentTheme,
   copyToClipboard,
-  createOptInOrgProfile,
-  fetchRemoteOverrides,
-  getOptInOrgProfileName,
-  getOptInOrgProfileUrl,
   loadPersistedState,
   loadThemeMode,
   savePersistedState,
   saveThemeMode,
 } from "./storage.ts";
+import { useProfilesState } from "./useProfilesState.ts";
 import { useToast } from "./useToast.ts";
+import { useVocabularyState } from "./useVocabularyState.ts";
 
-const OPT_IN_ORG_URL = getOptInOrgProfileUrl();
-const OPT_IN_ORG_NAME = getOptInOrgProfileName();
 const FIELD_TAGS = new Set(["INPUT", "TEXTAREA", "SELECT"]);
-const SEARCH_INPUT_IDS = ["catalogSearch", "railSearch", "rulesSearch"];
+const SEARCH_INPUT_IDS = [
+  "catalogSearch",
+  "railSearch",
+  "rulesSearch",
+  "vocabSearch",
+  "guidesSearch",
+];
+
+export interface PendingDocHash {
+  readonly tab: ActiveTab;
+  readonly id: string;
+  readonly hash: string;
+  readonly nonce: number;
+}
 
 export function useAppState(manifest: Manifest) {
   const initial = useMemo(() => loadPersistedState(), []);
   const toast = useToast();
 
   const [themeMode, setThemeMode] = useState<ThemeMode>(() => loadThemeMode());
-  const [nav, setNav] = useState<"prompts" | "rules">("prompts");
+  const [nav, setNav] = useState<ActiveTab>("prompts");
   const [view, setView] = useState<"catalog" | "composer">("catalog");
   const [railOpen, setRailOpen] = useState(false);
   const [selectedSlug, setSelectedSlug] = useState(initial.selectedSlug);
@@ -53,47 +65,37 @@ export function useAppState(manifest: Manifest) {
   const [showDeprecated, setShowDeprecated] = useState(false);
   const [page, setPage] = useState(1);
   const [pinned, setPinned] = useState<Set<string>>(() => new Set(initial.pinned));
-  const [universalProfile, setUniversalProfile] = useState<Profile>(initial.universalProfile);
-  const [customProfiles, setCustomProfiles] = useState<readonly Profile[]>(initial.customProfiles);
-  const [orgOptInEnabled, setOrgOptInEnabled] = useState(
-    Boolean(OPT_IN_ORG_URL && initial.orgOptInEnabled),
-  );
-  const [optInOrgBody, setOptInOrgBody] = useState("");
-  const [activeProfileId, setActiveProfileId] = useState(initial.activeProfileId);
-  const [overridesOn, setOverridesOn] = useState(initial.overridesOn);
   const [sessionOverrides, setSessionOverrides] =
     useState<SessionOverrides>(EMPTY_SESSION_OVERRIDES);
   const [paramValues, setParamValues] = useState<ParamValuesMap>({});
   const [localPrompts, setLocalPrompts] = useState<readonly PromptItem[]>(initial.localPrompts);
   const [selectedRuleId, setSelectedRuleId] = useState(manifest.rulesDocs[0]?.id ?? "");
   const [ruleSearch, setRuleSearch] = useState("");
+  const [activeGuideId, setActiveGuideId] = useState(manifest.guides[0]?.slug ?? "");
+  const [guidesSearch, setGuidesSearch] = useState("");
+  const [pendingHash, setPendingHash] = useState<PendingDocHash | null>(null);
   const [pickerOpen, setPickerOpen] = useState(false);
 
-  const optInOrgProfile = useMemo(
-    () =>
-      OPT_IN_ORG_URL ? createOptInOrgProfile(OPT_IN_ORG_URL, OPT_IN_ORG_NAME, optInOrgBody) : null,
-    [optInOrgBody],
-  );
+  const profiles = useProfilesState({
+    initial,
+    onResetSession: () => setSessionOverrides(EMPTY_SESSION_OVERRIDES),
+    showToast: toast.showToast,
+  });
 
-  useEffect(() => {
-    if (!OPT_IN_ORG_URL || !orgOptInEnabled) return;
-    const ctrl = new AbortController();
-    void fetchRemoteOverrides(OPT_IN_ORG_URL, ctrl.signal).then((text) => {
-      if (!ctrl.signal.aborted && text) setOptInOrgBody(text);
-    });
-    return () => ctrl.abort();
-  }, [orgOptInEnabled]);
-
-  const allProfiles = useMemo<readonly Profile[]>(() => {
-    const list: Profile[] = [universalProfile];
-    if (optInOrgProfile && orgOptInEnabled) list.push(optInOrgProfile);
-    return [...list, ...customProfiles];
-  }, [universalProfile, optInOrgProfile, orgOptInEnabled, customProfiles]);
-
-  const activeProfile = useMemo(
-    () => allProfiles.find((p) => p.id === activeProfileId) ?? universalProfile,
-    [allProfiles, activeProfileId, universalProfile],
-  );
+  const vocab = useVocabularyState({
+    manifest,
+    initialLocalVocabs: initial.localVocabs,
+    initialCustomPresets: initial.customVocabPresets,
+    onDeleteVocabSlug: (slug) => {
+      setSessionOverrides((prev) =>
+        prev.vocabs?.includes(slug)
+          ? { ...prev, vocabs: prev.vocabs.filter((s) => s !== slug) }
+          : prev,
+      );
+      profiles.pruneVocabSlug(slug);
+    },
+    showToast: toast.showToast,
+  });
 
   const generalItem = useMemo(() => createGeneralSessionItem(manifest.headSha), [manifest.headSha]);
 
@@ -107,26 +109,45 @@ export function useAppState(manifest: Manifest) {
     [allPrompts, selectedSlug, generalItem],
   );
 
+  const docsByPath = useMemo(
+    () => buildDocsByPath(manifest, vocab.localVocabs),
+    [manifest, vocab.localVocabs],
+  );
+
+  const effectiveVocabSlugs = useMemo(
+    () => sessionOverrides.vocabs ?? profiles.activeProfile.defaultVocabs ?? [],
+    [sessionOverrides.vocabs, profiles.activeProfile.defaultVocabs],
+  );
+
+  const attachedVocabs = useMemo(
+    () => resolveVocabDocs(vocab.allVocabs, effectiveVocabSlugs),
+    [vocab.allVocabs, effectiveVocabSlugs],
+  );
+
   useEffect(() => {
     savePersistedState({
       selectedSlug,
       pinned: Array.from(pinned),
-      universalProfile,
-      customProfiles,
-      orgOptInEnabled,
-      activeProfileId,
-      overridesOn,
+      universalProfile: profiles.universalProfile,
+      customProfiles: profiles.customProfiles,
+      orgOptInEnabled: profiles.orgOptInEnabled,
+      activeProfileId: profiles.activeProfileId,
+      overridesOn: profiles.overridesOn,
       localPrompts,
+      localVocabs: vocab.localVocabs,
+      customVocabPresets: vocab.customVocabPresets,
     });
   }, [
     selectedSlug,
     pinned,
-    universalProfile,
-    customProfiles,
-    orgOptInEnabled,
-    activeProfileId,
-    overridesOn,
+    profiles.universalProfile,
+    profiles.customProfiles,
+    profiles.orgOptInEnabled,
+    profiles.activeProfileId,
+    profiles.overridesOn,
     localPrompts,
+    vocab.localVocabs,
+    vocab.customVocabPresets,
   ]);
 
   useEffect(() => {
@@ -141,6 +162,8 @@ export function useAppState(manifest: Manifest) {
 
   useEffect(() => {
     if (nav === "rules") document.title = "Rules — Agent prompts";
+    else if (nav === "vocabulary") document.title = "Vocabulary — Agent prompts";
+    else if (nav === "guides") document.title = "Guides — Agent prompts";
     else if (view === "catalog") document.title = "Agent prompts";
     else document.title = `${selectedItem.title} — Agent prompts`;
   }, [nav, view, selectedItem.title]);
@@ -162,10 +185,11 @@ export function useAppState(manifest: Manifest) {
         const { text } = buildAssembledPrompt({
           manifest,
           item: selectedItem,
-          profile: activeProfile,
-          overridesOn,
+          profile: profiles.activeProfile,
+          overridesOn: profiles.overridesOn,
           sessionOverrides,
           paramValues,
+          vocabDocs: attachedVocabs,
         });
         void copyText(text, `Copied "${selectedItem.title}"`);
         return;
@@ -175,7 +199,11 @@ export function useAppState(manifest: Manifest) {
         setPickerOpen(true);
         return;
       }
-      if (event.key === "/" && !FIELD_TAGS.has(document.activeElement?.tagName ?? "")) {
+      if (
+        event.key === "/" &&
+        !FIELD_TAGS.has(document.activeElement?.tagName ?? "") &&
+        !document.querySelector("dialog[open]")
+      ) {
         event.preventDefault();
         SEARCH_INPUT_IDS.map((id) => document.getElementById(id))
           .find(Boolean)
@@ -184,7 +212,45 @@ export function useAppState(manifest: Manifest) {
     }
     window.addEventListener("keydown", onKeyDown);
     return () => window.removeEventListener("keydown", onKeyDown);
-  }, [manifest, selectedItem, activeProfile, overridesOn, sessionOverrides, paramValues, copyText]);
+  }, [
+    manifest,
+    selectedItem,
+    profiles.activeProfile,
+    profiles.overridesOn,
+    sessionOverrides,
+    paramValues,
+    attachedVocabs,
+    copyText,
+  ]);
+
+  const clearPendingHash = useCallback(() => setPendingHash(null), []);
+
+  const openDoc = useCallback(
+    (tab: ActiveTab, id: string, hash?: string) => {
+      setNav(tab);
+      if (tab === "rules") setSelectedRuleId(id);
+      else if (tab === "vocabulary") vocab.setActiveVocabId(id);
+      else if (tab === "guides") setActiveGuideId(id);
+      else if (tab === "prompts") {
+        setSelectedSlug(id);
+        setView("composer");
+      }
+      setPendingHash(hash ? { tab, id, hash, nonce: Date.now() } : null);
+    },
+    [vocab.setActiveVocabId],
+  );
+
+  function attachVocabsToComposer(slugs: readonly string[]) {
+    const resolved = resolveVocabDocs(vocab.allVocabs, slugs).map((d) => d.slug);
+    setSessionOverrides((prev) => ({ ...prev, vocabs: resolved }));
+    setNav("prompts");
+    setView("composer");
+    toast.showToast(
+      resolved.length > 0
+        ? `Attached ${resolved.length} vocabulary list${resolved.length === 1 ? "" : "s"} to Composer`
+        : "Cleared Composer vocabularies",
+    );
+  }
 
   function togglePin(slug: string) {
     setPinned((prev) => {
@@ -215,15 +281,15 @@ export function useAppState(manifest: Manifest) {
   }
 
   function saveSessionToProfile() {
-    if (activeProfile.optInDeploy) return;
+    if (profiles.activeProfile.optInDeploy) return;
     const eff = resolveEffectiveSettings(
       selectedItem,
-      activeProfile,
+      profiles.activeProfile,
       sessionOverrides,
       paramValues,
     );
     const updated: Profile = {
-      ...activeProfile,
+      ...profiles.activeProfile,
       wrapperOn: eff.wrapperOn,
       outputMode: eff.outputMode,
       deliveryMode: eff.deliveryMode,
@@ -231,76 +297,20 @@ export function useAppState(manifest: Manifest) {
       defaultScope: eff.scope,
       harness: eff.harness,
       voiceSteOn: eff.voiceSteOn,
+      defaultVocabs: resolveVocabDocs(vocab.allVocabs, eff.vocabSlugs).map((d) => d.slug),
     };
-    if (updated.builtin) setUniversalProfile(updated);
-    else setCustomProfiles((prev) => prev.map((p) => (p.id === updated.id ? updated : p)));
+    profiles.applyProfileUpdate(updated);
     setSessionOverrides(EMPTY_SESSION_OVERRIDES);
     toast.showToast(`Saved defaults to "${updated.name}"`);
   }
 
-  function createProfile(): string {
-    const id = `custom-${Date.now()}`;
-    setCustomProfiles((prev) => [
-      ...prev,
-      {
-        id,
-        name: "New profile",
-        deliveryMode: "ask-before-merge",
-        contextLoading: "progressive",
-        defaultScope: "",
-        harness: "auto",
-        outputMode: "inline",
-        wrapperOn: true,
-        voiceSteOn: false,
-        url: "",
-        body: "",
-      },
-    ]);
-    return id;
-  }
-
-  function duplicateProfile(source: Profile): Profile {
-    const id = `custom-${Date.now()}`;
-    const copy: Profile = {
-      ...source,
-      id,
-      name: `${source.name.replace(/\s*\(opt-in\)$/i, "")} (custom)`,
-      builtin: false,
-      optInDeploy: false,
-    };
-    setCustomProfiles((prev) => [...prev, copy]);
-    setActiveProfileId(id);
-    setSessionOverrides(EMPTY_SESSION_OVERRIDES);
-    toast.showToast(`Created editable copy "${copy.name}"`);
-    return copy;
-  }
-
-  function saveProfile(updated: Profile) {
-    if (updated.builtin) {
-      setUniversalProfile(updated);
-    } else {
-      setCustomProfiles((prev) => {
-        const exists = prev.some((p) => p.id === updated.id);
-        return exists ? prev.map((p) => (p.id === updated.id ? updated : p)) : [...prev, updated];
-      });
-    }
-    setActiveProfileId(updated.id);
-    setSessionOverrides(EMPTY_SESSION_OVERRIDES);
-    toast.showToast(`Saved defaults for "${updated.name}"`);
-  }
-
-  function deleteProfile(profileId: string) {
-    setCustomProfiles((prev) => prev.filter((p) => p.id !== profileId));
-    if (activeProfileId === profileId) setActiveProfileId("universal");
-    setSessionOverrides(EMPTY_SESSION_OVERRIDES);
-    toast.showToast("Profile deleted");
-  }
-
   function handleExportJson() {
     exportBackupJson({
-      universalProfile,
-      customProfiles,
+      universalProfile: profiles.universalProfile,
+      customProfiles: profiles.customProfiles,
       localPrompts,
+      localVocabs: vocab.localVocabs,
+      customVocabPresets: vocab.customVocabPresets,
       pinned: Array.from(pinned),
     });
     toast.showToast("Exported local backup JSON");
@@ -310,9 +320,9 @@ export function useAppState(manifest: Manifest) {
     readBackupJsonFile(
       file,
       (parsed) => {
-        if (parsed.universalProfile) setUniversalProfile(parsed.universalProfile);
-        if (Array.isArray(parsed.customProfiles)) setCustomProfiles(parsed.customProfiles);
+        profiles.importProfiles(parsed.universalProfile, parsed.customProfiles);
         if (Array.isArray(parsed.localPrompts)) setLocalPrompts(parsed.localPrompts);
+        vocab.importVocabBackup(parsed.localVocabs, parsed.customVocabPresets);
         if (Array.isArray(parsed.pinned)) setPinned(new Set(parsed.pinned));
         toast.showToast("Imported local backup JSON");
       },
@@ -391,30 +401,7 @@ export function useAppState(manifest: Manifest) {
     page,
     setPage,
     pinned,
-    allProfiles,
-    activeProfile,
-    overridesOn,
-    setOverridesOn,
-    optInOrgProfile,
-    orgOptInEnabled,
-    toggleOrgOptIn: () => {
-      const next = !orgOptInEnabled;
-      setOrgOptInEnabled(next);
-      if (next && optInOrgProfile) {
-        setActiveProfileId(optInOrgProfile.id);
-        toast.showToast("Opt-in organization profile enabled");
-      } else {
-        if (activeProfileId === optInOrgProfile?.id) setActiveProfileId("universal");
-        toast.showToast("Opt-in organization profile disabled");
-      }
-      setSessionOverrides(EMPTY_SESSION_OVERRIDES);
-    },
-    selectProfile: (id: string) => {
-      setActiveProfileId(id);
-      setSessionOverrides(EMPTY_SESSION_OVERRIDES);
-      const found = allProfiles.find((p) => p.id === id);
-      if (found) toast.showToast(`Switched profile to "${found.name}"`);
-    },
+    ...profiles,
     sessionOverrides,
     patchSession: (patch: Partial<SessionOverrides>) =>
       setSessionOverrides((prev) => ({ ...prev, ...patch })),
@@ -429,17 +416,24 @@ export function useAppState(manifest: Manifest) {
     setSelectedRuleId,
     ruleSearch,
     setRuleSearch,
+    activeGuideId,
+    setActiveGuideId,
+    guidesSearch,
+    setGuidesSearch,
+    pendingHash,
+    clearPendingHash,
     pickerOpen,
     setPickerOpen,
+    docsByPath,
+    attachedVocabs,
+    vocab,
+    openDoc,
+    attachVocabsToComposer,
     copyText,
     togglePin,
     setParam,
     resetParams,
     saveSessionToProfile,
-    createProfile,
-    duplicateProfile,
-    saveProfile,
-    deleteProfile,
     handleExportJson,
     handleImportJson,
     saveLocalPrompt,

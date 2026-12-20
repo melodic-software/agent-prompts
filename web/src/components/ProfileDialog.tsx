@@ -1,13 +1,22 @@
 import { useEffect, useRef, useState } from "react";
 
-import type { ContextLoading, DeliveryMode, OutputMode, Profile } from "../domain/types.ts";
+import type {
+  ContextLoading,
+  DeliveryMode,
+  OutputMode,
+  Profile,
+  VocabDoc,
+} from "../domain/types.ts";
+import { resolveVocabDocs } from "../domain/vocabulary.ts";
 import { Icon } from "./Icons.tsx";
+import { ProfileSidebar, ProfileVocabField } from "./ProfileVocabField.tsx";
 
 interface ProfileDialogProps {
   readonly open: boolean;
   readonly profiles: readonly Profile[];
   readonly activeProfileId: string;
   readonly adapterSlugs: readonly string[];
+  readonly allVocabs: readonly VocabDoc[];
   readonly onClose: () => void;
   readonly onCreateProfile: () => string;
   readonly onDuplicateProfile: (source: Profile) => Profile;
@@ -27,6 +36,7 @@ export function ProfileDialog(props: ProfileDialogProps) {
     profiles,
     activeProfileId,
     adapterSlugs,
+    allVocabs,
     onClose,
     onCreateProfile,
     onDuplicateProfile,
@@ -80,6 +90,7 @@ export function ProfileDialog(props: ProfileDialogProps) {
       outputMode: "inline",
       wrapperOn: true,
       voiceSteOn: false,
+      defaultVocabs: [],
       url: "",
       body: "",
     });
@@ -92,6 +103,7 @@ export function ProfileDialog(props: ProfileDialogProps) {
       ...draft,
       name: draft.builtin ? "Universal" : draft.name.trim() || "Untitled profile",
       defaultScope: draft.defaultScope.trim(),
+      defaultVocabs: resolveVocabDocs(allVocabs, draft.defaultVocabs ?? []).map((d) => d.slug),
       url: draft.builtin ? "" : draft.url.trim(),
       body: draft.builtin ? "" : draft.body,
     });
@@ -120,66 +132,14 @@ export function ProfileDialog(props: ProfileDialogProps) {
 
         <div className="dialog-body">
           <div className="profile-dialog-grid">
-            <div style={{ display: "flex", flexDirection: "column", gap: 8 }}>
-              <div
-                style={{ display: "flex", alignItems: "center", justifyContent: "space-between" }}
-              >
-                <span className="field-label">Profiles</span>
-                <button type="button" className="btn btn-quiet btn-sm" onClick={handleCreate}>
-                  + New
-                </button>
-              </div>
-
-              <div style={{ display: "flex", flexDirection: "column", gap: 4 }}>
-                {profiles.map((p) => {
-                  const active = p.id === draft?.id;
-                  return (
-                    <button
-                      key={p.id}
-                      type="button"
-                      className="btn btn-quiet btn-sm"
-                      style={{
-                        justifyContent: "flex-start",
-                        width: "100%",
-                        background: active ? "var(--accent-soft)" : undefined,
-                        color: active ? "var(--accent)" : "var(--ink)",
-                        fontWeight: active ? 600 : undefined,
-                      }}
-                      onClick={() => selectProfileToEdit(p.id)}
-                    >
-                      <span style={{ overflow: "hidden", textOverflow: "ellipsis" }}>{p.name}</span>
-                    </button>
-                  );
-                })}
-              </div>
-
-              <div
-                style={{
-                  borderTop: "var(--hairline) solid var(--border)",
-                  paddingTop: 10,
-                  display: "flex",
-                  flexDirection: "column",
-                  gap: 6,
-                }}
-              >
-                <button type="button" className="btn btn-secondary btn-sm" onClick={onExportJson}>
-                  Export JSON
-                </button>
-                <label className="btn btn-secondary btn-sm" style={{ cursor: "pointer" }}>
-                  Import JSON
-                  <input
-                    type="file"
-                    accept=".json"
-                    className="sr-only"
-                    onChange={(e) => {
-                      const file = e.target.files?.[0];
-                      if (file) onImportJson(file);
-                      e.target.value = "";
-                    }}
-                  />
-                </label>
-              </div>
-            </div>
+            <ProfileSidebar
+              profiles={profiles}
+              activeId={draft?.id}
+              onCreate={handleCreate}
+              onSelect={selectProfileToEdit}
+              onExportJson={onExportJson}
+              onImportJson={onImportJson}
+            />
 
             {draft ? (
               <form
@@ -299,15 +259,15 @@ export function ProfileDialog(props: ProfileDialogProps) {
                   />
                 </div>
 
+                <ProfileVocabField
+                  allVocabs={allVocabs}
+                  selectedSlugs={draft.defaultVocabs ?? []}
+                  disabled={readOnly}
+                  onChange={(defaultVocabs) => setDraft({ ...draft, defaultVocabs })}
+                />
+
                 <div className="two-col">
-                  <div
-                    className="switch-row"
-                    style={{
-                      padding: "6px 10px",
-                      border: "var(--hairline) solid var(--border)",
-                      borderRadius: "var(--radius-sm)",
-                    }}
-                  >
+                  <div className="switch-row profile-switch-box">
                     <span>Include universal rules</span>
                     <button
                       type="button"
@@ -319,14 +279,7 @@ export function ProfileDialog(props: ProfileDialogProps) {
                       onClick={() => setDraft({ ...draft, wrapperOn: !draft.wrapperOn })}
                     />
                   </div>
-                  <div
-                    className="switch-row"
-                    style={{
-                      padding: "6px 10px",
-                      border: "var(--hairline) solid var(--border)",
-                      borderRadius: "var(--radius-sm)",
-                    }}
-                  >
+                  <div className="switch-row profile-switch-box">
                     <span>80% STE voice</span>
                     <button
                       type="button"

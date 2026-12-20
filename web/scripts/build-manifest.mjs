@@ -406,9 +406,6 @@ function buildRulesDocs(adapterFiles) {
   for (const f of listSortedMarkdown("prompts/references")) {
     rulesDocs.push(readRuleDoc(`prompts/references/${f}`, "References", null, null));
   }
-  for (const f of listSortedMarkdown("prompts/vocabulary")) {
-    rulesDocs.push(readRuleDoc(`prompts/vocabulary/${f}`, "Vocabulary", null, null));
-  }
   for (const f of listSortedMarkdown("prompts/workflows")) {
     const stem = f.slice(0, -3);
     rulesDocs.push(
@@ -435,6 +432,173 @@ function buildRulesDocs(adapterFiles) {
   return rulesDocs;
 }
 
+function slugifyId(value) {
+  return value
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/(^-|-$)/g, "");
+}
+
+function parseVocabularyReadme(readmeContent) {
+  const entries = new Map();
+  const order = [];
+  const presets = [];
+  let section = "";
+  let currentCluster = "";
+
+  for (const rawLine of readmeContent.split(/\r?\n/)) {
+    const line = rawLine.trim();
+    if (line.startsWith("## ")) {
+      section = line.slice(3).trim();
+      currentCluster = "";
+      continue;
+    }
+    if (section === "Domain Index") {
+      if (line.startsWith("### ")) {
+        currentCluster = line.slice(4).trim();
+        continue;
+      }
+      if (!line.startsWith("|") || line.startsWith("| :---") || line.startsWith("| Title"))
+        continue;
+      const cols = splitMarkdownRow(line);
+      const linkMatch = /\[([^\]]+)\]\(([^)\s]+\.md)\)/.exec(cols[1] ?? "");
+      if (!linkMatch?.[2]) continue;
+      const slug = path.basename(linkMatch[2], ".md");
+      const title = (cols[0] ?? slug).trim();
+      const summary = (cols[2] ?? "").trim();
+      entries.set(slug, { title, slug, cluster: currentCluster || "General", summary });
+      order.push(slug);
+    } else if (section === "Presets") {
+      if (!line.startsWith("|") || line.startsWith("| :---") || line.startsWith("| Preset"))
+        continue;
+      const cols = splitMarkdownRow(line);
+      const name = (cols[0] ?? "").trim();
+      const summary = (cols[1] ?? "").trim();
+      const slugs = Array.from((cols[2] ?? "").matchAll(/`([a-z0-9-]+)`/g))
+        .map((m) => m[1])
+        .filter(Boolean);
+      if (name && slugs.length > 0) {
+        presets.push({ id: slugifyId(name), name, summary, slugs });
+      }
+    }
+  }
+
+  return { entries, order, presets };
+}
+
+function extractVocabStats(content) {
+  const headings = [];
+  let termCount = 0;
+  for (const line of content.split(/\r?\n/)) {
+    const headingMatch = /^##\s+(.+)$/.exec(line.trim());
+    if (headingMatch?.[1]) {
+      const headingText = headingMatch[1].trim();
+      if (headingText.toLowerCase() !== "contents") headings.push(headingText);
+    } else if (/^\s*[-*]\s+\S/.test(line)) {
+      termCount += 1;
+    }
+  }
+  return { headings, termCount };
+}
+
+function buildVocabData() {
+  const indexRelPath = "prompts/vocabulary/README.md";
+  const vocabularyIndex = readRuleDoc(indexRelPath, "Vocabulary", null, null);
+  const { entries, order, presets } = parseVocabularyReadme(vocabularyIndex.content);
+  const orderIndex = new Map(order.map((slug, idx) => [slug, idx]));
+
+  const files = listSortedMarkdown("prompts/vocabulary").filter((f) => f !== "README.md");
+  const vocabularies = files.map((file) => {
+    const slug = file.slice(0, -3);
+    const relPath = `prompts/vocabulary/${file}`;
+    const abs = path.join(repoDir, relPath);
+    const content = fs.readFileSync(abs, "utf8");
+    const lines = content.split(/\r?\n/);
+    const fallbackTitle = (lines[0] ?? slug).replace(/^#\s*/, "").trim();
+    const meta = entries.get(slug);
+    const { headings, termCount } = extractVocabStats(content);
+    return {
+      id: slug,
+      slug,
+      title: meta?.title || fallbackTitle,
+      path: relPath,
+      cluster: meta?.cluster || "General",
+      summary: meta?.summary || "",
+      headings,
+      termCount,
+      lines: lines.length,
+      bytes: fs.statSync(abs).size,
+      updatedAt: gitLastDate(relPath),
+      content,
+    };
+  });
+
+  vocabularies.sort((a, b) => {
+    const ia = orderIndex.get(a.slug) ?? Number.MAX_SAFE_INTEGER;
+    const ib = orderIndex.get(b.slug) ?? Number.MAX_SAFE_INTEGER;
+    return ia !== ib ? ia - ib : a.slug.localeCompare(b.slug);
+  });
+
+  return { vocabularies, vocabPresets: presets, vocabularyIndex };
+}
+
+function buildGuides() {
+  const guidesDir = path.join(repoDir, "guides");
+  if (!fs.existsSync(guidesDir)) return [];
+  const readmePath = path.join(guidesDir, "README.md");
+  const metaMap = new Map();
+  const order = [];
+
+  if (fs.existsSync(readmePath)) {
+    for (const rawLine of fs.readFileSync(readmePath, "utf8").split(/\r?\n/)) {
+      const line = rawLine.trim();
+      if (!line.startsWith("| [")) continue;
+      const cols = splitMarkdownRow(line);
+      const linkMatch = /\[([^\]]+)\]\(([^)\s]+\.md)\)/.exec(cols[0] ?? "");
+      if (!linkMatch?.[2]) continue;
+      const slug = path.basename(linkMatch[2], ".md");
+      metaMap.set(slug, {
+        title: (linkMatch[1] ?? slug).trim(),
+        category: (cols[1] ?? "Guide").trim(),
+        summary: (cols[2] ?? "").trim(),
+      });
+      order.push(slug);
+    }
+  }
+
+  const orderIndex = new Map(order.map((slug, idx) => [slug, idx]));
+  const files = listSortedMarkdown("guides").filter((f) => f !== "README.md");
+  const guides = files.map((file) => {
+    const slug = file.slice(0, -3);
+    const relPath = `guides/${file}`;
+    const abs = path.join(repoDir, relPath);
+    const content = fs.readFileSync(abs, "utf8");
+    const lines = content.split(/\r?\n/);
+    const fallbackTitle = (lines[0] ?? slug).replace(/^#\s*/, "").trim();
+    const meta = metaMap.get(slug);
+    return {
+      id: slug,
+      slug,
+      title: meta?.title || fallbackTitle,
+      category: meta?.category || "Guide",
+      summary: meta?.summary || parseReadmeSummary(lines),
+      path: relPath,
+      lines: lines.length,
+      bytes: fs.statSync(abs).size,
+      updatedAt: gitLastDate(relPath),
+      content,
+    };
+  });
+
+  guides.sort((a, b) => {
+    const ia = orderIndex.get(a.slug) ?? Number.MAX_SAFE_INTEGER;
+    const ib = orderIndex.get(b.slug) ?? Number.MAX_SAFE_INTEGER;
+    return ia !== ib ? ia - ib : a.slug.localeCompare(b.slug);
+  });
+
+  return guides;
+}
+
 function buildManifest() {
   const repoSlug = detectRepoSlug();
   const headSha = runGit(["rev-parse", "--short", "HEAD"]) || "main";
@@ -457,6 +621,8 @@ function buildManifest() {
     .sort((a, b) => a.localeCompare(b));
 
   const rulesDocs = buildRulesDocs(adapterFiles);
+  const { vocabularies, vocabPresets, vocabularyIndex } = buildVocabData();
+  const guides = buildGuides();
   const manifest = {
     repo: repoSlug,
     headSha,
@@ -466,12 +632,16 @@ function buildManifest() {
     adapters: readAdapters(adapterFiles),
     prompts,
     rulesDocs,
+    vocabularies,
+    vocabPresets,
+    vocabularyIndex,
+    guides,
   };
 
   fs.mkdirSync(outDir, { recursive: true });
   fs.writeFileSync(outFile, `${JSON.stringify(manifest, null, 2)}\n`, "utf8");
   process.stdout.write(
-    `manifest: repo=${repoSlug} head=${headSha} prompts=${prompts.length} adapters=${adapterFiles.length} rules=${rulesDocs.length}\n`,
+    `manifest: repo=${repoSlug} head=${headSha} prompts=${prompts.length} adapters=${adapterFiles.length} rules=${rulesDocs.length} vocabs=${vocabularies.length} presets=${vocabPresets.length} guides=${guides.length}\n`,
   );
 }
 
