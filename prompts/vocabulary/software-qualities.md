@@ -28,6 +28,8 @@
 - Simplicity
 - Testability and verifiability
 - Deployability, installability, and replaceability
+- Migration, rollback, and retirement readiness
+- Lifecycle governance and compliance
 - Portability and interoperability
 - Compatibility, integrability, and coexistence
 
