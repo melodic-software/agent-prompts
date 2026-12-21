@@ -51,6 +51,6 @@
 - Loop, retry-thrash, and stall detection
 - Human-in-the-loop (HITL) approval gates for irreversible actions
 - Reversibility-calibrated autonomous stewardship and noop backoff
-- Four-tier action-classifier policy (`allow`, `soft_deny`, `hard_deny`, `environment`)
+- Tiered action-classifier policy (allow, overridable deny, absolute deny) with declared trusted-environment context
 - Four-axis policy-rule audit (clarity, completeness, conflicts, actionability)
 - Execution sandboxing and least-privilege capability scoping

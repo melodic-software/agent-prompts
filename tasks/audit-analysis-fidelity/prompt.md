@@ -31,7 +31,7 @@ Cross-check every quantitative and qualitative claim against actual code executi
 
 ### 4. Deduplicate by Root Cause and Cap Output
 
-Collapse repeated occurrences stemming from one root cause (such as a single mislabeled metric repeated across an abstract, a table, and a figure caption) into one finding listing all affected locations. Rank findings by decision impact (distortion of headline conclusions > scope or quantifier errors > secondary narrative drift) and retain at most `MAX_FINDINGS` gravest findings.
+Collapse repeated occurrences stemming from one root cause (such as a single mislabeled metric repeated across an abstract, a table, and a figure caption) into one finding listing all affected locations. Rank findings by decision impact (distortion of headline conclusions > scope or quantifier errors > secondary narrative drift), retain at most `MAX_FINDINGS` gravest findings in the main report, and record the exact count and one-line titles of any omitted verified findings in the Coverage Ledger.
 
 ### 5. Required Output Format
 
@@ -45,3 +45,4 @@ Collapse repeated occurrences stemming from one root cause (such as a single mis
 3. **Coverage Ledger:**
    - `Read:` explicit list of every report, notebook, script, raw output, and figure inspected.
    - `Not read:` explicit list of every skipped, missing, unreadable, or out-of-scope file with the reason.
+   - `Omitted by MAX_FINDINGS cap:` count of verified findings omitted (0 if none) plus a one-line title for each omitted finding.

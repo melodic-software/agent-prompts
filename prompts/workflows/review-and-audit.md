@@ -24,7 +24,7 @@ Leave out only pure style and naming preferences that break no documented rule. 
 
 ## Step 3: Report Every Real Defect
 
-1. List every defect found, ordered by severity (`High`, `Medium`, `Low`). Classify untouched unchanged-line bugs as `pre-existing`, but elevate unchanged-line bugs **re-exposed by the diff** to blocking; never downgrade severity solely because a reachable trigger is rare. Report one finding per root mistake (listing repeated locations in the same entry) while keeping distinct mistakes separate even when one patch fixes both. Mark any you could not prove as `UNVERIFIED` and name the check that would settle it. Give each:
+1. List every defect found, ordered by severity (`High`, `Medium`, `Low`). Label untouched unchanged-line bugs `pre-existing` alongside severity, but treat unchanged-line bugs **re-exposed by the diff** as introduced by it—ranked by impact and marked merge-blocking; never downgrade severity solely because a reachable trigger is rare. Report one finding per root mistake (listing repeated locations in the same entry) while keeping distinct mistakes separate even when one patch fixes both. Mark any you could not prove as `UNVERIFIED` and name the check that would settle it. Give each:
    - Exact `path:line` citation and concise verbatim quote.
    - Concrete failure scenario and downstream impact.
    - Minimal remediation direction.
