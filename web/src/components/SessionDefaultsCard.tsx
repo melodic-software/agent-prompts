@@ -37,11 +37,9 @@ export function SessionDefaultsCard(props: SessionDefaultsCardProps) {
   const adapterSlugs = Object.keys(manifest.adapters);
 
   function toggleOpen() {
-    setOpen((prev) => {
-      const next = !prev;
-      saveSessionDefaultsOpen(next);
-      return next;
-    });
+    const next = !open;
+    setOpen(next);
+    saveSessionDefaultsOpen(next);
   }
 
   const summaryParts = [

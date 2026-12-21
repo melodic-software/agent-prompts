@@ -67,14 +67,10 @@ export function useVocabularyState(options: {
   const setVocabMode = useCallback((mode: VocabViewMode) => {
     setVocabModeRaw(mode);
     setInspectingVocabId(null);
+    setActiveDomainSlug(null);
+    setActiveSubGroupRaw("all");
     setVocabPage(1);
-    if (mode === "domains") {
-      setActiveDomainSlug(null);
-      setActiveSubGroupRaw("all");
-      setVocabScopeRaw("all");
-      setVocabSearchRaw("");
-      setVocabOnlySelectedRaw(false);
-    } else if (mode === "all") {
+    if (mode === "domains" || mode === "all") {
       setVocabScopeRaw("all");
       setVocabSearchRaw("");
       setVocabOnlySelectedRaw(false);
