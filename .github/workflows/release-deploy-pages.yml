@@ -26,7 +26,7 @@ concurrency:
 jobs:
   build:
     name: Build Pages Bundle
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-24.04-arm
     timeout-minutes: 10
     permissions:
       contents: read
