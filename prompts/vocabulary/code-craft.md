@@ -26,6 +26,8 @@
 - Divergent Change and Shotgun Surgery
 - Parallel Inheritance Hierarchies
 - Dead Code and Speculative Generality
+- Zombie code and commented-out code elimination
+- Cruft, stale shims, and code-to-artifact drift
 - Duplicate Code, Lazy Class, and Data Class
 - Feature Envy and Inappropriate Intimacy
 - Message Chains and Middle Man
