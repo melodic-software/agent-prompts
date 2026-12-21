@@ -29,10 +29,7 @@ export function App() {
   const [editingLocalVocab, setEditingLocalVocab] = useState<VocabDoc | null>(null);
   const [shortcutsOpen, setShortcutsOpen] = useState(false);
 
-  const vocabClusters = useMemo(
-    () => Array.from(new Set(manifest.vocabularies.map((v) => v.cluster))),
-    [],
-  );
+  const vocabClusters = useMemo(() => manifest.vocabDomains.map((d) => d.title), []);
 
   return (
     <>
@@ -88,26 +85,44 @@ export function App() {
           <VocabularyView
             manifest={manifest}
             allVocabs={app.vocab.allVocabs}
+            localVocabs={app.vocab.localVocabs}
             allPresets={app.vocab.allVocabPresets}
-            selectedVocabIds={app.vocab.selectedVocabIds}
             selectedVocabSet={app.vocab.selectedVocabSet}
             selectedVocabs={app.vocab.selectedVocabs}
-            activeVocabId={app.vocab.activeVocabId}
+            vocabMode={app.vocab.vocabMode}
+            activeDomainSlug={app.vocab.activeDomainSlug}
+            allDomainFilter={app.vocab.allDomainFilter}
+            activeSubGroup={app.vocab.activeSubGroup}
+            inspectingVocabId={app.vocab.inspectingVocabId}
             search={app.vocab.vocabSearch}
-            cluster={app.vocab.vocabCluster}
+            scope={app.vocab.vocabScope}
+            sort={app.vocab.vocabSort}
+            density={app.vocab.vocabDensity}
+            page={app.vocab.vocabPage}
+            onlySelected={app.vocab.vocabOnlySelected}
             copyMode={app.vocab.vocabCopyMode}
             renderView={app.renderView}
             refPin={app.sessionOverrides.refPin}
             docsByPath={app.docsByPath}
             pendingHash={app.pendingHash}
             onConsumeHash={app.clearPendingHash}
+            onModeChange={app.vocab.setVocabMode}
+            onDrillDomain={app.vocab.drillIntoDomain}
+            onAllDomainFilterChange={app.vocab.setAllDomainFilter}
+            onSubGroupChange={app.vocab.setActiveSubGroup}
+            onInspectVocab={app.vocab.setInspectingVocabId}
             onSearchChange={app.vocab.setVocabSearch}
-            onClusterChange={app.vocab.setVocabCluster}
+            onScopeChange={app.vocab.setVocabScope}
+            onSortChange={app.vocab.setVocabSort}
+            onDensityChange={app.vocab.setVocabDensity}
+            onPageChange={app.vocab.setVocabPage}
+            onOnlySelectedChange={app.vocab.setVocabOnlySelected}
             onCopyModeChange={app.vocab.setVocabCopyMode}
-            onSelectActiveDoc={app.vocab.setActiveVocabId}
             onToggleSelect={app.vocab.toggleVocabSelection}
             onClearSelection={app.vocab.clearVocabSelection}
             onApplyPreset={app.vocab.applyPreset}
+            onAddPreset={app.vocab.addPresetToSelection}
+            onApplyImportedSlugs={app.vocab.applyImportedSlugs}
             onSaveCustomPreset={app.vocab.saveCustomPreset}
             onDeleteCustomPreset={app.vocab.deleteCustomPreset}
             onAttachToComposer={app.attachVocabsToComposer}

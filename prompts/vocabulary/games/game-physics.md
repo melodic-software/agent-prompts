@@ -8,6 +8,7 @@
 - Spatial hash broad-phase
 - Bounding volumes (AABB, OBB, sphere, capsule)
 - Convex hull / k-DOP bounds
+- VHACD convex decomposition
 - Separating Axis Theorem (SAT)
 - Gilbert-Johnson-Keerthi (GJK)
 - Expanding Polytope Algorithm (EPA)
@@ -17,6 +18,7 @@
 - Speculative contacts
 - Raycast / shapecast / sweep queries
 - Overlap queries
+- Batched / async spatial queries
 - Collision layers / bitmasks
 
 ## Rigid-Body Dynamics and Solvers
@@ -34,6 +36,8 @@
 - Impulse vs. force
 - Restitution (bounciness)
 - Static and dynamic friction / Coulomb friction cone
+- Buoyancy / fluid drag / lift
+- Structural fracture / collider swapping
 - Simulation islands
 - Sleeping / island deactivation
 
@@ -44,6 +48,7 @@
 - Slider / prismatic joints
 - Distance / spring-damper constraints
 - Joint motor limits / breakable joints
+- Soft-body / rope / Verlet chains
 - Semi-implicit (symplectic) Euler integration
 - Verlet integration
 - Runge-Kutta (RK4) integration

@@ -13,6 +13,8 @@
 - Matchmaking / skill rating (Elo, Glicko)
 - Host migration
 - Session / lobby authority
+- Join-in-progress lobby backfill
+- Cross-play identity federation
 
 ## Latency Mitigation
 
@@ -43,6 +45,8 @@
 - Packet loss concealment
 - Unreliable vs. reliable-ordered / reliable-unordered UDP
 - Packet coalescing / fragmentation / MTU budgeting
+- NAT traversal (STUN, TURN, ICE) and relay fallback
+- Spectator and replay broadcast streaming
 - Bandwidth budget
 
 ## Integrity and Anti-Cheat
@@ -51,5 +55,6 @@
 - Movement and rate sanity checks
 - Fog-of-war / anti-wallhack relevancy filtering
 - Deterministic replay verification
+- Lockstep desync state-hash checksums
 - Telemetry anomaly detection
 - Server-enforced cooldown and economy authority

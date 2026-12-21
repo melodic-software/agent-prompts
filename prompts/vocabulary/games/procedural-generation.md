@@ -33,6 +33,10 @@
 - Shape grammars
 - L-systems
 - Parametric rule expansion
+- Generative space / expressive range analysis
+- Mixed-initiative procedural generation
+- Credit-based encounter spawning
+- Grammar / Markov procedural text generation
 
 ## Biomes, Flora, and Terrain Worlds
 
@@ -49,4 +53,5 @@
 - Thermal erosion
 - Hydrology / river carving
 - Watershed drainage
+- Chunk seam stitching / border blending
 - Procedural road and settlement networks

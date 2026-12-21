@@ -1,0 +1,61 @@
+# Stylized Rendering
+
+## Cel, Toon, and Illustrative Shading
+
+- Cel / toon quantized irradiance bands
+- 1D stepped diffuse ramp textures (artist-authored shadow terminators)
+- Half-Lambert and wrapped diffuse shading (softening harsh shadow dropoff)
+- Gooch warm-to-cool technical and illustrative shading
+- Artistic shadow-line custom normal editing (sculpted face-shadow control)
+- Shadow-threshold SDF face masks (clean directional cast shapes)
+- Stylized Fresnel rim highlights (hard-edged or light-gated silhouettes)
+- Stepped and anisotropic Kajiya-Kay hair specular bands
+- MatCap (material capture) sphere-mapped view-space shading
+- Unlit hand-painted diffuse with baked directional ambient gradients
+- Value-grouped albedo discipline (narrow mid-value bands for readability)
+- Colored shadow tinting (hue-shifted shadows independent of direct light)
+
+## Outlines, Hatching, and Painterly Passes
+
+- Inverted-hull backface-extrusion outlines
+- Smoothed-average normal baking for crack-free hull extrusion
+- Vertex-color outline thickness, taper, and depth Z-bias control
+- Depth-normal discontinuity screen-space outlines (Roberts Cross / Laplacian)
+- Material-ID and UV-seam crease mask outline injection
+- Distance-compensated screen-space stroke width scaling
+- Tonal Art Maps (TAMs) for mip-stable real-time cross-hatching
+- Object-space and triplanar procedural pen-and-ink hatching
+- Halftone / Ben-Day dot screening driven by luminance bands
+- Screen-tone comic shadow overlays locked to view or surface space
+- Painterly Kuwahara and anisotropic oil-brushstroke post filters
+- Watercolor pigment pooling, wet-edge granulation, and paper-grain overlays
+
+## Low-Poly, Retro, Voxel, and Miniature Aesthetics
+
+- Low-poly flat-shaded faceted geometry and vertex-color palettes
+- Retro affine texture mapping (perspective-uncorrected UV warping)
+- Fixed-point vertex coordinate jitter and screen-grid vertex snapping
+- Color posterization and screen-space ordered dithering
+- Low-resolution render-target downscaling with crisp upsampling
+- Voxel chunk greedy meshing (merged coplanar face reduction)
+- Per-vertex voxel ambient occlusion (corner-neighbor darkening)
+- Smooth voxel isosurface extraction (Marching Cubes / Dual Contouring)
+- Stop-motion stepped animation cadence (on-twos / on-threes 3D playback)
+- Tilt-shift miniature diorama depth-of-field framing
+- Papercraft, cardboard-cutout, and folded-crease shading aesthetics
+- Monochrome, high-contrast noir, and selective spot-color grading
+- Claymation fingerprint-normal micro-variation and soft subsurface feel
+
+## Stylized Environments, Foliage, and Readability
+
+- Normal-transferred foliage canopies (spherical / dome proxy normals)
+- Alpha-card painterly leaf clusters with view-facing billboarding
+- Stylized toon water (depth-intersection foam rings and stepped caustics)
+- Planar stylized grass blades aligned with underlying terrain color
+- Gradient-mapped atmospheric distance fog (depth-color key framing)
+- Detail-density rest zones (quiet low-frequency surfaces framing focal silhouettes)
+- Oversized chamfered silhouettes and readable proportion exaggeration
+- Stylized specular brush strokes and hand-painted wear masks
+- Rim-separated character-from-background contrast biasing
+- Stylized shadow-catcher blobs and tinted contact anchors
+- World-space cloud-shadow scrolling overlays

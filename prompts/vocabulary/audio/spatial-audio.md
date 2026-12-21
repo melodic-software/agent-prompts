@@ -15,6 +15,8 @@
 - Object-based audio vs. channel-bed audio
 - Speaker layout decoding / downmixing
 - Spatialization spread / source width
+- Listener decoupling (camera vs. avatar position and orientation)
+- Multi-listener split-screen spatial blending
 
 ## Distance, Motion, and Propagation
 

@@ -165,6 +165,8 @@ jobs:
         run: bash scripts/check-prompts.sh
       - name: Run validator regression tests
         run: bash scripts/check-prompts.test.sh
+      - name: Run vocabulary validator regression tests
+        run: bash scripts/check-vocabulary.test.sh
 
   check-web:
     name: Check Web App

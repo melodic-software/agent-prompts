@@ -21,6 +21,8 @@
 - Volumetric / spline sound emitters
 - Procedural sound synthesis
 - Foley synthesis
+- Foley transient, body, and tail layering
+- Surface-material footstep and impact switches
 - Subtractive / additive synthesis
 - FM / wavetable synthesis
 - Granular synthesis
@@ -37,6 +39,8 @@
 - Mix snapshots / mix states
 - State-driven bus transitions
 - Dynamic importance / HDR mixing
+- Sonic hierarchy and frequency-band carving
+- Dynamic-range mix presets (home theater, headphones, late-night)
 - Sidechain ducking (dialogue priority)
 - Sound priority / audio prioritization
 - Voice limiting
@@ -44,4 +48,5 @@
 - Virtualization (silent emitter tracking)
 - Audio LOD
 - Polyphony caps
+- Audio-bank streaming vs. memory-resident SFX
 - Dialogue localization / subtitle synchronization

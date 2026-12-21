@@ -93,9 +93,27 @@ describe("markdown heading anchors and cross-doc links", () => {
       currentDocPath: manifest.vocabularyIndex.path,
       githubBaseBlobUrl: "https://github.com/owner/repo/blob/main",
     });
-    assert.match(vocabIndexHtml, /<a href="#usage-and-framing" class="md-anchor-link">/);
-    assert.match(vocabIndexHtml, /data-open-doc="vocabulary:typography"/);
-    assert.match(vocabIndexHtml, /data-open-doc="vocabulary:audio-dsp"/);
+    assert.match(vocabIndexHtml, /data-open-doc="vocabulary:domain:design"/);
+    assert.match(vocabIndexHtml, /data-open-doc="vocabulary:domain:games"/);
+    assert.match(vocabIndexHtml, /data-open-doc="vocabulary:domain:audio"/);
+
+    const designDomain = manifest.vocabDomains.find((d) => d.slug === "design");
+    assert.ok(designDomain);
+    const designHtml = renderMarkdownHtml(designDomain.content, {
+      docsByPath,
+      currentDocPath: designDomain.path,
+      githubBaseBlobUrl: "https://github.com/owner/repo/blob/main",
+    });
+    assert.match(designHtml, /data-open-doc="vocabulary:typography"/);
+
+    const audioDomain = manifest.vocabDomains.find((d) => d.slug === "audio");
+    assert.ok(audioDomain);
+    const audioHtml = renderMarkdownHtml(audioDomain.content, {
+      docsByPath,
+      currentDocPath: audioDomain.path,
+      githubBaseBlobUrl: "https://github.com/owner/repo/blob/main",
+    });
+    assert.match(audioHtml, /data-open-doc="vocabulary:audio-dsp"/);
 
     const guide = manifest.guides[0];
     assert.ok(guide);

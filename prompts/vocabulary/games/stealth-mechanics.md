@@ -1,0 +1,58 @@
+# Stealth Mechanics
+
+## Concealment, Visibility, and Sound
+
+- Light-and-shadow visibility meters (light gem)
+- Surface-material footstep noise (carpet, tile, gravel, broken glass)
+- Movement stance profiles (sprint, walk, crouch, prone)
+- Foliage, locker, wardrobe, and air-vent hiding spots
+- Corner-peeking, leaning, and keyhole observation
+- Silhouette contrast against bright doorways and skylights
+- Light-source extinguishing (switches, snuffing, EMP)
+- Environmental noise-masking (thunder, machinery, intercoms)
+- Peripheral vs. central vision-cone detection speed
+- Electronic sensor evasion (cameras, laser grids, motion detectors)
+- Guard patrol-route observation and timing gaps
+- Footprint trails, bloodstains, and open-door suspicion clues
+- Night-vision, thermal, and acoustic-pulse recon tools
+- Directional detection meters and near-spot grace cues
+- Short-range shadow-dash sightline skipping
+- Weapon holster concealment and suspicious-item frisking
+
+## Social Stealth, Disguises, and Infiltration
+
+- Crowd blending and public-activity hiding spots
+- Disguise hierarchies and role-matching enforcer NPCs
+- Public, trespassing, and hostile-zone clearance boundaries
+- Lockpicking minigames, keycards, keypads, and passcodes
+- Security-terminal hacking and camera-feed looping
+- Fuse-box power sabotage and blackout cascades
+- Alarm panels, radio-call interrupts, and lockdown shutters
+- Multi-path infiltration (vents, ledges, sewers, rooftops, disguises)
+- Checkpoint smuggling and concealed briefcase stashes
+- Eavesdropping opportunities and social-engineering reveals
+- Poisoning, staged accidents, and plausible-deniability setups
+- Trespassing escort-out grace before lethal escalation
+- Guard shift handoffs and scheduled routine disruptions
+- Credential checks, witness silencing, and security-tape erasure
+- Tripwire disarming, trap repurposing, and mine defusal
+- Pre-mission loadout planning and dead-drop gear stashes
+
+## Takedowns, Escalation, and Playstyle Spectrum
+
+- Acoustic and visual lures (coins, whistles, thrown bottles, decoys)
+- Lethal vs. non-lethal takedowns and unconscious wake-up timers
+- Aerial drop, ledge-pull, and corner-ambush takedowns
+- Body dragging, container hiding, and corpse-discovery alerts
+- Tranquilizer darts, stun mines, and silent ranged tools
+- Breaking line-of-sight and last-known-position lures
+- Alert-to-search escalation tiers (investigate, sweep, combat, lockdown)
+- Guard radio check-ins and missing-patrolman suspicion
+- Panic-room retreats and target evacuation triggers
+- Smoke bombs, flashbangs, and rapid disengage escapes
+- Ghost playstyle (zero detection, zero alarms, zero kills)
+- Panther (predatory silent-hunter) vs. assault playstyle spectrum
+- Adaptive enemy countermeasures (helmets, floodlights, mines)
+- Quick-save experimentation vs. ironman tension runs
+- End-of-mission stealth ratings (spotted count, bodies found, alarms)
+- Non-lethal pacifist completion constraints

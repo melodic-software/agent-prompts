@@ -229,7 +229,7 @@ export function useAppState(manifest: Manifest) {
     (tab: ActiveTab, id: string, hash?: string) => {
       setNav(tab);
       if (tab === "rules") setSelectedRuleId(id);
-      else if (tab === "vocabulary") vocab.setActiveVocabId(id);
+      else if (tab === "vocabulary") vocab.openVocabDoc(id);
       else if (tab === "guides") setActiveGuideId(id);
       else if (tab === "prompts") {
         setSelectedSlug(id);
@@ -237,7 +237,7 @@ export function useAppState(manifest: Manifest) {
       }
       setPendingHash(hash ? { tab, id, hash, nonce: Date.now() } : null);
     },
-    [vocab.setActiveVocabId],
+    [vocab.openVocabDoc],
   );
 
   function attachVocabsToComposer(slugs: readonly string[]) {

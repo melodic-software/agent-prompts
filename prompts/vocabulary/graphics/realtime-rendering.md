@@ -68,16 +68,7 @@
 - Specular aliasing / mip mapping / anisotropic filtering
 - Temporal stability / flicker / blue noise dithering
 
-## 2D, Stylized, XR Rendering, and Graphics QA
+## Look Development and Graphics QA
 
-- Non-photorealistic rendering (cel / toon shading, quantized ramps)
-- Stylized outlines (extrusion, Sobel, Fresnel rim) / halftone / hatching
-- 2D sprite batching / texture atlases / nine-slice scaling
-- Pixel-perfect snapping
-- Stereoscopic / multi-view rendering
-- Foveated rendering
-- VR comfort / locomotion / stable horizon
-- Lens distortion and chromatic pre-warp
-- Asynchronous reprojection / timewarp / motion-to-photon latency
 - Look development / reference matching / A/B captures / blind review
 - Visual regression testing / bisecting regressions / GPU frame capture

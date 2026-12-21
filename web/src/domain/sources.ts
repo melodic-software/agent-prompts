@@ -125,7 +125,11 @@ export function buildSourceFilesMap(
   }
 
   for (const vocab of attachedVocabs) {
-    const key = vocab.isLocal ? `local-vocab/${vocab.slug}.md` : `vocabulary/${vocab.slug}.md`;
+    const key = vocab.isLocal
+      ? `local-vocab/${vocab.slug}.md`
+      : vocab.path
+        ? vocab.path.replace(/^prompts\//, "")
+        : `vocabulary/${vocab.slug}.md`;
     map[key] = { path: vocab.isLocal ? null : vocab.path, content: vocab.content };
   }
   return map;

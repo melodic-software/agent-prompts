@@ -134,12 +134,34 @@ describe("web architecture invariants", () => {
     );
   });
 
-  test("generated manifest covers every atomic prompts/vocabulary/*.md file, presets, and guides 1:1", () => {
-    const vocabFiles = fs
-      .readdirSync(path.join(repoDir, "prompts", "vocabulary"), { withFileTypes: true })
-      .filter((d) => d.isFile() && d.name.endsWith(".md") && d.name !== "README.md")
-      .map((d) => `prompts/vocabulary/${d.name}`)
+  test("generated manifest covers every 3-hop prompts/vocabulary/<domain>/<slug>.md file, domains, presets, and guides 1:1", () => {
+    const vocabRoot = path.join(repoDir, "prompts", "vocabulary");
+    const domainDirs = fs
+      .readdirSync(vocabRoot, { withFileTypes: true })
+      .filter((d) => d.isDirectory())
+      .map((d) => d.name)
       .sort((a, b) => a.localeCompare(b));
+
+    assert.equal(domainDirs.length, 9);
+    const manifestDomainSlugs = manifest.vocabDomains
+      .map((d) => d.slug)
+      .sort((a, b) => a.localeCompare(b));
+    assert.deepEqual(manifestDomainSlugs, domainDirs);
+
+    const vocabFiles = [];
+    for (const domSlug of domainDirs) {
+      const domDir = path.join(vocabRoot, domSlug);
+      assert.ok(
+        fs.existsSync(path.join(domDir, "README.md")),
+        `Missing domain sub-index prompts/vocabulary/${domSlug}/README.md`,
+      );
+      const files = fs
+        .readdirSync(domDir, { withFileTypes: true })
+        .filter((d) => d.isFile() && d.name.endsWith(".md") && d.name !== "README.md")
+        .map((d) => `prompts/vocabulary/${domSlug}/${d.name}`);
+      vocabFiles.push(...files);
+    }
+    vocabFiles.sort((a, b) => a.localeCompare(b));
 
     assert.equal(
       manifest.rulesDocs.filter((doc) => doc.group === "Vocabulary").length,
@@ -151,8 +173,16 @@ describe("web architecture invariants", () => {
     const manifestVocabPaths = manifest.vocabularies
       .map((doc) => doc.path)
       .sort((a, b) => a.localeCompare(b));
-    assert.equal(vocabFiles.length, 84);
+    assert.equal(vocabFiles.length, 119);
     assert.deepEqual(manifestVocabPaths, vocabFiles);
+
+    const domainSlugSet = new Set(domainDirs);
+    const vocabSlugSet = new Set(manifest.vocabularies.map((v) => v.slug));
+    assert.equal(
+      vocabSlugSet.size,
+      manifest.vocabularies.length,
+      "Global vocab slugs must be unique",
+    );
 
     for (const vocab of manifest.vocabularies) {
       assert.doesNotMatch(
@@ -160,13 +190,29 @@ describe("web architecture invariants", () => {
         /(^|-)and(-|$)|(^|-)or(-|$)/,
         `Vocabulary slug "${vocab.slug}" must stay single-concern (no compound and/or)`,
       );
+      assert.ok(domainSlugSet.has(vocab.domainSlug), `Unknown domainSlug on ${vocab.slug}`);
+      assert.ok(vocab.subGroup.length > 0, `${vocab.slug} must have a subGroup`);
+      assert.ok(vocab.tierOrder >= 0, `${vocab.slug} must have a non-negative tierOrder`);
+      assert.ok(vocab.scope.length > 0, `${vocab.slug} must have at least one scope`);
+      assert.ok(vocab.previewTerms.length > 0, `${vocab.slug} must have previewTerms`);
       assert.ok(vocab.termCount > 0, `${vocab.slug} must have parsed terms`);
+      for (const rel of vocab.related) {
+        assert.ok(
+          vocabSlugSet.has(rel),
+          `Vocabulary "${vocab.slug}" references unknown related slug "${rel}"`,
+        );
+      }
     }
 
-    assert.equal(manifest.vocabPresets.length, 9);
-    const vocabSlugSet = new Set(manifest.vocabularies.map((v) => v.slug));
+    assert.equal(manifest.vocabPresets.length, 19);
     for (const preset of manifest.vocabPresets) {
       assert.ok(preset.slugs.length > 0, `Preset ${preset.id} must include slugs`);
+      if (preset.domainSlug !== null) {
+        assert.ok(
+          domainSlugSet.has(preset.domainSlug),
+          `Preset "${preset.name}" references unknown domainSlug "${preset.domainSlug}"`,
+        );
+      }
       for (const slug of preset.slugs) {
         assert.ok(
           vocabSlugSet.has(slug),
