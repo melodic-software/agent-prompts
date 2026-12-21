@@ -21,22 +21,16 @@
 - Inertia
 - Input responsiveness / input sanitization
 
-## Combat, Aiming, and Tactile Feedback
+## Combat Feel and Tactile Feedback
 
 - Hitstop / freeze frames
 - Impact frame
 - Hit confirmation
-- Screen shake / trauma
 - Directional recoil
 - Juice
 - Feedback layering (sound, visual, haptic)
-- Haptics / rumble / force feedback
-- Adaptive triggers
 - Aim assist / bullet magnetism
 - Sticky reticle / reticle bloom
-- Input dead zones (axial vs. radial)
-- Response curves / turn rate sensitivity curves
-- Aim acceleration
 - Readability / telegraphing / anticipation cues
 - Hitbox / hurtbox / pushbox
 - Frame data (startup, active, recovery, frame advantage)
@@ -48,19 +42,12 @@
 - Teching / recovery
 - Edge guard / ledge trap
 
-## Camera Craft
+## Kinetic Camera Juice
 
-- Camera lead / look-ahead
+- Screen shake / trauma
+- Camera damping
 - Velocity framing
-- Camera damping / critically damped springs
-- Spring-arm collision avoidance / occlusion pullback
-- Framing deadzone / soft-zone
-- Camera bounds / lock zones
-- Camera rails and splines
-- Camera blending / priority stack
-- Target lock-on
-- Multi-target framing
-- Composition thirds
 - FOV kick
 - Dutch tilt
 - Speed lines
+- Target lock-on

@@ -24,7 +24,9 @@
 - Blend shapes / morph targets
 - Corrective blend shapes
 - Facial rigging (FACS)
+- Visemes and automated lip-sync
 - Animation retargeting
+- Motion-capture cleanup and skeletal retargeting
 - Curve quantization
 - Animation compression
 - Pose mirroring
@@ -50,6 +52,7 @@
 - Inverse kinematics (IK)
 - Two-bone IK / FABRIK / CCD
 - Foot planting / foot locking
+- Foot-skate suppression
 - Terrain adaptation
 - Look-at / aim-offset constraints
 - Procedural animation
@@ -57,4 +60,5 @@
 - Ragdoll
 - Active / powered ragdoll
 - Physical hit reactions
+- Directional additive hit-reactions
 - Hair / fur strands and cloth simulation

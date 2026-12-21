@@ -13,6 +13,8 @@
 - Rule-based systems
 - Monte Carlo tree search (MCTS)
 - Minimax / alpha-beta pruning
+- Smart objects / interaction slots
+- NPC daily schedules / routine cycles
 - Scripted encounter triggers
 
 ## Perception, Memory, and Group Tactics
@@ -22,6 +24,7 @@
 - Sound propagation sensing
 - Awareness states (unaware, suspicious, alerted)
 - Memory decay / last-known position
+- Difficulty-scaled reaction latency
 - AI director / pacing manager
 - Combat tokens / attack slots
 - Squad coordination
@@ -34,6 +37,7 @@
 
 - Navigation mesh (NavMesh)
 - Off-mesh links
+- Traversal nav-links (vault, climb, drop)
 - Dynamic carving / obstacle cutting
 - Nav-tile streaming and rebuilds
 - `A*` search
@@ -54,6 +58,7 @@
 - Flocking / boids (separation, alignment, cohesion)
 - Reciprocal velocity obstacles (RVO)
 - Optimal reciprocal collision avoidance (ORCA)
+- Dynamic local avoidance layers
 - Influence maps
 - Spatial heat / desirability grids
 - Crowd density management
