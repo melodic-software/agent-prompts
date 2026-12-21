@@ -1,5 +1,7 @@
 import {
+  appendGroundingAnchor,
   applyStandaloneEffectiveDefaults,
+  extractGroundingAnchor,
   getParamValue,
   renderParameterizedBody,
   resolveGeneralTaskSection,
@@ -399,7 +401,12 @@ export function buildAssembledPrompt(options: {
     applyVoiceSte: Boolean(effective.voiceSteOn && steItem && item.slug !== steItem.slug),
   };
 
-  if (effective.outputMode === "task-only") return { text: buildTaskOnlyPrompt(ctx), effective };
-  if (effective.outputMode === "compact") return { text: buildCompactPrompt(ctx), effective };
-  return { text: buildInlinePrompt(ctx), effective };
+  const anchor = extractGroundingAnchor(manifest.standalone);
+  if (effective.outputMode === "task-only") {
+    return { text: appendGroundingAnchor(buildTaskOnlyPrompt(ctx), anchor), effective };
+  }
+  if (effective.outputMode === "compact") {
+    return { text: appendGroundingAnchor(buildCompactPrompt(ctx), anchor), effective };
+  }
+  return { text: appendGroundingAnchor(buildInlinePrompt(ctx), anchor), effective };
 }

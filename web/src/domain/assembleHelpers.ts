@@ -109,6 +109,17 @@ export function stripStandalonePlaceholderFooter(standalone: string): string {
   return taskIdx > 0 ? standalone.slice(0, taskIdx).trim() : standalone.trim();
 }
 
+export function extractGroundingAnchor(standalone: string): string {
+  const match = /\n## Grounding Anchor\b[\s\S]*$/.exec(standalone);
+  return match ? match[0].trim() : "";
+}
+
+export function appendGroundingAnchor(body: string, anchor: string): string {
+  const trimmed = body.trim();
+  if (!anchor || /^## Grounding Anchor\b/m.test(trimmed)) return trimmed;
+  return `${trimmed}\n\n---\n\n${anchor}`;
+}
+
 export function applyStandaloneEffectiveDefaults(
   standalone: string,
   effective: EffectiveSettings,

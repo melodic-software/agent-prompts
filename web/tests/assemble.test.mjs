@@ -479,4 +479,25 @@ describe("prompt assembly", () => {
     assert.ok(sourceFiles["local-vocab/local-billing.md"]);
     assert.equal(sourceFiles["local-vocab/local-billing.md"]?.path, null);
   });
+
+  test("appends the Grounding Anchor exactly once at the end of Inline, Compact URLs, and Task only outputs", () => {
+    const item = findPrompt("ablate-agent-text");
+    const profile = createDefaultUniversalProfile();
+    for (const outputMode of ["inline", "compact", "task-only"]) {
+      const out = buildAssembledPrompt({
+        manifest,
+        item,
+        profile,
+        overridesOn: false,
+        sessionOverrides: { ...EMPTY_SESSION_OVERRIDES, outputMode },
+        paramValues: {},
+      });
+      const matches = out.text.match(/^## Grounding Anchor$/gm) ?? [];
+      assert.equal(matches.length, 1, `Expected 1 Grounding Anchor in ${outputMode} mode`);
+      assert.match(
+        out.text,
+        /## Grounding Anchor\n\nDrive every decision, design, implementation, and recommendation[\s\S]*never training-memory guesses or unverified assumptions\.$/,
+      );
+    }
+  });
 });
