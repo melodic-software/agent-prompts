@@ -19,16 +19,20 @@ Closed category set: `Code Quality`, `Performance`, `Testing`, `UX & Copy`, `Age
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | [ablate-agent-text](ablate-agent-text/README.md) | Agent Ops | Task | `prompt.md`, `verbatim.md` | `SCOPE`, `TASK_COUNT`, `REPLICATES`, `PRUNE_RULE`, `CONDITIONS`, `OUTPUT_MODE` | `antigravity`, `claude-code`, `cursor` | Lauren Tan (`@poteto`) |
 | [apply-simplified-technical-english](apply-simplified-technical-english/README.md) | UX & Copy | Overrides / Standalone | `verbatim.md` | None (verbatim) | None | Thomas Yu (`@tommyyu`) / `@karpathy` |
+| [audit-analysis-fidelity](audit-analysis-fidelity/README.md) | Code Quality | Task | `prompt.md` | `TARGET_ARTIFACTS`, `MAX_FINDINGS` | None | Original (`agent-prompts`) |
+| [audit-branch-security](audit-branch-security/README.md) | Code Quality | Task | `prompt.md` | `BASE_REF`, `FOCUS_AREAS`, `CONFIDENCE_FLOOR` | None | Original (`agent-prompts`) |
 | [audit-codebase-simplification](audit-codebase-simplification/README.md) | Code Quality | Task | `prompt.md`, `verbatim.md` | `SCOPE`, `STACK_FOCUS`, `OUTPUT_MODE` | None | Jakub Krehel (`@jakubkrehel`) |
 | [audit-dependencies](audit-dependencies/README.md) | Code Quality | Task | `prompt.md`, `verbatim.md` | `SCOPE`, `OPTIMIZE_FOR`, `OUTPUT_MODE` | None | Chris (`@_khrus`) |
 | [audit-design-ux-dx](audit-design-ux-dx/README.md) | UX & Copy | Task | `prompt.md` | `SCOPE`, `DOMAINS`, `DESIGN_SYSTEM`, `OUTPUT_MODE` | None | Original (`agent-prompts`) |
 | [audit-hot-path-queries](audit-hot-path-queries/README.md) | Performance | Task | `prompt.md`, `verbatim.md` | `SCOPE`, `DATA_STORE`, `OUTPUT_MODE` | None | Mohak Bajaj (`@MohakBajaj5`) |
 | [audit-unbounded-queries](audit-unbounded-queries/README.md) | Performance | Task | `prompt.md`, `verbatim.md` | `SCOPE`, `PAGINATION_STYLE`, `MAX_PAGE_SIZE`, `SEED_ROW_COUNT`, `OUTPUT_MODE` | None | Mohak Bajaj (`@MohakBajaj5`) |
+| [build-run-verification-skill](build-run-verification-skill/README.md) | Testing | Task | `prompt.md` | `TARGET_SCOPE`, `OUTPUT_FORMAT` | None | Original (`agent-prompts`) |
 | [drain-repository-backlog](drain-repository-backlog/README.md) | Backlog | Task | `prompt.md` | `TARGET`, `WORK_SCOPE`, `STALE_PR_POLICY`, `WORK_ITEM_FILTER`, `UNCLEAR_ITEM_ACTION`, `DELIVERY_MODE` | `antigravity`, `claude-code` | Original (`agent-prompts`) |
 | [eliminate-layout-shifts](eliminate-layout-shifts/README.md) | UX & Copy | Task | `prompt.md`, `verbatim.md` | `APP_TARGET`, `VIEWPORTS`, `NETWORK_PROFILE`, `OUTPUT_MODE` | `antigravity`, `claude-code` | Emil Kowalski (`@emilkowalski`) |
 | [optimize-slow-tests](optimize-slow-tests/README.md) | Testing | Task | `prompt.md`, `verbatim.md` | `SCOPE`, `TOP_N`, `OUTPUT_MODE` | None | Chris (`@_khrus`) |
 | [prune-low-value-tests](prune-low-value-tests/README.md) | Testing | Task | `prompt.md`, `verbatim.md` | `SCOPE`, `OUTPUT_MODE` | None | Pontus Abrahamsson (`@pontusab`) |
 | [reframe-problem-vocabulary](reframe-problem-vocabulary/README.md) | Agent Ops | Task | `prompt.md`, `verbatim.md` | `SCOPE`, `TERM_COUNT`, `NEIGHBOR_FIELDS`, `OUTPUT_MODE` | None | Lauren Tan (`@poteto`) / `pstack` |
+| [research-topic-verified](research-topic-verified/README.md) | Agent Ops | Task | `prompt.md` | `RESEARCH_QUESTION`, `DECISION_CONTEXT`, `RECENCY_WINDOW` | None | Original (`agent-prompts`) |
 | [rethink-project](rethink-project/README.md) | Code Quality | Task | `verbatim.md` | None (verbatim) | `antigravity`, `claude-code` | Gabriel (`@gabriel1`) via Owen Gretzinger |
 | [simplify-repository](simplify-repository/README.md) | Code Quality | Task | `prompt.md` | `SCOPE`, `INCLUDE_DOCS`, `VERIFY_LEVEL`, `DELIVERY_MODE`, `HARNESS_OVERLAY` | `antigravity`, `claude-code` | Original (`agent-prompts`) |
 | [tighten-copywriting](tighten-copywriting/README.md) | UX & Copy | Task | `prompt.md`, `verbatim.md` | `SCOPE`, `AUDIENCE`, `OUTPUT_MODE` | None | Dave Jeffery (`@DaveJ`) |
