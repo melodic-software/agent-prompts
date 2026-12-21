@@ -178,6 +178,7 @@ scan_domains_and_slices() {
     domain="${domain_dir##*/}"
     if [[ ! "$domain" =~ $SLUG_RE ]]; then
       fail "invalid vocabulary domain directory (expected lowercase slug): $domain_dir"
+      continue
     elif [[ "$domain" =~ $VOCAB_COMPOUND_RE ]]; then
       fail "compound vocabulary domain directory not permitted (without and/or): $domain_dir"
     fi
@@ -198,10 +199,13 @@ scan_domains_and_slices() {
 parse_root_domains_table() {
   local ln dom slice_str saw_row=0
   # shellcheck disable=SC2016  # awk program uses literal $0
-  while IFS=$'\t' read -r ln dom slice_str; do
+  while IFS=$'\034' read -r ln dom slice_str; do
     [[ -z "${ln:-}" ]] && continue
     saw_row=1
-    [[ -z "$dom" ]] && continue
+    if [[ -z "$dom" ]]; then
+      fail "domain row missing <domain>/README.md index link in $VOCAB_README:$ln"
+      continue
+    fi
     if [[ "$slice_str" == "__NONE__" ]]; then
       fail "missing slice count for domain '$dom' in $VOCAB_README:$ln"
     elif [[ ! "$slice_str" =~ ^[0-9]+$ ]]; then
@@ -248,7 +252,7 @@ parse_root_domains_table() {
           gsub(/^[[:space:]]+|[[:space:]]+$/, "", sc)
           if (sc == "") sc = "__NONE__"
         }
-        printf "%d\t%s\t%s\n", FNR, dom, sc
+        printf "%d\034%s\034%s\n", FNR, dom, sc
       }
     ' "$VOCAB_README"
   )
@@ -393,7 +397,7 @@ validate_root_index() {
         fail_orphan "orphan domain index not linked from $VOCAB_README: $domain_readme"
       fi
     fi
-    if [[ -v "DOMAIN_DECLARED_SLICES[$domain]" ]]; then
+    if [[ -n "${DOMAIN_DECLARED_SLICES[$domain]:-}" ]]; then
       declared="${DOMAIN_DECLARED_SLICES[$domain]}"
       actual="${DOMAIN_ACTUAL_SLICES[$domain]:-0}"
       if ((actual != declared)); then

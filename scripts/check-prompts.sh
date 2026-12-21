@@ -433,11 +433,16 @@ validate_pointers() {
 }
 
 run_vocabulary_validator() {
-  local vocab_validator="$SCRIPT_DIR/check-vocabulary.sh" out rc=0 v_orphans=0 v_chains=0 v_failures=0 tok
+  local vocab_validator="$SCRIPT_DIR/check-vocabulary.sh" repo_vocab_validator out rc=0 v_orphans=0 v_chains=0 v_failures=0 tok
   local -a toks=()
   if [[ ! -x "$vocab_validator" ]]; then
-    fail "missing executable vocabulary validator: $vocab_validator"
-    return 0
+    repo_vocab_validator="$(cd -- "$PROMPTS_DIR/.." 2>/dev/null && pwd)/scripts/check-vocabulary.sh"
+    if [[ -x "$repo_vocab_validator" ]]; then
+      vocab_validator="$repo_vocab_validator"
+    else
+      fail "missing executable vocabulary validator: $vocab_validator"
+      return 0
+    fi
   fi
   out="$("$vocab_validator" --prompts-dir "$PROMPTS_DIR")" || rc=$?
   IFS=$'\t' read -ra toks <<<"$out"

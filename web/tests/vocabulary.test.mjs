@@ -24,6 +24,7 @@ import {
   parseSlugListInput,
   resolveVocabDocs,
 } from "../src/domain/vocabulary.ts";
+import { normalizeCustomPreset, normalizeLocalVocab } from "../src/state/storage.ts";
 
 const testDir = path.dirname(fileURLToPath(import.meta.url));
 const manifestPath = path.resolve(testDir, "../src/generated/manifest.json");
@@ -336,5 +337,54 @@ describe("vocabulary domain helpers", () => {
     assert.deepEqual(meta.headings, ["Core"]);
     assert.equal(meta.termCount, 2);
     assert.ok(meta.bytes > 0);
+  });
+
+  test("parseSlugListInput strips bold markdown markers around slugs", () => {
+    const parsed = parseSlugListInput(
+      "**layout**, *typography*, `game-feel`",
+      manifest.vocabularies,
+    );
+    assert.deepEqual(
+      parsed.matched.map((d) => d.slug),
+      ["layout", "typography", "game-feel"],
+    );
+    assert.deepEqual(parsed.unknown, []);
+  });
+
+  test("normalizeLocalVocab and normalizeCustomPreset migrate legacy records safely", () => {
+    const legacyDoc = normalizeLocalVocab({
+      id: "legacy-craft",
+      slug: "legacy-craft",
+      title: "Legacy Craft",
+      cluster: "My Team",
+      content: "# Legacy Craft\n\n## Core\n\n- First hook\n- Second hook\n",
+    });
+    assert.equal(legacyDoc.domainSlug, "local");
+    assert.equal(legacyDoc.domain, "My Team");
+    assert.equal(legacyDoc.subGroup, "Local");
+    assert.deepEqual(legacyDoc.scope, ["Local"]);
+    assert.deepEqual(legacyDoc.related, []);
+    assert.deepEqual(legacyDoc.previewTerms, ["First hook", "Second hook"]);
+    assert.equal(legacyDoc.termCount, 2);
+
+    const malformedDoc = normalizeLocalVocab({
+      slug: "bad-types",
+      scope: "not-an-array",
+      related: 42,
+      previewTerms: null,
+      content: "- Safe term\n",
+    });
+    assert.deepEqual(malformedDoc.scope, ["Local"]);
+    assert.deepEqual(malformedDoc.related, []);
+    assert.deepEqual(malformedDoc.previewTerms, ["Safe term"]);
+
+    const legacyPreset = normalizeCustomPreset({
+      id: "legacy-p",
+      name: "Legacy Bundle",
+      slugs: ["layout", "", 123, "typography"],
+    });
+    assert.equal(legacyPreset.domainSlug, null);
+    assert.deepEqual(legacyPreset.slugs, ["layout", "typography"]);
+    assert.equal(legacyPreset.isCustom, true);
   });
 });

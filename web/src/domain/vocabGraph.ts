@@ -293,7 +293,7 @@ export function parseSlugListInput(
     .map((part) =>
       part
         .trim()
-        .replace(/^[-*•`"'([]+|[,;:`"')\].]+$/g, "")
+        .replace(/^[-*•`"'([]+|[*`,;:"')\].]+$/g, "")
         .replace(/^.*\/([^/]+)$/, "$1")
         .replace(/\.md$/i, "")
         .toLowerCase(),

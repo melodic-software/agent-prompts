@@ -18,13 +18,13 @@ Perform a strictly read-only vocabulary selection for `PROJECT_BRIEF` using thre
 
 ### 2. Three-Hop Index Traversal
 
-1. **Hop 1 — Root index:** Read `prompts/vocabulary/README.md` locally first, or fetch `<PROMPTS_BASE_URL>/vocabulary/README.md` when working remotely.
+1. **Hop 1 — Root index:** Read `prompts/vocabulary/README.md` locally first, or fetch `<PROMPTS_BASE_URL>/vocabulary/README.md` (resolving `<PROMPTS_BASE_URL>` to the supplied `Prompts base` URL when working remotely).
 2. **Hop 2 — Matching domain sub-indexes:**
-   - If `DOMAINS` is explicit, open only those `prompts/vocabulary/<domain>/README.md` sub-indexes.
-   - If `DOMAINS` is `auto`, select only the 1–3 domains whose `Covers` summary matches the active project risks and open only those `<domain>/README.md` files.
+   - If `DOMAINS` is explicit, open those `prompts/vocabulary/<domain>/README.md` sub-indexes as the initial domain set (cross-domain `Related` verification in Hop 3 may still open a referenced domain's `README.md` unless excluded by `SCOPE_CONSTRAINTS`).
+   - If `DOMAINS` is `auto`, select the 1–3 initial domains whose `Covers` summary matches the active project risks (under `multi-agent-packages`, apply the 1–3 initial domain cap per specialist role rather than globally) and open only those `<domain>/README.md` files.
 3. **Hop 3 — Macro → Micro filtering and cross-domain links:**
    - Walk each opened domain sub-index top-to-bottom (Macro → Micro). Match each candidate slice against `Scope`, `When to Load`, and `SCOPE_CONSTRAINTS`.
-   - Follow `Related` slugs across domain boundaries when a critical dependency bridges into another discipline (verify any cross-domain slug against its owning `<domain>/README.md` before recommending it).
+   - Follow `Related` slugs across domain boundaries when a critical dependency bridges into another discipline; you may open the referenced owning `<domain>/README.md` solely to verify any followed `Related` slug before recommending it.
    - Do not load full `<slug>.md` bodies during selection unless two candidates are genuinely ambiguous after reading their sub-index metadata.
 
 ### 3. Package Construction

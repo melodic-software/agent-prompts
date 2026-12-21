@@ -74,6 +74,10 @@ export function useVocabularyState(options: {
       setVocabScopeRaw("all");
       setVocabSearchRaw("");
       setVocabOnlySelectedRaw(false);
+    } else if (mode === "all") {
+      setVocabScopeRaw("all");
+      setVocabSearchRaw("");
+      setVocabOnlySelectedRaw(false);
     }
   }, []);
 

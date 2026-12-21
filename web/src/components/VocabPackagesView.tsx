@@ -156,7 +156,7 @@ export function VocabPackagesView(props: VocabPackagesViewProps) {
     const result: PackageGroup[] = [];
     if (custom.length > 0) result.push({ title: "Your Saved Packages", items: custom });
     if (domainLocal.length > 0) {
-      result.push({ title: "Game-Dev & Visual Starter Packages", items: domainLocal });
+      result.push({ title: "Domain Starter Packages", items: domainLocal });
     }
     if (crossDomain.length > 0) {
       result.push({ title: "Cross-Domain Starter Packages", items: crossDomain });

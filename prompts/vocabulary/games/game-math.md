@@ -49,7 +49,8 @@
 - Pointy-top vs. flat-top hex layout and cube-coordinate rounding
 - Hex-grid distance, ring, spiral, and line-drawing algorithms
 - Isometric diamond-grid projection and screen-to-tile picking
-- Bresenham / DDA grid supercover line traversal
+- Bresenham line rasterization (one cell per major-axis step)
+- Supercover and voxel-DDA grid traversal (every crossed cell)
 - Morton / Z-order space-filling curves for spatial locality
 - Floating-point precision loss and catastrophic cancellation
 - Relative vs. absolute epsilon tolerances for geometry predicates
