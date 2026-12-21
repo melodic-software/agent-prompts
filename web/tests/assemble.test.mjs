@@ -479,4 +479,48 @@ describe("prompt assembly", () => {
     assert.ok(sourceFiles["local-vocab/local-billing.md"]);
     assert.equal(sourceFiles["local-vocab/local-billing.md"]?.path, null);
   });
+
+  test("appends the Grounding Anchor at the end of Inline, Compact URLs, and Task only outputs", () => {
+    const taskItem = findPrompt("ablate-agent-text");
+    const generalItem = createGeneralSessionItem(manifest.headSha);
+    const profile = createDefaultUniversalProfile();
+    const anchorRe =
+      /## Grounding Anchor\n\nDrive every decision, design, implementation, and recommendation[\s\S]*never training-memory guesses or unverified assumptions\.$/;
+
+    for (const item of [taskItem, generalItem]) {
+      for (const outputMode of ["inline", "compact", "task-only"]) {
+        for (const wrapperOn of [true, false]) {
+          const out = buildAssembledPrompt({
+            manifest,
+            item,
+            profile,
+            overridesOn: false,
+            sessionOverrides: { ...EMPTY_SESSION_OVERRIDES, outputMode, wrapperOn },
+            paramValues: {},
+          });
+          const matches = out.text.match(/^## Grounding Anchor$/gm) ?? [];
+          assert.equal(
+            matches.length,
+            1,
+            `Expected 1 Grounding Anchor for ${item.slug} (${outputMode}, wrapper=${wrapperOn})`,
+          );
+          assert.match(out.text, anchorRe);
+        }
+      }
+    }
+
+    const withHeadingInBrief = buildAssembledPrompt({
+      manifest,
+      item: generalItem,
+      profile,
+      overridesOn: false,
+      sessionOverrides: { ...EMPTY_SESSION_OVERRIDES, outputMode: "inline" },
+      paramValues: {
+        [generalItem.slug]: {
+          TASK_BRIEF: "Review ## Grounding Anchor wording.\n\n## Grounding Anchor\n\nUser note.",
+        },
+      },
+    });
+    assert.match(withHeadingInBrief.text, anchorRe);
+  });
 });

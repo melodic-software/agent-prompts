@@ -69,6 +69,10 @@
 | Reviewing a diff or pull request adversarially or running a closed-set audit | [workflows/review-and-audit.md](workflows/review-and-audit.md) | Step-by-step defect-only review, trust-boundary checks, rework re-audit, and acyclic sweeps |
 | Mining past session transcripts to update these prompts | [workflows/mine-and-curate-prompts.md](workflows/mine-and-curate-prompts.md) | Transcript extraction, fault triage, tier placement, and bloat-free prompt updates |
 
+## Grounding Anchor
+
+Drive every decision, design, implementation, and recommendation from the aggregation of live workspace data, facts, metrics, and truth, grounded in the latest consensus from official, authoritative, and trusted sources (official documentation, specifications, standards bodies, benchmarks, peer-reviewed research, technical books, recognized industry experts, and practitioner guidance)—never training-memory guesses or unverified assumptions.
+
 ---
 
 ## Task

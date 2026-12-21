@@ -33,6 +33,7 @@
 - Instant rollback vs. forward-fix strategy
 - Rollback readiness verification
 - Backward-compatible persistence checks
+- Client-server version skew recovery (chunk retention and stale-asset reload)
 - Graceful deprecation and sunset windows
 - End-of-Life (EOL) retirement
 

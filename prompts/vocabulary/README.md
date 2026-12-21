@@ -91,6 +91,7 @@ Single-concern domain term lists organized by discipline. Open this index first 
 | Title | File | When to Load |
 | :--- | :--- | :--- |
 | Software Architecture | [software-architecture.md](software-architecture.md) | Modular boundaries, architectural styles, coupling/cohesion, and brownfield modernization |
+| Software Qualities | [software-qualities.md](software-qualities.md) | Runtime and evolution `-ilities`, non-functional quality attributes, and foundational engineering laws |
 | Domain Modeling | [domain-modeling.md](domain-modeling.md) | Bounded contexts, ubiquitous language, aggregates, value objects, invariants, and events |
 | Distributed Systems | [distributed-systems.md](distributed-systems.md) | Consensus, replication, consistency models, partitioning, clocks, and failure modes |
 | Messaging | [messaging.md](messaging.md) | Queues, event streams, delivery semantics, outbox/inbox, sagas, backpressure, and dead-lettering |
@@ -149,7 +150,7 @@ Single-concern domain term lists organized by discipline. Open this index first 
 | Product & UX | Discovery, requirements, cognitive usability, flows, forms, IA, and microcopy | `product-discovery`, `product-requirements`, `ux-psychology`, `usability`, `user-flows`, `forms`, `information-architecture`, `ux-writing`, `experimentation`, `ethical-design` |
 | Growth, Copy & Behavior | Activation, retention, behavioral mechanics, persuasive copy, and ethical guardrails | `behavioral-design`, `gamification`, `retention-mechanics`, `copywriting`, `ethical-design`, `experimentation` |
 | AI Product & Agents | Generative UI patterns, agent architecture, evals, retrieval, and AI reliability | `ai-interaction-design`, `agent-engineering`, `ai-evals`, `ai-retrieval`, `ai-reliability` |
-| Backend API & Data | Service contracts, modular architecture, domain modeling, storage, caching, and security | `api-design`, `software-architecture`, `domain-modeling`, `databases`, `caching`, `messaging`, `security`, `identity` |
+| Backend API & Data | Service contracts, modular architecture, domain modeling, storage, caching, and security | `api-design`, `software-architecture`, `software-qualities`, `domain-modeling`, `databases`, `caching`, `messaging`, `security`, `identity` |
 | Distributed Systems & SRE | Consensus, concurrency, performance, networking, resilience, telemetry, and infrastructure | `distributed-systems`, `concurrency`, `runtime-performance`, `networking`, `reliability`, `observability`, `infrastructure` |
 | Quality, Testing & PL Theory | Refactoring, review, debugging, testing, static analysis, formal methods, and compilers | `code-craft`, `code-review`, `debugging`, `testing`, `adversarial-testing`, `static-analysis`, `formal-methods`, `compilers`, `programming-languages` |
 | CLI, SDK & Delivery | Developer ergonomics, SDK/CLI surfaces, technical docs, CI pipelines, and release craft | `sdk-design`, `cli-design`, `developer-experience`, `technical-documentation`, `continuous-integration`, `release-engineering` |

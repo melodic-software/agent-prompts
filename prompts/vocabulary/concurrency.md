@@ -53,6 +53,7 @@
 - Livelock
 - Starvation and fairness
 - Data race vs. race condition
+- Time-of-check to time-of-use (TOCTOU) race
 - Atomicity violation and order violation
 - Lock contention and lock convoying
 - Priority inversion, priority inheritance, and priority ceiling
