@@ -245,17 +245,6 @@ delete_lines_containing() {
   mv "$tmp" "$file"
 }
 
-truncate_from_line() {
-  local file="$1" heading="$2" tmp="$1.tmp"
-  # shellcheck disable=SC2016  # awk program uses literal $0
-  HEADING="$heading" awk '
-    BEGIN { heading = ENVIRON["HEADING"] }
-    $0 == heading { exit }
-    { print }
-  ' "$file" >"$tmp"
-  mv "$tmp" "$file"
-}
-
 test_clean_repository() {
   assert_pass "real repository passes validator" \
     --prompts-dir "$REPO_ROOT/prompts" \
@@ -612,28 +601,36 @@ sync_fixture_self_contained() {
 
 add_vocabulary_fixture() {
   local dir="$1"
-  mkdir -p "$dir/prompts/vocabulary"
+  mkdir -p "$dir/prompts/vocabulary/design"
   printf '| Domain | [vocabulary/README.md](vocabulary/README.md) |\n' >>"$dir/prompts/ROOT.md"
   sync_fixture_self_contained "$dir"
 
   cat >"$dir/prompts/vocabulary/README.md" <<'EOF'
-# Domain Vocabulary Index
+# Domain Vocabulary
 
-## Domain Index
+## Domains
 
-| Title | File | When to Load |
-| :--- | :--- | :--- |
-| Typography | [typography.md](typography.md) | Type scales and rhythm |
-| Color Design | [color-design.md](color-design.md) | Palettes and contrast |
+| Domain | Index | Slices | Covers |
+| :--- | :--- | :--- | :--- |
+| Visual Design | [design/README.md](design/README.md) | 2 | Typography and color |
 
 ## Presets
 
-| Preset | Summary | Vocabularies |
+| Preset | Vocabularies | When to Use |
 | :--- | :--- | :--- |
-| UI Craft | Visual fundamentals | `typography`, `color-design` |
+| UI Craft | `typography`, `color-design` | Visual fundamentals |
 EOF
 
-  cat >"$dir/prompts/vocabulary/typography.md" <<'EOF'
+  cat >"$dir/prompts/vocabulary/design/README.md" <<'EOF'
+# Visual Design
+
+| Title | File | Scope | Related | When to Load |
+| :--- | :--- | :--- | :--- | :--- |
+| Typography | [typography.md](typography.md) | UI | `color-design` | Type scales and rhythm |
+| Color Design | [color-design.md](color-design.md) | UI | `typography` | Palettes and contrast |
+EOF
+
+  cat >"$dir/prompts/vocabulary/design/typography.md" <<'EOF'
 # Typography
 
 ## Scale
@@ -642,7 +639,7 @@ EOF
 - Optical sizing
 EOF
 
-  cat >"$dir/prompts/vocabulary/color-design.md" <<'EOF'
+  cat >"$dir/prompts/vocabulary/design/color-design.md" <<'EOF'
 # Color Design
 
 ## Contrast
@@ -652,11 +649,11 @@ EOF
 EOF
 }
 
-test_controlled_two_hop_vocabulary() {
+test_vocabulary_integration() {
   local dir
-  dir="$(run_case_dir vocab-two-hop-pass)"
+  dir="$(run_case_dir vocab-three-hop-pass)"
   add_vocabulary_fixture "$dir"
-  assert_pass "controlled 2-hop vocabulary index, atomic slices, and Presets pass" \
+  assert_pass "controlled 3-hop vocabulary index, domain sub-index, slices, and Presets pass" \
     --prompts-dir "$dir/prompts"
 
   dir="$(run_case_dir vocab-index-unlinked-from-root)"
@@ -667,105 +664,25 @@ test_controlled_two_hop_vocabulary() {
     "orphan spoke not linked directly from" \
     --prompts-dir "$dir/prompts"
 
-  dir="$(run_case_dir vocab-index-escapes-dir)"
-  add_vocabulary_fixture "$dir"
-  printf '\nSee [guide](../references/guide.md).\n' >>"$dir/prompts/vocabulary/README.md"
-  assert_fail_match "vocabulary/README.md linking outside vocabulary/<slug>.md fails" \
-    "vocabulary index link outside vocabulary/<slug>.md" \
-    --prompts-dir "$dir/prompts"
-
   dir="$(run_case_dir vocab-core-vendor-leak)"
   add_vocabulary_fixture "$dir"
-  printf '\n- Claude styling token\n' >>"$dir/prompts/vocabulary/typography.md"
+  printf '\n- Claude styling token\n' >>"$dir/prompts/vocabulary/design/typography.md"
   assert_fail_match "vocabulary slice stays inside core_files vendor checks" \
     "vendor or tool reference in core file" \
     --prompts-dir "$dir/prompts"
 
   dir="$(run_case_dir vocab-core-shouting)"
   add_vocabulary_fixture "$dir"
-  printf '\n- ALWAYS set line height\n' >>"$dir/prompts/vocabulary/typography.md"
+  printf '\n- ALWAYS set line height\n' >>"$dir/prompts/vocabulary/design/typography.md"
   assert_fail_match "vocabulary slice stays inside core_files shouting checks" \
     "all-caps shouting marker" \
     --prompts-dir "$dir/prompts"
-}
 
-test_vocabulary_compound_filename_rejection() {
-  local dir
-  dir="$(run_case_dir vocab-compound-and)"
+  dir="$(run_case_dir vocab-validator-propagates-failure)"
   add_vocabulary_fixture "$dir"
-  cat >"$dir/prompts/vocabulary/foo-and-bar.md" <<'EOF'
-# Foo and Bar
-
-- Term one
-EOF
-  insert_after_literal_in_file "$dir/prompts/vocabulary/README.md" 'color-design.md' '| Foo and Bar | [foo-and-bar.md](foo-and-bar.md) | Compound |'
-  assert_fail_match "compound vocabulary filename with -and- fails" \
-    "compound vocabulary filename not permitted" \
-    --prompts-dir "$dir/prompts"
-
-  dir="$(run_case_dir vocab-compound-or)"
-  add_vocabulary_fixture "$dir"
-  cat >"$dir/prompts/vocabulary/foo-or-bar.md" <<'EOF'
-# Foo or Bar
-
-- Term one
-EOF
-  insert_after_literal_in_file "$dir/prompts/vocabulary/README.md" 'color-design.md' '| Foo or Bar | [foo-or-bar.md](foo-or-bar.md) | Compound |'
-  assert_fail_match "compound vocabulary filename with -or- fails" \
-    "compound vocabulary filename not permitted" \
-    --prompts-dir "$dir/prompts"
-}
-
-test_vocabulary_presets_validation() {
-  local dir
-  dir="$(run_case_dir vocab-preset-escaped-pipe)"
-  add_vocabulary_fixture "$dir"
-  replace_literal_in_file "$dir/prompts/vocabulary/README.md" 'Visual fundamentals' 'Visual \| layout fundamentals'
-  assert_pass "escaped pipe in ## Presets summary column parses cleanly" \
-    --prompts-dir "$dir/prompts"
-
-  dir="$(run_case_dir vocab-preset-unknown-slug)"
-  add_vocabulary_fixture "$dir"
-  # shellcheck disable=SC2016  # backticks match literal Markdown inline code delimiters
-  replace_literal_in_file "$dir/prompts/vocabulary/README.md" '`color-design`' '`missing-domain`'
-  assert_fail_match "unknown slug in vocabulary/README.md ## Presets fails" \
-    "unknown vocabulary preset slug 'missing-domain'" \
-    --prompts-dir "$dir/prompts"
-
-  dir="$(run_case_dir vocab-preset-empty-col)"
-  add_vocabulary_fixture "$dir"
-  # shellcheck disable=SC2016  # backticks match literal Markdown inline code delimiters
-  replace_literal_in_file "$dir/prompts/vocabulary/README.md" '`typography`, `color-design`' ''
-  assert_fail_match "empty Vocabularies column in ## Presets fails" \
-    "preset row missing vocabulary slugs" \
-    --prompts-dir "$dir/prompts"
-
-  dir="$(run_case_dir vocab-preset-missing-section)"
-  add_vocabulary_fixture "$dir"
-  truncate_from_line "$dir/prompts/vocabulary/README.md" '## Presets'
-  assert_fail_match "missing ## Presets section in vocabulary/README.md fails" \
-    "missing or empty ## Presets table" \
-    --prompts-dir "$dir/prompts"
-}
-
-test_vocabulary_orphan_and_cross_link() {
-  local dir
-  dir="$(run_case_dir vocab-orphan-slice)"
-  add_vocabulary_fixture "$dir"
-  cat >"$dir/prompts/vocabulary/layout.md" <<'EOF'
-# Layout
-
-- Spatial rhythm
-EOF
-  assert_fail_match "orphan prompts/vocabulary/<slug>.md not linked in vocabulary/README.md fails" \
-    "orphan vocabulary slice not linked from" \
-    --prompts-dir "$dir/prompts"
-
-  dir="$(run_case_dir vocab-cross-file-link)"
-  add_vocabulary_fixture "$dir"
-  printf '\n- See [color-design.md](color-design.md)\n' >>"$dir/prompts/vocabulary/typography.md"
-  assert_fail_match "cross-file link inside prompts/vocabulary/<slug>.md fails" \
-    "spoke-to-spoke link in" \
+  printf '# Stray\n\n- Stray term\n' >"$dir/prompts/vocabulary/stray.md"
+  assert_fail_match "check-vocabulary.sh failures propagate through check-prompts.sh" \
+    "stray markdown file in vocabulary/ root" \
     --prompts-dir "$dir/prompts"
 }
 
@@ -900,10 +817,7 @@ main() {
   test_slice_readme_unlinked_prompt
   test_prompts_readme_toc_check
   test_explicit_tasks_dir_flag
-  test_controlled_two_hop_vocabulary
-  test_vocabulary_compound_filename_rejection
-  test_vocabulary_presets_validation
-  test_vocabulary_orphan_and_cross_link
+  test_vocabulary_integration
   test_guides_catalog_and_boundary_exemption
   test_guides_safety_and_links
 
