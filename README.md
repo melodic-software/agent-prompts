@@ -1,12 +1,12 @@
 # Agent Prompts
 
-A vendor-agnostic operating prompt library for coding agents (`prompts/`), paired with optional decoupled harness adapters (`adapters/`), ready-to-paste human starter prompts (`starters/`), and isolated, source-attributed saved task prompts (`tasks/`).
+A vendor-agnostic operating prompt library for coding agents (`prompts/`), paired with optional decoupled harness adapters (`adapters/`), ready-to-paste human starter prompts (`starters/`), isolated source-attributed saved task prompts (`tasks/`), and human-facing operator playbooks (`guides/`).
 
 ## Quick Start
 
 ### 0. Prompt Composer Web App (Hosted on GitHub Pages)
 
-Browse, filter, configure parameters, preview rendered or raw Markdown, manage local browser profiles and defaults, and copy prompts in one click at [melodic-software.github.io/agent-prompts](https://melodic-software.github.io/agent-prompts/) (built from `web/` with zero server state; custom profiles and local prompts stay strictly in your browser). Downstream deployments may optionally expose a read-only opt-in organization profile (OFF by default) by setting repository Actions variables `OPT_IN_ORG_PROFILE_URL` (public `https://` raw Markdown URL) and optional `OPT_IN_ORG_PROFILE_NAME`.
+Browse, filter, configure parameters, preview rendered or raw Markdown, manage local browser profiles and defaults, and copy prompts in one click across four top-level tabs (**`Prompts`**, **`Rules`**, **`Vocabulary`**, and **`Guides`**) at [melodic-software.github.io/agent-prompts](https://melodic-software.github.io/agent-prompts/) (built from `web/` with zero server state; custom profiles, local prompts, and custom vocabulary lists stay strictly in your browser). Downstream deployments may optionally expose a read-only opt-in organization profile (OFF by default) by setting repository Actions variables `OPT_IN_ORG_PROFILE_URL` (public `https://` raw Markdown URL) and optional `OPT_IN_ORG_PROFILE_NAME`.
 
 ### 1. Copy-Paste Starters (Recommended)
 
@@ -15,6 +15,7 @@ Browse [starters/README.md](starters/README.md) for clean `.md` starters you can
 - **Universal anytime starters:** [starters/remote-fetch.md](starters/remote-fetch.md) (portable), [starters/remote-fetch-with-adapter.md](starters/remote-fetch-with-adapter.md) (with a canonical `<slug>` from [adapters/README.md](adapters/README.md)), [starters/remote-fetch-task.md](starters/remote-fetch-task.md) (composes `ROOT.md` + optional adapter + a saved task + optional per-task harness overlay), [starters/self-contained.md](starters/self-contained.md) (full inline `ROOT.md` + task boundary for offline or hybrid sessions), and [starters/standalone-universal.md](starters/standalone-universal.md) (zero-dependency, org- and harness-agnostic standalone prompt with `Overrides` + `Task` footer).
 - **Focused workflow and reference starters:** Pre-routed remote-fetch openers for [requirements interviews](starters/requirements-interview.md), [architecture and design](starters/architecture-and-design.md), [debugging and recovery](starters/debug-and-recover.md), [adversarial review and audit](starters/review-and-audit.md), and [transcript mining and curation](starters/mine-and-curate-prompts.md).
 - **Saved task prompts:** Browse [tasks/README.md](tasks/README.md) (sole catalog SSOT) for isolated, source-attributed task and audit prompts (`prompt.md` portable parameterized cores, optional `verbatim.md` originals, `## Quick Use` raw-URL handoff snippets, and optional `harnesses/<slug>.md` native capability overlays).
+- **Human operator playbooks:** Browse [guides/README.md](guides/README.md) for practical human-facing playbooks (such as [guides/working-with-ai.md](guides/working-with-ai.md)) kept cleanly separated from agent-consumed `prompts/`.
 
 Pin `main` to a commit SHA or release tag if an index-cached fetcher serves stale default-branch content. For system prompts or custom instructions, paste [prompts/ROOT.md](prompts/ROOT.md) directly without `---` or `## Task`.
 
@@ -54,8 +55,11 @@ agent-prompts/
 │   ├── ROOT.md                            # Always-loaded root prompt
 │   ├── README.md                          # Fork-portable library guide
 │   ├── references/                        # On-demand lookup guides
-│   ├── vocabulary/                        # On-demand concern-scoped domain vocabularies
+│   ├── vocabulary/                        # On-demand atomic domain vocabularies + README.md index and presets
 │   └── workflows/                         # On-demand step-by-step procedures
+├── guides/                                # Human-facing operator playbooks (non-agent prose)
+│   ├── README.md                          # Guide catalog table
+│   └── working-with-ai.md                 # Field-tested operator habits for working with AI agents
 ├── adapters/                              # Optional single-runtime discovery bindings (top-level sibling)
 │   ├── README.md                          # Human catalog of canonical <slug> values and discovery contract
 │   ├── _template.md                       # Vendor-free starter skeleton

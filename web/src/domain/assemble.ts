@@ -1,3 +1,11 @@
+import {
+  applyStandaloneEffectiveDefaults,
+  getParamValue,
+  renderParameterizedBody,
+  resolveGeneralTaskSection,
+  sameStringList,
+  stripStandalonePlaceholderFooter,
+} from "./assembleHelpers.ts";
 import { rawBaseUrl } from "./sources.ts";
 import type {
   AssembledPrompt,
@@ -8,7 +16,15 @@ import type {
   Profile,
   PromptItem,
   SessionOverrides,
+  VocabDoc,
 } from "./types.ts";
+import {
+  buildVocabInlineSection,
+  buildVocabLocalFallbackSection,
+  resolveVocabDocs,
+} from "./vocabulary.ts";
+
+export { getParamValue } from "./assembleHelpers.ts";
 
 export const EMPTY_SESSION_OVERRIDES: SessionOverrides = {
   wrapperOn: null,
@@ -18,24 +34,9 @@ export const EMPTY_SESSION_OVERRIDES: SessionOverrides = {
   scope: null,
   harness: null,
   voiceSteOn: null,
+  vocabs: null,
   refPin: "main",
 };
-
-export function getParamValue(
-  item: PromptItem,
-  name: string,
-  paramValues: ParamValuesMap,
-  profile: Profile,
-  sessionOverrides: SessionOverrides,
-): string {
-  const saved = paramValues[item.slug]?.[name];
-  if (saved !== undefined) return saved;
-  if (name === "SCOPE") {
-    const effScope = (sessionOverrides.scope ?? profile.defaultScope).trim();
-    if (effScope) return effScope;
-  }
-  return item.params.find((p) => p.name === name)?.default ?? "";
-}
 
 function isDeliveryMode(value: string): value is DeliveryMode {
   return (
@@ -44,6 +45,58 @@ function isDeliveryMode(value: string): value is DeliveryMode {
     value === "ask-before-commit" ||
     value === "read-only"
   );
+}
+
+function getBuiltinTaskDelivery(item: PromptItem, profile: Profile): DeliveryMode | null {
+  if (!profile.builtin) return null;
+  const spec = item.params.find((p) => p.name === "DELIVERY_MODE");
+  return spec && isDeliveryMode(spec.default) ? spec.default : null;
+}
+
+function resolveDeliverySetting(
+  item: PromptItem,
+  profile: Profile,
+  sessionOverrides: SessionOverrides,
+  paramValues: ParamValuesMap,
+): {
+  readonly deliveryMode: DeliveryMode;
+  readonly deliverySource: string;
+  readonly baselineDelivery: DeliveryMode;
+} {
+  const builtinTaskDelivery = getBuiltinTaskDelivery(item, profile);
+  const baselineDelivery = builtinTaskDelivery ?? profile.deliveryMode;
+
+  if (sessionOverrides.deliveryMode !== null) {
+    return {
+      deliveryMode: sessionOverrides.deliveryMode,
+      deliverySource: "session override",
+      baselineDelivery,
+    };
+  }
+
+  const hasTaskDeliverySpec = item.params.some((p) => p.name === "DELIVERY_MODE");
+  const savedTaskDelivery = paramValues[item.slug]?.DELIVERY_MODE;
+  if (hasTaskDeliverySpec && savedTaskDelivery !== undefined && isDeliveryMode(savedTaskDelivery)) {
+    return {
+      deliveryMode: savedTaskDelivery,
+      deliverySource: "task parameter",
+      baselineDelivery,
+    };
+  }
+
+  if (builtinTaskDelivery !== null && profile.deliveryMode === "ask-before-merge") {
+    return {
+      deliveryMode: builtinTaskDelivery,
+      deliverySource: "task default",
+      baselineDelivery,
+    };
+  }
+
+  return {
+    deliveryMode: profile.deliveryMode,
+    deliverySource: "profile default",
+    baselineDelivery,
+  };
 }
 
 export function resolveEffectiveSettings(
@@ -58,37 +111,18 @@ export function resolveEffectiveSettings(
   const harness = sessionOverrides.harness ?? profile.harness;
   const voiceSteOn = sessionOverrides.voiceSteOn ?? profile.voiceSteOn;
   const scope = sessionOverrides.scope ?? profile.defaultScope;
+  const profileVocabs = profile.defaultVocabs ?? [];
+  const vocabSlugs = sessionOverrides.vocabs ?? profileVocabs;
 
-  const taskDeliverySpec = item.params.find((p) => p.name === "DELIVERY_MODE");
-  const savedTaskDelivery = paramValues[item.slug]?.DELIVERY_MODE;
+  const { deliveryMode, deliverySource, baselineDelivery } = resolveDeliverySetting(
+    item,
+    profile,
+    sessionOverrides,
+    paramValues,
+  );
 
-  let deliveryMode: DeliveryMode = profile.deliveryMode;
-  let deliverySource = "profile default";
-
-  if (sessionOverrides.deliveryMode !== null) {
-    deliveryMode = sessionOverrides.deliveryMode;
-    deliverySource = "session override";
-  } else if (
-    taskDeliverySpec &&
-    savedTaskDelivery !== undefined &&
-    isDeliveryMode(savedTaskDelivery)
-  ) {
-    deliveryMode = savedTaskDelivery;
-    deliverySource = "task parameter";
-  } else if (
-    profile.builtin &&
-    taskDeliverySpec &&
-    isDeliveryMode(taskDeliverySpec.default) &&
-    profile.deliveryMode === "ask-before-merge"
-  ) {
-    deliveryMode = taskDeliverySpec.default;
-    deliverySource = "task default";
-  }
-
-  const baselineDelivery =
-    profile.builtin && taskDeliverySpec && isDeliveryMode(taskDeliverySpec.default)
-      ? taskDeliverySpec.default
-      : profile.deliveryMode;
+  const explicitVocabsInTaskOnly =
+    outputMode === "task-only" && sessionOverrides.vocabs !== null && vocabSlugs.length > 0;
 
   const isModifiedFromProfile =
     wrapperOn !== profile.wrapperOn ||
@@ -98,6 +132,8 @@ export function resolveEffectiveSettings(
     scope.trim() !== profile.defaultScope.trim() ||
     harness !== profile.harness ||
     voiceSteOn !== profile.voiceSteOn ||
+    !sameStringList(vocabSlugs, profileVocabs) ||
+    explicitVocabsInTaskOnly ||
     sessionOverrides.refPin !== "main";
 
   return {
@@ -109,114 +145,10 @@ export function resolveEffectiveSettings(
     scope,
     harness,
     voiceSteOn,
+    vocabSlugs,
     refPin: sessionOverrides.refPin,
     isModifiedFromProfile,
   };
-}
-
-function renderParameterizedBody(
-  item: PromptItem,
-  effective: EffectiveSettings,
-  paramValues: ParamValuesMap,
-  profile: Profile,
-  sessionOverrides: SessionOverrides,
-): string {
-  const raw = item.promptMd ?? item.verbatimMd ?? "";
-  if (!raw) return "";
-
-  if (item.kind === "workflow") {
-    const brief = getParamValue(item, "TASK_BRIEF", paramValues, profile, sessionOverrides).trim();
-    return brief ? `${raw.trim()}\n\n## Task brief\n\n${brief}` : raw.trim();
-  }
-
-  const valueMap = new Map<string, string>();
-  for (const p of item.params) {
-    if (p.name === "DELIVERY_MODE") {
-      valueMap.set(p.name, effective.deliveryMode);
-    } else if (p.name === "HARNESS_OVERLAY") {
-      valueMap.set(
-        p.name,
-        effective.harness === "auto" ? "auto" : `harnesses/${effective.harness}.md`,
-      );
-    } else {
-      valueMap.set(p.name, getParamValue(item, p.name, paramValues, profile, sessionOverrides));
-    }
-  }
-
-  const lines = raw.split("\n");
-  let inParams = false;
-  let result = lines
-    .map((ln) => {
-      if (ln.startsWith("## Parameters")) {
-        inParams = true;
-        return ln;
-      }
-      if (inParams && ln.startsWith("## ")) {
-        inParams = false;
-        return ln;
-      }
-      if (inParams) {
-        const matched = /^(\s*-\s*`([A-Z0-9_]+)`:\s*)`[^`]*`(.*)$/.exec(ln);
-        if (matched?.[1] && matched[2] && valueMap.has(matched[2])) {
-          return `${matched[1]}\`${valueMap.get(matched[2]) ?? ""}\`${matched[3] ?? ""}`;
-        }
-      }
-      return ln;
-    })
-    .join("\n");
-
-  for (const [key, value] of valueMap.entries()) {
-    result = result.replaceAll(`{{${key}}}`, value);
-  }
-  return result.trim();
-}
-
-const DEFAULT_GENERAL_EMPTY_TASK_DIRECTIVE =
-  "Apply these operating rules to the active work in this session and all subsequent turns. On an existing session, preserve verified progress and settled decisions and continue without restarting; on a fresh session with no active task yet, acknowledge readiness briefly and await the next instruction without inventing work.";
-
-const GENERAL_EMPTY_TASK_DIRECTIVES: Record<string, string> = {
-  "apply-to-session": DEFAULT_GENERAL_EMPTY_TASK_DIRECTIVE,
-  "audit-repo":
-    "Run a read-only, impact-ranked audit of the current repository covering friction, hotspots, overengineering, duplication, weak or tautological tests, embedded scripts or mixed formats, brittle cross-boundary paths, style/template drift, unjustified suppressions, performance/token/hook bottlenecks, dead code, missing determinism, and rule gaps. Make no edits until findings are approved.",
-};
-
-function resolveGeneralTaskSection(
-  item: PromptItem,
-  paramValues: ParamValuesMap,
-  profile: Profile,
-  sessionOverrides: SessionOverrides,
-): string {
-  const brief = getParamValue(item, "TASK_BRIEF", paramValues, profile, sessionOverrides).trim();
-  if (brief) return brief;
-  const mode = getParamValue(item, "EMPTY_TASK_MODE", paramValues, profile, sessionOverrides);
-  if (mode.trim() === "omit") return "";
-  return GENERAL_EMPTY_TASK_DIRECTIVES[mode.trim()] ?? DEFAULT_GENERAL_EMPTY_TASK_DIRECTIVE;
-}
-
-function stripStandalonePlaceholderFooter(standalone: string): string {
-  const withoutFooter = standalone.replace(/\n+(?:---\n+)?## Overrides[\s\S]*$/, "");
-  if (withoutFooter !== standalone) return withoutFooter.trim();
-  const taskIdx = standalone.lastIndexOf("\n## Task");
-  return taskIdx > 0 ? standalone.slice(0, taskIdx).trim() : standalone.trim();
-}
-
-function applyStandaloneEffectiveDefaults(
-  standalone: string,
-  effective: EffectiveSettings,
-): string {
-  let baseDoc = standalone.trim();
-  baseDoc = baseDoc.replace(
-    /-\s*`DELIVERY_MODE`:\s*`[^`]+`/,
-    `- \`DELIVERY_MODE\`: \`${effective.deliveryMode}\``,
-  );
-  baseDoc = baseDoc.replace(
-    /-\s*`CONTEXT_LOADING`:\s*`[^`]+`/,
-    `- \`CONTEXT_LOADING\`: \`${effective.contextLoading}\``,
-  );
-  if (effective.scope.trim()) {
-    baseDoc = baseDoc.replace(/-\s*`SCOPE`:.*$/m, `- \`SCOPE\`: \`${effective.scope.trim()}\``);
-  }
-  return baseDoc;
 }
 
 interface AssemblyContext {
@@ -226,6 +158,8 @@ interface AssemblyContext {
   readonly sessionOverrides: SessionOverrides;
   readonly paramValues: ParamValuesMap;
   readonly effective: EffectiveSettings;
+  readonly vocabDocs: readonly VocabDoc[];
+  readonly explicitVocabs: boolean;
   readonly adapterObj: Manifest["adapters"][string] | null;
   readonly taskOverlay: string | null;
   readonly availableOverlays: readonly string[];
@@ -246,38 +180,39 @@ const COMPACT_EXCLUDED_PARAMS = new Set([
 
 function buildTaskOnlyPrompt(ctx: AssemblyContext): string {
   const { manifest, item, profile, sessionOverrides, paramValues, effective, taskOverlay } = ctx;
+  let body: string;
   if (item.kind === "general") {
     const baseDoc = stripStandalonePlaceholderFooter(
       applyStandaloneEffectiveDefaults(manifest.standalone, effective),
     );
     const taskBody = resolveGeneralTaskSection(item, paramValues, profile, sessionOverrides);
-    return taskBody ? `${baseDoc}\n\n---\n\n## Task\n\n${taskBody}` : baseDoc;
+    body = taskBody ? `${baseDoc}\n\n---\n\n## Task\n\n${taskBody}` : baseDoc;
+  } else {
+    const rawText = renderParameterizedBody(
+      item,
+      effective,
+      paramValues,
+      profile,
+      sessionOverrides,
+    );
+    body = taskOverlay
+      ? `${rawText}\n\n## Harness overlay (${effective.harness})\n\n${taskOverlay.trim()}`
+      : rawText;
   }
-  const rawText = renderParameterizedBody(item, effective, paramValues, profile, sessionOverrides);
-  return taskOverlay
-    ? `${rawText}\n\n## Harness overlay (${effective.harness})\n\n${taskOverlay.trim()}`
-    : rawText;
+  if (ctx.explicitVocabs && ctx.vocabDocs.length > 0) {
+    return `${body}\n\n---\n\n${buildVocabInlineSection(ctx.vocabDocs)}`;
+  }
+  return body;
 }
 
-function appendCompactSources(lines: string[], ctx: AssemblyContext, base: string): void {
-  const { manifest, item, effective, adapterObj, taskOverlay, availableOverlays, isOverrideSlot } =
-    ctx;
-  if (effective.wrapperOn) {
-    lines.push(`- Rules: ${base}/prompts/ROOT.md`, `- Prompts base: ${base}/prompts`);
-  }
-  if (adapterObj) {
-    lines.push(`- Adapter: ${base}/${adapterObj.path}`);
-  } else if (effective.wrapperOn) {
-    const slugs = Object.keys(manifest.adapters).join(", ");
-    lines.push(
-      `- Adapter (auto-detect): if running in one of [${slugs}], also fetch ${base}/adapters/<runtime-slug>.md`,
-    );
-  }
+function appendCompactTaskSources(lines: string[], ctx: AssemblyContext, base: string): void {
+  const { item, effective, taskOverlay, availableOverlays, isOverrideSlot } = ctx;
   if (item.kind === "workflow") {
     lines.push(`- Workflow: ${base}/${item.primaryPath}`);
     return;
   }
   if (item.kind !== "task" || item.isLocal) return;
+
   const label = isOverrideSlot && effective.wrapperOn ? "Override" : "Task";
   lines.push(`- ${label}: ${base}/${item.primaryPath}`);
   if (taskOverlay) {
@@ -290,6 +225,25 @@ function appendCompactSources(lines: string[], ctx: AssemblyContext, base: strin
   for (const ref of item.references) lines.push(`- Reference: ${base}/${ref.path}`);
 }
 
+function appendCompactSources(lines: string[], ctx: AssemblyContext, base: string): void {
+  const { manifest, effective, adapterObj } = ctx;
+  if (effective.wrapperOn) {
+    lines.push(`- Rules: ${base}/prompts/ROOT.md`, `- Prompts base: ${base}/prompts`);
+  }
+  if (adapterObj) {
+    lines.push(`- Adapter: ${base}/${adapterObj.path}`);
+  } else if (effective.wrapperOn) {
+    const slugs = Object.keys(manifest.adapters).join(", ");
+    lines.push(
+      `- Adapter (auto-detect): if running in one of [${slugs}], also fetch ${base}/adapters/<runtime-slug>.md`,
+    );
+  }
+  appendCompactTaskSources(lines, ctx, base);
+  for (const vocab of ctx.vocabDocs) {
+    if (!vocab.isLocal && vocab.path) lines.push(`- Vocabulary: ${base}/${vocab.path}`);
+  }
+}
+
 function appendCompactParamsAndTask(lines: string[], ctx: AssemblyContext): void {
   const { item, profile, sessionOverrides, paramValues, effective, isOverrideSlot } = ctx;
   const customParams = item.params.filter(
@@ -300,8 +254,9 @@ function appendCompactParamsAndTask(lines: string[], ctx: AssemblyContext): void
   if (customParams.length > 0) {
     lines.push("", "## Parameters", "");
     for (const p of customParams) {
-      const value = getParamValue(item, p.name, paramValues, profile, sessionOverrides);
-      lines.push(`- \`${p.name}\`: \`${value}\``);
+      lines.push(
+        `- \`${p.name}\`: \`${getParamValue(item, p.name, paramValues, profile, sessionOverrides)}\``,
+      );
     }
   }
   if (item.kind === "general") {
@@ -342,6 +297,10 @@ function buildCompactPrompt(ctx: AssemblyContext): string {
   }
 
   appendCompactParamsAndTask(lines, ctx);
+  const localVocabs = ctx.vocabDocs.filter((v) => v.isLocal || !v.path);
+  if (localVocabs.length > 0) {
+    lines.push("", "---", "", buildVocabLocalFallbackSection(localVocabs));
+  }
   return lines.join("\n").trim();
 }
 
@@ -393,6 +352,7 @@ function buildInlinePrompt(ctx: AssemblyContext): string {
     const body = renderParameterizedBody(item, effective, paramValues, profile, sessionOverrides);
     sections.push(`## Task\n\n${body}`);
   }
+  if (ctx.vocabDocs.length > 0) sections.push(buildVocabInlineSection(ctx.vocabDocs));
   if (ctx.taskOverlay) {
     sections.push(`## Task harness overlay (${effective.harness})\n\n${ctx.taskOverlay.trim()}`);
   }
@@ -409,9 +369,12 @@ export function buildAssembledPrompt(options: {
   readonly overridesOn: boolean;
   readonly sessionOverrides: SessionOverrides;
   readonly paramValues: ParamValuesMap;
+  readonly vocabDocs?: readonly VocabDoc[];
 }): AssembledPrompt {
   const { manifest, item, profile, overridesOn, sessionOverrides, paramValues } = options;
   const effective = resolveEffectiveSettings(item, profile, sessionOverrides, paramValues);
+  const vocabDocs =
+    options.vocabDocs ?? resolveVocabDocs(manifest.vocabularies ?? [], effective.vocabSlugs);
   const hasProfileBody = profile.body.trim().length > 0;
   const hasProfileUrl = profile.url.trim().length > 0;
   const steItem = manifest.prompts.find((p) => p.slug === "apply-simplified-technical-english");
@@ -422,6 +385,8 @@ export function buildAssembledPrompt(options: {
     sessionOverrides,
     paramValues,
     effective,
+    vocabDocs,
+    explicitVocabs: sessionOverrides.vocabs !== null,
     adapterObj:
       effective.harness === "auto" ? null : (manifest.adapters[effective.harness] ?? null),
     taskOverlay: effective.harness === "auto" ? null : (item.harnesses[effective.harness] ?? null),

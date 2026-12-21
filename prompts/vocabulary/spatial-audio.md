@@ -1,0 +1,46 @@
+# Spatial Audio
+
+## 3D Spatialization and Panning
+
+- Binaural rendering
+- Head-related transfer function (HRTF)
+- Interaural time difference (ITD)
+- Interaural level difference (ILD)
+- Pinna spectral elevation cues
+- Near-field compensation
+- Head tracking
+- Equal-power stereo panning
+- Vector base amplitude panning (VBAP)
+- Ambisonics / higher-order Ambisonics (HOA)
+- Object-based audio vs. channel-bed audio
+- Speaker layout decoding / downmixing
+- Spatialization spread / source width
+
+## Distance, Motion, and Propagation
+
+- Distance attenuation curves (inverse, logarithmic, custom rolloff)
+- High-frequency air absorption
+- Doppler effect
+- Sound occlusion
+- Sound obstruction
+- Sound exclusion
+- Diffraction
+- Acoustic portals
+- Acoustic geometry simplification
+- Listener cone / source directivity
+- Proximity effect
+- Transmission loss
+
+## Room Acoustics and Reverberation
+
+- Early reflections
+- Late diffuse reverb tail
+- Image-source method
+- Ray-traced acoustics
+- Reverb zones / spatial blending
+- Reverb decay time (RT60)
+- Pre-delay / wet-dry balance
+- Convolution reverb (impulse responses / IRs)
+- Algorithmic reverb (feedback delay networks / FDN)
+- Schroeder all-pass / comb filter networks
+- Acoustic material absorption, transmission, and scattering

@@ -330,4 +330,153 @@ describe("prompt assembly", () => {
     });
     assert.match(briefWinsOut.text, /## Task\n\nReview auth middleware\./);
   });
+
+  test("composes attached vocabularies in Inline, Compact URLs (repo + local), and Task only modes", () => {
+    const item = findPrompt("ablate-agent-text");
+    const typography = manifest.vocabularies.find((v) => v.slug === "typography");
+    assert.ok(typography);
+    const localVocab = {
+      id: "local-billing",
+      slug: "local-billing",
+      title: "Billing Domain",
+      path: "",
+      cluster: "Custom",
+      summary: "Ledger",
+      headings: ["Ledger"],
+      termCount: 1,
+      lines: 4,
+      bytes: 50,
+      updatedAt: "2026-12-20",
+      content: "# Billing Domain\n\n## Ledger\n\n- Double-entry posting",
+      isLocal: true,
+    };
+
+    const inlineOut = buildAssembledPrompt({
+      manifest,
+      item,
+      profile: createDefaultUniversalProfile(),
+      overridesOn: false,
+      sessionOverrides: {
+        ...EMPTY_SESSION_OVERRIDES,
+        outputMode: "inline",
+        vocabs: ["typography"],
+      },
+      paramValues: {},
+      vocabDocs: [typography],
+    });
+    const taskPos = inlineOut.text.indexOf("## Task");
+    const vocabPos = inlineOut.text.indexOf("## Domain Vocabulary");
+    assert.ok(taskPos >= 0 && vocabPos > taskPos, "Domain Vocabulary should follow ## Task");
+    assert.match(inlineOut.text, /### Typography\n\n#### Type Anatomy and Classification/);
+
+    const compactOut = buildAssembledPrompt({
+      manifest,
+      item,
+      profile: createDefaultUniversalProfile(),
+      overridesOn: false,
+      sessionOverrides: {
+        ...EMPTY_SESSION_OVERRIDES,
+        outputMode: "compact",
+        refPin: "sha",
+        vocabs: ["typography", "local-billing"],
+      },
+      paramValues: {},
+      vocabDocs: [typography, localVocab],
+    });
+    assert.match(
+      compactOut.text,
+      new RegExp(
+        `- Vocabulary: https://raw\\.githubusercontent\\.com/.+/${manifest.headSha}/prompts/vocabulary/typography\\.md`,
+      ),
+    );
+    assert.match(compactOut.text, /## Domain Vocabulary \(Local\)/);
+    assert.match(compactOut.text, /### Billing Domain\n\n#### Ledger/);
+
+    const profileWithVocab = {
+      ...createDefaultUniversalProfile(),
+      id: "frontend",
+      name: "Frontend",
+      builtin: false,
+      defaultVocabs: ["typography"],
+    };
+
+    const inheritedInline = buildAssembledPrompt({
+      manifest,
+      item,
+      profile: profileWithVocab,
+      overridesOn: false,
+      sessionOverrides: EMPTY_SESSION_OVERRIDES,
+      paramValues: {},
+    });
+    assert.deepEqual(inheritedInline.effective.vocabSlugs, ["typography"]);
+    assert.match(inheritedInline.text, /## Domain Vocabulary/);
+
+    const clearedOverride = buildAssembledPrompt({
+      manifest,
+      item,
+      profile: profileWithVocab,
+      overridesOn: false,
+      sessionOverrides: { ...EMPTY_SESSION_OVERRIDES, vocabs: [] },
+      paramValues: {},
+    });
+    assert.equal(clearedOverride.effective.isModifiedFromProfile, true);
+    assert.doesNotMatch(clearedOverride.text, /## Domain Vocabulary/);
+
+    const taskOnlyInherited = buildAssembledPrompt({
+      manifest,
+      item,
+      profile: profileWithVocab,
+      overridesOn: false,
+      sessionOverrides: { ...EMPTY_SESSION_OVERRIDES, outputMode: "task-only" },
+      paramValues: {},
+    });
+    assert.doesNotMatch(taskOnlyInherited.text, /## Domain Vocabulary/);
+
+    const taskOnlyExplicit = buildAssembledPrompt({
+      manifest,
+      item,
+      profile: profileWithVocab,
+      overridesOn: false,
+      sessionOverrides: {
+        ...EMPTY_SESSION_OVERRIDES,
+        outputMode: "task-only",
+        vocabs: ["typography"],
+      },
+      paramValues: {},
+    });
+    assert.match(taskOnlyExplicit.text, /## Domain Vocabulary/);
+    assert.match(taskOnlyExplicit.text, /### Typography/);
+
+    const taskOnlyProfile = {
+      ...profileWithVocab,
+      outputMode: "task-only",
+    };
+    const taskOnlyDefault = buildAssembledPrompt({
+      manifest,
+      item,
+      profile: taskOnlyProfile,
+      overridesOn: false,
+      sessionOverrides: EMPTY_SESSION_OVERRIDES,
+      paramValues: {},
+    });
+    assert.equal(taskOnlyDefault.effective.isModifiedFromProfile, false);
+    assert.doesNotMatch(taskOnlyDefault.text, /## Domain Vocabulary/);
+
+    const taskOnlyIncludeAnyway = buildAssembledPrompt({
+      manifest,
+      item,
+      profile: taskOnlyProfile,
+      overridesOn: false,
+      sessionOverrides: { ...EMPTY_SESSION_OVERRIDES, vocabs: ["typography"] },
+      paramValues: {},
+    });
+    assert.equal(taskOnlyIncludeAnyway.effective.isModifiedFromProfile, true);
+    assert.match(taskOnlyIncludeAnyway.text, /## Domain Vocabulary/);
+
+    const sourceFiles = buildSourceFilesMap(manifest, item, [typography, localVocab]);
+    assert.ok(sourceFiles["vocabulary/typography.md"]);
+    assert.equal(sourceFiles["vocabulary/typography.md"]?.path, "prompts/vocabulary/typography.md");
+    assert.ok(sourceFiles["local-vocab/local-billing.md"]);
+    assert.equal(sourceFiles["local-vocab/local-billing.md"]?.path, null);
+  });
 });

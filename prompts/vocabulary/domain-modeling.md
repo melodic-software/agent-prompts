@@ -1,0 +1,75 @@
+# Domain Modeling
+
+## Strategic Domain-Driven Design
+
+- Ubiquitous language
+- Subdomains (core, supporting, generic)
+- Bounded context
+- Context mapping
+- Partnership
+- Shared kernel
+- Customer-supplier
+- Conformist
+- Anti-Corruption Layer (ACL)
+- Open Host Service (OHS)
+- Published language
+- Separate ways
+- Big ball of mud
+- Bubble context and autonomous bubble
+- Event storming
+
+## Tactical Building Blocks
+
+- Entity (identity continuity)
+- Value object (structural equality, immutability)
+- Aggregate and Aggregate Root (transactional consistency boundary)
+- Reference by identity
+- Domain service
+- Domain event
+- Application service
+- Repository
+- Factory
+- Specification
+- Policy / process manager
+- Anemic vs. rich domain model
+- Domain invariants
+- Preemptive pluralization
+
+## Application and Persistence Patterns
+
+- Transaction script
+- Table module
+- Domain model
+- Active Record
+- Data Mapper
+- Unit of Work
+- Identity Map
+- Gateway
+- Data Transfer Object (DTO)
+- View model
+- Lazy load vs. eager load
+- Registry
+- Service layer
+
+## Read/Write Separation and Event State
+
+- Command Query Responsibility Segregation (CQRS)
+- Event sourcing
+- Append-only event log
+- State reconstruction / hydration
+- Read projections (inline vs. asynchronous)
+- Snapshotting
+- Event upcasting
+- Event versioning
+- Idempotent projections
+
+## Structural and Algebraic State Safety
+
+- Explicit finite state machine (FSM)
+- Statecharts (hierarchical states, orthogonal regions, guards)
+- Making illegal states unrepresentable
+- Discriminated unions (tagged unions)
+- Algebraic data types (sum types, product types)
+- Exhaustive variant handling
+- Newtype / branded identifiers
+- Temporal coupling elimination

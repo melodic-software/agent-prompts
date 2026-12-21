@@ -1,13 +1,16 @@
-import { useState } from "react";
+import { useMemo, useState } from "react";
 
 import { LocalPromptDialog, QuickPickerDialog, ShortcutsDialog } from "./components/AuxDialogs.tsx";
 import { CatalogView } from "./components/CatalogView.tsx";
 import { ComposerView } from "./components/ComposerView.tsx";
+import { GuidesView } from "./components/GuidesView.tsx";
 import { Header } from "./components/Header.tsx";
+import { LocalVocabDialog } from "./components/LocalVocabDialog.tsx";
 import { ProfileDialog } from "./components/ProfileDialog.tsx";
 import { RulesView } from "./components/RulesView.tsx";
+import { VocabularyView } from "./components/VocabularyView.tsx";
 import { buildAssembledPrompt } from "./domain/assemble.ts";
-import type { Manifest, PromptItem } from "./domain/types.ts";
+import type { Manifest, PromptItem, VocabDoc } from "./domain/types.ts";
 import rawManifest from "./generated/manifest.json";
 import { useAppState } from "./state/useAppState.ts";
 
@@ -22,7 +25,14 @@ export function App() {
   const [profileDialogOpen, setProfileDialogOpen] = useState(false);
   const [localDialogOpen, setLocalDialogOpen] = useState(false);
   const [editingLocalPrompt, setEditingLocalPrompt] = useState<PromptItem | null>(null);
+  const [localVocabDialogOpen, setLocalVocabDialogOpen] = useState(false);
+  const [editingLocalVocab, setEditingLocalVocab] = useState<VocabDoc | null>(null);
   const [shortcutsOpen, setShortcutsOpen] = useState(false);
+
+  const vocabClusters = useMemo(
+    () => Array.from(new Set(manifest.vocabularies.map((v) => v.cluster))),
+    [],
+  );
 
   return (
     <>
@@ -32,10 +42,12 @@ export function App() {
 
       <Header
         nav={app.nav}
+        hasGuides={manifest.guides.length > 0}
         modKey={MOD_KEY}
         themeMode={app.themeMode}
         profiles={app.allProfiles}
         activeProfile={app.activeProfile}
+        allVocabs={app.vocab.allVocabs}
         overridesOn={app.overridesOn}
         optInOrgAvailable={Boolean(app.optInOrgProfile)}
         optInOrgLabel={app.optInOrgProfile?.name ?? ""}
@@ -62,11 +74,70 @@ export function App() {
             search={app.ruleSearch}
             renderView={app.renderView}
             refPin={app.sessionOverrides.refPin}
+            docsByPath={app.docsByPath}
+            pendingHash={app.pendingHash}
+            onConsumeHash={app.clearPendingHash}
             onSearchChange={app.setRuleSearch}
             onSelectRule={app.setSelectedRuleId}
             onRenderViewChange={app.setRenderView}
             onBindAction={app.applyRuleBindAction}
             onCopyText={app.copyText}
+            onOpenDoc={app.openDoc}
+          />
+        ) : app.nav === "vocabulary" ? (
+          <VocabularyView
+            manifest={manifest}
+            allVocabs={app.vocab.allVocabs}
+            allPresets={app.vocab.allVocabPresets}
+            selectedVocabIds={app.vocab.selectedVocabIds}
+            selectedVocabSet={app.vocab.selectedVocabSet}
+            selectedVocabs={app.vocab.selectedVocabs}
+            activeVocabId={app.vocab.activeVocabId}
+            search={app.vocab.vocabSearch}
+            cluster={app.vocab.vocabCluster}
+            copyMode={app.vocab.vocabCopyMode}
+            renderView={app.renderView}
+            refPin={app.sessionOverrides.refPin}
+            docsByPath={app.docsByPath}
+            pendingHash={app.pendingHash}
+            onConsumeHash={app.clearPendingHash}
+            onSearchChange={app.vocab.setVocabSearch}
+            onClusterChange={app.vocab.setVocabCluster}
+            onCopyModeChange={app.vocab.setVocabCopyMode}
+            onSelectActiveDoc={app.vocab.setActiveVocabId}
+            onToggleSelect={app.vocab.toggleVocabSelection}
+            onClearSelection={app.vocab.clearVocabSelection}
+            onApplyPreset={app.vocab.applyPreset}
+            onSaveCustomPreset={app.vocab.saveCustomPreset}
+            onDeleteCustomPreset={app.vocab.deleteCustomPreset}
+            onAttachToComposer={app.attachVocabsToComposer}
+            onNewLocalVocab={() => {
+              setEditingLocalVocab(null);
+              setLocalVocabDialogOpen(true);
+            }}
+            onEditLocalVocab={(doc) => {
+              setEditingLocalVocab(doc);
+              setLocalVocabDialogOpen(true);
+            }}
+            onRenderViewChange={app.setRenderView}
+            onCopyText={app.copyText}
+            onOpenDoc={app.openDoc}
+          />
+        ) : app.nav === "guides" ? (
+          <GuidesView
+            manifest={manifest}
+            activeGuideId={app.activeGuideId}
+            search={app.guidesSearch}
+            renderView={app.renderView}
+            refPin={app.sessionOverrides.refPin}
+            docsByPath={app.docsByPath}
+            pendingHash={app.pendingHash}
+            onConsumeHash={app.clearPendingHash}
+            onSearchChange={app.setGuidesSearch}
+            onSelectGuide={app.setActiveGuideId}
+            onRenderViewChange={app.setRenderView}
+            onCopyText={app.copyText}
+            onOpenDoc={app.openDoc}
           />
         ) : app.view === "catalog" ? (
           <CatalogView
@@ -109,6 +180,7 @@ export function App() {
                 overridesOn: app.overridesOn,
                 sessionOverrides: app.sessionOverrides,
                 paramValues: app.paramValues,
+                vocabDocs: app.attachedVocabs,
               });
               await app.copyText(text, `Copied "${item.title}"`);
             }}
@@ -131,6 +203,10 @@ export function App() {
             overridesOn={app.overridesOn}
             sessionOverrides={app.sessionOverrides}
             paramValues={app.paramValues}
+            allVocabs={app.vocab.allVocabs}
+            vocabPresets={app.vocab.allVocabPresets}
+            attachedVocabs={app.attachedVocabs}
+            docsByPath={app.docsByPath}
             pinned={app.pinned}
             search={app.search}
             sort={app.sort}
@@ -154,10 +230,8 @@ export function App() {
             onSaveSessionToProfile={app.saveSessionToProfile}
             onRenderViewChange={app.setRenderView}
             onCopyText={app.copyText}
-            onOpenRule={(ruleId) => {
-              app.setSelectedRuleId(ruleId);
-              app.setNav("rules");
-            }}
+            onOpenDoc={app.openDoc}
+            onBrowseVocabulary={() => app.setNav("vocabulary")}
           />
         )}
       </main>
@@ -167,6 +241,7 @@ export function App() {
         profiles={app.allProfiles}
         activeProfileId={app.activeProfile.id}
         adapterSlugs={Object.keys(manifest.adapters)}
+        allVocabs={app.vocab.allVocabs}
         onClose={() => setProfileDialogOpen(false)}
         onCreateProfile={app.createProfile}
         onDuplicateProfile={app.duplicateProfile}
@@ -182,6 +257,15 @@ export function App() {
         onClose={() => setLocalDialogOpen(false)}
         onSave={app.saveLocalPrompt}
         onDelete={app.deleteLocalPrompt}
+      />
+
+      <LocalVocabDialog
+        open={localVocabDialogOpen}
+        existing={editingLocalVocab}
+        clusters={vocabClusters}
+        onClose={() => setLocalVocabDialogOpen(false)}
+        onSave={app.vocab.saveLocalVocab}
+        onDelete={app.vocab.deleteLocalVocab}
       />
 
       <QuickPickerDialog

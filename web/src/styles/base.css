@@ -203,6 +203,21 @@ button:disabled {
     justify-content: space-between;
   }
 
+  .top-nav {
+    max-width: 100%;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+
+  .top-nav::-webkit-scrollbar {
+    display: none;
+  }
+
+  .nav-tab {
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+
   .header-right {
     width: 100%;
     justify-content: space-between;
@@ -216,6 +231,24 @@ button:disabled {
 
   .nav-tab[aria-current="page"]::after {
     display: none;
+  }
+}
+
+@media (max-width: 540px) {
+  .header-left {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+  }
+
+  .top-nav {
+    width: 100%;
+    gap: 2px;
+  }
+
+  .nav-tab {
+    padding: 5px 8px;
+    font-size: 0.8125rem;
   }
 }
 

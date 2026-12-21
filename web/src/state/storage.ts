@@ -1,22 +1,22 @@
 import { createDefaultUniversalProfile } from "../domain/sources.ts";
-import type { Profile, PromptItem, ThemeMode } from "../domain/types.ts";
+import type { PersistedState, Profile, ThemeMode } from "../domain/types.ts";
 
 const STATE_KEY = "agent_prompts_state_v1";
 const PREFS_KEY = "agent_prompts_prefs_v1";
 
-interface PersistedState {
-  readonly selectedSlug: string;
-  readonly pinned: readonly string[];
-  readonly universalProfile: Profile;
-  readonly customProfiles: readonly Profile[];
-  readonly orgOptInEnabled: boolean;
-  readonly activeProfileId: string;
-  readonly overridesOn: boolean;
-  readonly localPrompts: readonly PromptItem[];
-}
-
 interface PersistedPrefs {
   readonly themeMode: ThemeMode;
+}
+
+export function normalizeProfile(raw: Partial<Profile>, fallback?: Profile): Profile {
+  const base = fallback ?? createDefaultUniversalProfile();
+  return {
+    ...base,
+    ...raw,
+    defaultVocabs: Array.isArray(raw.defaultVocabs)
+      ? raw.defaultVocabs.filter((v): v is string => typeof v === "string" && v.length > 0)
+      : [...(base.defaultVocabs ?? [])],
+  };
 }
 
 export function loadPersistedState(): PersistedState {
@@ -29,6 +29,8 @@ export function loadPersistedState(): PersistedState {
     activeProfileId: "universal",
     overridesOn: true,
     localPrompts: [],
+    localVocabs: [],
+    customVocabPresets: [],
   };
 
   try {
@@ -36,12 +38,14 @@ export function loadPersistedState(): PersistedState {
     if (!raw) return fallback;
     const parsed = JSON.parse(raw) as Partial<PersistedState>;
     const universalProfile: Profile = {
-      ...createDefaultUniversalProfile(),
-      ...(parsed.universalProfile ?? {}),
+      ...normalizeProfile(parsed.universalProfile ?? {}, createDefaultUniversalProfile()),
       id: "universal",
       name: "Universal",
       builtin: true,
     };
+    const customProfiles = Array.isArray(parsed.customProfiles)
+      ? parsed.customProfiles.map((p) => normalizeProfile(p))
+      : [];
     return {
       selectedSlug:
         typeof parsed.selectedSlug === "string" && parsed.selectedSlug
@@ -49,7 +53,7 @@ export function loadPersistedState(): PersistedState {
           : fallback.selectedSlug,
       pinned: Array.isArray(parsed.pinned) ? parsed.pinned : fallback.pinned,
       universalProfile,
-      customProfiles: Array.isArray(parsed.customProfiles) ? parsed.customProfiles : [],
+      customProfiles,
       orgOptInEnabled: Boolean(parsed.orgOptInEnabled),
       activeProfileId:
         typeof parsed.activeProfileId === "string" && parsed.activeProfileId
@@ -57,6 +61,8 @@ export function loadPersistedState(): PersistedState {
           : "universal",
       overridesOn: parsed.overridesOn === undefined ? true : Boolean(parsed.overridesOn),
       localPrompts: Array.isArray(parsed.localPrompts) ? parsed.localPrompts : [],
+      localVocabs: Array.isArray(parsed.localVocabs) ? parsed.localVocabs : [],
+      customVocabPresets: Array.isArray(parsed.customVocabPresets) ? parsed.customVocabPresets : [],
     };
   } catch {
     return fallback;
@@ -161,6 +167,7 @@ export function createOptInOrgProfile(url: string, name = "", body = ""): Profil
     outputMode: "inline",
     wrapperOn: true,
     voiceSteOn: false,
+    defaultVocabs: [],
     url,
     body,
   };

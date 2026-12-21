@@ -1,9 +1,17 @@
-import { useEffect, useRef, useState } from "react";
+import { useRef, useState } from "react";
 
 import { githubBlobUrl } from "../domain/sources.ts";
-import type { Manifest, OutputMode, RefPin, RenderView, SourceFileEntry } from "../domain/types.ts";
+import type {
+  ActiveTab,
+  DocLinkTarget,
+  Manifest,
+  OutputMode,
+  RefPin,
+  RenderView,
+  SourceFileEntry,
+} from "../domain/types.ts";
 import { Icon } from "./Icons.tsx";
-import { MarkdownView } from "./MarkdownContent.tsx";
+import { MarkdownView, useMarkdownNavigation } from "./MarkdownContent.tsx";
 
 interface PreviewPaneProps {
   readonly manifest: Manifest;
@@ -12,10 +20,11 @@ interface PreviewPaneProps {
   readonly refPin: RefPin;
   readonly renderView: RenderView;
   readonly filesMap: Readonly<Record<string, SourceFileEntry>>;
+  readonly docsByPath: ReadonlyMap<string, DocLinkTarget>;
   readonly onOutputModeChange: (mode: OutputMode) => void;
   readonly onRenderViewChange: (mode: RenderView) => void;
   readonly onCopyText: (text: string, toastMessage?: string) => Promise<void>;
-  readonly onOpenRule: (ruleId: string) => void;
+  readonly onOpenDoc: (tab: ActiveTab, id: string, hash?: string) => void;
 }
 
 const OUTPUT_MODES: readonly (readonly [OutputMode, string])[] = [
@@ -32,9 +41,9 @@ interface PreviewBodyProps {
   readonly onToggleWrap: () => void;
   readonly fileKeys: readonly string[];
   readonly activeSourceKey: string;
-  readonly activeSourceContent: string;
+  readonly activeSourceFile: SourceFileEntry | undefined;
   readonly onSelectSourceKey: (key: string) => void;
-  readonly rulesDocs: Manifest["rulesDocs"];
+  readonly docsByPath: ReadonlyMap<string, DocLinkTarget>;
   readonly blobBase: string;
 }
 
@@ -47,9 +56,9 @@ function PreviewBody(props: PreviewBodyProps) {
     onToggleWrap,
     fileKeys,
     activeSourceKey,
-    activeSourceContent,
+    activeSourceFile,
     onSelectSourceKey,
-    rulesDocs,
+    docsByPath,
     blobBase,
   } = props;
 
@@ -82,7 +91,7 @@ function PreviewBody(props: PreviewBodyProps) {
 
         <div className="doc-viewport" data-testid="prompt-preview">
           {renderView === "rendered" ? (
-            <MarkdownView content={assembledText} rulesDocs={rulesDocs} blobBase={blobBase} />
+            <MarkdownView content={assembledText} docsByPath={docsByPath} blobBase={blobBase} />
           ) : (
             <pre className={`code-pre ${wrapLines ? "" : "nowrap"}`}>{assembledText}</pre>
           )}
@@ -91,6 +100,7 @@ function PreviewBody(props: PreviewBodyProps) {
     );
   }
 
+  const content = activeSourceFile?.content ?? "";
   return (
     <>
       <div className="chip-row">
@@ -109,9 +119,14 @@ function PreviewBody(props: PreviewBodyProps) {
 
       <div className="doc-viewport" data-testid="source-preview">
         {renderView === "rendered" ? (
-          <MarkdownView content={activeSourceContent} rulesDocs={rulesDocs} blobBase={blobBase} />
+          <MarkdownView
+            content={content}
+            docsByPath={docsByPath}
+            currentDocPath={activeSourceFile?.path ?? undefined}
+            blobBase={blobBase}
+          />
         ) : (
-          <pre className="code-pre">{activeSourceContent}</pre>
+          <pre className="code-pre">{content}</pre>
         )}
       </div>
     </>
@@ -126,10 +141,11 @@ export function PreviewPane(props: PreviewPaneProps) {
     refPin,
     renderView,
     filesMap,
+    docsByPath,
     onOutputModeChange,
     onRenderViewChange,
     onCopyText,
-    onOpenRule,
+    onOpenDoc,
   } = props;
 
   const [composeTab, setComposeTab] = useState<"assembled" | "source">("assembled");
@@ -142,17 +158,7 @@ export function PreviewPane(props: PreviewPaneProps) {
   const activeSourceFile = filesMap[activeSourceKey];
   const blobBase = githubBlobUrl(manifest, refPin, "").replace(/\/$/, "");
 
-  useEffect(() => {
-    const el = viewportRef.current;
-    if (!el) return;
-    const onClick = (event: MouseEvent) => {
-      const btn = (event.target as HTMLElement).closest<HTMLElement>("[data-open-rule]");
-      const ruleId = btn?.dataset.openRule;
-      if (ruleId) onOpenRule(ruleId);
-    };
-    el.addEventListener("click", onClick);
-    return () => el.removeEventListener("click", onClick);
-  }, [onOpenRule]);
+  useMarkdownNavigation({ containerRef: viewportRef, onOpenDoc });
 
   return (
     <div
@@ -260,9 +266,9 @@ export function PreviewPane(props: PreviewPaneProps) {
         onToggleWrap={() => setWrapLines((v) => !v)}
         fileKeys={fileKeys}
         activeSourceKey={activeSourceKey}
-        activeSourceContent={activeSourceFile?.content ?? ""}
+        activeSourceFile={activeSourceFile}
         onSelectSourceKey={setSourceFileKey}
-        rulesDocs={manifest.rulesDocs}
+        docsByPath={docsByPath}
         blobBase={blobBase}
       />
     </div>

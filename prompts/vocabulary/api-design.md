@@ -1,0 +1,55 @@
+# API Design
+
+## Resource and Operation Modeling
+
+- Resource-oriented design
+- Standard CRUD methods and custom actions
+- Hierarchical resource names and canonical URIs
+- Prefixed self-describing opaque IDs
+- Resource expansion (N+1 round-trip prevention)
+- Field masks and sparse fieldsets
+- JSON Merge Patch (RFC 7396)
+- JSON Patch (RFC 6902)
+- Explicit update masks
+- Long-Running Operations (LROs)
+- Polling vs. callback completion
+- Batch and bulk partial-failure semantics
+- Safe vs. idempotent HTTP methods (RFC 9110)
+- Content negotiation and media-type versioning
+
+## Pagination, Concurrency, and Resilience
+
+- Keyset and cursor-based pagination
+- Opaque page tokens (`page_size` / `page_token`)
+- Offset-pagination drift prevention
+- Optimistic concurrency (`ETag`, `If-Match`, `If-None-Match`)
+- Precondition failures (`412 Precondition Failed`)
+- Wire-level idempotency keys
+- Idempotency replay caching and payload-mismatch rejection
+- Rate-limit transparency (`Retry-After`, quota headers)
+- Token-bucket and sliding-window quota metadata
+- Problem Details error envelopes (RFC 9457)
+- Machine-readable error codes and violation paths
+- Request correlation and trace propagation headers
+
+## Events and Webhooks
+
+- HMAC webhook signature verification
+- Timestamp replay tolerance
+- Webhook signing key rotation
+- Thin notification vs. snapshot payloads
+- Webhook retry visibility and exponential backoff
+- Webhook dead-letter inspection
+
+## Contract Evolution and Lifecycle
+
+- Schema-first contracts (OpenAPI, Protocol Buffers, JSON Schema)
+- Automated breaking-change schema diffing
+- Contract compatibility linting
+- Date-pinned account API versions
+- Major-version path and header strategies
+- Additive-only backward compatibility
+- Tolerant-reader resilience
+- `Deprecation` header (RFC 9745)
+- `Sunset` header (RFC 8594)
+- Successor-version link relations (`rel="successor-version"`)

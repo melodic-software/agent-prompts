@@ -1,0 +1,73 @@
+# Concurrency
+
+## Execution Models
+
+- Shared-memory threads
+- Message passing
+- Actor model
+- Communicating Sequential Processes (CSP / channels)
+- Event loop / Reactor pattern
+- Proactor pattern
+- Cooperative vs. preemptive multitasking
+- Coroutines, fibers, and green threads
+- Structured concurrency (bounded lifetimes, error/cancellation propagation)
+- Cooperative cancellation
+- Work-stealing schedulers
+- Thread-per-core architecture
+
+## Synchronization Primitives
+
+- Mutex / exclusive lock
+- Reader-writer lock
+- Spinlock and adaptive lock
+- Semaphore
+- Condition variable
+- Barrier and latch
+- Futex
+- Lock granularity and lock-scope minimization
+- Consistent lock ordering
+- Lock striping
+- Thread confinement and thread-local storage
+- Reentrancy and thread safety
+- Monitor pattern
+- Read-Copy-Update (RCU) and SeqLock
+
+## Memory Models and Non-Blocking Progress
+
+- Atomic operations
+- Compare-and-Swap (CAS)
+- Load-Link / Store-Conditional (LL/SC)
+- Fetch-and-Add
+- Memory ordering (happens-before, seq-cst, acquire-release, relaxed)
+- Memory fences / barriers
+- Store buffers and cache coherency (MESI)
+- Progress guarantees (wait-free, lock-free, obstruction-free)
+- ABA problem and tagged pointers
+- Hazard pointers
+- Epoch-based reclamation
+
+## Concurrency Hazards and Verification
+
+- Safety invariants vs. liveness properties
+- Deadlock freedom and Coffman conditions
+- Livelock
+- Starvation and fairness
+- Data race vs. race condition
+- Atomicity violation and order violation
+- Lock contention and lock convoying
+- Priority inversion, priority inheritance, and priority ceiling
+- Thundering herd and spurious wakeups
+- Timing-dependent flakiness
+- Dynamic partial-order reduction (DPOR)
+
+## Deterministic Runtime State
+
+- Determinism and referential transparency
+- Pure transformations and immutability
+- Persistent data structures (structural sharing)
+- Convergent declarative state
+- Idempotency
+- Fixed-step execution
+- Deterministic simulation
+- Floating-point determinism (IEEE 754 rounding, FMA, associativity)
+- Seeded PRNG isolation

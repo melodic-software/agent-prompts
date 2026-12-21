@@ -4,6 +4,8 @@ import { buildAssembledPrompt } from "../domain/assemble.ts";
 import { filterAndSortPrompts } from "../domain/filter.ts";
 import { buildSourceFilesMap, rawBaseUrl } from "../domain/sources.ts";
 import type {
+  ActiveTab,
+  DocLinkTarget,
   Manifest,
   ParamValuesMap,
   Profile,
@@ -11,12 +13,15 @@ import type {
   RenderView,
   SessionOverrides,
   SortMode,
+  VocabDoc,
+  VocabPreset,
 } from "../domain/types.ts";
 import { Icon } from "./Icons.tsx";
 import { InlineCodeText } from "./MarkdownContent.tsx";
 import { ParametersCard } from "./ParametersCard.tsx";
 import { PreviewPane } from "./PreviewPane.tsx";
 import { SessionDefaultsCard } from "./SessionDefaultsCard.tsx";
+import { VocabPickerCard } from "./VocabPickerCard.tsx";
 
 interface ComposerViewProps {
   readonly manifest: Manifest;
@@ -26,6 +31,10 @@ interface ComposerViewProps {
   readonly overridesOn: boolean;
   readonly sessionOverrides: SessionOverrides;
   readonly paramValues: ParamValuesMap;
+  readonly allVocabs: readonly VocabDoc[];
+  readonly vocabPresets: readonly VocabPreset[];
+  readonly attachedVocabs: readonly VocabDoc[];
+  readonly docsByPath: ReadonlyMap<string, DocLinkTarget>;
   readonly pinned: ReadonlySet<string>;
   readonly search: string;
   readonly sort: SortMode;
@@ -46,18 +55,17 @@ interface ComposerViewProps {
   readonly onSaveSessionToProfile: () => void;
   readonly onRenderViewChange: (mode: RenderView) => void;
   readonly onCopyText: (text: string, toastMessage?: string) => Promise<void>;
-  readonly onOpenRule: (ruleId: string) => void;
+  readonly onOpenDoc: (tab: ActiveTab, id: string, hash?: string) => void;
+  readonly onBrowseVocabulary: () => void;
 }
 
-interface ComposerRailProps {
+function ComposerRail(props: {
   readonly items: readonly PromptItem[];
   readonly activeSlug: string;
   readonly search: string;
   readonly onSearchChange: (value: string) => void;
   readonly onSelectPrompt: (slug: string) => void;
-}
-
-function ComposerRail(props: ComposerRailProps) {
+}) {
   const { items, activeSlug, search, onSearchChange, onSelectPrompt } = props;
   return (
     <aside className="side-rail" aria-label="Prompt switcher rail" data-testid="composer-rail">
@@ -251,6 +259,10 @@ export function ComposerView(props: ComposerViewProps) {
     overridesOn,
     sessionOverrides,
     paramValues,
+    allVocabs,
+    vocabPresets,
+    attachedVocabs,
+    docsByPath,
     pinned,
     search,
     sort,
@@ -271,7 +283,8 @@ export function ComposerView(props: ComposerViewProps) {
     onSaveSessionToProfile,
     onRenderViewChange,
     onCopyText,
-    onOpenRule,
+    onOpenDoc,
+    onBrowseVocabulary,
   } = props;
 
   const [copiedPrompt, setCopiedPrompt] = useState(false);
@@ -290,9 +303,10 @@ export function ComposerView(props: ComposerViewProps) {
     overridesOn,
     sessionOverrides,
     paramValues,
+    vocabDocs: attachedVocabs,
   });
   const eff = assembled.effective;
-  const filesMap = buildSourceFilesMap(manifest, item);
+  const filesMap = buildSourceFilesMap(manifest, item, attachedVocabs);
   const visibleParams = item.params.filter((p) => p.kind !== "harness");
   const railItems = railOpen
     ? filterAndSortPrompts({
@@ -376,6 +390,16 @@ export function ComposerView(props: ComposerViewProps) {
             onSaveSessionToProfile={onSaveSessionToProfile}
           />
 
+          <VocabPickerCard
+            allVocabs={allVocabs}
+            presets={vocabPresets}
+            attachedVocabs={attachedVocabs}
+            outputMode={eff.outputMode}
+            isExplicitSessionOverride={sessionOverrides.vocabs !== null}
+            onChangeVocabs={(slugs) => onPatchSession({ vocabs: slugs })}
+            onBrowseAll={onBrowseVocabulary}
+          />
+
           <div className={`composer-work-grid ${visibleParams.length > 0 ? "split" : ""}`}>
             {visibleParams.length > 0 ? (
               <div style={{ display: "flex", flexDirection: "column", gap: 14, minWidth: 0 }}>
@@ -399,10 +423,11 @@ export function ComposerView(props: ComposerViewProps) {
               refPin={eff.refPin}
               renderView={renderView}
               filesMap={filesMap}
+              docsByPath={docsByPath}
               onOutputModeChange={(mode) => onPatchSession({ outputMode: mode })}
               onRenderViewChange={onRenderViewChange}
               onCopyText={onCopyText}
-              onOpenRule={onOpenRule}
+              onOpenDoc={onOpenDoc}
             />
           </div>
         </section>

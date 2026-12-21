@@ -132,6 +132,7 @@ jobs:
           adapters/**
           starters/**
           tasks/**
+          guides/**
           scripts/**
           automation.json
           .github/workflows/pr-require-checks.yml
@@ -141,6 +142,7 @@ jobs:
           adapters/**
           starters/**
           tasks/**
+          guides/**
           package.json
           package-lock.json
           .github/workflows/pr-require-checks.yml

@@ -166,7 +166,12 @@
   min-width: 0;
 }
 
+.side-rail .search-wrap {
+  flex: 0 0 auto;
+}
+
 .side-rail-scroll {
+  flex: 1 1 auto;
   overflow-y: auto;
   min-height: 0;
   padding-right: 2px;

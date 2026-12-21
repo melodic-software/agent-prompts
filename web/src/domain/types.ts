@@ -1,7 +1,9 @@
+export type ActiveTab = "prompts" | "rules" | "vocabulary" | "guides";
 export type DeliveryMode = "ask-before-merge" | "end-to-end" | "ask-before-commit" | "read-only";
 
 export type ContextLoading = "progressive" | "exhaustive";
 export type OutputMode = "inline" | "compact" | "task-only";
+export type VocabCopyMode = "terms" | "diagnostic" | "urls";
 export type ThemeMode = "system" | "light" | "dark";
 export type RenderView = "rendered" | "raw";
 export type SortMode = "pinned" | "az" | "updated";
@@ -73,6 +75,49 @@ export interface RuleDoc {
   readonly bindAction: RuleBindAction | null;
 }
 
+export interface VocabDoc {
+  readonly id: string;
+  readonly slug: string;
+  readonly title: string;
+  readonly path: string;
+  readonly cluster: string;
+  readonly summary: string;
+  readonly headings: readonly string[];
+  readonly termCount: number;
+  readonly lines: number;
+  readonly bytes: number;
+  readonly updatedAt: string;
+  readonly content: string;
+  readonly isLocal?: boolean;
+}
+
+export interface VocabPreset {
+  readonly id: string;
+  readonly name: string;
+  readonly summary: string;
+  readonly slugs: readonly string[];
+  readonly isCustom?: boolean;
+}
+
+interface GuideDoc {
+  readonly id: string;
+  readonly slug: string;
+  readonly title: string;
+  readonly category: string;
+  readonly summary: string;
+  readonly path: string;
+  readonly lines: number;
+  readonly bytes: number;
+  readonly updatedAt: string;
+  readonly content: string;
+}
+
+export interface DocLinkTarget {
+  readonly tab: ActiveTab;
+  readonly id: string;
+  readonly path: string;
+}
+
 export interface Manifest {
   readonly repo: string;
   readonly headSha: string;
@@ -82,6 +127,10 @@ export interface Manifest {
   readonly adapters: Readonly<Record<string, AdapterDoc>>;
   readonly prompts: readonly PromptItem[];
   readonly rulesDocs: readonly RuleDoc[];
+  readonly vocabularies: readonly VocabDoc[];
+  readonly vocabPresets: readonly VocabPreset[];
+  readonly vocabularyIndex: RuleDoc;
+  readonly guides: readonly GuideDoc[];
 }
 
 export interface Profile {
@@ -96,6 +145,7 @@ export interface Profile {
   readonly outputMode: OutputMode;
   readonly wrapperOn: boolean;
   readonly voiceSteOn: boolean;
+  readonly defaultVocabs?: readonly string[];
   readonly url: string;
   readonly body: string;
 }
@@ -108,6 +158,7 @@ export interface SessionOverrides {
   readonly scope: string | null;
   readonly harness: string | null;
   readonly voiceSteOn: boolean | null;
+  readonly vocabs: readonly string[] | null;
   readonly refPin: RefPin;
 }
 
@@ -120,6 +171,7 @@ export interface EffectiveSettings {
   readonly scope: string;
   readonly harness: string;
   readonly voiceSteOn: boolean;
+  readonly vocabSlugs: readonly string[];
   readonly refPin: RefPin;
   readonly isModifiedFromProfile: boolean;
 }
@@ -134,4 +186,27 @@ export type ParamValuesMap = Readonly<Record<string, Readonly<Record<string, str
 export interface SourceFileEntry {
   readonly path: string | null;
   readonly content: string;
+}
+
+export interface PersistedState {
+  readonly selectedSlug: string;
+  readonly pinned: readonly string[];
+  readonly universalProfile: Profile;
+  readonly customProfiles: readonly Profile[];
+  readonly orgOptInEnabled: boolean;
+  readonly activeProfileId: string;
+  readonly overridesOn: boolean;
+  readonly localPrompts: readonly PromptItem[];
+  readonly localVocabs: readonly VocabDoc[];
+  readonly customVocabPresets: readonly VocabPreset[];
+}
+
+export interface BackupPayload {
+  readonly version: number;
+  readonly universalProfile: Profile;
+  readonly customProfiles: readonly Profile[];
+  readonly localPrompts: readonly PromptItem[];
+  readonly localVocabs: readonly VocabDoc[];
+  readonly customVocabPresets: readonly VocabPreset[];
+  readonly pinned: readonly string[];
 }

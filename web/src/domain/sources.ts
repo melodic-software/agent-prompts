@@ -1,4 +1,4 @@
-import type { Manifest, Profile, PromptItem, RefPin, SourceFileEntry } from "./types.ts";
+import type { Manifest, Profile, PromptItem, RefPin, SourceFileEntry, VocabDoc } from "./types.ts";
 
 export function createDefaultUniversalProfile(): Profile {
   return {
@@ -12,6 +12,7 @@ export function createDefaultUniversalProfile(): Profile {
     outputMode: "inline",
     wrapperOn: true,
     voiceSteOn: false,
+    defaultVocabs: [],
     url: "",
     body: "",
   };
@@ -107,16 +108,25 @@ function buildTaskSourceFiles(item: PromptItem): Record<string, SourceFileEntry>
 export function buildSourceFilesMap(
   manifest: Manifest,
   item: PromptItem,
+  attachedVocabs: readonly VocabDoc[] = [],
 ): Record<string, SourceFileEntry> {
-  if (item.kind === "general") return buildGeneralSourceFiles(manifest);
-  if (item.kind === "workflow") {
-    const map: Record<string, SourceFileEntry> = {
+  let map: Record<string, SourceFileEntry>;
+  if (item.kind === "general") {
+    map = buildGeneralSourceFiles(manifest);
+  } else if (item.kind === "workflow") {
+    map = {
       [item.primaryFile]: { path: item.primaryPath, content: item.promptMd ?? "" },
     };
     if (item.starterPath) {
       map["starter.md"] = { path: item.starterPath, content: item.readmeMd };
     }
-    return map;
+  } else {
+    map = buildTaskSourceFiles(item);
   }
-  return buildTaskSourceFiles(item);
+
+  for (const vocab of attachedVocabs) {
+    const key = vocab.isLocal ? `local-vocab/${vocab.slug}.md` : `vocabulary/${vocab.slug}.md`;
+    map[key] = { path: vocab.isLocal ? null : vocab.path, content: vocab.content };
+  }
+  return map;
 }

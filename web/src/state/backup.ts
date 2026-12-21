@@ -1,13 +1,7 @@
 import { createDefaultUniversalProfile } from "../domain/sources.ts";
-import type { Profile, PromptItem } from "../domain/types.ts";
-
-interface BackupPayload {
-  readonly version: number;
-  readonly universalProfile: Profile;
-  readonly customProfiles: readonly Profile[];
-  readonly localPrompts: readonly PromptItem[];
-  readonly pinned: readonly string[];
-}
+import type { BackupPayload, PromptItem, VocabDoc } from "../domain/types.ts";
+import { extractVocabMetadata } from "../domain/vocabulary.ts";
+import { normalizeProfile } from "./storage.ts";
 
 export function exportBackupJson(payload: Omit<BackupPayload, "version">): void {
   const json = JSON.stringify({ version: 1, ...payload }, null, 2);
@@ -31,16 +25,19 @@ export function readBackupJsonFile(
       const parsed = JSON.parse(String(reader.result)) as Partial<BackupPayload>;
       const normalizedUniversal = parsed.universalProfile
         ? {
-            ...createDefaultUniversalProfile(),
-            ...parsed.universalProfile,
+            ...normalizeProfile(parsed.universalProfile, createDefaultUniversalProfile()),
             id: "universal",
             name: "Universal",
             builtin: true,
           }
         : undefined;
+      const normalizedCustom = Array.isArray(parsed.customProfiles)
+        ? parsed.customProfiles.map((p) => normalizeProfile(p))
+        : undefined;
       onSuccess({
         ...parsed,
         universalProfile: normalizedUniversal,
+        customProfiles: normalizedCustom,
       });
     } catch {
       onError();
@@ -99,6 +96,43 @@ export function buildLocalPromptItem(payload: {
       harnesses: {},
       params,
       references: [],
+      isLocal: true,
+    },
+  };
+}
+
+export function buildLocalVocabDoc(payload: {
+  readonly existingSlug: string | null;
+  readonly title: string;
+  readonly cluster: string;
+  readonly summary: string;
+  readonly body: string;
+}): { readonly doc: VocabDoc; readonly isNew: boolean } {
+  const today = new Date().toISOString().slice(0, 10);
+  const baseSlug = payload.title
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/(^-|-$)/g, "");
+  const slug = payload.existingSlug ?? `local-${baseSlug || "vocab"}-${Date.now() % 1000}`;
+  const trimmedBody = payload.body.trim();
+  const content = /^#\s+/.test(trimmedBody) ? trimmedBody : `# ${payload.title}\n\n${trimmedBody}`;
+  const meta = extractVocabMetadata(content);
+
+  return {
+    isNew: payload.existingSlug === null,
+    doc: {
+      id: slug,
+      slug,
+      title: payload.title,
+      path: "",
+      cluster: payload.cluster.trim() || "Custom",
+      summary: payload.summary.trim(),
+      headings: meta.headings,
+      termCount: meta.termCount,
+      lines: meta.lines,
+      bytes: meta.bytes,
+      updatedAt: today,
+      content,
       isLocal: true,
     },
   };

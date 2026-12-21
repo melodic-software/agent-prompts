@@ -1,0 +1,55 @@
+# Game Physics
+
+## Collision Detection Pipeline
+
+- Broad-phase vs. narrow-phase collision
+- Sweep-and-prune (SAP)
+- Dynamic AABB tree / BVH
+- Spatial hash broad-phase
+- Bounding volumes (AABB, OBB, sphere, capsule)
+- Convex hull / k-DOP bounds
+- Separating Axis Theorem (SAT)
+- Gilbert-Johnson-Keerthi (GJK)
+- Expanding Polytope Algorithm (EPA)
+- Minkowski difference
+- Continuous collision detection (CCD)
+- Swept time-of-impact (TOI) / anti-tunneling
+- Speculative contacts
+- Raycast / shapecast / sweep queries
+- Overlap queries
+- Collision layers / bitmasks
+
+## Rigid-Body Dynamics and Solvers
+
+- Contact manifolds
+- Contact caching / persistence
+- Sequential impulse solver
+- Projected Gauss-Seidel (PGS)
+- Extended Position-Based Dynamics (XPBD)
+- Warm starting
+- Baumgarte stabilization
+- Split impulse
+- Mass / inertia tensor / center of mass
+- Linear and angular velocity
+- Impulse vs. force
+- Restitution (bounciness)
+- Static and dynamic friction / Coulomb friction cone
+- Simulation islands
+- Sleeping / island deactivation
+
+## Constraints, Integration, and Character Controllers
+
+- Hinge / revolute joints
+- Ball-and-socket joints
+- Slider / prismatic joints
+- Distance / spring-damper constraints
+- Joint motor limits / breakable joints
+- Semi-implicit (symplectic) Euler integration
+- Verlet integration
+- Runge-Kutta (RK4) integration
+- Physics sub-stepping
+- Static vs. kinematic vs. dynamic rigid bodies
+- Trigger volumes
+- Character controller capsule sweep
+- Collide-and-slide / depenetration
+- Ground snapping / moving platform attachment

@@ -1,0 +1,60 @@
+# Character Animation
+
+## Animation Principles and Timing
+
+- Anticipation
+- Follow-through / overshoot
+- Overlapping action
+- Squash and stretch
+- Arcs
+- Secondary motion
+- Staging
+- Easing curves
+- Spacing / timing charts
+- Pose-to-pose vs. straight-ahead
+- Smear frames
+- Animation cancelling / cancel windows
+
+## Skeletal Rigging and Deformation
+
+- Skeleton hierarchy / bind pose
+- Joint limits / angular constraints
+- Linear blend skinning (LBS)
+- Dual-quaternion skinning (DQS)
+- Blend shapes / morph targets
+- Corrective blend shapes
+- Facial rigging (FACS)
+- Animation retargeting
+- Curve quantization
+- Animation compression
+- Pose mirroring
+
+## Motion Graphs and Blending
+
+- State-machine blend trees
+- 1D / 2D blend spaces
+- Layered masks / bone masks
+- Additive animation
+- Root motion vs. in-place motion
+- Phase matching / foot sync markers
+- Motion matching
+- Trajectory prediction
+- Inertialization
+- Cross-fade blending
+- Pose warping / stride warping
+- Animation events / notifies
+
+## Kinematics and Physics-Driven Motion
+
+- Forward kinematics (FK)
+- Inverse kinematics (IK)
+- Two-bone IK / FABRIK / CCD
+- Foot planting / foot locking
+- Terrain adaptation
+- Look-at / aim-offset constraints
+- Procedural animation
+- Spring-damper secondary motion
+- Ragdoll
+- Active / powered ragdoll
+- Physical hit reactions
+- Hair / fur strands and cloth simulation
