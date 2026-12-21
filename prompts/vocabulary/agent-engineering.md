@@ -9,6 +9,7 @@
 - Idempotent and reversible tool actions
 - Constrained decoding and schema-validated outputs
 - Tool-description clarity and parameter ergonomics
+- Uncut pre-mutation tool-schema inspection
 
 ## Context Engineering
 
@@ -17,6 +18,7 @@
 - Context rot and signal-to-noise degradation
 - Lost-in-the-middle attention dilution
 - Loss-aware compaction and summarization fidelity
+- Verbatim-quote compaction anchoring and check-result ledgers
 - Externalized file-backed state and scratchpads
 - KV-cache prefix stability (static prefix, dynamic suffix)
 - Instruction adherence and anti-bloat pruning (sentence deletion test)
@@ -26,13 +28,20 @@
 - Prompt chaining
 - Intent and capability routing
 - Parallel fan-out and consensus voting
+- Adversarial multi-vote claim verification (quorum refutation)
+- Partial fan-out "not covered" honesty
 - Orchestrator-worker delegation
 - Evaluator-optimizer refinement loops
 - Autonomous agent loops (ReAct / plan-act-observe)
 - Divergent prototype swarming (speedpainting)
 - Multi-agent handoff contracts and isolated workspaces
+- Worker-diff trust-but-verify inspection
+- Strict task-completion observer semantics (paused human steps and drafts stay incomplete)
 - Structured agent memory (episodic, semantic, procedural)
+- Memory-vs.-work-log separation (filtering ephemeral status, task-only rules, and single-mistake self-precautions)
+- Semantic-topic memory retrieval (avoiding surface keyword overlap)
 - Skill compression (shifting craft from mechanics to judgment)
+- Reusable project run-skill and smoke-harness distillation
 
 ## Guardrails and Enforcement
 
@@ -41,4 +50,7 @@
 - Bounded execution budgets (step, token, wall-clock, cost caps)
 - Loop, retry-thrash, and stall detection
 - Human-in-the-loop (HITL) approval gates for irreversible actions
+- Reversibility-calibrated autonomous stewardship and noop backoff
+- Four-tier action-classifier policy (`allow`, `soft_deny`, `hard_deny`, `environment`)
+- Four-axis policy-rule audit (clarity, completeness, conflicts, actionability)
 - Execution sandboxing and least-privilege capability scoping

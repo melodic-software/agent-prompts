@@ -7,6 +7,9 @@
 - Preattentive attributes (position, length, angle, area, hue, luminance, shape)
 - Cleveland–McGill perceptual ranking (aligned position/length over area/volume/saturation)
 - Redundant multi-channel encoding
+- Emphasis encoding (single accent series against de-emphasized neutral context)
+- Surface-gap mark separation (background gap or ring instead of dark bar strokes)
+- Opt-in ordered directional texture backup (45-deg/135-deg tone-on-tone fills for CVD, print, and forced-colors; off by default for vestibular safety)
 
 ## Chart Selection and Composition
 
@@ -18,8 +21,11 @@
 - Slopegraphs and bullet graphs
 - Small multiples and trellis/facet plots
 - Sparklines and horizon charts
+- Stat tiles (value, delta, sparkline), KPI rows, and hero figures
+- Progress meters, meter lists, and thin vs. tall segmented bars
 - Heatmap and matrix plots
 - Choropleth vs. proportional-symbol vs. cartogram tradeoffs
+- Table-view accessibility twin paired with charts
 
 ## Integrity and Clarity
 
@@ -30,8 +36,12 @@
 - Dual-axis distortion avoidance
 - Area-vs.-radius scaling honesty
 - Overplotting mitigation (opacity, jitter, hexbin, contour)
+- Solid hairline gridlines vs. dashed lines reserved for projections and thresholds
 - Direct labeling (over distant legends)
+- Selective direct labeling and overflow-safe label suppression
 - Narrative annotation layers
+- Proportional display figures vs. tabular column figures (`tabular-nums` in tables and axis ticks)
+- Untrusted chart-label DOM injection safety (`textContent` over `innerHTML`)
 
 ## Uncertainty, Palettes, and Exploration
 
@@ -39,5 +49,13 @@
 - Uncertainty bands and fan charts
 - Hypothetical outcome plots (HOPs)
 - Color-blind-safe sequential, diverging, and categorical palettes
+- Series-count ladder and categorical hue ceiling (folding long tails or faceting instead of adding hues)
+- Entity-stable color assignment (binding hue to identity rather than filter rank)
+- Nominal value-ramp anti-pattern (avoiding magnitude lightness ramps on unordered categories)
+- Status-vs.-identity color separation
+- Neutral-midpoint warm–cool diverging polarity
 - Overview first, zoom and filter, details on demand
 - Linked brushing and cross-filtering
+- Crosshair X-snapping and unified multi-series tooltips (values leading labels)
+- Expanded hit targets and Voronoi nearest-point selection (>= 24px dense scatter targets)
+- Global dashboard filter bar and opacity-hold refetch (preventing skeleton flash and layout shift)
