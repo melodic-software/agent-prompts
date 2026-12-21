@@ -151,10 +151,7 @@ describe("web architecture invariants", () => {
     const manifestVocabPaths = manifest.vocabularies
       .map((doc) => doc.path)
       .sort((a, b) => a.localeCompare(b));
-    assert.ok(
-      vocabFiles.length >= 84,
-      `Expected >= 84 atomic vocab files, got ${vocabFiles.length}`,
-    );
+    assert.equal(vocabFiles.length, 84);
     assert.deepEqual(manifestVocabPaths, vocabFiles);
 
     for (const vocab of manifest.vocabularies) {

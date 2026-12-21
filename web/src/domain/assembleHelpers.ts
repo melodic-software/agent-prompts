@@ -116,7 +116,7 @@ export function extractGroundingAnchor(standalone: string): string {
 
 export function appendGroundingAnchor(body: string, anchor: string): string {
   const trimmed = body.trim();
-  if (!anchor || /^## Grounding Anchor\b/m.test(trimmed)) return trimmed;
+  if (!anchor || trimmed.endsWith(anchor)) return trimmed;
   return `${trimmed}\n\n---\n\n${anchor}`;
 }
 
