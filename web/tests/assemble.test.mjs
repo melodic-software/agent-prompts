@@ -386,7 +386,7 @@ describe("prompt assembly", () => {
     assert.match(
       compactOut.text,
       new RegExp(
-        `- Vocabulary: https://raw\\.githubusercontent\\.com/.+/${manifest.headSha}/prompts/vocabulary/typography\\.md`,
+        `- Vocabulary: https://raw\\.githubusercontent\\.com/.+/${manifest.headSha}/prompts/vocabulary/design/typography\\.md`,
       ),
     );
     assert.match(compactOut.text, /## Domain Vocabulary \(Local\)/);
@@ -474,8 +474,11 @@ describe("prompt assembly", () => {
     assert.match(taskOnlyIncludeAnyway.text, /## Domain Vocabulary/);
 
     const sourceFiles = buildSourceFilesMap(manifest, item, [typography, localVocab]);
-    assert.ok(sourceFiles["vocabulary/typography.md"]);
-    assert.equal(sourceFiles["vocabulary/typography.md"]?.path, "prompts/vocabulary/typography.md");
+    assert.ok(sourceFiles["vocabulary/design/typography.md"]);
+    assert.equal(
+      sourceFiles["vocabulary/design/typography.md"]?.path,
+      "prompts/vocabulary/design/typography.md",
+    );
     assert.ok(sourceFiles["local-vocab/local-billing.md"]);
     assert.equal(sourceFiles["local-vocab/local-billing.md"]?.path, null);
   });

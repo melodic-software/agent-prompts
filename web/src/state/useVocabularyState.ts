@@ -1,6 +1,14 @@
-import { useMemo, useState } from "react";
+import { useCallback, useMemo, useState } from "react";
 
-import type { Manifest, VocabCopyMode, VocabDoc, VocabPreset } from "../domain/types.ts";
+import type {
+  Manifest,
+  VocabCopyMode,
+  VocabDensity,
+  VocabDoc,
+  VocabPreset,
+  VocabSortMode,
+  VocabViewMode,
+} from "../domain/types.ts";
 import { resolveVocabDocs } from "../domain/vocabulary.ts";
 import { buildLocalVocabDoc } from "./backup.ts";
 
@@ -23,9 +31,17 @@ export function useVocabularyState(options: {
     options;
 
   const [selectedVocabIds, setSelectedVocabIds] = useState<readonly string[]>([]);
-  const [activeVocabId, setActiveVocabId] = useState<string>("__index__");
-  const [vocabSearch, setVocabSearch] = useState("");
-  const [vocabCluster, setVocabCluster] = useState("All");
+  const [vocabMode, setVocabModeRaw] = useState<VocabViewMode>("domains");
+  const [activeDomainSlug, setActiveDomainSlug] = useState<string | null>(null);
+  const [allDomainFilter, setAllDomainFilterRaw] = useState<string>("all");
+  const [activeSubGroup, setActiveSubGroupRaw] = useState<string>("all");
+  const [inspectingVocabId, setInspectingVocabId] = useState<string | null>(null);
+  const [vocabSearch, setVocabSearchRaw] = useState("");
+  const [vocabScope, setVocabScopeRaw] = useState("all");
+  const [vocabSort, setVocabSortRaw] = useState<VocabSortMode>("tier");
+  const [vocabDensity, setVocabDensity] = useState<VocabDensity>("cards");
+  const [vocabPage, setVocabPage] = useState(1);
+  const [vocabOnlySelected, setVocabOnlySelectedRaw] = useState(false);
   const [vocabCopyMode, setVocabCopyMode] = useState<VocabCopyMode>("terms");
   const [localVocabs, setLocalVocabs] = useState<readonly VocabDoc[]>(initialLocalVocabs);
   const [customVocabPresets, setCustomVocabPresets] =
@@ -48,6 +64,88 @@ export function useVocabularyState(options: {
     [allVocabs, selectedVocabIds],
   );
 
+  const setVocabMode = useCallback((mode: VocabViewMode) => {
+    setVocabModeRaw(mode);
+    setInspectingVocabId(null);
+    setVocabPage(1);
+    if (mode === "domains") {
+      setActiveDomainSlug(null);
+      setActiveSubGroupRaw("all");
+      setVocabScopeRaw("all");
+      setVocabSearchRaw("");
+      setVocabOnlySelectedRaw(false);
+    }
+  }, []);
+
+  const drillIntoDomain = useCallback((slug: string, subGroup = "all") => {
+    setVocabModeRaw("domains");
+    setActiveDomainSlug(slug);
+    setActiveSubGroupRaw(subGroup);
+    setVocabScopeRaw("all");
+    setVocabSearchRaw("");
+    setVocabOnlySelectedRaw(false);
+    setInspectingVocabId(null);
+    setVocabPage(1);
+  }, []);
+
+  const openVocabDoc = useCallback((id: string) => {
+    if (id === "__index__") {
+      setVocabModeRaw("domains");
+      setActiveDomainSlug(null);
+      setActiveSubGroupRaw("all");
+      setVocabScopeRaw("all");
+      setVocabSearchRaw("");
+      setVocabOnlySelectedRaw(false);
+      setVocabPage(1);
+      setInspectingVocabId(null);
+      return;
+    }
+    if (id.startsWith("domain:")) {
+      const domainSlug = id.slice("domain:".length);
+      setVocabModeRaw("domains");
+      setActiveDomainSlug(domainSlug);
+      setActiveSubGroupRaw("all");
+      setVocabScopeRaw("all");
+      setVocabSearchRaw("");
+      setVocabOnlySelectedRaw(false);
+      setVocabPage(1);
+      setInspectingVocabId(null);
+      return;
+    }
+    setInspectingVocabId(id);
+  }, []);
+
+  function setVocabSearch(value: string) {
+    setVocabSearchRaw(value);
+    setVocabPage(1);
+  }
+
+  function setAllDomainFilter(domainSlug: string) {
+    setAllDomainFilterRaw(domainSlug);
+    setVocabScopeRaw("all");
+    setVocabPage(1);
+  }
+
+  function setActiveSubGroup(subGroup: string) {
+    setActiveSubGroupRaw(subGroup);
+    setVocabPage(1);
+  }
+
+  function setVocabScope(scope: string) {
+    setVocabScopeRaw(scope);
+    setVocabPage(1);
+  }
+
+  function setVocabSort(sort: VocabSortMode) {
+    setVocabSortRaw(sort);
+    setVocabPage(1);
+  }
+
+  function setVocabOnlySelected(next: boolean) {
+    setVocabOnlySelectedRaw(next);
+    setVocabPage(1);
+  }
+
   function toggleVocabSelection(slug: string) {
     setSelectedVocabIds((prev) =>
       prev.includes(slug) ? prev.filter((id) => id !== slug) : [...prev, slug],
@@ -56,13 +154,35 @@ export function useVocabularyState(options: {
 
   function clearVocabSelection() {
     setSelectedVocabIds([]);
+    setVocabOnlySelectedRaw(false);
   }
 
   function applyPreset(slugs: readonly string[], presetName?: string) {
     const valid = resolveVocabDocs(allVocabs, slugs).map((doc) => doc.slug);
     setSelectedVocabIds(valid);
-    if (valid[0]) setActiveVocabId(valid[0]);
-    if (presetName) showToast(`Selected preset "${presetName}" (${valid.length} lists)`);
+    if (presetName) showToast(`Selected "${presetName}" (${valid.length} slices)`);
+  }
+
+  function addPresetToSelection(slugs: readonly string[], presetName?: string) {
+    const valid = resolveVocabDocs(allVocabs, slugs).map((doc) => doc.slug);
+    setSelectedVocabIds((prev) => {
+      const merged = new Set([...prev, ...valid]);
+      return Array.from(merged);
+    });
+    if (presetName) showToast(`Added "${presetName}" (${valid.length} slices) to selection`);
+    else showToast(`Added ${valid.length} slices to selection`);
+  }
+
+  function applyImportedSlugs(slugs: readonly string[], additive = false) {
+    const valid = resolveVocabDocs(allVocabs, slugs).map((doc) => doc.slug);
+    if (valid.length === 0) return;
+    if (additive) {
+      setSelectedVocabIds((prev) => Array.from(new Set([...prev, ...valid])));
+      showToast(`Added ${valid.length} imported slice${valid.length === 1 ? "" : "s"}`);
+    } else {
+      setSelectedVocabIds(valid);
+      showToast(`Selected ${valid.length} imported slice${valid.length === 1 ? "" : "s"}`);
+    }
   }
 
   function saveLocalVocab(payload: LocalVocabPayload) {
@@ -73,12 +193,16 @@ export function useVocabularyState(options: {
     } else {
       setLocalVocabs((prev) => prev.map((item) => (item.slug === doc.slug ? doc : item)));
     }
-    setActiveVocabId(doc.slug);
+    setInspectingVocabId(doc.slug);
     showToast(`Saved local vocabulary "${doc.title}"`);
   }
 
   function deleteLocalVocab(slug: string) {
-    setLocalVocabs((prev) => prev.filter((item) => item.slug !== slug));
+    const nextLocal = localVocabs.filter((item) => item.slug !== slug);
+    setLocalVocabs(nextLocal);
+    if (nextLocal.length === 0) {
+      setAllDomainFilterRaw((prev) => (prev === "local" ? "all" : prev));
+    }
     setSelectedVocabIds((prev) => prev.filter((id) => id !== slug));
     setCustomVocabPresets((prev) =>
       prev
@@ -89,7 +213,7 @@ export function useVocabularyState(options: {
         .filter((preset) => preset.slugs.length > 0),
     );
     onDeleteVocabSlug?.(slug);
-    if (activeVocabId === slug) setActiveVocabId("__index__");
+    if (inspectingVocabId === slug) setInspectingVocabId(null);
     showToast("Local vocabulary deleted");
   }
 
@@ -102,19 +226,20 @@ export function useVocabularyState(options: {
       .replace(/[^a-z0-9]+/g, "-")
       .replace(/(^-|-$)/g, "");
     const preset: VocabPreset = {
-      id: `custom-${baseId || "preset"}-${Date.now() % 1000}`,
+      id: `custom-${baseId || "package"}-${Date.now() % 1000}`,
       name: cleanName,
-      summary: `${validSlugs.length} custom domain list${validSlugs.length === 1 ? "" : "s"}`,
+      summary: `${validSlugs.length} saved domain slice${validSlugs.length === 1 ? "" : "s"}`,
       slugs: validSlugs,
+      domainSlug: null,
       isCustom: true,
     };
     setCustomVocabPresets((prev) => [...prev, preset]);
-    showToast(`Saved preset "${cleanName}"`);
+    showToast(`Saved package "${cleanName}"`);
   }
 
   function deleteCustomPreset(id: string) {
     setCustomVocabPresets((prev) => prev.filter((p) => p.id !== id));
-    showToast("Custom preset deleted");
+    showToast("Saved package deleted");
   }
 
   function importVocabBackup(
@@ -127,15 +252,31 @@ export function useVocabularyState(options: {
 
   return {
     selectedVocabIds,
-    setSelectedVocabIds,
     selectedVocabSet,
     selectedVocabs,
-    activeVocabId,
-    setActiveVocabId,
+    vocabMode,
+    setVocabMode,
+    activeDomainSlug,
+    drillIntoDomain,
+    allDomainFilter,
+    setAllDomainFilter,
+    activeSubGroup,
+    setActiveSubGroup,
+    inspectingVocabId,
+    setInspectingVocabId,
+    openVocabDoc,
     vocabSearch,
     setVocabSearch,
-    vocabCluster,
-    setVocabCluster,
+    vocabScope,
+    setVocabScope,
+    vocabSort,
+    setVocabSort,
+    vocabDensity,
+    setVocabDensity,
+    vocabPage,
+    setVocabPage,
+    vocabOnlySelected,
+    setVocabOnlySelected,
     vocabCopyMode,
     setVocabCopyMode,
     localVocabs,
@@ -145,6 +286,8 @@ export function useVocabularyState(options: {
     toggleVocabSelection,
     clearVocabSelection,
     applyPreset,
+    addPresetToSelection,
+    applyImportedSlugs,
     saveLocalVocab,
     deleteLocalVocab,
     saveCustomPreset,

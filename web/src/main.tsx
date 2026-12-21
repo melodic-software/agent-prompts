@@ -6,6 +6,8 @@ import "./styles/base.css";
 import "./styles/views.css";
 import "./styles/markdown.css";
 import "./styles/vocabulary.css";
+import "./styles/vocab-cards.css";
+import "./styles/vocab-panels.css";
 
 import { App } from "./App.tsx";
 

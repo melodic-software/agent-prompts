@@ -5,14 +5,23 @@ import { describe, test } from "node:test";
 import { fileURLToPath } from "node:url";
 
 import {
+  buildRelatedGraph,
   buildVocabCompactUrls,
   buildVocabDiagnosticPrompt,
   buildVocabInlineSection,
+  buildVocabRecommendPrompt,
   buildVocabTermSnippet,
   estimateVocabTokens,
+  extractPreviewTerms,
   extractVocabBody,
   extractVocabMetadata,
+  filterAndSortVocabDocs,
   filterVocabDocs,
+  getAdjacentDomains,
+  getRelatedVocabs,
+  getSelectionSuggestions,
+  getVocabDomainKey,
+  parseSlugListInput,
   resolveVocabDocs,
 } from "../src/domain/vocabulary.ts";
 
@@ -54,6 +63,22 @@ describe("vocabulary domain helpers", () => {
     assert.match(body, /- First term/);
   });
 
+  test("extractPreviewTerms extracts leading terms while skipping ## Contents", () => {
+    const raw = [
+      "# Sample",
+      "",
+      "## Contents",
+      "- [One](#one)",
+      "",
+      "## One",
+      "- Alpha term",
+      "* Beta term",
+      "- Gamma term",
+      "- Delta term",
+    ].join("\n");
+    assert.deepEqual(extractPreviewTerms(raw, 3), ["Alpha term", "Beta term", "Gamma term"]);
+  });
+
   test("buildVocabInlineSection wraps 1..N vocabs under ## Domain Vocabulary with one shared framing line", () => {
     assert.equal(buildVocabInlineSection([]), "");
 
@@ -92,14 +117,21 @@ describe("vocabulary domain helpers", () => {
     assert.match(out, /### Typography/);
   });
 
-  test("buildVocabCompactUrls emits raw URLs for repo vocabs and inline fallback for local lists", () => {
+  test("buildVocabCompactUrls emits nested raw URLs for repo vocabs and inline fallback for local lists", () => {
     const typography = findVocab("typography");
     const localDoc = {
       id: "local-billing",
       slug: "local-billing",
       title: "Billing Domain",
       path: "",
+      domainSlug: "local",
+      domain: "Custom",
       cluster: "Custom",
+      subGroup: "Local",
+      tierOrder: 99,
+      scope: ["Local"],
+      related: [],
+      previewTerms: ["Double-entry posting", "Idempotency key"],
       summary: "Ledger terms",
       headings: ["Ledger"],
       termCount: 2,
@@ -110,13 +142,16 @@ describe("vocabulary domain helpers", () => {
       isLocal: true,
     };
 
+    assert.equal(getVocabDomainKey(typography), "design");
+    assert.equal(getVocabDomainKey(localDoc), "local");
+
     const out = buildVocabCompactUrls(
       [typography, localDoc],
       "https://raw.githubusercontent.com/owner/repo/main/",
     );
     assert.match(
       out,
-      /- Vocabulary: https:\/\/raw\.githubusercontent\.com\/owner\/repo\/main\/prompts\/vocabulary\/typography\.md/,
+      /- Vocabulary: https:\/\/raw\.githubusercontent\.com\/owner\/repo\/main\/prompts\/vocabulary\/design\/typography\.md/,
     );
     assert.match(out, /## Domain Vocabulary \(Local\)/);
     assert.match(out, /### Billing Domain\n\n#### Ledger/);
@@ -129,7 +164,14 @@ describe("vocabulary domain helpers", () => {
       slug: "local-custom",
       title: "Payments Glossary",
       path: "",
+      domainSlug: "local",
+      domain: "Custom",
       cluster: "Custom",
+      subGroup: "Local",
+      tierOrder: 99,
+      scope: ["Local"],
+      related: [],
+      previewTerms: ["Nostro account reconciliation"],
       summary: "Settlement concepts",
       headings: ["Clearing"],
       termCount: 1,
@@ -153,11 +195,122 @@ describe("vocabulary domain helpers", () => {
     const bySelected = filterVocabDocs(allDocs, "", "Selected", new Set(["typography", "layout"]));
     assert.deepEqual(
       bySelected.map((d) => d.slug),
-      ["typography", "layout"],
+      ["layout", "typography"],
     );
 
-    const byCluster = filterVocabDocs(allDocs, "", "AI and Language Theory", new Set());
-    assert.equal(byCluster.length, 6);
+    const byCluster = filterVocabDocs(allDocs, "", "AI and Agents", new Set());
+    assert.equal(byCluster.length, 4);
+  });
+
+  test("buildRelatedGraph, getRelatedVocabs, getSelectionSuggestions, and getAdjacentDomains use SSOT links", () => {
+    const graph = buildRelatedGraph(manifest.vocabularies);
+
+    assert.ok(graph.get("game-feel")?.has("interactive-audio"));
+    assert.ok(graph.get("interactive-audio")?.has("game-feel"));
+
+    const feelRel = getRelatedVocabs("game-feel", manifest.vocabularies, graph);
+    assert.ok(feelRel.sameDomain.some((d) => d.domainSlug === "games"));
+    assert.ok(feelRel.crossDomain.some((d) => d.domainSlug !== "games"));
+    assert.ok(feelRel.sameDomain.every((d) => d.domainSlug === "games"));
+    assert.ok(feelRel.crossDomain.every((d) => d.domainSlug !== "games"));
+
+    const suggestions = getSelectionSuggestions(
+      new Set(["platformer-mechanics", "pixel-art", "game-feel"]),
+      manifest.vocabularies,
+      graph,
+      5,
+    );
+    assert.ok(suggestions.length > 0 && suggestions.length <= 5);
+    assert.ok(!suggestions.some((d) => d.slug === "platformer-mechanics"));
+    assert.ok(suggestions.some((d) => d.slug === "tilemaps" || d.slug === "level-design"));
+
+    const adj = getAdjacentDomains({
+      domainSlug: "games",
+      domains: manifest.vocabDomains,
+      docs: manifest.vocabularies,
+      graph,
+      limit: 3,
+    });
+    assert.equal(adj.length, 3);
+    assert.ok(adj.every((d) => d.slug !== "games"));
+    assert.ok(adj.some((d) => d.slug === "graphics"));
+  });
+
+  test("filterAndSortVocabDocs enforces Macro->Micro tier ordering, domain/scope/selected filters, and sort modes", () => {
+    const domainOrder = new Map(manifest.vocabDomains.map((d, idx) => [d.slug, idx]));
+    const gamesTiered = filterAndSortVocabDocs({
+      docs: manifest.vocabularies,
+      query: "",
+      domainSlug: "games",
+      subGroup: "all",
+      scope: "all",
+      onlySelected: false,
+      selectedIds: new Set(),
+      sort: "tier",
+      domainOrder,
+    });
+    assert.equal(gamesTiered.length, 33);
+    for (let i = 1; i < gamesTiered.length; i++) {
+      assert.ok(
+        gamesTiered[i].tierOrder >= gamesTiered[i - 1].tierOrder,
+        "Macro tiers must always precede Micro tiers",
+      );
+    }
+
+    const scoped2d = filterAndSortVocabDocs({
+      docs: manifest.vocabularies,
+      query: "",
+      domainSlug: "graphics",
+      subGroup: "all",
+      scope: "2D",
+      onlySelected: false,
+      selectedIds: new Set(),
+      sort: "title",
+      domainOrder,
+    });
+    assert.ok(scoped2d.length >= 4);
+    assert.ok(scoped2d.every((d) => d.scope.includes("2D")));
+
+    const selectedFirst = filterAndSortVocabDocs({
+      docs: manifest.vocabularies,
+      query: "",
+      domainSlug: "all",
+      subGroup: "all",
+      scope: "all",
+      onlySelected: false,
+      selectedIds: new Set(["audio-dsp"]),
+      sort: "selected",
+      domainOrder,
+    });
+    assert.equal(selectedFirst[0]?.slug, "audio-dsp");
+  });
+
+  test("parseSlugListInput parses mixed delimiters, backticks, and paths while reporting unknowns", () => {
+    const parsed = parseSlugListInput(
+      "`game-design`, prompts/vocabulary/graphics/pixel-art.md\n  tilemaps; game-design, unknown-slice",
+      manifest.vocabularies,
+    );
+    assert.deepEqual(
+      parsed.matched.map((d) => d.slug),
+      ["game-design", "pixel-art", "tilemaps"],
+    );
+    assert.deepEqual(parsed.unknown, ["unknown-slice"]);
+  });
+
+  test("buildVocabRecommendPrompt targets tasks/select-domain-vocabulary/prompt.md with active domain", () => {
+    const autoPrompt = buildVocabRecommendPrompt(
+      null,
+      "https://raw.githubusercontent.com/owner/repo/main",
+    );
+    assert.match(autoPrompt, /tasks\/select-domain-vocabulary\/prompt\.md/);
+    assert.match(autoPrompt, /DOMAINS: auto/);
+    assert.match(autoPrompt, /Import slugs/);
+
+    const scopedPrompt = buildVocabRecommendPrompt(
+      "games",
+      "https://raw.githubusercontent.com/owner/repo/main",
+    );
+    assert.match(scopedPrompt, /DOMAINS: games/);
   });
 
   test("estimateVocabTokens, resolveVocabDocs, and extractVocabMetadata behave deterministically", () => {

@@ -439,34 +439,18 @@ function slugifyId(value) {
     .replace(/(^-|-$)/g, "");
 }
 
-function parseVocabIndexRow(line, currentCluster) {
-  if (!line.startsWith("|") || line.startsWith("| :---") || line.startsWith("| Title")) {
-    return null;
-  }
-  const cols = splitMarkdownRow(line);
-  const linkMatch = /\[([^\]]+)\]\(([^)\s]+\.md)\)/.exec(cols[1] ?? "");
-  if (!linkMatch?.[2]) return null;
-  const slug = path.basename(linkMatch[2], ".md");
-  return {
-    title: (cols[0] ?? slug).trim(),
-    slug,
-    cluster: currentCluster || "General",
-    summary: (cols[2] ?? "").trim(),
-  };
-}
-
-function parseVocabPresetRow(line) {
+function parseVocabPresetRow(line, domainSlug) {
   if (!line.startsWith("|") || line.startsWith("| :---") || line.startsWith("| Preset")) {
     return null;
   }
   const cols = splitMarkdownRow(line);
   const name = (cols[0] ?? "").trim();
-  const summary = (cols[1] ?? "").trim();
-  const slugs = Array.from((cols[2] ?? "").matchAll(/`([a-z0-9-]+)`/g))
+  const slugs = Array.from((cols[1] ?? "").matchAll(/`([a-z0-9-]+)`/g))
     .map((m) => m[1])
     .filter(Boolean);
+  const summary = (cols[2] ?? "").trim();
   if (!name || slugs.length === 0) return null;
-  return { id: slugifyId(name), name, summary, slugs };
+  return { id: slugifyId(name), name, summary, slugs, domainSlug };
 }
 
 function parseVocabSectionLines(readmeContent, targetSection) {
@@ -483,68 +467,181 @@ function parseVocabSectionLines(readmeContent, targetSection) {
   return lines;
 }
 
-function parseVocabularyReadme(readmeContent) {
-  const entries = new Map();
-  const order = [];
-  let currentCluster = "";
+function parseRootDomainRow(line) {
+  if (!line.startsWith("|") || line.startsWith("| :---") || line.startsWith("| Domain")) {
+    return null;
+  }
+  const cols = splitMarkdownRow(line);
+  const linkMatch = /\[([^\]]+)\]\(([a-z0-9-]+)\/README\.md\)/.exec(cols[1] ?? "");
+  if (!linkMatch?.[2]) return null;
+  return {
+    slug: linkMatch[2],
+    title: (cols[0] ?? linkMatch[2]).trim(),
+    summary: (cols[3] ?? "").trim(),
+  };
+}
 
-  for (const line of parseVocabSectionLines(readmeContent, "Domain Index")) {
-    if (line.startsWith("### ")) {
-      currentCluster = line.slice(4).trim();
+function parseRootVocabularyReadme(readmeContent) {
+  const domains = parseVocabSectionLines(readmeContent, "Domains")
+    .map(parseRootDomainRow)
+    .filter(Boolean);
+  const rootPresets = parseVocabSectionLines(readmeContent, "Presets")
+    .map((line) => parseVocabPresetRow(line, null))
+    .filter(Boolean);
+  return { domains, rootPresets };
+}
+
+function parseDomainEntryRow(line, context) {
+  if (!line.startsWith("|") || line.startsWith("| :---") || line.startsWith("| Title")) {
+    return null;
+  }
+  const cols = splitMarkdownRow(line);
+  if (cols.length < 5) return null;
+  const linkMatch = /\[([^\]]+)\]\(([^)\s]+\.md)\)/.exec(cols[1] ?? "");
+  if (!linkMatch?.[2]) return null;
+  const slug = path.basename(linkMatch[2], ".md");
+  const scope = (cols[2] ?? "")
+    .split(",")
+    .map((s) => s.trim())
+    .filter(Boolean);
+  const related = Array.from((cols[3] ?? "").matchAll(/`([a-z0-9-]+)`/g))
+    .map((m) => m[1])
+    .filter(Boolean);
+  return {
+    title: (cols[0] ?? slug).trim(),
+    slug,
+    domainSlug: context.domainSlug,
+    domain: context.domainTitle,
+    cluster: context.domainTitle,
+    subGroup: context.subGroup,
+    tierOrder: context.tierOrder,
+    scope,
+    related,
+    summary: (cols[4] ?? "").trim(),
+  };
+}
+
+function parseDomainReadme(domainMeta, readmeContent) {
+  const rawLines = readmeContent.split(/\r?\n/);
+  const h1Title = (rawLines[0] ?? "").replace(/^#\s*/, "").trim() || domainMeta.title;
+  const summary = parseReadmeSummary(rawLines) || domainMeta.summary;
+  const entries = [];
+  const subGroups = [];
+  let currentSubGroup = null;
+  let inPresets = false;
+
+  for (const rawLine of rawLines.slice(1)) {
+    const line = rawLine.trim();
+    if (line.startsWith("## ")) {
+      inPresets = line.slice(3).trim() === "Presets";
       continue;
     }
-    const entry = parseVocabIndexRow(line, currentCluster);
+    if (inPresets) continue;
+    if (line.startsWith("### ")) {
+      currentSubGroup = { name: line.slice(4).trim(), count: 0, tierOrder: subGroups.length };
+      subGroups.push(currentSubGroup);
+      continue;
+    }
+    if (!currentSubGroup) continue;
+    const entry = parseDomainEntryRow(line, {
+      domainSlug: domainMeta.slug,
+      domainTitle: h1Title,
+      subGroup: currentSubGroup.name,
+      tierOrder: currentSubGroup.tierOrder,
+    });
     if (entry) {
-      entries.set(entry.slug, entry);
-      order.push(entry.slug);
+      entries.push(entry);
+      currentSubGroup.count += 1;
     }
   }
 
   const presets = parseVocabSectionLines(readmeContent, "Presets")
-    .map(parseVocabPresetRow)
+    .map((line) => parseVocabPresetRow(line, domainMeta.slug))
     .filter(Boolean);
 
-  return { entries, order, presets };
+  return {
+    title: h1Title,
+    summary,
+    entries,
+    subGroups: subGroups.map(({ name, count }) => ({ name, count })),
+    presets,
+  };
 }
 
 function extractVocabStats(content) {
   const headings = [];
+  const previewTerms = [];
   let termCount = 0;
+  let skippingContents = false;
+
   for (const line of content.split(/\r?\n/)) {
-    const headingMatch = /^##\s+(.+)$/.exec(line.trim());
+    const trimmed = line.trim();
+    const headingMatch = /^##\s+(.+)$/.exec(trimmed);
     if (headingMatch?.[1]) {
       const headingText = headingMatch[1].trim();
-      if (headingText.toLowerCase() !== "contents") headings.push(headingText);
-    } else if (/^\s*[-*]\s+\S/.test(line)) {
+      skippingContents = headingText.toLowerCase() === "contents";
+      if (!skippingContents) headings.push(headingText);
+      continue;
+    }
+    if (skippingContents) continue;
+    const bulletMatch = /^\s*[-*]\s+(.+)$/.exec(line);
+    if (bulletMatch?.[1]) {
       termCount += 1;
+      if (previewTerms.length < 6) {
+        previewTerms.push(bulletMatch[1].trim());
+      }
     }
   }
-  return { headings, termCount };
+  return { headings, termCount, previewTerms };
 }
 
-function buildVocabData() {
-  const indexRelPath = "prompts/vocabulary/README.md";
-  const vocabularyIndex = readRuleDoc(indexRelPath, "Vocabulary", null, null);
-  const { entries, order, presets } = parseVocabularyReadme(vocabularyIndex.content);
-  const orderIndex = new Map(order.map((slug, idx) => [slug, idx]));
+function buildDomainVocabDocs(domainMeta) {
+  const readmeRelPath = `prompts/vocabulary/${domainMeta.slug}/README.md`;
+  const readmeAbs = path.join(repoDir, readmeRelPath);
+  if (!fs.existsSync(readmeAbs)) {
+    throw new Error(`Missing domain index: ${readmeRelPath}`);
+  }
+  const readmeContent = fs.readFileSync(readmeAbs, "utf8");
+  const parsed = parseDomainReadme(domainMeta, readmeContent);
+  const entryMap = new Map(parsed.entries.map((e) => [e.slug, e]));
+  const diskFiles = listSortedMarkdown(`prompts/vocabulary/${domainMeta.slug}`).filter(
+    (f) => f !== "README.md",
+  );
+  const diskSlugSet = new Set(diskFiles.map((f) => f.slice(0, -3)));
 
-  const files = listSortedMarkdown("prompts/vocabulary").filter((f) => f !== "README.md");
-  const vocabularies = files.map((file) => {
-    const slug = file.slice(0, -3);
-    const relPath = `prompts/vocabulary/${file}`;
+  for (const entry of parsed.entries) {
+    if (!diskSlugSet.has(entry.slug)) {
+      throw new Error(`Domain index ${readmeRelPath} references missing file ${entry.slug}.md`);
+    }
+  }
+  for (const diskSlug of diskSlugSet) {
+    if (!entryMap.has(diskSlug)) {
+      throw new Error(
+        `Vocabulary file prompts/vocabulary/${domainMeta.slug}/${diskSlug}.md is missing from ${readmeRelPath}`,
+      );
+    }
+  }
+
+  const docs = parsed.entries.map((meta) => {
+    const relPath = `prompts/vocabulary/${domainMeta.slug}/${meta.slug}.md`;
     const abs = path.join(repoDir, relPath);
     const content = fs.readFileSync(abs, "utf8");
     const lines = content.split(/\r?\n/);
-    const fallbackTitle = (lines[0] ?? slug).replace(/^#\s*/, "").trim();
-    const meta = entries.get(slug);
-    const { headings, termCount } = extractVocabStats(content);
+    const { headings, termCount, previewTerms } = extractVocabStats(content);
     return {
-      id: slug,
-      slug,
-      title: meta?.title || fallbackTitle,
+      id: meta.slug,
+      slug: meta.slug,
+      title: meta.title,
       path: relPath,
-      cluster: meta?.cluster || "General",
-      summary: meta?.summary || "",
+      domainSlug: meta.domainSlug,
+      domain: meta.domain,
+      cluster: meta.cluster,
+      subGroup: meta.subGroup,
+      tierOrder: meta.tierOrder,
+      scope: meta.scope,
+      related: meta.related,
+      previewTerms,
+      summary: meta.summary,
       headings,
       termCount,
       lines: lines.length,
@@ -554,13 +651,88 @@ function buildVocabData() {
     };
   });
 
-  vocabularies.sort((a, b) => {
-    const ia = orderIndex.get(a.slug) ?? Number.MAX_SAFE_INTEGER;
-    const ib = orderIndex.get(b.slug) ?? Number.MAX_SAFE_INTEGER;
-    return ia !== ib ? ia - ib : a.slug.localeCompare(b.slug);
-  });
+  const scopes = Array.from(new Set(docs.flatMap((doc) => doc.scope)));
+  const domain = {
+    slug: domainMeta.slug,
+    title: parsed.title,
+    summary: parsed.summary,
+    path: readmeRelPath,
+    subGroups: parsed.subGroups,
+    scopes,
+    vocabCount: docs.length,
+    lines: readmeContent.split(/\r?\n/).length,
+    bytes: fs.statSync(readmeAbs).size,
+    updatedAt: gitLastDate(readmeRelPath),
+    content: readmeContent,
+  };
 
-  return { vocabularies, vocabPresets: presets, vocabularyIndex };
+  return { domain, docs, presets: parsed.presets };
+}
+
+function collectUniqueVocabSlugs(vocabularies) {
+  const globalSlugSet = new Set();
+  for (const vocab of vocabularies) {
+    if (globalSlugSet.has(vocab.slug)) {
+      throw new Error(`Duplicate global vocabulary slug: "${vocab.slug}"`);
+    }
+    globalSlugSet.add(vocab.slug);
+  }
+  return globalSlugSet;
+}
+
+function validateRelatedSlugs(vocabularies, globalSlugSet) {
+  for (const vocab of vocabularies) {
+    for (const rel of vocab.related) {
+      if (!globalSlugSet.has(rel)) {
+        throw new Error(
+          `Vocabulary "${vocab.slug}" (${vocab.path}) references unknown related slug "${rel}"`,
+        );
+      }
+    }
+  }
+}
+
+function validateVocabPresets(vocabPresets, globalSlugSet) {
+  const presetIds = new Set();
+  for (const preset of vocabPresets) {
+    if (presetIds.has(preset.id)) {
+      throw new Error(`Duplicate vocabulary preset id: "${preset.id}"`);
+    }
+    presetIds.add(preset.id);
+    for (const slug of preset.slugs) {
+      if (!globalSlugSet.has(slug)) {
+        throw new Error(`Preset "${preset.name}" references unknown vocabulary slug "${slug}"`);
+      }
+    }
+  }
+}
+
+function validateVocabReferences(vocabularies, vocabPresets) {
+  const globalSlugSet = collectUniqueVocabSlugs(vocabularies);
+  validateRelatedSlugs(vocabularies, globalSlugSet);
+  validateVocabPresets(vocabPresets, globalSlugSet);
+}
+
+function buildVocabData() {
+  const indexRelPath = "prompts/vocabulary/README.md";
+  const vocabularyIndex = readRuleDoc(indexRelPath, "Vocabulary", null, null);
+  const { domains: rootDomains, rootPresets } = parseRootVocabularyReadme(vocabularyIndex.content);
+
+  const vocabDomains = [];
+  const vocabularies = [];
+  const domainPresets = [];
+
+  for (const domainMeta of rootDomains) {
+    const { domain, docs, presets } = buildDomainVocabDocs(domainMeta);
+    vocabDomains.push(domain);
+    vocabularies.push(...docs);
+    domainPresets.push(...presets);
+  }
+
+  const vocabPresets = [...rootPresets, ...domainPresets];
+  validateVocabReferences(vocabularies, vocabPresets);
+
+  return { vocabDomains, vocabularies, vocabPresets, vocabularyIndex };
 }
 
 function buildGuides() {
@@ -642,7 +814,7 @@ function buildManifest() {
     .sort((a, b) => a.localeCompare(b));
 
   const rulesDocs = buildRulesDocs(adapterFiles);
-  const { vocabularies, vocabPresets, vocabularyIndex } = buildVocabData();
+  const { vocabDomains, vocabularies, vocabPresets, vocabularyIndex } = buildVocabData();
   const guides = buildGuides();
   const manifest = {
     repo: repoSlug,
@@ -653,6 +825,7 @@ function buildManifest() {
     adapters: readAdapters(adapterFiles),
     prompts,
     rulesDocs,
+    vocabDomains,
     vocabularies,
     vocabPresets,
     vocabularyIndex,
@@ -662,7 +835,7 @@ function buildManifest() {
   fs.mkdirSync(outDir, { recursive: true });
   fs.writeFileSync(outFile, `${JSON.stringify(manifest, null, 2)}\n`, "utf8");
   process.stdout.write(
-    `manifest: repo=${repoSlug} head=${headSha} prompts=${prompts.length} adapters=${adapterFiles.length} rules=${rulesDocs.length} vocabs=${vocabularies.length} presets=${vocabPresets.length} guides=${guides.length}\n`,
+    `manifest: repo=${repoSlug} head=${headSha} prompts=${prompts.length} adapters=${adapterFiles.length} rules=${rulesDocs.length} domains=${vocabDomains.length} vocabs=${vocabularies.length} presets=${vocabPresets.length} guides=${guides.length}\n`,
   );
 }
 

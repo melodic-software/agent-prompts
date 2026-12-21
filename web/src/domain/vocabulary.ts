@@ -1,5 +1,17 @@
 import type { VocabDoc } from "./types.ts";
 
+export {
+  buildRelatedGraph,
+  buildVocabRecommendPrompt,
+  extractPreviewTerms,
+  filterAndSortVocabDocs,
+  getAdjacentDomains,
+  getRelatedVocabs,
+  getSelectionSuggestions,
+  getVocabDomainKey,
+  parseSlugListInput,
+} from "./vocabGraph.ts";
+
 const VOCAB_INLINE_FRAMING =
   "Apply these domain terms as precision hooks—not checklists: align with existing brownfield systems and local glossaries first, apply proactively on greenfield work, and challenge established patterns when evidence proves a better alternative outweighs migration cost.";
 

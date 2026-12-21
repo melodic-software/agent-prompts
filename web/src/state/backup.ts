@@ -1,7 +1,7 @@
 import { createDefaultUniversalProfile } from "../domain/sources.ts";
 import type { BackupPayload, PromptItem, VocabDoc } from "../domain/types.ts";
-import { extractVocabMetadata } from "../domain/vocabulary.ts";
-import { normalizeProfile } from "./storage.ts";
+import { extractPreviewTerms, extractVocabMetadata } from "../domain/vocabulary.ts";
+import { normalizeCustomPreset, normalizeLocalVocab, normalizeProfile } from "./storage.ts";
 
 export function exportBackupJson(payload: Omit<BackupPayload, "version">): void {
   const json = JSON.stringify({ version: 1, ...payload }, null, 2);
@@ -34,10 +34,20 @@ export function readBackupJsonFile(
       const normalizedCustom = Array.isArray(parsed.customProfiles)
         ? parsed.customProfiles.map((p) => normalizeProfile(p))
         : undefined;
+      const normalizedLocalVocabs = Array.isArray(parsed.localVocabs)
+        ? parsed.localVocabs.map((v) => normalizeLocalVocab(v))
+        : undefined;
+      const normalizedCustomPresets = Array.isArray(parsed.customVocabPresets)
+        ? parsed.customVocabPresets
+            .map((p) => normalizeCustomPreset(p))
+            .filter((p) => p.slugs.length > 0)
+        : undefined;
       onSuccess({
         ...parsed,
         universalProfile: normalizedUniversal,
         customProfiles: normalizedCustom,
+        localVocabs: normalizedLocalVocabs,
+        customVocabPresets: normalizedCustomPresets,
       });
     } catch {
       onError();
@@ -117,6 +127,7 @@ export function buildLocalVocabDoc(payload: {
   const trimmedBody = payload.body.trim();
   const content = /^#\s+/.test(trimmedBody) ? trimmedBody : `# ${payload.title}\n\n${trimmedBody}`;
   const meta = extractVocabMetadata(content);
+  const cluster = payload.cluster.trim() || "Custom";
 
   return {
     isNew: payload.existingSlug === null,
@@ -125,7 +136,14 @@ export function buildLocalVocabDoc(payload: {
       slug,
       title: payload.title,
       path: "",
-      cluster: payload.cluster.trim() || "Custom",
+      domainSlug: "local",
+      domain: cluster,
+      cluster,
+      subGroup: "Local",
+      tierOrder: 99,
+      scope: ["Local"],
+      related: [],
+      previewTerms: extractPreviewTerms(content),
       summary: payload.summary.trim(),
       headings: meta.headings,
       termCount: meta.termCount,

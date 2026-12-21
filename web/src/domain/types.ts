@@ -4,6 +4,9 @@ export type DeliveryMode = "ask-before-merge" | "end-to-end" | "ask-before-commi
 export type ContextLoading = "progressive" | "exhaustive";
 export type OutputMode = "inline" | "compact" | "task-only";
 export type VocabCopyMode = "terms" | "diagnostic" | "urls";
+export type VocabViewMode = "domains" | "all" | "packages";
+export type VocabSortMode = "tier" | "title" | "terms" | "selected";
+export type VocabDensity = "cards" | "compact";
 export type ThemeMode = "system" | "light" | "dark";
 export type RenderView = "rendered" | "raw";
 export type SortMode = "pinned" | "az" | "updated";
@@ -75,12 +78,38 @@ export interface RuleDoc {
   readonly bindAction: RuleBindAction | null;
 }
 
+interface VocabSubGroupMeta {
+  readonly name: string;
+  readonly count: number;
+}
+
+export interface VocabDomain {
+  readonly slug: string;
+  readonly title: string;
+  readonly summary: string;
+  readonly path: string;
+  readonly subGroups: readonly VocabSubGroupMeta[];
+  readonly scopes: readonly string[];
+  readonly vocabCount: number;
+  readonly lines: number;
+  readonly bytes: number;
+  readonly updatedAt: string;
+  readonly content: string;
+}
+
 export interface VocabDoc {
   readonly id: string;
   readonly slug: string;
   readonly title: string;
   readonly path: string;
+  readonly domainSlug: string;
+  readonly domain: string;
   readonly cluster: string;
+  readonly subGroup: string;
+  readonly tierOrder: number;
+  readonly scope: readonly string[];
+  readonly related: readonly string[];
+  readonly previewTerms: readonly string[];
   readonly summary: string;
   readonly headings: readonly string[];
   readonly termCount: number;
@@ -96,6 +125,7 @@ export interface VocabPreset {
   readonly name: string;
   readonly summary: string;
   readonly slugs: readonly string[];
+  readonly domainSlug: string | null;
   readonly isCustom?: boolean;
 }
 
@@ -127,6 +157,7 @@ export interface Manifest {
   readonly adapters: Readonly<Record<string, AdapterDoc>>;
   readonly prompts: readonly PromptItem[];
   readonly rulesDocs: readonly RuleDoc[];
+  readonly vocabDomains: readonly VocabDomain[];
   readonly vocabularies: readonly VocabDoc[];
   readonly vocabPresets: readonly VocabPreset[];
   readonly vocabularyIndex: RuleDoc;

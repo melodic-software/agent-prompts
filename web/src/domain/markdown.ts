@@ -74,6 +74,13 @@ export function buildDocsByPath(
       path: manifest.vocabularyIndex.path,
     });
   }
+  for (const domain of manifest.vocabDomains ?? []) {
+    map.set(domain.path, {
+      tab: "vocabulary",
+      id: `domain:${domain.slug}`,
+      path: domain.path,
+    });
+  }
   for (const vocab of manifest.vocabularies ?? []) {
     map.set(vocab.path, { tab: "vocabulary", id: vocab.slug, path: vocab.path });
   }
