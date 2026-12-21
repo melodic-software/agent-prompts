@@ -400,7 +400,7 @@ validate_root_index() {
     if [[ -n "${DOMAIN_DECLARED_SLICES[$domain]:-}" ]]; then
       declared="${DOMAIN_DECLARED_SLICES[$domain]}"
       actual="${DOMAIN_ACTUAL_SLICES[$domain]:-0}"
-      if ((actual != declared)); then
+      if ((actual != 10#$declared)); then
         fail "domain '$domain' slice count mismatch in $VOCAB_README (declared $declared, found $actual)"
       fi
     else

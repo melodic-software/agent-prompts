@@ -71,6 +71,7 @@ export function useVocabularyState(options: {
     setActiveSubGroupRaw("all");
     setVocabPage(1);
     if (mode === "domains" || mode === "all") {
+      setAllDomainFilterRaw("all");
       setVocabScopeRaw("all");
       setVocabSearchRaw("");
       setVocabOnlySelectedRaw(false);

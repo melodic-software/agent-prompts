@@ -39,7 +39,7 @@
 
 - Real-time strategy (RTS) / real-time tactics (RTT)
 - Turn-based strategy (TBS) / turn-based tactics (TBT)
-- 4X grand strategy (explore, expand, exploit, exterminate)
+- 4X strategy (explore, expand, exploit, exterminate)
 - Grand strategy / geopolitical simulation
 - Tower defense / lane defense
 - Auto-battler / round-based unit drafting

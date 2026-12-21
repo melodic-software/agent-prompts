@@ -52,6 +52,7 @@ export function VocabViewBody(props: VocabViewBodyProps) {
         rawBase={rawBase}
         blobBase={blobBase}
         docsByPath={viewProps.docsByPath}
+        onBackToResults={() => viewProps.onInspectVocab(null)}
         onBackToDomains={() => viewProps.onModeChange("domains")}
         onDrillDomain={onDrillDomain}
         onInspect={onInspect}

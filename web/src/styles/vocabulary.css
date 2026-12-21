@@ -60,7 +60,7 @@
   color: var(--ink);
 }
 
-.vocab-mode-tab[aria-selected="true"] {
+.vocab-mode-tab[aria-pressed="true"] {
   color: var(--accent);
   border-bottom-color: var(--accent);
 }
@@ -75,7 +75,7 @@
   border: 1px solid var(--border);
 }
 
-.vocab-mode-tab[aria-selected="true"] .mode-count {
+.vocab-mode-tab[aria-pressed="true"] .mode-count {
   background: var(--accent-soft);
   color: var(--accent);
   border-color: var(--accent);

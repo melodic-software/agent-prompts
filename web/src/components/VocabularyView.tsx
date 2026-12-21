@@ -238,13 +238,12 @@ export function VocabularyView(props: VocabularyViewProps) {
         </div>
       </section>
 
-      <div className="vocab-mode-tabs" role="tablist" aria-label="Vocabulary view modes">
+      <nav className="vocab-mode-tabs" aria-label="Vocabulary view modes">
         <div className="vocab-mode-tabs-left">
           <button
             type="button"
-            role="tab"
             className="vocab-mode-tab"
-            aria-selected={!inspectingDoc && props.vocabMode === "domains"}
+            aria-pressed={!inspectingDoc && props.vocabMode === "domains"}
             onClick={() => props.onModeChange("domains")}
           >
             Explore by Domain{" "}
@@ -252,18 +251,16 @@ export function VocabularyView(props: VocabularyViewProps) {
           </button>
           <button
             type="button"
-            role="tab"
             className="vocab-mode-tab"
-            aria-selected={!inspectingDoc && props.vocabMode === "all"}
+            aria-pressed={!inspectingDoc && props.vocabMode === "all"}
             onClick={() => props.onModeChange("all")}
           >
             All Lists <span className="mode-count tabular">{allVocabs.length}</span>
           </button>
           <button
             type="button"
-            role="tab"
             className="vocab-mode-tab"
-            aria-selected={!inspectingDoc && props.vocabMode === "packages"}
+            aria-pressed={!inspectingDoc && props.vocabMode === "packages"}
             onClick={() => props.onModeChange("packages")}
           >
             Packages &amp; Presets <span className="mode-count tabular">{allPresets.length}</span>
@@ -272,7 +269,7 @@ export function VocabularyView(props: VocabularyViewProps) {
         <span className="vocab-mono-meta hide-mobile">
           3-hop SSOT: vocabulary/README.md → &lt;domain&gt;/README.md → &lt;slug&gt;.md
         </span>
-      </div>
+      </nav>
 
       <VocabViewBody
         viewProps={props}

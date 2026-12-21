@@ -15,6 +15,7 @@ interface VocabInspectorProps {
   readonly rawBase: string;
   readonly blobBase: string;
   readonly docsByPath: ReadonlyMap<string, DocLinkTarget>;
+  readonly onBackToResults: () => void;
   readonly onBackToDomains: () => void;
   readonly onDrillDomain: (domainSlug: string, subGroup?: string) => void;
   readonly onInspect: (slug: string) => void;
@@ -70,6 +71,7 @@ export function VocabInspector(props: VocabInspectorProps) {
     rawBase,
     blobBase,
     docsByPath,
+    onBackToResults,
     onBackToDomains,
     onDrillDomain,
     onInspect,
@@ -103,6 +105,12 @@ export function VocabInspector(props: VocabInspectorProps) {
     <div className="vocab-inspector">
       <div className="inspector-nav-bar">
         <nav className="vocab-breadcrumbs" aria-label="Breadcrumb">
+          <button type="button" className="btn btn-sm btn-subtle" onClick={onBackToResults}>
+            ← Back to results
+          </button>
+          <span className="crumb-sep" aria-hidden="true">
+            |
+          </span>
           <button type="button" className="crumb-btn" onClick={onBackToDomains}>
             All Domains
           </button>
