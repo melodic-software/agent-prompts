@@ -4,6 +4,7 @@
 
 - Small single-concern diffs
 - Stacked diffs and stacked change sets
+- Bottom-up stacked-diff mergeability audit
 - Atomic commits
 - Meaningful commit narratives
 - Separating structural tidying from behavioral changes
@@ -16,6 +17,8 @@
 ## Defect-Focused Critique
 
 - Defect-only adversarial review
+- Recall-vs.-precision review calibration
+- Re-exposed pre-existing defect elevation
 - Spec and contract conformance verification
 - Boundary and edge-case hunting
 - Off-by-one, null, empty, and timezone checks
@@ -26,13 +29,18 @@
 - Backward-compatibility verification
 - Test authenticity verification
 - Lint, type, and test suppression vetting
+- Layer-accurate fault attribution
+- Root-cause finding deduplication across repeated locations
+- Prose-vs.-code and figure-vs.-code epistemic audit ("right numbers under wrong words")
 - Fresh-context independent review
+- Independent false-positive filtering pass (hard exclusions, precedents, confidence floor)
 - Rework regression re-verification
 
 ## Review Culture and Governance
 
 - Conventional Comments (`issue:`, `suggestion:`, `question:`, `nit:`)
 - Blocking vs. non-blocking comment labels
+- Full-fix-only inline code suggestions
 - Automation-first style enforcement
 - Blameless code-focused critique
 - Rubber-stamping (LGTM) anti-pattern
@@ -40,5 +48,6 @@
 - Nitpick fatigue and review bottlenecks
 - Explicit code ownership manifests
 - Risk-tiered approval gates
+- Review-policy trust boundary (untrusted in-diff configs; blocking security and blanket suppressions)
 - Review turnaround SLAs
 - Knowledge-sharing bus factor

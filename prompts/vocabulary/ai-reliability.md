@@ -15,9 +15,11 @@
 - Instruction-hierarchy enforcement (system, developer, user, data)
 - Direct prompt injection and jailbreak resistance
 - Indirect prompt injection (retrieved docs, web, tool outputs)
+- Hidden-markup indirect injection defense (asymmetric stop-only trust)
 - Untrusted-data framing and structural delimiter isolation
 - Tool-argument injection
 - Confused-deputy prevention
+- Artifact-scope confinement (blocking out-of-artifact actions or recipient redirects)
 - Data exfiltration and covert-channel prevention
 - PII and secret egress filtering
 - Input and output guardrail classifiers
@@ -26,8 +28,10 @@
 ## Serving and Runtime Resilience
 
 - Calibrated abstention and selective deferral
+- Fail-closed truncated-evidence verification
 - Model routing and confidence-based cascading
 - Fallback chains and graceful deterministic degradation
+- Evidence-bound fallback verification (observed proof required before fallback)
 - Shadow deployment and canary prompt rollouts
 - Time to First Token (TTFT)
 - Time Per Output Token (TPOT) and inter-token latency

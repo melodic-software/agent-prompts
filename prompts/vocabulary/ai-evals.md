@@ -16,6 +16,7 @@
 - Benchmark contamination and data leakage prevention
 - Distribution shift detection
 - Production-trace-to-eval flywheels
+- Cross-session recurrence mining (promoting recurring corrections across sessions)
 - Capability evals vs. regression evals
 - Eval saturation (loss of discriminative power)
 - Adversarial and out-of-distribution stress slices
@@ -37,6 +38,10 @@
 - Reference-based vs. reference-free evaluation
 - Pointwise vs. pairwise preference comparison
 - Postcondition (outcome) vs. trajectory (process) grading
+- Baseline-vs.-candidate trajectory pairwise grading
+- Causal-attribution defect matching (root cause and defect required; same line alone non-matching)
+- Reason-first judge grading with closest-miss explanation
+- Fail-closed uncertain-match abstention
 - Judge biases (position, verbosity, self-preference, sycophancy)
 - Rubric drift detection
 - Judge calibration metrics (TPR, TNR, precision, recall)
