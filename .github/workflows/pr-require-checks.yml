@@ -150,6 +150,7 @@ jobs:
     if: ${{ !cancelled() && needs.run-checks.result != 'skipped' && !contains(needs.run-checks.outputs.results, '"prompts":"false"') }}
     runs-on: ubuntu-24.04
     timeout-minutes: 5
+    cache-mode: none
     steps:
       - name: Check out repository
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -171,6 +172,7 @@ jobs:
     if: ${{ !cancelled() && needs.run-checks.result != 'skipped' && !contains(needs.run-checks.outputs.results, '"web":"false"') }}
     runs-on: ubuntu-24.04
     timeout-minutes: 10
+    cache-mode: read
     steps:
       - name: Check out repository
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -197,6 +199,7 @@ jobs:
     name: PR Audit Workflows
     needs: run-checks
     if: ${{ !cancelled() && needs.run-checks.result != 'skipped' && !contains(needs.run-checks.outputs.results, '"workflows":"false"') }}
+    cache-mode: none
     permissions:
       contents: read
     uses: melodic-software/ci-workflows/.github/workflows/pr-audit-workflows.yml@main
@@ -209,8 +212,9 @@ jobs:
     name: Check Workflow Naming
     needs: run-checks
     if: ${{ !cancelled() && needs.run-checks.result != 'skipped' && !contains(needs.run-checks.outputs.results, '"workflows":"false"') }}
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-slim
     timeout-minutes: 10
+    cache-mode: none
     steps:
       - name: Check out repository
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -230,6 +234,7 @@ jobs:
       - pr-audit-workflows
     runs-on: ubuntu-slim
     timeout-minutes: 3
+    cache-mode: none
     permissions:
       contents: read
     steps:

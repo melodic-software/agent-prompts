@@ -60,8 +60,9 @@ jobs:
   deploy:
     name: Deploy Pages
     needs: build
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-slim
     timeout-minutes: 5
+    cache-mode: none
     permissions:
       pages: write
       id-token: write
