@@ -33,6 +33,10 @@
 - Event-driven / CDC-driven invalidation
 - Versioned / generational cache keys
 - Content-addressed caching
+- Content-hashed (fingerprinted) asset cache-busting
+- Revalidated entry-point vs. immutable hashed-asset split
+- Schema-versioned cache serialization keys
+- Service-worker and client cache eviction on activation
 - Lease-based invalidation
 - Write-invalidate vs. write-update
 

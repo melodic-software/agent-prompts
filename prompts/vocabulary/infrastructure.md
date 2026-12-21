@@ -36,6 +36,9 @@
 
 - Capacity planning and headroom (`N+1` / `N+2` redundancy)
 - Horizontal vs. vertical scaling
+- Stateless share-nothing instances
+- Sticky-session anti-pattern
+- Replica-safe scheduled jobs (distributed leases / single-runner claims)
 - Autoscaling stability (cooldowns, stabilization windows, hysteresis)
 - Predictive vs. reactive scaling
 - Failure domains (rack, availability zone, region, cell)
