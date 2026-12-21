@@ -25,7 +25,7 @@ Cross-check every quantitative and qualitative claim against actual code executi
 
 ### 3. Enforce Contradiction-Over-Absence (Fail Closed)
 
-- Report a defect only when you have directly read both the claim and the contradicting generating code or raw output.
+- Report a defect only when you have directly read both the claim and either (a) the contradicting generating code or raw output, or (b) for fabricated or unexecuted steps, the complete generating code confirming no execution path performs the claimed step.
 - Do not infer or fabricate defects from unread files, missing upstream logs, or inaccessible external datasets. Record any claim whose origin could not be inspected under `Not read / UNVERIFIED` with the exact missing link.
 - If `TARGET_ARTIFACTS` cannot be located or no generating code or raw output is accessible to check claims against, stop and output `NOT CHECKED: <exact reason>` rather than declaring the analysis accurate.
 
@@ -39,7 +39,7 @@ Collapse repeated occurrences stemming from one root cause (such as a single mis
    For each finding include:
    - **Rank & Defect Class** — severity rank and category from Step 2
    - **Claim (`path:line` or figure/table ref)** — exact verbatim quote from prose, table, or chart
-   - **Contradicting Evidence (`path:line`)** — exact verbatim code snippet or raw output line
+   - **Contradicting Evidence (`path:line`)** — exact verbatim code snippet, raw output line, or (for fabricated/unexecuted steps) the complete files and line ranges searched confirming no executing path exists
    - **Root Cause & Impact** — how the words misrepresent the numbers and every deduplicated location affected
 2. **Not read / UNVERIFIED:** bullet list of claims whose generating code or raw output was unread or unavailable, stating the exact reason for each.
 3. **Coverage Ledger:**

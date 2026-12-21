@@ -8,9 +8,9 @@
 
 Investigate `RESEARCH_QUESTION` for `DECISION_CONTEXT` within `RECENCY_WINDOW` using disciplined multi-angle discovery, full-source reading, adversarial claim verification, and primary-source citation upgrading. Do not fabricate citations, fill gaps from memory, or synthesize conclusions from search snippets alone.
 
-### 1. Decompose into 3–5 Investigative Angles
+### 1. Decompose into 4–5 Investigative Angles
 
-Before searching, break `RESEARCH_QUESTION` into 3–5 distinct, non-overlapping research angles covering at least:
+Before searching, break `RESEARCH_QUESTION` into 4–5 distinct, non-overlapping research angles covering at least:
 
 1. **Official docs, standards, and specs:** authoritative protocol, language, API, or vendor documentation and release notes.
 2. **Empirical benchmarks and papers:** peer-reviewed research, reproducible benchmarks, methodology limits, and quantitative data.
