@@ -34,6 +34,7 @@ Closed category set: `Code Quality`, `Performance`, `Testing`, `UX & Copy`, `Age
 | [reframe-problem-vocabulary](reframe-problem-vocabulary/README.md) | Agent Ops | Task | `prompt.md`, `verbatim.md` | `SCOPE`, `TERM_COUNT`, `NEIGHBOR_FIELDS`, `OUTPUT_MODE` | None | Lauren Tan (`@poteto`) / `pstack` |
 | [research-topic-verified](research-topic-verified/README.md) | Agent Ops | Task | `prompt.md` | `RESEARCH_QUESTION`, `DECISION_CONTEXT`, `RECENCY_WINDOW` | None | Original (`agent-prompts`) |
 | [rethink-project](rethink-project/README.md) | Code Quality | Task | `verbatim.md` | None (verbatim) | `antigravity`, `claude-code` | Gabriel (`@gabriel1`) via Owen Gretzinger |
+| [select-domain-vocabulary](select-domain-vocabulary/README.md) | Agent Ops | Task | `prompt.md` | `PROJECT_BRIEF`, `DOMAINS`, `SCOPE_CONSTRAINTS`, `MODE`, `MAX_SLICES_PER_PACKAGE` | None | Original (`agent-prompts`) |
 | [simplify-repository](simplify-repository/README.md) | Code Quality | Task | `prompt.md` | `SCOPE`, `INCLUDE_DOCS`, `VERIFY_LEVEL`, `DELIVERY_MODE`, `HARNESS_OVERLAY` | `antigravity`, `claude-code` | Original (`agent-prompts`) |
 | [tighten-copywriting](tighten-copywriting/README.md) | UX & Copy | Task | `prompt.md`, `verbatim.md` | `SCOPE`, `AUDIENCE`, `OUTPUT_MODE` | None | Dave Jeffery (`@DaveJ`) |
 

@@ -1,0 +1,55 @@
+# Multiplayer Design
+
+## Cooperative Verbs and Team Synergy
+
+- Complementary role interdependence (tank, support, scout, breaker)
+- Synergy / combo verbs (primer-and-detonator cooperative triggers)
+- Assisted traversal and shared physical-puzzle mechanics
+- Down-but-not-out (DBNO) and risk-reward revive loops
+- Contextual non-verbal ping and callout communication
+- Teammate-intent telegraphs (planned paths, ability readiness)
+- Shared vs. instanced loot ownership and fair distribution
+- Drop-in / drop-out scaling (enemy health, density, and spawns)
+- Friendly-fire policy design (off, reduced, self-only, tactical)
+- Bot-companion backfill and human-takeover handoff
+- Tethered vs. free-roam co-op camera and catch-up teleport rules
+
+## Competitive Formats and Match Pacing
+
+- Symmetric vs. asymmetric map and objective layouts
+- Asymmetric 1-versus-many (1vN) power-budget balancing
+- Round-based tactical economy (eco, force-buy, full-buy cycles)
+- Momentum control, anti-snowball caps, and comeback mechanics
+- Overtime, sudden-death, and tiebreaker tension structures
+- Objective-capture tug-of-war and escalating phase timers
+- Spawn-flipping logic and spawn-trap mitigation
+- Drafting, pick-ban phases, and counter-pick visibility
+- Match-length budgeting and surrender / mercy-rule thresholds
+- PvPvE extraction tension and third-party engagement pacing
+- Custom-match mutators and tournament rulesets
+
+## Matchmaking, Ranked Progression, and Social Safety
+
+- Skill-based vs. connection-first matchmaking queues
+- Ranked tiers, placement matches, and seasonal soft resets
+- Promotion / demotion shields and rank-decay pacing
+- Solo-queue vs. premade-stack separation and parity
+- Smurfing and rank-boosting detection and mitigation
+- Anti-griefing guardrails (body-blocking, team-kill, item-hoarding)
+- AFK detection, safe-to-leave forgiveness, and leaver penalties
+- Proactive mute, block, report, and voice-chat opt-in defaults
+- Commendation, honor, and positive-behavior reinforcement loops
+- Matchmaking wait-time transparency and playable warm-up lobbies
+
+## Party, Lobby, and Spectating Experience
+
+- Seamless party formation, ready-checks, and leader transfers
+- Cross-party invite codes, join-session links, and presence status
+- Mid-queue practice range and loadout tinkering
+- Post-match stay-as-team and quick-rematch flows
+- Live spectator cameras (free-cam, player-POV, tactical overhead)
+- Spoiler-free delayed spectating (anti-ghosting stream delay)
+- Kill-cam replay review and death-recap damage breakdowns
+- Match-history replay browser and highlight clip bookmarks
+- End-of-match MVP spotlights and non-toxic scoreboard design
+- Guild, clan, and asynchronous social-board participation
