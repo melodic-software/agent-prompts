@@ -35,7 +35,7 @@
 - Page Lifecycle states (active, passive, hidden, frozen, discarded)
 - `pagehide` and `visibilitychange` persistence over deprecated `unload`
 - Back-Forward Cache (`bfcache`) eligibility, disqualifiers, and restoration
-- Site isolation (process-per-site) and Spectre side-channel boundaries
+- Site isolation (site-locked renderer processes) and Spectre side-channel boundaries
 - Cross-Origin Isolation (`COOP`/`COEP`/`CORP`) unlocking `SharedArrayBuffer`
 - `Atomics.wait` / `Atomics.notify` shared-memory worker synchronization
 

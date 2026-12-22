@@ -32,7 +32,7 @@
 - Virtual File System (VFS) layer with `inode` and `dentry` caches
 - POSIX hard links, symlinks, atomic `rename`, and open-unlinked files
 - File descriptor tables, `O_CLOEXEC` inheritance hygiene, and FD limits
-- POSIX advisory (`flock`/`fcntl`) vs. mandatory file-locking semantics
+- Advisory locks (BSD `flock` vs. POSIX `fcntl` record locks) vs. mandatory file-locking semantics
 - Journaling filesystems (metadata, ordered, full) vs. copy-on-write trees
 - Dirty-page writeback throttling (`dirty_ratio`, background writeback cliffs)
 - Readiness I/O multiplexing (`epoll`, `kqueue`, `poll`)

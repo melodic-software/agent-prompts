@@ -43,7 +43,7 @@
 - Font-loading descriptors (`font-display: swap` / `optional`) and WOFF2
 - Unicode-range font subsetting reducing initial webfont transfer bytes
 - Variable font axis consolidation vs. multi-weight static file requests
-- Fallback metric overrides (`size-adjust`, `ascent-override`) for FOIT/FOUT
+- Fallback metric overrides (`size-adjust`, `ascent-override`) reducing font-swap layout shift
 - Responsive images (`srcset`, `sizes`, `<picture>`, AVIF/WebP negotiation)
 - Explicit media `width`/`height` aspect-ratio reservation preventing shifts
 - Eager LCP hero (`loading="eager"`, `decoding="sync"`) vs. lazy below-fold

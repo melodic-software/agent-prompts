@@ -5,7 +5,7 @@
 - Shot-size grammar (EWS, WS, FS, MWS, MS, MCU, CU, ECU scale)
 - Headroom, lead room (looking room), and nose-room framing balance
 - Frame-within-a-frame architectural masking and foreground layering
-- Vertical camera-angle psychology (eye-level, low, high, Dutch tilt)
+- Vertical camera-angle psychology (eye-level, low, high) vs. canted Dutch roll
 - Short-siding vs. open-space framing tension against the frame edge
 - Rule of thirds, diagonal tension lines, and negative-space weight
 - Aspect-ratio grammar (1.33:1, 1.85:1, 2.39:1 anamorphic, 16:9)
@@ -33,8 +33,8 @@
 - Master-shot, two-shot, over-the-shoulder (OTS), and singles coverage
 - Developing master oners (choreographed shot-size shifts without cuts)
 - Motivated camera movement driven by character action, gaze, or reveal
-- Translational camera rigs (dolly, slider, track, crane, jib, cable-cam)
-- Rotational and stabilized rigs (pan, tilt, pedestal, gimbal, handheld)
+- Translational camera rigs (dolly, slider, track, pedestal, crane, jib, cable-cam)
+- Rotational and stabilized rigs (pan, tilt, roll, gimbal, handheld)
 - Body-mounted mechanical stabilizers vs. three-axis motorized gimbals
 - Focal-distance contra-zoom (synchronized track-and-zoom warp)
 - Matching lens height, eye-level continuity, and focal-length discipline

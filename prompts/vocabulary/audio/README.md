@@ -1,6 +1,6 @@
 # Audio
 
-Sound design, music composition, stereo/surround mixing and mastering, adaptive interactive audio, 3D spatial acoustics, and low-latency digital signal processing.
+Sound design, music composition, stereo mixing and mastering, adaptive interactive audio, 3D spatial acoustics, and low-latency digital signal processing.
 
 ## Vocabulary Index
 
