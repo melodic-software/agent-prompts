@@ -28,7 +28,6 @@ Copy or submodule `prompts/` into your project and add one pointer line in your 
 ```text
 agent-prompts/
 ├── README.md                              # Repository overview and quick start
-├── AGENTS.md                              # Contributor instructions for this repository
 ├── LICENSE                                # MIT License
 ├── .markdownlint-cli2.jsonc               # Narrow markdownlint overrides for prompt payloads and verbatim captures
 ├── lychee.toml                            # Narrow offline link exclusions for synced/verbatim files
