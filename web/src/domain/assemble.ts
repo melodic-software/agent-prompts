@@ -69,8 +69,8 @@ function buildDefaultsBlock(effective: EffectiveSettings): string {
   const defs = [
     "## Defaults",
     "",
-    `- \`DELIVERY_MODE\`: \`${effective.deliveryMode}\``,
-    `- \`CONTEXT_LOADING\`: \`${effective.contextLoading}\``,
+    `- \`DELIVERY_MODE\`: \`${effective.deliveryMode}\` (\`end-to-end\` = autonomous through merge and live post-merge check; \`ask-before-merge\` = through PR and green checks then ask before merge; \`ask-before-commit\` = verify locally then ask before commit/push/PR; \`read-only\` = zero edits)`,
+    `- \`CONTEXT_LOADING\`: \`${effective.contextLoading}\` (\`progressive\` = on-demand verbatim reads; \`exhaustive\` = enumerate and read 100% of scoped files verbatim with an \`N/N\` coverage manifest marking gaps \`UNVERIFIED\`)`,
   ];
   if (effective.scope.trim()) defs.push(`- \`SCOPE\`: \`${effective.scope.trim()}\``);
   return defs.join("\n");

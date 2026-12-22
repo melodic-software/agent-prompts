@@ -5,7 +5,11 @@ import { describe, test } from "node:test";
 import { fileURLToPath } from "node:url";
 
 import { buildAssembledPrompt, EMPTY_SESSION_OVERRIDES } from "../src/domain/assemble.ts";
-import { findCodingStyleDoc, resolveStageRuleDocs } from "../src/domain/lifecycleStages.ts";
+import {
+  findCodingStyleDoc,
+  resolveActiveRuleDocs,
+  resolveStageRuleDocs,
+} from "../src/domain/lifecycleStages.ts";
 import {
   buildSourceFilesMap,
   createDefaultUniversalProfile,
@@ -530,31 +534,32 @@ describe("prompt assembly", () => {
     assert.match(withHeadingInBrief.text, anchorRe);
   });
 
-  test("defaults universal profile to Compact URLs and composes 6 lifecycle stages plus opt-in coding style", () => {
+  test("defaults universal profile to Compact URLs with Auto router and coding style off", () => {
     const profile = createDefaultUniversalProfile();
     assert.equal(profile.outputMode, "compact");
     assert.equal(profile.lifecycleStage, "auto");
     assert.equal(profile.codingStyleOn, false);
 
-    const general = createGeneralSessionItem(manifest.headSha);
-    const defaultCompact = buildAssembledPrompt({
+    const out = buildAssembledPrompt({
       manifest,
-      item: general,
+      item: createGeneralSessionItem(manifest.headSha),
       profile,
       overridesOn: false,
       sessionOverrides: EMPTY_SESSION_OVERRIDES,
       paramValues: {},
     });
-    assert.equal(defaultCompact.effective.outputMode, "compact");
-    assert.match(defaultCompact.text, /- Rules: .*\/prompts\/ROOT\.md/);
-    assert.doesNotMatch(defaultCompact.text, /- Stage module:/);
-    assert.doesNotMatch(defaultCompact.text, /## Stage Context/);
-    assert.doesNotMatch(defaultCompact.text, /coding-style\.md/);
+    assert.equal(out.effective.outputMode, "compact");
+    assert.match(out.text, /- Rules: .*\/prompts\/ROOT\.md/);
+    assert.doesNotMatch(out.text, /- Stage module:/);
+    assert.doesNotMatch(out.text, /## Stage Context/);
+    assert.doesNotMatch(out.text, /coding-style\.md/);
+  });
 
-    const designCompact = buildAssembledPrompt({
+  test("emits stage modules, Stage Context, and opt-in coding style URL in Compact URLs mode", () => {
+    const out = buildAssembledPrompt({
       manifest,
-      item: general,
-      profile,
+      item: createGeneralSessionItem(manifest.headSha),
+      profile: createDefaultUniversalProfile(),
       overridesOn: false,
       sessionOverrides: {
         ...EMPTY_SESSION_OVERRIDES,
@@ -564,45 +569,47 @@ describe("prompt assembly", () => {
       },
       paramValues: {},
     });
-    assert.match(
-      designCompact.text,
-      /- Stage module: .*\/prompts\/references\/architecture-and-design\.md/,
-    );
-    assert.match(designCompact.text, /- Stage module: .*\/prompts\/references\/code-craft\.md/);
-    assert.match(
-      designCompact.text,
-      /- Coding style override: .*\/prompts\/references\/coding-style\.md/,
-    );
-    assert.match(designCompact.text, /## Stage Context/);
-    assert.match(designCompact.text, /Stage 2: Design/);
-    assert.match(designCompact.text, /Rehydrate prior state:/);
-    assert.match(designCompact.text, /Exit gate:/);
+    assert.match(out.text, /- Stage module: .*\/prompts\/references\/architecture-and-design\.md/);
+    assert.match(out.text, /- Stage module: .*\/prompts\/references\/code-craft\.md/);
+    assert.match(out.text, /- Coding style override: .*\/prompts\/references\/coding-style\.md/);
+    assert.match(out.text, /## Stage Context/);
+    assert.match(out.text, /Stage 2: Design/);
+    assert.match(out.text, /Rehydrate prior state:/);
+    assert.match(out.text, /Exit gate:/);
+  });
 
-    const implementInline = buildAssembledPrompt({
+  test("preserves delivery and context-loading contracts in staged Inline output", () => {
+    const out = buildAssembledPrompt({
       manifest,
-      item: general,
-      profile,
+      item: createGeneralSessionItem(manifest.headSha),
+      profile: createDefaultUniversalProfile(),
       overridesOn: false,
       sessionOverrides: {
         ...EMPTY_SESSION_OVERRIDES,
         outputMode: "inline",
         lifecycleStage: "implement",
+        deliveryMode: "ask-before-commit",
+        contextLoading: "exhaustive",
         codingStyleOn: true,
       },
       paramValues: {},
     });
-    assert.match(implementInline.text, /# Operating Rules/);
-    assert.doesNotMatch(implementInline.text, /## Read When/);
-    assert.match(implementInline.text, /# Code Craft/);
-    assert.match(implementInline.text, /# Execution and Safety/);
-    assert.match(implementInline.text, /# Verification and Quality/);
-    assert.match(implementInline.text, /## Overrides\n\n# Coding Style Defaults/);
-    assert.match(implementInline.text, /Stage 3: Implement/);
+    assert.match(out.text, /# Operating Rules/);
+    assert.doesNotMatch(out.text, /## Read When/);
+    assert.match(out.text, /`ask-before-commit` = verify locally then ask before commit\/push\/PR/);
+    assert.match(out.text, /`exhaustive` = enumerate and read 100% of scoped files verbatim/);
+    assert.match(out.text, /# Code Craft/);
+    assert.match(out.text, /# Execution and Safety/);
+    assert.match(out.text, /# Verification and Quality/);
+    assert.match(out.text, /## Overrides\n\n# Coding Style Defaults/);
+    assert.match(out.text, /Stage 3: Implement/);
+  });
 
-    const customInline = buildAssembledPrompt({
+  test("composes Custom rule modules without Stage Context in Inline mode", () => {
+    const out = buildAssembledPrompt({
       manifest,
-      item: general,
-      profile,
+      item: createGeneralSessionItem(manifest.headSha),
+      profile: createDefaultUniversalProfile(),
       overridesOn: false,
       sessionOverrides: {
         ...EMPTY_SESSION_OVERRIDES,
@@ -612,10 +619,31 @@ describe("prompt assembly", () => {
       },
       paramValues: {},
     });
-    assert.match(customInline.text, /# Code Craft/);
-    assert.doesNotMatch(customInline.text, /# Execution and Safety/);
-    assert.doesNotMatch(customInline.text, /## Stage Context/);
+    assert.match(out.text, /# Code Craft/);
+    assert.doesNotMatch(out.text, /# Execution and Safety/);
+    assert.doesNotMatch(out.text, /## Stage Context/);
+  });
 
+  test("suppresses stage modules and Stage Context when wrapperOn is false", () => {
+    const out = buildAssembledPrompt({
+      manifest,
+      item: createGeneralSessionItem(manifest.headSha),
+      profile: createDefaultUniversalProfile(),
+      overridesOn: false,
+      sessionOverrides: {
+        ...EMPTY_SESSION_OVERRIDES,
+        outputMode: "compact",
+        wrapperOn: false,
+        lifecycleStage: "implement",
+      },
+      paramValues: {},
+    });
+    assert.doesNotMatch(out.text, /- Stage module:/);
+    assert.doesNotMatch(out.text, /## Stage Context/);
+  });
+
+  test("exposes active rule docs in Source files except in task-only mode", () => {
+    const general = createGeneralSessionItem(manifest.headSha);
     const stageDocs = resolveStageRuleDocs(manifest, "implement", []);
     const styleDoc = findCodingStyleDoc(manifest);
     assert.ok(styleDoc);
@@ -623,6 +651,70 @@ describe("prompt assembly", () => {
     assert.ok(sourceFiles["references/code-craft.md"]);
     assert.ok(sourceFiles["references/coding-style.md"]);
 
+    const taskOnlyActive = resolveActiveRuleDocs(manifest, {
+      outputMode: "task-only",
+      wrapperOn: true,
+      lifecycleStage: "implement",
+      customRuleRefs: [],
+      codingStyleOn: true,
+    });
+    assert.deepEqual(taskOnlyActive, []);
+
+    const taskOnlyOut = buildAssembledPrompt({
+      manifest,
+      item: general,
+      profile: createDefaultUniversalProfile(),
+      overridesOn: false,
+      sessionOverrides: {
+        ...EMPTY_SESSION_OVERRIDES,
+        outputMode: "task-only",
+        lifecycleStage: "implement",
+        codingStyleOn: true,
+      },
+      paramValues: {},
+    });
+    assert.match(taskOnlyOut.text, /Stage 3: Implement/);
+    assert.doesNotMatch(taskOnlyOut.text, /# Coding Style Defaults/);
+  });
+
+  test("detects session modification across lifecycleStage, customRuleRefs, and codingStyleOn", () => {
+    const general = createGeneralSessionItem(manifest.headSha);
+    const profile = createDefaultUniversalProfile();
+    const byStage = buildAssembledPrompt({
+      manifest,
+      item: general,
+      profile,
+      overridesOn: false,
+      sessionOverrides: { ...EMPTY_SESSION_OVERRIDES, lifecycleStage: "verify" },
+      paramValues: {},
+    });
+    assert.equal(byStage.effective.isModifiedFromProfile, true);
+
+    const byCustom = buildAssembledPrompt({
+      manifest,
+      item: general,
+      profile,
+      overridesOn: false,
+      sessionOverrides: {
+        ...EMPTY_SESSION_OVERRIDES,
+        customRuleRefs: ["prompts/references/code-craft.md"],
+      },
+      paramValues: {},
+    });
+    assert.equal(byCustom.effective.isModifiedFromProfile, true);
+
+    const byStyle = buildAssembledPrompt({
+      manifest,
+      item: general,
+      profile,
+      overridesOn: false,
+      sessionOverrides: { ...EMPTY_SESSION_OVERRIDES, codingStyleOn: true },
+      paramValues: {},
+    });
+    assert.equal(byStyle.effective.isModifiedFromProfile, true);
+  });
+
+  test("migrates legacy profiles lacking lifecycleStage, customRuleRefs, and codingStyleOn", () => {
     const migrated = normalizeProfile({ id: "legacy", name: "Legacy", outputMode: "inline" });
     assert.equal(migrated.outputMode, "inline");
     assert.equal(migrated.lifecycleStage, "auto");

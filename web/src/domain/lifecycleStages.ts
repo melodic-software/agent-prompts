@@ -186,9 +186,10 @@ export function resolveActiveRuleDocs(
   manifest: Manifest,
   effective: Pick<
     EffectiveSettings,
-    "wrapperOn" | "lifecycleStage" | "customRuleRefs" | "codingStyleOn"
+    "outputMode" | "wrapperOn" | "lifecycleStage" | "customRuleRefs" | "codingStyleOn"
   >,
 ): readonly RuleDoc[] {
+  if (effective.outputMode === "task-only") return [];
   const docs = effective.wrapperOn
     ? [...resolveStageRuleDocs(manifest, effective.lifecycleStage, effective.customRuleRefs)]
     : [];

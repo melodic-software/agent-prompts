@@ -218,7 +218,9 @@ export function SessionDefaultsCard(props: SessionDefaultsCardProps) {
                 <div className="switch-row">
                   <div>
                     <div style={{ fontWeight: 500 }}>Pin URLs to commit {manifest.headSha}</div>
-                    <div className="field-hint">Immutable snapshot instead of main</div>
+                    <div className="field-hint">
+                      main is mutable — pin SHA for saved or shared prompts
+                    </div>
                   </div>
                   <button
                     type="button"

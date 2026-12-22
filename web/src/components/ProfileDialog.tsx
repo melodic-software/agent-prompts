@@ -251,7 +251,8 @@ export function ProfileDialog(props: ProfileDialogProps) {
                 <div className="two-col">
                   <div className="field">
                     <label className="field-label" htmlFor="pfStage">
-                      Default lifecycle stage
+                      Default lifecycle stage{" "}
+                      <span className="field-hint">Custom saved from Session defaults</span>
                     </label>
                     <select
                       id="pfStage"
@@ -262,7 +263,12 @@ export function ProfileDialog(props: ProfileDialogProps) {
                         setDraft({ ...draft, lifecycleStage: e.target.value as LifecycleStage })
                       }
                     >
-                      {LIFECYCLE_STAGE_SPECS.map((entry) => (
+                      {LIFECYCLE_STAGE_SPECS.filter(
+                        (entry) =>
+                          entry.id !== "custom" ||
+                          draft.lifecycleStage === "custom" ||
+                          (draft.customRuleRefs?.length ?? 0) > 0,
+                      ).map((entry) => (
                         <option key={entry.id} value={entry.id}>
                           {entry.label}
                         </option>
