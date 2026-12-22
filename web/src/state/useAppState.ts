@@ -251,6 +251,9 @@ export function useAppState(manifest: Manifest) {
     const updated: Profile = {
       ...profiles.activeProfile,
       wrapperOn: eff.wrapperOn,
+      lifecycleStage: eff.lifecycleStage,
+      customRuleRefs: eff.customRuleRefs,
+      codingStyleOn: eff.codingStyleOn,
       outputMode: eff.outputMode,
       deliveryMode: eff.deliveryMode,
       contextLoading: eff.contextLoading,

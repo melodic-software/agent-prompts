@@ -55,7 +55,9 @@ For system prompts or custom instructions, paste [ROOT.md](ROOT.md) as-is withou
 
 - [references/clarifying-and-scope.md](references/clarifying-and-scope.md) — Ambiguity triage, pre-escalation preparation, clarifying questions, readiness contracts, and persisted decisions.
 - [references/grounding-and-evidence.md](references/grounding-and-evidence.md) — Live-state verification, five epistemic categories, citation discipline, recency checks, and reversible experiments.
-- [references/architecture-and-design.md](references/architecture-and-design.md) — Option analysis, vertical slices, SOLID, patterns, clean code, boundary validation, externalized config, DRY/SSOT, and clean cutovers.
+- [references/architecture-and-design.md](references/architecture-and-design.md) — Problem-first option analysis, modular boundaries, capability ports and Anti-Corruption Layers, concurrency, resilience, cache freshness, scale-out, and declarative config.
+- [references/code-craft.md](references/code-craft.md) — Concrete naming, English-reading conditionals, `Result`-over-exceptions, always-valid models, exact primitives, pragmatic REST, BFF/RLS auth, 4-state UI unions, 4-lens cleanup, and clean dead-code cutovers.
+- [references/coding-style.md](references/coding-style.md) — Opt-in, language-agnostic opinionated coding-style preferences (load only when explicitly selected or requested; repository conventions supersede).
 - [references/execution-and-safety.md](references/execution-and-safety.md) — Write fences, branch isolation, least privilege, zero-trust controls, scripting zero-judgment work, steady-flow coordination, and workspace cleanup.
 - [references/verification-and-quality.md](references/verification-and-quality.md) — Red/green TDD, hermetic tests, static-analysis ratchets, 13 quality families, assessable criteria, observability, baselines, and AI evals.
 - [references/communication-and-handoff.md](references/communication-and-handoff.md) — Dual-audience schemas, completion summaries, copy-pasteable manual commands, ETA/closeout, and handoffs.

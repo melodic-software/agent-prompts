@@ -1,3 +1,4 @@
+import { getLifecycleStageSpec } from "../domain/lifecycleStages.ts";
 import type {
   ContextLoading,
   DeliveryMode,
@@ -8,6 +9,7 @@ import type {
   SessionOverrides,
 } from "../domain/types.ts";
 import { Icon } from "./Icons.tsx";
+import { LifecycleStagePicker } from "./LifecycleStagePicker.tsx";
 
 interface SessionDefaultsCardProps {
   readonly manifest: Manifest;
@@ -19,6 +21,29 @@ interface SessionDefaultsCardProps {
   readonly onPatchSession: (patch: Partial<SessionOverrides>) => void;
   readonly onResetSession: () => void;
   readonly onSaveSessionToProfile: () => void;
+}
+
+function formatRulesSummaryLabel(effective: EffectiveSettings): string {
+  if (!effective.wrapperOn) return "No wrapper";
+  if (effective.lifecycleStage === "auto") return "Universal rules";
+  if (effective.lifecycleStage === "custom") {
+    return `Universal rules (Custom: ${effective.customRuleRefs.length})`;
+  }
+  return `Universal rules (${getLifecycleStageSpec(effective.lifecycleStage).shortLabel})`;
+}
+
+function buildSessionSummaryParts(effective: EffectiveSettings, headSha: string): string[] {
+  const parts = [
+    formatRulesSummaryLabel(effective),
+    effective.harness === "auto" ? "Auto harness" : effective.harness,
+    effective.deliveryMode,
+    effective.contextLoading,
+  ];
+  if (effective.scope.trim()) parts.push(`scope: ${effective.scope.trim()}`);
+  if (effective.codingStyleOn) parts.push("Coding style");
+  if (effective.voiceSteOn) parts.push("80% STE");
+  if (effective.refPin === "sha") parts.push(`pin: ${headSha}`);
+  return parts;
 }
 
 export function SessionDefaultsCard(props: SessionDefaultsCardProps) {
@@ -35,16 +60,7 @@ export function SessionDefaultsCard(props: SessionDefaultsCardProps) {
   } = props;
 
   const adapterSlugs = Object.keys(manifest.adapters);
-
-  const summaryParts = [
-    effective.wrapperOn ? "Universal rules" : "No wrapper",
-    effective.harness === "auto" ? "Auto harness" : effective.harness,
-    effective.deliveryMode,
-    effective.contextLoading,
-  ];
-  if (effective.scope.trim()) summaryParts.push(`scope: ${effective.scope.trim()}`);
-  if (effective.voiceSteOn) summaryParts.push("80% STE");
-  if (effective.refPin === "sha") summaryParts.push(`pin: ${manifest.headSha}`);
+  const summaryParts = buildSessionSummaryParts(effective, manifest.headSha);
 
   return (
     <div className="collapse-card" data-testid="session-card">
@@ -165,6 +181,22 @@ export function SessionDefaultsCard(props: SessionDefaultsCardProps) {
                 />
               </div>
 
+              <div className="switch-row">
+                <div>
+                  <div style={{ fontWeight: 500 }}>Coding style defaults</div>
+                  <div className="field-hint">Opt-in style preferences (repo conventions win)</div>
+                </div>
+                <button
+                  type="button"
+                  role="switch"
+                  aria-checked={effective.codingStyleOn}
+                  className="switch-btn"
+                  data-testid="coding-style-switch"
+                  aria-label="Include opt-in coding style defaults"
+                  onClick={() => onPatchSession({ codingStyleOn: !effective.codingStyleOn })}
+                />
+              </div>
+
               {item.slug === "apply-simplified-technical-english" ? null : (
                 <div className="switch-row">
                   <div>
@@ -186,7 +218,9 @@ export function SessionDefaultsCard(props: SessionDefaultsCardProps) {
                 <div className="switch-row">
                   <div>
                     <div style={{ fontWeight: 500 }}>Pin URLs to commit {manifest.headSha}</div>
-                    <div className="field-hint">Immutable snapshot instead of main</div>
+                    <div className="field-hint">
+                      main is mutable — pin SHA for saved or shared prompts
+                    </div>
                   </div>
                   <button
                     type="button"
@@ -201,6 +235,16 @@ export function SessionDefaultsCard(props: SessionDefaultsCardProps) {
                 </div>
               ) : null}
             </div>
+
+            {effective.wrapperOn ? (
+              <LifecycleStagePicker
+                manifest={manifest}
+                stage={effective.lifecycleStage}
+                customRuleRefs={effective.customRuleRefs}
+                onChangeStage={(lifecycleStage) => onPatchSession({ lifecycleStage })}
+                onChangeCustomRefs={(customRuleRefs) => onPatchSession({ customRuleRefs })}
+              />
+            ) : null}
 
             {effective.isModifiedFromProfile ? (
               <div

@@ -1,4 +1,12 @@
-import type { Manifest, Profile, PromptItem, RefPin, SourceFileEntry, VocabDoc } from "./types.ts";
+import type {
+  Manifest,
+  Profile,
+  PromptItem,
+  RefPin,
+  RuleDoc,
+  SourceFileEntry,
+  VocabDoc,
+} from "./types.ts";
 
 export function createDefaultUniversalProfile(): Profile {
   return {
@@ -9,8 +17,11 @@ export function createDefaultUniversalProfile(): Profile {
     contextLoading: "progressive",
     defaultScope: "",
     harness: "auto",
-    outputMode: "inline",
+    outputMode: "compact",
     wrapperOn: true,
+    lifecycleStage: "auto",
+    customRuleRefs: [],
+    codingStyleOn: false,
     voiceSteOn: false,
     defaultVocabs: [],
     url: "",
@@ -105,25 +116,33 @@ function buildTaskSourceFiles(item: PromptItem): Record<string, SourceFileEntry>
   return map;
 }
 
-export function buildSourceFilesMap(
+function buildBaseSourceFiles(
   manifest: Manifest,
   item: PromptItem,
-  attachedVocabs: readonly VocabDoc[] = [],
 ): Record<string, SourceFileEntry> {
-  let map: Record<string, SourceFileEntry>;
-  if (item.kind === "general") {
-    map = buildGeneralSourceFiles(manifest);
-  } else if (item.kind === "workflow") {
-    map = {
-      [item.primaryFile]: { path: item.primaryPath, content: item.promptMd ?? "" },
-    };
-    if (item.starterPath) {
-      map["starter.md"] = { path: item.starterPath, content: item.readmeMd };
-    }
-  } else {
-    map = buildTaskSourceFiles(item);
-  }
+  if (item.kind === "general") return buildGeneralSourceFiles(manifest);
+  if (item.kind !== "workflow") return buildTaskSourceFiles(item);
+  const map: Record<string, SourceFileEntry> = {
+    [item.primaryFile]: { path: item.primaryPath, content: item.promptMd ?? "" },
+  };
+  if (item.starterPath) map["starter.md"] = { path: item.starterPath, content: item.readmeMd };
+  return map;
+}
 
+function appendRuleSourceFiles(
+  map: Record<string, SourceFileEntry>,
+  extraRuleDocs: readonly RuleDoc[],
+): void {
+  for (const ruleDoc of extraRuleDocs) {
+    const key = ruleDoc.path.replace(/^prompts\//, "");
+    if (!map[key]) map[key] = { path: ruleDoc.path, content: ruleDoc.content };
+  }
+}
+
+function appendVocabSourceFiles(
+  map: Record<string, SourceFileEntry>,
+  attachedVocabs: readonly VocabDoc[],
+): void {
   for (const vocab of attachedVocabs) {
     const key = vocab.isLocal
       ? `local-vocab/${vocab.slug}.md`
@@ -132,5 +151,16 @@ export function buildSourceFilesMap(
         : `vocabulary/${vocab.slug}.md`;
     map[key] = { path: vocab.isLocal ? null : vocab.path, content: vocab.content };
   }
+}
+
+export function buildSourceFilesMap(
+  manifest: Manifest,
+  item: PromptItem,
+  attachedVocabs: readonly VocabDoc[] = [],
+  extraRuleDocs: readonly RuleDoc[] = [],
+): Record<string, SourceFileEntry> {
+  const map = buildBaseSourceFiles(manifest, item);
+  appendRuleSourceFiles(map, extraRuleDocs);
+  appendVocabSourceFiles(map, attachedVocabs);
   return map;
 }

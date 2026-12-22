@@ -5,18 +5,24 @@ import {
   getParamValue,
   renderParameterizedBody,
   resolveGeneralTaskSection,
-  sameStringList,
   stripStandalonePlaceholderFooter,
 } from "./assembleHelpers.ts";
+import { EMPTY_SESSION_OVERRIDES, resolveEffectiveSettings } from "./effectiveSettings.ts";
+import {
+  buildStageContextBlock,
+  extractRootCoreInline,
+  findCodingStyleDoc,
+  resolveStageRuleDocs,
+} from "./lifecycleStages.ts";
 import { rawBaseUrl } from "./sources.ts";
 import type {
   AssembledPrompt,
-  DeliveryMode,
   EffectiveSettings,
   Manifest,
   ParamValuesMap,
   Profile,
   PromptItem,
+  RuleDoc,
   SessionOverrides,
   VocabDoc,
 } from "./types.ts";
@@ -27,131 +33,7 @@ import {
 } from "./vocabulary.ts";
 
 export { getParamValue } from "./assembleHelpers.ts";
-
-export const EMPTY_SESSION_OVERRIDES: SessionOverrides = {
-  wrapperOn: null,
-  outputMode: null,
-  deliveryMode: null,
-  contextLoading: null,
-  scope: null,
-  harness: null,
-  voiceSteOn: null,
-  vocabs: null,
-  refPin: "main",
-};
-
-function isDeliveryMode(value: string): value is DeliveryMode {
-  return (
-    value === "ask-before-merge" ||
-    value === "end-to-end" ||
-    value === "ask-before-commit" ||
-    value === "read-only"
-  );
-}
-
-function getBuiltinTaskDelivery(item: PromptItem, profile: Profile): DeliveryMode | null {
-  if (!profile.builtin) return null;
-  const spec = item.params.find((p) => p.name === "DELIVERY_MODE");
-  return spec && isDeliveryMode(spec.default) ? spec.default : null;
-}
-
-function resolveDeliverySetting(
-  item: PromptItem,
-  profile: Profile,
-  sessionOverrides: SessionOverrides,
-  paramValues: ParamValuesMap,
-): {
-  readonly deliveryMode: DeliveryMode;
-  readonly deliverySource: string;
-  readonly baselineDelivery: DeliveryMode;
-} {
-  const builtinTaskDelivery = getBuiltinTaskDelivery(item, profile);
-  const baselineDelivery = builtinTaskDelivery ?? profile.deliveryMode;
-
-  if (sessionOverrides.deliveryMode !== null) {
-    return {
-      deliveryMode: sessionOverrides.deliveryMode,
-      deliverySource: "session override",
-      baselineDelivery,
-    };
-  }
-
-  const hasTaskDeliverySpec = item.params.some((p) => p.name === "DELIVERY_MODE");
-  const savedTaskDelivery = paramValues[item.slug]?.DELIVERY_MODE;
-  if (hasTaskDeliverySpec && savedTaskDelivery !== undefined && isDeliveryMode(savedTaskDelivery)) {
-    return {
-      deliveryMode: savedTaskDelivery,
-      deliverySource: "task parameter",
-      baselineDelivery,
-    };
-  }
-
-  if (builtinTaskDelivery !== null && profile.deliveryMode === "ask-before-merge") {
-    return {
-      deliveryMode: builtinTaskDelivery,
-      deliverySource: "task default",
-      baselineDelivery,
-    };
-  }
-
-  return {
-    deliveryMode: profile.deliveryMode,
-    deliverySource: "profile default",
-    baselineDelivery,
-  };
-}
-
-export function resolveEffectiveSettings(
-  item: PromptItem,
-  profile: Profile,
-  sessionOverrides: SessionOverrides,
-  paramValues: ParamValuesMap,
-): EffectiveSettings {
-  const wrapperOn = sessionOverrides.wrapperOn ?? profile.wrapperOn;
-  const outputMode = sessionOverrides.outputMode ?? profile.outputMode;
-  const contextLoading = sessionOverrides.contextLoading ?? profile.contextLoading;
-  const harness = sessionOverrides.harness ?? profile.harness;
-  const voiceSteOn = sessionOverrides.voiceSteOn ?? profile.voiceSteOn;
-  const scope = sessionOverrides.scope ?? profile.defaultScope;
-  const profileVocabs = profile.defaultVocabs ?? [];
-  const vocabSlugs = sessionOverrides.vocabs ?? profileVocabs;
-
-  const { deliveryMode, deliverySource, baselineDelivery } = resolveDeliverySetting(
-    item,
-    profile,
-    sessionOverrides,
-    paramValues,
-  );
-
-  const explicitVocabsInTaskOnly =
-    outputMode === "task-only" && sessionOverrides.vocabs !== null && vocabSlugs.length > 0;
-
-  const isModifiedFromProfile =
-    wrapperOn !== profile.wrapperOn ||
-    outputMode !== profile.outputMode ||
-    deliveryMode !== baselineDelivery ||
-    contextLoading !== profile.contextLoading ||
-    scope.trim() !== profile.defaultScope.trim() ||
-    harness !== profile.harness ||
-    voiceSteOn !== profile.voiceSteOn ||
-    !sameStringList(vocabSlugs, profileVocabs) ||
-    explicitVocabsInTaskOnly ||
-    sessionOverrides.refPin !== "main";
-
-  return {
-    wrapperOn,
-    outputMode,
-    deliveryMode,
-    deliverySource,
-    contextLoading,
-    scope,
-    harness,
-    voiceSteOn,
-    vocabSlugs,
-    refPin: sessionOverrides.refPin,
-    isModifiedFromProfile,
-  };
-}
+export { EMPTY_SESSION_OVERRIDES, resolveEffectiveSettings };
 
 interface AssemblyContext {
   readonly manifest: Manifest;
@@ -160,6 +42,9 @@ interface AssemblyContext {
   readonly sessionOverrides: SessionOverrides;
   readonly paramValues: ParamValuesMap;
   readonly effective: EffectiveSettings;
+  readonly stageRuleDocs: readonly RuleDoc[];
+  readonly stageContextBlock: string;
+  readonly codingStyleDoc: RuleDoc | null;
   readonly vocabDocs: readonly VocabDoc[];
   readonly explicitVocabs: boolean;
   readonly adapterObj: Manifest["adapters"][string] | null;
@@ -180,6 +65,17 @@ const COMPACT_EXCLUDED_PARAMS = new Set([
   "EMPTY_TASK_MODE",
 ]);
 
+function buildDefaultsBlock(effective: EffectiveSettings): string {
+  const defs = [
+    "## Defaults",
+    "",
+    `- \`DELIVERY_MODE\`: \`${effective.deliveryMode}\` (\`end-to-end\` = autonomous through merge and live post-merge check; \`ask-before-merge\` = through PR and green checks then ask before merge; \`ask-before-commit\` = verify locally then ask before commit/push/PR; \`read-only\` = zero edits)`,
+    `- \`CONTEXT_LOADING\`: \`${effective.contextLoading}\` (\`progressive\` = on-demand verbatim reads; \`exhaustive\` = enumerate and read 100% of scoped files verbatim with an \`N/N\` coverage manifest marking gaps \`UNVERIFIED\`)`,
+  ];
+  if (effective.scope.trim()) defs.push(`- \`SCOPE\`: \`${effective.scope.trim()}\``);
+  return defs.join("\n");
+}
+
 function buildTaskOnlyPrompt(ctx: AssemblyContext): string {
   const { manifest, item, profile, sessionOverrides, paramValues, effective, taskOverlay } = ctx;
   let body: string;
@@ -188,7 +84,10 @@ function buildTaskOnlyPrompt(ctx: AssemblyContext): string {
       applyStandaloneEffectiveDefaults(manifest.standalone, effective),
     );
     const taskBody = resolveGeneralTaskSection(item, paramValues, profile, sessionOverrides);
-    body = taskBody ? `${baseDoc}\n\n---\n\n## Task\n\n${taskBody}` : baseDoc;
+    const parts = [baseDoc];
+    if (ctx.stageContextBlock) parts.push(ctx.stageContextBlock);
+    if (taskBody) parts.push(`## Task\n\n${taskBody}`);
+    body = parts.join("\n\n---\n\n");
   } else {
     const rawText = renderParameterizedBody(
       item,
@@ -200,6 +99,7 @@ function buildTaskOnlyPrompt(ctx: AssemblyContext): string {
     body = taskOverlay
       ? `${rawText}\n\n## Harness overlay (${effective.harness})\n\n${taskOverlay.trim()}`
       : rawText;
+    if (ctx.stageContextBlock) body = `${ctx.stageContextBlock}\n\n---\n\n${body}`;
   }
   if (ctx.explicitVocabs && ctx.vocabDocs.length > 0) {
     return `${body}\n\n---\n\n${buildVocabInlineSection(ctx.vocabDocs)}`;
@@ -231,6 +131,9 @@ function appendCompactSources(lines: string[], ctx: AssemblyContext, base: strin
   const { manifest, effective, adapterObj } = ctx;
   if (effective.wrapperOn) {
     lines.push(`- Rules: ${base}/prompts/ROOT.md`, `- Prompts base: ${base}/prompts`);
+    for (const ruleDoc of ctx.stageRuleDocs) {
+      lines.push(`- Stage module: ${base}/${ruleDoc.path}`);
+    }
   }
   if (adapterObj) {
     lines.push(`- Adapter: ${base}/${adapterObj.path}`);
@@ -261,6 +164,7 @@ function appendCompactParamsAndTask(lines: string[], ctx: AssemblyContext): void
       );
     }
   }
+  if (ctx.stageContextBlock) lines.push("", ctx.stageContextBlock);
   if (item.kind === "general") {
     const taskBody = resolveGeneralTaskSection(item, paramValues, profile, sessionOverrides);
     if (taskBody) lines.push("", "## Task", "", taskBody);
@@ -285,6 +189,9 @@ function buildCompactPrompt(ctx: AssemblyContext): string {
     "",
   ];
   appendCompactSources(lines, ctx, base);
+  if (ctx.codingStyleDoc) {
+    lines.push(`- Coding style override: ${base}/${ctx.codingStyleDoc.path}`);
+  }
   if (ctx.applyVoiceSte && ctx.steItem) {
     lines.push(`- Voice override: ${base}/${ctx.steItem.primaryPath}`);
   }
@@ -315,6 +222,7 @@ function buildInlineOverrides(ctx: AssemblyContext): string[] {
       blocks.push(`Fetch and apply profile overrides verbatim from: ${profile.url.trim()}`);
     }
   }
+  if (ctx.codingStyleDoc) blocks.push(ctx.codingStyleDoc.content.trim());
   if (ctx.applyVoiceSte && ctx.steItem?.verbatimMd) blocks.push(ctx.steItem.verbatimMd.trim());
   if (item.kind !== "general" && isOverrideSlot && effective.wrapperOn) {
     blocks.push(renderParameterizedBody(item, effective, paramValues, profile, sessionOverrides));
@@ -322,30 +230,36 @@ function buildInlineOverrides(ctx: AssemblyContext): string[] {
   return blocks;
 }
 
+function appendInlineWrapperSections(sections: string[], ctx: AssemblyContext): void {
+  const { manifest, effective, stageRuleDocs } = ctx;
+  if (!effective.wrapperOn) {
+    sections.push(buildDefaultsBlock(effective));
+    return;
+  }
+  if (effective.lifecycleStage === "auto") {
+    sections.push(
+      stripStandalonePlaceholderFooter(
+        applyStandaloneEffectiveDefaults(manifest.standalone, effective),
+      ),
+    );
+    return;
+  }
+  sections.push(buildDefaultsBlock(effective));
+  const rootCore = extractRootCoreInline(manifest);
+  if (rootCore) sections.push(rootCore);
+  for (const ruleDoc of stageRuleDocs) sections.push(ruleDoc.content.trim());
+}
+
 function buildInlinePrompt(ctx: AssemblyContext): string {
   const { item, profile, sessionOverrides, paramValues, effective } = ctx;
   const sections: string[] = [];
-  if (effective.wrapperOn) {
-    sections.push(
-      stripStandalonePlaceholderFooter(
-        applyStandaloneEffectiveDefaults(ctx.manifest.standalone, effective),
-      ),
-    );
-  } else {
-    const defs = [
-      "## Defaults",
-      "",
-      `- \`DELIVERY_MODE\`: \`${effective.deliveryMode}\``,
-      `- \`CONTEXT_LOADING\`: \`${effective.contextLoading}\``,
-    ];
-    if (effective.scope.trim()) defs.push(`- \`SCOPE\`: \`${effective.scope.trim()}\``);
-    sections.push(defs.join("\n"));
-  }
+  appendInlineWrapperSections(sections, ctx);
   if (ctx.adapterObj) {
     sections.push(`## Harness adapter (${effective.harness})\n\n${ctx.adapterObj.content.trim()}`);
   }
   const overrideBlocks = buildInlineOverrides(ctx);
   if (overrideBlocks.length > 0) sections.push(`## Overrides\n\n${overrideBlocks.join("\n\n")}`);
+  if (ctx.stageContextBlock) sections.push(ctx.stageContextBlock);
 
   if (item.kind === "general") {
     const taskBody = resolveGeneralTaskSection(item, paramValues, profile, sessionOverrides);
@@ -375,6 +289,13 @@ export function buildAssembledPrompt(options: {
 }): AssembledPrompt {
   const { manifest, item, profile, overridesOn, sessionOverrides, paramValues } = options;
   const effective = resolveEffectiveSettings(item, profile, sessionOverrides, paramValues);
+  const stageRuleDocs = effective.wrapperOn
+    ? resolveStageRuleDocs(manifest, effective.lifecycleStage, effective.customRuleRefs)
+    : [];
+  const stageContextBlock = effective.wrapperOn
+    ? buildStageContextBlock(effective.lifecycleStage)
+    : "";
+  const codingStyleDoc = effective.codingStyleOn ? findCodingStyleDoc(manifest) : null;
   const vocabDocs =
     options.vocabDocs ?? resolveVocabDocs(manifest.vocabularies ?? [], effective.vocabSlugs);
   const hasProfileBody = profile.body.trim().length > 0;
@@ -387,6 +308,9 @@ export function buildAssembledPrompt(options: {
     sessionOverrides,
     paramValues,
     effective,
+    stageRuleDocs,
+    stageContextBlock,
+    codingStyleDoc,
     vocabDocs,
     explicitVocabs: sessionOverrides.vocabs !== null,
     adapterObj:

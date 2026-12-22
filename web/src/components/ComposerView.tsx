@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from "react";
 
 import { buildAssembledPrompt } from "../domain/assemble.ts";
 import { filterAndSortPrompts } from "../domain/filter.ts";
+import { resolveActiveRuleDocs } from "../domain/lifecycleStages.ts";
 import { buildSourceFilesMap, rawBaseUrl } from "../domain/sources.ts";
 import type {
   ActiveTab,
@@ -310,7 +311,12 @@ export function ComposerView(props: ComposerViewProps) {
     vocabDocs: attachedVocabs,
   });
   const eff = assembled.effective;
-  const filesMap = buildSourceFilesMap(manifest, item, attachedVocabs);
+  const filesMap = buildSourceFilesMap(
+    manifest,
+    item,
+    attachedVocabs,
+    resolveActiveRuleDocs(manifest, eff),
+  );
   const visibleParams = item.params.filter((p) => p.kind !== "harness");
   const railItems = railOpen
     ? filterAndSortPrompts({

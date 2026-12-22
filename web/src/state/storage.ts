@@ -1,3 +1,4 @@
+import { isLifecycleStage } from "../domain/lifecycleStages.ts";
 import { createDefaultUniversalProfile } from "../domain/sources.ts";
 import type { PersistedState, Profile, ThemeMode, VocabDoc, VocabPreset } from "../domain/types.ts";
 import {
@@ -19,9 +20,20 @@ export function normalizeProfile(raw: Partial<Profile>, fallback?: Profile): Pro
   const rawVocabs = Array.isArray(raw.defaultVocabs)
     ? raw.defaultVocabs.filter((v): v is string => typeof v === "string" && v.length > 0)
     : [...(base.defaultVocabs ?? [])];
+  const rawRuleRefs = Array.isArray(raw.customRuleRefs)
+    ? raw.customRuleRefs.filter((v): v is string => typeof v === "string" && v.length > 0)
+    : [...(base.customRuleRefs ?? [])];
+  const lifecycleStage = isLifecycleStage(raw.lifecycleStage)
+    ? raw.lifecycleStage
+    : (base.lifecycleStage ?? "auto");
+  const codingStyleOn =
+    typeof raw.codingStyleOn === "boolean" ? raw.codingStyleOn : (base.codingStyleOn ?? false);
   return {
     ...base,
     ...raw,
+    lifecycleStage,
+    customRuleRefs: rawRuleRefs,
+    codingStyleOn,
     defaultVocabs: migrateVocabSlugs(rawVocabs),
   };
 }
@@ -261,8 +273,11 @@ export function createOptInOrgProfile(url: string, name = "", body = ""): Profil
     contextLoading: "progressive",
     defaultScope: "",
     harness: "auto",
-    outputMode: "inline",
+    outputMode: "compact",
     wrapperOn: true,
+    lifecycleStage: "auto",
+    customRuleRefs: [],
+    codingStyleOn: false,
     voiceSteOn: false,
     defaultVocabs: [],
     url,
