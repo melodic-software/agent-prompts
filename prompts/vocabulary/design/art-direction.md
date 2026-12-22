@@ -5,11 +5,14 @@
 - Visual pillars (3–5 falsifiable aesthetic constraints arbitrating every visual production choice)
 - Living style bible (canonical do/don't paint-overs, material targets, proportion rules, and motif catalogs)
 - Visual target / beauty-frame benchmark (fully finished vertical-slice reference locked before mass production)
+- Beauty-corner benchmark gate (in-engine ship-quality spatial corner proving lighting, shaders, props, and budget before scaling production)
 - Primary-reference curation discipline (anchoring look development in real-world craft over derivative tropes)
 - Silhouette readability gate (solid black-fill recognition check at expected viewing and gameplay distances)
 - Grayscale value-check and squint review gates (validating graphic clarity before hue or surface-detail polish)
 - Visual-noise budgeting and readability-over-realism arbitration across gameplay and UI focal zones
 - Cross-discipline look-development governance aligning concept, modeling, materials, lighting, VFX, and UI
+- Cross-sensory aesthetic unity (aligning visual language, motion cadence, soundscape, and interface tone into one cohesive sensory identity)
+- Visual-mechanical honesty (ensuring surface readability, scale cues, and visual weight faithfully reflect interactive collision and gameplay behavior)
 - Structured art-direction paint-over feedback loops for internal teams and external co-development partners
 - Scheduled visual-consistency and visual-debt audits across production milestones
 
@@ -22,9 +25,11 @@
 - Oversized chamfered silhouettes and deliberate proportion exaggeration for distance readability
 - Edge-hierarchy control (sharp high-contrast focal edges vs. soft lost edges in secondary planes)
 - Compositional rhythm and directional flow lines steering viewer attention through dense scenes
+- Visual prosody and compositional cadence (visual rhyme, focal stress, and transition pulse synchronized with audio and kinetic rhythm)
 - Human-scale environmental anchors (doors, railings, steps, foliage) communicating unmistakable monumental scale
 - Faction and biome visual coding (distinct silhouette grammar, motif families, and material signatures)
 - Narrative motif recurrence echoing architectural, textile, and graphic emblems across connected spaces
+- Diegetic material and cultural-grammar consistency (binding craft techniques, wear patterns, typography, and ornamentation to plausible in-world provenance)
 
 ## Value Keys, Color Scripting, and Lighting Mood
 

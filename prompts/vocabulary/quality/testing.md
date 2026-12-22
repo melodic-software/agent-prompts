@@ -53,3 +53,11 @@
 - Randomized test-order execution
 - Flaky-test quarantine and root-cause remediation
 - Diff-scoped and affected-first test selection
+
+## Agent-Driven Verification
+
+- Repo-local Feature Maps (per-flow materialized memory of entry paths, controls, and expected outcomes)
+- Thin app-control and drive-and-capture verification harnesses
+- Observable end-state and side-effect proof artifacts
+- Live Feature Map drift maintenance without regression-masking
+- Visual liveness invariants (non-blank rendered frame, zero console, network, or GPU errors)

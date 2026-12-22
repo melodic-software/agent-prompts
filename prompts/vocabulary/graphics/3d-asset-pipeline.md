@@ -16,6 +16,13 @@
 - Canonical pivot placement (ground-center, hinge-axis, snap-grid corners)
 - Frozen transforms and clean coordinate-axis handedness conventions
 
+## Code-Driven Procedural Modeling
+
+- Declarative Constructive Solid Geometry (CSG) boolean operation trees
+- Profile-driven loft, sweep, lathe, and beveled extrusion operators
+- Half-edge and boundary-representation (B-rep) topological mesh kernels
+- Seeded parametric asset manifests for deterministic code-built geometry
+
 ## UV Packing, Trim Sheets, and Channel Layout
 
 - Strategic UV seam placement along hard edges and occluded contours
@@ -46,10 +53,13 @@
 - Subsurface thickness maps (inverted-ray transmission thickness baking)
 - Material-ID color masks (flat per-part ID bakes for shader masking)
 - Object-space position and world-gradient masks (height-based weathering)
+- Headless CLI offscreen map and turntable batch baking
 
 ## LODs, Rig Prep, Collision, and Interchange
 
 - Progressive LOD chain authoring (screen-size transition thresholds)
+- Quadric Error Metrics (QEM) automated mesh decimation with UV-seam preservation
+- Pre-export vertex-cache, overdraw, and vertex-fetch triangle reordering
 - Octahedral impostor baking (multi-angle billboard cards for distant assets)
 - Draw-call and material-slot consolidation (texture atlasing and merge passes)
 - Max bone-influence capping per vertex (4-bone / 8-bone skinning budgets)
@@ -60,6 +70,8 @@
 - Automated asset validation gates (polycount, UV bounds, naming, scale)
 - Lookdev neutral-HDRI turntable calibration and color-checker validation
 - Non-destructive source-to-runtime export pipelines
+- KTX2-class supercompressed universal GPU texture packaging
+- Content-addressed asset build caches keyed on source, recipe, and tool hashes
 - Open runtime asset interchange (glTF 2.0 binary and PBR extensions)
 - Layered scene-assembly interchange (OpenUSD composition arcs)
 - Baked vertex-cache geometry interchange (Alembic point caches)

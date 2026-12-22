@@ -42,6 +42,8 @@
 - Wetness / puddles (porosity darkening, roughness reduction)
 - Snow / dust accumulation
 - FFT ocean
+- Directional ocean wave spectra (Phillips, JONSWAP, TMA)
+- Multi-cascade FFT ocean tiling (large-swell to capillary-ripple blending)
 - Gerstner waves
 - Flow maps
 - Foam / whitecaps / shoreline wetness

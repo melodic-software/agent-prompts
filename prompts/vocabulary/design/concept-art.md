@@ -35,6 +35,8 @@
 - Foreground framing devices (silhouette portals, overhanging canopy, leading diagonals directing eye flow)
 - Modular architectural kit callouts (repeatable wall, arch, trim, pillar, and corner pieces for 3D assembly)
 - Cutaway elevations and top-down floor plans clarifying interior flow, cover height, and sightlines
+- Gameplay-camera FOV validation (verifying silhouettes, framing, and spatial reads at actual in-game camera angles and field of view)
+- Collision-envelope and modular-grid parity callouts (aligning decorative silhouettes to navigation clearance, hitboxes, and snap-grid increments)
 - Scale-reference figures embedded across environment concepts locking unmistakable architectural sizing
 - Set-dressing vignette callouts establishing lived-in prop clusters and local storytelling accents
 - Time-of-day and weather-state key-art passes defining lighting shifts across a single location
@@ -44,6 +46,7 @@
 - Material and finish callout sheets specifying albedo, roughness, metallic response, translucency, and micro-grain
 - Wear, patina, and environmental-aging maps detailing edge chips, grime pockets, sun fade, and corrosion
 - Exploded-view mechanical and prop schematics showing internal hinges, reload sequences, and state changes
+- Gameplay-affordance and state-change concept sheets (charting idle, active, damaged, locked, and interactable visual states for every functional prop)
 - 3D greybox blockout paint-overs locking lens FOV, spatial scale, and bounce light before brushwork
 - 3D kitbashing assembly combining modular geometry primitives for rapid silhouette and lighting exploration
 - Photobashing integration matching perspective horizon, focal blur, value key, and light direction seamlessly

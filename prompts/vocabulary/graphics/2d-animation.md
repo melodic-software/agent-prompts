@@ -60,3 +60,11 @@
 - Frame-hold hitstop synchronization across layered puppet parts
 - Lip-sync mouth-shape sprite-sheet swaps
 - Procedural eye-blink and idle-fidget timer overlays
+
+## Headless Sprite Build Pipelines
+
+- Headless CLI batch sprite-sheet and texture-atlas compilation
+- Alpha-bounds auto-trimming with preserved source-canvas origin offsets
+- Convex-hull silhouette polygon fitting for tight cutout sprite geometry
+- Palette-locked downsampling and dithering for crisp multi-resolution sprites
+- Deterministic JSON and binary atlas-pivot-hitbox manifest emission

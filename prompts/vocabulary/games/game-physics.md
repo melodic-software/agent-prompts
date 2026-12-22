@@ -28,6 +28,7 @@
 - Contact caching / persistence
 - Sequential impulse / Projected Gauss-Seidel (PGS) solver
 - Extended Position-Based Dynamics (XPBD)
+- Featherstone reduced-coordinate articulated-body solvers (Articulated Body Algorithm)
 - Warm starting
 - Baumgarte stabilization
 - Split impulse
@@ -36,8 +37,6 @@
 - Impulse vs. force
 - Restitution (bounciness)
 - Static and dynamic friction / Coulomb friction cone
-- Buoyancy / fluid drag / lift
-- Structural fracture / collider swapping
 - Simulation islands
 - Island sort-order and SIMD cross-platform determinism hazards
 - Sleeping / island deactivation
@@ -50,7 +49,7 @@
 - Slider / prismatic joints
 - Distance / spring-damper constraints
 - Joint motor limits / breakable joints
-- Soft-body / rope / Verlet chains
+- Center-of-pressure (CoP) balance recovery and support-polygon stability for articulated bodies
 - Semi-implicit (symplectic) Euler integration
 - Verlet integration
 - Runge-Kutta (RK4) integration (smooth unconstrained ballistics / orbits)

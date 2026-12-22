@@ -44,7 +44,9 @@
 - Service locator / dependency injection
 - Externalized data tables (data-driven config)
 - Sandboxed scripting VM
-- Hot-reloadable data and script loops with live debug-draw overlays
+- Hot-reloadable data and script loops
+- Simulation-vs.-presentation Ports-and-Adapters separation (isolating headless game rules from rendering, audio, and platform I/O behind explicit boundaries)
+- Engine-core vs. game-specific dependency decoupling (enforcing one-way acyclic imports so reusable runtime layers never depend on title logic)
 
 ## World Scale, Streaming, and Persistence
 
@@ -54,6 +56,7 @@
 - Cell loading / unloading
 - Asset reference counting / async handles
 - Cooked binary VFS / archive packs
+- Fidelity-upgradeable asset and pipeline contracts (decoupling simulation entities from visual tiers through versioned asset manifests)
 - Save-state serialization and chunked TLV / IFF binary save containers
 - Forward-compatible unknown-field skipping
 - Schema versioning and monotonic upgrader chains (v1 -> v2 -> v3)

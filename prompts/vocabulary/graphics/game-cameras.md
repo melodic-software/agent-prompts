@@ -56,3 +56,11 @@
 - Picture-in-picture (PiP) secondary render viewports
 - Rule-of-thirds and golden-ratio gameplay composition
 - Cutscene-to-gameplay seamless camera handoff
+
+## Cutscene Choreography Pipelines
+
+- Real-time multi-track sequencer choreography (camera, animation, audio, lighting tracks)
+- Pre-rendered FMV video vs. real-time in-engine cutscene trade-offs
+- Deterministic offline movie-render capture with fixed-step lockstep and TAA warmup frames
+- Cutscene pre-roll streaming and asset residency pinning before playback
+- Atomic cutscene skip with fast-forward world-state and audio mutation

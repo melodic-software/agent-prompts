@@ -49,3 +49,11 @@
 - Artifact triage (anatomy errors, text legibility, 3D Janus faces)
 - Style-memorization, near-duplicate, and licensing-provenance audits
 - Synthetic-media provenance hygiene (watermarks, parameter manifests)
+- Content-credential (C2PA) cryptographic edit-chain provenance manifests
+
+## Multi-Model Draft Governance
+
+- Multi-model candidate routing matrices (task-to-backbone quality and cost selection)
+- Immutable draft-revision lineage DAGs (parent prompt, seed, and edit ancestry)
+- Reproducible generation lockfiles (pinned weights, sampler, seed, and conditioning hashes)
+- Draft-to-production promotion gates (human review, metric thresholds, and rights clearance)

@@ -19,6 +19,12 @@
 - Fast local verification hooks
 - Seconds-scale commit-time budget
 - Immediate local failure reproduction
+- Click-to-target UI element inspection with pinned in-app feedback comments
+- Inline spatial markup and directional arrows replacing external screenshot-paste loops
+- Live token, typography, layout, and variant tweak drawers inside one composable prototype surface
+- Structured agent-readable feedback and parameter-diff export
+- Versioned decision-rationale lineage across prototype iterations
+- Compile-time or role-gated overlay stripping from shipping builds
 
 ## Onboarding, Tooling, and Paved Roads
 

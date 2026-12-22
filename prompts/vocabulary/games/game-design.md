@@ -8,6 +8,12 @@
 - Magic circle (bounded play contract and suspended norms)
 - Elemental tetrad (mechanics, story, aesthetics, technology)
 - Mechanics-dynamics-aesthetics (MDA)
+- MDA eight aesthetics taxonomy (sensation, fantasy, narrative, challenge, fellowship, discovery, expression, submission)
+- MDA directional reversal (aesthetics-first backward design aligning author intent with player experience)
+- Gesamtkunstwerk (total work of art fusing mechanics, visuals, audio, narrative, and UI into one indivisible whole)
+- Organic unity (every system, motif, and feedback cue earning its place by serving the whole)
+- Visual-mechanical coherence (perceptual form truthfully communicating systemic rules and affordances)
+- Procedural rhetoric (making thematic arguments through interactive rules and consequences rather than exposition)
 - Core verbs and verb-set economy
 - Depth vs. complexity (elegance ratio)
 - Skill floor and skill ceiling
@@ -28,6 +34,7 @@
 - Flow state / flow channel
 - Difficulty curve / pacing
 - Tension-and-release pacing arcs
+- Cross-modal / ludic prosody (unified rhythm, stress, cadence, and tension-release pacing across gameplay, visuals, audio, UI, and haptics)
 - Dynamic difficulty adjustment (DDA)
 - Rubber-banding (difficulty)
 - Fast restart

@@ -15,11 +15,18 @@
 - Multiple endings and epilogue permutation matrices
 - Act-structure tension arcs and pacing beats
 - Emergent story generation (systemic drama)
+- Organic dramatic unity and unity of action (causal necessity binding every beat to the central dramatic question)
+- Peripeteia (causal dramatic or systemic reversal overturning player expectations)
+- Anagnorisis (epistemic shift and moment of recognition reframing prior events)
+- Hamartia (character or systemic flaw driving tragic error without arbitrary contrivance)
+- Catharsis (earned emotional release resolving accumulated dramatic tension)
 
 ## Ludonarrative Craft and Worldbuilding
 
 - Ludonarrative harmony / resonance
 - Ludonarrative dissonance mitigation
+- Intentional vs. accidental ludonarrative dissonance (deliberate thematic friction vs. unexamined system-story contradiction)
+- Interactive mimesis vs. diegesis (enacting meaning through live agency vs. recounting through exposition)
 - Verbs-as-story (narrative through core mechanics)
 - Archaeological storytelling (world-state residue)
 - Diegetic artifacts (journals, audio logs, signage)
@@ -31,6 +38,7 @@
 - Diegetic world rules and internal consistency
 - Tone pillars and narrative-design pillars
 - Narrative cadence across gameplay loops
+- Macro narrative prosody (alternating staccato dramatic intensity with legato reflective breathing room)
 
 ## Dialogue Systems and Quest Architecture
 
@@ -56,6 +64,7 @@
 - Text-expansion budgets for dialogue boxes and UI lines
 - Script lock and localization string-freeze milestones
 - Voice-over (VO) casting sheets and pronunciation guides
+- Vocal and dialogue prosody (intonation, stress, tempo, subtext, and state-reactive delivery across branching VO)
 - Scratch VO / placeholder voice passes
 - Automated lip-sync phoneme and viseme alignment
 - Effort sounds, combat exertions, and breathing sets
