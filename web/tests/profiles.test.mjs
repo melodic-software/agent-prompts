@@ -1,0 +1,189 @@
+import assert from "node:assert/strict";
+import fs from "node:fs";
+import path from "node:path";
+import { after, before, describe, test } from "node:test";
+import { fileURLToPath } from "node:url";
+
+import {
+  buildSavedProfile,
+  describeSavedProfile,
+  EMPTY_SESSION_OVERRIDES,
+  resolveEffectiveSettings,
+} from "../src/domain/effectiveSettings.ts";
+import { createDefaultUniversalProfile } from "../src/domain/sources.ts";
+import { readBackupJsonFile } from "../src/state/backup.ts";
+import { loadPersistedState, savePersistedState } from "../src/state/storage.ts";
+
+const testDir = path.dirname(fileURLToPath(import.meta.url));
+const manifest = JSON.parse(
+  fs.readFileSync(path.resolve(testDir, "../src/generated/manifest.json"), "utf8"),
+);
+
+const DELIVERY_MODES = ["ask-before-merge", "end-to-end", "ask-before-commit", "read-only"];
+const INVALID_DELIVERY_MODES = ["yolo", "", null, 7, undefined];
+
+const NEW_PROFILE = {
+  id: "custom-1",
+  name: "Team conventions",
+  deliveryMode: "ask-before-merge",
+  contextLoading: "progressive",
+  defaultScope: "src/",
+  harness: "auto",
+  outputMode: "compact",
+  wrapperOn: true,
+  lifecycleStage: "auto",
+  customRuleRefs: [],
+  codingStyleOn: false,
+  voiceSteOn: false,
+  defaultVocabs: [],
+  url: "https://example.com/overrides.md",
+  body: "- Team bullet",
+};
+
+function findPrompt(slug) {
+  const found = manifest.prompts.find((p) => p.slug === slug);
+  assert.ok(found, `Expected prompt ${slug} in generated manifest`);
+  return found;
+}
+
+function resolveFor(slug, profile, paramValues = {}) {
+  return resolveEffectiveSettings(findPrompt(slug), profile, EMPTY_SESSION_OVERRIDES, paramValues);
+}
+
+function reload(state) {
+  savePersistedState(state);
+  return loadPersistedState();
+}
+
+function importBackup(payload) {
+  const file = new File([JSON.stringify({ version: 1, ...payload })], "backup.json");
+  return new Promise((resolve, reject) => {
+    readBackupJsonFile(file, resolve, () => reject(new Error("backup was rejected")));
+  });
+}
+
+const RESTORE_PATHS = [
+  ["reload", reload],
+  ["backup import", importBackup],
+];
+
+describe("saved profiles", () => {
+  const originals = {};
+
+  before(() => {
+    const store = new Map();
+    const fakes = {
+      localStorage: {
+        getItem: (key) => store.get(key) ?? null,
+        setItem: (key, value) => store.set(key, value),
+      },
+      FileReader: class {
+        async readAsText(file) {
+          this.result = await file.text();
+          this.onload();
+        }
+      },
+    };
+    for (const [name, value] of Object.entries(fakes)) {
+      originals[name] = Object.getOwnPropertyDescriptor(globalThis, name);
+      Object.defineProperty(globalThis, name, { configurable: true, value });
+    }
+  });
+
+  after(() => {
+    for (const [name, descriptor] of Object.entries(originals)) {
+      if (descriptor) Object.defineProperty(globalThis, name, descriptor);
+      else delete globalThis[name];
+    }
+  });
+
+  for (const [label, restore] of RESTORE_PATHS) {
+    test(`${label} keeps a custom profile custom and asking before merge`, async () => {
+      const { customProfiles } = await restore({ customProfiles: [NEW_PROFILE] });
+      const effective = resolveFor("drain-repository-backlog", customProfiles[0]);
+      assert.equal(effective.deliveryMode, "ask-before-merge");
+      assert.equal(effective.deliverySource, "profile default");
+      assert.deepEqual(customProfiles, [{ ...NEW_PROFILE, builtin: false, optInDeploy: false }]);
+    });
+
+    test(`${label} repairs a custom profile stored as built-in or opt-in`, async () => {
+      const damaged = { ...NEW_PROFILE, builtin: true, optInDeploy: true };
+      const { customProfiles } = await restore({ customProfiles: [damaged] });
+      assert.deepEqual(customProfiles, [{ ...NEW_PROFILE, builtin: false, optInDeploy: false }]);
+    });
+
+    test(`${label} keeps every valid saved delivery mode`, async () => {
+      for (const deliveryMode of DELIVERY_MODES) {
+        const restored = await restore({
+          universalProfile: { ...createDefaultUniversalProfile(), deliveryMode },
+          customProfiles: [{ ...NEW_PROFILE, deliveryMode }],
+        });
+        assert.equal(restored.universalProfile.deliveryMode, deliveryMode);
+        assert.equal(restored.universalProfile.builtin, true);
+        assert.equal(restored.customProfiles[0].deliveryMode, deliveryMode);
+      }
+    });
+
+    test(`${label} falls back to ask-before-merge for an invalid delivery mode`, async () => {
+      for (const deliveryMode of INVALID_DELIVERY_MODES) {
+        const restored = await restore({
+          universalProfile: { ...createDefaultUniversalProfile(), deliveryMode },
+          customProfiles: [{ ...NEW_PROFILE, deliveryMode }],
+        });
+        assert.equal(restored.universalProfile.deliveryMode, "ask-before-merge");
+        assert.equal(restored.customProfiles[0].deliveryMode, "ask-before-merge");
+      }
+    });
+  }
+
+  test("saving a scope does not save the delivery mode of the task", () => {
+    const saved = buildSavedProfile(
+      findPrompt("drain-repository-backlog"),
+      createDefaultUniversalProfile(),
+      { ...EMPTY_SESSION_OVERRIDES, scope: "src/" },
+      {},
+    );
+    assert.equal(saved.defaultScope, "src/");
+    assert.equal(saved.deliveryMode, "ask-before-merge");
+    assert.equal(resolveFor("audit-dependencies", saved).deliveryMode, "ask-before-merge");
+  });
+
+  test("saving does not save a delivery mode picked on the task's own card", () => {
+    const saved = buildSavedProfile(
+      findPrompt("drain-repository-backlog"),
+      { ...NEW_PROFILE, deliveryMode: "read-only" },
+      { ...EMPTY_SESSION_OVERRIDES, scope: "docs/" },
+      { "drain-repository-backlog": { DELIVERY_MODE: "end-to-end" } },
+    );
+    assert.equal(saved.defaultScope, "docs/");
+    assert.equal(saved.deliveryMode, "read-only");
+  });
+
+  test("saving keeps a delivery mode picked in the session defaults", () => {
+    for (const deliveryMode of DELIVERY_MODES) {
+      const saved = buildSavedProfile(
+        findPrompt("drain-repository-backlog"),
+        NEW_PROFILE,
+        { ...EMPTY_SESSION_OVERRIDES, deliveryMode },
+        {},
+      );
+      assert.equal(saved.deliveryMode, deliveryMode);
+    }
+  });
+
+  test("the save message names the saved delivery mode", () => {
+    assert.equal(
+      describeSavedProfile(findPrompt("drain-repository-backlog"), NEW_PROFILE, {}),
+      'Saved defaults to "Team conventions" (delivery mode: ask-before-merge)',
+    );
+  });
+
+  test("the save message says when the task still uses its own delivery mode", () => {
+    const item = findPrompt("drain-repository-backlog");
+    const expected =
+      'Saved defaults to "Universal" (delivery mode: ask-before-merge); this task still uses end-to-end';
+    const universal = createDefaultUniversalProfile();
+    assert.equal(resolveFor(item.slug, universal).deliverySource, "task default");
+    assert.equal(describeSavedProfile(item, universal, {}), expected);
+  });
+});

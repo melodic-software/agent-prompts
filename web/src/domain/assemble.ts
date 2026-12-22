@@ -33,7 +33,7 @@ import {
 } from "./vocabulary.ts";
 
 export { getParamValue } from "./assembleHelpers.ts";
-export { EMPTY_SESSION_OVERRIDES, resolveEffectiveSettings };
+export { EMPTY_SESSION_OVERRIDES };
 
 interface AssemblyContext {
   readonly manifest: Manifest;

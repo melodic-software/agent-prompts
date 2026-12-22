@@ -1,7 +1,12 @@
 import { createDefaultUniversalProfile } from "../domain/sources.ts";
 import type { BackupPayload, PromptItem, VocabDoc } from "../domain/types.ts";
 import { extractPreviewTerms, extractVocabMetadata } from "../domain/vocabulary.ts";
-import { normalizeCustomPreset, normalizeLocalVocab, normalizeProfile } from "./storage.ts";
+import {
+  normalizeCustomPreset,
+  normalizeCustomProfile,
+  normalizeLocalVocab,
+  normalizeProfile,
+} from "./storage.ts";
 
 export function exportBackupJson(payload: Omit<BackupPayload, "version">): void {
   const json = JSON.stringify({ version: 1, ...payload }, null, 2);
@@ -32,7 +37,7 @@ export function readBackupJsonFile(
           }
         : undefined;
       const normalizedCustom = Array.isArray(parsed.customProfiles)
-        ? parsed.customProfiles.map((p) => normalizeProfile(p))
+        ? parsed.customProfiles.map((p) => normalizeCustomProfile(p))
         : undefined;
       const normalizedLocalVocabs = Array.isArray(parsed.localVocabs)
         ? parsed.localVocabs.map((v) => normalizeLocalVocab(v))

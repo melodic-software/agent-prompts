@@ -23,7 +23,7 @@ export const EMPTY_SESSION_OVERRIDES: SessionOverrides = {
   refPin: "main",
 };
 
-function isDeliveryMode(value: string): value is DeliveryMode {
+export function isDeliveryMode(value: unknown): value is DeliveryMode {
   return (
     value === "ask-before-merge" ||
     value === "end-to-end" ||
@@ -155,4 +155,39 @@ export function resolveEffectiveSettings(
       resolved,
     }),
   };
+}
+
+export function buildSavedProfile(
+  item: PromptItem,
+  profile: Profile,
+  sessionOverrides: SessionOverrides,
+  paramValues: ParamValuesMap,
+): Profile {
+  const eff = resolveEffectiveSettings(item, profile, sessionOverrides, paramValues);
+  return {
+    ...profile,
+    wrapperOn: eff.wrapperOn,
+    lifecycleStage: eff.lifecycleStage,
+    customRuleRefs: eff.customRuleRefs,
+    codingStyleOn: eff.codingStyleOn,
+    outputMode: eff.outputMode,
+    deliveryMode: sessionOverrides.deliveryMode ?? profile.deliveryMode,
+    contextLoading: eff.contextLoading,
+    defaultScope: eff.scope,
+    harness: eff.harness,
+    voiceSteOn: eff.voiceSteOn,
+    defaultVocabs: eff.vocabSlugs,
+  };
+}
+
+export function describeSavedProfile(
+  item: PromptItem,
+  saved: Profile,
+  paramValues: ParamValuesMap,
+): string {
+  const eff = resolveEffectiveSettings(item, saved, EMPTY_SESSION_OVERRIDES, paramValues);
+  const message = `Saved defaults to "${saved.name}" (delivery mode: ${saved.deliveryMode})`;
+  return eff.deliveryMode === saved.deliveryMode
+    ? message
+    : `${message}; this task still uses ${eff.deliveryMode}`;
 }

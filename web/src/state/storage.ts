@@ -1,3 +1,4 @@
+import { isDeliveryMode } from "../domain/effectiveSettings.ts";
 import { isLifecycleStage } from "../domain/lifecycleStages.ts";
 import { createDefaultUniversalProfile } from "../domain/sources.ts";
 import type { PersistedState, Profile, ThemeMode, VocabDoc, VocabPreset } from "../domain/types.ts";
@@ -31,11 +32,16 @@ export function normalizeProfile(raw: Partial<Profile>, fallback?: Profile): Pro
   return {
     ...base,
     ...raw,
+    deliveryMode: isDeliveryMode(raw.deliveryMode) ? raw.deliveryMode : base.deliveryMode,
     lifecycleStage,
     customRuleRefs: rawRuleRefs,
     codingStyleOn,
     defaultVocabs: migrateVocabSlugs(rawVocabs),
   };
+}
+
+export function normalizeCustomProfile(raw: Partial<Profile>): Profile {
+  return { ...normalizeProfile(raw), builtin: false, optInDeploy: false };
 }
 
 function nonEmptyString(value: unknown, fallback: string): string {
@@ -131,7 +137,7 @@ export function loadPersistedState(): PersistedState {
       builtin: true,
     };
     const customProfiles = Array.isArray(parsed.customProfiles)
-      ? parsed.customProfiles.map((p) => normalizeProfile(p))
+      ? parsed.customProfiles.map((p) => normalizeCustomProfile(p))
       : [];
     return {
       selectedSlug:
