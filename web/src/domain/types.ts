@@ -3,6 +3,8 @@ export type DeliveryMode = "ask-before-merge" | "end-to-end" | "ask-before-commi
 
 export type ContextLoading = "progressive" | "exhaustive";
 export type OutputMode = "inline" | "compact" | "task-only";
+export type LifecycleStage =
+  "auto" | "discover" | "prototype" | "design" | "implement" | "verify" | "deliver" | "custom";
 export type VocabCopyMode = "terms" | "diagnostic" | "urls";
 export type VocabViewMode = "flows" | "domains" | "all" | "packages";
 export type VocabPresetType = "all" | "saved" | "cross" | "domain";
@@ -210,6 +212,9 @@ export interface Profile {
   readonly harness: string;
   readonly outputMode: OutputMode;
   readonly wrapperOn: boolean;
+  readonly lifecycleStage?: LifecycleStage;
+  readonly customRuleRefs?: readonly string[];
+  readonly codingStyleOn?: boolean;
   readonly voiceSteOn: boolean;
   readonly defaultVocabs?: readonly string[];
   readonly url: string;
@@ -218,6 +223,9 @@ export interface Profile {
 
 export interface SessionOverrides {
   readonly wrapperOn: boolean | null;
+  readonly lifecycleStage: LifecycleStage | null;
+  readonly customRuleRefs: readonly string[] | null;
+  readonly codingStyleOn: boolean | null;
   readonly outputMode: OutputMode | null;
   readonly deliveryMode: DeliveryMode | null;
   readonly contextLoading: ContextLoading | null;
@@ -230,6 +238,9 @@ export interface SessionOverrides {
 
 export interface EffectiveSettings {
   readonly wrapperOn: boolean;
+  readonly lifecycleStage: LifecycleStage;
+  readonly customRuleRefs: readonly string[];
+  readonly codingStyleOn: boolean;
   readonly outputMode: OutputMode;
   readonly deliveryMode: DeliveryMode;
   readonly deliverySource: string;

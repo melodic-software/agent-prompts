@@ -1,8 +1,10 @@
 import { useEffect, useRef, useState } from "react";
 
+import { LIFECYCLE_STAGE_SPECS } from "../domain/lifecycleStages.ts";
 import type {
   ContextLoading,
   DeliveryMode,
+  LifecycleStage,
   OutputMode,
   Profile,
   VocabDoc,
@@ -87,8 +89,11 @@ export function ProfileDialog(props: ProfileDialogProps) {
       contextLoading: "progressive",
       defaultScope: "",
       harness: "auto",
-      outputMode: "inline",
+      outputMode: "compact",
       wrapperOn: true,
+      lifecycleStage: "auto",
+      customRuleRefs: [],
+      codingStyleOn: false,
       voiceSteOn: false,
       defaultVocabs: [],
       url: "",
@@ -236,27 +241,49 @@ export function ProfileDialog(props: ProfileDialogProps) {
                         setDraft({ ...draft, outputMode: e.target.value as OutputMode })
                       }
                     >
-                      <option value="inline">Inline (self-contained)</option>
-                      <option value="compact">Compact URLs</option>
+                      <option value="compact">Compact URLs (recommended)</option>
+                      <option value="inline">Inline (modular)</option>
                       <option value="task-only">Task only</option>
                     </select>
                   </div>
                 </div>
 
-                <div className="field">
-                  <label className="field-label" htmlFor="pfScope">
-                    Default scope{" "}
-                    <span className="field-hint">Optional — blank infers from task or repo</span>
-                  </label>
-                  <input
-                    id="pfScope"
-                    type="text"
-                    disabled={readOnly}
-                    className="input input-mono"
-                    placeholder="Leave blank to infer automatically"
-                    value={draft.defaultScope}
-                    onChange={(e) => setDraft({ ...draft, defaultScope: e.target.value })}
-                  />
+                <div className="two-col">
+                  <div className="field">
+                    <label className="field-label" htmlFor="pfStage">
+                      Default lifecycle stage
+                    </label>
+                    <select
+                      id="pfStage"
+                      disabled={readOnly}
+                      className="select"
+                      value={draft.lifecycleStage ?? "auto"}
+                      onChange={(e) =>
+                        setDraft({ ...draft, lifecycleStage: e.target.value as LifecycleStage })
+                      }
+                    >
+                      {LIFECYCLE_STAGE_SPECS.map((entry) => (
+                        <option key={entry.id} value={entry.id}>
+                          {entry.label}
+                        </option>
+                      ))}
+                    </select>
+                  </div>
+
+                  <div className="field">
+                    <label className="field-label" htmlFor="pfScope">
+                      Default scope <span className="field-hint">Optional — blank infers</span>
+                    </label>
+                    <input
+                      id="pfScope"
+                      type="text"
+                      disabled={readOnly}
+                      className="input input-mono"
+                      placeholder="Leave blank to infer automatically"
+                      value={draft.defaultScope}
+                      onChange={(e) => setDraft({ ...draft, defaultScope: e.target.value })}
+                    />
+                  </div>
                 </div>
 
                 <ProfileVocabField
@@ -277,6 +304,18 @@ export function ProfileDialog(props: ProfileDialogProps) {
                       className="switch-btn"
                       aria-label="Default include universal rules"
                       onClick={() => setDraft({ ...draft, wrapperOn: !draft.wrapperOn })}
+                    />
+                  </div>
+                  <div className="switch-row profile-switch-box">
+                    <span>Coding style defaults</span>
+                    <button
+                      type="button"
+                      role="switch"
+                      disabled={readOnly}
+                      aria-checked={Boolean(draft.codingStyleOn)}
+                      className="switch-btn"
+                      aria-label="Default coding style preferences"
+                      onClick={() => setDraft({ ...draft, codingStyleOn: !draft.codingStyleOn })}
                     />
                   </div>
                   <div className="switch-row profile-switch-box">

@@ -28,8 +28,8 @@ interface PreviewPaneProps {
 }
 
 const OUTPUT_MODES: readonly (readonly [OutputMode, string])[] = [
-  ["inline", "Inline"],
   ["compact", "Compact URLs"],
+  ["inline", "Inline"],
   ["task-only", "Task only"],
 ];
 

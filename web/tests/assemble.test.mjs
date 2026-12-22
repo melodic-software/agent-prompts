@@ -5,11 +5,13 @@ import { describe, test } from "node:test";
 import { fileURLToPath } from "node:url";
 
 import { buildAssembledPrompt, EMPTY_SESSION_OVERRIDES } from "../src/domain/assemble.ts";
+import { findCodingStyleDoc, resolveStageRuleDocs } from "../src/domain/lifecycleStages.ts";
 import {
   buildSourceFilesMap,
   createDefaultUniversalProfile,
   createGeneralSessionItem,
 } from "../src/domain/sources.ts";
+import { normalizeProfile } from "../src/state/storage.ts";
 
 const testDir = path.dirname(fileURLToPath(import.meta.url));
 const manifestPath = path.resolve(testDir, "../src/generated/manifest.json");
@@ -29,7 +31,7 @@ describe("prompt assembly", () => {
       item,
       profile: createDefaultUniversalProfile(),
       overridesOn: true,
-      sessionOverrides: EMPTY_SESSION_OVERRIDES,
+      sessionOverrides: { ...EMPTY_SESSION_OVERRIDES, outputMode: "inline" },
       paramValues: {
         "ablate-agent-text": {
           OUTPUT_MODE: "apply",
@@ -53,7 +55,7 @@ describe("prompt assembly", () => {
       item,
       profile: createDefaultUniversalProfile(),
       overridesOn: true,
-      sessionOverrides: EMPTY_SESSION_OVERRIDES,
+      sessionOverrides: { ...EMPTY_SESSION_OVERRIDES, outputMode: "inline" },
       paramValues: {},
     });
 
@@ -106,6 +108,7 @@ describe("prompt assembly", () => {
       overridesOn: true,
       sessionOverrides: {
         ...EMPTY_SESSION_OVERRIDES,
+        outputMode: "inline",
         harness: "codex",
         voiceSteOn: true,
       },
@@ -150,7 +153,7 @@ describe("prompt assembly", () => {
         body: "",
       },
       overridesOn: true,
-      sessionOverrides: EMPTY_SESSION_OVERRIDES,
+      sessionOverrides: { ...EMPTY_SESSION_OVERRIDES, outputMode: "inline" },
       paramValues: { "local-check": { SERVICE: "billing" } },
     });
 
@@ -405,7 +408,7 @@ describe("prompt assembly", () => {
       item,
       profile: profileWithVocab,
       overridesOn: false,
-      sessionOverrides: EMPTY_SESSION_OVERRIDES,
+      sessionOverrides: { ...EMPTY_SESSION_OVERRIDES, outputMode: "inline" },
       paramValues: {},
     });
     assert.deepEqual(inheritedInline.effective.vocabSlugs, ["typography"]);
@@ -525,5 +528,105 @@ describe("prompt assembly", () => {
       },
     });
     assert.match(withHeadingInBrief.text, anchorRe);
+  });
+
+  test("defaults universal profile to Compact URLs and composes 6 lifecycle stages plus opt-in coding style", () => {
+    const profile = createDefaultUniversalProfile();
+    assert.equal(profile.outputMode, "compact");
+    assert.equal(profile.lifecycleStage, "auto");
+    assert.equal(profile.codingStyleOn, false);
+
+    const general = createGeneralSessionItem(manifest.headSha);
+    const defaultCompact = buildAssembledPrompt({
+      manifest,
+      item: general,
+      profile,
+      overridesOn: false,
+      sessionOverrides: EMPTY_SESSION_OVERRIDES,
+      paramValues: {},
+    });
+    assert.equal(defaultCompact.effective.outputMode, "compact");
+    assert.match(defaultCompact.text, /- Rules: .*\/prompts\/ROOT\.md/);
+    assert.doesNotMatch(defaultCompact.text, /- Stage module:/);
+    assert.doesNotMatch(defaultCompact.text, /## Stage Context/);
+    assert.doesNotMatch(defaultCompact.text, /coding-style\.md/);
+
+    const designCompact = buildAssembledPrompt({
+      manifest,
+      item: general,
+      profile,
+      overridesOn: false,
+      sessionOverrides: {
+        ...EMPTY_SESSION_OVERRIDES,
+        outputMode: "compact",
+        lifecycleStage: "design",
+        codingStyleOn: true,
+      },
+      paramValues: {},
+    });
+    assert.match(
+      designCompact.text,
+      /- Stage module: .*\/prompts\/references\/architecture-and-design\.md/,
+    );
+    assert.match(designCompact.text, /- Stage module: .*\/prompts\/references\/code-craft\.md/);
+    assert.match(
+      designCompact.text,
+      /- Coding style override: .*\/prompts\/references\/coding-style\.md/,
+    );
+    assert.match(designCompact.text, /## Stage Context/);
+    assert.match(designCompact.text, /Stage 2: Design/);
+    assert.match(designCompact.text, /Rehydrate prior state:/);
+    assert.match(designCompact.text, /Exit gate:/);
+
+    const implementInline = buildAssembledPrompt({
+      manifest,
+      item: general,
+      profile,
+      overridesOn: false,
+      sessionOverrides: {
+        ...EMPTY_SESSION_OVERRIDES,
+        outputMode: "inline",
+        lifecycleStage: "implement",
+        codingStyleOn: true,
+      },
+      paramValues: {},
+    });
+    assert.match(implementInline.text, /# Operating Rules/);
+    assert.doesNotMatch(implementInline.text, /## Read When/);
+    assert.match(implementInline.text, /# Code Craft/);
+    assert.match(implementInline.text, /# Execution and Safety/);
+    assert.match(implementInline.text, /# Verification and Quality/);
+    assert.match(implementInline.text, /## Overrides\n\n# Coding Style Defaults/);
+    assert.match(implementInline.text, /Stage 3: Implement/);
+
+    const customInline = buildAssembledPrompt({
+      manifest,
+      item: general,
+      profile,
+      overridesOn: false,
+      sessionOverrides: {
+        ...EMPTY_SESSION_OVERRIDES,
+        outputMode: "inline",
+        lifecycleStage: "custom",
+        customRuleRefs: ["prompts/references/code-craft.md"],
+      },
+      paramValues: {},
+    });
+    assert.match(customInline.text, /# Code Craft/);
+    assert.doesNotMatch(customInline.text, /# Execution and Safety/);
+    assert.doesNotMatch(customInline.text, /## Stage Context/);
+
+    const stageDocs = resolveStageRuleDocs(manifest, "implement", []);
+    const styleDoc = findCodingStyleDoc(manifest);
+    assert.ok(styleDoc);
+    const sourceFiles = buildSourceFilesMap(manifest, general, [], [...stageDocs, styleDoc]);
+    assert.ok(sourceFiles["references/code-craft.md"]);
+    assert.ok(sourceFiles["references/coding-style.md"]);
+
+    const migrated = normalizeProfile({ id: "legacy", name: "Legacy", outputMode: "inline" });
+    assert.equal(migrated.outputMode, "inline");
+    assert.equal(migrated.lifecycleStage, "auto");
+    assert.deepEqual(migrated.customRuleRefs, []);
+    assert.equal(migrated.codingStyleOn, false);
   });
 });

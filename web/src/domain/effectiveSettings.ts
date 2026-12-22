@@ -1,0 +1,158 @@
+import { sameStringList } from "./assembleHelpers.ts";
+import type {
+  DeliveryMode,
+  EffectiveSettings,
+  ParamValuesMap,
+  Profile,
+  PromptItem,
+  SessionOverrides,
+} from "./types.ts";
+
+export const EMPTY_SESSION_OVERRIDES: SessionOverrides = {
+  wrapperOn: null,
+  lifecycleStage: null,
+  customRuleRefs: null,
+  codingStyleOn: null,
+  outputMode: null,
+  deliveryMode: null,
+  contextLoading: null,
+  scope: null,
+  harness: null,
+  voiceSteOn: null,
+  vocabs: null,
+  refPin: "main",
+};
+
+function isDeliveryMode(value: string): value is DeliveryMode {
+  return (
+    value === "ask-before-merge" ||
+    value === "end-to-end" ||
+    value === "ask-before-commit" ||
+    value === "read-only"
+  );
+}
+
+function getBuiltinTaskDelivery(item: PromptItem, profile: Profile): DeliveryMode | null {
+  if (!profile.builtin) return null;
+  const spec = item.params.find((p) => p.name === "DELIVERY_MODE");
+  return spec && isDeliveryMode(spec.default) ? spec.default : null;
+}
+
+function resolveDeliverySetting(
+  item: PromptItem,
+  profile: Profile,
+  sessionOverrides: SessionOverrides,
+  paramValues: ParamValuesMap,
+): {
+  readonly deliveryMode: DeliveryMode;
+  readonly deliverySource: string;
+  readonly baselineDelivery: DeliveryMode;
+} {
+  const builtinTaskDelivery = getBuiltinTaskDelivery(item, profile);
+  const baselineDelivery = builtinTaskDelivery ?? profile.deliveryMode;
+
+  if (sessionOverrides.deliveryMode !== null) {
+    return {
+      deliveryMode: sessionOverrides.deliveryMode,
+      deliverySource: "session override",
+      baselineDelivery,
+    };
+  }
+
+  const hasTaskDeliverySpec = item.params.some((p) => p.name === "DELIVERY_MODE");
+  const savedTaskDelivery = paramValues[item.slug]?.DELIVERY_MODE;
+  if (hasTaskDeliverySpec && savedTaskDelivery !== undefined && isDeliveryMode(savedTaskDelivery)) {
+    return {
+      deliveryMode: savedTaskDelivery,
+      deliverySource: "task parameter",
+      baselineDelivery,
+    };
+  }
+
+  if (builtinTaskDelivery !== null && profile.deliveryMode === "ask-before-merge") {
+    return {
+      deliveryMode: builtinTaskDelivery,
+      deliverySource: "task default",
+      baselineDelivery,
+    };
+  }
+
+  return {
+    deliveryMode: profile.deliveryMode,
+    deliverySource: "profile default",
+    baselineDelivery,
+  };
+}
+
+function hasProfileModification(params: {
+  readonly profile: Profile;
+  readonly sessionOverrides: SessionOverrides;
+  readonly baselineDelivery: DeliveryMode;
+  readonly resolved: Omit<EffectiveSettings, "isModifiedFromProfile">;
+}): boolean {
+  const { profile, sessionOverrides, baselineDelivery, resolved } = params;
+  const profileStage = profile.lifecycleStage ?? "auto";
+  const profileCustomRefs = profile.customRuleRefs ?? [];
+  const profileCodingStyle = profile.codingStyleOn ?? false;
+  const profileVocabs = profile.defaultVocabs ?? [];
+  const explicitVocabsInTaskOnly =
+    resolved.outputMode === "task-only" &&
+    sessionOverrides.vocabs !== null &&
+    resolved.vocabSlugs.length > 0;
+
+  return (
+    resolved.wrapperOn !== profile.wrapperOn ||
+    resolved.lifecycleStage !== profileStage ||
+    !sameStringList(resolved.customRuleRefs, profileCustomRefs) ||
+    resolved.codingStyleOn !== profileCodingStyle ||
+    resolved.outputMode !== profile.outputMode ||
+    resolved.deliveryMode !== baselineDelivery ||
+    resolved.contextLoading !== profile.contextLoading ||
+    resolved.scope.trim() !== profile.defaultScope.trim() ||
+    resolved.harness !== profile.harness ||
+    resolved.voiceSteOn !== profile.voiceSteOn ||
+    !sameStringList(resolved.vocabSlugs, profileVocabs) ||
+    explicitVocabsInTaskOnly ||
+    sessionOverrides.refPin !== "main"
+  );
+}
+
+export function resolveEffectiveSettings(
+  item: PromptItem,
+  profile: Profile,
+  sessionOverrides: SessionOverrides,
+  paramValues: ParamValuesMap,
+): EffectiveSettings {
+  const { deliveryMode, deliverySource, baselineDelivery } = resolveDeliverySetting(
+    item,
+    profile,
+    sessionOverrides,
+    paramValues,
+  );
+
+  const resolved: Omit<EffectiveSettings, "isModifiedFromProfile"> = {
+    wrapperOn: sessionOverrides.wrapperOn ?? profile.wrapperOn,
+    lifecycleStage: sessionOverrides.lifecycleStage ?? profile.lifecycleStage ?? "auto",
+    customRuleRefs: sessionOverrides.customRuleRefs ?? profile.customRuleRefs ?? [],
+    codingStyleOn: sessionOverrides.codingStyleOn ?? profile.codingStyleOn ?? false,
+    outputMode: sessionOverrides.outputMode ?? profile.outputMode,
+    deliveryMode,
+    deliverySource,
+    contextLoading: sessionOverrides.contextLoading ?? profile.contextLoading,
+    scope: sessionOverrides.scope ?? profile.defaultScope,
+    harness: sessionOverrides.harness ?? profile.harness,
+    voiceSteOn: sessionOverrides.voiceSteOn ?? profile.voiceSteOn,
+    vocabSlugs: sessionOverrides.vocabs ?? profile.defaultVocabs ?? [],
+    refPin: sessionOverrides.refPin,
+  };
+
+  return {
+    ...resolved,
+    isModifiedFromProfile: hasProfileModification({
+      profile,
+      sessionOverrides,
+      baselineDelivery,
+      resolved,
+    }),
+  };
+}
