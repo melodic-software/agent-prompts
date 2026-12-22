@@ -5,6 +5,7 @@ import type {
   VocabFlow,
   VocabFlowStage,
   VocabInspectContext,
+  VocabViewMode,
 } from "./types.ts";
 import { LEGACY_VOCAB_SLUG_ALIASES } from "./vocabGraph.ts";
 
@@ -223,12 +224,25 @@ export function buildFlowStageBrief(options: {
   return vocabBlock ? `${header}\n\n${vocabBlock}` : header;
 }
 
+function resolveReturnViewLabel(
+  vocabMode: VocabViewMode | undefined,
+  activeDomain: VocabDomain | null | undefined,
+): string {
+  if (vocabMode === "flows") return "Guided Flows";
+  if (vocabMode === "packages") return "Presets";
+  if (vocabMode === "all") return "All Lists";
+  if (vocabMode === "domains") return activeDomain?.title ?? "All Domains";
+  return activeDomain?.title ?? "All Lists";
+}
+
 export function resolveInspectorNavigation(options: {
   readonly doc: VocabDoc;
   readonly domain: VocabDomain | null;
   readonly allVocabs: readonly VocabDoc[];
   readonly vocabBySlug: ReadonlyMap<string, VocabDoc>;
   readonly inspectContext: VocabInspectContext | null;
+  readonly vocabMode?: VocabViewMode;
+  readonly activeDomain?: VocabDomain | null;
 }): {
   readonly sourceLabel: string;
   readonly backLabel: string;
@@ -237,7 +251,7 @@ export function resolveInspectorNavigation(options: {
   readonly prevDoc: VocabDoc | null;
   readonly nextDoc: VocabDoc | null;
 } {
-  const { doc, domain, allVocabs, vocabBySlug, inspectContext } = options;
+  const { doc, domain, allVocabs, vocabBySlug, inspectContext, vocabMode, activeDomain } = options;
   const contextDocs = inspectContext
     ? inspectContext.slugs
         .map((slug) => vocabBySlug.get(slug))
@@ -263,7 +277,7 @@ export function resolveInspectorNavigation(options: {
 
   return {
     sourceLabel,
-    backLabel: inspectContext?.sourceLabel ?? sourceLabel,
+    backLabel: inspectContext?.sourceLabel ?? resolveReturnViewLabel(vocabMode, activeDomain),
     docs,
     index,
     prevDoc: index > 0 ? (docs[index - 1] ?? null) : null,

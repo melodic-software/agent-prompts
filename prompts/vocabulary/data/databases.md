@@ -27,7 +27,6 @@
 - Optimistic concurrency control (CAS, version numbers)
 - Pessimistic locking
 - Deadlock detection and wait-for graphs
-- Natural vs. surrogate keys
 
 ## Storage Engine Internals
 
@@ -60,6 +59,7 @@
 - Connection pooling and prepared statements
 - Materialized views
 - Normalization (1NF–BCNF) vs. denormalization
+- Natural vs. surrogate keys
 
 ## Partitioning and Sharding
 

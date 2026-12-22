@@ -26,6 +26,28 @@ function walkFiles(dir, exts) {
   return results;
 }
 
+function parseFlowDocInventory(flowsMd) {
+  const names = [];
+  const modifierCounts = new Map();
+  let current = null;
+  for (const rawLine of flowsMd.split(/\r?\n/)) {
+    const line = rawLine.trim();
+    if (line.startsWith("## ")) {
+      const heading = line.slice(3).trim();
+      current = heading.toLowerCase() === "contents" ? null : heading;
+      if (current) {
+        names.push(current);
+        modifierCounts.set(current, 0);
+      }
+      continue;
+    }
+    if (current && line.startsWith("- **Modifier")) {
+      modifierCounts.set(current, (modifierCounts.get(current) ?? 0) + 1);
+    }
+  }
+  return { names, modifierCounts };
+}
+
 describe("web architecture invariants", () => {
   test("keeps web/src free of org, day-job, stack, and external CDN literals", () => {
     const forbidden = [
@@ -165,9 +187,18 @@ describe("web architecture invariants", () => {
     }
   }
 
-  function assertFlowInvariants(flow, vocabSlugSet) {
+  function assertFlowInvariants(flow, vocabSlugSet, expectedModifiers) {
     assert.ok(flow.id.length > 0 && flow.name.length > 0);
-    assert.ok(flow.stages.length >= 1, `Flow "${flow.name}" must contain stages`);
+    assert.deepEqual(
+      flow.stages.map((stage) => stage.order),
+      [0, 1, 2, 3, 4, 5],
+      `Flow "${flow.name}" must define exact stage orders [0, 1, 2, 3, 4, 5]`,
+    );
+    assert.equal(
+      flow.modifiers.length,
+      expectedModifiers,
+      `Flow "${flow.name}" modifier count must match flows.md`,
+    );
     for (const stage of flow.stages) {
       assert.equal(stage.isPrevis, stage.order === 1);
       assert.ok(stage.slugs.length > 0, `Flow "${flow.name}" Stage ${stage.order} needs slugs`);
@@ -273,14 +304,19 @@ describe("web architecture invariants", () => {
       }
     }
 
-    if (fs.existsSync(path.join(vocabRoot, "flows.md"))) {
-      assert.ok(
-        Array.isArray(manifest.vocabFlows) && manifest.vocabFlows.length >= 1,
-        "Expected parsed vocabFlows when prompts/vocabulary/flows.md exists",
-      );
-      for (const flow of manifest.vocabFlows) {
-        assertFlowInvariants(flow, vocabSlugSet);
-      }
+    const flowsMd = fs.readFileSync(path.join(vocabRoot, "flows.md"), "utf8");
+    const { names: docFlowNames, modifierCounts } = parseFlowDocInventory(flowsMd);
+    assert.ok(
+      docFlowNames.length >= 1,
+      "Expected at least one flow heading in prompts/vocabulary/flows.md",
+    );
+    assert.deepEqual(
+      manifest.vocabFlows.map((flow) => flow.name),
+      docFlowNames,
+      "manifest.vocabFlows names must match every ## heading in prompts/vocabulary/flows.md 1:1",
+    );
+    for (const flow of manifest.vocabFlows) {
+      assertFlowInvariants(flow, vocabSlugSet, modifierCounts.get(flow.name) ?? 0);
     }
 
     const guideFiles = fs

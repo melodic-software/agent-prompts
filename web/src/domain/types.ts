@@ -5,6 +5,7 @@ export type ContextLoading = "progressive" | "exhaustive";
 export type OutputMode = "inline" | "compact" | "task-only";
 export type VocabCopyMode = "terms" | "diagnostic" | "urls";
 export type VocabViewMode = "flows" | "domains" | "all" | "packages";
+export type VocabPresetType = "all" | "saved" | "cross" | "domain";
 export type VocabSortMode = "tier" | "title" | "terms" | "selected";
 export type VocabDensity = "cards" | "compact";
 export type ThemeMode = "system" | "light" | "dark";

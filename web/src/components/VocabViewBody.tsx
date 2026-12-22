@@ -54,6 +54,8 @@ export function VocabViewBody(props: VocabViewBodyProps) {
         vocabBySlug={vocabBySlug}
         domainBySlug={domainBySlug}
         inspectContext={viewProps.inspectContext}
+        vocabMode={viewProps.vocabMode}
+        activeDomain={activeDomain}
         selectedVocabSet={selectedVocabSet}
         relatedGraph={relatedGraph}
         renderView={viewProps.renderView}
@@ -188,8 +190,12 @@ export function VocabViewBody(props: VocabViewBodyProps) {
       domainBySlug={domainBySlug}
       allPresets={allPresets}
       domainFilter={viewProps.presetDomainFilter}
+      presetSearch={viewProps.presetSearch}
+      presetType={viewProps.presetType}
       selectedVocabSet={selectedVocabSet}
       onDomainFilterChange={viewProps.onPresetDomainFilterChange}
+      onPresetSearchChange={viewProps.onPresetSearchChange}
+      onPresetTypeChange={viewProps.onPresetTypeChange}
       onSelectPackage={viewProps.onApplyPreset}
       onAddPackage={viewProps.onAddPreset}
       onAttachPackage={viewProps.onAttachToComposer}

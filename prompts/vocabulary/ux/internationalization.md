@@ -9,7 +9,6 @@
 - BCP 47 locale identifiers (language, script, and region subtags)
 - Translation context notes and key-naming discipline
 - String freeze and localization handoff workflow
-- Pseudo-translation CI gate (automated hardcoding and layout-overflow regression check)
 
 ## Layout and Directionality
 
@@ -24,7 +23,7 @@
 - 30–50% text-expansion and contraction headroom
 - Flexible wrapping containers
 - Zero text baked into raster or vector images
-- Pseudolocalization stress testing (expansion, accents, bidi, boundaries)
+- Pseudolocalization stress testing and CI gate (hardcoded strings, expansion, accents, bidi, boundaries)
 - Grapheme-cluster-safe truncation and character counting
 - CJK and non-space line-breaking
 - Tall-diacritic and complex-script line-height headroom

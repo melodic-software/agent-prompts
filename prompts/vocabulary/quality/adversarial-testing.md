@@ -12,7 +12,6 @@
 - Metamorphic testing and metamorphic relations
 - Differential and reference-oracle properties
 - Stateful model-based property testing
-- Combinatorial and pairwise (t-way) testing
 
 ## Fuzzing
 

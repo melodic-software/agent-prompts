@@ -19,7 +19,7 @@ Information architecture, interaction flows, usability diagnostics, inclusive ac
 | Title | File | Scope | Related | When to Load |
 | :--- | :--- | :--- | :--- | :--- |
 | Accessibility | [accessibility.md](accessibility.md) | Universal, Web | `color-design`, `interaction`, `forms`, `game-accessibility` | POUR/WCAG compliance, ARIA patterns, keyboard navigation, focus management, assistive tech, and cognitive access |
-| Internationalization | [internationalization.md](internationalization.md) | Universal, Web | `typography`, `ux-writing`, `layout`, `accessibility` | Localization, RTL mirroring, text expansion, locale formatting, pluralization, pseudo-translation, and scripts |
+| Internationalization | [internationalization.md](internationalization.md) | Universal, Web | `typography`, `ux-writing`, `layout`, `accessibility` | Localization, RTL mirroring, text expansion, locale formatting, pluralization, pseudolocalization, and scripts |
 | AI Interaction Design | [ai-interaction-design.md](ai-interaction-design.md) | AI, Web | `agent-engineering`, `ai-reliability`, `ux-writing`, `ui-states` | Generative UI, streaming affordances, reasoning transparency, confidence cues, human-in-the-loop review, and fallbacks |
 
 ### Behavioral Foundations

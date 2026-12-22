@@ -45,7 +45,7 @@
 ## Engineering Principles and Quality Models
 
 - ISO/IEC 25010:2023 product quality model (nine characteristics)
-- ISO/IEC 25019 Quality-in-Use (effectiveness, efficiency, satisfaction, risk)
+- ISO/IEC 25019:2023 Quality-in-Use (beneficialness, freedom from risk, acceptability)
 - Single Responsibility Principle (SRP)
 - Open-Closed Principle (OCP)
 - Liskov Substitution Principle (LSP)

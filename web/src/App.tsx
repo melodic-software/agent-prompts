@@ -95,6 +95,8 @@ export function App() {
             activeDomainSlug={app.vocab.activeDomainSlug}
             allDomainFilter={app.vocab.allDomainFilter}
             presetDomainFilter={app.vocab.presetDomainFilter}
+            presetSearch={app.vocab.presetSearch}
+            presetType={app.vocab.presetType}
             activeSubGroup={app.vocab.activeSubGroup}
             inspectingVocabId={app.vocab.inspectingVocabId}
             inspectContext={app.vocab.inspectContext}
@@ -116,6 +118,8 @@ export function App() {
             onDrillDomain={app.vocab.drillIntoDomain}
             onAllDomainFilterChange={app.vocab.setAllDomainFilter}
             onPresetDomainFilterChange={app.vocab.setPresetDomainFilter}
+            onPresetSearchChange={app.vocab.setPresetSearch}
+            onPresetTypeChange={app.vocab.setPresetType}
             onOpenPresetsForDomain={app.vocab.openPresetsForDomain}
             onSubGroupChange={app.vocab.setActiveSubGroup}
             onInspectVocab={app.vocab.setInspectingVocabId}

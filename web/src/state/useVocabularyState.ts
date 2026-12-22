@@ -7,6 +7,7 @@ import type {
   VocabDoc,
   VocabInspectContext,
   VocabPreset,
+  VocabPresetType,
   VocabSortMode,
   VocabViewMode,
 } from "../domain/types.ts";
@@ -40,6 +41,8 @@ export function useVocabularyState(options: {
   const [activeDomainSlug, setActiveDomainSlug] = useState<string | null>(null);
   const [allDomainFilter, setAllDomainFilterRaw] = useState<string>("all");
   const [presetDomainFilter, setPresetDomainFilter] = useState<string>("all");
+  const [presetSearch, setPresetSearch] = useState("");
+  const [presetType, setPresetType] = useState<VocabPresetType>("all");
   const [activeSubGroup, setActiveSubGroupRaw] = useState<string>("all");
   const [inspectingVocabId, setInspectingVocabIdRaw] = useState<string | null>(null);
   const [inspectContext, setInspectContext] = useState<VocabInspectContext | null>(null);
@@ -117,6 +120,8 @@ export function useVocabularyState(options: {
     setVocabPage(1);
     if (mode === "packages") {
       setPresetDomainFilter("all");
+      setPresetSearch("");
+      setPresetType("all");
     }
     if (mode === "domains" || mode === "all") {
       setAllDomainFilterRaw("all");
@@ -132,6 +137,8 @@ export function useVocabularyState(options: {
     setInspectContext(null);
     setActiveDomainSlug(null);
     setPresetDomainFilter(domainSlug);
+    setPresetSearch("");
+    setPresetType("all");
   }, []);
 
   const drillIntoDomain = useCallback((slug: string, subGroup = "all") => {
@@ -356,6 +363,10 @@ export function useVocabularyState(options: {
     setAllDomainFilter,
     presetDomainFilter,
     setPresetDomainFilter,
+    presetSearch,
+    setPresetSearch,
+    presetType,
+    setPresetType,
     openPresetsForDomain,
     activeSubGroup,
     setActiveSubGroup,

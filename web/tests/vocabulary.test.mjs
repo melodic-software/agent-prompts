@@ -477,6 +477,31 @@ describe("vocabulary domain helpers", () => {
     assert.equal(parsedRoot.domains[1]?.familySlug, "creative-media");
     assert.deepEqual(parsedRoot.rootPresets[0]?.slugs, ["typography", "card-mechanics"]);
 
+    assert.throws(
+      () =>
+        parseRootVocabularyReadme(
+          [
+            "## Domains",
+            "| Domain | Index | Slices | Covers |",
+            "| :--- | :--- | :--- | :--- |",
+            "| Visual Design | [design/README.md](design/README.md) | 10 | Typography |",
+          ].join("\n"),
+        ),
+      /5 columns/,
+    );
+    assert.throws(
+      () =>
+        parseRootVocabularyReadme(
+          [
+            "## Domains",
+            "| Domain | Family | Index | Slices | Covers |",
+            "| :--- | :--- | :--- | :--- | :--- |",
+            "| Visual Design |  | [design/README.md](design/README.md) | 10 | Typography |",
+          ].join("\n"),
+        ),
+      /non-empty Family/,
+    );
+
     const linkPreset = parseVocabPresetRow(
       "| Quick Pack | [layout](design/layout.md), [game-feel](games/game-feel.md) | Sample |",
       "games",
@@ -591,5 +616,91 @@ describe("vocabulary domain helpers", () => {
     const graph = buildRelatedGraph(manifest.vocabularies);
     const relWithMap = getRelatedVocabs("game-feel", manifest.vocabularies, graph, vocabBySlug);
     assert.ok(relWithMap.sameDomain.length > 0 || relWithMap.crossDomain.length > 0);
+  });
+
+  test("resolveInspectorNavigation preserves backLabel for out-of-context slices and derives null-context return view", () => {
+    const vocabBySlug = new Map(manifest.vocabularies.map((v) => [v.slug, v]));
+    const domainBySlug = new Map(manifest.vocabDomains.map((d) => [d.slug, d]));
+    const audioDsp = findVocab("audio-dsp");
+    const audioDomain = domainBySlug.get("audio") ?? null;
+    const designDomain = domainBySlug.get("design") ?? null;
+    const audioDocs = manifest.vocabularies.filter((v) => v.domainSlug === "audio");
+    const audioIdx = audioDocs.findIndex((v) => v.slug === "audio-dsp");
+
+    const outOfContext = resolveInspectorNavigation({
+      doc: audioDsp,
+      domain: audioDomain,
+      allVocabs: manifest.vocabularies,
+      vocabBySlug,
+      inspectContext: {
+        sourceLabel: "Web Application · Stage 3",
+        slugs: ["typography", "layout", "game-feel"],
+      },
+      vocabMode: "flows",
+      activeDomain: null,
+    });
+    assert.equal(outOfContext.backLabel, "Web Application · Stage 3");
+    assert.equal(outOfContext.sourceLabel, audioDomain?.title);
+    assert.equal(outOfContext.docs.length, audioDocs.length);
+    assert.equal(outOfContext.index, audioIdx);
+    assert.equal(outOfContext.prevDoc?.slug ?? null, audioDocs[audioIdx - 1]?.slug ?? null);
+    assert.equal(outOfContext.nextDoc?.slug ?? null, audioDocs[audioIdx + 1]?.slug ?? null);
+
+    const fromFlows = resolveInspectorNavigation({
+      doc: audioDsp,
+      domain: audioDomain,
+      allVocabs: manifest.vocabularies,
+      vocabBySlug,
+      inspectContext: null,
+      vocabMode: "flows",
+      activeDomain: null,
+    });
+    assert.equal(fromFlows.backLabel, "Guided Flows");
+    assert.equal(fromFlows.sourceLabel, audioDomain?.title);
+
+    const fromAll = resolveInspectorNavigation({
+      doc: audioDsp,
+      domain: audioDomain,
+      allVocabs: manifest.vocabularies,
+      vocabBySlug,
+      inspectContext: null,
+      vocabMode: "all",
+      activeDomain: null,
+    });
+    assert.equal(fromAll.backLabel, "All Lists");
+
+    const fromPresets = resolveInspectorNavigation({
+      doc: audioDsp,
+      domain: audioDomain,
+      allVocabs: manifest.vocabularies,
+      vocabBySlug,
+      inspectContext: null,
+      vocabMode: "packages",
+      activeDomain: null,
+    });
+    assert.equal(fromPresets.backLabel, "Presets");
+
+    const fromActiveDomain = resolveInspectorNavigation({
+      doc: audioDsp,
+      domain: audioDomain,
+      allVocabs: manifest.vocabularies,
+      vocabBySlug,
+      inspectContext: null,
+      vocabMode: "domains",
+      activeDomain: designDomain,
+    });
+    assert.equal(fromActiveDomain.backLabel, designDomain?.title);
+    assert.equal(fromActiveDomain.sourceLabel, audioDomain?.title);
+
+    const fromDomainsLanding = resolveInspectorNavigation({
+      doc: audioDsp,
+      domain: audioDomain,
+      allVocabs: manifest.vocabularies,
+      vocabBySlug,
+      inspectContext: null,
+      vocabMode: "domains",
+      activeDomain: null,
+    });
+    assert.equal(fromDomainsLanding.backLabel, "All Domains");
   });
 });

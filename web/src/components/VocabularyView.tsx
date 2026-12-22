@@ -13,6 +13,7 @@ import type {
   VocabDomain,
   VocabInspectContext,
   VocabPreset,
+  VocabPresetType,
   VocabSortMode,
   VocabViewMode,
 } from "../domain/types.ts";
@@ -43,6 +44,8 @@ export interface VocabularyViewProps {
   readonly activeDomainSlug: string | null;
   readonly allDomainFilter: string;
   readonly presetDomainFilter: string;
+  readonly presetSearch: string;
+  readonly presetType: VocabPresetType;
   readonly activeSubGroup: string;
   readonly inspectingVocabId: string | null;
   readonly inspectContext: VocabInspectContext | null;
@@ -64,6 +67,8 @@ export interface VocabularyViewProps {
   readonly onDrillDomain: (slug: string, subGroup?: string) => void;
   readonly onAllDomainFilterChange: (slug: string) => void;
   readonly onPresetDomainFilterChange: (slug: string) => void;
+  readonly onPresetSearchChange: (value: string) => void;
+  readonly onPresetTypeChange: (type: VocabPresetType) => void;
   readonly onOpenPresetsForDomain: (slug: string) => void;
   readonly onSubGroupChange: (subGroup: string) => void;
   readonly onInspectVocab: (slug: string | null, context?: VocabInspectContext | null) => void;

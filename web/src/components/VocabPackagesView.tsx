@@ -1,6 +1,12 @@
-import { useMemo, useState } from "react";
+import { useMemo } from "react";
 
-import type { VocabDoc, VocabDomain, VocabInspectContext, VocabPreset } from "../domain/types.ts";
+import type {
+  VocabDoc,
+  VocabDomain,
+  VocabInspectContext,
+  VocabPreset,
+  VocabPresetType,
+} from "../domain/types.ts";
 import {
   estimateVocabTokens,
   getVocabFamilyKey,
@@ -10,8 +16,6 @@ import {
 } from "../domain/vocabulary.ts";
 import { Icon } from "./Icons.tsx";
 
-type PresetTypeFilter = "all" | "saved" | "cross" | "local";
-
 interface VocabPackagesViewProps {
   readonly domains: readonly VocabDomain[];
   readonly allVocabs: readonly VocabDoc[];
@@ -19,8 +23,12 @@ interface VocabPackagesViewProps {
   readonly domainBySlug: ReadonlyMap<string, VocabDomain>;
   readonly allPresets: readonly VocabPreset[];
   readonly domainFilter: string;
+  readonly presetSearch: string;
+  readonly presetType: VocabPresetType;
   readonly selectedVocabSet: ReadonlySet<string>;
   readonly onDomainFilterChange: (domainSlug: string) => void;
+  readonly onPresetSearchChange: (value: string) => void;
+  readonly onPresetTypeChange: (type: VocabPresetType) => void;
   readonly onSelectPackage: (slugs: readonly string[], name: string) => void;
   readonly onAddPackage: (slugs: readonly string[], name: string) => void;
   readonly onAttachPackage: (slugs: readonly string[]) => void;
@@ -46,11 +54,11 @@ interface VocabPackageCardProps {
   readonly onInspect: (slug: string, context?: VocabInspectContext | null) => void;
 }
 
-const PRESET_TYPES: readonly (readonly [PresetTypeFilter, string])[] = [
+const PRESET_TYPES: readonly (readonly [VocabPresetType, string])[] = [
   ["all", "All"],
   ["saved", "Saved"],
   ["cross", "Cross-Context"],
-  ["local", "Context-Local"],
+  ["domain", "Context-Local"],
 ];
 
 function formatPackageStatus(matchedCount: number, total: number, isFull: boolean): string | null {
@@ -74,7 +82,7 @@ function matchesPresetSearch(
   return terms.every((term) => hay.includes(term));
 }
 
-function matchesPresetType(preset: VocabPreset, presetType: PresetTypeFilter): boolean {
+function matchesPresetType(preset: VocabPreset, presetType: VocabPresetType): boolean {
   if (presetType === "all") return true;
   if (presetType === "saved") return Boolean(preset.isCustom);
   if (presetType === "cross") return !preset.isCustom && preset.domainSlug === null;
@@ -192,8 +200,12 @@ export function VocabPackagesView(props: VocabPackagesViewProps) {
     domainBySlug,
     allPresets,
     domainFilter,
+    presetSearch,
+    presetType,
     selectedVocabSet,
     onDomainFilterChange,
+    onPresetSearchChange,
+    onPresetTypeChange,
     onSelectPackage,
     onAddPackage,
     onAttachPackage,
@@ -201,8 +213,6 @@ export function VocabPackagesView(props: VocabPackagesViewProps) {
     onInspect,
   } = props;
 
-  const [presetSearch, setPresetSearch] = useState("");
-  const [presetType, setPresetType] = useState<PresetTypeFilter>("all");
   const familyGroups = useMemo(() => groupDomainsByFamily(domains), [domains]);
 
   const filteredPresets = useMemo(() => {
@@ -231,8 +241,8 @@ export function VocabPackagesView(props: VocabPackagesViewProps) {
   }, [filteredPresets]);
 
   function resetFilters() {
-    setPresetSearch("");
-    setPresetType("all");
+    onPresetSearchChange("");
+    onPresetTypeChange("all");
     onDomainFilterChange("all");
   }
 
@@ -255,7 +265,7 @@ export function VocabPackagesView(props: VocabPackagesViewProps) {
               className="input"
               placeholder="Search single-session presets by title, purpose, or slice…"
               value={presetSearch}
-              onChange={(e) => setPresetSearch(e.target.value)}
+              onChange={(e) => onPresetSearchChange(e.target.value)}
             />
             <span className="search-kbd hide-mobile">/</span>
           </div>
@@ -287,7 +297,7 @@ export function VocabPackagesView(props: VocabPackagesViewProps) {
                 key={typeKey}
                 type="button"
                 aria-pressed={presetType === typeKey}
-                onClick={() => setPresetType(typeKey)}
+                onClick={() => onPresetTypeChange(typeKey)}
               >
                 {label}
               </button>

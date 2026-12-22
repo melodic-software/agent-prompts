@@ -169,6 +169,8 @@ export function useAppState(manifest: Manifest) {
     [toast.showToast],
   );
 
+  const openPicker = useCallback(() => setPickerOpen(true), []);
+
   useAppShortcuts({
     manifest,
     selectedItem,
@@ -178,7 +180,7 @@ export function useAppState(manifest: Manifest) {
     paramValues,
     attachedVocabs,
     copyText,
-    onOpenPicker: () => setPickerOpen(true),
+    onOpenPicker: openPicker,
   });
 
   const clearPendingHash = useCallback(() => setPendingHash(null), []);

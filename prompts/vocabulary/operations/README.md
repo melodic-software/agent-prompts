@@ -8,8 +8,8 @@ Cloud infrastructure provisioning, progressive release delivery, site reliabilit
 
 | Title | File | Scope | Related | When to Load |
 | :--- | :--- | :--- | :--- | :--- |
-| Infrastructure | [infrastructure.md](infrastructure.md) | Backend, Distributed | `reliability`, `observability`, `networking`, `release-engineering` | IaC, containers, scheduling, networking fabrics, capacity planning, and cloud cost efficiency |
-| Release Engineering | [release-engineering.md](release-engineering.md) | Universal, Backend | `continuous-integration`, `reliability`, `infrastructure`, `observability` | Progressive delivery, versioning, artifacts, provenance, deprecation, migrations, and safe rollbacks |
+| Infrastructure | [infrastructure.md](infrastructure.md) | Backend, Distributed | `reliability`, `observability`, `networking`, `release-engineering` | IaC, containers, runtime hygiene, autoscaling, multi-tenancy, capacity planning, and FinOps |
+| Release Engineering | [release-engineering.md](release-engineering.md) | Universal, Backend | `continuous-integration`, `reliability`, `infrastructure`, `observability` | Progressive delivery, versioning, artifacts, deprecation, migrations, and safe rollbacks |
 
 ### Site Reliability
 

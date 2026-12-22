@@ -6,6 +6,7 @@ import type {
   VocabDoc,
   VocabDomain,
   VocabInspectContext,
+  VocabViewMode,
 } from "../domain/types.ts";
 import {
   estimateVocabTokens,
@@ -26,6 +27,8 @@ interface VocabInspectorProps {
   readonly vocabBySlug: ReadonlyMap<string, VocabDoc>;
   readonly domainBySlug: ReadonlyMap<string, VocabDomain>;
   readonly inspectContext: VocabInspectContext | null;
+  readonly vocabMode: VocabViewMode;
+  readonly activeDomain: VocabDomain | null;
   readonly selectedVocabSet: ReadonlySet<string>;
   readonly relatedGraph: ReadonlyMap<string, ReadonlySet<string>>;
   readonly renderView: RenderView;
@@ -136,6 +139,8 @@ export function VocabInspector(props: VocabInspectorProps) {
     vocabBySlug,
     domainBySlug,
     inspectContext,
+    vocabMode,
+    activeDomain,
     selectedVocabSet,
     relatedGraph,
     renderView,
@@ -171,8 +176,10 @@ export function VocabInspector(props: VocabInspectorProps) {
         allVocabs,
         vocabBySlug,
         inspectContext,
+        vocabMode,
+        activeDomain,
       }),
-    [doc, domain, allVocabs, vocabBySlug, inspectContext],
+    [doc, domain, allVocabs, vocabBySlug, inspectContext, vocabMode, activeDomain],
   );
 
   const { prevDoc, nextDoc, backLabel } = navState;
@@ -354,9 +361,7 @@ export function VocabInspector(props: VocabInspectorProps) {
             items={sameDomain}
             domainBySlug={domainBySlug}
             selectedVocabSet={selectedVocabSet}
-            onInspect={(slug) =>
-              onInspect(slug, inspectContext?.slugs.includes(slug) ? inspectContext : null)
-            }
+            onInspect={(slug) => onInspect(slug, inspectContext)}
             onToggleSelect={onToggleSelect}
           />
 
@@ -367,9 +372,7 @@ export function VocabInspector(props: VocabInspectorProps) {
             items={crossDomain}
             domainBySlug={domainBySlug}
             selectedVocabSet={selectedVocabSet}
-            onInspect={(slug) =>
-              onInspect(slug, inspectContext?.slugs.includes(slug) ? inspectContext : null)
-            }
+            onInspect={(slug) => onInspect(slug, inspectContext)}
             onToggleSelect={onToggleSelect}
           />
         </aside>

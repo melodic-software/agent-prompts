@@ -490,52 +490,25 @@ function parseVocabSectionLines(readmeContent, targetSection) {
   return lines;
 }
 
-const LEGACY_FAMILY_BY_DOMAIN = {
-  product: "Product Experience",
-  ux: "Product Experience",
-  design: "Product Experience",
-  architecture: "Software Craft",
-  engineering: "Software Craft",
-  quality: "Software Craft",
-  ai: "Software Craft",
-  data: "Platform Infrastructure",
-  systems: "Platform Infrastructure",
-  operations: "Platform Infrastructure",
-  security: "Platform Infrastructure",
-  graphics: "Creative Media",
-  video: "Creative Media",
-  audio: "Creative Media",
-  games: "Creative Media",
-  "game-mechanics": "Creative Media",
-};
-
 function parseRootDomainRow(line) {
   if (!line.startsWith("|") || line.startsWith("| :---") || line.startsWith("| Domain")) {
     return null;
   }
   const cols = splitMarkdownRow(line);
   const fiveColLink = /\[([^\]]+)\]\(([a-z0-9-]+)\/README\.md\)/.exec(cols[2] ?? "");
-  if (cols.length >= 5 && fiveColLink?.[2]) {
-    const slug = fiveColLink[2];
-    const family = (cols[1] ?? "").trim() || LEGACY_FAMILY_BY_DOMAIN[slug] || "Software Craft";
-    return {
-      slug,
-      title: (cols[0] ?? slug).trim(),
-      family,
-      familySlug: slugifyId(family),
-      summary: (cols[4] ?? "").trim(),
-    };
+  const family = (cols[1] ?? "").trim();
+  if (cols.length !== 5 || !family || !fiveColLink?.[2]) {
+    throw new Error(
+      `Invalid root ## Domains row (expected 5 columns with non-empty Family): ${line}`,
+    );
   }
-  const fourColLink = /\[([^\]]+)\]\(([a-z0-9-]+)\/README\.md\)/.exec(cols[1] ?? "");
-  if (!fourColLink?.[2]) return null;
-  const slug = fourColLink[2];
-  const family = LEGACY_FAMILY_BY_DOMAIN[slug] || "Software Craft";
+  const slug = fiveColLink[2];
   return {
     slug,
     title: (cols[0] ?? slug).trim(),
     family,
     familySlug: slugifyId(family),
-    summary: (cols[3] ?? "").trim(),
+    summary: (cols[4] ?? "").trim(),
   };
 }
 

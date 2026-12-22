@@ -55,7 +55,7 @@
 - Morton / Z-order space-filling curves for spatial locality
 - Floating-point precision loss and catastrophic cancellation
 - Reversed-Z NDC depth precision (floating-point far-plane distribution)
-- Halton and Sobol low-discrepancy quasi-random sequences
+- Low-discrepancy quasi-random sampling (Halton/Sobol) for even spawn and loot distribution
 - Relative vs. absolute epsilon tolerances for geometry predicates
 - Robust orientation predicates and degenerate-triangle guards
 - Denormal, NaN, and infinity sanitization barriers

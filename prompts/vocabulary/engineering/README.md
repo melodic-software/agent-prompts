@@ -25,6 +25,6 @@ Code craftsmanship, defect-focused review, developer interfaces across APIs/SDKs
 
 | Title | File | Scope | Related | When to Load |
 | :--- | :--- | :--- | :--- | :--- |
-| Continuous Integration | [continuous-integration.md](continuous-integration.md) | Universal | `release-engineering`, `testing`, `static-analysis`, `infrastructure` | Build pipelines, caching, affected-only runs, flake management, and hermetic execution |
+| Continuous Integration | [continuous-integration.md](continuous-integration.md) | Universal | `release-engineering`, `testing`, `static-analysis`, `security` | Build pipelines, caching, affected-only runs, flake management, and hermetic execution |
 | Programming Languages | [programming-languages.md](programming-languages.md) | Universal | `compilers`, `formal-methods`, `static-analysis`, `sdk-design` | Type systems, algebraic effects, ownership/linearity, inference, and formal semantics |
 | Compilers | [compilers.md](compilers.md) | Universal | `programming-languages`, `runtime-performance`, `static-analysis`, `formal-methods` | Parsing, IRs, SSA, optimization passes, register allocation, code generation, and JITs |

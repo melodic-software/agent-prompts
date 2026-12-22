@@ -5,6 +5,7 @@
 - Footsies and mid-range spacing control
 - Pokes, counter-pokes, and low-profile sweeps
 - Spacing traps and whiff-baiting micro-walks
+- Whiff punishes on extended recovery frames
 - Projectile zoning and fireball traps
 - Anti-air normals and air-to-air intercepts
 - Corner carry and corner-pressure advantage
@@ -16,6 +17,7 @@
 - Platform-fighter stage control and blast zones
 - Percent-based knockback scaling and stock ring-outs
 - Off-stage recovery routes and meteor-spike knockouts
+- Edge-guarding and ledge-trap pressure
 - Legal stage geometry and platform height dynamics
 
 ## Offense, Mixups, and Pressure
@@ -50,6 +52,7 @@
 - Pushblock and guard-push spacing tools
 - Combo-breaker and burst-escape resources
 - Air-teching, wake-up rolls, and neutral get-up
+- Directional influence (DI) and knockback-trajectory survival
 
 ## Meter Economy and Character Archetypes
 

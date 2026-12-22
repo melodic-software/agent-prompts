@@ -23,6 +23,7 @@
 - Rectangular UV island straightening for clean mip-aligned packing
 - UV shell dilation and mip-safe gutter pixel padding
 - Mirrored and overlapping UV stacking (+1 UV tile offset during baking)
+- UDIM multi-tile UV layouts
 - Dedicated non-overlapping UV2 lightmap layout and chart spacing
 - Modular trim sheets (shared architectural moldings, panels, and edges)
 - Snap-grid modular environment kits (shared wall, floor, and corner metrics)
@@ -30,6 +31,7 @@
 - Compact color-palette UV strip sampling for low-memory stylized props
 - UV island orientation consistency for anisotropic and directional wear
 - Packing density prioritization (hero focal areas over hidden undersides)
+- Texel density targets and cross-asset consistency
 
 ## High-to-Low Map Baking
 
