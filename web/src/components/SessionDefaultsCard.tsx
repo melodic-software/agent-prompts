@@ -1,5 +1,3 @@
-import { useState } from "react";
-
 import type {
   ContextLoading,
   DeliveryMode,
@@ -9,7 +7,6 @@ import type {
   PromptItem,
   SessionOverrides,
 } from "../domain/types.ts";
-import { loadSessionDefaultsOpen, saveSessionDefaultsOpen } from "../state/storage.ts";
 import { Icon } from "./Icons.tsx";
 
 interface SessionDefaultsCardProps {
@@ -17,6 +14,8 @@ interface SessionDefaultsCardProps {
   readonly item: PromptItem;
   readonly activeProfile: Profile;
   readonly effective: EffectiveSettings;
+  readonly open: boolean;
+  readonly onToggleOpen: () => void;
   readonly onPatchSession: (patch: Partial<SessionOverrides>) => void;
   readonly onResetSession: () => void;
   readonly onSaveSessionToProfile: () => void;
@@ -28,19 +27,14 @@ export function SessionDefaultsCard(props: SessionDefaultsCardProps) {
     item,
     activeProfile,
     effective,
+    open,
+    onToggleOpen,
     onPatchSession,
     onResetSession,
     onSaveSessionToProfile,
   } = props;
 
-  const [open, setOpen] = useState<boolean>(() => loadSessionDefaultsOpen());
   const adapterSlugs = Object.keys(manifest.adapters);
-
-  function toggleOpen() {
-    const next = !open;
-    setOpen(next);
-    saveSessionDefaultsOpen(next);
-  }
 
   const summaryParts = [
     effective.wrapperOn ? "Universal rules" : "No wrapper",
@@ -59,7 +53,7 @@ export function SessionDefaultsCard(props: SessionDefaultsCardProps) {
         className="collapse-trigger"
         aria-expanded={open}
         aria-controls="sessionOptsRegion"
-        onClick={toggleOpen}
+        onClick={onToggleOpen}
       >
         <span className="collapse-summary">
           <strong>Session defaults</strong>

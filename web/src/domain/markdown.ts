@@ -74,6 +74,11 @@ export function buildDocsByPath(
       path: manifest.vocabularyIndex.path,
     });
   }
+  map.set("prompts/vocabulary/flows.md", {
+    tab: "vocabulary",
+    id: "__flows__",
+    path: "prompts/vocabulary/flows.md",
+  });
   for (const domain of manifest.vocabDomains ?? []) {
     map.set(domain.path, {
       tab: "vocabulary",

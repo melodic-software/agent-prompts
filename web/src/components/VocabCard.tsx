@@ -1,5 +1,5 @@
 import type { VocabDoc } from "../domain/types.ts";
-import { estimateVocabTokens, getVocabDomainKey } from "../domain/vocabulary.ts";
+import { estimateVocabTokens, getVocabFamilyKey } from "../domain/vocabulary.ts";
 
 interface VocabCardProps {
   readonly doc: VocabDoc;
@@ -14,7 +14,7 @@ interface VocabCardProps {
 export function VocabCard(props: VocabCardProps) {
   const { doc, selected, showDomainBadge, relatedDocs, onToggleSelect, onInspect, onCopySingle } =
     props;
-  const domainKey = getVocabDomainKey(doc);
+  const familyKey = getVocabFamilyKey(doc);
   const preview = doc.previewTerms.slice(0, 4);
   const remainingTerms = Math.max(0, doc.termCount - preview.length);
   const estTokens = estimateVocabTokens([doc]);
@@ -23,7 +23,7 @@ export function VocabCard(props: VocabCardProps) {
   return (
     <article
       className={`vocab-card ${selected ? "selected" : ""}`}
-      data-domain={domainKey}
+      data-family={familyKey}
       data-testid={`vocab-card-${doc.slug}`}
     >
       <div className="vocab-card-head">
@@ -79,7 +79,7 @@ export function VocabCard(props: VocabCardProps) {
               key={rel.slug}
               type="button"
               className="rel-link"
-              data-domain={getVocabDomainKey(rel)}
+              data-family={getVocabFamilyKey(rel)}
               title={`Open ${rel.title} (${rel.domain})`}
               onClick={() => onInspect(rel.slug)}
             >
@@ -120,13 +120,13 @@ interface VocabCompactRowProps {
 
 export function VocabCompactRow(props: VocabCompactRowProps) {
   const { doc, selected, onToggleSelect, onInspect, onCopySingle } = props;
-  const domainKey = getVocabDomainKey(doc);
+  const familyKey = getVocabFamilyKey(doc);
   const previewText = doc.previewTerms.slice(0, 3).join(" · ") || doc.summary;
 
   return (
     <div
       className={`vocab-compact-row ${selected ? "selected" : ""}`}
-      data-domain={domainKey}
+      data-family={familyKey}
       data-testid={`vocab-row-${doc.slug}`}
     >
       <button

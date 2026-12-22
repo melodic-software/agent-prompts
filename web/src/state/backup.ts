@@ -138,6 +138,7 @@ export function buildLocalVocabDoc(payload: {
       path: "",
       domainSlug: "local",
       domain: cluster,
+      familySlug: "local",
       cluster,
       subGroup: "Local",
       tierOrder: 99,

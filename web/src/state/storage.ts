@@ -1,6 +1,10 @@
 import { createDefaultUniversalProfile } from "../domain/sources.ts";
 import type { PersistedState, Profile, ThemeMode, VocabDoc, VocabPreset } from "../domain/types.ts";
-import { extractPreviewTerms, extractVocabMetadata } from "../domain/vocabulary.ts";
+import {
+  extractPreviewTerms,
+  extractVocabMetadata,
+  migrateVocabSlugs,
+} from "../domain/vocabulary.ts";
 
 const STATE_KEY = "agent_prompts_state_v1";
 const PREFS_KEY = "agent_prompts_prefs_v1";
@@ -12,12 +16,13 @@ interface PersistedPrefs {
 
 export function normalizeProfile(raw: Partial<Profile>, fallback?: Profile): Profile {
   const base = fallback ?? createDefaultUniversalProfile();
+  const rawVocabs = Array.isArray(raw.defaultVocabs)
+    ? raw.defaultVocabs.filter((v): v is string => typeof v === "string" && v.length > 0)
+    : [...(base.defaultVocabs ?? [])];
   return {
     ...base,
     ...raw,
-    defaultVocabs: Array.isArray(raw.defaultVocabs)
-      ? raw.defaultVocabs.filter((v): v is string => typeof v === "string" && v.length > 0)
-      : [...(base.defaultVocabs ?? [])],
+    defaultVocabs: migrateVocabSlugs(rawVocabs),
   };
 }
 
@@ -52,6 +57,7 @@ export function normalizeLocalVocab(raw: Partial<VocabDoc>): VocabDoc {
     path: stringOrEmpty(raw.path),
     domainSlug: nonEmptyString(raw.domainSlug, "local"),
     domain: nonEmptyString(raw.domain, cluster),
+    familySlug: "local",
     cluster,
     subGroup: nonEmptyString(raw.subGroup, "Local"),
     tierOrder: numberOr(raw.tierOrder, 99),
@@ -69,11 +75,15 @@ export function normalizeLocalVocab(raw: Partial<VocabDoc>): VocabDoc {
   };
 }
 
-export function normalizeCustomPreset(raw: Partial<VocabPreset>): VocabPreset {
-  const name = typeof raw.name === "string" && raw.name ? raw.name : "Custom package";
-  const slugs = Array.isArray(raw.slugs)
+export function normalizeCustomPreset(
+  raw: Partial<VocabPreset>,
+  validSlugs?: ReadonlySet<string>,
+): VocabPreset {
+  const name = typeof raw.name === "string" && raw.name ? raw.name : "Custom preset";
+  const rawSlugs = Array.isArray(raw.slugs)
     ? raw.slugs.filter((s): s is string => typeof s === "string" && s.length > 0)
     : [];
+  const slugs = migrateVocabSlugs(rawSlugs, validSlugs);
   return {
     id: typeof raw.id === "string" && raw.id ? raw.id : `custom-${name.toLowerCase()}`,
     name,

@@ -1,10 +1,6 @@
 import { useCallback, useEffect, useMemo, useState } from "react";
 
-import {
-  buildAssembledPrompt,
-  EMPTY_SESSION_OVERRIDES,
-  resolveEffectiveSettings,
-} from "../domain/assemble.ts";
+import { EMPTY_SESSION_OVERRIDES, resolveEffectiveSettings } from "../domain/assemble.ts";
 import { buildDocsByPath } from "../domain/markdown.ts";
 import { createGeneralSessionItem } from "../domain/sources.ts";
 import type {
@@ -25,22 +21,16 @@ import {
   applyDocumentTheme,
   copyToClipboard,
   loadPersistedState,
+  loadSessionDefaultsOpen,
   loadThemeMode,
   savePersistedState,
+  saveSessionDefaultsOpen,
   saveThemeMode,
 } from "./storage.ts";
+import { useAppShortcuts } from "./useAppShortcuts.ts";
 import { useProfilesState } from "./useProfilesState.ts";
 import { useToast } from "./useToast.ts";
 import { useVocabularyState } from "./useVocabularyState.ts";
-
-const FIELD_TAGS = new Set(["INPUT", "TEXTAREA", "SELECT"]);
-const SEARCH_INPUT_IDS = [
-  "catalogSearch",
-  "railSearch",
-  "rulesSearch",
-  "vocabSearch",
-  "guidesSearch",
-];
 
 export interface PendingDocHash {
   readonly tab: ActiveTab;
@@ -54,6 +44,9 @@ export function useAppState(manifest: Manifest) {
   const toast = useToast();
 
   const [themeMode, setThemeMode] = useState<ThemeMode>(() => loadThemeMode());
+  const [sessionDefaultsOpen, setSessionDefaultsOpen] = useState<boolean>(() =>
+    loadSessionDefaultsOpen(),
+  );
   const [nav, setNav] = useState<ActiveTab>("prompts");
   const [view, setView] = useState<"catalog" | "composer">("catalog");
   const [railOpen, setRailOpen] = useState(false);
@@ -176,52 +169,17 @@ export function useAppState(manifest: Manifest) {
     [toast.showToast],
   );
 
-  useEffect(() => {
-    function onKeyDown(event: KeyboardEvent) {
-      const mod = event.metaKey || event.ctrlKey;
-      const key = event.key.toLowerCase();
-      if (mod && event.shiftKey && key === "c") {
-        event.preventDefault();
-        const { text } = buildAssembledPrompt({
-          manifest,
-          item: selectedItem,
-          profile: profiles.activeProfile,
-          overridesOn: profiles.overridesOn,
-          sessionOverrides,
-          paramValues,
-          vocabDocs: attachedVocabs,
-        });
-        void copyText(text, `Copied "${selectedItem.title}"`);
-        return;
-      }
-      if (mod && key === "k") {
-        event.preventDefault();
-        setPickerOpen(true);
-        return;
-      }
-      if (
-        event.key === "/" &&
-        !FIELD_TAGS.has(document.activeElement?.tagName ?? "") &&
-        !document.querySelector("dialog[open]")
-      ) {
-        event.preventDefault();
-        SEARCH_INPUT_IDS.map((id) => document.getElementById(id))
-          .find(Boolean)
-          ?.focus();
-      }
-    }
-    window.addEventListener("keydown", onKeyDown);
-    return () => window.removeEventListener("keydown", onKeyDown);
-  }, [
+  useAppShortcuts({
     manifest,
     selectedItem,
-    profiles.activeProfile,
-    profiles.overridesOn,
+    activeProfile: profiles.activeProfile,
+    overridesOn: profiles.overridesOn,
     sessionOverrides,
     paramValues,
     attachedVocabs,
     copyText,
-  ]);
+    onOpenPicker: () => setPickerOpen(true),
+  });
 
   const clearPendingHash = useCallback(() => setPendingHash(null), []);
 
@@ -229,7 +187,7 @@ export function useAppState(manifest: Manifest) {
     (tab: ActiveTab, id: string, hash?: string) => {
       setNav(tab);
       if (tab === "rules") setSelectedRuleId(id);
-      else if (tab === "vocabulary") vocab.openVocabDoc(id);
+      else if (tab === "vocabulary") vocab.openVocabDoc(id, hash);
       else if (tab === "guides") setActiveGuideId(id);
       else if (tab === "prompts") {
         setSelectedSlug(id);
@@ -380,6 +338,13 @@ export function useAppState(manifest: Manifest) {
     toast,
     themeMode,
     setThemeMode,
+    sessionDefaultsOpen,
+    toggleSessionDefaultsOpen: () =>
+      setSessionDefaultsOpen((prev) => {
+        const next = !prev;
+        saveSessionDefaultsOpen(next);
+        return next;
+      }),
     nav,
     setNav,
     view,

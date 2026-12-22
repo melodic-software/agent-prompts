@@ -439,15 +439,38 @@ function slugifyId(value) {
     .replace(/(^-|-$)/g, "");
 }
 
-function parseVocabPresetRow(line, domainSlug) {
+function extractSlugsFromCell(cell) {
+  const slugs = [];
+  const seen = new Set();
+  const tokenRe = /\[[^\]]+\]\((?:[a-z0-9-]+\/)?([a-z0-9-]+)\.md\)|`([a-z0-9-]+)`/g;
+  for (const match of (cell ?? "").matchAll(tokenRe)) {
+    const slug = match[1] ?? match[2];
+    if (slug && !seen.has(slug)) {
+      seen.add(slug);
+      slugs.push(slug);
+    }
+  }
+  return slugs;
+}
+
+function extractLinkedSliceRefs(cell) {
+  const refs = [];
+  const linkRe = /\[[^\]]+\]\(([a-z0-9-]+)\/([a-z0-9-]+)\.md\)/g;
+  for (const match of (cell ?? "").matchAll(linkRe)) {
+    if (match[1] && match[2]) {
+      refs.push({ domainSlug: match[1], slug: match[2] });
+    }
+  }
+  return refs;
+}
+
+export function parseVocabPresetRow(line, domainSlug) {
   if (!line.startsWith("|") || line.startsWith("| :---") || line.startsWith("| Preset")) {
     return null;
   }
   const cols = splitMarkdownRow(line);
   const name = (cols[0] ?? "").trim();
-  const slugs = Array.from((cols[1] ?? "").matchAll(/`([a-z0-9-]+)`/g))
-    .map((m) => m[1])
-    .filter(Boolean);
+  const slugs = extractSlugsFromCell(cols[1] ?? "");
   const summary = (cols[2] ?? "").trim();
   if (!name || slugs.length === 0) return null;
   return { id: slugifyId(name), name, summary, slugs, domainSlug };
@@ -467,21 +490,56 @@ function parseVocabSectionLines(readmeContent, targetSection) {
   return lines;
 }
 
+const LEGACY_FAMILY_BY_DOMAIN = {
+  product: "Product Experience",
+  ux: "Product Experience",
+  design: "Product Experience",
+  architecture: "Software Craft",
+  engineering: "Software Craft",
+  quality: "Software Craft",
+  ai: "Software Craft",
+  data: "Platform Infrastructure",
+  systems: "Platform Infrastructure",
+  operations: "Platform Infrastructure",
+  security: "Platform Infrastructure",
+  graphics: "Creative Media",
+  video: "Creative Media",
+  audio: "Creative Media",
+  games: "Creative Media",
+  "game-mechanics": "Creative Media",
+};
+
 function parseRootDomainRow(line) {
   if (!line.startsWith("|") || line.startsWith("| :---") || line.startsWith("| Domain")) {
     return null;
   }
   const cols = splitMarkdownRow(line);
-  const linkMatch = /\[([^\]]+)\]\(([a-z0-9-]+)\/README\.md\)/.exec(cols[1] ?? "");
-  if (!linkMatch?.[2]) return null;
+  const fiveColLink = /\[([^\]]+)\]\(([a-z0-9-]+)\/README\.md\)/.exec(cols[2] ?? "");
+  if (cols.length >= 5 && fiveColLink?.[2]) {
+    const slug = fiveColLink[2];
+    const family = (cols[1] ?? "").trim() || LEGACY_FAMILY_BY_DOMAIN[slug] || "Software Craft";
+    return {
+      slug,
+      title: (cols[0] ?? slug).trim(),
+      family,
+      familySlug: slugifyId(family),
+      summary: (cols[4] ?? "").trim(),
+    };
+  }
+  const fourColLink = /\[([^\]]+)\]\(([a-z0-9-]+)\/README\.md\)/.exec(cols[1] ?? "");
+  if (!fourColLink?.[2]) return null;
+  const slug = fourColLink[2];
+  const family = LEGACY_FAMILY_BY_DOMAIN[slug] || "Software Craft";
   return {
-    slug: linkMatch[2],
-    title: (cols[0] ?? linkMatch[2]).trim(),
+    slug,
+    title: (cols[0] ?? slug).trim(),
+    family,
+    familySlug: slugifyId(family),
     summary: (cols[3] ?? "").trim(),
   };
 }
 
-function parseRootVocabularyReadme(readmeContent) {
+export function parseRootVocabularyReadme(readmeContent) {
   const domains = parseVocabSectionLines(readmeContent, "Domains")
     .map(parseRootDomainRow)
     .filter(Boolean);
@@ -489,6 +547,127 @@ function parseRootVocabularyReadme(readmeContent) {
     .map((line) => parseVocabPresetRow(line, null))
     .filter(Boolean);
   return { domains, rootPresets };
+}
+
+function parseFlowModifierLine(line) {
+  const match = /^-\s+\*\*Modifier\s+`([^`]+)`\s*\(Stages?\s+([0-9,\s]+)\):?\*\*:?\s*(.+)$/i.exec(
+    line,
+  );
+  if (!match?.[1] || !match[2] || !match[3]) return null;
+  const label = match[1].trim();
+  const stages = match[2]
+    .split(",")
+    .map((token) => Number(token.trim()))
+    .filter((num) => Number.isInteger(num));
+  const slugs = extractSlugsFromCell(match[3]);
+  const linkedRefs = extractLinkedSliceRefs(match[3]);
+  if (!label || stages.length === 0 || slugs.length === 0) return null;
+  return { id: slugifyId(label), label, stages, slugs, linkedRefs };
+}
+
+function stripWrappingBold(text) {
+  return text
+    .trim()
+    .replace(/^\*\*(.+)\*\*$/, "$1")
+    .trim();
+}
+
+function parseFlowStageRow(line) {
+  if (!line.startsWith("|") || line.startsWith("| :---") || /^\|\s*Stage\b/i.test(line)) {
+    return null;
+  }
+  const cols = splitMarkdownRow(line);
+  if (cols.length < 5) return null;
+  const stageCell = stripWrappingBold(cols[0] ?? "");
+  const stageMatch = /^(?:Stage\s+)?(\d+)[.:)\s-]+(.+)$/i.exec(stageCell);
+  if (!stageMatch?.[1] || !stageMatch[2]) return null;
+  const order = Number(stageMatch[1]);
+  const name = stripWrappingBold(stageMatch[2]);
+  const goal = (cols[1] ?? "").trim();
+  const roles = (cols[2] ?? "")
+    .split(",")
+    .map((r) => r.trim())
+    .filter(Boolean);
+  const slugs = extractSlugsFromCell(cols[3] ?? "");
+  const linkedRefs = extractLinkedSliceRefs(cols[3] ?? "");
+  const exitGate = (cols[4] ?? "").trim();
+  if (!name || slugs.length === 0) return null;
+  return {
+    order,
+    name,
+    isPrevis: order === 1,
+    goal,
+    roles,
+    slugs,
+    exitGate,
+    linkedRefs,
+  };
+}
+
+function finalizeParsedFlow(draft) {
+  if (!draft || draft.stages.length === 0) return null;
+  const sortedStages = [...draft.stages].sort((a, b) => a.order - b.order);
+  return {
+    id: slugifyId(draft.name),
+    name: draft.name,
+    summary: draft.summaryLines.join(" ").trim(),
+    modifiers: draft.modifiers.map(({ id, label, stages, slugs }) => ({
+      id,
+      label,
+      stages,
+      slugs,
+    })),
+    stages: sortedStages.map(({ order, name, isPrevis, goal, roles, slugs, exitGate }) => ({
+      order,
+      name,
+      isPrevis,
+      goal,
+      roles,
+      slugs,
+      exitGate,
+    })),
+    linkedRefs: [
+      ...draft.modifiers.flatMap((m) => m.linkedRefs),
+      ...sortedStages.flatMap((s) => s.linkedRefs),
+    ],
+  };
+}
+
+function applyFlowBodyLine(current, line) {
+  if (line.startsWith("|")) {
+    const stage = parseFlowStageRow(line);
+    if (stage) current.stages.push(stage);
+    return;
+  }
+  if (line.startsWith("- ")) {
+    const mod = parseFlowModifierLine(line);
+    if (mod) current.modifiers.push(mod);
+    return;
+  }
+  if (current.stages.length === 0 && current.modifiers.length === 0) {
+    current.summaryLines.push(line);
+  }
+}
+
+export function parseVocabFlows(flowsContent) {
+  const flows = [];
+  let current = null;
+
+  for (const rawLine of flowsContent.split(/\r?\n/)) {
+    const line = rawLine.trim();
+    if (line.startsWith("## ")) {
+      const done = finalizeParsedFlow(current);
+      if (done) flows.push(done);
+      current = { name: line.slice(3).trim(), summaryLines: [], modifiers: [], stages: [] };
+      continue;
+    }
+    if (!current || !line || line.startsWith("#")) continue;
+    applyFlowBodyLine(current, line);
+  }
+
+  const last = finalizeParsedFlow(current);
+  if (last) flows.push(last);
+  return flows;
 }
 
 function parseDomainEntryRow(line, context) {
@@ -504,9 +683,7 @@ function parseDomainEntryRow(line, context) {
     .split(",")
     .map((s) => s.trim())
     .filter(Boolean);
-  const related = Array.from((cols[3] ?? "").matchAll(/`([a-z0-9-]+)`/g))
-    .map((m) => m[1])
-    .filter(Boolean);
+  const related = extractSlugsFromCell(cols[3] ?? "");
   return {
     title: (cols[0] ?? slug).trim(),
     slug,
@@ -635,6 +812,7 @@ function buildDomainVocabDocs(domainMeta) {
       path: relPath,
       domainSlug: meta.domainSlug,
       domain: meta.domain,
+      familySlug: domainMeta.familySlug,
       cluster: meta.cluster,
       subGroup: meta.subGroup,
       tierOrder: meta.tierOrder,
@@ -655,6 +833,8 @@ function buildDomainVocabDocs(domainMeta) {
   const domain = {
     slug: domainMeta.slug,
     title: parsed.title,
+    family: domainMeta.family,
+    familySlug: domainMeta.familySlug,
     summary: parsed.summary,
     path: readmeRelPath,
     subGroups: parsed.subGroups,
@@ -707,10 +887,69 @@ function validateVocabPresets(vocabPresets, globalSlugSet) {
   }
 }
 
-function validateVocabReferences(vocabularies, vocabPresets) {
+function validateFlowSlugs(flow, slugList, label, globalSlugSet) {
+  for (const slug of slugList) {
+    if (!globalSlugSet.has(slug)) {
+      throw new Error(
+        `Flow "${flow.name}" (${label}) references unknown vocabulary slug "${slug}"`,
+      );
+    }
+  }
+}
+
+function validateFlowLinkedRefs(flow, bySlug) {
+  for (const ref of flow.linkedRefs ?? []) {
+    const target = bySlug.get(ref.slug);
+    if (!target) {
+      throw new Error(`Flow "${flow.name}" links unknown vocabulary slug "${ref.slug}"`);
+    }
+    if (target.domainSlug !== ref.domainSlug) {
+      throw new Error(
+        `Flow "${flow.name}" links "${ref.domainSlug}/${ref.slug}.md" but actual domain is "${target.domainSlug}"`,
+      );
+    }
+  }
+}
+
+function validateSingleFlow(flow, bySlug, globalSlugSet) {
+  for (const stage of flow.stages) {
+    validateFlowSlugs(flow, stage.slugs, `Stage ${stage.order}: ${stage.name}`, globalSlugSet);
+  }
+  for (const mod of flow.modifiers) {
+    validateFlowSlugs(flow, mod.slugs, `Modifier ${mod.label}`, globalSlugSet);
+  }
+  validateFlowLinkedRefs(flow, bySlug);
+}
+
+export function validateVocabFlows(vocabFlows, vocabularies) {
+  const bySlug = new Map(vocabularies.map((v) => [v.slug, v]));
+  const globalSlugSet = new Set(bySlug.keys());
+  const flowIds = new Set();
+
+  for (const flow of vocabFlows) {
+    if (flowIds.has(flow.id)) {
+      throw new Error(`Duplicate vocabulary flow id: "${flow.id}"`);
+    }
+    flowIds.add(flow.id);
+    validateSingleFlow(flow, bySlug, globalSlugSet);
+  }
+}
+
+function validateVocabReferences(vocabularies, vocabPresets, vocabFlows) {
   const globalSlugSet = collectUniqueVocabSlugs(vocabularies);
   validateRelatedSlugs(vocabularies, globalSlugSet);
   validateVocabPresets(vocabPresets, globalSlugSet);
+  validateVocabFlows(vocabFlows, vocabularies);
+}
+
+function stripFlowValidationMeta(vocabFlows) {
+  return vocabFlows.map(({ id, name, summary, modifiers, stages }) => ({
+    id,
+    name,
+    summary,
+    modifiers,
+    stages,
+  }));
 }
 
 function buildVocabData() {
@@ -729,10 +968,21 @@ function buildVocabData() {
     domainPresets.push(...presets);
   }
 
-  const vocabPresets = [...rootPresets, ...domainPresets];
-  validateVocabReferences(vocabularies, vocabPresets);
+  const flowsAbs = path.join(repoDir, "prompts/vocabulary/flows.md");
+  const parsedFlows = fs.existsSync(flowsAbs)
+    ? parseVocabFlows(fs.readFileSync(flowsAbs, "utf8"))
+    : [];
 
-  return { vocabDomains, vocabularies, vocabPresets, vocabularyIndex };
+  const vocabPresets = [...rootPresets, ...domainPresets];
+  validateVocabReferences(vocabularies, vocabPresets, parsedFlows);
+
+  return {
+    vocabDomains,
+    vocabularies,
+    vocabPresets,
+    vocabFlows: stripFlowValidationMeta(parsedFlows),
+    vocabularyIndex,
+  };
 }
 
 function buildGuides() {
@@ -814,7 +1064,8 @@ function buildManifest() {
     .sort((a, b) => a.localeCompare(b));
 
   const rulesDocs = buildRulesDocs(adapterFiles);
-  const { vocabDomains, vocabularies, vocabPresets, vocabularyIndex } = buildVocabData();
+  const { vocabDomains, vocabularies, vocabPresets, vocabFlows, vocabularyIndex } =
+    buildVocabData();
   const guides = buildGuides();
   const manifest = {
     repo: repoSlug,
@@ -828,6 +1079,7 @@ function buildManifest() {
     vocabDomains,
     vocabularies,
     vocabPresets,
+    vocabFlows,
     vocabularyIndex,
     guides,
   };
@@ -835,8 +1087,13 @@ function buildManifest() {
   fs.mkdirSync(outDir, { recursive: true });
   fs.writeFileSync(outFile, `${JSON.stringify(manifest, null, 2)}\n`, "utf8");
   process.stdout.write(
-    `manifest: repo=${repoSlug} head=${headSha} prompts=${prompts.length} adapters=${adapterFiles.length} rules=${rulesDocs.length} domains=${vocabDomains.length} vocabs=${vocabularies.length} presets=${vocabPresets.length} guides=${guides.length}\n`,
+    `manifest: repo=${repoSlug} head=${headSha} prompts=${prompts.length} adapters=${adapterFiles.length} rules=${rulesDocs.length} domains=${vocabDomains.length} vocabs=${vocabularies.length} presets=${vocabPresets.length} flows=${vocabFlows.length} guides=${guides.length}\n`,
   );
 }
 
-buildManifest();
+const isDirectRun =
+  Boolean(process.argv[1]) && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url);
+
+if (isDirectRun) {
+  buildManifest();
+}

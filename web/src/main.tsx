@@ -8,6 +8,7 @@ import "./styles/markdown.css";
 import "./styles/vocabulary.css";
 import "./styles/vocab-cards.css";
 import "./styles/vocab-panels.css";
+import "./styles/vocab-flows.css";
 
 import { App } from "./App.tsx";
 

@@ -11,6 +11,7 @@ import type {
   VocabDensity,
   VocabDoc,
   VocabDomain,
+  VocabInspectContext,
   VocabPreset,
   VocabSortMode,
   VocabViewMode,
@@ -21,6 +22,7 @@ import {
   buildVocabDiagnosticPrompt,
   buildVocabTermSnippet,
   getSelectionSuggestions,
+  presetMatchesDomain,
 } from "../domain/vocabulary.ts";
 import type { PendingDocHash } from "../state/useAppState.ts";
 import { useMarkdownNavigation } from "./MarkdownContent.tsx";
@@ -36,10 +38,14 @@ export interface VocabularyViewProps {
   readonly selectedVocabSet: ReadonlySet<string>;
   readonly selectedVocabs: readonly VocabDoc[];
   readonly vocabMode: VocabViewMode;
+  readonly activeFlowId: string;
+  readonly activeFlowModifiers: ReadonlySet<string>;
   readonly activeDomainSlug: string | null;
   readonly allDomainFilter: string;
+  readonly presetDomainFilter: string;
   readonly activeSubGroup: string;
   readonly inspectingVocabId: string | null;
+  readonly inspectContext: VocabInspectContext | null;
   readonly search: string;
   readonly scope: string;
   readonly sort: VocabSortMode;
@@ -53,10 +59,14 @@ export interface VocabularyViewProps {
   readonly pendingHash: PendingDocHash | null;
   readonly onConsumeHash: () => void;
   readonly onModeChange: (mode: VocabViewMode) => void;
+  readonly onSelectFlow: (flowId: string) => void;
+  readonly onToggleFlowModifier: (modifierId: string) => void;
   readonly onDrillDomain: (slug: string, subGroup?: string) => void;
   readonly onAllDomainFilterChange: (slug: string) => void;
+  readonly onPresetDomainFilterChange: (slug: string) => void;
+  readonly onOpenPresetsForDomain: (slug: string) => void;
   readonly onSubGroupChange: (subGroup: string) => void;
-  readonly onInspectVocab: (slug: string | null) => void;
+  readonly onInspectVocab: (slug: string | null, context?: VocabInspectContext | null) => void;
   readonly onSearchChange: (value: string) => void;
   readonly onScopeChange: (scope: string) => void;
   readonly onSortChange: (sort: VocabSortMode) => void;
@@ -94,9 +104,11 @@ function buildCopyOutput(docs: readonly VocabDoc[], mode: VocabCopyMode, rawBase
 function resolveCurrentVocabDocId(
   inspectingDoc: VocabDoc | null,
   activeDomain: VocabDomain | null,
+  vocabMode: VocabViewMode,
 ): string {
   if (inspectingDoc) return inspectingDoc.slug;
   if (activeDomain) return `domain:${activeDomain.slug}`;
+  if (vocabMode === "flows") return "__flows__";
   return "__index__";
 }
 
@@ -115,6 +127,7 @@ export function VocabularyView(props: VocabularyViewProps) {
     };
   }, []);
 
+  const vocabBySlug = useMemo(() => new Map(allVocabs.map((d) => [d.slug, d])), [allVocabs]);
   const relatedGraph = useMemo(() => buildRelatedGraph(allVocabs), [allVocabs]);
   const domainOrder = useMemo(
     () => new Map(manifest.vocabDomains.map((d, idx) => [d.slug, idx])),
@@ -128,24 +141,24 @@ export function VocabularyView(props: VocabularyViewProps) {
   const inspectingDoc = useMemo(() => {
     if (!props.inspectingVocabId) return null;
     return (
-      allVocabs.find(
-        (v) => v.slug === props.inspectingVocabId || v.id === props.inspectingVocabId,
-      ) ?? null
+      vocabBySlug.get(props.inspectingVocabId) ??
+      allVocabs.find((v) => v.id === props.inspectingVocabId) ??
+      null
     );
-  }, [allVocabs, props.inspectingVocabId]);
+  }, [allVocabs, vocabBySlug, props.inspectingVocabId]);
 
   const activeDomain = props.activeDomainSlug
     ? (domainBySlug.get(props.activeDomainSlug) ?? null)
     : null;
 
   const suggestions = useMemo(
-    () => getSelectionSuggestions(selectedVocabSet, allVocabs, relatedGraph, 6),
-    [selectedVocabSet, allVocabs, relatedGraph],
+    () => getSelectionSuggestions(selectedVocabSet, allVocabs, relatedGraph, 6, vocabBySlug),
+    [selectedVocabSet, allVocabs, relatedGraph, vocabBySlug],
   );
 
   const rawBase = rawBaseUrl(manifest, props.refPin);
   const blobBase = githubBlobUrl(manifest, props.refPin, "").replace(/\/$/, "");
-  const currentDocId = resolveCurrentVocabDocId(inspectingDoc, activeDomain);
+  const currentDocId = resolveCurrentVocabDocId(inspectingDoc, activeDomain, props.vocabMode);
 
   useMarkdownNavigation({
     containerRef,
@@ -162,8 +175,8 @@ export function VocabularyView(props: VocabularyViewProps) {
     copyTimerRef.current = window.setTimeout(() => setCopiedAction(false), 1500);
   }
 
-  function handleInspect(slug: string) {
-    props.onInspectVocab(slug);
+  function handleInspect(slug: string, context?: VocabInspectContext | null) {
+    props.onInspectVocab(slug, context);
     window.scrollTo({ top: 0, behavior: "smooth" });
   }
 
@@ -189,14 +202,19 @@ export function VocabularyView(props: VocabularyViewProps) {
     void props.onCopyText(text, msg).then(triggerCopiedFeedback);
   }
 
+  function handleCopyStageBrief(text: string, label: string) {
+    void props.onCopyText(text, `Copied brief for ${label}`);
+  }
+
   function openCurator(mode: "recommend" | "import", domainSlug?: string | null) {
     setCuratorDomainSlug(domainSlug ?? props.activeDomainSlug ?? null);
     setCuratorMode(mode);
   }
 
-  const domainPresetCount = activeDomain
-    ? allPresets.filter((p) => p.domainSlug === activeDomain.slug).length
-    : 0;
+  const domainPresetCount = useMemo(() => {
+    if (!activeDomain) return 0;
+    return allPresets.filter((p) => presetMatchesDomain(p, activeDomain.slug, vocabBySlug)).length;
+  }, [activeDomain, allPresets, vocabBySlug]);
 
   return (
     <div
@@ -207,9 +225,9 @@ export function VocabularyView(props: VocabularyViewProps) {
         <div>
           <h1 className="page-h1">Domain vocabulary</h1>
           <p className="page-sub">
-            Start broad at the domain level and drill down from universal foundations into
-            composable specialties, or search across all {allVocabs.length} atomic lists
-            immediately.
+            Walk an end-to-end Guided Flow from cheap Pre-Vis to maintenance, explore{" "}
+            {manifest.vocabDomains.length} Bounded Contexts, or filter all {allVocabs.length} atomic
+            slices by substrate Scope.
           </p>
         </div>
         <div className="vocab-hero-actions">
@@ -243,6 +261,14 @@ export function VocabularyView(props: VocabularyViewProps) {
           <button
             type="button"
             className="vocab-mode-tab"
+            aria-pressed={!inspectingDoc && props.vocabMode === "flows"}
+            onClick={() => props.onModeChange("flows")}
+          >
+            Guided Flows <span className="mode-count tabular">{manifest.vocabFlows.length}</span>
+          </button>
+          <button
+            type="button"
+            className="vocab-mode-tab"
             aria-pressed={!inspectingDoc && props.vocabMode === "domains"}
             onClick={() => props.onModeChange("domains")}
           >
@@ -263,7 +289,7 @@ export function VocabularyView(props: VocabularyViewProps) {
             aria-pressed={!inspectingDoc && props.vocabMode === "packages"}
             onClick={() => props.onModeChange("packages")}
           >
-            Packages &amp; Presets <span className="mode-count tabular">{allPresets.length}</span>
+            Presets <span className="mode-count tabular">{allPresets.length}</span>
           </button>
         </div>
         <span className="vocab-mono-meta hide-mobile">
@@ -275,6 +301,7 @@ export function VocabularyView(props: VocabularyViewProps) {
         viewProps={props}
         inspectingDoc={inspectingDoc}
         activeDomain={activeDomain}
+        vocabBySlug={vocabBySlug}
         domainBySlug={domainBySlug}
         domainOrder={domainOrder}
         relatedGraph={relatedGraph}
@@ -284,6 +311,7 @@ export function VocabularyView(props: VocabularyViewProps) {
         onInspect={handleInspect}
         onDrillDomain={handleDrillDomain}
         onCopySingle={handleCopySingle}
+        onCopyStageBrief={handleCopyStageBrief}
         onOpenRecommend={(slug) => openCurator("recommend", slug)}
       />
 
@@ -297,7 +325,12 @@ export function VocabularyView(props: VocabularyViewProps) {
         onAttachToComposer={props.onAttachToComposer}
         onSaveCustomPreset={props.onSaveCustomPreset}
         onToggleSelect={props.onToggleSelect}
-        onInspect={handleInspect}
+        onInspect={(slug) =>
+          handleInspect(slug, {
+            sourceLabel: "Selected slices",
+            slugs: selectedVocabs.map((d) => d.slug),
+          })
+        }
         onClearSelection={props.onClearSelection}
       />
 

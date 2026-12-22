@@ -263,12 +263,17 @@
 .domain-related-inline {
   font-size: 0.77rem;
   color: var(--ink-faint);
+  flex: 1 1 160px;
+  min-width: 0;
 }
 
 .drill-cta {
   color: var(--dom-ink, var(--accent));
   font-weight: 650;
   font-size: 0.83rem;
+  margin-left: auto;
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 
 .vocab-local-section {
@@ -480,6 +485,12 @@
   height: 20px;
   background: var(--border-card);
   margin: 0 4px;
+}
+
+@media (max-width: 640px) {
+  .filter-divider {
+    display: none;
+  }
 }
 
 .vocab-picker-card {
