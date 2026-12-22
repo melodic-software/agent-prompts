@@ -7,7 +7,7 @@
 
 ## Prompt
 
-Perform an exhaustive, platform-agnostic Design, UI, UX, Accessibility, and Developer Experience (DX) audit of `SCOPE` covering the selected `DOMAINS`, honoring `DESIGN_SYSTEM` (when `respect-existing`, audit within and enforce the repository's existing design tokens, components, and conventions rather than inventing conflicting styles).
+Perform an evidence-based, impact-ranked, platform-agnostic Design, UI, UX, Accessibility, and Developer Experience (DX) audit of `SCOPE` covering the selected `DOMAINS`, honoring `DESIGN_SYSTEM` (when `respect-existing`, audit within and enforce the repository's existing design tokens, components, and conventions rather than inventing conflicting styles).
 
 Inspect actual code, rendered UI (when runnable), APIs, CLIs, and docs directly—never guess from filenames or summaries. Evaluate every applicable area below:
 

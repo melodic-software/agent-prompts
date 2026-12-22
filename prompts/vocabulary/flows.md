@@ -1,6 +1,6 @@
 # Guided Lifecycle Flows
 
-End-to-end 6-stage lifecycle sequences (Stages 0–5) that load only the active stage's precision vocabularies (at most 6 base slices per stage) plus optional stage-scoped modifiers. Stage 1 enforces a cheap throwaway Pre-Vis alignment gate with an explicit kill or loop-back condition before committing production effort.
+End-to-end 6-stage lifecycle sequences (Stages 0–5) that load only the active stage's precision vocabularies (at most 6 base slices per stage) plus optional stage-scoped modifiers; skip or merge stages to fit project scope. Stage 1 enforces a cheap throwaway Pre-Vis alignment gate with an explicit kill or loop-back condition before committing production effort. `Specialist Roles` indicate the discipline lens (normally adopted by a single agent), not mandatory separate sub-agents.
 
 ## Contents
 

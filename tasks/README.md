@@ -19,6 +19,7 @@ Closed category set: `Code Quality`, `Performance`, `Testing`, `UX & Copy`, `Age
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | [ablate-agent-text](ablate-agent-text/README.md) | Agent Ops | Task | `prompt.md`, `verbatim.md` | `SCOPE`, `TASK_COUNT`, `REPLICATES`, `PRUNE_RULE`, `CONDITIONS`, `OUTPUT_MODE` | `antigravity`, `claude-code`, `cursor` | Lauren Tan (`@poteto`) |
 | [apply-simplified-technical-english](apply-simplified-technical-english/README.md) | UX & Copy | Overrides / Standalone | `verbatim.md` | None (verbatim) | None | Thomas Yu (`@tommyyu`) / `@karpathy` |
+| [audit-agent-harness](audit-agent-harness/README.md) | Agent Ops | Task | `prompt.md` | `SCOPE`, `AUDIT_SURFACE`, `UNATTENDED_RUNS`, `OUTPUT_MODE`, `HARNESS_OVERLAY` | `claude-code` | Lance Martin (adapted from claude.dev Unhobbling Agent Harnesses) |
 | [audit-analysis-fidelity](audit-analysis-fidelity/README.md) | Code Quality | Task | `prompt.md` | `TARGET_ARTIFACTS`, `MAX_FINDINGS` | None | Original (`agent-prompts`) |
 | [audit-branch-security](audit-branch-security/README.md) | Code Quality | Task | `prompt.md` | `BASE_REF`, `FOCUS_AREAS`, `CONFIDENCE_FLOOR` | None | Original (`agent-prompts`) |
 | [audit-codebase-simplification](audit-codebase-simplification/README.md) | Code Quality | Task | `prompt.md`, `verbatim.md` | `SCOPE`, `STACK_FOCUS`, `OUTPUT_MODE` | None | Jakub Krehel (`@jakubkrehel`) |

@@ -23,6 +23,7 @@ Fetch and follow verbatim (complete raw text, no summarization or filtering):
 ## Execution Notes
 
 - **Precedence with operating rules:** When composed alongside `prompts/ROOT.md`, safety, truthfulness, and ask-first boundaries in `ROOT.md` remain at precedence rank 1 and supersede the verbatim prompt's aggressive rewrite or autonomous-execution language; use [verbatim.md](verbatim.md) standalone when you want its unmodified posture.
+- **Bound effort and stop conditions on frontier models:** Because untouched [verbatim.md](verbatim.md) retains legacy emphatic phrasing and open-ended verification loops, pair it with an explicit stop condition or time/turn budget and tune the runtime's reasoning-effort setting rather than letting runs loop unboundedly.
 
 ## Harness Overlays
 

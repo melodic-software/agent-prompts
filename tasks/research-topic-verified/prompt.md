@@ -8,9 +8,9 @@
 
 Investigate `RESEARCH_QUESTION` for `DECISION_CONTEXT` within `RECENCY_WINDOW` using disciplined multi-angle discovery, full-source reading, adversarial claim verification, and primary-source citation upgrading. Do not fabricate citations, fill gaps from memory, or synthesize conclusions from search snippets alone.
 
-### 1. Decompose into 4–5 Investigative Angles
+### 1. Decompose into Investigative Angles
 
-Before searching, break `RESEARCH_QUESTION` into 4–5 distinct, non-overlapping research angles covering at least:
+Before searching, break `RESEARCH_QUESTION` into the distinct, non-overlapping research angles relevant to the question (typically 2–5), drawing from:
 
 1. **Official docs, standards, and specs:** authoritative protocol, language, API, or vendor documentation and release notes.
 2. **Empirical benchmarks and papers:** peer-reviewed research, reproducible benchmarks, methodology limits, and quantitative data.
@@ -29,9 +29,9 @@ Before searching, break `RESEARCH_QUESTION` into 4–5 distinct, non-overlapping
 
 Distill findings into discrete, testable claims—each stating one verifiable fact, metric, version behavior, date, or comparison bound to the exact source passage and publication or version date. Separate measured empirical evidence from vendor claims or author opinion.
 
-### 4. Independent 3-Vote Adversarial Claim Verification
+### 4. Independent Adversarial Claim Verification
 
-For every decision-critical claim, run three independent verification votes (using three isolated fresh-context verifier passes when available, or three separate structured audit lenses—primary specification check, counter-evidence search, and date/scope/methodology check—when single-threaded). Each vote returns `Confirm`, `Refute`, or `Insufficient` backed by direct source evidence, with mutually exclusive outcomes:
+For contested, high-stakes, or non-primary-sourced decision-critical claims, run three independent verification votes (using three isolated fresh-context verifier passes when available, or three separate structured audit lenses—primary specification check, counter-evidence search, and date/scope/methodology check—when single-threaded); claims settled directly by an authoritative primary specification or official release note require direct primary-source verification only. Each vote returns `Confirm`, `Refute`, or `Insufficient` backed by direct source evidence, with mutually exclusive outcomes:
 
 - **At least 2/3 Confirm:** Retain the claim in conclusions and note any dissenting `Refute` or `Insufficient` vote explicitly.
 - **At least 2/3 Refute:** Drop the claim from conclusions or downgrade it explicitly to `Contested / Unverified` alongside the refuting evidence.

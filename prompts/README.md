@@ -62,6 +62,7 @@ For system prompts or custom instructions, paste [ROOT.md](ROOT.md) as-is withou
 - [references/verification-and-quality.md](references/verification-and-quality.md) — Red/green TDD, hermetic tests, static-analysis ratchets, 13 quality families, assessable criteria, observability, baselines, and AI evals.
 - [references/communication-and-handoff.md](references/communication-and-handoff.md) — Dual-audience schemas, completion summaries, copy-pasteable manual commands, ETA/closeout, and handoffs.
 - [references/prompt-maintenance.md](references/prompt-maintenance.md) — Context budgets, adherence prose rules, eval triage, and anti-bloat pruning.
+- [references/harness-design.md](references/harness-design.md) — Structure calibration, final-gate verification with bounded retries, general vs. narrow tool design, multi-agent calibration, resource/time signals, and unattended problem reporting.
 
 ### Domain Vocabularies (`vocabulary/`)
 
