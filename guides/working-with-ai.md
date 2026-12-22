@@ -1,6 +1,6 @@
 # Working with AI
 
-A human operator playbook covering twenty practical habits for getting high-signal, verifiable results from coding agents and AI collaborators. This guide is for people steering agents—not a runtime system prompt.
+A human operator playbook covering twenty-five practical habits for getting high-signal, verifiable results from coding agents and AI collaborators. This guide is for people steering agents—not a runtime system prompt.
 
 ## Contents
 
@@ -9,6 +9,7 @@ A human operator playbook covering twenty practical habits for getting high-sign
 - [Prompting and Context Hygiene](#prompting-and-context-hygiene)
 - [Feedback and Verification Loops](#feedback-and-verification-loops)
 - [Session Continuity and Voice](#session-continuity-and-voice)
+- [Frontier Model Craft](#frontier-model-craft)
 
 ## Delegation and Specialist Roles
 
@@ -139,3 +140,37 @@ Before closing a working session—or whenever switching threads—have the agen
 Typing is not always the fastest interface for brainstorming, architectural walk-throughs, hands-free status reviews, or interactive testing. Use low-latency speech-to-text and text-to-speech tools whenever spoken input or audio feedback accelerates thinking, review, or real-time collaboration.
 
 **Operator takeaway:** Match the modality to the task—use fast voice tooling for fluid ideation and review, and structured text for precise diffs and contracts.
+
+## Frontier Model Craft
+
+Portable operator habits distilled from field practice and upstream guidance such as the [Opus 5.6 operator playbook](https://claude.dev/blog/getting-the-most-out-of-opus-5-6/) (read upstream directly for model-specific benchmarks and examples).
+
+### 21. Hand frontier models the full problem plus a measurable scorer
+
+Stop micromanaging step-by-step recipes when a frontier model can plan directly against a clear objective. Give it the complete outcome, hard constraints, and a deterministic scorer or pass/fail gate—and explicitly disambiguate execution budgets up front (for example, real-time `60fps` interactive rendering versus an offline quality-first render) so it never optimizes the wrong paradigm.
+
+**Operator takeaway:** Outcome plus measurable scorer beats brittle micro-instructions; always lock real-time versus offline budgets upfront.
+
+### 22. Attach raw drawings, screenshots, and marked-up diffs directly
+
+Hand agents raw visual inputs—sketches, wireframes, style tiles, live screenshots, or marked-up regions—instead of translating them into lossy prose. Ask *"what doesn't match up?"* across sources before implementation begins, and anchor mid-flight visual edits with *"preserve unmarked; keep the same pass list"* so localized fixes never trigger unintended redesigns.
+
+**Operator takeaway:** Raw visual ground truth plus explicit contradiction checks and preservation boundaries prevent drift and surprise rewrites.
+
+### 23. Pre-specify control schemes and interaction thresholds in a Feature Map
+
+Before asking an agent to build, playtest, or verify a screen-driven app or game, capture exact control schemes, keybindings, pointer/gamepad mappings, deadzones, stable selectors, and observable end-state proofs in a repo-local Feature Map (see [tasks/build-run-verification-skill/README.md](../tasks/build-run-verification-skill/README.md)). Update the Feature Map only for intentional drift—never to mask a regression.
+
+**Operator takeaway:** Explicit controls and interaction thresholds turn vague UI or gameplay checks into repeatable, stateless verification loops.
+
+### 24. Treat the first visual or game pass as a draft and budget verification depth
+
+Expect the first working scene, UI, or prototype to be a rough vertical pass rather than the final deliverable. Run a bounded loop—render, zoom, play, dispatch a fresh-context picky reviewer, and keep polish revisions only when they win a blind A/B baseline comparison (see [tasks/iterate-visual-craft/README.md](../tasks/iterate-visual-craft/README.md))—while explicitly budgeting verification depth on routine code edits so conscientious models do not over-test trivial changes.
+
+**Operator takeaway:** Pair bounded fresh-subagent visual critique with proportionate test budgeting so rigor goes where visual or functional risk actually lives.
+
+### 25. Audit stale prose rules as models improve and expect independent peer thinking
+
+Rules written to patch older model quirks (such as legacy terse-output hacks or rigid micro-checklists) actively degrade newer frontier models; audit and prune stale prompt rules regularly as models advance. In multi-agent workflows, instruct peer agents to think independently—evaluating colleague objections against primary evidence and written repository rules rather than blindly deferring or asking for redundant bot permissions.
+
+**Operator takeaway:** Prune obsolete workaround prose on every major model upgrade, and reward evidence-backed independent judgment across peer agents.
