@@ -1,6 +1,6 @@
 # Software Engineering
 
-Code craftsmanship, defect-focused review, developer interfaces across APIs/SDKs/CLIs/docs, continuous integration, programming languages, and compiler internals.
+Code craftsmanship, defect-focused review, developer interfaces across APIs/SDKs/CLIs/docs, web platform architecture and performance, build systems, continuous integration, programming languages, and compiler internals.
 
 ## Vocabulary Index
 
@@ -21,10 +21,19 @@ Code craftsmanship, defect-focused review, developer interfaces across APIs/SDKs
 | CLI Design | [cli-design.md](cli-design.md) | Universal | `developer-experience`, `usability`, `ux-writing`, `technical-documentation` | Flags, subcommands, exit codes, piping, machine/human output, help text, and interactivity |
 | Technical Documentation | [technical-documentation.md](technical-documentation.md) | Universal | `developer-experience`, `api-design`, `information-architecture`, `ux-writing` | Diataxis structure, RFCs/ADRs, API references, controlled technical prose, and maintainability |
 
+### Web Platform
+
+| Title | File | Scope | Related | When to Load |
+| :--- | :--- | :--- | :--- | :--- |
+| Frontend Architecture | [frontend-architecture.md](frontend-architecture.md) | Web | `browser-internals`, `web-performance`, `design-systems`, `software-architecture` | SSR/CSR/islands hydration, reactivity, component trees, state/async caching, local-first sync, routing, and bundling |
+| Browser Internals | [browser-internals.md](browser-internals.md) | Web | `frontend-architecture`, `web-performance`, `runtime-performance`, `security` | Critical rendering path, layout/paint/composite layers, event loop, workers, cross-origin isolation, storage, and WebAssembly |
+| Web Performance | [web-performance.md](web-performance.md) | Web | `browser-internals`, `frontend-architecture`, `runtime-performance`, `observability` | Core Web Vitals (LCP, INP, CLS), main-thread responsiveness, resource hints, speculation rules, media budgets, and RUM |
+
 ### Build Tooling
 
 | Title | File | Scope | Related | When to Load |
 | :--- | :--- | :--- | :--- | :--- |
-| Continuous Integration | [continuous-integration.md](continuous-integration.md) | Universal | `release-engineering`, `testing`, `static-analysis`, `security` | Build pipelines, caching, affected-only runs, flake management, and hermetic execution |
+| Build Systems | [build-systems.md](build-systems.md) | Universal | `continuous-integration`, `compilers`, `developer-experience`, `release-engineering` | Build DAGs, hermetic sandboxing, remote execution/caching, linking, bundling, codegen, and monorepo dependency resolution |
+| Continuous Integration | [continuous-integration.md](continuous-integration.md) | Universal | `build-systems`, `release-engineering`, `testing`, `static-analysis` | Trunk-based branching, merge queues, tiered CI pipelines, test sharding, flake quarantine, ephemeral runners, and OIDC isolation |
 | Programming Languages | [programming-languages.md](programming-languages.md) | Universal | `compilers`, `formal-methods`, `static-analysis`, `sdk-design` | Type systems, algebraic effects, ownership/linearity, inference, and formal semantics |
-| Compilers | [compilers.md](compilers.md) | Universal | `programming-languages`, `runtime-performance`, `static-analysis`, `formal-methods` | Parsing, IRs, SSA, optimization passes, register allocation, code generation, and JITs |
+| Compilers | [compilers.md](compilers.md) | Universal | `programming-languages`, `build-systems`, `memory-management`, `runtime-performance` | Parsing, IRs, SSA, optimization passes, register allocation, code generation, and JITs |

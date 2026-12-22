@@ -62,7 +62,6 @@
 - Compound mechanic escalation (twist pairing)
 - Tension-and-release traversal cadence
 - Pacing beat charts (intensity over traversal distance)
-- Combat encounter staging (approach, skirmish, climax, aftermath)
 - Patrol-route and stealth-pocket geometry
 - Environmental storytelling vignettes
 - Spatial narrative archaeology (lived-in world traces)

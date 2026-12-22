@@ -27,7 +27,6 @@
 - OS command injection
 - Server-Side Template Injection (SSTI)
 - LDAP and XPath injection
-- Direct and indirect prompt injection
 - Context-aware output encoding
 - Input canonicalization and allowlist validation
 - Cross-Site Scripting (XSS — reflected, stored, DOM)

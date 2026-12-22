@@ -35,7 +35,6 @@
 
 - Graceful deprecation lifecycles
 - Runtime deprecation warnings
-- Automated AST codemods
 - Deterministic upgrade tooling
 - DevEx core dimensions (feedback loops, cognitive load, flow state)
 - SPACE framework

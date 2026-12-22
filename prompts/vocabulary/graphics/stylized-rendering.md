@@ -12,7 +12,6 @@
 - Stepped and anisotropic Kajiya-Kay hair specular bands
 - MatCap (material capture) sphere-mapped view-space shading
 - Unlit hand-painted diffuse with baked directional ambient gradients
-- Value-grouped albedo discipline (narrow mid-value bands for readability)
 - Colored shadow tinting (hue-shifted shadows independent of direct light)
 
 ## Outlines, Hatching, and Painterly Passes
@@ -53,8 +52,6 @@
 - Stylized toon water (depth-intersection foam rings and stepped caustics)
 - Planar stylized grass blades aligned with underlying terrain color
 - Gradient-mapped atmospheric distance fog (depth-color key framing)
-- Detail-density rest zones (quiet low-frequency surfaces framing focal silhouettes)
-- Oversized chamfered silhouettes and readable proportion exaggeration
 - Stylized specular brush strokes and hand-painted wear masks
 - Rim-separated character-from-background contrast biasing
 - Stylized shadow-catcher blobs and tinted contact anchors

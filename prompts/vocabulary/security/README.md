@@ -8,7 +8,7 @@ Threat modeling, defensive architecture, authentication/authorization identity, 
 
 | Title | File | Scope | Related | When to Load |
 | :--- | :--- | :--- | :--- | :--- |
-| Security | [security.md](security.md) | Universal, Backend | `identity`, `cryptography`, `privacy`, `adversarial-testing` | Threat modeling, trust boundaries, vulnerability classes, sandboxing, and supply-chain defense |
+| Security | [security.md](security.md) | Universal, Backend | `identity`, `cryptography`, `privacy`, `ai-security`, `adversarial-testing` | Threat modeling, trust boundaries, vulnerability classes, sandboxing, and supply-chain defense |
 | Cryptography | [cryptography.md](cryptography.md) | Backend, Distributed | `security`, `identity`, `networking`, `privacy` | AEAD, key management, signatures, hashing, password storage, and protocol hygiene |
 
 ### Trust

@@ -11,17 +11,13 @@
 - Linear atomic commit history
 - Protected default branches and green-main discipline
 
-## Hermetic and Reproducible Builds
+## Runner Execution and Flake Hygiene
 
-- Hermetic builds
-- Bit-for-bit reproducible builds
-- Content-addressed build caching
-- Remote Build Execution (RBE)
-- Affected-target dependency-graph builds
-- Dependency lockfiles
-- Pinned toolchain versions
-- Monorepo vs. polyrepo orchestration
 - Ephemeral clean-slate CI runners
+- Monorepo vs. polyrepo CI orchestration
+- CI build-cache warming and cache-key invalidation hygiene
+- Flake quarantine, bounded retry budgets, and deterministic test isolation
+- Reproducible container-pinned runner images
 
 ## Pipeline Architecture and Feedback
 
@@ -32,7 +28,6 @@
 - Build-matrix pruning and path-filtered workflow triggers
 - Declarative pipeline-as-code
 - Thin CI wrappers over standalone testable scripts
-- Cache-key invalidation hygiene
 - Artifact retention lifecycles
 - Auto-cancellation of superseded runs
 

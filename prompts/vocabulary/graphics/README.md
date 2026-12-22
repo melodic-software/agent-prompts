@@ -8,7 +8,7 @@ Real-time staging, 2D sprite/vector pipelines, 3D PBR/stylized rendering, XR ste
 
 | Title | File | Scope | Related | When to Load |
 | :--- | :--- | :--- | :--- | :--- |
-| Game Cameras | [game-cameras.md](game-cameras.md) | Realtime, 2D, 3D | `game-feel`, `level-design`, `game-math`, `platformer-mechanics` | Projections, 2.5D dioramas, camera rigs, spring-arm occlusion, deadzones, bounds, aspect scaling, and framing |
+| Game Cameras | [game-cameras.md](game-cameras.md) | Realtime, 2D, 3D | `game-feel`, `level-design`, `cinematography`, `game-math` | Projections, 2.5D dioramas, camera rigs, spring-arm occlusion, deadzones, bounds, aspect scaling, and gameplay framing |
 | Game VFX | [game-vfx.md](game-vfx.md) | Realtime, 2D, 3D | `game-feel`, `melee-combat`, `realtime-rendering`, `motion` | Real-time particles, trails, flipbooks, VFX shaders, distortion, destruction, timing beats, and overdraw budgets |
 
 ### 2D Pipeline
@@ -25,8 +25,8 @@ Real-time staging, 2D sprite/vector pipelines, 3D PBR/stylized rendering, XR ste
 | Title | File | Scope | Related | When to Load |
 | :--- | :--- | :--- | :--- | :--- |
 | Character Animation | [character-animation.md](character-animation.md) | Realtime, 3D | `3d-asset-pipeline`, `melee-combat`, `game-feel`, `motion` | 3D skeletal rigging, FACS/visemes, mocap cleanup, blend trees, motion matching, IK, foot-skate suppression, and ragdolls |
-| 3D Asset Pipeline | [3d-asset-pipeline.md](3d-asset-pipeline.md) | 3D | `pbr-materials`, `character-animation`, `realtime-rendering`, `game-architecture` | Mesh topology, UV packing, trim sheets, cage baking, LOD chains, impostors, collision hulls, and glTF/OpenUSD |
-| Stylized Rendering | [stylized-rendering.md](stylized-rendering.md) | Realtime, 3D | `pbr-materials`, `light-transport`, `design-styles`, `color-design` | Cel/toon bands, custom normals, hull/edge outlines, hatching, halftone, painterly/retro/voxel aesthetics, and stylized foliage |
+| 3D Asset Pipeline | [3d-asset-pipeline.md](3d-asset-pipeline.md) | 3D | `pbr-materials`, `character-animation`, `concept-art`, `realtime-rendering` | Mesh topology, UV packing, trim sheets, cage baking, LOD chains, impostors, collision hulls, and glTF/OpenUSD |
+| Stylized Rendering | [stylized-rendering.md](stylized-rendering.md) | Realtime, 3D | `art-direction`, `pbr-materials`, `light-transport`, `design-styles` | Cel/toon bands, custom normals, hull/edge outlines, hatching, halftone, painterly/retro/voxel aesthetics, and stylized foliage |
 | Real-Time Rendering | [realtime-rendering.md](realtime-rendering.md) | Realtime, 3D | `light-transport`, `pbr-materials`, `game-architecture`, `runtime-performance` | Frame budgets, forward/deferred/visibility pipelines, frame graphs, culling, meshlets, post-processing, and TAA |
 | Light Transport | [light-transport.md](light-transport.md) | Realtime, 3D | `realtime-rendering`, `pbr-materials`, `color-science`, `horror-mechanics` | Path tracing, hardware ray tracing, radiometry, global illumination, shadow maps, AO, reflections, and volumetric media |
 | PBR Materials | [pbr-materials.md](pbr-materials.md) | Realtime, 3D | `light-transport`, `3d-asset-pipeline`, `stylized-rendering`, `color-science` | Microfacet BRDFs, energy conservation, metallic/roughness workflows, OpenPBR/MaterialX, subsurface, weathering, and water |
@@ -36,8 +36,8 @@ Real-time staging, 2D sprite/vector pipelines, 3D PBR/stylized rendering, XR ste
 | Title | File | Scope | Related | When to Load |
 | :--- | :--- | :--- | :--- | :--- |
 | XR Rendering | [xr-rendering.md](xr-rendering.md) | Realtime, 3D, XR | `realtime-rendering`, `spatial-audio`, `game-cameras`, `motion` | Multi-view stereo, foveation, chromatic pre-warp, ATW/ASW reprojection, comfort locomotion, passthrough, and spatial MR |
-| Color Science | [color-science.md](color-science.md) | 2D, 3D, Media | `light-transport`, `color-design`, `image-processing`, `video-streaming` | CIE colorimetry, perceptual spaces, wide gamuts, HDR transfer functions, OpenColorIO, LUTs, and view transforms |
-| Image Processing | [image-processing.md](image-processing.md) | 2D, Media | `color-science`, `2d-rendering`, `video-streaming`, `visual-qa` | Resampling kernels, alpha compositing, dithering, codecs, vector/glyph rasterization, optical flow, and quality metrics |
+| Color Science | [color-science.md](color-science.md) | 2D, 3D, Media | `light-transport`, `color-design`, `color-grading`, `image-processing` | CIE colorimetry, perceptual spaces, wide gamuts, HDR transfer functions, OpenColorIO, LUTs, and view transforms |
+| Image Processing | [image-processing.md](image-processing.md) | 2D, Media | `color-science`, `compositing`, `2d-rendering`, `visual-qa` | Resampling kernels, alpha compositing, dithering, codecs, vector/glyph rasterization, optical flow, and quality metrics |
 
 ## Presets
 

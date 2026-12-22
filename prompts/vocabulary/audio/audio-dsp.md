@@ -33,17 +33,14 @@
 - Phase vocoder time-stretching and pitch-shifting
 - Partitioned FFT convolution (uniform and non-uniform zero-latency filtering)
 
-## Loudness Standards and Metering
+## Loudness Measurement and Metering
 
 - ITU-R BS.1770 K-weighted loudness metering
 - LUFS / LKFS (integrated, short-term, momentary)
-- EBU R128 loudness normalization
-- Target loudness alignment
 - True Peak (dBTP) oversampled metering
 - Inter-sample clipping prevention
 - Loudness range (LRA)
 - Dynamic range / crest factor
-- Headroom
 
 ## Audio Codecs and Real-Time Engine Constraints
 

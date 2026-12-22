@@ -14,19 +14,13 @@
 - Tempo / beat grid synchronization
 - Musical intensity curves
 
-## Procedural and Foley Sound Design
+## Runtime Emitters, Variation, and Procedural Audio
 
 - Ambience beds
 - Point emitters / multi-position emitters
 - Volumetric / spline sound emitters
 - Procedural sound synthesis
-- Foley synthesis
-- Foley transient, body, and tail layering
 - Surface-material footstep and impact switches
-- Subtractive / additive synthesis
-- FM / wavetable synthesis
-- Granular synthesis
-- Physical modeling synthesis
 - Randomized pitch / volume / filter variation
 - Round-robin / shuffle containers
 - Playback cooldowns / instance throttling
@@ -34,14 +28,10 @@
 
 ## Interactive Mixing and Voice Budgets
 
-- Audio routing graph (buses, submixes)
-- Sends / returns / auxiliary effects
 - Mix snapshots / mix states
 - State-driven bus transitions
 - Dynamic importance / HDR mixing
-- Sonic hierarchy and frequency-band carving
 - Dynamic-range mix presets (home theater, headphones, late-night)
-- Sidechain ducking (dialogue priority)
 - Sound priority / audio prioritization
 - Voice limiting
 - Voice stealing (quietest, oldest, lowest-priority)

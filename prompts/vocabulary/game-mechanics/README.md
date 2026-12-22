@@ -9,7 +9,7 @@ Genre-specific gameplay mechanics spanning action, strategy, simulation, and atm
 | Title | File | Scope | Related | When to Load |
 | :--- | :--- | :--- | :--- | :--- |
 | Platformer Mechanics | [platformer-mechanics.md](platformer-mechanics.md) | Realtime, 2D, 3D | `game-feel`, `level-design`, `game-cameras`, `tilemaps` | Parametric jump-arc math, wall-jumps, air-dashes, grapples, pogo bounces, drop-throughs, and speedrun cadence |
-| Melee Combat | [melee-combat.md](melee-combat.md) | Realtime, 2D, 3D | `game-feel`, `character-animation`, `game-vfx`, `interactive-audio` | Combo branches, cancels, launchers, stamina, parries, posture breaks, recovery, telegraphs, and boss phases |
+| Melee Combat | [melee-combat.md](melee-combat.md) | Realtime, 2D, 3D | `game-feel`, `encounter-design`, `character-animation`, `game-vfx` | Combo branches, cancels, launchers, stamina, parries, posture breaks, recovery, melee telegraphs, and stagger mastery |
 | Fighting Mechanics | [fighting-mechanics.md](fighting-mechanics.md) | Realtime, 2D, 3D | `game-feel`, `game-input`, `multiplayer-netcode`, `2d-animation` | Footsies, zoning, mixups, frame traps, okizeme, option selects, reversals, meter economy, and stock ring-outs |
 | Shooter Mechanics | [shooter-mechanics.md](shooter-mechanics.md) | Realtime, 2D, 3D | `game-feel`, `game-input`, `multiplayer-netcode`, `spatial-audio` | Hitscan vs. ballistics, recoil/spread, reloads, utility grenades, extraction/zone loops, and bullet-hell graze |
 | Rhythm Mechanics | [rhythm-mechanics.md](rhythm-mechanics.md) | Realtime, Media | `audio-dsp`, `interactive-audio`, `game-input`, `game-accessibility` | Audio-clock sync, latency calibration, judgment windows, note primitives, phrasing, groove gauges, and stem muting |
@@ -20,9 +20,10 @@ Genre-specific gameplay mechanics spanning action, strategy, simulation, and atm
 | :--- | :--- | :--- | :--- | :--- |
 | RPG Systems | [rpg-systems.md](rpg-systems.md) | Realtime | `game-economy`, `narrative-design`, `game-ui`, `melee-combat` | Primary/derived stats, damage buckets, resistances, classes/trees, active-time/AP/RTwP economies, statuses, and affixes |
 | Roguelike Mechanics | [roguelike-mechanics.md](roguelike-mechanics.md) | Realtime | `game-economy`, `procedural-generation`, `card-mechanics`, `rpg-systems` | Permadeath seeds, branching maps, difficulty tiers, 1-of-3 drafts, relics, pacts, and meta-unlocks |
-| Strategy Mechanics | [strategy-mechanics.md](strategy-mechanics.md) | Realtime | `game-economy`, `game-ai`, `game-ui`, `tactics-mechanics` | RTS macro/micro, upkeep, tech trees, 4X diplomacy/victory, tower-defense mazing, and auto-battler econ/traits |
+| Strategy Mechanics | [strategy-mechanics.md](strategy-mechanics.md) | Realtime | `tabletop-design`, `game-economy`, `game-ai`, `tactics-mechanics` | RTS macro/micro, upkeep, tech trees, 4X diplomacy/victory, tower-defense mazing, and auto-battler econ/traits |
 | Tactics Mechanics | [tactics-mechanics.md](tactics-mechanics.md) | Realtime, 2D, 3D | `game-ai`, `tilemaps`, `game-ui`, `strategy-mechanics` | Square/hex/gridless topologies, AP/IGOUGO/WEGO turns, ZOC, cover, flanking, overwatch, suppression, and morale |
-| Card Mechanics | [card-mechanics.md](card-mechanics.md) | Realtime, 2D | `game-design`, `game-economy`, `roguelike-mechanics`, `game-ui` | Draw/discard/exhaust zones, thinning, tutoring, curves, tempo, keywords, stacks, formats, and enemy intent |
+| Card Mechanics | [card-mechanics.md](card-mechanics.md) | Realtime, 2D | `tabletop-design`, `game-design`, `game-economy`, `roguelike-mechanics` | Draw/discard/exhaust zones, thinning, tutoring, curves, tempo, keywords, stacks, formats, and enemy intent |
+| Tabletop Design | [tabletop-design.md](tabletop-design.md) | Universal | `card-mechanics`, `strategy-mechanics`, `game-design`, `game-economy` | Worker placement, action drafting, auction/area-control mechanisms, dice/luck mitigation, table pacing, and TTRPG systems |
 
 ### Simulation
 

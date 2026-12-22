@@ -1,6 +1,6 @@
 # Computing Systems
 
-CPU/memory runtime performance, lock-free concurrency, network transport protocols, and distributed consensus mechanics.
+Operating system kernels, storage engines, memory management, CPU/runtime performance, lock-free concurrency, network transport protocols, and distributed consensus mechanics.
 
 ## Vocabulary Index
 
@@ -8,12 +8,15 @@ CPU/memory runtime performance, lock-free concurrency, network transport protoco
 
 | Title | File | Scope | Related | When to Load |
 | :--- | :--- | :--- | :--- | :--- |
-| Runtime Performance | [runtime-performance.md](runtime-performance.md) | Universal, Realtime | `concurrency`, `compilers`, `observability`, `caching` | Profiling, memory hierarchy, CPU/GC behavior, latency laws, and throughput optimization |
-| Concurrency | [concurrency.md](concurrency.md) | Backend, Realtime | `distributed-systems`, `runtime-performance`, `formal-methods`, `audio-dsp` | Synchronization, lock-free structures, async runtimes, structured concurrency, and race hazards |
+| Operating Systems | [operating-systems.md](operating-systems.md) | Backend, Realtime | `memory-management`, `storage-systems`, `concurrency`, `runtime-performance` | Privilege rings, scheduling, virtual memory/pages, VFS/io_uring kernel I/O, IPC, namespaces, and cgroups isolation |
+| Storage Systems | [storage-systems.md](storage-systems.md) | Backend, Distributed | `operating-systems`, `databases`, `distributed-systems`, `reliability` | Block/object/POSIX interfaces, NVMe/SSD flash mechanics, RAID/erasure coding, durability barriers, and tiered distributed storage |
+| Memory Management | [memory-management.md](memory-management.md) | Universal, Realtime | `operating-systems`, `runtime-performance`, `compilers`, `game-architecture` | Tracing GC, reference counting, pause pacing, deterministic lifetimes, arenas/slabs, fragmentation, and allocator locality |
+| Runtime Performance | [runtime-performance.md](runtime-performance.md) | Universal, Realtime | `memory-management`, `operating-systems`, `concurrency`, `caching` | Profiling, CPU cache hierarchy, allocation-free hot paths, I/O efficiency, latency laws, and throughput optimization |
+| Concurrency | [concurrency.md](concurrency.md) | Backend, Realtime | `distributed-systems`, `operating-systems`, `runtime-performance`, `formal-methods` | Synchronization, lock-free structures, async runtimes, structured concurrency, and race hazards |
 
 ### Distributed Core
 
 | Title | File | Scope | Related | When to Load |
 | :--- | :--- | :--- | :--- | :--- |
 | Networking | [networking.md](networking.md) | Backend, Distributed | `distributed-systems`, `security`, `video-streaming`, `multiplayer-netcode` | Transport protocols, TLS, congestion control, DNS, proxying, load balancing, and wire efficiency |
-| Distributed Systems | [distributed-systems.md](distributed-systems.md) | Backend, Distributed | `concurrency`, `messaging`, `reliability`, `formal-methods` | Consensus, replication, consistency models, partitioning, clocks, and failure modes |
+| Distributed Systems | [distributed-systems.md](distributed-systems.md) | Backend, Distributed | `concurrency`, `storage-systems`, `messaging`, `reliability` | Consensus, replication, consistency models, partitioning, clocks, and failure modes |

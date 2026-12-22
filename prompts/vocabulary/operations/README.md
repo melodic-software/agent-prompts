@@ -1,6 +1,6 @@
 # Operations
 
-Cloud infrastructure provisioning, progressive release delivery, site reliability engineering, and production observability.
+Cloud infrastructure provisioning, container orchestration, progressive release delivery, site reliability engineering, and production observability.
 
 ## Vocabulary Index
 
@@ -8,8 +8,9 @@ Cloud infrastructure provisioning, progressive release delivery, site reliabilit
 
 | Title | File | Scope | Related | When to Load |
 | :--- | :--- | :--- | :--- | :--- |
-| Infrastructure | [infrastructure.md](infrastructure.md) | Backend, Distributed | `reliability`, `observability`, `networking`, `release-engineering` | IaC, containers, runtime hygiene, autoscaling, multi-tenancy, capacity planning, and FinOps |
-| Release Engineering | [release-engineering.md](release-engineering.md) | Universal, Backend | `continuous-integration`, `reliability`, `infrastructure`, `observability` | Progressive delivery, versioning, artifacts, deprecation, migrations, and safe rollbacks |
+| Infrastructure | [infrastructure.md](infrastructure.md) | Backend, Distributed | `container-orchestration`, `reliability`, `observability`, `networking` | IaC, cloud topology, capacity planning, failure domains, multi-tenancy, and FinOps |
+| Container Orchestration | [container-orchestration.md](container-orchestration.md) | Backend, Distributed | `infrastructure`, `operating-systems`, `storage-systems`, `release-engineering` | OCI image hardening, control-plane scheduling, lifecycle probes, autoscaling, service meshes, stateful workloads, and cluster tenancy |
+| Release Engineering | [release-engineering.md](release-engineering.md) | Universal, Backend | `continuous-integration`, `container-orchestration`, `reliability`, `infrastructure` | Progressive delivery, versioning, artifacts, deprecation, migrations, and safe rollbacks |
 
 ### Site Reliability
 

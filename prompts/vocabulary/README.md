@@ -16,21 +16,21 @@ Atomic domain term lists organized into 16 bounded contexts across four macro fa
 | Domain | Family | Index | Slices | Covers |
 | :--- | :--- | :--- | :--- | :--- |
 | Product | Product Experience | [product/README.md](product/README.md) | 5 | Discovery, PRDs, experimentation, retention pricing, and gamification |
-| User Experience | Product Experience | [ux/README.md](ux/README.md) | 13 | IA, user flows, usability, interaction, forms, accessibility, i18n, AI UX, psychology, behavioral ethics, copywriting, and UX writing |
-| Visual Design | Product Experience | [design/README.md](design/README.md) | 10 | Visual hierarchy, layout, styles, typography, color, motion, design systems, data visualization, UI states, and visual QA |
+| User Experience | Product Experience | [ux/README.md](ux/README.md) | 14 | User research, IA, user flows, usability, interaction, forms, accessibility, i18n, AI UX, psychology, ethics, and copy |
+| Visual Design | Product Experience | [design/README.md](design/README.md) | 13 | Art direction, concept art, hierarchy, layout, styles, typography, iconography, color, motion, design systems, data viz, and QA |
 | Software Architecture | Software Craft | [architecture/README.md](architecture/README.md) | 5 | Modular architecture, quality attributes, domain modeling, asynchronous messaging, and caching |
-| Software Engineering | Software Craft | [engineering/README.md](engineering/README.md) | 10 | Code craft, review, DX, API/SDK/CLI design, technical docs, CI, programming languages, and compilers |
+| Software Engineering | Software Craft | [engineering/README.md](engineering/README.md) | 14 | Code craft, review, DX, API/SDK/CLI design, docs, frontend architecture, browser internals, web perf, builds, CI, languages, and compilers |
 | Quality Verification | Software Craft | [quality/README.md](quality/README.md) | 5 | Testing, adversarial verification, static analysis, deterministic debugging, and formal methods |
-| Artificial Intelligence | Software Craft | [ai/README.md](ai/README.md) | 4 | Agent orchestration, hybrid RAG retrieval, runtime reliability guardrails, and offline/online evals |
+| Artificial Intelligence | Software Craft | [ai/README.md](ai/README.md) | 9 | Classical ML, model training, generative media, agent engineering, RAG retrieval, LLM inference, reliability, AI security, and evals |
 | Data Systems | Platform Infrastructure | [data/README.md](data/README.md) | 3 | Transactional databases, batch/stream data engineering, and lexical/vector information retrieval |
-| Computing Systems | Platform Infrastructure | [systems/README.md](systems/README.md) | 4 | Runtime performance, lock-free concurrency, network transport protocols, and distributed consensus |
-| Operations | Platform Infrastructure | [operations/README.md](operations/README.md) | 4 | Cloud infrastructure, progressive release engineering, site reliability SLOs, and observability |
+| Computing Systems | Platform Infrastructure | [systems/README.md](systems/README.md) | 7 | Operating systems, storage systems, memory management, runtime performance, concurrency, networking, and distributed consensus |
+| Operations | Platform Infrastructure | [operations/README.md](operations/README.md) | 5 | Cloud infrastructure, container orchestration, progressive release engineering, site reliability SLOs, and observability |
 | Security | Platform Infrastructure | [security/README.md](security/README.md) | 4 | Threat modeling, defensive security, authentication/authorization identity, applied cryptography, and privacy |
 | Computer Graphics | Creative Media | [graphics/README.md](graphics/README.md) | 15 | Real-time staging, 2D sprites/vectors, 3D PBR/stylized rendering, XR stereoscopy, color science, and image processing |
-| Video Production | Creative Media | [video/README.md](video/README.md) | 1 | Adaptive video codecs, ABR ladders, low-latency streaming transport, captions, and A/V synchronization |
-| Audio | Creative Media | [audio/README.md](audio/README.md) | 3 | Interactive adaptive music, dynamic mixing, 3D spatial acoustic propagation, and real-time audio DSP |
-| Game Craft | Creative Media | [games/README.md](games/README.md) | 16 | Core game design, feel, levels, narrative, game UI, accessibility, economy, input, production, engine systems, and netcode |
-| Game Mechanics | Creative Media | [game-mechanics/README.md](game-mechanics/README.md) | 15 | Action, strategy, simulation, and atmospheric genre mechanics across platformers, combat, RPG, roguelikes, cards, puzzles, and stealth |
+| Video Production | Creative Media | [video/README.md](video/README.md) | 6 | Storyboarding, cinematography, video editing, scene-referred compositing, color grading, and adaptive video streaming |
+| Audio | Creative Media | [audio/README.md](audio/README.md) | 6 | Sound design, music composition, audio mixing, adaptive interactive audio, 3D spatial acoustics, and real-time audio DSP |
+| Game Craft | Creative Media | [games/README.md](games/README.md) | 17 | Core game design, feel, levels, encounters, narrative, game UI, accessibility, economy, input, production, engine systems, and netcode |
+| Game Mechanics | Creative Media | [game-mechanics/README.md](game-mechanics/README.md) | 16 | Action, strategy, tabletop, simulation, and atmospheric genre mechanics across platformers, combat, RPG, roguelikes, cards, puzzles, and stealth |
 
 ## Guided Flows
 
@@ -41,8 +41,8 @@ End-to-end 6-stage lifecycle maps (Stages 0–5, with Stage 1 enforcing a cheap 
 | Web Application | [flows.md#web-application](flows.md#web-application) | 6 | Full-stack web apps, SaaS products, dashboards, and marketplaces |
 | Video Game | [flows.md#video-game](flows.md#video-game) | 6 | 2D/3D single-player or multiplayer games from greybox feel to live ops |
 | Brownfield Modernization | [flows.md#brownfield-modernization](flows.md#brownfield-modernization) | 6 | Pinning, refactoring, and strangling legacy monoliths, APIs, or databases |
-| AI Agent System | [flows.md#ai-agent-system](flows.md#ai-agent-system) | 6 | Eval-driven LLM agents, RAG assistants, tool contracts, and runtime guardrails |
-| Video Production | [flows.md#video-production](flows.md#video-production) | 6 | Linear video, animatic pre-vis, color-managed mastering, spatial sound, and streaming |
+| AI Agent System | [flows.md#ai-agent-system](flows.md#ai-agent-system) | 6 | Eval-driven LLM agents, RAG assistants, inference serving, AI security, and runtime guardrails |
+| Video Production | [flows.md#video-production](flows.md#video-production) | 6 | Linear video from storyboards and cinematography through editing, compositing, grading, sound, and streaming |
 | Backend Data Platform | [flows.md#backend-data-platform](flows.md#backend-data-platform) | 6 | Distributed backend APIs, transactional storage, event streams, and search engines |
 | Developer Tooling | [flows.md#developer-tooling](flows.md#developer-tooling) | 6 | CLIs, client SDKs, developer frameworks, compilers, and open-source libraries |
 | Design System | [flows.md#design-system](flows.md#design-system) | 6 | Multi-product design tokens, accessible component libraries, and visual regression gates |
@@ -50,17 +50,18 @@ End-to-end 6-stage lifecycle maps (Stages 0–5, with Stage 1 enforcing a cheap 
 
 ## Presets
 
-Single-session task, audit, and craft bundles across bounded contexts (domain-local bundles live inside `graphics/README.md`, `games/README.md`, and `game-mechanics/README.md`):
+Single-session task, audit, and craft bundles across bounded contexts (domain-local bundles live inside `graphics/README.md`, `video/README.md`, `games/README.md`, and `game-mechanics/README.md`):
 
 | Preset | Vocabularies | When to Use |
 | :--- | :--- | :--- |
-| UI Visual Polish | `visual-hierarchy`, `typography`, `color-design`, `layout`, `interaction`, `motion`, `ui-states`, `accessibility` | Single-session interface critique, visual hierarchy refinement, and interaction polish |
-| Frontend QA Audit | `visual-qa`, `ui-states`, `accessibility`, `runtime-performance`, `testing`, `debugging`, `observability` | Diagnosing layout, rendering, accessibility, and interaction regressions before release |
+| UI Visual Polish | `visual-hierarchy`, `typography`, `color-design`, `layout`, `iconography`, `interaction`, `motion`, `ui-states`, `accessibility` | Single-session interface critique, visual hierarchy refinement, iconography, and interaction polish |
+| Frontend Performance Sweep | `frontend-architecture`, `browser-internals`, `web-performance`, `visual-qa`, `ui-states`, `accessibility`, `observability` | Auditing Core Web Vitals, hydration cost, rendering layers, layout regressions, and frontend accessibility |
 | Interface Copy Review | `ux-writing`, `copywriting`, `information-architecture`, `internationalization`, `ethical-design`, `behavioral-design` | Tightening product microcopy, conversion messaging, localized strings, and consent clarity |
-| Security Threat Review | `security`, `identity`, `cryptography`, `privacy`, `adversarial-testing`, `static-analysis`, `ethical-design` | Threat modeling, access-control review, cryptographic hygiene, privacy controls, and adversarial testing |
+| Security Threat Review | `security`, `ai-security`, `identity`, `cryptography`, `privacy`, `adversarial-testing`, `static-analysis`, `ethical-design` | Threat modeling, AI defense, access-control review, cryptographic hygiene, privacy controls, and adversarial testing |
 | API Contract Review | `api-design`, `domain-modeling`, `software-architecture`, `software-qualities`, `security`, `identity`, `technical-documentation` | Auditing service boundaries, backward compatibility, error shapes, pagination, and access control |
-| Database Tuning Audit | `databases`, `caching`, `data-engineering`, `runtime-performance`, `observability`, `reliability` | Diagnosing slow queries, isolation anomalies, cache stampedes, and online schema migrations |
-| Distributed Incident Triage | `distributed-systems`, `concurrency`, `networking`, `reliability`, `observability`, `debugging`, `messaging` | Root-causing production outages, tail-latency spikes, queue backpressure, and race hazards |
-| AI Eval Calibration | `ai-evals`, `agent-engineering`, `ai-reliability`, `ai-retrieval`, `adversarial-testing`, `observability` | Auditing agent failure traces, rubric calibration, RAG grounding faithfulness, and prompt defenses |
-| Legacy Refactoring Session | `code-craft`, `code-review`, `testing`, `static-analysis`, `software-architecture`, `debugging` | Extracting seams, writing characterization tests, and refactoring tangled modules safely |
+| Database Tuning Audit | `databases`, `storage-systems`, `caching`, `data-engineering`, `runtime-performance`, `observability`, `reliability` | Diagnosing slow queries, storage durability, isolation anomalies, cache stampedes, and online schema migrations |
+| Distributed Incident Triage | `distributed-systems`, `concurrency`, `networking`, `operating-systems`, `container-orchestration`, `reliability`, `observability`, `debugging`, `messaging` | Root-causing production outages, kernel/cluster scheduling spikes, queue backpressure, and race hazards |
+| AI Production Serving | `llm-inference`, `ai-security`, `ai-evals`, `ai-reliability`, `agent-engineering`, `ai-retrieval`, `observability` | Hardening live LLM inference latency, prompt-injection defenses, agent traces, RAG grounding, and eval gates |
+| ML Training Pipeline | `classical-ml`, `model-training`, `data-engineering`, `storage-systems`, `operating-systems`, `observability` | Curating training corpora, distributed pretraining, post-training alignment, tabular baselines, storage throughput, and training telemetry |
+| Legacy Refactoring Session | `code-craft`, `code-review`, `build-systems`, `testing`, `static-analysis`, `software-architecture`, `debugging` | Extracting seams, stabilizing builds, writing characterization tests, and refactoring tangled modules safely |
 | Accessibility Compliance Audit | `accessibility`, `color-design`, `forms`, `interaction`, `usability`, `ux-writing`, `visual-qa` | Verifying WCAG/ARIA semantics, keyboard focus graphs, contrast polarity, and form error recovery |

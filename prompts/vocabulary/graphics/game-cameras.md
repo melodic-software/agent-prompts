@@ -46,7 +46,7 @@
 - Horizon leveling and automatic slope-pitch alignment
 - Wall-proximity nudge and corner-clipping prevention
 
-## Aspect Scaling, Multi-View, and Cinematography
+## Aspect Scaling, Multi-View, and Gameplay Framing
 
 - Hor+ vs. Vert- field-of-view aspect scaling
 - Ultrawide safe-framing and HUD anchor margins
@@ -54,8 +54,5 @@
 - Split-screen viewport layouts (horizontal, vertical, quad)
 - Dynamic merge-and-split co-op camera boundaries
 - Picture-in-picture (PiP) secondary render viewports
-- 180-degree line-of-action continuity rule
 - Rule-of-thirds and golden-ratio gameplay composition
-- Headroom, lead room, and sightline framing clearance
-- Establishing, medium, and close-up shot pacing
 - Cutscene-to-gameplay seamless camera handoff
