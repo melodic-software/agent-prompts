@@ -39,6 +39,7 @@
 - Voxel Cone Tracing (VCT) for multi-bounce diffuse and glossy GI
 - Screen-space GI (SSGI)
 - Light probes / spherical harmonics (SH) / baked lightmaps
+- Pre-baked multi-direction ambient irradiance light-fields mixed dynamically for flickering canopy light inside interiors and cockpits
 - Image-based lighting (IBL) / prefiltered environment maps (split-sum)
 
 ## Shadows, Occlusion, and Reflections
@@ -62,6 +63,7 @@
 ## Atmosphere and Participating Media
 
 - Physically based sun and sky intensity
+- Dynamic time-of-day solar ephemeris (continuous sun/moon elevation, sky scattering, shadow angles, and exposure across diurnal cycles)
 - Atmospheric scattering (Rayleigh / Mie)
 - Aerial perspective
 - Volumetric fog / froxels

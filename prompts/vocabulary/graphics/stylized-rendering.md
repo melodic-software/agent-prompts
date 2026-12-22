@@ -29,6 +29,8 @@
 - Screen-tone comic shadow overlays locked to view or surface space
 - Painterly Kuwahara and anisotropic oil-brushstroke post filters
 - Brush-stroke normal and UV perturbation for painterly surface breakup
+- World-space and geometry-anchored painterly brushstroke shaders (preventing screen-space shower-door swimming during camera motion)
+- Structural form abstraction simplifying high-frequency micro-detail into cohesive painterly tonal planes
 - Watercolor pigment pooling, wet-edge granulation, and paper-grain overlays
 
 ## Low-Poly, Retro, Voxel, and Miniature Aesthetics

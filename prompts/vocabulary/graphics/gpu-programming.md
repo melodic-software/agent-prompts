@@ -22,6 +22,7 @@
 - GPU parallel prefix-sum (Blelloch / Kogge-Stone scan)
 - Parallel stream compaction and indirect-argument count emission
 - Indirect compute dispatch driven by GPU-side work counts
+- GPU-driven per-instance hierarchical foliage LOD selection (multi-tier hero geometry to billboard impostors via compute culling and indirect draws)
 - GPU parallel radix sort and Morton-code spatial reordering
 - Ping-pong double-buffered compute passes for iterative simulation kernels
 - Atomic contention mitigation via workgroup-local pre-reduction

@@ -24,6 +24,7 @@
 - Early-Z / Z-prepass
 - Thin-GBuffer pre-pass (compact normals, roughness, and depth before shading)
 - Multiple render targets (MRT) / stencil masking
+- Split-layer cockpit and view-model foreground passes (isolated depth range and motion-blur exclusion keeping foreground cabins sharp while world motion blurs)
 - GPU synchronization (barriers, fences, semaphores)
 - Swapchain / VSync / VRR / mailbox presentation
 - Shader stages (vertex, tessellation, mesh, fragment, compute, ray)
