@@ -19,6 +19,7 @@
 - IIR / biquad filters
 - FIR linear-phase filters
 - State-variable filters (SVF)
+- Zero-delay feedback (ZDF) topology-preserving virtual-analog filters
 - Filter stability / coefficient smoothing
 - Parametric EQ / shelving filters
 - High-pass, low-pass, bandpass, and notch filters
@@ -29,6 +30,8 @@
 - Multi-band dynamics / transient shaping
 - Delay lines / fractional delay interpolation
 - Modulation (chorus, flanger, phaser) / waveshaping / soft clipping
+- Phase vocoder time-stretching and pitch-shifting
+- Partitioned FFT convolution (uniform and non-uniform zero-latency filtering)
 
 ## Loudness Standards and Metering
 
@@ -49,6 +52,7 @@
 - Psychoacoustic masking / MDCT subband coding
 - Gapless looping / encoder-delay priming compensation
 - Lock-free, allocation-free DSP audio callbacks
+- SIMD-vectorized DSP kernels and block-aligned processing
 - Single-producer single-consumer (SPSC) ring buffers
 - Atomic parameter passing
 - Audio buffer size vs. latency vs. underruns (xruns)

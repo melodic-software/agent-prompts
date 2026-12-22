@@ -24,6 +24,8 @@
 - GPU synchronization (barriers, fences, semaphores)
 - Swapchain / VSync / VRR / mailbox presentation
 - Shader stages (vertex, tessellation, mesh, fragment, compute, ray)
+- GPU work graphs (device-side producer-consumer node dispatch)
+- Shader Execution Reordering for ray-tracing coherence
 - Subgroup / wave intrinsics
 - Bindless rendering / bindless resources
 - PSO precaching / shader precompilation / pipeline cache

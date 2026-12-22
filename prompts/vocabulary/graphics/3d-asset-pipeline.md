@@ -3,6 +3,7 @@
 ## Modeling Topology and Mesh Hygiene
 
 - Quads vs. triangles vs. n-gons (subdivision vs. runtime triangulation)
+- Subdivision surface (SubD) edge creasing and limit-surface evaluation
 - Silhouette-preserving edge flow and contour density allocation
 - E-poles (5-edge) and N-poles (3-edge) placement away from creases
 - Joint deformation loops (elbows, knees, shoulders, facial orbits)
@@ -55,6 +56,7 @@
 - Simplified primitive and convex-hull collision proxies (compound hulls)
 - Socket, muzzle, and attachment-point metadata empties
 - Automated asset validation gates (polycount, UV bounds, naming, scale)
+- Lookdev neutral-HDRI turntable calibration and color-checker validation
 - Non-destructive source-to-runtime export pipelines
 - Open runtime asset interchange (glTF 2.0 binary and PBR extensions)
 - Layered scene-assembly interchange (OpenUSD composition arcs)

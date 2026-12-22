@@ -5,6 +5,7 @@
 - Lexical analysis (tokenization) and parsing (LL, LR, Pratt)
 - Abstract syntax tree (AST) and concrete syntax tree (CST)
 - Name resolution and symbol tables
+- Incremental query-based compilation architectures
 - Semantic analysis and lowering passes
 - Intermediate representation (IR)
 - Control-flow graph (CFG) and basic blocks
@@ -25,8 +26,9 @@
 - Function inlining and devirtualization
 - Tail-call optimization (TCO)
 - Escape analysis and scalar replacement of aggregates (SROA)
+- Points-to and alias analysis for memory disambiguation
 - Loop-invariant code motion (LICM)
-- Loop unrolling, loop fusion, and strength reduction
+- Loop unrolling, loop fusion, loop tiling (blocking), and strength reduction
 - Auto-vectorization and polyhedral loop optimization
 - Equality saturation and e-graphs
 
@@ -38,6 +40,7 @@
 - Register spilling and live-range splitting
 - Peephole optimization
 - Calling conventions, stack frames, and ABI layout
+- DWARF debug metadata and dynamic linking (PLT / GOT)
 - Link-Time Optimization (LTO)
 - Profile-Guided Optimization (PGO)
 - Translation validation and verified compilation

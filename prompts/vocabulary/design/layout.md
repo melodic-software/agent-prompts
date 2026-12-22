@@ -36,6 +36,7 @@
 - Responsive image resolution switching
 - Aspect-ratio reservation
 - Zero cumulative layout shift (CLS)
+- Dynamic vs. small vs. large viewport height (`dvh`, `svh`, `lvh` browser chrome resilience)
 - Sticky vs. fixed positioning
 - Stacking contexts and elevation layering scale
 - Scroll containment and overscroll chaining
@@ -48,7 +49,6 @@
 - Master–detail layout
 - Split-pane layout
 - Dense data-table ergonomics
-- Right-aligned tabular numerics
 - Sticky headers and pinned lead columns
 - Progressive column priority (responsive table stacking/folding)
 - Horizontal-overflow containment

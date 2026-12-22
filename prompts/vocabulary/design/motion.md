@@ -7,6 +7,7 @@
 - Frequency-gated motion (less animation on high-frequency actions)
 - Standard duration scale
 - Choreography and tight stagger
+- Choreography staging (parent-before-child reveal and exit-before-enter sequencing)
 - Enter and exit choreography
 - Asymmetric enter/exit duration
 - Focal guidance
@@ -43,4 +44,3 @@
 - Frame-pacing budget (60/120fps consistency)
 - Reduced-motion equivalents (crossfade or instant state change)
 - Vestibular-trigger avoidance (large-scale zoom, spin, parallax)
-- Spatial and virtual-reality comfort (stable horizons, zero unprompted camera motion)

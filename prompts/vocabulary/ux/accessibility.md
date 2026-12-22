@@ -5,6 +5,7 @@
 - Floor-constraint posture (non-negotiable accessibility minimums)
 - POUR principles (Perceivable, Operable, Understandable, Robust)
 - WCAG 2.2 AA / AAA conformance
+- Bolt-on accessibility overlay rejection (remediation at source markup and interaction)
 - Permanent, temporary, and situationally induced impairments
 
 ## Perceivable
@@ -14,7 +15,9 @@
 - Text and non-text UI contrast ratios
 - Dynamic type and 200% text resize without loss of content or functionality
 - 400% viewport reflow without clipping or two-dimensional scrolling
+- Orientation independence (WCAG 1.3.4 portrait and landscape parity)
 - Synchronized captions, subtitles, transcripts, and audio descriptions
+- Autoplay audio suppression and independent mute controls (WCAG 1.4.2)
 - Increased-contrast and forced-colors / high-contrast mode parity
 
 ## Operable
@@ -25,6 +28,7 @@
 - Focus Not Obscured (sticky headers, footers, banners)
 - High-contrast Focus Appearance
 - Skip-to-main-content links
+- Timing adjustable and pause, stop, hide controls (WCAG 2.2.1 and 2.2.2)
 - Dragging Movements single-pointer alternative
 - Target Size Minimum (24×24 minimum / 44×44 touch ergonomic targets)
 - Pointer cancellation on release
@@ -32,6 +36,7 @@
 
 ## Understandable
 
+- COGA cognitive accessibility (clear mental models, memory aids, low-friction flows)
 - Predictable context changes (no context shift on focus alone)
 - Consistent Help placement across views
 - Redundant Entry prevention (session data reuse)
@@ -41,6 +46,7 @@
 ## Semantics, Focus, and Assistive Technology
 
 - Native semantic platform controls first
+- WAI-ARIA Authoring Practices Guide (APG) composite widget contracts
 - Strict heading hierarchy without skipped levels
 - Uniquely named landmark regions (main, navigation, search, complementary)
 - Programmatic name, role, value, and state

@@ -38,6 +38,8 @@
 - Pipes-and-filters / pipeline
 - Blackboard architecture
 - Monolith vs. microservices
+- Distributed monolith anti-pattern
+- Database-per-service vs. shared-database coupling
 - Service-based architecture
 - Event-driven architecture (mediator vs. broker topology)
 - Cell-based architecture
@@ -49,7 +51,9 @@
 
 ## Governance and Contracts
 
-- Quality attributes (ISO/IEC 25010)
+- Quality attributes (ISO/IEC 25010:2023)
+- Architecture Decision Records (ADRs) and architectural trade-off logs
+- One-way vs. two-way doors (irreversible vs. reversible decisions)
 - Architectural quantum
 - Evolutionary fitness functions (atomic, holistic, triggered, continuous)
 - C4 abstraction levels (Context, Container, Component, Code)
@@ -62,13 +66,9 @@
 
 ## Brownfield Modernization
 
-- Code seams (object, link, preprocessing)
 - Strangler Fig
 - Branch by Abstraction
 - Parallel run / shadow traffic (dark launching)
 - Expand-and-contract (parallel change)
-- Sprout and Wrap method/class
-- Characterization / approval pinning
-- Chesterton's Fence
 - Incremental boundary hardening
 - Hybrid architectural drift prevention

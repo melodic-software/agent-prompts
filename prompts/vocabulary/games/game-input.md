@@ -2,7 +2,10 @@
 
 ## Action Abstraction and Context Routing
 
-- Logical action abstraction (decoupled from physical scancodes)
+- Logical action abstraction (inputs mapped to semantic actions)
+- Physical key-location (scancode) vs. locale character-symbol binding
+- Action-set hot-switching across gameplay modes
+- Rebind conflict resolution policies (swap, unbind, or contextual sharing)
 - Digital, 1D-axis, and 2D-vector action value types
 - Input context stacks (gameplay, vehicle, UI, photo-mode layers)
 - Context-priority consumption and pass-through flags

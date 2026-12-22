@@ -13,7 +13,7 @@
 - Pure core, imperative shell
 - Immutability by default
 - Confined local mutation
-- YAGNI and KISS
+- DRY, KISS, and YAGNI (avoiding premature abstraction)
 - Deletion Test
 - Self-describing code and "why"-only comments
 
@@ -45,9 +45,9 @@
 - Hide Delegate and Encapsulate Collection
 - Tidy First (structural vs. behavioral separation)
 - Normalizing symmetries and cohesion grouping
-- Four-lens cleanup (Reuse, Simplification, Efficiency, Altitude)
 - Boy Scout Rule
-- Multi-exemplar codebase triangulation
+- Mikado Method and dependency-graph refactoring
+- Change-coupling and churn hotspot analysis
 
 ## Legacy Seams and Technical Debt
 
@@ -59,6 +59,7 @@
 - Parameterize Constructor and Adapt Parameter
 - Subclass and Override Method
 - Scratch refactoring
-- Characterization pinning
+- Golden-master and approval characterization pinning
+- Chesterton's Fence (understanding rationale before removal)
 - Technical Debt Quadrant (reckless/prudent, deliberate/inadvertent)
 - AST codemods and clean complete cutovers

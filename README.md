@@ -55,7 +55,7 @@ agent-prompts/
 │   ├── ROOT.md                            # Always-loaded root prompt
 │   ├── README.md                          # Fork-portable library guide
 │   ├── references/                        # On-demand lookup guides
-│   ├── vocabulary/                        # On-demand atomic domain vocabularies + README.md index and presets
+│   ├── vocabulary/                        # On-demand atomic domain vocabularies + README.md index, flows.md, and presets
 │   └── workflows/                         # On-demand step-by-step procedures
 ├── guides/                                # Human-facing operator playbooks (non-agent prose)
 │   ├── README.md                          # Guide catalog table

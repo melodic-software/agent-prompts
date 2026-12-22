@@ -8,12 +8,13 @@
 - Spatial hash broad-phase
 - Bounding volumes (AABB, OBB, sphere, capsule)
 - Convex hull / k-DOP bounds
-- VHACD convex decomposition
+- Approximate convex decomposition (ACD)
 - Separating Axis Theorem (SAT)
 - Gilbert-Johnson-Keerthi (GJK)
 - Expanding Polytope Algorithm (EPA)
 - Minkowski difference
 - Continuous collision detection (CCD)
+- Conservative advancement (rotational CCD)
 - Swept time-of-impact (TOI) / anti-tunneling
 - Speculative contacts
 - Raycast / shapecast / sweep queries
@@ -25,8 +26,7 @@
 
 - Contact manifolds
 - Contact caching / persistence
-- Sequential impulse solver
-- Projected Gauss-Seidel (PGS)
+- Sequential impulse / Projected Gauss-Seidel (PGS) solver
 - Extended Position-Based Dynamics (XPBD)
 - Warm starting
 - Baumgarte stabilization
@@ -39,19 +39,21 @@
 - Buoyancy / fluid drag / lift
 - Structural fracture / collider swapping
 - Simulation islands
+- Island sort-order and SIMD cross-platform determinism hazards
 - Sleeping / island deactivation
 
 ## Constraints, Integration, and Character Controllers
 
 - Hinge / revolute joints
 - Ball-and-socket joints
+- Swing-twist ragdoll angular limits
 - Slider / prismatic joints
 - Distance / spring-damper constraints
 - Joint motor limits / breakable joints
 - Soft-body / rope / Verlet chains
 - Semi-implicit (symplectic) Euler integration
 - Verlet integration
-- Runge-Kutta (RK4) integration
+- Runge-Kutta (RK4) integration (smooth unconstrained ballistics / orbits)
 - Physics sub-stepping
 - Static vs. kinematic vs. dynamic rigid bodies
 - Trigger volumes

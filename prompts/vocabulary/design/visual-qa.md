@@ -4,6 +4,7 @@
 
 - Reference matching against approved targets
 - Deterministic capture (paused motion, pinned fonts, frozen clocks, seeded)
+- Dynamic-content masking in visual diffs (stabilizing timestamps, live counters, avatars, and charts)
 - Pixel-level diff vs. perceptual diff (SSIM, DSSIM, FLIP)
 - Anti-aliasing threshold calibration
 - Baseline approval workflow and visual drift triage

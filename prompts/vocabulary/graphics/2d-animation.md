@@ -3,8 +3,9 @@
 ## Frame-by-Frame Cel and Hand-Drawn Craft
 
 - Key drawings (storytelling extremes)
+- Line of action (primary gesture curve driving pose clarity)
 - Breakdown drawings (passing poses and arc inflection)
-- In-between drawings (spacing-chart interpolation)
+- In-between drawings and spacing charts (visual ease-in / ease-out tick marks)
 - Exposure sheets (X-sheets) and frame dopesheets
 - Onion skinning (ghosted previous and next frame references)
 - Animating on ones, twos, and threes (stepped exposure cadence)

@@ -12,6 +12,7 @@
 - Equal-power stereo panning
 - Vector base amplitude panning (VBAP)
 - Ambisonics / higher-order Ambisonics (HOA)
+- Head-locked vs. world-locked Ambisonic rotation fields
 - Object-based audio vs. channel-bed audio
 - Speaker layout decoding / downmixing
 - Spatialization spread / source width
@@ -43,6 +44,7 @@
 - Reverb decay time (RT60)
 - Pre-delay / wet-dry balance
 - Convolution reverb (impulse responses / IRs)
+- Binaural room impulse responses (BRIR) combining HRTF and room acoustics
 - Algorithmic reverb (feedback delay networks / FDN)
 - Schroeder all-pass / comb filter networks
 - Acoustic material absorption, transmission, and scattering

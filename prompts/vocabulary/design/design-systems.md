@@ -6,6 +6,7 @@
 - Vendor-neutral token interchange specification (DTCG)
 - Strict consumption boundary (semantic/component tokens over raw primitives)
 - Multi-axis theming (polarity, brand, high-contrast/forced-colors, density)
+- Inverted sub-theming zones (isolated dark-on-light or brand-surface scopes inheriting semantic tokens)
 - Unified foundation scales (color, type, space, radius, elevation, motion)
 - Single-source multi-platform token distribution
 

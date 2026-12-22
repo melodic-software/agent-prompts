@@ -6,7 +6,7 @@
 - Logical field grouping (fieldsets and legends)
 - Top-aligned persistent labels
 - Placeholder-as-label anti-pattern avoidance
-- Required vs. optional field signaling
+- Mark-the-minority required vs. optional field labeling
 - Inline helper text placement
 - Input width proportional to expected value
 - Button hierarchy (one primary action, clear secondary and tertiary tiers)
@@ -17,7 +17,9 @@
 - Non-obstructive input masks
 - Input-mode and virtual-keyboard alignment
 - Autofill and password-manager field semantics
+- Password visibility reveal toggle
 - Paste-friendly fields (codes, credentials, cards)
+- Luhn validation and automatic payment-card network detection
 - Combobox and typeahead filtering
 - Segmented controls, radio groups, and select dropdowns
 - Culturally neutral name, address, and phone fields

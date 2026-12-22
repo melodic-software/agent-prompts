@@ -8,9 +8,9 @@
 - Frame-rate independence
 - Time-scale / pause layering
 - Floating-point determinism
-- Fixed-point arithmetic
 - Deterministic simulation ordering
 - Deterministic PRNG stream isolation
+- Deterministic replay version-pinning across engine patches
 
 ## Entity, Memory, and Data-Oriented Patterns
 
@@ -27,13 +27,14 @@
 - Frame-pipelined job graphs / fiber schedulers
 - Double buffering
 - Generational handles / safe indices
+- Stable persistent entity GUIDs across save/load and streaming
+- Deferred entity-destruction queues (safe end-of-tick tombstoning)
 - Spatial partitioning (quadtree, octree, loose octree)
 - Uniform grid / spatial hash
 
 ## Decoupling, Input, and State Management
 
 - Command pattern (input abstraction, replay, undo / redo)
-- Input action mapping / contexts
 - Event queues
 - Ring-buffered message buses
 - Observer / signal dispatch
@@ -43,17 +44,17 @@
 - Service locator / dependency injection
 - Externalized data tables (data-driven config)
 - Sandboxed scripting VM
-- Runtime asset and script hot-reloading
+- Hot-reloadable data and script loops with live debug-draw overlays
 
 ## World Scale, Streaming, and Persistence
 
-- Large-world coordinates
+- Camera-relative double-precision world coordinates
 - Floating-point origin rebasing / shifted-origin sectors
 - World streaming
 - Cell loading / unloading
-- Loading masking (corridors, elevators, fades)
 - Asset reference counting / async handles
 - Cooked binary VFS / archive packs
-- Save-state serialization
-- Schema versioning and migration
-- Atomic save writes
+- Save-state serialization and chunked TLV / IFF binary save containers
+- Forward-compatible unknown-field skipping
+- Schema versioning and monotonic upgrader chains (v1 -> v2 -> v3)
+- Atomic temp-write, fsync, rename, and ring-buffer backup slots

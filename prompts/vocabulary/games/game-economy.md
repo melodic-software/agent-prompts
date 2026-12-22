@@ -5,24 +5,29 @@
 - Resource faucets (generation sources)
 - Resource sinks (permanent currency and item drains)
 - Resource converters (crafting, refining, transmutation)
+- Machinations resource-flow modeling (pools, gates, drains, converters, traders)
 - Player-to-player trade velocity and liquidity
+- Order-book and auction price-discovery mechanics
 - Soft currency vs. hard currency vs. specialized tokens
 - Inflation, deflation, and currency-velocity tracking
 - Mudflation and power-creep decay controls
 - Wealth-concentration Gini monitoring and luxury sinks
 - Item durability, repair, and upkeep drains
+- Structure decay upkeep drains (anti-clutter territory maintenance)
+- Death-penalty loss presets (keep-equipped vs. full-loot drop)
 - Transaction taxes, auction fees, and listing deposits
 - Bind-on-pickup and bind-on-equip supply throttling
 - Stash, inventory, and encumbrance capacity pressure
 - Seasonal economy resets and legacy-realm partitioning
 - Anti-duplication, anti-botting, and exploit-drain auditing
+- Automated economy duplication and faucet anomaly detection
 
 ## Combat Math, Curves, and Scaling
 
 - Linear, exponential, polynomial, and logarithmic scaling curves
 - S-curve / logistic progression pacing
 - Soft caps, hard caps, and diminishing-returns formulas
-- Effective health pool (EHP) and mitigation curves
+- Hyperbolic armor mitigation (linear EHP scaling, diminishing marginal %DR)
 - Time-to-kill (TTK) and time-to-die (TTD) budgets
 - Damage-per-second (DPS) vs. burst-damage windows
 - Action economy and cooldown-to-output ratios

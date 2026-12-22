@@ -1,38 +1,38 @@
-# UX and Product
+# User Experience
 
-Product discovery, requirements, information architecture, interaction flows, accessibility, localization, cognitive psychology, behavioral ethics, and interface copy.
+Information architecture, interaction flows, usability diagnostics, inclusive accessibility, behavioral psychology, ethical safeguards, and interface copy.
 
 ## Vocabulary Index
 
-### Product and Growth
+### Interaction
 
 | Title | File | Scope | Related | When to Load |
 | :--- | :--- | :--- | :--- | :--- |
-| Product Discovery | [product-discovery.md](product-discovery.md) | Product | `product-requirements`, `usability`, `experimentation`, `domain-modeling` | Problem framing, user research, opportunity trees, assumption testing, and value validation |
-| Product Requirements | [product-requirements.md](product-requirements.md) | Product | `product-discovery`, `user-flows`, `software-qualities`, `technical-documentation` | Scoping, PRDs, functional/non-functional contracts, acceptance criteria, and risk tradeoffs |
-| Experimentation | [experimentation.md](experimentation.md) | Product, Data | `product-discovery`, `retention-mechanics`, `data-visualization`, `ethical-design` | Hypothesis design, A/B testing, guardrail metrics, statistical power, and rollout analysis |
-| Retention Mechanics | [retention-mechanics.md](retention-mechanics.md) | Product, Growth | `behavioral-design`, `gamification`, `experimentation`, `ethical-design` | Activation loops, lifecycle messaging, notification hygiene, paywalls, and win-back flows |
-| Gamification | [gamification.md](gamification.md) | Product, UX | `behavioral-design`, `retention-mechanics`, `game-design`, `game-economy` | Progression loops, mastery, milestones, feedback rewards, streaks, and virtual economies |
+| Information Architecture | [information-architecture.md](information-architecture.md) | Universal, Web | `user-flows`, `usability`, `layout`, `information-retrieval` | Navigation, wayfinding, taxonomies, hierarchy, faceted browsing, and findability UX |
+| User Flows | [user-flows.md](user-flows.md) | Universal, Web | `information-architecture`, `forms`, `usability`, `ui-states` | Journeys, service blueprints, onboarding, multi-step funnels, branching paths, and recovery flows |
+| Usability | [usability.md](usability.md) | Universal | `ux-psychology`, `interaction`, `accessibility`, `user-flows` | Heuristics, interaction principles, error prevention, learnability, severity rating, and diagnostic evaluation |
+| Interaction | [interaction.md](interaction.md) | Universal, Web | `usability`, `motion`, `ui-states`, `game-ui` | Affordances, feedback loops, direct manipulation, multimodal pointer/touch ergonomics, and responsiveness |
+| Forms | [forms.md](forms.md) | Web | `user-flows`, `ui-states`, `ux-writing`, `accessibility` | Input ergonomics, inline validation, progressive disclosure, masks, defaults, and submission states |
 
-### Interaction and Accessibility
-
-| Title | File | Scope | Related | When to Load |
-| :--- | :--- | :--- | :--- | :--- |
-| Information Architecture | [information-architecture.md](information-architecture.md) | UX, Web | `user-flows`, `usability`, `layout`, `information-retrieval` | Navigation, wayfinding, taxonomies, hierarchy, faceted browsing, and findability UX |
-| User Flows | [user-flows.md](user-flows.md) | UX, Product | `information-architecture`, `forms`, `usability`, `ui-states` | Journeys, onboarding, multi-step funnels, branching paths, recovery, and completion mechanics |
-| Usability | [usability.md](usability.md) | UX, Universal | `ux-psychology`, `interaction`, `accessibility`, `user-flows` | Heuristics, error prevention, learnability, task efficiency, and diagnostic evaluation |
-| Interaction | [interaction.md](interaction.md) | UI, UX | `usability`, `motion`, `ui-states`, `game-ui` | Affordances, feedback loops, direct manipulation, pointer/touch ergonomics, and responsiveness |
-| AI Interaction Design | [ai-interaction-design.md](ai-interaction-design.md) | AI, UX | `agent-engineering`, `ai-reliability`, `ux-writing`, `ui-states` | Generative UI, streaming affordances, confidence cues, human-in-the-loop review, and fallbacks |
-| Forms | [forms.md](forms.md) | UI, Web | `user-flows`, `ui-states`, `ux-writing`, `accessibility` | Input ergonomics, inline validation, progressive disclosure, masks, defaults, and submission states |
-| Accessibility | [accessibility.md](accessibility.md) | Universal, Web | `color-design`, `interaction`, `forms`, `game-accessibility` | POUR/WCAG compliance, keyboard navigation, focus management, assistive tech, and semantics |
-| Internationalization | [internationalization.md](internationalization.md) | Universal, Web | `typography`, `ux-writing`, `layout`, `accessibility` | Localization, RTL mirroring, text expansion, locale formatting, pluralization, and scripts |
-
-### Content and Psychology
+### Inclusive Craft
 
 | Title | File | Scope | Related | When to Load |
 | :--- | :--- | :--- | :--- | :--- |
-| Ethical Design | [ethical-design.md](ethical-design.md) | Product, UX | `behavioral-design`, `privacy`, `retention-mechanics`, `accessibility` | Deceptive/dark pattern detection and rejection, consent clarity, and calm technology |
-| UX Psychology | [ux-psychology.md](ux-psychology.md) | UX, Universal | `usability`, `behavioral-design`, `visual-hierarchy`, `information-architecture` | Cognitive load, mental models, perceptual laws, decision friction, and attention economics |
-| Behavioral Design | [behavioral-design.md](behavioral-design.md) | Product, UX | `ux-psychology`, `ethical-design`, `retention-mechanics`, `gamification` | Motivation-ability-prompt models, habit formation, choice architecture, and friction tuning |
-| Copywriting | [copywriting.md](copywriting.md) | Content, Product | `ux-writing`, `behavioral-design`, `experimentation`, `ethical-design` | Value propositions, persuasive framing, conversion messaging, clarity, and classical rhetoric |
-| UX Writing | [ux-writing.md](ux-writing.md) | UI, Content | `copywriting`, `forms`, `ui-states`, `internationalization` | UI microcopy, labels, empty-state guidance, actionable error messages, and voice/tone |
+| Accessibility | [accessibility.md](accessibility.md) | Universal, Web | `color-design`, `interaction`, `forms`, `game-accessibility` | POUR/WCAG compliance, ARIA patterns, keyboard navigation, focus management, assistive tech, and cognitive access |
+| Internationalization | [internationalization.md](internationalization.md) | Universal, Web | `typography`, `ux-writing`, `layout`, `accessibility` | Localization, RTL mirroring, text expansion, locale formatting, pluralization, pseudo-translation, and scripts |
+| AI Interaction Design | [ai-interaction-design.md](ai-interaction-design.md) | AI, Web | `agent-engineering`, `ai-reliability`, `ux-writing`, `ui-states` | Generative UI, streaming affordances, reasoning transparency, confidence cues, human-in-the-loop review, and fallbacks |
+
+### Behavioral Foundations
+
+| Title | File | Scope | Related | When to Load |
+| :--- | :--- | :--- | :--- | :--- |
+| UX Psychology | [ux-psychology.md](ux-psychology.md) | Universal | `usability`, `behavioral-design`, `visual-hierarchy`, `information-architecture` | Cognitive load, mental models, perceptual laws, satisficing, decision friction, and attention economics |
+| Behavioral Design | [behavioral-design.md](behavioral-design.md) | Universal | `ux-psychology`, `ethical-design`, `retention-mechanics`, `gamification` | Capability-opportunity-motivation models, habit formation, choice architecture, and friction tuning |
+| Ethical Design | [ethical-design.md](ethical-design.md) | Universal | `behavioral-design`, `privacy`, `retention-mechanics`, `accessibility` | Deceptive pattern detection, consent clarity, consequence scanning, calm technology, and AI persuasion safeguards |
+
+### Interface Copy
+
+| Title | File | Scope | Related | When to Load |
+| :--- | :--- | :--- | :--- | :--- |
+| Copywriting | [copywriting.md](copywriting.md) | Web | `ux-writing`, `behavioral-design`, `experimentation`, `ethical-design` | Competitive positioning, persuasive framing, conversion messaging, comprehension clarity, and rhetoric |
+| UX Writing | [ux-writing.md](ux-writing.md) | Universal, Web | `copywriting`, `forms`, `ui-states`, `internationalization` | UI microcopy, plain-language labels, empty-state guidance, actionable error messages, and voice/tone |

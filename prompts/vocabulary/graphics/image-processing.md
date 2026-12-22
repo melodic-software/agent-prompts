@@ -66,6 +66,8 @@
 - Exposure bracketing / HDR fusion
 - Burst alignment / multi-frame denoising
 - Edge-preserving filters (bilateral, non-local means, BM3D)
+- Frequency separation (low-frequency tone vs. high-frequency texture editing)
+- Optical flow (dense motion-vector estimation across frames)
 - Deconvolution sharpening
 - Optical correction (barrel / pincushion, vignetting, lateral CA)
 - Perceptual quality metrics (PSNR, SSIM, MS-SSIM, DSSIM, Butteraugli, FLIP)

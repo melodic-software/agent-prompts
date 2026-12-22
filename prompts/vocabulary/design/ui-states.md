@@ -25,13 +25,16 @@
 
 - Idle
 - Initial loading vs. background refresh
-- Optimistic pending
+- Streaming / incremental-generation state (progressive partial content with stop control)
+- Optimistic pending with deterministic rollback
+- Pending-deletion undo state (grace-period soft delete before irreversible commit)
 - Unsaved / dirty
 - Actively saving
+- Concurrent-edit and live-presence state (collaborative cursors, lock indicators, merge cues)
 - Conflict / stale-write diverged
 - Retrying / backoff
 - Cancelled and confirmed
-- Stale / revalidating
+- Stale / revalidating (opacity-hold background refresh without skeleton flash)
 - Stable item identity (no reshuffling under active updates)
 - Scroll anchoring and scroll-position restoration
 - State persistence and restoration across reloads

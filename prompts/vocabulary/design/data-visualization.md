@@ -15,17 +15,20 @@
 
 - Task-matched chart selection
 - Line and area charts (continuous trends)
+- Banking to 45° aspect-ratio slope calibration (Cleveland)
 - Bar and lollipop charts (categorical magnitude)
 - Scatter and bubble plots (correlation)
 - Distribution plots (histogram, box, violin, beeswarm, ECDF)
 - Slopegraphs and bullet graphs
 - Small multiples and trellis/facet plots
+- Micro/macro readings (dense detail resolving into coherent macro structure, Tufte)
 - Sparklines and horizon charts
 - Stat tiles (value, delta, sparkline), KPI rows, and hero figures
 - Progress meters, meter lists, and thin vs. tall segmented bars
 - Heatmap and matrix plots
 - Choropleth vs. proportional-symbol vs. cartogram tradeoffs
 - Table-view accessibility twin paired with charts
+- Accessible chart alt-text formula (chart type, data scope, primary takeaway, data table link)
 
 ## Integrity and Clarity
 
@@ -33,6 +36,8 @@
 - Chartjunk elimination
 - Lie Factor
 - Zero-baseline honesty (bar and area charts)
+- Explicit log-scale disclosure (preventing linear-growth misinterpretation)
+- Null-vs.-zero visual distinction (explicit gap or hatch vs. zero baseline mark)
 - Dual-axis distortion avoidance
 - Area-vs.-radius scaling honesty
 - Overplotting mitigation (opacity, jitter, hexbin, contour)
@@ -40,8 +45,8 @@
 - Direct labeling (over distant legends)
 - Selective direct labeling and overflow-safe label suppression
 - Narrative annotation layers
+- Data freshness and provenance footers (as-of timestamp, refresh cadence, source)
 - Proportional display figures vs. tabular column figures (`tabular-nums` in tables and axis ticks)
-- Untrusted chart-label DOM injection safety (`textContent` over `innerHTML`)
 
 ## Uncertainty, Palettes, and Exploration
 
@@ -58,4 +63,4 @@
 - Linked brushing and cross-filtering
 - Crosshair X-snapping and unified multi-series tooltips (values leading labels)
 - Expanded hit targets and Voronoi nearest-point selection (>= 24px dense scatter targets)
-- Global dashboard filter bar and opacity-hold refetch (preventing skeleton flash and layout shift)
+- Global dashboard filter bar with synchronized cross-chart state

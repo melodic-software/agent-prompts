@@ -45,6 +45,8 @@
 - White points (D50, D65, D60)
 - Chromatic adaptation (Bradford transform, CAT02)
 - ICC v4 profiles / Profile Connection Space (PCS)
+- OpenColorIO (OCIO) pipeline configs and role-based transforms
+- Display calibration and Delta-E verification probes
 - CICP / NCLX signaling
 - Rendering intents (perceptual, colorimetric, saturation)
 - Gamut mapping

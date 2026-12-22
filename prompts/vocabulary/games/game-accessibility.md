@@ -11,7 +11,7 @@
 - Subtitle background opacity, drop shadow, and outline controls
 - Menu narration and text-to-speech (TTS) screen reading
 - Audio-described cinematics and spatial navigation pings
-- Photosensitivity safeguards (flash-rate, luminance, and strobe limits)
+- Photosensitivity safeguards (Harding <=3 flashes/s, luminance, and strobe limits)
 - Full-screen flash replacement (darkened or static cues)
 - UI magnification and zoomable map / journal panels
 
@@ -27,6 +27,7 @@
 - High-frequency tinnitus-trigger attenuation filters
 - Visual equivalents for rhythm, stealth, and proximity cues
 - Speech-to-text and text-to-speech multiplayer chat bridges
+- Speech accessibility (IGDA GASIG: non-verbal alternatives, optional voice)
 - Tactile haptic translation of critical audio warnings
 
 ## Motor Accessibility and Input Adaptation

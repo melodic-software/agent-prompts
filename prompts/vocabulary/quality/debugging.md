@@ -1,0 +1,49 @@
+# Debugging
+
+## Scientific Debugging Methodology
+
+- Scientific method debugging (observe, hypothesize, predict, verify)
+- Minimal Reproducible Example (MRE / MCVE)
+- Single-hypothesis testing
+- Binary search fault isolation
+- Wolf Fence algorithm
+- Automated commit-history regression bisection
+- Delta debugging (automated input minimization)
+- Differential debugging (working vs. failing comparison)
+- Rubber-duck debugging
+- Causal-chain walkthroughs
+- Conditional breakpoints and watchpoints
+- Structured trace logging
+- Post-mortem inspection (core dumps, heap snapshots, thread dumps)
+- Runtime memory and concurrency sanitizers (ASan, UBSan, TSan, MSan, LSan)
+- Record-and-replay (time-travel) debugging
+
+## Fault and Defect Taxonomy
+
+- Bohrbug (deterministic fault)
+- Heisenbug (observer- or timing-sensitive fault)
+- Mandelbug (complex environment-dependent fault)
+- Schroedinbug (latent defect exposed by inspection)
+- Aging-related bug (leaks, handle exhaustion, state drift)
+- Off-by-one (fencepost) error
+- Race condition and data race
+- Time-of-Check to Time-of-Use (TOCTOU)
+- Floating-point and rounding drift
+- Clock, timezone, DST, and leap-year boundary defects
+- Character encoding and normalization (mojibake) defects
+- Environment, cache, and configuration drift
+
+## Root-Cause Isolation and Anti-Patterns
+
+- Symptom vs. root-cause separation
+- 5 Whys causal inquiry
+- Fault Tree Analysis (FTA)
+- Ishikawa (Fishbone) diagrams
+- Environment health verification before bug classification
+- Baseline regression comparison
+- Failing-first regression test pinning
+- Consecutive multi-run flake verification
+- Shotgun debugging anti-pattern
+- Blind retry-loop grinding
+- Cargo-cult fixes
+- Masking races with arbitrary sleeps

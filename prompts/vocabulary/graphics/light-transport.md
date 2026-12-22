@@ -15,6 +15,8 @@
 - Next-event estimation (NEE)
 - Russian roulette
 - ReSTIR (DI / GI) / stochastic many-light sampling
+- Path guiding (learned directional sampling distributions)
+- Spectral path tracing (wavelength-sampled dispersion and fluorescence)
 
 ## Direct Lighting, Composition, and Global Illumination
 

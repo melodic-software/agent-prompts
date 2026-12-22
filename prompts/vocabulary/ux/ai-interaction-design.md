@@ -4,6 +4,7 @@
 
 - Mixed-initiative interaction
 - Adjustable autonomy (assist, collaborate, delegate)
+- Async background-agent delegation UX (progress feeds, interrupt hooks, review queues)
 - Human-in-the-loop review
 - Human-on-the-loop supervision
 - Approval gates for irreversible or external side effects
@@ -17,15 +18,17 @@
 
 - Trust calibration (matching confidence to actual reliability)
 - Provenance and inline source citations
+- Claim-level citation highlighting (span-to-source verification)
 - Uncertainty and confidence signaling
 - Grounding visibility (distinguishing sourced facts from synthesis)
 - Hallucination disclosure and verification cues
+- Collapsible reasoning-trace transparency
 - Inspectable step traces and tool-call visibility
 - Capability and limitation framing
 - Clear attribution of AI-generated vs. human-authored content
 - Action audit trail and inspectable change history
 
-## Streaming, Latency, and Output Ergonomics
+## Streaming, Iteration, and Output Ergonomics
 
 - Streaming responses
 - Progressive structured rendering
@@ -34,10 +37,11 @@
 - Partial-output preservation on interruption
 - Multi-candidate comparison and branching
 - Scoped regeneration and iterative refinement controls
+- Generative-media iteration UX (seed locking, variation grids, inpainting masks)
 - Deterministic undo and rollback for agent actions
-- Context-window budget visibility
+- Context-window, compute, and quota budget visibility
 
-## Context, Memory, and Safety UX
+## Context, Memory, and Evaluation UX
 
 - Explicit context-scope indicators (active files, selection, conversation)
 - Attachable, removable, and inspectable context sources
@@ -47,4 +51,4 @@
 - Seamless fallback to deterministic UI controls
 - Structured input scaffolds (over blank prompt boxes)
 - Domain-specific starter prompts and concrete examples
-- Lightweight correction and feedback capture
+- Implicit and explicit evaluation feedback telemetry (accept, edit, revert, rating signals)

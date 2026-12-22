@@ -27,9 +27,11 @@
 - Hotbars, quick-slots, and weapon-wheel time dilation
 - Contextual interaction prompts (world-pinned badges)
 - Hold-to-confirm destructive action rings
+- Double-confirm input lockout preventing accidental rapid presses
 - Dynamic input-glyph switching (keyboard, gamepad, touch)
 - Nested tab and bumper pagination flows
 - Quick-compare tooltips and side-by-side stat diffs
+- Nested tooltip pinning and lock-to-inspect drilldown
 - Inventory grids, slot sorting, and filter chips
 - Loadout presets and one-button equip flows
 - Crafting recipe trees and pinned ingredient trackers

@@ -11,6 +11,7 @@
 - Fast fall
 - Acceleration curves
 - Deceleration / friction curves
+- ADSR movement envelope (Swink: attack, decay, sustain, release)
 - Turn-around snapping / drift forgiveness
 - Corner correction
 - Ledge forgiveness
@@ -20,6 +21,7 @@
 - Weight / heft / weight transfer
 - Inertia
 - Input responsiveness / input sanitization
+- Sub-100ms control-loop responsiveness threshold
 
 ## Combat Feel and Tactile Feedback
 
@@ -37,17 +39,11 @@
 - Invincibility frames (i-frames)
 - Hitstun / blockstun / knockback
 - Hyper-armor / poise / stagger
-- Whiff punish
-- Directional influence (DI)
-- Teching / recovery
-- Edge guard / ledge trap
 
 ## Kinetic Camera Juice
 
-- Screen shake / trauma
-- Camera damping
-- Velocity framing
-- FOV kick
-- Dutch tilt
-- Speed lines
-- Target lock-on
+- Screen shake / trauma decay
+- Impact FOV kick and punch-in zoom
+- Hit-directional camera recoil and nudge
+- Impact Dutch tilt and speed lines
+- Hit-reactive chromatic pulse and flash framing

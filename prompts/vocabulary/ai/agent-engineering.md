@@ -8,6 +8,7 @@
 - Token-efficient pagination, filtering, and output truncation
 - Idempotent and reversible tool actions
 - Constrained decoding and schema-validated outputs
+- Parallel tool-call batching
 - Tool-description clarity and parameter ergonomics
 - Uncut pre-mutation tool-schema inspection
 
@@ -25,20 +26,23 @@
 
 ## Orchestration Topologies and Patterns
 
+- Deterministic workflows vs. autonomous agent loops
 - Prompt chaining
 - Intent and capability routing
 - Parallel fan-out and consensus voting
-- Adversarial multi-vote claim verification (quorum refutation)
+- Independent multi-pass claim verification
 - Partial fan-out "not covered" honesty
 - Orchestrator-worker delegation
 - Evaluator-optimizer refinement loops
 - Autonomous agent loops (ReAct / plan-act-observe)
-- Divergent prototype swarming (speedpainting)
+- Parallel divergent exploration
+- Durable resumable execution checkpoints
+- Subagent context isolation
 - Multi-agent handoff contracts and isolated workspaces
 - Worker-diff trust-but-verify inspection
-- Strict task-completion observer semantics (paused human steps and drafts stay incomplete)
+- Stateful completion invariants (paused human steps and drafts stay incomplete)
 - Structured agent memory (episodic, semantic, procedural)
-- Memory-vs.-work-log separation (filtering ephemeral status, task-only rules, and single-mistake self-precautions)
+- Memory-vs.-work-log separation (pruning ephemeral status and task-only rules)
 - Semantic-topic memory retrieval (avoiding surface keyword overlap)
 - Skill compression (shifting craft from mechanics to judgment)
 - Reusable project run-skill and smoke-harness distillation
@@ -51,6 +55,6 @@
 - Loop, retry-thrash, and stall detection
 - Human-in-the-loop (HITL) approval gates for irreversible actions
 - Reversibility-calibrated autonomous stewardship and noop backoff
-- Tiered action-classifier policy (allow, overridable deny, absolute deny) with declared trusted-environment context
+- Tiered action-classifier policy (allow, overridable deny, absolute deny)
 - Four-axis policy-rule audit (clarity, completeness, conflicts, actionability)
 - Execution sandboxing and least-privilege capability scoping

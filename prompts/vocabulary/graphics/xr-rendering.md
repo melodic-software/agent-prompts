@@ -41,6 +41,7 @@
 - Stable artificial horizon reference (cockpit or static world anchors)
 - Zero forced or unprompted camera motion (preventing vection sickness)
 - Articulated hand presence and physics-hand solid collision
+- OpenXR action-set and interaction-profile input abstraction
 - Optical hand-tracking gestures and gaze-plus-pinch indirect interaction
 - Two-handed object manipulation and ergonomic reach envelopes
 - Neck-strain avoidance (placing primary UI in neutral eye-level bands)

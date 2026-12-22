@@ -12,16 +12,19 @@
 - Contextual retrieval (document-situated chunk prefixes)
 - Late chunking
 - Multi-representation indexing (summary-to-source mapping)
+- Matryoshka representation embeddings (adaptive dimensionality)
+- Embedding model version swaps and dual-index re-embedding
 - Incremental re-indexing, tombstoning, and staleness invalidation
 
 ## Query Transformation and Retrieval Pipelines
 
-- Query rewriting and query expansion
+- Conversational query reformulation and coreference resolution
 - Multi-query decomposition
 - Hypothetical Document Embeddings (HyDE)
-- Metadata and access-control pre-filtering
-- Post-filter recall collapse prevention
-- Tenant and ACL permission-leak prevention
+- Adaptive retrieve-vs.-answer gating
+- GraphRAG (knowledge-graph entity and community retrieval)
+- Multimodal visual-layout document retrieval
+- Pre-retrieval ACL enforcement and RAG tenant permission-leak prevention
 - Iterative multi-hop and agentic retrieval
 - Context-window packing and near-duplicate deduplication
 - Lost-in-the-middle context ordering

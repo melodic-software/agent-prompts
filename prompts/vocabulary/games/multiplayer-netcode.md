@@ -9,12 +9,10 @@
 - Tick rate / send rate
 - Clock synchronization
 - Ping / round-trip time (RTT) estimation
-- Input-to-photon latency
-- Matchmaking / skill rating (Elo, Glicko)
+- One-way vs. round-trip command latency
 - Host migration
 - Session / lobby authority
 - Join-in-progress lobby backfill
-- Cross-play identity federation
 
 ## Latency Mitigation
 
@@ -44,6 +42,9 @@
 - Priority accumulator / starvation prevention
 - Packet loss concealment
 - Unreliable vs. reliable-ordered / reliable-unordered UDP
+- Unreliable-sequenced channels with stale-snapshot dropping
+- Congestion pacing and adaptive send-rate throttling
+- Encrypted UDP transport (DTLS / QUIC datagrams)
 - Packet coalescing / fragmentation / MTU budgeting
 - NAT traversal (STUN, TURN, ICE) and relay fallback
 - Spectator and replay broadcast streaming

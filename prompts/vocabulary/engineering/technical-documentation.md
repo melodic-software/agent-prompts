@@ -13,7 +13,6 @@
 - Architecture Decision Records (ADRs)
 - Request for Comments (RFCs)
 - Technical Design Documents
-- Four-part scope contracts (Goal, Context, Boundaries, Done When)
 - Tradeoff matrices and option analysis
 - Specification by Example
 - Assessable non-functional requirements
@@ -35,6 +34,7 @@
 
 - Co-located versioned documentation
 - Single-source generated reference
+- Spec-driven API and event documentation (OpenAPI, AsyncAPI)
 - Executable CI-verified examples (doctests)
 - Reference-not-duplicate authority pointers
 - Current-state documentation over historical clutter
@@ -42,4 +42,5 @@
 - Impact-first changelogs
 - Automated dead-link validation
 - Symbol-existence and CLI help-text parity checks
+- Documentation deprecation, archiving, and sunset lifecycle
 - Progressive disclosure and table-of-contents navigation

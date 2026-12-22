@@ -7,6 +7,7 @@
 - Behavior trees (selector, sequence, parallel, decorator)
 - Blackboard memory
 - Utility AI (response curves, consideration scoring)
+- Dual-utility and bucketed Utility AI selection
 - Utility hysteresis / inertia
 - Goal-oriented action planning (GOAP)
 - Hierarchical task networks (HTN)
@@ -28,9 +29,11 @@
 - AI director / pacing manager
 - Combat tokens / attack slots
 - Squad coordination
+- Squad shared blackboards and tactical intel propagation
 - Flanking / suppression
 - Tactical position queries
 - Cover evaluation
+- Tactical cover-node generation and dynamic validity scoring
 - Threat assessment / aggro tables
 
 ## Navigation and Pathfinding
@@ -41,7 +44,7 @@
 - Dynamic carving / obstacle cutting
 - Nav-tile streaming and rebuilds
 - `A*` search
-- Jump Point Search (JPS)
+- Jump Point Search (JPS) for uniform-cost grids
 - Hierarchical pathfinding (`HPA*`)
 - Any-angle pathfinding (`Theta*`)
 - Dijkstra maps

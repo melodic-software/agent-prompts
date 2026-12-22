@@ -28,13 +28,16 @@
 ## Safety and Terminal Hygiene
 
 - Non-interactive and CI safety
+- Interactive prompt timeout and non-TTY fallbacks
 - Explicit confirmation flags (`--yes`, `--force`)
 - Safe mutability (`--dry-run`, preview diffs)
 - Idempotent command re-execution
 - `NO_COLOR` and `FORCE_COLOR` conventions
+- ANSI color and OSC 8 hyperlink capability negotiation
 - Terminal environment variables (`TERM`, `PAGER`, `EDITOR`)
 - XDG Base Directory specification
 - Non-TTY suppression of spinners, progress bars, and pagers
+- Stderr-bound progress telemetry preserving clean stdout pipes
 - Graceful `SIGINT` and `SIGTERM` cleanup
 - Secret redaction from `argv`, logs, and shell history
 - Secret input via stdin or file descriptors

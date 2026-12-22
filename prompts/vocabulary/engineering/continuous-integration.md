@@ -6,7 +6,7 @@
 - Short-lived feature branches
 - Small integration batches
 - Isolated worktrees and branch hygiene
-- Merge queues and speculative merge trains
+- Merge queues, speculative merge trains, and batch bisection on failure
 - Conventional Commits
 - Linear atomic commit history
 - Protected default branches and green-main discipline
@@ -29,18 +29,16 @@
 - Tiered verification pipelines (PR vs. main vs. nightly)
 - Seconds-scale pre-commit and pre-push hook budgets
 - Parallel test sharding and fan-out execution
+- Build-matrix pruning and path-filtered workflow triggers
 - Declarative pipeline-as-code
 - Thin CI wrappers over standalone testable scripts
 - Cache-key invalidation hygiene
 - Artifact retention lifecycles
 - Auto-cancellation of superseded runs
 
-## Supply-Chain and Build Integrity
+## Runner Isolation and Credential Mechanics
 
-- SLSA provenance levels
-- Cryptographic artifact signing
-- Build attestation
-- Signed commits and release tags
 - Short-lived federated OIDC credentials
-- Automated dependency vulnerability scanning
-- Minimal non-root reproducible build images
+- Signed commits and release tags
+- Ephemeral runner secret scoping and egress confinement
+- Trusted workflow-definition separation from untrusted PR code

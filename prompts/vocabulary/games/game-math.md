@@ -5,11 +5,12 @@
 - Coordinate handedness (left-handed vs. right-handed systems)
 - Up-axis conventions (Y-up vs. Z-up) and basis conversions
 - Homogeneous coordinates and 4×4 TRS transform matrices
-- Transform composition order (scale, rotate, translate)
+- Transform composition order (T·R·S column-vector vs. S·R·T row-vector)
 - Local-to-world and world-to-local matrix inversion
 - Normal-matrix inverse-transpose transformation
 - Euler / Tait-Bryan angles and gimbal lock
 - Unit quaternions and axis-angle rotation representation
+- Dual quaternions (rigid-transform interpolation without scale shear)
 - Quaternion SLERP vs. NLERP and shortest-arc hemisphere alignment
 - Swing-twist quaternion decomposition
 - Shortest-path angle wrapping (`[-pi, pi]`) and angular deltas
@@ -53,6 +54,8 @@
 - Supercover and voxel-DDA grid traversal (every crossed cell)
 - Morton / Z-order space-filling curves for spatial locality
 - Floating-point precision loss and catastrophic cancellation
+- Reversed-Z NDC depth precision (floating-point far-plane distribution)
+- Halton and Sobol low-discrepancy quasi-random sequences
 - Relative vs. absolute epsilon tolerances for geometry predicates
 - Robust orientation predicates and degenerate-triangle guards
 - Denormal, NaN, and infinity sanitization barriers
