@@ -33,7 +33,7 @@ Distill findings into discrete, testable claims—each stating one verifiable fa
 
 Choose the check by what supports the claim:
 
-- **Settled by a primary source:** when an authoritative specification or official release note states the claim directly, check that source once. No votes are needed, however high the stakes.
+- **Settled by a primary source and not contested by credible sources:** when an authoritative specification or official release note states the claim directly, check that source once. No votes are needed, however high the stakes.
 - **Decision-critical without such a source, or contested by credible sources:** run three independent verification votes, using three isolated fresh-context verifier passes when available, or three separate audit lenses when single-threaded (primary specification check, counter-evidence search, and date/scope/methodology check).
 - **Everything else:** confirm that the cited passage supports the claim.
 

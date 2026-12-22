@@ -33,7 +33,7 @@ export const LIFECYCLE_STAGE_SPECS: readonly LifecycleStageSpec[] = [
     label: "Stage 0: Discover",
     summary:
       "Problem framing, ideation, research, requirements interview, scope, and acceptance criteria.",
-    transitionHint: "Compact to Stage 1, or Clear + handoff if >40% context",
+    transitionHint: "Compact to Stage 1, or Clear + handoff if research filled context",
     moduleIds: [
       "prompts/references/clarifying-and-scope.md",
       "prompts/references/grounding-and-evidence.md",
