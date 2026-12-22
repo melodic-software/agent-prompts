@@ -44,7 +44,7 @@
 
 ## Dependency Resolution and Monorepo Scale
 
-- Minimal Version Selection (MVS) vs. backtracking PubGrub SAT resolvers
+- Minimal Version Selection (MVS) vs. conflict-driven (PubGrub), SAT-based, and backtracking resolvers
 - Diamond dependency conflicts, unification, and multi-version isolation
 - Strict direct-dependency visibility preventing phantom transitive imports
 - Workspace hoisting vs. content-addressed symlinked package stores

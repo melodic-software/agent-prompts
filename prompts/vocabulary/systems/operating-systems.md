@@ -35,7 +35,7 @@
 - POSIX advisory (`flock`/`fcntl`) vs. mandatory file-locking semantics
 - Journaling filesystems (metadata, ordered, full) vs. copy-on-write trees
 - Dirty-page writeback throttling (`dirty_ratio`, background writeback cliffs)
-- Readiness I/O multiplexing (`epoll`, `kqueue`, completion ports)
+- Readiness I/O multiplexing (`epoll`, `kqueue`, `poll`)
 - Completion-ring async I/O (`io_uring` / IOCP) shared submission/completion queues
 - Registered fixed I/O buffers and kernel-side submission polling eliminating syscalls
 - Zero-copy kernel paths (`splice`, `tee`, `copy_file_range`) and DMA

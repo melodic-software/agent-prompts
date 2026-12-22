@@ -5,7 +5,7 @@
 - Scene-referred 32-bit float linear compositing preserving HDR energy
 - Wide-gamut ACEScg linear blending across live plates and CG renders
 - Unpremultiply-grade-premultiply discipline preventing alpha fringe halos
-- Porter-Duff merge math (over, under, plus, screen, stencil, mask)
+- Porter-Duff merge math (over, under, in/mask, out/stencil, plus) vs. screen blending
 - Disjoint-over and conjoint-over merges for shared-edge alpha seams
 - Concatenated 2D/3D transforms avoiding multi-pass resampling softness
 - Bounding-box (BBox) hygiene and overscan ROI margins for filter kernels

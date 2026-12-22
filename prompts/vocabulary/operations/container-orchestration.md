@@ -43,7 +43,7 @@
 ## Cluster Networking, Stateful Storage, and Multi-Tenancy
 
 - Container Network Interface (CNI) overlay vs. routable underlay IPAM
-- Kernel-bypass `eBPF` datapath routing replacing linear packet rule chains
+- In-kernel `eBPF` datapath routing replacing linear packet rule chains
 - Sidecar-proxy vs. node-level ambient service mesh for transparent mTLS
 - Short-lived workload identity certificates (automated X.509 mTLS rotation)
 - Layer-7 gateway traffic splitting and default-deny network policies

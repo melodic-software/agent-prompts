@@ -19,7 +19,7 @@
 - Replication factor vs. erasure coding overhead and tail-latency tradeoffs
 - Reed-Solomon `(k, m)` erasure coding stripes and degraded-read cost
 - Locally Repairable Codes (LRC) bounding cross-rack repair bandwidth
-- RAID parity levels (RAID-5/6/10) and rebuild-window dual-failure exposure
+- RAID levels (parity RAID-5/6 vs. mirrored RAID-10) and rebuild-window dual-failure exposure
 - RAID write-hole mitigation (NVRAM journals, CoW stripes, intent bitmaps)
 - End-to-end checksums stored out-of-band detecting silent bit-rot
 - Silent corruption vectors (drive firmware bugs, bus flips, phantom writes)
