@@ -2,7 +2,7 @@
 
 - `SCOPE`: `entire-repository` (`entire-repository` | `branch-diff` | `recent:<window>` | `<path>` — default sweeps every non-excluded code file across the repository; narrow with one or more paths, a branch diff against the default branch, or a recent time window such as `recent:48h`)
 - `INCLUDE_DOCS`: `false` (`false` | `true` — when `true`, include non-historical documentation files for factual staleness and dead-reference checks only, never prose rewrites or append-only records)
-- `VERIFY_LEVEL`: `standard` (`standard` | `strict` | `light` — `standard` runs one independent fresh-context refutation check over the final combined diff on whole-repo sweeps plus final cross-ecosystem verification; `strict` adds per-group refutation checks on large or lightly tested risk groups across all scopes; `light` runs canonical cross-ecosystem verification only)
+- `VERIFY_LEVEL`: `standard` (`standard` | `strict` | `light` — `standard` runs one independent fresh-context refutation check over the final combined diff on whole-repo sweeps plus final cross-ecosystem verification; `strict` also checks every changed group, in every scope; `light` runs canonical cross-ecosystem verification only)
 - `DELIVERY_MODE`: `ask-before-merge` (`ask-before-merge` | `end-to-end` | `ask-before-commit` | `read-only`)
 - `HARNESS_OVERLAY`: `auto` (`auto` | `none` | explicit overlay path or URL — if this prompt was loaded from a local checkout or remote starter alongside `harnesses/<slug>.md`, apply the matching runtime overlay; on raw copy-paste into an unrelated repository, do not search the target repository for `harnesses/` and instead use your runtime's native simplification, batching, isolation, and verification capabilities directly)
 
@@ -41,7 +41,7 @@ Run a structured, behavior-preserving simplification sweep over `SCOPE` in depen
    - Do not file backlog issues by default; retain only surviving `HUMAN-DECISION`, `TOO-LARGE`, `PROTECTED`, or unresolved items for the final report.
 
 6. **Verify and deliver:**
-   - At `VERIFY_LEVEL: standard` (for `entire-repository`), run one independent fresh-context refutation check over the final combined diff to verify behavioral equivalence and catch regressions that tests miss; at `VERIFY_LEVEL: strict`, also run per-group refutation checks on large or lightly tested risk groups.
+   - At `VERIFY_LEVEL: standard` (for `entire-repository`), run one independent fresh-context refutation check over the final combined diff to verify behavioral equivalence and catch regressions that tests miss; at `VERIFY_LEVEL: strict`, in every scope, also run one on each changed group. When only one group changed, that single check covers both.
    - Run the repository's canonical build, lint, type, and test commands across every affected ecosystem; report files with no mapped test suite honestly as unmapped rather than passing.
    - Deliver strictly per `DELIVERY_MODE`: `read-only` reports only; `ask-before-commit` leaves verified edits local/staged; `ask-before-merge` commits on an isolated branch/worktree, pushes, and opens a green pull request without merging; `end-to-end` completes merge once checks and reviews are green.
 
