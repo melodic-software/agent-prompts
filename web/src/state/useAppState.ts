@@ -1,6 +1,10 @@
 import { useCallback, useEffect, useMemo, useState } from "react";
 
-import { EMPTY_SESSION_OVERRIDES, resolveEffectiveSettings } from "../domain/assemble.ts";
+import {
+  buildSavedProfile,
+  describeSavedProfile,
+  EMPTY_SESSION_OVERRIDES,
+} from "../domain/effectiveSettings.ts";
 import { buildDocsByPath } from "../domain/markdown.ts";
 import { createGeneralSessionItem } from "../domain/sources.ts";
 import type {
@@ -242,29 +246,21 @@ export function useAppState(manifest: Manifest) {
 
   function saveSessionToProfile() {
     if (profiles.activeProfile.optInDeploy) return;
-    const eff = resolveEffectiveSettings(
+    const saved = buildSavedProfile(
       selectedItem,
       profiles.activeProfile,
       sessionOverrides,
       paramValues,
     );
     const updated: Profile = {
-      ...profiles.activeProfile,
-      wrapperOn: eff.wrapperOn,
-      lifecycleStage: eff.lifecycleStage,
-      customRuleRefs: eff.customRuleRefs,
-      codingStyleOn: eff.codingStyleOn,
-      outputMode: eff.outputMode,
-      deliveryMode: eff.deliveryMode,
-      contextLoading: eff.contextLoading,
-      defaultScope: eff.scope,
-      harness: eff.harness,
-      voiceSteOn: eff.voiceSteOn,
-      defaultVocabs: resolveVocabDocs(vocab.allVocabs, eff.vocabSlugs).map((d) => d.slug),
+      ...saved,
+      defaultVocabs: resolveVocabDocs(vocab.allVocabs, saved.defaultVocabs ?? []).map(
+        (d) => d.slug,
+      ),
     };
     profiles.applyProfileUpdate(updated);
     setSessionOverrides(EMPTY_SESSION_OVERRIDES);
-    toast.showToast(`Saved defaults to "${updated.name}"`);
+    toast.showToast(describeSavedProfile(selectedItem, updated, paramValues));
   }
 
   function handleExportJson() {
