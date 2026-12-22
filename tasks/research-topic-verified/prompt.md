@@ -31,7 +31,13 @@ Distill findings into discrete, testable claims—each stating one verifiable fa
 
 ### 4. Independent Adversarial Claim Verification
 
-For contested, high-stakes, or non-primary-sourced decision-critical claims, run three independent verification votes (using three isolated fresh-context verifier passes when available, or three separate structured audit lenses—primary specification check, counter-evidence search, and date/scope/methodology check—when single-threaded); claims settled directly by an authoritative primary specification or official release note require direct primary-source verification only. Each vote returns `Confirm`, `Refute`, or `Insufficient` backed by direct source evidence, with mutually exclusive outcomes:
+Choose the check by what supports the claim:
+
+- **Settled by a primary source and not contested by credible sources:** when an authoritative specification or official release note states the claim directly, check that source once. No votes are needed, however high the stakes.
+- **Decision-critical without such a source, or contested by credible sources:** run three independent verification votes, using three isolated fresh-context verifier passes when available, or three separate audit lenses when single-threaded (primary specification check, counter-evidence search, and date/scope/methodology check).
+- **Everything else:** confirm that the cited passage supports the claim.
+
+Each vote returns `Confirm`, `Refute`, or `Insufficient` backed by direct source evidence, with mutually exclusive outcomes:
 
 - **At least 2/3 Confirm:** Retain the claim in conclusions and note any dissenting `Refute` or `Insufficient` vote explicitly.
 - **At least 2/3 Refute:** Drop the claim from conclusions or downgrade it explicitly to `Contested / Unverified` alongside the refuting evidence.
