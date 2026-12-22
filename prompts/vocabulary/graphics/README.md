@@ -1,6 +1,6 @@
 # Computer Graphics
 
-Real-time staging, 2D sprite/vector pipelines, 3D PBR/stylized rendering, GPU compute/voxel programming, XR stereoscopy, color science, and raster image processing.
+Real-time staging, 2D sprite/vector pipelines, 3D PBR/stylized rendering, GPU compute/voxel programming, graphics scalability, XR stereoscopy, color science, and raster image processing.
 
 ## Vocabulary Index
 
@@ -27,10 +27,11 @@ Real-time staging, 2D sprite/vector pipelines, 3D PBR/stylized rendering, GPU co
 | Character Animation | [character-animation.md](character-animation.md) | Realtime, 3D | `3d-asset-pipeline`, `melee-combat`, `game-feel`, `motion` | 3D skeletal rigging, FACS/visemes, mocap cleanup, blend trees, motion matching, IK, foot-skate suppression, and ragdolls |
 | 3D Asset Pipeline | [3d-asset-pipeline.md](3d-asset-pipeline.md) | 3D | `pbr-materials`, `character-animation`, `concept-art`, `realtime-rendering` | Mesh topology, UV packing, trim sheets, cage baking, LOD chains, impostors, collision hulls, and glTF/OpenUSD |
 | Stylized Rendering | [stylized-rendering.md](stylized-rendering.md) | Realtime, 3D | `art-direction`, `pbr-materials`, `light-transport`, `design-styles` | Cel/toon bands, custom normals, hull/edge outlines, hatching, halftone, painterly/retro/voxel aesthetics, and stylized foliage |
-| Real-Time Rendering | [realtime-rendering.md](realtime-rendering.md) | Realtime, 3D | `gpu-programming`, `light-transport`, `pbr-materials`, `game-architecture`, `runtime-performance` | Frame budgets, forward/deferred/visibility pipelines, frame graphs, culling, meshlets, post-processing, and TAA |
+| Real-Time Rendering | [realtime-rendering.md](realtime-rendering.md) | Realtime, 3D | `gpu-programming`, `graphics-scalability`, `light-transport`, `pbr-materials`, `game-architecture`, `runtime-performance` | Frame budgets, forward/deferred/visibility pipelines, frame graphs, culling, meshlets, post-processing, and TAA |
 | Light Transport | [light-transport.md](light-transport.md) | Realtime, 3D | `realtime-rendering`, `gpu-programming`, `pbr-materials`, `color-science`, `horror-mechanics` | Path tracing, hardware ray tracing, radiometry, global illumination, shadow maps, AO, reflections, and volumetric media |
 | PBR Materials | [pbr-materials.md](pbr-materials.md) | Realtime, 3D | `light-transport`, `3d-asset-pipeline`, `stylized-rendering`, `color-science` | Microfacet BRDFs, energy conservation, metallic/roughness workflows, OpenPBR/MaterialX, subsurface, weathering, and water |
 | GPU Programming | [gpu-programming.md](gpu-programming.md) | Realtime, 2D, 3D | `realtime-rendering`, `light-transport`, `game-math`, `game-tooling` | Bind groups, UBO/SSBO alignment, staging rings, browser GPU recovery, compute scans/compaction, shader IR/fp16 hygiene, and sparse voxel SVO/brickmaps |
+| Graphics Scalability | [graphics-scalability.md](graphics-scalability.md) | Realtime, 2D, 3D | `realtime-rendering`, `color-science`, `game-tooling`, `runtime-performance`, `game-ui` | Hardware auto-detection, VRAM budget meters, quality tier ladders, display/HDR calibration, neural super-resolution, frame generation, PSO pre-warming, and built-in benchmarks |
 
 ### Imaging
 
@@ -48,3 +49,4 @@ Real-time staging, 2D sprite/vector pipelines, 3D PBR/stylized rendering, GPU co
 | 2.5D Sprite-in-3D Diorama | `game-cameras`, `2d-rendering`, `pixel-art`, `2d-animation`, `stylized-rendering`, `game-vfx` | Hybrid 2D pixel sprites lit and staged inside stylized 3D diorama worlds |
 | 3D Photoreal PBR Pipeline | `game-cameras`, `realtime-rendering`, `light-transport`, `pbr-materials`, `3d-asset-pipeline`, `character-animation`, `color-science` | Physically based 3D lookdev, lighting, materials, and real-time frame-budget engineering |
 | Custom GPU Pipeline | `gpu-programming`, `realtime-rendering`, `light-transport`, `pbr-materials`, `game-math`, `game-tooling` | Zero-engine or custom browser/native GPU shader pipelines, compute passes, sparse voxels, physically based lighting, and headless GPU verification |
+| AAA Graphics Settings | `graphics-scalability`, `realtime-rendering`, `color-science`, `game-tooling`, `runtime-performance`, `game-ui` | Designing PC/console graphics menus, VRAM meters, hardware auto-detection, neural upscaling/frame generation, HDR calibration, and built-in benchmarks |
