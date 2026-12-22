@@ -78,56 +78,50 @@
     "harnesses": ["claude-code"],
     "stages": {
       "code-review": {
-        "enabled": true,
-        "harness": "claude-code",
         "profile": {
           "workType": "review",
           "capabilityTier": "frontier"
         },
         "effort": "medium",
-        "mode": "enforcing",
-        "escalateOn": ["findings"],
         "maxTurns": 25
       },
       "security-review": {
-        "enabled": true,
-        "harness": "claude-code",
         "profile": {
           "workType": "security",
           "capabilityTier": "frontier"
         },
         "effort": "high",
-        "mode": "enforcing",
-        "escalateOn": ["findings"],
         "maxTurns": 25
-      },
-      "spec-verify": {
-        "enabled": false,
-        "profile": {
-          "workType": "review",
-          "capabilityTier": "balanced"
-        },
-        "mode": "off",
-        "skipPaths": ["docs/**", "**/*.md"]
-      },
-      "pull-request-unblocking": {
-        "enabled": false,
-        "profile": {
-          "workType": "coding",
-          "capabilityTier": "balanced"
-        }
-      },
-      "pull-request-merging": {
-        "enabled": false
       }
     }
   },
   "stages": {
     "checks": { "enabled": true },
+    "code-review": {
+      "enabled": true,
+      "mode": "enforcing",
+      "escalateOn": ["findings"]
+    },
+    "security-review": {
+      "enabled": true,
+      "mode": "enforcing",
+      "escalateOn": ["findings"]
+    },
     "merge-risk": {
       "enabled": true,
       "mode": "tiered",
       "escalateOn": ["security-path", "billing"]
+    },
+    "spec-verify": {
+      "enabled": false,
+      "mode": "off",
+      "skipPaths": ["docs/**", "**/*.md"]
+    },
+    "pull-request-unblocking": {
+      "enabled": false
+    },
+    "pull-request-merging": {
+      "enabled": false
     }
   },
   "capabilities": {
