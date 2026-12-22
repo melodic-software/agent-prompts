@@ -33,7 +33,7 @@
 - Durability barriers (`fsync`, `fdatasync`, Force Unit Access `FUA`)
 - Crash-safe POSIX temp-file write, `fsync`, atomic `rename`, dir `fsync`
 - Torn-write detection and `4 KiB` physical vs. `512 B` logical alignment
-- Copy-on-write (CoW) redirect-on-write snapshots and writable volume clones
+- Copy-on-write (copy old block, then overwrite) vs. redirect-on-write (write new location) snapshots and writable volume clones
 - Thin provisioning over-allocation pools and space-exhaustion cliffs
 - Block-level discard alignment and thin-pool metadata exhaustion recovery
 - Write-intent logs and journal replay fencing after unclean power loss

@@ -3,7 +3,7 @@
 ## Shot Grammar, Framing, and Composition
 
 - Shot-size grammar (EWS, WS, FS, MWS, MS, MCU, CU, ECU scale)
-- Headroom, lead room (looking room), and nose-room framing balance
+- Headroom and lead room (nose room / looking room) framing balance
 - Frame-within-a-frame architectural masking and foreground layering
 - Vertical camera-angle psychology (eye-level, low, high) vs. canted Dutch roll
 - Short-siding vs. open-space framing tension against the frame edge
@@ -36,7 +36,7 @@
 - Translational camera rigs (dolly, slider, track, pedestal, crane, jib, cable-cam)
 - Rotational and stabilized rigs (pan, tilt, roll, gimbal, handheld)
 - Body-mounted mechanical stabilizers vs. three-axis motorized gimbals
-- Focal-distance contra-zoom (synchronized track-and-zoom warp)
+- Dolly zoom / contra-zoom (counter-moving camera distance and focal length to hold subject size while perspective warps)
 - Matching lens height, eye-level continuity, and focal-length discipline
 
 ## Cinematic Lighting and Contrast Control

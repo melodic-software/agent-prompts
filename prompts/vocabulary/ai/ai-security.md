@@ -20,8 +20,8 @@
 - Delegated-identity and confused-deputy tool abuse prevention
 - Artifact-scope confinement (blocking out-of-scope recipient redirects)
 - Covert-channel data exfiltration (image beacons, URL parameter leaks)
-- Tiered action-classifier policy (allow, overridable, absolute deny)
-- Four-axis policy-rule audit (clarity, completeness, conflicts, action)
+- Tiered action-classifier policy (allow, overridable deny, absolute deny)
+- Four-axis policy-rule audit (clarity, completeness, conflicts, actionability)
 - Ephemeral agent sandboxing and least-privilege capability scoping
 - Input and output guardrail classifiers (policy and attack detection)
 - PII, credential, and secret egress filtering across prompts and tools
@@ -46,5 +46,5 @@
 - Mechanistic interpretability (linear probes for deception and intent)
 - Sparse Autoencoders (SAEs) for monosemantic feature circuit auditing
 - Activation steering and representation engineering for behavior control
-- Cryptographic text watermarking (greenlist detection vs. paraphrasing)
+- Statistical text watermarking (greenlist token-bias detection vs. paraphrasing)
 - Imperceptible media watermarking and C2PA synthetic-media provenance

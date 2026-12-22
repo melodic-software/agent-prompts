@@ -36,7 +36,7 @@
 - Journaling filesystems (metadata, ordered, full) vs. copy-on-write trees
 - Dirty-page writeback throttling (`dirty_ratio`, background writeback cliffs)
 - Readiness I/O multiplexing (`epoll`, `kqueue`, `poll`)
-- Completion-ring async I/O (`io_uring` / IOCP) shared submission/completion queues
+- Completion-based async I/O (`io_uring` shared submission/completion rings vs. IOCP completion ports)
 - Registered fixed I/O buffers and kernel-side submission polling eliminating syscalls
 - Zero-copy kernel paths (`splice`, `tee`, `copy_file_range`) and DMA
 - Block-layer I/O merging and page-cache vs. `O_DIRECT` bypass paths
