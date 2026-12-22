@@ -62,6 +62,8 @@
 - Spring-damper secondary motion
 - Ragdoll
 - Active / powered ragdoll
+- Stable-PD (SPD) joint-torque pose-tracking controllers
+- Ragdoll-to-animation get-up pose matching and state blending
 - Physical hit reactions
 - Directional additive hit-reactions
 - Hair / fur strands and cloth simulation

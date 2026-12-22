@@ -8,7 +8,7 @@ Test engineering, adversarial verification, static program analysis, determinist
 
 | Title | File | Scope | Related | When to Load |
 | :--- | :--- | :--- | :--- | :--- |
-| Testing | [testing.md](testing.md) | Universal | `adversarial-testing`, `code-craft`, `continuous-integration`, `debugging` | TDD, exploratory charters, pairwise arrays, test doubles, behavioral/contract coverage, and hermetic fixtures |
+| Testing | [testing.md](testing.md) | Universal | `adversarial-testing`, `code-craft`, `continuous-integration`, `debugging` | TDD, exploratory charters, pairwise arrays, test doubles, behavioral/contract coverage, hermetic fixtures, repo-local Feature Maps, and agent-in-the-loop verification |
 | Adversarial Testing | [adversarial-testing.md](adversarial-testing.md) | Universal, Backend | `testing`, `security`, `formal-methods`, `distributed-systems` | Fuzzing, property-based testing, mutation testing, fault injection, and deterministic simulation testing |
 | Debugging | [debugging.md](debugging.md) | Universal | `observability`, `testing`, `runtime-performance`, `concurrency` | Root-cause isolation, deterministic reproduction, bisection, hypothesis testing, runtime sanitizers, and diagnostics |
 

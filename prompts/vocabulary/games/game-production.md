@@ -4,9 +4,12 @@
 
 - Paper prototype and tabletop rules validation
 - Toy / feel prototype (core 30-second verb sandbox)
+- Prototype quarantine (strictly isolating throwaway exploration code from production architecture to prevent technical debt)
 - Greybox / blockout playability milestone
 - First-playable (end-to-end core loop proof)
+- Pre-production greenlight gate (formal proof of fun, art target, technical feasibility, and scope before scaling full production)
 - Vertical slice (ship-quality representative cross-section)
+- Vertical-slice end-to-end pipeline proof (validating asset authoring, build automation, and runtime budgets through every department)
 - Horizontal slice (full-breadth structural skeleton)
 - Feature-complete / content-complete Alpha milestone
 - Polish, optimization, and bug-bar Beta milestone
@@ -15,6 +18,9 @@
 - Scope triage, cut-lists, and kill-criteria gates
 - Asset-pipeline validation and build-size regression alarms
 - Living design-pillars document (cross-team decision filter)
+- Cross-discipline department handoffs and feature pods (co-locating design, art, audio, and engineering around playable vertical features)
+- Toolmaking-alongside-game-making (budgeting continuous authoring-pipeline and live-tuning investment in lockstep with content production)
+- Shared modular core vs. title-specific Rule-of-Three governance (promoting game code into shared libraries only after three proven cross-title uses)
 
 ## Playtesting and Player Research
 
@@ -31,6 +37,7 @@
 - Accessibility playtesting with disabled players
 - Closed technical alpha and public load-test betas
 - Playtest-issue severity triaging and rapid iteration cycles
+- Continuous playtesting cadence and symptom-vs.-prescription triage (weekly player observation diagnosing root UX symptoms over literal player fixes)
 
 ## Quality Assurance, Soak Testing, and Certification
 

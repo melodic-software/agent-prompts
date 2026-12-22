@@ -35,6 +35,9 @@
 - Shape grammars
 - L-systems
 - Parametric rule expansion
+- SDF-CSG procedural prop and hard-surface asset assembly
+- Half-edge topological extrusion grammars for architectural and prop shells
+- Seeded parametric prop variation sweeps across silhouette and detail dimensions
 - Generative space / expressive range analysis
 - Mixed-initiative procedural generation
 - Grammar / Markov procedural text generation

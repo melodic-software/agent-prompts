@@ -3,6 +3,8 @@
 ## Sequential Visual Narrative and Boards
 
 - Beat boards (key emotional turns, tonal beats, and story-arc milestones)
+- Interactive beat boards (branching player-agency decision nodes, fail-state forks, and dynamic camera-control handoffs)
+- Mechanic-sequence storyboards (panel-by-panel input, anticipation, active-window, feedback, and recovery breakdowns for gameplay verbs)
 - Thumbnailing and rough gesture passes for rapid staging iteration
 - Shooting boards and production storyboards (shot-numbered panels)
 - Panel aspect-ratio framing and focal-point flow across adjacent cuts
@@ -33,6 +35,7 @@
 - Boardomatics and story reels (timed still panels cut to scratch audio)
 - Camera-rostrum story reels (timed pan, scan, and zoom passes over panels)
 - 2D animatics (multi-plane parallax layers, breakdown poses, rough FX)
+- Real-time in-engine animatic blocking (playable timing passes combining greybox cameras, rough animation holds, and gameplay handoff triggers)
 - Timing charts and storyboard-to-exposure-sheet (X-sheet) frame counts
 - Scratch dialogue, temp score, and rough SFX spotting for pacing tests
 - Slug-frame duration budgeting (holding beats for visual comprehension)

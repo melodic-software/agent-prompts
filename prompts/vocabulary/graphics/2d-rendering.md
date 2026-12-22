@@ -3,6 +3,7 @@
 ## Sprite Pipeline, Atlasing, and Batching
 
 - Uniform sprite sheets vs. tightly packed texture atlases
+- Deterministic rectangle bin-packing algorithms (MaxRects, Skyline, guillotine)
 - Dynamic and static sprite batching (single-draw quad submission)
 - Texture-array and bindless multi-atlas sprite rendering
 - Atlas edge-extrusion padding and texel-bleed prevention
@@ -26,6 +27,8 @@
 - Front-to-back opaque cutout vs. back-to-front translucent passes
 - Depth-buffer write masking for 2.5D hybrid 2D/3D occlusion
 - Foreground-background parallax render buckets
+- Horizon-anchored vs. world-anchored parallax zoom compensation
+- Seamless horizontal and vertical parallax wrap-around tiling
 - Stencil-masked portal cutouts and reveal silhouettes
 - Planar clip rectangles and scissor-box layer masking
 

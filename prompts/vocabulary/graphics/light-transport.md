@@ -9,6 +9,7 @@
 - Path tracing
 - Hardware ray tracing / ray queries
 - Acceleration structures (BVH / BLAS / TLAS)
+- GPU BVH construction and traversal (SAH, LBVH, wide stackless nodes)
 - Monte Carlo integration
 - Importance sampling / Multiple Importance Sampling (MIS)
 - Low-discrepancy sequences (Sobol, Halton, stratified)
@@ -17,6 +18,8 @@
 - ReSTIR (DI / GI) / stochastic many-light sampling
 - Path guiding (learned directional sampling distributions)
 - Spectral path tracing (wavelength-sampled dispersion and fluorescence)
+- Progressive path-tracing accumulation reset on camera or scene motion
+- Firefly luminance clamping and variance-guided adaptive sampling
 
 ## Direct Lighting, Composition, and Global Illumination
 
@@ -33,6 +36,7 @@
 - Radiance cache / irradiance cache
 - Dynamic diffuse GI probes (DDGI)
 - Surfels / voxel GI
+- Voxel Cone Tracing (VCT) for multi-bounce diffuse and glossy GI
 - Screen-space GI (SSGI)
 - Light probes / spherical harmonics (SH) / baked lightmaps
 - Image-based lighting (IBL) / prefiltered environment maps (split-sum)
@@ -61,8 +65,10 @@
 - Atmospheric scattering (Rayleigh / Mie)
 - Aerial perspective
 - Volumetric fog / froxels
+- Temporal froxel reprojection with blue-noise depth jittering
 - Height fog
 - God rays / light shafts
+- Screen-space radial blur vs. shadow-map volumetric light shafts
 - Volumetric clouds
 - Participating media
 - Henyey-Greenstein phase function

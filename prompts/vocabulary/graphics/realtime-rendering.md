@@ -12,6 +12,8 @@
 - GPU timestamp profiling
 - Thermal throttling
 - Register pressure / wave occupancy
+- Pareto-frontier quality-vs.-frame-time exploration (perceptual fidelity vs. GPU cost)
+- Closed-loop dynamic quality governors (hysteresis thresholds, PID scaling)
 
 ## GPU Pipeline Architecture
 
@@ -20,6 +22,7 @@
 - Render graph / frame graph (aliasing, barrier scheduling)
 - Reverse-Z depth buffer
 - Early-Z / Z-prepass
+- Thin-GBuffer pre-pass (compact normals, roughness, and depth before shading)
 - Multiple render targets (MRT) / stencil masking
 - GPU synchronization (barriers, fences, semaphores)
 - Swapchain / VSync / VRR / mailbox presentation
@@ -60,13 +63,16 @@
 - Color grading / LUT / white balance
 - Depth of field / bokeh / motion blur
 - Bloom / glare / lens flare / halation
+- Karis-average progressive downsample-upsample bloom pyramid (firefly suppression)
 - Chromatic aberration / vignetting / lens distortion
 - Film grain / sensor noise
 - Temporal anti-aliasing (TAA) / temporal upscaling (TAAU)
 - MSAA / FXAA / SMAA
 - Ghosting / disocclusion / motion vectors
 - Neighborhood clamping / variance clipping
+- Hard camera-cut temporal-history flush (discontinuity reset across cuts)
 - Spatial-temporal denoising (SVGF / a-trous)
+- Denoiser albedo demodulation/remodulation with normal/depth edge-stopping weights
 - Specular aliasing / mip mapping / anisotropic filtering
 - Temporal stability / flicker / blue noise dithering
 

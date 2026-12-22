@@ -6,6 +6,8 @@
 - Diegetic UI (in-world physical readouts)
 - Spatial UI (world-anchored floating signifiers)
 - Meta UI (full-screen sensory overlays)
+- Diegetic-to-non-diegetic register consistency (unifying typography, iconography, color coding, and motion grammar across in-world and screen-space layers)
+- In-world state replacement (conveying health, ammo, cooldowns, or threats through physical world cues instead of redundant HUD meters)
 - Dynamic / contextual HUD auto-hide
 - Minimalist and HUD-less toggle modes
 - 10-foot UI legibility (living-room viewing scale)

@@ -22,11 +22,13 @@
 - Depth-normal discontinuity screen-space outlines (Roberts Cross / Laplacian)
 - Material-ID and UV-seam crease mask outline injection
 - Distance-compensated screen-space stroke width scaling
+- Jump-Flood Algorithm (JFA) screen-space silhouette outlines
 - Tonal Art Maps (TAMs) for mip-stable real-time cross-hatching
 - Object-space and triplanar procedural pen-and-ink hatching
 - Halftone / Ben-Day dot screening driven by luminance bands
 - Screen-tone comic shadow overlays locked to view or surface space
 - Painterly Kuwahara and anisotropic oil-brushstroke post filters
+- Brush-stroke normal and UV perturbation for painterly surface breakup
 - Watercolor pigment pooling, wet-edge granulation, and paper-grain overlays
 
 ## Low-Poly, Retro, Voxel, and Miniature Aesthetics
@@ -54,5 +56,6 @@
 - Gradient-mapped atmospheric distance fog (depth-color key framing)
 - Stylized specular brush strokes and hand-painted wear masks
 - Rim-separated character-from-background contrast biasing
+- Per-character focal-length flattening (telephoto vertex projection for hero silhouettes)
 - Stylized shadow-catcher blobs and tinted contact anchors
 - World-space cloud-shadow scrolling overlays

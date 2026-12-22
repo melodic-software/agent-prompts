@@ -26,6 +26,8 @@
 - Side loops and optional risk-reward spurs
 - Hub-and-spoke spatial layout
 - Interconnected shortcut loops
+- Spatial permeability (multi-route traversal connectivity and openness between adjacent spaces)
+- Threshold transitions and liminal vestibules (architectural transition zones signaling state, tone, or rule shifts)
 - Lock-and-key topology (physical, ability, knowledge locks)
 - One-way valves and drop-downs
 - Backtracking with transformed context
@@ -51,7 +53,9 @@
 - Silhouette readability against background noise
 - Reveal vista / threshold framing
 - Architectural foreshadowing (early destination glimpses)
+- Enfilade and architectural promenade (aligned doorway vistas and choreographed spatial reveal sequences)
 - Spatial landmark triangulation (open-world orientation)
+- Lynch cognitive-mapping spatial grammar (paths, edges, districts, nodes, and landmarks anchoring mental maps)
 - Audio wayfinding cues
 - Anti-confusion geometry (asymmetric rooms, distinct corner cues)
 
@@ -61,6 +65,7 @@
 - Safe introduction room (zero-stakes mechanic sandbox)
 - Compound mechanic escalation (twist pairing)
 - Tension-and-release traversal cadence
+- Environmental pacing rests / spatial breathing room (low-pressure vistas and calm intervals absorbing encounter peaks)
 - Pacing beat charts (intensity over traversal distance)
 - Patrol-route and stealth-pocket geometry
 - Environmental storytelling vignettes
