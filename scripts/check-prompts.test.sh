@@ -31,6 +31,17 @@ make_baseline_fixture() {
 - Prompts base: `<PROMPTS_BASE_URL>`
 - Harness adapter: `adapters/<slug>.md`
 
+## Boundaries
+
+### Ask First
+
+- Destructive actions outside task scope.
+- External posts or installing host tools.
+
+### Never
+
+- Fabricate output.
+
 ## Read When
 
 | Trigger | Read |
@@ -97,6 +108,11 @@ EOF
 ## Defaults
 
 - `DELIVERY_MODE`: `ask-before-merge`
+
+## Ask First
+
+- Destructive actions outside task scope.
+- External posts or installing host tools.
 
 ## Task
 EOF
@@ -482,6 +498,44 @@ test_standalone_universal_leaks() {
     --prompts-dir "$dir/prompts"
 }
 
+test_standalone_universal_ask_first_stops() {
+  local dir
+  dir="$(run_case_dir standalone-missing-stop)"
+  delete_lines_containing "$dir/starters/standalone-universal.md" 'External posts or installing host tools.'
+  assert_fail_match "standalone-universal.md missing a ROOT.md Ask First stop fails" \
+    "missing Ask First stop from .*ROOT.md: - External posts or installing host tools." \
+    --prompts-dir "$dir/prompts"
+
+  dir="$(run_case_dir standalone-reworded-stop)"
+  replace_literal_in_file "$dir/starters/standalone-universal.md" 'outside task scope.' 'when they seem risky.'
+  assert_fail_match "standalone-universal.md rewording a ROOT.md Ask First stop fails" \
+    "missing Ask First stop from .*ROOT.md: - Destructive actions outside task scope." \
+    --prompts-dir "$dir/prompts"
+
+  dir="$(run_case_dir root-without-stops)"
+  delete_lines_containing "$dir/prompts/ROOT.md" '### Ask First'
+  sync_fixture_self_contained "$dir"
+  assert_fail_match "ROOT.md without Ask First stops fails" \
+    "has no Ask First stops" \
+    --prompts-dir "$dir/prompts"
+}
+
+test_end_to_end_merge_gate() {
+  local dir gate='Do not merge, enable auto-merge, or join a merge queue until every required check and every review the repository runs has passed.'
+  dir="$(run_case_dir end-to-end-without-merge-gate)"
+  # shellcheck disable=SC2016  # backticks match literal Markdown inline code delimiters
+  insert_after_literal_in_file "$dir/tasks/sample-task/prompt.md" '- `OUTPUT_MODE`' '- `DELIVERY_MODE`: `end-to-end` (`end-to-end` | `ask-before-merge`)'
+  # shellcheck disable=SC2016  # backticks match literal Markdown inline code delimiters
+  insert_after_literal_in_file "$dir/tasks/sample-task/README.md" '| `OUTPUT_MODE`' '| `DELIVERY_MODE` | `end-to-end` | `end-to-end` |'
+  assert_fail_match "task defaulting to end-to-end without the merge gate fails" \
+    "defaults to end-to-end without the merge gate" \
+    --prompts-dir "$dir/prompts"
+
+  printf '\n%s\n' "$gate" >>"$dir/tasks/sample-task/prompt.md"
+  assert_pass "task defaulting to end-to-end with the merge gate passes" \
+    --prompts-dir "$dir/prompts"
+}
+
 test_closed_set_category_and_slot() {
   local dir
   dir="$(run_case_dir bad-category)"
@@ -845,6 +899,8 @@ main() {
   test_parameter_parity_drift
   test_host_path_in_verbatim
   test_standalone_universal_leaks
+  test_standalone_universal_ask_first_stops
+  test_end_to_end_merge_gate
   test_closed_set_category_and_slot
   test_slice_readme_unlinked_prompt
   test_prompts_readme_toc_check

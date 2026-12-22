@@ -12,17 +12,19 @@
 
 Drain the open backlog for `TARGET` cleanly according to the parameter values above, honoring repository policies, peer ownership, and existing alignment processes.
 
+**Merge gate (every pull request, every `DELIVERY_MODE`):** Do not merge, enable auto-merge, or join a merge queue until every required check and every review the repository runs has passed on the pull request's current head commit. A missing, pending, failed, cancelled, or outdated result has not passed: fix the cause, or leave the pull request open and report it. When the repository runs no review, required checks alone decide.
+
 1. **Survey live state first:** Inspect all open pull requests, matching work items (`WORK_ITEM_FILTER`), active branches/worktrees, and recent commits in `TARGET`. Leave actively peer-owned items untouched and list any holds or dependencies explicitly.
 
 2. **Drain open pull requests (when `WORK_SCOPE` is `pull-requests` or `all`):**
    - Rank PRs by impact, mergeability, and dependency order.
    - Under `read-only`, report the disposition plan without mutating PRs, branches, or files.
-   - Otherwise, for each valid PR: resolve failing checks, review feedback, and merge conflicts in an isolated worktree, verify all automated checks are green, and complete commit, push, and merge steps per `DELIVERY_MODE` (`ask-before-commit` stops after local verification, `ask-before-merge` stops after green PR checks before merge, `end-to-end` completes merge cleanly).
+   - Otherwise, for each valid PR: resolve failing checks, review feedback, and merge conflicts in an isolated worktree, verify all automated checks are green, and complete commit, push, and merge steps per `DELIVERY_MODE` (`ask-before-commit` stops after local verification, `ask-before-merge` stops after green PR checks before merge, `end-to-end` completes the merge once the merge gate passes).
    - For deprecated, superseded, or stale PRs: under `close-with-evidence`, close each with concise evidence naming the superseding commit, PR, or reason; under `leave-open`, flag each in the closeout ledger without closing it.
 
 3. **Drain workable work items (when `WORK_SCOPE` is `work-items` or `all`):**
    - Evaluate every matching work item for a clear goal, intent, vision, scope, and verifiable acceptance criteria.
    - For any item lacking clear alignment, apply `UNCLEAR_ITEM_ACTION`: under `interview-first`, run a structured requirements interview (using your runtime's native interview capability or inline sequential questions) and lock the plan before writing code; under `skip-and-report`, skip it with the exact missing alignment details.
-   - For every clearly aligned workable item (unless `DELIVERY_MODE` is `read-only`): implement in an isolated feature branch/worktree, run build, lint, type, and automated test checks, verify the live end-to-end outcome against the item's acceptance criteria, and handle commit, PR creation, review fixes, and merge per `DELIVERY_MODE`.
+   - For every clearly aligned workable item (unless `DELIVERY_MODE` is `read-only`): implement in an isolated feature branch/worktree, run build, lint, type, and automated test checks, verify the live end-to-end outcome against the item's acceptance criteria, and handle commit, PR creation, review fixes, and merge per `DELIVERY_MODE` and the merge gate.
 
-4. **Closeout ledger:** Report merged PRs, closed or flagged stale PRs (with evidence), completed work items, items awaiting alignment or human decisions, and remaining open counts (`0` target for in-scope workable items), and any task or environment problems hit during the run (missing files, credentials that fail, tools that fail without an error) with the exact symptom.
+4. **Closeout ledger:** Report merged PRs, closed or flagged stale PRs (with evidence), completed work items, items awaiting alignment, human decisions, or the merge gate, and remaining open counts (`0` target for in-scope workable items), and any task or environment problems hit during the run (missing files, credentials that fail, tools that fail without an error) with the exact symptom.
