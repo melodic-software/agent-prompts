@@ -2,7 +2,7 @@
 
 ## Scaling Laws, Corpus Curation, and Context Extension
 
-- Compute-optimal (Chinchilla) vs. inference-optimal over-training laws
+- Compute-optimal vs. inference-optimal over-training scaling laws
 - Loss-to-downstream capability prediction and scaling-law extrapolation
 - Pretraining corpus curation, domain weighting, and quality filtering
 - Fuzzy deduplication (MinHash-LSH) and exact substring deduplication

@@ -34,7 +34,7 @@
 - Cross-origin preconnect warm-up cost vs. socket-pool contention
 - HTTP `103 Early Hints` pre-response stylesheet and hero warm-up
 - Speculation Rules API document `prefetch` and full `prerender`
-- Speculation eagerness tiers (`conservative`, `moderate`, `eager`)
+- Speculation eagerness tiers (`conservative`, `moderate`, `eager`, `immediate`)
 - HTTP/2 and HTTP/3 stream prioritization and compression (Brotli, Zstandard)
 - Connection reuse, TLS resumption, and CDN edge-cache hit ratios
 

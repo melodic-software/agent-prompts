@@ -45,7 +45,7 @@ Genre-specific gameplay mechanics spanning action, strategy, simulation, and atm
 | Preset | Vocabularies | When to Use |
 | :--- | :--- | :--- |
 | 2D Pixel-Art Platformer | `game-design`, `game-feel`, `level-design`, `platformer-mechanics`, `game-cameras`, `2d-rendering`, `pixel-art`, `tilemaps`, `2d-animation`, `game-vfx` | Tight 2D side-scrolling action-platformers with pixel-art craft and responsive traversal |
-| 3D Stylized Melee Adventure | `game-design`, `game-feel`, `level-design`, `melee-combat`, `game-cameras`, `stylized-rendering`, `3d-asset-pipeline`, `character-animation`, `game-vfx`, `interactive-audio` | Third-person 3D melee exploration and expressive non-photorealistic worlds |
+| 3D Stylized Melee Adventure | `game-design`, `game-feel`, `level-design`, `encounter-design`, `melee-combat`, `game-cameras`, `stylized-rendering`, `3d-asset-pipeline`, `character-animation`, `game-vfx`, `interactive-audio` | Third-person 3D melee exploration, boss encounters, and expressive non-photorealistic worlds |
 | Tactical Roguelite Deckbuilder | `game-design`, `game-ui`, `game-economy`, `tactics-mechanics`, `roguelike-mechanics`, `card-mechanics`, `procedural-generation` | Grid-based turn-tactical runs driven by card drafting, synergies, and procedural encounters |
 | First-Person Stealth Horror | `game-design`, `level-design`, `game-ai`, `horror-mechanics`, `stealth-mechanics`, `spatial-audio`, `light-transport` | Atmospheric first-person dread with scarcity, stealth evasion, stalker AI, and spatial sound |
 | Colony Automation Sim | `game-design`, `game-economy`, `narrative-design`, `simulation-systems`, `game-ui`, `tilemaps`, `2d-rendering` | Agent-driven colony builders, town sims, and logistics-focused automation games |
