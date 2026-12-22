@@ -44,6 +44,7 @@
 - Pit-stop strategy (tire-compound swaps, fuel load, undercut)
 - Tire-wear degradation and fuel-mixture economy modes
 - Dynamic weather transitions (drying line, aquaplaning puddles)
+- Per-wheel localized puddle-depth hydroplaning sampling (modulating per-tire grip, rolling resistance, aquaplaning onset, and asymmetric yaw torque from terrain water-depth maps)
 - Track rubbering-in grip evolution and off-line marbles
 - Sector split timers, delta bars, and ghost-lap comparisons
 - Launch-control timing and rolling vs. standing grid starts

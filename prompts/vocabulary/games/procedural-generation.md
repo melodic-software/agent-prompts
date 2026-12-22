@@ -45,6 +45,7 @@
 ## Biomes, Flora, and Terrain Worlds
 
 - Biome / ecotope rules
+- Dynamic seasonal and weather-state world blending (interpolating foliage palettes, snow/wetness accumulation, wind intensity, and biome hazards)
 - Climate / elevation / moisture maps (Whittaker classification)
 - Procedural scattering
 - Density masks

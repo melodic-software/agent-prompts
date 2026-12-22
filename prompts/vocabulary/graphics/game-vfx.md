@@ -36,6 +36,7 @@
 
 - Screen-space heat-haze and radial shockwave refraction passes
 - Layered rain, snow, and sandstorm weather sheets around the camera
+- GPU surface-space dynamic raindrop and windshield-wiper advection (speed-coupled airflow shear, gravity, trail merging, refraction normals, and swept wiper clear masks)
 - Ambient atmospheric motes (dust, embers, spores, fireflies)
 - Pre-fractured Voronoi destruction and structural collapse chunks
 - Dynamic debris settling, fade-out, and sleeping-body cleanup

@@ -53,7 +53,7 @@
 - Semi-implicit (symplectic) Euler integration
 - Verlet integration
 - Runge-Kutta (RK4) integration (smooth unconstrained ballistics / orbits)
-- Physics sub-stepping
+- High-frequency decoupled physics sub-stepping (240–480 Hz deterministic simulation ticks decoupled from render frame rate for vehicle suspension and stiff contacts)
 - Static vs. kinematic vs. dynamic rigid bodies
 - Trigger volumes
 - Character controller capsule sweep
