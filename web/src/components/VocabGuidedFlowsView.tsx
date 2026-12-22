@@ -35,33 +35,6 @@ interface VocabGuidedFlowsViewProps {
   readonly onInspect: (slug: string, context: VocabInspectContext) => void;
 }
 
-const ORIENTATION_MODES: readonly {
-  readonly mode: VocabViewMode;
-  readonly title: string;
-  readonly desc: string;
-}[] = [
-  {
-    mode: "flows",
-    title: "Guided Flows",
-    desc: "End-to-end staged lifecycle from cheap throwaway Pre-Vis to maintenance.",
-  },
-  {
-    mode: "domains",
-    title: "Explore by Domain",
-    desc: "Jump straight into a Bounded Context to inspect its specialist slices.",
-  },
-  {
-    mode: "all",
-    title: "All Lists",
-    desc: "Search and filter every vocabulary slice by execution-substrate Scope.",
-  },
-  {
-    mode: "packages",
-    title: "Presets",
-    desc: "Single-session task bundles for audits, sweeps, and focused craft.",
-  },
-];
-
 interface FlowStageCardProps {
   readonly flow: VocabFlow;
   readonly stage: VocabFlowStage;
@@ -229,21 +202,6 @@ export function VocabGuidedFlowsView(props: VocabGuidedFlowsViewProps) {
 
   return (
     <div className="vocab-flows-view" data-testid="vocab-guided-flows">
-      <section className="vocab-orient-banner" aria-label="How to use vocabulary views">
-        {ORIENTATION_MODES.map((item) => (
-          <button
-            key={item.mode}
-            type="button"
-            className={`vocab-orient-item ${item.mode === "flows" ? "is-active" : ""}`}
-            aria-current={item.mode === "flows" ? "page" : undefined}
-            onClick={() => onModeChange(item.mode)}
-          >
-            <span className="vocab-orient-title">{item.title}</span>
-            <span className="vocab-orient-desc">{item.desc}</span>
-          </button>
-        ))}
-      </section>
-
       {flows.length === 0 || !activeFlow ? (
         <div className="vocab-empty-panel">
           <p>

@@ -266,6 +266,7 @@ export function VocabularyView(props: VocabularyViewProps) {
           <button
             type="button"
             className="vocab-mode-tab"
+            title="End-to-end staged lifecycle from cheap throwaway Pre-Vis to maintenance"
             aria-pressed={!inspectingDoc && props.vocabMode === "flows"}
             onClick={() => props.onModeChange("flows")}
           >
@@ -274,6 +275,7 @@ export function VocabularyView(props: VocabularyViewProps) {
           <button
             type="button"
             className="vocab-mode-tab"
+            title="Jump straight into a Bounded Context to inspect its specialist slices"
             aria-pressed={!inspectingDoc && props.vocabMode === "domains"}
             onClick={() => props.onModeChange("domains")}
           >
@@ -283,6 +285,7 @@ export function VocabularyView(props: VocabularyViewProps) {
           <button
             type="button"
             className="vocab-mode-tab"
+            title="Search and filter every vocabulary slice by execution-substrate Scope"
             aria-pressed={!inspectingDoc && props.vocabMode === "all"}
             onClick={() => props.onModeChange("all")}
           >
@@ -291,6 +294,7 @@ export function VocabularyView(props: VocabularyViewProps) {
           <button
             type="button"
             className="vocab-mode-tab"
+            title="Single-session task bundles for audits, sweeps, and focused craft"
             aria-pressed={!inspectingDoc && props.vocabMode === "packages"}
             onClick={() => props.onModeChange("packages")}
           >
