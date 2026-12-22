@@ -1,4 +1,61 @@
-import type { VocabDoc, VocabDomain, VocabSortMode } from "./types.ts";
+import type { VocabDoc, VocabDomain, VocabPreset, VocabSortMode } from "./types.ts";
+
+export const CANONICAL_VOCAB_SCOPES: readonly string[] = [
+  "Universal",
+  "Web",
+  "Backend",
+  "Distributed",
+  "Realtime",
+  "AI",
+  "2D",
+  "3D",
+  "XR",
+  "Media",
+];
+
+const FAMILY_DESCRIPTIONS: Readonly<Record<string, string>> = {
+  "product-experience":
+    "Product viability, human interaction, interface copy, and visual direction",
+  "software-craft":
+    "Software architecture, engineering, quality verification, and artificial intelligence",
+  "platform-infrastructure": "Data systems, computing systems, production operations, and security",
+  "creative-media":
+    "Computer graphics, video production, audio craft, game craft, and game mechanics",
+};
+
+export interface VocabFamilyGroup {
+  readonly family: string;
+  readonly familySlug: string;
+  readonly description: string;
+  readonly domains: readonly VocabDomain[];
+  readonly totalSlices: number;
+}
+
+export const LEGACY_VOCAB_SLUG_ALIASES: Readonly<Record<string, string>> = {
+  "card-deckbuilding": "card-mechanics",
+};
+
+const REMOVED_VOCAB_SLUGS: ReadonlySet<string> = new Set(["game-genres", "survival-mechanics"]);
+
+export function migrateVocabSlugs(
+  slugs: readonly string[],
+  validSlugs?: ReadonlySet<string>,
+): string[] {
+  const seen = new Set<string>();
+  const out: string[] = [];
+  for (const raw of slugs) {
+    if (typeof raw !== "string") continue;
+    const trimmed = raw.trim();
+    if (!trimmed) continue;
+    const mapped = LEGACY_VOCAB_SLUG_ALIASES[trimmed] ?? trimmed;
+    if (REMOVED_VOCAB_SLUGS.has(mapped)) continue;
+    if (validSlugs && !validSlugs.has(mapped)) continue;
+    if (seen.has(mapped)) continue;
+    seen.add(mapped);
+    out.push(mapped);
+  }
+  return out;
+}
 
 export function extractPreviewTerms(content: string, limit = 6): readonly string[] {
   const preview: string[] = [];
@@ -23,6 +80,54 @@ export function extractPreviewTerms(content: string, limit = 6): readonly string
 export function getVocabDomainKey(doc: VocabDoc): string {
   if (doc.domainSlug) return doc.domainSlug;
   return doc.isLocal ? "local" : "custom";
+}
+
+export function getVocabFamilyKey(
+  doc: VocabDoc,
+  domainBySlug?: ReadonlyMap<string, VocabDomain>,
+): string {
+  if (doc.isLocal || doc.domainSlug === "local" || doc.domainSlug === "custom") return "local";
+  if (doc.familySlug) return doc.familySlug;
+  const domain = domainBySlug?.get(doc.domainSlug);
+  if (domain?.familySlug) return domain.familySlug;
+  return "software-craft";
+}
+
+export function groupDomainsByFamily(domains: readonly VocabDomain[]): readonly VocabFamilyGroup[] {
+  const map = new Map<
+    string,
+    { family: string; familySlug: string; domains: VocabDomain[]; totalSlices: number }
+  >();
+  for (const domain of domains) {
+    const familySlug = domain.familySlug || "software-craft";
+    const family = domain.family || "Software Craft";
+    const existing = map.get(familySlug);
+    if (existing) {
+      existing.domains.push(domain);
+      existing.totalSlices += domain.vocabCount;
+    } else {
+      map.set(familySlug, {
+        family,
+        familySlug,
+        domains: [domain],
+        totalSlices: domain.vocabCount,
+      });
+    }
+  }
+  return Array.from(map.values()).map((entry) => ({
+    ...entry,
+    description: FAMILY_DESCRIPTIONS[entry.familySlug] ?? "",
+  }));
+}
+
+export function presetMatchesDomain(
+  preset: VocabPreset,
+  domainSlug: string,
+  vocabBySlug: ReadonlyMap<string, VocabDoc>,
+): boolean {
+  if (!domainSlug || domainSlug === "all") return true;
+  if (preset.domainSlug === domainSlug) return true;
+  return preset.slugs.some((slug) => vocabBySlug.get(slug)?.domainSlug === domainSlug);
 }
 
 export function buildRelatedGraph(
@@ -69,8 +174,9 @@ export function getRelatedVocabs(
   slug: string,
   docs: readonly VocabDoc[],
   graph: ReadonlyMap<string, ReadonlySet<string>>,
+  vocabBySlug?: ReadonlyMap<string, VocabDoc>,
 ): { readonly sameDomain: readonly VocabDoc[]; readonly crossDomain: readonly VocabDoc[] } {
-  const bySlug = new Map(docs.map((d) => [d.slug, d]));
+  const bySlug = vocabBySlug ?? new Map(docs.map((d) => [d.slug, d]));
   const source = bySlug.get(slug);
   const neighborSlugs = graph.get(slug);
   if (!source || !neighborSlugs || neighborSlugs.size === 0) {
@@ -94,10 +200,11 @@ export function getSelectionSuggestions(
   docs: readonly VocabDoc[],
   graph: ReadonlyMap<string, ReadonlySet<string>>,
   limit = 6,
+  vocabBySlug?: ReadonlyMap<string, VocabDoc>,
 ): readonly VocabDoc[] {
   const selectedSet = selectedIds instanceof Set ? selectedIds : new Set(selectedIds);
   if (selectedSet.size === 0 || limit <= 0) return [];
-  const bySlug = new Map(docs.map((d) => [d.slug, d]));
+  const bySlug = vocabBySlug ?? new Map(docs.map((d) => [d.slug, d]));
   const scores = new Map<string, number>();
 
   for (const slug of selectedSet) {
@@ -130,9 +237,10 @@ export function getAdjacentDomains(options: {
   readonly docs: readonly VocabDoc[];
   readonly graph: ReadonlyMap<string, ReadonlySet<string>>;
   readonly limit?: number;
+  readonly vocabBySlug?: ReadonlyMap<string, VocabDoc>;
 }): readonly VocabDomain[] {
   const { domainSlug, domains, docs, graph, limit = 3 } = options;
-  const bySlug = new Map(docs.map((d) => [d.slug, d]));
+  const bySlug = options.vocabBySlug ?? new Map(docs.map((d) => [d.slug, d]));
   const domBySlug = new Map(domains.map((d) => [d.slug, d]));
   const counts = new Map<string, number>();
 
@@ -304,12 +412,13 @@ export function parseSlugListInput(
   const matched: VocabDoc[] = [];
   const unknown: string[] = [];
 
-  for (const token of tokens) {
+  for (const rawToken of tokens) {
+    const token = LEGACY_VOCAB_SLUG_ALIASES[rawToken] ?? rawToken;
     if (seen.has(token)) continue;
     seen.add(token);
     const hit = bySlug.get(token);
     if (hit) matched.push(hit);
-    else unknown.push(token);
+    else unknown.push(rawToken);
   }
   return { matched, unknown };
 }

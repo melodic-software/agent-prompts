@@ -39,4 +39,6 @@
 - Non-manipulative notification cadence
 - Clear stopping cues (over endless compulsion loops)
 - Algorithmic transparency and opt-out agency
+- Value-sensitive consequence scanning (intended, unintended, and misuse impact review)
+- Manipulative AI persuasion and sycophancy safeguards
 - Age-appropriate and vulnerable-user safeguards

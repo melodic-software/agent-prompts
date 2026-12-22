@@ -18,6 +18,9 @@
 ## Skeletal Rigging and Deformation
 
 - Skeleton hierarchy / bind pose
+- Control-rig vs. deform-skeleton separation
+- Space switching (world, root, pelvis, prop parent constraints)
+- Gimbal lock Euler rotation-order selection and curve cleanup
 - Joint limits / angular constraints
 - Linear blend skinning (LBS)
 - Dual-quaternion skinning (DQS)

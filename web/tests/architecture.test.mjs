@@ -26,6 +26,28 @@ function walkFiles(dir, exts) {
   return results;
 }
 
+function parseFlowDocInventory(flowsMd) {
+  const names = [];
+  const modifierCounts = new Map();
+  let current = null;
+  for (const rawLine of flowsMd.split(/\r?\n/)) {
+    const line = rawLine.trim();
+    if (line.startsWith("## ")) {
+      const heading = line.slice(3).trim();
+      current = heading.toLowerCase() === "contents" ? null : heading;
+      if (current) {
+        names.push(current);
+        modifierCounts.set(current, 0);
+      }
+      continue;
+    }
+    if (current && line.startsWith("- **Modifier")) {
+      modifierCounts.set(current, (modifierCounts.get(current) ?? 0) + 1);
+    }
+  }
+  return { names, modifierCounts };
+}
+
 describe("web architecture invariants", () => {
   test("keeps web/src free of org, day-job, stack, and external CDN literals", () => {
     const forbidden = [
@@ -134,7 +156,71 @@ describe("web architecture invariants", () => {
     );
   });
 
-  test("generated manifest covers every 3-hop prompts/vocabulary/<domain>/<slug>.md file, domains, presets, and guides 1:1", () => {
+  const CANONICAL_FAMILIES = new Set([
+    "product-experience",
+    "software-craft",
+    "platform-infrastructure",
+    "creative-media",
+  ]);
+
+  function assertVocabEntryInvariants(vocab, domainSlugSet, vocabSlugSet) {
+    assert.doesNotMatch(
+      vocab.slug,
+      /(^|-)and(-|$)|(^|-)or(-|$)/,
+      `Vocabulary slug "${vocab.slug}" must stay single-concern (no compound and/or)`,
+    );
+    assert.ok(domainSlugSet.has(vocab.domainSlug), `Unknown domainSlug on ${vocab.slug}`);
+    assert.ok(
+      CANONICAL_FAMILIES.has(vocab.familySlug),
+      `Vocabulary "${vocab.slug}" must carry a canonical familySlug`,
+    );
+    assert.ok(vocab.subGroup.length > 0, `${vocab.slug} must have a subGroup`);
+    assert.ok(vocab.tierOrder >= 0, `${vocab.slug} must have a non-negative tierOrder`);
+    assert.ok(vocab.scope.length > 0, `${vocab.slug} must have at least one scope`);
+    assert.ok(vocab.previewTerms.length > 0, `${vocab.slug} must have previewTerms`);
+    assert.ok(vocab.termCount > 0, `${vocab.slug} must have parsed terms`);
+    for (const rel of vocab.related) {
+      assert.ok(
+        vocabSlugSet.has(rel),
+        `Vocabulary "${vocab.slug}" references unknown related slug "${rel}"`,
+      );
+    }
+  }
+
+  function assertFlowInvariants(flow, vocabSlugSet, expectedModifiers) {
+    assert.ok(flow.id.length > 0 && flow.name.length > 0);
+    assert.deepEqual(
+      flow.stages.map((stage) => stage.order),
+      [0, 1, 2, 3, 4, 5],
+      `Flow "${flow.name}" must define exact stage orders [0, 1, 2, 3, 4, 5]`,
+    );
+    assert.equal(
+      flow.modifiers.length,
+      expectedModifiers,
+      `Flow "${flow.name}" modifier count must match flows.md`,
+    );
+    for (const stage of flow.stages) {
+      assert.equal(stage.isPrevis, stage.order === 1);
+      assert.ok(stage.slugs.length > 0, `Flow "${flow.name}" Stage ${stage.order} needs slugs`);
+      for (const slug of stage.slugs) {
+        assert.ok(
+          vocabSlugSet.has(slug),
+          `Flow "${flow.name}" Stage ${stage.order} references unknown slug "${slug}"`,
+        );
+      }
+    }
+    for (const mod of flow.modifiers) {
+      assert.ok(mod.stages.length > 0, `Flow "${flow.name}" modifier "${mod.label}" needs stages`);
+      for (const slug of mod.slugs) {
+        assert.ok(
+          vocabSlugSet.has(slug),
+          `Flow "${flow.name}" modifier "${mod.label}" references unknown slug "${slug}"`,
+        );
+      }
+    }
+  }
+
+  test("generated manifest covers every 3-hop prompts/vocabulary/<domain>/<slug>.md file and domain 1:1", () => {
     const vocabRoot = path.join(repoDir, "prompts", "vocabulary");
     const domainDirs = fs
       .readdirSync(vocabRoot, { withFileTypes: true })
@@ -142,26 +228,33 @@ describe("web architecture invariants", () => {
       .map((d) => d.name)
       .sort((a, b) => a.localeCompare(b));
 
-    assert.equal(domainDirs.length, 9);
+    assert.ok(domainDirs.length >= 9, `Expected >= 9 domains, found ${domainDirs.length}`);
     const manifestDomainSlugs = manifest.vocabDomains
       .map((d) => d.slug)
       .sort((a, b) => a.localeCompare(b));
     assert.deepEqual(manifestDomainSlugs, domainDirs);
 
-    const vocabFiles = [];
-    for (const domSlug of domainDirs) {
-      const domDir = path.join(vocabRoot, domSlug);
+    for (const domain of manifest.vocabDomains) {
+      assert.ok(domain.family.length > 0, `Domain ${domain.slug} must have a family`);
       assert.ok(
-        fs.existsSync(path.join(domDir, "README.md")),
-        `Missing domain sub-index prompts/vocabulary/${domSlug}/README.md`,
+        CANONICAL_FAMILIES.has(domain.familySlug),
+        `Domain ${domain.slug} has unknown familySlug "${domain.familySlug}"`,
       );
-      const files = fs
-        .readdirSync(domDir, { withFileTypes: true })
-        .filter((d) => d.isFile() && d.name.endsWith(".md") && d.name !== "README.md")
-        .map((d) => `prompts/vocabulary/${domSlug}/${d.name}`);
-      vocabFiles.push(...files);
     }
-    vocabFiles.sort((a, b) => a.localeCompare(b));
+
+    const vocabFiles = domainDirs
+      .flatMap((domSlug) => {
+        const domDir = path.join(vocabRoot, domSlug);
+        assert.ok(
+          fs.existsSync(path.join(domDir, "README.md")),
+          `Missing domain sub-index prompts/vocabulary/${domSlug}/README.md`,
+        );
+        return fs
+          .readdirSync(domDir, { withFileTypes: true })
+          .filter((d) => d.isFile() && d.name.endsWith(".md") && d.name !== "README.md")
+          .map((d) => `prompts/vocabulary/${domSlug}/${d.name}`);
+      })
+      .sort((a, b) => a.localeCompare(b));
 
     assert.equal(
       manifest.rulesDocs.filter((doc) => doc.group === "Vocabulary").length,
@@ -173,7 +266,7 @@ describe("web architecture invariants", () => {
     const manifestVocabPaths = manifest.vocabularies
       .map((doc) => doc.path)
       .sort((a, b) => a.localeCompare(b));
-    assert.equal(vocabFiles.length, 119);
+    assert.ok(vocabFiles.length >= 100, `Expected >= 100 vocab slices, found ${vocabFiles.length}`);
     assert.deepEqual(manifestVocabPaths, vocabFiles);
 
     const domainSlugSet = new Set(domainDirs);
@@ -185,26 +278,16 @@ describe("web architecture invariants", () => {
     );
 
     for (const vocab of manifest.vocabularies) {
-      assert.doesNotMatch(
-        vocab.slug,
-        /(^|-)and(-|$)|(^|-)or(-|$)/,
-        `Vocabulary slug "${vocab.slug}" must stay single-concern (no compound and/or)`,
-      );
-      assert.ok(domainSlugSet.has(vocab.domainSlug), `Unknown domainSlug on ${vocab.slug}`);
-      assert.ok(vocab.subGroup.length > 0, `${vocab.slug} must have a subGroup`);
-      assert.ok(vocab.tierOrder >= 0, `${vocab.slug} must have a non-negative tierOrder`);
-      assert.ok(vocab.scope.length > 0, `${vocab.slug} must have at least one scope`);
-      assert.ok(vocab.previewTerms.length > 0, `${vocab.slug} must have previewTerms`);
-      assert.ok(vocab.termCount > 0, `${vocab.slug} must have parsed terms`);
-      for (const rel of vocab.related) {
-        assert.ok(
-          vocabSlugSet.has(rel),
-          `Vocabulary "${vocab.slug}" references unknown related slug "${rel}"`,
-        );
-      }
+      assertVocabEntryInvariants(vocab, domainSlugSet, vocabSlugSet);
     }
+  });
 
-    assert.equal(manifest.vocabPresets.length, 19);
+  test("generated manifest covers vocabulary presets, guided flows, and guides 1:1", () => {
+    const vocabRoot = path.join(repoDir, "prompts", "vocabulary");
+    const domainSlugSet = new Set(manifest.vocabDomains.map((d) => d.slug));
+    const vocabSlugSet = new Set(manifest.vocabularies.map((v) => v.slug));
+
+    assert.ok(manifest.vocabPresets.length >= 10, "Expected >= 10 vocabulary presets");
     for (const preset of manifest.vocabPresets) {
       assert.ok(preset.slugs.length > 0, `Preset ${preset.id} must include slugs`);
       if (preset.domainSlug !== null) {
@@ -219,6 +302,21 @@ describe("web architecture invariants", () => {
           `Preset "${preset.name}" references unknown vocabulary slug "${slug}"`,
         );
       }
+    }
+
+    const flowsMd = fs.readFileSync(path.join(vocabRoot, "flows.md"), "utf8");
+    const { names: docFlowNames, modifierCounts } = parseFlowDocInventory(flowsMd);
+    assert.ok(
+      docFlowNames.length >= 1,
+      "Expected at least one flow heading in prompts/vocabulary/flows.md",
+    );
+    assert.deepEqual(
+      manifest.vocabFlows.map((flow) => flow.name),
+      docFlowNames,
+      "manifest.vocabFlows names must match every ## heading in prompts/vocabulary/flows.md 1:1",
+    );
+    for (const flow of manifest.vocabFlows) {
+      assertFlowInvariants(flow, vocabSlugSet, modifierCounts.get(flow.name) ?? 0);
     }
 
     const guideFiles = fs

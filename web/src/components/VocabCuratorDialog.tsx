@@ -3,7 +3,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import type { VocabDoc, VocabDomain } from "../domain/types.ts";
 import {
   buildVocabRecommendPrompt,
-  getVocabDomainKey,
+  getVocabFamilyKey,
   parseSlugListInput,
 } from "../domain/vocabulary.ts";
 import { Icon } from "./Icons.tsx";
@@ -185,7 +185,7 @@ export function VocabCuratorDialog(props: VocabCuratorDialogProps) {
                           <span
                             key={doc.slug}
                             className="pkg-chip pkg-chip-static"
-                            data-domain={getVocabDomainKey(doc)}
+                            data-family={getVocabFamilyKey(doc)}
                           >
                             {doc.title}
                           </span>

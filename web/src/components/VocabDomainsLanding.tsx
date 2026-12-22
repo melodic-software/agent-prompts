@@ -1,10 +1,11 @@
 import { useMemo } from "react";
 
-import type { VocabDoc, VocabDomain } from "../domain/types.ts";
+import type { VocabDoc, VocabDomain, VocabInspectContext } from "../domain/types.ts";
 import {
   filterAndSortVocabDocs,
   getAdjacentDomains,
   getRelatedVocabs,
+  groupDomainsByFamily,
 } from "../domain/vocabulary.ts";
 import { Icon } from "./Icons.tsx";
 import { VocabCard } from "./VocabCard.tsx";
@@ -13,6 +14,7 @@ interface VocabDomainsLandingProps {
   readonly domains: readonly VocabDomain[];
   readonly allVocabs: readonly VocabDoc[];
   readonly localVocabs: readonly VocabDoc[];
+  readonly vocabBySlug: ReadonlyMap<string, VocabDoc>;
   readonly selectedVocabSet: ReadonlySet<string>;
   readonly relatedGraph: ReadonlyMap<string, ReadonlySet<string>>;
   readonly domainOrder: ReadonlyMap<string, number>;
@@ -21,7 +23,7 @@ interface VocabDomainsLandingProps {
   readonly onDrillDomain: (domainSlug: string) => void;
   readonly onSwitchToAll: () => void;
   readonly onToggleSelect: (slug: string) => void;
-  readonly onInspect: (slug: string) => void;
+  readonly onInspect: (slug: string, context?: VocabInspectContext | null) => void;
   readonly onCopySingle: (doc: VocabDoc) => void;
 }
 
@@ -30,6 +32,7 @@ export function VocabDomainsLanding(props: VocabDomainsLandingProps) {
     domains,
     allVocabs,
     localVocabs,
+    vocabBySlug,
     selectedVocabSet,
     relatedGraph,
     domainOrder,
@@ -43,6 +46,7 @@ export function VocabDomainsLanding(props: VocabDomainsLandingProps) {
   } = props;
 
   const trimmedQuery = search.trim();
+  const familyGroups = useMemo(() => groupDomainsByFamily(domains), [domains]);
 
   const instantMatches = useMemo(() => {
     if (!trimmedQuery) return [];
@@ -70,11 +74,12 @@ export function VocabDomainsLanding(props: VocabDomainsLandingProps) {
           docs: allVocabs,
           graph: relatedGraph,
           limit: 3,
+          vocabBySlug,
         }),
       );
     }
     return map;
-  }, [domains, allVocabs, relatedGraph]);
+  }, [domains, allVocabs, relatedGraph, vocabBySlug]);
 
   const selectedCountByDomain = useMemo(() => {
     const counts = new Map<string, number>();
@@ -85,6 +90,22 @@ export function VocabDomainsLanding(props: VocabDomainsLandingProps) {
     }
     return counts;
   }, [allVocabs, selectedVocabSet]);
+
+  const searchInspectContext = useMemo<VocabInspectContext>(
+    () => ({
+      sourceLabel: `Search “${trimmedQuery}”`,
+      slugs: instantMatches.map((d) => d.slug),
+    }),
+    [trimmedQuery, instantMatches],
+  );
+
+  const localInspectContext = useMemo<VocabInspectContext>(
+    () => ({
+      sourceLabel: "Local vocabularies",
+      slugs: localVocabs.map((d) => d.slug),
+    }),
+    [localVocabs],
+  );
 
   return (
     <div className="vocab-landing">
@@ -102,7 +123,7 @@ export function VocabDomainsLanding(props: VocabDomainsLandingProps) {
             autoComplete="off"
             spellCheck={false}
             className="input"
-            placeholder="Jump straight to any concept across all 9 domains (e.g. coyote time, horror, autotiling, hexagonal)…"
+            placeholder={`Jump straight to any concept across all ${domains.length} domains (e.g. coyote time, horror, autotiling, hexagonal)…`}
             value={search}
             onChange={(e) => onSearchChange(e.target.value)}
           />
@@ -129,9 +150,7 @@ export function VocabDomainsLanding(props: VocabDomainsLandingProps) {
             <h2>
               Cross-domain matches for “{trimmedQuery}” ({instantMatches.length})
             </h2>
-            <span>
-              Domain and Macro → Micro sub-group badges keep broad pillars distinct from subgenres.
-            </span>
+            <span>Showing matching atomic slices across all {domains.length} domains.</span>
           </div>
           {instantMatches.length === 0 ? (
             <div className="vocab-empty-panel">
@@ -147,7 +166,7 @@ export function VocabDomainsLanding(props: VocabDomainsLandingProps) {
           ) : (
             <div className="vocab-cards-grid">
               {instantMatches.map((doc) => {
-                const rel = getRelatedVocabs(doc.slug, allVocabs, relatedGraph);
+                const rel = getRelatedVocabs(doc.slug, allVocabs, relatedGraph, vocabBySlug);
                 return (
                   <VocabCard
                     key={doc.slug}
@@ -156,7 +175,7 @@ export function VocabDomainsLanding(props: VocabDomainsLandingProps) {
                     showDomainBadge
                     relatedDocs={[...rel.sameDomain, ...rel.crossDomain]}
                     onToggleSelect={onToggleSelect}
-                    onInspect={onInspect}
+                    onInspect={(slug) => onInspect(slug, searchInspectContext)}
                     onCopySingle={onCopySingle}
                   />
                 );
@@ -167,58 +186,88 @@ export function VocabDomainsLanding(props: VocabDomainsLandingProps) {
       ) : (
         <>
           <div className="vocab-section-kicker">
-            <h2>Choose a domain to drill in (Macro → Micro)</h2>
+            <h2>
+              Explore {domains.length} domains across {familyGroups.length} macro families
+            </h2>
             <span>
-              Open a domain to see universal foundations first, then mix and match specialized
-              slices.
+              Open any Bounded Context to browse peer sub-groups, substrate scopes, and adjacent
+              domains.
             </span>
           </div>
 
-          <section className="domain-cards-grid" aria-label="Vocabulary domains">
-            {domains.map((domain) => {
-              const selCount = selectedCountByDomain.get(domain.slug) ?? 0;
-              const adjacent = adjacentByDomain.get(domain.slug) ?? [];
-              return (
-                <button
-                  key={domain.slug}
-                  type="button"
-                  className="domain-card"
-                  data-domain={domain.slug}
-                  data-testid={`domain-card-${domain.slug}`}
-                  onClick={() => onDrillDomain(domain.slug)}
-                >
-                  <div className="domain-card-head">
-                    <span className="domain-card-title">
-                      <span className="dom-dot dom-dot-lg" />
-                      {domain.title}
-                    </span>
-                    <span className="dom-badge tabular">
-                      {domain.vocabCount} lists{selCount > 0 ? ` · ${selCount} selected` : ""}
-                    </span>
-                  </div>
-                  <p className="domain-card-desc">{domain.summary}</p>
-                  <div className="tier-breakdown">
-                    {domain.subGroups.map((sg) => (
-                      <span key={sg.name} className="tier-chip">
-                        {sg.name} <strong className="tabular">{sg.count}</strong>
-                      </span>
-                    ))}
-                  </div>
-                  <div className="domain-card-foot">
-                    <span className="domain-related-inline">
-                      {adjacent.length > 0
-                        ? `Pairs with: ${adjacent.map((d) => d.title).join(", ")}`
-                        : `${domain.scopes.slice(0, 3).join(" · ")}`}
-                    </span>
-                    <span className="drill-cta">Open domain →</span>
-                  </div>
-                </button>
-              );
-            })}
-          </section>
+          {familyGroups.map((group) => (
+            <section
+              key={group.familySlug}
+              className="vocab-family-section"
+              data-family={group.familySlug}
+              aria-label={`${group.family} domains`}
+            >
+              <div className="vocab-family-head">
+                <div className="vocab-family-title-group">
+                  <span className="vocab-family-swatch" aria-hidden="true" />
+                  <h2>{group.family}</h2>
+                  <span className="dom-badge tabular">
+                    {group.domains.length} {group.domains.length === 1 ? "domain" : "domains"} ·{" "}
+                    {group.totalSlices} slices
+                  </span>
+                </div>
+                {group.description ? (
+                  <span className="vocab-family-desc">{group.description}</span>
+                ) : null}
+              </div>
+
+              <div className="domain-cards-grid">
+                {group.domains.map((domain) => {
+                  const selCount = selectedCountByDomain.get(domain.slug) ?? 0;
+                  const adjacent = adjacentByDomain.get(domain.slug) ?? [];
+                  return (
+                    <button
+                      key={domain.slug}
+                      type="button"
+                      className="domain-card"
+                      data-family={domain.familySlug}
+                      data-testid={`domain-card-${domain.slug}`}
+                      onClick={() => onDrillDomain(domain.slug)}
+                    >
+                      <div className="domain-card-head">
+                        <span className="domain-card-title">
+                          <span className="dom-dot dom-dot-lg" />
+                          {domain.title}
+                        </span>
+                        <span className="dom-badge tabular">
+                          {domain.vocabCount} {domain.vocabCount === 1 ? "list" : "lists"}
+                          {selCount > 0 ? ` · ${selCount} selected` : ""}
+                        </span>
+                      </div>
+                      <p className="domain-card-desc">{domain.summary}</p>
+                      <div className="tier-breakdown">
+                        {domain.subGroups.map((sg) => (
+                          <span key={sg.name} className="tier-chip">
+                            {sg.name} <strong className="tabular">{sg.count}</strong>
+                          </span>
+                        ))}
+                      </div>
+                      <div className="domain-card-foot">
+                        <span className="domain-related-inline">
+                          {adjacent.length > 0
+                            ? `Pairs with: ${adjacent.map((d) => d.title).join(", ")}`
+                            : domain.scopes.slice(0, 3).join(" · ")}
+                        </span>
+                        <span className="drill-cta">Open domain →</span>
+                      </div>
+                    </button>
+                  );
+                })}
+              </div>
+            </section>
+          ))}
 
           {localVocabs.length > 0 ? (
-            <section className="vocab-local-section" aria-label="Local vocabularies">
+            <section
+              className="vocab-local-section"
+              data-family="local"
+              aria-label="Local vocabularies"
+            >
               <div className="vocab-section-kicker">
                 <h2>Browser-local vocabularies ({localVocabs.length})</h2>
                 <span>Stored only in your browser and included in JSON backups.</span>
@@ -232,7 +281,7 @@ export function VocabDomainsLanding(props: VocabDomainsLandingProps) {
                     showDomainBadge
                     relatedDocs={[]}
                     onToggleSelect={onToggleSelect}
-                    onInspect={onInspect}
+                    onInspect={(slug) => onInspect(slug, localInspectContext)}
                     onCopySingle={onCopySingle}
                   />
                 ))}

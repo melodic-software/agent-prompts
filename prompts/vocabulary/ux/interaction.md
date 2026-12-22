@@ -30,18 +30,17 @@
 - Perceived latency tiers (<100ms instant, <300ms smooth, >1s progress)
 - Doherty threshold (<400ms)
 - Anti-flash loader delay (150–200ms threshold)
-- Optimistic UI with deterministic rollback
 - Layout-matched skeleton screens and placeholders
 - Progressive rendering
 - Animate the result, not the wait
 - Determinate vs. indeterminate progress indicators
-- Stale-while-revalidate refresh semantics
 - Debounce vs. throttle
 - Intent-based prefetching
 - Progressive enhancement and graceful degradation
 
 ## Pointer, Touch, and Gesture Ergonomics
 
+- Multimodal hybrid input switching without hover traps (touch, mouse, stylus, keyboard)
 - Hit-target sizing and touch-vs.-pointer parity
 - Hit slop and touch tolerance (invisible target expansion)
 - Pointer-intent prediction cone (safe triangle)
@@ -51,7 +50,6 @@
 - Axis lock-in (scroll vs. swipe vs. drag)
 - Edge-swipe conflict avoidance
 - Pointer capture during drag
-- Commit on release (pointer cancellation)
 - Inertial scrolling
 - Drag-and-drop ghosting, drop-zone, and insertion signifiers
 - Multi-selection mechanics (toggle, range, marquee)

@@ -21,9 +21,13 @@
 - Parametric polymorphism (System F) and ad-hoc polymorphism
 - Subtyping and variance (covariant, contravariant, invariant)
 - Algebraic data types (sum and product types)
+- Generalized Algebraic Data Types (GADTs)
+- Rank-N polymorphism and existential types
+- Reified vs. erased generics
 - Row polymorphism and structural records
 - Higher-kinded types and type constructors
 - Type classes and trait coherence
+- ML-style module systems (signatures, structures, functors)
 - Hindley-Milner type inference and principal types
 - Bidirectional type checking
 - Gradual typing and blame tracking

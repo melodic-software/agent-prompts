@@ -8,8 +8,8 @@
 - Atomic commits
 - Meaningful commit narratives
 - Separating structural tidying from behavioral changes
-- Author self-review
-- Review readiness checklists
+- Architecture-vs.-implementation review split (design before code)
+- Interdiff incremental re-review across revisions
 - Structured change explainers (problem, behavior, risk, proof)
 - Secret-scrubbed empirical evidence attachments
 - Ship / Show / Ask review cadence
@@ -31,9 +31,9 @@
 - Lint, type, and test suppression vetting
 - Layer-accurate fault attribution
 - Root-cause finding deduplication across repeated locations
-- Prose-vs.-code and figure-vs.-code epistemic audit ("right numbers under wrong words")
+- Prose-vs.-code and metric-vs.-implementation consistency audit
 - Fresh-context independent review
-- Independent false-positive filtering pass (hard exclusions, precedents, confidence floor)
+- Independent false-positive filtering (exclusions, precedents, confidence)
 - Rework regression re-verification
 
 ## Review Culture and Governance
@@ -42,12 +42,10 @@
 - Blocking vs. non-blocking comment labels
 - Full-fix-only inline code suggestions
 - Automation-first style enforcement
-- Blameless code-focused critique
 - Rubber-stamping (LGTM) anti-pattern
 - Bikeshedding (Law of Triviality)
 - Nitpick fatigue and review bottlenecks
 - Explicit code ownership manifests
 - Risk-tiered approval gates
-- Review-policy trust boundary (untrusted in-diff configs; blocking security and blanket suppressions)
-- Review turnaround SLAs
+- Review-policy trust boundary (untrusted configs; blocking suppressions)
 - Knowledge-sharing bus factor

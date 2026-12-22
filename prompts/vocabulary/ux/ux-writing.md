@@ -12,12 +12,14 @@
 - Sentence-case consistency
 - Parallel phrasing across sibling labels and lists
 - Self-descriptive link text (no generic "click here" or "learn more")
+- Alt-text and `aria-label` microcopy parity
 
 ## Voice, Tone, and Clarity
 
 - Voice (consistent identity) vs. tone (contextual empathy)
 - Active voice
-- Plain language and reading-level calibration
+- ISO 24495-1 plain-language principles (findable, understandable, usable, relevant)
+- Cloze and highlighter comprehension testing
 - Consistent terminology (zero synonym drift)
 - Product glossary and ubiquitous domain language
 - Voice chart and editorial style guide

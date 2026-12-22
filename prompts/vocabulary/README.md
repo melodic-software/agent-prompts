@@ -1,43 +1,66 @@
 # Domain Vocabulary
 
-Atomic domain term lists organized by discipline under a three-hop progressive-disclosure tree. Read this root index first, open only the 1–3 matching `<domain>/README.md` sub-indexes, and load only the matching atomic `<slug>.md` slice(s)—following `Related` slugs when a problem crosses domain boundaries.
+Atomic domain term lists organized into 16 bounded contexts across four macro families, paired with staged lifecycle flows in `flows.md`. Read this root index first, open only the matching `<domain>/README.md` sub-indexes or guided flow, and load only the matching atomic `<slug>.md` slices.
 
-## Usage and Framing
+## Usage
 
-- **Three-hop progressive disclosure:** Start here (`README.md`) to pick 1–3 relevant domain folders, open only those `<domain>/README.md` sub-indexes to filter slices Macro → Micro by `Scope` and `When to Load`, and fetch only the matched `<slug>.md` files.
-- **Cross-domain traversal:** Use the `Related` column in each domain sub-index to follow direct links into neighboring disciplines without bulk-loading unrelated folders.
-- **Precision hooks, not checklists:** Use each term list to sharpen diagnosis, design vocabulary, and critique—apply only concepts that solve a real constraint at the task's scale and criticality.
-- **Brownfield alignment by default:** On existing codebases, follow established design systems, architectures, and local ubiquitous-language glossaries first, qualifying universal craft terms whenever they collide with local domain nouns.
-- **Greenfield and evidence-grounded challenge:** Apply domain concepts proactively on greenfield work without ceremony, and challenge established patterns whenever aggregated evidence (live codebase state, measured friction, and authoritative consensus) proves a better alternative outweighs migration cost.
+- **Guided lifecycle flows:** Start with `## Guided Flows` below (backed by `flows.md`) for end-to-end projects moving from discovery through a cheap throwaway Pre-Vis alignment gate to production and operations.
+- **Three-hop progressive disclosure:** Pick 1–3 relevant domains from `## Domains`, open only those `<domain>/README.md` sub-indexes to filter slices by `Scope` and `When to Load`, and fetch only the matched `<slug>.md` files.
+- **Cross-domain traversal:** Follow `Related` slugs in each domain sub-index across boundaries without bulk-loading unrelated folders.
+- **Precision hooks, not checklists:** Apply only concepts that solve a real constraint at the task's scale and criticality.
+- **Brownfield alignment by default:** Follow established design systems, architectures, and local ubiquitous-language glossaries first; challenge established patterns only when live evidence proves migration value outweighs cost.
 - **Path resolution:** Resolve slices relative to this index: `prompts/vocabulary/<domain>/<slug>.md` locally or `<PROMPTS_BASE_URL>/vocabulary/<domain>/<slug>.md` when fetching remotely.
 
 ## Domains
 
-| Domain | Index | Slices | Covers |
+| Domain | Family | Index | Slices | Covers |
+| :--- | :--- | :--- | :--- | :--- |
+| Product | Product Experience | [product/README.md](product/README.md) | 5 | Discovery, PRDs, experimentation, retention pricing, and gamification |
+| User Experience | Product Experience | [ux/README.md](ux/README.md) | 13 | IA, user flows, usability, interaction, forms, accessibility, i18n, AI UX, psychology, behavioral ethics, copywriting, and UX writing |
+| Visual Design | Product Experience | [design/README.md](design/README.md) | 10 | Visual hierarchy, layout, styles, typography, color, motion, design systems, data visualization, UI states, and visual QA |
+| Software Architecture | Software Craft | [architecture/README.md](architecture/README.md) | 5 | Modular architecture, quality attributes, domain modeling, asynchronous messaging, and caching |
+| Software Engineering | Software Craft | [engineering/README.md](engineering/README.md) | 10 | Code craft, review, DX, API/SDK/CLI design, technical docs, CI, programming languages, and compilers |
+| Quality Verification | Software Craft | [quality/README.md](quality/README.md) | 5 | Testing, adversarial verification, static analysis, deterministic debugging, and formal methods |
+| Artificial Intelligence | Software Craft | [ai/README.md](ai/README.md) | 4 | Agent orchestration, hybrid RAG retrieval, runtime reliability guardrails, and offline/online evals |
+| Data Systems | Platform Infrastructure | [data/README.md](data/README.md) | 3 | Transactional databases, batch/stream data engineering, and lexical/vector information retrieval |
+| Computing Systems | Platform Infrastructure | [systems/README.md](systems/README.md) | 4 | Runtime performance, lock-free concurrency, network transport protocols, and distributed consensus |
+| Operations | Platform Infrastructure | [operations/README.md](operations/README.md) | 4 | Cloud infrastructure, progressive release engineering, site reliability SLOs, and observability |
+| Security | Platform Infrastructure | [security/README.md](security/README.md) | 4 | Threat modeling, defensive security, authentication/authorization identity, applied cryptography, and privacy |
+| Computer Graphics | Creative Media | [graphics/README.md](graphics/README.md) | 15 | Real-time staging, 2D sprites/vectors, 3D PBR/stylized rendering, XR stereoscopy, color science, and image processing |
+| Video Production | Creative Media | [video/README.md](video/README.md) | 1 | Adaptive video codecs, ABR ladders, low-latency streaming transport, captions, and A/V synchronization |
+| Audio | Creative Media | [audio/README.md](audio/README.md) | 3 | Interactive adaptive music, dynamic mixing, 3D spatial acoustic propagation, and real-time audio DSP |
+| Game Craft | Creative Media | [games/README.md](games/README.md) | 16 | Core game design, feel, levels, narrative, game UI, accessibility, economy, input, production, engine systems, and netcode |
+| Game Mechanics | Creative Media | [game-mechanics/README.md](game-mechanics/README.md) | 15 | Action, strategy, simulation, and atmospheric genre mechanics across platformers, combat, RPG, roguelikes, cards, puzzles, and stealth |
+
+## Guided Flows
+
+End-to-end 6-stage lifecycle maps (Stages 0–5, with Stage 1 enforcing a cheap throwaway Pre-Vis alignment gate) defined in `flows.md`:
+
+| Archetype | Flow | Stages | Best For |
 | :--- | :--- | :--- | :--- |
-| Visual Design | [design/README.md](design/README.md) | 10 | Visual hierarchy, layout, styles, typography, color, motion, design systems, data visualization, UI states, and visual QA |
-| UX and Product | [ux/README.md](ux/README.md) | 18 | Discovery, PRDs, experimentation, retention, gamification, IA, user flows, usability, interaction, AI UX, forms, accessibility, i18n, ethics, UX psychology, behavioral design, copywriting, and microcopy |
-| Engineering and DX | [engineering/README.md](engineering/README.md) | 16 | DX, API/SDK/CLI design, technical docs, code craft, review, releases, CI, testing, adversarial testing, static analysis, debugging, PL theory, compilers, and runtime performance |
-| AI and Agents | [ai/README.md](ai/README.md) | 4 | Agent orchestration and tool contracts, hybrid retrieval and RAG, AI reliability and guardrails, and offline/online evals |
-| Architecture and Data | [architecture/README.md](architecture/README.md) | 9 | Software architecture, quality attributes, domain modeling, formal methods, data engineering, messaging, databases, caching, and information retrieval |
-| Systems and Security | [systems/README.md](systems/README.md) | 10 | Distributed systems, infrastructure, reliability, observability, networking, concurrency, security, identity, privacy, and cryptography |
-| Games and Simulation | [games/README.md](games/README.md) | 33 | Core game design, feel, genres, mechanics across action/strategy/RPG/puzzle/survival, progression, economy, levels, narrative, procedural generation, AI, physics, architecture, and netcode |
-| Graphics and Imaging | [graphics/README.md](graphics/README.md) | 16 | Real-time and stylized rendering, light transport, PBR materials, color science, 2D/3D animation, cameras, VFX, pixel art, tilemaps, image processing, video streaming, and XR rendering |
-| Audio and Sound | [audio/README.md](audio/README.md) | 3 | Interactive music and dynamic mixing, 3D spatial audio and acoustic propagation, and real-time audio DSP |
+| Web Application | [flows.md#web-application](flows.md#web-application) | 6 | Full-stack web apps, SaaS products, dashboards, and marketplaces |
+| Video Game | [flows.md#video-game](flows.md#video-game) | 6 | 2D/3D single-player or multiplayer games from greybox feel to live ops |
+| Brownfield Modernization | [flows.md#brownfield-modernization](flows.md#brownfield-modernization) | 6 | Pinning, refactoring, and strangling legacy monoliths, APIs, or databases |
+| AI Agent System | [flows.md#ai-agent-system](flows.md#ai-agent-system) | 6 | Eval-driven LLM agents, RAG assistants, tool contracts, and runtime guardrails |
+| Video Production | [flows.md#video-production](flows.md#video-production) | 6 | Linear video, animatic pre-vis, color-managed mastering, spatial sound, and streaming |
+| Backend Data Platform | [flows.md#backend-data-platform](flows.md#backend-data-platform) | 6 | Distributed backend APIs, transactional storage, event streams, and search engines |
+| Developer Tooling | [flows.md#developer-tooling](flows.md#developer-tooling) | 6 | CLIs, client SDKs, developer frameworks, compilers, and open-source libraries |
+| Design System | [flows.md#design-system](flows.md#design-system) | 6 | Multi-product design tokens, accessible component libraries, and visual regression gates |
+| Spatial XR Simulation | [flows.md#spatial-xr-simulation](flows.md#spatial-xr-simulation) | 6 | VR/MR spatial apps and interactive 3D simulations with strict stereo comfort budgets |
 
 ## Presets
 
-Cross-domain starter bundles for common workloads (domain-specific game and graphics presets live inside their domain sub-indexes):
+Single-session task, audit, and craft bundles across bounded contexts (domain-local bundles live inside `graphics/README.md`, `games/README.md`, and `game-mechanics/README.md`):
 
 | Preset | Vocabularies | When to Use |
 | :--- | :--- | :--- |
-| Web Product UI | `visual-hierarchy`, `typography`, `color-design`, `layout`, `interaction`, `motion`, `ui-states`, `accessibility` | Building or polishing user-facing web interfaces, flows, and visual hierarchy |
-| Design Systems | `design-systems`, `color-design`, `typography`, `layout`, `ui-states`, `accessibility`, `visual-qa` | Architecting design tokens, reusable component APIs, theming, and visual regression gates |
-| Product and UX | `product-discovery`, `product-requirements`, `ux-psychology`, `usability`, `user-flows`, `forms`, `information-architecture`, `ethical-design` | Framing product scope, designing journeys and IA, and diagnosing cognitive or usability friction |
-| Content and Copy | `ux-writing`, `copywriting`, `information-architecture`, `internationalization`, `ethical-design`, `behavioral-design` | Writing product microcopy, conversion messaging, localized copy, and transparent consent flows |
-| Frontend Performance and QA | `visual-qa`, `ui-states`, `accessibility`, `runtime-performance`, `testing`, `debugging`, `observability` | Diagnosing layout, rendering, interaction regressions, and end-to-end interface quality |
-| API and Backend Service | `api-design`, `software-architecture`, `software-qualities`, `domain-modeling`, `databases`, `caching`, `messaging`, `security`, `identity` | Designing backend services, API contracts, storage schemas, asynchronous workflows, and access control |
-| AI Agent System | `agent-engineering`, `ai-evals`, `ai-retrieval`, `ai-reliability`, `ai-interaction-design`, `observability`, `security` | Building LLM agents, RAG pipelines, evaluation harnesses, guardrails, and human-in-the-loop UI |
-| Security and Trust | `security`, `identity`, `cryptography`, `privacy`, `adversarial-testing`, `static-analysis`, `ethical-design` | Threat modeling, authentication/authorization, cryptographic hygiene, privacy controls, and adversarial verification |
-| Distributed Reliability | `distributed-systems`, `concurrency`, `networking`, `reliability`, `observability`, `infrastructure`, `runtime-performance`, `messaging` | Designing fault-tolerant distributed backends, SLOs, telemetry, network transport, and capacity resilience |
-| Developer Tooling and CLI | `cli-design`, `sdk-design`, `developer-experience`, `technical-documentation`, `code-craft`, `testing`, `continuous-integration`, `release-engineering` | Crafting CLIs, SDKs, developer docs, refactoring workflows, CI pipelines, and release automation |
+| UI Visual Polish | `visual-hierarchy`, `typography`, `color-design`, `layout`, `interaction`, `motion`, `ui-states`, `accessibility` | Single-session interface critique, visual hierarchy refinement, and interaction polish |
+| Frontend QA Audit | `visual-qa`, `ui-states`, `accessibility`, `runtime-performance`, `testing`, `debugging`, `observability` | Diagnosing layout, rendering, accessibility, and interaction regressions before release |
+| Interface Copy Review | `ux-writing`, `copywriting`, `information-architecture`, `internationalization`, `ethical-design`, `behavioral-design` | Tightening product microcopy, conversion messaging, localized strings, and consent clarity |
+| Security Threat Review | `security`, `identity`, `cryptography`, `privacy`, `adversarial-testing`, `static-analysis`, `ethical-design` | Threat modeling, access-control review, cryptographic hygiene, privacy controls, and adversarial testing |
+| API Contract Review | `api-design`, `domain-modeling`, `software-architecture`, `software-qualities`, `security`, `identity`, `technical-documentation` | Auditing service boundaries, backward compatibility, error shapes, pagination, and access control |
+| Database Tuning Audit | `databases`, `caching`, `data-engineering`, `runtime-performance`, `observability`, `reliability` | Diagnosing slow queries, isolation anomalies, cache stampedes, and online schema migrations |
+| Distributed Incident Triage | `distributed-systems`, `concurrency`, `networking`, `reliability`, `observability`, `debugging`, `messaging` | Root-causing production outages, tail-latency spikes, queue backpressure, and race hazards |
+| AI Eval Calibration | `ai-evals`, `agent-engineering`, `ai-reliability`, `ai-retrieval`, `adversarial-testing`, `observability` | Auditing agent failure traces, rubric calibration, RAG grounding faithfulness, and prompt defenses |
+| Legacy Refactoring Session | `code-craft`, `code-review`, `testing`, `static-analysis`, `software-architecture`, `debugging` | Extracting seams, writing characterization tests, and refactoring tangled modules safely |
+| Accessibility Compliance Audit | `accessibility`, `color-design`, `forms`, `interaction`, `usability`, `ux-writing`, `visual-qa` | Verifying WCAG/ARIA semantics, keyboard focus graphs, contrast polarity, and form error recovery |

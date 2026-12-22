@@ -26,6 +26,9 @@
 - Sensible zero-values
 - Convention over configuration
 - Explicit side-effect and I/O injection boundaries
+- Composable request/response middleware and interceptors
+- Pluggable HTTP and RPC transport abstraction
+- Pluggable credential and token-refresh hooks
 
 ## Public Surface and Runtime Discipline
 

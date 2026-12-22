@@ -41,9 +41,11 @@ interface ComposerViewProps {
   readonly showDeprecated: boolean;
   readonly renderView: RenderView;
   readonly railOpen: boolean;
+  readonly sessionDefaultsOpen: boolean;
   readonly modKey: string;
   readonly onBackToCatalog: () => void;
   readonly onToggleRail: () => void;
+  readonly onToggleSessionDefaults: () => void;
   readonly onSearchChange: (value: string) => void;
   readonly onSelectPrompt: (slug: string) => void;
   readonly onTogglePin: (slug: string) => void;
@@ -269,9 +271,11 @@ export function ComposerView(props: ComposerViewProps) {
     showDeprecated,
     renderView,
     railOpen,
+    sessionDefaultsOpen,
     modKey,
     onBackToCatalog,
     onToggleRail,
+    onToggleSessionDefaults,
     onSearchChange,
     onSelectPrompt,
     onTogglePin,
@@ -385,6 +389,8 @@ export function ComposerView(props: ComposerViewProps) {
             item={item}
             activeProfile={activeProfile}
             effective={eff}
+            open={sessionDefaultsOpen}
+            onToggleOpen={onToggleSessionDefaults}
             onPatchSession={onPatchSession}
             onResetSession={onResetSession}
             onSaveSessionToProfile={onSaveSessionToProfile}

@@ -8,8 +8,7 @@
 - Crash-stop, crash-recovery, and Byzantine fault models
 - Failure detectors (phi accrual)
 - Split-brain
-- Fencing tokens
-- Distributed leases and TTLs
+- Distributed leases, TTLs, and fencing tokens
 - Heartbeats
 - Gossip / epidemic protocols
 - Membership protocols (SWIM)
@@ -28,9 +27,10 @@
 - State Machine Replication (SMR)
 - Leader election
 - Quorum consensus (Raft, Paxos, terms/epochs, log replication)
+- Byzantine fault-tolerant quorums (PBFT, HotStuff)
 - Quorum intersection
 - Viewstamped Replication
-- Atomic commit
+- Atomic commit and deterministic transactions (pre-ordered log execution)
 - Two-phase commit (2PC blocking hazard)
 - Three-phase commit (3PC)
 - Distributed locks with fencing tokens
@@ -58,7 +58,9 @@
 - Synchronous, semi-synchronous, and asynchronous replication
 - Chain replication
 - Replication lag
+- Read leases and bounded-staleness follower reads
 - Failover and split-brain mitigation
+- Partition-healing catch-up and log-snapshot transfer
 - Read-repair
 - Anti-entropy and Merkle trees
 - Strict vs. sloppy quorums (`W + R > N`)

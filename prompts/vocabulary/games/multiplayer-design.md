@@ -31,6 +31,7 @@
 ## Matchmaking, Ranked Progression, and Social Safety
 
 - Skill-based vs. connection-first matchmaking queues
+- Novice bot-protected onboarding queues and gradual skill graduation
 - Ranked tiers, placement matches, and seasonal soft resets
 - Promotion / demotion shields and rank-decay pacing
 - Solo-queue vs. premade-stack separation and parity
@@ -53,3 +54,4 @@
 - Match-history replay browser and highlight clip bookmarks
 - End-of-match MVP spotlights and non-toxic scoreboard design
 - Guild, clan, and asynchronous social-board participation
+- Asynchronous multiplayer interactions (ghost runs, async raids, shared world signs)

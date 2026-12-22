@@ -5,13 +5,14 @@
 - Shared-memory threads
 - Message passing
 - Actor model
-- Communicating Sequential Processes (CSP / channels)
+- Communicating Sequential Processes (CSP / channels) and bounded-channel backpressure
 - Event loop / Reactor pattern
 - Proactor pattern
 - Cooperative vs. preemptive multitasking
 - Coroutines, fibers, and green threads
 - Structured concurrency (bounded lifetimes, error/cancellation propagation)
 - Cooperative cancellation
+- Async cancellation safety and drop-safety invariants
 - Work-stealing schedulers
 - Thread-per-core architecture
 
@@ -44,7 +45,8 @@
 - Progress guarantees (wait-free, lock-free, obstruction-free)
 - ABA problem and tagged pointers
 - Hazard pointers
-- Epoch-based reclamation
+- Epoch-based reclamation and Quiescent-State-Based Reclamation (QSBR)
+- Lock-free SPSC, MPSC, and MPMC ring-buffers
 
 ## Concurrency Hazards and Verification
 

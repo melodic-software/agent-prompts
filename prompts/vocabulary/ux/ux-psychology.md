@@ -8,14 +8,15 @@
 - Jakob's law
 - Miller's law and working-memory chunking
 - Tesler's law (conservation of complexity)
-- Postel's law (robustness principle)
-- Parkinson's law
 - Weber–Fechner law (just-noticeable difference)
 - Choice overload
+- Satisficing (choosing the first reasonable option over exhaustive optimization)
 
 ## Memory and Cognitive Load
 
+- Dual-process theory (System 1 fast intuitive vs. System 2 deliberate reasoning)
 - Cognitive Load theory (intrinsic, extraneous, germane)
+- Processing fluency
 - Cognitive offloading
 - Mental model vs. conceptual model alignment
 - Recognition over recall
@@ -31,6 +32,7 @@
 - Attentional capture
 - Salience effect
 - Von Restorff (isolation) effect
+- Mere-exposure effect
 - Banner blindness
 - Change blindness and inattentional blindness
 - Habituation and alert fatigue
@@ -40,6 +42,8 @@
 
 - Peak–End rule
 - Goal-Gradient effect
+- Labor and progress illusion (operational transparency increasing perceived value)
+- Hot–cold empathy gap
 - Availability heuristic
 - Anchoring effect
 - Framing effect

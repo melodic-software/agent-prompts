@@ -4,7 +4,11 @@ import path from "node:path";
 import { describe, test } from "node:test";
 import { fileURLToPath } from "node:url";
 
-import { filterAndSortPrompts, paginateItems } from "../src/domain/filter.ts";
+import {
+  buildPaginationWindow,
+  filterAndSortPrompts,
+  paginateItems,
+} from "../src/domain/filter.ts";
 import { formatInlineCodeHtml, renderMarkdownHtml } from "../src/domain/markdown.ts";
 
 const testDir = path.dirname(fileURLToPath(import.meta.url));
@@ -91,5 +95,12 @@ describe("catalog filtering and pagination", () => {
     assert.equal(large.showPager, true);
     assert.equal(large.totalPages, 2);
     assert.equal(large.pageItems.length, 7);
+  });
+
+  test("builds windowed ellipsis pagination cleanly when total pages exceed 7", () => {
+    assert.deepEqual(buildPaginationWindow(1, 5), [1, 2, 3, 4, 5]);
+    assert.deepEqual(buildPaginationWindow(2, 10), [1, 2, 3, 4, 5, "ellipsis", 10]);
+    assert.deepEqual(buildPaginationWindow(5, 10), [1, "ellipsis", 4, 5, 6, "ellipsis", 10]);
+    assert.deepEqual(buildPaginationWindow(9, 10), [1, "ellipsis", 6, 7, 8, 9, 10]);
   });
 });

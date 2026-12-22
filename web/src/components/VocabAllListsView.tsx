@@ -1,8 +1,19 @@
-import { useMemo } from "react";
+import { useEffect, useMemo } from "react";
 
-import { paginateItems } from "../domain/filter.ts";
-import type { VocabDensity, VocabDoc, VocabDomain, VocabSortMode } from "../domain/types.ts";
-import { filterAndSortVocabDocs, getRelatedVocabs } from "../domain/vocabulary.ts";
+import { buildPaginationWindow, paginateItems } from "../domain/filter.ts";
+import type {
+  VocabDensity,
+  VocabDoc,
+  VocabDomain,
+  VocabInspectContext,
+  VocabSortMode,
+} from "../domain/types.ts";
+import {
+  CANONICAL_VOCAB_SCOPES,
+  filterAndSortVocabDocs,
+  getRelatedVocabs,
+  groupDomainsByFamily,
+} from "../domain/vocabulary.ts";
 import { Icon } from "./Icons.tsx";
 import { VocabCard, VocabCompactRow } from "./VocabCard.tsx";
 
@@ -12,6 +23,7 @@ interface VocabAllListsViewProps {
   readonly domains: readonly VocabDomain[];
   readonly allVocabs: readonly VocabDoc[];
   readonly localCount: number;
+  readonly vocabBySlug: ReadonlyMap<string, VocabDoc>;
   readonly selectedVocabSet: ReadonlySet<string>;
   readonly relatedGraph: ReadonlyMap<string, ReadonlySet<string>>;
   readonly domainOrder: ReadonlyMap<string, number>;
@@ -30,8 +42,18 @@ interface VocabAllListsViewProps {
   readonly onDensityChange: (density: VocabDensity) => void;
   readonly onPageChange: (page: number) => void;
   readonly onToggleSelect: (slug: string) => void;
-  readonly onInspect: (slug: string) => void;
+  readonly onInspect: (slug: string, context?: VocabInspectContext | null) => void;
   readonly onCopySingle: (doc: VocabDoc) => void;
+}
+
+function orderScopes(rawScopes: readonly string[]): readonly string[] {
+  const present = new Set(rawScopes);
+  const ordered = CANONICAL_VOCAB_SCOPES.filter((sc) => present.has(sc));
+  const canonicalSet = new Set(CANONICAL_VOCAB_SCOPES);
+  for (const sc of rawScopes) {
+    if (!canonicalSet.has(sc)) ordered.push(sc);
+  }
+  return ordered;
 }
 
 export function VocabAllListsView(props: VocabAllListsViewProps) {
@@ -39,6 +61,7 @@ export function VocabAllListsView(props: VocabAllListsViewProps) {
     domains,
     allVocabs,
     localCount,
+    vocabBySlug,
     selectedVocabSet,
     relatedGraph,
     domainOrder,
@@ -61,6 +84,8 @@ export function VocabAllListsView(props: VocabAllListsViewProps) {
     onCopySingle,
   } = props;
 
+  const familyGroups = useMemo(() => groupDomainsByFamily(domains), [domains]);
+
   const domainPool = useMemo(() => {
     if (domainFilter === "all") return allVocabs;
     if (domainFilter === "local") return allVocabs.filter((d) => d.isLocal);
@@ -68,9 +93,17 @@ export function VocabAllListsView(props: VocabAllListsViewProps) {
   }, [allVocabs, domainFilter]);
 
   const availableScopes = useMemo(
-    () => Array.from(new Set(domainPool.flatMap((doc) => doc.scope))),
+    () => orderScopes(Array.from(new Set(domainPool.flatMap((doc) => doc.scope)))),
     [domainPool],
   );
+
+  const effectiveScope = scope === "all" || availableScopes.includes(scope) ? scope : "all";
+
+  useEffect(() => {
+    if (scope !== "all" && !availableScopes.includes(scope)) {
+      onScopeChange("all");
+    }
+  }, [scope, availableScopes, onScopeChange]);
 
   const filtered = useMemo(
     () =>
@@ -79,16 +112,43 @@ export function VocabAllListsView(props: VocabAllListsViewProps) {
         query: search,
         domainSlug: domainFilter,
         subGroup: "all",
-        scope,
+        scope: effectiveScope,
         onlySelected,
         selectedIds: selectedVocabSet,
         sort,
         domainOrder,
       }),
-    [allVocabs, search, domainFilter, scope, onlySelected, selectedVocabSet, sort, domainOrder],
+    [
+      allVocabs,
+      search,
+      domainFilter,
+      effectiveScope,
+      onlySelected,
+      selectedVocabSet,
+      sort,
+      domainOrder,
+    ],
   );
 
   const paged = useMemo(() => paginateItems(filtered, page, PAGE_SIZE), [filtered, page]);
+  const pageWindow = useMemo(
+    () => buildPaginationWindow(paged.currentPage, paged.totalPages),
+    [paged.currentPage, paged.totalPages],
+  );
+
+  const activeContextLabel = useMemo(() => {
+    if (domainFilter === "all") return "All Lists";
+    if (domainFilter === "local") return "Local Lists";
+    return domains.find((d) => d.slug === domainFilter)?.title ?? "All Lists";
+  }, [domainFilter, domains]);
+
+  const inspectContext = useMemo<VocabInspectContext>(
+    () => ({
+      sourceLabel: activeContextLabel,
+      slugs: filtered.map((d) => d.slug),
+    }),
+    [activeContextLabel, filtered],
+  );
 
   function changePage(nextPage: number) {
     onPageChange(nextPage);
@@ -119,12 +179,36 @@ export function VocabAllListsView(props: VocabAllListsViewProps) {
               autoComplete="off"
               spellCheck={false}
               className="input"
-              placeholder={`Search all ${allVocabs.length} lists across domains, terms, and scopes…`}
+              placeholder={`Search all ${allVocabs.length} lists across ${domains.length} domains, terms, and scopes…`}
               value={search}
               onChange={(e) => onSearchChange(e.target.value)}
             />
             <span className="search-kbd hide-mobile">/</span>
           </div>
+
+          <label className="vocab-sort-wrap">
+            <span>Context</span>
+            <select
+              className="select vocab-context-select"
+              aria-label="Filter by Bounded Context"
+              value={domainFilter}
+              onChange={(e) => onDomainFilterChange(e.target.value)}
+            >
+              <option value="all">
+                All {domains.length} contexts ({allVocabs.length})
+              </option>
+              {familyGroups.map((group) => (
+                <optgroup key={group.familySlug} label={group.family}>
+                  {group.domains.map((dom) => (
+                    <option key={dom.slug} value={dom.slug}>
+                      {dom.title} ({dom.vocabCount})
+                    </option>
+                  ))}
+                </optgroup>
+              ))}
+              {localCount > 0 ? <option value="local">Local ({localCount})</option> : null}
+            </select>
+          </label>
 
           <label className="vocab-sort-wrap">
             <span>Sort</span>
@@ -133,7 +217,7 @@ export function VocabAllListsView(props: VocabAllListsViewProps) {
               value={sort}
               onChange={(e) => onSortChange(e.target.value as VocabSortMode)}
             >
-              <option value="tier">Domain &amp; Macro → Micro</option>
+              <option value="tier">Domain order</option>
               <option value="title">Title (A–Z)</option>
               <option value="terms">Most terms</option>
               <option value="selected">Selected first</option>
@@ -159,49 +243,11 @@ export function VocabAllListsView(props: VocabAllListsViewProps) {
         </div>
 
         <div className="pill-wrap">
-          <span className="filter-label">Domain</span>
-          <button
-            type="button"
-            className={`dom-pill ${domainFilter === "all" ? "active" : ""}`}
-            aria-pressed={domainFilter === "all"}
-            onClick={() => onDomainFilterChange("all")}
-          >
-            <span className="dom-dot" />
-            All <span className="cnt tabular">{allVocabs.length}</span>
-          </button>
-          {domains.map((dom) => (
-            <button
-              key={dom.slug}
-              type="button"
-              className={`dom-pill ${domainFilter === dom.slug ? "active" : ""}`}
-              data-domain={dom.slug}
-              aria-pressed={domainFilter === dom.slug}
-              onClick={() => onDomainFilterChange(dom.slug)}
-            >
-              <span className="dom-dot" />
-              {dom.title} <span className="cnt tabular">{dom.vocabCount}</span>
-            </button>
-          ))}
-          {localCount > 0 ? (
-            <button
-              type="button"
-              className={`dom-pill ${domainFilter === "local" ? "active" : ""}`}
-              data-domain="local"
-              aria-pressed={domainFilter === "local"}
-              onClick={() => onDomainFilterChange("local")}
-            >
-              <span className="dom-dot" />
-              Local <span className="cnt tabular">{localCount}</span>
-            </button>
-          ) : null}
-        </div>
-
-        <div className="pill-wrap">
           <span className="filter-label">Scope</span>
           <button
             type="button"
-            className={`scope-pill ${scope === "all" ? "active" : ""}`}
-            aria-pressed={scope === "all"}
+            className={`scope-pill ${effectiveScope === "all" ? "active" : ""}`}
+            aria-pressed={effectiveScope === "all"}
             onClick={() => onScopeChange("all")}
           >
             All scopes
@@ -210,8 +256,8 @@ export function VocabAllListsView(props: VocabAllListsViewProps) {
             <button
               key={sc}
               type="button"
-              className={`scope-pill ${scope === sc ? "active" : ""}`}
-              aria-pressed={scope === sc}
+              className={`scope-pill ${effectiveScope === sc ? "active" : ""}`}
+              aria-pressed={effectiveScope === sc}
               onClick={() => onScopeChange(sc)}
             >
               {sc}
@@ -239,7 +285,7 @@ export function VocabAllListsView(props: VocabAllListsViewProps) {
       ) : density === "cards" ? (
         <section className="vocab-cards-grid" aria-label="Vocabulary lists">
           {paged.pageItems.map((doc) => {
-            const rel = getRelatedVocabs(doc.slug, allVocabs, relatedGraph);
+            const rel = getRelatedVocabs(doc.slug, allVocabs, relatedGraph, vocabBySlug);
             return (
               <VocabCard
                 key={doc.slug}
@@ -248,7 +294,7 @@ export function VocabAllListsView(props: VocabAllListsViewProps) {
                 showDomainBadge
                 relatedDocs={[...rel.sameDomain, ...rel.crossDomain]}
                 onToggleSelect={onToggleSelect}
-                onInspect={onInspect}
+                onInspect={(slug) => onInspect(slug, inspectContext)}
                 onCopySingle={onCopySingle}
               />
             );
@@ -262,7 +308,7 @@ export function VocabAllListsView(props: VocabAllListsViewProps) {
               doc={doc}
               selected={selectedVocabSet.has(doc.slug)}
               onToggleSelect={onToggleSelect}
-              onInspect={onInspect}
+              onInspect={(slug) => onInspect(slug, inspectContext)}
               onCopySingle={onCopySingle}
             />
           ))}
@@ -284,17 +330,23 @@ export function VocabAllListsView(props: VocabAllListsViewProps) {
             >
               ← Previous
             </button>
-            {Array.from({ length: paged.totalPages }, (_, idx) => idx + 1).map((pageNum) => (
-              <button
-                key={pageNum}
-                type="button"
-                className={`btn btn-sm ${pageNum === paged.currentPage ? "btn-primary" : "btn-secondary"}`}
-                aria-current={pageNum === paged.currentPage ? "page" : undefined}
-                onClick={() => changePage(pageNum)}
-              >
-                {pageNum}
-              </button>
-            ))}
+            {pageWindow.map((entry, idx) =>
+              entry === "ellipsis" ? (
+                <span key={`ellipsis-${idx < 3 ? "start" : "end"}`} className="pager-ellipsis">
+                  …
+                </span>
+              ) : (
+                <button
+                  key={entry}
+                  type="button"
+                  className={`btn btn-sm ${entry === paged.currentPage ? "btn-primary" : "btn-secondary"}`}
+                  aria-current={entry === paged.currentPage ? "page" : undefined}
+                  onClick={() => changePage(entry)}
+                >
+                  {entry}
+                </button>
+              ),
+            )}
             <button
               type="button"
               className="btn btn-secondary btn-sm"

@@ -45,9 +45,21 @@
 - Projected drop shadows and sheared skew-sprite shadows
 - Day-night ambient ramp tinting and palette-graded lighting
 
-## Vector Geometry, 2D Shaders, and Effects
+## GPU 2D Vector Path Rendering
 
 - Spline-tessellated 2D vector fill and stroke geometry
+- Loop-Blinn implicit curve shading on GPU triangles
+- Stencil-then-Cover non-convex vector path fills
+- Compute-tiled 2D vector rasterization (coarse/fine tile binning)
+- Analytic pixel-area coverage masks for anti-aliased path edges
+- Clipped layer and backdrop-filter compositing stacks
+- Dirty-rectangle and damage-region partial redraw
+- Retained scene-graph vs. immediate-mode 2D draw lists
+- Subpixel-positioned glyph and vector-path atlas caching
+- Linear-light color-managed 2D compositing
+
+## 2D Shaders, Signed Distance Shapes, and Effects
+
 - 2D terrain-ribbon skins with angle-based edge-cap sprites
 - 2D SDF shape primitives and smooth boolean blends
 - Signed-distance crisp 2D icons and decals (SDF / MSDF)

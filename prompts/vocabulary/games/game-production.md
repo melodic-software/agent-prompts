@@ -43,6 +43,8 @@
 - Suspend-resume, sleep-wake, and controller-disconnect stress checks
 - Frame-pacing, shader-stutter, and cold-boot hitch profiling
 - Platform certification and technical-requirements compliance
+- Platform cert edge cases (license revocation, storage-full / sign-out save)
+- Platform cert runtime gates (suspend-resume timeouts, UGC blocklists)
 - Age-rating content review and regional compliance audits
 - Localization, font-fallback, and RTL / CJK truncation QA
 - Accessibility-compliance verification passes
@@ -51,8 +53,12 @@
 ## Live Operations, Modding, and Preservation
 
 - Data-driven hotfixes vs. binary client patches
+- Binary delta and chunked CDN patch distribution
+- Remote tunable balance tables and cohort experiments
 - Server-side kill switches and remote feature-flag rollbacks
 - Rolling fleet deploys and version-skew compatibility windows
+- Shard and realm merge atomicity with conflict resolution
+- Matchmaker queue liquidity and backfill thresholds
 - Canary rollouts and automated crash-rate rollback triggers
 - Incident postmortems, player compensation, and clear patch notes
 - Live-service seasonal cadence and sustainable content buffers

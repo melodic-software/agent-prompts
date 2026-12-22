@@ -1,6 +1,6 @@
 import { useMemo } from "react";
 
-import type { VocabDensity, VocabDoc, VocabDomain } from "../domain/types.ts";
+import type { VocabDensity, VocabDoc, VocabDomain, VocabInspectContext } from "../domain/types.ts";
 import {
   filterAndSortVocabDocs,
   getAdjacentDomains,
@@ -13,6 +13,7 @@ interface VocabDomainDetailProps {
   readonly domain: VocabDomain;
   readonly domains: readonly VocabDomain[];
   readonly allVocabs: readonly VocabDoc[];
+  readonly vocabBySlug: ReadonlyMap<string, VocabDoc>;
   readonly selectedVocabSet: ReadonlySet<string>;
   readonly relatedGraph: ReadonlyMap<string, ReadonlySet<string>>;
   readonly domainOrder: ReadonlyMap<string, number>;
@@ -32,15 +33,8 @@ interface VocabDomainDetailProps {
   readonly onViewPackages: () => void;
   readonly onOpenRecommend: (domainSlug: string) => void;
   readonly onToggleSelect: (slug: string) => void;
-  readonly onInspect: (slug: string) => void;
+  readonly onInspect: (slug: string, context?: VocabInspectContext | null) => void;
   readonly onCopySingle: (doc: VocabDoc) => void;
-}
-
-function formatTierStep(index: number, total: number): string {
-  if (total <= 1) return "Core · Tier 1";
-  if (index === 0) return "Macro · Tier 1";
-  if (index === total - 1 && total >= 3) return `Micro · Tier ${index + 1}`;
-  return `Meso · Tier ${index + 1}`;
 }
 
 export function VocabDomainDetail(props: VocabDomainDetailProps) {
@@ -48,6 +42,7 @@ export function VocabDomainDetail(props: VocabDomainDetailProps) {
     domain,
     domains,
     allVocabs,
+    vocabBySlug,
     selectedVocabSet,
     relatedGraph,
     domainOrder,
@@ -89,8 +84,9 @@ export function VocabDomainDetail(props: VocabDomainDetailProps) {
         docs: allVocabs,
         graph: relatedGraph,
         limit: 4,
+        vocabBySlug,
       }),
-    [domain.slug, domains, allVocabs, relatedGraph],
+    [domain.slug, domains, allVocabs, relatedGraph, vocabBySlug],
   );
 
   const filtered = useMemo(
@@ -118,6 +114,14 @@ export function VocabDomainDetail(props: VocabDomainDetailProps) {
     ],
   );
 
+  const inspectContext = useMemo<VocabInspectContext>(
+    () => ({
+      sourceLabel: activeSubGroup === "all" ? domain.title : `${domain.title} · ${activeSubGroup}`,
+      slugs: filtered.map((doc) => doc.slug),
+    }),
+    [domain.title, activeSubGroup, filtered],
+  );
+
   function resetDomainFilters() {
     onSubGroupChange("all");
     onScopeChange("all");
@@ -126,10 +130,10 @@ export function VocabDomainDetail(props: VocabDomainDetailProps) {
   }
 
   return (
-    <div className="vocab-domain-detail" data-domain={domain.slug}>
+    <div className="vocab-domain-detail" data-family={domain.familySlug}>
       <nav className="vocab-breadcrumbs" aria-label="Breadcrumb">
         <button type="button" className="crumb-btn" onClick={onBackToDomains}>
-          All Domains
+          All {domains.length} Domains
         </button>
         <span className="crumb-sep" aria-hidden="true">
           /
@@ -149,12 +153,12 @@ export function VocabDomainDetail(props: VocabDomainDetailProps) {
         )}
       </nav>
 
-      <section className="domain-banner" data-domain={domain.slug}>
+      <section className="domain-banner" data-family={domain.familySlug}>
         <div className="domain-banner-info">
           <div className="vocab-badge-row">
             <span className="dom-badge tabular">
               <span className="dom-dot" />
-              {domain.title} · {domain.vocabCount} slices
+              {domain.family} · {domain.vocabCount} slices
             </span>
             <span className="vocab-mono-meta">{domain.path}</span>
           </div>
@@ -168,7 +172,7 @@ export function VocabDomainDetail(props: VocabDomainDetailProps) {
                   key={adj.slug}
                   type="button"
                   className="rel-link"
-                  data-domain={adj.slug}
+                  data-family={adj.familySlug}
                   onClick={() => onDrillDomain(adj.slug)}
                 >
                   {adj.title} →
@@ -181,7 +185,7 @@ export function VocabDomainDetail(props: VocabDomainDetailProps) {
         <div className="domain-banner-actions">
           {domainPresetCount > 0 ? (
             <button type="button" className="btn btn-primary btn-sm" onClick={onViewPackages}>
-              View {domainPresetCount} starter package{domainPresetCount === 1 ? "" : "s"}
+              View {domainPresetCount} matching preset{domainPresetCount === 1 ? "" : "s"} →
             </button>
           ) : null}
           <button
@@ -194,7 +198,7 @@ export function VocabDomainDetail(props: VocabDomainDetailProps) {
         </div>
       </section>
 
-      <section className="vocab-toolbar" data-domain={domain.slug}>
+      <section className="vocab-toolbar" data-family={domain.familySlug}>
         <div className="toolbar-row-top">
           <div className="search-wrap vocab-search-wrap">
             <label htmlFor="vocabSearch" className="sr-only">
@@ -235,22 +239,22 @@ export function VocabDomainDetail(props: VocabDomainDetailProps) {
         </div>
 
         <div className="pill-wrap">
-          <span className="filter-label">Sub-group (Macro → Micro)</span>
+          <span className="filter-label">Sub-group</span>
           <button
             type="button"
             className={`dom-pill ${activeSubGroup === "all" ? "active" : ""}`}
-            data-domain={domain.slug}
+            data-family={domain.familySlug}
             aria-pressed={activeSubGroup === "all"}
             onClick={() => onSubGroupChange("all")}
           >
-            All tiers <span className="cnt tabular">{domainDocs.length}</span>
+            All sub-groups <span className="cnt tabular">{domainDocs.length}</span>
           </button>
           {domain.subGroups.map((sg) => (
             <button
               key={sg.name}
               type="button"
               className={`dom-pill ${activeSubGroup === sg.name ? "active" : ""}`}
-              data-domain={domain.slug}
+              data-family={domain.familySlug}
               aria-pressed={activeSubGroup === sg.name}
               onClick={() => onSubGroupChange(sg.name)}
             >
@@ -300,14 +304,13 @@ export function VocabDomainDetail(props: VocabDomainDetailProps) {
           </button>
         </div>
       ) : (
-        domain.subGroups.map((sg, idx) => {
+        domain.subGroups.map((sg) => {
           const groupItems = filtered.filter((doc) => doc.subGroup === sg.name);
           if (groupItems.length === 0) return null;
           return (
-            <section key={sg.name} className="tier-section" data-domain={domain.slug}>
+            <section key={sg.name} className="tier-section" data-family={domain.familySlug}>
               <div className="tier-header">
                 <div className="tier-title-wrap">
-                  <span className="tier-step">{formatTierStep(idx, domain.subGroups.length)}</span>
                   <h3>
                     {sg.name} ({groupItems.length})
                   </h3>
@@ -316,7 +319,7 @@ export function VocabDomainDetail(props: VocabDomainDetailProps) {
               {density === "cards" ? (
                 <div className="vocab-cards-grid">
                   {groupItems.map((doc) => {
-                    const rel = getRelatedVocabs(doc.slug, allVocabs, relatedGraph);
+                    const rel = getRelatedVocabs(doc.slug, allVocabs, relatedGraph, vocabBySlug);
                     return (
                       <VocabCard
                         key={doc.slug}
@@ -325,7 +328,7 @@ export function VocabDomainDetail(props: VocabDomainDetailProps) {
                         showDomainBadge={false}
                         relatedDocs={[...rel.sameDomain, ...rel.crossDomain]}
                         onToggleSelect={onToggleSelect}
-                        onInspect={onInspect}
+                        onInspect={(slug) => onInspect(slug, inspectContext)}
                         onCopySingle={onCopySingle}
                       />
                     );
@@ -339,7 +342,7 @@ export function VocabDomainDetail(props: VocabDomainDetailProps) {
                       doc={doc}
                       selected={selectedVocabSet.has(doc.slug)}
                       onToggleSelect={onToggleSelect}
-                      onInspect={onInspect}
+                      onInspect={(slug) => onInspect(slug, inspectContext)}
                       onCopySingle={onCopySingle}
                     />
                   ))}

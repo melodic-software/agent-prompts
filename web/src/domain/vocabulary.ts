@@ -1,15 +1,30 @@
-import type { VocabDoc } from "./types.ts";
+import type {
+  VocabCopyMode,
+  VocabDoc,
+  VocabDomain,
+  VocabFlow,
+  VocabFlowStage,
+  VocabInspectContext,
+  VocabViewMode,
+} from "./types.ts";
+import { LEGACY_VOCAB_SLUG_ALIASES } from "./vocabGraph.ts";
 
 export {
   buildRelatedGraph,
   buildVocabRecommendPrompt,
+  CANONICAL_VOCAB_SCOPES,
   extractPreviewTerms,
   filterAndSortVocabDocs,
   getAdjacentDomains,
   getRelatedVocabs,
   getSelectionSuggestions,
   getVocabDomainKey,
+  getVocabFamilyKey,
+  groupDomainsByFamily,
+  LEGACY_VOCAB_SLUG_ALIASES,
+  migrateVocabSlugs,
   parseSlugListInput,
+  presetMatchesDomain,
 } from "./vocabGraph.ts";
 
 const VOCAB_INLINE_FRAMING =
@@ -150,7 +165,8 @@ export function resolveVocabDocs(
   }
   const seen = new Set<string>();
   const resolved: VocabDoc[] = [];
-  for (const slug of slugs) {
+  for (const rawSlug of slugs) {
+    const slug = LEGACY_VOCAB_SLUG_ALIASES[rawSlug] ?? rawSlug;
     const found = byKey.get(slug);
     if (found && !seen.has(found.slug)) {
       seen.add(found.slug);
@@ -158,6 +174,115 @@ export function resolveVocabDocs(
     }
   }
   return resolved;
+}
+
+export function resolveFlowStageSlugs(
+  flow: VocabFlow,
+  stage: VocabFlowStage,
+  activeModifierIds: ReadonlySet<string>,
+): readonly string[] {
+  const out = [...stage.slugs];
+  const seen = new Set(out);
+  for (const mod of flow.modifiers) {
+    if (!activeModifierIds.has(mod.id) || !mod.stages.includes(stage.order)) continue;
+    for (const slug of mod.slugs) {
+      if (!seen.has(slug)) {
+        seen.add(slug);
+        out.push(slug);
+      }
+    }
+  }
+  return out;
+}
+
+function formatStageVocabBlock(
+  docs: readonly VocabDoc[],
+  copyMode: VocabCopyMode,
+  rawBase: string,
+): string {
+  if (copyMode === "diagnostic") return buildVocabDiagnosticPrompt(docs);
+  if (copyMode === "urls") return buildVocabCompactUrls(docs, rawBase);
+  return buildVocabInlineSection(docs);
+}
+
+export function buildFlowStageBrief(options: {
+  readonly flowName: string;
+  readonly stage: VocabFlowStage;
+  readonly docs: readonly VocabDoc[];
+  readonly copyMode: VocabCopyMode;
+  readonly rawBase: string;
+}): string {
+  const { flowName, stage, docs, copyMode, rawBase } = options;
+  const header = [
+    `## ${flowName} — Stage ${stage.order}: ${stage.name}`,
+    "",
+    `- **Goal:** ${stage.goal}`,
+    `- **Specialist Roles:** ${stage.roles.join(", ")}`,
+    `- **Exit Gate:** ${stage.exitGate}`,
+  ].join("\n");
+  const vocabBlock = formatStageVocabBlock(docs, copyMode, rawBase);
+  return vocabBlock ? `${header}\n\n${vocabBlock}` : header;
+}
+
+function resolveReturnViewLabel(
+  vocabMode: VocabViewMode | undefined,
+  activeDomain: VocabDomain | null | undefined,
+): string {
+  if (vocabMode === "flows") return "Guided Flows";
+  if (vocabMode === "packages") return "Presets";
+  if (vocabMode === "all") return "All Lists";
+  if (vocabMode === "domains") return activeDomain?.title ?? "All Domains";
+  return activeDomain?.title ?? "All Lists";
+}
+
+export function resolveInspectorNavigation(options: {
+  readonly doc: VocabDoc;
+  readonly domain: VocabDomain | null;
+  readonly allVocabs: readonly VocabDoc[];
+  readonly vocabBySlug: ReadonlyMap<string, VocabDoc>;
+  readonly inspectContext: VocabInspectContext | null;
+  readonly vocabMode?: VocabViewMode;
+  readonly activeDomain?: VocabDomain | null;
+}): {
+  readonly sourceLabel: string;
+  readonly backLabel: string;
+  readonly docs: readonly VocabDoc[];
+  readonly index: number;
+  readonly prevDoc: VocabDoc | null;
+  readonly nextDoc: VocabDoc | null;
+} {
+  const { doc, domain, allVocabs, vocabBySlug, inspectContext, vocabMode, activeDomain } = options;
+  const contextDocs = inspectContext
+    ? inspectContext.slugs
+        .map((slug) => vocabBySlug.get(slug))
+        .filter((item): item is VocabDoc => Boolean(item))
+    : [];
+  const inContextIdx = contextDocs.findIndex((item) => item.slug === doc.slug);
+
+  let sourceLabel: string;
+  let docs: readonly VocabDoc[];
+  let index: number;
+
+  if (inspectContext && inContextIdx >= 0) {
+    sourceLabel = inspectContext.sourceLabel;
+    docs = contextDocs;
+    index = inContextIdx;
+  } else {
+    const domainDocs = allVocabs.filter((item) => item.domainSlug === doc.domainSlug);
+    const domainIdx = domainDocs.findIndex((item) => item.slug === doc.slug);
+    sourceLabel = domain?.title ?? "All Lists";
+    docs = domainDocs.length > 0 ? domainDocs : allVocabs;
+    index = domainIdx >= 0 ? domainIdx : allVocabs.findIndex((item) => item.slug === doc.slug);
+  }
+
+  return {
+    sourceLabel,
+    backLabel: inspectContext?.sourceLabel ?? resolveReturnViewLabel(vocabMode, activeDomain),
+    docs,
+    index,
+    prevDoc: index > 0 ? (docs[index - 1] ?? null) : null,
+    nextDoc: index >= 0 && index < docs.length - 1 ? (docs[index + 1] ?? null) : null,
+  };
 }
 
 function countUtf8Bytes(text: string): number {

@@ -1,14 +1,34 @@
-import { useMemo } from "react";
+import { useMemo, useState } from "react";
 
-import type { DocLinkTarget, RenderView, VocabDoc, VocabDomain } from "../domain/types.ts";
-import { estimateVocabTokens, getRelatedVocabs, getVocabDomainKey } from "../domain/vocabulary.ts";
+import type {
+  DocLinkTarget,
+  RenderView,
+  VocabDoc,
+  VocabDomain,
+  VocabInspectContext,
+  VocabViewMode,
+} from "../domain/types.ts";
+import {
+  estimateVocabTokens,
+  extractVocabBody,
+  getRelatedVocabs,
+  getVocabFamilyKey,
+  resolveInspectorNavigation,
+} from "../domain/vocabulary.ts";
 import { Icon } from "./Icons.tsx";
 import { MarkdownView } from "./MarkdownContent.tsx";
+
+const RELATED_PREVIEW_CAP = 6;
 
 interface VocabInspectorProps {
   readonly doc: VocabDoc;
   readonly domain: VocabDomain | null;
   readonly allVocabs: readonly VocabDoc[];
+  readonly vocabBySlug: ReadonlyMap<string, VocabDoc>;
+  readonly domainBySlug: ReadonlyMap<string, VocabDomain>;
+  readonly inspectContext: VocabInspectContext | null;
+  readonly vocabMode: VocabViewMode;
+  readonly activeDomain: VocabDomain | null;
   readonly selectedVocabSet: ReadonlySet<string>;
   readonly relatedGraph: ReadonlyMap<string, ReadonlySet<string>>;
   readonly renderView: RenderView;
@@ -18,7 +38,7 @@ interface VocabInspectorProps {
   readonly onBackToResults: () => void;
   readonly onBackToDomains: () => void;
   readonly onDrillDomain: (domainSlug: string, subGroup?: string) => void;
-  readonly onInspect: (slug: string) => void;
+  readonly onInspect: (slug: string, context?: VocabInspectContext | null) => void;
   readonly onToggleSelect: (slug: string) => void;
   readonly onCopySingle: (doc: VocabDoc) => void;
   readonly onAttachSingle: (slug: string) => void;
@@ -29,16 +49,16 @@ interface VocabInspectorProps {
 
 interface RelatedItemRowProps {
   readonly item: VocabDoc;
+  readonly familyKey: string;
   readonly selected: boolean;
   readonly onInspect: (slug: string) => void;
   readonly onToggleSelect: (slug: string) => void;
 }
 
 function RelatedItemRow(props: RelatedItemRowProps) {
-  const { item, selected, onInspect, onToggleSelect } = props;
-  const domKey = getVocabDomainKey(item);
+  const { item, familyKey, selected, onInspect, onToggleSelect } = props;
   return (
-    <div className="related-item" data-domain={domKey}>
+    <div className="related-item" data-family={familyKey}>
       <div className="related-item-info">
         <button type="button" className="related-item-title" onClick={() => onInspect(item.slug)}>
           {item.title}
@@ -60,11 +80,67 @@ function RelatedItemRow(props: RelatedItemRowProps) {
   );
 }
 
+interface RelatedAsidePanelProps {
+  readonly title: string;
+  readonly emptyLabel: string;
+  readonly items: readonly VocabDoc[];
+  readonly domainBySlug: ReadonlyMap<string, VocabDomain>;
+  readonly selectedVocabSet: ReadonlySet<string>;
+  readonly onInspect: (slug: string) => void;
+  readonly onToggleSelect: (slug: string) => void;
+}
+
+function RelatedAsidePanel(props: RelatedAsidePanelProps) {
+  const { title, emptyLabel, items, domainBySlug, selectedVocabSet, onInspect, onToggleSelect } =
+    props;
+  const [expanded, setExpanded] = useState(false);
+  const needsCap = items.length > RELATED_PREVIEW_CAP;
+  const visibleItems = expanded || !needsCap ? items : items.slice(0, RELATED_PREVIEW_CAP);
+
+  return (
+    <div className="aside-panel">
+      <h3>
+        {title} ({items.length})
+      </h3>
+      {visibleItems.length > 0 ? (
+        <>
+          {visibleItems.map((item) => (
+            <RelatedItemRow
+              key={item.slug}
+              item={item}
+              familyKey={getVocabFamilyKey(item, domainBySlug)}
+              selected={selectedVocabSet.has(item.slug)}
+              onInspect={onInspect}
+              onToggleSelect={onToggleSelect}
+            />
+          ))}
+          {needsCap ? (
+            <button
+              type="button"
+              className="btn btn-quiet btn-sm aside-expand-btn"
+              onClick={() => setExpanded((v) => !v)}
+            >
+              {expanded ? "Show fewer" : `Show all ${items.length}`}
+            </button>
+          ) : null}
+        </>
+      ) : (
+        <span className="vocab-mono-meta">{emptyLabel}</span>
+      )}
+    </div>
+  );
+}
+
 export function VocabInspector(props: VocabInspectorProps) {
   const {
     doc,
     domain,
     allVocabs,
+    vocabBySlug,
+    domainBySlug,
+    inspectContext,
+    vocabMode,
+    activeDomain,
     selectedVocabSet,
     relatedGraph,
     renderView,
@@ -83,30 +159,37 @@ export function VocabInspector(props: VocabInspectorProps) {
     onCopyUrl,
   } = props;
 
-  const domainKey = getVocabDomainKey(doc);
+  const familyKey = getVocabFamilyKey(doc, domainBySlug);
   const selected = selectedVocabSet.has(doc.slug);
   const estTokens = useMemo(() => estimateVocabTokens([doc]), [doc]);
 
   const { sameDomain, crossDomain } = useMemo(
-    () => getRelatedVocabs(doc.slug, allVocabs, relatedGraph),
-    [doc.slug, allVocabs, relatedGraph],
+    () => getRelatedVocabs(doc.slug, allVocabs, relatedGraph, vocabBySlug),
+    [doc.slug, allVocabs, relatedGraph, vocabBySlug],
   );
 
-  const { prevDoc, nextDoc } = useMemo(() => {
-    const idx = allVocabs.findIndex((item) => item.slug === doc.slug);
-    if (idx < 0) return { prevDoc: null, nextDoc: null };
-    return {
-      prevDoc: idx > 0 ? (allVocabs[idx - 1] ?? null) : null,
-      nextDoc: idx < allVocabs.length - 1 ? (allVocabs[idx + 1] ?? null) : null,
-    };
-  }, [allVocabs, doc.slug]);
+  const navState = useMemo(
+    () =>
+      resolveInspectorNavigation({
+        doc,
+        domain,
+        allVocabs,
+        vocabBySlug,
+        inspectContext,
+        vocabMode,
+        activeDomain,
+      }),
+    [doc, domain, allVocabs, vocabBySlug, inspectContext, vocabMode, activeDomain],
+  );
+
+  const { prevDoc, nextDoc, backLabel } = navState;
 
   return (
     <div className="vocab-inspector">
       <div className="inspector-nav-bar">
         <nav className="vocab-breadcrumbs" aria-label="Breadcrumb">
           <button type="button" className="btn btn-sm btn-subtle" onClick={onBackToResults}>
-            ← Back to results
+            ← Back to {backLabel}
           </button>
           <span className="crumb-sep" aria-hidden="true">
             |
@@ -145,6 +228,11 @@ export function VocabInspector(props: VocabInspectorProps) {
         </nav>
 
         <div className="inspector-prev-next">
+          {navState.index >= 0 ? (
+            <span className="inspector-pos-meta tabular">
+              {navState.index + 1} of {navState.docs.length} in {navState.sourceLabel}
+            </span>
+          ) : null}
           <button
             type="button"
             className="btn btn-secondary btn-sm"
@@ -167,7 +255,7 @@ export function VocabInspector(props: VocabInspectorProps) {
       </div>
 
       <div className="inspector-layout">
-        <article className="inspector-card" data-domain={domainKey} data-testid="vocab-inspector">
+        <article className="inspector-card" data-family={familyKey} data-testid="vocab-inspector">
           <div className="inspector-head">
             <div className="inspector-head-info">
               <div className="vocab-badge-row">
@@ -198,7 +286,7 @@ export function VocabInspector(props: VocabInspectorProps) {
                 aria-pressed={selected}
                 onClick={() => onToggleSelect(doc.slug)}
               >
-                {selected ? "✓ Selected in package" : "+ Add to package"}
+                {selected ? "✓ Selected" : "+ Select"}
               </button>
               <button
                 type="button"
@@ -254,7 +342,7 @@ export function VocabInspector(props: VocabInspectorProps) {
           <div className="inspector-body" data-testid="vocab-doc-viewport">
             {renderView === "rendered" ? (
               <MarkdownView
-                content={doc.content}
+                content={extractVocabBody(doc.content)}
                 docsByPath={docsByPath}
                 currentDocPath={doc.path || undefined}
                 blobBase={blobBase}
@@ -266,41 +354,27 @@ export function VocabInspector(props: VocabInspectorProps) {
         </article>
 
         <aside className="inspector-aside" aria-label="Related vocabulary slices">
-          <div className="aside-panel">
-            <h3>
-              Related in {doc.domain} ({sameDomain.length})
-            </h3>
-            {sameDomain.length > 0 ? (
-              sameDomain.map((item) => (
-                <RelatedItemRow
-                  key={item.slug}
-                  item={item}
-                  selected={selectedVocabSet.has(item.slug)}
-                  onInspect={onInspect}
-                  onToggleSelect={onToggleSelect}
-                />
-              ))
-            ) : (
-              <span className="vocab-mono-meta">None inside this domain</span>
-            )}
-          </div>
+          <RelatedAsidePanel
+            key={`${doc.slug}-same`}
+            title={`Related in ${doc.domain}`}
+            emptyLabel="None inside this domain"
+            items={sameDomain}
+            domainBySlug={domainBySlug}
+            selectedVocabSet={selectedVocabSet}
+            onInspect={(slug) => onInspect(slug, inspectContext)}
+            onToggleSelect={onToggleSelect}
+          />
 
-          <div className="aside-panel">
-            <h3>Adjacent across other domains ({crossDomain.length})</h3>
-            {crossDomain.length > 0 ? (
-              crossDomain.map((item) => (
-                <RelatedItemRow
-                  key={item.slug}
-                  item={item}
-                  selected={selectedVocabSet.has(item.slug)}
-                  onInspect={onInspect}
-                  onToggleSelect={onToggleSelect}
-                />
-              ))
-            ) : (
-              <span className="vocab-mono-meta">No cross-domain ties listed</span>
-            )}
-          </div>
+          <RelatedAsidePanel
+            key={`${doc.slug}-cross`}
+            title="Adjacent across other domains"
+            emptyLabel="No cross-domain ties listed"
+            items={crossDomain}
+            domainBySlug={domainBySlug}
+            selectedVocabSet={selectedVocabSet}
+            onInspect={(slug) => onInspect(slug, inspectContext)}
+            onToggleSelect={onToggleSelect}
+          />
         </aside>
       </div>
     </div>

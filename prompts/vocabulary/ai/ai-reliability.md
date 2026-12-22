@@ -30,8 +30,11 @@
 - Calibrated abstention and selective deferral
 - Fail-closed truncated-evidence verification
 - Model routing and confidence-based cascading
+- Multi-provider failover and hedged request routing
 - Fallback chains and graceful deterministic degradation
 - Evidence-bound fallback verification (observed proof required before fallback)
+- Structured-output schema validation and repair loops
+- Upstream model-version pinning and silent-drift detection
 - Shadow deployment and canary prompt rollouts
 - Time to First Token (TTFT)
 - Time Per Output Token (TPOT) and inter-token latency
@@ -39,7 +42,7 @@
 - KV prefix caching
 - Speculative decoding latency tradeoffs
 - Semantic caching with invalidation and tenant isolation
-- Streaming partial-output UX
+- Quality-latency-cost SLO budgets
 - Per-request timeout budgets
 - Token and cost circuit breakers
 - Adaptive rate-limit queuing and load shedding

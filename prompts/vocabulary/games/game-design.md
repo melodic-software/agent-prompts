@@ -3,18 +3,21 @@
 ## Core Foundations and Pillars
 
 - Design pillars / creative vision constraints
+- Design razor (cutting features that dilute the core pillar)
 - Core fantasy / player identity
+- Magic circle (bounded play contract and suspended norms)
+- Elemental tetrad (mechanics, story, aesthetics, technology)
 - Mechanics-dynamics-aesthetics (MDA)
 - Core verbs and verb-set economy
 - Depth vs. complexity (elegance ratio)
 - Skill floor and skill ceiling
+- Skill atoms and cognitive chunking
 - Mastery curve
 - Player agency
 - Player expression
 - Systemic design
 - Emergence / systemic interactions
 - Sandbox / toybox
-- Replayability
 
 ## Loops, Pacing, and Goal Structure
 
@@ -31,7 +34,6 @@
 - Onboarding / FTUE (first-time user experience)
 - Teach by doing / invisible tutorial
 - Scaffolding and progressive mechanic disclosure
-- Oneshot protection
 
 ## Feedback Loops, Strategy, and Counterplay
 
@@ -39,8 +41,11 @@
 - Negative feedback loops (stabilizing / catch-up)
 - Meaningful choice / interesting decisions
 - Decision space and state-space branching
+- Analysis paralysis budgeting
+- Input randomness vs. output randomness
 - Risk vs. reward / push-your-luck
 - Trade-offs and opportunity cost
+- First-order optimal (FOO) strategies
 - Dominant strategies and strategy collapse
 - Degenerate strategies and optimal-boring loops
 - Counterplay and interactive response windows
@@ -57,10 +62,5 @@
 - Curiosity gaps and intrinsic discovery
 - Variable-ratio rewards / reward schedules
 - Progression gating / ability gating
-- Collections / completionism
-- Streaks / grace days
-- Discoverability / secrets
-- Social presence
-- Daily rhythm / day-night routines
 - Intentional friction vs. accidental tedium
 - Failure states, recovery loops, and stakes calibration

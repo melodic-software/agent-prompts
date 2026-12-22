@@ -23,7 +23,7 @@
 - 30–50% text-expansion and contraction headroom
 - Flexible wrapping containers
 - Zero text baked into raster or vector images
-- Pseudolocalization stress testing (expansion, accents, bidi, boundaries)
+- Pseudolocalization stress testing and CI gate (hardcoded strings, expansion, accents, bidi, boundaries)
 - Grapheme-cluster-safe truncation and character counting
 - CJK and non-space line-breaking
 - Tall-diacritic and complex-script line-height headroom
@@ -33,8 +33,10 @@
 - CLDR locale-aware dates, calendars, times, timezones, and DST transitions
 - First-day-of-week and local weekend calendar conventions
 - CLDR currencies, minor-unit precision, numbers, units, and percentages
+- Arabic–Indic and localized numeral script handling
 - Metric vs. imperial unit system conversion
 - CLDR list formatting and locale-aware collation (sorting)
+- Diacritic folding and locale-aware search normalization
 - CLDR grammatical plural categories (zero, one, two, few, many, other)
 - ICU message parameterization and grammatical gender (zero string concatenation)
 - Culturally neutral personal-name schemas (no rigid first/last or ASCII rules)

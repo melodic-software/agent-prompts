@@ -610,9 +610,15 @@ add_vocabulary_fixture() {
 
 ## Domains
 
-| Domain | Index | Slices | Covers |
+| Domain | Family | Index | Slices | Covers |
+| :--- | :--- | :--- | :--- | :--- |
+| Visual Design | Product Experience | [design/README.md](design/README.md) | 2 | Typography, color |
+
+## Guided Flows
+
+| Archetype | Flow | Stages | Best For |
 | :--- | :--- | :--- | :--- |
-| Visual Design | [design/README.md](design/README.md) | 2 | Typography and color |
+| Web Application | [flows.md#web-application](flows.md#web-application) | 6 | Interactive web interfaces |
 
 ## Presets
 
@@ -621,13 +627,32 @@ add_vocabulary_fixture() {
 | UI Craft | `typography`, `color-design` | Visual fundamentals |
 EOF
 
+  cat >"$dir/prompts/vocabulary/flows.md" <<'EOF'
+# Guided Lifecycle Flows
+
+## Web Application
+
+Web UI delivery lifecycle.
+
+| Stage | Goal | Specialist Roles | Vocabularies | Exit Gate |
+| :--- | :--- | :--- | :--- | :--- |
+| 0. Frame | Scope | Product Lead | [typography](design/typography.md) | Brief approved |
+| 1. Pre-Vis | Align | Designer | [color-design](design/color-design.md) | Mockup approved |
+| 2. Architect | Contracts | Staff Engineer | [typography](design/typography.md) | Tokens locked |
+| 3. Build | Deliver | Frontend Engineer | [color-design](design/color-design.md) | Build green |
+| 4. Verify | Check | QA Engineer | [typography](design/typography.md) | Zero defects |
+| 5. Operate | Sustain | SRE | [color-design](design/color-design.md) | Telemetry nominal |
+EOF
+
   cat >"$dir/prompts/vocabulary/design/README.md" <<'EOF'
 # Visual Design
 
+## Vocabulary Index
+
 | Title | File | Scope | Related | When to Load |
 | :--- | :--- | :--- | :--- | :--- |
-| Typography | [typography.md](typography.md) | UI | `color-design` | Type scales and rhythm |
-| Color Design | [color-design.md](color-design.md) | UI | `typography` | Palettes and contrast |
+| Typography | [typography.md](typography.md) | Web | `color-design` | Type scales and rhythm |
+| Color Design | [color-design.md](color-design.md) | Web | `typography` | Palettes and contrast |
 EOF
 
   cat >"$dir/prompts/vocabulary/design/typography.md" <<'EOF'

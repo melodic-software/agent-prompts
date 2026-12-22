@@ -18,10 +18,12 @@
 - Subsurface scattering (SSS / random-walk / screen-space)
 - Translucency / transmission
 - Thin-film interference / iridescence
+- Measured BRDF datasets (gonioreflectometer tabulations)
+- Spectral vs. tristimulus RGB rendering error (metamerism and hue drift)
+- OpenPBR and MaterialX standardized material interchange
 
 ## Surface Detail, Texturing, and Layering
 
-- UV mapping
 - Normal mapping (tangent-space vs. object-space, MikkTSpace)
 - Bump / height maps
 - Parallax occlusion mapping (POM)
@@ -31,11 +33,8 @@
 - Texture bombing / stochastic anti-tiling
 - Decals
 - Material layering / height-blend masks
-- Texel density
-- Virtual texturing / UDIMs
+- Virtual texturing
 - Scanned / photogrammetry materials
-- Silhouette detail
-- Beveled edges / edge wear
 
 ## Weathering, Water, and Organic Surfaces
 

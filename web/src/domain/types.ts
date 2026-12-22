@@ -4,7 +4,8 @@ export type DeliveryMode = "ask-before-merge" | "end-to-end" | "ask-before-commi
 export type ContextLoading = "progressive" | "exhaustive";
 export type OutputMode = "inline" | "compact" | "task-only";
 export type VocabCopyMode = "terms" | "diagnostic" | "urls";
-export type VocabViewMode = "domains" | "all" | "packages";
+export type VocabViewMode = "flows" | "domains" | "all" | "packages";
+export type VocabPresetType = "all" | "saved" | "cross" | "domain";
 export type VocabSortMode = "tier" | "title" | "terms" | "selected";
 export type VocabDensity = "cards" | "compact";
 export type ThemeMode = "system" | "light" | "dark";
@@ -86,6 +87,8 @@ interface VocabSubGroupMeta {
 export interface VocabDomain {
   readonly slug: string;
   readonly title: string;
+  readonly family: string;
+  readonly familySlug: string;
   readonly summary: string;
   readonly path: string;
   readonly subGroups: readonly VocabSubGroupMeta[];
@@ -104,6 +107,7 @@ export interface VocabDoc {
   readonly path: string;
   readonly domainSlug: string;
   readonly domain: string;
+  readonly familySlug?: string;
   readonly cluster: string;
   readonly subGroup: string;
   readonly tierOrder: number;
@@ -127,6 +131,36 @@ export interface VocabPreset {
   readonly slugs: readonly string[];
   readonly domainSlug: string | null;
   readonly isCustom?: boolean;
+}
+
+interface VocabFlowModifier {
+  readonly id: string;
+  readonly label: string;
+  readonly stages: readonly number[];
+  readonly slugs: readonly string[];
+}
+
+export interface VocabFlowStage {
+  readonly order: number;
+  readonly name: string;
+  readonly isPrevis: boolean;
+  readonly goal: string;
+  readonly roles: readonly string[];
+  readonly slugs: readonly string[];
+  readonly exitGate: string;
+}
+
+export interface VocabFlow {
+  readonly id: string;
+  readonly name: string;
+  readonly summary: string;
+  readonly modifiers: readonly VocabFlowModifier[];
+  readonly stages: readonly VocabFlowStage[];
+}
+
+export interface VocabInspectContext {
+  readonly sourceLabel: string;
+  readonly slugs: readonly string[];
 }
 
 interface GuideDoc {
@@ -160,6 +194,7 @@ export interface Manifest {
   readonly vocabDomains: readonly VocabDomain[];
   readonly vocabularies: readonly VocabDoc[];
   readonly vocabPresets: readonly VocabPreset[];
+  readonly vocabFlows: readonly VocabFlow[];
   readonly vocabularyIndex: RuleDoc;
   readonly guides: readonly GuideDoc[];
 }

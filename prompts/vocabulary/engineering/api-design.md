@@ -16,6 +16,9 @@
 - Batch and bulk partial-failure semantics
 - Safe vs. idempotent HTTP methods (RFC 9110)
 - Content negotiation and media-type versioning
+- GraphQL query depth, complexity, and cost budgets
+- gRPC deadlines, cancellation propagation, and streaming semantics
+- BOLA and BOPLA boundary authorization guards
 
 ## Pagination, Concurrency, and Resilience
 
@@ -23,6 +26,7 @@
 - Opaque page tokens (`page_size` / `page_token`)
 - Offset-pagination drift prevention
 - Optimistic concurrency (`ETag`, `If-Match`, `If-None-Match`)
+- HTTP conditional caching (`Vary`, `304 Not Modified`)
 - Precondition failures (`412 Precondition Failed`)
 - Wire-level idempotency keys
 - Idempotency replay caching and payload-mismatch rejection
@@ -40,6 +44,7 @@
 - Thin notification vs. snapshot payloads
 - Webhook retry visibility and exponential backoff
 - Webhook dead-letter inspection
+- Server-Sent Events (SSE) cursor resumption (`Last-Event-ID`)
 
 ## Contract Evolution and Lifecycle
 

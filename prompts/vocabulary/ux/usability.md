@@ -2,6 +2,7 @@
 
 ## Usability Heuristics
 
+- ISO 9241-110:2020 interaction principles (task suitability, self-descriptiveness, expectation conformity, learnability, controllability, error tolerance, individualization)
 - Visibility of system status
 - Match between system and real-world domain language
 - User control and freedom (undo and emergency exits)
@@ -27,7 +28,10 @@
 
 - Heuristic evaluation
 - Cognitive walkthrough
+- Pragmatic Usability Rating by Experts (PURE) friction scoring
+- Defect severity rating (frequency × impact × persistence)
 - Moderated vs. unmoderated usability testing
+- Assistive-technology usability testing (screen readers, switch access, voice control)
 - Think-aloud protocol (concurrent and retrospective)
 - Guerrilla testing
 - First-click testing
@@ -39,6 +43,7 @@
 
 ## Usability Metrics
 
+- ISO 9241-11 usability triad (effectiveness, efficiency, satisfaction)
 - Task completion (success) rate
 - Time on task
 - User error rate

@@ -3,6 +3,7 @@
 ## Spatial Metrics and Blockout
 
 - Player-scale metrics (reach, jump arc, crouch, step-up)
+- Metrics bible (canonical traversal, cover, and clearance dimensions)
 - Sight-height and eye-level architectural proportions
 - Modular architectural grid and snap ratios
 - Paper map / 2D top-down schematic
@@ -13,6 +14,8 @@
 - Chokepoints and flank routes
 - Verticality and elevation advantage
 - Negative space and decompression rooms
+- Compression-and-expansion spatial rhythm (tight passages opening to grand rooms)
+- Prospect and refuge spatial contrast (open vistas vs. sheltered cover)
 - Arena geometry and combat sightline cones
 - Kitbashing and modular kit assembly
 - Set dressing and prop readability pass
@@ -38,6 +41,7 @@
 
 - Sightlines and compositional framing
 - Visual landmarks and architectural beacons
+- Focal magnet / weenie (distant landmark pulling player curiosity)
 - Leading lines and floor-flow vectors
 - Value and color contrast for path hierarchy
 - Light-as-guide / lighting breadcrumbs

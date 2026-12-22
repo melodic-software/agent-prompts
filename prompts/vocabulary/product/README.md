@@ -1,0 +1,20 @@
+# Product
+
+Product discovery, requirements framing, controlled experimentation, retention strategy, and behavioral progression systems.
+
+## Vocabulary Index
+
+### Strategy
+
+| Title | File | Scope | Related | When to Load |
+| :--- | :--- | :--- | :--- | :--- |
+| Product Discovery | [product-discovery.md](product-discovery.md) | Universal | `product-requirements`, `usability`, `experimentation`, `domain-modeling` | Problem framing, breadboarding, cheap alignment prototyping, opportunity trees, and assumption testing |
+| Product Requirements | [product-requirements.md](product-requirements.md) | Universal | `product-discovery`, `user-flows`, `software-qualities`, `technical-documentation` | Scoping, PRDs, functional/non-functional contracts, acceptance criteria, rollout gates, and risk tradeoffs |
+
+### Growth
+
+| Title | File | Scope | Related | When to Load |
+| :--- | :--- | :--- | :--- | :--- |
+| Experimentation | [experimentation.md](experimentation.md) | Web, Backend | `product-discovery`, `retention-mechanics`, `data-visualization`, `ethical-design` | Hypothesis design, A/B testing, product analytics, guardrail metrics, statistical power, and rollout analysis |
+| Retention Mechanics | [retention-mechanics.md](retention-mechanics.md) | Web, Backend | `behavioral-design`, `gamification`, `experimentation`, `ethical-design` | Activation loops, pricing models, packaging fences, lifecycle messaging, notification hygiene, and win-back flows |
+| Gamification | [gamification.md](gamification.md) | Universal | `behavioral-design`, `retention-mechanics`, `game-design`, `game-economy` | Motivation taxonomies, progression loops, mastery milestones, feedback rewards, streaks, and ethical pacing |

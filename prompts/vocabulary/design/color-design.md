@@ -17,6 +17,7 @@
 ## Perceptual Spaces and Contrast
 
 - Perceptually uniform color spaces (OKLCH, OKLab, HCL)
+- Hue–luminance parity (equalizing perceived brightness across yellow, cyan, and blue accents)
 - Luminance contrast ratio
 - Polarity-aware perceptual contrast (APCA)
 - Simultaneous contrast
@@ -45,4 +46,4 @@
 - Translucent state-layer overlays (hover, focus, pressed)
 - Native control polarity parity
 - High-contrast and forced-colors adaptation
-- Wide-gamut display color awareness (Display P3 fallback discipline)
+- Wide-gamut display awareness and perceptual gamut mapping (Display P3 to sRGB without hue shift)

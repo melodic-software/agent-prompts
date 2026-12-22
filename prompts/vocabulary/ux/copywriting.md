@@ -14,7 +14,7 @@
 
 ## Positioning and Audience Calibration
 
-- Value proposition
+- Competitive-alternatives positioning (alternatives → unique attributes → value → segment → category)
 - Unique selling proposition (USP)
 - Editorial angle and hook
 - Awareness ladder (unaware, problem-aware, solution-aware, product-aware, most-aware)
@@ -25,29 +25,19 @@
 - Concrete specificity over empty superlatives
 - Pricing-page framing and comparative anchoring
 
-## Classical Rhetoric and Stylistic Figures
+## Practical Rhetorical Figures
 
-- Anaphora (repeated clause opening)
-- Epistrophe (repeated clause ending)
-- Anadiplosis (chaining end word to next opening)
-- Antimetabole and chiasmus (inverted symmetry)
-- Antithesis (parallel contrast)
-- Tricolon (rule of three)
-- Alliteration and assonance
-- Parallelism and isocolon
-- Erotema (rhetorical question)
-- Hyperbole and adynaton
-- Litotes (deliberate understatement)
-- Metaphor, analogy, metonymy, and synecdoche
-- Polysyndeton vs. asyndeton (conjunction cadence)
+- Antithesis and parallel contrast
+- Tricolon (rule-of-three cadence)
+- Anaphora and epistrophe (rhythmic clause repetition)
+- Metaphor, analogy, and concrete imagery
+- Cadence and emphasis figures (chiasmus, litotes, asyndeton)
 
 ## Headline, Cadence, and Conversion Craft
 
 - Headline clarity vs. intrigue balance
 - Subhead scannable summary chain
 - Sentence-length rhythm and cadence variation
-- Concrete sensory imagery
-- Strong active verbs
+- Five-second message comprehension testing
 - Call-to-value over generic call-to-action
 - Friction-reducing micro-reassurance near commitment points
-- Specific, verifiable social proof and testimonials

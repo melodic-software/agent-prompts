@@ -55,37 +55,12 @@ html[data-theme="light"] {
   --shadow-sm: 0 1px 2px oklch(0 0 none / 0.05), 0 1px 1px oklch(0 0 none / 0.03);
   --shadow-md: 0 6px 20px oklch(0 0 none / 0.09), 0 1px 3px oklch(0 0 none / 0.05);
   --shadow-lg: 0 16px 40px oklch(0 0 none / 0.16), 0 2px 8px oklch(0 0 none / 0.07);
-
-  --dom-design-ink: oklch(0.43 0.15 320);
-  --dom-design-bg: oklch(0.95 0.03 320);
-  --dom-design-bd: oklch(0.76 0.09 320);
-  --dom-ux-ink: oklch(0.44 0.15 28);
-  --dom-ux-bg: oklch(0.95 0.03 28);
-  --dom-ux-bd: oklch(0.76 0.09 28);
-  --dom-engineering-ink: oklch(0.42 0.15 255);
-  --dom-engineering-bg: oklch(0.945 0.03 255);
-  --dom-engineering-bd: oklch(0.75 0.09 255);
-  --dom-ai-ink: oklch(0.42 0.16 290);
-  --dom-ai-bg: oklch(0.945 0.032 290);
-  --dom-ai-bd: oklch(0.75 0.095 290);
-  --dom-architecture-ink: oklch(0.41 0.11 200);
-  --dom-architecture-bg: oklch(0.942 0.028 200);
-  --dom-architecture-bd: oklch(0.74 0.08 200);
-  --dom-systems-ink: oklch(0.4 0.12 152);
-  --dom-systems-bg: oklch(0.945 0.03 152);
-  --dom-systems-bd: oklch(0.74 0.085 152);
-  --dom-games-ink: oklch(0.43 0.13 68);
-  --dom-games-bg: oklch(0.955 0.04 68);
-  --dom-games-bd: oklch(0.76 0.1 68);
-  --dom-graphics-ink: oklch(0.44 0.16 355);
-  --dom-graphics-bg: oklch(0.95 0.03 355);
-  --dom-graphics-bd: oklch(0.76 0.095 355);
-  --dom-audio-ink: oklch(0.4 0.11 175);
-  --dom-audio-bg: oklch(0.945 0.028 175);
-  --dom-audio-bd: oklch(0.74 0.08 175);
-  --dom-local-ink: oklch(0.44 0.11 75);
-  --dom-local-bg: oklch(0.955 0.032 75);
-  --dom-local-bd: oklch(0.76 0.08 75);
+  --dom-ink-l: 0.4;
+  --dom-ink-c: 0.14;
+  --dom-bg-l: 0.955;
+  --dom-bg-c: 0.03;
+  --dom-bd-l: 0.75;
+  --dom-bd-c: 0.088;
 }
 
 html[data-theme="dark"] {
@@ -119,37 +94,12 @@ html[data-theme="dark"] {
   --shadow-sm: 0 0 0 1px oklch(1 0 none / 0.08);
   --shadow-md: 0 0 0 1px oklch(1 0 none / 0.1), 0 10px 28px oklch(0 0 none / 0.45);
   --shadow-lg: 0 0 0 1px oklch(1 0 none / 0.14), 0 20px 48px oklch(0 0 none / 0.62);
-
-  --dom-design-ink: oklch(0.82 0.12 320);
-  --dom-design-bg: oklch(0.26 0.048 320);
-  --dom-design-bd: oklch(0.44 0.085 320);
-  --dom-ux-ink: oklch(0.82 0.11 28);
-  --dom-ux-bg: oklch(0.26 0.048 28);
-  --dom-ux-bd: oklch(0.44 0.085 28);
-  --dom-engineering-ink: oklch(0.81 0.11 255);
-  --dom-engineering-bg: oklch(0.26 0.048 255);
-  --dom-engineering-bd: oklch(0.44 0.085 255);
-  --dom-ai-ink: oklch(0.82 0.12 290);
-  --dom-ai-bg: oklch(0.26 0.05 290);
-  --dom-ai-bd: oklch(0.45 0.09 290);
-  --dom-architecture-ink: oklch(0.8 0.1 200);
-  --dom-architecture-bg: oklch(0.26 0.042 200);
-  --dom-architecture-bd: oklch(0.43 0.078 200);
-  --dom-systems-ink: oklch(0.81 0.11 152);
-  --dom-systems-bg: oklch(0.255 0.042 152);
-  --dom-systems-bd: oklch(0.43 0.08 152);
-  --dom-games-ink: oklch(0.84 0.12 68);
-  --dom-games-bg: oklch(0.265 0.048 68);
-  --dom-games-bd: oklch(0.45 0.09 68);
-  --dom-graphics-ink: oklch(0.82 0.12 355);
-  --dom-graphics-bg: oklch(0.26 0.048 355);
-  --dom-graphics-bd: oklch(0.44 0.085 355);
-  --dom-audio-ink: oklch(0.81 0.1 175);
-  --dom-audio-bg: oklch(0.255 0.042 175);
-  --dom-audio-bd: oklch(0.43 0.078 175);
-  --dom-local-ink: oklch(0.82 0.11 75);
-  --dom-local-bg: oklch(0.265 0.042 75);
-  --dom-local-bd: oklch(0.45 0.08 75);
+  --dom-ink-l: 0.83;
+  --dom-ink-c: 0.115;
+  --dom-bg-l: 0.255;
+  --dom-bg-c: 0.046;
+  --dom-bd-l: 0.44;
+  --dom-bd-c: 0.085;
 }
 
 *,
@@ -203,63 +153,29 @@ html[data-theme="dark"] {
   }
 }
 
-[data-domain="design"] {
-  --dom-ink: var(--dom-design-ink);
-  --dom-bg: var(--dom-design-bg);
-  --dom-bd: var(--dom-design-bd);
+[data-family="product-experience"] {
+  --fam-h: 336;
 }
 
-[data-domain="ux"] {
-  --dom-ink: var(--dom-ux-ink);
-  --dom-bg: var(--dom-ux-bg);
-  --dom-bd: var(--dom-ux-bd);
+[data-family="software-craft"] {
+  --fam-h: 262;
 }
 
-[data-domain="engineering"] {
-  --dom-ink: var(--dom-engineering-ink);
-  --dom-bg: var(--dom-engineering-bg);
-  --dom-bd: var(--dom-engineering-bd);
+[data-family="platform-infrastructure"] {
+  --fam-h: 152;
 }
 
-[data-domain="ai"] {
-  --dom-ink: var(--dom-ai-ink);
-  --dom-bg: var(--dom-ai-bg);
-  --dom-bd: var(--dom-ai-bd);
+[data-family="creative-media"] {
+  --fam-h: 62;
 }
 
-[data-domain="architecture"] {
-  --dom-ink: var(--dom-architecture-ink);
-  --dom-bg: var(--dom-architecture-bg);
-  --dom-bd: var(--dom-architecture-bd);
+[data-family="local"],
+[data-family="custom"] {
+  --fam-h: 292;
 }
 
-[data-domain="systems"] {
-  --dom-ink: var(--dom-systems-ink);
-  --dom-bg: var(--dom-systems-bg);
-  --dom-bd: var(--dom-systems-bd);
-}
-
-[data-domain="games"] {
-  --dom-ink: var(--dom-games-ink);
-  --dom-bg: var(--dom-games-bg);
-  --dom-bd: var(--dom-games-bd);
-}
-
-[data-domain="graphics"] {
-  --dom-ink: var(--dom-graphics-ink);
-  --dom-bg: var(--dom-graphics-bg);
-  --dom-bd: var(--dom-graphics-bd);
-}
-
-[data-domain="audio"] {
-  --dom-ink: var(--dom-audio-ink);
-  --dom-bg: var(--dom-audio-bg);
-  --dom-bd: var(--dom-audio-bd);
-}
-
-[data-domain="local"],
-[data-domain="custom"] {
-  --dom-ink: var(--dom-local-ink);
-  --dom-bg: var(--dom-local-bg);
-  --dom-bd: var(--dom-local-bd);
+[data-family] {
+  --dom-ink: oklch(var(--dom-ink-l) var(--dom-ink-c) var(--fam-h));
+  --dom-bg: oklch(var(--dom-bg-l) var(--dom-bg-c) var(--fam-h));
+  --dom-bd: oklch(var(--dom-bd-l) var(--dom-bd-c) var(--fam-h));
 }

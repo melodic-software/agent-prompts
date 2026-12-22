@@ -1,7 +1,7 @@
 import { useState } from "react";
 
 import type { VocabCopyMode, VocabDoc } from "../domain/types.ts";
-import { estimateVocabTokens, getVocabDomainKey } from "../domain/vocabulary.ts";
+import { estimateVocabTokens, getVocabFamilyKey } from "../domain/vocabulary.ts";
 import { Icon } from "./Icons.tsx";
 
 const COPY_MODES: readonly (readonly [VocabCopyMode, string])[] = [
@@ -143,7 +143,7 @@ export function VocabSelectionTray(props: VocabSelectionTrayProps) {
               className="btn btn-secondary btn-sm"
               onClick={() => setSavingPackage((v) => !v)}
             >
-              Save package
+              Save preset
             </button>
 
             <button type="button" className="btn btn-quiet btn-sm" onClick={handleClear}>
@@ -158,9 +158,9 @@ export function VocabSelectionTray(props: VocabSelectionTrayProps) {
           <input
             type="text"
             required
-            aria-label="Package name"
+            aria-label="Preset name"
             className="input"
-            placeholder="Package name (e.g. 2D Cozy Tactical Roguelite)"
+            placeholder="Preset name (e.g. 2D Cozy Tactical Roguelite)"
             value={packageName}
             onChange={(e) => setPackageName(e.target.value)}
           />
@@ -180,7 +180,7 @@ export function VocabSelectionTray(props: VocabSelectionTrayProps) {
       {expanded ? (
         <div className="tray-row-sub">
           {selectedVocabs.map((doc) => (
-            <span key={doc.slug} className="tray-chip" data-domain={getVocabDomainKey(doc)}>
+            <span key={doc.slug} className="tray-chip" data-family={getVocabFamilyKey(doc)}>
               <button type="button" className="tray-chip-title" onClick={() => onInspect(doc.slug)}>
                 {doc.title}
               </button>
@@ -205,7 +205,7 @@ export function VocabSelectionTray(props: VocabSelectionTrayProps) {
               key={doc.slug}
               type="button"
               className="suggest-chip"
-              data-domain={getVocabDomainKey(doc)}
+              data-family={getVocabFamilyKey(doc)}
               title={`${doc.domain} · ${doc.summary}`}
               onClick={() => onToggleSelect(doc.slug)}
             >

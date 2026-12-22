@@ -8,6 +8,7 @@
 - Controlled vocabulary and synonym rings
 - LATCH organization (Location, Alphabet, Time, Category, Hierarchy)
 - Flat vs. deep hierarchy balance
+- Over-categorization anti-pattern avoidance (preventing thin or overlapping sibling categories)
 - Polyhierarchy (multi-parent categorization)
 - Card sorting (open, closed, hybrid)
 - Tree testing
@@ -23,6 +24,7 @@
 - Information scent
 - Pogo-sticking prevention
 - Discoverable URL hierarchy and semantic page metadata
+- Crawl-budget canonicalization, JSON-LD structured data, and `hreflang` hooks
 
 ## Search Ergonomics
 

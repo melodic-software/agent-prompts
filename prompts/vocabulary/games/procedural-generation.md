@@ -25,6 +25,8 @@
 - Binary space partitioning (BSP)
 - Room-and-corridor dungeon layouts
 - Graph-based dungeon grammars
+- Mission-graph vs. space-graph separation (lock-and-key decoupling)
+- Voronoi and Delaunay dual graphs for region and road topology
 - Cellular automata (cave / organic layouts)
 - Drunken walk / random walkers
 - Constraint-based level layout
@@ -49,6 +51,7 @@
 - Recursive branching models
 - Terrain heightfields
 - Signed distance field (SDF) voxel terrain
+- Marching Cubes and Dual Contouring isosurface extraction
 - Hydraulic erosion
 - Thermal erosion
 - Hydrology / river carving

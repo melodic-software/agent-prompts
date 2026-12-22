@@ -90,10 +90,16 @@ export function App() {
             selectedVocabSet={app.vocab.selectedVocabSet}
             selectedVocabs={app.vocab.selectedVocabs}
             vocabMode={app.vocab.vocabMode}
+            activeFlowId={app.vocab.activeFlowId}
+            activeFlowModifiers={app.vocab.activeFlowModifiers}
             activeDomainSlug={app.vocab.activeDomainSlug}
             allDomainFilter={app.vocab.allDomainFilter}
+            presetDomainFilter={app.vocab.presetDomainFilter}
+            presetSearch={app.vocab.presetSearch}
+            presetType={app.vocab.presetType}
             activeSubGroup={app.vocab.activeSubGroup}
             inspectingVocabId={app.vocab.inspectingVocabId}
+            inspectContext={app.vocab.inspectContext}
             search={app.vocab.vocabSearch}
             scope={app.vocab.vocabScope}
             sort={app.vocab.vocabSort}
@@ -107,8 +113,14 @@ export function App() {
             pendingHash={app.pendingHash}
             onConsumeHash={app.clearPendingHash}
             onModeChange={app.vocab.setVocabMode}
+            onSelectFlow={app.vocab.setActiveFlowId}
+            onToggleFlowModifier={app.vocab.toggleFlowModifier}
             onDrillDomain={app.vocab.drillIntoDomain}
             onAllDomainFilterChange={app.vocab.setAllDomainFilter}
+            onPresetDomainFilterChange={app.vocab.setPresetDomainFilter}
+            onPresetSearchChange={app.vocab.setPresetSearch}
+            onPresetTypeChange={app.vocab.setPresetType}
+            onOpenPresetsForDomain={app.vocab.openPresetsForDomain}
             onSubGroupChange={app.vocab.setActiveSubGroup}
             onInspectVocab={app.vocab.setInspectingVocabId}
             onSearchChange={app.vocab.setVocabSearch}
@@ -228,9 +240,11 @@ export function App() {
             showDeprecated={app.showDeprecated}
             renderView={app.renderView}
             railOpen={app.railOpen}
+            sessionDefaultsOpen={app.sessionDefaultsOpen}
             modKey={MOD_KEY}
             onBackToCatalog={() => app.setView("catalog")}
             onToggleRail={() => app.setRailOpen((v) => !v)}
+            onToggleSessionDefaults={app.toggleSessionDefaultsOpen}
             onSearchChange={app.setSearch}
             onSelectPrompt={app.setSelectedSlug}
             onTogglePin={app.togglePin}

@@ -1,7 +1,8 @@
-import type { VocabDoc, VocabDomain } from "../domain/types.ts";
+import type { VocabDoc, VocabDomain, VocabInspectContext } from "../domain/types.ts";
 import { VocabAllListsView } from "./VocabAllListsView.tsx";
 import { VocabDomainDetail } from "./VocabDomainDetail.tsx";
 import { VocabDomainsLanding } from "./VocabDomainsLanding.tsx";
+import { VocabGuidedFlowsView } from "./VocabGuidedFlowsView.tsx";
 import { VocabInspector } from "./VocabInspector.tsx";
 import { VocabPackagesView } from "./VocabPackagesView.tsx";
 import type { VocabularyViewProps } from "./VocabularyView.tsx";
@@ -10,15 +11,17 @@ interface VocabViewBodyProps {
   readonly viewProps: VocabularyViewProps;
   readonly inspectingDoc: VocabDoc | null;
   readonly activeDomain: VocabDomain | null;
+  readonly vocabBySlug: ReadonlyMap<string, VocabDoc>;
   readonly domainBySlug: ReadonlyMap<string, VocabDomain>;
   readonly domainOrder: ReadonlyMap<string, number>;
   readonly relatedGraph: ReadonlyMap<string, ReadonlySet<string>>;
   readonly domainPresetCount: number;
   readonly rawBase: string;
   readonly blobBase: string;
-  readonly onInspect: (slug: string) => void;
+  readonly onInspect: (slug: string, context?: VocabInspectContext | null) => void;
   readonly onDrillDomain: (slug: string, subGroup?: string) => void;
   readonly onCopySingle: (doc: VocabDoc) => void;
+  readonly onCopyStageBrief: (text: string, label: string) => void;
   readonly onOpenRecommend: (domainSlug: string) => void;
 }
 
@@ -27,6 +30,7 @@ export function VocabViewBody(props: VocabViewBodyProps) {
     viewProps,
     inspectingDoc,
     activeDomain,
+    vocabBySlug,
     domainBySlug,
     domainOrder,
     relatedGraph,
@@ -36,6 +40,7 @@ export function VocabViewBody(props: VocabViewBodyProps) {
     onInspect,
     onDrillDomain,
     onCopySingle,
+    onCopyStageBrief,
     onOpenRecommend,
   } = props;
   const { manifest, allVocabs, localVocabs, allPresets, selectedVocabSet } = viewProps;
@@ -46,6 +51,11 @@ export function VocabViewBody(props: VocabViewBodyProps) {
         doc={inspectingDoc}
         domain={domainBySlug.get(inspectingDoc.domainSlug) ?? null}
         allVocabs={allVocabs}
+        vocabBySlug={vocabBySlug}
+        domainBySlug={domainBySlug}
+        inspectContext={viewProps.inspectContext}
+        vocabMode={viewProps.vocabMode}
+        activeDomain={activeDomain}
         selectedVocabSet={selectedVocabSet}
         relatedGraph={relatedGraph}
         renderView={viewProps.renderView}
@@ -66,12 +76,35 @@ export function VocabViewBody(props: VocabViewBodyProps) {
     );
   }
 
+  if (viewProps.vocabMode === "flows") {
+    return (
+      <VocabGuidedFlowsView
+        flows={manifest.vocabFlows}
+        activeFlowId={viewProps.activeFlowId}
+        activeModifierIds={viewProps.activeFlowModifiers}
+        vocabBySlug={vocabBySlug}
+        domainBySlug={domainBySlug}
+        selectedVocabSet={selectedVocabSet}
+        copyMode={viewProps.copyMode}
+        rawBase={rawBase}
+        onModeChange={viewProps.onModeChange}
+        onSelectFlow={viewProps.onSelectFlow}
+        onToggleModifier={viewProps.onToggleFlowModifier}
+        onLoadStage={viewProps.onApplyPreset}
+        onAddStage={viewProps.onAddPreset}
+        onCopyStageBrief={onCopyStageBrief}
+        onInspect={onInspect}
+      />
+    );
+  }
+
   if (viewProps.vocabMode === "domains" && activeDomain) {
     return (
       <VocabDomainDetail
         domain={activeDomain}
         domains={manifest.vocabDomains}
         allVocabs={allVocabs}
+        vocabBySlug={vocabBySlug}
         selectedVocabSet={selectedVocabSet}
         relatedGraph={relatedGraph}
         domainOrder={domainOrder}
@@ -88,7 +121,7 @@ export function VocabViewBody(props: VocabViewBodyProps) {
         onOnlySelectedChange={viewProps.onOnlySelectedChange}
         onSearchChange={viewProps.onSearchChange}
         onDensityChange={viewProps.onDensityChange}
-        onViewPackages={() => viewProps.onModeChange("packages")}
+        onViewPackages={() => viewProps.onOpenPresetsForDomain(activeDomain.slug)}
         onOpenRecommend={onOpenRecommend}
         onToggleSelect={viewProps.onToggleSelect}
         onInspect={onInspect}
@@ -103,6 +136,7 @@ export function VocabViewBody(props: VocabViewBodyProps) {
         domains={manifest.vocabDomains}
         allVocabs={allVocabs}
         localVocabs={localVocabs}
+        vocabBySlug={vocabBySlug}
         selectedVocabSet={selectedVocabSet}
         relatedGraph={relatedGraph}
         domainOrder={domainOrder}
@@ -123,6 +157,7 @@ export function VocabViewBody(props: VocabViewBodyProps) {
         domains={manifest.vocabDomains}
         allVocabs={allVocabs}
         localCount={localVocabs.length}
+        vocabBySlug={vocabBySlug}
         selectedVocabSet={selectedVocabSet}
         relatedGraph={relatedGraph}
         domainOrder={domainOrder}
@@ -149,9 +184,18 @@ export function VocabViewBody(props: VocabViewBodyProps) {
 
   return (
     <VocabPackagesView
+      domains={manifest.vocabDomains}
       allVocabs={allVocabs}
+      vocabBySlug={vocabBySlug}
+      domainBySlug={domainBySlug}
       allPresets={allPresets}
+      domainFilter={viewProps.presetDomainFilter}
+      presetSearch={viewProps.presetSearch}
+      presetType={viewProps.presetType}
       selectedVocabSet={selectedVocabSet}
+      onDomainFilterChange={viewProps.onPresetDomainFilterChange}
+      onPresetSearchChange={viewProps.onPresetSearchChange}
+      onPresetTypeChange={viewProps.onPresetTypeChange}
       onSelectPackage={viewProps.onApplyPreset}
       onAddPackage={viewProps.onAddPreset}
       onAttachPackage={viewProps.onAttachToComposer}
