@@ -1,6 +1,6 @@
 # Communication and Handoff
 
-Read when formatting structured reports, completion summaries, batch outputs, manual commands, or multi-session handoffs.
+Read when writing a handoff, a batch audit report, a completion summary, or commands the user will run.
 
 ## Concise, Dual-Audience Output
 
@@ -20,7 +20,7 @@ Read when formatting structured reports, completion summaries, batch outputs, ma
 
 - **Keep state in files, not scrollback (prevent context rot):** Persist plans, task lists, completed items, verified state, open blockers, and exact next actions in files on disk rather than growing conversation scrollback so long multi-step runs and fresh sessions resist context rot.
 - **Keep durable memory clean (not a work log):** Persist lasting preferences, decisions, and non-repo system invariants; drop ephemeral task status, temporary outages or freezes, task-only instructions, self-invented precautions after a single mistake, and raw external API payloads (store bare pointers only). Retrieve memories by semantic task relevance rather than surface keyword overlap.
-- **Choose fresh-session reset + disk handoff vs. focused compaction intentionally:** Use focused mid-stage compaction only on a single tight subtask when shedding raw tool output while keeping active flow. Use a structured disk handoff plus a fresh session reset at lifecycle stage boundaries (especially Prototype → Design, Design → Implement, and Implement → Verify), when switching tasks, or immediately after a repeated error loop (breaking trajectory poisoning). Every disk handoff should record active goal, settled decisions, **negative knowledge** (tried-and-rejected paths so the next session never repeats them), modified files/branch, verbatim check ledger, and exact next action.
+- **Hand off only when work stops unfinished:** Record the goal, settled decisions, approaches tried and rejected, modified files and branch, check results, and exact next action in a file. Do not stop, reset, or compact because a stage ended or because of an estimated context percentage; keep going in the current session while it can continue.
 - **Reconcile handoffs against live ground truth:** On starting or resuming from a handoff or plan file, inspect live repository state (`git status`, active branch/worktree, recent commits, and existing artifacts) before editing so drifted handoff prose never overrides actual code or test truth.
 - **Preserve critical state across compaction and handoff:** During context compaction or handoff, preserve verbatim quotes of the user's latest active directive, a check-result ledger with pass/fail outcomes, and any pre-existing files modified.
 - **Report in-flight status, ETA, and clean closeout:** During multi-item or background runs, report active in-flight counts, remaining work versus target, blockers, and a rough ETA when elapsed-time or throughput metrics are available (otherwise report remaining counts only); at closeout, confirm explicitly whether anything remains running or whether the session is safe to close.

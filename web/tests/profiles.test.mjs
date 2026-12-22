@@ -145,7 +145,7 @@ describe("saved profiles", () => {
     );
     assert.equal(saved.defaultScope, "src/");
     assert.equal(saved.deliveryMode, "ask-before-merge");
-    assert.equal(resolveFor("audit-dependencies", saved).deliveryMode, "ask-before-merge");
+    assert.equal(resolveFor("tighten-copywriting", saved).deliveryMode, "ask-before-merge");
   });
 
   test("saving does not save a delivery mode picked on the task's own card", () => {

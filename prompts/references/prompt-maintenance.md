@@ -4,8 +4,8 @@ Read before writing, editing, evaluating, or pruning agent instruction files, ro
 
 ## Structure and Context Budgets
 
-- **Guard the root context budget:** Keep always-loaded root instructions around 60–120 lines so added lines do not dilute adherence.
-- **Route in one hop:** Link every on-demand reference and workflow directly from the root `Read When` table with zero orphan files and zero required spoke-to-spoke reading chains.
+- **Guard the root context budget:** Keep always-loaded root instructions under 8,000 bytes and each reference or workflow under 12,000. Budget in bytes, because one line can hold a whole paragraph and every byte is paid for on each load.
+- **Route in one hop:** Link every on-demand reference and workflow directly from the root `Read When` table with zero orphan files and zero required spoke-to-spoke reading chains. The vocabulary index is the one exception: people pick slices from it, so the root does not route to it.
 - **Put the matching trigger first:** Open every routing row with the observable condition the agent matches on and state what the target file provides so both loading and skipping are informed.
 - **Keep symptom triage inline:** Place error-recovery cues for unrecognized symptoms in the root file; place predictable-trigger procedures behind pointers.
 - **Keep spokes concise with a TOC when long:** Keep on-demand references and workflows concise, and add a top-level Markdown table of contents whenever a file exceeds ~100 lines.

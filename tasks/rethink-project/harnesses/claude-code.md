@@ -8,3 +8,4 @@ Single-runtime capability binding for Claude Code alongside `verbatim.md`.
 - **Fresh-context independent critique:** Spawn a clean subagent with zero prior discussion context for cold-read doc/UI checks and blind before/after comparisons.
 - **Batched questions and planning:** Use `EnterPlanMode` and structured `AskUserQuestion` batches to surface the ranked questions and simplification plan before broad rewrites or deletions, and run `/simplify` after restructuring code.
 - **Isolated rewrite safety:** Execute major refactors or deletions inside `EnterWorktree` (or an isolated branch) with characterization tests pinning expected behavior before rewriting.
+- **Finish line:** Stop when the seven items in section 9 are delivered, the simplifications are verified, and open questions are listed.

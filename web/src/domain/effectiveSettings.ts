@@ -38,6 +38,13 @@ function getBuiltinTaskDelivery(item: PromptItem, profile: Profile): DeliveryMod
   return spec && isDeliveryMode(spec.default) ? spec.default : null;
 }
 
+function isReadOnlyTask(item: PromptItem, paramValues: ParamValuesMap): boolean {
+  const spec = item.params.find((p) => p.name === "OUTPUT_MODE");
+  if (!spec) return false;
+  const outputMode = paramValues[item.slug]?.OUTPUT_MODE ?? spec.default;
+  return outputMode === "read-only" || outputMode === "report-only";
+}
+
 function resolveDeliverySetting(
   item: PromptItem,
   profile: Profile,
@@ -49,7 +56,10 @@ function resolveDeliverySetting(
   readonly baselineDelivery: DeliveryMode;
 } {
   const builtinTaskDelivery = getBuiltinTaskDelivery(item, profile);
-  const baselineDelivery = builtinTaskDelivery ?? profile.deliveryMode;
+  const readOnlyTask = isReadOnlyTask(item, paramValues);
+  const baselineDelivery = readOnlyTask
+    ? "read-only"
+    : (builtinTaskDelivery ?? profile.deliveryMode);
 
   if (sessionOverrides.deliveryMode !== null) {
     return {
@@ -57,6 +67,10 @@ function resolveDeliverySetting(
       deliverySource: "session override",
       baselineDelivery,
     };
+  }
+
+  if (readOnlyTask) {
+    return { deliveryMode: "read-only", deliverySource: "task output mode", baselineDelivery };
   }
 
   const hasTaskDeliverySpec = item.params.some((p) => p.name === "DELIVERY_MODE");

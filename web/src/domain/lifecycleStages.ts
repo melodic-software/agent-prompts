@@ -10,7 +10,7 @@ export interface LifecycleStageSpec {
   readonly transitionHint: string;
   readonly moduleIds: readonly string[];
   readonly entryReconcile: string;
-  readonly exitHandoff: string;
+  readonly exitCriterion: string;
 }
 
 const AUTO_STAGE_SPEC: LifecycleStageSpec = {
@@ -22,7 +22,7 @@ const AUTO_STAGE_SPEC: LifecycleStageSpec = {
   transitionHint: "Compact mid-subtask · Clear at stage change",
   moduleIds: [],
   entryReconcile: "",
-  exitHandoff: "",
+  exitCriterion: "",
 };
 
 export const LIFECYCLE_STAGE_SPECS: readonly LifecycleStageSpec[] = [
@@ -41,8 +41,8 @@ export const LIFECYCLE_STAGE_SPECS: readonly LifecycleStageSpec[] = [
     ],
     entryReconcile:
       "Survey live repository state, open issues/PRs, prior briefs, and settled decisions before interviewing or proposing scope.",
-    exitHandoff:
-      "Persist locked problem, goals, constraints, non-goals, and acceptance criteria to disk; use /compact into Stage 1 or write a handoff note and /clear if research filled context.",
+    exitCriterion:
+      "The problem, goals, constraints, non-goals, and acceptance criteria are settled and recorded on disk.",
   },
   {
     id: "prototype",
@@ -57,8 +57,8 @@ export const LIFECYCLE_STAGE_SPECS: readonly LifecycleStageSpec[] = [
     ],
     entryReconcile:
       "Read the Stage 0 brief, settled decisions, and live workspace state; keep artifacts explicitly throwaway and fidelity-matched.",
-    exitHandoff:
-      "Record approved look-and-feel or spike proof plus rejected options (negative knowledge) on disk, then /clear before Stage 2 Design.",
+    exitCriterion:
+      "The approved look-and-feel or spike proof is recorded on disk, along with the rejected options and why.",
   },
   {
     id: "design",
@@ -74,14 +74,14 @@ export const LIFECYCLE_STAGE_SPECS: readonly LifecycleStageSpec[] = [
     ],
     entryReconcile:
       "Read Stage 0–1 brief, approved prototype/decisions, and 2–5 vetted repository exemplars before specifying contracts and boundaries.",
-    exitHandoff:
-      "Persist the reviewed technical design, ADRs, and file-level task contract to disk; /clear so Stage 3 Implement starts at 0% context rot.",
+    exitCriterion:
+      "The reviewed technical design, ADRs, and file-level task contract are recorded on disk.",
   },
   {
     id: "implement",
     shortLabel: "3 Implement",
     label: "Stage 3: Implement",
-    summary: "Production coding, TDD, refactors, isolated worktree execution, and Stage 1 checks.",
+    summary: "Production coding, TDD, refactors, isolated worktree execution, and affected checks.",
     transitionHint: "Compact mid-wave · Clear + handoff between waves or after loops",
     moduleIds: [
       "prompts/references/code-craft.md",
@@ -90,15 +90,14 @@ export const LIFECYCLE_STAGE_SPECS: readonly LifecycleStageSpec[] = [
     ],
     entryReconcile:
       "Reconcile the approved plan and any handoff file against live git status, active branch/worktree, and test output before editing—never re-litigate settled decisions.",
-    exitHandoff:
-      "Leave passing Stage 1 checks and a concise handoff (touched files, check ledger, rejected paths, exact next step); /compact mid-wave or /clear before Stage 4 Verify.",
+    exitCriterion:
+      "The change is complete, its affected checks pass, and touched files, check results, and rejected approaches are reported.",
   },
   {
     id: "verify",
     shortLabel: "4 Verify",
     label: "Stage 4: Verify",
-    summary:
-      "Stage 2 live outcome verification, author-independent adversarial code review, and 4-lens quality cleanup.",
+    summary: "Live outcome verification and author-independent adversarial code review.",
     transitionHint: "Run in a fresh /clear session or isolated subagent",
     moduleIds: [
       "prompts/references/verification-and-quality.md",
@@ -107,8 +106,8 @@ export const LIFECYCLE_STAGE_SPECS: readonly LifecycleStageSpec[] = [
     ],
     entryReconcile:
       "Inspect actual git diff, live runtime/UI evidence, and approved acceptance criteria directly—never trust prior session summaries without verification.",
-    exitHandoff:
-      "Record exact commands, verbatim pass/fail counts, live proof, and remaining defects or UNVERIFIED gaps on disk before Stage 5 Deliver.",
+    exitCriterion:
+      "Exact commands, verbatim pass/fail counts, live proof, and remaining defects or UNVERIFIED gaps are recorded on disk.",
   },
   {
     id: "deliver",
@@ -123,8 +122,8 @@ export const LIFECYCLE_STAGE_SPECS: readonly LifecycleStageSpec[] = [
     ],
     entryReconcile:
       "Verify final post-edit checks, PR/CI status, unresolved review threads, and clean worktree state against live remote ground truth.",
-    exitHandoff:
-      "Confirm merge, post-merge live check, worktree cleanup, and final handoff/follow-ups; /clear before starting unrelated work.",
+    exitCriterion:
+      "The change is delivered as far as the delivery mode allows (with a post-merge live check after a merge), worktrees are cleaned up, and follow-ups are reported.",
   },
   {
     id: "custom",
@@ -134,7 +133,7 @@ export const LIFECYCLE_STAGE_SPECS: readonly LifecycleStageSpec[] = [
     transitionHint: "User-controlled session boundary",
     moduleIds: [],
     entryReconcile: "",
-    exitHandoff: "",
+    exitCriterion: "",
   },
 ];
 
@@ -206,7 +205,7 @@ export function buildStageContextBlock(stage: LifecycleStage): string {
     "",
     `- **Active stage:** ${spec.label}`,
     `- **Rehydrate prior state:** ${spec.entryReconcile}`,
-    `- **Exit gate:** ${spec.exitHandoff}`,
+    `- **Done when:** ${spec.exitCriterion}`,
   ].join("\n");
 }
 

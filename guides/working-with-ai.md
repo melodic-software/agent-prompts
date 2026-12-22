@@ -4,14 +4,14 @@ A human operator playbook covering twenty-five practical habits for getting high
 
 ## Contents
 
-- [Delegation and Specialist Roles](#delegation-and-specialist-roles)
+- [Delegation](#delegation)
 - [Alignment and Framing](#alignment-and-framing)
 - [Prompting and Context Hygiene](#prompting-and-context-hygiene)
 - [Feedback and Verification Loops](#feedback-and-verification-loops)
 - [Session Continuity and Voice](#session-continuity-and-voice)
 - [Frontier Model Craft](#frontier-model-craft)
 
-## Delegation and Specialist Roles
+## Delegation
 
 ### 1. Give every delegated session a clear name and bounded job
 
@@ -91,7 +91,7 @@ When an agent cuts corners, rationalizes a partial fix, or delivers sloppy work,
 
 ### 13. Scope feedback tightly — or replace a drifting agent with a fresh one
 
-When correcting an active agent, target the exact line, invariant, or behavior that missed the mark. If a long session has accumulated contradictory attempts, sunk-cost bias, or context rot, stop arguing with the thread: capture the verified state in a short handoff note and launch a fresh agent.
+When correcting an active agent, target the exact line, invariant, or behavior that missed the mark. If a long session has accumulated contradictory attempts, sunk-cost bias, or context rot, stop arguing with the thread: capture the verified state and the rejected approaches in a short handoff note and launch a fresh agent. Clearing is also worth it between unrelated tasks, after two failed corrections of the same mistake, and before building from a finished spec. Only you can clear a session, so do not put these resets into the agent's instructions.
 
 **Operator takeaway:** Narrow feedback fixes isolated mistakes; a fresh context fixes systemic drift faster than ten corrective turns.
 

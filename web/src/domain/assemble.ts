@@ -1,7 +1,5 @@
 import {
-  appendGroundingAnchor,
   applyStandaloneEffectiveDefaults,
-  extractGroundingAnchor,
   getParamValue,
   renderParameterizedBody,
   resolveGeneralTaskSection,
@@ -128,7 +126,7 @@ function appendCompactTaskSources(lines: string[], ctx: AssemblyContext, base: s
 }
 
 function appendCompactSources(lines: string[], ctx: AssemblyContext, base: string): void {
-  const { manifest, effective, adapterObj } = ctx;
+  const { effective, adapterObj } = ctx;
   if (effective.wrapperOn) {
     lines.push(`- Rules: ${base}/prompts/ROOT.md`, `- Prompts base: ${base}/prompts`);
     for (const ruleDoc of ctx.stageRuleDocs) {
@@ -137,11 +135,6 @@ function appendCompactSources(lines: string[], ctx: AssemblyContext, base: strin
   }
   if (adapterObj) {
     lines.push(`- Adapter: ${base}/${adapterObj.path}`);
-  } else if (effective.wrapperOn) {
-    const slugs = Object.keys(manifest.adapters).join(", ");
-    lines.push(
-      `- Adapter (auto-detect): if running in one of [${slugs}], also fetch ${base}/adapters/<runtime-slug>.md`,
-    );
   }
   appendCompactTaskSources(lines, ctx, base);
   for (const vocab of ctx.vocabDocs) {
@@ -199,7 +192,9 @@ function buildCompactPrompt(ctx: AssemblyContext): string {
 
   lines.push("", "---", "", "## Overrides", "");
   lines.push(`- \`DELIVERY_MODE\`: \`${effective.deliveryMode}\``);
-  lines.push(`- \`CONTEXT_LOADING\`: \`${effective.contextLoading}\``);
+  if (effective.contextLoading !== "progressive") {
+    lines.push(`- \`CONTEXT_LOADING\`: \`${effective.contextLoading}\``);
+  }
   if (effective.scope.trim()) lines.push(`- \`SCOPE\`: \`${effective.scope.trim()}\``);
   if (profileActive && hasProfileBody && !(profile.optInDeploy && hasProfileUrl)) {
     lines.push("", profile.body.trim());
@@ -325,12 +320,7 @@ export function buildAssembledPrompt(options: {
     applyVoiceSte: Boolean(effective.voiceSteOn && steItem && item.slug !== steItem.slug),
   };
 
-  const anchor = extractGroundingAnchor(manifest.standalone);
-  if (effective.outputMode === "task-only") {
-    return { text: appendGroundingAnchor(buildTaskOnlyPrompt(ctx), anchor), effective };
-  }
-  if (effective.outputMode === "compact") {
-    return { text: appendGroundingAnchor(buildCompactPrompt(ctx), anchor), effective };
-  }
-  return { text: appendGroundingAnchor(buildInlinePrompt(ctx), anchor), effective };
+  if (effective.outputMode === "task-only") return { text: buildTaskOnlyPrompt(ctx), effective };
+  if (effective.outputMode === "compact") return { text: buildCompactPrompt(ctx), effective };
+  return { text: buildInlinePrompt(ctx), effective };
 }

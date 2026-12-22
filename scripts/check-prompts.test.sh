@@ -581,6 +581,23 @@ test_prompts_readme_toc_check() {
     --prompts-dir "$dir/prompts"
 }
 
+test_byte_caps_catch_long_lines() {
+  local dir long_line
+  long_line="$(printf 'word %.0s' {1..2500})"
+
+  dir="$(run_case_dir oversized-reference)"
+  printf '\n- %s\n' "$long_line" >>"$dir/prompts/references/guide.md"
+  assert_fail_match "reference over the byte cap in one line fails" \
+    "guide.md exceeds 12000-byte cap" \
+    --prompts-dir "$dir/prompts"
+
+  dir="$(run_case_dir oversized-root)"
+  printf '\n- %s\n' "$long_line" >>"$dir/prompts/ROOT.md"
+  assert_fail_match "ROOT.md over the byte cap in one line fails" \
+    "ROOT.md exceeds 8000-byte cap" \
+    --prompts-dir "$dir/prompts"
+}
+
 test_explicit_tasks_dir_flag() {
   local dir alt_tasks
   dir="$(run_case_dir explicit-tasks-dir)"
@@ -656,8 +673,6 @@ sync_fixture_self_contained() {
 add_vocabulary_fixture() {
   local dir="$1"
   mkdir -p "$dir/prompts/vocabulary/design"
-  printf '| Domain | [vocabulary/README.md](vocabulary/README.md) |\n' >>"$dir/prompts/ROOT.md"
-  sync_fixture_self_contained "$dir"
 
   cat >"$dir/prompts/vocabulary/README.md" <<'EOF'
 # Domain Vocabulary
@@ -732,15 +747,7 @@ test_vocabulary_integration() {
   local dir
   dir="$(run_case_dir vocab-three-hop-pass)"
   add_vocabulary_fixture "$dir"
-  assert_pass "controlled 3-hop vocabulary index, domain sub-index, slices, and Presets pass" \
-    --prompts-dir "$dir/prompts"
-
-  dir="$(run_case_dir vocab-index-unlinked-from-root)"
-  add_vocabulary_fixture "$dir"
-  delete_lines_containing "$dir/prompts/ROOT.md" 'vocabulary/README.md'
-  sync_fixture_self_contained "$dir"
-  assert_fail_match "vocabulary/README.md not linked from ROOT.md fails" \
-    "orphan spoke not linked directly from" \
+  assert_pass "controlled 3-hop vocabulary index, domain sub-index, slices, and Presets pass without a ROOT.md link" \
     --prompts-dir "$dir/prompts"
 
   dir="$(run_case_dir vocab-core-vendor-leak)"
@@ -904,6 +911,7 @@ main() {
   test_closed_set_category_and_slot
   test_slice_readme_unlinked_prompt
   test_prompts_readme_toc_check
+  test_byte_caps_catch_long_lines
   test_explicit_tasks_dir_flag
   test_vocabulary_integration
   test_guides_catalog_and_boundary_exemption

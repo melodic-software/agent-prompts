@@ -490,48 +490,33 @@ describe("prompt assembly", () => {
     assert.equal(sourceFiles["local-vocab/local-billing.md"]?.path, null);
   });
 
-  test("appends the Grounding Anchor at the end of Inline, Compact URLs, and Task only outputs", () => {
-    const taskItem = findPrompt("ablate-agent-text");
-    const generalItem = createGeneralSessionItem(manifest.headSha);
-    const profile = createDefaultUniversalProfile();
-    const anchorRe =
-      /## Grounding Anchor\n\nDrive every decision, design, implementation, and recommendation[\s\S]*never training-memory guesses or unverified assumptions\.$/;
+  test("prints a read-only delivery mode for read-only tasks and keeps the approval mode on editing tasks", () => {
+    const build = (slug, paramValues = {}, overrides = {}) =>
+      buildAssembledPrompt({
+        manifest,
+        item: findPrompt(slug),
+        profile: createDefaultUniversalProfile(),
+        overridesOn: false,
+        sessionOverrides: { ...EMPTY_SESSION_OVERRIDES, ...overrides },
+        paramValues,
+      });
 
-    for (const item of [taskItem, generalItem]) {
-      for (const outputMode of ["inline", "compact", "task-only"]) {
-        for (const wrapperOn of [true, false]) {
-          const out = buildAssembledPrompt({
-            manifest,
-            item,
-            profile,
-            overridesOn: false,
-            sessionOverrides: { ...EMPTY_SESSION_OVERRIDES, outputMode, wrapperOn },
-            paramValues: {},
-          });
-          const matches = out.text.match(/^## Grounding Anchor$/gm) ?? [];
-          assert.equal(
-            matches.length,
-            1,
-            `Expected 1 Grounding Anchor for ${item.slug} (${outputMode}, wrapper=${wrapperOn})`,
-          );
-          assert.match(out.text, anchorRe);
-        }
-      }
-    }
+    const audit = build("audit-dependencies");
+    assert.match(audit.text, /- `DELIVERY_MODE`: `read-only`/);
+    assert.equal(audit.effective.isModifiedFromProfile, false);
+    assert.doesNotMatch(audit.text, /CONTEXT_LOADING/);
 
-    const withHeadingInBrief = buildAssembledPrompt({
-      manifest,
-      item: generalItem,
-      profile,
-      overridesOn: false,
-      sessionOverrides: { ...EMPTY_SESSION_OVERRIDES, outputMode: "inline" },
-      paramValues: {
-        [generalItem.slug]: {
-          TASK_BRIEF: "Review ## Grounding Anchor wording.\n\n## Grounding Anchor\n\nUser note.",
-        },
-      },
-    });
-    assert.match(withHeadingInBrief.text, anchorRe);
+    const applied = build("audit-dependencies", { "audit-dependencies": { OUTPUT_MODE: "apply" } });
+    assert.match(applied.text, /- `DELIVERY_MODE`: `ask-before-merge`/);
+
+    const editing = build("tighten-copywriting");
+    assert.match(editing.text, /- `DELIVERY_MODE`: `ask-before-merge`/);
+
+    const picked = build("audit-dependencies", {}, { deliveryMode: "ask-before-commit" });
+    assert.match(picked.text, /- `DELIVERY_MODE`: `ask-before-commit`/);
+
+    const exhaustive = build("audit-dependencies", {}, { contextLoading: "exhaustive" });
+    assert.match(exhaustive.text, /- `CONTEXT_LOADING`: `exhaustive`/);
   });
 
   test("defaults universal profile to Compact URLs with Auto router and coding style off", () => {
@@ -575,7 +560,7 @@ describe("prompt assembly", () => {
     assert.match(out.text, /## Stage Context/);
     assert.match(out.text, /Stage 2: Design/);
     assert.match(out.text, /Rehydrate prior state:/);
-    assert.match(out.text, /Exit gate:/);
+    assert.match(out.text, /Done when:/);
   });
 
   test("preserves delivery and context-loading contracts in staged Inline output", () => {

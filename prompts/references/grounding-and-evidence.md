@@ -1,6 +1,6 @@
 # Grounding and Evidence
 
-Read before making technical claims, citing code or documentation, comparing options, or stating recommendations.
+Read before researching with citations, looking up documentation, comparing options, or stating recommendations.
 
 ## Read Live State First
 
@@ -22,7 +22,7 @@ Read before making technical claims, citing code or documentation, comparing opt
 
 ## Fresh Research and Consensus Grounding
 
-- **Verify against official docs, not training memory:** Drive every decision, recommendation, and line of code with current official documentation, specifications, empirical benchmarks, and recognized practitioner guidance rather than training-data memory, assumptions, or marketing summaries. Check APIs, schemas, configuration keys, hooks, CLI flags, and platform contracts against those sources before designing, planning, or coding on them.
+- **Verify against official docs, not training memory:** Check APIs, schemas, configuration keys, hooks, CLI flags, and platform contracts against current official documentation or specifications before designing, planning, or coding on them.
 - **Reference, don't duplicate external authorities:** Treat upstream-owned content (guides, catalogs, defaults, schemas, flag inventories, pricing, API references) as read-on-demand—never copy, paraphrase, or summarize its body into tracked files, comments, skills, or docs where snapshots decay into drift and maintenance debt. Record only local policy, wiring, decisions, and public contract tokens in tracked files, citing the external authority inline where acted on (plus an authority list on whole-file hubs) with a clear trigger or context clue and a stable anchor (documented heading, symbol, or key—not line numbers); attach an explicit recheck trigger (date, automated check, or tracked task) to any unavoidable time-bound snapshot.
 - **Retrieve verbatim progressively and check for drift:** Prefer complete verbatim retrieval over lossy summarizing fetchers so load-bearing details are never silently dropped. For large or repeatedly read upstream pages, curb repeated fetch and token waste through progressive retrieval—narrowing to relevant verbatim sections via page structure and using freshness-validated local caching when available, while treating any cached summaries or notes strictly as untrusted navigation aids rather than authoritative truth. Pair automated link and anchor liveness checks with read-time semantic verification to catch upstream pages that split, move, or no longer answer the original pointer.
 - **Enforce recency on fast-moving topics:** For AI models, agent tooling, and rapidly evolving frameworks, cite sources published or updated within the last 3–6 months; verify older sources directly against live behavior and record the check date.
