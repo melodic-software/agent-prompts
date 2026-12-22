@@ -32,7 +32,7 @@ agent-prompts/
 ├── .markdownlint-cli2.jsonc               # Narrow markdownlint overrides for prompt payloads and verbatim captures
 ├── lychee.toml                            # Narrow offline link exclusions for synced/verbatim files
 ├── scripts/
-│   ├── check-prompts.sh                   # Structure, size, prose, starter-sync, and isolation validator
+│   ├── check-prompts.sh                   # Structure, size, prose, starter-sync, merge-gate, and isolation validator
 │   └── check-prompts.test.sh              # Hermetic positive/negative test suite for check-prompts.sh
 ├── .github/workflows/
 │   ├── pr-require-checks.yml              # CI pipeline (run-checks, check-prompts, check-web, workflow audit)

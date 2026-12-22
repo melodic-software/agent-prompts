@@ -1,6 +1,6 @@
 # Drain Repository Backlog
 
-Drive a repository's open pull requests and workable work items to zero—merging valid PRs, closing deprecated or superseded ones with evidence, interviewing first on ambiguous work items, and implementing, verifying, and shipping ready work items end to end.
+Drive a repository's open pull requests and workable work items to zero—merging valid PRs once required checks and reviews pass, closing deprecated or superseded ones with evidence, interviewing first on ambiguous work items, and implementing, verifying, and shipping ready work items end to end.
 
 ## Quick Use
 
@@ -33,6 +33,7 @@ Fetch and follow verbatim (complete raw text, no summarization or filtering):
 
 ## Execution Notes
 
+- **Merge gate (always on):** `end-to-end` still merges without asking, but never merges, enables auto-merge, or joins a merge queue before every required check and every review the repository runs has passed on the current head commit.
 - **PRs only:** Set `WORK_SCOPE: pull-requests`
 - **Work items only:** Set `WORK_SCOPE: work-items`
 - **Safe dry-run triage:** Set `DELIVERY_MODE: read-only`

@@ -14,6 +14,10 @@ readonly PROMPTS_BASE_PLACEHOLDER='<PROMPTS_BASE_URL>'
 readonly RAW_REPO_BASE_URL="https://raw.githubusercontent.com/melodic-software/agent-prompts/main"
 readonly SELF_CONTAINED_FOOTER=$'\n---\n\n## Task\n\n<your task, goal, or question>\n'
 
+readonly ASK_FIRST_HEADING='### Ask First' MERGE_GATE_CLAUSE='Do not merge, enable auto-merge, or join a merge queue until every required check and every review the repository runs has passed'
+# shellcheck disable=SC2016  # literal backticks match the documented parameter entry
+readonly END_TO_END_DEFAULT='- `DELIVERY_MODE`: `end-to-end`'
+
 readonly TOC_ANCHOR_MARKER='](#' ADAPTER_FORBIDDEN_LINK='](adapters/<slug>.md)'
 # shellcheck disable=SC2016  # literal backticks match the documented generic adapter token
 readonly ADAPTER_LOAD_TOKEN='`adapters/<slug>.md`'
@@ -55,8 +59,8 @@ Checks operating prompts (${DEFAULT_PROMPTS_DIR}/) and optional sibling ${ADAPTE
   1. Markdown, backticked .md, and raw ${RAW_REPO_BASE_URL}/... pointers resolve (unresolved = 0).
   2. Core spokes link in 1 hop from ${ROOT_FILENAME} (orphans = 0, chains = 0); controlled 3-hop for ${VOCAB_DIRNAME}/${CATALOG_FILENAME} -> ${VOCAB_DIRNAME}/<domain>/${CATALOG_FILENAME} -> atomic ${VOCAB_DIRNAME}/<domain>/<slug>.md + Presets.
   3. Adapters use registered slugs, chains = 0, catalog entry in ${ADAPTERS_DIRNAME}/${CATALOG_FILENAME}, and ${ADAPTER_LOAD_TOKEN} in ${ROOT_FILENAME}.
-  4. Starters are cataloged in ${STARTERS_DIRNAME}/${CATALOG_FILENAME}, sync ${SELF_CONTAINED_FILENAME}, and keep ${STANDALONE_UNIVERSAL_FILENAME} leak-free.
-  5. Task slices follow allowed files, catalog/Category/Slot sets, README<->${TASK_PROMPT_FILENAME} param parity, and ${TASK_HARNESSES_DIRNAME}/ isolation; ${GUIDES_DIRNAME}/ catalog stays linked and exempt from agent prose checks.
+  4. Starters are cataloged in ${STARTERS_DIRNAME}/${CATALOG_FILENAME}, sync ${SELF_CONTAINED_FILENAME}, and keep ${STANDALONE_UNIVERSAL_FILENAME} leak-free with every ${ROOT_FILENAME} Ask First stop.
+  5. Task slices follow allowed files, catalog/Category/Slot sets, README<->${TASK_PROMPT_FILENAME} param parity, the merge gate on end-to-end defaults, and ${TASK_HARNESSES_DIRNAME}/ isolation; ${GUIDES_DIRNAME}/ catalog stays linked and exempt from agent prose checks.
   6. ${ROOT_FILENAME} <= ${ROOT_MAX_LINES} lines (notice > ${ROOT_TARGET_LINES}); files <= ${SPOKE_MAX_LINES} lines (notice > ${ADAPTER_TARGET_LINES}); TOC required > ${TOC_REQUIRED_LINES} lines.
   7. Zero all-caps shouting markers (IMPORTANT, MUST, NEVER, CRITICAL, ALWAYS, REQUIRED, MANDATORY, STRICTLY, ESSENTIAL) outside ${TASK_VERBATIM_FILENAME}.
   8. Core zero vendor/model/host-path leaks; overlays single-vendor; all files pass host-path and --deny-file screens.
@@ -532,6 +536,20 @@ validate_adapters() {
   if grep -Fq "$ADAPTER_FORBIDDEN_LINK" "$ROOT_FILE"; then fail "$ROOT_FILE must use backticked $ADAPTER_LOAD_TOKEN instead of a Markdown link with <...>"; fi
 }
 
+validate_standalone_stops() {
+  local standalone_file="$STARTERS_DIR/$STANDALONE_UNIVERSAL_FILENAME" stop
+  local -a stops=()
+  [[ -f "$standalone_file" ]] || return 0
+  mapfile -t stops < <(HEADING="$ASK_FIRST_HEADING" awk '/^#/ { in_section = ($0 == ENVIRON["HEADING"]); next } in_section && /^- /' "$ROOT_FILE")
+  if ((${#stops[@]} == 0)); then
+    fail "$ROOT_FILE has no Ask First stops under '$ASK_FIRST_HEADING'"
+    return 0
+  fi
+  for stop in "${stops[@]}"; do
+    if ! grep -Fxq -e "$stop" "$standalone_file"; then fail "$standalone_file missing Ask First stop from $ROOT_FILE: $stop"; fi
+  done
+}
+
 validate_starters() {
   [[ -n "$STARTERS_DIR" ]] || return 0
   local starters_readme f rel self_contained_file
@@ -569,6 +587,7 @@ validate_starters() {
       fail "$self_contained_file drifted from $ROOT_FILE (must match $ROOT_FILE with $PROMPTS_BASE_PLACEHOLDER substituted plus exact task footer)"
     fi
   fi
+  validate_standalone_stops
 }
 
 validate_task_catalog_metadata() {
@@ -633,6 +652,12 @@ validate_task_parameter_parity() {
   for name in "${!readme_params[@]}"; do
     if [[ ! -v "prompt_params[$name]" ]]; then fail "parameter $name in $slice_readme missing from $prompt_file"; fi
   done
+}
+
+validate_merge_gate() {
+  local prompt_file="$1"
+  grep -Fq -e "$END_TO_END_DEFAULT" "$prompt_file" || return 0
+  if ! grep -Fq -e "$MERGE_GATE_CLAUSE" "$prompt_file"; then fail "$prompt_file defaults to end-to-end without the merge gate: $MERGE_GATE_CLAUSE"; fi
 }
 
 verify_slice_member_linked() {
@@ -705,6 +730,7 @@ validate_tasks() {
     if [[ -f "$prompt_file" ]]; then
       has_prompt=1
       TASK_PROMPT_MD+=("$prompt_file")
+      validate_merge_gate "$prompt_file"
       verify_slice_member_linked "$prompt_file" "$slice_readme" "task prompt" slice_readme_targets
       if [[ -f "$slice_readme" ]]; then validate_task_parameter_parity "$slice_readme" "$prompt_file"; fi
     fi
