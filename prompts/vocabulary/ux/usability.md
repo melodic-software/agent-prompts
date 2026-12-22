@@ -36,8 +36,6 @@
 - Guerrilla testing
 - First-click testing
 - Five-second test
-- Contextual inquiry
-- Diary studies
 - Dogfooding and friction logging
 - Paper-cut usability audits
 

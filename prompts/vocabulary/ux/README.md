@@ -1,16 +1,22 @@
 # User Experience
 
-Information architecture, interaction flows, usability diagnostics, inclusive accessibility, behavioral psychology, ethical safeguards, and interface copy.
+User research, information architecture, interaction flows, usability diagnostics, inclusive accessibility, behavioral psychology, ethical safeguards, and interface copy.
 
 ## Vocabulary Index
+
+### Research
+
+| Title | File | Scope | Related | When to Load |
+| :--- | :--- | :--- | :--- | :--- |
+| User Research | [user-research.md](user-research.md) | Universal | `product-discovery`, `usability`, `information-architecture`, `experimentation` | Generative/formative/summative studies, contextual inquiry, diary studies, card sorting, Kano, and synthesis bias control |
 
 ### Interaction
 
 | Title | File | Scope | Related | When to Load |
 | :--- | :--- | :--- | :--- | :--- |
-| Information Architecture | [information-architecture.md](information-architecture.md) | Universal, Web | `user-flows`, `usability`, `layout`, `information-retrieval` | Navigation, wayfinding, taxonomies, hierarchy, faceted browsing, and findability UX |
+| Information Architecture | [information-architecture.md](information-architecture.md) | Universal, Web | `user-flows`, `user-research`, `usability`, `layout` | Navigation, wayfinding, taxonomies, hierarchy, faceted browsing, and findability UX |
 | User Flows | [user-flows.md](user-flows.md) | Universal, Web | `information-architecture`, `forms`, `usability`, `ui-states` | Journeys, service blueprints, onboarding, multi-step funnels, branching paths, and recovery flows |
-| Usability | [usability.md](usability.md) | Universal | `ux-psychology`, `interaction`, `accessibility`, `user-flows` | Heuristics, interaction principles, error prevention, learnability, severity rating, and diagnostic evaluation |
+| Usability | [usability.md](usability.md) | Universal | `user-research`, `ux-psychology`, `interaction`, `accessibility` | Heuristics, interaction principles, error prevention, learnability, severity rating, and diagnostic evaluation |
 | Interaction | [interaction.md](interaction.md) | Universal, Web | `usability`, `motion`, `ui-states`, `game-ui` | Affordances, feedback loops, direct manipulation, multimodal pointer/touch ergonomics, and responsiveness |
 | Forms | [forms.md](forms.md) | Web | `user-flows`, `ui-states`, `ux-writing`, `accessibility` | Input ergonomics, inline validation, progressive disclosure, masks, defaults, and submission states |
 

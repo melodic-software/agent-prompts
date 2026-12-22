@@ -1,0 +1,51 @@
+# Art Direction
+
+## Visual Pillars and Style Governance
+
+- Visual pillars (3–5 falsifiable aesthetic constraints arbitrating every visual production choice)
+- Living style bible (canonical do/don't paint-overs, material targets, proportion rules, and motif catalogs)
+- Visual target / beauty-frame benchmark (fully finished vertical-slice reference locked before mass production)
+- Primary-reference curation discipline (anchoring look development in real-world craft over derivative tropes)
+- Silhouette readability gate (solid black-fill recognition check at expected viewing and gameplay distances)
+- Grayscale value-check and squint review gates (validating graphic clarity before hue or surface-detail polish)
+- Visual-noise budgeting and readability-over-realism arbitration across gameplay and UI focal zones
+- Cross-discipline look-development governance aligning concept, modeling, materials, lighting, VFX, and UI
+- Structured art-direction paint-over feedback loops for internal teams and external co-development partners
+- Scheduled visual-consistency and visual-debt audits across production milestones
+
+## Shape Language, Massing, and Detail Hierarchy
+
+- Archetypal shape language (circles for warmth and approachability, squares for stability, triangles for speed and threat)
+- Big-medium-small (70-20-10) form-ratio hierarchy across characters, props, and architectural massing
+- 60-30-10 dominant, secondary, and accent visual-balance allocation across compositions
+- Detail-density rest zones (quiet low-frequency surfaces framing high-frequency focal clusters)
+- Oversized chamfered silhouettes and deliberate proportion exaggeration for distance readability
+- Edge-hierarchy control (sharp high-contrast focal edges vs. soft lost edges in secondary planes)
+- Compositional rhythm and directional flow lines steering viewer attention through dense scenes
+- Human-scale environmental anchors (doors, railings, steps, foliage) communicating unmistakable monumental scale
+- Faction and biome visual coding (distinct silhouette grammar, motif families, and material signatures)
+- Narrative motif recurrence echoing architectural, textile, and graphic emblems across connected spaces
+
+## Value Keys, Color Scripting, and Lighting Mood
+
+- Three-value grouping (compressing darks, midtones, and lights into legible graphic masses)
+- Value-grouped albedo discipline (constraining background surface reflectance to narrow mid-value bands)
+- Value-key taxonomy (high-key open, mid-key grounded, low-key moody, high-contrast chiaroscuro)
+- Color scripting (beat-by-beat miniature palette strips charting scene-to-scene emotional arcs)
+- Saturation and value budgets reserving peak chroma and contrast strictly for focal and interactive subjects
+- Foreground-to-background value separation pushing distant planes toward the atmospheric key
+- Temperature polarity contrast pairing warm key illumination with cool ambient fill (or intentional inversion)
+- Lighting mood keys shaping emotional tone through light angle, penumbra hardness, and beam density
+- Zone-to-zone palette transitions providing rhythmic visual relief and preventing chromatic fatigue
+- Diegetic light-source motivation grounding contrast hierarchies inside believable world logic
+
+## Brand Architecture and Identity Systems
+
+- Brand-architecture visual cohesion (branded house unified system vs. house of brands autonomous identities vs. endorsed sub-brands)
+- Responsive mark simplification (full signature lockup → compact logomark → micro-favicon optical reduction)
+- Mark clear-space exclusion zones and minimum reproduction-size legibility thresholds
+- Cross-touchpoint voice cohesion unifying product UI, motion, illustration, packaging, and marketing art
+- Photography and illustration art-direction guidelines (crop grammar, lens character, lighting key, color cast)
+- Kinetic brand signature (calibrated motion personality distinguishing mechanical precision from organic fluidity)
+- Co-branding lockup hierarchy and visual-dominance proportion rules
+- Brand evolution vs. hard rebrand transition planning preserving core visual recognition equity

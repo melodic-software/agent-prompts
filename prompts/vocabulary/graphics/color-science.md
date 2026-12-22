@@ -52,7 +52,6 @@
 - Gamut mapping
 - Hue-preserving compression / chromaticity-preserving desaturation
 - Tone mapping / view transforms (ACES 2.0, AgX, Filmic, PBR Neutral)
-- Color scripting
 - 1D / 3D LUTs
 - Shaper LUTs
 - Tetrahedral vs. trilinear LUT interpolation

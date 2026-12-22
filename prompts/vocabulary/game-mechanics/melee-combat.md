@@ -36,20 +36,14 @@
 - Crowd spacing and ring-out awareness
 - Aggression-to-defense tempo oscillation
 
-## Enemy Roles, Telegraphs, and Encounters
+## Melee Telegraphs, Stagger, and Mastery
 
-- Enemy combat roles (fodder, bruiser, flanker, ranged, shield-bearer)
 - Unblockable vs. parryable attack telegraphs
 - Delayed windup bait attacks and feints
 - Multi-hit enemy strings and punish windows
 - Armor-breaking and weak-point part destruction
 - Posture-type and elemental vulnerability exploitation
-- Multi-phase boss moveset escalations
-- Phase-transition arena transformations
-- Duo-boss aggro alternation and kiting geometry
-- Summoned-add waves and target-priority triage
 - Interactive environmental hazards in melee arenas
 - Combo-variety style grading meters
-- Off-screen enemy attack restraint
 - Stagger-lock prevention and boss armor resets
 - Zero-damage and parry-only encounter mastery

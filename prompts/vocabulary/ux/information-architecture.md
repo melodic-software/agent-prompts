@@ -10,8 +10,6 @@
 - Flat vs. deep hierarchy balance
 - Over-categorization anti-pattern avoidance (preventing thin or overlapping sibling categories)
 - Polyhierarchy (multi-parent categorization)
-- Card sorting (open, closed, hybrid)
-- Tree testing
 
 ## Navigation and Wayfinding
 

@@ -35,20 +35,10 @@
 - Thermal and power throttling
 - Context-switch cache pollution
 
-## Memory Management and Allocation
-
-- Allocation-free hot paths
-- Arena / bump allocators
-- Slab, pool, and object pools
-- Free lists
-- Stack vs. heap escape analysis
-- Garbage collection tradeoffs (throughput, pauses, generational, pacing)
-- Concurrent marking, stop-the-world pauses, and write barriers
-- Internal vs. external memory fragmentation
-- Memory leaks, lapsed listeners, closure retention, and reference cycles
-
 ## I/O and Compute Efficiency
 
+- Allocation-free hot paths
+- Memory retention leaks (lapsed listeners, unbounded caches, closure capture)
 - Zero-copy I/O (`sendfile` / splice semantics)
 - Vectored (scatter-gather) I/O
 - Memory-mapped I/O (`mmap` page-fault tradeoffs)

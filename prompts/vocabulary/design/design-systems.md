@@ -23,16 +23,6 @@
 - Overlay portal and stacking-context isolation
 - Deliberate style-override escape hatches vs. consistency guardrails
 
-## Iconography Primitives
-
-- Icon optical sizing
-- Keyline grid (square, circle, portrait, landscape optical normalization)
-- Live area vs. trim area
-- Pixel-grid alignment
-- Stroke-weight, corner, and cap consistency across families
-- Filled vs. outlined state pairing
-- Metaphor recognizability and icon-plus-label pairing
-
 ## Governance and Brownfield Evolution
 
 - Design-to-code parity and single source of truth

@@ -46,9 +46,8 @@
 
 - Optical vs. mathematical alignment
 - Optical center
-- Asymmetric-shape nudging (play triangles, arrows)
 - Circular-vs.-square visual overshoot
-- Concentric corner radii
+- Concentric corner radii across nested containers (outer = inner + padding)
 - Border vs. shadow separation
 - Layered elevation shadows
 - Inset top highlights
