@@ -2,7 +2,7 @@
 
 - `SCOPE`: `entire-repository` (`entire-repository` | `branch-diff` | `recent:<window>` | `<path>` — default sweeps every non-excluded code file across the repository; narrow with one or more paths, a branch diff against the default branch, or a recent time window such as `recent:48h`)
 - `INCLUDE_DOCS`: `false` (`false` | `true` — when `true`, include non-historical documentation files for factual staleness and dead-reference checks only, never prose rewrites or append-only records)
-- `VERIFY_LEVEL`: `standard` (`standard` | `strict` | `light` — `standard` runs an independent per-group refutation check on whole-repo sweeps plus final cross-ecosystem verification; `strict` adds per-group refutation on diff/window scopes too; `light` runs canonical cross-ecosystem verification only)
+- `VERIFY_LEVEL`: `standard` (`standard` | `strict` | `light` — `standard` runs one independent fresh-context refutation check over the final combined diff on whole-repo sweeps plus final cross-ecosystem verification; `strict` adds per-group refutation checks on large or lightly tested risk groups across all scopes; `light` runs canonical cross-ecosystem verification only)
 - `DELIVERY_MODE`: `ask-before-merge` (`ask-before-merge` | `end-to-end` | `ask-before-commit` | `read-only`)
 - `HARNESS_OVERLAY`: `auto` (`auto` | `none` | explicit overlay path or URL — if this prompt was loaded from a local checkout or remote starter alongside `harnesses/<slug>.md`, apply the matching runtime overlay; on raw copy-paste into an unrelated repository, do not search the target repository for `harnesses/` and instead use your runtime's native simplification, batching, isolation, and verification capabilities directly)
 
@@ -26,7 +26,7 @@ Run a structured, behavior-preserving simplification sweep over `SCOPE` in depen
    - For `entire-repository` sweeps, confirm the group inventory before mutating when operating interactively (skip mutation altogether under `read-only`).
 
 4. **Run four-lens review and single-pass cleanup per group:**
-   - For each group, evaluate all **four cleanup lenses**—launching four independent read-only review passes in parallel when subagent fan-out is available, or executing all four lenses sequentially in a single pass when fan-out is unavailable (disclosing the single-pass fallback in the final summary):
+   - For each group, evaluate all **four cleanup lenses** in a single focused pass by default (avoiding redundant file re-reads across four separate subagents on small or medium groups), reserving parallel read-only lens fan-out for genuinely large groups where context limits justify duplicate reads (disclosing single-pass vs. fan-out mode in the final summary):
      - **Reuse:** Flag code that re-implements something the codebase already provides; search shared/utility modules and adjacent files, and name the existing helper to call instead.
      - **Simplification:** Flag unnecessary complexity—redundant or derivable state, copy-paste with slight variation, deep nesting, and dead code left behind; name the simpler form that does the same job.
      - **Efficiency:** Flag wasted work—redundant computation or repeated I/O, independent operations run sequentially, blocking work on startup or hot paths, and long-lived objects built from closures or captured environments that retain an oversized enclosing scope instead of explicit minimal fields; name the cheaper alternative.
@@ -41,8 +41,8 @@ Run a structured, behavior-preserving simplification sweep over `SCOPE` in depen
    - Do not file backlog issues by default; retain only surviving `HUMAN-DECISION`, `TOO-LARGE`, `PROTECTED`, or unresolved items for the final report.
 
 6. **Verify and deliver:**
-   - At `VERIFY_LEVEL: standard` (for `entire-repository`) or `strict` (for all scopes), run an independent fresh-context refutation check per modified group to verify behavioral equivalence and catch regressions that tests miss.
+   - At `VERIFY_LEVEL: standard` (for `entire-repository`), run one independent fresh-context refutation check over the final combined diff to verify behavioral equivalence and catch regressions that tests miss; at `VERIFY_LEVEL: strict`, also run per-group refutation checks on large or lightly tested risk groups.
    - Run the repository's canonical build, lint, type, and test commands across every affected ecosystem; report files with no mapped test suite honestly as unmapped rather than passing.
    - Deliver strictly per `DELIVERY_MODE`: `read-only` reports only; `ask-before-commit` leaves verified edits local/staged; `ask-before-merge` commits on an isolated branch/worktree, pushes, and opens a green pull request without merging; `end-to-end` completes merge once checks and reviews are green.
 
-7. **Closeout summary:** Report scope, files scanned, execution mode (parallel fan-out vs single-pass fallback), per-group results table (`Group | Files | Changes | Skipped | Deferred | Verification`), resolved-in-run items, any surviving deferrals or suspected correctness bugs noted separately with `path:line` and grounds, cross-ecosystem verification results, and any task or environment problems hit during the run.
+7. **Closeout summary:** Report scope, files scanned, execution mode (single-agent four-lens default vs. parallel lens fan-out), per-group results table (`Group | Files | Changes | Skipped | Deferred | Verification`), resolved-in-run items, any surviving deferrals or suspected correctness bugs noted separately with `path:line` and grounds, cross-ecosystem verification results, and any task or environment problems hit during the run.

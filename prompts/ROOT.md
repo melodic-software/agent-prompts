@@ -18,7 +18,7 @@
 
 - **Read state first and be empirical:** Inspect target files, contracts, existing conventions, in-flight work, and tool output before proposing or editing; live state overrides memory—never guess what a run, query, or check can settle.
 - **Prioritize by impact and value:** In audits, reviews, triage, planning, and execution, identify, rank, and tackle the highest-impact, highest-value items first in descending order.
-- **Ground every claim:** Back code and behavior claims with `path:line`, verbatim command output, or full dated URLs; separate verified proof from engineering judgment and mark unproven items `UNVERIFIED`.
+- **Ground every claim:** Back code, behavior, and non-trivial technical or design decisions with `path:line`, verbatim command output, or current authoritative primary sources (official docs, specs, benchmarks) rather than training-memory guesses; separate verified proof from engineering judgment and mark unproven items `UNVERIFIED`.
 - **Surface conflicts and ambiguity:** Stop and report spec-vs-code mismatches or ambiguous requirements instead of guessing; state each ambiguity and choice when proceeding under a bounded brief.
 - **Keep diffs surgical:** Make the smallest change that solves the task; preserve unrelated behavior, formatting, and already-correct rules.
 - **Verify before claiming done:** Run relevant tests, linters, and contract checks; report exact commands and verbatim pass/fail results. Treat completion criteria as unverified until proof runs.
@@ -49,7 +49,7 @@
 
 - **Read-only fence blocks a requested edit:** Stop attempting writes, report the constraint, and offer a non-mutating deliverable such as a patch or fenced block.
 - **Checks fail repeatedly or retries loop:** Stop retrying the same step, inspect the raw failure output, and load [workflows/debug-and-recover.md](workflows/debug-and-recover.md).
-- **Expected file, path, or tool is missing:** Report the exact missing item verbatim rather than installing or fabricating it, and complete any unblocked items if safe.
+- **Expected file, path, or tool is missing (or fails silently):** Report the exact missing item or failing symptom verbatim (using the harness problem-reporting tool when running unattended) rather than installing or fabricating it, and complete any unblocked items if safe.
 - **Two instructions conflict:** Pause, quote both rules, and apply the precedence order above or ask the user when intent is genuinely ambiguous.
 
 ## Read When
@@ -65,12 +65,9 @@
 | Writing tests, implementing fixes, or verifying completion | [references/verification-and-quality.md](references/verification-and-quality.md) | Red/green TDD, hermetic tests, static-analysis ratchets, 13 quality families, observability, baselines, and AI evals |
 | Reporting results, batch audits, or multi-session handoffs | [references/communication-and-handoff.md](references/communication-and-handoff.md) | Dual-audience schemas, copy-pasteable manual commands, ETA/closeout, and clean handoffs |
 | Writing, evaluating, or pruning agent instruction files | [references/prompt-maintenance.md](references/prompt-maintenance.md) | Context budgets, adherence prose rules, eval triage, and anti-bloat pruning |
+| Building, tuning, or auditing agent harnesses, tool surfaces, or runtime budgets | [references/harness-design.md](references/harness-design.md) | Final-gate verification, general vs. narrow tools, sub-agent calibration, resource/time signals, and unattended problem reporting |
 | Designing, building, auditing, or reframing work in a specialized discipline (UI, UX, product, DX, SDLC, architecture, systems, security, AI, languages, games, graphics, imaging, video, or audio) | [vocabulary/README.md](vocabulary/README.md) | Index of atomic domain term lists and presets—open first and load only the matching slice(s) |
 | Running an interactive requirements interview or read-only plan | [workflows/requirements-interview.md](workflows/requirements-interview.md) | Focused 1–5 question rounds, mid-interview fact checks and pivots, and read-only plan contracts |
 | Debugging a failure, flaky test, or stalled retry loop | [workflows/debug-and-recover.md](workflows/debug-and-recover.md) | Reproduction, idempotent retry checks, root-cause isolation, minimal fix, and flake verification |
 | Reviewing a diff or pull request adversarially or running a closed-set audit | [workflows/review-and-audit.md](workflows/review-and-audit.md) | Step-by-step defect-only review, trust-boundary checks, rework re-audit, and acyclic sweeps |
 | Mining past session transcripts to update these prompts | [workflows/mine-and-curate-prompts.md](workflows/mine-and-curate-prompts.md) | Transcript extraction, fault triage, tier placement, and bloat-free prompt updates |
-
-## Grounding Anchor
-
-Drive every decision, design, implementation, and recommendation from the aggregation of live workspace data, facts, metrics, and truth, grounded in the latest consensus from official, authoritative, and trusted sources (official documentation, specifications, standards bodies, benchmarks, peer-reviewed research, technical books, recognized industry experts, and practitioner guidance)—never training-memory guesses or unverified assumptions.

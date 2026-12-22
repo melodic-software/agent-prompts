@@ -13,17 +13,17 @@ A human operator playbook covering twenty-five practical habits for getting high
 
 ## Delegation and Specialist Roles
 
-### 1. Give every agent a name and one clear job
+### 1. Give every delegated session a clear name and bounded job
 
-Do not treat an agent session as an anonymous dumping ground for unrelated requests. Assign a concrete role name (`migration-auditor`, `css-verifier`, `api-contract-author`) and a single bounded deliverable with explicit file ownership.
+Do not treat an agent session as an anonymous dumping ground for unrelated requests. When you do split work across separate sessions or parallel workers, assign a concrete job name (`migration-auditor`, `css-verifier`, `api-contract-author`) and a single bounded deliverable with explicit file ownership rather than permanent org-chart roles.
 
-**Operator takeaway:** One named job per agent prevents scope creep, simplifies handoffs, and makes failures immediately attributable.
+**Operator takeaway:** One named, bounded deliverable per session prevents scope creep, simplifies handoffs, and makes failures immediately attributable.
 
-### 2. Route work to specialists instead of one generalist
+### 2. Default to one capable agent loading skills on demand; split only for isolation
 
-A single long-lived generalist accumulates stale assumptions across planning, authoring, styling, and auditing. Split distinct disciplines—architecture, implementation, security review, visual QA—across focused specialist roles or fresh sessions tailored to each job.
+A single capable agent that loads domain skills and context on demand outperforms fixed org-chart specialist handoffs on coupled work—avoiding duplicate file lookups, fragmented context, and coordination tax. Split into a separate session or sub-agent only when isolation earns its cost: read-only exploration that would pollute main context, strictly disjoint parallel writes, or author-independent final verification.
 
-**Operator takeaway:** Pair specialist prompts and narrow context with fresh review contexts so the author never grades its own work.
+**Operator takeaway:** Keep coupled work in one main loop with on-demand skills; use fresh contexts specifically for parallel disjoint tracks or independent final verification so the author does not grade high-risk work alone.
 
 ### 3. Delegate research instead of doing it yourself
 
@@ -39,11 +39,11 @@ Multi-agent swarms add coordination overhead and context cost. Spawn parallel wo
 
 ## Alignment and Framing
 
-### 5. Make agents restate the task before execution
+### 5. Make agents restate ambiguous or high-risk tasks before execution
 
-Before non-trivial work begins, ask the agent to restate the goal, boundaries, constraints, and observable exit criteria in its own words. Hidden misunderstandings are cheap to catch in three lines of prose and expensive to unwind after twenty edited files.
+Before ambiguous, open-ended, or high-risk work begins, ask the agent to restate the goal, boundaries, constraints, and observable exit criteria in its own words (skip restatements when the brief and acceptance criteria are already explicit and unambiguous). Hidden misunderstandings are cheap to catch in three lines of prose and expensive to unwind after twenty edited files.
 
-**Operator takeaway:** Treat a crisp restatement—goal, context, boundaries, done-when—as the entry gate for multi-file changes.
+**Operator takeaway:** Treat a crisp restatement—goal, context, boundaries, done-when—as the entry gate for ambiguous or high-risk changes, not boilerplate for clear specs.
 
 ### 6. If you are lost, ask for the vocabulary first
 
@@ -85,7 +85,7 @@ Reserve maximum-effort or frontier reasoning tiers for genuinely hard tasks: sub
 
 ### 12. Use calm, high-standards ("calm rage") prompting to surface sharper corrections
 
-When an agent cuts corners, rationalizes a partial fix, or delivers sloppy work, do not accept mediocrity or vent aimlessly. Deliver calm, direct, uncompromising feedback: name the exact defect, reject weak excuses, state the required engineering bar, and insist on root-cause resolution.
+When an agent cuts corners, rationalizes a partial fix, or delivers sloppy work, do not accept mediocrity or vent aimlessly. If work looks shallow rather than careless, check whether raising the runtime reasoning-effort level fixes it before escalating prompt tone; when standards genuinely slip, deliver calm, direct, uncompromising feedback naming the exact defect, rejecting weak excuses, stating the required engineering bar, and insisting on root-cause resolution.
 
 **Operator takeaway:** Firm, specific, unemotional pushback consistently snaps agents out of sycophantic shortcuts into rigorous engineering.
 
@@ -97,15 +97,15 @@ When correcting an active agent, target the exact line, invariant, or behavior t
 
 ## Feedback and Verification Loops
 
-### 14. Ask for explicit status updates
+### 14. Ask for explicit status updates on long human-steered runs
 
-During multi-step or background work, request structured checkpoints: what is verified done, what is currently in flight, what remains, and what is blocked. Explicit status beats guessing whether an agent is making progress or spinning.
+During multi-hour or human-steered background programs, request structured checkpoints: what is verified done, what is currently in flight, what remains, and what is blocked. Avoid interrupting short, bounded runs with mid-flight status pauses when a deterministic final gate and closeout report suffice.
 
-**Operator takeaway:** Short, factual status snapshots keep long runs steerable without micromanagement.
+**Operator takeaway:** Short, factual status snapshots keep long multi-phase programs steerable without interrupting bounded tasks.
 
-### 15. Run 1:1 check-ins with long-lived agents
+### 15. Run 1:1 check-ins on multi-phase programs
 
-For multi-phase efforts or standing specialist workers, pause periodically for a brief 1:1 check-in: ask what friction the agent is hitting, which constraints feel ambiguous, and what tool or workflow bottleneck is slowing it down. Fix the underlying workflow friction before continuing.
+For multi-hour efforts or recurring workflows, pause between major phases for a brief 1:1 check-in: ask what friction the agent is hitting, which constraints feel ambiguous, and what tool or workflow bottleneck is slowing it down. Fix the underlying workflow friction before continuing, rather than adding mid-flight review pauses inside bounded runs where a final completion gate plus structured friction report works better.
 
 **Operator takeaway:** Periodic check-ins surface systemic bottlenecks and unclear specs before they compound into rework.
 

@@ -703,6 +703,13 @@ test_vocabulary_integration() {
     "all-caps shouting marker" \
     --prompts-dir "$dir/prompts"
 
+  dir="$(run_case_dir vocab-core-secondary-shouting)"
+  add_vocabulary_fixture "$dir"
+  printf '\n- MANDATORY grid alignment\n' >>"$dir/prompts/vocabulary/design/typography.md"
+  assert_fail_match "secondary all-caps shouting marker fails core shouting checks" \
+    "all-caps shouting marker" \
+    --prompts-dir "$dir/prompts"
+
   dir="$(run_case_dir vocab-validator-propagates-failure)"
   add_vocabulary_fixture "$dir"
   printf '# Stray\n\n- Stray term\n' >"$dir/prompts/vocabulary/stray.md"

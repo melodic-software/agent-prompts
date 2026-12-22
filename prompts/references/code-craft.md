@@ -1,6 +1,6 @@
 # Code Craft
 
-Read before writing, refactoring, or cleaning up production code, domain models, APIs, auth boundaries, UI states, or structural changes.
+Read before writing, refactoring, or cleaning up production code, domain models, APIs, auth boundaries, UI states, or structural changes. Apply only sections relevant to the touched surface; match surrounding codebase idiom, architecture, and comment density first, using the defaults below for greenfield work or where no house pattern exists.
 
 ## Naming Precision
 
@@ -29,5 +29,5 @@ Read before writing, refactoring, or cleaning up production code, domain models,
 ## Quality Cleanup
 
 - **Apply four-lens quality cleanup (`Reuse`, `Simplification`, `Efficiency`, `Altitude`):** Keep behavior-preserving cleanup separate from correctness defect review: (1) **Reuse** existing utilities before writing new ones; (2) **Simplification**—cut derivable state, duplication, deep nesting, and dead code; (3) **Efficiency**—cut redundant work, N+1 queries, chatty loop I/O, sequentialized independent I/O, unbounded loads, startup/hot-path blocking, unpooled connections, resource leaks, oversized long-lived closure captures, and super-linear scans (profiling `p95`/`p99` before micro-optimizing); (4) **Altitude**—fix the underlying mechanism instead of layering bandaids.
-- **Eliminate provenance notes and unnecessary comments:** Write repository files strictly in current-state form (no dates or "decided/superseded" history). Keep code self-describing; retain comments only for public API docs, non-obvious invariants/"why" constraints, verified external limits, ADR/issue pointers, exit-code contracts, and justified suppressions/`TODO(#issue)`.
+- **Eliminate provenance notes and match codebase comment norms:** Write repository files strictly in current-state form (no dates or "decided/superseded" history). Match surrounding codebase comment and docstring density first; where no house convention exists, keep code self-describing and focus comments on public API docs, non-obvious invariants/"why" constraints, verified external limits, ADR/issue pointers, exit-code contracts, and justified suppressions/`TODO(#issue)`.
 - **Execute clean single-concern waves and eliminate dead/zombie code and cruft:** Split structural refactors, behavioral fixes, dependency updates, migrations, and docs into small, reversible waves; prefer AST codemods over text find-and-replace for mechanical repo-wide refactors. After verifying zero static, dynamic, reflection, config, or external-contract consumers (Chesterton's fence), delete dead code, commented-out blocks (version control is the archive), unreachable branches, zero-caller compatibility shims, unused exports/dependencies, stale config/env keys/fixtures/assets, and code-to-doc drift outright—retiring temporary feature flags and expand-and-contract bridges promptly after cutover.

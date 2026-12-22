@@ -43,5 +43,5 @@ Load the matching overlay alongside [prompt.md](prompt.md) to bind native simpli
 
 | Harness | Overlay | Native Capabilities Bound |
 | :--- | :--- | :--- |
-| Antigravity | [harnesses/antigravity.md](harnesses/antigravity.md) | `run_workflow` / bounded `invoke_subagent` wave fan-out, fresh-context refutation subagents, `tidy-diff` fallback, `/goal` recommendation |
+| Antigravity | [harnesses/antigravity.md](harnesses/antigravity.md) | `run_workflow` / bounded `invoke_subagent` wave fan-out, fresh-context final-diff refutation subagent, `tidy-diff` fallback, `/goal` recommendation |
 | Claude Code | [harnesses/claude-code.md](harnesses/claude-code.md) | `/code-tidying:batch-simplify` orchestrator, native bundled `/simplify` boundary and mutation guard, `EnterWorktree`, `TaskCreate`/`TaskUpdate` |

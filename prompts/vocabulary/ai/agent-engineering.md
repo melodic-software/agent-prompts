@@ -2,7 +2,7 @@
 
 ## Agent-Computer Interface (ACI) and Tools
 
-- Narrow cohesive tool contracts
+- General simple-interface tools vs. boundary-enforcing narrow tools
 - Unambiguous tool names and schemas
 - Poka-Yoke actionable tool error messages
 - Token-efficient pagination, filtering, and output truncation
