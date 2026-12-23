@@ -114,7 +114,7 @@ export function ProfileVocabField(props: ProfileVocabFieldProps) {
           Default vocabularies{" "}
           <span className="field-hint">Optional — auto-attached to prompts</span>
         </span>
-        {!disabled ? (
+        {disabled ? null : (
           <button
             type="button"
             className="btn btn-quiet btn-sm"
@@ -122,7 +122,7 @@ export function ProfileVocabField(props: ProfileVocabFieldProps) {
           >
             {expanded ? "Done" : selectedDocs.length > 0 ? "Edit…" : "+ Select…"}
           </button>
-        ) : null}
+        )}
       </div>
 
       {selectedDocs.length > 0 ? (
@@ -130,7 +130,7 @@ export function ProfileVocabField(props: ProfileVocabFieldProps) {
           {selectedDocs.map((doc) => (
             <span key={doc.slug} className="vocab-chip">
               <span>{doc.title}</span>
-              {!disabled ? (
+              {disabled ? null : (
                 <button
                   type="button"
                   className="vocab-chip-remove"
@@ -139,7 +139,7 @@ export function ProfileVocabField(props: ProfileVocabFieldProps) {
                 >
                   <Icon name="close" small />
                 </button>
-              ) : null}
+              )}
             </span>
           ))}
         </div>
