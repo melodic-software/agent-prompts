@@ -67,10 +67,6 @@
     }
   },
   "execution": {
-    "catalogRef": "melodic-software/standards@main:components/model-routing/catalog.json",
-    "policy": {
-      "blockedCapabilityTiers": ["fast"]
-    },
     "defaultHarness": "claude-code",
     "harnesses": ["claude-code"],
     "stages": {
@@ -83,8 +79,7 @@
       },
       "security-review": {
         "profile": {
-          "workType": "security",
-          "capabilityTier": "frontier"
+          "workType": "security"
         },
         "effort": "high"
       }
