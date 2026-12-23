@@ -40,6 +40,16 @@
   },
   "overrides": [
     {
+      "includes": ["web/src/**"],
+      "linter": {
+        "rules": {
+          "suspicious": {
+            "noConsole": { "level": "error", "options": { "allow": [] } }
+          }
+        }
+      }
+    },
+    {
       "includes": ["web/src/components/MarkdownContent.tsx"],
       "linter": {
         "rules": {
