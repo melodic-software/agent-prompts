@@ -8,7 +8,7 @@
 - Doubles / L-corners (redundant corner pixels thickening 1px strokes)
 - Orphan pixels (isolated single-pixel noise artifacts)
 - Pixel-perfect line and ellipse rasterization (Bresenham symmetry)
-- Hand-set pixels vs. leftover coarse pixels (clean chosen steps vs. stray dots from a shrunken photo, model, or 3D render)
+- Deliberately placed pixels vs. plain downscaling (steps and clusters chosen by the artist vs. stray dots left when a photo, model, or 3D render is shrunk)
 - Mixels avoidance (forbidding mixed or non-uniform texel sizes)
 - Pixel-density parity across characters, tiles, and props
 - Silhouette readability at tiny canvas resolutions (8x8 to 32x32)
@@ -28,7 +28,7 @@
 - Colored internal linework vs. crisp dark exterior contours
 - Lineless pixel art (shape separation via value and hue contrast)
 - Manual pattern dithering (checkerboard, Bayer ramps) and restraint
-- One-bit form language (outline, solid mass, and dot density stand in for every gray)
+- 1-bit pixel art (two colors only; outline, solid areas, and dithering stand in for every gray)
 - Texture-suggestive dithering vs. noisy flat-gradient overuse
 - Specular hotspot economy (single-pixel glints for material cues)
 - Form-defining cluster shading (light-source consistency across sprites)
