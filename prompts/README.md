@@ -53,7 +53,7 @@ For system prompts or custom instructions, paste [ROOT.md](ROOT.md) as-is withou
 
 ### Reference Guides (`references/`)
 
-- [references/clarifying-and-scope.md](references/clarifying-and-scope.md) — Ambiguity triage, pre-escalation preparation, clarifying questions, readiness contracts, and persisted decisions.
+- [references/clarifying-and-scope.md](references/clarifying-and-scope.md) — Unified HIL Alignment Contract (Class A/B/C execution and review posture, mandatory midstream interrupts), ambiguity triage, clarifying questions, readiness contracts, and persisted decisions.
 - [references/grounding-and-evidence.md](references/grounding-and-evidence.md) — Live-state verification, five epistemic categories, citation discipline, recency checks, and reversible experiments.
 - [references/architecture-and-design.md](references/architecture-and-design.md) — Problem-first option analysis, modular boundaries, capability ports and Anti-Corruption Layers, concurrency, resilience, cache freshness, scale-out, and declarative config.
 - [references/code-craft.md](references/code-craft.md) — Concrete naming, English-reading conditionals, `Result`-over-exceptions, always-valid models, exact primitives, pragmatic REST, BFF/RLS auth, 4-state UI unions, and clean dead-code cutovers (repository conventions win unless they weaken security).
@@ -70,7 +70,7 @@ For system prompts or custom instructions, paste [ROOT.md](ROOT.md) as-is withou
 
 ### Step-by-Step Workflows (`workflows/`)
 
-- [workflows/requirements-interview.md](workflows/requirements-interview.md) — Structured multi-round requirements interview and read-only planning before coding.
+- [workflows/requirements-interview.md](workflows/requirements-interview.md) — Structured multi-round Class B requirements interview and read-only Alignment Contract before coding.
 - [workflows/debug-and-recover.md](workflows/debug-and-recover.md) — Loop recovery, idempotent retries, deterministic reproduction, root-cause isolation, minimal fix, and flake verification.
 - [workflows/review-and-audit.md](workflows/review-and-audit.md) — Adversarial defect-only review, trust-boundary checks, rework re-audit, and closed-set acyclic sweeps.
 - [workflows/mine-and-curate-prompts.md](workflows/mine-and-curate-prompts.md) — Mining session transcripts into durable, contradiction-free prompt updates.
