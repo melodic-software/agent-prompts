@@ -9,6 +9,7 @@
 - Independent test oracles
 - Humble Object pattern
 - Unit, integration, and end-to-end test scopes
+- Test size taxonomy (small, medium, large resource boundaries)
 - Test Pyramid, Testing Trophy, and Testing Honeycomb
 - Regression gates
 
@@ -16,6 +17,7 @@
 
 - Test double taxonomy (dummy, stub, spy, mock, fake)
 - Managed vs. unmanaged out-of-process dependencies
+- Ephemeral containerized dependencies for real-infrastructure integration tests
 - Characterization tests (pinning legacy behavior)
 - Approval testing and scrubbed golden / snapshot tests
 - Consumer-driven contract testing and provider verification
@@ -28,8 +30,13 @@
 - Triangulation (generalizing from concrete examples)
 - Obvious implementation vs. fake-it-until-you-make-it
 - Arrange-Act-Assert (AAA) and Given-When-Then
+- System Under Test (SUT) behavioral specification naming
+- Parameterized and table-driven tests
+- Expressive high-diagnostic assertions
 - Test data builders and Object Mothers
-- Hermetic isolation (virtual clocks, seeded RNG, ephemeral ports)
+- Shared fixture lifecycle with per-test state isolation
+- Deterministic async synchronization (virtual clocks, explicit barriers, auto-waiting assertions)
+- Hermetic isolation (seeded RNG, ephemeral ports)
 - Isolated temporary directories and clean environment variables
 - Paired positive/negative and presence/absence coverage
 
@@ -52,6 +59,8 @@
 - Test-order dependency detection
 - Randomized test-order execution
 - Flaky-test quarantine and root-cause remediation
+- Empirical flake stress verification (repeated, parallel, and shuffled runs)
+- Fixed-sleep and timeout-padding anti-patterns
 - Diff-scoped and affected-first test selection
 
 ## Agent-Driven Verification

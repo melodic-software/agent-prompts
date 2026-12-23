@@ -44,3 +44,8 @@ Repository conventions, team style guides, and committed formatters, linters, or
 ## Persistence Defaults
 
 - **Relational-first persistence:** Default to a proven relational database and its native capabilities (JSON columns, full-text search, vector/time-series extensions) before introducing additional storage engines, using explicit Data Mappers (`ToRecord`/`Rehydrate`) in core domains so domain models stay 100% persistence-ignorant.
+
+## Test Conventions
+
+- **SUT-behavior-condition naming:** When a repository defines no stricter test naming convention, bind the test subject as `sut` and name test cases with a consistent behavioral pattern (`<SubjectOrUnit>_<ExpectedBehavior>_When<Condition>`, or its natural-language equivalent in string-named suites) describing one observable behavior under one condition without `And`/`Or` conjunctions.
+- **Data-driven matrices and readable assertions:** Separate Arrange, Act, and Assert phases visually, use parameterized or inline-data test cases over duplicated test methods for input matrices, and prefer expressive, fluent-reading assertions that report clear expected-vs-actual context on failure.

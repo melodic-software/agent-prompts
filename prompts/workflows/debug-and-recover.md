@@ -29,4 +29,4 @@ Run when investigating a bug, failing check, flaky test, or stalled retry loop.
 1. Write a failing-first test capturing the concrete failing input or boundary condition (confirm red).
 2. Apply the minimal fix to the proven root cause.
 3. Run the targeted test, related suite, and project linters; confirm green with verbatim output.
-4. For timing or flake fixes, run the test multiple consecutive times (for example, 5 consecutive passes) and report every run's result.
+4. For timing or flake fixes, stress-verify determinism across repeated consecutive, parallel, and shuffled-order runs (never trusting a single green rerun) and report the exact run count and pass/fail ratio; if the test proves redundant or low-value, replace it at a lower deterministic layer or delete it.
