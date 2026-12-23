@@ -1,6 +1,6 @@
 # Computer Graphics
 
-Real-time staging, 2D sprite/vector pipelines, 3D PBR/stylized rendering, GPU compute/voxel programming, graphics scalability, XR stereoscopy, color science, and raster image processing.
+Real-time staging, hardware-era looks, 2D sprite/vector pipelines, 3D PBR/stylized rendering, GPU compute/voxel programming, graphics scalability, XR stereoscopy, color science, and raster image processing.
 
 ## Vocabulary Index
 
@@ -8,17 +8,23 @@ Real-time staging, 2D sprite/vector pipelines, 3D PBR/stylized rendering, GPU co
 
 | Title | File | Scope | Related | When to Load |
 | :--- | :--- | :--- | :--- | :--- |
-| Game Cameras | [game-cameras.md](game-cameras.md) | Realtime, 2D, 3D | `game-feel`, `level-design`, `cinematography`, `game-math` | Projections, 2.5D dioramas, camera rigs, spring-arm occlusion, deadzones, bounds, aspect scaling, and gameplay framing |
+| Game Cameras | [game-cameras.md](game-cameras.md) | Realtime, 2D, 3D | `game-feel`, `level-design`, `cinematography`, `game-math` | Projections, named game views, screen scrolling, 2.5D dioramas, camera rigs, spring-arm occlusion, deadzones, bounds, aspect scaling, and gameplay framing |
 | Game VFX | [game-vfx.md](game-vfx.md) | Realtime, 2D, 3D | `game-feel`, `melee-combat`, `realtime-rendering`, `motion` | Real-time particles, trails, flipbooks, VFX shaders, distortion, destruction, timing beats, and overdraw budgets |
+
+### Period Looks
+
+| Title | File | Scope | Related | When to Load |
+| :--- | :--- | :--- | :--- | :--- |
+| Hardware-Era Looks | [hardware-era-looks.md](hardware-era-looks.md) | Realtime, 2D, 3D | `game-art-styles`, `pixel-art`, `2d-rendering`, `tilemaps`, `stylized-rendering` | What old machines forced on the picture: early arcade displays, 8-bit and 16-bit limits, handhelds, early 3D, pre-rendered and digitized art, and visible workarounds |
 
 ### 2D Pipeline
 
 | Title | File | Scope | Related | When to Load |
 | :--- | :--- | :--- | :--- | :--- |
 | 2D Rendering | [2d-rendering.md](2d-rendering.md) | Realtime, 2D | `game-cameras`, `pixel-art`, `tilemaps`, `image-processing` | Sprite batching, atlases, GPU 2D vector paths, Y/isometric Z-sorting, 2D SDF lighting, and 2D shaders |
-| Pixel Art | [pixel-art.md](pixel-art.md) | 2D | `2d-rendering`, `2d-animation`, `color-design`, `tilemaps` | Pixel clusters, hue shifting, selout, dithering restraint, indexed palettes, sub-pixel motion, and integer scaling |
+| Pixel Art | [pixel-art.md](pixel-art.md) | 2D | `2d-rendering`, `2d-animation`, `hardware-era-looks`, `color-design`, `tilemaps` | Pixel clusters, hue shifting, selout, dithering restraint, indexed palettes, sub-pixel motion, and integer scaling |
 | Tilemaps | [tilemaps.md](tilemaps.md) | Realtime, 2D | `2d-rendering`, `level-design`, `platformer-mechanics`, `tactics-mechanics` | Square/isometric/hex tile grids, 47-tile/dual-grid/Wang autotiling, chunk streaming, merged tile collision, and slopes |
-| 2D Animation | [2d-animation.md](2d-animation.md) | Realtime, 2D | `2d-rendering`, `pixel-art`, `game-feel`, `motion` | Frame-by-frame cel craft, cutout/mesh puppet rigs, directional sheets, hitbox metadata, flipbooks, and secondary chains |
+| 2D Animation | [2d-animation.md](2d-animation.md) | Realtime, 2D | `2d-rendering`, `pixel-art`, `game-feel`, `motion` | Frame-by-frame cel craft, rotoscoped and digitized sources, cutout/mesh puppet rigs, directional sheets, hitbox metadata, flipbooks, and secondary chains |
 
 ### 3D Pipeline
 
@@ -26,7 +32,7 @@ Real-time staging, 2D sprite/vector pipelines, 3D PBR/stylized rendering, GPU co
 | :--- | :--- | :--- | :--- | :--- |
 | Character Animation | [character-animation.md](character-animation.md) | Realtime, 3D | `3d-asset-pipeline`, `melee-combat`, `game-feel`, `motion` | 3D skeletal rigging, FACS/visemes, mocap cleanup, blend trees, motion matching, IK, foot-skate suppression, and ragdolls |
 | 3D Asset Pipeline | [3d-asset-pipeline.md](3d-asset-pipeline.md) | 3D | `pbr-materials`, `character-animation`, `concept-art`, `realtime-rendering` | Mesh topology, UV packing, trim sheets, cage baking, LOD chains, impostors, collision hulls, and glTF/OpenUSD |
-| Stylized Rendering | [stylized-rendering.md](stylized-rendering.md) | Realtime, 3D | `art-direction`, `pbr-materials`, `light-transport`, `design-styles` | Cel/toon bands, custom normals, hull/edge outlines, hatching, halftone, painterly/retro/voxel aesthetics, and stylized foliage |
+| Stylized Rendering | [stylized-rendering.md](stylized-rendering.md) | Realtime, 3D | `game-art-styles`, `style-traits`, `art-direction`, `pbr-materials`, `light-transport`, `design-styles` | Cel/toon bands, custom normals, hull/edge outlines, hatching, halftone, painterly/retro/voxel aesthetics, and stylized foliage |
 | Real-Time Rendering | [realtime-rendering.md](realtime-rendering.md) | Realtime, 3D | `gpu-programming`, `graphics-scalability`, `light-transport`, `pbr-materials`, `game-architecture`, `runtime-performance` | Frame budgets, forward/deferred/visibility pipelines, frame graphs, culling, meshlets, post-processing, and TAA |
 | Light Transport | [light-transport.md](light-transport.md) | Realtime, 3D | `realtime-rendering`, `gpu-programming`, `pbr-materials`, `color-science`, `horror-mechanics` | Path tracing, hardware ray tracing, radiometry, global illumination, shadow maps, AO, reflections, and volumetric media |
 | PBR Materials | [pbr-materials.md](pbr-materials.md) | Realtime, 3D | `light-transport`, `3d-asset-pipeline`, `stylized-rendering`, `color-science` | Microfacet BRDFs, energy conservation, metallic/roughness workflows, OpenPBR/MaterialX, subsurface, weathering, and water |
@@ -47,6 +53,7 @@ Real-time staging, 2D sprite/vector pipelines, 3D PBR/stylized rendering, GPU co
 | :--- | :--- | :--- |
 | 2D Illustrated Vector Visuals | `game-cameras`, `2d-rendering`, `2d-animation`, `game-vfx`, `image-processing` | Illustrated, cel-animated, or vector 2D games and interactive canvases |
 | 2.5D Sprite-in-3D Diorama | `game-cameras`, `2d-rendering`, `pixel-art`, `2d-animation`, `stylized-rendering`, `game-vfx` | Hybrid 2D pixel sprites lit and staged inside stylized 3D diorama worlds |
+| Period-Faithful Retro Look | `hardware-era-looks`, `game-cameras`, `pixel-art`, `2d-rendering`, `tilemaps`, `2d-animation`, `stylized-rendering` | Rebuilding the look of one named hardware era, strictly or loosely, from its visible limits |
 | 3D Photoreal PBR Pipeline | `game-cameras`, `realtime-rendering`, `light-transport`, `pbr-materials`, `3d-asset-pipeline`, `character-animation`, `color-science` | Physically based 3D lookdev, lighting, materials, and real-time frame-budget engineering |
 | Custom GPU Pipeline | `gpu-programming`, `realtime-rendering`, `light-transport`, `pbr-materials`, `game-math`, `game-tooling` | Zero-engine or custom browser/native GPU shader pipelines, compute passes, sparse voxels, physically based lighting, and headless GPU verification |
 | AAA Graphics Settings | `graphics-scalability`, `realtime-rendering`, `color-science`, `game-tooling`, `runtime-performance`, `game-ui` | Designing PC/console graphics menus, VRAM meters, hardware auto-detection, neural upscaling/frame generation, HDR calibration, and built-in benchmarks |

@@ -19,6 +19,26 @@
 - Resolution-independent vector and SDF iconography
 - Sub-pixel UI sharpness and crisp stroke contrast
 
+## Screen Layout Archetypes
+
+- Arcade score line (one or two rows of plain capitals and spare lives on the ground of the game itself)
+- Plain status panel (a solid strip that is only read; the place ends at its edge)
+- Status bar with a reacting face (health and ammunition beside a portrait that shows damage)
+- Ornate framed viewport (the place is a small window in a larger stone, wood, or metal board of buttons)
+- Cockpit frame (window struts and instruments of a vehicle surround the view)
+- Command bar with minimap (a thick fixed frame with unit facts and order buttons)
+- Toolbar with movable tool windows (small picture buttons open closable windows while the world behind keeps moving)
+- Parts tray (small pictures at the edge are dragged into the world and become the real object)
+- Verb panel (listed actions and carried things below the scene form a sentence)
+- Command-list screen (still picture, word list, and text field in fixed compartments)
+- Framed window menus (plain bordered boxes of words opening one from another)
+- Standing dialogue portraits (a waist-up person by a text box; only the face or pose changes)
+- Full-page text over the picture (whole paragraphs cover the darkened scene)
+- Poster-like menus (every screen composed with slanted type, few loud colors, and posed figures)
+- Note highway vs. scattered beat targets (lanes running to one line vs. closing rings anywhere)
+- Detective vision (the place turns dull while people and clues glow, often through walls)
+- Size-packed vs. one-slot-per-thing bags (a rifle fills a long row vs. every thing takes one square)
+
 ## Navigation, Input Parity, and Menu Controls
 
 - Spatial D-pad / directional focus-graph navigation

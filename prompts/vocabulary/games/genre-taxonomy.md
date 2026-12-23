@@ -1,0 +1,88 @@
+# Genre Taxonomy
+
+## Action, Platforming, and Fighting
+
+- Action-adventure (a long journey joining fights, puzzles, searching, and story; hands decide, not numbers)
+- Non-combat adventure (move a hero through talk, looking, and small tasks; nobody is fought)
+- Platform game vs. cinematic platformer (quick exact jumps vs. slow, heavy, lifelike ones with film-like staging)
+- Metroidvania / search action (one connected map that opens as the hero gains abilities)
+- Endless runner (the way never ends and drives the hero on; the player only jumps, dodges, or turns)
+- Maze game (run through a maze, collect things, and be hunted)
+- Fighting game vs. platform fighter (empty the life bar of one equal opponent vs. push others off a stage)
+- Beat 'em up / brawler (walk a band of street and strike down many weak enemies)
+- Character action game (one strong hero, close combat, long chains of blows meant to look good)
+- Soulslike (careful hard fights, gains dropped at death, safe resting points)
+- Stealth game (not being seen is the main task)
+- Immersive sim (one place whose rules always hold, with many ways to solve each task)
+- Rhythm game (press, dance, or play in time with music)
+- Sports game (a real or invented sport with its rules)
+
+## Shooting
+
+- Shoot 'em up / shmup (one craft shoots and dodges waves of enemies without pause on a flat field)
+- Bullet hell / danmaku (find the gaps in dense patterns of slow shots)
+- Run and gun (on foot and always moving, shooting at many enemies)
+- Twin-stick shooter (one stick moves, the other aims in any direction)
+- Rail shooter (the game moves the view along a path; the player aims and dodges)
+- Shooting gallery vs. light-gun shooter (aim at crossing targets from one spot vs. any aiming with a gun-shaped device)
+- First-person vs. third-person shooter (walking freely behind the hero's eyes vs. the whole hero in the picture)
+- Retro shooter (new first-person shooter with 1990s speed, many weapons, and no hiding)
+- Tactical shooter (one or few hits kill, so planning and quiet movement count)
+- Hero shooter (teams of named characters who each have their own powers)
+- Battle royale vs. extraction shooter (be the last in a shrinking area vs. get out alive with what you found)
+- Combat flight shooter (free flight and shooting in every direction with easy, unreal physics)
+- Bullet heaven / survivors-like (the hero only walks; weapons fire by themselves at huge crowds)
+
+## Role-Playing and Repeated Attempts
+
+- Role-playing game (characters grow by numbers and choices; use it only if no narrower word fits)
+- Japanese-style RPG / JRPG (set heroes and story, often turn-based party fights; not a look, not a studio address)
+- Western-style RPG / CRPG (a hero of the player's own making; tasks solvable in several ways)
+- Action RPG (growth by numbers, fights in real time)
+- Tactical RPG vs. turn-based tactics (named characters who grow vs. soldiers who can be replaced)
+- Dungeon crawler (exploring a maze of traps and monsters is nearly the whole game)
+- Monster-taming game (win creatures over, raise them, and let them fight or work)
+- Online RPG / MMORPG (very many people share one lasting world and grow their characters)
+- Roguelike vs. roguelite (a newly mixed world that death ends, strictly turn-based on a grid vs. the looser form)
+- Deck-building roguelike (short attempts in which a set of cards is built up and tested)
+- Digital collectible card game (collect cards, build a deck, and play it against others)
+
+## Strategy, Building, and Simulation
+
+- Real-time strategy vs. real-time tactics (gather, build, and fight at once vs. command given troops)
+- Turn-based strategy (lead many units or a land, one side after the other)
+- 4X vs. grand strategy (grow an empire from one town or star vs. lead a state through politics and trade)
+- Computer war game (exact military planning after history or doctrine)
+- Artillery game (take turns choosing angle and power for one arcing shot)
+- MOBA (two teams of single heroes push along lanes to the enemy base)
+- Tower defense (place defenders along a path to stop waves)
+- Auto battler (buy and place units; the fight runs by itself)
+- City builder vs. colony simulation (people are a crowd vs. each settler has a name, needs, and a will)
+- Management game / tycoon (run a firm, park, or team by money and staff)
+- Factory automation game (chain machines and belts until goods flow without hands)
+- God game (lead a people indirectly with the powers of a god, without single orders)
+- Survival game (stay alive by hunger, night, tools, and shelter in a hostile land)
+- Sandbox game (make and try things out freely, without a fixed aim)
+- Life simulation (everyday life of persons: home, friends, needs, taste)
+- Farm life game (grow crops, know the neighbors, follow the seasons)
+- Virtual pet (feed, clean, and play with a creature so that it lives and grows)
+- Arcade racer vs. racing simulation (slide and boost vs. real grip, setup, and brake points)
+- Kart racer (small cars on silly tracks, throwing things at others)
+- Vehicle simulation (operate a real or believable machine as truly as possible)
+
+## Story, Puzzle, and Social Play
+
+- Point-and-click adventure (pick things, places, or commands without quick hands; combine objects, solve puzzles)
+- Text adventure vs. digital gamebook (typed answers vs. choosing the next step from given sentences)
+- Visual novel vs. dating simulation (long reading with portraits and few choices vs. planning days to win a heart)
+- Interactive film (a mostly watched story with choices or button presses at set moments)
+- Walking simulator (go through a place and learn its story, with almost no tasks)
+- Horror game vs. survival horror (any play built to frighten vs. a weak hero with scarce supplies)
+- Puzzle game vs. tile-matching game (solved once by thinking vs. equal pieces brought together again and again)
+- Hidden object game (find listed things in a crowded picture)
+- Incremental game / idle game (numbers grow, also without the player, who chooses what to buy)
+- Photography game (taking good pictures is the task, and they are judged)
+- Party game (easy, short contests for a group)
+- Social deduction game (a group works together while some secretly work against it)
+- Social world (very many real people talk, dress up, and visit; nobody has to win)
+- Exercise vs. location game (body movement is the control vs. the player's real position is)

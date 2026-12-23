@@ -15,6 +15,23 @@
 - Dolly zoom (focal-length vs. distance compensation)
 - Parallax depth layers and depth-ratio scroll speeds
 
+## Named Game Views
+
+- Straight top-down view (only roofs, heads, and shoulders; nothing shows its front)
+- Tilted top-down view (roofs and fronts both show, walls run level with the screen, far things keep their size)
+- High-angle perspective view (ground like a board from above; far things shrink, upright edges lean together)
+- Flat side view (profile figures on a line of ground; no second side of a box can be seen)
+- Side view in a 3D place (play stays left, right, up, and down while boxes show depth)
+- Belt-scroll view (tilted side view of a wide walkable band; higher on the band means farther away)
+- Stage view (one composed scene like a theater set; figures shrink as they walk to the back)
+- Cutaway view (outer wall, roof, or earth removed, so several rooms show at once)
+- Map view (a sign stands for a whole town, army, or land; nothing is to scale)
+- Table view vs. flat page (pieces with thickness and shadow on a tabletop vs. signs on a sheet without ground)
+- Curved-world view (the ground falls away like a rolling log, so roofs rise over a near horizon)
+- Distant tiny-hero view (the hero is under a tenth of the picture height; the place leads)
+- Bug's-eye view (everyday things tower like houses over a small hero)
+- Isometric, three-quarter, and 2.5D as loose labels (ask whether two walls turn, fronts show, or far things shrink)
+
 ## Camera Rigs and Viewpoint Archetypes
 
 - First-person view (FPV) rig and viewmodel separation
@@ -39,6 +56,11 @@
 - Platform-snap vertical grounding (filtering micro-jumps)
 - Look-ahead lead bias (facing and velocity offsets)
 - Room-snap camera bounds and screen-to-screen scroll transitions
+- Single fixed screen vs. flip-screen (nothing lies beyond the edge vs. the edge jumps to the next still picture)
+- Forced scrolling (the picture slides by itself and the player must keep up)
+- Wraparound screen (whatever leaves at one edge comes in at the opposite one)
+- Grid-step first-person movement (the view jumps one square or a quarter turn at a time)
+- Picture-by-picture travel vs. panorama nodes (still views that replace each other vs. turning inside one round picture)
 - Camera confinement volumes and hard boundary clamping
 - Dynamic zoom-to-fit and speed-scaled framing distance
 - Multi-target group framing and bounding-box centroid tracking

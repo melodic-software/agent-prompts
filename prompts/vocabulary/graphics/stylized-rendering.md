@@ -23,6 +23,7 @@
 - Material-ID and UV-seam crease mask outline injection
 - Distance-compensated screen-space stroke width scaling
 - Jump-Flood Algorithm (JFA) screen-space silhouette outlines
+- See-through wireframe vs. hidden-line edges (every edge shows vs. near solids cover the lines behind them)
 - Tonal Art Maps (TAMs) for mip-stable real-time cross-hatching
 - Object-space and triplanar procedural pen-and-ink hatching
 - Halftone / Ben-Day dot screening driven by luminance bands
@@ -42,6 +43,7 @@
 - Low-resolution render-target downscaling with crisp upsampling
 - Voxel chunk greedy meshing (merged coplanar face reduction)
 - Per-vertex voxel ambient occlusion (corner-neighbor darkening)
+- Point-cloud scenes (thousands of single bright dots form the thing, with nothing between them)
 - Smooth voxel isosurface extraction (Marching Cubes / Dual Contouring)
 - Stop-motion stepped animation cadence (on-twos / on-threes 3D playback)
 - Tilt-shift miniature diorama depth-of-field framing

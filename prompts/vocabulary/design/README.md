@@ -1,6 +1,6 @@
 # Visual Design
 
-Visual direction, concept ideation, layout geometry, aesthetic craft, typography, iconography, color systems, motion choreography, design tokens, data visualization, and deterministic visual QA.
+Visual direction, game art styles, production design, concept ideation, layout geometry, aesthetic craft, typography, iconography, color systems, motion choreography, design tokens, data visualization, and deterministic visual QA.
 
 ## Vocabulary Index
 
@@ -8,8 +8,12 @@ Visual direction, concept ideation, layout geometry, aesthetic craft, typography
 
 | Title | File | Scope | Related | When to Load |
 | :--- | :--- | :--- | :--- | :--- |
-| Art Direction | [art-direction.md](art-direction.md) | Universal, 2D, 3D, Media | `concept-art`, `design-styles`, `color-design`, `stylized-rendering` | Visual pillars, shape language, detail hierarchy, value keys, color scripting, lighting mood, and brand identity |
-| Concept Art | [concept-art.md](concept-art.md) | 2D, 3D, Media | `art-direction`, `storyboarding`, `3d-asset-pipeline`, `generative-media` | Silhouette thumbnails, turnaround sheets, callouts, environment perspective staging, photobashing, and paintovers |
+| Art Direction | [art-direction.md](art-direction.md) | Universal, 2D, 3D, Media | `concept-art`, `game-art-styles`, `production-design`, `design-styles`, `color-design`, `stylized-rendering` | Visual pillars, shape language, detail hierarchy, value keys, color scripting, lighting mood, and brand identity |
+| Concept Art | [concept-art.md](concept-art.md) | 2D, 3D, Media | `art-direction`, `production-design`, `storyboarding`, `3d-asset-pipeline`, `generative-media` | Silhouette thumbnails, turnaround sheets, callouts, environment perspective staging, photobashing, and paintovers |
+| Game Art Styles | [game-art-styles.md](game-art-styles.md) | Realtime, 2D, 3D | `style-traits`, `imitated-media`, `production-design`, `hardware-era-looks`, `game-cameras`, `genre-taxonomy`, `stylized-rendering` | Naming a whole game look: drawn, painted, stylized 3D, chosen pixel looks, kinds of realism, and ambiguous words to resolve first |
+| Style Traits | [style-traits.md](style-traits.md) | 2D, 3D, Media | `game-art-styles`, `imitated-media`, `stylized-rendering`, `pixel-art`, `color-design` | Describing a picture by separate choices: figure shape, line, shading, surface, light, and color |
+| Imitated Media | [imitated-media.md](imitated-media.md) | 2D, 3D, Media | `game-art-styles`, `style-traits`, `design-styles`, `stylized-rendering` | What a picture pretends to be: drawing, print, paint, film, tape, screens, clay, paper, cloth, and toys |
+| Production Design | [production-design.md](production-design.md) | 2D, 3D, Media | `art-direction`, `concept-art`, `narrative-design`, `game-art-styles` | Period, region, imagined future, costume, and stage sources for buildings, clothes, and signs, plus settings without a fixed look |
 
 ### Visual Foundations
 
@@ -17,7 +21,7 @@ Visual direction, concept ideation, layout geometry, aesthetic craft, typography
 | :--- | :--- | :--- | :--- | :--- |
 | Visual Hierarchy | [visual-hierarchy.md](visual-hierarchy.md) | Universal, 2D | `layout`, `typography`, `color-design`, `art-direction` | Focal contrast, Gestalt grouping, visual weight, scanning patterns, and figure-ground separation |
 | Layout | [layout.md](layout.md) | Web, 2D | `visual-hierarchy`, `typography`, `design-systems`, `information-architecture` | Grids, spatial rhythm, alignment, responsive breakpoints, viewport sizing, container ergonomics, and density |
-| Design Styles | [design-styles.md](design-styles.md) | Web, 2D | `art-direction`, `color-design`, `typography`, `stylized-rendering` | Aesthetic directions, style tiles, surface materiality, elevation, grain, and visual tone |
+| Design Styles | [design-styles.md](design-styles.md) | Web, 2D | `art-direction`, `color-design`, `typography`, `imitated-media`, `stylized-rendering` | Interface aesthetic directions, style tiles, surface materiality, elevation, grain, and visual tone |
 | Typography | [typography.md](typography.md) | Universal, Web | `visual-hierarchy`, `layout`, `iconography`, `internationalization` | Type scales, measure, rhythm, legibility, font pairing, optical sizing, and cross-script polish |
 | Color Design | [color-design.md](color-design.md) | Universal, Web | `color-science`, `art-direction`, `accessibility`, `design-systems` | UI color harmony, semantic palettes, gamut mapping, APCA/WCAG contrast, theming, and light/dark polarity |
 | Motion | [motion.md](motion.md) | Web, Realtime | `interaction`, `ui-states`, `accessibility`, `game-feel` | Choreography staging, physics-based easing, spatial continuity, micro-interactions, and reduced motion |
