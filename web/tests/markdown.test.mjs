@@ -25,6 +25,8 @@ describe("markdown heading anchors and cross-doc links", () => {
     assert.equal(slugifyHeading("Usage and Framing"), "usage-and-framing");
     assert.equal(slugifyHeading("1. Give every agent a name"), "1-give-every-agent-a-name");
     assert.equal(slugifyHeading("`DELIVERY_MODE` & **Options**"), "deliverymode--options");
+    assert.equal(slugifyHeading("Keep &amp;lt; as written"), "keep-lt-as-written");
+    assert.equal(slugifyHeading("Drop &lt;b&gt;tags&lt;/b&gt; and 1 &lt; 2"), "drop-tags-and-1--2");
 
     const md = [
       "# Overview",
