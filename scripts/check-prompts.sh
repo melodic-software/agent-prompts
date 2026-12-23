@@ -61,7 +61,7 @@ Usage: check-prompts.sh [prompts-dir] [--prompts-dir <path>] [--adapters-dir <pa
 
 Checks operating prompts (${DEFAULT_PROMPTS_DIR}/) and optional sibling ${ADAPTERS_DIRNAME}/, ${STARTERS_DIRNAME}/, ${TASKS_DIRNAME}/, ${GUIDES_DIRNAME}/:
   1. Markdown, backticked .md, and raw ${RAW_REPO_BASE_URL}/... pointers resolve (unresolved = 0).
-  2. Core spokes link in 1 hop from ${ROOT_FILENAME} (orphans = 0, chains = 0); ${VOCAB_DIRNAME}/ is a picklist exempt from the ${ROOT_FILENAME} link, with controlled 3-hop ${VOCAB_DIRNAME}/${CATALOG_FILENAME} -> ${VOCAB_DIRNAME}/<domain>/${CATALOG_FILENAME} -> atomic ${VOCAB_DIRNAME}/<domain>/<slug>.md + Presets.
+  2. Core spokes link in 1 hop from ${ROOT_FILENAME} (orphans = 0, chains = 0); ${VOCAB_DIRNAME}/ permits at most 1 concise ${ROOT_FILENAME} pointer to ${VOCAB_DIRNAME}/${CATALOG_FILENAME} (never deeper ${VOCAB_DIRNAME}/ targets), with controlled 3-hop ${VOCAB_DIRNAME}/${CATALOG_FILENAME} -> ${VOCAB_DIRNAME}/<domain>/${CATALOG_FILENAME} -> atomic ${VOCAB_DIRNAME}/<domain>/<slug>.md + Presets.
   3. Adapters use registered slugs, chains = 0, catalog entry in ${ADAPTERS_DIRNAME}/${CATALOG_FILENAME}, and ${ADAPTER_LOAD_TOKEN} in ${ROOT_FILENAME}.
   4. Starters are cataloged in ${STARTERS_DIRNAME}/${CATALOG_FILENAME}, sync ${SELF_CONTAINED_FILENAME}, and keep ${STANDALONE_UNIVERSAL_FILENAME} leak-free with every ${ROOT_FILENAME} Ask First stop.
   5. Task slices follow allowed files, catalog/Category/Slot sets, README<->${TASK_PROMPT_FILENAME} param parity, the merge gate on end-to-end defaults, and ${TASK_HARNESSES_DIRNAME}/ isolation; ${GUIDES_DIRNAME}/ catalog stays linked and exempt from agent prose checks.
@@ -439,10 +439,32 @@ run_vocabulary_validator() {
   if ((v_failures > 0)); then failures=$((failures + v_failures)); elif ((rc != 0)); then failures=$((failures + 1)); fi
 }
 
+validate_root_vocabulary_links() {
+  local ln target vocab_root vocab_readme vocab_readme_links=0
+  normalize_path_var "$PROMPTS_DIR/$VOCAB_DIRNAME"
+  vocab_root="$REPLY"
+  vocab_readme="$vocab_root/$CATALOG_FILENAME"
+  [[ -n "${MD_LINKS_CACHE[$ROOT_FILE]:-}" ]] || return 0
+  while IFS=$'\t' read -r ln target; do
+    [[ -z "${target:-}" ]] && continue
+    normalize_path_var "$PROMPTS_DIR/$target"
+    [[ "$REPLY" == "$vocab_root/"* ]] || continue
+    if [[ "$REPLY" == "$vocab_readme" ]]; then
+      vocab_readme_links=$((vocab_readme_links + 1))
+      if ((vocab_readme_links > 1)); then
+        fail "$ROOT_FILE:$ln links ${VOCAB_DIRNAME}/${CATALOG_FILENAME} more than once (at most 1 concise Read When row permitted)"
+      fi
+    else
+      fail_chain "$ROOT_FILE:$ln may only link ${VOCAB_DIRNAME}/${CATALOG_FILENAME} (not deeper vocabulary targets): $target"
+    fi
+  done <<<"${MD_LINKS_CACHE[$ROOT_FILE]}"
+}
+
 validate_core_hub_and_spoke() {
   local f rel
   local -A root_targets=()
   collect_linked_targets "$ROOT_FILE" "$PROMPTS_DIR" root_targets
+  validate_root_vocabulary_links
   if [[ -d "$PROMPTS_DIR/$VOCAB_DIRNAME" ]]; then run_vocabulary_validator; fi
   for f in "${PROMPTS_MD[@]}"; do
     rel="${f#"$PROMPTS_DIR"/}"

@@ -66,6 +66,7 @@
 | Writing a handoff, a batch audit report, or commands for the user to run | [references/communication-and-handoff.md](references/communication-and-handoff.md) | Report and handoff formats |
 | Writing, evaluating, or pruning agent instruction files | [references/prompt-maintenance.md](references/prompt-maintenance.md) | Budgets, wording, and pruning rules |
 | Building, tuning, or auditing agent harnesses, tool surfaces, or runtime budgets | [references/harness-design.md](references/harness-design.md) | Gates, tools, sub-agents, limits |
+| Establishing domain terminology or bounded-context semantic precision | [vocabulary/README.md](vocabulary/README.md) | Domain term indexes, flows, and presets |
 | Running an interactive requirements interview or read-only plan | [workflows/requirements-interview.md](workflows/requirements-interview.md) | Question rounds and plan contract |
 | A failure that survived a first fix, a flaky test, or a stalled retry loop | [workflows/debug-and-recover.md](workflows/debug-and-recover.md) | Reproduction, isolation, flake checks |
 | Reviewing a diff or pull request adversarially or running a closed-set audit | [workflows/review-and-audit.md](workflows/review-and-audit.md) | Defect-only review steps |
