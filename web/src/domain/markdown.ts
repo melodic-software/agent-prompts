@@ -178,7 +178,7 @@ export function splitTableRow(row: string): string[] {
 }
 
 const TABLE_DIVIDER_RE = /^\s*\|?\s*:?-{3,}:?\s*(\|\s*:?-{3,}:?\s*)+\|?\s*$/;
-const HORIZONTAL_RULE_RE = /^(\s*[-*_]\s*){3,}$/;
+const HORIZONTAL_RULE_RE = /^\s*(?:[-*_]\s*){3,}$/;
 const BULLET_RE = /^\s*[-*]\s+/;
 const ORDERED_RE = /^\s*\d+\.\s+/;
 

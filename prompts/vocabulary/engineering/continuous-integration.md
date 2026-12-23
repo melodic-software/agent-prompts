@@ -24,6 +24,7 @@
 - Continuous Integration (CI)
 - Tiered verification pipelines (PR vs. main vs. nightly)
 - Seconds-scale pre-commit and pre-push hook budgets
+- Preflight checks (fast local contract and gate verification before push)
 - Parallel test sharding and fan-out execution
 - Build-matrix pruning and path-filtered workflow triggers
 - Declarative pipeline-as-code

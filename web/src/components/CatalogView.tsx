@@ -23,7 +23,7 @@ interface CatalogViewProps {
   readonly onPageChange: (page: number) => void;
   readonly onOpenPrompt: (slug: string) => void;
   readonly onTogglePin: (slug: string) => void;
-  readonly onQuickCopy: (item: PromptItem) => Promise<void>;
+  readonly onQuickCopy: (item: PromptItem, onCopied: () => void) => void;
   readonly onNewLocalPrompt: () => void;
   readonly onClearFilters: () => void;
 }
@@ -162,7 +162,7 @@ export function CatalogView(props: CatalogViewProps) {
   const paged = paginateItems(filtered, page, pageSize);
 
   function handleQuickCopy(item: PromptItem) {
-    void onQuickCopy(item).then(() => {
+    onQuickCopy(item, () => {
       setCopiedSlug(item.slug);
       if (timerRef.current !== null) window.clearTimeout(timerRef.current);
       timerRef.current = window.setTimeout(() => setCopiedSlug(null), 1500);

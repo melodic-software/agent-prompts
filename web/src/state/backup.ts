@@ -58,7 +58,7 @@ export function makeLocalId(prefix: string, title: string, fallback: string): st
     .toLowerCase()
     .replace(/[^a-z0-9]+/g, "-")
     .replace(/(^-|-$)/g, "");
-  return `${prefix}-${baseSlug || fallback}-${Date.now() % 1000}`;
+  return `${prefix}-${baseSlug || fallback}-${Date.now()}`;
 }
 
 export function buildLocalPromptItem(payload: {

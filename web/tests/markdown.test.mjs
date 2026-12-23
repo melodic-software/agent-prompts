@@ -27,6 +27,7 @@ describe("markdown heading anchors and cross-doc links", () => {
     assert.equal(slugifyHeading("`DELIVERY_MODE` & **Options**"), "deliverymode--options");
     assert.equal(slugifyHeading("Keep &amp;lt; as written"), "keep-lt-as-written");
     assert.equal(slugifyHeading("Drop &lt;b&gt;tags&lt;/b&gt; and 1 &lt; 2"), "drop-tags-and-1--2");
+    assert.match(renderDoc("## Escape &lt;b&gt; tags"), /<h2 id="escape-ltbgt-tags">/);
 
     const md = [
       "# Overview",
@@ -120,6 +121,13 @@ describe("markdown heading anchors and cross-doc links", () => {
     const html = renderDoc("See [Presets](vocabulary/README.md#presets).", "prompts/ROOT.md");
     assert.match(html, /data-open-doc="vocabulary:__index__"/);
     assert.match(html, /data-open-hash="presets"/);
+  });
+
+  test("renders spaced rules and long dash runs that end in text without delay", () => {
+    assert.equal(renderDoc(" - * _ \n\n--"), "<hr />\n<p>--</p>");
+    const start = performance.now();
+    assert.match(renderDoc(`${"- ".repeat(26)}x`), /^<ul><li>(- )+x<\/li><\/ul>$/);
+    assert.ok(performance.now() - start < 1000);
   });
 
   test("renders spaced fence info strings without looping and handles bare heading markers", () => {
