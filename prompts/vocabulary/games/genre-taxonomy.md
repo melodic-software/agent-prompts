@@ -53,7 +53,7 @@
 
 - Real-time strategy vs. real-time tactics (gather, build, and fight at once vs. command given troops)
 - Turn-based strategy (lead many units or a land, one side after the other)
-- 4X vs. grand strategy (explore, expand, exploit, and exterminate from a small, roughly equal start vs. steer a given state from an unequal one)
+- 4X vs. grand strategy (explore, expand, exploit, and exterminate from a small start vs. steer an existing state or ruler on a large map)
 - Computer wargame (simulates a military conflict at the tactical, operational, or strategic level, often a historical one)
 - Artillery game (take turns choosing angle and power for one arcing shot)
 - MOBA / multiplayer online battle arena (two teams of single heroes push along lanes to the enemy base)
@@ -69,7 +69,7 @@
 - Farm life sim / farming sim (grow crops, know the neighbors, follow the seasons; not the realistic simulation of farm machines)
 - Virtual pet (feed, clean, and play with a creature so that it lives and grows)
 - Arcade racer vs. racing simulation (slide and boost vs. real grip, setup, and brake points)
-- Kart racer (small cars on silly tracks, throwing things at others)
+- Kart racer (race tiny go-karts while throwing power-ups at opponents)
 - Vehicle simulation (operate a real or believable machine as truly as possible)
 
 ## Story, Puzzle, and Social Play

@@ -30,7 +30,7 @@
 - Toolbar with movable tool windows (small picture buttons open closable windows while the world behind keeps moving)
 - Icons of placeable things at the screen edge (drag one into the scene and it becomes the real object)
 - Verb-object interface (choose a listed action, then a thing in the scene or inventory, to build a command)
-- Command selection menu (still picture, text field, and a fixed list of commands instead of typing)
+- Verb selection menu (choose from a fixed list of commands instead of typing them, as in many Japanese adventure games)
 - Windowed command menus (plain bordered boxes of words that open one from another, common in console role-playing games)
 - Character sprites in dialogue scenes (a drawn figure stands over the background and changes face or pose as the talk goes on)
 - NVL style vs. ADV style (many lines of text cover the whole screen vs. one line at a time in a box at the bottom)

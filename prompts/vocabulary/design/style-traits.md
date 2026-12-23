@@ -69,7 +69,7 @@
 ## Color
 
 - Vivid vs. natural colors (purer and stronger than in life vs. as strong as in a photograph of the place)
-- Muted vs. drained (desaturated) colors (every hue can still be named vs. everything runs into gray and brown)
+- Muted vs. drained colors (both low in saturation: every hue can still be named vs. everything runs into gray and brown)
 - Pastel colors (pale, light, softly saturated hues, as if mixed with much white: pink, mint, light blue, cream)
 - Clashing colors (neighbors that hurt side by side on purpose)
 - Limited palette (the whole picture keeps to a few chosen colors, which repeat everywhere and hold it together)
