@@ -119,7 +119,7 @@ function appendCompactTaskSources(lines: string[], ctx: AssemblyContext, base: s
     lines.push(`- Harness overlay: ${base}/tasks/${item.slug}/harnesses/${effective.harness}.md`);
   } else if (effective.harness === "auto" && availableOverlays.length > 0) {
     lines.push(
-      `- Task harness overlay (auto-detect): if running in [${availableOverlays.join(", ")}], also fetch ${base}/tasks/${item.slug}/harnesses/<runtime-slug>.md`,
+      `- Task harness overlay (auto-detect): if running in [${availableOverlays.join(", ")}], also fetch \`${base}/tasks/${item.slug}/harnesses/<runtime-slug>.md\``,
     );
   }
   for (const ref of item.references) lines.push(`- Reference: ${base}/${ref.path}`);
@@ -128,7 +128,7 @@ function appendCompactTaskSources(lines: string[], ctx: AssemblyContext, base: s
 function appendCompactSources(lines: string[], ctx: AssemblyContext, base: string): void {
   const { effective, adapterObj } = ctx;
   if (effective.wrapperOn) {
-    lines.push(`- Rules: ${base}/prompts/ROOT.md`, `- Prompts base: ${base}/prompts`);
+    lines.push(`- Rules: ${base}/prompts/ROOT.md`, `- Prompts base: \`${base}/prompts\``);
     for (const ruleDoc of ctx.stageRuleDocs) {
       lines.push(`- Stage module: ${base}/${ruleDoc.path}`);
     }

@@ -10,7 +10,7 @@ Paste into any web- or shell-capable agent (or open [prompt.md](prompt.md) and c
 Fetch and follow verbatim (complete raw text, no summarization or filtering):
 
 - Task: https://raw.githubusercontent.com/melodic-software/agent-prompts/main/tasks/ablate-agent-text/prompt.md
-- Optional harness overlay: https://raw.githubusercontent.com/melodic-software/agent-prompts/main/tasks/ablate-agent-text/harnesses/<harness-slug>.md
+- Optional harness overlay: `https://raw.githubusercontent.com/melodic-software/agent-prompts/main/tasks/ablate-agent-text/harnesses/<harness-slug>.md`
 ```
 
 ## Attribution

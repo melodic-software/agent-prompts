@@ -1,0 +1,17 @@
+name: Maintenance Check Links Online
+
+on:
+  schedule:
+    - cron: "17 11 * * 3"
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  check-links:
+    name: Check Links
+    permissions:
+      contents: read
+    uses: melodic-software/ci-workflows/.github/workflows/check-links-online.yml@main
+    with:
+      runner: ubuntu-24.04
