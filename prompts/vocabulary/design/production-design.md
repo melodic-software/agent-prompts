@@ -35,6 +35,8 @@
 - Stage sets (flat scenery with visible supports, one open side, curtain, lamps from above)
 - Surrealist scenery (familiar things at the wrong size, place, or company, and nobody explains it)
 - Impossible architecture (stairs and halls that work in the picture but contradict each other as buildings)
+- Liminal space (corridors, pools, or halls made for crowds, but empty)
+- Invented writing / constructed script (signs and books in a made-up script: few regular letters that return, set in lines, not random scribble)
 - Style patchwork (each part borrows another way of drawing; the change itself is the idea)
 
 ## Story Settings Without a Fixed Look
@@ -50,4 +52,3 @@
 - Dreamland (a made-up land following no rules of nature or history, taken for granted)
 - Everyday present (ordinary streets, homes, and people of the years in which the game was made)
 - Real past (a true place and time already over when the game was made; name both)
-- Liminal space (corridors, pools, or halls made for crowds, but empty)

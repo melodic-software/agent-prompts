@@ -30,7 +30,7 @@
 - Curved-world view (the ground falls away like a rolling log, so roofs rise over a near horizon)
 - Distant tiny-hero view (the hero is under a tenth of the picture height; the place leads)
 - Bug's-eye view (everyday things tower like houses over a small hero)
-- Isometric, three-quarter, and 2.5D as loose labels (ask whether two walls turn, fronts show, or far things shrink)
+- Isometric, top-down, three-quarter, and 2.5D as loose labels (ask whether two walls turn, fronts show, or far things shrink)
 
 ## Camera Rigs and Viewpoint Archetypes
 

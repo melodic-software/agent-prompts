@@ -14,7 +14,7 @@
 
 - Line-colored early console (wide blocks, rainbow stripes in sky and figures, mirrored left and right ground)
 - Attribute-clash home computer (two colors per 8x8 cell; color jumps in square fields, action often one hue on black)
-- Double-wide-pixel home computer (dots twice as wide as high in 16 dull browns, grays, and pale blues)
+- Double-wide-pixel home computer (dots twice as wide as high; 16 fixed, rather dull colors, among them browns, grays, and pale blues)
 - Artifact-color home computer (violet, green, orange, and blue fringes at the edges of white figures)
 - Single-color-sprite machine (each moving figure one flat color; stacked figures leave see-through gaps)
 - Three-color-sprite console (repeated bricks and bushes, color changes only at square patches, flat ground)
@@ -40,11 +40,12 @@
 - Wobbling 32-bit console 3D (trembling corners, bending wall pictures, dot grain, light painted on)
 - Checkerboard 32-bit console 3D (four-cornered pieces, dot holes in place of see-through surfaces)
 - Smeared 64-bit console 3D (tiny pictures stretched and smoothed, soft edges, steady corners, near fog)
-- First graphics-card 3D (smooth, slightly blurry walls, additive glowing shots, strong colored lamps)
+- First graphics-card 3D (smooth, slightly blurry walls, see-through glowing shots and smoke, strong colored lamps)
 - Stair-edged console 3D (many faces, but stairs on slanted edges and crawling fences and wires)
 - Two-screen handheld 3D (few polygons, hard bright little surface pictures, a gap between two pictures)
 - Standalone-headset 3D (light painted in, few moving shadows, plain clean surfaces, small places)
-- Smooth-shaded coarse solids (round inside, but the outline is a chain of short straight edges)
+- Smooth-shaded coarse solids / Gouraud-shaded models (round inside, but the outline is a chain of short straight edges)
+- Later consoles, from about 2001 (few limits the eye can name; describe art style, surface, and light instead)
 
 ## Pictures Made Elsewhere
 
@@ -60,10 +61,10 @@
 - Line-scroll ripple (each screen line shifted differently, so a flat picture waves)
 - Sprite scaling (flat pictures drawn larger as they come nearer, rushing at the player)
 - Affine turning floor (one flat picture rotated and tilted into ground up to the horizon; nothing on it has height)
-- Raster road (curves and hills built from screen lines that each have their own width and offset; banded grass)
+- Raster road / pseudo-3D road (curves and hills built from screen lines that each have their own width and offset; banded grass)
 - Segmented sprite bodies (separate pictures in a row shift against each other without turning)
 - Checkerboard transparency (every second dot left out for shadow, smoke, or water)
-- Fog wall (things appear first as gray shapes; after a few steps there is one flat color)
+- Fog wall / distance fog (things appear first as gray shapes; after a few steps there is one flat color)
 - Pop-in (pieces of land appear all at once at a fixed distance)
 - Distance darkness (walls get darker with distance as if lit by the viewer, corridors ending in black)
 - Grid ray-cast halls (upright walls of one height meeting at right angles)

@@ -36,8 +36,6 @@
 - Full-page text over the picture (whole paragraphs cover the darkened scene)
 - Poster-like menus (every screen composed with slanted type, few loud colors, and posed figures)
 - Note highway vs. scattered beat targets (lanes running to one line vs. closing rings anywhere)
-- Detective vision (the place turns dull while people and clues glow, often through walls)
-- Size-packed vs. one-slot-per-thing bags (a rifle fills a long row vs. every thing takes one square)
 
 ## Navigation, Input Parity, and Menu Controls
 
@@ -55,6 +53,7 @@
 - Quick-compare tooltips and side-by-side stat diffs
 - Nested tooltip pinning and lock-to-inspect drilldown
 - Inventory grids, slot sorting, and filter chips
+- Size-packed vs. one-slot-per-thing bags (a rifle fills a long row vs. every thing takes one square)
 - Loadout presets and one-button equip flows
 - Crafting recipe trees and pinned ingredient trackers
 
@@ -73,6 +72,7 @@
 - World-map fog-of-war, filters, and custom pins
 - Contextual world-ping wheels and squad markers
 - Quest trackers and collapsible objective pins
+- Detective vision (the place turns dull while people and clues glow, often through walls)
 - Loot beams, rarity color-plus-shape signifiers, and pickup tickers
 
 ## Frontend Shell and Session Flows

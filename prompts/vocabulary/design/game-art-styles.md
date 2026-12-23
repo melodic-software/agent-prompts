@@ -5,7 +5,7 @@
 - Cartoon-film look (flat outlined figures before softly painted, unlined scenery; the camera cannot circle them)
 - Rubber-hose look (1930s cartoon: tube limbs without elbows, pie-cut eyes, constant bounce, film scratches)
 - Outlined cartoon look (thick dark contour, strong even colors, little or no shade, no visible pixels)
-- Flat-shape look (clean filled shapes meeting color to color, without outline, shade, or texture)
+- Flat-shape look / flat vector look (clean filled shapes meeting color to color, without outline, shade, or texture)
 - Clear-line look / ligne claire (one thin even line around everything, calm flat colors, no hatching)
 - Dark-ink comic look (swelling brush lines and large solid blacks carry the picture; color stays flat)
 - Black-shape poster look (one flat color per surface, shade as one hard black shape, no drawn line)
@@ -19,7 +19,7 @@
 - Layered-haze look (flat clean shapes stacked by distance, each paler and closer to the sky color)
 - Visible-stroke look (3D scene covered in unblended paint strokes that break up its edges)
 - Hand-painted fantasy look (thick heroes, bent buildings, highlights and wear painted on; the shine never travels)
-- Puppet-film look (clay, cloth, and wire figures in small warm sets; poses jump while the camera glides)
+- Puppet-film look / stop-motion look (clay, cloth, and wire figures in small warm sets; poses jump while the camera glides)
 
 ## Stylized 3D Looks
 
@@ -42,9 +42,9 @@
 - Hi-bit pixel look (hand-set pixels beyond any old console: finer grid, wide screen, more tones; light is drawn)
 - Modern-lit pixel look (flat pixel pictures under computed lamps, fog, and a changing time of day)
 - Pixel-diorama look (flat pixel figures in a small 3D set with real lamps, shadows, and strong blur)
-- One-bit look (exactly two tones on screen; lines, plain shapes, or dot patterns carry everything)
+- One-bit look / 1-bit look (exactly two tones on screen; lines, plain shapes, or dot patterns carry everything)
 - Modern-lit coarse 3D look (few facets and square-pixel surfaces in moving shadows, fog, and glow)
-- Flat figures in a 3D place (card-thin drawn figures turning to face the camera, without diorama light)
+- Flat figures in a 3D place / billboard sprites (card-thin drawn figures turning to face the camera, without diorama light)
 
 ## Kinds of Realism
 
@@ -55,7 +55,7 @@
 - Staged realism (true shapes under pushed light or color; passes neither for a photograph nor for a film)
 - Stylized realism (materials and shadows behave as in life, while jaws, hands, and houses are exaggerated)
 - Idealized realism (flawless slim people with ordered hair amid realistic cloth, stone, and light)
-- Graphic realism (true scale and light, but few materials, single-color areas, and huge printed signs)
+- Graphic-design realism (true scale and light, but few materials, single-color areas, and huge printed signs; "graphic realism" alone can be read as gore)
 - Black-and-white film look (lifelike grays, deep blacks, film grain or scratches, film framing)
 
 ## Ambiguous Words to Resolve First
@@ -71,5 +71,7 @@
 - Minimalist (ask what is left out: detail, color, line, words, or things)
 - Low poly (ask for clean plain facets by choice, or coarse pictures on the few faces of old hardware)
 - Vector (ask for glowing display lines, or clean filled shapes)
+- Voxel (ask for visible equal cubes, or smooth hills drawn from a height map)
+- Flat (ask whether shade, depth, or both are missing)
 - Cinematic (ask for film cuts, lens blur and grain, or heavy lifelike movement)
 - Genre as a look (role-playing, horror, and indie name play, mood, or budget; ask which picture is meant)
