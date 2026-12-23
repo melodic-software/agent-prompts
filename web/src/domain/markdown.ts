@@ -2,7 +2,6 @@ import type { DocLinkTarget, Manifest, RuleDoc, VocabDoc } from "./types.ts";
 
 export interface MarkdownRenderOptions {
   readonly docsByPath?: ReadonlyMap<string, DocLinkTarget>;
-  readonly rulesDocs?: readonly RuleDoc[];
   readonly currentDocPath?: string;
   readonly githubBaseBlobUrl: string;
 }
@@ -63,49 +62,28 @@ export function buildDocsByPath(
   manifest: Manifest,
   localVocabs: readonly VocabDoc[] = [],
 ): ReadonlyMap<string, DocLinkTarget> {
-  const map = new Map<string, DocLinkTarget>();
-  for (const doc of manifest.rulesDocs) {
-    map.set(doc.path, { tab: "rules", id: doc.id, path: doc.path });
-  }
+  const map = buildRulesDocsMap(manifest.rulesDocs);
   if (manifest.vocabularyIndex) {
-    map.set(manifest.vocabularyIndex.path, {
-      tab: "vocabulary",
-      id: "__index__",
-      path: manifest.vocabularyIndex.path,
-    });
+    map.set(manifest.vocabularyIndex.path, { tab: "vocabulary", id: "__index__" });
   }
-  map.set("prompts/vocabulary/flows.md", {
-    tab: "vocabulary",
-    id: "__flows__",
-    path: "prompts/vocabulary/flows.md",
-  });
+  map.set("prompts/vocabulary/flows.md", { tab: "vocabulary", id: "__flows__" });
   for (const domain of manifest.vocabDomains ?? []) {
-    map.set(domain.path, {
-      tab: "vocabulary",
-      id: `domain:${domain.slug}`,
-      path: domain.path,
-    });
+    map.set(domain.path, { tab: "vocabulary", id: `domain:${domain.slug}` });
   }
   for (const vocab of manifest.vocabularies ?? []) {
-    map.set(vocab.path, { tab: "vocabulary", id: vocab.slug, path: vocab.path });
+    map.set(vocab.path, { tab: "vocabulary", id: vocab.slug });
   }
   for (const local of localVocabs) {
-    if (local.path) {
-      map.set(local.path, { tab: "vocabulary", id: local.slug, path: local.path });
-    }
+    if (local.path) map.set(local.path, { tab: "vocabulary", id: local.slug });
   }
   for (const guide of manifest.guides ?? []) {
-    map.set(guide.path, { tab: "guides", id: guide.slug, path: guide.path });
+    map.set(guide.path, { tab: "guides", id: guide.slug });
   }
   return map;
 }
 
-function buildFallbackDocsMap(rulesDocs: readonly RuleDoc[]): ReadonlyMap<string, DocLinkTarget> {
-  const map = new Map<string, DocLinkTarget>();
-  for (const doc of rulesDocs) {
-    map.set(doc.path, { tab: "rules", id: doc.id, path: doc.path });
-  }
-  return map;
+function buildRulesDocsMap(rulesDocs: readonly RuleDoc[]): Map<string, DocLinkTarget> {
+  return new Map(rulesDocs.map((doc) => [doc.path, { tab: "rules", id: doc.id }]));
 }
 
 function resolveDocTarget(
@@ -201,15 +179,18 @@ function splitTableRow(row: string): string[] {
 }
 
 const TABLE_DIVIDER_RE = /^\s*\|?\s*:?-{3,}:?\s*(\|\s*:?-{3,}:?\s*)+\|?\s*$/;
+const HORIZONTAL_RULE_RE = /^(\s*[-*_]\s*){3,}$/;
+const BULLET_RE = /^\s*[-*]\s+/;
+const ORDERED_RE = /^\s*\d+\.\s+/;
 
 function isParagraphBoundary(cur: string): boolean {
   return (
     !cur.trim() ||
     /^```/.test(cur) ||
     /^(#{1,6})\s+\S/.test(cur) ||
-    /^(\s*[-*_]\s*){3,}$/.test(cur) ||
-    /^\s*[-*]\s+/.test(cur) ||
-    /^\s*\d+\.\s+/.test(cur) ||
+    HORIZONTAL_RULE_RE.test(cur) ||
+    BULLET_RE.test(cur) ||
+    ORDERED_RE.test(cur) ||
     cur.startsWith("&gt; ")
   );
 }
@@ -272,7 +253,7 @@ function consumeList(
   ordered: boolean,
   inline: (s: string) => string,
 ): { html: string; next: number } {
-  const pattern = ordered ? /^\s*\d+\.\s+/ : /^\s*[-*]\s+/;
+  const pattern = ordered ? ORDERED_RE : BULLET_RE;
   const tag = ordered ? "ol" : "ul";
   const items: string[] = [];
   let i = start;
@@ -320,7 +301,7 @@ function consumeBlock(
   const line = lines[i] ?? "";
   if (/^```/.test(line)) return consumeFence(lines, i);
   if (!line.trim()) return { html: null, next: i + 1 };
-  if (/^(\s*[-*_]\s*){3,}$/.test(line)) return { html: "<hr />", next: i + 1 };
+  if (HORIZONTAL_RULE_RE.test(line)) return { html: "<hr />", next: i + 1 };
   const headingMatch = /^(#{1,6})\s+(.+)$/.exec(line);
   if (headingMatch?.[1] && headingMatch[2]) {
     const lvl = headingMatch[1].length;
@@ -334,8 +315,8 @@ function consumeBlock(
   if (line.includes("|") && TABLE_DIVIDER_RE.test(lines[i + 1] ?? "")) {
     return consumeTable(lines, i, inline);
   }
-  if (/^\s*[-*]\s+/.test(line)) return consumeList(lines, i, false, inline);
-  if (/^\s*\d+\.\s+/.test(line)) return consumeList(lines, i, true, inline);
+  if (BULLET_RE.test(line)) return consumeList(lines, i, false, inline);
+  if (ORDERED_RE.test(line)) return consumeList(lines, i, true, inline);
   return consumeParagraph(lines, i, inline);
 }
 
@@ -346,17 +327,14 @@ export function renderMarkdownHtml(
 ): string {
   if (!rawMd.trim()) return '<p class="field-hint">Empty document.</p>';
 
-  const isLegacy = Array.isArray(optionsOrRules);
-  const githubBaseBlobUrl = isLegacy
-    ? (legacyGithubBaseBlobUrl ?? "")
-    : (optionsOrRules as MarkdownRenderOptions).githubBaseBlobUrl;
-  const currentDocPath = isLegacy
-    ? undefined
-    : (optionsOrRules as MarkdownRenderOptions).currentDocPath;
-  const docsByPath = isLegacy
-    ? buildFallbackDocsMap(optionsOrRules as readonly RuleDoc[])
-    : ((optionsOrRules as MarkdownRenderOptions).docsByPath ??
-      buildFallbackDocsMap((optionsOrRules as MarkdownRenderOptions).rulesDocs ?? []));
+  const options: MarkdownRenderOptions =
+    "githubBaseBlobUrl" in optionsOrRules
+      ? optionsOrRules
+      : {
+          docsByPath: buildRulesDocsMap(optionsOrRules),
+          githubBaseBlobUrl: legacyGithubBaseBlobUrl ?? "",
+        };
+  const { docsByPath = new Map(), currentDocPath, githubBaseBlobUrl } = options;
 
   const inline = (s: string) =>
     renderInlineMarkdown(s, docsByPath, currentDocPath, githubBaseBlobUrl);

@@ -58,12 +58,8 @@ export function renderParameterizedBody(
   let result = raw
     .split("\n")
     .map((ln) => {
-      if (ln.startsWith("## Parameters")) {
-        inParams = true;
-        return ln;
-      }
-      if (inParams && ln.startsWith("## ")) {
-        inParams = false;
+      if (ln.startsWith("## ")) {
+        inParams = ln.startsWith("## Parameters");
         return ln;
       }
       if (inParams) {

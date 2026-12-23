@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState } from "react";
 
+import { createProfileDefaults } from "../domain/sources.ts";
 import type { PersistedState, Profile } from "../domain/types.ts";
 import {
   createOptInOrgProfile,
@@ -10,6 +11,12 @@ import {
 
 const OPT_IN_ORG_URL = getOptInOrgProfileUrl();
 const OPT_IN_ORG_NAME = getOptInOrgProfileName();
+
+function withoutDefaultVocab(profile: Profile, slug: string): Profile {
+  return profile.defaultVocabs?.includes(slug)
+    ? { ...profile, defaultVocabs: profile.defaultVocabs.filter((s) => s !== slug) }
+    : profile;
+}
 
 export function useProfilesState(options: {
   readonly initial: PersistedState;
@@ -55,26 +62,7 @@ export function useProfilesState(options: {
 
   function createProfile(): string {
     const id = `custom-${Date.now()}`;
-    setCustomProfiles((prev) => [
-      ...prev,
-      {
-        id,
-        name: "New profile",
-        deliveryMode: "ask-before-merge",
-        contextLoading: "progressive",
-        defaultScope: "",
-        harness: "auto",
-        outputMode: "compact",
-        wrapperOn: true,
-        lifecycleStage: "auto",
-        customRuleRefs: [],
-        codingStyleOn: false,
-        voiceSteOn: false,
-        defaultVocabs: [],
-        url: "",
-        body: "",
-      },
-    ]);
+    setCustomProfiles((prev) => [...prev, { id, name: "New profile", ...createProfileDefaults() }]);
     return id;
   }
 
@@ -141,18 +129,8 @@ export function useProfilesState(options: {
   }
 
   function pruneVocabSlug(slug: string) {
-    setUniversalProfile((prev) =>
-      prev.defaultVocabs?.includes(slug)
-        ? { ...prev, defaultVocabs: prev.defaultVocabs.filter((s) => s !== slug) }
-        : prev,
-    );
-    setCustomProfiles((prev) =>
-      prev.map((p) =>
-        p.defaultVocabs?.includes(slug)
-          ? { ...p, defaultVocabs: p.defaultVocabs.filter((s) => s !== slug) }
-          : p,
-      ),
-    );
+    setUniversalProfile((prev) => withoutDefaultVocab(prev, slug));
+    setCustomProfiles((prev) => prev.map((p) => withoutDefaultVocab(p, slug)));
   }
 
   function importProfiles(nextUniversal?: Profile, nextCustom?: readonly Profile[]) {

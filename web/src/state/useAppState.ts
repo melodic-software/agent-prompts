@@ -19,7 +19,7 @@ import type {
   SortMode,
   ThemeMode,
 } from "../domain/types.ts";
-import { resolveVocabDocs } from "../domain/vocabulary.ts";
+import { resolveVocabDocs, resolveVocabSlugs } from "../domain/vocabulary.ts";
 import { buildLocalPromptItem, exportBackupJson, readBackupJsonFile } from "./backup.ts";
 import {
   applyDocumentTheme,
@@ -148,11 +148,11 @@ export function useAppState(manifest: Manifest) {
   ]);
 
   useEffect(() => {
-    applyDocumentTheme(themeMode, true);
+    applyDocumentTheme(themeMode);
     saveThemeMode(themeMode);
     if (themeMode !== "system" || !window.matchMedia) return;
     const mql = window.matchMedia("(prefers-color-scheme: dark)");
-    const listener = () => applyDocumentTheme("system", true);
+    const listener = () => applyDocumentTheme("system");
     mql.addEventListener("change", listener);
     return () => mql.removeEventListener("change", listener);
   }, [themeMode]);
@@ -204,11 +204,15 @@ export function useAppState(manifest: Manifest) {
     [vocab.openVocabDoc],
   );
 
-  function attachVocabsToComposer(slugs: readonly string[]) {
-    const resolved = resolveVocabDocs(vocab.allVocabs, slugs).map((d) => d.slug);
-    setSessionOverrides((prev) => ({ ...prev, vocabs: resolved }));
+  function showComposer() {
     setNav("prompts");
     setView("composer");
+  }
+
+  function attachVocabsToComposer(slugs: readonly string[]) {
+    const resolved = resolveVocabSlugs(vocab.allVocabs, slugs);
+    setSessionOverrides((prev) => ({ ...prev, vocabs: resolved }));
+    showComposer();
     toast.showToast(
       resolved.length > 0
         ? `Attached ${resolved.length} vocabulary list${resolved.length === 1 ? "" : "s"} to Composer`
@@ -254,9 +258,7 @@ export function useAppState(manifest: Manifest) {
     );
     const updated: Profile = {
       ...saved,
-      defaultVocabs: resolveVocabDocs(vocab.allVocabs, saved.defaultVocabs ?? []).map(
-        (d) => d.slug,
-      ),
+      defaultVocabs: resolveVocabSlugs(vocab.allVocabs, saved.defaultVocabs ?? []),
     };
     profiles.applyProfileUpdate(updated);
     setSessionOverrides(EMPTY_SESSION_OVERRIDES);
@@ -305,8 +307,7 @@ export function useAppState(manifest: Manifest) {
     } else {
       setLocalPrompts((prev) => prev.map((p) => (p.slug === item.slug ? item : p)));
     }
-    setNav("prompts");
-    setView("composer");
+    showComposer();
     toast.showToast(`Saved "${item.title}"`);
   }
 
@@ -325,14 +326,11 @@ export function useAppState(manifest: Manifest) {
   function applyRuleBindAction(action: RuleBindAction) {
     if (action.type === "use-adapter") {
       setSessionOverrides((prev) => ({ ...prev, harness: action.slug }));
-      setNav("prompts");
-      setView("composer");
       toast.showToast(`Harness adapter set to ${action.slug}`);
     } else {
       setSelectedSlug(action.slug);
-      setNav("prompts");
-      setView("composer");
     }
+    showComposer();
   }
 
   return {

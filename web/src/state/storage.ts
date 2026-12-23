@@ -1,6 +1,6 @@
 import { isDeliveryMode } from "../domain/effectiveSettings.ts";
 import { isLifecycleStage } from "../domain/lifecycleStages.ts";
-import { createDefaultUniversalProfile } from "../domain/sources.ts";
+import { createDefaultUniversalProfile, createProfileDefaults } from "../domain/sources.ts";
 import type { PersistedState, Profile, ThemeMode, VocabDoc, VocabPreset } from "../domain/types.ts";
 import {
   extractPreviewTerms,
@@ -16,28 +16,21 @@ interface PersistedPrefs {
   readonly themeMode: ThemeMode;
 }
 
-export function normalizeProfile(raw: Partial<Profile>, fallback?: Profile): Profile {
-  const base = fallback ?? createDefaultUniversalProfile();
-  const rawVocabs = Array.isArray(raw.defaultVocabs)
-    ? raw.defaultVocabs.filter((v): v is string => typeof v === "string" && v.length > 0)
-    : [...(base.defaultVocabs ?? [])];
-  const rawRuleRefs = Array.isArray(raw.customRuleRefs)
-    ? raw.customRuleRefs.filter((v): v is string => typeof v === "string" && v.length > 0)
-    : [...(base.customRuleRefs ?? [])];
-  const lifecycleStage = isLifecycleStage(raw.lifecycleStage)
-    ? raw.lifecycleStage
-    : (base.lifecycleStage ?? "auto");
-  const codingStyleOn =
-    typeof raw.codingStyleOn === "boolean" ? raw.codingStyleOn : (base.codingStyleOn ?? false);
+export function normalizeProfile(raw: Partial<Profile>): Profile {
+  const base = createDefaultUniversalProfile();
   return {
     ...base,
     ...raw,
     deliveryMode: isDeliveryMode(raw.deliveryMode) ? raw.deliveryMode : base.deliveryMode,
-    lifecycleStage,
-    customRuleRefs: rawRuleRefs,
-    codingStyleOn,
-    defaultVocabs: migrateVocabSlugs(rawVocabs),
+    lifecycleStage: isLifecycleStage(raw.lifecycleStage) ? raw.lifecycleStage : "auto",
+    customRuleRefs: nonEmptyStringArray(raw.customRuleRefs),
+    codingStyleOn: raw.codingStyleOn === true,
+    defaultVocabs: migrateVocabSlugs(nonEmptyStringArray(raw.defaultVocabs)),
   };
+}
+
+export function normalizeUniversalProfile(raw: Partial<Profile>): Profile {
+  return { ...normalizeProfile(raw), id: "universal", name: "Universal", builtin: true };
 }
 
 export function normalizeCustomProfile(raw: Partial<Profile>): Profile {
@@ -97,19 +90,21 @@ export function normalizeCustomPreset(
   raw: Partial<VocabPreset>,
   validSlugs?: ReadonlySet<string>,
 ): VocabPreset {
-  const name = typeof raw.name === "string" && raw.name ? raw.name : "Custom preset";
-  const rawSlugs = Array.isArray(raw.slugs)
-    ? raw.slugs.filter((s): s is string => typeof s === "string" && s.length > 0)
-    : [];
-  const slugs = migrateVocabSlugs(rawSlugs, validSlugs);
+  const name = nonEmptyString(raw.name, "Custom preset");
   return {
-    id: typeof raw.id === "string" && raw.id ? raw.id : `custom-${name.toLowerCase()}`,
+    id: nonEmptyString(raw.id, `custom-${name.toLowerCase()}`),
     name,
-    summary: typeof raw.summary === "string" ? raw.summary : "",
-    slugs,
+    summary: stringOrEmpty(raw.summary),
+    slugs: migrateVocabSlugs(nonEmptyStringArray(raw.slugs), validSlugs),
     domainSlug: typeof raw.domainSlug === "string" ? raw.domainSlug : null,
     isCustom: true,
   };
+}
+
+export function normalizeCustomPresets(raws: readonly Partial<VocabPreset>[]): VocabPreset[] {
+  return raws
+    .map((preset) => normalizeCustomPreset(preset))
+    .filter((preset) => preset.slugs.length > 0);
 }
 
 export function loadPersistedState(): PersistedState {
@@ -130,37 +125,23 @@ export function loadPersistedState(): PersistedState {
     const raw = localStorage.getItem(STATE_KEY);
     if (!raw) return fallback;
     const parsed = JSON.parse(raw) as Partial<PersistedState>;
-    const universalProfile: Profile = {
-      ...normalizeProfile(parsed.universalProfile ?? {}, createDefaultUniversalProfile()),
-      id: "universal",
-      name: "Universal",
-      builtin: true,
-    };
     const customProfiles = Array.isArray(parsed.customProfiles)
       ? parsed.customProfiles.map((p) => normalizeCustomProfile(p))
       : [];
     return {
-      selectedSlug:
-        typeof parsed.selectedSlug === "string" && parsed.selectedSlug
-          ? parsed.selectedSlug
-          : fallback.selectedSlug,
+      selectedSlug: nonEmptyString(parsed.selectedSlug, fallback.selectedSlug),
       pinned: Array.isArray(parsed.pinned) ? parsed.pinned : fallback.pinned,
-      universalProfile,
+      universalProfile: normalizeUniversalProfile(parsed.universalProfile ?? {}),
       customProfiles,
       orgOptInEnabled: Boolean(parsed.orgOptInEnabled),
-      activeProfileId:
-        typeof parsed.activeProfileId === "string" && parsed.activeProfileId
-          ? parsed.activeProfileId
-          : "universal",
+      activeProfileId: nonEmptyString(parsed.activeProfileId, fallback.activeProfileId),
       overridesOn: parsed.overridesOn === undefined ? true : Boolean(parsed.overridesOn),
       localPrompts: Array.isArray(parsed.localPrompts) ? parsed.localPrompts : [],
       localVocabs: Array.isArray(parsed.localVocabs)
         ? parsed.localVocabs.map((item) => normalizeLocalVocab(item))
         : [],
       customVocabPresets: Array.isArray(parsed.customVocabPresets)
-        ? parsed.customVocabPresets
-            .map((preset) => normalizeCustomPreset(preset))
-            .filter((preset) => preset.slugs.length > 0)
+        ? normalizeCustomPresets(parsed.customVocabPresets)
         : [],
     };
   } catch {
@@ -218,17 +199,15 @@ export function saveSessionDefaultsOpen(open: boolean): void {
   }
 }
 
-export function applyDocumentTheme(themeMode: ThemeMode, instant: boolean): void {
+export function applyDocumentTheme(themeMode: ThemeMode): void {
   const prefersDark =
     typeof window !== "undefined" &&
     Boolean(window.matchMedia?.("(prefers-color-scheme: dark)").matches);
   const dark = themeMode === "dark" || (themeMode === "system" && prefersDark);
-  if (instant) document.documentElement.classList.add("no-transitions");
+  document.documentElement.classList.add("no-transitions");
   document.documentElement.dataset.theme = dark ? "dark" : "light";
   document.documentElement.dataset.themeMode = themeMode;
-  if (instant) {
-    requestAnimationFrame(() => document.documentElement.classList.remove("no-transitions"));
-  }
+  requestAnimationFrame(() => document.documentElement.classList.remove("no-transitions"));
 }
 
 export async function copyToClipboard(text: string): Promise<boolean> {
@@ -269,23 +248,13 @@ export async function fetchRemoteOverrides(url: string, signal: AbortSignal): Pr
   }
 }
 
-export function createOptInOrgProfile(url: string, name = "", body = ""): Profile {
+export function createOptInOrgProfile(url: string, name: string, body: string): Profile {
   const cleanName = name.trim();
   return {
     id: "deploy-org-opt-in",
     name: cleanName ? `${cleanName} (opt-in)` : "Organization default (opt-in)",
     optInDeploy: true,
-    deliveryMode: "ask-before-merge",
-    contextLoading: "progressive",
-    defaultScope: "",
-    harness: "auto",
-    outputMode: "compact",
-    wrapperOn: true,
-    lifecycleStage: "auto",
-    customRuleRefs: [],
-    codingStyleOn: false,
-    voiceSteOn: false,
-    defaultVocabs: [],
+    ...createProfileDefaults(),
     url,
     body,
   };

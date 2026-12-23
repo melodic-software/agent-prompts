@@ -1,3 +1,4 @@
+import { matchesSearchTerms, parseSearchTerms } from "./filter.ts";
 import type { VocabDoc, VocabDomain, VocabPreset, VocabSortMode } from "./types.ts";
 
 export const CANONICAL_VOCAB_SCOPES: readonly string[] = [
@@ -149,27 +150,6 @@ export function buildRelatedGraph(
   return graph;
 }
 
-function collectOrderedRelatedSlugs(
-  declaredRelated: readonly string[],
-  neighborSlugs: ReadonlySet<string>,
-): string[] {
-  const ordered: string[] = [];
-  const seen = new Set<string>();
-  const addIfNew = (rel: string) => {
-    if (!seen.has(rel)) {
-      seen.add(rel);
-      ordered.push(rel);
-    }
-  };
-  for (const rel of declaredRelated) {
-    if (neighborSlugs.has(rel)) addIfNew(rel);
-  }
-  for (const rel of neighborSlugs) {
-    addIfNew(rel);
-  }
-  return ordered;
-}
-
 export function getRelatedVocabs(
   slug: string,
   docs: readonly VocabDoc[],
@@ -183,7 +163,8 @@ export function getRelatedVocabs(
     return { sameDomain: [], crossDomain: [] };
   }
 
-  const orderedSlugs = collectOrderedRelatedSlugs(source.related ?? [], neighborSlugs);
+  const declaredSlugs = (source.related ?? []).filter((rel) => neighborSlugs.has(rel));
+  const orderedSlugs = new Set([...declaredSlugs, ...neighborSlugs]);
   const sameDomain: VocabDoc[] = [];
   const crossDomain: VocabDoc[] = [];
   for (const relSlug of orderedSlugs) {
@@ -263,8 +244,7 @@ export function getAdjacentDomains(options: {
 }
 
 function matchesRichVocabTerms(doc: VocabDoc, terms: readonly string[]): boolean {
-  if (terms.length === 0) return true;
-  const haystack = [
+  const fields = [
     doc.title,
     doc.slug,
     doc.domain,
@@ -277,10 +257,8 @@ function matchesRichVocabTerms(doc: VocabDoc, terms: readonly string[]): boolean
     ...(doc.previewTerms ?? []),
     ...doc.headings,
     doc.content,
-  ]
-    .join(" ")
-    .toLowerCase();
-  return terms.every((word) => haystack.includes(word));
+  ];
+  return matchesSearchTerms(fields, terms);
 }
 
 interface VocabSortContext {
@@ -357,7 +335,7 @@ export function filterAndSortVocabDocs(options: {
   readonly domainOrder?: ReadonlyMap<string, number>;
 }): VocabDoc[] {
   const { docs, query, domainSlug, subGroup, scope, onlySelected, selectedIds, sort } = options;
-  const terms = query.trim().toLowerCase().split(/\s+/).filter(Boolean);
+  const terms = parseSearchTerms(query);
   const domainOrder = options.domainOrder ?? new Map<string, number>();
   const docOrder = new Map(docs.map((d, idx) => [d.slug, idx]));
   const criteria: VocabFilterCriteria = {
@@ -369,10 +347,10 @@ export function filterAndSortVocabDocs(options: {
     terms,
   };
 
-  const filtered = docs.filter((doc) => matchesVocabFilters(doc, criteria));
-  return [...filtered].sort((a, b) =>
-    compareVocabDocs(a, b, { sort, selectedIds, domainOrder, docOrder }),
-  );
+  const sortContext: VocabSortContext = { sort, selectedIds, domainOrder, docOrder };
+  return docs
+    .filter((doc) => matchesVocabFilters(doc, criteria))
+    .sort((a, b) => compareVocabDocs(a, b, sortContext));
 }
 
 export function buildVocabRecommendPrompt(domainSlug: string | null, baseRawUrl: string): string {
