@@ -125,7 +125,6 @@ EOF
 
 truncate_from_line() {
   local file="$1" heading="$2" tmp="$1.tmp"
-  # shellcheck disable=SC2016  # awk program uses literal $0
   HEADING="$heading" awk '
     BEGIN { heading = ENVIRON["HEADING"] }
     $0 == heading { exit }
@@ -137,7 +136,6 @@ truncate_from_line() {
 add_design_slice() {
   local dir="$1" slug="$2" title="$3" bullet="$4"
   printf '# %s\n\n## Core\n\n- %s\n' "$title" "$bullet" >"$dir/prompts/vocabulary/design/${slug}.md"
-  # shellcheck disable=SC2016  # literal backticks match markdown slice table row
   insert_after_literal_in_file "$dir/prompts/vocabulary/design/README.md" 'color-design.md' "| ${title} | [${slug}.md](${slug}.md) | Web | \`typography\` | Extra slice |"
 }
 
@@ -387,7 +385,6 @@ test_graph_and_reachability_rules() {
   dir="$(run_case_dir isolated-in-deg-zero)"
   add_design_slice "$dir" "layout" "Layout" "Spatial rhythm"
   replace_literal_in_file "$dir/prompts/vocabulary/README.md" '| 2 | Typography' '| 3 | Typography'
-  # shellcheck disable=SC2016  # literal backticks match markdown preset slugs
   replace_literal_in_file "$dir/prompts/vocabulary/README.md" '`typography`, `color-design`, `usability`' '`typography`, `color-design`, `usability`, `layout`'
   assert_fail_match "slice with in_deg == 0 fails" \
     "isolated vocabulary slice 'layout'.*has in_deg=0" \
@@ -396,7 +393,6 @@ test_graph_and_reachability_rules() {
   dir="$(run_case_dir unreachable-slice)"
   add_design_slice "$dir" "layout" "Layout" "Spatial rhythm"
   replace_literal_in_file "$dir/prompts/vocabulary/README.md" '| 2 | Typography' '| 3 | Typography'
-  # shellcheck disable=SC2016  # literal backticks match markdown Related slugs
   replace_literal_in_file "$dir/prompts/vocabulary/design/README.md" '`color-design`, `usability`' '`color-design`, `usability`, `layout`'
   assert_fail_match "slice unreachable from flows.md and Presets fails" \
     "unreachable vocabulary slice 'layout'" \
@@ -405,7 +401,6 @@ test_graph_and_reachability_rules() {
   dir="$(run_case_dir reached-only-via-modifier)"
   add_design_slice "$dir" "layout" "Layout" "Spatial rhythm"
   replace_literal_in_file "$dir/prompts/vocabulary/README.md" '| 2 | Typography' '| 3 | Typography'
-  # shellcheck disable=SC2016  # literal backticks match markdown Related slugs
   replace_literal_in_file "$dir/prompts/vocabulary/design/README.md" '`color-design`, `usability`' '`color-design`, `usability`, `layout`'
   replace_literal_in_file "$dir/prompts/vocabulary/flows.md" '(Stages 1, 4):** [usability](ux/usability.md)' '(Stages 1, 4):** [usability](ux/usability.md), [layout](design/layout.md)'
   assert_pass "slice reached via flows.md modifier with in_deg >= 1 passes" \
@@ -463,7 +458,6 @@ EOF
 
   dir="$(run_case_dir global-slug-collision)"
   printf '# Duplicate Typography\n\n## Core\n\n- Distinct bullet\n' >"$dir/prompts/vocabulary/ux/typography.md"
-  # shellcheck disable=SC2016  # literal backticks match markdown slice table row
   insert_after_literal_in_file "$dir/prompts/vocabulary/ux/README.md" 'usability.md' '| Typography | [typography.md](typography.md) | Web | `usability` | Duplicate slug |'
   replace_literal_in_file "$dir/prompts/vocabulary/README.md" '| 1 | Usability' '| 2 | Usability'
   assert_fail_match "global slug collision across two domains fails" \
@@ -499,14 +493,12 @@ test_domain_subindex_tables_and_related() {
     --prompts-dir "$dir/prompts"
 
   dir="$(run_case_dir unknown-related-slug)"
-  # shellcheck disable=SC2016  # literal backticks match markdown Related slug
   replace_literal_in_file "$dir/prompts/vocabulary/design/README.md" '`usability` | Type scales' '`nonexistent-slug` | Type scales'
   assert_fail_match "unknown Related slug in domain README.md fails" \
     "unknown Related vocabulary slug 'nonexistent-slug'" \
     --prompts-dir "$dir/prompts"
 
   dir="$(run_case_dir self-referential-related)"
-  # shellcheck disable=SC2016  # literal backticks match markdown Related slug
   replace_literal_in_file "$dir/prompts/vocabulary/design/README.md" '`color-design`, `usability`' '`typography`, `usability`'
   assert_fail_match "self-referential Related slug in domain README.md fails" \
     "self-referential Related slug 'typography'" \
@@ -527,21 +519,18 @@ test_presets_root_and_domain_local() {
     --prompts-dir "$dir/prompts"
 
   dir="$(run_case_dir preset-root-unknown-slug)"
-  # shellcheck disable=SC2016  # literal backticks match markdown preset slug
   replace_literal_in_file "$dir/prompts/vocabulary/README.md" '`color-design`' '`missing-domain`'
   assert_fail_match "unknown slug in root ## Presets fails" \
     "unknown vocabulary preset slug 'missing-domain'" \
     --prompts-dir "$dir/prompts"
 
   dir="$(run_case_dir preset-root-empty-col)"
-  # shellcheck disable=SC2016  # literal backticks match markdown preset slugs
   replace_literal_in_file "$dir/prompts/vocabulary/README.md" '`typography`, `color-design`, `usability`' ''
   assert_fail_match "empty Vocabularies column in root ## Presets fails" \
     "preset row missing vocabulary slugs" \
     --prompts-dir "$dir/prompts"
 
   dir="$(run_case_dir preset-domain-local-broken-slug)"
-  # shellcheck disable=SC2016  # literal backticks match markdown preset slug
   replace_literal_in_file "$dir/prompts/vocabulary/ux/README.md" '`usability`, `typography`' '`usability`, `ghost-slug`'
   assert_fail_match "broken slug in domain-local ## Presets fails" \
     "unknown vocabulary preset slug 'ghost-slug'" \

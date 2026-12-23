@@ -8,12 +8,20 @@ export function useToast() {
   const startRef = useRef(0);
   const hoveredRef = useRef(false);
 
+  const pause = useCallback(() => {
+    if (timerRef.current === null) return;
+    window.clearTimeout(timerRef.current);
+    timerRef.current = null;
+    remainRef.current = Math.max(800, remainRef.current - (Date.now() - startRef.current));
+  }, []);
+
   const schedule = useCallback((ms: number) => {
     if (timerRef.current !== null) window.clearTimeout(timerRef.current);
     remainRef.current = ms;
     startRef.current = Date.now();
     timerRef.current = window.setTimeout(() => {
       setVisible(false);
+      timerRef.current = null;
       remainRef.current = 0;
     }, ms);
   }, []);
@@ -30,27 +38,20 @@ export function useToast() {
 
   useEffect(() => {
     function onVisibility() {
-      if (document.hidden && remainRef.current > 0) {
-        if (timerRef.current !== null) window.clearTimeout(timerRef.current);
-        remainRef.current = Math.max(800, remainRef.current - (Date.now() - startRef.current));
-      } else if (!document.hidden && remainRef.current > 0 && !hoveredRef.current) {
-        schedule(remainRef.current);
-      }
+      if (document.hidden) pause();
+      else if (remainRef.current > 0 && !hoveredRef.current) schedule(remainRef.current);
     }
     document.addEventListener("visibilitychange", onVisibility);
     return () => {
       document.removeEventListener("visibilitychange", onVisibility);
       if (timerRef.current !== null) window.clearTimeout(timerRef.current);
     };
-  }, [schedule]);
+  }, [pause, schedule]);
 
   const onMouseEnter = useCallback(() => {
-    if (remainRef.current > 0) {
-      if (timerRef.current !== null) window.clearTimeout(timerRef.current);
-      remainRef.current = Math.max(800, remainRef.current - (Date.now() - startRef.current));
-      hoveredRef.current = true;
-    }
-  }, []);
+    pause();
+    if (remainRef.current > 0) hoveredRef.current = true;
+  }, [pause]);
 
   const onMouseLeave = useCallback(() => {
     if (hoveredRef.current && remainRef.current > 0) {

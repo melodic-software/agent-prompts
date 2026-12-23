@@ -41,7 +41,11 @@ export interface VocabularyViewProps {
   readonly onNewLocalVocab: () => void;
   readonly onEditLocalVocab: (doc: VocabDoc) => void;
   readonly onRenderViewChange: (mode: RenderView) => void;
-  readonly onCopyText: (text: string, toastMessage?: string) => Promise<boolean>;
+  readonly onCopyText: (
+    text: string,
+    toastMessage?: string,
+    onCopied?: () => void,
+  ) => Promise<void>;
   readonly onOpenDoc: (tab: ActiveTab, id: string, hash?: string) => void;
 }
 
@@ -68,7 +72,7 @@ export function VocabularyView(props: VocabularyViewProps) {
 
   const [curatorMode, setCuratorMode] = useState<CuratorDialogMode>(null);
   const [curatorDomainSlug, setCuratorDomainSlug] = useState<string | null>(null);
-  const { copiedKey, trackCopy } = useCopiedKey();
+  const { copiedKey, markCopied } = useCopiedKey();
   const containerRef = useRef<HTMLDivElement>(null);
 
   const vocabBySlug = useMemo(() => new Map(allVocabs.map((d) => [d.slug, d])), [allVocabs]);
@@ -137,7 +141,7 @@ export function VocabularyView(props: VocabularyViewProps) {
       selectedVocabs.length === 1 && selectedVocabs[0]
         ? `Copied "${selectedVocabs[0].title}" (${label})`
         : `Copied ${selectedVocabs.length} vocabulary slices (${label})`;
-    trackCopy(props.onCopyText(text, msg));
+    void props.onCopyText(text, msg, () => markCopied());
   }
 
   function handleCopyStageBrief(text: string, label: string) {

@@ -36,11 +36,9 @@ export function useCopiedKey() {
     return () => window.clearTimeout(timer);
   }, [copied]);
 
-  function trackCopy(copying: Promise<boolean>, key = "copied") {
-    void copying.then((succeeded) => {
-      if (succeeded) setCopied({ key });
-    });
+  function markCopied(key = "copied") {
+    setCopied({ key });
   }
 
-  return { copiedKey: copied?.key ?? null, trackCopy };
+  return { copiedKey: copied?.key ?? null, markCopied };
 }

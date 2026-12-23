@@ -244,11 +244,13 @@ export function QuickPickerDialog(props: QuickPickerDialogProps) {
   }, [open]);
 
   const terms = parseSearchTerms(query);
-  const filtered = prompts.filter(
-    (p) =>
-      (showDeprecated || p.status !== "deprecated") &&
-      matchesSearchTerms([p.title, p.category, p.summary, ...p.params.map((x) => x.name)], terms),
-  );
+  const filtered = prompts.filter((p) => {
+    if (!showDeprecated && p.status === "deprecated") return false;
+    return matchesSearchTerms(
+      [p.title, p.category, p.summary, ...p.params.map((x) => x.name)],
+      terms,
+    );
+  });
 
   return (
     <dialog

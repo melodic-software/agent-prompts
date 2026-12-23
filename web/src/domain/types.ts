@@ -109,7 +109,7 @@ export interface VocabDoc {
   readonly path: string;
   readonly domainSlug: string;
   readonly domain: string;
-  readonly familySlug?: string;
+  readonly familySlug: string;
   readonly cluster: string;
   readonly subGroup: string;
   readonly tierOrder: number;

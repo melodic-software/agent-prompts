@@ -22,7 +22,7 @@ interface CatalogViewProps {
   readonly onPageChange: (page: number) => void;
   readonly onOpenPrompt: (slug: string) => void;
   readonly onTogglePin: (slug: string) => void;
-  readonly onQuickCopy: (item: PromptItem) => Promise<boolean>;
+  readonly onQuickCopy: (item: PromptItem, onCopied: () => void) => void;
   readonly onNewLocalPrompt: () => void;
   readonly onClearFilters: () => void;
 }
@@ -120,7 +120,7 @@ export function CatalogView(props: CatalogViewProps) {
   } = props;
 
   const options = usePopover();
-  const { copiedKey, trackCopy } = useCopiedKey();
+  const { copiedKey, markCopied } = useCopiedKey();
 
   const filtered = filterAndSortPrompts({
     prompts,
@@ -243,7 +243,7 @@ export function CatalogView(props: CatalogViewProps) {
               copied={copiedKey === item.slug}
               onOpenPrompt={onOpenPrompt}
               onTogglePin={onTogglePin}
-              onQuickCopy={(prompt) => trackCopy(onQuickCopy(prompt), prompt.slug)}
+              onQuickCopy={(prompt) => onQuickCopy(prompt, () => markCopied(prompt.slug))}
             />
           ))}
         </ul>

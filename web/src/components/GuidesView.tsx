@@ -19,7 +19,7 @@ interface GuidesViewProps {
   readonly onSearchChange: (value: string) => void;
   readonly onSelectGuide: (slug: string) => void;
   readonly onRenderViewChange: (mode: RenderView) => void;
-  readonly onCopyText: (text: string, toastMessage?: string) => Promise<boolean>;
+  readonly onCopyText: (text: string, toastMessage?: string) => Promise<void>;
   readonly onOpenDoc: (tab: ActiveTab, id: string, hash?: string) => void;
 }
 

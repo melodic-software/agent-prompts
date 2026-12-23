@@ -185,7 +185,7 @@ export function VocabInspector(props: VocabInspectorProps) {
     <div className="vocab-inspector">
       <div className="inspector-nav-bar">
         <nav className="vocab-breadcrumbs" aria-label="Breadcrumb">
-          <button type="button" className="btn btn-sm btn-subtle" onClick={onBackToResults}>
+          <button type="button" className="btn btn-quiet btn-sm" onClick={onBackToResults}>
             ← Back to {backLabel}
           </button>
           <span className="crumb-sep" aria-hidden="true">

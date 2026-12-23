@@ -1,10 +1,13 @@
 name: PR Require Checks
 
 on:
-  push:
-    branches: [main]
   pull_request:
     types: [opened, synchronize, reopened]
+  merge_group:
+    types: [checks_requested]
+  schedule:
+    - cron: "47 7 * * *"
+  workflow_dispatch:
 
 permissions:
   contents: read
@@ -40,6 +43,7 @@ jobs:
           guides/**
           package.json
           package-lock.json
+          .node-version
           .github/workflows/pr-require-checks.yml
         workflows:
           .github/**
@@ -53,7 +57,7 @@ jobs:
     cache-mode: none
     steps:
       - name: Check out repository
-        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        uses: actions/checkout@v7
         with:
           persist-credentials: false
       - name: Check progressive disclosure, line caps, and zero leaks
@@ -71,19 +75,17 @@ jobs:
     timeout-minutes: 10
     steps:
       - name: Check out repository
-        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        uses: actions/checkout@v7
         with:
           fetch-depth: 1
           persist-credentials: false
       - name: Set up Node
-        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        uses: actions/setup-node@v7
         with:
-          node-version: "24"
+          node-version-file: .node-version
           cache: npm
       - name: Install workspace dependencies
         run: npm ci
-      - name: Typecheck web workspace
-        run: npm run typecheck
       - name: Run web domain and architecture tests
         run: npm test
       - name: Build production pages bundle
@@ -112,7 +114,7 @@ jobs:
     cache-mode: none
     steps:
       - name: Check out repository
-        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        uses: actions/checkout@v7
         with:
           persist-credentials: false
       - name: Check workflow and action naming

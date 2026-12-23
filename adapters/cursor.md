@@ -10,4 +10,4 @@ Optional session-start binding for `cursor` (precedence rank 3: yields to reposi
 
 ## Canonical Upstream Documentation
 
-- Verify current Cursor features, rules, skills, tools, and configuration directly from [Cursor Documentation](https://cursor.com/docs) rather than relying on memorized behavior.
+- Verify current Cursor (now Grok Build) features, rules, skills, tools, and configuration directly from [Grok Build Documentation](https://docs.grok.com/build) rather than relying on memorized behavior.

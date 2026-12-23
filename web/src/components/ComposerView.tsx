@@ -57,7 +57,11 @@ interface ComposerViewProps {
   readonly onResetSession: () => void;
   readonly onSaveSessionToProfile: () => void;
   readonly onRenderViewChange: (mode: RenderView) => void;
-  readonly onCopyText: (text: string, toastMessage?: string) => Promise<boolean>;
+  readonly onCopyText: (
+    text: string,
+    toastMessage?: string,
+    onCopied?: () => void,
+  ) => Promise<void>;
   readonly onOpenDoc: (tab: ActiveTab, id: string, hash?: string) => void;
   readonly onBrowseVocabulary: () => void;
 }
@@ -281,7 +285,7 @@ export function ComposerView(props: ComposerViewProps) {
     onBrowseVocabulary,
   } = props;
 
-  const { copiedKey, trackCopy } = useCopiedKey();
+  const { copiedKey, markCopied } = useCopiedKey();
 
   const assembled = buildAssembledPrompt({
     manifest,
@@ -359,7 +363,7 @@ export function ComposerView(props: ComposerViewProps) {
             onEditLocalPrompt={onEditLocalPrompt}
             onTogglePin={onTogglePin}
             onCopyUrl={(url) => void onCopyText(url, "Copied raw GitHub URL")}
-            onCopyPrompt={() => trackCopy(onCopyText(assembled.text))}
+            onCopyPrompt={() => void onCopyText(assembled.text, undefined, () => markCopied())}
           />
 
           <DeprecationCallout item={item} onSelectPrompt={onSelectPrompt} />

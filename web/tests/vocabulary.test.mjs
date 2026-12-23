@@ -576,8 +576,8 @@ describe("vocabulary domain helpers", () => {
     const typography = findVocab("typography");
     const gameFeel = findVocab("game-feel");
     const layout = findVocab("layout");
-    assert.equal(getVocabFamilyKey(typography, domainBySlug), "product-experience");
-    assert.equal(getVocabFamilyKey(gameFeel, domainBySlug), "creative-media");
+    assert.equal(getVocabFamilyKey(typography), "product-experience");
+    assert.equal(getVocabFamilyKey(gameFeel), "creative-media");
 
     const crossPreset = {
       id: "cross-sample",

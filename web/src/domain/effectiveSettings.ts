@@ -37,12 +37,6 @@ export function isDeliveryMode(value: unknown): value is DeliveryMode {
   return DELIVERY_MODES.some((mode) => mode === value);
 }
 
-function getBuiltinTaskDelivery(item: PromptItem, profile: Profile): DeliveryMode | null {
-  if (!profile.builtin) return null;
-  const spec = item.params.find((p) => p.name === "DELIVERY_MODE");
-  return spec && isDeliveryMode(spec.default) ? spec.default : null;
-}
-
 function isReadOnlyTask(item: PromptItem, paramValues: ParamValuesMap): boolean {
   const spec = item.params.find((p) => p.name === "OUTPUT_MODE");
   if (!spec) return false;
@@ -50,87 +44,73 @@ function isReadOnlyTask(item: PromptItem, paramValues: ParamValuesMap): boolean 
   return outputMode === "read-only" || outputMode === "report-only";
 }
 
-function resolveDeliverySetting(
+type DeliverySetting = Pick<EffectiveSettings, "deliveryMode" | "deliverySource">;
+type ProfileSettings = Omit<
+  EffectiveSettings,
+  "deliverySource" | "refPin" | "isModifiedFromProfile"
+>;
+
+function resolveDefaultDelivery(
   item: PromptItem,
   profile: Profile,
-  sessionOverrides: SessionOverrides,
   paramValues: ParamValuesMap,
-): {
-  readonly deliveryMode: DeliveryMode;
-  readonly deliverySource: string;
-  readonly baselineDelivery: DeliveryMode;
-} {
-  const builtinTaskDelivery = getBuiltinTaskDelivery(item, profile);
-  const readOnlyTask = isReadOnlyTask(item, paramValues);
-  const baselineDelivery = readOnlyTask
-    ? "read-only"
-    : (builtinTaskDelivery ?? profile.deliveryMode);
-
-  if (sessionOverrides.deliveryMode !== null) {
-    return {
-      deliveryMode: sessionOverrides.deliveryMode,
-      deliverySource: "session override",
-      baselineDelivery,
-    };
+): DeliverySetting {
+  if (isReadOnlyTask(item, paramValues)) {
+    return { deliveryMode: "read-only", deliverySource: "task output mode" };
   }
-
-  if (readOnlyTask) {
-    return { deliveryMode: "read-only", deliverySource: "task output mode", baselineDelivery };
+  const taskDefault = item.params.find((p) => p.name === "DELIVERY_MODE")?.default;
+  if (
+    profile.builtin &&
+    profile.deliveryMode === "ask-before-merge" &&
+    isDeliveryMode(taskDefault)
+  ) {
+    return { deliveryMode: taskDefault, deliverySource: "task default" };
   }
-
-  const hasTaskDeliverySpec = item.params.some((p) => p.name === "DELIVERY_MODE");
-  const savedTaskDelivery = paramValues[item.slug]?.DELIVERY_MODE;
-  if (hasTaskDeliverySpec && savedTaskDelivery !== undefined && isDeliveryMode(savedTaskDelivery)) {
-    return {
-      deliveryMode: savedTaskDelivery,
-      deliverySource: "task parameter",
-      baselineDelivery,
-    };
-  }
-
-  if (builtinTaskDelivery !== null && profile.deliveryMode === "ask-before-merge") {
-    return {
-      deliveryMode: builtinTaskDelivery,
-      deliverySource: "task default",
-      baselineDelivery,
-    };
-  }
-
-  return {
-    deliveryMode: profile.deliveryMode,
-    deliverySource: "profile default",
-    baselineDelivery,
-  };
+  return { deliveryMode: profile.deliveryMode, deliverySource: "profile default" };
 }
 
-function hasProfileModification(params: {
-  readonly profile: Profile;
-  readonly sessionOverrides: SessionOverrides;
-  readonly baselineDelivery: DeliveryMode;
-  readonly resolved: Omit<EffectiveSettings, "isModifiedFromProfile">;
-}): boolean {
-  const { profile, sessionOverrides, baselineDelivery, resolved } = params;
-  const profileStage = profile.lifecycleStage ?? "auto";
-  const profileCustomRefs = profile.customRuleRefs ?? [];
-  const profileCodingStyle = profile.codingStyleOn ?? false;
-  const profileVocabs = profile.defaultVocabs ?? [];
+function resolveDeliverySetting(
+  item: PromptItem,
+  sessionOverrides: SessionOverrides,
+  paramValues: ParamValuesMap,
+  fallback: DeliverySetting,
+): DeliverySetting {
+  if (sessionOverrides.deliveryMode !== null) {
+    return { deliveryMode: sessionOverrides.deliveryMode, deliverySource: "session override" };
+  }
+  const saved = paramValues[item.slug]?.DELIVERY_MODE;
+  if (
+    !isReadOnlyTask(item, paramValues) &&
+    item.params.some((p) => p.name === "DELIVERY_MODE") &&
+    isDeliveryMode(saved)
+  ) {
+    return { deliveryMode: saved, deliverySource: "task parameter" };
+  }
+  return fallback;
+}
+
+function isModifiedFrom(
+  defaults: ProfileSettings,
+  resolved: ProfileSettings,
+  sessionOverrides: SessionOverrides,
+): boolean {
   const explicitVocabsInTaskOnly =
     resolved.outputMode === "task-only" &&
     sessionOverrides.vocabs !== null &&
     resolved.vocabSlugs.length > 0;
 
   return (
-    resolved.wrapperOn !== profile.wrapperOn ||
-    resolved.lifecycleStage !== profileStage ||
-    !sameStringList(resolved.customRuleRefs, profileCustomRefs) ||
-    resolved.codingStyleOn !== profileCodingStyle ||
-    resolved.outputMode !== profile.outputMode ||
-    resolved.deliveryMode !== baselineDelivery ||
-    resolved.contextLoading !== profile.contextLoading ||
-    resolved.scope.trim() !== profile.defaultScope.trim() ||
-    resolved.harness !== profile.harness ||
-    resolved.voiceSteOn !== profile.voiceSteOn ||
-    !sameStringList(resolved.vocabSlugs, profileVocabs) ||
+    resolved.wrapperOn !== defaults.wrapperOn ||
+    resolved.lifecycleStage !== defaults.lifecycleStage ||
+    !sameStringList(resolved.customRuleRefs, defaults.customRuleRefs) ||
+    resolved.codingStyleOn !== defaults.codingStyleOn ||
+    resolved.outputMode !== defaults.outputMode ||
+    resolved.deliveryMode !== defaults.deliveryMode ||
+    resolved.contextLoading !== defaults.contextLoading ||
+    resolved.scope.trim() !== defaults.scope.trim() ||
+    resolved.harness !== defaults.harness ||
+    resolved.voiceSteOn !== defaults.voiceSteOn ||
+    !sameStringList(resolved.vocabSlugs, defaults.vocabSlugs) ||
     explicitVocabsInTaskOnly ||
     sessionOverrides.refPin !== "main"
   );
@@ -142,37 +122,38 @@ export function resolveEffectiveSettings(
   sessionOverrides: SessionOverrides,
   paramValues: ParamValuesMap,
 ): EffectiveSettings {
-  const { deliveryMode, deliverySource, baselineDelivery } = resolveDeliverySetting(
-    item,
-    profile,
-    sessionOverrides,
-    paramValues,
-  );
-
-  const resolved: Omit<EffectiveSettings, "isModifiedFromProfile"> = {
-    wrapperOn: sessionOverrides.wrapperOn ?? profile.wrapperOn,
-    lifecycleStage: sessionOverrides.lifecycleStage ?? profile.lifecycleStage ?? "auto",
-    customRuleRefs: sessionOverrides.customRuleRefs ?? profile.customRuleRefs ?? [],
-    codingStyleOn: sessionOverrides.codingStyleOn ?? profile.codingStyleOn ?? false,
-    outputMode: sessionOverrides.outputMode ?? profile.outputMode,
-    deliveryMode,
-    deliverySource,
-    contextLoading: sessionOverrides.contextLoading ?? profile.contextLoading,
-    scope: sessionOverrides.scope ?? profile.defaultScope,
-    harness: sessionOverrides.harness ?? profile.harness,
-    voiceSteOn: sessionOverrides.voiceSteOn ?? profile.voiceSteOn,
-    vocabSlugs: sessionOverrides.vocabs ?? profile.defaultVocabs ?? [],
+  const defaultDelivery = resolveDefaultDelivery(item, profile, paramValues);
+  const defaults: ProfileSettings = {
+    wrapperOn: profile.wrapperOn,
+    lifecycleStage: profile.lifecycleStage ?? "auto",
+    customRuleRefs: profile.customRuleRefs ?? [],
+    codingStyleOn: profile.codingStyleOn ?? false,
+    outputMode: profile.outputMode,
+    deliveryMode: defaultDelivery.deliveryMode,
+    contextLoading: profile.contextLoading,
+    scope: profile.defaultScope,
+    harness: profile.harness,
+    voiceSteOn: profile.voiceSteOn,
+    vocabSlugs: profile.defaultVocabs ?? [],
+  };
+  const resolved = {
+    wrapperOn: sessionOverrides.wrapperOn ?? defaults.wrapperOn,
+    lifecycleStage: sessionOverrides.lifecycleStage ?? defaults.lifecycleStage,
+    customRuleRefs: sessionOverrides.customRuleRefs ?? defaults.customRuleRefs,
+    codingStyleOn: sessionOverrides.codingStyleOn ?? defaults.codingStyleOn,
+    outputMode: sessionOverrides.outputMode ?? defaults.outputMode,
+    ...resolveDeliverySetting(item, sessionOverrides, paramValues, defaultDelivery),
+    contextLoading: sessionOverrides.contextLoading ?? defaults.contextLoading,
+    scope: sessionOverrides.scope ?? defaults.scope,
+    harness: sessionOverrides.harness ?? defaults.harness,
+    voiceSteOn: sessionOverrides.voiceSteOn ?? defaults.voiceSteOn,
+    vocabSlugs: sessionOverrides.vocabs ?? defaults.vocabSlugs,
     refPin: sessionOverrides.refPin,
   };
 
   return {
     ...resolved,
-    isModifiedFromProfile: hasProfileModification({
-      profile,
-      sessionOverrides,
-      baselineDelivery,
-      resolved,
-    }),
+    isModifiedFromProfile: isModifiedFrom(defaults, resolved, sessionOverrides),
   };
 }
 

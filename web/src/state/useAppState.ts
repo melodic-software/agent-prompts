@@ -166,11 +166,13 @@ export function useAppState(manifest: Manifest) {
   }, [nav, view, selectedItem.title]);
 
   const copyText = useCallback(
-    async (text: string, message?: string) => {
-      const copied = await copyToClipboard(text);
-      if (!copied) toast.showToast("Could not copy to clipboard");
-      else if (message) toast.showToast(message);
-      return copied;
+    async (text: string, message?: string, onCopied?: () => void) => {
+      if (!(await copyToClipboard(text))) {
+        toast.showToast("Could not copy to the clipboard");
+        return;
+      }
+      if (message) toast.showToast(message);
+      onCopied?.();
     },
     [toast.showToast],
   );

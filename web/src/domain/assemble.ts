@@ -139,7 +139,7 @@ function appendCompactSources(lines: string[], ctx: AssemblyContext, base: strin
 }
 
 function appendCompactParamsAndTask(lines: string[], ctx: AssemblyContext): void {
-  const { item, isOverrideSlot } = ctx;
+  const { item, effective, isOverrideSlot } = ctx;
   const customParams = item.params
     .filter((p) => !COMPACT_EXCLUDED_PARAMS.has(p.name))
     .map((p) => ({ name: p.name, default: p.default, value: ctx.param(p.name) }))
@@ -156,7 +156,8 @@ function appendCompactParamsAndTask(lines: string[], ctx: AssemblyContext): void
     const brief = ctx.param("TASK_BRIEF").trim();
     if (brief) lines.push("", "## Task", "", brief);
   } else if (item.isLocal) {
-    lines.push("", isOverrideSlot ? "## Local override" : "## Task", "", ctx.renderBody());
+    const heading = isOverrideSlot && effective.wrapperOn ? "## Local override" : "## Task";
+    lines.push("", heading, "", ctx.renderBody());
   }
 }
 

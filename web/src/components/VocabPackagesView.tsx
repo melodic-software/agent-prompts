@@ -75,11 +75,12 @@ function matchesPresetSearch(
   terms: readonly string[],
   vocabBySlug: ReadonlyMap<string, VocabDoc>,
 ): boolean {
-  const sliceText = preset.slugs.map((slug) => {
+  if (terms.length === 0) return true;
+  const sliceFields = preset.slugs.flatMap((slug) => {
     const doc = vocabBySlug.get(slug);
-    return doc ? `${doc.title} ${doc.slug} ${doc.domain}` : slug;
+    return doc ? [doc.title, doc.slug, doc.domain] : [slug];
   });
-  return matchesSearchTerms([preset.name, preset.summary, ...sliceText], terms);
+  return matchesSearchTerms([preset.name, preset.summary, ...sliceFields], terms);
 }
 
 function matchesPresetType(preset: VocabPreset, presetType: VocabPresetType): boolean {

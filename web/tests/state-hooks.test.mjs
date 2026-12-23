@@ -1,8 +1,13 @@
 import assert from "node:assert/strict";
 import fs from "node:fs";
 import { registerHooks } from "node:module";
+
+async function act(callback) {
+  return reactAct(async () => callback());
+}
+
 import path from "node:path";
-import { after, before, describe, test } from "node:test";
+import { after, afterEach, before, describe, test } from "node:test";
 import { fileURLToPath } from "node:url";
 
 import { createElement, act as reactAct } from "react";
@@ -27,10 +32,6 @@ class FakeElement extends EventTarget {
     super();
     this.ownerDocument = ownerDocument;
   }
-}
-
-async function act(callback) {
-  return reactAct(async () => callback());
 }
 
 function Probe({ useHook, result }) {
@@ -68,6 +69,7 @@ describe("state hooks", () => {
   let viteEnvHook;
   let createRoot;
   let useAppState;
+  let useToast;
   let useVocabularyState;
   let uiHooks;
 
@@ -86,14 +88,18 @@ describe("state hooks", () => {
     });
     ({ createRoot } = await import("react-dom/client"));
     ({ useAppState } = await import("../src/state/useAppState.ts"));
+    ({ useToast } = await import("../src/state/useToast.ts"));
     ({ useVocabularyState } = await import("../src/state/useVocabularyState.ts"));
     uiHooks = await import("../src/state/uiHooks.ts");
   });
 
-  after(async () => {
-    await act(() => {
-      for (const root of roots) root.unmount();
-    });
+  afterEach(() =>
+    act(() => {
+      for (const root of roots.splice(0)) root.unmount();
+    }),
+  );
+
+  after(() => {
     viteEnvHook.deregister();
     for (const [name, descriptor] of Object.entries(originals)) {
       if (descriptor) Object.defineProperty(globalThis, name, descriptor);
@@ -242,17 +248,74 @@ describe("state hooks", () => {
     await act(() => hook.current.saveCustomPreset(" My Preset! ", [FIRST, "missing"]));
     await act(() => hook.current.saveCustomPreset("!!!", [FIRST]));
     const [named, unnamed] = hook.current.customVocabPresets;
-    assert.match(named.id, /^custom-my-preset-\d{1,3}$/);
+    assert.match(named.id, /^custom-my-preset-\d+$/);
     assert.deepEqual(named.slugs, [FIRST]);
-    assert.match(unnamed.id, /^custom-package-\d{1,3}$/);
+    assert.match(unnamed.id, /^custom-package-\d+$/);
 
     const payload = { existingSlug: null, title: "My List", cluster: "", summary: "", body: "- a" };
     await act(() => hook.current.saveLocalVocab(payload));
     const localSlug = hook.current.inspectingVocabId;
-    assert.match(localSlug, /^local-my-list-\d{1,3}$/);
+    assert.match(localSlug, /^local-my-list-\d+$/);
     await act(() => hook.current.deleteLocalVocab(localSlug));
     assert.equal(hook.current.inspectingVocabId, null);
     assert.deepEqual(hook.current.localVocabs, []);
+  });
+
+  test("two local lists with the same title keep separate slugs", async (t) => {
+    t.mock.timers.enable({ apis: ["Date"], now: 5000 });
+    const { hook } = await renderVocabulary();
+    const payload = { existingSlug: null, title: "Twin", cluster: "", summary: "", body: "- a" };
+    await act(() => hook.current.saveLocalVocab(payload));
+    t.mock.timers.tick(1000);
+    await act(() => hook.current.saveLocalVocab(payload));
+    const [first, second] = hook.current.localVocabs;
+    assert.notEqual(first.slug, second.slug);
+  });
+
+  test("a failed copy says so and does not report success", async (t) => {
+    const hook = await renderHook(() => useAppState(manifest));
+    let copied = true;
+    let confirmations = 0;
+    const added = {
+      createElement: () => ({ style: {}, setAttribute() {}, select() {} }),
+      body: { appendChild() {}, removeChild() {} },
+      execCommand: () => copied,
+    };
+    Object.assign(fakes.document, added);
+    t.after(() => {
+      for (const name of Object.keys(added)) delete fakes.document[name];
+    });
+    const copy = () => act(() => hook.current.copyText("text", "Copied it", () => confirmations++));
+
+    await copy();
+    assert.equal(hook.current.toast.message, "Copied it");
+    assert.equal(confirmations, 1);
+    copied = false;
+    await copy();
+    assert.equal(hook.current.toast.message, "Could not copy to the clipboard");
+    assert.equal(confirmations, 1);
+  });
+
+  test("hiding the tab over a hovered toast does not shorten it", async (t) => {
+    t.mock.timers.enable({ apis: ["setTimeout", "Date"] });
+    const hook = await renderHook(() => useToast());
+    const setHidden = (hidden) => {
+      fakes.document.hidden = hidden;
+      fakes.document.dispatchEvent(new Event("visibilitychange"));
+    };
+    const tick = (ms) => act(() => t.mock.timers.tick(ms));
+
+    await act(() => hook.current.showToast("Saved"));
+    await tick(1000);
+    hook.current.onMouseEnter();
+    await tick(1000);
+    setHidden(true);
+    setHidden(false);
+    hook.current.onMouseLeave();
+    await tick(1199);
+    assert.equal(hook.current.visible, true);
+    await tick(1);
+    assert.equal(hook.current.visible, false);
   });
 
   test("new, attached, and bound items open the Composer", async () => {
@@ -284,7 +347,7 @@ describe("state hooks", () => {
     }
     assert.deepEqual(hook.current.sessionOverrides.vocabs, [FIRST]);
     assert.equal(hook.current.sessionOverrides.harness, "codex");
-    assert.match(hook.current.selectedSlug, /^local-my-prompt-\d{1,3}$/);
+    assert.match(hook.current.selectedSlug, /^local-my-prompt-\d+$/);
 
     await act(() => hook.current.saveSessionToProfile());
     assert.deepEqual(hook.current.universalProfile.defaultVocabs, [FIRST]);
@@ -306,23 +369,18 @@ describe("state hooks", () => {
     assert.equal(hook.current.page, 1);
   });
 
-  test("only a successful copy reports that the text was copied", async () => {
-    let copied = false;
-    fakes.document.body = { appendChild() {}, removeChild() {} };
-    fakes.document.createElement = () => ({ style: {}, setAttribute() {}, select() {} });
-    fakes.document.execCommand = () => copied;
-    const app = await renderHook(() => useAppState(manifest));
-    const feedback = await renderHook(() => uiHooks.useCopiedKey());
-    const copy = () =>
-      act(async () => feedback.current.trackCopy(app.current.copyText("text", "Copied it"), "it"));
+  test("copied feedback names the last copied item and clears by itself", async (t) => {
+    t.mock.timers.enable({ apis: ["setTimeout"] });
+    const hook = await renderHook(() => uiHooks.useCopiedKey());
+    const tick = (ms) => act(() => t.mock.timers.tick(ms));
 
-    await copy();
-    assert.equal(app.current.toast.message, "Could not copy to clipboard");
-    assert.equal(feedback.current.copiedKey, null);
-    copied = true;
-    await copy();
-    assert.equal(app.current.toast.message, "Copied it");
-    assert.equal(feedback.current.copiedKey, "it");
+    await act(() => hook.current.markCopied("one"));
+    await tick(1000);
+    await act(() => hook.current.markCopied("two"));
+    await tick(1499);
+    assert.equal(hook.current.copiedKey, "two");
+    await tick(1);
+    assert.equal(hook.current.copiedKey, null);
   });
 
   test("popovers close on an outside click or Escape", async () => {
