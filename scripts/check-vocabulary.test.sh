@@ -153,6 +153,14 @@ test_clean_three_hop_baseline() {
     --prompts-dir "$dir/prompts"
 }
 
+test_runs_through_symlink() {
+  local dir
+  dir="$(run_case_dir symlinked-validator)"
+  ln -s "$VALIDATOR" "$dir/check-vocabulary"
+  VALIDATOR_LINK="$dir/check-vocabulary" assert_pass "validator started through a symlink finds its helpers" \
+    --prompts-dir "$dir/prompts"
+}
+
 test_root_index_rules() {
   local dir
   dir="$(run_case_dir missing-root-readme)"
@@ -591,6 +599,7 @@ main() {
 
   test_real_repository
   test_clean_three_hop_baseline
+  test_runs_through_symlink
   test_root_index_rules
   test_conjunction_and_scope_rules
   test_guided_flows_rules

@@ -1,4 +1,5 @@
 import assert from "node:assert/strict";
+import { execFileSync } from "node:child_process";
 import fs from "node:fs";
 import path from "node:path";
 import { describe, test } from "node:test";
@@ -124,6 +125,28 @@ describe("web architecture invariants", () => {
     );
 
     assert.deepEqual(manifestTaskSlugs, taskDirs);
+  });
+
+  test("generated manifest dates match the last commit that touched each path", () => {
+    const task = manifest.prompts.find((p) => p.kind === "task");
+    const dated = [
+      [`tasks/${task.slug}`, task.updatedAt],
+      ...[
+        manifest.vocabularyIndex,
+        manifest.rulesDocs[0],
+        manifest.vocabDomains[0],
+        manifest.vocabularies[0],
+        manifest.vocabularies.at(-1),
+        manifest.guides[0],
+      ].map((doc) => [doc.path, doc.updatedAt]),
+    ];
+    const expected = dated.map(([relPath]) => [
+      relPath,
+      execFileSync("git", ["-C", repoDir, "log", "-1", "--format=%cs", "--", relPath], {
+        encoding: "utf8",
+      }).trim(),
+    ]);
+    assert.deepEqual(dated, expected);
   });
 
   test("generated manifest covers every adapters/<slug>.md file 1:1", () => {

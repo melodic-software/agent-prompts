@@ -218,6 +218,14 @@ test_clean_baseline_and_cursor_pagination() {
     --prompts-dir "$dir/prompts"
 }
 
+test_runs_through_symlink() {
+  local dir
+  dir="$(run_case_dir symlinked-validator)"
+  ln -s "$VALIDATOR" "$dir/check-prompts"
+  VALIDATOR_LINK="$dir/check-prompts" assert_pass "validator started through a symlink finds its helpers" \
+    --prompts-dir "$dir/prompts"
+}
+
 test_vendor_leak_in_prompt() {
   local dir
   dir="$(run_case_dir vendor-leak)"
@@ -841,6 +849,7 @@ main() {
 
   test_clean_repository
   test_clean_baseline_and_cursor_pagination
+  test_runs_through_symlink
   test_vendor_leak_in_prompt
   test_cursorrules_and_cursor_ide_catch
   test_static_model_tokens
