@@ -1,4 +1,4 @@
-import { Fragment, type RefObject, useEffect } from "react";
+import { Fragment, type RefObject, useEffect, useMemo } from "react";
 
 import { renderMarkdownHtml } from "../domain/markdown.ts";
 import type { ActiveTab, DocLinkTarget } from "../domain/types.ts";
@@ -130,10 +130,10 @@ export function MarkdownView(props: {
   readonly currentDocPath?: string;
   readonly blobBase: string;
 }) {
-  const html = renderMarkdownHtml(props.content, {
-    docsByPath: props.docsByPath,
-    currentDocPath: props.currentDocPath,
-    githubBaseBlobUrl: props.blobBase,
-  });
+  const { content, docsByPath, currentDocPath, blobBase } = props;
+  const html = useMemo(
+    () => renderMarkdownHtml(content, { docsByPath, currentDocPath, githubBaseBlobUrl: blobBase }),
+    [content, docsByPath, currentDocPath, blobBase],
+  );
   return <div className="md-view" dangerouslySetInnerHTML={{ __html: html }} />;
 }

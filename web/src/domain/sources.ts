@@ -77,9 +77,13 @@ export function rawBaseUrl(manifest: Manifest, refPin: RefPin): string {
   return `https://raw.githubusercontent.com/${manifest.repo}/${ref}`;
 }
 
-export function githubBlobUrl(manifest: Manifest, refPin: RefPin, relPath: string): string {
+export function blobBaseUrl(manifest: Manifest, refPin: RefPin): string {
   const ref = refPin === "sha" ? manifest.headSha : "main";
-  return `https://github.com/${manifest.repo}/blob/${ref}/${relPath}`;
+  return `https://github.com/${manifest.repo}/blob/${ref}`;
+}
+
+export function githubBlobUrl(manifest: Manifest, refPin: RefPin, relPath: string): string {
+  return `${blobBaseUrl(manifest, refPin)}/${relPath}`;
 }
 
 function buildGeneralSourceFiles(manifest: Manifest): Record<string, SourceFileEntry> {

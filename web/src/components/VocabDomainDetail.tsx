@@ -6,7 +6,8 @@ import {
   getAdjacentDomains,
   getRelatedVocabs,
 } from "../domain/vocabulary.ts";
-import { Icon } from "./Icons.tsx";
+import { SearchField } from "./SearchField.tsx";
+import { VocabDensityToggle } from "./SegmentedControl.tsx";
 import { VocabCard, VocabCompactRow } from "./VocabCard.tsx";
 
 interface VocabDomainDetailProps {
@@ -200,42 +201,18 @@ export function VocabDomainDetail(props: VocabDomainDetailProps) {
 
       <section className="vocab-toolbar" data-family={domain.familySlug}>
         <div className="toolbar-row-top">
-          <div className="search-wrap vocab-search-wrap">
-            <label htmlFor="vocabSearch" className="sr-only">
-              Filter inside {domain.title}
-            </label>
-            <span className="search-icon">
-              <Icon name="search" small />
-            </span>
-            <input
-              id="vocabSearch"
-              type="search"
-              autoComplete="off"
-              spellCheck={false}
-              className="input"
-              placeholder={`Filter inside ${domain.title} (titles, terms, or related slices)…`}
-              value={search}
-              onChange={(e) => onSearchChange(e.target.value)}
-            />
+          <SearchField
+            id="vocabSearch"
+            label={`Filter inside ${domain.title}`}
+            placeholder={`Filter inside ${domain.title} (titles, terms, or related slices)…`}
+            value={search}
+            className="vocab-search-wrap"
+            onChange={onSearchChange}
+          >
             <span className="search-kbd hide-mobile">/</span>
-          </div>
+          </SearchField>
 
-          <fieldset className="segmented" aria-label="List density">
-            <button
-              type="button"
-              aria-pressed={density === "cards"}
-              onClick={() => onDensityChange("cards")}
-            >
-              Cards
-            </button>
-            <button
-              type="button"
-              aria-pressed={density === "compact"}
-              onClick={() => onDensityChange("compact")}
-            >
-              Compact
-            </button>
-          </fieldset>
+          <VocabDensityToggle value={density} onChange={onDensityChange} />
         </div>
 
         <div className="pill-wrap">

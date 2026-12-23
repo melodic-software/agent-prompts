@@ -1,3 +1,5 @@
+import { useMemo } from "react";
+
 import type { VocabDoc } from "../domain/types.ts";
 import { estimateVocabTokens, getVocabFamilyKey } from "../domain/vocabulary.ts";
 
@@ -17,7 +19,7 @@ export function VocabCard(props: VocabCardProps) {
   const familyKey = getVocabFamilyKey(doc);
   const preview = doc.previewTerms.slice(0, 4);
   const remainingTerms = Math.max(0, doc.termCount - preview.length);
-  const estTokens = estimateVocabTokens([doc]);
+  const estTokens = useMemo(() => estimateVocabTokens([doc]), [doc]);
   const topRelated = relatedDocs.slice(0, 3);
 
   return (

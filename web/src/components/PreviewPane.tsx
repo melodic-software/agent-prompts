@@ -1,6 +1,6 @@
 import { useRef, useState } from "react";
 
-import { githubBlobUrl } from "../domain/sources.ts";
+import { blobBaseUrl, githubBlobUrl } from "../domain/sources.ts";
 import type {
   ActiveTab,
   DocLinkTarget,
@@ -12,6 +12,7 @@ import type {
 } from "../domain/types.ts";
 import { Icon } from "./Icons.tsx";
 import { MarkdownView, useMarkdownNavigation } from "./MarkdownContent.tsx";
+import { RenderViewToggle, SegmentedControl } from "./SegmentedControl.tsx";
 
 interface PreviewPaneProps {
   readonly manifest: Manifest;
@@ -156,7 +157,7 @@ export function PreviewPane(props: PreviewPaneProps) {
   const fileKeys = Object.keys(filesMap);
   const activeSourceKey = filesMap[sourceFileKey] ? sourceFileKey : (fileKeys[0] ?? "");
   const activeSourceFile = filesMap[activeSourceKey];
-  const blobBase = githubBlobUrl(manifest, refPin, "").replace(/\/$/, "");
+  const blobBase = blobBaseUrl(manifest, refPin);
 
   useMarkdownNavigation({ containerRef: viewportRef, onOpenDoc });
 
@@ -197,18 +198,13 @@ export function PreviewPane(props: PreviewPaneProps) {
           }}
         >
           {composeTab === "assembled" ? (
-            <fieldset className="segmented" aria-label="Output format" data-testid="output-mode">
-              {OUTPUT_MODES.map(([mode, label]) => (
-                <button
-                  key={mode}
-                  type="button"
-                  aria-pressed={outputMode === mode}
-                  onClick={() => onOutputModeChange(mode)}
-                >
-                  {label}
-                </button>
-              ))}
-            </fieldset>
+            <SegmentedControl
+              ariaLabel="Output format"
+              options={OUTPUT_MODES}
+              value={outputMode}
+              testId="output-mode"
+              onChange={onOutputModeChange}
+            />
           ) : (
             <>
               <button
@@ -235,26 +231,7 @@ export function PreviewPane(props: PreviewPaneProps) {
             </>
           )}
 
-          <fieldset
-            className="segmented"
-            aria-label="Markdown display mode"
-            data-testid="render-mode"
-          >
-            <button
-              type="button"
-              aria-pressed={renderView === "rendered"}
-              onClick={() => onRenderViewChange("rendered")}
-            >
-              Rendered
-            </button>
-            <button
-              type="button"
-              aria-pressed={renderView === "raw"}
-              onClick={() => onRenderViewChange("raw")}
-            >
-              Raw
-            </button>
-          </fieldset>
+          <RenderViewToggle value={renderView} testId="render-mode" onChange={onRenderViewChange} />
         </div>
       </div>
 

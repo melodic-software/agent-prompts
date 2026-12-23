@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from "react";
 
 import type { PromptItem } from "../domain/types.ts";
 import { Icon } from "./Icons.tsx";
+import { SearchField } from "./SearchField.tsx";
 
 interface LocalPromptDialogProps {
   readonly open: boolean;
@@ -265,25 +266,14 @@ export function QuickPickerDialog(props: QuickPickerDialogProps) {
         </div>
 
         <div className="dialog-body">
-          <div className="search-wrap">
-            <label htmlFor="pickerSearchInput" className="sr-only">
-              Filter prompts
-            </label>
-            <span className="search-icon">
-              <Icon name="search" small />
-            </span>
-            <input
-              ref={inputRef}
-              id="pickerSearchInput"
-              type="search"
-              autoComplete="off"
-              spellCheck={false}
-              className="input"
-              placeholder="Type to jump to any prompt…"
-              value={query}
-              onChange={(e) => setQuery(e.target.value)}
-            />
-          </div>
+          <SearchField
+            id="pickerSearchInput"
+            label="Filter prompts"
+            placeholder="Type to jump to any prompt…"
+            value={query}
+            inputRef={inputRef}
+            onChange={setQuery}
+          />
 
           <ul className="prompt-list" style={{ maxHeight: 360, overflowY: "auto" }}>
             {filtered.map((p) => {

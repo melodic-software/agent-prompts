@@ -17,6 +17,7 @@ import {
 } from "../domain/vocabulary.ts";
 import { Icon } from "./Icons.tsx";
 import { MarkdownView } from "./MarkdownContent.tsx";
+import { RenderViewToggle } from "./SegmentedControl.tsx";
 
 const RELATED_PREVIEW_CAP = 6;
 
@@ -302,22 +303,7 @@ export function VocabInspector(props: VocabInspectorProps) {
               >
                 Attach
               </button>
-              <fieldset className="segmented" aria-label="Markdown display mode">
-                <button
-                  type="button"
-                  aria-pressed={renderView === "rendered"}
-                  onClick={() => onRenderViewChange("rendered")}
-                >
-                  Rendered
-                </button>
-                <button
-                  type="button"
-                  aria-pressed={renderView === "raw"}
-                  onClick={() => onRenderViewChange("raw")}
-                >
-                  Raw
-                </button>
-              </fieldset>
+              <RenderViewToggle value={renderView} onChange={onRenderViewChange} />
               {doc.path ? (
                 <button
                   type="button"
