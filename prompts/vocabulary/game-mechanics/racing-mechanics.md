@@ -58,7 +58,7 @@
 - Lead-punishing pursuit items vs. defensive rear-shield drops
 - Front-runner item hoarding and chokepoint trap placement
 - Pack-drafting slingshots and bump-drafting teamwork
-- Rubber-banding catch-up scaling and pack-density tuning
+- Rubber-banding (computer opponents ahead slow down and those behind speed up, to keep the race close) and pack-density tuning
 - Trackside speed-cap currency pickups
 - Boost-gated split-path risk-reward shortcuts
 - Elimination, knockout-lap, and checkpoint-countdown modes

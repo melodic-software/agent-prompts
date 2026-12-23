@@ -47,6 +47,7 @@
 - Sampling and survivorship bias mitigation (recruiting churned, non-adopting, and struggling users alongside advocates)
 - Confirmation-bias safeguards (pre-registered disconfirming hypotheses and adversarial peer synthesis reviews)
 - Social-desirability and courtesy-bias neutralization (unbranded stimuli, third-person framing, explicit critique permission)
+- Joint vs. separate evaluation (comparing options side by side overstates differences of degree that hardly matter when one is lived with alone)
 - Demand-characteristics and moderator-effect control (standardized neutral prompts, comfortable silence, zero leading follow-ups)
 - Atomic research nuggets (traceable evidence units linking raw observations, coded insights, confidence tags, and actions)
 - Research ethics and privacy governance (plain-language informed consent, withdrawal rights, PII anonymization, retention limits)
