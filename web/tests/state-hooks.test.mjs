@@ -71,6 +71,7 @@ describe("state hooks", () => {
   let useAppState;
   let useToast;
   let useVocabularyState;
+  let uiHooks;
 
   before(async () => {
     for (const [name, value] of Object.entries(fakes)) {
@@ -89,6 +90,7 @@ describe("state hooks", () => {
     ({ useAppState } = await import("../src/state/useAppState.ts"));
     ({ useToast } = await import("../src/state/useToast.ts"));
     ({ useVocabularyState } = await import("../src/state/useVocabularyState.ts"));
+    uiHooks = await import("../src/state/uiHooks.ts");
   });
 
   afterEach(() =>
@@ -349,6 +351,58 @@ describe("state hooks", () => {
 
     await act(() => hook.current.saveSessionToProfile());
     assert.deepEqual(hook.current.universalProfile.defaultVocabs, [FIRST]);
+  });
+
+  test("doc links clear the target search and a new search returns to the first page", async () => {
+    const hook = await renderHook(() => useAppState(manifest));
+    await act(() => {
+      hook.current.setRuleSearch("zzz");
+      hook.current.setGuidesSearch("zzz");
+      hook.current.setPage(2);
+    });
+    await act(() => hook.current.openDoc("rules", manifest.rulesDocs[1].id));
+    assert.equal(hook.current.ruleSearch, "");
+    assert.equal(hook.current.guidesSearch, "zzz");
+    await act(() => hook.current.openDoc("guides", manifest.guides[0].slug));
+    assert.equal(hook.current.guidesSearch, "");
+    await act(() => hook.current.setSearch("a"));
+    assert.equal(hook.current.page, 1);
+  });
+
+  test("copied feedback names the last copied item and clears by itself", async (t) => {
+    t.mock.timers.enable({ apis: ["setTimeout"] });
+    const hook = await renderHook(() => uiHooks.useCopiedKey());
+    const tick = (ms) => act(() => t.mock.timers.tick(ms));
+
+    await act(() => hook.current.markCopied("one"));
+    await tick(1000);
+    await act(() => hook.current.markCopied("two"));
+    await tick(1499);
+    assert.equal(hook.current.copiedKey, "two");
+    await tick(1);
+    assert.equal(hook.current.copiedKey, null);
+  });
+
+  test("popovers close on an outside click or Escape", async () => {
+    const escapes = [];
+    const hook = await renderHook(() => uiHooks.usePopover((event) => escapes.push(event.key)));
+    const show = () => act(() => hook.current.setOpen(true));
+    const send = (type, key) =>
+      act(() => fakes.document.dispatchEvent(Object.assign(new Event(type), { key })));
+    let inside = true;
+    hook.current.anchorRef.current = { contains: () => inside };
+
+    await show();
+    await send("click");
+    await send("keydown", "a");
+    assert.equal(hook.current.open, true);
+    inside = false;
+    await send("click");
+    assert.equal(hook.current.open, false);
+    await show();
+    await send("keydown", "Escape");
+    assert.equal(hook.current.open, false);
+    assert.deepEqual(escapes, ["Escape"]);
   });
 
   test("a new profile starts from the default settings and deleted lists leave every profile", async () => {

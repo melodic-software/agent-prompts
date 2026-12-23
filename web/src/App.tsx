@@ -84,59 +84,12 @@ export function App() {
         ) : app.nav === "vocabulary" ? (
           <VocabularyView
             manifest={manifest}
-            allVocabs={app.vocab.allVocabs}
-            localVocabs={app.vocab.localVocabs}
-            allPresets={app.vocab.allVocabPresets}
-            selectedVocabSet={app.vocab.selectedVocabSet}
-            selectedVocabs={app.vocab.selectedVocabs}
-            vocabMode={app.vocab.vocabMode}
-            activeFlowId={app.vocab.activeFlowId}
-            activeFlowModifiers={app.vocab.activeFlowModifiers}
-            activeDomainSlug={app.vocab.activeDomainSlug}
-            allDomainFilter={app.vocab.allDomainFilter}
-            presetDomainFilter={app.vocab.presetDomainFilter}
-            presetSearch={app.vocab.presetSearch}
-            presetType={app.vocab.presetType}
-            activeSubGroup={app.vocab.activeSubGroup}
-            inspectingVocabId={app.vocab.inspectingVocabId}
-            inspectContext={app.vocab.inspectContext}
-            search={app.vocab.vocabSearch}
-            scope={app.vocab.vocabScope}
-            sort={app.vocab.vocabSort}
-            density={app.vocab.vocabDensity}
-            page={app.vocab.vocabPage}
-            onlySelected={app.vocab.vocabOnlySelected}
-            copyMode={app.vocab.vocabCopyMode}
+            vocab={app.vocab}
             renderView={app.renderView}
             refPin={app.sessionOverrides.refPin}
             docsByPath={app.docsByPath}
             pendingHash={app.pendingHash}
             onConsumeHash={app.clearPendingHash}
-            onModeChange={app.vocab.setVocabMode}
-            onSelectFlow={app.vocab.setActiveFlowId}
-            onToggleFlowModifier={app.vocab.toggleFlowModifier}
-            onDrillDomain={app.vocab.drillIntoDomain}
-            onAllDomainFilterChange={app.vocab.setAllDomainFilter}
-            onPresetDomainFilterChange={app.vocab.setPresetDomainFilter}
-            onPresetSearchChange={app.vocab.setPresetSearch}
-            onPresetTypeChange={app.vocab.setPresetType}
-            onOpenPresetsForDomain={app.vocab.openPresetsForDomain}
-            onSubGroupChange={app.vocab.setActiveSubGroup}
-            onInspectVocab={app.vocab.setInspectingVocabId}
-            onSearchChange={app.vocab.setVocabSearch}
-            onScopeChange={app.vocab.setVocabScope}
-            onSortChange={app.vocab.setVocabSort}
-            onDensityChange={app.vocab.setVocabDensity}
-            onPageChange={app.vocab.setVocabPage}
-            onOnlySelectedChange={app.vocab.setVocabOnlySelected}
-            onCopyModeChange={app.vocab.setVocabCopyMode}
-            onToggleSelect={app.vocab.toggleVocabSelection}
-            onClearSelection={app.vocab.clearVocabSelection}
-            onApplyPreset={app.vocab.applyPreset}
-            onAddPreset={app.vocab.addPresetToSelection}
-            onApplyImportedSlugs={app.vocab.applyImportedSlugs}
-            onSaveCustomPreset={app.vocab.saveCustomPreset}
-            onDeleteCustomPreset={app.vocab.deleteCustomPreset}
             onAttachToComposer={app.attachVocabsToComposer}
             onNewLocalVocab={() => {
               setEditingLocalVocab(null);
@@ -177,10 +130,7 @@ export function App() {
             page={app.page}
             pageSize={18}
             pinned={app.pinned}
-            onSearchChange={(val) => {
-              app.setSearch(val);
-              app.setPage(1);
-            }}
+            onSearchChange={app.setSearch}
             onCategoryChange={(cat) => {
               app.setCategory(cat);
               app.setPage(1);

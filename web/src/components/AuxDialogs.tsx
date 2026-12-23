@@ -200,7 +200,11 @@ export function LocalPromptDialog(props: LocalPromptDialogProps) {
               <button type="button" className="btn btn-secondary" onClick={onClose}>
                 Cancel
               </button>
-              <button type="submit" className="btn btn-primary">
+              <button
+                type="submit"
+                className="btn btn-primary"
+                disabled={!title.trim() || !summary.trim() || !body.trim()}
+              >
                 Save prompt
               </button>
             </div>

@@ -1,5 +1,3 @@
-import { useEffect, useRef, useState } from "react";
-
 import { buildAssembledPrompt } from "../domain/assemble.ts";
 import { filterAndSortPrompts } from "../domain/filter.ts";
 import { resolveActiveRuleDocs } from "../domain/lifecycleStages.ts";
@@ -17,6 +15,7 @@ import type {
   VocabDoc,
   VocabPreset,
 } from "../domain/types.ts";
+import { useCopiedKey } from "../state/uiHooks.ts";
 import { Icon } from "./Icons.tsx";
 import { InlineCodeText } from "./MarkdownContent.tsx";
 import { ParametersCard } from "./ParametersCard.tsx";
@@ -286,14 +285,7 @@ export function ComposerView(props: ComposerViewProps) {
     onBrowseVocabulary,
   } = props;
 
-  const [copiedPrompt, setCopiedPrompt] = useState(false);
-  const copyTimerRef = useRef<number | null>(null);
-
-  useEffect(() => {
-    return () => {
-      if (copyTimerRef.current !== null) window.clearTimeout(copyTimerRef.current);
-    };
-  }, []);
+  const { copiedKey, markCopied } = useCopiedKey();
 
   const assembled = buildAssembledPrompt({
     manifest,
@@ -322,14 +314,6 @@ export function ComposerView(props: ComposerViewProps) {
         pinned,
       })
     : [];
-
-  function handleCopyPrompt() {
-    void onCopyText(assembled.text, undefined, () => {
-      setCopiedPrompt(true);
-      if (copyTimerRef.current !== null) window.clearTimeout(copyTimerRef.current);
-      copyTimerRef.current = window.setTimeout(() => setCopiedPrompt(false), 1500);
-    });
-  }
 
   return (
     <>
@@ -373,13 +357,13 @@ export function ComposerView(props: ComposerViewProps) {
           <ComposerHeader
             item={item}
             isPinned={pinned.has(item.slug)}
-            copiedPrompt={copiedPrompt}
+            copiedPrompt={copiedKey !== null}
             modKey={modKey}
             rawUrl={`${rawBaseUrl(manifest, eff.refPin)}/${item.primaryPath}`}
             onEditLocalPrompt={onEditLocalPrompt}
             onTogglePin={onTogglePin}
             onCopyUrl={(url) => void onCopyText(url, "Copied raw GitHub URL")}
-            onCopyPrompt={handleCopyPrompt}
+            onCopyPrompt={() => void onCopyText(assembled.text, undefined, () => markCopied())}
           />
 
           <DeprecationCallout item={item} onSelectPrompt={onSelectPrompt} />

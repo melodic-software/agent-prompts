@@ -92,10 +92,7 @@ export function ProfileVocabField(props: ProfileVocabFieldProps) {
     [allVocabs, selectedSlugs],
   );
   const selectedSet = useMemo(() => new Set(selectedDocs.map((d) => d.slug)), [selectedDocs]);
-  const filtered = useMemo(
-    () => filterVocabDocs(allVocabs, query, "All", selectedSet),
-    [allVocabs, query, selectedSet],
-  );
+  const filtered = useMemo(() => filterVocabDocs(allVocabs, query), [allVocabs, query]);
 
   function toggleSlug(slug: string) {
     if (disabled) return;

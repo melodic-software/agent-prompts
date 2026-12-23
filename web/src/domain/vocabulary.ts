@@ -141,8 +141,8 @@ function matchesVocabTerms(doc: VocabDoc, terms: readonly string[]): boolean {
 export function filterVocabDocs(
   docs: readonly VocabDoc[],
   query: string,
-  cluster: string,
-  selectedIds: ReadonlySet<string>,
+  cluster = "All",
+  selectedIds: ReadonlySet<string> = new Set(),
   onlyLocal = false,
 ): VocabDoc[] {
   const terms = parseSearchTerms(query);

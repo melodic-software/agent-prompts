@@ -1,7 +1,6 @@
-import { useEffect, useRef, useState } from "react";
-
 import { filterAndSortPrompts, getCategories, paginateItems } from "../domain/filter.ts";
 import type { Profile, PromptItem, SortMode } from "../domain/types.ts";
+import { useCopiedKey, usePopover } from "../state/uiHooks.ts";
 import { Icon } from "./Icons.tsx";
 import { InlineCodeText } from "./MarkdownContent.tsx";
 import { SearchField } from "./SearchField.tsx";
@@ -120,34 +119,8 @@ export function CatalogView(props: CatalogViewProps) {
     onClearFilters,
   } = props;
 
-  const [optionsOpen, setOptionsOpen] = useState(false);
-  const [copiedSlug, setCopiedSlug] = useState<string | null>(null);
-  const optionsRef = useRef<HTMLDivElement>(null);
-  const timerRef = useRef<number | null>(null);
-
-  useEffect(() => {
-    if (!optionsOpen) return;
-    function onDocClick(event: MouseEvent) {
-      if (optionsRef.current && !optionsRef.current.contains(event.target as Node)) {
-        setOptionsOpen(false);
-      }
-    }
-    function onKeyDown(event: KeyboardEvent) {
-      if (event.key === "Escape") setOptionsOpen(false);
-    }
-    document.addEventListener("click", onDocClick);
-    document.addEventListener("keydown", onKeyDown);
-    return () => {
-      document.removeEventListener("click", onDocClick);
-      document.removeEventListener("keydown", onKeyDown);
-    };
-  }, [optionsOpen]);
-
-  useEffect(() => {
-    return () => {
-      if (timerRef.current !== null) window.clearTimeout(timerRef.current);
-    };
-  }, []);
+  const options = usePopover();
+  const { copiedKey, markCopied } = useCopiedKey();
 
   const filtered = filterAndSortPrompts({
     prompts,
@@ -160,14 +133,6 @@ export function CatalogView(props: CatalogViewProps) {
   const categories = getCategories(prompts, pinned);
   const hasDeprecatedItems = prompts.some((p) => p.status === "deprecated");
   const paged = paginateItems(filtered, page, pageSize);
-
-  function handleQuickCopy(item: PromptItem) {
-    onQuickCopy(item, () => {
-      setCopiedSlug(item.slug);
-      if (timerRef.current !== null) window.clearTimeout(timerRef.current);
-      timerRef.current = window.setTimeout(() => setCopiedSlug(null), 1500);
-    });
-  }
 
   return (
     <div className="catalog-shell">
@@ -203,14 +168,14 @@ export function CatalogView(props: CatalogViewProps) {
           <Icon name="plus" small /> New local prompt
         </button>
 
-        <div className="popover-anchor" ref={optionsRef}>
+        <div className="popover-anchor" ref={options.anchorRef}>
           <button
             type="button"
             className="btn btn-secondary btn-sm"
-            aria-expanded={optionsOpen}
+            aria-expanded={options.open}
             aria-controls="catalogOptionsPopover"
             data-testid="catalog-more-btn"
-            onClick={() => setOptionsOpen((v) => !v)}
+            onClick={() => options.setOpen((v) => !v)}
           >
             <Icon name="more" small /> Options
           </button>
@@ -219,7 +184,7 @@ export function CatalogView(props: CatalogViewProps) {
             id="catalogOptionsPopover"
             className="popover-panel"
             style={{ width: 250 }}
-            hidden={!optionsOpen}
+            hidden={!options.open}
           >
             <div className="field">
               <label className="field-label" htmlFor="moreSortSelect">
@@ -275,10 +240,10 @@ export function CatalogView(props: CatalogViewProps) {
               key={item.slug}
               item={item}
               isPinned={pinned.has(item.slug)}
-              copied={copiedSlug === item.slug}
+              copied={copiedKey === item.slug}
               onOpenPrompt={onOpenPrompt}
               onTogglePin={onTogglePin}
-              onQuickCopy={handleQuickCopy}
+              onQuickCopy={(prompt) => onQuickCopy(prompt, () => markCopied(prompt.slug))}
             />
           ))}
         </ul>

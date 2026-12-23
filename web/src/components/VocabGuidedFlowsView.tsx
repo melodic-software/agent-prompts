@@ -72,11 +72,9 @@ function FlowStageCard(props: FlowStageCardProps) {
 
   const estTokens = useMemo(() => estimateVocabTokens(resolvedDocs), [resolvedDocs]);
   const allLoaded =
-    stageSlugs.length > 0 &&
     stageSlugs.every((slug) => selectedVocabSet.has(slug)) &&
     selectedVocabSet.size === stageSlugs.length;
   const stageLabel = `${flow.name} · Stage ${stage.order}: ${stage.name}`;
-  const isPrevis = stage.isPrevis || stage.order === 1;
 
   function handleCopyBrief() {
     const text = buildFlowStageBrief({
@@ -91,7 +89,7 @@ function FlowStageCard(props: FlowStageCardProps) {
 
   return (
     <article
-      className={`flow-stage-card ${isPrevis ? "is-previs" : ""}`}
+      className={`flow-stage-card ${stage.isPrevis ? "is-previs" : ""}`}
       data-testid={`flow-stage-${stage.order}`}
     >
       <div className="flow-stage-top">
@@ -100,7 +98,7 @@ function FlowStageCard(props: FlowStageCardProps) {
           <h3 className="flow-stage-name">{stage.name}</h3>
         </div>
         <div className="flow-stage-badges">
-          {isPrevis ? (
+          {stage.isPrevis ? (
             <span className="flow-previs-pill">Cheap Alignment / Pre-Vis Gate</span>
           ) : null}
           <span className="scope-badge tabular">
@@ -197,7 +195,7 @@ export function VocabGuidedFlowsView(props: VocabGuidedFlowsViewProps) {
 
   return (
     <div className="vocab-flows-view" data-testid="vocab-guided-flows">
-      {flows.length === 0 || !activeFlow ? (
+      {activeFlow === null ? (
         <div className="vocab-empty-panel">
           <p>
             No guided flows found in <code>prompts/vocabulary/flows.md</code> yet. Switch to Explore

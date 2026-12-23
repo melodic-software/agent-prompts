@@ -7,6 +7,7 @@ import {
   isRepoVocab,
   resolveVocabSlugs,
 } from "../domain/vocabulary.ts";
+import { usePopover } from "../state/uiHooks.ts";
 import { Icon } from "./Icons.tsx";
 import { SearchField } from "./SearchField.tsx";
 
@@ -31,40 +32,20 @@ export function VocabPickerCard(props: VocabPickerCardProps) {
     onBrowseAll,
   } = props;
 
-  const [open, setOpen] = useState(false);
   const [query, setQuery] = useState("");
-  const anchorRef = useRef<HTMLDivElement>(null);
   const triggerRef = useRef<HTMLButtonElement>(null);
   const inputRef = useRef<HTMLInputElement>(null);
+  const { open, setOpen, anchorRef } = usePopover((event) => {
+    event.preventDefault();
+    triggerRef.current?.focus();
+  });
 
   useEffect(() => {
-    if (!open) return;
-    inputRef.current?.focus();
-    function onDocClick(event: MouseEvent) {
-      if (anchorRef.current && !anchorRef.current.contains(event.target as Node)) {
-        setOpen(false);
-      }
-    }
-    function onKeyDown(event: KeyboardEvent) {
-      if (event.key === "Escape") {
-        event.preventDefault();
-        setOpen(false);
-        triggerRef.current?.focus();
-      }
-    }
-    document.addEventListener("click", onDocClick);
-    document.addEventListener("keydown", onKeyDown);
-    return () => {
-      document.removeEventListener("click", onDocClick);
-      document.removeEventListener("keydown", onKeyDown);
-    };
+    if (open) inputRef.current?.focus();
   }, [open]);
 
   const attachedSet = useMemo(() => new Set(attachedVocabs.map((v) => v.slug)), [attachedVocabs]);
-  const filtered = useMemo(
-    () => filterVocabDocs(allVocabs, query, "All", attachedSet),
-    [allVocabs, query, attachedSet],
-  );
+  const filtered = useMemo(() => filterVocabDocs(allVocabs, query), [allVocabs, query]);
   const clusters = useMemo(() => Array.from(new Set(filtered.map((d) => d.cluster))), [filtered]);
 
   const repoCount = attachedVocabs.filter(isRepoVocab).length;

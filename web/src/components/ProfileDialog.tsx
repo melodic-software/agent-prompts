@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 
+import { CONTEXT_LOADING_MODES, DELIVERY_MODES } from "../domain/effectiveSettings.ts";
 import { LIFECYCLE_STAGE_SPECS } from "../domain/lifecycleStages.ts";
-import { createProfileDefaults } from "../domain/sources.ts";
 import type {
   ContextLoading,
   DeliveryMode,
@@ -54,36 +54,33 @@ export function ProfileDialog(props: ProfileDialogProps) {
   const [confirmDelete, setConfirmDelete] = useState(false);
 
   const selected = findProfile(profiles, editingId);
-  const [editedDraft, setDraft] = useState<Profile | null>(selected);
-  const draft =
-    editedDraft?.optInDeploy && selected?.id === editedDraft.id ? selected : editedDraft;
+  const [edits, setEdits] = useState<{
+    readonly source: Profile | null;
+    readonly draft: Profile;
+  } | null>(null);
+  const draft = edits?.source === selected ? edits.draft : selected;
 
   useEffect(() => {
     const dlg = dialogRef.current;
     if (!dlg) return;
     if (open && !dlg.open) {
       setEditingId(activeProfileId);
-      const initial = findProfile(profiles, activeProfileId);
-      setDraft(initial ? { ...initial } : null);
+      setEdits(null);
       setConfirmDelete(false);
       dlg.showModal();
     } else if (!open && dlg.open) {
       dlg.close();
     }
-  }, [open, activeProfileId, profiles]);
+  }, [open, activeProfileId]);
+
+  function setDraft(next: Profile) {
+    setEdits({ source: selected, draft: next });
+  }
 
   function selectProfileToEdit(profileId: string) {
     setEditingId(profileId);
-    const found = findProfile(profiles, profileId);
-    setDraft(found ? { ...found } : null);
+    setEdits(null);
     setConfirmDelete(false);
-  }
-
-  function handleCreate() {
-    const newId = onCreateProfile();
-    setEditingId(newId);
-    setConfirmDelete(false);
-    setDraft({ id: newId, name: "New profile", ...createProfileDefaults() });
   }
 
   function handleSubmit(event: React.FormEvent<HTMLFormElement>) {
@@ -125,7 +122,7 @@ export function ProfileDialog(props: ProfileDialogProps) {
             <ProfileSidebar
               profiles={profiles}
               activeId={draft?.id}
-              onCreate={handleCreate}
+              onCreate={() => selectProfileToEdit(onCreateProfile())}
               onSelect={selectProfileToEdit}
               onExportJson={onExportJson}
               onImportJson={onImportJson}
@@ -166,10 +163,11 @@ export function ProfileDialog(props: ProfileDialogProps) {
                         setDraft({ ...draft, deliveryMode: e.target.value as DeliveryMode })
                       }
                     >
-                      <option value="ask-before-merge">ask-before-merge</option>
-                      <option value="end-to-end">end-to-end</option>
-                      <option value="ask-before-commit">ask-before-commit</option>
-                      <option value="read-only">read-only</option>
+                      {DELIVERY_MODES.map((mode) => (
+                        <option key={mode} value={mode}>
+                          {mode}
+                        </option>
+                      ))}
                     </select>
                   </div>
 
@@ -186,8 +184,11 @@ export function ProfileDialog(props: ProfileDialogProps) {
                         setDraft({ ...draft, contextLoading: e.target.value as ContextLoading })
                       }
                     >
-                      <option value="progressive">progressive</option>
-                      <option value="exhaustive">exhaustive</option>
+                      {CONTEXT_LOADING_MODES.map((mode) => (
+                        <option key={mode} value={mode}>
+                          {mode}
+                        </option>
+                      ))}
                     </select>
                   </div>
                 </div>
@@ -358,7 +359,7 @@ export function ProfileDialog(props: ProfileDialogProps) {
                   />
                 </div>
 
-                {confirmDelete ? (
+                {confirmDelete && !locked ? (
                   <div className="callout">
                     <span>Delete this profile from browser storage?</span>
                     <div style={{ display: "flex", gap: 8 }}>
@@ -396,11 +397,7 @@ export function ProfileDialog(props: ProfileDialogProps) {
                     <button
                       type="button"
                       className="btn btn-secondary btn-sm"
-                      onClick={() => {
-                        const copy = onDuplicateProfile(selected ?? draft);
-                        setEditingId(copy.id);
-                        setDraft({ ...copy });
-                      }}
+                      onClick={() => selectProfileToEdit(onDuplicateProfile(draft).id)}
                     >
                       Duplicate to custom
                     </button>
