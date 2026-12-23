@@ -570,14 +570,14 @@ validate_starters() {
   done
   if ((starters > 0)) && [[ ! -f "$starters_readme" ]]; then fail "missing starters catalog: $starters_readme"; fi
   self_contained_file="$STARTERS_DIR/$SELF_CONTAINED_FILENAME"
-  if [[ ! -f "$self_contained_file" ]]; then
-    fail "missing self-contained starter: $self_contained_file"
-  else
+  if [[ -f "$self_contained_file" ]]; then
     local expected_sc
     expected_sc="$(expected_self_contained "$RAW_REPO_BASE_URL/$DEFAULT_PROMPTS_DIR")"
     if ! cmp -s "$self_contained_file" <(printf '%s\n' "$expected_sc"); then
       fail "$self_contained_file drifted from $ROOT_FILE (must match $ROOT_FILE with $PROMPTS_BASE_PLACEHOLDER substituted plus exact task footer)"
     fi
+  else
+    fail "missing self-contained starter: $self_contained_file"
   fi
   validate_standalone_stops
 }
@@ -697,13 +697,13 @@ validate_task_slice() {
   slice_readme="$slice_dir/$CATALOG_FILENAME"
   # shellcheck disable=SC2034  # outside-limit: verify_slice_member_linked reads it by name, which ShellCheck cannot follow: https://www.shellcheck.net/wiki/SC2034
   local -A slice_readme_targets=()
-  if [[ ! -f "$slice_readme" ]]; then
-    fail "task slice missing ${CATALOG_FILENAME}: $slice_dir"
-  else
+  if [[ -f "$slice_readme" ]]; then
     normalize_path_var "$slice_readme"
     if [[ -f "$tasks_readme" && -z "${task_catalog_targets[$REPLY]:-}" ]]; then fail_orphan "task slice not cataloged in $tasks_readme: $slice_dir"; fi
     collect_linked_targets "$slice_readme" "$slice_dir" slice_readme_targets
     validate_raw_urls_in_file "$slice_readme" "task"
+  else
+    fail "task slice missing ${CATALOG_FILENAME}: $slice_dir"
   fi
   has_prompt=0
   prompt_file="$slice_dir/$TASK_PROMPT_FILENAME"

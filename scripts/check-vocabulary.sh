@@ -425,10 +425,10 @@ validate_flow_slice_link() {
     fail "unknown vocabulary slice '$link_slug' in $VOCAB_FLOWS:$ln -> $target"
   elif [[ "$owner" != "$link_dom" ]]; then
     fail "wrong domain folder for slice '$link_slug' in $VOCAB_FLOWS:$ln -> $target (actual folder: ${owner}/${link_slug}.md)"
-  elif [[ ! -f "$VOCAB_DIR/$target" ]]; then
-    fail "unresolved slice link in $VOCAB_FLOWS:$ln -> $target"
-  else
+  elif [[ -f "$VOCAB_DIR/$target" ]]; then
     FLOW_OR_PRESET_REACHED["$link_slug"]=1
+  else
+    fail "unresolved slice link in $VOCAB_FLOWS:$ln -> $target"
   fi
 }
 
