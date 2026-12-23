@@ -3,6 +3,7 @@
 ## Scientific Debugging Methodology
 
 - Scientific method debugging (observe, hypothesize, predict, verify)
+- Steps to reproduce, expected result, and actual result (the core of a useful fault report)
 - Minimal Reproducible Example (MRE / MCVE)
 - Single-hypothesis testing
 - Binary search fault isolation
@@ -15,8 +16,9 @@
 - Conditional breakpoints and watchpoints
 - Structured trace logging
 - Post-mortem inspection (core dumps, heap snapshots, thread dumps)
+- Debug symbols / source maps (files that lead from a released build back to the names and lines of its source code)
 - Runtime memory and concurrency sanitizers (ASan, UBSan, TSan, MSan, LSan)
-- Record-and-replay (time-travel) debugging
+- Record-and-replay / time-travel debugging (one run of a program is recorded, then repeated exactly and stepped through forward or backward)
 
 ## Fault and Defect Taxonomy
 
@@ -25,6 +27,7 @@
 - Mandelbug (complex environment-dependent fault)
 - Schroedinbug (latent defect exposed by inspection)
 - Aging-related bug (leaks, handle exhaustion, state drift)
+- Crash vs. hang (the program ends vs. it still runs but no longer answers)
 - Off-by-one (fencepost) error
 - Race condition and data race
 - Time-of-Check to Time-of-Use (TOCTOU)

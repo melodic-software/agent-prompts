@@ -49,7 +49,7 @@
 - Tone-paraphrase vs. verbatim dialogue choices
 - Timed choices and silence-as-choice
 - Conditional dialogue gating (stats, inventory, history)
-- Context-sensitive barks and combat callouts
+- Context-sensitive barks and combat callouts (bark: a short spoken line that shows what a character has noticed or is about to do)
 - Bark cooldowns, priority, and interruption rules
 - Systemic ambient banter and crowd chatter
 - Quest state machines (undiscovered, active, failed, complete)

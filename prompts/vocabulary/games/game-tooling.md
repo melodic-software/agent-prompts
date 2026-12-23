@@ -18,10 +18,12 @@
 - Immediate-mode world debug primitives (lines, boxes, spheres, arcs, depth-test, X-ray, TTL)
 - Physics debug gizmos (colliders, contact manifolds, surface normals, velocity vectors, sleep state)
 - Navigation and AI gizmos (NavMesh polygons, steering vectors, perception cones, path corridors)
+- AI decision log / visual logger (records what each character noticed and chose, with the reason, to step through after the session)
 - Camera, shadow-cascade, and culling-frustum visualizers
 - Overdraw and shader-complexity heatmaps
 - Mip-level and texel-density checkerboard overlays
 - Render-pass and G-buffer channel isolation (albedo, normals, roughness, depth, motion vectors)
+- GPU frame capture (all graphics commands of one picture are recorded, so that each step can be inspected later)
 - NaN/Inf and invalid-normal pixel-highlight overlays
 - Detached free-cam with player-input isolation
 
@@ -37,7 +39,7 @@
 - Pause, single-tick `+1` frame-step, and time-scale scrubbing controls
 - Deterministic PRNG seed selector and scenario pinning
 - State-snapshot save/restore bookmarks for rapid defect isolation
-- Input replay vs. state replay (stores what the player pressed and runs the rules again, so the rules must repeat exactly vs. stores what the game world did and shows that)
+- Input replay vs. state replay vs. session replay (stores what the player pressed and runs the rules again, so the rules must repeat exactly vs. stores what the game world did and shows that vs. shows what one person saw, rebuilt from recorded page changes or pictures)
 - Replay timeline scrubber with per-tick state-hash desync markers
 - Input history display (a running on-screen list of the last inputs)
 
