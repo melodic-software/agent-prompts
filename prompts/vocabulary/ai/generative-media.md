@@ -47,6 +47,7 @@
 - Video quality evaluation (FVD, temporal flicker, motion smoothness)
 - Audio generation metrics (FAD, speaker similarity, speech WER)
 - Artifact triage (anatomy errors, text legibility, 3D Janus faces)
+- AI slop (low-quality generated content, often with errors, that nobody asked for)
 - Style-memorization, near-duplicate, and licensing-provenance audits
 - Synthetic-media provenance hygiene (watermarks, parameter manifests)
 - Content-credential (C2PA) cryptographic edit-chain provenance manifests

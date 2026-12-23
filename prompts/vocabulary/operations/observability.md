@@ -12,6 +12,7 @@
 - Standardized telemetry semantic conventions
 - Continuous profiling (CPU, memory, lock, wall-clock)
 - Continuous-profiling flamegraph-to-trace correlation
+- Flight recorder (the last seconds of a trace stay in memory and are saved only when something goes wrong)
 - Logs-to-traces correlation
 - Metric-to-trace exemplars
 - Trace-derived RED metrics (span-to-metric aggregation)

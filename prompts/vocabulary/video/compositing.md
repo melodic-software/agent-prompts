@@ -9,7 +9,7 @@
 - Disjoint-over and conjoint-over merges for shared-edge alpha seams
 - Concatenated 2D/3D transforms avoiding multi-pass resampling softness
 - Bounding-box (BBox) hygiene and overscan ROI margins for filter kernels
-- Multi-pass AOV reassembly (diffuse, specular, reflection, SSS, emission)
+- Render passes / AOVs (one picture put out in separate parts, such as diffuse, specular, reflection, SSS, and emission, to be mixed later)
 - Cryptomatte anti-aliased ID mattes for object, material, and asset pulls
 - Deep compositing (multi-sample Z-depth holdouts for hair and smoke)
 
@@ -30,6 +30,7 @@
 
 - 1-point, 2-point, and 4-point corner-pin 2D tracking (T/R/S solves)
 - Planar surface tracking (homography screen inserts and set extensions)
+- Matte painting (a painted or assembled picture that extends a real or modeled place)
 - Optical-flow UV STMap warping for non-rigid cloth and skin paint fixes
 - 3D camera matchmove solves (focal length, backplate, reprojection error)
 - Rigid 6-DOF object tracking aligning CG props inside moving plates

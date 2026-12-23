@@ -47,6 +47,7 @@
 
 - Seamless party formation, ready-checks, and leader transfers
 - Cross-party invite codes, join-session links, and presence status
+- Same-screen vs. streamed local play (people share one display vs. one computer runs the game and streams it to friends who join from afar)
 - Mid-queue practice range and loadout tinkering
 - Post-match stay-as-team and quick-rematch flows
 - Live spectator cameras (free-cam, player-POV, tactical overhead)

@@ -27,7 +27,8 @@
 - Normal mapping (tangent-space vs. object-space, MikkTSpace)
 - Bump / height maps
 - Parallax occlusion mapping (POM)
-- Displacement / tessellation
+- Tessellation (the graphics card cuts a coarse shape into many small triangles)
+- Displacement mapping (a height picture moves the surface itself, so bumps are real shape; often used with tessellation)
 - Detail maps
 - Triplanar mapping
 - Texture bombing / stochastic anti-tiling

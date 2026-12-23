@@ -85,6 +85,7 @@
 - Incremental game: clicker vs. idle game (numbers grow by repeated input vs. mostly by themselves; the player buys faster growth)
 - Photography game (taking pictures of things in the game world is the main task; often they are scored)
 - Party game (easy, short contests for a group)
+- Minigame (a short, self-contained game with its own rules inside a larger one)
 - Social deduction game (players try to uncover each other's hidden roles or teams while some bluff)
 - Virtual social world (very many real people meet through avatars, talk, dress up, and visit; no set goal to win)
 - Fitness game / exergame vs. location-based game (body movement is the control and exercise the aim vs. the player's real position drives the game)

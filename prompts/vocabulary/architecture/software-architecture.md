@@ -25,6 +25,7 @@
 - Encapsulation
 - Minimal stable public surfaces
 - Dependency inversion
+- Inversion of control / Hollywood principle ("don't call us, we'll call you": the framework decides when your code runs)
 - Acyclic dependency principle
 
 ## Modular and Distributed Topologies

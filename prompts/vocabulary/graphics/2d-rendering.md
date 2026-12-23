@@ -29,6 +29,7 @@
 - Foreground-background parallax render buckets
 - Horizon-anchored vs. world-anchored parallax zoom compensation
 - Seamless horizontal and vertical parallax wrap-around tiling
+- Multiplane backdrop (a painted place split into layers at different distances, so that a moving view gives it depth)
 - Stencil-masked portal cutouts and reveal silhouettes
 - Planar clip rectangles and scissor-box layer masking
 

@@ -37,6 +37,7 @@
 - Impulse vs. force
 - Restitution (bounciness)
 - Static and dynamic friction / Coulomb friction cone
+- Physical material / surface type (a label on a surface that sets friction and bounce, and by which the game picks footstep sounds and impact marks)
 - Simulation islands
 - Island sort-order and SIMD cross-platform determinism hazards
 - Sleeping / island deactivation

@@ -26,7 +26,7 @@ Code craftsmanship, defect-focused review, developer interfaces across APIs/SDKs
 | Title | File | Scope | Related | When to Load |
 | :--- | :--- | :--- | :--- | :--- |
 | Frontend Architecture | [frontend-architecture.md](frontend-architecture.md) | Web | `browser-internals`, `web-performance`, `design-systems`, `software-architecture` | SSR/CSR/islands hydration, reactivity, component trees, state/async caching, local-first sync, routing, and bundling |
-| Browser Internals | [browser-internals.md](browser-internals.md) | Web | `frontend-architecture`, `web-performance`, `runtime-performance`, `security` | Critical rendering path, layout/paint/composite layers, event loop, workers, cross-origin isolation, storage, and WebAssembly |
+| Browser Internals | [browser-internals.md](browser-internals.md) | Web | `frontend-architecture`, `web-performance`, `runtime-performance`, `security` | Critical rendering path, layout/paint/composite layers, event loop, user activation, workers, cross-origin isolation, storage, and WebAssembly |
 | Web Performance | [web-performance.md](web-performance.md) | Web | `browser-internals`, `frontend-architecture`, `runtime-performance`, `observability` | Core Web Vitals (LCP, INP, CLS), main-thread responsiveness, resource hints, speculation rules, media budgets, and RUM |
 
 ### Build Tooling

@@ -21,6 +21,8 @@
 - `requestAnimationFrame` pre-paint callbacks and frame-aligned batching
 - `requestIdleCallback` deadline-bounded background scheduling
 - Passive event listeners for non-blocking touch and wheel scrolling
+- Transient vs. sticky user activation (a click or key press moments ago, needed for fullscreen or pointer lock, vs. any earlier one, which lets a page play sound)
+- Pointer lock (a page captures the mouse for endless movement; the browser always keeps a way out, usually Escape, and lost focus ends it)
 - `IntersectionObserver`, `ResizeObserver`, and `MutationObserver` timing
 - Shadow DOM encapsulation (open/closed roots and `<slot>` projection)
 - Composed event retargeting across shadow boundaries

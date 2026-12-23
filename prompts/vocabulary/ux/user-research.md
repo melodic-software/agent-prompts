@@ -35,7 +35,7 @@
 - Conjoint choice-modeling studies quantifying relative feature utility and pricing trade-offs
 - Psychometrically sound survey design (balanced scales, single-barreled questions, randomized order, attention checks)
 - Top-tasks frequency surveys isolating the vital few high-impact user goals from long-tail noise
-- Behavioral telemetry and session-replay triangulation linking quantitative funnel drops to qualitative causes
+- Behavioral telemetry and session-replay triangulation linking quantitative funnel drops to qualitative causes (session replay: a video-like reproduction of one person's real visit)
 - Longitudinal cohort sentiment tracking distinguishing short-lived novelty spikes from durable value
 - Quantitative usability and findability benchmarking with explicit confidence intervals across release milestones
 

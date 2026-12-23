@@ -26,6 +26,11 @@
 - Y2K aesthetic (late 1990s to early 2000s: blobby electronics, chrome, silver, gradients, tight shiny clothes, wraparound sunglasses)
 - 1990s techno and rave graphics (record sleeves and flyers: loud flat colors, bold or tiny technical lettering, invented company logos, dense repeated lines)
 
+## Dry Land and Its Weather
+
+- Mesa vs. butte (broad flat-topped mountain with at least one steep side vs. smaller one with steep slopes on all sides)
+- Haboob (a dust or sand storm whose front edge arrives as a high wall; sight drops fast and the wind rises)
+
 ## Costume, Stage, and Dream Logic
 
 - Graffiti street style (painted letters, stickers, sneakers, caps, headphones, loud patterns)

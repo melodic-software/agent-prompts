@@ -44,7 +44,7 @@
 - GPU-driven rendering / indirect draws
 - Culling (frustum, occlusion, distance, backface, subpixel)
 - Hierarchical Z-buffer (HZB)
-- LOD (level of detail) / HLOD / impostors
+- LOD (level of detail: simpler shapes for things farther from the camera) / HLOD / impostors
 - Asset streaming
 - Virtualized geometry / meshlets / mesh shaders
 - Post-transform vertex cache / mesh quantization
@@ -53,7 +53,8 @@
 - Ray marching / signed distance fields (SDF) / sphere tracing
 - Alpha to coverage / alpha testing vs. alpha blending
 - Order-independent transparency (OIT)
-- Dynamic resolution scaling / variable rate shading (VRS)
+- Dynamic resolution scaling (fewer pixels are drawn while the graphics card is overloaded, so that the frame rate holds)
+- Variable rate shading (VRS)
 
 ## Virtual Camera, Post-Processing, and Temporal Stability
 
