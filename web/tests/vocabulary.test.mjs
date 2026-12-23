@@ -1,8 +1,5 @@
 import assert from "node:assert/strict";
-import fs from "node:fs";
-import path from "node:path";
 import { describe, test } from "node:test";
-import { fileURLToPath } from "node:url";
 
 import {
   parseRootVocabularyReadme,
@@ -43,15 +40,22 @@ import {
   normalizeLocalVocab,
   normalizeProfile,
 } from "../src/state/storage.ts";
+import { findVocab, manifest } from "./support.mjs";
 
-const testDir = path.dirname(fileURLToPath(import.meta.url));
-const manifestPath = path.resolve(testDir, "../src/generated/manifest.json");
-const manifest = JSON.parse(fs.readFileSync(manifestPath, "utf8"));
-
-function findVocab(slug) {
-  const found = manifest.vocabularies.find((v) => v.slug === slug);
-  assert.ok(found, `Expected vocabulary ${slug} in generated manifest`);
-  return found;
+function makeLocalVocab(fields) {
+  return {
+    path: "",
+    domainSlug: "local",
+    domain: "Custom",
+    cluster: "Custom",
+    subGroup: "Local",
+    tierOrder: 99,
+    scope: ["Local"],
+    related: [],
+    updatedAt: "2026-12-20",
+    isLocal: true,
+    ...fields,
+  };
 }
 
 describe("vocabulary domain helpers", () => {
@@ -138,28 +142,18 @@ describe("vocabulary domain helpers", () => {
 
   test("buildVocabCompactUrls emits nested raw URLs for repo vocabs and inline fallback for local lists", () => {
     const typography = findVocab("typography");
-    const localDoc = {
+    const localDoc = makeLocalVocab({
       id: "local-billing",
       slug: "local-billing",
       title: "Billing Domain",
-      path: "",
-      domainSlug: "local",
-      domain: "Custom",
-      cluster: "Custom",
-      subGroup: "Local",
-      tierOrder: 99,
-      scope: ["Local"],
-      related: [],
       previewTerms: ["Double-entry posting", "Idempotency key"],
       summary: "Ledger terms",
       headings: ["Ledger"],
       termCount: 2,
       lines: 5,
       bytes: 64,
-      updatedAt: "2026-12-20",
       content: "# Billing Domain\n\n## Ledger\n\n- Double-entry posting\n- Idempotency key",
-      isLocal: true,
-    };
+    });
 
     assert.equal(getVocabDomainKey(typography), "design");
     assert.equal(getVocabDomainKey(localDoc), "local");
@@ -178,28 +172,18 @@ describe("vocabulary domain helpers", () => {
   });
 
   test("filterVocabDocs searches across title, slug, cluster, headings, and bulleted terms", () => {
-    const localDoc = {
+    const localDoc = makeLocalVocab({
       id: "local-custom",
       slug: "local-custom",
       title: "Payments Glossary",
-      path: "",
-      domainSlug: "local",
-      domain: "Custom",
-      cluster: "Custom",
-      subGroup: "Local",
-      tierOrder: 99,
-      scope: ["Local"],
-      related: [],
       previewTerms: ["Nostro account reconciliation"],
       summary: "Settlement concepts",
       headings: ["Clearing"],
       termCount: 1,
       lines: 4,
       bytes: 48,
-      updatedAt: "2026-12-20",
       content: "# Payments Glossary\n\n## Clearing\n\n- Nostro account reconciliation",
-      isLocal: true,
-    };
+    });
     const allDocs = [...manifest.vocabularies, localDoc];
 
     const byBulletTerm = filterVocabDocs(allDocs, "x-height kerning", "All", new Set());
@@ -276,16 +260,21 @@ describe("vocabulary domain helpers", () => {
 
   test("filterAndSortVocabDocs enforces Macro->Micro tier ordering, domain/scope/selected filters, and sort modes", () => {
     const domainOrder = new Map(manifest.vocabDomains.map((d, idx) => [d.slug, idx]));
-    const gamesTiered = filterAndSortVocabDocs({
-      docs: manifest.vocabularies,
-      query: "",
+    const listVocabs = (options) =>
+      filterAndSortVocabDocs({
+        docs: manifest.vocabularies,
+        query: "",
+        domainSlug: "all",
+        subGroup: "all",
+        scope: "all",
+        onlySelected: false,
+        selectedIds: new Set(),
+        domainOrder,
+        ...options,
+      });
+    const gamesTiered = listVocabs({
       domainSlug: "games",
-      subGroup: "all",
-      scope: "all",
-      onlySelected: false,
-      selectedIds: new Set(),
       sort: "tier",
-      domainOrder,
     });
     const expectedGamesCount = manifest.vocabularies.filter((v) => v.domainSlug === "games").length;
     assert.equal(gamesTiered.length, expectedGamesCount);
@@ -296,30 +285,17 @@ describe("vocabulary domain helpers", () => {
       );
     }
 
-    const scoped2d = filterAndSortVocabDocs({
-      docs: manifest.vocabularies,
-      query: "",
+    const scoped2d = listVocabs({
       domainSlug: "graphics",
-      subGroup: "all",
       scope: "2D",
-      onlySelected: false,
-      selectedIds: new Set(),
       sort: "title",
-      domainOrder,
     });
     assert.ok(scoped2d.length >= 4);
     assert.ok(scoped2d.every((d) => d.scope.includes("2D")));
 
-    const selectedFirst = filterAndSortVocabDocs({
-      docs: manifest.vocabularies,
-      query: "",
-      domainSlug: "all",
-      subGroup: "all",
-      scope: "all",
-      onlySelected: false,
+    const selectedFirst = listVocabs({
       selectedIds: new Set(["audio-dsp"]),
       sort: "selected",
-      domainOrder,
     });
     assert.equal(selectedFirst[0]?.slug, "audio-dsp");
   });
@@ -644,17 +620,23 @@ describe("vocabulary domain helpers", () => {
     const audioDocs = manifest.vocabularies.filter((v) => v.domainSlug === "audio");
     const audioIdx = audioDocs.findIndex((v) => v.slug === "audio-dsp");
 
-    const outOfContext = resolveInspectorNavigation({
-      doc: audioDsp,
-      domain: audioDomain,
-      allVocabs: manifest.vocabularies,
-      vocabBySlug,
+    const navigate = (options) =>
+      resolveInspectorNavigation({
+        doc: audioDsp,
+        domain: audioDomain,
+        allVocabs: manifest.vocabularies,
+        vocabBySlug,
+        inspectContext: null,
+        activeDomain: null,
+        ...options,
+      });
+
+    const outOfContext = navigate({
       inspectContext: {
         sourceLabel: "Web Application · Stage 3",
         slugs: ["typography", "layout", "game-feel"],
       },
       vocabMode: "flows",
-      activeDomain: null,
     });
     assert.equal(outOfContext.backLabel, "Web Application · Stage 3");
     assert.equal(outOfContext.sourceLabel, audioDomain?.title);
@@ -663,60 +645,31 @@ describe("vocabulary domain helpers", () => {
     assert.equal(outOfContext.prevDoc?.slug ?? null, audioDocs[audioIdx - 1]?.slug ?? null);
     assert.equal(outOfContext.nextDoc?.slug ?? null, audioDocs[audioIdx + 1]?.slug ?? null);
 
-    const fromFlows = resolveInspectorNavigation({
-      doc: audioDsp,
-      domain: audioDomain,
-      allVocabs: manifest.vocabularies,
-      vocabBySlug,
-      inspectContext: null,
+    const fromFlows = navigate({
       vocabMode: "flows",
-      activeDomain: null,
     });
     assert.equal(fromFlows.backLabel, "Guided Flows");
     assert.equal(fromFlows.sourceLabel, audioDomain?.title);
 
-    const fromAll = resolveInspectorNavigation({
-      doc: audioDsp,
-      domain: audioDomain,
-      allVocabs: manifest.vocabularies,
-      vocabBySlug,
-      inspectContext: null,
+    const fromAll = navigate({
       vocabMode: "all",
-      activeDomain: null,
     });
     assert.equal(fromAll.backLabel, "All Lists");
 
-    const fromPresets = resolveInspectorNavigation({
-      doc: audioDsp,
-      domain: audioDomain,
-      allVocabs: manifest.vocabularies,
-      vocabBySlug,
-      inspectContext: null,
+    const fromPresets = navigate({
       vocabMode: "packages",
-      activeDomain: null,
     });
     assert.equal(fromPresets.backLabel, "Presets");
 
-    const fromActiveDomain = resolveInspectorNavigation({
-      doc: audioDsp,
-      domain: audioDomain,
-      allVocabs: manifest.vocabularies,
-      vocabBySlug,
-      inspectContext: null,
+    const fromActiveDomain = navigate({
       vocabMode: "domains",
       activeDomain: designDomain,
     });
     assert.equal(fromActiveDomain.backLabel, designDomain?.title);
     assert.equal(fromActiveDomain.sourceLabel, audioDomain?.title);
 
-    const fromDomainsLanding = resolveInspectorNavigation({
-      doc: audioDsp,
-      domain: audioDomain,
-      allVocabs: manifest.vocabularies,
-      vocabBySlug,
-      inspectContext: null,
+    const fromDomainsLanding = navigate({
       vocabMode: "domains",
-      activeDomain: null,
     });
     assert.equal(fromDomainsLanding.backLabel, "All Domains");
   });
