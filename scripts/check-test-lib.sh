@@ -13,7 +13,7 @@ assert_pass() {
   local name="$1"
   shift
   local out rc=0
-  out="$("$VALIDATOR" "$@" 2>&1)" || rc=$?
+  out="$("${VALIDATOR_LINK:-$VALIDATOR}" "$@" 2>&1)" || rc=$?
   if ((rc == 0)); then
     passed=$((passed + 1))
     printf 'PASS: %s\n' "$name"

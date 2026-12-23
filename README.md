@@ -36,7 +36,8 @@ agent-prompts/
 │   ├── check-prompts.test.sh              # Hermetic positive/negative test suite for check-prompts.sh
 │   ├── check-test-lib.sh                  # Shared assertions and fixture helpers for both test suites
 │   ├── check-vocabulary.sh                # Vocabulary validator called by check-prompts.sh
-│   └── check-vocabulary.test.sh           # Hermetic positive/negative test suite for check-vocabulary.sh
+│   ├── check-vocabulary.test.sh           # Hermetic positive/negative test suite for check-vocabulary.sh
+│   └── lib/check-common.sh                # Helpers sourced by both validators
 ├── .github/workflows/
 │   ├── maintenance-check-links-online.yml # Weekly and manual online link check via lychee
 │   ├── pr-require-checks.yml              # CI pipeline (run-checks, check-prompts, check-web, workflow audit)

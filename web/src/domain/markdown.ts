@@ -169,7 +169,7 @@ function renderInlineMarkdown(
   return s.replace(/%%MDCODE(\d+)%%/g, (_, idx: string) => codeSlots[Number(idx)] ?? "");
 }
 
-function splitTableRow(row: string): string[] {
+export function splitTableRow(row: string): string[] {
   return row
     .trim()
     .replace(/^\|/, "")
