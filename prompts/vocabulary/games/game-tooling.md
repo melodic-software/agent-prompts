@@ -23,7 +23,6 @@
 - Overdraw and shader-complexity heatmaps
 - Mip-level and texel-density checkerboard overlays
 - Render-pass and G-buffer channel isolation (albedo, normals, roughness, depth, motion vectors)
-- GPU frame capture (all graphics commands of one picture are recorded, so that each step can be inspected later)
 - NaN/Inf and invalid-normal pixel-highlight overlays
 - Detached free-cam with player-input isolation
 

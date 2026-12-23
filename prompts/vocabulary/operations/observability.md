@@ -12,7 +12,7 @@
 - Standardized telemetry semantic conventions
 - Continuous profiling (CPU, memory, lock, wall-clock)
 - Continuous-profiling flamegraph-to-trace correlation
-- Breadcrumbs (a trail of small events from before an error, sent along with its report)
+- Breadcrumbs / breadcrumb log (a trail of small events from before an error, sent along with its report)
 - Flight recorder (the last seconds of a trace stay in memory and are saved only when something goes wrong)
 - Logs-to-traces correlation
 - Metric-to-trace exemplars

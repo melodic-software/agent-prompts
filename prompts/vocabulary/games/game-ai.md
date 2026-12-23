@@ -4,7 +4,7 @@
 
 - Finite state machine / FSM (one active state at a time, such as patrol or flee, with a rule for every switch)
 - Hierarchical state machine / HFSM (a state can hold a whole state machine, so that a group of states shares its switches)
-- Behavior tree (branches stand in order of importance and the first that can run wins; built from selector, sequence, parallel, and decorator nodes)
+- Behavior tree (tasks run from the root down and report success, failure, or still running; a selector tries its children in order until one works, a sequence runs them until one fails; also parallel and decorator nodes)
 - Blackboard memory (named facts that the decision logic reads, kept apart from that logic)
 - Utility AI (scores every possible action from many considerations and picks among the best; response curves, consideration scoring)
 - Dual-utility and bucketed Utility AI selection
@@ -50,7 +50,7 @@
 
 - Offline vs. online learning (happens while nobody plays, as a rule before release, vs. goes on while a person plays; a prepared trick that opens after a counted event is neither)
 - Reinforcement learning vs. imitation learning (improves by trial and error toward a reward vs. copies recorded play)
-- Self-play (a learner trains against itself, so that its opponent is always equally strong)
+- Self-play (a learner trains against copies of itself, the current one or earlier ones)
 - Policy (the rule, often a trained network, that decides the next action from what the character observes)
 - Player modeling (a computed picture of how one person plays, feels, or will act next, by which a game can adapt)
 - Language-model character (a language model supplies speech and intent, while faster ordinary rules handle movement and reflexes)
