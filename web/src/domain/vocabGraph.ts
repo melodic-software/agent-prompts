@@ -83,15 +83,9 @@ export function getVocabDomainKey(doc: VocabDoc): string {
   return doc.isLocal ? "local" : "custom";
 }
 
-export function getVocabFamilyKey(
-  doc: VocabDoc,
-  domainBySlug?: ReadonlyMap<string, VocabDomain>,
-): string {
+export function getVocabFamilyKey(doc: VocabDoc): string {
   if (doc.isLocal || doc.domainSlug === "local" || doc.domainSlug === "custom") return "local";
-  if (doc.familySlug) return doc.familySlug;
-  const domain = domainBySlug?.get(doc.domainSlug);
-  if (domain?.familySlug) return domain.familySlug;
-  return "software-craft";
+  return doc.familySlug;
 }
 
 export function groupDomainsByFamily(domains: readonly VocabDomain[]): readonly VocabFamilyGroup[] {

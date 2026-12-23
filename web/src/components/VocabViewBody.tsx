@@ -52,7 +52,6 @@ export function VocabViewBody(props: VocabViewBodyProps) {
         domain={domainBySlug.get(inspectingDoc.domainSlug) ?? null}
         allVocabs={allVocabs}
         vocabBySlug={vocabBySlug}
-        domainBySlug={domainBySlug}
         inspectContext={viewProps.inspectContext}
         vocabMode={viewProps.vocabMode}
         activeDomain={activeDomain}
@@ -83,7 +82,6 @@ export function VocabViewBody(props: VocabViewBodyProps) {
         activeFlowId={viewProps.activeFlowId}
         activeModifierIds={viewProps.activeFlowModifiers}
         vocabBySlug={vocabBySlug}
-        domainBySlug={domainBySlug}
         selectedVocabSet={selectedVocabSet}
         copyMode={viewProps.copyMode}
         rawBase={rawBase}

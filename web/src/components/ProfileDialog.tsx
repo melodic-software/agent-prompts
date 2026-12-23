@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 
 import { LIFECYCLE_STAGE_SPECS } from "../domain/lifecycleStages.ts";
+import { createProfileDefaults } from "../domain/sources.ts";
 import type {
   ContextLoading,
   DeliveryMode,
@@ -9,7 +10,7 @@ import type {
   Profile,
   VocabDoc,
 } from "../domain/types.ts";
-import { resolveVocabDocs } from "../domain/vocabulary.ts";
+import { resolveVocabSlugs } from "../domain/vocabulary.ts";
 import { Icon } from "./Icons.tsx";
 import { ProfileSidebar, ProfileVocabField } from "./ProfileVocabField.tsx";
 
@@ -82,23 +83,7 @@ export function ProfileDialog(props: ProfileDialogProps) {
     const newId = onCreateProfile();
     setEditingId(newId);
     setConfirmDelete(false);
-    setDraft({
-      id: newId,
-      name: "New profile",
-      deliveryMode: "ask-before-merge",
-      contextLoading: "progressive",
-      defaultScope: "",
-      harness: "auto",
-      outputMode: "compact",
-      wrapperOn: true,
-      lifecycleStage: "auto",
-      customRuleRefs: [],
-      codingStyleOn: false,
-      voiceSteOn: false,
-      defaultVocabs: [],
-      url: "",
-      body: "",
-    });
+    setDraft({ id: newId, name: "New profile", ...createProfileDefaults() });
   }
 
   function handleSubmit(event: React.FormEvent<HTMLFormElement>) {
@@ -108,7 +93,7 @@ export function ProfileDialog(props: ProfileDialogProps) {
       ...draft,
       name: draft.builtin ? "Universal" : draft.name.trim() || "Untitled profile",
       defaultScope: draft.defaultScope.trim(),
-      defaultVocabs: resolveVocabDocs(allVocabs, draft.defaultVocabs ?? []).map((d) => d.slug),
+      defaultVocabs: resolveVocabSlugs(allVocabs, draft.defaultVocabs ?? []),
       url: draft.builtin ? "" : draft.url.trim(),
       body: draft.builtin ? "" : draft.body,
     });

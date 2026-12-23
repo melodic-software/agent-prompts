@@ -58,7 +58,11 @@ interface ComposerViewProps {
   readonly onResetSession: () => void;
   readonly onSaveSessionToProfile: () => void;
   readonly onRenderViewChange: (mode: RenderView) => void;
-  readonly onCopyText: (text: string, toastMessage?: string) => Promise<void>;
+  readonly onCopyText: (
+    text: string,
+    toastMessage?: string,
+    onCopied?: () => void,
+  ) => Promise<void>;
   readonly onOpenDoc: (tab: ActiveTab, id: string, hash?: string) => void;
   readonly onBrowseVocabulary: () => void;
 }
@@ -320,7 +324,7 @@ export function ComposerView(props: ComposerViewProps) {
     : [];
 
   function handleCopyPrompt() {
-    void onCopyText(assembled.text).then(() => {
+    void onCopyText(assembled.text, undefined, () => {
       setCopiedPrompt(true);
       if (copyTimerRef.current !== null) window.clearTimeout(copyTimerRef.current);
       copyTimerRef.current = window.setTimeout(() => setCopiedPrompt(false), 1500);
