@@ -81,4 +81,5 @@
 ## Look Development and Graphics QA
 
 - Look development / reference matching / A/B captures / blind review
-- Visual regression testing / bisecting regressions / GPU frame capture
+- Visual regression testing / bisecting regressions
+- GPU frame capture (all graphics commands of one picture are recorded, so that each step can be inspected later)

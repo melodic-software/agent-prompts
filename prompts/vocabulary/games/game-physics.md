@@ -2,7 +2,7 @@
 
 ## Collision Detection Pipeline
 
-- Broad-phase vs. narrow-phase collision
+- Broad-phase vs. narrow-phase collision (a quick, rough search for bodies that might touch vs. the exact test of those bodies)
 - Sweep-and-prune (SAP)
 - Dynamic AABB tree / BVH
 - Spatial hash broad-phase
@@ -17,7 +17,7 @@
 - Conservative advancement (rotational CCD)
 - Swept time-of-impact (TOI) / anti-tunneling
 - Speculative contacts
-- Raycast / shapecast / sweep queries
+- Raycast vs. shapecast / sweep query (a straight line vs. a shape moved along one, each reporting what it hits)
 - Overlap queries
 - Batched / async spatial queries
 - Collision layers / bitmasks
@@ -56,7 +56,7 @@
 - Runge-Kutta (RK4) integration (smooth unconstrained ballistics / orbits)
 - High-frequency decoupled physics sub-stepping (240–480 Hz deterministic simulation ticks decoupled from render frame rate for vehicle suspension and stiff contacts)
 - Static vs. kinematic vs. dynamic rigid bodies
-- Trigger volumes
+- Trigger volumes (notice what enters or leaves them but stop nothing)
 - Character controller capsule sweep
 - Collide-and-slide / depenetration
 - Ground snapping / moving platform attachment

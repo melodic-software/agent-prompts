@@ -6,7 +6,7 @@
 - Linear color space / HDR rendering
 - Radiometry (radiant flux, irradiance, radiance, luminous intensity)
 - The rendering equation
-- Path tracing
+- Path tracing (draws a picture by following many random light paths through the scene; the more paths, the less grain)
 - Hardware ray tracing / ray queries
 - Acceleration structures (BVH / BLAS / TLAS)
 - GPU BVH construction and traversal (SAH, LBVH, wide stackless nodes)

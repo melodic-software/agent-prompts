@@ -1,6 +1,6 @@
 # Game Craft
 
-Core game design, difficulty design, genre taxonomy, tactile feel, level and encounter architecture, menus and settings around the play, economy balancing, real-time simulation and continuum physics, live-tuning tooling, procedural generation, and multiplayer netcode.
+Core game design, difficulty design, genre taxonomy, tactile feel, level and encounter architecture, menus and settings around the play, economy balancing, computer-controlled characters, real-time simulation and continuum physics, live-tuning tooling, procedural generation, and multiplayer netcode.
 
 ## Vocabulary Index
 
@@ -31,8 +31,8 @@ Core game design, difficulty design, genre taxonomy, tactile feel, level and enc
 | Game Architecture | [game-architecture.md](game-architecture.md) | Realtime | `runtime-performance`, `concurrency`, `realtime-rendering`, `game-production`, `game-tooling` | Fixed timesteps, ECS, data-oriented pools, event buses, world streaming, residency budgets, and save evolution |
 | Game Physics | [game-physics.md](game-physics.md) | Realtime, 2D, 3D | `game-math`, `continuum-physics`, `game-feel`, `racing-mechanics`, `character-animation` | Broad/narrow collision, CCD, sequential impulse/XPBD/Featherstone solvers, discrete rigid-body constraints, and character sweeps |
 | Continuum Physics | [continuum-physics.md](continuum-physics.md) | Realtime, 2D, 3D | `game-physics`, `game-math`, `gpu-programming`, `pbr-materials`, `game-vfx` | Eulerian/SPH/FLIP/MPM fluids, wave-buoyancy sync, XPBD/FEM cloth, falling-sand/DEM granular fracture, and aero/hydrodynamics |
-| Game Tooling | [game-tooling.md](game-tooling.md) | Realtime | `game-architecture`, `game-production`, `developer-experience`, `testing`, `realtime-rendering` | Immediate-mode live-tuning panels, CVars, in-world annotation pins, VCS config export, spatial debug gizmos, telemetry console, input and state replay, and headless verification bridges |
-| Game AI | [game-ai.md](game-ai.md) | Realtime | `level-design`, `encounter-design`, `stealth-mechanics`, `tactics-mechanics` | FSM/HFSM, behavior trees, utility AI, GOAP, perception, NavMesh, flow fields, and local avoidance |
+| Game Tooling | [game-tooling.md](game-tooling.md) | Realtime | `game-architecture`, `game-production`, `developer-experience`, `testing`, `realtime-rendering` | Immediate-mode live-tuning panels, CVars, in-world annotation pins, VCS config export, spatial debug gizmos, AI decision logs, telemetry console, input and state replay, and headless verification bridges |
+| Game AI | [game-ai.md](game-ai.md) | Realtime | `level-design`, `encounter-design`, `stealth-mechanics`, `horror-mechanics`, `tactics-mechanics`, `game-tooling` | FSM/HFSM, behavior trees, utility AI, GOAP, NPCs vs. bots, believability, perception, AI directors, learning, NavMesh, flow fields, and local avoidance |
 | Procedural Generation | [procedural-generation.md](procedural-generation.md) | Realtime, 2D, 3D | `roguelike-mechanics`, `level-design`, `tilemaps`, `simulation-systems` | Deterministic noise, WFC, dungeon grammars, expressive range, biome scattering, and terrain erosion |
 | Multiplayer Netcode | [multiplayer-netcode.md](multiplayer-netcode.md) | Realtime, Distributed | `multiplayer-design`, `networking`, `distributed-systems`, `security` | Server authority, prediction/reconciliation, lag compensation, rollback, snapshot delta compression, and anti-cheat |
 
