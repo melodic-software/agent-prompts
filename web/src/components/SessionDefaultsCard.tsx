@@ -1,6 +1,7 @@
+import { supportsVoiceSte } from "../domain/assemble.ts";
+import { CONTEXT_LOADING_MODES, DELIVERY_MODES } from "../domain/effectiveSettings.ts";
 import { getLifecycleStageSpec } from "../domain/lifecycleStages.ts";
 import type {
-  ContextLoading,
   DeliveryMode,
   EffectiveSettings,
   Manifest,
@@ -142,17 +143,18 @@ export function SessionDefaultsCard(props: SessionDefaultsCardProps) {
                   value={effective.deliveryMode}
                   onChange={(e) => onPatchSession({ deliveryMode: e.target.value as DeliveryMode })}
                 >
-                  <option value="ask-before-merge">ask-before-merge</option>
-                  <option value="end-to-end">end-to-end</option>
-                  <option value="ask-before-commit">ask-before-commit</option>
-                  <option value="read-only">read-only</option>
+                  {DELIVERY_MODES.map((mode) => (
+                    <option key={mode} value={mode}>
+                      {mode}
+                    </option>
+                  ))}
                 </select>
               </div>
 
               <div className="field">
                 <span className="field-label">Context loading</span>
                 <fieldset className="segmented" aria-label="Context loading">
-                  {(["progressive", "exhaustive"] as const).map((ctx: ContextLoading) => (
+                  {CONTEXT_LOADING_MODES.map((ctx) => (
                     <button
                       key={ctx}
                       type="button"
@@ -197,7 +199,7 @@ export function SessionDefaultsCard(props: SessionDefaultsCardProps) {
                 />
               </div>
 
-              {item.slug === "apply-simplified-technical-english" ? null : (
+              {supportsVoiceSte(item) ? (
                 <div className="switch-row">
                   <div>
                     <div style={{ fontWeight: 500 }}>80% STE voice override</div>
@@ -212,7 +214,7 @@ export function SessionDefaultsCard(props: SessionDefaultsCardProps) {
                     onClick={() => onPatchSession({ voiceSteOn: !effective.voiceSteOn })}
                   />
                 </div>
-              )}
+              ) : null}
 
               {effective.outputMode === "compact" ? (
                 <div className="switch-row">

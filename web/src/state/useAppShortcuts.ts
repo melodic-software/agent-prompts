@@ -27,7 +27,7 @@ export function useAppShortcuts(options: {
   readonly sessionOverrides: SessionOverrides;
   readonly paramValues: ParamValuesMap;
   readonly attachedVocabs: readonly VocabDoc[];
-  readonly copyText: (text: string, message?: string) => Promise<void>;
+  readonly copyText: (text: string, message?: string) => Promise<boolean>;
   readonly onOpenPicker: () => void;
 }) {
   const {

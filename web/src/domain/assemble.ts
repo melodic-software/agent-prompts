@@ -254,8 +254,12 @@ function buildInlinePrompt(ctx: AssemblyContext): string {
   return sections.join("\n\n---\n\n").trim();
 }
 
+export function supportsVoiceSte(item: PromptItem): boolean {
+  return item.slug !== STE_PROMPT_SLUG;
+}
+
 function findVoiceSteItem(manifest: Manifest, item: PromptItem): PromptItem | null {
-  if (item.slug === STE_PROMPT_SLUG) return null;
+  if (!supportsVoiceSte(item)) return null;
   return manifest.prompts.find((p) => p.slug === STE_PROMPT_SLUG) ?? null;
 }
 

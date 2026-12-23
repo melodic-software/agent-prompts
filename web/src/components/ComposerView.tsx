@@ -1,5 +1,3 @@
-import { useEffect, useRef, useState } from "react";
-
 import { buildAssembledPrompt } from "../domain/assemble.ts";
 import { filterAndSortPrompts } from "../domain/filter.ts";
 import { resolveActiveRuleDocs } from "../domain/lifecycleStages.ts";
@@ -17,6 +15,7 @@ import type {
   VocabDoc,
   VocabPreset,
 } from "../domain/types.ts";
+import { useCopiedKey } from "../state/uiHooks.ts";
 import { Icon } from "./Icons.tsx";
 import { InlineCodeText } from "./MarkdownContent.tsx";
 import { ParametersCard } from "./ParametersCard.tsx";
@@ -58,7 +57,7 @@ interface ComposerViewProps {
   readonly onResetSession: () => void;
   readonly onSaveSessionToProfile: () => void;
   readonly onRenderViewChange: (mode: RenderView) => void;
-  readonly onCopyText: (text: string, toastMessage?: string) => Promise<void>;
+  readonly onCopyText: (text: string, toastMessage?: string) => Promise<boolean>;
   readonly onOpenDoc: (tab: ActiveTab, id: string, hash?: string) => void;
   readonly onBrowseVocabulary: () => void;
 }
@@ -155,7 +154,7 @@ function ComposerActions(props: ComposerHeaderProps) {
           <Icon name="pin" />
         </button>
       )}
-      {!item.isLocal ? (
+      {item.isLocal ? null : (
         <button
           type="button"
           className="btn btn-secondary"
@@ -164,7 +163,7 @@ function ComposerActions(props: ComposerHeaderProps) {
         >
           <Icon name="link" small /> Copy URL
         </button>
-      ) : null}
+      )}
       <button
         type="button"
         className="btn btn-primary"
@@ -282,14 +281,7 @@ export function ComposerView(props: ComposerViewProps) {
     onBrowseVocabulary,
   } = props;
 
-  const [copiedPrompt, setCopiedPrompt] = useState(false);
-  const copyTimerRef = useRef<number | null>(null);
-
-  useEffect(() => {
-    return () => {
-      if (copyTimerRef.current !== null) window.clearTimeout(copyTimerRef.current);
-    };
-  }, []);
+  const { copiedKey, trackCopy } = useCopiedKey();
 
   const assembled = buildAssembledPrompt({
     manifest,
@@ -318,14 +310,6 @@ export function ComposerView(props: ComposerViewProps) {
         pinned,
       })
     : [];
-
-  function handleCopyPrompt() {
-    void onCopyText(assembled.text).then(() => {
-      setCopiedPrompt(true);
-      if (copyTimerRef.current !== null) window.clearTimeout(copyTimerRef.current);
-      copyTimerRef.current = window.setTimeout(() => setCopiedPrompt(false), 1500);
-    });
-  }
 
   return (
     <>
@@ -369,13 +353,13 @@ export function ComposerView(props: ComposerViewProps) {
           <ComposerHeader
             item={item}
             isPinned={pinned.has(item.slug)}
-            copiedPrompt={copiedPrompt}
+            copiedPrompt={copiedKey !== null}
             modKey={modKey}
             rawUrl={`${rawBaseUrl(manifest, eff.refPin)}/${item.primaryPath}`}
             onEditLocalPrompt={onEditLocalPrompt}
             onTogglePin={onTogglePin}
             onCopyUrl={(url) => void onCopyText(url, "Copied raw GitHub URL")}
-            onCopyPrompt={handleCopyPrompt}
+            onCopyPrompt={() => trackCopy(onCopyText(assembled.text))}
           />
 
           <DeprecationCallout item={item} onSelectPrompt={onSelectPrompt} />

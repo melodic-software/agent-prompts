@@ -19,7 +19,7 @@ interface VocabCuratorDialogProps {
   readonly rawBase: string;
   readonly onClose: () => void;
   readonly onSwitchMode: (mode: "recommend" | "import") => void;
-  readonly onCopyPrompt: (text: string) => Promise<void>;
+  readonly onCopyPrompt: (text: string) => Promise<boolean>;
   readonly onApplySlugs: (slugs: readonly string[], additive: boolean) => void;
 }
 

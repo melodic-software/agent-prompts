@@ -221,11 +221,11 @@ export async function copyToClipboard(text: string): Promise<boolean> {
     ta.style.cssText = "position:fixed;top:-9999px;left:-9999px;opacity:0;pointer-events:none;";
     document.body.appendChild(ta);
     ta.select();
-    document.execCommand("copy");
+    const copied = document.execCommand("copy");
     document.body.removeChild(ta);
     const sel = window.getSelection?.();
     if (sel) sel.removeAllRanges();
-    return true;
+    return copied;
   }
 }
 

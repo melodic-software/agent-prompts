@@ -19,7 +19,7 @@ interface DocReaderProps {
   readonly renderView: RenderView;
   readonly docsByPath: ReadonlyMap<string, DocLinkTarget>;
   readonly onRenderViewChange: (mode: RenderView) => void;
-  readonly onCopyText: (text: string, toastMessage?: string) => Promise<void>;
+  readonly onCopyText: (text: string, toastMessage?: string) => Promise<boolean>;
 }
 
 export function DocReader(props: DocReaderProps) {

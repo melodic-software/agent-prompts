@@ -1,5 +1,6 @@
 import { sameStringList } from "./assembleHelpers.ts";
 import type {
+  ContextLoading,
   DeliveryMode,
   EffectiveSettings,
   ParamValuesMap,
@@ -23,13 +24,17 @@ export const EMPTY_SESSION_OVERRIDES: SessionOverrides = {
   refPin: "main",
 };
 
+export const DELIVERY_MODES: readonly DeliveryMode[] = [
+  "ask-before-merge",
+  "end-to-end",
+  "ask-before-commit",
+  "read-only",
+];
+
+export const CONTEXT_LOADING_MODES: readonly ContextLoading[] = ["progressive", "exhaustive"];
+
 export function isDeliveryMode(value: unknown): value is DeliveryMode {
-  return (
-    value === "ask-before-merge" ||
-    value === "end-to-end" ||
-    value === "ask-before-commit" ||
-    value === "read-only"
-  );
+  return DELIVERY_MODES.some((mode) => mode === value);
 }
 
 function getBuiltinTaskDelivery(item: PromptItem, profile: Profile): DeliveryMode | null {

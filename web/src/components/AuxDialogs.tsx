@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 
+import { matchesSearchTerms, parseSearchTerms } from "../domain/filter.ts";
 import type { PromptItem } from "../domain/types.ts";
 import { Icon } from "./Icons.tsx";
 import { SearchField } from "./SearchField.tsx";
@@ -199,7 +200,11 @@ export function LocalPromptDialog(props: LocalPromptDialogProps) {
               <button type="button" className="btn btn-secondary" onClick={onClose}>
                 Cancel
               </button>
-              <button type="submit" className="btn btn-primary">
+              <button
+                type="submit"
+                className="btn btn-primary"
+                disabled={!title.trim() || !summary.trim() || !body.trim()}
+              >
                 Save prompt
               </button>
             </div>
@@ -238,14 +243,12 @@ export function QuickPickerDialog(props: QuickPickerDialogProps) {
     }
   }, [open]);
 
-  const terms = query.trim().toLowerCase().split(/\s+/).filter(Boolean);
-  const filtered = prompts.filter((p) => {
-    if (!showDeprecated && p.status === "deprecated") return false;
-    if (terms.length === 0) return true;
-    const hay =
-      `${p.title} ${p.category} ${p.summary} ${p.params.map((x) => x.name).join(" ")}`.toLowerCase();
-    return terms.every((word) => hay.includes(word));
-  });
+  const terms = parseSearchTerms(query);
+  const filtered = prompts.filter(
+    (p) =>
+      (showDeprecated || p.status !== "deprecated") &&
+      matchesSearchTerms([p.title, p.category, p.summary, ...p.params.map((x) => x.name)], terms),
+  );
 
   return (
     <dialog

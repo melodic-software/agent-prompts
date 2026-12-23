@@ -3,7 +3,6 @@ import { useMemo } from "react";
 import type {
   VocabCopyMode,
   VocabDoc,
-  VocabDomain,
   VocabFlow,
   VocabFlowStage,
   VocabInspectContext,
@@ -22,7 +21,6 @@ interface VocabGuidedFlowsViewProps {
   readonly activeFlowId: string;
   readonly activeModifierIds: ReadonlySet<string>;
   readonly vocabBySlug: ReadonlyMap<string, VocabDoc>;
-  readonly domainBySlug: ReadonlyMap<string, VocabDomain>;
   readonly selectedVocabSet: ReadonlySet<string>;
   readonly copyMode: VocabCopyMode;
   readonly rawBase: string;
@@ -40,7 +38,6 @@ interface FlowStageCardProps {
   readonly stage: VocabFlowStage;
   readonly stageSlugs: readonly string[];
   readonly vocabBySlug: ReadonlyMap<string, VocabDoc>;
-  readonly domainBySlug: ReadonlyMap<string, VocabDomain>;
   readonly selectedVocabSet: ReadonlySet<string>;
   readonly copyMode: VocabCopyMode;
   readonly rawBase: string;
@@ -56,7 +53,6 @@ function FlowStageCard(props: FlowStageCardProps) {
     stage,
     stageSlugs,
     vocabBySlug,
-    domainBySlug,
     selectedVocabSet,
     copyMode,
     rawBase,
@@ -76,11 +72,9 @@ function FlowStageCard(props: FlowStageCardProps) {
 
   const estTokens = useMemo(() => estimateVocabTokens(resolvedDocs), [resolvedDocs]);
   const allLoaded =
-    stageSlugs.length > 0 &&
     stageSlugs.every((slug) => selectedVocabSet.has(slug)) &&
     selectedVocabSet.size === stageSlugs.length;
   const stageLabel = `${flow.name} · Stage ${stage.order}: ${stage.name}`;
-  const isPrevis = stage.isPrevis || stage.order === 1;
 
   function handleCopyBrief() {
     const text = buildFlowStageBrief({
@@ -95,7 +89,7 @@ function FlowStageCard(props: FlowStageCardProps) {
 
   return (
     <article
-      className={`flow-stage-card ${isPrevis ? "is-previs" : ""}`}
+      className={`flow-stage-card ${stage.isPrevis ? "is-previs" : ""}`}
       data-testid={`flow-stage-${stage.order}`}
     >
       <div className="flow-stage-top">
@@ -104,7 +98,7 @@ function FlowStageCard(props: FlowStageCardProps) {
           <h3 className="flow-stage-name">{stage.name}</h3>
         </div>
         <div className="flow-stage-badges">
-          {isPrevis ? (
+          {stage.isPrevis ? (
             <span className="flow-previs-pill">Cheap Alignment / Pre-Vis Gate</span>
           ) : null}
           <span className="scope-badge tabular">
@@ -129,7 +123,7 @@ function FlowStageCard(props: FlowStageCardProps) {
       <div className="flow-stage-chips">
         {stageSlugs.map((slug) => {
           const doc = vocabBySlug.get(slug);
-          const family = doc ? getVocabFamilyKey(doc, domainBySlug) : "software-craft";
+          const family = doc ? getVocabFamilyKey(doc) : "software-craft";
           const isSelected = selectedVocabSet.has(slug);
           return (
             <button
@@ -182,7 +176,6 @@ export function VocabGuidedFlowsView(props: VocabGuidedFlowsViewProps) {
     activeFlowId,
     activeModifierIds,
     vocabBySlug,
-    domainBySlug,
     selectedVocabSet,
     copyMode,
     rawBase,
@@ -202,7 +195,7 @@ export function VocabGuidedFlowsView(props: VocabGuidedFlowsViewProps) {
 
   return (
     <div className="vocab-flows-view" data-testid="vocab-guided-flows">
-      {flows.length === 0 || !activeFlow ? (
+      {activeFlow === null ? (
         <div className="vocab-empty-panel">
           <p>
             No guided flows found in <code>prompts/vocabulary/flows.md</code> yet. Switch to Explore
@@ -298,7 +291,6 @@ export function VocabGuidedFlowsView(props: VocabGuidedFlowsViewProps) {
                   stage={stage}
                   stageSlugs={stageSlugs}
                   vocabBySlug={vocabBySlug}
-                  domainBySlug={domainBySlug}
                   selectedVocabSet={selectedVocabSet}
                   copyMode={copyMode}
                   rawBase={rawBase}

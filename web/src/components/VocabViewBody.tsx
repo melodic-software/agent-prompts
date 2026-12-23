@@ -43,7 +43,8 @@ export function VocabViewBody(props: VocabViewBodyProps) {
     onCopyStageBrief,
     onOpenRecommend,
   } = props;
-  const { manifest, allVocabs, localVocabs, allPresets, selectedVocabSet } = viewProps;
+  const { manifest, vocab } = viewProps;
+  const { allVocabs, localVocabs, selectedVocabSet } = vocab;
 
   if (inspectingDoc) {
     return (
@@ -52,9 +53,8 @@ export function VocabViewBody(props: VocabViewBodyProps) {
         domain={domainBySlug.get(inspectingDoc.domainSlug) ?? null}
         allVocabs={allVocabs}
         vocabBySlug={vocabBySlug}
-        domainBySlug={domainBySlug}
-        inspectContext={viewProps.inspectContext}
-        vocabMode={viewProps.vocabMode}
+        inspectContext={vocab.inspectContext}
+        vocabMode={vocab.vocabMode}
         activeDomain={activeDomain}
         selectedVocabSet={selectedVocabSet}
         relatedGraph={relatedGraph}
@@ -62,11 +62,11 @@ export function VocabViewBody(props: VocabViewBodyProps) {
         rawBase={rawBase}
         blobBase={blobBase}
         docsByPath={viewProps.docsByPath}
-        onBackToResults={() => viewProps.onInspectVocab(null)}
-        onBackToDomains={() => viewProps.onModeChange("domains")}
+        onBackToResults={() => vocab.setInspectingVocabId(null)}
+        onBackToDomains={() => vocab.setVocabMode("domains")}
         onDrillDomain={onDrillDomain}
         onInspect={onInspect}
-        onToggleSelect={viewProps.onToggleSelect}
+        onToggleSelect={vocab.toggleVocabSelection}
         onCopySingle={onCopySingle}
         onAttachSingle={(slug) => viewProps.onAttachToComposer([slug])}
         onEditLocalVocab={viewProps.onEditLocalVocab}
@@ -76,29 +76,28 @@ export function VocabViewBody(props: VocabViewBodyProps) {
     );
   }
 
-  if (viewProps.vocabMode === "flows") {
+  if (vocab.vocabMode === "flows") {
     return (
       <VocabGuidedFlowsView
         flows={manifest.vocabFlows}
-        activeFlowId={viewProps.activeFlowId}
-        activeModifierIds={viewProps.activeFlowModifiers}
+        activeFlowId={vocab.activeFlowId}
+        activeModifierIds={vocab.activeFlowModifiers}
         vocabBySlug={vocabBySlug}
-        domainBySlug={domainBySlug}
         selectedVocabSet={selectedVocabSet}
-        copyMode={viewProps.copyMode}
+        copyMode={vocab.vocabCopyMode}
         rawBase={rawBase}
-        onModeChange={viewProps.onModeChange}
-        onSelectFlow={viewProps.onSelectFlow}
-        onToggleModifier={viewProps.onToggleFlowModifier}
-        onLoadStage={viewProps.onApplyPreset}
-        onAddStage={viewProps.onAddPreset}
+        onModeChange={vocab.setVocabMode}
+        onSelectFlow={vocab.setActiveFlowId}
+        onToggleModifier={vocab.toggleFlowModifier}
+        onLoadStage={vocab.applyPreset}
+        onAddStage={vocab.addPresetToSelection}
         onCopyStageBrief={onCopyStageBrief}
         onInspect={onInspect}
       />
     );
   }
 
-  if (viewProps.vocabMode === "domains" && activeDomain) {
+  if (vocab.vocabMode === "domains" && activeDomain) {
     return (
       <VocabDomainDetail
         domain={activeDomain}
@@ -109,28 +108,28 @@ export function VocabViewBody(props: VocabViewBodyProps) {
         relatedGraph={relatedGraph}
         domainOrder={domainOrder}
         domainPresetCount={domainPresetCount}
-        activeSubGroup={viewProps.activeSubGroup}
-        scope={viewProps.scope}
-        onlySelected={viewProps.onlySelected}
-        search={viewProps.search}
-        density={viewProps.density}
-        onBackToDomains={() => viewProps.onModeChange("domains")}
+        activeSubGroup={vocab.activeSubGroup}
+        scope={vocab.vocabScope}
+        onlySelected={vocab.vocabOnlySelected}
+        search={vocab.vocabSearch}
+        density={vocab.vocabDensity}
+        onBackToDomains={() => vocab.setVocabMode("domains")}
         onDrillDomain={onDrillDomain}
-        onSubGroupChange={viewProps.onSubGroupChange}
-        onScopeChange={viewProps.onScopeChange}
-        onOnlySelectedChange={viewProps.onOnlySelectedChange}
-        onSearchChange={viewProps.onSearchChange}
-        onDensityChange={viewProps.onDensityChange}
-        onViewPackages={() => viewProps.onOpenPresetsForDomain(activeDomain.slug)}
+        onSubGroupChange={vocab.setActiveSubGroup}
+        onScopeChange={vocab.setVocabScope}
+        onOnlySelectedChange={vocab.setVocabOnlySelected}
+        onSearchChange={vocab.setVocabSearch}
+        onDensityChange={vocab.setVocabDensity}
+        onViewPackages={() => vocab.openPresetsForDomain(activeDomain.slug)}
         onOpenRecommend={onOpenRecommend}
-        onToggleSelect={viewProps.onToggleSelect}
+        onToggleSelect={vocab.toggleVocabSelection}
         onInspect={onInspect}
         onCopySingle={onCopySingle}
       />
     );
   }
 
-  if (viewProps.vocabMode === "domains") {
+  if (vocab.vocabMode === "domains") {
     return (
       <VocabDomainsLanding
         domains={manifest.vocabDomains}
@@ -140,18 +139,18 @@ export function VocabViewBody(props: VocabViewBodyProps) {
         selectedVocabSet={selectedVocabSet}
         relatedGraph={relatedGraph}
         domainOrder={domainOrder}
-        search={viewProps.search}
-        onSearchChange={viewProps.onSearchChange}
+        search={vocab.vocabSearch}
+        onSearchChange={vocab.setVocabSearch}
         onDrillDomain={onDrillDomain}
-        onSwitchToAll={() => viewProps.onModeChange("all")}
-        onToggleSelect={viewProps.onToggleSelect}
+        onSwitchToAll={() => vocab.setVocabMode("all")}
+        onToggleSelect={vocab.toggleVocabSelection}
         onInspect={onInspect}
         onCopySingle={onCopySingle}
       />
     );
   }
 
-  if (viewProps.vocabMode === "all") {
+  if (vocab.vocabMode === "all") {
     return (
       <VocabAllListsView
         domains={manifest.vocabDomains}
@@ -161,21 +160,21 @@ export function VocabViewBody(props: VocabViewBodyProps) {
         selectedVocabSet={selectedVocabSet}
         relatedGraph={relatedGraph}
         domainOrder={domainOrder}
-        domainFilter={viewProps.allDomainFilter}
-        scope={viewProps.scope}
-        onlySelected={viewProps.onlySelected}
-        search={viewProps.search}
-        sort={viewProps.sort}
-        density={viewProps.density}
-        page={viewProps.page}
-        onDomainFilterChange={viewProps.onAllDomainFilterChange}
-        onScopeChange={viewProps.onScopeChange}
-        onOnlySelectedChange={viewProps.onOnlySelectedChange}
-        onSearchChange={viewProps.onSearchChange}
-        onSortChange={viewProps.onSortChange}
-        onDensityChange={viewProps.onDensityChange}
-        onPageChange={viewProps.onPageChange}
-        onToggleSelect={viewProps.onToggleSelect}
+        domainFilter={vocab.allDomainFilter}
+        scope={vocab.vocabScope}
+        onlySelected={vocab.vocabOnlySelected}
+        search={vocab.vocabSearch}
+        sort={vocab.vocabSort}
+        density={vocab.vocabDensity}
+        page={vocab.vocabPage}
+        onDomainFilterChange={vocab.setAllDomainFilter}
+        onScopeChange={vocab.setVocabScope}
+        onOnlySelectedChange={vocab.setVocabOnlySelected}
+        onSearchChange={vocab.setVocabSearch}
+        onSortChange={vocab.setVocabSort}
+        onDensityChange={vocab.setVocabDensity}
+        onPageChange={vocab.setVocabPage}
+        onToggleSelect={vocab.toggleVocabSelection}
         onInspect={onInspect}
         onCopySingle={onCopySingle}
       />
@@ -188,18 +187,18 @@ export function VocabViewBody(props: VocabViewBodyProps) {
       allVocabs={allVocabs}
       vocabBySlug={vocabBySlug}
       domainBySlug={domainBySlug}
-      allPresets={allPresets}
-      domainFilter={viewProps.presetDomainFilter}
-      presetSearch={viewProps.presetSearch}
-      presetType={viewProps.presetType}
+      allPresets={vocab.allVocabPresets}
+      domainFilter={vocab.presetDomainFilter}
+      presetSearch={vocab.presetSearch}
+      presetType={vocab.presetType}
       selectedVocabSet={selectedVocabSet}
-      onDomainFilterChange={viewProps.onPresetDomainFilterChange}
-      onPresetSearchChange={viewProps.onPresetSearchChange}
-      onPresetTypeChange={viewProps.onPresetTypeChange}
-      onSelectPackage={viewProps.onApplyPreset}
-      onAddPackage={viewProps.onAddPreset}
+      onDomainFilterChange={vocab.setPresetDomainFilter}
+      onPresetSearchChange={vocab.setPresetSearch}
+      onPresetTypeChange={vocab.setPresetType}
+      onSelectPackage={vocab.applyPreset}
+      onAddPackage={vocab.addPresetToSelection}
       onAttachPackage={viewProps.onAttachToComposer}
-      onDeleteCustomPreset={viewProps.onDeleteCustomPreset}
+      onDeleteCustomPreset={vocab.deleteCustomPreset}
       onInspect={onInspect}
     />
   );

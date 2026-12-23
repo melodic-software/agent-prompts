@@ -56,7 +56,7 @@ export function useAppState(manifest: Manifest) {
   const [railOpen, setRailOpen] = useState(false);
   const [selectedSlug, setSelectedSlug] = useState(initial.selectedSlug);
   const [renderView, setRenderView] = useState<RenderView>("rendered");
-  const [search, setSearch] = useState("");
+  const [search, setSearchRaw] = useState("");
   const [category, setCategory] = useState("All");
   const [sort, setSort] = useState<SortMode>("pinned");
   const [showDeprecated, setShowDeprecated] = useState(false);
@@ -167,8 +167,10 @@ export function useAppState(manifest: Manifest) {
 
   const copyText = useCallback(
     async (text: string, message?: string) => {
-      await copyToClipboard(text);
-      if (message) toast.showToast(message);
+      const copied = await copyToClipboard(text);
+      if (!copied) toast.showToast("Could not copy to clipboard");
+      else if (message) toast.showToast(message);
+      return copied;
     },
     [toast.showToast],
   );
@@ -192,10 +194,14 @@ export function useAppState(manifest: Manifest) {
   const openDoc = useCallback(
     (tab: ActiveTab, id: string, hash?: string) => {
       setNav(tab);
-      if (tab === "rules") setSelectedRuleId(id);
-      else if (tab === "vocabulary") vocab.openVocabDoc(id, hash);
-      else if (tab === "guides") setActiveGuideId(id);
-      else if (tab === "prompts") {
+      if (tab === "rules") {
+        setSelectedRuleId(id);
+        setRuleSearch("");
+      } else if (tab === "vocabulary") vocab.openVocabDoc(id, hash);
+      else if (tab === "guides") {
+        setActiveGuideId(id);
+        setGuidesSearch("");
+      } else if (tab === "prompts") {
         setSelectedSlug(id);
         setView("composer");
       }
@@ -203,6 +209,11 @@ export function useAppState(manifest: Manifest) {
     },
     [vocab.openVocabDoc],
   );
+
+  function setSearch(value: string) {
+    setSearchRaw(value);
+    setPage(1);
+  }
 
   function showComposer() {
     setNav("prompts");

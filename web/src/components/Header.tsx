@@ -1,7 +1,6 @@
-import { useEffect, useRef, useState } from "react";
-
 import type { ActiveTab, Profile, ThemeMode, VocabDoc } from "../domain/types.ts";
 import { resolveVocabDocs } from "../domain/vocabulary.ts";
+import { usePopover } from "../state/uiHooks.ts";
 import { Icon } from "./Icons.tsx";
 
 interface HeaderProps {
@@ -58,26 +57,7 @@ export function Header(props: HeaderProps) {
     onOpenShortcuts,
   } = props;
 
-  const [popoverOpen, setPopoverOpen] = useState(false);
-  const anchorRef = useRef<HTMLDivElement>(null);
-
-  useEffect(() => {
-    if (!popoverOpen) return;
-    function onDocClick(event: MouseEvent) {
-      if (anchorRef.current && !anchorRef.current.contains(event.target as Node)) {
-        setPopoverOpen(false);
-      }
-    }
-    function onKeyDown(event: KeyboardEvent) {
-      if (event.key === "Escape") setPopoverOpen(false);
-    }
-    document.addEventListener("click", onDocClick);
-    document.addEventListener("keydown", onKeyDown);
-    return () => {
-      document.removeEventListener("click", onDocClick);
-      document.removeEventListener("keydown", onKeyDown);
-    };
-  }, [popoverOpen]);
+  const { open: popoverOpen, setOpen: setPopoverOpen, anchorRef } = usePopover();
 
   const overridesEffective =
     overridesOn && Boolean(activeProfile.body.trim() || activeProfile.url.trim());

@@ -26,7 +26,6 @@ interface VocabInspectorProps {
   readonly domain: VocabDomain | null;
   readonly allVocabs: readonly VocabDoc[];
   readonly vocabBySlug: ReadonlyMap<string, VocabDoc>;
-  readonly domainBySlug: ReadonlyMap<string, VocabDomain>;
   readonly inspectContext: VocabInspectContext | null;
   readonly vocabMode: VocabViewMode;
   readonly activeDomain: VocabDomain | null;
@@ -85,15 +84,13 @@ interface RelatedAsidePanelProps {
   readonly title: string;
   readonly emptyLabel: string;
   readonly items: readonly VocabDoc[];
-  readonly domainBySlug: ReadonlyMap<string, VocabDomain>;
   readonly selectedVocabSet: ReadonlySet<string>;
   readonly onInspect: (slug: string) => void;
   readonly onToggleSelect: (slug: string) => void;
 }
 
 function RelatedAsidePanel(props: RelatedAsidePanelProps) {
-  const { title, emptyLabel, items, domainBySlug, selectedVocabSet, onInspect, onToggleSelect } =
-    props;
+  const { title, emptyLabel, items, selectedVocabSet, onInspect, onToggleSelect } = props;
   const [expanded, setExpanded] = useState(false);
   const needsCap = items.length > RELATED_PREVIEW_CAP;
   const visibleItems = expanded || !needsCap ? items : items.slice(0, RELATED_PREVIEW_CAP);
@@ -109,7 +106,7 @@ function RelatedAsidePanel(props: RelatedAsidePanelProps) {
             <RelatedItemRow
               key={item.slug}
               item={item}
-              familyKey={getVocabFamilyKey(item, domainBySlug)}
+              familyKey={getVocabFamilyKey(item)}
               selected={selectedVocabSet.has(item.slug)}
               onInspect={onInspect}
               onToggleSelect={onToggleSelect}
@@ -138,7 +135,6 @@ export function VocabInspector(props: VocabInspectorProps) {
     domain,
     allVocabs,
     vocabBySlug,
-    domainBySlug,
     inspectContext,
     vocabMode,
     activeDomain,
@@ -160,7 +156,7 @@ export function VocabInspector(props: VocabInspectorProps) {
     onCopyUrl,
   } = props;
 
-  const familyKey = getVocabFamilyKey(doc, domainBySlug);
+  const familyKey = getVocabFamilyKey(doc);
   const selected = selectedVocabSet.has(doc.slug);
   const estTokens = useMemo(() => estimateVocabTokens([doc]), [doc]);
 
@@ -345,7 +341,6 @@ export function VocabInspector(props: VocabInspectorProps) {
             title={`Related in ${doc.domain}`}
             emptyLabel="None inside this domain"
             items={sameDomain}
-            domainBySlug={domainBySlug}
             selectedVocabSet={selectedVocabSet}
             onInspect={(slug) => onInspect(slug, inspectContext)}
             onToggleSelect={onToggleSelect}
@@ -356,7 +351,6 @@ export function VocabInspector(props: VocabInspectorProps) {
             title="Adjacent across other domains"
             emptyLabel="No cross-domain ties listed"
             items={crossDomain}
-            domainBySlug={domainBySlug}
             selectedVocabSet={selectedVocabSet}
             onInspect={(slug) => onInspect(slug, inspectContext)}
             onToggleSelect={onToggleSelect}

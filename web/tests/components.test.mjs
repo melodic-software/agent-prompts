@@ -3,14 +3,35 @@ import fs from "node:fs";
 import path from "node:path";
 import { after, before, describe, test } from "node:test";
 import { fileURLToPath } from "node:url";
+
 import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
 import { createServer } from "vite";
+
+import { createDefaultUniversalProfile } from "../src/domain/sources.ts";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const manifest = JSON.parse(
   fs.readFileSync(path.join(root, "src/generated/manifest.json"), "utf8"),
 );
+
+function findProps(node, matches) {
+  if (Array.isArray(node)) {
+    return node.reduce((found, child) => found ?? findProps(child, matches), null);
+  }
+  if (!node?.props) return null;
+  return matches(node.props) ? node.props : findProps(node.props.children, matches);
+}
+
+function typeInto(id, value) {
+  return (tree) => findProps(tree, (props) => props.id === id).onChange({ target: { value } });
+}
+
+function Probe({ component, run }) {
+  const tree = component(run.props);
+  run.props = { ...run.props, ...run.steps.shift()?.(tree) };
+  return tree;
+}
 
 describe("rendered views", () => {
   let server;
@@ -30,6 +51,53 @@ describe("rendered views", () => {
     const module = await server.ssrLoadModule(`/src/components/${name}.tsx`);
     return renderToStaticMarkup(createElement(module[name], props));
   }
+
+  async function renderSteps(name, initialProps, steps, file = name) {
+    const module = await server.ssrLoadModule(`/src/components/${file}.tsx`);
+    const run = { props: initialProps, steps: [...steps] };
+    return renderToStaticMarkup(createElement(Probe, { component: module[name], run }));
+  }
+
+  test("a profile that changes while its dialog is open replaces the old draft", async () => {
+    const mine = {
+      ...createDefaultUniversalProfile(),
+      id: "custom-1",
+      name: "Mine",
+      builtin: false,
+    };
+    const saved = [];
+    const props = {
+      profiles: [mine],
+      activeProfileId: mine.id,
+      adapterSlugs: [],
+      allVocabs: [],
+      onClose() {},
+      onSaveProfile: (profile) => saved.push(profile.name),
+    };
+    const submit = (tree) =>
+      findProps(tree, (candidate) => candidate.onSubmit).onSubmit({ preventDefault() {} });
+    const edit = typeInto("pfName", "Edited");
+    await renderSteps("ProfileDialog", props, [edit, submit]);
+    const importProfile = (tree) => {
+      edit(tree);
+      return { profiles: [{ ...mine, name: "Imported" }] };
+    };
+    await renderSteps("ProfileDialog", props, [importProfile, submit]);
+    assert.deepEqual(saved, ["Edited", "Imported"]);
+  });
+
+  test("a local prompt needs text in every required field", async () => {
+    const isBlocked = async (title) => {
+      const steps = [
+        typeInto("lpTitle", title),
+        typeInto("lpSummary", "s"),
+        typeInto("lpBody", "b"),
+      ];
+      const html = await renderSteps("LocalPromptDialog", { existing: null }, steps, "AuxDialogs");
+      return /<button type="submit"[^>]* disabled=""/.test(html);
+    };
+    assert.deepEqual([await isBlocked("  "), await isBlocked("Title")], [true, false]);
+  });
 
   test("doc readers keep their labels, actions, and links", async () => {
     const file = { title: "One", path: "docs/one.md", bytes: 2048, content: "[other](other.md)" };

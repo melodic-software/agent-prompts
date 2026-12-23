@@ -27,7 +27,7 @@ interface RulesViewProps {
   readonly onSelectRule: (ruleId: string) => void;
   readonly onRenderViewChange: (mode: RenderView) => void;
   readonly onBindAction: (action: RuleBindAction) => void;
-  readonly onCopyText: (text: string, toastMessage?: string) => Promise<void>;
+  readonly onCopyText: (text: string, toastMessage?: string) => Promise<boolean>;
   readonly onOpenDoc: (tab: ActiveTab, id: string, hash?: string) => void;
 }
 

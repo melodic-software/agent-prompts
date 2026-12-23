@@ -4,7 +4,8 @@ import { registerHooks } from "node:module";
 import path from "node:path";
 import { after, before, describe, test } from "node:test";
 import { fileURLToPath } from "node:url";
-import { act, createElement } from "react";
+
+import { createElement, act as reactAct } from "react";
 
 import { createDefaultUniversalProfile } from "../src/domain/sources.ts";
 
@@ -26,6 +27,10 @@ class FakeElement extends EventTarget {
     super();
     this.ownerDocument = ownerDocument;
   }
+}
+
+async function act(callback) {
+  return reactAct(async () => callback());
 }
 
 function Probe({ useHook, result }) {
@@ -64,6 +69,7 @@ describe("state hooks", () => {
   let createRoot;
   let useAppState;
   let useVocabularyState;
+  let uiHooks;
 
   before(async () => {
     for (const [name, value] of Object.entries(fakes)) {
@@ -81,6 +87,7 @@ describe("state hooks", () => {
     ({ createRoot } = await import("react-dom/client"));
     ({ useAppState } = await import("../src/state/useAppState.ts"));
     ({ useVocabularyState } = await import("../src/state/useVocabularyState.ts"));
+    uiHooks = await import("../src/state/uiHooks.ts");
   });
 
   after(async () => {
@@ -281,6 +288,63 @@ describe("state hooks", () => {
 
     await act(() => hook.current.saveSessionToProfile());
     assert.deepEqual(hook.current.universalProfile.defaultVocabs, [FIRST]);
+  });
+
+  test("doc links clear the target search and a new search returns to the first page", async () => {
+    const hook = await renderHook(() => useAppState(manifest));
+    await act(() => {
+      hook.current.setRuleSearch("zzz");
+      hook.current.setGuidesSearch("zzz");
+      hook.current.setPage(2);
+    });
+    await act(() => hook.current.openDoc("rules", manifest.rulesDocs[1].id));
+    assert.equal(hook.current.ruleSearch, "");
+    assert.equal(hook.current.guidesSearch, "zzz");
+    await act(() => hook.current.openDoc("guides", manifest.guides[0].slug));
+    assert.equal(hook.current.guidesSearch, "");
+    await act(() => hook.current.setSearch("a"));
+    assert.equal(hook.current.page, 1);
+  });
+
+  test("only a successful copy reports that the text was copied", async () => {
+    let copied = false;
+    fakes.document.body = { appendChild() {}, removeChild() {} };
+    fakes.document.createElement = () => ({ style: {}, setAttribute() {}, select() {} });
+    fakes.document.execCommand = () => copied;
+    const app = await renderHook(() => useAppState(manifest));
+    const feedback = await renderHook(() => uiHooks.useCopiedKey());
+    const copy = () =>
+      act(async () => feedback.current.trackCopy(app.current.copyText("text", "Copied it"), "it"));
+
+    await copy();
+    assert.equal(app.current.toast.message, "Could not copy to clipboard");
+    assert.equal(feedback.current.copiedKey, null);
+    copied = true;
+    await copy();
+    assert.equal(app.current.toast.message, "Copied it");
+    assert.equal(feedback.current.copiedKey, "it");
+  });
+
+  test("popovers close on an outside click or Escape", async () => {
+    const escapes = [];
+    const hook = await renderHook(() => uiHooks.usePopover((event) => escapes.push(event.key)));
+    const show = () => act(() => hook.current.setOpen(true));
+    const send = (type, key) =>
+      act(() => fakes.document.dispatchEvent(Object.assign(new Event(type), { key })));
+    let inside = true;
+    hook.current.anchorRef.current = { contains: () => inside };
+
+    await show();
+    await send("click");
+    await send("keydown", "a");
+    assert.equal(hook.current.open, true);
+    inside = false;
+    await send("click");
+    assert.equal(hook.current.open, false);
+    await show();
+    await send("keydown", "Escape");
+    assert.equal(hook.current.open, false);
+    assert.deepEqual(escapes, ["Escape"]);
   });
 
   test("a new profile starts from the default settings and deleted lists leave every profile", async () => {
