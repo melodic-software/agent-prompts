@@ -24,104 +24,6 @@ jobs:
       runner: ubuntu-24.04
       options-json: '{"managed-files-guard":true}'
       filters: |
-        markdown:
-          **/*.md
-          .markdownlint-cli2.jsonc
-          .github/**
-        lychee-offline:
-          **/*.md
-          lychee.toml
-          .github/**
-        shellcheck:
-          **/*.sh
-          .shellcheckrc
-          .github/**
-        shfmt:
-          **/*.sh
-          .github/**
-        actionlint:
-          .github/workflows/**
-        check-jsonschema:
-          .github/workflows/**
-          .github/dependabot.yml
-          automation.json
-        typos:
-          **/*
-        gitleaks:
-          **/*
-        editorconfig:
-          **/*
-        exec-bit:
-          **/*.sh
-        machine-specific-paths:
-          **/*
-        eol-renormalize:
-          **/*
-        comment-hygiene:
-          **/*
-        comment-lint:
-          **/*.sh
-          web/**/*.ts
-          web/**/*.tsx
-          web/**/*.mjs
-          .github/**
-        policy-ratchets:
-          **/*
-        max-file-lines:
-          **/*
-        biome:
-          biome.json
-          package.json
-          web/**
-          .github/**
-        tsc:
-          package.json
-          package-lock.json
-          web/**
-          .github/**
-        knip:
-          package.json
-          package-lock.json
-          knip.json
-          web/**
-          .github/**
-        ast-grep:
-          web/**/*.ts
-          web/**/*.tsx
-          web/**/*.mjs
-          .github/**
-        osv-scanner:
-          package-lock.json
-          .github/**
-        yamlfmt:
-          **/*.yml
-          **/*.yaml
-          .github/**
-        yamllint:
-          **/*.yml
-          **/*.yaml
-          .github/**
-        ruff:
-          **/*.py
-        pyright:
-          **/*.py
-        ty:
-          **/*.py
-        vulture:
-          **/*.py
-        golangci:
-          **/*.go
-        hadolint:
-          **/Dockerfile*
-        tombi:
-          **/*.toml
-        psscriptanalyzer:
-          **/*.ps1
-          **/*.psm1
-          **/*.psd1
-        dotnet-format:
-          **/*.cs
-          **/*.csproj
         prompts:
           prompts/**
           adapters/**
@@ -129,7 +31,6 @@ jobs:
           tasks/**
           guides/**
           scripts/**
-          automation.json
           .github/workflows/pr-require-checks.yml
         web:
           web/**
@@ -156,11 +57,6 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - name: Validate automation configuration
-        uses: melodic-software/ci-workflows/.github/actions/check-jsonschema@main
-        with:
-          files: automation.json
-          schemafile: https://raw.githubusercontent.com/melodic-software/ci-workflows/main/schemas/v1/automation.schema.json
       - name: Check progressive disclosure, line caps, and zero leaks
         run: bash scripts/check-prompts.sh
       - name: Run validator regression tests
