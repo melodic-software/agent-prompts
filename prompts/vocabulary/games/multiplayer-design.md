@@ -19,6 +19,7 @@
 - Symmetric vs. asymmetric map and objective layouts
 - Asymmetric 1-versus-many (1vN) power-budget balancing
 - Round-based tactical economy (eco, force-buy, full-buy cycles)
+- Handicap (an advantage given openly to the weaker side, or a burden on the stronger, so that players of different skill have a close match)
 - Momentum control, anti-snowball caps, and comeback mechanics
 - Overtime, sudden-death, and tiebreaker tension structures
 - Objective-capture tug-of-war and escalating phase timers

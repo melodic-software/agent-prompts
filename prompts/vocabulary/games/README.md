@@ -1,6 +1,6 @@
 # Game Craft
 
-Core game design, genre taxonomy, tactile feel, level and encounter architecture, economy balancing, real-time simulation and continuum physics, live-tuning tooling, procedural generation, and multiplayer netcode.
+Core game design, difficulty design, genre taxonomy, tactile feel, level and encounter architecture, economy balancing, real-time simulation and continuum physics, live-tuning tooling, procedural generation, and multiplayer netcode.
 
 ## Vocabulary Index
 
@@ -8,14 +8,15 @@ Core game design, genre taxonomy, tactile feel, level and encounter architecture
 
 | Title | File | Scope | Related | When to Load |
 | :--- | :--- | :--- | :--- | :--- |
-| Game Design | [game-design.md](game-design.md) | Realtime | `genre-taxonomy`, `game-feel`, `level-design`, `puzzle-mechanics`, `behavioral-design` | Core/meta loops, flow, agency, skill atoms, feedback loops, counterplay, and pacing |
+| Game Design | [game-design.md](game-design.md) | Realtime | `difficulty-design`, `genre-taxonomy`, `game-feel`, `level-design`, `puzzle-mechanics`, `behavioral-design` | Core/meta loops, flow, agency, skill atoms, feedback loops, counterplay, and pacing |
+| Difficulty Design | [difficulty-design.md](difficulty-design.md) | Realtime | `game-design`, `game-accessibility`, `encounter-design`, `game-feel`, `game-production` | Telling hard from punishing or unclear, choosing and naming difficulty levels, scaling and adapting challenge, and measuring where players fail |
 | Genre Taxonomy | [genre-taxonomy.md](genre-taxonomy.md) | Realtime | `game-design`, `game-art-styles`, `platformer-mechanics`, `shooter-mechanics`, `rpg-systems`, `strategy-mechanics`, `simulation-systems`, `puzzle-mechanics` | Naming what the player does, telling neighboring genres apart, and keeping genre separate from look and setting |
 | Game Feel | [game-feel.md](game-feel.md) | Realtime | `game-input`, `game-cameras`, `game-vfx`, `interactive-audio` | Movement forgiveness, ADSR envelopes, hitstop, screen shake, frame data, knockback, and tactile feedback |
 | Level Design | [level-design.md](level-design.md) | Realtime, 2D, 3D | `game-design`, `encounter-design`, `game-cameras`, `tilemaps` | Blockout metrics, golden path, prospect/refuge, locks/valves, sightlines, landmarks, and encounter spaces |
 | Encounter Design | [encounter-design.md](encounter-design.md) | Realtime, 2D, 3D | `level-design`, `game-ai`, `melee-combat`, `shooter-mechanics` | Enemy-role synergies, combat pacing directors, credit-based spawning, arena geometry, multi-phase boss choreography, and encounter fairness |
 | Narrative Design | [narrative-design.md](narrative-design.md) | Universal | `game-design`, `level-design`, `ux-writing`, `internationalization` | Branching/foldback structures, storylets, ludonarrative harmony, barks, quest states, and VO/localization |
 | Game UI | [game-ui.md](game-ui.md) | Realtime | `visual-hierarchy`, `interaction`, `ui-states`, `game-accessibility` | Diegetic/spatial/meta HUDs, screen layout archetypes, 10-foot legibility, D-pad focus graphs, radial menus, inventory, and combat plates |
-| Game Accessibility | [game-accessibility.md](game-accessibility.md) | Realtime | `accessibility`, `game-ui`, `game-input`, `xr-rendering` | Visual contrast/captions, remapping, toggle-vs-hold, assist sliders, vestibular comfort, and cognitive options |
+| Game Accessibility | [game-accessibility.md](game-accessibility.md) | Realtime | `accessibility`, `difficulty-design`, `game-ui`, `game-input`, `xr-rendering` | Visual contrast/captions, remapping, toggle-vs-hold, assist sliders, vestibular comfort, and cognitive options |
 | Game Economy | [game-economy.md](game-economy.md) | Realtime | `game-design`, `rpg-systems`, `roguelike-mechanics`, `simulation-systems` | Faucets/sinks, inflation control, scaling curves, PRD/pity loot, Machinations modeling, and skill ratings |
 | Game Input | [game-input.md](game-input.md) | Realtime | `game-feel`, `game-accessibility`, `interaction`, `fighting-mechanics` | Action contexts, scancode binding, chords, hot-swap stability, raw mouse, deadzones, gyro, touch, and haptics |
 | Game Production | [game-production.md](game-production.md) | Realtime | `game-architecture`, `game-tooling`, `testing`, `release-engineering`, `observability` | Vertical slices, budgets, blind playtesting, telemetry heatmaps, platform cert, delta patches, and live-ops safety |

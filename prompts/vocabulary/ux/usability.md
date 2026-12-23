@@ -33,6 +33,7 @@
 - Moderated vs. unmoderated usability testing
 - Assistive-technology usability testing (screen readers, switch access, voice control)
 - Think-aloud protocol (concurrent and retrospective)
+- RITE method / rapid iterative testing and evaluation (fix a clear problem at once and check the fix with the next participant)
 - Guerrilla testing
 - First-click testing
 - Five-second test
