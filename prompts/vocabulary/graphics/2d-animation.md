@@ -13,6 +13,7 @@
 - Line boil (deliberate frame-to-frame hand-inked wobble)
 - Dry-brush speed multiples and motion-arc stretch frames
 - One-to-two frame monochrome impact flashes (high-contrast hit bursts)
+- Rotoscoping (tracing drawings over filmed movement, frame by frame, for lifelike motion)
 - Limited animation economy (held bodies with animated mouth and eye overlays)
 - Silhouette-first rough-pass blocking before cleanup and ink
 - Clean-up line-weight consistency and cel color-fill separation
@@ -37,6 +38,9 @@
 - 2-way, 4-way, and 8-way directional locomotion cycles
 - Asymmetric directional redraw vs. horizontal sprite mirroring
 - Pre-rendered 3D-to-2D turntable sprite baking (fixed angle steps)
+- Digitized sprites (filmed or photographed actors cut out, shrunk, and reduced to a palette)
+- Claymation and other stop-motion sprites (clay, paper, or wood models photographed pose by pose)
+- Digitized hand-drawn animation (drawings or paintings on paper scanned, cleaned up, and reduced to game frames)
 - Frame-indexed hitbox, hurtbox, and anchor-socket metadata
 - Per-frame variable display durations (millisecond and tick tables)
 - Synchronized diffuse, normal, emission, and palette-mask sheet parity

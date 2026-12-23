@@ -17,7 +17,7 @@ Atomic domain term lists organized into 16 bounded contexts across four macro fa
 | :--- | :--- | :--- | :--- | :--- |
 | Product | Product Experience | [product/README.md](product/README.md) | 5 | Discovery, PRDs, experimentation, retention pricing, and gamification |
 | User Experience | Product Experience | [ux/README.md](ux/README.md) | 14 | User research, IA, user flows, usability, interaction, forms, accessibility, i18n, AI UX, psychology, ethics, and copy |
-| Visual Design | Product Experience | [design/README.md](design/README.md) | 13 | Art direction, concept art, hierarchy, layout, styles, typography, iconography, color, motion, design systems, data viz, and QA |
+| Visual Design | Product Experience | [design/README.md](design/README.md) | 17 | Art direction, concept art, game art styles, style traits, imitated media, production design, hierarchy, layout, styles, typography, iconography, color, motion, design systems, data viz, and QA |
 | Software Architecture | Software Craft | [architecture/README.md](architecture/README.md) | 5 | Modular architecture, quality attributes, domain modeling, asynchronous messaging, and caching |
 | Software Engineering | Software Craft | [engineering/README.md](engineering/README.md) | 14 | Code craft, review, DX, API/SDK/CLI design, docs, frontend architecture, browser internals, web perf, builds, CI, languages, and compilers |
 | Quality Verification | Software Craft | [quality/README.md](quality/README.md) | 5 | Testing, adversarial verification, static analysis, deterministic debugging, and formal methods |
@@ -26,10 +26,10 @@ Atomic domain term lists organized into 16 bounded contexts across four macro fa
 | Computing Systems | Platform Infrastructure | [systems/README.md](systems/README.md) | 7 | Operating systems, storage systems, memory management, runtime performance, concurrency, networking, and distributed consensus |
 | Operations | Platform Infrastructure | [operations/README.md](operations/README.md) | 5 | Cloud infrastructure, container orchestration, progressive release engineering, site reliability SLOs, and observability |
 | Security | Platform Infrastructure | [security/README.md](security/README.md) | 4 | Threat modeling, defensive security, authentication/authorization identity, applied cryptography, and privacy |
-| Computer Graphics | Creative Media | [graphics/README.md](graphics/README.md) | 17 | Real-time staging, 2D sprites/vectors, 3D PBR/stylized rendering, GPU compute/voxels, graphics scalability, XR stereoscopy, color science, and image processing |
+| Computer Graphics | Creative Media | [graphics/README.md](graphics/README.md) | 18 | Real-time staging, hardware-era looks, 2D sprites/vectors, 3D PBR/stylized rendering, GPU compute/voxels, graphics scalability, XR stereoscopy, color science, and image processing |
 | Video Production | Creative Media | [video/README.md](video/README.md) | 6 | Storyboarding, cinematography, video editing, scene-referred compositing, color grading, and adaptive video streaming |
 | Audio | Creative Media | [audio/README.md](audio/README.md) | 6 | Sound design, music composition, audio mixing, adaptive interactive audio, 3D spatial acoustics, and real-time audio DSP |
-| Game Craft | Creative Media | [games/README.md](games/README.md) | 19 | Core game design, feel, levels, encounters, narrative, game UI, accessibility, economy, input, production, engine/continuum physics, game tooling, and netcode |
+| Game Craft | Creative Media | [games/README.md](games/README.md) | 20 | Core game design, genre taxonomy, feel, levels, encounters, narrative, game UI, accessibility, economy, input, production, engine/continuum physics, game tooling, and netcode |
 | Game Mechanics | Creative Media | [game-mechanics/README.md](game-mechanics/README.md) | 16 | Action, strategy, tabletop, simulation, and atmospheric genre mechanics across platformers, combat, RPG, roguelikes, cards, puzzles, and stealth |
 
 ## Guided Flows

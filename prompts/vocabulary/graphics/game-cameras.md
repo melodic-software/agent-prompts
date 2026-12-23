@@ -15,6 +15,23 @@
 - Dolly zoom (focal-length vs. distance compensation)
 - Parallax depth layers and depth-ratio scroll speeds
 
+## Named Game Views
+
+- Bird's-eye view / straight top-down view (looking straight down: only roofs, heads, and shoulders; nothing shows its front)
+- 3/4 top-down view (looking down, yet roofs and fronts both show; walls run level with the screen, far things keep their size)
+- High-angle perspective view (ground like a board from above; far things shrink, upright edges lean together)
+- Flat side view (profile figures on a line of ground; no second side of a box can be seen)
+- Side view in a 3D place (play stays left, right, up, and down while boxes show depth)
+- Belt-scroll view (tilted side view of a wide walkable band; higher on the band means farther away)
+- One composed scene seen from the front (small figures walk before and behind the things in it, sometimes growing smaller toward the back)
+- Cutaway view (outer wall, roof, or earth removed, so several rooms show at once)
+- Map view / overworld map (the playing field is a map; one marker stands for a whole town, army, or party and is not drawn to scale)
+- Game shown on a tabletop vs. as a flat board (solid pieces that cast shadows on a table vs. tiles or signs with no ground or depth)
+- Curved-world view / world bending / rolling log effect (the ground bends down in the distance, so roofs rise over a near horizon)
+- Camera so far back that the hero is tiny and the place dominates
+- World seen at insect size (everyday things tower like houses over a small hero)
+- Isometric, top-down, three-quarter, and 2.5D as loose labels (ask whether two walls turn, fronts show, or far things shrink)
+
 ## Camera Rigs and Viewpoint Archetypes
 
 - First-person view (FPV) rig and viewmodel separation
@@ -39,6 +56,11 @@
 - Platform-snap vertical grounding (filtering micro-jumps)
 - Look-ahead lead bias (facing and velocity offsets)
 - Room-snap camera bounds and screen-to-screen scroll transitions
+- Single fixed screen vs. flip-screen (nothing lies beyond the edge vs. the edge jumps to the next still picture)
+- Forced scrolling (the picture slides by itself and the player must keep up)
+- Wraparound screen (whatever leaves at one edge comes in at the opposite one)
+- Grid-based first-person movement (the view jumps one square or a quarter turn at a time)
+- Node-based navigation, still or panoramic (each click jumps to the next standing point: fixed pictures vs. a round picture to turn in)
 - Camera confinement volumes and hard boundary clamping
 - Dynamic zoom-to-fit and speed-scaled framing distance
 - Multi-target group framing and bounding-box centroid tracking

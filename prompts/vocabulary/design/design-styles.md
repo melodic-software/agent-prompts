@@ -33,7 +33,9 @@
 - Biomorphic and fluid organic shapes
 - Isometric and axonometric illustration
 - Pixel art and low-fidelity retro interfaces
-- Retrofuturism, synthwave, and vaporwave
+- Retrofuturism (the future as an earlier era imagined it; name the era)
+- Synthwave (dark 1980s revival: pink beside cyan neon, line grids, striped sun, chrome letters)
+- Vaporwave (dreamlike mall and early-computer nostalgia: marble busts, checkered floors, pink, violet, turquoise)
 - Kinetic and expressive typography
 
 ## Visual Direction and Look Development

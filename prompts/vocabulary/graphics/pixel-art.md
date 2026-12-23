@@ -8,6 +8,7 @@
 - Doubles / L-corners (redundant corner pixels thickening 1px strokes)
 - Orphan pixels (isolated single-pixel noise artifacts)
 - Pixel-perfect line and ellipse rasterization (Bresenham symmetry)
+- Deliberately placed pixels vs. plain downscaling (steps and clusters chosen by the artist vs. stray dots left when a photo, model, or 3D render is shrunk)
 - Mixels avoidance (forbidding mixed or non-uniform texel sizes)
 - Pixel-density parity across characters, tiles, and props
 - Silhouette readability at tiny canvas resolutions (8x8 to 32x32)

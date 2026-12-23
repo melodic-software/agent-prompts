@@ -19,6 +19,24 @@
 - Resolution-independent vector and SDF iconography
 - Sub-pixel UI sharpness and crisp stroke contrast
 
+## Screen Layout Archetypes
+
+- Score and lives as plain text on the game's own background (no panel or frame behind them)
+- Solid panel for status only (the scene stops at its edge and nothing in it can be clicked)
+- Status bar with a reacting face (health and ammunition beside a portrait that shows damage)
+- Small play window inside a decorated frame (stone, wood, or metal borders hold the buttons and portraits)
+- Cockpit view (window struts and instruments of a vehicle surround the picture)
+- Real-time strategy bottom panel (minimap, facts about the selected unit, and order buttons in one fixed strip)
+- Toolbar with movable tool windows (small picture buttons open closable windows while the world behind keeps moving)
+- Icons of placeable things at the screen edge (drag one into the scene and it becomes the real object)
+- Verb-object interface (choose a listed action, then a thing in the scene or inventory, to build a command)
+- Command selection menu (still picture, text field, and a fixed list of commands instead of typing)
+- Windowed command menus (plain bordered boxes of words that open one from another, common in console role-playing games)
+- Character sprites in dialogue scenes (a drawn figure stands over the background and changes face or pose as the talk goes on)
+- NVL style vs. ADV style (many lines of text cover the whole screen vs. one line at a time in a box at the bottom)
+- Menus designed like posters (for example slanted type, few strong colors, or posed figures)
+- Note highway vs. hit circles (notes scroll along lanes to a strike line vs. rings close in on circles placed anywhere on the screen)
+
 ## Navigation, Input Parity, and Menu Controls
 
 - Spatial D-pad / directional focus-graph navigation
@@ -35,6 +53,7 @@
 - Quick-compare tooltips and side-by-side stat diffs
 - Nested tooltip pinning and lock-to-inspect drilldown
 - Inventory grids, slot sorting, and filter chips
+- Size-based grid inventory vs. one-slot-per-item inventory (items cover cells by size and must be packed vs. every item takes one cell)
 - Loadout presets and one-button equip flows
 - Crafting recipe trees and pinned ingredient trackers
 
@@ -53,6 +72,7 @@
 - World-map fog-of-war, filters, and custom pins
 - Contextual world-ping wheels and squad markers
 - Quest trackers and collapsible objective pins
+- Detective vision (the place turns dull while people and clues glow, often through walls)
 - Loot beams, rarity color-plus-shape signifiers, and pickup tickers
 
 ## Frontend Shell and Session Flows

@@ -21,6 +21,7 @@
 - Flipbook / sub-UV animated sprite sheets (fire, explosions, splashes)
 - Optical-flow motion-vector flipbook blending (smooth low-FPS playback)
 - Six-way directional lightmap smoke flipbooks (dynamic multi-light relighting)
+- Hand-drawn effect shapes (outlined smoke puffs, curls, impact spikes, and speed lines instead of soft clouds)
 - Multi-layer UV panning and scrolling noise distortion
 - Polar-coordinate radial shaders (portals, shockwaves, charge vortices)
 - Smoothstep alpha erosion and dissolve with emissive burn edges

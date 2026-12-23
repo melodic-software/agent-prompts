@@ -1,0 +1,53 @@
+# Imitated Media
+
+## Drawing and Print
+
+- Pencil drawing (thin dry strokes, shade hatched or softly rubbed, paper grain showing, darkest tone gray rather than black)
+- Wax-crayon drawing (thick broken strokes, wobbly edges, gaps with paper showing, as from a child's hand)
+- Pen doodle (loose, simple pen lines on plain paper, as in a notebook margin, with little or no shade)
+- East Asian ink wash / sumi-e / shuimo (black ink in many shades, often from deep black to pale gray within one brush stroke; few strokes, much empty paper)
+- Technical drawing (ruled lines in a few fixed widths, dashed lines for hidden edges, measurements, empty ground; as a blueprint, white lines on blue)
+- Transit-map diagram (thick lines at fixed angles, plain signs with one meaning, much empty ground)
+- Woodcut / linocut (the raised surface prints and the carved parts stay paper-white: bold black shapes, angular lines, visible gouge marks, often a single ink)
+- Japanese color woodblock print / ukiyo-e print (clear flat contour lines, flat areas of color, hand-graded bands (bokashi) often in sky or water, flattened space)
+- Screen-printed poster (a few flat inks laid one over another through stencils, large simple shapes; inks slightly out of register or grainy when the handmade side should show)
+- Illuminated manuscript page (handwritten text with decorated initials and borders, small bright pictures, and gold leaf that catches the light)
+- Persian or Indian miniature painting (bright color and gold, patterned walls and cloth, no cast shadows, distant figures placed higher instead of smaller)
+- Black-figure vase painting (black profiles with scratched inner lines on a clay-colored ground, pattern bands)
+
+## Paint
+
+- Watercolor (thin wet color, dark dried rims, blooms, and bare paper for white)
+- Painted backgrounds (the place is a finished painting with visible brush decisions and light painted in, without an obvious repeating tile)
+- Painted figures (people built from many soft and hard tones, thin colored lines or none, as on a book cover)
+- Painted-over photographs (true faces and folds under brush marks, small detail wiped away, poses of actors)
+
+## Camera and Screen
+
+- Photographed backdrop (a real photograph is the place, with drawn or modeled figures in front that can look pasted on; in 1990s games digitized into coarse pixels)
+- Live-action video / live-action FMV (filmed actors are the picture itself; in 1990s disc games often small, grainy, and paused between clips)
+- Worn film (specks that change in each frame, flicker, scratches, dark corners)
+- VHS / camcorder look (colors shifted or bleeding sideways, tracking errors and noise bands, soft low-detail picture, shaking hand, date stamp)
+- Fisheye lens (curbs, walls, and horizon bow toward the edges; near things are huge)
+- Body camera / bodycam look (wide bent lens at chest height, sway with each step, sometimes pixelated faces as in released police footage)
+- Television sports broadcast (high stadium camera, score graphics, close-ups, instant replays)
+- Augmented reality / camera passthrough (live camera picture of the player's own room or street with game things placed in it)
+- Broken signal / glitch art (shifted strips, wrong blocks, split colors, and static used on purpose)
+- Fake computer desktop / fake operating system (the game takes place on a made-up computer screen with windows, folders, and a pointer)
+- Early homemade web page (tiled backgrounds, blinking signs, counters, clashing type)
+
+## Real Materials
+
+- Modeled clay / claymation (dents, fingerprints, thick rounded edges, colors mixing at the seams)
+- Cut paper / paper cutout (flat pieces cut from paper or card, crisp cut edges, layered on top of each other with small shadows between)
+- Papercraft vs. origami (sheets cut, folded, curled, and glued into models vs. one sheet shaped by folds alone, all sharp creases and flat facets)
+- Pop-up book (a fold down the middle, tabs and slots, pages that rise and fold shut again)
+- Cardboard craft (wavy cut edges, tape, staples, string, unpainted backs)
+- Yarn and cloth (rows of knit stitches or a weave, joining seams, fuzz at the edges)
+- Shadow puppets (jointed profiles against a lit cloth, lacy holes, blur where they leave the screen)
+- Toy plastic, wood, and tin (smooth molded or painted parts, simple clean highlights, mold lines, pegs, or studs, little dirt)
+- Short plush fur (fuzzy outline that catches the light, even soft hair)
+- Riveted metal (bright upper edge and dark lower edge on every raised part, screws, gray or brass)
+- Glass and jelly bodies (edges brighter than the middle, things behind shining through)
+- Biomechanical art / biomech (anatomy and machine grown into one: bones, muscles, and tendons merging with pipes, pistons, and cables)
+- Raw flesh (open wet red and pink with white bone; no clean edge between inside and outside)
