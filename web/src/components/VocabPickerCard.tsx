@@ -1,7 +1,12 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 
 import type { OutputMode, VocabDoc, VocabPreset } from "../domain/types.ts";
-import { estimateVocabTokens, filterVocabDocs } from "../domain/vocabulary.ts";
+import {
+  estimateVocabTokens,
+  filterVocabDocs,
+  isRepoVocab,
+  resolveVocabSlugs,
+} from "../domain/vocabulary.ts";
 import { Icon } from "./Icons.tsx";
 import { SearchField } from "./SearchField.tsx";
 
@@ -62,7 +67,7 @@ export function VocabPickerCard(props: VocabPickerCardProps) {
   );
   const clusters = useMemo(() => Array.from(new Set(filtered.map((d) => d.cluster))), [filtered]);
 
-  const repoCount = attachedVocabs.filter((v) => !v.isLocal && Boolean(v.path)).length;
+  const repoCount = attachedVocabs.filter(isRepoVocab).length;
   const localCount = attachedVocabs.length - repoCount;
   const estTokens = useMemo(() => estimateVocabTokens(attachedVocabs), [attachedVocabs]);
 
@@ -89,8 +94,7 @@ export function VocabPickerCard(props: VocabPickerCardProps) {
   }
 
   function applyPreset(slugs: readonly string[]) {
-    const valid = slugs.filter((s) => allVocabs.some((v) => v.slug === s));
-    onChangeVocabs(valid);
+    onChangeVocabs(resolveVocabSlugs(allVocabs, slugs));
   }
 
   return (

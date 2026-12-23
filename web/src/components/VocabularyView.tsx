@@ -90,7 +90,11 @@ export interface VocabularyViewProps {
   readonly onNewLocalVocab: () => void;
   readonly onEditLocalVocab: (doc: VocabDoc) => void;
   readonly onRenderViewChange: (mode: RenderView) => void;
-  readonly onCopyText: (text: string, toastMessage?: string) => Promise<void>;
+  readonly onCopyText: (
+    text: string,
+    toastMessage?: string,
+    onCopied?: () => void,
+  ) => Promise<void>;
   readonly onOpenDoc: (tab: ActiveTab, id: string, hash?: string) => void;
 }
 
@@ -198,7 +202,7 @@ export function VocabularyView(props: VocabularyViewProps) {
       selectedVocabs.length === 1 && selectedVocabs[0]
         ? `Copied "${selectedVocabs[0].title}" (${label})`
         : `Copied ${selectedVocabs.length} vocabulary slices (${label})`;
-    void props.onCopyText(text, msg).then(triggerCopiedFeedback);
+    void props.onCopyText(text, msg, triggerCopiedFeedback);
   }
 
   function handleCopyStageBrief(text: string, label: string) {

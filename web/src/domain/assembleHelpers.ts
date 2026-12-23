@@ -72,7 +72,7 @@ export function renderParameterizedBody(
     })
     .join("\n");
 
-  for (const [key, value] of valueMap.entries()) result = result.replaceAll(`{{${key}}}`, value);
+  for (const [key, value] of valueMap) result = result.replaceAll(`{{${key}}}`, () => value);
   return result.trim();
 }
 
@@ -116,8 +116,9 @@ export function applyStandaloneEffectiveDefaults(
       /-\s*`CONTEXT_LOADING`:\s*`[^`]+`/,
       `- \`CONTEXT_LOADING\`: \`${effective.contextLoading}\``,
     );
-  if (effective.scope.trim()) {
-    baseDoc = baseDoc.replace(/-\s*`SCOPE`:.*$/m, `- \`SCOPE\`: \`${effective.scope.trim()}\``);
+  const scope = effective.scope.trim();
+  if (scope) {
+    baseDoc = baseDoc.replace(/-\s*`SCOPE`:.*$/m, () => `- \`SCOPE\`: \`${scope}\``);
   }
   return baseDoc;
 }

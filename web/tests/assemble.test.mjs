@@ -165,6 +165,43 @@ describe("prompt assembly", () => {
     assert.match(out.text, /https:\/\/example\.com\/overrides\.md/);
   });
 
+  test("inserts parameter and scope values as written, including dollar signs", () => {
+    const value = "$& $$ $' $`";
+    const localItem = {
+      ...createGeneralSessionItem(manifest.headSha),
+      slug: "local-dollar",
+      kind: "task",
+      isLocal: true,
+      promptMd: "Price {{AMOUNT}} now.",
+      params: [
+        { name: "AMOUNT", default: "", allowed: "", kind: "text", options: [], presets: [] },
+      ],
+    };
+    const task = assemble(localItem, { paramValues: { "local-dollar": { AMOUNT: value } } });
+    assert.ok(task.text.includes(`Price ${value} now.`));
+
+    const general = assemble(createGeneralSessionItem(manifest.headSha), {
+      overrides: { outputMode: "inline", scope: value },
+    });
+    assert.ok(general.text.includes(`- \`SCOPE\`: \`${value}\``));
+  });
+
+  test("compact mode labels a local override as the task when universal rules are off", () => {
+    const localItem = {
+      ...createGeneralSessionItem(manifest.headSha),
+      slug: "local-voice",
+      kind: "task",
+      slot: "Overrides / Standalone",
+      isLocal: true,
+      promptMd: "Write short sentences.",
+      params: [],
+    };
+    const withRules = assemble(localItem);
+    assert.match(withRules.text, /\n## Local override\n\nWrite short sentences\./);
+    const standalone = assemble(localItem, { overrides: { wrapperOn: false } });
+    assert.match(standalone.text, /\n## Task\n\nWrite short sentences\./);
+  });
+
   test("exposes verbatim.md as primary source file on verbatim-only tasks", () => {
     const item = findPrompt("rethink-project");
     const files = buildSourceFilesMap(manifest, item);

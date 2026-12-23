@@ -199,7 +199,7 @@ export function App() {
               app.setView("composer");
             }}
             onTogglePin={app.togglePin}
-            onQuickCopy={async (item) => {
+            onQuickCopy={(item, onCopied) => {
               const { text } = buildAssembledPrompt({
                 manifest,
                 item,
@@ -209,7 +209,7 @@ export function App() {
                 paramValues: app.paramValues,
                 vocabDocs: app.attachedVocabs,
               });
-              await app.copyText(text, `Copied "${item.title}"`);
+              void app.copyText(text, `Copied "${item.title}"`, onCopied);
             }}
             onNewLocalPrompt={() => {
               setEditingLocalPrompt(null);
