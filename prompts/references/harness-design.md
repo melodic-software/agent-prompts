@@ -23,6 +23,8 @@ Read before building, configuring, tuning, or auditing an agent runtime harness,
 
 - **Avoid mandatory delegation and fixed org-chart roles:** Do not force delegation to pre-defined specialist personas when a single agent loading skills or context on demand can solve the task directly without duplicate lookups or coordination tax.
 - **Guide when delegation pays off and let the agent split by context:** Describe the conditions that make sub-agents worthwhile—isolated read-only exploration, strictly disjoint parallel writes, or author-independent final verification—and let the agent divide work around the context each subtask needs rather than fixed organizational titles.
+- **Canary-profile large fan-outs and use lean handoff contracts:** Before fanning out more than 10 parallel subagents, run a single canary item first to profile runtime, token cost, and failure modes. Pass large outputs through files on disk by path rather than huge inline JSON payloads, and require an explicit status enum (for example, `done`, `blocked`, `failed`, or `skipped`) on every worker result so partial failures are never misread as clean passes.
+- **Bind subagent working directories and verify runtime capabilities:** Spawn repository-scoped subagents with the target worktree as their working directory (`cwd`) so relative paths, git commands, and repo-local configuration resolve to the intended repository rather than a coordinator checkout. Verify which tools, binaries, and plugins are actually installed and active before relying on or recommending them.
 
 ## Resource Signals and Persistence
 
