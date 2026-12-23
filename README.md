@@ -33,7 +33,9 @@ agent-prompts/
 ├── lychee.toml                            # Narrow offline link exclusions for synced/verbatim files
 ├── scripts/
 │   ├── check-prompts.sh                   # Structure, size, prose, starter-sync, merge-gate, and isolation validator
-│   └── check-prompts.test.sh              # Hermetic positive/negative test suite for check-prompts.sh
+│   ├── check-prompts.test.sh              # Hermetic positive/negative test suite for check-prompts.sh
+│   ├── check-vocabulary.sh                # Vocabulary validator called by check-prompts.sh
+│   └── check-vocabulary.test.sh           # Hermetic positive/negative test suite for check-vocabulary.sh
 ├── .github/workflows/
 │   ├── pr-require-checks.yml              # CI pipeline (run-checks, check-prompts, check-web, workflow audit)
 │   └── release-deploy-pages.yml           # Builds web/ and publishes the static Composer to GitHub Pages
@@ -82,14 +84,15 @@ Every file under `prompts/` (`ROOT.md`, `README.md`, `references/`, `vocabulary/
 
 ## Local Validation
 
-Run the standalone validator and its test suite from the repository root before opening a pull request:
+Run the standalone validator and the test suites from the repository root before opening a pull request:
 
 ```bash
 bash scripts/check-prompts.sh
 bash scripts/check-prompts.test.sh
+bash scripts/check-vocabulary.test.sh
 ```
 
-The validator checks `prompts/` (override with `--prompts-dir <path>` or positional `<path>`) and auto-discovers the sibling `adapters/` (override with `--adapters-dir <path>`), `starters/` (override with `--starters-dir <path>`), and `tasks/` (override with `--tasks-dir <path>`) directories. To screen additional local-only terms without embedding private literals in the script, pass `--deny-file <path>` or set `CHECK_PROMPTS_DENY_FILE`.
+The validator checks `prompts/` (override with `--prompts-dir <path>` or positional `<path>`) and auto-discovers the sibling `adapters/` (override with `--adapters-dir <path>`), `starters/` (override with `--starters-dir <path>`), `tasks/` (override with `--tasks-dir <path>`), and `guides/` (override with `--guides-dir <path>`) directories. To screen additional local-only terms without embedding private literals in the script, pass `--deny-file <path>` or set `CHECK_PROMPTS_DENY_FILE`.
 
 ## License
 
