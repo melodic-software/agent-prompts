@@ -21,7 +21,7 @@ Run when investigating a bug, failing check, flaky test, or stalled retry loop.
 
 1. Trace the failing execution path in live code and cite exact `path:line` evidence for each causal step.
 2. Separate proven cause from hypotheses; test hypotheses one at a time against live code or isolated probes rather than stacking speculative edits.
-3. Classify the fault accurately before editing: production code bug, test or assertion defect, stale cache or fixture, configuration mismatch, or environment/permission refusal.
+3. Classify the fault accurately before editing: production code bug, test or assertion defect, stale cache or fixture, configuration mismatch, or environment/permission refusal. For flaky tests, evaluate which invariant the test guards and whether equivalent deterministic coverage already exists before deciding to fix, replace at a lower layer, or delete it.
 4. Done when: the root cause is proven at `path:line` with no competing unexplained symptoms.
 
 ## Step 4: Apply Minimal Fix and Prove Recovery
@@ -29,4 +29,4 @@ Run when investigating a bug, failing check, flaky test, or stalled retry loop.
 1. Write a failing-first test capturing the concrete failing input or boundary condition (confirm red).
 2. Apply the minimal fix to the proven root cause.
 3. Run the targeted test, related suite, and project linters; confirm green with verbatim output.
-4. For timing or flake fixes, stress-verify determinism across repeated consecutive, parallel, and shuffled-order runs (never trusting a single green rerun) and report the exact run count and pass/fail ratio; if the test proves redundant or low-value, replace it at a lower deterministic layer or delete it.
+4. For timing or flake fixes, stress-verify determinism across repeated consecutive, parallel, and shuffled-order runs (never trusting a single green rerun) and report the exact run count and pass/fail ratio; delete a flaky test outright only when equivalent deterministic coverage of the same invariant is confirmed (otherwise fix or replace it at a lower deterministic layer).
