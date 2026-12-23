@@ -87,16 +87,16 @@ describe("rendered views", () => {
   });
 
   test("a local prompt needs text in every required field", async () => {
-    const isBlocked = async (title) => {
-      const steps = [
-        typeInto("lpTitle", title),
-        typeInto("lpSummary", "s"),
-        typeInto("lpBody", "b"),
-      ];
+    const isBlocked = async (changes) => {
+      const fields = { lpTitle: "Title", lpSummary: "Summary", lpBody: "Body", ...changes };
+      const steps = Object.entries(fields).map(([id, value]) => typeInto(id, value));
       const html = await renderSteps("LocalPromptDialog", { existing: null }, steps, "AuxDialogs");
       return /<button type="submit"[^>]* disabled=""/.test(html);
     };
-    assert.deepEqual([await isBlocked("  "), await isBlocked("Title")], [true, false]);
+    assert.equal(await isBlocked({}), false);
+    for (const id of ["lpTitle", "lpSummary", "lpBody"]) {
+      assert.equal(await isBlocked({ [id]: "  " }), true, id);
+    }
   });
 
   test("doc readers keep their labels, actions, and links", async () => {
