@@ -25,7 +25,7 @@
 
 ## Line
 
-- Thick dark outline (bold contour of about even width; inner lines are thinner)
+- Thick dark outline (bold contour that sets a figure off from its background)
 - Thin even line / monoline (one line width used throughout, without thick and thin; near and far lines match)
 - Varied line weight / thick-and-thin line (one sure stroke grows from hair-thin to thick and tapers again, as from a brush or a pressed pen)
 - Sketchy line (two or three searching strokes, gaps, or a wobble on one edge)
@@ -69,7 +69,7 @@
 ## Color
 
 - Vivid vs. natural colors (purer and stronger than in life vs. as strong as in a photograph of the place)
-- Muted vs. drained (desaturated) colors (every hue can still be named vs. everything runs into gray and brown)
+- Muted vs. drained colors (both low in saturation: every hue can still be named vs. everything runs into gray and brown)
 - Pastel colors (pale, light, softly saturated hues, as if mixed with much white: pink, mint, light blue, cream)
 - Clashing colors (neighbors that hurt side by side on purpose)
 - Limited palette (the whole picture keeps to a few chosen colors, which repeat everywhere and hold it together)

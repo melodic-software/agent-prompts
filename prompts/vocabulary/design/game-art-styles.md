@@ -41,7 +41,7 @@
 
 - Hi-bit pixel art (pixel art beyond the limits of 8-, 16-, and 32-bit consoles: higher resolution, wide screen, more visual complexity)
 - Pixel art with dynamic lighting (flat sprites under computed lights, shadows, and fog)
-- Pixel-art figures in a lit 3D diorama (flat sprites, 3D scenery, real-time lights and shadows, tilt-shift blur; the common name for it is one publisher's trademark)
+- Pixel-art figures in a lit 3D diorama (flat sprites, 3D scenery, real-time lights and shadows, tilt-shift blur; the common name for it comes from one publisher)
 - One-bit look / 1-bit look (exactly two tones on screen; lines, plain shapes, or dot patterns carry everything)
 - Retro 3D with modern lighting (low-resolution textures and few polygons under modern materials, lighting, and effects)
 - Flat figures in a 3D place / billboard sprites (2D pictures that keep turning to face the camera)

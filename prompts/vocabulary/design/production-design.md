@@ -5,7 +5,7 @@
 - High and late medieval Europe (about 1000 to 1500: mail, heraldic shields, timber frames, thatch, stone castles)
 - Baroque (gilded altars, twisted columns, deep cloth folds, ornament on every wall, strong light in dark rooms)
 - Victorian city (tall sooty brick, chimneys, iron fences, cobblestones, gas lamps, top hats)
-- Belle Epoque city (about 1870 to 1914: iron-and-glass halls, velvet, theater, light and elegance)
+- Belle Epoque city (1871 to 1914: halls of stone, steel, and glass, luxury, theater, light and elegance)
 - Art Nouveau (about 1890 to 1910: long whiplash curves, stems, flowers, leaves, and insects, ornament and structure grown into one)
 - Art Deco (1920s and 1930s: hard-edged geometric ornament, stepped outlines, chevrons, zigzags, sunbursts, costly or polished materials)
 - Feudal Japan (about 1185 to 1868: samurai armor, robes, timber houses with paper screens, woodblock-print outlines and patterns; name the period)
