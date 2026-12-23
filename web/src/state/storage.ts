@@ -24,7 +24,7 @@ export function normalizeProfile(raw: Partial<Profile>): Profile {
     deliveryMode: isDeliveryMode(raw.deliveryMode) ? raw.deliveryMode : base.deliveryMode,
     lifecycleStage: isLifecycleStage(raw.lifecycleStage) ? raw.lifecycleStage : "auto",
     customRuleRefs: nonEmptyStringArray(raw.customRuleRefs),
-    codingStyleOn: raw.codingStyleOn === true,
+    codingStyleOn: typeof raw.codingStyleOn === "boolean" && raw.codingStyleOn,
     defaultVocabs: migrateVocabSlugs(nonEmptyStringArray(raw.defaultVocabs)),
   };
 }
