@@ -155,7 +155,7 @@ function ComposerActions(props: ComposerHeaderProps) {
           <Icon name="pin" />
         </button>
       )}
-      {!item.isLocal ? (
+      {item.isLocal ? null : (
         <button
           type="button"
           className="btn btn-secondary"
@@ -164,7 +164,7 @@ function ComposerActions(props: ComposerHeaderProps) {
         >
           <Icon name="link" small /> Copy URL
         </button>
-      ) : null}
+      )}
       <button
         type="button"
         className="btn btn-primary"

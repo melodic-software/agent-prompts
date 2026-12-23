@@ -284,7 +284,7 @@ function compareByTierOrder(a: VocabDoc, b: VocabDoc, ctx: VocabSortContext): nu
   if (a.tierOrder !== b.tierOrder) return a.tierOrder - b.tierOrder;
   const oa = ctx.docOrder.get(a.slug) ?? Number.MAX_SAFE_INTEGER;
   const ob = ctx.docOrder.get(b.slug) ?? Number.MAX_SAFE_INTEGER;
-  return oa !== ob ? oa - ob : a.title.localeCompare(b.title);
+  return oa === ob ? a.title.localeCompare(b.title) : oa - ob;
 }
 
 function compareSelectedFirst(a: VocabDoc, b: VocabDoc, selectedIds: ReadonlySet<string>): number {
