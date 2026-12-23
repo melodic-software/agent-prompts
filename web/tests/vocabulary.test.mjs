@@ -419,9 +419,10 @@ describe("vocabulary domain helpers", () => {
     );
     assert.deepEqual(migrated, ["card-mechanics", "layout"]);
 
-    const migratedProfile = normalizeProfile({
-      defaultVocabs: ["card-deckbuilding", "game-genres", "survival-mechanics", "typography"],
-    });
+    const migratedProfile = normalizeProfile(
+      { defaultVocabs: ["card-deckbuilding", "game-genres", "survival-mechanics", "typography"] },
+      manifest.harnessSlugs,
+    );
     assert.deepEqual(migratedProfile.defaultVocabs, ["card-mechanics", "typography"]);
 
     const migratedPreset = normalizeCustomPreset(

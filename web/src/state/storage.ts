@@ -12,13 +12,15 @@ const STATE_KEY = "agent_prompts_state_v1";
 const PREFS_KEY = "agent_prompts_prefs_v1";
 const SESSION_DEFAULTS_OPEN_KEY = "agent_prompts_session_defaults_open_v1";
 
-const RETIRED_HARNESSES: ReadonlySet<string> = new Set(["codex", "gemini"]);
-
 interface PersistedPrefs {
   readonly themeMode: ThemeMode;
 }
 
-export function normalizeProfile(raw: Partial<Profile>, fallback?: Profile): Profile {
+export function normalizeProfile(
+  raw: Partial<Profile>,
+  harnessSlugs: readonly string[],
+  fallback?: Profile,
+): Profile {
   const base = fallback ?? createDefaultUniversalProfile();
   const rawVocabs = Array.isArray(raw.defaultVocabs)
     ? raw.defaultVocabs.filter((v): v is string => typeof v === "string" && v.length > 0)
@@ -31,7 +33,7 @@ export function normalizeProfile(raw: Partial<Profile>, fallback?: Profile): Pro
     : (base.lifecycleStage ?? "auto");
   const codingStyleOn =
     typeof raw.codingStyleOn === "boolean" ? raw.codingStyleOn : (base.codingStyleOn ?? false);
-  const harness = raw.harness && !RETIRED_HARNESSES.has(raw.harness) ? raw.harness : base.harness;
+  const harness = raw.harness && harnessSlugs.includes(raw.harness) ? raw.harness : "auto";
   return {
     ...base,
     ...raw,
@@ -44,8 +46,11 @@ export function normalizeProfile(raw: Partial<Profile>, fallback?: Profile): Pro
   };
 }
 
-export function normalizeCustomProfile(raw: Partial<Profile>): Profile {
-  return { ...normalizeProfile(raw), builtin: false, optInDeploy: false };
+export function normalizeCustomProfile(
+  raw: Partial<Profile>,
+  harnessSlugs: readonly string[],
+): Profile {
+  return { ...normalizeProfile(raw, harnessSlugs), builtin: false, optInDeploy: false };
 }
 
 function nonEmptyString(value: unknown, fallback: string): string {
@@ -116,7 +121,7 @@ export function normalizeCustomPreset(
   };
 }
 
-export function loadPersistedState(): PersistedState {
+export function loadPersistedState(harnessSlugs: readonly string[]): PersistedState {
   const fallback: PersistedState = {
     selectedSlug: "ablate-agent-text",
     pinned: ["ablate-agent-text", "drain-repository-backlog"],
@@ -135,13 +140,17 @@ export function loadPersistedState(): PersistedState {
     if (!raw) return fallback;
     const parsed = JSON.parse(raw) as Partial<PersistedState>;
     const universalProfile: Profile = {
-      ...normalizeProfile(parsed.universalProfile ?? {}, createDefaultUniversalProfile()),
+      ...normalizeProfile(
+        parsed.universalProfile ?? {},
+        harnessSlugs,
+        createDefaultUniversalProfile(),
+      ),
       id: "universal",
       name: "Universal",
       builtin: true,
     };
     const customProfiles = Array.isArray(parsed.customProfiles)
-      ? parsed.customProfiles.map((p) => normalizeCustomProfile(p))
+      ? parsed.customProfiles.map((p) => normalizeCustomProfile(p, harnessSlugs))
       : [];
     return {
       selectedSlug:

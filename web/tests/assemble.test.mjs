@@ -697,16 +697,13 @@ describe("prompt assembly", () => {
   });
 
   test("migrates legacy profiles lacking lifecycleStage, customRuleRefs, and codingStyleOn", () => {
-    const migrated = normalizeProfile({ id: "legacy", name: "Legacy", outputMode: "inline" });
+    const migrated = normalizeProfile(
+      { id: "legacy", name: "Legacy", outputMode: "inline" },
+      manifest.harnessSlugs,
+    );
     assert.equal(migrated.outputMode, "inline");
     assert.equal(migrated.lifecycleStage, "auto");
     assert.deepEqual(migrated.customRuleRefs, []);
     assert.equal(migrated.codingStyleOn, false);
-  });
-
-  test("resets saved profiles that name a retired harness and keeps the others", () => {
-    assert.equal(normalizeProfile({ harness: "codex" }).harness, "auto");
-    assert.equal(normalizeProfile({ harness: "gemini" }).harness, "auto");
-    assert.equal(normalizeProfile({ harness: "claude-code" }).harness, "claude-code");
   });
 });

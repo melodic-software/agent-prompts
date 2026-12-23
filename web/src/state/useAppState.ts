@@ -44,7 +44,7 @@ export interface PendingDocHash {
 }
 
 export function useAppState(manifest: Manifest) {
-  const initial = useMemo(() => loadPersistedState(), []);
+  const initial = useMemo(() => loadPersistedState(manifest.harnessSlugs), [manifest.harnessSlugs]);
   const toast = useToast();
 
   const [themeMode, setThemeMode] = useState<ThemeMode>(() => loadThemeMode());
@@ -278,6 +278,7 @@ export function useAppState(manifest: Manifest) {
   function handleImportJson(file: File) {
     readBackupJsonFile(
       file,
+      manifest.harnessSlugs,
       (parsed) => {
         profiles.importProfiles(parsed.universalProfile, parsed.customProfiles);
         if (Array.isArray(parsed.localPrompts)) setLocalPrompts(parsed.localPrompts);

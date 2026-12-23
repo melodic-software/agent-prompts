@@ -52,13 +52,15 @@ function resolveFor(slug, profile, paramValues = {}) {
 
 function reload(state) {
   savePersistedState(state);
-  return loadPersistedState();
+  return loadPersistedState(manifest.harnessSlugs);
 }
 
 function importBackup(payload) {
   const file = new File([JSON.stringify({ version: 1, ...payload })], "backup.json");
   return new Promise((resolve, reject) => {
-    readBackupJsonFile(file, resolve, () => reject(new Error("backup was rejected")));
+    readBackupJsonFile(file, manifest.harnessSlugs, resolve, () =>
+      reject(new Error("backup was rejected")),
+    );
   });
 }
 
@@ -121,6 +123,22 @@ describe("saved profiles", () => {
         assert.equal(restored.universalProfile.deliveryMode, deliveryMode);
         assert.equal(restored.universalProfile.builtin, true);
         assert.equal(restored.customProfiles[0].deliveryMode, deliveryMode);
+      }
+    });
+
+    test(`${label} keeps a listed harness and resets one the Composer does not list`, async () => {
+      const cases = [
+        ...manifest.harnessSlugs.map((slug) => [slug, slug]),
+        ["auto", "auto"],
+        ["not-a-listed-harness", "auto"],
+      ];
+      for (const [harness, expected] of cases) {
+        const restored = await restore({
+          universalProfile: { ...createDefaultUniversalProfile(), harness },
+          customProfiles: [{ ...NEW_PROFILE, harness }],
+        });
+        assert.equal(restored.universalProfile.harness, expected);
+        assert.equal(restored.customProfiles[0].harness, expected);
       }
     });
 

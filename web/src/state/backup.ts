@@ -21,6 +21,7 @@ export function exportBackupJson(payload: Omit<BackupPayload, "version">): void 
 
 export function readBackupJsonFile(
   file: File,
+  harnessSlugs: readonly string[],
   onSuccess: (parsed: Partial<BackupPayload>) => void,
   onError: () => void,
 ): void {
@@ -30,14 +31,18 @@ export function readBackupJsonFile(
       const parsed = JSON.parse(String(reader.result)) as Partial<BackupPayload>;
       const normalizedUniversal = parsed.universalProfile
         ? {
-            ...normalizeProfile(parsed.universalProfile, createDefaultUniversalProfile()),
+            ...normalizeProfile(
+              parsed.universalProfile,
+              harnessSlugs,
+              createDefaultUniversalProfile(),
+            ),
             id: "universal",
             name: "Universal",
             builtin: true,
           }
         : undefined;
       const normalizedCustom = Array.isArray(parsed.customProfiles)
-        ? parsed.customProfiles.map((p) => normalizeCustomProfile(p))
+        ? parsed.customProfiles.map((p) => normalizeCustomProfile(p, harnessSlugs))
         : undefined;
       const normalizedLocalVocabs = Array.isArray(parsed.localVocabs)
         ? parsed.localVocabs.map((v) => normalizeLocalVocab(v))
