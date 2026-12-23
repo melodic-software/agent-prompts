@@ -34,9 +34,9 @@ readonly HOST_PATH_RE='([/](home|Users)[/][A-Za-z0-9._-]+|[A-Za-z]:[\\]Users[\\]
 declare -rA VENDOR_GROUPS=(
   [antigravity]='antigravity|grill-me' ['claude-code']='claude|anthropic'
   [codex]='codex|openai|chatgpt' [gemini]='gemini'
-  [cursor]='cursor-ide' [opencode]='opencode'
+  [cursor]='grok|xai' [opencode]='opencode'
   [windsurf]='windsurf' [copilot]='copilot'
-  [grok]='grok|xai' ['host-config']='chezmoi'
+  ['host-config']='chezmoi'
 )
 declare -rA GOOGLE_ALLOWED_SLUGS=([antigravity]=1 [gemini]=1)
 readonly CURSOR_CASE_RE='\bCursor\b' GOOGLE_ICASE_RE='\bgoogle\b'
@@ -823,7 +823,7 @@ build_word_vendor_re() {
   local exclude="${1:-}" key
   local -a parts=()
   for key in "${!VENDOR_GROUPS[@]}"; do
-    [[ "$key" == "$exclude" || "$key" == "cursor" ]] && continue
+    [[ "$key" == "$exclude" ]] && continue
     parts+=("${VENDOR_GROUPS[$key]}")
   done
   local IFS='|'
