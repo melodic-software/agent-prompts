@@ -16,10 +16,10 @@ function escapeHtml(value: string): string {
 
 function decodeBasicEntities(value: string): string {
   return value
-    .replaceAll("&amp;", "&")
     .replaceAll("&lt;", "<")
     .replaceAll("&gt;", ">")
-    .replaceAll("&quot;", '"');
+    .replaceAll("&quot;", '"')
+    .replaceAll("&amp;", "&");
 }
 
 export function formatInlineCodeHtml(text: string): string {
@@ -179,7 +179,7 @@ export function splitTableRow(row: string): string[] {
 }
 
 const TABLE_DIVIDER_RE = /^\s*\|?\s*:?-{3,}:?\s*(\|\s*:?-{3,}:?\s*)+\|?\s*$/;
-const HORIZONTAL_RULE_RE = /^(\s*[-*_]\s*){3,}$/;
+const HORIZONTAL_RULE_RE = /^\s*(?:[-*_]\s*){3,}$/;
 const BULLET_RE = /^\s*[-*]\s+/;
 const ORDERED_RE = /^\s*\d+\.\s+/;
 

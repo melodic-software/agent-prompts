@@ -1,5 +1,6 @@
 import { useRef } from "react";
 
+import { matchesSearchTerms, parseSearchTerms } from "../domain/filter.ts";
 import type { ActiveTab, DocLinkTarget, Manifest, RefPin, RenderView } from "../domain/types.ts";
 import type { PendingDocHash } from "../state/useAppState.ts";
 import { DocReader } from "./DocReader.tsx";
@@ -39,14 +40,10 @@ export function GuidesView(props: GuidesViewProps) {
     onOpenDoc,
   } = props;
 
-  const terms = search.trim().toLowerCase().split(/\s+/).filter(Boolean);
-  const filtered =
-    terms.length === 0
-      ? manifest.guides
-      : manifest.guides.filter((g) => {
-          const hay = `${g.title} ${g.category} ${g.summary} ${g.content}`.toLowerCase();
-          return terms.every((word) => hay.includes(word));
-        });
+  const terms = parseSearchTerms(search);
+  const filtered = manifest.guides.filter((g) =>
+    matchesSearchTerms([g.title, g.category, g.summary, g.content], terms),
+  );
 
   const selected =
     filtered.find((g) => g.slug === activeGuideId) ?? filtered[0] ?? manifest.guides[0] ?? null;

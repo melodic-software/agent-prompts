@@ -168,17 +168,10 @@ export function resolveStageRuleDocs(
   if (stage === "auto") return [];
   const wantedIds = stage === "custom" ? customRuleRefs : getLifecycleStageSpec(stage).moduleIds;
   const byId = new Map(manifest.rulesDocs.map((doc) => [doc.id, doc]));
-  const docs: RuleDoc[] = [];
-  const seen = new Set<string>();
-  for (const id of wantedIds) {
-    if (seen.has(id) || id === CODING_STYLE_REF_ID) continue;
-    const found = byId.get(id);
-    if (found) {
-      seen.add(id);
-      docs.push(found);
-    }
-  }
-  return docs;
+  return [...new Set(wantedIds)]
+    .filter((id) => id !== CODING_STYLE_REF_ID)
+    .map((id) => byId.get(id))
+    .filter((doc): doc is RuleDoc => Boolean(doc));
 }
 
 export function resolveActiveRuleDocs(

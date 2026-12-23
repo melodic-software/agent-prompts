@@ -188,6 +188,14 @@ describe("saved profiles", () => {
     }
   });
 
+  test("a Universal delivery mode is not a session change on tasks with their own default", () => {
+    for (const deliveryMode of DELIVERY_MODES) {
+      const universal = { ...createDefaultUniversalProfile(), deliveryMode };
+      const effective = resolveFor("drain-repository-backlog", universal);
+      assert.equal(effective.isModifiedFromProfile, false, deliveryMode);
+    }
+  });
+
   test("the save message names the saved delivery mode", () => {
     assert.equal(
       describeSavedProfile(findPrompt("drain-repository-backlog"), NEW_PROFILE, {}),

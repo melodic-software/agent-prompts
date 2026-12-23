@@ -1,5 +1,6 @@
 import { useMemo } from "react";
 
+import { matchesSearchTerms, parseSearchTerms } from "../domain/filter.ts";
 import type {
   VocabDoc,
   VocabDomain,
@@ -75,14 +76,11 @@ function matchesPresetSearch(
   vocabBySlug: ReadonlyMap<string, VocabDoc>,
 ): boolean {
   if (terms.length === 0) return true;
-  const sliceText = preset.slugs
-    .map((slug) => {
-      const doc = vocabBySlug.get(slug);
-      return doc ? `${doc.title} ${doc.slug} ${doc.domain}` : slug;
-    })
-    .join(" ");
-  const hay = `${preset.name} ${preset.summary} ${sliceText}`.toLowerCase();
-  return terms.every((term) => hay.includes(term));
+  const sliceFields = preset.slugs.flatMap((slug) => {
+    const doc = vocabBySlug.get(slug);
+    return doc ? [doc.title, doc.slug, doc.domain] : [slug];
+  });
+  return matchesSearchTerms([preset.name, preset.summary, ...sliceFields], terms);
 }
 
 function matchesPresetType(preset: VocabPreset, presetType: VocabPresetType): boolean {
@@ -152,9 +150,7 @@ function VocabPackageCard(props: VocabPackageCardProps) {
       <div className="pkg-chips">
         {preset.slugs.map((slug) => {
           const doc = vocabBySlug.get(slug);
-          const famKey = doc
-            ? getVocabFamilyKey(doc, domainBySlug)
-            : (primaryDomain?.familySlug ?? "local");
+          const famKey = doc ? getVocabFamilyKey(doc) : (primaryDomain?.familySlug ?? "local");
           return (
             <button
               key={slug}
@@ -222,7 +218,7 @@ export function VocabPackagesView(props: VocabPackagesViewProps) {
   const familyGroups = useMemo(() => groupDomainsByFamily(domains), [domains]);
 
   const filteredPresets = useMemo(() => {
-    const terms = presetSearch.trim().toLowerCase().split(/\s+/).filter(Boolean);
+    const terms = parseSearchTerms(presetSearch);
     return allPresets.filter(
       (preset) =>
         matchesPresetType(preset, presetType) &&

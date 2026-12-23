@@ -3,7 +3,6 @@ import { useMemo } from "react";
 import type {
   VocabCopyMode,
   VocabDoc,
-  VocabDomain,
   VocabFlow,
   VocabFlowStage,
   VocabInspectContext,
@@ -22,7 +21,6 @@ interface VocabGuidedFlowsViewProps {
   readonly activeFlowId: string;
   readonly activeModifierIds: ReadonlySet<string>;
   readonly vocabBySlug: ReadonlyMap<string, VocabDoc>;
-  readonly domainBySlug: ReadonlyMap<string, VocabDomain>;
   readonly selectedVocabSet: ReadonlySet<string>;
   readonly copyMode: VocabCopyMode;
   readonly rawBase: string;
@@ -40,7 +38,6 @@ interface FlowStageCardProps {
   readonly stage: VocabFlowStage;
   readonly stageSlugs: readonly string[];
   readonly vocabBySlug: ReadonlyMap<string, VocabDoc>;
-  readonly domainBySlug: ReadonlyMap<string, VocabDomain>;
   readonly selectedVocabSet: ReadonlySet<string>;
   readonly copyMode: VocabCopyMode;
   readonly rawBase: string;
@@ -56,7 +53,6 @@ function FlowStageCard(props: FlowStageCardProps) {
     stage,
     stageSlugs,
     vocabBySlug,
-    domainBySlug,
     selectedVocabSet,
     copyMode,
     rawBase,
@@ -129,7 +125,7 @@ function FlowStageCard(props: FlowStageCardProps) {
       <div className="flow-stage-chips">
         {stageSlugs.map((slug) => {
           const doc = vocabBySlug.get(slug);
-          const family = doc ? getVocabFamilyKey(doc, domainBySlug) : "software-craft";
+          const family = doc ? getVocabFamilyKey(doc) : "software-craft";
           const isSelected = selectedVocabSet.has(slug);
           return (
             <button
@@ -182,7 +178,6 @@ export function VocabGuidedFlowsView(props: VocabGuidedFlowsViewProps) {
     activeFlowId,
     activeModifierIds,
     vocabBySlug,
-    domainBySlug,
     selectedVocabSet,
     copyMode,
     rawBase,
@@ -298,7 +293,6 @@ export function VocabGuidedFlowsView(props: VocabGuidedFlowsViewProps) {
                   stage={stage}
                   stageSlugs={stageSlugs}
                   vocabBySlug={vocabBySlug}
-                  domainBySlug={domainBySlug}
                   selectedVocabSet={selectedVocabSet}
                   copyMode={copyMode}
                   rawBase={rawBase}
