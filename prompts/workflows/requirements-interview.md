@@ -34,4 +34,4 @@ Summarize the agreed Alignment Contract in five scannable sections before reques
 
 1. Wait for explicit approval of the Alignment Contract before mutating tracked files or branching off scope.
 2. Once approved, execute autonomously against the locked contract without re-asking settled decisions.
-3. **Mandatory midstream interrupt:** If live implementation uncovers any discovery or design pivot impacting original intent, vision, or goals, any spec-vs-code contradiction on task-critical behavior, or any critical security issue, halt immediately, quote the conflicting evidence, present concrete options, and obtain explicit confirmation before continuing.
+3. **Mandatory midstream interrupt:** If live implementation uncovers any discovery or design pivot impacting original intent, vision, or goals or invalidating a settled decision, any spec-vs-code contradiction on task-critical behavior, or any critical security issue, halt immediately, quote the conflicting evidence, present concrete options, and obtain explicit confirmation before continuing.

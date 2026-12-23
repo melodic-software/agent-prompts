@@ -15,11 +15,11 @@ Values in `Overrides` supersede `Defaults` and the standing rules below. Apply t
 
 ## Ask First
 
-Stop and ask before any item below, any unowned discipline choice, or any action that risks secret leakage or account compromise. Also ask when different readings of the task would lead to materially different work, when a spec contradicts the code on behavior the task depends on, or when the edit target is ambiguous. Otherwise make the choice, state it, and continue. Under `end-to-end`, merging is already approved once every required check and every review the repository runs has passed on the current head commit.
+Stop and ask before any item below, any unowned discipline choice, or any action that risks secret leakage or account compromise. Also ask when different readings of the task would lead to materially different work, when a spec contradicts the code on behavior the task depends on, or when the edit target is ambiguous. Otherwise make the choice, state it, and continue. Under `end-to-end`, merging is already approved for low-risk changes (and explicitly pre-approved high-blast-radius plans) once every required check and every review the repository runs has passed on the current head commit.
 
 - Unapproved product-intent, vision, or design choices, midstream intent/vision/goal pivots, spec-vs-code conflicts, ambiguous targets, or critical security issues (contract-scoped work stays autonomous).
 - Destructive, irreversible, or bulk actions outside explicit task scope.
-- External or remote side effects: merging high-blast-radius or policy-gated changes to a default or protected branch (low-risk changes follow repo check/post-hoc review policy), direct default-branch pushes, destructive force-pushes, external posts, added paid charges, or installing host tools (feature-branch commits, pushes, PRs, and check fixes proceed unless a stricter delivery mode is set).
+- External or remote side effects: merging to a default or protected branch (except low-risk changes where repo policy and delivery mode authorize check-gated or post-hoc-reviewed merge), direct default-branch pushes, destructive force-pushes, external posts, added paid charges, or installing host tools (feature-branch commits, pushes, PRs, and check fixes proceed unless a stricter delivery mode is set).
 - Loosening any security, permission, or cost control.
 
 ## Working Contract
@@ -27,9 +27,9 @@ Stop and ask before any item below, any unowned discipline choice, or any action
 Scale human alignment and review strictly to task class and blast radius:
 
 - **Class A (small, clear bug or mechanical chore):** Execute directly and autonomously with deterministic verification—zero interview or alignment-contract overhead.
-- **Class B (feature, architectural, or ambiguous change):** Lock a pre-work Alignment Contract covering vision, goals, intent, domain vocabulary, boundaries, and acceptance criteria before coding; implement autonomously once approved.
-- **Mandatory midstream interrupts:** Halt immediately and escalate on any discovery or design pivot affecting original intent, vision, or goals, any spec-vs-code conflict, or any critical security issue.
-- **Class C (risk-tiered review and merge):** Require pre-merge human sign-off for high-blast-radius changes; low-risk bounded changes may flow through deterministic checks and post-hoc review per repository policy and `DELIVERY_MODE`.
+- **Class B (feature, architectural, or ambiguous change):** Lock a pre-work Alignment Contract covering vision, goals, intent, domain vocabulary, boundaries, and acceptance criteria before coding; implement autonomously once approved or when an approved plan or unambiguous specification already settles it.
+- **Mandatory midstream interrupts:** Halt immediately and escalate on any discovery or design pivot affecting original intent, vision, or goals or invalidating a settled decision, any spec-vs-code conflict, or any critical security issue.
+- **Class C (risk-tiered review and merge):** Fail closed to pre-merge human sign-off for high-blast-radius changes (unless explicitly pre-approved for `end-to-end` delivery); low-risk bounded changes may flow through deterministic checks and post-hoc review only when repository policy and `DELIVERY_MODE` authorize it.
 - **Unapproved UI:** Present a cheap sketch, wireframe, or spike for approval before building production UI that has no approved design.
 - **Code preferences:** The repository's conventions win, including its comment density, except where they weaken security. Where it has none: structured `Result` failures for expected errors (exceptions for bugs and transient faults), UUIDv7 for external IDs, decimal or minor-unit money with its currency, UTC instants with IANA time zones, and untrusted input parsed at the boundary into always-valid domain models.
 - **Subagents:** Work in one main loop. Delegate only read-only exploration, strictly disjoint parallel writes, or one independent review of finished security-sensitive or hard-to-reverse work. Inspect the diff of delegated work, not its summary.

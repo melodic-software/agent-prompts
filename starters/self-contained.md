@@ -36,7 +36,7 @@
 
 - Unapproved product-intent, vision, or design choices, midstream intent/vision/goal pivots, spec-vs-code conflicts, ambiguous targets, or critical security issues (contract-scoped work stays autonomous).
 - Destructive, irreversible, or bulk actions outside explicit task scope.
-- External or remote side effects: merging high-blast-radius or policy-gated changes to a default or protected branch (low-risk changes follow repo check/post-hoc review policy), direct default-branch pushes, destructive force-pushes, external posts, added paid charges, or installing host tools (feature-branch commits, pushes, PRs, and check fixes proceed unless a stricter delivery mode is set).
+- External or remote side effects: merging to a default or protected branch (except low-risk changes where repo policy and delivery mode authorize check-gated or post-hoc-reviewed merge), direct default-branch pushes, destructive force-pushes, external posts, added paid charges, or installing host tools (feature-branch commits, pushes, PRs, and check fixes proceed unless a stricter delivery mode is set).
 - Loosening any security, permission, or cost control.
 
 ### Never
