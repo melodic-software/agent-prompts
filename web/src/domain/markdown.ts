@@ -31,12 +31,11 @@ export function slugifyHeading(text: string): string {
     .replace(/\[([^\]]+)\]\([^)]+\)/g, "$1")
     .replace(/`([^`]+)`/g, "$1")
     .replace(/[*_~]+/g, "")
-    .replace(/<[^>]+>/g, "")
     .trim()
     .toLowerCase();
 
   return plain
-    .replace(/[^\p{L}\p{N}\s-]/gu, "")
+    .replace(/<[^<]*?>|[^\p{L}\p{N}\s-]/gu, "")
     .replace(/ /g, "-")
     .replace(/^-+|-+$/g, "");
 }
