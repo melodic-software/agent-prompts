@@ -4,13 +4,12 @@ import path from "node:path";
 import { describe, test } from "node:test";
 import { fileURLToPath } from "node:url";
 
+import { manifest } from "./support.mjs";
+
 const testDir = path.dirname(fileURLToPath(import.meta.url));
 const webDir = path.resolve(testDir, "..");
 const repoDir = path.resolve(webDir, "..");
 const srcDir = path.join(webDir, "src");
-const manifest = JSON.parse(
-  fs.readFileSync(path.join(srcDir, "generated", "manifest.json"), "utf8"),
-);
 
 function walkFiles(dir, exts) {
   const results = [];
@@ -24,6 +23,36 @@ function walkFiles(dir, exts) {
     }
   }
   return results;
+}
+
+function sorted(values) {
+  return [...values].sort((a, b) => a.localeCompare(b));
+}
+
+function listDirs(dir) {
+  return sorted(
+    fs
+      .readdirSync(dir, { withFileTypes: true })
+      .filter((d) => d.isDirectory())
+      .map((d) => d.name),
+  );
+}
+
+function listMarkdown(dir) {
+  return fs
+    .readdirSync(dir, { withFileTypes: true })
+    .filter((d) => d.isFile() && d.name.endsWith(".md") && d.name !== "README.md")
+    .map((d) => d.name);
+}
+
+function assertLineCap(exts, cap) {
+  for (const file of walkFiles(srcDir, exts)) {
+    const lineCount = fs.readFileSync(file, "utf8").split("\n").length;
+    assert.ok(
+      lineCount <= cap,
+      `${path.relative(repoDir, file)} has ${lineCount} lines (cap ${cap})`,
+    );
+  }
 }
 
 function parseFlowDocInventory(flowsMd) {
@@ -84,55 +113,27 @@ describe("web architecture invariants", () => {
   });
 
   test("caps every TypeScript source module under 450 lines and CSS under 700 lines", () => {
-    const tsFiles = walkFiles(srcDir, [".ts", ".tsx"]);
-    for (const file of tsFiles) {
-      const lineCount = fs.readFileSync(file, "utf8").split("\n").length;
-      assert.ok(
-        lineCount <= 450,
-        `${path.relative(repoDir, file)} has ${lineCount} lines (cap 450)`,
-      );
-    }
-    const cssFiles = walkFiles(srcDir, [".css"]);
-    for (const file of cssFiles) {
-      const lineCount = fs.readFileSync(file, "utf8").split("\n").length;
-      assert.ok(
-        lineCount <= 700,
-        `${path.relative(repoDir, file)} has ${lineCount} lines (cap 700)`,
-      );
-    }
+    assertLineCap([".ts", ".tsx"], 450);
+    assertLineCap([".css"], 700);
   });
 
   test("generated manifest covers every tasks/<slug> directory 1:1", () => {
-    const taskDirs = fs
-      .readdirSync(path.join(repoDir, "tasks"), { withFileTypes: true })
-      .filter((d) => d.isDirectory())
-      .map((d) => d.name)
-      .sort((a, b) => a.localeCompare(b));
-    const manifestTaskSlugs = manifest.prompts
-      .filter((p) => p.kind === "task")
-      .map((p) => p.slug)
-      .sort((a, b) => a.localeCompare(b));
+    const taskDirs = listDirs(path.join(repoDir, "tasks"));
+    const manifestTaskSlugs = sorted(
+      manifest.prompts.filter((p) => p.kind === "task").map((p) => p.slug),
+    );
 
     assert.deepEqual(manifestTaskSlugs, taskDirs);
   });
 
   test("generated manifest covers every adapters/<slug>.md file 1:1", () => {
-    const adapterSlugs = fs
-      .readdirSync(path.join(repoDir, "adapters"), { withFileTypes: true })
-      .filter(
-        (d) =>
-          d.isFile() &&
-          d.name.endsWith(".md") &&
-          d.name !== "README.md" &&
-          d.name !== "_template.md",
-      )
-      .map((d) => d.name.slice(0, -3))
-      .sort((a, b) => a.localeCompare(b));
-
-    assert.deepEqual(
-      Object.keys(manifest.adapters).sort((a, b) => a.localeCompare(b)),
-      adapterSlugs,
+    const adapterSlugs = sorted(
+      listMarkdown(path.join(repoDir, "adapters"))
+        .filter((name) => name !== "_template.md")
+        .map((name) => name.slice(0, -3)),
     );
+
+    assert.deepEqual(sorted(Object.keys(manifest.adapters)), adapterSlugs);
     assert.ok(adapterSlugs.includes("codex"));
     assert.ok(adapterSlugs.includes("gemini"));
 
@@ -222,16 +223,10 @@ describe("web architecture invariants", () => {
 
   test("generated manifest covers every 3-hop prompts/vocabulary/<domain>/<slug>.md file and domain 1:1", () => {
     const vocabRoot = path.join(repoDir, "prompts", "vocabulary");
-    const domainDirs = fs
-      .readdirSync(vocabRoot, { withFileTypes: true })
-      .filter((d) => d.isDirectory())
-      .map((d) => d.name)
-      .sort((a, b) => a.localeCompare(b));
+    const domainDirs = listDirs(vocabRoot);
 
     assert.ok(domainDirs.length >= 9, `Expected >= 9 domains, found ${domainDirs.length}`);
-    const manifestDomainSlugs = manifest.vocabDomains
-      .map((d) => d.slug)
-      .sort((a, b) => a.localeCompare(b));
+    const manifestDomainSlugs = sorted(manifest.vocabDomains.map((d) => d.slug));
     assert.deepEqual(manifestDomainSlugs, domainDirs);
 
     for (const domain of manifest.vocabDomains) {
@@ -242,19 +237,16 @@ describe("web architecture invariants", () => {
       );
     }
 
-    const vocabFiles = domainDirs
-      .flatMap((domSlug) => {
+    const vocabFiles = sorted(
+      domainDirs.flatMap((domSlug) => {
         const domDir = path.join(vocabRoot, domSlug);
         assert.ok(
           fs.existsSync(path.join(domDir, "README.md")),
           `Missing domain sub-index prompts/vocabulary/${domSlug}/README.md`,
         );
-        return fs
-          .readdirSync(domDir, { withFileTypes: true })
-          .filter((d) => d.isFile() && d.name.endsWith(".md") && d.name !== "README.md")
-          .map((d) => `prompts/vocabulary/${domSlug}/${d.name}`);
-      })
-      .sort((a, b) => a.localeCompare(b));
+        return listMarkdown(domDir).map((name) => `prompts/vocabulary/${domSlug}/${name}`);
+      }),
+    );
 
     assert.equal(
       manifest.rulesDocs.filter((doc) => doc.group === "Vocabulary").length,
@@ -263,9 +255,7 @@ describe("web architecture invariants", () => {
     );
     assert.equal(manifest.vocabularyIndex?.path, "prompts/vocabulary/README.md");
 
-    const manifestVocabPaths = manifest.vocabularies
-      .map((doc) => doc.path)
-      .sort((a, b) => a.localeCompare(b));
+    const manifestVocabPaths = sorted(manifest.vocabularies.map((doc) => doc.path));
     assert.ok(vocabFiles.length >= 100, `Expected >= 100 vocab slices, found ${vocabFiles.length}`);
     assert.deepEqual(manifestVocabPaths, vocabFiles);
 
@@ -319,14 +309,10 @@ describe("web architecture invariants", () => {
       assertFlowInvariants(flow, vocabSlugSet, modifierCounts.get(flow.name) ?? 0);
     }
 
-    const guideFiles = fs
-      .readdirSync(path.join(repoDir, "guides"), { withFileTypes: true })
-      .filter((d) => d.isFile() && d.name.endsWith(".md") && d.name !== "README.md")
-      .map((d) => `guides/${d.name}`)
-      .sort((a, b) => a.localeCompare(b));
-    const manifestGuidePaths = manifest.guides
-      .map((g) => g.path)
-      .sort((a, b) => a.localeCompare(b));
+    const guideFiles = sorted(
+      listMarkdown(path.join(repoDir, "guides")).map((name) => `guides/${name}`),
+    );
+    const manifestGuidePaths = sorted(manifest.guides.map((g) => g.path));
 
     assert.ok(guideFiles.length >= 1, "Expected at least one operator guide under guides/");
     assert.deepEqual(manifestGuidePaths, guideFiles);

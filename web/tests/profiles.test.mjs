@@ -1,8 +1,5 @@
 import assert from "node:assert/strict";
-import fs from "node:fs";
-import path from "node:path";
 import { after, before, describe, test } from "node:test";
-import { fileURLToPath } from "node:url";
 
 import {
   buildSavedProfile,
@@ -17,11 +14,7 @@ import {
   loadPersistedState,
   savePersistedState,
 } from "../src/state/storage.ts";
-
-const testDir = path.dirname(fileURLToPath(import.meta.url));
-const manifest = JSON.parse(
-  fs.readFileSync(path.resolve(testDir, "../src/generated/manifest.json"), "utf8"),
-);
+import { findPrompt } from "./support.mjs";
 
 const DELIVERY_MODES = ["ask-before-merge", "end-to-end", "ask-before-commit", "read-only"];
 const INVALID_DELIVERY_MODES = ["yolo", "", null, 7, undefined];
@@ -43,12 +36,6 @@ const NEW_PROFILE = {
   url: "https://example.com/overrides.md",
   body: "- Team bullet",
 };
-
-function findPrompt(slug) {
-  const found = manifest.prompts.find((p) => p.slug === slug);
-  assert.ok(found, `Expected prompt ${slug} in generated manifest`);
-  return found;
-}
 
 function resolveFor(slug, profile, paramValues = {}) {
   return resolveEffectiveSettings(findPrompt(slug), profile, EMPTY_SESSION_OVERRIDES, paramValues);

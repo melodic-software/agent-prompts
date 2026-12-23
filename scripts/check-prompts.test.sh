@@ -9,11 +9,13 @@ readonly REPO_ROOT
 readonly VALIDATOR="$SCRIPT_DIR/check-prompts.sh"
 readonly RAW_BASE="https://raw.githubusercontent.com/melodic-software/agent-prompts/main"
 
-TMP_ROOT="$(mktemp -d)"
-trap 'rm -rf "$TMP_ROOT"' EXIT
+source "$SCRIPT_DIR/check-test-lib.sh"
 
-passed=0
-failed=0
+sync_fixture_self_contained() {
+  local dir="$1"
+  sed "s|<PROMPTS_BASE_URL>|${RAW_BASE}/prompts|g" "$dir/prompts/ROOT.md" >"$dir/starters/self-contained.md"
+  printf '\n---\n\n## Task\n\n<your task, goal, or question>\n' >>"$dir/starters/self-contained.md"
+}
 
 make_baseline_fixture() {
   local dir="$1"
@@ -101,8 +103,7 @@ EOF
 - [remote-fetch-task.md](remote-fetch-task.md)
 EOF
 
-  sed "s|<PROMPTS_BASE_URL>|${RAW_BASE}/prompts|g" "$dir/prompts/ROOT.md" >"$dir/starters/self-contained.md"
-  printf '\n---\n\n## Task\n\n<your task, goal, or question>\n' >>"$dir/starters/self-contained.md"
+  sync_fixture_self_contained "$dir"
 
   cat >"$dir/starters/standalone-universal.md" <<'EOF'
 ## Defaults
@@ -189,67 +190,6 @@ EOF
 
 Use Claude Code native workflows cleanly.
 EOF
-}
-
-assert_pass() {
-  local name="$1"
-  shift
-  local out rc=0
-  out="$("$VALIDATOR" "$@" 2>&1)" || rc=$?
-  if ((rc == 0)); then
-    passed=$((passed + 1))
-    printf 'PASS: %s\n' "$name"
-  else
-    failed=$((failed + 1))
-    printf 'FAIL: %s (expected exit 0, got %s)\n%s\n' "$name" "$rc" "$out" >&2
-  fi
-}
-
-assert_fail_match() {
-  local name="$1" expected_pattern="$2"
-  shift 2
-  local out rc=0
-  out="$("$VALIDATOR" "$@" 2>&1)" || rc=$?
-  if ((rc != 0)) && grep -qE "$expected_pattern" <<<"$out"; then
-    passed=$((passed + 1))
-    printf 'PASS: %s\n' "$name"
-  else
-    failed=$((failed + 1))
-    printf 'FAIL: %s (expected nonzero matching /%s/, got exit %s)\n%s\n' "$name" "$expected_pattern" "$rc" "$out" >&2
-  fi
-}
-
-run_case_dir() {
-  local case_name="$1"
-  local dir="$TMP_ROOT/$case_name"
-  make_baseline_fixture "$dir"
-  printf '%s' "$dir"
-}
-
-replace_literal_in_file() {
-  local file="$1" old="$2" new="$3" tmp="$1.tmp"
-  # shellcheck disable=SC2016  # awk program uses literal $0
-  OLD_STR="$old" NEW_STR="$new" awk '
-    BEGIN { old = ENVIRON["OLD_STR"]; new = ENVIRON["NEW_STR"]; olen = length(old) }
-    {
-      line = $0
-      if (olen > 0 && (idx = index(line, old)) > 0) {
-        line = substr(line, 1, idx - 1) new substr(line, idx + olen)
-      }
-      print line
-    }
-  ' "$file" >"$tmp"
-  mv "$tmp" "$file"
-}
-
-insert_after_literal_in_file() {
-  local file="$1" needle="$2" addition="$3" tmp="$1.tmp"
-  # shellcheck disable=SC2016  # awk program uses literal $0
-  NEEDLE="$needle" ADDITION="$addition" awk '
-    BEGIN { needle = ENVIRON["NEEDLE"]; addition = ENVIRON["ADDITION"] }
-    { print; if (index($0, needle) > 0) print addition }
-  ' "$file" >"$tmp"
-  mv "$tmp" "$file"
 }
 
 delete_lines_containing() {
@@ -677,12 +617,6 @@ test_codex_and_gemini_adapter_isolation() {
     --prompts-dir "$dir/prompts"
 }
 
-sync_fixture_self_contained() {
-  local dir="$1"
-  sed "s|<PROMPTS_BASE_URL>|${RAW_BASE}/prompts|g" "$dir/prompts/ROOT.md" >"$dir/starters/self-contained.md"
-  printf '\n---\n\n## Task\n\n<your task, goal, or question>\n' >>"$dir/starters/self-contained.md"
-}
-
 add_vocabulary_fixture() {
   local dir="$1"
   mkdir -p "$dir/prompts/vocabulary/design"
@@ -903,6 +837,8 @@ test_guides_safety_and_links() {
 }
 
 main() {
+  make_baseline_fixture "$FIXTURE_TEMPLATE"
+
   test_clean_repository
   test_clean_baseline_and_cursor_pagination
   test_vendor_leak_in_prompt
@@ -930,11 +866,7 @@ main() {
   test_guides_catalog_and_boundary_exemption
   test_guides_safety_and_links
 
-  printf 'test-summary\tpassed=%s\tfailed=%s\n' "$passed" "$failed"
-  if ((failed == 0)); then
-    exit 0
-  fi
-  exit 1
+  finish_tests
 }
 
 main "$@"

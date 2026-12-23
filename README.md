@@ -34,6 +34,7 @@ agent-prompts/
 ├── scripts/
 │   ├── check-prompts.sh                   # Structure, size, prose, starter-sync, merge-gate, and isolation validator
 │   ├── check-prompts.test.sh              # Hermetic positive/negative test suite for check-prompts.sh
+│   ├── check-test-lib.sh                  # Shared assertions and fixture helpers for both test suites
 │   ├── check-vocabulary.sh                # Vocabulary validator called by check-prompts.sh
 │   └── check-vocabulary.test.sh           # Hermetic positive/negative test suite for check-vocabulary.sh
 ├── .github/workflows/

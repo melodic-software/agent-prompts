@@ -1,8 +1,5 @@
 import assert from "node:assert/strict";
-import fs from "node:fs";
-import path from "node:path";
 import { describe, test } from "node:test";
-import { fileURLToPath } from "node:url";
 
 import {
   buildPaginationWindow,
@@ -11,10 +8,7 @@ import {
   paginateItems,
 } from "../src/domain/filter.ts";
 import { formatInlineCodeHtml, renderMarkdownHtml } from "../src/domain/markdown.ts";
-
-const testDir = path.dirname(fileURLToPath(import.meta.url));
-const manifestPath = path.resolve(testDir, "../src/generated/manifest.json");
-const manifest = JSON.parse(fs.readFileSync(manifestPath, "utf8"));
+import { manifest } from "./support.mjs";
 
 describe("markdown rendering", () => {
   test("escapes HTML tags and blocks javascript: URLs", () => {

@@ -1,8 +1,5 @@
 import assert from "node:assert/strict";
-import fs from "node:fs";
-import path from "node:path";
 import { describe, test } from "node:test";
-import { fileURLToPath } from "node:url";
 
 import {
   buildDocsByPath,
@@ -10,10 +7,18 @@ import {
   renderMarkdownHtml,
   slugifyHeading,
 } from "../src/domain/markdown.ts";
+import { manifest } from "./support.mjs";
 
-const testDir = path.dirname(fileURLToPath(import.meta.url));
-const manifestPath = path.resolve(testDir, "../src/generated/manifest.json");
-const manifest = JSON.parse(fs.readFileSync(manifestPath, "utf8"));
+const BLOB_BASE = "https://github.com/owner/repo/blob/main";
+const docsByPath = buildDocsByPath(manifest);
+
+function renderDoc(content, currentDocPath) {
+  return renderMarkdownHtml(content, {
+    docsByPath,
+    currentDocPath,
+    githubBaseBlobUrl: BLOB_BASE,
+  });
+}
 
 describe("markdown heading anchors and cross-doc links", () => {
   test("slugifyHeading produces deterministic GitHub-style slugs and deduplicates duplicates", () => {
@@ -42,7 +47,7 @@ describe("markdown heading anchors and cross-doc links", () => {
     ].join("\n");
 
     const html = renderMarkdownHtml(md, {
-      githubBaseBlobUrl: "https://github.com/owner/repo/blob/main",
+      githubBaseBlobUrl: BLOB_BASE,
     });
 
     assert.match(html, /<h1 id="overview">Overview<\/h1>/);
@@ -73,54 +78,35 @@ describe("markdown heading anchors and cross-doc links", () => {
   });
 
   test("resolves subdirectory relative links and cross-tab data-open-doc attributes", () => {
-    const docsByPath = buildDocsByPath(manifest);
-
     const rootDoc = manifest.rulesDocs.find((d) => d.id === "prompts/ROOT.md");
     assert.ok(rootDoc);
-    const rootHtml = renderMarkdownHtml(rootDoc.content, {
-      docsByPath,
-      currentDocPath: rootDoc.path,
-      githubBaseBlobUrl: "https://github.com/owner/repo/blob/main",
-    });
+    const rootHtml = renderDoc(rootDoc.content, rootDoc.path);
     assert.match(
       rootHtml,
       /data-open-doc="rules:prompts\/references\/verification-and-quality\.md"/,
     );
 
-    const vocabIndexHtml = renderMarkdownHtml(manifest.vocabularyIndex.content, {
-      docsByPath,
-      currentDocPath: manifest.vocabularyIndex.path,
-      githubBaseBlobUrl: "https://github.com/owner/repo/blob/main",
-    });
+    const vocabIndexHtml = renderDoc(
+      manifest.vocabularyIndex.content,
+      manifest.vocabularyIndex.path,
+    );
     assert.match(vocabIndexHtml, /data-open-doc="vocabulary:domain:design"/);
     assert.match(vocabIndexHtml, /data-open-doc="vocabulary:domain:games"/);
     assert.match(vocabIndexHtml, /data-open-doc="vocabulary:domain:audio"/);
 
     const designDomain = manifest.vocabDomains.find((d) => d.slug === "design");
     assert.ok(designDomain);
-    const designHtml = renderMarkdownHtml(designDomain.content, {
-      docsByPath,
-      currentDocPath: designDomain.path,
-      githubBaseBlobUrl: "https://github.com/owner/repo/blob/main",
-    });
+    const designHtml = renderDoc(designDomain.content, designDomain.path);
     assert.match(designHtml, /data-open-doc="vocabulary:typography"/);
 
     const audioDomain = manifest.vocabDomains.find((d) => d.slug === "audio");
     assert.ok(audioDomain);
-    const audioHtml = renderMarkdownHtml(audioDomain.content, {
-      docsByPath,
-      currentDocPath: audioDomain.path,
-      githubBaseBlobUrl: "https://github.com/owner/repo/blob/main",
-    });
+    const audioHtml = renderDoc(audioDomain.content, audioDomain.path);
     assert.match(audioHtml, /data-open-doc="vocabulary:audio-dsp"/);
 
     const guide = manifest.guides[0];
     assert.ok(guide);
-    const guideHtml = renderMarkdownHtml(guide.content, {
-      docsByPath,
-      currentDocPath: guide.path,
-      githubBaseBlobUrl: "https://github.com/owner/repo/blob/main",
-    });
+    const guideHtml = renderDoc(guide.content, guide.path);
     assert.match(guideHtml, /data-open-doc="vocabulary:__index__"/);
     assert.match(
       guideHtml,
@@ -129,12 +115,7 @@ describe("markdown heading anchors and cross-doc links", () => {
   });
 
   test("preserves optional #anchor hash on cross-doc .md links", () => {
-    const docsByPath = buildDocsByPath(manifest);
-    const html = renderMarkdownHtml("See [Presets](vocabulary/README.md#presets).", {
-      docsByPath,
-      currentDocPath: "prompts/ROOT.md",
-      githubBaseBlobUrl: "https://github.com/owner/repo/blob/main",
-    });
+    const html = renderDoc("See [Presets](vocabulary/README.md#presets).", "prompts/ROOT.md");
     assert.match(html, /data-open-doc="vocabulary:__index__"/);
     assert.match(html, /data-open-hash="presets"/);
   });
@@ -157,7 +138,7 @@ describe("markdown heading anchors and cross-doc links", () => {
     ].join("\n");
 
     const html = renderMarkdownHtml(md, {
-      githubBaseBlobUrl: "https://github.com/owner/repo/blob/main",
+      githubBaseBlobUrl: BLOB_BASE,
     });
     assert.match(html, /<pre><code class="language-bash">echo ok<\/code><\/pre>/);
     assert.match(html, /<pre><code class="language-ts">const x = 1;<\/code><\/pre>/);
@@ -165,7 +146,6 @@ describe("markdown heading anchors and cross-doc links", () => {
   });
 
   test("avoids double-escaping & in links/hashes and protects link tags from emphasis and nested autolinks", () => {
-    const docsByPath = buildDocsByPath(manifest);
     const md = [
       "- [Query](https://example.com?a=1&b=2)",
       "- [Local hash](#x&y)",
@@ -176,11 +156,7 @@ describe("markdown heading anchors and cross-doc links", () => {
       "- [See (https://a.com)](https://b.com)",
     ].join("\n");
 
-    const html = renderMarkdownHtml(md, {
-      docsByPath,
-      currentDocPath: "prompts/ROOT.md",
-      githubBaseBlobUrl: "https://github.com/owner/repo/blob/main",
-    });
+    const html = renderDoc(md, "prompts/ROOT.md");
 
     assert.doesNotMatch(html, /&amp;amp;/);
     assert.match(html, /href="https:\/\/example\.com\?a=1&amp;b=2"/);
