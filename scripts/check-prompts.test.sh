@@ -218,6 +218,14 @@ test_clean_baseline_and_cursor_pagination() {
     --prompts-dir "$dir/prompts"
 }
 
+test_runs_through_symlink() {
+  local dir
+  dir="$(run_case_dir symlinked-validator)"
+  ln -s "$VALIDATOR" "$dir/check-prompts"
+  VALIDATOR_LINK="$dir/check-prompts" assert_pass "validator started through a symlink finds its helpers" \
+    --prompts-dir "$dir/prompts"
+}
+
 test_vendor_leak_in_prompt() {
   local dir
   dir="$(run_case_dir vendor-leak)"
@@ -697,6 +705,38 @@ test_vocabulary_integration() {
   assert_pass "controlled 3-hop vocabulary index, domain sub-index, slices, and Presets pass without a ROOT.md link" \
     --prompts-dir "$dir/prompts"
 
+  dir="$(run_case_dir vocab-root-index-link-pass)"
+  add_vocabulary_fixture "$dir"
+  printf '| Domain terminology | [vocabulary/README.md](vocabulary/README.md) |\n' >>"$dir/prompts/ROOT.md"
+  sync_fixture_self_contained "$dir"
+  assert_pass "single ROOT.md Read When link to vocabulary/README.md passes" \
+    --prompts-dir "$dir/prompts"
+
+  dir="$(run_case_dir vocab-root-duplicate-index-link)"
+  add_vocabulary_fixture "$dir"
+  printf '| Domain terminology | [vocabulary/README.md](vocabulary/README.md) |\n' >>"$dir/prompts/ROOT.md"
+  printf '| Extra terminology | [vocabulary/README.md](vocabulary/README.md) |\n' >>"$dir/prompts/ROOT.md"
+  sync_fixture_self_contained "$dir"
+  assert_fail_match "duplicate ROOT.md links to vocabulary/README.md fail" \
+    "links vocabulary/README.md more than once" \
+    --prompts-dir "$dir/prompts"
+
+  dir="$(run_case_dir vocab-root-deep-slice-link)"
+  add_vocabulary_fixture "$dir"
+  printf '| Typography | [vocabulary/design/typography.md](vocabulary/design/typography.md) |\n' >>"$dir/prompts/ROOT.md"
+  sync_fixture_self_contained "$dir"
+  assert_fail_match "ROOT.md linking directly to a vocabulary slice fails" \
+    "may only link vocabulary/README.md" \
+    --prompts-dir "$dir/prompts"
+
+  dir="$(run_case_dir vocab-root-flows-link)"
+  add_vocabulary_fixture "$dir"
+  printf '| Flows | [vocabulary/flows.md](vocabulary/flows.md) |\n' >>"$dir/prompts/ROOT.md"
+  sync_fixture_self_contained "$dir"
+  assert_fail_match "ROOT.md linking directly to vocabulary/flows.md fails" \
+    "may only link vocabulary/README.md" \
+    --prompts-dir "$dir/prompts"
+
   dir="$(run_case_dir vocab-core-vendor-leak)"
   add_vocabulary_fixture "$dir"
   printf '\n- Claude styling token\n' >>"$dir/prompts/vocabulary/design/typography.md"
@@ -841,6 +881,7 @@ main() {
 
   test_clean_repository
   test_clean_baseline_and_cursor_pagination
+  test_runs_through_symlink
   test_vendor_leak_in_prompt
   test_cursorrules_and_cursor_ide_catch
   test_static_model_tokens

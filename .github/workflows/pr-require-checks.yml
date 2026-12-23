@@ -21,7 +21,6 @@ jobs:
       pull-requests: read
     uses: melodic-software/ci-workflows/.github/workflows/run-checks.yml@main
     with:
-      runner: ubuntu-24.04
       options-json: '{"managed-files-guard":true}'
       filters: |
         prompts:
@@ -49,7 +48,7 @@ jobs:
     name: Check Prompts
     needs: run-checks
     if: ${{ !cancelled() && needs.run-checks.result != 'skipped' && !contains(needs.run-checks.outputs.results, '"prompts":"false"') }}
-    runs-on: ubuntu-24.04-arm
+    runs-on: ${{ vars.RUNNER_ROLE_LIGHT || 'ubuntu-24.04' }}
     timeout-minutes: 5
     cache-mode: none
     steps:
@@ -68,7 +67,7 @@ jobs:
     name: Check Web App
     needs: run-checks
     if: ${{ !cancelled() && needs.run-checks.result != 'skipped' && !contains(needs.run-checks.outputs.results, '"web":"false"') }}
-    runs-on: ubuntu-24.04-arm
+    runs-on: ${{ vars.RUNNER_ROLE_LIGHT || 'ubuntu-24.04' }}
     timeout-minutes: 10
     steps:
       - name: Check out repository
@@ -101,7 +100,6 @@ jobs:
       contents: read
     uses: melodic-software/ci-workflows/.github/workflows/pr-audit-workflows.yml@main
     with:
-      runner: ubuntu-24.04
       paths: .
       fail-on-severity: low
 
@@ -109,7 +107,7 @@ jobs:
     name: Check Workflow Naming
     needs: run-checks
     if: ${{ !cancelled() && needs.run-checks.result != 'skipped' && !contains(needs.run-checks.outputs.results, '"workflows":"false"') }}
-    runs-on: ubuntu-slim
+    runs-on: ${{ vars.RUNNER_ROLE_LIGHT || 'ubuntu-24.04' }}
     timeout-minutes: 10
     cache-mode: none
     steps:
@@ -129,7 +127,7 @@ jobs:
       - check-web
       - check-workflow-naming
       - pr-audit-workflows
-    runs-on: ubuntu-slim
+    runs-on: ${{ vars.RUNNER_ROLE_LIGHT || 'ubuntu-24.04' }}
     timeout-minutes: 3
     cache-mode: none
     permissions:

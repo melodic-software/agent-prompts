@@ -26,7 +26,7 @@ concurrency:
 jobs:
   build:
     name: Build Pages Bundle
-    runs-on: ubuntu-24.04-arm
+    runs-on: ${{ vars.RUNNER_ROLE_LIGHT || 'ubuntu-24.04' }}
     timeout-minutes: 10
     permissions:
       contents: read
@@ -60,7 +60,7 @@ jobs:
   deploy:
     name: Deploy Pages
     needs: build
-    runs-on: ubuntu-slim
+    runs-on: ${{ vars.RUNNER_ROLE_HOSTED_LIGHT || 'ubuntu-24.04' }}
     timeout-minutes: 5
     cache-mode: none
     permissions:

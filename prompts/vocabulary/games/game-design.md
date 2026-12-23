@@ -16,7 +16,6 @@
 - Procedural rhetoric (making thematic arguments through interactive rules and consequences rather than exposition)
 - Core verbs and verb-set economy
 - Depth vs. complexity (elegance ratio)
-- Skill floor and skill ceiling
 - Skill atoms and cognitive chunking
 - Mastery curve
 - Player agency
@@ -32,11 +31,8 @@
 - Macro / micro loops
 - Short-, medium-, and long-term goal arcs
 - Flow state / flow channel
-- Difficulty curve / pacing
 - Tension-and-release pacing arcs
 - Cross-modal / ludic prosody (unified rhythm, stress, cadence, and tension-release pacing across gameplay, visuals, audio, UI, and haptics)
-- Dynamic difficulty adjustment (DDA)
-- Rubber-banding (difficulty)
 - Fast restart
 - Onboarding / FTUE (first-time user experience)
 - Teach by doing / invisible tutorial

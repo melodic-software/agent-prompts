@@ -35,6 +35,9 @@
 - Fat-marker sketching
 - Style tiles and element collages
 - Horizontal vs. vertical prototypes
+- Parallel vs. serial prototyping (several versions made before the first feedback vs. one version reworked after each round)
+- Set-based design (a whole set of solutions kept open and narrowed step by step as evidence arrives)
+- Design critique vs. design review (improving unfinished work within an agreed scope vs. evaluating it, often for approval at the end)
 - Fidelity-matched critique (preventing aesthetic–usability bias in early review)
 - Tracer bullets vs. throwaway spikes
 

@@ -3,6 +3,9 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
+import { splitTableRow } from "../src/domain/markdown.ts";
+import { extractPreviewTerms } from "../src/domain/vocabGraph.ts";
+
 const scriptDir = path.dirname(fileURLToPath(import.meta.url));
 const webDir = path.resolve(scriptDir, "..");
 const repoDir = path.resolve(webDir, "..");
@@ -34,11 +37,12 @@ function gitLastDate(relPath) {
   return runGit(["log", "-1", "--format=%cs", "--", relPath]) || "unknown";
 }
 
-function splitMarkdownRow(line) {
-  let stripped = line.trim();
-  if (stripped.startsWith("|")) stripped = stripped.slice(1);
-  if (stripped.endsWith("|")) stripped = stripped.slice(0, -1);
-  return stripped.split(/(?<!\\)\|/).map((cell) => cell.trim().replaceAll("\\|", "|"));
+function firstLineTitle(lines) {
+  return lines[0].replace(/^#\s*/, "").trim();
+}
+
+function isTableDataRow(line, headerCell) {
+  return line.startsWith("|") && !line.startsWith("| :---") && !line.startsWith(`| ${headerCell}`);
 }
 
 function classifyParam(name, defaultValue, allowed) {
@@ -167,7 +171,7 @@ function readCategoryMap() {
   const catMap = new Map();
   for (const line of readText("tasks/README.md").split(/\r?\n/)) {
     if (!line.startsWith("| [")) continue;
-    const cols = splitMarkdownRow(line);
+    const cols = splitTableRow(line);
     const linkMatch = /^\[([^\]]+)\]/.exec(cols[0] ?? "");
     if (linkMatch?.[1]) {
       catMap.set(linkMatch[1], {
@@ -187,34 +191,29 @@ function parseReadmeSummary(readmeLines) {
   return "";
 }
 
-function readTaskHarnesses(dir) {
+function readTaskHarnesses(slug) {
   const harnesses = {};
-  const harnessesDir = path.join(dir, "harnesses");
-  if (!fs.existsSync(harnessesDir) || !fs.statSync(harnessesDir).isDirectory()) return harnesses;
-  const hFiles = fs
-    .readdirSync(harnessesDir)
-    .filter((f) => f.endsWith(".md"))
-    .sort((a, b) => a.localeCompare(b));
-  for (const hf of hFiles) {
-    harnesses[hf.slice(0, -3)] = fs.readFileSync(path.join(harnessesDir, hf), "utf8");
+  const relDir = `tasks/${slug}/harnesses`;
+  if (!fs.statSync(path.join(repoDir, relDir), { throwIfNoEntry: false })?.isDirectory()) {
+    return harnesses;
+  }
+  for (const hf of listSortedMarkdown(relDir)) {
+    harnesses[hf.slice(0, -3)] = readText(`${relDir}/${hf}`);
   }
   return harnesses;
 }
 
 function parseParamRow(ln) {
-  const cols = splitMarkdownRow(ln);
+  const cols = splitTableRow(ln);
   if (cols.length < 3) return null;
-  const name = (cols[0] ?? "").replaceAll("`", "");
-  const defaultValue = (cols[1] ?? "").replace(/^`|`$/g, "");
-  const allowed = cols[2] ?? "";
-  const info = classifyParam(name, defaultValue, allowed);
+  const name = cols[0].replaceAll("`", "");
+  const defaultValue = cols[1].replace(/^`|`$/g, "");
+  const allowed = cols[2];
   return {
     name,
     default: defaultValue,
     allowed,
-    kind: info.kind,
-    options: info.options,
-    presets: info.presets,
+    ...classifyParam(name, defaultValue, allowed),
   };
 }
 
@@ -249,7 +248,7 @@ function buildTaskPrompt(tasksRoot, slug, catMap) {
   const dir = path.join(tasksRoot, slug);
   const readme = fs.readFileSync(path.join(dir, "README.md"), "utf8");
   const readmeLines = readme.split(/\r?\n/);
-  const title = (readmeLines[0] ?? slug).replace(/^#\s*/, "").trim();
+  const title = firstLineTitle(readmeLines);
   const promptPath = path.join(dir, "prompt.md");
   const verbatimPath = path.join(dir, "verbatim.md");
   const hasPrompt = fs.existsSync(promptPath);
@@ -277,7 +276,7 @@ function buildTaskPrompt(tasksRoot, slug, catMap) {
     readmeMd: readme,
     promptMd: hasPrompt ? fs.readFileSync(promptPath, "utf8") : null,
     verbatimMd: hasVerbatim ? fs.readFileSync(verbatimPath, "utf8") : null,
-    harnesses: readTaskHarnesses(dir),
+    harnesses: readTaskHarnesses(slug),
     params: parseReadmeParams(readmeLines),
     references: readTaskReferences(dir, slug, meta.references),
   };
@@ -376,19 +375,27 @@ function readAdapters(adapterFiles) {
   return adapters;
 }
 
-function readRuleDoc(relPath, group, customTitle, bindAction) {
+function readDocFile(relPath) {
   const abs = path.join(repoDir, relPath);
   const content = fs.readFileSync(abs, "utf8");
-  const lines = content.split(/\r?\n/);
-  const first = (lines[0] ?? path.basename(relPath, ".md")).replace(/^#\s*/, "").trim();
+  return {
+    content,
+    lines: content.split(/\r?\n/),
+    bytes: fs.statSync(abs).size,
+    updatedAt: gitLastDate(relPath),
+  };
+}
+
+function readRuleDoc(relPath, group, customTitle, bindAction) {
+  const { content, lines, bytes, updatedAt } = readDocFile(relPath);
   return {
     id: relPath,
-    title: customTitle ?? first,
+    title: customTitle ?? firstLineTitle(lines),
     path: relPath,
     group,
     lines: lines.length,
-    bytes: fs.statSync(abs).size,
-    updatedAt: gitLastDate(relPath),
+    bytes,
+    updatedAt,
     content,
     bindAction: bindAction ?? null,
   };
@@ -402,9 +409,9 @@ function listSortedMarkdown(relDir) {
 }
 
 function buildRulesDocs(adapterFiles) {
-  const rulesDocs = [readRuleDoc("prompts/ROOT.md", "Core rules", null, null)];
+  const rulesDocs = [readRuleDoc("prompts/ROOT.md", "Core rules")];
   for (const f of listSortedMarkdown("prompts/references")) {
-    rulesDocs.push(readRuleDoc(`prompts/references/${f}`, "References", null, null));
+    rulesDocs.push(readRuleDoc(`prompts/references/${f}`, "References"));
   }
   for (const f of listSortedMarkdown("prompts/workflows")) {
     const stem = f.slice(0, -3);
@@ -427,7 +434,7 @@ function buildRulesDocs(adapterFiles) {
     );
   }
   for (const [name, customTitle] of WRAPPER_TEMPLATES) {
-    rulesDocs.push(readRuleDoc(`starters/${name}`, "Wrapper templates", customTitle, null));
+    rulesDocs.push(readRuleDoc(`starters/${name}`, "Wrapper templates", customTitle));
   }
   return rulesDocs;
 }
@@ -456,7 +463,7 @@ function extractSlugsFromCell(cell) {
 function extractLinkedSliceRefs(cell) {
   const refs = [];
   const linkRe = /\[[^\]]+\]\(([a-z0-9-]+)\/([a-z0-9-]+)\.md\)/g;
-  for (const match of (cell ?? "").matchAll(linkRe)) {
+  for (const match of cell.matchAll(linkRe)) {
     if (match[1] && match[2]) {
       refs.push({ domainSlug: match[1], slug: match[2] });
     }
@@ -465,13 +472,11 @@ function extractLinkedSliceRefs(cell) {
 }
 
 export function parseVocabPresetRow(line, domainSlug) {
-  if (!line.startsWith("|") || line.startsWith("| :---") || line.startsWith("| Preset")) {
-    return null;
-  }
-  const cols = splitMarkdownRow(line);
-  const name = (cols[0] ?? "").trim();
-  const slugs = extractSlugsFromCell(cols[1] ?? "");
-  const summary = (cols[2] ?? "").trim();
+  if (!isTableDataRow(line, "Preset")) return null;
+  const cols = splitTableRow(line);
+  const name = cols[0];
+  const slugs = extractSlugsFromCell(cols[1]);
+  const summary = cols[2] ?? "";
   if (!name || slugs.length === 0) return null;
   return { id: slugifyId(name), name, summary, slugs, domainSlug };
 }
@@ -491,12 +496,10 @@ function parseVocabSectionLines(readmeContent, targetSection) {
 }
 
 function parseRootDomainRow(line) {
-  if (!line.startsWith("|") || line.startsWith("| :---") || line.startsWith("| Domain")) {
-    return null;
-  }
-  const cols = splitMarkdownRow(line);
+  if (!isTableDataRow(line, "Domain")) return null;
+  const cols = splitTableRow(line);
   const fiveColLink = /\[([^\]]+)\]\(([a-z0-9-]+)\/README\.md\)/.exec(cols[2] ?? "");
-  const family = (cols[1] ?? "").trim();
+  const family = cols[1];
   if (cols.length !== 5 || !family || !fiveColLink?.[2]) {
     throw new Error(
       `Invalid root ## Domains row (expected 5 columns with non-empty Family): ${line}`,
@@ -505,10 +508,10 @@ function parseRootDomainRow(line) {
   const slug = fiveColLink[2];
   return {
     slug,
-    title: (cols[0] ?? slug).trim(),
+    title: cols[0],
     family,
     familySlug: slugifyId(family),
-    summary: (cols[4] ?? "").trim(),
+    summary: cols[4],
   };
 }
 
@@ -549,21 +552,21 @@ function parseFlowStageRow(line) {
   if (!line.startsWith("|") || line.startsWith("| :---") || /^\|\s*Stage\b/i.test(line)) {
     return null;
   }
-  const cols = splitMarkdownRow(line);
+  const cols = splitTableRow(line);
   if (cols.length < 5) return null;
-  const stageCell = stripWrappingBold(cols[0] ?? "");
+  const stageCell = stripWrappingBold(cols[0]);
   const stageMatch = /^(?:Stage\s+)?(\d+)[.:)\s-]+(.+)$/i.exec(stageCell);
   if (!stageMatch?.[1] || !stageMatch[2]) return null;
   const order = Number(stageMatch[1]);
   const name = stripWrappingBold(stageMatch[2]);
-  const goal = (cols[1] ?? "").trim();
-  const roles = (cols[2] ?? "")
+  const goal = cols[1];
+  const roles = cols[2]
     .split(",")
     .map((r) => r.trim())
     .filter(Boolean);
-  const slugs = extractSlugsFromCell(cols[3] ?? "");
-  const linkedRefs = extractLinkedSliceRefs(cols[3] ?? "");
-  const exitGate = (cols[4] ?? "").trim();
+  const slugs = extractSlugsFromCell(cols[3]);
+  const linkedRefs = extractLinkedSliceRefs(cols[3]);
+  const exitGate = cols[4];
   if (!name || slugs.length === 0) return null;
   return {
     order,
@@ -584,21 +587,8 @@ function finalizeParsedFlow(draft) {
     id: slugifyId(draft.name),
     name: draft.name,
     summary: draft.summaryLines.join(" ").trim(),
-    modifiers: draft.modifiers.map(({ id, label, stages, slugs }) => ({
-      id,
-      label,
-      stages,
-      slugs,
-    })),
-    stages: sortedStages.map(({ order, name, isPrevis, goal, roles, slugs, exitGate }) => ({
-      order,
-      name,
-      isPrevis,
-      goal,
-      roles,
-      slugs,
-      exitGate,
-    })),
+    modifiers: draft.modifiers.map(({ linkedRefs, ...modifier }) => modifier),
+    stages: sortedStages.map(({ linkedRefs, ...stage }) => stage),
     linkedRefs: [
       ...draft.modifiers.flatMap((m) => m.linkedRefs),
       ...sortedStages.flatMap((s) => s.linkedRefs),
@@ -644,21 +634,19 @@ export function parseVocabFlows(flowsContent) {
 }
 
 function parseDomainEntryRow(line, context) {
-  if (!line.startsWith("|") || line.startsWith("| :---") || line.startsWith("| Title")) {
-    return null;
-  }
-  const cols = splitMarkdownRow(line);
+  if (!isTableDataRow(line, "Title")) return null;
+  const cols = splitTableRow(line);
   if (cols.length < 5) return null;
-  const linkMatch = /\[([^\]]+)\]\(([^)\s]+\.md)\)/.exec(cols[1] ?? "");
+  const linkMatch = /\[([^\]]+)\]\(([^)\s]+\.md)\)/.exec(cols[1]);
   if (!linkMatch?.[2]) return null;
   const slug = path.basename(linkMatch[2], ".md");
-  const scope = (cols[2] ?? "")
+  const scope = cols[2]
     .split(",")
     .map((s) => s.trim())
     .filter(Boolean);
-  const related = extractSlugsFromCell(cols[3] ?? "");
+  const related = extractSlugsFromCell(cols[3]);
   return {
-    title: (cols[0] ?? slug).trim(),
+    title: cols[0],
     slug,
     domainSlug: context.domainSlug,
     domain: context.domainTitle,
@@ -667,13 +655,13 @@ function parseDomainEntryRow(line, context) {
     tierOrder: context.tierOrder,
     scope,
     related,
-    summary: (cols[4] ?? "").trim(),
+    summary: cols[4],
   };
 }
 
 function parseDomainReadme(domainMeta, readmeContent) {
   const rawLines = readmeContent.split(/\r?\n/);
-  const h1Title = (rawLines[0] ?? "").replace(/^#\s*/, "").trim() || domainMeta.title;
+  const h1Title = firstLineTitle(rawLines) || domainMeta.title;
   const summary = parseReadmeSummary(rawLines) || domainMeta.summary;
   const entries = [];
   const subGroups = [];
@@ -720,7 +708,6 @@ function parseDomainReadme(domainMeta, readmeContent) {
 
 function extractVocabStats(content) {
   const headings = [];
-  const previewTerms = [];
   let termCount = 0;
   let skippingContents = false;
 
@@ -737,23 +724,19 @@ function extractVocabStats(content) {
     const bulletMatch = /^\s*[-*]\s+(.+)$/.exec(line);
     if (bulletMatch?.[1]) {
       termCount += 1;
-      if (previewTerms.length < 6) {
-        previewTerms.push(bulletMatch[1].trim());
-      }
     }
   }
-  return { headings, termCount, previewTerms };
+  return { headings, termCount };
 }
 
 function buildDomainVocabDocs(domainMeta) {
   const readmeRelPath = `prompts/vocabulary/${domainMeta.slug}/README.md`;
-  const readmeAbs = path.join(repoDir, readmeRelPath);
-  if (!fs.existsSync(readmeAbs)) {
+  if (!fs.existsSync(path.join(repoDir, readmeRelPath))) {
     throw new Error(`Missing domain index: ${readmeRelPath}`);
   }
-  const readmeContent = fs.readFileSync(readmeAbs, "utf8");
-  const parsed = parseDomainReadme(domainMeta, readmeContent);
-  const entryMap = new Map(parsed.entries.map((e) => [e.slug, e]));
+  const readme = readDocFile(readmeRelPath);
+  const parsed = parseDomainReadme(domainMeta, readme.content);
+  const entrySlugSet = new Set(parsed.entries.map((e) => e.slug));
   const diskFiles = listSortedMarkdown(`prompts/vocabulary/${domainMeta.slug}`).filter(
     (f) => f !== "README.md",
   );
@@ -765,7 +748,7 @@ function buildDomainVocabDocs(domainMeta) {
     }
   }
   for (const diskSlug of diskSlugSet) {
-    if (!entryMap.has(diskSlug)) {
+    if (!entrySlugSet.has(diskSlug)) {
       throw new Error(
         `Vocabulary file prompts/vocabulary/${domainMeta.slug}/${diskSlug}.md is missing from ${readmeRelPath}`,
       );
@@ -774,10 +757,8 @@ function buildDomainVocabDocs(domainMeta) {
 
   const docs = parsed.entries.map((meta) => {
     const relPath = `prompts/vocabulary/${domainMeta.slug}/${meta.slug}.md`;
-    const abs = path.join(repoDir, relPath);
-    const content = fs.readFileSync(abs, "utf8");
-    const lines = content.split(/\r?\n/);
-    const { headings, termCount, previewTerms } = extractVocabStats(content);
+    const { content, lines, bytes, updatedAt } = readDocFile(relPath);
+    const { headings, termCount } = extractVocabStats(content);
     return {
       id: meta.slug,
       slug: meta.slug,
@@ -791,13 +772,13 @@ function buildDomainVocabDocs(domainMeta) {
       tierOrder: meta.tierOrder,
       scope: meta.scope,
       related: meta.related,
-      previewTerms,
+      previewTerms: extractPreviewTerms(content),
       summary: meta.summary,
       headings,
       termCount,
       lines: lines.length,
-      bytes: fs.statSync(abs).size,
-      updatedAt: gitLastDate(relPath),
+      bytes,
+      updatedAt,
       content,
     };
   });
@@ -813,10 +794,10 @@ function buildDomainVocabDocs(domainMeta) {
     subGroups: parsed.subGroups,
     scopes,
     vocabCount: docs.length,
-    lines: readmeContent.split(/\r?\n/).length,
-    bytes: fs.statSync(readmeAbs).size,
-    updatedAt: gitLastDate(readmeRelPath),
-    content: readmeContent,
+    lines: readme.lines.length,
+    bytes: readme.bytes,
+    updatedAt: readme.updatedAt,
+    content: readme.content,
   };
 
   return { domain, docs, presets: parsed.presets };
@@ -860,9 +841,9 @@ function validateVocabPresets(vocabPresets, globalSlugSet) {
   }
 }
 
-function validateFlowSlugs(flow, slugList, label, globalSlugSet) {
+function validateFlowSlugs(flow, slugList, label, bySlug) {
   for (const slug of slugList) {
-    if (!globalSlugSet.has(slug)) {
+    if (!bySlug.has(slug)) {
       throw new Error(
         `Flow "${flow.name}" (${label}) references unknown vocabulary slug "${slug}"`,
       );
@@ -884,19 +865,18 @@ function validateFlowLinkedRefs(flow, bySlug) {
   }
 }
 
-function validateSingleFlow(flow, bySlug, globalSlugSet) {
+function validateSingleFlow(flow, bySlug) {
   for (const stage of flow.stages) {
-    validateFlowSlugs(flow, stage.slugs, `Stage ${stage.order}: ${stage.name}`, globalSlugSet);
+    validateFlowSlugs(flow, stage.slugs, `Stage ${stage.order}: ${stage.name}`, bySlug);
   }
   for (const mod of flow.modifiers) {
-    validateFlowSlugs(flow, mod.slugs, `Modifier ${mod.label}`, globalSlugSet);
+    validateFlowSlugs(flow, mod.slugs, `Modifier ${mod.label}`, bySlug);
   }
   validateFlowLinkedRefs(flow, bySlug);
 }
 
 export function validateVocabFlows(vocabFlows, vocabularies) {
   const bySlug = new Map(vocabularies.map((v) => [v.slug, v]));
-  const globalSlugSet = new Set(bySlug.keys());
   const flowIds = new Set();
 
   for (const flow of vocabFlows) {
@@ -904,7 +884,7 @@ export function validateVocabFlows(vocabFlows, vocabularies) {
       throw new Error(`Duplicate vocabulary flow id: "${flow.id}"`);
     }
     flowIds.add(flow.id);
-    validateSingleFlow(flow, bySlug, globalSlugSet);
+    validateSingleFlow(flow, bySlug);
   }
 }
 
@@ -915,19 +895,9 @@ function validateVocabReferences(vocabularies, vocabPresets, vocabFlows) {
   validateVocabFlows(vocabFlows, vocabularies);
 }
 
-function stripFlowValidationMeta(vocabFlows) {
-  return vocabFlows.map(({ id, name, summary, modifiers, stages }) => ({
-    id,
-    name,
-    summary,
-    modifiers,
-    stages,
-  }));
-}
-
 function buildVocabData() {
   const indexRelPath = "prompts/vocabulary/README.md";
-  const vocabularyIndex = readRuleDoc(indexRelPath, "Vocabulary", null, null);
+  const vocabularyIndex = readRuleDoc(indexRelPath, "Vocabulary");
   const { domains: rootDomains, rootPresets } = parseRootVocabularyReadme(vocabularyIndex.content);
 
   const vocabDomains = [];
@@ -953,7 +923,7 @@ function buildVocabData() {
     vocabDomains,
     vocabularies,
     vocabPresets,
-    vocabFlows: stripFlowValidationMeta(parsedFlows),
+    vocabFlows: parsedFlows.map(({ linkedRefs, ...flow }) => flow),
     vocabularyIndex,
   };
 }
@@ -963,56 +933,48 @@ function buildGuides() {
   if (!fs.existsSync(guidesDir)) return [];
   const readmePath = path.join(guidesDir, "README.md");
   const metaMap = new Map();
-  const order = [];
+  let rowCount = 0;
 
   if (fs.existsSync(readmePath)) {
     for (const rawLine of fs.readFileSync(readmePath, "utf8").split(/\r?\n/)) {
       const line = rawLine.trim();
       if (!line.startsWith("| [")) continue;
-      const cols = splitMarkdownRow(line);
+      const cols = splitTableRow(line);
       const linkMatch = /\[([^\]]+)\]\(([^)\s]+\.md)\)/.exec(cols[0] ?? "");
       if (!linkMatch?.[2]) continue;
       const slug = path.basename(linkMatch[2], ".md");
       metaMap.set(slug, {
-        title: (linkMatch[1] ?? slug).trim(),
-        category: (cols[1] ?? "Guide").trim(),
-        summary: (cols[2] ?? "").trim(),
+        order: rowCount,
+        title: linkMatch[1].trim(),
+        category: cols[1],
+        summary: cols[2],
       });
-      order.push(slug);
+      rowCount += 1;
     }
   }
 
-  const orderIndex = new Map(order.map((slug, idx) => [slug, idx]));
   const files = listSortedMarkdown("guides").filter((f) => f !== "README.md");
   const guides = files.map((file) => {
     const slug = file.slice(0, -3);
     const relPath = `guides/${file}`;
-    const abs = path.join(repoDir, relPath);
-    const content = fs.readFileSync(abs, "utf8");
-    const lines = content.split(/\r?\n/);
-    const fallbackTitle = (lines[0] ?? slug).replace(/^#\s*/, "").trim();
+    const { content, lines, bytes, updatedAt } = readDocFile(relPath);
     const meta = metaMap.get(slug);
     return {
       id: slug,
       slug,
-      title: meta?.title || fallbackTitle,
+      title: meta?.title || firstLineTitle(lines),
       category: meta?.category || "Guide",
       summary: meta?.summary || parseReadmeSummary(lines),
       path: relPath,
       lines: lines.length,
-      bytes: fs.statSync(abs).size,
-      updatedAt: gitLastDate(relPath),
+      bytes,
+      updatedAt,
       content,
     };
   });
 
-  guides.sort((a, b) => {
-    const ia = orderIndex.get(a.slug) ?? Number.MAX_SAFE_INTEGER;
-    const ib = orderIndex.get(b.slug) ?? Number.MAX_SAFE_INTEGER;
-    return ia !== ib ? ia - ib : a.slug.localeCompare(b.slug);
-  });
-
-  return guides;
+  const catalogOrder = (guide) => metaMap.get(guide.slug)?.order ?? Number.MAX_SAFE_INTEGER;
+  return guides.sort((a, b) => catalogOrder(a) - catalogOrder(b) || a.slug.localeCompare(b.slug));
 }
 
 function buildManifest() {
@@ -1031,10 +993,9 @@ function buildManifest() {
     ...buildWorkflowPrompts(),
   ];
 
-  const adapterFiles = fs
-    .readdirSync(path.join(repoDir, "adapters"))
-    .filter((f) => f.endsWith(".md") && f !== "README.md" && f !== "_template.md")
-    .sort((a, b) => a.localeCompare(b));
+  const adapterFiles = listSortedMarkdown("adapters").filter(
+    (f) => f !== "README.md" && f !== "_template.md",
+  );
 
   const rulesDocs = buildRulesDocs(adapterFiles);
   const { vocabDomains, vocabularies, vocabPresets, vocabFlows, vocabularyIndex } =

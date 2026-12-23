@@ -3,7 +3,7 @@
 ## Early Arcade and Display Hardware
 
 - Vector display (glowing drawn lines without stair steps on empty black; strokes the beam draws slowly look brighter)
-- Color overlay on a black-and-white screen (fixed strips of tinted film over the glass; figures change color as they cross them)
+- Fixed bands of color on a black-and-white screen (a figure changes color as it crosses from one band into the next)
 - Segmented LCD (each pose is a ready-made dark shape in the glass, on or off; figures jump from place to place)
 - Golden-age arcade look (late 1970s to early 1980s: small bright figures in few flat colors, mostly on black, with the score at the top)
 - Text-mode screen (letters and signs in one strict grid stand for walls and people; movement jumps cell by cell)
@@ -26,7 +26,7 @@
 
 - Four-shade handheld (four steps from light to dark, tinted green by the screen; small figures that rely on clear outlines)
 - Early color handheld (at most four colors per 8x8 square; neighboring squares switch sets sharply)
-- Color handheld without a screen light (colors often brightened or strengthened to stay readable on a dim screen, so they look pale or garish on a lit one)
+- Color handheld without a screen light (colors often brightened to stay readable on a dim screen, so they can look washed out on a lit one)
 - Monochrome phone screen (low-resolution dark squares, each on or off, on gray-green; figures of a few squares)
 - 16-bit console look (four or more hand-set tones per thing, two or more sliding layers, repeated tiles)
 - 16-bit console with color blending (truly see-through water, fog, and light; soft color steps; slightly wide dots)

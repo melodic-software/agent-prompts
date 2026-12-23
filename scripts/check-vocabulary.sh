@@ -3,12 +3,25 @@ set -euo pipefail
 shopt -s inherit_errexit
 
 readonly EXIT_OK=0 EXIT_FAIL=1 EXIT_USAGE=2
+# shellcheck source=lib/check-common.sh
+source "$(dirname -- "$(readlink -f -- "${BASH_SOURCE[0]}")")/lib/check-common.sh"
+
 readonly DEFAULT_PROMPTS_DIR="prompts" VOCAB_DIRNAME="vocabulary" CATALOG_FILENAME="README.md" FLOWS_FILENAME="flows.md"
 readonly SLUG_RE='^[a-z0-9]+(-[a-z0-9]+)*$' SLUG_MD_RE='^[a-z0-9]+(-[a-z0-9]+)*\.md$'
 readonly FLOW_SLICE_LINK_RE='^([a-z0-9]+(-[a-z0-9]+)*)/([a-z0-9]+(-[a-z0-9]+)*)\.md$'
 readonly VOCAB_COMPOUND_RE='(^|-)and(-|$)|(^|-)or(-|$)'
 readonly CONJUNCTION_RE='(^|[^[:alnum:]_])(and|or)([^[:alnum:]_]|$)'
 readonly SLICE_MAX_LINES=94 MAX_FLOW_STAGE_LINKS=6
+# shellcheck disable=SC2016  # awk program uses literal $
+readonly AWK_TABLE_LIB='
+  function split_row(line, out,    row, n, i) {
+    row = line; sub(/[[:space:]]+$/, "", row); gsub(/\\\|/, "\035", row)
+    sub(/^\|/, "", row); sub(/\|$/, "", row); n = split(row, out, "|")
+    for (i = 1; i <= n; i++) { gsub(/^[[:space:]]+|[[:space:]]+$/, "", out[i]); gsub(/\035/, "|", out[i]) }
+    return n
+  }
+  function is_sep_row(line) { return line ~ /^\|[[:space:]:-]+(\|[[:space:]:-]+)+\|?[[:space:]]*$/ }
+'
 
 declare -rA VALID_FAMILIES=(['Product Experience']=1 ['Software Craft']=1 ['Platform Infrastructure']=1 ['Creative Media']=1)
 declare -rA VALID_SCOPES=([Universal]=1 [Web]=1 [Backend]=1 [Distributed]=1 [Realtime]=1 [AI]=1 [2D]=1 [3D]=1 [XR]=1 [Media]=1)
@@ -16,7 +29,7 @@ declare -rA VALID_SCOPES=([Universal]=1 [Web]=1 [Backend]=1 [Distributed]=1 [Rea
 PROMPTS_DIR="$DEFAULT_PROMPTS_DIR"
 PROMPTS_SET=0
 VOCAB_DIR="" VOCAB_DIR_NORM="" VOCAB_README="" VOCAB_FLOWS=""
-domains=0 slices=0 flows=0 presets=0 orphans=0 chains=0 failures=0
+domains=0 slices=0 flows=0 presets=0
 
 declare -a DOMAIN_DIRS=() DOMAIN_NAMES=() ALL_SLICE_FILES=()
 declare -A DOMAIN_DECLARED_SLICES=() DOMAIN_ACTUAL_SLICES=() DOMAIN_DECLARED_TITLE=()
@@ -44,43 +57,11 @@ usage_err() {
   exit "$EXIT_USAGE"
 }
 
-fail() {
-  echo "FAIL: $*" >&2
-  failures=$((failures + 1))
-}
-
-fail_orphan() {
-  orphans=$((orphans + 1))
-  fail "$@"
-}
-
 check_no_and_or() {
   local label="$1" value="$2" loc="$3"
   if [[ "${value,,}" =~ $CONJUNCTION_RE ]]; then
     fail "forbidden conjunction ('and'/'or') in ${label} '${value}' at ${loc}"
   fi
-}
-
-normalize_path_var() {
-  local raw="$1" seg prefix=""
-  [[ "$raw" == /* ]] && prefix="/"
-  local -a segs=() out=()
-  local IFS=/
-  read -ra segs <<<"$raw"
-  for seg in "${segs[@]}"; do
-    case "$seg" in
-      '' | '.') continue ;;
-      '..')
-        ((${#out[@]})) || {
-          REPLY=""
-          return 0
-        }
-        out=("${out[@]:0:${#out[@]}-1}")
-        ;;
-      *) out+=("$seg") ;;
-    esac
-  done
-  REPLY="${prefix}${out[*]}"
 }
 
 set_prompts_dir() {
@@ -130,16 +111,12 @@ preload_vocab_md_links() {
   local file ln target
   # shellcheck disable=SC2016  # awk program uses literal $0
   while IFS=$'\034' read -r file ln target; do
-    [[ -z "${file:-}" ]] && continue
     MD_LINKS_CACHE[$file]+="${ln}"$'\t'"${target}"$'\n'
   done < <(
-    LC_ALL=C awk '
+    LC_ALL=C awk "$AWK_NEXT_MD_TARGET"'
       {
-        s = $0
-        while (match(s, /\]\([^)#][^)]*\)/)) {
-          t = substr(s, RSTART + 2, RLENGTH - 3); s = substr(s, RSTART + RLENGTH); sub(/#.*/, "", t)
-          if (t !~ /^(http:\/\/|https:\/\/|mailto:)/ && t !~ /<.*>/ && t ~ /\.md$/) printf "%s\034%d\034%s\n", FILENAME, FNR, t
-        }
+        rest = $0
+        while (next_md_target()) printf "%s\034%d\034%s\n", FILENAME, FNR, md_target
       }
     ' "${files[@]}"
   )
@@ -209,7 +186,6 @@ parse_root_tables() {
   local kind ln a1 a2 a3 a4 saw_dom_sec=0 saw_dom_row=0 saw_flow_sec=0 saw_flow_row=0
   # shellcheck disable=SC2016  # awk program uses literal $0
   while IFS=$'\034' read -r kind ln a1 a2 a3 a4; do
-    [[ -z "${kind:-}" ]] && continue
     case "$kind" in
       DOM_SEC) saw_dom_sec=1 ;;
       FLOW_SEC) saw_flow_sec=1 ;;
@@ -259,18 +235,12 @@ parse_root_tables() {
       *) ;;
     esac
   done < <(
-    LC_ALL=C awk -v flows_file="$FLOWS_FILENAME" '
-      function split_row(line, out,    row, n, i) {
-        row = line; sub(/[[:space:]]+$/, "", row); gsub(/\\\|/, "\035", row)
-        sub(/^\|/, "", row); sub(/\|$/, "", row); n = split(row, out, "|")
-        for (i = 1; i <= n; i++) { gsub(/^[[:space:]]+|[[:space:]]+$/, "", out[i]); gsub(/\035/, "|", out[i]) }
-        return n
-      }
+    LC_ALL=C awk -v flows_file="$FLOWS_FILENAME" "$AWK_TABLE_LIB"'
       $0 == "## Domains" { sec = "DOM"; sep = 0; printf "DOM_SEC\034%d\034\034\034\034\n", FNR; next }
       $0 == "## Guided Flows" { sec = "FLOW"; sep = 0; printf "FLOW_SEC\034%d\034\034\034\034\n", FNR; next }
       /^## / { sec = ""; sep = 0; next }
       sec == "" || !/^\|/ { sep = 0; next }
-      /^\|[[:space:]:-]+(\|[[:space:]:-]+)+\|?[[:space:]]*$/ { sep = 1; next }
+      is_sep_row($0) { sep = 1; next }
       !sep {
         if (sec == "DOM") {
           n = split_row($0, h)
@@ -316,15 +286,11 @@ parse_root_tables() {
 
 validate_presets_table() {
   local readme="$1" required="$2"
-  if ! grep -qx '## Presets' "$readme"; then
-    ((required == 1)) && fail "missing or empty ## Presets table in $readme"
-    return 0
-  fi
-  local kind ln val pkey saw_row=0
+  local kind ln val pkey saw_sec=0 saw_row=0
   # shellcheck disable=SC2016  # awk program uses literal $0 and markdown backticks
   while IFS=$'\034' read -r kind ln val; do
-    [[ -z "${kind:-}" ]] && continue
     case "$kind" in
+      SEC) saw_sec=1 ;;
       ROW)
         saw_row=1
         presets=$((presets + 1))
@@ -350,17 +316,11 @@ validate_presets_table() {
       *) ;;
     esac
   done < <(
-    LC_ALL=C awk '
-      function split_row(line, out,    row, n, i) {
-        row = line; sub(/[[:space:]]+$/, "", row); gsub(/\\\|/, "\035", row)
-        sub(/^\|/, "", row); sub(/\|$/, "", row); n = split(row, out, "|")
-        for (i = 1; i <= n; i++) { gsub(/^[[:space:]]+|[[:space:]]+$/, "", out[i]); gsub(/\035/, "|", out[i]) }
-        return n
-      }
-      $0 == "## Presets" { in_sec = 1; sep = 0; preset_col = 0; vocab_col = 0; next }
+    LC_ALL=C awk "$AWK_TABLE_LIB"'
+      $0 == "## Presets" { in_sec = 1; sep = 0; preset_col = 0; vocab_col = 0; printf "SEC\034%d\034\n", FNR; next }
       in_sec && /^## / { exit }
       !in_sec || !/^\|/ { sep = 0; next }
-      /^\|[[:space:]:-]+(\|[[:space:]:-]+)+\|?[[:space:]]*$/ { sep = 1; next }
+      is_sep_row($0) { sep = 1; next }
       !sep {
         n = split_row($0, h)
         for (i = 1; i <= n; i++) {
@@ -386,7 +346,7 @@ validate_presets_table() {
   if ((saw_row == 0)); then
     if ((required == 1)); then
       fail "missing or empty ## Presets table in $readme"
-    else
+    elif ((saw_sec == 1)); then
       fail "empty ## Presets table in $readme"
     fi
   fi
@@ -398,28 +358,21 @@ validate_root_index_links() {
   while IFS=$'\t' read -r ln target; do
     [[ -z "${target:-}" ]] && continue
     if [[ "$target" == /* ]]; then
-      chains=$((chains + 1))
-      fail "vocabulary index link must be relative inside ${VOCAB_DIRNAME}/<domain>/${CATALOG_FILENAME} in $VOCAB_README:$ln -> $target"
+      fail_chain "vocabulary index link must be relative inside ${VOCAB_DIRNAME}/<domain>/${CATALOG_FILENAME} in $VOCAB_README:$ln -> $target"
       continue
     fi
     normalize_path_var "$VOCAB_DIR/$target"
     sub_rel=""
-    if [[ -n "$REPLY" && "$REPLY" == "$VOCAB_DIR_NORM/"* ]]; then
+    if [[ "$REPLY" == "$VOCAB_DIR_NORM/"* ]]; then
       sub_rel="${REPLY#"$VOCAB_DIR_NORM"/}"
     fi
     if [[ "$sub_rel" == "$FLOWS_FILENAME" ]]; then
       [[ -f "$REPLY" ]] || fail "unresolved guided flows link in $VOCAB_README:$ln -> $target"
       continue
     fi
-    if [[ -z "$sub_rel" || "${sub_rel##*/}" != "$CATALOG_FILENAME" ]]; then
-      chains=$((chains + 1))
-      fail "vocabulary index link outside ${VOCAB_DIRNAME}/<domain>/${CATALOG_FILENAME} in $VOCAB_README:$ln -> $target"
-      continue
-    fi
-    dom="${sub_rel%/"$CATALOG_FILENAME"}"
-    if [[ "$dom" == "$sub_rel" || "$dom" == */* ]]; then
-      chains=$((chains + 1))
-      fail "vocabulary index link outside ${VOCAB_DIRNAME}/<domain>/${CATALOG_FILENAME} in $VOCAB_README:$ln -> $target"
+    dom="${sub_rel%/*}"
+    if [[ "$sub_rel" != */"$CATALOG_FILENAME" || "$dom" == */* ]]; then
+      fail_chain "vocabulary index link outside ${VOCAB_DIRNAME}/<domain>/${CATALOG_FILENAME} in $VOCAB_README:$ln -> $target"
       continue
     fi
     if [[ ! "$dom" =~ $SLUG_RE ]]; then
@@ -443,8 +396,7 @@ validate_root_index() {
   for domain in "${DOMAIN_NAMES[@]}"; do
     domain_readme="$VOCAB_DIR/$domain/$CATALOG_FILENAME"
     if [[ -f "$domain_readme" ]]; then
-      normalize_path_var "$domain_readme"
-      if [[ -z "$REPLY" || -z "${LINKED_DOMAIN_READMES[$REPLY]:-}" ]]; then
+      if [[ -z "${LINKED_DOMAIN_READMES["$VOCAB_DIR_NORM/$domain/$CATALOG_FILENAME"]:-}" ]]; then
         fail_orphan "orphan domain index not linked from $VOCAB_README: $domain_readme"
       fi
     fi
@@ -494,21 +446,18 @@ validate_flows_file() {
     while IFS=$'\t' read -r fln ftarget; do
       [[ -z "${ftarget:-}" ]] && continue
       if [[ "$ftarget" == /* ]]; then
-        chains=$((chains + 1))
-        fail "guided flows link must be relative inside ${VOCAB_DIRNAME}/ in $VOCAB_FLOWS:$fln -> $ftarget"
+        fail_chain "guided flows link must be relative inside ${VOCAB_DIRNAME}/ in $VOCAB_FLOWS:$fln -> $ftarget"
         continue
       fi
       normalize_path_var "$VOCAB_DIR/$ftarget"
-      if [[ -z "$REPLY" || "$REPLY" != "$VOCAB_DIR_NORM/"* ]]; then
-        chains=$((chains + 1))
-        fail "guided flows link outside ${VOCAB_DIRNAME}/ in $VOCAB_FLOWS:$fln -> $ftarget"
+      if [[ "$REPLY" != "$VOCAB_DIR_NORM/"* ]]; then
+        fail_chain "guided flows link outside ${VOCAB_DIRNAME}/ in $VOCAB_FLOWS:$fln -> $ftarget"
       fi
     done <<<"${MD_LINKS_CACHE[$VOCAB_FLOWS]}"
   fi
   local kind ln a1 a2 a3
   # shellcheck disable=SC2016  # awk program uses literal $0 and markdown backticks
   while IFS=$'\034' read -r kind ln a1 a2 a3; do
-    [[ -z "${kind:-}" ]] && continue
     case "$kind" in
       MD001) fail "heading level skip (MD001: H${a1} to H${a2}) in $VOCAB_FLOWS:$ln" ;;
       ARCH)
@@ -541,13 +490,7 @@ validate_flows_file() {
       *) ;;
     esac
   done < <(
-    LC_ALL=C awk -v max_links="$MAX_FLOW_STAGE_LINKS" '
-      function split_row(line, out,    row, n, i) {
-        row = line; sub(/[[:space:]]+$/, "", row); gsub(/\\\|/, "\035", row)
-        sub(/^\|/, "", row); sub(/\|$/, "", row); n = split(row, out, "|")
-        for (i = 1; i <= n; i++) { gsub(/^[[:space:]]+|[[:space:]]+$/, "", out[i]); gsub(/\035/, "|", out[i]) }
-        return n
-      }
+    LC_ALL=C awk -v max_links="$MAX_FLOW_STAGE_LINKS" "$AWK_TABLE_LIB"'
       function gfm_anchor(s,    a) {
         a = tolower(s); gsub(/^[[:space:]]+|[[:space:]]+$/, "", a)
         gsub(/[^a-z0-9 -]/, "", a); gsub(/ /, "-", a); return a
@@ -576,9 +519,7 @@ validate_flows_file() {
       /^- (\*\*)?Modifier/ {
         if ($0 !~ /^- \*\*Modifier `[^`]+` \(Stages [^)]+\):\*\* .+$/) { printf "MOD_FMT\034%d\034%s\034\034\n", FNR, cur_arch; next }
         line = $0; sub(/^- \*\*Modifier `/, "", line); idx = index(line, "` (Stages ")
-        if (idx == 0) { printf "MOD_FMT\034%d\034%s\034\034\n", FNR, cur_arch; next }
         label = substr(line, 1, idx - 1); rest = substr(line, idx + 10); idx2 = index(rest, "):** ")
-        if (idx2 == 0) { printf "MOD_FMT\034%d\034%s\034\034\n", FNR, cur_arch; next }
         ns = split(substr(rest, 1, idx2 - 1), st_arr, ","); delete st_seen
         for (i = 1; i <= ns; i++) {
           tok = st_arr[i]; gsub(/^[[:space:]]+|[[:space:]]+$/, "", tok)
@@ -597,7 +538,7 @@ validate_flows_file() {
         next
       }
       !/^\|/ { sep = 0; next }
-      /^\|[[:space:]:-]+(\|[[:space:]:-]+)+\|?[[:space:]]*$/ { sep = 1; next }
+      is_sep_row($0) { sep = 1; next }
       !sep {
         n = split_row($0, h)
         if (n != 5 || h[1] != "Stage" || h[2] != "Goal" || h[3] != "Specialist Roles" || h[4] != "Vocabularies" || h[5] != "Exit Gate")
@@ -612,7 +553,7 @@ validate_flows_file() {
         st = c[1]; sub(/^\*+/, "", st)
         if (match(st, /^[0-9]+\./)) {
           snum = substr(st, 1, RLENGTH - 1) + 0
-          if (snum != stage_count || snum < 0 || snum > 5) printf "STAGE_ORDER\034%d\034%s\034%d\034%d\n", FNR, cur_arch, snum, stage_count
+          if (snum != stage_count || snum > 5) printf "STAGE_ORDER\034%d\034%s\034%d\034%d\n", FNR, cur_arch, snum, stage_count
           stage_count++
         } else { snum = -1; printf "STAGE_NUM\034%d\034%s\034%s\034\n", FNR, cur_arch, c[1] }
         rem = c[4]; lcnt = 0; delete lseen
@@ -653,21 +594,20 @@ validate_flows_file() {
 }
 
 validate_domain_links() {
-  local domain="$1" domain_dir="$2" domain_dir_norm="$3" domain_readme="$4" ln target sub_rel
+  local domain="$1" domain_readme="$2" ln target sub_rel
+  local domain_dir="$VOCAB_DIR/$domain" domain_dir_norm="$VOCAB_DIR_NORM/$domain"
   [[ -n "${MD_LINKS_CACHE[$domain_readme]:-}" ]] || return 0
   while IFS=$'\t' read -r ln target; do
     [[ -z "${target:-}" ]] && continue
     if [[ "$target" == /* ]]; then
-      chains=$((chains + 1))
-      fail "domain index link must be relative inside ${VOCAB_DIRNAME}/${domain}/<slug>.md in $domain_readme:$ln -> $target"
+      fail_chain "domain index link must be relative inside ${VOCAB_DIRNAME}/${domain}/<slug>.md in $domain_readme:$ln -> $target"
       continue
     fi
     normalize_path_var "$domain_dir/$target"
     sub_rel=""
-    if [[ -n "$REPLY" && "$REPLY" == "$domain_dir_norm/"* ]]; then sub_rel="${REPLY#"$domain_dir_norm"/}"; fi
+    if [[ "$REPLY" == "$domain_dir_norm/"* ]]; then sub_rel="${REPLY#"$domain_dir_norm"/}"; fi
     if [[ -z "$sub_rel" || "$sub_rel" == */* || "$sub_rel" == "$CATALOG_FILENAME" ]]; then
-      chains=$((chains + 1))
-      fail "domain index link outside ${VOCAB_DIRNAME}/${domain}/<slug>.md in $domain_readme:$ln -> $target"
+      fail_chain "domain index link outside ${VOCAB_DIRNAME}/${domain}/<slug>.md in $domain_readme:$ln -> $target"
     elif [[ ! -f "$REPLY" ]]; then
       fail "unresolved vocabulary slice link in $domain_readme:$ln -> $target"
     fi
@@ -675,12 +615,11 @@ validate_domain_links() {
 }
 
 validate_domain_slice_table() {
-  local domain="$1" domain_dir="$2" domain_dir_norm="$3" domain_readme="$4" _vdst_map="$5"
-  local -n _vdst_targets="$_vdst_map"
-  local kind ln arg1 arg2 row_slug
+  local domain="$1" domain_readme="$2" kind ln arg1 arg2 row_slug sf
+  local domain_dir="$VOCAB_DIR/$domain" domain_dir_norm="$VOCAB_DIR_NORM/$domain"
+  local -A table_targets=()
   # shellcheck disable=SC2016  # awk program uses literal $0 and markdown backticks
   while IFS=$'\034' read -r kind ln arg1 arg2; do
-    [[ -z "${kind:-}" ]] && continue
     case "$kind" in
       NO_H1) fail "missing # H1 title in $domain_readme" ;;
       H1)
@@ -700,7 +639,7 @@ validate_domain_slice_table() {
           fail "slice table File link must be relative in $domain_readme:$ln -> $arg1"
         else
           normalize_path_var "$domain_dir/$arg1"
-          if [[ -n "$REPLY" && "$REPLY" == "$domain_dir_norm/"* && -f "$REPLY" ]]; then _vdst_targets["$REPLY"]=1; fi
+          if [[ "$REPLY" == "$domain_dir_norm/"* && -f "$REPLY" ]]; then table_targets["$REPLY"]=1; fi
         fi
         ;;
       SCOPE_EMPTY) fail "empty Scope token in $domain_readme:$ln" ;;
@@ -725,13 +664,7 @@ validate_domain_slice_table() {
       *) ;;
     esac
   done < <(
-    LC_ALL=C awk '
-      function split_row(line, out,    row, n, i) {
-        row = line; sub(/[[:space:]]+$/, "", row); gsub(/\\\|/, "\035", row)
-        sub(/^\|/, "", row); sub(/\|$/, "", row); n = split(row, out, "|")
-        for (i = 1; i <= n; i++) { gsub(/^[[:space:]]+|[[:space:]]+$/, "", out[i]); gsub(/\035/, "|", out[i]) }
-        return n
-      }
+    LC_ALL=C awk "$AWK_TABLE_LIB"'
       /^```/ { in_fence = !in_fence; next }
       in_fence { next }
       /^#{1,6} / {
@@ -744,7 +677,7 @@ validate_domain_slice_table() {
         next
       }
       !/^\|/ || in_presets { sep = 0; next }
-      /^\|[[:space:]:-]+(\|[[:space:]:-]+)+\|?[[:space:]]*$/ { sep = 1; next }
+      is_sep_row($0) { sep = 1; next }
       !sep { next }
       {
         n = split_row($0, c)
@@ -775,28 +708,22 @@ validate_domain_slice_table() {
       END { if (!has_h1) printf "NO_H1\0341\034\034\n" }
     ' "$domain_readme"
   )
+  while IFS= read -r sf; do
+    [[ -z "$sf" || "${sf##*/}" == "$CATALOG_FILENAME" ]] && continue
+    normalize_path_var "$sf"
+    if [[ -z "$REPLY" || -z "${table_targets[$REPLY]:-}" ]]; then
+      fail_orphan "orphan vocabulary slice not linked from $domain_readme: $sf"
+    fi
+  done < <(find "$domain_dir" -mindepth 1 -maxdepth 1 -type f -name '*.md' | LC_ALL=C sort)
 }
 
 validate_domain_subindexes() {
-  local domain domain_dir domain_dir_norm domain_readme sf
+  local domain domain_readme
   for domain in "${DOMAIN_NAMES[@]}"; do
-    domain_dir="$VOCAB_DIR/$domain"
-    domain_readme="$domain_dir/$CATALOG_FILENAME"
+    domain_readme="$VOCAB_DIR/$domain/$CATALOG_FILENAME"
     [[ -f "$domain_readme" ]] || continue
-    normalize_path_var "$domain_dir"
-    domain_dir_norm="$REPLY"
-    validate_domain_links "$domain" "$domain_dir" "$domain_dir_norm" "$domain_readme"
-    # shellcheck disable=SC2034  # passed by name to validate_domain_slice_table
-    local -A domain_table_targets=()
-    validate_domain_slice_table "$domain" "$domain_dir" "$domain_dir_norm" "$domain_readme" domain_table_targets
-    while IFS= read -r sf; do
-      [[ -z "$sf" || "${sf##*/}" == "$CATALOG_FILENAME" ]] && continue
-      normalize_path_var "$sf"
-      if [[ -z "$REPLY" || -z "${domain_table_targets[$REPLY]:-}" ]]; then
-        fail_orphan "orphan vocabulary slice not linked from $domain_readme: $sf"
-      fi
-    done < <(find "$domain_dir" -mindepth 1 -maxdepth 1 -type f -name '*.md' | LC_ALL=C sort)
-    unset domain_table_targets
+    validate_domain_links "$domain" "$domain_readme"
+    validate_domain_slice_table "$domain" "$domain_readme"
     validate_presets_table "$domain_readme" 0
   done
 }
@@ -808,15 +735,13 @@ validate_slice_links_and_content() {
     [[ -n "${MD_LINKS_CACHE[$sf]:-}" ]] || continue
     while IFS=$'\t' read -r ln target; do
       [[ -z "${target:-}" ]] && continue
-      chains=$((chains + 1))
-      fail "spoke-to-spoke link in $sf:$ln -> $target"
+      fail_chain "spoke-to-spoke link in $sf:$ln -> $target"
     done <<<"${MD_LINKS_CACHE[$sf]}"
   done
   ((${#ALL_SLICE_FILES[@]} > 0)) || return 0
   local kind f a1 a2 a3 a4
   # shellcheck disable=SC2016  # awk program uses literal $0
   while IFS=$'\034' read -r kind f a1 a2 a3 a4; do
-    [[ -z "${kind:-}" ]] && continue
     case "$kind" in
       LINES) fail "vocabulary slice exceeds < 95-line cap ($a1 lines): $f" ;;
       NO_H1) fail "missing # H1 title in vocabulary slice: $f" ;;

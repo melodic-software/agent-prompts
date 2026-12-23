@@ -2,8 +2,9 @@
 
 ## Movement and Input Forgiveness
 
-- Coyote time
-- Jump buffering
+- Coyote time (a jump still counts for a moment after leaving the ledge)
+- Jump buffering (a jump pressed just before landing fires on landing)
+- Time to react vs. timing window (how long a danger is visible before the player must act vs. how early or late a press still counts)
 - Input buffering / action queuing
 - Air control / air strafing
 - Variable jump height

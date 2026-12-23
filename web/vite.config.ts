@@ -3,8 +3,7 @@ import { defineConfig, loadEnv } from "vite";
 
 export default defineConfig(({ mode }) => {
   const env = loadEnv(mode, ".", "VITE_");
-  const rawBase = env.VITE_BASE_PATH?.trim();
-  const base = rawBase && rawBase.length > 0 ? rawBase : "./";
+  const base = env.VITE_BASE_PATH?.trim() || "./";
 
   return {
     base,
