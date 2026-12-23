@@ -8,7 +8,6 @@ on:
       - "web/**"
       - "prompts/**"
       - "starters/**"
-      - "adapters/**"
       - "tasks/**"
       - "guides/**"
       - "package.json"

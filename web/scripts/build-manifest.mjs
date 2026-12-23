@@ -320,7 +320,6 @@ const WRAPPER_TEMPLATES = [
   ["standalone-universal.md", "Standalone universal starter"],
   ["self-contained.md", "Self-contained operating rules starter"],
   ["remote-fetch.md", "Remote fetch starter"],
-  ["remote-fetch-with-adapter.md", "Remote fetch with adapter starter"],
   ["remote-fetch-task.md", "Remote fetch task starter"],
 ];
 
@@ -362,20 +361,6 @@ function buildWorkflowPrompts() {
   });
 }
 
-function readAdapters(adapterFiles) {
-  const adapters = {};
-  for (const file of adapterFiles) {
-    const slug = file.slice(0, -3);
-    adapters[slug] = {
-      slug,
-      path: `adapters/${file}`,
-      updatedAt: gitLastDate(`adapters/${file}`),
-      content: readText(`adapters/${file}`),
-    };
-  }
-  return adapters;
-}
-
 function readRuleDoc(relPath, group, customTitle, bindAction) {
   const abs = path.join(repoDir, relPath);
   const content = fs.readFileSync(abs, "utf8");
@@ -401,7 +386,7 @@ function listSortedMarkdown(relDir) {
     .sort((a, b) => a.localeCompare(b));
 }
 
-function buildRulesDocs(adapterFiles) {
+function buildRulesDocs() {
   const rulesDocs = [readRuleDoc("prompts/ROOT.md", "Core rules", null, null)];
   for (const f of listSortedMarkdown("prompts/references")) {
     rulesDocs.push(readRuleDoc(`prompts/references/${f}`, "References", null, null));
@@ -410,19 +395,8 @@ function buildRulesDocs(adapterFiles) {
     const stem = f.slice(0, -3);
     rulesDocs.push(
       readRuleDoc(`prompts/workflows/${f}`, "Workflows", null, {
-        type: "open-prompt",
         slug: `workflow-${stem}`,
         label: "Compose this workflow",
-      }),
-    );
-  }
-  for (const file of adapterFiles) {
-    const slug = file.slice(0, -3);
-    rulesDocs.push(
-      readRuleDoc(`adapters/${file}`, "Adapters", null, {
-        type: "use-adapter",
-        slug,
-        label: `Use ${slug} adapter`,
       }),
     );
   }
@@ -1031,12 +1005,11 @@ function buildManifest() {
     ...buildWorkflowPrompts(),
   ];
 
-  const adapterFiles = fs
-    .readdirSync(path.join(repoDir, "adapters"))
-    .filter((f) => f.endsWith(".md") && f !== "README.md" && f !== "_template.md")
-    .sort((a, b) => a.localeCompare(b));
+  const harnessSlugs = [...new Set(prompts.flatMap((p) => Object.keys(p.harnesses)))].sort((a, b) =>
+    a.localeCompare(b),
+  );
 
-  const rulesDocs = buildRulesDocs(adapterFiles);
+  const rulesDocs = buildRulesDocs();
   const { vocabDomains, vocabularies, vocabPresets, vocabFlows, vocabularyIndex } =
     buildVocabData();
   const guides = buildGuides();
@@ -1046,7 +1019,7 @@ function buildManifest() {
     standalone: readText("starters/standalone-universal.md"),
     selfContained: readText("starters/self-contained.md"),
     remoteTask: readText("starters/remote-fetch-task.md"),
-    adapters: readAdapters(adapterFiles),
+    harnessSlugs,
     prompts,
     rulesDocs,
     vocabDomains,
@@ -1060,7 +1033,7 @@ function buildManifest() {
   fs.mkdirSync(outDir, { recursive: true });
   fs.writeFileSync(outFile, `${JSON.stringify(manifest, null, 2)}\n`, "utf8");
   process.stdout.write(
-    `manifest: repo=${repoSlug} head=${headSha} prompts=${prompts.length} adapters=${adapterFiles.length} rules=${rulesDocs.length} domains=${vocabDomains.length} vocabs=${vocabularies.length} presets=${vocabPresets.length} flows=${vocabFlows.length} guides=${guides.length}\n`,
+    `manifest: repo=${repoSlug} head=${headSha} prompts=${prompts.length} harnesses=${harnessSlugs.length} rules=${rulesDocs.length} domains=${vocabDomains.length} vocabs=${vocabularies.length} presets=${vocabPresets.length} flows=${vocabFlows.length} guides=${guides.length}\n`,
   );
 }
 

@@ -269,7 +269,7 @@ export function App() {
         open={profileDialogOpen}
         profiles={app.allProfiles}
         activeProfileId={app.activeProfile.id}
-        adapterSlugs={Object.keys(manifest.adapters)}
+        harnessSlugs={manifest.harnessSlugs}
         allVocabs={app.vocab.allVocabs}
         onClose={() => setProfileDialogOpen(false)}
         onCreateProfile={app.createProfile}

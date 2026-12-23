@@ -12,6 +12,8 @@ const STATE_KEY = "agent_prompts_state_v1";
 const PREFS_KEY = "agent_prompts_prefs_v1";
 const SESSION_DEFAULTS_OPEN_KEY = "agent_prompts_session_defaults_open_v1";
 
+const RETIRED_HARNESSES: ReadonlySet<string> = new Set(["codex", "gemini"]);
+
 interface PersistedPrefs {
   readonly themeMode: ThemeMode;
 }
@@ -29,9 +31,11 @@ export function normalizeProfile(raw: Partial<Profile>, fallback?: Profile): Pro
     : (base.lifecycleStage ?? "auto");
   const codingStyleOn =
     typeof raw.codingStyleOn === "boolean" ? raw.codingStyleOn : (base.codingStyleOn ?? false);
+  const harness = raw.harness && !RETIRED_HARNESSES.has(raw.harness) ? raw.harness : base.harness;
   return {
     ...base,
     ...raw,
+    harness,
     deliveryMode: isDeliveryMode(raw.deliveryMode) ? raw.deliveryMode : base.deliveryMode,
     lifecycleStage,
     customRuleRefs: rawRuleRefs,

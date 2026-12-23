@@ -56,15 +56,7 @@ export interface PromptItem {
   readonly isLocal?: boolean;
 }
 
-interface AdapterDoc {
-  readonly slug: string;
-  readonly path: string;
-  readonly updatedAt: string;
-  readonly content: string;
-}
-
 export interface RuleBindAction {
-  readonly type: "use-adapter" | "open-prompt";
   readonly slug: string;
   readonly label: string;
 }
@@ -190,7 +182,7 @@ export interface Manifest {
   readonly standalone: string;
   readonly selfContained: string;
   readonly remoteTask: string;
-  readonly adapters: Readonly<Record<string, AdapterDoc>>;
+  readonly harnessSlugs: readonly string[];
   readonly prompts: readonly PromptItem[];
   readonly rulesDocs: readonly RuleDoc[];
   readonly vocabDomains: readonly VocabDomain[];

@@ -4,16 +4,14 @@ Human-facing starter prompts ready to copy and paste into any AI session. Every 
 
 - **`starters/`** — Raw copy-paste prompts humans submit to any AI session.
 - **`prompts/`** — What agents read at runtime (vendor-, organization-, user-, and host-free rules, references, and workflows).
-- **`adapters/`** — Optional single-runtime discovery bindings paired with `prompts/`.
 - **`tasks/`** — Isolated, source-attributed saved task and audit slices paired with optional per-task harness overlays.
 
 ## Starter Index
 
 | Starter | When to Paste | Mode |
 | :--- | :--- | :--- |
-| [remote-fetch.md](remote-fetch.md) | Starting any general task in a web- or shell-capable session without a harness adapter | Compact remote-fetch (portable) |
-| [remote-fetch-with-adapter.md](remote-fetch-with-adapter.md) | Starting any general task with a canonical runtime binding from [adapters/README.md](../adapters/README.md) | Compact remote-fetch (with adapter) |
-| [remote-fetch-task.md](remote-fetch-task.md) | Composing `ROOT.md` + optional adapter + a saved task from [tasks/README.md](../tasks/README.md) + optional per-task harness overlay | Compact remote-fetch (task composition) |
+| [remote-fetch.md](remote-fetch.md) | Starting any general task in a web- or shell-capable session | Compact remote-fetch |
+| [remote-fetch-task.md](remote-fetch-task.md) | Composing `ROOT.md` + a saved task from [tasks/README.md](../tasks/README.md) + optional per-task harness overlay | Compact remote-fetch (task composition) |
 | [self-contained.md](self-contained.md) | Pasting full inline operating rules into offline, restricted-fetch, or hybrid sessions | Full self-contained (`ROOT.md` + task) |
 | [standalone-universal.md](standalone-universal.md) | Pasting a lean (~50-line), zero-dependency, org- and harness-agnostic offline core with `Overrides` + `Task` slots when remote URL fetching is unavailable | Standalone offline core (no external fetch) |
 | [requirements-interview.md](requirements-interview.md) | Running a structured multi-round requirements interview and read-only plan before coding | Focused remote-fetch (workflow) |

@@ -45,7 +45,6 @@ interface AssemblyContext {
   readonly codingStyleDoc: RuleDoc | null;
   readonly vocabDocs: readonly VocabDoc[];
   readonly explicitVocabs: boolean;
-  readonly adapterObj: Manifest["adapters"][string] | null;
   readonly taskOverlay: string | null;
   readonly availableOverlays: readonly string[];
   readonly isOverrideSlot: boolean;
@@ -126,15 +125,12 @@ function appendCompactTaskSources(lines: string[], ctx: AssemblyContext, base: s
 }
 
 function appendCompactSources(lines: string[], ctx: AssemblyContext, base: string): void {
-  const { effective, adapterObj } = ctx;
+  const { effective } = ctx;
   if (effective.wrapperOn) {
     lines.push(`- Rules: ${base}/prompts/ROOT.md`, `- Prompts base: ${base}/prompts`);
     for (const ruleDoc of ctx.stageRuleDocs) {
       lines.push(`- Stage module: ${base}/${ruleDoc.path}`);
     }
-  }
-  if (adapterObj) {
-    lines.push(`- Adapter: ${base}/${adapterObj.path}`);
   }
   appendCompactTaskSources(lines, ctx, base);
   for (const vocab of ctx.vocabDocs) {
@@ -249,9 +245,6 @@ function buildInlinePrompt(ctx: AssemblyContext): string {
   const { item, profile, sessionOverrides, paramValues, effective } = ctx;
   const sections: string[] = [];
   appendInlineWrapperSections(sections, ctx);
-  if (ctx.adapterObj) {
-    sections.push(`## Harness adapter (${effective.harness})\n\n${ctx.adapterObj.content.trim()}`);
-  }
   const overrideBlocks = buildInlineOverrides(ctx);
   if (overrideBlocks.length > 0) sections.push(`## Overrides\n\n${overrideBlocks.join("\n\n")}`);
   if (ctx.stageContextBlock) sections.push(ctx.stageContextBlock);
@@ -308,8 +301,6 @@ export function buildAssembledPrompt(options: {
     codingStyleDoc,
     vocabDocs,
     explicitVocabs: sessionOverrides.vocabs !== null,
-    adapterObj:
-      effective.harness === "auto" ? null : (manifest.adapters[effective.harness] ?? null),
     taskOverlay: effective.harness === "auto" ? null : (item.harnesses[effective.harness] ?? null),
     availableOverlays: Object.keys(item.harnesses),
     isOverrideSlot: item.slot.toLowerCase().includes("override"),

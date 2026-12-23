@@ -81,7 +81,7 @@ export function RulesView(props: RulesViewProps) {
             autoComplete="off"
             spellCheck={false}
             className="input"
-            placeholder="Search rules, adapters…"
+            placeholder="Search rules…"
             value={search}
             onChange={(e) => onSearchChange(e.target.value)}
           />

@@ -2,7 +2,6 @@ Fetch and follow verbatim (complete raw text, no summarization or filtering; pre
 
 - Rules: https://raw.githubusercontent.com/melodic-software/agent-prompts/main/prompts/ROOT.md
 - Prompts base: https://raw.githubusercontent.com/melodic-software/agent-prompts/main/prompts
-- Adapter (optional; omit for portable mode): `https://raw.githubusercontent.com/melodic-software/agent-prompts/main/adapters/<harness-slug>.md`
 - Task: `https://raw.githubusercontent.com/melodic-software/agent-prompts/main/tasks/<task-slug>/prompt.md` (use `verbatim.md` for verbatim-only slices)
 - Task overlay (optional; omit if none): `https://raw.githubusercontent.com/melodic-software/agent-prompts/main/tasks/<task-slug>/harnesses/<harness-slug>.md`
 

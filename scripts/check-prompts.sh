@@ -5,11 +5,11 @@ shopt -s inherit_errexit
 readonly EXIT_OK=0 EXIT_FAIL=1 EXIT_USAGE=2
 SCRIPT_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
 readonly SCRIPT_DIR
-readonly ROOT_MAX_LINES=150 ROOT_TARGET_LINES=120 SPOKE_MAX_LINES=500 TOC_REQUIRED_LINES=100 ADAPTER_TARGET_LINES=100 TOC_SCAN_LINES=40 TOC_MIN_LINKS=3
+readonly ROOT_MAX_LINES=150 ROOT_TARGET_LINES=120 SPOKE_MAX_LINES=500 TOC_REQUIRED_LINES=100 OVERLAY_TARGET_LINES=100 TOC_SCAN_LINES=40 TOC_MIN_LINKS=3
 readonly ROOT_MAX_BYTES=8000 SPOKE_MAX_BYTES=12000
 
 readonly DEFAULT_PROMPTS_DIR="prompts" ROOT_FILENAME="ROOT.md" CATALOG_FILENAME="README.md" VOCAB_DIRNAME="vocabulary" GUIDES_DIRNAME="guides"
-readonly ADAPTERS_DIRNAME="adapters" ADAPTER_TEMPLATE_FILENAME="_template.md" STARTERS_DIRNAME="starters" SELF_CONTAINED_FILENAME="self-contained.md" STANDALONE_UNIVERSAL_FILENAME="standalone-universal.md"
+readonly STARTERS_DIRNAME="starters" SELF_CONTAINED_FILENAME="self-contained.md" STANDALONE_UNIVERSAL_FILENAME="standalone-universal.md"
 readonly TASKS_DIRNAME="tasks" TASK_HARNESSES_DIRNAME="harnesses" TASK_PROMPT_FILENAME="prompt.md" TASK_VERBATIM_FILENAME="verbatim.md"
 readonly PROMPTS_BASE_PLACEHOLDER='<PROMPTS_BASE_URL>'
 readonly RAW_REPO_BASE_URL="https://raw.githubusercontent.com/melodic-software/agent-prompts/main"
@@ -19,9 +19,7 @@ readonly ASK_FIRST_HEADING='### Ask First' MERGE_GATE_CLAUSE='Do not merge, enab
 # shellcheck disable=SC2016  # literal backticks match the documented parameter entry
 readonly END_TO_END_DEFAULT='- `DELIVERY_MODE`: `end-to-end`'
 
-readonly TOC_ANCHOR_MARKER='](#' ADAPTER_FORBIDDEN_LINK='](adapters/<slug>.md)'
-# shellcheck disable=SC2016  # literal backticks match the documented generic adapter token
-readonly ADAPTER_LOAD_TOKEN='`adapters/<slug>.md`'
+readonly TOC_ANCHOR_MARKER='](#'
 readonly SLUG_MD_RE='^[a-z0-9]+(-[a-z0-9]+)*\.md$' TASK_SLUG_RE='^[a-z0-9]+(-[a-z0-9]+)*$'
 readonly RAW_GITHUB_URL_RE='https://raw\.githubusercontent\.com/[^[:space:]`)"'\'']+'
 readonly SHOUTING_RE='\b(IMPORTANT|MUST|NEVER|CRITICAL|ALWAYS|REQUIRED|MANDATORY|STRICTLY|ESSENTIAL)\b' STANDALONE_URL_RE='https?://' STANDALONE_ORG_RE='\b(melodic-software|agent-prompts)\b'
@@ -43,28 +41,27 @@ declare -rA VALID_TASK_CATEGORIES=(['Code Quality']=1 ['Performance']=1 ['Testin
 declare -rA VALID_TASK_SLOTS=(['Task']=1 ['Overrides / Standalone']=1)
 
 PROMPTS_DIR="$DEFAULT_PROMPTS_DIR"
-ADAPTERS_DIR="" STARTERS_DIR="" TASKS_DIR="" GUIDES_DIR="" ROOT_FILE="" repo_root=""
-ADAPTERS_EXPLICIT=0 STARTERS_EXPLICIT=0 TASKS_EXPLICIT=0 GUIDES_EXPLICIT=0 PROMPTS_SET=0
+STARTERS_DIR="" TASKS_DIR="" GUIDES_DIR="" ROOT_FILE="" repo_root=""
+STARTERS_EXPLICIT=0 TASKS_EXPLICIT=0 GUIDES_EXPLICIT=0 PROMPTS_SET=0
 DENY_FILE="${CHECK_PROMPTS_DENY_FILE:-}"
-failures=0 pointers=0 unresolved=0 orphans=0 chains=0 adapters=0 starters=0 tasks=0 root_lines=0 target_resolved=0
+failures=0 pointers=0 unresolved=0 orphans=0 chains=0 starters=0 tasks=0 root_lines=0 target_resolved=0
 
-declare -a PROMPTS_MD=() ADAPTER_MD=() STARTER_MD=() STARTER_FILES=() TASK_MD=() GUIDE_MD=()
+declare -a PROMPTS_MD=() STARTER_MD=() STARTER_FILES=() TASK_MD=() GUIDE_MD=()
 declare -a TASK_PROMPT_MD=() TASK_VERBATIM_MD=() TASK_HARNESS_MD=() TASK_README_MD=() ALL_MD=()
 declare -A MD_LINKS_CACHE=() BT_PATHS_CACHE=() TOC_COUNT_CACHE=()
 
 usage() {
   cat <<USAGE
-Usage: check-prompts.sh [prompts-dir] [--prompts-dir <path>] [--adapters-dir <path>] [--starters-dir <path>] [--tasks-dir <path>] [--guides-dir <path>] [--deny-file <path>]
+Usage: check-prompts.sh [prompts-dir] [--prompts-dir <path>] [--starters-dir <path>] [--tasks-dir <path>] [--guides-dir <path>] [--deny-file <path>]
 
-Checks operating prompts (${DEFAULT_PROMPTS_DIR}/) and optional sibling ${ADAPTERS_DIRNAME}/, ${STARTERS_DIRNAME}/, ${TASKS_DIRNAME}/, ${GUIDES_DIRNAME}/:
+Checks operating prompts (${DEFAULT_PROMPTS_DIR}/) and optional sibling ${STARTERS_DIRNAME}/, ${TASKS_DIRNAME}/, ${GUIDES_DIRNAME}/:
   1. Markdown, backticked .md, and raw ${RAW_REPO_BASE_URL}/... pointers resolve (unresolved = 0).
   2. Core spokes link in 1 hop from ${ROOT_FILENAME} (orphans = 0, chains = 0); ${VOCAB_DIRNAME}/ is a picklist exempt from the ${ROOT_FILENAME} link, with controlled 3-hop ${VOCAB_DIRNAME}/${CATALOG_FILENAME} -> ${VOCAB_DIRNAME}/<domain>/${CATALOG_FILENAME} -> atomic ${VOCAB_DIRNAME}/<domain>/<slug>.md + Presets.
-  3. Adapters use registered slugs, chains = 0, catalog entry in ${ADAPTERS_DIRNAME}/${CATALOG_FILENAME}, and ${ADAPTER_LOAD_TOKEN} in ${ROOT_FILENAME}.
-  4. Starters are cataloged in ${STARTERS_DIRNAME}/${CATALOG_FILENAME}, sync ${SELF_CONTAINED_FILENAME}, and keep ${STANDALONE_UNIVERSAL_FILENAME} leak-free with every ${ROOT_FILENAME} Ask First stop.
-  5. Task slices follow allowed files, catalog/Category/Slot sets, README<->${TASK_PROMPT_FILENAME} param parity, the merge gate on end-to-end defaults, and ${TASK_HARNESSES_DIRNAME}/ isolation; ${GUIDES_DIRNAME}/ catalog stays linked and exempt from agent prose checks.
-  6. ${ROOT_FILENAME} <= ${ROOT_MAX_LINES} lines (notice > ${ROOT_TARGET_LINES}); files <= ${SPOKE_MAX_LINES} lines (notice > ${ADAPTER_TARGET_LINES}); TOC required > ${TOC_REQUIRED_LINES} lines; ${ROOT_FILENAME} <= ${ROOT_MAX_BYTES} bytes and each reference or workflow <= ${SPOKE_MAX_BYTES} bytes.
-  7. Zero all-caps shouting markers (IMPORTANT, MUST, NEVER, CRITICAL, ALWAYS, REQUIRED, MANDATORY, STRICTLY, ESSENTIAL) outside ${TASK_VERBATIM_FILENAME}.
-  8. Core zero vendor/model/host-path leaks; overlays single-vendor; all files pass host-path and --deny-file screens.
+  3. Starters are cataloged in ${STARTERS_DIRNAME}/${CATALOG_FILENAME}, sync ${SELF_CONTAINED_FILENAME}, and keep ${STANDALONE_UNIVERSAL_FILENAME} leak-free with every ${ROOT_FILENAME} Ask First stop.
+  4. Task slices follow allowed files, catalog/Category/Slot sets, README<->${TASK_PROMPT_FILENAME} param parity, the merge gate on end-to-end defaults, and ${TASK_HARNESSES_DIRNAME}/ isolation; ${GUIDES_DIRNAME}/ catalog stays linked and exempt from agent prose checks.
+  5. ${ROOT_FILENAME} <= ${ROOT_MAX_LINES} lines (notice > ${ROOT_TARGET_LINES}); files <= ${SPOKE_MAX_LINES} lines (overlay notice > ${OVERLAY_TARGET_LINES}); TOC required > ${TOC_REQUIRED_LINES} lines; ${ROOT_FILENAME} <= ${ROOT_MAX_BYTES} bytes and each reference or workflow <= ${SPOKE_MAX_BYTES} bytes.
+  6. Zero all-caps shouting markers (IMPORTANT, MUST, NEVER, CRITICAL, ALWAYS, REQUIRED, MANDATORY, STRICTLY, ESSENTIAL) outside ${TASK_VERBATIM_FILENAME}.
+  7. Core zero vendor/model/host-path leaks; overlays single-vendor; all files pass host-path and --deny-file screens.
 
 Exit: ${EXIT_OK} on pass, ${EXIT_FAIL} on validation failure, ${EXIT_USAGE} on usage error.
 USAGE
@@ -194,7 +191,6 @@ resolve_repo_target() {
   top="${lookup%%/*}"
   case "$top" in
     "$DEFAULT_PROMPTS_DIR") base="$PROMPTS_DIR" ;;
-    "$ADAPTERS_DIRNAME") base="${ADAPTERS_DIR:-$repo_root/$ADAPTERS_DIRNAME}" ;;
     "$STARTERS_DIRNAME") base="${STARTERS_DIR:-$repo_root/$STARTERS_DIRNAME}" ;;
     "$TASKS_DIRNAME") base="${TASKS_DIR:-$repo_root/$TASKS_DIRNAME}" ;;
     "$GUIDES_DIRNAME") base="${GUIDES_DIR:-$repo_root/$GUIDES_DIRNAME}" ;;
@@ -203,7 +199,7 @@ resolve_repo_target() {
 
   if [[ "$lookup" == */* ]]; then check_path="$base/${lookup#*/}"; else check_path="$base"; fi
 
-  if [[ "$rel_target" == *\<*\>* || ("$lookup" != */* && ("$top" == "$DEFAULT_PROMPTS_DIR" || "$top" == "$ADAPTERS_DIRNAME" || "$top" == "$STARTERS_DIRNAME" || "$top" == "$TASKS_DIRNAME" || "$top" == "$GUIDES_DIRNAME")) ]]; then
+  if [[ "$rel_target" == *\<*\>* || ("$lookup" != */* && ("$top" == "$DEFAULT_PROMPTS_DIR" || "$top" == "$STARTERS_DIRNAME" || "$top" == "$TASKS_DIRNAME" || "$top" == "$GUIDES_DIRNAME")) ]]; then
     [[ -d "$check_path" ]] && target_resolved=1
   else
     [[ -f "$check_path" || -d "$check_path" ]] && target_resolved=1
@@ -252,10 +248,6 @@ parse_args() {
       --prompts-dir)
         require_opt_arg "$1" "$#"
         set_prompts_dir "$2" "prompts directory specified more than once"
-        shift 2
-        ;;
-      --adapters-dir)
-        set_sibling_opt "$1" "$#" ADAPTERS_DIR ADAPTERS_EXPLICIT "${2:-}"
         shift 2
         ;;
       --starters-dir)
@@ -307,7 +299,6 @@ resolve_directories() {
   }
   prompts_parent="$(dirname "$PROMPTS_DIR")"
   repo_root="$prompts_parent"
-  ADAPTERS_DIR="$(resolve_sibling_dir "$ADAPTERS_EXPLICIT" "$ADAPTERS_DIR" "$ADAPTERS_DIRNAME" "adapters" "$prompts_parent")"
   STARTERS_DIR="$(resolve_sibling_dir "$STARTERS_EXPLICIT" "$STARTERS_DIR" "$STARTERS_DIRNAME" "starters" "$prompts_parent")"
   TASKS_DIR="$(resolve_sibling_dir "$TASKS_EXPLICIT" "$TASKS_DIR" "$TASKS_DIRNAME" "tasks" "$prompts_parent")"
   GUIDES_DIR="$(resolve_sibling_dir "$GUIDES_EXPLICIT" "$GUIDES_DIR" "$GUIDES_DIRNAME" "guides" "$prompts_parent")"
@@ -316,16 +307,15 @@ resolve_directories() {
 
 collect_inventory() {
   mapfile -t PROMPTS_MD < <(collect_md_files "$PROMPTS_DIR")
-  if [[ -n "$ADAPTERS_DIR" ]]; then mapfile -t ADAPTER_MD < <(collect_md_files "$ADAPTERS_DIR"); fi
   if [[ -n "$STARTERS_DIR" ]]; then mapfile -t STARTER_MD < <(collect_md_files "$STARTERS_DIR"); fi
   if [[ -n "$TASKS_DIR" ]]; then mapfile -t TASK_MD < <(collect_md_files "$TASKS_DIR"); fi
   if [[ -n "$GUIDES_DIR" ]]; then mapfile -t GUIDE_MD < <(collect_md_files "$GUIDES_DIR"); fi
-  ALL_MD=("${PROMPTS_MD[@]}" "${ADAPTER_MD[@]}" "${STARTER_MD[@]}" "${TASK_MD[@]}")
+  ALL_MD=("${PROMPTS_MD[@]}" "${STARTER_MD[@]}" "${TASK_MD[@]}")
 }
 
 validate_no_nested_siblings() {
   local sub
-  for sub in "$ADAPTERS_DIRNAME" "$STARTERS_DIRNAME" "$TASKS_DIRNAME" "$GUIDES_DIRNAME"; do
+  for sub in "$STARTERS_DIRNAME" "$TASKS_DIRNAME" "$GUIDES_DIRNAME"; do
     if [[ -d "$PROMPTS_DIR/$sub" ]]; then fail "legacy nested ${sub} directory not permitted inside $PROMPTS_DIR (move to sibling ${sub}/)"; fi
   done
 }
@@ -419,12 +409,8 @@ validate_raw_urls_in_file() {
 }
 
 validate_pointers() {
-  local f adapters_parent rel
+  local f rel
   for f in "${PROMPTS_MD[@]}"; do check_pointers_in_file "$f" "$PROMPTS_DIR" ""; done
-  if [[ -n "$ADAPTERS_DIR" ]]; then
-    if [[ "$ADAPTERS_DIR" == */* ]]; then adapters_parent="${ADAPTERS_DIR%/*}"; else adapters_parent="."; fi
-    for f in "${ADAPTER_MD[@]}"; do check_pointers_in_file "$f" "$ADAPTERS_DIR" "$adapters_parent"; done
-  fi
   for f in "${STARTER_MD[@]}"; do
     rel="${f#"$STARTERS_DIR"/}"
     [[ "$rel" == "$SELF_CONTAINED_FILENAME" ]] && continue
@@ -493,40 +479,6 @@ validate_guides() {
 check_registered_slug() {
   local kind="$1" slug="$2" f="$3"
   if [[ -z "${VENDOR_GROUPS[$slug]:-}" || "$slug" == "host-config" ]]; then fail "unregistered ${kind} slug '$slug': $f"; fi
-}
-
-validate_adapters() {
-  local adapters_readme f rel slug
-  if [[ -n "$ADAPTERS_DIR" ]]; then
-    adapters_readme="$ADAPTERS_DIR/$CATALOG_FILENAME"
-    local -A adapter_catalog_targets=()
-    if [[ -f "$adapters_readme" ]]; then collect_linked_targets "$adapters_readme" "$ADAPTERS_DIR" adapter_catalog_targets; fi
-    for f in "${ADAPTER_MD[@]}"; do
-      rel="${f#"$ADAPTERS_DIR"/}"
-      normalize_path_var "$f"
-      case "$rel" in
-        "$CATALOG_FILENAME") continue ;;
-        "$ADAPTER_TEMPLATE_FILENAME") reject_cross_file_links "$f" "cross-file Markdown link in adapter template" ;;
-        */*) fail "nested adapter path not permitted (expected ${ADAPTERS_DIRNAME}/<slug>.md): $f" ;;
-        *)
-          if [[ ! "$rel" =~ $SLUG_MD_RE ]]; then
-            fail "invalid adapter filename (expected lowercase hyphenated <slug>.md): $f"
-            continue
-          fi
-          slug="${rel%.md}"
-          check_registered_slug "adapter harness" "$slug" "$f"
-          adapters=$((adapters + 1))
-          if [[ -f "$adapters_readme" && -z "${adapter_catalog_targets[$REPLY]:-}" ]]; then fail "adapter not cataloged in $adapters_readme: $f"; fi
-          reject_cross_file_links "$f" "cross-file Markdown link in adapter"
-          ;;
-      esac
-    done
-    if ((adapters > 0)); then
-      if [[ ! -f "$adapters_readme" ]]; then fail "missing adapter catalog: $adapters_readme"; fi
-      if ! grep -Fq "$ADAPTER_LOAD_TOKEN" "$ROOT_FILE"; then fail "$ROOT_FILE missing generic adapter loading directive ($ADAPTER_LOAD_TOKEN)"; fi
-    fi
-  fi
-  if grep -Fq "$ADAPTER_FORBIDDEN_LINK" "$ROOT_FILE"; then fail "$ROOT_FILE must use backticked $ADAPTER_LOAD_TOKEN instead of a Markdown link with <...>"; fi
 }
 
 validate_standalone_stops() {
@@ -751,9 +703,9 @@ validate_tasks() {
 }
 
 check_length_and_toc() {
-  local f="$1" is_adapter="$2" lines="$3"
+  local f="$1" is_overlay="$2" lines="$3"
   if ((lines > SPOKE_MAX_LINES)); then fail "file exceeds ${SPOKE_MAX_LINES}-line cap: $f ($lines lines)"; fi
-  if ((is_adapter == 1 && lines > ADAPTER_TARGET_LINES)); then notice "adapter exceeds ${ADAPTER_TARGET_LINES}-line lean target: $f ($lines lines)"; fi
+  if ((is_overlay == 1 && lines > OVERLAY_TARGET_LINES)); then notice "task harness overlay exceeds ${OVERLAY_TARGET_LINES}-line lean target: $f ($lines lines)"; fi
   if ((lines > TOC_REQUIRED_LINES && ${TOC_COUNT_CACHE[$f]:-0} < TOC_MIN_LINKS)); then fail "file over ${TOC_REQUIRED_LINES} lines missing TOC (>=${TOC_MIN_LINKS} anchor links in first ${TOC_SCAN_LINES} lines): $f ($lines lines)"; fi
 }
 
@@ -773,7 +725,7 @@ validate_byte_caps() {
 }
 
 validate_line_caps_and_toc() {
-  local f rel line_cnt wc_file
+  local f line_cnt wc_file
   local -A file_lines=() task_harness_set=() task_verbatim_set=()
   if ((${#ALL_MD[@]} > 0)); then
     while read -r line_cnt wc_file; do
@@ -790,13 +742,6 @@ validate_line_caps_and_toc() {
   for f in "${PROMPTS_MD[@]}"; do
     [[ "${f#"$PROMPTS_DIR"/}" == "$ROOT_FILENAME" ]] && continue
     check_length_and_toc "$f" 0 "${file_lines[$f]:-0}"
-  done
-  for f in "${ADAPTER_MD[@]}"; do
-    rel="${f#"$ADAPTERS_DIR"/}"
-    case "$rel" in
-      "$CATALOG_FILENAME" | "$ADAPTER_TEMPLATE_FILENAME") check_length_and_toc "$f" 0 "${file_lines[$f]:-0}" ;;
-      *) check_length_and_toc "$f" 1 "${file_lines[$f]:-0}" ;;
-    esac
   done
   for f in "${STARTER_MD[@]}"; do check_length_and_toc "$f" 0 "${file_lines[$f]:-0}"; done
   for f in "${TASK_HARNESS_MD[@]}"; do task_harness_set["$f"]=1; done
@@ -855,10 +800,10 @@ check_grouped_vendor_leaks() {
 }
 
 validate_isolation() {
-  local f rel slug term standalone_file
-  # shellcheck disable=SC2034  # harness_groups and adapter_groups pass by name to check_grouped_vendor_leaks
-  local -A verbatim_set=() harness_groups=() adapter_groups=()
-  local -a non_verbatim_md=() adapter_templates=() model_check_files=()
+  local f slug term standalone_file
+  # shellcheck disable=SC2034  # harness_groups passes by name to check_grouped_vendor_leaks
+  local -A verbatim_set=() harness_groups=()
+  local -a non_verbatim_md=() model_check_files=()
   for f in "${TASK_VERBATIM_MD[@]}"; do verbatim_set["$f"]=1; done
   for f in "${ALL_MD[@]}"; do [[ -n "${verbatim_set[$f]:-}" ]] || non_verbatim_md+=("$f"); done
   batch_grep_fail "" "$SHOUTING_RE" "all-caps shouting marker in" "${non_verbatim_md[@]}"
@@ -872,19 +817,6 @@ validate_isolation() {
     model_check_files+=("$f")
   done
   check_grouped_vendor_leaks "cross-vendor reference in task harness overlay" harness_groups
-  for f in "${ADAPTER_MD[@]}"; do
-    rel="${f#"$ADAPTERS_DIR"/}"
-    [[ "$rel" == "$CATALOG_FILENAME" ]] && continue
-    model_check_files+=("$f")
-    if [[ "$rel" == "$ADAPTER_TEMPLATE_FILENAME" ]]; then
-      adapter_templates+=("$f")
-    else
-      slug="${rel%.md}"
-      adapter_groups["$slug"]="${adapter_groups[$slug]:+${adapter_groups[$slug]}$'\n'}$f"
-    fi
-  done
-  check_vendor_leaks_files "" "vendor or tool reference in" "${adapter_templates[@]}"
-  check_grouped_vendor_leaks "cross-vendor reference in adapter" adapter_groups
   model_check_files+=("${STARTER_FILES[@]}")
   batch_grep_fail "i" "$MODEL_TOKENS_RE" "static model token in" "${model_check_files[@]}"
   if [[ -n "$STARTERS_DIR" && -f "$STARTERS_DIR/$STANDALONE_UNIVERSAL_FILENAME" ]]; then
@@ -905,8 +837,8 @@ validate_isolation() {
 }
 
 print_summary() {
-  printf 'summary\tfiles=%s\tadapters=%s\tstarters=%s\ttasks=%s\tpointers=%s\tunresolved=%s\torphans=%s\tchains=%s\troot_lines=%s\tfailures=%s\n' \
-    "${#ALL_MD[@]}" "$adapters" "$starters" "$tasks" "$pointers" "$unresolved" "$orphans" "$chains" "$root_lines" "$failures"
+  printf 'summary\tfiles=%s\tstarters=%s\ttasks=%s\tpointers=%s\tunresolved=%s\torphans=%s\tchains=%s\troot_lines=%s\tfailures=%s\n' \
+    "${#ALL_MD[@]}" "$starters" "$tasks" "$pointers" "$unresolved" "$orphans" "$chains" "$root_lines" "$failures"
 }
 
 main() {
@@ -917,7 +849,6 @@ main() {
   validate_no_nested_siblings
   validate_pointers
   validate_core_hub_and_spoke
-  validate_adapters
   validate_starters
   validate_tasks
   validate_guides

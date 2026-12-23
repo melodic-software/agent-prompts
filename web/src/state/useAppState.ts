@@ -323,16 +323,9 @@ export function useAppState(manifest: Manifest) {
   }
 
   function applyRuleBindAction(action: RuleBindAction) {
-    if (action.type === "use-adapter") {
-      setSessionOverrides((prev) => ({ ...prev, harness: action.slug }));
-      setNav("prompts");
-      setView("composer");
-      toast.showToast(`Harness adapter set to ${action.slug}`);
-    } else {
-      setSelectedSlug(action.slug);
-      setNav("prompts");
-      setView("composer");
-    }
+    setSelectedSlug(action.slug);
+    setNav("prompts");
+    setView("composer");
   }
 
   return {

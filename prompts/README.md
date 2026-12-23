@@ -6,13 +6,12 @@ A portable prompt library for software engineering, research, architecture, revi
 
 ### Form A: Compact Remote-Fetch Opener (Web or Shell-Capable Agents)
 
-Host `prompts/` (and optionally a sibling `adapters/` directory) in a public git repository, then paste this opener with your raw URLs (omit `Adapter` for portable mode):
+Host `prompts/` in a public git repository, then paste this opener with your raw URLs:
 
 ```markdown
 Fetch and follow verbatim (complete raw text, no summarization or filtering; prefer raw HTTP retrieval over summarizing web tools, and report any unloaded or summarized file):
 - Rules: https://<raw-host>/<owner>/<repo>/<ref>/prompts/ROOT.md
 - Prompts base: https://<raw-host>/<owner>/<repo>/<ref>/prompts
-- Adapter (optional): https://<raw-host>/<owner>/<repo>/<ref>/adapters/<slug>.md
 
 ---
 
@@ -25,7 +24,7 @@ Pin `<ref>` to a commit SHA or release tag if an index-cached fetcher serves sta
 
 ### Form B: Full Self-Contained Prompt (Offline, Hybrid, or System Prompt)
 
-Copy [ROOT.md](ROOT.md) verbatim (opening with `# Operating Rules`). Leave **Prompts base** and **Harness adapter** under `## Loading` unchanged for offline mode, or substitute your raw `https://<raw-host>/<owner>/<repo>/<ref>/prompts` base URL (and optional raw adapter URL) for hybrid mode so matching rows in `## Read When` fetch on demand.
+Copy [ROOT.md](ROOT.md) verbatim (opening with `# Operating Rules`). Leave **Prompts base** under `## Loading` unchanged for offline mode, or substitute your raw `https://<raw-host>/<owner>/<repo>/<ref>/prompts` base URL for hybrid mode so matching rows in `## Read When` fetch on demand.
 
 For single-message chat paste, append a task boundary at the end:
 
@@ -43,7 +42,7 @@ For system prompts or custom instructions, paste [ROOT.md](ROOT.md) as-is withou
 
 1. Copy or submodule `prompts/` into your project.
 2. Add one pointer line in your repository instruction file directing agents to read [ROOT.md](ROOT.md).
-3. Repository-local rules override library defaults and optional harness adapters on project conventions while keeping safety and truthfulness invariants intact.
+3. Repository-local rules override library defaults on project conventions while keeping safety and truthfulness invariants intact.
 
 ## Layout
 

@@ -124,7 +124,6 @@ jobs:
           **/*.csproj
         prompts:
           prompts/**
-          adapters/**
           starters/**
           tasks/**
           guides/**
@@ -134,7 +133,6 @@ jobs:
         web:
           web/**
           prompts/**
-          adapters/**
           starters/**
           tasks/**
           guides/**

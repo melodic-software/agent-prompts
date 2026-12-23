@@ -1,6 +1,6 @@
 # Agent Prompts
 
-A vendor-agnostic operating prompt library for coding agents (`prompts/`), paired with optional decoupled harness adapters (`adapters/`), ready-to-paste human starter prompts (`starters/`), isolated source-attributed saved task prompts (`tasks/`), and human-facing operator playbooks (`guides/`).
+A vendor-agnostic operating prompt library for coding agents (`prompts/`), paired with ready-to-paste human starter prompts (`starters/`), isolated source-attributed saved task prompts (`tasks/`), and human-facing operator playbooks (`guides/`).
 
 ## Quick Start
 
@@ -12,7 +12,7 @@ Browse, filter, configure parameters, preview rendered or raw Markdown, manage l
 
 Browse [starters/README.md](starters/README.md) for clean `.md` starters you can copy with one click and submit directly to any AI session:
 
-- **Universal anytime starters:** [starters/remote-fetch.md](starters/remote-fetch.md) (portable), [starters/remote-fetch-with-adapter.md](starters/remote-fetch-with-adapter.md) (with a canonical `<slug>` from [adapters/README.md](adapters/README.md)), [starters/remote-fetch-task.md](starters/remote-fetch-task.md) (composes `ROOT.md` + optional adapter + a saved task + optional per-task harness overlay), [starters/self-contained.md](starters/self-contained.md) (full inline `ROOT.md` + task boundary for offline or hybrid sessions), and [starters/standalone-universal.md](starters/standalone-universal.md) (zero-dependency, org- and harness-agnostic standalone prompt with `Overrides` + `Task` footer).
+- **Universal anytime starters:** [starters/remote-fetch.md](starters/remote-fetch.md) (portable), [starters/remote-fetch-task.md](starters/remote-fetch-task.md) (composes `ROOT.md` + a saved task + optional per-task harness overlay), [starters/self-contained.md](starters/self-contained.md) (full inline `ROOT.md` + task boundary for offline or hybrid sessions), and [starters/standalone-universal.md](starters/standalone-universal.md) (zero-dependency, org- and harness-agnostic standalone prompt with `Overrides` + `Task` footer).
 - **Focused workflow and reference starters:** Pre-routed remote-fetch openers for [requirements interviews](starters/requirements-interview.md), [architecture and design](starters/architecture-and-design.md), [debugging and recovery](starters/debug-and-recover.md), [adversarial review and audit](starters/review-and-audit.md), and [transcript mining and curation](starters/mine-and-curate-prompts.md).
 - **Saved task prompts:** Browse [tasks/README.md](tasks/README.md) (sole catalog SSOT) for isolated, source-attributed task and audit prompts (`prompt.md` portable parameterized cores, optional `verbatim.md` originals, `## Quick Use` raw-URL handoff snippets, and optional `harnesses/<slug>.md` native capability overlays).
 - **Human operator playbooks:** Browse [guides/README.md](guides/README.md) for practical human-facing playbooks (such as [guides/working-with-ai.md](guides/working-with-ai.md)) kept cleanly separated from agent-consumed `prompts/`.
@@ -21,7 +21,7 @@ Pin `main` to a commit SHA or release tag if an index-cached fetcher serves stal
 
 ### 2. Mount Locally in a Repository
 
-Copy or submodule `prompts/` into your project and add one pointer line in your repository instruction file directing agents to read `prompts/ROOT.md`. Attach at most one matching file from [adapters/](adapters/README.md) in your harness configuration when you want runtime-specific environment discovery and upstream documentation links. Repository-local rules take precedence over both the harness adapter and library defaults while keeping safety and truthfulness invariants intact.
+Copy or submodule `prompts/` into your project and add one pointer line in your repository instruction file directing agents to read `prompts/ROOT.md`. Repository-local rules take precedence over library defaults while keeping safety and truthfulness invariants intact.
 
 ## Repository Layout
 
@@ -41,8 +41,7 @@ agent-prompts/
 ├── starters/                              # Human copy-paste starter prompts (.md, zero meta-headers)
 │   ├── README.md                          # Human index table covering all starters
 │   ├── remote-fetch.md                    # Compact portable remote-fetch starter
-│   ├── remote-fetch-with-adapter.md       # Compact remote-fetch starter with optional adapter line
-│   ├── remote-fetch-task.md               # Compact remote-fetch starter composing Rules + Adapter + Task + Overlay
+│   ├── remote-fetch-task.md               # Compact remote-fetch starter composing Rules + Task + Overlay
 │   ├── self-contained.md                  # Full inline ROOT.md + task boundary (offline/hybrid)
 │   ├── standalone-universal.md            # Zero-dependency org/harness-agnostic prompt with Overrides + Task
 │   ├── requirements-interview.md          # Focused starter: requirements interview and read-only plan
@@ -59,14 +58,6 @@ agent-prompts/
 ├── guides/                                # Human-facing operator playbooks (non-agent prose)
 │   ├── README.md                          # Guide catalog table
 │   └── working-with-ai.md                 # Field-tested operator habits for working with AI agents
-├── adapters/                              # Optional single-runtime discovery bindings (top-level sibling)
-│   ├── README.md                          # Human catalog of canonical <slug> values and discovery contract
-│   ├── _template.md                       # Vendor-free starter skeleton
-│   ├── antigravity.md                     # Antigravity dynamic discovery and official upstream docs
-│   ├── claude-code.md                     # Claude Code dynamic discovery and official upstream docs
-│   ├── codex.md                           # Codex dynamic discovery and official upstream docs
-│   ├── cursor.md                          # Cursor dynamic discovery and official upstream docs
-│   └── gemini.md                          # Gemini CLI dynamic discovery and official upstream docs
 └── tasks/                                 # Saved task and audit prompts (vertical slices, source-attributed)
     ├── README.md                          # Sole catalog SSOT of all saved task slices
     └── <slug>/                            # Imperative <verb>-<noun> vertical slice
@@ -75,10 +66,6 @@ agent-prompts/
         ├── verbatim.md                    # Optional untouched third-party capture
         └── harnesses/<slug>.md            # Optional Layer-2 single-harness native capability overlay
 ```
-
-## Optional Harness Adapters
-
-Every file under `prompts/` (`ROOT.md`, `README.md`, `references/`, `vocabulary/`, and `workflows/`) is strictly vendor-, tool-, model-, organization-, user-, and host-agnostic. Optional single-harness bindings live outside `prompts/` under [adapters/](adapters/README.md) at precedence rank 3, using dynamic environment discovery plus canonical upstream documentation links with zero hardcoded command or tool lists, zero cross-vendor bleed, and zero weakening of core invariants.
 
 ## Local Validation
 
@@ -89,7 +76,7 @@ bash scripts/check-prompts.sh
 bash scripts/check-prompts.test.sh
 ```
 
-The validator checks `prompts/` (override with `--prompts-dir <path>` or positional `<path>`) and auto-discovers the sibling `adapters/` (override with `--adapters-dir <path>`), `starters/` (override with `--starters-dir <path>`), and `tasks/` (override with `--tasks-dir <path>`) directories. To screen additional local-only terms without embedding private literals in the script, pass `--deny-file <path>` or set `CHECK_PROMPTS_DENY_FILE`.
+The validator checks `prompts/` (override with `--prompts-dir <path>` or positional `<path>`) and auto-discovers the sibling `starters/` (override with `--starters-dir <path>`), and `tasks/` (override with `--tasks-dir <path>`) directories. To screen additional local-only terms without embedding private literals in the script, pass `--deny-file <path>` or set `CHECK_PROMPTS_DENY_FILE`.
 
 ## License
 

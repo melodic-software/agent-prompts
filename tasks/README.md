@@ -43,6 +43,6 @@ Closed category set: `Code Quality`, `Performance`, `Testing`, `UX & Copy`, `Age
 ## Usage Notes
 
 1. Open any slice's `README.md` to copy its 1-click `## Quick Use` raw-URL snippet, or open `prompt.md` (or `verbatim.md`) and click **Copy raw file**.
-2. To compose a saved task with full operating rules and an optional session adapter, use [starters/remote-fetch-task.md](../starters/remote-fetch-task.md) (and optionally paste `tasks/apply-simplified-technical-english/verbatim.md` under `## Overrides`).
+2. To compose a saved task with full operating rules, use [starters/remote-fetch-task.md](../starters/remote-fetch-task.md) (and optionally paste `tasks/apply-simplified-technical-english/verbatim.md` under `## Overrides`).
 3. When running in a harness listed under `harnesses/`, pass or let the agent load the matching `harnesses/<slug>.md` overlay so native commands, skills, and rule paths are used without losing portability in `prompt.md`.
 4. Every slice directory under `tasks/` must be listed in this catalog (`orphans = 0`) using a valid closed-set `Category` and `Slot`.

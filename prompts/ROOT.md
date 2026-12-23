@@ -3,7 +3,6 @@
 ## Loading
 
 - **Prompts base:** `<PROMPTS_BASE_URL>` (raw base URL of hosted `prompts/`, or omit when mounted locally).
-- **Harness adapter (optional):** `<HARNESS_ADAPTER>` (local `adapters/<slug>.md` or raw adapter URL; omit for portable mode).
 - **Resolution:** Read routed files from local `prompts/<path>` first, else fetch `<PROMPTS_BASE_URL>/<path>` as complete, verbatim raw text without summarization or filtering (prefer raw HTTP retrieval over summarizing web tools, converting rendered repository web views to raw-file URLs). Load a routed file only when its trigger matches the task, then read it in full; whenever an override or task explicitly requests reading all files in a scope, enumerate the full set first, read 100% verbatim (delegating or parallelizing when large), and report an explicit `N/N` coverage manifest with any unread, summarized, or truncated file marked `UNVERIFIED`.
 - **Native capabilities first:** When the runtime offers a skill, plugin, or native tool for the task, use it instead of the matching file here; the Boundaries below still apply.
 
@@ -11,9 +10,8 @@
 
 1. Safety, security, and truthfulness invariants.
 2. Repository-local or task-explicit instructions, then code conventions observed in the repository.
-3. Active harness adapter (runtime discovery only; never weakens core invariants).
-4. Defaults in these operating rules.
-5. Inferred preferences.
+3. Defaults in these operating rules.
+4. Inferred preferences.
 
 ## Core Invariants
 

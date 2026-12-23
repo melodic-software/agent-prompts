@@ -19,7 +19,6 @@ make_baseline_fixture() {
   local dir="$1"
   mkdir -p \
     "$dir/prompts/references" \
-    "$dir/adapters" \
     "$dir/starters" \
     "$dir/tasks/sample-task/harnesses"
 
@@ -29,7 +28,6 @@ make_baseline_fixture() {
 ## Loading
 
 - Prompts base: `<PROMPTS_BASE_URL>`
-- Harness adapter: `adapters/<slug>.md`
 
 ## Boundaries
 
@@ -59,38 +57,6 @@ EOF
 # Guide
 
 Use cursor pagination when returning large result sets.
-EOF
-
-  cat >"$dir/adapters/README.md" <<'EOF'
-# Adapters
-
-- [antigravity.md](antigravity.md)
-- [gemini.md](gemini.md)
-- [claude-code.md](claude-code.md)
-EOF
-
-  cat >"$dir/adapters/_template.md" <<'EOF'
-# Template Adapter
-
-Generic discovery guidance without vendor terms.
-EOF
-
-  cat >"$dir/adapters/antigravity.md" <<'EOF'
-# Antigravity Adapter
-
-Verify current Antigravity docs at [Antigravity Docs](https://antigravity.google/llms.txt).
-EOF
-
-  cat >"$dir/adapters/gemini.md" <<'EOF'
-# Gemini Adapter
-
-Verify current Gemini docs at [Google AI Docs](https://ai.google.dev/docs).
-EOF
-
-  cat >"$dir/adapters/claude-code.md" <<'EOF'
-# Claude Code Adapter
-
-Verify current Claude Code docs at [Claude Code Docs](https://code.claude.com/docs).
 EOF
 
   cat >"$dir/starters/README.md" <<'EOF'
@@ -264,7 +230,6 @@ delete_lines_containing() {
 test_clean_repository() {
   assert_pass "real repository passes validator" \
     --prompts-dir "$REPO_ROOT/prompts" \
-    --adapters-dir "$REPO_ROOT/adapters" \
     --starters-dir "$REPO_ROOT/starters" \
     --tasks-dir "$REPO_ROOT/tasks" \
     --guides-dir "$REPO_ROOT/guides"
@@ -307,6 +272,12 @@ test_cursorrules_and_cursor_ide_catch() {
     --prompts-dir "$dir/prompts"
 }
 
+add_overlay_fixture() {
+  local dir="$1" slug="$2" name="$3"
+  printf '# %s Overlay\n\nUse %s native workflows cleanly.\n' "$name" "$name" >"$dir/tasks/sample-task/harnesses/$slug.md"
+  printf -- '- [harnesses/%s.md](harnesses/%s.md)\n' "$slug" "$slug" >>"$dir/tasks/sample-task/README.md"
+}
+
 test_static_model_tokens() {
   local dir
   dir="$(run_case_dir model-token-prompt)"
@@ -321,9 +292,10 @@ test_static_model_tokens() {
     "static model token" \
     --prompts-dir "$dir/prompts"
 
-  dir="$(run_case_dir model-token-adapter)"
-  printf '\nPrefer o3-mini or gemini-2.5-pro.\n' >>"$dir/adapters/gemini.md"
-  assert_fail_match "static model token in adapter fails" \
+  dir="$(run_case_dir model-token-gemini)"
+  add_overlay_fixture "$dir" gemini "Gemini"
+  printf '\nPrefer o3-mini or gemini-2.5-pro.\n' >>"$dir/tasks/sample-task/harnesses/gemini.md"
+  assert_fail_match "static model token in gemini harness overlay fails" \
     "static model token" \
     --prompts-dir "$dir/prompts"
 
@@ -340,24 +312,25 @@ test_static_model_tokens() {
     --prompts-dir "$dir/prompts"
 }
 
-test_antigravity_gemini_mutual_isolation() {
+test_overlay_vendor_isolation() {
   local dir
   dir="$(run_case_dir ag-mentions-gemini)"
-  printf '\nDo not mention gemini here.\n' >>"$dir/adapters/antigravity.md"
-  assert_fail_match "antigravity adapter mentioning gemini fails" \
-    "cross-vendor reference in adapter" \
+  printf '\nDo not mention gemini here.\n' >>"$dir/tasks/sample-task/harnesses/antigravity.md"
+  assert_fail_match "antigravity overlay mentioning gemini fails" \
+    "cross-vendor reference in task harness overlay" \
     --prompts-dir "$dir/prompts"
 
   dir="$(run_case_dir gemini-mentions-ag)"
-  printf '\nDo not mention antigravity here.\n' >>"$dir/adapters/gemini.md"
-  assert_fail_match "gemini adapter mentioning antigravity fails" \
-    "cross-vendor reference in adapter" \
+  add_overlay_fixture "$dir" gemini "Gemini"
+  printf '\nDo not mention antigravity here.\n' >>"$dir/tasks/sample-task/harnesses/gemini.md"
+  assert_fail_match "gemini overlay mentioning antigravity fails" \
+    "cross-vendor reference in task harness overlay" \
     --prompts-dir "$dir/prompts"
 
   dir="$(run_case_dir claude-mentions-google)"
-  printf '\nDo not reference google here.\n' >>"$dir/adapters/claude-code.md"
-  assert_fail_match "claude-code adapter mentioning google fails" \
-    "cross-vendor reference in adapter" \
+  printf '\nDo not reference google here.\n' >>"$dir/tasks/sample-task/harnesses/claude-code.md"
+  assert_fail_match "claude-code overlay mentioning google fails" \
+    "cross-vendor reference in task harness overlay" \
     --prompts-dir "$dir/prompts"
 }
 
@@ -620,21 +593,11 @@ test_explicit_tasks_dir_flag() {
     --tasks-dir "$alt_tasks2"
 }
 
-add_codex_adapter_fixture() {
-  local dir="$1"
-  cat >"$dir/adapters/codex.md" <<'EOF'
-# Codex Adapter
-
-Verify current OpenAI Codex CLI and ChatGPT docs before relying on flags.
-EOF
-  printf -- '- [codex.md](codex.md)\n' >>"$dir/adapters/README.md"
-}
-
-test_codex_and_gemini_adapter_isolation() {
+test_codex_and_gemini_overlay_isolation() {
   local dir
   dir="$(run_case_dir codex-baseline)"
-  add_codex_adapter_fixture "$dir"
-  assert_pass "codex adapter referencing OpenAI, ChatGPT, and Codex passes" \
+  add_overlay_fixture "$dir" codex "OpenAI Codex and ChatGPT"
+  assert_pass "codex overlay referencing OpenAI, ChatGPT, and Codex passes" \
     --prompts-dir "$dir/prompts"
 
   dir="$(run_case_dir codex-vendor-leak)"
@@ -644,23 +607,24 @@ test_codex_and_gemini_adapter_isolation() {
     --prompts-dir "$dir/prompts"
 
   dir="$(run_case_dir codex-mentions-gemini)"
-  add_codex_adapter_fixture "$dir"
-  printf '\nDo not mention gemini here.\n' >>"$dir/adapters/codex.md"
-  assert_fail_match "codex adapter mentioning gemini fails" \
-    "cross-vendor reference in adapter" \
+  add_overlay_fixture "$dir" codex "OpenAI Codex and ChatGPT"
+  printf '\nDo not mention gemini here.\n' >>"$dir/tasks/sample-task/harnesses/codex.md"
+  assert_fail_match "codex overlay mentioning gemini fails" \
+    "cross-vendor reference in task harness overlay" \
     --prompts-dir "$dir/prompts"
 
   dir="$(run_case_dir codex-mentions-google)"
-  add_codex_adapter_fixture "$dir"
-  printf '\nDo not reference google here.\n' >>"$dir/adapters/codex.md"
-  assert_fail_match "codex adapter mentioning google fails" \
-    "cross-vendor reference in adapter" \
+  add_overlay_fixture "$dir" codex "OpenAI Codex and ChatGPT"
+  printf '\nDo not reference google here.\n' >>"$dir/tasks/sample-task/harnesses/codex.md"
+  assert_fail_match "codex overlay mentioning google fails" \
+    "cross-vendor reference in task harness overlay" \
     --prompts-dir "$dir/prompts"
 
   dir="$(run_case_dir gemini-mentions-codex)"
-  printf '\nDo not mention openai or codex here.\n' >>"$dir/adapters/gemini.md"
-  assert_fail_match "gemini adapter mentioning openai or codex fails" \
-    "cross-vendor reference in adapter" \
+  add_overlay_fixture "$dir" gemini "Gemini"
+  printf '\nDo not mention openai or codex here.\n' >>"$dir/tasks/sample-task/harnesses/gemini.md"
+  assert_fail_match "gemini overlay mentioning openai or codex fails" \
+    "cross-vendor reference in task harness overlay" \
     --prompts-dir "$dir/prompts"
 }
 
@@ -895,8 +859,8 @@ main() {
   test_vendor_leak_in_prompt
   test_cursorrules_and_cursor_ide_catch
   test_static_model_tokens
-  test_antigravity_gemini_mutual_isolation
-  test_codex_and_gemini_adapter_isolation
+  test_overlay_vendor_isolation
+  test_codex_and_gemini_overlay_isolation
   test_cross_vendor_bleed_in_harness
   test_unregistered_harness_slug
   test_uncataloged_slice

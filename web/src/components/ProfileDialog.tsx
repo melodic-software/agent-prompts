@@ -17,7 +17,7 @@ interface ProfileDialogProps {
   readonly open: boolean;
   readonly profiles: readonly Profile[];
   readonly activeProfileId: string;
-  readonly adapterSlugs: readonly string[];
+  readonly harnessSlugs: readonly string[];
   readonly allVocabs: readonly VocabDoc[];
   readonly onClose: () => void;
   readonly onCreateProfile: () => string;
@@ -37,7 +37,7 @@ export function ProfileDialog(props: ProfileDialogProps) {
     open,
     profiles,
     activeProfileId,
-    adapterSlugs,
+    harnessSlugs,
     allVocabs,
     onClose,
     onCreateProfile,
@@ -210,7 +210,7 @@ export function ProfileDialog(props: ProfileDialogProps) {
                 <div className="two-col">
                   <div className="field">
                     <label className="field-label" htmlFor="pfHarness">
-                      Default harness adapter
+                      Default harness
                     </label>
                     <select
                       id="pfHarness"
@@ -220,7 +220,7 @@ export function ProfileDialog(props: ProfileDialogProps) {
                       onChange={(e) => setDraft({ ...draft, harness: e.target.value })}
                     >
                       <option value="auto">Auto (smart detection)</option>
-                      {adapterSlugs.map((slug) => (
+                      {harnessSlugs.map((slug) => (
                         <option key={slug} value={slug}>
                           {slug}
                         </option>

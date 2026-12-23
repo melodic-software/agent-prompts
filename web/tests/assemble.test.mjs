@@ -69,7 +69,7 @@ describe("prompt assembly", () => {
     assert.doesNotMatch(out.text, /\n## Task\n/);
   });
 
-  test("emits Prompts base, adapter, task overlay, and SHA pin in Compact URLs mode", () => {
+  test("emits Prompts base, task overlay, and SHA pin in Compact URLs mode", () => {
     const item = findPrompt("drain-repository-backlog");
     const out = buildAssembledPrompt({
       manifest,
@@ -91,12 +91,11 @@ describe("prompt assembly", () => {
         `- Prompts base: https://raw\\.githubusercontent\\.com/.+/${manifest.headSha}/prompts`,
       ),
     );
-    assert.match(out.text, /adapters\/claude-code\.md/);
     assert.match(out.text, /tasks\/drain-repository-backlog\/harnesses\/claude-code\.md/);
     assert.match(out.text, /- `DELIVERY_MODE`: `end-to-end`/);
   });
 
-  test("includes adapter symmetrically in Inline mode and composes 80% STE voice", () => {
+  test("composes profile overrides and 80% STE voice in Inline mode", () => {
     const item = findPrompt("audit-dependencies");
     const out = buildAssembledPrompt({
       manifest,
@@ -113,13 +112,11 @@ describe("prompt assembly", () => {
       sessionOverrides: {
         ...EMPTY_SESSION_OVERRIDES,
         outputMode: "inline",
-        harness: "codex",
         voiceSteOn: true,
       },
       paramValues: {},
     });
 
-    assert.match(out.text, /## Harness adapter \(codex\)/);
     assert.match(out.text, /- `DELIVERY_MODE`: `read-only`/);
     assert.match(out.text, /- Custom override bullet/);
     assert.match(out.text, /ASD-STE100/);
@@ -705,5 +702,11 @@ describe("prompt assembly", () => {
     assert.equal(migrated.lifecycleStage, "auto");
     assert.deepEqual(migrated.customRuleRefs, []);
     assert.equal(migrated.codingStyleOn, false);
+  });
+
+  test("resets saved profiles that name a retired harness and keeps the others", () => {
+    assert.equal(normalizeProfile({ harness: "codex" }).harness, "auto");
+    assert.equal(normalizeProfile({ harness: "gemini" }).harness, "auto");
+    assert.equal(normalizeProfile({ harness: "claude-code" }).harness, "claude-code");
   });
 });

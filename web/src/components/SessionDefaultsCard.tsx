@@ -59,7 +59,6 @@ export function SessionDefaultsCard(props: SessionDefaultsCardProps) {
     onSaveSessionToProfile,
   } = props;
 
-  const adapterSlugs = Object.keys(manifest.adapters);
   const summaryParts = buildSessionSummaryParts(effective, manifest.headSha);
 
   return (
@@ -114,7 +113,7 @@ export function SessionDefaultsCard(props: SessionDefaultsCardProps) {
 
               <div className="field">
                 <label className="field-label" htmlFor="optHarness">
-                  Harness adapter <span className="field-hint">Auto detects runtime</span>
+                  Harness <span className="field-hint">Selects the task overlay</span>
                 </label>
                 <select
                   id="optHarness"
@@ -123,7 +122,7 @@ export function SessionDefaultsCard(props: SessionDefaultsCardProps) {
                   onChange={(e) => onPatchSession({ harness: e.target.value })}
                 >
                   <option value="auto">Auto (smart detection)</option>
-                  {adapterSlugs.map((slug) => (
+                  {manifest.harnessSlugs.map((slug) => (
                     <option key={slug} value={slug}>
                       {slug}
                       {item.harnesses[slug] ? " (+ task overlay)" : ""}
