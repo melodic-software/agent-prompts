@@ -11,6 +11,7 @@
 - Golden image pipelines and baked immutable artifacts
 - Ephemeral environments
 - Policy-as-Code guardrails
+- Policy split-brain (divergent gate rules across local, review, and merge stages)
 - Version-controlled declarative infrastructure workflows
 - Idempotent provisioning
 - Secret-zero bootstrap and runtime workload credential injection
