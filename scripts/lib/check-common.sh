@@ -39,7 +39,7 @@ normalize_path_var() {
   REPLY="${prefix}${out[*]}"
 }
 
-# shellcheck disable=SC2034  # used by the scripts that source this file
+# shellcheck disable=SC2034  # outside-limit: only the scripts that source this file read it, which ShellCheck cannot see: https://www.shellcheck.net/wiki/SC2034
 readonly AWK_NEXT_MD_TARGET='
   function next_md_target() {
     while (match(rest, /\]\([^)#][^)]*\)/)) {

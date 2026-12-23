@@ -46,7 +46,6 @@ run_case_dir() {
 
 replace_literal_in_file() {
   local file="$1" old="$2" new="$3" tmp="$1.tmp"
-  # shellcheck disable=SC2016  # awk program uses literal $0
   OLD_STR="$old" NEW_STR="$new" awk '
     BEGIN { old = ENVIRON["OLD_STR"]; new = ENVIRON["NEW_STR"]; olen = length(old) }
     {
@@ -62,7 +61,6 @@ replace_literal_in_file() {
 
 insert_after_literal_in_file() {
   local file="$1" needle="$2" addition="$3" tmp="$1.tmp"
-  # shellcheck disable=SC2016  # awk program uses literal $0
   NEEDLE="$needle" ADDITION="$addition" awk '
     BEGIN { needle = ENVIRON["NEEDLE"]; addition = ENVIRON["ADDITION"] }
     { print; if (index($0, needle) > 0) print addition }

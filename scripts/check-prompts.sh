@@ -19,11 +19,9 @@ readonly RAW_REPO_BASE_URL="https://raw.githubusercontent.com/melodic-software/a
 readonly SELF_CONTAINED_FOOTER=$'\n---\n\n## Task\n\n<your task, goal, or question>\n'
 
 readonly ASK_FIRST_HEADING='### Ask First' MERGE_GATE_CLAUSE='Do not merge, enable auto-merge, or join a merge queue until every required check and every review the repository runs has passed'
-# shellcheck disable=SC2016  # literal backticks match the documented parameter entry
 readonly END_TO_END_DEFAULT='- `DELIVERY_MODE`: `end-to-end`'
 
 readonly TOC_ANCHOR_MARKER='](#' ADAPTER_FORBIDDEN_LINK='](adapters/<slug>.md)'
-# shellcheck disable=SC2016  # literal backticks match the documented generic adapter token
 readonly ADAPTER_LOAD_TOKEN='`adapters/<slug>.md`'
 readonly SLUG_MD_RE='^[a-z0-9]+(-[a-z0-9]+)*\.md$' TASK_SLUG_RE='^[a-z0-9]+(-[a-z0-9]+)*$'
 readonly RAW_GITHUB_URL_RE='https://raw\.githubusercontent\.com/[^[:space:]`)"'\'']+'
@@ -90,7 +88,6 @@ preload_link_caches() {
   local -a scan_md=("${ALL_MD[@]}" "${GUIDE_MD[@]}")
   ((${#scan_md[@]} > 0)) || return 0
   local kind file ln target
-  # shellcheck disable=SC2016  # awk program uses literal $0 and markdown backticks
   while IFS=$'\034' read -r kind file ln target; do
     case "$kind" in
       M) MD_LINKS_CACHE[$file]+="${ln}"$'\t'"${target}"$'\n' ;;
@@ -361,7 +358,7 @@ scan_pointer_cache() {
 
 check_pointers_in_file() {
   local f="$1" base_root="$2" allow_repo_root="$3" dir parent_prefix=""
-  # shellcheck disable=SC2034  # passed by name to scan_pointer_cache across both pointer types
+  # shellcheck disable=SC2034  # outside-limit: scan_pointer_cache reads it by name, which ShellCheck cannot follow: https://www.shellcheck.net/wiki/SC2034
   local -A seen=()
   if [[ "$f" == */* ]]; then dir="${f%/*}"; else dir="."; fi
   if [[ -n "$allow_repo_root" ]]; then
@@ -631,9 +628,7 @@ parse_task_param_section() {
 validate_task_parameter_parity() {
   local slice_readme="$1" prompt_file="$2" name
   local -A prompt_params=() readme_params=()
-  # shellcheck disable=SC2016  # backticks match literal Markdown inline code delimiters
   local prompt_param_re='^-[[:space:]]+`([A-Z][A-Z0-9_]*)`:[[:space:]]+`([^`]+)`' prompt_param_any_re='^-[[:space:]]+`([A-Z][A-Z0-9_]*)`'
-  # shellcheck disable=SC2016  # backticks match literal Markdown inline code delimiters
   local readme_param_re='^\|[[:space:]]*`([A-Z][A-Z0-9_]*)`[[:space:]]*\|[[:space:]]*`([^`]+)`[[:space:]]*\|' readme_param_any_re='^\|[[:space:]]*`([A-Z][A-Z0-9_]*)`[[:space:]]*\|'
   parse_task_param_section "$prompt_file" "$prompt_param_re" "$prompt_param_any_re" "malformed parameter entry in" 0 prompt_params
   parse_task_param_section "$slice_readme" "$readme_param_re" "$readme_param_any_re" "malformed parameter table row in" 1 readme_params
@@ -700,7 +695,7 @@ validate_task_slice() {
   local slice_readme has_prompt prompt_file verbatim_file harnesses_dir hf hslug
   tasks=$((tasks + 1))
   slice_readme="$slice_dir/$CATALOG_FILENAME"
-  # shellcheck disable=SC2034  # passed by name to collect_linked_targets and verify_slice_member_linked
+  # shellcheck disable=SC2034  # outside-limit: verify_slice_member_linked reads it by name, which ShellCheck cannot follow: https://www.shellcheck.net/wiki/SC2034
   local -A slice_readme_targets=()
   if [[ ! -f "$slice_readme" ]]; then
     fail "task slice missing ${CATALOG_FILENAME}: $slice_dir"
@@ -867,7 +862,6 @@ check_grouped_vendor_leaks() {
 
 validate_isolation() {
   local f rel slug term standalone_file
-  # shellcheck disable=SC2034  # harness_groups and adapter_groups pass by name to check_grouped_vendor_leaks
   local -A harness_groups=() adapter_groups=()
   local -a non_verbatim_md=() adapter_templates=() model_check_files=()
   for f in "${ALL_MD[@]}"; do [[ "${TASK_FILE_ROLE[$f]:-}" == verbatim ]] || non_verbatim_md+=("$f"); done
