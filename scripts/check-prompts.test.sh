@@ -121,7 +121,8 @@ EOF
 Fetch and follow verbatim:
 
 - Rules: ${RAW_BASE}/prompts/ROOT.md
-- Task: ${RAW_BASE}/tasks/<task-slug>/prompt.md
+- Prompts base: \`${RAW_BASE}/prompts\`
+- Task: \`${RAW_BASE}/tasks/<task-slug>/prompt.md\`
 EOF
 
   cat >"$dir/tasks/README.md" <<'EOF'
@@ -140,7 +141,7 @@ EOF
 \`\`\`markdown
 Fetch verbatim:
 ${RAW_BASE}/tasks/sample-task/prompt.md
-${RAW_BASE}/tasks/sample-task/harnesses/<harness-slug>.md
+\`${RAW_BASE}/tasks/sample-task/harnesses/<harness-slug>.md\`
 \`\`\`
 
 ## Attribution
@@ -433,6 +434,18 @@ test_broken_quick_use_raw_url() {
   printf '\n%s/tasks/sample-task/missing.md\n' "$RAW_BASE" >>"$dir/tasks/sample-task/README.md"
   assert_fail_match "broken Quick Use raw URL in task README.md fails" \
     "broken task raw URL" \
+    --prompts-dir "$dir/prompts"
+
+  dir="$(run_case_dir bare-directory-raw-url)"
+  printf '\n- Prompts base: %s/prompts\n' "$RAW_BASE" >>"$dir/starters/remote-fetch-task.md"
+  assert_fail_match "bare directory raw URL in starter fails" \
+    "bare non-file starter raw URL" \
+    --prompts-dir "$dir/prompts"
+
+  dir="$(run_case_dir bare-template-raw-url)"
+  printf '\n- Overlay: %s/tasks/sample-task/harnesses/<harness-slug>.md\n' "$RAW_BASE" >>"$dir/tasks/sample-task/README.md"
+  assert_fail_match "bare template raw URL in task README.md fails" \
+    "bare non-file task raw URL" \
     --prompts-dir "$dir/prompts"
 }
 

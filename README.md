@@ -37,6 +37,7 @@ agent-prompts/
 │   ├── check-vocabulary.sh                # Vocabulary validator called by check-prompts.sh
 │   └── check-vocabulary.test.sh           # Hermetic positive/negative test suite for check-vocabulary.sh
 ├── .github/workflows/
+│   ├── maintenance-check-links-online.yml # Weekly and manual online link check via lychee
 │   ├── pr-require-checks.yml              # CI pipeline (run-checks, check-prompts, check-web, workflow audit)
 │   └── release-deploy-pages.yml           # Builds web/ and publishes the static Composer to GitHub Pages
 ├── web/                                   # Static Prompt Composer app (Vite + React + strict TS, zero server state)

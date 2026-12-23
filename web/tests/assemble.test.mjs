@@ -88,7 +88,7 @@ describe("prompt assembly", () => {
     assert.match(
       out.text,
       new RegExp(
-        `- Prompts base: https://raw\\.githubusercontent\\.com/.+/${manifest.headSha}/prompts`,
+        `- Prompts base: \`https://raw\\.githubusercontent\\.com/.+/${manifest.headSha}/prompts\``,
       ),
     );
     assert.match(out.text, /adapters\/claude-code\.md/);

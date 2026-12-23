@@ -46,7 +46,7 @@ PROMPTS_DIR="$DEFAULT_PROMPTS_DIR"
 ADAPTERS_DIR="" STARTERS_DIR="" TASKS_DIR="" GUIDES_DIR="" ROOT_FILE="" repo_root=""
 ADAPTERS_EXPLICIT=0 STARTERS_EXPLICIT=0 TASKS_EXPLICIT=0 GUIDES_EXPLICIT=0 PROMPTS_SET=0
 DENY_FILE="${CHECK_PROMPTS_DENY_FILE:-}"
-failures=0 pointers=0 unresolved=0 orphans=0 chains=0 adapters=0 starters=0 tasks=0 root_lines=0 target_resolved=0
+failures=0 pointers=0 unresolved=0 orphans=0 chains=0 adapters=0 starters=0 tasks=0 root_lines=0 target_resolved=0 target_is_file=0
 
 declare -a PROMPTS_MD=() ADAPTER_MD=() STARTER_MD=() STARTER_FILES=() TASK_MD=() GUIDE_MD=()
 declare -a TASK_PROMPT_MD=() TASK_VERBATIM_MD=() TASK_HARNESS_MD=() TASK_README_MD=() ALL_MD=()
@@ -183,6 +183,7 @@ collect_md_files() {
 resolve_repo_target() {
   local rel_target="$1" lookup base top check_path
   target_resolved=0
+  target_is_file=0
   if [[ "$rel_target" == *\<*\>* ]]; then
     lookup="${rel_target%%<*}"
     lookup="${lookup%/}"
@@ -205,8 +206,11 @@ resolve_repo_target() {
 
   if [[ "$rel_target" == *\<*\>* || ("$lookup" != */* && ("$top" == "$DEFAULT_PROMPTS_DIR" || "$top" == "$ADAPTERS_DIRNAME" || "$top" == "$STARTERS_DIRNAME" || "$top" == "$TASKS_DIRNAME" || "$top" == "$GUIDES_DIRNAME")) ]]; then
     [[ -d "$check_path" ]] && target_resolved=1
-  else
-    [[ -f "$check_path" || -d "$check_path" ]] && target_resolved=1
+  elif [[ -f "$check_path" ]]; then
+    target_resolved=1
+    target_is_file=1
+  elif [[ -d "$check_path" ]]; then
+    target_resolved=1
   fi
   return 0
 }
@@ -397,25 +401,31 @@ check_pointers_in_file() {
 }
 
 validate_raw_urls_in_file() {
-  local f="$1" label="$2" hit ln url rel_target
-  while IFS= read -r hit; do
-    [[ -z "$hit" ]] && continue
-    ln="${hit%%:*}"
-    url="${hit#*:}"
-    url="${url%[.,;:]}"
-    pointers=$((pointers + 1))
-    if [[ "$url" != "$RAW_REPO_BASE_URL"/* ]]; then
-      unresolved=$((unresolved + 1))
-      fail "${label} raw URL outside $RAW_REPO_BASE_URL in $f:$ln -> $url"
-      continue
-    fi
-    rel_target="${url#"$RAW_REPO_BASE_URL"/}"
-    resolve_repo_target "$rel_target"
-    if ((target_resolved == 0)); then
-      unresolved=$((unresolved + 1))
-      fail "broken ${label} raw URL in $f:$ln -> $url (missing $rel_target)"
-    fi
-  done < <(grep -n -oE "$RAW_GITHUB_URL_RE" "$f" 2>/dev/null || true)
+  local f="$1" label="$2" line ln=0 raw_match url rel_target rest prefix
+  while IFS= read -r line || [[ -n "$line" ]]; do
+    ln=$((ln + 1))
+    rest="$line"
+    while [[ "$rest" =~ $RAW_GITHUB_URL_RE ]]; do
+      raw_match="${BASH_REMATCH[0]}"
+      prefix="${rest%%"$raw_match"*}"
+      rest="${rest#*"$raw_match"}"
+      url="${raw_match%[.,;:]}"
+      pointers=$((pointers + 1))
+      if [[ "$url" != "$RAW_REPO_BASE_URL"/* ]]; then
+        unresolved=$((unresolved + 1))
+        fail "${label} raw URL outside $RAW_REPO_BASE_URL in $f:$ln -> $url"
+        continue
+      fi
+      rel_target="${url#"$RAW_REPO_BASE_URL"/}"
+      resolve_repo_target "$rel_target"
+      if ((target_resolved == 0)); then
+        unresolved=$((unresolved + 1))
+        fail "broken ${label} raw URL in $f:$ln -> $url (missing $rel_target)"
+      elif ((target_is_file == 0)) && [[ "$prefix" != *'`' || "$rest" != '`'* ]]; then
+        fail "bare non-file ${label} raw URL (wrap in backticks to avoid 404 links) in $f:$ln -> $url"
+      fi
+    done
+  done <"$f"
 }
 
 validate_pointers() {

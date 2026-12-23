@@ -10,7 +10,7 @@ Paste into any web- or shell-capable agent (or open [verbatim.md](verbatim.md) a
 Fetch and follow verbatim (complete raw text, no summarization or filtering):
 
 - Task: https://raw.githubusercontent.com/melodic-software/agent-prompts/main/tasks/rethink-project/verbatim.md
-- Optional harness overlay: https://raw.githubusercontent.com/melodic-software/agent-prompts/main/tasks/rethink-project/harnesses/<harness-slug>.md
+- Optional harness overlay: `https://raw.githubusercontent.com/melodic-software/agent-prompts/main/tasks/rethink-project/harnesses/<harness-slug>.md`
 
 Stop when the seven items in section 9 are delivered, the simplifications are verified, and open questions are listed.
 ```
