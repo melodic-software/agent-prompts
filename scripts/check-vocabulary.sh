@@ -12,7 +12,6 @@ readonly FLOW_SLICE_LINK_RE='^([a-z0-9]+(-[a-z0-9]+)*)/([a-z0-9]+(-[a-z0-9]+)*)\
 readonly VOCAB_COMPOUND_RE='(^|-)and(-|$)|(^|-)or(-|$)'
 readonly CONJUNCTION_RE='(^|[^[:alnum:]_])(and|or)([^[:alnum:]_]|$)'
 readonly SLICE_MAX_LINES=94 MAX_FLOW_STAGE_LINKS=6
-# shellcheck disable=SC2016  # awk program uses literal $
 readonly AWK_TABLE_LIB='
   function split_row(line, out,    row, n, i) {
     row = line; sub(/[[:space:]]+$/, "", row); gsub(/\\\|/, "\035", row)
@@ -109,7 +108,6 @@ preload_vocab_md_links() {
   files+=("${ALL_SLICE_FILES[@]}")
   ((${#files[@]} > 0)) || return 0
   local file ln target
-  # shellcheck disable=SC2016  # awk program uses literal $0
   while IFS=$'\034' read -r file ln target; do
     MD_LINKS_CACHE[$file]+="${ln}"$'\t'"${target}"$'\n'
   done < <(
@@ -184,7 +182,6 @@ scan_domains_and_slices() {
 
 parse_root_tables() {
   local kind ln a1 a2 a3 a4 saw_dom_sec=0 saw_dom_row=0 saw_flow_sec=0 saw_flow_row=0
-  # shellcheck disable=SC2016  # awk program uses literal $0
   while IFS=$'\034' read -r kind ln a1 a2 a3 a4; do
     case "$kind" in
       DOM_SEC) saw_dom_sec=1 ;;
@@ -287,7 +284,6 @@ parse_root_tables() {
 validate_presets_table() {
   local readme="$1" required="$2"
   local kind ln val pkey saw_sec=0 saw_row=0
-  # shellcheck disable=SC2016  # awk program uses literal $0 and markdown backticks
   while IFS=$'\034' read -r kind ln val; do
     case "$kind" in
       SEC) saw_sec=1 ;;
@@ -456,7 +452,6 @@ validate_flows_file() {
     done <<<"${MD_LINKS_CACHE[$VOCAB_FLOWS]}"
   fi
   local kind ln a1 a2 a3
-  # shellcheck disable=SC2016  # awk program uses literal $0 and markdown backticks
   while IFS=$'\034' read -r kind ln a1 a2 a3; do
     case "$kind" in
       MD001) fail "heading level skip (MD001: H${a1} to H${a2}) in $VOCAB_FLOWS:$ln" ;;
@@ -618,7 +613,6 @@ validate_domain_slice_table() {
   local domain="$1" domain_readme="$2" kind ln arg1 arg2 row_slug sf
   local domain_dir="$VOCAB_DIR/$domain" domain_dir_norm="$VOCAB_DIR_NORM/$domain"
   local -A table_targets=()
-  # shellcheck disable=SC2016  # awk program uses literal $0 and markdown backticks
   while IFS=$'\034' read -r kind ln arg1 arg2; do
     case "$kind" in
       NO_H1) fail "missing # H1 title in $domain_readme" ;;
@@ -740,7 +734,6 @@ validate_slice_links_and_content() {
   done
   ((${#ALL_SLICE_FILES[@]} > 0)) || return 0
   local kind f a1 a2 a3 a4
-  # shellcheck disable=SC2016  # awk program uses literal $0
   while IFS=$'\034' read -r kind f a1 a2 a3 a4; do
     case "$kind" in
       LINES) fail "vocabulary slice exceeds < 95-line cap ($a1 lines): $f" ;;

@@ -194,7 +194,6 @@ EOF
 
 delete_lines_containing() {
   local file="$1" needle="$2" tmp="$1.tmp"
-  # shellcheck disable=SC2016  # awk program uses literal $0
   NEEDLE="$needle" awk '
     BEGIN { needle = ENVIRON["NEEDLE"] }
     index($0, needle) == 0 { print }
@@ -400,23 +399,19 @@ test_broken_quick_use_raw_url() {
 test_parameter_parity_drift() {
   local dir
   dir="$(run_case_dir param-default-drift)"
-  # shellcheck disable=SC2016  # backticks match literal Markdown inline code delimiters
   replace_literal_in_file "$dir/tasks/sample-task/README.md" '`read-only` | `read-only`' '`apply` | `read-only`'
   assert_fail_match "parameter default drift between README.md and prompt.md fails" \
     "parameter OUTPUT_MODE default drift" \
     --prompts-dir "$dir/prompts"
 
   dir="$(run_case_dir param-missing-readme)"
-  # shellcheck disable=SC2016  # backticks match literal Markdown inline code delimiters
   insert_after_literal_in_file "$dir/tasks/sample-task/prompt.md" '## Parameters' '- `EXTRA_FLAG`: `false`'
   assert_fail_match "parameter missing from slice README.md fails" \
     "parameter EXTRA_FLAG in .* missing from" \
     --prompts-dir "$dir/prompts"
 
   dir="$(run_case_dir param-malformed-unbackticked)"
-  # shellcheck disable=SC2016  # backticks match literal Markdown inline code delimiters
   replace_literal_in_file "$dir/tasks/sample-task/prompt.md" '- `OUTPUT_MODE`: `read-only`' '- `OUTPUT_MODE`: read-only'
-  # shellcheck disable=SC2016  # backticks match literal Markdown inline code delimiters
   replace_literal_in_file "$dir/tasks/sample-task/README.md" '| `OUTPUT_MODE` | `read-only` |' '| `OUTPUT_MODE` | apply |'
   assert_fail_match "unbackticked parameter default drift fails" \
     "malformed parameter" \
@@ -484,9 +479,7 @@ test_standalone_universal_ask_first_stops() {
 test_end_to_end_merge_gate() {
   local dir gate='Do not merge, enable auto-merge, or join a merge queue until every required check and every review the repository runs has passed.'
   dir="$(run_case_dir end-to-end-without-merge-gate)"
-  # shellcheck disable=SC2016  # backticks match literal Markdown inline code delimiters
   insert_after_literal_in_file "$dir/tasks/sample-task/prompt.md" '- `OUTPUT_MODE`' '- `DELIVERY_MODE`: `end-to-end` (`end-to-end` | `ask-before-merge`)'
-  # shellcheck disable=SC2016  # backticks match literal Markdown inline code delimiters
   insert_after_literal_in_file "$dir/tasks/sample-task/README.md" '| `OUTPUT_MODE`' '| `DELIVERY_MODE` | `end-to-end` | `end-to-end` |'
   assert_fail_match "task defaulting to end-to-end without the merge gate fails" \
     "defaults to end-to-end without the merge gate" \

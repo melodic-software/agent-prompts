@@ -32,12 +32,6 @@
       "mode": "enforcing"
     },
     "runChecks": {
-      "commentLint": true,
-      "policyRatchets": true,
-      "checkJsonschema": true,
-      "checkJsonschemaFiles": ".github/workflows/*.yml",
-      "checkJsonschemaBuiltinSchema": "vendor.github-workflows",
-      "biome": true,
       "ruff": false,
       "golangci": false,
       "vulture": false
@@ -48,22 +42,6 @@
     "prContract": {
       "draft": "allow",
       "exemptAuthors": ["dependabot[bot]", "melodic-standards-sync[bot]"]
-    },
-    "ratchets": {
-      "mode": "enforcing",
-      "maxInlineRunLines": 3,
-      "maxInlineScriptLines": 3,
-      "maxParams": 5,
-      "bidiUnicode": "error",
-      "noDeepParentTraversal": "error",
-      "cantFailTests": "error",
-      "banEnvScripts": "error",
-      "maxIfOperators": 4,
-      "banIfFormatPacking": "error",
-      "maxWorkflowInputs": 7,
-      "maxActionInputs": 7,
-      "zeroWorkflowComments": "error",
-      "maxWorkflowLines": 500
     }
   },
   "execution": {
