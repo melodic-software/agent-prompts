@@ -617,6 +617,27 @@ test_codex_and_gemini_adapter_isolation() {
     --prompts-dir "$dir/prompts"
 }
 
+test_cursor_adapter_isolation() {
+  local dir
+  dir="$(run_case_dir cursor-baseline)"
+  printf '\n- [cursor.md](cursor.md)\n' >>"$dir/adapters/README.md"
+  printf '# Cursor Adapter\n\nVerify Cursor docs at [Grok Build Docs](https://docs.grok.com/build).\n' >"$dir/adapters/cursor.md"
+  assert_pass "cursor adapter referencing Grok Build passes" \
+    --prompts-dir "$dir/prompts"
+
+  dir="$(run_case_dir grok-vendor-leak)"
+  printf '\nRun grok here.\n' >>"$dir/tasks/sample-task/prompt.md"
+  assert_fail_match "grok leak in prompt.md fails" \
+    "vendor or tool reference in core file" \
+    --prompts-dir "$dir/prompts"
+
+  dir="$(run_case_dir claude-mentions-grok)"
+  printf '\nDo not mention grok here.\n' >>"$dir/adapters/claude-code.md"
+  assert_fail_match "claude-code adapter mentioning grok fails" \
+    "cross-vendor reference in adapter" \
+    --prompts-dir "$dir/prompts"
+}
+
 add_vocabulary_fixture() {
   local dir="$1"
   mkdir -p "$dir/prompts/vocabulary/design"
@@ -846,6 +867,7 @@ main() {
   test_static_model_tokens
   test_antigravity_gemini_mutual_isolation
   test_codex_and_gemini_adapter_isolation
+  test_cursor_adapter_isolation
   test_cross_vendor_bleed_in_harness
   test_unregistered_harness_slug
   test_uncataloged_slice
