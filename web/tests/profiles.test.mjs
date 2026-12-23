@@ -12,7 +12,11 @@ import {
 } from "../src/domain/effectiveSettings.ts";
 import { createDefaultUniversalProfile } from "../src/domain/sources.ts";
 import { readBackupJsonFile } from "../src/state/backup.ts";
-import { loadPersistedState, savePersistedState } from "../src/state/storage.ts";
+import {
+  createOptInOrgProfile,
+  loadPersistedState,
+  savePersistedState,
+} from "../src/state/storage.ts";
 
 const testDir = path.dirname(fileURLToPath(import.meta.url));
 const manifest = JSON.parse(
@@ -134,7 +138,33 @@ describe("saved profiles", () => {
         assert.equal(restored.customProfiles[0].deliveryMode, "ask-before-merge");
       }
     });
+
+    test(`${label} pins the universal profile identity and drops empty presets`, async () => {
+      const kept = { id: "a", name: "A", summary: "", slugs: ["typography"], domainSlug: null };
+      const restored = await restore({
+        universalProfile: { id: "other", name: "Other", builtin: false, defaultScope: "src/" },
+        customVocabPresets: [kept, { ...kept, id: "b", slugs: [] }],
+      });
+      assert.deepEqual(restored.universalProfile, {
+        ...createDefaultUniversalProfile(),
+        defaultScope: "src/",
+      });
+      assert.deepEqual(restored.customVocabPresets, [{ ...kept, isCustom: true }]);
+    });
   }
+
+  test("the opt-in organization profile uses the default settings", () => {
+    const { builtin, ...defaults } = createDefaultUniversalProfile();
+    assert.equal(builtin, true);
+    assert.deepEqual(createOptInOrgProfile("https://example.com/o.md", " Org ", "- Rule"), {
+      ...defaults,
+      id: "deploy-org-opt-in",
+      name: "Org (opt-in)",
+      optInDeploy: true,
+      url: "https://example.com/o.md",
+      body: "- Rule",
+    });
+  });
 
   test("saving a scope does not save the delivery mode of the task", () => {
     const saved = buildSavedProfile(

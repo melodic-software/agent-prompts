@@ -8,11 +8,8 @@ import type {
   VocabDoc,
 } from "./types.ts";
 
-export function createDefaultUniversalProfile(): Profile {
+export function createProfileDefaults(): Omit<Profile, "id" | "name" | "builtin" | "optInDeploy"> {
   return {
-    id: "universal",
-    name: "Universal",
-    builtin: true,
     deliveryMode: "ask-before-merge",
     contextLoading: "progressive",
     defaultScope: "",
@@ -27,6 +24,10 @@ export function createDefaultUniversalProfile(): Profile {
     url: "",
     body: "",
   };
+}
+
+export function createDefaultUniversalProfile(): Profile {
+  return { id: "universal", name: "Universal", builtin: true, ...createProfileDefaults() };
 }
 
 export function createGeneralSessionItem(headSha: string): PromptItem {

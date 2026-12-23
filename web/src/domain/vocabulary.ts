@@ -1,3 +1,4 @@
+import { matchesSearchTerms, parseSearchTerms } from "./filter.ts";
 import type {
   VocabCopyMode,
   VocabDoc,
@@ -97,11 +98,15 @@ export function buildVocabDiagnosticPrompt(docs: readonly VocabDoc[]): string {
   return `${DIAGNOSTIC_PROMPT_LEAD}\n\n${buildVocabInlineSection(docs)}`;
 }
 
+export function isRepoVocab(doc: VocabDoc): boolean {
+  return !doc.isLocal && Boolean(doc.path);
+}
+
 export function buildVocabCompactUrls(docs: readonly VocabDoc[], baseUrl: string): string {
   if (docs.length === 0) return "";
   const cleanBase = baseUrl.replace(/\/+$/, "");
-  const repoDocs = docs.filter((doc) => !doc.isLocal && Boolean(doc.path));
-  const localDocs = docs.filter((doc) => doc.isLocal || !doc.path);
+  const repoDocs = docs.filter(isRepoVocab);
+  const localDocs = docs.filter((doc) => !isRepoVocab(doc));
   const parts: string[] = [];
 
   if (repoDocs.length > 0) {
@@ -127,11 +132,10 @@ function matchesVocabCluster(
 }
 
 function matchesVocabTerms(doc: VocabDoc, terms: readonly string[]): boolean {
-  if (terms.length === 0) return true;
-  const haystack = [doc.title, doc.slug, doc.cluster, doc.summary, ...doc.headings, doc.content]
-    .join(" ")
-    .toLowerCase();
-  return terms.every((word) => haystack.includes(word));
+  return matchesSearchTerms(
+    [doc.title, doc.slug, doc.cluster, doc.summary, ...doc.headings, doc.content],
+    terms,
+  );
 }
 
 export function filterVocabDocs(
@@ -141,7 +145,7 @@ export function filterVocabDocs(
   selectedIds: ReadonlySet<string>,
   onlyLocal = false,
 ): VocabDoc[] {
-  const terms = query.trim().toLowerCase().split(/\s+/).filter(Boolean);
+  const terms = parseSearchTerms(query);
   return docs.filter(
     (doc) =>
       matchesVocabCluster(doc, cluster, selectedIds, onlyLocal) && matchesVocabTerms(doc, terms),
@@ -174,6 +178,13 @@ export function resolveVocabDocs(
     }
   }
   return resolved;
+}
+
+export function resolveVocabSlugs(
+  allVocabs: readonly VocabDoc[],
+  slugs: readonly string[],
+): string[] {
+  return resolveVocabDocs(allVocabs, slugs).map((doc) => doc.slug);
 }
 
 export function resolveFlowStageSlugs(

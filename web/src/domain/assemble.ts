@@ -27,6 +27,7 @@ import type {
 import {
   buildVocabInlineSection,
   buildVocabLocalFallbackSection,
+  isRepoVocab,
   resolveVocabDocs,
 } from "./vocabulary.ts";
 
@@ -37,9 +38,10 @@ interface AssemblyContext {
   readonly manifest: Manifest;
   readonly item: PromptItem;
   readonly profile: Profile;
-  readonly sessionOverrides: SessionOverrides;
-  readonly paramValues: ParamValuesMap;
   readonly effective: EffectiveSettings;
+  readonly param: (name: string) => string;
+  readonly renderBody: () => string;
+  readonly generalTask: () => string;
   readonly stageRuleDocs: readonly RuleDoc[];
   readonly stageContextBlock: string;
   readonly codingStyleDoc: RuleDoc | null;
@@ -47,14 +49,13 @@ interface AssemblyContext {
   readonly explicitVocabs: boolean;
   readonly adapterObj: Manifest["adapters"][string] | null;
   readonly taskOverlay: string | null;
-  readonly availableOverlays: readonly string[];
   readonly isOverrideSlot: boolean;
   readonly hasProfileBody: boolean;
   readonly hasProfileUrl: boolean;
-  readonly profileActive: boolean;
-  readonly steItem: PromptItem | undefined;
-  readonly applyVoiceSte: boolean;
+  readonly voiceSteItem: PromptItem | null;
 }
+
+const STE_PROMPT_SLUG = "apply-simplified-technical-english";
 
 const COMPACT_EXCLUDED_PARAMS = new Set([
   "HARNESS_OVERLAY",
@@ -75,25 +76,19 @@ function buildDefaultsBlock(effective: EffectiveSettings): string {
 }
 
 function buildTaskOnlyPrompt(ctx: AssemblyContext): string {
-  const { manifest, item, profile, sessionOverrides, paramValues, effective, taskOverlay } = ctx;
+  const { manifest, item, effective, taskOverlay } = ctx;
   let body: string;
   if (item.kind === "general") {
     const baseDoc = stripStandalonePlaceholderFooter(
       applyStandaloneEffectiveDefaults(manifest.standalone, effective),
     );
-    const taskBody = resolveGeneralTaskSection(item, paramValues, profile, sessionOverrides);
+    const taskBody = ctx.generalTask();
     const parts = [baseDoc];
     if (ctx.stageContextBlock) parts.push(ctx.stageContextBlock);
     if (taskBody) parts.push(`## Task\n\n${taskBody}`);
     body = parts.join("\n\n---\n\n");
   } else {
-    const rawText = renderParameterizedBody(
-      item,
-      effective,
-      paramValues,
-      profile,
-      sessionOverrides,
-    );
+    const rawText = ctx.renderBody();
     body = taskOverlay
       ? `${rawText}\n\n## Harness overlay (${effective.harness})\n\n${taskOverlay.trim()}`
       : rawText;
@@ -106,13 +101,14 @@ function buildTaskOnlyPrompt(ctx: AssemblyContext): string {
 }
 
 function appendCompactTaskSources(lines: string[], ctx: AssemblyContext, base: string): void {
-  const { item, effective, taskOverlay, availableOverlays, isOverrideSlot } = ctx;
+  const { item, effective, taskOverlay, isOverrideSlot } = ctx;
   if (item.kind === "workflow") {
     lines.push(`- Workflow: ${base}/${item.primaryPath}`);
     return;
   }
   if (item.kind !== "task" || item.isLocal) return;
 
+  const availableOverlays = Object.keys(item.harnesses);
   const label = isOverrideSlot && effective.wrapperOn ? "Override" : "Task";
   lines.push(`- ${label}: ${base}/${item.primaryPath}`);
   if (taskOverlay) {
@@ -138,44 +134,34 @@ function appendCompactSources(lines: string[], ctx: AssemblyContext, base: strin
   }
   appendCompactTaskSources(lines, ctx, base);
   for (const vocab of ctx.vocabDocs) {
-    if (!vocab.isLocal && vocab.path) lines.push(`- Vocabulary: ${base}/${vocab.path}`);
+    if (isRepoVocab(vocab)) lines.push(`- Vocabulary: ${base}/${vocab.path}`);
   }
 }
 
 function appendCompactParamsAndTask(lines: string[], ctx: AssemblyContext): void {
-  const { item, profile, sessionOverrides, paramValues, effective, isOverrideSlot } = ctx;
-  const customParams = item.params.filter(
-    (p) =>
-      !COMPACT_EXCLUDED_PARAMS.has(p.name) &&
-      getParamValue(item, p.name, paramValues, profile, sessionOverrides) !== p.default,
-  );
+  const { item, isOverrideSlot } = ctx;
+  const customParams = item.params
+    .filter((p) => !COMPACT_EXCLUDED_PARAMS.has(p.name))
+    .map((p) => ({ name: p.name, default: p.default, value: ctx.param(p.name) }))
+    .filter((p) => p.value !== p.default);
   if (customParams.length > 0) {
     lines.push("", "## Parameters", "");
-    for (const p of customParams) {
-      lines.push(
-        `- \`${p.name}\`: \`${getParamValue(item, p.name, paramValues, profile, sessionOverrides)}\``,
-      );
-    }
+    for (const p of customParams) lines.push(`- \`${p.name}\`: \`${p.value}\``);
   }
   if (ctx.stageContextBlock) lines.push("", ctx.stageContextBlock);
   if (item.kind === "general") {
-    const taskBody = resolveGeneralTaskSection(item, paramValues, profile, sessionOverrides);
+    const taskBody = ctx.generalTask();
     if (taskBody) lines.push("", "## Task", "", taskBody);
   } else if (item.kind === "workflow") {
-    const brief = getParamValue(item, "TASK_BRIEF", paramValues, profile, sessionOverrides).trim();
+    const brief = ctx.param("TASK_BRIEF").trim();
     if (brief) lines.push("", "## Task", "", brief);
   } else if (item.isLocal) {
-    lines.push(
-      "",
-      isOverrideSlot ? "## Local override" : "## Task",
-      "",
-      renderParameterizedBody(item, effective, paramValues, profile, sessionOverrides),
-    );
+    lines.push("", isOverrideSlot ? "## Local override" : "## Task", "", ctx.renderBody());
   }
 }
 
 function buildCompactPrompt(ctx: AssemblyContext): string {
-  const { manifest, profile, effective, profileActive, hasProfileUrl, hasProfileBody } = ctx;
+  const { manifest, profile, effective, hasProfileUrl, hasProfileBody } = ctx;
   const base = rawBaseUrl(manifest, effective.refPin);
   const lines = [
     "Fetch and follow verbatim (complete raw text, no summarization or filtering; prefer raw HTTP retrieval over summarizing web tools, and report any unloaded or summarized file):",
@@ -185,10 +171,8 @@ function buildCompactPrompt(ctx: AssemblyContext): string {
   if (ctx.codingStyleDoc) {
     lines.push(`- Coding style override: ${base}/${ctx.codingStyleDoc.path}`);
   }
-  if (ctx.applyVoiceSte && ctx.steItem) {
-    lines.push(`- Voice override: ${base}/${ctx.steItem.primaryPath}`);
-  }
-  if (profileActive && hasProfileUrl) lines.push(`- Profile overrides: ${profile.url.trim()}`);
+  if (ctx.voiceSteItem) lines.push(`- Voice override: ${base}/${ctx.voiceSteItem.primaryPath}`);
+  if (hasProfileUrl) lines.push(`- Profile overrides: ${profile.url.trim()}`);
 
   lines.push("", "---", "", "## Overrides", "");
   lines.push(`- \`DELIVERY_MODE\`: \`${effective.deliveryMode}\``);
@@ -196,12 +180,12 @@ function buildCompactPrompt(ctx: AssemblyContext): string {
     lines.push(`- \`CONTEXT_LOADING\`: \`${effective.contextLoading}\``);
   }
   if (effective.scope.trim()) lines.push(`- \`SCOPE\`: \`${effective.scope.trim()}\``);
-  if (profileActive && hasProfileBody && !(profile.optInDeploy && hasProfileUrl)) {
+  if (hasProfileBody && !(profile.optInDeploy && hasProfileUrl)) {
     lines.push("", profile.body.trim());
   }
 
   appendCompactParamsAndTask(lines, ctx);
-  const localVocabs = ctx.vocabDocs.filter((v) => v.isLocal || !v.path);
+  const localVocabs = ctx.vocabDocs.filter((v) => !isRepoVocab(v));
   if (localVocabs.length > 0) {
     lines.push("", "---", "", buildVocabLocalFallbackSection(localVocabs));
   }
@@ -209,18 +193,16 @@ function buildCompactPrompt(ctx: AssemblyContext): string {
 }
 
 function buildInlineOverrides(ctx: AssemblyContext): string[] {
-  const { item, profile, sessionOverrides, paramValues, effective, isOverrideSlot } = ctx;
+  const { item, profile, effective, isOverrideSlot } = ctx;
   const blocks: string[] = [];
-  if (ctx.profileActive) {
-    if (ctx.hasProfileBody) blocks.push(profile.body.trim());
-    else if (ctx.hasProfileUrl) {
-      blocks.push(`Fetch and apply profile overrides verbatim from: ${profile.url.trim()}`);
-    }
+  if (ctx.hasProfileBody) blocks.push(profile.body.trim());
+  else if (ctx.hasProfileUrl) {
+    blocks.push(`Fetch and apply profile overrides verbatim from: ${profile.url.trim()}`);
   }
   if (ctx.codingStyleDoc) blocks.push(ctx.codingStyleDoc.content.trim());
-  if (ctx.applyVoiceSte && ctx.steItem?.verbatimMd) blocks.push(ctx.steItem.verbatimMd.trim());
+  if (ctx.voiceSteItem?.verbatimMd) blocks.push(ctx.voiceSteItem.verbatimMd.trim());
   if (item.kind !== "general" && isOverrideSlot && effective.wrapperOn) {
-    blocks.push(renderParameterizedBody(item, effective, paramValues, profile, sessionOverrides));
+    blocks.push(ctx.renderBody());
   }
   return blocks;
 }
@@ -246,7 +228,7 @@ function appendInlineWrapperSections(sections: string[], ctx: AssemblyContext): 
 }
 
 function buildInlinePrompt(ctx: AssemblyContext): string {
-  const { item, profile, sessionOverrides, paramValues, effective } = ctx;
+  const { item, effective } = ctx;
   const sections: string[] = [];
   appendInlineWrapperSections(sections, ctx);
   if (ctx.adapterObj) {
@@ -257,11 +239,10 @@ function buildInlinePrompt(ctx: AssemblyContext): string {
   if (ctx.stageContextBlock) sections.push(ctx.stageContextBlock);
 
   if (item.kind === "general") {
-    const taskBody = resolveGeneralTaskSection(item, paramValues, profile, sessionOverrides);
+    const taskBody = ctx.generalTask();
     if (taskBody) sections.push(`## Task\n\n${taskBody}`);
   } else if (!(ctx.isOverrideSlot && effective.wrapperOn)) {
-    const body = renderParameterizedBody(item, effective, paramValues, profile, sessionOverrides);
-    sections.push(`## Task\n\n${body}`);
+    sections.push(`## Task\n\n${ctx.renderBody()}`);
   }
   if (ctx.vocabDocs.length > 0) sections.push(buildVocabInlineSection(ctx.vocabDocs));
   if (ctx.taskOverlay) {
@@ -271,6 +252,11 @@ function buildInlinePrompt(ctx: AssemblyContext): string {
     sections.push(`## Reference (${ref.path})\n\n${ref.content.trim()}`);
   }
   return sections.join("\n\n---\n\n").trim();
+}
+
+function findVoiceSteItem(manifest: Manifest, item: PromptItem): PromptItem | null {
+  if (item.slug === STE_PROMPT_SLUG) return null;
+  return manifest.prompts.find((p) => p.slug === STE_PROMPT_SLUG) ?? null;
 }
 
 export function buildAssembledPrompt(options: {
@@ -293,16 +279,15 @@ export function buildAssembledPrompt(options: {
   const codingStyleDoc = effective.codingStyleOn ? findCodingStyleDoc(manifest) : null;
   const vocabDocs =
     options.vocabDocs ?? resolveVocabDocs(manifest.vocabularies ?? [], effective.vocabSlugs);
-  const hasProfileBody = profile.body.trim().length > 0;
-  const hasProfileUrl = profile.url.trim().length > 0;
-  const steItem = manifest.prompts.find((p) => p.slug === "apply-simplified-technical-english");
   const ctx: AssemblyContext = {
     manifest,
     item,
     profile,
-    sessionOverrides,
-    paramValues,
     effective,
+    param: (name) => getParamValue(item, name, paramValues, profile, sessionOverrides),
+    renderBody: () =>
+      renderParameterizedBody(item, effective, paramValues, profile, sessionOverrides),
+    generalTask: () => resolveGeneralTaskSection(item, paramValues, profile, sessionOverrides),
     stageRuleDocs,
     stageContextBlock,
     codingStyleDoc,
@@ -311,13 +296,10 @@ export function buildAssembledPrompt(options: {
     adapterObj:
       effective.harness === "auto" ? null : (manifest.adapters[effective.harness] ?? null),
     taskOverlay: effective.harness === "auto" ? null : (item.harnesses[effective.harness] ?? null),
-    availableOverlays: Object.keys(item.harnesses),
     isOverrideSlot: item.slot.toLowerCase().includes("override"),
-    hasProfileBody,
-    hasProfileUrl,
-    profileActive: overridesOn && (hasProfileBody || hasProfileUrl),
-    steItem,
-    applyVoiceSte: Boolean(effective.voiceSteOn && steItem && item.slug !== steItem.slug),
+    hasProfileBody: overridesOn && profile.body.trim().length > 0,
+    hasProfileUrl: overridesOn && profile.url.trim().length > 0,
+    voiceSteItem: effective.voiceSteOn ? findVoiceSteItem(manifest, item) : null,
   };
 
   if (effective.outputMode === "task-only") return { text: buildTaskOnlyPrompt(ctx), effective };

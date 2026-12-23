@@ -181,7 +181,6 @@ interface GuideDoc {
 export interface DocLinkTarget {
   readonly tab: ActiveTab;
   readonly id: string;
-  readonly path: string;
 }
 
 export interface Manifest {

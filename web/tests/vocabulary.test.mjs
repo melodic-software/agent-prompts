@@ -257,6 +257,23 @@ describe("vocabulary domain helpers", () => {
     assert.ok(adj.some((d) => d.slug === "graphics"));
   });
 
+  test("getRelatedVocabs lists declared links first, then links from other docs", () => {
+    const [a, b, c, d] = manifest.vocabularies
+      .slice(0, 4)
+      .map((doc) => ({ ...doc, domainSlug: "x", related: [] }));
+    const docs = [
+      { ...b, related: [a.slug] },
+      { ...a, related: [d.slug, "missing", c.slug, d.slug] },
+      { ...c, related: [a.slug] },
+      d,
+    ];
+    const { sameDomain } = getRelatedVocabs(a.slug, docs, buildRelatedGraph(docs));
+    assert.deepEqual(
+      sameDomain.map((doc) => doc.slug),
+      [d.slug, c.slug, b.slug],
+    );
+  });
+
   test("filterAndSortVocabDocs enforces Macro->Micro tier ordering, domain/scope/selected filters, and sort modes", () => {
     const domainOrder = new Map(manifest.vocabDomains.map((d, idx) => [d.slug, idx]));
     const gamesTiered = filterAndSortVocabDocs({

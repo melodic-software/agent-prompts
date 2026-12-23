@@ -11,8 +11,8 @@ import type {
   VocabSortMode,
   VocabViewMode,
 } from "../domain/types.ts";
-import { migrateVocabSlugs, resolveVocabDocs } from "../domain/vocabulary.ts";
-import { buildLocalVocabDoc } from "./backup.ts";
+import { migrateVocabSlugs, resolveVocabDocs, resolveVocabSlugs } from "../domain/vocabulary.ts";
+import { buildLocalVocabDoc, makeLocalId } from "./backup.ts";
 
 export interface LocalVocabPayload {
   readonly existingSlug: string | null;
@@ -20,6 +20,16 @@ export interface LocalVocabPayload {
   readonly cluster: string;
   readonly summary: string;
   readonly body: string;
+}
+
+function retainValidPresets(
+  presets: readonly VocabPreset[],
+  vocabs: readonly VocabDoc[],
+): VocabPreset[] {
+  const validSlugs = new Set(vocabs.map((v) => v.slug));
+  return presets
+    .map((preset) => ({ ...preset, slugs: migrateVocabSlugs(preset.slugs, validSlugs) }))
+    .filter((preset) => preset.slugs.length > 0);
 }
 
 export function useVocabularyState(options: {
@@ -54,15 +64,9 @@ export function useVocabularyState(options: {
   const [vocabOnlySelected, setVocabOnlySelectedRaw] = useState(false);
   const [vocabCopyMode, setVocabCopyMode] = useState<VocabCopyMode>("terms");
   const [localVocabs, setLocalVocabs] = useState<readonly VocabDoc[]>(initialLocalVocabs);
-  const [customVocabPresets, setCustomVocabPresets] = useState<readonly VocabPreset[]>(() => {
-    const validSlugs = new Set([
-      ...manifest.vocabularies.map((v) => v.slug),
-      ...initialLocalVocabs.map((v) => v.slug),
-    ]);
-    return initialCustomPresets
-      .map((preset) => ({ ...preset, slugs: migrateVocabSlugs(preset.slugs, validSlugs) }))
-      .filter((preset) => preset.slugs.length > 0);
-  });
+  const [customVocabPresets, setCustomVocabPresets] = useState<readonly VocabPreset[]>(() =>
+    retainValidPresets(initialCustomPresets, [...manifest.vocabularies, ...initialLocalVocabs]),
+  );
 
   const allVocabs = useMemo<readonly VocabDoc[]>(
     () => [...manifest.vocabularies, ...localVocabs],
@@ -141,7 +145,7 @@ export function useVocabularyState(options: {
     setPresetType("all");
   }, []);
 
-  const drillIntoDomain = useCallback((slug: string, subGroup = "all") => {
+  const drillIntoDomain = useCallback((slug: string | null, subGroup = "all") => {
     setVocabModeRaw("domains");
     setActiveDomainSlug(slug);
     setActiveSubGroupRaw(subGroup);
@@ -158,8 +162,7 @@ export function useVocabularyState(options: {
       if (id === "__flows__") {
         setVocabModeRaw("flows");
         setActiveDomainSlug(null);
-        setInspectingVocabIdRaw(null);
-        setInspectContext(null);
+        setInspectingVocabId(null);
         if (hash && manifest.vocabFlows.some((f) => f.id === hash)) {
           setActiveFlowIdRaw(hash);
           setActiveFlowModifiers(new Set());
@@ -167,34 +170,16 @@ export function useVocabularyState(options: {
         return;
       }
       if (id === "__index__") {
-        setVocabModeRaw("domains");
-        setActiveDomainSlug(null);
-        setActiveSubGroupRaw("all");
-        setVocabScopeRaw("all");
-        setVocabSearchRaw("");
-        setVocabOnlySelectedRaw(false);
-        setVocabPage(1);
-        setInspectingVocabIdRaw(null);
-        setInspectContext(null);
+        drillIntoDomain(null);
         return;
       }
       if (id.startsWith("domain:")) {
-        const domainSlug = id.slice("domain:".length);
-        setVocabModeRaw("domains");
-        setActiveDomainSlug(domainSlug);
-        setActiveSubGroupRaw("all");
-        setVocabScopeRaw("all");
-        setVocabSearchRaw("");
-        setVocabOnlySelectedRaw(false);
-        setVocabPage(1);
-        setInspectingVocabIdRaw(null);
-        setInspectContext(null);
+        drillIntoDomain(id.slice("domain:".length));
         return;
       }
-      setInspectingVocabIdRaw(id);
-      setInspectContext(null);
+      setInspectingVocabId(id, null);
     },
-    [manifest.vocabFlows],
+    [manifest.vocabFlows, drillIntoDomain, setInspectingVocabId],
   );
 
   function setVocabSearch(value: string) {
@@ -240,26 +225,27 @@ export function useVocabularyState(options: {
   }
 
   function applyPreset(slugs: readonly string[], presetName?: string) {
-    const valid = resolveVocabDocs(allVocabs, slugs).map((doc) => doc.slug);
+    const valid = resolveVocabSlugs(allVocabs, slugs);
     setSelectedVocabIds(valid);
     if (presetName) showToast(`Selected "${presetName}" (${valid.length} slices)`);
   }
 
+  function addToSelection(slugs: readonly string[]) {
+    setSelectedVocabIds((prev) => Array.from(new Set([...prev, ...slugs])));
+  }
+
   function addPresetToSelection(slugs: readonly string[], presetName?: string) {
-    const valid = resolveVocabDocs(allVocabs, slugs).map((doc) => doc.slug);
-    setSelectedVocabIds((prev) => {
-      const merged = new Set([...prev, ...valid]);
-      return Array.from(merged);
-    });
+    const valid = resolveVocabSlugs(allVocabs, slugs);
+    addToSelection(valid);
     if (presetName) showToast(`Added "${presetName}" (${valid.length} slices) to selection`);
     else showToast(`Added ${valid.length} slices to selection`);
   }
 
   function applyImportedSlugs(slugs: readonly string[], additive = false) {
-    const valid = resolveVocabDocs(allVocabs, slugs).map((doc) => doc.slug);
+    const valid = resolveVocabSlugs(allVocabs, slugs);
     if (valid.length === 0) return;
     if (additive) {
-      setSelectedVocabIds((prev) => Array.from(new Set([...prev, ...valid])));
+      addToSelection(valid);
       showToast(`Added ${valid.length} imported slice${valid.length === 1 ? "" : "s"}`);
     } else {
       setSelectedVocabIds(valid);
@@ -275,8 +261,7 @@ export function useVocabularyState(options: {
     } else {
       setLocalVocabs((prev) => prev.map((item) => (item.slug === doc.slug ? doc : item)));
     }
-    setInspectingVocabIdRaw(doc.slug);
-    setInspectContext(null);
+    setInspectingVocabId(doc.slug, null);
     showToast(`Saved local vocabulary "${doc.title}"`);
   }
 
@@ -297,22 +282,17 @@ export function useVocabularyState(options: {
     );
     onDeleteVocabSlug?.(slug);
     if (inspectingVocabId === slug) {
-      setInspectingVocabIdRaw(null);
-      setInspectContext(null);
+      setInspectingVocabId(null);
     }
     showToast("Local vocabulary deleted");
   }
 
   function saveCustomPreset(name: string, slugs: readonly string[]) {
     const cleanName = name.trim();
-    const validSlugs = resolveVocabDocs(allVocabs, slugs).map((d) => d.slug);
+    const validSlugs = resolveVocabSlugs(allVocabs, slugs);
     if (!cleanName || validSlugs.length === 0) return;
-    const baseId = cleanName
-      .toLowerCase()
-      .replace(/[^a-z0-9]+/g, "-")
-      .replace(/(^-|-$)/g, "");
     const preset: VocabPreset = {
-      id: `custom-${baseId || "package"}-${Date.now() % 1000}`,
+      id: makeLocalId("custom", cleanName, "package"),
       name: cleanName,
       summary: `${validSlugs.length} saved domain slice${validSlugs.length === 1 ? "" : "s"}`,
       slugs: validSlugs,
@@ -335,14 +315,8 @@ export function useVocabularyState(options: {
     const mergedLocals = Array.isArray(nextLocalVocabs) ? nextLocalVocabs : localVocabs;
     if (Array.isArray(nextLocalVocabs)) setLocalVocabs(nextLocalVocabs);
     if (Array.isArray(nextCustomPresets)) {
-      const validSlugs = new Set([
-        ...manifest.vocabularies.map((v) => v.slug),
-        ...mergedLocals.map((v) => v.slug),
-      ]);
       setCustomVocabPresets(
-        nextCustomPresets
-          .map((preset) => ({ ...preset, slugs: migrateVocabSlugs(preset.slugs, validSlugs) }))
-          .filter((preset) => preset.slugs.length > 0),
+        retainValidPresets(nextCustomPresets, [...manifest.vocabularies, ...mergedLocals]),
       );
     }
   }

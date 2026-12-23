@@ -1,11 +1,10 @@
-import { createDefaultUniversalProfile } from "../domain/sources.ts";
 import type { BackupPayload, PromptItem, VocabDoc } from "../domain/types.ts";
 import { extractPreviewTerms, extractVocabMetadata } from "../domain/vocabulary.ts";
 import {
-  normalizeCustomPreset,
+  normalizeCustomPresets,
   normalizeCustomProfile,
   normalizeLocalVocab,
-  normalizeProfile,
+  normalizeUniversalProfile,
 } from "./storage.ts";
 
 export function exportBackupJson(payload: Omit<BackupPayload, "version">): void {
@@ -29,12 +28,7 @@ export function readBackupJsonFile(
     try {
       const parsed = JSON.parse(String(reader.result)) as Partial<BackupPayload>;
       const normalizedUniversal = parsed.universalProfile
-        ? {
-            ...normalizeProfile(parsed.universalProfile, createDefaultUniversalProfile()),
-            id: "universal",
-            name: "Universal",
-            builtin: true,
-          }
+        ? normalizeUniversalProfile(parsed.universalProfile)
         : undefined;
       const normalizedCustom = Array.isArray(parsed.customProfiles)
         ? parsed.customProfiles.map((p) => normalizeCustomProfile(p))
@@ -43,9 +37,7 @@ export function readBackupJsonFile(
         ? parsed.localVocabs.map((v) => normalizeLocalVocab(v))
         : undefined;
       const normalizedCustomPresets = Array.isArray(parsed.customVocabPresets)
-        ? parsed.customVocabPresets
-            .map((p) => normalizeCustomPreset(p))
-            .filter((p) => p.slugs.length > 0)
+        ? normalizeCustomPresets(parsed.customVocabPresets)
         : undefined;
       onSuccess({
         ...parsed,
@@ -59,6 +51,14 @@ export function readBackupJsonFile(
     }
   };
   reader.readAsText(file);
+}
+
+export function makeLocalId(prefix: string, title: string, fallback: string): string {
+  const baseSlug = title
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/(^-|-$)/g, "");
+  return `${prefix}-${baseSlug || fallback}-${Date.now() % 1000}`;
 }
 
 export function buildLocalPromptItem(payload: {
@@ -82,11 +82,7 @@ export function buildLocalPromptItem(payload: {
     presets: [] as readonly string[],
   }));
   const today = new Date().toISOString().slice(0, 10);
-  const baseSlug = payload.title
-    .toLowerCase()
-    .replace(/[^a-z0-9]+/g, "-")
-    .replace(/(^-|-$)/g, "");
-  const slug = payload.existingSlug ?? `local-${baseSlug || "prompt"}-${Date.now() % 1000}`;
+  const slug = payload.existingSlug ?? makeLocalId("local", payload.title, "prompt");
 
   return {
     isNew: payload.existingSlug === null,
@@ -124,11 +120,7 @@ export function buildLocalVocabDoc(payload: {
   readonly body: string;
 }): { readonly doc: VocabDoc; readonly isNew: boolean } {
   const today = new Date().toISOString().slice(0, 10);
-  const baseSlug = payload.title
-    .toLowerCase()
-    .replace(/[^a-z0-9]+/g, "-")
-    .replace(/(^-|-$)/g, "");
-  const slug = payload.existingSlug ?? `local-${baseSlug || "vocab"}-${Date.now() % 1000}`;
+  const slug = payload.existingSlug ?? makeLocalId("local", payload.title, "vocab");
   const trimmedBody = payload.body.trim();
   const content = /^#\s+/.test(trimmedBody) ? trimmedBody : `# ${payload.title}\n\n${trimmedBody}`;
   const meta = extractVocabMetadata(content);

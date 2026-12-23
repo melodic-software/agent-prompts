@@ -1,5 +1,15 @@
 import type { PromptItem, RuleDoc, SortMode } from "./types.ts";
 
+export function parseSearchTerms(query: string): string[] {
+  return query.trim().toLowerCase().split(/\s+/).filter(Boolean);
+}
+
+export function matchesSearchTerms(fields: readonly string[], terms: readonly string[]): boolean {
+  if (terms.length === 0) return true;
+  const haystack = fields.join(" ").toLowerCase();
+  return terms.every((word) => haystack.includes(word));
+}
+
 function comparePrompts(
   a: PromptItem,
   b: PromptItem,
@@ -29,29 +39,19 @@ export function filterAndSortPrompts(options: {
   readonly pinned: ReadonlySet<string>;
 }): PromptItem[] {
   const { prompts, search, category, sort, showDeprecated, pinned } = options;
-  const terms = search.trim().toLowerCase().split(/\s+/).filter(Boolean);
+  const terms = parseSearchTerms(search);
 
   const filtered = prompts.filter((p) => {
     if (!showDeprecated && p.status === "deprecated") return false;
     if (category === "Pinned" && !pinned.has(p.slug)) return false;
     if (category !== "All" && category !== "Pinned" && p.category !== category) return false;
-    if (terms.length > 0) {
-      const haystack = [
-        p.title,
-        p.slug,
-        p.summary,
-        p.category,
-        p.sourceLabel,
-        ...p.params.map((x) => x.name),
-      ]
-        .join(" ")
-        .toLowerCase();
-      if (!terms.every((word) => haystack.includes(word))) return false;
-    }
-    return true;
+    return matchesSearchTerms(
+      [p.title, p.slug, p.summary, p.category, p.sourceLabel, ...p.params.map((x) => x.name)],
+      terms,
+    );
   });
 
-  return [...filtered].sort((a, b) => comparePrompts(a, b, sort, pinned));
+  return filtered.sort((a, b) => comparePrompts(a, b, sort, pinned));
 }
 
 export function getCategories(
@@ -119,10 +119,6 @@ export function buildPaginationWindow(
 }
 
 export function filterRulesDocs(docs: readonly RuleDoc[], search: string): RuleDoc[] {
-  const terms = search.trim().toLowerCase().split(/\s+/).filter(Boolean);
-  if (terms.length === 0) return [...docs];
-  return docs.filter((d) => {
-    const hay = `${d.title} ${d.path} ${d.group}`.toLowerCase();
-    return terms.every((word) => hay.includes(word));
-  });
+  const terms = parseSearchTerms(search);
+  return docs.filter((d) => matchesSearchTerms([d.title, d.path, d.group], terms));
 }

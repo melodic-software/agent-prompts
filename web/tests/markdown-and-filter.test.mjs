@@ -7,6 +7,7 @@ import { fileURLToPath } from "node:url";
 import {
   buildPaginationWindow,
   filterAndSortPrompts,
+  filterRulesDocs,
   paginateItems,
 } from "../src/domain/filter.ts";
 import { formatInlineCodeHtml, renderMarkdownHtml } from "../src/domain/markdown.ts";
@@ -40,6 +41,14 @@ describe("markdown rendering", () => {
 
     assert.match(html, /<div class="md-table-wrap"><table>/);
     assert.match(html, /data-open-doc="rules:prompts\/references\/verification-and-quality\.md"/);
+  });
+
+  test("ends a paragraph at a rule, bullet list, or numbered list", () => {
+    const html = renderMarkdownHtml("one\n***\ntwo\n- a\n* b\nthree\n1. c\n2. d", [], "");
+    assert.equal(
+      html,
+      "<p>one</p>\n<hr />\n<p>two</p>\n<ul><li>a</li><li>b</li></ul>\n<p>three</p>\n<ol><li>c</li><li>d</li></ol>",
+    );
   });
 
   test("formats inline backticks safely without allowing raw HTML", () => {
@@ -81,6 +90,14 @@ describe("catalog filtering and pagination", () => {
     });
     assert.equal(multiWord.length, 1);
     assert.equal(multiWord[0]?.slug, "ablate-agent-text");
+  });
+
+  test("rules search matches every word and an empty search keeps all docs", () => {
+    assert.deepEqual(filterRulesDocs(manifest.rulesDocs, "  "), manifest.rulesDocs);
+    const hits = filterRulesDocs(manifest.rulesDocs, "ROOT  prompts/");
+    assert.ok(hits.some((doc) => doc.id === "prompts/ROOT.md"));
+    assert.ok(hits.length < manifest.rulesDocs.length);
+    assert.deepEqual(filterRulesDocs(manifest.rulesDocs, "root no-such-word"), []);
   });
 
   test("auto-hides pager when items fit on one page", () => {
