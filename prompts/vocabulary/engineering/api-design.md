@@ -44,6 +44,7 @@
 - Thin notification vs. snapshot payloads
 - Webhook retry visibility and exponential backoff
 - Webhook dead-letter inspection
+- Long polling (the server holds a request open and answers only when there is news)
 - Server-Sent Events (SSE) cursor resumption (`Last-Event-ID`)
 
 ## Contract Evolution and Lifecycle

@@ -3,6 +3,7 @@
 ## Interactive Narrative Structures
 
 - Linear narrative spine
+- Logline vs. pitch (one or two sentences with the hero, the trouble, and the stakes vs. a page or two that sells the main ideas, characters, and tone)
 - Branching narrative trees
 - Foldback / bottleneck (string-of-pearls) structure
 - Hub-and-spoke narrative progression
@@ -35,6 +36,8 @@
 - Interactive cutscenes vs. walk-and-talk sequences
 - In-engine blocking and camera-controlled narrative beats
 - Character voice sheets and diction differentiation
+- Story bible / show bible (a shared document that keeps characters, tone, and world consistent as writers join; also the name of a long selling document)
+- Want vs. need (the goal a character pursues openly vs. what the character lacks without knowing it; some writers reject the split as a planning tool)
 - Diegetic world rules and internal consistency
 - Tone pillars and narrative-design pillars
 - Narrative cadence across gameplay loops

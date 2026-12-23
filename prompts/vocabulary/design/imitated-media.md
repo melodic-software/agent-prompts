@@ -25,6 +25,7 @@
 ## Camera and Screen
 
 - Photographed backdrop (a real photograph is the place, with drawn or modeled figures in front that can look pasted on; in 1990s games digitized into coarse pixels)
+- Cinemagraph (a still picture in which one part moves in an endless loop)
 - Live-action video / live-action FMV (filmed actors are the picture itself; in 1990s disc games often small, grainy, and paused between clips)
 - Worn film / film damage (specks that change in each frame, flicker, scratches, grain, dark corners)
 - VHS / camcorder look (colors shifted or bleeding sideways, tracking errors and noise bands, soft low-detail picture, shaking hand, date stamp)

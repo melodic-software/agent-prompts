@@ -71,6 +71,7 @@
 - Environmental storytelling vignettes
 - Spatial narrative archaeology (lived-in world traces)
 - Ambient life and background ecosystems
+- Weather as rule vs. decoration (wind, rain, or dust changes what the player can do vs. only how the place looks and sounds)
 - Static vs. dynamic destruction states
 - Secrets, hidden alcoves, and reward sightlines
 - Photo-mode framing and vista perches

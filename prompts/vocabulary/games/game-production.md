@@ -21,6 +21,7 @@
 - Cross-discipline department handoffs and feature pods (co-locating design, art, audio, and engineering around playable vertical features)
 - Toolmaking-alongside-game-making (budgeting continuous authoring-pipeline and live-tuning investment in lockstep with content production)
 - Shared modular core vs. title-specific Rule-of-Three governance (promoting game code into shared libraries only after three proven cross-title uses)
+- AAA, AA, and indie (loose industry labels that go by budget and team size; indie also means independent of a large parent company)
 
 ## Playtesting and Player Research
 
@@ -30,6 +31,7 @@
 - Longitudinal multi-session retention playtests
 - Focused combat, economy, and difficulty tuning sessions
 - Privacy-safe opt-in telemetry event instrumentation
+- Telemetry vs. game metric (raw data sent from afar, such as every shot fired, vs. a measure worked out from it, such as the hit rate)
 - Spatial death, navigation, and stuck-point heatmaps
 - Onboarding funnel drop-off and tutorial completion curves
 - Session-length histograms and abandonment clustering
@@ -56,6 +58,13 @@
 - Localization, font-fallback, and RTL / CJK truncation QA
 - Accessibility-compliance verification passes
 - Release bug-bar sign-off (zero ship-blocker or data-loss defects)
+
+## Store Release and Credits
+
+- Demo vs. playtest build (a small free part that helps people decide to buy vs. a separate version for testers that collects findings)
+- Store capsule (the cover picture of a game in a store, made in several fixed sizes)
+- Credits policy (written rules for who is named and in which role, covering everyone who worked on the game, contractors included)
+- AI-content disclosure (telling the store which content AI made before release and which it makes while the game runs)
 
 ## Live Operations, Modding, and Preservation
 

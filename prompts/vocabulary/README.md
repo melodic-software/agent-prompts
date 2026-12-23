@@ -29,7 +29,7 @@ Atomic domain term lists organized into 16 bounded contexts across four macro fa
 | Computer Graphics | Creative Media | [graphics/README.md](graphics/README.md) | 18 | Real-time staging, hardware-era looks, 2D sprites/vectors, 3D PBR/stylized rendering, GPU compute/voxels, graphics scalability, XR stereoscopy, color science, and image processing |
 | Video Production | Creative Media | [video/README.md](video/README.md) | 6 | Storyboarding, cinematography, video editing, scene-referred compositing, color grading, and adaptive video streaming |
 | Audio | Creative Media | [audio/README.md](audio/README.md) | 6 | Sound design, music composition, audio mixing, adaptive interactive audio, 3D spatial acoustics, and real-time audio DSP |
-| Game Craft | Creative Media | [games/README.md](games/README.md) | 21 | Core game design, difficulty design, genre taxonomy, feel, levels, encounters, narrative, game UI, accessibility, economy, input, production, engine/continuum physics, game tooling, and netcode |
+| Game Craft | Creative Media | [games/README.md](games/README.md) | 22 | Core game design, difficulty design, genre taxonomy, feel, levels, encounters, narrative, game UI, game shell, accessibility, economy, input, production, engine/continuum physics, game tooling, and netcode |
 | Game Mechanics | Creative Media | [game-mechanics/README.md](game-mechanics/README.md) | 16 | Action, strategy, tabletop, simulation, and atmospheric genre mechanics across platformers, combat, RPG, roguelikes, cards, puzzles, and stealth |
 
 ## Guided Flows

@@ -9,6 +9,7 @@
 - In-world and HUD click-to-annotate feedback pins (entity/widget identity, directional markup arrows, camera pose, rationale)
 - Bidirectional live-tweak and annotation export to diffable VCS config and preset files
 - Diff-against-baseline parameter export for targeted balance commits
+- Changed-value marker with one-press reset (a sign beside each value that no longer has its default)
 - Named preset A/B hot-swapping during active play sessions
 - Hot-reload dirty-state conflict guards (preserving unsaved local tweaks across file reloads)
 
@@ -36,7 +37,9 @@
 - Pause, single-tick `+1` frame-step, and time-scale scrubbing controls
 - Deterministic PRNG seed selector and scenario pinning
 - State-snapshot save/restore bookmarks for rapid defect isolation
+- Input replay vs. state replay (stores what the player pressed and runs the rules again, so the rules must repeat exactly vs. stores what the game world did and shows that)
 - Replay timeline scrubber with per-tick state-hash desync markers
+- Input history display (a running on-screen list of the last inputs)
 
 ## Headless Verification Bridges
 

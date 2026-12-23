@@ -36,6 +36,7 @@
 - Translational camera rigs (dolly, slider, track, pedestal, crane, jib, cable-cam)
 - Rotational and stabilized rigs (pan, tilt, roll, gimbal, handheld)
 - Body-mounted mechanical stabilizers vs. three-axis motorized gimbals
+- Motion control (a computer-driven camera repeats one move exactly, so that the layers of a shot can be filmed one at a time)
 - Dolly zoom / contra-zoom (counter-moving camera distance and focal length to hold subject size while perspective warps)
 - Matching lens height, eye-level continuity, and focal-length discipline
 

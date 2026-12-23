@@ -13,7 +13,7 @@ Visual direction, game art styles, production design, concept ideation, layout g
 | Game Art Styles | [game-art-styles.md](game-art-styles.md) | Realtime, 2D, 3D | `style-traits`, `imitated-media`, `production-design`, `hardware-era-looks`, `game-cameras`, `genre-taxonomy`, `stylized-rendering` | Naming a whole game look: drawn, painted, stylized 3D, chosen pixel looks, kinds of realism, and ambiguous words to resolve first |
 | Style Traits | [style-traits.md](style-traits.md) | 2D, 3D, Media | `game-art-styles`, `imitated-media`, `stylized-rendering`, `pixel-art`, `color-design` | Describing a picture by separate choices: figure shape, line, shading, surface, light, and color |
 | Imitated Media | [imitated-media.md](imitated-media.md) | 2D, 3D, Media | `game-art-styles`, `style-traits`, `design-styles`, `stylized-rendering` | What a picture pretends to be: drawing, print, paint, film, tape, screens, clay, paper, cloth, and toys |
-| Production Design | [production-design.md](production-design.md) | 2D, 3D, Media | `art-direction`, `concept-art`, `narrative-design`, `game-art-styles` | Period, region, imagined future, costume, and stage sources for buildings, clothes, and signs, plus settings without a fixed look |
+| Production Design | [production-design.md](production-design.md) | 2D, 3D, Media | `art-direction`, `concept-art`, `narrative-design`, `game-art-styles` | Period, region, imagined future, costume, stage, and dry-land sources for buildings, clothes, signs, and landscapes, plus settings without a fixed look |
 
 ### Visual Foundations
 

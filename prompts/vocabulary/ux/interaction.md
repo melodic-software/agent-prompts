@@ -2,7 +2,7 @@
 
 ## Interaction Foundations
 
-- Affordances and signifiers
+- Affordance vs. signifier (an action that a thing makes possible vs. the visible cue that tells people about it)
 - False affordances and hidden affordances
 - Gulf of Execution
 - Gulf of Evaluation
@@ -16,6 +16,7 @@
 
 - Immediate system-status feedback
 - Feedforward (outcome preview before commitment)
+- What-if preview / subjunctive interface (several possible results are set up, seen, and adjusted side by side)
 - Direct manipulation with continuous visual tracking
 - Non-destructive undo/redo recovery
 - Mode vs. modeless interaction

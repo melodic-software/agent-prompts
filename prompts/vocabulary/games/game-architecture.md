@@ -6,7 +6,7 @@
 - Render interpolation
 - Sub-stepping
 - Frame-rate independence
-- Time-scale / pause layering
+- Pause layering vs. time scale (chosen parts, such as menus, keep running while the rest stops vs. all game time runs slower, faster, or not at all)
 - Floating-point determinism
 - Deterministic simulation ordering
 - Deterministic PRNG stream isolation
@@ -54,6 +54,7 @@
 - Floating-point origin rebasing / shifted-origin sectors
 - World streaming
 - Cell loading / unloading
+- Blocking vs. background loading (the game freezes until a file is read vs. loading goes on in another thread while the game keeps responding)
 - Asset reference counting / async handles
 - Cooked binary VFS / archive packs
 - Fidelity-upgradeable asset and pipeline contracts (decoupling simulation entities from visual tiers through versioned asset manifests)
@@ -61,3 +62,5 @@
 - Forward-compatible unknown-field skipping
 - Schema versioning and monotonic upgrader chains (v1 -> v2 -> v3)
 - Atomic temp-write, fsync, rename, and ring-buffer backup slots
+- Checkpoint vs. save point (where a failed player starts again vs. where progress is stored for a later session; some games let one place do both)
+- Cloud save (saved games are copied to a server and follow the player to another computer)

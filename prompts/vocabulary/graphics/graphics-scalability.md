@@ -3,6 +3,7 @@
 ## Hardware Detection
 
 - Hardware tier auto-detection probing GPU class, VRAM capacity, CPU cores, and display HDR support
+- Automatic quality at start (a short test of processor and graphics card proposes the first quality levels)
 - Live VRAM budget meter projecting memory delta per graphics toggle before apply
 - Real-time CPU, GPU, system-RAM, and VRAM utilization telemetry breakdown
 - Built-in deterministic hardware stress benchmark reporting min, average, p99, and 1%-low FPS
