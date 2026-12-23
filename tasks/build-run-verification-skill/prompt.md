@@ -13,15 +13,7 @@ Build or maintain a deterministic, cold-start end-to-end verification harness, R
 
 ### 1. Detect Project Archetype
 
-Inspect project manifests, entry points, scripts, and runtime configuration in `TARGET_SCOPE` to classify the application across the seven universal archetypes (or a hybrid combination when multiple interfaces exist):
-
-- **CLI:** command-line binary, executable script, or subcommand runner
-- **HTTP/API server:** network service exposing HTTP, RPC, or WebSocket endpoints
-- **TUI:** interactive terminal user interface driven by keystrokes and screen redraws
-- **Browser web app:** client-rendered or full-stack web application served over HTTP
-- **Desktop GUI:** native or cross-platform graphical desktop window application
-- **Library/SDK:** importable package verified through a minimal external consumer harness
-- **Interactive game / real-time simulation:** canvas, WebGL/WebGPU, native graphics, or fixed-tick real-time simulation loop (detect rendering surface, fixed-timestep entry, and debug or drive-and-capture bridge)
+Inspect project manifests, entry points, scripts, and runtime configuration in `TARGET_SCOPE` to find every interface it exposes. The table in step 4 lists the archetypes; a project may match more than one.
 
 ### 2. Cold-Start in an Isolated Environment
 
@@ -33,25 +25,21 @@ Start the application from a clean baseline so cached local developer state does
 
 ### 3. Deterministic Readiness Polling (Zero Blind Sleeps)
 
-Replace arbitrary fixed-duration sleeps with explicit, bounded readiness checks that fail fast with captured stderr/logs on timeout:
-
-- **HTTP/API or Browser web app:** poll a concrete health endpoint or listening TCP socket until the expected HTTP status or response marker appears.
-- **TUI:** launch in a pseudo-terminal or terminal multiplexer session and poll captured screen output for the ready prompt or initial view marker.
-- **CLI or Library/SDK:** assert deterministic completion, exit status, and expected output contract directly.
-- **Desktop GUI:** poll for the application window or accessibility/log readiness signal.
-- **Interactive game / real-time simulation:** poll an explicit scene-ready marker, simulation tick counter (`tick > 0`), or headless debug-bridge readiness signal until the initial scene renders cleanly.
+Replace arbitrary fixed-duration sleeps with explicit, bounded readiness checks that fail fast with captured stderr/logs on timeout. Use the readiness signal for the archetype in step 4.
 
 ### 4. Verify a Real End-to-End User-Facing Interaction
 
 A passing build or unit-test suite is insufficient. Execute and assert at least one genuine end-to-end user interaction matching the archetype:
 
-- **CLI:** invoke a real subcommand against representative fixture input; verify exit code, stdout/stderr, and generated artifact or state.
-- **HTTP/API server:** send real request(s) to the live ephemeral port; verify status code, response payload, and observable side effect.
-- **TUI:** send real keystrokes through the interactive terminal session; capture rendered frames confirming the expected state change.
-- **Browser web app:** open the live URL in an automated browser, trigger a real interactive user action, capture a visual screenshot for inspection, and verify zero unexpected console errors and clean network responses.
-- **Desktop GUI:** trigger a real UI interaction, capture visual state or screenshot for inspection, and verify clean runtime logs.
-- **Library/SDK:** execute a standalone minimal consumer script importing the built public API and asserting end-to-end output.
-- **Interactive game / real-time simulation:** drive a seeded deterministic scripted input sequence through the drive-and-capture bridge (or input harness), capture headless viewport frame(s) or recording, and verify zero shader compilation, GPU validation, or console errors, a non-blank and non-NaN rendered frame, expected state transition, and frame-pacing health.
+| Archetype | Ready when | Proof |
+| :--- | :--- | :--- |
+| CLI | the command completes | Real subcommand on fixture input: exit code, stdout/stderr, and generated artifact or state |
+| HTTP/API server | health endpoint or TCP socket gives the expected response | Real request to the live ephemeral port: status, payload, and observable side effect |
+| TUI | captured pseudo-terminal screen shows the prompt or initial view | Real keystrokes: captured frames show the expected state change |
+| Browser web app | server responds and a page marker appears | Real user action in an automated browser: inspected screenshot, zero unexpected console errors, clean network responses |
+| Desktop GUI | window, accessibility, or log signal appears | Real UI interaction: inspected capture and clean runtime logs |
+| Library/SDK | the build or package import succeeds | Minimal external consumer script using the public API: asserted output |
+| Interactive game / real-time simulation | scene-ready marker, tick counter (`tick > 0`), or debug-bridge signal | Seeded scripted input through the drive-and-capture bridge: non-blank, non-NaN frames, zero shader, GPU validation, or console errors, expected state transition, and healthy frame pacing |
 
 ### 5. Port-Scoped, Clean Teardown
 

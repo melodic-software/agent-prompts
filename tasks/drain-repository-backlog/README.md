@@ -46,4 +46,4 @@ Load the matching overlay alongside [prompt.md](prompt.md) to bind native interv
 | Harness | Overlay | Native Capabilities Bound |
 | :--- | :--- | :--- |
 | Antigravity | [harnesses/antigravity.md](harnesses/antigravity.md) | `/grill-me` for unclear work items, `/plan`, isolated worktrees, parallel subagents, `/goal` or `/teamwork` recommendations |
-| Claude Code | [harnesses/claude-code.md](harnesses/claude-code.md) | `EnterPlanMode` / `AskUserQuestion` interviews, `/simplify`, isolated worktrees (`EnterWorktree`), bundled commit/PR skills |
+| Claude Code | [harnesses/claude-code.md](harnesses/claude-code.md) | `EnterPlanMode` / `AskUserQuestion` interviews, `/simplify` on large diffs, isolated worktrees (`EnterWorktree`), bundled commit/PR skills |

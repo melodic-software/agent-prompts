@@ -6,6 +6,7 @@ readonly EXIT_OK=0 EXIT_FAIL=1 EXIT_USAGE=2
 SCRIPT_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
 readonly SCRIPT_DIR
 readonly ROOT_MAX_LINES=150 ROOT_TARGET_LINES=120 SPOKE_MAX_LINES=500 TOC_REQUIRED_LINES=100 ADAPTER_TARGET_LINES=100 TOC_SCAN_LINES=40 TOC_MIN_LINKS=3
+readonly ROOT_MAX_BYTES=8000 SPOKE_MAX_BYTES=12000
 
 readonly DEFAULT_PROMPTS_DIR="prompts" ROOT_FILENAME="ROOT.md" CATALOG_FILENAME="README.md" VOCAB_DIRNAME="vocabulary" GUIDES_DIRNAME="guides"
 readonly ADAPTERS_DIRNAME="adapters" ADAPTER_TEMPLATE_FILENAME="_template.md" STARTERS_DIRNAME="starters" SELF_CONTAINED_FILENAME="self-contained.md" STANDALONE_UNIVERSAL_FILENAME="standalone-universal.md"
@@ -57,11 +58,11 @@ Usage: check-prompts.sh [prompts-dir] [--prompts-dir <path>] [--adapters-dir <pa
 
 Checks operating prompts (${DEFAULT_PROMPTS_DIR}/) and optional sibling ${ADAPTERS_DIRNAME}/, ${STARTERS_DIRNAME}/, ${TASKS_DIRNAME}/, ${GUIDES_DIRNAME}/:
   1. Markdown, backticked .md, and raw ${RAW_REPO_BASE_URL}/... pointers resolve (unresolved = 0).
-  2. Core spokes link in 1 hop from ${ROOT_FILENAME} (orphans = 0, chains = 0); controlled 3-hop for ${VOCAB_DIRNAME}/${CATALOG_FILENAME} -> ${VOCAB_DIRNAME}/<domain>/${CATALOG_FILENAME} -> atomic ${VOCAB_DIRNAME}/<domain>/<slug>.md + Presets.
+  2. Core spokes link in 1 hop from ${ROOT_FILENAME} (orphans = 0, chains = 0); ${VOCAB_DIRNAME}/ is a picklist exempt from the ${ROOT_FILENAME} link, with controlled 3-hop ${VOCAB_DIRNAME}/${CATALOG_FILENAME} -> ${VOCAB_DIRNAME}/<domain>/${CATALOG_FILENAME} -> atomic ${VOCAB_DIRNAME}/<domain>/<slug>.md + Presets.
   3. Adapters use registered slugs, chains = 0, catalog entry in ${ADAPTERS_DIRNAME}/${CATALOG_FILENAME}, and ${ADAPTER_LOAD_TOKEN} in ${ROOT_FILENAME}.
   4. Starters are cataloged in ${STARTERS_DIRNAME}/${CATALOG_FILENAME}, sync ${SELF_CONTAINED_FILENAME}, and keep ${STANDALONE_UNIVERSAL_FILENAME} leak-free with every ${ROOT_FILENAME} Ask First stop.
   5. Task slices follow allowed files, catalog/Category/Slot sets, README<->${TASK_PROMPT_FILENAME} param parity, the merge gate on end-to-end defaults, and ${TASK_HARNESSES_DIRNAME}/ isolation; ${GUIDES_DIRNAME}/ catalog stays linked and exempt from agent prose checks.
-  6. ${ROOT_FILENAME} <= ${ROOT_MAX_LINES} lines (notice > ${ROOT_TARGET_LINES}); files <= ${SPOKE_MAX_LINES} lines (notice > ${ADAPTER_TARGET_LINES}); TOC required > ${TOC_REQUIRED_LINES} lines.
+  6. ${ROOT_FILENAME} <= ${ROOT_MAX_LINES} lines (notice > ${ROOT_TARGET_LINES}); files <= ${SPOKE_MAX_LINES} lines (notice > ${ADAPTER_TARGET_LINES}); TOC required > ${TOC_REQUIRED_LINES} lines; ${ROOT_FILENAME} <= ${ROOT_MAX_BYTES} bytes and each reference or workflow <= ${SPOKE_MAX_BYTES} bytes.
   7. Zero all-caps shouting markers (IMPORTANT, MUST, NEVER, CRITICAL, ALWAYS, REQUIRED, MANDATORY, STRICTLY, ESSENTIAL) outside ${TASK_VERBATIM_FILENAME}.
   8. Core zero vendor/model/host-path leaks; overlays single-vendor; all files pass host-path and --deny-file screens.
 
@@ -459,18 +460,10 @@ run_vocabulary_validator() {
 }
 
 validate_core_hub_and_spoke() {
-  local f rel vocab_dir vocab_readme
+  local f rel
   local -A root_targets=()
   collect_linked_targets "$ROOT_FILE" "$PROMPTS_DIR" root_targets
-  vocab_dir="$PROMPTS_DIR/$VOCAB_DIRNAME"
-  vocab_readme="$vocab_dir/$CATALOG_FILENAME"
-  if [[ -d "$vocab_dir" ]]; then
-    if [[ -f "$vocab_readme" ]]; then
-      normalize_path_var "$vocab_readme"
-      if [[ -z "${root_targets[$REPLY]:-}" ]]; then fail_orphan "orphan spoke not linked directly from $ROOT_FILE: $vocab_readme"; fi
-    fi
-    run_vocabulary_validator
-  fi
+  if [[ -d "$PROMPTS_DIR/$VOCAB_DIRNAME" ]]; then run_vocabulary_validator; fi
   for f in "${PROMPTS_MD[@]}"; do
     rel="${f#"$PROMPTS_DIR"/}"
     [[ "$rel" == */* ]] || continue
@@ -764,6 +757,21 @@ check_length_and_toc() {
   if ((lines > TOC_REQUIRED_LINES && ${TOC_COUNT_CACHE[$f]:-0} < TOC_MIN_LINKS)); then fail "file over ${TOC_REQUIRED_LINES} lines missing TOC (>=${TOC_MIN_LINKS} anchor links in first ${TOC_SCAN_LINES} lines): $f ($lines lines)"; fi
 }
 
+validate_byte_caps() {
+  local f rel cap bytes
+  for f in "${PROMPTS_MD[@]}"; do
+    rel="${f#"$PROMPTS_DIR"/}"
+    case "$rel" in
+      "$ROOT_FILENAME") cap="$ROOT_MAX_BYTES" ;;
+      "$VOCAB_DIRNAME"/*) continue ;;
+      */*) cap="$SPOKE_MAX_BYTES" ;;
+      *) continue ;;
+    esac
+    bytes="$(wc -c <"$f")"
+    if ((bytes > cap)); then fail "$f exceeds ${cap}-byte cap ($bytes bytes)"; fi
+  done
+}
+
 validate_line_caps_and_toc() {
   local f rel line_cnt wc_file
   local -A file_lines=() task_harness_set=() task_verbatim_set=()
@@ -914,6 +922,7 @@ main() {
   validate_tasks
   validate_guides
   validate_line_caps_and_toc
+  validate_byte_caps
   validate_isolation
   print_summary
   ((failures == 0)) && exit "$EXIT_OK"

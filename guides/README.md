@@ -6,4 +6,4 @@ Human-facing playbooks for working effectively with coding agents and AI workflo
 
 | Guide | Category | Summary |
 | :--- | :--- | :--- |
-| [Working with AI](working-with-ai.md) | Operator Playbook | Twenty-five field-tested habits for delegating to specialist agents, framing problems, managing context hygiene, closing verification loops, preserving session continuity, and mastering frontier visual/game craft. |
+| [Working with AI](working-with-ai.md) | Operator Playbook | Twenty-five field-tested habits for delegating bounded work, framing problems, managing context hygiene, closing verification loops, preserving session continuity, and mastering frontier visual/game craft. |

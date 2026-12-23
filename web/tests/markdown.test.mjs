@@ -86,7 +86,6 @@ describe("markdown heading anchors and cross-doc links", () => {
       rootHtml,
       /data-open-doc="rules:prompts\/references\/verification-and-quality\.md"/,
     );
-    assert.match(rootHtml, /data-open-doc="vocabulary:__index__"/);
 
     const vocabIndexHtml = renderMarkdownHtml(manifest.vocabularyIndex.content, {
       docsByPath,

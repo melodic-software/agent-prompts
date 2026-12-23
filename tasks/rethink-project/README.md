@@ -11,6 +11,8 @@ Fetch and follow verbatim (complete raw text, no summarization or filtering):
 
 - Task: https://raw.githubusercontent.com/melodic-software/agent-prompts/main/tasks/rethink-project/verbatim.md
 - Optional harness overlay: https://raw.githubusercontent.com/melodic-software/agent-prompts/main/tasks/rethink-project/harnesses/<harness-slug>.md
+
+Stop when the seven items in section 9 are delivered, the simplifications are verified, and open questions are listed.
 ```
 
 ## Attribution
@@ -23,7 +25,7 @@ Fetch and follow verbatim (complete raw text, no summarization or filtering):
 ## Execution Notes
 
 - **Precedence with operating rules:** When composed alongside `prompts/ROOT.md`, safety, truthfulness, and ask-first boundaries in `ROOT.md` remain at precedence rank 1 and supersede the verbatim prompt's aggressive rewrite or autonomous-execution language; use [verbatim.md](verbatim.md) standalone when you want its unmodified posture.
-- **Bound effort and stop conditions on frontier models:** Because untouched [verbatim.md](verbatim.md) retains legacy emphatic phrasing and open-ended verification loops, pair it with an explicit stop condition or time/turn budget and tune the runtime's reasoning-effort setting rather than letting runs loop unboundedly.
+- **Bound effort and stop conditions on frontier models:** Because untouched [verbatim.md](verbatim.md) retains legacy emphatic phrasing and open-ended verification loops, keep the stop line in Quick Use (add a time or turn budget if you have one) and tune the runtime's reasoning-effort setting rather than letting runs loop unboundedly.
 
 ## Harness Overlays
 

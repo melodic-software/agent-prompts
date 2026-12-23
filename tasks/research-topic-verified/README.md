@@ -1,6 +1,6 @@
 # Deep Research with Adversarial Claim Verification
 
-Conduct multi-angle research from full primary sources, extract atomic falsifiable claims, run an independent 3-vote adversarial verification pass on decision-critical claims, upgrade secondary citations to primary origins, and deliver a decision-ready synthesis with explicit coverage gaps.
+Conduct multi-angle research from full primary sources, extract atomic falsifiable claims, verify the claims a decision depends on (one check of a primary source, three independent votes when none settles the claim or credible sources contest it), upgrade secondary citations to primary origins, and deliver a decision-ready synthesis with explicit coverage gaps.
 
 ## Quick Use
 
@@ -29,4 +29,4 @@ Fetch and follow verbatim (complete raw text, no summarization or filtering):
 ## Execution Notes
 
 - **Architecture or technology selection:** Populate `RESEARCH_QUESTION` with the exact comparison, set `DECISION_CONTEXT` to your workload constraints (latency, scale, team size, compliance), and tighten `RECENCY_WINDOW` to `last 12 months` for fast-moving ecosystems.
-- **High-stakes due diligence:** Run in an environment with live web search and full-page fetch enabled so the 3-vote verification and primary-source upgrade stages can inspect specifications, papers, and release notes directly.
+- **High-stakes due diligence:** Run in an environment with live web search and full-page fetch enabled so the verification and primary-source upgrade stages can inspect specifications, papers, and release notes directly.
