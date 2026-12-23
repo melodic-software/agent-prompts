@@ -94,6 +94,23 @@ describe("prompt assembly", () => {
     assert.match(out.text, /adapters\/claude-code\.md/);
     assert.match(out.text, /tasks\/drain-repository-backlog\/harnesses\/claude-code\.md/);
     assert.match(out.text, /- `DELIVERY_MODE`: `end-to-end`/);
+
+    const autoOut = buildAssembledPrompt({
+      manifest,
+      item,
+      profile: createDefaultUniversalProfile(),
+      overridesOn: true,
+      sessionOverrides: {
+        ...EMPTY_SESSION_OVERRIDES,
+        outputMode: "compact",
+        harness: "auto",
+      },
+      paramValues: {},
+    });
+    assert.match(
+      autoOut.text,
+      /also fetch `https:\/\/raw\.githubusercontent\.com\/.+\/tasks\/drain-repository-backlog\/harnesses\/<runtime-slug>\.md`/,
+    );
   });
 
   test("includes adapter symmetrically in Inline mode and composes 80% STE voice", () => {
