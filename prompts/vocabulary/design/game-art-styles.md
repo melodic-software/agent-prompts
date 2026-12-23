@@ -7,7 +7,7 @@
 - Outlined cartoon look (thick dark contour, strong even colors, little or no shade, no visible pixels)
 - Flat vector look (clean filled shapes in solid colors with little or no shade or texture; with or without an outline)
 - Ligne claire / clear line (clean, strong outlines, bold even color, no hatching, little contrast; simple figures before detailed scenery)
-- Comic inking with large solid blacks / spotted blacks (lines of varying weight, heavy black shadows, flat color)
+- Comic inking with large solid blacks (lines of varying weight, heavy black shadows, flat color)
 - Flat color with hard black shadow shapes (one color per surface, each shadow a single solid black area, no drawn lines)
 - Comic-book look (bold ink lines, panels, speech balloons, lettered sound effects, and halftone dots inside the game)
 - Black-and-white manga look (ink lines of varying weight, solid blacks, speed lines, and screentone: grays made of printed dots or lines)

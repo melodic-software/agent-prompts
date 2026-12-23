@@ -28,7 +28,6 @@
 - Colored internal linework vs. crisp dark exterior contours
 - Lineless pixel art (shape separation via value and hue contrast)
 - Manual pattern dithering (checkerboard, Bayer ramps) and restraint
-- 1-bit pixel art (two colors only; outline, solid areas, and dithering stand in for every gray)
 - Texture-suggestive dithering vs. noisy flat-gradient overuse
 - Specular hotspot economy (single-pixel glints for material cues)
 - Form-defining cluster shading (light-source consistency across sprites)
