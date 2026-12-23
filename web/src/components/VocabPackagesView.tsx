@@ -15,6 +15,8 @@ import {
   resolveVocabDocs,
 } from "../domain/vocabulary.ts";
 import { Icon } from "./Icons.tsx";
+import { SearchField } from "./SearchField.tsx";
+import { SegmentedControl } from "./SegmentedControl.tsx";
 
 interface VocabPackagesViewProps {
   readonly domains: readonly VocabDomain[];
@@ -36,11 +38,6 @@ interface VocabPackagesViewProps {
   readonly onInspect: (slug: string, context?: VocabInspectContext | null) => void;
 }
 
-interface PackageGroup {
-  readonly title: string;
-  readonly items: readonly VocabPreset[];
-}
-
 interface VocabPackageCardProps {
   readonly preset: VocabPreset;
   readonly allVocabs: readonly VocabDoc[];
@@ -59,6 +56,12 @@ const PRESET_TYPES: readonly (readonly [VocabPresetType, string])[] = [
   ["saved", "Saved"],
   ["cross", "Cross-Context"],
   ["domain", "Context-Local"],
+];
+
+const PRESET_GROUPS: readonly (readonly [VocabPresetType, string])[] = [
+  ["saved", "Saved Presets"],
+  ["cross", "Cross-Context Presets"],
+  ["domain", "Context-Local Presets"],
 ];
 
 function formatPackageStatus(matchedCount: number, total: number, isFull: boolean): string | null {
@@ -103,11 +106,14 @@ function VocabPackageCard(props: VocabPackageCardProps) {
     onInspect,
   } = props;
 
-  const resolvedDocs = resolveVocabDocs(allVocabs, preset.slugs);
+  const resolvedDocs = useMemo(
+    () => resolveVocabDocs(allVocabs, preset.slugs),
+    [allVocabs, preset.slugs],
+  );
   const matchedCount = preset.slugs.filter((sl) => selectedVocabSet.has(sl)).length;
   const isFull = matchedCount === preset.slugs.length && preset.slugs.length > 0;
   const totalTerms = resolvedDocs.reduce((sum, doc) => sum + doc.termCount, 0);
-  const estTokens = estimateVocabTokens(resolvedDocs);
+  const estTokens = useMemo(() => estimateVocabTokens(resolvedDocs), [resolvedDocs]);
   const statusLabel = formatPackageStatus(matchedCount, preset.slugs.length, isFull);
   const primaryDomain = preset.domainSlug ? domainBySlug.get(preset.domainSlug) : null;
 
@@ -225,20 +231,14 @@ export function VocabPackagesView(props: VocabPackagesViewProps) {
     );
   }, [allPresets, presetType, domainFilter, presetSearch, vocabBySlug]);
 
-  const groups = useMemo<readonly PackageGroup[]>(() => {
-    const custom = filteredPresets.filter((p) => p.isCustom);
-    const crossDomain = filteredPresets.filter((p) => !p.isCustom && p.domainSlug === null);
-    const domainLocal = filteredPresets.filter((p) => !p.isCustom && p.domainSlug !== null);
-    const result: PackageGroup[] = [];
-    if (custom.length > 0) result.push({ title: "Saved Presets", items: custom });
-    if (crossDomain.length > 0) {
-      result.push({ title: "Cross-Context Presets", items: crossDomain });
-    }
-    if (domainLocal.length > 0) {
-      result.push({ title: "Context-Local Presets", items: domainLocal });
-    }
-    return result;
-  }, [filteredPresets]);
+  const groups = useMemo(
+    () =>
+      PRESET_GROUPS.map(([type, title]) => ({
+        title,
+        items: filteredPresets.filter((preset) => matchesPresetType(preset, type)),
+      })).filter((group) => group.items.length > 0),
+    [filteredPresets],
+  );
 
   function resetFilters() {
     onPresetSearchChange("");
@@ -250,25 +250,16 @@ export function VocabPackagesView(props: VocabPackagesViewProps) {
     <div className="vocab-packages-view">
       <section className="vocab-filter-bar" aria-label="Filter presets">
         <div className="vocab-filter-row">
-          <div className="search-wrap vocab-search-wrap">
-            <label htmlFor="vocabSearch" className="sr-only">
-              Search presets
-            </label>
-            <span className="search-icon">
-              <Icon name="search" small />
-            </span>
-            <input
-              id="vocabSearch"
-              type="search"
-              autoComplete="off"
-              spellCheck={false}
-              className="input"
-              placeholder="Search single-session presets by title, purpose, or slice…"
-              value={presetSearch}
-              onChange={(e) => onPresetSearchChange(e.target.value)}
-            />
+          <SearchField
+            id="vocabSearch"
+            label="Search presets"
+            placeholder="Search single-session presets by title, purpose, or slice…"
+            value={presetSearch}
+            className="vocab-search-wrap"
+            onChange={onPresetSearchChange}
+          >
             <span className="search-kbd hide-mobile">/</span>
-          </div>
+          </SearchField>
 
           <label className="vocab-sort-wrap">
             <span>Context</span>
@@ -291,18 +282,12 @@ export function VocabPackagesView(props: VocabPackagesViewProps) {
             </select>
           </label>
 
-          <fieldset className="segmented" aria-label="Preset type">
-            {PRESET_TYPES.map(([typeKey, label]) => (
-              <button
-                key={typeKey}
-                type="button"
-                aria-pressed={presetType === typeKey}
-                onClick={() => onPresetTypeChange(typeKey)}
-              >
-                {label}
-              </button>
-            ))}
-          </fieldset>
+          <SegmentedControl
+            ariaLabel="Preset type"
+            options={PRESET_TYPES}
+            value={presetType}
+            onChange={onPresetTypeChange}
+          />
         </div>
       </section>
 

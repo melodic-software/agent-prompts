@@ -14,7 +14,8 @@ import {
   getRelatedVocabs,
   groupDomainsByFamily,
 } from "../domain/vocabulary.ts";
-import { Icon } from "./Icons.tsx";
+import { SearchField } from "./SearchField.tsx";
+import { VocabDensityToggle } from "./SegmentedControl.tsx";
 import { VocabCard, VocabCompactRow } from "./VocabCard.tsx";
 
 const PAGE_SIZE = 24;
@@ -100,10 +101,10 @@ export function VocabAllListsView(props: VocabAllListsViewProps) {
   const effectiveScope = scope === "all" || availableScopes.includes(scope) ? scope : "all";
 
   useEffect(() => {
-    if (scope !== "all" && !availableScopes.includes(scope)) {
+    if (effectiveScope !== scope) {
       onScopeChange("all");
     }
-  }, [scope, availableScopes, onScopeChange]);
+  }, [scope, effectiveScope, onScopeChange]);
 
   const filtered = useMemo(
     () =>
@@ -166,25 +167,16 @@ export function VocabAllListsView(props: VocabAllListsViewProps) {
     <div className="vocab-all-lists">
       <section className="vocab-toolbar">
         <div className="toolbar-row-top">
-          <div className="search-wrap vocab-search-wrap">
-            <label htmlFor="vocabSearch" className="sr-only">
-              Search all vocabulary lists
-            </label>
-            <span className="search-icon">
-              <Icon name="search" small />
-            </span>
-            <input
-              id="vocabSearch"
-              type="search"
-              autoComplete="off"
-              spellCheck={false}
-              className="input"
-              placeholder={`Search all ${allVocabs.length} lists across ${domains.length} domains, terms, and scopes…`}
-              value={search}
-              onChange={(e) => onSearchChange(e.target.value)}
-            />
+          <SearchField
+            id="vocabSearch"
+            label="Search all vocabulary lists"
+            placeholder={`Search all ${allVocabs.length} lists across ${domains.length} domains, terms, and scopes…`}
+            value={search}
+            className="vocab-search-wrap"
+            onChange={onSearchChange}
+          >
             <span className="search-kbd hide-mobile">/</span>
-          </div>
+          </SearchField>
 
           <label className="vocab-sort-wrap">
             <span>Context</span>
@@ -224,22 +216,7 @@ export function VocabAllListsView(props: VocabAllListsViewProps) {
             </select>
           </label>
 
-          <fieldset className="segmented" aria-label="List density">
-            <button
-              type="button"
-              aria-pressed={density === "cards"}
-              onClick={() => onDensityChange("cards")}
-            >
-              Cards
-            </button>
-            <button
-              type="button"
-              aria-pressed={density === "compact"}
-              onClick={() => onDensityChange("compact")}
-            >
-              Compact
-            </button>
-          </fieldset>
+          <VocabDensityToggle value={density} onChange={onDensityChange} />
         </div>
 
         <div className="pill-wrap">

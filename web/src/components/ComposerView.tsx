@@ -21,6 +21,7 @@ import { Icon } from "./Icons.tsx";
 import { InlineCodeText } from "./MarkdownContent.tsx";
 import { ParametersCard } from "./ParametersCard.tsx";
 import { PreviewPane } from "./PreviewPane.tsx";
+import { SearchField } from "./SearchField.tsx";
 import { SessionDefaultsCard } from "./SessionDefaultsCard.tsx";
 import { VocabPickerCard } from "./VocabPickerCard.tsx";
 
@@ -72,24 +73,13 @@ function ComposerRail(props: {
   const { items, activeSlug, search, onSearchChange, onSelectPrompt } = props;
   return (
     <aside className="side-rail" aria-label="Prompt switcher rail" data-testid="composer-rail">
-      <div className="search-wrap">
-        <label htmlFor="railSearch" className="sr-only">
-          Filter prompts
-        </label>
-        <span className="search-icon">
-          <Icon name="search" small />
-        </span>
-        <input
-          id="railSearch"
-          type="search"
-          autoComplete="off"
-          spellCheck={false}
-          className="input"
-          placeholder="Filter…"
-          value={search}
-          onChange={(e) => onSearchChange(e.target.value)}
-        />
-      </div>
+      <SearchField
+        id="railSearch"
+        label="Filter prompts"
+        placeholder="Filter…"
+        value={search}
+        onChange={onSearchChange}
+      />
 
       <div className="side-rail-scroll">
         <ul className="prompt-list">

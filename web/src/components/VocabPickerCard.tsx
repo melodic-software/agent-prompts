@@ -3,6 +3,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import type { OutputMode, VocabDoc, VocabPreset } from "../domain/types.ts";
 import { estimateVocabTokens, filterVocabDocs } from "../domain/vocabulary.ts";
 import { Icon } from "./Icons.tsx";
+import { SearchField } from "./SearchField.tsx";
 
 interface VocabPickerCardProps {
   readonly allVocabs: readonly VocabDoc[];
@@ -134,25 +135,14 @@ export function VocabPickerCard(props: VocabPickerCardProps) {
               hidden={!open}
               data-testid="vocab-picker-popover"
             >
-              <div className="search-wrap">
-                <label htmlFor="composerVocabSearch" className="sr-only">
-                  Search vocabularies
-                </label>
-                <span className="search-icon">
-                  <Icon name="search" small />
-                </span>
-                <input
-                  ref={inputRef}
-                  id="composerVocabSearch"
-                  type="search"
-                  autoComplete="off"
-                  spellCheck={false}
-                  className="input"
-                  placeholder="Search domains or terms…"
-                  value={query}
-                  onChange={(e) => setQuery(e.target.value)}
-                />
-              </div>
+              <SearchField
+                id="composerVocabSearch"
+                label="Search vocabularies"
+                placeholder="Search domains or terms…"
+                value={query}
+                inputRef={inputRef}
+                onChange={setQuery}
+              />
 
               {!query.trim() && presets.length > 0 ? (
                 <div className="vocab-popover-presets">

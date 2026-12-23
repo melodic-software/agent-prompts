@@ -3,11 +3,18 @@ import { useState } from "react";
 import type { VocabCopyMode, VocabDoc } from "../domain/types.ts";
 import { estimateVocabTokens, getVocabFamilyKey } from "../domain/vocabulary.ts";
 import { Icon } from "./Icons.tsx";
+import { SegmentedControl } from "./SegmentedControl.tsx";
+
+export const COPY_LABELS: Readonly<Record<VocabCopyMode, string>> = {
+  terms: "Term list",
+  diagnostic: "Diagnostic",
+  urls: "Compact URLs",
+};
 
 const COPY_MODES: readonly (readonly [VocabCopyMode, string])[] = [
-  ["terms", "Term list"],
-  ["diagnostic", "Diagnostic"],
-  ["urls", "Compact URLs"],
+  ["terms", COPY_LABELS.terms],
+  ["diagnostic", COPY_LABELS.diagnostic],
+  ["urls", COPY_LABELS.urls],
 ];
 
 interface VocabSelectionTrayProps {
@@ -93,18 +100,12 @@ export function VocabSelectionTray(props: VocabSelectionTrayProps) {
 
         <div className="tray-actions">
           <div className="tray-secondary tray-copy-mode-wrap">
-            <fieldset className="segmented" aria-label="Vocabulary copy mode">
-              {COPY_MODES.map(([mode, label]) => (
-                <button
-                  key={mode}
-                  type="button"
-                  aria-pressed={copyMode === mode}
-                  onClick={() => onCopyModeChange(mode)}
-                >
-                  {label}
-                </button>
-              ))}
-            </fieldset>
+            <SegmentedControl
+              ariaLabel="Vocabulary copy mode"
+              options={COPY_MODES}
+              value={copyMode}
+              onChange={onCopyModeChange}
+            />
           </div>
 
           <div className="tray-primary-actions">

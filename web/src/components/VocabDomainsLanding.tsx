@@ -7,8 +7,10 @@ import {
   getRelatedVocabs,
   groupDomainsByFamily,
 } from "../domain/vocabulary.ts";
-import { Icon } from "./Icons.tsx";
+import { SearchField } from "./SearchField.tsx";
 import { VocabCard } from "./VocabCard.tsx";
+
+const NO_SELECTION: ReadonlySet<string> = new Set();
 
 interface VocabDomainsLandingProps {
   readonly domains: readonly VocabDomain[];
@@ -57,11 +59,11 @@ export function VocabDomainsLanding(props: VocabDomainsLandingProps) {
       subGroup: "all",
       scope: "all",
       onlySelected: false,
-      selectedIds: selectedVocabSet,
+      selectedIds: NO_SELECTION,
       sort: "tier",
       domainOrder,
     });
-  }, [allVocabs, trimmedQuery, selectedVocabSet, domainOrder]);
+  }, [allVocabs, trimmedQuery, domainOrder]);
 
   const adjacentByDomain = useMemo(() => {
     const map = new Map<string, readonly VocabDomain[]>();
@@ -110,25 +112,16 @@ export function VocabDomainsLanding(props: VocabDomainsLandingProps) {
   return (
     <div className="vocab-landing">
       <div className="vocab-search-bar">
-        <div className="search-wrap vocab-search-wrap">
-          <label htmlFor="vocabSearch" className="sr-only">
-            Search all vocabulary slices across domains
-          </label>
-          <span className="search-icon">
-            <Icon name="search" small />
-          </span>
-          <input
-            id="vocabSearch"
-            type="search"
-            autoComplete="off"
-            spellCheck={false}
-            className="input"
-            placeholder={`Jump straight to any concept across all ${domains.length} domains (e.g. coyote time, horror, autotiling, hexagonal)…`}
-            value={search}
-            onChange={(e) => onSearchChange(e.target.value)}
-          />
+        <SearchField
+          id="vocabSearch"
+          label="Search all vocabulary slices across domains"
+          placeholder={`Jump straight to any concept across all ${domains.length} domains (e.g. coyote time, horror, autotiling, hexagonal)…`}
+          value={search}
+          className="vocab-search-wrap"
+          onChange={onSearchChange}
+        >
           <span className="search-kbd hide-mobile">/</span>
-        </div>
+        </SearchField>
         {trimmedQuery ? (
           <button
             type="button"

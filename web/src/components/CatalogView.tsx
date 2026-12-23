@@ -4,6 +4,7 @@ import { filterAndSortPrompts, getCategories, paginateItems } from "../domain/fi
 import type { Profile, PromptItem, SortMode } from "../domain/types.ts";
 import { Icon } from "./Icons.tsx";
 import { InlineCodeText } from "./MarkdownContent.tsx";
+import { SearchField } from "./SearchField.tsx";
 
 interface CatalogViewProps {
   readonly prompts: readonly PromptItem[];
@@ -184,28 +185,19 @@ export function CatalogView(props: CatalogViewProps) {
       </div>
 
       <div className="catalog-toolbar">
-        <div className="search-wrap catalog-search-box">
-          <label htmlFor="catalogSearch" className="sr-only">
-            Search prompts
-          </label>
-          <span className="search-icon">
-            <Icon name="search" small />
-          </span>
-          <input
-            id="catalogSearch"
-            type="search"
-            autoComplete="off"
-            spellCheck={false}
-            className="input"
-            placeholder="Search title, category, or parameter…"
-            value={search}
-            data-testid="search-input"
-            onChange={(e) => onSearchChange(e.target.value)}
-          />
+        <SearchField
+          id="catalogSearch"
+          label="Search prompts"
+          placeholder="Search title, category, or parameter…"
+          value={search}
+          className="catalog-search-box"
+          testId="search-input"
+          onChange={onSearchChange}
+        >
           <span className="search-kbd" aria-hidden="true">
             /
           </span>
-        </div>
+        </SearchField>
 
         <button type="button" className="btn btn-secondary btn-sm" onClick={onNewLocalPrompt}>
           <Icon name="plus" small /> New local prompt

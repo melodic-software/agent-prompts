@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 
-import { githubBlobUrl, rawBaseUrl } from "../domain/sources.ts";
+import { blobBaseUrl, rawBaseUrl } from "../domain/sources.ts";
 import type {
   ActiveTab,
   DocLinkTarget,
@@ -28,7 +28,7 @@ import {
 import type { PendingDocHash } from "../state/useAppState.ts";
 import { useMarkdownNavigation } from "./MarkdownContent.tsx";
 import { type CuratorDialogMode, VocabCuratorDialog } from "./VocabCuratorDialog.tsx";
-import { VocabSelectionTray } from "./VocabSelectionTray.tsx";
+import { COPY_LABELS, VocabSelectionTray } from "./VocabSelectionTray.tsx";
 import { VocabViewBody } from "./VocabViewBody.tsx";
 
 export interface VocabularyViewProps {
@@ -94,12 +94,6 @@ export interface VocabularyViewProps {
   readonly onOpenDoc: (tab: ActiveTab, id: string, hash?: string) => void;
 }
 
-const COPY_LABELS: Readonly<Record<VocabCopyMode, string>> = {
-  terms: "Term list",
-  diagnostic: "Diagnostic",
-  urls: "Compact URLs",
-};
-
 function buildCopyOutput(docs: readonly VocabDoc[], mode: VocabCopyMode, rawBase: string): string {
   if (mode === "diagnostic") return buildVocabDiagnosticPrompt(docs);
   if (mode === "urls") return buildVocabCompactUrls(docs, rawBase);
@@ -162,7 +156,7 @@ export function VocabularyView(props: VocabularyViewProps) {
   );
 
   const rawBase = rawBaseUrl(manifest, props.refPin);
-  const blobBase = githubBlobUrl(manifest, props.refPin, "").replace(/\/$/, "");
+  const blobBase = blobBaseUrl(manifest, props.refPin);
   const currentDocId = resolveCurrentVocabDocId(inspectingDoc, activeDomain, props.vocabMode);
 
   useMarkdownNavigation({

@@ -1,10 +1,10 @@
 import { useRef } from "react";
 
-import { githubBlobUrl, rawBaseUrl } from "../domain/sources.ts";
 import type { ActiveTab, DocLinkTarget, Manifest, RefPin, RenderView } from "../domain/types.ts";
 import type { PendingDocHash } from "../state/useAppState.ts";
-import { Icon } from "./Icons.tsx";
-import { MarkdownView, useMarkdownNavigation } from "./MarkdownContent.tsx";
+import { DocReader } from "./DocReader.tsx";
+import { useMarkdownNavigation } from "./MarkdownContent.tsx";
+import { SearchField } from "./SearchField.tsx";
 
 interface GuidesViewProps {
   readonly manifest: Manifest;
@@ -50,7 +50,6 @@ export function GuidesView(props: GuidesViewProps) {
 
   const selected =
     filtered.find((g) => g.slug === activeGuideId) ?? filtered[0] ?? manifest.guides[0] ?? null;
-  const blobBase = githubBlobUrl(manifest, refPin, "").replace(/\/$/, "");
   const containerRef = useRef<HTMLDivElement>(null);
 
   useMarkdownNavigation({
@@ -65,24 +64,13 @@ export function GuidesView(props: GuidesViewProps) {
   return (
     <div className="rules-grid" ref={containerRef}>
       <aside className="side-rail" aria-label="Operator guides">
-        <div className="search-wrap">
-          <label htmlFor="guidesSearch" className="sr-only">
-            Search guides
-          </label>
-          <span className="search-icon">
-            <Icon name="search" small />
-          </span>
-          <input
-            id="guidesSearch"
-            type="search"
-            autoComplete="off"
-            spellCheck={false}
-            className="input"
-            placeholder="Search guides…"
-            value={search}
-            onChange={(e) => onSearchChange(e.target.value)}
-          />
-        </div>
+        <SearchField
+          id="guidesSearch"
+          label="Search guides"
+          placeholder="Search guides…"
+          value={search}
+          onChange={onSearchChange}
+        />
 
         <div className="side-rail-scroll">
           {filtered.length > 0 ? (
@@ -122,85 +110,20 @@ export function GuidesView(props: GuidesViewProps) {
       </aside>
 
       {selected ? (
-        <section className="composer-surface" aria-label="Guide reader">
-          <div className="composer-head">
-            <div className="composer-title-block">
-              <h1 className="page-h1" data-testid="guide-title">
-                {selected.title}
-              </h1>
-              {selected.summary ? (
-                <p className="page-sub" style={{ marginTop: 0 }}>
-                  {selected.summary}
-                </p>
-              ) : null}
-              <div className="composer-meta-line">
-                <span className="tag">{selected.category}</span>
-                <span className="input-mono">{selected.path}</span>
-                <span className="tabular">
-                  {selected.lines} lines · {(selected.bytes / 1024).toFixed(1)} KB
-                </span>
-                <span className="tabular">Updated {selected.updatedAt}</span>
-              </div>
-            </div>
-
-            <div className="composer-actions">
-              <fieldset className="segmented" aria-label="Markdown display mode">
-                <button
-                  type="button"
-                  aria-pressed={renderView === "rendered"}
-                  onClick={() => onRenderViewChange("rendered")}
-                >
-                  Rendered
-                </button>
-                <button
-                  type="button"
-                  aria-pressed={renderView === "raw"}
-                  onClick={() => onRenderViewChange("raw")}
-                >
-                  Raw
-                </button>
-              </fieldset>
-
-              <button
-                type="button"
-                className="btn btn-secondary"
-                onClick={() =>
-                  void onCopyText(
-                    `${rawBaseUrl(manifest, refPin)}/${selected.path}`,
-                    "Copied raw GitHub URL",
-                  )
-                }
-              >
-                <Icon name="link" small /> Copy URL
-              </button>
-
-              <button
-                type="button"
-                className="btn btn-primary"
-                onClick={() => void onCopyText(selected.content, `Copied ${selected.path}`)}
-              >
-                <Icon name="copy" small /> Copy markdown
-              </button>
-            </div>
-          </div>
-
-          <div
-            className="doc-viewport"
-            style={{ maxHeight: "calc(100dvh - 245px)" }}
-            data-testid="guides-doc-viewport"
-          >
-            {renderView === "rendered" ? (
-              <MarkdownView
-                content={selected.content}
-                docsByPath={docsByPath}
-                currentDocPath={selected.path}
-                blobBase={blobBase}
-              />
-            ) : (
-              <pre className="code-pre">{selected.content}</pre>
-            )}
-          </div>
-        </section>
+        <DocReader
+          manifest={manifest}
+          refPin={refPin}
+          doc={selected}
+          tag={selected.category}
+          summary={selected.summary}
+          ariaLabel="Guide reader"
+          titleTestId="guide-title"
+          viewportTestId="guides-doc-viewport"
+          renderView={renderView}
+          docsByPath={docsByPath}
+          onRenderViewChange={onRenderViewChange}
+          onCopyText={onCopyText}
+        />
       ) : null}
     </div>
   );
