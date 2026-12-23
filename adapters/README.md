@@ -22,12 +22,13 @@ Human catalog of optional, single-runtime adapter files for the operating prompt
 1. **Inspect active session capabilities:** Check live tools, slash commands, loaded skills, enabled plugins, hooks, MCP servers, and local instruction files; never assume an unlisted capability is enabled.
 2. **Defer to discovered native capabilities:** Follow matching active skills, plugins, or native tools directly without duplicating core workflows.
 3. **Fall back to core prompts when absent:** Load the matching reference or workflow from `prompts/ROOT.md` when no native capability applies or when running headlessly.
+4. **Preserve HIL alignment across runtime modes:** Use native planning, questioning, or approval surfaces to satisfy Class B pre-work Alignment Contracts and midstream interrupts without adding interview overhead to Class A chores; never let permissive runtime approval modes bypass midstream intent/security interrupts or Class C pre-merge gates, and in headless sessions escalate unmet alignment gates rather than guessing intent.
 
 ## Authoring a New Adapter
 
 Copy [_template.md](_template.md) to `<slug>.md` (lowercase hyphenated filename) and verify every contract rule before adding a row above:
 
 - **Evergreen discovery only:** Use dynamic environment discovery and link only verified official upstream docs; omit hardcoded slash commands, tool names, skill names, and plugin lists that drift across releases.
-- **Invariant safety:** Operate at precedence rank 3—yield to repository-local instructions and never weaken `ROOT.md` safety, truthfulness, or write-fence invariants.
+- **Invariant safety:** Operate at precedence rank 3—yield to repository-local instructions and never weaken `ROOT.md` safety, truthfulness, write-fence, or HIL alignment invariants.
 - **Strict isolation:** Name only the target harness family (zero cross-vendor mentions), include zero `.md` links (`chains = 0`), and exclude personal, organization, repository, operating-system, and host-path literals.
 - **Lean size and prose:** Target 12–22 lines (validator notice above 100 lines; strictly under 100 lines without a table of contents) and omit all-caps emphasis markers.
