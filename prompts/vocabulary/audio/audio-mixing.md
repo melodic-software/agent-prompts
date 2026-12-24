@@ -10,6 +10,7 @@
 - Broadcast and cinema stems (Dialogue/Music/Effects DME and filled M&E)
 - Loudness-matched reference A/B checks preventing fatigue and tonal drift
 - Mix-template bus discipline maintaining consistent phase and recall
+- Calibrated listening level / reference level (room speakers are set with a test signal, so that every mix is judged equally loud)
 
 ## Equalization and Dynamics Craft
 
@@ -49,3 +50,14 @@
 - Loudness range (LRA) compliance and dialogue-gated ITU-R BS.1770 anchors
 - Codec auditioning and lossy headroom proofing preventing clip overshoot
 - Album sequencing, PQ markers, ISRC metadata, and archival master stems
+- Loudness normalization (a whole program is turned up or down to one agreed loudness; compression changes loud against quiet)
+- Short-term loudness (over a sliding window of three seconds; momentary loudness uses 0.4 seconds)
+- Loudness-to-dialogue ratio vs. speech-to-background difference (how much louder the whole mix is than its speech vs. how much louder the speech is than everything under it, in loudness units)
+- Leq(m) (an average level weighted for the harsh upper middle tones, used to cap cinema trailers; not comparable with LUFS)
+
+## Film Mix Stages
+
+- Premix vs. final mix (an early mix of one group of sounds vs. speech, music, and effects balanced into the finished soundtrack)
+- Re-recording mixer / dubbing mixer (balances all prepared sound into the final mix)
+- Printmaster (the final combined soundtrack from which release versions are made)
+- Near-field mix / home mix (a version balanced on close speakers for listening at home)

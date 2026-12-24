@@ -19,6 +19,8 @@
 - Synchronized captions, subtitles, transcripts, and audio descriptions
 - Autoplay audio suppression and independent mute controls (WCAG 1.4.2)
 - Increased-contrast and forced-colors / high-contrast mode parity
+- SDH (subtitles for the deaf and hard of hearing: they also name speakers, sounds, and music)
+- Extended audio description vs. integrated description (the film pauses so that a description has enough time vs. the script itself says what matters in the picture)
 
 ## Operable
 

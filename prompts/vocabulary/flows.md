@@ -20,7 +20,7 @@ Full-stack interactive web products, SaaS applications, dashboards, and marketpl
 
 - **Modifier `AI Features` (Stages 2, 3, 4):** [ai-interaction-design](ux/ai-interaction-design.md), [agent-engineering](ai/agent-engineering.md), [ai-reliability](ai/ai-reliability.md), [ai-security](ai/ai-security.md), [ai-evals](ai/ai-evals.md)
 - **Modifier `Browser Performance` (Stages 2, 3, 4):** [browser-internals](engineering/browser-internals.md), [web-performance](engineering/web-performance.md), [runtime-performance](systems/runtime-performance.md)
-- **Modifier `Growth Telemetry` (Stages 0, 5):** [experimentation](product/experimentation.md), [retention-mechanics](product/retention-mechanics.md), [gamification](product/gamification.md), [copywriting](ux/copywriting.md)
+- **Modifier `Growth Telemetry` (Stages 0, 5):** [experimentation](product/experimentation.md), [retention-mechanics](product/retention-mechanics.md), [gamification](product/gamification.md), [copywriting](ux/copywriting.md), [marketing](product/marketing.md)
 - **Modifier `Data Visualizations` (Stages 2, 3):** [data-visualization](design/data-visualization.md), [information-retrieval](data/information-retrieval.md)
 
 | Stage | Goal | Specialist Roles | Vocabularies | Exit Gate |
@@ -51,6 +51,7 @@ Interactive games across genres and dimensions, progressing from paper rules and
 - **Modifier `Atmospheric Mechanics` (Stages 1, 2, 3):** [puzzle-mechanics](game-mechanics/puzzle-mechanics.md), [stealth-mechanics](game-mechanics/stealth-mechanics.md), [horror-mechanics](game-mechanics/horror-mechanics.md)
 - **Modifier `Custom GPU Pipeline` (Stages 2, 3, 4):** [gpu-programming](graphics/gpu-programming.md), [realtime-rendering](graphics/realtime-rendering.md), [light-transport](graphics/light-transport.md), [graphics-scalability](graphics/graphics-scalability.md), [game-math](games/game-math.md)
 - **Modifier `Narrative Cinematics` (Stages 0, 1, 2, 3):** [cutscene-design](games/cutscene-design.md), [screenwriting](video/screenwriting.md), [directing](video/directing.md), [camera-movement](video/camera-movement.md), [storyboarding](video/storyboarding.md), [cinematography](video/cinematography.md), [narrative-design](games/narrative-design.md), [video-editing](video/video-editing.md), [screen-formats](video/screen-formats.md)
+- **Modifier `Release Marketing` (Stages 3, 4, 5):** [marketing](product/marketing.md), [trailers](video/trailers.md)
 - **Modifier `Modular Tooling` (Stages 1, 2, 3, 4):** [game-tooling](games/game-tooling.md), [software-architecture](architecture/software-architecture.md), [developer-experience](engineering/developer-experience.md), [build-systems](engineering/build-systems.md)
 
 | Stage | Goal | Specialist Roles | Vocabularies | Exit Gate |
@@ -107,6 +108,7 @@ Linear visual storytelling from art direction, storyboarding, and cinematography
 - **Modifier `Animated Film` (Stages 0, 1, 2, 3):** [animation-production](video/animation-production.md)
 - **Modifier `Live Broadcast` (Stages 0, 2, 5):** [live-production](video/live-production.md)
 - **Modifier `Story World` (Stages 0, 1):** [story-settings](design/story-settings.md)
+- **Modifier `Trailer Cut` (Stages 0, 1, 3, 5):** [trailers](video/trailers.md), [marketing](product/marketing.md)
 - **Modifier `3D CGI Pipeline` (Stages 2, 3):** [camera-movement](video/camera-movement.md), [3d-asset-pipeline](graphics/3d-asset-pipeline.md), [character-animation](graphics/character-animation.md), [light-transport](graphics/light-transport.md), [pbr-materials](graphics/pbr-materials.md), [game-vfx](graphics/game-vfx.md)
 - **Modifier `2D Motion Pipeline` (Stages 2, 3):** [2d-animation](graphics/2d-animation.md), [2d-rendering](graphics/2d-rendering.md), [motion](design/motion.md), [typography](design/typography.md)
 - **Modifier `Generative Media` (Stages 1, 2, 3):** [generative-media](ai/generative-media.md), [concept-art](design/concept-art.md), [image-processing](graphics/image-processing.md)

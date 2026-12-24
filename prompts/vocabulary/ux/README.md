@@ -40,5 +40,5 @@ User research, information architecture, interaction flows, usability diagnostic
 
 | Title | File | Scope | Related | When to Load |
 | :--- | :--- | :--- | :--- | :--- |
-| Copywriting | [copywriting.md](copywriting.md) | Web | `ux-writing`, `behavioral-design`, `experimentation`, `ethical-design` | Competitive positioning, persuasive framing, conversion messaging, comprehension clarity, and rhetoric |
+| Copywriting | [copywriting.md](copywriting.md) | Web | `ux-writing`, `behavioral-design`, `experimentation`, `ethical-design`, `marketing` | Competitive positioning, persuasive framing, conversion messaging, comprehension clarity, and rhetoric |
 | UX Writing | [ux-writing.md](ux-writing.md) | Universal, Web | `copywriting`, `forms`, `ui-states`, `internationalization` | UI microcopy, plain-language labels, empty-state guidance, actionable error messages, and voice/tone |
