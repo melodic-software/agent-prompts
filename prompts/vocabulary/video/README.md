@@ -1,6 +1,6 @@
 # Video Production
 
-Screenwriting, series writing, film production, picture shapes, rights clearance, directing, screen acting, sequential storyboarding, cinematography optics and lighting, camera movement, editorial cutting, visual effects, stunts, animation production, live production, scene-referred compositing, color grading, and adaptive video streaming delivery.
+Screenwriting, series writing, film production, picture shapes, rights clearance, directing, screen acting, sequential storyboarding, cinematography optics and lighting, camera movement, editorial cutting, visual effects, stunts, animation production, live production, trailers, scene-referred compositing, color grading, and adaptive video streaming delivery.
 
 ## Vocabulary Index
 
