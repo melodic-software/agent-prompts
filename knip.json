@@ -1,12 +1,10 @@
 {
   "$schema": "https://unpkg.com/knip@6/schema.json",
   "vite": false,
-  "ignoreBinaries": ["vite", "tsc"],
   "workspaces": {
     "web": {
-      "entry": ["src/main.tsx", "scripts/build-manifest.mjs", "vite.config.ts", "tests/*.test.mjs"],
-      "project": ["src/**/*.{ts,tsx}", "scripts/**/*.mjs", "tests/**/*.mjs"],
-      "ignore": ["src/generated/**"]
+      "entry": ["src/main.tsx", "vite.config.ts", "tests/*.test.mjs"],
+      "project": ["src/**/*.{ts,tsx}", "scripts/**/*.mjs", "tests/**/*.mjs"]
     }
   }
 }
