@@ -15,8 +15,8 @@
 - Clear coat
 - Sheen / retroreflection
 - Anisotropy
-- Subsurface scattering (SSS / random-walk / screen-space)
-- Translucency / transmission
+- Subsurface scattering (SSS / random-walk / screen-space: light enters skin, wax, or marble, spreads inside, and comes out nearby, which makes the surface look soft)
+- Translucency / transmission / transmittance (light enters one side of a thin part, such as an ear, and leaves on the other)
 - Thin-film interference / iridescence
 - Measured BRDF datasets (gonioreflectometer tabulations)
 - Spectral vs. tristimulus RGB rendering error (metamerism and hue drift)

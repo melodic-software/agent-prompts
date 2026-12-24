@@ -81,5 +81,7 @@
 ## Look Development and Graphics QA
 
 - Look development / reference matching / A/B captures / blind review
+- Clay render (the model in one plain material without its textures, so that only the shape is judged)
+- Light rig rotation (all lamps turn around the model together, to see how it holds up from every side)
 - Visual regression testing / bisecting regressions
 - GPU frame capture (all graphics commands of one picture are recorded, so that each step can be inspected later)

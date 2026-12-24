@@ -24,6 +24,7 @@
 ## Direct Lighting, Composition, and Global Illumination
 
 - Direct lighting
+- Shading terminator (the border on a rounded surface where the lit side turns into the dark side)
 - Three-point lighting (key, fill, rim)
 - Motivated lighting
 - Area lights (LTC / linearly transformed cosines)
@@ -42,6 +43,14 @@
 - Lighting scenario (light baked in advance for one state, such as an hour of the day or lamps on, and switched while the game runs)
 - Pre-baked multi-direction ambient irradiance light-fields mixed dynamically for flickering canopy light inside interiors and cockpits
 - Image-based lighting (IBL) / prefiltered environment maps (split-sum)
+
+## Captured Light
+
+- Light probe image / HDRI of a place (one all-round picture that holds the true brightness of a real place; not the light probes of a game engine, which store light at points in a scene)
+- Chrome ball / mirror ball (a shiny ball photographed on set; its reflection shows the lamps, windows, and dark areas around it)
+- Gray ball (a matte ball photographed in the same place; it shows how the light falls on a plain surface)
+- Unclipped HDRI (the sun and lamps keep their real strength instead of being cut off at white)
+- Sun or lamp taken out of an HDRI (the brightest spot is painted out and a light of matching strength replaces it, so that it can cast shadows and be moved)
 
 ## Shadows, Occlusion, and Reflections
 
