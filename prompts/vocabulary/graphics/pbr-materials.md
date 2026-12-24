@@ -24,8 +24,8 @@
 
 ## Surface Detail, Texturing, and Layering
 
-- Normal mapping (tangent-space vs. object-space, MikkTSpace)
-- Bump / height maps
+- Normal mapping (a picture of surface directions changes how light falls, but not the shape, so the outline stays flat; tangent-space vs. object-space, MikkTSpace)
+- Bump / height maps (a gray picture of heights; used as a bump map it changes only the shading, like a normal map)
 - Parallax occlusion mapping (POM)
 - Tessellation (the graphics card cuts a coarse shape into many small triangles)
 - Displacement mapping (a height picture moves the surface itself, so bumps are real shape; often used with tessellation)
