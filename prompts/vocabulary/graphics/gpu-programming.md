@@ -9,7 +9,7 @@
 - Staging and ring-buffer host-to-device upload streams
 - Multi-frame-in-flight fence synchronization and per-frame ring reclamation
 - Async GPU-to-CPU readback queues without pipeline-flush stalls
-- Zero-engine and browser GPU device-lost detection and resource recreation
+- Zero-engine and browser GPU device-lost detection and resource recreation (the system or browser takes the graphics card away while the program runs, and the program has to notice and load its pictures again)
 - Device-pixel-ratio (DPR) canvas-resize and swapchain target synchronization
 - External video, canvas, and hardware-surface texture zero-copy import
 - Persistent buffer mapping and explicit cache-flush / invalidate coherency
