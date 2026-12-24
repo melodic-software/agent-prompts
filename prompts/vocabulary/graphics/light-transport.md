@@ -46,7 +46,7 @@
 
 ## Captured Light
 
-- Light probe image / HDRI of a place vs. light probes in a game engine (one all-round picture with the true brightness of a place vs. points in a scene where light was worked out in advance)
+- Light probe image / HDRI of a place (one all-round picture that holds the true brightness of a real place; not the light probes of a game engine, which store light at points in a scene)
 - Chrome ball / mirror ball (a shiny ball photographed on set; its reflection shows the lamps, windows, and dark areas around it)
 - Gray ball (a matte ball photographed in the same place; it shows how the light falls on a plain surface)
 - Unclipped HDRI (the sun and lamps keep their real strength instead of being cut off at white)

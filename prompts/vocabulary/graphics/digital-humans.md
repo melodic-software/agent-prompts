@@ -36,7 +36,7 @@
 ## Eyes
 
 - Sclera, iris, and cornea (the white of the eye, its colored part, and the clear front that bends light and mirrors lamps sharply)
-- Limbus / limbal ring (the dark ring around the iris; the cornea bends light away from it, so it changes with the lamp and the viewing angle)
+- Limbus / limbal ring (the dark ring around the iris; the cornea bends light away from it, so it changes with the lamp)
 - Iris caustic (a bright patch on the side of the iris away from the lamp, where the cornea gathers the light)
 - Tear line (the thin wet edge between eyeball and lid; it catches highlights and softens the border)
 - Eye reflection occlusion (lids and lashes block part of what the eye would mirror; without it the eye does not seem to belong to the face)
