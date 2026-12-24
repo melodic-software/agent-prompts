@@ -88,7 +88,7 @@ function loadForbiddenLiterals() {
     "cdn.jsdelivr.net",
   ];
   const denyFile = process.env.CHECK_PROMPTS_DENY_FILE;
-  if (!denyFile || !fs.existsSync(denyFile)) return forbidden;
+  if (!denyFile) return forbidden;
   const extra = fs
     .readFileSync(denyFile, "utf8")
     .split(/\r?\n/)
