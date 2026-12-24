@@ -138,6 +138,12 @@ function restoreElementFocus(
   }
 }
 
+function isEventInsideAnchor(event: MouseEvent, anchor: HTMLElement): boolean {
+  const path = typeof event.composedPath === "function" ? event.composedPath() : null;
+  if (path && path.length > 0 && path.includes(anchor)) return true;
+  return anchor.contains(event.target as Node);
+}
+
 export interface UsePopoverOptions {
   readonly onEscape?: (event: KeyboardEvent) => void;
   readonly triggerRef?: RefObject<HTMLElement | null>;
@@ -168,7 +174,8 @@ export function usePopover(
   useEffect(() => {
     if (!open) return;
     function onDocClick(event: MouseEvent) {
-      if (anchorRef.current && !anchorRef.current.contains(event.target as Node)) setOpen(false);
+      const anchor = anchorRef.current;
+      if (anchor && !isEventInsideAnchor(event, anchor)) setOpen(false);
     }
     function onKeyDown(event: KeyboardEvent) {
       if (event.key === "Escape") handleEscape(event);

@@ -210,6 +210,7 @@ export function useAppState(manifest: Manifest) {
         applyVocabRoute: vocab.applyVocabRoute,
       }),
     showToast,
+    searchTextKey: nav === "rules" ? docs.ruleSearch : nav === "guides" ? docs.guidesSearch : "",
     extraPromptSlugs: localPrompts.map((p) => p.slug),
   });
 

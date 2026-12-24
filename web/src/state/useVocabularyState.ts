@@ -172,9 +172,7 @@ export function useVocabularyState(options: {
   );
 
   function hydrateRouteSelection(sel: readonly string[]) {
-    if (sel.length === 0) return;
     const valid = resolveVocabSlugs(allVocabs, sel);
-    if (valid.length === 0) return;
     setSelectedVocabIds((prev) =>
       Array.from(new Set([...valid, ...prev.filter((id) => id.startsWith("local-"))])),
     );

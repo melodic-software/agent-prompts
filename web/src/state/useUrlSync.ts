@@ -106,6 +106,12 @@ function isDefaultEmptyHash(rawHash: string): boolean {
   return trimmed === "" || trimmed === "#" || trimmed === "#/";
 }
 
+function writeHistoryHash(routeHash: string, replace: boolean): void {
+  if (routeHash === (window.location.hash ?? "")) return;
+  if (replace) window.history.replaceState(null, "", routeHash);
+  else window.history.pushState(null, "", routeHash);
+}
+
 function escapeAttrValue(value: string): string {
   if (typeof CSS !== "undefined" && typeof CSS.escape === "function") return CSS.escape(value);
   return value.replaceAll("\\", "\\\\").replaceAll('"', '\\"');
@@ -328,18 +334,19 @@ export interface UseUrlSyncOptions {
   readonly route: AppRoute;
   readonly applyRoute: (route: AppRoute) => void;
   readonly showToast: ShowToastFn;
-  readonly onHashSection?: (section: string) => void;
+  readonly searchTextKey?: string;
   readonly extraPromptSlugs?: ReadonlySet<string> | readonly string[];
 }
 
 export function useUrlSync(options: UseUrlSyncOptions): void {
-  const { manifest, route, applyRoute, showToast, onHashSection, extraPromptSlugs } = options;
+  const { manifest, route, applyRoute, showToast, searchTextKey = "", extraPromptSlugs } = options;
 
   const hydratedRef = useRef(false);
   const mountedSyncDoneRef = useRef(false);
   const pendingUrlSyncTokenRef = useRef(0);
   const handledSyncTokenRef = useRef(0);
   const prevRouteRef = useRef<AppRoute | null>(null);
+  const prevSearchKeyRef = useRef(searchTextKey);
   const lastKnownHashRef = useRef<string | null>(null);
   const latestRouteRef = useRef(route);
   latestRouteRef.current = route;
@@ -359,10 +366,6 @@ export function useUrlSync(options: UseUrlSyncOptions): void {
     prevRouteRef.current = parsed.route;
     applyRoute(parsed.route);
     setSyncToken(nextToken);
-  });
-
-  const notifyHashSection = useEffectEvent((section: string) => {
-    onHashSection?.(section);
   });
 
   useEffect(() => {
@@ -397,26 +400,25 @@ export function useUrlSync(options: UseUrlSyncOptions): void {
   const routeHash = serializeRoute(route);
 
   useEffect(() => {
-    if (!hasBrowserRouting()) return;
+    if (!hasBrowserRouting() || syncToken < pendingUrlSyncTokenRef.current) return;
     const activeRoute = latestRouteRef.current;
-    if (syncToken < pendingUrlSyncTokenRef.current) return;
     if (handledSyncTokenRef.current < syncToken || !mountedSyncDoneRef.current) {
       handledSyncTokenRef.current = syncToken;
       mountedSyncDoneRef.current = true;
       prevRouteRef.current = activeRoute;
+      prevSearchKeyRef.current = searchTextKey;
       return;
     }
-    const currentHash = window.location.hash ?? "";
-    if (routeHash !== currentHash) {
-      if (shouldReplaceHistory(prevRouteRef.current, activeRoute)) {
-        window.history.replaceState(null, "", routeHash);
-      } else {
-        window.history.pushState(null, "", routeHash);
-      }
-    }
+    const searchChanged =
+      prevRouteRef.current?.kind === activeRoute.kind && prevSearchKeyRef.current !== searchTextKey;
+    writeHistoryHash(
+      routeHash,
+      searchChanged || shouldReplaceHistory(prevRouteRef.current, activeRoute),
+    );
     lastKnownHashRef.current = routeHash;
     prevRouteRef.current = activeRoute;
-  }, [routeHash, syncToken]);
+    prevSearchKeyRef.current = searchTextKey;
+  }, [routeHash, syncToken, searchTextKey]);
 
   const scrollSection = route.kind === "rule" || route.kind === "guide" ? route.section : null;
   const scrollDocKey =
@@ -427,7 +429,6 @@ export function useUrlSync(options: UseUrlSyncOptions): void {
     void scrollDocKey;
     if (scrollSection) {
       return scheduleFrame(() => {
-        notifyHashSection(scrollSection);
         scrollSectionTarget(scrollSection);
       });
     }

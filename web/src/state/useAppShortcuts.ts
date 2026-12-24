@@ -88,7 +88,6 @@ export interface UseAppShortcutsOptions {
   readonly onOpenPicker: () => void;
   readonly onOpenShortcuts?: () => void;
   readonly canCopyPrompt?: boolean;
-  readonly onCopyActive?: (() => void) | null;
 }
 
 export function useAppShortcuts(options: UseAppShortcutsOptions) {
@@ -104,20 +103,11 @@ export function useAppShortcuts(options: UseAppShortcutsOptions) {
     onOpenPicker,
     onOpenShortcuts,
     canCopyPrompt,
-    onCopyActive,
   } = options;
-  const hasExplicitCopyHandler = "onCopyActive" in options;
 
   useEffect(() => {
     function triggerCopy(event: KeyboardEvent) {
-      if (isEditableContext(event) || hasOpenDialog()) return;
-      if (hasExplicitCopyHandler) {
-        if (!onCopyActive) return;
-        event.preventDefault();
-        onCopyActive();
-        return;
-      }
-      if (!(canCopyPrompt ?? true)) return;
+      if (hasOpenDialog() || !(canCopyPrompt ?? true)) return;
       event.preventDefault();
       const { text } = buildAssembledPrompt({
         manifest,
@@ -158,7 +148,5 @@ export function useAppShortcuts(options: UseAppShortcutsOptions) {
     onOpenPicker,
     onOpenShortcuts,
     canCopyPrompt,
-    onCopyActive,
-    hasExplicitCopyHandler,
   ]);
 }

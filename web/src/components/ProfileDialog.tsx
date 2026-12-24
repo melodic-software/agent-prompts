@@ -58,6 +58,7 @@ export function ProfileDialog(props: ProfileDialogProps) {
   const [editingId, setEditingId] = useState(activeProfileId);
   const [confirmDelete, setConfirmDelete] = useState(false);
   const [pendingImportFile, setPendingImportFile] = useState<File | null>(null);
+  const [pendingAction, setPendingAction] = useState<{ readonly run: () => void } | null>(null);
 
   const selected = findProfile(profiles, editingId);
   const [edits, setEdits] = useState<{
@@ -80,13 +81,19 @@ export function ProfileDialog(props: ProfileDialogProps) {
   useEffect(() => {
     if (!open) {
       setPendingImportFile(null);
+      setPendingAction(null);
       return;
     }
     setEditingId(activeProfileId);
     setEdits(null);
     setConfirmDelete(false);
     setPendingImportFile(null);
+    setPendingAction(null);
   }, [open, activeProfileId]);
+
+  useEffect(() => {
+    if (!isDirty || confirmingClose) setPendingAction(null);
+  }, [isDirty, confirmingClose]);
 
   function setDraft(next: Profile) {
     setEdits({ source: selected, draft: next });
@@ -96,6 +103,36 @@ export function ProfileDialog(props: ProfileDialogProps) {
     setEditingId(profileId);
     setEdits(null);
     setConfirmDelete(false);
+    setPendingAction(null);
+  }
+
+  function guardDirty(action: () => void) {
+    if (!isDirty) {
+      action();
+      return;
+    }
+    cancelDiscard();
+    setPendingAction({ run: action });
+  }
+
+  function handleSelectProfile(profileId: string) {
+    if (profileId === draft?.id) return;
+    guardDirty(() => selectProfileToEdit(profileId));
+  }
+
+  function handleCancelDiscard() {
+    setPendingAction(null);
+    cancelDiscard();
+  }
+
+  function handleConfirmDiscard() {
+    if (pendingAction) {
+      const next = pendingAction;
+      setPendingAction(null);
+      next.run();
+      return;
+    }
+    confirmDiscard();
   }
 
   function handleSubmit(event: React.FormEvent<HTMLFormElement>) {
@@ -139,9 +176,9 @@ export function ProfileDialog(props: ProfileDialogProps) {
 
         <div className="dialog-body">
           <ProfileDialogBanners
-            confirmingClose={confirmingClose}
-            onCancelDiscard={cancelDiscard}
-            onConfirmDiscard={confirmDiscard}
+            confirmingClose={confirmingClose || pendingAction !== null}
+            onCancelDiscard={handleCancelDiscard}
+            onConfirmDiscard={handleConfirmDiscard}
             pendingImportFile={pendingImportFile}
             onCancelImport={() => setPendingImportFile(null)}
             onConfirmImport={() => {
@@ -158,8 +195,8 @@ export function ProfileDialog(props: ProfileDialogProps) {
             <ProfileSidebar
               profiles={profiles}
               activeId={draft?.id}
-              onCreate={() => selectProfileToEdit(onCreateProfile())}
-              onSelect={selectProfileToEdit}
+              onCreate={() => guardDirty(() => selectProfileToEdit(onCreateProfile()))}
+              onSelect={handleSelectProfile}
               onExportJson={onExportJson}
               onSelectImportFile={setPendingImportFile}
             />
@@ -232,7 +269,9 @@ export function ProfileDialog(props: ProfileDialogProps) {
                     <button
                       type="button"
                       className="btn btn-secondary btn-sm"
-                      onClick={() => selectProfileToEdit(onDuplicateProfile(draft).id)}
+                      onClick={() =>
+                        guardDirty(() => selectProfileToEdit(onDuplicateProfile(draft).id))
+                      }
                     >
                       Duplicate to custom
                     </button>

@@ -418,13 +418,20 @@ describe("state hooks", () => {
     const send = (type, key) =>
       act(() => fakes.document.dispatchEvent(Object.assign(new Event(type), { key })));
     let inside = true;
-    hook.current.anchorRef.current = { contains: () => inside };
+    const anchor = { contains: () => inside };
+    hook.current.anchorRef.current = anchor;
 
     await show();
     await send("click");
     await send("keydown", "a");
     assert.equal(hook.current.open, true);
     inside = false;
+    await act(() =>
+      fakes.document.dispatchEvent(
+        Object.assign(new Event("click"), { composedPath: () => [anchor, fakes.document] }),
+      ),
+    );
+    assert.equal(hook.current.open, true);
     await send("click");
     assert.equal(hook.current.open, false);
     await show();
@@ -890,26 +897,72 @@ describe("state hooks", () => {
       section: "overview",
     });
 
+    const callsBeforeSearch = env.calls.length;
     await act(() => hook.current.setRuleSearch(secondRule.path));
     assert.deepEqual(hook.current.currentRoute, {
       kind: "rule",
       rulePath: ruleDocToRoutePath(secondRule),
       section: null,
     });
-    assert.equal(env.location.hash, serializeRoute(hook.current.currentRoute));
+    const searchedHash = serializeRoute(hook.current.currentRoute);
+    assert.equal(env.location.hash, searchedHash);
+    assert.deepEqual(env.calls.slice(callsBeforeSearch), [{ type: "replace", url: searchedHash }]);
 
+    const callsBeforeClear = env.calls.length;
     await act(() => hook.current.setRuleSearch(""));
     assert.deepEqual(hook.current.currentRoute, {
       kind: "rule",
       rulePath: ruleDocToRoutePath(firstRule),
       section: "overview",
     });
+    const restoredHash = serializeRoute(hook.current.currentRoute);
+    assert.deepEqual(env.calls.slice(callsBeforeClear), [{ type: "replace", url: restoredHash }]);
 
+    const callsBeforeSelect = env.calls.length;
     await act(() => {
       hook.current.setSelectedRuleId(secondRule.id);
       hook.current.setActiveRuleSection("details");
     });
     assert.equal(hook.current.selectedRuleId, secondRule.id);
     assert.equal(hook.current.activeRuleSection, "details");
+    assert.deepEqual(env.calls.slice(callsBeforeSelect), [
+      { type: "push", url: serializeRoute(hook.current.currentRoute) },
+    ]);
+  });
+
+  test("popstate on vocabulary routes restores empty and non-empty sel while preserving local slugs", async (t) => {
+    const env = installRoutingFakes(t, "#/vocabulary/domains");
+    const hook = await renderHook(() => useAppState(manifest));
+
+    await act(() =>
+      hook.current.vocab.saveLocalVocab({
+        existingSlug: null,
+        title: "Local Slice",
+        cluster: "",
+        summary: "",
+        body: "- term",
+      }),
+    );
+    const localSlug = hook.current.vocab.localVocabs[0].slug;
+    assert.deepEqual(hook.current.vocab.selectedVocabIds, [localSlug]);
+
+    env.location.hash = `#/vocabulary/domains?sel=${FIRST},${SECOND}`;
+    await act(() => fakes.window.dispatchEvent(new Event("popstate")));
+    assert.deepEqual(hook.current.vocab.selectedVocabIds, [FIRST, SECOND, localSlug]);
+
+    env.location.hash = "#/vocabulary/domains";
+    await act(() => fakes.window.dispatchEvent(new Event("popstate")));
+    assert.deepEqual(hook.current.vocab.selectedVocabIds, [localSlug]);
+
+    env.location.hash = `#/vocabulary/flows?sel=${THIRD}`;
+    await act(() => fakes.window.dispatchEvent(new Event("popstate")));
+    assert.deepEqual(hook.current.vocab.selectedVocabIds, [THIRD, localSlug]);
+
+    await act(() => hook.current.vocab.deleteLocalVocab(localSlug));
+    assert.deepEqual(hook.current.vocab.selectedVocabIds, [THIRD]);
+
+    env.location.hash = "#/vocabulary/flows";
+    await act(() => fakes.window.dispatchEvent(new Event("popstate")));
+    assert.deepEqual(hook.current.vocab.selectedVocabIds, []);
   });
 });
