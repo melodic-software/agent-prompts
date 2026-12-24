@@ -6,7 +6,7 @@
 - Toy / feel prototype (core 30-second verb sandbox)
 - Prototype quarantine (strictly isolating throwaway exploration code from production architecture to prevent technical debt)
 - Greybox / blockout playability milestone
-- First-playable (end-to-end core loop proof)
+- First-playable (end-to-end core loop proof; some mean a rough version in which everything can be played, others the first levels good enough to sell)
 - Pre-production greenlight gate (formal proof of fun, art target, technical feasibility, and scope before scaling full production)
 - Vertical slice (ship-quality representative cross-section)
 - Vertical-slice end-to-end pipeline proof (validating asset authoring, build automation, and runtime budgets through every department)
@@ -51,7 +51,7 @@
 - Corrupt-save, power-loss, and mid-write recovery testing
 - Suspend-resume, sleep-wake, and controller-disconnect stress checks
 - Frame-pacing, shader-stutter, and cold-boot hitch profiling
-- Platform certification and technical-requirements compliance
+- Platform certification and technical-requirements compliance (the console maker's own test before release)
 - Platform cert edge cases (license revocation, storage-full / sign-out save)
 - Platform cert runtime gates (suspend-resume timeouts, UGC blocklists)
 - Age-rating content review and regional compliance audits

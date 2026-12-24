@@ -30,7 +30,7 @@
 - Cognitive walkthrough
 - Pragmatic Usability Rating by Experts (PURE) friction scoring
 - Defect severity rating (frequency × impact × persistence)
-- Moderated vs. unmoderated usability testing
+- Moderated vs. unmoderated usability testing (somebody watches live vs. people do the tasks alone and are recorded)
 - Assistive-technology usability testing (screen readers, switch access, voice control)
 - Think-aloud protocol (concurrent and retrospective)
 - RITE method / rapid iterative testing and evaluation (fix a clear problem at once and check the fix with the next participant)

@@ -1,0 +1,37 @@
+# Game Publishing
+
+## Money in a Contract
+
+- Gross vs. net revenue (all that buyers paid vs. what is left after the store's part and other costs; in some contracts "gross" means what reaches the publisher)
+- Revenue share (how each sale is split among store, publisher, and maker)
+- Advance (money paid before release out of the game's later earnings)
+- Recoup first vs. share from the first sale (the publisher gets its money back before the maker earns anything vs. both are paid while the advance is earned back)
+- Markup on an advance (an extra percentage that must also be earned back)
+
+## Price and Refunds
+
+- Refund window vs. refund rate (the time in which a buyer may give a game back vs. returned copies divided by copies bought in the same period)
+- Payment chargeback (a buyer gets the money back through the bank or card company, and the seller may owe a fee)
+- Discount cooldown (days in which a store allows no new discount, for example after a release or a higher price)
+- Pay what you want vs. free to play (the buyer sets the price, sometimes above a minimum, vs. costs nothing to start and sells things inside)
+
+## After the First Week
+
+- Long tail of sales (what a game earns in the months and years after release)
+- Back catalog (older works that still bring in money)
+- Expansion vs. supporter pack (more game vs. small extras bought to say thanks)
+- Attach rate (the share of a game's buyers who also buy an extra)
+- Season pass (one payment for extras that come out later; a season itself is a stretch of time with new things to play)
+- Public roadmap (a plan of what may come, shown to players; avoid firm promises that depend on sales)
+
+## Listening to Players
+
+- Recent vs. lifetime review score (the last 30 days vs. everything since release)
+- Megathread (one marked discussion for a hot topic, so that it does not fill the rest of the forum)
+- Sentiment report (a short summary of what players feel about a topic, how strongly, and what they ask for)
+- De-escalation (calming a quarrel: pause, name the problem, and show that the feeling was heard)
+
+## When Sales End
+
+- Retiring a game from sale (it leaves the store, while people who own it can still install and start it)
+- Source release (the code is given out, so that others can study the game and keep it running)

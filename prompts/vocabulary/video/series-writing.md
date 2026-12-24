@@ -20,6 +20,7 @@
 - Act out (the last moment before a break, built so that people return)
 - Cliffhanger (an ending left open at a tense moment so that the audience comes back)
 - Tag (a short scene after the story is solved, often one last joke)
+- Bumper (a few seconds between a program and its break, often with the title and a bit of the theme music)
 
 ## Who Writes It
 

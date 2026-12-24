@@ -2,12 +2,13 @@
 
 ## Adaptive and Dynamic Music
 
-- Adaptive / dynamic music systems
-- Horizontal re-sequencing
-- Beat- and bar-quantized transitions
+- Adaptive / dynamic music systems (music that answers what happens in play; chance alone does not count)
+- Horizontal re-sequencing (whole sections are put in a new order)
+- Beat- and bar-quantized transitions (the change waits for the next beat or bar)
+- Vamp (a few bars repeat until the signal to go on)
 - Transition matrices
 - Exit / entry cues
-- Musical stingers
+- Musical stingers (a very short piece of music that marks a moment)
 - Vertical remixing (layered stems)
 - Parameter-driven stem crossfades
 - Real-time parameter controls (RTPCs)
@@ -22,7 +23,8 @@
 - Procedural sound synthesis
 - Surface-material footstep and impact switches
 - Randomized pitch / volume / filter variation
-- Round-robin / shuffle containers
+- Round-robin / shuffle containers (versions of a sound play in a fixed order vs. at random, but each once before any returns)
+- Auditory icon (an everyday sound that resembles what it stands for, such as a heartbeat)
 - Playback cooldowns / instance throttling
 - Anti-fatigue shaping
 
@@ -30,7 +32,7 @@
 
 - Mix snapshots / mix states
 - State-driven bus transitions
-- Dynamic importance / HDR mixing
+- Dynamic importance / HDR mixing (the most important or loudest sounds win, and the rest step back)
 - Dynamic-range mix presets (home theater, headphones, late-night)
 - Sound priority / audio prioritization
 - Voice limiting
@@ -40,3 +42,10 @@
 - Polyphony caps
 - Audio-bank streaming vs. memory-resident SFX
 - Dialogue localization / subtitle synchronization
+
+## Purpose, Timing, and Safe Loudness
+
+- IEZA framework (a research framework with four kinds of game sound: interface, effect, zone for the place, and affect for the mood)
+- Look-ahead scheduling (sounds are planned a moment early on the exact audio clock, because the program's own timer is unsteady)
+- Output latency (the time from handing over a sound until the speaker plays it)
+- Weekly sound allowance (how much sound in a week is held safe for the ears, shown as the share already used)

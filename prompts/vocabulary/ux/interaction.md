@@ -4,8 +4,8 @@
 
 - Affordance vs. signifier (an action that a thing makes possible vs. the visible cue that tells people about it)
 - False affordances and hidden affordances
-- Gulf of Execution
-- Gulf of Evaluation
+- Gulf of Execution (how do I do it?)
+- Gulf of Evaluation (did it work, and what is happening now?)
 - Semantic distance
 - Discoverability
 - Natural mapping

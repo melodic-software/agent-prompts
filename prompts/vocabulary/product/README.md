@@ -1,6 +1,6 @@
 # Product
 
-Product discovery, requirements framing, controlled experimentation, retention strategy, and behavioral progression systems.
+Product discovery, requirements framing, project planning, controlled experimentation, retention strategy, and behavioral progression systems.
 
 ## Vocabulary Index
 
@@ -10,6 +10,7 @@ Product discovery, requirements framing, controlled experimentation, retention s
 | :--- | :--- | :--- | :--- | :--- |
 | Product Discovery | [product-discovery.md](product-discovery.md) | Universal | `product-requirements`, `usability`, `experimentation`, `domain-modeling` | Problem framing, breadboarding, cheap alignment prototyping, opportunity trees, and assumption testing |
 | Product Requirements | [product-requirements.md](product-requirements.md) | Universal | `product-discovery`, `user-flows`, `software-qualities`, `technical-documentation` | Scoping, PRDs, functional/non-functional contracts, acceptance criteria, rollout gates, and risk tradeoffs |
+| Project Planning | [project-planning.md](project-planning.md) | Universal | `product-discovery`, `product-requirements`, `studio-roles`, `game-production` | Shaping a plan, guessing how long work takes, deciding as a group, working without crunch, and looking back |
 
 ### Growth
 
