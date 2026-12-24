@@ -14,7 +14,7 @@ Sequential storyboarding, cinematography optics and lighting, editorial cutting,
 
 | Title | File | Scope | Related | When to Load |
 | :--- | :--- | :--- | :--- | :--- |
-| Cinematography | [cinematography.md](cinematography.md) | Media, 3D | `storyboarding`, `video-editing`, `color-grading`, `game-cameras` | Shot-size grammar, lenses/exposure/sensors, blocking, camera movement, coverage, and cinematic lighting contrast |
+| Cinematography | [cinematography.md](cinematography.md) | Media, 3D | `storyboarding`, `video-editing`, `color-grading`, `game-cameras`, `digital-humans` | Shot-size grammar, lenses/exposure/sensors, blocking, camera movement, coverage, portrait light patterns, and cinematic lighting contrast |
 | Video Editing | [video-editing.md](video-editing.md) | Media | `storyboarding`, `cinematography`, `compositing`, `sound-design` | Editorial cut stages, continuity/montage pacing, NLE mechanics, J/L cuts, timecode, proxies, and non-destructive authoring |
 | Compositing | [compositing.md](compositing.md) | 2D, 3D, Media | `color-grading`, `image-processing`, `video-editing`, `game-vfx` | Scene-referred linear alpha math, keying/matting, rotoscoping, matchmove tracking, lens distortion, and optical integration |
 | Color Grading | [color-grading.md](color-grading.md) | Media | `color-science`, `compositing`, `cinematography`, `video-streaming` | ACES color-managed looks, primary continuity matching, secondary sculpting, scopes, HDR trims, and broadcast delivery |

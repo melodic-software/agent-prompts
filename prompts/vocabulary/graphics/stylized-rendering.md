@@ -4,7 +4,7 @@
 
 - Cel / toon quantized irradiance bands
 - 1D stepped diffuse ramp textures (artist-authored shadow terminators)
-- Half-Lambert and wrapped diffuse shading (softening harsh shadow dropoff)
+- Half-Lambert and wrapped diffuse shading / wrap lighting (light reaches a little past the usual shadow edge, softening harsh shadow dropoff)
 - Gooch warm-to-cool technical and illustrative shading
 - Artistic shadow-line custom normal editing (sculpted face-shadow control)
 - Shadow-threshold SDF face masks (clean directional cast shapes)
