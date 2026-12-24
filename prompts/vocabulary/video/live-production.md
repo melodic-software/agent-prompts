@@ -5,7 +5,7 @@
 - Gallery / control room (where the director watches every camera and the live cut happens)
 - Program vs. preview (the picture viewers receive now vs. the one lined up to go out next, seen only by the crew)
 - Switcher / vision mixer (the device that chooses which camera or graphic goes out, and also its operator)
-- Downstream key vs. upstream key (a graphic over the final mix that stays through every cut vs. one tied to a single camera)
+- Downstream key vs. upstream key (a graphic laid over the finished mix, so it stays through every change of camera, vs. one added inside the mix, where a transition can keep it, change it, or take it away)
 - Quad split (one crew screen shows four cameras at once)
 - Isolated recording / ISO (each camera is also recorded separately beside the finished program)
 - Genlock (one shared clock makes cameras and screens start every frame together; timecode only labels the frames)
