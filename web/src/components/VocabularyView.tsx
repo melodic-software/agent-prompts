@@ -175,10 +175,6 @@ export function VocabularyView(props: VocabularyViewProps) {
     void props.onCopyText(url, "Copied shareable link", () => markCopied("tray-link"));
   }
 
-  function handleCopyStageBrief(text: string, label: string) {
-    void props.onCopyText(text, `Copied brief for ${label}`);
-  }
-
   function openCurator(mode: "recommend" | "import", domainSlug?: string | null) {
     setCuratorDomainSlug(domainSlug ?? vocab.activeDomainSlug ?? null);
     setCuratorMode(mode);
@@ -290,7 +286,6 @@ export function VocabularyView(props: VocabularyViewProps) {
         onInspect={handleInspect}
         onDrillDomain={handleDrillDomain}
         onCopySingle={handleCopySingle}
-        onCopyStageBrief={handleCopyStageBrief}
         onOpenRecommend={(slug) => openCurator("recommend", slug)}
         onOpenOrchestrate={setOrchestrateTarget}
       />

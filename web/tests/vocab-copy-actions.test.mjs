@@ -36,19 +36,40 @@ const flow = {
 };
 const allModifierIds = new Set(["second", "first", "elsewhere"]);
 
+const flowProps = {
+  flows: [flow],
+  activeFlow: flow,
+  activeStage: 1,
+  activeModifierIds: allModifierIds,
+  vocabBySlug: new Map(manifest.vocabularies.map((v) => [v.slug, v])),
+  selectedVocabSet: new Set(),
+  copyMode: "terms",
+  rawBase,
+  onBack: noop,
+  onSelectFlow: noop,
+  onSelectStage: noop,
+  onToggleModifier: noop,
+  onLoadStage: noop,
+  onAddStage: noop,
+  onCopyText: noop,
+  onInspect: noop,
+};
+
 const doc = {
   ...manifest.vocabularies[0],
   title: "Sample",
   content: "# Sample\n\n## Anatomy\n\n- X-height\n- Ink traps (corner notches)",
 };
 
-function findProps(node, matches) {
+function findElement(node, matches) {
   if (Array.isArray(node)) {
-    return node.reduce((found, child) => found ?? findProps(child, matches), null);
+    return node.reduce((found, child) => found ?? findElement(child, matches), null);
   }
   if (!node?.props) return null;
-  return matches(node.props) ? node.props : findProps(node.props.children, matches);
+  return matches(node.props) ? node : findElement(node.props.children, matches);
 }
+
+const findProps = (node, matches) => findElement(node, matches)?.props;
 
 function Probe({ run }) {
   const tree = run.component(run.props);
@@ -90,34 +111,19 @@ describe("vocabulary copy actions", () => {
   });
   after(() => server.close());
 
+  function renderWithSteps(component, props, steps) {
+    const run = { component, props, steps: [...steps] };
+    return renderToStaticMarkup(createElement(Probe, { run }));
+  }
+
   async function renderSteps(name, props, steps = []) {
     const module = await server.ssrLoadModule(`/src/components/${name}.tsx`);
-    const run = { component: module[name], props, steps: [...steps] };
-    return renderToStaticMarkup(createElement(Probe, { run }));
+    return renderWithSteps(module[name], props, steps);
   }
 
   test("flow detail labels modifier slices by their first source and shows stage totals", async () => {
     const module = await server.ssrLoadModule("/src/components/VocabFlowStageFocus.tsx");
-    const html = renderToStaticMarkup(
-      createElement(module.VocabFlowDetail, {
-        flows: [flow],
-        activeFlow: flow,
-        activeStage: 1,
-        activeModifierIds: allModifierIds,
-        vocabBySlug: new Map(manifest.vocabularies.map((v) => [v.slug, v])),
-        selectedVocabSet: new Set(),
-        copyMode: "terms",
-        rawBase,
-        onBack: noop,
-        onSelectFlow: noop,
-        onSelectStage: noop,
-        onToggleModifier: noop,
-        onLoadStage: noop,
-        onAddStage: noop,
-        onCopyStageBrief: noop,
-        onInspect: noop,
-      }),
-    );
+    const html = renderToStaticMarkup(createElement(module.VocabFlowDetail, flowProps));
     assert.equal(html.match(/Modifier: First</g)?.length, 1);
     assert.equal(html.match(/Modifier: Second</g)?.length, 1);
     assert.ok(!html.includes("Modifier: Elsewhere"));
@@ -125,6 +131,41 @@ describe("vocabulary copy actions", () => {
     assert.match(buttonMarkup(html, "flow-copy-link-btn"), /class="btn btn-secondary btn-sm"/);
     assert.match(buttonMarkup(html, "flow-copy-raw-url-btn"), /class="btn btn-quiet btn-sm"/);
     assert.match(html, /class="btn btn-secondary btn-sm"><svg[^>]*>.*?<\/svg> ?Copy Stage Brief</);
+  });
+
+  test("stage totals use the singular for a stage with one slice", async () => {
+    const module = await server.ssrLoadModule("/src/components/VocabFlowStageFocus.tsx");
+    const props = { ...flowProps, activeModifierIds: new Set() };
+    const html = renderToStaticMarkup(createElement(module.VocabFlowDetail, props));
+    assert.equal(html.match(/>1 slice · ~[1-9][\d,]* tok</g)?.length, 2);
+  });
+
+  test("copy stage brief marks its button copied only after the copy succeeds", async () => {
+    const { VocabFlowDetail } = await server.ssrLoadModule(
+      "/src/components/VocabFlowStageFocus.tsx",
+    );
+    let card;
+    renderWithSteps(VocabFlowDetail, flowProps, [
+      (tree) => {
+        card = findElement(tree, (p) => p.stage);
+      },
+    ]);
+    const messages = [];
+    const copyBrief = (finishCopy) => {
+      const onCopyText = (_text, message, onCopied) => {
+        messages.push(message);
+        finishCopy(onCopied);
+      };
+      return renderWithSteps(card.type, { ...card.props, onCopyText }, [
+        (tree) => findProps(tree, (p) => p.label === "Copy Stage Brief").onClick(),
+      ]);
+    };
+    assert.doesNotMatch(copyBrief(noop), /btn-copied/);
+    assert.match(
+      copyBrief((onCopied) => onCopied()),
+      /btn-copied/,
+    );
+    assert.deepEqual(messages, Array(2).fill("Copied brief for Sample · Stage 1: Shape"));
   });
 
   test("copy section emits the whole section as Markdown and marks its button copied", async () => {
@@ -168,6 +209,29 @@ describe("vocabulary copy actions", () => {
     assert.doesNotMatch(buttonMarkup(selected, secondary), /disabled/);
     assert.match(buttonMarkup(selected, primary), /Copy selected</);
     assert.match(buttonMarkup(selected, secondary), /Copy as checklist</);
+  });
+
+  test("copy messages use the singular for one term", async () => {
+    const messages = [];
+    const props = {
+      doc: { ...doc, content: "# Sample\n\n## Anatomy\n\n- X-height" },
+      onCopyText: (_text, message) => messages.push(message),
+    };
+    await renderSteps("VocabInspectorSections", props, [
+      (tree) => findProps(tree, (p) => p.onToggleItem).onToggleItem("anatomy:0"),
+      (tree) => {
+        const strip = findProps(tree, (p) => p.onCopyChecklist);
+        strip.onCopySelected();
+        strip.onCopyChecklist();
+        const card = findProps(tree, (p) => p.onCopySection);
+        card.onCopySection(card.section);
+      },
+    ]);
+    assert.deepEqual(messages, [
+      "Copied 1 selected term",
+      "Copied 1 term as checklist",
+      'Copied "Anatomy" (1 term)',
+    ]);
   });
 
   test("orchestrate dialog copy button keeps the full-size primary style", async () => {

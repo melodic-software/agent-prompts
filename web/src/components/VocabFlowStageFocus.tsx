@@ -16,6 +16,7 @@ import {
   resolveFlowStageSlugs,
 } from "../domain/vocabulary.ts";
 import { type CopyTextFn, useCopiedKey } from "../state/uiHooks.ts";
+import { pluralizeSlices } from "../state/vocabRouteHelpers.ts";
 import { CopyActionButton } from "./CopyActionButton.tsx";
 import { SegmentedControl } from "./SegmentedControl.tsx";
 
@@ -44,11 +45,10 @@ export interface VocabFlowDetailProps {
   readonly onToggleModifier: (modifierId: string) => void;
   readonly onLoadStage: StageSlugsFn;
   readonly onAddStage: StageSlugsFn;
-  readonly onCopyStageBrief: (text: string, label: string) => void;
   readonly onOrchestrateStage?:
     | ((docs: readonly VocabDoc[], titleLabel: string) => void)
     | undefined;
-  readonly onCopyText?: CopyTextFn | undefined;
+  readonly onCopyText: CopyTextFn;
   readonly onInspect: (slug: string, context: VocabInspectContext) => void;
 }
 
@@ -75,7 +75,7 @@ function FlowDetailTopbar(
   const linkOk = copiedKey === "link";
   const rawOk = copiedKey === "raw";
   const copy = (key: string, text: string, msg: string) => {
-    if (onCopyText) void onCopyText(text, msg, () => markCopied(key));
+    void onCopyText(text, msg, () => markCopied(key));
   };
   const copyLink = () => {
     if (!shareUrlFor) return;
@@ -177,7 +177,7 @@ function StageStepper(props: VocabFlowDetailProps & { readonly stageOrder: numbe
             </span>
             <strong>{st.name}</strong>
             <span className="vocab-mono-meta tabular">
-              {slugs.length} slices · ~{tokens.toLocaleString()} tok
+              {pluralizeSlices(slugs.length)} · ~{tokens.toLocaleString()} tok
             </span>
           </button>
         );
@@ -206,8 +206,9 @@ function StageFocusCard(props: VocabFlowDetailProps & { readonly stage: VocabFlo
       copyMode: props.copyMode,
       rawBase: props.rawBase,
     };
-    props.onCopyStageBrief(buildFlowStageBrief(brief), label);
-    markCopied("brief");
+    void props.onCopyText(buildFlowStageBrief(brief), `Copied brief for ${label}`, () =>
+      markCopied("brief"),
+    );
   };
 
   return (
@@ -222,7 +223,7 @@ function StageFocusCard(props: VocabFlowDetailProps & { readonly stage: VocabFlo
           {stage.isPrevis && <span className="flow-previs-pill">Cheap Pre-Vis Gate</span>}
         </div>
         <span className="count-pill tabular">
-          {slugs.length} slices · ~{tokens.toLocaleString()} tok
+          {pluralizeSlices(slugs.length)} · ~{tokens.toLocaleString()} tok
         </span>
       </div>
       <p className="flow-stage-goal">{stage.goal}</p>

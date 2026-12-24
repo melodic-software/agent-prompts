@@ -1,5 +1,4 @@
 import assert from "node:assert/strict";
-import { registerHooks } from "node:module";
 import { after, describe, test } from "node:test";
 
 import { useState } from "react";
@@ -10,6 +9,7 @@ import {
   act,
   FakeElement,
   installRoutingFakes as installHarnessRoutingFakes,
+  registerViteEnvHook,
   setupHookHarness,
 } from "./hook-harness.mjs";
 import { manifest } from "./support.mjs";
@@ -50,14 +50,7 @@ describe("state hooks", () => {
   let uiHooks;
 
   const { fakes, renderHook } = setupHookHarness(async () => {
-    viteEnvHook = registerHooks({
-      load(url, context, nextLoad) {
-        const loaded = nextLoad(url, context);
-        if (!url.includes("/src/state/")) return loaded;
-        const source = String(loaded.source).replaceAll("import.meta.env", "({})");
-        return { ...loaded, source };
-      },
-    });
+    viteEnvHook = registerViteEnvHook();
     ({ loadPersistedState } = await import("../src/state/storage.ts"));
     ({ useAppState } = await import("../src/state/useAppState.ts"));
     ({ useProfilesState } = await import("../src/state/useProfilesState.ts"));

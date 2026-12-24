@@ -1,10 +1,10 @@
 import assert from "node:assert/strict";
-import { registerHooks } from "node:module";
 import { after, describe, test } from "node:test";
 
 import {
   act,
   installRoutingFakes as installHarnessRoutingFakes,
+  registerViteEnvHook,
   setupHookHarness,
 } from "./hook-harness.mjs";
 import { manifest } from "./support.mjs";
@@ -16,14 +16,7 @@ describe("vocab ergonomics state and routing", () => {
   let useAppState;
 
   const { fakes, renderHook } = setupHookHarness(async () => {
-    viteEnvHook = registerHooks({
-      load(url, context, nextLoad) {
-        const loaded = nextLoad(url, context);
-        if (!url.includes("/src/state/")) return loaded;
-        const source = String(loaded.source).replaceAll("import.meta.env", "({})");
-        return { ...loaded, source };
-      },
-    });
+    viteEnvHook = registerViteEnvHook();
     ({ useAppState } = await import("../src/state/useAppState.ts"));
   });
 

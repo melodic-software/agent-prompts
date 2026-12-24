@@ -33,11 +33,15 @@ export interface VocabInspectorSectionsProps {
   readonly onOrchestrateSelected?: ((selectedMarkdown: string) => void) | undefined;
 }
 
+function pluralize(count: number, noun: string): string {
+  return `${count} ${noun}${count === 1 ? "" : "s"}`;
+}
+
 function formatSelectionSummary(terms: number, sections: number): string {
   if (terms === 0) {
     return "Check any section header or term below to copy or orchestrate a focused subset.";
   }
-  return `${terms} ${terms === 1 ? "term" : "terms"} selected across ${sections} ${sections === 1 ? "section" : "sections"}`;
+  return `${pluralize(terms, "term")} selected across ${pluralize(sections, "section")}`;
 }
 
 function SelectionStrip(props: {
@@ -269,15 +273,15 @@ export function VocabInspectorSections(props: VocabInspectorSectionsProps) {
     if (!markdown) return;
     const key = asChecklist ? "checklist" : "selected";
     const message = asChecklist
-      ? `Copied ${selectedIds.size} terms as checklist`
-      : `Copied ${selectedIds.size} selected terms`;
+      ? `Copied ${pluralize(selectedIds.size, "term")} as checklist`
+      : `Copied ${pluralize(selectedIds.size, "selected term")}`;
     void onCopyText(markdown, message, () => markCopied(key));
   }
 
   function handleCopySection(section: VocabSection) {
     void onCopyText(
       formatSectionMarkdown(section.title, section.items, termsOnly),
-      `Copied "${section.title}" (${section.items.length} terms)`,
+      `Copied "${section.title}" (${pluralize(section.items.length, "term")})`,
       () => markCopied(`section:${section.id}`),
     );
   }

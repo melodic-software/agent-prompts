@@ -33,8 +33,8 @@
   background: var(--surface-subtle);
 }
 
-:is(.vocab-selection-strip, .vocab-section-head, .flow-stage-gate),
-:is(.vocab-terms-chips, .flow-overview-table :is(th, td)) {
+:is(.vocab-selection-strip, .vocab-section-head, .flow-stage-gate, .vocab-terms-chips),
+.flow-overview-table :is(th, td) {
   padding: 10px 14px;
 }
 

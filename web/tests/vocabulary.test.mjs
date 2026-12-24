@@ -40,23 +40,7 @@ import {
   normalizeLocalVocab,
   normalizeProfile,
 } from "../src/state/storage.ts";
-import { findVocab, manifest } from "./support.mjs";
-
-function makeLocalVocab(fields) {
-  return {
-    path: "",
-    domainSlug: "local",
-    domain: "Custom",
-    cluster: "Custom",
-    subGroup: "Local",
-    tierOrder: 99,
-    scope: ["Local"],
-    related: [],
-    updatedAt: "2026-12-20",
-    isLocal: true,
-    ...fields,
-  };
-}
+import { findVocab, makeLocalVocab, manifest } from "./support.mjs";
 
 describe("vocabulary domain helpers", () => {
   test("extractVocabBody strips H1, strips ## Contents, and demotes subheadings", () => {
