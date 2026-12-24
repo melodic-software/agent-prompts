@@ -1,38 +1,15 @@
 import assert from "node:assert/strict";
-import fs from "node:fs";
 import { registerHooks } from "node:module";
-import path from "node:path";
-import { after, afterEach, before, describe, test } from "node:test";
-import { fileURLToPath } from "node:url";
+import { after, describe, test } from "node:test";
 
-import { createElement, act as reactAct, useState } from "react";
+import { useState } from "react";
 
 import { ruleDocToRoutePath, serializeRoute } from "../src/domain/routing.ts";
 import { createDefaultUniversalProfile } from "../src/domain/sources.ts";
+import { act, FakeElement, setupHookHarness } from "./hook-harness.mjs";
+import { manifest } from "./support.mjs";
 
-async function act(callback) {
-  return reactAct(async () => callback());
-}
-
-const testDir = path.dirname(fileURLToPath(import.meta.url));
-const manifest = JSON.parse(
-  fs.readFileSync(path.resolve(testDir, "../src/generated/manifest.json"), "utf8"),
-);
 const [FIRST, SECOND, THIRD] = manifest.vocabularies.map((doc) => doc.slug);
-
-class FakeElement extends EventTarget {
-  nodeType = 1;
-  nodeName = "DIV";
-  tagName = "DIV";
-  namespaceURI = "http://www.w3.org/1999/xhtml";
-  dataset = {};
-  classList = { add() {}, remove() {} };
-
-  constructor(ownerDocument) {
-    super();
-    this.ownerDocument = ownerDocument;
-  }
-}
 
 class BubblingElement extends FakeElement {
   parentNode = null;
@@ -58,40 +35,8 @@ class BubblingElement extends FakeElement {
   }
 }
 
-function Probe({ useHook, result }) {
-  result.current = useHook();
-  return null;
-}
-
-function createFakes() {
-  const store = new Map();
-  const document = new FakeElement(null);
-  document.nodeType = 9;
-  document.nodeName = "#document";
-  document.documentElement = new FakeElement(document);
-  const window = new EventTarget();
-  window.document = document;
-  window.HTMLIFrameElement = class {};
-  window.setTimeout = (...args) => setTimeout(...args);
-  window.clearTimeout = (id) => clearTimeout(id);
-  return {
-    document,
-    window,
-    localStorage: {
-      getItem: (key) => store.get(key) ?? null,
-      setItem: (key, value) => store.set(key, value),
-    },
-    requestAnimationFrame: (callback) => callback(),
-    IS_REACT_ACT_ENVIRONMENT: true,
-  };
-}
-
 describe("state hooks", () => {
-  const originals = {};
-  const fakes = createFakes();
-  const roots = [];
   let viteEnvHook;
-  let createRoot;
   let loadPersistedState;
   let useAppState;
   let useProfilesState;
@@ -99,11 +44,7 @@ describe("state hooks", () => {
   let useVocabularyState;
   let uiHooks;
 
-  before(async () => {
-    for (const [name, value] of Object.entries(fakes)) {
-      originals[name] = Object.getOwnPropertyDescriptor(globalThis, name);
-      Object.defineProperty(globalThis, name, { configurable: true, value });
-    }
+  const { fakes, renderHook } = setupHookHarness(async () => {
     viteEnvHook = registerHooks({
       load(url, context, nextLoad) {
         const loaded = nextLoad(url, context);
@@ -112,7 +53,6 @@ describe("state hooks", () => {
         return { ...loaded, source };
       },
     });
-    ({ createRoot } = await import("react-dom/client"));
     ({ loadPersistedState } = await import("../src/state/storage.ts"));
     ({ useAppState } = await import("../src/state/useAppState.ts"));
     ({ useProfilesState } = await import("../src/state/useProfilesState.ts"));
@@ -121,27 +61,7 @@ describe("state hooks", () => {
     uiHooks = await import("../src/state/uiHooks.ts");
   });
 
-  afterEach(() =>
-    act(() => {
-      for (const root of roots.splice(0)) root.unmount();
-    }),
-  );
-
-  after(() => {
-    viteEnvHook.deregister();
-    for (const [name, descriptor] of Object.entries(originals)) {
-      if (descriptor) Object.defineProperty(globalThis, name, descriptor);
-      else delete globalThis[name];
-    }
-  });
-
-  async function renderHook(useHook) {
-    const result = {};
-    const root = createRoot(new FakeElement(fakes.document));
-    roots.push(root);
-    await act(() => root.render(createElement(Probe, { useHook, result })));
-    return result;
-  }
+  after(() => viteEnvHook.deregister());
 
   async function renderVocabulary(options = {}) {
     const toasts = [];

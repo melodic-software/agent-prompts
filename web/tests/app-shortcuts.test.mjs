@@ -1,86 +1,18 @@
 import assert from "node:assert/strict";
-import { after, afterEach, before, describe, test } from "node:test";
+import { describe, test } from "node:test";
 
-import { createElement, act as reactAct, useState } from "react";
+import { useState } from "react";
 
 import { EMPTY_SESSION_OVERRIDES } from "../src/domain/effectiveSettings.ts";
 import { createDefaultUniversalProfile } from "../src/domain/sources.ts";
+import { act, setupHookHarness } from "./hook-harness.mjs";
 import { manifest } from "./support.mjs";
 
-async function act(callback) {
-  return reactAct(async () => callback());
-}
-
-class FakeElement extends EventTarget {
-  nodeType = 1;
-  nodeName = "DIV";
-  tagName = "DIV";
-  namespaceURI = "http://www.w3.org/1999/xhtml";
-  dataset = {};
-  classList = { add() {}, remove() {} };
-
-  constructor(ownerDocument) {
-    super();
-    this.ownerDocument = ownerDocument;
-  }
-}
-
-function Probe({ useHook, result }) {
-  result.current = useHook();
-  return null;
-}
-
-function createFakes() {
-  const document = new FakeElement(null);
-  document.nodeType = 9;
-  document.nodeName = "#document";
-  document.documentElement = new FakeElement(document);
-  const window = new EventTarget();
-  window.document = document;
-  window.HTMLIFrameElement = class {};
-  return {
-    document,
-    window,
-    IS_REACT_ACT_ENVIRONMENT: true,
-  };
-}
-
 describe("useAppShortcuts", () => {
-  const originals = {};
-  const fakes = createFakes();
-  const roots = [];
-  let createRoot;
   let useAppShortcuts;
-
-  before(async () => {
-    for (const [name, value] of Object.entries(fakes)) {
-      originals[name] = Object.getOwnPropertyDescriptor(globalThis, name);
-      Object.defineProperty(globalThis, name, { configurable: true, value });
-    }
-    ({ createRoot } = await import("react-dom/client"));
+  const { fakes, renderHook } = setupHookHarness(async () => {
     ({ useAppShortcuts } = await import("../src/state/useAppShortcuts.ts"));
   });
-
-  afterEach(() =>
-    act(() => {
-      for (const root of roots.splice(0)) root.unmount();
-    }),
-  );
-
-  after(() => {
-    for (const [name, descriptor] of Object.entries(originals)) {
-      if (descriptor) Object.defineProperty(globalThis, name, descriptor);
-      else delete globalThis[name];
-    }
-  });
-
-  async function renderHook(useHook) {
-    const result = {};
-    const root = createRoot(new FakeElement(fakes.document));
-    roots.push(root);
-    await act(() => root.render(createElement(Probe, { useHook, result })));
-    return result;
-  }
 
   test("handles Mod+Shift+C, IME composition, editable inputs, and open dialogs", async () => {
     let openDialog = false;
