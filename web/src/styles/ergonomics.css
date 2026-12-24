@@ -59,11 +59,6 @@ label:has(> input.sr-only:focus-visible) {
   outline-offset: 2px;
 }
 
-.flow-slug-chip:hover,
-html[data-theme="dark"] .flow-slug-chip:hover {
-  filter: none;
-}
-
 .toast {
   display: inline-flex;
   align-items: center;

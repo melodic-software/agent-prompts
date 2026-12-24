@@ -1,3 +1,4 @@
+import { GENERAL_SLUG } from "./sources.ts";
 import type { PromptItem, RuleDoc, SortMode } from "./types.ts";
 
 const LABEL_COLLATOR = new Intl.Collator(undefined, { sensitivity: "base", numeric: true });
@@ -29,8 +30,8 @@ function comparePrompts(
   sort: SortMode,
   pinned: ReadonlySet<string>,
 ): number {
-  if (a.slug === "__general__") return -1;
-  if (b.slug === "__general__") return 1;
+  if (a.slug === GENERAL_SLUG) return -1;
+  if (b.slug === GENERAL_SLUG) return 1;
   if (sort === "pinned") {
     const pa = pinned.has(a.slug) ? 0 : 1;
     const pb = pinned.has(b.slug) ? 0 : 1;

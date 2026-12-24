@@ -1,13 +1,6 @@
 import { CONTEXT_LOADING_MODES, DELIVERY_MODES } from "../domain/effectiveSettings.ts";
 import { LIFECYCLE_STAGE_SPECS } from "../domain/lifecycleStages.ts";
-import type {
-  ContextLoading,
-  DeliveryMode,
-  LifecycleStage,
-  OutputMode,
-  Profile,
-  VocabDoc,
-} from "../domain/types.ts";
+import type { LifecycleStage, OutputMode, Profile, VocabDoc } from "../domain/types.ts";
 import { ProfileVocabField } from "./ProfileVocabField.tsx";
 import { SwitchRow } from "./Switch.tsx";
 
@@ -20,100 +13,113 @@ interface ProfileDefaultsFieldsProps {
   readonly onChange: (next: Profile) => void;
 }
 
+type SelectOption<T extends string> = readonly [value: T, label: string];
+
+const selfLabeled = <T extends string>(value: T): SelectOption<T> => [value, value];
+
+const OUTPUT_OPTIONS: readonly SelectOption<OutputMode>[] = [
+  ["compact", "Compact URLs (recommended)"],
+  ["inline", "Inline (modular)"],
+  ["task-only", "Task only"],
+];
+
+function ProfileSelectField<T extends string>(props: {
+  readonly id: string;
+  readonly label: string;
+  readonly value: T;
+  readonly options: readonly SelectOption<T>[];
+  readonly disabled: boolean;
+  readonly onChange: (value: T) => void;
+}) {
+  const { id, label, value, options, disabled, onChange } = props;
+  return (
+    <div className="field">
+      <label className="field-label" htmlFor={id}>
+        {label}
+      </label>
+      <select
+        id={id}
+        disabled={disabled}
+        className="select"
+        value={value}
+        onChange={(e) => onChange(e.target.value as T)}
+      >
+        {options.map(([optionValue, optionLabel]) => (
+          <option key={optionValue} value={optionValue}>
+            {optionLabel}
+          </option>
+        ))}
+      </select>
+    </div>
+  );
+}
+
+function HintedLabel(props: {
+  readonly htmlFor: string;
+  readonly label: string;
+  readonly hint: string;
+}) {
+  const { htmlFor, label, hint } = props;
+  return (
+    <div className="field-label">
+      <label htmlFor={htmlFor}>{label}</label>
+      <span id={`${htmlFor}-hint`} className="field-hint">
+        {hint}
+      </span>
+    </div>
+  );
+}
+
 export function ProfileDefaultsFields(props: ProfileDefaultsFieldsProps) {
   const { draft, adapterSlugs, allVocabs, readOnly, locked, onChange } = props;
 
   return (
     <>
       <div className="two-col">
-        <div className="field">
-          <label className="field-label" htmlFor="pfDelivery">
-            Default delivery mode
-          </label>
-          <select
-            id="pfDelivery"
-            disabled={readOnly}
-            className="select"
-            value={draft.deliveryMode}
-            onChange={(e) => onChange({ ...draft, deliveryMode: e.target.value as DeliveryMode })}
-          >
-            {DELIVERY_MODES.map((mode) => (
-              <option key={mode} value={mode}>
-                {mode}
-              </option>
-            ))}
-          </select>
-        </div>
+        <ProfileSelectField
+          id="pfDelivery"
+          label="Default delivery mode"
+          value={draft.deliveryMode}
+          options={DELIVERY_MODES.map(selfLabeled)}
+          disabled={readOnly}
+          onChange={(deliveryMode) => onChange({ ...draft, deliveryMode })}
+        />
+        <ProfileSelectField
+          id="pfContext"
+          label="Default context loading"
+          value={draft.contextLoading}
+          options={CONTEXT_LOADING_MODES.map(selfLabeled)}
+          disabled={readOnly}
+          onChange={(contextLoading) => onChange({ ...draft, contextLoading })}
+        />
+      </div>
 
-        <div className="field">
-          <label className="field-label" htmlFor="pfContext">
-            Default context loading
-          </label>
-          <select
-            id="pfContext"
-            disabled={readOnly}
-            className="select"
-            value={draft.contextLoading}
-            onChange={(e) =>
-              onChange({ ...draft, contextLoading: e.target.value as ContextLoading })
-            }
-          >
-            {CONTEXT_LOADING_MODES.map((mode) => (
-              <option key={mode} value={mode}>
-                {mode}
-              </option>
-            ))}
-          </select>
-        </div>
+      <div className="two-col">
+        <ProfileSelectField
+          id="pfHarness"
+          label="Default harness adapter"
+          value={draft.harness}
+          options={[["auto", "Auto (smart detection)"], ...adapterSlugs.map(selfLabeled)]}
+          disabled={readOnly}
+          onChange={(harness) => onChange({ ...draft, harness })}
+        />
+        <ProfileSelectField
+          id="pfOutput"
+          label="Default copy format"
+          value={draft.outputMode}
+          options={OUTPUT_OPTIONS}
+          disabled={readOnly}
+          onChange={(outputMode) => onChange({ ...draft, outputMode })}
+        />
       </div>
 
       <div className="two-col">
         <div className="field">
-          <label className="field-label" htmlFor="pfHarness">
-            Default harness adapter
-          </label>
-          <select
-            id="pfHarness"
-            disabled={readOnly}
-            className="select"
-            value={draft.harness}
-            onChange={(e) => onChange({ ...draft, harness: e.target.value })}
-          >
-            <option value="auto">Auto (smart detection)</option>
-            {adapterSlugs.map((slug) => (
-              <option key={slug} value={slug}>
-                {slug}
-              </option>
-            ))}
-          </select>
-        </div>
-
-        <div className="field">
-          <label className="field-label" htmlFor="pfOutput">
-            Default copy format
-          </label>
-          <select
-            id="pfOutput"
-            disabled={readOnly}
-            className="select"
-            value={draft.outputMode}
-            onChange={(e) => onChange({ ...draft, outputMode: e.target.value as OutputMode })}
-          >
-            <option value="compact">Compact URLs (recommended)</option>
-            <option value="inline">Inline (modular)</option>
-            <option value="task-only">Task only</option>
-          </select>
-        </div>
-      </div>
-
-      <div className="two-col">
-        <div className="field">
-          <div className="field-label">
-            <label htmlFor="pfStage">Default lifecycle stage</label>
-            <span id="pfStage-hint" className="field-hint">
-              Custom saved from Session defaults
-            </span>
-          </div>
+          <HintedLabel
+            htmlFor="pfStage"
+            label="Default lifecycle stage"
+            hint="Custom saved from Session defaults"
+          />
           <select
             id="pfStage"
             aria-describedby="pfStage-hint"
@@ -138,12 +144,7 @@ export function ProfileDefaultsFields(props: ProfileDefaultsFieldsProps) {
         </div>
 
         <div className="field">
-          <div className="field-label">
-            <label htmlFor="pfScope">Default scope</label>
-            <span id="pfScope-hint" className="field-hint">
-              Optional — blank infers
-            </span>
-          </div>
+          <HintedLabel htmlFor="pfScope" label="Default scope" hint="Optional — blank infers" />
           <input
             id="pfScope"
             type="text"
@@ -189,12 +190,7 @@ export function ProfileDefaultsFields(props: ProfileDefaultsFieldsProps) {
       </div>
 
       <div className="field">
-        <div className="field-label">
-          <label htmlFor="pfUrl">Public raw overrides URL</label>
-          <span id="pfUrl-hint" className="field-hint">
-            Optional
-          </span>
-        </div>
+        <HintedLabel htmlFor="pfUrl" label="Public raw overrides URL" hint="Optional" />
         <input
           id="pfUrl"
           type="url"
@@ -208,12 +204,11 @@ export function ProfileDefaultsFields(props: ProfileDefaultsFieldsProps) {
       </div>
 
       <div className="field">
-        <div className="field-label">
-          <label htmlFor="pfBody">Overrides Markdown</label>
-          <span id="pfBody-hint" className="field-hint">
-            {readOnly ? "Fetched live from deploy URL" : "Injected into ## Overrides"}
-          </span>
-        </div>
+        <HintedLabel
+          htmlFor="pfBody"
+          label="Overrides Markdown"
+          hint={readOnly ? "Fetched live from deploy URL" : "Injected into ## Overrides"}
+        />
         <textarea
           id="pfBody"
           aria-describedby="pfBody-hint"

@@ -14,8 +14,8 @@ import { VocabularyView } from "./components/VocabularyView.tsx";
 import { buildAssembledPrompt } from "./domain/assemble.ts";
 import type { Manifest, PromptItem, VocabDoc } from "./domain/types.ts";
 import rawManifest from "./generated/manifest.json";
+import { scrollWindowToTop } from "./state/uiHooks.ts";
 import { useAppState } from "./state/useAppState.ts";
-import { scrollWindowToTop } from "./state/useUrlSync.ts";
 
 const manifest = rawManifest as unknown as Manifest;
 const IS_MAC =

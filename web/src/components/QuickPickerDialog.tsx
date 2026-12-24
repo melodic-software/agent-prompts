@@ -4,8 +4,8 @@ import { matchesSearchTerms, parseSearchTerms } from "../domain/filter.ts";
 import type { PromptItem } from "../domain/types.ts";
 import { scrollElementIntoView, useModalDialog } from "../state/uiHooks.ts";
 import { Icon } from "./Icons.tsx";
-
-const NOOP = () => {};
+import { SearchEmptyState } from "./SearchEmptyState.tsx";
+import { SearchField } from "./SearchField.tsx";
 
 interface QuickPickerDialogProps {
   readonly open: boolean;
@@ -33,10 +33,7 @@ export function QuickPickerDialog(props: QuickPickerDialogProps) {
   const [query, setQuery] = useState("");
   const [activeIndex, setActiveIndex] = useState(0);
 
-  const { dialogRef, requestClose } = useModalDialog({
-    open: Boolean(open),
-    onClose: onClose ?? NOOP,
-  });
+  const { dialogRef, requestClose } = useModalDialog({ open, onClose });
 
   useEffect(() => {
     if (!open) return;
@@ -56,9 +53,13 @@ export function QuickPickerDialog(props: QuickPickerDialogProps) {
     });
   }, [prompts, query, showDeprecated]);
 
-  const safeIndex = filtered.length > 0 ? Math.min(activeIndex, filtered.length - 1) : -1;
-  const activeOptionId = safeIndex >= 0 ? `picker-opt-${filtered[safeIndex]?.slug}` : undefined;
-  const trimmedQuery = query.trim();
+  const safeIndex = Math.min(activeIndex, filtered.length - 1);
+  const activeOption = filtered[safeIndex];
+
+  function changeQuery(next: string) {
+    setQuery(next);
+    setActiveIndex(0);
+  }
 
   function selectIndex(index: number) {
     setActiveIndex(index);
@@ -76,11 +77,9 @@ export function QuickPickerDialog(props: QuickPickerDialogProps) {
       selectIndex(next);
       return;
     }
-    if (event.key === "Enter" && safeIndex >= 0) {
-      const target = filtered[safeIndex];
-      if (!target) return;
+    if (event.key === "Enter" && activeOption) {
       event.preventDefault();
-      onSelect(target.slug);
+      onSelect(activeOption.slug);
       onClose();
     }
   }
@@ -108,34 +107,22 @@ export function QuickPickerDialog(props: QuickPickerDialogProps) {
         </div>
 
         <div className="dialog-body">
-          <div className="search-wrap">
-            <label htmlFor="pickerSearchInput" className="sr-only">
-              Filter prompts
-            </label>
-            <span className="search-icon">
-              <Icon name="search" small />
-            </span>
-            <input
-              ref={inputRef}
-              id="pickerSearchInput"
-              type="search"
-              role="combobox"
-              aria-expanded={filtered.length > 0}
-              aria-controls={filtered.length > 0 ? "pickerListbox" : undefined}
-              aria-autocomplete="list"
-              aria-activedescendant={activeOptionId}
-              autoComplete="off"
-              spellCheck={false}
-              className="input"
-              placeholder="Type to jump to any prompt…"
-              value={query}
-              onKeyDown={handleInputKeyDown}
-              onChange={(e) => {
-                setQuery(e.target.value);
-                setActiveIndex(0);
-              }}
-            />
-          </div>
+          <SearchField
+            id="pickerSearchInput"
+            label="Filter prompts"
+            placeholder="Type to jump to any prompt…"
+            value={query}
+            inputRef={inputRef}
+            inputProps={{
+              role: "combobox",
+              "aria-expanded": filtered.length > 0,
+              "aria-controls": filtered.length > 0 ? "pickerListbox" : undefined,
+              "aria-autocomplete": "list",
+              "aria-activedescendant": activeOption && `picker-opt-${activeOption.slug}`,
+              onKeyDown: handleInputKeyDown,
+            }}
+            onChange={changeQuery}
+          />
 
           {filtered.length > 0 ? (
             <div
@@ -178,24 +165,15 @@ export function QuickPickerDialog(props: QuickPickerDialogProps) {
               })}
             </div>
           ) : (
-            <div className="empty-state" role="status" aria-live="polite">
-              <span>
-                {trimmedQuery ? `No prompts match "${trimmedQuery}".` : "No prompts available."}
-              </span>
-              {trimmedQuery ? (
-                <button
-                  type="button"
-                  className="btn btn-secondary btn-sm"
-                  onClick={() => {
-                    setQuery("");
-                    setActiveIndex(0);
-                    inputRef.current?.focus();
-                  }}
-                >
-                  Clear search
-                </button>
-              ) : null}
-            </div>
+            <SearchEmptyState
+              noun="prompts"
+              query={query}
+              clearLabel="Clear search"
+              onClear={() => {
+                changeQuery("");
+                inputRef.current?.focus();
+              }}
+            />
           )}
         </div>
       </div>
