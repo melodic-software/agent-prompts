@@ -9,7 +9,6 @@
 - Likeness reference board (photos of one person from many angles, ideally from one session, so that light, lens, and age match)
 - Portrait distance distortion (a close camera enlarges the nose and shrinks the ears; look at a face and its reference from the same distance)
 - Digital double (a computer-made copy of an actor, built from detailed scans)
-- Publicity and personality rights (rights of the person in the picture; the photographer's open license does not cover them)
 
 ## Face Capture
 

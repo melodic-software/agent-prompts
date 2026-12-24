@@ -50,7 +50,7 @@ Interactive games across genres and dimensions, progressing from paper rules and
 - **Modifier `Simulation Mechanics` (Stages 1, 2, 3):** [simulation-systems](game-mechanics/simulation-systems.md), [racing-mechanics](game-mechanics/racing-mechanics.md), [procedural-generation](games/procedural-generation.md), [continuum-physics](games/continuum-physics.md)
 - **Modifier `Atmospheric Mechanics` (Stages 1, 2, 3):** [puzzle-mechanics](game-mechanics/puzzle-mechanics.md), [stealth-mechanics](game-mechanics/stealth-mechanics.md), [horror-mechanics](game-mechanics/horror-mechanics.md)
 - **Modifier `Custom GPU Pipeline` (Stages 2, 3, 4):** [gpu-programming](graphics/gpu-programming.md), [realtime-rendering](graphics/realtime-rendering.md), [light-transport](graphics/light-transport.md), [graphics-scalability](graphics/graphics-scalability.md), [game-math](games/game-math.md)
-- **Modifier `Narrative Cinematics` (Stages 0, 1, 2, 3):** [cutscene-design](games/cutscene-design.md), [directing](video/directing.md), [camera-movement](video/camera-movement.md), [storyboarding](video/storyboarding.md), [cinematography](video/cinematography.md), [narrative-design](games/narrative-design.md), [video-editing](video/video-editing.md)
+- **Modifier `Narrative Cinematics` (Stages 0, 1, 2, 3):** [cutscene-design](games/cutscene-design.md), [screenwriting](video/screenwriting.md), [directing](video/directing.md), [camera-movement](video/camera-movement.md), [storyboarding](video/storyboarding.md), [cinematography](video/cinematography.md), [narrative-design](games/narrative-design.md), [video-editing](video/video-editing.md), [screen-formats](video/screen-formats.md)
 - **Modifier `Modular Tooling` (Stages 1, 2, 3, 4):** [game-tooling](games/game-tooling.md), [software-architecture](architecture/software-architecture.md), [developer-experience](engineering/developer-experience.md), [build-systems](engineering/build-systems.md)
 
 | Stage | Goal | Specialist Roles | Vocabularies | Exit Gate |
@@ -100,6 +100,9 @@ Evaluation-driven LLM agents, retrieval-augmented assistants, and tool-using wor
 Linear visual storytelling from art direction, storyboarding, and cinematography through editorial cutting, compositing, color grading, sound mixing, and adaptive streaming delivery.
 
 - **Modifier `Live-Action Shoot` (Stages 0, 1, 2):** [film-production](video/film-production.md), [screen-acting](video/screen-acting.md), [camera-movement](video/camera-movement.md)
+- **Modifier `Script Development` (Stages 0, 1):** [screenwriting](video/screenwriting.md), [series-writing](video/series-writing.md)
+- **Modifier `Release Formats` (Stages 0, 2, 3, 4):** [screen-formats](video/screen-formats.md)
+- **Modifier `Licensed Material` (Stages 0, 3, 4):** [rights-clearance](video/rights-clearance.md)
 - **Modifier `3D CGI Pipeline` (Stages 2, 3):** [camera-movement](video/camera-movement.md), [3d-asset-pipeline](graphics/3d-asset-pipeline.md), [character-animation](graphics/character-animation.md), [light-transport](graphics/light-transport.md), [pbr-materials](graphics/pbr-materials.md), [game-vfx](graphics/game-vfx.md)
 - **Modifier `2D Motion Pipeline` (Stages 2, 3):** [2d-animation](graphics/2d-animation.md), [2d-rendering](graphics/2d-rendering.md), [motion](design/motion.md), [typography](design/typography.md)
 - **Modifier `Generative Media` (Stages 1, 2, 3):** [generative-media](ai/generative-media.md), [concept-art](design/concept-art.md), [image-processing](graphics/image-processing.md)

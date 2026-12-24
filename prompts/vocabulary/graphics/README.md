@@ -8,7 +8,7 @@ Real-time staging, hardware-era looks, 2D sprite/vector pipelines, 3D PBR/styliz
 
 | Title | File | Scope | Related | When to Load |
 | :--- | :--- | :--- | :--- | :--- |
-| Game Cameras | [game-cameras.md](game-cameras.md) | Realtime, 2D, 3D | `game-feel`, `level-design`, `cinematography`, `cutscene-design`, `game-math` | Projections, named game views, screen scrolling, 2.5D dioramas, camera rigs, spring-arm occlusion, deadzones, bounds, aspect scaling, and gameplay framing |
+| Game Cameras | [game-cameras.md](game-cameras.md) | Realtime, 2D, 3D | `game-feel`, `level-design`, `cinematography`, `cutscene-design`, `game-math`, `screen-formats` | Projections, named game views, screen scrolling, 2.5D dioramas, camera rigs, spring-arm occlusion, deadzones, bounds, aspect scaling, and gameplay framing |
 | Game VFX | [game-vfx.md](game-vfx.md) | Realtime, 2D, 3D | `game-feel`, `melee-combat`, `realtime-rendering`, `motion` | Real-time particles, trails, flipbooks, VFX shaders, distortion, destruction, timing beats, and overdraw budgets |
 
 ### Period Looks
@@ -31,7 +31,7 @@ Real-time staging, hardware-era looks, 2D sprite/vector pipelines, 3D PBR/styliz
 | Title | File | Scope | Related | When to Load |
 | :--- | :--- | :--- | :--- | :--- |
 | Character Animation | [character-animation.md](character-animation.md) | Realtime, 3D | `3d-asset-pipeline`, `digital-humans`, `melee-combat`, `game-feel`, `motion` | 3D skeletal rigging, FACS/visemes, mocap cleanup, blend trees, motion matching, IK, foot-skate suppression, and ragdolls |
-| Digital Humans | [digital-humans.md](digital-humans.md) | Realtime, 3D, Media | `character-animation`, `pbr-materials`, `light-transport`, `3d-asset-pipeline`, `cinematography` | Believable people: uncanny valley, likeness reference, face capture, skin scattering, eyes, small face movements, and hair |
+| Digital Humans | [digital-humans.md](digital-humans.md) | Realtime, 3D, Media | `character-animation`, `pbr-materials`, `light-transport`, `3d-asset-pipeline`, `cinematography`, `rights-clearance` | Believable people: uncanny valley, likeness reference, face capture, skin scattering, eyes, small face movements, and hair |
 | 3D Asset Pipeline | [3d-asset-pipeline.md](3d-asset-pipeline.md) | 3D | `pbr-materials`, `character-animation`, `concept-art`, `realtime-rendering`, `working-from-reference` | Mesh topology, UV packing, trim sheets, cage baking, LOD chains, impostors, collision hulls, and glTF/OpenUSD |
 | Working from Reference | [working-from-reference.md](working-from-reference.md) | 3D, Media | `concept-art`, `3d-asset-pipeline`, `character-animation`, `2d-animation`, `visual-qa` | Matching a figure to pictures, relief and joins, stop-motion craft, live-action reference, arcs, blocking passes, and measuring motion against a video |
 | Stylized Rendering | [stylized-rendering.md](stylized-rendering.md) | Realtime, 3D | `game-art-styles`, `style-traits`, `art-direction`, `pbr-materials`, `light-transport`, `design-styles` | Cel/toon bands, custom normals, hull/edge outlines, hatching, halftone, painterly/retro/voxel aesthetics, and stylized foliage |
