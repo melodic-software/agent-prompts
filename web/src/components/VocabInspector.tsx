@@ -9,7 +9,7 @@ import type {
   VocabInspectContext,
   VocabViewMode,
 } from "../domain/types.ts";
-import { parseVocabSections } from "../domain/vocabSections.ts";
+import { hasUncardableContent, parseVocabSections } from "../domain/vocabSections.ts";
 import {
   estimateVocabTokens,
   extractVocabBody,
@@ -269,9 +269,12 @@ function InspectorNavBar(
 
 function InspectorBody(props: VocabInspectorProps) {
   const { doc, renderView, docsByPath, blobBase, onCopyText, onOrchestrateSelected } = props;
-  const hasSections = useMemo(() => parseVocabSections(doc.content).length > 0, [doc.content]);
+  const showCards = useMemo(
+    () => !hasUncardableContent(doc.content) && parseVocabSections(doc.content).length > 0,
+    [doc.content],
+  );
   if (renderView !== "rendered") return <pre className="inspector-raw">{doc.content}</pre>;
-  if (hasSections) {
+  if (showCards) {
     return (
       <VocabInspectorSections
         doc={doc}

@@ -125,6 +125,23 @@ export function parseVocabSections(content: string): VocabSection[] {
   return sections.filter((section) => section.items.length > 0);
 }
 
+/** True when section cards would drop or flatten part of the body, such as prose or tables. */
+export function hasUncardableContent(content: string): boolean {
+  let skippingContents = false;
+
+  for (const line of content.replaceAll("\r\n", "\n").split("\n")) {
+    if (!line.trim()) continue;
+    const h2Match = /^##\s+(.+)$/.exec(line);
+    if (h2Match?.[1]) {
+      skippingContents = h2Match[1].trim().toLowerCase() === "contents";
+      continue;
+    }
+    if (skippingContents) continue;
+    if (!/^(?:#|[-*])\s+/.test(line)) return true;
+  }
+  return false;
+}
+
 export function sortVocabSections(
   sections: readonly VocabSection[],
   order: VocabTermOrder,

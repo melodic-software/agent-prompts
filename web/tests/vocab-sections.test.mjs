@@ -5,6 +5,7 @@ import { filterAndSortVocabDocs } from "../src/domain/vocabGraph.ts";
 import {
   buildOrchestrateBacklogPrompt,
   buildSelectedTermsMarkdown,
+  hasUncardableContent,
   parseVocabSections,
   sortVocabSections,
   splitTermGloss,
@@ -174,6 +175,32 @@ describe("parseVocabSections and sortVocabSections", () => {
       const parsed = parseVocabSections(doc.content);
       const count = parsed.reduce((sum, s) => sum + s.items.length, 0);
       assert.equal(count, doc.termCount, `Mismatch for ${doc.slug}`);
+    }
+  });
+});
+
+describe("hasUncardableContent", () => {
+  const cardable = "# Title\r\n\r\n## Contents\r\n\r\n1. [A](#a)\r\n\r\n## A\r\n\r\n- One\r\n* Two";
+
+  test("accepts headings, top-level bullets and a Contents block", () => {
+    assert.equal(hasUncardableContent(cardable), false);
+    for (const doc of manifest.vocabularies) {
+      assert.equal(hasUncardableContent(doc.content), false, `Uncardable: ${doc.slug}`);
+    }
+  });
+
+  test("flags body content that section cards would drop or flatten", () => {
+    const extras = [
+      "Explanatory paragraph.",
+      "| a | b |\n| - | - |",
+      "```\n- fenced\n```",
+      "  continuation line",
+      "  - nested bullet",
+      "1. numbered",
+      "### Subheading",
+    ];
+    for (const extra of extras) {
+      assert.equal(hasUncardableContent(`${cardable}\n${extra}`), true, extra);
     }
   });
 });
