@@ -20,7 +20,7 @@
 
 - Perceptually uniform UI spaces (OKLCH, OKLab; over legacy HSL)
 - Hue–luminance parity (equalizing perceived brightness across yellow, cyan, and blue accents)
-- Hue-dependent chroma gamut ceilings (yellow and cyan clipping earlier than blue and red at matched lightness)
+- Hue-dependent chroma gamut ceilings (peak chroma falls at high lightness for yellow and cyan, at low to middle lightness for blue and red)
 - Helmholtz–Kohlrausch effect (high-chroma hues reading brighter than equal-luminance neutrals)
 - Luminance contrast ratio (WCAG 2.2 text 4.5:1 / 3:1 large; non-text UI 3:1)
 - Polarity-aware perceptual contrast (APCA `Lc` advisory craft alongside normative WCAG 2.2)

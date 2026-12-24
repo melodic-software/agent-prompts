@@ -16,8 +16,9 @@
 - Serialization contracts across the server-to-client component seam
 - Hydration mismatch detection and SSR/client markup parity
 - Progressively enhanced form actions (native HTTP fallback upgraded to async mutations)
+- Progressive enhancement and graceful degradation (baseline HTML/CSS functionality layered with enhanced client capabilities)
 
-## Reactivity, Component Trees
+## Component Reactivity
 
 - Fine-grained reactive signals (push-pull dependency graphs)
 - Glitch-free topological signal evaluation
@@ -37,7 +38,7 @@
 - CSS `@scope` proximity scoping (donut scoping with upper and lower DOM bounds)
 - Scoped stylesheets vs. atomic utility CSS vs. zero-runtime extraction
 
-## Client State, Async Caching
+## Client State Management
 
 - Server-owned async state vs. ephemeral UI state vs. URL state
 - Derived selector-memoized state over redundant mirrored client state
@@ -51,14 +52,14 @@
 - Offline mutation outboxes, idempotent replay, and conflict surfacing
 - Cross-tab state sync (`BroadcastChannel`, Web Locks API leader election)
 
-## Routing, Navigation
+## Client Routing
 
 - Nested layout routing and parallel route segments
 - Platform-native routing primitives (`Navigation API`, `URLPattern` matching)
 - Type-safe URL search-parameter schemas, history state, and unsaved-route-leave guards
 - Route-level code and loader prefetching (hover, viewport, intent)
 
-## Bundling, Composition
+## Module Composition
 
 - Route-based and interaction-triggered code splitting (dynamic `import()`)
 - ES module static analysis, side-effect flags, and dead-code tree shaking

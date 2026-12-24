@@ -13,7 +13,7 @@
 - Stacking-context isolation, compositor property/scroll trees, and non-fast scrollable regions
 - Scroll-driven and view-progress compositor timelines (`scroll()`, `view()`)
 
-## Event Loop, Observers
+## Runtime Scheduling
 
 - WHATWG HTML event loop (task sources, task queues, microtask checkpoint, update the rendering)
 - Origin-keyed agent clusters (`Origin-Agent-Cluster`) separating same-site event loops
@@ -26,7 +26,7 @@
 - Observer execution phases (`MutationObserver` microtask, `ResizeObserver` pre-paint render step, `IntersectionObserver` deferred render-computed task)
 - `AbortController` / `AbortSignal` listener lifecycle teardown preventing retained closures
 
-## DOM Encapsulation, Top Layer
+## DOM Encapsulation
 
 - Shadow DOM encapsulation (open/closed roots and `<slot>` projection)
 - Declarative Shadow DOM (`<template shadowrootmode>`) parser-time encapsulation
@@ -36,13 +36,16 @@
 - Top-layer promotion (`<dialog>`, Popover API) bypassing `z-index` clipping
 - Inert subtrees (`inert` attribute) blocking hit-testing, focus, and accessibility
 
-## Workers, Page Lifecycle
+## Worker Threads
 
 - Dedicated Web Workers, Shared Workers, and Service Worker fetch lifecycles
 - Worklets (`AudioWorklet`, `PaintWorklet`) lightweight off-main-thread pipeline hooks
 - Structured clone vs. zero-copy `Transferable` (`ArrayBuffer`, `MessagePort`)
 - `OffscreenCanvas` worker-thread rendering and frame presentation
 - Web Locks API (`navigator.locks`) cross-tab and worker coordination (bfcache blocker when held)
+
+## Page Lifecycle
+
 - Page Lifecycle states (active, passive, hidden, frozen, terminated, discarded)
 - `pagehide` and `visibilitychange` persistence over deprecated `unload`
 - Reliable unload persistence (`navigator.sendBeacon`, `fetch` `keepalive`, `fetchLater`)
@@ -52,7 +55,7 @@
 ## Process Isolation
 
 - Site isolation (site-locked renderer processes) and Spectre side-channel boundaries
-- Cross-Origin Isolation (`crossOriginIsolated`, `COEP: credentialless`) unlocking `SharedArrayBuffer` and high-resolution timers
+- Cross-Origin Isolation (`COOP: same-origin` plus `COEP: require-corp` or `credentialless`; `crossOriginIsolated`) unlocking `SharedArrayBuffer` and high-resolution timers
 - `Atomics.wait`, `Atomics.waitAsync`, and `Atomics.notify` shared-memory worker synchronization
 
 ## Storage Tiers
@@ -62,11 +65,12 @@
 - Origin Private File System (OPFS) synchronous worker access handles
 - Third-party storage partitioning (top-level site and origin keying across storage tiers)
 
-## JS Engine, WebAssembly
+## Script Execution
 
 - JavaScript engine object shapes (hidden classes) and transition stability
 - Monomorphic vs. polymorphic vs. megamorphic inline-cache access sites
 - Dense packed vs. holey array storage transitions and element-kind deoptimization
 - WebAssembly linear memory, streaming instantiation, and host marshaling
-- WebAssembly 3.0 capabilities (WasmGC managed types, Memory64, JS Promise Integration)
+- WebAssembly 3.0 capabilities (WasmGC managed types, Memory64, multiple memories, tail calls, exception handling)
+- JS Promise Integration (JSPI) for async host-import suspension
 - Detached DOM subtree retention and `WeakRef` / `FinalizationRegistry` hooks

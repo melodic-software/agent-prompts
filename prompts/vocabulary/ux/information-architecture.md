@@ -32,6 +32,7 @@
 - Pogo-sticking prevention
 - Human-readable, hackable URL hierarchy (URL as UI)
 - Canonical URL consolidation (preventing polyhierarchy and facet duplicate-URL explosion)
+- Structured data markup (JSON-LD entity and relationship metadata for machine findability)
 
 ## Search Ergonomics
 

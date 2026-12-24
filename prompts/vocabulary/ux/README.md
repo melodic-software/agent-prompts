@@ -14,7 +14,7 @@ User research, information architecture, interaction flows, usability diagnostic
 
 | Title | File | Scope | Related | When to Load |
 | :--- | :--- | :--- | :--- | :--- |
-| Information Architecture | [information-architecture.md](information-architecture.md) | Universal, Web | `user-flows`, `user-research`, `usability`, `layout`, `information-retrieval`, `ux-writing` | Taxonomies, content modeling, labeling, navigation, wayfinding, search ergonomics, faceted filtering, and findability UX |
+| Information Architecture | [information-architecture.md](information-architecture.md) | Universal, Web | `user-flows`, `user-research`, `usability`, `ux-psychology`, `layout`, `information-retrieval`, `ux-writing` | Taxonomies, content modeling, labeling, navigation, wayfinding, search ergonomics, faceted filtering, and findability UX |
 | User Flows | [user-flows.md](user-flows.md) | Universal, Web | `information-architecture`, `forms`, `usability`, `ui-states` | Journeys, service blueprints, onboarding, branching paths, handoff continuity, confirmation safeguards, and recovery flows |
 | Usability | [usability.md](usability.md) | Universal | `user-research`, `ux-psychology`, `interaction`, `accessibility` | Heuristics, ISO interaction principles, human-error proofing, usability testing, severity rating, and usability metrics |
 | Interaction | [interaction.md](interaction.md) | Universal, Web | `usability`, `motion`, `ui-states`, `game-ui`, `accessibility`, `data-visualization`, `ai-interaction-design` | Affordances, direct manipulation, perceived responsiveness, multimodal pointer/touch ergonomics, and layered overlays |
@@ -25,7 +25,7 @@ User research, information architecture, interaction flows, usability diagnostic
 
 | Title | File | Scope | Related | When to Load |
 | :--- | :--- | :--- | :--- | :--- |
-| Accessibility | [accessibility.md](accessibility.md) | Universal, Web | `color-design`, `interaction`, `forms`, `game-accessibility`, `ux-writing`, `visual-qa`, `motion`, `layout`, `design-styles`, `typography`, `design-systems`, `ui-states` | WCAG 2.2 / EN 301 549 conformance, ARIA/APG semantics, keyboard focus graphs, assistive tech, contrast/reflow, seizure/vestibular safety, and cognitive access |
+| Accessibility | [accessibility.md](accessibility.md) | Universal, Web | `color-design`, `interaction`, `forms`, `usability`, `internationalization`, `ethical-design`, `game-accessibility`, `ux-writing`, `visual-qa`, `motion`, `layout`, `design-styles`, `typography`, `design-systems`, `ui-states` | WCAG 2.2 / EN 301 549 conformance, ARIA/APG semantics, keyboard focus graphs, assistive tech, contrast/reflow, seizure/vestibular safety, and cognitive access |
 | Internationalization | [internationalization.md](internationalization.md) | Universal, Web | `typography`, `ux-writing`, `layout`, `accessibility`, `forms`, `visual-qa` | Localization, RTL/bidi mirroring, text expansion, CLDR formatting, MessageFormat 2 pluralization, IME/scripts, pseudolocalization, and cultural schemas |
 
 ### Behavioral Foundations

@@ -19,11 +19,12 @@
 - Task chunking and input-event handler deferral for immediate visual paint
 - Hydration TBT/INP cost and progressive interactivity scheduling
 - Microtask queue starvation delaying paint and user-input dispatch
-- INP presentation-delay budget (avoiding forced reflow inside interaction callbacks)
+- INP processing-duration budget (avoiding forced reflow inside interaction callbacks)
+- INP presentation-delay budget (bounding post-callback style, layout, and paint work)
 - DOM node budgets, deep selector recalc latency, and list virtualization
 - Third-party script facades, worker offloading, and idle-time deferral
 
-## Network Discovery, Speculation
+## Resource Discovery
 
 - Critical request chains, dependency waterfalls, and preload-scanner timing
 - Render-blocking CSS (`media`-scoped splits, critical inline CSS) and explicit `blocking="render"` control
@@ -50,7 +51,7 @@
 - Off-screen containment layout-shift budgeting (`contain-intrinsic-size` preventing scrollbar-jump CLS)
 - Adaptive loading hints (`Save-Data` header, `navigator.deviceMemory`, `hardwareConcurrency` tiering)
 
-## Budgets, Telemetry
+## Performance Telemetry
 
 - JavaScript transfer, parse, compile, and hydration execution budgets (avoiding barrel-file parse bloat)
 - CI performance budgets gating transfer size and synthetic trace metrics

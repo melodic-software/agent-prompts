@@ -13,7 +13,7 @@
 - Focal guidance
 - Object permanence
 
-## Physics, Timing, Easing
+## Motion Dynamics
 
 - Spring physics (stiffness, damping, mass; perceptual duration and bounce)
 - Damping ratio (underdamped, critically damped, overdamped)

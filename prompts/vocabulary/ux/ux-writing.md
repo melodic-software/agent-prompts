@@ -16,7 +16,7 @@
 - Device-agnostic and sensory-neutral copy ("Select" over "Click"/"Tap"; no spatial-only cues like "above")
 - Functional alt-text and screen-reader microcopy (purpose over visual description, aligned with visible labels)
 
-## Voice, Tone, Plain Language
+## Voice Register
 
 - Voice (consistent identity) vs. tone (contextual empathy)
 - Tone-of-voice dimensions (formal/casual, serious/funny, respectful/irreverent, enthusiastic/matter-of-fact)
