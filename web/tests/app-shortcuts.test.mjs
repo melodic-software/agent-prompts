@@ -1,21 +1,15 @@
 import assert from "node:assert/strict";
-import fs from "node:fs";
-import path from "node:path";
 import { after, afterEach, before, describe, test } from "node:test";
-import { fileURLToPath } from "node:url";
 
 import { createElement, act as reactAct, useState } from "react";
 
+import { EMPTY_SESSION_OVERRIDES } from "../src/domain/effectiveSettings.ts";
 import { createDefaultUniversalProfile } from "../src/domain/sources.ts";
+import { manifest } from "./support.mjs";
 
 async function act(callback) {
   return reactAct(async () => callback());
 }
-
-const testDir = path.dirname(fileURLToPath(import.meta.url));
-const manifest = JSON.parse(
-  fs.readFileSync(path.resolve(testDir, "../src/generated/manifest.json"), "utf8"),
-);
 
 class FakeElement extends EventTarget {
   nodeType = 1;
@@ -88,19 +82,11 @@ describe("useAppShortcuts", () => {
     return result;
   }
 
-  test("handles Mod+Shift+C, IME composition, editable inputs, and open dialogs", async (t) => {
-    const prevActive = fakes.document.activeElement;
-    const prevQuerySelector = fakes.document.querySelector;
+  test("handles Mod+Shift+C, IME composition, editable inputs, and open dialogs", async () => {
     let openDialog = false;
     fakes.document.activeElement = null;
     fakes.document.querySelector = (selector) =>
       selector === "dialog[open]" && openDialog ? {} : null;
-    t.after(() => {
-      if (prevActive === undefined) delete fakes.document.activeElement;
-      else fakes.document.activeElement = prevActive;
-      if (prevQuerySelector === undefined) delete fakes.document.querySelector;
-      else fakes.document.querySelector = prevQuerySelector;
-    });
 
     const copied = [];
     let pickerOpens = 0;
@@ -115,13 +101,7 @@ describe("useAppShortcuts", () => {
         selectedItem,
         activeProfile,
         overridesOn: false,
-        sessionOverrides: {
-          harness: null,
-          outputMode: null,
-          deliveryMode: null,
-          scope: null,
-          vocabs: null,
-        },
+        sessionOverrides: EMPTY_SESSION_OVERRIDES,
         paramValues: {},
         attachedVocabs: [],
         copyText: async (text, message) => {
@@ -153,7 +133,8 @@ describe("useAppShortcuts", () => {
       return event;
     };
 
-    const composerCopy = await press({ key: "C", ctrlKey: true, shiftKey: true });
+    const copyKeys = { key: "C", ctrlKey: true, shiftKey: true };
+    const composerCopy = await press(copyKeys);
     assert.equal(composerCopy.defaultPrevented, true);
     assert.equal(copied.length, 1);
     assert.equal(copied[0].message, `Copied "${selectedItem.title}"`);
@@ -174,25 +155,15 @@ describe("useAppShortcuts", () => {
 
     openDialog = true;
     const helpWithDialog = await press({ key: "?" });
-    const copyWithDialog = await press({ key: "C", ctrlKey: true, shiftKey: true });
+    const copyWithDialog = await press(copyKeys);
     assert.equal(helpWithDialog.defaultPrevented, false);
     assert.equal(copyWithDialog.defaultPrevented, false);
     assert.equal(shortcutOpens, 1);
     assert.equal(copied.length, 2);
     openDialog = false;
 
-    const composingCopy = await press({
-      key: "C",
-      ctrlKey: true,
-      shiftKey: true,
-      isComposing: true,
-    });
-    const ime229Copy = await press({
-      key: "C",
-      ctrlKey: true,
-      shiftKey: true,
-      keyCode: 229,
-    });
+    const composingCopy = await press({ ...copyKeys, isComposing: true });
+    const ime229Copy = await press({ ...copyKeys, keyCode: 229 });
     const composingPicker = await press({ key: "k", ctrlKey: true, isComposing: true });
     const ime229Help = await press({ key: "?", keyCode: 229 });
     assert.equal(composingCopy.defaultPrevented, false);
@@ -204,7 +175,7 @@ describe("useAppShortcuts", () => {
     assert.equal(shortcutOpens, 1);
 
     await act(() => hook.current.setCanCopyPrompt(false));
-    const catalogCopy = await press({ key: "C", ctrlKey: true, shiftKey: true });
+    const catalogCopy = await press(copyKeys);
     assert.equal(catalogCopy.defaultPrevented, false);
     assert.equal(copied.length, 2);
   });
