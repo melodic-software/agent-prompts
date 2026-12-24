@@ -1,5 +1,16 @@
 # Production Design
 
+## Building the Film World
+
+- Look book (pictures collected in one document that show the tone and visual style before anything is built)
+- Location vs. soundstage (an existing place vs. a soundproof hall where the set, the light, and the time of day are under control)
+- Set design vs. set decoration (the space and its walls vs. the furniture, fabrics, pictures, and small things that fill it)
+- Prop vs. set dressing (a thing an actor handles vs. a thing that only belongs to the room)
+- Hero prop (the detailed version of a prop, made to be seen close up)
+- Breakaway prop (made to break safely, such as a bottle of sugar glass)
+- Forced perspective (things built too small or too large, or placed nearer or farther, so that size and distance deceive)
+- Rear projection (a filmed background thrown onto a screen behind the actors)
+
 ## Historical and Regional Sources
 
 - High and late medieval Europe (about 1000 to 1500: mail, heraldic shields, timber frames, thatch, stone castles)

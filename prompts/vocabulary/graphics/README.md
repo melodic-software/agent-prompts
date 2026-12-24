@@ -8,7 +8,7 @@ Real-time staging, hardware-era looks, 2D sprite/vector pipelines, 3D PBR/styliz
 
 | Title | File | Scope | Related | When to Load |
 | :--- | :--- | :--- | :--- | :--- |
-| Game Cameras | [game-cameras.md](game-cameras.md) | Realtime, 2D, 3D | `game-feel`, `level-design`, `cinematography`, `game-math` | Projections, named game views, screen scrolling, 2.5D dioramas, camera rigs, spring-arm occlusion, deadzones, bounds, aspect scaling, and gameplay framing |
+| Game Cameras | [game-cameras.md](game-cameras.md) | Realtime, 2D, 3D | `game-feel`, `level-design`, `cinematography`, `cutscene-design`, `game-math` | Projections, named game views, screen scrolling, 2.5D dioramas, camera rigs, spring-arm occlusion, deadzones, bounds, aspect scaling, and gameplay framing |
 | Game VFX | [game-vfx.md](game-vfx.md) | Realtime, 2D, 3D | `game-feel`, `melee-combat`, `realtime-rendering`, `motion` | Real-time particles, trails, flipbooks, VFX shaders, distortion, destruction, timing beats, and overdraw budgets |
 
 ### Period Looks

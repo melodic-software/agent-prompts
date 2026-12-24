@@ -1,0 +1,34 @@
+# Directing
+
+## What the Viewer Knows
+
+- Restricted vs. unrestricted narration (we learn only what one character learns vs. more than any character knows; its far end, where nothing is held back, is called omniscient)
+- Suspense vs. surprise (the viewer knows of the danger before the character does vs. both find out at the same moment)
+- Genre expectation (what viewers already wait for in this kind of story; the film meets it or turns it around on purpose)
+- Offscreen space (the part of the story world outside the frame, once something draws our attention to it; often used for suspense)
+
+## Breaking Down a Scene
+
+- Purpose of a scene vs. objective of a character (what the scene must do for the whole story vs. what one person in it wants)
+- Scene beat (a small change inside a scene, such as a new subject or a new way of getting what one wants; the word "beat" in a script's dialogue means only a pause)
+- Obstacle (whatever stands between a character and the aim, and so builds tension)
+- Beats as a staging plan (people move and the camera changes where a beat turns, not at random)
+
+## Staging the Action
+
+- Mise-en-scène (everything placed before the camera: setting, props, light, costume, makeup, and the way people behave)
+- Deep vs. shallow space (important things stand near and far vs. all in about one plane; says nothing about what is sharp)
+- Frontal staging vs. direct address (figures face the camera squarely vs. they also speak to it)
+- Pause, burst, pause (a still moment before and after each fast one, so that a fight can be read; described for Hong Kong action films)
+
+## Ways to Cover a Scene
+
+- Setup (one position of the camera with the light that belongs to it; every new one costs time on set)
+- Shot vs. take (one unbroken piece of the finished film vs. one run of the camera while shooting)
+- Single-setup scene / sequence shot (a whole scene in one long take; the staging replaces the editing, so little can be repaired later)
+- Coverage vs. shot-by-shot shooting (several angles repeat most of the scene and leave the choice to the editor vs. each shot is made for one moment, with little overlap)
+- Matching reversals (two facing shots mirror each other in size, lens, and height; a small accidental difference looks like a mistake)
+- Internal vs. external reversals (the camera stands between the two people, so we take part, vs. outside them, so we watch)
+- Axial cut / cut along the lens axis (straight in or out from the same direction; it feels sudden)
+- Deliberate misframing (empty space or a wrong crop makes viewers uneasy because they expect the usual framing)
+- Intensified continuity (the usual continuity editing with faster cutting and more shots of one person; common in American films since about 1960)

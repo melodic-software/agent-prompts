@@ -22,6 +22,11 @@
 - Deliberate jump cuts, elliptical compression, and rhythmic smash cuts
 - Invisible cut masking (whip pans, foreground wipes, dark pass-throughs)
 - Kuleshov juxtaposition effect generating meaning from shot collision
+- Dissolve, fade, and wipe (one shot melts into the next, sinks to or rises from a plain color, usually black, or is pushed out by a moving line)
+- Iris in / iris out (a round mask opens to begin a scene or closes to end it)
+- Superimposition (two pictures lie over each other in one frame)
+- Holding an action vs. cutting away early (it is shown to its end so that viewers can feel it vs. left unfinished to push the story on)
+- Montage sequence (a stretch of time told in a few short, typical pictures; not the same as montage as a theory)
 - Montage modes (metric, rhythmic, tonal, overtonal, intellectual)
 - Cutaways, insert bridges, and B-roll concealing dialogue splice edits
 - Audio pre-lap and sound bridges smoothing abrupt location transitions

@@ -23,6 +23,8 @@
 - Physical-modeling synthesis (Karplus-Strong, modal resonators, waveguides)
 - Modulation routing (ADSR, multi-stage envelopes / MSEGs, LFOs, followers)
 - Creative cross-convolution imprinting spectral envelopes via IR morphing
+- Synchresis (a sound and a picture that come at the same moment fuse in the mind, even if the sound is from something else)
+- Point of audition (from whose ears, and from where, we hear a sound: near or far, inside or outside the room)
 - Noise-floor sculpting (pink, white, brown, and filtered air textures)
 
 ## Manipulation, Spectral Shaping, and Low-End Weight
