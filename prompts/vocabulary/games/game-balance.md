@@ -12,7 +12,7 @@
 - Player elimination (somebody is out before the game ends, and waits)
 - Leader bashing / kill the leader (everybody attacks whoever is in front; it keeps the match close, but doing well can feel like a punishment)
 - Sandbagging in a match (playing worse on purpose, or only looking worse, so as not to become a target)
-- Turtling (staying out of fights while the others wear each other down; in video games also called camping)
+- Turtling (staying out of fights while the others wear each other down; camping, which some use for the same thing, mostly means waiting in one spot to catch opponents)
 
 ## Fair Starts
 

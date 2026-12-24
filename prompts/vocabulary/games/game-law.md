@@ -4,14 +4,14 @@
 
 - Idea vs. expression (how a game is played is free for everybody vs. the words, pictures, and sounds that show it are protected)
 - Stock elements / scènes à faire (what nearly every work of the kind has, such as garlic in a vampire game; nobody owns it)
-- Substantial similarity (US courts: so alike in the protected parts that it can only have been copied)
+- Substantial similarity (US courts: once copying is shown, alike enough in the protected parts to be unlawful; it need not be identical, and some courts also use the word for likeness that proves the copying)
 - Game clone (a close copy of another game; US law leaves the rules free, though a new look has not always saved the copier, and a United Nations guide warns against taking practically all of the rules)
 - Work without a license (published code or art that names no license is still fully protected; being able to see it is no permission)
 
 ## Who Owns the Game
 
 - Joint work (US law: several people made it and meant it to be one whole, so they own it together)
-- Assignment vs. license (hands over ownership, in the US only in writing and signed, vs. allows a use)
+- Assignment vs. license (hands over ownership vs. allows a use; in the US an assignment and an exclusive license both need a signed paper)
 - Author's right that cannot be sold (German law: the author can grant uses, but the right itself passes on only by inheritance)
 - Partnership without a paper (US law: people who run a business for profit as co-owners are partners even if they never meant to be, and each can be liable for the others)
 
