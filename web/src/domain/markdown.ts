@@ -285,7 +285,7 @@ function consumeParagraph(
   return { html: `<p>${inline(pLines.join(" "))}</p>`, next: i };
 }
 
-function nextUniqueHeadingId(rawHeading: string, counts: Map<string, number>): string {
+export function nextUniqueHeadingId(rawHeading: string, counts: Map<string, number>): string {
   const base = slugifyHeading(rawHeading) || "section";
   const seen = counts.get(base) ?? 0;
   counts.set(base, seen + 1);

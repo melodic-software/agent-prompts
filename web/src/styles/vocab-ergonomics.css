@@ -235,7 +235,6 @@
   background: var(--dom-bg, var(--surface-subtle));
   color: var(--dom-ink, var(--ink));
   font-size: 0.85rem;
-  overflow-wrap: break-word;
 }
 
 .flow-slice-tile span {

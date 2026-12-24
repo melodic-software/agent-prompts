@@ -1,6 +1,6 @@
 import { useCallback, useMemo, useState } from "react";
 
-import type { VocabRoute } from "../domain/routing.ts";
+import { normalizeFlowStage, type VocabRoute } from "../domain/routing.ts";
 import type {
   Manifest,
   VocabCopyMode,
@@ -149,7 +149,7 @@ export function useVocabularyState(options: {
     [activeFlowId, applyFlowRoute],
   );
   const setActiveFlowStage = useCallback(
-    (stage: number | null) => setActiveFlowStageRaw(vh.normalizeFlowStage(stage)),
+    (stage: number | null) => setActiveFlowStageRaw(normalizeFlowStage(stage)),
     [],
   );
   const toggleFlowModifier = (modifierId: string) =>

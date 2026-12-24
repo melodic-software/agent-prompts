@@ -1,5 +1,5 @@
 import { compareLabels } from "./filter.ts";
-import { slugifyHeading } from "./markdown.ts";
+import { nextUniqueHeadingId } from "./markdown.ts";
 import type { VocabDoc } from "./types.ts";
 import { buildVocabLocalFallbackSection, isRepoVocab } from "./vocabulary.ts";
 
@@ -53,22 +53,16 @@ export function splitTermGloss(raw: string): { lead: string; gloss: string } {
   if (start <= 0 || start >= trimmed.length - 2 || !/\s/.test(trimmed[start - 1] ?? "")) {
     return { lead: trimmed, gloss: "" };
   }
-  const lead = trimmed.slice(0, start).trimEnd();
-  if (!lead) return { lead: trimmed, gloss: "" };
-  return { lead, gloss: trimmed.slice(start) };
+  return { lead: trimmed.slice(0, start).trimEnd(), gloss: trimmed.slice(start) };
 }
 
-function nextUniqueSectionId(title: string, seenIds: Map<string, number>): string {
-  const base = slugifyHeading(title) || "section";
-  const count = seenIds.get(base) ?? 0;
-  seenIds.set(base, count + 1);
-  return count === 0 ? base : `${base}-${count}`;
-}
+type MutableSection = {
+  readonly id: string;
+  readonly title: string;
+  readonly items: VocabTermItem[];
+};
 
-function appendBulletItem(
-  section: { readonly id: string; readonly title: string; readonly items: VocabTermItem[] },
-  rawTerm: string,
-): void {
+function appendBulletItem(section: MutableSection, rawTerm: string): void {
   const raw = rawTerm.trim();
   if (!raw) return;
   const { lead, gloss } = splitTermGloss(raw);
@@ -78,23 +72,6 @@ function appendBulletItem(
     lead,
     gloss,
   });
-}
-
-type MutableSection = {
-  readonly id: string;
-  readonly title: string;
-  readonly items: VocabTermItem[];
-};
-
-function startVocabSection(
-  title: string,
-  seenIds: Map<string, number>,
-  sections: MutableSection[],
-): MutableSection | null {
-  if (title.toLowerCase() === "contents") return null;
-  const next: MutableSection = { id: nextUniqueSectionId(title, seenIds), title, items: [] };
-  sections.push(next);
-  return next;
 }
 
 export function parseVocabSections(content: string): VocabSection[] {
@@ -112,7 +89,9 @@ export function parseVocabSections(content: string): VocabSection[] {
     if (h2Match?.[1]) {
       const title = h2Match[1].trim();
       skippingContents = title.toLowerCase() === "contents";
-      current = startVocabSection(title, seenIds, sections);
+      if (skippingContents) continue;
+      current = { id: nextUniqueHeadingId(title, seenIds), title, items: [] };
+      sections.push(current);
       continue;
     }
 
@@ -140,6 +119,16 @@ export function sortVocabSections(
     }));
 }
 
+export function formatSectionMarkdown(
+  title: string,
+  items: readonly VocabTermItem[],
+  termsOnly: boolean,
+  prefix = "-",
+): string {
+  const bullets = items.map((item) => `${prefix} ${termsOnly ? item.lead : item.raw}`).join("\n");
+  return `## ${title}\n\n${bullets}`;
+}
+
 export function buildSelectedTermsMarkdown(
   title: string,
   sections: readonly VocabSection[],
@@ -154,10 +143,7 @@ export function buildSelectedTermsMarkdown(
   for (const section of sections) {
     const picked = section.items.filter((item) => selectedIds.has(item.id));
     if (picked.length === 0) continue;
-    const bullets = picked
-      .map((item) => `${prefix} ${termsOnly ? item.lead : item.raw}`)
-      .join("\n");
-    blocks.push(`## ${section.title}\n\n${bullets}`);
+    blocks.push(formatSectionMarkdown(section.title, picked, termsOnly, prefix));
   }
 
   if (blocks.length === 0) return "";
@@ -199,9 +185,8 @@ export function buildOrchestrateBacklogPrompt(options: {
 }): string {
   const { docs, rawBase, trackerMode, executionMode, posture } = options;
   const cleanBase = rawBase.replace(/\/+$/, "");
-  const taskUrl = cleanBase
-    ? `${cleanBase}/tasks/execute-vocabulary-backlog/prompt.md`
-    : "tasks/execute-vocabulary-backlog/prompt.md";
+  const urlPrefix = cleanBase ? `${cleanBase}/` : "";
+  const taskUrl = `${urlPrefix}tasks/execute-vocabulary-backlog/prompt.md`;
   const repoDocs = docs.filter(isRepoVocab);
   const localDocs = docs.filter((doc) => !isRepoVocab(doc));
   const selectedMarkdown = options.selectedMarkdown?.trim() ?? "";
@@ -210,8 +195,7 @@ export function buildOrchestrateBacklogPrompt(options: {
   if (repoDocs.length > 0) {
     headerLines.push("- Selected vocabulary slices:");
     for (const doc of repoDocs) {
-      const url = cleanBase ? `${cleanBase}/${doc.path}` : doc.path;
-      headerLines.push(`  - ${url}`);
+      headerLines.push(`  - ${urlPrefix}${doc.path}`);
     }
   }
   headerLines.push(
