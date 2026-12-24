@@ -15,7 +15,7 @@
 - Above vs. below the line (the people who steer the film creatively, such as writer, director, producer, and lead cast, vs. the rest of the crew and cast)
 - Finance plan (who pays which share, and what each gets for it)
 - Deferral (a fee that is paid later, out of the film's income)
-- Completion guarantee (a company promises investors to get the film finished if the producer cannot)
+- Completion guarantee / completion bond (a kind of insurance: a company promises investors to get the film finished if the producer cannot)
 - Recoupment (investors get their money back out of the film's income)
 
 ## Planning the Shoot
@@ -25,7 +25,7 @@
 - Day out of days / DOOD (a chart of the days on which each actor works, waits, or travels)
 - Call sheet (the plan for one shooting day: who must be where, and when)
 - Company move (cast and crew change the location during the shoot, which costs hours)
-- Turnaround, two meanings (the rest between two working days vs. a stalled project that another studio takes over)
+- Turnaround, two meanings (the rest between two working days vs. a project that one studio has dropped and another may take over)
 - Pickup vs. reshoot (a small missing piece filmed later vs. whole scenes made again)
 
 ## People on Set
@@ -33,11 +33,11 @@
 - Producer vs. executive producer vs. line producer (carries the film from idea to delivery vs. often brings in money or rights vs. runs budget and logistics; credits vary by country and by film or television)
 - First assistant director (plans the shooting days and keeps the set running, so that the director can direct)
 - Script supervisor (watches continuity and timing, notes the preferred takes, and speaks for the editor on set)
-- Gaffer vs. key grip (head of lighting vs. head of the crew that rigs and moves everything else, such as stands, flags, and dollies)
+- Gaffer vs. key grip (head of lighting vs. head of the grips, who support camera and lights with stands, flags, rigs, and dollies)
 - Intimacy coordinator (protects and advises actors in scenes with nudity or simulated sex, and choreographs them)
 
 ## Judging and Locking the Film
 
-- Dailies (the shots of one day, watched soon afterward)
-- Director's cut vs. final cut (the version the director finishes without interference vs. the last word on the released film, which a contract gives to somebody)
+- Dailies / rushes (the shots of one day, watched soon afterward)
+- Director's cut vs. final cut (the version the director finishes without interference, or a later release under that name, vs. the last word on the released film, which a contract gives to somebody)
 - Test screening (an unfinished film is shown to people from outside, and their reactions are collected)

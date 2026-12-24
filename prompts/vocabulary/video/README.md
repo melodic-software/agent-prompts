@@ -8,7 +8,7 @@ Film production, directing, screen acting, sequential storyboarding, cinematogra
 
 | Title | File | Scope | Related | When to Load |
 | :--- | :--- | :--- | :--- | :--- |
-| Film Production | [film-production.md](film-production.md) | Media | `directing`, `storyboarding`, `video-editing`, `narrative-design` | Stages from idea to release, rights, funding words, shooting schedules, roles on set, dailies, cuts, and test screenings |
+| Film Production | [film-production.md](film-production.md) | Media | `directing`, `storyboarding`, `video-editing`, `narrative-design` | Stages from idea to finished film, rights, funding words, shooting schedules, roles on set, dailies, cuts, and test screenings |
 | Storyboarding | [storyboarding.md](storyboarding.md) | 2D, Media | `cinematography`, `video-editing`, `concept-art`, `narrative-design` | Beat boards, shot-continuity grammar, 180-degree axis, animatics, scratch-audio timing, and pre-visualization reels |
 
 ### Production

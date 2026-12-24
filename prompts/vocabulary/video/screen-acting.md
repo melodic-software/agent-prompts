@@ -10,7 +10,7 @@
 - Subtext (what is meant and wanted behind the spoken words)
 - Emotional memory vs. physical actions (the actor borrows a feeling from the past vs. does a simple task that brings the feeling out)
 - Tempo-rhythm (how fast an action or feeling is, and how intense)
-- Stanislavski's system vs. Method acting (the original training vs. what others, mostly in American film, made of it; the two names are often mixed up)
+- Stanislavski's system vs. Method acting (the original Russian training vs. what American teachers of stage and film acting made of it; the two names are often mixed up)
 - Repetition exercise (two actors repeat one phrase and react to each other, so that attention leaves oneself; from the Meisner technique)
 - Realistic vs. stylized performance (small, everyday behavior vs. exaggeration on purpose)
 
@@ -27,4 +27,4 @@
 
 - Performance capture vs. motion capture (face, fingers, and fine expression are recorded too vs. often the movement of the body alone; many use both names for the same thing)
 - Eyes lead the head (the look moves first and the head follows, as in most living movement)
-- Idle sway (tiny balancing movements of a standing figure; in two small tests viewers were affected more by the pain of a swaying figure than of a frozen one)
+- Idle motion of the body (tiny balancing and breathing movements of a figure that does nothing else; in two small tests a swaying figure's pain looked a little stronger and touched viewers a little more than a frozen one's)

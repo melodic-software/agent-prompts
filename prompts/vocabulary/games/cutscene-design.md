@@ -2,7 +2,7 @@
 
 ## Kinds of Story Scene
 
-- Cutscene / cinematic (a part of a game that tells or sets a scene while the player cannot act)
+- Cutscene / cinematic (a part of a game that tells or sets a scene, usually while the player cannot act)
 - Playable set piece (a big scripted event during which the player keeps control)
 - Quick-time event / QTE (a prompt on the screen asks for the right button in a short time; it can pull the eyes away from the scene)
 - Talking-head briefing (somebody explains the next task to the player; it loses attention easily)
@@ -24,6 +24,6 @@
 - Camera-cut track (the line in the timeline that says which camera we look through)
 - Sub-sequence (a sequence placed inside a larger one, so that several people can work on parts of a scene)
 - Overlapping shot clips (two clips side by side make a cut; laid over each other they make the camera travel between both views)
-- Borrowed vs. spawned scene actors (figures that already stand in the level vs. ones that exist only while the scene plays)
+- Possessed vs. spawned scene actors (the scene borrows figures that already stand in the level vs. makes its own, which exist only while it plays)
 - Cutscene pre-roll streaming and asset residency pinning before playback
 - Deterministic offline movie-render capture with fixed-step lockstep and TAA warmup frames
