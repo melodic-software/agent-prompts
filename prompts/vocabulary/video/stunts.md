@@ -11,7 +11,7 @@
 ## Planning and Permission
 
 - Risk assessment (a written list of what could hurt people and what is done about it)
-- Hierarchy of control (remove the danger first, then choose something milder, shield, organize, and only last rely on protective gear)
+- Hierarchy of controls (remove the danger first, then choose something milder, shield, organize, and only last rely on protective gear)
 - Safety meeting (a talk and walk-through on location before every stunt, repeated when anything important changes)
 - Exclusion zone (nobody without a task may enter during a stunt or explosion)
 - Authority to abort (the agreed right, and the agreed signal, to stop a stunt at once)

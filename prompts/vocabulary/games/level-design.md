@@ -58,7 +58,7 @@
 - Lynch cognitive-mapping spatial grammar (paths, edges, districts, nodes, and landmarks anchoring mental maps)
 - Audio wayfinding cues
 - Anti-confusion geometry (asymmetric rooms, distinct corner cues)
-- Reward and denial (a goal is shown, hidden on the way, then shown closer)
+- Denial and reward (a goal is shown, hidden on the way, then shown closer)
 - Pinching / funneling (angled shapes lead players toward one spot)
 
 ## Encounter Pacing and Environmental Storytelling

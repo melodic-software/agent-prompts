@@ -21,7 +21,7 @@
 - Wishlist and wishlist conversion (a shopper's list of wanted games; sales set against it, so say whether buyers without a wishlist are counted)
 - Store tag (a label for genre, theme, or feature that decides beside which games yours appears)
 - Demo festival (a timed store event in which many unreleased games offer demos)
-- Early access vs. advance access (a playable, unfinished game is sold while work goes on vs. buyers of a dearer edition may start earlier; some stores call both early access)
+- Early access vs. advance access (a playable, unfinished game is sold while work goes on vs. buyers of a more expensive edition may start earlier; some stores call both early access)
 - Organic visibility (the store shows the game without payment, because people buy and play it)
 
 ## Press and Creators
