@@ -8,7 +8,6 @@
 }
 
 .cards-view.has-tray {
-  /* Clears the tallest tray: capped pill area, wrapped action row, tray padding. */
   padding-bottom: 192px;
 }
 
