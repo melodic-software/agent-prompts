@@ -9,6 +9,7 @@ Atomic domain term lists organized into 18 bounded contexts across four macro fa
 - **Cross-domain traversal:** Follow `Related` slugs in each domain sub-index across boundaries without bulk-loading unrelated folders.
 - **Precision hooks, not checklists:** Apply only concepts that solve a real constraint at the task's scale and criticality.
 - **Brownfield alignment by default:** Follow established design systems, architectures, and local ubiquitous-language glossaries first; challenge established patterns only when live evidence proves migration value outweighs cost.
+- **Canonical ordering:** Keep domain sub-indexes and atomic slices ordered conceptually—Macro → Micro and foundational → applied → guardrails (preserving canonical models such as POUR and lifecycle stages)—rather than alphabetically; reserve alphabetical ordering for flat lookup registries and optional UI sort controls.
 - **Path resolution:** Resolve slices relative to this index: `prompts/vocabulary/<domain>/<slug>.md` locally or `<PROMPTS_BASE_URL>/vocabulary/<domain>/<slug>.md` when fetching remotely.
 
 ## Domains
