@@ -264,6 +264,9 @@ interface VocabSortContext {
 
 interface VocabFilterCriteria {
   readonly domainSlug: string;
+  readonly familyFilter: string;
+  readonly universalOnly: boolean;
+  readonly domainFamilyBySlug?: ReadonlyMap<string, string> | undefined;
   readonly subGroup: string;
   readonly scope: string;
   readonly onlySelected: boolean;
@@ -305,9 +308,22 @@ function matchesDomainFilter(doc: VocabDoc, domainSlug: string): boolean {
   return doc.domainSlug === domainSlug;
 }
 
+function matchesFamilyFilter(
+  doc: VocabDoc,
+  familyFilter: string,
+  domainFamilyBySlug?: ReadonlyMap<string, string>,
+): boolean {
+  if (!familyFilter || familyFilter === "all") return true;
+  if (familyFilter === "local") return Boolean(doc.isLocal);
+  const resolvedFamily = domainFamilyBySlug?.get(doc.domainSlug) ?? getVocabFamilyKey(doc);
+  return resolvedFamily === familyFilter;
+}
+
 function matchesVocabFilters(doc: VocabDoc, criteria: VocabFilterCriteria): boolean {
   if (criteria.onlySelected && !criteria.selectedIds.has(doc.slug)) return false;
   if (!matchesDomainFilter(doc, criteria.domainSlug)) return false;
+  if (!matchesFamilyFilter(doc, criteria.familyFilter, criteria.domainFamilyBySlug)) return false;
+  if (criteria.universalOnly && !(doc.scope ?? []).includes("Universal")) return false;
   if (criteria.subGroup && criteria.subGroup !== "all" && doc.subGroup !== criteria.subGroup) {
     return false;
   }
@@ -327,6 +343,9 @@ export function filterAndSortVocabDocs(options: {
   readonly selectedIds: ReadonlySet<string>;
   readonly sort: VocabSortMode;
   readonly domainOrder?: ReadonlyMap<string, number>;
+  readonly familyFilter?: string | undefined;
+  readonly universalOnly?: boolean | undefined;
+  readonly domainFamilyBySlug?: ReadonlyMap<string, string> | undefined;
 }): VocabDoc[] {
   const { docs, query, domainSlug, subGroup, scope, onlySelected, selectedIds, sort } = options;
   const terms = parseSearchTerms(query);
@@ -334,6 +353,9 @@ export function filterAndSortVocabDocs(options: {
   const docOrder = new Map(docs.map((d, idx) => [d.slug, idx]));
   const criteria: VocabFilterCriteria = {
     domainSlug,
+    familyFilter: options.familyFilter ?? "all",
+    universalOnly: Boolean(options.universalOnly),
+    domainFamilyBySlug: options.domainFamilyBySlug,
     subGroup,
     scope,
     onlySelected,

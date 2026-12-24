@@ -6,7 +6,12 @@ import { useState } from "react";
 
 import { ruleDocToRoutePath, serializeRoute } from "../src/domain/routing.ts";
 import { createDefaultUniversalProfile } from "../src/domain/sources.ts";
-import { act, FakeElement, setupHookHarness } from "./hook-harness.mjs";
+import {
+  act,
+  FakeElement,
+  installRoutingFakes as installHarnessRoutingFakes,
+  setupHookHarness,
+} from "./hook-harness.mjs";
 import { manifest } from "./support.mjs";
 
 const [FIRST, SECOND, THIRD] = manifest.vocabularies.map((doc) => doc.slug);
@@ -390,55 +395,8 @@ describe("state hooks", () => {
     assert.deepEqual(hook.current.universalProfile.defaultVocabs, []);
   });
 
-  function installRoutingFakes(t, initialHash = "") {
-    fakes.localStorage.setItem("agent_prompts_state_v1", "");
-    const calls = [];
-    const scrolled = [];
-    const location = {
-      origin: "https://example.test",
-      pathname: "/agent-prompts/",
-      hash: initialHash,
-    };
-    const history = {
-      pushState(_state, _title, url) {
-        calls.push({ type: "push", url: String(url) });
-        location.hash = String(url);
-      },
-      replaceState(_state, _title, url) {
-        calls.push({ type: "replace", url: String(url) });
-        location.hash = String(url);
-      },
-    };
-    const prevScrollTo = fakes.window.scrollTo;
-    const prevGetElementById = fakes.document.getElementById;
-    const prevQuerySelector = fakes.document.querySelector;
-    fakes.window.location = location;
-    fakes.window.history = history;
-    fakes.window.scrollTo = (opts) => scrolled.push({ target: "window", opts });
-    fakes.document.getElementById = (id) => ({
-      id,
-      scrollIntoView(opts) {
-        scrolled.push({ target: `#${id}`, opts });
-      },
-    });
-    fakes.document.querySelector = (selector) => ({
-      selector,
-      scrollIntoView(opts) {
-        scrolled.push({ target: selector, opts });
-      },
-    });
-    t.after(() => {
-      delete fakes.window.location;
-      delete fakes.window.history;
-      if (prevScrollTo === undefined) delete fakes.window.scrollTo;
-      else fakes.window.scrollTo = prevScrollTo;
-      if (prevGetElementById === undefined) delete fakes.document.getElementById;
-      else fakes.document.getElementById = prevGetElementById;
-      if (prevQuerySelector === undefined) delete fakes.document.querySelector;
-      else fakes.document.querySelector = prevQuerySelector;
-    });
-    return { location, calls, scrolled };
-  }
+  const installRoutingFakes = (t, initialHash = "") =>
+    installHarnessRoutingFakes(fakes, t, initialHash);
 
   test("initial hash hydrates vocabulary slice, prompt with sel, and rule with section", async (t) => {
     const sliceEnv = installRoutingFakes(t, "#/vocabulary/design/motion");

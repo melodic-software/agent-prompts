@@ -9,6 +9,7 @@ import type {
   VocabInspectContext,
   VocabViewMode,
 } from "../domain/types.ts";
+import { parseVocabSections } from "../domain/vocabSections.ts";
 import {
   estimateVocabTokens,
   extractVocabBody,
@@ -21,8 +22,10 @@ import { Icon } from "./Icons.tsx";
 import { MarkdownView } from "./MarkdownContent.tsx";
 import { RenderViewToggle } from "./SegmentedControl.tsx";
 import { VocabSelectToggle } from "./VocabCard.tsx";
+import { VocabInspectorSections } from "./VocabInspectorSections.tsx";
 
 const RELATED_PREVIEW_CAP = 6;
+const NOOP_COPY = (): void => {};
 
 interface VocabInspectorProps {
   readonly doc: VocabDoc;
@@ -49,22 +52,19 @@ interface VocabInspectorProps {
   readonly onAttachSingle: (slug: string) => void;
   readonly onEditLocalVocab: (doc: VocabDoc) => void;
   readonly onRenderViewChange: (mode: RenderView) => void;
-  readonly onCopyText?: (
-    text: string,
-    toastMessage?: string,
-    onCopied?: () => void,
-  ) => Promise<void>;
+  readonly onCopyText?:
+    | ((text: string, toastMessage?: string, onCopied?: () => void) => Promise<void>)
+    | undefined;
+  readonly onOrchestrateSelected?: ((doc: VocabDoc, selectedMarkdown: string) => void) | undefined;
 }
 
-interface RelatedItemRowProps {
+function RelatedItemRow(props: {
   readonly item: VocabDoc;
   readonly familyKey: string;
   readonly selected: boolean;
   readonly onInspect: (slug: string) => void;
   readonly onToggleSelect: (slug: string) => void;
-}
-
-function RelatedItemRow(props: RelatedItemRowProps) {
+}) {
   const { item, familyKey, selected, onInspect, onToggleSelect } = props;
   return (
     <div className="related-item" data-family={familyKey}>
@@ -191,20 +191,22 @@ function InspectorRemoteCopyButtons(props: {
   );
 }
 
-function InspectorNavBar({
-  doc,
-  domain,
-  navState,
-  onBackToResults,
-  onBackToDomains,
-  onDrillDomain,
-  onInspect,
-}: Pick<
-  VocabInspectorProps,
-  "doc" | "domain" | "onBackToResults" | "onBackToDomains" | "onDrillDomain" | "onInspect"
-> & {
-  readonly navState: ReturnType<typeof resolveInspectorNavigation>;
-}) {
+function CrumbSep({ label = "/" }: { readonly label?: string }) {
+  return (
+    <span className="crumb-sep" aria-hidden="true">
+      {label}
+    </span>
+  );
+}
+
+function InspectorNavBar(
+  props: Pick<
+    VocabInspectorProps,
+    "doc" | "domain" | "onBackToResults" | "onBackToDomains" | "onDrillDomain" | "onInspect"
+  > & { readonly navState: ReturnType<typeof resolveInspectorNavigation> },
+) {
+  const { doc, domain, navState, onBackToResults, onBackToDomains, onDrillDomain, onInspect } =
+    props;
   const { prevDoc, nextDoc, backLabel } = navState;
   return (
     <div className="inspector-nav-bar">
@@ -212,23 +214,17 @@ function InspectorNavBar({
         <button type="button" className="btn btn-quiet btn-sm" onClick={onBackToResults}>
           ← Back to {backLabel}
         </button>
-        <span className="crumb-sep" aria-hidden="true">
-          |
-        </span>
+        <CrumbSep label="|" />
         <button type="button" className="crumb-btn" onClick={onBackToDomains}>
           All Domains
         </button>
         {domain ? (
           <>
-            <span className="crumb-sep" aria-hidden="true">
-              /
-            </span>
+            <CrumbSep />
             <button type="button" className="crumb-btn" onClick={() => onDrillDomain(domain.slug)}>
               {domain.title}
             </button>
-            <span className="crumb-sep" aria-hidden="true">
-              /
-            </span>
+            <CrumbSep />
             <button
               type="button"
               className="crumb-btn"
@@ -238,9 +234,7 @@ function InspectorNavBar({
             </button>
           </>
         ) : null}
-        <span className="crumb-sep" aria-hidden="true">
-          /
-        </span>
+        <CrumbSep />
         <span className="crumb-current">{doc.title}</span>
       </nav>
 
@@ -273,44 +267,43 @@ function InspectorNavBar({
   );
 }
 
+function InspectorBody(props: VocabInspectorProps) {
+  const { doc, renderView, docsByPath, blobBase, onCopyText, onOrchestrateSelected } = props;
+  const hasSections = useMemo(() => parseVocabSections(doc.content).length > 0, [doc.content]);
+  if (renderView !== "rendered") return <pre className="inspector-raw">{doc.content}</pre>;
+  if (hasSections) {
+    return (
+      <VocabInspectorSections
+        doc={doc}
+        onCopyText={onCopyText ?? NOOP_COPY}
+        onOrchestrateSelected={
+          onOrchestrateSelected ? (md) => onOrchestrateSelected(doc, md) : undefined
+        }
+      />
+    );
+  }
+  return (
+    <MarkdownView
+      content={extractVocabBody(doc.content)}
+      docsByPath={docsByPath}
+      currentDocPath={doc.path || undefined}
+      blobBase={blobBase}
+      headingOffset={2}
+    />
+  );
+}
+
 export function VocabInspector(props: VocabInspectorProps) {
-  const {
-    doc,
-    domain,
-    allVocabs,
-    vocabBySlug,
-    inspectContext,
-    vocabMode,
-    activeDomain,
-    selectedVocabSet,
-    relatedGraph,
-    renderView,
-    rawBase,
-    blobBase,
-    shareUrlFor,
-    selectedShareSlugs,
-    docsByPath,
-    onBackToResults,
-    onBackToDomains,
-    onDrillDomain,
-    onInspect,
-    onToggleSelect,
-    onCopySingle,
-    onAttachSingle,
-    onEditLocalVocab,
-    onRenderViewChange,
-    onCopyText,
-  } = props;
+  const { doc, domain, allVocabs, vocabBySlug, inspectContext, vocabMode, activeDomain } = props;
+  const { selectedVocabSet, relatedGraph, onInspect, onToggleSelect } = props;
 
   const familyKey = getVocabFamilyKey(doc);
   const selected = selectedVocabSet.has(doc.slug);
   const estTokens = useMemo(() => estimateVocabTokens([doc]), [doc]);
-
   const { sameDomain, crossDomain } = useMemo(
     () => getRelatedVocabs(doc.slug, allVocabs, relatedGraph, vocabBySlug),
     [doc.slug, allVocabs, relatedGraph, vocabBySlug],
   );
-
   const navState = useMemo(
     () =>
       resolveInspectorNavigation({
@@ -331,9 +324,9 @@ export function VocabInspector(props: VocabInspectorProps) {
         doc={doc}
         domain={domain}
         navState={navState}
-        onBackToResults={onBackToResults}
-        onBackToDomains={onBackToDomains}
-        onDrillDomain={onDrillDomain}
+        onBackToResults={props.onBackToResults}
+        onBackToDomains={props.onBackToDomains}
+        onDrillDomain={props.onDrillDomain}
         onInspect={onInspect}
       />
 
@@ -371,30 +364,30 @@ export function VocabInspector(props: VocabInspectorProps) {
               <button
                 type="button"
                 className="btn btn-primary btn-sm"
-                onClick={() => onCopySingle(doc)}
+                onClick={() => props.onCopySingle(doc)}
               >
                 <Icon name="copy" small /> Copy
               </button>
               <button
                 type="button"
                 className="btn btn-secondary btn-sm"
-                onClick={() => onAttachSingle(doc.slug)}
+                onClick={() => props.onAttachSingle(doc.slug)}
               >
                 Attach
               </button>
-              <RenderViewToggle value={renderView} onChange={onRenderViewChange} />
+              <RenderViewToggle value={props.renderView} onChange={props.onRenderViewChange} />
               <InspectorRemoteCopyButtons
                 doc={doc}
-                rawBase={rawBase}
-                shareUrlFor={shareUrlFor}
-                selectedShareSlugs={selectedShareSlugs}
-                onCopyText={onCopyText}
+                rawBase={props.rawBase}
+                shareUrlFor={props.shareUrlFor}
+                selectedShareSlugs={props.selectedShareSlugs}
+                onCopyText={props.onCopyText}
               />
               {doc.isLocal ? (
                 <button
                   type="button"
                   className="btn btn-secondary btn-sm"
-                  onClick={() => onEditLocalVocab(doc)}
+                  onClick={() => props.onEditLocalVocab(doc)}
                 >
                   Edit
                 </button>
@@ -403,17 +396,7 @@ export function VocabInspector(props: VocabInspectorProps) {
           </div>
 
           <div className="inspector-body" data-testid="vocab-doc-viewport">
-            {renderView === "rendered" ? (
-              <MarkdownView
-                content={extractVocabBody(doc.content)}
-                docsByPath={docsByPath}
-                currentDocPath={doc.path || undefined}
-                blobBase={blobBase}
-                headingOffset={2}
-              />
-            ) : (
-              <pre className="inspector-raw">{doc.content}</pre>
-            )}
+            <InspectorBody {...props} />
           </div>
         </article>
 

@@ -22,8 +22,6 @@ import type {
   RuleDoc,
   SessionOverrides,
   ThemeMode,
-  VocabDoc,
-  VocabViewMode,
 } from "../domain/types.ts";
 import {
   applyDocumentTheme,
@@ -159,53 +157,6 @@ export function usePersistAppState(
     savedRef.current = state;
     reportStorageResult("state", savePersistedState(state));
   });
-}
-
-export interface DeriveVocabRouteInput {
-  readonly allVocabs: readonly VocabDoc[];
-  readonly vocabMode: VocabViewMode;
-  readonly inspectingVocabId: string | null;
-  readonly activeDomainSlug: string | null;
-  readonly activeFlowId: string;
-  readonly vocabSearch: string;
-  readonly vocabScope: string;
-  readonly allDomainFilter: string;
-  readonly activePresetId: string | null;
-  readonly presetDomainFilter: string;
-  readonly selectedVocabIds: readonly string[];
-}
-
-export function deriveVocabRoute(input: DeriveVocabRouteInput): VocabRoute {
-  const sel = input.selectedVocabIds;
-  if (input.inspectingVocabId) {
-    const doc = input.allVocabs.find(
-      (v) => v.slug === input.inspectingVocabId || v.id === input.inspectingVocabId,
-    );
-    return doc
-      ? { kind: "vocab-slice", domainSlug: doc.domainSlug, sliceSlug: doc.slug, sel }
-      : { kind: "vocab-domains", domainSlug: input.activeDomainSlug, sel };
-  }
-  if (input.vocabMode === "flows") {
-    return { kind: "vocab-flows", flowId: input.activeFlowId || null, sel };
-  }
-  if (input.vocabMode === "domains") {
-    return { kind: "vocab-domains", domainSlug: input.activeDomainSlug, sel };
-  }
-  if (input.vocabMode === "all") {
-    return {
-      kind: "vocab-lists",
-      q: input.vocabSearch,
-      scope: input.vocabScope,
-      domain: input.allDomainFilter,
-      sel,
-    };
-  }
-  return {
-    kind: "vocab-presets",
-    presetId: input.activePresetId,
-    domain: input.presetDomainFilter,
-    sel,
-  };
 }
 
 export interface DeriveAppRouteInput {
