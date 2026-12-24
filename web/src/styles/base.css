@@ -317,6 +317,12 @@ button:disabled {
   min-width: 138px;
 }
 
+.btn-primary:disabled {
+  background: var(--surface-subtle);
+  border: var(--hairline) solid var(--border);
+  color: var(--ink-muted);
+}
+
 @media (hover: hover) and (pointer: fine) {
   .btn-primary:hover:not(:disabled) {
     background: var(--accent-hover);
