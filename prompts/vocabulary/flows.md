@@ -106,7 +106,7 @@ Linear visual storytelling from art direction, storyboarding, and cinematography
 - **Modifier `Effects Shots` (Stages 0, 1, 2, 3):** [visual-effects](video/visual-effects.md), [stunts](video/stunts.md)
 - **Modifier `Animated Film` (Stages 0, 1, 2, 3):** [animation-production](video/animation-production.md)
 - **Modifier `Live Broadcast` (Stages 0, 2, 5):** [live-production](video/live-production.md)
-- **Modifier `Period or World` (Stages 0, 1):** [story-settings](design/story-settings.md)
+- **Modifier `Story World` (Stages 0, 1):** [story-settings](design/story-settings.md)
 - **Modifier `3D CGI Pipeline` (Stages 2, 3):** [camera-movement](video/camera-movement.md), [3d-asset-pipeline](graphics/3d-asset-pipeline.md), [character-animation](graphics/character-animation.md), [light-transport](graphics/light-transport.md), [pbr-materials](graphics/pbr-materials.md), [game-vfx](graphics/game-vfx.md)
 - **Modifier `2D Motion Pipeline` (Stages 2, 3):** [2d-animation](graphics/2d-animation.md), [2d-rendering](graphics/2d-rendering.md), [motion](design/motion.md), [typography](design/typography.md)
 - **Modifier `Generative Media` (Stages 1, 2, 3):** [generative-media](ai/generative-media.md), [concept-art](design/concept-art.md), [image-processing](graphics/image-processing.md)
