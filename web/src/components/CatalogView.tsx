@@ -1,3 +1,5 @@
+import { useMemo } from "react";
+
 import { filterAndSortPrompts, getCategories, paginateItems } from "../domain/filter.ts";
 import type { Profile, PromptItem, SortMode } from "../domain/types.ts";
 import { useCopiedKey, usePopover } from "../state/uiHooks.ts";
@@ -78,13 +80,13 @@ function CatalogCard(props: CatalogCardProps) {
               title={pinAction}
               onClick={() => onTogglePin(item.slug)}
             >
-              <Icon name="pin" small />
+              <Icon name={isPinned ? "pinFilled" : "pin"} small />
             </button>
           )}
 
           <button
             type="button"
-            className="btn btn-secondary btn-sm card-copy-btn"
+            className={`btn btn-secondary btn-sm card-copy-btn ${copied ? "btn-copied" : ""}`.trim()}
             aria-label={`Copy ${item.title} with current defaults`}
             onClick={() => onQuickCopy(item)}
           >
@@ -123,17 +125,28 @@ export function CatalogView(props: CatalogViewProps) {
   const options = usePopover();
   const { copiedKey, markCopied } = useCopiedKey();
 
-  const filtered = filterAndSortPrompts({
-    prompts,
-    search,
-    category,
-    sort,
-    showDeprecated,
-    pinned,
-  });
-  const categories = getCategories(prompts, pinned);
-  const hasDeprecatedItems = prompts.some((p) => p.status === "deprecated");
-  const paged = paginateItems(filtered, page, pageSize);
+  const filtered = useMemo(
+    () =>
+      filterAndSortPrompts({
+        prompts,
+        search,
+        category,
+        sort,
+        showDeprecated,
+        pinned,
+      }),
+    [prompts, search, category, sort, showDeprecated, pinned],
+  );
+  const categories = useMemo(() => getCategories(prompts, pinned), [prompts, pinned]);
+  const hasDeprecatedItems = useMemo(
+    () => prompts.some((p) => p.status === "deprecated"),
+    [prompts],
+  );
+  const paged = useMemo(() => paginateItems(filtered, page, pageSize), [filtered, page, pageSize]);
+  const trimmedSearch = search.trim();
+  const emptyMessage = trimmedSearch
+    ? `No prompts match "${trimmedSearch}" in ${category}.`
+    : `No prompts in ${category}.`;
 
   return (
     <div className="catalog-shell">
@@ -141,16 +154,16 @@ export function CatalogView(props: CatalogViewProps) {
         <div>
           <h1 className="page-h1">Prompt library</h1>
           <p className="page-sub">
-            Click any card to customize, or hit <strong>Copy</strong> to copy immediately with your{" "}
+            Open any prompt to customize, or hit <strong>Copy</strong> to copy immediately with your{" "}
             <strong>{activeProfile.name}</strong> defaults.
           </p>
         </div>
-        <span className="field-hint tabular">
+        <span className="field-hint tabular" aria-live="polite">
           {filtered.length} prompt{filtered.length === 1 ? "" : "s"}
         </span>
       </div>
 
-      <div className="catalog-toolbar">
+      <search className="catalog-toolbar" aria-label="Search prompts">
         <SearchField
           id="catalogSearch"
           label="Search prompts"
@@ -171,6 +184,7 @@ export function CatalogView(props: CatalogViewProps) {
 
         <div className="popover-anchor" ref={options.anchorRef}>
           <button
+            ref={options.triggerRef}
             type="button"
             className="btn btn-secondary btn-sm"
             aria-expanded={options.open}
@@ -206,14 +220,13 @@ export function CatalogView(props: CatalogViewProps) {
             {hasDeprecatedItems ? (
               <SwitchRow
                 title="Show deprecated"
-                label="Show deprecated prompts"
                 checked={showDeprecated}
                 onToggle={onToggleDeprecated}
               />
             ) : null}
           </div>
         </div>
-      </div>
+      </search>
 
       <fieldset className="chip-row" aria-label="Filter by category">
         {categories.map((cat) => (
@@ -244,10 +257,8 @@ export function CatalogView(props: CatalogViewProps) {
           ))}
         </ul>
       ) : (
-        <div className="empty-state" data-testid="empty-state">
-          <span>
-            No prompts match "{search}" in {category}.
-          </span>
+        <div className="empty-state" role="status" aria-live="polite" data-testid="empty-state">
+          <span>{emptyMessage}</span>
           <button type="button" className="btn btn-secondary btn-sm" onClick={onClearFilters}>
             Clear filters
           </button>
@@ -255,7 +266,7 @@ export function CatalogView(props: CatalogViewProps) {
       )}
 
       {paged.showPager ? (
-        <div className="pager" data-testid="pager">
+        <nav className="pager" aria-label="Catalog pagination" data-testid="pager">
           <span className="tabular">
             {paged.startIndex + 1}–{paged.endIndex} of {filtered.length}
           </span>
@@ -277,7 +288,7 @@ export function CatalogView(props: CatalogViewProps) {
               Next
             </button>
           </div>
-        </div>
+        </nav>
       ) : null}
     </div>
   );

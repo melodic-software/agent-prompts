@@ -54,7 +54,12 @@ export function LifecycleStagePicker(props: LifecycleStagePickerProps) {
       <div className="lifecycle-stage-meta">
         <span>
           <strong>{spec.label}:</strong> {spec.summary}
-          {stage === "custom" ? ` (${customRuleRefs.length} selected)` : ""}
+          {stage === "custom" ? (
+            <>
+              {" "}
+              (<span className="tabular">{customRuleRefs.length}</span> selected)
+            </>
+          ) : null}
         </span>
         <span className="tag tag-accent lifecycle-transition-pill">{spec.transitionHint}</span>
       </div>

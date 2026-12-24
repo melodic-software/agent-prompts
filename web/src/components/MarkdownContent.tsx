@@ -2,6 +2,7 @@ import { Fragment, type RefObject, useEffect, useMemo } from "react";
 
 import { renderMarkdownHtml } from "../domain/markdown.ts";
 import type { ActiveTab, DocLinkTarget } from "../domain/types.ts";
+import { prefersReducedMotion, scrollElementIntoView } from "../state/uiHooks.ts";
 import type { PendingDocHash } from "../state/useAppState.ts";
 
 export function InlineCodeText({ text }: { readonly text: string }) {
@@ -25,7 +26,7 @@ export function InlineCodeText({ text }: { readonly text: string }) {
   );
 }
 
-function scrollToAnchorInContainer(container: HTMLElement, rawHash: string): boolean {
+function scrollToAnchorInContainer(container: HTMLElement, rawHash: string): string | null {
   const stripped = rawHash.replace(/^#/, "");
   let id = stripped;
   try {
@@ -33,23 +34,26 @@ function scrollToAnchorInContainer(container: HTMLElement, rawHash: string): boo
   } catch {
     id = stripped;
   }
-  if (!id) return false;
+  if (!id) return null;
   const escaped = typeof CSS !== "undefined" && CSS.escape ? CSS.escape(id) : id;
   const target =
     container.querySelector<HTMLElement>(`#${escaped}`) ??
     Array.from(container.querySelectorAll<HTMLElement>("[id]")).find((el) => el.id === id) ??
     null;
-  if (!target) return false;
+  if (!target) return null;
   const viewport = target.closest<HTMLElement>(".doc-viewport");
   if (viewport) {
     const vpRect = viewport.getBoundingClientRect();
     const targetRect = target.getBoundingClientRect();
     const nextTop = viewport.scrollTop + (targetRect.top - vpRect.top) - 12;
-    viewport.scrollTo({ top: Math.max(0, nextTop), behavior: "smooth" });
+    viewport.scrollTo({
+      top: Math.max(0, nextTop),
+      behavior: prefersReducedMotion() ? "auto" : "smooth",
+    });
   } else {
-    target.scrollIntoView({ behavior: "smooth", block: "start" });
+    scrollElementIntoView(target, "start");
   }
-  return true;
+  return id;
 }
 
 function isActiveTab(value: string): value is ActiveTab {
@@ -63,19 +67,22 @@ interface MarkdownNavigationOptions {
   readonly currentTab?: ActiveTab;
   readonly currentDocId?: string | undefined;
   readonly onConsumeHash?: () => void;
+  readonly onAnchorSelect?: ((id: string) => void) | undefined;
 }
 
 function handleAnchorClick(
   event: MouseEvent,
   origin: HTMLElement,
   container: HTMLElement,
+  onAnchorSelect?: (id: string) => void,
 ): boolean {
   const anchor = origin.closest<HTMLAnchorElement>("a.md-anchor-link");
   if (!anchor) return false;
   const href = anchor.getAttribute("href") ?? "";
   if (href.startsWith("#")) {
     event.preventDefault();
-    scrollToAnchorInContainer(container, href);
+    const id = scrollToAnchorInContainer(container, href);
+    if (id) onAnchorSelect?.(id);
   }
   return true;
 }
@@ -98,19 +105,27 @@ function handleDocOpenClick(
 }
 
 export function useMarkdownNavigation(options: MarkdownNavigationOptions): void {
-  const { containerRef, onOpenDoc, pendingHash, currentTab, currentDocId, onConsumeHash } = options;
+  const {
+    containerRef,
+    onOpenDoc,
+    pendingHash,
+    currentTab,
+    currentDocId,
+    onConsumeHash,
+    onAnchorSelect,
+  } = options;
 
   useEffect(() => {
     const el = containerRef.current;
     if (!el) return;
     const onClick = (event: MouseEvent) => {
       const origin = event.target as HTMLElement | null;
-      if (!origin || handleAnchorClick(event, origin, el)) return;
+      if (!origin || handleAnchorClick(event, origin, el, onAnchorSelect)) return;
       handleDocOpenClick(origin, onOpenDoc);
     };
     el.addEventListener("click", onClick);
     return () => el.removeEventListener("click", onClick);
-  }, [containerRef, onOpenDoc]);
+  }, [containerRef, onOpenDoc, onAnchorSelect]);
 
   useEffect(() => {
     if (!pendingHash || !currentTab || !currentDocId) return;
@@ -130,11 +145,18 @@ export function MarkdownView(props: {
   readonly docsByPath: ReadonlyMap<string, DocLinkTarget>;
   readonly currentDocPath?: string | undefined;
   readonly blobBase: string;
+  readonly headingOffset?: number | undefined;
 }) {
-  const { content, docsByPath, currentDocPath, blobBase } = props;
+  const { content, docsByPath, currentDocPath, blobBase, headingOffset } = props;
   const html = useMemo(
-    () => renderMarkdownHtml(content, { docsByPath, currentDocPath, githubBaseBlobUrl: blobBase }),
-    [content, docsByPath, currentDocPath, blobBase],
+    () =>
+      renderMarkdownHtml(content, {
+        docsByPath,
+        currentDocPath,
+        githubBaseBlobUrl: blobBase,
+        headingOffset,
+      }),
+    [content, docsByPath, currentDocPath, blobBase, headingOffset],
   );
   return <div className="md-view" dangerouslySetInnerHTML={{ __html: html }} />;
 }

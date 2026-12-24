@@ -22,13 +22,55 @@ interface VocabSelectionTrayProps {
   readonly suggestions: readonly VocabDoc[];
   readonly copyMode: VocabCopyMode;
   readonly copiedAction: boolean;
+  readonly copiedLink?: boolean;
+  readonly shareableCount?: number | undefined;
   readonly onCopyModeChange: (mode: VocabCopyMode) => void;
   readonly onCopySelected: () => void;
+  readonly onCopyShareLink?: (() => void) | undefined;
   readonly onAttachToComposer: (slugs: readonly string[]) => void;
   readonly onSaveCustomPreset: (name: string, slugs: readonly string[]) => void;
   readonly onToggleSelect: (slug: string) => void;
   readonly onInspect: (slug: string) => void;
   readonly onClearSelection: () => void;
+}
+
+function TrayManageActions({
+  copiedLink,
+  shareCount,
+  onCopyShareLink,
+  onToggleSave,
+  onClear,
+}: {
+  readonly copiedLink: boolean;
+  readonly shareCount: number;
+  readonly onCopyShareLink?: (() => void) | undefined;
+  readonly onToggleSave: () => void;
+  readonly onClear: () => void;
+}) {
+  return (
+    <div className="tray-secondary tray-manage-actions">
+      {onCopyShareLink ? (
+        <button
+          type="button"
+          className={`btn btn-secondary btn-sm${copiedLink ? " btn-copied" : ""}`}
+          data-testid="tray-copy-link-btn"
+          aria-label={`Copy link with ${shareCount} selected slices`}
+          title="Copy shareable page link"
+          onClick={onCopyShareLink}
+        >
+          <Icon name={copiedLink ? "check" : "link"} small /> {copiedLink ? "Copied" : "Copy link"}
+        </button>
+      ) : null}
+
+      <button type="button" className="btn btn-secondary btn-sm" onClick={onToggleSave}>
+        Save preset
+      </button>
+
+      <button type="button" className="btn btn-quiet btn-sm" onClick={onClear}>
+        Clear
+      </button>
+    </div>
+  );
 }
 
 export function VocabSelectionTray(props: VocabSelectionTrayProps) {
@@ -37,8 +79,11 @@ export function VocabSelectionTray(props: VocabSelectionTrayProps) {
     suggestions,
     copyMode,
     copiedAction,
+    copiedLink = false,
+    shareableCount,
     onCopyModeChange,
     onCopySelected,
+    onCopyShareLink,
     onAttachToComposer,
     onSaveCustomPreset,
     onToggleSelect,
@@ -111,7 +156,7 @@ export function VocabSelectionTray(props: VocabSelectionTrayProps) {
           <div className="tray-primary-actions">
             <button
               type="button"
-              className="btn btn-primary btn-sm"
+              className={`btn btn-primary btn-sm${copiedAction ? " btn-copied" : ""}`}
               data-testid="vocab-copy-btn"
               onClick={onCopySelected}
             >
@@ -138,19 +183,13 @@ export function VocabSelectionTray(props: VocabSelectionTrayProps) {
             </button>
           </div>
 
-          <div className="tray-secondary tray-manage-actions">
-            <button
-              type="button"
-              className="btn btn-secondary btn-sm"
-              onClick={() => setSavingPackage((v) => !v)}
-            >
-              Save preset
-            </button>
-
-            <button type="button" className="btn btn-quiet btn-sm" onClick={handleClear}>
-              Clear
-            </button>
-          </div>
+          <TrayManageActions
+            copiedLink={copiedLink}
+            shareCount={shareableCount ?? selectedVocabs.length}
+            onCopyShareLink={onCopyShareLink}
+            onToggleSave={() => setSavingPackage((v) => !v)}
+            onClear={handleClear}
+          />
         </div>
       </div>
 
@@ -165,7 +204,7 @@ export function VocabSelectionTray(props: VocabSelectionTrayProps) {
             value={packageName}
             onChange={(e) => setPackageName(e.target.value)}
           />
-          <button type="submit" className="btn btn-primary btn-sm">
+          <button type="submit" className="btn btn-primary btn-sm tabular">
             Save ({selectedVocabs.length})
           </button>
           <button

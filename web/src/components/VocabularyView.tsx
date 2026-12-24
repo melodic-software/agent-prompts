@@ -1,5 +1,10 @@
 import { useMemo, useRef, useState } from "react";
 
+import {
+  type AppRoute,
+  buildShareUrl as buildShareUrlHelper,
+  defaultPagesBaseUrl,
+} from "../domain/routing.ts";
 import { blobBaseUrl, rawBaseUrl } from "../domain/sources.ts";
 import type {
   ActiveTab,
@@ -21,7 +26,7 @@ import {
   getSelectionSuggestions,
   presetMatchesDomain,
 } from "../domain/vocabulary.ts";
-import { useCopiedKey } from "../state/uiHooks.ts";
+import { scrollElementIntoView, useCopiedKey } from "../state/uiHooks.ts";
 import type { PendingDocHash } from "../state/useAppState.ts";
 import type { useVocabularyState } from "../state/useVocabularyState.ts";
 import { useMarkdownNavigation } from "./MarkdownContent.tsx";
@@ -47,6 +52,7 @@ export interface VocabularyViewProps {
     onCopied?: () => void,
   ) => Promise<void>;
   readonly onOpenDoc: (tab: ActiveTab, id: string, hash?: string) => void;
+  readonly buildShareUrl?: (route: AppRoute) => string;
 }
 
 function buildCopyOutput(docs: readonly VocabDoc[], mode: VocabCopyMode, rawBase: string): string {
@@ -108,6 +114,18 @@ export function VocabularyView(props: VocabularyViewProps) {
   const blobBase = blobBaseUrl(manifest, props.refPin);
   const currentDocId = resolveCurrentVocabDocId(inspectingDoc, activeDomain, vocab.vocabMode);
 
+  const shareUrlFor = useMemo(
+    () =>
+      props.buildShareUrl ??
+      ((route: AppRoute) => buildShareUrlHelper(defaultPagesBaseUrl(manifest.repo), route)),
+    [props.buildShareUrl, manifest.repo],
+  );
+
+  const nonLocalSelectedSlugs = useMemo(
+    () => selectedVocabs.filter((doc) => !doc.isLocal).map((doc) => doc.slug),
+    [selectedVocabs],
+  );
+
   useMarkdownNavigation({
     containerRef,
     onOpenDoc: props.onOpenDoc,
@@ -119,12 +137,12 @@ export function VocabularyView(props: VocabularyViewProps) {
 
   function handleInspect(slug: string, context?: VocabInspectContext | null) {
     vocab.setInspectingVocabId(slug, context);
-    window.scrollTo({ top: 0, behavior: "smooth" });
+    scrollElementIntoView(containerRef.current);
   }
 
   function handleDrillDomain(slug: string, subGroup = "all") {
     vocab.drillIntoDomain(slug, subGroup);
-    window.scrollTo({ top: 0, behavior: "smooth" });
+    scrollElementIntoView(containerRef.current);
   }
 
   function handleCopySingle(doc: VocabDoc) {
@@ -141,7 +159,12 @@ export function VocabularyView(props: VocabularyViewProps) {
       selectedVocabs.length === 1 && selectedVocabs[0]
         ? `Copied "${selectedVocabs[0].title}" (${label})`
         : `Copied ${selectedVocabs.length} vocabulary slices (${label})`;
-    void props.onCopyText(text, msg, () => markCopied());
+    void props.onCopyText(text, msg, () => markCopied("selected"));
+  }
+
+  function handleCopyTrayLink() {
+    const url = shareUrlFor(vocab.currentVocabRoute);
+    void props.onCopyText(url, "Copied shareable link", () => markCopied("tray-link"));
   }
 
   function handleCopyStageBrief(text: string, label: string) {
@@ -167,9 +190,9 @@ export function VocabularyView(props: VocabularyViewProps) {
         <div>
           <h1 className="page-h1">Domain vocabulary</h1>
           <p className="page-sub">
-            Walk an end-to-end Guided Flow from cheap Pre-Vis to maintenance, explore{" "}
-            {manifest.vocabDomains.length} Bounded Contexts, or filter all {allVocabs.length} atomic
-            slices by substrate Scope.
+            Follow a Guided Flow from early prototype to maintenance, explore{" "}
+            <span className="tabular">{manifest.vocabDomains.length}</span> domains, or filter all{" "}
+            <span className="tabular">{allVocabs.length}</span> vocabulary slices by scope.
           </p>
         </div>
         <div className="vocab-hero-actions">
@@ -254,6 +277,8 @@ export function VocabularyView(props: VocabularyViewProps) {
         domainPresetCount={domainPresetCount}
         rawBase={rawBase}
         blobBase={blobBase}
+        shareUrlFor={shareUrlFor}
+        nonLocalSelectedSlugs={nonLocalSelectedSlugs}
         onInspect={handleInspect}
         onDrillDomain={handleDrillDomain}
         onCopySingle={handleCopySingle}
@@ -265,9 +290,12 @@ export function VocabularyView(props: VocabularyViewProps) {
         selectedVocabs={selectedVocabs}
         suggestions={suggestions}
         copyMode={vocab.vocabCopyMode}
-        copiedAction={copiedKey !== null}
+        copiedAction={copiedKey === "selected"}
+        copiedLink={copiedKey === "tray-link"}
+        shareableCount={nonLocalSelectedSlugs.length}
         onCopyModeChange={vocab.setVocabCopyMode}
         onCopySelected={handleCopySelected}
+        onCopyShareLink={nonLocalSelectedSlugs.length > 0 ? handleCopyTrayLink : undefined}
         onAttachToComposer={props.onAttachToComposer}
         onSaveCustomPreset={vocab.saveCustomPreset}
         onToggleSelect={vocab.toggleVocabSelection}

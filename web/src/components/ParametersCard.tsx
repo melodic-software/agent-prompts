@@ -53,6 +53,7 @@ function SegmentedParamField({ param, val, onChange }: ParamFieldProps) {
 
 function ParamField({ param, val, onChange }: ParamFieldProps) {
   const id = `param-${param.name}`;
+  const hintId = `${id}-hint`;
   if (param.kind === "segmented") {
     return <SegmentedParamField param={param} val={val} onChange={onChange} />;
   }
@@ -75,14 +76,18 @@ function ParamField({ param, val, onChange }: ParamFieldProps) {
   if (param.kind === "hybrid") {
     return (
       <div className="field">
-        <label className="field-label" htmlFor={id}>
-          {param.name} <span className="field-hint">Preset or custom</span>
-        </label>
+        <div className="field-label">
+          <label htmlFor={id}>{param.name}</label>
+          <span id={hintId} className="field-hint">
+            Preset or custom
+          </span>
+        </div>
         <input
           id={id}
           type="text"
           autoComplete="off"
           spellCheck={false}
+          aria-describedby={hintId}
           className="input input-mono"
           value={val}
           onChange={(e) => onChange(e.target.value)}
@@ -106,12 +111,17 @@ function ParamField({ param, val, onChange }: ParamFieldProps) {
     const isTaskBrief = param.name === "TASK_BRIEF";
     return (
       <div className="field">
-        <label className="field-label" htmlFor={id}>
-          {isTaskBrief ? "Task brief" : param.name}
-          {isTaskBrief ? <span className="field-hint">Optional</span> : null}
-        </label>
+        <div className="field-label">
+          <label htmlFor={id}>{isTaskBrief ? "Task brief" : param.name}</label>
+          {isTaskBrief ? (
+            <span id={hintId} className="field-hint">
+              Optional
+            </span>
+          ) : null}
+        </div>
         <textarea
           id={id}
+          aria-describedby={isTaskBrief ? hintId : undefined}
           className="textarea"
           rows={3}
           placeholder={param.allowed}
@@ -170,8 +180,10 @@ export function ParametersCard(props: ParametersCardProps) {
         onClick={() => setOpen((v) => !v)}
       >
         <span className="collapse-summary">
-          <strong>Parameters</strong> · {renderedParams.length} field
-          {renderedParams.length === 1 ? "" : "s"}
+          <strong>Parameters</strong> ·{" "}
+          <span className="tabular">
+            {renderedParams.length} field{renderedParams.length === 1 ? "" : "s"}
+          </span>
         </span>
         <span
           style={{

@@ -1,6 +1,7 @@
-import { useRef } from "react";
+import { useCallback, useMemo, useRef } from "react";
 
 import { matchesSearchTerms, parseSearchTerms } from "../domain/filter.ts";
+import type { AppRoute } from "../domain/routing.ts";
 import type { ActiveTab, DocLinkTarget, Manifest, RefPin, RenderView } from "../domain/types.ts";
 import type { PendingDocHash } from "../state/useAppState.ts";
 import { DocReader } from "./DocReader.tsx";
@@ -10,16 +11,23 @@ import { SearchField } from "./SearchField.tsx";
 interface GuidesViewProps {
   readonly manifest: Manifest;
   readonly activeGuideId: string;
+  readonly activeGuideSection?: string | null | undefined;
   readonly search: string;
   readonly renderView: RenderView;
   readonly refPin: RefPin;
   readonly docsByPath: ReadonlyMap<string, DocLinkTarget>;
   readonly pendingHash: PendingDocHash | null;
+  readonly buildShareUrl?: (route: AppRoute) => string;
   readonly onConsumeHash: () => void;
   readonly onSearchChange: (value: string) => void;
   readonly onSelectGuide: (slug: string) => void;
+  readonly onSectionChange?: (section: string | null) => void;
   readonly onRenderViewChange: (mode: RenderView) => void;
-  readonly onCopyText: (text: string, toastMessage?: string) => Promise<void>;
+  readonly onCopyText: (
+    text: string,
+    toastMessage?: string,
+    onCopied?: () => void,
+  ) => Promise<void>;
   readonly onOpenDoc: (tab: ActiveTab, id: string, hash?: string) => void;
 }
 
@@ -27,27 +35,57 @@ export function GuidesView(props: GuidesViewProps) {
   const {
     manifest,
     activeGuideId,
+    activeGuideSection = null,
     search,
     renderView,
     refPin,
     docsByPath,
     pendingHash,
+    buildShareUrl,
     onConsumeHash,
     onSearchChange,
     onSelectGuide,
+    onSectionChange,
     onRenderViewChange,
     onCopyText,
     onOpenDoc,
   } = props;
 
-  const terms = parseSearchTerms(search);
-  const filtered = manifest.guides.filter((g) =>
-    matchesSearchTerms([g.title, g.category, g.summary, g.content], terms),
-  );
+  const filtered = useMemo(() => {
+    const terms = parseSearchTerms(search);
+    return manifest.guides.filter((g) =>
+      matchesSearchTerms([g.title, g.category, g.summary, g.content], terms),
+    );
+  }, [manifest.guides, search]);
 
   const selected =
     filtered.find((g) => g.slug === activeGuideId) ?? filtered[0] ?? manifest.guides[0] ?? null;
   const containerRef = useRef<HTMLDivElement>(null);
+  const trimmedSearch = search.trim();
+
+  const displayedSection = selected?.slug === activeGuideId ? activeGuideSection : null;
+
+  const shareUrl = useMemo(
+    () =>
+      selected && buildShareUrl
+        ? buildShareUrl({
+            kind: "guide",
+            slug: selected.slug,
+            section: displayedSection,
+          })
+        : undefined,
+    [selected, displayedSection, buildShareUrl],
+  );
+
+  const handleAnchorSelect = useCallback(
+    (id: string) => {
+      if (selected && selected.slug !== activeGuideId) {
+        onSelectGuide(selected.slug);
+      }
+      onSectionChange?.(id);
+    },
+    [selected, activeGuideId, onSelectGuide, onSectionChange],
+  );
 
   useMarkdownNavigation({
     containerRef,
@@ -56,6 +94,7 @@ export function GuidesView(props: GuidesViewProps) {
     currentTab: "guides",
     currentDocId: selected?.slug,
     onConsumeHash,
+    onAnchorSelect: handleAnchorSelect,
   });
 
   return (
@@ -67,7 +106,15 @@ export function GuidesView(props: GuidesViewProps) {
           placeholder="Search guides…"
           value={search}
           onChange={onSearchChange}
-        />
+        >
+          <span className="search-kbd" aria-hidden="true">
+            /
+          </span>
+        </SearchField>
+
+        <div className="field-hint tabular" aria-live="polite">
+          {filtered.length} guide{filtered.length === 1 ? "" : "s"}
+        </div>
 
         <div className="side-rail-scroll">
           {filtered.length > 0 ? (
@@ -82,7 +129,9 @@ export function GuidesView(props: GuidesViewProps) {
                       aria-current={active ? "true" : undefined}
                       onClick={() => onSelectGuide(guide.slug)}
                     >
-                      <span className="prompt-row-title">{guide.title}</span>
+                      <span className="prompt-row-title" title={guide.title}>
+                        {guide.title}
+                      </span>
                       <span className="prompt-row-meta tabular">
                         {guide.category} · {guide.lines} lines
                       </span>
@@ -92,15 +141,19 @@ export function GuidesView(props: GuidesViewProps) {
               })}
             </ul>
           ) : (
-            <div className="empty-state">
-              <span>No guides match "{search}".</span>
-              <button
-                type="button"
-                className="btn btn-secondary btn-sm"
-                onClick={() => onSearchChange("")}
-              >
-                Clear search
-              </button>
+            <div className="empty-state" role="status" aria-live="polite">
+              <span>
+                {trimmedSearch ? `No guides match "${trimmedSearch}".` : "No guides available."}
+              </span>
+              {trimmedSearch ? (
+                <button
+                  type="button"
+                  className="btn btn-secondary btn-sm"
+                  onClick={() => onSearchChange("")}
+                >
+                  Clear search
+                </button>
+              ) : null}
             </div>
           )}
         </div>
@@ -113,6 +166,7 @@ export function GuidesView(props: GuidesViewProps) {
           doc={selected}
           tag={selected.category}
           summary={selected.summary}
+          shareUrl={shareUrl}
           ariaLabel="Guide reader"
           titleTestId="guide-title"
           viewportTestId="guides-doc-viewport"

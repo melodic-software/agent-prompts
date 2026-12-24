@@ -1,5 +1,6 @@
 import { useMemo } from "react";
 
+import type { AppRoute } from "../domain/routing.ts";
 import type {
   VocabCopyMode,
   VocabDoc,
@@ -14,6 +15,7 @@ import {
   getVocabFamilyKey,
   resolveFlowStageSlugs,
 } from "../domain/vocabulary.ts";
+import { useCopiedKey } from "../state/uiHooks.ts";
 import { Icon } from "./Icons.tsx";
 
 interface VocabGuidedFlowsViewProps {
@@ -24,12 +26,19 @@ interface VocabGuidedFlowsViewProps {
   readonly selectedVocabSet: ReadonlySet<string>;
   readonly copyMode: VocabCopyMode;
   readonly rawBase: string;
+  readonly shareUrlFor?: (route: AppRoute) => string;
+  readonly selectedShareSlugs?: readonly string[];
   readonly onModeChange: (mode: VocabViewMode) => void;
   readonly onSelectFlow: (flowId: string) => void;
   readonly onToggleModifier: (modifierId: string) => void;
   readonly onLoadStage: (slugs: readonly string[], label: string) => void;
   readonly onAddStage: (slugs: readonly string[], label: string) => void;
   readonly onCopyStageBrief: (text: string, label: string) => void;
+  readonly onCopyText?: (
+    text: string,
+    toastMessage?: string,
+    onCopied?: () => void,
+  ) => Promise<void>;
   readonly onInspect: (slug: string, context: VocabInspectContext) => void;
 }
 
@@ -170,6 +179,108 @@ function FlowStageCard(props: FlowStageCardProps) {
   );
 }
 
+function FlowHeader({
+  activeFlow,
+  activeModifierIds,
+  rawBase,
+  shareUrlFor,
+  selectedShareSlugs,
+  onToggleModifier,
+  onCopyText,
+}: {
+  readonly activeFlow: VocabFlow;
+  readonly activeModifierIds: ReadonlySet<string>;
+  readonly rawBase: string;
+  readonly shareUrlFor?: ((route: AppRoute) => string) | undefined;
+  readonly selectedShareSlugs?: readonly string[] | undefined;
+  readonly onToggleModifier: (modifierId: string) => void;
+  readonly onCopyText?:
+    | ((text: string, toastMessage?: string, onCopied?: () => void) => Promise<void>)
+    | undefined;
+}) {
+  const { copiedKey, markCopied } = useCopiedKey();
+  const linkCopied = copiedKey === "link";
+  const rawCopied = copiedKey === "raw";
+
+  function handleCopyLink() {
+    if (!shareUrlFor || !onCopyText) return;
+    const url = shareUrlFor({
+      kind: "vocab-flows",
+      flowId: activeFlow.id,
+      sel: selectedShareSlugs ?? [],
+    });
+    void onCopyText(url, "Copied shareable link", () => markCopied("link"));
+  }
+
+  function handleCopyRaw() {
+    if (!onCopyText) return;
+    void onCopyText(`${rawBase}/prompts/vocabulary/flows.md`, "Copied raw GitHub URL", () =>
+      markCopied("raw"),
+    );
+  }
+
+  return (
+    <section className="flow-header" aria-label="Active guided flow">
+      <div className="flow-header-top">
+        <div>
+          <h2>{activeFlow.name}</h2>
+          {activeFlow.summary ? <p className="flow-header-summary">{activeFlow.summary}</p> : null}
+        </div>
+        <div className="inspector-actions">
+          <span className="scope-badge tabular">
+            {activeFlow.stages.length} ordered stages · prompts/vocabulary/flows.md
+          </span>
+          <button
+            type="button"
+            className={`btn btn-secondary btn-sm${linkCopied ? " btn-copied" : ""}`}
+            data-testid="flow-copy-link-btn"
+            aria-label={`Copy link to ${activeFlow.name} flow`}
+            title="Copy shareable page link"
+            onClick={handleCopyLink}
+          >
+            <Icon name={linkCopied ? "check" : "link"} small />{" "}
+            {linkCopied ? "Copied" : "Copy link"}
+          </button>
+          <button
+            type="button"
+            className={`btn btn-quiet btn-sm${rawCopied ? " btn-copied" : ""}`}
+            data-testid="flow-copy-raw-url-btn"
+            aria-label="Copy raw URL for prompts/vocabulary/flows.md (for AI agents)"
+            title="Copy raw GitHub Markdown URL for AI agents"
+            onClick={handleCopyRaw}
+          >
+            <Icon name={rawCopied ? "check" : "code"} small />{" "}
+            {rawCopied ? "Copied" : "Copy raw URL"}
+          </button>
+        </div>
+      </div>
+
+      {activeFlow.modifiers.length > 0 ? (
+        <div className="flow-mod-bar">
+          <span className="filter-label">Modifiers</span>
+          {activeFlow.modifiers.map((mod) => (
+            <button
+              key={mod.id}
+              type="button"
+              className="flow-mod-pill"
+              aria-pressed={activeModifierIds.has(mod.id)}
+              data-testid={`flow-mod-${mod.id}`}
+              onClick={() => onToggleModifier(mod.id)}
+            >
+              <span>{mod.label}</span>
+              <span className="flow-mod-stages tabular">(Stages {mod.stages.join(", ")})</span>
+            </button>
+          ))}
+        </div>
+      ) : (
+        <span className="vocab-mono-meta">
+          No optional modifiers required — every stage loads its core collaborating contexts.
+        </span>
+      )}
+    </section>
+  );
+}
+
 export function VocabGuidedFlowsView(props: VocabGuidedFlowsViewProps) {
   const {
     flows,
@@ -179,12 +290,15 @@ export function VocabGuidedFlowsView(props: VocabGuidedFlowsViewProps) {
     selectedVocabSet,
     copyMode,
     rawBase,
+    shareUrlFor,
+    selectedShareSlugs,
     onModeChange,
     onSelectFlow,
     onToggleModifier,
     onLoadStage,
     onAddStage,
     onCopyStageBrief,
+    onCopyText,
     onInspect,
   } = props;
 
@@ -193,9 +307,9 @@ export function VocabGuidedFlowsView(props: VocabGuidedFlowsViewProps) {
     [flows, activeFlowId],
   );
 
-  return (
-    <div className="vocab-flows-view" data-testid="vocab-guided-flows">
-      {activeFlow === null ? (
+  if (activeFlow === null) {
+    return (
+      <div className="vocab-flows-view" data-testid="vocab-guided-flows">
         <div className="vocab-empty-panel">
           <p>
             No guided flows found in <code>prompts/vocabulary/flows.md</code> yet. Switch to Explore
@@ -209,101 +323,70 @@ export function VocabGuidedFlowsView(props: VocabGuidedFlowsViewProps) {
             Explore by Domain →
           </button>
         </div>
-      ) : (
-        <>
-          <div className="vocab-section-kicker">
-            <h2>What are you building? ({flows.length} archetypes)</h2>
-            <span>
-              Pick a project archetype to walk Stage 0 → Stage 5 with only 3–6 specialist slices per
-              stage.
-            </span>
-          </div>
+      </div>
+    );
+  }
 
-          <section className="flow-archetype-grid" aria-label="Project archetypes">
-            {flows.map((flow) => {
-              const isCurrent = flow.id === activeFlow.id;
-              return (
-                <button
-                  key={flow.id}
-                  type="button"
-                  className="flow-arch-btn"
-                  aria-pressed={isCurrent}
-                  data-testid={`flow-arch-${flow.id}`}
-                  onClick={() => onSelectFlow(flow.id)}
-                >
-                  <div className="flow-arch-head">
-                    <span className="flow-arch-title">{flow.name}</span>
-                    <span className="vocab-mono-meta tabular">{flow.stages.length} stages</span>
-                  </div>
-                  {flow.summary ? <span className="flow-arch-sub">{flow.summary}</span> : null}
-                </button>
-              );
-            })}
-          </section>
+  return (
+    <div className="vocab-flows-view" data-testid="vocab-guided-flows">
+      <div className="vocab-section-kicker">
+        <h2 className="tabular">What are you building? ({flows.length} archetypes)</h2>
+        <span>
+          Pick a project archetype to walk Stage 0 → Stage 5 with only 3–6 specialist slices per
+          stage.
+        </span>
+      </div>
 
-          <section className="flow-header" aria-label="Active guided flow">
-            <div className="flow-header-top">
-              <div>
-                <h2>{activeFlow.name}</h2>
-                {activeFlow.summary ? (
-                  <p className="flow-header-summary">{activeFlow.summary}</p>
-                ) : null}
-              </div>
-              <span className="scope-badge tabular">
-                {activeFlow.stages.length} ordered stages · prompts/vocabulary/flows.md
-              </span>
+      <section className="flow-archetype-grid" aria-label="Project archetypes">
+        {flows.map((flow) => (
+          <button
+            key={flow.id}
+            type="button"
+            className="flow-arch-btn"
+            aria-pressed={flow.id === activeFlow.id}
+            data-testid={`flow-arch-${flow.id}`}
+            onClick={() => onSelectFlow(flow.id)}
+          >
+            <div className="flow-arch-head">
+              <span className="flow-arch-title">{flow.name}</span>
+              <span className="vocab-mono-meta tabular">{flow.stages.length} stages</span>
             </div>
+            {flow.summary ? <span className="flow-arch-sub">{flow.summary}</span> : null}
+          </button>
+        ))}
+      </section>
 
-            {activeFlow.modifiers.length > 0 ? (
-              <div className="flow-mod-bar">
-                <span className="filter-label">Modifiers</span>
-                {activeFlow.modifiers.map((mod) => {
-                  const pressed = activeModifierIds.has(mod.id);
-                  return (
-                    <button
-                      key={mod.id}
-                      type="button"
-                      className="flow-mod-pill"
-                      aria-pressed={pressed}
-                      data-testid={`flow-mod-${mod.id}`}
-                      onClick={() => onToggleModifier(mod.id)}
-                    >
-                      <span>{mod.label}</span>
-                      <span className="flow-mod-stages">(Stages {mod.stages.join(", ")})</span>
-                    </button>
-                  );
-                })}
-              </div>
-            ) : (
-              <span className="vocab-mono-meta">
-                No optional modifiers required — every stage loads its core collaborating contexts.
-              </span>
-            )}
-          </section>
+      <FlowHeader
+        activeFlow={activeFlow}
+        activeModifierIds={activeModifierIds}
+        rawBase={rawBase}
+        shareUrlFor={shareUrlFor}
+        selectedShareSlugs={selectedShareSlugs}
+        onToggleModifier={onToggleModifier}
+        onCopyText={onCopyText}
+      />
 
-          <section className="flow-stage-grid" aria-label={`${activeFlow.name} stages`}>
-            {activeFlow.stages.map((stage) => {
-              const stageSlugs = resolveFlowStageSlugs(activeFlow, stage, activeModifierIds);
-              return (
-                <FlowStageCard
-                  key={stage.order}
-                  flow={activeFlow}
-                  stage={stage}
-                  stageSlugs={stageSlugs}
-                  vocabBySlug={vocabBySlug}
-                  selectedVocabSet={selectedVocabSet}
-                  copyMode={copyMode}
-                  rawBase={rawBase}
-                  onLoadStage={onLoadStage}
-                  onAddStage={onAddStage}
-                  onCopyStageBrief={onCopyStageBrief}
-                  onInspect={onInspect}
-                />
-              );
-            })}
-          </section>
-        </>
-      )}
+      <section className="flow-stage-grid" aria-label={`${activeFlow.name} stages`}>
+        {activeFlow.stages.map((stage) => {
+          const stageSlugs = resolveFlowStageSlugs(activeFlow, stage, activeModifierIds);
+          return (
+            <FlowStageCard
+              key={stage.order}
+              flow={activeFlow}
+              stage={stage}
+              stageSlugs={stageSlugs}
+              vocabBySlug={vocabBySlug}
+              selectedVocabSet={selectedVocabSet}
+              copyMode={copyMode}
+              rawBase={rawBase}
+              onLoadStage={onLoadStage}
+              onAddStage={onAddStage}
+              onCopyStageBrief={onCopyStageBrief}
+              onInspect={onInspect}
+            />
+          );
+        })}
+      </section>
     </div>
   );
 }

@@ -149,11 +149,29 @@ export function loadPersistedState(): PersistedState {
   }
 }
 
-export function savePersistedState(state: PersistedState): void {
+export type StorageWriteResult =
+  { readonly ok: true } | { readonly ok: false; readonly error: string };
+
+export type RemoteOverridesResult =
+  | { readonly ok: true; readonly text: string }
+  | { readonly ok: false; readonly error: string; readonly aborted?: boolean };
+
+function describeStorageError(error: unknown): string {
+  if (error instanceof Error && error.name === "QuotaExceededError") {
+    return "Browser storage is full. Export a JSON backup to avoid losing changes.";
+  }
+  if (error instanceof Error && error.message) {
+    return `Could not save to browser storage (${error.message}).`;
+  }
+  return "Could not save to browser storage (storage unavailable or quota exceeded).";
+}
+
+export function savePersistedState(state: PersistedState): StorageWriteResult {
   try {
     localStorage.setItem(STATE_KEY, JSON.stringify(state));
-  } catch {
-    return;
+    return { ok: true };
+  } catch (error) {
+    return { ok: false, error: describeStorageError(error) };
   }
 }
 
@@ -175,11 +193,12 @@ export function loadThemeMode(): ThemeMode {
   }
 }
 
-export function saveThemeMode(themeMode: ThemeMode): void {
+export function saveThemeMode(themeMode: ThemeMode): StorageWriteResult {
   try {
     localStorage.setItem(PREFS_KEY, JSON.stringify({ themeMode }));
-  } catch {
-    return;
+    return { ok: true };
+  } catch (error) {
+    return { ok: false, error: describeStorageError(error) };
   }
 }
 
@@ -191,11 +210,12 @@ export function loadSessionDefaultsOpen(): boolean {
   }
 }
 
-export function saveSessionDefaultsOpen(open: boolean): void {
+export function saveSessionDefaultsOpen(open: boolean): StorageWriteResult {
   try {
     localStorage.setItem(SESSION_DEFAULTS_OPEN_KEY, open ? "1" : "0");
-  } catch {
-    return;
+    return { ok: true };
+  } catch (error) {
+    return { ok: false, error: describeStorageError(error) };
   }
 }
 
@@ -237,13 +257,23 @@ export function getOptInOrgProfileName(): string {
   return import.meta.env.VITE_OPT_IN_ORG_PROFILE_NAME?.trim() ?? "";
 }
 
-export async function fetchRemoteOverrides(url: string, signal: AbortSignal): Promise<string> {
+export async function fetchRemoteOverrides(
+  url: string,
+  signal: AbortSignal,
+): Promise<RemoteOverridesResult> {
   try {
     const res = await fetch(url, { signal });
-    if (!res.ok) return "";
-    return (await res.text()).trim();
-  } catch {
-    return "";
+    if (!res.ok) {
+      const statusLabel = res.statusText ? `${res.status} ${res.statusText}` : `HTTP ${res.status}`;
+      return { ok: false, error: `Could not load organization profile (${statusLabel}).` };
+    }
+    return { ok: true, text: (await res.text()).trim() };
+  } catch (error) {
+    if (signal.aborted || (error instanceof Error && error.name === "AbortError")) {
+      return { ok: false, error: "Request cancelled.", aborted: true };
+    }
+    const detail = error instanceof Error && error.message ? `: ${error.message}` : "";
+    return { ok: false, error: `Could not reach organization profile${detail}.` };
   }
 }
 

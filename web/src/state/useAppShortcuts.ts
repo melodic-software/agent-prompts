@@ -19,7 +19,64 @@ const SEARCH_INPUT_IDS = [
   "guidesSearch",
 ];
 
-export function useAppShortcuts(options: {
+function isEditableNode(node: unknown): boolean {
+  if (!node || typeof node !== "object") return false;
+  const el = node as { readonly tagName?: string; readonly isContentEditable?: boolean };
+  if (typeof el.tagName === "string" && FIELD_TAGS.has(el.tagName)) return true;
+  return Boolean(el.isContentEditable);
+}
+
+function isEditableContext(event: KeyboardEvent): boolean {
+  return isEditableNode(event.target) || isEditableNode(document.activeElement);
+}
+
+function hasOpenDialog(): boolean {
+  return Boolean(
+    typeof document.querySelector === "function" && document.querySelector("dialog[open]"),
+  );
+}
+
+function focusFirstSearchInput(): boolean {
+  if (typeof document.getElementById !== "function") return false;
+  const target = SEARCH_INPUT_IDS.map((id) => document.getElementById(id)).find(Boolean);
+  if (!target) return false;
+  target.focus();
+  return true;
+}
+
+function isComposingEvent(event: KeyboardEvent): boolean {
+  return event.isComposing || event.keyCode === 229;
+}
+
+function isModKey(event: KeyboardEvent): boolean {
+  return event.metaKey || event.ctrlKey;
+}
+
+function isCopyShortcut(event: KeyboardEvent): boolean {
+  return isModKey(event) && event.shiftKey && !event.altKey && event.key.toLowerCase() === "c";
+}
+
+function isPickerShortcut(event: KeyboardEvent): boolean {
+  return isModKey(event) && !event.shiftKey && !event.altKey && event.key.toLowerCase() === "k";
+}
+
+function canRunPlainShortcut(event: KeyboardEvent): boolean {
+  return !isModKey(event) && !event.altKey && !isEditableContext(event) && !hasOpenDialog();
+}
+
+function handlePlainShortcut(event: KeyboardEvent, onOpenShortcuts?: () => void): void {
+  if (!canRunPlainShortcut(event)) return;
+  if (event.key === "/") {
+    if (focusFirstSearchInput()) event.preventDefault();
+    return;
+  }
+  if (event.key === "?" && onOpenShortcuts) {
+    event.preventDefault();
+    onOpenShortcuts();
+  }
+}
+
+export interface UseAppShortcutsOptions {
   readonly manifest: Manifest;
   readonly selectedItem: PromptItem;
   readonly activeProfile: Profile;
@@ -29,7 +86,11 @@ export function useAppShortcuts(options: {
   readonly attachedVocabs: readonly VocabDoc[];
   readonly copyText: (text: string, message?: string) => Promise<void>;
   readonly onOpenPicker: () => void;
-}) {
+  readonly onOpenShortcuts?: () => void;
+  readonly canCopyPrompt?: boolean;
+}
+
+export function useAppShortcuts(options: UseAppShortcutsOptions) {
   const {
     manifest,
     selectedItem,
@@ -40,41 +101,38 @@ export function useAppShortcuts(options: {
     attachedVocabs,
     copyText,
     onOpenPicker,
+    onOpenShortcuts,
+    canCopyPrompt,
   } = options;
 
   useEffect(() => {
+    function triggerCopy(event: KeyboardEvent) {
+      if (hasOpenDialog() || !(canCopyPrompt ?? true)) return;
+      event.preventDefault();
+      const { text } = buildAssembledPrompt({
+        manifest,
+        item: selectedItem,
+        profile: activeProfile,
+        overridesOn,
+        sessionOverrides,
+        paramValues,
+        vocabDocs: attachedVocabs,
+      });
+      void copyText(text, `Copied "${selectedItem.title}"`);
+    }
+
     function onKeyDown(event: KeyboardEvent) {
-      const mod = event.metaKey || event.ctrlKey;
-      const key = event.key.toLowerCase();
-      if (mod && event.shiftKey && key === "c") {
-        event.preventDefault();
-        const { text } = buildAssembledPrompt({
-          manifest,
-          item: selectedItem,
-          profile: activeProfile,
-          overridesOn,
-          sessionOverrides,
-          paramValues,
-          vocabDocs: attachedVocabs,
-        });
-        void copyText(text, `Copied "${selectedItem.title}"`);
+      if (isComposingEvent(event)) return;
+      if (isCopyShortcut(event)) {
+        triggerCopy(event);
         return;
       }
-      if (mod && key === "k") {
+      if (isPickerShortcut(event)) {
         event.preventDefault();
         onOpenPicker();
         return;
       }
-      if (
-        event.key === "/" &&
-        !FIELD_TAGS.has(document.activeElement?.tagName ?? "") &&
-        !document.querySelector("dialog[open]")
-      ) {
-        event.preventDefault();
-        SEARCH_INPUT_IDS.map((id) => document.getElementById(id))
-          .find(Boolean)
-          ?.focus();
-      }
+      handlePlainShortcut(event, onOpenShortcuts);
     }
     window.addEventListener("keydown", onKeyDown);
     return () => window.removeEventListener("keydown", onKeyDown);
@@ -88,5 +146,7 @@ export function useAppShortcuts(options: {
     attachedVocabs,
     copyText,
     onOpenPicker,
+    onOpenShortcuts,
+    canCopyPrompt,
   ]);
 }

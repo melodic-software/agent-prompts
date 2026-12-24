@@ -1,18 +1,21 @@
-import { useMemo, useState } from "react";
+import { useMemo, useRef, useState } from "react";
 
-import { LocalPromptDialog, QuickPickerDialog, ShortcutsDialog } from "./components/AuxDialogs.tsx";
+import { LocalPromptDialog, ShortcutsDialog } from "./components/AuxDialogs.tsx";
 import { CatalogView } from "./components/CatalogView.tsx";
 import { ComposerView } from "./components/ComposerView.tsx";
 import { GuidesView } from "./components/GuidesView.tsx";
 import { Header } from "./components/Header.tsx";
 import { LocalVocabDialog } from "./components/LocalVocabDialog.tsx";
 import { ProfileDialog } from "./components/ProfileDialog.tsx";
+import { QuickPickerDialog } from "./components/QuickPickerDialog.tsx";
 import { RulesView } from "./components/RulesView.tsx";
+import { ToastBar } from "./components/ToastBar.tsx";
 import { VocabularyView } from "./components/VocabularyView.tsx";
 import { buildAssembledPrompt } from "./domain/assemble.ts";
 import type { Manifest, PromptItem, VocabDoc } from "./domain/types.ts";
 import rawManifest from "./generated/manifest.json";
 import { useAppState } from "./state/useAppState.ts";
+import { scrollWindowToTop } from "./state/useUrlSync.ts";
 
 const manifest = rawManifest as unknown as Manifest;
 const IS_MAC =
@@ -27,7 +30,7 @@ export function App() {
   const [editingLocalPrompt, setEditingLocalPrompt] = useState<PromptItem | null>(null);
   const [localVocabDialogOpen, setLocalVocabDialogOpen] = useState(false);
   const [editingLocalVocab, setEditingLocalVocab] = useState<VocabDoc | null>(null);
-  const [shortcutsOpen, setShortcutsOpen] = useState(false);
+  const profileTriggerRef = useRef<HTMLButtonElement>(null);
 
   const vocabClusters = useMemo(() => manifest.vocabDomains.map((d) => d.title), []);
 
@@ -49,18 +52,24 @@ export function App() {
         optInOrgAvailable={Boolean(app.optInOrgProfile)}
         optInOrgLabel={app.optInOrgProfile?.name ?? ""}
         orgOptInEnabled={app.orgOptInEnabled}
+        remoteOverridesStatus={app.remoteOverridesStatus}
+        remoteOverridesError={app.remoteOverridesError}
+        storageWarning={app.storageWarning}
+        profileTriggerRef={profileTriggerRef}
         onGoHome={() => {
           app.setNav("prompts");
           app.setView("catalog");
+          scrollWindowToTop();
         }}
         onSelectNav={app.setNav}
         onOpenPicker={() => app.setPickerOpen(true)}
         onSelectProfile={app.selectProfile}
         onToggleOverrides={() => app.setOverridesOn((v) => !v)}
         onToggleOrgOptIn={app.toggleOrgOptIn}
+        onRetryRemoteOverrides={app.retryRemoteOverrides}
         onOpenProfileDialog={() => setProfileDialogOpen(true)}
         onSelectTheme={app.setThemeMode}
-        onOpenShortcuts={() => setShortcutsOpen(true)}
+        onOpenShortcuts={() => app.setShortcutsOpen(true)}
       />
 
       <main id="main-content" tabIndex={-1}>
@@ -68,14 +77,17 @@ export function App() {
           <RulesView
             manifest={manifest}
             selectedRuleId={app.selectedRuleId}
+            activeRuleSection={app.activeRuleSection}
             search={app.ruleSearch}
             renderView={app.renderView}
             refPin={app.sessionOverrides.refPin}
             docsByPath={app.docsByPath}
             pendingHash={app.pendingHash}
+            buildShareUrl={app.buildShareUrlForRoute}
             onConsumeHash={app.clearPendingHash}
             onSearchChange={app.setRuleSearch}
             onSelectRule={app.setSelectedRuleId}
+            onSectionChange={app.setActiveRuleSection}
             onRenderViewChange={app.setRenderView}
             onBindAction={app.applyRuleBindAction}
             onCopyText={app.copyText}
@@ -89,6 +101,7 @@ export function App() {
             refPin={app.sessionOverrides.refPin}
             docsByPath={app.docsByPath}
             pendingHash={app.pendingHash}
+            buildShareUrl={app.buildShareUrlForRoute}
             onConsumeHash={app.clearPendingHash}
             onAttachToComposer={app.attachVocabsToComposer}
             onNewLocalVocab={() => {
@@ -107,14 +120,17 @@ export function App() {
           <GuidesView
             manifest={manifest}
             activeGuideId={app.activeGuideId}
+            activeGuideSection={app.activeGuideSection}
             search={app.guidesSearch}
             renderView={app.renderView}
             refPin={app.sessionOverrides.refPin}
             docsByPath={app.docsByPath}
             pendingHash={app.pendingHash}
+            buildShareUrl={app.buildShareUrlForRoute}
             onConsumeHash={app.clearPendingHash}
             onSearchChange={app.setGuidesSearch}
             onSelectGuide={app.setActiveGuideId}
+            onSectionChange={app.setActiveGuideSection}
             onRenderViewChange={app.setRenderView}
             onCopyText={app.copyText}
             onOpenDoc={app.openDoc}
@@ -147,6 +163,7 @@ export function App() {
             onOpenPrompt={(slug) => {
               app.setSelectedSlug(slug);
               app.setView("composer");
+              scrollWindowToTop();
             }}
             onTogglePin={app.togglePin}
             onQuickCopy={(item, onCopied) => {
@@ -192,7 +209,11 @@ export function App() {
             railOpen={app.railOpen}
             sessionDefaultsOpen={app.sessionDefaultsOpen}
             modKey={MOD_KEY}
-            onBackToCatalog={() => app.setView("catalog")}
+            buildShareUrl={app.buildShareUrlForRoute}
+            onBackToCatalog={() => {
+              app.setView("catalog");
+              scrollWindowToTop();
+            }}
             onToggleRail={() => app.setRailOpen((v) => !v)}
             onToggleSessionDefaults={app.toggleSessionDefaultsOpen}
             onSearchChange={app.setSearch}
@@ -221,11 +242,16 @@ export function App() {
         activeProfileId={app.activeProfile.id}
         adapterSlugs={Object.keys(manifest.adapters)}
         allVocabs={app.vocab.allVocabs}
+        triggerRef={profileTriggerRef}
+        remoteOverridesStatus={app.remoteOverridesStatus}
+        remoteOverridesError={app.remoteOverridesError}
+        storageWarning={app.storageWarning}
         onClose={() => setProfileDialogOpen(false)}
         onCreateProfile={app.createProfile}
         onDuplicateProfile={app.duplicateProfile}
         onSaveProfile={app.saveProfile}
         onDeleteProfile={app.deleteProfile}
+        onRetryRemoteOverrides={app.retryRemoteOverrides}
         onExportJson={app.handleExportJson}
         onImportJson={app.handleImportJson}
       />
@@ -262,20 +288,12 @@ export function App() {
       />
 
       <ShortcutsDialog
-        open={shortcutsOpen}
+        open={app.shortcutsOpen}
         modKey={MOD_KEY}
-        onClose={() => setShortcutsOpen(false)}
+        onClose={() => app.setShortcutsOpen(false)}
       />
 
-      <div
-        className={`toast ${app.toast.visible ? "show" : ""}`}
-        role="status"
-        aria-live="polite"
-        onMouseEnter={app.toast.onMouseEnter}
-        onMouseLeave={app.toast.onMouseLeave}
-      >
-        {app.toast.message}
-      </div>
+      <ToastBar store={app.toast} />
     </>
   );
 }

@@ -111,7 +111,7 @@ export function VocabDomainsLanding(props: VocabDomainsLandingProps) {
 
   return (
     <div className="vocab-landing">
-      <div className="vocab-search-bar">
+      <search className="vocab-search-bar" aria-label="Search vocabulary domains">
         <SearchField
           id="vocabSearch"
           label="Search all vocabulary slices across domains"
@@ -120,7 +120,9 @@ export function VocabDomainsLanding(props: VocabDomainsLandingProps) {
           className="vocab-search-wrap"
           onChange={onSearchChange}
         >
-          <span className="search-kbd hide-mobile">/</span>
+          <span className="search-kbd hide-mobile" aria-hidden="true">
+            /
+          </span>
         </SearchField>
         {trimmedQuery ? (
           <button
@@ -131,22 +133,24 @@ export function VocabDomainsLanding(props: VocabDomainsLandingProps) {
             Clear search
           </button>
         ) : (
-          <button type="button" className="btn btn-secondary" onClick={onSwitchToAll}>
+          <button type="button" className="btn btn-secondary tabular" onClick={onSwitchToAll}>
             Browse all {allVocabs.length} flat →
           </button>
         )}
-      </div>
+      </search>
 
       {trimmedQuery ? (
         <section aria-label="Cross-domain search results">
-          <div className="vocab-section-kicker">
-            <h2>
+          <div className="vocab-section-kicker" aria-live="polite">
+            <h2 className="tabular">
               Cross-domain matches for “{trimmedQuery}” ({instantMatches.length})
             </h2>
-            <span>Showing matching atomic slices across all {domains.length} domains.</span>
+            <span className="tabular">
+              Showing matching atomic slices across all {domains.length} domains.
+            </span>
           </div>
           {instantMatches.length === 0 ? (
-            <div className="vocab-empty-panel">
+            <div className="vocab-empty-panel" aria-live="polite">
               <p>No vocabulary slices match “{trimmedQuery}”.</p>
               <button
                 type="button"
@@ -175,13 +179,10 @@ export function VocabDomainsLanding(props: VocabDomainsLandingProps) {
       ) : (
         <>
           <div className="vocab-section-kicker">
-            <h2>
+            <h2 className="tabular">
               Explore {domains.length} domains across {familyGroups.length} macro families
             </h2>
-            <span>
-              Open any Bounded Context to browse peer sub-groups, substrate scopes, and adjacent
-              domains.
-            </span>
+            <span>Open any domain to browse sub-groups, scopes, and adjacent domains.</span>
           </div>
 
           {familyGroups.map((group) => (
@@ -258,7 +259,7 @@ export function VocabDomainsLanding(props: VocabDomainsLandingProps) {
               aria-label="Local vocabularies"
             >
               <div className="vocab-section-kicker">
-                <h2>Browser-local vocabularies ({localVocabs.length})</h2>
+                <h2 className="tabular">Browser-local vocabularies ({localVocabs.length})</h2>
                 <span>Stored only in your browser and included in JSON backups.</span>
               </div>
               <div className="vocab-cards-grid">

@@ -1,3 +1,4 @@
+import type { AppRoute } from "../domain/routing.ts";
 import type { VocabDoc, VocabDomain, VocabInspectContext } from "../domain/types.ts";
 import { VocabAllListsView } from "./VocabAllListsView.tsx";
 import { VocabDomainDetail } from "./VocabDomainDetail.tsx";
@@ -18,6 +19,8 @@ interface VocabViewBodyProps {
   readonly domainPresetCount: number;
   readonly rawBase: string;
   readonly blobBase: string;
+  readonly shareUrlFor: (route: AppRoute) => string;
+  readonly nonLocalSelectedSlugs: readonly string[];
   readonly onInspect: (slug: string, context?: VocabInspectContext | null) => void;
   readonly onDrillDomain: (slug: string, subGroup?: string) => void;
   readonly onCopySingle: (doc: VocabDoc) => void;
@@ -37,6 +40,8 @@ export function VocabViewBody(props: VocabViewBodyProps) {
     domainPresetCount,
     rawBase,
     blobBase,
+    shareUrlFor,
+    nonLocalSelectedSlugs,
     onInspect,
     onDrillDomain,
     onCopySingle,
@@ -61,6 +66,8 @@ export function VocabViewBody(props: VocabViewBodyProps) {
         renderView={viewProps.renderView}
         rawBase={rawBase}
         blobBase={blobBase}
+        shareUrlFor={shareUrlFor}
+        selectedShareSlugs={nonLocalSelectedSlugs}
         docsByPath={viewProps.docsByPath}
         onBackToResults={() => vocab.setInspectingVocabId(null)}
         onBackToDomains={() => vocab.setVocabMode("domains")}
@@ -71,7 +78,7 @@ export function VocabViewBody(props: VocabViewBodyProps) {
         onAttachSingle={(slug) => viewProps.onAttachToComposer([slug])}
         onEditLocalVocab={viewProps.onEditLocalVocab}
         onRenderViewChange={viewProps.onRenderViewChange}
-        onCopyUrl={(url) => void viewProps.onCopyText(url, "Copied raw GitHub URL")}
+        onCopyText={viewProps.onCopyText}
       />
     );
   }
@@ -86,12 +93,15 @@ export function VocabViewBody(props: VocabViewBodyProps) {
         selectedVocabSet={selectedVocabSet}
         copyMode={vocab.vocabCopyMode}
         rawBase={rawBase}
+        shareUrlFor={shareUrlFor}
+        selectedShareSlugs={nonLocalSelectedSlugs}
         onModeChange={vocab.setVocabMode}
         onSelectFlow={vocab.setActiveFlowId}
         onToggleModifier={vocab.toggleFlowModifier}
         onLoadStage={vocab.applyPreset}
         onAddStage={vocab.addPresetToSelection}
         onCopyStageBrief={onCopyStageBrief}
+        onCopyText={viewProps.onCopyText}
         onInspect={onInspect}
       />
     );
@@ -113,6 +123,9 @@ export function VocabViewBody(props: VocabViewBodyProps) {
         onlySelected={vocab.vocabOnlySelected}
         search={vocab.vocabSearch}
         density={vocab.vocabDensity}
+        rawBase={rawBase}
+        shareUrlFor={shareUrlFor}
+        selectedShareSlugs={nonLocalSelectedSlugs}
         onBackToDomains={() => vocab.setVocabMode("domains")}
         onDrillDomain={onDrillDomain}
         onSubGroupChange={vocab.setActiveSubGroup}
@@ -125,6 +138,7 @@ export function VocabViewBody(props: VocabViewBodyProps) {
         onToggleSelect={vocab.toggleVocabSelection}
         onInspect={onInspect}
         onCopySingle={onCopySingle}
+        onCopyText={viewProps.onCopyText}
       />
     );
   }
@@ -167,6 +181,8 @@ export function VocabViewBody(props: VocabViewBodyProps) {
         sort={vocab.vocabSort}
         density={vocab.vocabDensity}
         page={vocab.vocabPage}
+        shareUrlFor={shareUrlFor}
+        selectedShareSlugs={nonLocalSelectedSlugs}
         onDomainFilterChange={vocab.setAllDomainFilter}
         onScopeChange={vocab.setVocabScope}
         onOnlySelectedChange={vocab.setVocabOnlySelected}
@@ -177,6 +193,7 @@ export function VocabViewBody(props: VocabViewBodyProps) {
         onToggleSelect={vocab.toggleVocabSelection}
         onInspect={onInspect}
         onCopySingle={onCopySingle}
+        onCopyText={viewProps.onCopyText}
       />
     );
   }
@@ -191,14 +208,19 @@ export function VocabViewBody(props: VocabViewBodyProps) {
       domainFilter={vocab.presetDomainFilter}
       presetSearch={vocab.presetSearch}
       presetType={vocab.presetType}
+      activePresetId={vocab.activePresetId}
       selectedVocabSet={selectedVocabSet}
+      rawBase={rawBase}
+      shareUrlFor={shareUrlFor}
       onDomainFilterChange={vocab.setPresetDomainFilter}
       onPresetSearchChange={vocab.setPresetSearch}
       onPresetTypeChange={vocab.setPresetType}
+      onActivePresetChange={vocab.setActivePresetId}
       onSelectPackage={vocab.applyPreset}
       onAddPackage={vocab.addPresetToSelection}
       onAttachPackage={viewProps.onAttachToComposer}
       onDeleteCustomPreset={vocab.deleteCustomPreset}
+      onCopyText={viewProps.onCopyText}
       onInspect={onInspect}
     />
   );

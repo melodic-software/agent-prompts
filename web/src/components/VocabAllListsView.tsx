@@ -1,6 +1,7 @@
-import { useEffect, useMemo } from "react";
+import { useEffect, useMemo, useRef } from "react";
 
 import { buildPaginationWindow, paginateItems } from "../domain/filter.ts";
+import type { AppRoute } from "../domain/routing.ts";
 import type {
   VocabDensity,
   VocabDoc,
@@ -13,6 +14,8 @@ import {
   filterAndSortVocabDocs,
   groupDomainsByFamily,
 } from "../domain/vocabulary.ts";
+import { scrollElementIntoView, useCopiedKey } from "../state/uiHooks.ts";
+import { Icon } from "./Icons.tsx";
 import { SearchField } from "./SearchField.tsx";
 import { VocabDensityToggle } from "./SegmentedControl.tsx";
 import { VocabDocItems } from "./VocabDocItems.tsx";
@@ -35,6 +38,8 @@ interface VocabAllListsViewProps {
   readonly sort: VocabSortMode;
   readonly density: VocabDensity;
   readonly page: number;
+  readonly shareUrlFor?: (route: AppRoute) => string;
+  readonly selectedShareSlugs?: readonly string[];
   readonly onDomainFilterChange: (slug: string) => void;
   readonly onScopeChange: (scope: string) => void;
   readonly onOnlySelectedChange: (next: boolean) => void;
@@ -45,6 +50,11 @@ interface VocabAllListsViewProps {
   readonly onToggleSelect: (slug: string) => void;
   readonly onInspect: (slug: string, context?: VocabInspectContext | null) => void;
   readonly onCopySingle: (doc: VocabDoc) => void;
+  readonly onCopyText?: (
+    text: string,
+    toastMessage?: string,
+    onCopied?: () => void,
+  ) => Promise<void>;
 }
 
 function orderScopes(rawScopes: readonly string[]): readonly string[] {
@@ -73,6 +83,8 @@ export function VocabAllListsView(props: VocabAllListsViewProps) {
     sort,
     density,
     page,
+    shareUrlFor,
+    selectedShareSlugs,
     onDomainFilterChange,
     onScopeChange,
     onOnlySelectedChange,
@@ -83,8 +95,12 @@ export function VocabAllListsView(props: VocabAllListsViewProps) {
     onToggleSelect,
     onInspect,
     onCopySingle,
+    onCopyText,
   } = props;
 
+  const topRef = useRef<HTMLDivElement>(null);
+  const { copiedKey, markCopied } = useCopiedKey();
+  const linkCopied = copiedKey === "link";
   const familyGroups = useMemo(() => groupDomainsByFamily(domains), [domains]);
 
   const domainPool = useMemo(() => {
@@ -153,7 +169,7 @@ export function VocabAllListsView(props: VocabAllListsViewProps) {
 
   function changePage(nextPage: number) {
     onPageChange(nextPage);
-    window.scrollTo({ top: 0, behavior: "smooth" });
+    scrollElementIntoView(topRef.current);
   }
 
   function resetAllFilters() {
@@ -163,9 +179,21 @@ export function VocabAllListsView(props: VocabAllListsViewProps) {
     onSearchChange("");
   }
 
+  function handleCopyListsLink() {
+    if (!shareUrlFor || !onCopyText) return;
+    const url = shareUrlFor({
+      kind: "vocab-lists",
+      q: search,
+      scope: effectiveScope,
+      domain: domainFilter,
+      sel: selectedShareSlugs ?? [],
+    });
+    void onCopyText(url, "Copied shareable link", () => markCopied("link"));
+  }
+
   return (
-    <div className="vocab-all-lists">
-      <section className="vocab-toolbar">
+    <div className="vocab-all-lists" ref={topRef}>
+      <search className="vocab-toolbar" aria-label="Filter vocabulary lists">
         <div className="toolbar-row-top">
           <SearchField
             id="vocabSearch"
@@ -175,14 +203,15 @@ export function VocabAllListsView(props: VocabAllListsViewProps) {
             className="vocab-search-wrap"
             onChange={onSearchChange}
           >
-            <span className="search-kbd hide-mobile">/</span>
+            <span className="search-kbd hide-mobile" aria-hidden="true">
+              /
+            </span>
           </SearchField>
 
           <label className="vocab-sort-wrap">
             <span>Context</span>
             <select
-              className="select vocab-context-select"
-              aria-label="Filter by Bounded Context"
+              className="select vocab-context-select tabular"
               value={domainFilter}
               onChange={(e) => onDomainFilterChange(e.target.value)}
             >
@@ -217,6 +246,18 @@ export function VocabAllListsView(props: VocabAllListsViewProps) {
           </label>
 
           <VocabDensityToggle value={density} onChange={onDensityChange} />
+
+          <button
+            type="button"
+            className={`btn btn-quiet btn-sm${linkCopied ? " btn-copied" : ""}`}
+            data-testid="lists-copy-link-btn"
+            aria-label="Copy link to filtered vocabulary lists"
+            title="Copy shareable page link"
+            onClick={handleCopyListsLink}
+          >
+            <Icon name={linkCopied ? "check" : "link"} small />{" "}
+            {linkCopied ? "Copied" : "Copy link"}
+          </button>
         </div>
 
         <VocabScopePills
@@ -227,10 +268,16 @@ export function VocabAllListsView(props: VocabAllListsViewProps) {
           onScopeChange={onScopeChange}
           onOnlySelectedChange={onOnlySelectedChange}
         />
-      </section>
+
+        <div className="vocab-mono-meta tabular" aria-live="polite">
+          {filtered.length === 0
+            ? "0 matching vocabulary lists"
+            : `Showing ${paged.startIndex + 1}–${paged.endIndex} of ${filtered.length} matching slices`}
+        </div>
+      </search>
 
       {paged.pageItems.length === 0 ? (
-        <div className="vocab-empty-panel">
+        <div className="vocab-empty-panel" aria-live="polite">
           <p>No vocabulary lists match the current filters.</p>
           <button type="button" className="btn btn-secondary btn-sm" onClick={resetAllFilters}>
             Reset filters
@@ -277,7 +324,7 @@ export function VocabAllListsView(props: VocabAllListsViewProps) {
                 <button
                   key={entry}
                   type="button"
-                  className={`btn btn-sm ${entry === paged.currentPage ? "btn-primary" : "btn-secondary"}`}
+                  className={`btn btn-sm tabular ${entry === paged.currentPage ? "btn-primary" : "btn-secondary"}`}
                   aria-current={entry === paged.currentPage ? "page" : undefined}
                   onClick={() => changePage(entry)}
                 >

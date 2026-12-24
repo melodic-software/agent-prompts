@@ -1,9 +1,10 @@
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useState } from "react";
 
-import { matchesSearchTerms, parseSearchTerms } from "../domain/filter.ts";
 import type { PromptItem } from "../domain/types.ts";
+import { useModalDialog } from "../state/uiHooks.ts";
 import { Icon } from "./Icons.tsx";
-import { SearchField } from "./SearchField.tsx";
+
+const NOOP = () => {};
 
 interface LocalPromptDialogProps {
   readonly open: boolean;
@@ -22,7 +23,6 @@ interface LocalPromptDialogProps {
 
 export function LocalPromptDialog(props: LocalPromptDialogProps) {
   const { open, existing, onClose, onSave, onDelete } = props;
-  const dialogRef = useRef<HTMLDialogElement>(null);
   const [title, setTitle] = useState("");
   const [category, setCategory] = useState("Custom");
   const [slot, setSlot] = useState("Task");
@@ -30,21 +30,35 @@ export function LocalPromptDialog(props: LocalPromptDialogProps) {
   const [body, setBody] = useState("");
   const [confirmDelete, setConfirmDelete] = useState(false);
 
+  const initialTitle = existing?.title ?? "";
+  const initialCategory = existing?.category ?? "Custom";
+  const initialSlot = existing?.slot ?? "Task";
+  const initialSummary = existing?.summary ?? "";
+  const initialBody = existing?.promptMd ?? "";
+
+  const isDirty =
+    title !== initialTitle ||
+    category !== initialCategory ||
+    slot !== initialSlot ||
+    summary !== initialSummary ||
+    body !== initialBody;
+
+  const { dialogRef, confirmingClose, requestClose, confirmDiscard, cancelDiscard } =
+    useModalDialog({
+      open: Boolean(open),
+      onClose: onClose ?? NOOP,
+      isDirty,
+    });
+
   useEffect(() => {
-    const dlg = dialogRef.current;
-    if (!dlg) return;
-    if (open && !dlg.open) {
-      setTitle(existing?.title ?? "");
-      setCategory(existing?.category ?? "Custom");
-      setSlot(existing?.slot ?? "Task");
-      setSummary(existing?.summary ?? "");
-      setBody(existing?.promptMd ?? "");
-      setConfirmDelete(false);
-      dlg.showModal();
-    } else if (!open && dlg.open) {
-      dlg.close();
-    }
-  }, [open, existing]);
+    if (!open) return;
+    setTitle(initialTitle);
+    setCategory(initialCategory);
+    setSlot(initialSlot);
+    setSummary(initialSummary);
+    setBody(initialBody);
+    setConfirmDelete(false);
+  }, [open, initialTitle, initialCategory, initialSlot, initialSummary, initialBody]);
 
   function handleSubmit(event: React.FormEvent<HTMLFormElement>) {
     event.preventDefault();
@@ -60,7 +74,7 @@ export function LocalPromptDialog(props: LocalPromptDialogProps) {
   }
 
   return (
-    <dialog ref={dialogRef} aria-labelledby="localPromptDialogTitle" onClose={onClose}>
+    <dialog ref={dialogRef} aria-labelledby="localPromptDialogTitle">
       <div className="dialog-shell">
         <div className="dialog-head">
           <div>
@@ -69,12 +83,31 @@ export function LocalPromptDialog(props: LocalPromptDialogProps) {
             </h2>
             <p>Saved strictly in browser storage and your JSON exports.</p>
           </div>
-          <button type="button" className="btn-icon" aria-label="Close dialog" onClick={onClose}>
+          <button
+            type="button"
+            className="btn-icon"
+            aria-label="Close dialog"
+            onClick={requestClose}
+          >
             <Icon name="close" />
           </button>
         </div>
 
         <form className="dialog-body" onSubmit={handleSubmit}>
+          {confirmingClose ? (
+            <div className="dialog-confirm-bar" role="alert">
+              <span>Discard unsaved prompt changes?</span>
+              <div style={{ display: "flex", gap: 8 }}>
+                <button type="button" className="btn btn-secondary btn-sm" onClick={cancelDiscard}>
+                  Keep editing
+                </button>
+                <button type="button" className="btn btn-danger btn-sm" onClick={confirmDiscard}>
+                  Discard
+                </button>
+              </div>
+            </div>
+          ) : null}
+
           <div className="field">
             <label className="field-label" htmlFor="lpTitle">
               Title
@@ -136,12 +169,16 @@ export function LocalPromptDialog(props: LocalPromptDialogProps) {
           </div>
 
           <div className="field">
-            <label className="field-label" htmlFor="lpBody">
-              Prompt Markdown <span className="field-hint">Use {"{{PARAM}}"} for form inputs</span>
-            </label>
+            <div className="field-label">
+              <label htmlFor="lpBody">Prompt Markdown</label>
+              <span id="lpBody-hint" className="field-hint">
+                Use {"{{PARAM}}"} for form inputs
+              </span>
+            </div>
             <textarea
               id="lpBody"
               required
+              aria-describedby="lpBody-hint"
               className="textarea"
               rows={6}
               placeholder="Analyze {{TARGET}} and report root cause with evidence."
@@ -197,7 +234,7 @@ export function LocalPromptDialog(props: LocalPromptDialogProps) {
               <span />
             )}
             <div style={{ display: "flex", gap: 8 }}>
-              <button type="button" className="btn btn-secondary" onClick={onClose}>
+              <button type="button" className="btn btn-secondary" onClick={requestClose}>
                 Cancel
               </button>
               <button
@@ -215,99 +252,6 @@ export function LocalPromptDialog(props: LocalPromptDialogProps) {
   );
 }
 
-interface QuickPickerDialogProps {
-  readonly open: boolean;
-  readonly prompts: readonly PromptItem[];
-  readonly selectedSlug: string;
-  readonly inComposer: boolean;
-  readonly showDeprecated: boolean;
-  readonly onClose: () => void;
-  readonly onSelect: (slug: string) => void;
-}
-
-export function QuickPickerDialog(props: QuickPickerDialogProps) {
-  const { open, prompts, selectedSlug, inComposer, showDeprecated, onClose, onSelect } = props;
-  const dialogRef = useRef<HTMLDialogElement>(null);
-  const inputRef = useRef<HTMLInputElement>(null);
-  const [query, setQuery] = useState("");
-
-  useEffect(() => {
-    const dlg = dialogRef.current;
-    if (!dlg) return;
-    if (open && !dlg.open) {
-      setQuery("");
-      dlg.showModal();
-      inputRef.current?.focus();
-    } else if (!open && dlg.open) {
-      dlg.close();
-    }
-  }, [open]);
-
-  const terms = parseSearchTerms(query);
-  const filtered = prompts.filter((p) => {
-    if (!showDeprecated && p.status === "deprecated") return false;
-    return matchesSearchTerms(
-      [p.title, p.category, p.summary, ...p.params.map((x) => x.name)],
-      terms,
-    );
-  });
-
-  return (
-    <dialog
-      ref={dialogRef}
-      aria-labelledby="pickerDialogTitle"
-      style={{ width: "min(580px, calc(100vw - 24px))" }}
-      onClose={onClose}
-    >
-      <div className="dialog-shell">
-        <div className="dialog-head">
-          <div>
-            <h2 id="pickerDialogTitle">Jump to prompt</h2>
-            <p>Search by title, category, or parameter name.</p>
-          </div>
-          <button type="button" className="btn-icon" aria-label="Close picker" onClick={onClose}>
-            <Icon name="close" />
-          </button>
-        </div>
-
-        <div className="dialog-body">
-          <SearchField
-            id="pickerSearchInput"
-            label="Filter prompts"
-            placeholder="Type to jump to any prompt…"
-            value={query}
-            inputRef={inputRef}
-            onChange={setQuery}
-          />
-
-          <ul className="prompt-list" style={{ maxHeight: 360, overflowY: "auto" }}>
-            {filtered.map((p) => {
-              const active = inComposer && p.slug === selectedSlug;
-              return (
-                <li key={p.slug} className={`prompt-row ${active ? "active" : ""}`}>
-                  <button
-                    type="button"
-                    className="prompt-row-select"
-                    onClick={() => {
-                      onSelect(p.slug);
-                      onClose();
-                    }}
-                  >
-                    <span className="prompt-row-title">{p.title}</span>
-                    <span className="prompt-row-meta">
-                      {p.category} · {p.summary}
-                    </span>
-                  </button>
-                </li>
-              );
-            })}
-          </ul>
-        </div>
-      </div>
-    </dialog>
-  );
-}
-
 interface ShortcutsDialogProps {
   readonly open: boolean;
   readonly modKey: string;
@@ -315,19 +259,16 @@ interface ShortcutsDialogProps {
 }
 
 export function ShortcutsDialog({ open, modKey, onClose }: ShortcutsDialogProps) {
-  const dialogRef = useRef<HTMLDialogElement>(null);
-
-  useEffect(() => {
-    const dlg = dialogRef.current;
-    if (!dlg) return;
-    if (open && !dlg.open) dlg.showModal();
-    else if (!open && dlg.open) dlg.close();
-  }, [open]);
+  const { dialogRef, requestClose } = useModalDialog({
+    open: Boolean(open),
+    onClose: onClose ?? NOOP,
+  });
 
   const rows: readonly (readonly [string, string])[] = [
     ["Focus search", "/"],
     ["Quick jump to any prompt", `${modKey}+K`],
     ["Copy active prompt", `${modKey}+Shift+C`],
+    ["Show keyboard shortcuts", "?"],
     ["Close dialog or menu", "Esc"],
   ];
 
@@ -336,12 +277,16 @@ export function ShortcutsDialog({ open, modKey, onClose }: ShortcutsDialogProps)
       ref={dialogRef}
       aria-labelledby="shortcutsTitle"
       style={{ width: "min(400px, calc(100vw - 24px))" }}
-      onClose={onClose}
     >
       <div className="dialog-shell">
         <div className="dialog-head">
           <h2 id="shortcutsTitle">Keyboard shortcuts</h2>
-          <button type="button" className="btn-icon" aria-label="Close shortcuts" onClick={onClose}>
+          <button
+            type="button"
+            className="btn-icon"
+            aria-label="Close shortcuts"
+            onClick={requestClose}
+          >
             <Icon name="close" />
           </button>
         </div>
