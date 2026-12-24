@@ -56,6 +56,6 @@
 - Movement and rate sanity checks
 - Fog-of-war / anti-wallhack relevancy filtering
 - Deterministic replay verification
-- Lockstep desync state-hash checksums
+- Lockstep desync state-hash checksums (each computer adds up its game state; a difference shows that they no longer play the same match)
 - Telemetry anomaly detection
 - Server-enforced cooldown and economy authority

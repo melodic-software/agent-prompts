@@ -16,7 +16,7 @@
 - Procedural rhetoric (making thematic arguments through interactive rules and consequences rather than exposition)
 - Core verbs and verb-set economy
 - Depth vs. complexity (elegance ratio)
-- Skill atoms and cognitive chunking
+- Skill atoms and cognitive chunking (the smallest loop of learning: act, see the game answer, understand)
 - Mastery curve
 - Player agency
 - Player expression
@@ -35,7 +35,7 @@
 - Cross-modal / ludic prosody (unified rhythm, stress, cadence, and tension-release pacing across gameplay, visuals, audio, UI, and haptics)
 - Fast restart
 - Onboarding / FTUE (first-time user experience)
-- Teach by doing / invisible tutorial
+- Teach by doing / invisible tutorial (the level itself teaches, and most players do not take it for a lesson)
 - Scaffolding and progressive mechanic disclosure
 
 ## Feedback Loops, Strategy, and Counterplay
@@ -45,11 +45,11 @@
 - Meaningful choice / interesting decisions
 - Decision space and state-space branching
 - Analysis paralysis budgeting
-- Input randomness vs. output randomness
+- Input randomness vs. output randomness (luck before the player's choice vs. luck after it)
 - Risk vs. reward / push-your-luck
 - Trade-offs and opportunity cost
 - First-order optimal (FOO) strategies
-- Dominant strategies and strategy collapse
+- Dominant strategies and strategy collapse (one choice is always best, so the others are decoration)
 - Degenerate strategies and optimal-boring loops
 - Counterplay and interactive response windows
 - Yomi (layered opponent prediction)

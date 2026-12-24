@@ -16,7 +16,7 @@
 
 - Technical director / TD (operates the switcher on the director's call; in software and games the title means something else)
 - Associate director / AD (keeps the show's time and helps the director)
-- Floor manager / stage manager (the control room's voice on the studio floor, who cues the people on camera)
+- Floor manager / stage manager (the control room's voice on the studio floor, who cues the people on camera; in a theater the stage manager runs rehearsals and cues and keeps the show as the director made it)
 - Show caller (speaks every cue during a live event)
 
 ## Spoken Commands and Signals

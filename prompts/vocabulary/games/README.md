@@ -1,6 +1,6 @@
 # Game Craft
 
-Core game design, difficulty design, genre taxonomy, tactile feel, level and encounter architecture, cutscenes, menus and settings around the play, economy balancing, computer-controlled characters, real-time simulation and continuum physics, live-tuning tooling, procedural generation, and multiplayer netcode.
+Core game design, difficulty design, balance, tutorials, social play, genre taxonomy, tactile feel, level and encounter architecture, cutscenes, menus and settings around the play, economy balancing, studio roles, playtesting, fault hunting, law, age ratings, publishing, computer-controlled characters, real-time simulation and continuum physics, live-tuning tooling, procedural generation, and multiplayer netcode.
 
 ## Vocabulary Index
 
@@ -8,8 +8,9 @@ Core game design, difficulty design, genre taxonomy, tactile feel, level and enc
 
 | Title | File | Scope | Related | When to Load |
 | :--- | :--- | :--- | :--- | :--- |
-| Game Design | [game-design.md](game-design.md) | Realtime | `difficulty-design`, `genre-taxonomy`, `game-feel`, `level-design`, `puzzle-mechanics`, `behavioral-design` | Core/meta loops, flow, agency, skill atoms, feedback loops, counterplay, and pacing |
-| Difficulty Design | [difficulty-design.md](difficulty-design.md) | Realtime | `game-design`, `game-accessibility`, `encounter-design`, `game-feel`, `game-production` | Telling hard from punishing or unclear, choosing and naming difficulty levels, scaling and adapting challenge, and measuring where players fail |
+| Game Design | [game-design.md](game-design.md) | Realtime | `difficulty-design`, `game-balance`, `genre-taxonomy`, `game-feel`, `level-design`, `puzzle-mechanics`, `behavioral-design` | Core/meta loops, flow, agency, skill atoms, feedback loops, counterplay, and pacing |
+| Difficulty Design | [difficulty-design.md](difficulty-design.md) | Realtime | `game-design`, `game-accessibility`, `encounter-design`, `game-feel`, `game-production`, `game-balance` | Telling hard from punishing or unclear, choosing and naming difficulty levels, scaling and adapting challenge, and measuring where players fail |
+| Game Balance | [game-balance.md](game-balance.md) | Universal | `difficulty-design`, `game-economy`, `tabletop-design`, `game-testing`, `social-play` | Matches that are decided too early, trouble among three or more players, fair starts, and finding the right numbers |
 | Genre Taxonomy | [genre-taxonomy.md](genre-taxonomy.md) | Realtime | `game-design`, `game-art-styles`, `platformer-mechanics`, `shooter-mechanics`, `rpg-systems`, `strategy-mechanics`, `simulation-systems`, `puzzle-mechanics`, `story-settings` | Naming what the player does, telling neighboring genres apart, and keeping genre separate from look and setting |
 | Game Feel | [game-feel.md](game-feel.md) | Realtime | `game-input`, `game-cameras`, `game-vfx`, `interactive-audio` | Movement forgiveness, ADSR envelopes, hitstop, screen shake, frame data, knockback, and tactile feedback |
 | Level Design | [level-design.md](level-design.md) | Realtime, 2D, 3D | `game-design`, `encounter-design`, `game-cameras`, `tilemaps` | Blockout metrics, golden path, prospect/refuge, locks/valves, sightlines, landmarks, and encounter spaces |
@@ -19,10 +20,23 @@ Core game design, difficulty design, genre taxonomy, tactile feel, level and enc
 | Game UI | [game-ui.md](game-ui.md) | Realtime | `game-shell`, `visual-hierarchy`, `interaction`, `ui-states`, `game-accessibility` | Diegetic/spatial/meta HUDs, screen layout archetypes, 10-foot legibility, D-pad focus graphs, radial menus, inventory, and combat plates |
 | Game Shell | [game-shell.md](game-shell.md) | Realtime | `game-ui`, `game-accessibility`, `game-architecture`, `graphics-scalability`, `ui-states` | Splash and title screens, loading, pause rules, layered menus, settings, save slots, notices, and end-of-run results |
 | Game Accessibility | [game-accessibility.md](game-accessibility.md) | Realtime | `accessibility`, `difficulty-design`, `game-ui`, `game-input`, `xr-rendering` | Visual contrast/captions, remapping, toggle-vs-hold, assist sliders, vestibular comfort, and cognitive options |
+| Tutorial Design | [tutorial-design.md](tutorial-design.md) | Universal | `game-design`, `difficulty-design`, `playtesting`, `usability`, `ux-psychology` | Planning a newcomer's first minutes, ways to teach during play, what learning research says, and checking that people got it |
+| Social Play | [social-play.md](social-play.md) | Universal | `multiplayer-design`, `tabletop-design`, `game-balance`, `playtesting` | Games for friends: being out without waiting, talking and laughing together, watchers who take part, and words from improvised theater |
 | Game Economy | [game-economy.md](game-economy.md) | Realtime | `game-design`, `rpg-systems`, `roguelike-mechanics`, `simulation-systems` | Faucets/sinks, inflation control, scaling curves, PRD/pity loot, Machinations modeling, and skill ratings |
 | Game Input | [game-input.md](game-input.md) | Realtime | `game-feel`, `game-accessibility`, `interaction`, `fighting-mechanics` | Action contexts, scancode binding, chords, hot-swap stability, raw mouse, deadzones, gyro, touch, and haptics |
-| Game Production | [game-production.md](game-production.md) | Realtime | `game-architecture`, `game-tooling`, `testing`, `release-engineering`, `observability`, `marketing`, `trailers` | Vertical slices, budgets, blind playtesting, telemetry heatmaps, platform cert, store release, credits, delta patches, and live-ops safety |
-| Multiplayer Design | [multiplayer-design.md](multiplayer-design.md) | Realtime, Distributed | `multiplayer-netcode`, `game-design`, `game-economy`, `shooter-mechanics`, `live-production` | Co-op verbs, non-verbal pings, revive loops, 1vN balance, anti-snowball pacing, lobbies, and spectators |
+| Game Production | [game-production.md](game-production.md) | Realtime | `game-architecture`, `game-tooling`, `testing`, `release-engineering`, `observability`, `marketing`, `trailers`, `playtesting`, `game-testing` | Vertical slices, budgets, blind playtesting, telemetry heatmaps, platform cert, store release, credits, delta patches, and live-ops safety |
+| Multiplayer Design | [multiplayer-design.md](multiplayer-design.md) | Realtime, Distributed | `multiplayer-netcode`, `game-design`, `game-economy`, `shooter-mechanics`, `live-production`, `social-play` | Co-op verbs, non-verbal pings, revive loops, 1vN balance, anti-snowball pacing, lobbies, and spectators |
+
+### Studio Practice
+
+| Title | File | Scope | Related | When to Load |
+| :--- | :--- | :--- | :--- | :--- |
+| Studio Roles | [studio-roles.md](studio-roles.md) | Universal | `game-production`, `project-planning`, `playtesting`, `game-testing`, `game-publishing`, `film-production` | Who does what in a game studio, telling neighboring jobs apart, and naming who decides |
+| Playtesting | [playtesting.md](playtesting.md) | Universal | `tutorial-design`, `game-testing`, `game-production`, `user-research`, `usability` | Choosing a kind of session, leading it without helping, reading the results, and talking about unfinished work |
+| Game Testing | [game-testing.md](game-testing.md) | Realtime | `playtesting`, `game-production`, `testing`, `debugging`, `game-tooling` | Hunting faults in a build, reporting and repairing them, computer players as testers, and choosing what to test |
+| Game Law | [game-law.md](game-law.md) | Universal | `age-ratings`, `game-publishing`, `rights-clearance`, `studio-roles` | What of a game is protected, who owns work made together, taking in work from others, and names; words to ask a lawyer with, no legal advice |
+| Age Ratings | [age-ratings.md](age-ratings.md) | Universal | `game-law`, `game-publishing`, `privacy`, `ethical-design` | How a game gets its age, what can raise it, and rules on children's data and online safety |
+| Game Publishing | [game-publishing.md](game-publishing.md) | Universal | `game-law`, `age-ratings`, `game-production`, `studio-roles`, `retention-mechanics` | Publisher contracts, prices and refunds, sales after the first week, listening to players, and the end of a game's sale |
 
 ### Simulation Engine
 
@@ -47,3 +61,7 @@ Core game design, difficulty design, genre taxonomy, tactile feel, level and enc
 | In-Engine Cutscene | `cutscene-design`, `directing`, `storyboarding`, `camera-movement`, `screen-acting`, `character-animation`, `video-editing` | Planning, staging, and building a story scene inside a game, including the way into it and back to play |
 | Game Pre-Production | `game-design`, `genre-taxonomy`, `game-production`, `art-direction`, `concept-art`, `narrative-design`, `level-design`, `storyboarding` | Establishing design pillars, living style bible, interactive beat boards, riskiest assumptions, and pre-production greenlight criteria |
 | Holistic Game Direction | `game-design`, `narrative-design`, `art-direction`, `level-design`, `game-ui`, `interactive-audio`, `game-feel` | Unifying cross-modal ludic prosody, Aristotelian dramatic unity, visual-mechanical coherence, spatial grammar, diegetic HUD, and sensory cadence |
+| Playtest Evening | `playtesting`, `tutorial-design`, `social-play`, `game-balance`, `user-research` | Planning and leading a session with new players, and turning what was seen into changes |
+| Fault Hunt | `game-testing`, `testing`, `debugging`, `game-tooling`, `game-production` | Checking a build, reporting faults so that they can be repeated, and proving that a repair holds |
+| Release Paperwork | `game-publishing`, `game-law`, `age-ratings`, `rights-clearance`, `privacy` | Preparing contracts, ownership, ratings, and store rules before a game goes public |
+| Studio Setup | `studio-roles`, `project-planning`, `game-production`, `game-law` | Dividing the work, naming who decides, and planning a first project |
