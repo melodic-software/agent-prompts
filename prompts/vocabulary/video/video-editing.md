@@ -22,6 +22,11 @@
 - Deliberate jump cuts, elliptical compression, and rhythmic smash cuts
 - Invisible cut masking (whip pans, foreground wipes, dark pass-throughs)
 - Kuleshov juxtaposition effect generating meaning from shot collision
+- Dissolve, fade, and wipe (one shot melts into the next, sinks to or rises from black, or is pushed out by a moving line)
+- Iris in / iris out (a round mask opens to begin a scene or closes to end it)
+- Superimposition (two pictures lie over each other in one frame)
+- Holding vs. cutting on the bounce (the action is shown to its end so that viewers can feel it vs. cut away earlier to push on)
+- Montage sequence (a stretch of time told in a few short, typical pictures; not the same as montage as a theory)
 - Montage modes (metric, rhythmic, tonal, overtonal, intellectual)
 - Cutaways, insert bridges, and B-roll concealing dialogue splice edits
 - Audio pre-lap and sound bridges smoothing abrupt location transitions
@@ -34,6 +39,7 @@
 - Dynamic J-K-L transport trimming and top-and-tail cut precision
 - Track locking, sync-lock propagation, and out-of-sync offset indicators
 - Multicam clip grouping and sync (timecode jam-sync, waveform, slate)
+- Overcranking vs. undercranking (filming at a higher frame rate for slow motion vs. a lower one for fast motion)
 - Speed-ramping, optical-flow retiming, freeze frames, and reverse holds
 - Dual-system audio sync, bin taxonomy, metadata tags, and markers
 - Subclipping, pancake timeline assembly, and audition-stack alternates

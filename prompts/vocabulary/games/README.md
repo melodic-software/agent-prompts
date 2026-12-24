@@ -1,6 +1,6 @@
 # Game Craft
 
-Core game design, difficulty design, genre taxonomy, tactile feel, level and encounter architecture, menus and settings around the play, economy balancing, computer-controlled characters, real-time simulation and continuum physics, live-tuning tooling, procedural generation, and multiplayer netcode.
+Core game design, difficulty design, genre taxonomy, tactile feel, level and encounter architecture, cutscenes, menus and settings around the play, economy balancing, computer-controlled characters, real-time simulation and continuum physics, live-tuning tooling, procedural generation, and multiplayer netcode.
 
 ## Vocabulary Index
 
@@ -15,6 +15,7 @@ Core game design, difficulty design, genre taxonomy, tactile feel, level and enc
 | Level Design | [level-design.md](level-design.md) | Realtime, 2D, 3D | `game-design`, `encounter-design`, `game-cameras`, `tilemaps` | Blockout metrics, golden path, prospect/refuge, locks/valves, sightlines, landmarks, and encounter spaces |
 | Encounter Design | [encounter-design.md](encounter-design.md) | Realtime, 2D, 3D | `level-design`, `game-ai`, `melee-combat`, `shooter-mechanics` | Enemy-role synergies, combat pacing directors, credit-based spawning, arena geometry, multi-phase boss choreography, and encounter fairness |
 | Narrative Design | [narrative-design.md](narrative-design.md) | Universal | `game-design`, `level-design`, `ux-writing`, `internationalization` | Loglines, story bibles, branching/foldback structures, storylets, ludonarrative harmony, barks, quest states, and VO/localization |
+| Cutscene Design | [cutscene-design.md](cutscene-design.md) | Realtime, 3D | `narrative-design`, `directing`, `storyboarding`, `camera-movement`, `game-cameras`, `character-animation` | Kinds of story scenes, playable set pieces, QTEs, handing control over and back, skipping, and building scenes on an engine timeline |
 | Game UI | [game-ui.md](game-ui.md) | Realtime | `game-shell`, `visual-hierarchy`, `interaction`, `ui-states`, `game-accessibility` | Diegetic/spatial/meta HUDs, screen layout archetypes, 10-foot legibility, D-pad focus graphs, radial menus, inventory, and combat plates |
 | Game Shell | [game-shell.md](game-shell.md) | Realtime | `game-ui`, `game-accessibility`, `game-architecture`, `graphics-scalability`, `ui-states` | Splash and title screens, loading, pause rules, layered menus, settings, save slots, notices, and end-of-run results |
 | Game Accessibility | [game-accessibility.md](game-accessibility.md) | Realtime | `accessibility`, `difficulty-design`, `game-ui`, `game-input`, `xr-rendering` | Visual contrast/captions, remapping, toggle-vs-hold, assist sliders, vestibular comfort, and cognitive options |
@@ -43,5 +44,6 @@ Core game design, difficulty design, genre taxonomy, tactile feel, level and enc
 | Game Feel Polish | `game-feel`, `game-input`, `game-cameras`, `game-vfx`, `interactive-audio` | Tightening movement responsiveness, hitstop, camera shake, VFX beats, and tactile audio feedback |
 | Competitive Multiplayer Arena | `game-design`, `game-feel`, `game-input`, `multiplayer-design`, `multiplayer-netcode`, `shooter-mechanics`, `game-production` | PvP arenas requiring fair netcode, crisp input feel, anti-snowball pacing, and live-ops rigor |
 | Game Look Selection | `game-art-styles`, `style-traits`, `imitated-media`, `production-design`, `hardware-era-looks`, `game-cameras`, `art-direction` | Choosing and briefing a look as separate choices of style, trait, medium, period, and view before concept art or generated pictures |
+| In-Engine Cutscene | `cutscene-design`, `directing`, `storyboarding`, `camera-movement`, `screen-acting`, `character-animation`, `video-editing` | Planning, staging, and building a story scene inside a game, including the way into it and back to play |
 | Game Pre-Production | `game-design`, `genre-taxonomy`, `game-production`, `art-direction`, `concept-art`, `narrative-design`, `level-design`, `storyboarding` | Establishing design pillars, living style bible, interactive beat boards, riskiest assumptions, and pre-production greenlight criteria |
 | Holistic Game Direction | `game-design`, `narrative-design`, `art-direction`, `level-design`, `game-ui`, `interactive-audio`, `game-feel` | Unifying cross-modal ludic prosody, Aristotelian dramatic unity, visual-mechanical coherence, spatial grammar, diegetic HUD, and sensory cadence |

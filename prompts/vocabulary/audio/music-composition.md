@@ -41,6 +41,7 @@
 ## Dramatic Scoring and Interactive Stem Authoring
 
 - Spotting sessions and cue-sheet architecture (in/out timecodes, narrative arc)
+- Temp track (borrowed music laid under the rough cut to show the wanted mood; a composer later replaces it)
 - Tempo mapping and hit-point alignment landing meter shifts on visual cuts
 - Tension-and-release pacing (dynamic swells, silence drops, suspensions)
 - Diegetic source music vs. non-diegetic underscore and meta-diegetic bleeds

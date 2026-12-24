@@ -10,6 +10,8 @@
 - Rule of thirds, diagonal tension lines, and negative-space weight
 - Aspect-ratio grammar (1.33:1, 1.85:1, 2.39:1 anamorphic, 16:9)
 - Common-top and common-center framelines for multi-aspect deliverables
+- Open vs. closed framing (things are cut by the edge, so the world seems to go on outside vs. the frame seems to hold all there is)
+- Point-of-view shot (the camera stands about where a character's eyes are; usually cut beside a shot of that character looking)
 - Two-shot, dirty single, clean single, and insert coverage hierarchy
 - Sightline framing clearance preventing edge-clipping distractions
 
@@ -19,7 +21,10 @@
 - Sensor format and crop factor (Super 35, full-frame, large-format FOV)
 - Anamorphic vs. spherical optics (oval bokeh, horizontal flare, squeeze)
 - T-stop photometric transmission vs. geometric F-stop aperture consistency
+- Normal lens (about 50 mm for a picture 36 mm wide; looks undistorted because people tend to view such pictures from the fitting distance, not because the eye sees that way)
+- Prime vs. zoom lens (one fixed focal length vs. a range that can change during the shot)
 - Depth of field, circle of confusion (CoC), and hyperfocal distance
+- Deep vs. shallow focus (near and far are sharp together vs. only one plane is)
 - Rack focus, focus pulling, and witness-mark distance staging
 - 180-degree shutter-angle rule (natural blur vs. staccato or smear angles)
 - Exposure balancing across dual-native ISO, neutral-density, and T-stop
@@ -28,17 +33,11 @@
 - Gray card (a neutral card that reflects 18 percent of the light, halfway between black and white to the eye)
 - Incident vs. spot exposure metering and false-color stop placement
 
-## Blocking, Coverage, and Camera Movement
+## Blocking and Coverage
 
 - Geometric actor blocking (A-frame, I-frame, L-frame staging patterns)
 - Master-shot, two-shot, over-the-shoulder (OTS), and singles coverage
 - Developing master oners (choreographed shot-size shifts without cuts)
-- Motivated camera movement driven by character action, gaze, or reveal
-- Translational camera rigs (dolly, slider, track, pedestal, crane, jib, cable-cam)
-- Rotational and stabilized rigs (pan, tilt, roll, gimbal, handheld)
-- Body-mounted mechanical stabilizers vs. three-axis motorized gimbals
-- Motion control (a computer-driven camera repeats one move exactly, so that the layers of a shot can be filmed one at a time)
-- Dolly zoom / contra-zoom (counter-moving camera distance and focal length to hold subject size while perspective warps)
 - Matching lens height, eye-level continuity, and focal-length discipline
 
 ## Cinematic Lighting and Contrast Control
@@ -51,6 +50,7 @@
 - Motivated practical light sources (lamps, windows, screens anchoring rigs)
 - Negative fill and light-shaping flags (solids, cutters, floppies)
 - Soft-source wrap and diffusion sizing (book lights, silks, bounce fill)
+- Day for night (a night scene filmed by day with filters, underexposure, or later correction)
 - Backlight, kicker, hair light, and edge-rim subject separation
 - Color-temperature contrast (warm/cool split and mixed-source gels)
 - Inverse-square falloff control managing background light spill
