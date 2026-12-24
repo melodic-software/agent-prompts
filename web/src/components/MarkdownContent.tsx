@@ -61,7 +61,7 @@ interface MarkdownNavigationOptions {
   readonly onOpenDoc: (tab: ActiveTab, id: string, hash?: string) => void;
   readonly pendingHash?: PendingDocHash | null;
   readonly currentTab?: ActiveTab;
-  readonly currentDocId?: string;
+  readonly currentDocId?: string | undefined;
   readonly onConsumeHash?: () => void;
 }
 
@@ -85,14 +85,15 @@ function handleDocOpenClick(
   onOpenDoc: (tab: ActiveTab, id: string, hash?: string) => void,
 ): void {
   const btn = origin.closest<HTMLElement>("[data-open-doc]");
-  const spec = btn?.dataset.openDoc;
+  if (!btn) return;
+  const { openDoc: spec, openHash } = btn.dataset;
   if (!spec) return;
   const sep = spec.indexOf(":");
   if (sep <= 0) return;
   const tab = spec.slice(0, sep);
   const id = spec.slice(sep + 1);
   if (isActiveTab(tab) && id) {
-    onOpenDoc(tab, id, btn.dataset.openHash || undefined);
+    onOpenDoc(tab, id, openHash || undefined);
   }
 }
 
@@ -127,7 +128,7 @@ export function useMarkdownNavigation(options: MarkdownNavigationOptions): void 
 export function MarkdownView(props: {
   readonly content: string;
   readonly docsByPath: ReadonlyMap<string, DocLinkTarget>;
-  readonly currentDocPath?: string;
+  readonly currentDocPath?: string | undefined;
   readonly blobBase: string;
 }) {
   const { content, docsByPath, currentDocPath, blobBase } = props;

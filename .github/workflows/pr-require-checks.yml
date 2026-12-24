@@ -35,6 +35,7 @@ jobs:
           scripts/**
           .github/workflows/pr-require-checks.yml
         web:
+          .github/standards/tsconfig/**
           web/**
           prompts/**
           adapters/**

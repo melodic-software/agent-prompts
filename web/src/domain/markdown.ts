@@ -2,7 +2,7 @@ import type { DocLinkTarget, Manifest, RuleDoc, VocabDoc } from "./types.ts";
 
 export interface MarkdownRenderOptions {
   readonly docsByPath?: ReadonlyMap<string, DocLinkTarget>;
-  readonly currentDocPath?: string;
+  readonly currentDocPath?: string | undefined;
   readonly githubBaseBlobUrl: string;
 }
 

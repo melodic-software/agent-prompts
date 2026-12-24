@@ -2,8 +2,8 @@ import react from "@vitejs/plugin-react";
 import { defineConfig, loadEnv } from "vite";
 
 export default defineConfig(({ mode }) => {
-  const env = loadEnv(mode, ".", "VITE_");
-  const base = env.VITE_BASE_PATH?.trim() || "./";
+  const { VITE_BASE_PATH } = loadEnv(mode, ".", "VITE_");
+  const base = VITE_BASE_PATH?.trim() || "./";
 
   return {
     base,
