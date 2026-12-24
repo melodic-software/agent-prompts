@@ -29,6 +29,7 @@
 - Choropleth vs. proportional-symbol vs. cartogram tradeoffs
 - Table-view accessibility twin paired with charts
 - Accessible chart alt-text formula (chart type, data scope, primary takeaway, data table link)
+- Author-driven vs. martini glass structure (the maker fixes the order of the facts vs. a guided path that opens into free exploring)
 
 ## Integrity and Clarity
 
@@ -47,6 +48,8 @@
 - Narrative annotation layers
 - Data freshness and provenance footers (as-of timestamp, refresh cadence, source)
 - Proportional display figures vs. tabular column figures (`tabular-nums` in tables and axis ticks)
+- Animated transition vs. staged animation (movement carries one chart state into the next vs. shows the change one step at a time)
+- Congruence principle vs. apprehension principle (a moving picture matches the structure of what it explains vs. is slow and simple enough to take in)
 
 ## Uncertainty, Palettes, and Exploration
 

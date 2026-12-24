@@ -37,7 +37,7 @@ Full-stack interactive web products, SaaS applications, dashboards, and marketpl
 Interactive games across genres and dimensions, progressing from paper rules and throwaway greybox feel tests through vertical slice, production, certification, and live operations.
 
 - **Modifier `Genre Framing` (Stages 0):** [genre-taxonomy](games/genre-taxonomy.md)
-- **Modifier `Visual Style` (Stages 0, 2):** [game-art-styles](design/game-art-styles.md), [style-traits](design/style-traits.md), [imitated-media](design/imitated-media.md), [production-design](design/production-design.md), [story-settings](design/story-settings.md), [costume-design](design/costume-design.md), [hardware-era-looks](graphics/hardware-era-looks.md)
+- **Modifier `Visual Style` (Stages 0, 2):** [game-art-styles](design/game-art-styles.md), [style-traits](design/style-traits.md), [imitated-media](design/imitated-media.md), [composition](visual-arts/composition.md), [painting](visual-arts/painting.md), [production-design](design/production-design.md), [story-settings](design/story-settings.md), [costume-design](design/costume-design.md), [hardware-era-looks](graphics/hardware-era-looks.md)
 - **Modifier `Difficulty Tuning` (Stages 1, 2, 3, 4, 5):** [difficulty-design](games/difficulty-design.md)
 - **Modifier `Game Shell` (Stages 1, 2, 3, 4):** [game-shell](games/game-shell.md)
 - **Modifier `2D Pipeline` (Stages 2, 3, 4):** [2d-rendering](graphics/2d-rendering.md), [pixel-art](graphics/pixel-art.md), [tilemaps](graphics/tilemaps.md), [2d-animation](graphics/2d-animation.md)
@@ -108,6 +108,7 @@ Linear visual storytelling from art direction, storyboarding, and cinematography
 - **Modifier `Animated Film` (Stages 0, 1, 2, 3):** [animation-production](video/animation-production.md)
 - **Modifier `Live Broadcast` (Stages 0, 2, 5):** [live-production](video/live-production.md)
 - **Modifier `Story World` (Stages 0, 1):** [story-settings](design/story-settings.md)
+- **Modifier `Picture Craft` (Stages 0, 1, 2):** [composition](visual-arts/composition.md), [photography](visual-arts/photography.md), [comics](visual-arts/comics.md)
 - **Modifier `Trailer Cut` (Stages 0, 1, 3, 5):** [trailers](video/trailers.md), [marketing](product/marketing.md)
 - **Modifier `3D CGI Pipeline` (Stages 2, 3):** [camera-movement](video/camera-movement.md), [3d-asset-pipeline](graphics/3d-asset-pipeline.md), [character-animation](graphics/character-animation.md), [light-transport](graphics/light-transport.md), [pbr-materials](graphics/pbr-materials.md), [game-vfx](graphics/game-vfx.md)
 - **Modifier `2D Motion Pipeline` (Stages 2, 3):** [2d-animation](graphics/2d-animation.md), [2d-rendering](graphics/2d-rendering.md), [motion](design/motion.md), [typography](design/typography.md)

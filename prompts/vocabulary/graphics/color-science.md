@@ -26,6 +26,7 @@
 - Luminance (Y) vs. luma (Y')
 - Achromatic vs. chromatic contrast
 - Bit-depth encoding precision
+- Black level (how dark a display can get; a black in the file looks no darker than that)
 
 ## Transfer Functions and HDR Standards
 
