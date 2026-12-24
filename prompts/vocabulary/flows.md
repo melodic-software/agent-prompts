@@ -110,7 +110,7 @@ Linear visual storytelling from art direction, storyboarding, and cinematography
 - **Modifier `Story World` (Stages 0, 1):** [story-settings](design/story-settings.md)
 - **Modifier `Picture Craft` (Stages 0, 1, 2):** [composition](visual-arts/composition.md), [photography](visual-arts/photography.md), [comics](visual-arts/comics.md)
 - **Modifier `Stage Performance` (Stages 0, 1, 2):** [theater](performing-arts/theater.md), [choreography](performing-arts/choreography.md)
-- **Modifier `Trailer Cut` (Stages 0, 1, 3, 5):** [trailers](video/trailers.md), [marketing](product/marketing.md)
+- **Modifier `Trailer Cut` (Stages 0, 1, 2, 3, 5):** [trailers](video/trailers.md), [marketing](product/marketing.md)
 - **Modifier `3D CGI Pipeline` (Stages 2, 3):** [camera-movement](video/camera-movement.md), [3d-asset-pipeline](graphics/3d-asset-pipeline.md), [character-animation](graphics/character-animation.md), [light-transport](graphics/light-transport.md), [pbr-materials](graphics/pbr-materials.md), [game-vfx](graphics/game-vfx.md)
 - **Modifier `2D Motion Pipeline` (Stages 2, 3):** [2d-animation](graphics/2d-animation.md), [2d-rendering](graphics/2d-rendering.md), [motion](design/motion.md), [typography](design/typography.md)
 - **Modifier `Generative Media` (Stages 1, 2, 3):** [generative-media](ai/generative-media.md), [concept-art](design/concept-art.md), [image-processing](graphics/image-processing.md)
