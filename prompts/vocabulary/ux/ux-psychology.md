@@ -22,7 +22,7 @@
 - Recognition over recall
 - Serial Position effect (primacy and recency)
 - Zeigarnik effect
-- Paradox of the Active User
+- Paradox of the Active User (reading first would save time, yet people start at once)
 - Premature commitment
 - Information foraging theory
 
@@ -40,12 +40,12 @@
 
 ## Behavioral Economics and Heuristics
 
-- Peak–End rule
+- Peak–End rule (people judge an experience by its strongest moment and its end)
 - Goal-Gradient effect
 - Labor and progress illusion (operational transparency increasing perceived value)
 - Hot–cold empathy gap
 - Availability heuristic
-- Anchoring effect
+- Anchoring effect (the first number or fact that people hear pulls their later guesses toward it)
 - Framing effect
 - Default and status-quo bias
 - Loss aversion

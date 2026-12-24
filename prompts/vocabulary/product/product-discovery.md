@@ -44,7 +44,7 @@
 ## Scoping and Prioritization
 
 - Fixed time, variable scope
-- Appetite timeboxing
+- Appetite timeboxing (first decide how much time an idea is worth, then shape it to fit)
 - Scope hammering
 - Explicit no-gos and rabbit-hole de-risking
 - Betting table
@@ -52,6 +52,6 @@
 - Cost of Delay and opportunity cost
 - Kano model (basic expectations, performance drivers, delighters)
 - RICE and ICE scoring
-- MoSCoW triage
+- MoSCoW triage (must, should, could, won't this time)
 - Opportunity scoring
 - Reversible two-way doors vs. irreversible one-way doors

@@ -9,7 +9,7 @@
 - Paper map / 2D top-down schematic
 - Bubble diagram / spatial topology graph
 - Greybox / whitebox blockout
-- Scale gym / movement metrics testbed
+- Scale gym / movement metrics testbed (a room for makers only with one of every size, to try what the figure can reach, climb, and pass; also called a metrics zoo)
 - Cover height tiers (waist-high, chest-high, full-height)
 - Chokepoints and flank routes
 - Verticality and elevation advantage

@@ -58,7 +58,7 @@
 - Unordered collection assertions
 - Test-order dependency detection
 - Randomized test-order execution
-- Flaky-test quarantine and root-cause remediation
+- Flaky-test quarantine and root-cause remediation (a test that fails now and then without a change still runs, but stops nobody until it is repaired)
 - Empirical flake stress verification (repeated, parallel, and shuffled runs)
 - Fixed-sleep and timeout-padding anti-patterns
 - Diff-scoped and affected-first test selection
