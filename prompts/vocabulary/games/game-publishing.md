@@ -6,7 +6,7 @@
 - Revenue share (how each sale is split among store, publisher, and maker)
 - Advance (money paid before release out of the game's later earnings)
 - Recoup first vs. share from the first sale (the publisher gets its money back before the maker earns anything vs. both are paid while the advance is earned back)
-- Markup on an advance (an extra percentage that must also be earned back)
+- Markup on an advance (in some contracts: an extra percentage on top of the advance that must also be earned back)
 
 ## Price and Refunds
 
@@ -33,5 +33,5 @@
 
 ## When Sales End
 
-- Retiring a game from sale (it leaves the store, while people who own it can still install and start it)
+- Retiring a game from sale (it leaves the store, while people who own it can still install and start it; a game that needs the maker's servers stops when they close)
 - Source release (the code is given out, so that others can study the game and keep it running)

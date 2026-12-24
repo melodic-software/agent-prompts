@@ -3,6 +3,7 @@
 ## Direction and Planning
 
 - Game director (answers for the whole game, its schedule and money included; elsewhere the creative director or the lead designer decides the same things, so ask who decides what)
+- Self-managing teams vs. ladder of producers (teams choose their work and may stop their own game vs. producers of several ranks plan and lead; two schools)
 - Outsourcing manager (looks after contracts, dates, and quality of work done outside the studio)
 
 ## Design and Story
@@ -39,8 +40,3 @@
 - Localization manager (sees to it that text, voices, and customs fit each language)
 - Campaign manager vs. press manager (plans the advertising vs. looks after journalists and the studio's name)
 - Community manager vs. live-operations manager (talks with players and brings their words to the team vs. plans events and updates after release)
-
-## Ways to Run a Studio
-
-- Theater stage manager (runs rehearsals and cues, passes each day's notes to the right departments, and keeps the show true to the director's intent)
-- Self-managing teams vs. ladder of producers (teams choose their work and may stop their own game vs. producers of several ranks plan and lead; two schools)

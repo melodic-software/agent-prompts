@@ -3,7 +3,7 @@
 ## Adaptive and Dynamic Music
 
 - Adaptive / dynamic music systems (music that answers what happens in play; chance alone does not count)
-- Horizontal re-sequencing (whole sections are put in a new order)
+- Horizontal re-sequencing (the game moves from one whole section of music to another as play changes)
 - Beat- and bar-quantized transitions (the change waits for the next beat or bar)
 - Vamp (a few bars repeat until the signal to go on)
 - Transition matrices

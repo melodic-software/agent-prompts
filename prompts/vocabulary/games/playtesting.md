@@ -14,7 +14,6 @@
 - Silent watching vs. asking along the way (one school says nothing and lets people struggle, as they would at home; the other asks short, open questions during play)
 - Echo vs. boomerang (two ways to answer without helping: repeat the player's last words as a question vs. hand the question back)
 - Leading question (one that carries its own answer, such as "Was that confusing?")
-- Cued retrospective (the player watches a recording of the session and says what he or she thought at the time)
 - Distractor method (a slide show runs beside the program, and each look away is noted; from research for children's television)
 
 ## Reading the Results
@@ -22,7 +21,7 @@
 - Evaluator effect (two people judge the same sessions in the same way and list different problems, so let at least two look)
 - Persistent problem (it catches the same player again after it was understood once; not a count of how many players it hit)
 - Problem discovery curve (each added tester finds fewer new problems; five find most of them on average, but in one study the unluckiest group of five found only about half)
-- Fun score (an average rating for a whole game; one researcher who made many says it does not tell a team what to do next)
+- Fun score (an average rating for a whole game; the number alone says little, and asking people why they gave it helps the makers more)
 - Validated player questionnaire (a tested set of sentences about how play felt; once sentences are dropped or reworded, it is no longer the tested one)
 
 ## Talking About Unfinished Work

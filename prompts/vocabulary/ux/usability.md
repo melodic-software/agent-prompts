@@ -12,7 +12,7 @@
 - Flexibility and efficiency of use (expert accelerators)
 - Aesthetic and minimalist signal density
 - Actionable error recognition, diagnosis, and recovery
-- Contextual just-in-time help
+- Contextual just-in-time help (comes at the moment it is needed, not in a manual before the start)
 - Shneiderman's eight golden rules
 
 ## Human Error Taxonomy and Error Proofing
@@ -32,7 +32,7 @@
 - Defect severity rating (frequency × impact × persistence)
 - Moderated vs. unmoderated usability testing (somebody watches live vs. people do the tasks alone and are recorded)
 - Assistive-technology usability testing (screen readers, switch access, voice control)
-- Think-aloud protocol (concurrent and retrospective)
+- Think-aloud protocol (concurrent and retrospective: people say what they think while they work, or afterward, often while they watch a recording of it)
 - RITE method / rapid iterative testing and evaluation (fix a clear problem at once and check the fix with the next participant)
 - Guerrilla testing
 - First-click testing

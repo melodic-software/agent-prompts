@@ -13,7 +13,6 @@
 - Bug advocacy (one teacher's term: write the report so that somebody wants to repair the fault and cannot wave it away)
 - Soft lock (the game still runs and answers, but the player can no longer go on)
 - Clipping between models (things stick through one another; in sound the word means a signal cut off at its limit)
-- Lost graphics context (the browser takes the graphics card away in the middle of play, and the game has to build its pictures again)
 - Correlated randomness (dice that should be independent follow one another because they started from the same seed)
 
 ## After the Repair
@@ -25,7 +24,7 @@
 ## Machines That Play
 
 - Monkey test (a program sends random button presses to see whether the game breaks; the same seed repeats the same run)
-- Return-and-explore agent (a test player that goes back to a place it has reached and searches on from there, to learn which places can be reached at all)
+- Automated reachability testing (a computer player goes back to places it has reached and searches on from there, to learn which places can be reached at all)
 - Curiosity-driven test agent (a learning program that is rewarded for finding something new, so that it covers more of the map)
 - Sync test (one computer steps back, plays the same moment again, and compares; a difference warns that two players' matches would drift apart)
 - Checking vs. testing (one school keeps apart comparing a result with a rule, which a machine can do, and learning about the game by trying it; others call both testing)

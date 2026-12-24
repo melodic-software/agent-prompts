@@ -45,7 +45,7 @@
 - Labor and progress illusion (operational transparency increasing perceived value)
 - Hot–cold empathy gap
 - Availability heuristic
-- Anchoring effect
+- Anchoring effect (the first number or fact that people hear pulls their later guesses toward it)
 - Framing effect
 - Default and status-quo bias
 - Loss aversion
