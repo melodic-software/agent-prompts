@@ -1,6 +1,6 @@
 # Visual Design
 
-Visual direction, game art styles, production design, concept ideation, layout geometry, aesthetic craft, typography, iconography, color systems, motion choreography, design tokens, data visualization, and deterministic visual QA.
+Visual direction, game art styles, production design, costume design, story settings, concept ideation, layout geometry, aesthetic craft, typography, iconography, color systems, motion choreography, design tokens, data visualization, and deterministic visual QA.
 
 ## Vocabulary Index
 
@@ -8,12 +8,14 @@ Visual direction, game art styles, production design, concept ideation, layout g
 
 | Title | File | Scope | Related | When to Load |
 | :--- | :--- | :--- | :--- | :--- |
-| Art Direction | [art-direction.md](art-direction.md) | Universal, 2D, 3D, Media | `concept-art`, `game-art-styles`, `production-design`, `design-styles`, `color-design`, `stylized-rendering` | Visual pillars, shape language, detail hierarchy, value keys, color scripting, lighting mood, and brand identity |
-| Concept Art | [concept-art.md](concept-art.md) | 2D, 3D, Media | `art-direction`, `production-design`, `storyboarding`, `3d-asset-pipeline`, `working-from-reference`, `generative-media` | Silhouette thumbnails, turnaround sheets, callouts, environment perspective staging, photobashing, and paintovers |
-| Game Art Styles | [game-art-styles.md](game-art-styles.md) | Realtime, 2D, 3D | `style-traits`, `imitated-media`, `production-design`, `hardware-era-looks`, `game-cameras`, `genre-taxonomy`, `stylized-rendering` | Naming a whole game look: drawn, painted, stylized 3D, chosen pixel looks, kinds of realism, and ambiguous words to resolve first |
+| Art Direction | [art-direction.md](art-direction.md) | Universal, 2D, 3D, Media | `concept-art`, `game-art-styles`, `production-design`, `design-styles`, `color-design`, `stylized-rendering`, `story-settings`, `costume-design` | Visual pillars, shape language, detail hierarchy, value keys, color scripting, lighting mood, and brand identity |
+| Concept Art | [concept-art.md](concept-art.md) | 2D, 3D, Media | `art-direction`, `production-design`, `storyboarding`, `3d-asset-pipeline`, `working-from-reference`, `generative-media`, `story-settings`, `costume-design` | Silhouette thumbnails, turnaround sheets, callouts, environment perspective staging, photobashing, and paintovers |
+| Game Art Styles | [game-art-styles.md](game-art-styles.md) | Realtime, 2D, 3D | `style-traits`, `imitated-media`, `story-settings`, `hardware-era-looks`, `game-cameras`, `genre-taxonomy`, `stylized-rendering` | Naming a whole game look: drawn, painted, stylized 3D, chosen pixel looks, kinds of realism, and ambiguous words to resolve first |
 | Style Traits | [style-traits.md](style-traits.md) | 2D, 3D, Media | `game-art-styles`, `imitated-media`, `stylized-rendering`, `pixel-art`, `color-design` | Describing a picture by separate choices: figure shape, line, shading, surface, light, and color |
 | Imitated Media | [imitated-media.md](imitated-media.md) | 2D, 3D, Media | `game-art-styles`, `style-traits`, `design-styles`, `stylized-rendering` | What a picture pretends to be: drawing, print, paint, film, tape, screens, clay, paper, cloth, and toys |
-| Production Design | [production-design.md](production-design.md) | 2D, 3D, Media | `art-direction`, `concept-art`, `narrative-design`, `game-art-styles` | Sets, props, and set decoration; period, region, imagined future, costume, stage, and dry-land sources for buildings, clothes, signs, and landscapes; settings without a fixed look |
+| Production Design | [production-design.md](production-design.md) | 2D, 3D, Media | `art-direction`, `concept-art`, `narrative-design`, `game-art-styles`, `costume-design`, `story-settings`, `film-production` | Building the physical world of a film: planning the look, finding places, sets and scenery, props, made graphics, and signs of wear and age |
+| Costume Design | [costume-design.md](costume-design.md) | 2D, 3D, Media | `production-design`, `story-settings`, `concept-art`, `digital-humans`, `film-production` | Clothes, hair, and makeup for a character: planning and lists, fittings and camera tests, wear, wigs, and prosthetics |
+| Story Settings | [story-settings.md](story-settings.md) | 2D, 3D, Media | `production-design`, `costume-design`, `game-art-styles`, `narrative-design`, `genre-taxonomy` | Picking a period, region, or imagined world as a source for buildings, clothes, signs, and landscapes, and naming settings without a fixed look |
 
 ### Visual Foundations
 
