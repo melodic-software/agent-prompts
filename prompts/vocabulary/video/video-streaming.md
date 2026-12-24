@@ -46,7 +46,7 @@
 
 ## Synchronization, Timing, and Real-Time Transport
 
-- Audio-video (A/V) synchronization
+- Audio-video (A/V) synchronization / sound offset (in television tests, viewers noticed sound about 45 ms early or 125 ms late, on average)
 - Presentation timestamps (PTS) / decode timestamps (DTS)
 - Timebase / clock drift compensation
 - Constant frame rate (CFR) vs. variable frame rate (VFR)
@@ -58,4 +58,3 @@
 - NACK / PLI / FIR keyframe recovery
 - Simulcast vs. scalable video coding (SVC)
 - Bandwidth estimation / congestion control
-- Sound offset / audio-video sync (viewers in television tests noticed it from about 45 ms early or 125 ms late, on average)
