@@ -8,7 +8,7 @@
 - Feature trailer vs. overview trailer (one system, place, or way to play vs. a point by point explanation of how the game works)
 - Release date trailer vs. launch trailer (short, and its news is the date, vs. for release day, answering last doubts and saying where to get it)
 - Accolades trailer (praise and scores from reviews)
-- Restricted trailer / red band trailer (a US cinema trailer allowed only before films rated R or NC-17)
+- Restricted trailer / red band trailer (a US trailer with stronger content, which theaters may show only before films rated R or NC-17)
 
 ## Building the Cut
 
