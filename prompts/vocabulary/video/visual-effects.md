@@ -24,7 +24,7 @@
 
 - Plate vs. background plate (any filmed picture meant to become one layer vs. the layer that lies behind everything else)
 - Tracking markers (small marks in the set from which software recovers the camera's movement)
-- Lighting stand-in (an object filmed in place of something added later, to show its light, size, and position)
+- Stand-in object (filmed in place of something added later, to show its light, size, and position; a stand-in on set is usually a person)
 - Lidar scan (laser measurement of a place, giving true distances and shapes)
 
 ## Bodies and Models
@@ -49,6 +49,6 @@
 - Lineup sheet (instructions for one shot: frames, speed changes, layers, and their order)
 - Handles (spare frames before and after a shot, so the cut can still move a little)
 - Version (one numbered attempt at a shot; every change gets a new number)
-- Slate (an information frame before a shot: name, version, date, notes; not the clapper board)
+- Slate (an information frame before a shot: name, version, date, notes; not the clapperboard)
 - Temp comp / slap comp (a rough combination, used until the real one is ready)
 - CBB vs. final (could be better: accepted for now, to be improved if time allows, vs. approved as finished)

@@ -15,7 +15,7 @@
 - Sequence of shots (several shots that belong together by place, time, or idea)
 - Scene in animation software (one camera view; live action calls it a shot)
 - Cut in anime (one continuous shot, the unit in which work is handed out and counted)
-- Layout vs. layout finaling (one shot staged with background, positions, and camera, drawn or with rough 3D figures, vs. the polish of camera, framing, and focus after animation)
+- Layout vs. final layout / layout finaling (one shot staged with background, positions, and camera, drawn or with rough 3D figures, vs. the polish of camera, framing, and focus after animation)
 - Overlay (a piece of scenery on its own layer in front of the figures)
 
 ## Timing and Voices
@@ -46,4 +46,4 @@
 
 - Playblast / preview render (a quick recording of a 3D shot from the working file)
 - Technical animation / character effects (cloth, hair, and other loose parts, added after the acting by simulation and by hand)
-- Waiting for approval, go, retake (shown and waiting vs. this step is approved but the task stays open vs. back for changes, with a stated reason)
+- Waiting for approval, go, retake (shown and waiting vs. this step is approved but the task stays open vs. back for changes, with a stated reason; status names differ between studios)
