@@ -15,7 +15,7 @@
 
 ## Optics, Exposure, and Sensor Mechanics
 
-- Focal-length perspective control (wide expansion vs. telephoto compression)
+- Focal-length perspective control (wide expansion vs. telephoto compression; the distance to the subject causes the change, and the lens only sets how much is in the picture)
 - Sensor format and crop factor (Super 35, full-frame, large-format FOV)
 - Anamorphic vs. spherical optics (oval bokeh, horizontal flare, squeeze)
 - T-stop photometric transmission vs. geometric F-stop aperture consistency
@@ -25,6 +25,7 @@
 - Exposure balancing across dual-native ISO, neutral-density, and T-stop
 - Optical filtration (diffusion, polarizers, graduated filters, IR-cut)
 - Lens breathing, edge falloff, lateral dispersion, and split diopters
+- Gray card (a neutral card that reflects 18 percent of the light, halfway between black and white to the eye)
 - Incident vs. spot exposure metering and false-color stop placement
 
 ## Blocking, Coverage, and Camera Movement
@@ -42,13 +43,17 @@
 
 ## Cinematic Lighting and Contrast Control
 
-- Key-to-fill lighting ratios (low-key chiaroscuro vs. high-key modeling)
-- Directional key placement (Rembrandt, split, broad vs. short-side key)
+- Key-to-fill lighting ratios (low-key chiaroscuro vs. high-key modeling; some count key plus fill against fill, others key against fill, so name the method or give the difference in stops)
+- Directional key placement (split, broad vs. short-side key)
+- Butterfly light / Paramount light (the key is in front and high, so a small shadow falls straight under the nose)
+- Loop light (the key is a little to the side and above, so the nose throws a short loop of shadow onto the cheek)
+- Rembrandt light (the key is far enough to the side that the shadows of nose and cheek meet and leave a triangle of light on the dark cheek)
 - Motivated practical light sources (lamps, windows, screens anchoring rigs)
 - Negative fill and light-shaping flags (solids, cutters, floppies)
 - Soft-source wrap and diffusion sizing (book lights, silks, bounce fill)
 - Backlight, kicker, hair light, and edge-rim subject separation
 - Color-temperature contrast (warm/cool split and mixed-source gels)
 - Inverse-square falloff control managing background light spill
-- Specular highlight shaping, eye-light catchlights, and atmospheric haze
+- Eye light / catchlight (a lamp's visible reflection in the eye, or the lamp placed to make it)
+- Specular highlight shaping and atmospheric haze
 - Practical dimming curves and flicker-free high-frame-rate ballast control

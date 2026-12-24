@@ -26,7 +26,7 @@
 - Dual-quaternion skinning (DQS)
 - Blend shapes / morph targets
 - Corrective blend shapes
-- Facial rigging (FACS)
+- Facial rigging (FACS: a system that describes every visible face movement as action units, the smallest movements, made by one or a few muscles)
 - Visemes and automated lip-sync
 - Animation retargeting
 - Motion-capture cleanup and skeletal retargeting
