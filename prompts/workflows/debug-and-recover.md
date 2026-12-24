@@ -20,7 +20,7 @@ Run when investigating a bug, failing check, flaky test, or stalled retry loop.
 ## Step 3: Isolate the Root Cause
 
 1. Trace the failing execution path in live code and cite exact `path:line` evidence for each causal step.
-2. Separate proven cause from hypotheses; test hypotheses one at a time against live code or isolated probes rather than stacking speculative edits.
+2. Separate proven cause from hypotheses; test hypotheses one at a time against live code or isolated probes rather than stacking speculative edits. When two or more fixes sharing one assumption fail the same gate, stop patching—write down the shared premise in one sentence and run an observation that would falsify it before attempting another fix.
 3. Classify the fault accurately before editing: production code bug, test or assertion defect, stale cache or fixture, configuration mismatch, or environment/permission refusal. For flaky tests, evaluate which invariant the test guards and whether equivalent deterministic coverage already exists before deciding to fix, replace at a lower layer, or delete it.
 4. Done when: the root cause is proven at `path:line` with no competing unexplained symptoms.
 

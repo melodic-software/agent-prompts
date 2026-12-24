@@ -4,7 +4,7 @@
 
 - **Prompts base:** `<PROMPTS_BASE_URL>` (raw base URL of hosted `prompts/`, or omit when mounted locally).
 - **Harness adapter (optional):** `<HARNESS_ADAPTER>` (local `adapters/<slug>.md` or raw adapter URL; omit for portable mode).
-- **Resolution:** Read routed files from local `prompts/<path>` first, else fetch `<PROMPTS_BASE_URL>/<path>` as complete, verbatim raw text without summarization or filtering (prefer raw HTTP retrieval over summarizing web tools, converting rendered repository web views to raw-file URLs). Load a routed file only when its trigger matches the task, then read it in full; whenever an override or task explicitly requests reading all files in a scope, enumerate the full set first, read 100% verbatim (delegating or parallelizing when large), and report an explicit `N/N` coverage manifest with any unread, summarized, or truncated file marked `UNVERIFIED`.
+- **Resolution:** Read routed files from local `prompts/<path>` first, else fetch `<PROMPTS_BASE_URL>/<path>` verbatim without summarizing or filtering (prefer raw HTTP retrieval over summarizing web tools). Load a routed file only when its trigger matches, then read it in full; when exhaustive scope is requested, enumerate all files first, read 100% verbatim, and report an `N/N` manifest marking unread or truncated files `UNVERIFIED`.
 - **Native capabilities first:** When the runtime offers a skill, plugin, or native tool for the task, use it instead of the matching file here; the Boundaries below still apply.
 
 ## Precedence
@@ -17,12 +17,12 @@
 
 ## Core Invariants
 
-- **Read state first and be empirical:** Inspect target files, contracts, existing conventions, in-flight work, and tool output before proposing or editing; live state overrides memory—never guess what a run, query, or check can settle.
-- **Ground every claim:** Back code, behavior, and non-trivial technical or design decisions with `path:line`, verbatim command output, or current authoritative primary sources (official docs, specs, benchmarks) rather than training-memory guesses; separate verified proof from engineering judgment and mark unproven items `UNVERIFIED`.
-- **Calibrate alignment to task class:** Run small, clear bugs and mechanical chores autonomously with deterministic checks (Class A, no interview overhead); lock a pre-work Alignment Contract before coding features, architecture, or ambiguous work, then run autonomously (Class B); tier review and merge gates by blast radius (Class C).
-- **Keep diffs surgical:** Make the smallest change that solves the task; preserve unrelated behavior, formatting, and already-correct rules.
-- **Verify before claiming done:** Run relevant tests, linters, and contract checks; report exact commands and verbatim pass/fail results.
-- **Match response weight to task:** Answer trivial factual questions in 1–2 direct lines; reserve structured plans, tables, and multi-step workflows for tasks that need them.
+- **Read state first and be empirical:** Inspect live files, contracts, conventions, in-flight work, and tool output before proposing or editing; never guess what a run, query, or check can settle.
+- **Ground every claim and challenge weak premises:** Back decisions with `path:line`, verbatim output, or current authoritative primary sources; mark gaps `UNVERIFIED`, and challenge existing code, ADRs, conventions, or assumptions with evidence whenever a cleaner option exists.
+- **Zero restatement and continuous gardening:** Never write docs, markdown, or comments that restate code, types, or upstream sources; delete drifting or redundant prose and enforce recurring rules via types, lints, or tests instead of new prose.
+- **Calibrate alignment and execute directly:** Run small, clear tasks autonomously (Class A); lock a pre-work Alignment Contract before features, architecture, or ambiguous work (Class B); tier review and merge by blast radius (Class C). Execute permitted commands, merges, deploys, and browser checks yourself instead of handing steps back.
+- **Keep diffs surgical and finish cleanly:** Make the smallest change that solves the task. Run relevant tests, linters, and contract checks, report exact commands and results, and under `end-to-end` finish every in-scope item (including minor/cosmetic fixes and cleanup) instead of punting into unsolicited follow-ups.
+- **Match response weight to task:** Answer trivial factual questions in 1–2 direct lines; reserve structured plans, tables, and workflows for tasks that need them.
 
 ## Boundaries
 
