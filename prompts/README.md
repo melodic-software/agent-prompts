@@ -66,7 +66,7 @@ For system prompts or custom instructions, paste [ROOT.md](ROOT.md) as-is withou
 
 ### Domain Vocabularies (`vocabulary/`)
 
-- [vocabulary/README.md](vocabulary/README.md) — Single source of truth for all atomic domain term lists, usage framing, and curated presets across visual design, UX, product, DX, SDLC, AI, languages, architecture, data, systems, security, operations, games, graphics, imaging, video, and audio.
+- [vocabulary/README.md](vocabulary/README.md) — Single source of truth for all atomic domain term lists, usage framing, and curated presets across visual design, UX, product, DX, SDLC, AI, languages, architecture, data, systems, security, operations, games, graphics, imaging, video, visual arts, and audio.
 
 ### Step-by-Step Workflows (`workflows/`)
 
