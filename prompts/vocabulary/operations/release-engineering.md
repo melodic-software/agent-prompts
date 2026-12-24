@@ -51,5 +51,5 @@
 - DORA Deployment Frequency
 - DORA Lead Time for Changes
 - DORA Change Failure Rate (CFR)
-- DORA Failed Deployment Recovery Time (MTTR)
+- DORA Failed Deployment Recovery Time (formerly MTTR)
 - DORA Rework Rate

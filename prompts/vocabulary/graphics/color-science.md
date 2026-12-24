@@ -34,7 +34,8 @@
 - OOTF (opto-optical transfer function)
 - Piecewise sRGB vs. power-law gamma
 - HDR PQ (SMPTE ST 2084) absolute luminance
-- Mastering display metadata (MaxCLL / MaxFALL)
+- Mastering display metadata (SMPTE ST 2086)
+- Content light level metadata (MaxCLL / MaxFALL)
 - HLG (ARIB STD-B67 / ITU-R BT.2100)
 - Diffuse white / HDR headroom
 - Reference white calibration

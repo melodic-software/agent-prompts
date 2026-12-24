@@ -11,6 +11,7 @@ import type {
 } from "../domain/types.ts";
 import { Icon } from "./Icons.tsx";
 import { LifecycleStagePicker } from "./LifecycleStagePicker.tsx";
+import { SwitchRow } from "./Switch.tsx";
 
 interface SessionDefaultsCardProps {
   readonly manifest: Manifest;
@@ -98,20 +99,13 @@ export function SessionDefaultsCard(props: SessionDefaultsCardProps) {
         <div className="collapse-inner">
           <div className="collapse-body">
             <div className="session-fields-grid">
-              <div className="switch-row">
-                <div>
-                  <div style={{ fontWeight: 500 }}>Include universal rules</div>
-                  <div className="field-hint">Wrap prompt with standing rules</div>
-                </div>
-                <button
-                  type="button"
-                  role="switch"
-                  aria-checked={effective.wrapperOn}
-                  className="switch-btn"
-                  aria-label="Include universal rules"
-                  onClick={() => onPatchSession({ wrapperOn: !effective.wrapperOn })}
-                />
-              </div>
+              <SwitchRow
+                title="Include universal rules"
+                hint="Wrap prompt with standing rules"
+                label="Include universal rules"
+                checked={effective.wrapperOn}
+                onToggle={() => onPatchSession({ wrapperOn: !effective.wrapperOn })}
+              />
 
               <div className="field">
                 <label className="field-label" htmlFor="optHarness">
@@ -183,58 +177,35 @@ export function SessionDefaultsCard(props: SessionDefaultsCardProps) {
                 />
               </div>
 
-              <div className="switch-row">
-                <div>
-                  <div style={{ fontWeight: 500 }}>Coding style defaults</div>
-                  <div className="field-hint">Opt-in style preferences (repo conventions win)</div>
-                </div>
-                <button
-                  type="button"
-                  role="switch"
-                  aria-checked={effective.codingStyleOn}
-                  className="switch-btn"
-                  data-testid="coding-style-switch"
-                  aria-label="Include opt-in coding style defaults"
-                  onClick={() => onPatchSession({ codingStyleOn: !effective.codingStyleOn })}
-                />
-              </div>
+              <SwitchRow
+                title="Coding style defaults"
+                hint="Opt-in style preferences (repo conventions win)"
+                label="Include opt-in coding style defaults"
+                checked={effective.codingStyleOn}
+                testId="coding-style-switch"
+                onToggle={() => onPatchSession({ codingStyleOn: !effective.codingStyleOn })}
+              />
 
               {supportsVoiceSte(item) ? (
-                <div className="switch-row">
-                  <div>
-                    <div style={{ fontWeight: 500 }}>80% STE voice override</div>
-                    <div className="field-hint">Concise active-voice replies</div>
-                  </div>
-                  <button
-                    type="button"
-                    role="switch"
-                    aria-checked={effective.voiceSteOn}
-                    className="switch-btn"
-                    aria-label="Include Simplified Technical English voice override"
-                    onClick={() => onPatchSession({ voiceSteOn: !effective.voiceSteOn })}
-                  />
-                </div>
+                <SwitchRow
+                  title="80% STE voice override"
+                  hint="Concise active-voice replies"
+                  label="Include Simplified Technical English voice override"
+                  checked={effective.voiceSteOn}
+                  onToggle={() => onPatchSession({ voiceSteOn: !effective.voiceSteOn })}
+                />
               ) : null}
 
               {effective.outputMode === "compact" ? (
-                <div className="switch-row">
-                  <div>
-                    <div style={{ fontWeight: 500 }}>Pin URLs to commit {manifest.headSha}</div>
-                    <div className="field-hint">
-                      main is mutable — pin SHA for saved or shared prompts
-                    </div>
-                  </div>
-                  <button
-                    type="button"
-                    role="switch"
-                    aria-checked={effective.refPin === "sha"}
-                    className="switch-btn"
-                    aria-label="Pin raw URLs to commit SHA"
-                    onClick={() =>
-                      onPatchSession({ refPin: effective.refPin === "sha" ? "main" : "sha" })
-                    }
-                  />
-                </div>
+                <SwitchRow
+                  title={`Pin URLs to commit ${manifest.headSha}`}
+                  hint="main is mutable — pin SHA for saved or shared prompts"
+                  label="Pin raw URLs to commit SHA"
+                  checked={effective.refPin === "sha"}
+                  onToggle={() =>
+                    onPatchSession({ refPin: effective.refPin === "sha" ? "main" : "sha" })
+                  }
+                />
               ) : null}
             </div>
 

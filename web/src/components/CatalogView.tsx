@@ -4,6 +4,7 @@ import { useCopiedKey, usePopover } from "../state/uiHooks.ts";
 import { Icon } from "./Icons.tsx";
 import { InlineCodeText } from "./MarkdownContent.tsx";
 import { SearchField } from "./SearchField.tsx";
+import { SwitchRow } from "./Switch.tsx";
 
 interface CatalogViewProps {
   readonly prompts: readonly PromptItem[];
@@ -203,17 +204,12 @@ export function CatalogView(props: CatalogViewProps) {
             </div>
 
             {hasDeprecatedItems ? (
-              <div className="switch-row">
-                <span>Show deprecated</span>
-                <button
-                  type="button"
-                  role="switch"
-                  aria-checked={showDeprecated}
-                  className="switch-btn"
-                  aria-label="Show deprecated prompts"
-                  onClick={onToggleDeprecated}
-                />
-              </div>
+              <SwitchRow
+                title="Show deprecated"
+                label="Show deprecated prompts"
+                checked={showDeprecated}
+                onToggle={onToggleDeprecated}
+              />
             ) : null}
           </div>
         </div>
