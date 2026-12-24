@@ -42,6 +42,7 @@
 - Cut-rate rhythm prototyping and visual-beat timing calibration
 - Sequence lock and turnover packages (panel IDs, frame ranges, lens notes)
 - Editorial beat-sheet parity between script pages and reel timecode
+- Photomatic vs. videomatic (an animatic made from photographs, often to test an advertisement, vs. a rough video with stand-ins that tests staging and camera)
 
 ## Pre-Visualization
 
@@ -52,6 +53,6 @@
 - Stuntvis choreography reels (wire trajectories, impacts, safety margins)
 - Postvis temporary composites (animated CG stand-ins over live plates)
 - Virtual-camera scouting and real-time handheld motion-capture blocking
-- In-camera VFX (ICVFX) LED-volume frustum alignment and moire clearance
 - Camera-path turnover via OpenUSD and Alembic with lens metadata
 - Previs-to-set witness-camera calibration and scale-reference markers
+- Pitchvis (a short concept sequence that helps win approval or money before a project starts)

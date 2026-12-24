@@ -58,3 +58,4 @@
 - NACK / PLI / FIR keyframe recovery
 - Simulcast vs. scalable video coding (SVC)
 - Bandwidth estimation / congestion control
+- Sound offset / audio-video sync (viewers in television tests noticed it from about 45 ms early or 125 ms late, on average)

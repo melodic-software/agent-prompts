@@ -50,3 +50,4 @@
 - Kinetic track mattes, alpha/luma reveals, and animated lower thirds
 - Broadcast title-safe and action-safe overlays with flicker mitigation
 - Technical QC checks (NaN/Inf pixels, alpha clamping, edge-pixel tears)
+- Differential rendering (only the light and shadow changes an object causes are added, so the filmed background stays untouched)

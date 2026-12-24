@@ -22,7 +22,7 @@ Core game design, difficulty design, genre taxonomy, tactile feel, level and enc
 | Game Economy | [game-economy.md](game-economy.md) | Realtime | `game-design`, `rpg-systems`, `roguelike-mechanics`, `simulation-systems` | Faucets/sinks, inflation control, scaling curves, PRD/pity loot, Machinations modeling, and skill ratings |
 | Game Input | [game-input.md](game-input.md) | Realtime | `game-feel`, `game-accessibility`, `interaction`, `fighting-mechanics` | Action contexts, scancode binding, chords, hot-swap stability, raw mouse, deadzones, gyro, touch, and haptics |
 | Game Production | [game-production.md](game-production.md) | Realtime | `game-architecture`, `game-tooling`, `testing`, `release-engineering`, `observability` | Vertical slices, budgets, blind playtesting, telemetry heatmaps, platform cert, store release, credits, delta patches, and live-ops safety |
-| Multiplayer Design | [multiplayer-design.md](multiplayer-design.md) | Realtime, Distributed | `multiplayer-netcode`, `game-design`, `game-economy`, `shooter-mechanics` | Co-op verbs, non-verbal pings, revive loops, 1vN balance, anti-snowball pacing, lobbies, and spectators |
+| Multiplayer Design | [multiplayer-design.md](multiplayer-design.md) | Realtime, Distributed | `multiplayer-netcode`, `game-design`, `game-economy`, `shooter-mechanics`, `live-production` | Co-op verbs, non-verbal pings, revive loops, 1vN balance, anti-snowball pacing, lobbies, and spectators |
 
 ### Simulation Engine
 
