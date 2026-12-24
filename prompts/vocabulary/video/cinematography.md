@@ -7,13 +7,13 @@
 - Frame-within-a-frame architectural masking and foreground layering
 - Vertical camera-angle psychology (eye-level, low, high) vs. canted Dutch roll
 - Short-siding vs. open-space framing tension against the frame edge
-- Rule of thirds, diagonal tension lines, and negative-space weight
-- Aspect-ratio grammar (1.33:1, 1.85:1, 2.39:1 anamorphic, 16:9)
-- Common-top and common-center framelines for multi-aspect deliverables
+- Rule of thirds, diagonal tension lines, and negative-space weight (the rule of thirds is a habit, not a law; when studied, it hardly predicted which pictures people like)
 - Open vs. closed framing (things are cut by the edge, so the world seems to go on outside vs. the frame seems to hold all there is)
 - Point-of-view shot (the camera stands about where a character's eyes are; usually cut beside a shot of that character looking)
 - Two-shot, dirty single, clean single, and insert coverage hierarchy
 - Sightline framing clearance preventing edge-clipping distractions
+- Subjective shot vs. objective camera (shows how a character sees or feels, such as blur for a dizzy man, vs. watches from outside and takes nobody's side; some writers use "subjective" only for the point-of-view shot)
+- Height of framing vs. camera angle (how far the camera is above the ground vs. how it tilts; a low camera position can stay level and does not look up)
 
 ## Optics, Exposure, and Sensor Mechanics
 
@@ -33,6 +33,8 @@
 - Lens breathing, edge falloff, lateral dispersion, and split diopters
 - Gray card (a neutral card that reflects 18 percent of the light, halfway between black and white to the eye)
 - Incident vs. spot exposure metering and false-color stop placement
+- No-parallax point / nodal point on set (the pivot around which a turning camera does not shift near things against far ones; in optics it is the entrance pupil, not the lens designer's nodal point)
+- Rolling shutter (a sensor read line by line, so fast movement bends or wobbles)
 
 ## Blocking and Coverage
 
@@ -58,3 +60,6 @@
 - Eye light / catchlight (a lamp's visible reflection in the eye, or the lamp placed to make it)
 - Specular highlight shaping and atmospheric haze
 - Practical dimming curves and flicker-free high-frame-rate ballast control
+- Apparent light size and hard light (how large the light looks from the subject; a source that looks small gives crisp shadow edges, whether bright or dim)
+- Natural light (light from the sun and sky, not from lamps)
+- Golden hour vs. civil twilight (warm, low sun shortly after sunrise and before sunset, a loose term, vs. the time when the sun is at most six degrees below the horizon)

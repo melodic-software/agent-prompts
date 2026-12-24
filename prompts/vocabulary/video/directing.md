@@ -20,6 +20,7 @@
 - Deep vs. shallow space (important things stand near and far vs. all in about one plane; says nothing about what is sharp)
 - Frontal staging vs. direct address (figures face the camera squarely vs. they also speak to it)
 - Pause, burst, pause (a still moment before and after each fast one, so that a fight can be read; described for Hong Kong action films)
+- Tableau staging (action arranged like a stage picture in one wide, mostly unmoving view)
 
 ## Ways to Cover a Scene
 
@@ -32,3 +33,25 @@
 - Axial cut / cut along the lens axis (straight in or out from the same direction; it feels sudden)
 - Deliberate misframing (empty space or a wrong crop makes viewers uneasy because they expect the usual framing)
 - Intensified continuity (the usual continuity editing with faster cutting and more shots of one person; common in American films since about 1960)
+- Single-camera vs. multi-camera shooting (one angle at a time, with light and attention made for it, vs. several cameras on the same moment, for action that cannot be repeated)
+- Multi-camera comedy / sitcom (filmed with several cameras at once, often before an audience)
+- Repeated framing (the same view comes back, so viewers feel what has changed)
+
+## Time and Authorship
+
+- Real time (story time and viewing time are equal; one long take is not required, and it can be faked)
+- Auteur (a director seen as the true author of a film; an idea of critics, and disputed)
+
+## Kinds of Documentary
+
+- Expository vs. observational mode (speaks to the viewer and argues a case vs. watches without narration or interviews, which is still not neutral)
+- Participatory vs. performative mode (the maker openly meets and questions people vs. uses personal experience to reach a wider understanding)
+- Poetic vs. reflexive mode (built on association, rhythm, and pattern vs. shows how documentaries make their claim to truth)
+- Cinéma vérité (life filmed with light equipment; some authors mean pure watching, others a maker who provokes)
+- Reconstruction / reenactment (an openly labeled restaging of a real event)
+- Archive material / archive footage (older recordings reused, and marked when their age matters)
+- Outward transparency (telling the audience which material was generated or altered; inward transparency is the record kept by the team)
+
+## Music Videos
+
+- Performance concept vs. narrative concept (built on the artist performing the song vs. telling a story beside it)

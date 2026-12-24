@@ -11,6 +11,7 @@
 - Structural paper edit and radio cut assembling dialogue spine first
 - Scene economy (entering late, exiting early, trimming dead air)
 - Screenings, notes-triage discipline, and cut-version branching
+- Cutting to performance (the cut follows the best acting, even when details do not match; one school of editing)
 
 ## Continuity, Cuts, and Montage Craft
 
@@ -30,6 +31,10 @@
 - Montage modes (metric, rhythmic, tonal, overtonal, intellectual)
 - Cutaways, insert bridges, and B-roll concealing dialogue splice edits
 - Audio pre-lap and sound bridges smoothing abrupt location transitions
+- Hard cut (a plain, instant change of shot; a jump cut also skips time within nearly the same view)
+- Reaction shot (someone responds; often stronger than the event itself)
+- Pillow shot (a quiet view of a place or object between scenes, without the characters; what it means is disputed)
+- Pan and zoom on stills / Ken Burns effect (moving slowly across a still picture; perspective does not change)
 
 ## Non-Linear Editing (NLE) Mechanics
 
@@ -55,3 +60,16 @@
 - Timeline interchange formats (EDL, AAF, XML, OpenTimelineIO / OTIO)
 - Reference-movie visual diffing, timecode burn-ins, and turnover specs
 - Locked reel conform checks against VFX pull lists and sound turnovers
+
+## Titles and Words on Screen
+
+- Title sequence vs. main-on-end (a designed passage with the title and main names that sets a mood vs. the same placed after the story)
+- Title card / intertitle (one full screen of words between shots)
+- Single card vs. credit roll (one name has the screen to itself vs. the whole list moves up after the film)
+- Lower third vs. super (a strip low in the picture that names a person or place vs. any text laid over moving pictures)
+- Kinetic typography (words whose movement and timing carry part of the meaning)
+- Hold time and recognition period (how long a text stays, counted from its words, plus extra seconds for noticing it; the second name comes from British advertising rules)
+- Style frame (one finished still that shows how a moving graphic will look)
+- Graphics package (the matching set of moving graphics for a show or channel)
+- Bug vs. ident (a small logo that stays in a corner vs. a short moving logo between programs)
+- Textless version (the picture without titles or burned-in words, so that other languages can add their own)

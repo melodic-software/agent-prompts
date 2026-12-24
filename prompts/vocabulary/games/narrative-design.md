@@ -3,7 +3,6 @@
 ## Interactive Narrative Structures
 
 - Linear narrative spine
-- Logline vs. pitch (one or two sentences with the hero, the trouble, and the stakes vs. a page or two that sells the main ideas, characters, and tone)
 - Branching narrative trees
 - Foldback / bottleneck (string-of-pearls) structure
 - Hub-and-spoke narrative progression

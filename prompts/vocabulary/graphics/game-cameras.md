@@ -67,13 +67,17 @@
 - Critically damped follow smoothing and rotation lag
 - Horizon leveling and automatic slope-pitch alignment
 - Wall-proximity nudge and corner-clipping prevention
+- Camera attractor / cue focus (a place that pulls the camera toward it when the player is near)
+- Shot quality score (a program's rating of how clearly a camera sees its target; whether the shot is good is still for a person to judge)
+- Minimum shot duration vs. activation delay (an automatic camera must stay this long vs. waits this long before it switches to a new one)
 
 ## Aspect Scaling, Multi-View, and Gameplay Framing
 
 - Hor+ vs. Vert- field-of-view aspect scaling
 - Ultrawide safe-framing and HUD anchor margins
-- Letterboxing, pillarboxing, and windowboxing aspect guards
 - Split-screen viewport layouts (horizontal, vertical, quad)
 - Dynamic merge-and-split co-op camera boundaries
 - Picture-in-picture (PiP) secondary render viewports
-- Rule-of-thirds and golden-ratio gameplay composition
+- Rule-of-thirds and golden-ratio gameplay composition (both are habits; that the golden ratio is specially beautiful is a popular claim, not proven)
+- Gate fit (the rule that fits a camera's film shape to a window of another shape)
+- View offset / off-center view (one part of a larger imagined picture is shown without turning or moving the camera)
