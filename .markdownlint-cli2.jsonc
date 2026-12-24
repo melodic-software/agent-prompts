@@ -3,7 +3,13 @@
   "ignores": ["tasks/*/verbatim.md"],
   "overrides": [
     {
-      "filter": ["starters/*.md", "!starters/README.md", "tasks/*/prompt.md"],
+      "filter": [
+        "starters/*.md",
+        "!starters/README.md",
+        "tasks/*/prompt.md",
+        "prompts/cards/*.md",
+        "!prompts/cards/README.md"
+      ],
       "config": {
         "MD041": false
       },

@@ -1,6 +1,6 @@
 # Agent Operating Prompts
 
-A portable prompt library for software engineering, research, architecture, review, and maintenance. Every file inside `prompts/` (`ROOT.md`, `README.md`, `references/`, `vocabulary/`, and `workflows/`) contains zero vendor, model, tool, repository, organization, operating-system, or personal literals.
+A portable prompt library for software engineering, research, architecture, review, and maintenance. Every file inside `prompts/` (`ROOT.md`, `README.md`, `cards/`, `references/`, `vocabulary/`, and `workflows/`) contains zero vendor, model, tool, repository, organization, operating-system, or personal literals.
 
 ## Quick Start
 
@@ -63,6 +63,10 @@ For system prompts or custom instructions, paste [ROOT.md](ROOT.md) as-is withou
 - [references/communication-and-handoff.md](references/communication-and-handoff.md) — Dual-audience schemas, completion summaries, copy-pasteable manual commands, ETA/closeout, and handoffs.
 - [references/prompt-maintenance.md](references/prompt-maintenance.md) — Context budgets, adherence prose rules, eval triage, and anti-bloat pruning.
 - [references/harness-design.md](references/harness-design.md) — Structure calibration, final-gate verification with bounded retries, general vs. narrow tool design, multi-agent calibration, resource/time signals, and unattended problem reporting.
+
+### Injectable Cards (`cards/`)
+
+- [cards/README.md](cards/README.md) — Single source of truth for short, composable lifecycle recency nudges (`0 Discover` through `5 Deliver`) and `Anytime` session controls (zero startup tokens).
 
 ### Domain Vocabularies (`vocabulary/`)
 

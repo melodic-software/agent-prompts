@@ -6,7 +6,7 @@ A vendor-agnostic operating prompt library for coding agents (`prompts/`), paire
 
 ### 0. Prompt Composer Web App (Hosted on GitHub Pages)
 
-Browse, filter, configure parameters, preview rendered or raw Markdown, manage local browser profiles and defaults, and copy prompts in one click across four top-level tabs (**`Prompts`**, **`Rules`**, **`Vocabulary`**, and **`Guides`**) at [melodic-software.github.io/agent-prompts](https://melodic-software.github.io/agent-prompts/) (built from `web/` with zero server state; custom profiles, local prompts, and custom vocabulary lists stay strictly in your browser). Downstream deployments may optionally expose a read-only opt-in organization profile (OFF by default) by setting repository Actions variables `OPT_IN_ORG_PROFILE_URL` (public `https://` raw Markdown URL) and optional `OPT_IN_ORG_PROFILE_NAME`.
+Browse, filter, configure parameters, preview rendered or raw Markdown, manage local browser profiles and defaults, and copy prompts in one click across five top-level tabs (**`Prompts`**, **`Cards`**, **`Rules`**, **`Vocabulary`**, and **`Guides`**) at [melodic-software.github.io/agent-prompts](https://melodic-software.github.io/agent-prompts/) (built from `web/` with zero server state; custom profiles, local prompts, and custom vocabulary lists stay strictly in your browser). Downstream deployments may optionally expose a read-only opt-in organization profile (OFF by default) by setting repository Actions variables `OPT_IN_ORG_PROFILE_URL` (public `https://` raw Markdown URL) and optional `OPT_IN_ORG_PROFILE_NAME`.
 
 ### 1. Copy-Paste Starters (Recommended)
 
@@ -58,6 +58,7 @@ agent-prompts/
 ├── prompts/                               # Agent-consumed library (100% vendor-, org-, user-, and host-free)
 │   ├── ROOT.md                            # Always-loaded root prompt
 │   ├── README.md                          # Fork-portable library guide
+│   ├── cards/                             # Short composable lifecycle recency nudges and session controls + README.md catalog
 │   ├── references/                        # On-demand lookup guides
 │   ├── vocabulary/                        # On-demand atomic domain vocabularies + README.md index, flows.md, and presets
 │   └── workflows/                         # On-demand step-by-step procedures
@@ -83,7 +84,7 @@ agent-prompts/
 
 ## Optional Harness Adapters
 
-Every file under `prompts/` (`ROOT.md`, `README.md`, `references/`, `vocabulary/`, and `workflows/`) is strictly vendor-, tool-, model-, organization-, user-, and host-agnostic. Optional single-harness bindings live outside `prompts/` under [adapters/](adapters/README.md) at precedence rank 3, using dynamic environment discovery plus canonical upstream documentation links with zero hardcoded command or tool lists, zero cross-vendor bleed, and zero weakening of core invariants.
+Every file under `prompts/` (`ROOT.md`, `README.md`, `cards/`, `references/`, `vocabulary/`, and `workflows/`) is strictly vendor-, tool-, model-, organization-, user-, and host-agnostic. Optional single-harness bindings live outside `prompts/` under [adapters/](adapters/README.md) at precedence rank 3, using dynamic environment discovery plus canonical upstream documentation links with zero hardcoded command or tool lists, zero cross-vendor bleed, and zero weakening of core invariants.
 
 ## Local Validation
 

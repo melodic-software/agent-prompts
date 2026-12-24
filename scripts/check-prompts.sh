@@ -9,9 +9,9 @@ readonly SCRIPT_DIR
 source "$(dirname -- "$(readlink -f -- "${BASH_SOURCE[0]}")")/lib/check-common.sh"
 
 readonly ROOT_MAX_LINES=150 ROOT_TARGET_LINES=120 SPOKE_MAX_LINES=500 TOC_REQUIRED_LINES=100 ADAPTER_TARGET_LINES=100 TOC_SCAN_LINES=40 TOC_MIN_LINKS=3
-readonly ROOT_MAX_BYTES=8000 SPOKE_MAX_BYTES=12000
+readonly ROOT_MAX_BYTES=8000 SPOKE_MAX_BYTES=12000 CARD_MAX_WORDS=95
 
-readonly DEFAULT_PROMPTS_DIR="prompts" ROOT_FILENAME="ROOT.md" CATALOG_FILENAME="README.md" VOCAB_DIRNAME="vocabulary" GUIDES_DIRNAME="guides"
+readonly DEFAULT_PROMPTS_DIR="prompts" ROOT_FILENAME="ROOT.md" CATALOG_FILENAME="README.md" VOCAB_DIRNAME="vocabulary" CARDS_DIRNAME="cards" GUIDES_DIRNAME="guides"
 readonly ADAPTERS_DIRNAME="adapters" ADAPTER_TEMPLATE_FILENAME="_template.md" STARTERS_DIRNAME="starters" SELF_CONTAINED_FILENAME="self-contained.md" STANDALONE_UNIVERSAL_FILENAME="standalone-universal.md"
 readonly TASKS_DIRNAME="tasks" TASK_HARNESSES_DIRNAME="harnesses" TASK_PROMPT_FILENAME="prompt.md" TASK_VERBATIM_FILENAME="verbatim.md"
 readonly PROMPTS_BASE_PLACEHOLDER='<PROMPTS_BASE_URL>'
@@ -41,6 +41,7 @@ readonly CURSOR_ICASE_RE='(\.cursor(/|rules)|\bcursorrules\b|\.mdc\b|\bcursor[[:
 
 declare -rA VALID_TASK_CATEGORIES=(['Code Quality']=1 ['Performance']=1 ['Testing']=1 ['UX & Copy']=1 ['Agent Ops']=1 ['Backlog']=1)
 declare -rA VALID_TASK_SLOTS=(['Task']=1 ['Overrides / Standalone']=1)
+declare -rA VALID_CARD_STAGES=(['0 Discover']=1 ['1 Prototype']=1 ['2 Design']=1 ['3 Implement']=1 ['4 Verify']=1 ['5 Deliver']=1 ['Anytime']=1)
 
 PROMPTS_DIR="$DEFAULT_PROMPTS_DIR"
 ADAPTERS_DIR="" STARTERS_DIR="" TASKS_DIR="" GUIDES_DIR="" ROOT_FILE="" repo_root=""
@@ -465,10 +466,55 @@ validate_core_hub_and_spoke() {
   for f in "${PROMPTS_MD[@]}"; do
     rel="${f#"$PROMPTS_DIR"/}"
     [[ "$rel" == */* ]] || continue
-    [[ "$rel" == "$VOCAB_DIRNAME/"* ]] && continue
+    [[ "$rel" == "$VOCAB_DIRNAME/"* || "$rel" == "$CARDS_DIRNAME/"* ]] && continue
     normalize_path_var "$f"
     if [[ -z "${root_targets[$REPLY]:-}" ]]; then fail_orphan "orphan spoke not linked directly from $ROOT_FILE: $f"; fi
     reject_cross_file_links "$f" "spoke-to-spoke link in"
+  done
+}
+
+validate_cards() {
+  local cards_dir="$PROMPTS_DIR/$CARDS_DIRNAME"
+  [[ -d "$cards_dir" ]] || return 0
+  local cards_readme="$cards_dir/$CATALOG_FILENAME" f rel line ln=0 col_stage target words
+  local -A card_catalog_targets=()
+  local card_row_re='^\|[[:space:]]*`([^`]+)`[[:space:]]*\|[[:space:]]*\[[^]]+\]\(([^)]+\.md)\)[[:space:]]*\|'
+  if [[ ! -f "$cards_readme" ]]; then
+    fail "missing cards catalog: $cards_readme"
+    return 0
+  fi
+  while IFS= read -r line || [[ -n "$line" ]]; do
+    ln=$((ln + 1))
+    [[ "$line" =~ $card_row_re ]] || continue
+    col_stage="${BASH_REMATCH[1]}"
+    target="${BASH_REMATCH[2]}"
+    if [[ -z "${VALID_CARD_STAGES[$col_stage]:-}" ]]; then
+      fail "invalid card stage '$col_stage' in $cards_readme:$ln"
+    fi
+    normalize_path_var "$cards_dir/$target"
+    if [[ -n "$REPLY" && -f "$REPLY" ]]; then card_catalog_targets[$REPLY]=1; fi
+  done <"$cards_readme"
+  for f in "${PROMPTS_MD[@]}"; do
+    rel="${f#"$PROMPTS_DIR"/}"
+    [[ "$rel" == "$CARDS_DIRNAME/"* ]] || continue
+    rel="${rel#"$CARDS_DIRNAME"/}"
+    [[ "$rel" == "$CATALOG_FILENAME" ]] && continue
+    if [[ "$rel" == */* || ! "$rel" =~ $SLUG_MD_RE ]]; then
+      fail "invalid card path (expected ${CARDS_DIRNAME}/<slug>.md): $f"
+      continue
+    fi
+    normalize_path_var "$f"
+    if [[ -z "${card_catalog_targets[$REPLY]:-}" ]]; then
+      fail_orphan "orphan card not cataloged in $cards_readme: $f"
+    fi
+    reject_cross_file_links "$f" "cross-file Markdown link in card"
+    words="$(wc -w <"$f")"
+    if ((words > CARD_MAX_WORDS)); then
+      fail "card exceeds ${CARD_MAX_WORDS}-word concise cap: $f ($words words)"
+    fi
+    if grep -Fq '—' "$f"; then
+      fail "em-dash not permitted in card payload: $f"
+    fi
   done
 }
 
@@ -920,6 +966,7 @@ main() {
   validate_no_nested_siblings
   validate_pointers
   validate_core_hub_and_spoke
+  validate_cards
   validate_adapters
   validate_starters
   validate_tasks
