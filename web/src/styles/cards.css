@@ -8,7 +8,8 @@
 }
 
 .cards-view.has-tray {
-  padding-bottom: 112px;
+  /* Clears the tallest tray: capped pill area, wrapped action row, tray padding. */
+  padding-bottom: 192px;
 }
 
 .cards-header {
@@ -248,6 +249,10 @@
   flex-wrap: wrap;
   align-items: center;
   gap: 8px;
+  max-height: 96px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 4px;
 }
 
 .cards-tray-count {
@@ -266,10 +271,6 @@
 @media (max-width: 640px) {
   .cards-view {
     padding: 16px 14px 48px;
-  }
-
-  .cards-view.has-tray {
-    padding-bottom: 176px;
   }
 
   .cards-stage-rail .chip-anytime {
