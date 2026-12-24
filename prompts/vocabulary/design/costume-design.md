@@ -12,12 +12,12 @@
 
 - Fitting (costume, wig, or makeup is tried on the performer before filming)
 - Camera test (costume, hair, or makeup is filmed early, to see what the camera does to it; a screen test tries out an actor)
-- Breaking down (a costume is made to look worn, dirty, or old; not the costume breakdown, which is a list)
+- Breaking down (a British name for making a costume look worn, dirty, or old; US crews say aging and distressing; not the costume breakdown, which is a list)
 
 ## Hair, Makeup, and Prosthetics
 
 - Wig lace (the fine net at a wig's edge that hides where the hair begins)
 - Life cast (a copy of a performer's face or body, used to shape pieces that fit; a 3D scan often replaces it)
 - Prosthetics vs. appliance (shaped pieces attached to the skin to change a face or body vs. one such piece, cast from a mold for a filming day)
-- Casualty effects (makeup that shows wounds, bruises, or illness)
+- Trauma makeup / casualty effects (makeup that shows wounds, bruises, or illness)
 - Makeup stages (the planned steps of one makeup, such as growing injuries)
