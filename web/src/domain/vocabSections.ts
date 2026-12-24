@@ -80,66 +80,49 @@ function appendBulletItem(
   });
 }
 
+type MutableSection = {
+  readonly id: string;
+  readonly title: string;
+  readonly items: VocabTermItem[];
+};
+
+function startVocabSection(
+  title: string,
+  seenIds: Map<string, number>,
+  sections: MutableSection[],
+): MutableSection | null {
+  if (title.toLowerCase() === "contents") return null;
+  const next: MutableSection = { id: nextUniqueSectionId(title, seenIds), title, items: [] };
+  sections.push(next);
+  return next;
+}
+
 export function parseVocabSections(content: string): VocabSection[] {
   const lines = content.replaceAll("\r\n", "\n").split("\n");
-  const sections: {
-    readonly id: string;
-    readonly title: string;
-    readonly items: VocabTermItem[];
-  }[] = [];
+  const sections: MutableSection[] = [];
   const seenIds = new Map<string, number>();
-  let current: {
-    readonly id: string;
-    readonly title: string;
-    readonly items: VocabTermItem[];
-  } | null = null;
+  let current: MutableSection | null = null;
   let skippingContents = false;
 
   for (const line of lines) {
     const trimmed = line.trim();
-    if (/^#\s+/.test(trimmed)) continue;
+    if (!trimmed || /^#\s+/.test(trimmed)) continue;
 
     const h2Match = /^##\s+(.+)$/.exec(trimmed);
     if (h2Match?.[1]) {
       const title = h2Match[1].trim();
       skippingContents = title.toLowerCase() === "contents";
-      if (skippingContents) {
-        current = null;
-        continue;
-      }
-      current = { id: nextUniqueSectionId(title, seenIds), title, items: [] };
-      sections.push(current);
+      current = startVocabSection(title, seenIds, sections);
       continue;
     }
 
     if (skippingContents) continue;
-    const bulletMatch = /^\s*[-*]\s+(.+)$/.exec(line);
-    if (!bulletMatch?.[1]) continue;
-    if (!current) {
-      current = { id: nextUniqueSectionId("Terms", seenIds), title: "Terms", items: [] };
-      sections.push(current);
-    }
+    const bulletMatch = /^[-*]\s+(.+)$/.exec(line);
+    if (!bulletMatch?.[1] || !current) return [];
     appendBulletItem(current, bulletMatch[1]);
   }
 
   return sections.filter((section) => section.items.length > 0);
-}
-
-/** True when section cards would drop or flatten part of the body, such as prose or tables. */
-export function hasUncardableContent(content: string): boolean {
-  let skippingContents = false;
-
-  for (const line of content.replaceAll("\r\n", "\n").split("\n")) {
-    if (!line.trim()) continue;
-    const h2Match = /^##\s+(.+)$/.exec(line);
-    if (h2Match?.[1]) {
-      skippingContents = h2Match[1].trim().toLowerCase() === "contents";
-      continue;
-    }
-    if (skippingContents) continue;
-    if (!/^(?:#|[-*])\s+/.test(line)) return true;
-  }
-  return false;
 }
 
 export function sortVocabSections(
@@ -194,9 +177,9 @@ function describeTrackerMode(mode: OrchestrateTrackerMode): string {
 
 function describeExecutionMode(mode: OrchestrateExecutionMode): string {
   if (mode === "audit-and-plan") {
-    return "- Execution: Stop after Phase 1 (parallel read-only audit + deduplicated, impact-ranked durable backlog) for human sign-off before editing code.";
+    return "- Execution: Complete Phases 1–2 (read-only audit + synthesis, zero repository edits) and publish the Phase 3 durable backlog, then stop for human sign-off before editing code.";
   }
-  return "- Execution: Run Phase 2 in waves—dispatch isolated workers (1 per file-disjoint work unit), require independent verification before checking off any item, merge cleanly, and repeat until the backlog reaches zero.";
+  return "- Execution: Complete Phases 1–2 with zero repository edits, publish the Phase 3 backlog, then execute Phase 3 in waves—dispatch isolated workers (1 per file-disjoint work unit), require independent verification before checking off any item, merge cleanly, and repeat until the backlog reaches zero.";
 }
 
 function describeDesignPosture(posture: OrchestrateDesignPosture): string {
@@ -240,15 +223,21 @@ export function buildOrchestrateBacklogPrompt(options: {
   const protocolLines = [
     "## Orchestration Protocol (Harness-Agnostic)",
     "1. **Use native runtime parallelism:** Fan out using the active harness's native delegation (subagents, swarms, dynamic workflows, or sequential fresh sessions when single-threaded).",
-    "2. **Phase 1 — Read-Only Specialist Fan-Out:** Assign 1 read-only specialist per vocabulary slice (or per H2 section on large slices). Return structured findings (`term`, `location`, `severity`, `fix`) rather than raw logs.",
-    "3. **Synthesize into Disjoint Work Units:** Deduplicate overlapping findings across slices and group fixes by file-disjoint vertical tracks (never 1 worker or 1 issue per bullet term).",
+    "2. **Phase 1 — Read-Only Specialist Fan-Out (zero edits):** Assign 1 read-only specialist per vocabulary slice (or per H2 section on large slices). Return structured findings (`term`, `location`, `severity`, `fix`) rather than raw logs.",
+    "3. **Phase 2 — Synthesize into Disjoint Work Units (zero edits):** Deduplicate overlapping findings across slices and group fixes by file-disjoint vertical tracks (never 1 worker or 1 issue per bullet term).",
+    "4. **Phase 3 — Durable Backlog & Execution:**",
     describeTrackerMode(trackerMode),
     describeExecutionMode(executionMode),
     describeDesignPosture(posture),
   ];
+  if (selectedMarkdown) {
+    protocolLines.push(
+      "- Selected scope constraint: Audit and remediate ONLY the sections and terms listed under `## Selected Section & Term Scope` below; treat any listed slice URLs strictly as reference context.",
+    );
+  }
 
   const blocks = [headerLines.join("\n"), protocolLines.join("\n")];
-  if (localDocs.length > 0) {
+  if (localDocs.length > 0 && !selectedMarkdown) {
     blocks.push(buildVocabLocalFallbackSection(localDocs));
   }
   if (selectedMarkdown) {

@@ -90,8 +90,8 @@ function pushParam(
   if (value && !excluded.includes(value)) parts.push(`${key}=${encodeURIComponent(value)}`);
 }
 
-const isValidFlowStage = (stage: number | null | undefined): stage is number =>
-  typeof stage === "number" && Number.isInteger(stage) && stage >= 0 && stage <= 5;
+export const normalizeFlowStage = (stage: number | null | undefined): number | null =>
+  typeof stage === "number" && Number.isInteger(stage) && stage >= 0 && stage <= 5 ? stage : null;
 
 function formatRouteQuery(params: {
   readonly q?: string;
@@ -110,7 +110,8 @@ function formatRouteQuery(params: {
   pushParam(parts, "domain", params.domain, ["all", "local"]);
   pushParam(parts, "family", params.family, ["all", "local"]);
   if (params.universal) parts.push("universal=1");
-  if (isValidFlowStage(params.stage)) parts.push(`stage=${params.stage}`);
+  const normalizedStage = normalizeFlowStage(params.stage);
+  if (normalizedStage !== null) parts.push(`stage=${normalizedStage}`);
   const preset = params.preset?.trim() ?? "";
   if (!preset.startsWith("custom-")) pushParam(parts, "preset", preset);
   pushParam(parts, "section", params.section);
@@ -170,9 +171,7 @@ const parseBoolFlag = (raw: string | null): boolean =>
 
 function parseStageParam(raw: string | null): number | null {
   const v = raw?.trim() ?? "";
-  if (!/^\d+$/.test(v)) return null;
-  const n = Number(v);
-  return n >= 0 && n <= 5 ? n : null;
+  return /^\d+$/.test(v) ? normalizeFlowStage(Number(v)) : null;
 }
 
 function parsePromptRoute(
@@ -343,7 +342,7 @@ export function serializeRoute(route: AppRoute): string {
       return `${encoded ? `#/rules/${encoded}` : "#/rules"}${formatRouteQuery({ section: route.section })}`;
     }
     case "vocab-flows": {
-      const stage = route.flowId !== null && isValidFlowStage(route.stage) ? route.stage : null;
+      const stage = route.flowId === null ? null : normalizeFlowStage(route.stage);
       return `#/vocabulary/flows${optSegment(route.flowId)}${formatRouteQuery({ stage, sel: route.sel })}`;
     }
     case "vocab-domains":

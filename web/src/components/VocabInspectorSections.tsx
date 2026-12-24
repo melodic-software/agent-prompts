@@ -11,6 +11,7 @@ import {
 } from "../domain/vocabSections.ts";
 import { toggleInSet, useCopiedKey } from "../state/uiHooks.ts";
 import { Icon } from "./Icons.tsx";
+import { InlineCodeText } from "./MarkdownContent.tsx";
 import { SegmentedControl } from "./SegmentedControl.tsx";
 
 type VocabDisplayMode = "full" | "terms";
@@ -137,7 +138,7 @@ function TermItemsList(props: {
               title={item.gloss ? item.raw : undefined}
               onClick={() => onToggleItem(item.id)}
             >
-              {item.lead}
+              <InlineCodeText text={item.lead} />
             </button>
           );
         })}
@@ -154,8 +155,14 @@ function TermItemsList(props: {
             <label>
               <input type="checkbox" checked={checked} onChange={() => onToggleItem(item.id)} />
               <span>
-                <span className="vocab-term-lead">{item.lead}</span>
-                {item.gloss ? <span className="vocab-term-gloss">{item.gloss}</span> : null}
+                <span className="vocab-term-lead">
+                  <InlineCodeText text={item.lead} />
+                </span>
+                {item.gloss ? (
+                  <span className="vocab-term-gloss">
+                    <InlineCodeText text={item.gloss} />
+                  </span>
+                ) : null}
               </span>
             </label>
           </li>

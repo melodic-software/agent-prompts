@@ -271,7 +271,11 @@ describe("rendered views", () => {
     const vocabBySlug = new Map(manifest.vocabularies.map((v) => [v.slug, v]));
 
     const inspectorHtml = await render("VocabInspector", {
-      doc: { ...doc, content: "# Top heading\n\n# Nested heading\n\n## Core Concepts\n\n- Term" },
+      doc: {
+        ...doc,
+        content:
+          "# Top heading\n\n# Nested heading\n\n## Core Concepts\n\n- `Cache-Control` (uses `:focus-visible`)",
+      },
       domain,
       allVocabs: [doc],
       vocabBySlug,
@@ -307,6 +311,8 @@ describe("rendered views", () => {
     );
     assert.match(inspectorHtml, /class="vocab-section-card"/);
     assert.match(inspectorHtml, /<h3><label[^>]*>Core Concepts<\/label><\/h3>/);
+    assert.match(inspectorHtml, /<code class="inline-code">Cache-Control<\/code>/);
+    assert.match(inspectorHtml, /<code class="inline-code">:focus-visible<\/code>/);
     assert.doesNotMatch(inspectorHtml, /<h1[\s>]/);
 
     const proseInspectorHtml = await render("VocabInspector", {
@@ -528,7 +534,7 @@ describe("rendered views", () => {
     assert.equal(noSectionHtml, "");
   });
 
-  test("VocabGuidedFlowsView renders 9-card landing when null and focused stage detail when active", async () => {
+  test("VocabGuidedFlowsView renders archetype landing when null and focused stage detail when active", async () => {
     const vocabBySlug = new Map(manifest.vocabularies.map((v) => [v.slug, v]));
     const baseProps = {
       flows: manifest.vocabFlows,
@@ -556,7 +562,7 @@ describe("rendered views", () => {
     });
     assert.match(landingHtml, /class="flow-landing-grid"/);
     const landingCards = landingHtml.match(/class="flow-landing-card"/g) ?? [];
-    assert.equal(landingCards.length, 9);
+    assert.equal(landingCards.length, manifest.vocabFlows.length);
     assert.ok(!landingHtml.includes("flow-stepper"));
 
     const detailHtml = await render("VocabGuidedFlowsView", {

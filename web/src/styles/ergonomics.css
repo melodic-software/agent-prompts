@@ -28,7 +28,7 @@ html {
   contain: layout style;
 }
 
-:is(.catalog-card, .domain-card, .vocab-card, .vocab-compact-row, .pkg-card, .flow-stage-card) {
+:is(.catalog-card, .domain-card, .vocab-card, .vocab-compact-row, .pkg-card, .flow-landing-card) {
   content-visibility: auto;
   contain-intrinsic-size: auto 180px;
 }
@@ -141,16 +141,12 @@ label:has(> input.sr-only:focus-visible) {
   :is(.toast-undo, .toast-dismiss):hover {
     background: var(--surface-hover);
   }
-
-  .flow-slug-chip:hover {
-    border-color: var(--dom-ink, var(--border-strong));
-  }
 }
 
 @media (pointer: coarse) {
   :is(.pin-btn, .segmented button, .chip, .btn-sm, .btn-icon, .pkg-delete-btn),
   :is(.toast-dismiss, .toast-undo, .profile-trigger, .preset-chip, .crumb-btn, .rel-link),
-  :is(.pkg-chip, .suggest-chip, .flow-mod-pill, .flow-slug-chip, .related-toggle) {
+  :is(.pkg-chip, .suggest-chip, .flow-mod-pill, .related-toggle) {
     min-height: 44px;
     min-width: 44px;
   }
@@ -196,7 +192,7 @@ label:has(> input.sr-only:focus-visible) {
   }
 
   :is(.btn-secondary, .input, .select, .textarea, .catalog-card, .domain-card, .vocab-card, .toast),
-  :is(.vocab-compact-row, .pkg-card, .flow-stage-card, .flow-arch-btn, .aside-panel),
+  :is(.vocab-compact-row, .pkg-card, .flow-landing-card, .flow-stage-focus, .aside-panel),
   :is(.popover-panel, .vocab-picker-popover) {
     border: 1px solid var(--border-strong);
   }
@@ -214,10 +210,10 @@ label:has(> input.sr-only:focus-visible) {
   }
 
   :is(.btn, .btn-icon, .profile-trigger, .segmented, .segmented button, .chip, .tag),
-  :is(.dom-pill, .scope-pill, .flow-mod-pill, .flow-slug-chip, .pkg-chip, .suggest-chip, dialog),
+  :is(.dom-pill, .scope-pill, .flow-mod-pill, .pkg-chip, .suggest-chip, dialog),
   :is(.preset-chip, .vocab-chip, .tray-chip, .vocab-term-chip, .dom-badge, .scope-badge, .toast),
   :is(.switch-btn, .catalog-card, .domain-card, .vocab-card, .vocab-compact-row, .pkg-card),
-  :is(.flow-stage-card, .flow-arch-btn, .aside-panel, .popover-panel, .vocab-picker-popover),
+  :is(.aside-panel, .popover-panel, .vocab-picker-popover),
   :is(.vocab-tray, .toast-undo, .toast-dismiss, .inline-status-row, .retry-banner, .brand-dot),
   :is(.dialog-confirm-bar, .status-dot, .dom-dot) {
     border: 1px solid CanvasText;

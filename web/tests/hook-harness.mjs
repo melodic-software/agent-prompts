@@ -86,3 +86,53 @@ export function setupHookHarness(loadHooks) {
 
   return { fakes, renderHook };
 }
+
+export function installRoutingFakes(fakes, t, initialHash = "") {
+  fakes.localStorage.setItem("agent_prompts_state_v1", "");
+  const calls = [];
+  const scrolled = [];
+  const location = {
+    origin: "https://example.test",
+    pathname: "/agent-prompts/",
+    hash: initialHash,
+  };
+  const history = {
+    pushState(_state, _title, url) {
+      calls.push({ type: "push", url: String(url) });
+      location.hash = String(url);
+    },
+    replaceState(_state, _title, url) {
+      calls.push({ type: "replace", url: String(url) });
+      location.hash = String(url);
+    },
+  };
+  const prevScrollTo = fakes.window.scrollTo;
+  const prevGetElementById = fakes.document.getElementById;
+  const prevQuerySelector = fakes.document.querySelector;
+  fakes.window.location = location;
+  fakes.window.history = history;
+  fakes.window.scrollTo = (opts) => scrolled.push({ target: "window", opts });
+  fakes.document.getElementById = (id) => ({
+    id,
+    scrollIntoView(opts) {
+      scrolled.push({ target: `#${id}`, opts });
+    },
+  });
+  fakes.document.querySelector = (selector) => ({
+    selector,
+    scrollIntoView(opts) {
+      scrolled.push({ target: selector, opts });
+    },
+  });
+  t.after(() => {
+    delete fakes.window.location;
+    delete fakes.window.history;
+    if (prevScrollTo === undefined) delete fakes.window.scrollTo;
+    else fakes.window.scrollTo = prevScrollTo;
+    if (prevGetElementById === undefined) delete fakes.document.getElementById;
+    else fakes.document.getElementById = prevGetElementById;
+    if (prevQuerySelector === undefined) delete fakes.document.querySelector;
+    else fakes.document.querySelector = prevQuerySelector;
+  });
+  return { location, calls, scrolled };
+}

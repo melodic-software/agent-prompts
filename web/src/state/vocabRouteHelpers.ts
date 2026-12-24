@@ -1,7 +1,9 @@
-import { isLocalSlug, type VocabRoute } from "../domain/routing.ts";
+import { isLocalSlug, normalizeFlowStage, type VocabRoute } from "../domain/routing.ts";
 import type { VocabDoc, VocabPreset, VocabViewMode } from "../domain/types.ts";
 import { migrateVocabSlugs, resolveVocabSlugs } from "../domain/vocabulary.ts";
 import { makeLocalId } from "./backup.ts";
+
+export { normalizeFlowStage };
 
 export interface ListFilterReset {
   readonly q?: string | undefined;
@@ -20,9 +22,6 @@ export function retainValidPresets(
     .map((p) => ({ ...p, slugs: migrateVocabSlugs(p.slugs, valid) }))
     .filter((p) => p.slugs.length > 0);
 }
-
-export const normalizeFlowStage = (stage: number | null | undefined): number | null =>
-  typeof stage === "number" && Number.isInteger(stage) && stage >= 0 && stage <= 5 ? stage : null;
 
 export const mergeRouteSelection = (
   prev: readonly string[],

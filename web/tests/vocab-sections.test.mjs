@@ -5,7 +5,6 @@ import { filterAndSortVocabDocs } from "../src/domain/vocabGraph.ts";
 import {
   buildOrchestrateBacklogPrompt,
   buildSelectedTermsMarkdown,
-  hasUncardableContent,
   parseVocabSections,
   sortVocabSections,
   splitTermGloss,
@@ -177,30 +176,22 @@ describe("parseVocabSections and sortVocabSections", () => {
       assert.equal(count, doc.termCount, `Mismatch for ${doc.slug}`);
     }
   });
-});
 
-describe("hasUncardableContent", () => {
-  const cardable = "# Title\r\n\r\n## Contents\r\n\r\n1. [A](#a)\r\n\r\n## A\r\n\r\n- One\r\n* Two";
-
-  test("accepts headings, top-level bullets and a Contents block", () => {
-    assert.equal(hasUncardableContent(cardable), false);
-    for (const doc of manifest.vocabularies) {
-      assert.equal(hasUncardableContent(doc.content), false, `Uncardable: ${doc.slug}`);
-    }
-  });
-
-  test("flags body content that section cards would drop or flatten", () => {
+  test("returns empty array when markdown has mixed prose, extra structures, nested bullets, or no H2 sections", () => {
+    const base = "# Title\r\n\r\n## Contents\r\n\r\n1. [A](#a)\r\n\r\n## A\r\n\r\n- One\r\n* Two";
+    assert.equal(parseVocabSections(base).length, 1);
+    assert.deepEqual(parseVocabSections("# Flat List\n\n- Orphan bullet"), []);
     const extras = [
       "Explanatory paragraph.",
       "| a | b |\n| - | - |",
-      "```\n- fenced\n```",
+      "```ts\nconst x = 1;\n```",
       "  continuation line",
       "  - nested bullet",
       "1. numbered",
       "### Subheading",
     ];
     for (const extra of extras) {
-      assert.equal(hasUncardableContent(`${cardable}\n${extra}`), true, extra);
+      assert.deepEqual(parseVocabSections(`${base}\n${extra}`), [], extra);
     }
   });
 });
@@ -292,14 +283,13 @@ describe("buildOrchestrateBacklogPrompt", () => {
     content: "# Brand Glossary\n\n## Voice\n\n- Crisp cadence (short clauses)",
   });
 
-  test("emits task prompt URL, repo slice URLs, embedded local docs, and selected markdown", () => {
+  test("emits task prompt URL, repo slice URLs, and embedded local docs when no subset is selected", () => {
     const prompt = buildOrchestrateBacklogPrompt({
       docs: [typography, layout, localDoc],
       rawBase,
       trackerMode: "issue-tracker",
       executionMode: "audit-and-plan",
       posture: "align-brownfield",
-      selectedMarkdown: "# Typography\n\n## Anatomy\n\n- Ink traps (corner notches)",
     });
 
     assert.match(
@@ -317,11 +307,30 @@ describe("buildOrchestrateBacklogPrompt", () => {
     assert.doesNotMatch(prompt, /local-brand\.md/);
     assert.match(prompt, /## Domain Vocabulary \(Local\)/);
     assert.match(prompt, /### Brand Glossary/);
-    assert.match(prompt, /## Selected Section & Term Scope/);
-    assert.match(prompt, /- Ink traps \(corner notches\)/);
+    assert.doesNotMatch(prompt, /## Selected Section & Term Scope/);
+    assert.match(prompt, /Phase 1 — Read-Only Specialist Fan-Out \(zero edits\)/);
+    assert.match(prompt, /Phase 2 — Synthesize into Disjoint Work Units \(zero edits\)/);
+    assert.match(prompt, /Phase 3 durable backlog/);
     assert.match(prompt, /TRACKER_MODE: `issue-tracker`/);
     assert.match(prompt, /EXECUTION_MODE: `audit-and-plan`/);
     assert.match(prompt, /DESIGN_SYSTEM_POSTURE: `align-brownfield`/);
+  });
+
+  test("omits full local fallback and enforces strict scope constraint when selectedMarkdown is provided", () => {
+    const prompt = buildOrchestrateBacklogPrompt({
+      docs: [typography, localDoc],
+      rawBase,
+      trackerMode: "chat-checklist",
+      executionMode: "audit-and-plan",
+      posture: "align-brownfield",
+      selectedMarkdown: "# Typography\n\n## Anatomy\n\n- Ink traps (corner notches)",
+    });
+
+    assert.doesNotMatch(prompt, /## Domain Vocabulary \(Local\)/);
+    assert.doesNotMatch(prompt, /### Brand Glossary/);
+    assert.match(prompt, /## Selected Section & Term Scope/);
+    assert.match(prompt, /- Ink traps \(corner notches\)/);
+    assert.match(prompt, /Audit and remediate ONLY the sections and terms listed under/);
   });
 
   test("supports every tracker, execution, and posture mode", () => {
@@ -355,7 +364,7 @@ describe("buildOrchestrateBacklogPrompt", () => {
       posture: "challenge-greenfield",
     });
     assert.match(jsonPrompt, /backlog\.json/);
-    assert.match(jsonPrompt, /Phase 2 in waves/i);
+    assert.match(jsonPrompt, /execute Phase 3 in waves/i);
     assert.match(jsonPrompt, /greenfield/i);
   });
 });

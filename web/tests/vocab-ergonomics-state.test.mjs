@@ -1,76 +1,19 @@
 import assert from "node:assert/strict";
-import fs from "node:fs";
 import { registerHooks } from "node:module";
-import path from "node:path";
-import { after, afterEach, before, describe, test } from "node:test";
-import { fileURLToPath } from "node:url";
+import { after, describe, test } from "node:test";
 
-import { createElement, act as reactAct } from "react";
-
-async function act(callback) {
-  return reactAct(async () => callback());
-}
-
-const testDir = path.dirname(fileURLToPath(import.meta.url));
-const manifest = JSON.parse(
-  fs.readFileSync(path.resolve(testDir, "../src/generated/manifest.json"), "utf8"),
-);
-
-class FakeElement extends EventTarget {
-  nodeType = 1;
-  nodeName = "DIV";
-  tagName = "DIV";
-  namespaceURI = "http://www.w3.org/1999/xhtml";
-  dataset = {};
-  classList = { add() {}, remove() {} };
-
-  constructor(ownerDocument) {
-    super();
-    this.ownerDocument = ownerDocument;
-  }
-}
-
-function Probe({ useHook, result }) {
-  result.current = useHook();
-  return null;
-}
-
-function createFakes() {
-  const store = new Map();
-  const document = new FakeElement(null);
-  document.nodeType = 9;
-  document.nodeName = "#document";
-  document.documentElement = new FakeElement(document);
-  const window = new EventTarget();
-  window.document = document;
-  window.HTMLIFrameElement = class {};
-  window.setTimeout = (...args) => setTimeout(...args);
-  window.clearTimeout = (id) => clearTimeout(id);
-  return {
-    document,
-    window,
-    localStorage: {
-      getItem: (key) => store.get(key) ?? null,
-      setItem: (key, value) => store.set(key, value),
-    },
-    requestAnimationFrame: (callback) => callback(),
-    IS_REACT_ACT_ENVIRONMENT: true,
-  };
-}
+import {
+  act,
+  installRoutingFakes as installHarnessRoutingFakes,
+  setupHookHarness,
+} from "./hook-harness.mjs";
+import { manifest } from "./support.mjs";
 
 describe("vocab ergonomics state and routing", () => {
-  const originals = {};
-  const fakes = createFakes();
-  const roots = [];
   let viteEnvHook;
-  let createRoot;
   let useAppState;
 
-  before(async () => {
-    for (const [name, value] of Object.entries(fakes)) {
-      originals[name] = Object.getOwnPropertyDescriptor(globalThis, name);
-      Object.defineProperty(globalThis, name, { configurable: true, value });
-    }
+  const { fakes, renderHook } = setupHookHarness(async () => {
     viteEnvHook = registerHooks({
       load(url, context, nextLoad) {
         const loaded = nextLoad(url, context);
@@ -79,62 +22,13 @@ describe("vocab ergonomics state and routing", () => {
         return { ...loaded, source };
       },
     });
-    ({ createRoot } = await import("react-dom/client"));
     ({ useAppState } = await import("../src/state/useAppState.ts"));
   });
 
-  afterEach(() =>
-    act(() => {
-      for (const root of roots.splice(0)) root.unmount();
-    }),
-  );
+  after(() => viteEnvHook.deregister());
 
-  after(() => {
-    viteEnvHook.deregister();
-    for (const [name, descriptor] of Object.entries(originals)) {
-      if (descriptor) Object.defineProperty(globalThis, name, descriptor);
-      else delete globalThis[name];
-    }
-  });
-
-  async function renderHook(useHook) {
-    const result = {};
-    const root = createRoot(new FakeElement(fakes.document));
-    roots.push(root);
-    await act(() => root.render(createElement(Probe, { useHook, result })));
-    return result;
-  }
-
-  function installRoutingFakes(t, initialHash = "") {
-    fakes.localStorage.setItem("agent_prompts_state_v1", "");
-    const calls = [];
-    const location = {
-      origin: "https://example.test",
-      pathname: "/agent-prompts/",
-      hash: initialHash,
-    };
-    const history = {
-      pushState(_state, _title, url) {
-        calls.push({ type: "push", url: String(url) });
-        location.hash = String(url);
-      },
-      replaceState(_state, _title, url) {
-        calls.push({ type: "replace", url: String(url) });
-        location.hash = String(url);
-      },
-    };
-    const prevScrollTo = fakes.window.scrollTo;
-    fakes.window.location = location;
-    fakes.window.history = history;
-    fakes.window.scrollTo = () => {};
-    t.after(() => {
-      delete fakes.window.location;
-      delete fakes.window.history;
-      if (prevScrollTo === undefined) delete fakes.window.scrollTo;
-      else fakes.window.scrollTo = prevScrollTo;
-    });
-    return { location, calls };
-  }
+  const installRoutingFakes = (t, initialHash = "") =>
+    installHarnessRoutingFakes(fakes, t, initialHash);
 
   test("hydrates family and universal list filters, uses replaceState, resets page, and keeps scope backward compatibility", async (t) => {
     const env = installRoutingFakes(t, "#/vocabulary/lists?family=product-experience&universal=1");
