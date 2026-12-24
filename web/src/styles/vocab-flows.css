@@ -13,7 +13,7 @@
 
 .flow-arch-btn {
   background: var(--surface);
-  border: 1px solid var(--border-card);
+  border: var(--hairline) solid var(--border-card);
   border-radius: var(--radius-md);
   padding: 12px 14px;
   text-align: left;
@@ -29,9 +29,11 @@
     box-shadow 120ms ease;
 }
 
-.flow-arch-btn:hover {
-  background: var(--surface-hover);
-  border-color: var(--border-strong);
+@media (hover: hover) {
+  .flow-arch-btn:hover {
+    background: var(--surface-hover);
+    border-color: var(--border-strong);
+  }
 }
 
 .flow-arch-btn[aria-pressed="true"] {
@@ -125,10 +127,12 @@
   cursor: pointer;
 }
 
-.flow-mod-pill:hover {
-  background: var(--surface-hover);
-  color: var(--ink);
-  border-color: var(--border-strong);
+@media (hover: hover) {
+  .flow-mod-pill:hover {
+    background: var(--surface-hover);
+    color: var(--ink);
+    border-color: var(--border-strong);
+  }
 }
 
 .flow-mod-pill[aria-pressed="true"] {
@@ -152,7 +156,7 @@
 
 .flow-stage-card {
   background: var(--surface);
-  border: 1px solid var(--border-card);
+  border: var(--hairline) solid var(--border-card);
   border-radius: var(--radius-md);
   padding: 16px;
   display: flex;
@@ -369,7 +373,7 @@
 
 .pager-ellipsis {
   padding: 0 6px;
-  color: var(--ink-faint);
+  color: var(--ink-muted);
   font-family: var(--mono);
   font-size: 0.82rem;
 }
@@ -403,12 +407,5 @@
   .vocab-context-select {
     width: 100%;
     min-width: 0;
-  }
-}
-
-@media (pointer: coarse) {
-  .flow-mod-pill,
-  .flow-slug-chip {
-    min-height: 40px;
   }
 }

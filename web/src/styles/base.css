@@ -310,12 +310,6 @@ button:disabled {
   transform: scale(0.97);
 }
 
-@media (prefers-reduced-motion: reduce) {
-  .btn:active:not(:disabled) {
-    transform: none;
-  }
-}
-
 .btn-primary {
   background: var(--accent);
   color: var(--accent-ink);

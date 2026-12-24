@@ -4,6 +4,7 @@ import type { Profile, VocabDoc } from "../domain/types.ts";
 import { filterVocabDocs, resolveVocabDocs } from "../domain/vocabulary.ts";
 import type { RemoteOverridesStatus } from "../state/useProfilesState.ts";
 import { Icon } from "./Icons.tsx";
+import { SearchEmptyState } from "./SearchEmptyState.tsx";
 
 export function ProfileDialogBanners(props: {
   readonly confirmingClose: boolean;
@@ -187,8 +188,6 @@ function ProfileVocabPicker({
   readonly onQueryChange: (value: string) => void;
   readonly onToggleSlug: (slug: string) => void;
 }) {
-  const trimmedQuery = query.trim();
-
   return (
     <div className="profile-vocab-box">
       <input
@@ -213,27 +212,13 @@ function ProfileVocabPicker({
             </label>
           ))
         ) : (
-          <div
-            className="empty-state"
-            role="status"
-            aria-live="polite"
+          <SearchEmptyState
+            noun="vocabularies"
+            query={query}
+            clearLabel="Clear filter"
             style={{ padding: "12px 8px" }}
-          >
-            <span>
-              {trimmedQuery
-                ? `No vocabularies match "${trimmedQuery}".`
-                : "No vocabularies available."}
-            </span>
-            {trimmedQuery ? (
-              <button
-                type="button"
-                className="btn btn-secondary btn-sm"
-                onClick={() => onQueryChange("")}
-              >
-                Clear filter
-              </button>
-            ) : null}
-          </div>
+            onClear={() => onQueryChange("")}
+          />
         )}
       </div>
     </div>

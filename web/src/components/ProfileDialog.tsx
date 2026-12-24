@@ -8,8 +8,6 @@ import { Icon } from "./Icons.tsx";
 import { ProfileDefaultsFields } from "./ProfileFormFields.tsx";
 import { ProfileDialogBanners, ProfileSidebar } from "./ProfileVocabField.tsx";
 
-const NOOP = () => {};
-
 interface ProfileDialogProps {
   readonly open: boolean;
   readonly profiles: readonly Profile[];
@@ -72,8 +70,8 @@ export function ProfileDialog(props: ProfileDialogProps) {
 
   const { dialogRef, confirmingClose, requestClose, confirmDiscard, cancelDiscard } =
     useModalDialog({
-      open: Boolean(open),
-      onClose: onClose ?? NOOP,
+      open,
+      onClose,
       isDirty,
       ...(triggerRef ? { triggerRef } : {}),
     });

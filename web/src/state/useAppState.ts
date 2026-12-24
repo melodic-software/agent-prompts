@@ -68,6 +68,7 @@ export function useAppState(manifest: Manifest) {
   const [showDeprecated, setShowDeprecated] = useState(false);
   const [page, setPage] = useState(1);
   const [pinned, setPinned] = useState<Set<string>>(() => new Set(initial.pinned));
+  const pinnedSlugs = useMemo(() => Array.from(pinned), [pinned]);
   const [sessionOverrides, setSessionOverrides] = useState(EMPTY_SESSION_OVERRIDES);
   const [paramValues, setParamValues] = useState<ParamValuesMap>({});
   const [localPrompts, setLocalPrompts] = useState<readonly PromptItem[]>(initial.localPrompts);
@@ -138,7 +139,7 @@ export function useAppState(manifest: Manifest) {
   usePersistAppState(
     {
       selectedSlug,
-      pinned: Array.from(pinned),
+      pinned: pinnedSlugs,
       universalProfile: profiles.universalProfile,
       customProfiles: profiles.customProfiles,
       orgOptInEnabled: profiles.orgOptInEnabled,
@@ -308,7 +309,7 @@ export function useAppState(manifest: Manifest) {
       localPrompts,
       localVocabs: vocab.localVocabs,
       customVocabPresets: vocab.customVocabPresets,
-      pinned: Array.from(pinned),
+      pinned: pinnedSlugs,
     });
     showToast("Exported local backup JSON");
   }

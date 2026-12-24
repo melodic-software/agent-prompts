@@ -6,7 +6,7 @@
 
 .vocab-card {
   background: var(--surface);
-  border: 1px solid var(--border-card);
+  border: var(--hairline) solid var(--border-card);
   border-top: 3px solid var(--dom-ink, var(--accent));
   border-radius: var(--radius-md);
   padding: 15px;
@@ -17,10 +17,12 @@
   min-width: 0;
 }
 
-.vocab-card:hover {
-  border-color: var(--border-strong);
-  border-top-color: var(--dom-ink, var(--accent));
-  box-shadow: var(--shadow-md);
+@media (hover: hover) {
+  .vocab-card:hover {
+    border-color: var(--border-strong);
+    border-top-color: var(--dom-ink, var(--accent));
+    box-shadow: var(--shadow-md);
+  }
 }
 
 .vocab-card.selected {
@@ -48,9 +50,11 @@
   line-height: 1.3;
 }
 
-.vocab-title-btn:hover {
-  color: var(--accent);
-  text-decoration: underline;
+@media (hover: hover) {
+  .vocab-title-btn:hover {
+    color: var(--accent);
+    text-decoration: underline;
+  }
 }
 
 .vocab-select-toggle {
@@ -70,9 +74,11 @@
   white-space: nowrap;
 }
 
-.vocab-select-toggle:hover {
-  border-color: var(--accent);
-  color: var(--accent);
+@media (hover: hover) {
+  .vocab-select-toggle:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+  }
 }
 
 .vocab-select-toggle.selected {
@@ -137,7 +143,7 @@
 .vocab-term-more {
   font-size: 0.73rem;
   padding: 2px 6px;
-  color: var(--ink-faint);
+  color: var(--ink-muted);
   font-family: var(--mono);
 }
 
@@ -147,7 +153,7 @@
   gap: 5px;
   align-items: center;
   font-size: 0.74rem;
-  color: var(--ink-faint);
+  color: var(--ink-muted);
 }
 
 .rel-link {
@@ -160,8 +166,10 @@
   font-weight: 600;
 }
 
-.rel-link:hover {
-  background: var(--dom-bg, var(--surface-subtle));
+@media (hover: hover) {
+  .rel-link:hover {
+    background: var(--dom-bg, var(--surface-subtle));
+  }
 }
 
 .vocab-card-foot {
@@ -193,7 +201,7 @@
   align-items: center;
   padding: 10px 14px;
   background: var(--surface);
-  border: 1px solid var(--border-card);
+  border: var(--hairline) solid var(--border-card);
   border-left: 4px solid var(--dom-ink, var(--accent));
   border-radius: var(--radius-sm);
 }

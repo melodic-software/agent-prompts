@@ -35,21 +35,6 @@ html {
 
 .vocab-compact-row {
   contain-intrinsic-size: auto 56px;
-  border-width: var(--hairline) var(--hairline) var(--hairline) 4px;
-}
-
-:is(.domain-card, .vocab-card:not(.selected)) {
-  border-inline-width: var(--hairline);
-  border-bottom-width: var(--hairline);
-}
-
-:is(.pkg-card:not(.active-pkg), .flow-stage-card, .flow-arch-btn) {
-  border-width: var(--hairline);
-}
-
-:is(.vocab-mono-meta, .domain-related-inline, .filter-label, .vocab-term-more),
-:is(.vocab-card-related, .aside-panel h3, .pager-ellipsis) {
-  color: var(--ink-muted);
 }
 
 :focus-visible,
@@ -159,51 +144,6 @@ label:has(> input.sr-only:focus-visible) {
 
   .flow-slug-chip:hover {
     border-color: var(--dom-ink, var(--border-strong));
-  }
-}
-
-@media (hover: none) {
-  .vocab-card:not(.selected):hover {
-    border-color: var(--border-card);
-    border-top-color: var(--dom-ink, var(--accent));
-    box-shadow: var(--shadow-sm);
-  }
-
-  :is(.vocab-title-btn, .related-item-title, .tray-chip-title):hover {
-    text-decoration: none;
-  }
-
-  :is(.vocab-title-btn, .related-item-title, .suggest-chip):hover {
-    color: var(--ink);
-  }
-
-  .vocab-select-toggle:not(.selected):hover {
-    border-color: var(--border-strong);
-    color: var(--ink);
-  }
-
-  :is(.crumb-btn, .rel-link):hover {
-    background: transparent;
-  }
-
-  :is(.vocab-mode-tab:not([aria-pressed="true"]), .crumb-btn, .scope-pill:not(.active)):hover,
-  .flow-mod-pill:not([aria-pressed="true"]):hover {
-    color: var(--ink-muted);
-  }
-
-  :is(.dom-pill:not(.active), .flow-mod-pill:not([aria-pressed="true"])):hover {
-    background: var(--surface-subtle);
-    border-color: var(--border-card);
-  }
-
-  :is(.flow-arch-btn:not([aria-pressed="true"]), .scope-pill:not(.active)):hover {
-    background: var(--surface);
-    border-color: var(--border-card);
-  }
-
-  .suggest-chip:hover {
-    background: var(--surface);
-    border-style: dashed;
   }
 }
 

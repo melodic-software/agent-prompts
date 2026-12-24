@@ -4,8 +4,6 @@ import type { PromptItem } from "../domain/types.ts";
 import { useModalDialog } from "../state/uiHooks.ts";
 import { Icon } from "./Icons.tsx";
 
-const NOOP = () => {};
-
 interface LocalPromptDialogProps {
   readonly open: boolean;
   readonly existing: PromptItem | null;
@@ -45,8 +43,8 @@ export function LocalPromptDialog(props: LocalPromptDialogProps) {
 
   const { dialogRef, confirmingClose, requestClose, confirmDiscard, cancelDiscard } =
     useModalDialog({
-      open: Boolean(open),
-      onClose: onClose ?? NOOP,
+      open,
+      onClose,
       isDirty,
     });
 
@@ -260,8 +258,8 @@ interface ShortcutsDialogProps {
 
 export function ShortcutsDialog({ open, modKey, onClose }: ShortcutsDialogProps) {
   const { dialogRef, requestClose } = useModalDialog({
-    open: Boolean(open),
-    onClose: onClose ?? NOOP,
+    open,
+    onClose,
   });
 
   const rows: readonly (readonly [string, string])[] = [

@@ -13,6 +13,7 @@ import type {
 import type { PendingDocHash } from "../state/useAppState.ts";
 import { DocReader } from "./DocReader.tsx";
 import { useMarkdownNavigation } from "./MarkdownContent.tsx";
+import { SearchEmptyState } from "./SearchEmptyState.tsx";
 import { SearchField } from "./SearchField.tsx";
 
 interface RulesViewProps {
@@ -69,7 +70,6 @@ export function RulesView(props: RulesViewProps) {
   const groups = useMemo(() => Array.from(new Set(filtered.map((d) => d.group))), [filtered]);
   const bindAction = selected?.bindAction;
   const viewportRef = useRef<HTMLDivElement>(null);
-  const trimmedSearch = search.trim();
 
   const displayedSection = selected?.id === selectedRuleId ? activeRuleSection : null;
 
@@ -156,20 +156,12 @@ export function RulesView(props: RulesViewProps) {
               </div>
             ))
           ) : (
-            <div className="empty-state" role="status" aria-live="polite">
-              <span>
-                {trimmedSearch ? `No rules match "${trimmedSearch}".` : "No rules available."}
-              </span>
-              {trimmedSearch ? (
-                <button
-                  type="button"
-                  className="btn btn-secondary btn-sm"
-                  onClick={() => onSearchChange("")}
-                >
-                  Clear search
-                </button>
-              ) : null}
-            </div>
+            <SearchEmptyState
+              noun="rules"
+              query={search}
+              clearLabel="Clear search"
+              onClear={() => onSearchChange("")}
+            />
           )}
         </div>
       </aside>

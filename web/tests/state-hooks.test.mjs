@@ -397,6 +397,18 @@ describe("state hooks", () => {
     assert.equal(hook.current.page, 1);
   });
 
+  test("saved state is serialized only when a saved field changes", async (t) => {
+    const hook = await renderHook(() => useAppState(manifest));
+    const stringify = t.mock.method(JSON, "stringify");
+    const countStateWrites = () =>
+      stringify.mock.calls.filter(({ arguments: [value] }) => value?.localVocabs).length;
+    await act(() => hook.current.setSearch("a"));
+    assert.equal(countStateWrites(), 0);
+    await act(() => hook.current.togglePin("review-code"));
+    assert.equal(countStateWrites(), 1);
+    assert.ok(loadPersistedState().pinned.includes("review-code"));
+  });
+
   test("copied feedback names the last copied item and clears by itself", async (t) => {
     t.mock.timers.enable({ apis: ["setTimeout"] });
     const hook = await renderHook(() => uiHooks.useCopiedKey());

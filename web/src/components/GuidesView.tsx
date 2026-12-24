@@ -6,6 +6,7 @@ import type { ActiveTab, DocLinkTarget, Manifest, RefPin, RenderView } from "../
 import type { PendingDocHash } from "../state/useAppState.ts";
 import { DocReader } from "./DocReader.tsx";
 import { useMarkdownNavigation } from "./MarkdownContent.tsx";
+import { SearchEmptyState } from "./SearchEmptyState.tsx";
 import { SearchField } from "./SearchField.tsx";
 
 interface GuidesViewProps {
@@ -61,7 +62,6 @@ export function GuidesView(props: GuidesViewProps) {
   const selected =
     filtered.find((g) => g.slug === activeGuideId) ?? filtered[0] ?? manifest.guides[0] ?? null;
   const containerRef = useRef<HTMLDivElement>(null);
-  const trimmedSearch = search.trim();
 
   const displayedSection = selected?.slug === activeGuideId ? activeGuideSection : null;
 
@@ -141,20 +141,12 @@ export function GuidesView(props: GuidesViewProps) {
               })}
             </ul>
           ) : (
-            <div className="empty-state" role="status" aria-live="polite">
-              <span>
-                {trimmedSearch ? `No guides match "${trimmedSearch}".` : "No guides available."}
-              </span>
-              {trimmedSearch ? (
-                <button
-                  type="button"
-                  className="btn btn-secondary btn-sm"
-                  onClick={() => onSearchChange("")}
-                >
-                  Clear search
-                </button>
-              ) : null}
-            </div>
+            <SearchEmptyState
+              noun="guides"
+              query={search}
+              clearLabel="Clear search"
+              onClear={() => onSearchChange("")}
+            />
           )}
         </div>
       </aside>
