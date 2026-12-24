@@ -53,7 +53,7 @@
 - Loudness normalization (a whole program is turned up or down to one agreed loudness; compression changes loud against quiet)
 - Short-term loudness (over a sliding window of three seconds; momentary loudness uses 0.4 seconds)
 - Loudness-to-dialogue ratio vs. speech-to-background difference (how much louder the whole mix is than its speech vs. how much louder the speech is than everything under it, in loudness units)
-- Leq(m) (an average level weighted for the harsh upper middle tones, used to cap cinema trailers; not comparable with LUFS)
+- Leq(m) (an average level weighted for the harsh upper middle tones, used to cap how loud movie trailers play; not comparable with LUFS)
 
 ## Film Mix Stages
 
