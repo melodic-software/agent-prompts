@@ -1,4 +1,5 @@
 import type { PromptItem } from "../domain/types.ts";
+import { SearchEmptyState } from "./SearchEmptyState.tsx";
 import { SearchField } from "./SearchField.tsx";
 
 interface ComposerRailProps {
@@ -11,7 +12,6 @@ interface ComposerRailProps {
 
 export function ComposerRail(props: ComposerRailProps) {
   const { items, activeSlug, search, onSearchChange, onSelectPrompt } = props;
-  const trimmedSearch = search.trim();
 
   return (
     <aside className="side-rail" aria-label="Prompt switcher rail" data-testid="composer-rail">
@@ -50,20 +50,12 @@ export function ComposerRail(props: ComposerRailProps) {
             })}
           </ul>
         ) : (
-          <div className="empty-state" role="status" aria-live="polite">
-            <span>
-              {trimmedSearch ? `No prompts match "${trimmedSearch}".` : "No prompts available."}
-            </span>
-            {trimmedSearch ? (
-              <button
-                type="button"
-                className="btn btn-secondary btn-sm"
-                onClick={() => onSearchChange("")}
-              >
-                Clear filter
-              </button>
-            ) : null}
-          </div>
+          <SearchEmptyState
+            noun="prompts"
+            query={search}
+            clearLabel="Clear filter"
+            onClear={() => onSearchChange("")}
+          />
         )}
       </div>
     </aside>

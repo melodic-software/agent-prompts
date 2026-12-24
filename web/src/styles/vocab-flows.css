@@ -273,14 +273,6 @@
   max-width: 100%;
 }
 
-.flow-slug-chip:hover {
-  filter: brightness(0.96);
-}
-
-html[data-theme="dark"] .flow-slug-chip:hover {
-  filter: brightness(1.1);
-}
-
 .flow-slug-chip.is-selected {
   box-shadow: 0 0 0 1.5px var(--accent);
 }

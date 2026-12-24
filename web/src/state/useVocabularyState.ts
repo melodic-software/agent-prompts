@@ -1,6 +1,6 @@
 import { useCallback, useMemo, useState } from "react";
 
-import type { AppRoute } from "../domain/routing.ts";
+import { isLocalSlug, type VocabRoute } from "../domain/routing.ts";
 import type {
   Manifest,
   VocabCopyMode,
@@ -173,12 +173,10 @@ export function useVocabularyState(options: {
 
   function hydrateRouteSelection(sel: readonly string[]) {
     const valid = resolveVocabSlugs(allVocabs, sel);
-    setSelectedVocabIds((prev) =>
-      Array.from(new Set([...valid, ...prev.filter((id) => id.startsWith("local-"))])),
-    );
+    setSelectedVocabIds((prev) => Array.from(new Set([...valid, ...prev.filter(isLocalSlug)])));
   }
 
-  function applyVocabKind(route: AppRoute) {
+  function applyVocabKind(route: VocabRoute) {
     if (route.kind === "vocab-flows") {
       enterMode("flows");
       const nextFlow = route.flowId ?? manifest.vocabFlows[0]?.id ?? "";
@@ -198,9 +196,8 @@ export function useVocabularyState(options: {
     }
   }
 
-  function applyVocabRoute(route: AppRoute) {
-    if (!route.kind.startsWith("vocab-")) return;
-    if ("sel" in route) hydrateRouteSelection(route.sel);
+  function applyVocabRoute(route: VocabRoute) {
+    hydrateRouteSelection(route.sel);
     applyVocabKind(route);
   }
 

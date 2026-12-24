@@ -8,6 +8,8 @@ import type {
   VocabDoc,
 } from "./types.ts";
 
+export const GENERAL_SLUG = "__general__";
+
 export function createProfileDefaults(): Omit<Profile, "id" | "name" | "builtin" | "optInDeploy"> {
   return {
     deliveryMode: "ask-before-merge",
@@ -32,7 +34,7 @@ export function createDefaultUniversalProfile(): Profile {
 
 export function createGeneralSessionItem(headSha: string): PromptItem {
   return {
-    slug: "__general__",
+    slug: GENERAL_SLUG,
     kind: "general",
     title: "General session",
     summary:

@@ -1,6 +1,7 @@
 import { useMemo } from "react";
 
 import { filterAndSortPrompts, getCategories, paginateItems } from "../domain/filter.ts";
+import { GENERAL_SLUG } from "../domain/sources.ts";
 import type { Profile, PromptItem, SortMode } from "../domain/types.ts";
 import { useCopiedKey, usePopover } from "../state/uiHooks.ts";
 import { Icon } from "./Icons.tsx";
@@ -71,7 +72,7 @@ function CatalogCard(props: CatalogCardProps) {
         </div>
 
         <div className="card-actions">
-          {item.slug === "__general__" ? null : (
+          {item.slug === GENERAL_SLUG ? null : (
             <button
               type="button"
               className="pin-btn"

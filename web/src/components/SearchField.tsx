@@ -1,4 +1,4 @@
-import type { ReactNode, RefObject } from "react";
+import type { ComponentProps, ReactNode, RefObject } from "react";
 
 import { Icon } from "./Icons.tsx";
 
@@ -10,12 +10,32 @@ interface SearchFieldProps {
   readonly className?: string;
   readonly testId?: string;
   readonly inputRef?: RefObject<HTMLInputElement | null>;
+  readonly inputProps?: Pick<
+    ComponentProps<"input">,
+    | "role"
+    | "aria-expanded"
+    | "aria-controls"
+    | "aria-autocomplete"
+    | "aria-activedescendant"
+    | "onKeyDown"
+  >;
   readonly children?: ReactNode;
   readonly onChange: (value: string) => void;
 }
 
 export function SearchField(props: SearchFieldProps) {
-  const { id, label, placeholder, value, className, testId, inputRef, children, onChange } = props;
+  const {
+    id,
+    label,
+    placeholder,
+    value,
+    className,
+    testId,
+    inputRef,
+    inputProps,
+    children,
+    onChange,
+  } = props;
   return (
     <div className={className ? `search-wrap ${className}` : "search-wrap"}>
       <label htmlFor={id} className="sr-only">
@@ -25,6 +45,7 @@ export function SearchField(props: SearchFieldProps) {
         <Icon name="search" small />
       </span>
       <input
+        {...inputProps}
         ref={inputRef}
         id={id}
         type="search"

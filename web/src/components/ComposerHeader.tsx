@@ -1,3 +1,4 @@
+import { GENERAL_SLUG } from "../domain/sources.ts";
 import type { PromptItem } from "../domain/types.ts";
 import { Icon } from "./Icons.tsx";
 import { InlineCodeText } from "./MarkdownContent.tsx";
@@ -104,7 +105,7 @@ function ComposerActions(props: ComposerHeaderProps) {
           Edit
         </button>
       ) : null}
-      {item.slug === "__general__" ? null : (
+      {item.slug === GENERAL_SLUG ? null : (
         <PinPromptButton slug={item.slug} isPinned={isPinned} onTogglePin={onTogglePin} />
       )}
       {canShare && shareUrl ? (
@@ -147,6 +148,11 @@ function ComposerActions(props: ComposerHeaderProps) {
 export function ComposerHeader(props: ComposerHeaderProps) {
   const { item } = props;
   const sourceLabel = item.sourceLabel || (item.sourceUrl ? "Source" : "Built-in");
+  const source = (
+    <span>
+      <InlineCodeText text={sourceLabel} />
+    </span>
+  );
 
   return (
     <div className="composer-head">
@@ -163,15 +169,11 @@ export function ComposerHeader(props: ComposerHeaderProps) {
           {item.updatedAt ? <span className="tabular">Updated {item.updatedAt}</span> : null}
           {item.sourceUrl ? (
             <a href={item.sourceUrl} target="_blank" rel="noopener noreferrer">
-              <span>
-                <InlineCodeText text={sourceLabel} />
-              </span>
+              {source}
               <Icon name="external" small />
             </a>
           ) : (
-            <span>
-              <InlineCodeText text={sourceLabel} />
-            </span>
+            source
           )}
         </div>
       </div>

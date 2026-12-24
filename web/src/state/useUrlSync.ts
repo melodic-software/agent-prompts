@@ -1,14 +1,19 @@
 import { useCallback, useEffect, useEffectEvent, useRef, useState } from "react";
 
+import { sameStringList } from "../domain/assembleHelpers.ts";
 import {
   type AppRoute,
   defaultPagesBaseUrl,
+  findGuideBySlug,
   findRuleDocByRoutePath,
+  isDefaultEmptyHash,
+  isLocalSlug,
   type ParsedRouteResult,
   parseHashRoute,
   ruleDocToRoutePath,
   serializeRoute,
   shouldReplaceHistory,
+  type VocabRoute,
 } from "../domain/routing.ts";
 import type {
   ActiveTab,
@@ -34,8 +39,6 @@ import {
 } from "./uiHooks.ts";
 import type { StorageErrorKey } from "./useProfilesState.ts";
 import type { ShowToastFn } from "./useToast.ts";
-
-export { scrollWindowToTop } from "./uiHooks.ts";
 
 export interface PendingDocHash {
   readonly tab: ActiveTab;
@@ -99,11 +102,6 @@ export function useDocPaneState(manifest: Manifest) {
 
 function hasBrowserRouting(): boolean {
   return typeof window !== "undefined" && Boolean(window.location && window.history);
-}
-
-function isDefaultEmptyHash(rawHash: string): boolean {
-  const trimmed = rawHash.trim();
-  return trimmed === "" || trimmed === "#" || trimmed === "#/";
 }
 
 function writeHistoryHash(routeHash: string, replace: boolean): void {
@@ -176,7 +174,7 @@ export interface DeriveVocabRouteInput {
   readonly selectedVocabIds: readonly string[];
 }
 
-export function deriveVocabRoute(input: DeriveVocabRouteInput): AppRoute {
+export function deriveVocabRoute(input: DeriveVocabRouteInput): VocabRoute {
   const sel = input.selectedVocabIds;
   if (input.inspectingVocabId) {
     const doc = input.allVocabs.find(
@@ -210,7 +208,6 @@ export function deriveVocabRoute(input: DeriveVocabRouteInput): AppRoute {
 }
 
 export interface DeriveAppRouteInput {
-  readonly manifest: Manifest;
   readonly nav: ActiveTab;
   readonly view: "catalog" | "composer";
   readonly selectedSlug: string;
@@ -218,30 +215,22 @@ export interface DeriveAppRouteInput {
   readonly activeRuleSection: string | null;
   readonly activeGuideId: string;
   readonly activeGuideSection: string | null;
-  readonly effectiveRuleDoc?: RuleDoc | null;
-  readonly effectiveGuideDoc?: Manifest["guides"][number] | null;
-  readonly vocabRoute: AppRoute;
+  readonly effectiveRuleDoc: RuleDoc | null;
+  readonly effectiveGuideDoc: Manifest["guides"][number] | null;
+  readonly vocabRoute: VocabRoute;
   readonly composerVocabSlugs: readonly string[];
 }
 
 export function deriveAppRoute(input: DeriveAppRouteInput): AppRoute {
   if (input.nav === "vocabulary") return input.vocabRoute;
   if (input.nav === "rules") {
-    const doc =
-      input.effectiveRuleDoc ??
-      input.manifest.rulesDocs.find((d) => d.id === input.selectedRuleId) ??
-      input.manifest.rulesDocs[0];
+    const doc = input.effectiveRuleDoc;
     const rulePath = doc ? ruleDocToRoutePath(doc) : ruleDocToRoutePath(input.selectedRuleId);
     const section = !doc || doc.id === input.selectedRuleId ? input.activeRuleSection : null;
     return { kind: "rule", rulePath, section };
   }
   if (input.nav === "guides") {
-    const doc =
-      input.effectiveGuideDoc ??
-      input.manifest.guides.find(
-        (g) => g.slug === input.activeGuideId || g.id === input.activeGuideId,
-      ) ??
-      input.manifest.guides[0];
+    const doc = input.effectiveGuideDoc;
     const matches = !doc || doc.slug === input.activeGuideId || doc.id === input.activeGuideId;
     return {
       kind: "guide",
@@ -264,18 +253,16 @@ export interface AppRouteDispatchDeps {
   readonly setRuleDoc: (id: string, section: string | null) => void;
   readonly setGuideDoc: (slug: string, section: string | null) => void;
   readonly setPendingSection: (tab: ActiveTab, id: string, section: string | null) => void;
-  readonly applyVocabRoute: (route: AppRoute) => void;
+  readonly applyVocabRoute: (route: VocabRoute) => void;
 }
 
 function applyPromptRouteVocabs(prev: SessionOverrides, sel: readonly string[]): SessionOverrides {
   const existing = prev.vocabs;
   if (existing !== null) {
-    const shareable = existing.filter((slug) => !slug.startsWith("local-"));
-    if (shareable.length === sel.length && shareable.every((slug, idx) => slug === sel[idx])) {
-      return prev;
-    }
+    const shareable = existing.filter((slug) => !isLocalSlug(slug));
+    if (sameStringList(shareable, sel)) return prev;
   }
-  const locals = existing?.filter((slug) => slug.startsWith("local-")) ?? [];
+  const locals = existing?.filter(isLocalSlug) ?? [];
   const merged = Array.from(new Set([...sel, ...locals]));
   if (merged.length > 0) return { ...prev, vocabs: merged };
   return existing === null ? prev : { ...prev, vocabs: null };
@@ -318,9 +305,7 @@ export function dispatchAppRoute(next: AppRoute, deps: AppRouteDispatchDeps): vo
     return;
   }
   if (next.kind === "guide") {
-    const doc =
-      deps.manifest.guides.find((g) => g.slug === next.slug || g.id === next.slug) ??
-      deps.manifest.guides[0];
+    const doc = findGuideBySlug(deps.manifest.guides, next.slug) ?? deps.manifest.guides[0];
     dispatchDocRoute("guides", doc?.slug, next.section, deps.setGuideDoc, deps);
     return;
   }
@@ -342,9 +327,8 @@ export function useUrlSync(options: UseUrlSyncOptions): void {
   const { manifest, route, applyRoute, showToast, searchTextKey = "", extraPromptSlugs } = options;
 
   const hydratedRef = useRef(false);
-  const mountedSyncDoneRef = useRef(false);
   const pendingUrlSyncTokenRef = useRef(0);
-  const handledSyncTokenRef = useRef(0);
+  const handledSyncTokenRef = useRef(-1);
   const prevRouteRef = useRef<AppRoute | null>(null);
   const prevSearchKeyRef = useRef(searchTextKey);
   const lastKnownHashRef = useRef<string | null>(null);
@@ -402,9 +386,8 @@ export function useUrlSync(options: UseUrlSyncOptions): void {
   useEffect(() => {
     if (!hasBrowserRouting() || syncToken < pendingUrlSyncTokenRef.current) return;
     const activeRoute = latestRouteRef.current;
-    if (handledSyncTokenRef.current < syncToken || !mountedSyncDoneRef.current) {
+    if (handledSyncTokenRef.current < syncToken) {
       handledSyncTokenRef.current = syncToken;
-      mountedSyncDoneRef.current = true;
       prevRouteRef.current = activeRoute;
       prevSearchKeyRef.current = searchTextKey;
       return;
@@ -436,10 +419,7 @@ export function useUrlSync(options: UseUrlSyncOptions): void {
       return scheduleFrame(() => {
         if (typeof document === "undefined" || typeof document.querySelector !== "function") return;
         const escaped = escapeAttrValue(scrollPresetId);
-        const target =
-          document.querySelector(`[data-preset-id="${escaped}"]`) ??
-          document.querySelector(`[data-testid="vocab-preset-${escaped}"]`);
-        scrollElementIntoView(target, "start");
+        scrollElementIntoView(document.querySelector(`[data-preset-id="${escaped}"]`), "start");
       });
     }
     return undefined;

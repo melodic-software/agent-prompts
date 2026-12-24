@@ -7,7 +7,7 @@ import {
 } from "../domain/effectiveSettings.ts";
 import { filterRulesDocs, matchesSearchTerms, parseSearchTerms } from "../domain/filter.ts";
 import { buildDocsByPath } from "../domain/markdown.ts";
-import { type AppRoute, buildShareUrl } from "../domain/routing.ts";
+import { type AppRoute, buildShareUrl, findGuideBySlug } from "../domain/routing.ts";
 import { createGeneralSessionItem } from "../domain/sources.ts";
 import type {
   ActiveTab,
@@ -175,12 +175,11 @@ export function useAppState(manifest: Manifest) {
     const list = manifest.guides.filter((g) =>
       matchesSearchTerms([g.title, g.category, g.summary, g.content], terms),
     );
-    const found = list.find((g) => g.slug === docs.activeGuideId || g.id === docs.activeGuideId);
+    const found = findGuideBySlug(list, docs.activeGuideId);
     return found ?? list[0] ?? manifest.guides[0] ?? null;
   }, [manifest.guides, docs.guidesSearch, docs.activeGuideId]);
 
   const currentRoute = deriveAppRoute({
-    manifest,
     nav,
     view,
     selectedSlug,

@@ -1,3 +1,4 @@
+import { GENERAL_SLUG } from "./sources.ts";
 import type { Manifest, RuleDoc } from "./types.ts";
 import {
   CANONICAL_VOCAB_SCOPES,
@@ -40,6 +41,8 @@ export type AppRoute =
     }
   | { readonly kind: "guide"; readonly slug: string; readonly section: string | null };
 
+export type VocabRoute = Extract<AppRoute, { readonly kind: `vocab-${string}` }>;
+
 export interface ParsedRouteResult {
   readonly route: AppRoute;
   readonly notice: string | null;
@@ -53,12 +56,11 @@ interface VocabCtx {
   readonly sel: readonly string[];
 }
 
-const GENERAL_SLUG = "__general__";
 const GENERAL_ALIAS = "general";
 
 const ok = (route: AppRoute): PartialRoute => ({ route, notice: null });
 const miss = (route: AppRoute, notice: string): PartialRoute => ({ route, notice });
-const isLocalSlug = (slug: string): boolean => slug.startsWith("local-");
+export const isLocalSlug = (slug: string): boolean => slug.startsWith("local-");
 const canonicalPromptSlug = (slug: string): string =>
   slug === GENERAL_ALIAS ? GENERAL_SLUG : slug;
 
@@ -120,12 +122,17 @@ export function findRuleDocByRoutePath(
 ): RuleDoc | null {
   const cleaned = routePath.replace(/^\/+|\/+$/g, "");
   if (!cleaned) return null;
-  const stripped = cleaned.replace(/^prompts\//, "");
+  const stripped = ruleDocToRoutePath(cleaned);
   return (
-    rulesDocs.find(
-      (doc) => doc.path === cleaned || doc.id === cleaned || ruleDocToRoutePath(doc) === stripped,
-    ) ?? null
+    rulesDocs.find((doc) => doc.id === cleaned || ruleDocToRoutePath(doc) === stripped) ?? null
   );
+}
+
+export function findGuideBySlug(
+  guides: Manifest["guides"],
+  slugOrId: string,
+): Manifest["guides"][number] | null {
+  return guides.find((g) => g.slug === slugOrId || g.id === slugOrId) ?? null;
 }
 
 function parseSelParam(params: URLSearchParams, manifest: Manifest): string[] {
@@ -198,9 +205,7 @@ function parseGuideRoute(
   const fallbackSlug = first?.slug ?? "";
   const section = params.get("section")?.trim() || null;
   if (rest.length === 0) return ok({ kind: "guide", slug: fallbackSlug, section });
-  const raw = rest[0] ?? "";
-  const found =
-    rest.length === 1 ? manifest.guides.find((g) => g.slug === raw || g.id === raw) : undefined;
+  const found = rest.length === 1 ? findGuideBySlug(manifest.guides, rest[0] ?? "") : null;
   if (!found) {
     const msg = `Guide "${rest.join("/")}" was not found. Showing ${first?.title ?? "guides"}.`;
     return miss({ kind: "guide", slug: fallbackSlug, section: null }, msg);
@@ -248,24 +253,11 @@ function parseVocabSliceRoute(rest: readonly string[], ctx: VocabCtx): PartialRo
   const { manifest, sel } = ctx;
   const rawDomain = rest[0] ?? "";
   const knownDomain = manifest.vocabDomains.some((d) => d.slug === rawDomain);
-
-  if (rest.length === 1) {
-    if (knownDomain) return ok({ kind: "vocab-domains", domainSlug: rawDomain, sel });
-    const direct = findVocabDocBySlug(manifest, rawDomain);
-    if (direct)
-      return ok({
-        kind: "vocab-slice",
-        domainSlug: direct.domainSlug,
-        sliceSlug: direct.slug,
-        sel,
-      });
-    return miss(
-      { kind: "vocab-domains", domainSlug: null, sel },
-      `Vocabulary "${rawDomain}" was not found. Showing all domains.`,
-    );
+  if (rest.length === 1 && knownDomain) {
+    return ok({ kind: "vocab-domains", domainSlug: rawDomain, sel });
   }
 
-  const doc = rest.length === 2 ? findVocabDocBySlug(manifest, rest[1] ?? "") : null;
+  const doc = rest.length <= 2 ? findVocabDocBySlug(manifest, rest.at(-1) ?? "") : null;
   if (doc) return ok({ kind: "vocab-slice", domainSlug: doc.domainSlug, sliceSlug: doc.slug, sel });
   if (knownDomain) {
     const msg = `Vocabulary "${rest.slice(1).join("/")}" was not found in ${rawDomain}. Showing domain.`;
@@ -357,15 +349,20 @@ export function serializeRoute(route: AppRoute): string {
   }
 }
 
+export function isDefaultEmptyHash(rawHash: string): boolean {
+  const trimmed = rawHash.trim();
+  return trimmed === "" || trimmed === "#" || trimmed === "#/";
+}
+
 export function parseHashRoute(
   rawHash: string,
   manifest: Manifest,
   extraPromptSlugs?: ReadonlySet<string> | readonly string[],
 ): ParsedRouteResult | null {
-  const trimmed = rawHash.trim();
-  if (trimmed === "" || trimmed === "#" || trimmed === "#/") {
+  if (isDefaultEmptyHash(rawHash)) {
     return { route: { kind: "prompts-catalog" }, notice: null, canonicalized: false };
   }
+  const trimmed = rawHash.trim();
   if (!trimmed.startsWith("#/")) return null;
 
   const body = trimmed.slice(2);

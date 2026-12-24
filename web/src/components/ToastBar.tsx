@@ -18,18 +18,15 @@ export const ToastBar = memo(function ToastBar({ store }: ToastBarProps) {
   useEffect(() => {
     const el = containerRef.current;
     if (!el) return;
-    function onBlur(event: FocusEvent) {
-      store.onBlur(event);
-    }
     el.addEventListener("mouseenter", store.onMouseEnter);
     el.addEventListener("mouseleave", store.onMouseLeave);
     el.addEventListener("focusin", store.onFocus);
-    el.addEventListener("focusout", onBlur);
+    el.addEventListener("focusout", store.onBlur);
     return () => {
       el.removeEventListener("mouseenter", store.onMouseEnter);
       el.removeEventListener("mouseleave", store.onMouseLeave);
       el.removeEventListener("focusin", store.onFocus);
-      el.removeEventListener("focusout", onBlur);
+      el.removeEventListener("focusout", store.onBlur);
     };
   }, [store]);
 
