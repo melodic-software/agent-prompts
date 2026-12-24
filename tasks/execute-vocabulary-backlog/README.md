@@ -11,6 +11,10 @@ Fetch and follow verbatim (complete raw text, no summarization or filtering):
 
 - Prompts base: `https://raw.githubusercontent.com/melodic-software/agent-prompts/main/prompts`
 - Task: https://raw.githubusercontent.com/melodic-software/agent-prompts/main/tasks/execute-vocabulary-backlog/prompt.md
+
+## Overrides
+
+- `VOCABULARY_REFS`: `<paste vocabulary slice raw URLs or selected sections here>`
 ```
 
 ## Attribution
