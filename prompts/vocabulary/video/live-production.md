@@ -2,14 +2,14 @@
 
 ## Control Room
 
-- Gallery / control room (where the director watches every camera and the live cut happens)
+- Control room / gallery (where the director watches every camera and the live cut happens; "gallery" is the British name)
 - Program vs. preview (the picture viewers receive now vs. the one lined up to go out next, seen only by the crew)
 - Switcher / vision mixer (the device that chooses which camera or graphic goes out, and also its operator)
 - Downstream key vs. upstream key (a graphic laid over the finished mix, so it stays through every change of camera, vs. one added inside the mix, where a transition can keep it, change it, or take it away)
 - Quad split (one crew screen shows four cameras at once)
 - Isolated recording / ISO (each camera is also recorded separately beside the finished program)
 - Genlock (one shared clock makes cameras and screens start every frame together; timecode only labels the frames)
-- Outside broadcast / OB / remote (a live production made away from the studio)
+- Remote / outside broadcast / OB (a live production made away from the studio; the last two names are British)
 - Safety delay / broadcast delay (a short hold that lets the team keep harmful material off the air)
 
 ## Roles
@@ -24,9 +24,9 @@
 - Standby call vs. take (names the next camera, so its operator holds still, vs. the order to change the picture now)
 - Tally light (shows which camera is on air)
 - Talkback / intercom (the voice line between the control room and the crew)
-- Interrupt feedback / IFB (an earpiece feed that a producer can break into to speak to a presenter)
+- Interrupt feedback / IFB (an earpiece feed that a producer can break into to speak to an anchor or presenter)
 - Confidence monitor (shows presenters what is on air or what comes next)
-- Image magnification / IMAG (live close-ups on large screens for people in the hall)
+- Image magnification / IMAG (live close-ups on large screens for people in the venue)
 
 ## Rehearsing for Cameras
 
@@ -47,8 +47,8 @@
 - Standup / piece to camera (a reporter speaks to the camera at the scene)
 - Voice-over then sound bite / VOSOT (a script read live over pictures leads into a sound bite, a short recorded statement)
 - Natural sound / NAT sound (sound the camera picked up at the scene)
-- Vox pops (short answers from passers-by, cut together; not a poll)
-- Toss vs. tease (one presenter hands the show to another vs. a short promise of a later item)
+- Person on the street / vox pops (short answers from passersby, cut together; not a poll)
+- Toss vs. tease (one anchor or presenter hands the show to another vs. a short promise of a later item)
 - Outcue (the last words of a piece, which tell the crew that the next item is due)
 - Kicker (a light story that closes the news)
 - Lip flap (pictures of someone talking whose words are not heard)

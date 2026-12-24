@@ -26,7 +26,7 @@
 - Replacement animation (whole faces or mouths, made in advance, are swapped from frame to frame instead of being reshaped)
 - Surface gauge (a stand with a pointer that keeps the last position of a puppet's part, so that the next small move can be judged in all three directions)
 - Frame toggling (flipping between the live camera picture and the last frames taken, to see a move before it is shot)
-- Face kit (a fixed set of printed expressions, used again throughout a film)
+- Face kit (one studio's name for a fixed set of printed expressions, used again throughout a film)
 - Pop-through vs. rehearsal (the puppet jumps through its main poses to check choreography and length vs. a complete, coarser take)
 - Pixilation (stop motion with living people as the puppets; not pixelation)
 
