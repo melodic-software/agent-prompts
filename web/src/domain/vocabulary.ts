@@ -187,23 +187,28 @@ export function resolveVocabSlugs(
   return resolveVocabDocs(allVocabs, slugs).map((doc) => doc.slug);
 }
 
+export function buildModifierSources(
+  flow: VocabFlow,
+  stage: VocabFlowStage,
+  activeModifierIds: ReadonlySet<string>,
+): ReadonlyMap<string, string> {
+  const base = new Set(stage.slugs);
+  const sources = new Map<string, string>();
+  for (const mod of flow.modifiers) {
+    if (!activeModifierIds.has(mod.id) || !mod.stages.includes(stage.order)) continue;
+    for (const slug of mod.slugs) {
+      if (!base.has(slug) && !sources.has(slug)) sources.set(slug, mod.label);
+    }
+  }
+  return sources;
+}
+
 export function resolveFlowStageSlugs(
   flow: VocabFlow,
   stage: VocabFlowStage,
   activeModifierIds: ReadonlySet<string>,
 ): readonly string[] {
-  const out = [...stage.slugs];
-  const seen = new Set(out);
-  for (const mod of flow.modifiers) {
-    if (!activeModifierIds.has(mod.id) || !mod.stages.includes(stage.order)) continue;
-    for (const slug of mod.slugs) {
-      if (!seen.has(slug)) {
-        seen.add(slug);
-        out.push(slug);
-      }
-    }
-  }
-  return out;
+  return [...stage.slugs, ...buildModifierSources(flow, stage, activeModifierIds).keys()];
 }
 
 function formatStageVocabBlock(

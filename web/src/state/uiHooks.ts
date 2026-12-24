@@ -2,6 +2,12 @@ import { type RefObject, useCallback, useEffect, useEffectEvent, useRef, useStat
 
 import type { ToastOptions } from "./useToast.ts";
 
+export type CopyTextFn = (
+  text: string,
+  message: string,
+  onCopied?: () => void,
+) => Promise<void> | void;
+
 export function prefersReducedMotion(): boolean {
   return (
     typeof window !== "undefined" &&

@@ -7,7 +7,8 @@ import {
   type OrchestrateExecutionMode,
   type OrchestrateTrackerMode,
 } from "../domain/vocabSections.ts";
-import { useCopiedKey, useModalDialog } from "../state/uiHooks.ts";
+import { type CopyTextFn, useCopiedKey, useModalDialog } from "../state/uiHooks.ts";
+import { CopyActionButton } from "./CopyActionButton.tsx";
 import { Icon } from "./Icons.tsx";
 import { SegmentedControl } from "./SegmentedControl.tsx";
 
@@ -34,11 +35,7 @@ export interface VocabOrchestrateDialogProps {
   readonly selectedMarkdown?: string | undefined;
   readonly titleLabel?: string | undefined;
   readonly onClose: () => void;
-  readonly onCopyText: (
-    text: string,
-    message: string,
-    onCopied?: () => void,
-  ) => Promise<void> | void;
+  readonly onCopyText: CopyTextFn;
 }
 
 function ScopeSummary(props: {
@@ -81,7 +78,6 @@ export function VocabOrchestrateDialog(props: VocabOrchestrateDialogProps) {
     [docs, rawBase, trackerMode, executionMode, posture, selectedMarkdown],
   );
 
-  const copied = copiedKey === "prompt";
   const heading = titleLabel ? `Orchestrate: ${titleLabel}` : "Orchestrate Vocabulary Backlog";
 
   function handleCopyPrompt() {
@@ -151,15 +147,14 @@ export function VocabOrchestrateDialog(props: VocabOrchestrateDialogProps) {
                 />
               </div>
 
-              <button
-                type="button"
-                className={`btn btn-primary${copied ? " btn-copied" : ""}`}
-                data-testid="orch-copy-prompt-btn"
+              <CopyActionButton
+                variant="primary"
+                copied={copiedKey === "prompt"}
+                icon="copy"
+                label="Copy Orchestrate Prompt"
+                testId="orch-copy-prompt-btn"
                 onClick={handleCopyPrompt}
-              >
-                <Icon name={copied ? "check" : "copy"} small />{" "}
-                {copied ? "Copied" : "Copy Orchestrate Prompt"}
-              </button>
+              />
             </div>
 
             <pre className="orch-preview" data-testid="orch-prompt-preview">

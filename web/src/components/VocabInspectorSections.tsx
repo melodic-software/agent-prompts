@@ -3,14 +3,15 @@ import { useEffect, useId, useMemo, useRef, useState } from "react";
 import type { VocabDoc } from "../domain/types.ts";
 import {
   buildSelectedTermsMarkdown,
+  formatSectionMarkdown,
   parseVocabSections,
   sortVocabSections,
   type VocabSection,
   type VocabTermItem,
   type VocabTermOrder,
 } from "../domain/vocabSections.ts";
-import { toggleInSet, useCopiedKey } from "../state/uiHooks.ts";
-import { Icon } from "./Icons.tsx";
+import { type CopyTextFn, toggleInSet, useCopiedKey } from "../state/uiHooks.ts";
+import { CopyActionButton } from "./CopyActionButton.tsx";
 import { InlineCodeText } from "./MarkdownContent.tsx";
 import { SegmentedControl } from "./SegmentedControl.tsx";
 
@@ -28,17 +29,8 @@ const TERM_ORDERS: readonly (readonly [VocabTermOrder, string])[] = [
 
 export interface VocabInspectorSectionsProps {
   readonly doc: VocabDoc;
-  readonly onCopyText: (
-    text: string,
-    message: string,
-    onCopied?: () => void,
-  ) => Promise<void> | void;
+  readonly onCopyText: CopyTextFn;
   readonly onOrchestrateSelected?: ((selectedMarkdown: string) => void) | undefined;
-}
-
-function formatSectionMarkdown(section: VocabSection, termsOnly: boolean): string {
-  const bullets = section.items.map((item) => `- ${termsOnly ? item.lead : item.raw}`).join("\n");
-  return `## ${section.title}\n\n${bullets}`;
 }
 
 function formatSelectionSummary(terms: number, sections: number): string {
@@ -59,8 +51,6 @@ function SelectionStrip(props: {
   readonly onClear: () => void;
 }) {
   const hasSelection = props.selectedCount > 0;
-  const selCopied = props.copiedKey === "selected";
-  const chkCopied = props.copiedKey === "checklist";
 
   return (
     <div
@@ -71,26 +61,26 @@ function SelectionStrip(props: {
         {formatSelectionSummary(props.selectedCount, props.selectedSectionCount)}
       </span>
       <div className="inspector-actions">
-        <button
-          type="button"
-          className={`btn btn-primary btn-sm${selCopied ? " btn-copied" : ""}`}
+        <CopyActionButton
+          variant="primary"
+          small
+          copied={props.copiedKey === "selected"}
+          icon="copy"
+          label="Copy selected"
+          testId="vocab-copy-selected-btn"
           disabled={!hasSelection}
-          data-testid="vocab-copy-selected-btn"
           onClick={props.onCopySelected}
-        >
-          <Icon name={selCopied ? "check" : "copy"} small />{" "}
-          {selCopied ? "Copied" : "Copy selected"}
-        </button>
-        <button
-          type="button"
-          className={`btn btn-secondary btn-sm${chkCopied ? " btn-copied" : ""}`}
+        />
+        <CopyActionButton
+          variant="secondary"
+          small
+          copied={props.copiedKey === "checklist"}
+          icon="copy"
+          label="Copy as checklist"
+          testId="vocab-copy-checklist-btn"
           disabled={!hasSelection}
-          data-testid="vocab-copy-checklist-btn"
           onClick={props.onCopyChecklist}
-        >
-          <Icon name={chkCopied ? "check" : "copy"} small />{" "}
-          {chkCopied ? "Copied" : "Copy as checklist"}
-        </button>
+        />
         {props.hasOrchestrate ? (
           <button
             type="button"
@@ -213,14 +203,15 @@ function VocabSectionCard(props: {
             {checkedCount > 0 ? `${checkedCount}/${section.items.length}` : section.items.length}
           </span>
         </div>
-        <button
-          type="button"
-          className={`btn btn-quiet btn-sm${copied ? " btn-copied" : ""}`}
-          aria-label={copied ? `Copied ${section.title}` : `Copy section ${section.title}`}
+        <CopyActionButton
+          variant="quiet"
+          small
+          copied={copied}
+          icon="copy"
+          label="Copy section"
+          ariaLabel={copied ? `Copied ${section.title}` : `Copy section ${section.title}`}
           onClick={() => props.onCopySection(section)}
-        >
-          <Icon name={copied ? "check" : "copy"} small /> {copied ? "Copied" : "Copy section"}
-        </button>
+        />
       </div>
       <TermItemsList
         items={section.items}
@@ -285,7 +276,7 @@ export function VocabInspectorSections(props: VocabInspectorSectionsProps) {
 
   function handleCopySection(section: VocabSection) {
     void onCopyText(
-      formatSectionMarkdown(section, termsOnly),
+      formatSectionMarkdown(section.title, section.items, termsOnly),
       `Copied "${section.title}" (${section.items.length} terms)`,
       () => markCopied(`section:${section.id}`),
     );

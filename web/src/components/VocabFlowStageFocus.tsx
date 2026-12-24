@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useMemo, useState } from "react";
 
 import type { AppRoute } from "../domain/routing.ts";
 import type {
@@ -10,21 +10,17 @@ import type {
 } from "../domain/types.ts";
 import {
   buildFlowStageBrief,
+  buildModifierSources,
   estimateVocabTokens,
   getVocabFamilyKey,
   resolveFlowStageSlugs,
 } from "../domain/vocabulary.ts";
-import { useCopiedKey } from "../state/uiHooks.ts";
-import { Icon } from "./Icons.tsx";
+import { type CopyTextFn, useCopiedKey } from "../state/uiHooks.ts";
+import { CopyActionButton } from "./CopyActionButton.tsx";
 import { SegmentedControl } from "./SegmentedControl.tsx";
 
 type FlowViewMode = "stepper" | "overview";
 type StageSlugsFn = (slugs: readonly string[], label: string) => void;
-type CopyTextFn = (
-  text: string,
-  toastMessage?: string,
-  onCopied?: () => void,
-) => Promise<void> | void;
 
 const FLOW_VIEW_MODES: readonly (readonly [FlowViewMode, string])[] = [
   ["stepper", "Focused stage"],
@@ -65,18 +61,6 @@ function getStageMeta(
   const slugs = resolveFlowStageSlugs(flow, stage, modIds);
   const docs = slugs.map((s) => bySlug.get(s)).filter((d): d is VocabDoc => Boolean(d));
   return { slugs, docs, tokens: estimateVocabTokens(docs) };
-}
-
-function buildModifierSources(flow: VocabFlow, stage: VocabFlowStage, ids: ReadonlySet<string>) {
-  const base = new Set(stage.slugs);
-  const sources = new Map<string, string>();
-  for (const mod of flow.modifiers) {
-    if (!ids.has(mod.id) || !mod.stages.includes(stage.order)) continue;
-    for (const slug of mod.slugs) {
-      if (!base.has(slug) && !sources.has(slug)) sources.set(slug, mod.label);
-    }
-  }
-  return sources;
 }
 
 function FlowDetailTopbar(
@@ -138,24 +122,26 @@ function FlowDetailTopbar(
           testId="flow-view-mode"
           onChange={props.onViewModeChange}
         />
-        <button
-          type="button"
-          className={`btn btn-secondary btn-sm${linkOk ? " btn-copied" : ""}`}
-          data-testid="flow-copy-link-btn"
-          aria-label={`${linkOk ? "Copied" : "Copy"} link to ${flow.name} flow`}
+        <CopyActionButton
+          variant="secondary"
+          small
+          copied={linkOk}
+          icon="link"
+          label="Copy link"
+          testId="flow-copy-link-btn"
+          ariaLabel={`${linkOk ? "Copied" : "Copy"} link to ${flow.name} flow`}
           onClick={copyLink}
-        >
-          <Icon name={linkOk ? "check" : "link"} small /> {linkOk ? "Copied" : "Copy link"}
-        </button>
-        <button
-          type="button"
-          className={`btn btn-quiet btn-sm${rawOk ? " btn-copied" : ""}`}
-          data-testid="flow-copy-raw-url-btn"
-          aria-label={`${rawOk ? "Copied" : "Copy"} raw URL for prompts/vocabulary/flows.md`}
+        />
+        <CopyActionButton
+          variant="quiet"
+          small
+          copied={rawOk}
+          icon="code"
+          label="Copy raw URL"
+          testId="flow-copy-raw-url-btn"
+          ariaLabel={`${rawOk ? "Copied" : "Copy"} raw URL for prompts/vocabulary/flows.md`}
           onClick={() => copy("raw", rawUrl, "Copied raw GitHub URL")}
-        >
-          <Icon name={rawOk ? "check" : "code"} small /> {rawOk ? "Copied" : "Copy raw URL"}
-        </button>
+        />
       </div>
     </div>
   );
@@ -163,10 +149,17 @@ function FlowDetailTopbar(
 
 function StageStepper(props: VocabFlowDetailProps & { readonly stageOrder: number }) {
   const { activeFlow: flow, stageOrder, activeModifierIds, vocabBySlug, onSelectStage } = props;
+  const stageMetas = useMemo(
+    () =>
+      flow.stages.map((st) => ({
+        st,
+        ...getStageMeta(flow, st, activeModifierIds, vocabBySlug),
+      })),
+    [flow, activeModifierIds, vocabBySlug],
+  );
   return (
     <nav className="flow-stepper" aria-label={`${flow.name} stages`} data-testid="flow-stepper">
-      {flow.stages.map((st) => {
-        const { slugs, tokens } = getStageMeta(flow, st, activeModifierIds, vocabBySlug);
+      {stageMetas.map(({ st, slugs, tokens }) => {
         const active = st.order === stageOrder;
         const cls = `flow-step-btn${active ? " is-active" : ""}${st.isPrevis ? " is-previs" : ""}`;
         return (
@@ -196,8 +189,10 @@ function StageStepper(props: VocabFlowDetailProps & { readonly stageOrder: numbe
 function StageFocusCard(props: VocabFlowDetailProps & { readonly stage: VocabFlowStage }) {
   const { activeFlow: flow, stage, activeModifierIds: mods, vocabBySlug, selectedVocabSet } = props;
   const { copiedKey, markCopied } = useCopiedKey();
-  const briefOk = copiedKey === "brief";
-  const { slugs, docs, tokens } = getStageMeta(flow, stage, mods, vocabBySlug);
+  const { slugs, docs, tokens } = useMemo(
+    () => getStageMeta(flow, stage, mods, vocabBySlug),
+    [flow, stage, mods, vocabBySlug],
+  );
   const stageMods = flow.modifiers.filter((m) => m.stages.includes(stage.order));
   const modSources = buildModifierSources(flow, stage, mods);
   const label = `${flow.name} · Stage ${stage.order}: ${stage.name}`;
@@ -304,13 +299,14 @@ function StageFocusCard(props: VocabFlowDetailProps & { readonly stage: VocabFlo
         >
           + Add
         </button>
-        <button
-          type="button"
-          className={`btn btn-secondary btn-sm${briefOk ? " btn-copied" : ""}`}
+        <CopyActionButton
+          variant="secondary"
+          small
+          copied={copiedKey === "brief"}
+          icon="copy"
+          label="Copy Stage Brief"
           onClick={copyBrief}
-        >
-          <Icon name={briefOk ? "check" : "copy"} small /> {briefOk ? "Copied" : "Copy Stage Brief"}
-        </button>
+        />
         {props.onOrchestrateStage && (
           <button
             type="button"

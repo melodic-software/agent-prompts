@@ -3,8 +3,6 @@ import type { VocabDoc, VocabPreset, VocabViewMode } from "../domain/types.ts";
 import { migrateVocabSlugs, resolveVocabSlugs } from "../domain/vocabulary.ts";
 import { makeLocalId } from "./backup.ts";
 
-export { normalizeFlowStage };
-
 export interface ListFilterReset {
   readonly q?: string | undefined;
   readonly scope?: string | undefined;
@@ -23,18 +21,17 @@ export function retainValidPresets(
     .filter((p) => p.slugs.length > 0);
 }
 
+export const appendUniqueSlugs = (prev: readonly string[], slugs: readonly string[]): string[] =>
+  Array.from(new Set([...prev, ...slugs]));
+
 export const mergeRouteSelection = (
   prev: readonly string[],
   allVocabs: readonly VocabDoc[],
   sel: readonly string[],
-): string[] =>
-  Array.from(new Set([...resolveVocabSlugs(allVocabs, sel), ...prev.filter(isLocalSlug)]));
+): string[] => appendUniqueSlugs(resolveVocabSlugs(allVocabs, sel), prev.filter(isLocalSlug));
 
 export const toggleSlugInList = (prev: readonly string[], slug: string): string[] =>
   prev.includes(slug) ? prev.filter((id) => id !== slug) : [...prev, slug];
-
-export const appendUniqueSlugs = (prev: readonly string[], slugs: readonly string[]): string[] =>
-  Array.from(new Set([...prev, ...slugs]));
 
 export const removeSlugFromPresets = (
   presets: readonly VocabPreset[],
