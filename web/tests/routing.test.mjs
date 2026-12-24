@@ -104,6 +104,7 @@ describe("routing parse and serialize round-trips", () => {
         route: {
           kind: "vocab-flows",
           flowId: null,
+          stage: null,
           sel: [],
         },
         hash: "#/vocabulary/flows",
@@ -112,9 +113,19 @@ describe("routing parse and serialize round-trips", () => {
         route: {
           kind: "vocab-flows",
           flowId: firstFlow.id,
+          stage: null,
           sel: [firstVocab.slug],
         },
         hash: `#/vocabulary/flows/${firstFlow.id}?sel=${firstVocab.slug}`,
+      },
+      {
+        route: {
+          kind: "vocab-flows",
+          flowId: firstFlow.id,
+          stage: 3,
+          sel: [firstVocab.slug],
+        },
+        hash: `#/vocabulary/flows/${firstFlow.id}?stage=3&sel=${firstVocab.slug}`,
       },
       {
         route: {
@@ -147,9 +158,23 @@ describe("routing parse and serialize round-trips", () => {
           q: "bezier curve",
           scope: "Web",
           domain: firstDomain.slug,
+          family: "",
+          universal: false,
           sel: [firstVocab.slug],
         },
         hash: `#/vocabulary/lists?q=bezier%20curve&scope=Web&domain=${firstDomain.slug}&sel=${firstVocab.slug}`,
+      },
+      {
+        route: {
+          kind: "vocab-lists",
+          q: "layout",
+          scope: "Web",
+          domain: firstDomain.slug,
+          family: "product-experience",
+          universal: true,
+          sel: [firstVocab.slug],
+        },
+        hash: `#/vocabulary/lists?q=layout&scope=Web&domain=${firstDomain.slug}&family=product-experience&universal=1&sel=${firstVocab.slug}`,
       },
       {
         route: {
@@ -266,9 +291,80 @@ describe("routing parse and serialize round-trips", () => {
         q: "",
         scope: "all",
         domain: "all",
+        family: "all",
+        universal: false,
         sel: [],
       }),
       "#/vocabulary/lists",
+    );
+    assert.equal(
+      serializeRoute({
+        kind: "vocab-flows",
+        flowId: null,
+        stage: 2,
+        sel: [],
+      }),
+      "#/vocabulary/flows",
+    );
+  });
+
+  test("validates and canonicalizes ?family=, ?universal=, and ?stage= query params", () => {
+    for (let s = 0; s <= 5; s++) {
+      const hash = `#/vocabulary/flows/${firstFlow.id}?stage=${s}`;
+      assert.deepEqual(parseHashRoute(hash, manifest), {
+        route: { kind: "vocab-flows", flowId: firstFlow.id, stage: s, sel: [] },
+        notice: null,
+        canonicalized: false,
+      });
+    }
+
+    for (const bad of ["-1", "6", "1.5", "abc", ""]) {
+      const parsed = parseHashRoute(`#/vocabulary/flows/${firstFlow.id}?stage=${bad}`, manifest);
+      assert.deepEqual(parsed, {
+        route: { kind: "vocab-flows", flowId: firstFlow.id, stage: null, sel: [] },
+        notice: null,
+        canonicalized: true,
+      });
+    }
+
+    assert.deepEqual(parseHashRoute("#/vocabulary/flows?stage=2", manifest), {
+      route: { kind: "vocab-flows", flowId: null, stage: null, sel: [] },
+      notice: null,
+      canonicalized: true,
+    });
+
+    assert.deepEqual(
+      parseHashRoute("#/vocabulary/lists?family=SOFTWARE-CRAFT&universal=true", manifest),
+      {
+        route: {
+          kind: "vocab-lists",
+          q: "",
+          scope: "all",
+          domain: "all",
+          family: "software-craft",
+          universal: true,
+          sel: [],
+        },
+        notice: null,
+        canonicalized: true,
+      },
+    );
+
+    assert.deepEqual(
+      parseHashRoute("#/vocabulary/lists?family=unknown-family&universal=0", manifest),
+      {
+        route: {
+          kind: "vocab-lists",
+          q: "",
+          scope: "all",
+          domain: "all",
+          family: "",
+          universal: false,
+          sel: [],
+        },
+        notice: null,
+        canonicalized: true,
+      },
     );
   });
 
@@ -291,7 +387,7 @@ describe("routing parse and serialize round-trips", () => {
     );
     assertFallback(
       "#/vocabulary/flows/no-such-flow",
-      { kind: "vocab-flows", flowId: null, sel: [] },
+      { kind: "vocab-flows", flowId: null, stage: null, sel: [] },
       /no-such-flow/,
     );
     assertFallback(
@@ -347,21 +443,34 @@ describe("history replacement policy and share URL builders", () => {
     const ruleOther = { kind: "rule", rulePath: "adapters/codex.md", section: null };
     const guideA = { kind: "guide", slug: firstGuide.slug, section: null };
     const guideASec = { ...guideA, section: "setup" };
-    const listsA = { kind: "vocab-lists", q: "a", scope: "all", domain: "all", sel: [] };
+    const listsA = {
+      kind: "vocab-lists",
+      q: "a",
+      scope: "all",
+      domain: "all",
+      family: "",
+      universal: false,
+      sel: [],
+    };
     const listsB = {
       kind: "vocab-lists",
       q: "ab",
       scope: "Web",
       domain: firstDomain.slug,
+      family: "product-experience",
+      universal: true,
       sel: [firstVocab.slug],
     };
     const presetsA = { kind: "vocab-presets", presetId: null, domain: "all", sel: [] };
     const presetsDom = { ...presetsA, domain: firstDomain.slug, sel: [firstVocab.slug] };
     const presetsFocus = { ...presetsDom, presetId: firstPreset.id };
     const presetsOther = { ...presetsFocus, presetId: secondPreset.id };
-    const flowA = { kind: "vocab-flows", flowId: firstFlow.id, sel: [] };
+    const flowA = { kind: "vocab-flows", flowId: firstFlow.id, stage: null, sel: [] };
     const flowASel = { ...flowA, sel: [firstVocab.slug] };
-    const flowB = { kind: "vocab-flows", flowId: secondFlow.id, sel: [] };
+    const flowAStage1 = { ...flowA, stage: 1 };
+    const flowAStage2 = { ...flowA, stage: 2 };
+    const flowAStage1Sel = { ...flowAStage1, sel: [firstVocab.slug] };
+    const flowB = { kind: "vocab-flows", flowId: secondFlow.id, stage: null, sel: [] };
     const domA = { kind: "vocab-domains", domainSlug: firstDomain.slug, sel: [] };
     const domASel = { ...domA, sel: [firstVocab.slug] };
     const domB = { kind: "vocab-domains", domainSlug: secondDomain.slug, sel: [] };
@@ -393,6 +502,9 @@ describe("history replacement policy and share URL builders", () => {
     assert.equal(shouldReplaceHistory(presetsDom, presetsFocus), false);
     assert.equal(shouldReplaceHistory(presetsFocus, presetsOther), false);
     assert.equal(shouldReplaceHistory(flowA, flowASel), true);
+    assert.equal(shouldReplaceHistory(flowA, flowAStage1), false);
+    assert.equal(shouldReplaceHistory(flowAStage1, flowAStage2), false);
+    assert.equal(shouldReplaceHistory(flowAStage1, flowAStage1Sel), true);
     assert.equal(shouldReplaceHistory(flowA, flowB), false);
     assert.equal(shouldReplaceHistory(domA, domASel), true);
     assert.equal(shouldReplaceHistory(domA, domB), false);

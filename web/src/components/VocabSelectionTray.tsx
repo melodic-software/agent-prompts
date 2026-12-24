@@ -27,6 +27,7 @@ interface VocabSelectionTrayProps {
   readonly onCopyModeChange: (mode: VocabCopyMode) => void;
   readonly onCopySelected: () => void;
   readonly onCopyShareLink?: (() => void) | undefined;
+  readonly onOrchestrate?: (() => void) | undefined;
   readonly onAttachToComposer: (slugs: readonly string[]) => void;
   readonly onSaveCustomPreset: (name: string, slugs: readonly string[]) => void;
   readonly onToggleSelect: (slug: string) => void;
@@ -84,6 +85,7 @@ export function VocabSelectionTray(props: VocabSelectionTrayProps) {
     onCopyModeChange,
     onCopySelected,
     onCopyShareLink,
+    onOrchestrate,
     onAttachToComposer,
     onSaveCustomPreset,
     onToggleSelect,
@@ -172,6 +174,18 @@ export function VocabSelectionTray(props: VocabSelectionTrayProps) {
             >
               Attach<span className="tray-desktop-only"> to Composer</span>
             </button>
+
+            {onOrchestrate ? (
+              <button
+                type="button"
+                className="btn btn-secondary btn-sm"
+                data-testid="tray-orchestrate-btn"
+                disabled={selectedVocabs.length === 0}
+                onClick={onOrchestrate}
+              >
+                <Icon name="code" small /> Orchestrate
+              </button>
+            ) : null}
 
             <button
               type="button"

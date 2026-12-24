@@ -31,8 +31,15 @@ import type { PendingDocHash } from "../state/useAppState.ts";
 import type { useVocabularyState } from "../state/useVocabularyState.ts";
 import { useMarkdownNavigation } from "./MarkdownContent.tsx";
 import { type CuratorDialogMode, VocabCuratorDialog } from "./VocabCuratorDialog.tsx";
+import { VocabOrchestrateDialog } from "./VocabOrchestrateDialog.tsx";
 import { COPY_LABELS, VocabSelectionTray } from "./VocabSelectionTray.tsx";
 import { VocabViewBody } from "./VocabViewBody.tsx";
+
+export interface VocabOrchestrateTarget {
+  readonly docs: readonly VocabDoc[];
+  readonly selectedMarkdown?: string | undefined;
+  readonly titleLabel?: string | undefined;
+}
 
 export interface VocabularyViewProps {
   readonly manifest: Manifest;
@@ -78,6 +85,7 @@ export function VocabularyView(props: VocabularyViewProps) {
 
   const [curatorMode, setCuratorMode] = useState<CuratorDialogMode>(null);
   const [curatorDomainSlug, setCuratorDomainSlug] = useState<string | null>(null);
+  const [orchestrateTarget, setOrchestrateTarget] = useState<VocabOrchestrateTarget | null>(null);
   const { copiedKey, markCopied } = useCopiedKey();
   const containerRef = useRef<HTMLDivElement>(null);
 
@@ -284,6 +292,7 @@ export function VocabularyView(props: VocabularyViewProps) {
         onCopySingle={handleCopySingle}
         onCopyStageBrief={handleCopyStageBrief}
         onOpenRecommend={(slug) => openCurator("recommend", slug)}
+        onOpenOrchestrate={setOrchestrateTarget}
       />
 
       <VocabSelectionTray
@@ -296,6 +305,12 @@ export function VocabularyView(props: VocabularyViewProps) {
         onCopyModeChange={vocab.setVocabCopyMode}
         onCopySelected={handleCopySelected}
         onCopyShareLink={nonLocalSelectedSlugs.length > 0 ? handleCopyTrayLink : undefined}
+        onOrchestrate={() =>
+          setOrchestrateTarget({
+            docs: selectedVocabs,
+            titleLabel: `${selectedVocabs.length} selected slices`,
+          })
+        }
         onAttachToComposer={props.onAttachToComposer}
         onSaveCustomPreset={vocab.saveCustomPreset}
         onToggleSelect={vocab.toggleVocabSelection}
@@ -319,6 +334,16 @@ export function VocabularyView(props: VocabularyViewProps) {
         onSwitchMode={(next) => setCuratorMode(next)}
         onCopyPrompt={(text) => props.onCopyText(text, "Copied agent curation prompt")}
         onApplySlugs={vocab.applyImportedSlugs}
+      />
+
+      <VocabOrchestrateDialog
+        open={orchestrateTarget !== null}
+        docs={orchestrateTarget?.docs ?? []}
+        rawBase={rawBase}
+        selectedMarkdown={orchestrateTarget?.selectedMarkdown}
+        titleLabel={orchestrateTarget?.titleLabel}
+        onClose={() => setOrchestrateTarget(null)}
+        onCopyText={props.onCopyText}
       />
     </div>
   );

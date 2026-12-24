@@ -6,7 +6,7 @@ import { VocabDomainsLanding } from "./VocabDomainsLanding.tsx";
 import { VocabGuidedFlowsView } from "./VocabGuidedFlowsView.tsx";
 import { VocabInspector } from "./VocabInspector.tsx";
 import { VocabPackagesView } from "./VocabPackagesView.tsx";
-import type { VocabularyViewProps } from "./VocabularyView.tsx";
+import type { VocabOrchestrateTarget, VocabularyViewProps } from "./VocabularyView.tsx";
 
 interface VocabViewBodyProps {
   readonly viewProps: VocabularyViewProps;
@@ -26,6 +26,7 @@ interface VocabViewBodyProps {
   readonly onCopySingle: (doc: VocabDoc) => void;
   readonly onCopyStageBrief: (text: string, label: string) => void;
   readonly onOpenRecommend: (domainSlug: string) => void;
+  readonly onOpenOrchestrate?: ((target: VocabOrchestrateTarget) => void) | undefined;
 }
 
 export function VocabViewBody(props: VocabViewBodyProps) {
@@ -47,6 +48,7 @@ export function VocabViewBody(props: VocabViewBodyProps) {
     onCopySingle,
     onCopyStageBrief,
     onOpenRecommend,
+    onOpenOrchestrate,
   } = props;
   const { manifest, vocab } = viewProps;
   const { allVocabs, localVocabs, selectedVocabSet } = vocab;
@@ -79,6 +81,9 @@ export function VocabViewBody(props: VocabViewBodyProps) {
         onEditLocalVocab={viewProps.onEditLocalVocab}
         onRenderViewChange={viewProps.onRenderViewChange}
         onCopyText={viewProps.onCopyText}
+        onOrchestrateSelected={(doc, selectedMarkdown) =>
+          onOpenOrchestrate?.({ docs: [doc], selectedMarkdown, titleLabel: doc.title })
+        }
       />
     );
   }
@@ -88,6 +93,7 @@ export function VocabViewBody(props: VocabViewBodyProps) {
       <VocabGuidedFlowsView
         flows={manifest.vocabFlows}
         activeFlowId={vocab.activeFlowId}
+        activeFlowStage={vocab.activeFlowStage}
         activeModifierIds={vocab.activeFlowModifiers}
         vocabBySlug={vocabBySlug}
         selectedVocabSet={selectedVocabSet}
@@ -97,10 +103,14 @@ export function VocabViewBody(props: VocabViewBodyProps) {
         selectedShareSlugs={nonLocalSelectedSlugs}
         onModeChange={vocab.setVocabMode}
         onSelectFlow={vocab.setActiveFlowId}
+        onSelectStage={vocab.setActiveFlowStage}
         onToggleModifier={vocab.toggleFlowModifier}
         onLoadStage={vocab.applyPreset}
         onAddStage={vocab.addPresetToSelection}
         onCopyStageBrief={onCopyStageBrief}
+        onOrchestrateStage={(docs: readonly VocabDoc[], titleLabel: string) =>
+          onOpenOrchestrate?.({ docs, titleLabel })
+        }
         onCopyText={viewProps.onCopyText}
         onInspect={onInspect}
       />
@@ -175,6 +185,8 @@ export function VocabViewBody(props: VocabViewBodyProps) {
         relatedGraph={relatedGraph}
         domainOrder={domainOrder}
         domainFilter={vocab.allDomainFilter}
+        familyFilter={vocab.vocabFamilyFilter}
+        universalOnly={vocab.vocabUniversalOnly}
         scope={vocab.vocabScope}
         onlySelected={vocab.vocabOnlySelected}
         search={vocab.vocabSearch}
@@ -184,6 +196,8 @@ export function VocabViewBody(props: VocabViewBodyProps) {
         shareUrlFor={shareUrlFor}
         selectedShareSlugs={nonLocalSelectedSlugs}
         onDomainFilterChange={vocab.setAllDomainFilter}
+        onFamilyFilterChange={vocab.setVocabFamilyFilter}
+        onUniversalOnlyChange={vocab.setVocabUniversalOnly}
         onScopeChange={vocab.setVocabScope}
         onOnlySelectedChange={vocab.setVocabOnlySelected}
         onSearchChange={vocab.setVocabSearch}

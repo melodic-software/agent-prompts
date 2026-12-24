@@ -209,7 +209,7 @@ describe("rendered views", () => {
 
   const vocab = { domains: [], allVocabs: [], selectedVocabSet: new Set(), domainFilter: "all" };
 
-  test("the vocabulary list keeps its search field, density, and scope fallback", async () => {
+  test("the vocabulary list keeps its search field, density, and legacy scope pill", async () => {
     const props = { ...vocab, scope: "gone", search: "q", density: "compact", page: 1 };
     const html = await render("VocabAllListsView", props);
     assert.match(html, /<search class="vocab-toolbar"/);
@@ -221,7 +221,9 @@ describe("rendered views", () => {
       html,
       /data-testid="lists-copy-link-btn"[^>]*aria-label="Copy link to filtered vocabulary lists"[^>]*>.*Copy link/,
     );
-    assert.match(html, /scope-pill active" aria-pressed="true">All scopes</);
+    assert.match(html, /class="family-filter-row"/);
+    assert.match(html, /family-pill active" aria-pressed="true"[^>]*>All families</);
+    assert.match(html, /data-testid="legacy-scope-pill"[^>]*>Scope: gone ×</);
   });
 
   test("presets stay grouped by saved, cross-context, and context-local", async () => {
@@ -303,8 +305,42 @@ describe("rendered views", () => {
       inspectorHtml,
       /data-testid="vocab-copy-raw-url-btn"[^>]*aria-label="Copy raw URL for [^"]+"[^>]*>.*Copy raw URL/,
     );
-    assert.match(inspectorHtml, /<h3[^>]*>Nested heading<\/h3>/);
+    assert.match(inspectorHtml, /class="vocab-section-card"/);
+    assert.match(inspectorHtml, /<h3><label[^>]*>Core Concepts<\/label><\/h3>/);
     assert.doesNotMatch(inspectorHtml, /<h1[\s>]/);
+
+    const proseInspectorHtml = await render("VocabInspector", {
+      doc: {
+        ...doc,
+        content: "# Top heading\n\n# Nested heading\n\nPlain summary without sections",
+      },
+      domain,
+      allVocabs: [doc],
+      vocabBySlug,
+      inspectContext: null,
+      vocabMode: "domains",
+      activeDomain: domain,
+      selectedVocabSet: new Set([doc.slug]),
+      relatedGraph: new Map(),
+      renderView: "rendered",
+      rawBase,
+      blobBase: "https://github.com/org/repo/blob/main",
+      shareUrlFor,
+      selectedShareSlugs: [doc.slug],
+      docsByPath: new Map(),
+      onBackToResults() {},
+      onBackToDomains() {},
+      onDrillDomain() {},
+      onInspect() {},
+      onToggleSelect() {},
+      onCopySingle() {},
+      onAttachSingle() {},
+      onEditLocalVocab() {},
+      onRenderViewChange() {},
+      async onCopyText() {},
+    });
+    assert.match(proseInspectorHtml, /<h3[^>]*>Nested heading<\/h3>/);
+    assert.doesNotMatch(proseInspectorHtml, /<h1[\s>]/);
 
     const localInspectorHtml = await render("VocabInspector", {
       doc: { ...doc, slug: "local-test", path: "", isLocal: true },
@@ -400,7 +436,7 @@ describe("rendered views", () => {
     );
     assert.match(
       flowsHtml,
-      /data-testid="flow-copy-raw-url-btn"[^>]*aria-label="Copy raw URL for prompts\/vocabulary\/flows\.md \(for AI agents\)"[^>]*>.*Copy raw URL/,
+      /data-testid="flow-copy-raw-url-btn"[^>]*aria-label="Copy raw URL for prompts\/vocabulary\/flows\.md"[^>]*>.*Copy raw URL/,
     );
 
     const trayHtml = await render("VocabSelectionTray", {
@@ -467,5 +503,141 @@ describe("rendered views", () => {
     });
     assert.match(curatorHtml, /id="curatorSlugInput"[^>]*aria-describedby="curatorSlugHint"/);
     assert.match(curatorHtml, /Replace selection \(0\)/);
+  });
+
+  test("VocabInspectorSections renders interactive section cards or returns empty without sections", async () => {
+    const sampleDoc = manifest.vocabularies.find((v) => v.headings.length >= 2);
+    const html = await render("VocabInspectorSections", {
+      doc: sampleDoc,
+      onCopyText() {},
+      onOrchestrateSelected() {},
+    });
+    assert.match(html, /class="vocab-section-card"/);
+    assert.match(html, /class="count-pill tabular"/);
+    assert.match(html, /Copy section/);
+    assert.match(html, /With glosses/);
+    assert.match(html, /Terms only/);
+    assert.match(html, /Conceptual/);
+    assert.match(html, /A–Z/);
+    assert.match(html, /data-testid="vocab-orchestrate-selected-btn"[^>]*>Orchestrate</);
+
+    const noSectionHtml = await render("VocabInspectorSections", {
+      doc: { ...sampleDoc, content: "# Plain Doc\n\nJust prose without section headings." },
+      onCopyText() {},
+    });
+    assert.equal(noSectionHtml, "");
+  });
+
+  test("VocabGuidedFlowsView renders 9-card landing when null and focused stage detail when active", async () => {
+    const vocabBySlug = new Map(manifest.vocabularies.map((v) => [v.slug, v]));
+    const baseProps = {
+      flows: manifest.vocabFlows,
+      activeModifierIds: new Set(),
+      vocabBySlug,
+      selectedVocabSet: new Set(),
+      copyMode: "terms",
+      rawBase: "https://raw.githubusercontent.com/org/repo/main",
+      onModeChange() {},
+      onSelectFlow() {},
+      onSelectStage() {},
+      onToggleModifier() {},
+      onLoadStage() {},
+      onAddStage() {},
+      onCopyStageBrief() {},
+      onOrchestrateStage() {},
+      async onCopyText() {},
+      onInspect() {},
+    };
+
+    const landingHtml = await render("VocabGuidedFlowsView", {
+      ...baseProps,
+      activeFlowId: null,
+      activeFlowStage: null,
+    });
+    assert.match(landingHtml, /class="flow-landing-grid"/);
+    const landingCards = landingHtml.match(/class="flow-landing-card"/g) ?? [];
+    assert.equal(landingCards.length, 9);
+    assert.ok(!landingHtml.includes("flow-stepper"));
+
+    const detailHtml = await render("VocabGuidedFlowsView", {
+      ...baseProps,
+      activeFlowId: "web-application",
+      activeFlowStage: 1,
+    });
+    assert.match(detailHtml, /class="flow-detail-topbar"/);
+    assert.match(detailHtml, /class="flow-stepper"/);
+    assert.match(detailHtml, /← All Flows/);
+    assert.match(detailHtml, /data-testid="flow-stage-1"/);
+    assert.match(detailHtml, /Cheap Pre-Vis Gate/);
+    assert.match(detailHtml, /data-testid="flow-orchestrate-stage-btn"[^>]*>Orchestrate Stage</);
+  });
+
+  test("VocabAllListsView renders macro family pills, universal/selected toggles, and hides legacy scope wall", async () => {
+    const vocabBySlug = new Map(manifest.vocabularies.map((v) => [v.slug, v]));
+    const domainOrder = new Map(manifest.vocabDomains.map((d, i) => [d.slug, i]));
+    const baseProps = {
+      domains: manifest.vocabDomains,
+      allVocabs: manifest.vocabularies,
+      localCount: 0,
+      vocabBySlug,
+      selectedVocabSet: new Set(),
+      relatedGraph: new Map(),
+      domainOrder,
+      domainFilter: "all",
+      familyFilter: "all",
+      universalOnly: false,
+      scope: "all",
+      onlySelected: false,
+      search: "",
+      sort: "tier",
+      density: "cards",
+      page: 1,
+      onDomainFilterChange() {},
+      onFamilyFilterChange() {},
+      onUniversalOnlyChange() {},
+      onScopeChange() {},
+      onOnlySelectedChange() {},
+      onSearchChange() {},
+      onSortChange() {},
+      onDensityChange() {},
+      onPageChange() {},
+      onToggleSelect() {},
+      onInspect() {},
+      onCopySingle() {},
+    };
+
+    const html = await render("VocabAllListsView", baseProps);
+    assert.match(html, /class="family-filter-row"/);
+    assert.match(html, /data-testid="family-pill-all"[^>]*>All families</);
+    assert.match(html, /class="family-dot" data-family="product-experience"/);
+    assert.match(html, /class="family-dot" data-family="software-craft"/);
+    assert.match(html, /class="family-dot" data-family="platform-infrastructure"/);
+    assert.match(html, /class="family-dot" data-family="creative-media"/);
+    assert.match(html, /class="filter-divider"/);
+    assert.match(html, /data-testid="universal-only-pill"[^>]*>Universal only</);
+    assert.match(html, /data-testid="selected-only-pill"[^>]*>Selected only \(0\)</);
+    assert.ok(!html.includes("scope-pill"));
+    assert.ok(!html.includes('data-testid="legacy-scope-pill"'));
+
+    const legacyHtml = await render("VocabAllListsView", { ...baseProps, scope: "Web" });
+    assert.match(legacyHtml, /data-testid="legacy-scope-pill"[^>]*>Scope: Web ×</);
+  });
+
+  test("VocabOrchestrateDialog renders controls, live preview, and copy prompt action", async () => {
+    const sampleDoc = manifest.vocabularies[0];
+    const html = await render("VocabOrchestrateDialog", {
+      open: true,
+      docs: [sampleDoc],
+      rawBase: "https://raw.githubusercontent.com/org/repo/main",
+      titleLabel: "Web Application · Stage 1",
+      onClose() {},
+      onCopyText() {},
+    });
+    assert.match(html, /class="orch-dialog-grid"/);
+    assert.match(html, /Tracker Mode/);
+    assert.match(html, /Execution Mode/);
+    assert.match(html, /Design System Posture/);
+    assert.match(html, /class="orch-preview"/);
+    assert.match(html, /Copy Orchestrate Prompt/);
   });
 });

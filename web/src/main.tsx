@@ -10,6 +10,7 @@ import "./styles/vocab-cards.css";
 import "./styles/vocab-panels.css";
 import "./styles/vocab-flows.css";
 import "./styles/ergonomics.css";
+import "./styles/vocab-ergonomics.css";
 
 import { App } from "./App.tsx";
 

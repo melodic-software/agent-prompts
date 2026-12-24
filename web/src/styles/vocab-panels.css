@@ -198,15 +198,6 @@
   scroll-margin-top: 86px;
 }
 
-.inspector-body .md-view ul {
-  columns: 2 260px;
-  column-gap: 28px;
-}
-
-.inspector-body .md-view li {
-  break-inside: avoid;
-}
-
 .inspector-raw {
   margin: 0;
   background: var(--code-bg);
@@ -514,10 +505,6 @@
 
   .inspector-card {
     padding: 16px;
-  }
-
-  .inspector-body .md-view ul {
-    columns: 1;
   }
 
   .vocab-picker-popover {
