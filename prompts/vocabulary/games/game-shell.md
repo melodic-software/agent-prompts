@@ -28,6 +28,7 @@
 - Device-bound settings vs. synced saves (display choices stay on one machine vs. saved games follow the player to another)
 - Live-preview settings widgets and safe revert timers
 - In-game encyclopedia, control-scheme diagram, and tutorial archive
+- HDR calibration screen (the player sets the brightest and darkest visible levels for this display; a brightness slider moves everything)
 
 ## Session Start and Results
 

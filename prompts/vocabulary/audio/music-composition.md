@@ -50,3 +50,10 @@
 - Harmonic transition bridges resolving cleanly across tonal centers
 - Cadential stinger authoring masking abrupt interactive state switches
 - Stem-bounce delivery discipline (sync pops, tail clearance, click metadata)
+- Cue (one continuous piece of music in a film, with a start and an end; in a theater a cue is a signal)
+- Needle drop (an existing recorded song used as the music of a scene)
+- Mickey-mousing (the music copies each movement on screen, often for comedy)
+- Empathetic vs. anempathetic sound (its mood matches the scene vs. it stays indifferent to what happens)
+- Click track vs. streamer (a metronome in the musicians' headphones vs. a line crossing the picture to warn that a cue is coming)
+- Free timing (conducting by eye to marks in the picture, without a metronome)
+- Music editor vs. music supervisor (times, fits, and cuts the music vs. finds existing music and handles its licenses)

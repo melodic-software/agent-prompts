@@ -8,9 +8,9 @@ Sound design, music composition, stereo mixing and mastering, adaptive interacti
 
 | Title | File | Scope | Related | When to Load |
 | :--- | :--- | :--- | :--- | :--- |
-| Sound Design | [sound-design.md](sound-design.md) | Media, Realtime | `audio-mixing`, `interactive-audio`, `audio-dsp`, `video-editing` | Field recording, foley, sound layering, synthesis textures, spectral shaping, dialogue editorial, and asset taxonomy |
-| Music Composition | [music-composition.md](music-composition.md) | Media, Realtime | `interactive-audio`, `audio-mixing`, `rhythm-mechanics`, `narrative-design` | Melody/motif craft, harmony, voice leading, orchestration, dramatic scoring, and interactive stem authoring |
-| Audio Mixing | [audio-mixing.md](audio-mixing.md) | Media | `sound-design`, `music-composition`, `audio-dsp`, `spatial-audio` | Gain staging, bus routing, EQ/dynamics craft, stereo depth, phase coherence, mastering, and EBU R128 loudness delivery |
+| Sound Design | [sound-design.md](sound-design.md) | Media, Realtime | `audio-mixing`, `interactive-audio`, `audio-dsp`, `video-editing`, `trailers` | Set and field recording, foley, sound layering, sound against picture, synthesis textures, spectral shaping, dialogue editorial, and asset taxonomy |
+| Music Composition | [music-composition.md](music-composition.md) | Media, Realtime | `interactive-audio`, `audio-mixing`, `rhythm-mechanics`, `narrative-design`, `rights-clearance` | Melody/motif craft, harmony, voice leading, orchestration, dramatic scoring, and interactive stem authoring |
+| Audio Mixing | [audio-mixing.md](audio-mixing.md) | Media | `sound-design`, `music-composition`, `audio-dsp`, `spatial-audio` | Gain staging, bus routing, EQ/dynamics craft, stereo depth, phase coherence, film mix stages, mastering, and EBU R128 loudness delivery |
 
 ### Interactive Systems
 
