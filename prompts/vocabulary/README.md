@@ -17,7 +17,7 @@ Atomic domain term lists organized into 16 bounded contexts across four macro fa
 | :--- | :--- | :--- | :--- | :--- |
 | Product | Product Experience | [product/README.md](product/README.md) | 6 | Discovery, PRDs, project planning, experimentation, retention pricing, and gamification |
 | User Experience | Product Experience | [ux/README.md](ux/README.md) | 14 | User research, IA, user flows, usability, interaction, forms, accessibility, i18n, AI UX, psychology, ethics, and copy |
-| Visual Design | Product Experience | [design/README.md](design/README.md) | 17 | Art direction, concept art, game art styles, style traits, imitated media, production design, hierarchy, layout, styles, typography, iconography, color, motion, design systems, data viz, and QA |
+| Visual Design | Product Experience | [design/README.md](design/README.md) | 19 | Art direction, concept art, game art styles, style traits, imitated media, production design, costume design, story settings, hierarchy, layout, styles, typography, iconography, color, motion, design systems, data viz, and QA |
 | Software Architecture | Software Craft | [architecture/README.md](architecture/README.md) | 5 | Modular architecture, quality attributes, domain modeling, asynchronous messaging, and caching |
 | Software Engineering | Software Craft | [engineering/README.md](engineering/README.md) | 14 | Code craft, review, DX, API/SDK/CLI design, docs, frontend architecture, browser internals, web perf, builds, CI, languages, and compilers |
 | Quality Verification | Software Craft | [quality/README.md](quality/README.md) | 5 | Testing, adversarial verification, static analysis, deterministic debugging, and formal methods |
