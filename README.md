@@ -40,7 +40,7 @@ agent-prompts/
 │   └── lib/check-common.sh                # Helpers sourced by both validators
 ├── .github/workflows/
 │   ├── maintenance-check-links-online.yml # Weekly and manual online link check via lychee
-│   ├── pr-require-checks.yml              # CI pipeline (run-checks, check-prompts, check-web, workflow audit)
+│   ├── pr-require-checks.yml              # CI pipeline (run-checks, check-prompts, check-web)
 │   └── release-deploy-pages.yml           # Builds web/ and publishes the static Composer to GitHub Pages
 ├── web/                                   # Static Prompt Composer app (Vite + React + strict TS, zero server state)
 ├── starters/                              # Human copy-paste starter prompts (.md, zero meta-headers)
