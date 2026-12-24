@@ -39,6 +39,6 @@ Screenwriting, series writing, film production, picture shapes, rights clearance
 | :--- | :--- | :--- |
 | Scene Direction | `directing`, `screen-acting`, `cinematography`, `camera-movement`, `storyboarding`, `video-editing` | Turning one scene into beats, staging, performance, and shots, or judging why a scene does not work |
 | Script Development | `screenwriting`, `series-writing`, `directing`, `film-production`, `rights-clearance` | Taking an idea through outline, drafts, and notes to a script that can be scheduled and cleared |
-| Film Shoot Plan | `film-production`, `directing`, `storyboarding`, `production-design`, `cinematography` | Taking a script through rights, funding, schedule, and crew to the first day of shooting |
+| Film Shoot Plan | `film-production`, `rights-clearance`, `directing`, `storyboarding`, `production-design`, `cinematography` | Taking a script through rights, funding, schedule, and crew to the first day of shooting |
 | Editorial Storyboard Previs | `art-direction`, `concept-art`, `storyboarding`, `cinematography`, `camera-movement`, `narrative-design` | Pre-production visual development, beat boards, camera blocking, and timed animatic validation |
 | Film Post Finishing | `video-editing`, `compositing`, `color-grading`, `sound-design`, `audio-mixing`, `video-streaming` | Offline-to-online editorial finishing, VFX compositing, color grading, audio mixing, and streaming delivery |
