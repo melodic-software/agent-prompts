@@ -16,6 +16,7 @@
 - Consistent real-world metric scale and unit normalization
 - Canonical pivot placement (ground-center, hinge-axis, snap-grid corners)
 - Frozen transforms and clean coordinate-axis handedness conventions
+- Photogrammetry (a textured 3D model computed from many overlapping photographs)
 
 ## Code-Driven Procedural Modeling
 
@@ -40,6 +41,7 @@
 - UV island orientation consistency for anisotropic and directional wear
 - Packing density prioritization (hero focal areas over hidden undersides)
 - Texel density targets and cross-asset consistency
+- Vertex painting (color values painted onto a model's corner points, often to blend dirt or wear)
 
 ## High-to-Low Map Baking
 
@@ -76,3 +78,4 @@
 - Open runtime asset interchange (glTF 2.0 binary and PBR extensions)
 - Layered scene-assembly interchange (OpenUSD composition arcs)
 - Baked vertex-cache geometry interchange (Alembic point caches)
+- Modular character (a figure built from separate parts, so outfits can be swapped)

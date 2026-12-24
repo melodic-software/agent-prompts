@@ -13,6 +13,7 @@
 - Stanislavski's system vs. Method acting (the original Russian training vs. what American teachers of stage and film acting made of it; the two names are often mixed up)
 - Repetition exercise (two actors repeat one phrase and react to each other, so that attention leaves oneself; from the Meisner technique)
 - Realistic vs. stylized performance (small, everyday behavior vs. exaggeration on purpose)
+- Improvisation (actors invent words or actions inside an agreed situation)
 
 ## In Front of the Camera
 
@@ -22,6 +23,7 @@
 - Emotional continuity (the right state of mind for this point of the story, although scenes are shot in another order)
 - Off-camera partner (the actor beside the camera whom a close-up is played to; sometimes there is only an empty chair)
 - Pre-read vs. callback (first audition for the casting director alone vs. a later one for the director and others who decide)
+- Business (small physical activity given to a character during a scene; blocking is where people stand and move)
 
 ## Performed and Animated Characters
 

@@ -23,7 +23,7 @@
 - Film gauge (the width of the film strip in millimeters, such as 16, 35, or 70; one gauge can carry many shapes)
 - Perforations / perfs (holes along the film; their number for each picture, such as 5 or 15, tells how large that picture is)
 - Large format (film or sensor clearly larger than 35 mm film: finer detail, and a softer background at the same framing)
-- Premium large format / PLF (a cinema room with a very large screen and better projection; says nothing about how the film was shot)
+- Premium large format / PLF (a movie theater auditorium with a very large screen and better projection; says nothing about how the film was shot)
 - Blow-up (a small film format copied onto a larger one; the picture grows, the detail does not)
 
 ## Choosing the Shape While Shooting
@@ -36,7 +36,7 @@
 ## Fitting One Picture to Another Shape
 
 - Crop vs. mask / matte (part of the picture is cut off for good vs. only covered, so the cover can move or be lifted)
-- Format extraction (a wide picture cut out of a taller original for ordinary cinemas)
+- Format extraction (a wide picture cut out of a taller original for ordinary movie theaters)
 - Pan and scan (somebody chooses, shot by shot, which part of a wide picture fills a narrower screen; not a camera move)
 - Stretch (width and height change unequally, so circles become ovals)
 - Letterboxing, pillarboxing, and windowboxing (bars above and below, at the sides, or all around keep the whole picture in another shape)
@@ -44,14 +44,13 @@
 - Center-cut safe area (the middle zone that survives when a wide picture is cut narrower)
 - Safe zone of a vertical video (the part that the app does not cover with buttons and captions)
 
-## In the Cinema
+## In the Movie Theater
 
-- Digital cinema package / DCP (the set of files with picture, sound, and subtitles that a cinema plays instead of film)
+- Digital cinema package / DCP (the set of files with picture, sound, and subtitles that a movie theater plays instead of film)
 - Cinema masking (black curtains or panels moved to the edges of the projected picture)
 - Constant image height vs. common sides (every shape is equally high, so scope is the largest picture, vs. equally wide, so scope is the lowest)
 
 ## Changing Shape during the Film
 
-- Expanding aspect ratio / shifting aspect ratio (the frame changes shape at planned moments, often growing taller where the screen allows it)
+- Expanding aspect ratio / shifting aspect ratio (the frame changes shape at planned moments, within a shot or at a cut, often growing taller where the screen allows it)
 - Expanded aspect ratio (a version or scene that shows more picture above and below than the ordinary release; a zoom adds none)
-- Opening up vs. ratio jump (the frame grows visibly within one shot vs. has a new shape at the next cut; plain descriptions, not settled names)

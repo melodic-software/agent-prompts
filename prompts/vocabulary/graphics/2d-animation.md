@@ -17,6 +17,12 @@
 - Limited animation economy (held bodies with animated mouth and eye overlays)
 - Silhouette-first rough-pass blocking before cleanup and ink
 - Clean-up line-weight consistency and cel color-fill separation
+- Extreme (the drawing where a movement reaches its farthest point; many call any key pose that, so ask which is meant)
+- Mixed ones and twos / frame-rate modulation (ones, twos, threes, and holds inside one motion; the second name is a critic's)
+- Apparent motion (the brain sees movement in a row of still pictures; "persistence of vision" is the popular but disproved explanation)
+- Smoothness threshold vs. strobing (the lowest number of poses a second that still looks smooth, higher for faster movement, vs. a shape that no longer overlaps its last position, so separate images show)
+- Line test / pencil test (plain drawings played at speed to judge movement before color)
+- Full animation (whole figures redrawn often, with little reuse; the name states an amount, not a quality)
 
 ## 2D Puppet, Cutout, and Mesh Rigging
 
@@ -64,6 +70,7 @@
 - Frame-hold hitstop synchronization across layered puppet parts
 - Lip-sync mouth-shape sprite-sheet swaps
 - Procedural eye-blink and idle-fidget timer overlays
+- Ping-pong loop (a motion played forward, then backward, again and again)
 
 ## Headless Sprite Build Pipelines
 
