@@ -1,7 +1,5 @@
 {
   "$schema": "https://unpkg.com/knip@6/schema.json",
-  "vite": false,
-  "ignoreBinaries": ["vite", "tsc"],
   "workspaces": {
     "web": {
       "entry": ["src/main.tsx", "vite.config.ts", "tests/*.test.mjs"],
