@@ -45,6 +45,6 @@ Screenwriting, series writing, film production, picture shapes, rights clearance
 | Script Development | `screenwriting`, `series-writing`, `directing`, `film-production`, `rights-clearance` | Taking an idea through outline, drafts, and notes to a script that can be scheduled and cleared |
 | Effects Shot Plan | `visual-effects`, `stunts`, `storyboarding`, `compositing`, `film-production` | Deciding what is done on set, by a double, with a model, or by computer, and preparing the handover |
 | Live Match Broadcast | `live-production`, `multiplayer-design`, `directing`, `video-streaming` | Planning the observers, replays, rundown, and commands for a match shown live |
-| Film Shoot Plan | `film-production`, `directing`, `storyboarding`, `production-design`, `cinematography` | Taking a script through rights, funding, schedule, and crew to the first day of shooting |
+| Film Shoot Plan | `film-production`, `directing`, `storyboarding`, `production-design`, `costume-design`, `cinematography` | Taking a script through rights, funding, schedule, and crew to the first day of shooting |
 | Editorial Storyboard Previs | `art-direction`, `concept-art`, `storyboarding`, `cinematography`, `camera-movement`, `narrative-design` | Pre-production visual development, beat boards, camera blocking, and timed animatic validation |
 | Film Post Finishing | `video-editing`, `compositing`, `color-grading`, `sound-design`, `audio-mixing`, `video-streaming` | Offline-to-online editorial finishing, VFX compositing, color grading, audio mixing, and streaming delivery |
