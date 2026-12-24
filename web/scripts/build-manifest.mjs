@@ -5,6 +5,8 @@ import { fileURLToPath } from "node:url";
 
 import { splitTableRow } from "../src/domain/markdown.ts";
 import { extractPreviewTerms } from "../src/domain/vocabGraph.ts";
+import { buildCards } from "./build-cards-manifest.mjs";
+import { buildGuides } from "./build-guides-manifest.mjs";
 
 const scriptDir = path.dirname(fileURLToPath(import.meta.url));
 const webDir = path.resolve(scriptDir, "..");
@@ -928,55 +930,6 @@ function buildVocabData() {
   };
 }
 
-function buildGuides() {
-  const guidesDir = path.join(repoDir, "guides");
-  if (!fs.existsSync(guidesDir)) return [];
-  const readmePath = path.join(guidesDir, "README.md");
-  const metaMap = new Map();
-  let rowCount = 0;
-
-  if (fs.existsSync(readmePath)) {
-    for (const rawLine of fs.readFileSync(readmePath, "utf8").split(/\r?\n/)) {
-      const line = rawLine.trim();
-      if (!line.startsWith("| [")) continue;
-      const cols = splitTableRow(line);
-      const linkMatch = /\[([^\]]+)\]\(([^)\s]+\.md)\)/.exec(cols[0] ?? "");
-      if (!linkMatch?.[2]) continue;
-      const slug = path.basename(linkMatch[2], ".md");
-      metaMap.set(slug, {
-        order: rowCount,
-        title: linkMatch[1].trim(),
-        category: cols[1],
-        summary: cols[2],
-      });
-      rowCount += 1;
-    }
-  }
-
-  const files = listSortedMarkdown("guides").filter((f) => f !== "README.md");
-  const guides = files.map((file) => {
-    const slug = file.slice(0, -3);
-    const relPath = `guides/${file}`;
-    const { content, lines, bytes, updatedAt } = readDocFile(relPath);
-    const meta = metaMap.get(slug);
-    return {
-      id: slug,
-      slug,
-      title: meta?.title || firstLineTitle(lines),
-      category: meta?.category || "Guide",
-      summary: meta?.summary || parseReadmeSummary(lines),
-      path: relPath,
-      lines: lines.length,
-      bytes,
-      updatedAt,
-      content,
-    };
-  });
-
-  const catalogOrder = (guide) => metaMap.get(guide.slug)?.order ?? Number.MAX_SAFE_INTEGER;
-  return guides.sort((a, b) => catalogOrder(a) - catalogOrder(b) || a.slug.localeCompare(b.slug));
-}
-
 function buildManifest() {
   const repoSlug = detectRepoSlug();
   const headSha = runGit(["rev-parse", "--short", "HEAD"]) || "main";
@@ -1000,7 +953,14 @@ function buildManifest() {
   const rulesDocs = buildRulesDocs(adapterFiles);
   const { vocabDomains, vocabularies, vocabPresets, vocabFlows, vocabularyIndex } =
     buildVocabData();
-  const guides = buildGuides();
+  const cards = buildCards({ repoDir, listSortedMarkdown, readDocFile });
+  const guides = buildGuides({
+    repoDir,
+    listSortedMarkdown,
+    readDocFile,
+    firstLineTitle,
+    parseReadmeSummary,
+  });
   const manifest = {
     repo: repoSlug,
     headSha,
@@ -1015,13 +975,14 @@ function buildManifest() {
     vocabPresets,
     vocabFlows,
     vocabularyIndex,
+    cards,
     guides,
   };
 
   fs.mkdirSync(outDir, { recursive: true });
   fs.writeFileSync(outFile, `${JSON.stringify(manifest, null, 2)}\n`, "utf8");
   process.stdout.write(
-    `manifest: repo=${repoSlug} head=${headSha} prompts=${prompts.length} adapters=${adapterFiles.length} rules=${rulesDocs.length} domains=${vocabDomains.length} vocabs=${vocabularies.length} presets=${vocabPresets.length} flows=${vocabFlows.length} guides=${guides.length}\n`,
+    `manifest: repo=${repoSlug} head=${headSha} prompts=${prompts.length} adapters=${adapterFiles.length} rules=${rulesDocs.length} cards=${cards.length} domains=${vocabDomains.length} vocabs=${vocabularies.length} presets=${vocabPresets.length} flows=${vocabFlows.length} guides=${guides.length}\n`,
   );
 }
 

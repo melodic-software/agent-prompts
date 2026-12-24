@@ -9,6 +9,7 @@ import { SwitchRow } from "./Switch.tsx";
 
 interface HeaderProps {
   readonly nav: ActiveTab;
+  readonly hasCards?: boolean;
   readonly hasGuides: boolean;
   readonly modKey: string;
   readonly themeMode: ThemeMode;
@@ -37,6 +38,7 @@ interface HeaderProps {
 
 const NAV_TABS: readonly (readonly [ActiveTab, string])[] = [
   ["prompts", "Prompts"],
+  ["cards", "Cards"],
   ["rules", "Rules"],
   ["vocabulary", "Vocabulary"],
   ["guides", "Guides"],
@@ -92,6 +94,7 @@ function ProfileStatusNotices(props: {
 export function Header(props: HeaderProps) {
   const {
     nav,
+    hasCards = true,
     hasGuides,
     modKey,
     themeMode,
@@ -134,7 +137,9 @@ export function Header(props: HeaderProps) {
       : overridesOn
         ? activeProfile.name
         : `${activeProfile.name} (off)`;
-  const visibleTabs = hasGuides ? NAV_TABS : NAV_TABS.filter(([tab]) => tab !== "guides");
+  const visibleTabs = NAV_TABS.filter(
+    ([tab]) => (tab !== "guides" || hasGuides) && (tab !== "cards" || hasCards),
+  );
   const defaultVocabCount = resolveVocabDocs(allVocabs, activeProfile.defaultVocabs ?? []).length;
 
   return (

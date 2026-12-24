@@ -646,4 +646,35 @@ describe("rendered views", () => {
     assert.match(html, /class="orch-preview"/);
     assert.match(html, /Copy Orchestrate Prompt/);
   });
+
+  test("CardsView renders lifecycle sequence, anytime controls, and sticky combine tray", async () => {
+    const selected = [manifest.cards[0].slug, manifest.cards.at(-1).slug];
+    const html = await render("CardsView", {
+      cards: manifest.cards,
+      state: {
+        stageFilter: "all",
+        setStageFilter() {},
+        search: "",
+        setSearch() {},
+        selectedSlugs: selected,
+        toggleSelect() {},
+        clearSelection() {},
+        clearFilters() {},
+        applyCardsRoute() {},
+        currentCardsRoute: { kind: "cards", stage: "all", sel: selected },
+      },
+      buildShareUrl: (route) => buildShareUrl("https://example.test/app/", route),
+      onCopyText() {},
+      onOpenDoc() {},
+    });
+    assert.match(html, /Injectable prompt cards/);
+    assert.match(html, /Lifecycle sequence \(0 Discover/);
+    assert.match(html, /Anytime session controls/);
+    assert.match(html, /data-testid="cards-stage-all"/);
+    assert.match(html, /data-testid="cards-stage-anytime"/);
+    assert.match(html, /data-testid="cards-tray"/);
+    assert.match(html, /2 selected/);
+    assert.match(html, /data-testid="copy-combined-cards"/);
+    assert.match(html, /Deep ref/);
+  });
 });

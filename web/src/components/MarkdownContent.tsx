@@ -57,7 +57,13 @@ function scrollToAnchorInContainer(container: HTMLElement, rawHash: string): str
 }
 
 function isActiveTab(value: string): value is ActiveTab {
-  return value === "prompts" || value === "rules" || value === "vocabulary" || value === "guides";
+  return (
+    value === "prompts" ||
+    value === "cards" ||
+    value === "rules" ||
+    value === "vocabulary" ||
+    value === "guides"
+  );
 }
 
 interface MarkdownNavigationOptions {

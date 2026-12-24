@@ -22,6 +22,8 @@ import { filterAndSortVocabDocs, filterVocabDocs } from "../src/domain/vocabular
 import { manifest } from "./support.mjs";
 
 const firstPrompt = manifest.prompts[0];
+const firstCard = manifest.cards[0];
+const secondCard = manifest.cards[1];
 const firstFlow = manifest.vocabFlows[0];
 const secondFlow = manifest.vocabFlows[1];
 const firstDomain = manifest.vocabDomains[0];
@@ -59,6 +61,14 @@ describe("routing parse and serialize round-trips", () => {
       {
         route: { kind: "prompts-catalog" },
         hash: "#/prompts",
+      },
+      {
+        route: { kind: "cards", stage: "all", sel: [] },
+        hash: "#/cards",
+      },
+      {
+        route: { kind: "cards", stage: "2 Design", sel: [firstCard.slug, secondCard.slug] },
+        hash: `#/cards?stage=2%20Design&sel=${firstCard.slug},${secondCard.slug}`,
       },
       {
         route: {
@@ -396,6 +406,17 @@ describe("routing parse and serialize round-trips", () => {
       /no-such-preset/,
     );
     assertFallback("#/nonexistent/path", { kind: "prompts-catalog" }, /nonexistent\/path/);
+    assertFallback(
+      "#/cards/no-such-card",
+      { kind: "cards", stage: "all", sel: [] },
+      /no-such-card/,
+    );
+    const singleCard = parseHashRoute(`#/cards/${firstCard.slug}`, manifest);
+    assert.deepEqual(singleCard, {
+      route: { kind: "cards", stage: "all", sel: [firstCard.slug] },
+      notice: null,
+      canonicalized: true,
+    });
   });
 
   test("supports extraPromptSlugs when parsing prompt routes", () => {
@@ -434,6 +455,9 @@ describe("history replacement policy and share URL builders", () => {
 
   test("shouldReplaceHistory replaces for query/filter/sel updates and pushes for navigation", () => {
     const catalog = { kind: "prompts-catalog" };
+    const cardsAll = { kind: "cards", stage: "all", sel: [] };
+    const cardsAllSel = { kind: "cards", stage: "all", sel: [firstCard.slug] };
+    const cardsDesign = { kind: "cards", stage: "2 Design", sel: [] };
     const promptA = { kind: "prompt", slug: firstPrompt.slug, sel: [] };
     const promptASel = { ...promptA, sel: [firstVocab.slug] };
     const promptGeneral = { kind: "prompt", slug: "__general__", sel: [] };
@@ -489,6 +513,9 @@ describe("history replacement policy and share URL builders", () => {
     };
 
     assert.equal(shouldReplaceHistory(null, catalog), true);
+    assert.equal(shouldReplaceHistory(catalog, cardsAll), false);
+    assert.equal(shouldReplaceHistory(cardsAll, cardsAllSel), true);
+    assert.equal(shouldReplaceHistory(cardsAll, cardsDesign), false);
     assert.equal(shouldReplaceHistory(catalog, promptA), false);
     assert.equal(shouldReplaceHistory(promptA, promptASel), true);
     assert.equal(shouldReplaceHistory(promptA, promptGeneral), false);

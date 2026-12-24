@@ -5,9 +5,8 @@ import {
   describeSavedProfile,
   EMPTY_SESSION_OVERRIDES,
 } from "../domain/effectiveSettings.ts";
-import { filterRulesDocs, matchesSearchTerms, parseSearchTerms } from "../domain/filter.ts";
 import { buildDocsByPath } from "../domain/markdown.ts";
-import { type AppRoute, buildShareUrl, findGuideBySlug } from "../domain/routing.ts";
+import { type AppRoute, buildShareUrl } from "../domain/routing.ts";
 import { createGeneralSessionItem } from "../domain/sources.ts";
 import type {
   ActiveTab,
@@ -32,6 +31,7 @@ import {
 } from "./storage.ts";
 import { restoreMissingItem, toggleInSet, undoToast } from "./uiHooks.ts";
 import { useAppShortcuts } from "./useAppShortcuts.ts";
+import { useCardsState } from "./useCardsState.ts";
 import { useProfilesState } from "./useProfilesState.ts";
 import { useToastStore } from "./useToast.ts";
 import {
@@ -73,6 +73,7 @@ export function useAppState(manifest: Manifest) {
   const [paramValues, setParamValues] = useState<ParamValuesMap>({});
   const [localPrompts, setLocalPrompts] = useState<readonly PromptItem[]>(initial.localPrompts);
   const docs = useDocPaneState(manifest);
+  const cards = useCardsState(manifest);
   const [pickerOpen, setPickerOpen] = useState(false);
   const [shortcutsOpen, setShortcutsOpen] = useState(false);
 
@@ -165,21 +166,6 @@ export function useAppState(manifest: Manifest) {
   const openPicker = useCallback(() => setPickerOpen(true), []);
   const openShortcuts = useCallback(() => setShortcutsOpen(true), []);
 
-  const effectiveRuleDoc = useMemo(() => {
-    const list = filterRulesDocs(manifest.rulesDocs, docs.ruleSearch);
-    return (
-      list.find((d) => d.id === docs.selectedRuleId) ?? list[0] ?? manifest.rulesDocs[0] ?? null
-    );
-  }, [manifest.rulesDocs, docs.ruleSearch, docs.selectedRuleId]);
-  const effectiveGuideDoc = useMemo(() => {
-    const terms = parseSearchTerms(docs.guidesSearch);
-    const list = manifest.guides.filter((g) =>
-      matchesSearchTerms([g.title, g.category, g.summary, g.content], terms),
-    );
-    const found = findGuideBySlug(list, docs.activeGuideId);
-    return found ?? list[0] ?? manifest.guides[0] ?? null;
-  }, [manifest.guides, docs.guidesSearch, docs.activeGuideId]);
-
   const currentRoute = deriveAppRoute({
     nav,
     view,
@@ -188,9 +174,10 @@ export function useAppState(manifest: Manifest) {
     activeRuleSection: docs.activeRuleSection,
     activeGuideId: docs.activeGuideId,
     activeGuideSection: docs.activeGuideSection,
-    effectiveRuleDoc,
-    effectiveGuideDoc,
+    effectiveRuleDoc: docs.effectiveRuleDoc,
+    effectiveGuideDoc: docs.effectiveGuideDoc,
     vocabRoute: vocab.currentVocabRoute,
+    cardsRoute: cards.currentCardsRoute,
     composerVocabSlugs: effectiveVocabSlugs,
   });
 
@@ -208,6 +195,7 @@ export function useAppState(manifest: Manifest) {
         setGuideDoc: docs.setGuideDoc,
         setPendingSection: docs.setPendingSection,
         applyVocabRoute: vocab.applyVocabRoute,
+        applyCardsRoute: cards.applyCardsRoute,
       }),
     showToast,
     searchTextKey: nav === "rules" ? docs.ruleSearch : nav === "guides" ? docs.guidesSearch : "",
@@ -429,6 +417,7 @@ export function useAppState(manifest: Manifest) {
     buildShareUrlForRoute,
     docsByPath,
     attachedVocabs,
+    cards,
     vocab,
     openDoc,
     attachVocabsToComposer,
