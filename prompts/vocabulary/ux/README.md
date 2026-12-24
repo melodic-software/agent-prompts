@@ -8,37 +8,37 @@ User research, information architecture, interaction flows, usability diagnostic
 
 | Title | File | Scope | Related | When to Load |
 | :--- | :--- | :--- | :--- | :--- |
-| User Research | [user-research.md](user-research.md) | Universal | `product-discovery`, `usability`, `information-architecture`, `experimentation` | Generative/formative/summative studies, contextual inquiry, diary studies, card sorting, Kano, and synthesis bias control |
+| User Research | [user-research.md](user-research.md) | Universal | `product-discovery`, `usability`, `information-architecture`, `experimentation` | Generative/formative/summative studies, contextual inquiry, diary studies, card sorting, tree testing, surveys, and synthesis bias control |
 
-### Interaction
+### Interaction Craft
 
 | Title | File | Scope | Related | When to Load |
 | :--- | :--- | :--- | :--- | :--- |
-| Information Architecture | [information-architecture.md](information-architecture.md) | Universal, Web | `user-flows`, `user-research`, `usability`, `layout` | Navigation, wayfinding, taxonomies, hierarchy, faceted browsing, and findability UX |
-| User Flows | [user-flows.md](user-flows.md) | Universal, Web | `information-architecture`, `forms`, `usability`, `ui-states` | Journeys, service blueprints, onboarding, multi-step funnels, branching paths, and recovery flows |
-| Usability | [usability.md](usability.md) | Universal | `user-research`, `ux-psychology`, `interaction`, `accessibility` | Heuristics, interaction principles, error prevention, learnability, severity rating, and diagnostic evaluation |
-| Interaction | [interaction.md](interaction.md) | Universal, Web | `usability`, `motion`, `ui-states`, `game-ui` | Affordances, feedback loops, direct manipulation, multimodal pointer/touch ergonomics, and responsiveness |
-| Forms | [forms.md](forms.md) | Web | `user-flows`, `ui-states`, `ux-writing`, `accessibility` | Input ergonomics, inline validation, progressive disclosure, masks, defaults, and submission states |
+| Information Architecture | [information-architecture.md](information-architecture.md) | Universal, Web | `user-flows`, `user-research`, `usability`, `layout`, `information-retrieval`, `ux-writing` | Taxonomies, content modeling, labeling, navigation, wayfinding, search ergonomics, faceted filtering, and findability UX |
+| User Flows | [user-flows.md](user-flows.md) | Universal, Web | `information-architecture`, `forms`, `usability`, `ui-states` | Journeys, service blueprints, onboarding, branching paths, handoff continuity, confirmation safeguards, and recovery flows |
+| Usability | [usability.md](usability.md) | Universal | `user-research`, `ux-psychology`, `interaction`, `accessibility` | Heuristics, ISO interaction principles, human-error proofing, usability testing, severity rating, and usability metrics |
+| Interaction | [interaction.md](interaction.md) | Universal, Web | `usability`, `motion`, `ui-states`, `game-ui`, `accessibility`, `data-visualization`, `ai-interaction-design` | Affordances, direct manipulation, perceived responsiveness, multimodal pointer/touch ergonomics, and layered overlays |
+| Forms | [forms.md](forms.md) | Web | `user-flows`, `ui-states`, `ux-writing`, `accessibility`, `internationalization` | Form layout, labeling, input ergonomics, autofill, inline validation, error recovery, multi-step branching, and submission resilience |
+| AI Interaction Design | [ai-interaction-design.md](ai-interaction-design.md) | Universal, AI | `agent-engineering`, `ai-reliability`, `ux-writing`, `ui-states`, `interaction`, `ethical-design` | Generative UI, mixed-initiative agency, trust calibration, streaming and multimodal ergonomics, context scaffolds, and human-in-the-loop review |
 
 ### Inclusive Craft
 
 | Title | File | Scope | Related | When to Load |
 | :--- | :--- | :--- | :--- | :--- |
-| Accessibility | [accessibility.md](accessibility.md) | Universal, Web | `color-design`, `interaction`, `forms`, `game-accessibility` | POUR/WCAG compliance, ARIA patterns, keyboard navigation, focus management, assistive tech, and cognitive access |
-| Internationalization | [internationalization.md](internationalization.md) | Universal, Web | `typography`, `ux-writing`, `layout`, `accessibility` | Localization, RTL mirroring, text expansion, locale formatting, pluralization, pseudolocalization, and scripts |
-| AI Interaction Design | [ai-interaction-design.md](ai-interaction-design.md) | AI, Web | `agent-engineering`, `ai-reliability`, `ux-writing`, `ui-states` | Generative UI, streaming affordances, reasoning transparency, confidence cues, human-in-the-loop review, and fallbacks |
+| Accessibility | [accessibility.md](accessibility.md) | Universal, Web | `color-design`, `interaction`, `forms`, `game-accessibility`, `ux-writing`, `visual-qa`, `motion`, `layout`, `design-styles`, `typography`, `design-systems`, `ui-states` | WCAG 2.2 / EN 301 549 conformance, ARIA/APG semantics, keyboard focus graphs, assistive tech, contrast/reflow, seizure/vestibular safety, and cognitive access |
+| Internationalization | [internationalization.md](internationalization.md) | Universal, Web | `typography`, `ux-writing`, `layout`, `accessibility`, `forms`, `visual-qa` | Localization, RTL/bidi mirroring, text expansion, CLDR formatting, MessageFormat 2 pluralization, IME/scripts, pseudolocalization, and cultural schemas |
 
 ### Behavioral Foundations
 
 | Title | File | Scope | Related | When to Load |
 | :--- | :--- | :--- | :--- | :--- |
-| UX Psychology | [ux-psychology.md](ux-psychology.md) | Universal | `usability`, `behavioral-design`, `visual-hierarchy`, `information-architecture` | Cognitive load, mental models, perceptual laws, satisficing, decision friction, and attention economics |
-| Behavioral Design | [behavioral-design.md](behavioral-design.md) | Universal | `ux-psychology`, `ethical-design`, `retention-mechanics`, `gamification` | Capability-opportunity-motivation models, habit formation, choice architecture, and friction tuning |
-| Ethical Design | [ethical-design.md](ethical-design.md) | Universal | `behavioral-design`, `privacy`, `retention-mechanics`, `accessibility` | Deceptive pattern detection, consent clarity, consequence scanning, calm technology, and AI persuasion safeguards |
+| UX Psychology | [ux-psychology.md](ux-psychology.md) | Universal | `usability`, `behavioral-design`, `visual-hierarchy`, `information-architecture` | Cognitive load, mental models, perceptual laws, cognitive biases, satisficing, and attention limits |
+| Behavioral Design | [behavioral-design.md](behavioral-design.md) | Universal | `ux-psychology`, `ethical-design`, `retention-mechanics`, `gamification` | Behavior diagnostic models (COM-B, B=MAP), habit formation, self-determination motivation, choice architecture, boosts, and friction calibration |
+| Ethical Design | [ethical-design.md](ethical-design.md) | Universal | `behavioral-design`, `privacy`, `retention-mechanics`, `accessibility`, `ai-interaction-design` | Deceptive pattern rejection, consent clarity, consequence scanning, calm technology, AI persuasion safeguards, and sustainable UX |
 
 ### Interface Copy
 
 | Title | File | Scope | Related | When to Load |
 | :--- | :--- | :--- | :--- | :--- |
-| Copywriting | [copywriting.md](copywriting.md) | Web | `ux-writing`, `behavioral-design`, `experimentation`, `ethical-design`, `marketing` | Competitive positioning, persuasive framing, conversion messaging, comprehension clarity, and rhetoric |
-| UX Writing | [ux-writing.md](ux-writing.md) | Universal, Web | `copywriting`, `forms`, `ui-states`, `internationalization` | UI microcopy, plain-language labels, empty-state guidance, actionable error messages, and voice/tone |
+| Copywriting | [copywriting.md](copywriting.md) | Universal, Web | `ux-writing`, `behavioral-design`, `experimentation`, `ethical-design`, `marketing` | Competitive positioning, value propositions, persuasive framing, message hierarchy, conversion copy, and rhetoric |
+| UX Writing | [ux-writing.md](ux-writing.md) | Universal, Web | `copywriting`, `forms`, `ui-states`, `internationalization`, `accessibility`, `information-architecture` | UI microcopy, plain-language labels, inclusive voice/tone, actionable errors, empty states, and localization-ready copy |

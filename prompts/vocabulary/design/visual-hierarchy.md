@@ -1,56 +1,73 @@
 # Visual Hierarchy
 
-## Focal Structure and Weight
+## Focal Structure
 
 - Visual entry point
 - Secondary and tertiary anchors
 - Visual weight
 - Figure–ground separation
-- Signal-to-noise ratio (SNR)
+- Visual signal-to-noise ratio (SNR)
 - Emphasis via weight, contrast, and tone (over size inflation)
+- Smallest effective difference (minimal perceptual contrast needed to separate layers)
+- Action-emphasis tiers (primary, secondary, tertiary, and destructive visual weight)
+- Container-nesting restraint (eliminating redundant box-in-a-box framing)
 - Squint test
 
 ## Gestalt Perceptual Grouping
 
-- Law of proximity
-- Law of similarity
-- Law of closure
-- Law of continuity (good continuation)
-- Law of common fate
-- Law of common region
+- Proximity
+- Similarity
+- Closure
+- Good continuation (continuity)
+- Common fate
+- Common region
 - Uniform connectedness
-- Law of Prägnanz (simplicity)
-- Symmetry and order
-- Past experience
+- Element connectedness (grouping distinct items via lines, connectors, or rules)
+- Synchrony (temporal grouping of elements changing simultaneously)
+- Prägnanz (good form / simplicity)
+- Symmetry and parallelism
+- Figure–ground cues (convexity, enclosure, relative area, and lower-region bias)
+- Past experience (familiarity bias in figure–ground assignment)
 
-## Reading and Scanning Patterns
+## Scanning Patterns
 
-- F-pattern scanning
-- Z-pattern scanning
+- F-pattern scanning (symptom of unformatted text blocks)
+- Z-pattern scanning (sparse-page layout heuristic)
 - Layer-cake scanning
 - Spotted scanning
+- Lawn-mower scanning (alternating row-by-row sweep across structured grids and comparison tables)
+- Pinball scanning (nonlinear gaze bouncing across heterogeneous cards and modular feeds)
+- Bypassing (skipping repetitive line prefixes or boilerplate headings)
 - Commitment reading
-- Gutenberg diagram
+- Gutenberg diagram (homogeneous print reading-gravity heuristic; overridden by visual salience)
+- Bidirectional scanning polarity (mirroring gaze entry and flow for RTL scripts)
 
-## Composition and Balance
+## Compositional Balance
 
 - Symmetrical balance
 - Asymmetrical balance
 - Radial balance
 - Visual tension
 - Visual rhythm and repetition
+- Scale contrast and proportional dominance (macro-to-micro hierarchy ratios)
 - Whitespace framing
-- Focal flow
+- Directional cues (leading lines and gaze cueing)
 
-## Optical Craft and Elevation
+## Optical Geometry
 
 - Optical vs. mathematical alignment
-- Optical center
+- Optical center (perceived visual center slightly above geometric midpoint)
 - Circular-vs.-square visual overshoot
-- Concentric corner radii across nested containers (outer = inner + padding)
+- Concentric corner radii across nested containers (`inner = max(0, outer - padding)`)
+
+## Surface Layering
+
 - Border vs. shadow separation
 - Layered elevation shadows
-- Inset top highlights
-- Surface elevation and depth layering
-- Atmospheric depth
+- Inset top highlights (specular upper-edge rim for raised surfaces)
+- Elevation plane hierarchy (base, raised, floating, and modal scrim tiers)
 - Dividers vs. whitespace separation
+- Progressive edge-fade scrims (masked scroll gradients softening clipped overflow edges)
+- Backdrop translucency attenuation (blur and luminance dimming separating floating chrome from scrolling content)
+- Composited blend isolation (preventing blend-mode bleed across layered surfaces)
+- Anchored contextual elevation (binding floating layers spatially to invoking triggers)

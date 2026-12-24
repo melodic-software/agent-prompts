@@ -361,7 +361,7 @@ describe("prompt assembly", () => {
     const taskPos = inlineOut.text.indexOf("## Task");
     const vocabPos = inlineOut.text.indexOf("## Domain Vocabulary");
     assert.ok(taskPos >= 0 && vocabPos > taskPos, "Domain Vocabulary should follow ## Task");
-    assert.match(inlineOut.text, /### Typography\n\n#### Type Anatomy and Classification/);
+    assert.match(inlineOut.text, /### Typography\n\n#### Letterform Anatomy/);
 
     const compactOut = assemble(item, {
       overrides: {

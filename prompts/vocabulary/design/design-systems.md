@@ -1,35 +1,51 @@
 # Design Systems
 
-## Token and Theming Architecture
+## Token Architecture
 
 - Three-tier token hierarchy (global/primitive → semantic/alias → component)
-- Vendor-neutral token interchange specification (DTCG)
+- W3C DTCG 2025.10 token specification (Format, Color, and Resolver modules for typed JSON interchange)
+- Composite design tokens (typed multi-property bundles for typography, shadow, border, gradient, and transition)
+- Token resolution order and contextual modifiers (DTCG Resolver sets, modifiers, contexts, and deterministic merge precedence)
+- Token naming taxonomy and schema validation (machine-enforced segment structure and `$deprecated` propagation)
 - Strict consumption boundary (semantic/component tokens over raw primitives)
-- Multi-axis theming (polarity, brand, high-contrast/forced-colors, density)
+- Orthogonal multi-axis theming (combining polarity, brand, contrast, and density modifiers without combinatorial duplication)
 - Inverted sub-theming zones (isolated dark-on-light or brand-surface scopes inheriting semantic tokens)
+- Runtime vs. build-time token binding (dynamic CSS custom properties and `light-dark()` switching vs. static compiled platform artifacts)
+- Derived token generation (computing state, tint, and contrast-paired foreground tokens from perceptual base ramps)
 - Unified foundation scales (color, type, space, radius, elevation, motion)
 - Single-source multi-platform token distribution
 
-## Component Composition and Contracts
+## Component Architecture
 
+- Multi-tier component taxonomy (foundations → headless/styled primitives → domain recipes and product sub-systems)
 - Atomic Design hierarchy (atoms, molecules, organisms, templates, pages)
+- Component anatomy specification (explicit named structural parts and sub-elements aligned with WAI-ARIA patterns)
 - Headless behavior primitives (decoupled state, keyboard, and semantics)
 - Compound component composition
 - Slot-based composition (over prop explosion)
-- Polymorphic element delegation
+- Polymorphic element rendering vs. child-element slot merging (avoiding wrapper-node bloat)
 - Controlled vs. uncontrolled state contracts
+- Prop API minimalism and discriminated state contracts (eliminating impossible boolean flag combinations)
 - Orthogonal variant matrices (size, intent, emphasis, state)
-- Encapsulated focus rings and hit-target expansion
-- Overlay portal and stacking-context isolation
+- Accessible-by-default primitive encapsulation (baked-in ARIA contracts, focus-ring tokens, and minimum hit targets)
+- Top-layer overlay isolation (native browser top layer via `<dialog>`, `popover`, and CSS anchor positioning over brittle `z-index` portals)
+- Controlled encapsulation styling hooks (CSS Shadow Parts `::part()`, Custom States `:state()`, and `@scope` lower-bound donut scoping)
+- Form-associated custom control contracts (native form participation, validation state, and reset hooks via `ElementInternals`)
+- Logical-property component encapsulation (inline/block CSS logical properties for zero-override RTL/writing-mode parity)
 - Deliberate style-override escape hatches vs. consistency guardrails
+- Interactive component documentation specs (live variant sandboxes, anatomy callouts, and usage guardrails)
 
-## Governance and Brownfield Evolution
+## System Governance
 
-- Design-to-code parity and single source of truth
+- Governance topology models (centralized core team vs. federated contributor guild vs. hybrid core-plus-federated)
+- Multi-brand and white-label token isolation (separating brand-mutable surface tokens from structurally invariant layout and accessibility tokens)
+- Design-to-code parity contracts (1:1 naming, variant APIs, and token bindings across design libraries and code)
 - Automated token and component drift auditing
+- Automated design-system linting (CI static checks rejecting raw color/spacing literals, deprecated tokens, and unapproved imports)
 - Contribution workflows and RFC review
-- Semantic versioning and changelog discipline
+- Component maturity lifecycle stages (experimental → beta → stable → deprecated → removed with exit gates)
+- Visual and API semantic versioning (distinguishing breaking contract/token changes from visual refinements, with side-by-side major coexistence)
 - Deprecation lifecycles with migration guides and automated codemods
-- Incremental strangler-fig brownfield adoption
-- Explicit escape-hatch tracking (over silent forks)
-- Adoption and override telemetry
+- Incremental strangler-fig brownfield adoption (coexisting legacy and system UI via scoped styles and cascade layers)
+- Governed escape-hatch auditing (tracking approved overrides over silent forks)
+- Instance detachment and adoption telemetry (measuring system coverage, detached design instances, and inline override density)

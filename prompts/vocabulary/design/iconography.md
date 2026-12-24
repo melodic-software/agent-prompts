@@ -1,51 +1,56 @@
 # Iconography
 
-## Optical Grids and Sizing Craft
+## Optical Grids
 
 - Keyline grid normalization (square, circle, portrait, and landscape bounding shapes equalizing perceived area)
 - Live area vs. trim padding (consistent optical breathing room inside canonical canvas bounds)
 - Optical overshoot compensation for curved, circular, triangular, and diagonal glyph silhouettes
-- Pixel-grid alignment and half-pixel (`0.5px`) stroke snapping for crisp odd-width rendering
+- Pixel-grid alignment and half-pixel (`0.5px`) stroke snapping (1× DPR odd-width center-stroke snapping)
 - Optical size variants (16px micro, 20px compact, 24px standard, and 48px display detail tiers)
-- Micro-size detail pruning and interior counter-space opening to prevent ink-trap muddying at 16px
+- Font-metric relative icon sizing (`1em`, `1cap`, `1ex` units scaling inline icons with user font-size zoom)
+- Micro-size detail pruning and interior counter-space opening (preventing counter collapse and anti-aliasing blur at 16px)
 - Optical weight balancing across dense multi-stroke glyphs vs. sparse minimal shapes
 - Optical center nudging for asymmetric directional centroids (play triangles, arrows, chevrons)
 - Baseline and cap-height vertical alignment for inline icon-to-text pairing
 - Orthogonal and 45-degree primary vector angles minimizing shallow-slope aliasing artifacts
 
-## Stroke Grammar and Visual Families
+## Stroke Grammar
 
 - Unified stroke-weight tokens scaled coherently across family sizes and density modes
+- Non-scaling stroke vector effect (`vector-effect="non-scaling-stroke"` preserving stroke width across viewBox scales vs. dedicated optical-size assets)
 - End-cap terminal grammar (butt, round, and square cap consistency encoding brand voice)
 - Corner join and miter-limit discipline (miter, round, and bevel vertex treatment)
 - Concentric interior-vs.-exterior corner radii across nested and framed icon primitives
 - Filled vs. outlined active-state pairing (matched optical mass across selected and resting states)
 - Multi-tone and duotone layering conventions (primary foreground stroke paired with translucent secondary fill)
-- Negative-space cutout gaps around overlapping badges, diagonal disable slashes, and layered elements
+- Internal glyph negative-space knockouts (cutout clearance around crossing strokes and diagonal disable slashes)
+- External status-badge attachment anchors (consistent quadrant, scale, and cutout clearance for dots and counters)
 - Metaphor recognizability and cross-cultural visual literacy (avoiding region-specific visual puns)
 - Icon-plus-label pairing for novel, destructive, or ambiguous actions (icon-only reserved for universal idioms)
-- Status-badge attachment anchors (consistent quadrant, scale, and cutout clearance for dots and counters)
 
-## Vector Hygiene and Asset Engineering
+## Vector Asset Engineering
 
 - Normalized canonical `viewBox` coordinate grids shared across every icon in a family
+- Centered-stroke SVG normalization (converting editor inside/outside strokes to centered paths or expanded outlines)
 - Vector boolean path flattening (union, subtract, intersect, and exclude into minimal clean geometry)
-- Winding-rule discipline (`nonzero` vs. `evenodd` fill rules preventing inverted inner cutouts)
+- Winding-rule discipline (`nonzero` opposite-winding contours for outline-font and native-renderer portability over `evenodd`)
 - Live-stroke delivery (dynamic weight theming) vs. expanded-outline baking (pixel-locked rendering) tradeoffs
 - Anchor-point minimization and extrema-placed Bézier handles for clean curve interpolation
+- Morph-compatible path topology (matched subpath count, anchor count, and winding direction for vector state transitions)
 - Zero residual transform matrices (baked translations, rotations, and scale flips directly in path coordinates)
 - `currentColor` stroke and fill inheritance with CSS custom-property hooks for multi-tone theming
-- SVG `<symbol>` sprite sheets vs. tree-shakeable inline vector component bundling
-- Automated SVG sanitization stripping editor metadata, unused definitions, and hardcoded inline fills
-- Multi-channel signed distance field (MSDF) icon atlases for resolution-independent GPU scaling
+- SVG `<symbol>` sprite sheets and `<use>` encapsulation boundaries (same-origin/Shadow DOM styling limits) vs. tree-shakeable inline vector bundling
+- CSS `mask-image` monochrome icon delivery (minimal DOM and Shadow DOM safety; requires system-color fill for forced-colors survival)
+- Variable symbol font axes (registered OpenType `wght`/`opsz` and custom grade/fill axes vs. static icon-font rendering and FOUT liabilities)
+- Automated SVG build optimization (coordinate precision quantization, `<defs>`/`id` collision prefixing, stripping editor metadata and hardcoded fills)
+- SVG XSS security sanitization (stripping `<script>`, inline `on*` handlers, `<foreignObject>`, and `javascript:`/`data:` `href` vectors on untrusted ingestion)
+- Adaptive SVG favicons and maskable app icons (embedded `prefers-color-scheme` SVG favicon and Web App Manifest `purpose: "maskable"` 80% safe zone with opaque bleed)
 
-## Semantics, Directionality, and Accessibility
+## Icon Semantics
 
-- Semantic standalone icons (explicit accessible name via label or visually hidden text) vs. decorative exclusion (`aria-hidden="true"`)
+- Standalone informative `<svg role="img">` (`aria-label` or `<title>` + `aria-labelledby`) vs. decorative `aria-hidden="true"` (`focusable="false"`) inside labeled controls
 - Glyph-level directional mirroring flags (flipping directional arrow vectors while locking clock, checkmark, media-play, and physical-handedness glyphs)
-- Non-text UI contrast conformance (minimum 3:1 contrast against adjacent surfaces across every interactive state)
-- Forced-colors and high-contrast-mode foreground token preservation (`CanvasText` / `LinkText` inheritance)
-- Interactive hit-target expansion (24×24 minimum / 44×44 touch targets decoupled from compact glyph bounds)
-- Keyboard-focus and hover tooltip disclosure for icon-only toolbar controls
-- Reduced-motion snap fallbacks for morphing and animated state-transition icons
-- Semantic-intent naming taxonomy (naming icons by function over literal shape for safe metaphor updates)
+- Active-state and informative-glyph non-text contrast conformance (minimum 3:1 against adjacent surfaces per WCAG 1.4.11; inactive controls exempt)
+- Forced-colors icon foreground preservation (SVG `currentColor` with CSS system keywords `CanvasText`/`ButtonText`/`LinkText`/`GrayText` and `mask-image` fallback)
+- Icon path-morph and draw-on state transitions with instant-swap reduced-motion fallback
+- Two-tier icon naming taxonomy (literal canonical glyph IDs in the asset library mapped to semantic-intent alias tokens at the system layer)

@@ -1,33 +1,49 @@
 # UI States
 
+## State Modeling
+
+- Finite state machine / statechart modeling (hierarchical and parallel states; zero impossible boolean combinations)
+- Compound / orthogonal state composition (selected + hover + focus-visible, invalid + focused)
+
 ## Interactive Control States
 
 - Default / resting
 - Hover
 - Focus
-- Keyboard-triggered focus ring
-- Descendant-focused container state
-- Active / pressed
+- Focus-visible state (`:focus-visible` modality-aware indicator)
+- Focus-within container state (`:focus-within`)
+- Active / activating (`:active`)
+- Toggled / pressed state (`aria-pressed`, distinct from transient `:active`)
 - Selected, checked, and current (active route/item)
 - Indeterminate / mixed (partial multi-selection)
+- Expanded / collapsed state (`aria-expanded`, `:open`)
+- Open / modal / top-layer overlay state (`:popover-open`, `:modal`)
+- Inert / background-blocked state (`inert` attribute, `[inert]` selector)
+- Target / fragment-highlighted state (`:target`)
 - Visited
-- Dragging / grabbed and drop-target
+- Dragging / valid vs. invalid drop-target state
+- Pristine / untouched vs. touched / blurred field state
+- Pre-interaction vs. user-invalid / user-valid state (`:user-invalid`, `:user-valid`, `aria-invalid`)
+- Placeholder-shown vs. autofilled state (`:placeholder-shown`, `:autofill`)
+- Custom element internal state (`ElementInternals.states`, `:state()`)
 
-## Availability and Permission States
+## Availability States
 
 - Enabled
-- Disabled (with rationale when non-obvious)
+- Disabled vs. focusable disabled (`aria-disabled` with discoverable rationale)
 - Read-only
 - Permission-gated (explaining access path)
 - Locked, archived, and deprecated
 
-## Async, Lifecycle, and Continuity States
+## Async Lifecycle States
 
 - Idle
 - Initial loading vs. background refresh
+- Region-scoped busy state (`aria-busy`)
+- In-flight submitting / double-submit locked control state
 - Streaming / incremental-generation state (progressive partial content with stop control)
 - Optimistic pending with deterministic rollback
-- Pending-deletion undo state (grace-period soft delete before irreversible commit)
+- Pending-deletion grace state (undo window before irreversible commit)
 - Unsaved / dirty
 - Actively saving
 - Concurrent-edit and live-presence state (collaborative cursors, lock indicators, merge cues)
@@ -35,29 +51,23 @@
 - Retrying / backoff
 - Cancelled and confirmed
 - Stale / revalidating (opacity-hold background refresh without skeleton flash)
-- Stable item identity (no reshuffling under active updates)
-- Scroll anchoring and scroll-position restoration
-- State persistence and restoration across reloads
-- URL as shareable view state
-- Task resumption latency minimization
 
-## Data and Boundary States
+## Data Boundary States
 
-- Explicit state-machine modeling (eliminating impossible boolean combinations)
-- Complete state coverage
 - Ideal / populated state
+- Sparse / partial-data state (incomplete or lightly populated view)
 - Empty / zero-data (first-time, zero search results, cleared, no access)
 - Single-item state
 - High-density / maximum-load state
-- Partial / truncated / long-content overflow state (with full-value reveal)
+- Truncated / long-content overflow state (with full-value reveal)
+- Not-found / deleted-resource state (404 / tombstone)
 - Missing media and avatar initial fallbacks
 
-## Failure and Connectivity States
+## Fault Recovery States
 
-- Inline field validation error
-- Form-level summary error
+- Field and group validation error state (`aria-invalid`, summary anchor cues)
 - Partial batch failure
 - Degraded / fallback mode
 - Rate-limited / throttled
-- Offline / disconnected, local-first queue, and reconnecting
+- Offline / disconnected, queued, and reconnecting
 - Session-expired (with state preservation)

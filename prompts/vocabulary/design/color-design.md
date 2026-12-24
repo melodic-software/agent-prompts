@@ -1,50 +1,61 @@
 # Color Design
 
-## Color Theory and Harmony
+## Chromatic Foundations
 
 - Hue, chroma, and lightness
-- Achromatic surfaces and pure neutrals
+- Tinted vs. achromatic neutrals (intentional hue undertone over flat gray)
 - Tints, shades, and tones
 - Additive vs. subtractive color mixing
-- Color temperature
+- Perceptual color temperature (warm–cool hue polarity)
 - Monochromatic, analogous, complementary, split-complementary, and triadic harmony
-- 60–30–10 proportional distribution
-- Warm and cool tinted neutrals (over flat grays)
+- 60–30–10 chromatic proportion (neutral, secondary, accent)
 - Tonal ramps and lightness ladders
-- Saturation discipline
+- Chroma restraint (reserving peak chroma for focal actions)
 - Gradients and multi-point mesh gradients
+- Perceptual interpolation spaces (OKLab/OKLCH gradients avoiding the sRGB gray dead zone)
+- Polar hue-path interpolation (shorter, longer, increasing, and decreasing wheel arcs)
+- Perceptual color mixing (deriving tints, shades, and translucent blends in OKLab/OKLCH)
 
-## Perceptual Spaces and Contrast
+## Perceptual Contrast
 
-- Perceptually uniform color spaces (OKLCH, OKLab, HCL)
+- Perceptually uniform UI spaces (OKLCH, OKLab; over legacy HSL)
 - Hue–luminance parity (equalizing perceived brightness across yellow, cyan, and blue accents)
-- Luminance contrast ratio
-- Polarity-aware perceptual contrast (APCA)
+- Hue-dependent chroma gamut ceilings (yellow and cyan clipping earlier than blue and red at matched lightness)
+- Helmholtz–Kohlrausch effect (high-chroma hues reading brighter than equal-luminance neutrals)
+- Luminance contrast ratio (WCAG 2.2 text 4.5:1 / 3:1 large; non-text UI 3:1)
+- Polarity-aware perceptual contrast (APCA `Lc` advisory craft alongside normative WCAG 2.2)
 - Simultaneous contrast
 - Afterimage effects
 - Bezold effect
 - Chromatic vibration
-- Astigmatism halation (pure-black glare)
-- Color-vision deficiency (protanopia, deuteranopia, tritanopia, achromatopsia)
+- Dark-mode halation (bright-on-pure-black optical irradiation, aggravated by astigmatism)
+- Color-vision deficiency (protan, deutan, and tritan anomalies, dichromacy, and achromatopsia)
 - Equiluminance / isoluminance (two colors equally light but different in hue; their border looks weak, and movement looks slower)
 
-## Semantic Roles and Palettes
+## Semantic Palettes
 
 - Primary and accent roles
-- Neutral ramp
+- Neutral surface, border, and ink scale roles
 - Surface and container roles
 - On-surface foreground roles
+- Semantic foreground–background pairing contracts (verified ink-on-surface pairs)
+- Automatic contrast-paired ink selection (choosing highest-contrast foreground against dynamic backgrounds)
+- Relative channel derivation (computing hover, subtle-surface, and border steps from base L/C/H channels)
+- Interactive state ramps (rest, hover, active, selected, visited, and focus-ring tokens)
+- Border contrast tiers (structural hairline vs. 3:1 interactive control boundaries)
 - Feedback and status semantics (success, warning, danger, info)
 - Overlays and contrast scrims
-- Non-color redundant cues
+- Status hue redundancy (pairing feedback color with icon, label, or shape)
 
-## Polarity and Surface Tinting
+## Adaptive Polarity
 
 - Light, dark, and system polarity
+- Polarity-paired token resolution (declarative light/dark value switching tied to active scheme)
 - Dark-mode parity (crafted, not merely inverted)
 - Dark-mode chroma desaturation
 - Lighter-surface elevation tinting in dark mode (over heavy shadows)
 - Translucent state-layer overlays (hover, focus, pressed)
 - Native control polarity parity
-- High-contrast and forced-colors adaptation
-- Wide-gamut display awareness and perceptual gamut mapping (Display P3 to sRGB without hue shift)
+- Increased-contrast palette tier (author-boosted text, border, and focus contrast for high-contrast preference)
+- Forced-colors system-color resilience (preserving transparent borders and current-color icons under OS palette override)
+- Progressive wide-gamut enhancement (sRGB-safe baseline chroma expanded on wide-gamut displays to prevent channel-clipping hue shifts)

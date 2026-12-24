@@ -1,50 +1,61 @@
 # Design Styles
 
-## Modernist and Structural Aesthetics
+## Modernist Structural Aesthetics
 
 - Swiss / International Typographic Style
 - Bauhaus geometric functionalism
 - Minimalism (reductive restraint)
+- Warm tactile minimalism (soft tinted neutrals, editorial warmth, organic pacing over sterile voids)
 - Editorial and magazine grid craft
 - Utilitarian and industrial clarity
-- Brutalism and neo-brutalism (raw borders, hard offset shadows, stark contrast)
+- Functionalist industrial UI (honest structure, neutral housing, restrained functional accent controls)
+- Hardware-inspired instrument UI (tactile dials, recessed readouts, bezel cues, physical status indicators)
+- Web brutalism (raw unstyled utilitarian structure)
+- Neo-brutalism (curated thick borders, zero-blur offset shadows, bold saturated fills)
 - Monochrome and duotone systems
 - High-density workstation and terminal aesthetics
 
-## Depth, Tactility, and Surface Materials
+## Surface Tactility
 
 - Flat design (zero-depth geometric clarity)
-- Semi-flat layered elevation
-- Skeuomorphism (real-world material metaphors)
-- Neumorphism / soft UI (extruded low-contrast relief)
+- Flat 2.0 / semi-flat elevation (subtle shadows and edge cues restoring interactive signifiers)
+- Skeuomorphism (real-world physical surface metaphors)
+- Neumorphism / soft UI (extruded low-contrast relief requiring explicit 3:1 contrast borders on controls)
 - Claymorphism (plump, rounded, soft-shaded 3D surfaces)
+- Glossy gel-era UI (translucent buttons, specular top highlights, luminous gloss)
 - Glassmorphism and translucent surface blur (frosted glass)
-- Continuous-curvature corners (superellipse / squircle)
+- Optical refraction and specular glass (edge lensing, dynamic rim highlights, depth-aware frosted translucency)
+- Adaptive foreground vibrancy (backdrop-aware ink contrast and saturation boosting over translucent layers)
+- Reduced-transparency surface fallbacks (opaque high-contrast substitutions honoring reduced-transparency preferences)
+- Spatial volumetric depth planes (floating translucent chrome suspended over recessed content canvases)
+- Tactile micro-bevels and recessed wells (subtle inner shadow and top-edge highlight pairing for raised or inset controls)
+- Parametric corner geometries (superellipse, squircle, bevel, scoop, notch)
 - Hairline borders (crisp 1px/sub-pixel surface edge definition)
 - Subtle surface noise and grain (tactile finish and gradient-banding mitigation)
 - Tactile paper and print-inspired surfaces (risograph, letterpress, halftone)
-- Ambient dark-luxe (deep surfaces, hairline highlights, restrained glow)
+- Luminous dark-surface craft (deep tinted surfaces, specular rim hairlines, restrained ambient glow)
 
-## Expressive, Retro, and Illustrative Aesthetics
+## Expressive Retro Aesthetics
 
 - Maximalism (layered ornament and expressive density)
+- Postmodern geometric ornament (bold primary contrasts, playful squiggles, asymmetric pattern breaks)
 - Collage and mixed-media composition
-- Hand-drawn, sketchy, and organic-line styles
+- Editorial hand-drawn UI illustration (organic ink accents paired with crisp interface chrome)
 - Biomorphic and fluid organic shapes
 - Isometric and axonometric illustration
-- Pixel art and low-fidelity retro interfaces
-- Retrofuturism (the future as an earlier era imagined it; name the era)
-- Synthwave (dark 1980s revival: pink beside cyan neon, line grids, striped sun, chrome letters)
-- Vaporwave (dreamlike mall and early-computer nostalgia: marble busts, checkered floors, pink, violet, turquoise)
+- Low-fidelity bitmap UI (dithered chrome, pixel borders, retro desktop window metaphors)
+- Retrofuturist UI revivals (period-grounded graphic and interface palette homages)
+- Synthwave UI palette (dark 1980s revival: pink beside cyan neon, perspective grids, chrome accents)
+- Vaporwave UI palette (early-computer nostalgia: checkered grids, pastel pink, violet, turquoise)
 - Kinetic and expressive typography
 
-## Visual Direction and Look Development
+## UI Look Development
 
-- Look development (early material, palette, and silhouette calibration)
+- UI look development (early surface, palette, and silhouette calibration)
 - Moodboard and visual-reference anchoring
-- Rapid visual thumbnailing and style-tile exploration
+- Style tiles (device-agnostic palette, typography, and surface mood specimens)
+- Element collages (modular UI component fragments testing aesthetic tone outside fixed page layouts)
 - Style-vs.-usability contrast discipline
+- Signifier preservation across stylized surfaces (verifying interactive affordance and 3:1 non-text boundary contrast)
 - Decorative-vs.-structural ornament balance
-- Brand personality expressed through shape language (sharp, soft, geometric, organic)
-- Iconography and illustration voice harmony
-- Cross-surface aesthetic consistency
+- UI shape grammar (corner radius, stroke weight, and container profile personality)

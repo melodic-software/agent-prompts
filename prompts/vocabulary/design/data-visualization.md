@@ -1,22 +1,22 @@
 # Data Visualization
 
-## Perceptual Encoding and Channels
+## Perceptual Encoding
 
-- Marks and visual channels
-- Magnitude vs. identity channels
+- Grammar of Graphics (layered marks, statistical transforms, scales, coordinates, facets)
+- Marks and visual channels (magnitude vs. identity encodings)
 - Preattentive attributes (position, length, angle, area, hue, luminance, shape)
-- Cleveland–McGill perceptual ranking (aligned position/length over area/volume/saturation)
+- Cleveland–McGill perceptual ranking (aligned position > unaligned position > length/angle > area > volume/saturation)
 - Redundant multi-channel encoding
-- Emphasis encoding (single accent series against de-emphasized neutral context)
-- Surface-gap mark separation (background gap or ring instead of dark bar strokes)
-- Opt-in ordered directional texture backup (45-deg/135-deg tone-on-tone fills for CVD, print, and forced-colors; off by default for vestibular safety)
+- Focus-plus-context spotlight highlighting (accent series over muted neutral context)
+- Adjacent mark contrast separation (background gutters or 3:1 contrasting borders, WCAG 1.4.11)
+- Opt-in hatching and pattern fills (low-contrast CVD/print/forced-colors backup, avoiding pattern glare and moiré visual stress)
 
-## Chart Selection and Composition
+## Chart Taxonomy
 
 - Task-matched chart selection
 - Line and area charts (continuous trends)
-- Banking to 45° aspect-ratio slope calibration (Cleveland)
-- Bar and lollipop charts (categorical magnitude)
+- Aspect-ratio slope banking (Cleveland 45° heuristic calibrated with visible baselines and slope-ratio perception)
+- Bar, lollipop, and Cleveland dot plots (categorical magnitude; dot plots for honest non-zero baselines)
 - Scatter and bubble plots (correlation)
 - Distribution plots (histogram, box, violin, beeswarm, ECDF)
 - Slopegraphs and bullet graphs
@@ -24,14 +24,13 @@
 - Micro/macro readings (dense detail resolving into coherent macro structure, Tufte)
 - Sparklines and horizon charts
 - Stat tiles (value, delta, sparkline), KPI rows, and hero figures
-- Progress meters, meter lists, and thin vs. tall segmented bars
+- Part-to-whole bars (100% stacked, waffle, Marimekko) and progress meters
 - Heatmap and matrix plots
-- Choropleth vs. proportional-symbol vs. cartogram tradeoffs
-- Table-view accessibility twin paired with charts
-- Accessible chart alt-text formula (chart type, data scope, primary takeaway, data table link)
+- Hierarchical and flow charts (treemap, sunburst, icicle, Sankey, alluvial, chord, node-link)
+- Choropleth vs. proportional-symbol vs. cartogram tradeoffs (normalized rates and Modifiable Areal Unit Problem awareness)
 - Author-driven vs. martini glass structure (the maker fixes the order of the facts vs. a guided path that opens into free exploring)
 
-## Integrity and Clarity
+## Visual Integrity
 
 - Data–ink ratio
 - Chartjunk elimination
@@ -43,27 +42,43 @@
 - Area-vs.-radius scaling honesty
 - Overplotting mitigation (opacity, jitter, hexbin, contour)
 - Solid hairline gridlines vs. dashed lines reserved for projections and thresholds
-- Direct labeling (over distant legends)
-- Selective direct labeling and overflow-safe label suppression
+- Direct labeling (over distant legends) with overflow-safe selective suppression
 - Narrative annotation layers
 - Data freshness and provenance footers (as-of timestamp, refresh cadence, source)
-- Proportional display figures vs. tabular column figures (`tabular-nums` in tables and axis ticks)
+- Tabular lining numerals (`tabular-nums`) on axis ticks, tooltips, and live KPI readouts (anti-jitter alignment)
 - Animated transition vs. staged animation (movement carries one chart state into the next vs. shows the change one step at a time)
 - Congruence principle vs. apprehension principle (a moving picture matches the structure of what it explains vs. is slow and simple enough to take in)
 
-## Uncertainty, Palettes, and Exploration
+## Uncertainty Encoding
 
-- Error bars and confidence intervals
+- Error bars and confidence intervals (mitigating within-the-bar bias and binary-cliff misinterpretation)
+- Quantile dotplots and gradient plots (frequency-framed uncertainty avoiding within-the-bar bias)
 - Uncertainty bands and fan charts
 - Hypothetical outcome plots (HOPs)
+
+## Data Palettes
+
+- Perceptually uniform colormaps (monotonic luminance; avoiding rainbow/jet false boundaries)
 - Color-blind-safe sequential, diverging, and categorical palettes
-- Series-count ladder and categorical hue ceiling (folding long tails or faceting instead of adding hues)
+- Categorical hue ceiling (6–8 distinguishable hues; fold long tails or facet)
 - Entity-stable color assignment (binding hue to identity rather than filter rank)
-- Nominal value-ramp anti-pattern (avoiding magnitude lightness ramps on unordered categories)
+- Unordered categorical hue mapping (avoiding sequential lightness ramps on nominal data)
 - Status-vs.-identity color separation
 - Neutral-midpoint warm–cool diverging polarity
+
+## Interactive Exploration
+
 - Overview first, zoom and filter, details on demand
-- Linked brushing and cross-filtering
-- Crosshair X-snapping and unified multi-series tooltips (values leading labels)
-- Expanded hit targets and Voronoi nearest-point selection (>= 24px dense scatter targets)
-- Global dashboard filter bar with synchronized cross-chart state
+- Linked brushing, cross-filtering, and global dashboard filter bars with synchronized cross-chart state
+- Crosshair X-snapping and unified multi-series tooltips (swatch, label, right-aligned tabular value)
+- Voronoi / Delaunay nearest-point hit tessellation (dense scatter and line selection)
+- Responsive chart adaptation (viewport-driven orientation flip, label pruning, legend reflow, facet collapse)
+- Live-stream chart stability (rolling windows, axis-range hysteresis, pause-to-inspect controls per WCAG 2.2.2)
+
+## Accessible Charts
+
+- Table-view accessibility twin paired with charts
+- Accessible chart alt-text formula (chart type, data scope, primary takeaway, data table link)
+- Four-level semantic chart description (construction, statistical extrema, perceptual trends, domain context)
+- Keyboard structural chart navigation (serial and hierarchical arrow-key traversal with visible focus rings)
+- Data sonification and multimodal chart access (pitch/tempo/timbre trend mapping, screen-reader data tree)

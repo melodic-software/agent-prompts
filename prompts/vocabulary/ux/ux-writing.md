@@ -1,45 +1,55 @@
 # UX Writing
 
-## Microcopy and Scannability
+## Scannable Microcopy
 
 - Front-loaded scannable labels
 - Inverted pyramid structure
 - Verb-first explicit calls to action ("Delete project" over "OK")
 - One verb per action (consistent action labeling)
-- Action-consequence verb parity on destructive dialogs
-- Let the layout explain (structural reduction of explanatory prose)
-- Concise scannability and word economy
+- Action-outcome verb parity (matching trigger, dialog CTA, and feedback verbs)
+- Self-evident layout over instructional prose (designing out needless explanations)
 - Sentence-case consistency
+- UI punctuation discipline (omitting terminal periods on standalone labels, buttons, and headings)
+- Numerals for scannability (digits over spelled-out counts and metrics)
 - Parallel phrasing across sibling labels and lists
 - Self-descriptive link text (no generic "click here" or "learn more")
-- Alt-text and `aria-label` microcopy parity
+- Device-agnostic and sensory-neutral copy ("Select" over "Click"/"Tap"; no spatial-only cues like "above")
+- Functional alt-text and screen-reader microcopy (purpose over visual description, aligned with visible labels)
 
-## Voice, Tone, and Clarity
+## Voice, Tone, Plain Language
 
 - Voice (consistent identity) vs. tone (contextual empathy)
-- Active voice
-- ISO 24495-1 plain-language principles (findable, understandable, usable, relevant)
+- Tone-of-voice dimensions (formal/casual, serious/funny, respectful/irreverent, enthusiastic/matter-of-fact)
+- Emotional-journey tone spectrum (calibrating warmth and gravity across onboarding, success, and failure)
+- Grammatical-person consistency ("My" ownership vs. "Your" assistant pronoun discipline)
+- Active voice (using passive selectively to soften blame-free errors)
+- ISO 24495-1 plain-language principles (relevant, findable, understandable, usable)
+- Reading-level targeting and plain-sentence discipline (short single-idea sentences, avoiding nested clauses)
+- Inclusive, bias-free language (gender-neutral pronouns, non-ableist idioms, culturally neutral defaults)
+- Localization-ready source copy (no idioms, puns, or regional slang)
 - Cloze and highlighter comprehension testing
 - Consistent terminology (zero synonym drift)
-- Product glossary and ubiquitous domain language
+- Product glossary and UI word list (approved vs. avoided terms)
+- Internal-jargon elimination (user mental-model terms over system internals; define unavoidable domain terms)
 - Voice chart and editorial style guide
 - Content-first design
-- Jargon elimination
+- Content audit and UX content scorecard (evaluating live strings for clarity, tone, consistency, accessibility)
 
 ## Messaging Patterns
 
 - Constructive 3-part error messages (what failed, why, exact recovery action)
 - Blame-free error phrasing
+- Technical-error translation (human impact and recovery upfront with expandable diagnostic detail)
 - Actionable empty states (explain value and primary creation path)
 - Success confirmation clarity (what changed and undo or next step)
 - Honest status and progress copy
-- Confirmation copy clarity and destructive-warning specificity
-- Placeholder vs. inline example-value discipline
+- Notification and alert microcopy (front-loaded summary, explicit action, urgency-matched cadence)
+- Destructive-warning specificity (named object, irreversible consequence, unambiguous confirm/cancel pair)
+- Persistent helper copy over placeholder instructions (format examples outside inputs)
 
-## Help and Global Readiness
+## Contextual Guidance
 
 - Layered help (inline hint → tooltip → contextual reference)
-- Progressive microcopy
-- Localization-ready source copy (no idioms, no puns)
-- Parameterized full sentences (zero fragment concatenation)
-- Explicit pluralization strings
+- Just-in-time constraint microcopy (revealing rules and limits at point of interaction)
+- Permission-priming microcopy (pre-prompt value explanation before OS/browser access requests)
+- Conversational turn-taking and repair prompts (cooperative principle, honest fallback copy)

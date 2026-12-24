@@ -112,7 +112,7 @@ describe("vocabulary domain helpers", () => {
     assert.match(section, /^## Domain Vocabulary\n\n/);
     assert.match(section, /brownfield/i);
     assert.match(section, /greenfield/i);
-    assert.match(section, /### Typography\n\n#### Type Anatomy and Classification/);
+    assert.match(section, /### Typography\n\n#### Letterform Anatomy/);
     assert.match(section, /### Color Design\n\n#### /);
     assert.equal((section.match(/^## Domain Vocabulary$/gm) ?? []).length, 1);
   });
