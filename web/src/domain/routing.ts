@@ -1,3 +1,4 @@
+import { parseCardsHashRoute, serializeCardsHashRoute } from "./cards.ts";
 import { GENERAL_SLUG } from "./sources.ts";
 import type { Manifest, RuleDoc } from "./types.ts";
 import {
@@ -8,6 +9,7 @@ import {
 
 export type AppRoute =
   | { readonly kind: "prompts-catalog" }
+  | { readonly kind: "cards"; readonly stage: string; readonly sel: readonly string[] }
   | { readonly kind: "prompt"; readonly slug: string; readonly sel: readonly string[] }
   | { readonly kind: "rule"; readonly rulePath: string; readonly section: string | null }
   | {
@@ -45,6 +47,7 @@ export type AppRoute =
   | { readonly kind: "guide"; readonly slug: string; readonly section: string | null };
 
 export type VocabRoute = Extract<AppRoute, { readonly kind: `vocab-${string}` }>;
+export type CardsRoute = Extract<AppRoute, { readonly kind: "cards" }>;
 
 export interface ParsedRouteResult {
   readonly route: AppRoute;
@@ -328,6 +331,8 @@ export function serializeRoute(route: AppRoute): string {
   switch (route.kind) {
     case "prompts-catalog":
       return "#/prompts";
+    case "cards":
+      return serializeCardsHashRoute(route.stage, filterShareableSel(route.sel));
     case "prompt": {
       if (!route.slug || isLocalSlug(route.slug)) return "#/prompts";
       const slug = route.slug === GENERAL_SLUG ? GENERAL_ALIAS : route.slug;
@@ -387,7 +392,10 @@ export function parseHashRoute(
   let parsed: PartialRoute;
   if (!root) parsed = ok({ kind: "prompts-catalog" });
   else if (root === "prompts") parsed = parsePromptRoute(rest, ctx, extraPromptSlugs);
-  else if (root === "rules") parsed = parseRuleRoute(rest, ctx);
+  else if (root === "cards") {
+    const { stage, sel, notice } = parseCardsHashRoute(rest, params, manifest.cards);
+    parsed = { route: { kind: "cards", stage, sel }, notice };
+  } else if (root === "rules") parsed = parseRuleRoute(rest, ctx);
   else if (root === "vocabulary") parsed = parseVocabRoute(rest, ctx);
   else if (root === "guides") parsed = parseGuideRoute(rest, ctx);
   else {
@@ -418,6 +426,8 @@ function routeHistoryKey(route: AppRoute): string {
     case "prompts-catalog":
     case "vocab-lists":
       return route.kind;
+    case "cards":
+      return `cards\0${route.stage}`;
     case "prompt":
       return `prompt\0${canonicalPromptSlug(route.slug)}`;
     case "rule":

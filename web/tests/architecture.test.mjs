@@ -5,6 +5,7 @@ import path from "node:path";
 import { describe, test } from "node:test";
 import { fileURLToPath } from "node:url";
 
+import { ALL_CARD_STAGES } from "../src/domain/cards.ts";
 import { splitTableRow } from "../src/domain/markdown.ts";
 import { manifest } from "./support.mjs";
 
@@ -350,6 +351,34 @@ describe("web architecture invariants", () => {
 
     assert.ok(guideFiles.length >= 1, "Expected at least one operator guide under guides/");
     assert.deepEqual(manifestGuidePaths, guideFiles);
+  });
+
+  test("generated manifest covers every prompts/cards/<slug>.md card 1:1 with valid stages and owners", () => {
+    const cardsDir = path.join(repoDir, "prompts", "cards");
+    const cardFiles = sorted(listMarkdown(cardsDir).map((name) => `prompts/cards/${name}`));
+    const manifestCardPaths = sorted(manifest.cards.map((card) => card.path));
+    assert.ok(cardFiles.length >= 1, "Expected at least one injectable prompt card");
+    assert.deepEqual(manifestCardPaths, cardFiles);
+
+    const rulePaths = new Set(manifest.rulesDocs.map((doc) => doc.path));
+    const seenSlugs = new Set();
+    for (const card of manifest.cards) {
+      assert.ok(!seenSlugs.has(card.slug), `Duplicate card slug "${card.slug}"`);
+      seenSlugs.add(card.slug);
+      assert.ok(
+        ALL_CARD_STAGES.includes(card.stage),
+        `Card "${card.slug}" has unknown stage "${card.stage}"`,
+      );
+      assert.ok(
+        card.words > 0 && card.words <= 95,
+        `Card "${card.slug}" exceeds 95w cap (${card.words}w)`,
+      );
+      assert.ok(card.whenToUse.length > 0, `Card "${card.slug}" requires whenToUse`);
+      assert.ok(
+        rulePaths.has(card.deepOwnerPath),
+        `Card "${card.slug}" deepOwnerPath "${card.deepOwnerPath}" not found in manifest.rulesDocs`,
+      );
+    }
   });
 
   test("task catalog lists every parameter that a task prompt defines", () => {

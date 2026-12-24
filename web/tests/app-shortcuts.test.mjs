@@ -110,5 +110,18 @@ describe("useAppShortcuts", () => {
     const catalogCopy = await press(copyKeys);
     assert.equal(catalogCopy.defaultPrevented, false);
     assert.equal(copied.length, 2);
+
+    let cardsSearchFocused = 0;
+    fakes.document.getElementById = (id) =>
+      id === "cardsSearch"
+        ? {
+            focus() {
+              cardsSearchFocused += 1;
+            },
+          }
+        : null;
+    const slashOnCards = await press({ key: "/" });
+    assert.equal(slashOnCards.defaultPrevented, true);
+    assert.equal(cardsSearchFocused, 1);
   });
 });

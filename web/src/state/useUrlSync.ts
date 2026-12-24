@@ -1,8 +1,10 @@
-import { useCallback, useEffect, useEffectEvent, useRef, useState } from "react";
+import { useCallback, useEffect, useEffectEvent, useMemo, useRef, useState } from "react";
 
 import { sameStringList } from "../domain/assembleHelpers.ts";
+import { filterRulesDocs, matchesSearchTerms, parseSearchTerms } from "../domain/filter.ts";
 import {
   type AppRoute,
+  type CardsRoute,
   defaultPagesBaseUrl,
   findGuideBySlug,
   findRuleDocByRoutePath,
@@ -77,6 +79,19 @@ export function useDocPaneState(manifest: Manifest) {
     setPendingHash(section ? { tab, id, hash: section, nonce: Date.now() } : null);
   }, []);
 
+  const effectiveRuleDoc = useMemo(() => {
+    const list = filterRulesDocs(manifest.rulesDocs, ruleSearch);
+    return list.find((d) => d.id === selectedRuleId) ?? list[0] ?? manifest.rulesDocs[0] ?? null;
+  }, [manifest.rulesDocs, ruleSearch, selectedRuleId]);
+
+  const effectiveGuideDoc = useMemo(() => {
+    const terms = parseSearchTerms(guidesSearch);
+    const list = manifest.guides.filter((g) =>
+      matchesSearchTerms([g.title, g.category, g.summary, g.content], terms),
+    );
+    return findGuideBySlug(list, activeGuideId) ?? list[0] ?? manifest.guides[0] ?? null;
+  }, [manifest.guides, guidesSearch, activeGuideId]);
+
   return {
     selectedRuleId,
     setSelectedRuleId,
@@ -90,6 +105,8 @@ export function useDocPaneState(manifest: Manifest) {
     setActiveGuideSection,
     guidesSearch,
     setGuidesSearch,
+    effectiveRuleDoc,
+    effectiveGuideDoc,
     pendingHash,
     clearPendingHash,
     setRuleDoc,
@@ -137,7 +154,8 @@ export function useThemeAndTitleSync(
   }, [themeMode, reportStorageResult]);
 
   useEffect(() => {
-    if (nav === "rules") document.title = "Rules — Agent prompts";
+    if (nav === "cards") document.title = "Cards — Agent prompts";
+    else if (nav === "rules") document.title = "Rules — Agent prompts";
     else if (nav === "vocabulary") document.title = "Vocabulary — Agent prompts";
     else if (nav === "guides") document.title = "Guides — Agent prompts";
     else if (view === "catalog") document.title = "Agent prompts";
@@ -170,10 +188,12 @@ export interface DeriveAppRouteInput {
   readonly effectiveRuleDoc: RuleDoc | null;
   readonly effectiveGuideDoc: Manifest["guides"][number] | null;
   readonly vocabRoute: VocabRoute;
+  readonly cardsRoute: CardsRoute;
   readonly composerVocabSlugs: readonly string[];
 }
 
 export function deriveAppRoute(input: DeriveAppRouteInput): AppRoute {
+  if (input.nav === "cards") return input.cardsRoute;
   if (input.nav === "vocabulary") return input.vocabRoute;
   if (input.nav === "rules") {
     const doc = input.effectiveRuleDoc;
@@ -206,6 +226,7 @@ export interface AppRouteDispatchDeps {
   readonly setGuideDoc: (slug: string, section: string | null) => void;
   readonly setPendingSection: (tab: ActiveTab, id: string, section: string | null) => void;
   readonly applyVocabRoute: (route: VocabRoute) => void;
+  readonly applyCardsRoute: (route: CardsRoute) => void;
 }
 
 function applyPromptRouteVocabs(prev: SessionOverrides, sel: readonly string[]): SessionOverrides {
@@ -239,6 +260,12 @@ export function dispatchAppRoute(next: AppRoute, deps: AppRouteDispatchDeps): vo
   if (next.kind === "prompts-catalog") {
     deps.setNav("prompts");
     deps.setView("catalog");
+    scrollWindowToTop();
+    return;
+  }
+  if (next.kind === "cards") {
+    deps.setNav("cards");
+    deps.applyCardsRoute(next);
     scrollWindowToTop();
     return;
   }

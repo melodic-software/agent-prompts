@@ -21,6 +21,7 @@ Closed category set: `Code Quality`, `Performance`, `Testing`, `UX & Copy`, `Age
 | [apply-simplified-technical-english](apply-simplified-technical-english/README.md) | UX & Copy | Overrides / Standalone | `verbatim.md` | None (verbatim) | None | Thomas Yu (`@tommyyu`) / `@karpathy` |
 | [audit-agent-harness](audit-agent-harness/README.md) | Agent Ops | Task | `prompt.md` | `SCOPE`, `AUDIT_SURFACE`, `UNATTENDED_RUNS`, `OUTPUT_MODE`, `HARNESS_OVERLAY` | `claude-code` | Lance Martin (adapted from claude.dev Unhobbling Agent Harnesses) |
 | [audit-analysis-fidelity](audit-analysis-fidelity/README.md) | Code Quality | Task | `prompt.md` | `TARGET_ARTIFACTS`, `MAX_FINDINGS` | None | Original (`agent-prompts`) |
+| [audit-blast-radius](audit-blast-radius/README.md) | Code Quality | Task | `prompt.md`, `verbatim.md` | `TARGET_CHANGE`, `PROOF_FLOOR`, `OUTPUT_MODE` | None | Lauren Tan (`@poteto`) / `pstack` |
 | [audit-branch-security](audit-branch-security/README.md) | Code Quality | Task | `prompt.md` | `BASE_REF`, `FOCUS_AREAS`, `CONFIDENCE_FLOOR` | None | Original (`agent-prompts`) |
 | [audit-codebase-simplification](audit-codebase-simplification/README.md) | Code Quality | Task | `prompt.md`, `verbatim.md` | `SCOPE`, `STACK_FOCUS`, `OUTPUT_MODE` | None | Jakub Krehel (`@jakubkrehel`) |
 | [audit-dependencies](audit-dependencies/README.md) | Code Quality | Task | `prompt.md`, `verbatim.md` | `SCOPE`, `OPTIMIZE_FOR`, `OUTPUT_MODE` | None | Chris (`@_khrus`) |
@@ -38,6 +39,7 @@ Closed category set: `Code Quality`, `Performance`, `Testing`, `UX & Copy`, `Age
 | [research-topic-verified](research-topic-verified/README.md) | Agent Ops | Task | `prompt.md` | `RESEARCH_QUESTION`, `DECISION_CONTEXT`, `RECENCY_WINDOW` | None | Original (`agent-prompts`) |
 | [rethink-project](rethink-project/README.md) | Code Quality | Task | `verbatim.md` | None (verbatim) | `antigravity`, `claude-code` | Gabriel (`@gabriel1`) via Owen Gretzinger |
 | [select-domain-vocabulary](select-domain-vocabulary/README.md) | Agent Ops | Task | `prompt.md` | `PROJECT_BRIEF`, `DOMAINS`, `SCOPE_CONSTRAINTS`, `MODE`, `MAX_SLICES_PER_PACKAGE` | None | Original (`agent-prompts`) |
+| [sharpen-prompt](sharpen-prompt/README.md) | Agent Ops | Task | `prompt.md`, `verbatim.md` | `DRAFT_PROMPT`, `PROTOTYPE_EXPERIMENTS` | None | Lauren Tan (`@poteto`) / `pstack` |
 | [simplify-repository](simplify-repository/README.md) | Code Quality | Task | `prompt.md` | `SCOPE`, `INCLUDE_DOCS`, `VERIFY_LEVEL`, `DELIVERY_MODE`, `HARNESS_OVERLAY` | `antigravity`, `claude-code` | Original (`agent-prompts`) |
 | [tighten-copywriting](tighten-copywriting/README.md) | UX & Copy | Task | `prompt.md`, `verbatim.md` | `SCOPE`, `AUDIENCE`, `OUTPUT_MODE` | None | Dave Jeffery (`@DaveJ`) |
 

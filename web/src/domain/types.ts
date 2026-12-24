@@ -1,4 +1,6 @@
-export type ActiveTab = "prompts" | "rules" | "vocabulary" | "guides";
+export type ActiveTab = "prompts" | "cards" | "rules" | "vocabulary" | "guides";
+export type CardStage =
+  "0 Discover" | "1 Prototype" | "2 Design" | "3 Implement" | "4 Verify" | "5 Deliver" | "Anytime";
 export type DeliveryMode = "ask-before-merge" | "end-to-end" | "ask-before-commit" | "read-only";
 
 export type ContextLoading = "progressive" | "exhaustive";
@@ -165,6 +167,24 @@ export interface VocabInspectContext {
   readonly slugs: readonly string[];
 }
 
+export interface PromptCard {
+  readonly slug: string;
+  readonly stage: CardStage;
+  readonly stageOrder: number;
+  readonly catalogOrder: number;
+  readonly isAnytime: boolean;
+  readonly title: string;
+  readonly whenToUse: string;
+  readonly deepOwnerPath: string;
+  readonly deepOwnerLabel: string;
+  readonly path: string;
+  readonly words: number;
+  readonly lines: number;
+  readonly bytes: number;
+  readonly updatedAt: string;
+  readonly content: string;
+}
+
 interface GuideDoc {
   readonly id: string;
   readonly slug: string;
@@ -197,6 +217,7 @@ export interface Manifest {
   readonly vocabPresets: readonly VocabPreset[];
   readonly vocabFlows: readonly VocabFlow[];
   readonly vocabularyIndex: RuleDoc;
+  readonly cards: readonly PromptCard[];
   readonly guides: readonly GuideDoc[];
 }
 
