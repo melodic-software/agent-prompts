@@ -18,6 +18,7 @@ import {
 import { Icon } from "./Icons.tsx";
 import { MarkdownView } from "./MarkdownContent.tsx";
 import { RenderViewToggle } from "./SegmentedControl.tsx";
+import { VocabSelectToggle } from "./VocabCard.tsx";
 
 const RELATED_PREVIEW_CAP = 6;
 
@@ -277,14 +278,11 @@ export function VocabInspector(props: VocabInspectorProps) {
             </div>
 
             <div className="inspector-actions">
-              <button
-                type="button"
-                className={`vocab-select-toggle ${selected ? "selected" : ""}`}
-                aria-pressed={selected}
-                onClick={() => onToggleSelect(doc.slug)}
-              >
-                {selected ? "✓ Selected" : "+ Select"}
-              </button>
+              <VocabSelectToggle
+                slug={doc.slug}
+                selected={selected}
+                onToggleSelect={onToggleSelect}
+              />
               <button
                 type="button"
                 className="btn btn-primary btn-sm"

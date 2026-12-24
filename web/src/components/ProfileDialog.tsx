@@ -13,6 +13,7 @@ import type {
 import { resolveVocabSlugs } from "../domain/vocabulary.ts";
 import { Icon } from "./Icons.tsx";
 import { ProfileSidebar, ProfileVocabField } from "./ProfileVocabField.tsx";
+import { SwitchRow } from "./Switch.tsx";
 
 interface ProfileDialogProps {
   readonly open: boolean;
@@ -286,42 +287,30 @@ export function ProfileDialog(props: ProfileDialogProps) {
                 />
 
                 <div className="two-col">
-                  <div className="switch-row profile-switch-box">
-                    <span>Include universal rules</span>
-                    <button
-                      type="button"
-                      role="switch"
-                      disabled={readOnly}
-                      aria-checked={draft.wrapperOn}
-                      className="switch-btn"
-                      aria-label="Default include universal rules"
-                      onClick={() => setDraft({ ...draft, wrapperOn: !draft.wrapperOn })}
-                    />
-                  </div>
-                  <div className="switch-row profile-switch-box">
-                    <span>Coding style defaults</span>
-                    <button
-                      type="button"
-                      role="switch"
-                      disabled={readOnly}
-                      aria-checked={Boolean(draft.codingStyleOn)}
-                      className="switch-btn"
-                      aria-label="Default coding style preferences"
-                      onClick={() => setDraft({ ...draft, codingStyleOn: !draft.codingStyleOn })}
-                    />
-                  </div>
-                  <div className="switch-row profile-switch-box">
-                    <span>80% STE voice</span>
-                    <button
-                      type="button"
-                      role="switch"
-                      disabled={readOnly}
-                      aria-checked={draft.voiceSteOn}
-                      className="switch-btn"
-                      aria-label="Default 80% STE voice override"
-                      onClick={() => setDraft({ ...draft, voiceSteOn: !draft.voiceSteOn })}
-                    />
-                  </div>
+                  <SwitchRow
+                    title="Include universal rules"
+                    className="profile-switch-box"
+                    label="Default include universal rules"
+                    checked={draft.wrapperOn}
+                    disabled={readOnly}
+                    onToggle={() => setDraft({ ...draft, wrapperOn: !draft.wrapperOn })}
+                  />
+                  <SwitchRow
+                    title="Coding style defaults"
+                    className="profile-switch-box"
+                    label="Default coding style preferences"
+                    checked={Boolean(draft.codingStyleOn)}
+                    disabled={readOnly}
+                    onToggle={() => setDraft({ ...draft, codingStyleOn: !draft.codingStyleOn })}
+                  />
+                  <SwitchRow
+                    title="80% STE voice"
+                    className="profile-switch-box"
+                    label="Default 80% STE voice override"
+                    checked={draft.voiceSteOn}
+                    disabled={readOnly}
+                    onToggle={() => setDraft({ ...draft, voiceSteOn: !draft.voiceSteOn })}
+                  />
                 </div>
 
                 <div className="field">

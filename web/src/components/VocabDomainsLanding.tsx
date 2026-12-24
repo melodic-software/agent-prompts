@@ -4,11 +4,11 @@ import type { VocabDoc, VocabDomain, VocabInspectContext } from "../domain/types
 import {
   filterAndSortVocabDocs,
   getAdjacentDomains,
-  getRelatedVocabs,
   groupDomainsByFamily,
 } from "../domain/vocabulary.ts";
 import { SearchField } from "./SearchField.tsx";
 import { VocabCard } from "./VocabCard.tsx";
+import { VocabDocItems } from "./VocabDocItems.tsx";
 
 const NO_SELECTION: ReadonlySet<string> = new Set();
 
@@ -157,23 +157,19 @@ export function VocabDomainsLanding(props: VocabDomainsLandingProps) {
               </button>
             </div>
           ) : (
-            <div className="vocab-cards-grid">
-              {instantMatches.map((doc) => {
-                const rel = getRelatedVocabs(doc.slug, allVocabs, relatedGraph, vocabBySlug);
-                return (
-                  <VocabCard
-                    key={doc.slug}
-                    doc={doc}
-                    selected={selectedVocabSet.has(doc.slug)}
-                    showDomainBadge
-                    relatedDocs={[...rel.sameDomain, ...rel.crossDomain]}
-                    onToggleSelect={onToggleSelect}
-                    onInspect={(slug) => onInspect(slug, searchInspectContext)}
-                    onCopySingle={onCopySingle}
-                  />
-                );
-              })}
-            </div>
+            <VocabDocItems
+              docs={instantMatches}
+              density="cards"
+              showDomainBadge
+              inspectContext={searchInspectContext}
+              allVocabs={allVocabs}
+              vocabBySlug={vocabBySlug}
+              selectedVocabSet={selectedVocabSet}
+              relatedGraph={relatedGraph}
+              onToggleSelect={onToggleSelect}
+              onInspect={onInspect}
+              onCopySingle={onCopySingle}
+            />
           )}
         </section>
       ) : (

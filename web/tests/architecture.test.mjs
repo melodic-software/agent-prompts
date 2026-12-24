@@ -5,6 +5,7 @@ import path from "node:path";
 import { describe, test } from "node:test";
 import { fileURLToPath } from "node:url";
 
+import { splitTableRow } from "../src/domain/markdown.ts";
 import { manifest } from "./support.mjs";
 
 const testDir = path.dirname(fileURLToPath(import.meta.url));
@@ -349,5 +350,21 @@ describe("web architecture invariants", () => {
 
     assert.ok(guideFiles.length >= 1, "Expected at least one operator guide under guides/");
     assert.deepEqual(manifestGuidePaths, guideFiles);
+  });
+
+  test("task catalog lists every parameter that a task prompt defines", () => {
+    const catalog = fs.readFileSync(path.join(repoDir, "tasks", "README.md"), "utf8");
+    const listed = new Map(
+      Array.from(catalog.matchAll(/^\| \[([\w-]+)\].*$/gm), ([row, slug]) => [
+        slug,
+        Array.from(splitTableRow(row)[4].matchAll(/`(\w+)`/g), (match) => match[1]),
+      ]),
+    );
+    const defined = manifest.prompts.filter((prompt) => listed.has(prompt.slug));
+    assert.equal(defined.length, listed.size);
+    assert.deepEqual(
+      defined.map(({ slug, params }) => [slug, params.map((param) => param.name)]),
+      defined.map(({ slug }) => [slug, listed.get(slug)]),
+    );
   });
 });

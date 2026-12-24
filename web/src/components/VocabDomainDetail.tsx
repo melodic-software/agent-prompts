@@ -1,14 +1,11 @@
 import { useMemo } from "react";
 
 import type { VocabDensity, VocabDoc, VocabDomain, VocabInspectContext } from "../domain/types.ts";
-import {
-  filterAndSortVocabDocs,
-  getAdjacentDomains,
-  getRelatedVocabs,
-} from "../domain/vocabulary.ts";
+import { filterAndSortVocabDocs, getAdjacentDomains } from "../domain/vocabulary.ts";
 import { SearchField } from "./SearchField.tsx";
 import { VocabDensityToggle } from "./SegmentedControl.tsx";
-import { VocabCard, VocabCompactRow } from "./VocabCard.tsx";
+import { VocabDocItems } from "./VocabDocItems.tsx";
+import { VocabScopePills } from "./VocabScopePills.tsx";
 
 interface VocabDomainDetailProps {
   readonly domain: VocabDomain;
@@ -240,37 +237,14 @@ export function VocabDomainDetail(props: VocabDomainDetailProps) {
           ))}
         </div>
 
-        <div className="pill-wrap">
-          <span className="filter-label">Scope</span>
-          <button
-            type="button"
-            className={`scope-pill ${scope === "all" ? "active" : ""}`}
-            aria-pressed={scope === "all"}
-            onClick={() => onScopeChange("all")}
-          >
-            All scopes
-          </button>
-          {domain.scopes.map((sc) => (
-            <button
-              key={sc}
-              type="button"
-              className={`scope-pill ${scope === sc ? "active" : ""}`}
-              aria-pressed={scope === sc}
-              onClick={() => onScopeChange(sc)}
-            >
-              {sc}
-            </button>
-          ))}
-          <span className="filter-divider" aria-hidden="true" />
-          <button
-            type="button"
-            className={`scope-pill ${onlySelected ? "active" : ""}`}
-            aria-pressed={onlySelected}
-            onClick={() => onOnlySelectedChange(!onlySelected)}
-          >
-            Selected in domain ({selectedInDomain})
-          </button>
-        </div>
+        <VocabScopePills
+          scopes={domain.scopes}
+          scope={scope}
+          onlySelected={onlySelected}
+          selectedLabel={`Selected in domain (${selectedInDomain})`}
+          onScopeChange={onScopeChange}
+          onOnlySelectedChange={onOnlySelectedChange}
+        />
       </section>
 
       {filtered.length === 0 ? (
@@ -293,38 +267,19 @@ export function VocabDomainDetail(props: VocabDomainDetailProps) {
                   </h3>
                 </div>
               </div>
-              {density === "cards" ? (
-                <div className="vocab-cards-grid">
-                  {groupItems.map((doc) => {
-                    const rel = getRelatedVocabs(doc.slug, allVocabs, relatedGraph, vocabBySlug);
-                    return (
-                      <VocabCard
-                        key={doc.slug}
-                        doc={doc}
-                        selected={selectedVocabSet.has(doc.slug)}
-                        showDomainBadge={false}
-                        relatedDocs={[...rel.sameDomain, ...rel.crossDomain]}
-                        onToggleSelect={onToggleSelect}
-                        onInspect={(slug) => onInspect(slug, inspectContext)}
-                        onCopySingle={onCopySingle}
-                      />
-                    );
-                  })}
-                </div>
-              ) : (
-                <div className="vocab-compact-list">
-                  {groupItems.map((doc) => (
-                    <VocabCompactRow
-                      key={doc.slug}
-                      doc={doc}
-                      selected={selectedVocabSet.has(doc.slug)}
-                      onToggleSelect={onToggleSelect}
-                      onInspect={(slug) => onInspect(slug, inspectContext)}
-                      onCopySingle={onCopySingle}
-                    />
-                  ))}
-                </div>
-              )}
+              <VocabDocItems
+                docs={groupItems}
+                density={density}
+                showDomainBadge={false}
+                inspectContext={inspectContext}
+                allVocabs={allVocabs}
+                vocabBySlug={vocabBySlug}
+                selectedVocabSet={selectedVocabSet}
+                relatedGraph={relatedGraph}
+                onToggleSelect={onToggleSelect}
+                onInspect={onInspect}
+                onCopySingle={onCopySingle}
+              />
             </section>
           );
         })

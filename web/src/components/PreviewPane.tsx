@@ -13,6 +13,7 @@ import type {
 import { Icon } from "./Icons.tsx";
 import { MarkdownView, useMarkdownNavigation } from "./MarkdownContent.tsx";
 import { RenderViewToggle, SegmentedControl } from "./SegmentedControl.tsx";
+import { Switch } from "./Switch.tsx";
 
 interface PreviewPaneProps {
   readonly manifest: Manifest;
@@ -76,14 +77,7 @@ function PreviewBody(props: PreviewBodyProps) {
           {renderView === "raw" ? (
             <div style={{ display: "inline-flex", alignItems: "center", gap: 8 }}>
               <span>Wrap lines</span>
-              <button
-                type="button"
-                role="switch"
-                aria-checked={wrapLines}
-                className="switch-btn"
-                aria-label="Wrap long lines"
-                onClick={onToggleWrap}
-              />
+              <Switch checked={wrapLines} label="Wrap long lines" onToggle={onToggleWrap} />
             </div>
           ) : (
             <span className="field-hint">Copy prompt always copies exact raw Markdown</span>

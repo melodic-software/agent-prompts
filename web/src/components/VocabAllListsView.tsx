@@ -11,12 +11,12 @@ import type {
 import {
   CANONICAL_VOCAB_SCOPES,
   filterAndSortVocabDocs,
-  getRelatedVocabs,
   groupDomainsByFamily,
 } from "../domain/vocabulary.ts";
 import { SearchField } from "./SearchField.tsx";
 import { VocabDensityToggle } from "./SegmentedControl.tsx";
-import { VocabCard, VocabCompactRow } from "./VocabCard.tsx";
+import { VocabDocItems } from "./VocabDocItems.tsx";
+import { VocabScopePills } from "./VocabScopePills.tsx";
 
 const PAGE_SIZE = 24;
 
@@ -219,37 +219,14 @@ export function VocabAllListsView(props: VocabAllListsViewProps) {
           <VocabDensityToggle value={density} onChange={onDensityChange} />
         </div>
 
-        <div className="pill-wrap">
-          <span className="filter-label">Scope</span>
-          <button
-            type="button"
-            className={`scope-pill ${effectiveScope === "all" ? "active" : ""}`}
-            aria-pressed={effectiveScope === "all"}
-            onClick={() => onScopeChange("all")}
-          >
-            All scopes
-          </button>
-          {availableScopes.map((sc) => (
-            <button
-              key={sc}
-              type="button"
-              className={`scope-pill ${effectiveScope === sc ? "active" : ""}`}
-              aria-pressed={effectiveScope === sc}
-              onClick={() => onScopeChange(sc)}
-            >
-              {sc}
-            </button>
-          ))}
-          <span className="filter-divider" aria-hidden="true" />
-          <button
-            type="button"
-            className={`scope-pill ${onlySelected ? "active" : ""}`}
-            aria-pressed={onlySelected}
-            onClick={() => onOnlySelectedChange(!onlySelected)}
-          >
-            Selected only ({selectedVocabSet.size})
-          </button>
-        </div>
+        <VocabScopePills
+          scopes={availableScopes}
+          scope={effectiveScope}
+          onlySelected={onlySelected}
+          selectedLabel={`Selected only (${selectedVocabSet.size})`}
+          onScopeChange={onScopeChange}
+          onOnlySelectedChange={onOnlySelectedChange}
+        />
       </section>
 
       {paged.pageItems.length === 0 ? (
@@ -259,37 +236,21 @@ export function VocabAllListsView(props: VocabAllListsViewProps) {
             Reset filters
           </button>
         </div>
-      ) : density === "cards" ? (
-        <section className="vocab-cards-grid" aria-label="Vocabulary lists">
-          {paged.pageItems.map((doc) => {
-            const rel = getRelatedVocabs(doc.slug, allVocabs, relatedGraph, vocabBySlug);
-            return (
-              <VocabCard
-                key={doc.slug}
-                doc={doc}
-                selected={selectedVocabSet.has(doc.slug)}
-                showDomainBadge
-                relatedDocs={[...rel.sameDomain, ...rel.crossDomain]}
-                onToggleSelect={onToggleSelect}
-                onInspect={(slug) => onInspect(slug, inspectContext)}
-                onCopySingle={onCopySingle}
-              />
-            );
-          })}
-        </section>
       ) : (
-        <section className="vocab-compact-list" aria-label="Vocabulary lists">
-          {paged.pageItems.map((doc) => (
-            <VocabCompactRow
-              key={doc.slug}
-              doc={doc}
-              selected={selectedVocabSet.has(doc.slug)}
-              onToggleSelect={onToggleSelect}
-              onInspect={(slug) => onInspect(slug, inspectContext)}
-              onCopySingle={onCopySingle}
-            />
-          ))}
-        </section>
+        <VocabDocItems
+          docs={paged.pageItems}
+          density={density}
+          sectionLabel="Vocabulary lists"
+          showDomainBadge
+          inspectContext={inspectContext}
+          allVocabs={allVocabs}
+          vocabBySlug={vocabBySlug}
+          selectedVocabSet={selectedVocabSet}
+          relatedGraph={relatedGraph}
+          onToggleSelect={onToggleSelect}
+          onInspect={onInspect}
+          onCopySingle={onCopySingle}
+        />
       )}
 
       {paged.showPager ? (

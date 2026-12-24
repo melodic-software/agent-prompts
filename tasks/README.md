@@ -17,7 +17,7 @@ Closed category set: `Code Quality`, `Performance`, `Testing`, `UX & Copy`, `Age
 
 | Task Slice | Category | Slot | Files | Key Parameters | Harness Overlays | Source |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| [ablate-agent-text](ablate-agent-text/README.md) | Agent Ops | Task | `prompt.md`, `verbatim.md` | `SCOPE`, `TASK_COUNT`, `REPLICATES`, `PRUNE_RULE`, `CONDITIONS`, `OUTPUT_MODE` | `antigravity`, `claude-code`, `cursor` | Lauren Tan (`@poteto`) |
+| [ablate-agent-text](ablate-agent-text/README.md) | Agent Ops | Task | `prompt.md`, `verbatim.md` | `SCOPE`, `TASK_COUNT`, `REPLICATES`, `PRUNE_RULE`, `CONDITIONS`, `OUTPUT_MODE`, `HARNESS_OVERLAY` | `antigravity`, `claude-code`, `cursor` | Lauren Tan (`@poteto`) |
 | [apply-simplified-technical-english](apply-simplified-technical-english/README.md) | UX & Copy | Overrides / Standalone | `verbatim.md` | None (verbatim) | None | Thomas Yu (`@tommyyu`) / `@karpathy` |
 | [audit-agent-harness](audit-agent-harness/README.md) | Agent Ops | Task | `prompt.md` | `SCOPE`, `AUDIT_SURFACE`, `UNATTENDED_RUNS`, `OUTPUT_MODE`, `HARNESS_OVERLAY` | `claude-code` | Lance Martin (adapted from claude.dev Unhobbling Agent Harnesses) |
 | [audit-analysis-fidelity](audit-analysis-fidelity/README.md) | Code Quality | Task | `prompt.md` | `TARGET_ARTIFACTS`, `MAX_FINDINGS` | None | Original (`agent-prompts`) |
@@ -28,8 +28,8 @@ Closed category set: `Code Quality`, `Performance`, `Testing`, `UX & Copy`, `Age
 | [audit-hot-path-queries](audit-hot-path-queries/README.md) | Performance | Task | `prompt.md`, `verbatim.md` | `SCOPE`, `DATA_STORE`, `OUTPUT_MODE` | None | Mohak Bajaj (`@MohakBajaj5`) |
 | [audit-unbounded-queries](audit-unbounded-queries/README.md) | Performance | Task | `prompt.md`, `verbatim.md` | `SCOPE`, `PAGINATION_STYLE`, `MAX_PAGE_SIZE`, `SEED_ROW_COUNT`, `OUTPUT_MODE` | None | Mohak Bajaj (`@MohakBajaj5`) |
 | [build-run-verification-skill](build-run-verification-skill/README.md) | Testing | Task | `prompt.md` | `TARGET_SCOPE`, `OUTPUT_FORMAT`, `MODE` | None | Original (`agent-prompts`) |
-| [drain-repository-backlog](drain-repository-backlog/README.md) | Backlog | Task | `prompt.md` | `TARGET`, `WORK_SCOPE`, `STALE_PR_POLICY`, `WORK_ITEM_FILTER`, `UNCLEAR_ITEM_ACTION`, `DELIVERY_MODE` | `antigravity`, `claude-code` | Original (`agent-prompts`) |
-| [eliminate-layout-shifts](eliminate-layout-shifts/README.md) | UX & Copy | Task | `prompt.md`, `verbatim.md` | `APP_TARGET`, `VIEWPORTS`, `NETWORK_PROFILE`, `OUTPUT_MODE` | `antigravity`, `claude-code` | Emil Kowalski (`@emilkowalski`) |
+| [drain-repository-backlog](drain-repository-backlog/README.md) | Backlog | Task | `prompt.md` | `TARGET`, `WORK_SCOPE`, `STALE_PR_POLICY`, `WORK_ITEM_FILTER`, `UNCLEAR_ITEM_ACTION`, `DELIVERY_MODE`, `HARNESS_OVERLAY` | `antigravity`, `claude-code` | Original (`agent-prompts`) |
+| [eliminate-layout-shifts](eliminate-layout-shifts/README.md) | UX & Copy | Task | `prompt.md`, `verbatim.md` | `APP_TARGET`, `VIEWPORTS`, `NETWORK_PROFILE`, `OUTPUT_MODE`, `HARNESS_OVERLAY` | `antigravity`, `claude-code` | Emil Kowalski (`@emilkowalski`) |
 | [iterate-visual-craft](iterate-visual-craft/README.md) | UX & Copy | Task | `prompt.md` | `TARGET_DELIVERABLE`, `EXECUTION_BUDGET`, `MAX_CRITIQUE_ROUNDS`, `REFERENCE_ARTIFACTS`, `OUTPUT_MODE` | None | Alex Albert / Addy Osmani (adapted from claude.dev Opus 5.6 Playbook) |
 | [optimize-slow-tests](optimize-slow-tests/README.md) | Testing | Task | `prompt.md`, `verbatim.md` | `SCOPE`, `TOP_N`, `OUTPUT_MODE` | None | Chris (`@_khrus`) |
 | [prune-low-value-tests](prune-low-value-tests/README.md) | Testing | Task | `prompt.md`, `verbatim.md` | `SCOPE`, `OUTPUT_MODE` | None | Pontus Abrahamsson (`@pontusab`) |

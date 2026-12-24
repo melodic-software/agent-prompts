@@ -2,6 +2,7 @@ import type { ActiveTab, Profile, ThemeMode, VocabDoc } from "../domain/types.ts
 import { resolveVocabDocs } from "../domain/vocabulary.ts";
 import { usePopover } from "../state/uiHooks.ts";
 import { Icon } from "./Icons.tsx";
+import { SwitchRow } from "./Switch.tsx";
 
 interface HeaderProps {
   readonly nav: ActiveTab;
@@ -195,36 +196,22 @@ export function Header(props: HeaderProps) {
                   gap: 10,
                 }}
               >
-                <div className="switch-row">
-                  <div>
-                    <div style={{ fontWeight: 500 }}>Include overrides</div>
-                    <div className="field-hint">Apply profile header &amp; rules</div>
-                  </div>
-                  <button
-                    type="button"
-                    role="switch"
-                    aria-checked={overridesOn}
-                    className="switch-btn"
-                    aria-label="Include profile overrides"
-                    onClick={onToggleOverrides}
-                  />
-                </div>
+                <SwitchRow
+                  title="Include overrides"
+                  hint="Apply profile header & rules"
+                  label="Include profile overrides"
+                  checked={overridesOn}
+                  onToggle={onToggleOverrides}
+                />
 
                 {optInOrgAvailable ? (
-                  <div className="switch-row">
-                    <div>
-                      <div style={{ fontWeight: 500 }}>{optInOrgLabel || "Opt-in org profile"}</div>
-                      <div className="field-hint">Deploy-time URL (OFF by default)</div>
-                    </div>
-                    <button
-                      type="button"
-                      role="switch"
-                      aria-checked={orgOptInEnabled}
-                      className="switch-btn"
-                      aria-label="Enable opt-in organization profile"
-                      onClick={onToggleOrgOptIn}
-                    />
-                  </div>
+                  <SwitchRow
+                    title={optInOrgLabel || "Opt-in org profile"}
+                    hint="Deploy-time URL (OFF by default)"
+                    label="Enable opt-in organization profile"
+                    checked={orgOptInEnabled}
+                    onToggle={onToggleOrgOptIn}
+                  />
                 ) : null}
 
                 <div

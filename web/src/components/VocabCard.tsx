@@ -3,6 +3,24 @@ import { useMemo } from "react";
 import type { VocabDoc } from "../domain/types.ts";
 import { estimateVocabTokens, getVocabFamilyKey } from "../domain/vocabulary.ts";
 
+export function VocabSelectToggle(props: {
+  readonly slug: string;
+  readonly selected: boolean;
+  readonly onToggleSelect: (slug: string) => void;
+}) {
+  const { slug, selected, onToggleSelect } = props;
+  return (
+    <button
+      type="button"
+      className={`vocab-select-toggle ${selected ? "selected" : ""}`}
+      aria-pressed={selected}
+      onClick={() => onToggleSelect(slug)}
+    >
+      {selected ? "✓ Selected" : "+ Select"}
+    </button>
+  );
+}
+
 interface VocabCardProps {
   readonly doc: VocabDoc;
   readonly selected: boolean;
@@ -32,14 +50,7 @@ export function VocabCard(props: VocabCardProps) {
         <button type="button" className="vocab-title-btn" onClick={() => onInspect(doc.slug)}>
           {doc.title}
         </button>
-        <button
-          type="button"
-          className={`vocab-select-toggle ${selected ? "selected" : ""}`}
-          aria-pressed={selected}
-          onClick={() => onToggleSelect(doc.slug)}
-        >
-          {selected ? "✓ Selected" : "+ Select"}
-        </button>
+        <VocabSelectToggle slug={doc.slug} selected={selected} onToggleSelect={onToggleSelect} />
       </div>
 
       <div className="vocab-badge-row">
@@ -131,14 +142,7 @@ export function VocabCompactRow(props: VocabCompactRowProps) {
       data-family={familyKey}
       data-testid={`vocab-row-${doc.slug}`}
     >
-      <button
-        type="button"
-        className={`vocab-select-toggle ${selected ? "selected" : ""}`}
-        aria-pressed={selected}
-        onClick={() => onToggleSelect(doc.slug)}
-      >
-        {selected ? "✓ Selected" : "+ Select"}
-      </button>
+      <VocabSelectToggle slug={doc.slug} selected={selected} onToggleSelect={onToggleSelect} />
 
       <div className="vocab-compact-title-col">
         <button type="button" className="vocab-title-btn" onClick={() => onInspect(doc.slug)}>
