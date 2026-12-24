@@ -103,10 +103,13 @@ Evaluation-driven LLM agents, retrieval-augmented assistants, and tool-using wor
 
 Linear visual storytelling from art direction, storyboarding, and cinematography through editorial cutting, compositing, color grading, sound mixing, and adaptive streaming delivery.
 
-- **Modifier `Live-Action Shoot` (Stages 0, 1, 2):** [film-production](video/film-production.md), [screen-acting](video/screen-acting.md), [camera-movement](video/camera-movement.md)
+- **Modifier `Live-Action Shoot` (Stages 0, 1, 2):** [film-production](video/film-production.md), [screen-acting](video/screen-acting.md), [camera-movement](video/camera-movement.md), [stunts](video/stunts.md)
 - **Modifier `Script Development` (Stages 0, 1):** [screenwriting](video/screenwriting.md), [series-writing](video/series-writing.md)
 - **Modifier `Release Formats` (Stages 0, 2, 3, 4):** [screen-formats](video/screen-formats.md)
 - **Modifier `Licensed Material` (Stages 0, 3, 4):** [rights-clearance](video/rights-clearance.md)
+- **Modifier `Effects Shots` (Stages 0, 1, 2, 3):** [visual-effects](video/visual-effects.md), [stunts](video/stunts.md)
+- **Modifier `Animated Film` (Stages 0, 1, 2, 3):** [animation-production](video/animation-production.md)
+- **Modifier `Live Broadcast` (Stages 0, 2, 5):** [live-production](video/live-production.md)
 - **Modifier `3D CGI Pipeline` (Stages 2, 3):** [camera-movement](video/camera-movement.md), [3d-asset-pipeline](graphics/3d-asset-pipeline.md), [character-animation](graphics/character-animation.md), [light-transport](graphics/light-transport.md), [pbr-materials](graphics/pbr-materials.md), [game-vfx](graphics/game-vfx.md)
 - **Modifier `2D Motion Pipeline` (Stages 2, 3):** [2d-animation](graphics/2d-animation.md), [2d-rendering](graphics/2d-rendering.md), [motion](design/motion.md), [typography](design/typography.md)
 - **Modifier `Generative Media` (Stages 1, 2, 3):** [generative-media](ai/generative-media.md), [concept-art](design/concept-art.md), [image-processing](graphics/image-processing.md)

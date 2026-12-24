@@ -14,6 +14,10 @@
 - Pose-to-pose vs. straight-ahead
 - Smear frames
 - Animation cancelling / cancel windows
+- Secondary action (a smaller action that supports the main one and must never outshine it)
+- Appeal (whatever people like to look at in a design or movement: charm, simplicity, magnetism; not the same as cute)
+- Tame and tsume (slow gathering of force, then quick release; a common pattern in Japanese animation)
+- Curve overshoot (the computed line between two keys swings past them, so a foot sinks into the floor; an error, not a chosen overshoot)
 
 ## Skeletal Rigging and Deformation
 
@@ -48,6 +52,7 @@
 - Cross-fade blending
 - Pose warping / stride warping
 - Animation events / notifies
+- Motion warping (a recorded movement is bent so that it ends at a chosen place)
 
 ## Kinematics and Physics-Driven Motion
 
@@ -67,3 +72,4 @@
 - Physical hit reactions
 - Directional additive hit-reactions
 - Hair / fur strands and cloth simulation
+- Reaction delay and force mismatch (the time between a hit and the visible response; a reaction too weak or too strong for the push; both make a hit less believable)
