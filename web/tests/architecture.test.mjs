@@ -5,6 +5,7 @@ import path from "node:path";
 import { describe, test } from "node:test";
 import { fileURLToPath } from "node:url";
 
+import { ALL_CARD_STAGES } from "../src/domain/cards.ts";
 import { splitTableRow } from "../src/domain/markdown.ts";
 import { manifest } from "./support.mjs";
 
@@ -365,16 +366,18 @@ describe("web architecture invariants", () => {
       assert.ok(!seenSlugs.has(card.slug), `Duplicate card slug "${card.slug}"`);
       seenSlugs.add(card.slug);
       assert.ok(
+        ALL_CARD_STAGES.includes(card.stage),
+        `Card "${card.slug}" has unknown stage "${card.stage}"`,
+      );
+      assert.ok(
         card.words > 0 && card.words <= 95,
         `Card "${card.slug}" exceeds 95w cap (${card.words}w)`,
       );
       assert.ok(card.whenToUse.length > 0, `Card "${card.slug}" requires whenToUse`);
-      if (card.deepOwnerPath) {
-        assert.ok(
-          rulePaths.has(card.deepOwnerPath),
-          `Card "${card.slug}" deepOwnerPath "${card.deepOwnerPath}" not found in manifest.rulesDocs`,
-        );
-      }
+      assert.ok(
+        rulePaths.has(card.deepOwnerPath),
+        `Card "${card.slug}" deepOwnerPath "${card.deepOwnerPath}" not found in manifest.rulesDocs`,
+      );
     }
   });
 

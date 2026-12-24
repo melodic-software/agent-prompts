@@ -29,7 +29,7 @@ import {
   loadThemeMode,
   saveSessionDefaultsOpen,
 } from "./storage.ts";
-import { restoreMissingItem, toggleInSet, undoToast } from "./uiHooks.ts";
+import { restoreMissingItem, scrollWindowToTop, toggleInSet, undoToast } from "./uiHooks.ts";
 import { useAppShortcuts } from "./useAppShortcuts.ts";
 import { useCardsState } from "./useCardsState.ts";
 import { useProfilesState } from "./useProfilesState.ts";
@@ -233,6 +233,7 @@ export function useAppState(manifest: Manifest) {
         setView("composer");
       }
       docs.setPendingSection(tab, id, hash ?? null);
+      if (!hash) scrollWindowToTop();
     },
     [docs.setGuideDoc, docs.setPendingSection, docs.setRuleDoc, vocab.openVocabDoc],
   );

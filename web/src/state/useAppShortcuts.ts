@@ -13,6 +13,7 @@ import type {
 const FIELD_TAGS = new Set(["INPUT", "TEXTAREA", "SELECT"]);
 const SEARCH_INPUT_IDS = [
   "catalogSearch",
+  "cardsSearch",
   "railSearch",
   "rulesSearch",
   "vocabSearch",

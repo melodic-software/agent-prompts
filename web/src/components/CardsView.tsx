@@ -178,7 +178,7 @@ export function CardsView({ cards, state, buildShareUrl, onCopyText, onOpenDoc }
 
         <div className="cards-controls">
           <SearchField
-            id="cardsSearchInput"
+            id="cardsSearch"
             label="Filter prompt cards"
             placeholder="Filter cards by title, slug, trigger, or text…"
             value={state.search}
