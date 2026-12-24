@@ -32,6 +32,13 @@ const firstGuide = manifest.guides[0];
 const firstVocab = manifest.vocabularies[0];
 const secondVocab = manifest.vocabularies[1];
 
+function assertFallback(hash, route, noticePattern) {
+  const parsed = parseHashRoute(hash, manifest);
+  assert.deepEqual(parsed?.route, route);
+  assert.equal(parsed?.canonicalized, true);
+  assert.match(parsed?.notice ?? "", noticePattern);
+}
+
 describe("routing parse and serialize round-trips", () => {
   test("ignores non-route DOM fragments and normalizes empty hashes to prompts-catalog", () => {
     assert.equal(parseHashRoute("#main-content", manifest), null);
@@ -266,52 +273,33 @@ describe("routing parse and serialize round-trips", () => {
   });
 
   test("falls back invalid routes to nearest valid parent with concise notice", () => {
-    const badPrompt = parseHashRoute("#/prompts/no-such-prompt", manifest);
-    assert.equal(badPrompt?.route.kind, "prompts-catalog");
-    assert.equal(badPrompt?.canonicalized, true);
-    assert.match(badPrompt?.notice ?? "", /no-such-prompt/);
-
-    const badRule = parseHashRoute("#/rules/missing.md?section=x", manifest);
-    assert.deepEqual(badRule?.route, { kind: "rule", rulePath: "ROOT.md", section: null });
-    assert.equal(badRule?.canonicalized, true);
-    assert.match(badRule?.notice ?? "", /missing\.md/);
-
-    const badGuide = parseHashRoute("#/guides/unknown-guide", manifest);
-    assert.deepEqual(badGuide?.route, { kind: "guide", slug: firstGuide.slug, section: null });
-    assert.equal(badGuide?.canonicalized, true);
-    assert.match(badGuide?.notice ?? "", /unknown-guide/);
-
-    const badSliceInDomain = parseHashRoute(
-      `#/vocabulary/${firstDomain.slug}/missing-slice`,
-      manifest,
+    assertFallback("#/prompts/no-such-prompt", { kind: "prompts-catalog" }, /no-such-prompt/);
+    assertFallback(
+      "#/rules/missing.md?section=x",
+      { kind: "rule", rulePath: "ROOT.md", section: null },
+      /missing\.md/,
     );
-    assert.deepEqual(badSliceInDomain?.route, {
-      kind: "vocab-domains",
-      domainSlug: firstDomain.slug,
-      sel: [],
-    });
-    assert.equal(badSliceInDomain?.canonicalized, true);
-    assert.match(badSliceInDomain?.notice ?? "", /missing-slice/);
-
-    const badFlow = parseHashRoute("#/vocabulary/flows/no-such-flow", manifest);
-    assert.deepEqual(badFlow?.route, { kind: "vocab-flows", flowId: null, sel: [] });
-    assert.equal(badFlow?.canonicalized, true);
-    assert.match(badFlow?.notice ?? "", /no-such-flow/);
-
-    const badPreset = parseHashRoute("#/vocabulary/presets?preset=no-such-preset", manifest);
-    assert.deepEqual(badPreset?.route, {
-      kind: "vocab-presets",
-      presetId: null,
-      domain: "all",
-      sel: [],
-    });
-    assert.equal(badPreset?.canonicalized, true);
-    assert.match(badPreset?.notice ?? "", /no-such-preset/);
-
-    const badRoot = parseHashRoute("#/nonexistent/path", manifest);
-    assert.deepEqual(badRoot?.route, { kind: "prompts-catalog" });
-    assert.equal(badRoot?.canonicalized, true);
-    assert.match(badRoot?.notice ?? "", /nonexistent\/path/);
+    assertFallback(
+      "#/guides/unknown-guide",
+      { kind: "guide", slug: firstGuide.slug, section: null },
+      /unknown-guide/,
+    );
+    assertFallback(
+      `#/vocabulary/${firstDomain.slug}/missing-slice`,
+      { kind: "vocab-domains", domainSlug: firstDomain.slug, sel: [] },
+      /missing-slice/,
+    );
+    assertFallback(
+      "#/vocabulary/flows/no-such-flow",
+      { kind: "vocab-flows", flowId: null, sel: [] },
+      /no-such-flow/,
+    );
+    assertFallback(
+      "#/vocabulary/presets?preset=no-such-preset",
+      { kind: "vocab-presets", presetId: null, domain: "all", sel: [] },
+      /no-such-preset/,
+    );
+    assertFallback("#/nonexistent/path", { kind: "prompts-catalog" }, /nonexistent\/path/);
   });
 
   test("supports extraPromptSlugs when parsing prompt routes", () => {
@@ -351,14 +339,14 @@ describe("history replacement policy and share URL builders", () => {
   test("shouldReplaceHistory replaces for query/filter/sel updates and pushes for navigation", () => {
     const catalog = { kind: "prompts-catalog" };
     const promptA = { kind: "prompt", slug: firstPrompt.slug, sel: [] };
-    const promptASel = { kind: "prompt", slug: firstPrompt.slug, sel: [firstVocab.slug] };
+    const promptASel = { ...promptA, sel: [firstVocab.slug] };
     const promptGeneral = { kind: "prompt", slug: "__general__", sel: [] };
     const promptGeneralAlias = { kind: "prompt", slug: "general", sel: [firstVocab.slug] };
     const ruleRoot = { kind: "rule", rulePath: "ROOT.md", section: null };
-    const ruleRootSec = { kind: "rule", rulePath: "ROOT.md", section: "intro" };
+    const ruleRootSec = { ...ruleRoot, section: "intro" };
     const ruleOther = { kind: "rule", rulePath: "adapters/codex.md", section: null };
     const guideA = { kind: "guide", slug: firstGuide.slug, section: null };
-    const guideASec = { kind: "guide", slug: firstGuide.slug, section: "setup" };
+    const guideASec = { ...guideA, section: "setup" };
     const listsA = { kind: "vocab-lists", q: "a", scope: "all", domain: "all", sel: [] };
     const listsB = {
       kind: "vocab-lists",
@@ -368,29 +356,14 @@ describe("history replacement policy and share URL builders", () => {
       sel: [firstVocab.slug],
     };
     const presetsA = { kind: "vocab-presets", presetId: null, domain: "all", sel: [] };
-    const presetsDom = {
-      kind: "vocab-presets",
-      presetId: null,
-      domain: firstDomain.slug,
-      sel: [firstVocab.slug],
-    };
-    const presetsFocus = {
-      kind: "vocab-presets",
-      presetId: firstPreset.id,
-      domain: firstDomain.slug,
-      sel: [firstVocab.slug],
-    };
-    const presetsOther = {
-      kind: "vocab-presets",
-      presetId: secondPreset.id,
-      domain: firstDomain.slug,
-      sel: [firstVocab.slug],
-    };
+    const presetsDom = { ...presetsA, domain: firstDomain.slug, sel: [firstVocab.slug] };
+    const presetsFocus = { ...presetsDom, presetId: firstPreset.id };
+    const presetsOther = { ...presetsFocus, presetId: secondPreset.id };
     const flowA = { kind: "vocab-flows", flowId: firstFlow.id, sel: [] };
-    const flowASel = { kind: "vocab-flows", flowId: firstFlow.id, sel: [firstVocab.slug] };
+    const flowASel = { ...flowA, sel: [firstVocab.slug] };
     const flowB = { kind: "vocab-flows", flowId: secondFlow.id, sel: [] };
     const domA = { kind: "vocab-domains", domainSlug: firstDomain.slug, sel: [] };
-    const domASel = { kind: "vocab-domains", domainSlug: firstDomain.slug, sel: [firstVocab.slug] };
+    const domASel = { ...domA, sel: [firstVocab.slug] };
     const domB = { kind: "vocab-domains", domainSlug: secondDomain.slug, sel: [] };
     const sliceA = {
       kind: "vocab-slice",
@@ -398,12 +371,7 @@ describe("history replacement policy and share URL builders", () => {
       sliceSlug: firstVocab.slug,
       sel: [],
     };
-    const sliceASel = {
-      kind: "vocab-slice",
-      domainSlug: firstVocab.domainSlug,
-      sliceSlug: firstVocab.slug,
-      sel: [secondVocab.slug],
-    };
+    const sliceASel = { ...sliceA, sel: [secondVocab.slug] };
     const sliceB = {
       kind: "vocab-slice",
       domainSlug: secondVocab.domainSlug,
