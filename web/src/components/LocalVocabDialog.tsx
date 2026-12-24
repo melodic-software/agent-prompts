@@ -1,8 +1,12 @@
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useState } from "react";
 
 import type { VocabDoc } from "../domain/types.ts";
+import { useModalDialog } from "../state/uiHooks.ts";
 import type { LocalVocabPayload } from "../state/useVocabularyState.ts";
 import { Icon } from "./Icons.tsx";
+
+const DEFAULT_LOCAL_VOCAB_BODY =
+  "## Core Concepts\n\n- Term one\n- Term two\n\n## Failure Modes\n\n- Edge case";
 
 interface LocalVocabDialogProps {
   readonly open: boolean;
@@ -13,38 +17,156 @@ interface LocalVocabDialogProps {
   readonly onDelete: (slug: string) => void;
 }
 
+function DiscardChangesBar({
+  onCancel,
+  onDiscard,
+}: {
+  readonly onCancel: () => void;
+  readonly onDiscard: () => void;
+}) {
+  return (
+    <div className="dialog-confirm-bar" role="alert">
+      <span>Discard unsaved changes to this vocabulary list?</span>
+      <div style={{ display: "flex", gap: 8 }}>
+        <button type="button" className="btn btn-secondary btn-sm" onClick={onCancel}>
+          Keep editing
+        </button>
+        <button type="button" className="btn btn-danger btn-sm" onClick={onDiscard}>
+          Discard
+        </button>
+      </div>
+    </div>
+  );
+}
+
+interface LocalVocabFooterProps {
+  readonly existing: VocabDoc | null;
+  readonly validationError: string;
+  readonly confirmDelete: boolean;
+  readonly canSubmit: boolean;
+  readonly onRequestDelete: () => void;
+  readonly onCancelDelete: () => void;
+  readonly onConfirmDelete: (slug: string) => void;
+  readonly onCancel: () => void;
+}
+
+function LocalVocabFooter({
+  existing,
+  validationError,
+  confirmDelete,
+  canSubmit,
+  onRequestDelete,
+  onCancelDelete,
+  onConfirmDelete,
+  onCancel,
+}: LocalVocabFooterProps) {
+  return (
+    <>
+      {validationError ? (
+        <p
+          id="lvValidationError"
+          className="field-hint"
+          role="alert"
+          style={{ color: "var(--danger)", margin: 0 }}
+        >
+          {validationError}
+        </p>
+      ) : null}
+
+      {confirmDelete && existing ? (
+        <div className="callout">
+          <span>Delete this local vocabulary list?</span>
+          <div style={{ display: "flex", gap: 8 }}>
+            <button type="button" className="btn btn-secondary btn-sm" onClick={onCancelDelete}>
+              Cancel
+            </button>
+            <button
+              type="button"
+              className="btn btn-danger btn-sm"
+              onClick={() => onConfirmDelete(existing.slug)}
+            >
+              Delete list
+            </button>
+          </div>
+        </div>
+      ) : null}
+
+      <div
+        style={{
+          display: "flex",
+          alignItems: "center",
+          justifyContent: "space-between",
+          gap: 10,
+          paddingTop: 4,
+        }}
+      >
+        {existing ? (
+          <button
+            type="button"
+            className="btn btn-quiet btn-sm"
+            style={{ color: "var(--danger)" }}
+            onClick={onRequestDelete}
+          >
+            Delete
+          </button>
+        ) : (
+          <span />
+        )}
+        <div style={{ display: "flex", gap: 8 }}>
+          <button type="button" className="btn btn-secondary" onClick={onCancel}>
+            Cancel
+          </button>
+          <button type="submit" className="btn btn-primary" disabled={!canSubmit}>
+            Save list
+          </button>
+        </div>
+      </div>
+    </>
+  );
+}
+
 export function LocalVocabDialog(props: LocalVocabDialogProps) {
   const { open, existing, clusters, onClose, onSave, onDelete } = props;
-  const dialogRef = useRef<HTMLDialogElement>(null);
-  const [title, setTitle] = useState("");
-  const [cluster, setCluster] = useState("Custom");
-  const [summary, setSummary] = useState("");
-  const [body, setBody] = useState("");
+  const initialTitle = existing?.title ?? "";
+  const initialCluster = existing?.cluster ?? "Custom";
+  const initialSummary = existing?.summary ?? "";
+  const initialBody = existing?.content ?? DEFAULT_LOCAL_VOCAB_BODY;
+
+  const [title, setTitle] = useState(initialTitle);
+  const [cluster, setCluster] = useState(initialCluster);
+  const [summary, setSummary] = useState(initialSummary);
+  const [body, setBody] = useState(initialBody);
   const [confirmDelete, setConfirmDelete] = useState(false);
   const [validationError, setValidationError] = useState("");
 
+  const isDirty =
+    title !== initialTitle ||
+    cluster !== initialCluster ||
+    summary !== initialSummary ||
+    body !== initialBody;
+
+  const { dialogRef, confirmingClose, requestClose, confirmDiscard, cancelDiscard } =
+    useModalDialog({
+      open,
+      onClose,
+      isDirty,
+    });
+
   useEffect(() => {
-    const dlg = dialogRef.current;
-    if (!dlg) return;
-    if (open && !dlg.open) {
-      setTitle(existing?.title ?? "");
-      setCluster(existing?.cluster ?? "Custom");
-      setSummary(existing?.summary ?? "");
-      setBody(
-        existing?.content ??
-          "## Core Concepts\n\n- Term one\n- Term two\n\n## Failure Modes\n\n- Edge case",
-      );
-      setConfirmDelete(false);
-      setValidationError("");
-      dlg.showModal();
-    } else if (!open && dlg.open) {
-      dlg.close();
-    }
-  }, [open, existing]);
+    if (!open) return;
+    setTitle(initialTitle);
+    setCluster(initialCluster);
+    setSummary(initialSummary);
+    setBody(initialBody);
+    setConfirmDelete(false);
+    setValidationError("");
+  }, [open, initialTitle, initialCluster, initialSummary, initialBody]);
 
   const trimmedTitle = title.trim();
   const trimmedBody = body.trim();
   const canSubmit = Boolean(trimmedTitle && trimmedBody);
+  const titleInvalid = Boolean(validationError && !trimmedTitle);
+  const bodyInvalid = Boolean(validationError && !trimmedBody);
 
   function handleSubmit(event: React.FormEvent<HTMLFormElement>) {
     event.preventDefault();
@@ -64,7 +186,7 @@ export function LocalVocabDialog(props: LocalVocabDialogProps) {
   }
 
   return (
-    <dialog ref={dialogRef} aria-labelledby="localVocabDialogTitle" onClose={onClose}>
+    <dialog ref={dialogRef} aria-labelledby="localVocabDialogTitle">
       <div className="dialog-shell">
         <div className="dialog-head">
           <div>
@@ -73,12 +195,21 @@ export function LocalVocabDialog(props: LocalVocabDialogProps) {
             </h2>
             <p>Stored strictly in browser storage and included in JSON backups.</p>
           </div>
-          <button type="button" className="btn-icon" aria-label="Close dialog" onClick={onClose}>
+          <button
+            type="button"
+            className="btn-icon"
+            aria-label="Close dialog"
+            onClick={requestClose}
+          >
             <Icon name="close" />
           </button>
         </div>
 
         <form className="dialog-body" onSubmit={handleSubmit}>
+          {confirmingClose ? (
+            <DiscardChangesBar onCancel={cancelDiscard} onDiscard={confirmDiscard} />
+          ) : null}
+
           <div className="two-col">
             <div className="field">
               <label className="field-label" htmlFor="lvTitle">
@@ -90,6 +221,8 @@ export function LocalVocabDialog(props: LocalVocabDialogProps) {
                 required
                 className="input"
                 placeholder="e.g., Billing Domain"
+                aria-invalid={titleInvalid || undefined}
+                aria-describedby={titleInvalid ? "lvValidationError" : undefined}
                 value={title}
                 onChange={(e) => {
                   setTitle(e.target.value);
@@ -122,96 +255,57 @@ export function LocalVocabDialog(props: LocalVocabDialogProps) {
 
           <div className="field">
             <label className="field-label" htmlFor="lvSummary">
-              When to load <span className="field-hint">Optional one-line summary</span>
+              When to load
             </label>
             <input
               id="lvSummary"
               type="text"
               className="input"
               placeholder="Ledger invariants, invoicing, proration, and settlement flows"
+              aria-describedby="lvSummaryHint"
               value={summary}
               onChange={(e) => setSummary(e.target.value)}
             />
+            <span id="lvSummaryHint" className="field-hint">
+              Optional one-line summary
+            </span>
           </div>
 
           <div className="field">
             <label className="field-label" htmlFor="lvBody">
-              Markdown term list <span className="field-hint">Use ## headings and - bullets</span>
+              Markdown term list
             </label>
             <textarea
               id="lvBody"
               required
               className="textarea"
               rows={9}
+              aria-invalid={bodyInvalid || undefined}
+              aria-describedby={bodyInvalid ? "lvBodyHint lvValidationError" : "lvBodyHint"}
               value={body}
               onChange={(e) => {
                 setBody(e.target.value);
                 if (validationError) setValidationError("");
               }}
             />
+            <span id="lvBodyHint" className="field-hint">
+              Use ## headings and - bullets
+            </span>
           </div>
 
-          {validationError ? (
-            <p className="field-hint" role="alert" style={{ color: "var(--danger)", margin: 0 }}>
-              {validationError}
-            </p>
-          ) : null}
-
-          {confirmDelete && existing ? (
-            <div className="callout">
-              <span>Delete this local vocabulary list?</span>
-              <div style={{ display: "flex", gap: 8 }}>
-                <button
-                  type="button"
-                  className="btn btn-secondary btn-sm"
-                  onClick={() => setConfirmDelete(false)}
-                >
-                  Cancel
-                </button>
-                <button
-                  type="button"
-                  className="btn btn-danger btn-sm"
-                  onClick={() => {
-                    onDelete(existing.slug);
-                    onClose();
-                  }}
-                >
-                  Delete list
-                </button>
-              </div>
-            </div>
-          ) : null}
-
-          <div
-            style={{
-              display: "flex",
-              alignItems: "center",
-              justifyContent: "space-between",
-              gap: 10,
-              paddingTop: 4,
+          <LocalVocabFooter
+            existing={existing}
+            validationError={validationError}
+            confirmDelete={confirmDelete}
+            canSubmit={canSubmit}
+            onRequestDelete={() => setConfirmDelete(true)}
+            onCancelDelete={() => setConfirmDelete(false)}
+            onConfirmDelete={(slug) => {
+              onDelete(slug);
+              onClose();
             }}
-          >
-            {existing ? (
-              <button
-                type="button"
-                className="btn btn-quiet btn-sm"
-                style={{ color: "var(--danger)" }}
-                onClick={() => setConfirmDelete(true)}
-              >
-                Delete
-              </button>
-            ) : (
-              <span />
-            )}
-            <div style={{ display: "flex", gap: 8 }}>
-              <button type="button" className="btn btn-secondary" onClick={onClose}>
-                Cancel
-              </button>
-              <button type="submit" className="btn btn-primary" disabled={!canSubmit}>
-                Save list
-              </button>
-            </div>
-          </div>
+            onCancel={requestClose}
+          />
         </form>
       </div>
     </dialog>

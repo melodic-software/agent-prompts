@@ -1,19 +1,14 @@
-import { useEffect, useRef, useState } from "react";
+import { type RefObject, useEffect, useState } from "react";
 
-import { CONTEXT_LOADING_MODES, DELIVERY_MODES } from "../domain/effectiveSettings.ts";
-import { LIFECYCLE_STAGE_SPECS } from "../domain/lifecycleStages.ts";
-import type {
-  ContextLoading,
-  DeliveryMode,
-  LifecycleStage,
-  OutputMode,
-  Profile,
-  VocabDoc,
-} from "../domain/types.ts";
+import type { Profile, VocabDoc } from "../domain/types.ts";
 import { resolveVocabSlugs } from "../domain/vocabulary.ts";
+import { useModalDialog } from "../state/uiHooks.ts";
+import type { RemoteOverridesStatus } from "../state/useProfilesState.ts";
 import { Icon } from "./Icons.tsx";
-import { ProfileSidebar, ProfileVocabField } from "./ProfileVocabField.tsx";
-import { SwitchRow } from "./Switch.tsx";
+import { ProfileDefaultsFields } from "./ProfileFormFields.tsx";
+import { ProfileDialogBanners, ProfileSidebar } from "./ProfileVocabField.tsx";
+
+const NOOP = () => {};
 
 interface ProfileDialogProps {
   readonly open: boolean;
@@ -21,11 +16,16 @@ interface ProfileDialogProps {
   readonly activeProfileId: string;
   readonly adapterSlugs: readonly string[];
   readonly allVocabs: readonly VocabDoc[];
+  readonly triggerRef?: RefObject<HTMLElement | null>;
+  readonly remoteOverridesStatus?: RemoteOverridesStatus;
+  readonly remoteOverridesError?: string | null;
+  readonly storageWarning?: string | null;
   readonly onClose: () => void;
   readonly onCreateProfile: () => string;
   readonly onDuplicateProfile: (source: Profile) => Profile;
   readonly onSaveProfile: (updated: Profile) => void;
   readonly onDeleteProfile: (profileId: string) => void;
+  readonly onRetryRemoteOverrides?: () => void;
   readonly onExportJson: () => void;
   readonly onImportJson: (file: File) => void;
 }
@@ -41,18 +41,23 @@ export function ProfileDialog(props: ProfileDialogProps) {
     activeProfileId,
     adapterSlugs,
     allVocabs,
+    triggerRef,
+    remoteOverridesStatus = "idle",
+    remoteOverridesError = null,
+    storageWarning = null,
     onClose,
     onCreateProfile,
     onDuplicateProfile,
     onSaveProfile,
     onDeleteProfile,
+    onRetryRemoteOverrides,
     onExportJson,
     onImportJson,
   } = props;
 
-  const dialogRef = useRef<HTMLDialogElement>(null);
   const [editingId, setEditingId] = useState(activeProfileId);
   const [confirmDelete, setConfirmDelete] = useState(false);
+  const [pendingImportFile, setPendingImportFile] = useState<File | null>(null);
 
   const selected = findProfile(profiles, editingId);
   const [edits, setEdits] = useState<{
@@ -60,18 +65,27 @@ export function ProfileDialog(props: ProfileDialogProps) {
     readonly draft: Profile;
   } | null>(null);
   const draft = edits?.source === selected ? edits.draft : selected;
+  const isDirty = Boolean(
+    edits && edits.source === selected && JSON.stringify(edits.draft) !== JSON.stringify(selected),
+  );
+
+  const { dialogRef, confirmingClose, requestClose, confirmDiscard, cancelDiscard } =
+    useModalDialog({
+      open: Boolean(open),
+      onClose: onClose ?? NOOP,
+      isDirty,
+      ...(triggerRef ? { triggerRef } : {}),
+    });
 
   useEffect(() => {
-    const dlg = dialogRef.current;
-    if (!dlg) return;
-    if (open && !dlg.open) {
-      setEditingId(activeProfileId);
-      setEdits(null);
-      setConfirmDelete(false);
-      dlg.showModal();
-    } else if (!open && dlg.open) {
-      dlg.close();
+    if (!open) {
+      setPendingImportFile(null);
+      return;
     }
+    setEditingId(activeProfileId);
+    setEdits(null);
+    setConfirmDelete(false);
+    setPendingImportFile(null);
   }, [open, activeProfileId]);
 
   function setDraft(next: Profile) {
@@ -103,7 +117,7 @@ export function ProfileDialog(props: ProfileDialogProps) {
   const locked = readOnly || isBuiltin;
 
   return (
-    <dialog ref={dialogRef} aria-labelledby="profileDialogTitle" onClose={onClose}>
+    <dialog ref={dialogRef} aria-labelledby="profileDialogTitle">
       <div className="dialog-shell">
         <div className="dialog-head">
           <div>
@@ -113,12 +127,33 @@ export function ProfileDialog(props: ProfileDialogProps) {
               Stored strictly in this browser.
             </p>
           </div>
-          <button type="button" className="btn-icon" aria-label="Close dialog" onClick={onClose}>
+          <button
+            type="button"
+            className="btn-icon"
+            aria-label="Close dialog"
+            onClick={requestClose}
+          >
             <Icon name="close" />
           </button>
         </div>
 
         <div className="dialog-body">
+          <ProfileDialogBanners
+            confirmingClose={confirmingClose}
+            onCancelDiscard={cancelDiscard}
+            onConfirmDiscard={confirmDiscard}
+            pendingImportFile={pendingImportFile}
+            onCancelImport={() => setPendingImportFile(null)}
+            onConfirmImport={() => {
+              if (pendingImportFile) onImportJson(pendingImportFile);
+              setPendingImportFile(null);
+            }}
+            remoteOverridesStatus={remoteOverridesStatus}
+            remoteOverridesError={remoteOverridesError}
+            onRetryRemoteOverrides={onRetryRemoteOverrides}
+            storageWarning={storageWarning}
+          />
+
           <div className="profile-dialog-grid">
             <ProfileSidebar
               profiles={profiles}
@@ -126,7 +161,7 @@ export function ProfileDialog(props: ProfileDialogProps) {
               onCreate={() => selectProfileToEdit(onCreateProfile())}
               onSelect={selectProfileToEdit}
               onExportJson={onExportJson}
-              onImportJson={onImportJson}
+              onSelectImportFile={setPendingImportFile}
             />
 
             {draft ? (
@@ -150,203 +185,14 @@ export function ProfileDialog(props: ProfileDialogProps) {
                   />
                 </div>
 
-                <div className="two-col">
-                  <div className="field">
-                    <label className="field-label" htmlFor="pfDelivery">
-                      Default delivery mode
-                    </label>
-                    <select
-                      id="pfDelivery"
-                      disabled={readOnly}
-                      className="select"
-                      value={draft.deliveryMode}
-                      onChange={(e) =>
-                        setDraft({ ...draft, deliveryMode: e.target.value as DeliveryMode })
-                      }
-                    >
-                      {DELIVERY_MODES.map((mode) => (
-                        <option key={mode} value={mode}>
-                          {mode}
-                        </option>
-                      ))}
-                    </select>
-                  </div>
-
-                  <div className="field">
-                    <label className="field-label" htmlFor="pfContext">
-                      Default context loading
-                    </label>
-                    <select
-                      id="pfContext"
-                      disabled={readOnly}
-                      className="select"
-                      value={draft.contextLoading}
-                      onChange={(e) =>
-                        setDraft({ ...draft, contextLoading: e.target.value as ContextLoading })
-                      }
-                    >
-                      {CONTEXT_LOADING_MODES.map((mode) => (
-                        <option key={mode} value={mode}>
-                          {mode}
-                        </option>
-                      ))}
-                    </select>
-                  </div>
-                </div>
-
-                <div className="two-col">
-                  <div className="field">
-                    <label className="field-label" htmlFor="pfHarness">
-                      Default harness adapter
-                    </label>
-                    <select
-                      id="pfHarness"
-                      disabled={readOnly}
-                      className="select"
-                      value={draft.harness}
-                      onChange={(e) => setDraft({ ...draft, harness: e.target.value })}
-                    >
-                      <option value="auto">Auto (smart detection)</option>
-                      {adapterSlugs.map((slug) => (
-                        <option key={slug} value={slug}>
-                          {slug}
-                        </option>
-                      ))}
-                    </select>
-                  </div>
-
-                  <div className="field">
-                    <label className="field-label" htmlFor="pfOutput">
-                      Default copy format
-                    </label>
-                    <select
-                      id="pfOutput"
-                      disabled={readOnly}
-                      className="select"
-                      value={draft.outputMode}
-                      onChange={(e) =>
-                        setDraft({ ...draft, outputMode: e.target.value as OutputMode })
-                      }
-                    >
-                      <option value="compact">Compact URLs (recommended)</option>
-                      <option value="inline">Inline (modular)</option>
-                      <option value="task-only">Task only</option>
-                    </select>
-                  </div>
-                </div>
-
-                <div className="two-col">
-                  <div className="field">
-                    <label className="field-label" htmlFor="pfStage">
-                      Default lifecycle stage{" "}
-                      <span className="field-hint">Custom saved from Session defaults</span>
-                    </label>
-                    <select
-                      id="pfStage"
-                      disabled={readOnly}
-                      className="select"
-                      value={draft.lifecycleStage ?? "auto"}
-                      onChange={(e) =>
-                        setDraft({ ...draft, lifecycleStage: e.target.value as LifecycleStage })
-                      }
-                    >
-                      {LIFECYCLE_STAGE_SPECS.filter(
-                        (entry) =>
-                          entry.id !== "custom" ||
-                          draft.lifecycleStage === "custom" ||
-                          (draft.customRuleRefs?.length ?? 0) > 0,
-                      ).map((entry) => (
-                        <option key={entry.id} value={entry.id}>
-                          {entry.label}
-                        </option>
-                      ))}
-                    </select>
-                  </div>
-
-                  <div className="field">
-                    <label className="field-label" htmlFor="pfScope">
-                      Default scope <span className="field-hint">Optional — blank infers</span>
-                    </label>
-                    <input
-                      id="pfScope"
-                      type="text"
-                      disabled={readOnly}
-                      className="input input-mono"
-                      placeholder="Leave blank to infer automatically"
-                      value={draft.defaultScope}
-                      onChange={(e) => setDraft({ ...draft, defaultScope: e.target.value })}
-                    />
-                  </div>
-                </div>
-
-                <ProfileVocabField
+                <ProfileDefaultsFields
+                  draft={draft}
+                  adapterSlugs={adapterSlugs}
                   allVocabs={allVocabs}
-                  selectedSlugs={draft.defaultVocabs ?? []}
-                  disabled={readOnly}
-                  onChange={(defaultVocabs) => setDraft({ ...draft, defaultVocabs })}
+                  readOnly={readOnly}
+                  locked={locked}
+                  onChange={setDraft}
                 />
-
-                <div className="two-col">
-                  <SwitchRow
-                    title="Include universal rules"
-                    className="profile-switch-box"
-                    label="Default include universal rules"
-                    checked={draft.wrapperOn}
-                    disabled={readOnly}
-                    onToggle={() => setDraft({ ...draft, wrapperOn: !draft.wrapperOn })}
-                  />
-                  <SwitchRow
-                    title="Coding style defaults"
-                    className="profile-switch-box"
-                    label="Default coding style preferences"
-                    checked={Boolean(draft.codingStyleOn)}
-                    disabled={readOnly}
-                    onToggle={() => setDraft({ ...draft, codingStyleOn: !draft.codingStyleOn })}
-                  />
-                  <SwitchRow
-                    title="80% STE voice"
-                    className="profile-switch-box"
-                    label="Default 80% STE voice override"
-                    checked={draft.voiceSteOn}
-                    disabled={readOnly}
-                    onToggle={() => setDraft({ ...draft, voiceSteOn: !draft.voiceSteOn })}
-                  />
-                </div>
-
-                <div className="field">
-                  <label className="field-label" htmlFor="pfUrl">
-                    Public raw overrides URL <span className="field-hint">Optional</span>
-                  </label>
-                  <input
-                    id="pfUrl"
-                    type="url"
-                    disabled={locked}
-                    className="input input-mono"
-                    placeholder="https://raw.githubusercontent.com/<org>/<repo>/main/overrides.md"
-                    value={draft.url}
-                    onChange={(e) => setDraft({ ...draft, url: e.target.value })}
-                  />
-                </div>
-
-                <div className="field">
-                  <label className="field-label" htmlFor="pfBody">
-                    Overrides Markdown{" "}
-                    <span className="field-hint">
-                      {readOnly ? "Fetched live from deploy URL" : "Injected into ## Overrides"}
-                    </span>
-                  </label>
-                  <textarea
-                    id="pfBody"
-                    disabled={locked}
-                    className="textarea"
-                    rows={4}
-                    placeholder={
-                      "- Follow repository conventions and existing CI checks\n- Keep pull requests scoped to one concern"
-                    }
-                    value={draft.body}
-                    onChange={(e) => setDraft({ ...draft, body: e.target.value })}
-                  />
-                </div>
 
                 {confirmDelete && !locked ? (
                   <div className="callout">

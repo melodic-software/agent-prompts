@@ -1,6 +1,9 @@
+import type { RefObject } from "react";
+
 import type { ActiveTab, Profile, ThemeMode, VocabDoc } from "../domain/types.ts";
 import { resolveVocabDocs } from "../domain/vocabulary.ts";
 import { usePopover } from "../state/uiHooks.ts";
+import type { RemoteOverridesStatus } from "../state/useProfilesState.ts";
 import { Icon } from "./Icons.tsx";
 import { SwitchRow } from "./Switch.tsx";
 
@@ -16,12 +19,17 @@ interface HeaderProps {
   readonly optInOrgAvailable: boolean;
   readonly optInOrgLabel: string;
   readonly orgOptInEnabled: boolean;
+  readonly remoteOverridesStatus?: RemoteOverridesStatus;
+  readonly remoteOverridesError?: string | null;
+  readonly storageWarning?: string | null;
+  readonly profileTriggerRef?: RefObject<HTMLButtonElement | null>;
   readonly onGoHome: () => void;
   readonly onSelectNav: (nav: ActiveTab) => void;
   readonly onOpenPicker: () => void;
   readonly onSelectProfile: (profileId: string) => void;
   readonly onToggleOverrides: () => void;
   readonly onToggleOrgOptIn: () => void;
+  readonly onRetryRemoteOverrides?: () => void;
   readonly onOpenProfileDialog: () => void;
   readonly onSelectTheme: (mode: ThemeMode) => void;
   readonly onOpenShortcuts: () => void;
@@ -33,6 +41,53 @@ const NAV_TABS: readonly (readonly [ActiveTab, string])[] = [
   ["vocabulary", "Vocabulary"],
   ["guides", "Guides"],
 ];
+
+function ProfileStatusNotices(props: {
+  readonly orgOptInEnabled: boolean;
+  readonly remoteOverridesStatus: RemoteOverridesStatus;
+  readonly remoteOverridesError: string | null;
+  readonly storageWarning: string | null;
+  readonly onRetryRemoteOverrides?: (() => void) | undefined;
+}) {
+  const {
+    orgOptInEnabled,
+    remoteOverridesStatus,
+    remoteOverridesError,
+    storageWarning,
+    onRetryRemoteOverrides,
+  } = props;
+
+  return (
+    <>
+      {orgOptInEnabled && remoteOverridesStatus === "loading" ? (
+        <div className="inline-status-row" role="status" aria-live="polite">
+          <span>Loading organization overrides…</span>
+        </div>
+      ) : null}
+
+      {orgOptInEnabled && remoteOverridesStatus === "error" ? (
+        <div className="retry-banner" role="alert">
+          <span>{remoteOverridesError ?? "Could not load organization overrides."}</span>
+          {onRetryRemoteOverrides ? (
+            <button
+              type="button"
+              className="btn btn-secondary btn-sm"
+              onClick={onRetryRemoteOverrides}
+            >
+              Retry
+            </button>
+          ) : null}
+        </div>
+      ) : null}
+
+      {storageWarning ? (
+        <div className="retry-banner" role="status">
+          <span>{storageWarning}</span>
+        </div>
+      ) : null}
+    </>
+  );
+}
 
 export function Header(props: HeaderProps) {
   const {
@@ -47,18 +102,29 @@ export function Header(props: HeaderProps) {
     optInOrgAvailable,
     optInOrgLabel,
     orgOptInEnabled,
+    remoteOverridesStatus = "idle",
+    remoteOverridesError = null,
+    storageWarning = null,
+    profileTriggerRef,
     onGoHome,
     onSelectNav,
     onOpenPicker,
     onSelectProfile,
     onToggleOverrides,
     onToggleOrgOptIn,
+    onRetryRemoteOverrides,
     onOpenProfileDialog,
     onSelectTheme,
     onOpenShortcuts,
   } = props;
 
-  const { open: popoverOpen, setOpen: setPopoverOpen, anchorRef } = usePopover();
+  const {
+    open: popoverOpen,
+    setOpen: setPopoverOpen,
+    anchorRef,
+    triggerRef,
+  } = usePopover(profileTriggerRef ? { triggerRef: profileTriggerRef } : undefined);
+  const activeTriggerRef = profileTriggerRef ?? triggerRef;
 
   const overridesEffective =
     overridesOn && Boolean(activeProfile.body.trim() || activeProfile.url.trim());
@@ -111,15 +177,19 @@ export function Header(props: HeaderProps) {
             onClick={onOpenPicker}
           >
             <Icon name="search" small />
-            <span className="tabular hide-mobile">{modKey}+K</span>
+            <span className="tabular hide-mobile" aria-hidden="true">
+              {modKey}+K
+            </span>
           </button>
 
           <div className="popover-anchor" ref={anchorRef}>
             <button
+              ref={activeTriggerRef}
               type="button"
               className="profile-trigger"
               aria-expanded={popoverOpen}
               aria-controls="profilePopover"
+              title={triggerLabel}
               data-testid="profile-trigger"
               onClick={() => setPopoverOpen((v) => !v)}
             >
@@ -152,6 +222,7 @@ export function Header(props: HeaderProps) {
                   type="button"
                   className="btn btn-quiet btn-sm"
                   onClick={() => {
+                    activeTriggerRef.current?.focus();
                     setPopoverOpen(false);
                     onOpenProfileDialog();
                   }}
@@ -168,6 +239,7 @@ export function Header(props: HeaderProps) {
                       key={p.id}
                       type="button"
                       className="btn btn-quiet btn-sm"
+                      aria-current={selected ? "true" : undefined}
                       style={{
                         justifyContent: "space-between",
                         width: "100%",
@@ -180,7 +252,9 @@ export function Header(props: HeaderProps) {
                         setPopoverOpen(false);
                       }}
                     >
-                      <span style={{ overflow: "hidden", textOverflow: "ellipsis" }}>{p.name}</span>
+                      <span title={p.name} style={{ overflow: "hidden", textOverflow: "ellipsis" }}>
+                        {p.name}
+                      </span>
                       {selected ? <Icon name="check" small /> : null}
                     </button>
                   );
@@ -199,7 +273,6 @@ export function Header(props: HeaderProps) {
                 <SwitchRow
                   title="Include overrides"
                   hint="Apply profile header & rules"
-                  label="Include profile overrides"
                   checked={overridesOn}
                   onToggle={onToggleOverrides}
                 />
@@ -208,11 +281,18 @@ export function Header(props: HeaderProps) {
                   <SwitchRow
                     title={optInOrgLabel || "Opt-in org profile"}
                     hint="Deploy-time URL (OFF by default)"
-                    label="Enable opt-in organization profile"
                     checked={orgOptInEnabled}
                     onToggle={onToggleOrgOptIn}
                   />
                 ) : null}
+
+                <ProfileStatusNotices
+                  orgOptInEnabled={orgOptInEnabled}
+                  remoteOverridesStatus={remoteOverridesStatus}
+                  remoteOverridesError={remoteOverridesError}
+                  storageWarning={storageWarning}
+                  onRetryRemoteOverrides={onRetryRemoteOverrides}
+                />
 
                 <div
                   className="field-hint"

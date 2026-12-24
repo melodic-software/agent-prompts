@@ -1,6 +1,7 @@
 import { useMemo } from "react";
 
 import { matchesSearchTerms, parseSearchTerms } from "../domain/filter.ts";
+import type { AppRoute } from "../domain/routing.ts";
 import type {
   VocabDoc,
   VocabDomain,
@@ -9,12 +10,14 @@ import type {
   VocabPresetType,
 } from "../domain/types.ts";
 import {
+  buildVocabCompactUrls,
   estimateVocabTokens,
   getVocabFamilyKey,
   groupDomainsByFamily,
   presetMatchesDomain,
   resolveVocabDocs,
 } from "../domain/vocabulary.ts";
+import { useCopiedKey } from "../state/uiHooks.ts";
 import { Icon } from "./Icons.tsx";
 import { SearchField } from "./SearchField.tsx";
 import { SegmentedControl } from "./SegmentedControl.tsx";
@@ -28,28 +31,45 @@ interface VocabPackagesViewProps {
   readonly domainFilter: string;
   readonly presetSearch: string;
   readonly presetType: VocabPresetType;
+  readonly activePresetId?: string | null;
   readonly selectedVocabSet: ReadonlySet<string>;
+  readonly rawBase?: string;
+  readonly shareUrlFor?: (route: AppRoute) => string;
   readonly onDomainFilterChange: (domainSlug: string) => void;
   readonly onPresetSearchChange: (value: string) => void;
   readonly onPresetTypeChange: (type: VocabPresetType) => void;
+  readonly onActivePresetChange?: (presetId: string | null) => void;
   readonly onSelectPackage: (slugs: readonly string[], name: string) => void;
   readonly onAddPackage: (slugs: readonly string[], name: string) => void;
   readonly onAttachPackage: (slugs: readonly string[]) => void;
   readonly onDeleteCustomPreset: (id: string) => void;
+  readonly onCopyText?: (
+    text: string,
+    toastMessage?: string,
+    onCopied?: () => void,
+  ) => Promise<void>;
   readonly onInspect: (slug: string, context?: VocabInspectContext | null) => void;
 }
 
-interface VocabPackageCardProps {
+interface VocabPackageCardProps
+  extends Pick<
+    VocabPackagesViewProps,
+    | "allVocabs"
+    | "vocabBySlug"
+    | "domainBySlug"
+    | "selectedVocabSet"
+    | "onSelectPackage"
+    | "onAddPackage"
+    | "onAttachPackage"
+    | "onDeleteCustomPreset"
+    | "onInspect"
+  > {
   readonly preset: VocabPreset;
-  readonly allVocabs: readonly VocabDoc[];
-  readonly vocabBySlug: ReadonlyMap<string, VocabDoc>;
-  readonly domainBySlug: ReadonlyMap<string, VocabDomain>;
-  readonly selectedVocabSet: ReadonlySet<string>;
-  readonly onSelectPackage: (slugs: readonly string[], name: string) => void;
-  readonly onAddPackage: (slugs: readonly string[], name: string) => void;
-  readonly onAttachPackage: (slugs: readonly string[]) => void;
-  readonly onDeleteCustomPreset: (id: string) => void;
-  readonly onInspect: (slug: string, context?: VocabInspectContext | null) => void;
+  readonly isHighlighted: boolean;
+  readonly copiedKey: string | null;
+  readonly hasRawBase: boolean;
+  readonly onCopyPresetLink: (preset: VocabPreset) => void;
+  readonly onCopyPresetRawUrls: (preset: VocabPreset, docs: readonly VocabDoc[]) => void;
 }
 
 const PRESET_TYPES: readonly (readonly [VocabPresetType, string])[] = [
@@ -90,23 +110,39 @@ function matchesPresetType(preset: VocabPreset, presetType: VocabPresetType): bo
   return !preset.isCustom && preset.domainSlug !== null;
 }
 
-function VocabPackageCard(props: VocabPackageCardProps) {
-  const {
-    preset,
-    allVocabs,
-    vocabBySlug,
-    domainBySlug,
-    selectedVocabSet,
-    onSelectPackage,
-    onAddPackage,
-    onAttachPackage,
-    onDeleteCustomPreset,
-    onInspect,
-  } = props;
+function PresetCopyButton(props: {
+  readonly copied: boolean;
+  readonly icon: "link" | "code";
+  readonly label: string;
+  readonly testId: string;
+  readonly ariaLabel: string;
+  readonly title: string;
+  readonly onClick: () => void;
+}) {
+  return (
+    <button
+      type="button"
+      className={`btn btn-quiet btn-sm${props.copied ? " btn-copied" : ""}`}
+      data-testid={props.testId}
+      aria-label={props.ariaLabel}
+      title={props.title}
+      onClick={props.onClick}
+    >
+      <Icon name={props.copied ? "check" : props.icon} small />{" "}
+      {props.copied ? "Copied" : props.label}
+    </button>
+  );
+}
 
+function VocabPackageCard(props: VocabPackageCardProps) {
+  const { preset, allVocabs, vocabBySlug, domainBySlug, selectedVocabSet } = props;
   const resolvedDocs = useMemo(
     () => resolveVocabDocs(allVocabs, preset.slugs),
     [allVocabs, preset.slugs],
+  );
+  const nonLocalDocs = useMemo(
+    () => resolvedDocs.filter((doc) => !doc.isLocal && Boolean(doc.path)),
+    [resolvedDocs],
   );
   const matchedCount = preset.slugs.filter((sl) => selectedVocabSet.has(sl)).length;
   const isFull = matchedCount === preset.slugs.length && preset.slugs.length > 0;
@@ -114,11 +150,13 @@ function VocabPackageCard(props: VocabPackageCardProps) {
   const estTokens = useMemo(() => estimateVocabTokens(resolvedDocs), [resolvedDocs]);
   const statusLabel = formatPackageStatus(matchedCount, preset.slugs.length, isFull);
   const primaryDomain = preset.domainSlug ? domainBySlug.get(preset.domainSlug) : null;
+  const cardClass = `pkg-card${isFull ? " active-pkg" : ""}${props.isHighlighted ? " preset-highlight" : ""}`;
 
   return (
     <article
-      className={`pkg-card ${isFull ? "active-pkg" : ""}`}
+      className={cardClass}
       data-family={primaryDomain?.familySlug}
+      data-preset-id={preset.id}
       data-testid={`vocab-preset-${preset.id}`}
     >
       <div className="pkg-head">
@@ -137,7 +175,7 @@ function VocabPackageCard(props: VocabPackageCardProps) {
               type="button"
               className="btn-icon pkg-delete-btn"
               aria-label={`Delete saved preset ${preset.name}`}
-              onClick={() => onDeleteCustomPreset(preset.id)}
+              onClick={() => props.onDeleteCustomPreset(preset.id)}
             >
               <Icon name="close" small />
             </button>
@@ -157,7 +195,9 @@ function VocabPackageCard(props: VocabPackageCardProps) {
               type="button"
               className="pkg-chip"
               data-family={famKey}
-              onClick={() => onInspect(slug, { sourceLabel: preset.name, slugs: preset.slugs })}
+              onClick={() =>
+                props.onInspect(slug, { sourceLabel: preset.name, slugs: preset.slugs })
+              }
             >
               {doc?.title ?? slug}
             </button>
@@ -170,51 +210,79 @@ function VocabPackageCard(props: VocabPackageCardProps) {
           <button
             type="button"
             className="btn btn-primary btn-sm"
-            onClick={() => onSelectPackage(preset.slugs, preset.name)}
+            onClick={() => props.onSelectPackage(preset.slugs, preset.name)}
           >
             Select preset
           </button>
           <button
             type="button"
             className="btn btn-secondary btn-sm"
-            onClick={() => onAddPackage(preset.slugs, preset.name)}
+            onClick={() => props.onAddPackage(preset.slugs, preset.name)}
           >
             + Add to current
           </button>
         </div>
-        <button
-          type="button"
-          className="btn btn-quiet btn-sm"
-          onClick={() => onAttachPackage(preset.slugs)}
-        >
-          Attach to Composer
-        </button>
+        <div className="pkg-foot-primary">
+          <button
+            type="button"
+            className="btn btn-quiet btn-sm"
+            onClick={() => props.onAttachPackage(preset.slugs)}
+          >
+            Attach to Composer
+          </button>
+          {preset.isCustom ? null : (
+            <PresetCopyButton
+              copied={props.copiedKey === `link:${preset.id}`}
+              icon="link"
+              label="Copy link"
+              testId={`preset-copy-link-${preset.id}`}
+              ariaLabel={`Copy link to ${preset.name} preset`}
+              title="Copy shareable page link"
+              onClick={() => props.onCopyPresetLink(preset)}
+            />
+          )}
+          {!preset.isCustom && nonLocalDocs.length > 0 && props.hasRawBase ? (
+            <PresetCopyButton
+              copied={props.copiedKey === `raw:${preset.id}`}
+              icon="code"
+              label="Copy raw URLs"
+              testId={`preset-copy-raw-urls-${preset.id}`}
+              ariaLabel={`Copy raw URLs for ${preset.name} slices (for AI agents)`}
+              title="Copy raw GitHub URLs for AI agents"
+              onClick={() => props.onCopyPresetRawUrls(preset, nonLocalDocs)}
+            />
+          ) : null}
+        </div>
       </div>
     </article>
   );
 }
 
-export function VocabPackagesView(props: VocabPackagesViewProps) {
-  const {
-    domains,
-    allVocabs,
-    vocabBySlug,
-    domainBySlug,
-    allPresets,
-    domainFilter,
-    presetSearch,
-    presetType,
-    selectedVocabSet,
-    onDomainFilterChange,
-    onPresetSearchChange,
-    onPresetTypeChange,
-    onSelectPackage,
-    onAddPackage,
-    onAttachPackage,
-    onDeleteCustomPreset,
-    onInspect,
-  } = props;
-
+export function VocabPackagesView({
+  domains,
+  allVocabs,
+  vocabBySlug,
+  domainBySlug,
+  allPresets,
+  domainFilter,
+  presetSearch,
+  presetType,
+  activePresetId = null,
+  selectedVocabSet,
+  rawBase = "",
+  shareUrlFor,
+  onDomainFilterChange,
+  onPresetSearchChange,
+  onPresetTypeChange,
+  onActivePresetChange,
+  onSelectPackage,
+  onAddPackage,
+  onAttachPackage,
+  onDeleteCustomPreset,
+  onCopyText,
+  onInspect,
+}: VocabPackagesViewProps) {
+  const { copiedKey, markCopied } = useCopiedKey();
   const familyGroups = useMemo(() => groupDomainsByFamily(domains), [domains]);
 
   const filteredPresets = useMemo(() => {
@@ -236,15 +304,46 @@ export function VocabPackagesView(props: VocabPackagesViewProps) {
     [filteredPresets],
   );
 
+  function handleSearchChange(value: string) {
+    onPresetSearchChange(value);
+    onActivePresetChange?.(null);
+  }
+
+  function handleTypeChange(type: VocabPresetType) {
+    onPresetTypeChange(type);
+    onActivePresetChange?.(null);
+  }
+
   function resetFilters() {
     onPresetSearchChange("");
     onPresetTypeChange("all");
     onDomainFilterChange("all");
+    onActivePresetChange?.(null);
+  }
+
+  function handleCopyPresetLink(preset: VocabPreset) {
+    onActivePresetChange?.(preset.id);
+    if (!shareUrlFor || !onCopyText) return;
+    const url = shareUrlFor({
+      kind: "vocab-presets",
+      presetId: preset.id,
+      domain: "all",
+      sel: [],
+    });
+    void onCopyText(url, "Copied shareable link", () => markCopied(`link:${preset.id}`));
+  }
+
+  function handleCopyPresetRawUrls(preset: VocabPreset, docs: readonly VocabDoc[]) {
+    if (!rawBase || !onCopyText) return;
+    const text = buildVocabCompactUrls(docs, rawBase);
+    void onCopyText(text, `Copied raw URLs for "${preset.name}"`, () =>
+      markCopied(`raw:${preset.id}`),
+    );
   }
 
   return (
     <div className="vocab-packages-view">
-      <section className="vocab-filter-bar" aria-label="Filter presets">
+      <search className="vocab-filter-bar" aria-label="Filter presets">
         <div className="vocab-filter-row">
           <SearchField
             id="vocabSearch"
@@ -252,16 +351,17 @@ export function VocabPackagesView(props: VocabPackagesViewProps) {
             placeholder="Search single-session presets by title, purpose, or slice…"
             value={presetSearch}
             className="vocab-search-wrap"
-            onChange={onPresetSearchChange}
+            onChange={handleSearchChange}
           >
-            <span className="search-kbd hide-mobile">/</span>
+            <span className="search-kbd hide-mobile" aria-hidden="true">
+              /
+            </span>
           </SearchField>
 
           <label className="vocab-sort-wrap">
             <span>Context</span>
             <select
               className="select vocab-context-select"
-              aria-label="Filter presets by context"
               value={domainFilter}
               onChange={(e) => onDomainFilterChange(e.target.value)}
             >
@@ -282,13 +382,13 @@ export function VocabPackagesView(props: VocabPackagesViewProps) {
             ariaLabel="Preset type"
             options={PRESET_TYPES}
             value={presetType}
-            onChange={onPresetTypeChange}
+            onChange={handleTypeChange}
           />
         </div>
-      </section>
+      </search>
 
       {groups.length === 0 ? (
-        <div className="vocab-empty-panel">
+        <div className="vocab-empty-panel" aria-live="polite">
           <p>No presets match the active filters.</p>
           <button type="button" className="btn btn-secondary btn-sm" onClick={resetFilters}>
             Reset preset filters
@@ -313,10 +413,15 @@ export function VocabPackagesView(props: VocabPackagesViewProps) {
                   vocabBySlug={vocabBySlug}
                   domainBySlug={domainBySlug}
                   selectedVocabSet={selectedVocabSet}
+                  isHighlighted={activePresetId === preset.id}
+                  copiedKey={copiedKey}
+                  hasRawBase={Boolean(rawBase)}
                   onSelectPackage={onSelectPackage}
                   onAddPackage={onAddPackage}
                   onAttachPackage={onAttachPackage}
                   onDeleteCustomPreset={onDeleteCustomPreset}
+                  onCopyPresetLink={handleCopyPresetLink}
+                  onCopyPresetRawUrls={handleCopyPresetRawUrls}
                   onInspect={onInspect}
                 />
               ))}

@@ -1,0 +1,300 @@
+html {
+  scroll-padding-top: 84px;
+  scroll-padding-bottom: 96px;
+}
+
+.md-view {
+  max-width: 100%;
+}
+
+.md-view :is(p, li, blockquote) {
+  max-width: 72ch;
+}
+
+:is(.doc-viewport, .side-rail-scroll, .inspector-body),
+:is(.inspector-aside, .dialog-body, .vocab-popover-list, .profile-vocab-list, .vocab-tray) {
+  overscroll-behavior: contain;
+}
+
+.vocab-tray {
+  padding-bottom: max(12px, env(safe-area-inset-bottom));
+}
+
+.inspector-aside {
+  max-height: calc(100dvh - 96px);
+}
+
+.collapse-region {
+  contain: layout style;
+}
+
+:is(.catalog-card, .domain-card, .vocab-card, .vocab-compact-row, .pkg-card, .flow-stage-card) {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 180px;
+}
+
+.vocab-compact-row {
+  contain-intrinsic-size: auto 56px;
+  border-width: var(--hairline) var(--hairline) var(--hairline) 4px;
+}
+
+:is(.domain-card, .vocab-card:not(.selected)) {
+  border-inline-width: var(--hairline);
+  border-bottom-width: var(--hairline);
+}
+
+:is(.pkg-card:not(.active-pkg), .flow-stage-card, .flow-arch-btn) {
+  border-width: var(--hairline);
+}
+
+:is(.vocab-mono-meta, .domain-related-inline, .filter-label, .vocab-term-more),
+:is(.vocab-card-related, .aside-panel h3, .pager-ellipsis) {
+  color: var(--ink-muted);
+}
+
+:focus-visible,
+.file-input-label:has(:focus-visible),
+label:has(> input.sr-only:focus-visible) {
+  outline: var(--ergo-focus-w, max(2px, 0.08em)) solid var(--ergo-focus-c, var(--focus));
+  outline-offset: 2px;
+}
+
+.flow-slug-chip:hover,
+html[data-theme="dark"] .flow-slug-chip:hover {
+  filter: none;
+}
+
+.toast {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  max-width: min(460px, calc(100vw - 32px));
+}
+
+.toast-error {
+  background: var(--danger-soft);
+  color: var(--danger);
+  border-color: var(--danger);
+}
+
+.toast-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.toast-undo {
+  padding: 4px 9px;
+  border-radius: var(--radius-sm);
+  border: var(--hairline) solid currentColor;
+  font-size: 0.8125rem;
+  font-weight: 600;
+}
+
+.toast-dismiss {
+  display: inline-grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  border-radius: var(--radius-sm);
+}
+
+.preset-highlight {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px color-mix(in oklch, var(--accent) 28%, transparent);
+  scroll-margin-top: 96px;
+}
+
+.btn-copied {
+  color: var(--ok);
+  border-color: var(--ok);
+  background: var(--ok-soft);
+}
+
+.btn-primary.btn-copied {
+  background: var(--ok);
+  color: var(--accent-ink);
+}
+
+:is(.inline-status-row, .retry-banner, .dialog-confirm-bar) {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 12px;
+  flex-wrap: wrap;
+  border: var(--hairline) solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 8px 12px;
+  background: var(--surface-subtle);
+  color: var(--ink-muted);
+  font-size: 0.875rem;
+}
+
+.inline-status-row {
+  font-size: 0.8125rem;
+}
+
+.retry-banner {
+  background: var(--danger-soft);
+  color: var(--danger);
+  border-color: var(--danger);
+}
+
+.dialog-confirm-bar {
+  background: var(--warn-soft);
+  color: var(--ink);
+  border-color: var(--warn);
+}
+
+.quick-picker-row.is-active {
+  background: var(--accent-soft);
+  border-color: var(--accent);
+}
+
+.quick-picker-row.is-active .prompt-row-title {
+  color: var(--accent);
+  font-weight: 600;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  :is(.toast-undo, .toast-dismiss):hover {
+    background: var(--surface-hover);
+  }
+
+  .flow-slug-chip:hover {
+    border-color: var(--dom-ink, var(--border-strong));
+  }
+}
+
+@media (hover: none) {
+  .vocab-card:not(.selected):hover {
+    border-color: var(--border-card);
+    border-top-color: var(--dom-ink, var(--accent));
+    box-shadow: var(--shadow-sm);
+  }
+
+  :is(.vocab-title-btn, .related-item-title, .tray-chip-title):hover {
+    text-decoration: none;
+  }
+
+  :is(.vocab-title-btn, .related-item-title, .suggest-chip):hover {
+    color: var(--ink);
+  }
+
+  .vocab-select-toggle:not(.selected):hover {
+    border-color: var(--border-strong);
+    color: var(--ink);
+  }
+
+  :is(.crumb-btn, .rel-link):hover {
+    background: transparent;
+  }
+
+  :is(.vocab-mode-tab:not([aria-pressed="true"]), .crumb-btn, .scope-pill:not(.active)):hover,
+  .flow-mod-pill:not([aria-pressed="true"]):hover {
+    color: var(--ink-muted);
+  }
+
+  :is(.dom-pill:not(.active), .flow-mod-pill:not([aria-pressed="true"])):hover {
+    background: var(--surface-subtle);
+    border-color: var(--border-card);
+  }
+
+  :is(.flow-arch-btn:not([aria-pressed="true"]), .scope-pill:not(.active)):hover {
+    background: var(--surface);
+    border-color: var(--border-card);
+  }
+
+  .suggest-chip:hover {
+    background: var(--surface);
+    border-style: dashed;
+  }
+}
+
+@media (pointer: coarse) {
+  :is(.pin-btn, .segmented button, .chip, .btn-sm, .btn-icon, .pkg-delete-btn),
+  :is(.toast-dismiss, .toast-undo, .profile-trigger, .preset-chip, .crumb-btn, .rel-link),
+  :is(.pkg-chip, .suggest-chip, .flow-mod-pill, .flow-slug-chip, .related-toggle) {
+    min-height: 44px;
+    min-width: 44px;
+  }
+
+  :is(.vocab-chip-remove, .tray-chip-rm) {
+    position: relative;
+    display: inline-grid;
+    place-items: center;
+    min-width: 28px;
+    min-height: 28px;
+  }
+
+  .switch-btn::before,
+  .vocab-chip-remove::before,
+  .tray-chip-rm::before {
+    content: "";
+    position: absolute;
+    inset: -11px -8px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition: none;
+    animation: none;
+    scroll-behavior: auto;
+  }
+
+  :is(.catalog-card:hover, .domain-card:hover, .btn:active:not(:disabled), .toast, .toast.show) {
+    transform: none;
+  }
+}
+
+@media (prefers-contrast: more) {
+  html {
+    --ergo-focus-w: 3px;
+  }
+
+  :is(.btn-secondary, .input, .select, .textarea, .catalog-card, .domain-card, .vocab-card, .toast),
+  :is(.vocab-compact-row, .pkg-card, .flow-stage-card, .flow-arch-btn, .aside-panel),
+  :is(.popover-panel, .vocab-picker-popover) {
+    border: 1px solid var(--border-strong);
+  }
+}
+
+@media (forced-colors: active) {
+  html {
+    --ergo-focus-w: 2px;
+    --ergo-focus-c: Highlight;
+  }
+
+  .icon {
+    forced-color-adjust: auto;
+    stroke: currentColor;
+  }
+
+  :is(.btn, .btn-icon, .profile-trigger, .segmented, .segmented button, .chip, .tag),
+  :is(.dom-pill, .scope-pill, .flow-mod-pill, .flow-slug-chip, .pkg-chip, .suggest-chip, dialog),
+  :is(.preset-chip, .vocab-chip, .tray-chip, .vocab-term-chip, .dom-badge, .scope-badge, .toast),
+  :is(.switch-btn, .catalog-card, .domain-card, .vocab-card, .vocab-compact-row, .pkg-card),
+  :is(.flow-stage-card, .flow-arch-btn, .aside-panel, .popover-panel, .vocab-picker-popover),
+  :is(.vocab-tray, .toast-undo, .toast-dismiss, .inline-status-row, .retry-banner, .brand-dot),
+  :is(.dialog-confirm-bar, .status-dot, .dom-dot) {
+    border: 1px solid CanvasText;
+  }
+
+  :is(.btn-primary, [aria-pressed="true"], [aria-checked="true"], .active, .selected),
+  :is(.active-pkg, .is-active, .preset-highlight, .status-dot.on) {
+    border-color: Highlight;
+  }
+
+  .switch-btn::after {
+    border: 1px solid var(--sw, CanvasText);
+    background: var(--sw, CanvasText);
+  }
+
+  .switch-btn[aria-checked="true"] {
+    --sw: Highlight;
+  }
+}

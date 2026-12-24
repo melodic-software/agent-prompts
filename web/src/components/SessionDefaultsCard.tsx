@@ -102,17 +102,20 @@ export function SessionDefaultsCard(props: SessionDefaultsCardProps) {
               <SwitchRow
                 title="Include universal rules"
                 hint="Wrap prompt with standing rules"
-                label="Include universal rules"
                 checked={effective.wrapperOn}
                 onToggle={() => onPatchSession({ wrapperOn: !effective.wrapperOn })}
               />
 
               <div className="field">
-                <label className="field-label" htmlFor="optHarness">
-                  Harness adapter <span className="field-hint">Auto detects runtime</span>
-                </label>
+                <div className="field-label">
+                  <label htmlFor="optHarness">Harness adapter</label>
+                  <span id="optHarness-hint" className="field-hint">
+                    Auto detects runtime
+                  </span>
+                </div>
                 <select
                   id="optHarness"
+                  aria-describedby="optHarness-hint"
                   className="select"
                   value={effective.harness}
                   onChange={(e) => onPatchSession({ harness: e.target.value })}
@@ -128,11 +131,15 @@ export function SessionDefaultsCard(props: SessionDefaultsCardProps) {
               </div>
 
               <div className="field">
-                <label className="field-label" htmlFor="optDelivery">
-                  Delivery mode <span className="field-hint">{effective.deliverySource}</span>
-                </label>
+                <div className="field-label">
+                  <label htmlFor="optDelivery">Delivery mode</label>
+                  <span id="optDelivery-hint" className="field-hint">
+                    {effective.deliverySource}
+                  </span>
+                </div>
                 <select
                   id="optDelivery"
+                  aria-describedby="optDelivery-hint"
                   className="select"
                   value={effective.deliveryMode}
                   onChange={(e) => onPatchSession({ deliveryMode: e.target.value as DeliveryMode })}
@@ -162,14 +169,18 @@ export function SessionDefaultsCard(props: SessionDefaultsCardProps) {
               </div>
 
               <div className="field">
-                <label className="field-label" htmlFor="optScope">
-                  Scope override <span className="field-hint">Blank = infer</span>
-                </label>
+                <div className="field-label">
+                  <label htmlFor="optScope">Scope override</label>
+                  <span id="optScope-hint" className="field-hint">
+                    Blank = infer
+                  </span>
+                </div>
                 <input
                   id="optScope"
                   type="text"
                   autoComplete="off"
                   spellCheck={false}
+                  aria-describedby="optScope-hint"
                   className="input input-mono"
                   value={effective.scope}
                   placeholder="Inferred from task or repo"
@@ -180,7 +191,6 @@ export function SessionDefaultsCard(props: SessionDefaultsCardProps) {
               <SwitchRow
                 title="Coding style defaults"
                 hint="Opt-in style preferences (repo conventions win)"
-                label="Include opt-in coding style defaults"
                 checked={effective.codingStyleOn}
                 testId="coding-style-switch"
                 onToggle={() => onPatchSession({ codingStyleOn: !effective.codingStyleOn })}
@@ -190,7 +200,6 @@ export function SessionDefaultsCard(props: SessionDefaultsCardProps) {
                 <SwitchRow
                   title="80% STE voice override"
                   hint="Concise active-voice replies"
-                  label="Include Simplified Technical English voice override"
                   checked={effective.voiceSteOn}
                   onToggle={() => onPatchSession({ voiceSteOn: !effective.voiceSteOn })}
                 />
@@ -200,7 +209,6 @@ export function SessionDefaultsCard(props: SessionDefaultsCardProps) {
                 <SwitchRow
                   title={`Pin URLs to commit ${manifest.headSha}`}
                   hint="main is mutable — pin SHA for saved or shared prompts"
-                  label="Pin raw URLs to commit SHA"
                   checked={effective.refPin === "sha"}
                   onToggle={() =>
                     onPatchSession({ refPin: effective.refPin === "sha" ? "main" : "sha" })

@@ -2,7 +2,96 @@ import { useMemo, useState } from "react";
 
 import type { Profile, VocabDoc } from "../domain/types.ts";
 import { filterVocabDocs, resolveVocabDocs } from "../domain/vocabulary.ts";
+import type { RemoteOverridesStatus } from "../state/useProfilesState.ts";
 import { Icon } from "./Icons.tsx";
+
+export function ProfileDialogBanners(props: {
+  readonly confirmingClose: boolean;
+  readonly onCancelDiscard: () => void;
+  readonly onConfirmDiscard: () => void;
+  readonly pendingImportFile: File | null;
+  readonly onCancelImport: () => void;
+  readonly onConfirmImport: () => void;
+  readonly remoteOverridesStatus: RemoteOverridesStatus;
+  readonly remoteOverridesError: string | null;
+  readonly onRetryRemoteOverrides?: (() => void) | undefined;
+  readonly storageWarning: string | null;
+}) {
+  const {
+    confirmingClose,
+    onCancelDiscard,
+    onConfirmDiscard,
+    pendingImportFile,
+    onCancelImport,
+    onConfirmImport,
+    remoteOverridesStatus,
+    remoteOverridesError,
+    onRetryRemoteOverrides,
+    storageWarning,
+  } = props;
+
+  return (
+    <>
+      {confirmingClose ? (
+        <div className="dialog-confirm-bar" role="alert">
+          <span>Discard unsaved profile changes?</span>
+          <div style={{ display: "flex", gap: 8 }}>
+            <button type="button" className="btn btn-secondary btn-sm" onClick={onCancelDiscard}>
+              Keep editing
+            </button>
+            <button type="button" className="btn btn-danger btn-sm" onClick={onConfirmDiscard}>
+              Discard
+            </button>
+          </div>
+        </div>
+      ) : null}
+
+      {pendingImportFile ? (
+        <div className="dialog-confirm-bar" role="alert">
+          <span>
+            Import backup &ldquo;{pendingImportFile.name}&rdquo;? This overwrites saved profiles and
+            local items.
+          </span>
+          <div style={{ display: "flex", gap: 8 }}>
+            <button type="button" className="btn btn-secondary btn-sm" onClick={onCancelImport}>
+              Cancel
+            </button>
+            <button type="button" className="btn btn-primary btn-sm" onClick={onConfirmImport}>
+              Import JSON
+            </button>
+          </div>
+        </div>
+      ) : null}
+
+      {remoteOverridesStatus === "loading" ? (
+        <div className="inline-status-row" role="status" aria-live="polite">
+          <span>Loading opt-in organization overrides…</span>
+        </div>
+      ) : null}
+
+      {remoteOverridesStatus === "error" ? (
+        <div className="retry-banner" role="alert">
+          <span>{remoteOverridesError ?? "Could not load opt-in organization overrides."}</span>
+          {onRetryRemoteOverrides ? (
+            <button
+              type="button"
+              className="btn btn-secondary btn-sm"
+              onClick={onRetryRemoteOverrides}
+            >
+              Retry
+            </button>
+          ) : null}
+        </div>
+      ) : null}
+
+      {storageWarning ? (
+        <div className="retry-banner" role="status">
+          <span>{storageWarning}</span>
+        </div>
+      ) : null}
+    </>
+  );
+}
 
 export function ProfileSidebar(props: {
   readonly profiles: readonly Profile[];
@@ -10,9 +99,9 @@ export function ProfileSidebar(props: {
   readonly onCreate: () => void;
   readonly onSelect: (profileId: string) => void;
   readonly onExportJson: () => void;
-  readonly onImportJson: (file: File) => void;
+  readonly onSelectImportFile: (file: File) => void;
 }) {
-  const { profiles, activeId, onCreate, onSelect, onExportJson, onImportJson } = props;
+  const { profiles, activeId, onCreate, onSelect, onExportJson, onSelectImportFile } = props;
   return (
     <div style={{ display: "flex", flexDirection: "column", gap: 8 }}>
       <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between" }}>
@@ -30,6 +119,7 @@ export function ProfileSidebar(props: {
               key={p.id}
               type="button"
               className="btn btn-quiet btn-sm"
+              aria-current={active ? "true" : undefined}
               style={{
                 justifyContent: "flex-start",
                 width: "100%",
@@ -39,7 +129,9 @@ export function ProfileSidebar(props: {
               }}
               onClick={() => onSelect(p.id)}
             >
-              <span style={{ overflow: "hidden", textOverflow: "ellipsis" }}>{p.name}</span>
+              <span title={p.name} style={{ overflow: "hidden", textOverflow: "ellipsis" }}>
+                {p.name}
+              </span>
             </button>
           );
         })}
@@ -57,7 +149,7 @@ export function ProfileSidebar(props: {
         <button type="button" className="btn btn-secondary btn-sm" onClick={onExportJson}>
           Export JSON
         </button>
-        <label className="btn btn-secondary btn-sm" style={{ cursor: "pointer" }}>
+        <label className="btn btn-secondary btn-sm file-input-label" style={{ cursor: "pointer" }}>
           Import JSON
           <input
             type="file"
@@ -65,7 +157,7 @@ export function ProfileSidebar(props: {
             className="sr-only"
             onChange={(e) => {
               const file = e.target.files?.[0];
-              if (file) onImportJson(file);
+              if (file) onSelectImportFile(file);
               e.target.value = "";
             }}
           />
@@ -82,6 +174,72 @@ interface ProfileVocabFieldProps {
   readonly onChange: (slugs: readonly string[]) => void;
 }
 
+function ProfileVocabPicker({
+  query,
+  filtered,
+  selectedSet,
+  onQueryChange,
+  onToggleSlug,
+}: {
+  readonly query: string;
+  readonly filtered: readonly VocabDoc[];
+  readonly selectedSet: ReadonlySet<string>;
+  readonly onQueryChange: (value: string) => void;
+  readonly onToggleSlug: (slug: string) => void;
+}) {
+  const trimmedQuery = query.trim();
+
+  return (
+    <div className="profile-vocab-box">
+      <input
+        type="search"
+        aria-label="Filter default vocabularies"
+        className="input"
+        placeholder="Filter vocabularies…"
+        value={query}
+        onChange={(e) => onQueryChange(e.target.value)}
+      />
+      <div className="profile-vocab-list">
+        {filtered.length > 0 ? (
+          filtered.map((doc) => (
+            <label key={doc.slug} className="vocab-popover-option">
+              <input
+                type="checkbox"
+                checked={selectedSet.has(doc.slug)}
+                onChange={() => onToggleSlug(doc.slug)}
+              />
+              <span className="vocab-popover-title">{doc.title}</span>
+              <span className="field-hint">{doc.cluster}</span>
+            </label>
+          ))
+        ) : (
+          <div
+            className="empty-state"
+            role="status"
+            aria-live="polite"
+            style={{ padding: "12px 8px" }}
+          >
+            <span>
+              {trimmedQuery
+                ? `No vocabularies match "${trimmedQuery}".`
+                : "No vocabularies available."}
+            </span>
+            {trimmedQuery ? (
+              <button
+                type="button"
+                className="btn btn-secondary btn-sm"
+                onClick={() => onQueryChange("")}
+              >
+                Clear filter
+              </button>
+            ) : null}
+          </div>
+        )}
+      </div>
+    </div>
+  );
+}
+
 export function ProfileVocabField(props: ProfileVocabFieldProps) {
   const { allVocabs, selectedSlugs, disabled, onChange } = props;
   const [expanded, setExpanded] = useState(false);
@@ -93,6 +251,7 @@ export function ProfileVocabField(props: ProfileVocabFieldProps) {
   );
   const selectedSet = useMemo(() => new Set(selectedDocs.map((d) => d.slug)), [selectedDocs]);
   const filtered = useMemo(() => filterVocabDocs(allVocabs, query), [allVocabs, query]);
+  const toggleButtonLabel = expanded ? "Done" : selectedDocs.length > 0 ? "Edit…" : "+ Select…";
 
   function toggleSlug(slug: string) {
     if (disabled) return;
@@ -117,7 +276,7 @@ export function ProfileVocabField(props: ProfileVocabFieldProps) {
             className="btn btn-quiet btn-sm"
             onClick={() => setExpanded((v) => !v)}
           >
-            {expanded ? "Done" : selectedDocs.length > 0 ? "Edit…" : "+ Select…"}
+            {toggleButtonLabel}
           </button>
         )}
       </div>
@@ -145,29 +304,13 @@ export function ProfileVocabField(props: ProfileVocabFieldProps) {
       )}
 
       {expanded && !disabled ? (
-        <div className="profile-vocab-box">
-          <input
-            type="search"
-            aria-label="Filter default vocabularies"
-            className="input"
-            placeholder="Filter vocabularies…"
-            value={query}
-            onChange={(e) => setQuery(e.target.value)}
-          />
-          <div className="profile-vocab-list">
-            {filtered.map((doc) => (
-              <label key={doc.slug} className="vocab-popover-option">
-                <input
-                  type="checkbox"
-                  checked={selectedSet.has(doc.slug)}
-                  onChange={() => toggleSlug(doc.slug)}
-                />
-                <span className="vocab-popover-title">{doc.title}</span>
-                <span className="field-hint">{doc.cluster}</span>
-              </label>
-            ))}
-          </div>
-        </div>
+        <ProfileVocabPicker
+          query={query}
+          filtered={filtered}
+          selectedSet={selectedSet}
+          onQueryChange={setQuery}
+          onToggleSlug={toggleSlug}
+        />
       ) : null}
     </div>
   );

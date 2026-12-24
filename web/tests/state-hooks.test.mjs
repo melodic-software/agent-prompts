@@ -421,4 +421,247 @@ describe("state hooks", () => {
     await act(() => hook.current.pruneVocabSlug(THIRD));
     assert.deepEqual(hook.current.universalProfile.defaultVocabs, []);
   });
+
+  function installRoutingFakes(t, initialHash = "") {
+    fakes.localStorage.setItem("agent_prompts_state_v1", "");
+    const calls = [];
+    const scrolled = [];
+    const location = {
+      origin: "https://example.test",
+      pathname: "/agent-prompts/",
+      hash: initialHash,
+    };
+    const history = {
+      pushState(_state, _title, url) {
+        calls.push({ type: "push", url: String(url) });
+        location.hash = String(url);
+      },
+      replaceState(_state, _title, url) {
+        calls.push({ type: "replace", url: String(url) });
+        location.hash = String(url);
+      },
+    };
+    const prevScrollTo = fakes.window.scrollTo;
+    const prevGetElementById = fakes.document.getElementById;
+    const prevQuerySelector = fakes.document.querySelector;
+    fakes.window.location = location;
+    fakes.window.history = history;
+    fakes.window.scrollTo = (opts) => scrolled.push({ target: "window", opts });
+    fakes.document.getElementById = (id) => ({
+      id,
+      scrollIntoView(opts) {
+        scrolled.push({ target: `#${id}`, opts });
+      },
+    });
+    fakes.document.querySelector = (selector) => ({
+      selector,
+      scrollIntoView(opts) {
+        scrolled.push({ target: selector, opts });
+      },
+    });
+    t.after(() => {
+      delete fakes.window.location;
+      delete fakes.window.history;
+      if (prevScrollTo === undefined) delete fakes.window.scrollTo;
+      else fakes.window.scrollTo = prevScrollTo;
+      if (prevGetElementById === undefined) delete fakes.document.getElementById;
+      else fakes.document.getElementById = prevGetElementById;
+      if (prevQuerySelector === undefined) delete fakes.document.querySelector;
+      else fakes.document.querySelector = prevQuerySelector;
+    });
+    return { location, calls, scrolled };
+  }
+
+  test("initial hash hydrates vocabulary slice, prompt with sel, and rule with section", async (t) => {
+    const sliceEnv = installRoutingFakes(t, "#/vocabulary/design/motion");
+    const sliceHook = await renderHook(() => useAppState(manifest));
+    assert.equal(sliceHook.current.nav, "vocabulary");
+    assert.equal(sliceHook.current.vocab.activeDomainSlug, "design");
+    assert.equal(sliceHook.current.vocab.inspectingVocabId, "motion");
+    assert.equal(sliceEnv.calls.length, 0);
+    assert.equal(sliceHook.current.shareBaseHref, "https://example.test/agent-prompts/");
+    assert.equal(
+      sliceHook.current.buildShareUrlForRoute(sliceHook.current.currentRoute),
+      "https://example.test/agent-prompts/#/vocabulary/design/motion",
+    );
+
+    const promptEnv = installRoutingFakes(
+      t,
+      "#/prompts/drain-repository-backlog?sel=motion,interaction",
+    );
+    const promptHook = await renderHook(() => useAppState(manifest));
+    assert.equal(promptHook.current.nav, "prompts");
+    assert.equal(promptHook.current.view, "composer");
+    assert.equal(promptHook.current.selectedSlug, "drain-repository-backlog");
+    assert.deepEqual(
+      promptHook.current.attachedVocabs.map((v) => v.slug),
+      ["motion", "interaction"],
+    );
+    assert.equal(promptEnv.calls.length, 0);
+
+    const ruleEnv = installRoutingFakes(
+      t,
+      "#/rules/references/verification-and-quality.md?section=verification-matrix",
+    );
+    const ruleHook = await renderHook(() => useAppState(manifest));
+    assert.equal(ruleHook.current.nav, "rules");
+    assert.equal(ruleHook.current.activeRuleSection, "verification-matrix");
+    assert.equal(ruleHook.current.pendingHash?.hash, "verification-matrix");
+    assert.ok(ruleEnv.scrolled.some((entry) => entry.target === "#verification-matrix"));
+    await act(() => ruleHook.current.setSelectedRuleId(manifest.rulesDocs[0].id));
+    assert.equal(ruleHook.current.activeRuleSection, null);
+  });
+
+  test("route navigation chooses pushState for path changes and replaceState for query refinements", async (t) => {
+    const env = installRoutingFakes(t, "");
+    const hook = await renderHook(() => useAppState(manifest));
+    assert.equal(env.calls.length, 0);
+
+    await act(() => {
+      hook.current.setSelectedSlug("drain-repository-backlog");
+      hook.current.setView("composer");
+    });
+    assert.deepEqual(env.calls.at(-1), {
+      type: "push",
+      url: "#/prompts/drain-repository-backlog",
+    });
+
+    await act(() => hook.current.attachVocabsToComposer([FIRST]));
+    assert.deepEqual(env.calls.at(-1), {
+      type: "replace",
+      url: `#/prompts/drain-repository-backlog?sel=${FIRST}`,
+    });
+
+    await act(() => {
+      hook.current.setNav("vocabulary");
+      hook.current.vocab.setVocabMode("all");
+    });
+    assert.deepEqual(env.calls.at(-1), {
+      type: "push",
+      url: "#/vocabulary/lists",
+    });
+
+    await act(() => hook.current.vocab.setVocabSearch("motion"));
+    assert.deepEqual(env.calls.at(-1), {
+      type: "replace",
+      url: "#/vocabulary/lists?q=motion",
+    });
+  });
+
+  test("popstate and hashchange handle Back/Forward navigation and ignore skip-link fragments", async (t) => {
+    const env = installRoutingFakes(t, "#/prompts/drain-repository-backlog");
+    const hook = await renderHook(() => useAppState(manifest));
+    assert.equal(hook.current.selectedSlug, "drain-repository-backlog");
+
+    await act(() => hook.current.openDoc("rules", manifest.rulesDocs[0].id));
+    assert.equal(hook.current.nav, "rules");
+    const callsBeforeBack = env.calls.length;
+
+    env.location.hash = "#/prompts/drain-repository-backlog";
+    await act(() => fakes.window.dispatchEvent(new Event("popstate")));
+    await act(() => fakes.window.dispatchEvent(new Event("hashchange")));
+    assert.equal(hook.current.nav, "prompts");
+    assert.equal(hook.current.view, "composer");
+    assert.equal(hook.current.selectedSlug, "drain-repository-backlog");
+    assert.equal(env.calls.length, callsBeforeBack);
+
+    const toastBeforeSkip = hook.current.toast.message;
+    env.location.hash = "#main-content";
+    await act(() => fakes.window.dispatchEvent(new Event("hashchange")));
+    assert.equal(hook.current.nav, "prompts");
+    assert.equal(hook.current.view, "composer");
+    assert.equal(hook.current.selectedSlug, "drain-repository-backlog");
+    assert.equal(hook.current.toast.message, toastBeforeSkip);
+    assert.equal(env.calls.length, callsBeforeBack);
+  });
+
+  test("invalid routes fall back with an info toast and replaceState canonicalization", async (t) => {
+    const env = installRoutingFakes(t, "#/prompts/does-not-exist");
+    const hook = await renderHook(() => useAppState(manifest));
+    assert.equal(hook.current.nav, "prompts");
+    assert.equal(hook.current.view, "catalog");
+    assert.equal(hook.current.toast.tone, "info");
+    assert.match(hook.current.toast.message, /does-not-exist/);
+    assert.deepEqual(env.calls, [{ type: "replace", url: "#/prompts" }]);
+  });
+
+  test("preset deep link highlights activePresetId and scrolls matching card into view", async (t) => {
+    const preset = manifest.vocabPresets[0];
+    const env = installRoutingFakes(t, `#/vocabulary/presets?preset=${preset.id}`);
+    const hook = await renderHook(() => useAppState(manifest));
+    assert.equal(hook.current.nav, "vocabulary");
+    assert.equal(hook.current.vocab.vocabMode, "packages");
+    assert.equal(hook.current.vocab.activePresetId, preset.id);
+    assert.ok(env.scrolled.some((entry) => entry.target === `[data-preset-id="${preset.id}"]`));
+  });
+
+  test("undo toasts restore cleared selection, reset params/session, and deleted local items", async () => {
+    const hook = await renderHook(() => useAppState(manifest));
+
+    await act(() => hook.current.vocab.applyPreset([FIRST, SECOND]));
+    await act(() => hook.current.vocab.clearVocabSelection());
+    assert.deepEqual(hook.current.vocab.selectedVocabIds, []);
+    assert.equal(hook.current.toast.message, "Cleared 2 slices");
+    assert.equal(hook.current.toast.action?.label, "Undo");
+    await act(() => hook.current.toast.action.onAction());
+    assert.deepEqual(hook.current.vocab.selectedVocabIds, [FIRST, SECOND]);
+
+    await act(() => hook.current.setParam("drain-repository-backlog", "SCOPE", "web/"));
+    await act(() => hook.current.resetParams("drain-repository-backlog"));
+    assert.equal(hook.current.paramValues["drain-repository-backlog"], undefined);
+    assert.equal(hook.current.toast.action?.label, "Undo");
+    await act(() => hook.current.toast.action.onAction());
+    assert.equal(hook.current.paramValues["drain-repository-backlog"]?.SCOPE, "web/");
+
+    await act(() => hook.current.patchSession({ harness: "codex" }));
+    await act(() => hook.current.resetSession());
+    assert.equal(hook.current.sessionOverrides.harness, null);
+    await act(() => hook.current.toast.action.onAction());
+    assert.equal(hook.current.sessionOverrides.harness, "codex");
+
+    await act(() =>
+      hook.current.saveLocalPrompt({
+        existingSlug: null,
+        title: "Temp Prompt",
+        category: "Local",
+        slot: "Task",
+        summary: "",
+        body: "Run checks",
+      }),
+    );
+    const localSlug = hook.current.selectedSlug;
+    await act(() => hook.current.deleteLocalPrompt(localSlug));
+    assert.equal(
+      hook.current.allPrompts.some((p) => p.slug === localSlug),
+      false,
+    );
+    assert.equal(hook.current.toast.action?.label, "Undo");
+    await act(() => hook.current.toast.action.onAction());
+    assert.equal(
+      hook.current.allPrompts.some((p) => p.slug === localSlug),
+      true,
+    );
+
+    await act(() => hook.current.vocab.saveCustomPreset("Temp Pack", [FIRST]));
+    const presetId = hook.current.vocab.customVocabPresets.at(-1).id;
+    await act(() => hook.current.vocab.deleteCustomPreset(presetId));
+    assert.equal(hook.current.vocab.customVocabPresets.length, 0);
+    await act(() => hook.current.toast.action.onAction());
+    assert.equal(hook.current.vocab.customVocabPresets.length, 1);
+
+    await act(() =>
+      hook.current.vocab.saveLocalVocab({
+        existingSlug: null,
+        title: "Temp Vocab",
+        cluster: "",
+        summary: "",
+        body: "- term",
+      }),
+    );
+    const localVocabSlug = hook.current.vocab.inspectingVocabId;
+    await act(() => hook.current.vocab.deleteLocalVocab(localVocabSlug));
+    assert.equal(hook.current.vocab.localVocabs.length, 0);
+    await act(() => hook.current.toast.action.onAction());
+    assert.equal(hook.current.vocab.localVocabs.length, 1);
+  });
 });

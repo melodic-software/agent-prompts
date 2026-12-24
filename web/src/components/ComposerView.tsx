@@ -1,6 +1,9 @@
+import { useMemo } from "react";
+
 import { buildAssembledPrompt } from "../domain/assemble.ts";
 import { filterAndSortPrompts } from "../domain/filter.ts";
 import { resolveActiveRuleDocs } from "../domain/lifecycleStages.ts";
+import type { AppRoute } from "../domain/routing.ts";
 import { buildSourceFilesMap, rawBaseUrl } from "../domain/sources.ts";
 import type {
   ActiveTab,
@@ -16,11 +19,11 @@ import type {
   VocabPreset,
 } from "../domain/types.ts";
 import { useCopiedKey } from "../state/uiHooks.ts";
+import { ComposerHeader } from "./ComposerHeader.tsx";
+import { ComposerRail } from "./ComposerRail.tsx";
 import { Icon } from "./Icons.tsx";
-import { InlineCodeText } from "./MarkdownContent.tsx";
 import { ParametersCard } from "./ParametersCard.tsx";
 import { PreviewPane } from "./PreviewPane.tsx";
-import { SearchField } from "./SearchField.tsx";
 import { SessionDefaultsCard } from "./SessionDefaultsCard.tsx";
 import { VocabPickerCard } from "./VocabPickerCard.tsx";
 
@@ -44,6 +47,7 @@ interface ComposerViewProps {
   readonly railOpen: boolean;
   readonly sessionDefaultsOpen: boolean;
   readonly modKey: string;
+  readonly buildShareUrl?: (route: AppRoute) => string;
   readonly onBackToCatalog: () => void;
   readonly onToggleRail: () => void;
   readonly onToggleSessionDefaults: () => void;
@@ -64,159 +68,6 @@ interface ComposerViewProps {
   ) => Promise<void>;
   readonly onOpenDoc: (tab: ActiveTab, id: string, hash?: string) => void;
   readonly onBrowseVocabulary: () => void;
-}
-
-function ComposerRail(props: {
-  readonly items: readonly PromptItem[];
-  readonly activeSlug: string;
-  readonly search: string;
-  readonly onSearchChange: (value: string) => void;
-  readonly onSelectPrompt: (slug: string) => void;
-}) {
-  const { items, activeSlug, search, onSearchChange, onSelectPrompt } = props;
-  return (
-    <aside className="side-rail" aria-label="Prompt switcher rail" data-testid="composer-rail">
-      <SearchField
-        id="railSearch"
-        label="Filter prompts"
-        placeholder="Filter…"
-        value={search}
-        onChange={onSearchChange}
-      />
-
-      <div className="side-rail-scroll">
-        <ul className="prompt-list">
-          {items.map((p) => {
-            const active = p.slug === activeSlug;
-            return (
-              <li key={p.slug} className={`prompt-row ${active ? "active" : ""}`}>
-                <button
-                  type="button"
-                  className="prompt-row-select"
-                  aria-current={active ? "true" : undefined}
-                  onClick={() => onSelectPrompt(p.slug)}
-                >
-                  <span className="prompt-row-title">{p.title}</span>
-                  <span className="prompt-row-meta">{p.category}</span>
-                </button>
-              </li>
-            );
-          })}
-        </ul>
-      </div>
-    </aside>
-  );
-}
-
-interface ComposerHeaderProps {
-  readonly item: PromptItem;
-  readonly isPinned: boolean;
-  readonly copiedPrompt: boolean;
-  readonly modKey: string;
-  readonly rawUrl: string;
-  readonly onEditLocalPrompt: (item: PromptItem) => void;
-  readonly onTogglePin: (slug: string) => void;
-  readonly onCopyUrl: (url: string) => void;
-  readonly onCopyPrompt: () => void;
-}
-
-function ComposerActions(props: ComposerHeaderProps) {
-  const {
-    item,
-    isPinned,
-    copiedPrompt,
-    modKey,
-    rawUrl,
-    onEditLocalPrompt,
-    onTogglePin,
-    onCopyUrl,
-    onCopyPrompt,
-  } = props;
-  const pinLabel = isPinned ? "Unpin" : "Pin";
-
-  return (
-    <div className="composer-actions">
-      {item.isLocal ? (
-        <button
-          type="button"
-          className="btn btn-secondary btn-sm"
-          onClick={() => onEditLocalPrompt(item)}
-        >
-          Edit
-        </button>
-      ) : null}
-      {item.slug === "__general__" ? null : (
-        <button
-          type="button"
-          className="btn-icon"
-          aria-pressed={isPinned}
-          aria-label={`${pinLabel} prompt`}
-          title={pinLabel}
-          style={isPinned ? { color: "var(--warn)" } : undefined}
-          onClick={() => onTogglePin(item.slug)}
-        >
-          <Icon name="pin" />
-        </button>
-      )}
-      {item.isLocal ? null : (
-        <button
-          type="button"
-          className="btn btn-secondary"
-          data-testid="copy-url-btn"
-          onClick={() => onCopyUrl(rawUrl)}
-        >
-          <Icon name="link" small /> Copy URL
-        </button>
-      )}
-      <button
-        type="button"
-        className="btn btn-primary"
-        data-testid="copy-prompt-btn"
-        title={`Copy prompt (${modKey}+Shift+C)`}
-        onClick={onCopyPrompt}
-      >
-        <Icon name={copiedPrompt ? "check" : "copy"} small />
-        {copiedPrompt ? "Copied" : "Copy prompt"}
-      </button>
-    </div>
-  );
-}
-
-function ComposerHeader(props: ComposerHeaderProps) {
-  const { item } = props;
-  const sourceLabel = item.sourceLabel || (item.sourceUrl ? "Source" : "Built-in");
-
-  return (
-    <div className="composer-head">
-      <div className="composer-title-block">
-        <h1 className="page-h1" data-testid="composer-title">
-          {item.title}
-        </h1>
-        <p className="page-sub" style={{ marginTop: 0 }}>
-          <InlineCodeText text={item.summary} />
-        </p>
-        <div className="composer-meta-line">
-          <span className="tag">{item.category}</span>
-          {item.isLocal ? <span className="tag tag-warn">Local only</span> : null}
-          {item.updatedAt ? <span className="tabular">Updated {item.updatedAt}</span> : null}
-          {item.sourceUrl ? (
-            <a href={item.sourceUrl} target="_blank" rel="noopener noreferrer">
-              <span>
-                <InlineCodeText text={sourceLabel} />
-              </span>
-              <Icon name="external" small />
-            </a>
-          ) : (
-            <span>
-              <InlineCodeText text={sourceLabel} />
-            </span>
-          )}
-        </div>
-      </div>
-
-      <ComposerActions {...props} />
-    </div>
-  );
 }
 
 function DeprecationCallout({
@@ -267,6 +118,7 @@ export function ComposerView(props: ComposerViewProps) {
     railOpen,
     sessionDefaultsOpen,
     modKey,
+    buildShareUrl,
     onBackToCatalog,
     onToggleRail,
     onToggleSessionDefaults,
@@ -287,33 +139,54 @@ export function ComposerView(props: ComposerViewProps) {
 
   const { copiedKey, markCopied } = useCopiedKey();
 
-  const assembled = buildAssembledPrompt({
-    manifest,
-    item,
-    profile: activeProfile,
-    overridesOn,
-    sessionOverrides,
-    paramValues,
-    vocabDocs: attachedVocabs,
-  });
-  const eff = assembled.effective;
-  const filesMap = buildSourceFilesMap(
-    manifest,
-    item,
-    attachedVocabs,
-    resolveActiveRuleDocs(manifest, eff),
+  const assembled = useMemo(
+    () =>
+      buildAssembledPrompt({
+        manifest,
+        item,
+        profile: activeProfile,
+        overridesOn,
+        sessionOverrides,
+        paramValues,
+        vocabDocs: attachedVocabs,
+      }),
+    [manifest, item, activeProfile, overridesOn, sessionOverrides, paramValues, attachedVocabs],
   );
-  const visibleParams = item.params.filter((p) => p.kind !== "harness");
-  const railItems = railOpen
-    ? filterAndSortPrompts({
-        prompts,
-        search,
-        category: "All",
-        sort,
-        showDeprecated,
-        pinned,
-      })
-    : [];
+  const eff = assembled.effective;
+  const activeRuleDocs = useMemo(() => resolveActiveRuleDocs(manifest, eff), [manifest, eff]);
+  const filesMap = useMemo(
+    () => buildSourceFilesMap(manifest, item, attachedVocabs, activeRuleDocs),
+    [manifest, item, attachedVocabs, activeRuleDocs],
+  );
+  const visibleParams = useMemo(
+    () => item.params.filter((p) => p.kind !== "harness"),
+    [item.params],
+  );
+  const railItems = useMemo(
+    () =>
+      railOpen
+        ? filterAndSortPrompts({
+            prompts,
+            search,
+            category: "All",
+            sort,
+            showDeprecated,
+            pinned,
+          })
+        : [],
+    [railOpen, prompts, search, sort, showDeprecated, pinned],
+  );
+  const attachedNonLocalSlugs = useMemo(
+    () => attachedVocabs.filter((v) => !v.isLocal).map((v) => v.slug),
+    [attachedVocabs],
+  );
+  const shareUrl = useMemo(
+    () =>
+      !item.isLocal && item.primaryPath && buildShareUrl
+        ? buildShareUrl({ kind: "prompt", slug: item.slug, sel: attachedNonLocalSlugs })
+        : "",
+    [item.isLocal, item.primaryPath, item.slug, attachedNonLocalSlugs, buildShareUrl],
+  );
 
   return (
     <>
@@ -357,13 +230,21 @@ export function ComposerView(props: ComposerViewProps) {
           <ComposerHeader
             item={item}
             isPinned={pinned.has(item.slug)}
-            copiedPrompt={copiedKey !== null}
+            copiedKey={copiedKey}
             modKey={modKey}
+            shareUrl={shareUrl}
             rawUrl={`${rawBaseUrl(manifest, eff.refPin)}/${item.primaryPath}`}
             onEditLocalPrompt={onEditLocalPrompt}
             onTogglePin={onTogglePin}
-            onCopyUrl={(url) => void onCopyText(url, "Copied raw GitHub URL")}
-            onCopyPrompt={() => void onCopyText(assembled.text, undefined, () => markCopied())}
+            onCopyLink={(url) =>
+              void onCopyText(url, "Copied shareable link", () => markCopied("link"))
+            }
+            onCopyRawUrl={(url) =>
+              void onCopyText(url, "Copied raw Markdown URL", () => markCopied("raw"))
+            }
+            onCopyPrompt={() =>
+              void onCopyText(assembled.text, undefined, () => markCopied("prompt"))
+            }
           />
 
           <DeprecationCallout item={item} onSelectPrompt={onSelectPrompt} />

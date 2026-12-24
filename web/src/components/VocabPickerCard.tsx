@@ -35,9 +35,11 @@ export function VocabPickerCard(props: VocabPickerCardProps) {
   const [query, setQuery] = useState("");
   const triggerRef = useRef<HTMLButtonElement>(null);
   const inputRef = useRef<HTMLInputElement>(null);
-  const { open, setOpen, anchorRef } = usePopover((event) => {
-    event.preventDefault();
-    triggerRef.current?.focus();
+  const { open, setOpen, anchorRef } = usePopover({
+    triggerRef,
+    onEscape: (event) => {
+      event.preventDefault();
+    },
   });
 
   useEffect(() => {
@@ -139,7 +141,7 @@ export function VocabPickerCard(props: VocabPickerCardProps) {
                       <button
                         key={preset.id}
                         type="button"
-                        className="preset-chip"
+                        className="preset-chip tabular"
                         title={preset.summary}
                         onClick={() => applyPreset(preset.slugs)}
                       >
@@ -166,7 +168,9 @@ export function VocabPickerCard(props: VocabPickerCardProps) {
                                 checked={checked}
                                 onChange={() => toggleSlug(doc.slug)}
                               />
-                              <span className="vocab-popover-title">{doc.title}</span>
+                              <span className="vocab-popover-title" title={doc.title}>
+                                {doc.title}
+                              </span>
                               <span className="vocab-term-badge tabular">{doc.termCount}</span>
                             </label>
                           );
@@ -174,8 +178,24 @@ export function VocabPickerCard(props: VocabPickerCardProps) {
                     </div>
                   ))
                 ) : (
-                  <div className="field-hint" style={{ padding: "12px 8px", textAlign: "center" }}>
-                    No matching vocabularies.
+                  <div
+                    className="field-hint"
+                    aria-live="polite"
+                    style={{ padding: "12px 8px", textAlign: "center" }}
+                  >
+                    <p style={{ margin: "0 0 8px" }}>No matching vocabularies.</p>
+                    {query.trim() ? (
+                      <button
+                        type="button"
+                        className="btn btn-secondary btn-sm"
+                        onClick={() => {
+                          setQuery("");
+                          inputRef.current?.focus();
+                        }}
+                      >
+                        Clear search
+                      </button>
+                    ) : null}
                   </div>
                 )}
               </div>
@@ -202,7 +222,7 @@ export function VocabPickerCard(props: VocabPickerCardProps) {
         <div className="vocab-chip-list">
           {attachedVocabs.map((doc) => (
             <span key={doc.slug} className="vocab-chip">
-              <span>{doc.title}</span>
+              <span title={doc.title}>{doc.title}</span>
               {doc.isLocal ? <span className="tag tag-warn">Local</span> : null}
               <button
                 type="button"

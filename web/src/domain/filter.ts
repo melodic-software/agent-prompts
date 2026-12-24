@@ -1,13 +1,26 @@
 import type { PromptItem, RuleDoc, SortMode } from "./types.ts";
 
+const LABEL_COLLATOR = new Intl.Collator(undefined, { sensitivity: "base", numeric: true });
+
+export function compareLabels(a: string, b: string): number {
+  return LABEL_COLLATOR.compare(a, b);
+}
+
+export function foldSearchText(value: string): string {
+  return value
+    .normalize("NFKD")
+    .replace(/\p{Mn}/gu, "")
+    .toLowerCase();
+}
+
 export function parseSearchTerms(query: string): string[] {
-  return query.trim().toLowerCase().split(/\s+/).filter(Boolean);
+  return foldSearchText(query).trim().split(/\s+/).filter(Boolean);
 }
 
 export function matchesSearchTerms(fields: readonly string[], terms: readonly string[]): boolean {
   if (terms.length === 0) return true;
-  const haystack = fields.join(" ").toLowerCase();
-  return terms.every((word) => haystack.includes(word));
+  const haystack = foldSearchText(fields.join(" "));
+  return terms.every((word) => haystack.includes(foldSearchText(word)));
 }
 
 function comparePrompts(
@@ -22,12 +35,12 @@ function comparePrompts(
     const pa = pinned.has(a.slug) ? 0 : 1;
     const pb = pinned.has(b.slug) ? 0 : 1;
     if (pa !== pb) return pa - pb;
-    return a.title.localeCompare(b.title);
+    return compareLabels(a.title, b.title);
   }
   if (sort === "updated") {
-    return b.updatedAt.localeCompare(a.updatedAt) || a.title.localeCompare(b.title);
+    return b.updatedAt.localeCompare(a.updatedAt) || compareLabels(a.title, b.title);
   }
-  return a.title.localeCompare(b.title);
+  return compareLabels(a.title, b.title);
 }
 
 export function filterAndSortPrompts(options: {
@@ -58,9 +71,7 @@ export function getCategories(
   prompts: readonly PromptItem[],
   pinned: ReadonlySet<string>,
 ): string[] {
-  const present = Array.from(new Set(prompts.map((p) => p.category))).sort((a, b) =>
-    a.localeCompare(b),
-  );
+  const present = Array.from(new Set(prompts.map((p) => p.category))).sort(compareLabels);
   const base = ["All"];
   if (pinned.size > 0) base.push("Pinned");
   return [...base, ...present];

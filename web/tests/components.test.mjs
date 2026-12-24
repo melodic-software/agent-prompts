@@ -8,6 +8,7 @@ import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
 import { createServer } from "vite";
 
+import { buildShareUrl } from "../src/domain/routing.ts";
 import { createDefaultUniversalProfile } from "../src/domain/sources.ts";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
@@ -110,17 +111,100 @@ describe("rendered views", () => {
       renderView: "rendered",
       search: "",
       docsByPath: new Map(),
+      buildShareUrl: (route) => buildShareUrl("https://example.test/app/", route),
     };
     const guide = await render("GuidesView", props);
     const rule = await render("RulesView", props);
     for (const html of [guide, rule]) {
       assert.match(html, /lines · 2\.0 KB<.*aria-pressed="true">Rendered<.*"false">Raw</);
       assert.ok(html.includes(`https://github.com/${manifest.repo}/blob/main/docs/other.md`));
+      assert.match(
+        html,
+        /data-testid="doc-copy-link-btn"[^>]*aria-label="Copy link to One"[^>]*>.*Copy link/,
+      );
+      assert.match(
+        html,
+        /data-testid="doc-copy-raw-url-btn"[^>]*aria-label="Copy raw URL for docs\/one\.md \(for AI agents\)"[^>]*>.*Copy raw URL/,
+      );
     }
     assert.match(guide, /id="guidesSearch".*"Guide reader".*"guide-title">One<.*>Sum<.*>Cat</);
     assert.match(guide, /data-testid="guides-doc-viewport"/);
-    assert.match(rule, /id="rulesSearch".*"Rule viewer".*>One<.*>Grp<.*>Raw<.*>Bind it<.*Copy URL/);
+    assert.match(
+      rule,
+      /id="rulesSearch".*"Rule viewer".*>One<.*>Grp<.*>Raw<.*>Bind it<.*Copy link.*Copy raw URL/,
+    );
     assert.match(rule, /data-testid="rules-doc-viewport"/);
+  });
+
+  test("preview pane wires WAI-ARIA tablist, roving tabindex, and tabpanel linkage", async () => {
+    const html = await render("PreviewPane", {
+      manifest,
+      assembledText: "# Title\n\nBody text",
+      outputMode: "compact",
+      refPin: "main",
+      renderView: "rendered",
+      filesMap: { "ROOT.md": { path: "prompts/ROOT.md", content: "# Root" } },
+      docsByPath: new Map(),
+      onOutputModeChange() {},
+      onRenderViewChange() {},
+      async onCopyText() {},
+      onOpenDoc() {},
+    });
+    assert.match(html, /role="tablist" aria-label="Prompt view"/);
+    const assembledTab =
+      /<button id="([^"]+)"[^>]*role="tab"[^>]*aria-selected="true"[^>]*aria-controls="([^"]+)"[^>]*tabindex="0"[^>]*>Assembled prompt<\/button>/.exec(
+        html,
+      );
+    assert.ok(assembledTab, "expected active assembled tab with aria-controls and tabindex=0");
+    const sourceTab =
+      /<button id="([^"]+)"[^>]*role="tab"[^>]*aria-selected="false"[^>]*aria-controls="([^"]+)"[^>]*tabindex="-1"[^>]*>Source files/.exec(
+        html,
+      );
+    assert.ok(sourceTab, "expected inactive source tab with aria-controls and tabindex=-1");
+    const [, assembledTabId, assembledPanelId] = assembledTab;
+    const [, sourceTabId, sourcePanelId] = sourceTab;
+    assert.ok(
+      html.includes(`id="${assembledPanelId}" role="tabpanel" aria-labelledby="${assembledTabId}"`),
+      "expected assembled tabpanel linked to active tab",
+    );
+    assert.ok(
+      html.includes(
+        `id="${sourcePanelId}" role="tabpanel" aria-labelledby="${sourceTabId}" hidden=""`,
+      ),
+      "expected hidden source tabpanel linked to inactive tab",
+    );
+  });
+
+  test("quick picker renders flat button options and omits aria-controls when empty", async () => {
+    const sample = manifest.prompts[0];
+    const withResults = await render("QuickPickerDialog", {
+      open: true,
+      prompts: [sample],
+      selectedSlug: sample.slug,
+      inComposer: true,
+      showDeprecated: false,
+      onClose() {},
+      onSelect() {},
+    });
+    assert.match(withResults, /aria-controls="pickerListbox"/);
+    assert.match(withResults, /<div id="pickerListbox" role="listbox"/);
+    assert.match(
+      withResults,
+      /<button id="picker-opt-[^"]+" type="button" role="option" aria-selected="true" tabindex="-1"/,
+    );
+    assert.doesNotMatch(withResults, /<li[^>]*role="option"/);
+
+    const empty = await render("QuickPickerDialog", {
+      open: true,
+      prompts: [],
+      selectedSlug: "",
+      inComposer: false,
+      showDeprecated: false,
+      onClose() {},
+      onSelect() {},
+    });
+    assert.ok(!empty.includes("aria-controls="));
+    assert.ok(!empty.includes('id="pickerListbox"'));
   });
 
   const vocab = { domains: [], allVocabs: [], selectedVocabSet: new Set(), domainFilter: "all" };
@@ -128,22 +212,260 @@ describe("rendered views", () => {
   test("the vocabulary list keeps its search field, density, and scope fallback", async () => {
     const props = { ...vocab, scope: "gone", search: "q", density: "compact", page: 1 };
     const html = await render("VocabAllListsView", props);
+    assert.match(html, /<search class="vocab-toolbar"/);
     assert.match(html, /<label for="vocabSearch" class="sr-only">Search all vocabulary lists</);
     assert.match(html, /<input id="vocabSearch"[^>]*placeholder="Search all 0 lists[^>]*value="q"/);
-    assert.ok(html.includes('<span class="search-kbd hide-mobile">/</span>'));
+    assert.ok(html.includes('<span class="search-kbd hide-mobile" aria-hidden="true">/</span>'));
     assert.match(html, /aria-pressed="false">Cards<.*aria-pressed="true">Compact</);
+    assert.match(
+      html,
+      /data-testid="lists-copy-link-btn"[^>]*aria-label="Copy link to filtered vocabulary lists"[^>]*>.*Copy link/,
+    );
     assert.match(html, /scope-pill active" aria-pressed="true">All scopes</);
   });
 
   test("presets stay grouped by saved, cross-context, and context-local", async () => {
+    const sampleDoc = manifest.vocabularies[0];
     const allPresets = [
-      { id: "a", name: "A", summary: "", slugs: [], domainSlug: "d" },
-      { id: "b", name: "B", summary: "", slugs: [], domainSlug: null },
-      { id: "c", name: "C", summary: "", slugs: [], domainSlug: "d", isCustom: true },
+      { id: "a", name: "A", summary: "", slugs: [sampleDoc.slug], domainSlug: "d" },
+      { id: "b", name: "B", summary: "", slugs: [sampleDoc.slug], domainSlug: null },
+      { id: "c", name: "C", summary: "", slugs: [sampleDoc.slug], domainSlug: "d", isCustom: true },
     ];
-    const maps = { vocabBySlug: new Map(), domainBySlug: new Map() };
-    const props = { ...vocab, ...maps, allPresets, presetSearch: "", presetType: "all" };
+    const maps = {
+      vocabBySlug: new Map([[sampleDoc.slug, sampleDoc]]),
+      domainBySlug: new Map(),
+    };
+    const props = {
+      ...vocab,
+      allVocabs: [sampleDoc],
+      ...maps,
+      allPresets,
+      presetSearch: "",
+      presetType: "all",
+      activePresetId: "b",
+      rawBase: "https://raw.githubusercontent.com/org/repo/main",
+      shareUrlFor: (route) => buildShareUrl("https://example.test/app/", route),
+    };
     const html = await render("VocabPackagesView", props);
     assert.match(html, />Saved Presets<.*>C<.*>Cross-Context Presets<.*>B<.*Local Presets<.*>A</);
+    assert.match(html, /class="pkg-card preset-highlight"[^>]*data-preset-id="b"/);
+    assert.match(
+      html,
+      /data-testid="preset-copy-link-b"[^>]*aria-label="Copy link to B preset"[^>]*>.*Copy link/,
+    );
+    assert.match(
+      html,
+      /data-testid="preset-copy-raw-urls-b"[^>]*aria-label="Copy raw URLs for B slices \(for AI agents\)"[^>]*>.*Copy raw URLs/,
+    );
+    assert.ok(!html.includes('data-testid="preset-copy-link-c"'));
+  });
+
+  test("vocab inspector, domain detail, flows, and tray render copy link and raw URL controls", async () => {
+    const domain = manifest.vocabDomains[0];
+    const doc = manifest.vocabularies.find((v) => v.domainSlug === domain.slug);
+    const flow = manifest.vocabFlows[0];
+    const shareUrlFor = (route) => buildShareUrl("https://example.test/app/", route);
+    const rawBase = "https://raw.githubusercontent.com/org/repo/main";
+    const vocabBySlug = new Map(manifest.vocabularies.map((v) => [v.slug, v]));
+
+    const inspectorHtml = await render("VocabInspector", {
+      doc: { ...doc, content: "# Top heading\n\n# Nested heading\n\n## Core Concepts\n\n- Term" },
+      domain,
+      allVocabs: [doc],
+      vocabBySlug,
+      inspectContext: null,
+      vocabMode: "domains",
+      activeDomain: domain,
+      selectedVocabSet: new Set([doc.slug]),
+      relatedGraph: new Map(),
+      renderView: "rendered",
+      rawBase,
+      blobBase: "https://github.com/org/repo/blob/main",
+      shareUrlFor,
+      selectedShareSlugs: [doc.slug],
+      docsByPath: new Map(),
+      onBackToResults() {},
+      onBackToDomains() {},
+      onDrillDomain() {},
+      onInspect() {},
+      onToggleSelect() {},
+      onCopySingle() {},
+      onAttachSingle() {},
+      onEditLocalVocab() {},
+      onRenderViewChange() {},
+      async onCopyText() {},
+    });
+    assert.match(
+      inspectorHtml,
+      /data-testid="vocab-copy-link-btn"[^>]*aria-label="Copy link to [^"]+"[^>]*>.*Copy link/,
+    );
+    assert.match(
+      inspectorHtml,
+      /data-testid="vocab-copy-raw-url-btn"[^>]*aria-label="Copy raw URL for [^"]+"[^>]*>.*Copy raw URL/,
+    );
+    assert.match(inspectorHtml, /<h3[^>]*>Nested heading<\/h3>/);
+    assert.doesNotMatch(inspectorHtml, /<h1[\s>]/);
+
+    const localInspectorHtml = await render("VocabInspector", {
+      doc: { ...doc, slug: "local-test", path: "", isLocal: true },
+      domain: null,
+      allVocabs: [],
+      vocabBySlug: new Map(),
+      inspectContext: null,
+      vocabMode: "domains",
+      activeDomain: null,
+      selectedVocabSet: new Set(),
+      relatedGraph: new Map(),
+      renderView: "rendered",
+      rawBase,
+      blobBase: "https://github.com/org/repo/blob/main",
+      shareUrlFor,
+      docsByPath: new Map(),
+      onBackToResults() {},
+      onBackToDomains() {},
+      onDrillDomain() {},
+      onInspect() {},
+      onToggleSelect() {},
+      onCopySingle() {},
+      onAttachSingle() {},
+      onEditLocalVocab() {},
+      onRenderViewChange() {},
+      async onCopyText() {},
+    });
+    assert.ok(!localInspectorHtml.includes('data-testid="vocab-copy-link-btn"'));
+    assert.ok(!localInspectorHtml.includes('data-testid="vocab-copy-raw-url-btn"'));
+
+    const domainHtml = await render("VocabDomainDetail", {
+      domain,
+      domains: manifest.vocabDomains,
+      allVocabs: [doc],
+      vocabBySlug,
+      selectedVocabSet: new Set(),
+      relatedGraph: new Map(),
+      domainOrder: new Map([[domain.slug, 0]]),
+      domainPresetCount: 1,
+      activeSubGroup: "all",
+      scope: "all",
+      onlySelected: false,
+      search: "",
+      density: "cards",
+      rawBase,
+      shareUrlFor,
+      onBackToDomains() {},
+      onDrillDomain() {},
+      onSubGroupChange() {},
+      onScopeChange() {},
+      onOnlySelectedChange() {},
+      onSearchChange() {},
+      onDensityChange() {},
+      onViewPackages() {},
+      onOpenRecommend() {},
+      onToggleSelect() {},
+      onInspect() {},
+      onCopySingle() {},
+      async onCopyText() {},
+    });
+    assert.match(domainHtml, /<search class="vocab-toolbar"/);
+    assert.match(
+      domainHtml,
+      /data-testid="domain-copy-link-btn"[^>]*aria-label="Copy link to [^"]+ domain"[^>]*>.*Copy link/,
+    );
+    assert.match(
+      domainHtml,
+      /data-testid="domain-copy-raw-url-btn"[^>]*aria-label="Copy raw URL for [^"]+"[^>]*>.*Copy raw URL/,
+    );
+    assert.match(domainHtml, /aria-live="polite"/);
+
+    const flowsHtml = await render("VocabGuidedFlowsView", {
+      flows: [flow],
+      activeFlowId: flow.id,
+      activeModifierIds: new Set(),
+      vocabBySlug,
+      selectedVocabSet: new Set(),
+      copyMode: "terms",
+      rawBase,
+      shareUrlFor,
+      onModeChange() {},
+      onSelectFlow() {},
+      onToggleModifier() {},
+      onLoadStage() {},
+      onAddStage() {},
+      onCopyStageBrief() {},
+      async onCopyText() {},
+      onInspect() {},
+    });
+    assert.match(
+      flowsHtml,
+      /data-testid="flow-copy-link-btn"[^>]*aria-label="Copy link to [^"]+ flow"[^>]*>.*Copy link/,
+    );
+    assert.match(
+      flowsHtml,
+      /data-testid="flow-copy-raw-url-btn"[^>]*aria-label="Copy raw URL for prompts\/vocabulary\/flows\.md \(for AI agents\)"[^>]*>.*Copy raw URL/,
+    );
+
+    const trayHtml = await render("VocabSelectionTray", {
+      selectedVocabs: [doc],
+      suggestions: [],
+      copyMode: "terms",
+      copiedAction: false,
+      copiedLink: false,
+      shareableCount: 1,
+      onCopyModeChange() {},
+      onCopySelected() {},
+      onCopyShareLink() {},
+      onAttachToComposer() {},
+      onSaveCustomPreset() {},
+      onToggleSelect() {},
+      onInspect() {},
+      onClearSelection() {},
+    });
+    assert.match(
+      trayHtml,
+      /data-testid="tray-copy-link-btn"[^>]*aria-label="Copy link with 1 selected slices"[^>]*>.*Copy link/,
+    );
+
+    const localOnlyTrayHtml = await render("VocabSelectionTray", {
+      selectedVocabs: [{ ...doc, slug: "local-only", isLocal: true }],
+      suggestions: [],
+      copyMode: "terms",
+      copiedAction: false,
+      copiedLink: false,
+      shareableCount: 0,
+      onCopyModeChange() {},
+      onCopySelected() {},
+      onCopyShareLink: undefined,
+      onAttachToComposer() {},
+      onSaveCustomPreset() {},
+      onToggleSelect() {},
+      onInspect() {},
+      onClearSelection() {},
+    });
+    assert.ok(!localOnlyTrayHtml.includes('data-testid="tray-copy-link-btn"'));
+
+    const localDialogHtml = await render("LocalVocabDialog", {
+      open: true,
+      existing: null,
+      clusters: ["Custom"],
+      onClose() {},
+      onSave() {},
+      onDelete() {},
+    });
+    assert.match(localDialogHtml, /id="lvSummary"[^>]*aria-describedby="lvSummaryHint"/);
+    assert.match(localDialogHtml, /id="lvBody"[^>]*aria-describedby="lvBodyHint"/);
+
+    const curatorHtml = await render("VocabCuratorDialog", {
+      mode: "import",
+      initialDomainSlug: null,
+      domains: manifest.vocabDomains,
+      allVocabs: [doc],
+      hasExistingSelection: true,
+      rawBase,
+      onClose() {},
+      onSwitchMode() {},
+      async onCopyPrompt() {},
+      onApplySlugs() {},
+    });
+    assert.match(curatorHtml, /id="curatorSlugInput"[^>]*aria-describedby="curatorSlugHint"/);
+    assert.match(curatorHtml, /Replace selection \(0\)/);
   });
 });

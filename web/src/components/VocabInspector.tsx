@@ -1,5 +1,6 @@
 import { useMemo, useState } from "react";
 
+import type { AppRoute } from "../domain/routing.ts";
 import type {
   DocLinkTarget,
   RenderView,
@@ -15,6 +16,7 @@ import {
   getVocabFamilyKey,
   resolveInspectorNavigation,
 } from "../domain/vocabulary.ts";
+import { useCopiedKey } from "../state/uiHooks.ts";
 import { Icon } from "./Icons.tsx";
 import { MarkdownView } from "./MarkdownContent.tsx";
 import { RenderViewToggle } from "./SegmentedControl.tsx";
@@ -35,6 +37,8 @@ interface VocabInspectorProps {
   readonly renderView: RenderView;
   readonly rawBase: string;
   readonly blobBase: string;
+  readonly shareUrlFor?: (route: AppRoute) => string;
+  readonly selectedShareSlugs?: readonly string[];
   readonly docsByPath: ReadonlyMap<string, DocLinkTarget>;
   readonly onBackToResults: () => void;
   readonly onBackToDomains: () => void;
@@ -45,7 +49,11 @@ interface VocabInspectorProps {
   readonly onAttachSingle: (slug: string) => void;
   readonly onEditLocalVocab: (doc: VocabDoc) => void;
   readonly onRenderViewChange: (mode: RenderView) => void;
-  readonly onCopyUrl: (url: string) => void;
+  readonly onCopyText?: (
+    text: string,
+    toastMessage?: string,
+    onCopied?: () => void,
+  ) => Promise<void>;
 }
 
 interface RelatedItemRowProps {
@@ -98,7 +106,7 @@ function RelatedAsidePanel(props: RelatedAsidePanelProps) {
 
   return (
     <div className="aside-panel">
-      <h3>
+      <h3 className="tabular">
         {title} ({items.length})
       </h3>
       {visibleItems.length > 0 ? (
@@ -116,7 +124,7 @@ function RelatedAsidePanel(props: RelatedAsidePanelProps) {
           {needsCap ? (
             <button
               type="button"
-              className="btn btn-quiet btn-sm aside-expand-btn"
+              className="btn btn-quiet btn-sm aside-expand-btn tabular"
               onClick={() => setExpanded((v) => !v)}
             >
               {expanded ? "Show fewer" : `Show all ${items.length}`}
@@ -126,6 +134,141 @@ function RelatedAsidePanel(props: RelatedAsidePanelProps) {
       ) : (
         <span className="vocab-mono-meta">{emptyLabel}</span>
       )}
+    </div>
+  );
+}
+
+function InspectorRemoteCopyButtons(props: {
+  readonly doc: VocabDoc;
+  readonly rawBase: string;
+  readonly shareUrlFor: VocabInspectorProps["shareUrlFor"];
+  readonly selectedShareSlugs: VocabInspectorProps["selectedShareSlugs"];
+  readonly onCopyText: VocabInspectorProps["onCopyText"];
+}) {
+  const { doc, rawBase, shareUrlFor, selectedShareSlugs, onCopyText } = props;
+  const { copiedKey, markCopied } = useCopiedKey();
+  if (doc.isLocal || !doc.path) return null;
+  const linkCopied = copiedKey === "link";
+  const rawCopied = copiedKey === "raw";
+
+  return (
+    <>
+      <button
+        type="button"
+        className={`btn btn-secondary btn-sm${linkCopied ? " btn-copied" : ""}`}
+        data-testid="vocab-copy-link-btn"
+        aria-label={`Copy link to ${doc.title}`}
+        title="Copy shareable page link"
+        onClick={() => {
+          if (!shareUrlFor || !onCopyText) return;
+          const url = shareUrlFor({
+            kind: "vocab-slice",
+            domainSlug: doc.domainSlug,
+            sliceSlug: doc.slug,
+            sel: selectedShareSlugs ?? [],
+          });
+          void onCopyText(url, "Copied shareable link", () => markCopied("link"));
+        }}
+      >
+        <Icon name={linkCopied ? "check" : "link"} small /> {linkCopied ? "Copied" : "Copy link"}
+      </button>
+      <button
+        type="button"
+        className={`btn btn-secondary btn-sm${rawCopied ? " btn-copied" : ""}`}
+        data-testid="vocab-copy-raw-url-btn"
+        aria-label={`Copy raw URL for ${doc.path} (for AI agents)`}
+        title="Copy raw GitHub Markdown URL for AI agents"
+        onClick={() => {
+          if (!onCopyText) return;
+          void onCopyText(`${rawBase}/${doc.path}`, "Copied raw GitHub URL", () =>
+            markCopied("raw"),
+          );
+        }}
+      >
+        <Icon name={rawCopied ? "check" : "code"} small /> {rawCopied ? "Copied" : "Copy raw URL"}
+      </button>
+    </>
+  );
+}
+
+function InspectorNavBar({
+  doc,
+  domain,
+  navState,
+  onBackToResults,
+  onBackToDomains,
+  onDrillDomain,
+  onInspect,
+}: Pick<
+  VocabInspectorProps,
+  "doc" | "domain" | "onBackToResults" | "onBackToDomains" | "onDrillDomain" | "onInspect"
+> & {
+  readonly navState: ReturnType<typeof resolveInspectorNavigation>;
+}) {
+  const { prevDoc, nextDoc, backLabel } = navState;
+  return (
+    <div className="inspector-nav-bar">
+      <nav className="vocab-breadcrumbs" aria-label="Breadcrumb">
+        <button type="button" className="btn btn-quiet btn-sm" onClick={onBackToResults}>
+          ← Back to {backLabel}
+        </button>
+        <span className="crumb-sep" aria-hidden="true">
+          |
+        </span>
+        <button type="button" className="crumb-btn" onClick={onBackToDomains}>
+          All Domains
+        </button>
+        {domain ? (
+          <>
+            <span className="crumb-sep" aria-hidden="true">
+              /
+            </span>
+            <button type="button" className="crumb-btn" onClick={() => onDrillDomain(domain.slug)}>
+              {domain.title}
+            </button>
+            <span className="crumb-sep" aria-hidden="true">
+              /
+            </span>
+            <button
+              type="button"
+              className="crumb-btn"
+              onClick={() => onDrillDomain(domain.slug, doc.subGroup)}
+            >
+              {doc.subGroup}
+            </button>
+          </>
+        ) : null}
+        <span className="crumb-sep" aria-hidden="true">
+          /
+        </span>
+        <span className="crumb-current">{doc.title}</span>
+      </nav>
+
+      <div className="inspector-prev-next">
+        {navState.index >= 0 ? (
+          <span className="inspector-pos-meta tabular">
+            {navState.index + 1} of {navState.docs.length} in {navState.sourceLabel}
+          </span>
+        ) : null}
+        <button
+          type="button"
+          className="btn btn-secondary btn-sm"
+          disabled={!prevDoc}
+          title={prevDoc ? `Previous: ${prevDoc.title}` : undefined}
+          onClick={() => prevDoc && onInspect(prevDoc.slug)}
+        >
+          ← Prev
+        </button>
+        <button
+          type="button"
+          className="btn btn-secondary btn-sm"
+          disabled={!nextDoc}
+          title={nextDoc ? `Next: ${nextDoc.title}` : undefined}
+          onClick={() => nextDoc && onInspect(nextDoc.slug)}
+        >
+          Next →
+        </button>
+      </div>
     </div>
   );
 }
@@ -144,6 +287,8 @@ export function VocabInspector(props: VocabInspectorProps) {
     renderView,
     rawBase,
     blobBase,
+    shareUrlFor,
+    selectedShareSlugs,
     docsByPath,
     onBackToResults,
     onBackToDomains,
@@ -154,7 +299,7 @@ export function VocabInspector(props: VocabInspectorProps) {
     onAttachSingle,
     onEditLocalVocab,
     onRenderViewChange,
-    onCopyUrl,
+    onCopyText,
   } = props;
 
   const familyKey = getVocabFamilyKey(doc);
@@ -180,77 +325,17 @@ export function VocabInspector(props: VocabInspectorProps) {
     [doc, domain, allVocabs, vocabBySlug, inspectContext, vocabMode, activeDomain],
   );
 
-  const { prevDoc, nextDoc, backLabel } = navState;
-
   return (
     <div className="vocab-inspector">
-      <div className="inspector-nav-bar">
-        <nav className="vocab-breadcrumbs" aria-label="Breadcrumb">
-          <button type="button" className="btn btn-quiet btn-sm" onClick={onBackToResults}>
-            ← Back to {backLabel}
-          </button>
-          <span className="crumb-sep" aria-hidden="true">
-            |
-          </span>
-          <button type="button" className="crumb-btn" onClick={onBackToDomains}>
-            All Domains
-          </button>
-          {domain ? (
-            <>
-              <span className="crumb-sep" aria-hidden="true">
-                /
-              </span>
-              <button
-                type="button"
-                className="crumb-btn"
-                onClick={() => onDrillDomain(domain.slug)}
-              >
-                {domain.title}
-              </button>
-              <span className="crumb-sep" aria-hidden="true">
-                /
-              </span>
-              <button
-                type="button"
-                className="crumb-btn"
-                onClick={() => onDrillDomain(domain.slug, doc.subGroup)}
-              >
-                {doc.subGroup}
-              </button>
-            </>
-          ) : null}
-          <span className="crumb-sep" aria-hidden="true">
-            /
-          </span>
-          <span className="crumb-current">{doc.title}</span>
-        </nav>
-
-        <div className="inspector-prev-next">
-          {navState.index >= 0 ? (
-            <span className="inspector-pos-meta tabular">
-              {navState.index + 1} of {navState.docs.length} in {navState.sourceLabel}
-            </span>
-          ) : null}
-          <button
-            type="button"
-            className="btn btn-secondary btn-sm"
-            disabled={!prevDoc}
-            title={prevDoc ? `Previous: ${prevDoc.title}` : undefined}
-            onClick={() => prevDoc && onInspect(prevDoc.slug)}
-          >
-            ← Prev
-          </button>
-          <button
-            type="button"
-            className="btn btn-secondary btn-sm"
-            disabled={!nextDoc}
-            title={nextDoc ? `Next: ${nextDoc.title}` : undefined}
-            onClick={() => nextDoc && onInspect(nextDoc.slug)}
-          >
-            Next →
-          </button>
-        </div>
-      </div>
+      <InspectorNavBar
+        doc={doc}
+        domain={domain}
+        navState={navState}
+        onBackToResults={onBackToResults}
+        onBackToDomains={onBackToDomains}
+        onDrillDomain={onDrillDomain}
+        onInspect={onInspect}
+      />
 
       <div className="inspector-layout">
         <article className="inspector-card" data-family={familyKey} data-testid="vocab-inspector">
@@ -298,15 +383,13 @@ export function VocabInspector(props: VocabInspectorProps) {
                 Attach
               </button>
               <RenderViewToggle value={renderView} onChange={onRenderViewChange} />
-              {doc.path ? (
-                <button
-                  type="button"
-                  className="btn btn-secondary btn-sm"
-                  onClick={() => onCopyUrl(`${rawBase}/${doc.path}`)}
-                >
-                  <Icon name="link" small /> Copy URL
-                </button>
-              ) : null}
+              <InspectorRemoteCopyButtons
+                doc={doc}
+                rawBase={rawBase}
+                shareUrlFor={shareUrlFor}
+                selectedShareSlugs={selectedShareSlugs}
+                onCopyText={onCopyText}
+              />
               {doc.isLocal ? (
                 <button
                   type="button"
@@ -326,6 +409,7 @@ export function VocabInspector(props: VocabInspectorProps) {
                 docsByPath={docsByPath}
                 currentDocPath={doc.path || undefined}
                 blobBase={blobBase}
+                headingOffset={2}
               />
             ) : (
               <pre className="inspector-raw">{doc.content}</pre>

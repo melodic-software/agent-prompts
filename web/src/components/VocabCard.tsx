@@ -47,7 +47,12 @@ export function VocabCard(props: VocabCardProps) {
       data-testid={`vocab-card-${doc.slug}`}
     >
       <div className="vocab-card-head">
-        <button type="button" className="vocab-title-btn" onClick={() => onInspect(doc.slug)}>
+        <button
+          type="button"
+          className="vocab-title-btn"
+          title={doc.title}
+          onClick={() => onInspect(doc.slug)}
+        >
           {doc.title}
         </button>
         <VocabSelectToggle slug={doc.slug} selected={selected} onToggleSelect={onToggleSelect} />
@@ -145,7 +150,12 @@ export function VocabCompactRow(props: VocabCompactRowProps) {
       <VocabSelectToggle slug={doc.slug} selected={selected} onToggleSelect={onToggleSelect} />
 
       <div className="vocab-compact-title-col">
-        <button type="button" className="vocab-title-btn" onClick={() => onInspect(doc.slug)}>
+        <button
+          type="button"
+          className="vocab-title-btn"
+          title={doc.title}
+          onClick={() => onInspect(doc.slug)}
+        >
           {doc.title}
         </button>
         <div className="vocab-mono-meta">{doc.subGroup}</div>
@@ -166,7 +176,9 @@ export function VocabCompactRow(props: VocabCompactRowProps) {
         ))}
       </div>
 
-      <div className="vocab-compact-preview">{previewText}</div>
+      <div className="vocab-compact-preview" title={previewText}>
+        {previewText}
+      </div>
 
       <div className="vocab-card-actions vocab-compact-actions">
         <button

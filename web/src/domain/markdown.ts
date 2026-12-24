@@ -3,7 +3,8 @@ import type { DocLinkTarget, Manifest, RuleDoc, VocabDoc } from "./types.ts";
 export interface MarkdownRenderOptions {
   readonly docsByPath?: ReadonlyMap<string, DocLinkTarget>;
   readonly currentDocPath?: string | undefined;
-  readonly githubBaseBlobUrl: string;
+  readonly githubBaseBlobUrl?: string | undefined;
+  readonly headingOffset?: number | undefined;
 }
 
 function escapeHtml(value: string): string {
@@ -296,6 +297,7 @@ function consumeBlock(
   i: number,
   inline: (s: string) => string,
   headingCounts: Map<string, number>,
+  headingOffset: number,
 ): { html: string | null; next: number } {
   const line = lines[i] ?? "";
   if (/^```/.test(line)) return consumeFence(lines, i);
@@ -303,7 +305,7 @@ function consumeBlock(
   if (HORIZONTAL_RULE_RE.test(line)) return { html: "<hr />", next: i + 1 };
   const headingMatch = /^(#{1,6})\s+(.+)$/.exec(line);
   if (headingMatch?.[1] && headingMatch[2]) {
-    const lvl = headingMatch[1].length;
+    const lvl = Math.min(6, headingMatch[1].length + headingOffset);
     const id = nextUniqueHeadingId(headingMatch[2], headingCounts);
     return {
       html: `<h${lvl} id="${escapeHtml(id)}">${inline(headingMatch[2])}</h${lvl}>`,
@@ -319,21 +321,32 @@ function consumeBlock(
   return consumeParagraph(lines, i, inline);
 }
 
+function normalizeHeadingOffset(raw: number | undefined): number {
+  if (typeof raw !== "number" || !Number.isFinite(raw)) return 0;
+  return Math.max(0, Math.trunc(raw));
+}
+
+function isRuleDocList(
+  value: MarkdownRenderOptions | readonly RuleDoc[],
+): value is readonly RuleDoc[] {
+  return Array.isArray(value);
+}
+
 export function renderMarkdownHtml(
   rawMd: string,
-  optionsOrRules: MarkdownRenderOptions | readonly RuleDoc[],
+  optionsOrRules: MarkdownRenderOptions | readonly RuleDoc[] = {},
   legacyGithubBaseBlobUrl?: string,
 ): string {
   if (!rawMd.trim()) return '<p class="field-hint">Empty document.</p>';
 
-  const options: MarkdownRenderOptions =
-    "githubBaseBlobUrl" in optionsOrRules
-      ? optionsOrRules
-      : {
-          docsByPath: buildRulesDocsMap(optionsOrRules),
-          githubBaseBlobUrl: legacyGithubBaseBlobUrl ?? "",
-        };
-  const { docsByPath = new Map(), currentDocPath, githubBaseBlobUrl } = options;
+  const options: MarkdownRenderOptions = isRuleDocList(optionsOrRules)
+    ? {
+        docsByPath: buildRulesDocsMap(optionsOrRules),
+        githubBaseBlobUrl: legacyGithubBaseBlobUrl ?? "",
+      }
+    : optionsOrRules;
+  const { docsByPath = new Map(), currentDocPath, githubBaseBlobUrl = "", headingOffset } = options;
+  const safeOffset = normalizeHeadingOffset(headingOffset);
 
   const inline = (s: string) =>
     renderInlineMarkdown(s, docsByPath, currentDocPath, githubBaseBlobUrl);
@@ -343,7 +356,7 @@ export function renderMarkdownHtml(
   let i = 0;
 
   while (i < lines.length) {
-    const block = consumeBlock(lines, i, inline, headingCounts);
+    const block = consumeBlock(lines, i, inline, headingCounts, safeOffset);
     if (block.html !== null) out.push(block.html);
     i = block.next;
   }

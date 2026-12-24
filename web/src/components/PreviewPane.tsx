@@ -1,4 +1,4 @@
-import { useRef, useState } from "react";
+import { type KeyboardEvent, useId, useRef, useState } from "react";
 
 import { blobBaseUrl, githubBlobUrl } from "../domain/sources.ts";
 import type {
@@ -35,6 +35,8 @@ const OUTPUT_MODES: readonly (readonly [OutputMode, string])[] = [
   ["task-only", "Task only"],
 ];
 
+const PANEL_STYLE = { display: "flex", flexDirection: "column", gap: 12, minWidth: 0 } as const;
+
 interface PreviewBodyProps {
   readonly composeTab: "assembled" | "source";
   readonly renderView: RenderView;
@@ -63,6 +65,9 @@ function PreviewBody(props: PreviewBodyProps) {
     docsByPath,
     blobBase,
   } = props;
+  const wrapBaseId = useId();
+  const wrapSwitchId = `${wrapBaseId}-wrap`;
+  const wrapLabelId = `${wrapBaseId}-wrap-label`;
 
   if (composeTab === "assembled") {
     const lines = assembledText ? assembledText.split("\n").length : 0;
@@ -76,8 +81,15 @@ function PreviewBody(props: PreviewBodyProps) {
           </span>
           {renderView === "raw" ? (
             <div style={{ display: "inline-flex", alignItems: "center", gap: 8 }}>
-              <span>Wrap lines</span>
-              <Switch checked={wrapLines} label="Wrap long lines" onToggle={onToggleWrap} />
+              <label id={wrapLabelId} htmlFor={wrapSwitchId} style={{ cursor: "pointer" }}>
+                Wrap lines
+              </label>
+              <Switch
+                id={wrapSwitchId}
+                checked={wrapLines}
+                labeledBy={wrapLabelId}
+                onToggle={onToggleWrap}
+              />
             </div>
           ) : (
             <span className="field-hint">Copy prompt always copies exact raw Markdown</span>
@@ -86,7 +98,12 @@ function PreviewBody(props: PreviewBodyProps) {
 
         <div className="doc-viewport" data-testid="prompt-preview">
           {renderView === "rendered" ? (
-            <MarkdownView content={assembledText} docsByPath={docsByPath} blobBase={blobBase} />
+            <MarkdownView
+              content={assembledText}
+              docsByPath={docsByPath}
+              blobBase={blobBase}
+              headingOffset={1}
+            />
           ) : (
             <pre className={`code-pre ${wrapLines ? "" : "nowrap"}`}>{assembledText}</pre>
           )}
@@ -119,6 +136,7 @@ function PreviewBody(props: PreviewBodyProps) {
             docsByPath={docsByPath}
             currentDocPath={activeSourceFile?.path ?? undefined}
             blobBase={blobBase}
+            headingOffset={1}
           />
         ) : (
           <pre className="code-pre">{content}</pre>
@@ -147,6 +165,14 @@ export function PreviewPane(props: PreviewPaneProps) {
   const [sourceFileKey, setSourceFileKey] = useState("");
   const [wrapLines, setWrapLines] = useState(true);
   const viewportRef = useRef<HTMLDivElement>(null);
+  const assembledTabRef = useRef<HTMLButtonElement>(null);
+  const sourceTabRef = useRef<HTMLButtonElement>(null);
+  const tabBaseId = useId();
+
+  const assembledTabId = `${tabBaseId}-tab-assembled`;
+  const sourceTabId = `${tabBaseId}-tab-source`;
+  const assembledPanelId = `${tabBaseId}-panel-assembled`;
+  const sourcePanelId = `${tabBaseId}-panel-source`;
 
   const fileKeys = Object.keys(filesMap);
   const activeSourceKey = filesMap[sourceFileKey] ? sourceFileKey : (fileKeys[0] ?? "");
@@ -154,6 +180,24 @@ export function PreviewPane(props: PreviewPaneProps) {
   const blobBase = blobBaseUrl(manifest, refPin);
 
   useMarkdownNavigation({ containerRef: viewportRef, onOpenDoc });
+
+  function selectTab(next: "assembled" | "source") {
+    setComposeTab(next);
+    (next === "assembled" ? assembledTabRef : sourceTabRef).current?.focus();
+  }
+
+  function handleTabKeyDown(event: KeyboardEvent<HTMLButtonElement>) {
+    if (event.key === "ArrowRight" || event.key === "ArrowLeft") {
+      event.preventDefault();
+      selectTab(composeTab === "assembled" ? "source" : "assembled");
+    } else if (event.key === "Home") {
+      event.preventDefault();
+      selectTab("assembled");
+    } else if (event.key === "End") {
+      event.preventDefault();
+      selectTab("source");
+    }
+  }
 
   return (
     <div
@@ -163,22 +207,32 @@ export function PreviewPane(props: PreviewPaneProps) {
       <div className="underline-tabs">
         <div className="underline-tab-list" role="tablist" aria-label="Prompt view">
           <button
+            ref={assembledTabRef}
+            id={assembledTabId}
             type="button"
             role="tab"
             aria-selected={composeTab === "assembled"}
+            aria-controls={assembledPanelId}
+            tabIndex={composeTab === "assembled" ? 0 : -1}
             className="underline-tab"
+            onKeyDown={handleTabKeyDown}
             onClick={() => setComposeTab("assembled")}
           >
             Assembled prompt
           </button>
           <button
+            ref={sourceTabRef}
+            id={sourceTabId}
             type="button"
             role="tab"
             aria-selected={composeTab === "source"}
+            aria-controls={sourcePanelId}
+            tabIndex={composeTab === "source" ? 0 : -1}
             className="underline-tab"
+            onKeyDown={handleTabKeyDown}
             onClick={() => setComposeTab("source")}
           >
-            Source files ({fileKeys.length})
+            Source files (<span className="tabular">{fileKeys.length}</span>)
           </button>
         </div>
 
@@ -229,19 +283,53 @@ export function PreviewPane(props: PreviewPaneProps) {
         </div>
       </div>
 
-      <PreviewBody
-        composeTab={composeTab}
-        renderView={renderView}
-        assembledText={assembledText}
-        wrapLines={wrapLines}
-        onToggleWrap={() => setWrapLines((v) => !v)}
-        fileKeys={fileKeys}
-        activeSourceKey={activeSourceKey}
-        activeSourceFile={activeSourceFile}
-        onSelectSourceKey={setSourceFileKey}
-        docsByPath={docsByPath}
-        blobBase={blobBase}
-      />
+      <div
+        id={assembledPanelId}
+        role="tabpanel"
+        aria-labelledby={assembledTabId}
+        hidden={composeTab !== "assembled"}
+        style={composeTab === "assembled" ? PANEL_STYLE : undefined}
+      >
+        {composeTab === "assembled" ? (
+          <PreviewBody
+            composeTab="assembled"
+            renderView={renderView}
+            assembledText={assembledText}
+            wrapLines={wrapLines}
+            onToggleWrap={() => setWrapLines((v) => !v)}
+            fileKeys={fileKeys}
+            activeSourceKey={activeSourceKey}
+            activeSourceFile={activeSourceFile}
+            onSelectSourceKey={setSourceFileKey}
+            docsByPath={docsByPath}
+            blobBase={blobBase}
+          />
+        ) : null}
+      </div>
+
+      <div
+        id={sourcePanelId}
+        role="tabpanel"
+        aria-labelledby={sourceTabId}
+        hidden={composeTab !== "source"}
+        style={composeTab === "source" ? PANEL_STYLE : undefined}
+      >
+        {composeTab === "source" ? (
+          <PreviewBody
+            composeTab="source"
+            renderView={renderView}
+            assembledText={assembledText}
+            wrapLines={wrapLines}
+            onToggleWrap={() => setWrapLines((v) => !v)}
+            fileKeys={fileKeys}
+            activeSourceKey={activeSourceKey}
+            activeSourceFile={activeSourceFile}
+            onSelectSourceKey={setSourceFileKey}
+            docsByPath={docsByPath}
+            blobBase={blobBase}
+          />
+        ) : null}
+      </div>
     </div>
   );
 }

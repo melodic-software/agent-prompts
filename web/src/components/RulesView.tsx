@@ -1,6 +1,7 @@
-import { useRef } from "react";
+import { useMemo, useRef } from "react";
 
 import { filterRulesDocs } from "../domain/filter.ts";
+import { type AppRoute, ruleDocToRoutePath } from "../domain/routing.ts";
 import type {
   ActiveTab,
   DocLinkTarget,
@@ -17,17 +18,24 @@ import { SearchField } from "./SearchField.tsx";
 interface RulesViewProps {
   readonly manifest: Manifest;
   readonly selectedRuleId: string;
+  readonly activeRuleSection?: string | null | undefined;
   readonly search: string;
   readonly renderView: RenderView;
   readonly refPin: RefPin;
   readonly docsByPath: ReadonlyMap<string, DocLinkTarget>;
   readonly pendingHash: PendingDocHash | null;
+  readonly buildShareUrl?: (route: AppRoute) => string;
   readonly onConsumeHash: () => void;
   readonly onSearchChange: (value: string) => void;
   readonly onSelectRule: (ruleId: string) => void;
+  readonly onSectionChange?: (section: string | null) => void;
   readonly onRenderViewChange: (mode: RenderView) => void;
   readonly onBindAction: (action: RuleBindAction) => void;
-  readonly onCopyText: (text: string, toastMessage?: string) => Promise<void>;
+  readonly onCopyText: (
+    text: string,
+    toastMessage?: string,
+    onCopied?: () => void,
+  ) => Promise<void>;
   readonly onOpenDoc: (tab: ActiveTab, id: string, hash?: string) => void;
 }
 
@@ -35,26 +43,45 @@ export function RulesView(props: RulesViewProps) {
   const {
     manifest,
     selectedRuleId,
+    activeRuleSection = null,
     search,
     renderView,
     refPin,
     docsByPath,
     pendingHash,
+    buildShareUrl,
     onConsumeHash,
     onSearchChange,
     onSelectRule,
+    onSectionChange,
     onRenderViewChange,
     onBindAction,
     onCopyText,
     onOpenDoc,
   } = props;
 
-  const filtered = filterRulesDocs(manifest.rulesDocs, search);
+  const filtered = useMemo(
+    () => filterRulesDocs(manifest.rulesDocs, search),
+    [manifest.rulesDocs, search],
+  );
   const selected =
     filtered.find((d) => d.id === selectedRuleId) ?? filtered[0] ?? manifest.rulesDocs[0] ?? null;
-  const groups = Array.from(new Set(filtered.map((d) => d.group)));
+  const groups = useMemo(() => Array.from(new Set(filtered.map((d) => d.group))), [filtered]);
   const bindAction = selected?.bindAction;
   const viewportRef = useRef<HTMLDivElement>(null);
+  const trimmedSearch = search.trim();
+
+  const shareUrl = useMemo(
+    () =>
+      selected && buildShareUrl
+        ? buildShareUrl({
+            kind: "rule",
+            rulePath: ruleDocToRoutePath(selected),
+            section: activeRuleSection,
+          })
+        : undefined,
+    [selected, activeRuleSection, buildShareUrl],
+  );
 
   useMarkdownNavigation({
     containerRef: viewportRef,
@@ -63,6 +90,7 @@ export function RulesView(props: RulesViewProps) {
     currentTab: "rules",
     currentDocId: selected?.id,
     onConsumeHash,
+    onAnchorSelect: onSectionChange,
   });
 
   return (
@@ -74,7 +102,15 @@ export function RulesView(props: RulesViewProps) {
           placeholder="Search rules, adapters…"
           value={search}
           onChange={onSearchChange}
-        />
+        >
+          <span className="search-kbd" aria-hidden="true">
+            /
+          </span>
+        </SearchField>
+
+        <div className="field-hint tabular" aria-live="polite">
+          {filtered.length} rule{filtered.length === 1 ? "" : "s"}
+        </div>
 
         <div className="side-rail-scroll">
           {groups.length > 0 ? (
@@ -94,7 +130,9 @@ export function RulesView(props: RulesViewProps) {
                             aria-current={active ? "true" : undefined}
                             onClick={() => onSelectRule(doc.id)}
                           >
-                            <span className="prompt-row-title">{doc.title}</span>
+                            <span className="prompt-row-title" title={doc.title}>
+                              {doc.title}
+                            </span>
                             <span className="prompt-row-meta tabular">
                               {doc.path} · {doc.lines} lines
                             </span>
@@ -106,15 +144,19 @@ export function RulesView(props: RulesViewProps) {
               </div>
             ))
           ) : (
-            <div className="empty-state">
-              <span>No rules match "{search}".</span>
-              <button
-                type="button"
-                className="btn btn-secondary btn-sm"
-                onClick={() => onSearchChange("")}
-              >
-                Clear search
-              </button>
+            <div className="empty-state" role="status" aria-live="polite">
+              <span>
+                {trimmedSearch ? `No rules match "${trimmedSearch}".` : "No rules available."}
+              </span>
+              {trimmedSearch ? (
+                <button
+                  type="button"
+                  className="btn btn-secondary btn-sm"
+                  onClick={() => onSearchChange("")}
+                >
+                  Clear search
+                </button>
+              ) : null}
             </div>
           )}
         </div>
@@ -126,6 +168,7 @@ export function RulesView(props: RulesViewProps) {
           refPin={refPin}
           doc={selected}
           tag={selected.group}
+          shareUrl={shareUrl}
           ariaLabel="Rule viewer"
           viewportTestId="rules-doc-viewport"
           extraAction={
