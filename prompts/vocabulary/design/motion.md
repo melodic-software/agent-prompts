@@ -1,46 +1,57 @@
 # Motion
 
-## Functional Purpose and Choreography
+## Functional Choreography
 
 - Functional animation (spatial continuity, causality, hierarchy)
+- Productive vs. expressive motion registers (calibrating kinetic energy to task frequency and tone)
 - Micro-interaction anatomy (trigger, rules, feedback, loops and modes)
 - Frequency-gated motion (less animation on high-frequency actions)
 - Standard duration scale
 - Choreography and tight stagger
 - Choreography staging (parent-before-child reveal and exit-before-enter sequencing)
-- Enter and exit choreography
 - Asymmetric enter/exit duration
 - Focal guidance
 - Object permanence
 
-## Physics and Easing
+## Motion Dynamics
 
-- Spring physics (stiffness, damping, mass)
+- Spring physics (stiffness, damping, mass; perceptual duration and bounce)
 - Damping ratio (underdamped, critically damped, overdamped)
+- Spatial vs. effect motion curves (underdamped springs for movement vs. zero-overshoot damping for opacity and color)
 - Velocity preservation and momentum inheritance
+- Velocity projection and detent snapping (predicting gesture landing target from release velocity and friction decay)
 - Interruptible and retargetable transitions
-- Asymmetric easing curves (ease-out enter, faster ease-in exit, ease-in-out move)
-- Linear curves for continuous scrubbing and opacity
+- Asymmetric easing curves (ease-out enter, ease-in exit, ease-in-out move)
+- Piecewise-linear easing curves (declarative multi-stop curves approximating springs and bounces)
+- Linear curves (continuous scrubbing, gesture progress, constant-speed loops, simple dissolves)
 
-## Spatial Transitions and Tactile Craft
+## Spatial Transitions
 
 - Origin-aware transitions (anchored to invoking trigger)
+- Container transform (morphing an invoking card or trigger into its expanded surface)
 - Shared-element transitions
-- View transitions (crossfade and morph across states)
-- Layout animation
+- Shared-axis transitions (coordinated directional travel along X, Y, or Z hierarchy axes)
+- Fade-through transitions (sequential opacity swap with subtle scale between unrelated views)
+- Same-document and cross-document view transitions (morphing and crossfading across state and route changes)
+- Discrete entry/exit transitions (`@starting-style` interpolation across mount, unmount, and top-layer overlays)
+- Intrinsic-size interpolation (animating to content-sized auto bounds without fixed lengths)
 - FLIP layout projection (First, Last, Invert, Play)
+- Motion paths and curved trajectories (arcing diagonal travel over rigid linear vectors)
+- Directional masking and clip-path reveals (revealing content through moving bounds without inner layout shift)
 - Anticipation, follow-through, and restrained overshoot
-- Count-up numeric transitions
-- Counter punch (impact pulse on value increment)
+- Value-change transitions (rolling tabular digits, cross-fading counters, restrained increment pulse)
 - Rubber-banding and boundary resistance (overscroll elasticity)
 - Tactile press feedback (scale on tap)
-- Scroll-linked vs. time-triggered motion
+- Scroll-progress vs. view-progress timelines (container scroll offset vs. element viewport entry, cover, and exit ranges)
 - Restrained parallax
 
-## Rendering Performance and Vestibular Safety
+## Compositing Performance
 
-- Composited-only properties (transform and opacity)
-- Avoiding layout-thrashing animation
-- Frame-pacing budget (60/120fps consistency)
+- Compositor-accelerated properties (transform, opacity; conditional clip-path and filter)
+- Avoiding layout-triggering geometry animation (width, height, top, left)
+- Frame-rate-independent pacing (60/120Hz+ VRR consistency within 16.6ms/8.3ms budgets)
+
+## Motion Safety
+
 - Reduced-motion equivalents (crossfade or instant state change)
-- Vestibular-trigger avoidance (large-scale zoom, spin, parallax)
+- Vestibular-trigger avoidance (large-scale zoom, spin, parallax, and rapid strobe motion)

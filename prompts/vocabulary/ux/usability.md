@@ -2,52 +2,65 @@
 
 ## Usability Heuristics
 
-- ISO 9241-110:2020 interaction principles (task suitability, self-descriptiveness, expectation conformity, learnability, controllability, error tolerance, individualization)
+- ISO 9241-110:2020 interaction principles (suitability for the user's tasks, self-descriptiveness, conformity with user expectations, learnability, controllability, use error robustness, user engagement)
+- ISO 9241-210 human-centered design lifecycle (context of use, user requirements, design solutions, iterative evaluation)
 - Visibility of system status
 - Match between system and real-world domain language
 - User control and freedom (undo and emergency exits)
-- Internal and external consistency
+- Consistency and standards (internal consistency, external platform conventions)
 - Error prevention
-- Recognition rather than recall
+- Recognition rather than recall (visible options, contextual memory aids, and retrievable cues)
 - Flexibility and efficiency of use (expert accelerators)
-- Aesthetic and minimalist signal density
+- Aesthetic and minimalist design (high signal-to-noise ratio)
 - Actionable error recognition, diagnosis, and recovery
-- Contextual just-in-time help (comes at the moment it is needed, not in a manual before the start)
+- Help and documentation (searchable, task-focused, contextual just-in-time help)
 - Shneiderman's eight golden rules
 
-## Human Error Taxonomy and Error Proofing
+## Human Error Prevention
 
+- Skill-, rule-, and knowledge-based (SRK) error levels
 - Slips (execution errors)
 - Lapses (memory errors)
-- Mistakes (mental-model errors)
+- Mistakes (intention and planning errors — rule-based, knowledge-based)
 - Mode errors
-- Poka-Yoke (error proofing)
-- Forcing functions
+- Violations vs. unintended errors (workarounds signaling misaligned system constraints)
+- Poka-yoke (error proofing)
+- Forcing functions (interlocks, lock-ins, lockouts)
+- Swiss Cheese defense-in-depth error model (layered safeguards preventing single-point failure)
 
-## Evaluation and Research Methods
+## Usability Evaluation
 
 - Heuristic evaluation
 - Cognitive walkthrough
-- Pragmatic Usability Rating by Experts (PURE) friction scoring
+- Pluralistic walkthrough (joint user, designer, and developer prototype review)
+- Practical Usability Rating by Experts (PURE) friction scoring
 - Defect severity rating (frequency × impact × persistence)
-- Moderated vs. unmoderated usability testing (somebody watches live vs. people do the tasks alone and are recorded)
+- Moderated vs. unmoderated usability testing (live observation vs. unassisted recorded sessions)
+- Realistic non-leading task scenarios (goal-based prompts free of UI label leakage)
+- Usability problem-discovery curve (small iterative formative cohorts vs. powered summative benchmarks)
 - Assistive-technology usability testing (screen readers, switch access, voice control)
-- Think-aloud protocol (concurrent and retrospective: people say what they think while they work, or afterward, often while they watch a recording of it)
-- RITE method / rapid iterative testing and evaluation (fix a clear problem at once and check the fix with the next participant)
+- Think-aloud protocol (concurrent for qualitative discovery; retrospective for uncorrupted time-on-task)
+- Rapid Iterative Testing and Evaluation (RITE) (fix clear defects between participants and retest)
 - Guerrilla testing
 - First-click testing
-- Five-second test
+- Five-second test (first-impression clarity and visual recall)
+- Keystroke-Level Model (KLM) / GOMS efficiency modeling (analytical execution-time prediction for frequent workflows)
 - Dogfooding and friction logging
 - Paper-cut usability audits
 
 ## Usability Metrics
 
-- ISO 9241-11 usability triad (effectiveness, efficiency, satisfaction)
+- ISO 9241-11:2018 usability model (effectiveness, efficiency, satisfaction in a specified context of use)
+- Five usability quality components (learnability, efficiency, memorability, errors, satisfaction)
 - Task completion (success) rate
+- Assisted vs. unassisted task success (separating independent completion from moderator-rescued completion)
 - Time on task
 - User error rate
-- Learnability and memorability
+- Lostness metric (navigational efficiency ratio of visited states to optimal path)
+- Behavioral frustration signals (rage clicks, dead clicks, error clicks, pointer thrashing)
+- Cognitive workload rating (NASA-TLX)
+- Task-level vs. test-level satisfaction scales (post-task ease vs. post-session perceived usability)
 - System Usability Scale (SUS)
 - UMUX-Lite
 - Single Ease Question (SEQ)
-- HEART framework (happiness, engagement, adoption, retention, task success)
+- HEART framework (happiness, engagement, adoption, retention, task success; Goals–Signals–Metrics mapping)

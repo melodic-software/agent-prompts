@@ -1,48 +1,52 @@
 # UX Psychology
 
-## Interaction and Decision Laws
+## Core UX Laws
 
 - Fitts's law
 - Steering law (nested menus and tunnels)
-- Hick–Hyman law
+- Hick–Hyman law (logarithmic decision time over unsorted or unfamiliar choices)
 - Jakob's law
-- Miller's law and working-memory chunking
+- Working-memory chunking (Miller's 7±2 span with rehearsal; Cowan's 4±1 pure working-memory capacity)
 - Tesler's law (conservation of complexity)
 - Weber–Fechner law (just-noticeable difference)
-- Choice overload
+- Choice overload (moderated by set complexity, task difficulty, and preference uncertainty)
 - Satisficing (choosing the first reasonable option over exhaustive optimization)
 
-## Memory and Cognitive Load
+## Cognitive Processing
 
 - Dual-process theory (System 1 fast intuitive vs. System 2 deliberate reasoning)
-- Cognitive Load theory (intrinsic, extraneous, germane)
+- Cognitive load theory (intrinsic, extraneous, germane)
 - Processing fluency
 - Cognitive offloading
 - Mental model vs. conceptual model alignment
-- Recognition over recall
-- Serial Position effect (primacy and recency)
-- Zeigarnik effect
-- Paradox of the Active User (reading first would save time, yet people start at once)
-- Premature commitment
+- Cue-dependent retrieval
+- Serial-position effect (primacy and recency)
+- Ovsiankina effect (behavioral urge to resume interrupted tasks; stronger empirical support than Zeigarnik recall)
+- Prospective memory (remembering to execute a delayed intention after interruption)
+- Post-completion error (omitting a trailing step once the primary goal feels achieved)
+- Paradox of the active user (reading first would save time, yet people start at once)
+- Premature commitment (forcing decisions before prerequisite context exists)
 - Information foraging theory
 
-## Attention and Perception
+## Perceptual Attention
 
 - Selective attention
 - Attentional capture
-- Salience effect
+- Attention residue (lingering cognitive load after task or context switching)
+- Salience bias (overweighting vivid cues over base-rate evidence)
 - Von Restorff (isolation) effect
 - Mere-exposure effect
 - Banner blindness
-- Change blindness and inattentional blindness
+- Change blindness
+- Inattentional blindness
 - Habituation and alert fatigue
-- Aesthetic–Usability effect
+- Aesthetic–usability effect
 
-## Behavioral Economics and Heuristics
+## Behavioral Heuristics
 
-- Peak–End rule (people judge an experience by its strongest moment and its end)
-- Goal-Gradient effect
-- Labor and progress illusion (operational transparency increasing perceived value)
+- Peak–end rule (with duration neglect; judging an experience by its strongest moment and end)
+- Goal-gradient effect (and endowed progress)
+- Labor illusion (operational transparency increasing perceived value)
 - Hot–cold empathy gap
 - Availability heuristic
 - Anchoring effect (the first number or fact that people hear pulls their later guesses toward it)
@@ -51,4 +55,10 @@
 - Loss aversion
 - Endowment effect
 - Sunk-cost fallacy
-- Social proof and trust signals
+- Asymmetric dominance / decoy effect (inferior third option shifting preference toward a target)
+- Present bias / hyperbolic discounting (overweighting immediate effort or reward over delayed outcomes)
+- Psychological reactance (defensive pushback when perceived user autonomy is restricted)
+- Automation bias (over-reliance on automated or AI outputs despite contradictory evidence)
+- Algorithm aversion (disproportionate distrust of automated systems after witnessing a single error)
+- False-consensus effect (assuming users share the designer's mental model and preferences)
+- Social proof (informational and normative conformity)

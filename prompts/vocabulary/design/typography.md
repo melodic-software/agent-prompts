@@ -1,24 +1,28 @@
 # Typography
 
-## Type Anatomy and Classification
+## Letterform Anatomy
 
 - Serif, sans-serif, slab, and monospace classifications
+- Serif sub-classifications (old-style, transitional, Didone, glyphic)
 - Humanist, geometric, and neo-grotesque proportions
-- Display vs. text cuts
+- True italic vs. oblique slant (cursive glyph substitution vs. sheared roman geometry)
+- Display vs. text cuts (optical size adaptation across body and headline ranges)
 - X-height
 - Cap height
-- Baseline and baseline alignment
+- Script baselines (alphabetic, ideographic, and hanging baseline alignment)
 - Ascender and descender clearance
 - Open counters and apertures
 - Stroke contrast
 - Glyph overshoot
-- Variable font axes (weight, width, optical size, grade)
+- Ink traps (structural acute-corner notches preserving crisp micro-size junctions)
+- Variable font axes (registered `wght`, `wdth`, `opsz`, `ital`, `slnt`; custom `GRAD` grade without reflow)
 
-## Scale and Proportion
+## Typographic Scale
 
 - Typographic hierarchy
 - Modular type scale
-- Fluid and intrinsic type scaling
+- Zoom-safe fluid type scaling (anchoring fluid `clamp()` slopes in root-relative units for 200% zoom)
+- Font-relative typographic units (`cap`, `ex`, `ch`, `ic`, `lh`, `rlh`; `ic` for CJK measure)
 - Font pairing (role contrast with structural harmony)
 - Weight contrast
 - Typographic color (even visual gray density across running prose blocks)
@@ -26,32 +30,33 @@
 - Leading (tighter display, looser body line height)
 - Tracking (letter spacing)
 - Kerning
-- Optical sizing
-- Cap-height and baseline vertical trim (half-leading offset removal)
-- Baseline grid and vertical rhythm
+- Text-box vertical trim (cap-height and alphabetic-baseline half-leading removal)
+- Font-relative vertical rhythm (line-box cadence anchored to leading multiples)
 
-## Micro-Typography and Figures
+## Micro-Typography
 
 - Tabular vs. proportional numerals
 - Lining vs. oldstyle figures
-- Hanging punctuation
-- Optical margin alignment
+- Optical margin alignment and hanging punctuation (overhanging quotes, hyphens, and curved glyphs)
 - Typographic punctuation (curly quotes, en-dash, em-dash, prime marks)
-- Ligatures
-- Small caps and overline category labels
-- Text-wrap line balancing
+- Ligatures (standard `liga`, contextual alternates `calt`, discretionary `dlig`; disabled in code and wide tracking)
+- True small caps (OpenType `smcp` and `c2sc` over faux-scaled capitals)
+- OpenType glyph alternates and positional forms (stylistic sets, slashed zero, true fractions, superscripts, case-sensitive punctuation)
+- Font synthesis suppression (disabling faux bold, faux italic, and faux small caps)
+- Text-wrap line balancing vs. paragraph optimization (`balance` for headings, `pretty` for prose)
 - Orphans, widows, and runts
 - Rivers and rag balance
-- Hyphenation and justification
+- Hyphenation and justification (word/prefix/suffix minimums and consecutive-hyphen ladder caps)
+- Underline offset, thickness, and ink-skipping (descender-clearing underlines)
 
-## Legibility and Resilience
+## Reading Resilience
 
 - Legibility vs. readability
 - Character disambiguation (`I`/`l`/`1`, `0`/`O`)
-- Font-fallback metric matching
+- Fallback x-height metric matching (preserving optical scale across substitute typefaces)
 - Cross-script optical weight and size harmonization (Latin, CJK, Arabic, Devanagari)
-- Flash of unstyled or invisible text (FOUT / FOIT) layout-shift prevention
-- Truncation, ellipsis, and line clamping
-- Overflow and word-wrap resilience
-- Diacritic and tall-script headroom
+- Writing modes and vertical typesetting (horizontal vs. vertical flow, upright CJK vs. rotated Latin, horizontal-in-vertical numerals)
+- Dark-mode halation and polarity weight compensation (lighter weight or negative grade with slightly looser tracking on dark grounds)
+- Typographic truncation (mid-string vs. tail ellipsis and multi-line clamping)
+- Word-break and overflow craft (soft hyphens, zero-width break opportunities, emergency wrapping)
 - Viewing-distance legibility

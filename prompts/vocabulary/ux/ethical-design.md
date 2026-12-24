@@ -1,44 +1,59 @@
 # Ethical Design
 
-## Symmetric Consent and Transparency
+## Consent Clarity
 
 - Symmetric consent (equal visual weight and effort to accept or reject)
 - Upfront total pricing
 - Honest, plain-language disclosures
-- Informed consent (granular, unbundled opt-ins)
+- Granular unbundled consent (with equal-effort withdrawal)
 - Friction-matched cancellation and account/data deletion
-- Privacy by default and data minimization
+- High-privacy defaults (no opt-out tracking mazes)
+- Automated opt-out signal honoring (Global Privacy Control)
+- Consent-fatigue mitigation (preventing repeated prompt overload)
+- Synthetic-agent disclosure (disclosing automated agents rather than impersonating humans)
 
-## Deceptive-Pattern Taxonomy (Rejected)
+## Rejected Deceptive Patterns
 
-- Dark patterns / deceptive interface design
 - Addictive and compulsive design loops
 - Obstruction and hard to cancel (roach motel)
-- Sneaking, sneak into basket, and hidden costs (drip pricing)
+- Immortal accounts (dead-end or blocked account deletion)
+- Sneak into basket
+- Hidden costs (drip pricing)
 - Hidden subscription and forced continuity (silent auto-renewal)
 - Bait and switch
 - Comparison prevention
 - Currency confusion (obscured real-money value)
 - Confirmshaming
-- Loss stacking (compounding penalty framing on decline)
+- Emotional steering (guilt or penalty framing on decline)
 - Visual interference and misdirection
+- False hierarchy (asymmetric visual salience favoring business outcomes)
 - Trick wording (double negatives, ambiguous opt-outs)
 - Forced action
 - Preselection (opt-out defaults)
-- Fake or false urgency (fabricated countdowns)
+- Pay-or-consent coercion (consent walls gating access behind tracking)
+- Fake urgency (fabricated countdowns)
 - Fake scarcity
 - Fake social proof
 - Disguised advertisements
 - Friend spam (unauthorized contact harvesting)
-- Persistent nagging
-- Asymmetric privacy manipulation (deceptive privacy defaults)
+- Nagging (repeated re-prompting after refusal)
+- Privacy maze (labyrinthine settings obstructing opt-out)
+- Forced data sharing (deceptive privacy defaults)
+- Manipulative personalization (exploiting real-time vulnerability or fatigue)
 
-## Humane Attention and Agency
+## Humane Attention
 
 - Calm technology principles
-- Non-manipulative notification cadence
+- Opt-in notifications without synthetic re-engagement urgency
 - Clear stopping cues (over endless compulsion loops)
-- Algorithmic transparency and opt-out agency
-- Value-sensitive consequence scanning (intended, unintended, and misuse impact review)
-- Manipulative AI persuasion and sycophancy safeguards
+- Non-personalized chronological feed opt-out (profiling agency)
+- Anthropomorphic deception safeguards (preventing coercive parasocial attachment)
+
+## Ethical Governance
+
+- Value Sensitive Design (conceptual, empirical, and technical stakeholder value analysis)
+- Consequence Scanning (intended, unintended, and misuse impact review)
+- Anti-manipulation safeguards against coercive AI persuasion and sycophancy
 - Age-appropriate and vulnerable-user safeguards
+- Stress-case ethical design (protecting distressed, low-literacy, or constrained users)
+- Ecological sustainability hygiene (low-carbon UX avoiding wasteful autoplay and bloat)

@@ -2,41 +2,49 @@
 
 ## Deterministic Visual Regression
 
-- Reference matching against approved targets
-- Deterministic capture (paused motion, pinned fonts, frozen clocks, seeded)
+- Design-spec overlay comparison (onion-skinning rendered UI against approved mockups)
+- Deterministic capture (container-pinned rasterizer, awaited font/media decode, paused motion, hidden carets, frozen clocks, seeded data)
+- Component-isolated vs. full-page snapshot scoping (variant matrices vs. page-level layout interaction)
+- Cross-engine rendering baselines (isolated per browser engine and OS font rasterizer)
 - Dynamic-content masking in visual diffs (stabilizing timestamps, live counters, avatars, and charts)
-- Pixel-level diff vs. perceptual diff (SSIM, DSSIM, FLIP)
-- Anti-aliasing threshold calibration
+- Pixel-level vs. perceptual diff (YIQ/CIEDE2000 pixel diff vs. SSIM, DSSIM, FLIP perceptual diff)
+- Anti-aliasing edge exclusion vs. localized diff tolerance (avoiding global thresholds that mask small regressions)
+- Layout-shift filmstrip and load-sequence capture (FOUT/FOIT swap, skeleton-to-content stability, CLS frame deltas)
+- Hybrid geometric-plus-pixel assertions (computed bounding-box, overlap, and contrast checks paired with visual diffs)
 - Baseline approval workflow and visual drift triage
 
 ## Cross-Matrix Surface Coverage
 
 - Viewport breakpoint sweep
+- Container-width responsive sweep (constrained sidebar, drawer, and split-pane slots beyond viewport breakpoints)
 - Device pixel ratio (DPR) verification
-- Light, dark, and high-contrast / forced-colors polarity matrix
+- Color-scheme and contrast matrix (light, dark, `prefers-contrast`, `forced-colors`)
 - Density-mode matrix
 - RTL mirrored-layout sweep
 - 200% text resize and 400% zoom reflow sweep
+- WCAG text-spacing override sweep (1.5× line height, 2× paragraph, 0.12em letter, 0.16em word spacing)
 - Reduced-motion state capture
+- Reduced-transparency and wide-gamut / HDR surface sweep (backdrop legibility and sRGB fallback parity)
+- Scroll-state and overlay capture (scrolled sticky headers, top-layer dialogs, popovers, hover/focus tooltips)
+- Print stylesheet and paginated-media sweep (page-break avoidance, color adjustment, navigation-shell suppression)
 
 ## Extreme-Data Stress Fixtures
 
-- Empty / zero-data fixture
-- Single-item fixture
-- Maximum-density fixture
+- Boundary-cardinality visual fixtures (zero, single, and maximum-density populations)
 - Ultra-long unbroken strings
-- CJK, RTL, and pseudolocalized copy
+- Pseudolocalized, CJK, tall-diacritic, and mixed-direction (bidi) stress copy (30–50% expansion)
 - Missing, broken, and slow-loading media
 - Extreme numeric magnitudes
-- Error, offline, and degraded UI states
+- Failure-state snapshot coverage (inline error, offline banner, degraded fallback)
 
-## Polish and Craft Audits
+## Visual Craft Audits
 
-- Side-by-side A/B visual diffing
-- Blind visual review
+- Visual-diff inspection modes (curtain swipe, onion-skin overlay, alternating blink/flicker, difference heatmap)
 - Pixel snapping and sub-pixel alignment audit
 - Border and concentric-radius consistency audit
 - Text clipping, truncation, and overlap sweep
-- Focus-ring visibility and non-obscuration sweep
-- Favicon and social link-preview card verification
-- Dedicated design QA and polish pass
+- Horizontal-overflow and unintended-scrollbar sweep (zero unexpected x-axis scroll at 320px reflow)
+- Focus-ring visibility and non-obscuration sweep (WCAG 2.4.11 focus not obscured, 2.4.13 ≥2px perimeter and ≥3:1 contrast)
+- Color-vision deficiency (CVD) simulation audit (protanopia, deuteranopia, tritanopia, grayscale discriminability)
+- Favicon, maskable app-icon, and link-unfurl preview verification (light/dark tabs, Open Graph `og:*` crop safe zones)
+- Pre-merge visual sign-off gate (visual-diff review paired with token-parity check)

@@ -1,55 +1,64 @@
 # Web Performance
 
-## Core Web Vitals and Latency Decomposition
+## Core Web Vitals
 
 - Core Web Vitals (LCP, INP, CLS) at p75 field evaluation
-- LCP sub-parts (TTFB, resource load delay, load duration, render delay)
+- LCP sub-parts (TTFB, resource load delay, resource load duration, element render delay)
 - INP breakdown (input delay, processing duration, presentation delay)
 - CLS session-window scoring (impact fraction × distance fraction)
 - First Contentful Paint (FCP) and Navigation Timing milestones
-- Visual completeness and Speed Index vs. interaction readiness
-- Soft-navigation SPA attribution vs. hard-navigation document timings
-- Time to Interactive (TTI) vs. INP full-lifecycle responsiveness
+- Speed Index synthetic visual progress vs. field paint milestones
+- Soft-navigation SPA attribution vs. hard-navigation document timings (experimental WICG)
+- TBT lab proxy vs. INP field responsiveness (superseding legacy FID/TTI)
 
-## Main-Thread Responsiveness and Frame Pacing
+## Main-Thread Responsiveness
 
 - Long Tasks (>50 ms blocking) and Total Blocking Time (TBT) lab proxy
 - Long Animation Frames (LoAF) script and forced-reflow attribution
 - Main-thread yielding (`scheduler.yield()`, `scheduler.postTask()`)
 - Task chunking and input-event handler deferral for immediate visual paint
-- Hydration main-thread blocking and progressive interactivity scheduling
+- Hydration TBT/INP cost and progressive interactivity scheduling
 - Microtask queue starvation delaying paint and user-input dispatch
-- Batched DOM style/layout reads and writes preventing frame-drop spikes
+- INP processing-duration budget (avoiding forced reflow inside interaction callbacks)
+- INP presentation-delay budget (bounding post-callback style, layout, and paint work)
 - DOM node budgets, deep selector recalc latency, and list virtualization
 - Third-party script facades, worker offloading, and idle-time deferral
 
-## Network Discovery, Resource Hints, and Speculation
+## Resource Discovery
 
 - Critical request chains, dependency waterfalls, and preload-scanner timing
-- Render-blocking CSS (`media`-scoped splits, critical inline CSS)
+- Render-blocking CSS (`media`-scoped splits, critical inline CSS) and explicit `blocking="render"` control
 - Parser-blocking scripts vs. `defer`, `async`, and ES module loading
-- Resource hints (`preload`, `modulepreload`, `preconnect`, `dns-prefetch`)
-- Fetch Priority hints (`fetchpriority="high"` hero vs. `"low"` prefetch)
-- Priority hints for async scripts, iframes, and background fetch calls
+- Preload links (`preload`, `modulepreload`) vs. resource hints (`preconnect`, `dns-prefetch`)
+- Fetch Priority API (`fetchpriority="high"` LCP hero vs. `"low"` non-critical images, async scripts, `fetch()`)
 - Cross-origin preconnect warm-up cost vs. socket-pool contention
 - HTTP `103 Early Hints` pre-response stylesheet and hero warm-up
-- Speculation Rules API document `prefetch` and full `prerender`
+- Speculation Rules API document `prefetch` and full `prerender` with `No-Vary-Search` query matching
 - Speculation eagerness tiers (`conservative`, `moderate`, `eager`, `immediate`)
-- HTTP/2 and HTTP/3 stream prioritization and compression (Brotli, Zstandard)
-- Connection reuse, TLS resumption, and CDN edge-cache hit ratios
+- RFC 9218 Extensible HTTP Prioritization (`Priority` urgency `u=0..7`, incremental `i`) and HTTP/2 connection coalescing
+- Wire compression (Brotli, Zstandard) and Compression Dictionary Transport (RFC 9842 `Use-As-Dictionary` shared-dictionary deltas)
 
-## Fonts, Media, Budgets, and Telemetry
+## Asset Delivery
 
 - Font-loading descriptors (`font-display: swap` / `optional`) and WOFF2
 - Unicode-range font subsetting reducing initial webfont transfer bytes
 - Variable font axis consolidation vs. multi-weight static file requests
 - Fallback metric overrides (`size-adjust`, `ascent-override`) reducing font-swap layout shift
-- Responsive images (`srcset`, `sizes`, `<picture>`, AVIF/WebP negotiation)
+- Responsive images (`srcset`, `sizes`, `sizes="auto"` with `loading="lazy"`, `<picture>`, AVIF/WebP negotiation)
 - Explicit media `width`/`height` aspect-ratio reservation preventing shifts
-- Eager LCP hero (`loading="eager"`, `decoding="sync"`) vs. lazy below-fold
-- JavaScript transfer, parse, compile, and hydration execution budgets
-- Barrel-file re-export bloat and pure-annotation tree-shaking hygiene
+- Eager LCP hero (`loading="eager"`, `fetchpriority="high"`, default `decoding`) vs. lazy below-fold (`loading="lazy"`, `decoding="async"`)
+- Video-format replacement (MP4/WebM) for heavy animated raster assets and LCP `<video poster>` preloading
+- Off-screen containment layout-shift budgeting (`contain-intrinsic-size` preventing scrollbar-jump CLS)
+- Adaptive loading hints (`Save-Data` header, `navigator.deviceMemory`, `hardwareConcurrency` tiering)
+
+## Performance Telemetry
+
+- JavaScript transfer, parse, compile, and hydration execution budgets (avoiding barrel-file parse bloat)
 - CI performance budgets gating transfer size and synthetic trace metrics
+- `PerformanceObserver` (`buffered: true`) across Navigation, Resource, Paint, Event, and Element Timing APIs
+- Custom `Element Timing` (`elementtiming`) and `User Timing` (`performance.mark`, `performance.measure`) milestones
 - Lab synthetic audits vs. field RUM and aggregated real-user telemetry
+- Lifecycle-safe RUM beaconing (flushing telemetry cleanly on page hide and background transitions)
 - Device-tier, network-class, and geography cohort field stratification
+- `Timing-Allow-Origin` (TAO) unlocking cross-origin Resource Timing breakdown
 - `Server-Timing` headers exposing backend and CDN cache breakdown to RUM
