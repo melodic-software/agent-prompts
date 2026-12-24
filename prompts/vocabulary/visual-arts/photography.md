@@ -6,7 +6,7 @@
 - Stop (one doubling or halving of light; an f-stop is a setting of the lens opening)
 - Shutter speed / exposure time (how long light is collected; decides whether movement freezes or smears)
 - Exposure triangle (a popular teaching picture linking lens opening, time, and ISO; misleading, because ISO adds no light)
-- EV100 vs. exposure compensation (one more means half the light vs. plus means a brighter picture)
+- EV100 vs. exposure compensation (one more lets in half the light as a camera setting, but stands for twice the light as a scene brightness, vs. plus means a brighter picture)
 - Dynamic range and clipping (the ratio between the darkest and brightest detail; what lies beyond it becomes flat white or black)
 - Shot noise / photon noise (grain that comes from light itself arriving unevenly; more light hides it)
 - Expose to the right / ETTR (as bright as possible without losing highlights, then darkened later)
@@ -42,12 +42,12 @@
 - Edit in photography (the choosing of pictures and the set chosen, not the changing of a picture)
 - Sequence of photographs (an order in which neighbors change each other's meaning)
 - Photo story / photo essay (a small set of single pictures about one subject)
-- Decisive moment (the instant when the world falls into apparent order and meaning; one photographer's ideal, not a claim of a single try)
+- Decisive moment (the instant when what happens and how it is arranged in the frame come together; one photographer's ideal, not a claim of a single try)
 
 ## Changing a Picture Honestly
 
 - Cropping (cutting away the edges of a picture)
-- Toning vs. dodging and burning (brightness, contrast, and color of the whole picture vs. chosen areas lightened or darkened by hand)
-- Cloning vs. retouching (pixels are copied over something to hide or repeat it vs. the subject's looks are changed)
+- Toning vs. dodging and burning (brightness, contrast, and color of the whole picture vs. chosen areas lightened or darkened by hand; in a darkroom, toning means changing a print with chemicals)
+- Cloning vs. retouching (pixels are copied over something to hide or repeat it vs. the wider work of changing how a subject looks afterward, such as smoothing skin)
 - Staging in photography (a scene is arranged, and viewers are left to believe that it happened by itself)
 - Photo caption (who, what, where, when, and how the picture was made; alt text is for people who cannot see it)
