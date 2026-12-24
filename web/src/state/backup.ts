@@ -7,6 +7,10 @@ import {
   normalizeUniversalProfile,
 } from "./storage.ts";
 
+type ImportedBackup = {
+  readonly [Key in keyof BackupPayload]?: BackupPayload[Key] | undefined;
+};
+
 export function exportBackupJson(payload: Omit<BackupPayload, "version">): void {
   const json = JSON.stringify({ version: 1, ...payload }, null, 2);
   const blob = new Blob([json], { type: "application/json" });
@@ -20,7 +24,7 @@ export function exportBackupJson(payload: Omit<BackupPayload, "version">): void 
 
 export function readBackupJsonFile(
   file: File,
-  onSuccess: (parsed: Partial<BackupPayload>) => void,
+  onSuccess: (parsed: ImportedBackup) => void,
   onError: () => void,
 ): void {
   const reader = new FileReader();

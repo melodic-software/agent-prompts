@@ -25,6 +25,7 @@ jobs:
     uses: melodic-software/ci-workflows/.github/workflows/run-checks.yml@main
     with:
       options-json: '{"managed-files-guard":true}'
+      run-zizmor: true
       filters: |
         prompts:
           prompts/**
@@ -35,6 +36,7 @@ jobs:
           scripts/**
           .github/workflows/pr-require-checks.yml
         web:
+          .github/standards/tsconfig/**
           web/**
           prompts/**
           adapters/**
@@ -46,8 +48,6 @@ jobs:
           .node-version
           .npmrc
           .github/workflows/pr-require-checks.yml
-        workflows:
-          .github/**
 
   check-prompts:
     name: Check Prompts
@@ -94,33 +94,6 @@ jobs:
           VITE_BASE_PATH: /agent-prompts/
         run: npm run build
 
-  pr-audit-workflows:
-    name: PR Audit Workflows
-    needs: run-checks
-    if: ${{ !cancelled() && needs.run-checks.result != 'skipped' && !contains(needs.run-checks.outputs.results, '"workflows":"false"') }}
-    cache-mode: none
-    permissions:
-      contents: read
-    uses: melodic-software/ci-workflows/.github/workflows/pr-audit-workflows.yml@main
-    with:
-      paths: .
-      fail-on-severity: low
-
-  check-workflow-naming:
-    name: Check Workflow Naming
-    needs: run-checks
-    if: ${{ !cancelled() && needs.run-checks.result != 'skipped' && !contains(needs.run-checks.outputs.results, '"workflows":"false"') }}
-    runs-on: ${{ vars.RUNNER_ROLE_LIGHT || 'ubuntu-24.04' }}
-    timeout-minutes: 10
-    cache-mode: none
-    steps:
-      - name: Check out repository
-        uses: actions/checkout@v7
-        with:
-          persist-credentials: false
-      - name: Check workflow and action naming
-        uses: melodic-software/ci-workflows/.github/actions/check-workflow-naming@main
-
   ci-status:
     name: CI Status
     if: ${{ !cancelled() }}
@@ -128,8 +101,6 @@ jobs:
       - run-checks
       - check-prompts
       - check-web
-      - check-workflow-naming
-      - pr-audit-workflows
     runs-on: ${{ vars.RUNNER_ROLE_LIGHT || 'ubuntu-24.04' }}
     timeout-minutes: 3
     cache-mode: none
@@ -142,19 +113,10 @@ jobs:
         with:
           options-json: |
             {
-              "needs-status": {
-                "run-checks": ${{ toJSON(needs.run-checks.result) }},
-                "check-prompts": ${{ toJSON(needs.check-prompts.result) }},
-                "check-web": ${{ toJSON(needs.check-web.result) }},
-                "check-workflow-naming": ${{ toJSON(needs.check-workflow-naming.result) }},
-                "pr-audit-workflows": ${{ toJSON(needs.pr-audit-workflows.result) }}
-              },
+              "needs-status": ${{ toJSON(needs) }},
               "scope-job": "run-checks",
-              "scope-outputs": ${{ needs.run-checks.outputs.results }},
               "scope-map": {
                 "check-prompts": "prompts",
-                "check-web": "web",
-                "check-workflow-naming": "workflows",
-                "pr-audit-workflows": "workflows"
+                "check-web": "web"
               }
             }

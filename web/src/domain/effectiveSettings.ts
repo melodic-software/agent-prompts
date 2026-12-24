@@ -40,7 +40,8 @@ export function isDeliveryMode(value: unknown): value is DeliveryMode {
 function isReadOnlyTask(item: PromptItem, paramValues: ParamValuesMap): boolean {
   const spec = item.params.find((p) => p.name === "OUTPUT_MODE");
   if (!spec) return false;
-  const outputMode = paramValues[item.slug]?.OUTPUT_MODE ?? spec.default;
+  const { OUTPUT_MODE: saved } = paramValues[item.slug] ?? {};
+  const outputMode = saved ?? spec.default;
   return outputMode === "read-only" || outputMode === "report-only";
 }
 
@@ -78,7 +79,7 @@ function resolveDeliverySetting(
   if (sessionOverrides.deliveryMode !== null) {
     return { deliveryMode: sessionOverrides.deliveryMode, deliverySource: "session override" };
   }
-  const saved = paramValues[item.slug]?.DELIVERY_MODE;
+  const { DELIVERY_MODE: saved } = paramValues[item.slug] ?? {};
   if (
     !isReadOnlyTask(item, paramValues) &&
     item.params.some((p) => p.name === "DELIVERY_MODE") &&

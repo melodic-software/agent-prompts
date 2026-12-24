@@ -205,8 +205,7 @@ export function applyDocumentTheme(themeMode: ThemeMode): void {
     Boolean(window.matchMedia?.("(prefers-color-scheme: dark)").matches);
   const dark = themeMode === "dark" || (themeMode === "system" && prefersDark);
   document.documentElement.classList.add("no-transitions");
-  document.documentElement.dataset.theme = dark ? "dark" : "light";
-  document.documentElement.dataset.themeMode = themeMode;
+  Object.assign(document.documentElement.dataset, { theme: dark ? "dark" : "light", themeMode });
   requestAnimationFrame(() => document.documentElement.classList.remove("no-transitions"));
 }
 
@@ -230,12 +229,12 @@ export async function copyToClipboard(text: string): Promise<boolean> {
 }
 
 export function getOptInOrgProfileUrl(): string {
-  const raw = (import.meta.env.VITE_OPT_IN_ORG_PROFILE_URL as string | undefined)?.trim();
+  const raw = import.meta.env.VITE_OPT_IN_ORG_PROFILE_URL?.trim();
   return raw && /^https:\/\//.test(raw) ? raw : "";
 }
 
 export function getOptInOrgProfileName(): string {
-  return (import.meta.env.VITE_OPT_IN_ORG_PROFILE_NAME as string | undefined)?.trim() ?? "";
+  return import.meta.env.VITE_OPT_IN_ORG_PROFILE_NAME?.trim() ?? "";
 }
 
 export async function fetchRemoteOverrides(url: string, signal: AbortSignal): Promise<string> {

@@ -1,11 +1,6 @@
 import assert from "node:assert/strict";
 import fs from "node:fs";
 import { registerHooks } from "node:module";
-
-async function act(callback) {
-  return reactAct(async () => callback());
-}
-
 import path from "node:path";
 import { after, afterEach, before, describe, test } from "node:test";
 import { fileURLToPath } from "node:url";
@@ -13,6 +8,10 @@ import { fileURLToPath } from "node:url";
 import { createElement, act as reactAct } from "react";
 
 import { createDefaultUniversalProfile } from "../src/domain/sources.ts";
+
+async function act(callback) {
+  return reactAct(async () => callback());
+}
 
 const testDir = path.dirname(fileURLToPath(import.meta.url));
 const manifest = JSON.parse(
