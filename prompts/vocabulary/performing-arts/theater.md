@@ -41,7 +41,7 @@
 - Light plot (a scaled plan that shows every lamp and where it hangs)
 - Selective focus in stage light (light and contrast show people where to look)
 - Modeling with light / revelation of form (light and shadow show the shape of a body)
-- Front 45-45 (two front lights, each 45 degrees up and 45 to a side, often one warm and one cold)
+- Front 45-45 / McCandless method (two front lights, each 45 degrees up and 45 to a side, often one warm and one cold)
 - Side light (carves the body; the usual choice for dance)
 - Top light vs. up light (from straight above, with dark eye sockets, vs. from below, unnatural and often frightening)
 - Stage wash vs. gobo (soft, even light over a large area vs. a cut plate in a lamp that throws a pattern, such as leaves)

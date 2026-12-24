@@ -17,7 +17,7 @@
 
 ## Shape in Space and Time
 
-- Kinesphere (the space a body can reach without taking a step)
+- Kinesphere (the space around a body that its limbs reach while it stays in one place)
 - Topography / floor pattern (the pattern a movement draws on the floor)
 - Movement phrasing (single movements join into one longer expression)
 - Stillness (a chosen rest between movements that lets the next one be read)
