@@ -1,0 +1,53 @@
+# Photography
+
+## Exposure
+
+- Exposure in photography (how much light the sensor collects, set by lens opening and time; editing changes only the brightness of the picture)
+- Stop (one doubling or halving of light; an f-stop is a setting of the lens opening)
+- Shutter speed / exposure time (how long light is collected; decides whether movement freezes or smears)
+- Exposure triangle (a popular teaching picture linking lens opening, time, and ISO; misleading, because ISO adds no light)
+- EV100 vs. exposure compensation (one more lets in half the light as a camera setting, but stands for twice the light as a scene brightness, vs. plus means a brighter picture)
+- Dynamic range and clipping (the ratio between the darkest and brightest detail; what lies beyond it becomes flat white or black)
+- Shot noise / photon noise (grain that comes from light itself arriving unevenly; more light hides it)
+- Expose to the right / ETTR (as bright as possible without losing highlights, then darkened later)
+
+## Time and Movement
+
+- Handheld rule / reciprocal rule (a rough limit for a full-size sensor: no longer than one over the focal length; subject movement still blurs)
+- Panning shot in photography (the camera follows a moving subject with a slow shutter: sharp subject, streaked background)
+- Long exposure (the shutter stays open for seconds, so that movement becomes trails or mist)
+- Burst vs. focus stacking (many pictures in a second to choose from vs. several focus distances combined into one sharp picture)
+
+## Light and Viewpoint
+
+- Fill flash (opens dark shadows in daylight without becoming the main light)
+- Converging verticals and perspective correction (upright lines lean together because the camera was tilted; the lens is shifted, or the picture straightened later)
+- Elevation view (a building face photographed straight on, without converging lines)
+
+## Kinds of Pictures
+
+- Candid (people who were not posed or directed; not the same as secret or without consent)
+- Documentary photography (straightforward pictures of real people, places, and events; not neutral truth, because the photographer still chooses)
+- Headshot (a portrait of head and shoulders made to identify or present someone)
+- Fashion editorial vs. lookbook (clothes shown as a story or mood for a publication vs. a brand's collection being worn, made to present the clothes)
+- Product-only shot vs. lifestyle shot (the article alone on a plain background vs. in use, in a believable setting)
+- Flat lay (objects arranged on a surface and photographed from straight above)
+- Scale shot vs. scale bar (a product beside something familiar vs. a line that shows a known real length)
+- Virtual photography / in-game photography (deliberate pictures made inside a game world; whether it is photography is disputed)
+
+## Choosing and Ordering
+
+- Contact sheet (all pictures from one shoot shown small together, for choosing)
+- Culling and selects (rejecting pictures until only useful ones remain; the ones kept after a first round)
+- Edit in photography (the choosing of pictures and the set chosen, not the changing of a picture)
+- Sequence of photographs (an order in which neighbors change each other's meaning)
+- Photo story / photo essay (a small set of single pictures about one subject)
+- Decisive moment (the instant when what happens and how it is arranged in the frame come together; one photographer's ideal, not a claim of a single try)
+
+## Changing a Picture Honestly
+
+- Cropping (cutting away the edges of a picture)
+- Toning vs. dodging and burning (brightness, contrast, and color of the whole picture vs. chosen areas lightened or darkened by hand; in a darkroom, toning means changing a print with chemicals)
+- Cloning vs. retouching (pixels are copied over something to hide or repeat it vs. the wider work of changing how a subject looks afterward, such as smoothing skin)
+- Staging in photography (a scene is arranged, and viewers are left to believe that it happened by itself)
+- Photo caption (who, what, where, when, and how the picture was made; alt text is for people who cannot see it)

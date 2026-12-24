@@ -26,6 +26,7 @@
 - Chromatic vibration
 - Astigmatism halation (pure-black glare)
 - Color-vision deficiency (protanopia, deuteranopia, tritanopia, achromatopsia)
+- Equiluminance / isoluminance (two colors equally light but different in hue; their border looks weak, and movement looks slower)
 
 ## Semantic Roles and Palettes
 

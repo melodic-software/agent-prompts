@@ -1,6 +1,6 @@
 # Domain Vocabulary
 
-Atomic domain term lists organized into 16 bounded contexts across four macro families, paired with staged lifecycle flows in `flows.md`. Read this root index first, open only the matching `<domain>/README.md` sub-indexes or guided flow, and load only the matching atomic `<slug>.md` slices.
+Atomic domain term lists organized into 17 bounded contexts across four macro families, paired with staged lifecycle flows in `flows.md`. Read this root index first, open only the matching `<domain>/README.md` sub-indexes or guided flow, and load only the matching atomic `<slug>.md` slices.
 
 ## Usage
 
@@ -27,6 +27,7 @@ Atomic domain term lists organized into 16 bounded contexts across four macro fa
 | Operations | Platform Infrastructure | [operations/README.md](operations/README.md) | 5 | Cloud infrastructure, container orchestration, progressive release engineering, site reliability SLOs, and observability |
 | Security | Platform Infrastructure | [security/README.md](security/README.md) | 4 | Threat modeling, defensive security, authentication/authorization identity, applied cryptography, and privacy |
 | Computer Graphics | Creative Media | [graphics/README.md](graphics/README.md) | 20 | Real-time staging, hardware-era looks, 2D sprites/vectors, 3D PBR/stylized rendering, digital humans, work from reference, GPU compute/voxels, graphics scalability, XR stereoscopy, color science, and image processing |
+| Visual Arts | Creative Media | [visual-arts/README.md](visual-arts/README.md) | 4 | Pictorial composition, painting, photography, comics, and picture books |
 | Video Production | Creative Media | [video/README.md](video/README.md) | 19 | Screenwriting, series writing, film production, screen formats, rights clearance, directing, screen acting, storyboarding, cinematography, camera movement, stunts, visual effects, animation production, live production, trailers, video editing, scene-referred compositing, color grading, and adaptive video streaming |
 | Audio | Creative Media | [audio/README.md](audio/README.md) | 6 | Sound design, music composition, audio mixing, adaptive interactive audio, 3D spatial acoustics, and real-time audio DSP |
 | Game Craft | Creative Media | [games/README.md](games/README.md) | 32 | Core game design, difficulty design, balance, tutorials, social play, genre taxonomy, feel, levels, encounters, narrative, cutscenes, game UI, game shell, accessibility, economy, input, production, studio roles, playtesting, fault testing, law, age ratings, publishing, engine/continuum physics, game AI, game tooling, and netcode |
@@ -50,7 +51,7 @@ End-to-end 6-stage lifecycle maps (Stages 0–5, with Stage 1 enforcing a cheap 
 
 ## Presets
 
-Single-session task, audit, and craft bundles across bounded contexts (domain-local bundles live inside `graphics/README.md`, `video/README.md`, `games/README.md`, and `game-mechanics/README.md`):
+Single-session task, audit, and craft bundles across bounded contexts (domain-local bundles live inside `graphics/README.md`, `video/README.md`, `visual-arts/README.md`, `games/README.md`, and `game-mechanics/README.md`):
 
 | Preset | Vocabularies | When to Use |
 | :--- | :--- | :--- |

@@ -14,6 +14,8 @@
 - Illuminated manuscript page (handwritten text with decorated initials and borders, small bright pictures, and gold leaf that catches the light)
 - Persian or early Mughal miniature painting (bright color and gold, even light without shadows, high viewpoint, little depth, fine patterns on cloth)
 - Black-figure vase painting (black profiles with scratched inner lines on a clay-colored ground, pattern bands)
+- Intaglio (printing from lines cut or etched into a plate, such as engraving and etching; in relief printing, ink sits on top)
+- Key block and registration (the outline block, cut first, that guides every color block; lining up the color layers, where a slip is misregistration)
 
 ## Paint
 
