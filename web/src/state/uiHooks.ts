@@ -201,6 +201,7 @@ function bindModalDialogEvents(
 ): () => void {
   pointerDownOnBackdropRef.current = false;
   function onCancel(event: Event) {
+    if (event.target !== dlg) return;
     event.preventDefault();
     onRequestClose();
   }

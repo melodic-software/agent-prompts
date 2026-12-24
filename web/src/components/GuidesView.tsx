@@ -1,4 +1,4 @@
-import { useMemo, useRef } from "react";
+import { useCallback, useMemo, useRef } from "react";
 
 import { matchesSearchTerms, parseSearchTerms } from "../domain/filter.ts";
 import type { AppRoute } from "../domain/routing.ts";
@@ -63,16 +63,28 @@ export function GuidesView(props: GuidesViewProps) {
   const containerRef = useRef<HTMLDivElement>(null);
   const trimmedSearch = search.trim();
 
+  const displayedSection = selected?.slug === activeGuideId ? activeGuideSection : null;
+
   const shareUrl = useMemo(
     () =>
       selected && buildShareUrl
         ? buildShareUrl({
             kind: "guide",
             slug: selected.slug,
-            section: activeGuideSection,
+            section: displayedSection,
           })
         : undefined,
-    [selected, activeGuideSection, buildShareUrl],
+    [selected, displayedSection, buildShareUrl],
+  );
+
+  const handleAnchorSelect = useCallback(
+    (id: string) => {
+      if (selected && selected.slug !== activeGuideId) {
+        onSelectGuide(selected.slug);
+      }
+      onSectionChange?.(id);
+    },
+    [selected, activeGuideId, onSelectGuide, onSectionChange],
   );
 
   useMarkdownNavigation({
@@ -82,7 +94,7 @@ export function GuidesView(props: GuidesViewProps) {
     currentTab: "guides",
     currentDocId: selected?.slug,
     onConsumeHash,
-    onAnchorSelect: onSectionChange,
+    onAnchorSelect: handleAnchorSelect,
   });
 
   return (

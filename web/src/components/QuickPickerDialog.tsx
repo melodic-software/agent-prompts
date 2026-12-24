@@ -69,6 +69,7 @@ export function QuickPickerDialog(props: QuickPickerDialogProps) {
   }
 
   function handleInputKeyDown(event: KeyboardEvent<HTMLInputElement>) {
+    if (event.nativeEvent.isComposing || event.keyCode === 229) return;
     const next = nextPickerIndex(event.key, Math.max(safeIndex, 0), filtered.length);
     if (next !== null) {
       event.preventDefault();
@@ -158,7 +159,11 @@ export function QuickPickerDialog(props: QuickPickerDialogProps) {
                     tabIndex={-1}
                     className={`prompt-row quick-picker-row prompt-row-select ${active ? "active" : ""} ${isHighlighted ? "is-active" : ""}`.trim()}
                     style={{ flex: "0 0 auto" }}
-                    onMouseEnter={() => setActiveIndex(idx)}
+                    onMouseMove={(e) => {
+                      if ((e.movementX !== 0 || e.movementY !== 0) && idx !== safeIndex) {
+                        setActiveIndex(idx);
+                      }
+                    }}
                     onClick={() => {
                       onSelect(p.slug);
                       onClose();

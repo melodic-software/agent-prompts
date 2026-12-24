@@ -15,6 +15,7 @@ const OPT_IN_ORG_URL = getOptInOrgProfileUrl();
 const OPT_IN_ORG_NAME = getOptInOrgProfileName();
 
 export type RemoteOverridesStatus = "idle" | "loading" | "ready" | "error";
+export type StorageErrorKey = "state" | "theme" | "sessionDefaults";
 
 function withoutDefaultVocab(profile: Profile, slug: string): Profile {
   return profile.defaultVocabs?.includes(slug)
@@ -47,12 +48,20 @@ export function useProfilesState(options: {
     optInOrgUrl && initial.orgOptInEnabled ? "loading" : "idle",
   );
   const [remoteOverridesError, setRemoteOverridesError] = useState<string | null>(null);
-  const [storageWarning, setStorageWarning] = useState<string | null>(null);
+  const [storageErrors, setStorageErrors] = useState<Record<StorageErrorKey, string | null>>({
+    state: null,
+    theme: null,
+    sessionDefaults: null,
+  });
   const [activeProfileId, setActiveProfileId] = useState(initial.activeProfileId);
   const [overridesOn, setOverridesOn] = useState(initial.overridesOn);
   const announcedOptInRef = useRef(false);
   const remoteAbortRef = useRef<AbortController | null>(null);
-  const lastStorageErrorRef = useRef<string | null>(null);
+  const lastStorageErrorsRef = useRef<Record<StorageErrorKey, string | null>>({
+    state: null,
+    theme: null,
+    sessionDefaults: null,
+  });
 
   const notifyToast = useEffectEvent((message: string, toastOptions?: ToastOptions) => {
     showToast(message, toastOptions);
@@ -106,18 +115,16 @@ export function useProfilesState(options: {
     runRemoteFetch(optInOrgUrl, true);
   }, [optInOrgUrl, orgOptInEnabled, runRemoteFetch]);
 
-  const reportStorageResult = useCallback((result: StorageWriteResult) => {
-    if (result.ok) {
-      lastStorageErrorRef.current = null;
-      setStorageWarning(null);
-      return;
-    }
-    setStorageWarning(result.error);
-    if (lastStorageErrorRef.current !== result.error) {
-      lastStorageErrorRef.current = result.error;
-      notifyToast(result.error, { tone: "error" });
-    }
+  const reportStorageResult = useCallback((key: StorageErrorKey, result: StorageWriteResult) => {
+    const nextError = result.ok ? null : result.error;
+    if (lastStorageErrorsRef.current[key] === nextError) return;
+    lastStorageErrorsRef.current[key] = nextError;
+    setStorageErrors((prev) => (prev[key] === nextError ? prev : { ...prev, [key]: nextError }));
+    if (nextError) notifyToast(nextError, { tone: "error" });
   }, []);
+
+  const storageWarning =
+    storageErrors.state ?? storageErrors.theme ?? storageErrors.sessionDefaults;
 
   const allProfiles = useMemo<readonly Profile[]>(() => {
     const list: Profile[] = [universalProfile];

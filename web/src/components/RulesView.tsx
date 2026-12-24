@@ -1,4 +1,4 @@
-import { useMemo, useRef } from "react";
+import { useCallback, useMemo, useRef } from "react";
 
 import { filterRulesDocs } from "../domain/filter.ts";
 import { type AppRoute, ruleDocToRoutePath } from "../domain/routing.ts";
@@ -71,16 +71,28 @@ export function RulesView(props: RulesViewProps) {
   const viewportRef = useRef<HTMLDivElement>(null);
   const trimmedSearch = search.trim();
 
+  const displayedSection = selected?.id === selectedRuleId ? activeRuleSection : null;
+
   const shareUrl = useMemo(
     () =>
       selected && buildShareUrl
         ? buildShareUrl({
             kind: "rule",
             rulePath: ruleDocToRoutePath(selected),
-            section: activeRuleSection,
+            section: displayedSection,
           })
         : undefined,
-    [selected, activeRuleSection, buildShareUrl],
+    [selected, displayedSection, buildShareUrl],
+  );
+
+  const handleAnchorSelect = useCallback(
+    (id: string) => {
+      if (selected && selected.id !== selectedRuleId) {
+        onSelectRule(selected.id);
+      }
+      onSectionChange?.(id);
+    },
+    [selected, selectedRuleId, onSelectRule, onSectionChange],
   );
 
   useMarkdownNavigation({
@@ -90,7 +102,7 @@ export function RulesView(props: RulesViewProps) {
     currentTab: "rules",
     currentDocId: selected?.id,
     onConsumeHash,
-    onAnchorSelect: onSectionChange,
+    onAnchorSelect: handleAnchorSelect,
   });
 
   return (

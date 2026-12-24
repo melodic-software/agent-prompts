@@ -322,7 +322,6 @@ export function VocabPackagesView({
   }
 
   function handleCopyPresetLink(preset: VocabPreset) {
-    onActivePresetChange?.(preset.id);
     if (!shareUrlFor || !onCopyText) return;
     const url = shareUrlFor({
       kind: "vocab-presets",

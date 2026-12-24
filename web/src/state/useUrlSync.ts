@@ -14,6 +14,7 @@ import type {
   ActiveTab,
   Manifest,
   PersistedState,
+  RuleDoc,
   SessionOverrides,
   ThemeMode,
   VocabDoc,
@@ -31,6 +32,7 @@ import {
   scrollSectionTarget,
   scrollWindowToTop,
 } from "./uiHooks.ts";
+import type { StorageErrorKey } from "./useProfilesState.ts";
 import type { ShowToastFn } from "./useToast.ts";
 
 export { scrollWindowToTop } from "./uiHooks.ts";
@@ -110,13 +112,8 @@ function escapeAttrValue(value: string): string {
 }
 
 export function getShareBaseHref(repo: string): string {
-  if (
-    typeof window !== "undefined" &&
-    window.location?.origin &&
-    window.location.origin !== "null"
-  ) {
-    return `${window.location.origin}${window.location.pathname ?? ""}`;
-  }
+  const origin = typeof window === "undefined" ? "" : window.location?.origin;
+  if (origin && origin !== "null") return `${origin}${window.location.pathname ?? ""}`;
   return defaultPagesBaseUrl(repo);
 }
 
@@ -125,11 +122,11 @@ export function useThemeAndTitleSync(
   nav: ActiveTab,
   view: "catalog" | "composer",
   selectedTitle: string,
-  reportStorageResult: (result: StorageWriteResult) => void,
+  reportStorageResult: (key: StorageErrorKey, result: StorageWriteResult) => void,
 ): void {
   useEffect(() => {
     applyDocumentTheme(themeMode);
-    reportStorageResult(saveThemeMode(themeMode));
+    reportStorageResult("theme", saveThemeMode(themeMode));
     if (themeMode !== "system" || !window.matchMedia) return;
     const mql = window.matchMedia("(prefers-color-scheme: dark)");
     const listener = () => applyDocumentTheme("system");
@@ -148,14 +145,14 @@ export function useThemeAndTitleSync(
 
 export function usePersistAppState(
   state: PersistedState,
-  reportStorageResult: (result: StorageWriteResult) => void,
+  reportStorageResult: (key: StorageErrorKey, result: StorageWriteResult) => void,
 ): void {
   const latestRef = useRef(state);
   latestRef.current = state;
   const serialized = JSON.stringify(state);
   useEffect(() => {
     void serialized;
-    reportStorageResult(savePersistedState(latestRef.current));
+    reportStorageResult("state", savePersistedState(latestRef.current));
   }, [serialized, reportStorageResult]);
 }
 
@@ -215,6 +212,8 @@ export interface DeriveAppRouteInput {
   readonly activeRuleSection: string | null;
   readonly activeGuideId: string;
   readonly activeGuideSection: string | null;
+  readonly effectiveRuleDoc?: RuleDoc | null;
+  readonly effectiveGuideDoc?: Manifest["guides"][number] | null;
   readonly vocabRoute: AppRoute;
   readonly composerVocabSlugs: readonly string[];
 }
@@ -223,20 +222,25 @@ export function deriveAppRoute(input: DeriveAppRouteInput): AppRoute {
   if (input.nav === "vocabulary") return input.vocabRoute;
   if (input.nav === "rules") {
     const doc =
+      input.effectiveRuleDoc ??
       input.manifest.rulesDocs.find((d) => d.id === input.selectedRuleId) ??
       input.manifest.rulesDocs[0];
     const rulePath = doc ? ruleDocToRoutePath(doc) : ruleDocToRoutePath(input.selectedRuleId);
-    return { kind: "rule", rulePath, section: input.activeRuleSection };
+    const section = !doc || doc.id === input.selectedRuleId ? input.activeRuleSection : null;
+    return { kind: "rule", rulePath, section };
   }
   if (input.nav === "guides") {
     const doc =
+      input.effectiveGuideDoc ??
       input.manifest.guides.find(
         (g) => g.slug === input.activeGuideId || g.id === input.activeGuideId,
-      ) ?? input.manifest.guides[0];
+      ) ??
+      input.manifest.guides[0];
+    const matches = !doc || doc.slug === input.activeGuideId || doc.id === input.activeGuideId;
     return {
       kind: "guide",
       slug: doc?.slug ?? input.activeGuideId,
-      section: input.activeGuideSection,
+      section: matches ? input.activeGuideSection : null,
     };
   }
   if (input.view === "composer") {
@@ -258,8 +262,17 @@ export interface AppRouteDispatchDeps {
 }
 
 function applyPromptRouteVocabs(prev: SessionOverrides, sel: readonly string[]): SessionOverrides {
-  if (sel.length > 0) return { ...prev, vocabs: [...sel] };
-  return prev.vocabs ? { ...prev, vocabs: null } : prev;
+  const existing = prev.vocabs;
+  if (existing !== null) {
+    const shareable = existing.filter((slug) => !slug.startsWith("local-"));
+    if (shareable.length === sel.length && shareable.every((slug, idx) => slug === sel[idx])) {
+      return prev;
+    }
+  }
+  const locals = existing?.filter((slug) => slug.startsWith("local-")) ?? [];
+  const merged = Array.from(new Set([...sel, ...locals]));
+  if (merged.length > 0) return { ...prev, vocabs: merged };
+  return existing === null ? prev : { ...prev, vocabs: null };
 }
 
 function dispatchDocRoute(
@@ -338,12 +351,8 @@ export function useUrlSync(options: UseUrlSyncOptions): void {
 
   const applyParsedRoute = useEffectEvent((parsed: ParsedRouteResult, rawHash: string) => {
     const canonicalHash = serializeRoute(parsed.route);
-    if (parsed.canonicalized) {
-      window.history.replaceState(null, "", canonicalHash);
-      lastKnownHashRef.current = canonicalHash;
-    } else {
-      lastKnownHashRef.current = rawHash;
-    }
+    if (parsed.canonicalized) window.history.replaceState(null, "", canonicalHash);
+    lastKnownHashRef.current = parsed.canonicalized ? canonicalHash : rawHash;
     if (parsed.notice) showToast(parsed.notice, { tone: "info" });
     const nextToken = pendingUrlSyncTokenRef.current + 1;
     pendingUrlSyncTokenRef.current = nextToken;
@@ -373,11 +382,8 @@ export function useUrlSync(options: UseUrlSyncOptions): void {
       const nextHash = window.location.hash ?? "";
       if (nextHash === lastKnownHashRef.current) return;
       const parsed = parseCurrentHash(nextHash);
-      if (!parsed) {
-        lastKnownHashRef.current = nextHash;
-        return;
-      }
-      applyParsedRoute(parsed, nextHash);
+      if (parsed) applyParsedRoute(parsed, nextHash);
+      else lastKnownHashRef.current = nextHash;
     }
 
     window.addEventListener("popstate", onHistoryChange);
@@ -394,27 +400,19 @@ export function useUrlSync(options: UseUrlSyncOptions): void {
     if (!hasBrowserRouting()) return;
     const activeRoute = latestRouteRef.current;
     if (syncToken < pendingUrlSyncTokenRef.current) return;
-    if (handledSyncTokenRef.current < syncToken) {
+    if (handledSyncTokenRef.current < syncToken || !mountedSyncDoneRef.current) {
       handledSyncTokenRef.current = syncToken;
       mountedSyncDoneRef.current = true;
       prevRouteRef.current = activeRoute;
       return;
     }
-    if (!mountedSyncDoneRef.current) {
-      mountedSyncDoneRef.current = true;
-      prevRouteRef.current = activeRoute;
-      return;
-    }
     const currentHash = window.location.hash ?? "";
-    if (routeHash === currentHash) {
-      lastKnownHashRef.current = routeHash;
-      prevRouteRef.current = activeRoute;
-      return;
-    }
-    if (shouldReplaceHistory(prevRouteRef.current, activeRoute)) {
-      window.history.replaceState(null, "", routeHash);
-    } else {
-      window.history.pushState(null, "", routeHash);
+    if (routeHash !== currentHash) {
+      if (shouldReplaceHistory(prevRouteRef.current, activeRoute)) {
+        window.history.replaceState(null, "", routeHash);
+      } else {
+        window.history.pushState(null, "", routeHash);
+      }
     }
     lastKnownHashRef.current = routeHash;
     prevRouteRef.current = activeRoute;

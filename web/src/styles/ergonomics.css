@@ -238,11 +238,15 @@ html[data-theme="dark"] .flow-slug-chip:hover {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  *,
-  *::before,
-  *::after {
-    transition: none;
-    animation: none;
+  :root:not(#_),
+  :root:not(#_) *,
+  :root:not(#_) *::before,
+  :root:not(#_) *::after {
+    transition-duration: 0.01ms;
+    transition-delay: 0ms;
+    animation-duration: 0.01ms;
+    animation-delay: 0ms;
+    animation-iteration-count: 1;
     scroll-behavior: auto;
   }
 

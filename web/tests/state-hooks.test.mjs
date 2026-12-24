@@ -5,8 +5,9 @@ import path from "node:path";
 import { after, afterEach, before, describe, test } from "node:test";
 import { fileURLToPath } from "node:url";
 
-import { createElement, act as reactAct } from "react";
+import { createElement, act as reactAct, useState } from "react";
 
+import { ruleDocToRoutePath, serializeRoute } from "../src/domain/routing.ts";
 import { createDefaultUniversalProfile } from "../src/domain/sources.ts";
 
 async function act(callback) {
@@ -30,6 +31,30 @@ class FakeElement extends EventTarget {
   constructor(ownerDocument) {
     super();
     this.ownerDocument = ownerDocument;
+  }
+}
+
+class BubblingElement extends FakeElement {
+  parentNode = null;
+  listeners = new Map();
+
+  addEventListener(type, fn) {
+    const set = this.listeners.get(type) ?? new Set();
+    set.add(fn);
+    this.listeners.set(type, set);
+  }
+
+  removeEventListener(type, fn) {
+    this.listeners.get(type)?.delete(fn);
+  }
+
+  dispatchEvent(event) {
+    Object.defineProperty(event, "target", { configurable: true, value: this });
+    for (let node = this; node; node = node.parentNode) {
+      for (const fn of node.listeners?.get(event.type) ?? []) fn(event);
+      if (!event.bubbles) break;
+    }
+    return !event.defaultPrevented;
   }
 }
 
@@ -67,7 +92,9 @@ describe("state hooks", () => {
   const roots = [];
   let viteEnvHook;
   let createRoot;
+  let loadPersistedState;
   let useAppState;
+  let useProfilesState;
   let useToast;
   let useVocabularyState;
   let uiHooks;
@@ -86,7 +113,9 @@ describe("state hooks", () => {
       },
     });
     ({ createRoot } = await import("react-dom/client"));
+    ({ loadPersistedState } = await import("../src/state/storage.ts"));
     ({ useAppState } = await import("../src/state/useAppState.ts"));
+    ({ useProfilesState } = await import("../src/state/useProfilesState.ts"));
     ({ useToast } = await import("../src/state/useToast.ts"));
     ({ useVocabularyState } = await import("../src/state/useVocabularyState.ts"));
     uiHooks = await import("../src/state/uiHooks.ts");
@@ -663,5 +692,224 @@ describe("state hooks", () => {
     assert.equal(hook.current.vocab.localVocabs.length, 0);
     await act(() => hook.current.toast.action.onAction());
     assert.equal(hook.current.vocab.localVocabs.length, 1);
+  });
+
+  test("bubbling cancel event from a child input inside a modal dialog does not close or prompt discard", async () => {
+    let closed = 0;
+    const dlg = Object.assign(new BubblingElement(fakes.document), {
+      open: false,
+      showModal() {
+        this.open = true;
+      },
+      close() {
+        this.open = false;
+      },
+    });
+    const input = new BubblingElement(fakes.document);
+    input.parentNode = dlg;
+    const hook = await renderHook(() => {
+      const [open, setOpen] = useState(false);
+      const [isDirty, setIsDirty] = useState(true);
+      const modal = uiHooks.useModalDialog({
+        open,
+        isDirty,
+        onClose: () => {
+          closed += 1;
+          setOpen(false);
+        },
+      });
+      return { ...modal, open, setOpen, setIsDirty };
+    });
+
+    hook.current.dialogRef.current = dlg;
+    await act(() => hook.current.setOpen(true));
+    assert.equal(dlg.open, true);
+
+    const dirtyChildCancel = new Event("cancel", { bubbles: true, cancelable: true });
+    await act(() => input.dispatchEvent(dirtyChildCancel));
+    assert.equal(dirtyChildCancel.defaultPrevented, false);
+    assert.equal(closed, 0);
+    assert.equal(hook.current.confirmingClose, false);
+
+    await act(() => hook.current.setIsDirty(false));
+    const cleanChildCancel = new Event("cancel", { bubbles: true, cancelable: true });
+    await act(() => input.dispatchEvent(cleanChildCancel));
+    assert.equal(cleanChildCancel.defaultPrevented, false);
+    assert.equal(closed, 0);
+    assert.equal(hook.current.open, true);
+
+    await act(() => hook.current.setIsDirty(true));
+    const directCancel = new Event("cancel", { cancelable: true });
+    await act(() => dlg.dispatchEvent(directCancel));
+    assert.equal(directCancel.defaultPrevented, true);
+    assert.equal(closed, 0);
+    assert.equal(hook.current.confirmingClose, true);
+  });
+
+  test("popstate back to a prompt route preserves local vocabularies and explicit empty selection", async (t) => {
+    const env = installRoutingFakes(t, "#/prompts/drain-repository-backlog");
+    const hook = await renderHook(() => useAppState(manifest));
+
+    await act(() =>
+      hook.current.vocab.saveLocalVocab({
+        existingSlug: null,
+        title: "Local Terms",
+        cluster: "",
+        summary: "",
+        body: "- alpha",
+      }),
+    );
+    const localSlug = hook.current.vocab.localVocabs[0].slug;
+    await act(() => hook.current.attachVocabsToComposer([localSlug]));
+    assert.deepEqual(hook.current.sessionOverrides.vocabs, [localSlug]);
+
+    await act(() => hook.current.openDoc("rules", manifest.rulesDocs[0].id));
+    env.location.hash = "#/prompts/drain-repository-backlog";
+    await act(() => fakes.window.dispatchEvent(new Event("popstate")));
+    assert.equal(hook.current.nav, "prompts");
+    assert.equal(hook.current.view, "composer");
+    assert.deepEqual(hook.current.sessionOverrides.vocabs, [localSlug]);
+
+    env.location.hash = `#/prompts/drain-repository-backlog?sel=${FIRST}`;
+    await act(() => fakes.window.dispatchEvent(new Event("popstate")));
+    assert.deepEqual(hook.current.sessionOverrides.vocabs, [FIRST, localSlug]);
+
+    await act(() =>
+      hook.current.saveProfile({ ...hook.current.universalProfile, defaultVocabs: [FIRST] }),
+    );
+    await act(() => hook.current.attachVocabsToComposer([]));
+    assert.deepEqual(hook.current.sessionOverrides.vocabs, []);
+    assert.deepEqual(hook.current.attachedVocabs, []);
+
+    await act(() => hook.current.openDoc("rules", manifest.rulesDocs[0].id));
+    env.location.hash = "#/prompts/drain-repository-backlog";
+    await act(() => fakes.window.dispatchEvent(new Event("popstate")));
+    assert.deepEqual(hook.current.sessionOverrides.vocabs, []);
+    assert.deepEqual(hook.current.attachedVocabs, []);
+  });
+
+  test("useProfilesState handles remote overrides lifecycle and per-key storage warnings", async (t) => {
+    const prevFetch = globalThis.fetch;
+    let fetchHandler = async () => ({ ok: true, text: async () => "  org rules  " });
+    globalThis.fetch = (url, init) => fetchHandler(url, init);
+    t.after(() => {
+      globalThis.fetch = prevFetch;
+    });
+
+    const toasts = [];
+    const flush = () => act(() => new Promise((resolve) => setTimeout(resolve, 0)));
+    const orgUrl = "https://org.example.test/overrides.md";
+    const initial = { ...loadPersistedState(), orgOptInEnabled: true };
+    const hook = await renderHook(() =>
+      useProfilesState({
+        initial,
+        onResetSession: () => {},
+        showToast: (message, opts) => toasts.push({ message, tone: opts?.tone }),
+        optInOrgUrl: orgUrl,
+        optInOrgName: "Acme",
+      }),
+    );
+    await flush();
+    assert.equal(hook.current.remoteOverridesStatus, "ready");
+    assert.equal(hook.current.remoteOverridesError, null);
+    assert.equal(hook.current.optInOrgProfile?.body, "org rules");
+
+    fetchHandler = async () => ({
+      ok: false,
+      status: 503,
+      statusText: "Service Unavailable",
+      text: async () => "",
+    });
+    await act(() => hook.current.toggleOrgOptIn());
+    assert.equal(hook.current.remoteOverridesStatus, "idle");
+    await act(() => hook.current.toggleOrgOptIn());
+    await flush();
+    assert.equal(hook.current.remoteOverridesStatus, "error");
+    assert.match(hook.current.remoteOverridesError, /503 Service Unavailable/);
+    assert.ok(toasts.some((item) => item.tone === "error" && /503/.test(item.message)));
+
+    fetchHandler = async () => ({ ok: true, text: async () => "recovered org rules" });
+    await act(() => hook.current.retryRemoteOverrides());
+    await flush();
+    assert.equal(hook.current.remoteOverridesStatus, "ready");
+    assert.equal(hook.current.remoteOverridesError, null);
+    assert.equal(hook.current.optInOrgProfile?.body, "recovered org rules");
+
+    let capturedSignal = null;
+    let resolveDeferred = null;
+    fetchHandler = (_url, init) => {
+      capturedSignal = init?.signal ?? null;
+      return new Promise((resolve) => {
+        resolveDeferred = resolve;
+      });
+    };
+    await act(() => hook.current.toggleOrgOptIn());
+    await act(() => hook.current.toggleOrgOptIn());
+    assert.equal(hook.current.remoteOverridesStatus, "loading");
+    assert.equal(capturedSignal?.aborted, false);
+    await act(() => hook.current.toggleOrgOptIn());
+    assert.equal(capturedSignal?.aborted, true);
+    assert.equal(hook.current.remoteOverridesStatus, "idle");
+    resolveDeferred?.({ ok: true, text: async () => "stale" });
+    await flush();
+    assert.equal(hook.current.remoteOverridesStatus, "idle");
+    assert.equal(hook.current.optInOrgProfile?.body, "");
+
+    let failStateWrite = true;
+    const prevSetItem = fakes.localStorage.setItem;
+    fakes.localStorage.setItem = (key, value) => {
+      if (failStateWrite && key === "agent_prompts_state_v1") {
+        throw Object.assign(new Error("full"), { name: "QuotaExceededError" });
+      }
+      return prevSetItem(key, value);
+    };
+    t.after(() => {
+      fakes.localStorage.setItem = prevSetItem;
+    });
+
+    const appHook = await renderHook(() => useAppState(manifest));
+    assert.match(appHook.current.storageWarning, /Browser storage is full/);
+    await act(() => appHook.current.setThemeMode("dark"));
+    assert.match(appHook.current.storageWarning, /Browser storage is full/);
+    await act(() => appHook.current.toggleSessionDefaultsOpen());
+    assert.match(appHook.current.storageWarning, /Browser storage is full/);
+    failStateWrite = false;
+    await act(() => appHook.current.togglePin("ablate-agent-text"));
+    assert.equal(appHook.current.storageWarning, null);
+  });
+
+  test("rules search filtering out selectedRuleId derives the displayed rule route in useUrlSync", async (t) => {
+    const env = installRoutingFakes(t, "");
+    const hook = await renderHook(() => useAppState(manifest));
+    const [firstRule, secondRule] = manifest.rulesDocs;
+
+    await act(() => hook.current.openDoc("rules", firstRule.id, "overview"));
+    assert.deepEqual(hook.current.currentRoute, {
+      kind: "rule",
+      rulePath: ruleDocToRoutePath(firstRule),
+      section: "overview",
+    });
+
+    await act(() => hook.current.setRuleSearch(secondRule.path));
+    assert.deepEqual(hook.current.currentRoute, {
+      kind: "rule",
+      rulePath: ruleDocToRoutePath(secondRule),
+      section: null,
+    });
+    assert.equal(env.location.hash, serializeRoute(hook.current.currentRoute));
+
+    await act(() => hook.current.setRuleSearch(""));
+    assert.deepEqual(hook.current.currentRoute, {
+      kind: "rule",
+      rulePath: ruleDocToRoutePath(firstRule),
+      section: "overview",
+    });
+
+    await act(() => {
+      hook.current.setSelectedRuleId(secondRule.id);
+      hook.current.setActiveRuleSection("details");
+    });
+    assert.equal(hook.current.selectedRuleId, secondRule.id);
+    assert.equal(hook.current.activeRuleSection, "details");
   });
 });

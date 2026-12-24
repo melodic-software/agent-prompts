@@ -5,6 +5,7 @@ import {
   describeSavedProfile,
   EMPTY_SESSION_OVERRIDES,
 } from "../domain/effectiveSettings.ts";
+import { filterRulesDocs, matchesSearchTerms, parseSearchTerms } from "../domain/filter.ts";
 import { buildDocsByPath } from "../domain/markdown.ts";
 import { type AppRoute, buildShareUrl } from "../domain/routing.ts";
 import { createGeneralSessionItem } from "../domain/sources.ts";
@@ -163,6 +164,21 @@ export function useAppState(manifest: Manifest) {
   const openPicker = useCallback(() => setPickerOpen(true), []);
   const openShortcuts = useCallback(() => setShortcutsOpen(true), []);
 
+  const effectiveRuleDoc = useMemo(() => {
+    const list = filterRulesDocs(manifest.rulesDocs, docs.ruleSearch);
+    return (
+      list.find((d) => d.id === docs.selectedRuleId) ?? list[0] ?? manifest.rulesDocs[0] ?? null
+    );
+  }, [manifest.rulesDocs, docs.ruleSearch, docs.selectedRuleId]);
+  const effectiveGuideDoc = useMemo(() => {
+    const terms = parseSearchTerms(docs.guidesSearch);
+    const list = manifest.guides.filter((g) =>
+      matchesSearchTerms([g.title, g.category, g.summary, g.content], terms),
+    );
+    const found = list.find((g) => g.slug === docs.activeGuideId || g.id === docs.activeGuideId);
+    return found ?? list[0] ?? manifest.guides[0] ?? null;
+  }, [manifest.guides, docs.guidesSearch, docs.activeGuideId]);
+
   const currentRoute = deriveAppRoute({
     manifest,
     nav,
@@ -172,6 +188,8 @@ export function useAppState(manifest: Manifest) {
     activeRuleSection: docs.activeRuleSection,
     activeGuideId: docs.activeGuideId,
     activeGuideSection: docs.activeGuideSection,
+    effectiveRuleDoc,
+    effectiveGuideDoc,
     vocabRoute: vocab.currentVocabRoute,
     composerVocabSlugs: effectiveVocabSlugs,
   });
@@ -243,10 +261,10 @@ export function useAppState(manifest: Manifest) {
     const resolved = resolveVocabSlugs(vocab.allVocabs, slugs);
     setSessionOverrides((prev) => ({ ...prev, vocabs: resolved }));
     showComposer();
-    const plural = resolved.length === 1 ? "" : "s";
+    const n = resolved.length;
     showToast(
-      resolved.length > 0
-        ? `Attached ${resolved.length} vocabulary list${plural} to Composer`
+      n > 0
+        ? `Attached ${n} vocabulary list${n === 1 ? "" : "s"} to Composer`
         : "Cleared Composer vocabularies",
     );
   }
@@ -259,11 +277,11 @@ export function useAppState(manifest: Manifest) {
   }
 
   function resetParams(slug: string) {
-    const prevValues = paramValues[slug];
+    const prev = paramValues[slug];
     setParamValues(({ [slug]: _removed, ...rest }) => rest);
     const undo =
-      prevValues && Object.keys(prevValues).length > 0
-        ? undoToast(() => setParamValues((prev) => ({ ...prev, [slug]: prevValues })))
+      prev && Object.keys(prev).length > 0
+        ? undoToast(() => setParamValues((p) => ({ ...p, [slug]: prev })))
         : undefined;
     showToast("Parameters reset", undo);
   }
@@ -276,10 +294,8 @@ export function useAppState(manifest: Manifest) {
       sessionOverrides,
       paramValues,
     );
-    const updated: Profile = {
-      ...saved,
-      defaultVocabs: resolveVocabSlugs(vocab.allVocabs, saved.defaultVocabs ?? []),
-    };
+    const defaultVocabs = resolveVocabSlugs(vocab.allVocabs, saved.defaultVocabs ?? []);
+    const updated: Profile = { ...saved, defaultVocabs };
     profiles.applyProfileUpdate(updated);
     setSessionOverrides(EMPTY_SESSION_OVERRIDES);
     showToast(describeSavedProfile(selectedItem, updated, paramValues));
@@ -352,19 +368,19 @@ export function useAppState(manifest: Manifest) {
     showComposer();
   }
 
-  const toggleSessionDefaultsOpen = () =>
-    setSessionDefaultsOpen((prev) => {
-      profiles.reportStorageResult(saveSessionDefaultsOpen(!prev));
-      return !prev;
-    });
+  const toggleSessionDefaultsOpen = () => {
+    const next = !sessionDefaultsOpen;
+    setSessionDefaultsOpen(next);
+    profiles.reportStorageResult("sessionDefaults", saveSessionDefaultsOpen(next));
+  };
   const patchSession = (patch: Partial<SessionOverrides>) =>
     setSessionOverrides((prev) => ({ ...prev, ...patch }));
   const resetSession = () => {
-    const prevOverrides = sessionOverrides;
+    const prev = sessionOverrides;
     setSessionOverrides(EMPTY_SESSION_OVERRIDES);
     showToast(
       "Reset to profile defaults",
-      undoToast(() => setSessionOverrides(prevOverrides)),
+      undoToast(() => setSessionOverrides(prev)),
     );
   };
 
