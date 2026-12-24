@@ -5,8 +5,7 @@ version: 'v0.0.3'
 workflows:
     '.github/workflows/maintenance-check-links-online.yml': []
     '.github/workflows/maintenance-scan-codeql.yml': []
-    '.github/workflows/on-pull-request-review.yml':
-        - 'melodic-software/ci-workflows@main'
+    '.github/workflows/on-pull-request-review.yml': []
     '.github/workflows/on-pull-request-unblock.yml': []
     '.github/workflows/on-red-main-recovery.yml': []
     '.github/workflows/on-telemetry-schedule.yml': []
@@ -68,6 +67,6 @@ dependencies:
             - 'actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a'
     'melodic-software/ci-workflows@main':
         ref: 'main'
-        commit: 'sha1-5179ca7001e68431f10c79a116daac178f194603'
+        commit: 'sha1-6e2275d2ce55a6330c5221a3c76096f2d5a9719c'
         owner_id: 58273638
         repo_id: 1277198087
