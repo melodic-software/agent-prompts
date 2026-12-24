@@ -143,7 +143,7 @@ Typing is not always the fastest interface for brainstorming, architectural walk
 
 ## Frontier Model Craft
 
-Portable operator habits distilled from field practice and upstream guidance such as the [Opus 5.6 operator playbook](https://claude.dev/blog/getting-the-most-out-of-opus-5-6/) (read upstream directly for model-specific benchmarks and examples).
+Portable operator habits distilled from field practice with frontier coding models (read each runtime's upstream documentation directly for model-specific benchmarks and examples).
 
 ### 21. Hand frontier models the full problem plus a measurable scorer
 

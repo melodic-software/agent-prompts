@@ -34,7 +34,6 @@ declare -rA VENDOR_GROUPS=(
   [codex]='codex|openai|chatgpt' [gemini]='gemini'
   [cursor]='grok|xai' [opencode]='opencode'
   [windsurf]='windsurf' [copilot]='copilot'
-  ['host-config']='chezmoi'
 )
 declare -rA GOOGLE_ALLOWED_SLUGS=([antigravity]=1 [gemini]=1)
 readonly CURSOR_CASE_RE='\bCursor\b' GOOGLE_ICASE_RE='\bgoogle\b'
@@ -491,7 +490,7 @@ validate_guides() {
 
 check_registered_slug() {
   local kind="$1" slug="$2" f="$3"
-  if [[ -z "${VENDOR_GROUPS[$slug]:-}" || "$slug" == "host-config" ]]; then fail "unregistered ${kind} slug '$slug': $f"; fi
+  if [[ -z "${VENDOR_GROUPS[$slug]:-}" ]]; then fail "unregistered ${kind} slug '$slug': $f"; fi
 }
 
 validate_adapters() {

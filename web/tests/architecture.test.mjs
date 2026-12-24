@@ -78,18 +78,28 @@ function parseFlowDocInventory(flowsMd) {
   return { names, modifierCounts };
 }
 
+function loadForbiddenLiterals() {
+  const repoOwner = typeof manifest.repo === "string" ? manifest.repo.split("/")[0]?.trim() : "";
+  const forbidden = [
+    ...(repoOwner ? [repoOwner.toLowerCase()] : []),
+    "tailwindcss.min.js",
+    "unpkg.com",
+    "cdn.jsdelivr.net",
+  ];
+  const denyFile = process.env.CHECK_PROMPTS_DENY_FILE;
+  if (!denyFile || !fs.existsSync(denyFile)) return forbidden;
+  const extra = fs
+    .readFileSync(denyFile, "utf8")
+    .split(/\r?\n/)
+    .map((line) => line.trim())
+    .filter((term) => term.length > 0 && !term.startsWith("#"))
+    .map((term) => term.toLowerCase());
+  return [...forbidden, ...extra];
+}
+
 describe("web architecture invariants", () => {
-  test("keeps web/src free of org, day-job, stack, and external CDN literals", () => {
-    const forbidden = [
-      "melodic-software",
-      "day job",
-      "dayjob",
-      "blazor",
-      "azure",
-      "tailwindcss.min.js",
-      "unpkg.com",
-      "cdn.jsdelivr.net",
-    ];
+  test("keeps web/src free of repository-owner, external CDN, and deny-file literals", () => {
+    const forbidden = loadForbiddenLiterals();
     const files = walkFiles(srcDir, [".ts", ".tsx", ".css"]);
     assert.ok(files.length > 0);
     for (const file of files) {
