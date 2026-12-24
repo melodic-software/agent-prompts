@@ -219,7 +219,13 @@ label:has(> input.sr-only:focus-visible) {
     border: 1px solid CanvasText;
   }
 
-  :is(.btn-primary, [aria-pressed="true"], [aria-checked="true"], .active, .selected),
+  :is(
+    .btn-primary:not(:disabled),
+    [aria-pressed="true"],
+    [aria-checked="true"],
+    .active,
+    .selected
+  ),
   :is(.active-pkg, .is-active, .preset-highlight, .status-dot.on) {
     border-color: Highlight;
   }
