@@ -1,3 +1,4 @@
+import { registerHooks } from "node:module";
 import { after, afterEach, before } from "node:test";
 
 import { createElement, act as reactAct } from "react";
@@ -46,6 +47,17 @@ function createFakes() {
     requestAnimationFrame: (callback) => callback(),
     IS_REACT_ACT_ENVIRONMENT: true,
   };
+}
+
+export function registerViteEnvHook() {
+  return registerHooks({
+    load(url, context, nextLoad) {
+      const loaded = nextLoad(url, context);
+      if (!url.includes("/src/state/")) return loaded;
+      const source = String(loaded.source).replaceAll("import.meta.env", "({})");
+      return { ...loaded, source };
+    },
+  });
 }
 
 export function setupHookHarness(loadHooks) {

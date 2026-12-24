@@ -8,6 +8,7 @@ import type {
   VocabInspectContext,
   VocabViewMode,
 } from "../domain/types.ts";
+import type { CopyTextFn } from "../state/uiHooks.ts";
 import { VocabFlowDetail } from "./VocabFlowStageFocus.tsx";
 
 function VocabFlowLanding(props: {
@@ -56,13 +57,10 @@ interface VocabGuidedFlowsViewProps {
   readonly onToggleModifier: (modifierId: string) => void;
   readonly onLoadStage: (slugs: readonly string[], label: string) => void;
   readonly onAddStage: (slugs: readonly string[], label: string) => void;
-  readonly onCopyStageBrief: (text: string, label: string) => void;
   readonly onOrchestrateStage?:
     | ((docs: readonly VocabDoc[], titleLabel: string) => void)
     | undefined;
-  readonly onCopyText?:
-    | ((text: string, toastMessage?: string, onCopied?: () => void) => Promise<void>)
-    | undefined;
+  readonly onCopyText: CopyTextFn;
   readonly onInspect: (slug: string, context: VocabInspectContext) => void;
 }
 
@@ -128,7 +126,6 @@ export function VocabGuidedFlowsView(props: VocabGuidedFlowsViewProps) {
         onToggleModifier={props.onToggleModifier}
         onLoadStage={props.onLoadStage}
         onAddStage={props.onAddStage}
-        onCopyStageBrief={props.onCopyStageBrief}
         onOrchestrateStage={props.onOrchestrateStage}
         onCopyText={props.onCopyText}
         onInspect={props.onInspect}

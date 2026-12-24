@@ -287,9 +287,15 @@ function consumeParagraph(
 
 export function nextUniqueHeadingId(rawHeading: string, counts: Map<string, number>): string {
   const base = slugifyHeading(rawHeading) || "section";
-  const seen = counts.get(base) ?? 0;
-  counts.set(base, seen + 1);
-  return seen === 0 ? base : `${base}-${seen}`;
+  let suffix = counts.get(base) ?? 0;
+  let id = base;
+  while (counts.has(id)) {
+    suffix += 1;
+    id = `${base}-${suffix}`;
+  }
+  counts.set(id, 0);
+  counts.set(base, suffix);
+  return id;
 }
 
 function consumeBlock(

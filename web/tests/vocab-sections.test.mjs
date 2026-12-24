@@ -9,34 +9,7 @@ import {
   sortVocabSections,
   splitTermGloss,
 } from "../src/domain/vocabSections.ts";
-import { findVocab, manifest } from "./support.mjs";
-
-function makeLocalVocab(fields) {
-  return {
-    id: "local-sample",
-    slug: "local-sample",
-    title: "Local Sample",
-    path: "",
-    domainSlug: "local",
-    domain: "Custom",
-    familySlug: "local",
-    cluster: "Custom",
-    subGroup: "Local",
-    tierOrder: 99,
-    scope: ["Local"],
-    related: [],
-    previewTerms: ["Custom term"],
-    summary: "Local summary",
-    headings: ["Core"],
-    termCount: 1,
-    lines: 5,
-    bytes: 48,
-    updatedAt: "2026-12-20",
-    content: "# Local Sample\n\n## Core\n\n- Custom term (local gloss)",
-    isLocal: true,
-    ...fields,
-  };
-}
+import { findVocab, makeLocalVocab, manifest } from "./support.mjs";
 
 describe("splitTermGloss", () => {
   test("splits trailing parenthetical gloss while preserving plain terms", () => {
@@ -257,6 +230,15 @@ describe("buildSelectedTermsMarkdown", () => {
       ["# Typography", "", "## Scale", "", "- [ ] Kerning"].join("\n"),
     );
   });
+});
+
+test("parseVocabSections keeps ids unique when a heading matches a numbered duplicate", () => {
+  const idsFor = (titles) =>
+    parseVocabSections(titles.map((title) => `## ${title}\n\n- Term`).join("\n\n")).map(
+      (section) => section.id,
+    );
+  assert.deepEqual(idsFor(["Foo", "Foo", "Foo 1"]), ["foo", "foo-1", "foo-1-1"]);
+  assert.deepEqual(idsFor(["Foo 1", "Foo", "Foo", "Foo"]), ["foo-1", "foo", "foo-2", "foo-3"]);
 });
 
 describe("buildOrchestrateBacklogPrompt", () => {

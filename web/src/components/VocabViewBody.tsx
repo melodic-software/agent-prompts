@@ -24,7 +24,6 @@ interface VocabViewBodyProps {
   readonly onInspect: (slug: string, context?: VocabInspectContext | null) => void;
   readonly onDrillDomain: (slug: string, subGroup?: string) => void;
   readonly onCopySingle: (doc: VocabDoc) => void;
-  readonly onCopyStageBrief: (text: string, label: string) => void;
   readonly onOpenRecommend: (domainSlug: string) => void;
   readonly onOpenOrchestrate?: ((target: VocabOrchestrateTarget) => void) | undefined;
 }
@@ -46,7 +45,6 @@ export function VocabViewBody(props: VocabViewBodyProps) {
     onInspect,
     onDrillDomain,
     onCopySingle,
-    onCopyStageBrief,
     onOpenRecommend,
     onOpenOrchestrate,
   } = props;
@@ -107,7 +105,6 @@ export function VocabViewBody(props: VocabViewBodyProps) {
         onToggleModifier={vocab.toggleFlowModifier}
         onLoadStage={vocab.applyPreset}
         onAddStage={vocab.addPresetToSelection}
-        onCopyStageBrief={onCopyStageBrief}
         onOrchestrateStage={(docs: readonly VocabDoc[], titleLabel: string) =>
           onOpenOrchestrate?.({ docs, titleLabel })
         }
