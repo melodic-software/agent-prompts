@@ -9,6 +9,8 @@ import {
 } from "./hook-harness.mjs";
 import { manifest } from "./support.mjs";
 
+const assertLastCall = (env, type, url) => assert.deepEqual(env.calls.at(-1), { type, url });
+
 describe("vocab ergonomics state and routing", () => {
   let viteEnvHook;
   let useAppState;
@@ -29,6 +31,11 @@ describe("vocab ergonomics state and routing", () => {
 
   const installRoutingFakes = (t, initialHash = "") =>
     installHarnessRoutingFakes(fakes, t, initialHash);
+
+  const popTo = (env, hash) => {
+    env.location.hash = hash;
+    return act(() => fakes.window.dispatchEvent(new Event("popstate")));
+  };
 
   test("hydrates family and universal list filters, uses replaceState, resets page, and keeps scope backward compatibility", async (t) => {
     const env = installRoutingFakes(t, "#/vocabulary/lists?family=product-experience&universal=1");
@@ -55,28 +62,18 @@ describe("vocab ergonomics state and routing", () => {
     await act(() => hook.current.vocab.setVocabFamilyFilter("software-craft"));
     assert.equal(hook.current.vocab.vocabPage, 1);
     assert.equal(hook.current.vocab.vocabFamilyFilter, "software-craft");
-    assert.deepEqual(env.calls.at(-1), {
-      type: "replace",
-      url: "#/vocabulary/lists?family=software-craft&universal=1",
-    });
+    assertLastCall(env, "replace", "#/vocabulary/lists?family=software-craft&universal=1");
 
     await act(() => hook.current.vocab.setVocabPage(2));
     await act(() => hook.current.vocab.setVocabUniversalOnly(false));
     assert.equal(hook.current.vocab.vocabPage, 1);
     assert.equal(hook.current.vocab.vocabUniversalOnly, false);
-    assert.deepEqual(env.calls.at(-1), {
-      type: "replace",
-      url: "#/vocabulary/lists?family=software-craft",
-    });
+    assertLastCall(env, "replace", "#/vocabulary/lists?family=software-craft");
 
     await act(() => hook.current.vocab.setVocabFamilyFilter("all"));
-    assert.deepEqual(env.calls.at(-1), {
-      type: "replace",
-      url: "#/vocabulary/lists",
-    });
+    assertLastCall(env, "replace", "#/vocabulary/lists");
 
-    env.location.hash = "#/vocabulary/lists?scope=Web";
-    await act(() => fakes.window.dispatchEvent(new Event("popstate")));
+    await popTo(env, "#/vocabulary/lists?scope=Web");
     assert.equal(hook.current.vocab.vocabScope, "Web");
     assert.equal(hook.current.vocab.vocabFamilyFilter, "all");
     assert.equal(hook.current.vocab.vocabUniversalOnly, false);
@@ -112,33 +109,21 @@ describe("vocab ergonomics state and routing", () => {
     await act(() => hook.current.vocab.setActiveFlowId(firstFlow.id));
     assert.equal(hook.current.vocab.activeFlowId, firstFlow.id);
     assert.equal(hook.current.vocab.activeFlowStage, 0);
-    assert.deepEqual(env.calls.at(-1), {
-      type: "push",
-      url: `#/vocabulary/flows/${firstFlow.id}?stage=0`,
-    });
+    assertLastCall(env, "push", `#/vocabulary/flows/${firstFlow.id}?stage=0`);
 
     await act(() => hook.current.vocab.setActiveFlowStage(4));
     assert.equal(hook.current.vocab.activeFlowStage, 4);
-    assert.deepEqual(env.calls.at(-1), {
-      type: "push",
-      url: `#/vocabulary/flows/${firstFlow.id}?stage=4`,
-    });
+    assertLastCall(env, "push", `#/vocabulary/flows/${firstFlow.id}?stage=4`);
 
     await act(() => hook.current.vocab.setActiveFlowId(secondFlow.id));
     assert.equal(hook.current.vocab.activeFlowId, secondFlow.id);
     assert.equal(hook.current.vocab.activeFlowStage, 0);
-    assert.deepEqual(env.calls.at(-1), {
-      type: "push",
-      url: `#/vocabulary/flows/${secondFlow.id}?stage=0`,
-    });
+    assertLastCall(env, "push", `#/vocabulary/flows/${secondFlow.id}?stage=0`);
 
     await act(() => hook.current.vocab.setActiveFlowId(null));
     assert.equal(hook.current.vocab.activeFlowId, null);
     assert.equal(hook.current.vocab.activeFlowStage, null);
-    assert.deepEqual(env.calls.at(-1), {
-      type: "push",
-      url: "#/vocabulary/flows",
-    });
+    assertLastCall(env, "push", "#/vocabulary/flows");
   });
 
   test("hydrates #/vocabulary/flows/web-application?stage=3 and supports Back and Forward across stages", async (t) => {
@@ -162,46 +147,35 @@ describe("vocab ergonomics state and routing", () => {
 
     await act(() => hook.current.vocab.setActiveFlowStage(1));
     assert.equal(hook.current.vocab.activeFlowStage, 1);
-    assert.deepEqual(env.calls.at(-1), {
-      type: "push",
-      url: "#/vocabulary/flows/web-application?stage=1",
-    });
+    assertLastCall(env, "push", "#/vocabulary/flows/web-application?stage=1");
 
     await act(() => hook.current.vocab.setActiveFlowStage(5));
     assert.equal(hook.current.vocab.activeFlowStage, 5);
-    assert.deepEqual(env.calls.at(-1), {
-      type: "push",
-      url: "#/vocabulary/flows/web-application?stage=5",
-    });
+    assertLastCall(env, "push", "#/vocabulary/flows/web-application?stage=5");
 
     const callsBeforePopstate = env.calls.length;
-    env.location.hash = "#/vocabulary/flows/web-application?stage=1";
-    await act(() => fakes.window.dispatchEvent(new Event("popstate")));
+    await popTo(env, "#/vocabulary/flows/web-application?stage=1");
     assert.equal(hook.current.vocab.activeFlowId, "web-application");
     assert.equal(hook.current.vocab.activeFlowStage, 1);
     assert.equal(hook.current.vocab.activeFlowModifiers.has("visual-craft"), true);
     assert.equal(env.calls.length, callsBeforePopstate);
 
-    env.location.hash = "#/vocabulary/flows/web-application?stage=3";
-    await act(() => fakes.window.dispatchEvent(new Event("popstate")));
+    await popTo(env, "#/vocabulary/flows/web-application?stage=3");
     assert.equal(hook.current.vocab.activeFlowId, "web-application");
     assert.equal(hook.current.vocab.activeFlowStage, 3);
     assert.equal(env.calls.length, callsBeforePopstate);
 
-    env.location.hash = "#/vocabulary/flows/web-application?stage=5";
-    await act(() => fakes.window.dispatchEvent(new Event("popstate")));
+    await popTo(env, "#/vocabulary/flows/web-application?stage=5");
     assert.equal(hook.current.vocab.activeFlowId, "web-application");
     assert.equal(hook.current.vocab.activeFlowStage, 5);
 
-    env.location.hash = "#/vocabulary/flows";
-    await act(() => fakes.window.dispatchEvent(new Event("popstate")));
+    await popTo(env, "#/vocabulary/flows");
     assert.equal(hook.current.vocab.activeFlowId, null);
     assert.equal(hook.current.vocab.activeFlowStage, null);
     assert.equal(hook.current.vocab.activeFlowModifiers.size, 0);
     assert.equal(env.calls.length, callsBeforePopstate);
 
-    env.location.hash = "#/vocabulary/flows/web-application";
-    await act(() => fakes.window.dispatchEvent(new Event("popstate")));
+    await popTo(env, "#/vocabulary/flows/web-application");
     assert.equal(hook.current.vocab.activeFlowId, "web-application");
     assert.equal(hook.current.vocab.activeFlowStage, null);
     assert.deepEqual(hook.current.currentRoute, {

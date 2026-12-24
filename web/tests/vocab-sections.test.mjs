@@ -70,30 +70,17 @@ describe("splitTermGloss", () => {
       lead: "Token rule",
       gloss: "(accepts literal `(` inside backticks)",
     });
-    assert.deepEqual(splitTermGloss("Unbalanced open ((missing close)"), {
-      lead: "Unbalanced open ((missing close)",
-      gloss: "",
-    });
-    assert.deepEqual(splitTermGloss("Unbalanced close ) (gloss)"), {
-      lead: "Unbalanced close ) (gloss)",
-      gloss: "",
-    });
-    assert.deepEqual(splitTermGloss("Unclosed backtick (gloss `foo)"), {
-      lead: "Unclosed backtick (gloss `foo)",
-      gloss: "",
-    });
-    assert.deepEqual(splitTermGloss("clamp(1rem, 2vw, 3rem)"), {
-      lead: "clamp(1rem, 2vw, 3rem)",
-      gloss: "",
-    });
-    assert.deepEqual(splitTermGloss("Empty gloss ()"), {
-      lead: "Empty gloss ()",
-      gloss: "",
-    });
-    assert.deepEqual(splitTermGloss("(Leading parenthetical only)"), {
-      lead: "(Leading parenthetical only)",
-      gloss: "",
-    });
+    const unchanged = [
+      "Unbalanced open ((missing close)",
+      "Unbalanced close ) (gloss)",
+      "Unclosed backtick (gloss `foo)",
+      "clamp(1rem, 2vw, 3rem)",
+      "Empty gloss ()",
+      "(Leading parenthetical only)",
+    ];
+    for (const raw of unchanged) {
+      assert.deepEqual(splitTermGloss(raw), { lead: raw, gloss: "" }, raw);
+    }
   });
 });
 
