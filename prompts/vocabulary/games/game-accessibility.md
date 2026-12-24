@@ -29,6 +29,7 @@
 - Speech-to-text and text-to-speech multiplayer chat bridges
 - Speech accessibility (IGDA GASIG: non-verbal alternatives, optional voice)
 - Tactile haptic translation of critical audio warnings
+- Subtitle region (an area reserved for subtitles that stays put even when the picture shape changes)
 
 ## Motor Accessibility and Input Adaptation
 

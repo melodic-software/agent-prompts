@@ -1,6 +1,6 @@
 # Product
 
-Product discovery, requirements framing, project planning, controlled experimentation, retention strategy, and behavioral progression systems.
+Product discovery, requirements framing, project planning, controlled experimentation, retention strategy, marketing, and behavioral progression systems.
 
 ## Vocabulary Index
 
@@ -16,6 +16,7 @@ Product discovery, requirements framing, project planning, controlled experiment
 
 | Title | File | Scope | Related | When to Load |
 | :--- | :--- | :--- | :--- | :--- |
-| Experimentation | [experimentation.md](experimentation.md) | Web, Backend | `product-discovery`, `retention-mechanics`, `data-visualization`, `ethical-design` | Hypothesis design, A/B testing, product analytics, guardrail metrics, statistical power, and rollout analysis |
-| Retention Mechanics | [retention-mechanics.md](retention-mechanics.md) | Web, Backend | `behavioral-design`, `gamification`, `experimentation`, `ethical-design` | Activation loops, pricing models, packaging fences, lifecycle messaging, notification hygiene, and win-back flows |
+| Experimentation | [experimentation.md](experimentation.md) | Web, Backend | `product-discovery`, `retention-mechanics`, `data-visualization`, `ethical-design`, `marketing` | Hypothesis design, A/B testing, product analytics, guardrail metrics, statistical power, and rollout analysis |
+| Retention Mechanics | [retention-mechanics.md](retention-mechanics.md) | Web, Backend | `behavioral-design`, `gamification`, `experimentation`, `ethical-design`, `marketing` | Activation loops, pricing models, packaging fences, lifecycle messaging, notification hygiene, and win-back flows |
 | Gamification | [gamification.md](gamification.md) | Universal | `behavioral-design`, `retention-mechanics`, `game-design`, `game-economy` | Motivation taxonomies, progression loops, mastery milestones, feedback rewards, streaks, and ethical pacing |
+| Marketing | [marketing.md](marketing.md) | Universal, Media | `trailers`, `copywriting`, `experimentation`, `game-production`, `ethical-design` | Message and plan, key art, store pages and release events, press and creators, honest advertising, kinds of ads, and advertising figures |

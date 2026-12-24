@@ -18,6 +18,8 @@
 - Visual clutter budgeting and priority fading
 - Resolution-independent vector and SDF iconography
 - Sub-pixel UI sharpness and crisp stroke contrast
+- Base resolution / reference resolution (the screen size for which menus are designed; all others are scaled from it)
+- Minimum text height (the smallest allowed letter size in pixels, at a stated resolution)
 
 ## Screen Layout Archetypes
 

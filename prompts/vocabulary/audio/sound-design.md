@@ -11,6 +11,9 @@
 - Worldizing (re-recording dry stems through real speakers and rooms)
 - Impulse-response (IR) capture via sine-sweep deconvolution
 - Acoustic-space fingerprinting and isolated dry impulse libraries
+- Production sound and production effects (everything recorded on set while the camera runs, above all speech; useful non-speech sounds saved from it on their own track)
+- Production sound mixer (leads the recording on set; the re-recording mixer balances the finished sound)
+- Boom microphone vs. lavalier (on a pole just outside the picture vs. tiny and fixed to the clothes)
 
 ## Sound Layering, Texture, and Synthesis
 
@@ -26,6 +29,9 @@
 - Synchresis (a sound and a picture that come at the same moment fuse in the mind, even if the sound is from something else)
 - Point of audition (from whose ears, and from where, we hear a sound: near or far, inside or outside the room)
 - Noise-floor sculpting (pink, white, brown, and filtered air textures)
+- Hard effect vs. background / ambience (one clear sound tied to one event vs. the continuing sound of a place)
+- Riser vs. hit (climbs to build tension vs. a short sudden sound that marks a cut or impact)
+- Sound perspective (loudness and tone fit how far away the source seems; the point of audition says whose ears we share)
 
 ## Manipulation, Spectral Shaping, and Low-End Weight
 
@@ -38,6 +44,7 @@
 - Doppler-pitch whoosh passes and swept filters for high-speed pass-bys
 - Phase-aligned impact stacking preventing low-end sub cancellation
 - Envelope-followed filter modulation coupling timbre to impact velocity
+- Futz (a voice is made to sound as if it comes through a phone, radio, or helmet)
 
 ## Dialogue Editorial and Asset Taxonomy
 
@@ -50,3 +57,13 @@
 - Embedded BWF and iXML metadata (timecode, mic perspective, take notes)
 - Mastered SFX hygiene (zero-crossing trims, tail pads, loop crossfades)
 - Library versioning and stems separation for localization readiness
+- Voice-over (a voice laid over the picture that the characters cannot hear; "V.O." marks it in a script)
+- Added line (a new line recorded afterward, often placed where the speaker's mouth is not seen)
+- Dubbing / postsynchronization (speech is replaced with another language or added after filming; in older use also the final mix)
+- Supervising sound editor (answers for all edited sound before the final mix)
+
+## Sound against Picture
+
+- Off-screen sound vs. acousmatic sound (its source belongs to the scene but is outside the picture vs. any sound heard without seeing its cause)
+- Ironic counterpoint (voice or music says one thing while the picture shows another)
+- Absolute silence (no sound at all, not even room noise; one director reports that sound mixers resist it, because it makes an audience uncomfortable)

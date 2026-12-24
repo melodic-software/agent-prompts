@@ -57,3 +57,4 @@
 - End-of-match MVP spotlights and non-toxic scoreboard design
 - Guild, clan, and asynchronous social-board participation
 - Asynchronous multiplayer interactions (ghost runs, async raids, shared world signs)
+- Replay system (recorded game data from which any moment can be rebuilt; an instant replay is a chosen clip in a broadcast)
