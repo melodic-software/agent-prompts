@@ -32,7 +32,7 @@
 
 .pkg-card {
   background: var(--surface);
-  border: 1px solid var(--border-card);
+  border: var(--hairline) solid var(--border-card);
   border-radius: var(--radius-md);
   padding: 18px;
   display: flex;
@@ -242,7 +242,7 @@
   font-size: 0.74rem;
   text-transform: uppercase;
   letter-spacing: 0.06em;
-  color: var(--ink-faint);
+  color: var(--ink-muted);
 }
 
 .related-item {
@@ -274,9 +274,11 @@
   font-weight: 650;
 }
 
-.related-item-title:hover {
-  color: var(--accent);
-  text-decoration: underline;
+@media (hover: hover) {
+  .related-item-title:hover {
+    color: var(--accent);
+    text-decoration: underline;
+  }
 }
 
 .related-item-meta {
@@ -408,8 +410,10 @@
   font-weight: inherit;
 }
 
-.tray-chip-title:hover {
-  text-decoration: underline;
+@media (hover: hover) {
+  .tray-chip-title:hover {
+    text-decoration: underline;
+  }
 }
 
 .tray-chip-rm {
@@ -429,10 +433,12 @@
   font-weight: 600;
 }
 
-.suggest-chip:hover {
-  background: var(--dom-bg, var(--surface-subtle));
-  color: var(--dom-ink, var(--accent));
-  border-style: solid;
+@media (hover: hover) {
+  .suggest-chip:hover {
+    background: var(--dom-bg, var(--surface-subtle));
+    color: var(--dom-ink, var(--accent));
+    border-style: solid;
+  }
 }
 
 .curator-dialog {

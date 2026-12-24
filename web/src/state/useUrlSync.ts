@@ -151,13 +151,14 @@ export function usePersistAppState(
   state: PersistedState,
   reportStorageResult: (key: StorageErrorKey, result: StorageWriteResult) => void,
 ): void {
-  const latestRef = useRef(state);
-  latestRef.current = state;
-  const serialized = JSON.stringify(state);
+  const savedRef = useRef<Partial<PersistedState>>({});
   useEffect(() => {
-    void serialized;
-    reportStorageResult("state", savePersistedState(latestRef.current));
-  }, [serialized, reportStorageResult]);
+    const saved = savedRef.current;
+    const keys = Object.keys(state) as (keyof PersistedState)[];
+    if (keys.every((key) => state[key] === saved[key])) return;
+    savedRef.current = state;
+    reportStorageResult("state", savePersistedState(state));
+  });
 }
 
 export interface DeriveVocabRouteInput {
