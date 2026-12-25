@@ -5,14 +5,16 @@
 - Paper prototype and tabletop rules validation
 - Toy / feel prototype (core 30-second verb sandbox)
 - Prototype quarantine (strictly isolating throwaway exploration code from production architecture to prevent technical debt)
+- Prototype, two meanings (an early trial that shows whether the game should be made at all, with code that may be thrown away, vs., in one European funding program, any first playable, vertical slice, alpha, or demo)
 - Greybox / blockout playability milestone
 - First-playable (end-to-end core loop proof; some mean one area in which all parts work together but are not yet polished, others the first levels good enough to sell)
 - Pre-production greenlight gate (formal proof of fun, art target, technical feasibility, and scope before scaling full production)
 - Vertical slice (ship-quality representative cross-section)
 - Vertical-slice end-to-end pipeline proof (validating asset authoring, build automation, and runtime budgets through every department)
 - Horizontal slice (full-breadth structural skeleton)
-- Feature-complete / content-complete Alpha milestone
+- Feature-complete / content-complete Alpha milestone (for some studios every feature is in and the end can be reached; one European funding program calls an early, incomplete, and probably unstable version alpha; write down which one is meant)
 - Polish, optimization, and bug-bar Beta milestone
+- Closing gate (one studio's name for a last phase before release that allows repairs and polish but no new content or features)
 - Release candidate (RC) and Gold Master (GM) submission
 - Cross-discipline runtime budgets (frame time, VRAM, RAM, disk, audio)
 - Scope triage, cut-lists, and kill-criteria gates
@@ -65,6 +67,7 @@
 ## Store Release and Credits
 
 - Demo vs. playtest build (a small free part that helps people decide to buy vs. a separate version for testers that collects findings)
+- Soft launch (release in a few regions first, measured against goals set beforehand, to decide whether the game goes worldwide)
 - Store capsule (the cover picture of a game in a store, made in several fixed sizes)
 - Credits policy (written rules for who is named and in which role, covering everyone who worked on the game, contractors included)
 - AI-content disclosure (telling the store which content AI made before release and which it makes while the game runs)
@@ -80,7 +83,7 @@
 - Matchmaker queue liquidity and backfill thresholds
 - Canary rollouts and automated crash-rate rollback triggers
 - Incident postmortems, player compensation, and clear patch notes
-- Live-service seasonal cadence and sustainable content buffers
+- Live-service seasonal cadence vs. major update, with sustainable content buffers (new things at a regular pace, made with systems the game already has, vs. a rarer change that brings new or expanded systems)
 - Telemetry-informed balance tuning and A/B guardrail validation
 - Public test realms (PTR) and experimental opt-in branches
 - Sandboxed modding APIs and deterministic mod-load ordering

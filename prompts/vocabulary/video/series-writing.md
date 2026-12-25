@@ -26,3 +26,5 @@
 
 - Showrunner (the person with creative authority over the whole series, usually its head writer and credited as executive producer)
 - Writers' room vs. development room (the writers of an ordered series plan it together vs. a small group works before anybody has ordered it)
+- Script editor vs. film editor (in British television, guards script and story and carries questions between the writers and all other departments, vs. cuts the picture)
+- Tone meeting (before filming, the writer, director, and showrunner talk through an episode: why the characters act as they do and which feelings the scenes should bring out)

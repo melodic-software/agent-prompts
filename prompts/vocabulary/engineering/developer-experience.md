@@ -42,6 +42,7 @@
 - Graceful deprecation lifecycles
 - Runtime deprecation warnings
 - Deterministic upgrade tooling
+- Feature parity (the new tool can do everything its users need from the old one; until then they go back to the old one)
 - DevEx core dimensions (feedback loops, cognitive load, flow state)
 - SPACE framework
 - Intrinsic vs. extraneous cognitive load

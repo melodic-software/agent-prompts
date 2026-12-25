@@ -49,6 +49,7 @@
 - Lineup sheet (instructions for one shot: frames, speed changes, layers, and their order)
 - Handles (spare frames before and after a shot, so the cut can still move a little)
 - Version (one numbered attempt at a shot; every change gets a new number)
+- Version zero / v000 (the plate sent through the effects house's pipeline and back with no effects added, to prove that its color survives before the work starts)
 - Slate (an information frame before a shot: name, version, date, notes; not the clapperboard)
 - Temp comp / slap comp (a rough combination, used until the real one is ready)
-- CBB vs. final (could be better: accepted for now, to be improved if time allows, vs. approved as finished)
+- CBB / could be better (a kind of final, not its opposite: a shot with small flaws is approved because delivery is near, to be improved later if time and budget permit)

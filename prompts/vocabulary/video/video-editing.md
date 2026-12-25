@@ -60,6 +60,7 @@
 - Timeline interchange formats (EDL, AAF, XML, OpenTimelineIO / OTIO)
 - Reference-movie visual diffing, timecode burn-ins, and turnover specs
 - Locked reel conform checks against VFX pull lists and sound turnovers
+- Change list (every change to picture and sound since the last turnover, so that the sound team can rebuild its timeline)
 
 ## Titles and Words on Screen
 
