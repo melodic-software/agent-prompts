@@ -36,6 +36,7 @@
 - Material layering / height-blend masks
 - Virtual texturing
 - Scanned / photogrammetry materials
+- Delighting (shadows and highlights are removed from a photographed color texture, so that only the lamps of the scene make them; dark stains and shadows are hard to tell apart)
 
 ## Weathering, Water, and Organic Surfaces
 

@@ -73,7 +73,6 @@
 - Automated asset validation gates (polycount, UV bounds, naming, scale)
 - Publishing an asset (handing on the checked result of a task for the next step, kept apart from the working file; not the same as publishing a game)
 - Revision vs. variant (a changed version that still serves the same use vs. one made for another situation, such as the damaged form of an object; not everybody separates the words this way)
-- Lookdev neutral-HDRI turntable calibration and color-checker validation
 - Non-destructive source-to-runtime export pipelines
 - Authoring format vs. delivery format (keeps the data needed for further editing vs. leaves it out, so that the file is small and quick to load)
 - KTX2-class supercompressed universal GPU texture packaging

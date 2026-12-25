@@ -81,6 +81,8 @@
 ## Look Development and Graphics QA
 
 - Look development / reference matching / A/B captures / blind review
+- Neutral turntable (the model turns in calibrated, neutral light beside a color chart, a gray ball, and a chrome ball, so that a fault of the light is not taken for a fault of the model)
+- Two versions in one light vs. one version in several lights (shows whether the model got better vs. whether it holds up when the light changes)
 - Clay render (the model in one plain material without its textures, so that only the shape is judged)
 - Light rig rotation (all lamps turn around the model together, to see how it holds up from every side)
 - Visual regression testing / bisecting regressions

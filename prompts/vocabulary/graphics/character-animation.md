@@ -32,6 +32,7 @@
 - Corrective blend shapes
 - Facial rigging (FACS: a system that describes every visible face movement as action units, the smallest movements, made by one or a few muscles)
 - Visemes and automated lip-sync
+- Coarticulation (neighboring speech sounds change each other's mouth shape, so fixed shapes in a row look wrong)
 - Animation retargeting
 - Motion-capture cleanup and skeletal retargeting
 - Curve quantization
