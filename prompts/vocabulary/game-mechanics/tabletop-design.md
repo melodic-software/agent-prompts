@@ -53,3 +53,8 @@
 - Mixed-success resolution bands (critical, clean hit, success-at-a-cost, and complication-on-miss) sustaining forward momentum
 - Fail-forward scene resolution preventing dead-end failed checks that stall narrative flow without changing stakes
 - Collaborative safety tools, lines-and-veils boundaries, and session-zero tone contracts
+
+## Development and Print Runs
+
+- Developer in tabletop games (helps the designer and the publisher finish a game: refines the design, runs playtests, keeps the rules current; duties vary, and in video games the word means whoever makes the game)
+- Reprint vs. new edition (the same game printed again, at most with typing errors fixed, vs. a clearly revised one with new art, layout, or mechanisms)

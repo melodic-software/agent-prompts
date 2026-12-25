@@ -5,6 +5,7 @@
 - Macro design (a few pages or one table that outline the whole game before full production; the details come later)
 - Concentric development (build the core well first, then add ring after ring, so that there is something to show whenever time runs out)
 - Go, kill, hold, recycle (the four answers a review gate can give: go on, stop for good, wait, or do the last stage again)
+- Levels of done (one author's scale for how far a feature should go for now: it can be judged, it is joined to the rest, it could ship, it is polished; work may stop at any of them)
 - Feature creep (extras that nobody planned keep coming in)
 - Frozen show (theater: from a set day before the opening, nothing in script, music, or stage is changed anymore; software calls it a freeze)
 

@@ -5,6 +5,7 @@
 - Playtest, three meanings (the team plays its own build, testers hunt for faults, or people from outside play so that the makers learn about the design; say which one is meant)
 - Focus group (several people talk about a game or an idea; good for wishes, poor for finding out whether they can use it)
 - Multi-seat playtest (ten or more people play in one room at the same time, and surveys replace watching each of them)
+- External playtest, two meanings (people from outside the company play, or, at one card game maker, mostly colleagues who are not on the team)
 - Pilot session (a rehearsal that tests the test itself)
 - Theater preview (a public performance before the official opening, while the show is still being changed)
 

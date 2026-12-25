@@ -23,7 +23,7 @@ Genre-specific gameplay mechanics spanning action, strategy, simulation, and atm
 | Strategy Mechanics | [strategy-mechanics.md](strategy-mechanics.md) | Realtime | `tabletop-design`, `game-economy`, `game-ai`, `tactics-mechanics` | RTS macro/micro, upkeep, tech trees, 4X diplomacy/victory, tower-defense mazing, and auto-battler econ/traits |
 | Tactics Mechanics | [tactics-mechanics.md](tactics-mechanics.md) | Realtime, 2D, 3D | `game-ai`, `tilemaps`, `game-ui`, `strategy-mechanics` | Square/hex/gridless topologies, AP/IGOUGO/WEGO turns, ZOC, cover, flanking, overwatch, suppression, and morale |
 | Card Mechanics | [card-mechanics.md](card-mechanics.md) | Realtime, 2D | `tabletop-design`, `game-design`, `game-economy`, `roguelike-mechanics` | Draw/discard/exhaust zones, thinning, tutoring, curves, tempo, keywords, stacks, formats, and enemy intent |
-| Tabletop Design | [tabletop-design.md](tabletop-design.md) | Universal | `card-mechanics`, `strategy-mechanics`, `game-design`, `game-economy` | Worker placement, action drafting, auction/area-control mechanisms, dice/luck mitigation, table pacing, and TTRPG systems |
+| Tabletop Design | [tabletop-design.md](tabletop-design.md) | Universal | `card-mechanics`, `strategy-mechanics`, `game-design`, `game-economy` | Worker placement, action drafting, auction/area-control mechanisms, dice/luck mitigation, table pacing, TTRPG systems, and development and reprints |
 
 ### Simulation
 

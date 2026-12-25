@@ -4,6 +4,7 @@
 
 - Clearance / rights clearance (finding everything in the work that somebody else owns, and getting permission or changing the work; buying an object gives no right to show it)
 - Clearance report (a list of the rights found in a script or cut, with risk and next step; not a permission)
+- Negative check / neg check (going through a script for legal risks, such as a character who could be mistaken for a real person; nothing to do with film negative)
 - Underlying rights (the rights to a novel or play that must be acquired before a film can be based on it)
 - Chain of title (the documents which prove that the producer owns every right needed to make and sell the film)
 - Option agreement (for a limited time, one producer alone may choose to take the agreed rights)
