@@ -77,6 +77,7 @@ For system prompts or custom instructions, paste [ROOT.md](ROOT.md) as-is withou
 - [workflows/requirements-interview.md](workflows/requirements-interview.md) — Structured multi-round Class B requirements interview and read-only Alignment Contract before coding.
 - [workflows/debug-and-recover.md](workflows/debug-and-recover.md) — Loop recovery, idempotent retries, deterministic reproduction, root-cause isolation, minimal fix, and flake verification.
 - [workflows/review-and-audit.md](workflows/review-and-audit.md) — Adversarial defect-only review, trust-boundary checks, rework re-audit, and closed-set acyclic sweeps.
+- [workflows/cloud-orchestrate.md](workflows/cloud-orchestrate.md) — Harness-agnostic local/cloud decision boundary, event-driven `cloud-delegate` dispatch and await loop, and artifact synthesis.
 - [workflows/mine-and-curate-prompts.md](workflows/mine-and-curate-prompts.md) — Mining session transcripts into durable, contradiction-free prompt updates.
 
 ## Maintenance

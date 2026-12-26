@@ -70,4 +70,5 @@
 | Locking a Class B Alignment Contract via requirements interview or plan | [workflows/requirements-interview.md](workflows/requirements-interview.md) | Interview rounds and Alignment Contract |
 | A failure that survived a first fix, a flaky test, or a stalled retry loop | [workflows/debug-and-recover.md](workflows/debug-and-recover.md) | Reproduction, isolation, flake checks |
 | Reviewing a diff or pull request adversarially or running a closed-set audit | [workflows/review-and-audit.md](workflows/review-and-audit.md) | Defect-only review steps |
+| Orchestrating local and cloud work | [workflows/cloud-orchestrate.md](workflows/cloud-orchestrate.md) | Cloud dispatch & await |
 | Mining past session transcripts to update these prompts | [workflows/mine-and-curate-prompts.md](workflows/mine-and-curate-prompts.md) | Extraction and placement steps |
