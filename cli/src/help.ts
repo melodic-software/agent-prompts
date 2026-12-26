@@ -1,0 +1,120 @@
+import { CONTEXT_LOADING_MODES, DELIVERY_MODES } from "../../web/src/domain/effectiveSettings.ts";
+import { LIFECYCLE_STAGE_SPECS } from "../../web/src/domain/lifecycleStages.ts";
+import {
+  CLI_NAME,
+  type CommandName,
+  DEFAULT_LIST_KIND,
+  DEFAULT_REF_PIN,
+  DEFAULT_VOCAB_FORMAT,
+  FLAGS,
+  LIST_KINDS,
+  OUTPUT_MODES,
+  REF_PINS,
+  VOCAB_FORMATS,
+} from "./constants.ts";
+
+const LIFECYCLE_STAGES_TEXT = LIFECYCLE_STAGE_SPECS.map((spec) => spec.id).join("|");
+
+function buildGlobalHelp(): string {
+  return [
+    `Usage: ${CLI_NAME} <command> [options]`,
+    "",
+    "Commands:",
+    `  list [kind]         List catalog entries (${LIST_KINDS.join("|")}; default: ${DEFAULT_LIST_KIND})`,
+    "  compose [slug]      Assemble a prompt using the canonical composition engine",
+    "  card <slug...>      Compose one or more canonical lifecycle cards in stage order",
+    "  vocab <slug...>     Render one or more vocabulary slices",
+    "  help [command]      Show global or command-specific help",
+    "",
+    "Global Options:",
+    `  ${FLAGS.REPO} <path>       Path to an agent-prompts repository checkout`,
+    `  ${FLAGS.JSON}              Emit structured JSON output`,
+    `  ${FLAGS.HELP_SHORT}, ${FLAGS.HELP}          Show help`,
+    "",
+    `Run "${CLI_NAME} help <command>" for command-specific options.`,
+  ].join("\n");
+}
+
+function buildListHelp(): string {
+  return [
+    `Usage: ${CLI_NAME} list [kind] [options]`,
+    "",
+    `Kinds: ${LIST_KINDS.join(", ")} (default: ${DEFAULT_LIST_KIND})`,
+    "",
+    "Options:",
+    `  ${FLAGS.JSON}              Emit structured JSON output`,
+    `  ${FLAGS.REPO} <path>       Path to an agent-prompts repository checkout`,
+    `  ${FLAGS.HELP_SHORT}, ${FLAGS.HELP}          Show this help`,
+  ].join("\n");
+}
+
+function buildComposeHelp(): string {
+  return [
+    `Usage: ${CLI_NAME} compose [slug] [options]`,
+    "",
+    'Omit [slug] (or pass "general") to compose the standing universal session.',
+    "",
+    "Options:",
+    `  ${FLAGS.MODE} <mode>           Output mode (${OUTPUT_MODES.join("|")})`,
+    `  ${FLAGS.ADAPTER} <slug>        Harness adapter slug (or "auto")`,
+    `  ${FLAGS.DELIVERY} <mode>       Delivery mode (${DELIVERY_MODES.join("|")})`,
+    `  ${FLAGS.CONTEXT} <mode>        Context loading (${CONTEXT_LOADING_MODES.join("|")})`,
+    `  ${FLAGS.STAGE} <stage>         Lifecycle stage (${LIFECYCLE_STAGES_TEXT})`,
+    `  ${FLAGS.VOCAB} <slug1,slug2>   Attach vocabulary slice(s) (repeatable)`,
+    `  ${FLAGS.CODING_STYLE}          Include coding style reference override`,
+    `  ${FLAGS.VOICE_STE}             Include simplified technical English voice override`,
+    `  ${FLAGS.NO_WRAPPER}            Disable operating rules wrapper`,
+    `  ${FLAGS.PROFILE_URL} <url>     Attach profile override URL`,
+    `  ${FLAGS.TASK} <text>           Task brief text for general or workflow prompts`,
+    `  ${FLAGS.SCOPE} <text>          Default scope override`,
+    `  ${FLAGS.REF} <pin>             Raw URL ref pin (${REF_PINS.join("|")}; default: ${DEFAULT_REF_PIN})`,
+    `  ${FLAGS.PARAM} <KEY=VALUE>     Override a task parameter (repeatable)`,
+    `  ${FLAGS.JSON}                  Emit structured JSON output`,
+    `  ${FLAGS.REPO} <path>           Path to an agent-prompts repository checkout`,
+    `  ${FLAGS.HELP_SHORT}, ${FLAGS.HELP}              Show this help`,
+  ].join("\n");
+}
+
+function buildCardHelp(): string {
+  return [
+    `Usage: ${CLI_NAME} card <slug...> [options]`,
+    "",
+    "Compose one or more prompt cards in canonical lifecycle stage order.",
+    "",
+    "Options:",
+    `  ${FLAGS.JSON}              Emit structured JSON output`,
+    `  ${FLAGS.REPO} <path>       Path to an agent-prompts repository checkout`,
+    `  ${FLAGS.HELP_SHORT}, ${FLAGS.HELP}          Show this help`,
+  ].join("\n");
+}
+
+function buildVocabHelp(): string {
+  return [
+    `Usage: ${CLI_NAME} vocab <slug...> [options]`,
+    "",
+    "Render one or more vocabulary slices as terms, a diagnostic prompt, or raw URLs.",
+    "",
+    "Options:",
+    `  ${FLAGS.FORMAT} <mode>     Output format (${VOCAB_FORMATS.join("|")}; default: ${DEFAULT_VOCAB_FORMAT})`,
+    `  ${FLAGS.REF} <pin>         Raw URL ref pin for urls format (${REF_PINS.join("|")}; default: ${DEFAULT_REF_PIN})`,
+    `  ${FLAGS.JSON}              Emit structured JSON output`,
+    `  ${FLAGS.REPO} <path>       Path to an agent-prompts repository checkout`,
+    `  ${FLAGS.HELP_SHORT}, ${FLAGS.HELP}          Show this help`,
+  ].join("\n");
+}
+
+export function buildHelpText(topic: CommandName | null): string {
+  if (topic === null) return buildGlobalHelp();
+  switch (topic) {
+    case "help":
+      return buildGlobalHelp();
+    case "list":
+      return buildListHelp();
+    case "compose":
+      return buildComposeHelp();
+    case "card":
+      return buildCardHelp();
+    case "vocab":
+      return buildVocabHelp();
+  }
+}

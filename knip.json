@@ -4,6 +4,10 @@
     "web": {
       "entry": ["tests/*.test.mjs"],
       "project": ["src/**/*.{ts,tsx}", "scripts/**/*.mjs", "tests/**/*.mjs"]
+    },
+    "cli": {
+      "entry": ["tests/*.test.mjs"],
+      "project": ["bin/**/*.mjs", "src/**/*.ts", "tests/**/*.mjs"]
     }
   }
 }

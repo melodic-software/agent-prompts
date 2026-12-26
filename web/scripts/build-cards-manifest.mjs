@@ -49,7 +49,7 @@ export function buildCards({ repoDir, listSortedMarkdown, readDocFile }) {
   if (!fs.existsSync(readmePath)) throw new Error("Missing prompts/cards/README.md");
   const entries = [];
   let rowIndex = 0;
-  for (const rawLine of fs.readFileSync(readmePath, "utf8").split(/\r?\n/)) {
+  for (const rawLine of readDocFile("prompts/cards/README.md").content.split(/\r?\n/)) {
     const parsed = parseCardRow(rawLine.trim(), rowIndex);
     if (parsed) {
       entries.push(parsed);
