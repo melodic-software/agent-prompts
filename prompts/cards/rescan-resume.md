@@ -1,5 +1,5 @@
-We are resuming after a gap or account switch:
+Resuming after a gap or account switch:
 
-- Rescan live git state, open PRs, and peer activity first (mindful of API rate limits) so nothing runs on stale assumptions.
+- Rescan live git state, open PRs, issues, and peer transcripts across hosts first (mindful of API rate limits) to prevent stale drift.
 - Preserve verified progress and settled decisions without restarting completed work.
-- Resume directly where work left off, restarting any incomplete or quota-interrupted runs.
+- Resume directly where work stopped, restarting any incomplete or quota-interrupted runs.

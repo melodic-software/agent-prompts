@@ -1,5 +1,5 @@
-Solve root causes cleanly with zero legacy residue:
+Solve root causes with zero legacy residue:
 
-- Fix underlying architectural bottlenecks instead of adding workarounds, band-aids, or artificial throttling.
-- Subtract dead weight and legacy assumptions first, then migrate callers as a complete cutover across every referencing file and repository.
-- Delete legacy paths, dead code, tombstones, and temporary artifacts once cut over.
+- Fix structural root causes; reject band-aids, workarounds, and artificial throttling.
+- Subtract dead weight and legacy assumptions first, then execute a clean cutover across every caller and repository.
+- Delete legacy paths, dead code, tombstones, unjustified suppressions, and temporary artifacts once cut over.

@@ -1,5 +1,5 @@
-Prepare a clean stopping point so I can pause or rotate accounts:
+Reach a clean stopping point for pause or account rotation:
 
-- Finish the current safe step and save all state cleanly.
-- Leave a concise handoff noting active branch/worktree, verified progress, remaining work, and the exact next action.
+- Finish the current safe step and persist all state cleanly.
+- Leave a concise handoff: active branch/worktree, verified progress, remaining scope, and exact next action.
 - Stop cleanly and wait for my resume signal.

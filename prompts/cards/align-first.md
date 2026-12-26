@@ -1,5 +1,5 @@
-Stay read-only until we lock alignment:
+Stay read-only through alignment:
 
-- Start from the underlying problem and user flow; confirm whether building this is justified and rank the highest-impact work first.
-- Surface every ambiguity, hidden assumption, gap, and decision upfront via structured questions.
-- Lock intent, vision, goals, boundaries, and observable completion criteria before making edits.
+- Validate the root problem and user flow; rank highest-impact work first.
+- Surface every ambiguity, hidden assumption, gap, and decision via structured questions; never assume.
+- Lock intent, vision, goals, boundaries, and Definition of Done before editing.

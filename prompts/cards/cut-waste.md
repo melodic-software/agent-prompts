@@ -1,5 +1,5 @@
-Hunt and remove friction while you work (Boy Scout rule):
+Hunt and remove friction while working (Boy Scout rule):
 
-- Identify and eliminate waste, redundancies, slow steps, unnecessary turns, token burn, and CI bottlenecks.
-- Spot and fix inconsistencies or non-uniformity across files, configs, labels, and casing.
-- Surface process or workflow improvements that increase speed without reducing accuracy or safety.
+- Cut waste, redundancies, duration, token burn, rate-limit pressure, repetition, failures, turns, and churn.
+- Fix non-uniformity across files, configs, labels, naming, and casing.
+- Surface workflow optimizations that increase speed without weakening accuracy or safety.

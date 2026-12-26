@@ -9,7 +9,7 @@ readonly SCRIPT_DIR
 source "$(dirname -- "$(readlink -f -- "${BASH_SOURCE[0]}")")/lib/check-common.sh"
 
 readonly ROOT_MAX_LINES=150 ROOT_TARGET_LINES=120 SPOKE_MAX_LINES=500 TOC_REQUIRED_LINES=100 ADAPTER_TARGET_LINES=100 TOC_SCAN_LINES=40 TOC_MIN_LINKS=3
-readonly ROOT_MAX_BYTES=8000 SPOKE_MAX_BYTES=12000 CARD_MAX_WORDS=95
+readonly ROOT_MAX_BYTES=8000 SPOKE_MAX_BYTES=12000 STANDALONE_MAX_BYTES=4000 CARD_MAX_WORDS=95
 
 readonly DEFAULT_PROMPTS_DIR="prompts" ROOT_FILENAME="ROOT.md" CATALOG_FILENAME="README.md" VOCAB_DIRNAME="vocabulary" CARDS_DIRNAME="cards" GUIDES_DIRNAME="guides"
 readonly ADAPTERS_DIRNAME="adapters" ADAPTER_TEMPLATE_FILENAME="_template.md" STARTERS_DIRNAME="starters" SELF_CONTAINED_FILENAME="self-contained.md" STANDALONE_UNIVERSAL_FILENAME="standalone-universal.md"
@@ -63,7 +63,7 @@ Checks operating prompts (${DEFAULT_PROMPTS_DIR}/) and optional sibling ${ADAPTE
   3. Adapters use registered slugs, chains = 0, catalog entry in ${ADAPTERS_DIRNAME}/${CATALOG_FILENAME}, and ${ADAPTER_LOAD_TOKEN} in ${ROOT_FILENAME}.
   4. Starters are cataloged in ${STARTERS_DIRNAME}/${CATALOG_FILENAME}, sync ${SELF_CONTAINED_FILENAME}, and keep ${STANDALONE_UNIVERSAL_FILENAME} leak-free with every ${ROOT_FILENAME} Ask First stop.
   5. Task slices follow allowed files, catalog/Category/Slot sets, README<->${TASK_PROMPT_FILENAME} param parity, the merge gate on end-to-end defaults, and ${TASK_HARNESSES_DIRNAME}/ isolation; ${GUIDES_DIRNAME}/ catalog stays linked and exempt from agent prose checks.
-  6. ${ROOT_FILENAME} <= ${ROOT_MAX_LINES} lines (notice > ${ROOT_TARGET_LINES}); files <= ${SPOKE_MAX_LINES} lines (notice > ${ADAPTER_TARGET_LINES}); TOC required > ${TOC_REQUIRED_LINES} lines; ${ROOT_FILENAME} <= ${ROOT_MAX_BYTES} bytes and each reference or workflow <= ${SPOKE_MAX_BYTES} bytes.
+  6. ${ROOT_FILENAME} <= ${ROOT_MAX_LINES} lines (notice > ${ROOT_TARGET_LINES}); files <= ${SPOKE_MAX_LINES} lines (notice > ${ADAPTER_TARGET_LINES}); TOC required > ${TOC_REQUIRED_LINES} lines; ${ROOT_FILENAME} <= ${ROOT_MAX_BYTES} bytes, ${STANDALONE_UNIVERSAL_FILENAME} <= ${STANDALONE_MAX_BYTES} bytes, and each reference or workflow <= ${SPOKE_MAX_BYTES} bytes.
   7. Zero all-caps shouting markers (IMPORTANT, MUST, NEVER, CRITICAL, ALWAYS, REQUIRED, MANDATORY, STRICTLY, ESSENTIAL) outside ${TASK_VERBATIM_FILENAME}.
   8. Core zero vendor/model/host-path leaks; overlays single-vendor; all files pass host-path and --deny-file screens.
 
@@ -807,7 +807,7 @@ check_length_and_toc() {
 }
 
 validate_byte_caps() {
-  local f rel cap bytes
+  local f rel cap bytes standalone_file
   for f in "${PROMPTS_MD[@]}"; do
     rel="${f#"$PROMPTS_DIR"/}"
     case "$rel" in
@@ -819,6 +819,11 @@ validate_byte_caps() {
     bytes="$(wc -c <"$f")"
     if ((bytes > cap)); then fail "$f exceeds ${cap}-byte cap ($bytes bytes)"; fi
   done
+  if [[ -n "$STARTERS_DIR" && -f "$STARTERS_DIR/$STANDALONE_UNIVERSAL_FILENAME" ]]; then
+    standalone_file="$STARTERS_DIR/$STANDALONE_UNIVERSAL_FILENAME"
+    bytes="$(wc -c <"$standalone_file")"
+    if ((bytes > STANDALONE_MAX_BYTES)); then fail "$standalone_file exceeds ${STANDALONE_MAX_BYTES}-byte cap ($bytes bytes)"; fi
+  fi
 }
 
 validate_line_caps_and_toc() {

@@ -1,5 +1,5 @@
-Provide an honest, unbiased assessment:
+Challenge the status quo with evidence:
 
-- Actively challenge existing code, ADRs, conventions, peer-agent conclusions, and my own assumptions when evidence shows a better path.
-- Require legacy components, abstractions, or approval gates to justify their existence with concrete value.
-- Push back directly whenever data contradicts a premise instead of complying by default.
+- Never follow existing code, naming, structure, ADRs, conventions, or anti-patterns just because they exist.
+- Actively propose better naming, structure, or designs; show what is better and why, backed by research and data.
+- Require legacy components, abstractions, and gates to justify their existence; push back directly when evidence contradicts a premise.
