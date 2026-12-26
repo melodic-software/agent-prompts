@@ -35,16 +35,20 @@ function writeLine(writer: (chunk: string) => void, content: string): void {
   writer(content.endsWith("\n") ? content : `${content}\n`);
 }
 
-function executeCatalogCommand(manifest: Manifest, parsed: CatalogCommand): string {
+function executeCatalogCommand(
+  manifest: Manifest,
+  parsed: CatalogCommand,
+  warn: (message: string) => void,
+): string {
   switch (parsed.command) {
     case "list":
       return executeListCommand(manifest, parsed);
     case "compose":
-      return executeComposeCommand(manifest, parsed);
+      return executeComposeCommand(manifest, parsed, warn);
     case "card":
       return executeCardCommand(manifest, parsed);
     case "vocab":
-      return executeVocabCommand(manifest, parsed);
+      return executeVocabCommand(manifest, parsed, warn);
   }
 }
 
@@ -60,7 +64,10 @@ export function main(
     }
 
     const manifest = runtime.loadCatalog(parsed.repoPath, runtime.cwd);
-    const output = executeCatalogCommand(manifest, parsed);
+    const warn = (message: string) => {
+      writeLine(runtime.writeStderr, `${CLI_NAME}: ${message}`);
+    };
+    const output = executeCatalogCommand(manifest, parsed, warn);
     writeLine(runtime.writeStdout, output);
     return EXIT_OK;
   } catch (error) {

@@ -8,6 +8,7 @@ import {
 } from "../../web/src/domain/sources.ts";
 import type {
   Manifest,
+  ParamSpec,
   ParamValuesMap,
   Profile,
   PromptItem,
@@ -24,8 +25,10 @@ import {
 import type { CardCommand, ComposeCommand, ListCommand, VocabCommand } from "./args.ts";
 import {
   AUTO_ADAPTER,
+  FALLBACK_REPO_SLUG,
   FLAGS,
   GENERAL_ALIAS,
+  HARNESS_OVERLAY_PARAM,
   TASK_BRIEF_PARAM,
   WORKFLOW_SLUG_PREFIX,
 } from "./constants.ts";
@@ -121,24 +124,49 @@ export function executeListCommand(manifest: Manifest, cmd: ListCommand): string
   }
 }
 
+function isClosedOptionParam(spec: ParamSpec): boolean {
+  return (spec.kind === "segmented" || spec.kind === "select") && spec.options.length > 0;
+}
+
+function validateParamEntry(
+  item: PromptItem,
+  paramByName: ReadonlyMap<string, ParamSpec>,
+  key: string,
+  value: string,
+): void {
+  const spec = paramByName.get(key);
+  if (key === HARNESS_OVERLAY_PARAM || spec?.kind === "harness") {
+    throw runtimeError(
+      `Parameter ${HARNESS_OVERLAY_PARAM} cannot be set via ${FLAGS.PARAM}; use ${FLAGS.ADAPTER} <slug> instead.`,
+    );
+  }
+  if (!spec) {
+    const validList = item.params
+      .filter((param) => param.kind !== "harness")
+      .map((param) => param.name);
+    const suffix =
+      validList.length > 0
+        ? `Valid parameters: ${validList.join(", ")}.`
+        : "This prompt does not accept any parameters.";
+    throw runtimeError(`Unknown parameter "${key}" for "${item.slug}". ${suffix}`);
+  }
+  if (isClosedOptionParam(spec) && !spec.options.includes(value)) {
+    throw runtimeError(
+      `Invalid value "${value}" for parameter ${key}. Expected one of: ${spec.options.join(", ")}.`,
+    );
+  }
+}
+
 function validateAndBuildParams(
   item: PromptItem,
   params: Readonly<Record<string, string>>,
   task: string | null,
 ): ParamValuesMap {
-  const validParamNames = new Set(item.params.map((param) => param.name));
-  const unknownKeys = Object.keys(params).filter((key) => !validParamNames.has(key));
-  if (unknownKeys.length > 0) {
-    const validList = item.params.map((param) => param.name);
-    const suffix =
-      validList.length > 0
-        ? `Valid parameters: ${validList.join(", ")}.`
-        : "This prompt does not accept any parameters.";
-    throw runtimeError(
-      `Unknown parameter(s) for "${item.slug}": ${unknownKeys.join(", ")}. ${suffix}`,
-    );
+  const paramByName = new Map(item.params.map((param) => [param.name, param]));
+  for (const [key, value] of Object.entries(params)) {
+    validateParamEntry(item, paramByName, key, value);
   }
-  if (task !== null && !validParamNames.has(TASK_BRIEF_PARAM)) {
+  if (task !== null && !paramByName.has(TASK_BRIEF_PARAM)) {
     throw runtimeError(
       `Option ${FLAGS.TASK} applies only to general and workflow prompts (prompt "${item.slug}" does not accept ${TASK_BRIEF_PARAM}).`,
     );
@@ -150,7 +178,22 @@ function validateAndBuildParams(
   return Object.keys(mergedParams).length > 0 ? { [item.slug]: mergedParams } : {};
 }
 
-export function executeComposeCommand(manifest: Manifest, cmd: ComposeCommand): string {
+function warnIfPlaceholderRepo(
+  manifest: Manifest,
+  warn: (message: string) => void,
+  offlineSuggestion: string,
+): void {
+  if (manifest.repo !== FALLBACK_REPO_SLUG) return;
+  warn(
+    `warning: repository slug fell back to "${FALLBACK_REPO_SLUG}" (no GitHub origin remote detected); generated raw URLs will not resolve. Configure a GitHub "origin" remote or use ${offlineSuggestion}.`,
+  );
+}
+
+export function executeComposeCommand(
+  manifest: Manifest,
+  cmd: ComposeCommand,
+  warn: (message: string) => void = () => {},
+): string {
   const item = resolvePromptItem(manifest, cmd.slug);
   const harness = validateAdapterSlug(manifest, cmd.adapter);
   const vocabDocs = cmd.vocabs ? resolveStrictVocabDocs(manifest, cmd.vocabs) : null;
@@ -185,6 +228,10 @@ export function executeComposeCommand(manifest: Manifest, cmd: ComposeCommand): 
     ...(vocabDocs ? { vocabDocs } : {}),
   });
 
+  if (assembled.effective.outputMode === "compact") {
+    warnIfPlaceholderRepo(manifest, warn, `${FLAGS.MODE} inline`);
+  }
+
   return formatComposeOutput(item, assembled, cmd.json);
 }
 
@@ -194,7 +241,11 @@ export function executeCardCommand(manifest: Manifest, cmd: CardCommand): string
   return formatCardsOutput(composed, cmd.json);
 }
 
-export function executeVocabCommand(manifest: Manifest, cmd: VocabCommand): string {
+export function executeVocabCommand(
+  manifest: Manifest,
+  cmd: VocabCommand,
+  warn: (message: string) => void = () => {},
+): string {
   const docs = resolveStrictVocabDocs(manifest, cmd.slugs);
   let text: string;
   switch (cmd.format) {
@@ -205,6 +256,7 @@ export function executeVocabCommand(manifest: Manifest, cmd: VocabCommand): stri
       text = buildVocabDiagnosticPrompt(docs);
       break;
     case "urls":
+      warnIfPlaceholderRepo(manifest, warn, `${FLAGS.FORMAT} terms`);
       text = buildVocabCompactUrls(docs, rawBaseUrl(manifest, cmd.refPin));
       break;
   }

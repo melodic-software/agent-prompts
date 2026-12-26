@@ -183,6 +183,20 @@ function applyComposeBooleanFlag(
   return false;
 }
 
+const COMPOSE_VALUE_FLAGS: ReadonlySet<string> = new Set([
+  FLAGS.MODE,
+  FLAGS.ADAPTER,
+  FLAGS.DELIVERY,
+  FLAGS.CONTEXT,
+  FLAGS.STAGE,
+  FLAGS.VOCAB,
+  FLAGS.PROFILE_URL,
+  FLAGS.TASK,
+  FLAGS.SCOPE,
+  FLAGS.REF,
+  FLAGS.PARAM,
+]);
+
 function applyComposeOption(
   state: MutableComposeState,
   cursor: TokenCursor,
@@ -191,10 +205,11 @@ function applyComposeOption(
 ): void {
   if (tryApplySharedOption(state, cursor, flag, inlineValue)) return;
   if (applyComposeBooleanFlag(state, flag, inlineValue)) return;
-  const value = consumeOptionValue(cursor, flag, inlineValue);
-  if (!applyComposeValueOption(state, flag, value)) {
+  if (!COMPOSE_VALUE_FLAGS.has(flag)) {
     throw usageError(`Unknown option "${flag}" for compose.`);
   }
+  const value = consumeOptionValue(cursor, flag, inlineValue);
+  applyComposeValueOption(state, flag, value);
 }
 
 export function parseComposeArgs(

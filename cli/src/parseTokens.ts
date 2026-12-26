@@ -93,6 +93,9 @@ export function consumeOptionValue(
   if (next === undefined || next.startsWith("-")) {
     throw usageError(`Option ${flag} requires a value.`);
   }
+  if (!next) {
+    throw usageError(`Option ${flag} requires a non-empty value.`);
+  }
   cursor.index += 1;
   return next;
 }

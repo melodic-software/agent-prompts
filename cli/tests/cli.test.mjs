@@ -338,6 +338,7 @@ describe("agent-prompts CLI validation and exit codes", () => {
     const cases = [
       ["unknown-cmd"],
       ["--unknown-global"],
+      ["--repo", "", "list"],
       ["help", "nope"],
       ["help", "list", "extra"],
       ["list", "unknown-kind"],
@@ -345,6 +346,7 @@ describe("agent-prompts CLI validation and exit codes", () => {
       ["list", "--bogus"],
       ["list", "--json=true"],
       ["compose", "--mode", "invalid"],
+      ["compose", "--mode", ""],
       ["compose", "--delivery", "invalid"],
       ["compose", "--context", "invalid"],
       ["compose", "--stage", "invalid"],
@@ -371,16 +373,26 @@ describe("agent-prompts CLI validation and exit codes", () => {
         `Missing CLI prefix for ${argv.join(" ")}`,
       );
     }
+
+    for (const argv of [
+      ["compose", "--bogus"],
+      ["compose", "--bogus", "--json"],
+    ]) {
+      const res = runCli(argv);
+      assert.equal(res.code, EXIT_USAGE);
+      assert.match(res.stderr, /Unknown option "--bogus" for compose\./);
+    }
   });
 
   test("returns EXIT_ERROR (1) for unknown catalog slugs, invalid params, invalid --task, and invalid --repo path", () => {
     const taskWithParams = sharedManifest.prompts.find(
       (item) =>
         item.kind === "task" &&
-        item.params.length > 0 &&
+        item.params.some((param) => param.name === "DELIVERY_MODE") &&
+        item.params.some((param) => param.name === "HARNESS_OVERLAY") &&
         !item.params.some((param) => param.name === "TASK_BRIEF"),
     );
-    assert.ok(taskWithParams, "Expected a task prompt without TASK_BRIEF");
+    assert.ok(taskWithParams, "Expected a task prompt with DELIVERY_MODE and HARNESS_OVERLAY");
 
     const domainErrorCases = [
       ["compose", "nonexistent-prompt-slug"],
@@ -398,8 +410,31 @@ describe("agent-prompts CLI validation and exit codes", () => {
 
     const unknownParamRes = runCli(["compose", taskWithParams.slug, "--param", "BOGUS_PARAM=1"]);
     assert.equal(unknownParamRes.code, EXIT_ERROR);
-    assert.match(unknownParamRes.stderr, /Unknown parameter\(s\).*BOGUS_PARAM/);
+    assert.match(unknownParamRes.stderr, /Unknown parameter "BOGUS_PARAM"/);
     assert.match(unknownParamRes.stderr, /Valid parameters:/);
+    assert.doesNotMatch(unknownParamRes.stderr, /HARNESS_OVERLAY/);
+
+    const harnessParamRes = runCli([
+      "compose",
+      taskWithParams.slug,
+      "--param",
+      "HARNESS_OVERLAY=none",
+    ]);
+    assert.equal(harnessParamRes.code, EXIT_ERROR);
+    assert.match(harnessParamRes.stderr, /HARNESS_OVERLAY.*--adapter/);
+
+    const badDeliveryParamRes = runCli([
+      "compose",
+      taskWithParams.slug,
+      "--param",
+      "DELIVERY_MODE=bogus",
+    ]);
+    assert.equal(badDeliveryParamRes.code, EXIT_ERROR);
+    assert.match(badDeliveryParamRes.stderr, /Invalid value "bogus" for parameter DELIVERY_MODE/);
+
+    const badEmptyTaskModeRes = runCli(["compose", "--param", "EMPTY_TASK_MODE=bogus"]);
+    assert.equal(badEmptyTaskModeRes.code, EXIT_ERROR);
+    assert.match(badEmptyTaskModeRes.stderr, /Invalid value "bogus" for parameter EMPTY_TASK_MODE/);
 
     const unsupportedTaskFlagRes = runCli([
       "compose",
@@ -416,6 +451,42 @@ describe("agent-prompts CLI validation and exit codes", () => {
     const badRepo = runBin(["--repo", "/nonexistent/path/to/repo", "list"]);
     assert.equal(badRepo.code, EXIT_ERROR);
     assert.match(badRepo.stderr, /Invalid prompt repository/);
+  });
+
+  test("warns on stderr when emitting raw URLs from a fallback placeholder repo, and stays silent offline", () => {
+    const placeholderManifest = { ...sharedManifest, repo: "owner/agent-prompts" };
+    const vocabSlug = sharedManifest.vocabularies[0]?.slug;
+    const cardSlug = sharedManifest.cards[0]?.slug;
+    assert.ok(vocabSlug && cardSlug);
+
+    const runPlaceholder = (argv) => runCli(argv, { loadCatalog: () => placeholderManifest });
+
+    const compactRes = runPlaceholder(["compose", "--mode", "compact"]);
+    assert.equal(compactRes.code, EXIT_OK);
+    assert.match(compactRes.stderr, /owner\/agent-prompts/);
+    assert.match(compactRes.stderr, /--mode inline/);
+
+    const urlsRes = runPlaceholder(["vocab", vocabSlug, "--format", "urls"]);
+    assert.equal(urlsRes.code, EXIT_OK);
+    assert.match(urlsRes.stderr, /owner\/agent-prompts/);
+    assert.match(urlsRes.stderr, /--format terms/);
+
+    for (const argv of [
+      ["compose", "--mode", "inline"],
+      ["compose", "--mode", "task-only"],
+      ["card", cardSlug],
+      ["list", "adapters"],
+      ["vocab", vocabSlug, "--format", "terms"],
+      ["vocab", vocabSlug, "--format", "diagnostic"],
+    ]) {
+      const offlineRes = runPlaceholder(argv);
+      assert.equal(offlineRes.code, EXIT_OK);
+      assert.equal(
+        offlineRes.stderr,
+        "",
+        `Expected no stderr warning for offline args: ${argv.join(" ")}`,
+      );
+    }
   });
 });
 
