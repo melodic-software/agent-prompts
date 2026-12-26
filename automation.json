@@ -8,7 +8,8 @@
     }
   },
   "workTracking": {
-    "provider": "github-issues"
+    "provider": "github-issues",
+    "statusField": "Work status"
   },
   "checks": {
     "languages": ["markdown", "yaml", "typescript", "javascript", "shell"],
@@ -50,6 +51,7 @@
   },
   "stages": {
     "checks": { "enabled": true },
+    "ad-hoc": { "enabled": true },
     "code-review": {
       "enabled": true,
       "mode": "enforcing",
@@ -119,6 +121,10 @@
         "branch-push",
         "pull-request-write"
       ]
+    },
+    "ad-hoc-agent": {
+      "enabled": true,
+      "allowedEffects": ["read-only", "comment", "label", "branch-push", "pull-request-write"]
     }
   },
   "telemetry": {
