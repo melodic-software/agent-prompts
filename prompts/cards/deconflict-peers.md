@@ -1,5 +1,5 @@
-Coordinate cleanly across concurrent sessions:
+Deconflict active in-flight work before touching shared state:
 
-- Inspect active worktrees, open PRs, recent activity (`< 1h`), and peer session transcripts before touching shared repos; leave actively owned peer work alone unless clearly stalled.
-- Parallelize only genuinely independent slices with disjoint write boundaries.
-- For tangential discoveries outside current scope, stay focused here and emit a self-contained, copy-pasteable prompt naming the exact target repo or session.
+- Inspect peer session transcripts across all hosts, active worktrees, feature branches, open PRs, issues, and recent activity (`< 1h`); leave actively owned peer work untouched unless stalled.
+- Parallelize only independent slices with disjoint write boundaries.
+- For tangential out-of-scope discoveries, stay focused and emit a self-contained copy-paste prompt naming the target repo or session.

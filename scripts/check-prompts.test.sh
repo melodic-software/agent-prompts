@@ -550,6 +550,12 @@ test_byte_caps_catch_long_lines() {
   assert_fail_match "ROOT.md over the byte cap in one line fails" \
     "ROOT.md exceeds 8000-byte cap" \
     --prompts-dir "$dir/prompts"
+
+  dir="$(run_case_dir oversized-standalone)"
+  printf '\n- %s\n' "$long_line" >>"$dir/starters/standalone-universal.md"
+  assert_fail_match "standalone-universal.md over the byte cap fails" \
+    "standalone-universal.md exceeds 4800-byte cap" \
+    --prompts-dir "$dir/prompts"
 }
 
 test_explicit_tasks_dir_flag() {
