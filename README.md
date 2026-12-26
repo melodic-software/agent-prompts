@@ -19,7 +19,23 @@ Browse [starters/README.md](starters/README.md) for clean `.md` starters you can
 
 Pin `main` to a commit SHA or release tag if an index-cached fetcher serves stale default-branch content. For system prompts or custom instructions, paste [prompts/ROOT.md](prompts/ROOT.md) directly without `---` or `## Task`.
 
-### 2. Mount Locally in a Repository
+### 2. Local CLI (`agent-prompts`)
+
+Run the thin Node 24 CLI directly from a checkout (`cli/` workspace, zero runtime dependencies) to list catalog entries, compose prompts with the exact same engine as `web/`, or emit lifecycle cards and vocabularies without regenerating static bundles:
+
+```bash
+npx agent-prompts list [prompts|cards|vocab|adapters|tasks|workflows] [--json]
+npx agent-prompts compose [slug] [--mode compact|inline|task-only] [--adapter <slug>] \
+  [--delivery ask-before-merge|end-to-end|ask-before-commit|read-only] \
+  [--context progressive|exhaustive] [--stage <stage>] [--vocab <slug1,slug2>] \
+  [--coding-style] [--profile-url <url>] [--task "<text>"] [--json]
+npx agent-prompts card <slug...> [--json]
+npx agent-prompts vocab <slug...> [--format terms|diagnostic|urls] [--json]
+```
+
+Pass `--repo <path>` to target any checkout dynamically; edits to files on disk are reflected immediately. Run `npx agent-prompts help [command]` for all flags.
+
+### 3. Mount Locally in a Repository
 
 Copy or submodule `prompts/` into your project and add one pointer line in your repository instruction file directing agents to read `prompts/ROOT.md`. Attach at most one matching file from [adapters/](adapters/README.md) in your harness configuration when you want runtime-specific environment discovery and upstream documentation links. Repository-local rules take precedence over both the harness adapter and library defaults while keeping safety and truthfulness invariants intact.
 
@@ -43,6 +59,7 @@ agent-prompts/
 │   ├── pr-require-checks.yml              # CI pipeline (run-checks, check-prompts, check-web)
 │   └── release-deploy-pages.yml           # Builds web/ and publishes the static Composer to GitHub Pages
 ├── web/                                   # Static Prompt Composer app (Vite + React + strict TS, zero server state)
+├── cli/                                   # Thin Node 24 CLI (`agent-prompts` bin) reusing `web/src/domain/` directly
 ├── starters/                              # Human copy-paste starter prompts (.md, zero meta-headers)
 │   ├── README.md                          # Human index table covering all starters
 │   ├── remote-fetch.md                    # Compact portable remote-fetch starter

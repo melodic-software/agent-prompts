@@ -37,6 +37,7 @@ jobs:
         web:
           .github/standards/tsconfig/**
           web/**
+          cli/**
           prompts/**
           adapters/**
           starters/**
@@ -86,7 +87,9 @@ jobs:
           cache: npm
       - name: Install workspace dependencies
         run: npm ci
-      - name: Run web domain and architecture tests
+      - name: Typecheck workspaces
+        run: npm run typecheck
+      - name: Run web and CLI domain and architecture tests
         run: npm test
       - name: Build production pages bundle
         env:
