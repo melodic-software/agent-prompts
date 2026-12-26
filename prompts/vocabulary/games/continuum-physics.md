@@ -16,7 +16,7 @@
 - Depth-averaged Shallow-Water Equations (SWE) and virtual-pipe flux columns
 - CPU/GPU Gerstner and FFT wave-height query synchronization for buoyancy hulls
 
-## Deformable Cloth Bodies
+## Deformable Solids, Cloth, and Rods
 
 - Structural, shear, and dihedral-bending cloth mesh constraints
 - Compliance-weighted XPBD sub-stepping for stiff inextensible cloth
@@ -26,6 +26,7 @@
 - Tetrahedral Finite Element Method (FEM) volumetric soft bodies
 - Neo-Hookean and corotational elasticity with volume preservation
 - Cosserat torsion-aware rods (strands, cables, foliage stems, hair)
+- Two-way rigid-deformable contact coupling
 
 ## Granular Fracture Dynamics
 
@@ -45,6 +46,9 @@
 - Airfoil angle of attack (AoA) and chord-line flow alignment
 - Lift and drag polar curves (`C_L` / `C_D`) across Reynolds regimes
 - Aerodynamic stall onset, post-stall buffeting, and control-surface authority
+- Leading-edge vortex (LEV) and delayed stall
+- Clap-and-fling and wake capture (unsteady flapping-wing lift)
+- Strouhal number (oscillating-propulsion efficiency regime)
 - Center-of-pressure vs. center-of-mass longitudinal stability margin
 - Ground-effect lift boost and induced-drag reduction near surfaces
 - Magnus spin-induced lateral force on rotating projectiles

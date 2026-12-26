@@ -28,6 +28,7 @@
 - Rack focus, focus pulling, and witness-mark distance staging
 - 180-degree shutter-angle rule (natural blur vs. staccato or smear angles)
 - Overcranking vs. undercranking (filming at a higher frame rate for slow motion vs. a lower one for fast motion)
+- Temporal aliasing / wagon-wheel effect (motion frequency outpacing frame rate)
 - Exposure balancing across dual-native ISO, neutral-density, and T-stop
 - Optical filtration (diffusion, polarizers, graduated filters, IR-cut)
 - Lens breathing, edge falloff, lateral dispersion, and split diopters

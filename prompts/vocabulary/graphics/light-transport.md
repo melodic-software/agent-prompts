@@ -7,17 +7,17 @@
 - Radiometry (radiant flux, irradiance, radiance, luminous intensity)
 - The rendering equation
 - Path tracing (draws a picture by following many random light paths through the scene; the more paths, the less grain)
-- Hardware ray tracing / ray queries
-- Acceleration structures (BVH / BLAS / TLAS)
-- GPU BVH construction and traversal (SAH, LBVH, wide stackless nodes)
 - Monte Carlo integration
 - Importance sampling / Multiple Importance Sampling (MIS)
-- Low-discrepancy sequences (Sobol, Halton, stratified)
+- Low-discrepancy sequences (Sobol, Halton, stratified, Owen scrambling)
 - Next-event estimation (NEE)
 - Russian roulette
+- Resampled importance sampling (RIS)
 - ReSTIR (DI / GI) / stochastic many-light sampling
 - Path guiding (learned directional sampling distributions)
 - Spectral path tracing (wavelength-sampled dispersion and fluorescence)
+- Nested dielectrics (IOR priority stack for overlapping refractive media)
+- Ray differentials (propagated ray footprints for texture filtering)
 - Progressive path-tracing accumulation reset on camera or scene motion
 - Firefly luminance clamping and variance-guided adaptive sampling
 

@@ -29,7 +29,6 @@
 - Swapchain / VSync / VRR / mailbox presentation
 - Shader stages (vertex, tessellation, mesh, fragment, compute, ray)
 - GPU work graphs (device-side producer-consumer node dispatch)
-- Shader Execution Reordering for ray-tracing coherence
 - Subgroup / wave intrinsics
 - Bindless rendering / bindless resources
 - PSO precaching / shader precompilation / pipeline cache
@@ -75,6 +74,7 @@
 - Hard camera-cut temporal-history flush (discontinuity reset across cuts)
 - Spatial-temporal denoising (SVGF / a-trous)
 - Denoiser albedo demodulation/remodulation with normal/depth edge-stopping weights
+- AOV mask-preserving denoising (exempting fine strands or facets from blur)
 - Specular aliasing / mip mapping / anisotropic filtering
 - Temporal stability / flicker / blue noise dithering
 

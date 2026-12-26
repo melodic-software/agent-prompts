@@ -4,7 +4,9 @@
 
 - BRDF / BSDF / BTDF / BSSRDF
 - GGX (Trowbridge-Reitz) microfacet distribution
+- VNDF importance sampling (view-biased microfacet normal sampling)
 - Smith masking-shadowing
+- Geometric specular anti-aliasing (curvature-based NDF roughness widening)
 - Multi-scatter energy compensation
 - Energy conservation and reciprocity
 - Fresnel (Schlick approximation)
@@ -15,6 +17,7 @@
 - Clear coat
 - Sheen / retroreflection
 - Anisotropy
+- Hair and fur BCSDF (curve scattering with longitudinal, azimuthal, and medulla lobes)
 - Subsurface scattering (SSS / random-walk / screen-space: light enters skin, wax, or marble, spreads inside, and comes out nearby, which makes the surface look soft)
 - Translucency / transmission / transmittance (light enters one side of a thin part, such as an ear, and leaves on the other)
 - Thin-film interference / iridescence
@@ -30,6 +33,7 @@
 - Tessellation (the graphics card cuts a coarse shape into many small triangles)
 - Displacement mapping (a height picture moves the surface itself, so bumps are real shape; often used with tessellation)
 - Detail maps
+- Procedural filter-width fading (attenuating micro-relief below pixel footprint)
 - Triplanar mapping
 - Texture bombing / stochastic anti-tiling
 - Decals

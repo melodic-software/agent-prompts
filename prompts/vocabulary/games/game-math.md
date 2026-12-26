@@ -56,6 +56,7 @@
 - 2D discrete Fast Fourier Transform (FFT) and frequency-domain spectral filtering
 - Discrete finite-difference grid operators (gradient, divergence, curl, Laplacian)
 - Floating-point precision loss and catastrophic cancellation
+- Floating origin / camera-relative coordinates (avoiding 32-bit float jitter)
 - Reversed-Z NDC depth precision (floating-point far-plane distribution)
 - Low-discrepancy quasi-random sampling (Halton/Sobol) for even spawn and loot distribution
 - Relative vs. absolute epsilon tolerances for geometry predicates

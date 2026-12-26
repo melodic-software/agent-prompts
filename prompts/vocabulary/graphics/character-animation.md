@@ -65,6 +65,9 @@
 - Terrain adaptation
 - Look-at / aim-offset constraints
 - Procedural animation
+- Empirical kinematic reconstruction (fitting motion from measured tracking data)
+- Phase-integrated cyclic animation (order-independent frequency integration)
+- Gait duty factor and alternating tripod gait (stance-cycle fraction and multi-legged stability)
 - Spring-damper secondary motion
 - Ragdoll
 - Active / powered ragdoll
