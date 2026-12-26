@@ -24,6 +24,7 @@ import {
 import type { CardCommand, ComposeCommand, ListCommand, VocabCommand } from "./args.ts";
 import {
   AUTO_ADAPTER,
+  FLAGS,
   GENERAL_ALIAS,
   TASK_BRIEF_PARAM,
   WORKFLOW_SLUG_PREFIX,
@@ -120,10 +121,40 @@ export function executeListCommand(manifest: Manifest, cmd: ListCommand): string
   }
 }
 
+function validateAndBuildParams(
+  item: PromptItem,
+  params: Readonly<Record<string, string>>,
+  task: string | null,
+): ParamValuesMap {
+  const validParamNames = new Set(item.params.map((param) => param.name));
+  const unknownKeys = Object.keys(params).filter((key) => !validParamNames.has(key));
+  if (unknownKeys.length > 0) {
+    const validList = item.params.map((param) => param.name);
+    const suffix =
+      validList.length > 0
+        ? `Valid parameters: ${validList.join(", ")}.`
+        : "This prompt does not accept any parameters.";
+    throw runtimeError(
+      `Unknown parameter(s) for "${item.slug}": ${unknownKeys.join(", ")}. ${suffix}`,
+    );
+  }
+  if (task !== null && !validParamNames.has(TASK_BRIEF_PARAM)) {
+    throw runtimeError(
+      `Option ${FLAGS.TASK} applies only to general and workflow prompts (prompt "${item.slug}" does not accept ${TASK_BRIEF_PARAM}).`,
+    );
+  }
+  const mergedParams: Record<string, string> = { ...params };
+  if (task !== null) {
+    mergedParams[TASK_BRIEF_PARAM] = task;
+  }
+  return Object.keys(mergedParams).length > 0 ? { [item.slug]: mergedParams } : {};
+}
+
 export function executeComposeCommand(manifest: Manifest, cmd: ComposeCommand): string {
   const item = resolvePromptItem(manifest, cmd.slug);
   const harness = validateAdapterSlug(manifest, cmd.adapter);
   const vocabDocs = cmd.vocabs ? resolveStrictVocabDocs(manifest, cmd.vocabs) : null;
+  const paramValues = validateAndBuildParams(item, cmd.params, cmd.task);
 
   const baseProfile = createDefaultUniversalProfile();
   const profile: Profile = cmd.profileUrl ? { ...baseProfile, url: cmd.profileUrl } : baseProfile;
@@ -143,13 +174,6 @@ export function executeComposeCommand(manifest: Manifest, cmd: ComposeCommand): 
     vocabs: vocabDocs ? vocabDocs.map((doc) => doc.slug) : null,
     refPin: cmd.refPin,
   };
-
-  const mergedParams: Record<string, string> = { ...cmd.params };
-  if (cmd.task !== null) {
-    mergedParams[TASK_BRIEF_PARAM] = cmd.task;
-  }
-  const paramValues: ParamValuesMap =
-    Object.keys(mergedParams).length > 0 ? { [item.slug]: mergedParams } : {};
 
   const assembled = buildAssembledPrompt({
     manifest,

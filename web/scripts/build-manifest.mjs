@@ -22,9 +22,35 @@ const defaultRepoDir = path.resolve(webDir, "..");
 const outDir = path.join(webDir, "src", "generated");
 const outFile = path.join(outDir, "manifest.json");
 
+function assertLexicalContainment(allowedRoot, candidatePath, label) {
+  const resolvedRoot = path.resolve(allowedRoot);
+  const resolvedCandidate = path.resolve(candidatePath);
+  const rel = path.relative(resolvedRoot, resolvedCandidate);
+  if (rel === ".." || rel.startsWith(`..${path.sep}`) || path.isAbsolute(rel)) {
+    throw new Error(`Path escapes ${label}: ${candidatePath}`);
+  }
+  return resolvedCandidate;
+}
+
+function assertContainedPath(allowedRootReal, candidatePath, label) {
+  assertLexicalContainment(allowedRootReal, candidatePath, label);
+  const targetReal = fs.realpathSync(candidatePath);
+  const rel = path.relative(allowedRootReal, targetReal);
+  if (rel === ".." || rel.startsWith(`..${path.sep}`) || path.isAbsolute(rel)) {
+    throw new Error(`Path escapes ${label}: ${candidatePath}`);
+  }
+  return targetReal;
+}
+
 function createRepoContext(targetRepoDir, options = {}) {
   const repoDir = path.resolve(targetRepoDir);
+  const repoRealDir = fs.realpathSync(repoDir);
   const includeGitDates = options.includeGitDates ?? true;
+
+  function resolveSafePath(relPath) {
+    const candidate = path.resolve(repoRealDir, relPath);
+    return assertContainedPath(repoRealDir, candidate, "repository root");
+  }
 
   function runGit(args) {
     try {
@@ -43,29 +69,32 @@ function createRepoContext(targetRepoDir, options = {}) {
   }
 
   function readText(relPath) {
-    return fs.readFileSync(path.join(repoDir, relPath), "utf8");
+    return fs.readFileSync(resolveSafePath(relPath), "utf8");
   }
 
   function readDocFile(relPath) {
-    const abs = path.join(repoDir, relPath);
-    const content = fs.readFileSync(abs, "utf8");
+    const safeAbs = resolveSafePath(relPath);
+    const content = fs.readFileSync(safeAbs, "utf8");
     return {
       content,
       lines: content.split(/\r?\n/),
-      bytes: fs.statSync(abs).size,
+      bytes: fs.statSync(safeAbs).size,
       updatedAt: gitLastDate(relPath),
     };
   }
 
   function listSortedMarkdown(relDir) {
+    const safeDir = resolveSafePath(relDir);
     return fs
-      .readdirSync(path.join(repoDir, relDir))
+      .readdirSync(safeDir)
       .filter((f) => f.endsWith(".md"))
       .sort((a, b) => a.localeCompare(b));
   }
 
   return {
     repoDir,
+    repoRealDir,
+    resolveSafePath,
     runGit,
     gitLastDate,
     readText,
@@ -74,14 +103,18 @@ function createRepoContext(targetRepoDir, options = {}) {
   };
 }
 
-function detectRepoSlug(ctx) {
+function detectRepoSlug(ctx, preferEnvRepo) {
   const fromEnv = process.env.GITHUB_REPOSITORY?.trim();
-  if (fromEnv && /^[^/\s]+\/[^/\s]+$/.test(fromEnv)) {
-    return fromEnv;
+  const validEnv = fromEnv && /^[^/\s]+\/[^/\s]+$/.test(fromEnv) ? fromEnv : null;
+  if (preferEnvRepo && validEnv) {
+    return validEnv;
   }
   const remote = ctx.runGit(["remote", "get-url", "origin"]);
   const matched = /github\.com[:/]([^/]+\/[^/.]+?)(?:\.git)?$/.exec(remote);
-  return matched?.[1] ?? "owner/agent-prompts";
+  if (matched?.[1]) {
+    return matched[1];
+  }
+  return (preferEnvRepo ? validEnv : null) ?? "owner/agent-prompts";
 }
 
 function firstLineTitle(lines) {
@@ -272,30 +305,49 @@ function parseReadmeParams(readmeLines) {
   return params;
 }
 
-function readTaskReferences(dir, slug, rawRefs) {
+function readTaskReferences(taskRealDir, slug, rawRefs) {
   if (!Array.isArray(rawRefs)) return [];
   return rawRefs
     .map((refRel) => {
-      const abs = path.join(dir, refRel);
-      if (!fs.existsSync(abs)) return null;
-      return { path: `tasks/${slug}/${refRel}`, content: fs.readFileSync(abs, "utf8") };
+      const candidate = assertLexicalContainment(
+        taskRealDir,
+        path.resolve(taskRealDir, refRel),
+        `task directory tasks/${slug}`,
+      );
+      if (!fs.existsSync(candidate)) return null;
+      const safeAbs = assertContainedPath(taskRealDir, candidate, `task directory tasks/${slug}`);
+      return { path: `tasks/${slug}/${refRel}`, content: fs.readFileSync(safeAbs, "utf8") };
     })
     .filter(Boolean);
 }
 
+function readContainedFileIfExists(rootRealDir, fileName, label) {
+  const candidate = path.join(rootRealDir, fileName);
+  if (!fs.existsSync(candidate)) return null;
+  const safeAbs = assertContainedPath(rootRealDir, candidate, label);
+  return fs.readFileSync(safeAbs, "utf8");
+}
+
 function buildTaskPrompt(ctx, tasksRoot, slug, catMap) {
-  const dir = path.join(tasksRoot, slug);
-  const readme = fs.readFileSync(path.join(dir, "README.md"), "utf8");
+  const taskLabel = `task directory tasks/${slug}`;
+  const taskRealDir = assertContainedPath(ctx.repoRealDir, path.join(tasksRoot, slug), taskLabel);
+  const readmePath = assertContainedPath(
+    taskRealDir,
+    path.join(taskRealDir, "README.md"),
+    taskLabel,
+  );
+  const readme = fs.readFileSync(readmePath, "utf8");
   const readmeLines = readme.split(/\r?\n/);
   const title = firstLineTitle(readmeLines);
-  const promptPath = path.join(dir, "prompt.md");
-  const verbatimPath = path.join(dir, "verbatim.md");
-  const hasPrompt = fs.existsSync(promptPath);
-  const hasVerbatim = fs.existsSync(verbatimPath);
-  const primaryFile = hasPrompt ? "prompt.md" : "verbatim.md";
+  const promptMd = readContainedFileIfExists(taskRealDir, "prompt.md", taskLabel);
+  const verbatimMd = readContainedFileIfExists(taskRealDir, "verbatim.md", taskLabel);
+  const primaryFile = promptMd === null ? "verbatim.md" : "prompt.md";
   const { sourceLabel, sourceUrl } = parseAttribution(readme);
   const catInfo = catMap.get(slug) ?? { category: "Other", slot: "Task" };
-  const meta = parseSimpleMetaYaml(path.join(dir, "meta.yaml"));
+  const metaCandidate = path.join(taskRealDir, "meta.yaml");
+  const meta = fs.existsSync(metaCandidate)
+    ? parseSimpleMetaYaml(assertContainedPath(taskRealDir, metaCandidate, taskLabel))
+    : {};
 
   return {
     slug,
@@ -313,11 +365,11 @@ function buildTaskPrompt(ctx, tasksRoot, slug, catMap) {
     primaryFile,
     primaryPath: `tasks/${slug}/${primaryFile}`,
     readmeMd: readme,
-    promptMd: hasPrompt ? fs.readFileSync(promptPath, "utf8") : null,
-    verbatimMd: hasVerbatim ? fs.readFileSync(verbatimPath, "utf8") : null,
+    promptMd,
+    verbatimMd,
     harnesses: readTaskHarnesses(ctx, slug),
     params: parseReadmeParams(readmeLines),
-    references: readTaskReferences(dir, slug, meta.references),
+    references: readTaskReferences(taskRealDir, slug, meta.references),
   };
 }
 
@@ -462,10 +514,10 @@ function buildRulesDocs(ctx, adapterFiles) {
 
 export function loadManifestFromRepo(targetRepoDir, options = {}) {
   const ctx = createRepoContext(targetRepoDir, options);
-  const repoSlug = detectRepoSlug(ctx);
+  const repoSlug = detectRepoSlug(ctx, Boolean(options.preferEnvRepo));
   const headSha = ctx.runGit(["rev-parse", "--short", "HEAD"]) || "main";
   const catMap = readCategoryMap(ctx);
-  const tasksRoot = path.join(ctx.repoDir, "tasks");
+  const tasksRoot = ctx.resolveSafePath("tasks");
   const taskDirs = fs
     .readdirSync(tasksRoot, { withFileTypes: true })
     .filter((d) => d.isDirectory())
@@ -519,7 +571,10 @@ export function loadManifestFromRepo(targetRepoDir, options = {}) {
 }
 
 function buildManifest() {
-  const manifest = loadManifestFromRepo(defaultRepoDir, { includeGitDates: true });
+  const manifest = loadManifestFromRepo(defaultRepoDir, {
+    includeGitDates: true,
+    preferEnvRepo: true,
+  });
   const adapterCount = Object.keys(manifest.adapters).length;
 
   fs.mkdirSync(outDir, { recursive: true });

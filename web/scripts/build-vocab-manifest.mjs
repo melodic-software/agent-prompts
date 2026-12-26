@@ -480,10 +480,9 @@ export function buildVocabData(ctx, helpers) {
     domainPresets.push(...presets);
   }
 
-  const flowsAbs = path.join(ctx.repoDir, "prompts/vocabulary/flows.md");
-  const parsedFlows = fs.existsSync(flowsAbs)
-    ? parseVocabFlows(fs.readFileSync(flowsAbs, "utf8"))
-    : [];
+  const flowsRelPath = "prompts/vocabulary/flows.md";
+  const flowsAbs = path.join(ctx.repoDir, flowsRelPath);
+  const parsedFlows = fs.existsSync(flowsAbs) ? parseVocabFlows(ctx.readText(flowsRelPath)) : [];
 
   const vocabPresets = [...rootPresets, ...domainPresets];
   validateVocabReferences(vocabularies, vocabPresets, parsedFlows);

@@ -24,16 +24,16 @@ Pin `main` to a commit SHA or release tag if an index-cached fetcher serves stal
 Run the thin Node 24 CLI directly from a checkout (`cli/` workspace, zero runtime dependencies) to list catalog entries, compose prompts with the exact same engine as `web/`, or emit lifecycle cards and vocabularies without regenerating static bundles:
 
 ```bash
-npx agent-prompts list [prompts|cards|vocab|adapters|tasks|workflows] [--json]
-npx agent-prompts compose [slug] [--mode compact|inline|task-only] [--adapter <slug>] \
+node cli/bin/agent-prompts.mjs list [prompts|cards|vocab|adapters|tasks|workflows] [--json]
+node cli/bin/agent-prompts.mjs compose [slug] [--mode compact|inline|task-only] [--adapter <slug>] \
   [--delivery ask-before-merge|end-to-end|ask-before-commit|read-only] \
   [--context progressive|exhaustive] [--stage <stage>] [--vocab <slug1,slug2>] \
   [--coding-style] [--profile-url <url>] [--task "<text>"] [--json]
-npx agent-prompts card <slug...> [--json]
-npx agent-prompts vocab <slug...> [--format terms|diagnostic|urls] [--json]
+node cli/bin/agent-prompts.mjs card <slug...> [--json]
+node cli/bin/agent-prompts.mjs vocab <slug...> [--format terms|diagnostic|urls] [--json]
 ```
 
-Pass `--repo <path>` to target any checkout dynamically; edits to files on disk are reflected immediately. Run `npx agent-prompts help [command]` for all flags.
+After `npm ci`, you can also invoke the local workspace binary without hitting the npm registry via `npx --no-install agent-prompts <command>`. Pass `--repo <path>` to target any checkout dynamically; edits to files on disk are reflected immediately. Run `node cli/bin/agent-prompts.mjs help [command]` for all flags.
 
 ### 3. Mount Locally in a Repository
 

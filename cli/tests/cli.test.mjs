@@ -46,10 +46,11 @@ function runCli(argv, options = {}) {
   return { code, stdout, stderr };
 }
 
-function runBin(argv, cwd = repoDir) {
+function runBin(argv, cwd = repoDir, env = process.env) {
   try {
     const stdout = execFileSync(process.execPath, [binPath, ...argv], {
       cwd,
+      env,
       encoding: "utf8",
       stdio: ["ignore", "pipe", "pipe"],
     });
@@ -61,6 +62,12 @@ function runBin(argv, cwd = repoDir) {
       stdout: typeof err.stdout === "string" ? err.stdout : "",
       stderr: typeof err.stderr === "string" ? err.stderr : "",
     };
+  }
+}
+
+function copyFixtureRepo(tmpRepo) {
+  for (const dir of ["prompts", "adapters", "starters", "tasks", "guides"]) {
+    fs.cpSync(path.join(repoDir, dir), path.join(tmpRepo, dir), { recursive: true });
   }
 }
 
@@ -124,6 +131,14 @@ describe("agent-prompts CLI list", () => {
     const plainPrompts = runCli(["list", "prompts"]);
     assert.equal(plainPrompts.code, EXIT_OK);
     assert.equal(plainPrompts.stdout.trim().split("\n").length, sharedManifest.prompts.length);
+
+    const leadingJsonList = runCli(["--json", "list"]);
+    assert.equal(leadingJsonList.code, EXIT_OK);
+    assert.equal(leadingJsonList.stdout, defaultList.stdout);
+
+    const leadingJsonAdapters = runCli(["--json", "list", "adapters"]);
+    assert.equal(leadingJsonAdapters.code, EXIT_OK);
+    assert.deepEqual(JSON.parse(leadingJsonAdapters.stdout), adaptersJson);
   });
 });
 
@@ -358,7 +373,15 @@ describe("agent-prompts CLI validation and exit codes", () => {
     }
   });
 
-  test("returns EXIT_ERROR (1) for unknown catalog slugs and invalid --repo path", () => {
+  test("returns EXIT_ERROR (1) for unknown catalog slugs, invalid params, invalid --task, and invalid --repo path", () => {
+    const taskWithParams = sharedManifest.prompts.find(
+      (item) =>
+        item.kind === "task" &&
+        item.params.length > 0 &&
+        !item.params.some((param) => param.name === "TASK_BRIEF"),
+    );
+    assert.ok(taskWithParams, "Expected a task prompt without TASK_BRIEF");
+
     const domainErrorCases = [
       ["compose", "nonexistent-prompt-slug"],
       ["compose", "--adapter", "nonexistent-adapter"],
@@ -373,6 +396,23 @@ describe("agent-prompts CLI validation and exit codes", () => {
       assert.ok(res.stderr.includes("agent-prompts: "));
     }
 
+    const unknownParamRes = runCli(["compose", taskWithParams.slug, "--param", "BOGUS_PARAM=1"]);
+    assert.equal(unknownParamRes.code, EXIT_ERROR);
+    assert.match(unknownParamRes.stderr, /Unknown parameter\(s\).*BOGUS_PARAM/);
+    assert.match(unknownParamRes.stderr, /Valid parameters:/);
+
+    const unsupportedTaskFlagRes = runCli([
+      "compose",
+      taskWithParams.slug,
+      "--task",
+      "not supported on task slices",
+    ]);
+    assert.equal(unsupportedTaskFlagRes.code, EXIT_ERROR);
+    assert.match(
+      unsupportedTaskFlagRes.stderr,
+      /--task applies only to general and workflow prompts/,
+    );
+
     const badRepo = runBin(["--repo", "/nonexistent/path/to/repo", "list"]);
     assert.equal(badRepo.code, EXIT_ERROR);
     assert.match(badRepo.stderr, /Invalid prompt repository/);
@@ -383,9 +423,7 @@ describe("agent-prompts CLI live binary execution and dynamic reload", () => {
   test("reflects on-disk edits immediately when targeting a checkout via --repo", () => {
     const tmpRepo = fs.mkdtempSync(path.join(os.tmpdir(), "agent-prompts-cli-test-"));
     try {
-      for (const dir of ["prompts", "adapters", "starters", "tasks", "guides"]) {
-        fs.cpSync(path.join(repoDir, dir), path.join(tmpRepo, dir), { recursive: true });
-      }
+      copyFixtureRepo(tmpRepo);
       const targetCard = sharedManifest.cards[0];
       assert.ok(targetCard);
       const sentinel = "LIVE_EDIT_SENTINEL_TOKEN_98765";
@@ -396,6 +434,67 @@ describe("agent-prompts CLI live binary execution and dynamic reload", () => {
       assert.equal(res.code, EXIT_OK);
       assert.equal(res.stderr, "");
       assert.equal(res.stdout.trim(), sentinel);
+    } finally {
+      fs.rmSync(tmpRepo, { recursive: true, force: true });
+    }
+  });
+
+  test("rejects task meta.yaml references that escape the task directory via ../ or symlinks", () => {
+    const tmpRepo = fs.mkdtempSync(path.join(os.tmpdir(), "agent-prompts-cli-escape-"));
+    const outsideFile = path.join(os.tmpdir(), `agent-prompts-outside-${Date.now()}.txt`);
+    try {
+      copyFixtureRepo(tmpRepo);
+      fs.writeFileSync(outsideFile, "SECRET_OUTSIDE_CONTENT\n", "utf8");
+      const taskItem = sharedManifest.prompts.find((item) => item.kind === "task");
+      assert.ok(taskItem);
+      const taskDir = path.join(tmpRepo, "tasks", taskItem.slug);
+      const metaPath = path.join(taskDir, "meta.yaml");
+
+      fs.writeFileSync(metaPath, "references:\n  - ../../README.md\n", "utf8");
+      const traversalRes = runBin(["--repo", tmpRepo, "list", "tasks"], os.tmpdir());
+      assert.equal(traversalRes.code, EXIT_ERROR);
+      assert.match(traversalRes.stderr, /Path escapes task directory/);
+
+      const escapingLink = path.join(taskDir, "escape-link.md");
+      fs.symlinkSync(outsideFile, escapingLink);
+      fs.writeFileSync(metaPath, "references:\n  - escape-link.md\n", "utf8");
+      const symlinkRes = runBin(["--repo", tmpRepo, "list", "tasks"], os.tmpdir());
+      assert.equal(symlinkRes.code, EXIT_ERROR);
+      assert.match(symlinkRes.stderr, /Path escapes task directory/);
+    } finally {
+      fs.rmSync(tmpRepo, { recursive: true, force: true });
+      fs.rmSync(outsideFile, { force: true });
+    }
+  });
+
+  test("resolves target checkout git origin over GITHUB_REPOSITORY when invoked via CLI", () => {
+    const tmpRepo = fs.mkdtempSync(path.join(os.tmpdir(), "agent-prompts-cli-origin-"));
+    try {
+      copyFixtureRepo(tmpRepo);
+      execFileSync("git", ["-C", tmpRepo, "init"], { stdio: "ignore" });
+      execFileSync(
+        "git",
+        [
+          "-C",
+          tmpRepo,
+          "remote",
+          "add",
+          "origin",
+          "https://github.com/example-org/custom-prompts.git",
+        ],
+        { stdio: "ignore" },
+      );
+
+      const res = runBin(["--repo", tmpRepo, "compose", "--mode", "compact"], os.tmpdir(), {
+        ...process.env,
+        GITHUB_REPOSITORY: "calling-org/unrelated-ci-repo",
+      });
+      assert.equal(res.code, EXIT_OK);
+      assert.match(
+        res.stdout,
+        /https:\/\/raw\.githubusercontent\.com\/example-org\/custom-prompts\/main\/prompts\/ROOT\.md/,
+      );
+      assert.doesNotMatch(res.stdout, /calling-org\/unrelated-ci-repo/);
     } finally {
       fs.rmSync(tmpRepo, { recursive: true, force: true });
     }
@@ -418,7 +517,8 @@ describe("agent-prompts CLI architecture invariants", () => {
       .map((name) => path.join(srcDir, name));
     assert.ok(files.length >= 6);
 
-    const repoOwner = sharedManifest.repo.split("/")[0]?.trim().toLowerCase() ?? "";
+    const rawOwner = sharedManifest.repo.split("/")[0]?.trim().toLowerCase() ?? "";
+    const repoOwner = rawOwner && rawOwner !== "owner" ? rawOwner : "";
     const forbiddenLiterals = [
       ...(repoOwner ? [repoOwner] : []),
       "claude",

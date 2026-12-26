@@ -72,8 +72,8 @@ function parseHelpArgs(argv: readonly string[]): HelpCommand {
   return { command: "help", topic };
 }
 
-function parseListArgs(argv: readonly string[], initialRepo: string | null): ParsedCommand {
-  const shared: SharedOptionsState = { json: false, repoPath: initialRepo };
+function parseListArgs(argv: readonly string[], initialShared: SharedOptionsState): ParsedCommand {
+  const shared: SharedOptionsState = { ...initialShared };
   const positionals: string[] = [];
   const cursor: TokenCursor = { argv, index: 0 };
 
@@ -98,8 +98,8 @@ function parseListArgs(argv: readonly string[], initialRepo: string | null): Par
   return { command: "list", kind: rawKind, ...shared };
 }
 
-function parseCardArgs(argv: readonly string[], initialRepo: string | null): ParsedCommand {
-  const shared: SharedOptionsState = { json: false, repoPath: initialRepo };
+function parseCardArgs(argv: readonly string[], initialShared: SharedOptionsState): ParsedCommand {
+  const shared: SharedOptionsState = { ...initialShared };
   const slugs: string[] = [];
   const cursor: TokenCursor = { argv, index: 0 };
 
@@ -145,12 +145,11 @@ function applyVocabOption(
   return false;
 }
 
-function parseVocabArgs(argv: readonly string[], initialRepo: string | null): ParsedCommand {
+function parseVocabArgs(argv: readonly string[], initialShared: SharedOptionsState): ParsedCommand {
   const state: MutableVocabState = {
     format: DEFAULT_VOCAB_FORMAT,
     refPin: DEFAULT_REF_PIN,
-    json: false,
-    repoPath: initialRepo,
+    ...initialShared,
   };
   const slugs: string[] = [];
   const cursor: TokenCursor = { argv, index: 0 };
@@ -169,15 +168,14 @@ function parseVocabArgs(argv: readonly string[], initialRepo: string | null): Pa
 }
 
 export function parseCliArgs(argv: readonly string[]): ParsedCommand {
-  let repoPath: string | null = null;
+  const shared: SharedOptionsState = { json: false, repoPath: null };
   const cursor: TokenCursor = { argv, index: 0 };
 
   while (cursor.index < argv.length) {
     const token = argv[cursor.index] ?? "";
     const { flag, inlineValue } = splitOptionToken(token);
     if (isHelpFlag(flag)) return { command: "help", topic: null };
-    if (flag === FLAGS.REPO) {
-      repoPath = consumeOptionValue(cursor, flag, inlineValue);
+    if (tryApplySharedOption(shared, cursor, flag, inlineValue)) {
       cursor.index += 1;
       continue;
     }
@@ -190,13 +188,13 @@ export function parseCliArgs(argv: readonly string[]): ParsedCommand {
       case "help":
         return parseHelpArgs(rest);
       case "list":
-        return parseListArgs(rest, repoPath);
+        return parseListArgs(rest, shared);
       case "compose":
-        return parseComposeArgs(rest, repoPath);
+        return parseComposeArgs(rest, shared);
       case "card":
-        return parseCardArgs(rest, repoPath);
+        return parseCardArgs(rest, shared);
       case "vocab":
-        return parseVocabArgs(rest, repoPath);
+        return parseVocabArgs(rest, shared);
     }
   }
 

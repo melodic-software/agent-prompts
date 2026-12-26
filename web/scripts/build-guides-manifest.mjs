@@ -17,7 +17,7 @@ export function buildGuides({
   let rowCount = 0;
 
   if (fs.existsSync(readmePath)) {
-    for (const rawLine of fs.readFileSync(readmePath, "utf8").split(/\r?\n/)) {
+    for (const rawLine of readDocFile("guides/README.md").content.split(/\r?\n/)) {
       const line = rawLine.trim();
       if (!line.startsWith("| [")) continue;
       const cols = splitTableRow(line);

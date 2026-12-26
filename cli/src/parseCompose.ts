@@ -66,7 +66,7 @@ interface MutableComposeState extends SharedOptionsState {
   params: Record<string, string>;
 }
 
-function createInitialComposeState(initialRepo: string | null): MutableComposeState {
+function createInitialComposeState(initialShared: SharedOptionsState): MutableComposeState {
   return {
     mode: null,
     adapter: null,
@@ -82,8 +82,8 @@ function createInitialComposeState(initialRepo: string | null): MutableComposeSt
     scope: null,
     refPin: DEFAULT_REF_PIN,
     params: {},
-    json: false,
-    repoPath: initialRepo,
+    json: initialShared.json,
+    repoPath: initialShared.repoPath,
   };
 }
 
@@ -199,9 +199,9 @@ function applyComposeOption(
 
 export function parseComposeArgs(
   argv: readonly string[],
-  initialRepo: string | null,
+  initialShared: SharedOptionsState,
 ): ComposeCommand | { readonly command: "help"; readonly topic: "compose" } {
-  const state = createInitialComposeState(initialRepo);
+  const state = createInitialComposeState(initialShared);
   const positionals: string[] = [];
   const cursor: TokenCursor = { argv, index: 0 };
 
