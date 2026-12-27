@@ -15,15 +15,6 @@ readonly VOCAB_COMPOUND_RE='(^|-)and(-|$)|(^|-)or(-|$)'
 readonly CONJUNCTION_RE='(^|[^[:alnum:]_])(and|or)([^[:alnum:]_]|$)'
 readonly SLICE_MAX_LINES=94 FLOW_MAX_LINES=80 MAX_FLOW_STAGE_LINKS=6
 readonly SLICE_MAX_GLOSS_CHARS=140
-readonly AWK_TABLE_LIB='
-  function split_row(line, out,    row, n, i) {
-    row = line; sub(/[[:space:]]+$/, "", row); gsub(/\\\|/, "\035", row)
-    sub(/^\|/, "", row); sub(/\|$/, "", row); n = split(row, out, "|")
-    for (i = 1; i <= n; i++) { gsub(/^[[:space:]]+|[[:space:]]+$/, "", out[i]); gsub(/\035/, "|", out[i]) }
-    return n
-  }
-  function is_sep_row(line) { return line ~ /^\|[[:space:]:-]+(\|[[:space:]:-]+)+\|?[[:space:]]*$/ }
-'
 
 declare -A VALID_FAMILIES=()
 declare -A VALID_SCOPES=()
@@ -115,14 +106,14 @@ preload_vocab_md_links() {
   done
   files+=("${ALL_SLICE_FILES[@]}")
   ((${#files[@]} > 0)) || return 0
-  local md_links_lib="$SCRIPT_DIR/lib/md-links.awk"
-  if [[ ! -r "$md_links_lib" ]]; then
-    fail "missing or unreadable markdown link helper: $md_links_lib"
+  local awk_common="$SCRIPT_DIR/lib/awk-common.awk"
+  if [[ ! -r "$awk_common" ]]; then
+    fail "missing or unreadable shared awk helper: $awk_common"
     return 0
   fi
   local scan_out
-  if ! scan_out="$(LC_ALL=C awk -v emit_md_links=1 -f "$md_links_lib" "${files[@]}")"; then
-    fail "vocabulary markdown link scanner failed ($md_links_lib)"
+  if ! scan_out="$(LC_ALL=C awk -v emit_md_links=1 -f "$awk_common" "${files[@]}")"; then
+    fail "vocabulary markdown link scanner failed ($awk_common)"
     return 0
   fi
   [[ -n "$scan_out" ]] || return 0
@@ -246,87 +237,71 @@ scan_domains_and_slices() {
 }
 
 parse_root_tables() {
+  local awk_common="$SCRIPT_DIR/lib/awk-common.awk" root_scanner="$SCRIPT_DIR/lib/scan-vocab-root.awk"
+  if [[ ! -r "$awk_common" ]]; then
+    fail "missing or unreadable shared awk helper: $awk_common"
+    return 0
+  fi
+  if [[ ! -r "$root_scanner" ]]; then
+    fail "missing or unreadable root index scanner helper: $root_scanner"
+    return 0
+  fi
+  local scan_out
+  if ! scan_out="$(LC_ALL=C awk -f "$awk_common" -f "$root_scanner" "$VOCAB_README")"; then
+    fail "vocabulary root index scanner failed ($root_scanner)"
+    return 0
+  fi
   local kind ln a1 a2 a3 a4 saw_dom_sec=0 saw_dom_row=0 saw_flow_sec=0 saw_flow_link=0
-  while IFS=$'\034' read -r kind ln a1 a2 a3 a4; do
-    case "$kind" in
-      DOM_SEC) saw_dom_sec=1 ;;
-      FLOW_SEC) saw_flow_sec=1 ;;
-      DOM_HDR) fail "## Domains table header must be '| Domain | Family | Index | Slices | Covers |' in $VOCAB_README:$ln" ;;
-      DOM_COLS)
-        saw_dom_row=1
-        fail "## Domains row must have 5 columns (found $a1) in $VOCAB_README:$ln"
-        ;;
-      DOM_EMPTY) fail "## Domains row has empty column $a1 in $VOCAB_README:$ln" ;;
-      DOM_ROW)
-        saw_dom_row=1
-        if [[ -z "$a1" ]]; then
-          fail "domain row missing <domain>/README.md index link in $VOCAB_README:$ln"
-          continue
-        fi
-        if [[ "$a1" == "$FLOWS_DIRNAME" ]]; then
-          fail "reserved directory '${FLOWS_DIRNAME}' cannot be declared as a vocabulary domain in $VOCAB_README:$ln"
-          continue
-        fi
-        if [[ -n "$a2" ]]; then
-          check_no_and_or "domain title" "$a2" "$VOCAB_README:$ln"
-          DOMAIN_DECLARED_TITLE["$a1"]="$a2"
-        fi
-        if [[ -n "$a3" ]]; then
-          check_no_and_or "Macro Family" "$a3" "$VOCAB_README:$ln"
-          if [[ -z "${VALID_FAMILIES[$a3]:-}" ]]; then
-            fail "invalid Macro Family '$a3' for domain '$a1' in $VOCAB_README:$ln (allowed: ${VALID_FAMILIES_DISPLAY})"
+  if [[ -n "$scan_out" ]]; then
+    while IFS=$'\034' read -r kind ln a1 a2 a3 a4; do
+      case "$kind" in
+        DOM_SEC) saw_dom_sec=1 ;;
+        FLOW_SEC) saw_flow_sec=1 ;;
+        DOM_HDR) fail "## Domains table header must be '| Domain | Family | Index | Slices | Covers |' in $VOCAB_README:$ln" ;;
+        DOM_COLS)
+          saw_dom_row=1
+          fail "## Domains row must have 5 columns (found $a1) in $VOCAB_README:$ln"
+          ;;
+        DOM_EMPTY) fail "## Domains row has empty column $a1 in $VOCAB_README:$ln" ;;
+        DOM_ROW)
+          saw_dom_row=1
+          if [[ -z "$a1" ]]; then
+            fail "domain row missing <domain>/README.md index link in $VOCAB_README:$ln"
+            continue
           fi
-        fi
-        if [[ "$a4" == "__NONE__" ]]; then
-          fail "missing slice count for domain '$a1' in $VOCAB_README:$ln"
-        elif [[ ! "$a4" =~ ^[0-9]+$ ]]; then
-          fail "invalid slice count '$a4' for domain '$a1' in $VOCAB_README:$ln"
-        else
-          DOMAIN_DECLARED_SLICES["$a1"]="$a4"
-        fi
-        ;;
-      FLOW_LINK)
-        if [[ "$a1" == "${FLOWS_DIRNAME}/${CATALOG_FILENAME}" ]]; then
-          saw_flow_link=1
-        else
-          fail "invalid guided flows link '$a1' in $VOCAB_README:$ln (expected ${FLOWS_DIRNAME}/${CATALOG_FILENAME})"
-        fi
-        ;;
-      *) ;;
-    esac
-  done < <(
-    LC_ALL=C awk "$AWK_TABLE_LIB"'
-      $0 == "## Domains" { sec = "DOM"; sep = 0; printf "DOM_SEC\034%d\034\034\034\034\n", FNR; next }
-      $0 == "## Guided Flows" { sec = "FLOW"; sep = 0; printf "FLOW_SEC\034%d\034\034\034\034\n", FNR; next }
-      /^## / { sec = ""; sep = 0; next }
-      sec == "FLOW" {
-        rest = $0
-        while (match(rest, /\]\([^)]+\)/)) {
-          tgt = substr(rest, RSTART + 2, RLENGTH - 3)
-          rest = substr(rest, RSTART + RLENGTH)
-          printf "FLOW_LINK\034%d\034%s\034\034\034\n", FNR, tgt
-        }
-        next
-      }
-      sec == "" || !/^\|/ { sep = 0; next }
-      is_sep_row($0) { sep = 1; next }
-      !sep {
-        if (sec == "DOM") {
-          n = split_row($0, h)
-          if (n != 5 || h[1] != "Domain" || h[2] != "Family" || h[3] != "Index" || h[4] != "Slices" || h[5] != "Covers")
-            printf "DOM_HDR\034%d\034\034\034\034\n", FNR
-        }
-        next
-      }
-      sec == "DOM" {
-        n = split_row($0, c)
-        if (n != 5) { printf "DOM_COLS\034%d\034%d\034\034\034\n", FNR, n; next }
-        for (i = 1; i <= 5; i++) if (c[i] == "") printf "DOM_EMPTY\034%d\034%d\034\034\034\n", FNR, i
-        dom = (match(c[3], /\]\(([^)#\/]+)\/README\.md\)/) ? substr(c[3], RSTART + 2, RLENGTH - 13) : "")
-        printf "DOM_ROW\034%d\034%s\034%s\034%s\034%s\n", FNR, dom, c[1], c[2], (c[4] == "" ? "__NONE__" : c[4])
-      }
-    ' "$VOCAB_README"
-  )
+          if [[ "$a1" == "$FLOWS_DIRNAME" ]]; then
+            fail "reserved directory '${FLOWS_DIRNAME}' cannot be declared as a vocabulary domain in $VOCAB_README:$ln"
+            continue
+          fi
+          if [[ -n "$a2" ]]; then
+            check_no_and_or "domain title" "$a2" "$VOCAB_README:$ln"
+            DOMAIN_DECLARED_TITLE["$a1"]="$a2"
+          fi
+          if [[ -n "$a3" ]]; then
+            check_no_and_or "Macro Family" "$a3" "$VOCAB_README:$ln"
+            if [[ -z "${VALID_FAMILIES[$a3]:-}" ]]; then
+              fail "invalid Macro Family '$a3' for domain '$a1' in $VOCAB_README:$ln (allowed: ${VALID_FAMILIES_DISPLAY})"
+            fi
+          fi
+          if [[ "$a4" == "__NONE__" ]]; then
+            fail "missing slice count for domain '$a1' in $VOCAB_README:$ln"
+          elif [[ ! "$a4" =~ ^[0-9]+$ ]]; then
+            fail "invalid slice count '$a4' for domain '$a1' in $VOCAB_README:$ln"
+          else
+            DOMAIN_DECLARED_SLICES["$a1"]="$a4"
+          fi
+          ;;
+        FLOW_LINK)
+          if [[ "$a1" == "${FLOWS_DIRNAME}/${CATALOG_FILENAME}" ]]; then
+            saw_flow_link=1
+          else
+            fail "invalid guided flows link '$a1' in $VOCAB_README:$ln (expected ${FLOWS_DIRNAME}/${CATALOG_FILENAME})"
+          fi
+          ;;
+        *) ;;
+      esac
+    done <<<"$scan_out"
+  fi
   if ((saw_dom_sec == 0)); then
     fail "missing ## Domains section in $VOCAB_README"
   elif ((saw_dom_row == 0)); then
@@ -339,70 +314,62 @@ parse_root_tables() {
   fi
 }
 
-validate_presets_table() {
-  local readme="$1" required="$2"
-  local kind ln val pkey saw_sec=0 saw_row=0
-  while IFS=$'\034' read -r kind ln val; do
-    case "$kind" in
-      SEC) saw_sec=1 ;;
-      ROW)
-        saw_row=1
-        presets=$((presets + 1))
-        if [[ -z "$val" ]]; then
-          fail "preset row missing Preset name in $readme:$ln"
-          continue
-        fi
-        pkey="${val,,}"
-        if [[ -n "${PRESET_OWNER[$pkey]:-}" ]]; then
-          fail "duplicate vocabulary preset '$val' in $readme:$ln (already defined in ${PRESET_OWNER[$pkey]})"
-        else
-          PRESET_OWNER["$pkey"]="$readme:$ln"
-        fi
-        ;;
-      EMPTY) fail "preset row missing vocabulary slugs in $readme:$ln" ;;
-      SLUG)
-        if [[ -z "${VOCAB_SLUG_OWNER[$val]:-}" ]]; then
-          fail "unknown vocabulary preset slug '$val' in $readme:$ln"
-        else
-          FLOW_OR_PRESET_REACHED["$val"]=1
-        fi
-        ;;
-      *) ;;
-    esac
-  done < <(
-    LC_ALL=C awk "$AWK_TABLE_LIB"'
-      $0 == "## Presets" { in_sec = 1; sep = 0; preset_col = 0; vocab_col = 0; printf "SEC\034%d\034\n", FNR; next }
-      in_sec && /^## / { exit }
-      !in_sec || !/^\|/ { sep = 0; next }
-      is_sep_row($0) { sep = 1; next }
-      !sep {
-        n = split_row($0, h)
-        for (i = 1; i <= n; i++) {
-          if (h[i] == "Preset") preset_col = i
-          if (h[i] == "Vocabularies") vocab_col = i
-        }
-        if (preset_col == 0) preset_col = 1
-        if (vocab_col == 0) vocab_col = (n >= 3 ? 2 : n)
-        next
-      }
-      {
-        n = split_row($0, cols)
-        printf "ROW\034%d\034%s\n", FNR, (preset_col <= n ? cols[preset_col] : "")
-        c = (vocab_col <= n ? cols[vocab_col] : ""); found = 0
-        while (match(c, /`[^`]+`/)) {
-          printf "SLUG\034%d\034%s\n", FNR, substr(c, RSTART + 1, RLENGTH - 2)
-          c = substr(c, RSTART + RLENGTH); found = 1
-        }
-        if (!found) printf "EMPTY\034%d\034\n", FNR
-      }
-    ' "$readme"
-  )
+record_preset_row() {
+  local readme="$1" ln="$2" val="$3" pkey
+  presets=$((presets + 1))
+  if [[ -z "$val" ]]; then
+    fail "preset row missing Preset name in $readme:$ln"
+    return 0
+  fi
+  pkey="${val,,}"
+  if [[ -n "${PRESET_OWNER[$pkey]:-}" ]]; then
+    fail "duplicate vocabulary preset '$val' in $readme:$ln (already defined in ${PRESET_OWNER[$pkey]})"
+  else
+    PRESET_OWNER["$pkey"]="$readme:$ln"
+  fi
+}
+
+record_preset_slug() {
+  local readme="$1" ln="$2" slug="$3"
+  if [[ -z "${VOCAB_SLUG_OWNER[$slug]:-}" ]]; then
+    fail "unknown vocabulary preset slug '$slug' in $readme:$ln"
+  else
+    FLOW_OR_PRESET_REACHED["$slug"]=1
+  fi
+}
+
+validate_root_presets() {
+  local readme="$1"
+  local awk_common="$SCRIPT_DIR/lib/awk-common.awk" scanner="$SCRIPT_DIR/lib/scan-vocab-domain.awk"
+  if [[ ! -r "$awk_common" ]]; then
+    fail "missing or unreadable shared awk helper: $awk_common"
+    return 0
+  fi
+  if [[ ! -r "$scanner" ]]; then
+    fail "missing or unreadable domain scanner helper: $scanner"
+    return 0
+  fi
+  local scan_out
+  if ! scan_out="$(LC_ALL=C awk -v presets_only=1 -f "$awk_common" -f "$scanner" "$readme")"; then
+    fail "vocabulary presets scanner failed ($scanner)"
+    return 0
+  fi
+  local kind rfile ln arg1 arg2 saw_row=0
+  if [[ -n "$scan_out" ]]; then
+    while IFS=$'\034' read -r kind rfile ln arg1 arg2; do
+      case "$kind" in
+        PRESET_ROW)
+          saw_row=1
+          record_preset_row "$rfile" "$ln" "$arg1"
+          ;;
+        PRESET_EMPTY) fail "preset row missing vocabulary slugs in $rfile:$ln" ;;
+        PRESET_SLUG) record_preset_slug "$rfile" "$ln" "$arg1" ;;
+        *) ;;
+      esac
+    done <<<"$scan_out"
+  fi
   if ((saw_row == 0)); then
-    if ((required == 1)); then
-      fail "missing or empty ## Presets table in $readme"
-    elif ((saw_sec == 1)); then
-      fail "empty ## Presets table in $readme"
-    fi
+    fail "missing or empty ## Presets table in $readme"
   fi
 }
 
@@ -464,7 +431,7 @@ validate_root_index() {
       fail "domain '$domain' missing declared slice count in ## Domains table of $VOCAB_README"
     fi
   done
-  validate_presets_table "$VOCAB_README" 1
+  validate_root_presets "$VOCAB_README"
 }
 
 validate_flow_slice_link() {
@@ -694,17 +661,21 @@ validate_domain_subindexes() {
     readme_to_domain["$domain_readme"]="$domain"
   done
   ((${#domain_readmes[@]} > 0)) || return 0
-  local scanner="$SCRIPT_DIR/lib/scan-vocab-domain.awk"
+  local awk_common="$SCRIPT_DIR/lib/awk-common.awk" scanner="$SCRIPT_DIR/lib/scan-vocab-domain.awk"
+  if [[ ! -r "$awk_common" ]]; then
+    fail "missing or unreadable shared awk helper: $awk_common"
+    return 0
+  fi
   if [[ ! -r "$scanner" ]]; then
     fail "missing or unreadable domain scanner helper: $scanner"
     return 0
   fi
   local scan_out
-  if ! scan_out="$(LC_ALL=C awk -f "$scanner" "${domain_readmes[@]}")"; then
+  if ! scan_out="$(LC_ALL=C awk -f "$awk_common" -f "$scanner" "${domain_readmes[@]}")"; then
     fail "vocabulary domain scanner failed ($scanner)"
     return 0
   fi
-  local kind rfile ln arg1 arg2 domain_dir domain_dir_norm row_slug pkey
+  local kind rfile ln arg1 arg2 domain_dir domain_dir_norm row_slug
   if [[ -n "$scan_out" ]]; then
     while IFS=$'\034' read -r kind rfile ln arg1 arg2; do
       domain="${readme_to_domain[$rfile]}"
@@ -751,27 +722,9 @@ validate_domain_subindexes() {
             SLICE_IN_DEG["$arg2"]=$((${SLICE_IN_DEG[$arg2]:-0} + 1))
           fi
           ;;
-        PRESET_ROW)
-          presets=$((presets + 1))
-          if [[ -z "$arg1" ]]; then
-            fail "preset row missing Preset name in $rfile:$ln"
-            continue
-          fi
-          pkey="${arg1,,}"
-          if [[ -n "${PRESET_OWNER[$pkey]:-}" ]]; then
-            fail "duplicate vocabulary preset '$arg1' in $rfile:$ln (already defined in ${PRESET_OWNER[$pkey]})"
-          else
-            PRESET_OWNER["$pkey"]="$rfile:$ln"
-          fi
-          ;;
+        PRESET_ROW) record_preset_row "$rfile" "$ln" "$arg1" ;;
         PRESET_EMPTY) fail "preset row missing vocabulary slugs in $rfile:$ln" ;;
-        PRESET_SLUG)
-          if [[ -z "${VOCAB_SLUG_OWNER[$arg1]:-}" ]]; then
-            fail "unknown vocabulary preset slug '$arg1' in $rfile:$ln"
-          else
-            FLOW_OR_PRESET_REACHED["$arg1"]=1
-          fi
-          ;;
+        PRESET_SLUG) record_preset_slug "$rfile" "$ln" "$arg1" ;;
         PRESET_EMPTY_SEC) fail "empty ## Presets table in $rfile" ;;
         *) ;;
       esac

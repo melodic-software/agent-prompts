@@ -1,24 +1,6 @@
-function split_row(line, out,    row, n, i) {
-  row = line
-  sub(/[[:space:]]+$/, "", row)
-  gsub(/\\\|/, "\035", row)
-  sub(/^\|/, "", row)
-  sub(/\|$/, "", row)
-  n = split(row, out, "|")
-  for (i = 1; i <= n; i++) {
-    gsub(/^[[:space:]]+|[[:space:]]+$/, "", out[i])
-    gsub(/\035/, "|", out[i])
-  }
-  return n
-}
-
-function is_sep_row(line) {
-  return line ~ /^\|[[:space:]:-]+(\|[[:space:]:-]+)+\|?[[:space:]]*$/
-}
-
 function flush_domain() {
   if (prev_file == "") return
-  if (!has_h1) printf "NO_H1\034%s\0341\034\034\n", prev_file
+  if (!presets_only && !has_h1) printf "NO_H1\034%s\0341\034\034\n", prev_file
   if (saw_preset_sec && !saw_preset_row) printf "PRESET_EMPTY_SEC\034%s\0341\034\034\n", prev_file
 }
 
@@ -45,17 +27,19 @@ in_fence { next }
   lvl = RLENGTH
   ht = substr($0, lvl + 1)
   gsub(/^[[:space:]]+|[[:space:]]+$/, "", ht)
-  if (lvl == 1 && !has_h1) {
-    has_h1 = 1
-    printf "H1\034%s\034%d\034%s\034\n", FILENAME, FNR, ht
+  if (!presets_only) {
+    if (lvl == 1 && !has_h1) {
+      has_h1 = 1
+      printf "H1\034%s\034%d\034%s\034\n", FILENAME, FNR, ht
+    }
+    if (prev_h > 0 && lvl > prev_h + 1) {
+      printf "MD001\034%s\034%d\034%d\034%d\n", FILENAME, FNR, prev_h, lvl
+    }
+    if (lvl == 3 && tolower(ht) ~ /(^|[^[:alnum:]_])(and|or)([^[:alnum:]_]|$)/) {
+      printf "H3\034%s\034%d\034%s\034\n", FILENAME, FNR, ht
+    }
+    prev_h = lvl
   }
-  if (prev_h > 0 && lvl > prev_h + 1) {
-    printf "MD001\034%s\034%d\034%d\034%d\n", FILENAME, FNR, prev_h, lvl
-  }
-  if (lvl == 3 && tolower(ht) ~ /(^|[^[:alnum:]_])(and|or)([^[:alnum:]_]|$)/) {
-    printf "H3\034%s\034%d\034%s\034\n", FILENAME, FNR, ht
-  }
-  prev_h = lvl
   if (lvl == 2) {
     if (ht == "Presets") {
       in_presets = 1
@@ -101,6 +85,8 @@ in_presets {
   next
 }
 
+presets_only { next }
+
 {
   n = split_row($0, c)
   if (n != 5) { printf "BAD_COLS\034%s\034%d\034%d\034\n", FILENAME, FNR, n; next }
@@ -141,9 +127,11 @@ in_presets {
 
 END {
   flush_domain()
-  for (i = 1; i < ARGC; i++) {
-    f = ARGV[i]
-    if (f == "" || f == "-" || f ~ /^[A-Za-z_][A-Za-z0-9_]*=/) continue
-    if (!(f in seen_file)) printf "NO_H1\034%s\0341\034\034\n", f
+  if (!presets_only) {
+    for (i = 1; i < ARGC; i++) {
+      f = ARGV[i]
+      if (f == "" || f == "-" || f ~ /^[A-Za-z_][A-Za-z0-9_]*=/) continue
+      if (!(f in seen_file)) printf "NO_H1\034%s\0341\034\034\n", f
+    }
   }
 }

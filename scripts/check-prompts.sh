@@ -83,9 +83,17 @@ trim_ws_var() {
 preload_link_caches() {
   local -a scan_md=("${ALL_MD[@]}" "${GUIDE_MD[@]}")
   ((${#scan_md[@]} > 0)) || return 0
-  local md_links_lib="$SCRIPT_DIR/lib/md-links.awk"
-  if [[ ! -r "$md_links_lib" ]]; then
-    fail "missing or unreadable markdown link helper: $md_links_lib"
+  local f bad_path=0
+  for f in "${scan_md[@]}"; do
+    if [[ "$f" =~ [[:cntrl:]] ]]; then
+      fail "control character in markdown path: ${f//[[:cntrl:]]/?}"
+      bad_path=1
+    fi
+  done
+  ((bad_path == 0)) || return 0
+  local awk_common="$SCRIPT_DIR/lib/awk-common.awk"
+  if [[ ! -r "$awk_common" ]]; then
+    fail "missing or unreadable shared awk helper: $awk_common"
     return 0
   fi
   local preloader="$SCRIPT_DIR/lib/preload-prompts.awk"
@@ -101,7 +109,7 @@ preload_link_caches() {
       -v emdash='—' \
       -v e2e="$END_TO_END_DEFAULT" \
       -v mg="$MERGE_GATE_CLAUSE" \
-      -f "$md_links_lib" \
+      -f "$awk_common" \
       -f "$preloader" "${scan_md[@]}"
   )"; then
     fail "prompt preloader failed ($preloader)"
@@ -113,9 +121,18 @@ preload_link_caches() {
     case "$kind" in
       M) MD_LINKS_CACHE[$file]+="${ln}"$'\t'"${target}"$'\n' ;;
       B) BT_PATHS_CACHE[$file]+="${ln}"$'\t'"${target}"$'\n' ;;
-      T) TOC_COUNT_CACHE[$file]="$ln" ;;
-      H) H2_COUNT_CACHE[$file]="$ln" ;;
-      W) WORD_COUNT_CACHE[$file]="$ln" ;;
+      T | H | W)
+        if [[ ! "$ln" =~ ^[0-9]+$ ]]; then
+          fail "invalid numeric count ($kind) from prompt preloader for $file"
+          continue
+        fi
+        case "$kind" in
+          T) TOC_COUNT_CACHE[$file]="$ln" ;;
+          H) H2_COUNT_CACHE[$file]="$ln" ;;
+          W) WORD_COUNT_CACHE[$file]="$ln" ;;
+          *) ;;
+        esac
+        ;;
       E) EM_DASH_CACHE[$file]=1 ;;
       D) END_TO_END_CACHE[$file]=1 ;;
       G) MERGE_GATE_CACHE[$file]=1 ;;
@@ -128,6 +145,13 @@ preload_link_caches() {
 
 preload_file_stats() {
   ((${#ALL_MD[@]} > 0)) || return 0
+  local f bad_path=0
+  for f in "${ALL_MD[@]}"; do
+    if [[ "$f" =~ [[:cntrl:]] ]]; then
+      bad_path=1
+    fi
+  done
+  ((bad_path == 0)) || return 0
   local wc_out line_cnt byte_cnt wc_file
   if ! wc_out="$(wc -l -c -- "${ALL_MD[@]}")"; then
     fail "failed to collect markdown file line and byte counts"
@@ -136,6 +160,10 @@ preload_file_stats() {
   [[ -n "$wc_out" ]] || return 0
   while read -r line_cnt byte_cnt wc_file; do
     [[ -n "${wc_file:-}" && "$wc_file" != "total" ]] || continue
+    if [[ ! "$line_cnt" =~ ^[0-9]+$ || ! "$byte_cnt" =~ ^[0-9]+$ ]]; then
+      fail "invalid numeric file stat from wc for $wc_file"
+      continue
+    fi
     FILE_LINES_CACHE[$wc_file]="$line_cnt"
     FILE_BYTES_CACHE[$wc_file]="$byte_cnt"
   done <<<"$wc_out"
