@@ -1,8 +1,8 @@
 # Identity
 
-## Authentication and Federation
+## Authentication Protocols
 
-- Authentication (AuthN) vs. Authorization (AuthZ) vs. Audit
+- Authentication / AuthN vs. Authorization / AuthZ vs. Audit
 - Passwordless and phishing-resistant MFA (WebAuthn / passkeys, FIDO2)
 - Delegated authorization and federation (OAuth 2.1, OIDC, SAML)
 - Authorization Code with PKCE
@@ -15,16 +15,16 @@
 - Step-up authentication
 - Credential stuffing and brute-force defenses
 
-## Session and Credential Lifecycle
+## Session Lifecycle
 
 - Session fixation prevention
 - Session hijacking prevention
 - Session rotation on privilege change
 - Absolute vs. idle session timeouts
 - Server-side revocation and token blocklisting
-- Continuous Access Evaluation (CAE) and real-time revocation
+- Continuous Access Evaluation and real-time revocation (CAE)
 - Secure cookie attributes (`HttpOnly`, `Secure`, `SameSite`)
-- Account takeover (ATO) recovery hygiene
+- Account takeover recovery hygiene (ATO)
 - Identity lifecycle provisioning and deprovisioning (SCIM)
 
 ## Access Control Models
@@ -33,11 +33,11 @@
 - Attribute-Based Access Control (ABAC)
 - Relationship-Based Access Control (ReBAC / tuple graphs)
 - Capability-Based Access Control
-- Discretionary (DAC) vs. Mandatory Access Control (MAC)
+- Discretionary vs. Mandatory Access Control (DAC vs. MAC)
 - Default-deny policy evaluation
-- Policy-as-Code with Policy Decision Point (PDP) and Enforcement Point (PEP)
+- Policy-as-Code with Policy Decision Point and Enforcement Point (PDP, PEP)
 - Separation of Duties (SoD)
-- Just-in-Time (JIT) and ephemeral privilege elevation
+- Just-in-Time and ephemeral privilege elevation (JIT)
 
 ## Authorization Vulnerabilities
 
@@ -49,11 +49,11 @@
 - Cross-tenant authorization bypass
 - Confused deputy delegation flaw
 
-## Workload and Machine Identity
+## Workload Identity
 
 - Cryptographic workload identity
 - Short-lived workload attestation and SVIDs (ephemeral X.509 / JWT tokens)
-- OAuth 2.0 Token Exchange (RFC 8693) for delegation and impersonation
+- OAuth 2.0 Token Exchange for delegation and impersonation (RFC 8693)
 - Service-to-service identity propagation (on-behalf-of vs. impersonation)
 - Eliminating static long-lived API keys
 - Least-privilege scoped machine tokens

@@ -2,9 +2,9 @@
 
 ## Research Strategy
 
-- Generative (problem framing) vs. formative (iterative refinement) vs. summative (benchmark) research phases
+- Generative vs. formative vs. summative research phases (problem framing vs. iterative refinement vs. benchmark)
 - Context of use specification (ISO 9241-210: users, goals, tasks, physical, technical, and social environments)
-- Attitudinal (stated beliefs) vs. behavioral (observed actions) triangulation
+- Attitudinal vs. behavioral triangulation (stated beliefs vs. observed actions)
 - Mixed-methods study design (qualitative root causes paired with quantitative prevalence)
 - Between-subjects vs. within-subjects study design (counterbalancing order, learning, and joint-evaluation effects)
 - Falsifiable research questions tied to concrete product decisions
@@ -22,11 +22,11 @@
 
 - Semi-structured interview protocol (neutral discussion guide, open-ended funneling, non-leading probes)
 - Switch interviews (anchoring on concrete past switching timelines over future hypotheticals)
-- Critical Incident Technique (CIT) (probing specific recent failures, workarounds, and high-friction episodes)
+- Critical Incident Technique / CIT (probing specific recent failures, workarounds, and high-friction episodes)
 - Contextual inquiry (master-apprentice observation in real work environments with artifact-anchored probing)
 - Field ethnography and naturalistic shadowing (uncovering tacit habits, interruptions, and offline workarounds)
 - Longitudinal diary studies (capturing recurring behaviors, triggers, and attitude drift over time)
-- Experience sampling method (ESM) (brief in-the-moment prompts minimizing recall distortion)
+- Experience sampling method / ESM (brief in-the-moment prompts minimizing recall distortion)
 - Comparative concept testing (multiple low-fidelity alternatives inviting honest trade-off critique)
 - Means-end laddering interviews (tracing surface feature preferences to underlying values and anxieties)
 - Participatory co-design workshops (surfacing mental models via collaborative sketching and artifact sorting)
@@ -37,7 +37,7 @@
 - Card sorting (open, closed, and hybrid studies analyzed via dendrograms and similarity matrices)
 - Tree testing (task success, directness, time on task, and first-click branch distribution)
 - Kano survey scoring (paired functional and dysfunctional items across must-be, one-dimensional, attractive, indifferent, and reverse categories)
-- MaxDiff (best-worst scaling) feature prioritization (eliminating Likert compression and straight-lining)
+- MaxDiff feature prioritization (best-worst scaling; eliminating Likert compression and straight-lining)
 - Conjoint choice-modeling studies (quantifying relative multi-attribute UX and feature utility)
 - Psychometrically sound survey design (balanced scales, avoiding double-barreled questions, randomized order, attention checks)
 - Top Tasks forced-choice voting surveys (identifying vital-few user goals from randomized candidate lists)
@@ -48,7 +48,7 @@
 
 ## Synthesis
 
-- Reflexive thematic analysis (inductive researcher-driven theme generation) vs. codebook thematic analysis (structured frameworks and inter-rater alignment)
+- Reflexive vs. codebook thematic analysis (inductive researcher-driven theme generation vs. structured frameworks and inter-rater alignment)
 - Affinity clustering and behavioral-archetype synthesis (goal-driven patterns over static demographics)
 - Information-power and thematic-saturation stopping criteria (diminishing novel failure modes across stratified segments)
 - Atomic research nuggets (traceable evidence units linking observations, insights, confidence tags, and actions)

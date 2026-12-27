@@ -2,9 +2,9 @@
 
 ## Flow Architecture
 
-- Golden path (macro value route) vs. happy path (error-free task path)
+- Golden path vs. happy path (macro value route vs. error-free task path)
 - Red routes (high-frequency, high-value critical user journeys)
-- Task flow (single linear goal) vs. user flow (branching multi-entry paths)
+- Task flow vs. user flow (single linear goal vs. branching multi-entry paths)
 - Flow topology selection (linear tunnel, hub-and-spoke, non-linear canvas)
 - Edge-case and failure recovery paths
 - Dead-end prevention and constructive fallback routing (expired links, revoked access, missing records)
@@ -26,7 +26,7 @@
 ## First-Time Onboarding
 
 - First-time user experience (FTUE)
-- Time-to-value (TTV) compression
+- Time-to-value / TTV compression
 - Gradual engagement (deferring account gates)
 - Template-seeded empty-state onboarding (blank-canvas mitigation)
 - Sample and demo data seeding
@@ -36,11 +36,11 @@
 
 ## Confirmation Safeguards
 
-- Protective (intentional) friction vs. accidental friction
+- Protective vs. accidental friction (intentional vs. unintended friction)
 - Blast-radius-scaled confirmation ladder (undo toast → inline confirm → typed confirmation)
 - Undo-first recovery over blocking confirmation dialogs
 - Undoable bulk-action flows
-- Destructive-action spatial separation and automaticity ("cry-wolf" dialog) prevention
+- Destructive-action spatial separation and automaticity prevention (avoiding "cry-wolf" dialogs)
 - Safe mid-flow cancellation and draft-preserving exit
 
 ## Journey Mapping

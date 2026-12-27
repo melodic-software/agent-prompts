@@ -1,9 +1,9 @@
 # Testing
 
-## Test Quality Pillars and Schools
+## Test Quality Pillars
 
 - Four unit-testing pillars (regression, refactoring, speed, clarity)
-- Classical (Detroit) vs. London (Mockist) school
+- Classical vs. London testing schools (Detroit vs. Mockist)
 - Observable behavior and final-state assertions
 - Eliminating tautological and change-detector tests
 - Independent test oracles
@@ -13,36 +13,42 @@
 - Test Pyramid, Testing Trophy, and Testing Honeycomb
 - Regression gates
 
-## Test Doubles, Contracts, and Legacy Pinning
+## Test Doubles
 
 - Test double taxonomy (dummy, stub, spy, mock, fake)
 - Managed vs. unmanaged out-of-process dependencies
 - Ephemeral containerized dependencies for real-infrastructure integration tests
+
+## Contract Characterization Testing
+
 - Characterization tests (pinning legacy behavior)
 - Approval testing and scrubbed golden / snapshot tests
 - Consumer-driven contract testing and provider verification
 - Schema evolution compatibility (backward, forward, full, transitive)
 - Executable architecture tests and evolutionary fitness functions
 
-## TDD Craft, Structure, and Hermeticity
+## Test-Driven Craft
 
 - Red-green-refactor TDD rhythm
 - Triangulation (generalizing from concrete examples)
 - Obvious implementation vs. fake-it-until-you-make-it
-- Arrange-Act-Assert (AAA) and Given-When-Then
-- System Under Test (SUT) behavioral specification naming
+- Arrange-Act-Assert / AAA and Given-When-Then
+- System Under Test behavioral specification naming (SUT)
 - Parameterized and table-driven tests
 - Expressive high-diagnostic assertions
 - Test data builders and Object Mothers
+- Paired positive/negative and presence/absence coverage
+
+## Test Hermeticity
+
 - Shared fixture lifecycle with per-test state isolation
 - Deterministic async synchronization (virtual clocks, explicit barriers, auto-waiting assertions)
 - Hermetic isolation (seeded RNG, ephemeral ports)
 - Isolated temporary directories and clean environment variables
-- Paired positive/negative and presence/absence coverage
 
-## QA Engineering and Test Design
+## QA Test Design
 
-- Session-Based Test Management (SBTM) exploratory charters
+- Session-Based Test Management exploratory charters (SBTM)
 - Equivalence partitioning and boundary-value analysis
 - Pairwise and t-wise combinatorial covering arrays
 - State-transition and decision-table test design
@@ -52,7 +58,7 @@
 - Bug-bar triage (severity vs. priority classification)
 - Remote-control driver (a program outside the one under test that presses its keys and reads its state)
 
-## Flake Taxonomy and Suite Hygiene
+## Suite Flake Hygiene
 
 - Async race conditions and shared mutable state flakes
 - Wall-clock, timezone drift, and port contention flakes

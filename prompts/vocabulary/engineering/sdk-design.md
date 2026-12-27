@@ -30,7 +30,7 @@
 - Pluggable HTTP and RPC transport abstraction
 - Pluggable credential and token-refresh hooks
 
-## Public Surface and Runtime Discipline
+## Public Surface Discipline
 
 - Hyrum's Law
 - Minimal stable public surface
@@ -38,6 +38,9 @@
 - Source vs. binary compatibility (ABI)
 - Minimal-dependency core
 - Tree-shakeability
+
+## Client Runtime Discipline
+
 - Lazy async pagination iterators
 - Safe idempotent retry with jittered backoff
 - Cancellation-token propagation

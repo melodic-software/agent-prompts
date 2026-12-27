@@ -1,6 +1,6 @@
 # Imitated Media
 
-## Drawing and Print
+## Graphic Media
 
 - Pencil drawing (thin dry strokes, shade hatched or softly rubbed, paper grain showing, darkest tone gray rather than black)
 - Wax-crayon drawing (thick broken strokes, wobbly edges, gaps with paper showing, as from a child's hand)
@@ -9,7 +9,7 @@
 - Technical drawing (ruled lines in a few fixed widths, dashed lines for hidden edges, measurements, empty ground; as a blueprint, white lines on blue)
 - Transit-map diagram (thick lines at fixed angles, plain signs with one meaning, much empty ground)
 - Woodcut / linocut (the raised surface prints and the carved parts stay paper-white: bold black shapes, angular lines, visible gouge marks, often a single ink)
-- Japanese color woodblock print / ukiyo-e print (clear flat contour lines, flat areas of color, hand-graded bands (bokashi) often in sky or water, flattened space)
+- Japanese color woodblock print / ukiyo-e print (clear flat contour lines, flat areas of color, hand-graded bokashi bands often in sky or water, flattened space)
 - Screen-printed poster (a few flat inks laid one over another through stencils, large simple shapes; inks slightly out of register or grainy when the handmade side should show)
 - Illuminated manuscript page (handwritten text with decorated initials and borders, small bright pictures, and gold leaf that catches the light)
 - Persian or early Mughal miniature painting (bright color and gold, even light without shadows, high viewpoint, little depth, fine patterns on cloth)
@@ -24,7 +24,7 @@
 - Painted figures (people built from many soft and hard tones, thin colored lines or none, as on a book cover)
 - Painted-over photographs or film frames (true faces and folds under brush marks, small detail wiped away, poses of actors)
 
-## Camera and Screen
+## Camera Media
 
 - Photographed backdrop (a real photograph is the place, with drawn or modeled figures in front that can look pasted on; in 1990s games digitized into coarse pixels)
 - Cinemagraph (a still picture in which one part moves in an endless loop)
@@ -35,6 +35,9 @@
 - Body camera / bodycam look (wide bent lens at chest height, sway as the wearer moves, sometimes blurred faces as in released police footage)
 - Television sports broadcast (high stadium camera, score graphics, close-ups, instant replays)
 - Augmented reality / camera passthrough (live camera picture of the player's own room or street with game things placed in it)
+
+## Screen Media
+
 - Broken signal / glitch art (shifted strips, wrong blocks, split colors, and static used on purpose)
 - Fake computer desktop / fake operating system (the game takes place on a made-up computer screen with windows, folders, and a pointer)
 - Early homemade web page (tiled backgrounds, blinking signs, counters, clashing type)

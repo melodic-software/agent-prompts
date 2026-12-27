@@ -1,17 +1,20 @@
 # Caching
 
-## Topologies and Write Policies
+## Cache Topologies
+
+- Multi-tier caching (in-process L1 vs. distributed L2)
+- Near-cache
+- Coherent vs. incoherent client caching
+
+## Cache Read-Write Strategies
 
 - Cache-aside (lazy loading)
 - Read-through
 - Write-through
 - Write-behind (write-back)
 - Refresh-ahead
-- Multi-tier caching (in-process L1 vs. distributed L2)
-- Near-cache
-- Coherent vs. incoherent client caching
 
-## Eviction and Admission Policies
+## Cache Replacement Policies
 
 - Least Recently Used (LRU)
 - Least Frequently Used (LFU)
@@ -24,23 +27,23 @@
 - Scan resistance
 - Hot-entry pinning
 
-## Expiration and Invalidation
+## Cache Invalidation
 
 - Cache invalidation
-- Time-To-Live (TTL) and TTL jitter
+- Time-To-Live expiration and jitter (TTL)
 - Sliding vs. absolute expiration
 - Explicit invalidation
 - Event-driven / CDC-driven invalidation
 - Versioned / generational cache keys
 - Content-addressed caching
-- Content-hashed (fingerprinted) asset cache-busting
+- Content-hashed asset cache-busting (fingerprinted)
 - Revalidated entry-point vs. immutable hashed-asset split
 - Schema-versioned cache serialization keys
 - Service-worker and client cache eviction on activation
 - Lease-based invalidation
 - Write-invalidate vs. write-update
 
-## Failure Modes and Stampede Defense
+## Cache Resilience
 
 - Cache stampede / thundering herd
 - Request coalescing
@@ -53,11 +56,11 @@
 - Cold-cache warmup / preheating
 - Stale-on-error fallback
 
-## HTTP and Edge Caching Semantics
+## HTTP Edge Caching
 
 - `Cache-Control` (`public`, `private`, `no-cache`, `no-store`, `immutable`)
 - Freshness lifetimes (`max-age`, `s-maxage`)
-- `ETag` (strong vs. weak) and conditional requests (`If-None-Match`)
+- `ETag` conditional requests (strong vs. weak validators, `If-None-Match`)
 - `If-Modified-Since` revalidation
 - `Vary` header normalization
 - `stale-while-revalidate` and `stale-if-error`

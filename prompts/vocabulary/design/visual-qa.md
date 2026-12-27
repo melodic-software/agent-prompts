@@ -17,7 +17,7 @@
 
 - Viewport breakpoint sweep
 - Container-width responsive sweep (constrained sidebar, drawer, and split-pane slots beyond viewport breakpoints)
-- Device pixel ratio (DPR) verification
+- Device pixel ratio / DPR verification
 - Color-scheme and contrast matrix (light, dark, `prefers-contrast`, `forced-colors`)
 - Density-mode matrix
 - RTL mirrored-layout sweep
@@ -32,7 +32,7 @@
 
 - Boundary-cardinality visual fixtures (zero, single, and maximum-density populations)
 - Ultra-long unbroken strings
-- Pseudolocalized, CJK, tall-diacritic, and mixed-direction (bidi) stress copy (30–50% expansion)
+- Pseudolocalized, CJK, tall-diacritic, and mixed-direction bidi stress copy (30–50% expansion)
 - Missing, broken, and slow-loading media
 - Extreme numeric magnitudes
 - Failure-state snapshot coverage (inline error, offline banner, degraded fallback)
@@ -45,6 +45,6 @@
 - Text clipping, truncation, and overlap sweep
 - Horizontal-overflow and unintended-scrollbar sweep (zero unexpected x-axis scroll at 320px reflow)
 - Focus-ring visibility and non-obscuration sweep (WCAG 2.4.11 focus not obscured, 2.4.13 ≥2px perimeter and ≥3:1 contrast)
-- Color-vision deficiency (CVD) simulation audit (protanopia, deuteranopia, tritanopia, grayscale discriminability)
+- Color-vision deficiency / CVD simulation audit (protanopia, deuteranopia, tritanopia, grayscale discriminability)
 - Favicon, maskable app-icon, and link-unfurl preview verification (light/dark tabs, Open Graph `og:*` crop safe zones)
 - Pre-merge visual sign-off gate (visual-diff review paired with token-parity check)

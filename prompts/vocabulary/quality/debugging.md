@@ -20,7 +20,7 @@
 - Runtime memory and concurrency sanitizers (ASan, UBSan, TSan, MSan, LSan)
 - Record-and-replay / time-travel debugging (one run of a program is recorded, then repeated exactly and stepped through forward or backward)
 
-## Fault and Defect Taxonomy
+## Defect Taxonomy
 
 - Bohrbug (deterministic fault)
 - Heisenbug (observer- or timing-sensitive fault)
@@ -28,24 +28,27 @@
 - Schroedinbug (latent defect exposed by inspection)
 - Aging-related bug (leaks, handle exhaustion, state drift)
 - Crash vs. hang (the program ends vs. it still runs but no longer answers)
-- Off-by-one (fencepost) error
+- Off-by-one error (fencepost)
 - Race condition and data race
 - Time-of-Check to Time-of-Use (TOCTOU)
 - Floating-point and rounding drift
 - Clock, timezone, DST, and leap-year boundary defects
-- Character encoding and normalization (mojibake) defects
+- Character encoding and normalization defects (mojibake)
 - Environment, cache, and configuration drift
 
-## Root-Cause Isolation and Anti-Patterns
+## Root-Cause Isolation
 
 - Symptom vs. root-cause separation
 - 5 Whys causal inquiry
 - Fault Tree Analysis (FTA)
-- Ishikawa (Fishbone) diagrams
+- Ishikawa diagrams (Fishbone)
 - Environment health verification before bug classification
 - Baseline regression comparison
 - Failing-first regression test pinning
 - Consecutive multi-run flake verification
+
+## Debugging Anti-Patterns
+
 - Shotgun debugging anti-pattern
 - Blind retry-loop grinding
 - Cargo-cult fixes

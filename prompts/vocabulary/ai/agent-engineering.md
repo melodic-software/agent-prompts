@@ -1,6 +1,6 @@
 # Agent Engineering
 
-## Agent-Computer Interface (ACI) and Tools
+## Agent-Computer Interface
 
 - General simple-interface tools vs. boundary-enforcing narrow tools
 - Unambiguous tool names and schemas
@@ -24,7 +24,7 @@
 - KV-cache prefix stability (static prefix, dynamic suffix)
 - Instruction adherence and anti-bloat pruning (sentence deletion test)
 
-## Orchestration Topologies and Patterns
+## Orchestration Topologies
 
 - Deterministic workflows vs. autonomous agent loops
 - Prompt chaining
@@ -47,11 +47,11 @@
 - Skill compression (shifting craft from mechanics to judgment)
 - Reusable project run-skill and smoke-harness distillation
 
-## Guardrails and Enforcement
+## Execution Guardrails
 
 - Shift left (moving recurring agent fixes into types, lints, tests)
 - Deterministic enforcement ladder (code, schemas, evals, prose)
 - Bounded execution budgets (step, token, wall-clock, cost caps)
 - Loop, retry-thrash, and stall detection
-- Human-in-the-loop (HITL) approval gates for irreversible actions
+- Human-in-the-loop approval gates for irreversible actions (HITL)
 - Reversibility-calibrated autonomous stewardship and noop backoff

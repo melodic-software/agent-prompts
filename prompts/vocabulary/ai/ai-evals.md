@@ -1,6 +1,6 @@
 # AI Evals
 
-## Error Analysis and Failure Taxonomy
+## Error Analysis
 
 - Bottom-up error analysis (raw execution trace inspection)
 - Open coding (domain notes on first upstream failure)
@@ -8,23 +8,26 @@
 - Pareto failure prioritization before writing graders
 - Eval failure triage (grader bug, rubric, scaffold, noise, model)
 
-## Datasets and Eval Lifecycle
+## Evaluation Datasets
 
 - Golden evaluation datasets
 - Deterministic sandbox reset fixtures
 - Synthetic edge-case augmentation
 - Stratified train, validation, and holdout splits
 - Benchmark contamination and data leakage prevention
-- Distribution shift detection
 - Production-trace-to-golden-eval flywheels
 - Cross-session recurrence mining (promoting recurring corrections across sessions)
+
+## Evaluation Lifecycle
+
+- Distribution shift detection
 - Capability evals vs. regression evals
 - Eval saturation (loss of discriminative power)
 - Adversarial and out-of-distribution stress slices
 - Subgroup and slice-level evaluation disaggregation
 - Sanity bounds (perfect passes, garbage fails, totals sum)
 
-## Stochastic Metrics and Experimental Rigor
+## Stochastic Metrics
 
 - `pass@k` (capability across `k` independent attempts)
 - `pass^k` (production consistency across `k` consecutive trials)
@@ -35,17 +38,20 @@
 - Trace-level latency and token-cost profiling
 - Cost-latency-quality Pareto frontier tracking
 
-## Grading Architecture and Judge Calibration
+## Grading Architecture
 
 - Three-tier grader hierarchy (code assertions, model judges, humans)
 - Binary pass/fail criteria over noisy Likert scales
 - Reference-based vs. reference-free evaluation
 - Pointwise vs. pairwise preference comparison
-- Postcondition (outcome) vs. trajectory (process) grading
+- Postcondition vs. trajectory grading (outcome vs. process)
 - Baseline-vs.-candidate trajectory pairwise grading
 - Causal-attribution defect matching (root cause and defect, not line alone)
 - Reason-first judge grading with closest-miss explanation
 - Fail-closed uncertain-match abstention
+
+## Judge Calibration
+
 - Judge biases (position, verbosity, self-preference, sycophancy)
 - Rubric drift detection
 - Judge calibration metrics (TPR, TNR, precision, recall)

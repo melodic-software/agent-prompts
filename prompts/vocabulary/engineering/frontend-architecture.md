@@ -2,9 +2,9 @@
 
 ## Rendering Models
 
-- Client-Side Rendering (CSR) vs. Server-Side Rendering (SSR)
-- Static Site Generation (SSG) and Incremental Static Regeneration (ISR)
-- Multi-Page Application (MPA) vs. Single-Page Application (SPA) hybrid transitions (cross-document View Transitions)
+- Client-Side vs. Server-Side Rendering (CSR vs. SSR)
+- Static Site Generation and Incremental Static Regeneration (SSG, ISR)
+- Multi-Page vs. Single-Page Application hybrid transitions (MPA vs. SPA, cross-document View Transitions)
 - Hypermedia-driven HTML-over-the-wire partial DOM swapping
 - Streaming SSR with out-of-order HTML chunk flushing
 - Async render boundaries (eager static shell with deferred streaming fallbacks)
@@ -34,7 +34,7 @@
 
 ## Styling Architecture
 
-- CSS cascade layers (`@layer`) and specificity-ceiling discipline
+- CSS cascade layers and specificity-ceiling discipline (`@layer`)
 - CSS `@scope` proximity scoping (donut scoping with upper and lower DOM bounds)
 - Scoped stylesheets vs. atomic utility CSS vs. zero-runtime extraction
 
@@ -63,7 +63,7 @@
 
 - Route-based and interaction-triggered code splitting (dynamic `import()`)
 - ES module static analysis, side-effect flags, and dead-code tree shaking
-- Native browser Import Maps (`<script type="importmap">`) for runtime module resolution
+- Native browser Import Maps for runtime module resolution (`<script type="importmap">`)
 - Target-environment layering (inside each feature, code is sorted by where it runs: everywhere, browser, or Node; each layer may use only itself and the one that runs everywhere)
 - Server/edge-side fragment composition (Edge-Side Includes, streaming micro-frontend assembly)
 - Micro-frontend composition (build packages, runtime federation, Web Components, iframes)

@@ -6,7 +6,7 @@
 - POUR principles (Perceivable, Operable, Understandable, Robust)
 - WCAG 2.2 AA / AAA conformance
 - EN 301 549 and regulatory conformance (European Accessibility Act, ADA, Section 508)
-- Accessibility Conformance Report (ACR) and WCAG-EM evaluation methodology
+- Accessibility Conformance Report / ACR and WCAG-EM evaluation methodology
 - Shift-left verification triad (automated lint, keyboard sweep, manual assistive-tech testing)
 - Bolt-on accessibility overlay rejection (remediation at source markup and interaction)
 - Permanent, temporary, and situational disabilities
@@ -17,7 +17,7 @@
 - DOM reading order vs. visual layout parity (Meaningful Sequence, WCAG 1.3.2)
 - Programmatic input purpose (autocomplete tokens for user data, WCAG 1.3.5)
 - Color-independent redundant encodings (shape, icon, pattern, text)
-- Text contrast (4.5:1 normal, 3:1 large, WCAG 1.4.3) and non-text UI contrast (3:1, WCAG 1.4.11)
+- Text and non-text UI contrast (4.5:1 normal text and 3:1 large text, WCAG 1.4.3; 3:1 non-text UI, WCAG 1.4.11)
 - Dynamic type and 200% text resize without loss of content or functionality
 - Viewport reflow at 320 CSS px / 400% zoom (single-axis scroll except 2D-essential layouts, WCAG 1.4.10)
 - Text spacing override resilience (1.5× line height, 2× paragraph, 0.12em letter, 0.16em word, WCAG 1.4.12)
@@ -36,7 +36,7 @@
 - Zero keyboard focus traps
 - Character Key Shortcuts safeguard (disable, remap, or focus-only for single-key shortcuts, WCAG 2.1.4)
 - Logical programmatic and visual focus order
-- Focus Visible (WCAG 2.4.7) and Focus Appearance (>=2 CSS px perimeter, >=3:1 contrast change, WCAG 2.4.13)
+- Focus Visible and Focus Appearance (visible indicator, WCAG 2.4.7; >=2 CSS px perimeter and >=3:1 contrast change, WCAG 2.4.13)
 - Focus Not Obscured (sticky headers, footers, banners, WCAG 2.4.11)
 - Bypass Blocks (skip-to-main-content links and landmark jumps, WCAG 2.4.1)
 - Descriptive page titles and SPA route-change focus and announcement management (WCAG 2.4.2)
@@ -45,7 +45,7 @@
 - Vestibular safety and interaction-animation opt-out (WCAG 2.3.3, `prefers-reduced-motion`)
 - Single-pointer alternatives for multipoint and path-based gestures (WCAG 2.5.1)
 - Dragging Movements single-pointer alternative (WCAG 2.5.7)
-- Target Size Minimum (24×24 CSS px or 24 px spacing, WCAG 2.5.8) and Enhanced (44×44 CSS px, WCAG 2.5.5)
+- Target Size Minimum and Enhanced (24×24 CSS px or 24 px spacing, WCAG 2.5.8; 44×44 CSS px enhanced, WCAG 2.5.5)
 - Pointer Cancellation (up-event activation, abort, undo, or reversal, WCAG 2.5.2)
 - Motion actuation UI fallback and disable control (WCAG 2.5.4)
 
@@ -63,7 +63,7 @@
 ## Robust Semantics
 
 - Native semantic platform controls first
-- WAI-ARIA Authoring Practices Guide (APG) composite widget contracts
+- WAI-ARIA Authoring Practices Guide / APG composite widget contracts
 - Logical heading hierarchy (nested ranks without skipped descending levels, WCAG 1.3.1 / 2.4.6)
 - Landmark regions (`banner`, `navigation`, `main`, `search`, `complementary`, `contentinfo`; unique labels for repeated landmarks or `region`)
 - Programmatic name, role, value, and state

@@ -1,6 +1,6 @@
 # Concept Art
 
-## Ideation, Thumbnails, and Iteration Craft
+## Visual Ideation
 
 - Rapid silhouette exploration (solid-fill shape thumbnails testing outer read before interior detail)
 - Two-value notan studies (pure black-and-white graphic balance comps stripping away grayscale noise)
@@ -13,7 +13,7 @@
 - Tangent avoidance (eliminating accidental edge alignments that collapse foreground-background depth)
 - Contour vs. interior line-weight hierarchy (bold outer silhouette, medium overlap planes, fine internal details)
 
-## Character and Creature Production Sheets
+## Figure Production Sheets
 
 - Proportion canons (head-count grids and deliberate heroic or stylized anatomical distortion ratios)
 - Line of action (unified dynamic C- or S-curve thrust anchoring pose energy and intent)
@@ -26,9 +26,9 @@
 - Action-pose and silhouette-in-motion key sheets demonstrating character personality and weapon ergonomics
 - Creature comparative-anatomy grounding (skeletal leverage, center of gravity, and believable locomotion mechanics)
 
-## Environment Design and Perspective Staging
+## Environment Staging
 
-- Foreground, midground, and background (FG/MG/BG) depth-plane staging for immediate spatial legibility
+- Foreground, midground, and background depth-plane staging for immediate spatial legibility (FG/MG/BG)
 - Atmospheric perspective tiers (progressive contrast compression, desaturation, and sky-key tinting over distance)
 - Perspective vs. orthographic axonometric projection (1-, 2-, and 3-point linear and curvilinear perspective with converging vanishing points vs. parallel isometric projection with equal foreshortening of three principal axes; note that isometric-looking game cameras may still use narrow-FOV perspective)
 - Horizon-line emotional framing (low horizon conveying monumentality vs. high horizon conveying strategic overview)
@@ -41,7 +41,7 @@
 - Set-dressing vignette callouts establishing lived-in prop clusters and local storytelling accents
 - Time-of-day and weather-state key-art passes defining lighting shifts across a single location
 
-## Production Callouts and Hybrid Workflows
+## Production Handoff
 
 - Material and finish callout sheets specifying albedo, roughness, metallic response, translucency, and micro-grain
 - Wear, patina, and environmental-aging maps detailing edge chips, grime pockets, sun fade, and corrosion

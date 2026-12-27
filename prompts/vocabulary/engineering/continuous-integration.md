@@ -1,6 +1,6 @@
 # Continuous Integration
 
-## Version Control and Branching Discipline
+## Branching Discipline
 
 - Trunk-Based Development (TBD)
 - Short-lived feature branches
@@ -11,7 +11,7 @@
 - Linear atomic commit history
 - Protected default branches and green-main discipline
 
-## Runner Execution and Flake Hygiene
+## Runner Execution
 
 - Ephemeral clean-slate CI runners
 - Monorepo vs. polyrepo CI orchestration
@@ -19,7 +19,7 @@
 - Flake quarantine, bounded retry budgets, and deterministic test isolation
 - Reproducible container-pinned runner images
 
-## Pipeline Architecture and Feedback
+## Pipeline Architecture
 
 - Continuous Integration (CI)
 - Tiered verification pipelines (PR vs. main vs. nightly)
@@ -33,7 +33,7 @@
 - Artifact retention lifecycles
 - Auto-cancellation of superseded runs
 
-## Runner Isolation and Credential Mechanics
+## Runner Security Isolation
 
 - Short-lived federated OIDC credentials
 - Signed commits and release tags

@@ -1,10 +1,10 @@
 # Cryptography
 
-## Security Properties and Primitives
+## Cryptographic Primitives
 
 - Confidentiality, integrity, authenticity, and non-repudiation
 - Symmetric encryption
-- Asymmetric (public-key) cryptography
+- Asymmetric cryptography (public-key)
 - Authenticated Encryption with Associated Data (AEAD)
 - Unauthenticated mode hazards (ECB, CBC malleability, encrypt-and-MAC)
 - Message Authentication Codes (HMAC)
@@ -14,7 +14,7 @@
 - Length-extension attacks
 - Encryption in transit, at rest, and in use
 
-## Key Derivation and Randomness
+## Key Derivation
 
 - Key Derivation Functions (HKDF extract-and-expand)
 - Salted memory-hard password KDFs (Argon2id, scrypt)
@@ -25,7 +25,7 @@
 - Nonce / IV uniqueness and reuse hazards
 - Domain separation
 
-## Public Key Infrastructure and Protocols
+## Public Key Infrastructure
 
 - Public Key Infrastructure (PKI)
 - X.509 certificate chains and trust anchors
@@ -36,9 +36,9 @@
 - Perfect Forward Secrecy (PFS)
 - Post-compromise security
 - Hybrid classical and post-quantum key exchange and signatures (ML-KEM, ML-DSA)
-- Threshold cryptography and multi-party computation (MPC) signing
+- Threshold cryptography and multi-party computation signing (MPC)
 
-## Key and Secret Lifecycle
+## Key Lifecycle
 
 - Envelope encryption (DEK wrapped by KEK)
 - Hardware-backed root of trust (HSM / KMS)

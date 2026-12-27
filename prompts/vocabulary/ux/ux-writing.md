@@ -18,7 +18,7 @@
 
 ## Voice Register
 
-- Voice (consistent identity) vs. tone (contextual empathy)
+- Voice vs. tone (consistent identity vs. contextual empathy)
 - Tone-of-voice dimensions (formal/casual, serious/funny, respectful/irreverent, enthusiastic/matter-of-fact)
 - Emotional-journey tone spectrum (calibrating warmth and gravity across onboarding, success, and failure)
 - Grammatical-person consistency ("My" ownership vs. "Your" assistant pronoun discipline)

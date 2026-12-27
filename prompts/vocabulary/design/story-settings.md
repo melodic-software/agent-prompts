@@ -1,6 +1,6 @@
 # Story Settings
 
-## Historical and Regional Sources
+## Cultural Periods
 
 - High and late medieval Europe (about 1000 to 1500: mail, heraldic shields, timber frames, thatch, stone castles)
 - Baroque (gilded altars, twisted columns, deep cloth folds, ornament on every wall, strong light in dark rooms)
@@ -15,7 +15,7 @@
 - Traditional cultural expressions (designs, signs, and crafts that belong to an Indigenous or local community; made by them or with them)
 - Ruins of grand buildings (broken arches, domes, and statues, dust and rubble; noble and destroyed at once)
 
-## Imagined Futures and Machines
+## Speculative Futures
 
 - Steampunk (Victorian and Edwardian dress and engineering pushed into invented steam machines: brass, rivets, gears, gauges, pipes, leather)
 - Atomic Age / Googie retrofuture (about 1945 to 1970: starbursts, boomerangs, atom shapes, fins, upswept roofs, saucers, cheerful advertising; also called atompunk)
@@ -26,12 +26,12 @@
 - Y2K aesthetic (late 1990s to early 2000s: blobby electronics, chrome, silver, gradients, tight shiny clothes, wraparound sunglasses)
 - 1990s techno and rave graphics (record sleeves and flyers: loud flat colors, bold or tiny technical lettering, invented company logos, dense repeated lines)
 
-## Dry Land and Its Weather
+## Arid Landscapes
 
 - Mesa vs. butte (broad flat-topped mountain with at least one steep side vs. smaller one with steep slopes on all sides)
 - Haboob (a dust or sand storm whose front edge arrives as a high wall; sight drops fast and the wind rises)
 
-## Street, Stage, and Dream Logic
+## Expressive Worlds
 
 - Graffiti street style (painted letters, stickers, sneakers, caps, headphones, loud patterns)
 - Circus and harlequin (striped tents, diamond patterns, ruffs, clowns, large old letters)

@@ -18,7 +18,7 @@
 
 ## Human Error Prevention
 
-- Skill-, rule-, and knowledge-based (SRK) error levels
+- Skill-, rule-, and knowledge-based error levels (SRK)
 - Slips (execution errors)
 - Lapses (memory errors)
 - Mistakes (intention and planning errors — rule-based, knowledge-based)
@@ -33,18 +33,18 @@
 - Heuristic evaluation
 - Cognitive walkthrough
 - Pluralistic walkthrough (joint user, designer, and developer prototype review)
-- Practical Usability Rating by Experts (PURE) friction scoring
+- Practical Usability Rating by Experts / PURE friction scoring
 - Defect severity rating (frequency × impact × persistence)
 - Moderated vs. unmoderated usability testing (live observation vs. unassisted recorded sessions)
 - Realistic non-leading task scenarios (goal-based prompts free of UI label leakage)
 - Usability problem-discovery curve (small iterative formative cohorts vs. powered summative benchmarks)
 - Assistive-technology usability testing (screen readers, switch access, voice control)
 - Think-aloud protocol (concurrent for qualitative discovery; retrospective for uncorrupted time-on-task)
-- Rapid Iterative Testing and Evaluation (RITE) (fix clear defects between participants and retest)
+- Rapid Iterative Testing and Evaluation / RITE (fix clear defects between participants and retest)
 - Guerrilla testing
 - First-click testing
 - Five-second test (first-impression clarity and visual recall)
-- Keystroke-Level Model (KLM) / GOMS efficiency modeling (analytical execution-time prediction for frequent workflows)
+- Keystroke-Level Model / KLM / GOMS efficiency modeling (analytical execution-time prediction for frequent workflows)
 - Dogfooding and friction logging
 - Paper-cut usability audits
 
@@ -52,7 +52,7 @@
 
 - ISO 9241-11:2018 usability model (effectiveness, efficiency, satisfaction in a specified context of use)
 - Five usability quality components (learnability, efficiency, memorability, errors, satisfaction)
-- Task completion (success) rate
+- Task completion / success rate
 - Assisted vs. unassisted task success (separating independent completion from moderator-rescued completion)
 - Time on task
 - User error rate

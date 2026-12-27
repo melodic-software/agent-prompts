@@ -5,7 +5,7 @@
 - Soundness vs. completeness tradeoffs
 - False positives vs. false negatives (precision vs. recall)
 - Intraprocedural vs. interprocedural dataflow analysis
-- Control-flow graph (CFG) and call-graph precision (CHA, RTA, k-CFA)
+- Control-flow graph and call-graph precision (CFG, CHA, RTA, k-CFA)
 - Points-to and alias analysis (Andersen inclusion-based vs. Steensgaard unification-based)
 - Taint analysis (source-to-sink tracking and sanitizers)
 - Reachability, liveness, and dead-code analysis
@@ -34,11 +34,11 @@
 - Taint-tracked and capability-annotated type rules
 - Branded and nominal wrapper checker rules
 
-## Security Scanning, Exchange Formats, and Governance
+## Static Analysis Governance
 
 - SAST (Static Application Security Testing)
 - SCA (Software Composition Analysis)
-- SARIF (Static Analysis Results Interchange Format) findings exchange
+- Static Analysis Results Interchange Format findings exchange (SARIF)
 - Shrinking ratchets (monotonic baseline tightening)
 - Custom AST lint and import-boundary rules
 - Deterministic enforcement ladder (design, static analysis, tests, prose)

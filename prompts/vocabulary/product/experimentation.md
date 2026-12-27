@@ -1,6 +1,6 @@
 # Experimentation
 
-## Metric Architecture and Product Analytics
+## Metric Architecture
 
 - North Star metric
 - Actionable input drivers vs. vanity metrics
@@ -8,7 +8,10 @@
 - Guardrail and counter-metrics
 - Goodhart's Law
 - Leading vs. lagging indicators
-- Stickiness (`DAU/MAU` ratio) and power-user L-ness curve
+
+## Product Analytics
+
+- Stickiness `DAU/MAU` ratio and power-user L-ness curve
 - N-day, unbounded, and bracket retention
 - Kaplan–Meier survival and churn curves
 - Activation and conversion funnels
@@ -26,7 +29,7 @@
 - Interleaving experiments (ranking and search evaluation)
 - Multi-armed bandits
 
-## Statistical Pitfalls and Integrity
+## Statistical Integrity
 
 - Sample Ratio Mismatch (SRM)
 - Peeking and optional-stopping inflation
@@ -37,10 +40,13 @@
 - Simpson's paradox
 - Network interference and spillover (cluster randomization)
 
-## Quasi-Experiments and Learning Loops
+## Quasi-Experiments
 
 - Geo-lift and switchback quasi-experiments
-- Difference-in-differences (DiD) causal estimation
+- Difference-in-differences causal estimation (DiD)
 - Holdout groups and long-term effect measurement
+
+## Learning Loops
+
 - Qualitative-plus-quantitative post-launch outcome reviews
 - Structured customer feedback loops

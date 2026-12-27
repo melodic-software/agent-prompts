@@ -1,6 +1,6 @@
 # CLI Design
 
-## Human and Machine Parity
+## Output Stream Parity
 
 - Human-first default output
 - Structured machine-readable output (`--json`, `--format`)
@@ -10,7 +10,7 @@
 - Pipe composability
 - Stream-filter ergonomics
 
-## Grammar, Configuration, and Exit Codes
+## Command Interface Contract
 
 - POSIX and GNU flag conventions (`--long`, `-s`)
 - End-of-options sentinel (`--`)
@@ -25,19 +25,22 @@
 - `--version` and build-metadata reporting
 - Subcommand and flag deprecation warnings
 
-## Safety and Terminal Hygiene
+## Execution Safety
 
 - Non-interactive and CI safety
 - Interactive prompt timeout and non-TTY fallbacks
 - Explicit confirmation flags (`--yes`, `--force`)
 - Safe mutability (`--dry-run`, preview diffs)
 - Idempotent command re-execution
+- Graceful `SIGINT` and `SIGTERM` cleanup
+- Secret redaction from `argv`, logs, and shell history
+- Secret input via stdin or file descriptors
+
+## Terminal Hygiene
+
 - `NO_COLOR` and `FORCE_COLOR` conventions
 - ANSI color and OSC 8 hyperlink capability negotiation
 - Terminal environment variables (`TERM`, `PAGER`, `EDITOR`)
 - XDG Base Directory specification
 - Non-TTY suppression of spinners, progress bars, and pagers
 - Stderr-bound progress telemetry preserving clean stdout pipes
-- Graceful `SIGINT` and `SIGTERM` cleanup
-- Secret redaction from `argv`, logs, and shell history
-- Secret input via stdin or file descriptors

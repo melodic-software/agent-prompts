@@ -1,11 +1,14 @@
 # Gamification
 
-## Motivation Taxonomies and Progression
+## Motivation Foundations
 
 - Hexad and Bartle participant motivation taxonomies
 - Pointsification anti-pattern rejection (avoiding hollow badges over intrinsic value)
+
+## Progression Systems
+
 - Ethical progression pacing (non-coercive cadence without manipulative grind)
-- Experience points (XP) and leveling curves
+- Experience points / XP and leveling curves
 - Skill trees and unlockable branches
 - Mastery tiers and skill leagues
 - Onboarding quests and guided milestones
@@ -15,7 +18,7 @@
 - Prestige and voluntary reset loops
 - Visible skill rubrics and mastery criteria
 
-## Rewards and Reinforcement Schedules
+## Reward Mechanics
 
 - Badges and achievement tokens
 - Fixed-ratio reinforcement schedules
@@ -28,7 +31,7 @@
 - Meaningful reward choice
 - Extrinsic crowding-out mitigation
 
-## Streaks, Cadence, and Recovery Mechanics
+## Cadence Mechanics
 
 - Daily and weekly activity streaks
 - Streak freezes and grace shields
@@ -39,11 +42,14 @@
 - Rest days and anti-burnout pacing
 - Non-punitive lapse handling
 
-## Social Mechanics and Fair-Play Boundaries
+## Social Mechanics
 
 - Opt-in leaderboards and matched cohort brackets
 - Cooperative goals and team challenges
 - Peer recognition and kudos
 - Social accountability partners
+
+## Fair-Play Boundaries
+
 - Cosmetic vs. functional utility boundaries
 - Anti-farming and anti-gaming safeguards

@@ -27,7 +27,7 @@
 - High-cardinality, high-dimensionality unknown-unknowns exploration
 - Anomaly detection
 
-## Signal Quality and Cost Control
+## Telemetry Governance
 
 - Correlation IDs
 - Cardinality control
@@ -43,15 +43,18 @@
 - Signal-to-noise ratio
 - Telemetry unit cost awareness
 
-## Probing, Visibility, and Alerting
+## Active Probing
 
 - Synthetic monitoring / black-box probing
 - Real User Monitoring (RUM)
 - White-box vs. black-box telemetry
 - Heartbeat / dead-man's-switch monitoring
+- In-kernel bytecode observability (low-overhead syscall/network tracing)
+
+## Operational Alerting
+
 - Symptom-based paging over cause-based alerts
 - SLO burn-rate alerting and error-budget telemetry
 - Alert fatigue prevention
 - Actionable runbook links
 - Alert deduplication, grouping, and inhibition
-- In-kernel bytecode observability (low-overhead syscall/network tracing)

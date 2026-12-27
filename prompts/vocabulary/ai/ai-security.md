@@ -1,6 +1,6 @@
 # AI Security
 
-## Prompt Injection, Instruction Hierarchy, and Input Defenses
+## Prompt Injection Defenses
 
 - Instruction-hierarchy enforcement (system, developer, user, data)
 - Direct prompt injection and multi-turn jailbreak resistance
@@ -12,7 +12,7 @@
 - Dual-LLM privilege separation (quarantined reader vs. planner)
 - Improper output handling (blocking downstream XSS, SQLi, and RCE)
 
-## Agentic Threats, Tool Abuse, and Runtime Containment
+## Agentic Threat Vectors
 
 - Agent goal hijacking and loop objective drift (OWASP Agentic risks)
 - Persistent memory, retrieval-index, and cross-session context poisoning
@@ -20,13 +20,16 @@
 - Delegated-identity and confused-deputy tool abuse prevention
 - Artifact-scope confinement (blocking out-of-scope recipient redirects)
 - Covert-channel data exfiltration (image beacons, URL parameter leaks)
+
+## Runtime Containment
+
 - Tiered action-classifier policy (allow, overridable deny, absolute deny)
 - Four-axis policy-rule audit (clarity, completeness, conflicts, actionability)
 - Ephemeral agent sandboxing and least-privilege capability scoping
 - Input and output guardrail classifiers (policy and attack detection)
 - PII, credential, and secret egress filtering across prompts and tools
 
-## Data Poisoning, Model Theft, and Privacy Leakage
+## Model Integrity Threats
 
 - Pretraining, fine-tuning, and retrieval-corpus poisoning attacks
 - Sleeper backdoors and conditional triggers surviving safety tuning
@@ -37,14 +40,14 @@
 - Weight supply-chain integrity (safe tensor formats avoiding pickle RCE)
 - Multi-tenant inference isolation (KV-cache timing side channels)
 
-## Adversarial Red-Teaming, Alignment Safety, and Provenance
+## Safety Assurance
 
 - Automated adversarial red-teaming and jailbreak regression suites
 - Safety evaluation tradeoffs (attack success vs. false-refusal rates)
 - Deceptive alignment, eval awareness, and capability sandbagging
 - Specification gaming, reward hacking, and covert scheming evals
 - Mechanistic interpretability (linear probes for deception and intent)
-- Sparse Autoencoders (SAEs) for monosemantic feature circuit auditing
+- Sparse Autoencoders for monosemantic feature circuit auditing (SAEs)
 - Activation steering and representation engineering for behavior control
 - Statistical text watermarking (greenlist token-bias detection vs. paraphrasing)
 - Imperceptible media watermarking and C2PA synthetic-media provenance

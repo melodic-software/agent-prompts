@@ -28,7 +28,7 @@
 - Spatial stability (no control shift under pointer)
 - Keyboard-first shortcuts and command palettes
 - Haptic confirmation (discrete selection, impact, and notification pulses)
-- Switch (immediate apply) vs. checkbox (deferred submit) semantics
+- Switch vs. checkbox semantics (immediate apply vs. deferred submit)
 
 ## Perceived Responsiveness
 

@@ -1,6 +1,6 @@
 # Code Review
 
-## Change Packaging and Ergonomics
+## Change Packaging
 
 - Small single-concern diffs
 - Stacked diffs and stacked change sets
@@ -36,15 +36,18 @@
 - Independent false-positive filtering (exclusions, precedents, confidence)
 - Rework regression re-verification
 
-## Review Culture and Governance
+## Review Etiquette
 
 - Conventional Comments (`issue:`, `suggestion:`, `question:`, `nit:`)
 - Blocking vs. non-blocking comment labels
 - Full-fix-only inline code suggestions
 - Automation-first style enforcement
-- Rubber-stamping (LGTM) anti-pattern
+- Rubber-stamping anti-pattern (LGTM)
 - Bikeshedding (Law of Triviality)
 - Nitpick fatigue and review bottlenecks
+
+## Review Governance
+
 - Explicit code ownership manifests
 - Risk-tiered approval gates
 - Review-policy trust boundary (untrusted configs; blocking suppressions)

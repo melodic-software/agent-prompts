@@ -8,7 +8,7 @@
 - Explanation (understanding-oriented)
 - Quadrant isolation
 
-## Specifications and Decision Records
+## Engineering Specifications
 
 - Architecture Decision Records (ADRs)
 - Request for Comments (RFCs)
@@ -30,7 +30,7 @@
 - Disambiguating prepositions and pronouns
 - Consistent spelling and technical naming
 
-## Docs-as-Code and Anti-Rot Hygiene
+## Docs-as-Code Hygiene
 
 - Co-located versioned documentation
 - Single-source generated reference
