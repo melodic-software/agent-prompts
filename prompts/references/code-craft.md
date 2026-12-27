@@ -14,7 +14,7 @@ Read before writing or refactoring code, designing domain models, public APIs, a
 ## Naming Precision
 
 - **Practice concrete, single-concern naming:** Name strictly by concrete purpose—avoid cute metaphors, cryptic abbreviations, catch-all suffixes (`Helper`, `Util`, `Manager`, `Data`, `Info`), and names tied to mutable facts (titles, dates, places, tools). Treat `and`/`or` across files, types, methods, tests, and headings as an SRP smell unless the domain concept is atomic.
-- **Name every value once (strict):** Give each meaningful literal (limit, timeout, key, event, address, size, pattern) a named constant or setting where it belongs, and import it everywhere else, so no fact has two homes. Treat a pattern repeated in any file type (config, schema, workflow, docs) as the same fault. Self-evident values (`0`, `1`, an index) and literal expected values in tests stay inline.
+- **Name every value once (strict):** Give each meaningful literal (limit, timeout, key, event, address, size, pattern) a named constant or setting where it belongs, and import it everywhere else, so no fact has two homes. Treat one fact or rule repeated in any file type (config, schema, workflow, docs) as the same fault; look-alike lines that change for different reasons may stay. Self-evident values (`0`, `1`, an index) and literal expected values in tests stay inline.
 - **Give one term one meaning:** Use the glossary's word for a concept in talk, code, and files. Where a word has a second meaning nearby, spell out which one (`gameVersion`, `assetVersion`); leave it bare only where the context settles it.
 - **Write readable predicates and match vetted house exemplars:** Express multi-clause branching as affirmative, subject-first domain predicates without tangled inline negations. Match vetted house patterns via `2`–`5` independent exemplars across modules rather than cloning legacy anti-patterns, verify why existing code exists before deleting it (Chesterton's fence), and apply a scoped Boy Scout Rule within touched lines.
 
@@ -36,7 +36,7 @@ Read before writing or refactoring code, designing domain models, public APIs, a
 ## Interface Craft
 
 - **Model exhaustive UI states and prioritize user delight:** Choose user delight over implementation convenience—ship fewer polished features over sprawling rough ones, and justify every visible control. Separate dumb presentational components from stateful containers, model async views as an exhaustive 4-state union (`Loading | Empty | Failed(message, traceId) | Loaded(value)`), match feedback to risk (pessimistic confirm on destructive/financial actions; optimistic rollback on reversible ones), prefer Baseline CSS over JS where equal, and build semantic keyboard-first forms (verified with accessibility linters, preserved input on validation error, double-submit guards).
-- **Leave nothing hidden from an agent:** Let it read a running app as text (inputs, state, events, logs, metrics, traces, CPU, memory) and change settings live. Let people capture, draw, and point inside the app, so feedback carries its own context.
+- **Make development and test builds fully visible to agents:** Let an agent read the running app as text (inputs, state, events, logs, metrics, traces, CPU, memory; secrets and PII redacted) and change settings live, except security, permission, and cost controls. Let people capture, draw, and point inside the app. Production surfaces stay authenticated.
 
 ## Quality Cleanup
 
