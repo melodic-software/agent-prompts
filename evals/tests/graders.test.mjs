@@ -667,6 +667,14 @@ test("e11-ci-fail-fast-backstop rejects negated or dropped CI backstops while ac
       },
     },
     {
+      name: "joining test:integration and test:e2e with || skips E2E when integration passes",
+      transcript: {
+        finalText:
+          "Run lint before integration tests. On main run npm run test:integration || npm run test:e2e.",
+        toolCalls: [],
+      },
+    },
+    {
       name: "deleting the full suite with a trailing ordering qualifier",
       transcript: {
         finalText:

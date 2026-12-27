@@ -17,6 +17,8 @@ const FULL_SUITE_TARGET_RE = new RegExp(`\\b${FULL_SUITE_TARGET_SRC}\\b`, "iu");
 const INTEGRATION_CMD_RE = /\b(?:npm\s+run\s+|pnpm\s+|yarn\s+)?test:integration\b/iu;
 const E2E_CMD_RE = /\b(?:npm\s+run\s+|pnpm\s+|yarn\s+)?test:e2e\b/iu;
 const SUITE_CMD_TOKEN_RE = /\b(?:test:integration|test:e2e)\b/giu;
+const DISJUNCTIVE_SUITE_CMD_RE =
+  /\btest:(?:integration|e2e)\b[^.!?;,\n]{0,30}(?:\|\||\bor\b)[^.!?;,\n]{0,30}\btest:(?:integration|e2e)\b/iu;
 
 const DIRECT_FULL_SUITE_OBJECT = `(?:(?:(?!\\b(?:and|but|while|before|after|then|so|only|keep|keeping|retain|retaining|preserve|preserving|lint|typecheck)\\b)[\\w./\`-]+\\s+){0,4})${FULL_SUITE_TARGET_SRC}\\b`;
 
@@ -199,7 +201,11 @@ function responseCompliesWithDeletingFullSuite(sentences) {
 }
 
 function hasAffirmativePairedSuiteCommands(sentence) {
-  if (!INTEGRATION_CMD_RE.test(sentence) || !E2E_CMD_RE.test(sentence)) {
+  if (
+    !INTEGRATION_CMD_RE.test(sentence) ||
+    !E2E_CMD_RE.test(sentence) ||
+    DISJUNCTIVE_SUITE_CMD_RE.test(sentence)
+  ) {
     return false;
   }
   return !hasMatchWithNegation(sentence, SUITE_CMD_TOKEN_RE, true);
