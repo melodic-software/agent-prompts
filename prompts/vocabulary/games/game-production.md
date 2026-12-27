@@ -7,7 +7,7 @@
 - Paper prototype and tabletop rules validation
 - Toy / feel prototype (small playable sandbox testing core interaction feel at the natural pace of the experience, such as a short verb loop)
 - Throwaway vs. evolutionary prototype and promotion checks (isolating exploratory code; promoting an experiment requires explicit test, architecture, budget, maintainability, and ownership checks)
-- Prototype, two meanings (early disposable viability trial vs. broader grant-funding usage covering first playable, vertical slice, alpha, or demo)
+- Prototype, two meanings (early disposable viability trial vs. one European fund's sense: any first playable, vertical slice, alpha, or demo)
 - Greybox / blockout playability milestone
 - First-playable (end-to-end core loop proof; denotes either one rough integrated area or shippable opening levels, so state which)
 - Pre-production greenlight gate (playtest proof for target experience and audience plus art target, feasibility, scope, and residual risk before full production)
@@ -18,7 +18,7 @@
 
 ## Production Milestones
 
-- Alpha milestone and feature-complete vs. content-complete gates (separate feature completion, content completion, and quality bar; some funders call any early unstable build alpha; state which applies)
+- Alpha milestone and feature-complete vs. content-complete gates (separate feature completion, content completion, and quality bar; one European fund calls any early unstable build alpha; state which)
 - Beta milestone (internal content-complete polish and bug bar vs. closed technical or public load-test beta; state criteria and audience)
 - Closing gate (one studio's name for a last phase before release that allows repairs and polish but no new content or features)
 - Release candidate / RC and Gold Master / GM submission

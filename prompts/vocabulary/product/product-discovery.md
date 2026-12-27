@@ -21,7 +21,7 @@
 
 - Four product risks (value, usability, feasibility, viability)
 - Assumption mapping (importance × evidence)
-- Evidence fit (preference, behavior, and payment answer different questions; pair behavior with user accounts; mockups or preference never prove retention)
+- Evidence fit (preference, behavior, and payment differ; pair behavior with participant reports to infer intent; mockups never prove runtime use/retention)
 - Riskiest-assumption testing / RAT
 - Minimum viable product / MVP scoping
 - Concierge MVP

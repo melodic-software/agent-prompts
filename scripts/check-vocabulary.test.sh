@@ -820,14 +820,18 @@ test_slice_gloss_length_and_acronym_gates() {
   assert_pass "spaced paired-variant/protocol parenthetical (RTP / RTCP) passes (Gate D bans only single-token bare acronyms)" \
     --prompts-dir "$dir/prompts"
 
-  local awk_bin loc out rc ok_file bad_file scanner="$SCRIPT_DIR/lib/scan-vocab-slice.awk"
+  local awk_bin loc out rc ok_file bad_file tested_awks=0 scanner="$SCRIPT_DIR/lib/scan-vocab-slice.awk"
   dir="$(run_case_dir scanner-utf8-locale-parity)"
   ok_file="$dir/utf8-140.md"
   bad_file="$dir/utf8-141.md"
   printf '# UTF8\n\n## Gloss\n\n- Boundary (%s)\n' "$gloss140_utf8" >"$ok_file"
   printf '# UTF8\n\n## Gloss\n\n- Oversize (%s)\n' "$gloss141_utf8" >"$bad_file"
   for awk_bin in gawk mawk; do
-    command -v "$awk_bin" >/dev/null 2>&1 || continue
+    if ! command -v "$awk_bin" >/dev/null 2>&1; then
+      printf 'SKIP: %s not installed\n' "$awk_bin"
+      continue
+    fi
+    tested_awks=$((tested_awks + 1))
     for loc in C C.UTF-8; do
       rc=0
       out="$(LC_ALL="$loc" "$awk_bin" -v max_lines=94 -v max_gloss_chars=140 -f "$scanner" "$ok_file" 2>&1)" || rc=$?
@@ -849,6 +853,10 @@ test_slice_gloss_length_and_acronym_gates() {
       fi
     done
   done
+  if ((tested_awks == 0)); then
+    failed=$((failed + 1))
+    printf 'FAIL: scanner UTF-8 locale parity check requires at least one of gawk or mawk\n' >&2
+  fi
 }
 
 main() {

@@ -4,7 +4,7 @@
 
 - Idea vs. expression (how a game is played is free for everybody vs. the words, pictures, and sounds that show it are protected)
 - Stock elements / scènes à faire (what nearly every work of the kind has, such as garlic in a vampire game; nobody owns it)
-- Substantial similarity (US standard: protected expression alike enough to infringe without being identical; some courts also use it to infer copying)
+- Substantial similarity (US: once copying is shown, protected parts alike enough to infringe, though not identical; some courts also use it to infer copying)
 - Game clone (close copy of a game; US law excludes rules yet reskinning can still infringe, and UN guidance warns against copying nearly all rules)
 - Work without a license (published code or art that names no license is still fully protected; being able to see it is no permission)
 

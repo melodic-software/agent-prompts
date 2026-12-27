@@ -51,6 +51,6 @@
 - Shader-compilation and GPU validation-layer error gates
 - Blank, black-frame, and constant-color output liveness assertions
 - NaN/Inf render-target integrity sweeps across post-process outputs
-- Replay determinism equivalence vs. cross-commit compatibility (pinned-build state-hash checks for drift vs. state/step/input/schema cross-commit invariant checks flagging earliest unexpected divergence)
+- Replay determinism equivalence vs. cross-commit compatibility (pinned-build hash checks for drift vs. compatible state, step, input, and schema first, then invariant checks to earliest divergence)
 - Automated soak frame-pacing and per-frame allocation-ceiling assertions
 - Structured machine-readable verification artifact manifests
