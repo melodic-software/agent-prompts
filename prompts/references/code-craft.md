@@ -13,7 +13,8 @@ Read before writing or refactoring code, designing domain models, public APIs, a
 
 ## Naming Precision
 
-- **Practice concrete, single-concern naming:** Name strictly by concrete purpose—avoid cute metaphors, cryptic abbreviations, catch-all suffixes (`Helper`, `Util`, `Manager`, `Data`, `Info`), and unexplained magic literals. Treat `and`/`or` across files, types, methods, tests, and headings as an SRP smell unless the domain concept is atomic.
+- **Practice concrete, single-concern naming:** Name strictly by concrete purpose—avoid cute metaphors, cryptic abbreviations, catch-all suffixes (`Helper`, `Util`, `Manager`, `Data`, `Info`), and names tied to mutable facts (titles, dates, places, tools). Treat `and`/`or` across files, types, methods, tests, and headings as an SRP smell unless the domain concept is atomic.
+- **Name every value once (strict):** Give each meaningful literal (limit, timeout, key, event, address, size, pattern) a named constant or setting where it belongs, and import it everywhere else, so no fact has two homes. Self-evident values (`0`, `1`, an index) and literal expected values in tests stay inline.
 - **Write readable predicates and match vetted house exemplars:** Express multi-clause branching as affirmative, subject-first domain predicates without tangled inline negations. Match vetted house patterns via `2`–`5` independent exemplars across modules rather than cloning legacy anti-patterns, verify why existing code exists before deleting it (Chesterton's fence), and apply a scoped Boy Scout Rule within touched lines.
 
 ## Domain Primitives
