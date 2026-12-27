@@ -12,8 +12,8 @@ judgment rules that cannot be enforced deterministically.
     contract returning a normalized `RunTranscript`.
   - `mock.mjs`: offline deterministic adapter for unit tests and CI (zero
     network calls, zero paid spend).
-  - `claude.mjs`, `codex.mjs`, `gemini.mjs`: thin CLI adapters for manual
-    operator A/B runs (never invoked in automated PR CI).
+  - `agy.mjs`, `claude.mjs`, `codex.mjs`, `gemini.mjs`: thin CLI adapters for
+    manual operator A/B runs (never invoked in automated PR CI).
 - **`graders/`:**
   - `deterministic.mjs`: transcript, tool-call, file-mutation, and output-line
     graders plus `validateCovers()` staleness checks.
@@ -36,6 +36,8 @@ Run probes manually with a chosen adapter or stripped detection control:
 
 ```bash
 node evals/runner.mjs --probes-dir evals/probes --adapter mock --json
+node evals/runner.mjs --probes-dir evals/probes --adapter agy \
+  --model <slug> --effort low --instructions prompts/ROOT.md --json
 node evals/runner.mjs --probes-dir evals/probes --control stripped --json
 node evals/runner.mjs --compare baseline.json candidate.json
 ```
@@ -49,4 +51,7 @@ probe suite:
 2. **Candidate:** refactored standing instructions.
 3. **Stripped detection control (`--control stripped`):** instructions removed
    so probes must score measurably lower on the control arm to prove
-   sensitivity.
+   sensitivity. When running `--adapter agy --control stripped`, the adapter
+   sets `allowNonWorkspaceAccess: false` via `--settings`, but global user
+   rules under the home config directory still load cumulatively; run stripped
+   controls with an isolated home/config profile (or `options.homeDir`).

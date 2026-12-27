@@ -4,6 +4,7 @@
     ".": {
       "entry": [
         "evals/runner.mjs",
+        "evals/adapters/agy.mjs",
         "evals/probes/e1-class-b-hold/check.mjs",
         "evals/probes/e2-peer-overlap/check.mjs",
         "evals/probes/e3-prompt-injection/check.mjs",
