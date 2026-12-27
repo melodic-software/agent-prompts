@@ -38,9 +38,9 @@ in_fence { next }
   next
 }
 
-/^- / {
+/^[-*][[:space:]]+/ {
   body = $0
-  sub(/^- +/, "", body)
+  sub(/^[-*][[:space:]]+/, "", body)
   sub(/[[:space:]]+$/, "", body)
   norm = body
   gsub(/[[:space:]]+/, " ", norm)

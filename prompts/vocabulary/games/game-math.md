@@ -56,12 +56,15 @@
 - 2D discrete Fast Fourier Transform / FFT and frequency-domain spectral filtering
 - Discrete finite-difference grid operators (gradient, divergence, curl, Laplacian)
 
+## Quasi-Random Sampling
+
+- Low-discrepancy Halton / Sobol quasi-random sampling (even spawn and loot distribution)
+
 ## Numerical Stability
 
 - Floating-point precision loss and catastrophic cancellation
 - Floating origin / camera-relative coordinates (avoiding 32-bit float jitter)
 - Reversed-Z NDC depth precision (floating-point far-plane distribution)
-- Low-discrepancy Halton / Sobol quasi-random sampling (even spawn and loot distribution)
 - Relative vs. absolute epsilon tolerances for geometry predicates
 - Robust orientation predicates and degenerate-triangle guards
 - Denormal, NaN, and infinity sanitization barriers

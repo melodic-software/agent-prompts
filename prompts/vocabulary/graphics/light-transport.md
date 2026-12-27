@@ -67,11 +67,14 @@
 - Contact shadows
 - Distance field shadows (ray-marched mesh SDF soft penumbras from closest-approach occlusion ratios)
 - Shadow bias / acne / peter-panning / normal-offset bias
+- Capsule shadows
+
+## Ambient Occlusion
+
 - Ambient occlusion (SSAO / GTAO / RTAO)
 - Horizon-based ambient occlusion
 - Distance field ambient occlusion (large-scale dynamic sky occlusion traced against scene SDFs)
 - Specular occlusion / bent normals
-- Capsule shadows
 
 ## Reflections
 

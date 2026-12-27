@@ -633,6 +633,18 @@ test_slice_h2_srp_h3_ban_and_bullet_parens() {
     "multiple parenthetical groups \(2\) in vocabulary bullet" \
     --prompts-dir "$dir/prompts"
 
+  dir="$(run_case_dir bullet-asterisk-multi-paren)"
+  printf '\n* Term (a) (b)\n' >>"$dir/prompts/vocabulary/design/typography.md"
+  assert_fail_match "asterisk bullet with more than 1 parenthetical group fails" \
+    "multiple parenthetical groups \(2\) in vocabulary bullet" \
+    --prompts-dir "$dir/prompts"
+
+  dir="$(run_case_dir bullet-tab-multi-paren)"
+  printf '\n-\tTerm (a) (b)\n' >>"$dir/prompts/vocabulary/design/typography.md"
+  assert_fail_match "tab-delimited dash bullet with more than 1 parenthetical group fails" \
+    "multiple parenthetical groups \(2\) in vocabulary bullet" \
+    --prompts-dir "$dir/prompts"
+
   dir="$(run_case_dir bullet-mid-parens)"
   printf '\n- Term (gloss) vs. Other\n' >>"$dir/prompts/vocabulary/design/typography.md"
   assert_fail_match "bullet with mid-bullet parens fails" \

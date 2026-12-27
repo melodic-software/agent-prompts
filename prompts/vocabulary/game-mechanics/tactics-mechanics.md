@@ -1,10 +1,13 @@
 # Tactics Mechanics
 
-## Tactical Turn Systems
+## Grid Topologies
 
 - Square-grid 4-way and 8-way movement topologies
 - Hex-grid uniform adjacency and facing wedges
 - Gridless free-measurement movement radii
+
+## Tactical Turn Systems
+
 - Two-action economy (move-plus-action vs. double-move)
 - Granular action-point and time-unit turn budgets
 - I-go-you-go / IGOUGO full-squad turn phases
