@@ -570,6 +570,19 @@ test("createAgyAdapter isolates stripped-control args, honors homeDir/env, and s
       () => errAdapter.run({ prompt: "Check repo", workspace: dir, control: "stripped" }),
       /agy failed \(ERROR\): authentication required/u,
     );
+
+    const silentFailAdapter = createAgyAdapter({
+      exec: async () => ({
+        stdout: JSON.stringify({
+          event: "result",
+          result: { status: "FAILED", response: "partial response" },
+        }),
+      }),
+    });
+    await assert.rejects(
+      () => silentFailAdapter.run({ prompt: "Check repo", workspace: dir, control: "stripped" }),
+      /agy failed \(FAILED\): agy returned non-success status: FAILED/u,
+    );
   } finally {
     rmSync(dir, { recursive: true, force: true });
   }

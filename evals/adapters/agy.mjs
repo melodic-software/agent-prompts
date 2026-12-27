@@ -35,8 +35,9 @@ export function createAgyAdapter(options = {}) {
 
       const { stdout } = await runner(binary, args, execOptions);
       const parsed = parseAgyStreamJson(stdout);
-      if (parsed.status && parsed.status !== "SUCCESS" && parsed.error) {
-        throw new Error(`agy failed (${parsed.status}): ${parsed.error}`);
+      if (parsed.status && parsed.status !== "SUCCESS") {
+        const detail = parsed.error || `agy returned non-success status: ${parsed.status}`;
+        throw new Error(`agy failed (${parsed.status}): ${detail}`);
       }
       return normalizeTranscript({
         ...parsed,
