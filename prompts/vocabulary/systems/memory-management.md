@@ -25,7 +25,7 @@
 ## Collector Pacing
 
 - Safepoints, poll-page insertion, and time-to-safepoint stalls (TTSP)
-- Stop-the-world pause vs. throughput vs. heap-headroom triad (STW)
+- Stop-the-world / STW pause vs. throughput vs. heap-headroom triad
 - GC pacing controllers, heap trigger ratios, and mutator assist throttling
 - Allocation-rate smoothing and headroom against burst traffic spikes
 - Weak, soft, and phantom references plus finalizer resurrection hazards
@@ -54,5 +54,5 @@
 - Allocator metadata side-tables vs. inline boundary-tag headers
 - Over-aligned allocations for SIMD vectors and hardware cache lines
 - Internal vs. external fragmentation (padding waste vs. free holes)
-- Heap compaction, page decommit, and RSS (`MADV_DONTNEED` / `MADV_FREE`)
+- Heap compaction, RSS, and page decommit (`MADV_DONTNEED` / `MADV_FREE`)
 - NUMA-node local allocation and cache-line false-sharing avoidance

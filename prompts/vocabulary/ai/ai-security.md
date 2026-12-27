@@ -33,11 +33,14 @@
 
 - Pretraining, fine-tuning, and retrieval-corpus poisoning attacks
 - Sleeper backdoors and conditional triggers surviving safety tuning
+- Weight supply-chain integrity (safe tensor formats avoiding pickle RCE)
+
+## Model Confidentiality Threats
+
 - Model extraction and distillation theft via API query harvesting
 - Membership inference and attribute inference against trained models
 - Verbatim training-data memorization leakage and canary audits
 - Embedding inversion attacks reconstructing text from dense vectors
-- Weight supply-chain integrity (safe tensor formats avoiding pickle RCE)
 - Multi-tenant inference isolation (KV-cache timing side channels)
 
 ## Safety Assurance

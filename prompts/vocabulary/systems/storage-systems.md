@@ -1,18 +1,21 @@
 # Storage Systems
 
-## Flash Storage Mechanics
+## Storage Interfaces
 
 - Block volumes vs. immutable object stores vs. distributed POSIX filesystems
 - NVMe multi-queue parallelism (per-core queues, deep queue depths)
 - NVMe-oF disaggregated flash pool latency characteristics (RDMA, TCP)
 - Queue-depth saturation curves (IOPS scaling vs. p99 latency knee)
+- Direct `O_DIRECT` and user-space kernel-bypass polled storage I/O
+
+## Flash Storage Mechanics
+
 - Flash Translation Layer logical-to-physical out-of-place mapping (FTL)
 - NAND page-write vs. erase-block asymmetry and dynamic/static wear leveling
-- Device write amplification factor and over-provisioning headroom (WAF)
-- SSD endurance ratings and write-cliff degradation (DWPD / TBW)
+- Device write amplification factor / WAF and over-provisioning headroom
+- Write-cliff degradation and SSD endurance ratings (DWPD / TBW)
 - `TRIM` / `DEALLOCATE` unmap hints and SSD GC tail-latency spikes
 - Zoned Namespaces sequential append zones eliminating device GC (ZNS)
-- Direct `O_DIRECT` and user-space kernel-bypass polled storage I/O
 
 ## Storage Redundancy
 

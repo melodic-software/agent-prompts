@@ -22,8 +22,11 @@
 - Session rotation on privilege change
 - Absolute vs. idle session timeouts
 - Server-side revocation and token blocklisting
-- Continuous Access Evaluation and real-time revocation (CAE)
+- Continuous Access Evaluation / CAE and real-time revocation
 - Secure cookie attributes (`HttpOnly`, `Secure`, `SameSite`)
+
+## Account Lifecycle
+
 - Account takeover recovery hygiene (ATO)
 - Identity lifecycle provisioning and deprovisioning (SCIM)
 

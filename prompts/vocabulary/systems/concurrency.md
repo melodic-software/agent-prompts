@@ -5,7 +5,7 @@
 - Shared-memory threads
 - Message passing
 - Actor model
-- Communicating Sequential Processes and bounded-channel backpressure (CSP / channels)
+- Communicating Sequential Processes / CSP channels and bounded-channel backpressure
 - Event loop / Reactor pattern
 - Proactor pattern
 - Cooperative vs. preemptive multitasking

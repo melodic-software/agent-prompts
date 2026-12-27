@@ -47,7 +47,7 @@
 - Pre-release identifiers and release candidates
 - ABI and symbol versioning for binary compatibility
 - Automated release-notes generation
-- Long-Term Support branches and backport cherry-pick drift hygiene (LTS)
+- Long-Term Support / LTS branches and backport cherry-pick drift hygiene
 
 ## Delivery Metrics
 

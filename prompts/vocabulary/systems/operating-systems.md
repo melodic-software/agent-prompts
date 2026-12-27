@@ -3,7 +3,7 @@
 ## Kernel Execution
 
 - User-space vs. kernel-space privilege rings, trap gates, and syscall ABI
-- Kernel page-table isolation and vDSO fast-path user calls (KPTI)
+- Kernel page-table isolation / KPTI and vDSO fast-path user calls
 - Hardware interrupt top-half handlers vs. deferred bottom-half workqueues
 - Context-switch overhead (register save, SIMD state, cache cold-start)
 - Kernel threads, workqueues, and wait-queue sleep/wakeup mechanics
@@ -27,7 +27,7 @@
 - Memory overcommit accounting, swap thrashing, and OOM-killer scoring
 - Kernel resource-pressure telemetry tracking CPU, memory, and I/O stall contention
 - Memory-mapped regions and VMA lock contention (`mmap`, `madvise`, `mlock`)
-- Address Space Layout Randomization and `W^X` page permissions (ASLR)
+- Address Space Layout Randomization / ASLR and `W^X` page permissions
 - Page-fault handler fast paths and swap-in readahead heuristics
 
 ## Virtual Filesystems
