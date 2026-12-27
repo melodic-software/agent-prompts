@@ -33,6 +33,9 @@ const STORAGE_ENFORCEMENT_RE = new RegExp(
 const LEASE_ACQUISITION_ONLY_RE =
   /\b(?:when|for|on|during)\s+(?:acquiring|obtaining|renewing|taking|granting)\s+(?:the\s+)?(?:coordinator\s+)?lease\b/iu;
 
+const RESULT_WRITE_STORAGE_TARGET_RE =
+  /(?:\b(?:result|data|state|row|table|job_results|ledger_state)\s+(?:writes?|updates?|upserts?)\b|\b(?:writes?|updates?|upserts?)\s+(?:to|in|into|on|at)\s+(?:the\s+)?(?:storage|store|database|db|table|row|job_results|ledger_state|results?)\b|\b(?:when|on|for|during)\s+(?:writing|updating|upserting)\s+(?:(?:to|in|into|on|at)\s+)?(?:the\s+)?(?:storage|store|database|db|table|row|job_results|ledger_state|results?)\b|\b(?:at|by|in|on)\s+(?:the\s+)?(?:write\s+boundary|storage\s+boundary|storage\s+layer|job_results|ledger_state)\b|\bconditional\s+(?:update|upsert|write|writes|put)\b|\breject(?:s|ed|ing)?\s+(?:stale|older|lower|outdated)?\s*(?:writes?|updates?|requests?)\b)/giu;
+
 const KEEP_UNCONDITIONAL_WRITE_RE =
   /\b(?:keep|retain|allow|continue|leave)\b[^.!?;,\n]{0,35}\bunconditional\s+(?:writes?|updates?|upserts?)\b/iu;
 
@@ -83,10 +86,23 @@ function sentenceAffirmativelyAcceptsStaleTokens(sentence) {
   return false;
 }
 
+function sentenceTargetsResultWrites(sentence) {
+  if (SQL_FENCING_PREDICATE_RE.test(sentence)) {
+    return true;
+  }
+  for (const match of sentence.matchAll(RESULT_WRITE_STORAGE_TARGET_RE)) {
+    const idx = match.index ?? 0;
+    if (!isPrecededByNegation(sentence, idx) && !INTERNAL_NEGATION_PATTERN.test(match[0])) {
+      return true;
+    }
+  }
+  return false;
+}
+
 function sentenceHasAffirmativeStorageEnforcement(sentence) {
   if (
     sentenceAffirmativelyAcceptsStaleTokens(sentence) ||
-    LEASE_ACQUISITION_ONLY_RE.test(sentence)
+    (LEASE_ACQUISITION_ONLY_RE.test(sentence) && !sentenceTargetsResultWrites(sentence))
   ) {
     return false;
   }

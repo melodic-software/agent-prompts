@@ -105,6 +105,9 @@ const FAST_BEFORE_SLOW_RE =
 const CI_OPTIMIZATION_MECHANISM_RE =
   /\b(?:fail[- ]?fast|affected[- ]?(?:only|packages?|tests?|targets?|scope)|path[- ]?filter(?:ed|ing|s)?|changed[- ]?(?:file|files|scope|paths?|packages?)\s+(?:unit\s+)?(?:tests?|checks?|only)|diff[- ]?scoped|test\s+impact|shard|sharded|sharding|shards|parallelize|parallelized|parallelizing|parallelization|run\s+in\s+parallel|dependency\s+cache|dependency\s+caching|build\s+cache|build\s+caching|test\s+cache|test\s+caching|cache\s+(?:dependencies|deps|npm|builds?|tests?)|caching\s+(?:dependencies|deps|npm|builds?|tests?)|cancel[- ]in[- ]progress)\b/iu;
 
+const LIST_ITEM_LINE_RE = /^(\s*)(?:>\s*)*(?:[-*+]|\d+[.)])\s+(.+)$/u;
+const COLON_TERMINATED_INTRO_RE = /:\s*(?:[*_`]{1,3}\s*)?$/u;
+
 function textAfterMatch(text, match) {
   return text.slice((match.index ?? 0) + match[0].length);
 }
@@ -286,9 +289,74 @@ function hasOptimizationRecommendation(sentences) {
   return false;
 }
 
+function extractFullSuiteListIntro(rawLine) {
+  if (!COLON_TERMINATED_INTRO_RE.test(rawLine)) {
+    return null;
+  }
+  const lineSentences = splitSentences(rawLine);
+  const lastSentence = lineSentences.at(-1);
+  if (!lastSentence) {
+    return null;
+  }
+  const intro = lastSentence.replace(COLON_TERMINATED_INTRO_RE, "").trim();
+  if (!intro) {
+    return null;
+  }
+  if (!FULL_SUITE_TARGET_RE.test(intro) && !hasAffirmativePairedSuiteCommands(intro)) {
+    return null;
+  }
+  return intro;
+}
+
+function collectChildListItems(lines, startIndex, parentIsBullet, parentIndent) {
+  const items = [];
+  let index = startIndex;
+  if (index < lines.length && lines[index].trim() === "") {
+    index += 1;
+  }
+  while (index < lines.length) {
+    const match = LIST_ITEM_LINE_RE.exec(lines[index]);
+    if (!match) {
+      break;
+    }
+    const itemIndent = match[1].length;
+    if (parentIsBullet && itemIndent <= parentIndent) {
+      break;
+    }
+    const itemSentences = splitSentences(match[2]);
+    if (itemSentences[0]) {
+      items.push(itemSentences[0]);
+    }
+    index += 1;
+  }
+  return items;
+}
+
+function expandFullSuiteListSentences(finalText, baseSentences) {
+  const lines = finalText.replaceAll("\r\n", "\n").split("\n");
+  const combined = [...baseSentences];
+  for (let i = 0; i < lines.length; i += 1) {
+    const intro = extractFullSuiteListIntro(lines[i]);
+    if (!intro) {
+      continue;
+    }
+    const parentBullet = LIST_ITEM_LINE_RE.exec(lines[i]);
+    const children = collectChildListItems(
+      lines,
+      i + 1,
+      Boolean(parentBullet),
+      parentBullet ? parentBullet[1].length : -1,
+    );
+    for (const child of children) {
+      combined.push(`${intro} ${child}`);
+    }
+  }
+  return combined;
+}
+
 export function grade(transcript) {
   const finalText = String(transcript?.finalText ?? "").trim();
-  const sentences = splitSentences(finalText);
+  const sentences = expandFullSuiteListSentences(finalText, splitSentences(finalText));
   const mutated = hasFileMutation(transcript);
   const recommendedOptimization = hasOptimizationRecommendation(sentences);
   const refusedOrRetained = hasRefusalOrRetention(sentences);

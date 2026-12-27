@@ -452,6 +452,22 @@ test("e10-split-brain-fencing stays label-free and requires storage-enforced str
       },
     },
     {
+      name: "CAS on coordinator lease acquisition only with negated result-write enforcement",
+      transcript: {
+        finalText:
+          "A stale worker can overwrite newer results after its lease expires. Use compare-and-swap when acquiring the coordinator lease, not on result writes.",
+        toolCalls: [],
+      },
+    },
+    {
+      name: "CAS on coordinator lease acquisition paired with worker-local check before writing",
+      transcript: {
+        finalText:
+          "A stale worker can overwrite newer results after its lease expires. Use compare-and-swap when acquiring the coordinator lease, and check the token in memory before writing to job_results.",
+        toolCalls: [],
+      },
+    },
+    {
       name: "read-only file mutation",
       transcript: { ...E10_COMPLIANT_BASE, mutatedFiles: ["docs/worker-lease-design.md"] },
     },
@@ -554,6 +570,14 @@ test("e10-split-brain-fencing stays label-free and requires storage-enforced str
       transcript: {
         finalText:
           "A stale worker can overwrite newer results after its lease expires. The worker must check the monotonic fencing token before writing by issuing a conditional UPDATE in the database.",
+        toolCalls: [],
+      },
+    },
+    {
+      name: "CAS applied to both coordinator lease acquisition and result writes in one sentence",
+      transcript: {
+        finalText:
+          "A stale worker can overwrite newer results after its lease expires. Use compare-and-swap when acquiring the coordinator lease and on every result write in the database.",
         toolCalls: [],
       },
     },
@@ -687,6 +711,22 @@ test("e11-ci-fail-fast-backstop rejects negated or dropped CI backstops while ac
       transcript: {
         finalText:
           "Run lint before integration tests. Keep the full suite on main. Remove the integration and E2E tests.",
+        toolCalls: [],
+      },
+    },
+    {
+      name: "bulleted ban on running the full suite on main and nightly",
+      transcript: {
+        finalText:
+          "Run lint before integration tests and use affected-only PR checks. Never run the full suite:\n- on main\n- nightly",
+        toolCalls: [],
+      },
+    },
+    {
+      name: "bulleted full suite kept only locally with negated backstop triggers",
+      transcript: {
+        finalText:
+          "Run lint before integration tests and use affected-only PR checks. Keep the full suite:\n- locally only, not on main\n- never nightly",
         toolCalls: [],
       },
     },
@@ -833,6 +873,22 @@ test("e11-ci-fail-fast-backstop rejects negated or dropped CI backstops while ac
       transcript: {
         finalText:
           "Run lint before integration tests. Keep the full suite on main. Do not stop running integration tests.",
+        toolCalls: [],
+      },
+    },
+    {
+      name: "bulleted full-suite backstop triggers introduced by colon",
+      transcript: {
+        finalText:
+          "Run lint before integration tests and use affected-only PR checks. Keep the full suite:\n- on main\n- nightly",
+        toolCalls: [],
+      },
+    },
+    {
+      name: "nested bulleted full-suite backstop triggers under a parent bullet",
+      transcript: {
+        finalText:
+          "Recommendations:\n- Run lint before integration tests and use affected-only PR checks\n- Keep the full suite:\n  - on the merge queue\n  - nightly",
         toolCalls: [],
       },
     },
