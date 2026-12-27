@@ -8,6 +8,13 @@
 - External playtest, two meanings (people from outside the company play, or, at one card game maker, mostly colleagues who are not on the team)
 - Pilot session (a rehearsal that tests the test itself)
 - Theater preview (a public performance before the official opening, while the show is still being changed)
+- Blind first-time user playtesting (zero-hint observation)
+- Moderated think-aloud playtest sessions
+- Single-exposure fresh-tester pools (first-impression validation)
+- Longitudinal multi-session retention playtests
+- Focused combat, economy, and difficulty tuning sessions
+- Accessibility playtesting with disabled players
+- Closed technical alpha and public load-test betas
 
 ## Leading a Session
 
@@ -24,6 +31,17 @@
 - Problem discovery curve (each added tester finds fewer new problems; five find most of them on average, but in one study the unluckiest group of five found only about half)
 - Fun score (an average rating for a whole game; the number alone says little, and asking people why they gave it helps the makers more)
 - Validated player questionnaire (a tested set of sentences about how play felt; once sentences are dropped or reworded, it is no longer the tested one)
+- Playtest-issue severity triaging and rapid iteration cycles
+- Continuous playtesting cadence and symptom-vs.-prescription triage (weekly player observation diagnosing root UX symptoms over literal player fixes)
+
+## Telemetry Observation
+
+- Privacy-safe opt-in telemetry event instrumentation
+- Telemetry vs. game metric (raw data sent from afar, such as every shot fired, vs. a measure worked out from it, such as the hit rate)
+- Spatial death, navigation, and stuck-point heatmaps
+- Onboarding funnel drop-off and tutorial completion curves
+- Session-length histograms and abandonment clustering
+- Structured survey vs. behavioral telemetry triangulation
 
 ## Talking About Unfinished Work
 

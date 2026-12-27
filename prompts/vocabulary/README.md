@@ -16,7 +16,7 @@ Atomic domain term lists organized into 18 bounded contexts across four macro fa
 
 | Domain | Family | Index | Slices | Covers |
 | :--- | :--- | :--- | :--- | :--- |
-| Product | Product Experience | [product/README.md](product/README.md) | 7 | Discovery, PRDs, project planning, experimentation, retention pricing, gamification, and marketing |
+| Product | Product Experience | [product/README.md](product/README.md) | 8 | Discovery, PRDs, project planning, creative production pipelines, experimentation, retention pricing, gamification, and marketing |
 | User Experience | Product Experience | [ux/README.md](ux/README.md) | 14 | User research, IA, user flows, usability, interaction, forms, accessibility, i18n, AI UX, psychology, ethics, and copy |
 | Visual Design | Product Experience | [design/README.md](design/README.md) | 19 | Art direction, concept art, game art styles, style traits, imitated media, production design, costume design, story settings, hierarchy, layout, styles, typography, iconography, color, motion, design systems, data viz, and QA |
 | Software Architecture | Software Craft | [architecture/README.md](architecture/README.md) | 5 | Modular architecture, quality attributes, domain modeling, asynchronous messaging, and caching |
@@ -32,7 +32,7 @@ Atomic domain term lists organized into 18 bounded contexts across four macro fa
 | Performing Arts | Creative Media | [performing-arts/README.md](performing-arts/README.md) | 2 | Theater stages, rehearsal, cue calling, stage light, puppetry, dance notation, movement quality, and group movement |
 | Video Production | Creative Media | [video/README.md](video/README.md) | 19 | Screenwriting, series writing, film production, screen formats, rights clearance, directing, screen acting, storyboarding, cinematography, camera movement, stunts, visual effects, animation production, live production, trailers, video editing, scene-referred compositing, color grading, and adaptive video streaming |
 | Audio | Creative Media | [audio/README.md](audio/README.md) | 6 | Sound design, music composition, audio mixing, adaptive interactive audio, 3D spatial acoustics, and real-time audio DSP |
-| Game Craft | Creative Media | [games/README.md](games/README.md) | 32 | Core game design, difficulty design, balance, tutorials, social play, genre taxonomy, feel, levels, encounters, narrative, cutscenes, game UI, game shell, accessibility, economy, input, production, studio roles, playtesting, fault testing, law, age ratings, publishing, engine/continuum physics, game AI, game tooling, and netcode |
+| Game Craft | Creative Media | [games/README.md](games/README.md) | 34 | Core game design, difficulty design, balance, tutorials, social play, genre taxonomy, feel, levels, encounters, narrative, cutscenes, game UI, game shell, accessibility, economy, input, production, studio roles, playtesting, fault testing, law, age ratings, publishing, live operations, engine/continuum physics, game AI, game tooling, content pipelines, and netcode |
 | Game Mechanics | Creative Media | [game-mechanics/README.md](game-mechanics/README.md) | 16 | Action, strategy, tabletop, simulation, and atmospheric genre mechanics across platformers, combat, RPG, roguelikes, cards, puzzles, and stealth |
 
 ## Guided Flows
@@ -70,3 +70,4 @@ Single-session task, audit, and craft bundles across bounded contexts (domain-lo
 | ML Training Pipeline | `classical-ml`, `model-training`, `data-engineering`, `storage-systems`, `operating-systems`, `observability` | Curating training corpora, distributed pretraining, post-training alignment, tabular baselines, storage throughput, and training telemetry |
 | Legacy Refactoring Session | `code-craft`, `code-review`, `build-systems`, `testing`, `static-analysis`, `software-architecture`, `debugging` | Extracting seams, stabilizing builds, writing characterization tests, and refactoring tangled modules safely |
 | Accessibility Compliance Audit | `accessibility`, `color-design`, `forms`, `interaction`, `motion`, `usability`, `ux-writing`, `visual-qa` | Verifying WCAG/ARIA semantics, keyboard focus graphs, contrast polarity, vestibular/flash safety, and form error recovery |
+| Creative Pre-Production | `creative-production`, `project-planning`, `art-direction`, `concept-art`, `storyboarding`, `production-design`, `studio-roles` | Aligning pre-production bibles, pre-vis ladders, department turnovers, backlog flow, and lock milestones across film, TV, animation, theater, and games |
