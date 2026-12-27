@@ -30,6 +30,7 @@
 - Address lookup autocomplete with explicit manual-entry fallback
 - Soft character and word limits with polite live counters (no silent `maxlength` truncation)
 - File upload dropzone ergonomics (upfront type/size rules, keyboard trigger, per-file progress and retry)
+- Message composer (the field in which a message with text and attachments is put together, and which keeps it until it is sent)
 
 ## Validation
 

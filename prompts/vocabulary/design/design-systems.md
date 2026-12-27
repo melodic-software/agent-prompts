@@ -29,6 +29,7 @@
 - Orthogonal variant matrices (size, intent, emphasis, state)
 - Accessible-by-default primitive encapsulation (baked-in ARIA contracts, focus-ring tokens, and minimum hit targets)
 - Top-layer overlay isolation (native browser top layer via `<dialog>`, `popover`, and CSS anchor positioning over brittle `z-index` portals)
+- Radio group (a set of buttons of which at most one is on; the name for assistive technology, whatever the buttons look like)
 - Controlled encapsulation styling hooks (CSS Shadow Parts `::part()`, Custom States `:state()`, and `@scope` lower-bound donut scoping)
 - Form-associated custom control contracts (native form participation, validation state, and reset hooks via `ElementInternals`)
 - Logical-property component encapsulation (inline/block CSS logical properties for zero-override RTL/writing-mode parity)

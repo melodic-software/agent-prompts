@@ -26,6 +26,7 @@
 - Seconds-scale pre-commit and pre-push hook budgets
 - Preflight checks (fast local contract and gate verification before push)
 - Parallel test sharding and fan-out execution
+- Test shard vs. test group (one of several piles of tests that run on different machines at once vs. a category of tests that one picks or leaves out)
 - Build-matrix pruning and path-filtered workflow triggers
 - Declarative pipeline-as-code
 - Thin CI wrappers over standalone testable scripts

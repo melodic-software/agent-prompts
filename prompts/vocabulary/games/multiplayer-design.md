@@ -12,6 +12,7 @@
 - Drop-in / drop-out scaling (enemy health, density, and spawns)
 - Friendly-fire policy design (off, reduced, self-only, tactical)
 - Bot-companion backfill and human-takeover handoff
+- Backfill, two meanings (new people for a match that is short of players or has lost some vs. programs on free seats, better called bot backfill)
 - Tethered vs. free-roam co-op camera and catch-up teleport rules
 
 ## Competitive Formats and Match Pacing
@@ -28,6 +29,7 @@
 - Match-length budgeting and surrender / mercy-rule thresholds
 - PvPvE extraction tension and third-party engagement pacing
 - Custom-match mutators and tournament rulesets
+- Round, game, set, match (levels of one contest, smallest first; rule books order and name them differently, so write down which is meant)
 
 ## Matchmaking, Ranked Progression, and Social Safety
 
@@ -47,6 +49,7 @@
 
 - Seamless party formation, ready-checks, and leader transfers
 - Cross-party invite codes, join-session links, and presence status
+- Presence vs. idle (is somebody online and reachable vs. have they touched keys or mouse lately; players call the second AFK)
 - Same-screen vs. streamed local play (people share one display vs. one computer runs the game and streams it to friends who join from afar)
 - Mid-queue practice range and loadout tinkering
 - Post-match stay-as-team and quick-rematch flows

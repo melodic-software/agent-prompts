@@ -45,6 +45,7 @@
 - Variable font axis consolidation vs. multi-weight static file requests
 - Fallback metric overrides (`size-adjust`, `ascent-override`) reducing font-swap layout shift
 - Responsive images (`srcset`, `sizes`, `sizes="auto"` with `loading="lazy"`, `<picture>`, AVIF/WebP negotiation)
+- Image derivative (a version of a picture with another size, cut, or format, made from the original and still tied to it; often made when it is first asked for)
 - Explicit media `width`/`height` aspect-ratio reservation preventing shifts
 - Eager LCP hero (`loading="eager"`, `fetchpriority="high"`, default `decoding`) vs. lazy below-fold (`loading="lazy"`, `decoding="async"`)
 - Video-format replacement (MP4/WebM) for heavy animated raster assets and LCP `<video poster>` preloading

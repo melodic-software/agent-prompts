@@ -28,6 +28,7 @@
 - Curiosity-driven test agent (a learning program that is rewarded for finding something new, so that it covers more of the map)
 - Sync test (one computer steps back, plays the same moment again, and compares; a difference warns that two players' matches would drift apart)
 - Checking vs. testing (one school keeps apart comparing a result with a rule, which a machine can do, and learning about the game by trying it; others call both testing)
+- Automated playtest (a program plays the way a person would and reports what broke; it says nothing about fun)
 
 ## Choosing What to Test
 

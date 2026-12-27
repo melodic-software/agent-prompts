@@ -35,7 +35,9 @@
 - Fat-marker sketching
 - Style tiles and element collages
 - Horizontal vs. vertical prototypes
+- Wireframe vs. mockup vs. prototype (bare structure vs. finished look that does not react vs. something one can click through)
 - Parallel vs. serial prototyping (several versions made before the first feedback vs. one version reworked after each round)
+- Design options (alternatives for one part of a design, kept side by side in the same project until one is picked)
 - Set-based design (a whole set of solutions kept open and narrowed step by step as evidence arrives)
 - Design critique vs. design review (improving unfinished work within an agreed scope vs. evaluating it, often for approval at the end)
 - Fidelity-matched critique (preventing aesthetic–usability bias in early review)

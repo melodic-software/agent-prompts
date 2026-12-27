@@ -39,6 +39,7 @@
 - Ring-buffered message buses
 - Observer / signal dispatch
 - Pushdown automata / game-state stack
+- Match state (where a match is as a whole: waiting to start, in progress, or over; apart from the state of the world in it)
 - Dirty flags
 - Flyweight / shared asset descriptors
 - Service locator / dependency injection
