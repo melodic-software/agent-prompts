@@ -61,7 +61,6 @@ function buildComposeHelp(): string {
     `  ${FLAGS.CONTEXT} <mode>        Context loading (${CONTEXT_LOADING_MODES.join("|")})`,
     `  ${FLAGS.STAGE} <stage>         Lifecycle stage (${LIFECYCLE_STAGES_TEXT})`,
     `  ${FLAGS.VOCAB} <slug1,slug2>   Attach vocabulary slice(s) (repeatable)`,
-    `  ${FLAGS.CODING_STYLE}          Include coding style reference override`,
     `  ${FLAGS.VOICE_STE}             Include simplified technical English voice override`,
     `  ${FLAGS.NO_WRAPPER}            Disable operating rules wrapper`,
     `  ${FLAGS.PROFILE_URL} <url>     Attach profile override URL`,

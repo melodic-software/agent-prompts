@@ -30,7 +30,6 @@ const NEW_PROFILE = {
   wrapperOn: true,
   lifecycleStage: "auto",
   customRuleRefs: [],
-  codingStyleOn: false,
   voiceSteOn: false,
   defaultVocabs: [],
   url: "https://example.com/overrides.md",

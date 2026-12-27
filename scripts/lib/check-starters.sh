@@ -30,20 +30,20 @@ validate_standalone_stops() {
   [[ -f "$standalone_file" ]] || return 0
   mapfile -t stops < <(HEADING="$ASK_FIRST_HEADING" awk '/^#/ { in_section = ($0 == ENVIRON["HEADING"]); next } in_section && /^- /' "$root_file")
   if ((${#stops[@]} == 0)); then
-    fail "$root_file has no Ask First stops under '$ASK_FIRST_HEADING'"
+    fail "$root_file has no Ask First stops under '$ASK_FIRST_HEADING' (Fix: add '- ...' stop bullets under '$ASK_FIRST_HEADING' in $root_file)"
     return 0
   fi
   for stop in "${stops[@]}"; do
-    if ! grep -Fxq -e "$stop" "$standalone_file"; then fail "$standalone_file missing Ask First stop from $root_file: $stop"; fi
+    if ! grep -Fxq -e "$stop" "$standalone_file"; then fail "$standalone_file missing Ask First stop from $root_file: $stop (Fix: sync '## Core Invariants' through '## Boundaries' verbatim from $root_file)"; fi
   done
   if ! grep -Fxq -e '## Core Invariants' "$root_file"; then
-    fail "$root_file missing '## Core Invariants' section"
+    fail "$root_file missing '## Core Invariants' section (Fix: restore the '## Core Invariants' heading in $root_file)"
     return 0
   fi
   root_slice="$(extract_canonical_core_slice "$root_file" '## Symptom Triage' '## Read When')"
   standalone_slice="$(extract_canonical_core_slice "$standalone_file" '---')"
   if [[ -z "$root_slice" || -z "$standalone_slice" || "$root_slice" != "$standalone_slice" ]]; then
-    fail "$standalone_file Core Invariants + Boundaries drifted from $root_file (must match verbatim from '## Core Invariants' through '## Boundaries')"
+    fail "$standalone_file Core Invariants + Boundaries drifted from $root_file (Fix: copy '## Core Invariants' through '## Boundaries' verbatim from $root_file into $standalone_file)"
   fi
 }
 
@@ -72,12 +72,12 @@ validate_starters() {
         STARTER_FILES+=("$f")
         starters=$((starters + 1))
         normalize_path_var "$f"
-        if [[ -f "$starters_readme" && -z "${starter_catalog_targets[$REPLY]:-}" ]]; then fail "starter not cataloged in $starters_readme: $f"; fi
+        if [[ -f "$starters_readme" && -z "${starter_catalog_targets[$REPLY]:-}" ]]; then fail "starter not cataloged in $starters_readme: $f (Fix: add a Markdown link row for $rel in $starters_readme)"; fi
         validate_raw_urls_in_file "$f" "starter"
         ;;
     esac
   done
-  if ((starters > 0)) && [[ ! -f "$starters_readme" ]]; then fail "missing starters catalog: $starters_readme"; fi
+  if ((starters > 0)) && [[ ! -f "$starters_readme" ]]; then fail "missing starters catalog: $starters_readme (Fix: create $starters_readme indexing every starter)"; fi
   self_contained_file="$starters_dir/$self_contained_filename"
   if [[ -f "$self_contained_file" ]]; then
     local matched_sc=0 base expected_sc
@@ -89,10 +89,10 @@ validate_starters() {
       fi
     done
     if ((matched_sc == 0)); then
-      fail "$self_contained_file drifted from $root_file (must match $root_file with $PROMPTS_BASE_PLACEHOLDER substituted plus exact task footer)"
+      fail "$self_contained_file drifted from $root_file (Fix: regenerate $self_contained_file from $root_file with $PROMPTS_BASE_PLACEHOLDER substituted plus exact task footer)"
     fi
   else
-    fail "missing self-contained starter: $self_contained_file"
+    fail "missing self-contained starter: $self_contained_file (Fix: generate $self_contained_file from $root_file)"
   fi
   validate_standalone_stops "$root_file" "$starters_dir/$standalone_universal_filename"
 }

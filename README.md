@@ -28,7 +28,7 @@ node cli/bin/agent-prompts.mjs list [prompts|cards|vocab|adapters|tasks|workflow
 node cli/bin/agent-prompts.mjs compose [slug] [--mode compact|inline|task-only] [--adapter <slug>] \
   [--delivery ask-before-merge|end-to-end|ask-before-commit|read-only] \
   [--context progressive|exhaustive] [--stage <stage>] [--vocab <slug1,slug2>] \
-  [--coding-style] [--profile-url <url>] [--task "<text>"] [--json]
+  [--profile-url <url>] [--task "<text>"] [--json]
 node cli/bin/agent-prompts.mjs card <slug...> [--json]
 node cli/bin/agent-prompts.mjs vocab <slug...> [--format terms|diagnostic|urls] [--json]
 ```

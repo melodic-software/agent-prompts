@@ -124,3 +124,99 @@ EOF
   assert_pass "RFC 5737 documentation IP and semver string do not false-positive" \
     --prompts-dir "$dir/prompts"
 }
+
+test_byte_toc_backtick_chains_and_q1_leaks() {
+  local dir long_para
+  long_para="$(printf 'detail %.0s' {1..250})"
+
+  dir="$(run_case_dir byte-toc-missing-fail)"
+  cat >"$dir/prompts/references/guide.md" <<EOF
+# Guide
+
+## Alpha
+
+- ${long_para}
+
+## Beta
+
+- ${long_para}
+
+## Gamma
+
+- ${long_para}
+EOF
+  assert_fail_match "reference over 4500 bytes with >=3 H2 headings missing TOC fails" \
+    "spoke over 4500 bytes with >=3 H2 headings missing TOC.*Fix:" \
+    --prompts-dir "$dir/prompts"
+
+  dir="$(run_case_dir byte-toc-present-pass)"
+  cat >"$dir/prompts/references/guide.md" <<EOF
+# Guide
+
+## Contents
+
+- [Alpha](#alpha)
+- [Beta](#beta)
+- [Gamma](#gamma)
+
+## Alpha
+
+- ${long_para}
+
+## Beta
+
+- ${long_para}
+
+## Gamma
+
+- ${long_para}
+EOF
+  assert_pass "reference over 4500 bytes with >=3 H2 headings and Contents TOC passes" \
+    --prompts-dir "$dir/prompts"
+
+  dir="$(run_case_dir byte-toc-cards-readme-exempt)"
+  add_cards_fixture "$dir"
+  printf '\n## Notes\n\n- %s\n\n## More\n\n- %s\n\n## Extra\n\n- %s\n' "$long_para" "$long_para" "$long_para" >>"$dir/prompts/cards/README.md"
+  assert_pass "prompts/cards/README.md over 4500 bytes is exempt from ref/workflow byte TOC rule" \
+    --prompts-dir "$dir/prompts"
+
+  dir="$(run_case_dir backtick-spoke-chain-fail)"
+  printf '\nConsult %s before editing.\n' '`workflows/other.md`' >>"$dir/prompts/references/guide.md"
+  assert_fail_match "backticked spoke-to-spoke chain in reference fails" \
+    "backticked spoke-to-spoke chain in.*Fix:" \
+    --prompts-dir "$dir/prompts"
+
+  dir="$(run_case_dir backtick-non-prompt-md-pass)"
+  printf '\nFollow repo %s and %s conventions.\n' '`AGENTS.md`' '`README.md`' >>"$dir/prompts/references/guide.md"
+  assert_pass "backticked AGENTS.md or README.md inside reference does not false-positive" \
+    --prompts-dir "$dir/prompts"
+
+  dir="$(run_case_dir q1-org-tool-leak-fail)"
+  printf '\nRun %s and check %s.\n' '`gh preflight peers`' '`automation.json`' >>"$dir/prompts/references/guide.md"
+  assert_fail_match "org-specific CLI or automation.json in portable prompt fails" \
+    "org-specific tool or config reference in portable prompt.*Fix:" \
+    --prompts-dir "$dir/prompts"
+
+  dir="$(run_case_dir q1-vendor-sdk-leak-fail)"
+  printf '\nIsolate StripePaymentGateway and S3DocumentStorage in adapters.\n' >>"$dir/prompts/references/guide.md"
+  assert_fail_match "vendor SDK symbol in portable prompt fails" \
+    "vendor SDK or cloud-provider identifier in portable prompt.*Fix:" \
+    --prompts-dir "$dir/prompts"
+
+  dir="$(run_case_dir q1-clr-token-leak-fail)"
+  printf '\nReturn ImmutableArray<T> and use %s.\n' '`nameof`' >>"$dir/prompts/references/guide.md"
+  assert_fail_match "language-specific runtime token in portable prompt fails" \
+    "language-specific runtime token in portable prompt.*Fix:" \
+    --prompts-dir "$dir/prompts"
+
+  dir="$(run_case_dir q1-card-filename-pass)"
+  add_cards_fixture "$dir"
+  cat >"$dir/prompts/cards/cloud-delegate.md" <<'EOF'
+Keep local sessions thin and offload non-interactive work:
+
+- Dispatch bounded remote runs through the configured delegation seam.
+EOF
+  printf '| %s | [cloud-delegate.md](cloud-delegate.md) | Cloud delegation | Offload non-interactive work | [ROOT.md](../ROOT.md) |\n' '`Anytime`' >>"$dir/prompts/cards/README.md"
+  assert_pass "card filename cloud-delegate.md in cards/README.md does not false-positive Q1 check" \
+    --prompts-dir "$dir/prompts"
+}

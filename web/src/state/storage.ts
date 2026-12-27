@@ -18,13 +18,14 @@ interface PersistedPrefs {
 
 export function normalizeProfile(raw: Partial<Profile>): Profile {
   const base = createDefaultUniversalProfile();
+  const rawRecord = raw as Record<string, unknown>;
+  const { codingStyleOn: _legacyCodingStyle, ...cleanRaw } = rawRecord;
   return {
     ...base,
-    ...raw,
+    ...(cleanRaw as Partial<Profile>),
     deliveryMode: isDeliveryMode(raw.deliveryMode) ? raw.deliveryMode : base.deliveryMode,
     lifecycleStage: isLifecycleStage(raw.lifecycleStage) ? raw.lifecycleStage : "auto",
     customRuleRefs: nonEmptyStringArray(raw.customRuleRefs),
-    codingStyleOn: typeof raw.codingStyleOn === "boolean" && raw.codingStyleOn,
     defaultVocabs: migrateVocabSlugs(nonEmptyStringArray(raw.defaultVocabs)),
   };
 }

@@ -9,9 +9,11 @@ readonly SCRIPT_DIR
 source "$SCRIPT_DIR/lib/check-common.sh"
 # shellcheck source=lib/check-starters.sh
 source "$SCRIPT_DIR/lib/check-starters.sh"
+# shellcheck source=lib/check-isolation.sh
+source "$SCRIPT_DIR/lib/check-isolation.sh"
 
-readonly ROOT_MAX_LINES=150 ROOT_TARGET_LINES=120 SPOKE_MAX_LINES=500 TOC_REQUIRED_LINES=100 ADAPTER_TARGET_LINES=100 TOC_SCAN_LINES=40 TOC_MIN_LINKS=3
-readonly ROOT_MAX_BYTES=8000 SPOKE_MAX_BYTES=12000 STANDALONE_MAX_BYTES=4800 CARD_MAX_WORDS=95
+readonly ROOT_MAX_LINES=150 ROOT_TARGET_LINES=120 SPOKE_MAX_LINES=500 TOC_REQUIRED_LINES=100 TOC_REQUIRED_BYTES=4500 TOC_MIN_H2=3 ADAPTER_TARGET_LINES=100 TOC_SCAN_LINES=40 TOC_MIN_LINKS=3
+readonly ROOT_MAX_BYTES=4500 SPOKE_MAX_BYTES=8000 STANDALONE_MAX_BYTES=3000 CARD_MAX_WORDS=95
 
 readonly DEFAULT_PROMPTS_DIR="prompts" ROOT_FILENAME="ROOT.md" CATALOG_FILENAME="README.md" VOCAB_DIRNAME="vocabulary" CARDS_DIRNAME="cards" GUIDES_DIRNAME="guides"
 readonly ADAPTERS_DIRNAME="adapters" ADAPTER_TEMPLATE_FILENAME="_template.md" STARTERS_DIRNAME="starters" SELF_CONTAINED_FILENAME="self-contained.md" STANDALONE_UNIVERSAL_FILENAME="standalone-universal.md"
@@ -25,19 +27,7 @@ readonly TOC_ANCHOR_MARKER='](#' ADAPTER_FORBIDDEN_LINK='](adapters/<slug>.md)'
 readonly ADAPTER_LOAD_TOKEN='`adapters/<slug>.md`'
 readonly SLUG_MD_RE='^[a-z0-9]+(-[a-z0-9]+)*\.md$' TASK_SLUG_RE='^[a-z0-9]+(-[a-z0-9]+)*$'
 readonly RAW_GITHUB_URL_RE='https://raw\.githubusercontent\.com/[^[:space:]`)"'\'']+'
-readonly SHOUTING_RE='\b(IMPORTANT|MUST|NEVER|CRITICAL|ALWAYS|REQUIRED|MANDATORY|STRICTLY|ESSENTIAL)\b' STANDALONE_URL_RE='https?://' STANDALONE_ORG_RE='\b(melodic-software|agent-prompts)\b'
-readonly MODEL_TOKENS_RE='\b(opus|sonnet|haiku|fable|mythos|gpt([0-9.-][0-9a-z.-]*)?|o[134](-mini|-pro)?|flash-lite|llama[0-9.-]*|qwen[0-9.-]*|deepseek|mistral|grok-[0-9][0-9a-z.-]*|codex-[0-9][0-9a-z.-]*|claude-[a-z]+-[0-9][0-9a-z.-]*|claude-[0-9][0-9a-z.-]*|gemini-[0-9][0-9a-z.-]*|gemini-(flash|pro|ultra|exp)[0-9a-z.-]*)\b'
-readonly HOST_PATH_RE='([/](home|Users)[/][A-Za-z0-9._-]+|(^|[^[:alnum:]_.:-])[/]root[/]|[A-Za-z]:[\\]Users[\\][A-Za-z0-9._-]+|[/]mnt[/][a-z][/]Users[/]|\b100\.(6[4-9]|[7-9][0-9]|1[0-1][0-9]|12[0-7])\.[0-9]{1,3}\.[0-9]{1,3}\b|\b192\.168\.[0-9]{1,3}\.[0-9]{1,3}\b|\b10\.[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\b|\b172\.(1[6-9]|2[0-9]|3[0-1])\.[0-9]{1,3}\.[0-9]{1,3}\b)'
-
-declare -rA VENDOR_GROUPS=(
-  [antigravity]='antigravity|grill-me' ['claude-code']='claude|anthropic'
-  [codex]='codex|openai|chatgpt' [gemini]='gemini'
-  [cursor]='grok|xai' [opencode]='opencode'
-  [windsurf]='windsurf' [copilot]='copilot'
-)
-declare -rA GOOGLE_ALLOWED_SLUGS=([antigravity]=1 [gemini]=1)
-readonly CURSOR_CASE_RE='\bCursor\b' GOOGLE_ICASE_RE='\bgoogle\b'
-readonly CURSOR_ICASE_RE='(\.cursor(/|rules)|\bcursorrules\b|\.mdc\b|\bcursor[[:space:]-]+(ide|editor|rules|skills|agent|composer)\b)'
+readonly BACKTICK_SPOKE_CHAIN_RE='^(prompts/)?(references|workflows|cards|vocabulary)/[^[:space:]]+\.md$'
 
 declare -rA VALID_TASK_CATEGORIES=(['Code Quality']=1 ['Performance']=1 ['Testing']=1 ['UX & Copy']=1 ['Agent Ops']=1 ['Backlog']=1)
 declare -rA VALID_TASK_SLOTS=(['Task']=1 ['Overrides / Standalone']=1)
@@ -54,7 +44,7 @@ pointers=0 unresolved=0 adapters=0 starters=0 tasks=0 root_lines=0 target_resolv
 
 declare -a PROMPTS_MD=() ADAPTER_MD=() STARTER_MD=() TASK_MD=() GUIDE_MD=()
 declare -a TASK_PROMPT_MD=() TASK_HARNESS_MD=() ALL_MD=()
-declare -A MD_LINKS_CACHE=() BT_PATHS_CACHE=() TOC_COUNT_CACHE=() TASK_FILE_ROLE=()
+declare -A MD_LINKS_CACHE=() BT_PATHS_CACHE=() TOC_COUNT_CACHE=() H2_COUNT_CACHE=() TASK_FILE_ROLE=()
 
 usage() {
   cat <<USAGE
@@ -66,7 +56,7 @@ Checks operating prompts (${DEFAULT_PROMPTS_DIR}/) and optional sibling ${ADAPTE
   3. Adapters use registered slugs, chains = 0, catalog entry in ${ADAPTERS_DIRNAME}/${CATALOG_FILENAME}, and ${ADAPTER_LOAD_TOKEN} in ${ROOT_FILENAME}.
   4. Starters are cataloged in ${STARTERS_DIRNAME}/${CATALOG_FILENAME}, sync ${SELF_CONTAINED_FILENAME}, and keep ${STANDALONE_UNIVERSAL_FILENAME} leak-free with exact ${ROOT_FILENAME} Core Invariants + Boundaries parity.
   5. Task slices follow allowed files, catalog/Category/Slot sets, README<->${TASK_PROMPT_FILENAME} param parity, the merge gate on end-to-end defaults, and ${TASK_HARNESSES_DIRNAME}/ isolation; ${GUIDES_DIRNAME}/ catalog stays linked and exempt from agent prose checks.
-  6. ${ROOT_FILENAME} <= ${ROOT_MAX_LINES} lines (notice > ${ROOT_TARGET_LINES}); files <= ${SPOKE_MAX_LINES} lines (notice > ${ADAPTER_TARGET_LINES}); TOC required > ${TOC_REQUIRED_LINES} lines; ${ROOT_FILENAME} <= ${ROOT_MAX_BYTES} bytes, ${STANDALONE_UNIVERSAL_FILENAME} <= ${STANDALONE_MAX_BYTES} bytes, and each reference or workflow <= ${SPOKE_MAX_BYTES} bytes.
+  6. ${ROOT_FILENAME} <= ${ROOT_MAX_LINES} lines (notice > ${ROOT_TARGET_LINES}); files <= ${SPOKE_MAX_LINES} lines (notice > ${ADAPTER_TARGET_LINES}); TOC required > ${TOC_REQUIRED_LINES} lines (or > ${TOC_REQUIRED_BYTES} bytes with >=${TOC_MIN_H2} H2 headings on refs/workflows); ${ROOT_FILENAME} <= ${ROOT_MAX_BYTES} bytes, ${STANDALONE_UNIVERSAL_FILENAME} <= ${STANDALONE_MAX_BYTES} bytes, and each reference or workflow <= ${SPOKE_MAX_BYTES} bytes.
   7. Zero all-caps shouting markers (IMPORTANT, MUST, NEVER, CRITICAL, ALWAYS, REQUIRED, MANDATORY, STRICTLY, ESSENTIAL) outside ${TASK_VERBATIM_FILENAME}.
   8. Core zero vendor/model/host-path leaks; overlays single-vendor; all files pass host-path and --deny-file screens.
 
@@ -96,11 +86,15 @@ preload_link_caches() {
       M) MD_LINKS_CACHE[$file]+="${ln}"$'\t'"${target}"$'\n' ;;
       B) BT_PATHS_CACHE[$file]+="${ln}"$'\t'"${target}"$'\n' ;;
       T) TOC_COUNT_CACHE[$file]="$ln" ;;
+      H) H2_COUNT_CACHE[$file]="$ln" ;;
       *) ;;
     esac
   done < <(
     LC_ALL=C awk -v toc_max="$TOC_SCAN_LINES" -v toc_pat="$TOC_ANCHOR_MARKER" "$AWK_NEXT_MD_TARGET"'
+      FNR == 1 { in_fence = 0 }
+      /^```/ { in_fence = !in_fence }
       {
+        if (!in_fence && /^## /) h2[FILENAME]++
         rest = $0
         while (next_md_target()) printf "M\034%s\034%d\034%s\n", FILENAME, FNR, md_target
         s = $0
@@ -115,7 +109,10 @@ preload_link_caches() {
           while ((idx = index(s, toc_pat)) > 0) { toc[FILENAME]++; s = substr(s, idx + length(toc_pat)) }
         }
       }
-      END { for (f in toc) printf "T\034%s\034%d\034\n", f, toc[f] }
+      END {
+        for (f in toc) printf "T\034%s\034%d\034\n", f, toc[f]
+        for (f in h2) printf "H\034%s\034%d\034\n", f, h2[f]
+      }
     ' "${scan_md[@]}"
   )
 }
@@ -133,11 +130,23 @@ collect_linked_targets() {
 
 reject_cross_file_links() {
   local f="$1" label="$2" ln target
-  [[ -n "${MD_LINKS_CACHE[$f]:-}" ]] || return 0
+  if [[ -n "${MD_LINKS_CACHE[$f]:-}" ]]; then
+    while IFS=$'\t' read -r ln target; do
+      [[ -z "${target:-}" ]] && continue
+      fail_chain "${label} $f:$ln -> $target (Fix: route both files directly from $ROOT_FILE Read When instead of chaining)"
+    done <<<"${MD_LINKS_CACHE[$f]}"
+  fi
+}
+
+reject_backtick_spoke_chains() {
+  local f="$1" ln target
+  [[ -n "${BT_PATHS_CACHE[$f]:-}" ]] || return 0
   while IFS=$'\t' read -r ln target; do
     [[ -z "${target:-}" ]] && continue
-    fail_chain "${label} $f:$ln -> $target"
-  done <<<"${MD_LINKS_CACHE[$f]}"
+    if [[ "$target" =~ $BACKTICK_SPOKE_CHAIN_RE ]]; then
+      fail_chain "backticked spoke-to-spoke chain in $f:$ln -> $target (Fix: remove the cross-spoke path reference and route both spokes from $ROOT_FILE Read When)"
+    fi
+  done <<<"${BT_PATHS_CACHE[$f]}"
 }
 
 collect_md_files() {
@@ -508,8 +517,9 @@ validate_core_hub_and_spoke() {
     [[ "$rel" == */* ]] || continue
     [[ "$rel" == "$VOCAB_DIRNAME/"* || "$rel" == "$CARDS_DIRNAME/"* ]] && continue
     normalize_path_var "$f"
-    if [[ -z "${root_targets[$REPLY]:-}" ]]; then fail_orphan "orphan spoke not linked directly from $ROOT_FILE: $f"; fi
+    if [[ -z "${root_targets[$REPLY]:-}" ]]; then fail_orphan "orphan spoke not linked directly from $ROOT_FILE: $f (Fix: add a trigger-first Read When row in $ROOT_FILE linking $rel)"; fi
     reject_cross_file_links "$f" "spoke-to-spoke link in"
+    reject_backtick_spoke_chains "$f"
   done
 }
 
@@ -520,7 +530,7 @@ validate_cards() {
   local -A card_catalog_targets=()
   local card_row_re='^\|[[:space:]]*`([^`]+)`[[:space:]]*\|[[:space:]]*\[[^]]+\]\(([^)]+\.md)\)[[:space:]]*\|'
   if [[ ! -f "$cards_readme" ]]; then
-    fail "missing cards catalog: $cards_readme"
+    fail "missing cards catalog: $cards_readme (Fix: create $cards_readme listing every card in $cards_dir)"
     return 0
   fi
   while IFS= read -r line || [[ -n "$line" ]]; do
@@ -529,7 +539,7 @@ validate_cards() {
     col_stage="${BASH_REMATCH[1]}"
     target="${BASH_REMATCH[2]}"
     if [[ -z "${VALID_CARD_STAGES[$col_stage]:-}" ]]; then
-      fail "invalid card stage '$col_stage' in $cards_readme:$ln"
+      fail "invalid card stage '$col_stage' in $cards_readme:$ln (Fix: use a stage from prompts/taxonomy.json cardStages)"
     fi
     normalize_path_var "$cards_dir/$target"
     if [[ -n "$REPLY" && -f "$REPLY" ]]; then card_catalog_targets[$REPLY]=1; fi
@@ -540,20 +550,20 @@ validate_cards() {
     rel="${rel#"$CARDS_DIRNAME"/}"
     [[ "$rel" == "$CATALOG_FILENAME" ]] && continue
     if [[ "$rel" == */* || ! "$rel" =~ $SLUG_MD_RE ]]; then
-      fail "invalid card path (expected ${CARDS_DIRNAME}/<slug>.md): $f"
+      fail "invalid card path (expected ${CARDS_DIRNAME}/<slug>.md): $f (Fix: move/rename to ${CARDS_DIRNAME}/<lowercase-slug>.md)"
       continue
     fi
     normalize_path_var "$f"
     if [[ -z "${card_catalog_targets[$REPLY]:-}" ]]; then
-      fail_orphan "orphan card not cataloged in $cards_readme: $f"
+      fail_orphan "orphan card not cataloged in $cards_readme: $f (Fix: add a catalog row in $cards_readme for $rel)"
     fi
     reject_cross_file_links "$f" "cross-file Markdown link in card"
     words="$(wc -w <"$f")"
     if ((words > CARD_MAX_WORDS)); then
-      fail "card exceeds ${CARD_MAX_WORDS}-word concise cap: $f ($words words)"
+      fail "card exceeds ${CARD_MAX_WORDS}-word concise cap: $f ($words words; Fix: trim payload to <=${CARD_MAX_WORDS} words and keep detail in its Deep Owner)"
     fi
     if grep -Fq '—' "$f"; then
-      fail "em-dash not permitted in card payload: $f"
+      fail "em-dash not permitted in card payload: $f (Fix: replace '—' with ':', ';', or ', ')"
     fi
   done
 }
@@ -576,7 +586,7 @@ validate_guides() {
 
 check_registered_slug() {
   local kind="$1" slug="$2" f="$3"
-  if [[ -z "${VENDOR_GROUPS[$slug]:-}" ]]; then fail "unregistered ${kind} slug '$slug': $f"; fi
+  if [[ -z "${VENDOR_GROUPS[$slug]:-}" ]]; then fail "unregistered ${kind} slug '$slug': $f (Fix: rename to a registered slug in VENDOR_GROUPS or register the harness)"; fi
 }
 
 validate_adapters() {
@@ -787,28 +797,36 @@ validate_tasks() {
 
 check_length_and_toc() {
   local f="$1" is_adapter="$2" lines="$3"
-  if ((lines > SPOKE_MAX_LINES)); then fail "file exceeds ${SPOKE_MAX_LINES}-line cap: $f ($lines lines)"; fi
+  if ((lines > SPOKE_MAX_LINES)); then fail "file exceeds ${SPOKE_MAX_LINES}-line cap: $f ($lines lines; Fix: split or delete prose already enforced by tooling)"; fi
   if ((is_adapter == 1 && lines > ADAPTER_TARGET_LINES)); then notice "adapter exceeds ${ADAPTER_TARGET_LINES}-line lean target: $f ($lines lines)"; fi
-  if ((lines > TOC_REQUIRED_LINES && ${TOC_COUNT_CACHE[$f]:-0} < TOC_MIN_LINKS)); then fail "file over ${TOC_REQUIRED_LINES} lines missing TOC (>=${TOC_MIN_LINKS} anchor links in first ${TOC_SCAN_LINES} lines): $f ($lines lines)"; fi
+  if ((lines > TOC_REQUIRED_LINES && ${TOC_COUNT_CACHE[$f]:-0} < TOC_MIN_LINKS)); then fail "file over ${TOC_REQUIRED_LINES} lines missing TOC (>=${TOC_MIN_LINKS} anchor links in first ${TOC_SCAN_LINES} lines): $f ($lines lines; Fix: add a top-level ## Contents TOC with >=${TOC_MIN_LINKS} #anchor links)"; fi
 }
 
 validate_byte_caps() {
-  local f rel cap bytes standalone_file
+  local f rel cap bytes standalone_file is_ref_or_workflow
   for f in "${PROMPTS_MD[@]}"; do
     rel="${f#"$PROMPTS_DIR"/}"
+    is_ref_or_workflow=0
     case "$rel" in
       "$ROOT_FILENAME") cap="$ROOT_MAX_BYTES" ;;
       "$VOCAB_DIRNAME"/*) continue ;;
+      references/*.md | workflows/*.md)
+        cap="$SPOKE_MAX_BYTES"
+        is_ref_or_workflow=1
+        ;;
       */*) cap="$SPOKE_MAX_BYTES" ;;
       *) continue ;;
     esac
     bytes="$(wc -c <"$f")"
-    if ((bytes > cap)); then fail "$f exceeds ${cap}-byte cap ($bytes bytes)"; fi
+    if ((bytes > cap)); then fail "$f exceeds ${cap}-byte cap ($bytes bytes; Fix: move detail to an on-demand spoke or delete restating/enforced prose)"; fi
+    if ((is_ref_or_workflow == 1 && bytes > TOC_REQUIRED_BYTES && ${H2_COUNT_CACHE[$f]:-0} >= TOC_MIN_H2 && ${TOC_COUNT_CACHE[$f]:-0} < TOC_MIN_LINKS)); then
+      fail "spoke over ${TOC_REQUIRED_BYTES} bytes with >=${TOC_MIN_H2} H2 headings missing TOC (>=${TOC_MIN_LINKS} anchor links in first ${TOC_SCAN_LINES} lines): $f ($bytes bytes; Fix: add a top-level ## Contents TOC with >=${TOC_MIN_LINKS} #anchor links)"
+    fi
   done
   if [[ -n "$STARTERS_DIR" && -f "$STARTERS_DIR/$STANDALONE_UNIVERSAL_FILENAME" ]]; then
     standalone_file="$STARTERS_DIR/$STANDALONE_UNIVERSAL_FILENAME"
     bytes="$(wc -c <"$standalone_file")"
-    if ((bytes > STANDALONE_MAX_BYTES)); then fail "$standalone_file exceeds ${STANDALONE_MAX_BYTES}-byte cap ($bytes bytes)"; fi
+    if ((bytes > STANDALONE_MAX_BYTES)); then fail "$standalone_file exceeds ${STANDALONE_MAX_BYTES}-byte cap ($bytes bytes; Fix: trim $ROOT_FILE Core Invariants/Boundaries and re-sync $standalone_file)"; fi
   fi
 }
 
@@ -823,7 +841,7 @@ validate_line_caps_and_toc() {
   fi
   root_lines="${file_lines[$ROOT_FILE]:-0}"
   if ((root_lines > ROOT_MAX_LINES)); then
-    fail "$ROOT_FILE exceeds hard ${ROOT_MAX_LINES}-line cap ($root_lines lines)"
+    fail "$ROOT_FILE exceeds hard ${ROOT_MAX_LINES}-line cap ($root_lines lines; Fix: move non-universal guidance into an on-demand spoke under prompts/references/ or prompts/workflows/)"
   elif ((root_lines > ROOT_TARGET_LINES)); then
     notice "$ROOT_FILE exceeds ${ROOT_TARGET_LINES}-line target ($root_lines lines; hard cap ${ROOT_MAX_LINES})"
   fi
@@ -848,101 +866,6 @@ validate_line_caps_and_toc() {
     esac
     check_length_and_toc "$f" "$is_harness" "${file_lines[$f]:-0}"
   done
-}
-
-build_word_vendor_re() {
-  local exclude="${1:-}" key
-  local -a parts=()
-  for key in "${!VENDOR_GROUPS[@]}"; do
-    [[ "$key" == "$exclude" ]] && continue
-    parts+=("${VENDOR_GROUPS[$key]}")
-  done
-  local IFS='|'
-  REPLY="\\b(${parts[*]})\\b"
-}
-
-batch_grep_fail() {
-  local mode="$1" pattern="$2" msg_prefix="$3" hit
-  shift 3
-  (($# > 0)) || return 0
-  local -a opts=(-n -H -E)
-  [[ "$mode" == *i* ]] && opts+=(-i)
-  while IFS= read -r hit; do
-    fail "${msg_prefix} $hit"
-  done < <(grep "${opts[@]}" -- "$pattern" "$@" 2>/dev/null || true)
-}
-
-check_vendor_leaks_files() {
-  local exclude="$1" msg_prefix="$2" word_re
-  shift 2
-  (($# > 0)) || return 0
-  build_word_vendor_re "$exclude"
-  word_re="$REPLY"
-  batch_grep_fail "i" "$word_re" "$msg_prefix" "$@"
-  if [[ "$exclude" != "cursor" ]]; then
-    batch_grep_fail "i" "$CURSOR_ICASE_RE" "$msg_prefix" "$@"
-    batch_grep_fail "" "$CURSOR_CASE_RE" "$msg_prefix" "$@"
-  fi
-  if [[ -z "$exclude" || -z "${GOOGLE_ALLOWED_SLUGS[$exclude]:-}" ]]; then batch_grep_fail "i" "$GOOGLE_ICASE_RE" "$msg_prefix" "$@"; fi
-}
-
-check_grouped_vendor_leaks() {
-  local msg_prefix="$1" _cgv_map="$2" slug
-  local -n _cgv_groups="$_cgv_map"
-  local -a group_files=()
-  for slug in "${!_cgv_groups[@]}"; do
-    mapfile -t group_files <<<"${_cgv_groups[$slug]}"
-    check_vendor_leaks_files "$slug" "$msg_prefix" "${group_files[@]}"
-  done
-}
-
-validate_isolation() {
-  local f rel slug term standalone_file
-  local -A harness_groups=() adapter_groups=()
-  local -a non_verbatim_md=() adapter_templates=() model_check_files=()
-  for f in "${ALL_MD[@]}"; do [[ "${TASK_FILE_ROLE[$f]:-}" == verbatim ]] || non_verbatim_md+=("$f"); done
-  batch_grep_fail "" "$SHOUTING_RE" "all-caps shouting marker in" "${non_verbatim_md[@]}"
-  local -a core_files=("${PROMPTS_MD[@]}" "${TASK_PROMPT_MD[@]}")
-  check_vendor_leaks_files "" "vendor or tool reference in core file" "${core_files[@]}"
-  batch_grep_fail "i" "$STANDALONE_ORG_RE" "org or repository literal in" "${core_files[@]}" "${ADAPTER_MD[@]}"
-  model_check_files+=("${core_files[@]}")
-  for f in "${TASK_HARNESS_MD[@]}"; do
-    slug="${f##*/}"
-    slug="${slug%.md}"
-    harness_groups["$slug"]="${harness_groups[$slug]:+${harness_groups[$slug]}$'\n'}$f"
-    model_check_files+=("$f")
-  done
-  check_grouped_vendor_leaks "cross-vendor reference in task harness overlay" harness_groups
-  for f in "${ADAPTER_MD[@]}"; do
-    rel="${f#"$ADAPTERS_DIR"/}"
-    [[ "$rel" == "$CATALOG_FILENAME" ]] && continue
-    model_check_files+=("$f")
-    if [[ "$rel" == "$ADAPTER_TEMPLATE_FILENAME" ]]; then
-      adapter_templates+=("$f")
-    else
-      slug="${rel%.md}"
-      adapter_groups["$slug"]="${adapter_groups[$slug]:+${adapter_groups[$slug]}$'\n'}$f"
-    fi
-  done
-  check_vendor_leaks_files "" "vendor or tool reference in" "${adapter_templates[@]}"
-  check_grouped_vendor_leaks "cross-vendor reference in adapter" adapter_groups
-  model_check_files+=("${STARTER_FILES[@]}")
-  batch_grep_fail "i" "$MODEL_TOKENS_RE" "static model token in" "${model_check_files[@]}"
-  if [[ -n "$STARTERS_DIR" && -f "$STARTERS_DIR/$STANDALONE_UNIVERSAL_FILENAME" ]]; then
-    standalone_file="$STARTERS_DIR/$STANDALONE_UNIVERSAL_FILENAME"
-    check_vendor_leaks_files "" "vendor or tool reference in standalone starter" "$standalone_file"
-    batch_grep_fail "i" "$STANDALONE_URL_RE" "external URL in standalone starter" "$standalone_file"
-    batch_grep_fail "i" "$STANDALONE_ORG_RE" "org or repository literal in standalone starter" "$standalone_file"
-  fi
-  local -a safety_files=("${ALL_MD[@]}" "${GUIDE_MD[@]}")
-  batch_grep_fail "" "$HOST_PATH_RE" "host filesystem path in" "${safety_files[@]}"
-  if [[ -n "$DENY_FILE" ]]; then
-    while IFS= read -r term || [[ -n "$term" ]]; do
-      term="${term%$'\r'}"
-      [[ -z "$term" || "$term" == \#* ]] && continue
-      batch_grep_fail "i" "$term" "deny-file pattern matched in" "${safety_files[@]}"
-    done <"$DENY_FILE"
-  fi
 }
 
 print_summary() {

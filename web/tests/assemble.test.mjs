@@ -2,11 +2,7 @@ import assert from "node:assert/strict";
 import { describe, test } from "node:test";
 
 import { buildAssembledPrompt, EMPTY_SESSION_OVERRIDES } from "../src/domain/assemble.ts";
-import {
-  findCodingStyleDoc,
-  resolveActiveRuleDocs,
-  resolveStageRuleDocs,
-} from "../src/domain/lifecycleStages.ts";
+import { resolveActiveRuleDocs, resolveStageRuleDocs } from "../src/domain/lifecycleStages.ts";
 import {
   buildSourceFilesMap,
   createDefaultUniversalProfile,
@@ -468,31 +464,27 @@ describe("prompt assembly", () => {
     assert.match(exhaustive.text, /- `CONTEXT_LOADING`: `exhaustive`/);
   });
 
-  test("defaults universal profile to Compact URLs with Auto router and coding style off", () => {
+  test("defaults universal profile to Compact URLs with Auto router", () => {
     const profile = createDefaultUniversalProfile();
     assert.equal(profile.outputMode, "compact");
     assert.equal(profile.lifecycleStage, "auto");
-    assert.equal(profile.codingStyleOn, false);
 
     const out = assemble(createGeneralSessionItem(manifest.headSha), { profile });
     assert.equal(out.effective.outputMode, "compact");
     assert.match(out.text, /- Rules: .*\/prompts\/ROOT\.md/);
     assert.doesNotMatch(out.text, /- Stage module:/);
     assert.doesNotMatch(out.text, /## Stage Context/);
-    assert.doesNotMatch(out.text, /coding-style\.md/);
   });
 
-  test("emits stage modules, Stage Context, and opt-in coding style URL in Compact URLs mode", () => {
+  test("emits stage modules and Stage Context in Compact URLs mode", () => {
     const out = assemble(createGeneralSessionItem(manifest.headSha), {
       overrides: {
         outputMode: "compact",
         lifecycleStage: "design",
-        codingStyleOn: true,
       },
     });
     assert.match(out.text, /- Stage module: .*\/prompts\/references\/architecture-and-design\.md/);
     assert.match(out.text, /- Stage module: .*\/prompts\/references\/code-craft\.md/);
-    assert.match(out.text, /- Coding style override: .*\/prompts\/references\/coding-style\.md/);
     assert.match(out.text, /## Stage Context/);
     assert.match(out.text, /Stage 2: Design/);
     assert.match(out.text, /Rehydrate prior state:/);
@@ -506,7 +498,6 @@ describe("prompt assembly", () => {
         lifecycleStage: "implement",
         deliveryMode: "ask-before-commit",
         contextLoading: "exhaustive",
-        codingStyleOn: true,
       },
     });
     assert.match(out.text, /# Operating Rules/);
@@ -520,7 +511,6 @@ describe("prompt assembly", () => {
     assert.match(out.text, /# Code Craft/);
     assert.match(out.text, /# Execution and Safety/);
     assert.match(out.text, /# Verification and Quality/);
-    assert.match(out.text, /## Overrides\n\n# Coding Style Defaults/);
     assert.match(out.text, /Stage 3: Implement/);
   });
 
@@ -552,18 +542,14 @@ describe("prompt assembly", () => {
   test("exposes active rule docs in Source files except in task-only mode", () => {
     const general = createGeneralSessionItem(manifest.headSha);
     const stageDocs = resolveStageRuleDocs(manifest, "implement", []);
-    const styleDoc = findCodingStyleDoc(manifest);
-    assert.ok(styleDoc);
-    const sourceFiles = buildSourceFilesMap(manifest, general, [], [...stageDocs, styleDoc]);
+    const sourceFiles = buildSourceFilesMap(manifest, general, [], stageDocs);
     assert.ok(sourceFiles["references/code-craft.md"]);
-    assert.ok(sourceFiles["references/coding-style.md"]);
 
     const taskOnlyActive = resolveActiveRuleDocs(manifest, {
       outputMode: "task-only",
       wrapperOn: true,
       lifecycleStage: "implement",
       customRuleRefs: [],
-      codingStyleOn: true,
     });
     assert.deepEqual(taskOnlyActive, []);
 
@@ -571,14 +557,12 @@ describe("prompt assembly", () => {
       overrides: {
         outputMode: "task-only",
         lifecycleStage: "implement",
-        codingStyleOn: true,
       },
     });
     assert.match(taskOnlyOut.text, /Stage 3: Implement/);
-    assert.doesNotMatch(taskOnlyOut.text, /# Coding Style Defaults/);
   });
 
-  test("detects session modification across lifecycleStage, customRuleRefs, and codingStyleOn", () => {
+  test("detects session modification across lifecycleStage and customRuleRefs", () => {
     const general = createGeneralSessionItem(manifest.headSha);
     const byStage = assemble(general, { overrides: { lifecycleStage: "verify" } });
     assert.equal(byStage.effective.isModifiedFromProfile, true);
@@ -589,16 +573,18 @@ describe("prompt assembly", () => {
       },
     });
     assert.equal(byCustom.effective.isModifiedFromProfile, true);
-
-    const byStyle = assemble(general, { overrides: { codingStyleOn: true } });
-    assert.equal(byStyle.effective.isModifiedFromProfile, true);
   });
 
-  test("migrates legacy profiles lacking lifecycleStage, customRuleRefs, and codingStyleOn", () => {
-    const migrated = normalizeProfile({ id: "legacy", name: "Legacy", outputMode: "inline" });
+  test("migrates legacy profiles lacking lifecycleStage/customRuleRefs and strips retired codingStyleOn", () => {
+    const migrated = normalizeProfile({
+      id: "legacy",
+      name: "Legacy",
+      outputMode: "inline",
+      codingStyleOn: true,
+    });
     assert.equal(migrated.outputMode, "inline");
     assert.equal(migrated.lifecycleStage, "auto");
     assert.deepEqual(migrated.customRuleRefs, []);
-    assert.equal(migrated.codingStyleOn, false);
+    assert.equal(Object.hasOwn(migrated, "codingStyleOn"), false);
   });
 });
