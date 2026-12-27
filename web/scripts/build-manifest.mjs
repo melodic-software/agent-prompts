@@ -8,13 +8,26 @@ import { buildCards } from "./build-cards-manifest.mjs";
 import { buildGuides } from "./build-guides-manifest.mjs";
 import {
   buildVocabData,
+  buildVocabFlows,
+  FLOWS_DIRNAME,
   parseRootVocabularyReadme,
-  parseVocabFlows,
+  parseVocabFlowFile,
+  parseVocabFlowIndex,
   parseVocabPresetRow,
+  RESERVED_VOCAB_DIRS,
   validateVocabFlows,
 } from "./build-vocab-manifest.mjs";
 
-export { parseRootVocabularyReadme, parseVocabFlows, parseVocabPresetRow, validateVocabFlows };
+export {
+  buildVocabFlows,
+  FLOWS_DIRNAME,
+  parseRootVocabularyReadme,
+  parseVocabFlowFile,
+  parseVocabFlowIndex,
+  parseVocabPresetRow,
+  RESERVED_VOCAB_DIRS,
+  validateVocabFlows,
+};
 
 const scriptDir = path.dirname(fileURLToPath(import.meta.url));
 const webDir = path.resolve(scriptDir, "..");

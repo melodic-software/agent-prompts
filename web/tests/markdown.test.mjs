@@ -93,9 +93,21 @@ describe("markdown heading anchors and cross-doc links", () => {
       manifest.vocabularyIndex.content,
       manifest.vocabularyIndex.path,
     );
+    assert.match(vocabIndexHtml, /data-open-doc="vocabulary:__flows__"/);
     assert.match(vocabIndexHtml, /data-open-doc="vocabulary:domain:design"/);
     assert.match(vocabIndexHtml, /data-open-doc="vocabulary:domain:games"/);
     assert.match(vocabIndexHtml, /data-open-doc="vocabulary:domain:audio"/);
+
+    const firstFlow = manifest.vocabFlows[0];
+    assert.ok(firstFlow);
+    const flowIndexHtml = renderDoc(
+      `See [${firstFlow.id}.md](${firstFlow.id}.md).`,
+      "prompts/vocabulary/flows/README.md",
+    );
+    assert.match(flowIndexHtml, new RegExp(`data-open-doc="vocabulary:flow:${firstFlow.id}"`));
+
+    const flowFileHtml = renderDoc("Use [typography](../design/typography.md).", firstFlow.path);
+    assert.match(flowFileHtml, /data-open-doc="vocabulary:typography"/);
 
     const designDomain = manifest.vocabDomains.find((d) => d.slug === "design");
     assert.ok(designDomain);

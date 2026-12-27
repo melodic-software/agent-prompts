@@ -27,6 +27,9 @@ import * as vh from "./vocabRouteHelpers.ts";
 
 export type LocalVocabPayload = Parameters<typeof buildLocalVocabDoc>[0];
 
+const DOMAIN_DOC_PREFIX = "domain:";
+const FLOW_DOC_PREFIX = "flow:";
+
 export function useVocabularyState(options: {
   readonly manifest: Manifest;
   readonly initialLocalVocabs: readonly VocabDoc[];
@@ -200,14 +203,20 @@ export function useVocabularyState(options: {
 
   const openVocabDoc = useCallback(
     (id: string, hash?: string) => {
-      if (id === "__flows__") {
+      if (id === "__flows__" || id.startsWith(FLOW_DOC_PREFIX)) {
+        const requestedFlowId = id.startsWith(FLOW_DOC_PREFIX)
+          ? id.slice(FLOW_DOC_PREFIX.length)
+          : hash;
         enterMode("flows");
-        if (hash && manifest.vocabFlows.some((f) => f.id === hash)) setActiveFlowId(hash);
-        else setActiveFlowId(null);
+        const matched =
+          Boolean(requestedFlowId) && manifest.vocabFlows.some((f) => f.id === requestedFlowId);
+        setActiveFlowId(matched && requestedFlowId ? requestedFlowId : null);
         return;
       }
       if (id === "__index__") return drillIntoDomain(null);
-      if (id.startsWith("domain:")) return drillIntoDomain(id.slice("domain:".length));
+      if (id.startsWith(DOMAIN_DOC_PREFIX)) {
+        return drillIntoDomain(id.slice(DOMAIN_DOC_PREFIX.length));
+      }
       setInspectingVocabId(id, null);
     },
     [manifest.vocabFlows, drillIntoDomain, enterMode, setActiveFlowId, setInspectingVocabId],

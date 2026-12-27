@@ -8,12 +8,12 @@ readonly SCRIPT_DIR
 # shellcheck source=lib/check-common.sh
 source "$SCRIPT_DIR/lib/check-common.sh"
 
-readonly DEFAULT_PROMPTS_DIR="prompts" VOCAB_DIRNAME="vocabulary" CATALOG_FILENAME="README.md" FLOWS_FILENAME="flows.md"
+readonly DEFAULT_PROMPTS_DIR="prompts" VOCAB_DIRNAME="vocabulary" CATALOG_FILENAME="README.md" FLOWS_DIRNAME="flows"
 readonly SLUG_RE='^[a-z0-9]+(-[a-z0-9]+)*$' SLUG_MD_RE='^[a-z0-9]+(-[a-z0-9]+)*\.md$'
-readonly FLOW_SLICE_LINK_RE='^([a-z0-9]+(-[a-z0-9]+)*)/([a-z0-9]+(-[a-z0-9]+)*)\.md$'
+readonly FLOW_SLICE_LINK_RE='^\.\./([a-z0-9]+(-[a-z0-9]+)*)/([a-z0-9]+(-[a-z0-9]+)*)\.md$'
 readonly VOCAB_COMPOUND_RE='(^|-)and(-|$)|(^|-)or(-|$)'
 readonly CONJUNCTION_RE='(^|[^[:alnum:]_])(and|or)([^[:alnum:]_]|$)'
-readonly SLICE_MAX_LINES=94 MAX_FLOW_STAGE_LINKS=6
+readonly SLICE_MAX_LINES=94 FLOW_MAX_LINES=80 MAX_FLOW_STAGE_LINKS=6
 readonly AWK_TABLE_LIB='
   function split_row(line, out,    row, n, i) {
     row = line; sub(/[[:space:]]+$/, "", row); gsub(/\\\|/, "\035", row)
@@ -31,13 +31,13 @@ VALID_SCOPES_DISPLAY=""
 
 PROMPTS_DIR="$DEFAULT_PROMPTS_DIR"
 PROMPTS_SET=0
-VOCAB_DIR="" VOCAB_DIR_NORM="" VOCAB_README="" VOCAB_FLOWS=""
+VOCAB_DIR="" VOCAB_DIR_NORM="" VOCAB_README="" VOCAB_FLOWS_DIR="" VOCAB_FLOWS_README=""
 domains=0 slices=0 flows=0 presets=0
 
-declare -a DOMAIN_DIRS=() DOMAIN_NAMES=() ALL_SLICE_FILES=()
+declare -a DOMAIN_DIRS=() DOMAIN_NAMES=() ALL_SLICE_FILES=() ALL_FLOW_FILES=() FLOW_SLUGS=()
 declare -A DOMAIN_DECLARED_SLICES=() DOMAIN_ACTUAL_SLICES=() DOMAIN_DECLARED_TITLE=()
 declare -A LINKED_DOMAIN_READMES=() VOCAB_SLUG_OWNER=() PRESET_OWNER=()
-declare -A ROOT_FLOW_ANCHORS=() FLOW_HEADING_ANCHORS=()
+declare -A FLOW_DISK_FILES=() FLOW_INDEX_TITLE=() FLOW_INDEX_LINE=()
 declare -A SLICE_IN_DEG=() FLOW_OR_PRESET_REACHED=() MD_LINKS_CACHE=()
 
 usage() {
@@ -45,11 +45,11 @@ usage() {
 Usage: check-vocabulary.sh [prompts-dir] [--prompts-dir <path>]
 
 Validates the 3-hop vocabulary hierarchy under <prompts-dir>/${VOCAB_DIRNAME}/:
-  1. Root index (${VOCAB_DIRNAME}/${CATALOG_FILENAME}): 5-col ## Domains (4 Macro Families, title parity), ## Guided Flows (1:1 parity with ${FLOWS_FILENAME}), ## Presets, links only <domain>/${CATALOG_FILENAME} or ${FLOWS_FILENAME}, slice count parity, max depth 1.
-  2. Guided flows (${VOCAB_DIRNAME}/${FLOWS_FILENAME}): zero and/or archetypes, valid modifier syntax/stages (0-5), 5-col stage tables (0.-5., <=${MAX_FLOW_STAGE_LINKS} base links, valid owner folder paths).
+  1. Root index (${VOCAB_DIRNAME}/${CATALOG_FILENAME}): 5-col ## Domains (4 Macro Families, title parity, reserves ${FLOWS_DIRNAME}/), ## Guided Flows (links ${FLOWS_DIRNAME}/${CATALOG_FILENAME}), ## Presets, links only <domain>/${CATALOG_FILENAME} or ${FLOWS_DIRNAME}/${CATALOG_FILENAME}, slice count parity, max depth 1.
+  2. Guided flows (${VOCAB_DIRNAME}/${FLOWS_DIRNAME}/${CATALOG_FILENAME} + ${FLOWS_DIRNAME}/<slug>.md): 4-col index with 1:1 file parity, non-compound slugs, H1 title/slug parity, zero and/or archetypes, <=${FLOW_MAX_LINES} lines/flow, valid modifier syntax/stages (0-5), 5-col stage tables (0.-5., <=${MAX_FLOW_STAGE_LINKS} base links, ../<domain>/<slug>.md owner parity).
   3. Domain sub-indexes (<domain>/${CATALOG_FILENAME}): sibling-only links, MD001 heading progression, 5-col tables, closed 10-tag Scope enum, SSOT Related slugs (no broken/self links), zero orphans.
   4. Atomic slices (<domain>/<slug>.md): valid non-compound slugs, global uniqueness, <95 lines, MD001, zero and/or H1 titles and H2 headings, H3+ ban, single-trailing-gloss bullet paren hygiene, zero cross-file links or duplicate bullets.
-  5. Graph hygiene: every slice has in_deg >= 1 and 100% reachability across ${FLOWS_FILENAME} union Presets.
+  5. Graph hygiene: every slice has in_deg >= 1 and 100% reachability across ${FLOWS_DIRNAME}/*.md union Presets.
 
 Exit: ${EXIT_OK} on pass, ${EXIT_FAIL} on validation failure, ${EXIT_USAGE} on usage error.
 USAGE
@@ -97,14 +97,16 @@ parse_args() {
   PROMPTS_DIR="$(cd -- "$PROMPTS_DIR" && pwd)"
   VOCAB_DIR="$PROMPTS_DIR/$VOCAB_DIRNAME"
   VOCAB_README="$VOCAB_DIR/$CATALOG_FILENAME"
-  VOCAB_FLOWS="$VOCAB_DIR/$FLOWS_FILENAME"
+  VOCAB_FLOWS_DIR="$VOCAB_DIR/$FLOWS_DIRNAME"
+  VOCAB_FLOWS_README="$VOCAB_FLOWS_DIR/$CATALOG_FILENAME"
 }
 
 preload_vocab_md_links() {
   local -a files=()
   local domain domain_readme
   [[ -f "$VOCAB_README" ]] && files+=("$VOCAB_README")
-  [[ -f "$VOCAB_FLOWS" ]] && files+=("$VOCAB_FLOWS")
+  [[ -f "$VOCAB_FLOWS_README" ]] && files+=("$VOCAB_FLOWS_README")
+  files+=("${ALL_FLOW_FILES[@]}")
   for domain in "${DOMAIN_NAMES[@]}"; do
     domain_readme="$VOCAB_DIR/$domain/$CATALOG_FILENAME"
     [[ -f "$domain_readme" ]] && files+=("$domain_readme")
@@ -125,14 +127,47 @@ preload_vocab_md_links() {
 }
 
 validate_vocab_root_files() {
-  local f base
+  local f base sub_dir
   while IFS= read -r f; do
     [[ -z "$f" ]] && continue
     base="${f##*/}"
-    [[ "$base" == "$CATALOG_FILENAME" || "$base" == "$FLOWS_FILENAME" ]] && continue
-    fail "stray markdown file in ${VOCAB_DIRNAME}/ root (expected ${VOCAB_DIRNAME}/<domain>/<slug>.md): $f"
+    [[ "$base" == "$CATALOG_FILENAME" ]] && continue
+    fail "stray markdown file in ${VOCAB_DIRNAME}/ root (expected ${VOCAB_DIRNAME}/<domain>/<slug>.md or ${VOCAB_DIRNAME}/${FLOWS_DIRNAME}/<slug>.md): $f"
   done < <(find "$VOCAB_DIR" -mindepth 1 -maxdepth 1 -type f -name '*.md' | LC_ALL=C sort)
-  mapfile -t DOMAIN_DIRS < <(find "$VOCAB_DIR" -mindepth 1 -maxdepth 1 -type d | LC_ALL=C sort)
+  while IFS= read -r sub_dir; do
+    [[ -z "$sub_dir" ]] && continue
+    [[ "${sub_dir##*/}" == "$FLOWS_DIRNAME" ]] && continue
+    DOMAIN_DIRS+=("$sub_dir")
+  done < <(find "$VOCAB_DIR" -mindepth 1 -maxdepth 1 -type d | LC_ALL=C sort)
+}
+
+scan_flows_dir() {
+  local sub_dir ff base slug
+  if [[ ! -d "$VOCAB_FLOWS_DIR" ]]; then
+    fail "missing guided flows directory: $VOCAB_FLOWS_DIR"
+    return 0
+  fi
+  while IFS= read -r sub_dir; do
+    [[ -z "$sub_dir" ]] && continue
+    fail "nested subdirectory not permitted under ${VOCAB_DIRNAME}/${FLOWS_DIRNAME}/ (max depth 1): $sub_dir"
+  done < <(find "$VOCAB_FLOWS_DIR" -mindepth 1 -type d | LC_ALL=C sort)
+  [[ -f "$VOCAB_FLOWS_README" ]] || fail "missing guided flows index: $VOCAB_FLOWS_README"
+  while IFS= read -r ff; do
+    [[ -z "$ff" ]] && continue
+    base="${ff##*/}"
+    [[ "$base" == "$CATALOG_FILENAME" ]] && continue
+    if [[ ! "$base" =~ $SLUG_MD_RE ]]; then
+      fail "invalid guided flow filename (expected lowercase hyphenated <slug>.md): $ff"
+      continue
+    fi
+    slug="${base%.md}"
+    if [[ "$slug" =~ $VOCAB_COMPOUND_RE ]]; then
+      fail "compound guided flow filename not permitted (without and/or): $ff"
+    fi
+    ALL_FLOW_FILES+=("$ff")
+    FLOW_SLUGS+=("$slug")
+    FLOW_DISK_FILES["$slug"]="$ff"
+  done < <(find "$VOCAB_FLOWS_DIR" -mindepth 1 -maxdepth 1 -type f -name '*.md' | LC_ALL=C sort)
 }
 
 scan_domain_slices() {
@@ -185,7 +220,7 @@ scan_domains_and_slices() {
 }
 
 parse_root_tables() {
-  local kind ln a1 a2 a3 a4 saw_dom_sec=0 saw_dom_row=0 saw_flow_sec=0 saw_flow_row=0
+  local kind ln a1 a2 a3 a4 saw_dom_sec=0 saw_dom_row=0 saw_flow_sec=0 saw_flow_link=0
   while IFS=$'\034' read -r kind ln a1 a2 a3 a4; do
     case "$kind" in
       DOM_SEC) saw_dom_sec=1 ;;
@@ -200,6 +235,10 @@ parse_root_tables() {
         saw_dom_row=1
         if [[ -z "$a1" ]]; then
           fail "domain row missing <domain>/README.md index link in $VOCAB_README:$ln"
+          continue
+        fi
+        if [[ "$a1" == "$FLOWS_DIRNAME" ]]; then
+          fail "reserved directory '${FLOWS_DIRNAME}' cannot be declared as a vocabulary domain in $VOCAB_README:$ln"
           continue
         fi
         if [[ -n "$a2" ]]; then
@@ -220,26 +259,29 @@ parse_root_tables() {
           DOMAIN_DECLARED_SLICES["$a1"]="$a4"
         fi
         ;;
-      FLOW_BAD_LINK)
-        saw_flow_row=1
-        fail "guided flow row missing valid [flows.md#<anchor>](flows.md#<anchor>) link in $VOCAB_README:$ln"
-        ;;
-      FLOW_ROW)
-        saw_flow_row=1
-        [[ -n "$a1" ]] && check_no_and_or "guided flow archetype" "$a1" "$VOCAB_README:$ln"
-        if [[ -n "${ROOT_FLOW_ANCHORS[$a2]:-}" ]]; then
-          fail "duplicate guided flow anchor 'flows.md#$a2' in $VOCAB_README:$ln (already listed at line ${ROOT_FLOW_ANCHORS[$a2]})"
+      FLOW_LINK)
+        if [[ "$a1" == "${FLOWS_DIRNAME}/${CATALOG_FILENAME}" ]]; then
+          saw_flow_link=1
         else
-          ROOT_FLOW_ANCHORS["$a2"]="$ln"
+          fail "invalid guided flows link '$a1' in $VOCAB_README:$ln (expected ${FLOWS_DIRNAME}/${CATALOG_FILENAME})"
         fi
         ;;
       *) ;;
     esac
   done < <(
-    LC_ALL=C awk -v flows_file="$FLOWS_FILENAME" "$AWK_TABLE_LIB"'
+    LC_ALL=C awk "$AWK_TABLE_LIB"'
       $0 == "## Domains" { sec = "DOM"; sep = 0; printf "DOM_SEC\034%d\034\034\034\034\n", FNR; next }
       $0 == "## Guided Flows" { sec = "FLOW"; sep = 0; printf "FLOW_SEC\034%d\034\034\034\034\n", FNR; next }
       /^## / { sec = ""; sep = 0; next }
+      sec == "FLOW" {
+        rest = $0
+        while (match(rest, /\]\([^)]+\)/)) {
+          tgt = substr(rest, RSTART + 2, RLENGTH - 3)
+          rest = substr(rest, RSTART + RLENGTH)
+          printf "FLOW_LINK\034%d\034%s\034\034\034\n", FNR, tgt
+        }
+        next
+      }
       sec == "" || !/^\|/ { sep = 0; next }
       is_sep_row($0) { sep = 1; next }
       !sep {
@@ -257,20 +299,6 @@ parse_root_tables() {
         dom = (match(c[3], /\]\(([^)#\/]+)\/README\.md\)/) ? substr(c[3], RSTART + 2, RLENGTH - 13) : "")
         printf "DOM_ROW\034%d\034%s\034%s\034%s\034%s\n", FNR, dom, c[1], c[2], (c[4] == "" ? "__NONE__" : c[4])
       }
-      sec == "FLOW" {
-        n = split_row($0, c)
-        arch = (n >= 1 ? c[1] : ""); cell = (n >= 2 ? c[2] : $0); anchor = ""
-        if (match(cell, /\[[^]]+\]\([^)#]+#[a-z0-9-]+\)/)) {
-          seg = substr(cell, RSTART, RLENGTH); split(seg, p, /\]\(/)
-          ltxt = substr(p[1], 2); ltgt = substr(p[2], 1, length(p[2]) - 1); pref = flows_file "#"
-          if (index(ltgt, pref) == 1) {
-            cand = substr(ltgt, length(pref) + 1)
-            if (cand ~ /^[a-z0-9-]+$/ && (index(ltxt, pref) != 1 || ltxt == ltgt)) anchor = cand
-          }
-        }
-        if (anchor == "") printf "FLOW_BAD_LINK\034%d\034%s\034\034\034\n", FNR, arch
-        else printf "FLOW_ROW\034%d\034%s\034%s\034\034\n", FNR, arch, anchor
-      }
     ' "$VOCAB_README"
   )
   if ((saw_dom_sec == 0)); then
@@ -280,8 +308,8 @@ parse_root_tables() {
   fi
   if ((saw_flow_sec == 0)); then
     fail "missing ## Guided Flows section in $VOCAB_README"
-  elif ((saw_flow_row == 0)); then
-    fail "missing or empty ## Guided Flows table in $VOCAB_README"
+  elif ((saw_flow_link == 0)); then
+    fail "missing ${FLOWS_DIRNAME}/${CATALOG_FILENAME} link in ## Guided Flows section of $VOCAB_README"
   fi
 }
 
@@ -366,13 +394,13 @@ validate_root_index_links() {
     if [[ "$REPLY" == "$VOCAB_DIR_NORM/"* ]]; then
       sub_rel="${REPLY#"$VOCAB_DIR_NORM"/}"
     fi
-    if [[ "$sub_rel" == "$FLOWS_FILENAME" ]]; then
-      [[ -f "$REPLY" ]] || fail "unresolved guided flows link in $VOCAB_README:$ln -> $target"
+    if [[ "$sub_rel" == "${FLOWS_DIRNAME}/${CATALOG_FILENAME}" ]]; then
+      [[ -f "$REPLY" ]] || fail "unresolved guided flows index link in $VOCAB_README:$ln -> $target"
       continue
     fi
     dom="${sub_rel%/*}"
     if [[ "$sub_rel" != */"$CATALOG_FILENAME" || "$dom" == */* ]]; then
-      fail_chain "vocabulary index link outside ${VOCAB_DIRNAME}/<domain>/${CATALOG_FILENAME} in $VOCAB_README:$ln -> $target"
+      fail_chain "vocabulary index link outside ${VOCAB_DIRNAME}/<domain>/${CATALOG_FILENAME} or ${VOCAB_DIRNAME}/${FLOWS_DIRNAME}/${CATALOG_FILENAME} in $VOCAB_README:$ln -> $target"
       continue
     fi
     if [[ ! "$dom" =~ $SLUG_RE ]]; then
@@ -414,181 +442,196 @@ validate_root_index() {
 }
 
 validate_flow_slice_link() {
-  local ln="$1" text="$2" target="$3" link_dom link_slug owner
+  local flow_file="$1" ln="$2" text="$3" target="$4" link_dom link_slug owner
   if [[ ! "$target" =~ $FLOW_SLICE_LINK_RE ]]; then
-    fail "invalid slice link path '$target' in $VOCAB_FLOWS:$ln (expected <domain>/<slug>.md)"
+    fail "invalid slice link path '$target' in $flow_file:$ln (expected ../<domain>/<slug>.md)"
     return 0
   fi
   link_dom="${BASH_REMATCH[1]}"
   link_slug="${BASH_REMATCH[3]}"
   if [[ "$text" != "$link_slug" ]]; then
-    fail "slice link label '$text' does not match slug '$link_slug' in $VOCAB_FLOWS:$ln -> $target"
+    fail "slice link label '$text' does not match slug '$link_slug' in $flow_file:$ln -> $target"
   fi
   owner="${VOCAB_SLUG_OWNER[$link_slug]:-}"
   if [[ -z "$owner" ]]; then
-    fail "unknown vocabulary slice '$link_slug' in $VOCAB_FLOWS:$ln -> $target"
+    fail "unknown vocabulary slice '$link_slug' in $flow_file:$ln -> $target"
   elif [[ "$owner" != "$link_dom" ]]; then
-    fail "wrong domain folder for slice '$link_slug' in $VOCAB_FLOWS:$ln -> $target (actual folder: ${owner}/${link_slug}.md)"
-  elif [[ -f "$VOCAB_DIR/$target" ]]; then
+    fail "wrong domain folder for slice '$link_slug' in $flow_file:$ln -> $target (actual folder: ../${owner}/${link_slug}.md)"
+  elif [[ -f "$VOCAB_DIR/$link_dom/$link_slug.md" ]]; then
     FLOW_OR_PRESET_REACHED["$link_slug"]=1
   else
-    fail "unresolved slice link in $VOCAB_FLOWS:$ln -> $target"
+    fail "unresolved slice link in $flow_file:$ln -> $target"
   fi
 }
 
-validate_flows_file() {
-  if [[ ! -f "$VOCAB_FLOWS" ]]; then
-    fail "missing guided flows file: $VOCAB_FLOWS"
+validate_flows_index() {
+  [[ -f "$VOCAB_FLOWS_README" ]] || return 0
+  local ln target sub_rel flows_dir_norm="$VOCAB_DIR_NORM/$FLOWS_DIRNAME"
+  if [[ -n "${MD_LINKS_CACHE[$VOCAB_FLOWS_README]:-}" ]]; then
+    while IFS=$'\t' read -r ln target; do
+      [[ -z "${target:-}" ]] && continue
+      if [[ "$target" == /* ]]; then
+        fail_chain "guided flows index link must be relative inside ${VOCAB_DIRNAME}/${FLOWS_DIRNAME}/<slug>.md in $VOCAB_FLOWS_README:$ln -> $target"
+        continue
+      fi
+      normalize_path_var "$VOCAB_FLOWS_DIR/$target"
+      sub_rel=""
+      if [[ "$REPLY" == "$flows_dir_norm/"* ]]; then sub_rel="${REPLY#"$flows_dir_norm"/}"; fi
+      if [[ -z "$sub_rel" || "$sub_rel" == */* || "$sub_rel" == "$CATALOG_FILENAME" ]]; then
+        fail_chain "guided flows index link outside ${VOCAB_DIRNAME}/${FLOWS_DIRNAME}/<slug>.md in $VOCAB_FLOWS_README:$ln -> $target"
+      elif [[ ! -f "$REPLY" ]]; then
+        fail "unresolved guided flow link in $VOCAB_FLOWS_README:$ln -> $target"
+      fi
+    done <<<"${MD_LINKS_CACHE[$VOCAB_FLOWS_README]}"
+  fi
+
+  local idx_scanner="$SCRIPT_DIR/lib/scan-vocab-flows-index.awk"
+  if [[ ! -r "$idx_scanner" ]]; then
+    fail "missing or unreadable flows index scanner helper: $idx_scanner"
     return 0
   fi
-  local fln ftarget
-  if [[ -n "${MD_LINKS_CACHE[$VOCAB_FLOWS]:-}" ]]; then
+  local idx_out
+  if ! idx_out="$(LC_ALL=C awk -f "$idx_scanner" "$VOCAB_FLOWS_README")"; then
+    fail "guided flows index scanner failed ($idx_scanner)"
+    return 0
+  fi
+  local kind a1 a2 a3 saw_row=0
+  while IFS=$'\034' read -r kind ln a1 a2 a3; do
+    [[ -z "$kind" ]] && continue
+    case "$kind" in
+      NO_H1) fail "missing # H1 title in $VOCAB_FLOWS_README" ;;
+      H1) check_no_and_or "guided flows index H1 title" "$a1" "$VOCAB_FLOWS_README:$ln" ;;
+      MD001) fail "heading level skip (MD001: H${a1} to H${a2}) in $VOCAB_FLOWS_README:$ln" ;;
+      HDR) fail "guided flows index table header must be '| Archetype | File | Stages | Best For |' in $VOCAB_FLOWS_README:$ln" ;;
+      COLS)
+        saw_row=1
+        fail "guided flows index row must have 4 columns (found $a1) in $VOCAB_FLOWS_README:$ln"
+        ;;
+      EMPTY) fail "guided flows index row has empty column $a1 in $VOCAB_FLOWS_README:$ln" ;;
+      BAD_LINK)
+        saw_row=1
+        fail "guided flow row missing valid [<slug>.md](<slug>.md) link in $VOCAB_FLOWS_README:$ln"
+        ;;
+      BAD_STAGES)
+        saw_row=1
+        fail "guided flow row Stages must be '6' (found '$a1') in $VOCAB_FLOWS_README:$ln"
+        ;;
+      ROW)
+        saw_row=1
+        [[ -n "$a1" ]] && check_no_and_or "guided flow archetype" "$a1" "$VOCAB_FLOWS_README:$ln"
+        if [[ ! "$a2" =~ $SLUG_RE ]]; then
+          fail "invalid guided flow slug '$a2' in $VOCAB_FLOWS_README:$ln"
+        elif [[ "$a2" =~ $VOCAB_COMPOUND_RE ]]; then
+          fail "compound guided flow slug '$a2' not permitted in $VOCAB_FLOWS_README:$ln"
+        elif [[ -n "${FLOW_INDEX_TITLE[$a2]:-}" ]]; then
+          fail "duplicate guided flow '${a2}.md' in $VOCAB_FLOWS_README:$ln (already listed at line ${FLOW_INDEX_LINE[$a2]})"
+        else
+          FLOW_INDEX_TITLE["$a2"]="$a1"
+          FLOW_INDEX_LINE["$a2"]="$ln"
+        fi
+        ;;
+      *) ;;
+    esac
+  done <<<"$idx_out"
+  if ((saw_row == 0)); then
+    fail "missing or empty guided flows table in $VOCAB_FLOWS_README"
+  fi
+
+  local slug
+  local -a idx_slugs=()
+  if ((${#FLOW_INDEX_TITLE[@]} > 0)); then
+    mapfile -t idx_slugs < <(printf '%s\n' "${!FLOW_INDEX_TITLE[@]}" | LC_ALL=C sort)
+    for slug in "${idx_slugs[@]}"; do
+      if [[ -z "${FLOW_DISK_FILES[$slug]:-}" ]]; then
+        fail "guided flow '${slug}.md' listed in $VOCAB_FLOWS_README:${FLOW_INDEX_LINE[$slug]} not found on disk"
+      fi
+    done
+  fi
+  for slug in "${FLOW_SLUGS[@]}"; do
+    if [[ -z "${FLOW_INDEX_TITLE[$slug]:-}" ]]; then
+      fail_orphan "orphan guided flow not listed in $VOCAB_FLOWS_README: ${FLOW_DISK_FILES[$slug]}"
+    fi
+  done
+}
+
+validate_single_flow_file() {
+  local flow_file="$1" slug="$2" fln ftarget lines
+  [[ -s "$flow_file" ]] || fail "empty guided flow file: $flow_file"
+  lines="$(wc -l <"$flow_file")"
+  if ((lines > FLOW_MAX_LINES)); then
+    fail "guided flow exceeds ${FLOW_MAX_LINES}-line cap ($lines lines): $flow_file"
+  fi
+  if [[ -n "${MD_LINKS_CACHE[$flow_file]:-}" ]]; then
     while IFS=$'\t' read -r fln ftarget; do
       [[ -z "${ftarget:-}" ]] && continue
       if [[ "$ftarget" == /* ]]; then
-        fail_chain "guided flows link must be relative inside ${VOCAB_DIRNAME}/ in $VOCAB_FLOWS:$fln -> $ftarget"
+        fail_chain "guided flow link must be relative inside ${VOCAB_DIRNAME}/ in $flow_file:$fln -> $ftarget"
         continue
       fi
-      normalize_path_var "$VOCAB_DIR/$ftarget"
+      normalize_path_var "$VOCAB_FLOWS_DIR/$ftarget"
       if [[ "$REPLY" != "$VOCAB_DIR_NORM/"* ]]; then
-        fail_chain "guided flows link outside ${VOCAB_DIRNAME}/ in $VOCAB_FLOWS:$fln -> $ftarget"
+        fail_chain "guided flow link outside ${VOCAB_DIRNAME}/ in $flow_file:$fln -> $ftarget"
       fi
-    done <<<"${MD_LINKS_CACHE[$VOCAB_FLOWS]}"
+    done <<<"${MD_LINKS_CACHE[$flow_file]}"
+  fi
+
+  local flow_scanner="$SCRIPT_DIR/lib/scan-vocab-flow.awk"
+  if [[ ! -r "$flow_scanner" ]]; then
+    fail "missing or unreadable flow scanner helper: $flow_scanner"
+    return 0
+  fi
+  local flow_out
+  if ! flow_out="$(LC_ALL=C awk -v max_links="$MAX_FLOW_STAGE_LINKS" -f "$flow_scanner" "$flow_file")"; then
+    fail "guided flow scanner failed ($flow_scanner)"
+    return 0
   fi
   local kind ln a1 a2 a3
   while IFS=$'\034' read -r kind ln a1 a2 a3; do
+    [[ -z "$kind" ]] && continue
     case "$kind" in
-      MD001) fail "heading level skip (MD001: H${a1} to H${a2}) in $VOCAB_FLOWS:$ln" ;;
-      ARCH)
-        flows=$((flows + 1))
-        check_no_and_or "guided flow heading" "$a1" "$VOCAB_FLOWS:$ln"
-        if [[ -z "${a2:-}" ]]; then
-          fail "guided flow heading '$a1' yields empty anchor in $VOCAB_FLOWS:$ln"
-        elif [[ -n "${FLOW_HEADING_ANCHORS[$a2]:-}" ]]; then
-          fail "duplicate guided flow heading anchor '#$a2' in $VOCAB_FLOWS:$ln"
-        else
-          FLOW_HEADING_ANCHORS["$a2"]="$a1"
+      NO_H1) fail "missing # H1 title in guided flow: $flow_file" ;;
+      DUP_H1) fail "duplicate # H1 heading '$a1' in guided flow $flow_file:$ln" ;;
+      MD001) fail "heading level skip (MD001: H${a1} to H${a2}) in $flow_file:$ln" ;;
+      H1)
+        check_no_and_or "guided flow H1 title" "$a1" "$flow_file:$ln"
+        if [[ "$a2" != "$slug" ]]; then
+          fail "guided flow H1 '$a1' anchor '#$a2' does not match filename '${slug}.md' in $flow_file:$ln"
+        fi
+        if [[ -n "${FLOW_INDEX_TITLE[$slug]:-}" && "${FLOW_INDEX_TITLE[$slug]}" != "$a1" ]]; then
+          fail "guided flow '$slug' title mismatch: $VOCAB_FLOWS_README has '${FLOW_INDEX_TITLE[$slug]}' but $flow_file:$ln has '# $a1'"
         fi
         ;;
-      ARCH_STAGES) fail "guided flow '$a1' must have exactly 6 stages (0.-5., found $a2) in $VOCAB_FLOWS:$ln" ;;
-      MOD_FMT) fail "malformed modifier line in guided flow '$a1' at $VOCAB_FLOWS:$ln (expected: - **Modifier \`<Label>\` (Stages <csv>):** [slug](domain/slug.md), ...)" ;;
-      MOD_STAGE) fail "invalid modifier stage '$a2' for Modifier '$a1' in $VOCAB_FLOWS:$ln (expected unique integers 0-5)" ;;
-      MOD_NO_LINKS) fail "modifier '$a1' missing [slug](domain/slug.md) links in $VOCAB_FLOWS:$ln" ;;
-      MOD_STRAY) fail "modifier '$a1' contains stray unlinked text '$a2' in $VOCAB_FLOWS:$ln" ;;
-      TBL_HDR) fail "stage table header in '$a1' must be '| Stage | Goal | Specialist Roles | Vocabularies | Exit Gate |' at $VOCAB_FLOWS:$ln" ;;
-      TBL_DUP) fail "duplicate stage table in guided flow '$a1' at $VOCAB_FLOWS:$ln" ;;
-      TBL_COLS) fail "stage table row in '$a1' must have 5 columns (found $a2) in $VOCAB_FLOWS:$ln" ;;
-      TBL_EMPTY) fail "stage table row in '$a1' has empty column $a2 in $VOCAB_FLOWS:$ln" ;;
-      STAGE_NUM) fail "stage row in '$a1' missing leading stage number '0.'-'5.' (found '$a2') in $VOCAB_FLOWS:$ln" ;;
-      STAGE_ORDER) fail "out-of-order stage number '$a2' in '$a1' (expected '$a3') in $VOCAB_FLOWS:$ln" ;;
-      STAGE_NO_LINKS) fail "stage $a2 in '$a1' missing [slug](domain/slug.md) links in $VOCAB_FLOWS:$ln" ;;
-      STAGE_TOO_MANY) fail "stage $a2 in '$a1' exceeds max ${MAX_FLOW_STAGE_LINKS} base links (found $a3) in $VOCAB_FLOWS:$ln" ;;
-      STAGE_DUP_LINK) fail "duplicate slice link '$a2' in stage of '$a1' at $VOCAB_FLOWS:$ln" ;;
-      STAGE_STRAY) fail "stage vocabularies in '$a1' contains stray token outside [slug](domain/slug.md) in $VOCAB_FLOWS:$ln" ;;
-      LINK) validate_flow_slice_link "$ln" "$a1" "$a2" ;;
+      ARCH_STAGES) fail "guided flow '$a1' must have exactly 6 stages (0.-5., found $a2) in $flow_file:$ln" ;;
+      MOD_FMT) fail "malformed modifier line in guided flow '$a1' at $flow_file:$ln (expected: - **Modifier \`<Label>\` (Stages <csv>):** [slug](../domain/slug.md), ...)" ;;
+      MOD_STAGE) fail "invalid modifier stage '$a2' for Modifier '$a1' in $flow_file:$ln (expected unique integers 0-5)" ;;
+      MOD_NO_LINKS) fail "modifier '$a1' missing [slug](../domain/slug.md) links in $flow_file:$ln" ;;
+      MOD_STRAY) fail "modifier '$a1' contains stray unlinked text '$a2' in $flow_file:$ln" ;;
+      TBL_HDR) fail "stage table header in '$a1' must be '| Stage | Goal | Specialist Roles | Vocabularies | Exit Gate |' at $flow_file:$ln" ;;
+      TBL_DUP) fail "duplicate stage table in guided flow '$a1' at $flow_file:$ln" ;;
+      TBL_COLS) fail "stage table row in '$a1' must have 5 columns (found $a2) in $flow_file:$ln" ;;
+      TBL_EMPTY) fail "stage table row in '$a1' has empty column $a2 in $flow_file:$ln" ;;
+      STAGE_NUM) fail "stage row in '$a1' missing leading stage number '0.'-'5.' (found '$a2') in $flow_file:$ln" ;;
+      STAGE_ORDER) fail "out-of-order stage number '$a2' in '$a1' (expected '$a3') in $flow_file:$ln" ;;
+      STAGE_NO_LINKS) fail "stage $a2 in '$a1' missing [slug](../domain/slug.md) links in $flow_file:$ln" ;;
+      STAGE_TOO_MANY) fail "stage $a2 in '$a1' exceeds max ${MAX_FLOW_STAGE_LINKS} base links (found $a3) in $flow_file:$ln" ;;
+      STAGE_DUP_LINK) fail "duplicate slice link '$a2' in stage of '$a1' at $flow_file:$ln" ;;
+      STAGE_STRAY) fail "stage vocabularies in '$a1' contains stray token outside [slug](../domain/slug.md) in $flow_file:$ln" ;;
+      LINK) validate_flow_slice_link "$flow_file" "$ln" "$a1" "$a2" ;;
       *) ;;
     esac
-  done < <(
-    LC_ALL=C awk -v max_links="$MAX_FLOW_STAGE_LINKS" "$AWK_TABLE_LIB"'
-      function gfm_anchor(s,    a) {
-        a = tolower(s); gsub(/^[[:space:]]+|[[:space:]]+$/, "", a)
-        gsub(/[^a-z0-9 -]/, "", a); gsub(/ /, "-", a); return a
-      }
-      function flush_arch() {
-        if (cur_arch != "" && stage_count != 6)
-          printf "ARCH_STAGES\034%d\034%s\034%d\034\n", cur_arch_ln, cur_arch, stage_count
-      }
-      /^```/ { in_fence = !in_fence; next }
-      in_fence { next }
-      /^#{1,6} / {
-        match($0, /^#+/); lvl = RLENGTH; ht = substr($0, lvl + 1); gsub(/^[[:space:]]+|[[:space:]]+$/, "", ht)
-        if (prev_h > 0 && lvl > prev_h + 1) printf "MD001\034%d\034%d\034%d\034\n", FNR, prev_h, lvl
-        prev_h = lvl
-        if (lvl == 2) {
-          flush_arch(); sep = 0
-          if (ht == "Contents") { in_contents = 1; cur_arch = "" }
-          else {
-            in_contents = 0; cur_arch = ht; cur_arch_ln = FNR; stage_count = 0; table_count = 0
-            printf "ARCH\034%d\034%s\034%s\034\n", FNR, ht, gfm_anchor(ht)
-          }
-        }
-        next
-      }
-      cur_arch == "" || in_contents { next }
-      /^- (\*\*)?Modifier/ {
-        if ($0 !~ /^- \*\*Modifier `[^`]+` \(Stages [^)]+\):\*\* .+$/) { printf "MOD_FMT\034%d\034%s\034\034\n", FNR, cur_arch; next }
-        line = $0; sub(/^- \*\*Modifier `/, "", line); idx = index(line, "` (Stages ")
-        label = substr(line, 1, idx - 1); rest = substr(line, idx + 10); idx2 = index(rest, "):** ")
-        ns = split(substr(rest, 1, idx2 - 1), st_arr, ","); delete st_seen
-        for (i = 1; i <= ns; i++) {
-          tok = st_arr[i]; gsub(/^[[:space:]]+|[[:space:]]+$/, "", tok)
-          if (tok !~ /^[0-5]$/ || (tok in st_seen)) printf "MOD_STAGE\034%d\034%s\034%s\034\n", FNR, label, tok
-          else st_seen[tok] = 1
-        }
-        rem = substr(rest, idx2 + 5); lcnt = 0
-        while (match(rem, /\[[^]]+\]\([^)]+\)/)) {
-          seg = substr(rem, RSTART, RLENGTH); split(seg, lp, /\]\(/)
-          printf "LINK\034%d\034%s\034%s\034\n", FNR, substr(lp[1], 2), substr(lp[2], 1, length(lp[2]) - 1)
-          rem = substr(rem, 1, RSTART - 1) substr(rem, RSTART + RLENGTH); lcnt++
-        }
-        if (lcnt == 0) printf "MOD_NO_LINKS\034%d\034%s\034\034\n", FNR, label
-        gsub(/[,;[:space:]]+/, "", rem)
-        if (rem != "") printf "MOD_STRAY\034%d\034%s\034%s\034\n", FNR, label, rem
-        next
-      }
-      !/^\|/ { sep = 0; next }
-      is_sep_row($0) { sep = 1; next }
-      !sep {
-        n = split_row($0, h)
-        if (n != 5 || h[1] != "Stage" || h[2] != "Goal" || h[3] != "Specialist Roles" || h[4] != "Vocabularies" || h[5] != "Exit Gate")
-          printf "TBL_HDR\034%d\034%s\034\034\n", FNR, cur_arch
-        if (++table_count > 1) printf "TBL_DUP\034%d\034%s\034\034\n", FNR, cur_arch
-        next
-      }
-      {
-        n = split_row($0, c)
-        if (n != 5) { printf "TBL_COLS\034%d\034%s\034%d\034\n", FNR, cur_arch, n; next }
-        for (i = 1; i <= 5; i++) if (c[i] == "") printf "TBL_EMPTY\034%d\034%s\034%d\034\n", FNR, cur_arch, i
-        st = c[1]; sub(/^\*+/, "", st)
-        if (match(st, /^[0-9]+\./)) {
-          snum = substr(st, 1, RLENGTH - 1) + 0
-          if (snum != stage_count || snum > 5) printf "STAGE_ORDER\034%d\034%s\034%d\034%d\n", FNR, cur_arch, snum, stage_count
-          stage_count++
-        } else { snum = -1; printf "STAGE_NUM\034%d\034%s\034%s\034\n", FNR, cur_arch, c[1] }
-        rem = c[4]; lcnt = 0; delete lseen
-        while (match(rem, /\[[^]]+\]\([^)]+\)/)) {
-          seg = substr(rem, RSTART, RLENGTH); split(seg, lp, /\]\(/)
-          ltxt = substr(lp[1], 2); ltgt = substr(lp[2], 1, length(lp[2]) - 1)
-          if (ltgt in lseen) printf "STAGE_DUP_LINK\034%d\034%s\034%s\034\n", FNR, cur_arch, ltgt
-          else lseen[ltgt] = 1
-          printf "LINK\034%d\034%s\034%s\034\n", FNR, ltxt, ltgt
-          rem = substr(rem, 1, RSTART - 1) substr(rem, RSTART + RLENGTH); lcnt++
-        }
-        if (lcnt == 0) printf "STAGE_NO_LINKS\034%d\034%s\034%d\034\n", FNR, cur_arch, snum
-        else if (lcnt > max_links) printf "STAGE_TOO_MANY\034%d\034%s\034%d\034%d\n", FNR, cur_arch, snum, lcnt
-        if (rem ~ /(`|\]\(|\.md)/) printf "STAGE_STRAY\034%d\034%s\034\034\n", FNR, cur_arch
-      }
-      END { flush_arch() }
-    ' "$VOCAB_FLOWS"
-  )
-  ((flows == 0)) && fail "no ## <Archetype> headings found in $VOCAB_FLOWS"
-  local anchor
-  local -a anchors=()
-  if ((${#ROOT_FLOW_ANCHORS[@]} > 0)); then
-    mapfile -t anchors < <(printf '%s\n' "${!ROOT_FLOW_ANCHORS[@]}" | LC_ALL=C sort)
-    for anchor in "${anchors[@]}"; do
-      if [[ -z "${FLOW_HEADING_ANCHORS[$anchor]:-}" ]]; then
-        fail "root ## Guided Flows link 'flows.md#$anchor' ($VOCAB_README:${ROOT_FLOW_ANCHORS[$anchor]}) has no matching ## <Archetype> heading in $VOCAB_FLOWS"
-      fi
-    done
-  fi
-  if ((${#FLOW_HEADING_ANCHORS[@]} > 0)); then
-    mapfile -t anchors < <(printf '%s\n' "${!FLOW_HEADING_ANCHORS[@]}" | LC_ALL=C sort)
-    for anchor in "${anchors[@]}"; do
-      if [[ -z "${ROOT_FLOW_ANCHORS[$anchor]:-}" ]]; then
-        fail "guided flow '## ${FLOW_HEADING_ANCHORS[$anchor]}' (flows.md#$anchor) in $VOCAB_FLOWS missing from ## Guided Flows table in $VOCAB_README"
-      fi
-    done
+  done <<<"$flow_out"
+  flows=$((flows + 1))
+}
+
+validate_flows() {
+  [[ -d "$VOCAB_FLOWS_DIR" ]] || return 0
+  validate_flows_index
+  local slug
+  for slug in "${FLOW_SLUGS[@]}"; do
+    validate_single_flow_file "${FLOW_DISK_FILES[$slug]}" "$slug"
+  done
+  if ((flows == 0)); then
+    fail "no guided flow files found in $VOCAB_FLOWS_DIR"
   fi
 }
 
@@ -778,7 +821,7 @@ validate_graph_and_reachability() {
       fail "isolated vocabulary slice '$slug' (${owner}/${slug}.md) has in_deg=0 (not referenced in Related by any other slice)"
     fi
     if [[ -z "${FLOW_OR_PRESET_REACHED[$slug]:-}" ]]; then
-      fail "unreachable vocabulary slice '$slug' (${owner}/${slug}.md): not listed in ${FLOWS_FILENAME} or any ## Presets table"
+      fail "unreachable vocabulary slice '$slug' (${owner}/${slug}.md): not listed in ${FLOWS_DIRNAME}/*.md or any ## Presets table"
     fi
   done
 }
@@ -801,10 +844,11 @@ main() {
   VOCAB_DIR_NORM="$REPLY"
   [[ -f "$VOCAB_README" ]] || fail "missing vocabulary catalog: $VOCAB_README"
   validate_vocab_root_files
+  scan_flows_dir
   scan_domains_and_slices
   preload_vocab_md_links
   validate_root_index
-  validate_flows_file
+  validate_flows
   validate_domain_subindexes
   validate_slice_links_and_content
   validate_graph_and_reachability

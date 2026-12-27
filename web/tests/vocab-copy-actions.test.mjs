@@ -25,6 +25,7 @@ const stage = {
 };
 const flow = {
   id: "sample",
+  path: "prompts/vocabulary/flows/sample.md",
   name: "Sample",
   summary: "",
   stages: [stage],
@@ -130,6 +131,10 @@ describe("vocabulary copy actions", () => {
     assert.equal(html.match(/>3 slices · ~[1-9][\d,]* tok</g)?.length, 2);
     assert.match(buttonMarkup(html, "flow-copy-link-btn"), /class="btn btn-secondary btn-sm"/);
     assert.match(buttonMarkup(html, "flow-copy-raw-url-btn"), /class="btn btn-quiet btn-sm"/);
+    assert.match(
+      buttonMarkup(html, "flow-copy-raw-url-btn"),
+      /aria-label="Copy raw URL for prompts\/vocabulary\/flows\/sample\.md"/,
+    );
     assert.match(html, /class="btn btn-secondary btn-sm"><svg[^>]*>.*?<\/svg> ?Copy Stage Brief</);
   });
 
