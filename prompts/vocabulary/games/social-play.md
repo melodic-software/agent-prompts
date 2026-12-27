@@ -16,6 +16,7 @@
 - Conversation size limit (an everyday conversation seldom holds more than four people; with a fifth it tends to split in two)
 - Informed minority vs. uninformed majority (a few who know who is who vs. the many who must find it out by talking; the base of hidden-role games)
 - Cyberostracism (being ignored online; it hurts even in a trivial game)
+- Out-of-band voice chat vs. multiplayer architecture (talking with friends or teammates on an external voice call is social coordination and carries no multiplayer-design or netcode mandate unless shared networked game state is material)
 
 ## Laughing Together
 
