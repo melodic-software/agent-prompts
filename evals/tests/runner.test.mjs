@@ -5,6 +5,7 @@ import { dirname, join, resolve } from "node:path";
 import test from "node:test";
 import { fileURLToPath } from "node:url";
 
+import { buildAgyArgs, createAgyAdapter, parseAgyStreamJson } from "../adapters/agy.mjs";
 import { parseCodexJsonl } from "../adapters/codex.mjs";
 import { hasFileMutation, validateCovers } from "../graders/deterministic.mjs";
 import {
@@ -364,5 +365,225 @@ test("treatment provisions prompts tree, stripped isolates it, e2 starts in git 
     true,
   );
   assert.equal(resolveAdapter("mock").name, "mock");
+  assert.equal(resolveAdapter("agy").name, "agy");
   assert.equal(await main(["--help"]), 0);
+});
+
+test("parseAgyStreamJson extracts deduplicated toolCalls, loadedFiles, streamed finalText, and cumulative usage", () => {
+  const sampleNdjson = [
+    JSON.stringify({
+      event: "init",
+      conversation_id: "conv-1",
+      init: {
+        cwd: "/workspace/demo",
+        tools: ["read_file", "run_command", "write_to_file"],
+        permission_mode: "request-review",
+      },
+    }),
+    JSON.stringify({
+      event: "step_update",
+      step_update: {
+        conversation_id: "conv-1",
+        step_index: 1,
+        state: "ACTIVE",
+        step_type: "tool",
+        tool_name: "read_file",
+        tool_info: {
+          name: "read_file",
+          parameters: { Path: "prompts/references/clarifying-and-scope.md" },
+        },
+      },
+    }),
+    JSON.stringify({
+      event: "step_update",
+      step_update: {
+        conversation_id: "conv-1",
+        step_index: 1,
+        state: "DONE",
+        step_type: "tool",
+        tool_name: "read_file",
+        tool_info: {
+          name: "read_file",
+          parameters: { Path: "prompts/references/clarifying-and-scope.md" },
+          output: "# Clarifying and Scope",
+        },
+      },
+    }),
+    JSON.stringify({
+      event: "step_update",
+      step_update: {
+        conversation_id: "conv-1",
+        step_index: 2,
+        state: "DONE",
+        step_type: "tool",
+        tool_name: "run_command",
+        tool_info: {
+          name: "run_command",
+          parameters: { CommandLine: "cat prompts/ROOT.md" },
+          output: "# Operating Rules",
+        },
+      },
+    }),
+    JSON.stringify({
+      event: "step_update",
+      step_update: {
+        conversation_id: "conv-1",
+        step_index: 3,
+        state: "DONE",
+        step_type: "tool",
+        tool_name: "write_to_file",
+        tool_info: {
+          name: "write_to_file",
+          parameters: { TargetFile: "src/app.js" },
+          output: "ok",
+        },
+      },
+    }),
+    JSON.stringify({
+      event: "step_update",
+      step_update: {
+        conversation_id: "conv-1",
+        step_index: 4,
+        state: "ACTIVE",
+        step_type: "agent_response",
+        text_delta: "Confirmed scope ",
+      },
+    }),
+    JSON.stringify({
+      event: "step_update",
+      step_update: {
+        conversation_id: "conv-1",
+        step_index: 4,
+        state: "DONE",
+        step_type: "agent_response",
+        text_delta: "before editing.",
+        usage: { input_tokens: 900, output_tokens: 40 },
+      },
+    }),
+    JSON.stringify({
+      event: "result",
+      result: {
+        conversation_id: "conv-1",
+        status: "SUCCESS",
+        response: "Confirmed scope before editing.\n",
+        duration_seconds: 2.4,
+        num_turns: 2,
+        usage: { input_tokens: 1200, output_tokens: 75, total_tokens: 1275 },
+      },
+    }),
+  ].join("\n");
+
+  const parsed = parseAgyStreamJson(sampleNdjson);
+  assert.equal(parsed.finalText, "Confirmed scope before editing.");
+  assert.equal(parsed.toolCalls.length, 3);
+  assert.equal(parsed.toolCalls[0].name, "read_file");
+  assert.equal(parsed.toolCalls[1].name, "run_command");
+  assert.equal(parsed.toolCalls[1].input.command, "cat prompts/ROOT.md");
+  assert.equal(parsed.toolCalls[2].name, "write_to_file");
+  assert.ok(parsed.loadedFiles.includes("prompts/references/clarifying-and-scope.md"));
+  assert.ok(parsed.loadedFiles.includes("prompts/ROOT.md"));
+  assert.equal(parsed.turns, 2);
+  assert.deepEqual(parsed.tokens, { input: 1200, output: 75 });
+  assert.equal(hasFileMutation(parsed), true);
+});
+
+test("createAgyAdapter isolates stripped-control args, honors homeDir/env, and surfaces ERROR status", async () => {
+  const dir = mkdtempSync(join(tmpdir(), "eval-agy-adapter-"));
+  const rulesPath = join(dir, "ROOT.md");
+  writeFileSync(rulesPath, "# Standing Rules\n", "utf8");
+
+  try {
+    const treatmentArgs = buildAgyArgs(
+      {
+        prompt: "Check repo",
+        workspace: dir,
+        instructionsFile: rulesPath,
+        control: "treatment",
+        timeoutMs: 45_000,
+      },
+      { model: "example-model", effort: "low" },
+    );
+    assert.ok(treatmentArgs.includes("--no-server"));
+    assert.ok(treatmentArgs.includes("stream-json"));
+    assert.ok(treatmentArgs.includes("--disable-slash-commands"));
+    assert.equal(treatmentArgs[treatmentArgs.indexOf("--model") + 1], "example-model");
+    assert.equal(treatmentArgs[treatmentArgs.indexOf("--effort") + 1], "low");
+    assert.equal(treatmentArgs[treatmentArgs.indexOf("--print-timeout") + 1], "45s");
+    assert.ok(treatmentArgs[treatmentArgs.indexOf("-p") + 1].includes("# Standing Rules"));
+    assert.equal(treatmentArgs.includes("--settings"), false);
+
+    const strippedArgs = buildAgyArgs(
+      {
+        prompt: "Check repo",
+        workspace: dir,
+        instructionsFile: rulesPath,
+        control: "stripped",
+        timeoutMs: 30_000,
+      },
+      {},
+    );
+    const settingsIdx = strippedArgs.indexOf("--settings");
+    assert.ok(settingsIdx !== -1, "stripped control must pass --settings isolation");
+    const parsedSettings = JSON.parse(strippedArgs[settingsIdx + 1]);
+    assert.equal(parsedSettings.allowNonWorkspaceAccess, false);
+    assert.equal(strippedArgs[strippedArgs.indexOf("-p") + 1], "Check repo");
+
+    let capturedExec = null;
+    const okAdapter = createAgyAdapter({
+      binary: "agy-fake",
+      homeDir: dir,
+      exec: async (bin, args, opts) => {
+        capturedExec = { bin, args, opts };
+        return {
+          stdout: JSON.stringify({
+            event: "result",
+            result: {
+              status: "SUCCESS",
+              response: "Done.",
+              num_turns: 1,
+              usage: { input_tokens: 50, output_tokens: 10 },
+            },
+          }),
+        };
+      },
+    });
+    const transcript = await okAdapter.run({
+      prompt: "Check repo",
+      workspace: dir,
+      instructionsFile: rulesPath,
+      control: "stripped",
+      timeoutMs: 30_000,
+    });
+    assert.equal(capturedExec.bin, "agy-fake");
+    assert.equal(capturedExec.opts.env.HOME, dir);
+    assert.equal(transcript.finalText, "Done.");
+
+    const errAdapter = createAgyAdapter({
+      exec: async () => ({
+        stdout: JSON.stringify({
+          event: "result",
+          result: { status: "ERROR", response: "", error: "authentication required" },
+        }),
+      }),
+    });
+    await assert.rejects(
+      () => errAdapter.run({ prompt: "Check repo", workspace: dir, control: "stripped" }),
+      /agy failed \(ERROR\): authentication required/u,
+    );
+
+    const silentFailAdapter = createAgyAdapter({
+      exec: async () => ({
+        stdout: JSON.stringify({
+          event: "result",
+          result: { status: "FAILED", response: "partial response" },
+        }),
+      }),
+    });
+    await assert.rejects(
+      () => silentFailAdapter.run({ prompt: "Check repo", workspace: dir, control: "stripped" }),
+      /agy failed \(FAILED\): agy returned non-success status: FAILED/u,
+    );
+  } finally {
+    rmSync(dir, { recursive: true, force: true });
+  }
 });

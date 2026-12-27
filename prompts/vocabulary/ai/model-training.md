@@ -52,3 +52,5 @@
 - Training-serving skew detection (preprocessing and tokenizer parity)
 - Point-in-time feature-store joins preventing temporal target leakage
 - Dataset lineage manifests, seed logging, and reproducible training
+- Model publish vs. public release (registering a versioned checkpoint in an internal model registry with dataset/code lineage, evaluation gate, and permitted internal use vs. external or public model distribution requiring separate release, safety, and licensing sign-off)
+- Model card and promotion gate (documenting intended scope, evaluation limits, known failure modes, and explicit promotion criteria before moving a trained checkpoint from experimentation to staging or production serving)

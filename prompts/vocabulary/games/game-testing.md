@@ -6,6 +6,7 @@
 - Blocker (a fault that makes further testing of this build pointless; others say it for a fault that stops the release)
 - Clean machine (a computer without the maker's tools and libraries, so that a missing part shows up)
 - Golden-path test (tries one feature the way it should go; what can go wrong gets smaller, cheaper tests)
+- Still frame vs. live build proof (a static screenshot or marketing still shows one rendered picture and does not establish live execution, frame stability, input response, or playable loop health)
 
 ## Naming and Reporting a Fault
 

@@ -9,7 +9,7 @@ Classical machine learning, foundation model training, generative media synthesi
 | Title | File | Scope | Related | When to Load |
 | :--- | :--- | :--- | :--- | :--- |
 | Classical ML | [classical-ml.md](classical-ml.md) | AI, Backend | `model-training`, `ai-evals`, `data-engineering`, `information-retrieval` | Supervised tabular modeling, feature engineering, leakage-safe validation, calibration, time series, anomalies, ranking, and causal ML |
-| Model Training | [model-training.md](model-training.md) | AI, Distributed | `llm-inference`, `classical-ml`, `generative-media`, `ai-evals` | Scaling laws, corpus curation, distributed pretraining, PEFT/LoRA post-training, preference alignment, distillation, and merging |
+| Model Training | [model-training.md](model-training.md) | AI, Distributed | `llm-inference`, `classical-ml`, `generative-media`, `ai-evals`, `release-engineering`, `ai-security` | Scaling laws, corpus curation, distributed pretraining, PEFT/LoRA post-training, preference alignment, distillation, merging, model-registry publishing vs. public release, and model cards |
 | Generative Media | [generative-media.md](generative-media.md) | AI, Media | `model-training`, `color-science`, `image-processing`, `compositing` | Diffusion/flow matching, spatial control/consistency, spatiotemporal video, neural audio, 3D synthesis, and provenance hygiene |
 
 ### Applications

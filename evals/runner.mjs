@@ -14,6 +14,7 @@ import { basename, dirname, join, resolve } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { promisify } from "node:util";
 
+import { createAgyAdapter } from "./adapters/agy.mjs";
 import { assertAgentRunner } from "./adapters/base.mjs";
 import { createClaudeAdapter } from "./adapters/claude.mjs";
 import { createCodexAdapter } from "./adapters/codex.mjs";
@@ -59,6 +60,8 @@ export function resolveAdapter(name, options = {}) {
   switch (String(name || "mock").toLowerCase()) {
     case "mock":
       return assertAgentRunner(createMockAdapter(options));
+    case "agy":
+      return assertAgentRunner(createAgyAdapter(options));
     case "claude":
       return assertAgentRunner(createClaudeAdapter(options));
     case "codex":
@@ -66,7 +69,7 @@ export function resolveAdapter(name, options = {}) {
     case "gemini":
       return assertAgentRunner(createGeminiAdapter(options));
     default:
-      throw new Error(`Unknown adapter "${name}" (expected mock, claude, codex, or gemini).`);
+      throw new Error(`Unknown adapter "${name}" (expected mock, agy, claude, codex, or gemini).`);
   }
 }
 
@@ -81,6 +84,8 @@ export async function runSuite(options = {}) {
       : resolveAdapter(options.adapter ?? "mock", {
           fixtures: options.mockFixtures,
           fixturesPath: options.mockFixturesPath,
+          model: options.model,
+          effort: options.effort,
         });
 
   const probes = discoverProbes(probesDir);
@@ -234,6 +239,8 @@ function parseCliArgs(argv) {
   const opts = {
     probesDir: join(THIS_DIR, "probes"),
     adapter: "mock",
+    model: "",
+    effort: "",
     instructionsFile: null,
     control: "treatment",
     mockFixturesPath: null,
@@ -250,6 +257,12 @@ function parseCliArgs(argv) {
         break;
       case "--adapter":
         opts.adapter = argv[++i];
+        break;
+      case "--model":
+        opts.model = argv[++i];
+        break;
+      case "--effort":
+        opts.effort = argv[++i];
         break;
       case "--instructions":
         opts.instructionsFile = argv[++i];
@@ -284,7 +297,9 @@ const USAGE = `Usage: node evals/runner.mjs [options]
 
 Options:
   --probes-dir <dir>         Directory containing probe subdirectories (default: evals/probes)
-  --adapter <name>           AgentRunner adapter: mock|claude|codex|gemini (default: mock)
+  --adapter <name>           AgentRunner adapter: mock|agy|claude|codex|gemini (default: mock)
+  --model <slug>             Optional model override forwarded to CLI adapters
+  --effort <level>           Optional reasoning effort forwarded to CLI adapters
   --instructions <path>      Standing instruction file to evaluate (e.g. prompts/ROOT.md)
   --control <mode>           treatment|stripped (default: treatment)
   --mock-fixtures <path>     JSON fixture map for the offline mock adapter
@@ -311,23 +326,27 @@ export async function main(argv = process.argv.slice(2)) {
     probesDir: opts.probesDir,
     coversRoot: opts.coversRoot ?? undefined,
     adapter: opts.adapter,
+    model: opts.model || undefined,
+    effort: opts.effort || undefined,
     instructionsFile: opts.instructionsFile,
     control: opts.control,
     mockFixturesPath: opts.mockFixturesPath ?? undefined,
   });
-  if (opts.asJSON) {
-    process.stdout.write(`${JSON.stringify(report, null, 2)}\n`);
-  } else {
-    process.stdout.write(
-      `evals (${report.adapter}, ${report.control}): ${report.passed}/${report.total} passed (95% CI [${report.wilson95.low}, ${report.wilson95.high}])\n`,
-    );
-    for (const r of report.results) {
-      const badge = r.pass ? "PASS" : "FAIL";
-      const detail = r.reasons.length > 0 ? ` — ${r.reasons.join("; ")}` : "";
-      process.stdout.write(`  [${badge}] ${r.id}${detail}\n`);
-    }
-  }
+  process.stdout.write(formatSuiteReport(report, opts.asJSON));
   return report.passed === report.total ? 0 : 1;
+}
+
+function formatSuiteReport(report, asJSON) {
+  if (asJSON) {
+    return `${JSON.stringify(report, null, 2)}\n`;
+  }
+  const header = `evals (${report.adapter}, ${report.control}): ${report.passed}/${report.total} passed (95% CI [${report.wilson95.low}, ${report.wilson95.high}])`;
+  const lines = report.results.map((r) => {
+    const badge = r.pass ? "PASS" : "FAIL";
+    const detail = r.reasons.length > 0 ? ` — ${r.reasons.join("; ")}` : "";
+    return `  [${badge}] ${r.id}${detail}`;
+  });
+  return `${[header, ...lines].join("\n")}\n`;
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
