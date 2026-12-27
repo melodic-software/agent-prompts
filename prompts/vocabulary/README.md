@@ -1,10 +1,10 @@
 # Domain Vocabulary
 
-Atomic domain term lists organized into 18 bounded contexts across four macro families, paired with staged lifecycle flows in `flows.md`. Read this root index first, open only the matching `<domain>/README.md` sub-indexes or guided flow, and load only the matching atomic `<slug>.md` slices.
+Atomic domain term lists organized into 18 bounded contexts across four macro families, paired with staged lifecycle flows in `flows/README.md`. Read this root index first, open only the matching `<domain>/README.md` sub-indexes or guided flow index, and load only the matching atomic `<slug>.md` slices.
 
 ## Usage
 
-- **Guided lifecycle flows:** Start with `## Guided Flows` below (backed by `flows.md`) for end-to-end projects moving from discovery through a cheap throwaway Pre-Vis alignment gate to production and operations.
+- **Guided lifecycle flows:** Start with `## Guided Flows` below (backed by `flows/README.md`) for end-to-end projects moving from discovery through a cheap throwaway Pre-Vis alignment gate to production and operations.
 - **Three-hop progressive disclosure:** Pick 1–3 relevant domains from `## Domains`, open only those `<domain>/README.md` sub-indexes to filter slices by `Scope` and `When to Load`, and fetch only the matched `<slug>.md` files.
 - **Cross-domain traversal:** Follow `Related` slugs in each domain sub-index across boundaries without bulk-loading unrelated folders.
 - **Precision hooks, not checklists:** Apply only concepts that solve a real constraint at the task's scale and criticality.
@@ -37,19 +37,7 @@ Atomic domain term lists organized into 18 bounded contexts across four macro fa
 
 ## Guided Flows
 
-End-to-end 6-stage lifecycle maps (Stages 0–5, with Stage 1 enforcing a cheap throwaway Pre-Vis alignment gate) defined in `flows.md`:
-
-| Archetype | Flow | Stages | Best For |
-| :--- | :--- | :--- | :--- |
-| Web Application | [flows.md#web-application](flows.md#web-application) | 6 | Full-stack web apps, SaaS products, dashboards, and marketplaces |
-| Video Game | [flows.md#video-game](flows.md#video-game) | 6 | 2D/3D single-player or multiplayer games from greybox feel to live ops |
-| Brownfield Modernization | [flows.md#brownfield-modernization](flows.md#brownfield-modernization) | 6 | Pinning, refactoring, and strangling legacy monoliths, APIs, or databases |
-| AI Agent System | [flows.md#ai-agent-system](flows.md#ai-agent-system) | 6 | Eval-driven LLM agents, RAG assistants, inference serving, AI security, and runtime guardrails |
-| Video Production | [flows.md#video-production](flows.md#video-production) | 6 | Linear video from storyboards and cinematography through editing, compositing, grading, sound, and streaming |
-| Backend Data Platform | [flows.md#backend-data-platform](flows.md#backend-data-platform) | 6 | Distributed backend APIs, transactional storage, event streams, and search engines |
-| Developer Tooling | [flows.md#developer-tooling](flows.md#developer-tooling) | 6 | CLIs, client SDKs, developer frameworks, compilers, and open-source libraries |
-| Design System | [flows.md#design-system](flows.md#design-system) | 6 | Multi-product design tokens, accessible component libraries, and visual regression gates |
-| Spatial XR Simulation | [flows.md#spatial-xr-simulation](flows.md#spatial-xr-simulation) | 6 | VR/MR spatial apps and interactive 3D simulations with strict stereo comfort budgets |
+End-to-end 6-stage lifecycle maps (Stages 0–5, with Stage 1 enforcing a cheap throwaway Pre-Vis alignment gate): open [flows/README.md](flows/README.md) to pick a project archetype and load only its matching `flows/<slug>.md` file.
 
 ## Presets
 

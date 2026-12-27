@@ -4,6 +4,19 @@ import path from "node:path";
 import { splitTableRow } from "../src/domain/markdown.ts";
 import { extractPreviewTerms } from "../src/domain/vocabGraph.ts";
 
+export const FLOWS_DIRNAME = "flows";
+export const RESERVED_VOCAB_DIRS = new Set([FLOWS_DIRNAME]);
+
+const VOCAB_ROOT_REL = "prompts/vocabulary";
+const VOCAB_INDEX_REL = `${VOCAB_ROOT_REL}/README.md`;
+const FLOWS_DIR_REL = `${VOCAB_ROOT_REL}/${FLOWS_DIRNAME}`;
+const FLOWS_INDEX_REL = `${FLOWS_DIR_REL}/README.md`;
+const LEGACY_FLOWS_FILE_REL = `${VOCAB_ROOT_REL}/flows.md`;
+const TABLE_DIVIDER_RE = /^\|\s*:?-{3,}:?\s*\|/;
+const SLUG_TOKEN_RE = /\[[^\]]+\]\((?:(?:\.\.\/)?[a-z0-9-]+\/)?([a-z0-9-]+)\.md\)|`([a-z0-9-]+)`/g;
+const LINKED_SLICE_RE = /\[[^\]]+\]\((\.\.\/)?([a-z0-9-]+)\/([a-z0-9-]+)\.md\)/g;
+const FLOW_INDEX_LINK_RE = /^\[([^\]]+)\]\(([a-z0-9]+(?:-[a-z0-9]+)*)\.md\)$/;
+
 function isTableDataRow(line, headerCell) {
   return line.startsWith("|") && !line.startsWith("| :---") && !line.startsWith(`| ${headerCell}`);
 }
@@ -18,8 +31,7 @@ function slugifyId(value) {
 function extractSlugsFromCell(cell) {
   const slugs = [];
   const seen = new Set();
-  const tokenRe = /\[[^\]]+\]\((?:[a-z0-9-]+\/)?([a-z0-9-]+)\.md\)|`([a-z0-9-]+)`/g;
-  for (const match of (cell ?? "").matchAll(tokenRe)) {
+  for (const match of (cell ?? "").matchAll(SLUG_TOKEN_RE)) {
     const slug = match[1] ?? match[2];
     if (slug && !seen.has(slug)) {
       seen.add(slug);
@@ -31,10 +43,13 @@ function extractSlugsFromCell(cell) {
 
 function extractLinkedSliceRefs(cell) {
   const refs = [];
-  const linkRe = /\[[^\]]+\]\(([a-z0-9-]+)\/([a-z0-9-]+)\.md\)/g;
-  for (const match of cell.matchAll(linkRe)) {
-    if (match[1] && match[2]) {
-      refs.push({ domainSlug: match[1], slug: match[2] });
+  for (const match of (cell ?? "").matchAll(LINKED_SLICE_RE)) {
+    if (match[2] && match[3]) {
+      refs.push({
+        hasParentPrefix: Boolean(match[1]),
+        domainSlug: match[2],
+        slug: match[3],
+      });
     }
   }
   return refs;
@@ -150,10 +165,13 @@ function parseFlowStageRow(line) {
 }
 
 function finalizeParsedFlow(draft) {
-  if (!draft || draft.stages.length === 0) return null;
+  if (draft.stages.length === 0) {
+    throw new Error(`Flow "${draft.name}" (${draft.path}) defines no stages`);
+  }
   const sortedStages = [...draft.stages].sort((a, b) => a.order - b.order);
   return {
-    id: slugifyId(draft.name),
+    id: draft.id,
+    path: draft.path,
     name: draft.name,
     summary: draft.summaryLines.join(" ").trim(),
     modifiers: draft.modifiers.map(({ linkedRefs, ...modifier }) => modifier),
@@ -181,25 +199,133 @@ function applyFlowBodyLine(current, line) {
   }
 }
 
-export function parseVocabFlows(flowsContent) {
-  const flows = [];
-  let current = null;
+function parseFlowIndexRow(line) {
+  const cols = splitTableRow(line);
+  const name = cols[0];
+  const linkMatch = FLOW_INDEX_LINK_RE.exec(cols[1] ?? "");
+  if (cols.length < 3 || !name || !linkMatch?.[2]) {
+    throw new Error(
+      `Invalid flows index row (expected "| Archetype | [<slug>.md](<slug>.md) | ..."): ${line}`,
+    );
+  }
+  const id = linkMatch[2];
+  return {
+    id,
+    name,
+    file: `${id}.md`,
+    path: `${FLOWS_DIR_REL}/${id}.md`,
+  };
+}
 
-  for (const rawLine of flowsContent.split(/\r?\n/)) {
+export function parseVocabFlowIndex(content) {
+  const entries = [];
+  const seenIds = new Set();
+  let inTable = false;
+
+  for (const rawLine of content.split(/\r?\n/)) {
     const line = rawLine.trim();
-    if (line.startsWith("## ")) {
-      const done = finalizeParsedFlow(current);
-      if (done) flows.push(done);
-      current = { name: line.slice(3).trim(), summaryLines: [], modifiers: [], stages: [] };
+    if (!inTable) {
+      if (line.startsWith("| Archetype")) inTable = true;
       continue;
     }
-    if (!current || !line || line.startsWith("#")) continue;
-    applyFlowBodyLine(current, line);
+    if (!line.startsWith("|")) {
+      inTable = false;
+      continue;
+    }
+    if (TABLE_DIVIDER_RE.test(line)) continue;
+    const entry = parseFlowIndexRow(line);
+    if (seenIds.has(entry.id)) {
+      throw new Error(`Duplicate flow entry "${entry.id}" in ${FLOWS_INDEX_REL}`);
+    }
+    seenIds.add(entry.id);
+    entries.push(entry);
   }
 
-  const last = finalizeParsedFlow(current);
-  if (last) flows.push(last);
-  return flows;
+  return entries;
+}
+
+function splitFlowHeaderAndBody(content) {
+  let name = "";
+  const bodyLines = [];
+  for (const rawLine of content.split(/\r?\n/)) {
+    const line = rawLine.trim();
+    if (!name) {
+      if (line.startsWith("# ")) name = line.slice(2).trim();
+      continue;
+    }
+    if (line && !line.startsWith("#")) bodyLines.push(line);
+  }
+  return { name, bodyLines };
+}
+
+export function parseVocabFlowFile(content, meta) {
+  const flowId = meta?.id ?? "";
+  const flowPath = meta?.path ?? `${FLOWS_DIR_REL}/${flowId}.md`;
+  const { name, bodyLines } = splitFlowHeaderAndBody(content);
+
+  if (!name) {
+    throw new Error(`Flow file "${flowPath}" is missing an H1 "# <Archetype>" heading`);
+  }
+
+  const derivedId = slugifyId(name);
+  if (flowId && derivedId !== flowId) {
+    throw new Error(`Flow file "${flowPath}" H1 "${name}" does not match slug "${flowId}"`);
+  }
+
+  const draft = {
+    id: flowId || derivedId,
+    path: flowPath,
+    name,
+    summaryLines: [],
+    modifiers: [],
+    stages: [],
+  };
+  for (const line of bodyLines) {
+    applyFlowBodyLine(draft, line);
+  }
+  return finalizeParsedFlow(draft);
+}
+
+export function buildVocabFlows(ctx) {
+  if (fs.existsSync(path.join(ctx.repoDir, LEGACY_FLOWS_FILE_REL))) {
+    throw new Error(
+      `Legacy monolithic ${LEGACY_FLOWS_FILE_REL} must be removed; use ${FLOWS_DIR_REL}/ instead`,
+    );
+  }
+
+  const indexAbs = path.join(ctx.repoDir, FLOWS_INDEX_REL);
+  if (!fs.existsSync(indexAbs)) {
+    return [];
+  }
+
+  const indexEntries = parseVocabFlowIndex(ctx.readText(FLOWS_INDEX_REL));
+  const indexedFileSet = new Set(indexEntries.map((entry) => entry.file));
+  const diskFiles = ctx.listSortedMarkdown(FLOWS_DIR_REL).filter((file) => file !== "README.md");
+  const diskFileSet = new Set(diskFiles);
+
+  for (const entry of indexEntries) {
+    if (!diskFileSet.has(entry.file)) {
+      throw new Error(`Flows index ${FLOWS_INDEX_REL} references missing file ${entry.file}`);
+    }
+  }
+  for (const diskFile of diskFiles) {
+    if (!indexedFileSet.has(diskFile)) {
+      throw new Error(`Flow file ${FLOWS_DIR_REL}/${diskFile} is missing from ${FLOWS_INDEX_REL}`);
+    }
+  }
+
+  return indexEntries.map((entry) => {
+    const parsed = parseVocabFlowFile(ctx.readText(entry.path), {
+      id: entry.id,
+      path: entry.path,
+    });
+    if (parsed.name !== entry.name) {
+      throw new Error(
+        `Flow "${entry.id}" H1 "${parsed.name}" does not match ${FLOWS_INDEX_REL} label "${entry.name}"`,
+      );
+    }
+    return parsed;
+  });
 }
 
 function parseDomainEntryRow(line, context) {
@@ -422,13 +548,18 @@ function validateFlowSlugs(flow, slugList, label, bySlug) {
 
 function validateFlowLinkedRefs(flow, bySlug) {
   for (const ref of flow.linkedRefs ?? []) {
+    if (!ref.hasParentPrefix) {
+      throw new Error(
+        `Flow "${flow.name}" links "${ref.domainSlug}/${ref.slug}.md" without required "../" prefix`,
+      );
+    }
     const target = bySlug.get(ref.slug);
     if (!target) {
       throw new Error(`Flow "${flow.name}" links unknown vocabulary slug "${ref.slug}"`);
     }
     if (target.domainSlug !== ref.domainSlug) {
       throw new Error(
-        `Flow "${flow.name}" links "${ref.domainSlug}/${ref.slug}.md" but actual domain is "${target.domainSlug}"`,
+        `Flow "${flow.name}" links "../${ref.domainSlug}/${ref.slug}.md" but actual domain is "${target.domainSlug}"`,
       );
     }
   }
@@ -464,10 +595,36 @@ function validateVocabReferences(vocabularies, vocabPresets, vocabFlows) {
   validateVocabFlows(vocabFlows, vocabularies);
 }
 
+function listVocabDomainDirs(ctx) {
+  const vocabRootAbs = ctx.resolveSafePath(VOCAB_ROOT_REL);
+  return fs
+    .readdirSync(vocabRootAbs, { withFileTypes: true })
+    .filter((entry) => entry.isDirectory() && !RESERVED_VOCAB_DIRS.has(entry.name))
+    .map((entry) => entry.name)
+    .sort((a, b) => a.localeCompare(b));
+}
+
 export function buildVocabData(ctx, helpers) {
-  const indexRelPath = "prompts/vocabulary/README.md";
-  const vocabularyIndex = helpers.readRuleDoc(ctx, indexRelPath, "Vocabulary");
+  const vocabularyIndex = helpers.readRuleDoc(ctx, VOCAB_INDEX_REL, "Vocabulary");
   const { domains: rootDomains, rootPresets } = parseRootVocabularyReadme(vocabularyIndex.content);
+
+  const indexedDomainSlugs = new Set();
+  for (const domainMeta of rootDomains) {
+    if (RESERVED_VOCAB_DIRS.has(domainMeta.slug)) {
+      throw new Error(
+        `Reserved vocabulary directory "${domainMeta.slug}" cannot be listed as a domain`,
+      );
+    }
+    indexedDomainSlugs.add(domainMeta.slug);
+  }
+
+  for (const diskDomain of listVocabDomainDirs(ctx)) {
+    if (!indexedDomainSlugs.has(diskDomain)) {
+      throw new Error(
+        `Vocabulary domain directory ${VOCAB_ROOT_REL}/${diskDomain} is missing from ${VOCAB_INDEX_REL}`,
+      );
+    }
+  }
 
   const vocabDomains = [];
   const vocabularies = [];
@@ -480,10 +637,7 @@ export function buildVocabData(ctx, helpers) {
     domainPresets.push(...presets);
   }
 
-  const flowsRelPath = "prompts/vocabulary/flows.md";
-  const flowsAbs = path.join(ctx.repoDir, flowsRelPath);
-  const parsedFlows = fs.existsSync(flowsAbs) ? parseVocabFlows(ctx.readText(flowsRelPath)) : [];
-
+  const parsedFlows = buildVocabFlows(ctx);
   const vocabPresets = [...rootPresets, ...domainPresets];
   validateVocabReferences(vocabularies, vocabPresets, parsedFlows);
 

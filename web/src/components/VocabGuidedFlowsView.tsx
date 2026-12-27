@@ -77,7 +77,7 @@ export function VocabGuidedFlowsView(props: VocabGuidedFlowsViewProps) {
       <div className="vocab-flows-view" data-testid="vocab-guided-flows">
         <div className="vocab-empty-panel">
           <p>
-            No guided flows found in <code>prompts/vocabulary/flows.md</code> yet. Switch to Explore
+            No guided flows found in <code>prompts/vocabulary/flows/</code> yet. Switch to Explore
             by Domain or All Lists to browse atomic slices directly.
           </p>
           <button

@@ -3,7 +3,8 @@ import { describe, test } from "node:test";
 
 import {
   parseRootVocabularyReadme,
-  parseVocabFlows,
+  parseVocabFlowFile,
+  parseVocabFlowIndex,
   parseVocabPresetRow,
   validateVocabFlows,
 } from "../scripts/build-manifest.mjs";
@@ -428,7 +429,7 @@ describe("vocabulary domain helpers", () => {
     );
   });
 
-  test("parses 5-column root Domains, mixed Preset links, and validates flows.md", () => {
+  test("parses 5-column root Domains, mixed Preset links, and modular flow index/files", () => {
     const sampleRoot = [
       "# Domain Vocabulary",
       "",
@@ -485,50 +486,134 @@ describe("vocabulary domain helpers", () => {
     );
     assert.deepEqual(linkPreset?.slugs, ["layout", "game-feel"]);
 
-    const sampleFlows = [
-      "# Guided Lifecycle Flows",
+    const sampleFlowIndex = [
+      "# Guided Flows",
       "",
-      "## Contents",
-      "",
-      "- [Sample Build](#sample-build)",
-      "",
-      "## Sample Build",
+      "| Archetype | File | When to Use |",
+      "| :--- | :--- | :--- |",
+      "| Sample Build | [sample-build.md](sample-build.md) | Sample end-to-end build |",
+      "| Second Flow | [second-flow.md](second-flow.md) | Another flow |",
+    ].join("\n");
+
+    const indexEntries = parseVocabFlowIndex(sampleFlowIndex);
+    assert.deepEqual(indexEntries, [
+      {
+        id: "sample-build",
+        name: "Sample Build",
+        file: "sample-build.md",
+        path: "prompts/vocabulary/flows/sample-build.md",
+      },
+      {
+        id: "second-flow",
+        name: "Second Flow",
+        file: "second-flow.md",
+        path: "prompts/vocabulary/flows/second-flow.md",
+      },
+    ]);
+
+    assert.throws(
+      () =>
+        parseVocabFlowIndex(
+          [
+            "| Archetype | File | When to Use |",
+            "| :--- | :--- | :--- |",
+            "| Bad Row | sample-build.md | Missing markdown link |",
+          ].join("\n"),
+        ),
+      /Invalid flows index row/,
+    );
+
+    assert.throws(
+      () =>
+        parseVocabFlowIndex(
+          [
+            "| Archetype | File | When to Use |",
+            "| :--- | :--- | :--- |",
+            "| Dup One | [sample-build.md](sample-build.md) | First |",
+            "| Dup Two | [sample-build.md](sample-build.md) | Second |",
+          ].join("\n"),
+        ),
+      /Duplicate flow entry/,
+    );
+
+    const sampleFlowFile = [
+      "# Sample Build",
       "",
       "End-to-end sample flow.",
       "",
-      "- **Modifier `Extra Visuals` (Stages 1, 2):** [typography](design/typography.md), `layout`",
+      "- **Modifier `Extra Visuals` (Stages 1, 2):** [typography](../design/typography.md), `layout`",
       "",
       "| Stage | Goal | Specialist Roles | Vocabularies | Exit Gate |",
       "| :--- | :--- | :--- | :--- | :--- |",
-      "| 0. Framing | Frame scope | PM, Architect | [product-discovery](product/product-discovery.md) | Scope locked |",
-      "| 1. Pre-Vis Gate | Cheap spike | Designer | [color-design](design/color-design.md), [layout](design/layout.md) | Kill or commit |",
+      "| 0. Framing | Frame scope | PM, Architect | [product-discovery](../product/product-discovery.md) | Scope locked |",
+      "| 1. Pre-Vis Gate | Cheap spike | Designer | [color-design](../design/color-design.md), [layout](../design/layout.md) | Kill or commit |",
     ].join("\n");
 
-    const flows = parseVocabFlows(sampleFlows);
-    assert.equal(flows.length, 1);
-    const flow = flows[0];
-    assert.equal(flow?.id, "sample-build");
-    assert.equal(flow?.summary, "End-to-end sample flow.");
-    assert.equal(flow?.modifiers.length, 1);
-    assert.deepEqual(flow?.modifiers[0]?.stages, [1, 2]);
-    assert.deepEqual(flow?.modifiers[0]?.slugs, ["typography", "layout"]);
-    assert.equal(flow?.stages.length, 2);
-    assert.equal(flow?.stages[0]?.isPrevis, false);
-    assert.equal(flow?.stages[1]?.isPrevis, true);
-    assert.deepEqual(flow?.stages[0]?.roles, ["PM", "Architect"]);
+    const flow = parseVocabFlowFile(sampleFlowFile, {
+      id: "sample-build",
+      path: "prompts/vocabulary/flows/sample-build.md",
+    });
+    assert.equal(flow.id, "sample-build");
+    assert.equal(flow.path, "prompts/vocabulary/flows/sample-build.md");
+    assert.equal(flow.name, "Sample Build");
+    assert.equal(flow.summary, "End-to-end sample flow.");
+    assert.equal(flow.modifiers.length, 1);
+    assert.deepEqual(flow.modifiers[0]?.stages, [1, 2]);
+    assert.deepEqual(flow.modifiers[0]?.slugs, ["typography", "layout"]);
+    assert.equal(flow.stages.length, 2);
+    assert.equal(flow.stages[0]?.isPrevis, false);
+    assert.equal(flow.stages[1]?.isPrevis, true);
+    assert.deepEqual(flow.stages[0]?.roles, ["PM", "Architect"]);
 
-    validateVocabFlows(flows, manifest.vocabularies);
+    assert.throws(
+      () =>
+        parseVocabFlowFile("No heading here", {
+          id: "sample-build",
+          path: "prompts/vocabulary/flows/sample-build.md",
+        }),
+      /missing an H1/,
+    );
 
-    const badFolderFlow = parseVocabFlows(
+    assert.throws(
+      () =>
+        parseVocabFlowFile(sampleFlowFile, {
+          id: "wrong-slug",
+          path: "prompts/vocabulary/flows/wrong-slug.md",
+        }),
+      /does not match slug/,
+    );
+
+    validateVocabFlows([flow], manifest.vocabularies);
+
+    const badFolderFlow = parseVocabFlowFile(
       [
-        "## Bad Flow",
+        "# Bad Flow",
         "",
         "| Stage | Goal | Specialist Roles | Vocabularies | Exit Gate |",
         "| :--- | :--- | :--- | :--- | :--- |",
-        "| 0. Framing | Bad folder | PM | [typography](games/typography.md) | None |",
+        "| 0. Framing | Bad folder | PM | [typography](../games/typography.md) | None |",
       ].join("\n"),
+      { id: "bad-flow", path: "prompts/vocabulary/flows/bad-flow.md" },
     );
-    assert.throws(() => validateVocabFlows(badFolderFlow, manifest.vocabularies), /actual domain/);
+    assert.throws(
+      () => validateVocabFlows([badFolderFlow], manifest.vocabularies),
+      /actual domain/,
+    );
+
+    const missingParentPrefixFlow = parseVocabFlowFile(
+      [
+        "# Missing Prefix",
+        "",
+        "| Stage | Goal | Specialist Roles | Vocabularies | Exit Gate |",
+        "| :--- | :--- | :--- | :--- | :--- |",
+        "| 0. Framing | Missing ../ | PM | [typography](design/typography.md) | None |",
+      ].join("\n"),
+      { id: "missing-prefix", path: "prompts/vocabulary/flows/missing-prefix.md" },
+    );
+    assert.throws(
+      () => validateVocabFlows([missingParentPrefixFlow], manifest.vocabularies),
+      /without required "\.\.\/" prefix/,
+    );
 
     const stage1Slugs = resolveFlowStageSlugs(flow, flow.stages[1], new Set(["extra-visuals"]));
     assert.deepEqual(stage1Slugs, ["color-design", "layout", "typography"]);

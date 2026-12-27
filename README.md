@@ -78,7 +78,7 @@ agent-prompts/
 │   ├── README.md                          # Fork-portable library guide
 │   ├── cards/                             # Short composable lifecycle recency nudges and session controls + README.md catalog
 │   ├── references/                        # On-demand lookup guides
-│   ├── vocabulary/                        # On-demand atomic domain vocabularies + README.md index, flows.md, and presets
+│   ├── vocabulary/                        # On-demand atomic domain vocabularies + README.md index, flows/ catalog, and presets
 │   └── workflows/                         # On-demand step-by-step procedures
 ├── guides/                                # Human-facing operator playbooks (non-agent prose)
 │   ├── README.md                          # Guide catalog table

@@ -148,6 +148,7 @@ export interface VocabFlowStage {
 
 export interface VocabFlow {
   readonly id: string;
+  readonly path: string;
   readonly name: string;
   readonly summary: string;
   readonly modifiers: readonly VocabFlowModifier[];

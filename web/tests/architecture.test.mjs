@@ -6,6 +6,11 @@ import { describe, test } from "node:test";
 import { fileURLToPath } from "node:url";
 
 import taxonomy from "../../prompts/taxonomy.json" with { type: "json" };
+import {
+  FLOWS_DIRNAME,
+  parseVocabFlowIndex,
+  RESERVED_VOCAB_DIRS,
+} from "../scripts/build-manifest.mjs";
 import { ALL_CARD_STAGES } from "../src/domain/cards.ts";
 import { LIFECYCLE_STAGE_SPECS } from "../src/domain/lifecycleStages.ts";
 import { splitTableRow } from "../src/domain/markdown.ts";
@@ -61,26 +66,32 @@ function assertLineCap(exts, cap) {
   }
 }
 
-function parseFlowDocInventory(flowsMd) {
+function parseFlowDirectoryInventory(flowsDir) {
+  const indexContent = fs.readFileSync(path.join(flowsDir, "README.md"), "utf8");
+  const entries = parseVocabFlowIndex(indexContent);
+  const diskFiles = sorted(listMarkdown(flowsDir));
   const names = [];
+  const paths = [];
   const modifierCounts = new Map();
-  let current = null;
-  for (const rawLine of flowsMd.split(/\r?\n/)) {
-    const line = rawLine.trim();
-    if (line.startsWith("## ")) {
-      const heading = line.slice(3).trim();
-      current = heading.toLowerCase() === "contents" ? null : heading;
-      if (current) {
-        names.push(current);
-        modifierCounts.set(current, 0);
+
+  for (const entry of entries) {
+    const content = fs.readFileSync(path.join(flowsDir, entry.file), "utf8");
+    let heading = "";
+    let modifierCount = 0;
+    for (const rawLine of content.split(/\r?\n/)) {
+      const line = rawLine.trim();
+      if (!heading && line.startsWith("# ")) {
+        heading = line.slice(2).trim();
+      } else if (line.startsWith("- **Modifier")) {
+        modifierCount += 1;
       }
-      continue;
     }
-    if (current && line.startsWith("- **Modifier")) {
-      modifierCounts.set(current, (modifierCounts.get(current) ?? 0) + 1);
-    }
+    names.push(heading);
+    paths.push(entry.path);
+    modifierCounts.set(entry.path, modifierCount);
   }
-  return { names, modifierCounts };
+
+  return { diskFiles, names, paths, modifierCounts };
 }
 
 function loadForbiddenLiterals() {
@@ -289,6 +300,11 @@ describe("web architecture invariants", () => {
 
   function assertFlowInvariants(flow, vocabSlugSet, expectedModifiers) {
     assert.ok(flow.id.length > 0 && flow.name.length > 0);
+    assert.equal(
+      flow.path,
+      `prompts/vocabulary/${FLOWS_DIRNAME}/${flow.id}.md`,
+      `Flow "${flow.name}" must carry its canonical prompts/vocabulary/${FLOWS_DIRNAME}/<slug>.md path`,
+    );
     assert.deepEqual(
       flow.stages.map((stage) => stage.order),
       [0, 1, 2, 3, 4, 5],
@@ -297,7 +313,7 @@ describe("web architecture invariants", () => {
     assert.equal(
       flow.modifiers.length,
       expectedModifiers,
-      `Flow "${flow.name}" modifier count must match flows.md`,
+      `Flow "${flow.name}" modifier count must match ${flow.path}`,
     );
     for (const stage of flow.stages) {
       assert.equal(stage.isPrevis, stage.order === 1);
@@ -322,11 +338,15 @@ describe("web architecture invariants", () => {
 
   test("generated manifest covers every 3-hop prompts/vocabulary/<domain>/<slug>.md file and domain 1:1", () => {
     const vocabRoot = path.join(repoDir, "prompts", "vocabulary");
-    const domainDirs = listDirs(vocabRoot);
+    const domainDirs = listDirs(vocabRoot).filter((dir) => !RESERVED_VOCAB_DIRS.has(dir));
 
     assert.ok(domainDirs.length >= 9, `Expected >= 9 domains, found ${domainDirs.length}`);
     const manifestDomainSlugs = sorted(manifest.vocabDomains.map((d) => d.slug));
     assert.deepEqual(manifestDomainSlugs, domainDirs);
+    assert.ok(
+      !manifestDomainSlugs.includes(FLOWS_DIRNAME),
+      `Reserved "${FLOWS_DIRNAME}" directory must be excluded from manifest.vocabDomains`,
+    );
 
     for (const domain of manifest.vocabDomains) {
       assert.ok(domain.family.length > 0, `Domain ${domain.slug} must have a family`);
@@ -393,19 +413,39 @@ describe("web architecture invariants", () => {
       }
     }
 
-    const flowsMd = fs.readFileSync(path.join(vocabRoot, "flows.md"), "utf8");
-    const { names: docFlowNames, modifierCounts } = parseFlowDocInventory(flowsMd);
+    assert.equal(
+      fs.existsSync(path.join(vocabRoot, "flows.md")),
+      false,
+      "Monolithic prompts/vocabulary/flows.md must be removed in favor of prompts/vocabulary/flows/",
+    );
+    const flowsDir = path.join(vocabRoot, FLOWS_DIRNAME);
+    const {
+      diskFiles,
+      names: docFlowNames,
+      paths: docFlowPaths,
+      modifierCounts,
+    } = parseFlowDirectoryInventory(flowsDir);
     assert.ok(
-      docFlowNames.length >= 1,
-      "Expected at least one flow heading in prompts/vocabulary/flows.md",
+      diskFiles.length >= 1,
+      `Expected at least one flow file under prompts/vocabulary/${FLOWS_DIRNAME}/`,
+    );
+    assert.deepEqual(
+      sorted(docFlowPaths),
+      sorted(diskFiles.map((file) => `prompts/vocabulary/${FLOWS_DIRNAME}/${file}`)),
+      `prompts/vocabulary/${FLOWS_DIRNAME}/README.md must match prompts/vocabulary/${FLOWS_DIRNAME}/*.md on disk 1:1`,
+    );
+    assert.deepEqual(
+      manifest.vocabFlows.map((flow) => flow.path),
+      docFlowPaths,
+      `manifest.vocabFlows paths must match prompts/vocabulary/${FLOWS_DIRNAME}/README.md 1:1`,
     );
     assert.deepEqual(
       manifest.vocabFlows.map((flow) => flow.name),
       docFlowNames,
-      "manifest.vocabFlows names must match every ## heading in prompts/vocabulary/flows.md 1:1",
+      `manifest.vocabFlows names must match every H1 heading in prompts/vocabulary/${FLOWS_DIRNAME}/*.md 1:1`,
     );
     for (const flow of manifest.vocabFlows) {
-      assertFlowInvariants(flow, vocabSlugSet, modifierCounts.get(flow.name) ?? 0);
+      assertFlowInvariants(flow, vocabSlugSet, modifierCounts.get(flow.path) ?? 0);
     }
 
     const guideFiles = sorted(

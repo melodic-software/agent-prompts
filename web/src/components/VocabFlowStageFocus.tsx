@@ -87,7 +87,7 @@ function FlowDetailTopbar(
     };
     copy("link", shareUrlFor(route), "Copied shareable link");
   };
-  const rawUrl = `${rawBase}/prompts/vocabulary/flows.md`;
+  const rawUrl = `${rawBase}/${flow.path}`;
 
   return (
     <div className="flow-detail-topbar">
@@ -139,7 +139,7 @@ function FlowDetailTopbar(
           icon="code"
           label="Copy raw URL"
           testId="flow-copy-raw-url-btn"
-          ariaLabel={`${rawOk ? "Copied" : "Copy"} raw URL for prompts/vocabulary/flows.md`}
+          ariaLabel={`${rawOk ? "Copied" : "Copy"} raw URL for ${flow.path}`}
           onClick={() => copy("raw", rawUrl, "Copied raw GitHub URL")}
         />
       </div>

@@ -644,7 +644,7 @@ test_cursor_adapter_isolation() {
 
 add_vocabulary_fixture() {
   local dir="$1"
-  mkdir -p "$dir/prompts/vocabulary/design"
+  mkdir -p "$dir/prompts/vocabulary/design" "$dir/prompts/vocabulary/flows"
 
   cat >"$dir/prompts/vocabulary/README.md" <<'EOF'
 # Domain Vocabulary
@@ -657,9 +657,7 @@ add_vocabulary_fixture() {
 
 ## Guided Flows
 
-| Archetype | Flow | Stages | Best For |
-| :--- | :--- | :--- | :--- |
-| Web Application | [flows.md#web-application](flows.md#web-application) | 6 | Interactive web interfaces |
+End-to-end 6-stage lifecycle maps: open [flows/README.md](flows/README.md) to pick a project archetype.
 
 ## Presets
 
@@ -668,21 +666,29 @@ add_vocabulary_fixture() {
 | UI Craft | `typography`, `color-design` | Visual fundamentals |
 EOF
 
-  cat >"$dir/prompts/vocabulary/flows.md" <<'EOF'
-# Guided Lifecycle Flows
+  cat >"$dir/prompts/vocabulary/flows/README.md" <<'EOF'
+# Guided Flows
 
-## Web Application
+## Flow Index
+
+| Archetype | File | Stages | Best For |
+| :--- | :--- | :--- | :--- |
+| Web Application | [web-application.md](web-application.md) | 6 | Interactive web interfaces |
+EOF
+
+  cat >"$dir/prompts/vocabulary/flows/web-application.md" <<'EOF'
+# Web Application
 
 Web UI delivery lifecycle.
 
 | Stage | Goal | Specialist Roles | Vocabularies | Exit Gate |
 | :--- | :--- | :--- | :--- | :--- |
-| 0. Frame | Scope | Product Lead | [typography](design/typography.md) | Brief approved |
-| 1. Pre-Vis | Align | Designer | [color-design](design/color-design.md) | Mockup approved |
-| 2. Architect | Contracts | Staff Engineer | [typography](design/typography.md) | Tokens locked |
-| 3. Build | Deliver | Frontend Engineer | [color-design](design/color-design.md) | Build green |
-| 4. Verify | Check | QA Engineer | [typography](design/typography.md) | Zero defects |
-| 5. Operate | Sustain | SRE | [color-design](design/color-design.md) | Telemetry nominal |
+| 0. Frame | Scope | Product Lead | [typography](../design/typography.md) | Brief approved |
+| 1. Pre-Vis | Align | Designer | [color-design](../design/color-design.md) | Mockup approved |
+| 2. Architect | Contracts | Staff Engineer | [typography](../design/typography.md) | Tokens locked |
+| 3. Build | Deliver | Frontend Engineer | [color-design](../design/color-design.md) | Build green |
+| 4. Verify | Check | QA Engineer | [typography](../design/typography.md) | Zero defects |
+| 5. Operate | Sustain | SRE | [color-design](../design/color-design.md) | Telemetry nominal |
 EOF
 
   cat >"$dir/prompts/vocabulary/design/README.md" <<'EOF'
@@ -748,9 +754,9 @@ test_vocabulary_integration() {
 
   dir="$(run_case_dir vocab-root-flows-link)"
   add_vocabulary_fixture "$dir"
-  printf '| Flows | [vocabulary/flows.md](vocabulary/flows.md) |\n' >>"$dir/prompts/ROOT.md"
+  printf '| Flows | [vocabulary/flows/README.md](vocabulary/flows/README.md) |\n' >>"$dir/prompts/ROOT.md"
   sync_fixture_self_contained "$dir"
-  assert_fail_match "ROOT.md linking directly to vocabulary/flows.md fails" \
+  assert_fail_match "ROOT.md linking directly to vocabulary/flows/README.md fails" \
     "may only link vocabulary/README.md" \
     --prompts-dir "$dir/prompts"
 
