@@ -3,6 +3,7 @@
 ## Video Compression
 
 - Containers vs. codecs
+- Video with alpha vs. packed alpha (the codec itself stores transparency vs. an ordinary video carries the mask as extra picture for a shader to apply)
 - Mezzanine editing codecs vs. delivery distribution codecs
 - Elementary streams / multiplexing and demultiplexing
 - Chroma subsampling (4:4:4, 4:2:2, 4:2:0)

@@ -9,7 +9,6 @@
 ## Planning the Work
 
 - VFX breakdown (a list of every shot that may need effects, with the assumed method)
-- Unsolved-shot list (every storyboard panel that no known method can make, each turned into its own research task before work starts)
 - Mixed-technique shot (model, painting, projection, and full CG each do the part they do best, instead of one method for the whole)
 - Fix it in post vs. fix it in pre (a problem on set is left for later repair, usually at higher cost, vs. solved during preparation)
 - Vendor / effects house (an outside company hired to make part of the work)

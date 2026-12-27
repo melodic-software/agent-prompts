@@ -3,6 +3,7 @@
 ## Matching a Figure to Pictures
 
 - Image planes / blueprints vs. single-photo reference (orthographic front/side/back views vs. one perspective photo leaving depth, lens distortion, scale, and unseen sides under-constrained)
+- Camera match to a still photo (a virtual camera's position, angle, and field of view are set until known model points land on the photo; then compare or project)
 - View-specific distortions in model sheets (drawings of one figure from several sides that no single solid shape can match; choose which view wins before modeling)
 - Maquette (a small sculpture made to settle a design; animators also use one to see a drawn figure in three dimensions)
 - Pointing (copying a sculpture by marking points on the model and finding the same points, depth included, in the new block)

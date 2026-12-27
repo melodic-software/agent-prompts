@@ -74,6 +74,7 @@
 - Edge-preserving filters (bilateral, non-local means, BM3D)
 - Frequency separation (low-frequency tone vs. high-frequency texture editing)
 - Optical flow (dense motion-vector estimation across frames)
+- Object detection vs. instance segmentation (a box around each thing found in a picture vs. its exact pixels, which can serve as a mask to cut it out)
 - Deconvolution sharpening
 - Optical correction (barrel / pincushion, vignetting, lateral CA)
 - Perceptual quality metrics (PSNR, SSIM, MS-SSIM, DSSIM, Butteraugli, FLIP)

@@ -49,7 +49,7 @@
 - Previs / 3D blockout previs (proxy-geometry staging exploring shot design, scale, and pace; validates creative framing rather than physical clearance or final look)
 - Virtual layout and lens-kit blocking (focal lengths and sensor gates)
 - Techvis (measured engineering envelopes testing physical camera, crane reach, track clearances, and FOV feasibility)
-- Lighting and sun-path previs (shadow azimuth and rigging feasibility)
+- Lighting study / sun-path previs (sun angle, shadows, and rigging are tried on a rough model; the lighting plan then fixes one sun direction per place)
 - Stuntvis (action-choreography visualization of planned wire paths and timing; safety review and sign-off remain with production specialists)
 - Postvis (temporary CG stand-ins composited over live plates to check editorial continuity and pacing; not final VFX)
 - Virtual-camera scouting and real-time handheld motion-capture blocking

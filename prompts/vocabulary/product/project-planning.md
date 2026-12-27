@@ -3,6 +3,8 @@
 ## Plan Architecture
 
 - Macro design (a few pages or one table that outline the whole game before full production; the details come later)
+- Work breakdown structure / WBS (the finished product, not the team, is split until each part, listed once, can be checked alone and given to one owner)
+- Unknowns list / R&D list (walk the whole design first and list all that nobody knows how to do yet; each entry becomes a small experiment)
 - Rolling-wave planning (detail near-term work thoroughly; keep distant milestones coarse)
 - Concentric development (build the core well first, then add ring after ring, so that there is something to show whenever time runs out)
 - Go, kill, hold, recycle (the four answers a review gate can give: go on, stop for good, wait, or do the last stage again)
@@ -29,6 +31,8 @@
 - Float / slack (how long a task can slip without delaying the milestone)
 - Critical Chain buffers (centralized project and feeding buffers replacing padded task estimates)
 - RAID log (Risks, Assumptions, Issues, Dependencies register)
+- Technology readiness level / TRL (from 1, a basic idea, through proof of concept to 9, proven in real use; drops again when the system or setting changes)
+- Fallback position (for each unproven part, a method known to work is named in advance, with the finding that makes the team switch to it)
 
 ## Estimation
 

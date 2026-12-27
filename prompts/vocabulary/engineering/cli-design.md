@@ -7,7 +7,7 @@
 - Line-delimited streaming (NDJSON / JSONL)
 - TTY detection (`isatty`)
 - Strict stream separation (`stdout` data vs. `stderr` diagnostics)
-- Pipe composability
+- Pipe composability / do one thing well (a tool's output feeds the next, even one not known yet; a new job gets a new tool, not another feature)
 - Stream-filter ergonomics
 
 ## Command Interface Contract
