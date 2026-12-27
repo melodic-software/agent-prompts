@@ -12,7 +12,7 @@ Read before choosing an architecture, comparing options, designing module bounda
 ## Problem-First Option Analysis
 
 - **Start from problem and constraints:** State the concrete failure mode, requirements, and constraints before naming a solution.
-- **Compare grounded alternatives:** Evaluate 2–3 distinct options (including the simplest viable approach) with "when to use" criteria, maintenance cost, and failure modes, recommending one with evidence—never popularity.
+- **Compare grounded alternatives:** Survey existing free, native, or off-the-shelf options before building custom tooling or wrappers. Evaluate 2–3 distinct options (including the simplest viable approach) with "when to use" criteria, maintenance cost, and failure modes, recommending one with evidence—never popularity.
 - **Design toward the normative target state when evidence warrants it:** Follow healthy conventions by default; when metrics, friction, or new requirements justify a shift, drive design toward the normative target state (ideal data shape and module boundaries) rather than cementing legacy drift, delivered in incremental slices.
 - **Scale rigor and record consequential choices:** Match design depth to consequence, uncertainty, and reversibility (relaxing rigor only on explicitly marked prototypes). Distinguish real consumer contracts from accidental behavior, record one-way or cross-module tradeoffs in ADRs, and never silently weaken one requirement to improve another.
 
