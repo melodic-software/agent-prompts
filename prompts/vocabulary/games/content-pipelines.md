@@ -24,6 +24,7 @@
 - Domain-specific authoring DSLs (human- and agent-readable text formats built for clean git diffs)
 - Validation-on-save linters (immediate schema, budget, reference, and naming checks during editing)
 - Dry-run diff preview (inspecting computed pipeline outputs before writing or publishing changes)
+- Preview scene (a small scene of its own, only for looking at one thing, that never becomes part of the game)
 
 ## Incremental Builds
 

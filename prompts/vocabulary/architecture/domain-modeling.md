@@ -3,6 +3,7 @@
 ## Strategic Domain-Driven Design
 
 - Ubiquitous language
+- Module (a named group of concepts that belong together; it tells the story of the system, and its name is part of the ubiquitous language)
 - Subdomains (core, supporting, generic)
 - Bounded context
 - Context mapping

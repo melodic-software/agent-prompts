@@ -37,6 +37,7 @@
 - Onboarding / FTUE (first-time user experience)
 - Teach by doing / invisible tutorial (the level itself teaches, and most players do not take it for a lesson)
 - Scaffolding and progressive mechanic disclosure
+- Campaign (in tabletop play, a series of adventures with the same group over many sessions; video games use the word in other ways, so say which is meant)
 
 ## Feedback Loops, Strategy, and Counterplay
 

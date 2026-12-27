@@ -12,6 +12,7 @@
 - One-way vs. round-trip command latency
 - Host migration
 - Session / lobby authority
+- Game session vs. player session vs. play session (a running game that people can join, often one match, vs. one player's reserved place in it vs. one sitting, by one person or a group; tabletop players say "game session" for the sitting)
 - Join-in-progress lobby backfill
 
 ## Latency Mitigation

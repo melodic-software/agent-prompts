@@ -58,6 +58,7 @@
 - Architectural quantum
 - Evolutionary fitness functions (atomic, holistic, triggered, continuous)
 - C4 abstraction levels (Context, Container, Component, Code)
+- Runtime unit vs. organizational unit (what runs, such as a C4 container and its components, vs. how code is sorted, such as an assembly, a package, or a folder; one does not follow from the other)
 - Conway's Law and Inverse Conway Maneuver
 - Stream-aligned team cognitive boundaries
 - Contract-first design

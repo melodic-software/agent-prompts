@@ -50,6 +50,7 @@
 - Meszaros test smells (Mystery Guest, Fragile Test, Assertion Roulette)
 - Defect escape rate and release-quality telemetry
 - Bug-bar triage (severity vs. priority classification)
+- Remote-control driver (a program outside the one under test that presses its keys and reads its state)
 
 ## Flake Taxonomy and Suite Hygiene
 
