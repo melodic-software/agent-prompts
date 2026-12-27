@@ -6,7 +6,7 @@ import { VocabDomainsLanding } from "./VocabDomainsLanding.tsx";
 import { VocabGuidedFlowsView } from "./VocabGuidedFlowsView.tsx";
 import { VocabInspector } from "./VocabInspector.tsx";
 import { VocabPackagesView } from "./VocabPackagesView.tsx";
-import type { VocabOrchestrateTarget, VocabularyViewProps } from "./VocabularyView.tsx";
+import type { VocabOrchestrateTarget, VocabularyViewProps } from "./vocabViewContracts.ts";
 
 interface VocabViewBodyProps {
   readonly viewProps: VocabularyViewProps;

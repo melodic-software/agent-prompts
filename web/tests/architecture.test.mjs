@@ -154,6 +154,51 @@ describe("web architecture invariants", () => {
     }
   });
 
+  test("web/src module graph has zero circular imports", () => {
+    const files = walkFiles(srcDir, [".ts", ".tsx"]);
+    const fileSet = new Set(files);
+    const importRe = /(?:import|export)\s+(?:type\s+)?[\s\S]*?\s+from\s+["'](\.[^"']+)["']/g;
+    const adj = new Map();
+    for (const file of files) {
+      const text = fs.readFileSync(file, "utf8");
+      const deps = [];
+      for (const [, specifier] of text.matchAll(importRe)) {
+        const resolved = path.resolve(path.dirname(file), specifier);
+        if (fileSet.has(resolved)) deps.push(resolved);
+      }
+      adj.set(file, deps);
+    }
+
+    const state = new Map();
+    const stack = [];
+    const cycles = [];
+
+    function visit(node) {
+      state.set(node, 1);
+      stack.push(node);
+      for (const next of adj.get(node) ?? []) {
+        const nextState = state.get(next) ?? 0;
+        if (nextState === 1) {
+          const cycleStart = stack.indexOf(next);
+          cycles.push(
+            [...stack.slice(cycleStart), next]
+              .map((entry) => path.relative(repoDir, entry))
+              .join(" -> "),
+          );
+        } else if (nextState === 0) {
+          visit(next);
+        }
+      }
+      stack.pop();
+      state.set(node, 2);
+    }
+
+    for (const file of files) {
+      if ((state.get(file) ?? 0) === 0) visit(file);
+    }
+    assert.deepEqual(cycles, [], `Circular imports found in web/src:\n${cycles.join("\n")}`);
+  });
+
   test("caps every TypeScript source module under 450 lines and CSS under 700 lines", () => {
     assertLineCap([".ts", ".tsx"], 450);
     assertLineCap([".css"], 700);
