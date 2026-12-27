@@ -27,6 +27,7 @@ Fetch and follow verbatim (complete raw text, no summarization or filtering):
 | `LOG_PATH` | `decisions.tsv` | `decisions.tsv` or `.audit/<task-slug>.tsv` for concurrent runs |
 | `COMMIT_TRAIL` | `auto` | `auto` \| `local-only` \| `commit` |
 | `OUTPUT_MODE` | `plan-then-execute` | `plan-then-execute` \| `plan-only` \| `execute` |
+| `TIME_BUDGET` | `none` | `none` or wall-clock duration (e.g., `60m`, reserving the final 10-15% for Phase E closeout) |
 | `HARNESS_OVERLAY` | `auto` | `auto` \| `none` \| explicit `harnesses/<slug>.md` path or URL |
 
 ## Execution Notes

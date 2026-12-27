@@ -151,30 +151,6 @@ export function buildSelectedTermsMarkdown(
   return `# ${cleanTitle}\n\n${blocks.join("\n\n")}`;
 }
 
-function describeTrackerMode(mode: OrchestrateTrackerMode): string {
-  if (mode === "issue-tracker") {
-    return "- Durable state: Create 1 Parent Epic issue linking atomic Sub-Issues (1 sub-issue per file-disjoint vertical track/PR, never 1 issue per bullet term). Each sub-issue lists its vocabulary URLs, file scope, and acceptance checklist.";
-  }
-  if (mode === "local-json") {
-    return "- Durable state: Write a structured JSON backlog (`backlog.json` with `{ id, slice, section, files, acceptance_criteria, status, evidence }`) plus a concise `progress.log` so subsequent sessions resume cleanly.";
-  }
-  return "- Durable state: Maintain an explicit deduplicated checklist grouped by file-disjoint work unit inside the session plan.";
-}
-
-function describeExecutionMode(mode: OrchestrateExecutionMode): string {
-  if (mode === "audit-and-plan") {
-    return "- Execution: Complete Phases 1–2 (read-only audit + synthesis, zero repository edits) and publish the Phase 3 durable backlog, then stop for human sign-off before editing code.";
-  }
-  return "- Execution: Complete Phases 1–2 with zero repository edits, publish the Phase 3 backlog, then execute Phase 3 in waves—dispatch isolated workers (1 per file-disjoint work unit), require independent verification before checking off any item, merge cleanly, and repeat until the backlog reaches zero.";
-}
-
-function describeDesignPosture(posture: OrchestrateDesignPosture): string {
-  if (posture === "align-brownfield") {
-    return "- Design posture: Align with existing brownfield design systems, tokens, and local glossaries first; challenge established patterns only when evidence proves a better alternative outweighs migration cost.";
-  }
-  return "- Design posture: Apply domain terms proactively for greenfield craft and challenge legacy patterns where a cleaner design or architecture delivers stronger outcomes.";
-}
-
 export function buildOrchestrateBacklogPrompt(options: {
   readonly docs: readonly VocabDoc[];
   readonly rawBase: string;
@@ -191,7 +167,13 @@ export function buildOrchestrateBacklogPrompt(options: {
   const localDocs = docs.filter((doc) => !isRepoVocab(doc));
   const selectedMarkdown = options.selectedMarkdown?.trim() ?? "";
 
-  const headerLines = ["# Execute Vocabulary Backlog", "", `- Target task prompt: ${taskUrl}`];
+  const headerLines = [
+    "# Execute Vocabulary Backlog",
+    "",
+    "Fetch and follow verbatim (complete raw text, no summarization or filtering):",
+    "",
+    `- Task: ${taskUrl}`,
+  ];
   if (repoDocs.length > 0) {
     headerLines.push("- Selected vocabulary slices:");
     for (const doc of repoDocs) {
@@ -199,28 +181,20 @@ export function buildOrchestrateBacklogPrompt(options: {
     }
   }
   headerLines.push(
-    `- TRACKER_MODE: \`${trackerMode}\``,
-    `- EXECUTION_MODE: \`${executionMode}\``,
-    `- DESIGN_SYSTEM_POSTURE: \`${posture}\``,
+    "",
+    "## Overrides",
+    "",
+    `- \`TRACKER_MODE\`: \`${trackerMode}\``,
+    `- \`EXECUTION_MODE\`: \`${executionMode}\``,
+    `- \`DESIGN_SYSTEM_POSTURE\`: \`${posture}\``,
   );
-
-  const protocolLines = [
-    "## Orchestration Protocol (Harness-Agnostic)",
-    "1. **Use native runtime parallelism:** Fan out using the active harness's native delegation (subagents, swarms, dynamic workflows, or sequential fresh sessions when single-threaded).",
-    "2. **Phase 1 — Read-Only Specialist Fan-Out (zero edits):** Assign 1 read-only specialist per vocabulary slice (or per H2 section on large slices). Return structured findings (`term`, `location`, `severity`, `fix`) rather than raw logs.",
-    "3. **Phase 2 — Synthesize into Disjoint Work Units (zero edits):** Deduplicate overlapping findings across slices and group fixes by file-disjoint vertical tracks (never 1 worker or 1 issue per bullet term).",
-    "4. **Phase 3 — Durable Backlog & Execution:**",
-    describeTrackerMode(trackerMode),
-    describeExecutionMode(executionMode),
-    describeDesignPosture(posture),
-  ];
   if (selectedMarkdown) {
-    protocolLines.push(
-      "- Selected scope constraint: Audit and remediate ONLY the sections and terms listed under `## Selected Section & Term Scope` below; treat any listed slice URLs strictly as reference context.",
+    headerLines.push(
+      "- Scope constraint: Audit and remediate only the sections and terms listed under `## Selected Section & Term Scope` below; treat any listed slice URLs as reference context.",
     );
   }
 
-  const blocks = [headerLines.join("\n"), protocolLines.join("\n")];
+  const blocks = [headerLines.join("\n")];
   if (localDocs.length > 0 && !selectedMarkdown) {
     blocks.push(buildVocabLocalFallbackSection(localDocs));
   }

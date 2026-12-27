@@ -1,5 +1,5 @@
-Hold every design and implementation to this architecture bar:
+Verify every design and implementation against these concrete boundary checks:
 
-- **Qualities:** modular, composable, configurable, extensible, reusable, tunable, maintainable, malleable, consistent, uniform, performant, domain-agnostic primitives.
-- **Principles:** SOLID, DRY, SSOT (reference upstream over copying/syncing); decoupled capability-based seams (encapsulation, information hiding, deep modules, zero implementation leakage); composition over inheritance (GoF, pipeline, middleware, decorator); zero vendor, library, harness, agent, or model lock-in; event-driven push (Hollywood Principle; avoid polling).
-- **Boundaries:** bounded contexts, ubiquitous language, boundary-accurate naming, vertical-slice/modular-monolith boundaries, zero magic literals.
+- **Capability seams:** Isolate volatile external I/O, vendor APIs, and transport behind narrow interfaces so callers depend on contracts rather than concrete implementations.
+- **Single source of truth:** Reference authoritative upstream definitions instead of copying or hand-syncing duplicates, and keep policy limits out of magic literals.
+- **Earned abstraction:** Keep code direct until a second concrete consumer or changing boundary justifies an abstraction; prefer composition and event-driven hooks over polling or deep inheritance.

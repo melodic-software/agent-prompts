@@ -1,5 +1,6 @@
-Hunt and remove friction while working (Boy Scout rule):
+Remove measurable friction as you work (Boy Scout rule):
 
-- Cut waste, ceremony, redundancies, duration, token burn, rate-limit pressure, repetition, failures, turns, and churn.
-- Fix non-uniformity across files, configs, labels, naming, and casing; codify recurring fixes into checks or tools.
-- Surface pragmatic workflow improvements that increase speed without weakening accuracy or safety.
+- Batch independent reads, searches, and checks in parallel instead of serializing round trips.
+- Delete dead code, unused flags, duplicate config, and prose restating what tooling already enforces.
+- When a manual check, naming drift, or failure repeats, codify it into a script, lint, or test instead of repeating it by hand.
+- Propose workflow speedups only when accuracy, verification coverage, and safety stay intact.

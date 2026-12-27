@@ -261,9 +261,10 @@ describe("buildOrchestrateBacklogPrompt", () => {
       posture: "align-brownfield",
     });
 
+    assert.match(prompt, /Fetch and follow verbatim/);
     assert.match(
       prompt,
-      /https:\/\/raw\.githubusercontent\.com\/example-org\/example-repo\/main\/tasks\/execute-vocabulary-backlog\/prompt\.md/,
+      /- Task: https:\/\/raw\.githubusercontent\.com\/example-org\/example-repo\/main\/tasks\/execute-vocabulary-backlog\/prompt\.md/,
     );
     assert.match(
       prompt,
@@ -277,15 +278,14 @@ describe("buildOrchestrateBacklogPrompt", () => {
     assert.match(prompt, /## Domain Vocabulary \(Local\)/);
     assert.match(prompt, /### Brand Glossary/);
     assert.doesNotMatch(prompt, /## Selected Section & Term Scope/);
-    assert.match(prompt, /Phase 1 — Read-Only Specialist Fan-Out \(zero edits\)/);
-    assert.match(prompt, /Phase 2 — Synthesize into Disjoint Work Units \(zero edits\)/);
-    assert.match(prompt, /Phase 3 durable backlog/);
-    assert.match(prompt, /TRACKER_MODE: `issue-tracker`/);
-    assert.match(prompt, /EXECUTION_MODE: `audit-and-plan`/);
-    assert.match(prompt, /DESIGN_SYSTEM_POSTURE: `align-brownfield`/);
+    assert.doesNotMatch(prompt, /## Orchestration Protocol/);
+    assert.doesNotMatch(prompt, /backlog\.json/);
+    assert.match(prompt, /`TRACKER_MODE`: `issue-tracker`/);
+    assert.match(prompt, /`EXECUTION_MODE`: `audit-and-plan`/);
+    assert.match(prompt, /`DESIGN_SYSTEM_POSTURE`: `align-brownfield`/);
   });
 
-  test("omits full local fallback and enforces strict scope constraint when selectedMarkdown is provided", () => {
+  test("omits full local fallback and enforces calm lowercase scope constraint when selectedMarkdown is provided", () => {
     const prompt = buildOrchestrateBacklogPrompt({
       docs: [typography, localDoc],
       rawBase,
@@ -299,10 +299,11 @@ describe("buildOrchestrateBacklogPrompt", () => {
     assert.doesNotMatch(prompt, /### Brand Glossary/);
     assert.match(prompt, /## Selected Section & Term Scope/);
     assert.match(prompt, /- Ink traps \(corner notches\)/);
-    assert.match(prompt, /Audit and remediate ONLY the sections and terms listed under/);
+    assert.match(prompt, /Audit and remediate only the sections and terms listed under/);
+    assert.doesNotMatch(prompt, /\bONLY\b/);
   });
 
-  test("supports every tracker, execution, and posture mode", () => {
+  test("supports every tracker, execution, and posture mode without duplicating protocol prose", () => {
     const trackerModes = ["issue-tracker", "local-json", "chat-checklist"];
     const executionModes = ["audit-and-plan", "end-to-end-waves"];
     const postures = ["align-brownfield", "challenge-greenfield"];
@@ -317,24 +318,15 @@ describe("buildOrchestrateBacklogPrompt", () => {
             executionMode,
             posture,
           });
-          assert.match(out, new RegExp(`TRACKER_MODE: \`${trackerMode}\``));
-          assert.match(out, new RegExp(`EXECUTION_MODE: \`${executionMode}\``));
-          assert.match(out, new RegExp(`DESIGN_SYSTEM_POSTURE: \`${posture}\``));
+          assert.match(out, new RegExp(`\`TRACKER_MODE\`: \`${trackerMode}\``));
+          assert.match(out, new RegExp(`\`EXECUTION_MODE\`: \`${executionMode}\``));
+          assert.match(out, new RegExp(`\`DESIGN_SYSTEM_POSTURE\`: \`${posture}\``));
           assert.doesNotMatch(out, /## Selected Section & Term Scope/);
+          assert.doesNotMatch(out, /## Orchestration Protocol/);
+          assert.doesNotMatch(out, /backlog\.json/);
         }
       }
     }
-
-    const jsonPrompt = buildOrchestrateBacklogPrompt({
-      docs: [typography],
-      rawBase,
-      trackerMode: "local-json",
-      executionMode: "end-to-end-waves",
-      posture: "challenge-greenfield",
-    });
-    assert.match(jsonPrompt, /backlog\.json/);
-    assert.match(jsonPrompt, /execute Phase 3 in waves/i);
-    assert.match(jsonPrompt, /greenfield/i);
   });
 });
 

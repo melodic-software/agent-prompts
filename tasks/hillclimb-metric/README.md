@@ -28,6 +28,7 @@ Fetch and follow verbatim (complete raw text, no summarization or filtering):
 | `WORKLOAD` | `<representative workload or fixture>` | Realistic workload or fixture reproducing the symptom |
 | `REGRESSION_GATE` | `<required test command>` | Test command that stays green on every kept commit |
 | `OUTPUT_MODE` | `apply` | `apply` \| `plan-only` |
+| `TIME_BUDGET` | `none` | `none` or wall-clock duration (e.g., `60m`, reserving the final 10-15% to serialize winners and clean worktrees) |
 | `HARNESS_OVERLAY` | `auto` | `auto` \| `none` \| explicit `harnesses/<slug>.md` path or URL |
 
 ## Execution Notes

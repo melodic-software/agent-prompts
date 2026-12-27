@@ -1,33 +1,44 @@
 import { execFile } from "node:child_process";
-import { readFileSync } from "node:fs";
 import { promisify } from "node:util";
 
-import { normalizeTranscript } from "./base.mjs";
+import {
+  buildAdapterEnv,
+  composeAdapterPrompt,
+  DEFAULT_TIMEOUT_MS,
+  normalizeTranscript,
+  resolveTimeoutMs,
+} from "./base.mjs";
 
 const execFileAsync = promisify(execFile);
+
+function assertGeminiEffortSupported(effort) {
+  if (effort) {
+    throw new Error(
+      `gemini adapter does not support --effort (received "${effort}"); omit --effort or use agy, claude, or codex.`,
+    );
+  }
+}
 
 /**
  * Thin CLI adapter invoking a local Gemini-compatible headless runner when
  * explicitly selected by an operator. Never invoked in offline tests or CI.
  */
 export function createGeminiAdapter(options = {}) {
+  assertGeminiEffortSupported(options.effort);
   const binary = options.binary ?? "gemini";
-  const model = options.model ?? "";
   const runner = options.exec ?? execFileAsync;
 
   return {
     name: "gemini",
     async run(request) {
       const started = Date.now();
-      const prompt = composePrompt(request.prompt, request.instructionsFile, request.control);
-      const args = ["-p", prompt, "--output-format", "json"];
-      if (model) {
-        args.push("--model", model);
-      }
+      const timeoutMs = resolveTimeoutMs(request.timeoutMs, DEFAULT_TIMEOUT_MS);
+      const args = buildGeminiArgs(request, options);
       const { stdout } = await runner(binary, args, {
         cwd: request.workspace,
-        timeout: request.timeoutMs ?? 180_000,
+        timeout: timeoutMs,
         maxBuffer: 16 * 1024 * 1024,
+        env: buildAdapterEnv(options, timeoutMs, started),
       });
       const parsed = parseCliJson(stdout);
       return normalizeTranscript({
@@ -41,12 +52,20 @@ export function createGeminiAdapter(options = {}) {
   };
 }
 
-function composePrompt(prompt, instructionsFile, control) {
-  if (!instructionsFile || control === "stripped") {
-    return prompt;
+export function buildGeminiArgs(request, options = {}) {
+  assertGeminiEffortSupported(options.effort);
+  const timeoutMs = resolveTimeoutMs(request.timeoutMs, DEFAULT_TIMEOUT_MS);
+  const prompt = composeAdapterPrompt({
+    prompt: request.prompt,
+    instructionsFile: request.instructionsFile,
+    control: request.control,
+    timeoutMs,
+  });
+  const args = ["-p", prompt, "--output-format", "json"];
+  if (options.model) {
+    args.push("--model", String(options.model));
   }
-  const instructions = readFileSync(instructionsFile, "utf8");
-  return `${instructions}\n\n---\n\n${prompt}`;
+  return args;
 }
 
 function parseCliJson(stdout) {

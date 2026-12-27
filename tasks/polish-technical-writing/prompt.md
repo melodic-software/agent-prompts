@@ -36,7 +36,7 @@ Keep one document in one mode; split and link instead of mixing modes. Under `DO
 - Make every `it`, `they`, and `this` point to one unmistakable antecedent; do not use `this` or `which` to point at a whole clause.
 - Give each word one meaning, pick one word per action, and call each concept by one consistent name everywhere.
 - Keep articles (`the`, `a`), verbs, and structural words such as `that`; repeat the article in a series when it prevents a misread, and make clear which parts `and` or `or` joins. Spell out arrows and abbreviations, and avoid `-ing` words where a finite verb works.
-- Use periods instead of semicolons or dashes. Avoid slashes and `(s)`, make parenthetical text a full grammatical unit, and skip idioms, colloquialisms, Latin abbreviations, and metaphors.
+- Prefer periods over semicolons or dashes unless the repository's documentation style guide specifies otherwise. Avoid slashes and `(s)`, make parenthetical text a full grammatical unit, and skip idioms, colloquialisms, Latin abbreviations, and metaphors.
 
 ### 4. Anti-AI-Slop Pass
 
@@ -45,10 +45,10 @@ Scan every in-scope document for AI patterns and rewrite (in place under `apply`
 - Strip trailing `-ing` filler clauses that add no fact ("highlighting...", "ensuring...").
 - Delete vague attributions ("experts believe") or name the concrete source.
 - Remove AI vocabulary: `additionally`, `crucial`, `delve`, `enhance`, `foster`, `landscape`, `pivotal`, `showcase`, `testament`, `underscore`, `vibrant`.
-- Replace abstract metaphor nouns with concrete words: `substrate`, `wedge`, `vector`, `nexus`, `primitive`, `harness`, `surface`, `scaffolding`, `paradigm`, `ratchet`, `north star`, `flywheel`.
+- Replace metaphorical filler nouns with concrete words when used figuratively (`substrate`, `wedge`, `vector`, `nexus`, `primitive`, `harness`, `surface`, `scaffolding`, `paradigm`, `ratchet`, `north star`, `flywheel`), while preserving literal technical domain terms (for example, `agent harness`, `API surface`, `vector index`, `graphics primitive`, `policy ratchet`).
 - Replace weak verbs (`serves as`, `stands as`, `boasts`, `features` -> `is` or `has`; `utilize`, `leverage` -> `use`), cut adverbs or pick a stronger verb with a number, and say what the system does instead of how it feels (no personified code, aphorisms, or figurative verbs where a literal phrase exists).
 - Rewrite `not just X, but Y` as a direct statement, drop forced lists of three, and avoid `from X to Y` unless X and Y sit on a real scale.
-- Remove em dashes, en dashes, hyphens used as dashes, and parentheses used in their place (use a period or comma). Put a colon only before a list or example, not mid-sentence as a connector.
+- Replace em dashes, en dashes, hyphens used as dashes, and dash-style parentheses with a period or comma when they clutter the sentence, deferring to the repository's documentation style guide when one exists. Put a colon only before a list or example, not mid-sentence as a connector.
 - Avoid bolding every proper noun or acronym, and cut redundant bold labels that restate their line (`**Performance:** Performance improved...`); a bold lead-in ending in a period that adds new detail is fine.
 - Use straight quotes and no decorative emojis.
 - Cut filler transitions ("in order to" -> "to"; delete "it is important to note that"), chatbot phrases ("I hope this helps!", "Let me know if..."), praise or agreement openers, and generic conclusions (state specific plans or facts). Keep at most one hedge word: `may`.
