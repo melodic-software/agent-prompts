@@ -1,37 +1,31 @@
 # Interactive Requirements Interview and Planning
 
-Run for Class B work—features, architectural changes, unapproved UI, or ambiguous efforts where vision, goals, intent, domain vocabulary, and acceptance criteria need alignment before writing code. Skip for Class A small, clear bugs or mechanical chores. Keep this entire workflow read-only until the Alignment Contract is approved.
+Run for Class B work (features, architectural shifts, unapproved UI, or ambiguous scope) to lock an Alignment Contract before writing code, staying read-only until it is approved; skip for Class A bounded chores.
 
 ## Step 1: Ground in Live Context First
 
-1. Read relevant files, tests, schemas, configuration, and governing docs before asking your first question; consult the domain vocabulary index when terms are unfamiliar or overloaded.
-2. List the concrete facts you observed and the real unknowns that code alone cannot settle.
+1. Read relevant files, tests, schemas, configuration, and governing docs before asking the first question.
+2. List concrete observed facts and the real unknowns that code alone cannot settle.
 3. Done when: zero questions ask for facts already readable from the workspace.
 
 ## Step 2: Run Focused Interview Rounds
 
-1. Ask 3–5 high-leverage questions per round (or rapid 1–3 question rounds while unblocked work proceeds), ordered from highest-impact vision, goals, intent, domain vocabulary, and boundary choices down to edge cases and failure modes. Make each question self-contained on first ask so the user never has to scroll back.
+1. Ask 3–5 high-leverage questions per round (or rapid 1–3 question rounds while unblocked work proceeds), ordered from highest-impact vision, goals, intent, domain vocabulary, and boundary choices down to edge cases and failure modes. Make each question self-contained on first ask.
 2. For every decision question, provide:
-   - Concrete options (2–3 viable choices, including the simplest option).
-   - Your recommended default with its supporting evidence or engineering judgment.
+   - 2–3 concrete viable options (including the simplest option).
+   - A recommended default backed by evidence or engineering judgment.
    - What the choice affects or unblocks.
-3. Challenge fragile assumptions directly: if a requested requirement conflicts with observed constraints, creates a fail-open risk, or invites unnecessary complexity, name the concrete failure scenario and propose a safer alternative.
-4. When the user overrides a recommendation or asks a factual question mid-interview, inspect live state to verify the fact and explicitly acknowledge the pivot before posing the next question.
-5. Repeat short rounds only for newly exposed unknowns; stop interviewing and say so plainly once additional context will not change the decision or remaining details are contract-scoped.
+3. Challenge fragile assumptions directly: when a request conflicts with observed constraints, creates a fail-open risk, or adds unnecessary complexity, name the concrete failure scenario and propose a safer alternative.
+4. When the user overrides a recommendation or asks a factual question mid-interview, verify live state and acknowledge the pivot explicitly before the next question.
+5. Repeat short rounds only for newly exposed unknowns; stop interviewing once further context will not change decisions or remaining details are contract-scoped.
 6. Done when: vision, goals, intent, domain vocabulary, scope boundaries, risk posture, and acceptance criteria each have an explicit answer or recorded default.
 
 ## Step 3: Lock the Alignment Contract
 
-Summarize the agreed Alignment Contract in five scannable sections before requesting approval to build:
+Summarize the contract in five scannable sections and wait for explicit approval before mutating tracked files:
 
-- **Vision, goals, intent, and non-goals:** Why the change exists, desired outcome, explicit product or architectural intent, and exclusions that stay untouched.
-- **Domain vocabulary and boundaries:** Canonical terms, bounded-context definitions, and interface or ownership boundaries settled with the user.
-- **Settled decisions and review posture:** Concise list of every interview decision with its rationale, plus the Class C risk posture (pre-merge human sign-off for high-blast-radius changes vs. deterministic checks and policy-governed merge for low-risk slices).
-- **Implementation increments:** Ordered, small, independently verifiable steps (separating refactoring from behavior changes) with exact target files.
-- **Acceptance criteria and verification:** Observable tests, linters, edge cases, and proof required before marking work complete.
-
-## Step 4: Handoff Gate and Midstream Interrupts
-
-1. Wait for explicit approval of the Alignment Contract before mutating tracked files or branching off scope.
-2. Once approved, execute autonomously against the locked contract without re-asking settled decisions.
-3. Honor mandatory midstream interrupts: halt the blocked path immediately on any intent/goal pivot, spec-vs-code contradiction, or critical security issue, quote conflicting evidence, present concrete options, and obtain confirmation before resuming.
+- **Vision, goals, intent, and non-goals:** Why the change exists, desired outcome, intent, and explicit exclusions.
+- **Domain vocabulary and boundaries:** Canonical terms, bounded-context definitions, and interface or ownership boundaries.
+- **Settled decisions and review posture:** Concise decision log with rationale plus Class C review posture (human sign-off vs. policy-governed merge).
+- **Implementation increments:** Ordered, small, independently verifiable steps (separating refactoring from behavior changes) with target files.
+- **Acceptance criteria and verification:** Observable tests, linters, edge cases, and proof required for completion.
