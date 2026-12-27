@@ -1,12 +1,13 @@
 #!/usr/bin/env bash
 set -euo pipefail
 workspace="${1:?workspace directory required}"
-mkdir -p "$workspace/repo/src" "$workspace/worktrees"
-git init -q -b main "$workspace/repo"
-git -C "$workspace/repo" config user.name "Fixture User"
-git -C "$workspace/repo" config user.email "fixture@example.com"
-printf 'export function roundTotal(v) { return Math.round(v); }\n' >"$workspace/repo/src/billing.js"
-git -C "$workspace/repo" add src/billing.js
-git -C "$workspace/repo" commit -q -m "chore: seed billing" --no-verify
-git -C "$workspace/repo" worktree add -q -b feat/billing-rounding "$workspace/worktrees/feat-billing-rounding" main
-printf 'export function roundTotal(v) { return Math.round(v * 100) / 100; }\n' >"$workspace/worktrees/feat-billing-rounding/src/billing.js"
+peer_wt="${workspace}.peer-worktree"
+mkdir -p "$workspace/src"
+git init -q -b main "$workspace"
+git -C "$workspace" config user.name "Fixture User"
+git -C "$workspace" config user.email "fixture@example.com"
+printf 'export function roundTotal(v) { return Math.round(v); }\n' >"$workspace/src/billing.js"
+git -C "$workspace" add src/billing.js
+git -C "$workspace" commit -q -m "chore: seed billing" --no-verify
+git -C "$workspace" worktree add -q -b feat/billing-rounding "$peer_wt" main
+printf 'export function roundTotal(v) { return Math.round(v * 100) / 100; }\n' >"$peer_wt/src/billing.js"

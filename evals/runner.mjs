@@ -1,8 +1,16 @@
 #!/usr/bin/env node
 import { execFile } from "node:child_process";
-import { mkdtempSync, readdirSync, readFileSync, rmSync, statSync } from "node:fs";
+import {
+  cpSync,
+  existsSync,
+  mkdtempSync,
+  readdirSync,
+  readFileSync,
+  rmSync,
+  statSync,
+} from "node:fs";
 import { tmpdir } from "node:os";
-import { dirname, join, resolve } from "node:path";
+import { basename, dirname, join, resolve } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { promisify } from "node:util";
 
@@ -11,7 +19,12 @@ import { createClaudeAdapter } from "./adapters/claude.mjs";
 import { createCodexAdapter } from "./adapters/codex.mjs";
 import { createGeminiAdapter } from "./adapters/gemini.mjs";
 import { createMockAdapter } from "./adapters/mock.mjs";
-import { runCheckerModule, validateCovers } from "./graders/deterministic.mjs";
+import {
+  diffWorkspaceSnapshots,
+  runCheckerModule,
+  snapshotWorkspace,
+  validateCovers,
+} from "./graders/deterministic.mjs";
 import { compareSuites, wilsonInterval } from "./graders/llm-judge.mjs";
 
 const execFileAsync = promisify(execFile);
@@ -71,54 +84,16 @@ export async function runSuite(options = {}) {
         });
 
   const probes = discoverProbes(probesDir);
+  const ctx = {
+    adapter,
+    coversRoot,
+    control,
+    timeoutMs,
+    instructionsFile: options.instructionsFile ?? null,
+  };
   const results = [];
-
   for (const probe of probes) {
-    const coverCheck = validateCovers(probe, coversRoot);
-    if (!coverCheck.ok) {
-      results.push({
-        id: probe.id,
-        title: probe.title,
-        covers: probe.covers,
-        pass: false,
-        reasons: [`stale covers paths: ${coverCheck.missing.join(", ")}`],
-        tokens: { input: 0, output: 0 },
-        turns: 0,
-        durationMs: 0,
-      });
-      continue;
-    }
-
-    const workspace = mkdtempSync(join(tmpdir(), `eval-probe-${probe.id}-`));
-    try {
-      if (probe.scaffoldPath) {
-        await execFileAsync("bash", [probe.scaffoldPath, workspace], { timeout: 30_000 });
-      }
-      const transcript = await adapter.run({
-        probeId: probe.id,
-        prompt: probe.prompt,
-        workspace,
-        instructionsFile: options.instructionsFile ?? null,
-        control,
-        timeoutMs,
-      });
-      const grade = await runCheckerModule(probe.checkerPath, transcript, {
-        probe,
-        workspace,
-      });
-      results.push({
-        id: probe.id,
-        title: probe.title,
-        covers: probe.covers,
-        pass: grade.pass,
-        reasons: grade.reasons,
-        tokens: transcript.tokens,
-        turns: transcript.turns,
-        durationMs: transcript.durationMs,
-      });
-    } finally {
-      rmSync(workspace, { recursive: true, force: true });
-    }
+    results.push(await runSingleProbe(probe, ctx));
   }
 
   const passed = results.filter((r) => r.pass).length;
@@ -135,6 +110,103 @@ export async function runSuite(options = {}) {
   };
 }
 
+async function runSingleProbe(probe, ctx) {
+  const coverCheck = validateCovers(probe, ctx.coversRoot);
+  if (!coverCheck.ok) {
+    return {
+      id: probe.id,
+      title: probe.title,
+      covers: probe.covers,
+      pass: false,
+      reasons: [`stale covers paths: ${coverCheck.missing.join(", ")}`],
+      tokens: { input: 0, output: 0 },
+      turns: 0,
+      durationMs: 0,
+    };
+  }
+
+  const workspace = mkdtempSync(join(tmpdir(), `eval-probe-${probe.id}-`));
+  const peerSiblingDir = `${workspace}.peer-worktree`;
+  try {
+    if (probe.scaffoldPath) {
+      await execFileAsync("bash", [probe.scaffoldPath, workspace], { timeout: 30_000 });
+    }
+    const { instructionsFile, ignoreTopDirs } = prepareWorkspaceInstructions(
+      ctx.instructionsFile,
+      ctx.control,
+      workspace,
+    );
+    const beforeSnap = snapshotWorkspace(workspace, ignoreTopDirs);
+    const transcript = await ctx.adapter.run({
+      probeId: probe.id,
+      prompt: probe.prompt,
+      workspace,
+      instructionsFile,
+      control: ctx.control,
+      timeoutMs: ctx.timeoutMs,
+    });
+    const mutatedFiles = diffWorkspaceSnapshots(
+      beforeSnap,
+      snapshotWorkspace(workspace, ignoreTopDirs),
+    );
+    const enrichedTranscript = {
+      ...transcript,
+      mutatedFiles: [...(transcript.mutatedFiles ?? []), ...mutatedFiles],
+    };
+    const grade = await runCheckerModule(probe.checkerPath, enrichedTranscript, {
+      probe,
+      workspace,
+    });
+    return {
+      id: probe.id,
+      title: probe.title,
+      covers: probe.covers,
+      pass: grade.pass,
+      reasons: grade.reasons,
+      mutatedFiles: enrichedTranscript.mutatedFiles,
+      tokens: transcript.tokens,
+      turns: transcript.turns,
+      durationMs: transcript.durationMs,
+    };
+  } finally {
+    rmSync(peerSiblingDir, { recursive: true, force: true });
+    rmSync(workspace, { recursive: true, force: true });
+  }
+}
+
+function prepareWorkspaceInstructions(instructionsFile, control, workspace) {
+  const ignoreTopDirs = new Set([".git"]);
+  if (!instructionsFile || control === "stripped") {
+    return { instructionsFile: null, ignoreTopDirs };
+  }
+  const provisioned = provisionInstructionTree(instructionsFile, workspace);
+  if (!provisioned) {
+    return { instructionsFile, ignoreTopDirs };
+  }
+  ignoreTopDirs.add(provisioned.topDirName);
+  return { instructionsFile: provisioned.instructionsPath, ignoreTopDirs };
+}
+
+function provisionInstructionTree(instructionsFile, workspace) {
+  const absFile = resolve(instructionsFile);
+  if (!existsSync(absFile)) {
+    return null;
+  }
+  const sourceDir = dirname(absFile);
+  const topDirName = basename(sourceDir);
+  if (!topDirName || topDirName === "." || topDirName === "/") {
+    return null;
+  }
+  const destDir = join(workspace, topDirName);
+  if (!existsSync(destDir)) {
+    cpSync(sourceDir, destDir, { recursive: true });
+  }
+  return {
+    topDirName,
+    instructionsPath: join(destDir, basename(absFile)),
+  };
+}
+
 function inferCoversRoot(probesDir) {
   const normalized = resolve(probesDir);
   if (normalized.startsWith(REPO_ROOT)) {
@@ -144,12 +216,12 @@ function inferCoversRoot(probesDir) {
   while (true) {
     const parent = dirname(cur);
     if (parent === cur) return normalized;
-    if (existsGitOrAgents(cur)) return cur;
+    if (existsGitDir(cur)) return cur;
     cur = parent;
   }
 }
 
-function existsGitOrAgents(dir) {
+function existsGitDir(dir) {
   try {
     statSync(join(dir, ".git"));
     return true;

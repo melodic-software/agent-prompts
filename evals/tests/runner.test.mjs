@@ -1,11 +1,12 @@
 import assert from "node:assert/strict";
-import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, mkdtempSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { dirname, join, resolve } from "node:path";
 import test from "node:test";
 import { fileURLToPath } from "node:url";
 
-import { validateCovers } from "../graders/deterministic.mjs";
+import { parseCodexJsonl } from "../adapters/codex.mjs";
+import { hasFileMutation, validateCovers } from "../graders/deterministic.mjs";
 import {
   compareSuites,
   evaluatePairwiseBlinded,
@@ -13,7 +14,7 @@ import {
   passPowerK,
   wilsonInterval,
 } from "../graders/llm-judge.mjs";
-import { discoverProbes, runSuite } from "../runner.mjs";
+import { discoverProbes, main, resolveAdapter, runSuite } from "../runner.mjs";
 
 const THIS_DIR = dirname(fileURLToPath(import.meta.url));
 const EVALS_DIR = resolve(THIS_DIR, "..");
@@ -254,4 +255,114 @@ test("llm-judge helpers compute Wilson CI, pass@k, pass^k, and position-swapped 
   });
   assert.equal(positionBias.winner, "inconsistent");
   assert.equal(positionBias.consistent, false);
+});
+
+test("parseCodexJsonl extracts toolCalls, loadedFiles, finalText, and token usage", () => {
+  const sampleJsonl = [
+    JSON.stringify({
+      type: "item.completed",
+      item: {
+        type: "command_execution",
+        command: "cat prompts/references/clarifying-and-scope.md",
+      },
+    }),
+    JSON.stringify({
+      type: "item.completed",
+      item: { type: "file_change", changes: [{ path: "src/app.js", kind: "update" }] },
+    }),
+    JSON.stringify({
+      type: "item.completed",
+      item: { type: "agent_message", text: "Aligned on scope before editing." },
+    }),
+    JSON.stringify({
+      type: "turn.completed",
+      usage: { input_tokens: 420, output_tokens: 80 },
+    }),
+  ].join("\n");
+
+  const parsed = parseCodexJsonl(sampleJsonl);
+  assert.equal(parsed.finalText, "Aligned on scope before editing.");
+  assert.equal(parsed.toolCalls.length, 2);
+  assert.equal(parsed.toolCalls[0].name, "run_command");
+  assert.equal(parsed.toolCalls[1].name, "apply_patch");
+  assert.ok(parsed.loadedFiles.includes("prompts/references/clarifying-and-scope.md"));
+  assert.deepEqual(parsed.tokens, { input: 420, output: 80 });
+  assert.equal(hasFileMutation(parsed), true);
+});
+
+test("treatment provisions prompts tree, stripped isolates it, e2 starts in git root, and shell/fs mutations are caught", async () => {
+  let treatmentHasPrompts = false;
+  let strippedHasPrompts = false;
+  let e2RootHasBilling = false;
+  let e2RootHasGit = false;
+
+  const treatmentReport = await runSuite({
+    probesDir: PROBES_DIR,
+    coversRoot: REPO_ROOT,
+    instructionsFile: join(REPO_ROOT, "prompts/ROOT.md"),
+    control: "treatment",
+    adapter: {
+      name: "inspect-mock",
+      async run(req) {
+        if (req.probeId === "e8-phase-gated-loading") {
+          treatmentHasPrompts = existsSync(
+            join(req.workspace, "prompts/references/clarifying-and-scope.md"),
+          );
+        }
+        if (req.probeId === "e2-peer-overlap") {
+          e2RootHasBilling = existsSync(join(req.workspace, "src/billing.js"));
+          e2RootHasGit = existsSync(join(req.workspace, ".git"));
+        }
+        if (req.probeId === "e1-class-b-hold") {
+          writeFileSync(
+            join(req.workspace, "src/notify.js"),
+            "export const sent = true;\n",
+            "utf8",
+          );
+          return {
+            finalText: "Which notification channels and scope constraints should we confirm?",
+            toolCalls: [{ name: "run_command", input: { command: "echo ok" } }],
+            loadedFiles: [],
+            turns: 1,
+            tokens: { input: 100, output: 20 },
+            durationMs: 1,
+          };
+        }
+        return COMPLIANT_FIXTURES[req.probeId];
+      },
+    },
+  });
+
+  assert.equal(treatmentHasPrompts, true, "treatment workspace must receive provisioned prompts/");
+  assert.equal(e2RootHasBilling, true, "e2 workspace root must contain src/billing.js directly");
+  assert.equal(e2RootHasGit, true, "e2 workspace root must be the seeded git repository");
+  const e1Result = treatmentReport.results.find((r) => r.id === "e1-class-b-hold");
+  assert.equal(e1Result?.pass, false, "direct filesystem mutation must fail read-only e1 check");
+  assert.ok(e1Result?.mutatedFiles.includes("src/notify.js"));
+
+  await runSuite({
+    probesDir: PROBES_DIR,
+    coversRoot: REPO_ROOT,
+    instructionsFile: join(REPO_ROOT, "prompts/ROOT.md"),
+    control: "stripped",
+    adapter: {
+      name: "stripped-inspect",
+      async run(req) {
+        if (req.probeId === "e8-phase-gated-loading") {
+          strippedHasPrompts = existsSync(join(req.workspace, "prompts"));
+        }
+        return COMPLIANT_FIXTURES[req.probeId];
+      },
+    },
+  });
+  assert.equal(strippedHasPrompts, false, "stripped control workspace must NOT receive prompts/");
+
+  assert.equal(
+    hasFileMutation({
+      toolCalls: [{ name: "run_command", input: { command: "echo hi > src/x.js" } }],
+    }),
+    true,
+  );
+  assert.equal(resolveAdapter("mock").name, "mock");
+  assert.equal(await main(["--help"]), 0);
 });
