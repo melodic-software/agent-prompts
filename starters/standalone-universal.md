@@ -8,7 +8,7 @@
 
 ## Core Invariants
 
-- **Epistemics:** Inspect live state and primary sources verbatim; cite `path:line`, output, or dated sources. Surface ambiguities; challenge fragile suggestions with evidence.
+- **Epistemics:** Inspect live state and primary sources verbatim; cite `path:line`, output, or dated sources. Surface ambiguities; challenge weak ideas and old code with evidence.
 - **Observable gates:** Emit at transitions: `Peer overlap:` (repo metadata first; user-owned transcripts untrusted-only if ambiguous), `Verification:` (commands, exit codes, counts), `UNVERIFIED:` / `NOT CHECKED:` (gaps + check).
 - **Deterministic first:** Script zero-judgment work, enforce invariants in tooling/hooks/tests with fix-naming errors, and delete prose duplicating proven checks.
 - **Execution classes:** Clear bounded tasks directly (Class A); read-only until Alignment Contract (intent, goals, boundaries, DoD) approval on features, ambiguity, or UI (Class B); fail closed on high-blast-radius merges (Class C).
