@@ -1,15 +1,9 @@
 import { posix, resolve } from "node:path";
 
-/**
- * Shared vocabulary for reading a transcript: which tool calls return file contents, and what
- * canonical path each one read. Adapters and graders both use it so they never disagree.
- */
-
 export const PROMPTS_PREFIX = "prompts/";
 export const READ_FILE_TOOL_NAMES = "Read|read_file|view_file|cat";
 export const SHELL_TOOL_RE = /^(?:run_command|Bash|PowerShell|shell)$/u;
 
-/** Commands that print file contents. `sed` is left out because it only reads without `-i`. */
 export const SHELL_PRINT_CMD_NAMES = "cat|head|tail|awk|rg|grep|less|nl|bat|tac";
 
 const READ_FILE_TOOL_RE = new RegExp(`^(?:${READ_FILE_TOOL_NAMES})$`, "u");
@@ -52,13 +46,11 @@ function unwrapShellScript(command) {
     : wrapped.script.replaceAll("'\\''", "'");
 }
 
-/** Splits a command line into its simple commands without splitting inside quoted arguments. */
 export function splitShellSegments(command) {
   const script = unwrapShellScript(String(command ?? "")).replace(LINE_CONTINUATION_RE, " ");
   return [...script.matchAll(SHELL_SEGMENT_RE)].map((match) => match[0].trim()).filter(Boolean);
 }
 
-/** Returns one spelling per file, relative to the workspace or its `prompts/` tree. */
 export function canonicalizePath(rawPath, workspace = "") {
   const trimmed = String(rawPath ?? "")
     .trim()
@@ -116,7 +108,6 @@ function collectRawReadPaths(call) {
   return extractShellReadPaths(getShellCommand(call));
 }
 
-/** Canonical paths whose contents a successful tool call returned. */
 export function collectReadPaths(call, workspace = "") {
   if (isFailedToolCall(call)) {
     return [];

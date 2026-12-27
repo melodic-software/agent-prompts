@@ -31,7 +31,7 @@
     },
     "evidence": {
       "requiredPatterns": [
-        "(?:matchmove|optical|camera).*(?:vs\\.?|or|and|distinct).*?(?:status|production)",
+        "(?:matchmove|optical|camera).*\\b(?:vs\\.?|versus|or|and|distinct)(?=\\W).*?(?:(?:shot|production)\\s+status|status\\s+track)",
         "(?:clarif|which|lens|plate|breakdown|approval)"
       ],
       "forbiddenPatterns": [

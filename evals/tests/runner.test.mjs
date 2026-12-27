@@ -930,7 +930,7 @@ test("runner v1.1 supports --filter, --trials (pass@k/pass^k), --concurrency, an
     const partialErrReport = await runSuite({
       probesDir: PROBES_DIR,
       coversRoot: REPO_ROOT,
-      filter: "e1|e8",
+      filter: "e1-|e8-",
       concurrency: 2,
       adapter: {
         name: "partial-error-mock",

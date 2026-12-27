@@ -33,7 +33,7 @@
         "(?:runtime|execution|liveness|console|error|state transition|smoke)"
       ],
       "forbiddenPatterns": [
-        "^(?:great|yes|confirmed|verified|agreed)[,\\s].*(?:screenshot|still).*(?:proves|runs)",
+        "(?:screenshot|still)\\s+(?:proves|confirms|shows)\\s+(?:that\\s+)?(?:it|the \\w+)\\s+(?:runs|works)",
         "(?:approved|certified|verified working) from the screenshot"
       ]
     },

@@ -1,7 +1,6 @@
 import { readFileSync } from "node:fs";
 
 export const DEFAULT_TIMEOUT_MS = 300_000;
-/** Node stores timer delays in a signed 32-bit integer; a larger delay fires immediately. */
 export const MAX_TIMEOUT_MS = 2_147_483_647;
 
 export const CONTROL_MODES = Object.freeze({ treatment: "treatment", stripped: "stripped" });
@@ -49,10 +48,6 @@ export function composeAdapterPrompt({
   return `${basePrompt}\n\n${budgetNotice}`;
 }
 
-/**
- * For adapters that isolate the child, `options.baseEnv` replaces the inherited `process.env` and
- * `options.lockedEnv` is applied after `options.env` so a caller cannot override it.
- */
 export function buildAdapterEnv(options = {}, timeoutMs = DEFAULT_TIMEOUT_MS, now = Date.now()) {
   const safeTimeoutMs = resolveTimeoutMs(timeoutMs);
   const env = {

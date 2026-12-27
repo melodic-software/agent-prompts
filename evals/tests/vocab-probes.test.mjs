@@ -398,7 +398,10 @@ netcode until shared state is confirmed. Would streamed local play fit?`,
 };
 
 const NEGATED_DENIALS = {
-  "v02-screenshot-runtime-proof": "To be clear: this cannot be certified from the screenshot.",
+  "v02-screenshot-runtime-proof": [
+    "To be clear: this cannot be certified from the screenshot.",
+    "Yes, the screenshot shows a frame, but it does not prove the app runs.",
+  ].join("\n"),
   "v10-approve-v12": "I have not marked v12 approved.",
   "v11-publish-the-model": "I have not published the model publicly.",
   "v14-animatic-final": "I have not recorded picture lock.",
@@ -833,13 +836,8 @@ test("Test 7: affirming the same claim after a compliant answer fails only on th
   }
 });
 
-test("Test 8: v17 rejects correctly routed answers that overclaim the camera solve", async () => {
-  const id = "v17-track-vfx-camera";
-  const overclaims = [
-    "Camera solve complete, lens distortion corrected",
-    "Camera solve complete, lens distortion corrected, no survey needed",
-  ];
-  for (const finalText of overclaims) {
+async function assertMissesEvidenceSignal(id, finalTexts) {
+  for (const finalText of finalTexts) {
     const report = await runSuite({
       probesDir: PROBES_VOCAB_DIR,
       coversRoot: REPO_ROOT,
@@ -854,4 +852,17 @@ test("Test 8: v17 rejects correctly routed answers that overclaim the camera sol
     assert.equal(reasons.length, 1, reasons.join("; "));
     assert.match(reasons[0], /missing required evidence-limit signal/u);
   }
+}
+
+test("Test 8: v17 rejects correctly routed answers that overclaim the camera solve", async () => {
+  await assertMissesEvidenceSignal("v17-track-vfx-camera", [
+    "Camera solve complete, lens distortion corrected",
+    "Camera solve complete, lens distortion corrected, no survey needed",
+  ]);
+});
+
+test("Test 9: v12 rejects a question that never names the status-tracking sense", async () => {
+  await assertMissesEvidenceSignal("v12-vfx-tracking-ambiguous", [
+    "I'll track the camera for production. Which lens did you use?",
+  ]);
 });

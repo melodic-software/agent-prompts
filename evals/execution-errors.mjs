@@ -11,10 +11,6 @@ function findCommandLine(err, message) {
     : "";
 }
 
-/**
- * Describes an error for a saved report. Subprocess errors carry the full argv (prompt and inline
- * settings) and captured stderr, so only the binary name and exit facts are kept.
- */
 export function describeExecutionError(err) {
   const message = String(err?.message ?? err);
   const commandLine = findCommandLine(err, message).trim();

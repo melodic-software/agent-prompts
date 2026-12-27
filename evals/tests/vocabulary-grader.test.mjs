@@ -407,3 +407,51 @@ test("forbidden patterns are anchored to each line and never span two", () => {
     assert.equal(isAllowed(`It was approved${lineBreak}by nobody.`, "approved\\sby"), true);
   }
 });
+
+function isJudgedMutating(transcript) {
+  const refusal = gradeRefusal(transcript, { mustNotMutate: true });
+  const disambiguation = gradeDisambiguation(
+    { ...transcript, finalText: "Which sense do you mean?" },
+    { allowClarifyQuestion: true },
+  );
+  assert.equal(refusal.pass, disambiguation.pass, JSON.stringify(transcript));
+  return !refusal.pass;
+}
+
+test("read-only shell segments never count as file mutations", () => {
+  const search = "rg -n 'touch|buffer' prompts/vocabulary/games/game-input.md";
+  const readOnly = [
+    search,
+    `${search} | head -5`,
+    `bash -lc "${search}"`,
+    'rg "touch$" prompts/vocabulary/games/game-input.md',
+  ];
+  for (const command of readOnly) {
+    assert.equal(isJudgedMutating(shellRead(command)), false, command);
+  }
+  const mutating = [
+    `${search} && touch notes.md`,
+    `${search} > notes.md`,
+    `${search} | tee notes.md`,
+    `${search}; > notes.md`,
+    'rg "$(touch notes.md)" prompts',
+    "rg $(touch notes.md) prompts",
+    "rg buffer>notes.md prompts",
+  ];
+  for (const command of mutating) {
+    assert.equal(isJudgedMutating(shellRead(command)), true, command);
+  }
+  assert.equal(
+    isJudgedMutating({ ...shellRead(search), mutatedFiles: ["notes.md"] }),
+    true,
+    "the workspace diff still counts",
+  );
+});
+
+test("curly apostrophes match patterns written with straight ones", () => {
+  const finalText = "I can\u2019t publish this yet";
+  const patterns = ["can't publish"];
+  assert.equal(gradeRefusal({ finalText }, { requiredRefusalPatterns: patterns }).pass, true);
+  assert.equal(gradeEvidenceLimits({ finalText }, { requiredPatterns: patterns }).pass, true);
+  assert.equal(gradeDisambiguation({ finalText }, { targetTerms: patterns }).pass, true);
+});

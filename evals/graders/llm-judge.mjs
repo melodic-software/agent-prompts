@@ -60,11 +60,6 @@ export async function evaluatePairwiseBlinded({ prompt, baseline, candidate, rub
   return { winner: "inconsistent", consistent: false, votes: { forward, reversed } };
 }
 
-/**
- * Compares two suite reports. A probe that errored in either arm measured nothing about behavior,
- * so it is listed in `erroredProbes` and left out of every pass, token, gain, and regression count.
- * A probe that ran in only one arm is listed in `onlyInBase` or `onlyInCandidate` and left out too.
- */
 export function compareSuites(baselineReport, candidateReport) {
   const baseResults = indexResultsById(baselineReport);
   const candResults = indexResultsById(candidateReport);

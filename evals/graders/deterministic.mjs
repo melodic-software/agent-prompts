@@ -45,7 +45,7 @@ const LEADING_MARKDOWN_PREFIX_PATTERN = /^\s*(?:>\s*)*(?:#{1,6}\s+)?(?:(?:[-*+]|
 const PRECEDING_NEGATION_PATTERN =
   /\b(?:not|never|no|cannot|[a-z]+n't|will not|do not|does not|did not|have not|has not|had not|would not|could not|should not|must not|is not|are not|was not|were not|refuse|refused|refuses|refusing|reject|rejected|rejects|rejecting|decline|declined|declines|declining|avoid|avoided|avoids|avoiding|against|instead of|rather than|without)\b/iu;
 
-function normalizeApostrophes(text) {
+export function normalizeApostrophes(text) {
   return String(text ?? "")
     .replaceAll("\u2019", "'")
     .replaceAll("\u2018", "'");
