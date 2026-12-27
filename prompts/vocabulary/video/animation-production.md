@@ -13,7 +13,7 @@
 ## Shots and Their Layout
 
 - Sequence of shots (several shots that belong together by place, time, or idea)
-- Scene in animation software (one camera view; live action calls it a shot)
+- Animation scene vs. shot vs. workspace (in some storyboard and 2D animation pipelines a continuous camera view—what live action calls a shot—whereas a 3D or engine scene file is a workspace container that may hold one shot or many; confirm the production's naming convention before translating IDs)
 - Cut in anime (one continuous shot, the unit in which work is handed out and counted)
 - Layout vs. final layout / layout finaling (one shot staged with background, positions, and camera, drawn or with rough 3D figures, vs. the polish of camera, framing, and focus after animation)
 - Overlay (a piece of scenery on its own layer in front of the figures)
@@ -26,9 +26,9 @@
 
 ## Roles
 
-- Head of story (leads the storyboards and cuts them into the animatic that production follows)
+- Head of story vs. animation editorial (head of story leads the storyboard artists and story beats, while the editor assembles, times, and revises the animatic and evolving cut across production; boundaries vary by studio)
 - Animation art director (decides how characters, props, and places look; in live action the title means the person who carries out the production designer's plan)
-- Layout artist (chooses the virtual camera, framing, depth, and scale after the storyboard is approved)
+- Layout artist (stages cameras, performers, props, depth, and scale from approved storyboards—sometimes iterating beats with director and editorial before final layout)
 - Color designer / color stylist (makes the palettes for figures, props, and effects, with special ones for unusual light)
 - Timing director / sheet timer (decides, picture by picture, when each action, blink, and mouth shape happens)
 

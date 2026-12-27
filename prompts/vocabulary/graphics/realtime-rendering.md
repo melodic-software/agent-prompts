@@ -81,9 +81,9 @@
 ## Look Development and Graphics QA
 
 - Look development / reference matching / A/B captures / blind review
-- Neutral turntable (the model turns in calibrated, neutral light beside a color chart, a gray ball, and a chrome ball, so that a fault of the light is not taken for a fault of the model)
+- Neutral turntable (the model turns in calibrated, neutral light beside a color chart, a gray ball, and a chrome ball, so a lighting fault is not blamed on the model; verifies isolated look, not in-context gameplay readability or runtime frame budget)
 - Two versions in one light vs. one version in several lights (shows whether the model got better vs. whether it holds up when the light changes)
-- Clay render (the model in one plain material without its textures, so that only the shape is judged)
+- Clay render (the model in one plain material without albedo or roughness textures so geometry and silhouette are judged alone; hides surface map faults unless normal maps are intentionally retained)
 - Light rig rotation (all lamps turn around the model together, to see how it holds up from every side)
 - Visual regression testing / bisecting regressions
 - GPU frame capture (all graphics commands of one picture are recorded, so that each step can be inspected later)

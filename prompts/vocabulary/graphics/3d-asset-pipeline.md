@@ -2,6 +2,7 @@
 
 ## Modeling Topology and Mesh Hygiene
 
+- Functional blockout (major masses at target scale with working pivots, clearances, and contact points checked for silhouette, motion, and early engine import before final topology, sculpting, or UVs)
 - Quads vs. triangles vs. n-gons (subdivision vs. runtime triangulation)
 - Subdivision surface (SubD) edge creasing and limit-surface evaluation
 - Silhouette-preserving edge flow and contour density allocation
@@ -37,7 +38,7 @@
 - Dedicated non-overlapping UV2 lightmap layout and chart spacing
 - Modular trim sheets (shared architectural moldings, panels, and edges)
 - Snap-grid modular environment kits (shared wall, floor, and corner metrics)
-- ORM / RMA channel-packed utility maps (occlusion, roughness, metalness)
+- Channel-packed utility maps (ORM, RMA, MRAO: channel order is shader- and spec-specific—for example glTF 2.0 ORM maps red=occlusion, green=roughness, blue=metalness while RMA reorders channels; verify channel mapping, sampling convention, and shader binding)
 - Compact color-palette UV strip sampling for low-memory stylized props
 - UV island orientation consistency for anisotropic and directional wear
 - Packing density prioritization (hero focal areas over hidden undersides)
@@ -61,6 +62,7 @@
 
 ## LODs, Rig Prep, Collision, and Interchange
 
+- Geometry roles (render geometry as intended final image source vs. runtime LODs for rendering cost vs. viewport or layout proxies as cheap editing stand-ins vs. collision proxies for physics geometry)
 - Progressive LOD chain authoring (screen-size transition thresholds)
 - Quadric Error Metrics (QEM) automated mesh decimation with UV-seam preservation
 - Pre-export vertex-cache, overdraw, and vertex-fetch triangle reordering

@@ -16,6 +16,7 @@
 - Tempo match at the end (any feeling may close the scene, but its speed must fit the play that follows)
 - Gameplay-to-cinematic animation blend (body and camera slide from one to the other instead of switching)
 - Atomic cutscene skip with fast-forward world-state and audio mutation
+- Return of control / control handoff test (verifying entry, normal completion, interruption, skip, and retry for camera ownership, accepted inputs, HUD and audio state, grace window, and resumed world state across varied player approaches in a playable build)
 
 ## Building the Scene in an Engine
 

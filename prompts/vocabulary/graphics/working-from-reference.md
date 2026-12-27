@@ -2,7 +2,7 @@
 
 ## Matching a Figure to Pictures
 
-- Image planes / blueprints (front, side, and back pictures standing in the 3D scene to model against, seen without perspective)
+- Image planes / blueprints vs. single-photo reference (orthographic front, side, and back pictures without perspective vs. a single perspective photograph that leaves depth, lens distortion, scale, and unseen sides under-constrained until clarified or sculpted intentionally)
 - View-specific distortions in model sheets (drawings of one figure from several sides that no single solid shape can match; choose which view wins before modeling)
 - Maquette (a small sculpture made to settle a design; animators also use one to see a drawn figure in three dimensions)
 - Pointing (copying a sculpture by marking points on the model and finding the same points, depth included, in the new block)

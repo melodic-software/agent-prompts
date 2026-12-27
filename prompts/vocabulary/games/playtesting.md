@@ -4,7 +4,7 @@
 
 - Playtest, three meanings (the team plays its own build, testers hunt for faults, or people from outside play so that the makers learn about the design; say which one is meant)
 - Focus group (several people talk about a game or an idea; good for wishes, poor for finding out whether they can use it)
-- Multi-seat playtest (ten or more people play in one room at the same time, and surveys replace watching each of them)
+- Multi-seat playtest (several participants play concurrently in a lab or remotely; state individual observation capacity and which questions rely on recordings, telemetry, interviews, or surveys rather than treating surveys as a replacement for watching)
 - External playtest, two meanings (people from outside the company play, or, at one card game maker, mostly colleagues who are not on the team)
 - Pilot session (a rehearsal that tests the test itself)
 - Theater preview (a public performance before the official opening, while the show is still being changed)
@@ -28,7 +28,7 @@
 
 - Evaluator effect (two people judge the same sessions in the same way and list different problems, so let at least two look)
 - Persistent problem (it catches the same player again after it was understood once; not a count of how many players it hit)
-- Problem discovery curve (each added tester finds fewer new problems; five find most of them on average, but in one study the unluckiest group of five found only about half)
+- Problem discovery vs. prevalence estimation (small targeted samples surface distinct usability issues—five testers find many on average, though one unlucky group of five found only about half—whereas estimating how common an issue is in a defined population requires representative sampling and reported uncertainty)
 - Fun score (an average rating for a whole game; the number alone says little, and asking people why they gave it helps the makers more)
 - Validated player questionnaire (a tested set of sentences about how play felt; once sentences are dropped or reworded, it is no longer the tested one)
 - Playtest-issue severity triaging and rapid iteration cycles

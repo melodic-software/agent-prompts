@@ -39,5 +39,6 @@
 - Standalone feature gym / test zoo (isolated micro-scene testing one mechanic or asset without booting the full game)
 - Live-link authoring bridge (streaming edits from external authoring tools directly into a running viewport)
 - Hot-reload asset swapping (reloading modified data, shaders, or scripts without restarting runtime state)
-- Batch variant contact-sheet generator (rendering parameter grids into one sheet for rapid human or agent selection)
-- Structured review-queue annotations (round-tripping critique pins and approvals between teammates and agents)
+- Batch variant contact-sheet generator and generated alternatives (rendering parameter grids into discardable candidates tied to their inputs; preserve explicit human overrides when regenerating)
+- Review target specification (identifying the exact revision, view, region or time span, and requested decision before asking for critique)
+- Structured review-queue annotations vs. approval decisions (round-tripping critique pins and notes across teammates and agents while keeping formal approval an explicit human reviewer decision, never implicit from generation or pins)

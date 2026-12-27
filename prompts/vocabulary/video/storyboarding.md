@@ -32,27 +32,27 @@
 
 ## Animatics, Timing, and Editorial Reels
 
-- Boardomatics and story reels (timed still panels cut to scratch audio)
+- Panel vs. storyboard vs. animatic (one pictured moment vs. ordered panels planning action and framing vs. rough images played to time—also called a story reel, Leica reel, or boardomatic—optionally with temporary scratch audio)
 - Camera-rostrum story reels (timed pan, scan, and zoom passes over panels)
-- 2D animatics (multi-plane parallax layers, breakdown poses, rough FX)
+- Layered 2D animatics (multi-plane parallax layers, breakdown poses, and rough FX extending a basic timed board)
 - Real-time in-engine animatic blocking (playable timing passes combining greybox cameras, rough animation holds, and gameplay handoff triggers)
 - Timing charts and storyboard-to-exposure-sheet (X-sheet) frame counts
 - Scratch dialogue, temp score, and rough SFX spotting for pacing tests
 - Slug-frame duration budgeting (holding beats for visual comprehension)
 - Cut-rate rhythm prototyping and visual-beat timing calibration
-- Sequence lock and turnover packages (panel IDs, frame ranges, lens notes)
+- Animatic / sequence lock and turnover packages (freezes editorial timing, panel IDs, frame ranges, and lens notes for downstream layout or animation; does not constitute final art, final shot approval, or picture lock)
 - Editorial beat-sheet parity between script pages and reel timecode
 - Photomatic vs. videomatic (an animatic made from photographs, often to test an advertisement, vs. a rough video with stand-ins that tests staging and camera)
 
 ## Pre-Visualization
 
-- 3D blockout previs (proxy geometry validating staging, scale, and pace)
+- Previs / 3D blockout previs (proxy-geometry staging exploring shot design, scale, and pace; validates creative framing rather than physical clearance or final look)
 - Virtual layout and lens-kit blocking (focal lengths and sensor gates)
-- Techvis engineering envelopes (crane reach, track clearances, FOV cones)
+- Techvis (measured engineering envelopes testing physical camera, crane reach, track clearances, and FOV feasibility)
 - Lighting and sun-path previs (shadow azimuth and rigging feasibility)
-- Stuntvis choreography reels (wire trajectories, impacts, safety margins)
-- Postvis temporary composites (animated CG stand-ins over live plates)
+- Stuntvis (choreography and action-planning visualization communicating planned wire paths and timing; safety assessment and authorization remain with responsible production specialists)
+- Postvis (temporary CG stand-ins composited over live plates to check editorial continuity and pacing; not final VFX)
 - Virtual-camera scouting and real-time handheld motion-capture blocking
 - Camera-path turnover via OpenUSD and Alembic with lens metadata
 - Previs-to-set witness-camera calibration and scale-reference markers
-- Pitchvis (a short concept sequence that helps win approval or money before a project starts)
+- Pitchvis (short concept visualization made to win support or funding before production; persuades on tone rather than proving technical feasibility)

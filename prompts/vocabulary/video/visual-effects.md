@@ -2,8 +2,8 @@
 
 ## Kinds of Effects
 
-- Visual effects / VFX vs. special effects / SFX (pictures made or changed away from the live camera vs. rain, fire, or machines that really happen in front of it; in games VFX means particles and flashes, and SFX can also mean sound effects)
-- Practical effect vs. in-camera effect (done live on set with nothing added afterward vs. any trick that is finished the moment the camera records it)
+- Post / digital VFX vs. game VFX vs. SFX (imagery added or altered after capture vs. real-time game visuals that also communicate range, danger, or gameplay state vs. physical special effects—rain, fire, or rigs—staged on set; spell out sound effects whenever SFX is ambiguous)
+- Practical effect vs. in-camera effect (physically staged on set—often still paired with digital cleanup or extensions in post—vs. any effect captured directly during photography, including optical tricks and camera-tracked ICVFX)
 - Invisible effects (work the audience is not meant to notice, such as a removed cable or an added building; "no CGI" in advertising often hides it)
 
 ## Planning the Work
@@ -23,7 +23,7 @@
 ## Material from the Set
 
 - Plate vs. background plate (any filmed picture meant to become one layer vs. the layer that lies behind everything else)
-- Tracking markers (small marks in the set from which software recovers the camera's movement)
+- Tracking markers and matchmove vs. status tracking (physical markers placed on set to recover camera or object motion in compositing, distinct from production status tracking of shots, versions, and turnovers in creative production)
 - Stand-in object (filmed in place of something added later, to show its light, size, and position; a stand-in on set is usually a person)
 - Lidar scan (laser measurement of a place, giving true distances and shapes)
 
@@ -35,10 +35,10 @@
 
 ## Virtual Production
 
-- Virtual production (real-time computer pictures are used while filming, not only afterward; an LED stage is only one form of it)
+- Virtual production (connects digital and physical work in real time from scouting and prep through live capture; an LED stage is only one form)
 - Volume (the space in which movement is captured, or a stage surrounded by LED walls)
-- In-camera VFX (ICVFX) LED-volume frustum alignment and moire clearance
-- Simulcam (digital characters appear inside the live camera picture during filming)
+- In-camera VFX / ICVFX (captures camera-tracked real-time LED-volume imagery behind performers with frustum alignment and moire clearance; still often paired with post cleanup)
+- Simulcam (composites live camera views with virtual environments, props, or characters on set for real-time framing and blocking preview, typically not final pixel)
 - Interactive lighting (light on people that changes with the event, such as a fire's flicker; the audience controls nothing)
 - Pixel pitch (the distance between neighboring lights on an LED wall, in millimeters)
 - Color rendition (how truly a lamp or LED wall shows the colors of skin and cloth; the wall's own picture can look right anyway)
