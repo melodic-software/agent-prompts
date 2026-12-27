@@ -1,0 +1,56 @@
+# shellcheck shell=bash
+
+add_cards_fixture() {
+  local dir="$1"
+  mkdir -p "$dir/prompts/cards"
+  cat >"$dir/prompts/cards/README.md" <<'EOF'
+# Injectable Prompt Cards
+
+| Stage | Card | Title | When to Use | Deep Owner |
+| :--- | :--- | :--- | :--- | :--- |
+| `0 Discover` | [ground-truth.md](ground-truth.md) | Empirical grounding | Decisions and research | [ROOT.md](../ROOT.md) |
+EOF
+  cat >"$dir/prompts/cards/ground-truth.md" <<'EOF'
+Ground every decision in verifiable evidence:
+
+- Inspect live files, outputs, and official primary sources before acting.
+- Mark unchecked claims `UNVERIFIED`.
+EOF
+}
+
+test_cards_slice_validation() {
+  local dir
+  dir="$(run_case_dir cards-valid-pass)"
+  add_cards_fixture "$dir"
+  assert_pass "valid prompts/cards catalog and atomic card pass without a ROOT.md link" \
+    --prompts-dir "$dir/prompts"
+
+  dir="$(run_case_dir cards-orphan-fail)"
+  add_cards_fixture "$dir"
+  printf 'Stay focused:\n\n- Keep scope tight.\n' >"$dir/prompts/cards/unlisted.md"
+  assert_fail_match "orphan card not listed in prompts/cards/README.md fails" \
+    "orphan card not cataloged" \
+    --prompts-dir "$dir/prompts"
+
+  dir="$(run_case_dir cards-invalid-stage-fail)"
+  add_cards_fixture "$dir"
+  sed -i "s/\`0 Discover\`/\`9 Unknown\`/" "$dir/prompts/cards/README.md"
+  assert_fail_match "invalid card stage fails catalog check" \
+    "invalid card stage" \
+    --prompts-dir "$dir/prompts"
+
+  dir="$(run_case_dir cards-em-dash-fail)"
+  add_cards_fixture "$dir"
+  printf '\n- Keep prose crisp—zero filler.\n' >>"$dir/prompts/cards/ground-truth.md"
+  assert_fail_match "em-dash inside card payload fails" \
+    "em-dash not permitted in card payload" \
+    --prompts-dir "$dir/prompts"
+
+  dir="$(run_case_dir cards-word-cap-fail)"
+  add_cards_fixture "$dir"
+  printf 'Word %.0s' {1..100} >"$dir/prompts/cards/ground-truth.md"
+  printf '\n' >>"$dir/prompts/cards/ground-truth.md"
+  assert_fail_match "card exceeding concise word cap fails" \
+    "word concise cap" \
+    --prompts-dir "$dir/prompts"
+}

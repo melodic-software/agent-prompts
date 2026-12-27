@@ -8,6 +8,7 @@ REPO_ROOT="$(cd -- "$SCRIPT_DIR/.." && pwd)"
 readonly REPO_ROOT
 readonly VALIDATOR="$SCRIPT_DIR/check-vocabulary.sh"
 
+# shellcheck source=check-test-lib.sh disable=SC1091  # outside-limit: standalone shellcheck runs without -x and cannot follow SCRIPT_DIR sources: https://www.shellcheck.net/wiki/SC1091
 source "$SCRIPT_DIR/check-test-lib.sh"
 
 make_vocab_fixture() {
@@ -427,7 +428,7 @@ test_graph_and_reachability_rules() {
   dir="$(run_case_dir isolated-in-deg-zero)"
   add_design_slice "$dir" "layout" "Layout" "Spatial rhythm"
   replace_literal_in_file "$dir/prompts/vocabulary/README.md" '| 2 | Typography' '| 3 | Typography'
-  replace_literal_in_file "$dir/prompts/vocabulary/README.md" '`typography`, `color-design`, `usability`' '`typography`, `color-design`, `usability`, `layout`'
+  replace_literal_in_file "$dir/prompts/vocabulary/README.md" "\`typography\`, \`color-design\`, \`usability\`" "\`typography\`, \`color-design\`, \`usability\`, \`layout\`"
   assert_fail_match "slice with in_deg == 0 fails" \
     "isolated vocabulary slice 'layout'.*has in_deg=0" \
     --prompts-dir "$dir/prompts"
@@ -435,7 +436,7 @@ test_graph_and_reachability_rules() {
   dir="$(run_case_dir unreachable-slice)"
   add_design_slice "$dir" "layout" "Layout" "Spatial rhythm"
   replace_literal_in_file "$dir/prompts/vocabulary/README.md" '| 2 | Typography' '| 3 | Typography'
-  replace_literal_in_file "$dir/prompts/vocabulary/design/README.md" '`color-design`, `usability`' '`color-design`, `usability`, `layout`'
+  replace_literal_in_file "$dir/prompts/vocabulary/design/README.md" "\`color-design\`, \`usability\`" "\`color-design\`, \`usability\`, \`layout\`"
   assert_fail_match "slice unreachable from flows/*.md and Presets fails" \
     "unreachable vocabulary slice 'layout'" \
     --prompts-dir "$dir/prompts"
@@ -443,7 +444,7 @@ test_graph_and_reachability_rules() {
   dir="$(run_case_dir reached-only-via-modifier)"
   add_design_slice "$dir" "layout" "Layout" "Spatial rhythm"
   replace_literal_in_file "$dir/prompts/vocabulary/README.md" '| 2 | Typography' '| 3 | Typography'
-  replace_literal_in_file "$dir/prompts/vocabulary/design/README.md" '`color-design`, `usability`' '`color-design`, `usability`, `layout`'
+  replace_literal_in_file "$dir/prompts/vocabulary/design/README.md" "\`color-design\`, \`usability\`" "\`color-design\`, \`usability\`, \`layout\`"
   replace_literal_in_file "$dir/prompts/vocabulary/flows/web-application.md" '(Stages 1, 4):** [usability](../ux/usability.md)' '(Stages 1, 4):** [usability](../ux/usability.md), [layout](../design/layout.md)'
   assert_pass "slice reached via flow modifier with in_deg >= 1 passes" \
     --prompts-dir "$dir/prompts"
@@ -500,7 +501,7 @@ EOF
 
   dir="$(run_case_dir global-slug-collision)"
   printf '# Duplicate Typography\n\n## Core\n\n- Distinct bullet\n' >"$dir/prompts/vocabulary/ux/typography.md"
-  insert_after_literal_in_file "$dir/prompts/vocabulary/ux/README.md" 'usability.md' '| Typography | [typography.md](typography.md) | Web | `usability` | Duplicate slug |'
+  insert_after_literal_in_file "$dir/prompts/vocabulary/ux/README.md" 'usability.md' "| Typography | [typography.md](typography.md) | Web | \`usability\` | Duplicate slug |"
   replace_literal_in_file "$dir/prompts/vocabulary/README.md" '| 1 | Usability' '| 2 | Usability'
   assert_fail_match "global slug collision across two domains fails" \
     "duplicate vocabulary slug 'typography' across domains" \
@@ -535,13 +536,13 @@ test_domain_subindex_tables_and_related() {
     --prompts-dir "$dir/prompts"
 
   dir="$(run_case_dir unknown-related-slug)"
-  replace_literal_in_file "$dir/prompts/vocabulary/design/README.md" '`usability` | Type scales' '`nonexistent-slug` | Type scales'
+  replace_literal_in_file "$dir/prompts/vocabulary/design/README.md" "\`usability\` | Type scales" "\`nonexistent-slug\` | Type scales"
   assert_fail_match "unknown Related slug in domain README.md fails" \
     "unknown Related vocabulary slug 'nonexistent-slug'" \
     --prompts-dir "$dir/prompts"
 
   dir="$(run_case_dir self-referential-related)"
-  replace_literal_in_file "$dir/prompts/vocabulary/design/README.md" '`color-design`, `usability`' '`typography`, `usability`'
+  replace_literal_in_file "$dir/prompts/vocabulary/design/README.md" "\`color-design\`, \`usability\`" "\`typography\`, \`usability\`"
   assert_fail_match "self-referential Related slug in domain README.md fails" \
     "self-referential Related slug 'typography'" \
     --prompts-dir "$dir/prompts"
@@ -550,6 +551,14 @@ test_domain_subindex_tables_and_related() {
   replace_literal_in_file "$dir/prompts/vocabulary/design/README.md" '## Vocabulary Index' ''
   assert_fail_match "domain README with H3 before H2 fails MD001" \
     "heading level skip \(MD001" \
+    --prompts-dir "$dir/prompts"
+
+  dir="$(run_case_dir empty-zero-byte-domain-readme)"
+  mkdir -p "$dir/prompts/vocabulary/empty-domain"
+  : >"$dir/prompts/vocabulary/empty-domain/README.md"
+  insert_after_literal_in_file "$dir/prompts/vocabulary/README.md" 'ux/README.md' '| Empty Domain | Product Experience | [empty-domain/README.md](empty-domain/README.md) | 0 | Placeholder |'
+  assert_fail_match "zero-byte domain README fails missing H1 check" \
+    "missing # H1 title in .*vocabulary/empty-domain/README\.md" \
     --prompts-dir "$dir/prompts"
 }
 
@@ -561,19 +570,19 @@ test_presets_root_and_domain_local() {
     --prompts-dir "$dir/prompts"
 
   dir="$(run_case_dir preset-root-unknown-slug)"
-  replace_literal_in_file "$dir/prompts/vocabulary/README.md" '`color-design`' '`missing-domain`'
+  replace_literal_in_file "$dir/prompts/vocabulary/README.md" "\`color-design\`" "\`missing-domain\`"
   assert_fail_match "unknown slug in root ## Presets fails" \
     "unknown vocabulary preset slug 'missing-domain'" \
     --prompts-dir "$dir/prompts"
 
   dir="$(run_case_dir preset-root-empty-col)"
-  replace_literal_in_file "$dir/prompts/vocabulary/README.md" '`typography`, `color-design`, `usability`' ''
+  replace_literal_in_file "$dir/prompts/vocabulary/README.md" "\`typography\`, \`color-design\`, \`usability\`" ''
   assert_fail_match "empty Vocabularies column in root ## Presets fails" \
     "preset row missing vocabulary slugs" \
     --prompts-dir "$dir/prompts"
 
   dir="$(run_case_dir preset-domain-local-broken-slug)"
-  replace_literal_in_file "$dir/prompts/vocabulary/ux/README.md" '`usability`, `typography`' '`usability`, `ghost-slug`'
+  replace_literal_in_file "$dir/prompts/vocabulary/ux/README.md" "\`usability\`, \`typography\`" "\`usability\`, \`ghost-slug\`"
   assert_fail_match "broken slug in domain-local ## Presets fails" \
     "unknown vocabulary preset slug 'ghost-slug'" \
     --prompts-dir "$dir/prompts"
@@ -720,41 +729,55 @@ test_slice_h2_srp_h3_ban_and_bullet_parens() {
   assert_pass "bullet with backticked parens in lead before trailing gloss passes" \
     --prompts-dir "$dir/prompts"
 
-  local out rc
-  dir="$(run_case_dir scanner-missing-fails-closed)"
-  mkdir -p "$dir/bin/lib"
-  cp "$VALIDATOR" "$dir/bin/check-vocabulary.sh"
-  cp "$SCRIPT_DIR/lib/check-common.sh" "$dir/bin/lib/check-common.sh"
-  cp "$SCRIPT_DIR/lib/scan-vocab-flows-index.awk" "$dir/bin/lib/scan-vocab-flows-index.awk"
-  cp "$SCRIPT_DIR/lib/scan-vocab-flow.awk" "$dir/bin/lib/scan-vocab-flow.awk"
-  cp "$REPO_ROOT/prompts/taxonomy.json" "$dir/prompts/taxonomy.json"
-  rc=0
-  out="$("$dir/bin/check-vocabulary.sh" --prompts-dir "$dir/prompts" 2>&1)" || rc=$?
-  if ((rc != 0)) && grep -qE "missing or unreadable slice scanner helper" <<<"$out"; then
-    passed=$((passed + 1))
-    printf 'PASS: missing scan-vocab-slice.awk fails closed\n'
-  else
-    failed=$((failed + 1))
-    printf 'FAIL: missing scan-vocab-slice.awk fails closed (got exit %s)\n%s\n' "$rc" "$out" >&2
-  fi
+  assert_vocab_helper_fails_closed() {
+    local case_name="$1" target="$2" mode="$3" pattern="$4" label="$5" helper out rc
+    local -a all_helpers=(
+      "check-common.sh"
+      "awk-common.awk"
+      "scan-vocab-root.awk"
+      "scan-vocab-domain.awk"
+      "scan-vocab-slice.awk"
+      "scan-vocab-flows-index.awk"
+      "scan-vocab-flow.awk"
+    )
+    dir="$(run_case_dir "$case_name")"
+    mkdir -p "$dir/bin/lib"
+    cp "$VALIDATOR" "$dir/bin/check-vocabulary.sh"
+    for helper in "${all_helpers[@]}"; do
+      [[ "$mode" == "missing" && "$helper" == "$target" ]] && continue
+      cp "$SCRIPT_DIR/lib/$helper" "$dir/bin/lib/$helper"
+    done
+    if [[ "$mode" == "broken" ]]; then
+      printf '{ invalid ( awk syntax\n' >"$dir/bin/lib/$target"
+    fi
+    cp "$REPO_ROOT/prompts/taxonomy.json" "$dir/prompts/taxonomy.json"
+    rc=0
+    out="$("$dir/bin/check-vocabulary.sh" --prompts-dir "$dir/prompts" 2>&1)" || rc=$?
+    if ((rc != 0)) && grep -qE "$pattern" <<<"$out"; then
+      passed=$((passed + 1))
+      printf 'PASS: %s\n' "$label"
+    else
+      failed=$((failed + 1))
+      printf 'FAIL: %s (got exit %s)\n%s\n' "$label" "$rc" "$out" >&2
+    fi
+  }
 
-  dir="$(run_case_dir scanner-broken-awk-fails-closed)"
-  mkdir -p "$dir/bin/lib"
-  cp "$VALIDATOR" "$dir/bin/check-vocabulary.sh"
-  cp "$SCRIPT_DIR/lib/check-common.sh" "$dir/bin/lib/check-common.sh"
-  cp "$SCRIPT_DIR/lib/scan-vocab-flows-index.awk" "$dir/bin/lib/scan-vocab-flows-index.awk"
-  cp "$SCRIPT_DIR/lib/scan-vocab-flow.awk" "$dir/bin/lib/scan-vocab-flow.awk"
-  cp "$REPO_ROOT/prompts/taxonomy.json" "$dir/prompts/taxonomy.json"
-  printf '{ invalid ( awk syntax\n' >"$dir/bin/lib/scan-vocab-slice.awk"
-  rc=0
-  out="$("$dir/bin/check-vocabulary.sh" --prompts-dir "$dir/prompts" 2>&1)" || rc=$?
-  if ((rc != 0)) && grep -qE "vocabulary slice scanner failed" <<<"$out"; then
-    passed=$((passed + 1))
-    printf 'PASS: broken scan-vocab-slice.awk fails closed\n'
-  else
-    failed=$((failed + 1))
-    printf 'FAIL: broken scan-vocab-slice.awk fails closed (got exit %s)\n%s\n' "$rc" "$out" >&2
-  fi
+  assert_vocab_helper_fails_closed "scanner-missing-fails-closed" "scan-vocab-slice.awk" "missing" \
+    "missing or unreadable slice scanner helper" "missing scan-vocab-slice.awk fails closed"
+  assert_vocab_helper_fails_closed "scanner-broken-awk-fails-closed" "scan-vocab-slice.awk" "broken" \
+    "vocabulary slice scanner failed" "broken scan-vocab-slice.awk fails closed"
+  assert_vocab_helper_fails_closed "domain-scanner-missing-fails-closed" "scan-vocab-domain.awk" "missing" \
+    "missing or unreadable domain scanner helper" "missing scan-vocab-domain.awk fails closed"
+  assert_vocab_helper_fails_closed "domain-scanner-broken-awk-fails-closed" "scan-vocab-domain.awk" "broken" \
+    "vocabulary domain scanner failed" "broken scan-vocab-domain.awk fails closed"
+  assert_vocab_helper_fails_closed "root-scanner-missing-fails-closed" "scan-vocab-root.awk" "missing" \
+    "missing or unreadable root index scanner helper" "missing scan-vocab-root.awk fails closed"
+  assert_vocab_helper_fails_closed "root-scanner-broken-awk-fails-closed" "scan-vocab-root.awk" "broken" \
+    "vocabulary root index scanner failed" "broken scan-vocab-root.awk fails closed"
+  assert_vocab_helper_fails_closed "awk-common-missing-fails-closed" "awk-common.awk" "missing" \
+    "missing or unreadable shared awk helper" "missing awk-common.awk fails closed"
+  assert_vocab_helper_fails_closed "awk-common-broken-awk-fails-closed" "awk-common.awk" "broken" \
+    "vocabulary markdown link scanner failed" "broken awk-common.awk fails closed"
 }
 
 test_slice_gloss_length_and_acronym_gates() {

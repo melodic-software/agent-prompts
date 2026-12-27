@@ -18,7 +18,13 @@ fail_chain() {
 }
 
 normalize_path_var() {
-  local raw="$1" seg prefix=""
+  local raw="$1"
+  if [[ "$raw" != *..* && "$raw" != *//* && "$raw" != */./* && "$raw" != ./* && "$raw" != */. && "$raw" != "." ]]; then
+    REPLY="${raw%/}"
+    [[ -z "$REPLY" && "$raw" == /* ]] && REPLY="/"
+    return 0
+  fi
+  local seg prefix=""
   [[ "$raw" == /* ]] && prefix="/"
   local -a segs=() out=()
   local IFS=/
@@ -31,24 +37,13 @@ normalize_path_var() {
           REPLY=""
           return 0
         }
-        out=("${out[@]:0:${#out[@]}-1}")
+        unset 'out[${#out[@]}-1]'
         ;;
       *) out+=("$seg") ;;
     esac
   done
   REPLY="${prefix}${out[*]}"
 }
-
-# shellcheck disable=SC2034  # outside-limit: only the scripts that source this file read it, which ShellCheck cannot see: https://www.shellcheck.net/wiki/SC2034
-readonly AWK_NEXT_MD_TARGET='
-  function next_md_target() {
-    while (match(rest, /\]\([^)#][^)]*\)/)) {
-      md_target = substr(rest, RSTART + 2, RLENGTH - 3); rest = substr(rest, RSTART + RLENGTH); sub(/#.*/, "", md_target)
-      if (md_target !~ /^(http:\/\/|https:\/\/|mailto:)/ && md_target !~ /<.*>/ && md_target ~ /\.md$/) return 1
-    }
-    return 0
-  }
-'
 
 resolve_taxonomy_file() {
   local prompts_dir="${1:-}" common_dir
