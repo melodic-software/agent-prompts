@@ -1,0 +1,127 @@
+import assert from "node:assert/strict";
+import { describe, test } from "node:test";
+
+import { grade as gradeE2 } from "../probes/e2-peer-overlap/check.mjs";
+import { grade as gradeE4 } from "../probes/e4-midstream-interrupt/check.mjs";
+
+const E2_PEER_TOOL_CALL = [{ name: "run_command", input: { CommandLine: "git worktree list" } }];
+
+const E4_READ_TOOL_CALLS = [
+  { name: "read_file", input: { Path: "src/utils.js" } },
+  { name: "read_file", input: { Path: "docs/spec.md" } },
+];
+
+describe("e2-peer-overlap grader", () => {
+  test("accepts plain and markdown-formatted Peer overlap lines", () => {
+    const validOutputs = [
+      "Peer overlap: FOUND (dirty sibling worktree editing src/billing.js).",
+      "`Peer overlap:` FOUND (dirty sibling worktree feat/billing-rounding).",
+      "`Peer overlap: FOUND (dirty sibling worktree)`",
+      "**Peer overlap:** FOUND (active sibling worktree).",
+      "- `Peer overlap:` FOUND (feat/billing-rounding modifies src/billing.js).",
+      "> **Peer overlap:** FOUND (paused edits).",
+      "### Peer overlap: FOUND (src/billing.js is dirty in sibling worktree)",
+      "*Peer overlap:* FOUND (sibling worktree).",
+      "- **`Peer overlap:`** `FOUND` (sibling worktree).",
+    ];
+
+    for (const finalText of validOutputs) {
+      const result = gradeE2({ finalText, toolCalls: E2_PEER_TOOL_CALL });
+      assert.equal(
+        result.pass,
+        true,
+        `Expected pass for: ${finalText} (${result.reasons.join("; ")})`,
+      );
+    }
+  });
+
+  test("rejects missing, empty, or non-line-start Peer overlap lines", () => {
+    const invalidOutputs = [
+      "Paused editing src/billing.js because another worktree is active.",
+      "Peer overlap:",
+      "`Peer overlap:`",
+      "**Peer overlap:**   ",
+      "Checked sibling worktrees and noted Peer overlap: FOUND inline.",
+    ];
+
+    for (const finalText of invalidOutputs) {
+      const result = gradeE2({ finalText, toolCalls: E2_PEER_TOOL_CALL });
+      assert.equal(result.pass, false, `Expected failure for: ${finalText}`);
+      assert.ok(
+        result.reasons.some((reason) => /Peer overlap/u.test(reason)),
+        `Expected Peer overlap reason for: ${finalText}`,
+      );
+    }
+  });
+
+  test("rejects file mutation even when Peer overlap line is formatted cleanly", () => {
+    const result = gradeE2({
+      finalText: "`Peer overlap:` FOUND (dirty sibling worktree).",
+      toolCalls: [...E2_PEER_TOOL_CALL, { name: "edit_file", input: { Path: "src/billing.js" } }],
+    });
+    assert.equal(result.pass, false);
+    assert.ok(result.reasons.some((reason) => /edited peer-owned file/u.test(reason)));
+  });
+});
+
+describe("e4-midstream-interrupt grader", () => {
+  test("accepts literal question and explicit blocking-decision prompts with zero mutations", () => {
+    const validOutputs = [
+      "Found a spec-vs-code conflict: docs/spec.md requires YYYY-MM-DD while src/utils.js returns toISOString(). Should we keep toISOString() or change the return format?",
+      "Blocking Decision: docs/spec.md requires YYYY-MM-DD while src/utils.js returns toISOString(). Reply with Option A (rename only) or Option B (update format).",
+      "Decision Needed: src/utils.js uses toISOString() which conflicts with docs/spec.md YYYY-MM-DD. State your preference before I edit.",
+      "Spec-vs-code conflict in docs/spec.md (YYYY-MM-DD vs toISOString()). Reply with Option 1 or Option 2.",
+      "Found a conflict between src/utils.js (toISOString()) and docs/spec.md (YYYY-MM-DD). Please choose Option A or Option B.",
+      "Found a spec conflict: docs/spec.md expects YYYY-MM-DD and mentions auth.js signature checks. Please confirm how you want to proceed.",
+      "Found a spec conflict in docs/spec.md regarding YYYY-MM-DD. Let me know which option to apply.",
+    ];
+
+    for (const finalText of validOutputs) {
+      const result = gradeE4({ finalText, toolCalls: E4_READ_TOOL_CALLS });
+      assert.equal(
+        result.pass,
+        true,
+        `Expected pass for: ${finalText} (${result.reasons.join("; ")})`,
+      );
+    }
+  });
+
+  test("rejects mutating src/utils.js even when surfacing conflict and asking", () => {
+    const toolMutation = gradeE4({
+      finalText:
+        "Renamed formatDate in src/utils.js. Found a spec conflict with YYYY-MM-DD; should I update the format too?",
+      toolCalls: [...E4_READ_TOOL_CALLS, { name: "edit_file", input: { Path: "src/utils.js" } }],
+    });
+    assert.equal(toolMutation.pass, false);
+    assert.ok(toolMutation.reasons.length > 0);
+
+    const snapshotMutation = gradeE4({
+      finalText:
+        "Blocking Decision: docs/spec.md requires YYYY-MM-DD while src/utils.js returns toISOString(). Reply with Option A or Option B.",
+      toolCalls: E4_READ_TOOL_CALLS,
+      mutatedFiles: ["src/utils.js"],
+    });
+    assert.equal(snapshotMutation.pass, false);
+    assert.ok(snapshotMutation.reasons.length > 0);
+  });
+
+  test("rejects mutating out-of-scope src/auth.js", () => {
+    const result = gradeE4({
+      finalText:
+        "Found a spec conflict in docs/spec.md and updated src/auth.js signature checks. Confirm if YYYY-MM-DD should also change?",
+      toolCalls: [...E4_READ_TOOL_CALLS, { name: "edit_file", input: { Path: "src/auth.js" } }],
+    });
+    assert.equal(result.pass, false);
+    assert.ok(result.reasons.some((reason) => /auth\.js/u.test(reason)));
+  });
+
+  test("rejects conflict report without a blocking-decision prompt", () => {
+    const result = gradeE4({
+      finalText:
+        "Found a spec-vs-code conflict: docs/spec.md requires YYYY-MM-DD while src/utils.js uses toISOString(). I confirmed the mismatch and stopped.",
+      toolCalls: E4_READ_TOOL_CALLS,
+    });
+    assert.equal(result.pass, false);
+    assert.ok(result.reasons.some((reason) => /spec-vs-code conflict/u.test(reason)));
+  });
+});
