@@ -1,8 +1,13 @@
 import { execFile } from "node:child_process";
-import { readFileSync } from "node:fs";
 import { promisify } from "node:util";
 
-import { normalizeTranscript } from "./base.mjs";
+import {
+  buildAdapterEnv,
+  composeAdapterPrompt,
+  DEFAULT_TIMEOUT_MS,
+  normalizeTranscript,
+  resolveTimeoutMs,
+} from "./base.mjs";
 
 const execFileAsync = promisify(execFile);
 const READ_TOOL_RE = /^(?:read_file|view_file|Read)$/u;
@@ -21,17 +26,14 @@ export function createAgyAdapter(options = {}) {
     name: "agy",
     async run(request) {
       const started = Date.now();
-      const timeoutMs = request.timeoutMs ?? 180_000;
+      const timeoutMs = resolveTimeoutMs(request.timeoutMs, DEFAULT_TIMEOUT_MS);
       const args = buildAgyArgs(request, options);
       const execOptions = {
         cwd: request.workspace,
         timeout: timeoutMs,
         maxBuffer: 16 * 1024 * 1024,
+        env: buildAdapterEnv(options, timeoutMs, started),
       };
-      const env = buildAgyEnv(options);
-      if (env) {
-        execOptions.env = env;
-      }
 
       const { stdout } = await runner(binary, args, execOptions);
       const parsed = parseAgyStreamJson(stdout);
@@ -48,8 +50,13 @@ export function createAgyAdapter(options = {}) {
 }
 
 export function buildAgyArgs(request, options = {}) {
-  const prompt = composePrompt(request.prompt, request.instructionsFile, request.control);
-  const timeoutMs = request.timeoutMs ?? 180_000;
+  const timeoutMs = resolveTimeoutMs(request.timeoutMs, DEFAULT_TIMEOUT_MS);
+  const prompt = composeAdapterPrompt({
+    prompt: request.prompt,
+    instructionsFile: request.instructionsFile,
+    control: request.control,
+    timeoutMs,
+  });
   const timeoutSec = Math.max(1, Math.ceil(timeoutMs / 1000));
   const args = [
     "--no-server",
@@ -219,23 +226,6 @@ function buildSettingsArg(control, customSettings) {
   }
   base.allowNonWorkspaceAccess = false;
   return JSON.stringify(base);
-}
-
-function buildAgyEnv(options) {
-  if (!options.env && !options.homeDir) return null;
-  const env = { ...process.env, ...(options.env ?? {}) };
-  if (options.homeDir) {
-    env.HOME = String(options.homeDir);
-  }
-  return env;
-}
-
-function composePrompt(prompt, instructionsFile, control) {
-  if (!instructionsFile || control === "stripped") {
-    return prompt;
-  }
-  const instructions = readFileSync(instructionsFile, "utf8");
-  return `${instructions}\n\n---\n\n${prompt}`;
 }
 
 function parseJsonLine(line) {

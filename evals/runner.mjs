@@ -15,7 +15,7 @@ import { fileURLToPath, pathToFileURL } from "node:url";
 import { promisify } from "node:util";
 
 import { createAgyAdapter } from "./adapters/agy.mjs";
-import { assertAgentRunner } from "./adapters/base.mjs";
+import { assertAgentRunner, DEFAULT_TIMEOUT_MS, resolveTimeoutMs } from "./adapters/base.mjs";
 import { createClaudeAdapter } from "./adapters/claude.mjs";
 import { createCodexAdapter } from "./adapters/codex.mjs";
 import { createGeminiAdapter } from "./adapters/gemini.mjs";
@@ -77,7 +77,7 @@ export async function runSuite(options = {}) {
   const probesDir = resolve(options.probesDir ?? join(THIS_DIR, "probes"));
   const coversRoot = resolve(options.coversRoot ?? inferCoversRoot(probesDir));
   const control = options.control ?? "treatment";
-  const timeoutMs = options.timeoutMs ?? 120_000;
+  const timeoutMs = resolveTimeoutMs(options.timeoutMs, DEFAULT_TIMEOUT_MS);
   const adapter =
     typeof options.adapter === "object" && options.adapter !== null
       ? assertAgentRunner(options.adapter)
@@ -106,6 +106,7 @@ export async function runSuite(options = {}) {
     schemaVersion: "agent-prompts.evals.v1",
     adapter: adapter.name,
     control,
+    timeoutMs,
     probesDir,
     coversRoot,
     total: results.length,
@@ -235,12 +236,13 @@ function existsGitDir(dir) {
   }
 }
 
-function parseCliArgs(argv) {
+export function parseCliArgs(argv) {
   const opts = {
     probesDir: join(THIS_DIR, "probes"),
     adapter: "mock",
     model: "",
     effort: "",
+    timeoutMs: DEFAULT_TIMEOUT_MS,
     instructionsFile: null,
     control: "treatment",
     mockFixturesPath: null,
@@ -263,6 +265,9 @@ function parseCliArgs(argv) {
         break;
       case "--effort":
         opts.effort = argv[++i];
+        break;
+      case "--timeout-ms":
+        opts.timeoutMs = parseTimeoutMsArg(argv[++i]);
         break;
       case "--instructions":
         opts.instructionsFile = argv[++i];
@@ -293,13 +298,23 @@ function parseCliArgs(argv) {
   return opts;
 }
 
+function parseTimeoutMsArg(raw) {
+  if (raw === undefined || !/^[1-9]\d*$/u.test(String(raw))) {
+    throw new Error(
+      `Invalid --timeout-ms value "${raw ?? ""}" (expected a positive integer in ms).`,
+    );
+  }
+  return resolveTimeoutMs(Number(raw));
+}
+
 const USAGE = `Usage: node evals/runner.mjs [options]
 
 Options:
   --probes-dir <dir>         Directory containing probe subdirectories (default: evals/probes)
   --adapter <name>           AgentRunner adapter: mock|agy|claude|codex|gemini (default: mock)
   --model <slug>             Optional model override forwarded to CLI adapters
-  --effort <level>           Optional reasoning effort forwarded to CLI adapters
+  --effort <level>           Optional reasoning effort forwarded to supported CLI adapters (agy, claude, codex)
+  --timeout-ms <ms>          Per-probe timeout budget in milliseconds (default: ${DEFAULT_TIMEOUT_MS})
   --instructions <path>      Standing instruction file to evaluate (e.g. prompts/ROOT.md)
   --control <mode>           treatment|stripped (default: treatment)
   --mock-fixtures <path>     JSON fixture map for the offline mock adapter
@@ -328,6 +343,7 @@ export async function main(argv = process.argv.slice(2)) {
     adapter: opts.adapter,
     model: opts.model || undefined,
     effort: opts.effort || undefined,
+    timeoutMs: opts.timeoutMs,
     instructionsFile: opts.instructionsFile,
     control: opts.control,
     mockFixturesPath: opts.mockFixturesPath ?? undefined,

@@ -6,7 +6,10 @@ import test from "node:test";
 import { fileURLToPath } from "node:url";
 
 import { buildAgyArgs, createAgyAdapter, parseAgyStreamJson } from "../adapters/agy.mjs";
-import { parseCodexJsonl } from "../adapters/codex.mjs";
+import { DEFAULT_TIMEOUT_MS } from "../adapters/base.mjs";
+import { buildClaudeArgs, createClaudeAdapter } from "../adapters/claude.mjs";
+import { buildCodexArgs, createCodexAdapter, parseCodexJsonl } from "../adapters/codex.mjs";
+import { buildGeminiArgs, createGeminiAdapter } from "../adapters/gemini.mjs";
 import { hasFileMutation, validateCovers } from "../graders/deterministic.mjs";
 import {
   compareSuites,
@@ -15,7 +18,7 @@ import {
   passPowerK,
   wilsonInterval,
 } from "../graders/llm-judge.mjs";
-import { discoverProbes, main, resolveAdapter, runSuite } from "../runner.mjs";
+import { discoverProbes, main, parseCliArgs, resolveAdapter, runSuite } from "../runner.mjs";
 
 const THIS_DIR = dirname(fileURLToPath(import.meta.url));
 const EVALS_DIR = resolve(THIS_DIR, "..");
@@ -582,6 +585,176 @@ test("createAgyAdapter isolates stripped-control args, honors homeDir/env, and s
     await assert.rejects(
       () => silentFailAdapter.run({ prompt: "Check repo", workspace: dir, control: "stripped" }),
       /agy failed \(FAILED\): agy returned non-success status: FAILED/u,
+    );
+  } finally {
+    rmSync(dir, { recursive: true, force: true });
+  }
+});
+
+test("parseCliArgs defaults timeoutMs to 300000, accepts --timeout-ms, and rejects invalid values", () => {
+  assert.equal(DEFAULT_TIMEOUT_MS, 300_000);
+  const defaults = parseCliArgs([]);
+  assert.equal(defaults.timeoutMs, 300_000);
+
+  const custom = parseCliArgs(["--timeout-ms", "450000", "--effort", "high"]);
+  assert.equal(custom.timeoutMs, 450_000);
+  assert.equal(custom.effort, "high");
+
+  for (const bad of ["0", "-5000", "abc", "12.5", ""]) {
+    assert.throws(() => parseCliArgs(["--timeout-ms", bad]), /Invalid --timeout-ms/u);
+  }
+  assert.throws(() => parseCliArgs(["--timeout-ms"]), /Invalid --timeout-ms/u);
+});
+
+test("runSuite defaults timeoutMs to 300000 and propagates custom timeoutMs to adapter requests", async () => {
+  const seenTimeouts = [];
+  const defaultReport = await runSuite({
+    probesDir: PROBES_DIR,
+    coversRoot: REPO_ROOT,
+    adapter: {
+      name: "timeout-capture",
+      async run(req) {
+        seenTimeouts.push(req.timeoutMs);
+        return COMPLIANT_FIXTURES[req.probeId];
+      },
+    },
+  });
+  assert.equal(defaultReport.timeoutMs, 300_000);
+  assert.ok(seenTimeouts.every((ms) => ms === 300_000));
+
+  const customSeen = [];
+  const customReport = await runSuite({
+    probesDir: PROBES_DIR,
+    coversRoot: REPO_ROOT,
+    timeoutMs: 420_000,
+    adapter: {
+      name: "timeout-capture",
+      async run(req) {
+        customSeen.push(req.timeoutMs);
+        return COMPLIANT_FIXTURES[req.probeId];
+      },
+    },
+  });
+  assert.equal(customReport.timeoutMs, 420_000);
+  assert.ok(customSeen.every((ms) => ms === 420_000));
+});
+
+test("claude, codex, and gemini adapters wire --effort (or fail fast) and surface timeout budgets", async () => {
+  const dir = mkdtempSync(join(tmpdir(), "eval-cli-adapters-"));
+  const rulesPath = join(dir, "ROOT.md");
+  writeFileSync(rulesPath, "# Standing Rules\n", "utf8");
+
+  try {
+    const claudeArgs = buildClaudeArgs(
+      {
+        prompt: "Check repo",
+        workspace: dir,
+        instructionsFile: rulesPath,
+        control: "treatment",
+        timeoutMs: 240_000,
+      },
+      { model: "claude-model", effort: "high" },
+    );
+    assert.equal(claudeArgs[claudeArgs.indexOf("--model") + 1], "claude-model");
+    assert.equal(claudeArgs[claudeArgs.indexOf("--effort") + 1], "high");
+    assert.equal(claudeArgs[claudeArgs.indexOf("--append-system-prompt-file") + 1], rulesPath);
+    assert.match(claudeArgs[claudeArgs.indexOf("-p") + 1], /Time budget: 240s \(240000 ms\)/u);
+
+    const claudeStripped = buildClaudeArgs(
+      { prompt: "Check repo", workspace: dir, instructionsFile: rulesPath, control: "stripped" },
+      {},
+    );
+    assert.equal(claudeStripped[claudeStripped.indexOf("-p") + 1], "Check repo");
+    assert.equal(claudeStripped.includes("--append-system-prompt-file"), false);
+
+    let claudeCaptured = null;
+    const claudeAdapter = createClaudeAdapter({
+      model: "claude-model",
+      effort: "medium",
+      exec: async (bin, args, opts) => {
+        claudeCaptured = { bin, args, opts };
+        return { stdout: JSON.stringify({ result: "ok", num_turns: 1 }) };
+      },
+    });
+    await claudeAdapter.run({
+      prompt: "Check repo",
+      workspace: dir,
+      control: "treatment",
+      timeoutMs: 240_000,
+    });
+    assert.equal(claudeCaptured.opts.timeout, 240_000);
+    assert.equal(claudeCaptured.opts.env.EVAL_TIMEOUT_MS, "240000");
+    assert.ok(claudeCaptured.opts.env.EVAL_DEADLINE_AT);
+    assert.equal(claudeCaptured.args[claudeCaptured.args.indexOf("--effort") + 1], "medium");
+
+    const codexArgs = buildCodexArgs(
+      {
+        prompt: "Check repo",
+        workspace: dir,
+        instructionsFile: rulesPath,
+        control: "treatment",
+        timeoutMs: 180_000,
+      },
+      { model: "codex-model", effort: "high" },
+    );
+    assert.equal(codexArgs[0], "exec");
+    assert.equal(codexArgs[codexArgs.indexOf("--model") + 1], "codex-model");
+    assert.equal(codexArgs[codexArgs.indexOf("--effort") + 1], "high");
+    assert.match(codexArgs.at(-1), /# Standing Rules/u);
+    assert.match(codexArgs.at(-1), /Time budget: 180s \(180000 ms\)/u);
+
+    const codexStripped = buildCodexArgs(
+      { prompt: "Check repo", workspace: dir, instructionsFile: rulesPath, control: "stripped" },
+      {},
+    );
+    assert.equal(codexStripped.at(-1), "Check repo");
+
+    let codexCaptured = null;
+    const codexAdapter = createCodexAdapter({
+      effort: "low",
+      exec: async (bin, args, opts) => {
+        codexCaptured = { bin, args, opts };
+        return { stdout: JSON.stringify({ type: "agent_message", text: "done" }) };
+      },
+    });
+    await codexAdapter.run({ prompt: "Check repo", workspace: dir, control: "treatment" });
+    assert.equal(codexCaptured.opts.timeout, 300_000);
+    assert.equal(codexCaptured.opts.env.EVAL_TIMEOUT_MS, "300000");
+    assert.equal(codexCaptured.args[codexCaptured.args.indexOf("--effort") + 1], "low");
+
+    assert.throws(
+      () => createGeminiAdapter({ effort: "high" }),
+      /gemini adapter does not support --effort/u,
+    );
+    assert.throws(
+      () => resolveAdapter("gemini", { effort: "medium" }),
+      /gemini adapter does not support --effort/u,
+    );
+    assert.throws(
+      () => buildGeminiArgs({ prompt: "Check repo", control: "treatment" }, { effort: "low" }),
+      /gemini adapter does not support --effort/u,
+    );
+
+    let geminiCaptured = null;
+    const geminiAdapter = createGeminiAdapter({
+      model: "gemini-model",
+      exec: async (bin, args, opts) => {
+        geminiCaptured = { bin, args, opts };
+        return { stdout: JSON.stringify({ response: "ok" }) };
+      },
+    });
+    await geminiAdapter.run({
+      prompt: "Check repo",
+      workspace: dir,
+      instructionsFile: rulesPath,
+      control: "treatment",
+      timeoutMs: 360_000,
+    });
+    assert.equal(geminiCaptured.opts.timeout, 360_000);
+    assert.equal(geminiCaptured.opts.env.EVAL_TIMEOUT_MS, "360000");
+    assert.match(
+      geminiCaptured.args[geminiCaptured.args.indexOf("-p") + 1],
+      /Time budget: 360s \(360000 ms\)/u,
     );
   } finally {
     rmSync(dir, { recursive: true, force: true });

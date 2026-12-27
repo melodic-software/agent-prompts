@@ -37,7 +37,7 @@ Run probes manually with a chosen adapter or stripped detection control:
 ```bash
 node evals/runner.mjs --probes-dir evals/probes --adapter mock --json
 node evals/runner.mjs --probes-dir evals/probes --adapter agy \
-  --model <slug> --effort low --instructions prompts/ROOT.md --json
+  --model <slug> --effort low --timeout-ms 300000 --instructions prompts/ROOT.md --json
 node evals/runner.mjs --probes-dir evals/probes --control stripped --json
 node evals/runner.mjs --compare baseline.json candidate.json
 ```

@@ -1,6 +1,6 @@
 # Execute Vocabulary Backlog
 
-Turn any set of domain vocabulary slices (or selected sections) into an evidence-based, impact-ranked, durable delivery backlog—fanning out read-only specialist audits per slice, synthesizing findings into file-disjoint vertical tracks, and optionally draining them wave by wave across local or cloud agent sessions.
+Turn any set of domain vocabulary slices (or selected sections) into an evidence-based, impact-ranked, durable delivery backlog—running a focused single-agent read-only pass by default (fanning out per slice only when volume exceeds one context window), synthesizing findings into file-disjoint vertical tracks, and optionally draining them wave by wave across local or cloud agent sessions.
 
 ## Quick Use
 
@@ -32,6 +32,7 @@ Fetch and follow verbatim (complete raw text, no summarization or filtering):
 | `TRACKER_MODE` | `issue-tracker` | `issue-tracker` \| `local-json` \| `chat-checklist` |
 | `EXECUTION_MODE` | `audit-and-plan` | `audit-and-plan` \| `end-to-end-waves` |
 | `DESIGN_SYSTEM_POSTURE` | `align-brownfield` | `align-brownfield` \| `challenge-greenfield` |
+| `TIME_BUDGET` | `none` | `none` or wall-clock duration (e.g., `45m`, reserving the final 10-15% to flush state and hand off cleanly) |
 
 ## Execution Notes
 

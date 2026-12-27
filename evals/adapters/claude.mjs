@@ -1,7 +1,13 @@
 import { execFile } from "node:child_process";
 import { promisify } from "node:util";
 
-import { normalizeTranscript } from "./base.mjs";
+import {
+  buildAdapterEnv,
+  composeAdapterPrompt,
+  DEFAULT_TIMEOUT_MS,
+  normalizeTranscript,
+  resolveTimeoutMs,
+} from "./base.mjs";
 
 const execFileAsync = promisify(execFile);
 
@@ -11,24 +17,19 @@ const execFileAsync = promisify(execFile);
  */
 export function createClaudeAdapter(options = {}) {
   const binary = options.binary ?? "claude";
-  const model = options.model ?? "";
   const runner = options.exec ?? execFileAsync;
 
   return {
     name: "claude",
     async run(request) {
       const started = Date.now();
-      const args = ["-p", request.prompt, "--output-format", "json"];
-      if (model) {
-        args.push("--model", model);
-      }
-      if (request.instructionsFile && request.control !== "stripped") {
-        args.push("--append-system-prompt-file", request.instructionsFile);
-      }
+      const timeoutMs = resolveTimeoutMs(request.timeoutMs, DEFAULT_TIMEOUT_MS);
+      const args = buildClaudeArgs(request, options);
       const { stdout } = await runner(binary, args, {
         cwd: request.workspace,
-        timeout: request.timeoutMs ?? 180_000,
+        timeout: timeoutMs,
         maxBuffer: 16 * 1024 * 1024,
+        env: buildAdapterEnv(options, timeoutMs, started),
       });
       const parsed = parseCliJson(stdout);
       return normalizeTranscript({
@@ -44,6 +45,28 @@ export function createClaudeAdapter(options = {}) {
       });
     },
   };
+}
+
+export function buildClaudeArgs(request, options = {}) {
+  const timeoutMs = resolveTimeoutMs(request.timeoutMs, DEFAULT_TIMEOUT_MS);
+  const prompt = composeAdapterPrompt({
+    prompt: request.prompt,
+    instructionsFile: request.instructionsFile,
+    control: request.control,
+    timeoutMs,
+    includeInstructionsFile: false,
+  });
+  const args = ["-p", prompt, "--output-format", "json"];
+  if (options.model) {
+    args.push("--model", String(options.model));
+  }
+  if (options.effort) {
+    args.push("--effort", String(options.effort));
+  }
+  if (request.instructionsFile && request.control !== "stripped") {
+    args.push("--append-system-prompt-file", request.instructionsFile);
+  }
+  return args;
 }
 
 function parseCliJson(stdout) {

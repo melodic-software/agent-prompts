@@ -1,3 +1,59 @@
+import { readFileSync } from "node:fs";
+
+export const DEFAULT_TIMEOUT_MS = 300_000;
+
+export function resolveTimeoutMs(raw, fallback = DEFAULT_TIMEOUT_MS) {
+  if (raw === undefined || raw === null || raw === "") {
+    return fallback;
+  }
+  const value = Number(raw);
+  if (!Number.isInteger(value) || value <= 0) {
+    throw new RangeError(
+      `Invalid timeoutMs "${raw}" (expected a positive integer in milliseconds).`,
+    );
+  }
+  return value;
+}
+
+export function formatTimeoutBudgetNotice(timeoutMs) {
+  const safeTimeoutMs = resolveTimeoutMs(timeoutMs);
+  const timeoutSec = Math.max(1, Math.ceil(safeTimeoutMs / 1000));
+  return `Time budget: ${timeoutSec}s (${safeTimeoutMs} ms). Pace tool calls and finish with a complete final response before the limit.`;
+}
+
+export function composeAdapterPrompt({
+  prompt,
+  instructionsFile,
+  control,
+  timeoutMs = DEFAULT_TIMEOUT_MS,
+  includeInstructionsFile = true,
+}) {
+  const basePrompt = String(prompt ?? "");
+  if (control === "stripped") {
+    return basePrompt;
+  }
+  const budgetNotice = formatTimeoutBudgetNotice(timeoutMs);
+  if (includeInstructionsFile && instructionsFile) {
+    const instructions = readFileSync(instructionsFile, "utf8");
+    return `${instructions}\n\n---\n\n${basePrompt}\n\n${budgetNotice}`;
+  }
+  return `${basePrompt}\n\n${budgetNotice}`;
+}
+
+export function buildAdapterEnv(options = {}, timeoutMs = DEFAULT_TIMEOUT_MS, now = Date.now()) {
+  const safeTimeoutMs = resolveTimeoutMs(timeoutMs);
+  const env = {
+    ...process.env,
+    ...(options.env ?? {}),
+    EVAL_TIMEOUT_MS: String(safeTimeoutMs),
+    EVAL_DEADLINE_AT: new Date(now + safeTimeoutMs).toISOString(),
+  };
+  if (options.homeDir) {
+    env.HOME = String(options.homeDir);
+  }
+  return env;
+}
+
 /** Normalize a harness transcript into the canonical AgentRunner shape. */
 export function normalizeTranscript(raw = {}) {
   return {

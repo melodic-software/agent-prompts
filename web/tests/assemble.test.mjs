@@ -198,12 +198,18 @@ describe("prompt assembly", () => {
     assert.match(standalone.text, /\n## Task\n\nWrite short sentences\./);
   });
 
-  test("exposes verbatim.md as primary source file on verbatim-only tasks", () => {
-    const item = findPrompt("rethink-project");
-    const files = buildSourceFilesMap(manifest, item);
-    assert.equal(item.primaryFile, "verbatim.md");
-    assert.ok(files["verbatim.md"]);
-    assert.equal(files["prompt.md"], undefined);
+  test("exposes verbatim.md as primary source file on verbatim-only tasks and both files when prompt.md exists", () => {
+    const verbatimOnly = findPrompt("apply-simplified-technical-english");
+    const verbatimFiles = buildSourceFilesMap(manifest, verbatimOnly);
+    assert.equal(verbatimOnly.primaryFile, "verbatim.md");
+    assert.ok(verbatimFiles["verbatim.md"]);
+    assert.equal(verbatimFiles["prompt.md"], undefined);
+
+    const rethink = findPrompt("rethink-project");
+    const rethinkFiles = buildSourceFilesMap(manifest, rethink);
+    assert.equal(rethink.primaryFile, "prompt.md");
+    assert.ok(rethinkFiles["prompt.md"]);
+    assert.ok(rethinkFiles["verbatim.md"]);
   });
 
   test("preserves general-session brief and effective settings in task-only mode", () => {
