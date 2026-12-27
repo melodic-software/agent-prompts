@@ -12,7 +12,7 @@ source "$SCRIPT_DIR/check-test-lib.sh"
 
 make_vocab_fixture() {
   local dir="$1"
-  mkdir -p "$dir/prompts/vocabulary/design" "$dir/prompts/vocabulary/ux" "$dir/prompts/references"
+  mkdir -p "$dir/prompts/vocabulary/design" "$dir/prompts/vocabulary/ux" "$dir/prompts/vocabulary/flows" "$dir/prompts/references"
 
   cat >"$dir/prompts/references/guide.md" <<'EOF'
 # Guide
@@ -32,9 +32,7 @@ EOF
 
 ## Guided Flows
 
-| Archetype | Flow | Stages | Best For |
-| :--- | :--- | :--- | :--- |
-| Web Application | [flows.md#web-application](flows.md#web-application) | 6 | Interactive web products |
+End-to-end 6-stage lifecycle maps: open [flows/README.md](flows/README.md) to pick a project archetype.
 
 ## Presets
 
@@ -43,27 +41,33 @@ EOF
 | UI Craft | `typography`, `color-design`, `usability` | Building visual interfaces |
 EOF
 
-  cat >"$dir/prompts/vocabulary/flows.md" <<'EOF'
-# Guided Lifecycle Flows
+  cat >"$dir/prompts/vocabulary/flows/README.md" <<'EOF'
+# Guided Flows
 
-## Contents
+End-to-end lifecycle sequences.
 
-- [Web Application](#web-application)
+## Flow Index
 
-## Web Application
+| Archetype | File | Stages | Best For |
+| :--- | :--- | :--- | :--- |
+| Web Application | [web-application.md](web-application.md) | 6 | Interactive web products |
+EOF
+
+  cat >"$dir/prompts/vocabulary/flows/web-application.md" <<'EOF'
+# Web Application
 
 End-to-end lifecycle from discovery through operations.
 
-- **Modifier `Inclusive Pass` (Stages 1, 4):** [usability](ux/usability.md)
+- **Modifier `Inclusive Pass` (Stages 1, 4):** [usability](../ux/usability.md)
 
 | Stage | Goal | Specialist Roles | Vocabularies | Exit Gate |
 | :--- | :--- | :--- | :--- | :--- |
-| 0. Frame | Define scope | Product Lead | [usability](ux/usability.md) | Problem brief approved |
-| 1. Pre-Vis | Cheap alignment | UX Designer | [typography](design/typography.md), [color-design](design/color-design.md) | Prototype approved |
-| 2. Architect | Lock contracts | Staff Engineer | [usability](ux/usability.md) | Interfaces approved |
-| 3. Build | Deliver slice | Frontend Engineer | [typography](design/typography.md), [color-design](design/color-design.md) | Vertical slice green |
-| 4. Verify | Validate craft | QA Engineer | [usability](ux/usability.md), [typography](design/typography.md) | Zero critical defects |
-| 5. Operate | Sustain service | SRE | [color-design](design/color-design.md) | Telemetry nominal |
+| 0. Frame | Define scope | Product Lead | [usability](../ux/usability.md) | Problem brief approved |
+| 1. Pre-Vis | Cheap alignment | UX Designer | [typography](../design/typography.md), [color-design](../design/color-design.md) | Prototype approved |
+| 2. Architect | Lock contracts | Staff Engineer | [usability](../ux/usability.md) | Interfaces approved |
+| 3. Build | Deliver slice | Frontend Engineer | [typography](../design/typography.md), [color-design](../design/color-design.md) | Vertical slice green |
+| 4. Verify | Validate craft | QA Engineer | [usability](../ux/usability.md), [typography](../design/typography.md) | Zero critical defects |
+| 5. Operate | Sustain service | SRE | [color-design](../design/color-design.md) | Telemetry nominal |
 EOF
 
   cat >"$dir/prompts/vocabulary/design/README.md" <<'EOF'
@@ -147,7 +151,7 @@ test_real_repository() {
 test_clean_three_hop_baseline() {
   local dir
   dir="$(run_case_dir clean-baseline)"
-  assert_pass "clean 3-hop baseline with 5-col Domains, 10-tag Scope, flows.md, and Presets passes" \
+  assert_pass "clean 3-hop baseline with 5-col Domains, 10-tag Scope, flows/, and Presets passes" \
     --prompts-dir "$dir/prompts"
 }
 
@@ -272,10 +276,11 @@ test_conjunction_and_scope_rules() {
     --prompts-dir "$dir/prompts"
 
   dir="$(run_case_dir conjunction-flow-heading)"
-  replace_literal_in_file "$dir/prompts/vocabulary/flows.md" '## Web Application' '## Web and Mobile App'
-  replace_literal_in_file "$dir/prompts/vocabulary/README.md" '| Web Application | [flows.md#web-application](flows.md#web-application) |' '| Web and Mobile App | [flows.md#web-and-mobile-app](flows.md#web-and-mobile-app) |'
-  assert_fail_match "conjunction 'and' in flows.md archetype heading fails" \
-    "forbidden conjunction .* guided flow heading 'Web and Mobile App'" \
+  mv "$dir/prompts/vocabulary/flows/web-application.md" "$dir/prompts/vocabulary/flows/web-app.md"
+  replace_literal_in_file "$dir/prompts/vocabulary/flows/web-app.md" '# Web Application' '# Web and App'
+  replace_literal_in_file "$dir/prompts/vocabulary/flows/README.md" '| Web Application | [web-application.md](web-application.md) |' '| Web and App | [web-app.md](web-app.md) |'
+  assert_fail_match "conjunction 'and' in guided flow heading fails" \
+    "forbidden conjunction .* guided flow (archetype|H1 title) 'Web and App'" \
     --prompts-dir "$dir/prompts"
 
   dir="$(run_case_dir unknown-scope-tag)"
@@ -298,54 +303,77 @@ test_conjunction_and_scope_rules() {
 }
 
 test_guided_flows_rules() {
-  local dir
-  dir="$(run_case_dir missing-flows-file)"
-  rm -f "$dir/prompts/vocabulary/flows.md"
-  assert_fail_match "missing prompts/vocabulary/flows.md fails" \
-    "missing guided flows file" \
+  local dir i
+  dir="$(run_case_dir missing-flows-dir)"
+  rm -rf "$dir/prompts/vocabulary/flows"
+  assert_fail_match "missing prompts/vocabulary/flows/ directory fails" \
+    "missing guided flows directory" \
     --prompts-dir "$dir/prompts"
 
-  dir="$(run_case_dir flows-root-extra-anchor)"
-  insert_after_literal_in_file "$dir/prompts/vocabulary/README.md" 'flows.md#web-application' '| Video Game | [flows.md#video-game](flows.md#video-game) | 6 | Game lifecycle |'
-  assert_fail_match "root ## Guided Flows anchor missing from flows.md fails" \
-    "has no matching ## <Archetype> heading" \
+  dir="$(run_case_dir missing-flows-readme)"
+  rm -f "$dir/prompts/vocabulary/flows/README.md"
+  assert_fail_match "missing prompts/vocabulary/flows/README.md fails" \
+    "missing guided flows index" \
     --prompts-dir "$dir/prompts"
 
-  dir="$(run_case_dir flows-unlisted-archetype)"
-  cat >>"$dir/prompts/vocabulary/flows.md" <<'EOF'
+  dir="$(run_case_dir stray-root-flows-md)"
+  printf '# Legacy Flows\n' >"$dir/prompts/vocabulary/flows.md"
+  assert_fail_match "stray prompts/vocabulary/flows.md at root fails" \
+    "stray markdown file in vocabulary/ root" \
+    --prompts-dir "$dir/prompts"
 
-## Design System
+  dir="$(run_case_dir root-stale-flows-md-link)"
+  replace_literal_in_file "$dir/prompts/vocabulary/README.md" '[flows/README.md](flows/README.md)' '[flows.md](flows.md)'
+  assert_fail_match "stale flows.md link in root ## Guided Flows fails" \
+    "invalid guided flows link 'flows.md'" \
+    --prompts-dir "$dir/prompts"
+
+  dir="$(run_case_dir reserved-flows-domain)"
+  insert_after_literal_in_file "$dir/prompts/vocabulary/README.md" 'ux/README.md' '| Flows | Product Experience | [flows/README.md](flows/README.md) | 1 | Reserved dir |'
+  assert_fail_match "declaring reserved flows/ as a domain in ## Domains fails" \
+    "reserved directory 'flows' cannot be declared as a vocabulary domain" \
+    --prompts-dir "$dir/prompts"
+
+  dir="$(run_case_dir flows-index-missing-file)"
+  insert_after_literal_in_file "$dir/prompts/vocabulary/flows/README.md" 'web-application.md' '| Video Game | [video-game.md](video-game.md) | 6 | Game lifecycle |'
+  assert_fail_match "flows/README.md entry missing on disk fails" \
+    "guided flow 'video-game.md' listed in .* not found on disk" \
+    --prompts-dir "$dir/prompts"
+
+  dir="$(run_case_dir flows-orphan-file)"
+  cat >"$dir/prompts/vocabulary/flows/design-system.md" <<'EOF'
+# Design System
 
 Token system workflow.
 
 | Stage | Goal | Specialist Roles | Vocabularies | Exit Gate |
 | :--- | :--- | :--- | :--- | :--- |
-| 0. Frame | Scope | Lead | [typography](design/typography.md) | Approved |
-| 1. Pre-Vis | Align | Designer | [color-design](design/color-design.md) | Signed off |
-| 2. Architect | Tokens | Architect | [typography](design/typography.md) | Locked |
-| 3. Build | Components | Engineer | [color-design](design/color-design.md) | Built |
-| 4. Verify | Audit | QA | [usability](ux/usability.md) | Verified |
-| 5. Operate | Maintain | Lead | [typography](design/typography.md) | Stable |
+| 0. Frame | Scope | Lead | [typography](../design/typography.md) | Approved |
+| 1. Pre-Vis | Align | Designer | [color-design](../design/color-design.md) | Signed off |
+| 2. Architect | Tokens | Architect | [typography](../design/typography.md) | Locked |
+| 3. Build | Components | Engineer | [color-design](../design/color-design.md) | Built |
+| 4. Verify | Audit | QA | [usability](../ux/usability.md) | Verified |
+| 5. Operate | Maintain | Lead | [typography](../design/typography.md) | Stable |
 EOF
-  assert_fail_match "flows.md archetype heading missing from root ## Guided Flows fails" \
-    "missing from ## Guided Flows table" \
+  assert_fail_match "orphan flow file not listed in flows/README.md fails" \
+    "orphan guided flow not listed in" \
     --prompts-dir "$dir/prompts"
 
   dir="$(run_case_dir flows-wrong-owner-folder)"
-  replace_literal_in_file "$dir/prompts/vocabulary/flows.md" '[typography](design/typography.md)' '[typography](ux/typography.md)'
-  assert_fail_match "flows.md slice link pointing to wrong domain folder fails" \
+  replace_literal_in_file "$dir/prompts/vocabulary/flows/web-application.md" '[typography](../design/typography.md)' '[typography](../ux/typography.md)'
+  assert_fail_match "flow slice link pointing to wrong domain folder fails" \
     "wrong domain folder for slice 'typography'" \
     --prompts-dir "$dir/prompts"
 
-  dir="$(run_case_dir flows-invalid-link-path)"
-  replace_literal_in_file "$dir/prompts/vocabulary/flows.md" '[typography](design/typography.md)' '[typography](typography.md)'
-  assert_fail_match "flows.md slice link not matching <domain>/<slug>.md fails" \
-    "invalid slice link path 'typography.md'" \
+  dir="$(run_case_dir flows-missing-parent-prefix)"
+  replace_literal_in_file "$dir/prompts/vocabulary/flows/web-application.md" '[typography](../design/typography.md)' '[typography](design/typography.md)'
+  assert_fail_match "flow slice link missing ../ relative prefix fails" \
+    "invalid slice link path 'design/typography.md'" \
     --prompts-dir "$dir/prompts"
 
   dir="$(run_case_dir flows-unknown-slice-link)"
-  replace_literal_in_file "$dir/prompts/vocabulary/flows.md" '[usability](ux/usability.md)' '[ghost](ux/ghost.md)'
-  assert_fail_match "flows.md link to nonexistent slice fails" \
+  replace_literal_in_file "$dir/prompts/vocabulary/flows/web-application.md" '[usability](../ux/usability.md)' '[ghost](../ux/ghost.md)'
+  assert_fail_match "flow link to nonexistent slice fails" \
     "unknown vocabulary slice 'ghost'" \
     --prompts-dir "$dir/prompts"
 
@@ -356,27 +384,41 @@ EOF
   add_design_slice "$dir" "ui-states" "UI States" "Empty state recovery"
   add_design_slice "$dir" "design-styles" "Design Styles" "Surface materiality"
   replace_literal_in_file "$dir/prompts/vocabulary/README.md" '| 2 | Typography' '| 7 | Typography'
-  replace_literal_in_file "$dir/prompts/vocabulary/flows.md" '| 2. Architect | Lock contracts | Staff Engineer | [usability](ux/usability.md) |' '| 2. Architect | Lock contracts | Staff Engineer | [usability](ux/usability.md), [typography](design/typography.md), [color-design](design/color-design.md), [layout](design/layout.md), [motion](design/motion.md), [visual-qa](design/visual-qa.md), [ui-states](design/ui-states.md) |'
-  assert_fail_match "flows.md stage with > 6 base links fails" \
+  replace_literal_in_file "$dir/prompts/vocabulary/flows/web-application.md" '| 2. Architect | Lock contracts | Staff Engineer | [usability](../ux/usability.md) |' '| 2. Architect | Lock contracts | Staff Engineer | [usability](../ux/usability.md), [typography](../design/typography.md), [color-design](../design/color-design.md), [layout](../design/layout.md), [motion](../design/motion.md), [visual-qa](../design/visual-qa.md), [ui-states](../design/ui-states.md) |'
+  assert_fail_match "flow stage with > 6 base links fails" \
     "exceeds max 6 base links \(found 7\)" \
     --prompts-dir "$dir/prompts"
 
   dir="$(run_case_dir flows-bad-stage-order)"
-  replace_literal_in_file "$dir/prompts/vocabulary/flows.md" '| 2. Architect |' '| 3. Architect |'
-  assert_fail_match "flows.md out-of-order stage number fails" \
+  replace_literal_in_file "$dir/prompts/vocabulary/flows/web-application.md" '| 2. Architect |' '| 3. Architect |'
+  assert_fail_match "flow out-of-order stage number fails" \
     "out-of-order stage number '3'" \
     --prompts-dir "$dir/prompts"
 
   dir="$(run_case_dir flows-bad-modifier-stage)"
-  replace_literal_in_file "$dir/prompts/vocabulary/flows.md" '(Stages 1, 4)' '(Stages 1, 6)'
-  assert_fail_match "flows.md modifier stage outside 0-5 fails" \
+  replace_literal_in_file "$dir/prompts/vocabulary/flows/web-application.md" '(Stages 1, 4)' '(Stages 1, 6)'
+  assert_fail_match "flow modifier stage outside 0-5 fails" \
     "invalid modifier stage '6'" \
     --prompts-dir "$dir/prompts"
 
   dir="$(run_case_dir flows-bad-modifier-folder)"
-  replace_literal_in_file "$dir/prompts/vocabulary/flows.md" '(Stages 1, 4):** [usability](ux/usability.md)' '(Stages 1, 4):** [usability](design/usability.md)'
-  assert_fail_match "flows.md modifier link with wrong domain folder fails" \
+  replace_literal_in_file "$dir/prompts/vocabulary/flows/web-application.md" '(Stages 1, 4):** [usability](../ux/usability.md)' '(Stages 1, 4):** [usability](../design/usability.md)'
+  assert_fail_match "flow modifier link with wrong domain folder fails" \
     "wrong domain folder for slice 'usability'" \
+    --prompts-dir "$dir/prompts"
+
+  dir="$(run_case_dir flows-title-mismatch)"
+  replace_literal_in_file "$dir/prompts/vocabulary/flows/web-application.md" '# Web Application' '# Web Portal'
+  assert_fail_match "flow H1 not matching filename slug and flows/README.md fails" \
+    "does not match filename 'web-application.md'" \
+    --prompts-dir "$dir/prompts"
+
+  dir="$(run_case_dir flows-exceeds-80-lines)"
+  for i in $(seq 1 70); do
+    printf '\n' >>"$dir/prompts/vocabulary/flows/web-application.md"
+  done
+  assert_fail_match "guided flow exceeding 80-line cap fails" \
+    "guided flow exceeds 80-line cap" \
     --prompts-dir "$dir/prompts"
 }
 
@@ -394,7 +436,7 @@ test_graph_and_reachability_rules() {
   add_design_slice "$dir" "layout" "Layout" "Spatial rhythm"
   replace_literal_in_file "$dir/prompts/vocabulary/README.md" '| 2 | Typography' '| 3 | Typography'
   replace_literal_in_file "$dir/prompts/vocabulary/design/README.md" '`color-design`, `usability`' '`color-design`, `usability`, `layout`'
-  assert_fail_match "slice unreachable from flows.md and Presets fails" \
+  assert_fail_match "slice unreachable from flows/*.md and Presets fails" \
     "unreachable vocabulary slice 'layout'" \
     --prompts-dir "$dir/prompts"
 
@@ -402,8 +444,8 @@ test_graph_and_reachability_rules() {
   add_design_slice "$dir" "layout" "Layout" "Spatial rhythm"
   replace_literal_in_file "$dir/prompts/vocabulary/README.md" '| 2 | Typography' '| 3 | Typography'
   replace_literal_in_file "$dir/prompts/vocabulary/design/README.md" '`color-design`, `usability`' '`color-design`, `usability`, `layout`'
-  replace_literal_in_file "$dir/prompts/vocabulary/flows.md" '(Stages 1, 4):** [usability](ux/usability.md)' '(Stages 1, 4):** [usability](ux/usability.md), [layout](design/layout.md)'
-  assert_pass "slice reached via flows.md modifier with in_deg >= 1 passes" \
+  replace_literal_in_file "$dir/prompts/vocabulary/flows/web-application.md" '(Stages 1, 4):** [usability](../ux/usability.md)' '(Stages 1, 4):** [usability](../ux/usability.md), [layout](../design/layout.md)'
+  assert_pass "slice reached via flow modifier with in_deg >= 1 passes" \
     --prompts-dir "$dir/prompts"
 }
 
@@ -683,6 +725,8 @@ test_slice_h2_srp_h3_ban_and_bullet_parens() {
   mkdir -p "$dir/bin/lib"
   cp "$VALIDATOR" "$dir/bin/check-vocabulary.sh"
   cp "$SCRIPT_DIR/lib/check-common.sh" "$dir/bin/lib/check-common.sh"
+  cp "$SCRIPT_DIR/lib/scan-vocab-flows-index.awk" "$dir/bin/lib/scan-vocab-flows-index.awk"
+  cp "$SCRIPT_DIR/lib/scan-vocab-flow.awk" "$dir/bin/lib/scan-vocab-flow.awk"
   cp "$REPO_ROOT/prompts/taxonomy.json" "$dir/prompts/taxonomy.json"
   rc=0
   out="$("$dir/bin/check-vocabulary.sh" --prompts-dir "$dir/prompts" 2>&1)" || rc=$?
@@ -698,6 +742,8 @@ test_slice_h2_srp_h3_ban_and_bullet_parens() {
   mkdir -p "$dir/bin/lib"
   cp "$VALIDATOR" "$dir/bin/check-vocabulary.sh"
   cp "$SCRIPT_DIR/lib/check-common.sh" "$dir/bin/lib/check-common.sh"
+  cp "$SCRIPT_DIR/lib/scan-vocab-flows-index.awk" "$dir/bin/lib/scan-vocab-flows-index.awk"
+  cp "$SCRIPT_DIR/lib/scan-vocab-flow.awk" "$dir/bin/lib/scan-vocab-flow.awk"
   cp "$REPO_ROOT/prompts/taxonomy.json" "$dir/prompts/taxonomy.json"
   printf '{ invalid ( awk syntax\n' >"$dir/bin/lib/scan-vocab-slice.awk"
   rc=0

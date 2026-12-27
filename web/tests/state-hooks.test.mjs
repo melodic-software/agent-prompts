@@ -146,6 +146,7 @@ describe("state hooks", () => {
 
     for (const leave of [
       () => hook.current.openVocabDoc("__flows__", manifest.vocabFlows[1].id),
+      () => hook.current.openVocabDoc(`flow:${manifest.vocabFlows[0].id}`),
       () => hook.current.openPresetsForDomain("security"),
       () => hook.current.setVocabMode("all"),
     ]) {
@@ -155,7 +156,7 @@ describe("state hooks", () => {
       assert.equal(hook.current.inspectingVocabId, null);
       assert.equal(hook.current.inspectContext, null);
     }
-    assert.equal(hook.current.activeFlowId, manifest.vocabFlows[1].id);
+    assert.equal(hook.current.activeFlowId, manifest.vocabFlows[0].id);
   });
 
   test("selection changes keep known slugs once and in order", async () => {

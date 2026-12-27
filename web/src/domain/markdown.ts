@@ -58,6 +58,8 @@ export function normalizePosixPath(baseFilePath: string | undefined, relativeHre
   return stack.join("/");
 }
 
+const VOCAB_FLOWS_INDEX_PATH = "prompts/vocabulary/flows/README.md";
+
 export function buildDocsByPath(
   manifest: Manifest,
   localVocabs: readonly VocabDoc[] = [],
@@ -66,7 +68,12 @@ export function buildDocsByPath(
   if (manifest.vocabularyIndex) {
     map.set(manifest.vocabularyIndex.path, { tab: "vocabulary", id: "__index__" });
   }
-  map.set("prompts/vocabulary/flows.md", { tab: "vocabulary", id: "__flows__" });
+  map.set(VOCAB_FLOWS_INDEX_PATH, { tab: "vocabulary", id: "__flows__" });
+  for (const flow of manifest.vocabFlows ?? []) {
+    if (flow.path) {
+      map.set(flow.path, { tab: "vocabulary", id: `flow:${flow.id}` });
+    }
+  }
   for (const domain of manifest.vocabDomains ?? []) {
     map.set(domain.path, { tab: "vocabulary", id: `domain:${domain.slug}` });
   }

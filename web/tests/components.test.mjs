@@ -438,9 +438,12 @@ describe("rendered views", () => {
       flowsHtml,
       /data-testid="flow-copy-link-btn"[^>]*aria-label="Copy link to [^"]+ flow"[^>]*>.*Copy link/,
     );
+    assert.match(flow.path, /^prompts\/vocabulary\/flows\/[a-z0-9-]+\.md$/);
     assert.match(
       flowsHtml,
-      /data-testid="flow-copy-raw-url-btn"[^>]*aria-label="Copy raw URL for prompts\/vocabulary\/flows\.md"[^>]*>.*Copy raw URL/,
+      new RegExp(
+        `data-testid="flow-copy-raw-url-btn"[^>]*aria-label="Copy raw URL for ${flow.path.replaceAll("/", "\\/").replaceAll(".", "\\.")}"[^>]*>.*Copy raw URL`,
+      ),
     );
 
     const trayHtml = await render("VocabSelectionTray", {
