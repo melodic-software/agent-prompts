@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useEffectEvent, useMemo, useRef, useState } from "react";
 
-import { sameStringList } from "../domain/assembleHelpers.ts";
 import { filterRulesDocs, matchesSearchTerms, parseSearchTerms } from "../domain/filter.ts";
+import { sameStringList } from "../domain/promptAssemblyRendering.ts";
 import {
   type AppRoute,
   type CardsRoute,

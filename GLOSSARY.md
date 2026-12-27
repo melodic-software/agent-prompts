@@ -1,0 +1,39 @@
+# Glossary
+
+Repository-local ubiquitous language for `agent-prompts`.
+
+## Adapter
+
+Optional single-runtime discovery binding under `adapters/<slug>.md` operating
+at precedence rank 3. Each adapter stays vendor-isolated and points to official
+upstream docs without duplicating the shared discovery contract in
+[`adapters/README.md`](adapters/README.md).
+
+## Capability
+
+A live tool, skill, plugin, hook, extension, rule, or MCP server discovered
+dynamically in an active agent runtime. Distinct from prompt library modules
+(`prompts/` references, workflows, cards, and `tasks/` slices), which serve as
+portable fallbacks when no native capability applies.
+
+## Preset
+
+Canonical user-facing name for a curated or user-saved bundle of domain
+vocabulary slices (shown on the **Presets** tab in the Composer and defined in
+`prompts/vocabulary/`).
+
+Avoid: `Package` in user-facing copy or new identifiers. (`packages` remains
+only as a legacy internal `VocabViewMode` and component identifier in `web/`.)
+
+## Slice
+
+An atomic, single-concern prompt or domain vocabulary unit: either a task
+directory (`tasks/<slug>/`) or a vocabulary file
+(`prompts/vocabulary/<domain>/<slug>.md`).
+
+## Stage
+
+A numbered delivery phase from `0 Discover` through `5 Deliver` (plus `Anytime`
+for cross-cutting cards). Lifecycle card stages (`prompts/taxonomy.json`
+`cardStages`) and Guided Flow stages (`prompts/vocabulary/flows/README.md`
+stage orders `0..5`) share the same six-phase progression.

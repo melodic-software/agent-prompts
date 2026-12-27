@@ -7,11 +7,6 @@ import {
 } from "../domain/routing.ts";
 import { blobBaseUrl, rawBaseUrl } from "../domain/sources.ts";
 import type {
-  ActiveTab,
-  DocLinkTarget,
-  Manifest,
-  RefPin,
-  RenderView,
   VocabCopyMode,
   VocabDoc,
   VocabDomain,
@@ -27,40 +22,14 @@ import {
   presetMatchesDomain,
 } from "../domain/vocabulary.ts";
 import { scrollElementIntoView, useCopiedKey } from "../state/uiHooks.ts";
-import type { PendingDocHash } from "../state/useAppState.ts";
-import type { useVocabularyState } from "../state/useVocabularyState.ts";
 import { useMarkdownNavigation } from "./MarkdownContent.tsx";
 import { type CuratorDialogMode, VocabCuratorDialog } from "./VocabCuratorDialog.tsx";
 import { VocabOrchestrateDialog } from "./VocabOrchestrateDialog.tsx";
 import { COPY_LABELS, VocabSelectionTray } from "./VocabSelectionTray.tsx";
 import { VocabViewBody } from "./VocabViewBody.tsx";
+import type { VocabOrchestrateTarget, VocabularyViewProps } from "./vocabViewContracts.ts";
 
-export interface VocabOrchestrateTarget {
-  readonly docs: readonly VocabDoc[];
-  readonly selectedMarkdown?: string | undefined;
-  readonly titleLabel?: string | undefined;
-}
-
-export interface VocabularyViewProps {
-  readonly manifest: Manifest;
-  readonly vocab: ReturnType<typeof useVocabularyState>;
-  readonly renderView: RenderView;
-  readonly refPin: RefPin;
-  readonly docsByPath: ReadonlyMap<string, DocLinkTarget>;
-  readonly pendingHash: PendingDocHash | null;
-  readonly onConsumeHash: () => void;
-  readonly onAttachToComposer: (slugs: readonly string[]) => void;
-  readonly onNewLocalVocab: () => void;
-  readonly onEditLocalVocab: (doc: VocabDoc) => void;
-  readonly onRenderViewChange: (mode: RenderView) => void;
-  readonly onCopyText: (
-    text: string,
-    toastMessage?: string,
-    onCopied?: () => void,
-  ) => Promise<void>;
-  readonly onOpenDoc: (tab: ActiveTab, id: string, hash?: string) => void;
-  readonly buildShareUrl?: (route: AppRoute) => string;
-}
+export type { VocabOrchestrateTarget, VocabularyViewProps } from "./vocabViewContracts.ts";
 
 function buildCopyOutput(docs: readonly VocabDoc[], mode: VocabCopyMode, rawBase: string): string {
   if (mode === "diagnostic") return buildVocabDiagnosticPrompt(docs);

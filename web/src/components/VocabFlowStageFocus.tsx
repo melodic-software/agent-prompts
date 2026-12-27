@@ -16,7 +16,7 @@ import {
   resolveFlowStageSlugs,
 } from "../domain/vocabulary.ts";
 import { type CopyTextFn, useCopiedKey } from "../state/uiHooks.ts";
-import { pluralizeSlices } from "../state/vocabRouteHelpers.ts";
+import { pluralizeSlices } from "../state/vocabRouteMapping.ts";
 import { CopyActionButton } from "./CopyActionButton.tsx";
 import { SegmentedControl } from "./SegmentedControl.tsx";
 

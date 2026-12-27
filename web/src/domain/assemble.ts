@@ -1,16 +1,16 @@
-import {
-  applyStandaloneEffectiveDefaults,
-  getParamValue,
-  renderParameterizedBody,
-  resolveGeneralTaskSection,
-  stripStandalonePlaceholderFooter,
-} from "./assembleHelpers.ts";
 import { EMPTY_SESSION_OVERRIDES, resolveEffectiveSettings } from "./effectiveSettings.ts";
 import {
   buildStageContextBlock,
   extractRootCoreInline,
   resolveStageRuleDocs,
 } from "./lifecycleStages.ts";
+import {
+  applyStandaloneEffectiveDefaults,
+  getParamValue,
+  renderParameterizedBody,
+  resolveGeneralTaskSection,
+  stripStandalonePlaceholderFooter,
+} from "./promptAssemblyRendering.ts";
 import { rawBaseUrl } from "./sources.ts";
 import type {
   AssembledPrompt,
@@ -30,7 +30,7 @@ import {
   resolveVocabDocs,
 } from "./vocabulary.ts";
 
-export { getParamValue } from "./assembleHelpers.ts";
+export { getParamValue } from "./promptAssemblyRendering.ts";
 export { EMPTY_SESSION_OVERRIDES };
 
 interface AssemblyContext {

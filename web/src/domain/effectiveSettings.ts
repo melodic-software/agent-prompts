@@ -1,4 +1,4 @@
-import { sameStringList } from "./assembleHelpers.ts";
+import { sameStringList } from "./promptAssemblyRendering.ts";
 import type {
   ContextLoading,
   DeliveryMode,

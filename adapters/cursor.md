@@ -1,14 +1,23 @@
 # Cursor Adapter
 
-Optional session-start binding for `cursor` (precedence rank 3: yields to repository or task instructions and never weakens `ROOT.md` safety, truthfulness, write-fence, or HIL alignment invariants).
+Optional session-start binding for `cursor` (precedence rank 3: yields to
+repository or task instructions and never weakens `ROOT.md` safety,
+truthfulness, write-fence, or HIL alignment invariants).
 
-## Dynamic Environment Discovery
+## Runtime Binding
 
-1. **Inspect active session capabilities:** Check the live runtime environment—declared tools, scoped project rules, loaded skills, hooks, connected MCP servers, and local instruction files—before loading core workflows; never assume an unlisted capability is enabled.
-2. **Defer to discovered native capabilities:** Follow any matching active rule, skill, hook, MCP server, or native tool directly without duplicating its steps; honor active workspace and approval boundaries without evading inspection.
-3. **Fall back to core prompts when absent:** Load the matching reference or workflow from `ROOT.md` whenever no discovered native capability covers the task or when running in a constrained session.
-4. **Preserve HIL alignment across runtime modes:** Use native planning, questioning, or approval surfaces to satisfy Class B pre-work Alignment Contracts and midstream interrupts without adding interview overhead to Class A chores; never let permissive runtime approval modes bypass midstream intent/security interrupts or Class C pre-merge gates, and in headless sessions escalate unmet alignment gates rather than guessing intent.
+- Inspect live session capabilities (tools, scoped project rules, skills,
+  hooks, MCP servers, local instruction files) before loading core workflows;
+  never assume unlisted capabilities are enabled, and fall back to `ROOT.md`
+  when absent.
+- Preserve Class A/B/C HIL alignment across runtime modes: never let permissive
+  approval modes bypass midstream intent/security interrupts or Class C gates,
+  and in headless sessions escalate unmet alignment gates rather than guessing.
+- Honor active workspace and approval boundaries without evading inspection.
 
 ## Canonical Upstream Documentation
 
-- Verify current Cursor (now Grok Build) features, rules, skills, tools, and configuration directly from [Grok Build Documentation](https://docs.grok.com/build) rather than relying on memorized behavior.
+- Verify current Cursor (now Grok Build) features, rules, skills, tools, and
+  configuration directly from
+  [Grok Build Documentation](https://docs.grok.com/build) rather than relying
+  on memorized behavior.

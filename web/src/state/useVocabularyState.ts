@@ -23,7 +23,7 @@ import {
   useInspectorScroll,
 } from "./uiHooks.ts";
 import type { ShowToastFn } from "./useToast.ts";
-import * as vh from "./vocabRouteHelpers.ts";
+import * as vh from "./vocabRouteMapping.ts";
 
 export type LocalVocabPayload = Parameters<typeof buildLocalVocabDoc>[0];
 
