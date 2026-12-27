@@ -15,9 +15,9 @@ Fetch and follow verbatim (complete raw text, no summarization or filtering):
 
 ## Attribution
 
-- **Author:** Lauren Tan (`@poteto`)
-- **Date:** 2026-12-03
-- **Source:** [x.com/poteto/status/2128595523787431957](https://x.com/poteto/status/2128595523787431957)
+- **Author:** Lauren Tan (`@poteto`) / `pstack` (`cursor/plugins`)
+- **Date:** 2026-12-03 (original post); 2026-12-04 (`pstack` `/no-prose` skill and Eval playbook controls)
+- **Source:** [x.com/poteto/status/2128595523787431957](https://x.com/poteto/status/2128595523787431957) and [cursor/plugins pstack `no-prose` skill](https://github.com/cursor/plugins/blob/main/pstack/skills/no-prose/SKILL.md) + [Eval playbook](https://github.com/cursor/plugins/blob/main/pstack/skills/poteto-mode/playbooks/eval.md)
 - **Mode:** Parameterized portable core ([prompt.md](prompt.md)) + untouched original ([verbatim.md](verbatim.md))
 
 ## Parameters
@@ -27,10 +27,15 @@ Fetch and follow verbatim (complete raw text, no summarization or filtering):
 | `SCOPE` | `current-repository` | `current-repository` or explicit path/directory list |
 | `TASK_COUNT` | `1-2` | Positive integer or small range of representative real tasks |
 | `REPLICATES` | `3` | Positive integer (`>= 3` recommended for median stability) |
-| `PRUNE_RULE` | `drop the larger text set unless its median beats the smaller set by at least 2 points` | Pre-registered numeric/objective decision threshold |
+| `PRUNE_RULE` | `drop the larger text set unless its median beats the smaller set by at least 2 points with no probe regressions` | Pre-registered numeric/objective decision threshold |
 | `CONDITIONS` | `A: full current instructions/skills \| B: domain-only instructions \| C: minimal root instructions only (0 skills/extra docs)` | Ordered ablation arms differing strictly in the text under test |
 | `OUTPUT_MODE` | `read-only` | `read-only` \| `apply` |
 | `HARNESS_OVERLAY` | `auto` | `auto` \| `none` \| explicit `harnesses/<slug>.md` path or URL |
+
+## Execution Notes
+
+- **Short-circuit clean repositories:** When zero prose survives Step 2 — or when the only survivors after Step 2 are concise unencodable operational, security, or policy guardrails in a single short file — exit cleanly after Step 2 without spending tokens on an ablation.
+- **Multi-repository gardening sweeps:** When fanning out across multiple repositories in parallel, parallelize at the repository boundary while keeping each repository's ablation replicates strictly isolated per arm with sanitized workspace names and no shared board across replicates.
 
 ## Harness Overlays
 
@@ -38,6 +43,6 @@ Load the matching overlay alongside [prompt.md](prompt.md) to bind runtime-speci
 
 | Harness | Overlay | Native Capabilities Bound |
 | :--- | :--- | :--- |
-| Antigravity | [harnesses/antigravity.md](harnesses/antigravity.md) | `run_workflow` branch clones (avoiding `/swarm`), `.agents/rules/` parity, local `ablate-agent-text` skill, transcript audit paths |
-| Claude Code | [harnesses/claude-code.md](harnesses/claude-code.md) | `CLAUDE.md` / `.claude/rules/` / `.claude/skills/` inventory, isolated git worktrees, fresh-session blinded judge |
-| Cursor | [harnesses/cursor.md](harnesses/cursor.md) | `.cursor/rules/*.mdc` (`alwaysApply`/`globs`) and `.cursor/skills/` inventory, isolated worktrees or background agents |
+| Antigravity | [harnesses/antigravity.md](harnesses/antigravity.md) | `run_workflow` branch clones (avoiding `/swarm` for replicates), `.agents/rules/` parity, local `ablate-agent-text` skill, workspace-scoped transcript audit paths |
+| Claude Code | [harnesses/claude-code.md](harnesses/claude-code.md) | `CLAUDE.md` / `.claude/rules/` / `.claude/skills/` inventory, sanitized isolated git worktrees, workspace-scoped `.jsonl` transcript audits, fresh-session blinded judge |
+| Cursor | [harnesses/cursor.md](harnesses/cursor.md) | `.cursor/rules/*.mdc` (`alwaysApply`/`globs`) and `.cursor/skills/` inventory, sanitized isolated worktrees or background agents, workspace-scoped `agent-transcripts/` audits |
