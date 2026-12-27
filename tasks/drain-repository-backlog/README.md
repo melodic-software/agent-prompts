@@ -33,7 +33,7 @@ Fetch and follow verbatim (complete raw text, no summarization or filtering):
 
 ## Execution Notes
 
-- **Merge gate (always on):** `end-to-end` still merges without asking, but never merges, enables auto-merge, or joins a merge queue before every required check and every review the repository runs has passed on the current head commit.
+- **Merge gate (always on):** `end-to-end` merges low-risk PRs without asking (holding high-blast-radius PRs for explicit pre-approval), and never merges, enables auto-merge, or joins a merge queue before every required check and every review the repository runs has passed on the current head commit.
 - **PRs only:** Set `WORK_SCOPE: pull-requests`
 - **Work items only:** Set `WORK_SCOPE: work-items`
 - **Safe dry-run triage:** Set `DELIVERY_MODE: read-only`
