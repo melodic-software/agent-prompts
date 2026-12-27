@@ -1,6 +1,6 @@
 # Databases
 
-## Transactions and Isolation Anomalies
+## Transaction Isolation
 
 - ACID (atomicity, consistency, isolation, durability)
 - BASE
@@ -38,17 +38,17 @@
 - Read, write, and space amplification
 - Buffer pool management and page cache
 - Vacuuming and garbage collection
-- Row-oriented (OLTP) vs. column-oriented (OLAP, vectorized, RLE, delta)
+- Row-oriented vs. column-oriented storage (OLTP vs. OLAP, vectorized, RLE, delta)
 - Specialized engines (graph, time-series, spatial R-Tree)
 - Storage-compute separation and copy-on-write database branching
 - Object storage vs. block storage vs. file storage
 
-## Query Planning and Indexing
+## Query Optimization
 
 - Cost-based query optimizer
 - Selectivity, cardinality estimation, histograms, and statistics
 - Parameter sniffing and plan-cache instability
-- Covering, composite (leftmost prefix), partial, and expression indexes
+- Covering, composite, partial, and expression indexes (leftmost-prefix rule for composite indexes)
 - Clustered vs. secondary indexes
 - Full table scan vs. index scan vs. index-only scan
 - Join strategies (nested loop, hash join, sort-merge join)
@@ -58,22 +58,22 @@
 - Streaming and chunking
 - Connection pooling and prepared statements
 - Materialized views
-- Normalization (1NF–BCNF) vs. denormalization
+- Normalization vs. denormalization (1NF–BCNF normal forms vs. controlled redundancy)
 - Natural vs. surrogate keys
 
-## Partitioning and Sharding
+## Horizontal Partitioning
 
 - Key-range partitioning
 - Hash partitioning
 - Consistent hashing and virtual nodes
 - Rendezvous hashing
 - Online rebalancing / live resharding
-- Local (document-partitioned) vs. global (term-partitioned) indexes
+- Local vs. global partitioned indexes (document-partitioned vs. term-partitioned)
 - Hot-key / hot-partition mitigation and key salting
 - Skew detection
 - Cross-shard queries and scatter-gather cost
 
-## Online DDL and Schema Migration Internals
+## Online Schema Migration
 
 - `ACCESS EXCLUSIVE` metadata lock-queue amplification and lock timeouts
 - Shadow-table online DDL copy and atomic cutover

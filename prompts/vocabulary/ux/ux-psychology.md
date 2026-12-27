@@ -34,7 +34,7 @@
 - Attentional capture
 - Attention residue (lingering cognitive load after task or context switching)
 - Salience bias (overweighting vivid cues over base-rate evidence)
-- Von Restorff (isolation) effect
+- Von Restorff / isolation effect
 - Mere-exposure effect
 - Banner blindness
 - Change blindness

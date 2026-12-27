@@ -1,6 +1,6 @@
 # Adversarial Testing
 
-## Property-Based and Metamorphic Testing
+## Invariant Property Testing
 
 - QuickCheck-style generators and arbitraries
 - Custom domain shrinking strategies
@@ -33,7 +33,7 @@
 - Diff-scoped mutation testing
 - Mutation score over raw line coverage
 
-## Simulation and Fault-Injection Verification
+## Fault-Injection Simulation
 
 - Deterministic Simulation Testing (DST)
 - Simulated network, disk, scheduler, and virtual clock

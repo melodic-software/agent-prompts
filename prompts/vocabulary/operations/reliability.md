@@ -1,6 +1,6 @@
 # Reliability
 
-## Service Objectives and Error Budgets
+## Service Objectives
 
 - Service Level Indicators (SLIs)
 - Service Level Objectives (SLOs)
@@ -13,9 +13,9 @@
 - Production Readiness Reviews (PRR)
 - Toil vs. engineering work
 - Empirical baselines over aspirational targets
-- Mean Time to Detect (MTTD) and Mean Time to Mitigate (MTTM)
+- Mean Time to Detect and Mean Time to Mitigate (MTTD, MTTM)
 
-## Failure Containment and Resilience
+## Failure Containment
 
 - Cascading failures
 - Metastable failures
@@ -29,11 +29,11 @@
 - Fail-fast semantics
 - Handshaking and health-based admission
 
-## Overload and Graceful Degradation
+## Overload Protection
 
 - Priority-based load shedding
 - LIFO vs. FIFO overload queue management
-- Controlled Delay (CoDel) queue management
+- Controlled Delay queue management (CoDel)
 - Adaptive concurrency limits (AIMD, gradient)
 - Graceful degradation and brownouts
 - Static stability (data plane survives control-plane outage)
@@ -41,7 +41,7 @@
 - Verified fallback paths under load
 - Shuffle sharding
 
-## Chaos Engineering and Disaster Recovery
+## Chaos Engineering
 
 - Chaos engineering and steady-state hypotheses
 - Fault injection (latency, packet loss, blackout, resource exhaustion)
@@ -49,14 +49,17 @@
 - GameDays, Wheel of Misfortune, and disaster recovery drills
 - Endurance/soak and breakpoint load profiling
 - Synthetic production canary transactions
-- Recovery Point Objective (RPO) and Recovery Time Objective (RTO)
+
+## Disaster Recovery
+
+- Recovery Point Objective and Recovery Time Objective (RPO, RTO)
 - Active-active vs. active-passive topologies
 - Warm standby, pilot light, and cold backup
 - Multi-zone vs. multi-region failover and split-brain prevention
 - Automated backup integrity verification and restore drills
-- Point-in-time recovery (PITR) for data corruption
+- Point-in-time recovery for data corruption (PITR)
 
-## Incident Response and Learning
+## Incident Response
 
 - Incident Command System (Commander, Comms, Ops, Scribe)
 - Severity classification and status communication cadence

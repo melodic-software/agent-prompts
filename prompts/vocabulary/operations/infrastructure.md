@@ -1,6 +1,6 @@
 # Infrastructure
 
-## Infrastructure as Code and Reconciliation
+## Declarative Provisioning
 
 - Infrastructure as Code (IaC)
 - IaC state locking, remote backends, and state partitioning
@@ -16,7 +16,7 @@
 - Idempotent provisioning
 - Secret-zero bootstrap and runtime workload credential injection
 
-## Cloud Topology, Capacity, and Multi-Tenancy
+## Cloud Topology
 
 - Twelve-Factor runtime configuration and secret injection
 - Edge compute / serverless edge execution and scale-to-zero
@@ -32,7 +32,7 @@
 - Multi-tenant runtime isolation models (silo, pool, bridge)
 - Noisy-neighbor mitigation
 
-## FinOps and Unit Economics
+## FinOps Economics
 
 - Unit economics (cost per request, tenant, or transaction)
 - Cost allocation and chargeback / showback tagging

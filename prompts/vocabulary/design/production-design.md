@@ -28,7 +28,7 @@
 - Location scouting vs. tech scout (a location scout finds and photographs possible places vs. the department heads visit the chosen one together; British crews say "recce")
 - Back lot (permanent outdoor sets on studio ground, used again by many productions)
 
-## Props and Graphics
+## Production Props
 
 - Prop vs. set dressing (a thing an actor handles vs. a thing that only belongs to the room)
 - Hero prop (the detailed version of a prop, made to be seen close up)
@@ -38,6 +38,6 @@
 - Graphic prop (a made thing with writing or pictures on it, such as a letter or label)
 - Fictional brand vs. greeking (an invented name and logo vs. hiding real ones; greeking is not placeholder Latin text here)
 
-## Wear and Age
+## Surface Aging
 
 - Aging vs. distressing (a new thing looks as old as the story needs vs. shows damage and use, such as frays, holes, and scrapes)

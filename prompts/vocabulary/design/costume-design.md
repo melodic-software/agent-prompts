@@ -1,20 +1,20 @@
 # Costume Design
 
-## Designing and Planning
+## Costume Planning
 
 - Costume design (what each character wears, and what it says about them; fashion design has no story to serve)
 - Superhero costume (chest emblem, mask, cape, tight suit, two or three colors per hero)
-- Costume breakdown (the list of what everybody wears in every scene, with copies; in concept art, a drawing of the layers of one outfit) vs. costume change (one new outfit tied to a point in the story)
+- Costume breakdown vs. costume change (the list of what everybody wears in every scene, with copies, or in concept art a drawing of one outfit's layers vs. one new outfit tied to a point in the story)
 - Crowd costume / background costume (clothes for background people, planned as one group)
 - Swatch (a small piece of cloth for judging color, weight, and texture)
 
-## Fitting, Testing, and Wearing Out
+## Costume Preparation
 
 - Fitting (costume, wig, or makeup is tried on the performer before filming)
 - Camera test (costume, hair, or makeup is filmed early, to see what the camera does to it; a screen test tries out an actor)
 - Breaking down (a British name for making a costume look worn, dirty, or old; US crews say aging and distressing; not the costume breakdown, which is a list)
 
-## Hair, Makeup, and Prosthetics
+## Performer Transformation
 
 - Wig lace (the fine net at a wig's edge that hides where the hair begins)
 - Life cast (a copy of a performer's face or body, used to shape pieces that fit; a 3D scan often replaces it)

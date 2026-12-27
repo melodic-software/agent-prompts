@@ -11,7 +11,7 @@
 - Aggregated configuration schema errors
 - High signal-to-noise build and test output
 
-## Feedback Loops and Inner Loop
+## Inner-Loop Feedback
 
 - Time to First Hello World (TTFHW)
 - Inner-loop latency (edit-compile-test-reload)
@@ -26,7 +26,7 @@
 - Versioned decision-rationale lineage across prototype iterations
 - Compile-time or role-gated overlay stripping from shipping builds
 
-## Onboarding, Tooling, and Paved Roads
+## Paved-Road Onboarding
 
 - Golden Path (paved road)
 - Zero-config hermetic local bootstrap
@@ -37,12 +37,15 @@
 - Golden scaffolding templates
 - Friction and mechanical toil elimination
 
-## Evolution, Migrations, and DX Metrics
+## Tooling Migrations
 
 - Graceful deprecation lifecycles
 - Runtime deprecation warnings
 - Deterministic upgrade tooling
 - Feature parity (the new tool can do everything its users need from the old one; until then they go back to the old one)
+
+## Developer Experience Metrics
+
 - DevEx core dimensions (feedback loops, cognitive load, flow state)
 - SPACE framework
 - Intrinsic vs. extraneous cognitive load

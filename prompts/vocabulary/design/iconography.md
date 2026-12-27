@@ -5,7 +5,7 @@
 - Keyline grid normalization (square, circle, portrait, and landscape bounding shapes equalizing perceived area)
 - Live area vs. trim padding (consistent optical breathing room inside canonical canvas bounds)
 - Optical overshoot compensation for curved, circular, triangular, and diagonal glyph silhouettes
-- Pixel-grid alignment and half-pixel (`0.5px`) stroke snapping (1× DPR odd-width center-stroke snapping)
+- Pixel-grid alignment and half-pixel stroke snapping (`0.5px` 1× DPR odd-width center-stroke snapping)
 - Optical size variants (16px micro, 20px compact, 24px standard, and 48px display detail tiers)
 - Font-metric relative icon sizing (`1em`, `1cap`, `1ex` units scaling inline icons with user font-size zoom)
 - Micro-size detail pruning and interior counter-space opening (preventing counter collapse and anti-aliasing blur at 16px)
@@ -34,12 +34,12 @@
 - Centered-stroke SVG normalization (converting editor inside/outside strokes to centered paths or expanded outlines)
 - Vector boolean path flattening (union, subtract, intersect, and exclude into minimal clean geometry)
 - Winding-rule discipline (`nonzero` opposite-winding contours for outline-font and native-renderer portability over `evenodd`)
-- Live-stroke delivery (dynamic weight theming) vs. expanded-outline baking (pixel-locked rendering) tradeoffs
+- Live-stroke delivery vs. expanded-outline baking tradeoffs (dynamic weight theming vs. pixel-locked rendering)
 - Anchor-point minimization and extrema-placed Bézier handles for clean curve interpolation
 - Morph-compatible path topology (matched subpath count, anchor count, and winding direction for vector state transitions)
 - Zero residual transform matrices (baked translations, rotations, and scale flips directly in path coordinates)
 - `currentColor` stroke and fill inheritance with CSS custom-property hooks for multi-tone theming
-- SVG `<symbol>` sprite sheets and `<use>` encapsulation boundaries (same-origin/Shadow DOM styling limits) vs. tree-shakeable inline vector bundling
+- SVG `<symbol>` sprite sheets with `<use>` encapsulation vs. tree-shakeable inline vector bundling (`<use>` carries same-origin/Shadow DOM styling limits)
 - CSS `mask-image` monochrome icon delivery (minimal DOM and Shadow DOM safety; requires system-color fill for forced-colors survival)
 - Variable symbol font axes (registered OpenType `wght`/`opsz` and custom grade/fill axes vs. static icon-font rendering and FOUT liabilities)
 - Automated SVG build optimization (coordinate precision quantization, `<defs>`/`id` collision prefixing, stripping editor metadata and hardcoded fills)
@@ -48,7 +48,7 @@
 
 ## Icon Semantics
 
-- Standalone informative `<svg role="img">` (`aria-label` or `<title>` + `aria-labelledby`) vs. decorative `aria-hidden="true"` (`focusable="false"`) inside labeled controls
+- Standalone informative `<svg role="img">` vs. decorative `aria-hidden="true"` inside labeled controls (`aria-label` or `<title>` + `aria-labelledby` vs. `focusable="false"`)
 - Glyph-level directional mirroring flags (flipping directional arrow vectors while locking clock, checkmark, media-play, and physical-handedness glyphs)
 - Active-state and informative-glyph non-text contrast conformance (minimum 3:1 against adjacent surfaces per WCAG 1.4.11; inactive controls exempt)
 - Forced-colors icon foreground preservation (SVG `currentColor` with CSS system keywords `CanvasText`/`ButtonText`/`LinkText`/`GrayText` and `mask-image` fallback)

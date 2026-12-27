@@ -1,6 +1,6 @@
 # Release Engineering
 
-## Delivery and Promotion Pipelines
+## Delivery Pipelines
 
 - Continuous Delivery vs. Continuous Deployment
 - Immutable build artifacts (build once, promote everywhere)
@@ -12,7 +12,7 @@
 - Release readiness checklists
 - Automated post-deploy smoke verification
 
-## Progressive Delivery and Feature Management
+## Progressive Delivery
 
 - Feature flags (release, operational, experiment, permission)
 - Operational kill switches
@@ -26,10 +26,10 @@
 - Ring, cell-based, and multi-region wave rollouts with soak windows
 - Dark launching and traffic shadowing (parallel run)
 
-## Safe Evolution, Migrations, and Recovery
+## Safe Evolution
 
 - Zero-downtime schema and contract migrations
-- Expand-and-contract (parallel change) pattern
+- Expand-and-contract pattern (parallel change)
 - Dual-read and dual-write migration windows
 - Instant rollback vs. forward-fix strategy
 - Rollback readiness verification
@@ -38,16 +38,19 @@
 - Forced-upgrade client version floors (`min_supported_version`)
 - Scream tests (traffic-gated brownout retirement before removal)
 - Graceful deprecation and sunset windows
-- Sunset tombstone archival and End-of-Life (EOL) retirement
+- Sunset tombstone archival and End-of-Life retirement (EOL)
 
-## Versioning, Packaging, and Delivery Metrics
+## Release Versioning
 
 - Semantic Versioning (SemVer)
 - Calendar Versioning (CalVer)
 - Pre-release identifiers and release candidates
 - ABI and symbol versioning for binary compatibility
 - Automated release-notes generation
-- Long-Term Support (LTS) branches and backport cherry-pick drift hygiene
+- Long-Term Support / LTS branches and backport cherry-pick drift hygiene
+
+## Delivery Metrics
+
 - DORA Deployment Frequency
 - DORA Lead Time for Changes
 - DORA Change Failure Rate (CFR)

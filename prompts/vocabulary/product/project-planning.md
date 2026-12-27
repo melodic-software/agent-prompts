@@ -14,7 +14,7 @@
 ## Backlog Flow
 
 - Icebox vs. active backlog (parked ideas kept off the active delivery queue)
-- Work-in-progress (WIP) limits (cap concurrent started-but-unfinished items within defined workflow start and finish boundaries to reduce cycle time and multitasking)
+- Work-in-progress / WIP limits (cap concurrent started-but-unfinished items within defined workflow start and finish boundaries to reduce cycle time and multitasking)
 - Flow metrics (work-item age as elapsed time since start for an open item, cycle time from start to finish, and throughput as count finished per interval across explicit start and finish boundaries)
 - Little's Law (under steady-state flow with consistent start and finish boundaries, average cycle time equals average WIP divided by average throughput; not a deterministic formula for one item)
 - Pull vs. push scheduling (start work only when downstream capacity opens)

@@ -23,8 +23,8 @@
 - Small multiples and trellis/facet plots
 - Micro/macro readings (dense detail resolving into coherent macro structure, Tufte)
 - Sparklines and horizon charts
-- Stat tiles (value, delta, sparkline), KPI rows, and hero figures
-- Part-to-whole bars (100% stacked, waffle, Marimekko) and progress meters
+- KPI rows, hero figures, and stat tiles (value, delta, sparkline)
+- Progress meters and part-to-whole bars (100% stacked, waffle, Marimekko)
 - Heatmap and matrix plots
 - Hierarchical and flow charts (treemap, sunburst, icicle, Sankey, alluvial, chord, node-link)
 - Choropleth vs. proportional-symbol vs. cartogram tradeoffs (normalized rates and Modifiable Areal Unit Problem awareness)
@@ -42,10 +42,10 @@
 - Area-vs.-radius scaling honesty
 - Overplotting mitigation (opacity, jitter, hexbin, contour)
 - Solid hairline gridlines vs. dashed lines reserved for projections and thresholds
-- Direct labeling (over distant legends) with overflow-safe selective suppression
+- Direct labeling over distant legends with overflow-safe selective suppression
 - Narrative annotation layers
 - Data freshness and provenance footers (as-of timestamp, refresh cadence, source)
-- Tabular lining numerals (`tabular-nums`) on axis ticks, tooltips, and live KPI readouts (anti-jitter alignment)
+- Tabular lining numerals on axis ticks, tooltips, and live KPI readouts (`tabular-nums`; anti-jitter alignment)
 - Animated transition vs. staged animation (movement carries one chart state into the next vs. shows the change one step at a time)
 - Congruence principle vs. apprehension principle (a moving picture matches the structure of what it explains vs. is slow and simple enough to take in)
 

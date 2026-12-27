@@ -1,17 +1,20 @@
 # Distributed Systems
 
-## Failure Models and Time
+## Failure Models
 
 - Fallacies of distributed computing
 - Partial failure
 - Synchronous, asynchronous, and partially synchronous network models
 - Crash-stop, crash-recovery, and Byzantine fault models
 - Failure detectors (phi accrual)
-- Split-brain
+- Split-brain (network partition leaving multiple nodes acting as authoritative leader)
 - Distributed leases, TTLs, and fencing tokens
 - Heartbeats
 - Gossip / epidemic protocols
 - Membership protocols (SWIM)
+
+## Logical Time
+
 - Physical wall-clock drift and clock smearing
 - Monotonic clocks
 - Happens-before relation (partial vs. total order)
@@ -20,7 +23,7 @@
 - Hybrid Logical Clocks (HLC)
 - Bounded clock uncertainty intervals
 
-## Consensus and Coordination
+## Distributed Consensus
 
 - FLP impossibility
 - Total order broadcast
@@ -54,12 +57,12 @@
 
 - Single-leader replication
 - Multi-leader replication
-- Leaderless (quorum-based) replication
+- Leaderless replication (quorum-based)
 - Synchronous, semi-synchronous, and asynchronous replication
 - Chain replication
 - Replication lag
 - Read leases and bounded-staleness follower reads
-- Failover and split-brain mitigation
+- Failover fencing and partition-quorum recovery
 - Partition-healing catch-up and log-snapshot transfer
 - Read-repair
 - Anti-entropy and Merkle trees
@@ -67,14 +70,14 @@
 - Hinted handoff
 - Write-ahead log shipping vs. logical replication
 
-## Local-First and Offline Sync
+## Local-First Sync
 
 - Local-first architecture
 - Offline-first synchronization
 - Sync engines
 - Optimistic local mutations
 - Conflict resolution
-- Last-write-wins (LWW) hazards
+- Last-write-wins hazards (LWW)
 - Three-way / semantic merge
 - State-based CRDTs (CvRDT)
 - Operation-based CRDTs (CmRDT)

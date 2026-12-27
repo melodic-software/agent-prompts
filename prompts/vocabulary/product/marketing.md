@@ -1,6 +1,6 @@
 # Marketing
 
-## Message and Plan
+## Campaign Plan
 
 - Target segment / target audience (the group of people that the product and its marketing are aimed at)
 - Creative brief (a short document with goal, audience, message, deliverables, dates, and limits)
@@ -15,7 +15,7 @@
 - Gameplay screenshot (a still picture of real play; not a cinematic still or concept art)
 - Custom thumbnail / poster frame (the chosen still that stands for a video before it plays)
 
-## Store Page and Release
+## Storefront Release
 
 - Coming-soon page (a public store page before release)
 - Wishlist and wishlist conversion (a shopper's list of wanted games; sales set against it, so say whether buyers without a wishlist are counted)
@@ -24,7 +24,7 @@
 - Early access vs. advance access (a playable, unfinished game is sold while work goes on vs. buyers of a more expensive edition may start earlier; some stores call both early access)
 - Organic visibility (the store shows the game without payment, because people buy and play it)
 
-## Press and Creators
+## Media Outreach
 
 - Press preview (days before an event when journalists see the games early)
 - Press kit / media kit (one place with facts, pictures, videos, and a contact)

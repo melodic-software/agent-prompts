@@ -8,7 +8,7 @@
 - Vacuously true assertions
 - Frame conditions
 
-## Specification and Model Checking
+## Formal Model Checking
 
 - TLA+ temporal specification and action systems
 - Alloy relational logic and structural modeling
@@ -24,22 +24,28 @@
 - Refinement mapping and stuttering invariance
 - Abstract state machines and protocol specifications
 
-## Automata and Temporal Logic
+## Formal Automata
 
 - Deterministic and nondeterministic finite automata (DFA / NFA)
 - Myhill-Nerode equivalence
 - Büchi automata (omega-regular acceptance)
+- Bisimulation and stuttering simulation
+
+## Temporal Logics
+
 - Linear Temporal Logic (LTL)
 - Computation Tree Logic (CTL)
 - Modal mu-calculus
 - Parity games
-- Bisimulation and stuttering simulation
 
-## Solvers, Program Logics, and Proofs
+## Constraint Solvers
 
-- Boolean satisfiability (SAT) solving
-- Satisfiability Modulo Theories (SMT) solving
+- Boolean satisfiability solving (SAT)
+- Satisfiability Modulo Theories solving (SMT)
 - Symbolic execution and path-constraint generation
+
+## Deductive Program Logics
+
 - Hoare logic (Hoare triples `{P} C {Q}`, weakest preconditions)
 - Separation logic (heap and concurrent ownership)
 - Rely-guarantee reasoning

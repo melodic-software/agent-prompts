@@ -1,6 +1,6 @@
 # Software Architecture
 
-## Complexity and Module Depth
+## Modular Complexity
 
 - Composable primitives
 - Deep vs. shallow modules
@@ -14,7 +14,7 @@
 - Change amplification
 - Unknown unknowns
 
-## Coupling and Cohesion
+## Coupling-Cohesion Principles
 
 - Static connascence (name, type, meaning, position, algorithm)
 - Dynamic connascence (execution, timing, value, identity)
@@ -28,7 +28,7 @@
 - Inversion of control / Hollywood principle ("don't call us, we'll call you": the framework decides when your code runs)
 - Acyclic dependency principle
 
-## Modular and Distributed Topologies
+## Modular Topologies
 
 - Layered architecture (closed vs. open layers, sinkhole anti-pattern)
 - Hexagonal / Ports and Adapters
@@ -38,6 +38,9 @@
 - Microkernel / plugin architecture
 - Pipes-and-filters / pipeline
 - Blackboard architecture
+
+## Distributed Topologies
+
 - Monolith vs. microservices
 - Distributed monolith anti-pattern
 - Database-per-service vs. shared-database coupling
@@ -50,10 +53,10 @@
 - Control plane vs. data plane
 - API composition and gateway aggregation
 
-## Governance and Contracts
+## Architectural Governance
 
 - Quality attributes (ISO/IEC 25010:2023)
-- Architecture Decision Records (ADRs) and architectural trade-off logs
+- Architecture Decision Records / ADRs and architectural trade-off logs
 - One-way vs. two-way doors (irreversible vs. reversible decisions)
 - Architectural quantum
 - Evolutionary fitness functions (atomic, holistic, triggered, continuous)
@@ -61,6 +64,10 @@
 - Runtime unit vs. organizational unit (what runs, such as a C4 container and its components, vs. how code is sorted, such as an assembly, a package, or a folder; one does not follow from the other)
 - Conway's Law and Inverse Conway Maneuver
 - Stream-aligned team cognitive boundaries
+- Source-of-truth split-brain (overlapping authority duplicated across repositories, configs, or stores that drift independently)
+
+## Architectural Contracts
+
 - Contract-first design
 - Schema compatibility modes (backward, forward, full)
 - Consumer-driven contracts

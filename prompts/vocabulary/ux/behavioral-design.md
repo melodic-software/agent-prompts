@@ -5,7 +5,7 @@
 - Fogg Behavior Model (Behavior = Motivation, Ability, Prompt; B=MAP)
 - Action line (threshold where motivation and ability meet)
 - COM-B behavior system (Capability, Opportunity, Motivation)
-- Behavior Change Wheel (BCW) intervention functions (education, training, enablement, environmental restructuring, modeling)
+- Behavior Change Wheel / BCW intervention functions (education, training, enablement, environmental restructuring, modeling)
 - APEASE intervention evaluation (affordability, practicability, effectiveness, acceptability, safety, equity)
 - CREATE Action Funnel (cue, reaction, evaluation, ability, timing, execution drop-off diagnosis)
 - EAST framework (Easy, Attractive, Social, Timely)

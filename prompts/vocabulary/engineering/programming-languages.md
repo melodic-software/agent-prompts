@@ -1,6 +1,6 @@
 # Programming Languages
 
-## Foundations and Semantics
+## Formal Semantics
 
 - Untyped and simply typed lambda calculus
 - Alpha equivalence, beta reduction, and eta conversion
@@ -14,11 +14,11 @@
 - Normalization by evaluation (NbE)
 - Strong normalization vs. Turing completeness
 
-## Type Systems and Polymorphism
+## Type Systems
 
 - Progress and preservation (type soundness)
 - Structural vs. nominal typing
-- Parametric polymorphism (System F) and ad-hoc polymorphism
+- Parametric polymorphism / System F and ad-hoc polymorphism
 - Subtyping and variance (covariant, contravariant, invariant)
 - Algebraic data types (sum and product types)
 - Generalized Algebraic Data Types (GADTs)
@@ -33,7 +33,7 @@
 - Gradual typing and blame tracking
 - Reynolds abstraction theorem (parametricity / free theorems)
 
-## Substructural, Dependent, and Effect Systems
+## Advanced Type Disciplines
 
 - Dependent types (Pi and Sigma types)
 - Refinement types
@@ -44,7 +44,7 @@
 - Algebraic effects and effect handlers
 - Monads and effect tracking
 
-## Evaluation, Control, and Metaprogramming
+## Evaluation Control Flow
 
 - Call-by-value, call-by-name, and call-by-need
 - Strict vs. lazy evaluation and thunks
@@ -52,6 +52,9 @@
 - Continuation-passing style (CPS)
 - First-class and delimited continuations (`shift` / `reset`)
 - Coroutines and generators
+- Dynamic dispatch vs. multiple dispatch
+
+## Metaprogramming
+
 - Hygienic macros and syntax-tree rewriting
 - Staged metaprogramming and quasiquotation
-- Dynamic dispatch vs. multiple dispatch

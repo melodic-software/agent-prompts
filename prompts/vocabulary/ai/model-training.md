@@ -1,11 +1,11 @@
 # Model Training
 
-## Scaling Laws, Corpus Curation, and Context Extension
+## Pretraining Foundations
 
 - Compute-optimal vs. inference-optimal over-training scaling laws
 - Loss-to-downstream capability prediction and scaling-law extrapolation
 - Pretraining corpus curation, domain weighting, and quality filtering
-- Fuzzy deduplication (MinHash-LSH) and exact substring deduplication
+- Fuzzy MinHash-LSH and exact substring deduplication
 - Benchmark decontamination (n-gram and embedding overlap screening)
 - Data-mixture annealing, mid-training curricula, and domain upsampling
 - Tokenizer fertility, vocabulary size, and byte-fallback UTF-8 coverage
@@ -14,7 +14,7 @@
 - Synthetic data generation, verifier rejection sampling, and diversity
 - Model-collapse prevention (human-data mixing and decay monitoring)
 
-## Distributed Pretraining and Optimization Systems
+## Distributed Pretraining
 
 - Distributed 3D parallelism (data, tensor, and pipeline sharding)
 - Replicated data parallelism vs. sharded-state parallelism (ZeRO-style parameter, gradient, and optimizer sharding)
@@ -28,20 +28,23 @@
 - Training stability diagnostics (loss spikes, grad norms, dead experts)
 - Asynchronous fault-tolerant checkpointing and elastic-node recovery
 
-## Post-Training, PEFT, and Preference Alignment
+## Fine-Tuning Adaptation
 
-- Supervised Fine-Tuning (SFT) with loss masking on prompt tokens
-- Parameter-Efficient Fine-Tuning (PEFT): LoRA rank and target modules
-- Quantized adapters (QLoRA 4-bit base, paged optimizers) and DoRA
+- Supervised Fine-Tuning with loss masking on prompt tokens (SFT)
+- Parameter-Efficient Fine-Tuning via LoRA rank and target modules (PEFT)
+- Quantized adapters and DoRA (QLoRA 4-bit base, paged optimizers)
 - Multi-adapter serving composition and zero-latency LoRA weight merging
+
+## Preference Alignment
+
 - Preference alignment via RLHF/PPO with KL-divergence anchoring
 - Direct preference optimization (DPO, KTO unpaired, ORPO reference-free)
-- Outcome Reward Models (ORM) vs. Process Reward Models (PRM)
-- Reinforcement Learning with Verifiable Rewards (RLVR) on code/math
-- Group Relative Policy Optimization (GRPO) without a value critic
+- Outcome Reward Models vs. Process Reward Models (ORM vs. PRM)
+- Reinforcement Learning with Verifiable Rewards on code/math (RLVR)
+- Group Relative Policy Optimization without a value critic (GRPO)
 - On-policy vs. off-policy sampling and reward-model over-optimization
 
-## Distillation, Merging, and Production Training Hygiene
+## Model Consolidation
 
 - Knowledge distillation (logit KL matching and hidden-state alignment)
 - Reasoning-trace distillation (verifier-filtered trajectory transfer)
@@ -49,6 +52,9 @@
 - Alignment tax measurement (safety gains vs. capability regressions)
 - Weight-space model merging (SLERP spherical interpolation, arithmetic)
 - Interference-resolving merges (TIES sign election, DARE delta drop)
+
+## Training Hygiene
+
 - Training-serving skew detection (preprocessing and tokenizer parity)
 - Point-in-time feature-store joins preventing temporal target leakage
 - Dataset lineage manifests, seed logging, and reproducible training

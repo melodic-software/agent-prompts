@@ -1,6 +1,6 @@
 # Product Discovery
 
-## Problem Framing and Strategy
+## Discovery Strategy
 
 - Problem space vs. solution space
 - Outcome over output
@@ -17,13 +17,13 @@
 - User story mapping (backbone → walking skeleton → release slices)
 - EventStorming (big-picture, process-level, design-level)
 
-## Risk and Assumption Testing
+## Assumption Testing
 
 - Four product risks (value, usability, feasibility, viability)
 - Assumption mapping (importance × evidence)
 - Evidence fit (stated preference, observed behavior, and monetary commitment answer different questions; pair observed behavior with participant accounts before inferring intent, and note that static mockups or stated preference cannot prove runtime behavior or retention)
 - Riskiest-assumption testing (RAT)
-- Minimum viable product (MVP) scoping
+- Minimum viable product / MVP scoping
 - Concierge MVP
 - Wizard-of-Oz test
 - Painted-door / fake-door demand test
@@ -45,7 +45,7 @@
 - Fidelity-matched critique (matching review questions to what the artifact actually tests and preventing aesthetic–usability bias in early review)
 - Tracer bullets vs. throwaway spikes (thin end-to-end code meant to stay vs. exploratory code meant to be discarded unless it passes explicit promotion checks for tests, architecture, performance, and maintainability)
 
-## Scoping and Prioritization
+## Scope Shaping
 
 - Fixed time, variable scope
 - Appetite timeboxing (first decide how much time an idea is worth, then shape it to fit)
@@ -53,6 +53,9 @@
 - Explicit no-gos and rabbit-hole de-risking
 - Betting table
 - Thin vertical slices (narrow end-to-end delivery increments of user value, distinct from a representative game-production vertical slice)
+
+## Prioritization
+
 - Cost of Delay and opportunity cost
 - Kano model (basic expectations, performance drivers, delighters)
 - RICE and ICE scoring

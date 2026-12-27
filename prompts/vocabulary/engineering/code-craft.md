@@ -1,6 +1,6 @@
 # Code Craft
 
-## Clean Code and Naming Precision
+## Clean Code Craft
 
 - Intention-revealing domain naming
 - Single-responsibility naming
@@ -33,7 +33,7 @@
 - Message Chains and Middle Man
 - Flag Arguments and Temporal Coupling
 
-## Refactoring Catalog and Structural Hygiene
+## Structural Refactoring
 
 - Behavior-preserving small-step refactoring
 - Extract Function and Inline Function
@@ -49,7 +49,7 @@
 - Mikado Method and dependency-graph refactoring
 - Change-coupling and churn hotspot analysis
 
-## Legacy Seams and Technical Debt
+## Legacy Modernization Seams
 
 - Object seams, link seams, and preprocessing seams
 - Enabling points

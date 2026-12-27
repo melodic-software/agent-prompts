@@ -28,7 +28,7 @@
 - Market sophistication calibration (simple claim → enlarged → mechanism → elaborated → identification)
 - Category framing and contrast positioning
 - Feature-to-benefit laddering ("so what?" chain to user outcome)
-- Voice-of-customer (VoC) message mining and language mirroring
+- Voice-of-customer / VoC message mining and language mirroring
 - Concrete specificity over empty superlatives (replacing marketese with verifiable specifics)
 - Offer framing and price-to-value justification
 - Copy-length calibration (matching copy depth to purchase risk and awareness stage)

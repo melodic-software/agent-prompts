@@ -5,7 +5,7 @@
 - Shared-memory threads
 - Message passing
 - Actor model
-- Communicating Sequential Processes (CSP / channels) and bounded-channel backpressure
+- Communicating Sequential Processes / CSP channels and bounded-channel backpressure
 - Event loop / Reactor pattern
 - Proactor pattern
 - Cooperative vs. preemptive multitasking
@@ -31,9 +31,9 @@
 - Thread confinement and thread-local storage
 - Reentrancy and thread safety
 - Monitor pattern
-- Read-Copy-Update (RCU) and SeqLock
+- Read-Copy-Update / RCU and SeqLock
 
-## Memory Models and Non-Blocking Progress
+## Hardware Memory Models
 
 - Atomic operations
 - Compare-and-Swap (CAS)
@@ -42,20 +42,23 @@
 - Memory ordering (happens-before, seq-cst, acquire-release, relaxed)
 - Memory fences / barriers
 - Store buffers and cache coherency (MESI)
+
+## Non-Blocking Progress
+
 - Progress guarantees (wait-free, lock-free, obstruction-free)
 - ABA problem and tagged pointers
 - Hazard pointers
 - Epoch-based reclamation and Quiescent-State-Based Reclamation (QSBR)
 - Lock-free SPSC, MPSC, and MPMC ring-buffers
 
-## Concurrency Hazards and Verification
+## Concurrency Hazards
 
 - Safety invariants vs. liveness properties
 - Deadlock freedom and Coffman conditions
 - Livelock
 - Starvation and fairness
 - Data race vs. race condition
-- Time-of-check to time-of-use (TOCTOU) race
+- Time-of-check to time-of-use race (TOCTOU)
 - Atomicity violation and order violation
 - Lock contention and lock convoying
 - Priority inversion, priority inheritance, and priority ceiling

@@ -1,6 +1,6 @@
 # Privacy
 
-## Threat Modeling and Principles
+## Privacy Principles
 
 - LINDDUN privacy threat modeling
 - Data Protection Impact Assessments (DPIA)
@@ -12,9 +12,9 @@
 - Transparency and notice
 - Contextual integrity
 
-## Data Classification and Lifecycle
+## Data Lifecycle
 
-- Personally Identifiable Information (PII) vs. sensitive personal data
+- Personally Identifiable Information / PII vs. sensitive personal data
 - Direct vs. indirect identifiers (quasi-identifiers)
 - Data inventory and flow mapping
 - Consent capture, granularity, and withdrawal
@@ -26,7 +26,7 @@
 - Data portability
 - Data residency and cross-border transfer boundaries
 
-## De-Identification and Disclosure Control
+## Disclosure Control
 
 - Pseudonymization vs. anonymization
 - Re-identification and linkage attacks

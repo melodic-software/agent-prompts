@@ -1,38 +1,41 @@
 # Compilers
 
-## Front-End and Intermediate Representations
+## Compiler Front-End
 
-- Lexical analysis (tokenization) and parsing (LL, LR, Pratt)
-- Abstract syntax tree (AST) and concrete syntax tree (CST)
+- Lexical tokenization and parsing (LL, LR, Pratt)
+- Abstract vs. concrete syntax trees (AST vs. CST)
 - Name resolution and symbol tables
 - Incremental query-based compilation architectures
 - Semantic analysis and lowering passes
+
+## Intermediate Representations
+
 - Intermediate representation (IR)
-- Control-flow graph (CFG) and basic blocks
+- Control-flow graphs and basic blocks (CFG)
 - Dominator trees and dominance frontiers
-- Static Single Assignment (SSA) form and phi nodes
+- Static Single Assignment form and phi nodes (SSA)
 - Sea-of-nodes IR
-- Continuation-passing style (CPS) IR
+- Continuation-passing style IR (CPS)
 - Defunctionalization and closure conversion
 - Monomorphization vs. type erasure
 
-## Scalar and Loop Optimizations
+## Middle-End Optimizations
 
 - Constant folding and constant propagation
 - Copy propagation and common subexpression elimination (CSE)
 - Global value numbering (GVN)
 - Partial redundancy elimination (PRE)
-- Dead code elimination (DCE) and unreachable code removal
+- Dead code elimination and unreachable code removal (DCE)
 - Function inlining and devirtualization
 - Tail-call optimization (TCO)
 - Escape analysis and scalar replacement of aggregates (SROA)
 - Points-to and alias analysis for memory disambiguation
 - Loop-invariant code motion (LICM)
-- Loop unrolling, loop fusion, loop tiling (blocking), and strength reduction
+- Loop unrolling, loop fusion, loop tiling / blocking, and strength reduction
 - Auto-vectorization and polyhedral loop optimization
 - Equality saturation and e-graphs
 
-## Code Generation and Verification
+## Code Generation
 
 - Instruction selection (tree tiling, DAG matching)
 - Instruction scheduling and software pipelining
@@ -45,9 +48,9 @@
 - Profile-Guided Optimization (PGO)
 - Translation validation and verified compilation
 
-## Runtime and Adaptive Compilation
+## Adaptive Runtime Compilation
 
-- Ahead-of-Time (AOT) vs. Just-in-Time (JIT) compilation
+- Ahead-of-Time vs. Just-in-Time compilation (AOT vs. JIT)
 - Tiered compilation (interpreter, baseline JIT, optimizing JIT)
 - Method-based vs. tracing JIT compilation
 - On-Stack Replacement (OSR)

@@ -51,7 +51,7 @@
 ## Multi-Surface Patterns
 
 - Compact, comfortable, and spacious density modes
-- List–detail (master–detail) layout
+- List–detail / master–detail layout
 - Split-pane layout
 - Supporting-pane and inspector-drawer shells
 - Fixed vs. intrinsic table column sizing

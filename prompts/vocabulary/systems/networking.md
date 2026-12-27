@@ -1,6 +1,6 @@
 # Networking
 
-## Transport and Application Protocols
+## Network Protocols
 
 - OSI vs. TCP/IP layering
 - IPv4 / IPv6 dual-stack networking and Happy Eyeballs racing
@@ -16,21 +16,24 @@
 - MTU, MSS, and path MTU discovery
 - Nagle's algorithm and delayed ACK interaction
 
-## Addressing, Resolution, and Routing
+## Name Resolution
 
 - Recursive vs. authoritative DNS resolution, TTLs, and negative caching
-- DNSSEC, DNS-over-HTTPS (DoH), and DNS-over-TLS (DoT)
+- DNSSEC, DNS-over-HTTPS, and DNS-over-TLS (DoH, DoT)
 - Split-horizon DNS
+- Service discovery (DNS-based vs. registry-based)
+
+## Network Routing
+
 - Anycast vs. unicast vs. multicast
 - BGP routing and convergence
 - NAT and carrier-grade NAT (CGNAT)
 - CIDR and subnetting
 - Private peering vs. public internet egress
-- Service discovery (DNS-based vs. registry-based)
 
-## Proxies, Load Balancing, and Gateways
+## Load Balancing
 
-- L4 (transport) vs. L7 (application) load balancing
+- L4 vs. L7 load balancing (transport vs. application)
 - Reverse proxy vs. forward proxy
 - API gateway
 - Service mesh data plane vs. control plane
@@ -41,7 +44,7 @@
 - Connection pooling and keep-alive reuse
 - Active health checks vs. passive outlier detection
 
-## Congestion, Flow Control, and Resilience
+## Transport Resilience
 
 - Congestion control (CUBIC, BBR, ECN, and L4S)
 - End-to-end flow control (receive windows)
@@ -53,7 +56,7 @@
 - Idempotent retry safety and hedged requests
 - Delta encoding and wire compression
 
-## Socket and Edge Mechanics
+## Socket Mechanics
 
 - Non-blocking sockets and event-readiness I/O multiplexing
 - Listen backlog and SYN flood queuing

@@ -1,6 +1,6 @@
 # Game Art Styles
 
-## Drawn and Graphic Looks
+## Graphic Looks
 
 - Hand-drawn animation look / traditional animation (outlined, flat-colored figures in front of painted backgrounds)
 - Rubber-hose look (American cartoons of the 1920s and early 1930s: tube limbs without elbows or knees, pie-cut eyes, constant swinging curves)
@@ -13,7 +13,7 @@
 - Black-and-white manga look (ink lines of varying weight, solid blacks, speed lines, and screentone: grays made of printed dots or lines)
 - Silhouette look (figures or scenery as solid shapes, usually black, with little or no inner detail, against a sparse or paler background)
 
-## Painted and Handmade Looks
+## Handcrafted Looks
 
 - Hand-painted 2D scenery in parallax layers (painted pictures behind each other, sliding at different speeds to give depth)
 - Flat layers with atmospheric perspective (clean shapes stacked by distance, each layer paler and closer to the sky color)
@@ -37,7 +37,7 @@
 - Cartoon figures in a real-looking place (smooth drawn figures against rough lifelike scenery; the clash is the idea)
 - Neon vector look (bright glowing lines on black, after the vector displays of early arcade games)
 
-## Chosen Pixel and Coarse 3D Looks
+## Low-Resolution Looks
 
 - Hi-bit pixel art (pixel art beyond the limits of 8-, 16-, and 32-bit consoles: higher resolution, wide screen, more visual complexity)
 - Pixel art with dynamic lighting (flat sprites under computed lights, shadows, and fog)

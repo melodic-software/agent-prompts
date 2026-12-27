@@ -41,7 +41,7 @@
 - Painted-in light (highlights and folds are part of the surface and stay when the lamp or camera moves)
 - Solid blacks / spotted blacks (areas filled with pure black, placed across the picture to give depth, set the mood, and lead the eye)
 - Hatched shade / cross-hatching (strokes side by side or crossing; darker means more strokes, with no gray between)
-- Printed dots (halftone) vs. dithered squares (round dots of changing size vs. equal squares of changing number)
+- Halftone printed dots vs. dithered squares (round dots of changing size vs. equal squares of changing number)
 
 ## Surface
 

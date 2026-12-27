@@ -1,6 +1,6 @@
 # Container Orchestration
 
-## Container Images and Runtime Hardening
+## Container Runtime
 
 - OCI immutable image layers, content-addressable digests, and overlays
 - Multi-stage builds stripping compilers and build tools from runtime images
@@ -9,11 +9,11 @@
 - Ephemeral debug containers attaching to minimal namespaces on demand
 - Non-root UID execution, read-only root filesystems, and scratch mounts
 - Image signature verification, digest pinning, and admission provenance
-- CPU and memory resource requests (scheduling) vs. limits (enforcement)
+- CPU and memory resource requests vs. limits (scheduling vs. enforcement)
 - Workload QoS eviction classes (guaranteed, burstable, best-effort)
 - Memory OOM-kill recovery vs. CPU bandwidth quota throttling tail spikes
 
-## Control Plane, Scheduling, and Placement
+## Cluster Scheduling
 
 - Declarative level-triggered control-plane reconciliation loops
 - Watch caches, informers, and periodic resync convergence
@@ -27,7 +27,7 @@
 - Cluster node autoscaling triggered by pending unschedulable workloads
 - Descheduling and bin-packing defragmentation rebalancing fragmented nodes
 
-## Lifecycle, Probes, and Autoscaling
+## Workload Lifecycle
 
 - Startup, readiness, and liveness probes (liveness free of external deps)
 - Init containers completing ordered pre-flight setup before main startup
@@ -35,21 +35,30 @@
 - Readiness-gate traffic detachment before graceful `SIGTERM` delivery
 - Pre-stop lifecycle hooks absorbing endpoint-propagation lag during drain
 - Termination grace periods bounding clean drain before forced `SIGKILL`
+
+## Workload Autoscaling
+
 - Horizontal replica autoscaling on utilization and custom request metrics
 - Vertical resource right-sizing without conflicting with horizontal scalers
 - Event-driven scale-to-zero and queue-depth worker autoscaling
 - Autoscaling stabilization windows, cooldown hysteresis, and damping
 
-## Cluster Networking, Stateful Storage, and Multi-Tenancy
+## Cluster Networking
 
-- Container Network Interface (CNI) overlay vs. routable underlay IPAM
+- Container Network Interface overlay vs. routable underlay IPAM (CNI)
 - In-kernel `eBPF` datapath routing replacing linear packet rule chains
 - Sidecar-proxy vs. node-level ambient service mesh for transparent mTLS
 - Short-lived workload identity certificates (automated X.509 mTLS rotation)
 - Layer-7 gateway traffic splitting and default-deny network policies
+
+## Cluster Multi-Tenancy
+
 - Validating and mutating admission control webhooks enforcing policy
 - Soft multi-tenancy (namespace quotas, limit ranges, RBAC)
 - Hard multi-tenancy (sandboxed microVM runtimes, dedicated clusters)
-- Container Storage Interface (CSI) dynamic provisioning and volume claims
+
+## Stateful Storage
+
+- Container Storage Interface dynamic provisioning and volume claims (CSI)
 - Volume snapshot classes, online volume expansion, and graceful node drain
 - Ordered stateful workload identities, peer discovery, and drain fencing

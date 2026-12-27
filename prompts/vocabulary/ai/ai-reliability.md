@@ -10,18 +10,21 @@
 - Nondeterminism and sampling-temperature sensitivity
 - Silent context-truncation degradation on long inputs
 
-## Routing, Fallbacks, and Output Repair
+## Request Routing
 
-- Calibrated abstention and selective deferral
-- Fail-closed truncated-evidence verification
 - Model routing and confidence-based cascading
 - Multi-provider failover and hedged request routing
 - Fallback chains and graceful deterministic degradation
 - Evidence-bound fallback verification (observed proof required before fallback)
+
+## Output Recovery
+
+- Calibrated abstention and selective deferral
+- Fail-closed truncated-evidence verification
 - Structured-output schema validation and repair loops
 - Streaming partial-response recovery and idempotent retries
 
-## Runtime Resilience and Cost Governance
+## Serving Governance
 
 - Upstream model-version pinning and silent-drift detection
 - Shadow deployment and canary prompt rollouts

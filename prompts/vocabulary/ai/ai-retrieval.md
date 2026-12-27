@@ -1,6 +1,6 @@
 # AI Retrieval
 
-## Ingestion and Chunking Craft
+## Chunking Strategy
 
 - Layout-aware document extraction (OCR, tables, code)
 - Semantic chunking and structural boundary integrity
@@ -8,15 +8,18 @@
 - Fixed-size vs. recursive chunking
 - Hierarchical parent-child chunking
 - Chunk overlap tuning
+- Late chunking
+
+## Corpus Indexing
+
 - Metadata enrichment (URI, timestamp, section path, ACL scope)
 - Contextual retrieval (document-situated chunk prefixes)
-- Late chunking
 - Multi-representation indexing (summary-to-source mapping)
 - Matryoshka representation embeddings (adaptive dimensionality)
 - Embedding model version swaps and dual-index re-embedding
 - Incremental re-indexing, tombstoning, and staleness invalidation
 
-## Query Transformation and Retrieval Pipelines
+## Retrieval Pipelines
 
 - Conversational query reformulation and coreference resolution
 - Multi-query decomposition
@@ -29,7 +32,7 @@
 - Context-window packing and near-duplicate deduplication
 - Lost-in-the-middle context ordering
 
-## Decoupled Retrieval and Grounding Evaluation
+## Grounding Evaluation
 
 - Groundedness and faithfulness to retrieved evidence
 - Answer relevance

@@ -1,6 +1,6 @@
 # Retention Mechanics
 
-## Retention Loops and Growth Accounting
+## Retention Dynamics
 
 - Activation event and cohort activation rate
 - Core value loop
@@ -13,16 +13,19 @@
 - Legitimate accrued-value retention (stored data, workflows, history)
 - Multi-player and collaborative network pull
 
-## Pricing, Packaging, and Expansion
+## Pricing Architecture
 
 - Van Westendorp Price Sensitivity Meter (PSM)
 - Gabor–Granger price-demand elasticity survey
-- Willingness-to-pay (WTP) conjoint and MaxDiff analysis
+- Willingness-to-pay / WTP conjoint and MaxDiff analysis
 - Value-metric selection (usage, seat, or outcome alignment)
 - Good–Better–Best packaging fences
-- Price elasticity and purchasing-power parity (PPP) localization
+- Price elasticity and purchasing-power parity / PPP localization
 - Two-part tariffs (platform base fee plus metered usage)
-- Net Revenue Retention (NRR) and Gross Revenue Retention (GRR)
+- Net Revenue Retention / NRR and Gross Revenue Retention / GRR
+
+## Plan Expansion
+
 - Product-Qualified Leads (PQLs)
 - Contextual upsell at the moment of need
 - Soft paywall vs. hard paywall
@@ -35,7 +38,7 @@
 - Voluntary downgrade and pause-subscription options
 - Transparent renewal and billing reminders
 
-## Lifecycle Messaging and Notification Hygiene
+## Lifecycle Messaging
 
 - External trigger choreography
 - Frequency capping
@@ -47,7 +50,7 @@
 - Periodic value-summary recaps
 - Lifecycle-stage audience segmentation
 
-## Churn Prevention and Win-Back
+## Churn Recovery
 
 - Early churn-risk leading signals
 - Involuntary churn and graceful dunning recovery

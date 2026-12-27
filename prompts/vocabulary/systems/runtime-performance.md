@@ -1,6 +1,6 @@
 # Runtime Performance
 
-## Latency, Tail, and Analytical Models
+## Latency Economics
 
 - Request and frame budgets
 - Latency vs. throughput vs. bandwidth
@@ -11,6 +11,9 @@
 - Time-to-first-byte (TTFB)
 - Amortization and steady-state throughput
 - I/O-bound vs. compute-bound workloads
+
+## Analytical Models
+
 - Little's Law (`L = λW`)
 - Amdahl's Law and Gustafson's Law
 - Universal Scalability Law (USL — contention and coherency penalty)
@@ -19,7 +22,7 @@
 - Roofline model (compute-bound vs. memory-bandwidth-bound)
 - Worst-case scaling on adversarial inputs and critical path analysis
 
-## CPU and Cache Hardware Sympathy
+## Hardware Sympathy
 
 - CPU cache hierarchy (L1i/L1d, L2, L3, TLB)
 - Page faults, TLB shootdowns, and huge pages
@@ -35,12 +38,12 @@
 - Thermal and power throttling
 - Context-switch cache pollution
 
-## I/O and Compute Efficiency
+## Hot-Path Efficiency
 
 - Allocation-free hot paths
 - Memory retention leaks (lapsed listeners, unbounded caches, closure capture)
 - Zero-copy I/O (`sendfile` / splice semantics)
-- Vectored (scatter-gather) I/O
+- Vectored I/O (scatter-gather)
 - Memory-mapped I/O (`mmap` page-fault tradeoffs)
 - Ring-buffer asynchronous I/O
 - Buffered vs. direct I/O
@@ -51,13 +54,16 @@
 - Lazy vs. eager evaluation and bounded memoization
 - Zero-allocation serialization / deserialization parsing
 
-## Profiling and Benchmarking
+## Runtime Profiling
 
 - On-CPU vs. off-CPU profiling (blocking, lock waits, I/O, scheduler delay)
 - Sampling vs. instrumentation profilers (observer effect, safepoint bias)
 - Flamegraphs and differential flamegraphs
 - Heap and allocation profiling
 - Hardware performance counters (IPC, LLC/TLB misses, branch mispredicts)
+
+## Performance Benchmarking
+
 - Coordinated omission
 - Open-loop vs. closed-loop load generation
 - Warmup, steady-state measurement, variance, and confidence intervals

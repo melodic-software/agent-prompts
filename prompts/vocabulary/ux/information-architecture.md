@@ -47,7 +47,7 @@
 
 - Faceted navigation
 - Multi-filter boolean composition (OR within a facet, AND across facets)
-- Interactive (auto-apply) vs. batch (explicit-apply) filtering tradeoffs
+- Interactive vs. batch filtering tradeoffs (auto-apply vs. explicit-apply)
 - Facet prioritization and progressive truncation (high-utility facets first, in-facet search for long lists)
 - Live facet result counts
 - Zero-count facet suppression (preventing dead-end filter combinations)

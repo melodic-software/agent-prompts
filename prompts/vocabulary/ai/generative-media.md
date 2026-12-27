@@ -1,19 +1,19 @@
 # Generative Media
 
-## Diffusion, Flow Matching, and Generative Backbones
+## Generative Backbones
 
 - Pixel-space vs. latent-space diffusion and VAE latent compression
 - VAE channel capacity, fine-detail artifacts, and tiled decoding
 - Flow matching and rectified-flow straight ODE velocity trajectories
-- Diffusion Transformers (DiT / MMDiT) vs. U-Net denoising backbones
+- U-Net vs. Diffusion Transformer denoising backbones (convolutional vs. DiT / MMDiT)
 - Noise schedules (linear, cosine, log-SNR, resolution-shifted steps)
 - Deterministic ODE vs. stochastic SDE solvers (DDIM, Euler, DPM++)
 - Few-step consistency, adversarial, and trajectory distillation
-- Classifier-Free Guidance (CFG) fidelity-vs.-diversity tradeoffs
+- Classifier-Free Guidance fidelity-vs.-diversity tradeoffs (CFG)
 - Negative prompting, dynamic thresholding, and guidance distillation
 - Native aspect-ratio bucketing and multi-resolution position scaling
 
-## Spatial Control, Editing, and Consistency Workflows
+## Controllable Synthesis
 
 - Spatial conditioning adapters (depth, edge, pose, normal, mask maps)
 - Multi-adapter weighting, step scheduling, and conflict resolution
@@ -26,21 +26,27 @@
 - Seed determinism, hardware numeric variance, and prompt sweeps
 - Character and asset turnaround sheets with multi-view consistency
 
-## Spatiotemporal Video, Neural Audio, and 3D Synthesis
+## Video Synthesis
 
 - Spatiotemporal video synthesis (3D causal VAEs, temporal attention)
 - Temporal coherence, identity persistence, and physics plausibility
 - Motion-trajectory, optical-flow, and explicit camera-path conditioning
 - Keyframe interpolation, video restyling, and autoregressive extension
-- Neural audio codecs using Residual Vector Quantization (RVQ) tokens
+
+## Neural Audio Synthesis
+
+- Neural audio codecs using Residual Vector Quantization tokens (RVQ)
 - Autoregressive and flow-matching speech synthesis (prosody, cloning)
 - Conditional music, stem accompaniment, and video-synced Foley synthesis
 - Audio-visual lip-sync and transient beat-alignment conditioning
+
+## Generative 3D Synthesis
+
 - Generative 3D multi-view diffusion priors and Score Distillation (SDS)
 - Neural radiance fields and 3D Gaussian-splat priors from sparse views
 - Generative-3D mesh topology gaps (retopology, UV seams, de-lighting)
 
-## Perceptual Evaluation and Provenance Hygiene
+## Perceptual Evaluation
 
 - Distributional image quality metrics (FID and Kernel Inception KID)
 - Prompt-alignment and aesthetic preference reward scoring
@@ -48,9 +54,12 @@
 - Audio generation metrics (FAD, speaker similarity, speech WER)
 - Artifact triage (anatomy errors, text legibility, 3D Janus faces)
 - AI slop (low-quality generated content, often with errors, that nobody asked for)
+
+## Provenance Hygiene
+
 - Style-memorization, near-duplicate, and licensing-provenance audits
 - Synthetic-media provenance hygiene (watermarks, parameter manifests)
-- Content-credential (C2PA) cryptographic edit-chain provenance manifests
+- Content-credential cryptographic edit-chain provenance manifests (C2PA)
 
 ## Multi-Model Draft Governance
 

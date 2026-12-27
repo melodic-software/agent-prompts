@@ -36,23 +36,26 @@
 - Domain invariants
 - Preemptive pluralization
 
-## Application and Persistence Patterns
+## Application Layer Patterns
 
 - Transaction script
 - Table module
 - Domain model
+- Service layer
+- Data Transfer Object (DTO)
+- View model
+- Registry
+
+## Persistence Mapping Patterns
+
 - Active Record
 - Data Mapper
 - Unit of Work
 - Identity Map
 - Gateway
-- Data Transfer Object (DTO)
-- View model
 - Lazy load vs. eager load
-- Registry
-- Service layer
 
-## Read/Write Separation and Event State
+## Event-Sourced Read-Write Models
 
 - Command Query Responsibility Segregation (CQRS)
 - Event sourcing
@@ -64,7 +67,7 @@
 - Event versioning
 - Idempotent projections
 
-## Structural and Algebraic State Safety
+## Type-Safe State Modeling
 
 - Explicit finite state machine (FSM)
 - Statecharts (hierarchical states, orthogonal regions, guards)

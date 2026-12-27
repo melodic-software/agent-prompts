@@ -1,6 +1,6 @@
 # Information Retrieval
 
-## Indexing and Text Analysis
+## Text Indexing
 
 - Inverted index
 - Posting lists, skip pointers, and compression (Elias-Fano, PForDelta)
@@ -17,7 +17,7 @@
 - Positional / phrase indexes
 - Columnar field storage
 
-## Lexical Retrieval and Scoring
+## Lexical Retrieval
 
 - Boolean retrieval
 - Vector space model
@@ -32,7 +32,7 @@
 - Faceted filtering and aggregations
 - Pre-filtering vs. post-filtering
 
-## Dense Vector and Hybrid Retrieval
+## Hybrid Vector Retrieval
 
 - Dense vector embeddings
 - Bi-encoder vs. cross-encoder
@@ -42,15 +42,15 @@
 - Hierarchical Navigable Small World (HNSW)
 - Disk-resident graph ANN (DiskANN / Vamana)
 - Inverted File Index (IVF)
-- Product Quantization (PQ), Scalar Quantization (SQ), binary quantization
+- Product, Scalar, and binary vector quantization (PQ, SQ)
 - Hybrid lexical and dense retrieval
 - Reciprocal Rank Fusion (RRF)
 - Linear score normalization
-- Multi-stage retrieval and learning-to-rank (LTR, LambdaMART) reranking
-- Maximal Marginal Relevance (MMR) result diversification
+- Multi-stage retrieval and learning-to-rank reranking (LTR, LambdaMART)
+- Maximal Marginal Relevance result diversification (MMR)
 - Filtered ANN recall degradation
 
-## Relevance Evaluation and Operations
+## Relevance Evaluation
 
 - Binary and graded relevance judgments
 - Precision@k and Recall@k
@@ -61,5 +61,8 @@
 - Query latency vs. recall tradeoff
 - Offline evaluation vs. Team Draft online interleaving
 - Click position-bias debiasing via Inverse Propensity Scoring (IPS)
+
+## Search Operations
+
 - Index-alias blue-green reindexing
-- Near-real-time (NRT) refresh intervals
+- Near-real-time refresh intervals (NRT)

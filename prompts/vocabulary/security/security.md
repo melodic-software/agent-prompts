@@ -1,6 +1,6 @@
 # Security
 
-## Principles and Threat Modeling
+## Security Principles
 
 - Principle of Least Privilege
 - Defense in Depth
@@ -14,6 +14,9 @@
 - Untrusted-data framing (separating control plane from data plane)
 - Secure by design and secure by default
 - Immutable audit logs
+
+## Threat Modeling
+
 - Explicit trust boundaries and attack surface minimization
 - Data-flow diagrams (DFDs)
 - STRIDE and PASTA threat modeling
@@ -21,7 +24,7 @@
 - CVE reachability analysis, EPSS scoring, and VEX exploitability triage
 - Compensating controls for legacy trust zones
 
-## Web, API, and Injection Vulnerabilities
+## Application Vulnerabilities
 
 - SQL injection and parameterized queries
 - OS command injection
@@ -30,16 +33,16 @@
 - Context-aware output encoding
 - Input canonicalization and allowlist validation
 - Cross-Site Scripting (XSS — reflected, stored, DOM)
-- Content Security Policy (CSP) and Trusted Types
+- Content Security Policy / CSP and Trusted Types
 - Cross-Site Request Forgery (CSRF — `SameSite`, `Origin`, tokens)
 - Server-Side Request Forgery (SSRF — egress allowlists, DNS rebinding, metadata)
-- XML External Entity (XXE) injection prevention
+- XML External Entity injection prevention (XXE)
 - Open redirect
 - Clickjacking and framing protection
 - Browser security headers (`HSTS`, `COOP`, `COEP`, `CORP`)
 - CORS misconfiguration
 
-## Parsing, Protocol, and Systems Flaws
+## Runtime Vulnerabilities
 
 - Path traversal and symlink races
 - Unsafe deserialization
@@ -51,7 +54,7 @@
 - Replay attacks
 - Algorithmic complexity denial of service
 
-## Execution and Tenant Isolation
+## Runtime Isolation
 
 - Execution sandboxing
 - Process, namespace, and cgroup isolation
@@ -70,5 +73,5 @@
 - Signed build provenance and supply-chain integrity levels (SLSA)
 - Hermetic reproducible builds
 - Artifact signing and verification
-- Dynamic Application Security Testing (DAST) and runtime security probing
+- Dynamic Application Security Testing / DAST and runtime security probing
 - Security scanning pipelines (SAST, IAST, SCA, secret scanning)
