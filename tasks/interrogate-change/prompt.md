@@ -21,11 +21,12 @@ Interrogate `TARGET_CHANGE` by pitting `ADVERSARY_COUNT` independent adversaries
 
 3. **Independently verify and consolidate:**
    - Rerun every reported command yourself in a clean isolated verification environment against `TARGET_CHANGE`, applying the same scoped uncommitted changes (staged, unstaged, and scoped untracked files) plus the finding's repro files before rerunning so working-tree findings reproduce reliably instead of being falsely dropped.
-   - Keep a finding only when your rerun reproduces the failure and that failure actually breaks the restated intent. Drop every claim that fails to reproduce, was not run, or does not violate intent.
+   - Keep a finding only when your rerun reproduces the failure and that failure actually breaks the restated intent. Drop every claim that fails to reproduce, was not run despite an available execution environment, or does not violate intent; track checks that could not execute (for example, untrusted PR code without an unprivileged sandbox) separately under **Unverified** rather than dropping them silently.
    - Merge findings that share the same root cause while keeping every distinct verified finding across all adversaries (adversaries surface complementary blind spots, so do not pick a single winning adversary).
    - Remove all temporary adversary worktrees, branches, and scratch repros before closing out, leaving the repository clean.
 
 4. **Deliver the verdict:**
    - **Intent:** The concise restatement of what `TARGET_CHANGE` is supposed to do.
-   - **Verified Findings:** For each surviving finding, report its title, the exact command, verbatim output, expected behavior per the stated intent, and which adversary (or adversaries) found it. Write `no verified findings` when none survive.
+   - **Verified Findings:** For each surviving finding, report its title, the exact command, verbatim output, expected behavior per the stated intent, and which adversary (or adversaries) found it. Write `no verified findings` only when adversaries actually executed probes and none broke intent; if runtime checks could not execute, state explicitly that runtime verification was `UNVERIFIED`.
+   - **Unverified:** List each runtime check or adversary probe that could not be executed (for example, untrusted PR code blocked from running without an unprivileged sandbox) and why; write `none` when all planned probes executed.
    - **Dropped:** For each adversary, report the count of dropped findings and the reason each was dropped.
