@@ -118,7 +118,6 @@ function appendCompactTaskSources(lines: string[], ctx: AssemblyContext, base: s
       `- Task harness overlay (auto-detect): if running in [${availableOverlays.join(", ")}], also fetch \`${base}/tasks/${item.slug}/harnesses/<runtime-slug>.md\``,
     );
   }
-  for (const ref of item.references) lines.push(`- Reference: ${base}/${ref.path}`);
 }
 
 function appendCompactSources(lines: string[], ctx: AssemblyContext, base: string): void {
@@ -248,9 +247,6 @@ function buildInlinePrompt(ctx: AssemblyContext): string {
   if (ctx.vocabDocs.length > 0) sections.push(buildVocabInlineSection(ctx.vocabDocs));
   if (ctx.taskOverlay) {
     sections.push(`## Task harness overlay (${effective.harness})\n\n${ctx.taskOverlay.trim()}`);
-  }
-  for (const ref of item.references) {
-    sections.push(`## Reference (${ref.path})\n\n${ref.content.trim()}`);
   }
   return sections.join("\n\n---\n\n").trim();
 }

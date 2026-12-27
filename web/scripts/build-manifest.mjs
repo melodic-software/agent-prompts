@@ -208,37 +208,6 @@ function parseAttribution(readme) {
   };
 }
 
-function stripQuotes(value) {
-  return value.trim().replace(/^["']|["']$/g, "");
-}
-
-function parseMetaEntry(trimmed, meta, references, inRefs) {
-  if (trimmed === "references:") return true;
-  if (inRefs && trimmed.startsWith("- ")) {
-    const val = stripQuotes(trimmed.slice(2));
-    if (val) references.push(val);
-    return true;
-  }
-  const kv = /^([a-zA-Z0-9_]+):\s*(.+)$/.exec(trimmed);
-  if (kv?.[1] && kv[2]) meta[kv[1]] = stripQuotes(kv[2]);
-  return false;
-}
-
-function parseSimpleMetaYaml(filePath) {
-  if (!fs.existsSync(filePath)) return {};
-  const meta = {};
-  const references = [];
-  let inRefs = false;
-
-  for (const line of fs.readFileSync(filePath, "utf8").split(/\r?\n/)) {
-    const trimmed = line.trim();
-    if (!trimmed || trimmed.startsWith("#")) continue;
-    inRefs = parseMetaEntry(trimmed, meta, references, inRefs);
-  }
-  if (references.length > 0) meta.references = references;
-  return meta;
-}
-
 function readCategoryMap(ctx) {
   const catMap = new Map();
   for (const line of ctx.readText("tasks/README.md").split(/\r?\n/)) {
@@ -305,22 +274,6 @@ function parseReadmeParams(readmeLines) {
   return params;
 }
 
-function readTaskReferences(taskRealDir, slug, rawRefs) {
-  if (!Array.isArray(rawRefs)) return [];
-  return rawRefs
-    .map((refRel) => {
-      const candidate = assertLexicalContainment(
-        taskRealDir,
-        path.resolve(taskRealDir, refRel),
-        `task directory tasks/${slug}`,
-      );
-      if (!fs.existsSync(candidate)) return null;
-      const safeAbs = assertContainedPath(taskRealDir, candidate, `task directory tasks/${slug}`);
-      return { path: `tasks/${slug}/${refRel}`, content: fs.readFileSync(safeAbs, "utf8") };
-    })
-    .filter(Boolean);
-}
-
 function readContainedFileIfExists(rootRealDir, fileName, label) {
   const candidate = path.join(rootRealDir, fileName);
   if (!fs.existsSync(candidate)) return null;
@@ -344,10 +297,6 @@ function buildTaskPrompt(ctx, tasksRoot, slug, catMap) {
   const primaryFile = promptMd === null ? "verbatim.md" : "prompt.md";
   const { sourceLabel, sourceUrl } = parseAttribution(readme);
   const catInfo = catMap.get(slug) ?? { category: "Other", slot: "Task" };
-  const metaCandidate = path.join(taskRealDir, "meta.yaml");
-  const meta = fs.existsSync(metaCandidate)
-    ? parseSimpleMetaYaml(assertContainedPath(taskRealDir, metaCandidate, taskLabel))
-    : {};
 
   return {
     slug,
@@ -356,9 +305,6 @@ function buildTaskPrompt(ctx, tasksRoot, slug, catMap) {
     summary: parseReadmeSummary(readmeLines),
     category: catInfo.category,
     slot: catInfo.slot,
-    status: meta.status === "deprecated" ? "deprecated" : "active",
-    supersededBy: meta.supersededBy ?? null,
-    deprecationNote: meta.deprecationNote ?? null,
     sourceLabel,
     sourceUrl,
     updatedAt: ctx.gitLastDate(`tasks/${slug}`),
@@ -369,7 +315,6 @@ function buildTaskPrompt(ctx, tasksRoot, slug, catMap) {
     verbatimMd,
     harnesses: readTaskHarnesses(ctx, slug),
     params: parseReadmeParams(readmeLines),
-    references: readTaskReferences(taskRealDir, slug, meta.references),
   };
 }
 
@@ -424,9 +369,6 @@ function buildWorkflowPrompts(ctx) {
       summary,
       category: "Workflows",
       slot: "Task",
-      status: "active",
-      supersededBy: null,
-      deprecationNote: null,
       sourceLabel: "Built-in workflow",
       sourceUrl: "",
       updatedAt: ctx.gitLastDate(workflowRef),
@@ -447,7 +389,6 @@ function buildWorkflowPrompts(ctx) {
           presets: [],
         },
       ],
-      references: [],
     };
   });
 }
@@ -481,20 +422,20 @@ function readRuleDoc(ctx, relPath, group, customTitle, bindAction) {
   };
 }
 
-function buildRulesDocs(ctx, adapterFiles) {
+function buildRulesDocs(ctx, adapterFiles, workflowPrompts) {
+  const workflowSlugByPath = new Map(workflowPrompts.map((p) => [p.primaryPath, p.slug]));
+  const openWorkflowAction = (relPath) => {
+    const slug = workflowSlugByPath.get(relPath);
+    return slug ? { type: "open-prompt", slug, label: "Compose this workflow" } : null;
+  };
   const rulesDocs = [readRuleDoc(ctx, "prompts/ROOT.md", "Core rules")];
   for (const f of ctx.listSortedMarkdown("prompts/references")) {
-    rulesDocs.push(readRuleDoc(ctx, `prompts/references/${f}`, "References"));
+    const relPath = `prompts/references/${f}`;
+    rulesDocs.push(readRuleDoc(ctx, relPath, "References", null, openWorkflowAction(relPath)));
   }
   for (const f of ctx.listSortedMarkdown("prompts/workflows")) {
-    const stem = f.slice(0, -3);
-    rulesDocs.push(
-      readRuleDoc(ctx, `prompts/workflows/${f}`, "Workflows", null, {
-        type: "open-prompt",
-        slug: `workflow-${stem}`,
-        label: "Compose this workflow",
-      }),
-    );
+    const relPath = `prompts/workflows/${f}`;
+    rulesDocs.push(readRuleDoc(ctx, relPath, "Workflows", null, openWorkflowAction(relPath)));
   }
   for (const file of adapterFiles) {
     const slug = file.slice(0, -3);
@@ -524,16 +465,17 @@ export function loadManifestFromRepo(targetRepoDir, options = {}) {
     .map((d) => d.name)
     .sort((a, b) => a.localeCompare(b));
 
+  const workflowPrompts = buildWorkflowPrompts(ctx);
   const prompts = [
     ...taskDirs.map((slug) => buildTaskPrompt(ctx, tasksRoot, slug, catMap)),
-    ...buildWorkflowPrompts(ctx),
+    ...workflowPrompts,
   ];
 
   const adapterFiles = ctx
     .listSortedMarkdown("adapters")
     .filter((f) => f !== "README.md" && f !== "_template.md");
 
-  const rulesDocs = buildRulesDocs(ctx, adapterFiles);
+  const rulesDocs = buildRulesDocs(ctx, adapterFiles, workflowPrompts);
   const { vocabDomains, vocabularies, vocabPresets, vocabFlows, vocabularyIndex } = buildVocabData(
     ctx,
     { readRuleDoc, firstLineTitle, parseReadmeSummary },

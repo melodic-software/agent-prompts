@@ -40,7 +40,6 @@ export function formatPromptList(items: readonly PromptItem[], json: boolean): s
         summary: item.summary,
         category: item.category,
         slot: item.slot,
-        status: item.status,
         primaryPath: item.primaryPath,
         params: item.params.map((param) => ({ name: param.name, default: param.default })),
       })),

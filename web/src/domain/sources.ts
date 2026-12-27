@@ -41,9 +41,6 @@ export function createGeneralSessionItem(headSha: string): PromptItem {
       "Standing universal operating rules with your active profile defaults and an optional ad-hoc task brief.",
     category: "Universal",
     slot: "Standalone",
-    status: "active",
-    supersededBy: null,
-    deprecationNote: null,
     sourceLabel: "Built-in starter",
     sourceUrl: "",
     updatedAt: headSha || "latest",
@@ -71,7 +68,6 @@ export function createGeneralSessionItem(headSha: string): PromptItem {
         presets: [],
       },
     ],
-    references: [],
   };
 }
 
@@ -116,9 +112,6 @@ function buildTaskSourceFiles(item: PromptItem): Record<string, SourceFileEntry>
   if (item.readmeMd) map["README.md"] = { path: taskPath("README.md"), content: item.readmeMd };
   for (const [slug, content] of Object.entries(item.harnesses)) {
     map[`harnesses/${slug}.md`] = { path: taskPath(`harnesses/${slug}.md`), content };
-  }
-  for (const ref of item.references) {
-    map[ref.path] = { path: item.isLocal ? null : ref.path, content: ref.content };
   }
   return map;
 }

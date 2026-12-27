@@ -182,7 +182,6 @@ describe("rendered views", () => {
       prompts: [sample],
       selectedSlug: sample.slug,
       inComposer: true,
-      showDeprecated: false,
       onClose() {},
       onSelect() {},
     });
@@ -199,7 +198,6 @@ describe("rendered views", () => {
       prompts: [],
       selectedSlug: "",
       inComposer: false,
-      showDeprecated: false,
       onClose() {},
       onSelect() {},
     });

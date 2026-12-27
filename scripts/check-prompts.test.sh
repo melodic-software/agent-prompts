@@ -8,8 +8,11 @@ REPO_ROOT="$(cd -- "$SCRIPT_DIR/.." && pwd)"
 readonly REPO_ROOT
 readonly VALIDATOR="$SCRIPT_DIR/check-prompts.sh"
 readonly RAW_BASE="https://raw.githubusercontent.com/melodic-software/agent-prompts/main"
+unset CHECK_PROMPTS_RAW_BASE_URL GITHUB_REPOSITORY
 
 source "$SCRIPT_DIR/check-test-lib.sh"
+# shellcheck source=lib/check-isolation-tests.sh
+source "$SCRIPT_DIR/lib/check-isolation-tests.sh"
 # shellcheck source=lib/check-starters-tests.sh
 source "$SCRIPT_DIR/lib/check-starters-tests.sh"
 
@@ -308,6 +311,25 @@ test_static_model_tokens() {
   dir="$(run_case_dir model-token-fable)"
   printf '\nUse claude-fable-5-2 as the judge.\n' >>"$dir/tasks/sample-task/harnesses/claude-code.md"
   assert_fail_match "Fable model ID in claude-code harness overlay fails" \
+    "static model token" \
+    --prompts-dir "$dir/prompts"
+
+  dir="$(run_case_dir model-token-grok)"
+  printf '\nBenchmark against grok-3 for speed.\n' >>"$dir/tasks/sample-task/prompt.md"
+  assert_fail_match "grok-3 static model token in prompt.md fails" \
+    "static model token" \
+    --prompts-dir "$dir/prompts"
+
+  dir="$(run_case_dir model-token-codex)"
+  printf '\nRun codex-5 in batch mode.\n' >>"$dir/adapters/codex.md"
+  printf '\n- [codex.md](codex.md)\n' >>"$dir/adapters/README.md"
+  assert_fail_match "codex-5 static model token in codex adapter fails" \
+    "static model token" \
+    --prompts-dir "$dir/prompts"
+
+  dir="$(run_case_dir model-token-claude-codename)"
+  printf '\nPrefer claude-aurora-4 for synthesis.\n' >>"$dir/adapters/claude-code.md"
+  assert_fail_match "claude-<name>-<ver> static model token in claude-code adapter fails" \
     "static model token" \
     --prompts-dir "$dir/prompts"
 }
@@ -935,6 +957,9 @@ main() {
   test_vendor_leak_in_prompt
   test_cursorrules_and_cursor_ide_catch
   test_static_model_tokens
+  test_org_leaks_across_core_and_adapters
+  test_raw_base_url_parameterization "$RAW_BASE" "$REPO_ROOT"
+  test_host_paths_and_private_ips
   test_antigravity_gemini_mutual_isolation
   test_codex_and_gemini_adapter_isolation
   test_cursor_adapter_isolation

@@ -65,7 +65,6 @@ export function useAppState(manifest: Manifest) {
   const [search, setSearchRaw] = useState("");
   const [category, setCategory] = useState("All");
   const [sort, setSort] = useState<SortMode>("pinned");
-  const [showDeprecated, setShowDeprecated] = useState(false);
   const [page, setPage] = useState(1);
   const [pinned, setPinned] = useState<Set<string>>(() => new Set(initial.pinned));
   const pinnedSlugs = useMemo(() => Array.from(pinned), [pinned]);
@@ -396,8 +395,6 @@ export function useAppState(manifest: Manifest) {
     setCategory,
     sort,
     setSort,
-    showDeprecated,
-    setShowDeprecated,
     page,
     setPage,
     pinned,

@@ -1,17 +1,11 @@
 import fs from "node:fs";
 import path from "node:path";
 
+import taxonomy from "../../prompts/taxonomy.json" with { type: "json" };
 import { splitTableRow } from "../src/domain/markdown.ts";
 
-const CARD_STAGE_ORDER = [
-  "0 Discover",
-  "1 Prototype",
-  "2 Design",
-  "3 Implement",
-  "4 Verify",
-  "5 Deliver",
-  "Anytime",
-];
+const ANYTIME_STAGE = taxonomy.cardStages.anytime;
+const CARD_STAGE_ORDER = [...taxonomy.cardStages.lifecycle, ANYTIME_STAGE];
 
 function parseCardRow(line, catalogOrder) {
   if (!line.startsWith("| `")) return null;
@@ -34,7 +28,7 @@ function parseCardRow(line, catalogOrder) {
     stage,
     stageOrder,
     catalogOrder,
-    isAnytime: stage === "Anytime",
+    isAnytime: stage === ANYTIME_STAGE,
     title: cols[2].trim(),
     whenToUse: cols[3].trim(),
     deepOwnerPath,

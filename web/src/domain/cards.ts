@@ -1,16 +1,10 @@
+import { CARD_STAGE_ANYTIME, CARD_STAGES_LIFECYCLE } from "../taxonomy.ts";
 import { matchesSearchTerms, parseSearchTerms } from "./filter.ts";
 import type { CardStage, PromptCard } from "./types.ts";
 
-const LIFECYCLE_CARD_STAGES: readonly CardStage[] = [
-  "0 Discover",
-  "1 Prototype",
-  "2 Design",
-  "3 Implement",
-  "4 Verify",
-  "5 Deliver",
-];
+const LIFECYCLE_CARD_STAGES: readonly CardStage[] = CARD_STAGES_LIFECYCLE;
 
-export const ANYTIME_CARD_STAGE: CardStage = "Anytime";
+export const ANYTIME_CARD_STAGE: CardStage = CARD_STAGE_ANYTIME;
 
 export const ALL_CARD_STAGES: readonly CardStage[] = [...LIFECYCLE_CARD_STAGES, ANYTIME_CARD_STAGE];
 

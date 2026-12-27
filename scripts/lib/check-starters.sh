@@ -49,7 +49,9 @@ validate_standalone_stops() {
 
 validate_starters() {
   local starters_dir="$1" root_file="$2" catalog_filename="$3" starters_dirname="$4" slug_md_re="$5"
-  local self_contained_filename="$6" standalone_universal_filename="$7" raw_repo_base_url="$8" default_prompts_dir="$9"
+  local self_contained_filename="$6" standalone_universal_filename="$7" default_prompts_dir="$8"
+  shift 8
+  local -a allowed_raw_bases=("$@")
   [[ -n "$starters_dir" ]] || return 0
   local starters_readme f rel self_contained_file
   starters_readme="$starters_dir/$catalog_filename"
@@ -78,9 +80,15 @@ validate_starters() {
   if ((starters > 0)) && [[ ! -f "$starters_readme" ]]; then fail "missing starters catalog: $starters_readme"; fi
   self_contained_file="$starters_dir/$self_contained_filename"
   if [[ -f "$self_contained_file" ]]; then
-    local expected_sc
-    expected_sc="$(expected_self_contained "$root_file" "$raw_repo_base_url/$default_prompts_dir")"
-    if ! cmp -s "$self_contained_file" <(printf '%s\n' "$expected_sc"); then
+    local matched_sc=0 base expected_sc
+    for base in "${allowed_raw_bases[@]}"; do
+      expected_sc="$(expected_self_contained "$root_file" "$base/$default_prompts_dir")"
+      if cmp -s "$self_contained_file" <(printf '%s\n' "$expected_sc"); then
+        matched_sc=1
+        break
+      fi
+    done
+    if ((matched_sc == 0)); then
       fail "$self_contained_file drifted from $root_file (must match $root_file with $PROMPTS_BASE_PLACEHOLDER substituted plus exact task footer)"
     fi
   else

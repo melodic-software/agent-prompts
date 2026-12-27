@@ -70,7 +70,6 @@ describe("form and search fields", () => {
     prompts: manifest.prompts.slice(0, 2),
     selectedSlug: "",
     inComposer: false,
-    showDeprecated: true,
     onClose() {},
     onSelect() {},
   };

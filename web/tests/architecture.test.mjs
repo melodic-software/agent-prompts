@@ -5,8 +5,11 @@ import path from "node:path";
 import { describe, test } from "node:test";
 import { fileURLToPath } from "node:url";
 
+import taxonomy from "../../prompts/taxonomy.json" with { type: "json" };
 import { ALL_CARD_STAGES } from "../src/domain/cards.ts";
+import { LIFECYCLE_STAGE_SPECS } from "../src/domain/lifecycleStages.ts";
 import { splitTableRow } from "../src/domain/markdown.ts";
+import { CANONICAL_VOCAB_SCOPES } from "../src/domain/vocabGraph.ts";
 import { manifest } from "./support.mjs";
 
 const testDir = path.dirname(fileURLToPath(import.meta.url));
@@ -115,6 +118,21 @@ describe("web architecture invariants", () => {
     }
   });
 
+  test("keeps web/src free of harness-specific slash commands", () => {
+    const slashCommandRe = /(?:^|[\s"'`(])\/(clear|compact|reset|model|init)\b/i;
+    const files = walkFiles(srcDir, [".ts", ".tsx", ".css"]);
+    assert.ok(files.length > 0);
+    for (const file of files) {
+      const content = fs.readFileSync(file, "utf8");
+      const match = slashCommandRe.exec(content);
+      assert.equal(
+        match,
+        null,
+        `${path.relative(repoDir, file)} must not contain harness slash command "${match?.[0]?.trim()}"`,
+      );
+    }
+  });
+
   test("keeps domain modules pure (no DOM, React, or browser globals)", () => {
     const domainFiles = walkFiles(path.join(srcDir, "domain"), [".ts"]);
     assert.ok(domainFiles.length >= 4);
@@ -192,12 +210,58 @@ describe("web architecture invariants", () => {
     );
   });
 
-  const CANONICAL_FAMILIES = new Set([
-    "product-experience",
-    "software-craft",
-    "platform-infrastructure",
-    "creative-media",
-  ]);
+  test("every manifest.rulesDocs bindAction resolves to an existing prompt or adapter", () => {
+    const promptSlugs = new Set(manifest.prompts.map((p) => p.slug));
+    const adapterSlugs = new Set(Object.keys(manifest.adapters));
+    const bound = manifest.rulesDocs.filter((doc) => doc.bindAction !== null);
+    assert.ok(bound.length > 0, "Expected manifest.rulesDocs to include bindAction entries");
+
+    for (const doc of bound) {
+      const action = doc.bindAction;
+      if (action.type === "open-prompt") {
+        assert.ok(
+          promptSlugs.has(action.slug),
+          `RuleDoc "${doc.path}" bindAction open-prompt references missing prompt slug "${action.slug}"`,
+        );
+      } else if (action.type === "use-adapter") {
+        assert.ok(
+          adapterSlugs.has(action.slug),
+          `RuleDoc "${doc.path}" bindAction use-adapter references missing adapter slug "${action.slug}"`,
+        );
+      } else {
+        assert.fail(`RuleDoc "${doc.path}" has unknown bindAction type "${action.type}"`);
+      }
+    }
+
+    const cloudOrchestrateDoc = manifest.rulesDocs.find(
+      (doc) => doc.path === "prompts/workflows/cloud-orchestrate.md",
+    );
+    assert.ok(cloudOrchestrateDoc, "Expected cloud-orchestrate.md in manifest.rulesDocs");
+  });
+
+  test("closed taxonomies in web domain stay 1:1 with prompts/taxonomy.json", () => {
+    assert.deepEqual(ALL_CARD_STAGES, [
+      ...taxonomy.cardStages.lifecycle,
+      taxonomy.cardStages.anytime,
+    ]);
+    assert.deepEqual(
+      LIFECYCLE_STAGE_SPECS.filter((s) => s.id !== "auto" && s.id !== "custom").map(
+        (s) => s.shortLabel,
+      ),
+      taxonomy.cardStages.lifecycle,
+    );
+    assert.deepEqual(CANONICAL_VOCAB_SCOPES, taxonomy.vocabScopes);
+    const familyLabelBySlug = new Map(taxonomy.vocabFamilies.map((f) => [f.slug, f.label]));
+    for (const domain of manifest.vocabDomains) {
+      assert.equal(
+        domain.family,
+        familyLabelBySlug.get(domain.familySlug),
+        `Domain ${domain.slug} family label/slug drifted from prompts/taxonomy.json`,
+      );
+    }
+  });
+
+  const CANONICAL_FAMILIES = new Set(taxonomy.vocabFamilies.map((f) => f.slug));
 
   function assertVocabEntryInvariants(vocab, domainSlugSet, vocabSlugSet) {
     assert.doesNotMatch(

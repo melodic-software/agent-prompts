@@ -97,9 +97,6 @@ export function buildLocalPromptItem(payload: {
       summary: payload.summary,
       category: payload.category,
       slot: payload.slot,
-      status: "active",
-      supersededBy: null,
-      deprecationNote: null,
       sourceLabel: "Local browser storage",
       sourceUrl: "",
       updatedAt: today,
@@ -110,7 +107,6 @@ export function buildLocalPromptItem(payload: {
       verbatimMd: null,
       harnesses: {},
       params,
-      references: [],
       isLocal: true,
     },
   };

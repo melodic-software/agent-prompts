@@ -1,6 +1,11 @@
+import { CARD_STAGES_LIFECYCLE } from "../taxonomy.ts";
 import type { EffectiveSettings, LifecycleStage, Manifest, RuleDoc } from "./types.ts";
 
 const CODING_STYLE_REF_ID = "prompts/references/coding-style.md";
+
+function stageShortLabel(index: number): string {
+  return CARD_STAGES_LIFECYCLE[index] ?? `${index}`;
+}
 
 export interface LifecycleStageSpec {
   readonly id: LifecycleStage;
@@ -29,7 +34,7 @@ export const LIFECYCLE_STAGE_SPECS: readonly LifecycleStageSpec[] = [
   AUTO_STAGE_SPEC,
   {
     id: "discover",
-    shortLabel: "0 Discover",
+    shortLabel: stageShortLabel(0),
     label: "Stage 0: Discover",
     summary:
       "Problem framing, ideation, research, requirements interview, scope, and acceptance criteria.",
@@ -46,11 +51,11 @@ export const LIFECYCLE_STAGE_SPECS: readonly LifecycleStageSpec[] = [
   },
   {
     id: "prototype",
-    shortLabel: "1 Prototype",
+    shortLabel: stageShortLabel(1),
     label: "Stage 1: Prototype (Pre-Vis)",
     summary:
       "Cheap throwaway wireframes, sketches, or vertical spikes validating riskiest assumptions before heavy build.",
-    transitionHint: "Recommended: Handoff + /clear before Stage 2",
+    transitionHint: "Recommended: Handoff + start a fresh session before Stage 2",
     moduleIds: [
       "prompts/references/clarifying-and-scope.md",
       "prompts/references/grounding-and-evidence.md",
@@ -62,11 +67,11 @@ export const LIFECYCLE_STAGE_SPECS: readonly LifecycleStageSpec[] = [
   },
   {
     id: "design",
-    shortLabel: "2 Design",
+    shortLabel: stageShortLabel(2),
     label: "Stage 2: Design",
     summary:
       "Technical design, module/system architecture, API/data contracts, code structure, security/scale-out, and ADRs.",
-    transitionHint: "Recommended: Handoff + /clear before Stage 3",
+    transitionHint: "Recommended: Handoff + start a fresh session before Stage 3",
     moduleIds: [
       "prompts/references/architecture-and-design.md",
       "prompts/references/code-craft.md",
@@ -79,7 +84,7 @@ export const LIFECYCLE_STAGE_SPECS: readonly LifecycleStageSpec[] = [
   },
   {
     id: "implement",
-    shortLabel: "3 Implement",
+    shortLabel: stageShortLabel(3),
     label: "Stage 3: Implement",
     summary: "Production coding, TDD, refactors, isolated worktree execution, and affected checks.",
     transitionHint: "Compact mid-wave · Clear + handoff between waves or after loops",
@@ -95,10 +100,10 @@ export const LIFECYCLE_STAGE_SPECS: readonly LifecycleStageSpec[] = [
   },
   {
     id: "verify",
-    shortLabel: "4 Verify",
+    shortLabel: stageShortLabel(4),
     label: "Stage 4: Verify",
     summary: "Live outcome verification and author-independent adversarial code review.",
-    transitionHint: "Run in a fresh /clear session or isolated subagent",
+    transitionHint: "Run in a fresh session or isolated subagent",
     moduleIds: [
       "prompts/references/verification-and-quality.md",
       "prompts/workflows/review-and-audit.md",
@@ -111,11 +116,11 @@ export const LIFECYCLE_STAGE_SPECS: readonly LifecycleStageSpec[] = [
   },
   {
     id: "deliver",
-    shortLabel: "5 Deliver",
+    shortLabel: stageShortLabel(5),
     label: "Stage 5: Deliver",
     summary:
       "PR creation, CI/review fixes, merge, safe rollout/rollback, post-merge live check, and clean closeout.",
-    transitionHint: "Write final closeout & /clear before next task",
+    transitionHint: "Write final closeout & start a fresh session before next task",
     moduleIds: [
       "prompts/references/execution-and-safety.md",
       "prompts/references/communication-and-handoff.md",

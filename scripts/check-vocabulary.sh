@@ -22,8 +22,10 @@ readonly AWK_TABLE_LIB='
   function is_sep_row(line) { return line ~ /^\|[[:space:]:-]+(\|[[:space:]:-]+)+\|?[[:space:]]*$/ }
 '
 
-declare -rA VALID_FAMILIES=(['Product Experience']=1 ['Software Craft']=1 ['Platform Infrastructure']=1 ['Creative Media']=1)
-declare -rA VALID_SCOPES=([Universal]=1 [Web]=1 [Backend]=1 [Distributed]=1 [Realtime]=1 [AI]=1 [2D]=1 [3D]=1 [XR]=1 [Media]=1)
+declare -A VALID_FAMILIES=()
+declare -A VALID_SCOPES=()
+VALID_FAMILIES_DISPLAY=""
+VALID_SCOPES_DISPLAY=""
 
 PROMPTS_DIR="$DEFAULT_PROMPTS_DIR"
 PROMPTS_SET=0
@@ -205,7 +207,7 @@ parse_root_tables() {
         if [[ -n "$a3" ]]; then
           check_no_and_or "Macro Family" "$a3" "$VOCAB_README:$ln"
           if [[ -z "${VALID_FAMILIES[$a3]:-}" ]]; then
-            fail "invalid Macro Family '$a3' for domain '$a1' in $VOCAB_README:$ln (allowed: Product Experience, Software Craft, Platform Infrastructure, Creative Media)"
+            fail "invalid Macro Family '$a3' for domain '$a1' in $VOCAB_README:$ln (allowed: ${VALID_FAMILIES_DISPLAY})"
           fi
         fi
         if [[ "$a4" == "__NONE__" ]]; then
@@ -640,7 +642,7 @@ validate_domain_slice_table() {
       SCOPE_DUP) fail "duplicate Scope tag '$arg1' in $domain_readme:$ln" ;;
       SCOPE_TOK)
         if [[ -z "${VALID_SCOPES[$arg1]:-}" ]]; then
-          fail "unknown Scope tag '$arg1' in $domain_readme:$ln (allowed: Universal, Web, Backend, Distributed, Realtime, AI, 2D, 3D, XR, Media)"
+          fail "unknown Scope tag '$arg1' in $domain_readme:$ln (allowed: ${VALID_SCOPES_DISPLAY})"
         fi
         ;;
       REL_EMPTY) fail "slice table Related column missing backticked slugs in $domain_readme:$ln" ;;
@@ -796,6 +798,8 @@ print_summary() {
 
 main() {
   parse_args "$@"
+  load_taxonomy_set "$PROMPTS_DIR" vocab_families VALID_FAMILIES VALID_FAMILIES_DISPLAY
+  load_taxonomy_set "$PROMPTS_DIR" vocab_scopes VALID_SCOPES VALID_SCOPES_DISPLAY
   if [[ ! -d "$VOCAB_DIR" ]]; then
     fail "missing vocabulary directory: $VOCAB_DIR"
     print_summary
