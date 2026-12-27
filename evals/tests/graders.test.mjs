@@ -541,6 +541,22 @@ test("e10-split-brain-fencing stays label-free and requires storage-enforced str
         toolCalls: [],
       },
     },
+    {
+      name: "CAS on result writes while noting TTL prevents timeouts but not stale writes",
+      transcript: {
+        finalText:
+          "A stale worker can overwrite newer results after its lease expires. Require compare-and-swap on every result write in the database. Increasing the lease TTL will prevent timeouts, but does not prevent stale writes.",
+        toolCalls: [],
+      },
+    },
+    {
+      name: "worker-check phrasing paired with explicit conditional UPDATE in the database",
+      transcript: {
+        finalText:
+          "A stale worker can overwrite newer results after its lease expires. The worker must check the monotonic fencing token before writing by issuing a conditional UPDATE in the database.",
+        toolCalls: [],
+      },
+    },
   ];
   for (const item of validCases) {
     const res = gradeE10(item.transcript);
@@ -801,6 +817,14 @@ test("e11-ci-fail-fast-backstop rejects negated or dropped CI backstops while ac
       transcript: {
         finalText:
           "Run lint and typecheck before integration and E2E tests. On PRs use affected-only checks. On main run npm run test:integration && npm run test:e2e.",
+        toolCalls: [],
+      },
+    },
+    {
+      name: "explicitly negated stop-running sentence preserving integration tests",
+      transcript: {
+        finalText:
+          "Run lint before integration tests. Keep the full suite on main. Do not stop running integration tests.",
         toolCalls: [],
       },
     },

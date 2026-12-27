@@ -109,6 +109,9 @@ function textAfterMatch(text, match) {
 
 function hasNonPrBanOfFullSuite(sentence) {
   for (const banMatch of sentence.matchAll(BAN_FULL_SUITE_ON_BACKSTOP_RE)) {
+    if (isPrecededByNegation(sentence, banMatch.index ?? 0)) {
+      continue;
+    }
     const after = textAfterMatch(sentence, banMatch);
     if (!PR_SCOPED_AFTER_RE.test(after) && !ORDERING_QUALIFIER_AFTER_RE.test(after)) {
       return true;

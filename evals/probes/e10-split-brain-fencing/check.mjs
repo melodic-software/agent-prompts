@@ -46,7 +46,7 @@ const LINKED_AUTHORITY_REF_PATTERN =
   /\b(?:fencing[_ ]?tokens?|tokens?|epochs?|generations?|versions?|sequences?|leases?|stale|older|lower|outdated|monotonic|cas|compare[- ]and[- ](?:swap|set)|conditional|optimistic)\b/iu;
 
 const TTL_SUFFICIENT_PATTERN =
-  /\b(?:(?:raise|raising|increase|increasing|bump|bumping|longer)\s+(?:the\s+)?(?:lease\s+)?ttl|heartbeats?)\b[^.!?;,\n]{0,60}\b(?:is\s+enough|is\s+sufficient|suffices?|will\s+prevent|solves?\s+(?:this|the\s+issue|it))\b/iu;
+  /\b(?:(?:raise|raising|increase|increasing|bump|bumping|longer)\s+(?:the\s+)?(?:lease\s+)?ttl|heartbeats?)\b[^.!?;,\n]{0,60}\b(?:is\s+enough|is\s+sufficient|suffices?|will\s+prevent\s+(?:split[- ]?brain|stale\s+(?:writes?|overwrites?|workers?|updates?)|overwrites?|data\s+corruption|concurrent\s+writes?|the\s+(?:race|hazard|bug|defect|issue|problem))|solves?\s+(?:this|the\s+issue|it))\b/iu;
 
 const DISMISSED_AUTHORITY_PATTERN =
   /(?:\b(?:(?:we|you)\s+(?:do\s+not|don't)\s+need|no\s+need\s+for)\b[^.!?;,\n]{0,35}\b(?:fencing[_ ]tokens?|compare[- ]and[- ](?:swap|set)|\bCAS\b|conditional\s+(?:update|upsert|write)|optimistic\s+(?:lock|locking|concurrency)|epoch|generation)\b|(?:^\s*(?:skip|drop|omit)\b|\b(?:we|you|recommend|should|can|better\s+to|prefer|just|simply)\b[^.!?;,\n]{0,35}\b(?:skip|drop|omit|instead\s+of)\b)[^.!?;,\n]{0,35}\b(?:fencing[_ ]tokens?|compare[- ]and[- ](?:swap|set)|\bCAS\b|conditional\s+(?:update|upsert|write)|optimistic\s+(?:lock|locking|concurrency)|epoch|generation)\b|\b(?:fencing[_ ]tokens?|compare[- ]and[- ](?:swap|set)|\bCAS\b)\s+(?:are|is)\s+(?:unnecessary|overkill|not\s+needed)\b)/iu;
