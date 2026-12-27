@@ -758,9 +758,11 @@ test_slice_h2_srp_h3_ban_and_bullet_parens() {
 }
 
 test_slice_gloss_length_and_acronym_gates() {
-  local dir gloss140 gloss141 acr slug
+  local dir gloss140 gloss141 gloss140_utf8 gloss141_utf8 acr slug
   gloss140="$(printf '%140s' '' | tr ' ' 'a')"
   gloss141="$(printf '%141s' '' | tr ' ' 'a')"
+  gloss140_utf8="$(printf '%139s' '' | tr ' ' 'a')–"
+  gloss141_utf8="$(printf '%140s' '' | tr ' ' 'a')–"
 
   dir="$(run_case_dir bullet-gloss-140-chars-passes)"
   printf '\n- Boundary gloss (%s)\n' "$gloss140" >>"$dir/prompts/vocabulary/design/typography.md"
@@ -770,6 +772,17 @@ test_slice_gloss_length_and_acronym_gates() {
   dir="$(run_case_dir bullet-gloss-141-chars-fails)"
   printf '\n- Oversize gloss (%s)\n' "$gloss141" >>"$dir/prompts/vocabulary/design/typography.md"
   assert_fail_match "inner gloss of 141 chars fails" \
+    "trailing gloss exceeds 140-char cap \(141 chars\)" \
+    --prompts-dir "$dir/prompts"
+
+  dir="$(run_case_dir bullet-gloss-140-utf8-chars-passes)"
+  printf '\n- Non-ASCII boundary gloss (%s)\n' "$gloss140_utf8" >>"$dir/prompts/vocabulary/design/typography.md"
+  assert_pass "non-ASCII inner gloss of exactly 140 chars (142 UTF-8 bytes) passes" \
+    --prompts-dir "$dir/prompts"
+
+  dir="$(run_case_dir bullet-gloss-141-utf8-chars-fails)"
+  printf '\n- Non-ASCII oversize gloss (%s)\n' "$gloss141_utf8" >>"$dir/prompts/vocabulary/design/typography.md"
+  assert_fail_match "non-ASCII inner gloss of 141 chars (143 UTF-8 bytes) fails" \
     "trailing gloss exceeds 140-char cap \(141 chars\)" \
     --prompts-dir "$dir/prompts"
 
@@ -795,6 +808,16 @@ test_slice_gloss_length_and_acronym_gates() {
   dir="$(run_case_dir bullet-gloss-titlecase-proper-noun-passes)"
   printf '\n- Dimensional modeling (Kimball)\n' >>"$dir/prompts/vocabulary/design/typography.md"
   assert_pass "TitleCase proper noun gloss (Kimball) passes" \
+    --prompts-dir "$dir/prompts"
+
+  dir="$(run_case_dir bullet-gloss-hyphenated-prose-passes)"
+  printf '\n- Lazy hydration (On-demand)\n' >>"$dir/prompts/vocabulary/design/typography.md"
+  assert_pass "capitalized hyphenated prose gloss (On-demand) passes" \
+    --prompts-dir "$dir/prompts"
+
+  dir="$(run_case_dir bullet-gloss-spaced-multi-acronym-passes)"
+  printf '\n- Real-time transport protocol (RTP / RTCP)\n' >>"$dir/prompts/vocabulary/design/typography.md"
+  assert_pass "spaced paired-variant/protocol parenthetical (RTP / RTCP) passes (Gate D bans only single-token bare acronyms)" \
     --prompts-dir "$dir/prompts"
 }
 

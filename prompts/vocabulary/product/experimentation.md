@@ -35,7 +35,7 @@
 - Peeking and optional-stopping inflation
 - Sequential testing
 - Multiple-testing correction (Bonferroni, Benjamini–Hochberg)
-- Variance reduction / CUPED
+- CUPED variance reduction (adjusts experiment metrics using pre-experiment covariates)
 - Novelty and primacy effects
 - Simpson's paradox
 - Network interference and spillover (cluster randomization)

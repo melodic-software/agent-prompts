@@ -58,7 +58,7 @@
 - User error rate
 - Lostness metric (navigational efficiency ratio of visited states to optimal path)
 - Behavioral frustration signals (rage clicks, dead clicks, error clicks, pointer thrashing)
-- Cognitive workload rating / NASA-TLX
+- NASA-TLX cognitive workload rating
 - Task-level vs. test-level satisfaction scales (post-task ease vs. post-session perceived usability)
 - System Usability Scale / SUS
 - UMUX-Lite

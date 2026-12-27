@@ -1,3 +1,8 @@
+BEGIN {
+  utf8_byte_mode = (length("\342\200\223") > 1)
+  utf8_cont_re = "[\200-\277]"
+}
+
 function flush_slice() {
   if (prev_file == "") return
   if (prev_lines > max_lines) printf "LINES\034%s\034%d\034\034\034\n", prev_file, prev_lines
@@ -84,11 +89,18 @@ in_fence { next }
       printf "BULLET_PAREN_MULTI\034%s\034%d\034%d\034%s\034\n", FILENAME, FNR, groups, norm
     } else if (groups == 1) {
       gloss = substr(body, open_pos + 1, close_pos - open_pos - 1)
+      if (utf8_byte_mode) {
+        g = gloss
+        gsub(utf8_cont_re, "", g)
+        glen = length(g)
+      } else {
+        glen = length(gloss)
+      }
       if (close_pos != blen || open_pos <= 1 || substr(body, open_pos - 1, 1) !~ /[[:space:]]/ || gloss ~ /^[[:space:]]*$/) {
         printf "BULLET_PAREN_MID\034%s\034%d\034%s\034\034\n", FILENAME, FNR, norm
-      } else if (max_gloss_chars > 0 && length(gloss) > max_gloss_chars) {
-        printf "BULLET_GLOSS_LEN\034%s\034%d\034%d\034%s\034\n", FILENAME, FNR, length(gloss), norm
-      } else if (gloss !~ /[[:space:]]/ && gloss ~ /^[A-Za-z0-9][A-Za-z0-9\/+-]{0,11}$/ && gloss ~ /[A-Z].*[A-Z0-9\/+-]|[0-9].*[A-Z]|[a-z][A-Z]/) {
+      } else if (max_gloss_chars > 0 && glen > max_gloss_chars) {
+        printf "BULLET_GLOSS_LEN\034%s\034%d\034%d\034%s\034\n", FILENAME, FNR, glen, norm
+      } else if (gloss !~ /[[:space:]]/ && gloss ~ /^[A-Za-z0-9][A-Za-z0-9\/+-]{0,11}$/ && gloss ~ /[A-Z].*[A-Z0-9]|[0-9].*[A-Z]|[a-z][A-Z]/) {
         printf "BULLET_GLOSS_ACRONYM\034%s\034%d\034%s\034%s\034\n", FILENAME, FNR, gloss, norm
       }
     }

@@ -7,7 +7,7 @@
 - Live-tweak parameter scrubbers, sliders, and response-curve editors
 - Typed runtime console variables / CVars with bounds clamping and change hooks
 - In-world and HUD click-to-annotate feedback pins (entity/widget identity, directional markup arrows, camera pose, rationale)
-- Capture context and observation provenance (build, scene, pose, entity, preset, time base, inputs with unknown gaps; separate observation, expectation, remedy from config exports)
+- Capture context and observation provenance (build, scene, pose, entity, preset, time base, inputs; mark missing fields unknown; separate observation, expectation, remedy from config)
 - Bidirectional live-tweak export to diffable VCS config and preset files (keeping committed tuning parameters separate from build-bound observation annotations)
 - Diff-against-baseline parameter export for targeted balance commits
 - Changed-value marker with one-press reset (a sign beside each value that no longer has its default)
@@ -39,7 +39,7 @@
 - Pause, single-tick `+1` frame-step, and time-scale scrubbing controls
 - Deterministic PRNG seed selector and scenario pinning
 - State-snapshot save/restore bookmarks for rapid defect isolation
-- Input replay vs. state replay vs. session replay (re-runs deterministic rules from recorded inputs vs. plays recorded world states vs. reconstructs one viewer's screen capture)
+- Input replay vs. state replay vs. session replay (re-runs deterministic rules from recorded inputs vs. plays recorded world states vs. rebuilds one user's view from page changes or images)
 - Replay timeline scrubber with per-tick state-hash desync markers
 - Input history display (a running on-screen list of the last inputs)
 

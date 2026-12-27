@@ -19,7 +19,7 @@
 
 - Steampunk (Victorian and Edwardian dress and engineering pushed into invented steam machines: brass, rivets, gears, gauges, pipes, leather)
 - Atomic Age / Googie retrofuture (about 1945 to 1970: starbursts, boomerangs, atom shapes, fins, upswept roofs, saucers, cheerful advertising; also called atompunk)
-- Cassette futurism (1970s–80s future: bulky angular hardware, chunky keys and switches, amber or green tube screens, printed labels; wear makes a used future)
+- Cassette futurism (future as imagined in the 1970s–80s: bulky angular hardware, chunky keys, amber or green tube screens, labels; wear makes a used future)
 - Spotless new-looking future (large smooth panels, thin gaps, white surfaces, glass, lines of light, nothing worn; the opposite of a used future)
 - Grounded near-future spacecraft (white modules, bolts, hatches, handrails, labels, physical switches; today's space engineering carried a step further)
 - 1970s science-fiction paperback cover art (huge, bulky, brightly colored ships and machines rearing over landscapes and skies, with people tiny or absent, smooth airbrushed paint)

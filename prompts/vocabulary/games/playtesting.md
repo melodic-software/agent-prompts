@@ -4,7 +4,7 @@
 
 - Playtest, three meanings (internal team play, QA fault hunting, or external players informing design; state which sense is meant)
 - Focus group (several people talk about a game or an idea; good for wishes, poor for finding out whether they can use it)
-- Multi-seat playtest (concurrent lab/remote play; state observer capacity and what relies on recordings, telemetry, interviews, or surveys instead of watching)
+- Multi-seat playtest (concurrent lab/remote play; state observer capacity and role of recordings, telemetry, interviews, surveys; surveys never replace watching)
 - External playtest, two meanings (people from outside the company play, or, at one card game maker, mostly colleagues who are not on the team)
 - Pilot session (a rehearsal that tests the test itself)
 - Theater preview (a public performance before the official opening, while the show is still being changed)

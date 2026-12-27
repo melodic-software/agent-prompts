@@ -41,7 +41,7 @@
 - Fetch-and-Add
 - Memory ordering (happens-before, seq-cst, acquire-release, relaxed)
 - Memory fences / barriers
-- Store buffers and cache coherency / MESI
+- Store buffers and MESI cache coherency
 
 ## Non-Blocking Progress
 

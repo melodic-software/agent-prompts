@@ -11,7 +11,7 @@
 - Distributed leases, TTLs, and fencing tokens
 - Heartbeats
 - Gossip / epidemic protocols
-- Membership protocols / SWIM
+- SWIM-style membership protocols
 
 ## Clock Models
 

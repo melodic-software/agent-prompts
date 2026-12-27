@@ -18,6 +18,7 @@
 
 - Eumelanin vs. pheomelanin (brown-black vs. reddish hair pigment; their amount and ratio set natural hair color, and with almost none the hair is white)
 - R, TT, and TRT lobes (the three main ways light leaves a hair: mirrored off the surface, passed through, or mirrored once inside, which colors it)
-- Marschner and Chiang dual-scattering hair BSDF (physically based fiber scattering pairing single-strand lobes with forward and backward multiple-scattering approximations)
+- Marschner vs. Chiang hair BSDF (single-fiber R/TT/TRT lobe model vs. energy-conserving path-tracing model with artist-friendly controls)
 - Hair multiple scattering (light passes from hair to hair, which gives light hair above all its depth and color)
+- Dual scattering (approximates multiple scattering in hair as global forward scattering plus local backscattering)
 - Deep opacity maps and deep shadow maps (layered transmittance maps capturing soft volumetric self-shadowing through dense hair strands)

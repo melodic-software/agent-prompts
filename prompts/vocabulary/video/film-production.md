@@ -52,7 +52,7 @@
 ## Editorial Review
 
 - Dailies / rushes (the shots of one day, watched soon afterward)
-- Director's cut vs. final cut (director's unedited vision or namesake release vs. contractual authority over the released film)
+- Director's cut vs. final cut (version the director finishes without interference, or a later release so named, vs. contractual last word on the released film)
 - Test screening (an unfinished film is shown to people from outside, and their reactions are collected)
 - Marked-up script / lined script (lines drawn through the script show which shot covers which words)
 - Preferred take / circled take (the attempt the director likes best, marked for the editor)
