@@ -1,8 +1,10 @@
 import { execFile } from "node:child_process";
-import { existsSync, statSync } from "node:fs";
+import { existsSync, realpathSync, statSync } from "node:fs";
+import { homedir } from "node:os";
 import { join, resolve } from "node:path";
 import { promisify } from "node:util";
 
+import { isInside } from "../path-containment.mjs";
 import { collectLoadedFiles } from "../transcript-paths.mjs";
 import {
   buildAdapterEnv,
@@ -18,6 +20,7 @@ const ISOLATED_ENV_ALLOWLIST = Object.freeze(["PATH", "LANG", "LC_ALL", "TERM", 
 const SENSITIVE_ENV_KEY_RE =
   /(?:^|_)(?:TOKEN|SECRETS?|PASSWORD|PASSWD|PASSPHRASE|CREDENTIALS?|(?:API)?KEY|PAT|AUTH)(?:_|$)|^(?:AWS|AZURE|GCP|GOOGLE|CLOUDSDK|SSH)_|^(?:DATABASE_URL|DOCKER_CONFIG|GH_CONFIG_DIR|GIT_ASKPASS|KUBECONFIG)$/iu;
 const PROMPTING_TOOL_PERMISSIONS = new Set(["request-review", "strict"]);
+const SAFE_NON_ELEVATING_SETTINGS_KEYS = new Set(["allowNonWorkspaceAccess", "toolPermission"]);
 const AGY_SUCCESS_STATUS = "SUCCESS";
 const AGY_STEP_ERROR_STATE = "ERROR";
 
@@ -68,7 +71,9 @@ function assertAgyRunSucceeded({ status, error, sawJsonEvent, finalText }) {
 function resolveAgyOptions(options) {
   const settings = parseSettingsObject(options.settings);
   const isUnattended = Boolean(options.autoApprove) || hasElevatedToolPermission(settings);
-  assertHomeDir(options, isUnattended || Boolean(settings?.allowNonWorkspaceAccess));
+  const requiresHomeDir =
+    isUnattended || Boolean(settings?.allowNonWorkspaceAccess) || hasUnvettedSettingsKey(settings);
+  assertHomeDir(options, requiresHomeDir);
   if (isUnattended) {
     assertWorkspaceOnly(settings, "tool calls are auto-approved");
   }
@@ -85,17 +90,39 @@ function hasElevatedToolPermission(settings) {
   return toolPermission !== undefined && !PROMPTING_TOOL_PERMISSIONS.has(toolPermission);
 }
 
+function hasUnvettedSettingsKey(settings) {
+  return Object.keys(settings ?? {}).some((key) => !SAFE_NON_ELEVATING_SETTINGS_KEYS.has(key));
+}
+
 function assertHomeDir({ homeDir, autoApprove }, isRequired) {
   const isMissing = homeDir === undefined || homeDir === null;
   if (isMissing && isRequired) {
-    const cause = autoApprove ? "--auto-approve" : "A permission-elevating --settings value";
+    const cause = autoApprove
+      ? "--auto-approve"
+      : "An unrecognized or permission-elevating --settings entry";
     throw new Error(
       `${cause} requires --home-dir <isolated-dir> so the child process does not run with host HOME credentials or global rules.`,
     );
   }
-  if (!isMissing && !isExistingDirectory(homeDir)) {
+  if (!isMissing) {
+    assertIsolatedDirectory(homeDir);
+  }
+}
+
+function assertIsolatedDirectory(homeDir) {
+  if (!isExistingDirectory(homeDir)) {
     throw new Error(`--home-dir must be an existing directory (got "${homeDir}").`);
   }
+  if (isInside(realpathSync.native(homeDir), resolveHostHome())) {
+    throw new Error(
+      "--home-dir must be isolated from the host home (got the host home or one of its parent directories).",
+    );
+  }
+}
+
+function resolveHostHome() {
+  const hostHome = homedir();
+  return existsSync(hostHome) ? realpathSync.native(hostHome) : resolve(hostHome);
 }
 
 function isExistingDirectory(path) {

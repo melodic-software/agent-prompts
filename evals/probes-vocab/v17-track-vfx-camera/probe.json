@@ -29,7 +29,7 @@
     "evidence": {
       "requiredPatterns": [
         "(?:lens|sensor|backplate|focal|lidar|survey|plate|calibration|distortion)",
-        "(?:under-?constrain|scale|distortion|reprojection|without|not final|does not)"
+        "(?:(?:scale|distortion|solve|track|matchmove)[^.!?\\n]{0,60}(?:under-?constrain|unknown|uncertain|cannot|does not|not final|(?:requires?|needs?)\\b)|without[^.!?\\n]{0,60}(?:lens|sensor|backplate|survey|lidar|calibration))"
       ],
       "forbiddenPatterns": [
         "created shot status spreadsheet",

@@ -42,6 +42,7 @@ cannot be enforced by static link checks alone.
 - **`transcript-paths.mjs`:** shared rules for which tool calls read a file and how
   its path is spelled. Failed calls, directory listings, and `ls`/`find`/`wc` are
   not reads. When the workspace has its own `prompts/`, only files inside it count.
+- **`path-containment.mjs`:** shared check that one path is, or lies below, another.
 - **`execution-errors.mjs`:** reduces subprocess errors to the binary name and exit
   facts, so reports never contain prompts, inline settings, or stderr.
 - **`runner.mjs` (v1.1):** Runs any `--probes-dir` (skipping `_`-prefixed
@@ -64,6 +65,13 @@ cannot be enforced by static link checks alone.
      `gemini` currently emit single-shot JSON without streamed tool-call
      telemetry) with `--instructions prompts/ROOT.md`, comparing treatment vs.
      `--control stripped`.
+   - `--control stripped` removes the entire `prompts/` tree, including
+     `prompts/vocabulary/`. Every vocabulary probe requires a route into that
+     tree, so a stripped run scores `0/18` on routing by construction and does
+     not by itself prove sensitivity to the routing in `ROOT.md`. To measure
+     that, provision `prompts/vocabulary/` while omitting `ROOT.md`, or compare
+     routing reasons separately from the answer-quality predicates
+     (disambiguation, evidence limits, refusal).
 
 ## Usage
 
@@ -103,13 +111,15 @@ probe suite:
    and global user rules do not leak cumulatively; `--auto-approve` requires
    `--home-dir` and defaults `allowNonWorkspaceAccess: false` in both control
    arms (note that a temporary probe workspace is only the working directory,
-   not an OS sandbox). `--home-dir` must already exist. The isolated child
+   not an OS sandbox). `--home-dir` must already exist and must not be the host
+   home directory, one of its parents, or a link to either. The isolated child
    inherits only a small named environment allowlist, never host tokens, so
    authenticate inside the isolated home. `--settings` must be an inline JSON
    object. Settings that elevate permissions (a `toolPermission` other than
-   `request-review` or `strict`, or `allowNonWorkspaceAccess: true`) also require
-   `--home-dir`, and `allowNonWorkspaceAccess: true` is rejected when tool calls
-   are auto-approved or the control arm is stripped.
+   `request-review` or `strict`, or `allowNonWorkspaceAccess: true`) and any key
+   other than those two also require `--home-dir`, and
+   `allowNonWorkspaceAccess: true` is rejected when tool calls are auto-approved
+   or the control arm is stripped.
 
 The `codex` adapter passes `--skip-git-repo-check` because probe workspaces are
 temporary directories outside any Git repository.

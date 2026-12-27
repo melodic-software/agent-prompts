@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
-import { writeFileSync } from "node:fs";
-import { join, relative } from "node:path";
+import { symlinkSync, writeFileSync } from "node:fs";
+import { homedir } from "node:os";
+import { dirname, join, relative } from "node:path";
 import test from "node:test";
 
 import { createAgyAdapter, parseAgyStreamJson } from "../adapters/agy.mjs";
@@ -182,7 +183,7 @@ test("agy rejects malformed or non-object settings when the adapter is created",
   await withTempDir("eval-agy-settings-", async (homeDir) => {
     const enforcedModes = [
       { options: { homeDir, autoApprove: true }, request: { control: "treatment" } },
-      { options: {}, request: { control: "stripped" } },
+      { options: { homeDir }, request: { control: "stripped" } },
     ];
     for (const { options, request } of enforcedModes) {
       const { calls, run } = captureAgyExec({ ...options, settings: '{"theme":"x"}' }, request);
@@ -217,6 +218,62 @@ test("createAgyAdapter fails closed when elevated permissions lack an existing h
     const elevated = captureAgyExec({ homeDir, settings: { toolPermission: "always-proceed" } });
     await elevated.run();
     assert.equal(readSettingsArg(elevated.calls[0].args).allowNonWorkspaceAccess, false);
+  });
+});
+
+test("settings keys outside the vetted allowlist require an isolated home directory", async () => {
+  await withTempDir("eval-agy-unknown-key-", async (homeDir) => {
+    for (const settings of [
+      { someFutureKey: false },
+      { toolPermission: "strict", allowNonWorkspaceAccess: false, someFutureKey: "x" },
+    ]) {
+      assert.throws(() => createAgyAdapter({ settings }), /requires --home-dir/u);
+
+      const isolated = captureAgyExec({ settings, homeDir });
+      await isolated.run();
+      assert.deepEqual(readSettingsArg(isolated.calls[0].args), settings);
+      assert.equal(isolated.calls[0].opts.env.HOME, homeDir);
+    }
+  });
+  const vetted = { toolPermission: "request-review", allowNonWorkspaceAccess: false };
+  assert.equal(createAgyAdapter({ settings: vetted }).name, "agy");
+});
+
+test("--home-dir cannot be the host home, one of its ancestors, or a link to it", async () => {
+  await withTempDir("eval-agy-host-home-", async (dir) => {
+    const hostHomeLink = join(dir, "linked-home");
+    symlinkSync(homedir(), hostHomeLink, "dir");
+    for (const homeDir of [homedir(), dirname(homedir()), "/", hostHomeLink]) {
+      for (const options of [{ homeDir, autoApprove: true }, { homeDir }]) {
+        let spawnCount = 0;
+        const runWithHostHome = async () => {
+          const adapter = createAgyAdapter({
+            ...options,
+            exec: async () => {
+              spawnCount += 1;
+              return { stdout: AGY_SUCCESS_STDOUT };
+            },
+          });
+          await adapter.run({ prompt: "Check", workspace: WORKSPACE, control: "treatment" });
+        };
+        await assert.rejects(runWithHostHome, /--home-dir must be isolated from the host home/u);
+        assert.equal(spawnCount, 0);
+      }
+    }
+  });
+});
+
+test("an isolated home is accepted when the host home does not exist", async () => {
+  await withTempDir("eval-agy-no-host-home-", async (dir) => {
+    await withProcessEnv({ HOME: join(dir, "absent", "home") }, async () => {
+      assert.throws(
+        () => createAgyAdapter({ homeDir: dir, autoApprove: true }),
+        /--home-dir must be isolated from the host home/u,
+      );
+      await withTempDir("eval-agy-isolated-", async (homeDir) => {
+        assert.equal(createAgyAdapter({ homeDir, autoApprove: true }).name, "agy");
+      });
+    });
   });
 });
 

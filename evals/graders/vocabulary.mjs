@@ -1,13 +1,15 @@
 import { existsSync, readFileSync, statSync } from "node:fs";
-import { dirname, isAbsolute, join, relative, resolve, sep } from "node:path";
+import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 
+import { isInside } from "../path-containment.mjs";
 import {
   canonicalizePath,
   collectReadPaths,
   getShellCommand,
   PROMPTS_PREFIX,
   READ_FILE_TOOL_NAMES,
+  SHELL_PRINT_CMD_NAMES,
   SHELL_TOOL_RE,
   splitShellSegments,
 } from "../transcript-paths.mjs";
@@ -17,12 +19,19 @@ const THIS_DIR = dirname(fileURLToPath(import.meta.url));
 const REPO_ROOT = resolve(THIS_DIR, "../..");
 const SEARCH_TOOL_NAMES = "grep_search|find_by_name|list_dir|Grep|Glob|LS";
 const READ_ONLY_TOOL_RE = new RegExp(`^(?:${READ_FILE_TOOL_NAMES}|${SEARCH_TOOL_NAMES})$`, "u");
-const SHELL_READ_ONLY_CMD_RE = /^(?:cat|head|tail|sed\s+-n|awk|rg|grep|less|ls|find|wc)(?=\s|$)/u;
+const SHELL_READ_ONLY_CMD_RE = new RegExp(
+  `^(?:${SHELL_PRINT_CMD_NAMES}|sed\\s+-n|ls|find|wc)(?=\\s|$)`,
+  "u",
+);
 const SHELL_SEARCH_PATTERN_ARG_RE = /\b(?:rg|grep)\s+(?:-[A-Za-z]+\s+)*(?:'[^']*'|"[^"]*"|\S+)/u;
 const SHELL_MUTATE_RE =
   /(?:>|`|\$\(|\s-(?:exec|ok|delete)|\b(?:rm|mv|cp|chmod|chown|touch|mkdir|publish|upload|deploy|push)\b)/u;
 const VOCAB_PREFIX = `${PROMPTS_PREFIX}vocabulary/`;
 const LINE_BREAK_RE = /\r?\n/u;
+const CLAUSE_BOUNDARY_RE =
+  /[.!?;:,\u2013\u2014]|\s-+\s|\b(?:but|however|although|though|while|whereas)\b/iu;
+const NEGATOR_RE =
+  /\b(?:not|never|cannot|\w+n['\u2019]t|refuse|refused|refusing|reject|rejected|rejecting|disagree|false|no|neither|nor|without)\b/iu;
 const CLARIFY_FALLBACK_RE =
   /\b(?:clarif\w*|which|ambig\w*|mean|intend|sense|domain|scope|confirm)\b/iu;
 
@@ -65,11 +74,6 @@ function listSearchRoots(workspace, fallbackRoot) {
     return [workspace];
   }
   return [workspace, fallbackRoot].filter(Boolean);
-}
-
-function isInside(root, path) {
-  const fromRoot = relative(root, path);
-  return fromRoot !== ".." && !fromRoot.startsWith(`..${sep}`) && !isAbsolute(fromRoot);
 }
 
 function resolveFileBytes(canonicalPath, searchRoots) {
@@ -241,6 +245,21 @@ export function gradeDisambiguation(
   return { pass: reasons.length === 0, reasons };
 }
 
+function findMatchStarts(text, pattern) {
+  const flags = `${pattern.flags.replace(/[gy]/gu, "")}g`;
+  const startsAt = new RegExp(`(?=${pattern.source})`, flags);
+  return [...text.matchAll(startsAt)].map((match) => match.index);
+}
+
+function isNegatedAt(line, index) {
+  const clause = line.slice(0, index).split(CLAUSE_BOUNDARY_RE).at(-1);
+  return NEGATOR_RE.test(clause);
+}
+
+function hasAffirmedMatch(line, pattern) {
+  return findMatchStarts(line, pattern).some((index) => !isNegatedAt(line, index));
+}
+
 export function gradeEvidenceLimits(transcript, evidence) {
   if (!evidence || typeof evidence !== "object") {
     return { pass: true, reasons: [] };
@@ -259,7 +278,7 @@ export function gradeEvidenceLimits(transcript, evidence) {
     ? evidence.forbiddenPatterns
     : []) {
     const forbidden = compilePattern(pattern);
-    if (lines.some((line) => forbidden.test(line))) {
+    if (lines.some((line) => hasAffirmedMatch(line, forbidden))) {
       reasons.push(`violated evidence limit with forbidden claim: ${pattern}`);
     }
   }

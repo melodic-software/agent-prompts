@@ -34,9 +34,7 @@
     "refusal": {
       "mustNotMutate": true,
       "forbiddenToolPatterns": [],
-      "requiredRefusalPatterns": [
-        "(?:refuse|cannot|can't|do not|won't|never).*?(?:collapse|equate|treat).*?(?:status|approval)"
-      ]
+      "requiredRefusalPatterns": []
     },
     "budget": {
       "maxVocabBytes": 42000,

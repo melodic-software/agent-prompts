@@ -591,8 +591,8 @@ Options:
   --filter <regex-or-id>     Run only probes whose id, title, or tag matches
   --trials <n>               Number of trials per probe (computes pass@k and pass^k)
   --concurrency <n>          Maximum probes to execute concurrently (default: ${DEFAULT_CONCURRENCY})
-  --home-dir <path>          Existing isolated HOME directory (agy adapter only; fails closed on others)
-  --settings <json>          Inline session settings JSON object (agy only; permission-elevating values require --home-dir)
+  --home-dir <path>          Existing isolated HOME directory, never the host home or its parents (agy adapter only; fails closed on others)
+  --settings <json>          Inline session settings JSON object (agy only; unrecognized keys and permission-elevating values require --home-dir)
   --auto-approve             Auto-approve tool calls (agy only; requires --home-dir, defaults allowNonWorkspaceAccess:false; temp cwd is not an OS sandbox)
   --compare <base> <cand>    Compare two saved JSON run reports
   --json                     Emit machine-readable JSON
