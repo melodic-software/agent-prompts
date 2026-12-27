@@ -29,7 +29,7 @@
 - Exclusive fullscreen vs. borderless windowed vs. windowed presentation modes
 - Target display adapter, monitor output, native resolution, and aspect-ratio selection
 - Refresh-rate selection paired with independent foreground and background FPS limiters
-- Adaptive sync, VRR, and VSync presentation (eliminating screen tearing without fixed-cadence stutter)
+- Adaptive sync / variable refresh rate / VRR vs. fixed VSync (display follows frame rate to eliminate screen tearing vs. fixed-cadence frames that can stutter, with VSync as fallback outside the VRR range)
 - HDR calibration controls (peak luminance nits, paper-white UI brightness, black-floor level)
 - Reference gamma and brightness alignment bars for SDR display calibration
 - Low-latency input-to-display render-queue pacing (single-frame queue cap and just-in-time sync)

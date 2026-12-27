@@ -33,9 +33,12 @@
 - Sound designer vs. composer (makes effects and background sounds vs. writes the music)
 - Voice director vs. voice actor (leads the recording vs. speaks the part)
 
-## Release Operations
+## Quality Assurance
 
 - Tester vs. playtester (hunts for faults and reports them so that they can be repeated vs. plays so that makers learn how the game feels; some job pages mix the two)
+
+## Release Operations
+
 - Game data analyst (reads in players' data where they stay, stop, or pay)
 - Localization manager (sees to it that text, voices, and customs fit each language)
 - Campaign manager vs. press manager (plans the advertising vs. looks after journalists and the studio's name)

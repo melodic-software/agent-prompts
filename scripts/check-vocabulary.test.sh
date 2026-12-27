@@ -665,6 +665,38 @@ test_slice_h2_srp_h3_ban_and_bullet_parens() {
   printf "\n- \`Leq(m)\` loudness (weighted average)\n" >>"$dir/prompts/vocabulary/design/typography.md"
   assert_pass "bullet with backticked parens in lead before trailing gloss passes" \
     --prompts-dir "$dir/prompts"
+
+  local out rc
+  dir="$(run_case_dir scanner-missing-fails-closed)"
+  mkdir -p "$dir/bin/lib"
+  cp "$VALIDATOR" "$dir/bin/check-vocabulary.sh"
+  cp "$SCRIPT_DIR/lib/check-common.sh" "$dir/bin/lib/check-common.sh"
+  cp "$REPO_ROOT/prompts/taxonomy.json" "$dir/prompts/taxonomy.json"
+  rc=0
+  out="$("$dir/bin/check-vocabulary.sh" --prompts-dir "$dir/prompts" 2>&1)" || rc=$?
+  if ((rc != 0)) && grep -qE "missing or unreadable slice scanner helper" <<<"$out"; then
+    passed=$((passed + 1))
+    printf 'PASS: missing scan-vocab-slice.awk fails closed\n'
+  else
+    failed=$((failed + 1))
+    printf 'FAIL: missing scan-vocab-slice.awk fails closed (got exit %s)\n%s\n' "$rc" "$out" >&2
+  fi
+
+  dir="$(run_case_dir scanner-broken-awk-fails-closed)"
+  mkdir -p "$dir/bin/lib"
+  cp "$VALIDATOR" "$dir/bin/check-vocabulary.sh"
+  cp "$SCRIPT_DIR/lib/check-common.sh" "$dir/bin/lib/check-common.sh"
+  cp "$REPO_ROOT/prompts/taxonomy.json" "$dir/prompts/taxonomy.json"
+  printf '{ invalid ( awk syntax\n' >"$dir/bin/lib/scan-vocab-slice.awk"
+  rc=0
+  out="$("$dir/bin/check-vocabulary.sh" --prompts-dir "$dir/prompts" 2>&1)" || rc=$?
+  if ((rc != 0)) && grep -qE "vocabulary slice scanner failed" <<<"$out"; then
+    passed=$((passed + 1))
+    printf 'PASS: broken scan-vocab-slice.awk fails closed\n'
+  else
+    failed=$((failed + 1))
+    printf 'FAIL: broken scan-vocab-slice.awk fails closed (got exit %s)\n%s\n' "$rc" "$out" >&2
+  fi
 }
 
 main() {

@@ -737,6 +737,17 @@ validate_slice_links_and_content() {
     done <<<"${MD_LINKS_CACHE[$sf]}"
   done
   ((${#ALL_SLICE_FILES[@]} > 0)) || return 0
+  local scanner="$SCRIPT_DIR/lib/scan-vocab-slice.awk"
+  if [[ ! -r "$scanner" ]]; then
+    fail "missing or unreadable slice scanner helper: $scanner"
+    return 0
+  fi
+  local scan_out
+  if ! scan_out="$(LC_ALL=C awk -v max_lines="$SLICE_MAX_LINES" -f "$scanner" "${ALL_SLICE_FILES[@]}")"; then
+    fail "vocabulary slice scanner failed ($scanner)"
+    return 0
+  fi
+  [[ -n "$scan_out" ]] || return 0
   local kind f a1 a2 a3 a4
   while IFS=$'\034' read -r kind f a1 a2 a3 a4; do
     case "$kind" in
@@ -753,9 +764,7 @@ validate_slice_links_and_content() {
       BULLET_PAREN_MID) fail "parenthetical group must be a single non-empty trailing gloss preceded by whitespace at $f:$a1: $a2" ;;
       *) ;;
     esac
-  done < <(
-    LC_ALL=C awk -v max_lines="$SLICE_MAX_LINES" -f "$SCRIPT_DIR/lib/scan-vocab-slice.awk" "${ALL_SLICE_FILES[@]}"
-  )
+  done <<<"$scan_out"
 }
 
 validate_graph_and_reachability() {

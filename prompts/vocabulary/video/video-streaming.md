@@ -10,7 +10,7 @@
 - Dynamic HDR metadata (per-scene and per-frame tone-mapping curves)
 - Full-range vs. limited-range luma
 - Closed vs. open GOP structure
-- Keyframes and seekability (IDR, I, P, and B frame seek boundaries)
+- Keyframes and seekability (IDR frames are clean seek points; I frames are intra-coded; P and B frames depend on other frames)
 - Motion estimation and motion compensation
 - Intra vs. inter prediction
 - In-loop deblocking and sample adaptive offset / SAO filtering

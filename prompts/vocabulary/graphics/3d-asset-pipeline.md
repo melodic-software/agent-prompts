@@ -46,6 +46,7 @@
 - Snap-grid modular environment kits (shared wall, floor, and corner metrics)
 - Channel-packed utility maps (ORM, RMA, MRAO: channel order is shader- and spec-specific—for example glTF 2.0 ORM maps red=occlusion, green=roughness, blue=metalness while RMA reorders channels; verify channel mapping, sampling convention, and shader binding)
 - Compact color-palette UV strip sampling for low-memory stylized props
+- Vertex painting (color values painted onto a model's corner points, often to blend dirt or wear)
 - Vertex color RGBA channel packing (storing independent blend weights, foliage wind phase, ambient occlusion, or wear masks per vertex channel)
 
 ## High-to-Low Map Baking

@@ -35,7 +35,7 @@
 - Denoiser albedo demodulation/remodulation with normal/depth edge-stopping weights
 - AOV mask-preserving denoising (exempting fine strands or facets from blur)
 - Specular aliasing / mip mapping / anisotropic filtering
-- Temporal stability / flicker / blue noise dithering
+- Temporal flicker / shimmer
 
 ## Lookdev Graphics QA
 
