@@ -45,7 +45,7 @@
 - Instancing / batching
 - GPU-driven rendering / indirect draws
 - Culling (frustum, occlusion, distance, backface, subpixel)
-- Hierarchical Z-buffer (HZB)
+- Hierarchical Z-buffer / HZB
 - LOD / HLOD / impostors (level of detail: simpler shapes and proxies for distant geometry)
 - Asset streaming
 - Terrain geometry clipmaps (camera-centered nested regular heightfield grids streaming seamless terrain LOD)
@@ -56,6 +56,6 @@
 - GPU particle systems
 - Ray marching / SDF signed distance fields / sphere tracing
 - Alpha blending vs. alpha testing, alpha-to-coverage, and temporally resolved dithered alpha (sorted translucency vs. binary cutout vs. MSAA/TAA stochastic coverage)
-- Order-independent transparency (OIT)
+- Order-independent transparency / OIT
 - Dynamic resolution scaling (fewer pixels are drawn while the graphics card is overloaded, so that the frame rate holds)
-- Variable rate shading (VRS)
+- Variable rate shading / VRS

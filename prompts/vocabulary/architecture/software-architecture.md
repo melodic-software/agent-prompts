@@ -21,6 +21,7 @@
 - Afferent vs. efferent coupling
 - Instability vs. abstractness (zone of pain, zone of uselessness)
 - Cohesion spectrum (functional through coincidental)
+- Package cohesion triad: REP, CCP, and CRP (reuse-release equivalence, common closure so things changing together live together, common reuse)
 - Law of Demeter
 - Encapsulation
 - Minimal stable public surfaces
@@ -33,6 +34,7 @@
 - Layered architecture (closed vs. open layers, sinkhole anti-pattern)
 - Hexagonal / Ports and Adapters
 - Onion / Clean Architecture (dependency rule)
+- Screaming Architecture (top-level directories and module boundaries express domain capabilities rather than frameworks or technical layers)
 - Modular monolith
 - Vertical slice architecture
 - Microkernel / plugin architecture
@@ -48,7 +50,7 @@
 - Event-driven architecture (mediator vs. broker topology)
 - Cell-based architecture
 - Space-based architecture
-- Backend-for-Frontend (BFF)
+- Backend-for-Frontend / BFF
 - Sidecar, ambassador, and adapter topologies
 - Control plane vs. data plane
 - API composition and gateway aggregation
@@ -61,7 +63,7 @@
 - Architectural quantum
 - Evolutionary fitness functions (atomic, holistic, triggered, continuous)
 - C4 abstraction levels (Context, Container, Component, Code)
-- Runtime unit vs. organizational unit (what runs, such as a C4 container and its components, vs. how code is sorted, such as an assembly, a package, or a folder; one does not follow from the other)
+- Runtime unit vs. organizational unit (what executes as a deployable runtime boundary vs. how source code is organized; one does not follow from the other)
 - Conway's Law and Inverse Conway Maneuver
 - Stream-aligned team cognitive boundaries
 - Source-of-truth split-brain (overlapping authority duplicated across repositories, configs, or stores that drift independently)

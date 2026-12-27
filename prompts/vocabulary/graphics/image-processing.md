@@ -7,7 +7,7 @@
 - Nearest-neighbor / bilinear / bicubic resampling
 - Catmull-Rom / Mitchell-Netravali BC-splines
 - Lanczos / Kaiser reconstruction kernels
-- Elliptical weighted average (EWA)
+- Elliptical weighted average / EWA
 - Linear-light resizing (dark-halo prevention)
 - Separable Gaussian blur / box / Kawase blur
 - Unsharp mask

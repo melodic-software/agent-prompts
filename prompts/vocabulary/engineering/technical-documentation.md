@@ -10,8 +10,8 @@
 
 ## Engineering Specifications
 
-- Architecture Decision Records (ADRs)
-- Request for Comments (RFCs)
+- Architecture Decision Records / ADRs
+- Request for Comments / RFCs
 - Technical Design Documents
 - Tradeoff matrices and option analysis
 - Specification by Example

@@ -2,9 +2,9 @@
 
 ## Person vs. Picture
 
-- Person vs. picture of the person (shape, skin, eyes, hair, and movement belong to the person; light, camera, and picture processing do not; name the one being changed before judging the result)
+- Person vs. picture of the person (shape, skin, eyes, hair, and motion belong to the person; light, camera, and processing do not; name which changed before judging)
 - Shadow change vs. face change (moving the lamp can alter a picture of a face more than swapping the person does, so better shadows do not prove a better face)
-- Light / albedo ambiguity (albedo is the skin's own color; one picture cannot tell dark skin in bright light from lighter skin in dim light; in the same way, rough skin and a large lamp both soften a highlight)
+- Light / albedo ambiguity (albedo is skin's color; one image cannot split dark skin in bright light from light skin in dim light, or rough skin from a large lamp)
 - Portrait distance distortion (a close camera enlarges the nose and shrinks the ears; look at a face and its reference from the same distance)
 - Skin tone test set (the same light and camera tried on light, medium, and dark skin, because a method tuned on one tone can fail on the others)
 
@@ -27,7 +27,7 @@
 ## Form of the Face
 
 - Planes of the head (the head simplified into flat surfaces, so that its large shapes and shadows can be judged)
-- Facial landmarks in sculpting (places that are easy to find, such as the cheekbone arch or the fold beside the nose; distances and angles between them are compared with the reference)
+- Facial landmarks in sculpting (repeatable anatomical anchor points whose pairwise distances and angles are measured against the reference)
 - Facial asymmetry (hardly any face is an exact mirror of itself, and expressions are often uneven too; perfect symmetry can look artificial)
 - Eyelid crease and epicanthal fold (the fold in the upper lid and the one that can cover the inner corner of the eye; both differ between people and matter for likeness)
 - Mouth bag / mouth socket (the closed pocket behind the lips that holds teeth, gums, and tongue)
@@ -54,7 +54,7 @@
 ## Eyes
 
 - Sclera, iris, and cornea (the off-white, finely veined part of the eye, its colored part, and the clear front that bends light and mirrors lamps sharply)
-- Limbus vs. limbal ring (the soft border between cornea and sclera vs. the dark ring seen there around the iris, which changes with the lamp because the cornea bends light; some manuals use both names for the ring)
+- Limbus vs. limbal ring (soft cornea-sclera border vs. dark ring around the iris that shifts with corneal refraction; some texts use both names for the ring)
 - Iris caustic (a bright patch on the side of the iris away from the lamp, where the cornea gathers the light)
 - Tear line / tear meniscus (the thin wet edge between eyeball and lid; it catches highlights and softens the border)
 - Lacrimal caruncle (the small pink bump in the inner corner of the eye; tears gather there, so it is one of the shiniest spots of a face)
@@ -63,19 +63,6 @@
 ## Teeth
 
 - Enamel and dentin (a see-through, shiny outer layer over a core that gives a tooth most of its color; light spreads inside both)
-
-## Hair
-
-- Groom (all hair curves of one hairstyle, brow, or beard, with their settings)
-- Guide hairs (a small number of hairs that are shaped or simulated; the many drawn hairs follow them)
-- Hair cards vs. strand-based hair (flat strips with many painted hairs vs. every hair drawn as its own curve, which looks better and costs more)
-- Clumps, flyaways, and frizz (hairs that gather into locks, single hairs that leave them, and small random bends along a hair)
-- Hairline and baby hair (the edge where the hair begins, and the short, fine hairs there that soften the change from hair to skin)
-- Tightly coiled hair (curls about a centimeter across, spongy at the scalp and gathered into coils farther out; most published hair methods were shown only on straight or wavy hair)
-- Vellus hair / peach fuzz (very fine, short facial hair that shows as a soft edge against the light)
-- Eumelanin vs. pheomelanin (brown-black vs. reddish hair pigment; their amount and ratio set natural hair color, and with almost none the hair is white)
-- R, TT, and TRT lobes (the three main ways light leaves a hair: mirrored off the surface, passed through, or mirrored once inside, which colors it)
-- Hair multiple scattering (light passes from hair to hair, which gives light hair above all its depth and color)
 
 ## Face Motion
 

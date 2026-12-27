@@ -711,6 +711,47 @@ test_slice_h2_srp_h3_ban_and_bullet_parens() {
   fi
 }
 
+test_slice_gloss_length_and_acronym_gates() {
+  local dir gloss140 gloss141 acr slug
+  gloss140="$(printf '%140s' '' | tr ' ' 'a')"
+  gloss141="$(printf '%141s' '' | tr ' ' 'a')"
+
+  dir="$(run_case_dir bullet-gloss-140-chars-passes)"
+  printf '\n- Boundary gloss (%s)\n' "$gloss140" >>"$dir/prompts/vocabulary/design/typography.md"
+  assert_pass "inner gloss of exactly 140 chars passes" \
+    --prompts-dir "$dir/prompts"
+
+  dir="$(run_case_dir bullet-gloss-141-chars-fails)"
+  printf '\n- Oversize gloss (%s)\n' "$gloss141" >>"$dir/prompts/vocabulary/design/typography.md"
+  assert_fail_match "inner gloss of 141 chars fails" \
+    "trailing gloss exceeds 140-char cap \(141 chars\)" \
+    --prompts-dir "$dir/prompts"
+
+  for acr in SRP HyDE C2PA 2PC P/D NASA-TLX mTLS fBm; do
+    slug="${acr//\//-}"
+    dir="$(run_case_dir "bullet-bare-acronym-${slug}")"
+    printf '\n- Sample term (%s)\n' "$acr" >>"$dir/prompts/vocabulary/design/typography.md"
+    assert_fail_match "bare trailing acronym (${acr}) fails" \
+      "bare trailing acronym paren '\(${acr}\)' not permitted \(use inline 'Term / ${acr}'\)" \
+      --prompts-dir "$dir/prompts"
+  done
+
+  dir="$(run_case_dir bullet-gloss-lowercase-single-word-passes)"
+  printf '\n- Restitution (bounciness)\n' >>"$dir/prompts/vocabulary/design/typography.md"
+  assert_pass "lowercase single-word gloss (bounciness) passes" \
+    --prompts-dir "$dir/prompts"
+
+  dir="$(run_case_dir bullet-inline-slash-acronym-passes)"
+  printf '\n- Single Responsibility Principle / SRP\n' >>"$dir/prompts/vocabulary/design/typography.md"
+  assert_pass "inline 'Single Responsibility Principle / SRP' passes" \
+    --prompts-dir "$dir/prompts"
+
+  dir="$(run_case_dir bullet-gloss-titlecase-proper-noun-passes)"
+  printf '\n- Dimensional modeling (Kimball)\n' >>"$dir/prompts/vocabulary/design/typography.md"
+  assert_pass "TitleCase proper noun gloss (Kimball) passes" \
+    --prompts-dir "$dir/prompts"
+}
+
 main() {
   make_vocab_fixture "$FIXTURE_TEMPLATE"
 
@@ -727,6 +768,7 @@ main() {
   test_presets_root_and_domain_local
   test_slice_links_content_and_paths
   test_slice_h2_srp_h3_ban_and_bullet_parens
+  test_slice_gloss_length_and_acronym_gates
 
   finish_tests
 }

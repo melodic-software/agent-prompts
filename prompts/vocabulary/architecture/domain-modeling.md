@@ -11,8 +11,8 @@
 - Shared kernel
 - Customer-supplier
 - Conformist
-- Anti-Corruption Layer (ACL)
-- Open Host Service (OHS)
+- Anti-Corruption Layer / ACL
+- Open Host Service / OHS
 - Published language
 - Separate ways
 - Big ball of mud
@@ -42,7 +42,7 @@
 - Table module
 - Domain model
 - Service layer
-- Data Transfer Object (DTO)
+- Data Transfer Object / DTO
 - View model
 - Registry
 
@@ -57,7 +57,7 @@
 
 ## Read-Write Separation
 
-- Command Query Responsibility Segregation (CQRS)
+- Command Query Responsibility Segregation / CQRS
 - Event sourcing
 - Append-only event log
 - State reconstruction / hydration
@@ -69,7 +69,7 @@
 
 ## Type-Safe State Modeling
 
-- Explicit finite state machine (FSM)
+- Explicit finite state machine / FSM
 - Statecharts (hierarchical states, orthogonal regions, guards)
 - Making illegal states unrepresentable
 - Discriminated unions (tagged unions)

@@ -4,7 +4,8 @@
 
 - Intention-revealing domain naming
 - Single-responsibility naming
-- Command-Query Separation (CQS)
+- Capability-based naming (naming ports, modules, and files by stable capability rather than transient vendor or implementation detail)
+- Command-Query Separation / CQS
 - Guard clauses and early returns
 - Flat control flow
 - Explaining variables

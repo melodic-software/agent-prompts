@@ -45,7 +45,7 @@
 
 ## Cluster Networking
 
-- Container Network Interface overlay vs. routable underlay IPAM (CNI)
+- Container Network Interface / CNI overlay vs. routable underlay IPAM
 - In-kernel `eBPF` datapath routing replacing linear packet rule chains
 - Sidecar-proxy vs. node-level ambient service mesh for transparent mTLS
 - Short-lived workload identity certificates (automated X.509 mTLS rotation)
@@ -59,6 +59,6 @@
 
 ## Stateful Storage
 
-- Container Storage Interface dynamic provisioning and volume claims (CSI)
+- Container Storage Interface / CSI dynamic provisioning and volume claims
 - Volume snapshot classes, online volume expansion, and graceful node drain
 - Ordered stateful workload identities, peer discovery, and drain fencing

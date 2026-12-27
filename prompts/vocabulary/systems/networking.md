@@ -11,7 +11,7 @@
 - HTTP/1.1 (keep-alive, pipelining head-of-line blocking)
 - HTTP/2 (binary framing, multiplexing, HPACK, TCP HOL blocking)
 - HTTP/3 (QPACK header compression and 0-RTT replay hazard)
-- WebSockets and Server-Sent Events (SSE)
+- WebSockets and Server-Sent Events / SSE
 - Binary RPC framing and bidirectional streaming
 - MTU, MSS, and path MTU discovery
 - Nagle's algorithm and delayed ACK interaction
@@ -27,7 +27,7 @@
 
 - Anycast vs. unicast vs. multicast
 - BGP routing and convergence
-- NAT and carrier-grade NAT (CGNAT)
+- NAT and carrier-grade NAT / CGNAT
 - CIDR and subnetting
 - Private peering vs. public internet egress
 
@@ -61,6 +61,6 @@
 - Non-blocking sockets and event-readiness I/O multiplexing
 - Listen backlog and SYN flood queuing
 - Ephemeral port exhaustion
-- Socket buffer sizing and bandwidth-delay product (BDP)
+- Socket buffer sizing and bandwidth-delay product / BDP
 - Keepalive probes and half-open connection detection
 - Graceful TCP close (`FIN` vs. `RST`)

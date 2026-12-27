@@ -6,7 +6,7 @@
 - Secondary and tertiary anchors
 - Visual weight
 - Figure–ground separation
-- Visual signal-to-noise ratio (SNR)
+- Visual signal-to-noise ratio / SNR
 - Emphasis via weight, contrast, and tone (over size inflation)
 - Smallest effective difference (minimal perceptual contrast needed to separate layers)
 - Action-emphasis tiers (primary, secondary, tertiary, and destructive visual weight)

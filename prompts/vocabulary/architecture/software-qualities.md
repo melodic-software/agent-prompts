@@ -57,13 +57,13 @@
 
 ## Engineering Principles
 
-- Single Responsibility Principle (SRP)
-- Open-Closed Principle (OCP)
-- Liskov Substitution Principle (LSP)
-- Interface Segregation Principle (ISP)
-- Dependency Inversion Principle (DIP)
+- Single Responsibility Principle / SRP
+- Open-Closed Principle / OCP
+- Liskov Substitution Principle / LSP
+- Interface Segregation Principle / ISP
+- Dependency Inversion Principle / DIP
 - Principle of Least Knowledge
-- Separation of Concerns (SoC)
+- Separation of Concerns / SoC
 - High cohesion and low coupling
 - Change locality
 - Composition over inheritance
@@ -72,3 +72,4 @@
 - Gall's Law
 - Brooks's Law
 - Hyrum's Law (implicit observable-behavior contracts)
+- Law of Leaky Abstractions (non-trivial abstractions inevitably expose underlying implementation constraints under edge or load conditions)

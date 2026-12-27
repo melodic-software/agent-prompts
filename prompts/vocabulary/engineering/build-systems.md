@@ -2,7 +2,7 @@
 
 ## Build Graph Semantics
 
-- Directed Acyclic Build Graph scheduling and critical-path depth (DAG)
+- Directed Acyclic Graph / DAG build scheduling and critical-path depth
 - Cyclic dependency detection and acyclic module-boundary enforcement
 - Configuration transitions separating host tool and cross-target subgraphs
 - Applicative vs. monadic build dependencies (static vs. dynamic)
@@ -25,7 +25,7 @@
 
 ## Remote Build Execution
 
-- Remote execution action workers and Content-Addressable Storage (CAS)
+- Remote execution action workers and Content-Addressable Storage / CAS
 - Digest-based upload deduplication and remote cache hit-rate optimization
 - Build-without-the-bytes (lazy remote artifact materialization)
 - Local-vs.-remote execution racing and dynamic scheduler fallback
@@ -39,7 +39,7 @@
 - Symbol interposition, weak symbols, and link-order resolution hazards
 - Incremental linking and parallel multithreaded relocation passes
 - Section dead-stripping and Identical Code Folding (linker GC, ICF)
-- Full vs. Thin Link-Time Optimization parallel module summaries (ThinLTO)
+- Full vs. Thin Link-Time Optimization / ThinLTO parallel module summaries
 - Split debug symbols and debug-info fission reducing linker memory pressure
 - Frontend module-graph bundling, chunk splitting, and hashed manifests
 - Deterministic code-generation stages (IDL, parser tables, schema bindings)
@@ -57,5 +57,5 @@
 
 - Monorepo workspace affected-target pruning from VCS reverse-dep closures
 - Automated build-file generation and layering-check visibility linting
-- Large-Scale Changes sharded into automated migration batches (LSCs)
+- Large-Scale Changes / LSCs sharded into automated migration batches
 - AST-based and type-aware automated codemods with idempotent verification

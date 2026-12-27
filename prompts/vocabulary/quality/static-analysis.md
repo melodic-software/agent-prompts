@@ -38,7 +38,7 @@
 
 - SAST (Static Application Security Testing)
 - SCA (Software Composition Analysis)
-- Static Analysis Results Interchange Format findings exchange (SARIF)
+- Static Analysis Results Interchange Format / SARIF findings exchange
 - Shrinking ratchets (monotonic baseline tightening)
 - Custom AST lint and import-boundary rules
 - Deterministic enforcement ladder (design, static analysis, tests, prose)

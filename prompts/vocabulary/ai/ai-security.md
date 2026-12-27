@@ -50,7 +50,7 @@
 - Deceptive alignment, eval awareness, and capability sandbagging
 - Specification gaming, reward hacking, and covert scheming evals
 - Mechanistic interpretability (linear probes for deception and intent)
-- Sparse Autoencoders for monosemantic feature circuit auditing (SAEs)
+- Sparse Autoencoders / SAEs for monosemantic feature circuit auditing
 - Activation steering and representation engineering for behavior control
 - Statistical text watermarking (greenlist token-bias detection vs. paraphrasing)
 - Imperceptible media watermarking and C2PA synthetic-media provenance

@@ -9,7 +9,7 @@
 - Noise schedules (linear, cosine, log-SNR, resolution-shifted steps)
 - Deterministic ODE vs. stochastic SDE solvers (DDIM, Euler, DPM++)
 - Few-step consistency, adversarial, and trajectory distillation
-- Classifier-Free Guidance fidelity-vs.-diversity tradeoffs (CFG)
+- Classifier-Free Guidance / CFG fidelity-vs.-diversity tradeoffs
 - Negative prompting, dynamic thresholding, and guidance distillation
 - Native aspect-ratio bucketing and multi-resolution position scaling
 
@@ -35,14 +35,14 @@
 
 ## Neural Audio Synthesis
 
-- Neural audio codecs using Residual Vector Quantization tokens (RVQ)
+- Neural audio codecs using Residual Vector Quantization / RVQ tokens
 - Autoregressive and flow-matching speech synthesis (prosody, cloning)
 - Conditional music, stem accompaniment, and video-synced Foley synthesis
 - Audio-visual lip-sync and transient beat-alignment conditioning
 
 ## Generative 3D Synthesis
 
-- Generative 3D multi-view diffusion priors and Score Distillation (SDS)
+- Generative 3D multi-view diffusion priors and Score Distillation Sampling / SDS
 - Neural radiance fields and 3D Gaussian-splat priors from sparse views
 - Generative-3D mesh topology gaps (retopology, UV seams, de-lighting)
 
@@ -59,7 +59,7 @@
 
 - Style-memorization, near-duplicate, and licensing-provenance audits
 - Synthetic-media provenance hygiene (watermarks, parameter manifests)
-- Content-credential cryptographic edit-chain provenance manifests (C2PA)
+- Content-credential / C2PA cryptographic edit-chain provenance manifests
 
 ## Multi-Model Draft Governance
 

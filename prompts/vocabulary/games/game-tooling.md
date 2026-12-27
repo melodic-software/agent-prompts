@@ -7,7 +7,7 @@
 - Live-tweak parameter scrubbers, sliders, and response-curve editors
 - Typed runtime console variables / CVars with bounds clamping and change hooks
 - In-world and HUD click-to-annotate feedback pins (entity/widget identity, directional markup arrows, camera pose, rationale)
-- Capture context and observation provenance (recording build or commit ID, scene, view or camera pose, entity or region, active preset or config, time base, and nearby inputs when available; mark unavailable fields unknown and separate observation, expectation, and proposed remedy from committed config exports)
+- Capture context and observation provenance (build, scene, pose, entity, preset, time base, inputs with unknown gaps; separate observation, expectation, remedy from config exports)
 - Bidirectional live-tweak export to diffable VCS config and preset files (keeping committed tuning parameters separate from build-bound observation annotations)
 - Diff-against-baseline parameter export for targeted balance commits
 - Changed-value marker with one-press reset (a sign beside each value that no longer has its default)
@@ -39,7 +39,7 @@
 - Pause, single-tick `+1` frame-step, and time-scale scrubbing controls
 - Deterministic PRNG seed selector and scenario pinning
 - State-snapshot save/restore bookmarks for rapid defect isolation
-- Input replay vs. state replay vs. session replay (stores what the player pressed and runs the rules again, so the rules must repeat exactly vs. stores what the game world did and shows that vs. shows what one person saw, rebuilt from recorded page changes or pictures)
+- Input replay vs. state replay vs. session replay (re-runs deterministic rules from recorded inputs vs. plays recorded world states vs. reconstructs one viewer's screen capture)
 - Replay timeline scrubber with per-tick state-hash desync markers
 - Input history display (a running on-screen list of the last inputs)
 
@@ -51,6 +51,6 @@
 - Shader-compilation and GPU validation-layer error gates
 - Blank, black-frame, and constant-color output liveness assertions
 - NaN/Inf render-target integrity sweeps across post-process outputs
-- Replay determinism equivalence vs. cross-commit compatibility (pinned-build state-hash checks catch non-determinism and unintended drift; cross-commit replay requires compatible initial state, time step, input stream, and schema, comparing declared invariants and reporting the earliest unexpected divergence when rules intentionally change)
+- Replay determinism equivalence vs. cross-commit compatibility (pinned-build state-hash checks for drift vs. state/step/input/schema cross-commit invariant checks flagging earliest unexpected divergence)
 - Automated soak frame-pacing and per-frame allocation-ceiling assertions
 - Structured machine-readable verification artifact manifests

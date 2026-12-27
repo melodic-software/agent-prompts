@@ -16,11 +16,11 @@
 
 ## Cache Replacement Policies
 
-- Least Recently Used (LRU)
-- Least Frequently Used (LFU)
+- Least Recently Used / LRU
+- Least Frequently Used / LFU
 - TinyLFU / W-TinyLFU
-- Adaptive Replacement Cache (ARC)
-- First-In, First-Out (FIFO)
+- Adaptive Replacement Cache / ARC
+- First-In, First-Out / FIFO
 - S3-FIFO
 - CLOCK / Second-Chance
 - Size-bounded vs. entry-count-bounded eviction
@@ -30,7 +30,7 @@
 ## Cache Invalidation
 
 - Cache invalidation
-- Time-To-Live expiration and jitter (TTL)
+- Time-To-Live / TTL expiration and jitter
 - Sliding vs. absolute expiration
 - Explicit invalidation
 - Event-driven / CDC-driven invalidation
@@ -47,7 +47,7 @@
 
 - Cache stampede / thundering herd
 - Request coalescing
-- Probabilistic early recomputation (XFetch)
+- Probabilistic early recomputation / XFetch
 - Soft vs. hard TTL
 - Negative caching (caching misses)
 - Cache penetration (Bloom filter guard)

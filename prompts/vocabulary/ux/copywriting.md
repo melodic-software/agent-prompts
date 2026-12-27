@@ -20,8 +20,8 @@
 ## Strategic Positioning
 
 - Competitive-alternatives positioning (alternatives → unique attributes → value → segment → category)
-- Unique value proposition (UVP)
-- Unique selling proposition (USP)
+- Unique value proposition / UVP
+- Unique selling proposition / USP
 - Big idea (single unifying campaign thesis)
 - Awareness-matched lead hook
 - Stages of awareness (unaware, problem-aware, solution-aware, product-aware, most-aware)

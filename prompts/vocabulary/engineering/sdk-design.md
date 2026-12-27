@@ -3,7 +3,7 @@
 ## Type-Driven Correctness
 
 - Parse, don't validate
-- Algebraic data types (ADTs)
+- Algebraic data types / ADTs
 - Discriminated unions over boolean flags
 - Typestate pattern
 - Phantom types
@@ -15,7 +15,7 @@
 ## Ergonomic Interface Craft
 
 - Pit of Success
-- Principle of Least Astonishment (POLA)
+- Principle of Least Astonishment / POLA
 - Progressive disclosure in APIs
 - Composable escape hatches
 - Orthogonality and composability
@@ -35,7 +35,7 @@
 - Hyrum's Law
 - Minimal stable public surface
 - Strict encapsulation
-- Source vs. binary compatibility (ABI)
+- Source vs. binary / ABI compatibility
 - Minimal-dependency core
 - Tree-shakeability
 

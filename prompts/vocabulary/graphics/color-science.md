@@ -10,7 +10,7 @@
 - OKLab / OKLCH
 - JzAzBz / ICtCp
 - Color difference metrics (Delta E / CIEDE2000)
-- Spectral power distribution (SPD)
+- Spectral power distribution / SPD
 - Metamerism
 - Color appearance models (CIECAM02 / CAM16)
 

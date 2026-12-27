@@ -36,7 +36,7 @@
 - Triangulation (generalizing from concrete examples)
 - Obvious implementation vs. fake-it-until-you-make-it
 - Arrange-Act-Assert / AAA and Given-When-Then
-- System Under Test behavioral specification naming (SUT)
+- System Under Test / SUT behavioral specification naming
 - Parameterized and table-driven tests
 - Expressive high-diagnostic assertions
 - Test data builders and Object Mothers
@@ -51,7 +51,7 @@
 
 ## QA Test Design
 
-- Session-Based Test Management exploratory charters (SBTM)
+- Session-Based Test Management / SBTM exploratory charters
 - Equivalence partitioning and boundary-value analysis
 - Pairwise and t-wise combinatorial covering arrays
 - State-transition and decision-table test design
@@ -80,4 +80,4 @@
 - Observable end-state and side-effect proof artifacts
 - Live Feature Map drift maintenance without regression-masking
 - Visual liveness invariants (non-blank rendered frame, zero console, network, or GPU errors)
-- Static screenshot vs. runtime execution proof (a single still frame shows rendered appearance only and does not prove live execution, state transitions, or zero console, network, or GPU errors)
+- Static screenshot vs. runtime execution proof (a still frame shows appearance only and does not prove live execution, state transitions, or zero console, network, or GPU errors)

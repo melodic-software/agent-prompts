@@ -34,7 +34,7 @@
 
 ## Adaptive Delivery
 
-- Adaptive bitrate streaming (ABR)
+- Adaptive bitrate streaming / ABR
 - Segmented media delivery / fragmented CMAF containers
 - Manifest / playlist signaling
 - Byte-range vs. discrete segment addressing
@@ -60,7 +60,7 @@
 - Real-time transport protocol (RTP / RTCP)
 - Low-latency ingest and egress protocols (SRT, WHIP / WHEP)
 - Jitter buffer
-- Forward error correction (FEC)
+- Forward error correction / FEC
 - NACK / PLI / FIR keyframe recovery
 - Simulcast vs. scalable video coding / SVC
 - Bandwidth estimation / congestion control

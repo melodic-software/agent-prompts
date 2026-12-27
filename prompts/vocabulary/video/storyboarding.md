@@ -32,7 +32,7 @@
 
 ## Animatic Timing
 
-- Panel vs. storyboard vs. animatic (one pictured moment vs. ordered panels planning action and framing vs. rough images played to time—also called a story reel, Leica reel, or boardomatic—optionally with temporary scratch audio)
+- Panel vs. storyboard vs. animatic (one drawn moment vs. ordered action/framing panels vs. timed story reel, Leica reel, or boardomatic, optionally with scratch audio)
 - Camera-rostrum story reels (timed pan, scan, and zoom passes over panels)
 - Layered 2D animatics (multi-plane parallax layers, breakdown poses, and rough FX extending a basic timed board)
 - Real-time in-engine animatic blocking (playable timing passes combining greybox cameras, rough animation holds, and gameplay handoff triggers)
@@ -40,7 +40,7 @@
 - Scratch dialogue, temp score, and rough SFX spotting for pacing tests
 - Slug-frame duration budgeting (holding beats for visual comprehension)
 - Cut-rate rhythm prototyping and visual-beat timing calibration
-- Animatic / sequence lock and turnover packages (freezes editorial timing, panel IDs, frame ranges, and lens notes for downstream layout or animation; does not constitute final art, final shot approval, or picture lock)
+- Animatic / sequence lock and turnover packages (freezes timing, panel IDs, frame ranges, and lens notes for layout/animation; not final art, shot approval, or picture lock)
 - Editorial beat-sheet parity between script pages and reel timecode
 - Photomatic vs. videomatic (an animatic made from photographs, often to test an advertisement, vs. a rough video with stand-ins that tests staging and camera)
 
@@ -50,7 +50,7 @@
 - Virtual layout and lens-kit blocking (focal lengths and sensor gates)
 - Techvis (measured engineering envelopes testing physical camera, crane reach, track clearances, and FOV feasibility)
 - Lighting and sun-path previs (shadow azimuth and rigging feasibility)
-- Stuntvis (choreography and action-planning visualization communicating planned wire paths and timing; safety assessment and authorization remain with responsible production specialists)
+- Stuntvis (action-choreography visualization of planned wire paths and timing; safety review and sign-off remain with production specialists)
 - Postvis (temporary CG stand-ins composited over live plates to check editorial continuity and pacing; not final VFX)
 - Virtual-camera scouting and real-time handheld motion-capture blocking
 - Camera-path turnover via OpenUSD and Alembic with lens metadata

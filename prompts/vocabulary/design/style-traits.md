@@ -54,7 +54,7 @@
 - Glossy surfaces (a white highlight spot or streak on every round thing above strong clean color)
 - Worn surfaces / weathering (edges rubbed bare, scratches, stains, and dirt gathered in the corners, placed where use would cause them)
 - Dense small detail (rivets, cables, cracks, and rubble leave no large area empty)
-- Supergraphics (oversized stripes, shapes, letters, or arrows across walls, floors, and ceilings, often running over corners and changing how the space reads)
+- Supergraphics (oversized stripes, shapes, letters, or arrows across walls, floors, and ceilings, often wrapping corners and changing how the space reads)
 
 ## Light
 

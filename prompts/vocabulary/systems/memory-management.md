@@ -4,7 +4,7 @@
 
 - Tracing collection (mark-sweep, mark-compact, semi-space Cheney copying)
 - Tri-color marking and strong/weak invariants (white/grey/black sets)
-- Snapshot-At-The-Beginning vs. incremental-update write barriers (SATB)
+- Snapshot-At-The-Beginning / SATB vs. incremental-update write barriers
 - Read / load barriers and colored pointers for concurrent relocation
 - Exact vs. conservative root scanning and pinning (precise stack-map vs. pointer-guessing)
 - Generational GC grounded in the weak generational hypothesis
@@ -24,7 +24,7 @@
 
 ## Collector Pacing
 
-- Safepoints, poll-page insertion, and time-to-safepoint stalls (TTSP)
+- Safepoints, poll-page insertion, and time-to-safepoint / TTSP stalls
 - Stop-the-world / STW pause vs. throughput vs. heap-headroom triad
 - GC pacing controllers, heap trigger ratios, and mutator assist throttling
 - Allocation-rate smoothing and headroom against burst traffic spikes
@@ -33,7 +33,7 @@
 
 ## Deterministic Lifetimes
 
-- Resource Acquisition Is Initialization lexical-scope lifetimes (RAII)
+- Resource Acquisition Is Initialization / RAII lexical-scope lifetimes
 - Ownership, lexical borrowing, and compile-time region inference
 - Linear and affine move semantics preventing aliased mutable ownership
 - Polymorphic custom allocators (scoped scratch handles passed explicitly)

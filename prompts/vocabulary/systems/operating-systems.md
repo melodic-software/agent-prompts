@@ -32,7 +32,7 @@
 
 ## Virtual Filesystems
 
-- Virtual File System layer with `inode` and `dentry` caches (VFS)
+- Virtual File System / VFS layer with `inode` and `dentry` caches
 - POSIX hard links, symlinks, atomic `rename`, and open-unlinked files
 - File descriptor tables, `O_CLOEXEC` inheritance hygiene, and FD limits
 - Advisory vs. mandatory file-locking semantics (advisory BSD `flock` and POSIX `fcntl` record locks vs. kernel-enforced mandatory locks)
@@ -61,4 +61,4 @@
 - Hierarchical resource-control groups enforcing unified CPU, memory, and I/O limits
 - Fine-grained POSIX capability dropping and `no_new_privs` barriers
 - Syscall allowlist filtering via `seccomp-bpf` and verifier-checked eBPF hooks
-- Mandatory Access Control policies confining compromised processes (MAC)
+- Mandatory Access Control / MAC policies confining compromised processes

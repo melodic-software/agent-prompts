@@ -3,7 +3,7 @@
 ## Virtual Camera Optics
 
 - Physical camera (aperture, shutter speed, ISO)
-- Field of view (FOV)
+- Field of view / FOV
 - Exposure / eye adaptation
 
 ## Tone Mapping
@@ -40,9 +40,9 @@
 ## Lookdev Graphics QA
 
 - Look development / reference matching / A/B captures / blind review
-- Neutral turntable (the model turns in calibrated, neutral light beside a color chart, a gray ball, and a chrome ball, so a lighting fault is not blamed on the model; verifies isolated look, not in-context gameplay readability or runtime frame budget)
+- Neutral turntable (rotates in calibrated neutral light with color chart and gray/chrome balls; checks isolated look, not gameplay readability or frame budget)
 - Two versions in one light vs. one version in several lights (shows whether the model got better vs. whether it holds up when the light changes)
-- Clay render (the model in one plain material without albedo or roughness textures so geometry and silhouette are judged alone; hides surface map faults unless normal maps are intentionally retained)
+- Clay render (plain material without albedo or roughness maps to judge geometry and silhouette; hides map faults unless normal maps stay active)
 - Light rig rotation (all lamps turn around the model together, to see how it holds up from every side)
 - Visual regression testing / bisecting regressions
 - GPU frame capture (all graphics commands of one picture are recorded, so that each step can be inspected later)

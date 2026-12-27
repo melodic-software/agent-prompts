@@ -41,4 +41,4 @@
 - Hot-reload asset swapping (reloading modified data, shaders, or scripts without restarting runtime state)
 - Batch variant contact-sheet generator and generated alternatives (rendering parameter grids into discardable candidates tied to their inputs; preserve explicit human overrides when regenerating)
 - Review target specification (identifying the exact revision, view, region or time span, and requested decision before asking for critique)
-- Structured review-queue annotations vs. approval decisions (round-tripping critique pins and notes across teammates and agents while keeping formal approval an explicit human reviewer decision, never implicit from generation or pins)
+- Structured review-queue annotations vs. approval decisions (shared critique pins and notes across humans and agents vs. explicit human sign-off, never implied by generation or pins)

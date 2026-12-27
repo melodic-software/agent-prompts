@@ -83,8 +83,13 @@ in_fence { next }
     } else if (groups > 1) {
       printf "BULLET_PAREN_MULTI\034%s\034%d\034%d\034%s\034\n", FILENAME, FNR, groups, norm
     } else if (groups == 1) {
-      if (close_pos != blen || open_pos <= 1 || substr(body, open_pos - 1, 1) !~ /[[:space:]]/ || substr(body, open_pos + 1, close_pos - open_pos - 1) ~ /^[[:space:]]*$/) {
+      gloss = substr(body, open_pos + 1, close_pos - open_pos - 1)
+      if (close_pos != blen || open_pos <= 1 || substr(body, open_pos - 1, 1) !~ /[[:space:]]/ || gloss ~ /^[[:space:]]*$/) {
         printf "BULLET_PAREN_MID\034%s\034%d\034%s\034\034\n", FILENAME, FNR, norm
+      } else if (max_gloss_chars > 0 && length(gloss) > max_gloss_chars) {
+        printf "BULLET_GLOSS_LEN\034%s\034%d\034%d\034%s\034\n", FILENAME, FNR, length(gloss), norm
+      } else if (gloss !~ /[[:space:]]/ && gloss ~ /^[A-Za-z0-9][A-Za-z0-9\/+-]{0,11}$/ && gloss ~ /[A-Z].*[A-Z0-9\/+-]|[0-9].*[A-Z]|[a-z][A-Z]/) {
+        printf "BULLET_GLOSS_ACRONYM\034%s\034%d\034%s\034%s\034\n", FILENAME, FNR, gloss, norm
       }
     }
   }

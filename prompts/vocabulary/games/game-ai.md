@@ -4,7 +4,7 @@
 
 - Finite state machine / FSM (one active state at a time, such as patrol or flee, with a rule for every switch)
 - Hierarchical state machine / HFSM (a state can hold a whole state machine, so that a group of states shares its switches)
-- Behavior tree (tasks run from the root down and report success, failure, or still running; a selector tries its children in order until one works, a sequence runs them until one fails; also parallel and decorator nodes)
+- Behavior tree (root-down tree returning success, failure, or running: selector stops on success, sequence on failure, plus parallel and decorator nodes)
 - Blackboard memory (named facts that the decision logic reads, kept apart from that logic)
 - Utility AI (scores every possible action from many considerations and picks among the best; response curves, consideration scoring)
 - Dual-utility and bucketed Utility AI selection
@@ -12,7 +12,7 @@
 - Goal-oriented action planning / GOAP (knows what each action needs and changes, and works out its own sequence to a goal)
 - Hierarchical task network / HTN (splits a big task into smaller ones by methods that designers wrote, until single steps remain)
 - Rule-based systems
-- Monte Carlo tree search (MCTS)
+- Monte Carlo tree search / MCTS
 - Minimax / alpha-beta pruning
 - Smart objects / interaction slots (things in the level that offer an activity, and a place that a character reserves for it)
 - NPC daily schedules / routine cycles
@@ -51,7 +51,7 @@
 
 ## Adaptive Learning
 
-- Offline vs. online learning (happens while nobody plays, as a rule before release, vs. goes on while a person plays; a prepared trick that opens after a counted event is neither)
+- Offline vs. online learning (trained before play vs. adapting during live play; scripted triggers after counted events are neither)
 - Reinforcement learning vs. imitation learning (improves by trial and error toward a reward vs. copies recorded play)
 - Self-play (a learner trains against copies of itself, the current one or earlier ones)
 - Policy (the rule, often a trained network, that decides the next action from what the character observes)

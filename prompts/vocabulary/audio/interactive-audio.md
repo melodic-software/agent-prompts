@@ -11,7 +11,7 @@
 - Musical stingers (a very short piece of music that marks a moment)
 - Vertical remixing (layered stems)
 - Parameter-driven stem crossfades
-- Real-time parameter controls (RTPCs)
+- Real-time parameter controls / RTPCs
 - Tempo / beat grid synchronization
 - Musical intensity curves
 

@@ -10,18 +10,18 @@
 
 ## Flash Storage Mechanics
 
-- Flash Translation Layer logical-to-physical out-of-place mapping (FTL)
+- Flash Translation Layer / FTL logical-to-physical out-of-place mapping
 - NAND page-write vs. erase-block asymmetry and dynamic/static wear leveling
 - Device write amplification factor / WAF and over-provisioning headroom
 - Write-cliff degradation and SSD endurance ratings (DWPD / TBW)
 - `TRIM` / `DEALLOCATE` unmap hints and SSD GC tail-latency spikes
-- Zoned Namespaces sequential append zones eliminating device GC (ZNS)
+- Zoned Namespaces / ZNS sequential append zones eliminating device GC
 
 ## Storage Redundancy
 
 - Replication factor vs. erasure coding overhead and tail-latency tradeoffs
 - Reed-Solomon `(k, m)` erasure coding stripes and degraded-read cost
-- Locally Repairable Codes bounding cross-rack repair bandwidth (LRC)
+- Locally Repairable Codes / LRC bounding cross-rack repair bandwidth
 - RAID levels and rebuild-window dual-failure exposure (parity RAID-5/6 vs. mirrored RAID-10)
 - RAID write-hole mitigation (NVRAM journals, CoW stripes, intent bitmaps)
 
@@ -35,7 +35,7 @@
 
 ## Durability Barriers
 
-- Volatile drive write-cache hazards and Power-Loss Protection (PLP)
+- Volatile drive write-cache hazards and Power-Loss Protection / PLP
 - Durability barriers (`fsync`, `fdatasync`, Force Unit Access `FUA`)
 - Crash-safe POSIX temp-file write, `fsync`, atomic `rename`, dir `fsync`
 - Torn-write detection and `4 KiB` physical vs. `512 B` logical alignment

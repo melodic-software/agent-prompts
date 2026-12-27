@@ -2,7 +2,7 @@
 
 ## Branching Discipline
 
-- Trunk-Based Development (TBD)
+- Trunk-Based Development / TBD
 - Short-lived feature branches
 - Small integration batches
 - Isolated worktrees and branch hygiene
@@ -21,7 +21,7 @@
 
 ## Pipeline Architecture
 
-- Continuous Integration (CI)
+- Continuous Integration / CI
 - Tiered verification pipelines (PR vs. main vs. nightly)
 - Seconds-scale pre-commit and pre-push hook budgets
 - Preflight checks (fast local contract and gate verification before push)

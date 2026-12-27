@@ -5,7 +5,7 @@
 - Control room / gallery (where the director watches every camera and the live cut happens; "gallery" is the British name)
 - Program vs. preview (the picture viewers receive now vs. the one lined up to go out next, seen only by the crew)
 - Switcher / vision mixer (the device that chooses which camera or graphic goes out, and also its operator)
-- Downstream key vs. upstream key (a graphic laid over the finished mix, so it stays through every change of camera, vs. one added inside the mix, where a transition can keep it, change it, or take it away)
+- Downstream key vs. upstream key (graphic overlaid after program mix surviving camera cuts vs. keyed inside the mix and affected by transitions)
 - Quad split (one crew screen shows four cameras at once)
 - Isolated recording / ISO (each camera is also recorded separately beside the finished program)
 - Genlock (one shared clock makes cameras and screens start every frame together; timecode only labels the frames)
@@ -16,7 +16,7 @@
 
 - Technical director / TD (operates the switcher on the director's call; in software and games the title means something else)
 - Associate director / AD (keeps the show's time and helps the director)
-- Floor manager / stage manager (the control room's voice on the studio floor, who cues the people on camera; in a theater the stage manager runs rehearsals and cues and keeps the show as the director made it)
+- Floor manager / stage manager (control room's studio-floor liaison cueing on-camera talent; in theater, runs rehearsals, cues, and show continuity)
 - Show caller (speaks every cue during a live event)
 
 ## Live Cueing

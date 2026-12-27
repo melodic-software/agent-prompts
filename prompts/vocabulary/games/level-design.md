@@ -8,7 +8,7 @@
 - Modular architectural grid and snap ratios
 - Paper map / 2D top-down schematic
 - Bubble diagram / spatial topology graph
-- Playable blockout vs. art blockout (greybox, graybox, or whitebox navigable space testing metrics, movement, and choices—local aliases vary—vs. art blockout or block-in shaping visual masses, landmarks, and readability)
+- Playable blockout vs. art blockout (greybox/whitebox navigable space testing metrics, movement, and choices vs. block-in shaping visual mass, landmarks, and readability)
 - Scale gym / movement metrics testbed (a room for makers only with one of every size, to try what the figure can reach, climb, and pass; also called a metrics zoo)
 - Cover height tiers (waist-high, chest-high, full-height)
 - Chokepoints and flank routes
@@ -22,7 +22,7 @@
 
 ## Progression Topology
 
-- Golden path / level critical path (intended main progression through a level, distinct from observed player traversal traces and from the schedule critical path in project planning)
+- Golden path / level critical path (intended main level progression, distinct from observed traversal traces and project-schedule critical path)
 - Side loops and optional risk-reward spurs
 - Hub-and-spoke spatial layout
 - Interconnected shortcut loops

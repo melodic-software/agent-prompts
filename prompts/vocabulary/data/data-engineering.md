@@ -18,7 +18,7 @@
 
 ## Data Ingestion
 
-- Log-based Change Data Capture (CDC)
+- Log-based Change Data Capture / CDC
 - Trigger-based vs. query-based polling CDC
 - Initial snapshot plus incremental log tailing
 - Full refresh vs. incremental append vs. upsert / merge
@@ -29,7 +29,7 @@
 
 ## Analytical Modeling
 
-- Dimensional modeling (Kimball)
+- Kimball dimensional modeling
 - Star schema vs. snowflake schema
 - Fact tables (transactional, periodic snapshot, accumulating snapshot)
 - Dimension tables and conformed dimensions
@@ -40,7 +40,7 @@
 
 - Medallion / staged curation layers (raw/bronze, silver, gold)
 - Open lakehouse table formats (ACID snapshots, time travel)
-- Write-Audit-Publish staging branches (WAP)
+- Write-Audit-Publish / WAP staging branches
 - Copy-on-write vs. merge-on-read deletion vectors (CoW vs. MoR)
 - Partition evolution, small-file compaction, and Z-ordering / clustering
 

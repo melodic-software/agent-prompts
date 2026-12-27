@@ -2,7 +2,7 @@
 
 ## Hardware Detection
 
-- Hardware tier auto-detection by probe vs. by start-up benchmark (reads GPU class, VRAM capacity, CPU cores, and display HDR support vs. runs a short test of processor and graphics card; either one proposes the first quality levels)
+- Hardware tier auto-detection by probe vs. by start-up benchmark (reads GPU, VRAM, CPU, and HDR specs vs. runs a short CPU/GPU test; either proposes initial quality tiers)
 - Live VRAM budget meter projecting memory delta per graphics toggle before apply
 - Real-time CPU, GPU, system-RAM, and VRAM utilization telemetry breakdown
 - Built-in deterministic hardware stress benchmark reporting min, average, p99, and 1%-low FPS
@@ -29,7 +29,7 @@
 - Exclusive fullscreen vs. borderless windowed vs. windowed presentation modes
 - Target display adapter, monitor output, native resolution, and aspect-ratio selection
 - Refresh-rate selection paired with independent foreground and background FPS limiters
-- Adaptive sync / variable refresh rate / VRR vs. fixed VSync (display follows frame rate to eliminate screen tearing vs. fixed-cadence frames that can stutter, with VSync as fallback outside the VRR range)
+- Adaptive sync / variable refresh rate / VRR vs. fixed VSync (display tracks frame rate to prevent tearing vs. fixed cadence that can stutter, with VSync fallback outside VRR range)
 - HDR calibration controls (peak luminance nits, paper-white UI brightness, black-floor level)
 - Reference gamma and brightness alignment bars for SDR display calibration
 - Low-latency input-to-display render-queue pacing (single-frame queue cap and just-in-time sync)

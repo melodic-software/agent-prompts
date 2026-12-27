@@ -2,7 +2,7 @@
 
 ## Declarative Provisioning
 
-- Infrastructure as Code (IaC)
+- Infrastructure as Code / IaC
 - IaC state locking, remote backends, and state partitioning
 - Declarative vs. imperative provisioning
 - Declarative reconciliation loops (desired vs. observed state)

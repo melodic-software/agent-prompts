@@ -14,7 +14,7 @@
 ## Main-Thread Responsiveness
 
 - Long Tasks and Total Blocking Time lab proxy (>50 ms blocking, TBT)
-- Long Animation Frames script and forced-reflow attribution (LoAF)
+- Long Animation Frames / LoAF script and forced-reflow attribution
 - Main-thread yielding (`scheduler.yield()`, `scheduler.postTask()`)
 - Task chunking and input-event handler deferral for immediate visual paint
 - Hydration TBT/INP cost and progressive interactivity scheduling
@@ -48,7 +48,7 @@
 - Image derivative (a version of a picture with another size, cut, or format, made from the original and still tied to it; often made when it is first asked for)
 - Explicit media `width`/`height` aspect-ratio reservation preventing shifts
 - Eager LCP hero vs. lazy below-fold media loading (`loading="eager"`, `fetchpriority="high"`, default `decoding` vs. `loading="lazy"`, `decoding="async"`)
-- Video-format replacement for heavy animated raster assets and LCP `<video poster>` preloading (MP4/WebM)
+- MP4/WebM video replacement for heavy animated raster assets and LCP `<video poster>` preloading
 - Off-screen containment layout-shift budgeting (`contain-intrinsic-size` preventing scrollbar-jump CLS)
 - Adaptive loading hints (`Save-Data` header, `navigator.deviceMemory`, `hardwareConcurrency` tiering)
 
@@ -61,5 +61,5 @@
 - Lab synthetic audits vs. field RUM and aggregated real-user telemetry
 - Lifecycle-safe RUM beaconing (flushing telemetry cleanly on page hide and background transitions)
 - Device-tier, network-class, and geography cohort field stratification
-- `Timing-Allow-Origin` unlocking cross-origin Resource Timing breakdown (TAO)
+- `Timing-Allow-Origin` / TAO unlocking cross-origin Resource Timing breakdown
 - `Server-Timing` headers exposing backend and CDN cache breakdown to RUM

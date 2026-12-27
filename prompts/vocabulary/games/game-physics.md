@@ -3,17 +3,17 @@
 ## Collision Detection Pipeline
 
 - Broad-phase vs. narrow-phase collision (a quick, rough search for bodies that might touch vs. the exact test of those bodies)
-- Sweep-and-prune (SAP)
+- Sweep-and-prune / SAP
 - Dynamic AABB tree / BVH
 - Spatial hash broad-phase
 - Bounding volumes (AABB, OBB, sphere, capsule)
 - Convex hull / k-DOP bounds
-- Approximate convex decomposition (ACD)
-- Separating Axis Theorem (SAT)
-- Gilbert-Johnson-Keerthi (GJK)
-- Expanding Polytope Algorithm (EPA)
+- Approximate convex decomposition / ACD
+- Separating Axis Theorem / SAT
+- Gilbert-Johnson-Keerthi / GJK
+- Expanding Polytope Algorithm / EPA
 - Minkowski difference
-- Continuous collision detection (CCD)
+- Continuous collision detection / CCD
 - Conservative advancement (rotational CCD)
 - Swept time-of-impact / TOI anti-tunneling
 - Speculative contacts
@@ -27,7 +27,7 @@
 - Contact manifolds
 - Contact caching / persistence
 - Sequential impulse / Projected Gauss-Seidel / PGS solver
-- Extended Position-Based Dynamics (XPBD)
+- Extended Position-Based Dynamics / XPBD
 - Featherstone reduced-coordinate articulated-body solvers (Articulated Body Algorithm)
 - Warm starting
 - Baumgarte stabilization

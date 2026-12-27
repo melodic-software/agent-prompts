@@ -3,14 +3,14 @@
 ## 3D Spatialization
 
 - Binaural rendering
-- Head-related transfer function (HRTF)
-- Interaural time difference (ITD)
-- Interaural level difference (ILD)
+- Head-related transfer function / HRTF
+- Interaural time difference / ITD
+- Interaural level difference / ILD
 - Pinna spectral elevation cues
 - Near-field compensation
 - Head tracking
 - Equal-power stereo panning
-- Vector base amplitude panning (VBAP)
+- Vector base amplitude panning / VBAP
 - Ambisonics / higher-order Ambisonics / HOA
 - Head-locked vs. world-locked Ambisonic rotation fields
 - Object-based audio vs. channel-bed audio
@@ -41,7 +41,7 @@
 - Image-source method
 - Ray-traced acoustics
 - Reverb zones / spatial blending
-- Reverb decay time (RT60)
+- Reverb decay time / RT60
 - Pre-delay / wet-dry balance
 - Convolution reverb (impulse responses / IRs)
 - Binaural room impulse responses / BRIR combining HRTF and room acoustics

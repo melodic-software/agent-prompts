@@ -54,7 +54,7 @@
 - Error bars and confidence intervals (mitigating within-the-bar bias and binary-cliff misinterpretation)
 - Quantile dotplots and gradient plots (frequency-framed uncertainty avoiding within-the-bar bias)
 - Uncertainty bands and fan charts
-- Hypothetical outcome plots (HOPs)
+- Hypothetical outcome plots / HOPs
 
 ## Data Palettes
 

@@ -23,7 +23,7 @@
 
 - Conversational query reformulation and coreference resolution
 - Multi-query decomposition
-- Hypothetical Document Embeddings (HyDE)
+- Hypothetical Document Embeddings / HyDE
 - Adaptive retrieve-vs.-answer gating
 - GraphRAG (knowledge-graph entity and community retrieval)
 - Multimodal visual-layout document retrieval

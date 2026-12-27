@@ -15,7 +15,7 @@
 
 ## Pricing Architecture
 
-- Van Westendorp Price Sensitivity Meter (PSM)
+- Van Westendorp Price Sensitivity Meter / PSM
 - Gabor–Granger price-demand elasticity survey
 - Willingness-to-pay / WTP conjoint and MaxDiff analysis
 - Value-metric selection (usage, seat, or outcome alignment)
@@ -26,7 +26,7 @@
 
 ## Plan Expansion
 
-- Product-Qualified Leads (PQLs)
+- Product-Qualified Leads / PQLs
 - Contextual upsell at the moment of need
 - Soft paywall vs. hard paywall
 - Metered usage gates

@@ -38,7 +38,7 @@
 - Line-segment closest-point and capsule-capsule distance queries
 - Point-in-polygon and convex-hull half-space tests
 - Barycentric triangle coordinates and surface-attribute interpolation
-- 2D and 3D analytic signed distance fields (SDFs)
+- 2D and 3D analytic signed distance fields / SDFs
 - SDF boolean CSG operations (union, intersection, subtraction)
 - Smooth-minimum `smin` polynomial and exponential SDF blending
 - Surface gradient / finite-difference SDF normals

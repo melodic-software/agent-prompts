@@ -2,7 +2,7 @@
 
 ## Monte Carlo Path Tracing
 
-- Physically based rendering (PBR)
+- Physically based rendering / PBR
 - Linear color space / HDR rendering
 - Radiometry (radiant flux, irradiance, radiance, luminous intensity)
 - The rendering equation
@@ -10,9 +10,9 @@
 - Monte Carlo integration
 - Importance sampling / Multiple Importance Sampling / MIS
 - Low-discrepancy sequences (Sobol, Halton, stratified, Owen scrambling)
-- Next-event estimation (NEE)
+- Next-event estimation / NEE
 - Russian roulette
-- Resampled importance sampling (RIS)
+- Resampled importance sampling / RIS
 - ReSTIR DI / GI and stochastic many-light sampling
 - Path guiding (learned directional sampling distributions)
 - Spectral path tracing (wavelength-sampled dispersion and fluorescence)
@@ -38,11 +38,11 @@
 - Hybrid real-time GI
 - Refractive and reflective caustics (focused light patterns cast through curved transmissive or specular surfaces)
 - Radiance cache / irradiance cache
-- Dynamic diffuse GI probes (DDGI)
+- Dynamic diffuse global illumination / DDGI probes
 - Light leaking and visibility-weighted probe culling (radiance bleeding through thin geometry from coarse lightmaps, unoccluded probes, or shadow bias)
 - Dynamic surfel, voxel, and signed-distance-field GI (real-time multi-bounce indirect irradiance using surface caches without offline baking)
 - Voxel Cone Tracing / VCT for multi-bounce diffuse and glossy GI
-- Screen-space GI (SSGI)
+- Screen-space GI / SSGI
 - Light probes / spherical harmonics / SH / baked lightmaps
 - Lighting scenario (light baked in advance for one state, such as an hour of the day or lamps on, and switched while the game runs)
 - Pre-baked multi-direction ambient irradiance light-fields mixed dynamically for flickering canopy light inside interiors and cockpits
@@ -50,7 +50,7 @@
 
 ## Captured Light
 
-- Light probe image / HDRI of a place (one all-round picture that holds the true brightness of a real place; not the light probes of a game engine, which store light at points in a scene)
+- Light probe image / HDRI of a place (one omnidirectional image holding real-world brightness; distinct from engine light probes storing light at scene points)
 - Chrome ball / mirror ball (a shiny ball photographed on set; its reflection shows the lamps, windows, and dark areas around it)
 - Gray ball (a matte ball photographed in the same place; it shows how the light falls on a plain surface)
 - Unclipped HDRI (the sun and lamps keep their real strength instead of being cut off at white)
@@ -59,7 +59,7 @@
 ## Shadows
 
 - Shadow maps
-- Cascaded shadow maps (CSM)
+- Cascaded shadow maps / CSM
 - Shadow cascade texel snapping and cascade blending (light-space quantization preventing shimmering edges and seam pops during camera translation)
 - Virtual shadow maps
 - Ray-traced shadows
@@ -78,7 +78,7 @@
 
 ## Reflections
 
-- Screen-space reflections (SSR)
+- Screen-space reflections / SSR
 - Ray-traced reflections / planar reflections
 - Reflection probes and parallax-corrected cubemaps (box-projected local environment reflections)
 - Glossy reflections / hybrid reflections

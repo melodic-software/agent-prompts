@@ -2,7 +2,7 @@
 
 ## Finding What Others Own
 
-- Clearance / rights clearance (finding everything in the work that somebody else owns, and getting permission or changing the work; buying an object gives no right to show it)
+- Clearance / rights clearance (identifying third-party IP and securing permission or altering the work; owning an item confers no display rights)
 - Clearance report (a list of the rights found in a script or cut, with risk and next step; not a permission)
 - Negative check / neg check (going through a script for legal risks, such as a character who could be mistaken for a real person; nothing to do with film negative)
 - Underlying rights (the rights to a novel or play that must be acquired before a film can be based on it)

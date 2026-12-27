@@ -38,31 +38,31 @@
 - Bi-encoder vs. cross-encoder
 - Late interaction (multi-vector)
 - Similarity metrics (cosine, dot product, Euclidean / L2)
-- Exact k-NN vs. Approximate Nearest Neighbor (ANN)
-- Hierarchical Navigable Small World (HNSW)
+- Exact k-NN vs. Approximate Nearest Neighbor / ANN
+- Hierarchical Navigable Small World / HNSW
 - Disk-resident graph ANN (DiskANN / Vamana)
-- Inverted File Index (IVF)
+- Inverted File Index / IVF
 - Product, Scalar, and binary vector quantization (PQ, SQ)
 - Hybrid lexical and dense retrieval
-- Reciprocal Rank Fusion (RRF)
+- Reciprocal Rank Fusion / RRF
 - Linear score normalization
 - Multi-stage retrieval and learning-to-rank reranking (LTR, LambdaMART)
-- Maximal Marginal Relevance result diversification (MMR)
+- Maximal Marginal Relevance / MMR result diversification
 - Filtered ANN recall degradation
 
 ## Relevance Evaluation
 
 - Binary and graded relevance judgments
 - Precision@k and Recall@k
-- Mean Reciprocal Rank (MRR)
-- Mean Average Precision (MAP)
-- Normalized Discounted Cumulative Gain (NDCG)
+- Mean Reciprocal Rank / MRR
+- Mean Average Precision / MAP
+- Normalized Discounted Cumulative Gain / NDCG
 - Zero-result rate
 - Query latency vs. recall tradeoff
 - Offline evaluation vs. Team Draft online interleaving
-- Click position-bias debiasing via Inverse Propensity Scoring (IPS)
+- Click position-bias debiasing via Inverse Propensity Scoring / IPS
 
 ## Search Operations
 
 - Index-alias blue-green reindexing
-- Near-real-time refresh intervals (NRT)
+- Near-real-time / NRT refresh intervals

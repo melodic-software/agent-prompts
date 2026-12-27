@@ -12,21 +12,21 @@
 - Point-of-view shot (the camera stands about where a character's eyes are; usually cut beside a shot of that character looking)
 - Two-shot, dirty single, clean single, and insert coverage hierarchy
 - Sightline framing clearance preventing edge-clipping distractions
-- Subjective shot vs. objective camera (shows how a character sees or feels, such as blur for a dizzy man, vs. watches from outside and takes nobody's side; some writers use "subjective" only for the point-of-view shot)
+- Subjective shot vs. objective camera (renders character perception or feeling vs. neutral outside observation; some restrict "subjective" to POV shots)
 - Height of framing vs. camera angle (how far the camera is above the ground vs. how it tilts; a low camera position can stay level and does not look up)
 
 ## Lens Optics
 
 - Focal-length perspective control (wide expansion vs. telephoto compression; the distance to the subject causes the change, and the lens only sets how much is in the picture)
 - Anamorphic vs. spherical optics (oval bokeh, horizontal flare, squeeze)
-- Normal lens (about 50 mm for a picture 36 mm wide; looks undistorted; one study traces this to the distance from which people like to view pictures, not to the way the eye sees)
+- Normal lens (roughly 50 mm on 36 mm width, appearing undistorted; tied to preferred viewing distance rather than eye optics)
 - Prime vs. zoom lens (one fixed focal length vs. a range that can change during the shot)
 - Depth of field, circle of confusion / CoC, and hyperfocal distance
 - Deep vs. shallow focus (near and far are sharp together vs. only one plane is)
 - Rack focus, focus pulling, and witness-mark distance staging
 - Optical filtration (diffusion, polarizers, graduated filters, IR-cut)
 - Lens breathing, edge falloff, lateral dispersion, and split diopters
-- No-parallax point / nodal point on set (the pivot around which a turning camera does not shift near things against far ones; in optics it is the entrance pupil, not the lens designer's nodal point)
+- No-parallax point / nodal point on set (rotation pivot eliminating foreground-background shift; optically the entrance pupil, not a true nodal point)
 
 ## Camera Capture
 
@@ -49,7 +49,7 @@
 
 ## Cinematic Lighting
 
-- Key-to-fill lighting ratios (low-key chiaroscuro vs. high-key modeling; some count key plus fill against fill, others key against fill, so name the method or give the difference in stops)
+- Key-to-fill lighting ratios (low-key chiaroscuro vs. high-key modeling; specify key+fill:fill vs. key:fill convention or state stops)
 - Directional key placement (split, broad vs. short-side key)
 - Butterfly light / Paramount light (the key is in front and high, so a small shadow falls straight under the nose)
 - Loop light (the key is a little to the side and above, so the nose throws a short loop of shadow onto the cheek)

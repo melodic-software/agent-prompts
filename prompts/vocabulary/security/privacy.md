@@ -3,7 +3,7 @@
 ## Privacy Principles
 
 - LINDDUN privacy threat modeling
-- Data Protection Impact Assessments (DPIA)
+- Data Protection Impact Assessments / DPIA
 - Privacy by Design and Privacy by Default
 - Data minimization
 - Purpose limitation
@@ -19,9 +19,9 @@
 - Data inventory and flow mapping
 - Consent capture, granularity, and withdrawal
 - Lawful basis tracking
-- Purpose-Based Access Control (PBAC)
+- Purpose-Based Access Control / PBAC
 - Explicit retention schedules and automated TTL deletion
-- Right to erasure / Data Subject Access Requests (DSAR)
+- Right to erasure and Data Subject Access Requests / DSAR
 - Cryptographic erasure (crypto-shredding)
 - Data portability
 - Data residency and cross-border transfer boundaries
@@ -42,10 +42,10 @@
 ## Privacy-Enhancing Technologies
 
 - Differential privacy (privacy budget `ε`, local vs. central, noise)
-- Client-side / end-to-end encryption (E2EE)
+- Client-side and end-to-end encryption / E2EE
 - Blind indexing and searchable encryption tradeoffs
 - Confidential computing and hardware enclaves
-- Secure multi-party computation (SMPC)
+- Secure multi-party computation / SMPC
 - Homomorphic encryption
 - Federated analytics and federated learning
 - Machine unlearning and model-data deletion verification

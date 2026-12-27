@@ -8,15 +8,15 @@
 - Magic circle (bounded play contract and suspended norms)
 - Elemental tetrad (mechanics, story, aesthetics, technology)
 - Mechanics-dynamics-aesthetics / MDA (mechanics are rules, dynamics are runtime play patterns, and aesthetics are felt player experiences beyond visual style)
-- MDA aesthetics starter vocabulary (open list of felt experiences—including sensation, fantasy, narrative, challenge, fellowship, discovery, expression, and submission—not a closed taxonomy)
-- MDA designer vs. player perspective (designers work from mechanics through dynamics toward aesthetics while players encounter aesthetics first; design backward from desired experience and test predictions in play)
+- MDA aesthetics starter vocabulary (open list of felt experiences: sensation, fantasy, narrative, challenge, fellowship, discovery, expression, submission; not closed)
+- MDA designer vs. player perspective (designers build mechanics -> dynamics -> aesthetics while players feel aesthetics first; design backward from experience and test in play)
 - Gesamtkunstwerk (total work of art fusing mechanics, visuals, audio, narrative, and UI into one indivisible whole)
 - Organic unity (every system, motif, and feedback cue earning its place by serving the whole)
 - Visual-mechanical coherence (perceptual form truthfully communicating systemic rules and affordances)
 - Procedural rhetoric (making thematic arguments through interactive rules and consequences rather than exposition)
 - Core verbs and verb-set economy
 - Depth vs. complexity (elegance ratio)
-- Skill atom and cognitive chunking (four-part learning loop of action, simulation update, feedback, and mental-model update; chunking combines mastered atoms into compound skills)
+- Skill atom and cognitive chunking (action, simulation update, feedback, and mental-model loop; chunking merges mastered atoms into compound skills)
 - Mastery curve
 - Player agency
 - Player expression
@@ -37,7 +37,7 @@
 - Onboarding / FTUE (first-time user experience)
 - Teach by doing / invisible tutorial (the level itself teaches, and most players do not take it for a lesson)
 - Scaffolding and progressive mechanic disclosure
-- Campaign (in tabletop play, a series of adventures with the same group over many sessions; video games use the word in other ways, so say which is meant)
+- Campaign (tabletop multi-session arc for one group; video-game usage varies widely, so state which sense is meant)
 
 ## Strategic Dynamics
 

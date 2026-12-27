@@ -62,13 +62,13 @@
 - Claim-check pattern
 - Envelope wrapper
 - Message translator and normalizer
-- Event notification vs. Event-Carried State Transfer (ECST)
+- Event notification vs. Event-Carried State Transfer / ECST
 - Domain events vs. integration events
 - Schema registry and contract evolution
 
 ## Dead-Letter Recovery
 
-- Dead-letter queue / dead-letter channel (DLQ)
+- Dead-letter queue / DLQ and dead-letter channel
 - Poison-pill isolation
 - Parking-lot queue
 - Non-blocking retry topics
@@ -78,4 +78,4 @@
 - Backpressure
 - Consumer lag monitoring
 - Prefetch and in-flight limits
-- Message expiration (TTL)
+- Message expiration / TTL

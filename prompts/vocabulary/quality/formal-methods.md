@@ -19,7 +19,7 @@
 - Weak fairness vs. strong fairness
 - State-space explosion and symmetry reduction
 - Bounded model checking and small-scope hypothesis
-- Counterexample-guided abstraction refinement (CEGAR)
+- Counterexample-guided abstraction refinement / CEGAR
 - Minimal counterexample traces
 - Refinement mapping and stuttering invariance
 - Abstract state machines and protocol specifications
@@ -33,15 +33,15 @@
 
 ## Temporal Logics
 
-- Linear Temporal Logic (LTL)
-- Computation Tree Logic (CTL)
+- Linear Temporal Logic / LTL
+- Computation Tree Logic / CTL
 - Modal mu-calculus
 - Parity games
 
 ## Constraint Solvers
 
-- Boolean satisfiability solving (SAT)
-- Satisfiability Modulo Theories solving (SMT)
+- Boolean satisfiability / SAT solving
+- Satisfiability Modulo Theories / SMT solving
 - Symbolic execution and path-constraint generation
 
 ## Deductive Program Logics
