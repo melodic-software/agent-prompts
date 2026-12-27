@@ -56,12 +56,13 @@ Usage: check-prompts.sh [prompts-dir] [--prompts-dir <path>] [--adapters-dir <pa
 Checks operating prompts (${DEFAULT_PROMPTS_DIR}/) and optional sibling ${ADAPTERS_DIRNAME}/, ${STARTERS_DIRNAME}/, ${TASKS_DIRNAME}/, ${GUIDES_DIRNAME}/:
   1. Markdown, backticked .md, and raw <raw-base-url>/... pointers resolve (unresolved = 0; defaults via --raw-base-url, CHECK_PROMPTS_RAW_BASE_URL, git origin, GITHUB_REPOSITORY, or ${DEFAULT_RAW_REPO_BASE_URL}).
   2. Core spokes link in 1 hop from ${ROOT_FILENAME} (orphans = 0, chains = 0); ${VOCAB_DIRNAME}/ permits at most 1 concise ${ROOT_FILENAME} pointer to ${VOCAB_DIRNAME}/${CATALOG_FILENAME} (never deeper ${VOCAB_DIRNAME}/ targets), with controlled 3-hop ${VOCAB_DIRNAME}/${CATALOG_FILENAME} -> ${VOCAB_DIRNAME}/<domain>/${CATALOG_FILENAME} -> atomic ${VOCAB_DIRNAME}/<domain>/<slug>.md + Presets.
-  3. Adapters use registered slugs, chains = 0, catalog entry in ${ADAPTERS_DIRNAME}/${CATALOG_FILENAME}, and ${ADAPTER_LOAD_TOKEN} in ${ROOT_FILENAME}.
+  3. Adapters use registered slugs and link the official HTTPS documentation in ${ADAPTERS_DIRNAME}/${CATALOG_FILENAME}. No chains. Keep ${ADAPTER_LOAD_TOKEN} in ${ROOT_FILENAME}.
   4. Starters are cataloged in ${STARTERS_DIRNAME}/${CATALOG_FILENAME}, sync ${SELF_CONTAINED_FILENAME}, and keep ${STANDALONE_UNIVERSAL_FILENAME} leak-free with exact ${ROOT_FILENAME} Core Invariants + Boundaries parity.
   5. Task slices follow allowed files, catalog/Category/Slot sets, README<->${TASK_PROMPT_FILENAME} param parity, the merge gate on end-to-end defaults, and ${TASK_HARNESSES_DIRNAME}/ isolation; ${GUIDES_DIRNAME}/ catalog stays linked and exempt from agent prose checks.
   6. ${ROOT_FILENAME} <= ${ROOT_MAX_LINES} lines (notice > ${ROOT_TARGET_LINES}); files <= ${SPOKE_MAX_LINES} lines (notice > ${ADAPTER_TARGET_LINES}); TOC required > ${TOC_REQUIRED_LINES} lines (or > ${TOC_REQUIRED_BYTES} bytes with >=${TOC_MIN_H2} H2 headings on refs/workflows); ${ROOT_FILENAME} <= ${ROOT_MAX_BYTES} bytes, ${STANDALONE_UNIVERSAL_FILENAME} <= ${STANDALONE_MAX_BYTES} bytes, and each reference or workflow <= ${SPOKE_MAX_BYTES} bytes.
   7. Zero all-caps shouting markers (IMPORTANT, MUST, NEVER, CRITICAL, ALWAYS, REQUIRED, MANDATORY, STRICTLY, ESSENTIAL) outside ${TASK_VERBATIM_FILENAME}.
   8. Core zero vendor/model/host-path leaks; overlays single-vendor; all files pass host-path and --deny-file screens.
+  9. Keep task paths out of reusable prompts and starters, remove filler, and keep rules of ${DUPLICATE_RULE_MIN_WORDS}+ words in a single core file.
 
 Exit: ${EXIT_OK} on pass, ${EXIT_FAIL} on validation failure, ${EXIT_USAGE} on usage error.
 USAGE
@@ -667,6 +668,7 @@ validate_adapters() {
           check_registered_slug "adapter harness" "$slug" "$f"
           adapters=$((adapters + 1))
           if [[ -f "$adapters_readme" && -z "${adapter_catalog_targets[$REPLY]:-}" ]]; then fail "adapter not cataloged in $adapters_readme: $f"; fi
+          check_adapter_docs "$f" "$adapters_readme"
           reject_cross_file_links "$f" "cross-file Markdown link in adapter"
           ;;
       esac

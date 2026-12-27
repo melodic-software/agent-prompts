@@ -19,6 +19,50 @@ declare -rA GOOGLE_ALLOWED_SLUGS=([antigravity]=1 [gemini]=1)
 readonly CURSOR_CASE_RE='\bCursor\b' GOOGLE_ICASE_RE='\bgoogle\b'
 readonly CURSOR_ICASE_RE='(\.cursor(/|rules)|\bcursorrules\b|\.mdc\b|\bcursor[[:space:]-]+(ide|editor|rules|skills|agent|composer)\b)'
 
+readonly RULE_SPOKE_RE='^(references|workflows)/[^/]+[.]md$'
+readonly DUPLICATE_RULE_MIN_WORDS=12
+readonly TASK_STARTER_FILENAME='remote-fetch-task.md'
+readonly TASK_EXAMPLE="\`<optional: parameter overrides or session-voice modifier such as tasks/apply-simplified-technical-english/verbatim.md>\`"
+readonly FILLER_RE='(^|[^[:alnum:]_])(reasonably|where[[:space:]]+appropriate|as[[:space:]]+needed|serves[[:space:]]+as|boasts)([^[:alnum:]_]|$)'
+
+check_prompt_text() {
+  local scanner="$1" root="$2" prompts="$3" starters="$4" tasks="$5" video_flow="$6" findings finding
+  shift 6
+  if ! findings="$(LC_ALL=C awk \
+    -v root="$root" -v prefix="$prompts/" -v rule_spoke="$RULE_SPOKE_RE" \
+    -v task_file="$starters/$TASK_STARTER_FILENAME" -v example="$TASK_EXAMPLE" -v task_dir="$tasks" \
+    -v filler="$FILLER_RE" -v video_flow="$video_flow" \
+    -v minimum="$DUPLICATE_RULE_MIN_WORDS" -f "$scanner" "$@")"; then
+    fail "prompt prose scan failed (Fix: check $scanner and its inputs)"
+    return
+  fi
+  while IFS= read -r finding; do
+    [[ -z "$finding" ]] || fail "$finding"
+  done <<<"$findings"
+}
+
+check_adapter_docs() {
+  local adapter="$1" catalog="$2"
+  if ! LC_ALL=C awk -v target="(${adapter##*/})" '
+    {
+      catalog = (FILENAME == ARGV[1])
+      if (catalog && !index($0, target)) next
+      rest = $0
+      while (match(rest, /\]\(https:\/\/[[:alnum:]][[:alnum:].-]*[.][[:alpha:]]+([/?#][^[:space:])<>]*)?\)/)) {
+        link = substr(rest, RSTART + 2, RLENGTH - 3)
+        rest = substr(rest, RSTART + RLENGTH)
+        sub(/[?#].*$/, "", link)
+        sub(/\/$/, "", link)
+        if (catalog) upstream = link
+        else if (upstream != "" && (link == upstream || index(link, upstream "/") == 1)) found = 1
+      }
+    }
+    END { exit !found }
+  ' "$catalog" "$adapter"; then
+    fail "CHK-08 missing upstream documentation in $adapter (Fix: link to the official HTTPS documentation listed in $catalog)"
+  fi
+}
+
 build_word_vendor_re() {
   local exclude="${1:-}" key
   local -a parts=()
@@ -83,6 +127,8 @@ validate_isolation() {
   local -a non_verbatim_md=() adapter_templates=() model_check_files=()
   for f in "${ALL_MD[@]}"; do [[ "${TASK_FILE_ROLE[$f]:-}" == verbatim ]] || non_verbatim_md+=("$f"); done
   batch_grep_fail "c" "$SHOUTING_RE" "all-caps shouting marker in" "rewrite in lowercase plain imperative with explicit condition/reason" "${non_verbatim_md[@]}"
+  check_prompt_text "$SCRIPT_DIR/lib/scan-prompt-prose.awk" "$ROOT_FILE" "$PROMPTS_DIR" "$STARTERS_DIR" "$TASKS_DIRNAME" \
+    "$PROMPTS_DIR/$VOCAB_DIRNAME/flows/video-production.md" "${PROMPTS_MD[@]}" starter=1 "${STARTER_MD[@]}"
   local -a core_files=("${PROMPTS_MD[@]}" "${TASK_PROMPT_MD[@]}")
   check_vendor_leaks_files "" "vendor or tool reference in core file" "${core_files[@]}"
   batch_grep_fail "ic" "$STANDALONE_ORG_RE" "org or repository literal in" "parameterize or replace with generic capability wording" "${core_files[@]}" "${ADAPTER_MD[@]}"
