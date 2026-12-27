@@ -1,6 +1,6 @@
 # Data Systems
 
-Transactional storage engines, analytical data pipelines, and lexical/vector information retrieval.
+Transactional storage engines, data pipelines, stateful stream processing, analytical modeling, and lexical/vector information retrieval.
 
 ## Vocabulary Index
 
@@ -9,7 +9,14 @@ Transactional storage engines, analytical data pipelines, and lexical/vector inf
 | Title | File | Scope | Related | When to Load |
 | :--- | :--- | :--- | :--- | :--- |
 | Databases | [databases.md](databases.md) | Backend, Distributed | `caching`, `data-engineering`, `distributed-systems`, `domain-modeling` | Storage engines, indexing, transactions, isolation levels, query plans, and online schema evolution |
-| Data Engineering | [data-engineering.md](data-engineering.md) | Backend, Distributed | `databases`, `messaging`, `distributed-systems`, `privacy` | Batch/stream pipelines, CDC, lakehouse formats, data contracts, lineage, and quality checks |
+| Data Engineering | [data-engineering.md](data-engineering.md) | Backend, Distributed | `databases`, `stream-processing`, `analytics-modeling`, `messaging`, `distributed-systems`, `privacy` | Data ingestion, CDC, backfills, lakehouse storage formats, data contracts, lineage, and data governance |
+
+### Processing
+
+| Title | File | Scope | Related | When to Load |
+| :--- | :--- | :--- | :--- | :--- |
+| Stream Processing | [stream-processing.md](stream-processing.md) | Backend, Distributed, Realtime | `data-engineering`, `messaging`, `distributed-systems`, `databases` | Stateful dataflow architectures, event-time watermarks, windowing, checkpointing, backpressure, and transactional sinks |
+| Analytics Modeling | [analytics-modeling.md](analytics-modeling.md) | Backend, Distributed | `data-engineering`, `databases`, `data-visualization`, `experimentation` | Dimensional star/snowflake schemas, Data Vault, fact grain, slowly changing dimensions, transformation DAGs, and semantic layers |
 
 ### Search
 

@@ -48,7 +48,7 @@
 
 ## Surface Weathering
 
-- Weathering, patina, and specular break-up masks (micro-roughness variation, convex edge wear, and cavity grime disrupting uniform surfaces)
+- Weathering, patina, and specular break-up (micro-roughness variation, oxidation, and surface aging disrupting uniform PBR response)
 - Wetness / puddles (porosity darkening, roughness reduction)
 - Snow / dust accumulation
 

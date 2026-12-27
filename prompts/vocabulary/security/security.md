@@ -41,6 +41,7 @@
 - Clickjacking and framing protection
 - Browser security headers (`HSTS`, `COOP`, `COEP`, `CORP`)
 - CORS misconfiguration
+- Dynamic and Interactive Application Security Testing / DAST / IAST
 
 ## Runtime Vulnerabilities
 
@@ -63,15 +64,3 @@
 - Default-deny network policies and egress filtering
 - Mandatory tenant-context propagation
 - Row-level security / RLS
-
-## Software Supply Chain
-
-- Dependency pinning and lockfile integrity checksums
-- Transitive dependency auditing
-- Typosquatting and dependency confusion prevention
-- Software Bill of Materials / SBOM
-- SLSA signed build provenance and supply-chain integrity levels
-- Hermetic reproducible builds
-- Artifact signing and verification
-- Dynamic Application Security Testing / DAST and runtime security probing
-- Security scanning pipelines (SAST, IAST, SCA, secret scanning)

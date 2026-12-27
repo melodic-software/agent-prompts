@@ -12,7 +12,7 @@
 - Zero-area faces, loose vertices, and inverted winding cleanup
 - Smoothing groups, hard-edge splits, and face-area weighted normals
 - Primary, secondary, and tertiary forms (the order of sculpting: large masses, then folds and features, then fine wrinkles and pores)
-- High-poly sculpt-to-retopology vs. automated mesh decimation
+- High-poly sculpt-to-retopology vs. auto-remeshing for base game meshes
 - Support loops and chamfered bevels for clean specular highlights
 - Consistent real-world metric scale and unit normalization
 - Canonical pivot placement (ground-center, hinge-axis, snap-grid corners)

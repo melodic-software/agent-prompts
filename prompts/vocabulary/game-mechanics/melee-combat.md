@@ -32,7 +32,7 @@
 - Chip damage bleed through standard guards
 - Healing-item animation commitment windows
 - Stamina-regen suppression while holding guard
-- Knockdown wake-up rolls and recovery timing
+- Knockdown recovery timing and delayed-getup invulnerability
 - Crowd spacing and ring-out awareness
 - Aggression-to-defense tempo oscillation
 

@@ -1,21 +1,5 @@
 # Data Engineering
 
-## Dataflow Processing
-
-- Batch vs. stream vs. micro-batch processing
-- Lambda vs. Kappa architecture
-- Stateful stream processing
-- Operator state and checkpointing (Chandy-Lamport barriers)
-- Event time vs. ingestion time vs. processing time
-- Tumbling windows
-- Hopping windows (fixed-slide)
-- Sliding windows
-- Session windows
-- Watermarks
-- Late-arriving data (allowed lateness, side outputs, retractions)
-- Stream-table duality
-- Stream-stream vs. stream-table joins
-
 ## Data Ingestion
 
 - Log-based Change Data Capture / CDC
@@ -26,15 +10,6 @@
 - Event-log replayability
 - Backfill orchestration and idempotent backfills
 - Dual-read / dual-write verification
-
-## Analytical Modeling
-
-- Kimball dimensional modeling
-- Star schema vs. snowflake schema
-- Fact tables (transactional, periodic snapshot, accumulating snapshot)
-- Dimension tables and conformed dimensions
-- Slowly Changing Dimensions (SCD Types 1, 2, 3, 4, 6)
-- Data Vault (hubs, links, satellites)
 
 ## Lakehouse Storage
 
@@ -55,4 +30,3 @@
 - Data observability and anomaly detection
 - Quarantine / dead-letter datasets
 - Data mesh (domain ownership, data-as-a-product, federated governance)
-- Semantic / metrics layer

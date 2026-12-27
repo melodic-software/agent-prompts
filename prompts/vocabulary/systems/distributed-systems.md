@@ -45,10 +45,9 @@
 - Linearizability (atomic consistency)
 - Sequential consistency
 - Causal consistency
-- Session guarantees (read-your-writes, monotonic reads/writes)
+- Session guarantees (read-your-writes / read-after-write, monotonic reads/writes)
 - Eventual consistency
 - Strong eventual consistency
-- Read-after-write consistency
 - CAP theorem
 - PACELC theorem
 - CALM theorem (monotonicity)
