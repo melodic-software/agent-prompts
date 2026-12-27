@@ -29,6 +29,18 @@
 - Software rasterization (a program on the graphics card draws the shapes itself instead of the fixed triangle hardware; can be faster for tiny triangles and very thin hair)
 - Fullscreen-triangle post-process dispatch (avoiding quad diagonal helper overhead)
 
+## Ray-Tracing Pipeline
+
+- Hardware ray tracing / ray queries
+- Acceleration structures (BVH / BLAS / TLAS)
+- GPU BVH construction and traversal (SAH, LBVH, wide stackless nodes)
+- Ray-tracing shader stages (raygen, intersection, any-hit, closest-hit, miss)
+- Shader Binding Table / SBT (maps geometry instances and ray types to shader records)
+- Shader Execution Reordering for ray-tracing coherence
+- Wavefront vs. megakernel path tracing (split sorted stages vs. single divergent kernel)
+- Curve and analytic ray-tracing primitives (native strand curves and custom AABB intersection)
+- Motion-blurred BVH (time-sampled acceleration structures for moving geometry)
+
 ## Shader Precision Hygiene
 
 - Portable shader IR (SPIR-V) cross-compilation vs. direct WGSL / GLSL authoring

@@ -23,6 +23,7 @@
 - Declarative Constructive Solid Geometry (CSG) boolean operation trees
 - Profile-driven loft, sweep, lathe, and beveled extrusion operators
 - Half-edge and boundary-representation (B-rep) topological mesh kernels
+- Implicit-surface cube-grid projection (quad sculpting without pole pinching)
 - Seeded parametric asset manifests for deterministic code-built geometry
 
 ## UV Packing, Trim Sheets, and Channel Layout
