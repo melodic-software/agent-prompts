@@ -614,4 +614,95 @@ describe("agent-prompts CLI architecture invariants", () => {
       }
     }
   });
+
+  test("rejects catch-all filename suffixes (*Helper, *Util, *Manager, *Data, *Info) in cli/src", () => {
+    const srcDir = path.join(cliDir, "src");
+    const catchAllSuffix = /(?:helpers?|utils?|managers?|data|info)$/iu;
+    const files = fs
+      .readdirSync(srcDir)
+      .filter((name) => /\.(?:ts|js|mjs)$/u.test(name))
+      .map((name) => path.join(srcDir, name));
+    assert.ok(files.length >= 6);
+
+    const violations = files
+      .filter((file) => catchAllSuffix.test(path.basename(file, path.extname(file))))
+      .map((file) => path.relative(repoDir, file));
+    assert.deepEqual(
+      violations,
+      [],
+      `Avoid catch-all module names (*Helper, *Util, *Manager, *Data, *Info); rename for domain responsibility:\n${violations.join("\n")}`,
+    );
+  });
+
+  test("bans fixed sleeps (setTimeout/setInterval/sleep/Atomics.wait) in cli/tests", () => {
+    const sleepPattern = /\b(?:setTimeout|setInterval|sleep|Atomics\.wait)\s*\(/u;
+    const testFiles = fs
+      .readdirSync(testDir)
+      .filter((name) => /\.(?:mjs|js|ts)$/u.test(name))
+      .map((name) => path.join(testDir, name));
+    assert.ok(testFiles.length >= 1);
+
+    const violations = [];
+    for (const file of testFiles) {
+      const lines = fs.readFileSync(file, "utf8").split(/\r?\n/u);
+      for (let i = 0; i < lines.length; i += 1) {
+        if (sleepPattern.test(lines[i])) {
+          violations.push(`${path.relative(repoDir, file)}:${i + 1}: ${lines[i].trim()}`);
+        }
+      }
+    }
+    assert.deepEqual(
+      violations,
+      [],
+      `Avoid fixed sleeps in tests; use deterministic hooks, fake timers (t.mock.timers), or event-driven awaits:\n${violations.join("\n")}`,
+    );
+  });
+
+  test("bans unjustified suppressions and bare TODO/FIXME markers in cli/src", () => {
+    const srcDir = path.join(cliDir, "src");
+    const files = fs
+      .readdirSync(srcDir)
+      .filter((name) => /\.(?:ts|js|mjs)$/u.test(name))
+      .map((name) => path.join(srcDir, name));
+    const lineRules = [
+      {
+        match: (line) =>
+          /\b(?:TODO|FIXME|XXX|HACK)\b/u.test(line) && !/(?:#\d+|https?:\/\/\S+)/u.test(line),
+        message: "bare TODO/FIXME/XXX/HACK must link an issue (#123 or URL)",
+      },
+      {
+        match: (line) =>
+          /(?:@ts-ignore|@ts-nocheck|\beslint-disable(?:-next-line|-line)?\b)/u.test(line),
+        message: "banned suppression; fix the root cause instead",
+      },
+      {
+        match: (line) =>
+          /@ts-expect-error\b/u.test(line) &&
+          !/@ts-expect-error(?:\s*[-:]\s*|\s+)[a-zA-Z0-9]/u.test(line),
+        message: "@ts-expect-error requires an inline justification",
+      },
+      {
+        match: (line) =>
+          /\bbiome-ignore\b/u.test(line) && !/\bbiome-ignore\s+\S+\s*:\s*\S+/u.test(line),
+        message: "biome-ignore requires '<rule>: <reason>'",
+      },
+    ];
+    const collectFileViolations = (file) => {
+      const rel = path.relative(repoDir, file);
+      return fs
+        .readFileSync(file, "utf8")
+        .split(/\r?\n/u)
+        .flatMap((line, idx) =>
+          lineRules
+            .filter((rule) => rule.match(line))
+            .map((rule) => `${rel}:${idx + 1}: ${rule.message}`),
+        );
+    };
+    const violations = files.flatMap(collectFileViolations);
+    assert.deepEqual(
+      violations,
+      [],
+      `Unjustified suppressions or bare TODO markers in cli/src:\n${violations.join("\n")}`,
+    );
+  });
 });
