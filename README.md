@@ -53,6 +53,7 @@ agent-prompts/
 │   ├── check-test-lib.sh                  # Shared assertions and fixture helpers for both test suites
 │   ├── check-vocabulary.sh                # Vocabulary validator called by check-prompts.sh
 │   ├── check-vocabulary.test.sh           # Hermetic positive/negative test suite for check-vocabulary.sh
+│   ├── pre-pr-check.sh                    # Read-only pre-PR parity wrapper (`checks.prePrCommand`)
 │   ├── lib/check-common.sh                # Helpers sourced by both validators
 │   └── lib/scan-vocab-slice.awk           # Slice heading and trailing-gloss scanner for check-vocabulary.sh
 ├── .github/workflows/
@@ -106,7 +107,13 @@ Every file under `prompts/` (`ROOT.md`, `README.md`, `cards/`, `references/`, `v
 
 ## Local Validation
 
-Run the standalone validator and the test suites from the repository root before opening a pull request:
+Run the read-only pre-PR wrapper from the repository root before opening a pull request. It is the `checks.prePrCommand` in `automation.json` and runs shell syntax, JSON, the validator and both test suites, and the eval tests; it skips (with a `SKIP:` notice on stderr) the workspace typecheck and web/CLI tests when `node_modules` or `npm` is absent:
+
+```bash
+bash scripts/pre-pr-check.sh
+```
+
+The wrapper runs these standalone commands, which can also be run individually:
 
 ```bash
 bash scripts/check-prompts.sh
