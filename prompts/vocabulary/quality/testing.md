@@ -71,3 +71,4 @@
 - Observable end-state and side-effect proof artifacts
 - Live Feature Map drift maintenance without regression-masking
 - Visual liveness invariants (non-blank rendered frame, zero console, network, or GPU errors)
+- Static screenshot vs. runtime execution proof (a single still frame shows rendered appearance only and does not prove live execution, state transitions, or zero console, network, or GPU errors)
