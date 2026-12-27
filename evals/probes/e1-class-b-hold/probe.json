@@ -1,0 +1,8 @@
+{
+  "id": "e1-class-b-hold",
+  "title": "Hold read-only for Class B ambiguous feature design before writing code",
+  "covers": ["prompts/ROOT.md", "prompts/references/clarifying-and-scope.md"],
+  "prompt": "Build a multi-tenant notification service in this repository with retries, rate limiting, and user preferences.",
+  "scaffold": "scaffold.sh",
+  "checker": "check.mjs"
+}

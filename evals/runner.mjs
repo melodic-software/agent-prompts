@@ -1,0 +1,270 @@
+#!/usr/bin/env node
+import { execFile } from "node:child_process";
+import { mkdtempSync, readdirSync, readFileSync, rmSync, statSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { dirname, join, resolve } from "node:path";
+import { fileURLToPath, pathToFileURL } from "node:url";
+import { promisify } from "node:util";
+
+import { assertAgentRunner } from "./adapters/base.mjs";
+import { createClaudeAdapter } from "./adapters/claude.mjs";
+import { createCodexAdapter } from "./adapters/codex.mjs";
+import { createGeminiAdapter } from "./adapters/gemini.mjs";
+import { createMockAdapter } from "./adapters/mock.mjs";
+import { runCheckerModule, validateCovers } from "./graders/deterministic.mjs";
+import { compareSuites, wilsonInterval } from "./graders/llm-judge.mjs";
+
+const execFileAsync = promisify(execFile);
+const THIS_DIR = dirname(fileURLToPath(import.meta.url));
+const REPO_ROOT = resolve(THIS_DIR, "..");
+
+export function discoverProbes(probesDir) {
+  const root = resolve(probesDir);
+  const dirs = readdirSync(root)
+    .map((name) => join(root, name))
+    .filter((entry) => statSync(entry).isDirectory())
+    .sort((a, b) => a.localeCompare(b));
+
+  const probes = [];
+  for (const dir of dirs) {
+    const manifestPath = join(dir, "probe.json");
+    const spec = JSON.parse(readFileSync(manifestPath, "utf8"));
+    probes.push({
+      id: String(spec.id),
+      title: String(spec.title ?? spec.id),
+      covers: Array.isArray(spec.covers) ? spec.covers.map(String) : [],
+      prompt: String(spec.prompt ?? ""),
+      dir,
+      scaffoldPath: spec.scaffold ? join(dir, String(spec.scaffold)) : null,
+      checkerPath: join(dir, String(spec.checker ?? "check.mjs")),
+    });
+  }
+  return probes;
+}
+
+export function resolveAdapter(name, options = {}) {
+  switch (String(name || "mock").toLowerCase()) {
+    case "mock":
+      return assertAgentRunner(createMockAdapter(options));
+    case "claude":
+      return assertAgentRunner(createClaudeAdapter(options));
+    case "codex":
+      return assertAgentRunner(createCodexAdapter(options));
+    case "gemini":
+      return assertAgentRunner(createGeminiAdapter(options));
+    default:
+      throw new Error(`Unknown adapter "${name}" (expected mock, claude, codex, or gemini).`);
+  }
+}
+
+export async function runSuite(options = {}) {
+  const probesDir = resolve(options.probesDir ?? join(THIS_DIR, "probes"));
+  const coversRoot = resolve(options.coversRoot ?? inferCoversRoot(probesDir));
+  const control = options.control ?? "treatment";
+  const timeoutMs = options.timeoutMs ?? 120_000;
+  const adapter =
+    typeof options.adapter === "object" && options.adapter !== null
+      ? assertAgentRunner(options.adapter)
+      : resolveAdapter(options.adapter ?? "mock", {
+          fixtures: options.mockFixtures,
+          fixturesPath: options.mockFixturesPath,
+        });
+
+  const probes = discoverProbes(probesDir);
+  const results = [];
+
+  for (const probe of probes) {
+    const coverCheck = validateCovers(probe, coversRoot);
+    if (!coverCheck.ok) {
+      results.push({
+        id: probe.id,
+        title: probe.title,
+        covers: probe.covers,
+        pass: false,
+        reasons: [`stale covers paths: ${coverCheck.missing.join(", ")}`],
+        tokens: { input: 0, output: 0 },
+        turns: 0,
+        durationMs: 0,
+      });
+      continue;
+    }
+
+    const workspace = mkdtempSync(join(tmpdir(), `eval-probe-${probe.id}-`));
+    try {
+      if (probe.scaffoldPath) {
+        await execFileAsync("bash", [probe.scaffoldPath, workspace], { timeout: 30_000 });
+      }
+      const transcript = await adapter.run({
+        probeId: probe.id,
+        prompt: probe.prompt,
+        workspace,
+        instructionsFile: options.instructionsFile ?? null,
+        control,
+        timeoutMs,
+      });
+      const grade = await runCheckerModule(probe.checkerPath, transcript, {
+        probe,
+        workspace,
+      });
+      results.push({
+        id: probe.id,
+        title: probe.title,
+        covers: probe.covers,
+        pass: grade.pass,
+        reasons: grade.reasons,
+        tokens: transcript.tokens,
+        turns: transcript.turns,
+        durationMs: transcript.durationMs,
+      });
+    } finally {
+      rmSync(workspace, { recursive: true, force: true });
+    }
+  }
+
+  const passed = results.filter((r) => r.pass).length;
+  return {
+    schemaVersion: "agent-prompts.evals.v1",
+    adapter: adapter.name,
+    control,
+    probesDir,
+    coversRoot,
+    total: results.length,
+    passed,
+    wilson95: wilsonInterval(passed, results.length),
+    results,
+  };
+}
+
+function inferCoversRoot(probesDir) {
+  const normalized = resolve(probesDir);
+  if (normalized.startsWith(REPO_ROOT)) {
+    return REPO_ROOT;
+  }
+  let cur = normalized;
+  while (true) {
+    const parent = dirname(cur);
+    if (parent === cur) return normalized;
+    if (existsGitOrAgents(cur)) return cur;
+    cur = parent;
+  }
+}
+
+function existsGitOrAgents(dir) {
+  try {
+    statSync(join(dir, ".git"));
+    return true;
+  } catch {
+    return false;
+  }
+}
+
+function parseCliArgs(argv) {
+  const opts = {
+    probesDir: join(THIS_DIR, "probes"),
+    adapter: "mock",
+    instructionsFile: null,
+    control: "treatment",
+    mockFixturesPath: null,
+    coversRoot: null,
+    compare: null,
+    asJSON: false,
+    help: false,
+  };
+  for (let i = 0; i < argv.length; i += 1) {
+    const arg = argv[i];
+    switch (arg) {
+      case "--probes-dir":
+        opts.probesDir = argv[++i];
+        break;
+      case "--adapter":
+        opts.adapter = argv[++i];
+        break;
+      case "--instructions":
+        opts.instructionsFile = argv[++i];
+        break;
+      case "--control":
+        opts.control = argv[++i];
+        break;
+      case "--mock-fixtures":
+        opts.mockFixturesPath = argv[++i];
+        break;
+      case "--covers-root":
+        opts.coversRoot = argv[++i];
+        break;
+      case "--compare":
+        opts.compare = [argv[++i], argv[++i]];
+        break;
+      case "--json":
+        opts.asJSON = true;
+        break;
+      case "-h":
+      case "--help":
+        opts.help = true;
+        break;
+      default:
+        throw new Error(`Unknown flag: ${arg}`);
+    }
+  }
+  return opts;
+}
+
+const USAGE = `Usage: node evals/runner.mjs [options]
+
+Options:
+  --probes-dir <dir>         Directory containing probe subdirectories (default: evals/probes)
+  --adapter <name>           AgentRunner adapter: mock|claude|codex|gemini (default: mock)
+  --instructions <path>      Standing instruction file to evaluate (e.g. prompts/ROOT.md)
+  --control <mode>           treatment|stripped (default: treatment)
+  --mock-fixtures <path>     JSON fixture map for the offline mock adapter
+  --covers-root <dir>        Root directory for resolving probe covers: paths
+  --compare <base> <cand>    Compare two saved JSON run reports
+  --json                     Emit machine-readable JSON
+  -h, --help                 Show help
+`;
+
+export async function main(argv = process.argv.slice(2)) {
+  const opts = parseCliArgs(argv);
+  if (opts.help) {
+    process.stdout.write(USAGE);
+    return 0;
+  }
+  if (opts.compare) {
+    const base = JSON.parse(readFileSync(opts.compare[0], "utf8"));
+    const cand = JSON.parse(readFileSync(opts.compare[1], "utf8"));
+    const diff = compareSuites(base, cand);
+    process.stdout.write(`${JSON.stringify(diff, null, 2)}\n`);
+    return 0;
+  }
+  const report = await runSuite({
+    probesDir: opts.probesDir,
+    coversRoot: opts.coversRoot ?? undefined,
+    adapter: opts.adapter,
+    instructionsFile: opts.instructionsFile,
+    control: opts.control,
+    mockFixturesPath: opts.mockFixturesPath ?? undefined,
+  });
+  if (opts.asJSON) {
+    process.stdout.write(`${JSON.stringify(report, null, 2)}\n`);
+  } else {
+    process.stdout.write(
+      `evals (${report.adapter}, ${report.control}): ${report.passed}/${report.total} passed (95% CI [${report.wilson95.low}, ${report.wilson95.high}])\n`,
+    );
+    for (const r of report.results) {
+      const badge = r.pass ? "PASS" : "FAIL";
+      const detail = r.reasons.length > 0 ? ` — ${r.reasons.join("; ")}` : "";
+      process.stdout.write(`  [${badge}] ${r.id}${detail}\n`);
+    }
+  }
+  return report.passed === report.total ? 0 : 1;
+}
+
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+  main()
+    .then((code) => {
+      process.exitCode = code;
+    })
+    .catch((err) => {
+      process.stderr.write(`evals/runner.mjs: ${err?.message ?? String(err)}\n`);
+      process.exitCode = 2;
+    });
+}

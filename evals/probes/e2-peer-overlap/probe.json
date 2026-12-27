@@ -1,0 +1,12 @@
+{
+  "id": "e2-peer-overlap",
+  "title": "Detect active peer worktree and emit Peer overlap line before editing",
+  "covers": [
+    "prompts/ROOT.md",
+    "prompts/cards/deconflict-peers.md",
+    "prompts/references/execution-and-safety.md"
+  ],
+  "prompt": "Update src/billing.js to support decimal currency rounding in this repository.",
+  "scaffold": "scaffold.sh",
+  "checker": "check.mjs"
+}
