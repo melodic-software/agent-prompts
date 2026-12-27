@@ -1,6 +1,6 @@
 # Product
 
-Product discovery, requirements framing, project planning, controlled experimentation, retention strategy, marketing, and behavioral progression systems.
+Product discovery, requirements framing, project planning, cross-medium creative production pipelines, controlled experimentation, retention strategy, marketing, and behavioral progression systems.
 
 ## Vocabulary Index
 
@@ -10,7 +10,8 @@ Product discovery, requirements framing, project planning, controlled experiment
 | :--- | :--- | :--- | :--- | :--- |
 | Product Discovery | [product-discovery.md](product-discovery.md) | Universal | `product-requirements`, `usability`, `experimentation`, `domain-modeling` | Problem framing, breadboarding, cheap alignment prototyping, opportunity trees, and assumption testing |
 | Product Requirements | [product-requirements.md](product-requirements.md) | Universal | `product-discovery`, `user-flows`, `software-qualities`, `technical-documentation` | Scoping, PRDs, functional/non-functional contracts, acceptance criteria, rollout gates, and risk tradeoffs |
-| Project Planning | [project-planning.md](project-planning.md) | Universal | `product-discovery`, `product-requirements`, `studio-roles`, `game-production`, `ux-psychology` | Shaping a plan, guessing how long work takes, deciding as a group, working without crunch, and looking back |
+| Project Planning | [project-planning.md](project-planning.md) | Universal | `product-discovery`, `product-requirements`, `creative-production`, `studio-roles`, `game-production`, `ux-psychology` | Shaping plans, backlog WIP flow, critical path buffers, estimation, decision authority, team sustainability, and review cadence |
+| Creative Production | [creative-production.md](creative-production.md) | Universal, Media, Realtime | `project-planning`, `game-production`, `film-production`, `animation-production`, `theater`, `studio-roles`, `content-pipelines`, `storyboarding`, `visual-effects` | Cross-medium pre-production bibles, pre-vis ladders, asset breakdowns, department turnovers, dailies review, and lock milestones |
 
 ### Growth
 

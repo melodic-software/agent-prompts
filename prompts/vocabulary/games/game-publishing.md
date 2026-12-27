@@ -31,6 +31,14 @@
 - Sentiment report (a short summary of what players feel about a topic, how strongly, and what they ask for)
 - De-escalation (calming a quarrel: pause, name the problem, and show that the feeling was heard)
 
+## Store Submission
+
+- Demo vs. playtest build (a small free part that helps people decide to buy vs. a separate version for testers that collects findings)
+- Soft launch (release in a few regions first, measured against goals set beforehand, to decide whether the game goes worldwide)
+- Store capsule (the cover picture of a game in a store, made in several fixed sizes)
+- Credits policy (written rules for who is named and in which role, covering everyone who worked on the game, contractors included)
+- AI-content disclosure (telling the store which content AI made before release and which it makes while the game runs)
+
 ## When Sales End
 
 - Retiring a game from sale (it leaves the store, while people who own it can still install and start it; a game that needs the maker's servers stops when they close)

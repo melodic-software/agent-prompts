@@ -33,3 +33,24 @@
 
 - Risk-based testing (first whatever is likely to go wrong and would do the most damage)
 - Device fragmentation (so many screens, system versions, and parts that a game can run on one phone and fail on another)
+
+## Soak Stability
+
+- 24-hour stability and memory-leak soak testing
+- Headless bot fuzzing and automated traversal sweeps
+- Deterministic replay capture for bug reproduction
+- Crash minidumps, symbol servers, and automated stack bucketing
+- Save-file backward-compatibility and schema-migration QA
+- Corrupt-save, power-loss, and mid-write recovery testing
+- Suspend-resume, sleep-wake, and controller-disconnect stress checks
+- Frame-pacing, shader-stutter, and cold-boot hitch profiling
+
+## Platform Certification
+
+- Platform certification and technical-requirements compliance (the console maker's own test before release)
+- Platform cert edge cases (license revocation, storage-full / sign-out save)
+- Platform cert runtime gates (suspend-resume timeouts, UGC blocklists)
+- Age-rating content review and regional compliance audits
+- Localization, font-fallback, and RTL / CJK truncation QA
+- Accessibility-compliance verification passes
+- Release bug-bar sign-off (zero ship-blocker or data-loss defects)
