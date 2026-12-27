@@ -25,12 +25,15 @@
 - Motion lines and implied motion (drawn streaks that show the path of a moving thing; movement sensed in a picture that stands still)
 - Action star (a burst shape that replaces the picture of an impact)
 
-## Sequential Format Conventions
+## Manga Conventions
 
 - Speed lines vs. focus lines in manga (run side by side and give force vs. run toward one point and pull the eye there)
 - Manpu vs. gitaigo (drawn signs for feelings or movement vs. words whose sound suggests a manner or state)
 - Screentone (ready-made dot or line patterns used for gray and texture)
 - Flipped manga (mirrored so that it reads from left to right)
+
+## Vertical Scroll Comics
+
 - Vertical scroll comic / webtoon and impact panel (read downward on a phone, with space used as pause; a panel meant to make readers stop)
 
 ## Reading Order

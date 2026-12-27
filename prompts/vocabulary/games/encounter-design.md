@@ -13,12 +13,15 @@
 - Cross-enemy systemic interactions (baiting chargers into armored brutes, triggering volatile carriers inside packs)
 - Multi-tier difficulty scaling through smarter squad behaviors and roster mixes over raw health inflation
 
-## Skirmish Pacing
+## Arena Geometry
 
-- Combat-space pacing envelopes (approach tension, skirmish build-up, peak climax, and post-encounter decompression beats)
 - Figure-8 kiting arenas and continuous multi-loop circulation routes preventing dead-end corner traps
 - Safe-zone oscillation rotating cover integrity and floor hazards to compel continuous spatial repositioning
 - Vertical sightline stratification balancing high-ground fire superiority against exposed flanking angles
+
+## Skirmish Pacing
+
+- Combat-space pacing envelopes (approach tension, skirmish build-up, peak climax, and post-encounter decompression beats)
 - Attack-token slot coordination capping simultaneous melee and ranged attackers to keep crowd pressure readable
 - Off-screen enemy aggression suppression reducing blindside strikes and enforcing unmistakable directional audio cues
 - Intensity directors dynamically modulating spawn cadence, peak-stress spikes, and breather valleys

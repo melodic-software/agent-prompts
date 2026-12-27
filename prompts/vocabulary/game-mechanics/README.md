@@ -36,7 +36,7 @@ Genre-specific gameplay mechanics spanning action, strategy, simulation, and atm
 
 | Title | File | Scope | Related | When to Load |
 | :--- | :--- | :--- | :--- | :--- |
-| Puzzle Mechanics | [puzzle-mechanics.md](puzzle-mechanics.md) | Realtime, 2D, 3D | `game-design`, `level-design`, `tilemaps`, `game-ui` | Implicit rule teaching, push/pull invariants, deadlocks, undo, circuits, deduction, time loops, and 7-bag cascades |
+| Puzzle Mechanics | [puzzle-mechanics.md](puzzle-mechanics.md) | Realtime, 2D, 3D | `game-design`, `level-design`, `tilemaps`, `game-ui` | Implicit rule teaching, push/pull invariants, deadlocks, undo, circuits, deduction, time loops, bag-based randomization, and match cascades |
 | Stealth Mechanics | [stealth-mechanics.md](stealth-mechanics.md) | Realtime, 3D | `game-ai`, `game-navigation`, `level-design`, `spatial-audio`, `light-transport` | Light/sound concealment, disguises, security sabotage, lures, takedowns, body hiding, escalation, and ghost play |
 | Horror Mechanics | [horror-mechanics.md](horror-mechanics.md) | Realtime, 3D | `level-design`, `spatial-audio`, `light-transport`, `stealth-mechanics` | Dread/terror cadence, sanctuary contrast, scarcity, save friction, persistent stalkers, sanity, and voice cutoff |
 
