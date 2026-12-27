@@ -2,8 +2,8 @@
 
 Safely evolving inherited monoliths, legacy APIs, and production databases by pinning existing behavior first, cutting low-risk seams, and strangling old paths incrementally.
 
-- **Modifier `Data Migration` (Stages 2, 3, 5):** [databases](../data/databases.md), [data-engineering](../data/data-engineering.md), [caching](../architecture/caching.md), [messaging](../architecture/messaging.md)
-- **Modifier `Security Hardening` (Stages 0, 3, 4):** [security](../security/security.md), [identity](../security/identity.md), [cryptography](../security/cryptography.md), [privacy](../security/privacy.md)
+- **Modifier `Data Migration` (Stages 2, 3, 5):** [databases](../data/databases.md), [data-engineering](../data/data-engineering.md), [analytics-modeling](../data/analytics-modeling.md), [caching](../architecture/caching.md), [messaging](../architecture/messaging.md)
+- **Modifier `Security Hardening` (Stages 0, 3, 4, 5):** [security](../security/security.md), [supply-chain-security](../security/supply-chain-security.md), [security-operations](../security/security-operations.md), [identity](../security/identity.md), [cryptography](../security/cryptography.md), [privacy](../security/privacy.md)
 
 | Stage | Goal | Specialist Roles | Vocabularies | Exit Gate |
 | :--- | :--- | :--- | :--- | :--- |
