@@ -7,7 +7,8 @@ Run when investigating a bug, failing check, flaky test, or stalled retry loop.
 1. Halt repeated identical retries immediately after a failure repeats.
 2. Read the complete raw error message, exit code, stack trace, or failing assertion directly from tool output or logs.
 3. Suspect the observation method or test harness before blaming the system: confirm branch, working directory, runtime version, sandbox constraints, and measurement validity first.
-4. Done when: the exact failing symptom, command, and environment state are recorded verbatim.
+4. Inspect live state before repeating any side-effecting command so recovery stays idempotent.
+5. Done when: the exact failing symptom, command, and environment state are recorded verbatim.
 
 ## Step 2: Reproduce Deterministically
 
