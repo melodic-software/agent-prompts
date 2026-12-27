@@ -45,7 +45,7 @@ pointers=0 unresolved=0 adapters=0 starters=0 tasks=0 root_lines=0 target_resolv
 declare -a PROMPTS_MD=() ADAPTER_MD=() STARTER_MD=() TASK_MD=() GUIDE_MD=()
 declare -a TASK_PROMPT_MD=() TASK_HARNESS_MD=() ALL_MD=()
 declare -A MD_LINKS_CACHE=() BT_PATHS_CACHE=() TOC_COUNT_CACHE=() H2_COUNT_CACHE=() TASK_FILE_ROLE=()
-declare -A WORD_COUNT_CACHE=() EM_DASH_CACHE=() END_TO_END_CACHE=() MERGE_GATE_CACHE=()
+declare -A WORD_COUNT_CACHE=() EM_DASH_CACHE=() END_TO_END_CACHE=() MERGE_GATE_CACHE=() PRELOADED_FILES_CACHE=()
 declare -A RAW_URL_LINES_CACHE=() PARAM_LINES_CACHE=()
 declare -A FILE_LINES_CACHE=() FILE_BYTES_CACHE=() TASK_HARNESS_FILES_BY_SLICE=()
 
@@ -115,6 +115,9 @@ preload_link_caches() {
     fail "prompt preloader failed ($preloader)"
     return 0
   fi
+  for f in "${scan_md[@]}"; do
+    PRELOADED_FILES_CACHE[$f]=1
+  done
   [[ -n "$scan_out" ]] || return 0
   local kind file ln target
   while IFS=$'\034' read -r kind file ln target; do
@@ -735,6 +738,10 @@ validate_task_parameter_parity() {
 
 validate_merge_gate() {
   local prompt_file="$1"
+  if [[ -z "${PRELOADED_FILES_CACHE[$prompt_file]:-}" ]]; then
+    fail "task prompt was not preloaded (refusing symlink or unindexed prompt): $prompt_file"
+    return 0
+  fi
   [[ -n "${END_TO_END_CACHE[$prompt_file]:-}" ]] || return 0
   if [[ -z "${MERGE_GATE_CACHE[$prompt_file]:-}" ]]; then fail "$prompt_file defaults to end-to-end without the merge gate: $MERGE_GATE_CLAUSE"; fi
 }

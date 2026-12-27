@@ -52,4 +52,18 @@ test_preloader_fails_closed() {
     failed=$((failed + 1))
     printf 'FAIL: control-character markdown path fails closed (got exit %s, marker=%s)\n%s\n' "$rc" "$([[ -e "$marker" ]] && echo yes || echo no)" "$out" >&2
   fi
+
+  dir="$(run_case_dir preloader-symlinked-task-prompt-fails-closed)"
+  printf "# Symlinked Prompt\n\n## Parameters\n\n- \`DELIVERY_MODE\`: \`end-to-end\`\n" >"$dir/outside-prompt.md"
+  rm -f "$dir/tasks/sample-task/prompt.md"
+  ln -s "$dir/outside-prompt.md" "$dir/tasks/sample-task/prompt.md"
+  rc=0
+  out="$("$VALIDATOR" --prompts-dir "$dir/prompts" 2>&1)" || rc=$?
+  if ((rc != 0)) && grep -qE "task prompt was not preloaded" <<<"$out"; then
+    passed=$((passed + 1))
+    printf 'PASS: symlinked task prompt.md fails closed in validate_merge_gate\n'
+  else
+    failed=$((failed + 1))
+    printf 'FAIL: symlinked task prompt.md fails closed (got exit %s)\n%s\n' "$rc" "$out" >&2
+  fi
 }

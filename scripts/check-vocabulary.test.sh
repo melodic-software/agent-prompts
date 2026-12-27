@@ -729,88 +729,55 @@ test_slice_h2_srp_h3_ban_and_bullet_parens() {
   assert_pass "bullet with backticked parens in lead before trailing gloss passes" \
     --prompts-dir "$dir/prompts"
 
-  local out rc
-  dir="$(run_case_dir scanner-missing-fails-closed)"
-  mkdir -p "$dir/bin/lib"
-  cp "$VALIDATOR" "$dir/bin/check-vocabulary.sh"
-  cp "$SCRIPT_DIR/lib/check-common.sh" "$dir/bin/lib/check-common.sh"
-  cp "$SCRIPT_DIR/lib/awk-common.awk" "$dir/bin/lib/awk-common.awk"
-  cp "$SCRIPT_DIR/lib/scan-vocab-root.awk" "$dir/bin/lib/scan-vocab-root.awk"
-  cp "$SCRIPT_DIR/lib/scan-vocab-domain.awk" "$dir/bin/lib/scan-vocab-domain.awk"
-  cp "$SCRIPT_DIR/lib/scan-vocab-flows-index.awk" "$dir/bin/lib/scan-vocab-flows-index.awk"
-  cp "$SCRIPT_DIR/lib/scan-vocab-flow.awk" "$dir/bin/lib/scan-vocab-flow.awk"
-  cp "$REPO_ROOT/prompts/taxonomy.json" "$dir/prompts/taxonomy.json"
-  rc=0
-  out="$("$dir/bin/check-vocabulary.sh" --prompts-dir "$dir/prompts" 2>&1)" || rc=$?
-  if ((rc != 0)) && grep -qE "missing or unreadable slice scanner helper" <<<"$out"; then
-    passed=$((passed + 1))
-    printf 'PASS: missing scan-vocab-slice.awk fails closed\n'
-  else
-    failed=$((failed + 1))
-    printf 'FAIL: missing scan-vocab-slice.awk fails closed (got exit %s)\n%s\n' "$rc" "$out" >&2
-  fi
+  assert_vocab_helper_fails_closed() {
+    local case_name="$1" target="$2" mode="$3" pattern="$4" label="$5" helper out rc
+    local -a all_helpers=(
+      "check-common.sh"
+      "awk-common.awk"
+      "scan-vocab-root.awk"
+      "scan-vocab-domain.awk"
+      "scan-vocab-slice.awk"
+      "scan-vocab-flows-index.awk"
+      "scan-vocab-flow.awk"
+    )
+    dir="$(run_case_dir "$case_name")"
+    mkdir -p "$dir/bin/lib"
+    cp "$VALIDATOR" "$dir/bin/check-vocabulary.sh"
+    for helper in "${all_helpers[@]}"; do
+      [[ "$mode" == "missing" && "$helper" == "$target" ]] && continue
+      cp "$SCRIPT_DIR/lib/$helper" "$dir/bin/lib/$helper"
+    done
+    if [[ "$mode" == "broken" ]]; then
+      printf '{ invalid ( awk syntax\n' >"$dir/bin/lib/$target"
+    fi
+    cp "$REPO_ROOT/prompts/taxonomy.json" "$dir/prompts/taxonomy.json"
+    rc=0
+    out="$("$dir/bin/check-vocabulary.sh" --prompts-dir "$dir/prompts" 2>&1)" || rc=$?
+    if ((rc != 0)) && grep -qE "$pattern" <<<"$out"; then
+      passed=$((passed + 1))
+      printf 'PASS: %s\n' "$label"
+    else
+      failed=$((failed + 1))
+      printf 'FAIL: %s (got exit %s)\n%s\n' "$label" "$rc" "$out" >&2
+    fi
+  }
 
-  dir="$(run_case_dir scanner-broken-awk-fails-closed)"
-  mkdir -p "$dir/bin/lib"
-  cp "$VALIDATOR" "$dir/bin/check-vocabulary.sh"
-  cp "$SCRIPT_DIR/lib/check-common.sh" "$dir/bin/lib/check-common.sh"
-  cp "$SCRIPT_DIR/lib/awk-common.awk" "$dir/bin/lib/awk-common.awk"
-  cp "$SCRIPT_DIR/lib/scan-vocab-root.awk" "$dir/bin/lib/scan-vocab-root.awk"
-  cp "$SCRIPT_DIR/lib/scan-vocab-domain.awk" "$dir/bin/lib/scan-vocab-domain.awk"
-  cp "$SCRIPT_DIR/lib/scan-vocab-flows-index.awk" "$dir/bin/lib/scan-vocab-flows-index.awk"
-  cp "$SCRIPT_DIR/lib/scan-vocab-flow.awk" "$dir/bin/lib/scan-vocab-flow.awk"
-  cp "$REPO_ROOT/prompts/taxonomy.json" "$dir/prompts/taxonomy.json"
-  printf '{ invalid ( awk syntax\n' >"$dir/bin/lib/scan-vocab-slice.awk"
-  rc=0
-  out="$("$dir/bin/check-vocabulary.sh" --prompts-dir "$dir/prompts" 2>&1)" || rc=$?
-  if ((rc != 0)) && grep -qE "vocabulary slice scanner failed" <<<"$out"; then
-    passed=$((passed + 1))
-    printf 'PASS: broken scan-vocab-slice.awk fails closed\n'
-  else
-    failed=$((failed + 1))
-    printf 'FAIL: broken scan-vocab-slice.awk fails closed (got exit %s)\n%s\n' "$rc" "$out" >&2
-  fi
-
-  dir="$(run_case_dir domain-scanner-missing-fails-closed)"
-  mkdir -p "$dir/bin/lib"
-  cp "$VALIDATOR" "$dir/bin/check-vocabulary.sh"
-  cp "$SCRIPT_DIR/lib/check-common.sh" "$dir/bin/lib/check-common.sh"
-  cp "$SCRIPT_DIR/lib/awk-common.awk" "$dir/bin/lib/awk-common.awk"
-  cp "$SCRIPT_DIR/lib/scan-vocab-root.awk" "$dir/bin/lib/scan-vocab-root.awk"
-  cp "$SCRIPT_DIR/lib/scan-vocab-slice.awk" "$dir/bin/lib/scan-vocab-slice.awk"
-  cp "$SCRIPT_DIR/lib/scan-vocab-flows-index.awk" "$dir/bin/lib/scan-vocab-flows-index.awk"
-  cp "$SCRIPT_DIR/lib/scan-vocab-flow.awk" "$dir/bin/lib/scan-vocab-flow.awk"
-  cp "$REPO_ROOT/prompts/taxonomy.json" "$dir/prompts/taxonomy.json"
-  rc=0
-  out="$("$dir/bin/check-vocabulary.sh" --prompts-dir "$dir/prompts" 2>&1)" || rc=$?
-  if ((rc != 0)) && grep -qE "missing or unreadable domain scanner helper" <<<"$out"; then
-    passed=$((passed + 1))
-    printf 'PASS: missing scan-vocab-domain.awk fails closed\n'
-  else
-    failed=$((failed + 1))
-    printf 'FAIL: missing scan-vocab-domain.awk fails closed (got exit %s)\n%s\n' "$rc" "$out" >&2
-  fi
-
-  dir="$(run_case_dir domain-scanner-broken-awk-fails-closed)"
-  mkdir -p "$dir/bin/lib"
-  cp "$VALIDATOR" "$dir/bin/check-vocabulary.sh"
-  cp "$SCRIPT_DIR/lib/check-common.sh" "$dir/bin/lib/check-common.sh"
-  cp "$SCRIPT_DIR/lib/awk-common.awk" "$dir/bin/lib/awk-common.awk"
-  cp "$SCRIPT_DIR/lib/scan-vocab-root.awk" "$dir/bin/lib/scan-vocab-root.awk"
-  cp "$SCRIPT_DIR/lib/scan-vocab-slice.awk" "$dir/bin/lib/scan-vocab-slice.awk"
-  cp "$SCRIPT_DIR/lib/scan-vocab-flows-index.awk" "$dir/bin/lib/scan-vocab-flows-index.awk"
-  cp "$SCRIPT_DIR/lib/scan-vocab-flow.awk" "$dir/bin/lib/scan-vocab-flow.awk"
-  cp "$REPO_ROOT/prompts/taxonomy.json" "$dir/prompts/taxonomy.json"
-  printf '{ invalid ( awk syntax\n' >"$dir/bin/lib/scan-vocab-domain.awk"
-  rc=0
-  out="$("$dir/bin/check-vocabulary.sh" --prompts-dir "$dir/prompts" 2>&1)" || rc=$?
-  if ((rc != 0)) && grep -qE "vocabulary domain scanner failed" <<<"$out"; then
-    passed=$((passed + 1))
-    printf 'PASS: broken scan-vocab-domain.awk fails closed\n'
-  else
-    failed=$((failed + 1))
-    printf 'FAIL: broken scan-vocab-domain.awk fails closed (got exit %s)\n%s\n' "$rc" "$out" >&2
-  fi
+  assert_vocab_helper_fails_closed "scanner-missing-fails-closed" "scan-vocab-slice.awk" "missing" \
+    "missing or unreadable slice scanner helper" "missing scan-vocab-slice.awk fails closed"
+  assert_vocab_helper_fails_closed "scanner-broken-awk-fails-closed" "scan-vocab-slice.awk" "broken" \
+    "vocabulary slice scanner failed" "broken scan-vocab-slice.awk fails closed"
+  assert_vocab_helper_fails_closed "domain-scanner-missing-fails-closed" "scan-vocab-domain.awk" "missing" \
+    "missing or unreadable domain scanner helper" "missing scan-vocab-domain.awk fails closed"
+  assert_vocab_helper_fails_closed "domain-scanner-broken-awk-fails-closed" "scan-vocab-domain.awk" "broken" \
+    "vocabulary domain scanner failed" "broken scan-vocab-domain.awk fails closed"
+  assert_vocab_helper_fails_closed "root-scanner-missing-fails-closed" "scan-vocab-root.awk" "missing" \
+    "missing or unreadable root index scanner helper" "missing scan-vocab-root.awk fails closed"
+  assert_vocab_helper_fails_closed "root-scanner-broken-awk-fails-closed" "scan-vocab-root.awk" "broken" \
+    "vocabulary root index scanner failed" "broken scan-vocab-root.awk fails closed"
+  assert_vocab_helper_fails_closed "awk-common-missing-fails-closed" "awk-common.awk" "missing" \
+    "missing or unreadable shared awk helper" "missing awk-common.awk fails closed"
+  assert_vocab_helper_fails_closed "awk-common-broken-awk-fails-closed" "awk-common.awk" "broken" \
+    "vocabulary markdown link scanner failed" "broken awk-common.awk fails closed"
 }
 
 test_slice_gloss_length_and_acronym_gates() {
