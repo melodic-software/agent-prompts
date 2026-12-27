@@ -1,28 +1,12 @@
+import { VOCAB_FAMILIES, VOCAB_SCOPES } from "../taxonomy.ts";
 import { matchesSearchTerms, parseSearchTerms } from "./filter.ts";
 import type { VocabDoc, VocabDomain, VocabPreset, VocabSortMode } from "./types.ts";
 
-export const CANONICAL_VOCAB_SCOPES: readonly string[] = [
-  "Universal",
-  "Web",
-  "Backend",
-  "Distributed",
-  "Realtime",
-  "AI",
-  "2D",
-  "3D",
-  "XR",
-  "Media",
-];
+export const CANONICAL_VOCAB_SCOPES: readonly string[] = VOCAB_SCOPES;
 
-const FAMILY_DESCRIPTIONS: Readonly<Record<string, string>> = {
-  "product-experience":
-    "Product viability, human interaction, interface copy, and visual direction",
-  "software-craft":
-    "Software architecture, engineering, quality verification, and artificial intelligence",
-  "platform-infrastructure": "Data systems, computing systems, production operations, and security",
-  "creative-media":
-    "Computer graphics, video production, audio craft, game craft, and game mechanics",
-};
+const FAMILY_DESCRIPTIONS: Readonly<Record<string, string>> = Object.fromEntries(
+  VOCAB_FAMILIES.map((family) => [family.slug, family.description]),
+);
 
 export interface VocabFamilyGroup {
   readonly family: string;

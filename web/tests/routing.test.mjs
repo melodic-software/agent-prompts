@@ -559,7 +559,6 @@ describe("NFKD diacritic-folding search and collator sorting", () => {
       search: "bezier naive",
       category: "All",
       sort: "az",
-      showDeprecated: false,
       pinned: new Set(),
     });
     assert.equal(promptHits.length, 1);

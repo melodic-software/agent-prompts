@@ -115,7 +115,6 @@ function AppMainContent({ app, onOpenLocalPrompt, onOpenLocalVocab }: AppMainCon
         search={app.search}
         category={app.category}
         sort={app.sort}
-        showDeprecated={app.showDeprecated}
         page={app.page}
         pageSize={18}
         pinned={app.pinned}
@@ -126,10 +125,6 @@ function AppMainContent({ app, onOpenLocalPrompt, onOpenLocalVocab }: AppMainCon
         }}
         onSortChange={(s) => {
           app.setSort(s);
-          app.setPage(1);
-        }}
-        onToggleDeprecated={() => {
-          app.setShowDeprecated((v) => !v);
           app.setPage(1);
         }}
         onPageChange={app.setPage}
@@ -176,7 +171,6 @@ function AppMainContent({ app, onOpenLocalPrompt, onOpenLocalVocab }: AppMainCon
       pinned={app.pinned}
       search={app.search}
       sort={app.sort}
-      showDeprecated={app.showDeprecated}
       renderView={app.renderView}
       railOpen={app.railOpen}
       sessionDefaultsOpen={app.sessionDefaultsOpen}
@@ -311,7 +305,6 @@ export function App() {
         prompts={app.allPrompts}
         selectedSlug={app.selectedSlug}
         inComposer={app.nav === "prompts" && app.view === "composer"}
-        showDeprecated={app.showDeprecated}
         onClose={() => app.setPickerOpen(false)}
         onSelect={(slug) => {
           app.setSelectedSlug(slug);

@@ -3,12 +3,12 @@ set -euo pipefail
 shopt -s inherit_errexit
 
 readonly EXIT_OK=0 EXIT_FAIL=1 EXIT_USAGE=2
-SCRIPT_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
+SCRIPT_DIR="$(dirname -- "$(readlink -f -- "${BASH_SOURCE[0]}")")"
 readonly SCRIPT_DIR
 # shellcheck source=lib/check-common.sh
-source "$(dirname -- "$(readlink -f -- "${BASH_SOURCE[0]}")")/lib/check-common.sh"
+source "$SCRIPT_DIR/lib/check-common.sh"
 # shellcheck source=lib/check-starters.sh
-source "$(dirname -- "$(readlink -f -- "${BASH_SOURCE[0]}")")/lib/check-starters.sh"
+source "$SCRIPT_DIR/lib/check-starters.sh"
 
 readonly ROOT_MAX_LINES=150 ROOT_TARGET_LINES=120 SPOKE_MAX_LINES=500 TOC_REQUIRED_LINES=100 ADAPTER_TARGET_LINES=100 TOC_SCAN_LINES=40 TOC_MIN_LINKS=3
 readonly ROOT_MAX_BYTES=8000 SPOKE_MAX_BYTES=12000 STANDALONE_MAX_BYTES=4800 CARD_MAX_WORDS=95
@@ -16,7 +16,7 @@ readonly ROOT_MAX_BYTES=8000 SPOKE_MAX_BYTES=12000 STANDALONE_MAX_BYTES=4800 CAR
 readonly DEFAULT_PROMPTS_DIR="prompts" ROOT_FILENAME="ROOT.md" CATALOG_FILENAME="README.md" VOCAB_DIRNAME="vocabulary" CARDS_DIRNAME="cards" GUIDES_DIRNAME="guides"
 readonly ADAPTERS_DIRNAME="adapters" ADAPTER_TEMPLATE_FILENAME="_template.md" STARTERS_DIRNAME="starters" SELF_CONTAINED_FILENAME="self-contained.md" STANDALONE_UNIVERSAL_FILENAME="standalone-universal.md"
 readonly TASKS_DIRNAME="tasks" TASK_HARNESSES_DIRNAME="harnesses" TASK_PROMPT_FILENAME="prompt.md" TASK_VERBATIM_FILENAME="verbatim.md"
-readonly RAW_REPO_BASE_URL="https://raw.githubusercontent.com/melodic-software/agent-prompts/main"
+readonly DEFAULT_RAW_REPO_BASE_URL="https://raw.githubusercontent.com/melodic-software/agent-prompts/main"
 
 readonly MERGE_GATE_CLAUSE='Do not merge, enable auto-merge, or join a merge queue until every required check and every review the repository runs has passed'
 readonly END_TO_END_DEFAULT='- `DELIVERY_MODE`: `end-to-end`'
@@ -26,8 +26,8 @@ readonly ADAPTER_LOAD_TOKEN='`adapters/<slug>.md`'
 readonly SLUG_MD_RE='^[a-z0-9]+(-[a-z0-9]+)*\.md$' TASK_SLUG_RE='^[a-z0-9]+(-[a-z0-9]+)*$'
 readonly RAW_GITHUB_URL_RE='https://raw\.githubusercontent\.com/[^[:space:]`)"'\'']+'
 readonly SHOUTING_RE='\b(IMPORTANT|MUST|NEVER|CRITICAL|ALWAYS|REQUIRED|MANDATORY|STRICTLY|ESSENTIAL)\b' STANDALONE_URL_RE='https?://' STANDALONE_ORG_RE='\b(melodic-software|agent-prompts)\b'
-readonly MODEL_TOKENS_RE='\b(opus|sonnet|haiku|fable|mythos|gpt([0-9.-][0-9a-z.-]*)?|o[134](-mini|-pro)?|flash-lite|llama[0-9.-]*|qwen[0-9.-]*|deepseek|mistral|claude-[0-9][0-9a-z.-]*|gemini-[0-9][0-9a-z.-]*|gemini-(flash|pro|ultra|exp)[0-9a-z.-]*)\b'
-readonly HOST_PATH_RE='([/](home|Users)[/][A-Za-z0-9._-]+|[A-Za-z]:[\\]Users[\\][A-Za-z0-9._-]+|[/]mnt[/][a-z][/]Users[/])'
+readonly MODEL_TOKENS_RE='\b(opus|sonnet|haiku|fable|mythos|gpt([0-9.-][0-9a-z.-]*)?|o[134](-mini|-pro)?|flash-lite|llama[0-9.-]*|qwen[0-9.-]*|deepseek|mistral|grok-[0-9][0-9a-z.-]*|codex-[0-9][0-9a-z.-]*|claude-[a-z]+-[0-9][0-9a-z.-]*|claude-[0-9][0-9a-z.-]*|gemini-[0-9][0-9a-z.-]*|gemini-(flash|pro|ultra|exp)[0-9a-z.-]*)\b'
+readonly HOST_PATH_RE='([/](home|Users)[/][A-Za-z0-9._-]+|(^|[^[:alnum:]_.:-])[/]root[/]|[A-Za-z]:[\\]Users[\\][A-Za-z0-9._-]+|[/]mnt[/][a-z][/]Users[/]|\b100\.(6[4-9]|[7-9][0-9]|1[0-1][0-9]|12[0-7])\.[0-9]{1,3}\.[0-9]{1,3}\b|\b192\.168\.[0-9]{1,3}\.[0-9]{1,3}\b|\b10\.[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\b|\b172\.(1[6-9]|2[0-9]|3[0-1])\.[0-9]{1,3}\.[0-9]{1,3}\b)'
 
 declare -rA VENDOR_GROUPS=(
   [antigravity]='antigravity|grill-me' ['claude-code']='claude|anthropic'
@@ -41,12 +41,14 @@ readonly CURSOR_ICASE_RE='(\.cursor(/|rules)|\bcursorrules\b|\.mdc\b|\bcursor[[:
 
 declare -rA VALID_TASK_CATEGORIES=(['Code Quality']=1 ['Performance']=1 ['Testing']=1 ['UX & Copy']=1 ['Agent Ops']=1 ['Backlog']=1)
 declare -rA VALID_TASK_SLOTS=(['Task']=1 ['Overrides / Standalone']=1)
-declare -rA VALID_CARD_STAGES=(['0 Discover']=1 ['1 Prototype']=1 ['2 Design']=1 ['3 Implement']=1 ['4 Verify']=1 ['5 Deliver']=1 ['Anytime']=1)
+declare -A VALID_CARD_STAGES=()
 
 PROMPTS_DIR="$DEFAULT_PROMPTS_DIR"
 ADAPTERS_DIR="" STARTERS_DIR="" TASKS_DIR="" GUIDES_DIR="" ROOT_FILE="" repo_root=""
 ADAPTERS_EXPLICIT=0 STARTERS_EXPLICIT=0 TASKS_EXPLICIT=0 GUIDES_EXPLICIT=0 PROMPTS_SET=0
 DENY_FILE="${CHECK_PROMPTS_DENY_FILE:-}"
+RAW_BASE_URL_OPT=""
+RAW_REPO_BASE_URL="$DEFAULT_RAW_REPO_BASE_URL"
 pointers=0 unresolved=0 adapters=0 starters=0 tasks=0 root_lines=0 target_resolved=0 target_is_file=0
 
 declare -a PROMPTS_MD=() ADAPTER_MD=() STARTER_MD=() TASK_MD=() GUIDE_MD=()
@@ -55,10 +57,10 @@ declare -A MD_LINKS_CACHE=() BT_PATHS_CACHE=() TOC_COUNT_CACHE=() TASK_FILE_ROLE
 
 usage() {
   cat <<USAGE
-Usage: check-prompts.sh [prompts-dir] [--prompts-dir <path>] [--adapters-dir <path>] [--starters-dir <path>] [--tasks-dir <path>] [--guides-dir <path>] [--deny-file <path>]
+Usage: check-prompts.sh [prompts-dir] [--prompts-dir <path>] [--adapters-dir <path>] [--starters-dir <path>] [--tasks-dir <path>] [--guides-dir <path>] [--deny-file <path>] [--raw-base-url <url>]
 
 Checks operating prompts (${DEFAULT_PROMPTS_DIR}/) and optional sibling ${ADAPTERS_DIRNAME}/, ${STARTERS_DIRNAME}/, ${TASKS_DIRNAME}/, ${GUIDES_DIRNAME}/:
-  1. Markdown, backticked .md, and raw ${RAW_REPO_BASE_URL}/... pointers resolve (unresolved = 0).
+  1. Markdown, backticked .md, and raw <raw-base-url>/... pointers resolve (unresolved = 0; defaults via --raw-base-url, CHECK_PROMPTS_RAW_BASE_URL, git origin, GITHUB_REPOSITORY, or ${DEFAULT_RAW_REPO_BASE_URL}).
   2. Core spokes link in 1 hop from ${ROOT_FILENAME} (orphans = 0, chains = 0); ${VOCAB_DIRNAME}/ permits at most 1 concise ${ROOT_FILENAME} pointer to ${VOCAB_DIRNAME}/${CATALOG_FILENAME} (never deeper ${VOCAB_DIRNAME}/ targets), with controlled 3-hop ${VOCAB_DIRNAME}/${CATALOG_FILENAME} -> ${VOCAB_DIRNAME}/<domain>/${CATALOG_FILENAME} -> atomic ${VOCAB_DIRNAME}/<domain>/<slug>.md + Presets.
   3. Adapters use registered slugs, chains = 0, catalog entry in ${ADAPTERS_DIRNAME}/${CATALOG_FILENAME}, and ${ADAPTER_LOAD_TOKEN} in ${ROOT_FILENAME}.
   4. Starters are cataloged in ${STARTERS_DIRNAME}/${CATALOG_FILENAME}, sync ${SELF_CONTAINED_FILENAME}, and keep ${STANDALONE_UNIVERSAL_FILENAME} leak-free with exact ${ROOT_FILENAME} Core Invariants + Boundaries parity.
@@ -243,6 +245,11 @@ parse_args() {
         DENY_FILE="$2"
         shift 2
         ;;
+      --raw-base-url)
+        require_opt_arg "$1" "$#"
+        RAW_BASE_URL_OPT="$2"
+        shift 2
+        ;;
       --*) usage_err "unknown option: $1" ;;
       *)
         set_prompts_dir "$1" "unexpected positional argument: $1"
@@ -278,6 +285,33 @@ resolve_directories() {
   TASKS_DIR="$(resolve_sibling_dir "$TASKS_EXPLICIT" "$TASKS_DIR" "$TASKS_DIRNAME")"
   GUIDES_DIR="$(resolve_sibling_dir "$GUIDES_EXPLICIT" "$GUIDES_DIR" "$GUIDES_DIRNAME")"
   if [[ -n "$DENY_FILE" && ! -f "$DENY_FILE" ]]; then usage_err "deny file not found: $DENY_FILE"; fi
+  resolve_raw_base_url
+  load_taxonomy_set "$PROMPTS_DIR" card_stages VALID_CARD_STAGES
+}
+
+resolve_raw_base_url() {
+  local raw="" remote="" slug=""
+  if [[ -n "$RAW_BASE_URL_OPT" ]]; then
+    raw="$RAW_BASE_URL_OPT"
+  elif [[ -n "${CHECK_PROMPTS_RAW_BASE_URL:-}" ]]; then
+    raw="$CHECK_PROMPTS_RAW_BASE_URL"
+  else
+    remote="$(git -C "$repo_root" remote get-url origin 2>/dev/null || true)"
+    if [[ "$remote" =~ github\.com[:/]([^/]+/[^/[:space:]]+)$ ]]; then
+      slug="${BASH_REMATCH[1]}"
+      slug="${slug%.git}"
+    elif [[ -n "${GITHUB_REPOSITORY:-}" && "$GITHUB_REPOSITORY" =~ ^[^/[:space:]]+/[^/[:space:]]+$ ]]; then
+      slug="$GITHUB_REPOSITORY"
+    fi
+    if [[ -n "$slug" ]]; then
+      raw="https://raw.githubusercontent.com/${slug}/main"
+    else
+      raw="$DEFAULT_RAW_REPO_BASE_URL"
+    fi
+  fi
+  raw="${raw%/}"
+  [[ "$raw" =~ ^https?://[^[:space:]]+$ ]] || usage_err "invalid raw base URL: $raw"
+  RAW_REPO_BASE_URL="$raw"
 }
 
 collect_inventory() {
@@ -856,6 +890,7 @@ validate_isolation() {
   batch_grep_fail "" "$SHOUTING_RE" "all-caps shouting marker in" "${non_verbatim_md[@]}"
   local -a core_files=("${PROMPTS_MD[@]}" "${TASK_PROMPT_MD[@]}")
   check_vendor_leaks_files "" "vendor or tool reference in core file" "${core_files[@]}"
+  batch_grep_fail "i" "$STANDALONE_ORG_RE" "org or repository literal in" "${core_files[@]}" "${ADAPTER_MD[@]}"
   model_check_files+=("${core_files[@]}")
   for f in "${TASK_HARNESS_MD[@]}"; do
     slug="${f##*/}"

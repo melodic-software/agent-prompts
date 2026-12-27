@@ -510,7 +510,7 @@ describe("agent-prompts CLI live binary execution and dynamic reload", () => {
     }
   });
 
-  test("rejects task meta.yaml references that escape the task directory via ../ or symlinks", () => {
+  test("rejects task files that escape the task directory via symlinks", () => {
     const tmpRepo = fs.mkdtempSync(path.join(os.tmpdir(), "agent-prompts-cli-escape-"));
     const outsideFile = path.join(os.tmpdir(), `agent-prompts-outside-${Date.now()}.txt`);
     try {
@@ -519,16 +519,10 @@ describe("agent-prompts CLI live binary execution and dynamic reload", () => {
       const taskItem = sharedManifest.prompts.find((item) => item.kind === "task");
       assert.ok(taskItem);
       const taskDir = path.join(tmpRepo, "tasks", taskItem.slug);
-      const metaPath = path.join(taskDir, "meta.yaml");
+      const promptPath = path.join(taskDir, taskItem.primaryFile);
 
-      fs.writeFileSync(metaPath, "references:\n  - ../../README.md\n", "utf8");
-      const traversalRes = runBin(["--repo", tmpRepo, "list", "tasks"], os.tmpdir());
-      assert.equal(traversalRes.code, EXIT_ERROR);
-      assert.match(traversalRes.stderr, /Path escapes task directory/);
-
-      const escapingLink = path.join(taskDir, "escape-link.md");
-      fs.symlinkSync(outsideFile, escapingLink);
-      fs.writeFileSync(metaPath, "references:\n  - escape-link.md\n", "utf8");
+      fs.rmSync(promptPath);
+      fs.symlinkSync(outsideFile, promptPath);
       const symlinkRes = runBin(["--repo", tmpRepo, "list", "tasks"], os.tmpdir());
       assert.equal(symlinkRes.code, EXIT_ERROR);
       assert.match(symlinkRes.stderr, /Path escapes task directory/);

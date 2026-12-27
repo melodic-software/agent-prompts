@@ -7,7 +7,6 @@ import { useCopiedKey, usePopover } from "../state/uiHooks.ts";
 import { Icon } from "./Icons.tsx";
 import { InlineCodeText } from "./MarkdownContent.tsx";
 import { SearchField } from "./SearchField.tsx";
-import { SwitchRow } from "./Switch.tsx";
 
 interface CatalogViewProps {
   readonly prompts: readonly PromptItem[];
@@ -15,14 +14,12 @@ interface CatalogViewProps {
   readonly search: string;
   readonly category: string;
   readonly sort: SortMode;
-  readonly showDeprecated: boolean;
   readonly page: number;
   readonly pageSize: number;
   readonly pinned: ReadonlySet<string>;
   readonly onSearchChange: (value: string) => void;
   readonly onCategoryChange: (value: string) => void;
   readonly onSortChange: (value: SortMode) => void;
-  readonly onToggleDeprecated: () => void;
   readonly onPageChange: (page: number) => void;
   readonly onOpenPrompt: (slug: string) => void;
   readonly onTogglePin: (slug: string) => void;
@@ -67,7 +64,6 @@ function CatalogCard(props: CatalogCardProps) {
               {paramCount} param{paramCount === 1 ? "" : "s"}
             </span>
           ) : null}
-          {item.status === "deprecated" ? <span className="tag tag-warn">Deprecated</span> : null}
           {item.isLocal ? <span className="tag tag-warn">Local</span> : null}
         </div>
 
@@ -107,14 +103,12 @@ export function CatalogView(props: CatalogViewProps) {
     search,
     category,
     sort,
-    showDeprecated,
     page,
     pageSize,
     pinned,
     onSearchChange,
     onCategoryChange,
     onSortChange,
-    onToggleDeprecated,
     onPageChange,
     onOpenPrompt,
     onTogglePin,
@@ -133,16 +127,11 @@ export function CatalogView(props: CatalogViewProps) {
         search,
         category,
         sort,
-        showDeprecated,
         pinned,
       }),
-    [prompts, search, category, sort, showDeprecated, pinned],
+    [prompts, search, category, sort, pinned],
   );
   const categories = useMemo(() => getCategories(prompts, pinned), [prompts, pinned]);
-  const hasDeprecatedItems = useMemo(
-    () => prompts.some((p) => p.status === "deprecated"),
-    [prompts],
-  );
   const paged = useMemo(() => paginateItems(filtered, page, pageSize), [filtered, page, pageSize]);
   const trimmedSearch = search.trim();
   const emptyMessage = trimmedSearch
@@ -217,14 +206,6 @@ export function CatalogView(props: CatalogViewProps) {
                 <option value="updated">Recently updated</option>
               </select>
             </div>
-
-            {hasDeprecatedItems ? (
-              <SwitchRow
-                title="Show deprecated"
-                checked={showDeprecated}
-                onToggle={onToggleDeprecated}
-              />
-            ) : null}
           </div>
         </div>
       </search>

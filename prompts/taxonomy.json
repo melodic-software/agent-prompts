@@ -1,0 +1,40 @@
+{
+  "cardStages": {
+    "lifecycle": ["0 Discover", "1 Prototype", "2 Design", "3 Implement", "4 Verify", "5 Deliver"],
+    "anytime": "Anytime"
+  },
+  "vocabFamilies": [
+    {
+      "slug": "product-experience",
+      "label": "Product Experience",
+      "description": "Product viability, human interaction, interface copy, and visual direction"
+    },
+    {
+      "slug": "software-craft",
+      "label": "Software Craft",
+      "description": "Software architecture, engineering, quality verification, and artificial intelligence"
+    },
+    {
+      "slug": "platform-infrastructure",
+      "label": "Platform Infrastructure",
+      "description": "Data systems, computing systems, production operations, and security"
+    },
+    {
+      "slug": "creative-media",
+      "label": "Creative Media",
+      "description": "Computer graphics, video production, audio craft, game craft, and game mechanics"
+    }
+  ],
+  "vocabScopes": [
+    "Universal",
+    "Web",
+    "Backend",
+    "Distributed",
+    "Realtime",
+    "AI",
+    "2D",
+    "3D",
+    "XR",
+    "Media"
+  ]
+}

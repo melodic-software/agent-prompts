@@ -12,7 +12,6 @@ interface QuickPickerDialogProps {
   readonly prompts: readonly PromptItem[];
   readonly selectedSlug: string;
   readonly inComposer: boolean;
-  readonly showDeprecated: boolean;
   readonly onClose: () => void;
   readonly onSelect: (slug: string) => void;
 }
@@ -27,7 +26,7 @@ function nextPickerIndex(key: string, current: number, total: number): number | 
 }
 
 export function QuickPickerDialog(props: QuickPickerDialogProps) {
-  const { open, prompts, selectedSlug, inComposer, showDeprecated, onClose, onSelect } = props;
+  const { open, prompts, selectedSlug, inComposer, onClose, onSelect } = props;
   const inputRef = useRef<HTMLInputElement>(null);
   const listRef = useRef<HTMLDivElement>(null);
   const [query, setQuery] = useState("");
@@ -44,14 +43,10 @@ export function QuickPickerDialog(props: QuickPickerDialogProps) {
 
   const filtered = useMemo(() => {
     const terms = parseSearchTerms(query);
-    return prompts.filter((p) => {
-      if (!showDeprecated && p.status === "deprecated") return false;
-      return matchesSearchTerms(
-        [p.title, p.category, p.summary, ...p.params.map((x) => x.name)],
-        terms,
-      );
-    });
-  }, [prompts, query, showDeprecated]);
+    return prompts.filter((p) =>
+      matchesSearchTerms([p.title, p.category, p.summary, ...p.params.map((x) => x.name)], terms),
+    );
+  }, [prompts, query]);
 
   const safeIndex = Math.min(activeIndex, filtered.length - 1);
   const activeOption = filtered[safeIndex];

@@ -42,7 +42,6 @@ interface ComposerViewProps {
   readonly pinned: ReadonlySet<string>;
   readonly search: string;
   readonly sort: SortMode;
-  readonly showDeprecated: boolean;
   readonly renderView: RenderView;
   readonly railOpen: boolean;
   readonly sessionDefaultsOpen: boolean;
@@ -70,33 +69,6 @@ interface ComposerViewProps {
   readonly onBrowseVocabulary: () => void;
 }
 
-function DeprecationCallout({
-  item,
-  onSelectPrompt,
-}: {
-  readonly item: PromptItem;
-  readonly onSelectPrompt: (slug: string) => void;
-}) {
-  if (item.status !== "deprecated") return null;
-  const replacement = item.supersededBy;
-  return (
-    <div className="callout" data-testid="deprecation-callout">
-      <div>
-        <strong>Deprecated:</strong> {item.deprecationNote ?? "Superseded by a newer prompt."}
-      </div>
-      {replacement ? (
-        <button
-          type="button"
-          className="btn btn-secondary btn-sm"
-          onClick={() => onSelectPrompt(replacement)}
-        >
-          Open replacement
-        </button>
-      ) : null}
-    </div>
-  );
-}
-
 export function ComposerView(props: ComposerViewProps) {
   const {
     manifest,
@@ -113,7 +85,6 @@ export function ComposerView(props: ComposerViewProps) {
     pinned,
     search,
     sort,
-    showDeprecated,
     renderView,
     railOpen,
     sessionDefaultsOpen,
@@ -170,11 +141,10 @@ export function ComposerView(props: ComposerViewProps) {
             search,
             category: "All",
             sort,
-            showDeprecated,
             pinned,
           })
         : [],
-    [railOpen, prompts, search, sort, showDeprecated, pinned],
+    [railOpen, prompts, search, sort, pinned],
   );
   const attachedNonLocalSlugs = useMemo(
     () => attachedVocabs.filter((v) => !v.isLocal).map((v) => v.slug),
@@ -246,8 +216,6 @@ export function ComposerView(props: ComposerViewProps) {
               void onCopyText(assembled.text, undefined, () => markCopied("prompt"))
             }
           />
-
-          <DeprecationCallout item={item} onSelectPrompt={onSelectPrompt} />
 
           <SessionDefaultsCard
             manifest={manifest}

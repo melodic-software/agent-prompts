@@ -49,14 +49,12 @@ export function filterAndSortPrompts(options: {
   readonly search: string;
   readonly category: string;
   readonly sort: SortMode;
-  readonly showDeprecated: boolean;
   readonly pinned: ReadonlySet<string>;
 }): PromptItem[] {
-  const { prompts, search, category, sort, showDeprecated, pinned } = options;
+  const { prompts, search, category, sort, pinned } = options;
   const terms = parseSearchTerms(search);
 
   const filtered = prompts.filter((p) => {
-    if (!showDeprecated && p.status === "deprecated") return false;
     if (category === "Pinned" && !pinned.has(p.slug)) return false;
     if (category !== "All" && category !== "Pinned" && p.category !== category) return false;
     return matchesSearchTerms(

@@ -53,33 +53,21 @@ describe("markdown rendering", () => {
 });
 
 describe("catalog filtering and pagination", () => {
-  test("uses all-word matching and hides deprecated items unless toggled", () => {
-    const withDeprecated = [
-      ...manifest.prompts,
-      {
-        ...manifest.prompts[0],
-        slug: "old-item",
-        title: "Old deprecated item",
-        status: "deprecated",
-      },
-    ];
-
-    const activeOnly = filterAndSortPrompts({
-      prompts: withDeprecated,
+  test("uses all-word matching and honors pinned ordering", () => {
+    const pinnedFirst = filterAndSortPrompts({
+      prompts: manifest.prompts,
       search: "",
       category: "All",
       sort: "pinned",
-      showDeprecated: false,
       pinned: new Set(["ablate-agent-text"]),
     });
-    assert.ok(!activeOnly.some((p) => p.slug === "old-item"));
+    assert.equal(pinnedFirst[0]?.slug, "ablate-agent-text");
 
     const multiWord = filterAndSortPrompts({
-      prompts: withDeprecated,
+      prompts: manifest.prompts,
       search: "ablate replicates",
       category: "All",
       sort: "az",
-      showDeprecated: false,
       pinned: new Set(),
     });
     assert.equal(multiWord.length, 1);

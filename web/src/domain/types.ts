@@ -28,11 +28,6 @@ export interface ParamSpec {
   readonly presets: readonly string[];
 }
 
-interface PromptReference {
-  readonly path: string;
-  readonly content: string;
-}
-
 export interface PromptItem {
   readonly slug: string;
   readonly kind: "general" | "task" | "workflow";
@@ -40,9 +35,6 @@ export interface PromptItem {
   readonly summary: string;
   readonly category: string;
   readonly slot: string;
-  readonly status: "active" | "deprecated";
-  readonly supersededBy: string | null;
-  readonly deprecationNote: string | null;
   readonly sourceLabel: string;
   readonly sourceUrl: string;
   readonly updatedAt: string;
@@ -54,7 +46,6 @@ export interface PromptItem {
   readonly verbatimMd: string | null;
   readonly harnesses: Readonly<Record<string, string>>;
   readonly params: readonly ParamSpec[];
-  readonly references: readonly PromptReference[];
   readonly isLocal?: boolean;
 }
 
