@@ -20,10 +20,13 @@
 - Salted memory-hard password KDFs (Argon2id, scrypt)
 - Work-factor and cost-parameter tuning
 - Per-record random salts and peppers
+- Domain separation
+
+## Cryptographic Randomness
+
 - Cryptographically Secure PRNGs (CSPRNG)
 - Entropy sources
 - Nonce / IV uniqueness and reuse hazards
-- Domain separation
 
 ## Public Key Infrastructure
 
@@ -33,6 +36,9 @@
 - Certificate revocation (CRL, OCSP stapling, short-lived certs)
 - Certificate Transparency
 - Certificate pinning tradeoffs
+
+## Cryptographic Protocols
+
 - Perfect Forward Secrecy (PFS)
 - Post-compromise security
 - Hybrid classical and post-quantum key exchange and signatures (ML-KEM, ML-DSA)

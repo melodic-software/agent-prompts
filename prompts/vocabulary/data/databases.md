@@ -58,7 +58,7 @@
 - Streaming and chunking
 - Connection pooling and prepared statements
 - Materialized views
-- Normalization vs. denormalization (1NF–BCNF)
+- Normalization vs. denormalization (1NF–BCNF normal forms vs. controlled redundancy)
 - Natural vs. surrogate keys
 
 ## Horizontal Partitioning

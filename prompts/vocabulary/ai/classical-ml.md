@@ -27,7 +27,7 @@
 
 ## Probability Calibration
 
-- Proper scoring rules and quantile pinball loss (log-loss, Brier)
+- Quantile pinball loss and proper scoring rules (log-loss, Brier)
 - Probability calibration (Platt scaling, isotonic, reliability diagrams)
 - Calibration diagnostics (Expected Calibration Error ECE, Brier split)
 - Conformal prediction intervals with finite-sample coverage guarantees

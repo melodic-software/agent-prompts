@@ -21,7 +21,7 @@
 
 - Multi-level hardware page tables, walks, and ASID/PCID address tags
 - Cross-core TLB shootdown IPIs on `munmap` and permission transitions
-- Demand paging and CoW fault storms (minor soft vs. major disk page faults)
+- CoW fault storms and demand paging (minor soft vs. major disk page faults)
 - Transparent vs. explicit huge pages and compaction stalls (`2 MiB` / `1 GiB`)
 - Unified page cache, anonymous vs. file-backed pages, and LRU reclamation
 - Memory overcommit accounting, swap thrashing, and OOM-killer scoring

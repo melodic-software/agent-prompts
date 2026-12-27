@@ -5,7 +5,7 @@
 - Soundness vs. completeness tradeoffs
 - False positives vs. false negatives (precision vs. recall)
 - Intraprocedural vs. interprocedural dataflow analysis
-- Control-flow graph and call-graph precision (CFG, CHA, RTA, k-CFA)
+- Control-flow graph / CFG and call-graph precision (CHA, RTA, k-CFA)
 - Points-to and alias analysis (Andersen inclusion-based vs. Steensgaard unification-based)
 - Taint analysis (source-to-sink tracking and sanitizers)
 - Reachability, liveness, and dead-code analysis

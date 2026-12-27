@@ -10,7 +10,7 @@
 - Incremental rebuild minimality (re-executing strictly dirty dependents)
 - Early cutoff (output-hash change suppression halting downstream rebuilds)
 - Content-addressed action digests vs. filesystem mtime invalidation
-- Verifying traces vs. constructive remote traces (hash-checked replay vs. rule-reconstructed remote traces)
+- Verifying traces vs. constructive remote traces (hash-checked up-to-dateness vs. stored outputs fetched without re-running the rule)
 - Demand-driven query memoization and self-adjusting build computation
 - Dynamic dependency discovery (compiler depfiles and header-scan tracking)
 - Action-graph caching vs. artifact-graph caching separation

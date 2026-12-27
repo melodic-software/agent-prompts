@@ -12,6 +12,7 @@
 - Test size taxonomy (small, medium, large resource boundaries)
 - Test Pyramid, Testing Trophy, and Testing Honeycomb
 - Regression gates
+- Executable architecture tests and evolutionary fitness functions
 
 ## Test Doubles
 
@@ -19,13 +20,15 @@
 - Managed vs. unmanaged out-of-process dependencies
 - Ephemeral containerized dependencies for real-infrastructure integration tests
 
-## Contract Characterization Testing
+## Characterization Testing
 
 - Characterization tests (pinning legacy behavior)
 - Approval testing and scrubbed golden / snapshot tests
+
+## Contract Testing
+
 - Consumer-driven contract testing and provider verification
 - Schema evolution compatibility (backward, forward, full, transitive)
-- Executable architecture tests and evolutionary fitness functions
 
 ## Test-Driven Craft
 

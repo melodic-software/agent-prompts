@@ -42,7 +42,7 @@
 - Area-vs.-radius scaling honesty
 - Overplotting mitigation (opacity, jitter, hexbin, contour)
 - Solid hairline gridlines vs. dashed lines reserved for projections and thresholds
-- Direct labeling with overflow-safe selective suppression (over distant legends)
+- Direct labeling over distant legends with overflow-safe selective suppression
 - Narrative annotation layers
 - Data freshness and provenance footers (as-of timestamp, refresh cadence, source)
 - Tabular lining numerals on axis ticks, tooltips, and live KPI readouts (`tabular-nums`; anti-jitter alignment)

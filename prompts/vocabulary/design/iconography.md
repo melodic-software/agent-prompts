@@ -39,7 +39,7 @@
 - Morph-compatible path topology (matched subpath count, anchor count, and winding direction for vector state transitions)
 - Zero residual transform matrices (baked translations, rotations, and scale flips directly in path coordinates)
 - `currentColor` stroke and fill inheritance with CSS custom-property hooks for multi-tone theming
-- SVG `<symbol>` sprite sheets with `<use>` encapsulation vs. tree-shakeable inline vector bundling (same-origin/Shadow DOM styling limits)
+- SVG `<symbol>` sprite sheets with `<use>` encapsulation vs. tree-shakeable inline vector bundling (`<use>` carries same-origin/Shadow DOM styling limits)
 - CSS `mask-image` monochrome icon delivery (minimal DOM and Shadow DOM safety; requires system-color fill for forced-colors survival)
 - Variable symbol font axes (registered OpenType `wght`/`opsz` and custom grade/fill axes vs. static icon-font rendering and FOUT liabilities)
 - Automated SVG build optimization (coordinate precision quantization, `<defs>`/`id` collision prefixing, stripping editor metadata and hardcoded fills)

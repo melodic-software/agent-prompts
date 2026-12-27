@@ -5,7 +5,7 @@
 - Problem statement and locked success criteria
 - Specification by Example and Example Mapping
 - Behavior-Driven Development (Given / When / Then acceptance criteria)
-- User stories and job stories (INVEST quality criteria)
+- Job stories and user stories meeting INVEST quality criteria
 - Use cases and actor–goal interaction tables
 - Acceptance criteria and definition of done
 - State-transition and decision-table specifications

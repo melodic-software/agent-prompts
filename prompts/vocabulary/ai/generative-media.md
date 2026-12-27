@@ -5,7 +5,7 @@
 - Pixel-space vs. latent-space diffusion and VAE latent compression
 - VAE channel capacity, fine-detail artifacts, and tiled decoding
 - Flow matching and rectified-flow straight ODE velocity trajectories
-- Diffusion Transformers vs. U-Net denoising backbones (DiT / MMDiT)
+- U-Net vs. Diffusion Transformer denoising backbones (convolutional vs. DiT / MMDiT)
 - Noise schedules (linear, cosine, log-SNR, resolution-shifted steps)
 - Deterministic ODE vs. stochastic SDE solvers (DDIM, Euler, DPM++)
 - Few-step consistency, adversarial, and trajectory distillation

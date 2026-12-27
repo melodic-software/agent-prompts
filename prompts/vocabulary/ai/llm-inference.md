@@ -6,14 +6,14 @@
 - Arithmetic intensity and hardware roofline regimes per inference phase
 - Time to First Token / TTFT vs. prefill queuing delay
 - Time Per Output Token and Inter-Token Latency jitter (TPOT, ITL)
-- Goodput vs. raw token throughput (SLO-compliant request throughput)
+- Goodput vs. raw token throughput (SLO-compliant requests vs. all generated tokens)
 - Throughput-vs.-latency Pareto frontier across dynamic batch sizes
 - Active- vs. total-parameter bandwidth in Mixture-of-Experts (MoE)
 - Prompt- and output-length variance skewing serving tail latency
 
 ## Request Scheduling
 
-- Continuous batching replacing static batch padding (iteration-level)
+- Iteration-level continuous batching replacing static batch padding
 - Chunked prefill interleaving long prompts with active decode steps
 - Prefill-decode disaggregation and high-bandwidth KV transfer (P/D)
 - Radix-tree automatic prefix caching and prefix-aware request routing
