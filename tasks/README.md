@@ -28,14 +28,17 @@ Closed category set: `Code Quality`, `Performance`, `Testing`, `UX & Copy`, `Age
 | [audit-design-ux-dx](audit-design-ux-dx/README.md) | UX & Copy | Task | `prompt.md` | `SCOPE`, `DOMAINS`, `DESIGN_SYSTEM`, `OUTPUT_MODE` | None | Original (`agent-prompts`) |
 | [audit-hot-path-queries](audit-hot-path-queries/README.md) | Performance | Task | `prompt.md`, `verbatim.md` | `SCOPE`, `DATA_STORE`, `OUTPUT_MODE` | None | Mohak Bajaj (`@MohakBajaj5`) |
 | [audit-unbounded-queries](audit-unbounded-queries/README.md) | Performance | Task | `prompt.md`, `verbatim.md` | `SCOPE`, `PAGINATION_STYLE`, `MAX_PAGE_SIZE`, `SEED_ROW_COUNT`, `OUTPUT_MODE` | None | Mohak Bajaj (`@MohakBajaj5`) |
+| [build-formal-verification-skill](build-formal-verification-skill/README.md) | Testing | Task | `prompt.md`, `verbatim.md` | `TARGET_SCOPE`, `PROPERTY`, `MODE`, `OUTPUT_MODE` | None | Lauren Tan (`@poteto`) / `pstack` |
 | [build-run-verification-skill](build-run-verification-skill/README.md) | Testing | Task | `prompt.md` | `TARGET_SCOPE`, `OUTPUT_FORMAT`, `MODE` | None | Original (`agent-prompts`) |
 | [drain-repository-backlog](drain-repository-backlog/README.md) | Backlog | Task | `prompt.md` | `TARGET`, `WORK_SCOPE`, `STALE_PR_POLICY`, `WORK_ITEM_FILTER`, `UNCLEAR_ITEM_ACTION`, `DELIVERY_MODE`, `HARNESS_OVERLAY` | `antigravity`, `claude-code` | Original (`agent-prompts`) |
 | [eliminate-layout-shifts](eliminate-layout-shifts/README.md) | UX & Copy | Task | `prompt.md`, `verbatim.md` | `APP_TARGET`, `VIEWPORTS`, `NETWORK_PROFILE`, `OUTPUT_MODE`, `HARNESS_OVERLAY` | `antigravity`, `claude-code` | Emil Kowalski (`@emilkowalski`) |
 | [encode-recurring-mistakes](encode-recurring-mistakes/README.md) | Agent Ops | Task | `prompt.md`, `verbatim.md` | `SCOPE`, `HISTORY_WINDOW`, `MIN_OCCURRENCES`, `OUTPUT_MODE` | None | Lauren Tan (`@poteto`) / `pstack` |
 | [execute-vocabulary-backlog](execute-vocabulary-backlog/README.md) | Agent Ops | Task | `prompt.md` | `SCOPE`, `VOCABULARY_REFS`, `TRACKER_MODE`, `EXECUTION_MODE`, `DESIGN_SYSTEM_POSTURE` | None | Original (`agent-prompts`) |
+| [hillclimb-metric](hillclimb-metric/README.md) | Performance | Task | `prompt.md` | `METRIC`, `TARGET`, `WORKLOAD`, `REGRESSION_GATE`, `OUTPUT_MODE`, `HARNESS_OVERLAY` | `antigravity`, `claude-code`, `cursor` | Lauren Tan (`@poteto`) / `pstack` |
 | [interrogate-change](interrogate-change/README.md) | Code Quality | Task | `prompt.md`, `verbatim.md` | `TARGET_CHANGE`, `ADVERSARY_COUNT`, `OUTPUT_MODE`, `HARNESS_OVERLAY` | `antigravity`, `claude-code`, `cursor` | Lauren Tan (`@poteto`) / `pstack` |
 | [iterate-visual-craft](iterate-visual-craft/README.md) | UX & Copy | Task | `prompt.md` | `TARGET_DELIVERABLE`, `EXECUTION_BUDGET`, `MAX_CRITIQUE_ROUNDS`, `REFERENCE_ARTIFACTS`, `OUTPUT_MODE` | None | Alex Albert / Addy Osmani (adapted from [claude.dev Playbook](https://claude.dev/blog/getting-the-most-out-of-opus-5-6/)) |
 | [optimize-slow-tests](optimize-slow-tests/README.md) | Testing | Task | `prompt.md`, `verbatim.md` | `SCOPE`, `TOP_N`, `OUTPUT_MODE` | None | Chris (`@_khrus`) |
+| [polish-technical-writing](polish-technical-writing/README.md) | UX & Copy | Task | `prompt.md` | `SCOPE`, `DOC_MODE`, `OUTPUT_MODE` | None | Lauren Tan (`@poteto`) / `pstack` |
 | [prune-low-value-tests](prune-low-value-tests/README.md) | Testing | Task | `prompt.md`, `verbatim.md` | `SCOPE`, `OUTPUT_MODE` | None | Pontus Abrahamsson (`@pontusab`) |
 | [reframe-problem-vocabulary](reframe-problem-vocabulary/README.md) | Agent Ops | Task | `prompt.md`, `verbatim.md` | `SCOPE`, `TERM_COUNT`, `NEIGHBOR_FIELDS`, `OUTPUT_MODE` | None | Lauren Tan (`@poteto`) / `pstack` |
 | [research-topic-verified](research-topic-verified/README.md) | Agent Ops | Task | `prompt.md` | `RESEARCH_QUESTION`, `DECISION_CONTEXT`, `RECENCY_WINDOW` | None | Original (`agent-prompts`) |
@@ -45,6 +48,7 @@ Closed category set: `Code Quality`, `Performance`, `Testing`, `UX & Copy`, `Age
 | [sharpen-prompt](sharpen-prompt/README.md) | Agent Ops | Task | `prompt.md`, `verbatim.md` | `DRAFT_PROMPT`, `PROTOTYPE_EXPERIMENTS` | None | Lauren Tan (`@poteto`) / `pstack` |
 | [simplify-repository](simplify-repository/README.md) | Code Quality | Task | `prompt.md` | `SCOPE`, `INCLUDE_DOCS`, `VERIFY_LEVEL`, `DELIVERY_MODE`, `HARNESS_OVERLAY` | `antigravity`, `claude-code` | Original (`agent-prompts`) |
 | [tighten-copywriting](tighten-copywriting/README.md) | UX & Copy | Task | `prompt.md`, `verbatim.md` | `SCOPE`, `AUDIENCE`, `OUTPUT_MODE` | None | Dave Jeffery (`@DaveJ`) |
+| [vet-benchmark-claim](vet-benchmark-claim/README.md) | Performance | Task | `prompt.md`, `verbatim.md` | `CLAIM`, `BENCHMARK_SCOPE`, `RUNS_PER_SIDE`, `MODE` | None | Lauren Tan (`@poteto`) / `pstack` |
 
 ## Usage Notes
 
