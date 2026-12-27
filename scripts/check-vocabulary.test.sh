@@ -8,6 +8,7 @@ REPO_ROOT="$(cd -- "$SCRIPT_DIR/.." && pwd)"
 readonly REPO_ROOT
 readonly VALIDATOR="$SCRIPT_DIR/check-vocabulary.sh"
 
+# shellcheck source=check-test-lib.sh disable=SC1091  # outside-limit: standalone shellcheck runs without -x and cannot follow SCRIPT_DIR sources: https://www.shellcheck.net/wiki/SC1091
 source "$SCRIPT_DIR/check-test-lib.sh"
 
 make_vocab_fixture() {
@@ -427,7 +428,7 @@ test_graph_and_reachability_rules() {
   dir="$(run_case_dir isolated-in-deg-zero)"
   add_design_slice "$dir" "layout" "Layout" "Spatial rhythm"
   replace_literal_in_file "$dir/prompts/vocabulary/README.md" '| 2 | Typography' '| 3 | Typography'
-  replace_literal_in_file "$dir/prompts/vocabulary/README.md" '`typography`, `color-design`, `usability`' '`typography`, `color-design`, `usability`, `layout`'
+  replace_literal_in_file "$dir/prompts/vocabulary/README.md" "\`typography\`, \`color-design\`, \`usability\`" "\`typography\`, \`color-design\`, \`usability\`, \`layout\`"
   assert_fail_match "slice with in_deg == 0 fails" \
     "isolated vocabulary slice 'layout'.*has in_deg=0" \
     --prompts-dir "$dir/prompts"
@@ -435,7 +436,7 @@ test_graph_and_reachability_rules() {
   dir="$(run_case_dir unreachable-slice)"
   add_design_slice "$dir" "layout" "Layout" "Spatial rhythm"
   replace_literal_in_file "$dir/prompts/vocabulary/README.md" '| 2 | Typography' '| 3 | Typography'
-  replace_literal_in_file "$dir/prompts/vocabulary/design/README.md" '`color-design`, `usability`' '`color-design`, `usability`, `layout`'
+  replace_literal_in_file "$dir/prompts/vocabulary/design/README.md" "\`color-design\`, \`usability\`" "\`color-design\`, \`usability\`, \`layout\`"
   assert_fail_match "slice unreachable from flows/*.md and Presets fails" \
     "unreachable vocabulary slice 'layout'" \
     --prompts-dir "$dir/prompts"
@@ -443,7 +444,7 @@ test_graph_and_reachability_rules() {
   dir="$(run_case_dir reached-only-via-modifier)"
   add_design_slice "$dir" "layout" "Layout" "Spatial rhythm"
   replace_literal_in_file "$dir/prompts/vocabulary/README.md" '| 2 | Typography' '| 3 | Typography'
-  replace_literal_in_file "$dir/prompts/vocabulary/design/README.md" '`color-design`, `usability`' '`color-design`, `usability`, `layout`'
+  replace_literal_in_file "$dir/prompts/vocabulary/design/README.md" "\`color-design\`, \`usability\`" "\`color-design\`, \`usability\`, \`layout\`"
   replace_literal_in_file "$dir/prompts/vocabulary/flows/web-application.md" '(Stages 1, 4):** [usability](../ux/usability.md)' '(Stages 1, 4):** [usability](../ux/usability.md), [layout](../design/layout.md)'
   assert_pass "slice reached via flow modifier with in_deg >= 1 passes" \
     --prompts-dir "$dir/prompts"
@@ -500,7 +501,7 @@ EOF
 
   dir="$(run_case_dir global-slug-collision)"
   printf '# Duplicate Typography\n\n## Core\n\n- Distinct bullet\n' >"$dir/prompts/vocabulary/ux/typography.md"
-  insert_after_literal_in_file "$dir/prompts/vocabulary/ux/README.md" 'usability.md' '| Typography | [typography.md](typography.md) | Web | `usability` | Duplicate slug |'
+  insert_after_literal_in_file "$dir/prompts/vocabulary/ux/README.md" 'usability.md' "| Typography | [typography.md](typography.md) | Web | \`usability\` | Duplicate slug |"
   replace_literal_in_file "$dir/prompts/vocabulary/README.md" '| 1 | Usability' '| 2 | Usability'
   assert_fail_match "global slug collision across two domains fails" \
     "duplicate vocabulary slug 'typography' across domains" \
@@ -535,13 +536,13 @@ test_domain_subindex_tables_and_related() {
     --prompts-dir "$dir/prompts"
 
   dir="$(run_case_dir unknown-related-slug)"
-  replace_literal_in_file "$dir/prompts/vocabulary/design/README.md" '`usability` | Type scales' '`nonexistent-slug` | Type scales'
+  replace_literal_in_file "$dir/prompts/vocabulary/design/README.md" "\`usability\` | Type scales" "\`nonexistent-slug\` | Type scales"
   assert_fail_match "unknown Related slug in domain README.md fails" \
     "unknown Related vocabulary slug 'nonexistent-slug'" \
     --prompts-dir "$dir/prompts"
 
   dir="$(run_case_dir self-referential-related)"
-  replace_literal_in_file "$dir/prompts/vocabulary/design/README.md" '`color-design`, `usability`' '`typography`, `usability`'
+  replace_literal_in_file "$dir/prompts/vocabulary/design/README.md" "\`color-design\`, \`usability\`" "\`typography\`, \`usability\`"
   assert_fail_match "self-referential Related slug in domain README.md fails" \
     "self-referential Related slug 'typography'" \
     --prompts-dir "$dir/prompts"
@@ -550,6 +551,14 @@ test_domain_subindex_tables_and_related() {
   replace_literal_in_file "$dir/prompts/vocabulary/design/README.md" '## Vocabulary Index' ''
   assert_fail_match "domain README with H3 before H2 fails MD001" \
     "heading level skip \(MD001" \
+    --prompts-dir "$dir/prompts"
+
+  dir="$(run_case_dir empty-zero-byte-domain-readme)"
+  mkdir -p "$dir/prompts/vocabulary/empty-domain"
+  : >"$dir/prompts/vocabulary/empty-domain/README.md"
+  insert_after_literal_in_file "$dir/prompts/vocabulary/README.md" 'ux/README.md' '| Empty Domain | Product Experience | [empty-domain/README.md](empty-domain/README.md) | 0 | Placeholder |'
+  assert_fail_match "zero-byte domain README fails missing H1 check" \
+    "missing # H1 title in .*vocabulary/empty-domain/README\.md" \
     --prompts-dir "$dir/prompts"
 }
 
@@ -561,19 +570,19 @@ test_presets_root_and_domain_local() {
     --prompts-dir "$dir/prompts"
 
   dir="$(run_case_dir preset-root-unknown-slug)"
-  replace_literal_in_file "$dir/prompts/vocabulary/README.md" '`color-design`' '`missing-domain`'
+  replace_literal_in_file "$dir/prompts/vocabulary/README.md" "\`color-design\`" "\`missing-domain\`"
   assert_fail_match "unknown slug in root ## Presets fails" \
     "unknown vocabulary preset slug 'missing-domain'" \
     --prompts-dir "$dir/prompts"
 
   dir="$(run_case_dir preset-root-empty-col)"
-  replace_literal_in_file "$dir/prompts/vocabulary/README.md" '`typography`, `color-design`, `usability`' ''
+  replace_literal_in_file "$dir/prompts/vocabulary/README.md" "\`typography\`, \`color-design\`, \`usability\`" ''
   assert_fail_match "empty Vocabularies column in root ## Presets fails" \
     "preset row missing vocabulary slugs" \
     --prompts-dir "$dir/prompts"
 
   dir="$(run_case_dir preset-domain-local-broken-slug)"
-  replace_literal_in_file "$dir/prompts/vocabulary/ux/README.md" '`usability`, `typography`' '`usability`, `ghost-slug`'
+  replace_literal_in_file "$dir/prompts/vocabulary/ux/README.md" "\`usability\`, \`typography\`" "\`usability\`, \`ghost-slug\`"
   assert_fail_match "broken slug in domain-local ## Presets fails" \
     "unknown vocabulary preset slug 'ghost-slug'" \
     --prompts-dir "$dir/prompts"

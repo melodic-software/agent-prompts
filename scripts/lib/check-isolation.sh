@@ -5,7 +5,7 @@ readonly STANDALONE_URL_RE='https?://'
 readonly STANDALONE_ORG_RE='\b(melodic-software|agent-prompts)\b'
 readonly Q1_ORG_TOOLS_RE='(\b(gh[[:space:]]+preflight|host-inspect|automation\.json)\b|\bcloud-delegate([[:space:]`"'\''/,;:)]|\.([^m]|$)|$))'
 readonly Q1_VENDOR_TYPES_RE='\b(Amazon[[:space:]]+S3|AWS[[:space:]]+S3|S3[A-Z][A-Za-z0-9]+|Stripe[A-Z][A-Za-z0-9]*)\b'
-readonly Q1_CLR_TOKENS_RE='(\b(ImmutableArray|ReadOnlySpan|FrozenSet|FrozenDictionary|ArgumentOutOfRangeException|UnreachableException)\b|`nameof`)'
+readonly Q1_CLR_TOKENS_RE="(\\b(ImmutableArray|ReadOnlySpan|FrozenSet|FrozenDictionary|ArgumentOutOfRangeException|UnreachableException)\\b|\`nameof\`)"
 readonly MODEL_TOKENS_RE='\b(opus|sonnet|haiku|fable|mythos|gpt([0-9.-][0-9a-z.-]*)?|o[134](-mini|-pro)?|flash-lite|llama[0-9.-]*|qwen[0-9.-]*|deepseek|mistral|grok-[0-9][0-9a-z.-]*|codex-[0-9][0-9a-z.-]*|claude-[a-z]+-[0-9][0-9a-z.-]*|claude-[0-9][0-9a-z.-]*|gemini-[0-9][0-9a-z.-]*|gemini-(flash|pro|ultra|exp)[0-9a-z.-]*)\b'
 readonly HOST_PATH_RE='([/](home|Users)[/][A-Za-z0-9._-]+|(^|[^[:alnum:]_.:-])[/]root[/]|[A-Za-z]:[\\]Users[\\][A-Za-z0-9._-]+|[/]mnt[/][a-z][/]Users[/]|\b100\.(6[4-9]|[7-9][0-9]|1[0-1][0-9]|12[0-7])\.[0-9]{1,3}\.[0-9]{1,3}\b|\b192\.168\.[0-9]{1,3}\.[0-9]{1,3}\b|\b10\.[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\b|\b172\.(1[6-9]|2[0-9]|3[0-1])\.[0-9]{1,3}\.[0-9]{1,3}\b)'
 
@@ -36,24 +36,34 @@ batch_grep_fail() {
   (($# > 0)) || return 0
   local -a opts=(-n -H -E)
   [[ "$mode" == *i* ]] && opts+=(-i)
-  while IFS= read -r hit; do
-    fail "${msg_prefix} $hit (Fix: ${fix_hint})"
-  done < <(grep "${opts[@]}" -- "$pattern" "$@" 2>/dev/null || true)
+  if [[ "$mode" == *c* ]]; then
+    while IFS= read -r hit; do
+      fail "${msg_prefix} $hit (Fix: ${fix_hint})"
+    done < <(LC_ALL=C grep "${opts[@]}" -- "$pattern" "$@" 2>/dev/null || true)
+  else
+    while IFS= read -r hit; do
+      fail "${msg_prefix} $hit (Fix: ${fix_hint})"
+    done < <(grep "${opts[@]}" -- "$pattern" "$@" 2>/dev/null || true)
+  fi
 }
 
 check_vendor_leaks_files() {
-  local exclude="$1" msg_prefix="$2" word_re
+  local exclude="$1" msg_prefix="$2" icase_re
   local fix_hint="replace with vendor-agnostic capability wording or move harness-specific detail to adapters/<slug>.md"
   shift 2
   (($# > 0)) || return 0
   build_word_vendor_re "$exclude"
-  word_re="$REPLY"
-  batch_grep_fail "i" "$word_re" "$msg_prefix" "$fix_hint" "$@"
+  icase_re="$REPLY"
   if [[ "$exclude" != "cursor" ]]; then
-    batch_grep_fail "i" "$CURSOR_ICASE_RE" "$msg_prefix" "$fix_hint" "$@"
-    batch_grep_fail "" "$CURSOR_CASE_RE" "$msg_prefix" "$fix_hint" "$@"
+    icase_re="${icase_re}|${CURSOR_ICASE_RE}"
   fi
-  if [[ -z "$exclude" || -z "${GOOGLE_ALLOWED_SLUGS[$exclude]:-}" ]]; then batch_grep_fail "i" "$GOOGLE_ICASE_RE" "$msg_prefix" "$fix_hint" "$@"; fi
+  if [[ -z "$exclude" || -z "${GOOGLE_ALLOWED_SLUGS[$exclude]:-}" ]]; then
+    icase_re="${icase_re}|${GOOGLE_ICASE_RE}"
+  fi
+  batch_grep_fail "ic" "$icase_re" "$msg_prefix" "$fix_hint" "$@"
+  if [[ "$exclude" != "cursor" ]]; then
+    batch_grep_fail "c" "$CURSOR_CASE_RE" "$msg_prefix" "$fix_hint" "$@"
+  fi
 }
 
 check_grouped_vendor_leaks() {
@@ -72,13 +82,13 @@ validate_isolation() {
   local -A harness_groups=() adapter_groups=()
   local -a non_verbatim_md=() adapter_templates=() model_check_files=()
   for f in "${ALL_MD[@]}"; do [[ "${TASK_FILE_ROLE[$f]:-}" == verbatim ]] || non_verbatim_md+=("$f"); done
-  batch_grep_fail "" "$SHOUTING_RE" "all-caps shouting marker in" "rewrite in lowercase plain imperative with explicit condition/reason" "${non_verbatim_md[@]}"
+  batch_grep_fail "c" "$SHOUTING_RE" "all-caps shouting marker in" "rewrite in lowercase plain imperative with explicit condition/reason" "${non_verbatim_md[@]}"
   local -a core_files=("${PROMPTS_MD[@]}" "${TASK_PROMPT_MD[@]}")
   check_vendor_leaks_files "" "vendor or tool reference in core file" "${core_files[@]}"
-  batch_grep_fail "i" "$STANDALONE_ORG_RE" "org or repository literal in" "parameterize or replace with generic capability wording" "${core_files[@]}" "${ADAPTER_MD[@]}"
-  batch_grep_fail "" "$Q1_ORG_TOOLS_RE" "org-specific tool or config reference in portable prompt" "replace with generic capability terms and keep concrete org CLI syntax in organization overrides/runbooks" "${PROMPTS_MD[@]}"
-  batch_grep_fail "" "$Q1_VENDOR_TYPES_RE" "vendor SDK or cloud-provider identifier in portable prompt" "replace with capability-oriented generic naming" "${PROMPTS_MD[@]}"
-  batch_grep_fail "" "$Q1_CLR_TOKENS_RE" "language-specific runtime token in portable prompt" "express as a language-agnostic principle or let downstream consumer linters enforce it" "${PROMPTS_MD[@]}"
+  batch_grep_fail "ic" "$STANDALONE_ORG_RE" "org or repository literal in" "parameterize or replace with generic capability wording" "${core_files[@]}" "${ADAPTER_MD[@]}"
+  batch_grep_fail "c" "$Q1_ORG_TOOLS_RE" "org-specific tool or config reference in portable prompt" "replace with generic capability terms and keep concrete org CLI syntax in organization overrides/runbooks" "${PROMPTS_MD[@]}"
+  batch_grep_fail "c" "$Q1_VENDOR_TYPES_RE" "vendor SDK or cloud-provider identifier in portable prompt" "replace with capability-oriented generic naming" "${PROMPTS_MD[@]}"
+  batch_grep_fail "c" "$Q1_CLR_TOKENS_RE" "language-specific runtime token in portable prompt" "express as a language-agnostic principle or let downstream consumer linters enforce it" "${PROMPTS_MD[@]}"
   model_check_files+=("${core_files[@]}")
   for f in "${TASK_HARNESS_MD[@]}"; do
     slug="${f##*/}"
@@ -101,15 +111,15 @@ validate_isolation() {
   check_vendor_leaks_files "" "vendor or tool reference in" "${adapter_templates[@]}"
   check_grouped_vendor_leaks "cross-vendor reference in adapter" adapter_groups
   model_check_files+=("${STARTER_FILES[@]}")
-  batch_grep_fail "i" "$MODEL_TOKENS_RE" "static model token in" "replace with capability or reasoning-effort guidance, or omit" "${model_check_files[@]}"
+  batch_grep_fail "ic" "$MODEL_TOKENS_RE" "static model token in" "replace with capability or reasoning-effort guidance, or omit" "${model_check_files[@]}"
   if [[ -n "$STARTERS_DIR" && -f "$STARTERS_DIR/$STANDALONE_UNIVERSAL_FILENAME" ]]; then
     standalone_file="$STARTERS_DIR/$STANDALONE_UNIVERSAL_FILENAME"
     check_vendor_leaks_files "" "vendor or tool reference in standalone starter" "$standalone_file"
-    batch_grep_fail "i" "$STANDALONE_URL_RE" "external URL in standalone starter" "remove external URLs so standalone starter works offline" "$standalone_file"
-    batch_grep_fail "i" "$STANDALONE_ORG_RE" "org or repository literal in standalone starter" "remove org/repo literals from standalone starter" "$standalone_file"
+    batch_grep_fail "ic" "$STANDALONE_URL_RE" "external URL in standalone starter" "remove external URLs so standalone starter works offline" "$standalone_file"
+    batch_grep_fail "ic" "$STANDALONE_ORG_RE" "org or repository literal in standalone starter" "remove org/repo literals from standalone starter" "$standalone_file"
   fi
   local -a safety_files=("${ALL_MD[@]}" "${GUIDE_MD[@]}")
-  batch_grep_fail "" "$HOST_PATH_RE" "host filesystem path in" "replace with a repo-relative path or generic placeholder" "${safety_files[@]}"
+  batch_grep_fail "c" "$HOST_PATH_RE" "host filesystem path in" "replace with a repo-relative path or generic placeholder" "${safety_files[@]}"
   if [[ -n "$DENY_FILE" ]]; then
     while IFS= read -r term || [[ -n "$term" ]]; do
       term="${term%$'\r'}"

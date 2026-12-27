@@ -18,7 +18,13 @@ fail_chain() {
 }
 
 normalize_path_var() {
-  local raw="$1" seg prefix=""
+  local raw="$1"
+  if [[ "$raw" != *..* && "$raw" != *//* && "$raw" != */./* && "$raw" != ./* && "$raw" != */. && "$raw" != "." ]]; then
+    REPLY="${raw%/}"
+    [[ -z "$REPLY" && "$raw" == /* ]] && REPLY="/"
+    return 0
+  fi
+  local seg prefix=""
   [[ "$raw" == /* ]] && prefix="/"
   local -a segs=() out=()
   local IFS=/
@@ -31,7 +37,7 @@ normalize_path_var() {
           REPLY=""
           return 0
         }
-        out=("${out[@]:0:${#out[@]}-1}")
+        unset 'out[${#out[@]}-1]'
         ;;
       *) out+=("$seg") ;;
     esac

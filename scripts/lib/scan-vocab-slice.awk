@@ -30,9 +30,13 @@ in_fence { next }
   gsub(/^[[:space:]]+|[[:space:]]+$/, "", ht)
   if (lvl == 1 && !has_h1) {
     has_h1 = 1
-    printf "SLICE_H1\034%s\034%d\034%s\034\034\n", FILENAME, FNR, ht
+    if (tolower(ht) ~ /(^|[^[:alnum:]_])(and|or)([^[:alnum:]_]|$)/) {
+      printf "SLICE_H1\034%s\034%d\034%s\034\034\n", FILENAME, FNR, ht
+    }
   } else if (lvl == 2) {
-    printf "SLICE_H2\034%s\034%d\034%s\034\034\n", FILENAME, FNR, ht
+    if (tolower(ht) ~ /(^|[^[:alnum:]_])(and|or)([^[:alnum:]_]|$)/) {
+      printf "SLICE_H2\034%s\034%d\034%s\034\034\n", FILENAME, FNR, ht
+    }
   } else if (lvl >= 3) {
     printf "SLICE_H3\034%s\034%d\034%d\034%s\034\n", FILENAME, FNR, lvl, ht
   }
