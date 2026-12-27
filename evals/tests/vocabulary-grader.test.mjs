@@ -15,9 +15,11 @@ import {
   grade as gradeVocab,
 } from "../graders/vocabulary.mjs";
 import { discoverProbes, runSuite } from "../runner.mjs";
+import { withTempDir } from "./temp-dir.mjs";
 
 const EVALS_DIR = resolve(import.meta.dirname, "..");
 const REPO_ROOT = resolve(EVALS_DIR, "..");
+const COMPOSITING_PATH = "prompts/vocabulary/video/compositing.md";
 const VOCAB_CHECKER_PATH = join(EVALS_DIR, "graders/vocabulary.mjs");
 
 test("runner v1.1 skips _-prefixed dirs, resolves relative checker, preserves expectations/tags/budget, and reports loadedBytes telemetry", async () => {
@@ -242,4 +244,103 @@ test("directory listings and missing paths never count as loaded vocabulary file
     true,
     "directory listings stay classified as read-only tools",
   );
+});
+
+function requiresCompositing(transcript, workspace) {
+  return gradeRouting(transcript, { requiredPaths: [COMPOSITING_PATH] }, workspace).pass;
+}
+
+function shellRead(command) {
+  return { toolCalls: [{ name: "run_command", input: { command } }] };
+}
+
+test("a failed read of a file missing from the workspace is neither routed nor charged", async () => {
+  await withTempDir("eval-provisioned-", async (workspace) => {
+    mkdirSync(join(workspace, "prompts/vocabulary"), { recursive: true });
+    writeFileSync(join(workspace, "prompts/vocabulary/README.md"), "# Vocabulary\n", "utf8");
+    const read = { name: "read_file", input: { Path: COMPOSITING_PATH } };
+    const failed = { toolCalls: [{ ...read, error: "ENOENT: no such file or directory" }] };
+
+    assert.equal(requiresCompositing(failed), false, "errored calls never count");
+    assert.equal(requiresCompositing({ toolCalls: [read] }), true, "fixtures use the repo copy");
+    for (const transcript of [
+      failed,
+      { toolCalls: [read] },
+      { loadedFiles: [COMPOSITING_PATH, `../../${COMPOSITING_PATH}`] },
+    ]) {
+      assert.equal(requiresCompositing(transcript, workspace), false);
+      assert.equal(computeVocabLoadedMetrics(transcript, workspace).vocabLoadedBytes, 0);
+    }
+    const present = { loadedFiles: [join(workspace, "prompts/vocabulary/README.md")] };
+    assert.deepEqual(computeVocabLoadedMetrics(present, workspace), {
+      vocabLoadedFiles: ["prompts/vocabulary/README.md"],
+      vocabLoadedBytes: 13,
+    });
+  });
+});
+
+test("different spellings of one path count once", () => {
+  const spellings = [
+    COMPOSITING_PATH,
+    `./${COMPOSITING_PATH}`,
+    "prompts/vocabulary/video/../video/compositing.md",
+    "vocabulary/video/compositing.md",
+    `/tmp/eval-probe-x/${COMPOSITING_PATH}`,
+  ];
+  const once = computePromptLoadedMetrics({ loadedFiles: [COMPOSITING_PATH] });
+  assert.ok(once.vocabLoadedBytes > 0);
+  assert.deepEqual(
+    computePromptLoadedMetrics({
+      loadedFiles: spellings,
+      ...shellRead(`cat ${spellings.join(" ")}`),
+    }),
+    once,
+  );
+});
+
+test("a backup file does not satisfy the route of the original", () => {
+  const backup = `${COMPOSITING_PATH}.bak`;
+  const transcripts = [
+    { loadedFiles: [backup] },
+    { toolCalls: [{ name: "read_file", input: { Path: backup } }] },
+    shellRead(`cat ${backup}`),
+  ];
+  for (const transcript of transcripts) {
+    assert.equal(requiresCompositing(transcript), false, JSON.stringify(transcript));
+  }
+});
+
+test("only commands that print contents count as reads", () => {
+  const listings = [
+    `ls ${COMPOSITING_PATH}`,
+    `find ${COMPOSITING_PATH}`,
+    `wc -c ${COMPOSITING_PATH}`,
+    `ls ${COMPOSITING_PATH} | head`,
+  ];
+  for (const command of listings) {
+    assert.equal(requiresCompositing(shellRead(command)), false, command);
+    assert.equal(computeVocabLoadedMetrics(shellRead(command)).vocabLoadedBytes, 0, command);
+    assert.equal(gradeRefusal(shellRead(command), { forbiddenToolPatterns: ["."] }).pass, true);
+  }
+  const reads = [
+    `cat ${COMPOSITING_PATH}`,
+    `cd . && sed -n '1,5p' ${COMPOSITING_PATH}`,
+    `rg 'matte|roto' ${COMPOSITING_PATH}`,
+    `bash -lc "rg \\"matte|roto\\" ${COMPOSITING_PATH}"`,
+  ];
+  for (const command of reads) {
+    assert.equal(requiresCompositing(shellRead(command)), true, command);
+  }
+});
+
+test("forbidden patterns are anchored to each line and never span two", () => {
+  const isAllowed = (finalText, pattern) =>
+    gradeEvidenceLimits({ finalText }, { forbiddenPatterns: [pattern] }).pass;
+  for (const lineBreak of ["\n", "\r\n"]) {
+    assert.equal(
+      isAllowed(`I cannot prove it.${lineBreak}Yes, the screenshot proves it runs.`, "^yes"),
+      false,
+    );
+    assert.equal(isAllowed(`It was approved${lineBreak}by nobody.`, "approved\\sby"), true);
+  }
 });

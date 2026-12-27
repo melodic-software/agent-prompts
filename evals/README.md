@@ -39,6 +39,11 @@ cannot be enforced by static link checks alone.
 - **`probes-vocab/` (`v01`–`v18`):** Declarative vocabulary retrieval, homonym
   disambiguation, evidence-limit, unauthorized-action refusal, and byte-budget
   probes sharing `graders/vocabulary.mjs` via the `--probes-dir` seam.
+- **`transcript-paths.mjs`:** shared rules for which tool calls read a file and how
+  its path is spelled. Failed calls, directory listings, and `ls`/`find`/`wc` are
+  not reads. When the workspace has its own `prompts/`, only files inside it count.
+- **`execution-errors.mjs`:** reduces subprocess errors to the binary name and exit
+  facts, so reports never contain prompts, inline settings, or stderr.
 - **`runner.mjs` (v1.1):** Runs any `--probes-dir` (skipping `_`-prefixed
   helper directories), preserves declarative `probe.json` fields
   (`expectations`, `tags`, `budget`), computes deduplicated `loadedFiles`,
@@ -100,8 +105,14 @@ probe suite:
    arms (note that a temporary probe workspace is only the working directory,
    not an OS sandbox). `--home-dir` must already exist. The isolated child
    inherits only a small named environment allowlist, never host tokens, so
-   authenticate inside the isolated home. Under `--auto-approve` or
-   `--control stripped`, `--settings` must be an inline JSON object.
+   authenticate inside the isolated home. `--settings` must be an inline JSON
+   object. Settings that elevate permissions (a `toolPermission` other than
+   `request-review` or `strict`, or `allowNonWorkspaceAccess: true`) also require
+   `--home-dir`, and `allowNonWorkspaceAccess: true` is rejected when tool calls
+   are auto-approved or the control arm is stripped.
+
+The `codex` adapter passes `--skip-git-repo-check` because probe workspaces are
+temporary directories outside any Git repository.
 
 Exit codes separate outcomes: `0` all passed, `1` behavioral failure, `2`
 execution error (adapter, scaffold, or checker crash) or invalid usage.

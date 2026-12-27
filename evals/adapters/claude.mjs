@@ -5,6 +5,7 @@ import {
   buildAdapterEnv,
   composeAdapterPrompt,
   DEFAULT_TIMEOUT_MS,
+  isStrippedControl,
   normalizeTranscript,
   resolveTimeoutMs,
 } from "./base.mjs";
@@ -63,7 +64,7 @@ export function buildClaudeArgs(request, options = {}) {
   if (options.effort) {
     args.push("--effort", String(options.effort));
   }
-  if (request.instructionsFile && request.control !== "stripped") {
+  if (request.instructionsFile && !isStrippedControl(request.control)) {
     args.push("--append-system-prompt-file", request.instructionsFile);
   }
   return args;

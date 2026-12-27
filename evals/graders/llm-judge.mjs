@@ -63,22 +63,30 @@ export async function evaluatePairwiseBlinded({ prompt, baseline, candidate, rub
 /**
  * Compares two suite reports. A probe that errored in either arm measured nothing about behavior,
  * so it is listed in `erroredProbes` and left out of every pass, token, gain, and regression count.
+ * A probe that ran in only one arm is listed in `onlyInBase` or `onlyInCandidate` and left out too.
  */
 export function compareSuites(baselineReport, candidateReport) {
   const baseResults = indexResultsById(baselineReport);
   const candResults = indexResultsById(candidateReport);
-  const ids = [...new Set([...baseResults.keys(), ...candResults.keys()])].sort((a, b) =>
-    a.localeCompare(b),
+  const baseIds = [...baseResults.keys()].sort((a, b) => a.localeCompare(b));
+  const candIds = [...candResults.keys()].sort((a, b) => a.localeCompare(b));
+  const sharedIds = baseIds.filter((id) => candResults.has(id));
+  const onlyInBase = baseIds.filter((id) => !candResults.has(id));
+  const onlyInCandidate = candIds.filter((id) => !baseResults.has(id));
+  const perProbe = sharedIds.map((id) =>
+    compareProbe(id, baseResults.get(id), candResults.get(id)),
   );
-  const perProbe = ids.map((id) => compareProbe(id, baseResults.get(id), candResults.get(id)));
   const comparable = perProbe.filter((p) => !p.errored);
-  const comparableIds = comparable.map((p) => p.id);
-  const baseline = summarizeArm(baseResults, comparableIds);
-  const candidate = summarizeArm(candResults, comparableIds);
+  const comparableProbes = comparable.map((p) => p.id);
+  const baseline = summarizeArm(baseResults, comparableProbes);
+  const candidate = summarizeArm(candResults, comparableProbes);
 
   return {
-    probeCount: ids.length,
+    probeCount: sharedIds.length + onlyInBase.length + onlyInCandidate.length,
     comparableCount: comparable.length,
+    comparableProbes,
+    onlyInBase,
+    onlyInCandidate,
     baseErrored: perProbe.filter((p) => p.baselineError).length,
     candErrored: perProbe.filter((p) => p.candidateError).length,
     erroredProbes: perProbe.filter((p) => p.errored).map((p) => p.id),

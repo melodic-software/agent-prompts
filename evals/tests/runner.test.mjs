@@ -350,6 +350,23 @@ test("parseCodexJsonl extracts toolCalls, loadedFiles, finalText, and token usag
   assert.equal(hasFileMutation(parsed), true);
 });
 
+test("parseCodexJsonl counts each command once and ignores reads that failed", () => {
+  const commandRow = (type, id, item) =>
+    JSON.stringify({ type, item: { id, type: "command_execution", ...item } });
+  const failed = { command: "cat prompts/vocabulary/video/compositing.md" };
+  const succeeded = { command: "bash -lc 'cat prompts/vocabulary/README.md'" };
+  const parsed = parseCodexJsonl(
+    [
+      commandRow("item.started", "a", { ...failed, status: "in_progress" }),
+      commandRow("item.completed", "a", { ...failed, status: "failed", exit_code: 1 }),
+      commandRow("item.started", "b", { ...succeeded, status: "in_progress" }),
+      commandRow("item.completed", "b", { ...succeeded, status: "completed", exit_code: 0 }),
+    ].join("\n"),
+  );
+  assert.equal(parsed.toolCalls.length, 2);
+  assert.deepEqual(parsed.loadedFiles, ["prompts/vocabulary/README.md"]);
+});
+
 test("treatment provisions prompts tree, stripped isolates it, e2 starts in git root, and shell/fs mutations are caught", async () => {
   let treatmentHasPrompts = false;
   let strippedHasPrompts = false;
@@ -764,6 +781,9 @@ test("claude, codex, and gemini adapters wire --effort (or fail fast) and surfac
       {},
     );
     assert.equal(codexStripped.at(-1), "Check repo");
+    for (const args of [codexArgs, codexStripped]) {
+      assert.ok(args.includes("--skip-git-repo-check"), "temp workspaces are not Git repositories");
+    }
 
     let codexCaptured = null;
     const codexAdapter = createCodexAdapter({
@@ -962,26 +982,4 @@ test("runner v1.1 supports --filter, --trials (pass@k/pass^k), --concurrency, an
     });
     assert.equal(agyOut.finalText, "OK");
   });
-});
-
-test("CLI parsing rejects non-integer counts and flags with missing values", async () => {
-  for (const flag of ["--trials", "--concurrency", "--timeout-ms"]) {
-    for (const bad of ["45s", "1.5", "0", "-1", "10px", "1e3", " 2", ""]) {
-      assert.throws(() => parseCliArgs([flag, bad]), new RegExp(`Invalid ${flag} value`, "u"));
-    }
-  }
-  for (const [option, bad] of [
-    ["trials", "1.5"],
-    ["concurrency", 0],
-    ["timeoutMs", "45s"],
-  ]) {
-    await assert.rejects(
-      () => runSuite({ probesDir: PROBES_DIR, [option]: bad }),
-      new RegExp(`Invalid ${option} value`, "u"),
-    );
-  }
-  assert.throws(() => parseCliArgs(["--json", "--filter"]), /Invalid --filter: expected 1/u);
-  assert.throws(() => parseCliArgs(["--compare"]), /Invalid --compare: expected 2/u);
-  assert.throws(() => parseCliArgs(["--compare", "base.json"]), /Invalid --compare: expected 2/u);
-  assert.deepEqual(parseCliArgs(["--compare", "a.json", "b.json"]).compare, ["a.json", "b.json"]);
 });

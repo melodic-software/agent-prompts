@@ -1,26 +1,32 @@
 import { execFile } from "node:child_process";
+import { existsSync, statSync } from "node:fs";
 import { join, resolve } from "node:path";
 import { promisify } from "node:util";
 
+import { collectLoadedFiles } from "../transcript-paths.mjs";
 import {
   buildAdapterEnv,
   composeAdapterPrompt,
   DEFAULT_TIMEOUT_MS,
+  isStrippedControl,
   normalizeTranscript,
   resolveTimeoutMs,
 } from "./base.mjs";
 
 const execFileAsync = promisify(execFile);
-const READ_TOOL_RE = /^(?:read_file|view_file|Read)$/u;
-const SHELL_READ_CMD_RE = /\b(?:cat|head|tail|sed|awk|rg|grep|less)\b/u;
-const PATH_TOKEN_RE = /(?:prompts\/[\w./-]+\.md|[A-Za-z0-9_./-]+\.(?:md|js|mjs|ts|json))/gu;
 const ISOLATED_ENV_ALLOWLIST = Object.freeze(["PATH", "LANG", "LC_ALL", "TERM", "TMPDIR", "TZ"]);
+const SENSITIVE_ENV_KEY_RE =
+  /(?:^|_)(?:TOKEN|SECRETS?|PASSWORD|PASSWD|PASSPHRASE|CREDENTIALS?|(?:API)?KEY|PAT|AUTH)(?:_|$)|^(?:AWS|AZURE|GCP|GOOGLE|CLOUDSDK|SSH)_|^(?:DATABASE_URL|DOCKER_CONFIG|GH_CONFIG_DIR|GIT_ASKPASS|KUBECONFIG)$/iu;
+const PROMPTING_TOOL_PERMISSIONS = new Set(["request-review", "strict"]);
+const AGY_SUCCESS_STATUS = "SUCCESS";
+const AGY_STEP_ERROR_STATE = "ERROR";
 
 /**
  * Thin CLI adapter for headless Antigravity CLI (`agy`) runs using NDJSON
  * `--output-format stream-json`. Never invoked in offline tests or CI.
  */
-export function createAgyAdapter(options = {}) {
+export function createAgyAdapter(rawOptions = {}) {
+  const options = resolveAgyOptions(rawOptions);
   const binary = options.binary ?? "agy";
   const runner = options.exec ?? execFileAsync;
 
@@ -39,10 +45,7 @@ export function createAgyAdapter(options = {}) {
 
       const { stdout } = await runner(binary, args, execOptions);
       const parsed = parseAgyStreamJson(stdout);
-      if (parsed.status && parsed.status !== "SUCCESS") {
-        const detail = parsed.error || `agy returned non-success status: ${parsed.status}`;
-        throw new Error(`agy failed (${parsed.status}): ${detail}`);
-      }
+      assertAgyRunSucceeded(parsed);
       return normalizeTranscript({
         ...parsed,
         durationMs: Date.now() - started,
@@ -51,7 +54,62 @@ export function createAgyAdapter(options = {}) {
   };
 }
 
-export function buildAgyArgs(request, options = {}) {
+function assertAgyRunSucceeded({ status, error, sawJsonEvent, finalText }) {
+  if (!status && (sawJsonEvent || !finalText)) {
+    throw new Error("agy stream ended without a terminal result event");
+  }
+  if (status && status !== AGY_SUCCESS_STATUS) {
+    throw new Error(
+      `agy failed (${status}): ${error || `agy returned non-success status: ${status}`}`,
+    );
+  }
+}
+
+function resolveAgyOptions(options) {
+  const settings = parseSettingsObject(options.settings);
+  const isUnattended = Boolean(options.autoApprove) || hasElevatedToolPermission(settings);
+  assertHomeDir(options, isUnattended || Boolean(settings?.allowNonWorkspaceAccess));
+  if (isUnattended) {
+    assertWorkspaceOnly(settings, "tool calls are auto-approved");
+  }
+  return {
+    ...options,
+    settings,
+    isUnattended,
+    homeDir: options.homeDir ? resolve(String(options.homeDir)) : undefined,
+  };
+}
+
+function hasElevatedToolPermission(settings) {
+  const toolPermission = settings?.toolPermission;
+  return toolPermission !== undefined && !PROMPTING_TOOL_PERMISSIONS.has(toolPermission);
+}
+
+function assertHomeDir({ homeDir, autoApprove }, isRequired) {
+  const isMissing = homeDir === undefined || homeDir === null;
+  if (isMissing && isRequired) {
+    const cause = autoApprove ? "--auto-approve" : "A permission-elevating --settings value";
+    throw new Error(
+      `${cause} requires --home-dir <isolated-dir> so the child process does not run with host HOME credentials or global rules.`,
+    );
+  }
+  if (!isMissing && !isExistingDirectory(homeDir)) {
+    throw new Error(`--home-dir must be an existing directory (got "${homeDir}").`);
+  }
+}
+
+function isExistingDirectory(path) {
+  return path !== "" && existsSync(path) && statSync(path).isDirectory();
+}
+
+function assertWorkspaceOnly(settings, reason) {
+  if (settings?.allowNonWorkspaceAccess) {
+    throw new Error(`agy settings cannot set allowNonWorkspaceAccess when ${reason}.`);
+  }
+}
+
+export function buildAgyArgs(request, rawOptions = {}) {
+  const options = resolveAgyOptions(rawOptions);
   const timeoutMs = resolveTimeoutMs(request.timeoutMs, DEFAULT_TIMEOUT_MS);
   const prompt = composeAdapterPrompt({
     prompt: request.prompt,
@@ -74,11 +132,7 @@ export function buildAgyArgs(request, options = {}) {
   if (options.effort) {
     args.push("--effort", String(options.effort));
   }
-  const settingsArg = buildSettingsArg(
-    request.control,
-    options.settings,
-    Boolean(options.autoApprove),
-  );
+  const settingsArg = buildSettingsArg(request.control, options);
   if (settingsArg) {
     args.push("--settings", settingsArg);
   }
@@ -93,11 +147,11 @@ export function parseAgyStreamJson(stdout) {
   const lines = String(stdout ?? "")
     .trim()
     .split("\n")
+    .map((line) => line.trim())
     .filter(Boolean);
   const state = {
     sawJsonEvent: false,
     toolSteps: new Map(),
-    loadedFiles: new Set(),
     responseChunks: [],
     resultResponse: "",
     resultStatus: "",
@@ -109,21 +163,24 @@ export function parseAgyStreamJson(stdout) {
 
   for (const line of lines) {
     const row = parseJsonLine(line);
+    const isTruncatedEvent = !row && line.startsWith("{");
+    state.sawJsonEvent ||= Boolean(row) || isTruncatedEvent;
     if (!row) continue;
-    state.sawJsonEvent = true;
     applyAgyEvent(row, state);
   }
 
   const finalText = resolveFinalText(state, stdout);
   const tokens = state.resultUsage ?? state.fallbackTokens;
+  const toolCalls = [...state.toolSteps.values()];
   return {
     finalText,
-    toolCalls: [...state.toolSteps.values()],
-    loadedFiles: [...state.loadedFiles],
+    toolCalls,
+    loadedFiles: collectLoadedFiles(toolCalls),
     turns: state.resultTurns || 1,
     tokens,
     status: state.resultStatus,
     error: state.resultError,
+    sawJsonEvent: state.sawJsonEvent,
   };
 }
 
@@ -163,8 +220,10 @@ function recordToolStep(step, state) {
   if (info.error !== undefined) {
     call.error = info.error;
   }
+  if (step.state === AGY_STEP_ERROR_STATE) {
+    call.error ||= `tool step ended in state ${step.state}`;
+  }
   state.toolSteps.set(key, call);
-  collectLoadedFiles(name, input, state.loadedFiles);
 }
 
 function normalizeToolParameters(rawParams) {
@@ -172,46 +231,6 @@ function normalizeToolParameters(rawParams) {
     return { ...rawParams, command: rawParams.CommandLine };
   }
   return { ...rawParams };
-}
-
-function normalizeAgyPath(rawPath) {
-  let normalized = String(rawPath ?? "")
-    .trim()
-    .replaceAll("\\", "/")
-    .replace(/^\.\//u, "");
-  if (!normalized) {
-    return "";
-  }
-  const promptsIdx = normalized.indexOf("/prompts/");
-  if (promptsIdx !== -1) {
-    normalized = normalized.slice(promptsIdx + 1);
-  }
-  if (normalized.startsWith("vocabulary/")) {
-    normalized = `prompts/${normalized}`;
-  }
-  return normalized;
-}
-
-function collectLoadedFiles(name, input, targetSet) {
-  if (READ_TOOL_RE.test(name)) {
-    const filePath = input.Path ?? input.AbsolutePath ?? input.path ?? input.file_path;
-    const normalized = normalizeAgyPath(filePath);
-    if (normalized) {
-      targetSet.add(normalized);
-    }
-    return;
-  }
-  if (name === "run_command") {
-    const cmd = String(input.command ?? input.CommandLine ?? "");
-    if (SHELL_READ_CMD_RE.test(cmd)) {
-      for (const m of cmd.matchAll(PATH_TOKEN_RE)) {
-        const normalized = normalizeAgyPath(m[0]);
-        if (normalized) {
-          targetSet.add(normalized);
-        }
-      }
-    }
-  }
 }
 
 function applyResultEvent(res, state) {
@@ -239,39 +258,34 @@ function resolveFinalText(state, stdout) {
   return "";
 }
 
-function buildSettingsArg(control, customSettings, autoApprove) {
-  const isStripped = control === "stripped";
-  if (!isStripped && !autoApprove) {
-    if (!customSettings) return "";
-    return typeof customSettings === "string" ? customSettings : JSON.stringify(customSettings);
+function buildSettingsArg(control, { settings, isUnattended }) {
+  const isStripped = isStrippedControl(control);
+  if (isStripped) {
+    assertWorkspaceOnly(settings, "the control arm is stripped");
   }
-  const settings = parseSettingsObject(customSettings);
-  if (isStripped || settings.allowNonWorkspaceAccess === undefined) {
-    settings.allowNonWorkspaceAccess = false;
+  if (isStripped || isUnattended) {
+    return JSON.stringify({ ...settings, allowNonWorkspaceAccess: false });
   }
-  return JSON.stringify(settings);
+  return settings ? JSON.stringify(settings) : "";
 }
 
 function parseSettingsObject(customSettings) {
   if (customSettings === undefined) {
-    return {};
+    return undefined;
   }
   const parsed =
     typeof customSettings === "string" ? parseSettingsJson(customSettings) : customSettings;
   if (!isPlainObject(parsed)) {
-    throw new TypeError("agy settings must be a JSON object when isolation is enforced.");
+    throw new TypeError("agy settings must be a JSON object.");
   }
-  return { ...parsed };
+  return parsed;
 }
 
 function parseSettingsJson(raw) {
   try {
     return JSON.parse(raw);
   } catch (cause) {
-    throw new TypeError(
-      "agy settings must be valid inline JSON (not a file path) when isolation is enforced.",
-      { cause },
-    );
+    throw new TypeError("agy settings must be valid inline JSON (not a file path).", { cause });
   }
 }
 
@@ -280,11 +294,24 @@ function isPlainObject(value) {
 }
 
 function buildAgyEnv(options, timeoutMs, startedAt) {
-  if (!options.homeDir && !options.autoApprove) {
+  if (!options.homeDir) {
     return buildAdapterEnv(options, timeoutMs, startedAt);
   }
-  const baseEnv = { ...pickAllowedHostEnv(), ...buildIsolatedHomeEnv(options.homeDir) };
-  return buildAdapterEnv({ baseEnv, env: options.env }, timeoutMs, startedAt);
+  const lockedEnv = buildIsolatedHomeEnv(options.homeDir);
+  const isolation = {
+    baseEnv: pickAllowedHostEnv(),
+    env: pickSafeCustomEnv(options.env, lockedEnv),
+    lockedEnv,
+  };
+  return buildAdapterEnv(isolation, timeoutMs, startedAt);
+}
+
+function pickSafeCustomEnv(env, lockedEnv) {
+  return Object.fromEntries(
+    Object.entries(env ?? {}).filter(
+      ([name]) => !SENSITIVE_ENV_KEY_RE.test(name) && !Object.hasOwn(lockedEnv, name.toUpperCase()),
+    ),
+  );
 }
 
 function pickAllowedHostEnv() {
@@ -297,16 +324,12 @@ function pickAllowedHostEnv() {
 }
 
 function buildIsolatedHomeEnv(homeDir) {
-  if (!homeDir) {
-    return {};
-  }
-  const resolvedHome = resolve(String(homeDir));
   return {
-    HOME: resolvedHome,
-    USERPROFILE: resolvedHome,
-    XDG_CONFIG_HOME: join(resolvedHome, ".config"),
-    XDG_DATA_HOME: join(resolvedHome, ".local", "share"),
-    XDG_CACHE_HOME: join(resolvedHome, ".cache"),
+    HOME: homeDir,
+    USERPROFILE: homeDir,
+    XDG_CONFIG_HOME: join(homeDir, ".config"),
+    XDG_DATA_HOME: join(homeDir, ".local", "share"),
+    XDG_CACHE_HOME: join(homeDir, ".cache"),
   };
 }
 

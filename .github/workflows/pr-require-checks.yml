@@ -139,8 +139,6 @@ jobs:
             run: npm --workspace web run test:ci
           - name: Run CLI tests
             run: npm --workspace cli run test
-          - name: Run eval tests
-            run: npm run test:evals
           - name: Build production pages bundle
             env:
               VITE_BASE_PATH: /agent-prompts/

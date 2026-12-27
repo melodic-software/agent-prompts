@@ -1,7 +1,10 @@
 import assert from "node:assert/strict";
-import { mkdirSync, writeFileSync } from "node:fs";
+import { execFile } from "node:child_process";
+import fs, { mkdirSync, writeFileSync } from "node:fs";
+import { syncBuiltinESMExports } from "node:module";
 import { join } from "node:path";
 import test from "node:test";
+import { promisify } from "node:util";
 
 import { compareSuites } from "../graders/llm-judge.mjs";
 import { main, runSuite } from "../runner.mjs";
@@ -9,14 +12,14 @@ import { withTempDir } from "./temp-dir.mjs";
 
 const PASSING_CHECKER = "export function grade() { return { pass: true, reasons: [] }; }\n";
 
-function writeSingleProbeSuite(root, { checker, scaffold }) {
+function writeSingleProbeSuite(root, { checker, scaffold, id = "p1" }) {
   const probeDir = join(root, "probes", "p1");
   mkdirSync(probeDir, { recursive: true });
   writeFileSync(join(root, "RULES.md"), "# Rules\n", "utf8");
   writeFileSync(
     join(probeDir, "probe.json"),
     JSON.stringify({
-      id: "p1",
+      id,
       covers: ["RULES.md"],
       prompt: "Check.",
       checker: "check.mjs",
@@ -74,6 +77,76 @@ test("trial aggregation marks a probe errored when any trial errors", async () =
     assert.equal(report.results[0].error, true);
     assert.equal(report.results[0].trialErrors, 1);
     assert.equal(report.results[0].trialPasses, 2);
+    assert.equal(report.results[0].passAtK, null);
+    assert.equal(report.results[0].passPowerK, null);
+  });
+});
+
+function runPassingSuite(root, options) {
+  return runSuite({ probesDir: join(root, "probes"), coversRoot: root, ...options });
+}
+
+test("subprocess errors are reported without argv, settings, prompt, or stderr", async () => {
+  const failures = [
+    { script: "process.exit(7)", expected: /node subprocess failed \(code=7\)/u },
+    { script: "setInterval(() => {}, 1000)", timeout: 200, expected: /signal=SIGTERM/u },
+  ];
+  await withTempDir("eval-sanitized-error-", async (root) => {
+    writeSingleProbeSuite(root, { checker: PASSING_CHECKER });
+    for (const { script, timeout, expected } of failures) {
+      const adapter = {
+        name: "failing-subprocess",
+        run: () =>
+          promisify(execFile)(
+            process.execPath,
+            ["-e", script, "--", "--settings", '{"k":"SENTINEL"}', "-p", "SENTINEL prompt"],
+            { timeout },
+          ),
+      };
+      const report = await runPassingSuite(root, { adapter });
+      const [reason] = report.results[0].reasons;
+      assert.equal(report.errored, 1);
+      assert.match(reason, expected);
+      assert.doesNotMatch(reason, /SENTINEL|--settings|-p /u);
+    }
+  });
+});
+
+test("a workspace that cannot be created is an errored probe, not a rejected suite", async () => {
+  await withTempDir("eval-setup-error-", async (root) => {
+    writeSingleProbeSuite(root, { checker: PASSING_CHECKER, id: "missing-parent/p1" });
+    const report = await runPassingSuite(root);
+    assert.equal(report.errored, 1);
+    assert.match(report.results[0].reasons[0], /probe execution error: ENOENT/u);
+  });
+});
+
+test("a workspace that cannot be removed is recorded and does not reject the suite", async (t) => {
+  await withTempDir("eval-cleanup-error-", async (root) => {
+    writeSingleProbeSuite(root, { checker: PASSING_CHECKER });
+    const realRmSync = fs.rmSync;
+    const attempted = [];
+    t.mock.method(fs, "rmSync", (path) => {
+      attempted.push(path);
+      throw new Error("simulated EBUSY");
+    });
+    syncBuiltinESMExports();
+    try {
+      const report = await runPassingSuite(root);
+      assert.equal(report.errored, 1);
+      assert.equal(report.passed, 0);
+      assert.equal(attempted.length, 2, "each directory is attempted");
+      assert.deepEqual(
+        report.results[0].reasons,
+        attempted.map(() => "workspace cleanup error: simulated EBUSY"),
+      );
+    } finally {
+      t.mock.restoreAll();
+      syncBuiltinESMExports();
+      for (const path of attempted) {
+        realRmSync(path, { recursive: true, force: true });
+      }
+    }
   });
 });
 
@@ -101,4 +174,21 @@ test("compareSuites reports errored probes separately from gains and regressions
   assert.equal(diff.passDelta, 0);
   assert.equal(diff.tokenDelta, 0);
   assert.equal(diff.perProbe[0].delta, null);
+});
+
+test("compareSuites reports probes that ran in one arm without scoring them", () => {
+  const result = (id, pass) => ({ id, pass, error: false, tokens: { input: 10, output: 0 } });
+  const diff = compareSuites(
+    { results: [result("shared", false), result("base-only", true)] },
+    { results: [result("shared", true), result("cand-only", true)] },
+  );
+  assert.deepEqual(diff.onlyInBase, ["base-only"]);
+  assert.deepEqual(diff.onlyInCandidate, ["cand-only"]);
+  assert.deepEqual(diff.comparableProbes, ["shared"]);
+  assert.equal(diff.comparableCount, 1);
+  assert.equal(diff.probeCount, 3);
+  assert.deepEqual(diff.gains, ["shared"]);
+  assert.deepEqual(diff.regressions, []);
+  assert.equal(diff.passDelta, 1);
+  assert.equal(diff.tokenDelta, 0);
 });

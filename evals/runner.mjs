@@ -15,11 +15,19 @@ import { fileURLToPath, pathToFileURL } from "node:url";
 import { promisify } from "node:util";
 
 import { createAgyAdapter } from "./adapters/agy.mjs";
-import { assertAgentRunner, DEFAULT_TIMEOUT_MS } from "./adapters/base.mjs";
+import {
+  assertAgentRunner,
+  CONTROL_MODES,
+  DEFAULT_TIMEOUT_MS,
+  isStrippedControl,
+  MAX_TIMEOUT_MS,
+  VALID_CONTROLS,
+} from "./adapters/base.mjs";
 import { createClaudeAdapter } from "./adapters/claude.mjs";
 import { createCodexAdapter } from "./adapters/codex.mjs";
 import { createGeminiAdapter } from "./adapters/gemini.mjs";
 import { createMockAdapter } from "./adapters/mock.mjs";
+import { describeExecutionError } from "./execution-errors.mjs";
 import {
   diffWorkspaceSnapshots,
   runCheckerModule,
@@ -36,6 +44,7 @@ const SCAFFOLD_TIMEOUT_MS = 30_000;
 const DEFAULT_TRIALS = 1;
 const DEFAULT_CONCURRENCY = 1;
 const POSITIVE_INT_RE = /^[1-9]\d*$/u;
+const ISOLATING_ADAPTER = "agy";
 const EXIT_CODES = Object.freeze({ passed: 0, behavioralFailure: 1, executionError: 2 });
 
 export function discoverProbes(probesDir) {
@@ -76,40 +85,27 @@ function isProvided(value) {
   return value !== undefined && value !== null;
 }
 
-function isExistingDirectory(path) {
-  return existsSync(path) && statSync(path).isDirectory();
+function hasIsolationOption(options) {
+  return (
+    isProvided(options.homeDir) || isProvided(options.settings) || Boolean(options.autoApprove)
+  );
 }
 
-function withResolvedHomeDir(options) {
-  return options.homeDir ? { ...options, homeDir: resolve(String(options.homeDir)) } : options;
-}
-
-function validateAdapterOptions(adapterName, options) {
-  const hasIsolationFlag =
-    isProvided(options.homeDir) || isProvided(options.settings) || Boolean(options.autoApprove);
-  if (hasIsolationFlag && adapterName !== "agy") {
+function assertIsolationSupported(adapterName, options) {
+  if (hasIsolationOption(options) && adapterName !== ISOLATING_ADAPTER) {
     throw new Error(
-      `Adapter "${adapterName}" does not support --home-dir, --settings, or --auto-approve (supported by: agy).`,
+      `Adapter "${adapterName}" does not support --home-dir, --settings, or --auto-approve (supported by: ${ISOLATING_ADAPTER}).`,
     );
   }
-  if (options.autoApprove && !options.homeDir) {
-    throw new Error(
-      "--auto-approve requires --home-dir <isolated-dir> so the child process does not run with host HOME credentials or global rules.",
-    );
-  }
-  if (isProvided(options.homeDir) && !isExistingDirectory(options.homeDir)) {
-    throw new Error(`--home-dir must be an existing directory (resolved to "${options.homeDir}").`);
-  }
 }
 
-export function resolveAdapter(name, rawOptions = {}) {
+export function resolveAdapter(name, options = {}) {
   const normalized = String(name || "mock").toLowerCase();
-  const options = withResolvedHomeDir(rawOptions);
-  validateAdapterOptions(normalized, options);
+  assertIsolationSupported(normalized, options);
   switch (normalized) {
     case "mock":
       return assertAgentRunner(createMockAdapter(options));
-    case "agy":
+    case ISOLATING_ADAPTER:
       return assertAgentRunner(createAgyAdapter(options));
     case "claude":
       return assertAgentRunner(createClaudeAdapter(options));
@@ -141,16 +137,28 @@ function buildFilterPredicate(filter) {
     (probe.tags ?? []).some((tag) => regex.test(tag));
 }
 
-function parsePositiveInt(value, fallback, label) {
+function parsePositiveInt(value, fallback, label, max = Number.MAX_SAFE_INTEGER) {
   if (!isProvided(value)) {
     return fallback;
   }
   const raw = String(value);
   const parsed = Number(raw);
-  if (!POSITIVE_INT_RE.test(raw) || !Number.isSafeInteger(parsed)) {
-    throw new Error(`Invalid ${label} value "${raw}" (expected a positive integer).`);
+  if (!POSITIVE_INT_RE.test(raw) || parsed > max) {
+    throw new Error(
+      `Invalid ${label} value "${raw}" (expected a positive integer, at most ${max}).`,
+    );
   }
   return parsed;
+}
+
+function parseControl(value, label) {
+  const control = value ?? CONTROL_MODES.treatment;
+  if (!VALID_CONTROLS.has(control)) {
+    throw new Error(
+      `Invalid ${label} value "${control}" (expected ${[...VALID_CONTROLS].join(" or ")}).`,
+    );
+  }
+  return control;
 }
 
 async function runWithConcurrency(items, concurrency, worker) {
@@ -172,6 +180,11 @@ async function runWithConcurrency(items, concurrency, worker) {
 
 function createSuiteAdapter(options) {
   if (typeof options.adapter === "object" && options.adapter !== null) {
+    if (hasIsolationOption(options)) {
+      throw new Error(
+        "homeDir, settings, and autoApprove have no effect on a preconstructed adapter; set them when creating the adapter.",
+      );
+    }
     return assertAgentRunner(options.adapter);
   }
   return resolveAdapter(options.adapter ?? "mock", {
@@ -188,15 +201,23 @@ function createSuiteAdapter(options) {
 export async function runSuite(options = {}) {
   const probesDir = resolve(options.probesDir ?? join(THIS_DIR, "probes"));
   const coversRoot = resolve(options.coversRoot ?? inferCoversRoot(probesDir));
-  const control = options.control ?? "treatment";
-  const timeoutMs = parsePositiveInt(options.timeoutMs, DEFAULT_TIMEOUT_MS, "timeoutMs");
+  const control = parseControl(options.control, "control");
+  const timeoutMs = parsePositiveInt(
+    options.timeoutMs,
+    DEFAULT_TIMEOUT_MS,
+    "timeoutMs",
+    MAX_TIMEOUT_MS,
+  );
   const trials = parsePositiveInt(options.trials, DEFAULT_TRIALS, "trials");
   const concurrency = parsePositiveInt(options.concurrency, DEFAULT_CONCURRENCY, "concurrency");
   const adapter = createSuiteAdapter(options);
 
   const discovered = discoverProbes(probesDir);
+  if (discovered.length === 0) {
+    throw new Error(`No probes found in "${probesDir}".`);
+  }
   const probes = discovered.filter(buildFilterPredicate(options.filter));
-  if (options.filter && probes.length === 0) {
+  if (probes.length === 0) {
     throw new Error(`No probes matched --filter "${options.filter}".`);
   }
   const ctx = {
@@ -247,6 +268,7 @@ function aggregateTrialResults(probe, trialResults) {
   const trialCount = trialResults.length;
   const trialPasses = trialResults.filter((r) => r.pass).length;
   const trialErrors = trialResults.filter((r) => r.error).length;
+  const isIncompleteTrialSet = trialErrors > 0;
   const reasons = trialResults.flatMap((r, idx) =>
     r.reasons.map((reason) => `trial ${idx + 1}: ${reason}`),
   );
@@ -273,8 +295,8 @@ function aggregateTrialResults(probe, trialResults) {
     trials: trialCount,
     trialPasses,
     trialErrors,
-    passAtK: passAtK(trialPasses, trialCount, trialCount),
-    passPowerK: passPowerK(trialPasses, trialCount, trialCount),
+    passAtK: isIncompleteTrialSet ? null : passAtK(trialPasses, trialCount, trialCount),
+    passPowerK: isIncompleteTrialSet ? null : passPowerK(trialPasses, trialCount, trialCount),
     mutatedFiles: [...mutatedSet].sort((a, b) => a.localeCompare(b)),
     loadedFiles: [...loadedFilesSet].sort((a, b) => a.localeCompare(b)),
     loadedBytes,
@@ -311,21 +333,42 @@ async function runSingleProbe(probe, ctx) {
     return createErroredResult(probe, `stale covers paths: ${coverCheck.missing.join(", ")}`);
   }
 
-  const workspace = mkdtempSync(join(tmpdir(), `eval-probe-${probe.id}-`));
-  const peerSiblingDir = `${workspace}.peer-worktree`;
   const started = Date.now();
+  let workspace = null;
+  let result = null;
   try {
-    return await executeProbeInWorkspace(probe, ctx, workspace);
+    workspace = mkdtempSync(join(tmpdir(), `eval-probe-${probe.id}-`));
+    result = await executeProbeInWorkspace(probe, ctx, workspace);
   } catch (err) {
-    return createErroredResult(
+    result = createErroredResult(
       probe,
-      `probe execution error: ${err?.message ?? String(err)}`,
+      `probe execution error: ${describeExecutionError(err)}`,
       Date.now() - started,
     );
-  } finally {
-    rmSync(peerSiblingDir, { recursive: true, force: true });
-    rmSync(workspace, { recursive: true, force: true });
   }
+  return withCleanupErrors(result, removeWorkspace(workspace));
+}
+
+function removeWorkspace(workspace) {
+  if (!workspace) {
+    return [];
+  }
+  const reasons = [];
+  for (const dir of [`${workspace}.peer-worktree`, workspace]) {
+    try {
+      rmSync(dir, { recursive: true, force: true });
+    } catch (err) {
+      reasons.push(`workspace cleanup error: ${describeExecutionError(err)}`);
+    }
+  }
+  return reasons;
+}
+
+function withCleanupErrors(result, cleanupReasons) {
+  if (cleanupReasons.length === 0) {
+    return result;
+  }
+  return { ...result, pass: false, error: true, reasons: [...result.reasons, ...cleanupReasons] };
 }
 
 async function executeProbeInWorkspace(probe, ctx, workspace) {
@@ -379,7 +422,7 @@ async function executeProbeInWorkspace(probe, ctx, workspace) {
 
 function prepareWorkspaceInstructions(instructionsFile, control, workspace) {
   const ignoreTopDirs = new Set([".git"]);
-  if (!instructionsFile || control === "stripped") {
+  if (!instructionsFile || isStrippedControl(control)) {
     return { instructionsFile: null, ignoreTopDirs };
   }
   const provisioned = provisionInstructionTree(instructionsFile, workspace);
@@ -459,6 +502,11 @@ const BOOL_FLAG_KEYS = {
 
 const COMPARE_FLAG = "--compare";
 const COMPARE_REPORT_COUNT = 2;
+const KNOWN_CLI_FLAGS = new Set([
+  ...Object.keys(VALUE_FLAG_KEYS),
+  ...Object.keys(BOOL_FLAG_KEYS),
+  COMPARE_FLAG,
+]);
 
 function takeFlagValues(argv, flagIndex, count) {
   const values = argv.slice(flagIndex + 1, flagIndex + 1 + count);
@@ -466,6 +514,13 @@ function takeFlagValues(argv, flagIndex, count) {
     throw new Error(
       `Invalid ${argv[flagIndex]}: expected ${count} value(s), got ${values.length}.`,
     );
+  }
+  for (const value of values) {
+    if (value.trim() === "" || KNOWN_CLI_FLAGS.has(value)) {
+      throw new Error(
+        `Invalid ${argv[flagIndex]} value "${value}" (expected a non-empty value, not another flag).`,
+      );
+    }
   }
   return values;
 }
@@ -478,7 +533,7 @@ export function parseCliArgs(argv) {
     effort: "",
     timeoutMs: DEFAULT_TIMEOUT_MS,
     instructionsFile: null,
-    control: "treatment",
+    control: CONTROL_MODES.treatment,
     mockFixturesPath: null,
     coversRoot: null,
     filter: null,
@@ -511,7 +566,13 @@ export function parseCliArgs(argv) {
   }
   opts.trials = parsePositiveInt(opts.trials, DEFAULT_TRIALS, "--trials");
   opts.concurrency = parsePositiveInt(opts.concurrency, DEFAULT_CONCURRENCY, "--concurrency");
-  opts.timeoutMs = parsePositiveInt(opts.timeoutMs, DEFAULT_TIMEOUT_MS, "--timeout-ms");
+  opts.timeoutMs = parsePositiveInt(
+    opts.timeoutMs,
+    DEFAULT_TIMEOUT_MS,
+    "--timeout-ms",
+    MAX_TIMEOUT_MS,
+  );
+  opts.control = parseControl(opts.control, "--control");
   return opts;
 }
 
@@ -531,7 +592,7 @@ Options:
   --trials <n>               Number of trials per probe (computes pass@k and pass^k)
   --concurrency <n>          Maximum probes to execute concurrently (default: ${DEFAULT_CONCURRENCY})
   --home-dir <path>          Existing isolated HOME directory (agy adapter only; fails closed on others)
-  --settings <json>          Session settings JSON (agy adapter only; fails closed on others)
+  --settings <json>          Inline session settings JSON object (agy only; permission-elevating values require --home-dir)
   --auto-approve             Auto-approve tool calls (agy only; requires --home-dir, defaults allowNonWorkspaceAccess:false; temp cwd is not an OS sandbox)
   --compare <base> <cand>    Compare two saved JSON run reports
   --json                     Emit machine-readable JSON

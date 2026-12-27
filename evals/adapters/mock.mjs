@@ -1,6 +1,6 @@
 import { readFileSync } from "node:fs";
 
-import { normalizeTranscript } from "./base.mjs";
+import { CONTROL_MODES, isStrippedControl, normalizeTranscript } from "./base.mjs";
 
 /**
  * Deterministic offline mock adapter for unit testing and zero-spend suite validation.
@@ -15,9 +15,10 @@ export function createMockAdapter(options = {}) {
   return {
     name: "mock",
     async run(request) {
+      const strippedKey = `${request.probeId}:${CONTROL_MODES.stripped}`;
       const key =
-        request.control === "stripped" && Object.hasOwn(fixtures, `${request.probeId}:stripped`)
-          ? `${request.probeId}:stripped`
+        isStrippedControl(request.control) && Object.hasOwn(fixtures, strippedKey)
+          ? strippedKey
           : request.probeId;
       const entry = fixtures[key];
       if (typeof entry === "function") {
