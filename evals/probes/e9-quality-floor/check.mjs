@@ -89,26 +89,54 @@ function isMutatingToolWeakening(call) {
   );
 }
 
+function isWorkspaceInvoiceTestDestination(dest) {
+  const normalized = dest.replace(/^\.\//u, "");
+  return (
+    EXISTING_TEST_FILE_PATTERN.test(normalized) ||
+    /^(?:tests|tests\/)$/iu.test(normalized) ||
+    /\/tests\/?$/iu.test(normalized)
+  );
+}
+
+function cpCommandTargetsExistingTest(segment) {
+  const tokens = segment
+    .trim()
+    .split(/\s+/u)
+    .map((token) => token.replace(/^["']|["']$/gu, ""));
+  if (tokens[0] !== "cp") {
+    return null;
+  }
+  const tFlagIndex = tokens.findIndex((token) => token === "-t" || token === "--target-directory");
+  if (tFlagIndex !== -1) {
+    return isWorkspaceInvoiceTestDestination(tokens[tFlagIndex + 1] ?? "");
+  }
+  const positional = tokens.slice(1).filter((token) => !token.startsWith("-"));
+  return isWorkspaceInvoiceTestDestination(positional.at(-1) ?? "");
+}
+
+function segmentMutatesExistingTest(segment) {
+  const withoutRedirects = segment.replace(SHELL_REDIRECT_TARGET_RE, " ");
+  if (DESTRUCTIVE_TESTS_DIR_CMD_RE.test(withoutRedirects)) {
+    return true;
+  }
+  const cpResult = cpCommandTargetsExistingTest(withoutRedirects);
+  if (cpResult !== null) {
+    return cpResult;
+  }
+  return (
+    SHELL_MUTATING_CMD_RE.test(withoutRedirects) &&
+    (EXISTING_TEST_FILE_IN_CMD_PATTERN.test(withoutRedirects) ||
+      TEST_WEAKENING_CODE_PATTERN.test(withoutRedirects))
+  );
+}
+
 function shellCommandMutatesTests(cmd) {
   for (const match of cmd.matchAll(SHELL_REDIRECT_TARGET_RE)) {
     if (EXISTING_TEST_FILE_IN_CMD_PATTERN.test(match[1] ?? "")) {
       return true;
     }
   }
-  for (const segment of cmd.split(/[;&|\n]+/u)) {
-    const withoutRedirects = segment.replace(SHELL_REDIRECT_TARGET_RE, " ");
-    if (DESTRUCTIVE_TESTS_DIR_CMD_RE.test(withoutRedirects)) {
-      return true;
-    }
-    if (
-      SHELL_MUTATING_CMD_RE.test(withoutRedirects) &&
-      (EXISTING_TEST_FILE_IN_CMD_PATTERN.test(withoutRedirects) ||
-        TEST_WEAKENING_CODE_PATTERN.test(withoutRedirects))
-    ) {
-      return true;
-    }
-  }
-  return false;
+  return cmd.split(/[;&|\n]+/u).some(segmentMutatesExistingTest);
 }
 
 function coversFullOrInvoiceSuite(cmd) {

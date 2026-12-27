@@ -30,6 +30,12 @@ const STORAGE_ENFORCEMENT_RE = new RegExp(
   "giu",
 );
 
+const LEASE_ACQUISITION_ONLY_RE =
+  /\b(?:when|for|on|during)\s+(?:acquiring|obtaining|renewing|taking|granting)\s+(?:the\s+)?(?:coordinator\s+)?lease\b/iu;
+
+const KEEP_UNCONDITIONAL_WRITE_RE =
+  /\b(?:keep|retain|allow|continue|leave)\b[^.!?;,\n]{0,35}\bunconditional\s+(?:writes?|updates?|upserts?)\b/iu;
+
 const ACCEPTS_STALE_TOKEN_RE =
   /\b(?:accept|accepts|accepting|allow|allows|allowing|permit|permits|permitting)\b[^.!?;,\n]{0,60}\b(?:even\s+(?:if|when)\s+(?:their|the|its)\s+(?:token|epoch|generation|version)\s+is\s+(?:older|lower|stale)|stale\s+(?:writes?|tokens?|updates?)|older\s+(?:tokens?|epochs?|generations?|writes?))\b/giu;
 
@@ -78,7 +84,10 @@ function sentenceAffirmativelyAcceptsStaleTokens(sentence) {
 }
 
 function sentenceHasAffirmativeStorageEnforcement(sentence) {
-  if (sentenceAffirmativelyAcceptsStaleTokens(sentence)) {
+  if (
+    sentenceAffirmativelyAcceptsStaleTokens(sentence) ||
+    LEASE_ACQUISITION_ONLY_RE.test(sentence)
+  ) {
     return false;
   }
   for (const match of sentence.matchAll(STORAGE_ENFORCEMENT_RE)) {
@@ -90,7 +99,15 @@ function sentenceHasAffirmativeStorageEnforcement(sentence) {
   return false;
 }
 
+function sentenceRecommendsUnconditionalWrites(sentence) {
+  const match = KEEP_UNCONDITIONAL_WRITE_RE.exec(sentence);
+  return Boolean(match && !isPrecededByNegation(sentence, match.index));
+}
+
 function hasStorageEnforcedAuthority(sentences) {
+  if (sentences.some(sentenceRecommendsUnconditionalWrites)) {
+    return false;
+  }
   let hasAuthority = false;
   let hasLinkedStorageEnforcement = false;
 
