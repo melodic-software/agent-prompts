@@ -18,7 +18,7 @@
 
 ## Production Milestones
 
-- Alpha milestone and feature-complete vs. content-complete gates (separate feature completion, content completion, quality bar, and early-unstable funding usage; state which applies)
+- Alpha milestone and feature-complete vs. content-complete gates (separate feature completion, content completion, and quality bar; some funders call any early unstable build alpha; state which applies)
 - Beta milestone (internal content-complete polish and bug bar vs. closed technical or public load-test beta; state criteria and audience)
 - Closing gate (one studio's name for a last phase before release that allows repairs and polish but no new content or features)
 - Release candidate / RC and Gold Master / GM submission

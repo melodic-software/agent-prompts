@@ -17,7 +17,7 @@
 
 ## What Studies of Learning Say
 
-- Productive failure (unassisted attempt before instruction; meta-analyses favor it over explain-first teaching except for grades 2 to 5)
+- Productive failure (unassisted attempt before instruction; a 53-study review favors it over explain-first teaching, except for grades 2 to 5)
 - Expertise reversal (help that lifts beginners holds back people who already know the subject)
 - External vs. internal focus cue (cuing intended movement effect vs. body-part mechanics; review evidence is mixed between an external edge and parity)
 - Game-based approach (a school of sports teaching: people learn through small, changed versions of the real game)

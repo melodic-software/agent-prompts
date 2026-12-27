@@ -26,7 +26,7 @@
 ## Ways to Cover a Scene
 
 - Camera setup (one position of the camera with the lighting arranged for it; every new setup costs set time; distinct from narrative setup and payoff)
-- Planned shot vs. take vs. editorial shot (shot-list view vs. one recorded roll vs. cut media span; one setup can yield many shots and one take many cuts)
+- Planned shot vs. take vs. editorial shot (shot-list view vs. one recorded attempt vs. media span in a cut; one setup can yield many planned shots, one take many editorial shots)
 - Single-setup scene / sequence shot (a whole scene in one long take; the staging replaces the editing, so little can be repaired later)
 - Coverage vs. shot-by-shot shooting (several angles repeat most of the scene and leave the choice to the editor vs. each shot is made for one moment, with little overlap)
 - Matching reversals (two facing shots mirror each other in size, lens, and height; a small accidental difference looks like a mistake)

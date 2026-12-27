@@ -819,6 +819,36 @@ test_slice_gloss_length_and_acronym_gates() {
   printf '\n- Real-time transport protocol (RTP / RTCP)\n' >>"$dir/prompts/vocabulary/design/typography.md"
   assert_pass "spaced paired-variant/protocol parenthetical (RTP / RTCP) passes (Gate D bans only single-token bare acronyms)" \
     --prompts-dir "$dir/prompts"
+
+  local awk_bin loc out rc ok_file bad_file scanner="$SCRIPT_DIR/lib/scan-vocab-slice.awk"
+  dir="$(run_case_dir scanner-utf8-locale-parity)"
+  ok_file="$dir/utf8-140.md"
+  bad_file="$dir/utf8-141.md"
+  printf '# UTF8\n\n## Gloss\n\n- Boundary (%s)\n' "$gloss140_utf8" >"$ok_file"
+  printf '# UTF8\n\n## Gloss\n\n- Oversize (%s)\n' "$gloss141_utf8" >"$bad_file"
+  for awk_bin in gawk mawk; do
+    command -v "$awk_bin" >/dev/null 2>&1 || continue
+    for loc in C C.UTF-8; do
+      rc=0
+      out="$(LC_ALL="$loc" "$awk_bin" -v max_lines=94 -v max_gloss_chars=140 -f "$scanner" "$ok_file" 2>&1)" || rc=$?
+      if ((rc == 0)) && ! grep -q "BULLET_GLOSS_LEN" <<<"$out"; then
+        passed=$((passed + 1))
+        printf 'PASS: %s under LC_ALL=%s accepts 140-char UTF-8 gloss (142 bytes)\n' "$awk_bin" "$loc"
+      else
+        failed=$((failed + 1))
+        printf 'FAIL: %s under LC_ALL=%s accepts 140-char UTF-8 gloss (got exit %s)\n%s\n' "$awk_bin" "$loc" "$rc" "$out" >&2
+      fi
+      rc=0
+      out="$(LC_ALL="$loc" "$awk_bin" -v max_lines=94 -v max_gloss_chars=140 -f "$scanner" "$bad_file" 2>&1)" || rc=$?
+      if ((rc == 0)) && grep -q $'BULLET_GLOSS_LEN\034'"$bad_file"$'\0345\034141\034' <<<"$out"; then
+        passed=$((passed + 1))
+        printf 'PASS: %s under LC_ALL=%s reports 141 chars for 141-char UTF-8 gloss (143 bytes)\n' "$awk_bin" "$loc"
+      else
+        failed=$((failed + 1))
+        printf 'FAIL: %s under LC_ALL=%s reports 141 chars for 141-char UTF-8 gloss (got exit %s)\n%s\n' "$awk_bin" "$loc" "$rc" "$out" >&2
+      fi
+    done
+  done
 }
 
 main() {

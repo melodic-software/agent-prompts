@@ -24,7 +24,7 @@
 
 - Viable options (choices that expert players can really win with, not ones that only stand on the list)
 - Double-or-halve rule (a value that is clearly wrong is doubled or cut in half, because a small nudge shows little; also called the rule of 2)
-- Too weak first vs. too strong first (launching undertuned to avoid obsoleting options vs. overtuned so testers do not abandon a weak piece)
+- Too weak first vs. too strong first (starting a new piece undertuned to avoid obsoleting options vs. overtuned so testers do not abandon it)
 - Restricted play (a research method: forbid a computer player one move, and see how much less often it wins)
 - Ban rate (how often players shut a character out before the match; read beside the win rate to find what is too strong)
 - Critical analysis of a game (taking a finished game apart: its rules, what people do with them, and what they feel)

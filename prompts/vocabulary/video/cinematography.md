@@ -19,7 +19,7 @@
 
 - Focal-length perspective control (wide expansion vs. telephoto compression; the distance to the subject causes the change, and the lens only sets how much is in the picture)
 - Anamorphic vs. spherical optics (oval bokeh, horizontal flare, squeeze)
-- Normal lens (roughly 50 mm on 36 mm width, appearing undistorted; tied to preferred viewing distance rather than eye optics)
+- Normal lens (roughly 50 mm on 36 mm width, appearing undistorted; one study ties this to preferred viewing distance, not eye optics)
 - Prime vs. zoom lens (one fixed focal length vs. a range that can change during the shot)
 - Depth of field, circle of confusion / CoC, and hyperfocal distance
 - Deep vs. shallow focus (near and far are sharp together vs. only one plane is)
