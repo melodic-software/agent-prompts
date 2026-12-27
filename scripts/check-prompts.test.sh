@@ -228,6 +228,13 @@ test_prompt_guards() {
   printf '\nRead tasks/*/verbatim.md\n' >>"$dir/prompts/README.md"
   assert_fail_match "wildcard capture in prompt catalog" "CHK-06.*README.md.*Fix:" --prompts-dir "$dir/prompts"
 
+  local slug
+  for slug in '{slug}' "\$TASK" "\${TASK}"; do
+    dir="$(run_case_dir "task-placeholder-$slug")"
+    printf '\nLoad tasks/%s/verbatim.md\n' "$slug" >>"$dir/prompts/README.md"
+    assert_fail_match "task placeholder $slug" "CHK-06.*README.md.*Fix:" --prompts-dir "$dir/prompts"
+  done
+
   dir="$(run_case_dir task-starter)"
   printf '\n- [brief.md](brief.md)\n' >>"$dir/starters/README.md"
   printf 'Read tasks/<slug>/ for context.\n' >"$dir/starters/brief.md"
@@ -255,8 +262,20 @@ test_prompt_guards() {
     assert_fail_match "filler: $phrase" "CHK-01.*guide.md.*Fix:" --prompts-dir "$dir/prompts"
   done
 
-  dir="$(run_case_dir repeated-rule)"
   local rule='Keep every verified record in the shared archive until the review ends.'
+  dir="$(run_case_dir rule-labels)"
+  printf '\n- **First:** %s\n' "$rule" >>"$dir/prompts/ROOT.md"
+  sync_fixture_self_contained "$dir"
+  printf '\n- **Second:** %s\n' "$rule" >>"$dir/prompts/references/guide.md"
+  assert_fail_match "same rule under different labels" "CHK-11.*guide.md.*ROOT.md.*Fix:" --prompts-dir "$dir/prompts"
+
+  dir="$(run_case_dir rule-emphasis)"
+  printf '\n%s\n' "$rule" >>"$dir/prompts/ROOT.md"
+  sync_fixture_self_contained "$dir"
+  printf '\n**%s**\n' "$rule" >>"$dir/prompts/references/guide.md"
+  assert_fail_match "fully bolded rule" "CHK-11.*guide.md.*ROOT.md.*Fix:" --prompts-dir "$dir/prompts"
+
+  dir="$(run_case_dir repeated-rule)"
   mkdir "$dir/prompts/workflows"
   printf '\n[Review](workflows/review.md)\n' >>"$dir/prompts/ROOT.md"
   sync_fixture_self_contained "$dir"

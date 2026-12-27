@@ -1,5 +1,5 @@
 BEGIN {
-  task_path = "(^|[^[:alnum:]_.-])" task_dir "/[[:alnum:]_*<>%.-]+/"
+  task_path = "(^|[^[:alnum:]_.-])" task_dir "/[[:alnum:]_*<>%.${}-]+/"
   task_template = task_dir "/<task-slug>/(prompt[.]md|harnesses/<harness-slug>[.]md)`"
 }
 
@@ -28,7 +28,6 @@ function check_filler(text,    prose, phrase) {
 
 function record(sentence,    key, words) {
   key = tolower(sentence)
-  gsub(/[*_`]/, "", key)
   gsub(/[,;:]/, " ", key)
   gsub(/[[:space:]]+/, " ", key)
   sub(/^ /, "", key)
@@ -69,7 +68,11 @@ starter { next }
 fence { next }
 /^[[:space:]]*($|#|[|])/ { finish(); next }
 {
-  if (sub(/^[[:space:]]*([-*+]|[0-9]+[.)])[[:space:]]+/, "")) finish()
+  if (sub(/^[[:space:]]*([-*+]|[0-9]+[.)])[[:space:]]+/, "")) {
+    finish()
+    sub(/^[*][*][^*]+:[*][*][[:space:]]+/, "")
+  }
+  gsub(/[*_`]/, "")
   if (pending == "") start = FNR
   pending = pending " " $0
   while (match(pending, /[.!?]+([[:space:]]+|$)/)) {
