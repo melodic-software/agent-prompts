@@ -2,14 +2,9 @@
   "$schema": "https://raw.githubusercontent.com/melodic-software/ci-workflows/main/schemas/v1/automation.schema.json",
   "schemaVersion": 1,
   "secrets": {
-    "provider": "env",
     "credentialModes": {
       "claude-code": "oauth-secret"
     }
-  },
-  "workTracking": {
-    "provider": "github-issues",
-    "statusField": "Work status"
   },
   "checks": {
     "languages": ["markdown", "yaml", "typescript", "javascript", "shell"],
@@ -32,58 +27,37 @@
     }
   },
   "execution": {
-    "defaultHarness": "claude-code",
-    "harnesses": ["claude-code"],
     "stages": {
       "code-review": {
         "profile": {
           "workType": "review"
-        },
-        "effort": "medium"
+        }
       },
       "security-review": {
         "profile": {
           "workType": "security"
-        },
-        "effort": "high"
+        }
       }
     }
   },
   "stages": {
     "checks": { "enabled": true },
-    "ad-hoc": { "enabled": true },
     "code-review": {
-      "enabled": true,
-      "mode": "enforcing",
       "escalateOn": ["findings"]
     },
     "security-review": {
-      "enabled": true,
-      "mode": "enforcing",
       "escalateOn": ["findings"]
     },
     "merge-risk": {
-      "enabled": true,
-      "mode": "tiered",
-      "escalateOn": ["security-path", "billing"],
       "semanticClassifier": {
-        "enabled": true,
-        "mode": "advisory"
+        "enabled": true
       }
     },
     "spec-verify": {
-      "enabled": false,
-      "mode": "off",
-      "skipPaths": ["docs/**", "**/*.md"]
-    },
-    "pull-request-unblocking": {
-      "enabled": true
+      "mode": "off"
     },
     "pull-request-merging": {
       "enabled": false
-    },
-    "telemetry-analysis": {
-      "enabled": true
     }
   },
   "capabilities": {
@@ -126,13 +100,5 @@
       "enabled": true,
       "allowedEffects": ["read-only", "comment", "label", "branch-push", "pull-request-write"]
     }
-  },
-  "telemetry": {
-    "otel": true,
-    "stepSummary": true,
-    "sink": "jsonl-artifact"
-  },
-  "policyCascade": {
-    "enabled": true
   }
 }
