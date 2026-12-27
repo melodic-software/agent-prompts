@@ -958,7 +958,7 @@ main() {
   test_cursorrules_and_cursor_ide_catch
   test_static_model_tokens
   test_org_leaks_across_core_and_adapters
-  test_raw_base_url_parameterization "$RAW_BASE"
+  test_raw_base_url_parameterization "$RAW_BASE" "$REPO_ROOT"
   test_host_paths_and_private_ips
   test_antigravity_gemini_mutual_isolation
   test_codex_and_gemini_adapter_isolation

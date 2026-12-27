@@ -49,6 +49,7 @@ ADAPTERS_EXPLICIT=0 STARTERS_EXPLICIT=0 TASKS_EXPLICIT=0 GUIDES_EXPLICIT=0 PROMP
 DENY_FILE="${CHECK_PROMPTS_DENY_FILE:-}"
 RAW_BASE_URL_OPT=""
 RAW_REPO_BASE_URL="$DEFAULT_RAW_REPO_BASE_URL"
+declare -a ALLOWED_RAW_BASE_URLS=("$DEFAULT_RAW_REPO_BASE_URL")
 pointers=0 unresolved=0 adapters=0 starters=0 tasks=0 root_lines=0 target_resolved=0 target_is_file=0
 
 declare -a PROMPTS_MD=() ADAPTER_MD=() STARTER_MD=() TASK_MD=() GUIDE_MD=()
@@ -290,11 +291,13 @@ resolve_directories() {
 }
 
 resolve_raw_base_url() {
-  local raw="" remote="" slug=""
+  local raw="" remote="" slug="" explicit=0
   if [[ -n "$RAW_BASE_URL_OPT" ]]; then
     raw="$RAW_BASE_URL_OPT"
+    explicit=1
   elif [[ -n "${CHECK_PROMPTS_RAW_BASE_URL:-}" ]]; then
     raw="$CHECK_PROMPTS_RAW_BASE_URL"
+    explicit=1
   else
     remote="$(git -C "$repo_root" remote get-url origin 2>/dev/null || true)"
     if [[ "$remote" =~ github\.com[:/]([^/]+/[^/[:space:]]+)$ ]]; then
@@ -312,6 +315,10 @@ resolve_raw_base_url() {
   raw="${raw%/}"
   [[ "$raw" =~ ^https?://[^[:space:]]+$ ]] || usage_err "invalid raw base URL: $raw"
   RAW_REPO_BASE_URL="$raw"
+  ALLOWED_RAW_BASE_URLS=("$RAW_REPO_BASE_URL")
+  if ((explicit == 0)) && [[ "$RAW_REPO_BASE_URL" != "$DEFAULT_RAW_REPO_BASE_URL" ]]; then
+    ALLOWED_RAW_BASE_URLS+=("$DEFAULT_RAW_REPO_BASE_URL")
+  fi
 }
 
 collect_inventory() {
@@ -396,7 +403,7 @@ check_pointers_in_file() {
 }
 
 validate_raw_urls_in_file() {
-  local f="$1" label="$2" line ln=0 raw_match url rel_target rest prefix
+  local f="$1" label="$2" line ln=0 raw_match url rel_target rest prefix base matched_base
   while IFS= read -r line || [[ -n "$line" ]]; do
     ln=$((ln + 1))
     rest="$line"
@@ -406,11 +413,18 @@ validate_raw_urls_in_file() {
       rest="${rest#*"$raw_match"}"
       url="${raw_match%[.,;:]}"
       pointers=$((pointers + 1))
-      if [[ "$url" != "$RAW_REPO_BASE_URL"/* ]]; then
+      matched_base=""
+      for base in "${ALLOWED_RAW_BASE_URLS[@]}"; do
+        if [[ "$url" == "$base"/* ]]; then
+          matched_base="$base"
+          break
+        fi
+      done
+      if [[ -z "$matched_base" ]]; then
         fail_unresolved "${label} raw URL outside $RAW_REPO_BASE_URL in $f:$ln -> $url"
         continue
       fi
-      rel_target="${url#"$RAW_REPO_BASE_URL"/}"
+      rel_target="${url#"$matched_base"/}"
       resolve_repo_target "$rel_target"
       if ((target_resolved == 0)); then
         fail_unresolved "broken ${label} raw URL in $f:$ln -> $url (missing $rel_target)"
@@ -946,7 +960,7 @@ main() {
   validate_core_hub_and_spoke
   validate_cards
   validate_adapters
-  validate_starters "$STARTERS_DIR" "$ROOT_FILE" "$CATALOG_FILENAME" "$STARTERS_DIRNAME" "$SLUG_MD_RE" "$SELF_CONTAINED_FILENAME" "$STANDALONE_UNIVERSAL_FILENAME" "$RAW_REPO_BASE_URL" "$DEFAULT_PROMPTS_DIR"
+  validate_starters "$STARTERS_DIR" "$ROOT_FILE" "$CATALOG_FILENAME" "$STARTERS_DIRNAME" "$SLUG_MD_RE" "$SELF_CONTAINED_FILENAME" "$STANDALONE_UNIVERSAL_FILENAME" "$DEFAULT_PROMPTS_DIR" "${ALLOWED_RAW_BASE_URLS[@]}"
   validate_tasks
   validate_guides
   validate_line_caps_and_toc

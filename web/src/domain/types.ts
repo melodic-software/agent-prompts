@@ -1,6 +1,7 @@
+import type { CardStage } from "../taxonomy.ts";
+
+export type { CardStage };
 export type ActiveTab = "prompts" | "cards" | "rules" | "vocabulary" | "guides";
-export type CardStage =
-  "0 Discover" | "1 Prototype" | "2 Design" | "3 Implement" | "4 Verify" | "5 Deliver" | "Anytime";
 export type DeliveryMode = "ask-before-merge" | "end-to-end" | "ask-before-commit" | "read-only";
 
 export type ContextLoading = "progressive" | "exhaustive";

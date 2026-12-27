@@ -22,8 +22,37 @@ test_org_leaks_across_core_and_adapters() {
 }
 
 test_raw_base_url_parameterization() {
-  local raw_base="$1"
-  local dir fork_base="https://raw.githubusercontent.com/example-fork/custom-prompts/main"
+  local raw_base="$1" repo_root="$2"
+  local dir unmodified_dir fork_base="https://raw.githubusercontent.com/example-fork/custom-prompts/main"
+
+  GITHUB_REPOSITORY="example-fork/custom-prompts" \
+    assert_pass "unmodified repository passes when GITHUB_REPOSITORY points to a fork" \
+    --prompts-dir "$repo_root/prompts" \
+    --adapters-dir "$repo_root/adapters" \
+    --starters-dir "$repo_root/starters" \
+    --tasks-dir "$repo_root/tasks" \
+    --guides-dir "$repo_root/guides"
+
+  unmodified_dir="$(run_case_dir raw-base-url-unmodified-fork)"
+  GITHUB_REPOSITORY="example-fork/custom-prompts" \
+    assert_pass "unmodified fork fixture passes with GITHUB_REPOSITORY auto-detection" \
+    --prompts-dir "$unmodified_dir/prompts"
+
+  git -C "$unmodified_dir" init -q
+  git -C "$unmodified_dir" remote add origin "https://github.com/example-fork/custom-prompts.git"
+  assert_pass "unmodified fork fixture passes with git origin auto-detection" \
+    --prompts-dir "$unmodified_dir/prompts"
+
+  assert_fail_match "explicit --raw-base-url strictly rejects mismatched upstream URLs" \
+    "raw URL outside" \
+    --prompts-dir "$unmodified_dir/prompts" \
+    --raw-base-url "$fork_base"
+
+  CHECK_PROMPTS_RAW_BASE_URL="$fork_base" \
+    assert_fail_match "explicit CHECK_PROMPTS_RAW_BASE_URL strictly rejects mismatched upstream URLs" \
+    "raw URL outside" \
+    --prompts-dir "$unmodified_dir/prompts"
+
   dir="$(run_case_dir raw-base-url-flag)"
   sed -i "s|${raw_base}|${fork_base}|g" \
     "$dir/starters/self-contained.md" \
