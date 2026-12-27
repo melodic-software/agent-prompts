@@ -41,7 +41,7 @@ function isReadOnlyTask(item: PromptItem, paramValues: ParamValuesMap): boolean 
   if (!spec) return false;
   const { OUTPUT_MODE: saved } = paramValues[item.slug] ?? {};
   const outputMode = saved ?? spec.default;
-  return outputMode === "read-only" || outputMode === "report-only";
+  return outputMode === "read-only" || outputMode === "report-only" || outputMode === "plan-only";
 }
 
 type DeliverySetting = Pick<EffectiveSettings, "deliveryMode" | "deliverySource">;
