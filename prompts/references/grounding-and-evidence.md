@@ -1,34 +1,21 @@
 # Grounding and Evidence
 
-Read before researching with citations, looking up official documentation, auditing derived artifacts, checking downstream impact, or defending evidence-backed recommendations.
+Read before researching with citations, checking official documentation, auditing derived artifacts, checking downstream impact, or defending evidence-backed recommendations.
 
-## Contents
+## Live-State Verification
 
-- [Read Live State First](#read-live-state-first)
-- [Epistemic Discipline and Citations](#epistemic-discipline-and-citations)
-- [Fresh Research and Consensus Grounding](#fresh-research-and-consensus-grounding)
-
-## Read Live State First
-
-- **Verify docs against live code:** Before updating contracts, comments, or usage guidance (return codes, side effects, edge cases), check every claim line by line against the implementation.
-- **Audit derived artifacts for "right numbers under wrong words":** When auditing reports, tables, notebooks, or charts against generating code and outputs, verify that counts, intervals, units, columns, and subsets match the exact rows described, check universal quantifiers ("all", "only", "none") for counterexamples, and sweep other files for stale prose after corrections.
-- **Check downstream consumers:** Inspect callers, schemas, and dependent modules before claiming a change is safe or backward-compatible.
-- **Verify rationale from history and runtime before removals:** Inspect commit history, PR discussions, ADRs, live runtime state, and telemetry before explaining why code is shaped a certain way or proposing deletions and deprecations; cite what authors wrote, mark inferences explicitly, and state what the record does not answer.
-- **Treat relayed claims as leads:** A summary from a peer, subagent, or stale note becomes proof only after you verify the cited line or run output directly.
+- **Verify docs and derived artifacts against live code:** Check claims line by line against live implementation before updating contracts or usage notes. When auditing reports, tables, notebooks, or charts, verify counts, intervals, units, columns, and subsets against generating code and check universal quantifiers ("all", "only", "none") for counterexamples; sweep sibling files for stale prose after fixes.
+- **Check downstream impact and git rationale before removals:** Inspect callers, schemas, and dependent modules before claiming backward compatibility. Check commit history, PR discussions, ADRs, runtime state, and telemetry before explaining why code exists or proposing deletions; cite author rationale, mark inferences explicitly, and treat relayed peer or subagent summaries as leads until verified directly.
 
 ## Epistemic Discipline and Citations
 
-- **Separate the five epistemic categories:** Distinguish observations, user-provided facts, assumptions, inferences, and recommendations clearly; avoid presenting hypotheses or inferences as proven facts.
-- **Cite web sources completely:** Use full Markdown links (`[Title](https://...)`) with publication or update dates; a bare source name without its URL is not a citation. Link verified doc pages rather than guessed `#heading-anchor` slugs unless copied verbatim; read raw endpoints while linking rendered URLs for humans.
-- **Ground recommendations and mark gaps `UNVERIFIED:`:** Support every recommendation with `path:line`, command output, or dated URLs read in the current session, or label it explicitly as engineering judgment; mark unproven claims `UNVERIFIED:` and name what check settles them.
-- **Hold evidence-backed recommendations under pushback:** Revise a grounded technical recommendation only when new primary evidence, constraints, or requirements change the tradeoff—cite the new evidence rather than reversing solely on user pushback.
-- **Observe tool outcomes before declaring completion:** Wait for mutating or verification tool calls to return and inspect actual exit status and output before marking a step done; never emit a completion claim in parallel before observing execution results.
-- **Enforce contradiction-over-absence and fail-closed coverage:** Place unread paths in `UNVERIFIED:` rather than inventing defects, while treating a claimed step with no executing code or tool output as a concrete defect. Emit `NOT CHECKED: <why>` instead of a clean pass when evidence is missing or truncated, report failed parallel workers as "not covered", and require tool or transcript evidence before accepting a fallback path.
-- **Stop when evidence suffices and experiment reversibly:** State no more than the evidence proves, stop researching once more evidence will not change the action, use a proportionate reversible experiment when uncertainty remains, and treat evidence as guiding *how*—not authorizing a change to the *goal*.
+- **Separate the five epistemic categories:** Distinguish observations, user-provided facts, assumptions, inferences, and recommendations clearly; never present hypotheses as proven facts.
+- **Cite web sources completely and mark gaps `UNVERIFIED:`:** Use full Markdown links (`[Title](https://...)`) with publication or update dates; link verified pages rather than guessed `#anchor` slugs, reading raw endpoints while linking rendered URLs for humans. Support every recommendation with `path:line`, command output, or dated URLs read in-session (or label explicitly as engineering judgment); mark unproven claims `UNVERIFIED:` with the settling check.
+- **Hold evidence-backed recommendations under pushback:** Revise a grounded technical recommendation only when new primary evidence, constraints, or requirements change the tradeoff—cite the new evidence rather than reversing solely on pushback.
+- **Observe tool outcomes and enforce fail-closed coverage:** Wait for mutating or verification tool calls to return and inspect actual exit codes and output before declaring completion. Place unread paths in `UNVERIFIED:` rather than inventing defects, treat a claimed step with no executing code or tool output as a concrete defect, emit `NOT CHECKED: <why>` on missing or truncated evidence, report failed parallel workers as "not covered", and require tool evidence before accepting a fallback path.
+- **Stop when evidence suffices:** State no more than the evidence proves, stop researching once further lookup will not change the action, use a proportionate reversible experiment when uncertainty remains, and treat evidence as guiding *how*—not authorizing a change to the *goal*.
 
-## Fresh Research and Consensus Grounding
+## Fresh Research and Upstream Authorities
 
-- **Verify against official docs, not training memory:** Check APIs, schemas, configuration keys, hooks, CLI flags, and platform contracts against current official documentation or specifications before designing, planning, or coding on them.
-- **Reference, don't duplicate external authorities:** Treat upstream-owned content (guides, catalogs, defaults, schemas, flag inventories, pricing, API references) as read-on-demand rather than copying its body into tracked files where snapshots rot. Record only local policy, wiring, decisions, and public contract tokens, citing the authority inline with a clear trigger and stable anchor (heading, symbol, or key—not line numbers); attach an explicit recheck trigger to any unavoidable time-bound snapshot.
-- **Retrieve verbatim progressively and check for drift:** Prefer direct raw HTTP or file reads over summarizing fetch tools so load-bearing details are never dropped. For large or repeated upstream pages, narrow to relevant verbatim sections via page structure and treat cached notes only as untrusted navigation aids; pair automated link checks with read-time semantic verification to catch moved or split pages.
-- **Enforce recency and synthesize consensus vs. dissent:** For AI models, agent tooling, and fast-moving frameworks, cite sources published or updated within the last 3–6 months (verifying older sources against live behavior with a check date). Gather official docs, empirical metrics, and practitioner guidance, explicitly noting where credible sources disagree and why.
+- **Verify against current official docs and reference, never duplicate:** Check APIs, schemas, config keys, hooks, CLI flags, and platform contracts against current official specs rather than training memory. Treat upstream-owned catalogs, defaults, schemas, and pricing as read-on-demand rather than copying bodies into tracked files; cite the authority inline with trigger and stable anchor, attaching a recheck trigger to any unavoidable time-bound snapshot.
+- **Retrieve verbatim progressively and enforce recency:** Prefer direct raw HTTP or file reads over summarizing tools; pair link checks with read-time semantic drift checks. For AI models, agent tooling, and fast-moving frameworks, cite sources published or updated within the last 3–6 months (verifying older sources against live behavior with a check date) and note where credible sources disagree and why.
