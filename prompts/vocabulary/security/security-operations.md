@@ -30,7 +30,7 @@
 - Containment, eradication, and clean-state recovery sequencing (isolating hosts before evicting persistence and rebuilding cleanly)
 - Compromised-credential blast-radius containment and token revocation (freezing principals, blocking egress, and purging sessions)
 - Persistence-mechanism hunting and secret-rotation sequencing (clearing rogue keys, scheduled tasks, and federated trusts)
-- Attacker dwell time and Mean Time to Contain / MTTC (measuring intrusion exposure duration from initial access to isolation)
+- Attacker dwell time vs. Mean Time to Contain / MTTC (initial access to detection vs. detection to containment)
 - Security tabletop exercises and breach simulation drills (rehearsing executive escalation, legal notice, and containment decisions)
 - Security post-incident review and detection feedback loops (converting attacker TTPs into permanent detections and hardening)
 

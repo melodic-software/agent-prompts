@@ -10,7 +10,7 @@
 
 ## Fact Table Design
 
-- Explicit fact-table grain declaration (one-row-per-entity invariant anchoring every downstream join)
+- Explicit fact-table grain declaration (stating exactly what one row represents before choosing dimensions and measures)
 - Fact tables (transactional, periodic snapshot, accumulating snapshot)
 - Factless fact tables (recording event occurrence or coverage eligibility without numeric measures)
 - Additive, semi-additive, and non-additive facts (summable flows vs. point-in-time balances vs. ratios)

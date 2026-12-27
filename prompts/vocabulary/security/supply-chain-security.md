@@ -8,6 +8,7 @@
 - Untrusted pull-request script-injection defense (blocking shell interpolation of branch names, titles, and commit metadata)
 - Least-privilege workflow token permissions (default read-only job scopes preventing unauthorized write escalation)
 - Pre-receive secret push protection and automated credential revocation (blocking leaked keys before commit ingestion)
+- Secret scanning across repository history and build artifacts (detecting leaked credentials in version-control history, logs, and packages)
 - Token-less trusted package publishing (OIDC workload federation minting short-lived publish grants over stored registry keys)
 
 ## Dependency Trust Controls
@@ -33,6 +34,6 @@
 - Artifact signing and verification (cryptographically binding release binaries and packages to publisher identities)
 - Keyless OIDC-backed artifact signing (short-lived ephemeral signing certificates bound to verified workload identities)
 - Append-only cryptographic signing transparency logs (tamper-evident Merkle ledgers proving signature inclusion at issuance time)
-- The Update Framework / TUF compromise-resilient metadata roles (root, targets, snapshot, and timestamp key separation)
-- Threshold root signing and metadata expiry freshness (preventing rollback, freeze, and mix-and-match update attacks)
+- The Update Framework / TUF compromise-resilient metadata roles (root, targets, snapshot, and timestamp key separation; snapshot consistency blocks mix-and-match)
+- Threshold signing, metadata versioning, and expiry freshness (limiting the impact of compromised keys, rejecting rollbacks, and detecting potential freezes at expiry)
 - Provenance policy enforcement at release consumption (rejecting unsigned, expired, or unattested third-party artifacts)
