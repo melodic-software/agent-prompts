@@ -21,7 +21,7 @@ Run when operating a local session as a thin human-in-the-loop orchestrator acro
 
 ### Step 2: Decompose and Dispatch
 
-1. Pick the narrowest execution shape: file linked work items with explicit path exclusions and acceptance criteria for tracked multi-step slices; default ephemeral remote runs to `readonly`, requesting `draft-pr` or held `pr` only when write/PR effects are authorized, and fail closed if the active seam restricts dispatch. Check the seam's instruction and prefetch limits first; decompose or attach issue/PR pointers rather than truncating silently.
+1. Pick the narrowest execution shape: file linked work items with explicit path exclusions, dependencies, and acceptance criteria for tracked multi-step slices; default ephemeral remote runs to `readonly`, requesting `draft-pr` or held `pr` only when write/PR effects are authorized, and fail closed if the active seam restricts dispatch. `readonly` runs have no shell or live web access, so attach needed docs as prefetch URLs and keep command-running work out of them. Check the seam's instruction and prefetch limits first; decompose or attach issue/PR pointers rather than truncating silently.
 2. For multi-repo reads, attach read-only sibling context within visibility bounds (never exposing private repos into public targets). For multi-repo writes, keep orchestration local and fan out one scoped remote run per target repository with siblings attached read-only.
 3. Done when: every remote slice has a recorded issue, PR, or workflow run ID and zero unapproved side effects were started.
 

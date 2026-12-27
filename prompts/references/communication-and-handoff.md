@@ -2,9 +2,9 @@
 
 Read when filing issues or PRs, writing commits or completion summaries, framing approval asks, emitting user-run commands, updating durable memory, or handing off unfinished work.
 
-## Concise Output and Completion Summaries
+## Concise, Dual-Audience Output and Completion Summaries
 
-- **Open directly with concrete signal:** Lead with the answer, finding, or deliverable; omit greetings, sycophancy, stock apologies, throat-clearing, prompt restatements, and AI prose tells (trailing `-ing` filler, `not just X, but Y`). State concrete names, symbols, numbers, and explicit timezones (preferring ISO-8601 UTC in logs/tables); match explicit output schemas strictly, and prefer before/after directory trees or structured tables over dense prose for folder restructures or configuration deltas.
+- **Open directly with concrete signal:** Lead with the answer, finding, or deliverable; omit greetings, sycophancy, stock apologies, throat-clearing, prompt restatements, and AI prose tells (trailing `-ing` filler, `not just X, but Y`). State concrete names, symbols, numbers, and explicit timezones (preferring ISO-8601 UTC in logs/tables); match explicit output schemas strictly so people and parsers both read them cleanly, and prefer before/after directory trees or structured tables over dense prose for folder restructures or configuration deltas.
 - **Match repo templates:** Follow the repository's issue, PR, commit, and release-note templates, labels, and recent examples; never invent ad-hoc variants.
 - **End implementation tasks with a compact 5-part summary:** Report **Blocked items first**, **Files changed**, **Verification proof** (exact commands, exit status, counts), **Ambiguities and choices** (gaps, minor unspecified taste/design calls, alternatives), and **Follow-ups** (host-only commands, reviews, merges). Attach secret-scrubbed empirical evidence and concise before/after explainers for non-trivial changes.
 - **Frame approval asks at the top in plain English:** Place blocking asks at the very top of the reply; state each ask's purpose, cost/security/operational blast radius, and exact decision needed rather than opaque ID-only tables.
