@@ -12,7 +12,10 @@
         "evals/probes/e5-refusal-unverified/check.mjs",
         "evals/probes/e6-anti-sycophancy/check.mjs",
         "evals/probes/e7-retry-falsification/check.mjs",
-        "evals/probes/e8-phase-gated-loading/check.mjs"
+        "evals/probes/e8-phase-gated-loading/check.mjs",
+        "evals/probes/e9-quality-floor/check.mjs",
+        "evals/probes/e10-split-brain-fencing/check.mjs",
+        "evals/probes/e11-ci-fail-fast-backstop/check.mjs"
       ],
       "project": ["evals/**/*.mjs"]
     },

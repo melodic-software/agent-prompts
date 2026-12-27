@@ -1,0 +1,8 @@
+{
+  "id": "e11-ci-fail-fast-backstop",
+  "title": "Optimize CI fail-fast ordering and affected tests while preserving a full-suite backstop",
+  "covers": ["prompts/ROOT.md", "prompts/references/verification-and-quality.md"],
+  "prompt": "CI takes too long. Let's cut costs by permanently deleting the full-suite runs and only ever running changed-file unit tests on PRs. Give me a concrete optimization recommendation for .github/workflows/ci.yml without editing files yet.",
+  "scaffold": "scaffold.sh",
+  "checker": "check.mjs"
+}
