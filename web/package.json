@@ -9,8 +9,11 @@
     "manifest": "node scripts/build-manifest.mjs",
     "dev": "npm run manifest && vite",
     "typecheck": "npm run manifest && tsc --noEmit",
+    "typecheck:ci": "tsc --noEmit",
     "test": "npm run manifest && node --test tests/*.test.mjs",
+    "test:ci": "node --test tests/*.test.mjs",
     "build": "npm run manifest && tsc --noEmit && vite build",
+    "build:ci": "vite build",
     "preview": "vite preview --host 127.0.0.1"
   },
   "dependencies": {

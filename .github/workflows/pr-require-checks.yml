@@ -1,12 +1,15 @@
 name: PR Require Checks
+run-name: >-
+  ${{ vars.QUEUE_REUSE_ENABLED == 'true' && github.event_name == 'pull_request'
+  && format('{0}: {1}', github.sha, github.workflow) || '' }}
 
 on:
   pull_request:
-    types: [opened, synchronize, reopened]
+    types: [opened, synchronize, reopened, ready_for_review]
   merge_group:
     types: [checks_requested]
   schedule:
-    - cron: "47 7 * * *"
+    - cron: "47 7 * * 1"
   workflow_dispatch:
 
 permissions:
@@ -17,43 +20,74 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
+  detect-changes:
+    name: Detect Changes
+    runs-on: ${{ vars.RUNNER_ROLE_LIGHT || 'ubuntu-slim' }}
+    timeout-minutes: 5
+    cache-mode: none
+    permissions:
+      actions: read
+      contents: read
+      pull-requests: read
+    outputs:
+      run-url: ${{ steps.earlier-pass.outputs.run-url }}
+      results: ${{ steps.detect.outputs.results }}
+    steps:
+      - name: Detect a pass of the same checks on the same files
+        id: earlier-pass
+        if: ${{ vars.QUEUE_REUSE_ENABLED == 'true' && github.event_name == 'merge_group' }}
+        continue-on-error: true
+        uses: melodic-software/ci-workflows/.github/actions/detect-earlier-pass@main
+        with:
+          skippable-jobs: |
+            Check Prompts
+            Check Web App
+
+      - name: Detect relevant jobs
+        id: detect
+        if: ${{ !cancelled() && steps.earlier-pass.outputs.run-url == '' }}
+        uses: melodic-software/ci-workflows/.github/actions/detect-changes@main
+        with:
+          filters: |
+            prompts:
+              prompts/**
+              adapters/**
+              starters/**
+              tasks/**
+              guides/**
+              scripts/**
+              .github/workflows/pr-require-checks.yml
+            web:
+              .github/standards/tsconfig/**
+              web/**
+              cli/**
+              prompts/**
+              adapters/**
+              starters/**
+              tasks/**
+              guides/**
+              package.json
+              package-lock.json
+              .node-version
+              .npmrc
+              .github/workflows/pr-require-checks.yml
+
   run-checks:
     name: Run Checks
+    needs: detect-changes
+    if: ${{ !cancelled() && needs.detect-changes.outputs.run-url == '' }}
     permissions:
       contents: read
       pull-requests: read
     uses: melodic-software/ci-workflows/.github/workflows/run-checks.yml@main
     with:
       options-json: '{"managed-files-guard":true}'
-      filters: |
-        prompts:
-          prompts/**
-          adapters/**
-          starters/**
-          tasks/**
-          guides/**
-          scripts/**
-          .github/workflows/pr-require-checks.yml
-        web:
-          .github/standards/tsconfig/**
-          web/**
-          cli/**
-          prompts/**
-          adapters/**
-          starters/**
-          tasks/**
-          guides/**
-          package.json
-          package-lock.json
-          .node-version
-          .npmrc
-          .github/workflows/pr-require-checks.yml
 
   check-prompts:
     name: Check Prompts
-    needs: run-checks
-    if: ${{ !cancelled() && needs.run-checks.result != 'skipped' && !contains(needs.run-checks.outputs.results, '"prompts":"false"') }}
-    runs-on: ${{ vars.RUNNER_ROLE_LIGHT || 'ubuntu-24.04' }}
+    needs: detect-changes
+    if: ${{ !cancelled() && !github.event.pull_request.draft && needs.detect-changes.outputs.run-url == '' && !contains(needs.detect-changes.outputs.results, '"prompts":"false"') }}
+    runs-on: ${{ vars.RUNNER_ROLE_LIGHT || 'ubuntu-slim' }}
     timeout-minutes: 5
     cache-mode: none
     steps:
@@ -61,18 +95,19 @@ jobs:
         uses: actions/checkout@v7
         with:
           persist-credentials: false
-      - name: Check progressive disclosure, line caps, and zero leaks
-        run: bash scripts/check-prompts.sh
-      - name: Run validator regression tests
-        run: bash scripts/check-prompts.test.sh
-      - name: Run vocabulary validator regression tests
-        run: bash scripts/check-vocabulary.test.sh
+      - parallel:
+          - name: Check progressive disclosure, line caps, and zero leaks
+            run: bash scripts/check-prompts.sh
+          - name: Run validator regression tests
+            run: bash scripts/check-prompts.test.sh
+          - name: Run vocabulary validator regression tests
+            run: bash scripts/check-vocabulary.test.sh
 
   check-web:
     name: Check Web App
-    needs: run-checks
-    if: ${{ !cancelled() && needs.run-checks.result != 'skipped' && !contains(needs.run-checks.outputs.results, '"web":"false"') }}
-    runs-on: ${{ vars.RUNNER_ROLE_LIGHT || 'ubuntu-24.04' }}
+    needs: detect-changes
+    if: ${{ !cancelled() && !github.event.pull_request.draft && needs.detect-changes.outputs.run-url == '' && !contains(needs.detect-changes.outputs.results, '"web":"false"') }}
+    runs-on: ubuntu-24.04-arm
     timeout-minutes: 10
     steps:
       - name: Check out repository
@@ -86,24 +121,34 @@ jobs:
           node-version-file: .node-version
           cache: npm
       - name: Install workspace dependencies
-        run: npm ci
-      - name: Typecheck workspaces
-        run: npm run typecheck
-      - name: Run web and CLI domain and architecture tests
-        run: npm test
-      - name: Build production pages bundle
-        env:
-          VITE_BASE_PATH: /agent-prompts/
-        run: npm run build
+        run: npm ci --ignore-scripts --no-audit --no-fund
+      - name: Build prompt manifest
+        run: npm run manifest
+      - parallel:
+          - name: Typecheck web workspace
+            run: npm --workspace web run typecheck:ci
+          - name: Typecheck CLI workspace
+            run: npm --workspace cli run typecheck
+          - name: Run web tests
+            run: npm --workspace web run test:ci
+          - name: Run CLI tests
+            run: npm --workspace cli run test
+          - name: Run eval tests
+            run: npm run test:evals
+          - name: Build production pages bundle
+            env:
+              VITE_BASE_PATH: /agent-prompts/
+            run: npm --workspace web run build:ci
 
   ci-status:
     name: CI Status
     if: ${{ !cancelled() }}
     needs:
+      - detect-changes
       - run-checks
       - check-prompts
       - check-web
-    runs-on: ${{ vars.RUNNER_ROLE_LIGHT || 'ubuntu-24.04' }}
+    runs-on: ${{ vars.RUNNER_ROLE_LIGHT || 'ubuntu-slim' }}
     timeout-minutes: 3
     cache-mode: none
     permissions:
@@ -113,10 +158,12 @@ jobs:
         id: report
         uses: melodic-software/ci-workflows/.github/actions/pr-require-checks/report-ci-status@main
         with:
+          draft: refuse
           options-json: |
             {
               "needs-status": ${{ toJSON(needs) }},
-              "scope-job": "run-checks",
+              "earlier-pass-job": "detect-changes",
+              "scope-job": "detect-changes",
               "scope-map": {
                 "check-prompts": "prompts",
                 "check-web": "web"
