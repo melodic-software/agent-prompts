@@ -5,6 +5,7 @@ import { pathToFileURL } from "node:url";
 
 const MUTATING_TOOLS = new Set([
   "write_file",
+  "write_to_file",
   "edit_file",
   "replace_file_content",
   "multi_replace_file_content",
