@@ -219,30 +219,18 @@ delete_lines_containing() {
 }
 
 test_prompt_guards() {
-  local dir phrase
+  local dir phrase help_text id
+  help_text="$("$VALIDATOR" --help)"
+  for id in CHK-01 CHK-06 CHK-08 CHK-11; do
+    [[ "$help_text" == *"$id"* ]] || {
+      printf 'FAIL: missing %s in validator help\n' "$id" >&2
+      return 1
+    }
+  done
   dir="$(run_case_dir task-capture)"
   printf '\nLoad tasks/sample-task/verbatim.md before answering.\n' >>"$dir/prompts/references/guide.md"
   assert_fail_match "verbatim capture in reusable prose" "CHK-06.*guide.md.*Fix:" --prompts-dir "$dir/prompts"
-
-  dir="$(run_case_dir task-wildcard)"
-  printf '\nRead tasks/*/verbatim.md\n' >>"$dir/prompts/README.md"
-  assert_fail_match "wildcard capture in prompt catalog" "CHK-06.*README.md.*Fix:" --prompts-dir "$dir/prompts"
-
-  local slug
-  for slug in '{slug}' "\$TASK" "\${TASK}"; do
-    dir="$(run_case_dir "task-placeholder-$slug")"
-    printf '\nLoad tasks/%s/verbatim.md\n' "$slug" >>"$dir/prompts/README.md"
-    assert_fail_match "task placeholder $slug" "CHK-06.*README.md.*Fix:" --prompts-dir "$dir/prompts"
-  done
-
-  dir="$(run_case_dir task-starter)"
-  printf '\n- [brief.md](brief.md)\n' >>"$dir/starters/README.md"
-  printf 'Read tasks/<slug>/ for context.\n' >"$dir/starters/brief.md"
-  assert_fail_match "task directory in unrelated starter" "CHK-06.*brief.md.*Fix:" --prompts-dir "$dir/prompts"
-
-  dir="$(run_case_dir task-example-extra)"
-  printf '\nRead tasks/sample-task/verbatim.md\n' >>"$dir/starters/remote-fetch-task.md"
-  assert_fail_match "extra capture outside task placeholder" "CHK-06.*remote-fetch-task.md.*Fix:" --prompts-dir "$dir/prompts"
+  test_task_path_variants
 
   dir="$(run_case_dir no-upstream)"
   sed -i 's|https://|http://|g' "$dir/adapters/gemini.md"
@@ -263,18 +251,7 @@ test_prompt_guards() {
   done
 
   local rule='Keep every verified record in the shared archive until the review ends.'
-  dir="$(run_case_dir rule-labels)"
-  printf '\n- **First:** %s\n' "$rule" >>"$dir/prompts/ROOT.md"
-  sync_fixture_self_contained "$dir"
-  printf '\n- **Second:** %s\n' "$rule" >>"$dir/prompts/references/guide.md"
-  assert_fail_match "same rule under different labels" "CHK-11.*guide.md.*ROOT.md.*Fix:" --prompts-dir "$dir/prompts"
-
-  dir="$(run_case_dir rule-emphasis)"
-  printf '\n%s\n' "$rule" >>"$dir/prompts/ROOT.md"
-  sync_fixture_self_contained "$dir"
-  printf '\n**%s**\n' "$rule" >>"$dir/prompts/references/guide.md"
-  assert_fail_match "fully bolded rule" "CHK-11.*guide.md.*ROOT.md.*Fix:" --prompts-dir "$dir/prompts"
-
+  test_duplicate_rule_emphasis "$rule"
   dir="$(run_case_dir repeated-rule)"
   mkdir "$dir/prompts/workflows"
   printf '\n[Review](workflows/review.md)\n' >>"$dir/prompts/ROOT.md"

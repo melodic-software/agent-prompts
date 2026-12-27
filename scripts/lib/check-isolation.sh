@@ -19,6 +19,7 @@ declare -rA GOOGLE_ALLOWED_SLUGS=([antigravity]=1 [gemini]=1)
 readonly CURSOR_CASE_RE='\bCursor\b' GOOGLE_ICASE_RE='\bgoogle\b'
 readonly CURSOR_ICASE_RE='(\.cursor(/|rules)|\bcursorrules\b|\.mdc\b|\bcursor[[:space:]-]+(ide|editor|rules|skills|agent|composer)\b)'
 
+readonly FILLER_CHECK=CHK-01 TASK_PATH_CHECK=CHK-06 ADAPTER_DOCS_CHECK=CHK-08 DUPLICATE_RULE_CHECK=CHK-11
 readonly RULE_SPOKE_RE='^(references|workflows)/[^/]+[.]md$'
 readonly DUPLICATE_RULE_MIN_WORDS=12
 readonly TASK_STARTER_FILENAME='remote-fetch-task.md'
@@ -29,6 +30,7 @@ check_prompt_text() {
   local scanner="$1" root="$2" prompts="$3" starters="$4" tasks="$5" video_flow="$6" findings finding
   shift 6
   if ! findings="$(LC_ALL=C awk \
+    -v task_check="$TASK_PATH_CHECK" -v filler_check="$FILLER_CHECK" -v duplicate_check="$DUPLICATE_RULE_CHECK" \
     -v root="$root" -v prefix="$prompts/" -v rule_spoke="$RULE_SPOKE_RE" \
     -v task_file="$starters/$TASK_STARTER_FILENAME" -v example="$TASK_EXAMPLE" -v task_dir="$tasks" \
     -v filler="$FILLER_RE" -v video_flow="$video_flow" \
@@ -59,7 +61,7 @@ check_adapter_docs() {
     }
     END { exit !found }
   ' "$catalog" "$adapter"; then
-    fail "CHK-08 missing upstream documentation in $adapter (Fix: link to the official HTTPS documentation listed in $catalog)"
+    fail "$ADAPTER_DOCS_CHECK missing upstream documentation in $adapter (Fix: link to the official HTTPS documentation listed in $catalog)"
   fi
 }
 
@@ -128,7 +130,7 @@ validate_isolation() {
   for f in "${ALL_MD[@]}"; do [[ "${TASK_FILE_ROLE[$f]:-}" == verbatim ]] || non_verbatim_md+=("$f"); done
   batch_grep_fail "c" "$SHOUTING_RE" "all-caps shouting marker in" "rewrite in lowercase plain imperative with explicit condition/reason" "${non_verbatim_md[@]}"
   check_prompt_text "$SCRIPT_DIR/lib/scan-prompt-prose.awk" "$ROOT_FILE" "$PROMPTS_DIR" "$STARTERS_DIR" "$TASKS_DIRNAME" \
-    "$PROMPTS_DIR/$VOCAB_DIRNAME/flows/video-production.md" "${PROMPTS_MD[@]}" starter=1 "${STARTER_MD[@]}"
+    "$PROMPTS_DIR/$VOCAB_DIRNAME/flows/video-production.md" catalog="$CATALOG_FILENAME" "${PROMPTS_MD[@]}" starter=1 "${STARTER_MD[@]}"
   local -a core_files=("${PROMPTS_MD[@]}" "${TASK_PROMPT_MD[@]}")
   check_vendor_leaks_files "" "vendor or tool reference in core file" "${core_files[@]}"
   batch_grep_fail "ic" "$STANDALONE_ORG_RE" "org or repository literal in" "parameterize or replace with generic capability wording" "${core_files[@]}" "${ADAPTER_MD[@]}"

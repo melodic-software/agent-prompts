@@ -181,30 +181,30 @@ EOF
     --prompts-dir "$dir/prompts"
 
   dir="$(run_case_dir backtick-spoke-chain-fail)"
-  printf '\nConsult %s before editing.\n' '`workflows/other.md`' >>"$dir/prompts/references/guide.md"
+  printf '\nConsult %s before editing.\n' "\`workflows/other.md\`" >>"$dir/prompts/references/guide.md"
   assert_fail_match "backticked spoke-to-spoke chain in reference fails" \
     "backticked spoke-to-spoke chain in.*Fix:" \
     --prompts-dir "$dir/prompts"
 
   dir="$(run_case_dir backtick-non-prompt-md-pass)"
-  printf '\nFollow repo %s and %s conventions.\n' '`AGENTS.md`' '`README.md`' >>"$dir/prompts/references/guide.md"
+  printf '\nFollow repo %s and %s conventions.\n' "\`AGENTS.md\`" "\`README.md\`" >>"$dir/prompts/references/guide.md"
   assert_pass "backticked AGENTS.md or README.md inside reference does not false-positive" \
     --prompts-dir "$dir/prompts"
 
   dir="$(run_case_dir q1-org-tool-leak-fail)"
-  printf '\nRun %s and check %s.\n' '`gh preflight peers`' '`automation.json`' >>"$dir/prompts/references/guide.md"
+  printf '\nRun %s and check %s.\n' "\`gh preflight peers\`" "\`automation.json\`" >>"$dir/prompts/references/guide.md"
   assert_fail_match "org-specific CLI or automation.json in portable prompt fails" \
     "org-specific tool or config reference in portable prompt.*Fix:" \
     --prompts-dir "$dir/prompts"
 
   dir="$(run_case_dir q1-cloud-delegate-standalone-backtick-fail)"
-  printf '\nOffload batches via %s.\n' '`cloud-delegate`' >>"$dir/prompts/references/guide.md"
+  printf '\nOffload batches via %s.\n' "\`cloud-delegate\`" >>"$dir/prompts/references/guide.md"
   assert_fail_match "standalone backticked cloud-delegate before period fails" \
     "org-specific tool or config reference in portable prompt.*Fix:" \
     --prompts-dir "$dir/prompts"
 
   dir="$(run_case_dir q1-cloud-delegate-standalone-space-fail)"
-  printf '\nUse %s for remote work.\n' '`cloud-delegate`' >>"$dir/prompts/references/guide.md"
+  printf '\nUse %s for remote work.\n' "\`cloud-delegate\`" >>"$dir/prompts/references/guide.md"
   assert_fail_match "standalone backticked cloud-delegate before space fails" \
     "org-specific tool or config reference in portable prompt.*Fix:" \
     --prompts-dir "$dir/prompts"
@@ -216,7 +216,7 @@ EOF
     --prompts-dir "$dir/prompts"
 
   dir="$(run_case_dir q1-clr-token-leak-fail)"
-  printf '\nReturn ImmutableArray<T> and use %s.\n' '`nameof`' >>"$dir/prompts/references/guide.md"
+  printf '\nReturn ImmutableArray<T> and use %s.\n' "\`nameof\`" >>"$dir/prompts/references/guide.md"
   assert_fail_match "language-specific runtime token in portable prompt fails" \
     "language-specific runtime token in portable prompt.*Fix:" \
     --prompts-dir "$dir/prompts"
@@ -228,7 +228,40 @@ Keep local sessions thin and offload non-interactive work:
 
 - Dispatch bounded remote runs through the configured delegation seam.
 EOF
-  printf '| %s | [cloud-delegate.md](cloud-delegate.md) | Cloud delegation | Offload non-interactive work | [ROOT.md](../ROOT.md) |\n' '`Anytime`' >>"$dir/prompts/cards/README.md"
+  printf '| %s | [cloud-delegate.md](cloud-delegate.md) | Cloud delegation | Offload non-interactive work | [ROOT.md](../ROOT.md) |\n' "\`Anytime\`" >>"$dir/prompts/cards/README.md"
   assert_pass "card filename cloud-delegate.md in cards/README.md does not false-positive Q1 check" \
     --prompts-dir "$dir/prompts"
+}
+
+test_task_path_variants() {
+  local dir target
+  for target in '*/verbatim.md' '{slug}/verbatim.md' "\$TASK/verbatim.md" "\${TASK}/verbatim.md" '*' '<slug>' sample-task; do
+    dir="$(run_case_dir "task-placeholder-${target//\//-}")"
+    printf '\nRead all files under tasks/%s before answering.\n' "$target" >>"$dir/prompts/README.md"
+    assert_fail_match "task placeholder $target" "CHK-06.*README.md.*Fix:" --prompts-dir "$dir/prompts"
+  done
+
+  dir="$(run_case_dir task-starter)"
+  printf '\n- [brief.md](brief.md)\n' >>"$dir/starters/README.md"
+  printf 'Read tasks/<slug>/ for context.\n' >"$dir/starters/brief.md"
+  assert_fail_match "task directory in unrelated starter" "CHK-06.*brief.md.*Fix:" --prompts-dir "$dir/prompts"
+
+  dir="$(run_case_dir task-example-extra)"
+  printf '\nRead tasks/sample-task/verbatim.md\n' >>"$dir/starters/remote-fetch-task.md"
+  assert_fail_match "extra capture outside task placeholder" "CHK-06.*remote-fetch-task.md.*Fix:" --prompts-dir "$dir/prompts"
+}
+
+test_duplicate_rule_emphasis() {
+  local rule="$1" dir
+  dir="$(run_case_dir rule-labels)"
+  printf '\n- **First:** %s\n' "$rule" >>"$dir/prompts/ROOT.md"
+  sync_fixture_self_contained "$dir"
+  printf '\n- **Second:** %s\n' "$rule" >>"$dir/prompts/references/guide.md"
+  assert_fail_match "same rule under different labels" "CHK-11.*guide.md.*ROOT.md.*Fix:" --prompts-dir "$dir/prompts"
+
+  dir="$(run_case_dir rule-emphasis)"
+  printf '\n%s\n' "$rule" >>"$dir/prompts/ROOT.md"
+  sync_fixture_self_contained "$dir"
+  printf '\n**%s**\n' "$rule" >>"$dir/prompts/references/guide.md"
+  assert_fail_match "fully bolded rule" "CHK-11.*guide.md.*ROOT.md.*Fix:" --prompts-dir "$dir/prompts"
 }

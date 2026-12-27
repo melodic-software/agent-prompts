@@ -1,15 +1,22 @@
 BEGIN {
-  task_path = "(^|[^[:alnum:]_.-])" task_dir "/[[:alnum:]_*<>%.${}-]+/"
+  task_path = "(^|[^[:alnum:]_.-])" task_dir "/[[:alnum:]_*<>%.${}-]+"
   task_template = task_dir "/<task-slug>/(prompt[.]md|harnesses/<harness-slug>[.]md)`"
 }
 
-function check_task_path(text) {
+function check_task_path(text,    target) {
   if (starter && FILENAME == task_file) {
     if (text == example) return
     sub(task_template, "", text)
   }
-  if (text ~ task_path)
-    print "CHK-06 task reference in " FILENAME ":" FNR " (Fix: keep task paths and verbatim captures in the task catalog)"
+  while (match(text, task_path)) {
+    target = substr(text, RSTART, RLENGTH)
+    text = substr(text, RSTART + RLENGTH)
+    sub(/^.*\//, "", target)
+    sub(/[.]$/, "", target)
+    if (target == catalog && text !~ /^\//) continue
+    print task_check " task reference in " FILENAME ":" FNR " (Fix: keep task paths and verbatim captures in the task catalog)"
+    return
+  }
 }
 
 function check_filler(text,    prose, phrase) {
@@ -19,7 +26,7 @@ function check_filler(text,    prose, phrase) {
   if (match(prose, filler)) {
     phrase = substr(prose, RSTART, RLENGTH)
     gsub(/^[^[:alnum:]]|[^[:alnum:]]$/, "", phrase)
-    print "CHK-01 vague wording in " FILENAME ":" FNR " (" phrase ") (Fix: state the exact condition or use a direct verb)"
+    print filler_check " vague wording in " FILENAME ":" FNR " (" phrase ") (Fix: state the exact condition or use a direct verb)"
   }
   previous = ""
   if (match(text, /[[:alnum:]_]+[[:space:]]*$/)) previous = substr(text, RSTART)
@@ -37,7 +44,7 @@ function record(sentence,    key, words) {
     owner[key] = file
     origin[key] = file ":" start
   } else if (owner[key] != file) {
-    print "CHK-11 duplicate rule in " file ":" start " also in " origin[key] " (Fix: keep one canonical copy of this sentence)"
+    print duplicate_check " duplicate rule in " file ":" start " also in " origin[key] " (Fix: keep one canonical copy of this sentence)"
   }
 }
 
