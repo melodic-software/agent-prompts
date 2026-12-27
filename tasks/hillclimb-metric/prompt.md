@@ -41,14 +41,14 @@ Under `plan-only`, complete Steps 1–4 as a concrete design, harness and baseli
 
 1. Delegate each tightly scoped hypothesis to a worker (or execute one bounded edit at a time) with clear file scope and review every resulting diff yourself rather than accepting unreviewed changes. When several independent hypotheses are live, fan implementation out in parallel across isolated per-hypothesis worktrees pinned to the current accepted head SHA (`git rev-parse HEAD`) before serializing accepted winners onto the main optimization branch.
 2. Measure before and after using the frozen harness (checking its error and work-done counts) and run `REGRESSION_GATE`. On a shared host, run harness measurements one at a time even when implementation runs in parallel so concurrent runs do not distort timing or resource contention.
-3. Keep the change only when `METRIC` moves past measurement noise and `REGRESSION_GATE` stays green; otherwise revert the change in full. Do not keep speculative tweaks that "might help".
-4. When serializing parallel winners onto a moved current accepted head, apply one winner at a time, re-measure with the frozen harness against that new head, and re-run `REGRESSION_GATE` before committing; revert the winner in full if it no longer clears measurement noise or fails the gate.
+3. Keep the change only when `METRIC` moves past measurement noise — or when it is a net simplification that holds `METRIC` within noise — and `REGRESSION_GATE` stays green; otherwise revert the change in full. Do not keep speculative tweaks that "might help".
+4. When serializing parallel winners onto a moved current accepted head, apply one winner at a time, re-measure with the frozen harness against that new head, and re-run `REGRESSION_GATE` before committing; revert the winner in full if it no longer meets the keep bar (improvement past measurement noise, or a net simplification holding `METRIC` within noise) or fails the gate.
 5. Land one clean commit per accepted fix, staging only the files changed for that fix (`git add <files>`, never `git add -A`). Append a row to `decisions.tsv` for every attempt, whether kept or reverted, and finish verification of an iteration before starting the next on the same branch.
 
 ### 6. Push Past the First Plateau (`apply` only)
 
 - On a stall or several consecutive reverts, pivot category, combine near-misses, re-read the source and profiler output, or attempt a deeper structural rethink before concluding the hill is climbed.
-- Correctness and simplicity outrank raw numbers: revert any win that breaks behavior, and keep a simplification that holds the metric steady.
+- Correctness and simplicity outrank raw numbers: revert any win that breaks behavior, and keep a net simplification that holds `METRIC` within noise while keeping `REGRESSION_GATE` green.
 
 ### 7. Stop Honestly and Report
 
