@@ -6,6 +6,7 @@
 - View-specific distortions in model sheets (drawings of one figure from several sides that no single solid shape can match; choose which view wins before modeling)
 - Maquette (a small sculpture made to settle a design; animators also use one to see a drawn figure in three dimensions)
 - Pointing (copying a sculpture by marking points on the model and finding the same points, depth included, in the new block)
+- Contact digitizing vs. non-contact scanning (a probe touches chosen points, slow but exact, vs. light or lasers catching millions at once)
 - Outer contour vs. interior creases (the edge against the background vs. the lines and valleys inside it; an overlap score sees only the first)
 - Carving vs. modeling (taking material away, which cannot come back, vs. building from soft material such as clay)
 - In the round (sculpture that stands free and must work from every side; relief is made for a front view)

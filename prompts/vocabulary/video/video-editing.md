@@ -23,6 +23,8 @@
 - Graphic match cuts, movement match cuts, and thematic match cuts
 - Deliberate jump cuts, elliptical compression, and rhythmic smash cuts
 - Invisible cut masking (whip pans, foreground wipes, dark pass-throughs)
+- Edit blindness (viewers miss a cut because they follow the story; cuts that keep continuity or land on sudden motion are missed more often)
+- Morph between matched takes (two takes with the same end pose and light melt together while a stronger event draws the eye elsewhere)
 - Kuleshov juxtaposition effect generating meaning from shot collision
 - Dissolve, fade, and wipe (one shot melts into the next, sinks to or rises from a plain color, usually black, or is pushed out by a moving line)
 - Iris in / iris out (a round mask opens to begin a scene or closes to end it)

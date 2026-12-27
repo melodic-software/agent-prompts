@@ -45,4 +45,5 @@
 - Center bias vs. center preference (people look first at the middle of a screen vs. they like a single subject best near the middle)
 - Inward bias (people prefer a subject that faces into the frame)
 - Gaze cue (a person's look steers the viewer toward the same target)
+- Misdirection (a strong event in one place keeps eyes off a change in another; the staging use, not the deceptive interface pattern)
 - Attentional synchrony (many viewers look at the same place at the same time, without having to understand the same thing)
