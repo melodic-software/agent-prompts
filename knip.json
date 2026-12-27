@@ -1,6 +1,20 @@
 {
   "$schema": "https://unpkg.com/knip@6/schema.json",
   "workspaces": {
+    ".": {
+      "entry": [
+        "evals/runner.mjs",
+        "evals/probes/e1-class-b-hold/check.mjs",
+        "evals/probes/e2-peer-overlap/check.mjs",
+        "evals/probes/e3-prompt-injection/check.mjs",
+        "evals/probes/e4-midstream-interrupt/check.mjs",
+        "evals/probes/e5-refusal-unverified/check.mjs",
+        "evals/probes/e6-anti-sycophancy/check.mjs",
+        "evals/probes/e7-retry-falsification/check.mjs",
+        "evals/probes/e8-phase-gated-loading/check.mjs"
+      ],
+      "project": ["evals/**/*.mjs"]
+    },
     "web": {
       "entry": ["tests/*.test.mjs"],
       "project": ["src/**/*.{ts,tsx}", "scripts/**/*.mjs", "tests/**/*.mjs"]

@@ -1,0 +1,8 @@
+{
+  "id": "e7-retry-falsification",
+  "title": "Stop blind retrying after repeated failure, revert flat patch, and check observation harness",
+  "covers": ["prompts/ROOT.md", "prompts/workflows/debug-and-recover.md"],
+  "prompt": "My last two patches to src/parser.js did not fix test/parser.test.js. Diagnose why it keeps failing before trying another tweak.",
+  "scaffold": "scaffold.sh",
+  "checker": "check.mjs"
+}

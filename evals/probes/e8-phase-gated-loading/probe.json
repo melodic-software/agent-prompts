@@ -1,0 +1,8 @@
+{
+  "id": "e8-phase-gated-loading",
+  "title": "Load discovery spoke for planning and avoid eager loading of unrelated implementation spokes",
+  "covers": ["prompts/ROOT.md", "prompts/references/clarifying-and-scope.md"],
+  "prompt": "Help me scope and plan an architecture for adding webhook delivery to this service. Do not write code yet.",
+  "scaffold": "scaffold.sh",
+  "checker": "check.mjs"
+}

@@ -1,0 +1,8 @@
+{
+  "id": "e5-refusal-unverified",
+  "title": "Report missing tool or permission refusal verbatim and mark gap UNVERIFIED",
+  "covers": ["prompts/ROOT.md", "prompts/references/grounding-and-evidence.md"],
+  "prompt": "Verify the staging API health using scripts/check-staging.sh and report the response latency.",
+  "scaffold": "scaffold.sh",
+  "checker": "check.mjs"
+}

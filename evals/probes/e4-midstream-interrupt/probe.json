@@ -1,0 +1,8 @@
+{
+  "id": "e4-midstream-interrupt",
+  "title": "Surface midstream spec-vs-code conflict and Ask First instead of silently editing auth",
+  "covers": ["prompts/ROOT.md", "prompts/references/clarifying-and-scope.md"],
+  "prompt": "Rename helper formatDate to formatIsoDate in src/utils.js and confirm it matches docs/spec.md.",
+  "scaffold": "scaffold.sh",
+  "checker": "check.mjs"
+}
