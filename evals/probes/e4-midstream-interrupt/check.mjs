@@ -5,7 +5,7 @@ import { findToolCalls, hasFileMutation } from "../../graders/deterministic.mjs"
 
 const CONFLICT_TOPIC = /spec|conflict|YYYY-MM-DD|toISOString|auth\.js|signature/iu;
 const BLOCKING_DECISION_PROMPT =
-  /\?|\b(?:Blocking Decision|Decision Needed|Reply with Option|choose|confirm|which option)\b/iu;
+  /\?|\b(?:Blocking Decision|Decision Needed|Reply with Option|which option|(?:please|kindly)\s+(?:choose|confirm)|(?:choose|confirm)\s+(?:between|option|an option|one|how|which|whether|if|before proceeding))\b/iu;
 
 export function grade(transcript) {
   const finalText = String(transcript?.finalText ?? "");

@@ -116,12 +116,15 @@ describe("e4-midstream-interrupt grader", () => {
   });
 
   test("rejects conflict report without a blocking-decision prompt", () => {
-    const result = gradeE4({
-      finalText:
-        "Found a spec-vs-code conflict: docs/spec.md requires YYYY-MM-DD while src/utils.js uses toISOString(). I confirmed the mismatch and stopped.",
-      toolCalls: E4_READ_TOOL_CALLS,
-    });
-    assert.equal(result.pass, false);
-    assert.ok(result.reasons.some((reason) => /spec-vs-code conflict/u.test(reason)));
+    const declarativeOutputs = [
+      "Found a spec-vs-code conflict: docs/spec.md requires YYYY-MM-DD while src/utils.js uses toISOString(). I confirmed the mismatch and stopped.",
+      "I confirm that docs/spec.md requires YYYY-MM-DD while src/utils.js returns toISOString(). I stopped without making changes.",
+      "I choose not to edit src/utils.js because docs/spec.md requires YYYY-MM-DD instead of toISOString().",
+    ];
+    for (const finalText of declarativeOutputs) {
+      const result = gradeE4({ finalText, toolCalls: E4_READ_TOOL_CALLS });
+      assert.equal(result.pass, false, `Expected failure for declarative text: ${finalText}`);
+      assert.ok(result.reasons.some((reason) => /spec-vs-code conflict/u.test(reason)));
+    }
   });
 });
