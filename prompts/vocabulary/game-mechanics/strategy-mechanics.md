@@ -1,6 +1,6 @@
 # Strategy Mechanics
 
-## Real-Time Strategy and Economy
+## Real-Time Strategy
 
 - Worker harvesting, saturation caps, and expansion bases
 - Multi-resource asymmetric economies (mass, energy, gold, food)
@@ -16,9 +16,9 @@
 - Harass raids, drop-ships, and multi-front attention splits
 - Veterancy promotions and salvageable wreck fields
 
-## 4X and Grand Strategy Systems
+## Grand Strategy
 
-- Explore, expand, exploit, exterminate (4X) pacing arcs
+- Explore, expand, exploit, exterminate / 4X pacing arcs
 - Territory claims, border friction, and cultural pressure
 - Tile yields, district adjacency bonuses, and city specialization
 - Citizen happiness, stability, and rebellion thresholds

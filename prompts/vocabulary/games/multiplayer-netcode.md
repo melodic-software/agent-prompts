@@ -1,14 +1,14 @@
 # Multiplayer Netcode
 
-## Authority and State Synchronization
+## Network Authority
 
 - Authoritative server
 - Listen server vs. dedicated server
-- Peer-to-peer (P2P) lockstep
+- Peer-to-peer / P2P lockstep
 - State synchronization vs. input synchronization
 - Tick rate / send rate
 - Clock synchronization
-- Ping / round-trip time (RTT) estimation
+- Ping / round-trip time / RTT estimation
 - One-way vs. round-trip command latency
 - Host migration
 - Session / lobby authority
@@ -31,7 +31,7 @@
 - Rollback netcode vs. delay-based netcode
 - Deterministic simulation snapshots / input delay frames
 
-## Replication, Bandwidth, and Transport
+## State Replication
 
 - Snapshot compression
 - Delta encoding / baseline acknowledgment
@@ -47,11 +47,11 @@
 - Congestion pacing and adaptive send-rate throttling
 - Encrypted UDP transport (DTLS / QUIC datagrams)
 - Packet coalescing / fragmentation / MTU budgeting
-- NAT traversal (STUN, TURN, ICE) and relay fallback
+- NAT traversal and relay fallback (STUN, TURN, ICE)
 - Spectator and replay broadcast streaming
 - Bandwidth budget
 
-## Integrity and Anti-Cheat
+## Network Integrity
 
 - Cheat resistance / server-side validation
 - Movement and rate sanity checks

@@ -3,7 +3,7 @@
 ## Pre-Production Gates
 
 - Living design-pillars document (cross-team decision filter)
-- Game design document (GDD) vs. one-page design (current play, rule, and state decisions—often maintained as linked small docs—vs. a single-system at-a-glance one-page brief)
+- Game design document / GDD vs. one-page design (current play, rule, and state decisions—often maintained as linked small docs—vs. a single-system at-a-glance one-page brief)
 - Paper prototype and tabletop rules validation
 - Toy / feel prototype (small playable sandbox testing core interaction feel at the natural pace of the experience, such as a short verb loop)
 - Throwaway vs. evolutionary prototype and promotion checks (isolating throwaway exploration code from production architecture; retaining an experiment requires explicit promotion checks for tests, architecture, performance budgets, maintainability, and ownership)
@@ -21,7 +21,7 @@
 - Alpha milestone and feature-complete vs. content-complete gates (separate whether all features are implemented, whether all planned content is present, and what quality bar applies; one European funding program calls an early, incomplete, and probably unstable version alpha; write down which sense is meant)
 - Beta milestone (polish, optimization, and quality-threshold bug bar—often content-complete internally—vs. closed technical or public load-test betas; write down which criteria and audience apply)
 - Closing gate (one studio's name for a last phase before release that allows repairs and polish but no new content or features)
-- Release candidate (RC) and Gold Master (GM) submission
+- Release candidate / RC and Gold Master / GM submission
 - Cross-discipline runtime budgets (frame time, VRAM, RAM, disk, audio)
 - Scope triage, cut-lists, and kill-criteria gates
 - Asset-pipeline validation and build-size regression alarms

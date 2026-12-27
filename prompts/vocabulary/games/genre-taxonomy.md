@@ -1,6 +1,6 @@
 # Genre Taxonomy
 
-## Action, Platforming, and Fighting
+## Action Genres
 
 - Action-adventure (physical challenges mixed with exploration, puzzles, items, and story)
 - Adventure game (a protagonist explores, talks, and solves puzzles through a story; fighting is rare or absent)
@@ -34,7 +34,7 @@
 - Arcade flight combat vs. combat flight simulator (free flight and dogfights with simplified physics vs. realistic military aircraft)
 - Bullet heaven / survivors-like (the hero only walks; weapons fire by themselves at huge crowds)
 
-## Role-Playing and Repeated Attempts
+## Progression Genres
 
 - Role-playing game (characters grow by numbers and choices; use it only if no narrower word fits)
 - Japanese-style RPG / JRPG (usually set heroes, a written story, and party fights; a disputed label, and often used for an anime look too)
@@ -49,7 +49,7 @@
 - Deck-building roguelike (short attempts in which a set of cards is built up and tested)
 - Digital collectible card game (collect cards, build a deck, and play it against others)
 
-## Strategy, Building, and Simulation
+## Systemic Genres
 
 - Real-time strategy vs. real-time tactics (gather, build, and fight at once vs. command given troops)
 - Turn-based strategy (lead many units or a land, one side after the other)
@@ -72,7 +72,7 @@
 - Kart racer (race tiny go-karts while throwing power-ups at opponents)
 - Vehicle simulation (operate a real or believable machine as truly as possible)
 
-## Story, Puzzle, and Social Play
+## Experiential Genres
 
 - Point-and-click adventure (pick things, places, or commands without quick hands; combine objects, solve puzzles)
 - Text adventure vs. choice-based interactive fiction (typed commands vs. choosing the next step from given options; the second is also called a digital gamebook)

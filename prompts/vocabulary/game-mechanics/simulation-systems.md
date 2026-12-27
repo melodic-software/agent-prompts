@@ -1,6 +1,6 @@
 # Simulation Systems
 
-## Agents, Needs, and Colony Management
+## Colony Management
 
 - Agent needs and motives (hunger, rest, comfort, social, recreation)
 - Work-sleep-leisure colony shift scheduling
@@ -20,9 +20,9 @@
 - Structural stability and load-bearing collapse graphs
 - Craft-from-nearby-storage logistics ergonomics
 
-## City Building, Zoning, and Infrastructure
+## Urban Infrastructure
 
-- Residential, commercial, and industrial (RCI) demand bars
+- Residential, commercial, and industrial / RCI demand bars
 - Zone density upgrades and land-value appreciation
 - Utility grids (power, water, sewage, district heating)
 - Traffic flow, road hierarchy, intersections, and transit lines
@@ -36,11 +36,11 @@
 - Land-use ordinances and environmental policy levers
 - Disaster resilience, emergency dispatch, and rebuild costs
 
-## Factory Automation and Logistics
+## Factory Automation
 
 - Finite vs. infinite resource extraction nodes
 - Conveyor belts, fluid pipes, rail networks, and cargo drones
-- Items-per-minute (IPM) throughput and machine ratio balancing
+- Items-per-minute / IPM throughput and machine ratio balancing
 - Belt backpressure, surge buffering, and supply starvation
 - Splitters, mergers, and manifold vs. balancer belt topologies
 - Chain vs. block rail signaling and intersection deadlock prevention
@@ -51,10 +51,10 @@
 - Blueprint libraries, placement ghosts, and construction bots
 - Logic combinators, circuit networks, and threshold switches
 - Speed beacons, overclocking, and power-vs-output tradeoffs
-- Updates-per-second (UPS) entity-sleeping optimization
+- Updates-per-second / UPS entity-sleeping optimization
 - Research-consumable sinks and infinite endgame scaling
 
-## Simulation Feedback and Observability
+## Simulation Observability
 
 - Time-speed controls (pause, fast-forward, queue-while-paused)
 - Bottleneck overlays and production-consumption graphs

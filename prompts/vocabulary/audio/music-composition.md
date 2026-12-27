@@ -1,6 +1,6 @@
 # Music Composition
 
-## Melody, Motif, and Musical Form
+## Melodic Form
 
 - Melodic contour design (arch, wave, step-vs-leap balance, pitch climax)
 - Motivic cell development (fragmentation, augmentation, inversion, sequence)
@@ -12,7 +12,7 @@
 - Thematic economy deriving secondary textures from core intervallic cells
 - Through-composed dramatic arcs vs. strophic and recurring thematic forms
 
-## Harmony, Voice Leading, and Counterpoint
+## Harmonic Craft
 
 - Functional tonal harmony (tonic, predominant, dominant cadence syntax)
 - Modal interchange and borrowed chords (Dorian, Phrygian, Lydian colors)
@@ -25,11 +25,14 @@
 - Harmonic rhythm pacing steering urgency via chord-change density
 - Harmonic planing, parallel voicings, and suspended cluster resolutions
 
-## Rhythm, Orchestration, and Timbral Spacing
+## Rhythmic Structure
 
 - Simple, compound, and asymmetric odd meters (5/4, 7/8, 11/8 groupings)
 - Polyrhythm, polymeter, syncopation, and 3-against-2 hemiola displacement
 - Rhythmic ostinatos, motoric pulses, and rubato or accelerando phrasing
+
+## Orchestration
+
 - Idiomatic instrument ranges, register color zones, and breath ergonomics
 - Orchestral voicing spacing (open low intervals, dense upper-register clarity)
 - Timbral doubling and cross-family blend across woodwinds, brass, and strings
@@ -38,7 +41,7 @@
 - Articulation contrast (legato, staccato, pizzicato, sul ponticello, mutes)
 - Dynamic orchestration swells (staggered instrument entries and thinning exits)
 
-## Dramatic Scoring and Interactive Stem Authoring
+## Dramatic Scoring
 
 - Spotting sessions and cue-sheet architecture (in/out timecodes, narrative arc)
 - Temp track (borrowed music laid under the rough cut to show the wanted mood; a composer later replaces it)
@@ -46,10 +49,6 @@
 - Tension-and-release pacing (dynamic swells, silence drops, suspensions)
 - Diegetic source music vs. non-diegetic underscore and meta-diegetic bleeds
 - Composing around dialogue avoiding dense midrange phrasing and clashes
-- Vertical interactive stem authoring (compatible layers sharing tempo/key)
-- Harmonic transition bridges resolving cleanly across tonal centers
-- Cadential stinger authoring masking abrupt interactive state switches
-- Stem-bounce delivery discipline (sync pops, tail clearance, click metadata)
 - Cue (one continuous piece of music in a film, with a start and an end; in a theater a cue is a signal)
 - Needle drop (an existing recorded song used as the music of a scene)
 - Mickey-mousing (the music copies each movement on screen, often for comedy)
@@ -57,3 +56,10 @@
 - Click track vs. streamer (a metronome in the musicians' headphones vs. a line crossing the picture to warn that a cue is coming)
 - Free timing (conducting by eye to marks in the picture, without a metronome)
 - Music editor vs. music supervisor (times, fits, and cuts the music vs. finds existing music and handles its licenses)
+
+## Interactive Stems
+
+- Vertical interactive stem authoring (compatible layers sharing tempo/key)
+- Harmonic transition bridges resolving cleanly across tonal centers
+- Cadential stinger authoring masking abrupt interactive state switches
+- Stem-bounce delivery discipline (sync pops, tail clearance, click metadata)

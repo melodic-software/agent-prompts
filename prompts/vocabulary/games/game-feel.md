@@ -1,6 +1,6 @@
 # Game Feel
 
-## Movement and Input Forgiveness
+## Movement Feel
 
 - Coyote time (a jump still counts for a moment after leaving the ledge)
 - Jump buffering (a jump pressed just before landing fires on landing)
@@ -28,7 +28,7 @@
 - Input lag vs. input jitter (the time from a press to the visible answer vs. that time changing from moment to moment)
 - Oil (one maker's word for quiet help that takes needless effort out of an action; juice adds, oil removes)
 
-## Combat Feel and Tactile Feedback
+## Combat Feel
 
 - Hitstop / freeze frames (only the two fighters stop for a moment on a hit vs. the whole game stops; some players use both words for the same thing)
 - Impact frame

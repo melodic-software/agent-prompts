@@ -1,17 +1,20 @@
 # Tactics Mechanics
 
-## Grid Topologies and Turn Economies
+## Grid Topologies
 
 - Square-grid 4-way and 8-way movement topologies
 - Hex-grid uniform adjacency and facing wedges
 - Gridless free-measurement movement radii
+
+## Tactical Turn Systems
+
 - Two-action economy (move-plus-action vs. double-move)
 - Granular action-point and time-unit turn budgets
-- I-go-you-go (IGOUGO) full-squad turn phases
+- I-go-you-go / IGOUGO full-squad turn phases
 - Alternating single-unit activation order
 - Speed-initiative continuous turn timelines
-- Simultaneous plan-and-resolve (WEGO) turns
-- Zone of control (ZOC) movement-pinning rings
+- Simultaneous plan-and-resolve / WEGO turns
+- Zone of control / ZOC movement-pinning rings
 - Opportunity attacks and disengagement penalties
 - Action-order preview timelines and undo-move safety
 - Free actions, swift reactions, and turn-ending commits
@@ -19,7 +22,7 @@
 - Multi-unit combo attacks and adjacent support bonuses
 - Turn-limit extraction and objective-race pressure
 
-## Positioning, Cover, and Line of Fire
+## Tactical Positioning
 
 - Half-cover vs. full-cover defense modifiers
 - Directional flanking and facing arcs
@@ -31,7 +34,7 @@
 - Suppression fire and pinned states
 - Ambush pod activation and concealed approach setups
 - Destructible cover, wall breaching, and floor collapse
-- Area-of-effect (AoE) templates (cone, blast, line, ring)
+- Area-of-effect / AoE templates (cone, blast, line, ring)
 - Friendly-fire arcs and blast-radius discipline
 - Forced displacement, push-pull tiles, and collision damage
 - Elemental terrain tiles (fire, smoke, water, oil, acid)
@@ -40,13 +43,19 @@
 - Chokepoint body-blocking and narrow-corridor funnels
 - Spotter-shared vision and indirect artillery fire
 
-## Resolution Math, Morale, and Squad Persistence
+## Combat Resolution
 
 - Deterministic zero-RNG damage vs. probabilistic hit rolls
 - Hit-graze-crit banded resolution tables
 - Displayed hit-chance vs. perceived fairness calibration
-- Two-roll probability shaping (2RN) for hit-chance consistency
+- Two-roll probability shaping / 2RN for hit-chance consistency
 - Armor-shredding and shield-cracking order of operations
+- Telegraphed enemy intent and deterministic puzzle-tactics
+- Overkill waste vs. guaranteed-lethal finish planning
+- Surface-status combo chains (wet-shock, oil-ignition)
+
+## Squad Persistence
+
 - Morale gauges, panic triggers, and rout retreats
 - Squad-bond perks and fallen-ally morale shocks
 - Permanent squad-member death and memorial rosters
@@ -55,7 +64,4 @@
 - Loadout weight, utility-slot limits, and ammo conservation
 - Mission-objective variety (escort, hack, sabotage, defend)
 - Extraction flares, evac zones, and missing-in-action capture
-- Telegraphed enemy intent and deterministic puzzle-tactics
-- Overkill waste vs. guaranteed-lethal finish planning
-- Surface-status combo chains (wet-shock, oil-ignition)
 - Reserve-bench depth and rookie-training power leveling

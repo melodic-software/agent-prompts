@@ -1,6 +1,6 @@
 # Rhythm Mechanics
 
-## Audio-Clock Sync and Judgment Timing
+## Timing Synchronization
 
 - DSP audio-clock synchronization vs. wall-clock drift
 - Audio and visual offset latency calibration wizards
@@ -22,7 +22,7 @@
 - Chart quantization grids (1/4 through 1/32 beat subdivisions)
 - Downbeat measure lines and color-coded beat-division snapping
 
-## Note Types, Charting, and Reading Craft
+## Charting Craft
 
 - Core note primitives (tap, hold, release, slide, flick, drag)
 - Chords, multi-finger simultaneities, and cross-lane jumps
@@ -41,10 +41,10 @@
 - Custom chart editors and algorithmic difficulty ratings
 - Section-loop practice mode with pitch-preserving slowdown
 
-## Scoring, Gauges, and Mastery Loops
+## Scoring Mastery
 
 - Combo-streak multipliers and accuracy-weighted scoring curves
-- Full-combo (FC), all-perfect (AP), and letter-grade ranks
+- Full-combo / FC, all-perfect / AP, and letter-grade ranks
 - Score-burst gauge activation timing and multiplier windows
 - Groove, life, and clear-threshold survival gauges
 - Hard-clear, sudden-death, and no-fail practice gauge modes

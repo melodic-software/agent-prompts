@@ -1,6 +1,6 @@
 # Puzzle Mechanics
 
-## Discovery, Teaching, and Puzzle Arcs
+## Puzzle Progression
 
 - Aha and eureka moments of conceptual insight
 - Implicit wordless rule teaching via constrained setups
@@ -8,15 +8,15 @@
 - Minimal emergent rulesets with deep state spaces
 - Assumption-breaking subversions of player mental models
 - Single-solution precision vs. open-ended optimization puzzles
-- Puzzle dependency charts (Ron Gilbert) and moon-logic avoidance
+- Ron Gilbert puzzle dependency charts and moon-logic avoidance
 - Hub-and-spoke parallel gating preventing hard-stuck stalls
 - Difficulty breadcrumbing and optional mastery bonus rooms
 - Red-herring restraint and zero-ambiguity visual grammar
 - Signifier-to-mechanic causal consistency
-- Par metrics (moves, cycles, cost, area) and distribution charts
+- Distribution charts and par metrics (moves, cycles, cost, area)
 - Tiered progressive hints (nudge, principle, concrete step)
 
-## Spatial, Grid, and State-Space Puzzles
+## Spatial Puzzles
 
 - Grid state manipulation and discrete-step determinism
 - Block-pushing and pull invariants (corners, walls, dead-zones)
@@ -33,7 +33,7 @@
 - Multi-actor synchronized movement and body-swapping
 - Recursive space-within-space container nesting
 
-## Circuits, Routing, Deduction, and Time
+## Systemic Puzzles
 
 - Logic gates, signal relays, delays, and state-machine circuits
 - Light-beam, prism, mirror, and color-mixing routing
@@ -49,10 +49,10 @@
 - Tactile mechanical lockboxes, gears, and latch contraptions
 - Spatial polyomino packing and grid-fit constraints
 
-## Action, Falling-Block, and Match Puzzles
+## Arcade Puzzles
 
 - Tile-matching cascades and chain-reaction multipliers
-- Bag-based piece randomization (e.g., 7-bag) and drought prevention
+- Bag-based piece randomization and drought prevention (fixed-bag shuffle ensuring bounded piece intervals)
 - Hold-piece storage and next-piece preview queues
 - Lock delay, move-reset vs. step-reset caps, and rotation wall-kick tables
 - Spin-bonus clears and back-to-back streak multipliers

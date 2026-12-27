@@ -1,6 +1,6 @@
 # Pixel Art
 
-## Pixel Geometry and Line Discipline
+## Pixel Geometry
 
 - Pixel clusters (coherent mass shapes over scattered noise)
 - Jaggies (broken slope rhythm along diagonal or curved lines)
@@ -16,7 +16,7 @@
 - 2:1 isometric pixel staircases (consistent two-over-one diagonals)
 - Sub-tile alignment and integer anchor pivots
 
-## Shading, Outlines, and Dithering Craft
+## Pixel Shading Craft
 
 - Hue shifting (cooling shadows toward blue/violet, warming highlights)
 - Value ramps and luminance contrast separation
@@ -27,12 +27,12 @@
 - Selective outlining / selout (light-modulated tinted silhouettes)
 - Colored internal linework vs. crisp dark exterior contours
 - Lineless pixel art (shape separation via value and hue contrast)
-- Manual pattern dithering (checkerboard, Bayer ramps) and restraint
+- Manual pattern dithering with restraint (checkerboard, Bayer ramps)
 - Texture-suggestive dithering vs. noisy flat-gradient overuse
 - Specular hotspot economy (single-pixel glints for material cues)
 - Form-defining cluster shading (light-source consistency across sprites)
 
-## Indexed Palettes and Color Hardware Limits
+## Indexed Color Palettes
 
 - Indexed color palettes (4 / 16 / 256-color budgets)
 - Fixed shared master palettes and hardware-era ramp constraints
@@ -46,16 +46,19 @@
 - Chromatic contrast budgeting under strict color counts
 - Transparent-index outline tinting without extra palette entries
 
-## Sub-Pixel Motion and Retro Presentation
+## Sub-Pixel Animation
 
 - Sub-pixel animation (color-value shifting to imply fractional motion)
 - Idle breathing and secondary pixel-cluster micro-shifts
+- Sprite-angle redraw sheets vs. runtime pixel-rotated sprites
+
+## Retro Display Presentation
+
 - Integer upscaling (exact 2x / 3x / 4x pixel-aspect preservation)
 - Sharp-bilinear texel reconstruction (fractional scaling without blur)
 - Overscan crop vs. integer letterbox viewport fitting
 - Pixel-snapped world camera vs. smooth sub-pixel camera trade-offs
 - Native low-res world canvas with crisp high-resolution UI overlay
-- Sprite-angle redraw sheets vs. runtime pixel-rotated sprites
 - Scanline and shadow-mask / aperture-grille CRT simulation
 - Phosphor bloom, halation, and subtle tube curvature
 - Composite horizontal color-bleed and chroma fringe

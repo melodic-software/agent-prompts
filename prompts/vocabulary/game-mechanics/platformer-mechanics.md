@@ -1,6 +1,6 @@
 # Platformer Mechanics
 
-## Traversal Physics and Momentum Tech
+## Traversal Physics
 
 - Parametric jump-arc math (gravity and launch velocity from height and time)
 - Generous player hurtbox vs. generous stomp and pickup hitboxes
@@ -15,7 +15,7 @@
 - Gliding, hovering, updraft riding, and underwater dash buoyancy
 - Mid-air stall, bounce-cancel, and object-rebound tech
 
-## Platforms, Depth Cues, and Moving Surfaces
+## Platform Surfaces
 
 - One-way drop-through platforms
 - Moving-platform velocity inheritance and cyclic track rides
@@ -24,7 +24,7 @@
 - Portal and teleporter momentum transfer
 - 3D platformer drop-shadow and landing-reticle depth cues
 
-## Course Cadence and Mastery Loops
+## Course Mastery
 
 - Single-screen room-reset death cadence
 - Micro-checkpoints and instant respawn loops

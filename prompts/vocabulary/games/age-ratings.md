@@ -15,7 +15,7 @@
 - Time-limited offer (something is sold for a short time or in small numbers, so that buyers hurry)
 - Unrestricted communication (chat that cannot be blocked or muted and that nobody moderates)
 
-## Children's Data and Safety Online
+## Child Online Protection
 
 - Verifiable parental consent (US: a parent's yes, with reasonable proof that it is the parent, before data about a child under 13 is collected)
 - Age of digital consent (common name for the age from which a child may agree alone to the use of personal data; 16 in the EU unless a country sets a lower one, never below 13)

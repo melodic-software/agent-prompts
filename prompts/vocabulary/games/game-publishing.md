@@ -8,7 +8,7 @@
 - Recoup first vs. share from the first sale (the publisher gets its money back before the maker earns anything vs. both are paid while the advance is earned back)
 - Markup on an advance (in some contracts: an extra percentage on top of the advance that must also be earned back)
 
-## Price and Refunds
+## Pricing Policies
 
 - Refund window vs. refund rate (the time in which a buyer may give a game back vs. returned copies divided by copies bought in the same period)
 - Payment chargeback (a buyer gets the money back through the bank or card company, and the seller may owe a fee)

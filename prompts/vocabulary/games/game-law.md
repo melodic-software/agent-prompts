@@ -22,7 +22,7 @@
 - Share-alike vs. noncommercial (changed versions keep the same license vs. no use aimed mainly at money)
 - Third-party notices (the page in a game that names other people's work and its licenses)
 
-## Names and Inventions
+## Beyond Copyright
 
 - Likelihood of confusion (a trademark test: would buyers think that two names belong to the same maker?)
 - Patent on a game mechanic (common talk for an ordinary patent on one described way of playing; it blocks others for a limited time)

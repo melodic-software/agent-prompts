@@ -1,6 +1,6 @@
 # 2D Rendering
 
-## Sprite Pipeline, Atlasing, and Batching
+## Sprite Batching Pipeline
 
 - Uniform sprite sheets vs. tightly packed texture atlases
 - Deterministic rectangle bin-packing algorithms (MaxRects, Skyline, guillotine)
@@ -9,7 +9,7 @@
 - Atlas edge-extrusion padding and texel-bleed prevention
 - Half-texel UV inset clamping for crisp sub-rect sampling
 - Tight-fit polygon sprite meshes (transparent-texel overdraw reduction)
-- 9-slice (nine-patch) and 3-slice stretchable sprite frames
+- 9-slice / nine-patch and 3-slice stretchable sprite frames
 - Repeating-tile vs. stretched sprite interior fill modes
 - Instanced quad streams and per-sprite GPU buffer packing
 - Virtual reference resolution and aspect-fit viewport scaling
@@ -17,7 +17,7 @@
 - Premultiplied-alpha sprite compositing and edge-fringe hygiene
 - Additive, multiply, and screen 2D blend-mode batching breaks
 
-## Depth Sorting and Layer Composition
+## Depth Layer Composition
 
 - Explicit render-layer and sub-layer Z-index stacks
 - Y-sorting (vertical foot-pivot painter's order)
@@ -33,14 +33,14 @@
 - Stencil-masked portal cutouts and reveal silhouettes
 - Planar clip rectangles and scissor-box layer masking
 
-## 2D Lighting, Shadows, and Reflections
+## 2D Illumination
 
 - 2D normal-mapped sprites (tangent-space directional and point shading)
 - 2D specular, roughness, and rim-light sprite masks
 - Multiplicative ambient and colored lightmap compositing
 - 2D raycast visibility polygons (shadow-casting occluder segments)
 - Hard and soft penumbra 2D shadow-volume projection
-- Jump Flooding Algorithm (JFA) 2D distance-field generation
+- Jump Flooding Algorithm / JFA 2D distance-field generation
 - 2D SDF ray-marched global illumination (GI)
 - 2D Radiance Cascades (multi-scale angular-spatial light probes)
 - Emissive sprite extraction and selective 2D bloom masks
@@ -62,7 +62,7 @@
 - Subpixel-positioned glyph and vector-path atlas caching
 - Linear-light color-managed 2D compositing
 
-## 2D Shaders, Signed Distance Shapes, and Effects
+## 2D Shader Effects
 
 - 2D terrain-ribbon skins with angle-based edge-cap sprites
 - 2D SDF shape primitives and smooth boolean blends

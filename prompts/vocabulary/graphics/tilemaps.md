@@ -1,6 +1,6 @@
 # Tilemaps
 
-## Grid Topologies and Spatial Footprints
+## Tile Grid Topologies
 
 - Orthogonal square tile grids
 - Isometric diamond tilemaps (rotated grid coordinate projection)
@@ -10,11 +10,11 @@
 - Multi-elevation stacked tile layers and cliff bridges
 - Multi-tile prop footprints and anchor-cell origin indexing
 - Half-tile and sub-tile decorative offset placement
-- Infinite and wrap-around (toroidal) tilemap boundaries
+- Infinite and toroidal wrap-around tilemap boundaries
 - Sparse hash-chunk maps vs. dense flat-array tile grids
 - Tile-to-world and world-to-tile coordinate snapping
 
-## Autotiling, Wang Sets, and Tileset Authoring
+## Autotiling Systems
 
 - 4-bit cardinal bitmask autotiling (16-tile layout)
 - 8-bit corner-gated bitmask autotiling (47-tile blob layout)
@@ -30,13 +30,13 @@
 - Autotile neighbor-mask caching vs. live neighborhood queries
 - Tileset palette-indexed biome swapping
 
-## Layers, Chunking, and GPU Tilemap Rendering
+## GPU Tilemap Rendering
 
 - Semantic tile layers (ground, transition, wall, overhead canopy, collision)
 - Overhead canopy fade and player-occlusion layer sorting
-- Fixed-size tile chunks (16x16 / 32x32) for frustum culling and streaming
+- Fixed-size 16x16 / 32x32 tile chunks for frustum culling and streaming
 - Dirty-chunk flagging and incremental vertex-buffer rebuilds
-- GPU lookup-table (LUT) fragment-shader tilemap rendering
+- GPU lookup-table / LUT fragment-shader tilemap rendering
 - Single-quad instanced tile chunks with index-texture indirection
 - Seam-free tile UV clamping and sub-pixel crack elimination
 - Per-tile tint, wetness, and ambient-occlusion vertex attributes
@@ -45,13 +45,16 @@
 - Runtime chunk pooling and memory-bounded streaming rings
 - Static chunk atlas caching for low-churn background layers
 
-## Tile Collision, Slopes, and Runtime Mutation
+## Tile Collision Geometry
 
 - Greedy-meshed merged collision rectangles (convex hull reduction)
 - Internal ghost-vertex seam prevention between adjacent solid tiles
 - One-way pass-through tile platforms and drop-through clearance
 - Slope height-column lookup tables (45-degree and 2:1 gentle ramps)
 - Tile-edge normal assignment for wall-slide and ceiling slopes
+
+## Runtime Tile Mutation
+
 - Destructible terrain bitmask re-evaluation on neighboring cells
 - Runtime tile-modification propagation (water, fire, structural support)
 - Compact per-tile metadata tables (surface material, friction, hazard flags)

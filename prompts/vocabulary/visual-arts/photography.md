@@ -11,16 +11,19 @@
 - Shot noise / photon noise (grain that comes from light itself arriving unevenly; more light hides it)
 - Expose to the right / ETTR (as bright as possible without losing highlights, then darkened later)
 
-## Time and Movement
+## Capture Timing
 
 - Handheld rule / reciprocal rule (a rough limit for a full-size sensor: no longer than one over the focal length; subject movement still blurs)
 - Panning shot in photography (the camera follows a moving subject with a slow shutter: sharp subject, streaked background)
 - Long exposure (the shutter stays open for seconds, so that movement becomes trails or mist)
 - Burst vs. focus stacking (many pictures in a second to choose from vs. several focus distances combined into one sharp picture)
 
-## Light and Viewpoint
+## Supplemental Lighting
 
 - Fill flash (opens dark shadows in daylight without becoming the main light)
+
+## Architectural Perspective
+
 - Converging verticals and perspective correction (upright lines lean together because the camera was tilted; the lens is shifted, or the picture straightened later)
 - Elevation view (a building face photographed straight on, without converging lines)
 
@@ -35,7 +38,7 @@
 - Scale shot vs. scale bar (a product beside something familiar vs. a line that shows a known real length)
 - Virtual photography / in-game photography (deliberate pictures made inside a game world; whether it is photography is disputed)
 
-## Choosing and Ordering
+## Editorial Curation
 
 - Contact sheet (all pictures from one shoot shown small together, for choosing)
 - Culling and selects (rejecting pictures until only useful ones remain; the ones kept after a first round)

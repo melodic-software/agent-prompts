@@ -8,7 +8,7 @@
 - Golden-path test (tries one feature the way it should go; what can go wrong gets smaller, cheaper tests)
 - Still frame vs. live build proof (a static screenshot or marketing still shows one rendered picture and does not establish live execution, frame stability, input response, or playable loop health)
 
-## Naming and Reporting a Fault
+## Fault Reporting
 
 - Repeatability (in how many tries out of how many the fault appeared)
 - Bug advocacy (one teacher's term: write the report so that somebody wants to repair the fault and cannot wave it away)

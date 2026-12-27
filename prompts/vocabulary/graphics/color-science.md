@@ -1,11 +1,11 @@
 # Color Science
 
-## Colorimetry and Perceptual Spaces
+## Perceptual Colorimetry
 
 - Trichromacy
 - CIE 1931 XYZ
 - Standard observer (2-degree / 10-degree)
-- Chromaticity diagram (xy / u'v') and spectral locus
+- Chromaticity diagram and spectral locus (CIE xy / u'v' coordinates)
 - CIELAB / CIELUV
 - OKLab / OKLCH
 - JzAzBz / ICtCp
@@ -14,27 +14,27 @@
 - Metamerism
 - Color appearance models (CIECAM02 / CAM16)
 
-## Gamuts and Pipeline Encoding
+## Color Space Encoding
 
 - sRGB
 - DCI-P3 / Display P3
 - Rec. 709 / Rec. 2020
 - Wide-gamut print RGB
-- ACES2065-1 (AP0) / ACEScg (AP1)
+- ACES2065-1 / ACEScg color spaces (AP0 archival vs. AP1 working gamut)
 - Scene-referred vs. display-referred pipelines
 - Linear light vs. gamma-encoded values
-- Luminance (Y) vs. luma (Y')
+- Luminance vs. luma (linear Y vs. gamma-encoded Y')
 - Achromatic vs. chromatic contrast
 - Bit-depth encoding precision
 - Black level (how dark a display can get; a black in the file looks no darker than that)
 
-## Transfer Functions and HDR Standards
+## HDR Transfer Functions
 
 - OETF (opto-electronic transfer function)
 - EOTF (electro-optical transfer function)
 - OOTF (opto-optical transfer function)
 - Piecewise sRGB vs. power-law gamma
-- HDR PQ (SMPTE ST 2084) absolute luminance
+- HDR PQ absolute luminance (SMPTE ST 2084)
 - Mastering display metadata (SMPTE ST 2086)
 - Content light level metadata (MaxCLL / MaxFALL)
 - HLG (ARIB STD-B67 / ITU-R BT.2100)
@@ -42,12 +42,12 @@
 - Reference white calibration
 - Display-referred peak luminance
 
-## Color Management and View Transforms
+## Color Management
 
 - White points (D50, D65, D60)
 - Chromatic adaptation (Bradford transform, CAT02)
-- ICC v4 profiles / Profile Connection Space (PCS)
-- OpenColorIO (OCIO) pipeline configs and role-based transforms
+- ICC v4 profiles / Profile Connection Space / PCS
+- OpenColorIO / OCIO pipeline configs and role-based transforms
 - Display calibration and Delta-E verification probes
 - CICP / NCLX signaling
 - Rendering intents (perceptual, colorimetric, saturation)

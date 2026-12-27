@@ -1,6 +1,6 @@
 # Interactive Audio
 
-## Adaptive and Dynamic Music
+## Adaptive Music
 
 - Adaptive / dynamic music systems (music that answers what happens in play; chance alone does not count)
 - Horizontal re-sequencing (the game moves from one whole section of music to another as play changes)
@@ -15,7 +15,7 @@
 - Tempo / beat grid synchronization
 - Musical intensity curves
 
-## Runtime Emitters, Variation, and Procedural Audio
+## Runtime Sound Sources
 
 - Ambience beds
 - Point emitters / multi-position emitters
@@ -28,12 +28,15 @@
 - Playback cooldowns / instance throttling
 - Anti-fatigue shaping
 
-## Interactive Mixing and Voice Budgets
+## Dynamic Mixing
 
 - Mix snapshots / mix states
 - State-driven bus transitions
 - Dynamic importance / HDR mixing (the most important or loudest sounds win, and the rest step back)
 - Dynamic-range mix presets (home theater, headphones, late-night)
+
+## Runtime Playback
+
 - Sound priority / audio prioritization
 - Voice limiting
 - Voice stealing (quietest, oldest, lowest-priority)
@@ -43,9 +46,12 @@
 - Audio-bank streaming vs. memory-resident SFX
 - Dialogue localization / subtitle synchronization
 
-## Purpose, Timing, and Safe Loudness
+## Sound Taxonomy
 
 - IEZA framework (a research framework with four kinds of game sound: interface, effect, zone for the place, and affect for the mood)
+
+## System Constraints
+
 - Look-ahead scheduling (sounds are planned a moment early on the exact audio clock, because the program's own timer is unsteady)
 - Output latency (the time from handing over a sound until the speaker plays it)
 - Weekly sound allowance (how much sound in a week is held safe for the ears, shown as the share already used)

@@ -1,6 +1,6 @@
 # Melee Combat
 
-## Attack Chains, Cancels, and Stances
+## Offensive Mechanics
 
 - Delay-pause combo branching
 - Launchers and aerial juggle extensions
@@ -17,7 +17,7 @@
 - Off-hand tools and secondary combat arts
 - Gap-closing lunges and target-snap dashes
 
-## Defense, Counterplay, and Recovery
+## Defensive Counterplay
 
 - Directional blocking and guard-stability meters
 - Guard break and staggered vulnerability windows
@@ -36,7 +36,7 @@
 - Crowd spacing and ring-out awareness
 - Aggression-to-defense tempo oscillation
 
-## Melee Telegraphs, Stagger, and Mastery
+## Combat Mastery
 
 - Unblockable vs. parryable attack telegraphs
 - Delayed windup bait attacks and feints

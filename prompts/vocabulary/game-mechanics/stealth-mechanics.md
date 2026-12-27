@@ -1,6 +1,6 @@
 # Stealth Mechanics
 
-## Concealment, Visibility, and Sound
+## Sensory Concealment
 
 - Light-and-shadow ambient visibility indicator
 - Surface-material footstep noise (carpet, tile, gravel, broken glass)
@@ -19,7 +19,7 @@
 - Short-range shadow-dash sightline skipping
 - Weapon holster concealment and suspicious-item frisking
 
-## Social Stealth, Disguises, and Infiltration
+## Social Infiltration
 
 - Crowd blending and public-activity hiding spots
 - Disguise hierarchies and role-matching enforcer NPCs
@@ -37,7 +37,7 @@
 - Tripwire disarming, trap repurposing, and mine defusal
 - Pre-mission loadout planning and dead-drop gear stashes
 
-## Takedowns, Escalation, and Playstyle Spectrum
+## Stealth Execution
 
 - Acoustic and visual lures (coins, whistles, thrown bottles, decoys)
 - Lethal vs. non-lethal takedowns and unconscious wake-up timers

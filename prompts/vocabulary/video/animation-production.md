@@ -1,6 +1,6 @@
 # Animation Production
 
-## Story and Design
+## Pre-Production Development
 
 - Story artist / storyboard artist (draws the script as pictures, and invents staging, expression, and small actions while doing so)
 - Pitch of a sequence (acting out one's storyboard panels before director and team; not selling a project to a buyer)
@@ -10,7 +10,7 @@
 - Model sheet vs. off-model (the binding drawing of a figure from several sides vs. a drawing that departs from it, by error or by choice for a strong moment)
 - Color model / color design (the official colors of one figure or thing; a color script plans colors over time)
 
-## Shots and Their Layout
+## Shot Layout
 
 - Sequence of shots (several shots that belong together by place, time, or idea)
 - Animation scene vs. shot vs. workspace (in some storyboard and 2D animation pipelines a continuous camera view—what live action calls a shot—whereas a 3D or engine scene file is a workspace container that may hold one shot or many; confirm the production's naming convention before translating IDs)
@@ -18,7 +18,7 @@
 - Layout vs. final layout / layout finaling (one shot staged with background, positions, and camera, drawn or with rough 3D figures, vs. the polish of camera, framing, and focus after animation)
 - Overlay (a piece of scenery on its own layer in front of the figures)
 
-## Timing and Voices
+## Dialogue Timing
 
 - Slugging (marks on the storyboard when each line and action starts and stops)
 - Track reading / track breakdown (writing down at which picture each sound of the voice falls)

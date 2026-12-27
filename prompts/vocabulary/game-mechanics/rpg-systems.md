@@ -1,11 +1,11 @@
 # RPG Systems
 
-## Attributes, Stats, and Damage Math
+## Combat Statistics
 
 - Primary attributes vs. derived combat statistics
 - Additive vs. multiplicative damage modifier buckets
 - Flat armor mitigation vs. percentage damage reduction
-- Hyperbolic armor mitigation (linear EHP, diminishing marginal %DR) and shred
+- Armor shred and hyperbolic armor mitigation (linear EHP, diminishing marginal %DR)
 - Resistance, immunity, absorption, and vulnerability matrices
 - Elemental weakness tables and cross-element reactions
 - Critical hit chance, critical multiplier, and glancing blows
@@ -16,7 +16,7 @@
 - Life-steal, thorns reflection, and damage-type conversion
 - Physical, elemental, and true-damage bypass layers
 
-## Classes, Progression, and Buildcraft
+## Character Buildcraft
 
 - Class archetypes, subclasses, and job-switching systems
 - Multi-classing and cross-class passive inheritance
@@ -31,16 +31,19 @@
 - Endgame mastery boards and prestige progression tracks
 - Companion specialization and party-formation slots
 
-## Turn Order, Action Economy, and Statuses
+## Action Economy
 
 - Initiative-order turn queues and speed-tick timelines
 - Active-time charge gauges and dynamic turn-fill timelines
-- Action-point (AP) turn-action budgeting
-- Real-time with pause (RTwP) tactical queuing
+- Action-point / AP turn-action budgeting
+- Real-time with pause / RTwP tactical queuing
 - Cooldown rotations vs. mana, rage, and energy pools
 - Builder-spender combat resource loops
+
+## Status Resolution
+
 - Buff and debuff duration refresh vs. stack intensity
-- Damage-over-time (DoT) and heal-over-time (HoT) ticks
+- Damage-over-time / DoT and heal-over-time / HoT ticks
 - Crowd-control statuses (stun, root, silence, sleep, charm)
 - Crowd-control diminishing returns and immunity windows
 - Status buildup thresholds and cleansing dispels
@@ -48,7 +51,7 @@
 - Non-combat skill checks (persuasion, lore, perception, utility gating)
 - Cast-time interruption, channeling, and poise breaks
 
-## Equipment, Itemization, and Crafting
+## Gear Itemization
 
 - Base item types, implicit mods, and explicit affixes
 - Prefix-suffix affix pools and tier-weight brackets

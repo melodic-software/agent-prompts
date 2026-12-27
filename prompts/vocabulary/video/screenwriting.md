@@ -63,14 +63,14 @@
 - Scene heading / slugline (the line that gives inside or outside, place, and time of day)
 - Action line / scene description (what is seen and heard, in the present tense)
 - Parenthetical (a short note on how or to whom a line is said)
-- Pause beat / (beat) (the word "beat" inside dialogue, asking for a short silence; not a story beat)
+- Pause beat / `(beat)` (the word "beat" inside dialogue, asking for a short silence; not a story beat)
 - V.O. vs. O.S. (the script marks for voice-over, which is not spoken in the scene, vs. off-screen speech by somebody nearby, also marked O.C. or OOV)
 - On the nose (said of lines that state feeling or meaning outright)
 - Writer's voice / voice (the quality that makes a script recognizable as one author's)
 - Fountain (an open plain-text format for scripts that programs can read)
 - Page-per-minute rule (one script page counts as one minute of film; a rough planning custom, not a measurement, and the average hides a wide spread)
 
-## Drafts, Readers, and Credits
+## Script Lifecycle
 
 - Spec script vs. shooting script (written without an order, to show an idea or a skill, vs. the numbered version the crew works from)
 - Script coverage (a reader's report with a summary, comments, and a verdict such as pass or consider; not the angles filmed of a scene)

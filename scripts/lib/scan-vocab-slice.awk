@@ -1,0 +1,93 @@
+function flush_slice() {
+  if (prev_file == "") return
+  if (prev_lines > max_lines) printf "LINES\034%s\034%d\034\034\034\n", prev_file, prev_lines
+  if (!has_h1) printf "NO_H1\034%s\0341\034\034\034\n", prev_file
+}
+
+FNR == 1 {
+  flush_slice()
+  prev_file = FILENAME
+  prev_lines = 0
+  has_h1 = 0
+  prev_h = 0
+  in_fence = 0
+}
+
+{ prev_lines = FNR }
+
+/^```/ { in_fence = !in_fence; next }
+in_fence { next }
+
+/^#{1,6} / {
+  match($0, /^#+/)
+  lvl = RLENGTH
+  ht = substr($0, lvl + 1)
+  gsub(/^[[:space:]]+|[[:space:]]+$/, "", ht)
+  if (lvl == 1 && !has_h1) {
+    has_h1 = 1
+    printf "SLICE_H1\034%s\034%d\034%s\034\034\n", FILENAME, FNR, ht
+  } else if (lvl == 2) {
+    printf "SLICE_H2\034%s\034%d\034%s\034\034\n", FILENAME, FNR, ht
+  } else if (lvl >= 3) {
+    printf "SLICE_H3\034%s\034%d\034%d\034%s\034\n", FILENAME, FNR, lvl, ht
+  }
+  if (prev_h > 0 && lvl > prev_h + 1) {
+    printf "SLICE_MD001\034%s\034%d\034%d\034%d\034\n", FILENAME, FNR, prev_h, lvl
+  }
+  prev_h = lvl
+  next
+}
+
+/^[-*][[:space:]]+/ {
+  body = $0
+  sub(/^[-*][[:space:]]+/, "", body)
+  sub(/[[:space:]]+$/, "", body)
+  norm = body
+  gsub(/[[:space:]]+/, " ", norm)
+  key = tolower(norm)
+  if (key == "") next
+  if (key in first_file) {
+    if (first_file[key] != FILENAME) {
+      printf "DUP_BULLET\034%s\034%d\034%s\034%d\034%s\n", FILENAME, FNR, first_file[key], first_ln[key], norm
+    }
+  } else {
+    first_file[key] = FILENAME
+    first_ln[key] = FNR
+  }
+  if (index(body, "`") > 0 || index(body, "(") > 0 || index(body, ")") > 0) {
+    blen = length(body)
+    in_bt = 0
+    depth = 0
+    bad_nested = 0
+    groups = 0
+    open_pos = 0
+    close_pos = 0
+    for (i = 1; i <= blen; i++) {
+      ch = substr(body, i, 1)
+      if (ch == "`") { in_bt = !in_bt; continue }
+      if (in_bt) continue
+      if (ch == "(") {
+        depth++
+        if (depth == 1) { groups++; open_pos = i }
+        else { bad_nested = 1 }
+      } else if (ch == ")") {
+        depth--
+        if (depth < 0) { bad_nested = 1 }
+        else if (depth == 0) { close_pos = i }
+      }
+    }
+    if (in_bt) {
+      printf "BULLET_BACKTICK\034%s\034%d\034%s\034\034\n", FILENAME, FNR, norm
+    } else if (bad_nested || depth != 0) {
+      printf "BULLET_PAREN_NESTED\034%s\034%d\034%s\034\034\n", FILENAME, FNR, norm
+    } else if (groups > 1) {
+      printf "BULLET_PAREN_MULTI\034%s\034%d\034%d\034%s\034\n", FILENAME, FNR, groups, norm
+    } else if (groups == 1) {
+      if (close_pos != blen || open_pos <= 1 || substr(body, open_pos - 1, 1) !~ /[[:space:]]/ || substr(body, open_pos + 1, close_pos - open_pos - 1) ~ /^[[:space:]]*$/) {
+        printf "BULLET_PAREN_MID\034%s\034%d\034%s\034\034\n", FILENAME, FNR, norm
+      }
+    }
+  }
+}
+
+END { flush_slice() }

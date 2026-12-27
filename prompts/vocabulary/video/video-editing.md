@@ -1,12 +1,12 @@
 # Video Editing
 
-## Editorial Philosophy and Cut Stages
+## Editorial Structure
 
 - Murch's Rule of Six (emotion, story, rhythm, eye-trace, 2D/3D space)
 - Cut milestones and approved cut (selects reel, assembly, rough cut, fine cut, picture lock; an approved cut designates a specific cut version cleared for a stated downstream use, distinct from a working cut or full picture lock)
 - Cut, three senses (an edit version of a sequence, an edit point where two shots meet, or a removal request; confirm which sense is meant before altering a timeline)
 - Eye-trace continuity aligning focal landing zones across adjacent cuts
-- Pacing modulation and average shot length (ASL) rhythmic control
+- Pacing modulation and average shot length / ASL rhythmic control
 - Reaction holds and cutting on emotional inflection over line ends
 - Parallel editing and crosscutting interleaving simultaneous threads
 - Structural paper edit and radio cut assembling dialogue spine first
@@ -14,12 +14,12 @@
 - Screenings, notes-triage discipline, and cut-version branching
 - Cutting to performance (the cut follows the best acting, even when details do not match; one school of editing)
 
-## Continuity, Cuts, and Montage Craft
+## Cutting Craft
 
 - Match on action (cutting mid-motion to mask edits via momentum)
 - Eyeline continuity and shot/reverse-shot conversational rhythm
 - 30-degree rule preventing unintentional jump cuts on single subjects
-- Split edits — J-cuts (audio leads picture) and L-cuts (audio trails)
+- Split edits — J-cuts vs. L-cuts (audio leads picture vs. audio trails picture)
 - Graphic match cuts, movement match cuts, and thematic match cuts
 - Deliberate jump cuts, elliptical compression, and rhythmic smash cuts
 - Invisible cut masking (whip pans, foreground wipes, dark pass-throughs)
@@ -40,7 +40,7 @@
 ## Non-Linear Editing (NLE) Mechanics
 
 - Three-point and four-point editing (in/out marks and fit-to-fill)
-- Insert (ripple-push) vs. overwrite (fixed-duration) track patching
+- Insert vs. overwrite track patching (ripple-push vs. fixed-duration)
 - Core trim modes (ripple trim, roll edit, slip content, slide clip)
 - Dynamic J-K-L transport trimming and top-and-tail cut precision
 - Track locking, sync-lock propagation, and out-of-sync offset indicators
@@ -66,7 +66,7 @@
 - Locked reel conform checks against VFX pull lists and sound turnovers
 - Change list (every change to picture and sound since the last turnover, so sound, VFX, and color teams can reconform their timelines)
 
-## Titles and Words on Screen
+## On-Screen Graphics
 
 - Title sequence vs. main-on-end (a designed passage with the title and main names that sets a mood vs. the same placed after the story)
 - Title card / intertitle (one full screen of words between shots)

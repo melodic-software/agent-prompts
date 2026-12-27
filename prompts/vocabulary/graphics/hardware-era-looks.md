@@ -1,6 +1,6 @@
 # Hardware-Era Looks
 
-## Early Arcade and Display Hardware
+## Early Arcade Displays
 
 - Vector display (glowing drawn lines without stair steps on empty black; strokes the beam draws slowly look brighter)
 - Fixed bands of color on a black-and-white screen (a figure changes color as it crosses from one band into the next)
@@ -22,12 +22,15 @@
 - Four-color PC, CGA-class (black, white, cyan, and magenta, or black, green, red, and brown or yellow; dot patterns for the rest)
 - Sixteen-color PC, EGA-class (the same 16 fixed colors in most games, strong blue, cyan, red, and magenta next to brown; dithering for tones between)
 
-## Handhelds, 16-Bit Consoles, and Later Computers
+## Handheld Screens
 
 - Four-shade handheld (four steps from light to dark, tinted green by the screen; small figures that rely on clear outlines)
 - Early color handheld (at most four colors per 8x8 square; neighboring squares switch sets sharply)
 - Color handheld without a screen light (colors often brightened to stay readable on a dim screen, so they can look washed out on a lit one)
 - Monochrome phone screen (low-resolution dark squares, each on or off, on gray-green; figures of a few squares)
+
+## 16-Bit Era Hardware
+
 - 16-bit console look (four or more hand-set tones per thing, two or more sliding layers, repeated tiles)
 - 16-bit console with color blending (truly see-through water, fog, and light; soft color steps; slightly wide dots)
 - 16-bit console with few color sets (four sets of 15 colors at once, harder shade steps, dithered dots or lines in place of see-through water)

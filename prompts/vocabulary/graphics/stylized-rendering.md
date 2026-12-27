@@ -1,6 +1,6 @@
 # Stylized Rendering
 
-## Cel, Toon, and Illustrative Shading
+## Illustrative Shading
 
 - Cel / toon quantized irradiance bands
 - 1D stepped diffuse ramp textures (artist-authored shadow terminators)
@@ -10,11 +10,11 @@
 - Shadow-threshold SDF face masks (clean directional cast shapes)
 - Stylized Fresnel rim highlights (hard-edged or light-gated silhouettes)
 - Stepped and anisotropic Kajiya-Kay hair specular bands
-- MatCap (material capture) sphere-mapped view-space shading
+- MatCap sphere-mapped view-space shading (material capture)
 - Unlit hand-painted diffuse with baked directional ambient gradients
 - Colored shadow tinting (hue-shifted shadows independent of direct light)
 
-## Outlines, Hatching, and Painterly Passes
+## Silhouette Outlines
 
 - Inverted-hull backface-extrusion outlines
 - Smoothed-average normal baking for crack-free hull extrusion
@@ -22,9 +22,12 @@
 - Depth-normal discontinuity screen-space outlines (Roberts Cross / Laplacian)
 - Material-ID and UV-seam crease mask outline injection
 - Distance-compensated screen-space stroke width scaling
-- Jump-Flood Algorithm (JFA) screen-space silhouette outlines
+- Jump-Flood Algorithm / JFA screen-space silhouette outlines
 - Wireframe vs. wireframe with hidden-line removal (every edge shows vs. solid parts cover the lines behind them)
-- Tonal Art Maps (TAMs) for mip-stable real-time cross-hatching
+
+## Painterly Surface Passes
+
+- Tonal Art Maps / TAMs for mip-stable real-time cross-hatching
 - Object-space and triplanar procedural pen-and-ink hatching
 - Halftone / Ben-Day dot screening driven by luminance bands
 - Screen-tone comic shadow overlays locked to view or surface space
@@ -34,7 +37,7 @@
 - Structural form abstraction simplifying high-frequency micro-detail into cohesive painterly tonal planes
 - Watercolor pigment pooling, wet-edge granulation, and paper-grain overlays
 
-## Low-Poly, Retro, Voxel, and Miniature Aesthetics
+## Stylized Aesthetic Modes
 
 - Low-poly flat-shaded faceted geometry and vertex-color palettes
 - Retro affine texture mapping (perspective-uncorrected UV warping)
@@ -51,7 +54,7 @@
 - Monochrome, high-contrast noir, and selective spot-color grading
 - Claymation fingerprint-normal micro-variation and soft subsurface feel
 
-## Stylized Environments, Foliage, and Readability
+## Stylized World Readability
 
 - Normal-transferred foliage canopies (spherical / dome proxy normals)
 - Alpha-card painterly leaf clusters with view-facing billboarding

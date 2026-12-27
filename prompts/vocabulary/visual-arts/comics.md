@@ -1,6 +1,6 @@
 # Comics
 
-## Panels and Pages
+## Page Construction
 
 - Sequential art (pictures placed in order so that together they tell something)
 - Panel and gutter (one picture on a comic page; the empty space between two panels, which is not the fold of the book)
@@ -11,23 +11,29 @@
 - Off-panel (present in the story but outside the drawn frame)
 - Pencils (the drawn stage of a comic page, before ink and color)
 
-## Words and Signs
+## Lettering Elements
 
 - Speech balloon and balloon tail (a shape that holds spoken words; the point that shows who is speaking)
 - Thought balloon (a cloudlike shape for what a character thinks but does not say)
 - Caption in comics / narrative box (words in their own box, usually a narrator, time, or place)
 - Sound word / onomatopoeia (a word drawn into the picture that stands for a sound)
 - Lettering (placing and shaping all words on a comic page)
+
+## Graphic Symbols
+
 - Emanata (drawn signs around a figure that show feelings or ideas)
 - Motion lines and implied motion (drawn streaks that show the path of a moving thing; movement sensed in a picture that stands still)
 - Action star (a burst shape that replaces the picture of an impact)
 
-## Manga and Vertical Comics
+## Manga Conventions
 
 - Speed lines vs. focus lines in manga (run side by side and give force vs. run toward one point and pull the eye there)
 - Manpu vs. gitaigo (drawn signs for feelings or movement vs. words whose sound suggests a manner or state)
 - Screentone (ready-made dot or line patterns used for gray and texture)
 - Flipped manga (mirrored so that it reads from left to right)
+
+## Vertical Scroll Comics
+
 - Vertical scroll comic / webtoon and impact panel (read downward on a phone, with space used as pause; a panel meant to make readers stop)
 
 ## Reading Order

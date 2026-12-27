@@ -1,6 +1,6 @@
 # Procedural Generation
 
-## Biomes, Flora, and Terrain Worlds
+## Procedural Worlds
 
 - Biome / ecotope rules
 - Dynamic seasonal and weather-state world blending (interpolating foliage palettes, snow/wetness accumulation, wind intensity, and biome hazards)
@@ -13,7 +13,7 @@
 - Phyllotaxis (spiral packing of petals, seeds, and leaves)
 - Procedural leaf venation
 - Terrain heightfields
-- Signed distance field (SDF) voxel terrain
+- Signed distance field / SDF voxel terrain
 - Marching Cubes and Dual Contouring isosurface extraction
 - Hydraulic erosion
 - Thermal erosion
@@ -22,7 +22,7 @@
 - Chunk seam stitching / border blending
 - Procedural road and settlement networks
 
-## Constraint and Structural Generation
+## Structural Generation
 
 - Wave Function Collapse (WFC)
 - Model synthesis
@@ -48,7 +48,7 @@
 - Mixed-initiative procedural generation
 - Grammar / Markov procedural text generation
 
-## Determinism and Noise Primitives
+## Procedural Noise
 
 - Seeded deterministic PRNG
 - Hash-based stateless noise

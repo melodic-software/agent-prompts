@@ -15,18 +15,18 @@
 - Minkowski difference
 - Continuous collision detection (CCD)
 - Conservative advancement (rotational CCD)
-- Swept time-of-impact (TOI) / anti-tunneling
+- Swept time-of-impact / TOI anti-tunneling
 - Speculative contacts
 - Raycast vs. shapecast / sweep query (a straight line vs. a shape moved along one, each reporting what it hits)
 - Overlap queries
 - Batched / async spatial queries
 - Collision layers / bitmasks
 
-## Rigid-Body Dynamics and Solvers
+## Rigid-Body Dynamics
 
 - Contact manifolds
 - Contact caching / persistence
-- Sequential impulse / Projected Gauss-Seidel (PGS) solver
+- Sequential impulse / Projected Gauss-Seidel / PGS solver
 - Extended Position-Based Dynamics (XPBD)
 - Featherstone reduced-coordinate articulated-body solvers (Articulated Body Algorithm)
 - Warm starting
@@ -42,7 +42,7 @@
 - Island sort-order and SIMD cross-platform determinism hazards
 - Sleeping / island deactivation
 
-## Constraints, Integration, and Character Controllers
+## Joint Constraints
 
 - Hinge / revolute joints
 - Ball-and-socket joints
@@ -50,11 +50,17 @@
 - Slider / prismatic joints
 - Distance / spring-damper constraints
 - Joint motor limits / breakable joints
-- Center-of-pressure (CoP) balance recovery and support-polygon stability for articulated bodies
-- Semi-implicit (symplectic) Euler integration
+- Center-of-pressure / CoP balance recovery and support-polygon stability for articulated bodies
+
+## Time Integration
+
+- Semi-implicit / symplectic Euler integration
 - Verlet integration
-- Runge-Kutta (RK4) integration (smooth unconstrained ballistics / orbits)
+- Runge-Kutta / RK4 integration (smooth unconstrained ballistics / orbits)
 - High-frequency decoupled physics sub-stepping (240–480 Hz deterministic simulation ticks decoupled from render frame rate for vehicle suspension and stiff contacts)
+
+## Kinematic Controllers
+
 - Static vs. kinematic vs. dynamic rigid bodies
 - Trigger volumes (notice what enters or leaves them but stop nothing)
 - Character controller capsule sweep

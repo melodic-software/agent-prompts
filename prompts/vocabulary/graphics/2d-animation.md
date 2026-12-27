@@ -1,12 +1,12 @@
 # 2D Animation
 
-## Frame-by-Frame Cel and Hand-Drawn Craft
+## Frame-by-Frame Cel Craft
 
 - Key drawings (storytelling extremes)
 - Line of action (primary gesture curve driving pose clarity)
 - Breakdown drawings (passing poses and arc inflection)
 - In-between drawings and spacing charts (visual ease-in / ease-out tick marks)
-- Exposure sheets (X-sheets) and frame dopesheets
+- Exposure sheets / X-sheets and frame dopesheets
 - Onion skinning (ghosted previous and next frame references)
 - Animating on ones, twos, and threes (stepped exposure cadence)
 - Moving holds (micro-drift preventing dead freezes)
@@ -24,12 +24,12 @@
 - Line test / pencil test (plain drawings played at speed to judge movement before color)
 - Full animation (whole figures redrawn often, with little reuse; the name states an amount, not a quality)
 
-## 2D Puppet, Cutout, and Mesh Rigging
+## 2D Puppet Rigging
 
 - 2D skeletal cutout puppet hierarchies (layered limb parts)
 - Slot-attachment swapping (weapons, hands, facial expressions)
 - Cosmetic skin packs sharing one canonical 2D rig topology
-- 2D free-form deformation (FFD) mesh cages
+- 2D free-form deformation / FFD mesh cages
 - Weighted 2D bone-to-mesh skinning for organic limb bends
 - Keyed draw-order swaps (limbs crossing front-to-back dynamically)
 - 2.5D layered head-turn and body-turn parallax rigging
@@ -39,7 +39,7 @@
 - Path-constrained 2D chain ribbons (tails, serpents, whips)
 - Stepped vs. Bezier bone-curve interpolation for cutout rigs
 
-## Directional Sheets, Baking, and Metadata
+## Sprite Sheet Production
 
 - 2-way, 4-way, and 8-way directional locomotion cycles
 - Asymmetric directional redraw vs. horizontal sprite mirroring
@@ -56,7 +56,7 @@
 - Frame-event triggers (footstep dust, audio cues, projectile spawns)
 - Deterministic frame-step quantization for fixed-tick gameplay sync
 
-## Playback, Transitions, and Dynamic 2D Motion
+## Dynamic 2D Playback
 
 - Flipbook frame accumulators and sub-frame remainder carryover
 - Transition bridge frames (turn-around, landing, and crouch entries)

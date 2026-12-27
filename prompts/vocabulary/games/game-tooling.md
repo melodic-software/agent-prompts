@@ -5,7 +5,7 @@
 - Immediate-mode developer overlay panels (zero-overhead when closed, stripped in shipping builds)
 - Schema- and reflection-driven parameter inspectors
 - Live-tweak parameter scrubbers, sliders, and response-curve editors
-- Typed runtime console variables (CVars) with bounds clamping and change hooks
+- Typed runtime console variables / CVars with bounds clamping and change hooks
 - In-world and HUD click-to-annotate feedback pins (entity/widget identity, directional markup arrows, camera pose, rationale)
 - Capture context and observation provenance (recording build or commit ID, scene, view or camera pose, entity or region, active preset or config, time base, and nearby inputs when available; mark unavailable fields unknown and separate observation, expectation, and proposed remedy from committed config exports)
 - Bidirectional live-tweak export to diffable VCS config and preset files (keeping committed tuning parameters separate from build-bound observation annotations)

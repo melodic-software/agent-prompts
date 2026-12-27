@@ -15,7 +15,7 @@
 - Effort action (one of eight mixes of weight, time, and space, such as press, flick, or glide)
 - Passive weight (giving in to gravity: limp, heavy, or collapsing)
 
-## Shape in Space and Time
+## Choreographic Form
 
 - Kinesphere (the space around a body that its limbs reach while it stays in one place)
 - Topography / floor pattern (the pattern a movement draws on the floor)

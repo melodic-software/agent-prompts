@@ -1,8 +1,8 @@
 # Horror Mechanics
 
-## Dread, Pacing, and Psychological Framing
+## Psychological Dread
 
-- Dread (anticipation) vs. terror (confrontation) vs. shock (startle)
+- Dread vs. terror vs. shock (anticipation vs. confrontation vs. startle)
 - Tension-release scare cadence and fatigue prevention
 - Safe-room sanctuary contrast and relief rituals
 - Anticipation silence and sudden sonic-drop vacuums
@@ -20,7 +20,7 @@
 - Isolation framing and broken-communication dread
 - Architectural impossibility and subtly looping hallways
 
-## Disempowerment, Scarcity, and Friction
+## Survival Friction
 
 - Deliberate resource scarcity (ammunition, medicine, batteries)
 - Manual save-anchor friction (limited save tokens, save rooms)
@@ -39,7 +39,7 @@
 - Fragile melee durability forcing strategic retreat
 - Asymmetric ammo-to-enemy ratios discouraging full room-clearing
 
-## Stalkers, Sanity, and Co-op Fear Loops
+## Threat Loops
 
 - Persistent unkillable stalker patrol and pursuit loops
 - Dynamic threat pressure and room-search AI tension
@@ -50,6 +50,9 @@
 - Phantom footsteps, fake UI glitches, and mirage threats
 - Darkness sanity drain vs. light-attracted predator tradeoffs
 - Diegetic vulnerability cues replacing numeric HUD bars
+
+## Co-op Fear
+
 - Proximity-voice chat separation and spatial-cutoff terror
 - Monster voice-mimicry and impersonator paranoia in co-op
 - Flashlight-cone signaling and split-party vulnerability

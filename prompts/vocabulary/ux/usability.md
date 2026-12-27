@@ -44,7 +44,7 @@
 - Guerrilla testing
 - First-click testing
 - Five-second test (first-impression clarity and visual recall)
-- Keystroke-Level Model / KLM / GOMS efficiency modeling (analytical execution-time prediction for frequent workflows)
+- Keystroke-Level Model / KLM and GOMS modeling (analytical execution-time prediction for frequent workflows)
 - Dogfooding and friction logging
 - Paper-cut usability audits
 

@@ -32,7 +32,7 @@
 - Snap zoom / crash zoom (a very fast zoom that adds energy)
 - Dolly zoom / contra-zoom (counter-moving camera distance and focal length to hold subject size while perspective warps)
 
-## Steadiness and Machine Moves
+## Motion Execution
 
 - Motion control (a computer-driven camera repeats one move exactly, so that the layers of a shot can be filmed one at a time)
 - Judder / strobing in a pan (the background jumps from frame to frame because the camera turns too fast for the frame rate)

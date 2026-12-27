@@ -8,7 +8,7 @@
 - Portrait distance distortion (a close camera enlarges the nose and shrinks the ears; look at a face and its reference from the same distance)
 - Skin tone test set (the same light and camera tried on light, medium, and dark skin, because a method tuned on one tone can fail on the others)
 
-## Realism and Likeness
+## Likeness Fidelity
 
 - Uncanny valley (a figure that is almost human but not quite makes people uneasy; the effect appears only under some conditions)
 - Perceptual mismatch (parts of one figure look real to different degrees, such as artificial eyes in a lifelike face; a well-supported cause of the uncanny valley)
@@ -37,7 +37,7 @@
 - Skin layers (a thin oily film gives part of the shine; the epidermis below it holds most of the brown pigment, and the dermis under that holds the blood)
 - Diffusion profile (a curve that says how far each color of light spreads under a surface before it comes out; in skin, red spreads farthest)
 - Scattering distance / mean free path (the setting, one value per color, for how far light travels under the surface)
-- Normalized (Burley) diffusion (a short formula for the diffusion profile that keeps the total light the same)
+- Normalized Burley diffusion (a short formula for the diffusion profile that keeps the total light the same)
 - Separable subsurface scattering (the skin blur is done in two quick passes, one along each direction, instead of over a whole area)
 - Pre-integrated skin shading (skin softness is looked up in a prepared table by lamp angle and surface curvature, so no blur is needed)
 - Dual specular lobes (a broad and a tight highlight added together, because one alone does not match the shine of skin)
@@ -51,7 +51,7 @@
 - Individual typology angle / ITA (a number for skin tone, computed from measured lightness and yellowness; it leaves out redness)
 - Translucency bias (treating a soft glow as the mark of all human skin, although it stands out mainly in young, fair skin)
 
-## Eyes and Teeth
+## Eyes
 
 - Sclera, iris, and cornea (the off-white, finely veined part of the eye, its colored part, and the clear front that bends light and mirrors lamps sharply)
 - Limbus vs. limbal ring (the soft border between cornea and sclera vs. the dark ring seen there around the iris, which changes with the lamp because the cornea bends light; some manuals use both names for the ring)
@@ -59,6 +59,9 @@
 - Tear line / tear meniscus (the thin wet edge between eyeball and lid; it catches highlights and softens the border)
 - Lacrimal caruncle (the small pink bump in the inner corner of the eye; tears gather there, so it is one of the shiniest spots of a face)
 - Eye reflection occlusion (lids and lashes block part of what the eye would mirror; without it the eye does not seem to belong to the face)
+
+## Teeth
+
 - Enamel and dentin (a see-through, shiny outer layer over a core that gives a tooth most of its color; light spreads inside both)
 
 ## Hair

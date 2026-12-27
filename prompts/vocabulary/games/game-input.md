@@ -1,9 +1,9 @@
 # Game Input
 
-## Action Abstraction and Context Routing
+## Action Mapping
 
 - Logical action abstraction (inputs mapped to semantic actions)
-- Physical key-location (scancode) vs. locale character-symbol binding
+- Physical scancode vs. locale character-symbol key binding
 - Action-set hot-switching across gameplay modes
 - Rebind conflict resolution policies (swap, unbind, or contextual sharing)
 - Digital, 1D-axis, and 2D-vector action value types
@@ -12,13 +12,13 @@
 - Trigger states (pressed, held, released, tap, double-tap)
 - Chorded inputs and modifier-key combinations
 - Hold-duration thresholds and charge-release disambiguation
-- Simultaneous opposite cardinal direction (SOCD) resolution
+- Simultaneous opposite cardinal direction / SOCD resolution
 - Multi-device hot-swap stability and active-glyph switching
 - Mixed-input parity (simultaneous pointer and analog stick)
 - Per-profile and per-character control binding layers
 - Input-focus handoff on window blur, overlay, and disconnect
 
-## Analog Sticks, Pointer, Gyro, and Touch
+## Input Devices
 
 - Raw pointer delta sampling (bypassing host pointer acceleration)
 - Physical sensitivity calibration (cm-per-360 turn distance)
@@ -35,7 +35,7 @@
 - Touch aim-zone gestures, claw-grip layouts, and edge-rejection guards
 - Pinch, swipe, and multi-touch gesture disambiguation
 
-## Timing, Polling, and Determinism
+## Input Timing
 
 - High-frequency device polling and input-queue draining
 - Sub-frame input timestamps and intra-tick event ordering
@@ -48,10 +48,10 @@
 - Input sanitization and out-of-range axis clamping
 - Automated scripted input playback and soak-test injection
 
-## Tactile Output and Haptic Feedback
+## Haptic Feedback
 
 - Asymmetric dual-motor rumble (low-frequency heavy vs. high-frequency crisp)
-- Linear resonant actuator (LRA) wideband haptic waveforms
+- Linear resonant actuator / LRA wideband haptic waveforms
 - Audio-to-haptic waveform synthesis and transient filtering
 - Adaptive trigger resistance curves (wall, click, vibration, slope)
 - Spatialized left-right haptic panning for directional impacts

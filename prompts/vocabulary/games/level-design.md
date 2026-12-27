@@ -1,6 +1,6 @@
 # Level Design
 
-## Spatial Metrics and Blockout
+## Spatial Architecture
 
 - Player-scale metrics (reach, jump arc, crouch, step-up)
 - Metrics bible (canonical traversal, cover, and clearance dimensions)
@@ -20,12 +20,13 @@
 - Kitbashing and modular kit assembly
 - Set dressing and prop readability pass
 
-## Topology, Flow, and Progression Gating
+## Progression Topology
 
 - Golden path / level critical path (intended main progression through a level, distinct from observed player traversal traces and from the schedule critical path in project planning)
 - Side loops and optional risk-reward spurs
 - Hub-and-spoke spatial layout
 - Interconnected shortcut loops
+- Fast travel vs. diegetic transit networks (instant waypoint teleportation vs. in-world traversal shortcuts preserving spatial memory and pacing)
 - Spatial permeability (multi-route traversal connectivity and openness between adjacent spaces)
 - Threshold transitions and liminal vestibules (architectural transition zones signaling state, tone, or rule shifts)
 - Lock-and-key topology (physical, ability, knowledge locks)
@@ -34,13 +35,13 @@
 - Point-of-no-return boundaries
 - Seam hiding and airlock loading corridors
 - Open-zone triangle-rule sightline composition
-- Points-of-interest (POI) density and pacing
+- Points-of-interest / POI density and pacing
 - The 40-second rule (horizon cadence)
 - Invisible-wall avoidance / diegetic boundaries
 - Spawn-point safety and sightline shielding
 - Stage hazard (a part of the place that can hurt or hinder players, whoever is ahead; often with a switch to turn it off)
 
-## Wayfinding, Composition, and Affordances
+## Spatial Wayfinding
 
 - Sightlines and compositional framing
 - Visual landmarks and architectural beacons
@@ -62,7 +63,7 @@
 - Denial and reward (a goal is shown, hidden on the way, then shown closer)
 - Pinching / funneling (angled shapes lead players toward one spot)
 
-## Encounter Pacing and Environmental Storytelling
+## Level Pacing
 
 - Kishōtenketsu four-beat progression (introduce, develop, twist, conclude)
 - Safe introduction room (zero-stakes mechanic sandbox)
@@ -71,6 +72,9 @@
 - Environmental pacing rests / spatial breathing room (low-pressure vistas and calm intervals absorbing encounter peaks)
 - Pacing beat charts (intensity plotted across beats, traversal distance, or elapsed time; label planned pacing separately from observed playtest sessions)
 - Patrol-route and stealth-pocket geometry
+
+## Environmental Storytelling
+
 - Environmental storytelling vignettes
 - Spatial narrative archaeology (lived-in world traces)
 - Ambient life and background ecosystems

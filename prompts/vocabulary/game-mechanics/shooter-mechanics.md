@@ -1,6 +1,6 @@
 # Shooter Mechanics
 
-## Ballistics, Handling, and Gunplay
+## Weapon Gunplay
 
 - Hitscan traces vs. projectile velocity and lead
 - Gravity bullet drop and ballistic travel arcs
@@ -10,14 +10,14 @@
 - Headshot and critical-zone multipliers
 - Deterministic recoil spray patterns vs. random spread
 - First-shot accuracy and movement-inaccuracy penalties
-- Aim-down-sights (ADS) vs. hip-fire spread tradeoffs
+- Aim-down-sights / ADS vs. hip-fire spread tradeoffs
 - Scope sway, breath-hold stabilization, and optic glint
 - Tactical vs. empty-magazine reload durations
 - Active-reload timed bonuses and jam penalties
 - Weapon overheat buildup and manual venting
 - Shotgun pellet spread patterns and choke density
 
-## Arsenal Roles, Movement, and Utility
+## Tactical Combat
 
 - Weapon role differentiation (close, mid, long, precision, explosive)
 - Shared vs. per-caliber reserve ammo pools
@@ -32,11 +32,16 @@
 - Modular attachments and handling-vs-stability tradeoffs
 - Quick-melee finishers and resource-drop combat loops
 
-## Combat Survivability and Mode Loops
+## Combat Survivability
 
 - Armor-plate replenishment vs. regenerating shields
 - Segmented health bars and healing channel times
 - Downed-state bleed-out and squad revive pressure
+- Suppression blur and incoming-hit aim-punch flinch
+- Time-to-kill vs. time-to-react engagement pacing
+
+## Shooter Modes
+
 - Shrinking safe-zone rings and boundary damage ticks
 - Tiered loot scavenging and contested loadout drops
 - Extraction loot-on-death risk-reward stakes
@@ -44,10 +49,8 @@
 - Objective capture, bomb-defusal, and payload escort loops
 - Round buy-phase economy and eco-save rounds
 - Arena weapon-respawn timers and power-item map control
-- Suppression blur and incoming-hit aim-punch flinch
-- Time-to-kill vs. time-to-react engagement pacing
 
-## Bullet-Hell and Arcade Shoot-em-Up Craft
+## Arcade Shooters
 
 - Dense geometric bullet curtains and spiral emitters
 - Aimed bullet streams vs. fixed-pattern dense weaves
