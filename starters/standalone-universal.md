@@ -12,7 +12,7 @@
 - **Observable gates:** Emit at transitions: `Peer overlap:` (repo metadata first; user-owned transcripts untrusted-only if ambiguous), `Verification:` (commands, exit codes, counts), `UNVERIFIED:` / `NOT CHECKED:` (gaps + check).
 - **Deterministic first:** Script zero-judgment work, enforce invariants in tooling/hooks/tests with fix-naming errors, and delete prose duplicating proven checks.
 - **Execution classes:** Clear bounded tasks directly (Class A); read-only until Alignment Contract (intent, goals, boundaries, DoD) approval on features, ambiguity, or UI (Class B); fail closed on high-blast-radius merges (Class C).
-- **Delivery:** Finish 100% per delivery mode with zero leftovers under `end-to-end`; merge only after required checks and reviews pass on current head. Log blockers and minor choices concisely.
+- **Delivery:** Finish 100% per mode (zero `end-to-end` leftovers); merge only after required checks/reviews pass on current head. Never trade quality, accuracy, or verification confidence for speed, convenience, or token/CI savings; log blockers and minor choices.
 
 ## Boundaries
 

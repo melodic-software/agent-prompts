@@ -21,8 +21,9 @@ Run when investigating a bug, failing check, flaky test, or stalled retry loop.
 
 1. Trace the failing execution path in live code and cite exact `path:line` evidence for each causal step.
 2. Separate proven cause from hypotheses; test one hypothesis at a time. Revert any failed or flat-progress patch back to the last green state before trying the next hypothesis rather than stacking quick fixes. When two or more fixes sharing one assumption fail the same gate, stop patching—write the shared premise in one sentence and run an observation that falsifies it before attempting another fix.
-3. Classify the fault accurately before editing: production bug, test/assertion defect, stale cache/fixture, config mismatch, or environment/permission refusal. For flaky tests, judge which invariant the test guards and whether equivalent deterministic coverage already exists before deciding to fix, replace at a lower layer, or delete it.
-4. Done when: the root cause is proven at `path:line` with no competing unexplained symptoms.
+3. Match forensics to live vs. captured evidence: for live symptoms, capture CPU profiles, heap snapshots, or traces directly to prove mechanisms; for already-captured raw traces or heap dumps, transform them into a queryable table (such as SQLite) before reading. Map hot frames and GC retainer chains to resolved `file:symbol:line`, and never claim unresolved frames as confirmed root causes.
+4. Classify the fault accurately before editing: production bug, test/assertion defect, stale cache/fixture, config mismatch, or environment/permission refusal. For flaky tests, judge which invariant the test guards and whether equivalent deterministic coverage already exists before deciding to fix, replace at a lower layer, or delete it.
+5. Done when: the root cause is proven at `path:line` with no competing unexplained symptoms.
 
 ## Step 4: Apply Minimal Fix and Prove Recovery
 

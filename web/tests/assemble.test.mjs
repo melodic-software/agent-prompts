@@ -462,6 +462,16 @@ describe("prompt assembly", () => {
       overrides: { contextLoading: "exhaustive" },
     });
     assert.match(exhaustive.text, /- `CONTEXT_LOADING`: `exhaustive`/);
+
+    const planOnly = assemble(findPrompt("run-auditable-program"), {
+      paramValues: { "run-auditable-program": { OUTPUT_MODE: "plan-only" } },
+    });
+    assert.equal(planOnly.effective.deliveryMode, "read-only");
+    assert.equal(planOnly.effective.deliverySource, "task output mode");
+    assert.match(planOnly.text, /- `DELIVERY_MODE`: `read-only`/);
+
+    const planThenExecute = assemble(findPrompt("run-auditable-program"));
+    assert.equal(planThenExecute.effective.deliveryMode, "ask-before-merge");
   });
 
   test("defaults universal profile to Compact URLs with Auto router", () => {
