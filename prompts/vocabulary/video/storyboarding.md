@@ -1,6 +1,6 @@
 # Storyboarding
 
-## Sequential Visual Narrative and Boards
+## Storyboard Craft
 
 - Beat boards (key emotional turns, tonal beats, and story-arc milestones)
 - Interactive beat boards (branching player-agency decision nodes, fail-state forks, and dynamic camera-control handoffs)
@@ -17,7 +17,7 @@
 - Camera-framing notes (focal-length callouts and movement start/end frames)
 - Sequence continuity checks across multi-artist storyboard handoffs
 
-## Spatial Geography and Continuity Grammar
+## Spatial Continuity
 
 - 180-degree axis of action preserving left-right spatial geography
 - Neutral-axis bridge shots and motivated camera-cross axis resets
@@ -30,13 +30,13 @@
 - Temporal ellipsis and visual transition bridges between beats
 - Spatial cheat adjustments preserving perceived screen balance
 
-## Animatics, Timing, and Editorial Reels
+## Animatic Timing
 
 - Panel vs. storyboard vs. animatic (one pictured moment vs. ordered panels planning action and framing vs. rough images played to time—also called a story reel, Leica reel, or boardomatic—optionally with temporary scratch audio)
 - Camera-rostrum story reels (timed pan, scan, and zoom passes over panels)
 - Layered 2D animatics (multi-plane parallax layers, breakdown poses, and rough FX extending a basic timed board)
 - Real-time in-engine animatic blocking (playable timing passes combining greybox cameras, rough animation holds, and gameplay handoff triggers)
-- Timing charts and storyboard-to-exposure-sheet (X-sheet) frame counts
+- Timing charts and storyboard-to-exposure-sheet / X-sheet frame counts
 - Scratch dialogue, temp score, and rough SFX spotting for pacing tests
 - Slug-frame duration budgeting (holding beats for visual comprehension)
 - Cut-rate rhythm prototyping and visual-beat timing calibration

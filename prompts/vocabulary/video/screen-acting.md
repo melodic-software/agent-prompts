@@ -25,7 +25,7 @@
 - Pre-read vs. callback (first audition for the casting director alone vs. a later one for the director and others who decide)
 - Business (small physical activity given to a character during a scene; blocking is where people stand and move)
 
-## Performed and Animated Characters
+## Digital Performance
 
 - Performance capture vs. motion capture (face, fingers, and fine expression are recorded too vs. often the movement of the body alone; many use both names for the same thing)
 - Eyes lead the head (the look moves first and the head follows, as in most living movement)

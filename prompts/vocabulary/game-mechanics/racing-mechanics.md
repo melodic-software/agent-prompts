@@ -1,9 +1,9 @@
 # Racing Mechanics
 
-## Tire Physics and Vehicle Handling
+## Vehicle Dynamics
 
 - Tire slip angle, slip ratio, and grip-curve falloff
-- Pacejka ("Magic Formula") and brush tire models
+- Pacejka Magic Formula and brush tire models
 - Ackermann steering geometry and toe-angle alignment
 - Traction circle budgeting (braking, cornering, acceleration)
 - Understeer push vs. oversteer tail-slide balance
@@ -19,7 +19,7 @@
 - Brake-bias tuning and handbrake lockup initiation
 - Tire temperature windows and cold-tire grip buildup
 
-## Arcade Drift, Boost, and Speed Sensation
+## Arcade Driving
 
 - Drift initiation triggers (brake-tap, hop, throttle-lift)
 - Counter-steering stability and drift-angle modulation
@@ -34,7 +34,7 @@
 - Stunt-combo multiplier chaining and risky-line payoffs
 - Solo-practice flashback rewind recovery
 
-## Track Craft, Racecraft, and Strategy
+## Track Racecraft
 
 - Racing line geometry (turn-in, apex clip, track-out exit)
 - Trail braking into corners and late-apex overtakes
@@ -52,13 +52,13 @@
 - Mechanical damage modeling (aero loss, steering pull, punctures)
 - Multi-lap track-evolution hazards and shifting route barriers
 
-## Combat Karting and Pack Dynamics
+## Pack Racing
 
 - Position-weighted item-box probability tables
 - Lead-punishing pursuit items vs. defensive rear-shield drops
 - Front-runner item hoarding and chokepoint trap placement
 - Pack-drafting slingshots and bump-drafting teamwork
-- Rubber-banding (computer opponents ahead slow down and those behind speed up, to keep the race close) and pack-density tuning
+- Pack-density tuning and rubber-banding (computer opponents ahead slow down and those behind speed up to keep the race close)
 - Trackside speed-cap currency pickups
 - Boost-gated split-path risk-reward shortcuts
 - Elimination, knockout-lap, and checkpoint-countdown modes

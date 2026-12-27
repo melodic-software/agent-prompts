@@ -55,7 +55,7 @@
 - Gateway
 - Lazy load vs. eager load
 
-## Event-Sourced Read-Write Models
+## Read-Write Separation
 
 - Command Query Responsibility Segregation (CQRS)
 - Event sourcing

@@ -4,10 +4,10 @@
 
 - Linear narrative spine
 - Branching narrative trees
-- Foldback / bottleneck (string-of-pearls) structure
+- Foldback / bottleneck structure (string-of-pearls)
 - Hub-and-spoke narrative progression
 - Parallel-tracks / faction-path narratives
-- Quality-based narrative (QBN) and storylets
+- Quality-based narrative / QBN and storylets
 - World-state blackboard / narrative flags
 - Reactive consequences and delayed callbacks
 - Illusion of choice vs. systemic consequence
@@ -21,7 +21,7 @@
 - Hamartia (character or systemic flaw driving tragic error without arbitrary contrivance)
 - Catharsis (earned emotional release resolving accumulated dramatic tension)
 
-## Ludonarrative Craft and Worldbuilding
+## Ludonarrative Craft
 
 - Ludonarrative harmony / resonance
 - Ludonarrative dissonance mitigation
@@ -42,7 +42,7 @@
 - Narrative cadence across gameplay loops
 - Macro narrative prosody (alternating staccato dramatic intensity with legato reflective breathing room)
 
-## Dialogue Systems and Quest Architecture
+## Dialogue Systems
 
 - Dialogue trees and hub-and-spoke conversations
 - Tone-paraphrase vs. verbatim dialogue choices
@@ -51,6 +51,9 @@
 - Context-sensitive barks and combat callouts (bark: a short spoken line that shows what a character has noticed or is about to do)
 - Bark cooldowns, priority, and interruption rules
 - Systemic ambient banter and crowd chatter
+
+## Quest Architecture
+
 - Quest state machines (undiscovered, active, failed, complete)
 - Branching quest objectives and alternate resolutions
 - Sequence-breaking resilience and state recovery
@@ -58,19 +61,19 @@
 - Companion approval and relationship state graphs
 - Narrative event triggers and zone-entry hooks
 
-## Production, Localization, and Voice Pipeline
+## Narrative Production
 
 - String-table IDs and externalized script databases
 - Narrative context metadata (speaker, emotion, listener, scene)
 - Variable interpolation and grammatical gender agreement
 - Text-expansion budgets for dialogue boxes and UI lines
 - Script lock and localization string-freeze milestones
-- Voice-over (VO) casting sheets and pronunciation guides
+- Voice-over / VO casting sheets and pronunciation guides
 - Vocal and dialogue prosody (intonation, stress, tempo, subtext, and state-reactive delivery across branching VO)
 - Scratch VO / placeholder voice passes
 - Automated lip-sync phoneme and viseme alignment
 - Effort sounds, combat exertions, and breathing sets
 - Subtitle timing, line-length caps, and reading-speed WPM limits
 - Speaker-name prefixes and off-screen indicators
-- Localization QA (LQA) for truncation, tone, and cultural fit
+- Localization QA / LQA for truncation, tone, and cultural fit
 - Dialogue-graph automated dead-end and orphan validation

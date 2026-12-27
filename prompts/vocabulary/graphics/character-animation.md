@@ -1,6 +1,6 @@
 # Character Animation
 
-## Animation Principles and Timing
+## Animation Principles
 
 - Anticipation
 - Follow-through / overshoot
@@ -19,7 +19,7 @@
 - Tame and tsume (slow gathering of force, then quick release; a common pattern in Japanese animation)
 - Curve overshoot (the computed line between two keys swings past them, so a foot sinks into the floor; an error, not a chosen overshoot)
 
-## Skeletal Rigging and Deformation
+## Skeletal Rigging
 
 - Skeleton hierarchy / bind pose
 - Control-rig vs. deform-skeleton separation
@@ -39,7 +39,7 @@
 - Animation compression
 - Pose mirroring
 
-## Motion Graphs and Blending
+## Motion Blending
 
 - State-machine blend trees
 - 1D / 2D blend spaces
@@ -55,7 +55,7 @@
 - Animation events / notifies
 - Motion warping (a recorded movement is bent so that it ends at a chosen place)
 
-## Kinematics and Physics-Driven Motion
+## Procedural Kinematics
 
 - Forward kinematics (FK)
 - Inverse kinematics (IK)
@@ -68,10 +68,13 @@
 - Empirical kinematic reconstruction (fitting motion from measured tracking data)
 - Phase-integrated cyclic animation (order-independent frequency integration)
 - Gait duty factor and alternating tripod gait (stance-cycle fraction and multi-legged stability)
+
+## Physics-Driven Motion
+
 - Spring-damper secondary motion
 - Ragdoll
 - Active / powered ragdoll
-- Stable-PD (SPD) joint-torque pose-tracking controllers
+- Stable-PD / SPD joint-torque pose-tracking controllers
 - Ragdoll-to-animation get-up pose matching and state blending
 - Physical hit reactions
 - Directional additive hit-reactions

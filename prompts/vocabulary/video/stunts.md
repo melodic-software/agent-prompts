@@ -8,7 +8,7 @@
 - Fight director vs. fight captain (creates a staged fight and answers for its safety vs. runs daily practice and may not change the moves)
 - Armorer (looks after the firearms on set, with a license where the law asks for one)
 
-## Planning and Permission
+## Safety Protocols
 
 - Risk assessment (a written list of what could hurt people and what is done about it)
 - Hierarchy of controls (remove the danger first, then choose something milder, shield, organize, and only last rely on protective gear)
@@ -16,7 +16,7 @@
 - Exclusion zone (nobody without a task may enter during a stunt or explosion)
 - Authority to abort (the agreed right, and the agreed signal, to stop a stunt at once)
 
-## Falls and Lines
+## Stunt Techniques
 
 - High fall vs. pratfall (from above standing height, with equipment that brings the performer to a safe stop, vs. from about ground level without a device)
 - Break fall (a way to fall that spreads the force and still looks hard)
@@ -33,7 +33,7 @@
 - Performance speed (one of the set speeds of a fight, from slow motion up to full speed)
 - Fight call (a walk-through of every fight before the audience enters)
 
-## Weapons and Charges
+## Ballistic Effects
 
 - Blank vs. dummy round (powder and no bullet, still dangerous, vs. no powder, to show a weapon being loaded; it should rattle when shaken)
 - Squib (a small explosive charge that imitates a bullet hit)

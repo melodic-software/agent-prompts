@@ -10,7 +10,7 @@
 - Immersive theater vs. promenade theater (a transformed place, often roamed freely, vs. the audience moves from place to place with the play)
 - Scenography (the design of the whole stage world together: space, light, sound, and costume)
 
-## Places and Directions
+## Stage Geography
 
 - Upstage vs. downstage (farthest from the audience vs. nearest)
 - Stage left and stage right vs. house left and house right (seen by a performer facing the audience vs. seen by the audience)
@@ -28,7 +28,7 @@
 - Cheat out vs. upstaging (turning partly toward the watcher while seeming to face a partner vs. taking attention, or making a partner turn away)
 - Tableau on stage (a still picture made by the whole group)
 
-## Rehearsal and Calling the Show
+## Stage Management
 
 - Spacing rehearsal vs. stumble-through (fits planned movement to the real set vs. the first rough run of the whole show)
 - Paper tech vs. dry tech (all cues are put in order in a meeting vs. light, sound, and scene changes are run without performers)
@@ -48,7 +48,7 @@
 - Tracking vs. cue only in light cues (each cue stores only what changes, so an edit carries on, vs. an edit that leaves later cues as they were)
 - Block in light cues (a mark that stops earlier edits from changing this cue and those after it)
 
-## Puppets, Clowns, and Kabuki
+## Performance Traditions
 
 - Manipulation in puppetry / puppeteering (moving a puppet so that it seems alive; some puppeteers reject the word)
 - Visible puppeteer and shared breath (in plain sight, but the audience agrees to overlook the person; several puppeteers move on one breath, that of the puppet)

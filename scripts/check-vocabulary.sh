@@ -3,8 +3,10 @@ set -euo pipefail
 shopt -s inherit_errexit
 
 readonly EXIT_OK=0 EXIT_FAIL=1 EXIT_USAGE=2
+SCRIPT_DIR="$(dirname -- "$(readlink -f -- "${BASH_SOURCE[0]}")")"
+readonly SCRIPT_DIR
 # shellcheck source=lib/check-common.sh
-source "$(dirname -- "$(readlink -f -- "${BASH_SOURCE[0]}")")/lib/check-common.sh"
+source "$SCRIPT_DIR/lib/check-common.sh"
 
 readonly DEFAULT_PROMPTS_DIR="prompts" VOCAB_DIRNAME="vocabulary" CATALOG_FILENAME="README.md" FLOWS_FILENAME="flows.md"
 readonly SLUG_RE='^[a-z0-9]+(-[a-z0-9]+)*$' SLUG_MD_RE='^[a-z0-9]+(-[a-z0-9]+)*\.md$'
@@ -46,7 +48,7 @@ Validates the 3-hop vocabulary hierarchy under <prompts-dir>/${VOCAB_DIRNAME}/:
   1. Root index (${VOCAB_DIRNAME}/${CATALOG_FILENAME}): 5-col ## Domains (4 Macro Families, title parity), ## Guided Flows (1:1 parity with ${FLOWS_FILENAME}), ## Presets, links only <domain>/${CATALOG_FILENAME} or ${FLOWS_FILENAME}, slice count parity, max depth 1.
   2. Guided flows (${VOCAB_DIRNAME}/${FLOWS_FILENAME}): zero and/or archetypes, valid modifier syntax/stages (0-5), 5-col stage tables (0.-5., <=${MAX_FLOW_STAGE_LINKS} base links, valid owner folder paths).
   3. Domain sub-indexes (<domain>/${CATALOG_FILENAME}): sibling-only links, MD001 heading progression, 5-col tables, closed 10-tag Scope enum, SSOT Related slugs (no broken/self links), zero orphans.
-  4. Atomic slices (<domain>/<slug>.md): valid non-compound slugs, global uniqueness, <95 lines, MD001, zero and/or titles, zero cross-file links or duplicate bullets.
+  4. Atomic slices (<domain>/<slug>.md): valid non-compound slugs, global uniqueness, <95 lines, MD001, zero and/or H1 titles and H2 headings, H3+ ban, single-trailing-gloss bullet paren hygiene, zero cross-file links or duplicate bullets.
   5. Graph hygiene: every slice has in_deg >= 1 and 100% reachability across ${FLOWS_FILENAME} union Presets.
 
 Exit: ${EXIT_OK} on pass, ${EXIT_FAIL} on validation failure, ${EXIT_USAGE} on usage error.
@@ -741,37 +743,18 @@ validate_slice_links_and_content() {
       LINES) fail "vocabulary slice exceeds < 95-line cap ($a1 lines): $f" ;;
       NO_H1) fail "missing # H1 title in vocabulary slice: $f" ;;
       SLICE_H1) check_no_and_or "slice H1 title" "$a2" "$f:$a1" ;;
+      SLICE_H2) check_no_and_or "slice H2 heading" "$a2" "$f:$a1" ;;
+      SLICE_H3) fail "subheading level H3+ not permitted inside vocabulary slice (H${a2} '${a3}'): $f:$a1" ;;
       SLICE_MD001) fail "heading level skip (MD001: H${a2} to H${a3}, H2 required before H3) in $f:$a1" ;;
       DUP_BULLET) fail "duplicate vocabulary bullet in $f:$a1 (also in $a2:$a3): $a4" ;;
+      BULLET_BACKTICK) fail "unclosed backtick in vocabulary bullet at $f:$a1: $a2" ;;
+      BULLET_PAREN_NESTED) fail "nested or unbalanced parentheses in vocabulary bullet at $f:$a1: $a2" ;;
+      BULLET_PAREN_MULTI) fail "multiple parenthetical groups ($a2) in vocabulary bullet (at most 1 trailing gloss allowed) at $f:$a1: $a3" ;;
+      BULLET_PAREN_MID) fail "parenthetical group must be a single non-empty trailing gloss preceded by whitespace at $f:$a1: $a2" ;;
       *) ;;
     esac
   done < <(
-    LC_ALL=C awk -v max_lines="$SLICE_MAX_LINES" '
-      function flush_slice() {
-        if (prev_file == "") return
-        if (prev_lines > max_lines) printf "LINES\034%s\034%d\034\034\034\n", prev_file, prev_lines
-        if (!has_h1) printf "NO_H1\034%s\0341\034\034\034\n", prev_file
-      }
-      FNR == 1 { flush_slice(); prev_file = FILENAME; prev_lines = 0; has_h1 = 0; prev_h = 0; in_fence = 0 }
-      { prev_lines = FNR }
-      /^```/ { in_fence = !in_fence; next }
-      in_fence { next }
-      /^#{1,6} / {
-        match($0, /^#+/); lvl = RLENGTH; ht = substr($0, lvl + 1); gsub(/^[[:space:]]+|[[:space:]]+$/, "", ht)
-        if (lvl == 1 && !has_h1) { has_h1 = 1; printf "SLICE_H1\034%s\034%d\034%s\034\034\n", FILENAME, FNR, ht }
-        if (prev_h > 0 && lvl > prev_h + 1) printf "SLICE_MD001\034%s\034%d\034%d\034%d\034\n", FILENAME, FNR, prev_h, lvl
-        prev_h = lvl; next
-      }
-      /^- / {
-        norm = $0; sub(/^- +/, "", norm); gsub(/[[:space:]]+/, " ", norm); sub(/[[:space:]]+$/, "", norm)
-        key = tolower(norm)
-        if (key == "") next
-        if (key in first_file) {
-          if (first_file[key] != FILENAME) printf "DUP_BULLET\034%s\034%d\034%s\034%d\034%s\n", FILENAME, FNR, first_file[key], first_ln[key], norm
-        } else { first_file[key] = FILENAME; first_ln[key] = FNR }
-      }
-      END { flush_slice() }
-    ' "${ALL_SLICE_FILES[@]}"
+    LC_ALL=C awk -v max_lines="$SLICE_MAX_LINES" -f "$SCRIPT_DIR/lib/scan-vocab-slice.awk" "${ALL_SLICE_FILES[@]}"
   )
 }
 

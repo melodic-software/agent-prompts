@@ -38,7 +38,7 @@
 - Multi-camera comedy / sitcom (filmed with several cameras at once, often before an audience)
 - Repeated framing (the same view comes back, so viewers feel what has changed)
 
-## Time and Authorship
+## Directorial Concepts
 
 - Real time (story time and viewing time are equal; one long take is not required, and it can be faked)
 - Auteur (a director seen as the true author of a film; an idea of critics, and disputed)

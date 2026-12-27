@@ -9,7 +9,7 @@
 - Cutscene as a change of pace (a scene slows the game down after a fight, or speeds it up after a quiet part)
 - Pre-rendered FMV video vs. real-time in-engine cutscene trade-offs
 
-## Taking and Returning Control
+## Control Handoff
 
 - Cutscene-to-gameplay seamless camera handoff
 - Pose and place mismatch (the player may stand anywhere when the scene begins, so the first cut can show a jump)

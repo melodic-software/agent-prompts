@@ -1,11 +1,11 @@
 # Cinematography
 
-## Shot Grammar, Framing, and Composition
+## Shot Composition
 
 - Shot-size grammar (EWS, WS, FS, MWS, MS, MCU, CU, ECU scale)
-- Headroom and lead room (nose room / looking room) framing balance
+- Headroom and lead-room framing balance (nose room and looking room)
 - Frame-within-a-frame architectural masking and foreground layering
-- Vertical camera-angle psychology (eye-level, low, high) vs. canted Dutch roll
+- Vertical camera-angle psychology vs. canted Dutch roll (eye-level, low, and high angles vs. horizon tilt)
 - Short-siding vs. open-space framing tension against the frame edge
 - Rule of thirds, diagonal tension lines, and negative-space weight (the rule of thirds is a habit, not a law; when studied, it hardly predicted which pictures people like)
 - Open vs. closed framing (things are cut by the edge, so the world seems to go on outside vs. the frame seems to hold all there is)
@@ -15,36 +15,39 @@
 - Subjective shot vs. objective camera (shows how a character sees or feels, such as blur for a dizzy man, vs. watches from outside and takes nobody's side; some writers use "subjective" only for the point-of-view shot)
 - Height of framing vs. camera angle (how far the camera is above the ground vs. how it tilts; a low camera position can stay level and does not look up)
 
-## Optics, Exposure, and Sensor Mechanics
+## Lens Optics
 
 - Focal-length perspective control (wide expansion vs. telephoto compression; the distance to the subject causes the change, and the lens only sets how much is in the picture)
-- Sensor format and crop factor (Super 35, full-frame, large-format FOV)
 - Anamorphic vs. spherical optics (oval bokeh, horizontal flare, squeeze)
-- T-stop photometric transmission vs. geometric F-stop aperture consistency
 - Normal lens (about 50 mm for a picture 36 mm wide; looks undistorted; one study traces this to the distance from which people like to view pictures, not to the way the eye sees)
 - Prime vs. zoom lens (one fixed focal length vs. a range that can change during the shot)
-- Depth of field, circle of confusion (CoC), and hyperfocal distance
+- Depth of field, circle of confusion / CoC, and hyperfocal distance
 - Deep vs. shallow focus (near and far are sharp together vs. only one plane is)
 - Rack focus, focus pulling, and witness-mark distance staging
+- Optical filtration (diffusion, polarizers, graduated filters, IR-cut)
+- Lens breathing, edge falloff, lateral dispersion, and split diopters
+- No-parallax point / nodal point on set (the pivot around which a turning camera does not shift near things against far ones; in optics it is the entrance pupil, not the lens designer's nodal point)
+
+## Camera Capture
+
+- Sensor format and crop factor (Super 35, full-frame, large-format FOV)
+- T-stop photometric transmission vs. geometric F-stop aperture consistency
 - 180-degree shutter-angle rule (natural blur vs. staccato or smear angles)
 - Overcranking vs. undercranking (filming at a higher frame rate for slow motion vs. a lower one for fast motion)
 - Temporal aliasing / wagon-wheel effect (motion frequency outpacing frame rate)
 - Exposure balancing across dual-native ISO, neutral-density, and T-stop
-- Optical filtration (diffusion, polarizers, graduated filters, IR-cut)
-- Lens breathing, edge falloff, lateral dispersion, and split diopters
 - Gray card (a neutral card that reflects 18 percent of the light, halfway between black and white to the eye)
 - Incident vs. spot exposure metering and false-color stop placement
-- No-parallax point / nodal point on set (the pivot around which a turning camera does not shift near things against far ones; in optics it is the entrance pupil, not the lens designer's nodal point)
 - Rolling shutter (a sensor read line by line, so fast movement bends or wobbles)
 
-## Blocking and Coverage
+## Scene Coverage
 
 - Geometric actor blocking (A-frame, I-frame, L-frame staging patterns)
-- Master-shot, two-shot, over-the-shoulder (OTS), and singles coverage
+- Master-shot, two-shot, over-the-shoulder / OTS, and singles coverage
 - Developing master oners (choreographed shot-size shifts without cuts)
 - Matching lens height, eye-level continuity, and focal-length discipline
 
-## Cinematic Lighting and Contrast Control
+## Cinematic Lighting
 
 - Key-to-fill lighting ratios (low-key chiaroscuro vs. high-key modeling; some count key plus fill against fill, others key against fill, so name the method or give the difference in stops)
 - Directional key placement (split, broad vs. short-side key)

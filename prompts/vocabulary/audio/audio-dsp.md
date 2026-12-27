@@ -9,50 +9,59 @@
 - Fixed-point vs. floating-point audio
 - Quantization noise
 - TPDF dithering
-- Fast Fourier Transform (FFT) / Short-Time Fourier Transform (STFT)
+- Fast Fourier Transform / FFT and Short-Time Fourier Transform / STFT
 - Window functions / overlap-add
 - Phase response / group delay
-- Decibel scales (dBFS, dBTP, dBSPL) / DC offset removal
+- DC offset removal and decibel scales (dBFS, dBTP, dBSPL)
 
-## Filtering, Equalization, and Dynamics
+## Digital Filtering
 
 - IIR / biquad filters
 - FIR linear-phase filters
 - State-variable filters (SVF)
-- Zero-delay feedback (ZDF) topology-preserving virtual-analog filters
+- Zero-delay feedback / ZDF topology-preserving virtual-analog filters
 - Filter stability / coefficient smoothing
 - Parametric EQ / shelving filters
 - High-pass, low-pass, bandpass, and notch filters
+
+## Dynamics Processing
+
 - Compression / expansion
 - Brickwall limiting / look-ahead limiting
 - Sidechain ducking
 - Noise gating
 - Multi-band dynamics / transient shaping
+
+## Signal Effects
+
 - Delay lines / fractional delay interpolation
-- Modulation (chorus, flanger, phaser) / waveshaping / soft clipping
+- Waveshaping, soft clipping, and modulation effects (chorus, flanger, phaser)
 - Phase vocoder time-stretching and pitch-shifting
 - Partitioned FFT convolution (uniform and non-uniform zero-latency filtering)
 
-## Loudness Measurement and Metering
+## Loudness Metering
 
 - ITU-R BS.1770 K-weighted loudness metering
 - LUFS / LKFS (integrated, short-term, momentary)
-- True Peak (dBTP) oversampled metering
+- True Peak / dBTP oversampled metering
 - Inter-sample clipping prevention
 - Loudness range (LRA)
 - Dynamic range / crest factor
 
-## Audio Codecs and Real-Time Engine Constraints
+## Audio Codecs
 
 - Uncompressed PCM
 - Lossless and low-latency perceptual codecs (FLAC, AAC, Vorbis)
 - Psychoacoustic masking / MDCT subband coding
 - Gapless looping / encoder-delay priming compensation
+
+## Real-Time Execution
+
 - Lock-free, allocation-free DSP audio callbacks
 - SIMD-vectorized DSP kernels and block-aligned processing
-- Single-producer single-consumer (SPSC) ring buffers
+- Single-producer single-consumer / SPSC ring buffers
 - Atomic parameter passing
-- Audio buffer size vs. latency vs. underruns (xruns)
+- Audio buffer size vs. latency vs. underruns / xruns
 - Denormal floating-point flushing
 - Zipper noise / parameter smoothing (linear, one-pole ramping)
 - Click-free zero-crossing edits / micro-fades

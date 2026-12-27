@@ -49,7 +49,7 @@
 - Video village (the place away from the camera where people watch the picture on screens)
 - Closed set and barrier garment (only essential people may be there, without phones; a covering that prevents contact in an intimate scene)
 
-## Judging and Locking the Film
+## Editorial Review
 
 - Dailies / rushes (the shots of one day, watched soon afterward)
 - Director's cut vs. final cut (the version the director finishes without interference, or a later release under that name, vs. the last word on the released film, which a contract gives to somebody)
@@ -58,5 +58,8 @@
 - Preferred take / circled take (the attempt the director likes best, marked for the editor)
 - Continuity error (something changes between two shots without a reason in the story)
 - Estimated running time (guessed for each scene, and replaced by measured time once it is shot)
+
+## Master Delivery
+
 - Delivery list / deliverables (every file and paper the buyer needs, with form and due date)
 - Program master (the final picture and sound file handed to the broadcaster)

@@ -6,16 +6,16 @@
 - Action selection, role drafting, and follow-action systems turning off-turn downtime into active table engagement
 - Rondel action wheels imposing spatial step costs that deter repetitive optimal-action loops
 - Area control and area-majority influence scoring with tiered payout gradients across contested regions
-- Open, closed (pass-and-pick), and snake drafting balancing table signal reading against seating-order luck
+- Open, closed pass-and-pick, and snake drafting balancing table signal reading against seating-order luck
 - Auction formats (open-cry ascending, once-around, sealed-bid, Vickrey second-price, and Dutch descending)
 - Engine-building and tableau escalation converting early economy investments into compounding late-game turns
-- Trick-taking (must-follow, trump hierarchy, lead control, exact-bid contracts) and ladder-climbing shedding
+- Ladder-climbing shedding and trick-taking (must-follow, trump hierarchy, lead control, and exact-bid contracts)
 - Set collection and non-linear scoring curves (triangular, threshold-bonus, and diminishing-return payout tables)
 - Route-building, network connectivity, and pick-up-and-deliver spatial logistics
 - Tile-laying adjacency constraints and shared-map spatial competition
 - Asymmetric player factions and modular variable setup reframing core rules through distinct strategic lenses
 
-## Probability, Luck Mitigation, and Information
+## Uncertainty Systems
 
 - Multi-die probability curves contrasting flat single-die variance against peaked bell-curve summed distributions
 - Dice-pool hit-counting and custom-face symbol math shaping success-rate granularity
@@ -28,7 +28,7 @@
 - Social deduction, hidden-traitor voting, and explicit binding-vs.-nonbinding negotiation rules
 - Semi-cooperative shared-defeat thresholds and solo automa decision-deck opponent bots
 
-## Pacing, Table Dynamics, and Balance
+## Table Dynamics
 
 - Kingmaking mitigation via hidden endgame scoring, multi-leader vulnerability, and self-interested closing turns
 - Catch-up mechanisms balancing subtle rubber-banding and turn-order auctions over punitive leader-targeting resets
@@ -41,20 +41,23 @@
 - Runaway-leader containment vs. earned-engine payoff timing the climax right before late-game tedium
 - Live scoring-track visibility vs. concealed end-game tallying calibrating table tension and threat assessment
 
-## Component Ergonomics and Tabletop RPG Systems
+## Component Ergonomics
 
 - Physical component ergonomics (dual-layer recessed player boards, tactile piece shapes, and table-footprint budgets)
 - Color-blind and low-light physical legibility via redundant shape, icon, and pattern differentiation on components
 - Self-documenting player aids and iconography-driven boards minimizing mid-session rulebook lookups
 - Rulebook information architecture (theme overview, illustrated setup, turn-flow summary, and edge-case index)
 - Blind playtesting observing cold rules comprehension and friction points with zero designer intervention
-- Tabletop RPG (TTRPG) progress clocks and linked countdown tracks visualizing multi-step threats and racing stakes
+
+## Tabletop Roleplaying
+
+- Tabletop RPG / TTRPG progress clocks and linked countdown tracks visualizing multi-step threats and racing stakes
 - Fiction-first adjudication establishing narrative position and effect before invoking mechanical dice resolution
-- Mixed-success resolution bands (critical, clean hit, success-at-a-cost, and complication-on-miss) sustaining forward momentum
+- Mixed-success resolution bands sustaining forward momentum (critical, clean hit, success-at-a-cost, and complication-on-miss)
 - Fail-forward scene resolution preventing dead-end failed checks that stall narrative flow without changing stakes
 - Collaborative safety tools, lines-and-veils boundaries, and session-zero tone contracts
 
-## Development and Print Runs
+## Tabletop Publishing
 
 - Developer in tabletop games (helps the designer and the publisher finish a game: refines the design, runs playtests, keeps the rules current; duties vary, and in video games the word means whoever makes the game)
 - Reprint vs. new edition (the same game printed again, at most with typing errors fixed, vs. a clearly revised one with new art, layout, or mechanisms)

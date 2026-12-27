@@ -1,6 +1,6 @@
 # Card Mechanics
 
-## Card Zones, Cycling, and Deck Hygiene
+## Deck Management
 
 - Draw pile, hand, discard pile, and exhaust zones
 - Hand-size limits and end-of-turn discard caps
@@ -16,7 +16,7 @@
 - Temporary token generation and phantom card creation
 - Deck-size minimums, copy caps, and singleton constraints
 
-## Resource Curves, Tempo, and Advantage
+## Resource Tempo
 
 - Mana, energy, and action-point cost curves
 - Resource ramping and mana-acceleration engines
@@ -34,7 +34,7 @@
 - Hand-sculpting, draw-then-discard, and rummaging filters
 - Early-turn curve smoothing and defensive tempo checks
 
-## Keywords, Triggers, and Resolution
+## Rules Resolution
 
 - Card-lifecycle keywords (persist-in-hand, auto-discard, opening, exhaust)
 - Evergreen core keywords vs. set-specific expansion keywords
@@ -49,7 +49,7 @@
 - Persistent power cards and global-rule modifiers
 - Concise card templating and keyword reminder tooltips
 
-## Formats, Identity, and Competitive Play
+## Format Design
 
 - Faction mechanical-identity pie and archetype weaknesses
 - Constructed, draft, sealed, and cube formats

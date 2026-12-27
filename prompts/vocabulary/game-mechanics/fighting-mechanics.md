@@ -1,6 +1,6 @@
 # Fighting Mechanics
 
-## Neutral Game and Space Control
+## Neutral Spacing
 
 - Footsies and mid-range spacing control
 - Pokes, counter-pokes, and low-profile sweeps
@@ -20,7 +20,7 @@
 - Edge-guarding and ledge-trap pressure
 - Legal stage geometry and platform height dynamics
 
-## Offense, Mixups, and Pressure
+## Offensive Pressure
 
 - High-low overhead and low mixups
 - Left-right cross-up and teleport mixups
@@ -36,7 +36,7 @@
 - Unblockable setups and guard-crush breaks
 - Chip-damage checkmate sequences
 
-## Combos, Defense, and Option Selects
+## Combo Systems
 
 - Links, target combos, and normal-cancel chain routes
 - Kara-canceling (startup-frame cancel extending move reach)
@@ -45,6 +45,9 @@
 - Wall-bounce, ground-bounce, and wall-splat extensions
 - Damage proration and gravity-scaling limits
 - Infinite-prevention caps and hitstun decay
+
+## Defensive Counterplay
+
 - Fuzzy guarding and instant-block timing
 - Throw teching and delay-tech option selects
 - Defensive and offensive option selects
@@ -52,15 +55,18 @@
 - Pushblock and guard-push spacing tools
 - Combo-breaker and burst-escape resources
 - Air-teching, wake-up rolls, and neutral get-up
-- Directional influence (DI) and knockback-trajectory survival
+- Directional influence / DI and knockback-trajectory survival
 
-## Meter Economy and Character Archetypes
+## Meter Economy
 
 - Super-meter gain on hit, block, and whiff
 - Metered special enhancements and cancel burns
 - Comeback rage and low-health power surges
 - Round-to-round resource carryover
 - Burst and defensive-gauge regeneration
+
+## Character Archetypes
+
 - Rushdown and mixup-pressure archetypes
 - Zoner and space-control keep-away archetypes
 - Grappler high-reward close-range archetypes

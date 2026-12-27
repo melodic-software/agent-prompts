@@ -19,12 +19,15 @@
 - Floor manager / stage manager (the control room's voice on the studio floor, who cues the people on camera; in a theater the stage manager runs rehearsals and cues and keeps the show as the director made it)
 - Show caller (speaks every cue during a live event)
 
-## Spoken Commands and Signals
+## Live Cueing
 
 - Standby call vs. take (names the next camera, so its operator holds still, vs. the order to change the picture now)
 - Tally light (shows which camera is on air)
 - Talkback / intercom (the voice line between the control room and the crew)
 - Interrupt feedback / IFB (an earpiece feed that a producer can break into to speak to an anchor or presenter)
+
+## Live Monitoring
+
 - Confidence monitor (shows presenters what is on air or what comes next)
 - Image magnification / IMAG (live close-ups on large screens for people in the venue)
 
@@ -34,7 +37,7 @@
 - Run-through vs. dress rehearsal (the whole show, stopping only for major problems, vs. the last one, with everything as in the real show)
 - Proscenium style vs. shooting in 360 (the scene is played toward one open side vs. filmed all around, so cameras must keep out of each other's pictures)
 
-## Running Order and Time
+## Show Timing
 
 - Rundown / running order (every item in a show, with its length and needs)
 - Hard start vs. soft start (at a fixed clock time vs. when the item before it ends)
@@ -53,7 +56,7 @@
 - Kicker (a light story that closes the news)
 - Lip flap (pictures of someone talking whose words are not heard)
 
-## Replay in Sports and Matches
+## Sports Replay
 
 - Instant replay and its operator (a moment is shown again within seconds; the replay operator finds, trims, and plays it while the match goes on)
 - Best look first (the replay opens with the angle that answers the question most clearly; one school's advice)

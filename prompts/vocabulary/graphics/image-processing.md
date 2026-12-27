@@ -1,6 +1,6 @@
 # Image Processing
 
-## Sampling, Resampling, and Spatial Filtering
+## Spatial Resampling
 
 - Nyquist-Shannon sampling theorem
 - Pre-filtering / aliasing / moire
@@ -14,21 +14,24 @@
 - Sobel / Canny edge detection
 - Morphological operations (erode, dilate, open, close)
 
-## Alpha Compositing, Bit Depth, and Quantization
+## Alpha Compositing
 
-- Premultiplied vs. straight (unassociated) alpha
+- Premultiplied vs. straight unassociated alpha
 - Matte / alpha-fringe prevention
 - Porter-Duff compositing algebra (source-over, destination-out, XOR)
 - Blend modes / isolated compositing groups
-- Integer (8 / 10 / 12 / 16-bit) vs. float (16 / 32-bit) precision
+
+## Tone Quantization
+
+- Integer vs. floating-point channel precision (8/10/12/16-bit int vs. 16/32-bit float)
 - Tonal banding
 - Error-diffusion dithering (Floyd-Steinberg, Atkinson)
-- Ordered (Bayer) dithering
+- Ordered Bayer dithering
 - Blue noise / interleaved gradient noise
 - Palette quantization (median cut, Wu, k-means, octree)
 - Histogram equalization / CLAHE
 
-## Image Codecs, Interchange, and Delivery
+## Image Codecs
 
 - Lossless vs. lossy vs. near-lossless encoding
 - Generational re-encoding loss
@@ -42,9 +45,9 @@
 - EXIF orientation normalization / GPS privacy stripping
 - XMP / IPTC metadata / C2PA content provenance credentials
 - Responsive source selection / DPR scaling / art direction
-- Low-quality placeholders (LQIP / BlurHash / ThumbHash) / async decode
+- Async decode and low-quality image placeholders (LQIP / BlurHash / ThumbHash)
 
-## Vector Rendering and Glyph Rasterization
+## Vector Path Rasterization
 
 - Quadratic and cubic Bezier curves / NURBS
 - Winding rules (non-zero vs. even-odd)
@@ -53,14 +56,17 @@
 - Boolean path operations
 - Analytic anti-aliasing
 - Distance-field rendering (SDF, MSDF, MTSDF)
+
+## Glyph Rasterization
+
 - Font hinting
 - Grayscale vs. subpixel LCD anti-aliasing
 - Gamma-corrected glyph coverage / glyph atlases
 
-## Computational Photography and Perceptual Quality
+## Computational Imaging
 
 - RAW linear capture
-- Color filter array (CFA) demosaicing (Bayer / non-Bayer)
+- Color filter array / CFA demosaicing (Bayer / non-Bayer)
 - Black-level and dead-pixel correction
 - White balance / illuminant estimation
 - Exposure bracketing / HDR fusion

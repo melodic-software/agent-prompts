@@ -10,7 +10,7 @@
 - Option agreement (for a limited time, one producer alone may choose to take the agreed rights)
 - Errors and omissions insurance / E&O (covers claims about rights, such as copying or misuse of a name)
 
-## People and Places
+## Depiction Releases
 
 - Signed release (written permission from a person or owner to use a face, a place, or a work)
 - Model release vs. property release (signed by the person shown vs. by the owner of recognizable property; both for commercial use)

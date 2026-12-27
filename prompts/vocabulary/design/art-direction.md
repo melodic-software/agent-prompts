@@ -39,6 +39,7 @@
 - Color scripting (beat-by-beat miniature palette strips charting scene-to-scene emotional arcs)
 - Saturation and value budgets reserving peak chroma and contrast strictly for focal and interactive subjects
 - Foreground-to-background value separation pushing distant planes toward the atmospheric key
+- Material separation (differentiating adjacent surfaces by roughness, specular response, and value contrast so materials never merge into clay)
 - Temperature polarity contrast pairing warm key illumination with cool ambient fill (or intentional inversion)
 - Lighting mood keys shaping emotional tone through light angle, penumbra hardness, and beam density
 - Zone-to-zone palette transitions providing rhythmic visual relief and preventing chromatic fatigue

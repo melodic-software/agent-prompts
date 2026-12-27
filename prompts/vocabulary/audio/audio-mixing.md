@@ -1,6 +1,6 @@
 # Audio Mixing
 
-## Gain Staging, Routing, and Balance
+## Mix Architecture
 
 - End-to-end gain staging (nominal -18 dBFS RMS calibration and headroom)
 - Top-down vs. bottom-up mix workflow (mix-bus glue vs. anchor foundation)
@@ -12,12 +12,15 @@
 - Mix-template bus discipline maintaining consistent phase and recall
 - Calibrated listening level / reference level (room speakers are set with a test signal, so that every mix is judged equally loud)
 
-## Equalization and Dynamics Craft
+## Equalization Craft
 
 - Subtractive surgical EQ (high-pass clearing, mud cuts, harshness notches)
 - Additive tonal-character EQ (broad shelving, presence lift, air brilliance)
 - Frequency-slot carving resolving masking across competing mix elements
 - Dynamic EQ attenuating resonant peaks only when level crosses threshold
+
+## Dynamics Craft
+
 - Compressor parameter craft (threshold, ratio, attack, release, knee)
 - Serial compression pairing fast peak control with slow optical leveling
 - Parallel compression blending crushed bus energy beneath dry transients
@@ -27,33 +30,33 @@
 - Split-band and broadband de-essing taming 5–9 kHz vocal sibilance
 - Expander and noise-gate cleanup using hysteresis and smooth release tails
 
-## Stereo Field, Phase, and Depth Staging
+## Spatial Staging
 
 - Pan-law compensation (-3 dB / -4.5 dB center attenuation across panorama)
 - LCR vs. proportional panning anchoring bass/lead center and spreading pads
-- Mid-Side (M/S) matrix EQ and dynamics tightening mono bass and wide air
+- Mid-Side matrix EQ and dynamics (M/S processing tightening mono bass and wide air)
 - Haas precedence delay widening (10–30 ms checked for comb filtering)
 - Phase alignment and polarity checks across multi-mic drums and dialogue
-- Correlation-meter (+1 to -1) and goniometer phase diagnostics
+- Phase-correlation meter and goniometer diagnostics (+1 to -1 phase readout and stereo vector display)
 - Front-to-back depth staging via aux sends (dry presence vs. wet decay)
 - Reverb pre-delay and early-reflection sizing preserving consonant clarity
 - High-pass and low-pass reverb-return filtering preventing muddy buildup
 - Mono-sum translation checks auditing center balance and phase collapse
 
-## Mastering and Loudness Delivery
+## Mastering Delivery
 
 - Linear-phase vs. minimum-phase mastering EQ avoiding transient pre-ringing
 - Micro-dynamics preservation protecting crest factor against over-limiting
 - True-peak brickwall limiting enforcing -1.0 to -2.0 dBTP headroom ceiling
 - Bit-depth reduction using TPDF dither and noise shaping to 16-bit PCM
 - Integrated loudness targets (-14 LUFS stream, -23 EBU R128, -24 LKFS)
-- Loudness range (LRA) compliance and dialogue-gated ITU-R BS.1770 anchors
+- Loudness range / LRA compliance and dialogue-gated ITU-R BS.1770 anchors
 - Codec auditioning and lossy headroom proofing preventing clip overshoot
 - Album sequencing, PQ markers, ISRC metadata, and archival master stems
 - Loudness normalization (a whole program is turned up or down to one agreed loudness; compression changes loud against quiet)
 - Short-term loudness (over a sliding window of three seconds; momentary loudness uses 0.4 seconds)
 - Loudness-to-dialogue ratio vs. speech-to-background difference (how much louder the whole mix is than its speech vs. how much louder the speech is than everything under it, in loudness units)
-- Leq(m) (an average level weighted for the harsh upper middle tones, used to cap how loud movie trailers play; not comparable with LUFS)
+- `Leq(m)` (an average level weighted for the harsh upper middle tones, used to cap how loud movie trailers play; not comparable with LUFS)
 
 ## Film Mix Stages
 

@@ -1,6 +1,6 @@
 # Screen Formats
 
-## Frame and Shape
+## Frame Geometry
 
 - Frame / picture area (the rectangle that holds the picture; not one still picture in time, as in 60 frames per second)
 - Aspect-ratio grammar (1.33:1, 1.85:1, 2.39:1 anamorphic, 16:9)
@@ -18,7 +18,7 @@
 - IMAX film ratio vs. digital IMAX ratio (1.43 vs. 1.90; always write the number)
 - Vertical video / 9:16 (composed for a phone held upright; a strip cut from a wide picture was not)
 
-## Film Size and Large Formats
+## Format Scale
 
 - Film gauge (the width of the film strip in millimeters, such as 16, 35, or 70; one gauge can carry many shapes)
 - Perforations / perfs (holes along the film; their number for each picture, such as 5 or 15, tells how large that picture is)

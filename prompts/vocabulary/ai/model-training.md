@@ -30,9 +30,9 @@
 
 ## Fine-Tuning Adaptation
 
-- Supervised Fine-Tuning with loss masking on prompt tokens (SFT)
-- Parameter-Efficient Fine-Tuning via LoRA rank and target modules (PEFT)
-- Quantized adapters and DoRA (QLoRA 4-bit base, paged optimizers)
+- Supervised Fine-Tuning / SFT with loss masking on prompt tokens
+- Parameter-Efficient Fine-Tuning / PEFT via LoRA rank and target modules
+- Quantized QLoRA adapters and DoRA (4-bit base with paged optimizers)
 - Multi-adapter serving composition and zero-latency LoRA weight merging
 
 ## Preference Alignment

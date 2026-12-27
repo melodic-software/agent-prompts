@@ -13,7 +13,7 @@
 - Gossip / epidemic protocols
 - Membership protocols (SWIM)
 
-## Logical Time
+## Clock Models
 
 - Physical wall-clock drift and clock smearing
 - Monotonic clocks

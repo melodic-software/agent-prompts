@@ -29,7 +29,7 @@
 - Exclusive fullscreen vs. borderless windowed vs. windowed presentation modes
 - Target display adapter, monitor output, native resolution, and aspect-ratio selection
 - Refresh-rate selection paired with independent foreground and background FPS limiters
-- Adaptive sync / variable refresh rate (VRR) coordination with VSync fallback
+- Adaptive sync, VRR, and VSync presentation (eliminating screen tearing without fixed-cadence stutter)
 - HDR calibration controls (peak luminance nits, paper-white UI brightness, black-floor level)
 - Reference gamma and brightness alignment bars for SDR display calibration
 - Low-latency input-to-display render-queue pacing (single-frame queue cap and just-in-time sync)
@@ -38,7 +38,7 @@
 ## Neural Upscaling
 
 - Spatial vs. temporal neural super-resolution reconstruction pipelines
-- Render-scale quality presets (Quality, Balanced, Performance, Ultra Performance) and custom scale sliders
+- Render-scale quality presets with custom scale sliders (Quality, Balanced, Performance, Ultra Performance tiers)
 - Native-resolution temporal neural anti-aliasing (full internal resolution without downscaling)
 - Post-upscale adaptive sharpening slider (tuned to avoid ringing and haloing)
 - Optical-flow and motion-vector multi-frame generation (interpolated intermediate frames)

@@ -1,6 +1,6 @@
 # Encounter Design
 
-## Combat Composition and Enemy Synergies
+## Enemy Composition
 
 - Enemy-role triads and chessboard synergies (flankers flushing cover into sniper lanes, heavies shielding casters)
 - Point-budget wave authoring balancing enemy threat weights, roster variety, and player cognitive load
@@ -13,7 +13,7 @@
 - Cross-enemy systemic interactions (baiting chargers into armored brutes, triggering volatile carriers inside packs)
 - Multi-tier difficulty scaling through smarter squad behaviors and roster mixes over raw health inflation
 
-## Arena Geometry, Pacing, and Directors
+## Skirmish Pacing
 
 - Combat-space pacing envelopes (approach tension, skirmish build-up, peak climax, and post-encounter decompression beats)
 - Figure-8 kiting arenas and continuous multi-loop circulation routes preventing dead-end corner traps
@@ -26,7 +26,7 @@
 - Attrition curves and resource-drain budgeting calibrating health, ammo, and cooldown depletion across multi-room gauntlets
 - Strategic checkpoint and resupply placement anchoring recovery right before difficulty spikes without draining tension
 
-## Boss Choreography and Phase Escalation
+## Boss Choreography
 
 - Telegraph-anticipation-impact-punish rhythm pairing readable windups with fair, earned counter-attack windows
 - Boss phase choreography and moveset escalation introducing combo extensions, cadence shifts, and new patterns at HP gates
@@ -34,12 +34,12 @@
 - Multi-boss sightline and aggro alternation coordinating active-passive handoffs to prevent unfair overlapping blindsides
 - Puzzle-boss weak-point reveals requiring environmental triggers, armor stripping, or mechanic mastery to open damage windows
 - Add-management phases and split-attention triage interleaving crowd control with primary boss pressure
-- Enrage timers (escalating soft arena pressure vs. hard wipe thresholds) enforcing explicit DPS or mechanics checks
+- Enrage timers enforcing explicit DPS or mechanics checks (escalating soft arena pressure vs. hard wipe thresholds)
 - Greed-check and punish-bait follow-ups testing player discipline against overcommitting during recovery frames
 - Distance-banded behavior tables providing distinct close-, mid-, and long-range responses preventing safe-range cheese
 - Phase-transition invulnerability discipline preserving dramatic pacing without wasting player burst cooldowns
 
-## Encounter Readability, Fairness, and Mastery
+## Encounter Fairness
 
 - Standardized ground-decal AoE telegraphs using consistent fill-rate timing, crisp borders, and color-independent shapes
 - Positional call-and-response mechanics (soak circles, tether breaks, line-of-sight hides, knockback-angle alignment)

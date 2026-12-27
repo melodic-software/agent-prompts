@@ -43,7 +43,7 @@
 - Signal-to-noise ratio
 - Telemetry unit cost awareness
 
-## Active Probing
+## Monitoring Vantage Points
 
 - Synthetic monitoring / black-box probing
 - Real User Monitoring (RUM)

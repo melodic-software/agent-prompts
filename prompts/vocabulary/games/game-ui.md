@@ -1,6 +1,6 @@
 # Game UI
 
-## HUD Taxonomy and Screen Ergonomics
+## HUD Ergonomics
 
 - Non-diegetic HUD (screen-space overlay)
 - Diegetic UI (in-world physical readouts)
@@ -39,7 +39,7 @@
 - Menus designed like posters (for example slanted type, few strong colors, or posed figures)
 - Note highway vs. hit circles (notes scroll along lanes to a strike line vs. rings close in on circles placed anywhere on the screen)
 
-## Navigation, Input Parity, and Menu Controls
+## Menu Navigation
 
 - Spatial D-pad / directional focus-graph navigation
 - Focus memory and deterministic focus restoration
@@ -59,12 +59,12 @@
 - Loadout presets and one-button equip flows
 - Crafting recipe trees and pinned ingredient trackers
 
-## Combat Feedback, Wayfinding, and World Markers
+## Gameplay Indicators
 
 - Dynamic reticles and spread / bloom indicators
 - Hit-markers, critical-hit confirmations, and kill ticks
 - Directional damage indicators and threat arcs
-- Floating combat text (FCT) stacking and decluttering
+- Floating combat text / FCT stacking and decluttering
 - Overhead health plates, poise bars, and status icons
 - Boss health bars and phase-threshold notches
 - Cooldown sweeps, resource-pip gauges, and charge meters

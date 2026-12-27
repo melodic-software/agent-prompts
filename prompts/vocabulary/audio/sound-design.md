@@ -1,6 +1,6 @@
 # Sound Design
 
-## Recording Craft, Microphones, and Foley
+## Sound Capture
 
 - Transducer selection (condenser, dynamic, ribbon, contact, hydrophone)
 - Polar-pattern rejection (cardioid, hypercardioid, shotgun, figure-8, omni)
@@ -9,23 +9,15 @@
 - Foley spotting sheets and prop-cue breakdowns (steps, cloth, hero props)
 - Surface-matched Foley performance syncing weight and gait to picture
 - Worldizing (re-recording dry stems through real speakers and rooms)
-- Impulse-response (IR) capture via sine-sweep deconvolution
+- Impulse-response / IR capture via sine-sweep deconvolution
 - Acoustic-space fingerprinting and isolated dry impulse libraries
 - Production sound and production effects (everything recorded on set while the camera runs, above all speech; useful non-speech sounds saved from it on their own track)
 - Production sound mixer (leads the recording on set; the re-recording mixer balances the finished sound)
 - Boom microphone vs. lavalier (on a pole just outside the picture vs. tiny and fixed to the clothes)
 
-## Sound Layering, Texture, and Synthesis
+## Sonic Layering
 
 - Four-part sonic anatomy (transient, tonal body, sweetener, decay tail)
-- Subtractive synthesis (harmonic oscillators shaped by resonant filters)
-- Additive and spectral synthesis (sine-partial modeling and resynthesis)
-- Frequency modulation (FM) and phase-modulation synthesis for bell timbres
-- Wavetable synthesis (phase-scanned morphing across single-cycle frames)
-- Granular synthesis (grain density, window shape, scatter, frozen clouds)
-- Physical-modeling synthesis (Karplus-Strong, modal resonators, waveguides)
-- Modulation routing (ADSR, multi-stage envelopes / MSEGs, LFOs, followers)
-- Creative cross-convolution imprinting spectral envelopes via IR morphing
 - Synchresis (a sound and a picture that come at the same moment fuse in the mind, even if the sound is from something else)
 - Point of audition (from whose ears, and from where, we hear a sound: near or far, inside or outside the room)
 - Noise-floor sculpting (pink, white, brown, and filtered air textures)
@@ -33,34 +25,48 @@
 - Riser vs. hit (climbs to build tension vs. a short sudden sound that marks a cut or impact)
 - Sound perspective (loudness and tone fit how far away the source seems; the point of audition says whose ears we share)
 
-## Manipulation, Spectral Shaping, and Low-End Weight
+## Synthesis Architecture
+
+- Subtractive synthesis (harmonic oscillators shaped by resonant filters)
+- Additive and spectral synthesis (sine-partial modeling and resynthesis)
+- Frequency modulation / FM and phase-modulation synthesis for bell timbres
+- Wavetable synthesis (phase-scanned morphing across single-cycle frames)
+- Granular synthesis (grain density, window shape, scatter, frozen clouds)
+- Physical-modeling synthesis (Karplus-Strong, modal resonators, waveguides)
+- Modulation routing (ADSR, multi-stage envelopes / MSEGs, LFOs, followers)
+- Creative cross-convolution imprinting spectral envelopes via IR morphing
+
+## Signal Manipulation
 
 - High-sample-rate varispeed pitch-down preserving ultrasonic harmonics
 - Transient-preserving time stretching vs. vocal-tract pitch shifting
 - Spectral repair and noise extraction (hum notches, spectral subtraction)
 - Transient-designer punch sculpting (independent attack and sustain gain)
 - Harmonic exciters, bit-crushing, waveshaping grit, and ring modulation
-- Sub-harmonic synthesis and LFE (.1 channel) 30–80 Hz impact weight
+- Sub-harmonic synthesis and low-frequency effects / LFE impact weight (30–80 Hz .1 channel)
 - Doppler-pitch whoosh passes and swept filters for high-speed pass-bys
 - Phase-aligned impact stacking preventing low-end sub cancellation
 - Envelope-followed filter modulation coupling timbre to impact velocity
 - Futz (a voice is made to sound as if it comes through a phone, radio, or helmet)
 
-## Dialogue Editorial and Asset Taxonomy
+## Dialogue Editorial
 
 - Dialogue spotting, alternate-take assembly, and lav-to-boom phase blend
 - Seamless room-tone fill and ambience checkerboarding across edit cuts
 - Production cleanup (mouth de-click, cloth rustle, de-reverb, de-noise)
-- Automated Dialogue Replacement (ADR) cueing, beeps, and EQ matching
+- Automated Dialogue Replacement / ADR cueing, beeps, and EQ matching
 - Loop-group walla and crowd-bed layering (callouts vs. diffuse murmur)
-- Universal Category System (UCS) filename taxonomy (CatID, source, creator)
-- Embedded BWF and iXML metadata (timecode, mic perspective, take notes)
-- Mastered SFX hygiene (zero-crossing trims, tail pads, loop crossfades)
-- Library versioning and stems separation for localization readiness
 - Voice-over (a voice laid over the picture that the characters cannot hear; "V.O." marks it in a script)
 - Added line (a new line recorded afterward, often placed where the speaker's mouth is not seen)
 - Dubbing / postsynchronization (speech is replaced with another language or added after filming; in older use also the final mix)
 - Supervising sound editor (answers for all edited sound before the final mix)
+
+## Sound Asset Taxonomy
+
+- Universal Category System / UCS filename taxonomy (CatID, source, creator)
+- Embedded BWF and iXML metadata (timecode, mic perspective, take notes)
+- Mastered SFX hygiene (zero-crossing trims, tail pads, loop crossfades)
+- Library versioning and stems separation for localization readiness
 
 ## Sound against Picture
 

@@ -12,7 +12,7 @@
 - Grisaille (a painting in one color, often gray, that may be the finished work)
 - Pentimento (a change of mind made while painting, painted over but sometimes still visible)
 
-## Line and Edge
+## Form Delineation
 
 - Contour line vs. cross-contour line (follows the edges and inner ridges of a form vs. wraps around it and shows its volume)
 - Lost-and-found line (fades out and returns, so that the viewer completes the shape)
@@ -43,10 +43,13 @@
 - Wet-in-wet (paint goes into paint that is still wet, so that edges soften; alla prima when finished in one go)
 - Wash vs. gouache (thinned ink or paint spread as a light, see-through area vs. water-based paint that covers what is under it)
 
-## Meaning and Manner
+## Representational Modes
 
-- Iconography and attribute in art (the system of images and symbols in a work; the object that tells us who someone is)
 - Naturalism vs. expressionism (things shown close to how they look vs. shape and color bent to show a feeling)
 - Abstract art (works with shape, color, and mark instead of picturing visible things accurately)
 - Trompe l'oeil (a picture made to be taken for the real thing)
+
+## Critical Analysis
+
+- Iconography and attribute in art (the system of images and symbols in a work; the object that tells us who someone is)
 - Formal analysis (describing how line, shape, space, color, and texture work, before judging the picture)

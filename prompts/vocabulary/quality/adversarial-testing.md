@@ -1,6 +1,6 @@
 # Adversarial Testing
 
-## Invariant Property Testing
+## Property-Based Testing
 
 - QuickCheck-style generators and arbitraries
 - Custom domain shrinking strategies

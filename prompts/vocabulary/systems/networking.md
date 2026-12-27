@@ -44,7 +44,7 @@
 - Connection pooling and keep-alive reuse
 - Active health checks vs. passive outlier detection
 
-## Transport Resilience
+## Traffic Resilience
 
 - Congestion control (CUBIC, BBR, ECN, and L4S)
 - End-to-end flow control (receive windows)

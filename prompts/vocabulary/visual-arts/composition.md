@@ -11,18 +11,21 @@
 - Hierarchical proportion / hieratic scale (the important figure is bigger, whatever its real size or distance)
 - Pregnant moment (the single instant, just before the climax, that best suggests what came before and what follows)
 
-## Light, Dark, and Shape
+## Tonal Structure
 
 - Value (the painters' word for lightness: how light or dark a color is, apart from its hue)
 - Value structure (the plan of big light and dark areas that carries a picture before color and detail)
 - Tonal contrast (how far the light and dark parts of a picture lie apart)
 - Counterchange (light on dark swaps to dark on light along one form, so that its edge stays readable)
+
+## Graphic Elements
+
 - Shape vs. form (a flat, closed area vs. a body with depth)
 - Implied line (a path the eye follows though nothing is drawn, such as the direction of a look)
 - Leading lines (lines meant to pull attention toward a target; widely taught, for pictures and for game levels, but hardly tested)
 - Visual clutter (so many or such disordered items that finding one becomes harder)
 
-## Figure, Ground, and Depth
+## Pictorial Space
 
 - Picture plane (the flat surface of the picture, imagined as a window)
 - Depth cue (any sign in a picture that tells how far away things are)

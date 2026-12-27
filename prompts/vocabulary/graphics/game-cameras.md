@@ -1,6 +1,6 @@
 # Game Cameras
 
-## Projections, Dimensions, and Perspectives
+## Camera Projections
 
 - Orthographic projection (zero foreshortening)
 - Perspective projection (pinhole frustum and focal length)
@@ -32,14 +32,14 @@
 - World seen at insect size (everyday things tower like houses over a small hero)
 - Isometric, top-down, three-quarter, and 2.5D as loose labels (ask whether two walls turn, fronts show, or far things shrink)
 
-## Camera Rigs and Viewpoint Archetypes
+## Camera Rigs
 
-- First-person view (FPV) rig and viewmodel separation
-- Third-person follow (TPV) orbit rig
-- Over-the-shoulder (OTS) offset framing and shoulder swap
+- First-person view / FPV rig and viewmodel separation
+- Third-person follow / TPV orbit rig
+- Over-the-shoulder / OTS offset framing and shoulder swap
 - Top-down and angled tactical strategy camera
 - Side-scrolling 2D chase camera
-- Pan-tilt-zoom (PTZ) security and observation rig
+- Pan-tilt-zoom / PTZ security and observation rig
 - Rail and spline-constrained camera tracks
 - Fixed-angle and pre-framed security-style camera cuts
 - Free-look, spectator, and photo-mode camera rigs
@@ -47,10 +47,10 @@
 - Boss-arena and combat framing anchor overrides
 - Camera-relative vs. character-relative movement basis
 
-## Framing, Tracking, and Occlusion Handling
+## Camera Behavior
 
 - Spring-arm occlusion pullback and collision whisker probes
-- Foreground cutaway, dither-fade, and silhouette X-ray transparency
+- Camera-to-target occluder dither-fade, cutaway, and silhouette X-ray (fading or cutting foreground walls and roofs blocking line of sight to the player)
 - Camera priority stack and weighted blend curves
 - Framing deadzone and soft-zone damping margins
 - Platform-snap vertical grounding (filtering micro-jumps)
@@ -71,13 +71,13 @@
 - Shot quality score (a program's rating of how clearly a camera sees its target; whether the shot is good is still for a person to judge)
 - Minimum shot duration vs. activation delay (an automatic camera must stay this long vs. waits this long before it switches to a new one)
 
-## Aspect Scaling, Multi-View, and Gameplay Framing
+## Viewport Composition
 
 - Hor+ vs. Vert- field-of-view aspect scaling
 - Ultrawide safe-framing and HUD anchor margins
 - Split-screen viewport layouts (horizontal, vertical, quad)
 - Dynamic merge-and-split co-op camera boundaries
-- Picture-in-picture (PiP) secondary render viewports
+- Picture-in-picture / PiP secondary render viewports
 - Rule-of-thirds and golden-ratio gameplay composition (both are habits; that the golden ratio is specially beautiful is a popular claim, not proven)
 - Gate fit (the rule that fits a camera's film shape to a window of another shape)
 - View offset / off-center view (one part of a larger imagined picture is shown without turning or moving the camera)

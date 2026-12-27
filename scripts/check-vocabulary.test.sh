@@ -583,6 +583,90 @@ test_slice_links_content_and_paths() {
   fi
 }
 
+test_slice_h2_srp_h3_ban_and_bullet_parens() {
+  local dir
+  dir="$(run_case_dir slice-h2-conjunction-and)"
+  replace_literal_in_file "$dir/prompts/vocabulary/design/typography.md" '## Scale' '## Scale and Rhythm'
+  assert_fail_match "slice H2 heading with 'and' fails" \
+    "forbidden conjunction .* slice H2 heading 'Scale and Rhythm'" \
+    --prompts-dir "$dir/prompts"
+
+  dir="$(run_case_dir slice-h2-conjunction-or)"
+  replace_literal_in_file "$dir/prompts/vocabulary/design/typography.md" '## Scale' '## Scale or Hierarchy'
+  assert_fail_match "slice H2 heading with 'or' fails" \
+    "forbidden conjunction .* slice H2 heading 'Scale or Hierarchy'" \
+    --prompts-dir "$dir/prompts"
+
+  dir="$(run_case_dir slice-h3-subheading)"
+  printf '\n### Subscale\n\n- Micro scale\n' >>"$dir/prompts/vocabulary/design/typography.md"
+  assert_fail_match "slice H3 subheading fails" \
+    "subheading level H3\+ not permitted inside vocabulary slice" \
+    --prompts-dir "$dir/prompts"
+
+  dir="$(run_case_dir bullet-unclosed-backtick)"
+  printf '\n- Fluid sizing (`clamp() unclosed)\n' >>"$dir/prompts/vocabulary/design/typography.md"
+  assert_fail_match "bullet with unclosed backtick fails" \
+    "unclosed backtick in vocabulary bullet" \
+    --prompts-dir "$dir/prompts"
+
+  dir="$(run_case_dir bullet-nested-parens)"
+  printf '\n- Optical sizing (adjusts stroke (at small sizes))\n' >>"$dir/prompts/vocabulary/design/typography.md"
+  assert_fail_match "bullet with nested parens fails" \
+    "nested or unbalanced parentheses in vocabulary bullet" \
+    --prompts-dir "$dir/prompts"
+
+  dir="$(run_case_dir bullet-unbalanced-parens-open)"
+  printf '\n- Optical sizing (unclosed gloss\n' >>"$dir/prompts/vocabulary/design/typography.md"
+  assert_fail_match "bullet with unclosed opening paren fails" \
+    "nested or unbalanced parentheses in vocabulary bullet" \
+    --prompts-dir "$dir/prompts"
+
+  dir="$(run_case_dir bullet-unbalanced-parens-close)"
+  printf '\n- Optical sizing stray closing)\n' >>"$dir/prompts/vocabulary/design/typography.md"
+  assert_fail_match "bullet with stray closing paren fails" \
+    "nested or unbalanced parentheses in vocabulary bullet" \
+    --prompts-dir "$dir/prompts"
+
+  dir="$(run_case_dir bullet-multi-paren-groups)"
+  printf '\n- Term (first gloss) (second gloss)\n' >>"$dir/prompts/vocabulary/design/typography.md"
+  assert_fail_match "bullet with more than 1 parenthetical group fails" \
+    "multiple parenthetical groups \(2\) in vocabulary bullet" \
+    --prompts-dir "$dir/prompts"
+
+  dir="$(run_case_dir bullet-mid-parens)"
+  printf '\n- Term (gloss) vs. Other\n' >>"$dir/prompts/vocabulary/design/typography.md"
+  assert_fail_match "bullet with mid-bullet parens fails" \
+    "parenthetical group must be a single non-empty trailing gloss preceded by whitespace" \
+    --prompts-dir "$dir/prompts"
+
+  dir="$(run_case_dir bullet-missing-space-before-paren)"
+  printf '\n- Foo(bar)\n' >>"$dir/prompts/vocabulary/design/typography.md"
+  assert_fail_match "bullet with missing space before trailing paren fails" \
+    "parenthetical group must be a single non-empty trailing gloss preceded by whitespace" \
+    --prompts-dir "$dir/prompts"
+
+  dir="$(run_case_dir bullet-empty-parens)"
+  printf '\n- Empty gloss ()\n' >>"$dir/prompts/vocabulary/design/typography.md"
+  assert_fail_match "bullet with empty trailing parens fails" \
+    "parenthetical group must be a single non-empty trailing gloss preceded by whitespace" \
+    --prompts-dir "$dir/prompts"
+
+  dir="$(run_case_dir bullet-valid-single-trailing-gloss)"
+  printf '\n- Term vs. Other (concise gloss)\n' >>"$dir/prompts/vocabulary/design/typography.md"
+  assert_pass "bullet with valid single trailing gloss passes" \
+    --prompts-dir "$dir/prompts"
+
+  dir="$(run_case_dir bullet-valid-backticked-parens-in-gloss)"
+  printf "\n- Fluid type (anchoring \`clamp()\` in rem)\n" >>"$dir/prompts/vocabulary/design/typography.md"
+  assert_pass "bullet with backticked parens inside trailing gloss passes" \
+    --prompts-dir "$dir/prompts"
+
+  dir="$(run_case_dir bullet-valid-backticked-parens-in-lead)"
+  printf "\n- \`Leq(m)\` loudness (weighted average)\n" >>"$dir/prompts/vocabulary/design/typography.md"
+  assert_pass "bullet with backticked parens in lead before trailing gloss passes" \
+    --prompts-dir "$dir/prompts"
+}
+
 main() {
   make_vocab_fixture "$FIXTURE_TEMPLATE"
 
@@ -598,6 +682,7 @@ main() {
   test_domain_subindex_tables_and_related
   test_presets_root_and_domain_local
   test_slice_links_content_and_paths
+  test_slice_h2_srp_h3_ban_and_bullet_parens
 
   finish_tests
 }

@@ -1,11 +1,11 @@
 # Multiplayer Design
 
-## Cooperative Verbs and Team Synergy
+## Cooperative Systems
 
 - Complementary role interdependence (tank, support, scout, breaker)
 - Synergy / combo verbs (primer-and-detonator cooperative triggers)
 - Assisted traversal and shared physical-puzzle mechanics
-- Down-but-not-out (DBNO) and risk-reward revive loops
+- Down-but-not-out / DBNO and risk-reward revive loops
 - Contextual non-verbal ping and callout communication
 - Teammate-intent telegraphs (planned paths, ability readiness)
 - Shared vs. instanced loot ownership and fair distribution
@@ -15,10 +15,10 @@
 - Backfill, two meanings (new people for a match that is short of players or has lost some vs. programs on free seats, better called bot backfill)
 - Tethered vs. free-roam co-op camera and catch-up teleport rules
 
-## Competitive Formats and Match Pacing
+## Competitive Formats
 
 - Symmetric vs. asymmetric map and objective layouts
-- Asymmetric 1-versus-many (1vN) power-budget balancing
+- Asymmetric 1-versus-many / 1vN power-budget balancing
 - Round-based tactical economy (eco, force-buy, full-buy cycles)
 - Handicap (an advantage given openly to the weaker side, or a burden on the stronger, so that players of different skill have a close match)
 - Momentum control, anti-snowball caps, and comeback mechanics
@@ -31,21 +31,25 @@
 - Custom-match mutators and tournament rulesets
 - Round, game, set, match (levels of one contest, smallest first; rule books order and name them differently, so write down which is meant)
 
-## Matchmaking, Ranked Progression, and Social Safety
+## Matchmaking Systems
 
 - Skill-based vs. connection-first matchmaking queues
+- Cross-play and cross-progression parity (input-aware matchmaking pools, unified account identity, and platform-policy save sync across devices)
 - Novice bot-protected onboarding queues and gradual skill graduation
 - Ranked tiers, placement matches, and seasonal soft resets
 - Promotion / demotion shields and rank-decay pacing
 - Solo-queue vs. premade-stack separation and parity
+- Matchmaking wait-time transparency and playable warm-up lobbies
+
+## Social Safety
+
 - Smurfing and rank-boosting detection and mitigation
 - Anti-griefing guardrails (body-blocking, team-kill, item-hoarding)
 - AFK detection, safe-to-leave forgiveness, and leaver penalties
 - Proactive mute, block, report, and voice-chat opt-in defaults
 - Commendation, honor, and positive-behavior reinforcement loops
-- Matchmaking wait-time transparency and playable warm-up lobbies
 
-## Party, Lobby, and Spectating Experience
+## Session Lobbies
 
 - Seamless party formation, ready-checks, and leader transfers
 - Cross-party invite codes, join-session links, and presence status
@@ -53,11 +57,14 @@
 - Same-screen vs. streamed local play (people share one display vs. one computer runs the game and streams it to friends who join from afar)
 - Mid-queue practice range and loadout tinkering
 - Post-match stay-as-team and quick-rematch flows
+- Guild, clan, and asynchronous social-board participation
+- Asynchronous multiplayer interactions (ghost runs, async raids, shared world signs)
+
+## Match Spectating
+
 - Live spectator cameras (free-cam, player-POV, tactical overhead)
 - Spoiler-free delayed spectating (anti-ghosting stream delay)
 - Kill-cam replay review and death-recap damage breakdowns
 - Match-history replay browser and highlight clip bookmarks
 - End-of-match MVP spotlights and non-toxic scoreboard design
-- Guild, clan, and asynchronous social-board participation
-- Asynchronous multiplayer interactions (ghost runs, async raids, shared world signs)
 - Replay system (recorded game data from which any moment can be rebuilt; an instant replay is a chosen clip in a broadcast)

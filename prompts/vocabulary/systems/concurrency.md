@@ -33,7 +33,7 @@
 - Monitor pattern
 - Read-Copy-Update / RCU and SeqLock
 
-## Hardware Memory Models
+## Memory Models
 
 - Atomic operations
 - Compare-and-Swap (CAS)

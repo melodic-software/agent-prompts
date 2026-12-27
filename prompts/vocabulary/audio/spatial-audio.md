@@ -1,6 +1,6 @@
 # Spatial Audio
 
-## 3D Spatialization and Panning
+## 3D Spatialization
 
 - Binaural rendering
 - Head-related transfer function (HRTF)
@@ -11,7 +11,7 @@
 - Head tracking
 - Equal-power stereo panning
 - Vector base amplitude panning (VBAP)
-- Ambisonics / higher-order Ambisonics (HOA)
+- Ambisonics / higher-order Ambisonics / HOA
 - Head-locked vs. world-locked Ambisonic rotation fields
 - Object-based audio vs. channel-bed audio
 - Speaker layout decoding / downmixing
@@ -19,7 +19,7 @@
 - Listener decoupling (camera vs. avatar position and orientation)
 - Multi-listener split-screen spatial blending
 
-## Distance, Motion, and Propagation
+## Acoustic Propagation
 
 - Distance attenuation curves (inverse, logarithmic, custom rolloff)
 - High-frequency air absorption
@@ -34,7 +34,7 @@
 - Proximity effect
 - Transmission loss
 
-## Room Acoustics and Reverberation
+## Room Acoustics
 
 - Early reflections
 - Late diffuse reverb tail
@@ -44,7 +44,7 @@
 - Reverb decay time (RT60)
 - Pre-delay / wet-dry balance
 - Convolution reverb (impulse responses / IRs)
-- Binaural room impulse responses (BRIR) combining HRTF and room acoustics
+- Binaural room impulse responses / BRIR combining HRTF and room acoustics
 - Algorithmic reverb (feedback delay networks / FDN)
 - Schroeder all-pass / comb filter networks
 - Acoustic material absorption, transmission, and scattering

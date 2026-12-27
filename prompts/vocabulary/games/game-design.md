@@ -1,13 +1,13 @@
 # Game Design
 
-## Core Foundations and Pillars
+## Design Foundations
 
 - Design pillars / creative vision constraints
 - Design razor (cutting features that dilute the core pillar)
 - Core fantasy / player identity
 - Magic circle (bounded play contract and suspended norms)
 - Elemental tetrad (mechanics, story, aesthetics, technology)
-- Mechanics-dynamics-aesthetics (MDA) (mechanics are rules, dynamics are runtime play patterns, and aesthetics are felt player experiences beyond visual style)
+- Mechanics-dynamics-aesthetics / MDA (mechanics are rules, dynamics are runtime play patterns, and aesthetics are felt player experiences beyond visual style)
 - MDA aesthetics starter vocabulary (open list of felt experiences—including sensation, fantasy, narrative, challenge, fellowship, discovery, expression, and submission—not a closed taxonomy)
 - MDA designer vs. player perspective (designers work from mechanics through dynamics toward aesthetics while players encounter aesthetics first; design backward from desired experience and test predictions in play)
 - Gesamtkunstwerk (total work of art fusing mechanics, visuals, audio, narrative, and UI into one indivisible whole)
@@ -24,7 +24,7 @@
 - Emergence / systemic interactions
 - Sandbox / toybox
 
-## Loops, Pacing, and Goal Structure
+## Gameplay Cadence
 
 - Core loop (recurring player activity with direct consequences, distinct from the engine simulation tick or game loop)
 - Progression / meta loop (accumulated changes and decisions across runs or sessions that reshape later attempts)
@@ -39,7 +39,7 @@
 - Scaffolding and progressive mechanic disclosure
 - Campaign (in tabletop play, a series of adventures with the same group over many sessions; video games use the word in other ways, so say which is meant)
 
-## Feedback Loops, Strategy, and Counterplay
+## Strategic Dynamics
 
 - Positive feedback loops (amplifying / snowball)
 - Negative feedback loops (stabilizing / catch-up)
@@ -49,7 +49,7 @@
 - Input randomness vs. output randomness (luck before the player's choice vs. luck after it)
 - Risk vs. reward / push-your-luck
 - Trade-offs and opportunity cost
-- First-order optimal (FOO) strategies
+- First-order optimal / FOO strategies
 - Dominant strategies and strategy collapse (one choice is always best, so the others are decoration)
 - Degenerate strategies and optimal-boring loops
 - Counterplay and interactive response windows
@@ -59,12 +59,12 @@
 - Synergy vs. anti-synergy design
 - Information horizon (perfect, imperfect, hidden)
 
-## Motivation and Engagement Dynamics
+## Motivation Dynamics
 
 - Intrinsic vs. extrinsic motivation balance
 - Autonomy, competence, and relatedness loops
 - Curiosity gaps and intrinsic discovery
 - Variable-ratio rewards / reward schedules
-- Progression gating / ability gating
+- Hard gating vs. soft gating (binary key, ability, or progression locks vs. permeable friction from high threat, attrition, or knowledge barriers)
 - Intentional friction vs. accidental tedium
 - Failure states, recovery loops, and stakes calibration

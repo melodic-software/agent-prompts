@@ -1,6 +1,6 @@
 # Game VFX
 
-## Particle Simulation and Emitters
+## Particle Simulation
 
 - CPU-simulated vs. GPU compute-driven particle emitters
 - Geometric emitter shapes (point, sphere, cone, edge, skinned-mesh surface)
@@ -16,7 +16,7 @@
 - Distance-cull and view-frustum particle sleep or warmup pre-roll
 - Burst vs. distance-traveled vs. rate-over-time spawn modes
 
-## VFX Shaders, Flipbooks, and Procedural Effects
+## VFX Shaders
 
 - Flipbook / sub-UV animated sprite sheets (fire, explosions, splashes)
 - Optical-flow motion-vector flipbook blending (smooth low-FPS playback)
@@ -33,7 +33,7 @@
 - Animated ground telegraph rings and area-of-effect fill indicators
 - Emissive HDR intensity curves driving controlled selective bloom
 
-## Distortion, Weather, and Environmental Destruction
+## Environmental VFX
 
 - Screen-space heat-haze and radial shockwave refraction passes
 - Layered rain, snow, and sandstorm weather sheets around the camera
@@ -48,12 +48,15 @@
 - Volumetric smoke-billow intersection and dissipation plumes
 - Screen-edge status overlays (frost creep, impact vignette, damage flash)
 
-## VFX Timing, Readability, and Performance Budgets
+## VFX Readability
 
 - Four-beat VFX timing cadence (buildup, burst, sustain, dissipation)
 - Faction and hazard color-shape silhouette language (instant threat parsing)
 - Value and luminance hierarchy separating gameplay telegraphs from ambient flair
 - Colorblind-resilient shape and pattern coding on status effects
+
+## VFX Performance Budgets
+
 - Tight cutout-mesh particle geometry (overdraw discipline on transparent cards)
 - Additive vs. alpha-blended vs. premultiplied VFX sorting hygiene
 - Half-resolution and quarter-resolution particle buffers with bilateral upsampling

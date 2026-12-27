@@ -27,10 +27,13 @@
 - Stand-in object (filmed in place of something added later, to show its light, size, and position; a stand-in on set is usually a person)
 - Lidar scan (laser measurement of a place, giving true distances and shapes)
 
-## Bodies and Models
+## Digital Doubles
 
 - Face replacement (the actor's face is put onto a stunt double's body)
 - Rotomation (a digital body is matched to a filmed person's movement, frame by frame; rotoscoping gives only a flat outline)
+
+## Scale Miniatures
+
 - Miniature and its scale (a small physical model filmed so that it looks full size; written like 1:4, and small ones fail with water and fire)
 
 ## Virtual Production
@@ -44,7 +47,7 @@
 - Color rendition (how truly a lamp or LED wall shows the colors of skin and cloth; the wall's own picture can look right anyway)
 - Final pixel (a picture from the set good enough to need no major effects work later)
 
-## Versions and Approval
+## Shot Versioning
 
 - Lineup sheet (instructions for one shot: frames, speed changes, layers, and their order)
 - Handles (spare frames before and after a shot, so the cut can still move a little)

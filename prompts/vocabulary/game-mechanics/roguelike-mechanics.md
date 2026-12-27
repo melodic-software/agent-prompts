@@ -1,6 +1,6 @@
 # Roguelike Mechanics
 
-## Run Structure, Pacing, and Modifiers
+## Run Structure
 
 - Permadeath run resets and fresh-start stakes
 - Deterministic run seeds and daily leaderboard runs
@@ -21,7 +21,7 @@
 - Run-recap telemetry and death-cause breakdowns
 - Compendiums, bestiaries, and item-discovery logs
 
-## Drafting, Synergy Pools, and Economy
+## Build Drafting
 
 - 1-of-3 reward draft choices and option scarcity
 - Reroll tokens, banishes, and option-skipping controls
@@ -40,7 +40,7 @@
 - Anti-softlock fallback rewards and guaranteed shops
 - Run-breaking power spikes vs. boss stat checks
 
-## Meta-Progression and Unlock Architecture
+## Meta-Progression
 
 - Pure zero-persistence runs vs. persistent meta-loops
 - Horizontal pool unlocks (items, biomes, characters)
