@@ -35,6 +35,10 @@ make_baseline_fixture() {
 - Prompts base: `<PROMPTS_BASE_URL>`
 - Harness adapter: `adapters/<slug>.md`
 
+## Core Invariants
+
+- **Epistemics:** Verify live state verbatim.
+
 ## Boundaries
 
 ### Ask First
@@ -45,6 +49,10 @@ make_baseline_fixture() {
 ### Never
 
 - Fabricate output.
+
+## Symptom Triage
+
+- Report missing items verbatim.
 
 ## Read When
 
@@ -112,10 +120,24 @@ EOF
 
 - `DELIVERY_MODE`: `ask-before-merge`
 
-## Ask First
+## Core Invariants
+
+- **Epistemics:** Verify live state verbatim.
+
+## Boundaries
+
+### Ask First
 
 - Destructive actions outside task scope.
 - External posts or installing host tools.
+
+### Never
+
+- Fabricate output.
+
+---
+
+## Overrides
 
 ## Task
 EOF

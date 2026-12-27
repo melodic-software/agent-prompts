@@ -16,10 +16,10 @@ expected_self_contained() {
 }
 
 extract_canonical_core_slice() {
-  local file="$1" end_heading="$2"
-  awk -v end_pat="$end_heading" '
+  local file="$1" end_a="$2" end_b="${3:-}"
+  awk -v ea="$end_a" -v eb="$end_b" '
     $0 == "## Core Invariants" { on = 1 }
-    on && $0 == end_pat { exit }
+    on && ($0 == ea || (eb != "" && $0 == eb)) { exit }
     on { print }
   ' "$file"
 }
@@ -36,12 +36,14 @@ validate_standalone_stops() {
   for stop in "${stops[@]}"; do
     if ! grep -Fxq -e "$stop" "$standalone_file"; then fail "$standalone_file missing Ask First stop from $root_file: $stop"; fi
   done
-  if grep -Fxq -e '## Core Invariants' "$root_file"; then
-    root_slice="$(extract_canonical_core_slice "$root_file" '## Symptom Triage')"
-    standalone_slice="$(extract_canonical_core_slice "$standalone_file" '---')"
-    if [[ -z "$standalone_slice" || "$root_slice" != "$standalone_slice" ]]; then
-      fail "$standalone_file Core Invariants + Boundaries drifted from $root_file (must match verbatim from '## Core Invariants' through '## Boundaries')"
-    fi
+  if ! grep -Fxq -e '## Core Invariants' "$root_file"; then
+    fail "$root_file missing '## Core Invariants' section"
+    return 0
+  fi
+  root_slice="$(extract_canonical_core_slice "$root_file" '## Symptom Triage' '## Read When')"
+  standalone_slice="$(extract_canonical_core_slice "$standalone_file" '---')"
+  if [[ -z "$root_slice" || -z "$standalone_slice" || "$root_slice" != "$standalone_slice" ]]; then
+    fail "$standalone_file Core Invariants + Boundaries drifted from $root_file (must match verbatim from '## Core Invariants' through '## Boundaries')"
   fi
 }
 

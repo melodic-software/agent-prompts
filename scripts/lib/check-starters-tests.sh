@@ -49,69 +49,15 @@ test_standalone_universal_ask_first_stops() {
     --prompts-dir "$dir/prompts"
 
   dir="$(run_case_dir standalone-core-parity-drift)"
-  cat >"$dir/prompts/ROOT.md" <<'EOF'
-# Operating Rules
-
-## Loading
-
-- Prompts base: `<PROMPTS_BASE_URL>`
-- Harness adapter: `adapters/<slug>.md`
-
-## Core Invariants
-
-- **Epistemics:** Verify live state verbatim.
-
-## Boundaries
-
-### Ask First
-
-- Destructive actions outside task scope.
-
-### Never
-
-- Fabricate output.
-
-## Symptom Triage
-
-- Report missing items verbatim.
-
-## Read When
-
-| Trigger | Read |
-| :--- | :--- |
-| General | [references/guide.md](references/guide.md) |
-EOF
-  sync_fixture_self_contained "$dir"
-  cat >"$dir/starters/standalone-universal.md" <<'EOF'
-## Defaults
-
-- `DELIVERY_MODE`: `ask-before-merge`
-
-## Core Invariants
-
-- **Epistemics:** Verify live state verbatim.
-
-## Boundaries
-
-### Ask First
-
-- Destructive actions outside task scope.
-
-### Never
-
-- Fabricate output.
-
----
-
-## Overrides
-
-## Task
-EOF
-  assert_pass "standalone-universal.md matching ROOT.md Core Invariants + Boundaries passes" \
-    --prompts-dir "$dir/prompts"
-
   replace_literal_in_file "$dir/starters/standalone-universal.md" 'Verify live state verbatim.' 'Guess from memory.'
   assert_fail_match "standalone-universal.md drifting from ROOT.md Core Invariants fails" \
     "Core Invariants \+ Boundaries drifted from" \
+    --prompts-dir "$dir/prompts"
+
+  dir="$(run_case_dir root-missing-core-invariants)"
+  replace_literal_in_file "$dir/prompts/ROOT.md" '## Core Invariants' '## Core Principles'
+  sync_fixture_self_contained "$dir"
+  assert_fail_match "ROOT.md missing Core Invariants heading fails closed" \
+    "missing '## Core Invariants' section" \
     --prompts-dir "$dir/prompts"
 }
