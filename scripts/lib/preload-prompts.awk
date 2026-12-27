@@ -1,13 +1,3 @@
-function next_md_target() {
-  while (match(rest, /\]\([^)#][^)]*\)/)) {
-    md_target = substr(rest, RSTART + 2, RLENGTH - 3)
-    rest = substr(rest, RSTART + RLENGTH)
-    sub(/#.*/, "", md_target)
-    if (md_target !~ /^(http:\/\/|https:\/\/|mailto:)/ && md_target !~ /<.*>/ && md_target ~ /\.md$/) return 1
-  }
-  return 0
-}
-
 FNR == 1 {
   in_fence = 0
   in_params = 0

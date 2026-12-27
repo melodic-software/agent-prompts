@@ -83,11 +83,31 @@ trim_ws_var() {
 preload_link_caches() {
   local -a scan_md=("${ALL_MD[@]}" "${GUIDE_MD[@]}")
   ((${#scan_md[@]} > 0)) || return 0
+  local md_links_lib="$SCRIPT_DIR/lib/md-links.awk"
+  if [[ ! -r "$md_links_lib" ]]; then
+    fail "missing or unreadable markdown link helper: $md_links_lib"
+    return 0
+  fi
   local preloader="$SCRIPT_DIR/lib/preload-prompts.awk"
   if [[ ! -r "$preloader" ]]; then
     fail "missing or unreadable prompt preloader helper: $preloader"
     return 0
   fi
+  local scan_out
+  if ! scan_out="$(
+    LC_ALL=C awk \
+      -v toc_max="$TOC_SCAN_LINES" \
+      -v toc_pat="$TOC_ANCHOR_MARKER" \
+      -v emdash='—' \
+      -v e2e="$END_TO_END_DEFAULT" \
+      -v mg="$MERGE_GATE_CLAUSE" \
+      -f "$md_links_lib" \
+      -f "$preloader" "${scan_md[@]}"
+  )"; then
+    fail "prompt preloader failed ($preloader)"
+    return 0
+  fi
+  [[ -n "$scan_out" ]] || return 0
   local kind file ln target
   while IFS=$'\034' read -r kind file ln target; do
     case "$kind" in
@@ -103,25 +123,22 @@ preload_link_caches() {
       P) PARAM_LINES_CACHE[$file]+="${target}"$'\n' ;;
       *) ;;
     esac
-  done < <(
-    LC_ALL=C awk \
-      -v toc_max="$TOC_SCAN_LINES" \
-      -v toc_pat="$TOC_ANCHOR_MARKER" \
-      -v emdash='—' \
-      -v e2e="$END_TO_END_DEFAULT" \
-      -v mg="$MERGE_GATE_CLAUSE" \
-      -f "$preloader" "${scan_md[@]}"
-  )
+  done <<<"$scan_out"
 }
 
 preload_file_stats() {
   ((${#ALL_MD[@]} > 0)) || return 0
-  local line_cnt byte_cnt wc_file
+  local wc_out line_cnt byte_cnt wc_file
+  if ! wc_out="$(wc -l -c -- "${ALL_MD[@]}")"; then
+    fail "failed to collect markdown file line and byte counts"
+    return 0
+  fi
+  [[ -n "$wc_out" ]] || return 0
   while read -r line_cnt byte_cnt wc_file; do
     [[ -n "${wc_file:-}" && "$wc_file" != "total" ]] || continue
     FILE_LINES_CACHE[$wc_file]="$line_cnt"
     FILE_BYTES_CACHE[$wc_file]="$byte_cnt"
-  done < <(wc -l -c -- "${ALL_MD[@]}")
+  done <<<"$wc_out"
 }
 
 collect_linked_targets() {

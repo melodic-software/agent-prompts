@@ -734,6 +734,8 @@ test_slice_h2_srp_h3_ban_and_bullet_parens() {
   mkdir -p "$dir/bin/lib"
   cp "$VALIDATOR" "$dir/bin/check-vocabulary.sh"
   cp "$SCRIPT_DIR/lib/check-common.sh" "$dir/bin/lib/check-common.sh"
+  cp "$SCRIPT_DIR/lib/md-links.awk" "$dir/bin/lib/md-links.awk"
+  cp "$SCRIPT_DIR/lib/scan-vocab-domain.awk" "$dir/bin/lib/scan-vocab-domain.awk"
   cp "$SCRIPT_DIR/lib/scan-vocab-flows-index.awk" "$dir/bin/lib/scan-vocab-flows-index.awk"
   cp "$SCRIPT_DIR/lib/scan-vocab-flow.awk" "$dir/bin/lib/scan-vocab-flow.awk"
   cp "$REPO_ROOT/prompts/taxonomy.json" "$dir/prompts/taxonomy.json"
@@ -751,6 +753,8 @@ test_slice_h2_srp_h3_ban_and_bullet_parens() {
   mkdir -p "$dir/bin/lib"
   cp "$VALIDATOR" "$dir/bin/check-vocabulary.sh"
   cp "$SCRIPT_DIR/lib/check-common.sh" "$dir/bin/lib/check-common.sh"
+  cp "$SCRIPT_DIR/lib/md-links.awk" "$dir/bin/lib/md-links.awk"
+  cp "$SCRIPT_DIR/lib/scan-vocab-domain.awk" "$dir/bin/lib/scan-vocab-domain.awk"
   cp "$SCRIPT_DIR/lib/scan-vocab-flows-index.awk" "$dir/bin/lib/scan-vocab-flows-index.awk"
   cp "$SCRIPT_DIR/lib/scan-vocab-flow.awk" "$dir/bin/lib/scan-vocab-flow.awk"
   cp "$REPO_ROOT/prompts/taxonomy.json" "$dir/prompts/taxonomy.json"
@@ -763,6 +767,45 @@ test_slice_h2_srp_h3_ban_and_bullet_parens() {
   else
     failed=$((failed + 1))
     printf 'FAIL: broken scan-vocab-slice.awk fails closed (got exit %s)\n%s\n' "$rc" "$out" >&2
+  fi
+
+  dir="$(run_case_dir domain-scanner-missing-fails-closed)"
+  mkdir -p "$dir/bin/lib"
+  cp "$VALIDATOR" "$dir/bin/check-vocabulary.sh"
+  cp "$SCRIPT_DIR/lib/check-common.sh" "$dir/bin/lib/check-common.sh"
+  cp "$SCRIPT_DIR/lib/md-links.awk" "$dir/bin/lib/md-links.awk"
+  cp "$SCRIPT_DIR/lib/scan-vocab-slice.awk" "$dir/bin/lib/scan-vocab-slice.awk"
+  cp "$SCRIPT_DIR/lib/scan-vocab-flows-index.awk" "$dir/bin/lib/scan-vocab-flows-index.awk"
+  cp "$SCRIPT_DIR/lib/scan-vocab-flow.awk" "$dir/bin/lib/scan-vocab-flow.awk"
+  cp "$REPO_ROOT/prompts/taxonomy.json" "$dir/prompts/taxonomy.json"
+  rc=0
+  out="$("$dir/bin/check-vocabulary.sh" --prompts-dir "$dir/prompts" 2>&1)" || rc=$?
+  if ((rc != 0)) && grep -qE "missing or unreadable domain scanner helper" <<<"$out"; then
+    passed=$((passed + 1))
+    printf 'PASS: missing scan-vocab-domain.awk fails closed\n'
+  else
+    failed=$((failed + 1))
+    printf 'FAIL: missing scan-vocab-domain.awk fails closed (got exit %s)\n%s\n' "$rc" "$out" >&2
+  fi
+
+  dir="$(run_case_dir domain-scanner-broken-awk-fails-closed)"
+  mkdir -p "$dir/bin/lib"
+  cp "$VALIDATOR" "$dir/bin/check-vocabulary.sh"
+  cp "$SCRIPT_DIR/lib/check-common.sh" "$dir/bin/lib/check-common.sh"
+  cp "$SCRIPT_DIR/lib/md-links.awk" "$dir/bin/lib/md-links.awk"
+  cp "$SCRIPT_DIR/lib/scan-vocab-slice.awk" "$dir/bin/lib/scan-vocab-slice.awk"
+  cp "$SCRIPT_DIR/lib/scan-vocab-flows-index.awk" "$dir/bin/lib/scan-vocab-flows-index.awk"
+  cp "$SCRIPT_DIR/lib/scan-vocab-flow.awk" "$dir/bin/lib/scan-vocab-flow.awk"
+  cp "$REPO_ROOT/prompts/taxonomy.json" "$dir/prompts/taxonomy.json"
+  printf '{ invalid ( awk syntax\n' >"$dir/bin/lib/scan-vocab-domain.awk"
+  rc=0
+  out="$("$dir/bin/check-vocabulary.sh" --prompts-dir "$dir/prompts" 2>&1)" || rc=$?
+  if ((rc != 0)) && grep -qE "vocabulary domain scanner failed" <<<"$out"; then
+    passed=$((passed + 1))
+    printf 'PASS: broken scan-vocab-domain.awk fails closed\n'
+  else
+    failed=$((failed + 1))
+    printf 'FAIL: broken scan-vocab-domain.awk fails closed (got exit %s)\n%s\n' "$rc" "$out" >&2
   fi
 }
 

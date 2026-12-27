@@ -45,17 +45,6 @@ normalize_path_var() {
   REPLY="${prefix}${out[*]}"
 }
 
-# shellcheck disable=SC2034  # outside-limit: only the scripts that source this file read it, which ShellCheck cannot see: https://www.shellcheck.net/wiki/SC2034
-readonly AWK_NEXT_MD_TARGET='
-  function next_md_target() {
-    while (match(rest, /\]\([^)#][^)]*\)/)) {
-      md_target = substr(rest, RSTART + 2, RLENGTH - 3); rest = substr(rest, RSTART + RLENGTH); sub(/#.*/, "", md_target)
-      if (md_target !~ /^(http:\/\/|https:\/\/|mailto:)/ && md_target !~ /<.*>/ && md_target ~ /\.md$/) return 1
-    }
-    return 0
-  }
-'
-
 resolve_taxonomy_file() {
   local prompts_dir="${1:-}" common_dir
   if [[ -n "$prompts_dir" && -f "$prompts_dir/taxonomy.json" ]]; then

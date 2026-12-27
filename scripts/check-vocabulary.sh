@@ -115,17 +115,21 @@ preload_vocab_md_links() {
   done
   files+=("${ALL_SLICE_FILES[@]}")
   ((${#files[@]} > 0)) || return 0
+  local md_links_lib="$SCRIPT_DIR/lib/md-links.awk"
+  if [[ ! -r "$md_links_lib" ]]; then
+    fail "missing or unreadable markdown link helper: $md_links_lib"
+    return 0
+  fi
+  local scan_out
+  if ! scan_out="$(LC_ALL=C awk -v emit_md_links=1 -f "$md_links_lib" "${files[@]}")"; then
+    fail "vocabulary markdown link scanner failed ($md_links_lib)"
+    return 0
+  fi
+  [[ -n "$scan_out" ]] || return 0
   local file ln target
   while IFS=$'\034' read -r file ln target; do
     MD_LINKS_CACHE[$file]+="${ln}"$'\t'"${target}"$'\n'
-  done < <(
-    LC_ALL=C awk "$AWK_NEXT_MD_TARGET"'
-      {
-        rest = $0
-        while (next_md_target()) printf "%s\034%d\034%s\n", FILENAME, FNR, md_target
-      }
-    ' "${files[@]}"
-  )
+  done <<<"$scan_out"
 }
 
 validate_vocab_root_files() {

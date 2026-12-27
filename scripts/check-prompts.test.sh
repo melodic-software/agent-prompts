@@ -10,11 +10,16 @@ readonly VALIDATOR="$SCRIPT_DIR/check-prompts.sh"
 readonly RAW_BASE="https://raw.githubusercontent.com/melodic-software/agent-prompts/main"
 unset CHECK_PROMPTS_RAW_BASE_URL GITHUB_REPOSITORY
 
+# shellcheck source=check-test-lib.sh disable=SC1091  # outside-limit: standalone shellcheck runs without -x and cannot follow SCRIPT_DIR sources: https://www.shellcheck.net/wiki/SC1091
 source "$SCRIPT_DIR/check-test-lib.sh"
-# shellcheck source=lib/check-isolation-tests.sh
+# shellcheck source=lib/check-isolation-tests.sh disable=SC1091  # outside-limit: standalone shellcheck runs without -x and cannot follow SCRIPT_DIR sources: https://www.shellcheck.net/wiki/SC1091
 source "$SCRIPT_DIR/lib/check-isolation-tests.sh"
-# shellcheck source=lib/check-starters-tests.sh
+# shellcheck source=lib/check-starters-tests.sh disable=SC1091  # outside-limit: standalone shellcheck runs without -x and cannot follow SCRIPT_DIR sources: https://www.shellcheck.net/wiki/SC1091
 source "$SCRIPT_DIR/lib/check-starters-tests.sh"
+# shellcheck source=lib/check-preloader-tests.sh disable=SC1091  # outside-limit: standalone shellcheck runs without -x and cannot follow SCRIPT_DIR sources: https://www.shellcheck.net/wiki/SC1091
+source "$SCRIPT_DIR/lib/check-preloader-tests.sh"
+# shellcheck source=lib/check-cards-tests.sh disable=SC1091  # outside-limit: standalone shellcheck runs without -x and cannot follow SCRIPT_DIR sources: https://www.shellcheck.net/wiki/SC1091
+source "$SCRIPT_DIR/lib/check-cards-tests.sh"
 
 sync_fixture_self_contained() {
   local dir="$1"
@@ -445,20 +450,20 @@ test_broken_quick_use_raw_url() {
 test_parameter_parity_drift() {
   local dir
   dir="$(run_case_dir param-default-drift)"
-  replace_literal_in_file "$dir/tasks/sample-task/README.md" '`read-only` | `read-only`' '`apply` | `read-only`'
+  replace_literal_in_file "$dir/tasks/sample-task/README.md" "\`read-only\` | \`read-only\`" "\`apply\` | \`read-only\`"
   assert_fail_match "parameter default drift between README.md and prompt.md fails" \
     "parameter OUTPUT_MODE default drift" \
     --prompts-dir "$dir/prompts"
 
   dir="$(run_case_dir param-missing-readme)"
-  insert_after_literal_in_file "$dir/tasks/sample-task/prompt.md" '## Parameters' '- `EXTRA_FLAG`: `false`'
+  insert_after_literal_in_file "$dir/tasks/sample-task/prompt.md" '## Parameters' "- \`EXTRA_FLAG\`: \`false\`"
   assert_fail_match "parameter missing from slice README.md fails" \
     "parameter EXTRA_FLAG in .* missing from" \
     --prompts-dir "$dir/prompts"
 
   dir="$(run_case_dir param-malformed-unbackticked)"
-  replace_literal_in_file "$dir/tasks/sample-task/prompt.md" '- `OUTPUT_MODE`: `read-only`' '- `OUTPUT_MODE`: read-only'
-  replace_literal_in_file "$dir/tasks/sample-task/README.md" '| `OUTPUT_MODE` | `read-only` |' '| `OUTPUT_MODE` | apply |'
+  replace_literal_in_file "$dir/tasks/sample-task/prompt.md" "- \`OUTPUT_MODE\`: \`read-only\`" "- \`OUTPUT_MODE\`: read-only"
+  replace_literal_in_file "$dir/tasks/sample-task/README.md" "| \`OUTPUT_MODE\` | \`read-only\` |" "| \`OUTPUT_MODE\` | apply |"
   assert_fail_match "unbackticked parameter default drift fails" \
     "malformed parameter" \
     --prompts-dir "$dir/prompts"
@@ -476,8 +481,8 @@ test_host_path_in_verbatim() {
 test_end_to_end_merge_gate() {
   local dir gate='Do not merge, enable auto-merge, or join a merge queue until every required check and every review the repository runs has passed.'
   dir="$(run_case_dir end-to-end-without-merge-gate)"
-  insert_after_literal_in_file "$dir/tasks/sample-task/prompt.md" '- `OUTPUT_MODE`' '- `DELIVERY_MODE`: `end-to-end` (`end-to-end` | `ask-before-merge`)'
-  insert_after_literal_in_file "$dir/tasks/sample-task/README.md" '| `OUTPUT_MODE`' '| `DELIVERY_MODE` | `end-to-end` | `end-to-end` |'
+  insert_after_literal_in_file "$dir/tasks/sample-task/prompt.md" "- \`OUTPUT_MODE\`" "- \`DELIVERY_MODE\`: \`end-to-end\` (\`end-to-end\` | \`ask-before-merge\`)"
+  insert_after_literal_in_file "$dir/tasks/sample-task/README.md" "| \`OUTPUT_MODE\`" "| \`DELIVERY_MODE\` | \`end-to-end\` | \`end-to-end\` |"
   assert_fail_match "task defaulting to end-to-end without the merge gate fails" \
     "defaults to end-to-end without the merge gate" \
     --prompts-dir "$dir/prompts"
@@ -899,61 +904,6 @@ test_guides_safety_and_links() {
     --guides-dir "$alt_guides"
 }
 
-add_cards_fixture() {
-  local dir="$1"
-  mkdir -p "$dir/prompts/cards"
-  cat >"$dir/prompts/cards/README.md" <<'EOF'
-# Injectable Prompt Cards
-
-| Stage | Card | Title | When to Use | Deep Owner |
-| :--- | :--- | :--- | :--- | :--- |
-| `0 Discover` | [ground-truth.md](ground-truth.md) | Empirical grounding | Decisions and research | [ROOT.md](../ROOT.md) |
-EOF
-  cat >"$dir/prompts/cards/ground-truth.md" <<'EOF'
-Ground every decision in verifiable evidence:
-
-- Inspect live files, outputs, and official primary sources before acting.
-- Mark unchecked claims `UNVERIFIED`.
-EOF
-}
-
-test_cards_slice_validation() {
-  local dir
-  dir="$(run_case_dir cards-valid-pass)"
-  add_cards_fixture "$dir"
-  assert_pass "valid prompts/cards catalog and atomic card pass without a ROOT.md link" \
-    --prompts-dir "$dir/prompts"
-
-  dir="$(run_case_dir cards-orphan-fail)"
-  add_cards_fixture "$dir"
-  printf 'Stay focused:\n\n- Keep scope tight.\n' >"$dir/prompts/cards/unlisted.md"
-  assert_fail_match "orphan card not listed in prompts/cards/README.md fails" \
-    "orphan card not cataloged" \
-    --prompts-dir "$dir/prompts"
-
-  dir="$(run_case_dir cards-invalid-stage-fail)"
-  add_cards_fixture "$dir"
-  sed -i 's/`0 Discover`/`9 Unknown`/' "$dir/prompts/cards/README.md"
-  assert_fail_match "invalid card stage fails catalog check" \
-    "invalid card stage" \
-    --prompts-dir "$dir/prompts"
-
-  dir="$(run_case_dir cards-em-dash-fail)"
-  add_cards_fixture "$dir"
-  printf '\n- Keep prose crisp—zero filler.\n' >>"$dir/prompts/cards/ground-truth.md"
-  assert_fail_match "em-dash inside card payload fails" \
-    "em-dash not permitted in card payload" \
-    --prompts-dir "$dir/prompts"
-
-  dir="$(run_case_dir cards-word-cap-fail)"
-  add_cards_fixture "$dir"
-  printf 'Word %.0s' {1..100} >"$dir/prompts/cards/ground-truth.md"
-  printf '\n' >>"$dir/prompts/cards/ground-truth.md"
-  assert_fail_match "card exceeding concise word cap fails" \
-    "word concise cap" \
-    --prompts-dir "$dir/prompts"
-}
-
 main() {
   make_baseline_fixture "$FIXTURE_TEMPLATE"
 
@@ -990,6 +940,7 @@ main() {
   test_guides_catalog_and_boundary_exemption
   test_guides_safety_and_links
   test_cards_slice_validation
+  test_preloader_fails_closed
 
   finish_tests
 }
