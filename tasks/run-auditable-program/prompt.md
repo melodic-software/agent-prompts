@@ -1,0 +1,53 @@
+## Parameters
+
+- `PROGRAM_GOAL`: `<describe multi-phase goal and falsifiable done predicate>` (ambitious migration, multi-part change, or unattended program)
+- `LOG_PATH`: `decisions.tsv` (`decisions.tsv` or `.audit/<task-slug>.tsv` for concurrent runs)
+- `COMMIT_TRAIL`: `auto` (`auto` | `local-only` | `commit`)
+- `OUTPUT_MODE`: `plan-then-execute` (`plan-then-execute` | `plan-only` | `execute`)
+- `HARNESS_OVERLAY`: `auto` (`auto` | `none` | explicit overlay path or URL — if this prompt was loaded from a local checkout or remote starter alongside `harnesses/<slug>.md`, apply the matching runtime overlay; on raw copy-paste into an unrelated repository, do not search the target repository for `harnesses/` and instead use your runtime's native isolated worktrees, workspace-scoped transcript inspection, and independent cross-family review capabilities directly)
+
+## Prompt
+
+Design and run an auditable multi-phase workflow for `PROGRAM_GOAL` that calibrates rigor to blast radius, executes units through a hypothesis loop, and records an append-only decision trail at `LOG_PATH` so a human can step away and audit every step afterward. Under `plan-only`, stop after Phase B without modifying code; under `plan-then-execute`, checkpoint the Phase A/B framing and designed phase list before starting a multi-hour run; under `execute`, proceed directly once framing is grounded.
+
+### Phase A: Frame
+
+Ground on live repository state before committing to execution. Do not start edits until you state:
+
+- **Falsifiable done predicate:** A concrete, observable condition on the real product that proves `PROGRAM_GOAL` is complete.
+- **Quantified scope and blockers:** Rough unit count, effort estimate, and concrete blockers discovered during grounding.
+- **Blast-radius-calibrated rigor:** Biased high for one-way doors and wide blast radius, lighter for reversible low-stakes steps. Express rigor strictly as concrete gates and artifacts, never effort prose ("try harder").
+- **Checkpoint:** Present framing and tradeoffs once before committing to a multi-hour run; bounded reversible work may proceed without unnecessary stops.
+
+### Phase B: Design the Workflow
+
+- Decompose `PROGRAM_GOAL` into atomic, independently landable units ordered riskiest-unknown-first, placing scaffolding and verification ahead of feature or migration edits.
+- Build the verification harness and capture pre-change baseline measurements before editing code so later checks read as old value vs. new value.
+- Reserve deep multi-option design exploration for one-way-door architecture decisions; skip speculative redesigns for concrete mechanical work whose shape is already clear.
+- Parallelize only across clean seams, giving each concurrent worker its own isolated worktree or branch and matching reasoning depth to unit difficulty; avoid over-fanning.
+- Write out the designed phase list for review, then weave Phase D decision-trail rows into each step as it lands rather than backfilling the log at the end.
+
+### Phase C: Run the Hypothesis Loop
+
+- Treat each unit as an experiment: state the hypothesis, make the smallest justified change, measure against the predicate on the real artifact, and keep the change if it advances or revert it if it does not. Verify each unit before starting the next instead of batching checks at the end.
+- Inspect real artifacts directly rather than trusting self-reports; when a check passes unexpectedly easily, question the observation method before trusting the system.
+- Record every verification verdict as `VERIFIED`, `NOT VERIFIED`, or `INCONCLUSIVE`. `INCONCLUSIVE` is not a pass. Never relax the completion predicate or hide a negative result.
+- Pair delegated work with an independent verification check. If a worker games a gate, reset the worktree and tighten the contract; if a gate itself is broken, fix the gate in its own isolated change rather than routing around it.
+
+### Phase D: Maintain the Append-Only Decision Trail
+
+Maintain a single canonical single-line TSV file at `LOG_PATH` with columns `ts`, `phase`, `decision`, `why`, `evidence`, `result`:
+
+- **Cell hygiene:** Use ISO8601 UTC timestamps in `ts`. Keep every cell single-line (strip stray tabs and newlines). Guard against spreadsheet formula injection by prefixing any cell beginning with `=`, `+`, `-`, or `@` with a leading single quote (`'`).
+- **Plain speech and pointer evidence:** Write `decision` and `why` in concrete, plain words without jargon tags. Keep `evidence` as verifiable pointers (`commit SHA`, PR number, `file:line`, or committed script, artifact, trace, or screenshot path), never prose paragraphs; prefer evidence produced by committed scripts over one-off manual checks.
+- **What to log:** Record substantive decision points and checkpoints—forks chosen, units completed with verification results, pivots or reverts with triggers, surfaced blockers, gate fixes, and one row per loop iteration. Skip trivial actions.
+- **Run boundaries (`start` rows):** One conversation (including later turns) is one run; a pickup, replacement agent, or new session starts a new run. Before appending to an existing log, inspect its tail; if prior rows exist or another run wrote since, begin this run's stretch with `phase = start`, naming the prior non-owned `ts` range in `decision` and this run's identifier in `evidence`. Use `phase = start` for nothing else.
+- **Append-only discipline:** Never edit or delete prior rows. Supersede mistakes or changed calls by appending a new row explaining what changed with resolving evidence.
+- **Commit policy (`COMMIT_TRAIL`):** Under `local-only`, leave `LOG_PATH` untracked; under `commit`, commit `LOG_PATH` with the change; under `auto`, keep routine trails local and commit `LOG_PATH` when the run is ambitious enough that a reviewer needs the trail alongside the diff to trust the result.
+
+### Phase E: Verify, Audit Transcripts, and Hand Back
+
+1. **Whole-product verification and encoding:** Verify the full result against the Phase A predicate on the real product (not only the test harness), and encode recurring corrections as executable gates, lint rules, checks, or scripts.
+2. **Raw transcript audit:** Before handing back, read only this run's raw transcripts inside the active workspace (never scanning unrelated projects) and walk every stretch of rows written by this run (from log creation or each `start` row to the next run's `start` row). Confirm every row maps to a real decision or action, every evidence pointer resolves and proves the claim, and every material fork, pivot, or abandoned approach is logged. Never edit or delete history—append superseding rows for any gap, invented row, or broken pointer.
+3. **Cross-family attention review:** Spawn an independent reviewer on a different model family or vendor than the executing agent (self-review is not a substitute) to inspect `LOG_PATH` alongside this run's transcript and flag weak or absent evidence, skipped or unproven verification claims, hindsight risks (premature choices, scope creep, papering over symptoms), or gaps a casual skim would miss.
+4. **Handback report:** Present the designed playbook, chosen rigor level and rationale, `LOG_PATH` (and whether committed), predicate verification status, and open items. End every run that produced a trail with an **Attention** section whose first line names the reviewer (`reviewed by <reviewer-family-or-model>`), followed by flagged rows or moments—or `No flags` when none exist (never substituting the reviewer label for `No flags`).
