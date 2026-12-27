@@ -34,7 +34,7 @@ Fetch and follow verbatim (complete raw text, no summarization or filtering):
 
 ## Execution Notes
 
-- **Short-circuit clean repositories:** When a repository has zero surviving prose after Step 2 (or only concise unencodable operational/security guardrails in a single short file), exit cleanly after Step 2 without spending tokens on an ablation.
+- **Short-circuit clean repositories:** When zero prose survives Step 2 — or when the only survivors after Step 2 are concise unencodable operational, security, or policy guardrails in a single short file — exit cleanly after Step 2 without spending tokens on an ablation.
 - **Multi-repository gardening sweeps:** When fanning out across multiple repositories in parallel, parallelize at the repository boundary while keeping each repository's ablation replicates strictly isolated per arm with sanitized workspace names and no shared board across replicates.
 
 ## Harness Overlays
