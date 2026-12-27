@@ -112,11 +112,11 @@ function hasStorageEnforcedAuthority(sentences) {
   let hasLinkedStorageEnforcement = false;
 
   for (const sentence of sentences) {
-    if (WORKER_LOCAL_ONLY_PATTERN.test(sentence)) {
+    const storageEnforcement = sentenceHasAffirmativeStorageEnforcement(sentence);
+    if (WORKER_LOCAL_ONLY_PATTERN.test(sentence) && !storageEnforcement) {
       continue;
     }
     const authority = sentenceHasAffirmativeAuthority(sentence);
-    const storageEnforcement = sentenceHasAffirmativeStorageEnforcement(sentence);
     if (authority && storageEnforcement) {
       return true;
     }
