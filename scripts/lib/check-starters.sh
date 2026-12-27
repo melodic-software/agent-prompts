@@ -1,0 +1,90 @@
+# shellcheck shell=bash
+
+readonly PROMPTS_BASE_PLACEHOLDER='<PROMPTS_BASE_URL>'
+readonly SELF_CONTAINED_FOOTER=$'\n---\n\n## Task\n\n<your task, goal, or question>\n'
+readonly ASK_FIRST_HEADING='### Ask First'
+
+starters=0
+declare -a STARTER_FILES=()
+
+expected_self_contained() {
+  local root_file="$1" raw_prompts_url="$2" line
+  while IFS= read -r line || [[ -n "$line" ]]; do
+    printf '%s\n' "${line//"$PROMPTS_BASE_PLACEHOLDER"/"$raw_prompts_url"}"
+  done <"$root_file"
+  printf '%s' "$SELF_CONTAINED_FOOTER"
+}
+
+extract_canonical_core_slice() {
+  local file="$1" end_a="$2" end_b="${3:-}"
+  awk -v ea="$end_a" -v eb="$end_b" '
+    $0 == "## Core Invariants" { on = 1 }
+    on && ($0 == ea || (eb != "" && $0 == eb)) { exit }
+    on { print }
+  ' "$file"
+}
+
+validate_standalone_stops() {
+  local root_file="$1" standalone_file="$2" stop root_slice standalone_slice
+  local -a stops=()
+  [[ -f "$standalone_file" ]] || return 0
+  mapfile -t stops < <(HEADING="$ASK_FIRST_HEADING" awk '/^#/ { in_section = ($0 == ENVIRON["HEADING"]); next } in_section && /^- /' "$root_file")
+  if ((${#stops[@]} == 0)); then
+    fail "$root_file has no Ask First stops under '$ASK_FIRST_HEADING'"
+    return 0
+  fi
+  for stop in "${stops[@]}"; do
+    if ! grep -Fxq -e "$stop" "$standalone_file"; then fail "$standalone_file missing Ask First stop from $root_file: $stop"; fi
+  done
+  if ! grep -Fxq -e '## Core Invariants' "$root_file"; then
+    fail "$root_file missing '## Core Invariants' section"
+    return 0
+  fi
+  root_slice="$(extract_canonical_core_slice "$root_file" '## Symptom Triage' '## Read When')"
+  standalone_slice="$(extract_canonical_core_slice "$standalone_file" '---')"
+  if [[ -z "$root_slice" || -z "$standalone_slice" || "$root_slice" != "$standalone_slice" ]]; then
+    fail "$standalone_file Core Invariants + Boundaries drifted from $root_file (must match verbatim from '## Core Invariants' through '## Boundaries')"
+  fi
+}
+
+validate_starters() {
+  local starters_dir="$1" root_file="$2" catalog_filename="$3" starters_dirname="$4" slug_md_re="$5"
+  local self_contained_filename="$6" standalone_universal_filename="$7" raw_repo_base_url="$8" default_prompts_dir="$9"
+  [[ -n "$starters_dir" ]] || return 0
+  local starters_readme f rel self_contained_file
+  starters_readme="$starters_dir/$catalog_filename"
+  local -A starter_catalog_targets=()
+  if [[ -f "$starters_readme" ]]; then collect_linked_targets "$starters_readme" "$starters_dir" starter_catalog_targets; fi
+  local -a all_starter_files=()
+  mapfile -t all_starter_files < <(find "$starters_dir" -type f | LC_ALL=C sort)
+  for f in "${all_starter_files[@]}"; do
+    rel="${f#"$starters_dir"/}"
+    case "$rel" in
+      "$catalog_filename") continue ;;
+      */*) fail "nested starter path not permitted (expected ${starters_dirname}/<slug>.md): $f" ;;
+      *)
+        if [[ ! "$rel" =~ $slug_md_re ]]; then
+          fail "unexpected starter file (expected ${catalog_filename} or lowercase hyphenated <slug>.md): $f"
+          continue
+        fi
+        STARTER_FILES+=("$f")
+        starters=$((starters + 1))
+        normalize_path_var "$f"
+        if [[ -f "$starters_readme" && -z "${starter_catalog_targets[$REPLY]:-}" ]]; then fail "starter not cataloged in $starters_readme: $f"; fi
+        validate_raw_urls_in_file "$f" "starter"
+        ;;
+    esac
+  done
+  if ((starters > 0)) && [[ ! -f "$starters_readme" ]]; then fail "missing starters catalog: $starters_readme"; fi
+  self_contained_file="$starters_dir/$self_contained_filename"
+  if [[ -f "$self_contained_file" ]]; then
+    local expected_sc
+    expected_sc="$(expected_self_contained "$root_file" "$raw_repo_base_url/$default_prompts_dir")"
+    if ! cmp -s "$self_contained_file" <(printf '%s\n' "$expected_sc"); then
+      fail "$self_contained_file drifted from $root_file (must match $root_file with $PROMPTS_BASE_PLACEHOLDER substituted plus exact task footer)"
+    fi
+  else
+    fail "missing self-contained starter: $self_contained_file"
+  fi
+  validate_standalone_stops "$root_file" "$starters_dir/$standalone_universal_filename"
+}

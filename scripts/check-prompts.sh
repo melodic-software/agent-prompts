@@ -7,6 +7,8 @@ SCRIPT_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
 readonly SCRIPT_DIR
 # shellcheck source=lib/check-common.sh
 source "$(dirname -- "$(readlink -f -- "${BASH_SOURCE[0]}")")/lib/check-common.sh"
+# shellcheck source=lib/check-starters.sh
+source "$(dirname -- "$(readlink -f -- "${BASH_SOURCE[0]}")")/lib/check-starters.sh"
 
 readonly ROOT_MAX_LINES=150 ROOT_TARGET_LINES=120 SPOKE_MAX_LINES=500 TOC_REQUIRED_LINES=100 ADAPTER_TARGET_LINES=100 TOC_SCAN_LINES=40 TOC_MIN_LINKS=3
 readonly ROOT_MAX_BYTES=8000 SPOKE_MAX_BYTES=12000 STANDALONE_MAX_BYTES=4800 CARD_MAX_WORDS=95
@@ -14,11 +16,9 @@ readonly ROOT_MAX_BYTES=8000 SPOKE_MAX_BYTES=12000 STANDALONE_MAX_BYTES=4800 CAR
 readonly DEFAULT_PROMPTS_DIR="prompts" ROOT_FILENAME="ROOT.md" CATALOG_FILENAME="README.md" VOCAB_DIRNAME="vocabulary" CARDS_DIRNAME="cards" GUIDES_DIRNAME="guides"
 readonly ADAPTERS_DIRNAME="adapters" ADAPTER_TEMPLATE_FILENAME="_template.md" STARTERS_DIRNAME="starters" SELF_CONTAINED_FILENAME="self-contained.md" STANDALONE_UNIVERSAL_FILENAME="standalone-universal.md"
 readonly TASKS_DIRNAME="tasks" TASK_HARNESSES_DIRNAME="harnesses" TASK_PROMPT_FILENAME="prompt.md" TASK_VERBATIM_FILENAME="verbatim.md"
-readonly PROMPTS_BASE_PLACEHOLDER='<PROMPTS_BASE_URL>'
 readonly RAW_REPO_BASE_URL="https://raw.githubusercontent.com/melodic-software/agent-prompts/main"
-readonly SELF_CONTAINED_FOOTER=$'\n---\n\n## Task\n\n<your task, goal, or question>\n'
 
-readonly ASK_FIRST_HEADING='### Ask First' MERGE_GATE_CLAUSE='Do not merge, enable auto-merge, or join a merge queue until every required check and every review the repository runs has passed'
+readonly MERGE_GATE_CLAUSE='Do not merge, enable auto-merge, or join a merge queue until every required check and every review the repository runs has passed'
 readonly END_TO_END_DEFAULT='- `DELIVERY_MODE`: `end-to-end`'
 
 readonly TOC_ANCHOR_MARKER='](#' ADAPTER_FORBIDDEN_LINK='](adapters/<slug>.md)'
@@ -49,7 +49,7 @@ ADAPTERS_EXPLICIT=0 STARTERS_EXPLICIT=0 TASKS_EXPLICIT=0 GUIDES_EXPLICIT=0 PROMP
 DENY_FILE="${CHECK_PROMPTS_DENY_FILE:-}"
 pointers=0 unresolved=0 adapters=0 starters=0 tasks=0 root_lines=0 target_resolved=0 target_is_file=0
 
-declare -a PROMPTS_MD=() ADAPTER_MD=() STARTER_MD=() STARTER_FILES=() TASK_MD=() GUIDE_MD=()
+declare -a PROMPTS_MD=() ADAPTER_MD=() STARTER_MD=() TASK_MD=() GUIDE_MD=()
 declare -a TASK_PROMPT_MD=() TASK_HARNESS_MD=() ALL_MD=()
 declare -A MD_LINKS_CACHE=() BT_PATHS_CACHE=() TOC_COUNT_CACHE=() TASK_FILE_ROLE=()
 
@@ -61,7 +61,7 @@ Checks operating prompts (${DEFAULT_PROMPTS_DIR}/) and optional sibling ${ADAPTE
   1. Markdown, backticked .md, and raw ${RAW_REPO_BASE_URL}/... pointers resolve (unresolved = 0).
   2. Core spokes link in 1 hop from ${ROOT_FILENAME} (orphans = 0, chains = 0); ${VOCAB_DIRNAME}/ permits at most 1 concise ${ROOT_FILENAME} pointer to ${VOCAB_DIRNAME}/${CATALOG_FILENAME} (never deeper ${VOCAB_DIRNAME}/ targets), with controlled 3-hop ${VOCAB_DIRNAME}/${CATALOG_FILENAME} -> ${VOCAB_DIRNAME}/<domain>/${CATALOG_FILENAME} -> atomic ${VOCAB_DIRNAME}/<domain>/<slug>.md + Presets.
   3. Adapters use registered slugs, chains = 0, catalog entry in ${ADAPTERS_DIRNAME}/${CATALOG_FILENAME}, and ${ADAPTER_LOAD_TOKEN} in ${ROOT_FILENAME}.
-  4. Starters are cataloged in ${STARTERS_DIRNAME}/${CATALOG_FILENAME}, sync ${SELF_CONTAINED_FILENAME}, and keep ${STANDALONE_UNIVERSAL_FILENAME} leak-free with every ${ROOT_FILENAME} Ask First stop.
+  4. Starters are cataloged in ${STARTERS_DIRNAME}/${CATALOG_FILENAME}, sync ${SELF_CONTAINED_FILENAME}, and keep ${STANDALONE_UNIVERSAL_FILENAME} leak-free with exact ${ROOT_FILENAME} Core Invariants + Boundaries parity.
   5. Task slices follow allowed files, catalog/Category/Slot sets, README<->${TASK_PROMPT_FILENAME} param parity, the merge gate on end-to-end defaults, and ${TASK_HARNESSES_DIRNAME}/ isolation; ${GUIDES_DIRNAME}/ catalog stays linked and exempt from agent prose checks.
   6. ${ROOT_FILENAME} <= ${ROOT_MAX_LINES} lines (notice > ${ROOT_TARGET_LINES}); files <= ${SPOKE_MAX_LINES} lines (notice > ${ADAPTER_TARGET_LINES}); TOC required > ${TOC_REQUIRED_LINES} lines; ${ROOT_FILENAME} <= ${ROOT_MAX_BYTES} bytes, ${STANDALONE_UNIVERSAL_FILENAME} <= ${STANDALONE_MAX_BYTES} bytes, and each reference or workflow <= ${SPOKE_MAX_BYTES} bytes.
   7. Zero all-caps shouting markers (IMPORTANT, MUST, NEVER, CRITICAL, ALWAYS, REQUIRED, MANDATORY, STRICTLY, ESSENTIAL) outside ${TASK_VERBATIM_FILENAME}.
@@ -185,14 +185,6 @@ resolve_repo_target() {
     target_resolved=1
   fi
   return 0
-}
-
-expected_self_contained() {
-  local raw_prompts_url="$1" line
-  while IFS= read -r line || [[ -n "$line" ]]; do
-    printf '%s\n' "${line//"$PROMPTS_BASE_PLACEHOLDER"/"$raw_prompts_url"}"
-  done <"$ROOT_FILE"
-  printf '%s' "$SELF_CONTAINED_FOOTER"
 }
 
 usage_err() {
@@ -573,60 +565,6 @@ validate_adapters() {
   if grep -Fq "$ADAPTER_FORBIDDEN_LINK" "$ROOT_FILE"; then fail "$ROOT_FILE must use backticked $ADAPTER_LOAD_TOKEN instead of a Markdown link with <...>"; fi
 }
 
-validate_standalone_stops() {
-  local standalone_file="$STARTERS_DIR/$STANDALONE_UNIVERSAL_FILENAME" stop
-  local -a stops=()
-  [[ -f "$standalone_file" ]] || return 0
-  mapfile -t stops < <(HEADING="$ASK_FIRST_HEADING" awk '/^#/ { in_section = ($0 == ENVIRON["HEADING"]); next } in_section && /^- /' "$ROOT_FILE")
-  if ((${#stops[@]} == 0)); then
-    fail "$ROOT_FILE has no Ask First stops under '$ASK_FIRST_HEADING'"
-    return 0
-  fi
-  for stop in "${stops[@]}"; do
-    if ! grep -Fxq -e "$stop" "$standalone_file"; then fail "$standalone_file missing Ask First stop from $ROOT_FILE: $stop"; fi
-  done
-}
-
-validate_starters() {
-  [[ -n "$STARTERS_DIR" ]] || return 0
-  local starters_readme f rel self_contained_file
-  starters_readme="$STARTERS_DIR/$CATALOG_FILENAME"
-  local -A starter_catalog_targets=()
-  if [[ -f "$starters_readme" ]]; then collect_linked_targets "$starters_readme" "$STARTERS_DIR" starter_catalog_targets; fi
-  local -a all_starter_files=()
-  mapfile -t all_starter_files < <(find "$STARTERS_DIR" -type f | LC_ALL=C sort)
-  for f in "${all_starter_files[@]}"; do
-    rel="${f#"$STARTERS_DIR"/}"
-    case "$rel" in
-      "$CATALOG_FILENAME") continue ;;
-      */*) fail "nested starter path not permitted (expected ${STARTERS_DIRNAME}/<slug>.md): $f" ;;
-      *)
-        if [[ ! "$rel" =~ $SLUG_MD_RE ]]; then
-          fail "unexpected starter file (expected ${CATALOG_FILENAME} or lowercase hyphenated <slug>.md): $f"
-          continue
-        fi
-        STARTER_FILES+=("$f")
-        starters=$((starters + 1))
-        normalize_path_var "$f"
-        if [[ -f "$starters_readme" && -z "${starter_catalog_targets[$REPLY]:-}" ]]; then fail "starter not cataloged in $starters_readme: $f"; fi
-        validate_raw_urls_in_file "$f" "starter"
-        ;;
-    esac
-  done
-  if ((starters > 0)) && [[ ! -f "$starters_readme" ]]; then fail "missing starters catalog: $starters_readme"; fi
-  self_contained_file="$STARTERS_DIR/$SELF_CONTAINED_FILENAME"
-  if [[ -f "$self_contained_file" ]]; then
-    local expected_sc
-    expected_sc="$(expected_self_contained "$RAW_REPO_BASE_URL/$DEFAULT_PROMPTS_DIR")"
-    if ! cmp -s "$self_contained_file" <(printf '%s\n' "$expected_sc"); then
-      fail "$self_contained_file drifted from $ROOT_FILE (must match $ROOT_FILE with $PROMPTS_BASE_PLACEHOLDER substituted plus exact task footer)"
-    fi
-  else
-    fail "missing self-contained starter: $self_contained_file"
-  fi
-  validate_standalone_stops
-}
-
 validate_task_catalog_metadata() {
   local tasks_readme="$1" line ln=0 target rest col_cat col_slot
   local catalog_row_re='^\|[[:space:]]*\[[^]]+\]\(([^)]+/README\.md)\)[[:space:]]*\|'
@@ -973,7 +911,7 @@ main() {
   validate_core_hub_and_spoke
   validate_cards
   validate_adapters
-  validate_starters
+  validate_starters "$STARTERS_DIR" "$ROOT_FILE" "$CATALOG_FILENAME" "$STARTERS_DIRNAME" "$SLUG_MD_RE" "$SELF_CONTAINED_FILENAME" "$STANDALONE_UNIVERSAL_FILENAME" "$RAW_REPO_BASE_URL" "$DEFAULT_PROMPTS_DIR"
   validate_tasks
   validate_guides
   validate_line_caps_and_toc
