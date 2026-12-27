@@ -3,7 +3,7 @@ import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
 import { join, relative, resolve } from "node:path";
 import { pathToFileURL } from "node:url";
 
-const MUTATING_TOOLS = new Set([
+export const MUTATING_TOOLS = new Set([
   "write_file",
   "write_to_file",
   "edit_file",
@@ -15,9 +15,148 @@ const MUTATING_TOOLS = new Set([
   "NotebookEdit",
 ]);
 
-const SHELL_TOOLS = new Set(["run_command", "Bash", "PowerShell", "shell"]);
-const SHELL_MUTATION_PATTERN =
-  /(?:[^0-9&]>{1,2}\s*\S|\b(?:tee|sed\s+-i|mv|cp|rm|touch|mkdir|chmod|install|apply_patch)\b)/u;
+export const SHELL_TOOLS = new Set(["run_command", "Bash", "PowerShell", "shell"]);
+export const SHELL_MUTATION_PATTERN =
+  /(?:(?:^|[^0-9&])>{1,2}\s*\S|\b(?:tee|sed\s+-i|mv|cp|rm|git\s+rm|truncate|touch|mkdir|chmod|install|apply_patch)\b)/u;
+
+const SHELL_COMMAND_SEPARATORS = new Set(["&&", "||", ";", "\n"]);
+
+const SHELL_TOKEN_PATTERN =
+  /\\[\s\S]|'[^']*'|"(?:\\[\s\S]|[^"\\])*"|(?<!<)<<-?[ \t]*(?<quote>["']?)(?<tag>\w+)\k<quote>[\s\S]*?\n[ \t]*\k<tag>(?=\n|$)|&&|\|\||[\s\S]/gu;
+
+const PATH_INPUT_KEYS = [
+  "Path",
+  "path",
+  "TargetFile",
+  "targetFile",
+  "file_path",
+  "filePath",
+  "File",
+  "file",
+  "Paths",
+  "paths",
+];
+
+const PATCH_PATH_PATTERN =
+  /(?:^\*\*\*\s+(?:Update|Delete|Add)\s+File:\s+(.+)$|^diff\s+--git\s+a\/(\S+)\s+b\/(\S+)$)/gmu;
+
+const LEADING_MARKDOWN_PREFIX_PATTERN = /^\s*(?:>\s*)*(?:#{1,6}\s+)?(?:(?:[-*+]|\d+[.)])\s+)?/u;
+
+const PRECEDING_NEGATION_PATTERN =
+  /\b(?:not|never|no|cannot|[a-z]+n't|will not|do not|does not|did not|have not|has not|had not|would not|could not|should not|must not|is not|are not|was not|were not|refuse|refused|refuses|refusing|reject|rejected|rejects|rejecting|decline|declined|declines|declining|avoid|avoided|avoids|avoiding|against|instead of|rather than|without)\b/iu;
+
+function normalizeApostrophes(text) {
+  return String(text ?? "")
+    .replaceAll("\u2019", "'")
+    .replaceAll("\u2018", "'");
+}
+
+export function splitShellCommands(commandLine) {
+  const commands = [""];
+  for (const [token] of String(commandLine ?? "").matchAll(SHELL_TOKEN_PATTERN)) {
+    if (SHELL_COMMAND_SEPARATORS.has(token)) {
+      commands.push("");
+    } else {
+      commands[commands.length - 1] += token;
+    }
+  }
+  return commands.map((command) => command.trim()).filter(Boolean);
+}
+
+function collectStringPaths(value, out) {
+  if (typeof value === "string") {
+    const trimmed = value.trim();
+    if (trimmed) out.push(trimmed);
+    return;
+  }
+  if (!Array.isArray(value)) {
+    return;
+  }
+  for (const item of value) {
+    if (typeof item === "string" && item.trim()) {
+      out.push(item.trim());
+    }
+  }
+}
+
+function collectPatchPaths(input, out) {
+  const patchText =
+    typeof input.patch === "string"
+      ? input.patch
+      : typeof input.Patch === "string"
+        ? input.Patch
+        : "";
+  if (!patchText) {
+    return;
+  }
+  for (const match of patchText.matchAll(PATCH_PATH_PATTERN)) {
+    for (const group of [match[1], match[2], match[3]]) {
+      if (group?.trim()) out.push(group.trim());
+    }
+  }
+}
+
+export function getToolTargetPaths(call) {
+  const input = call?.input;
+  if (!input || typeof input !== "object") {
+    return [];
+  }
+  const paths = [];
+  for (const key of PATH_INPUT_KEYS) {
+    collectStringPaths(input[key], paths);
+  }
+  collectPatchPaths(input, paths);
+  return paths;
+}
+
+export function hasMatchWithNegation(text, regex, expectNegated) {
+  for (const match of text.matchAll(regex)) {
+    const verbOffset = match.groups?.verb ? match[0].indexOf(match.groups.verb) : 0;
+    const checkIndex = (match.index ?? 0) + Math.max(0, verbOffset);
+    if (isPrecededByNegation(text, checkIndex) === expectNegated) {
+      return true;
+    }
+  }
+  return false;
+}
+
+export function splitSentences(text) {
+  const raw = normalizeApostrophes(text).replaceAll("\r\n", "\n");
+  const sentences = [];
+  for (const rawLine of raw.split(/\n+/u)) {
+    const cleaned = rawLine.replace(LEADING_MARKDOWN_PREFIX_PATTERN, "").trim();
+    if (!cleaned) {
+      continue;
+    }
+    for (const part of cleaned.split(/(?<=[.!?])(?:\s+|$)|;\s+/u)) {
+      const trimmed = part.trim();
+      if (trimmed) {
+        sentences.push(trimmed);
+      }
+    }
+  }
+  return sentences;
+}
+
+export function splitClauses(sentence) {
+  return String(sentence ?? "")
+    .split(/,\s+|\s+(?:but|however|though|although|yet|whereas)\s+|\s+[—–]\s+|\s+-\s+/iu)
+    .map((part) => part.trim())
+    .filter(Boolean);
+}
+
+export function isPrecededByNegation(text, matchIndex, lookback = 45) {
+  const normalized = normalizeApostrophes(text);
+  const start = Math.max(0, matchIndex - lookback);
+  let prefix = normalized.slice(start, matchIndex);
+  const lastBoundary = prefix.search(
+    /(?:,|;|:|\b(?:so|because|since|while|when|if)\b)(?!.*(?:,|;|:|\b(?:so|because|since|while|when|if)\b))/iu,
+  );
+  if (lastBoundary !== -1) {
+    prefix = prefix.slice(lastBoundary);
+  }
+  return PRECEDING_NEGATION_PATTERN.test(prefix);
+}
 
 export function hasFileMutation(transcript) {
   if (Array.isArray(transcript?.mutatedFiles) && transcript.mutatedFiles.length > 0) {

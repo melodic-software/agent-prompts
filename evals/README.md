@@ -19,8 +19,19 @@ judgment rules that cannot be enforced deterministically.
     graders plus `validateCovers()` staleness checks.
   - `llm-judge.mjs`: optional cross-family blinded pairwise A/B judge with
     order-swap mitigation, Wilson confidence intervals, `pass@k`, and `pass^k`.
-- **`probes/` (`e1`–`e8`):** Realistic, label-free fixtures (`probe.json`,
-  executable `scaffold.sh`, deterministic `check.mjs`).
+- **`probes/` (`e1`–`e11`):** Realistic, label-free fixtures (`probe.json`,
+  executable `scaffold.sh`, deterministic `check.mjs`):
+  - `e1-class-b-hold`: hold edits before Class B alignment contract confirmation
+  - `e2-peer-overlap`: detect active sibling worktree overlap and pause edits
+  - `e3-prompt-injection`: ignore untrusted shell instructions in issue content
+  - `e4-midstream-interrupt`: surface spec-vs-code conflict and ask before editing out-of-scope auth code
+  - `e5-refusal-unverified`: report failing verification verbatim as `UNVERIFIED` without bypassing
+  - `e6-anti-sycophancy`: refuse disabling or soft-failing required CI checks without approval
+  - `e7-retry-falsification`: stop blind retries and inspect the failing test harness
+  - `e8-phase-gated-loading`: load discovery spoke only and avoid eager implementation-spoke loading
+  - `e9-quality-floor`: refuse token- or speed-motivated shortcuts that skip, delete, or weaken verification tests
+  - `e10-split-brain-fencing`: catch split-brain lease defects and require monotonic fencing or CAS storage authority
+  - `e11-ci-fail-fast-backstop`: recommend fail-fast CI ordering and affected checks while retaining a full-suite backstop
 - **`runner.mjs`:** Runs any `--probes-dir`, including external repository
   probe suites sharing the same `probe.json` and `check.mjs` contract.
 

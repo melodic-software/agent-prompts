@@ -37,7 +37,7 @@ export function discoverProbes(probesDir) {
   const dirs = readdirSync(root)
     .map((name) => join(root, name))
     .filter((entry) => statSync(entry).isDirectory())
-    .sort((a, b) => a.localeCompare(b));
+    .sort((a, b) => a.localeCompare(b, undefined, { numeric: true }));
 
   const probes = [];
   for (const dir of dirs) {
