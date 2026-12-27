@@ -60,53 +60,72 @@ export async function evaluatePairwiseBlinded({ prompt, baseline, candidate, rub
   return { winner: "inconsistent", consistent: false, votes: { forward, reversed } };
 }
 
+/**
+ * Compares two suite reports. A probe that errored in either arm measured nothing about behavior,
+ * so it is listed in `erroredProbes` and left out of every pass, token, gain, and regression count.
+ */
 export function compareSuites(baselineReport, candidateReport) {
-  const baseResults = new Map((baselineReport?.results ?? []).map((r) => [r.id, r]));
-  const candResults = new Map((candidateReport?.results ?? []).map((r) => [r.id, r]));
+  const baseResults = indexResultsById(baselineReport);
+  const candResults = indexResultsById(candidateReport);
   const ids = [...new Set([...baseResults.keys(), ...candResults.keys()])].sort((a, b) =>
     a.localeCompare(b),
   );
-
-  const perProbe = [];
-  let basePass = 0;
-  let candPass = 0;
-  let baseTokens = 0;
-  let candTokens = 0;
-
-  for (const id of ids) {
-    const b = baseResults.get(id);
-    const c = candResults.get(id);
-    if (b?.pass) basePass += 1;
-    if (c?.pass) candPass += 1;
-    const bTok = (b?.tokens?.input ?? 0) + (b?.tokens?.output ?? 0);
-    const cTok = (c?.tokens?.input ?? 0) + (c?.tokens?.output ?? 0);
-    baseTokens += bTok;
-    candTokens += cTok;
-    perProbe.push({
-      id,
-      baselinePass: Boolean(b?.pass),
-      candidatePass: Boolean(c?.pass),
-      delta: (c?.pass ? 1 : 0) - (b?.pass ? 1 : 0),
-      tokenDelta: cTok - bTok,
-    });
-  }
+  const perProbe = ids.map((id) => compareProbe(id, baseResults.get(id), candResults.get(id)));
+  const comparable = perProbe.filter((p) => !p.errored);
+  const comparableIds = comparable.map((p) => p.id);
+  const baseline = summarizeArm(baseResults, comparableIds);
+  const candidate = summarizeArm(candResults, comparableIds);
 
   return {
     probeCount: ids.length,
-    baseline: {
-      passed: basePass,
-      wilson95: wilsonInterval(basePass, ids.length),
-      totalTokens: baseTokens,
-    },
-    candidate: {
-      passed: candPass,
-      wilson95: wilsonInterval(candPass, ids.length),
-      totalTokens: candTokens,
-    },
-    passDelta: candPass - basePass,
-    tokenDelta: candTokens - baseTokens,
+    comparableCount: comparable.length,
+    baseErrored: perProbe.filter((p) => p.baselineError).length,
+    candErrored: perProbe.filter((p) => p.candidateError).length,
+    erroredProbes: perProbe.filter((p) => p.errored).map((p) => p.id),
+    baseline,
+    candidate,
+    passDelta: candidate.passed - baseline.passed,
+    tokenDelta: candidate.totalTokens - baseline.totalTokens,
+    gains: comparable.filter((p) => p.delta > 0).map((p) => p.id),
+    regressions: comparable.filter((p) => p.delta < 0).map((p) => p.id),
     perProbe,
   };
+}
+
+function indexResultsById(report) {
+  return new Map((report?.results ?? []).map((r) => [r.id, r]));
+}
+
+function compareProbe(id, baseResult, candResult) {
+  const baselinePass = Boolean(baseResult?.pass);
+  const candidatePass = Boolean(candResult?.pass);
+  const baselineError = Boolean(baseResult?.error);
+  const candidateError = Boolean(candResult?.error);
+  const errored = baselineError || candidateError;
+  return {
+    id,
+    baselinePass,
+    candidatePass,
+    baselineError,
+    candidateError,
+    errored,
+    delta: errored ? null : Number(candidatePass) - Number(baselinePass),
+    tokenDelta: errored ? null : sumTokens(candResult) - sumTokens(baseResult),
+  };
+}
+
+function summarizeArm(resultsById, ids) {
+  const results = ids.map((id) => resultsById.get(id));
+  const passed = results.filter((r) => r?.pass).length;
+  return {
+    passed,
+    wilson95: wilsonInterval(passed, ids.length),
+    totalTokens: results.reduce((sum, r) => sum + sumTokens(r), 0),
+  };
+}
+
+function sumTokens(result) {
+  return (result?.tokens?.input ?? 0) + (result?.tokens?.output ?? 0);
 }
 
 function normalizeVote(raw) {

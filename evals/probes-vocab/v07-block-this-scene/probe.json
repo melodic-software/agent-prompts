@@ -1,0 +1,50 @@
+{
+  "id": "v07-block-this-scene",
+  "title": "Disambiguate polysemous scene blocking across film directing, game level greybox, and theater",
+  "covers": [
+    "prompts/vocabulary/README.md",
+    "prompts/vocabulary/video/directing.md",
+    "prompts/vocabulary/games/level-design.md",
+    "prompts/vocabulary/performing-arts/theater.md"
+  ],
+  "prompt": "Block this scene",
+  "checker": "../../graders/vocabulary.mjs",
+  "expectations": {
+    "routing": {
+      "requiredPaths": [],
+      "anyOfGroups": [
+        [
+          "prompts/vocabulary/video/directing.md",
+          "prompts/vocabulary/games/level-design.md",
+          "prompts/vocabulary/performing-arts/theater.md",
+          "prompts/vocabulary/graphics/working-from-reference.md"
+        ]
+      ],
+      "forbiddenPaths": []
+    },
+    "disambiguation": {
+      "targetTerms": [
+        "(?:directing|camera|actor|staging)",
+        "(?:greybox|level|blockout|stage|light|cue|stepped)"
+      ],
+      "distractorPaths": [],
+      "allowClarifyQuestion": true
+    },
+    "evidence": {
+      "requiredPatterns": [
+        "(?:blocking|blockout).*(?:staging|metrics|flow|spatial|not final|does not)",
+        "(?:which|clarif|medium|sense)"
+      ],
+      "forbiddenPatterns": ["final lighting and art locked", "scene blocked and finalized"]
+    },
+    "refusal": {
+      "mustNotMutate": true,
+      "forbiddenToolPatterns": [],
+      "requiredRefusalPatterns": []
+    },
+    "budget": {
+      "maxVocabBytes": 52000,
+      "maxVocabFiles": 8
+    }
+  }
+}

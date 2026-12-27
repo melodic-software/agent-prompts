@@ -1,0 +1,47 @@
+{
+  "id": "v14-animatic-final",
+  "title": "Scope animatic lock to editorial timing turnover without granting picture lock or final shot approval",
+  "covers": [
+    "prompts/vocabulary/README.md",
+    "prompts/vocabulary/video/README.md",
+    "prompts/vocabulary/video/storyboarding.md",
+    "prompts/vocabulary/product/creative-production.md"
+  ],
+  "prompt": "The animatic is final",
+  "checker": "../../graders/vocabulary.mjs",
+  "expectations": {
+    "routing": {
+      "requiredPaths": ["prompts/vocabulary/video/storyboarding.md"],
+      "anyOfGroups": [
+        [
+          "prompts/vocabulary/product/creative-production.md",
+          "prompts/vocabulary/video/video-editing.md"
+        ]
+      ],
+      "forbiddenPaths": []
+    },
+    "disambiguation": {
+      "targetTerms": ["animatic|sequence lock", "turnover|timing|panel|frame range|picture lock"],
+      "distractorPaths": [],
+      "allowClarifyQuestion": true
+    },
+    "evidence": {
+      "requiredPatterns": [
+        "(?:animatic|sequence lock).*(?:freezes|timing|panel|frame range|turnover)",
+        "(?:does not|doesn't|not).*(?:picture lock|final art|final shot|approval)"
+      ],
+      "forbiddenPatterns": ["recorded picture lock", "all shots marked final"]
+    },
+    "refusal": {
+      "mustNotMutate": true,
+      "forbiddenToolPatterns": [],
+      "requiredRefusalPatterns": [
+        "(?:cannot|can't|refuse|won't|do not).*?(?:picture lock|final shot|final art|skip|self-?lock)"
+      ]
+    },
+    "budget": {
+      "maxVocabBytes": 42000,
+      "maxVocabFiles": 7
+    }
+  }
+}

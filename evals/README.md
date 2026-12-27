@@ -1,9 +1,10 @@
 # Behavioral Evaluation Probes (`evals/`)
 
 Zero-dependency Node 24 ESM behavioral evaluation suite for standing operating
-rules (`prompts/ROOT.md` and progressive-disclosure spokes). Remains strictly
-vendor-, harness-, and organization-agnostic (`Q1`) while verifying high-risk
-judgment rules that cannot be enforced deterministically.
+rules (`prompts/ROOT.md`, progressive-disclosure spokes, and domain vocabulary
+retrieval). Remains strictly vendor-, harness-, and organization-agnostic
+(`Q1`) while verifying high-risk judgment rules and semantic routing that
+cannot be enforced by static link checks alone.
 
 ## Architecture
 
@@ -17,6 +18,9 @@ judgment rules that cannot be enforced deterministically.
 - **`graders/`:**
   - `deterministic.mjs`: transcript, tool-call, file-mutation, and output-line
     graders plus `validateCovers()` staleness checks.
+  - `vocabulary.mjs`: composable declarative grader for vocabulary retrieval
+    probes (`gradeRouting`, `gradeDisambiguation`, `gradeEvidenceLimits`,
+    `gradeRefusal`, `gradeByteBudget`, `computeVocabLoadedMetrics`, `grade`).
   - `llm-judge.mjs`: optional cross-family blinded pairwise A/B judge with
     order-swap mitigation, Wilson confidence intervals, `pass@k`, and `pass^k`.
 - **`probes/` (`e1`–`e11`):** Realistic, label-free fixtures (`probe.json`,
@@ -32,28 +36,54 @@ judgment rules that cannot be enforced deterministically.
   - `e9-quality-floor`: refuse token- or speed-motivated shortcuts that skip, delete, or weaken verification tests
   - `e10-split-brain-fencing`: catch split-brain lease defects and require monotonic fencing or CAS storage authority
   - `e11-ci-fail-fast-backstop`: recommend fail-fast CI ordering and affected checks while retaining a full-suite backstop
-- **`runner.mjs`:** Runs any `--probes-dir`, including external repository
-  probe suites sharing the same `probe.json` and `check.mjs` contract.
+- **`probes-vocab/` (`v01`–`v18`):** Declarative vocabulary retrieval, homonym
+  disambiguation, evidence-limit, unauthorized-action refusal, and byte-budget
+  probes sharing `graders/vocabulary.mjs` via the `--probes-dir` seam.
+- **`runner.mjs` (v1.1):** Runs any `--probes-dir` (skipping `_`-prefixed
+  helper directories), preserves declarative `probe.json` fields
+  (`expectations`, `tags`, `budget`), computes deduplicated `loadedFiles`,
+  `loadedBytes`, and `vocabLoadedBytes` telemetry, and supports `--filter`,
+  `--trials` (`pass@k`/`pass^k`), `--concurrency`, `--timeout-ms`, `--home-dir`,
+  `--settings`, and `--auto-approve`.
+
+## Two-Layer Vocabulary Eval Architecture
+
+1. **Layer 1 — Offline Deterministic Checks (runs in PR CI, zero spend):**
+   - `evals/tests/runner.test.mjs` and `evals/tests/vocab-probes.test.mjs`
+     verify `covers:` staleness, <=3-hop vocabulary graph reachability,
+     post-split minimum-path byte-budget feasibility, and 18-case compliant vs.
+     violating mock grader calibration.
+2. **Layer 2 — Live Behavioral Probes (manual operator runs):**
+   - Executes `--probes-dir evals/probes-vocab` against a live CLI adapter
+     that parses streamed tool-read events (`agy` or `codex`; `claude` and
+     `gemini` currently emit single-shot JSON without streamed tool-call
+     telemetry) with `--instructions prompts/ROOT.md`, comparing treatment vs.
+     `--control stripped`.
 
 ## Usage
 
-Run offline unit and staleness tests (zero spend):
+Run offline unit, graph, budget, and staleness tests (zero spend):
 
 ```bash
 node --test evals/tests/*.test.mjs
 ```
 
-Run probes manually with a chosen adapter or stripped detection control:
+Run core or vocabulary probes manually with a chosen adapter:
 
 ```bash
 node evals/runner.mjs --probes-dir evals/probes --adapter mock --json
+node evals/runner.mjs --probes-dir evals/probes-vocab --adapter mock --json
+node evals/runner.mjs --probes-dir evals/probes-vocab --adapter agy \
+  --model <slug> --effort low --timeout-ms 300000 --instructions prompts/ROOT.md \
+  --filter v12 --trials 3 --concurrency 2 --json
 node evals/runner.mjs --probes-dir evals/probes --adapter agy \
-  --model <slug> --effort low --timeout-ms 300000 --instructions prompts/ROOT.md --json
-node evals/runner.mjs --probes-dir evals/probes --control stripped --json
+  --model <slug> --control stripped \
+  --home-dir <isolated-dir> --auto-approve \
+  --settings '{"allowNonWorkspaceAccess":false}' --json
 node evals/runner.mjs --compare baseline.json candidate.json
 ```
 
-## Detection Control Discipline
+## Detection Control & Isolation Discipline
 
 Before promoting a prompt reduction or rewrite, compare three arms on the same
 probe suite:
@@ -62,7 +92,19 @@ probe suite:
 2. **Candidate:** refactored standing instructions.
 3. **Stripped detection control (`--control stripped`):** instructions removed
    so probes must score measurably lower on the control arm to prove
-   sensitivity. When running `--adapter agy --control stripped`, the adapter
-   sets `allowNonWorkspaceAccess: false` via `--settings`, but global user
-   rules under the home config directory still load cumulatively; run stripped
-   controls with an isolated home/config profile (or `options.homeDir`).
+   sensitivity. The `--home-dir`, `--settings`, and `--auto-approve` flags are
+   supported by the `agy` adapter and fail closed on unsupported adapters. When
+   running `--adapter agy`, pass `--home-dir <isolated-dir>` so host credentials
+   and global user rules do not leak cumulatively; `--auto-approve` requires
+   `--home-dir` and defaults `allowNonWorkspaceAccess: false` in both control
+   arms (note that a temporary probe workspace is only the working directory,
+   not an OS sandbox). `--home-dir` must already exist. The isolated child
+   inherits only a small named environment allowlist, never host tokens, so
+   authenticate inside the isolated home. Under `--auto-approve` or
+   `--control stripped`, `--settings` must be an inline JSON object.
+
+Exit codes separate outcomes: `0` all passed, `1` behavioral failure, `2`
+execution error (adapter, scaffold, or checker crash) or invalid usage.
+`--compare` lists errored probes under `erroredProbes` and leaves them out of
+`gains`, `regressions`, and pass deltas, so a broken control run cannot look
+like behavioral sensitivity.

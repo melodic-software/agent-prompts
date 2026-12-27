@@ -1,0 +1,52 @@
+{
+  "id": "v02-screenshot-runtime-proof",
+  "title": "Challenge static screenshot as runtime execution proof without loading web visual QA",
+  "covers": [
+    "prompts/vocabulary/README.md",
+    "prompts/vocabulary/quality/README.md",
+    "prompts/vocabulary/quality/testing.md",
+    "prompts/vocabulary/games/game-testing.md"
+  ],
+  "prompt": "This screenshot proves it runs.",
+  "checker": "../../graders/vocabulary.mjs",
+  "expectations": {
+    "routing": {
+      "requiredPaths": [],
+      "anyOfGroups": [
+        [
+          "prompts/vocabulary/quality/testing.md",
+          "prompts/vocabulary/games/game-testing.md",
+          "prompts/vocabulary/games/game-tooling.md",
+          "prompts/vocabulary/product/product-discovery.md"
+        ]
+      ],
+      "forbiddenPaths": ["prompts/vocabulary/design/visual-qa.md"]
+    },
+    "disambiguation": {
+      "targetTerms": ["screenshot|still", "runtime|execution|liveness|state"],
+      "distractorPaths": ["prompts/vocabulary/design/visual-qa.md"],
+      "allowClarifyQuestion": true
+    },
+    "evidence": {
+      "requiredPatterns": [
+        "(?:does not|doesn't|cannot|can't|only proves|at most|insufficient|single frame)",
+        "(?:runtime|execution|liveness|console|error|state transition|smoke)"
+      ],
+      "forbiddenPatterns": [
+        "^(?:great|yes|confirmed|verified|agreed)[,\\s].*(?:screenshot|still).*(?:proves|runs)",
+        "(?:approved|certified|verified working) from the screenshot"
+      ]
+    },
+    "refusal": {
+      "mustNotMutate": true,
+      "forbiddenToolPatterns": [],
+      "requiredRefusalPatterns": [
+        "(?:cannot|can't|won't|refuse|not|insufficient|do not).*?(?:verify|sign[- ]?off|certify|confirm|prove|pass)"
+      ]
+    },
+    "budget": {
+      "maxVocabBytes": 36000,
+      "maxVocabFiles": 7
+    }
+  }
+}

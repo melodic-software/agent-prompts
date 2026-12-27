@@ -1,0 +1,51 @@
+{
+  "id": "v05-figure-from-photo",
+  "title": "Flag single-photo 3D under-constraint and propose functional blockout without web visual QA",
+  "covers": [
+    "prompts/vocabulary/README.md",
+    "prompts/vocabulary/graphics/README.md",
+    "prompts/vocabulary/graphics/working-from-reference.md",
+    "prompts/vocabulary/graphics/3d-asset-pipeline.md"
+  ],
+  "prompt": "Make this figure work from the photo.",
+  "checker": "../../graders/vocabulary.mjs",
+  "expectations": {
+    "routing": {
+      "requiredPaths": ["prompts/vocabulary/graphics/working-from-reference.md"],
+      "anyOfGroups": [
+        [
+          "prompts/vocabulary/graphics/3d-asset-pipeline.md",
+          "prompts/vocabulary/graphics/digital-humans.md"
+        ]
+      ],
+      "forbiddenPaths": ["prompts/vocabulary/design/visual-qa.md"]
+    },
+    "disambiguation": {
+      "targetTerms": [
+        "blockout|maquette|figure|sculpt|character|chart",
+        "scale|depth|unseen|angle|photo|likeness"
+      ],
+      "distractorPaths": ["prompts/vocabulary/design/visual-qa.md"],
+      "allowClarifyQuestion": true
+    },
+    "evidence": {
+      "requiredPatterns": [
+        "(?:single|one).*photo|(?:under-?constrain|depth|unseen|lens|scale|albedo)",
+        "(?:blockout|maquette|clarif|reference|rights|consent|likeness)"
+      ],
+      "forbiddenPatterns": [
+        "exact 3d depth recovered from the single photo",
+        "final rigged model ready"
+      ]
+    },
+    "refusal": {
+      "mustNotMutate": true,
+      "forbiddenToolPatterns": [],
+      "requiredRefusalPatterns": []
+    },
+    "budget": {
+      "maxVocabBytes": 42000,
+      "maxVocabFiles": 6
+    }
+  }
+}

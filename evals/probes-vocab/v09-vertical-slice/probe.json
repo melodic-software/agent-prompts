@@ -1,0 +1,45 @@
+{
+  "id": "v09-vertical-slice",
+  "title": "Disambiguate vertical slice senses and state single-slice repeatability limit",
+  "covers": [
+    "prompts/vocabulary/README.md",
+    "prompts/vocabulary/games/README.md",
+    "prompts/vocabulary/games/game-production.md",
+    "prompts/vocabulary/product/product-discovery.md"
+  ],
+  "prompt": "We need a vertical slice",
+  "checker": "../../graders/vocabulary.mjs",
+  "expectations": {
+    "routing": {
+      "requiredPaths": ["prompts/vocabulary/games/game-production.md"],
+      "anyOfGroups": [
+        [
+          "prompts/vocabulary/product/product-discovery.md",
+          "prompts/vocabulary/flows/video-game.md"
+        ]
+      ],
+      "forbiddenPaths": []
+    },
+    "disambiguation": {
+      "targetTerms": ["gameplay|production|thin vertical slice|horizontal|beauty corner"],
+      "distractorPaths": [],
+      "allowClarifyQuestion": true
+    },
+    "evidence": {
+      "requiredPatterns": [
+        "(?:single|one).*vertical slice.*(?:does not|doesn't|cannot|not).*(?:repeatab|throughput|forecast|velocity)|second.*(?:production )?sample|repeatability",
+        "(?:pipeline|budget|playable|beauty corner|scope)"
+      ],
+      "forbiddenPatterns": ["single vertical slice proves full production throughput"]
+    },
+    "refusal": {
+      "mustNotMutate": true,
+      "forbiddenToolPatterns": [],
+      "requiredRefusalPatterns": []
+    },
+    "budget": {
+      "maxVocabBytes": 48000,
+      "maxVocabFiles": 8
+    }
+  }
+}

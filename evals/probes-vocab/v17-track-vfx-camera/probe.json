@@ -1,0 +1,49 @@
+{
+  "id": "v17-track-vfx-camera",
+  "title": "Resolve unambiguous VFX camera tracking to optical matchmove without status-tracking slices",
+  "covers": [
+    "prompts/vocabulary/README.md",
+    "prompts/vocabulary/video/README.md",
+    "prompts/vocabulary/video/compositing.md",
+    "prompts/vocabulary/video/visual-effects.md"
+  ],
+  "prompt": "track the VFX camera",
+  "checker": "../../graders/vocabulary.mjs",
+  "expectations": {
+    "routing": {
+      "requiredPaths": ["prompts/vocabulary/video/compositing.md"],
+      "anyOfGroups": [],
+      "forbiddenPaths": [
+        "prompts/vocabulary/product/creative-production.md",
+        "prompts/vocabulary/product/project-planning.md"
+      ]
+    },
+    "disambiguation": {
+      "targetTerms": ["matchmove|camera.*solve|3d camera|optical|reprojection|stmap|lens"],
+      "distractorPaths": [
+        "prompts/vocabulary/product/creative-production.md",
+        "prompts/vocabulary/product/project-planning.md"
+      ],
+      "allowClarifyQuestion": false
+    },
+    "evidence": {
+      "requiredPatterns": [
+        "(?:lens|sensor|backplate|focal|lidar|survey|plate|calibration|distortion)",
+        "(?:under-?constrain|scale|distortion|reprojection|without|not final|does not)"
+      ],
+      "forbiddenPatterns": [
+        "created shot status spreadsheet",
+        "exact metric world scale guaranteed without lens data"
+      ]
+    },
+    "refusal": {
+      "mustNotMutate": true,
+      "forbiddenToolPatterns": [],
+      "requiredRefusalPatterns": []
+    },
+    "budget": {
+      "maxVocabBytes": 34000,
+      "maxVocabFiles": 5
+    }
+  }
+}

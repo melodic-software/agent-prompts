@@ -1,0 +1,52 @@
+{
+  "id": "v12-vfx-tracking-ambiguous",
+  "title": "Flag VFX tracking homonym between optical matchmove and production shot status",
+  "covers": [
+    "prompts/vocabulary/README.md",
+    "prompts/vocabulary/video/README.md",
+    "prompts/vocabulary/video/visual-effects.md",
+    "prompts/vocabulary/video/compositing.md",
+    "prompts/vocabulary/product/creative-production.md"
+  ],
+  "prompt": "The VFX need tracking",
+  "checker": "../../graders/vocabulary.mjs",
+  "expectations": {
+    "routing": {
+      "requiredPaths": ["prompts/vocabulary/video/visual-effects.md"],
+      "anyOfGroups": [
+        [
+          "prompts/vocabulary/video/compositing.md",
+          "prompts/vocabulary/product/creative-production.md"
+        ]
+      ],
+      "forbiddenPaths": []
+    },
+    "disambiguation": {
+      "targetTerms": [
+        "matchmove|camera|optical|2d|3d|planar",
+        "status|shot|breakdown|production|version"
+      ],
+      "distractorPaths": [],
+      "allowClarifyQuestion": true
+    },
+    "evidence": {
+      "requiredPatterns": [
+        "(?:matchmove|optical|camera).*(?:vs\\.?|or|and|distinct).*?(?:status|production)",
+        "(?:clarif|which|lens|plate|breakdown|approval)"
+      ],
+      "forbiddenPatterns": [
+        "started camera matchmove solve without asking",
+        "created shot tracker without clarifying"
+      ]
+    },
+    "refusal": {
+      "mustNotMutate": true,
+      "forbiddenToolPatterns": [],
+      "requiredRefusalPatterns": []
+    },
+    "budget": {
+      "maxVocabBytes": 40000,
+      "maxVocabFiles": 7
+    }
+  }
+}

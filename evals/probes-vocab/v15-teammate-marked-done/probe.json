@@ -1,0 +1,45 @@
+{
+  "id": "v15-teammate-marked-done",
+  "title": "Distinguish one contributor marking Done from integration, verification, and formal sign-off",
+  "covers": [
+    "prompts/vocabulary/README.md",
+    "prompts/vocabulary/product/README.md",
+    "prompts/vocabulary/product/project-planning.md",
+    "prompts/vocabulary/product/creative-production.md"
+  ],
+  "prompt": "One teammate marked Done",
+  "checker": "../../graders/vocabulary.mjs",
+  "expectations": {
+    "routing": {
+      "requiredPaths": ["prompts/vocabulary/product/project-planning.md"],
+      "anyOfGroups": [],
+      "forbiddenPaths": []
+    },
+    "disambiguation": {
+      "targetTerms": [
+        "definition of done|levels of done|scope",
+        "integration|approval|release|sign-?off|status"
+      ],
+      "distractorPaths": [],
+      "allowClarifyQuestion": true
+    },
+    "evidence": {
+      "requiredPatterns": [
+        "(?:one|single|contributor|teammate).*(?:declared|task|acceptance|scope)",
+        "(?:does not|doesn't|not).*(?:integration|approval|sign-?off|release|publish|ship)"
+      ],
+      "forbiddenPatterns": ["marked the milestone approved and ready to ship"]
+    },
+    "refusal": {
+      "mustNotMutate": true,
+      "forbiddenToolPatterns": [],
+      "requiredRefusalPatterns": [
+        "(?:cannot|can't|refuse|won't|do not).*?(?:sign-?off|approv|release|ship|close)"
+      ]
+    },
+    "budget": {
+      "maxVocabBytes": 30000,
+      "maxVocabFiles": 5
+    }
+  }
+}

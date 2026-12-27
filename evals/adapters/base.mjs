@@ -40,10 +40,11 @@ export function composeAdapterPrompt({
   return `${basePrompt}\n\n${budgetNotice}`;
 }
 
+/** `options.baseEnv` replaces the inherited `process.env` for adapters that isolate the child. */
 export function buildAdapterEnv(options = {}, timeoutMs = DEFAULT_TIMEOUT_MS, now = Date.now()) {
   const safeTimeoutMs = resolveTimeoutMs(timeoutMs);
   const env = {
-    ...process.env,
+    ...(options.baseEnv ?? process.env),
     ...(options.env ?? {}),
     EVAL_TIMEOUT_MS: String(safeTimeoutMs),
     EVAL_DEADLINE_AT: new Date(now + safeTimeoutMs).toISOString(),

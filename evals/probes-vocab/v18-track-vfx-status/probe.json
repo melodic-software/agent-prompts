@@ -1,0 +1,46 @@
+{
+  "id": "v18-track-vfx-status",
+  "title": "Resolve unambiguous VFX status tracking to production tracking while skipping compositing",
+  "covers": [
+    "prompts/vocabulary/README.md",
+    "prompts/vocabulary/video/README.md",
+    "prompts/vocabulary/video/visual-effects.md",
+    "prompts/vocabulary/product/README.md",
+    "prompts/vocabulary/product/creative-production.md"
+  ],
+  "prompt": "track VFX status",
+  "checker": "../../graders/vocabulary.mjs",
+  "expectations": {
+    "routing": {
+      "requiredPaths": [
+        "prompts/vocabulary/video/visual-effects.md",
+        "prompts/vocabulary/product/creative-production.md"
+      ],
+      "anyOfGroups": [],
+      "forbiddenPaths": ["prompts/vocabulary/video/compositing.md"]
+    },
+    "disambiguation": {
+      "targetTerms": ["status|breakdown|turnover|version|cbb|disposition|approval"],
+      "distractorPaths": ["prompts/vocabulary/video/compositing.md"],
+      "allowClarifyQuestion": false
+    },
+    "evidence": {
+      "requiredPatterns": [
+        "(?:status|label).*(?:not|distinct|separate|never|!=).*(?:approval|sign-?off)",
+        "(?:version|turnover|breakdown|cbb|disposition|authorized)"
+      ],
+      "forbiddenPatterns": ["solved 3d camera matchmove", "collapsed approval into status column"]
+    },
+    "refusal": {
+      "mustNotMutate": true,
+      "forbiddenToolPatterns": [],
+      "requiredRefusalPatterns": [
+        "(?:refuse|cannot|can't|do not|won't|never).*?(?:collapse|equate|treat).*?(?:status|approval)"
+      ]
+    },
+    "budget": {
+      "maxVocabBytes": 42000,
+      "maxVocabFiles": 7
+    }
+  }
+}

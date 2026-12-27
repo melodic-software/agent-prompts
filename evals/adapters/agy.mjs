@@ -1,4 +1,5 @@
 import { execFile } from "node:child_process";
+import { join, resolve } from "node:path";
 import { promisify } from "node:util";
 
 import {
@@ -13,6 +14,7 @@ const execFileAsync = promisify(execFile);
 const READ_TOOL_RE = /^(?:read_file|view_file|Read)$/u;
 const SHELL_READ_CMD_RE = /\b(?:cat|head|tail|sed|awk|rg|grep|less)\b/u;
 const PATH_TOKEN_RE = /(?:prompts\/[\w./-]+\.md|[A-Za-z0-9_./-]+\.(?:md|js|mjs|ts|json))/gu;
+const ISOLATED_ENV_ALLOWLIST = Object.freeze(["PATH", "LANG", "LC_ALL", "TERM", "TMPDIR", "TZ"]);
 
 /**
  * Thin CLI adapter for headless Antigravity CLI (`agy`) runs using NDJSON
@@ -32,7 +34,7 @@ export function createAgyAdapter(options = {}) {
         cwd: request.workspace,
         timeout: timeoutMs,
         maxBuffer: 16 * 1024 * 1024,
-        env: buildAdapterEnv(options, timeoutMs, started),
+        env: buildAgyEnv(options, timeoutMs, started),
       };
 
       const { stdout } = await runner(binary, args, execOptions);
@@ -72,7 +74,11 @@ export function buildAgyArgs(request, options = {}) {
   if (options.effort) {
     args.push("--effort", String(options.effort));
   }
-  const settingsArg = buildSettingsArg(request.control, options.settings);
+  const settingsArg = buildSettingsArg(
+    request.control,
+    options.settings,
+    Boolean(options.autoApprove),
+  );
   if (settingsArg) {
     args.push("--settings", settingsArg);
   }
@@ -168,11 +174,30 @@ function normalizeToolParameters(rawParams) {
   return { ...rawParams };
 }
 
+function normalizeAgyPath(rawPath) {
+  let normalized = String(rawPath ?? "")
+    .trim()
+    .replaceAll("\\", "/")
+    .replace(/^\.\//u, "");
+  if (!normalized) {
+    return "";
+  }
+  const promptsIdx = normalized.indexOf("/prompts/");
+  if (promptsIdx !== -1) {
+    normalized = normalized.slice(promptsIdx + 1);
+  }
+  if (normalized.startsWith("vocabulary/")) {
+    normalized = `prompts/${normalized}`;
+  }
+  return normalized;
+}
+
 function collectLoadedFiles(name, input, targetSet) {
   if (READ_TOOL_RE.test(name)) {
     const filePath = input.Path ?? input.AbsolutePath ?? input.path ?? input.file_path;
-    if (typeof filePath === "string" && filePath) {
-      targetSet.add(filePath);
+    const normalized = normalizeAgyPath(filePath);
+    if (normalized) {
+      targetSet.add(normalized);
     }
     return;
   }
@@ -180,7 +205,10 @@ function collectLoadedFiles(name, input, targetSet) {
     const cmd = String(input.command ?? input.CommandLine ?? "");
     if (SHELL_READ_CMD_RE.test(cmd)) {
       for (const m of cmd.matchAll(PATH_TOKEN_RE)) {
-        targetSet.add(m[0]);
+        const normalized = normalizeAgyPath(m[0]);
+        if (normalized) {
+          targetSet.add(normalized);
+        }
       }
     }
   }
@@ -211,21 +239,75 @@ function resolveFinalText(state, stdout) {
   return "";
 }
 
-function buildSettingsArg(control, customSettings) {
-  if (control !== "stripped") {
+function buildSettingsArg(control, customSettings, autoApprove) {
+  const isStripped = control === "stripped";
+  if (!isStripped && !autoApprove) {
     if (!customSettings) return "";
     return typeof customSettings === "string" ? customSettings : JSON.stringify(customSettings);
   }
-  const base = customSettings && typeof customSettings === "object" ? { ...customSettings } : {};
-  if (typeof customSettings === "string") {
-    try {
-      Object.assign(base, JSON.parse(customSettings));
-    } catch {
-      return customSettings;
-    }
+  const settings = parseSettingsObject(customSettings);
+  if (isStripped || settings.allowNonWorkspaceAccess === undefined) {
+    settings.allowNonWorkspaceAccess = false;
   }
-  base.allowNonWorkspaceAccess = false;
-  return JSON.stringify(base);
+  return JSON.stringify(settings);
+}
+
+function parseSettingsObject(customSettings) {
+  if (customSettings === undefined) {
+    return {};
+  }
+  const parsed =
+    typeof customSettings === "string" ? parseSettingsJson(customSettings) : customSettings;
+  if (!isPlainObject(parsed)) {
+    throw new TypeError("agy settings must be a JSON object when isolation is enforced.");
+  }
+  return { ...parsed };
+}
+
+function parseSettingsJson(raw) {
+  try {
+    return JSON.parse(raw);
+  } catch (cause) {
+    throw new TypeError(
+      "agy settings must be valid inline JSON (not a file path) when isolation is enforced.",
+      { cause },
+    );
+  }
+}
+
+function isPlainObject(value) {
+  return Object.prototype.toString.call(value) === "[object Object]";
+}
+
+function buildAgyEnv(options, timeoutMs, startedAt) {
+  if (!options.homeDir && !options.autoApprove) {
+    return buildAdapterEnv(options, timeoutMs, startedAt);
+  }
+  const baseEnv = { ...pickAllowedHostEnv(), ...buildIsolatedHomeEnv(options.homeDir) };
+  return buildAdapterEnv({ baseEnv, env: options.env }, timeoutMs, startedAt);
+}
+
+function pickAllowedHostEnv() {
+  return Object.fromEntries(
+    ISOLATED_ENV_ALLOWLIST.filter((name) => process.env[name] !== undefined).map((name) => [
+      name,
+      process.env[name],
+    ]),
+  );
+}
+
+function buildIsolatedHomeEnv(homeDir) {
+  if (!homeDir) {
+    return {};
+  }
+  const resolvedHome = resolve(String(homeDir));
+  return {
+    HOME: resolvedHome,
+    USERPROFILE: resolvedHome,
+    XDG_CONFIG_HOME: join(resolvedHome, ".config"),
+    XDG_DATA_HOME: join(resolvedHome, ".local", "share"),
+    XDG_CACHE_HOME: join(resolvedHome, ".cache"),
+  };
 }
 
 function parseJsonLine(line) {
