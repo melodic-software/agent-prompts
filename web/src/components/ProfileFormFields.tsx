@@ -174,13 +174,6 @@ export function ProfileDefaultsFields(props: ProfileDefaultsFieldsProps) {
           onToggle={() => onChange({ ...draft, wrapperOn: !draft.wrapperOn })}
         />
         <SwitchRow
-          title="Coding style defaults"
-          className="profile-switch-box"
-          checked={Boolean(draft.codingStyleOn)}
-          disabled={readOnly}
-          onToggle={() => onChange({ ...draft, codingStyleOn: !draft.codingStyleOn })}
-        />
-        <SwitchRow
           title="80% STE voice"
           className="profile-switch-box"
           checked={draft.voiceSteOn}

@@ -1,8 +1,6 @@
 import { CARD_STAGES_LIFECYCLE } from "../taxonomy.ts";
 import type { EffectiveSettings, LifecycleStage, Manifest, RuleDoc } from "./types.ts";
 
-const CODING_STYLE_REF_ID = "prompts/references/coding-style.md";
-
 function stageShortLabel(index: number): string {
   return CARD_STAGES_LIFECYCLE[index] ?? `${index}`;
 }
@@ -156,13 +154,8 @@ export function getLifecycleStageSpec(stage: LifecycleStage): LifecycleStageSpec
 
 export function getSelectableRuleModules(manifest: Manifest): readonly RuleDoc[] {
   return manifest.rulesDocs.filter(
-    (doc) =>
-      (doc.group === "References" || doc.group === "Workflows") && doc.id !== CODING_STYLE_REF_ID,
+    (doc) => doc.group === "References" || doc.group === "Workflows",
   );
-}
-
-export function findCodingStyleDoc(manifest: Manifest): RuleDoc | null {
-  return manifest.rulesDocs.find((doc) => doc.id === CODING_STYLE_REF_ID) ?? null;
 }
 
 export function resolveStageRuleDocs(
@@ -174,7 +167,6 @@ export function resolveStageRuleDocs(
   const wantedIds = stage === "custom" ? customRuleRefs : getLifecycleStageSpec(stage).moduleIds;
   const byId = new Map(manifest.rulesDocs.map((doc) => [doc.id, doc]));
   return [...new Set(wantedIds)]
-    .filter((id) => id !== CODING_STYLE_REF_ID)
     .map((id) => byId.get(id))
     .filter((doc): doc is RuleDoc => Boolean(doc));
 }
@@ -183,16 +175,11 @@ export function resolveActiveRuleDocs(
   manifest: Manifest,
   effective: Pick<
     EffectiveSettings,
-    "outputMode" | "wrapperOn" | "lifecycleStage" | "customRuleRefs" | "codingStyleOn"
+    "outputMode" | "wrapperOn" | "lifecycleStage" | "customRuleRefs"
   >,
 ): readonly RuleDoc[] {
-  if (effective.outputMode === "task-only") return [];
-  const docs = effective.wrapperOn
-    ? [...resolveStageRuleDocs(manifest, effective.lifecycleStage, effective.customRuleRefs)]
-    : [];
-  const styleDoc = effective.codingStyleOn ? findCodingStyleDoc(manifest) : null;
-  if (styleDoc) docs.push(styleDoc);
-  return docs;
+  if (effective.outputMode === "task-only" || !effective.wrapperOn) return [];
+  return resolveStageRuleDocs(manifest, effective.lifecycleStage, effective.customRuleRefs);
 }
 
 export function buildStageContextBlock(stage: LifecycleStage): string {

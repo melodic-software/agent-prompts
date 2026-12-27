@@ -42,7 +42,6 @@ export const FLAGS = {
   CONTEXT: "--context",
   STAGE: "--stage",
   VOCAB: "--vocab",
-  CODING_STYLE: "--coding-style",
   VOICE_STE: "--voice-ste",
   NO_WRAPPER: "--no-wrapper",
   PROFILE_URL: "--profile-url",

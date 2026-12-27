@@ -13,7 +13,6 @@ export const EMPTY_SESSION_OVERRIDES: SessionOverrides = {
   wrapperOn: null,
   lifecycleStage: null,
   customRuleRefs: null,
-  codingStyleOn: null,
   outputMode: null,
   deliveryMode: null,
   contextLoading: null,
@@ -104,7 +103,6 @@ function isModifiedFrom(
     resolved.wrapperOn !== defaults.wrapperOn ||
     resolved.lifecycleStage !== defaults.lifecycleStage ||
     !sameStringList(resolved.customRuleRefs, defaults.customRuleRefs) ||
-    resolved.codingStyleOn !== defaults.codingStyleOn ||
     resolved.outputMode !== defaults.outputMode ||
     resolved.deliveryMode !== defaults.deliveryMode ||
     resolved.contextLoading !== defaults.contextLoading ||
@@ -128,7 +126,6 @@ export function resolveEffectiveSettings(
     wrapperOn: profile.wrapperOn,
     lifecycleStage: profile.lifecycleStage ?? "auto",
     customRuleRefs: profile.customRuleRefs ?? [],
-    codingStyleOn: profile.codingStyleOn ?? false,
     outputMode: profile.outputMode,
     deliveryMode: defaultDelivery.deliveryMode,
     contextLoading: profile.contextLoading,
@@ -141,7 +138,6 @@ export function resolveEffectiveSettings(
     wrapperOn: sessionOverrides.wrapperOn ?? defaults.wrapperOn,
     lifecycleStage: sessionOverrides.lifecycleStage ?? defaults.lifecycleStage,
     customRuleRefs: sessionOverrides.customRuleRefs ?? defaults.customRuleRefs,
-    codingStyleOn: sessionOverrides.codingStyleOn ?? defaults.codingStyleOn,
     outputMode: sessionOverrides.outputMode ?? defaults.outputMode,
     ...resolveDeliverySetting(item, sessionOverrides, paramValues, defaultDelivery),
     contextLoading: sessionOverrides.contextLoading ?? defaults.contextLoading,
@@ -170,7 +166,6 @@ export function buildSavedProfile(
     wrapperOn: eff.wrapperOn,
     lifecycleStage: eff.lifecycleStage,
     customRuleRefs: eff.customRuleRefs,
-    codingStyleOn: eff.codingStyleOn,
     outputMode: eff.outputMode,
     deliveryMode: sessionOverrides.deliveryMode ?? profile.deliveryMode,
     contextLoading: eff.contextLoading,

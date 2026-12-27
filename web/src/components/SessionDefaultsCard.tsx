@@ -42,7 +42,6 @@ function buildSessionSummaryParts(effective: EffectiveSettings, headSha: string)
     effective.contextLoading,
   ];
   if (effective.scope.trim()) parts.push(`scope: ${effective.scope.trim()}`);
-  if (effective.codingStyleOn) parts.push("Coding style");
   if (effective.voiceSteOn) parts.push("80% STE");
   if (effective.refPin === "sha") parts.push(`pin: ${headSha}`);
   return parts;
@@ -187,14 +186,6 @@ export function SessionDefaultsCard(props: SessionDefaultsCardProps) {
                   onChange={(e) => onPatchSession({ scope: e.target.value })}
                 />
               </div>
-
-              <SwitchRow
-                title="Coding style defaults"
-                hint="Opt-in style preferences (repo conventions win)"
-                checked={effective.codingStyleOn}
-                testId="coding-style-switch"
-                onToggle={() => onPatchSession({ codingStyleOn: !effective.codingStyleOn })}
-              />
 
               {supportsVoiceSte(item) ? (
                 <SwitchRow

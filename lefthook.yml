@@ -12,3 +12,7 @@ remotes:
 
 pre-commit:
   parallel: true
+  commands:
+    check-prompts:
+      glob: "{prompts,adapters,starters,tasks,guides}/**/*.md"
+      run: bash scripts/check-prompts.sh

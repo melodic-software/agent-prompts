@@ -9,7 +9,6 @@ import { EMPTY_SESSION_OVERRIDES, resolveEffectiveSettings } from "./effectiveSe
 import {
   buildStageContextBlock,
   extractRootCoreInline,
-  findCodingStyleDoc,
   resolveStageRuleDocs,
 } from "./lifecycleStages.ts";
 import { rawBaseUrl } from "./sources.ts";
@@ -44,7 +43,6 @@ interface AssemblyContext {
   readonly generalTask: () => string;
   readonly stageRuleDocs: readonly RuleDoc[];
   readonly stageContextBlock: string;
-  readonly codingStyleDoc: RuleDoc | null;
   readonly vocabDocs: readonly VocabDoc[];
   readonly explicitVocabs: boolean;
   readonly adapterObj: Manifest["adapters"][string] | null;
@@ -168,9 +166,6 @@ function buildCompactPrompt(ctx: AssemblyContext): string {
     "",
   ];
   appendCompactSources(lines, ctx, base);
-  if (ctx.codingStyleDoc) {
-    lines.push(`- Coding style override: ${base}/${ctx.codingStyleDoc.path}`);
-  }
   if (ctx.voiceSteItem) lines.push(`- Voice override: ${base}/${ctx.voiceSteItem.primaryPath}`);
   if (hasProfileUrl) lines.push(`- Profile overrides: ${profile.url.trim()}`);
 
@@ -199,7 +194,6 @@ function buildInlineOverrides(ctx: AssemblyContext): string[] {
   else if (ctx.hasProfileUrl) {
     blocks.push(`Fetch and apply profile overrides verbatim from: ${profile.url.trim()}`);
   }
-  if (ctx.codingStyleDoc) blocks.push(ctx.codingStyleDoc.content.trim());
   if (ctx.voiceSteItem?.verbatimMd) blocks.push(ctx.voiceSteItem.verbatimMd.trim());
   if (item.kind !== "general" && isOverrideSlot && effective.wrapperOn) {
     blocks.push(ctx.renderBody());
@@ -277,7 +271,6 @@ export function buildAssembledPrompt(options: {
   const stageContextBlock = effective.wrapperOn
     ? buildStageContextBlock(effective.lifecycleStage)
     : "";
-  const codingStyleDoc = effective.codingStyleOn ? findCodingStyleDoc(manifest) : null;
   const vocabDocs =
     options.vocabDocs ?? resolveVocabDocs(manifest.vocabularies ?? [], effective.vocabSlugs);
   const ctx: AssemblyContext = {
@@ -291,7 +284,6 @@ export function buildAssembledPrompt(options: {
     generalTask: () => resolveGeneralTaskSection(item, paramValues, profile, sessionOverrides),
     stageRuleDocs,
     stageContextBlock,
-    codingStyleDoc,
     vocabDocs,
     explicitVocabs: sessionOverrides.vocabs !== null,
     adapterObj:

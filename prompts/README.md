@@ -57,11 +57,10 @@ For system prompts or custom instructions, paste [ROOT.md](ROOT.md) as-is withou
 - [references/grounding-and-evidence.md](references/grounding-and-evidence.md) — Live-state verification, five epistemic categories, citation discipline, recency checks, and reversible experiments.
 - [references/architecture-and-design.md](references/architecture-and-design.md) — Problem-first option analysis, modular boundaries, capability ports and Anti-Corruption Layers, concurrency, resilience, cache freshness, scale-out, and declarative config.
 - [references/code-craft.md](references/code-craft.md) — Concrete naming, English-reading conditionals, `Result`-over-exceptions, always-valid models, exact primitives, pragmatic REST, BFF/RLS auth, 4-state UI unions, and clean dead-code cutovers (repository conventions win unless they weaken security).
-- [references/coding-style.md](references/coding-style.md) — Opt-in, language-agnostic opinionated coding-style preferences (load only when explicitly selected or requested; repository conventions supersede).
 - [references/execution-and-safety.md](references/execution-and-safety.md) — Write fences, branch isolation, least privilege, zero-trust controls, scripting zero-judgment work, steady-flow coordination, and workspace cleanup.
 - [references/verification-and-quality.md](references/verification-and-quality.md) — Red/green TDD, flake-free scoped hermetic tests, static-analysis ratchets, assessable criteria, observability, baselines, and AI evals.
 - [references/communication-and-handoff.md](references/communication-and-handoff.md) — Dual-audience schemas, completion summaries, copy-pasteable manual commands, ETA/closeout, and handoffs.
-- [references/prompt-maintenance.md](references/prompt-maintenance.md) — Context budgets, adherence prose rules, eval triage, and anti-bloat pruning.
+- [references/prompt-maintenance.md](references/prompt-maintenance.md) — Adherence prose rules, eval triage, and anti-bloat pruning (structural budgets, routing, and portability are enforced by `scripts/check-prompts.sh`).
 - [references/harness-design.md](references/harness-design.md) — Structure calibration, final-gate verification with bounded retries, general vs. narrow tool design, multi-agent calibration, resource/time signals, and unattended problem reporting.
 
 ### Injectable Cards (`cards/`)
@@ -77,10 +76,10 @@ For system prompts or custom instructions, paste [ROOT.md](ROOT.md) as-is withou
 - [workflows/requirements-interview.md](workflows/requirements-interview.md) — Structured multi-round Class B requirements interview and read-only Alignment Contract before coding.
 - [workflows/debug-and-recover.md](workflows/debug-and-recover.md) — Loop recovery, idempotent retries, deterministic reproduction, root-cause isolation, minimal fix, and flake verification.
 - [workflows/review-and-audit.md](workflows/review-and-audit.md) — Adversarial defect-only review, trust-boundary checks, rework re-audit, and closed-set acyclic sweeps.
-- [workflows/cloud-orchestrate.md](workflows/cloud-orchestrate.md) — Harness-agnostic local/cloud decision boundary, event-driven `cloud-delegate` dispatch and await loop, and artifact synthesis.
+- [workflows/cloud-orchestrate.md](workflows/cloud-orchestrate.md) — Capability-based local/remote decision boundary, event-driven dispatch and await loop, and artifact synthesis.
 - [workflows/mine-and-curate-prompts.md](workflows/mine-and-curate-prompts.md) — Mining session transcripts into durable, contradiction-free prompt updates.
 
 ## Maintenance
 
-- Follow [references/prompt-maintenance.md](references/prompt-maintenance.md) for context budgets, one-hop routing, adherence prose standards, zero-leak portability, and evaluation triage.
+- Run `scripts/check-prompts.sh` for mechanical enforcement of context budgets, one-hop routing, TOC thresholds, and zero-leak portability, and follow [references/prompt-maintenance.md](references/prompt-maintenance.md) for adherence prose standards, evaluation triage, and anti-bloat pruning.
 - Follow [workflows/mine-and-curate-prompts.md](workflows/mine-and-curate-prompts.md) periodically to distill recurring signals, consolidate duplicates, and prune rules that newer models follow natively.

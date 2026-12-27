@@ -207,7 +207,6 @@ export function executeComposeCommand(
     ...EMPTY_SESSION_OVERRIDES,
     wrapperOn: cmd.noWrapper ? false : null,
     lifecycleStage: cmd.stage,
-    codingStyleOn: cmd.codingStyle ? true : null,
     outputMode: cmd.mode,
     deliveryMode: cmd.delivery,
     contextLoading: cmd.context,

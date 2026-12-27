@@ -534,24 +534,24 @@ test_prompts_readme_toc_check() {
 
 test_byte_caps_catch_long_lines() {
   local dir long_line
-  long_line="$(printf 'word %.0s' {1..2500})"
+  long_line="$(printf 'word %.0s' {1..2000})"
 
   dir="$(run_case_dir oversized-reference)"
   printf '\n- %s\n' "$long_line" >>"$dir/prompts/references/guide.md"
-  assert_fail_match "reference over the byte cap in one line fails" \
-    "guide.md exceeds 12000-byte cap" \
+  assert_fail_match "reference over the byte cap in one line fails with Fix hint" \
+    "guide.md exceeds 8000-byte cap.*Fix:" \
     --prompts-dir "$dir/prompts"
 
   dir="$(run_case_dir oversized-root)"
   printf '\n- %s\n' "$long_line" >>"$dir/prompts/ROOT.md"
-  assert_fail_match "ROOT.md over the byte cap in one line fails" \
-    "ROOT.md exceeds 8000-byte cap" \
+  assert_fail_match "ROOT.md over the byte cap in one line fails with Fix hint" \
+    "ROOT.md exceeds 4500-byte cap.*Fix:" \
     --prompts-dir "$dir/prompts"
 
   dir="$(run_case_dir oversized-standalone)"
   printf '\n- %s\n' "$long_line" >>"$dir/starters/standalone-universal.md"
-  assert_fail_match "standalone-universal.md over the byte cap fails" \
-    "standalone-universal.md exceeds 4800-byte cap" \
+  assert_fail_match "standalone-universal.md over the byte cap fails with Fix hint" \
+    "standalone-universal.md exceeds 3000-byte cap.*Fix:" \
     --prompts-dir "$dir/prompts"
 }
 
@@ -978,6 +978,7 @@ main() {
   test_slice_readme_unlinked_prompt
   test_prompts_readme_toc_check
   test_byte_caps_catch_long_lines
+  test_byte_toc_backtick_chains_and_q1_leaks
   test_explicit_tasks_dir_flag
   test_vocabulary_integration
   test_guides_catalog_and_boundary_exemption
