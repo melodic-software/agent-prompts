@@ -7,7 +7,8 @@
 - Live-tweak parameter scrubbers, sliders, and response-curve editors
 - Typed runtime console variables (CVars) with bounds clamping and change hooks
 - In-world and HUD click-to-annotate feedback pins (entity/widget identity, directional markup arrows, camera pose, rationale)
-- Bidirectional live-tweak and annotation export to diffable VCS config and preset files
+- Capture context and observation provenance (recording build or commit ID, scene, view or camera pose, entity or region, active preset or config, time base, and nearby inputs when available; mark unavailable fields unknown and separate observation, expectation, and proposed remedy from committed config exports)
+- Bidirectional live-tweak export to diffable VCS config and preset files (keeping committed tuning parameters separate from build-bound observation annotations)
 - Diff-against-baseline parameter export for targeted balance commits
 - Changed-value marker with one-press reset (a sign beside each value that no longer has its default)
 - Named preset A/B hot-swapping during active play sessions
@@ -50,6 +51,6 @@
 - Shader-compilation and GPU validation-layer error gates
 - Blank, black-frame, and constant-color output liveness assertions
 - NaN/Inf render-target integrity sweeps across post-process outputs
-- Deterministic replay state-hash equivalence checks across commits
+- Replay determinism equivalence vs. cross-commit compatibility (pinned-build state-hash checks catch non-determinism and unintended drift; cross-commit replay requires compatible initial state, time step, input stream, and schema, comparing declared invariants and reporting the earliest unexpected divergence when rules intentionally change)
 - Automated soak frame-pacing and per-frame allocation-ceiling assertions
 - Structured machine-readable verification artifact manifests

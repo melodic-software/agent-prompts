@@ -8,7 +8,7 @@
 - Modular architectural grid and snap ratios
 - Paper map / 2D top-down schematic
 - Bubble diagram / spatial topology graph
-- Greybox / whitebox blockout
+- Playable blockout vs. art blockout (greybox, graybox, or whitebox navigable space testing metrics, movement, and choices—local aliases vary—vs. art blockout or block-in shaping visual masses, landmarks, and readability)
 - Scale gym / movement metrics testbed (a room for makers only with one of every size, to try what the figure can reach, climb, and pass; also called a metrics zoo)
 - Cover height tiers (waist-high, chest-high, full-height)
 - Chokepoints and flank routes
@@ -22,7 +22,7 @@
 
 ## Topology, Flow, and Progression Gating
 
-- Golden path / critical path
+- Golden path / level critical path (intended main progression through a level, distinct from observed player traversal traces and from the schedule critical path in project planning)
 - Side loops and optional risk-reward spurs
 - Hub-and-spoke spatial layout
 - Interconnected shortcut loops
@@ -69,7 +69,7 @@
 - Compound mechanic escalation (twist pairing)
 - Tension-and-release traversal cadence
 - Environmental pacing rests / spatial breathing room (low-pressure vistas and calm intervals absorbing encounter peaks)
-- Pacing beat charts (intensity over traversal distance)
+- Pacing beat charts (intensity plotted across beats, traversal distance, or elapsed time; label planned pacing separately from observed playtest sessions)
 - Patrol-route and stealth-pocket geometry
 - Environmental storytelling vignettes
 - Spatial narrative archaeology (lived-in world traces)

@@ -28,11 +28,11 @@
 
 ## Tracking, Matchmove, and Lens Pipelines
 
-- 1-point, 2-point, and 4-point corner-pin 2D tracking (T/R/S solves)
+- 1-point, 2-point, and 4-point corner-pin 2D tracking (optical T/R/S motion recovery from footage, distinct from production shot-status tracking)
 - Planar surface tracking (homography screen inserts and set extensions)
 - Matte painting (a painted or assembled picture that extends a real or modeled place)
 - Optical-flow UV STMap warping for non-rigid cloth and skin paint fixes
-- 3D camera matchmove solves (focal length, backplate, reprojection error)
+- 3D camera matchmove tracking solves (focal length, backplate, and reprojection error recovering camera motion for CG integration, distinct from production status tracking)
 - Rigid 6-DOF object tracking aligning CG props inside moving plates
 - Undistort-composite-redistort lens workflow via radial STMap parity
 - 2.5D camera projection mapping matte paintings onto proxy geometry

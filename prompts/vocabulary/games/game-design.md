@@ -7,16 +7,16 @@
 - Core fantasy / player identity
 - Magic circle (bounded play contract and suspended norms)
 - Elemental tetrad (mechanics, story, aesthetics, technology)
-- Mechanics-dynamics-aesthetics (MDA)
-- MDA eight aesthetics taxonomy (sensation, fantasy, narrative, challenge, fellowship, discovery, expression, submission)
-- MDA directional reversal (aesthetics-first backward design aligning author intent with player experience)
+- Mechanics-dynamics-aesthetics (MDA) (mechanics are rules, dynamics are runtime play patterns, and aesthetics are felt player experiences beyond visual style)
+- MDA aesthetics starter vocabulary (open list of felt experiences—including sensation, fantasy, narrative, challenge, fellowship, discovery, expression, and submission—not a closed taxonomy)
+- MDA designer vs. player perspective (designers work from mechanics through dynamics toward aesthetics while players encounter aesthetics first; design backward from desired experience and test predictions in play)
 - Gesamtkunstwerk (total work of art fusing mechanics, visuals, audio, narrative, and UI into one indivisible whole)
 - Organic unity (every system, motif, and feedback cue earning its place by serving the whole)
 - Visual-mechanical coherence (perceptual form truthfully communicating systemic rules and affordances)
 - Procedural rhetoric (making thematic arguments through interactive rules and consequences rather than exposition)
 - Core verbs and verb-set economy
 - Depth vs. complexity (elegance ratio)
-- Skill atoms and cognitive chunking (the smallest loop of learning: act, see the game answer, understand)
+- Skill atom and cognitive chunking (four-part learning loop of action, simulation update, feedback, and mental-model update; chunking combines mastered atoms into compound skills)
 - Mastery curve
 - Player agency
 - Player expression
@@ -26,9 +26,9 @@
 
 ## Loops, Pacing, and Goal Structure
 
-- Core loop
-- Meta loop
-- Macro / micro loops
+- Core loop (recurring player activity with direct consequences, distinct from the engine simulation tick or game loop)
+- Progression / meta loop (accumulated changes and decisions across runs or sessions that reshape later attempts)
+- Macro / micro loops (nested gameplay rhythms across moment-to-moment, encounter, and session timescales)
 - Short-, medium-, and long-term goal arcs
 - Flow state / flow channel
 - Tension-and-release pacing arcs

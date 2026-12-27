@@ -8,10 +8,10 @@ Product discovery, requirements framing, project planning, cross-medium creative
 
 | Title | File | Scope | Related | When to Load |
 | :--- | :--- | :--- | :--- | :--- |
-| Product Discovery | [product-discovery.md](product-discovery.md) | Universal | `product-requirements`, `usability`, `experimentation`, `domain-modeling` | Problem framing, breadboarding, cheap alignment prototyping, opportunity trees, and assumption testing |
+| Product Discovery | [product-discovery.md](product-discovery.md) | Universal | `product-requirements`, `usability`, `experimentation`, `domain-modeling`, `game-production` | Problem framing, breadboarding, prototype purpose and fidelity, cheap alignment prototyping, opportunity trees, and assumption testing |
 | Product Requirements | [product-requirements.md](product-requirements.md) | Universal | `product-discovery`, `user-flows`, `software-qualities`, `technical-documentation` | Scoping, PRDs, functional/non-functional contracts, acceptance criteria, rollout gates, and risk tradeoffs |
-| Project Planning | [project-planning.md](project-planning.md) | Universal | `product-discovery`, `product-requirements`, `creative-production`, `studio-roles`, `game-production`, `ux-psychology` | Shaping plans, backlog WIP flow, critical path buffers, estimation, decision authority, team sustainability, and review cadence |
-| Creative Production | [creative-production.md](creative-production.md) | Universal, Media, Realtime | `project-planning`, `game-production`, `film-production`, `animation-production`, `theater`, `studio-roles`, `content-pipelines`, `storyboarding`, `visual-effects` | Cross-medium pre-production bibles, pre-vis ladders, asset breakdowns, department turnovers, dailies review, and lock milestones |
+| Project Planning | [project-planning.md](project-planning.md) | Universal | `product-discovery`, `product-requirements`, `creative-production`, `studio-roles`, `game-production`, `ux-psychology` | Shaping plans, WIP, work-item age, cycle time, throughput, Definition of Done, critical path buffers, estimation, decision authority, team sustainability, and review cadence |
+| Creative Production | [creative-production.md](creative-production.md) | Universal, Media, Realtime | `project-planning`, `game-production`, `film-production`, `animation-production`, `theater`, `studio-roles`, `content-pipelines`, `storyboarding`, `visual-effects` | Cross-medium pre-production bibles, pre-vis ladders, asset breakdowns, publish lock, submission intent, approval authority, dailies review, lock milestones, and film-vs-game transfer |
 
 ### Growth
 

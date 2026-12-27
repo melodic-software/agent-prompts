@@ -17,6 +17,7 @@
 ## Staging the Action
 
 - Mise-en-scène (everything placed before the camera: setting, props, light, costume, makeup, and the way people behave)
+- Scene blocking (rehearsing and fixing where performers move and where the camera stands through each beat of a scene; distinct from a 3D or level-design greybox blockout)
 - Deep vs. shallow space (important things stand near and far vs. all in about one plane; says nothing about what is sharp)
 - Frontal staging vs. direct address (figures face the camera squarely vs. they also speak to it)
 - Pause, burst, pause (a still moment before and after each fast one, so that a fight can be read; described for Hong Kong action films)
@@ -24,8 +25,8 @@
 
 ## Ways to Cover a Scene
 
-- Setup (one position of the camera with the light that belongs to it; every new one costs time on set)
-- Shot vs. take (one unbroken piece of the finished film vs. one run of the camera while shooting)
+- Camera setup (one position of the camera with the lighting arranged for it; every new setup costs set time; distinct from narrative setup and payoff)
+- Planned shot vs. take vs. editorial shot (an intended continuous camera view on the shot list vs. one recorded attempt while rolling vs. a media span placed in a cut; one setup can yield multiple planned shots and one take can feed several editorial shots)
 - Single-setup scene / sequence shot (a whole scene in one long take; the staging replaces the editing, so little can be repaired later)
 - Coverage vs. shot-by-shot shooting (several angles repeat most of the scene and leave the choice to the editor vs. each shot is made for one moment, with little overlap)
 - Matching reversals (two facing shots mirror each other in size, lens, and height; a small accidental difference looks like a mistake)

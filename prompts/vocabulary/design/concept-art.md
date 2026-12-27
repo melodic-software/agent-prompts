@@ -30,7 +30,7 @@
 
 - Foreground, midground, and background (FG/MG/BG) depth-plane staging for immediate spatial legibility
 - Atmospheric perspective tiers (progressive contrast compression, desaturation, and sky-key tinting over distance)
-- Perspective grid construction (1-, 2-, and 3-point linear, curvilinear wide-angle, and isometric projections)
+- Perspective vs. orthographic axonometric projection (1-, 2-, and 3-point linear and curvilinear perspective with converging vanishing points vs. parallel isometric projection with equal foreshortening of three principal axes; note that isometric-looking game cameras may still use narrow-FOV perspective)
 - Horizon-line emotional framing (low horizon conveying monumentality vs. high horizon conveying strategic overview)
 - Foreground framing devices (silhouette portals, overhanging canopy, leading diagonals directing eye flow)
 - Modular architectural kit callouts (repeatable wall, arch, trim, pillar, and corner pieces for 3D assembly)
@@ -46,8 +46,8 @@
 - Material and finish callout sheets specifying albedo, roughness, metallic response, translucency, and micro-grain
 - Wear, patina, and environmental-aging maps detailing edge chips, grime pockets, sun fade, and corrosion
 - Exploded-view mechanical and prop schematics showing internal hinges, reload sequences, and state changes
-- Gameplay-affordance and state-change concept sheets (charting idle, active, damaged, locked, and interactable visual states for every functional prop)
-- 3D greybox blockout paint-overs locking lens FOV, spatial scale, and bounce light before brushwork
+- State sheet / gameplay-affordance concept sheet (charting visual states such as idle, active, damaged, or locked for props whose state changes affect player interpretation or movement, rather than every prop unconditionally)
+- Paintover / 3D greybox blockout paintover (exploring visual changes over a rough 3D blockout or capture without locking physical lighting or lens optics; retest proposed form and readability in motion)
 - 3D kitbashing assembly combining modular geometry primitives for rapid silhouette and lighting exploration
 - Photobashing integration matching perspective horizon, focal blur, value key, and light direction seamlessly
 - Orthographic decal, textile-pattern, and graphic-signage flats ready for direct texture authoring
