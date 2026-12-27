@@ -17,7 +17,7 @@ Ground on live repository state before committing to execution. Do not start edi
 - **Falsifiable done predicate:** A concrete, observable condition on the real product that proves `PROGRAM_GOAL` is complete.
 - **Quantified scope and blockers:** Rough unit count, effort estimate, and concrete blockers discovered during grounding.
 - **Blast-radius-calibrated rigor:** Biased high for one-way doors and wide blast radius, lighter for reversible low-stakes steps. Express rigor strictly as concrete gates and artifacts, never effort prose ("try harder").
-- **Checkpoint:** Present framing and tradeoffs once before committing to a multi-hour run; bounded reversible work may proceed without unnecessary stops.
+- **Checkpoint:** Under `plan-then-execute`, present framing and tradeoffs once and wait for approval before committing to a multi-hour run (bounded reversible work may proceed without unnecessary stops); under `execute`, record the framing and tradeoffs in `LOG_PATH` and continue without waiting; under `plan-only`, present the framing and stop after Phase B without modifying code.
 
 ### Phase B: Design the Workflow
 
