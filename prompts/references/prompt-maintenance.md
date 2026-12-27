@@ -1,6 +1,6 @@
 # Prompt Maintenance and Governance
 
-Read before writing, editing, evaluating, or pruning agent instruction files, routing tables, or reusable prompt references. Structural budgets, 1-hop routing, TOC thresholds, all-caps bans, and portability leak checks are enforced mechanically by the repository's prompt validator rather than restated here.
+Read before writing, editing, evaluating, or pruning agent instruction files, routing tables, or reusable prompt references. Where the repository has a prompt validator, it mechanically owns byte budgets, 1-hop routing, TOC thresholds, all-caps bans, and portability leak limits; otherwise keep the root small, route in one hop, and keep files vendor-neutral.
 
 ## Contents
 

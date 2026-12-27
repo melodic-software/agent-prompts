@@ -3,7 +3,7 @@
 readonly SHOUTING_RE='\b(IMPORTANT|MUST|NEVER|CRITICAL|ALWAYS|REQUIRED|MANDATORY|STRICTLY|ESSENTIAL)\b'
 readonly STANDALONE_URL_RE='https?://'
 readonly STANDALONE_ORG_RE='\b(melodic-software|agent-prompts)\b'
-readonly Q1_ORG_TOOLS_RE='\b(gh[[:space:]]+preflight|cloud-delegate([[:space:]`"'\''/]|$)|host-inspect|automation\.json)\b'
+readonly Q1_ORG_TOOLS_RE='(\b(gh[[:space:]]+preflight|host-inspect|automation\.json)\b|\bcloud-delegate([[:space:]`"'\''/,;:)]|\.([^m]|$)|$))'
 readonly Q1_VENDOR_TYPES_RE='\b(Amazon[[:space:]]+S3|AWS[[:space:]]+S3|S3[A-Z][A-Za-z0-9]+|Stripe[A-Z][A-Za-z0-9]*)\b'
 readonly Q1_CLR_TOKENS_RE='(\b(ImmutableArray|ReadOnlySpan|FrozenSet|FrozenDictionary|ArgumentOutOfRangeException|UnreachableException)\b|`nameof`)'
 readonly MODEL_TOKENS_RE='\b(opus|sonnet|haiku|fable|mythos|gpt([0-9.-][0-9a-z.-]*)?|o[134](-mini|-pro)?|flash-lite|llama[0-9.-]*|qwen[0-9.-]*|deepseek|mistral|grok-[0-9][0-9a-z.-]*|codex-[0-9][0-9a-z.-]*|claude-[a-z]+-[0-9][0-9a-z.-]*|claude-[0-9][0-9a-z.-]*|gemini-[0-9][0-9a-z.-]*|gemini-(flash|pro|ultra|exp)[0-9a-z.-]*)\b'

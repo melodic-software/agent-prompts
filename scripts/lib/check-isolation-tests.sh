@@ -197,6 +197,18 @@ EOF
     "org-specific tool or config reference in portable prompt.*Fix:" \
     --prompts-dir "$dir/prompts"
 
+  dir="$(run_case_dir q1-cloud-delegate-standalone-backtick-fail)"
+  printf '\nOffload batches via %s.\n' '`cloud-delegate`' >>"$dir/prompts/references/guide.md"
+  assert_fail_match "standalone backticked cloud-delegate before period fails" \
+    "org-specific tool or config reference in portable prompt.*Fix:" \
+    --prompts-dir "$dir/prompts"
+
+  dir="$(run_case_dir q1-cloud-delegate-standalone-space-fail)"
+  printf '\nUse %s for remote work.\n' '`cloud-delegate`' >>"$dir/prompts/references/guide.md"
+  assert_fail_match "standalone backticked cloud-delegate before space fails" \
+    "org-specific tool or config reference in portable prompt.*Fix:" \
+    --prompts-dir "$dir/prompts"
+
   dir="$(run_case_dir q1-vendor-sdk-leak-fail)"
   printf '\nIsolate StripePaymentGateway and S3DocumentStorage in adapters.\n' >>"$dir/prompts/references/guide.md"
   assert_fail_match "vendor SDK symbol in portable prompt fails" \
