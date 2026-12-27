@@ -22,6 +22,7 @@
     "staticAnalysis": {
       "mode": "enforcing"
     },
+    "prePrCommand": "bash scripts/pre-pr-check.sh",
     "runChecks": {
       "commentLintMaxFindings": 0
     }
