@@ -53,4 +53,32 @@ test_cards_slice_validation() {
   assert_fail_match "card exceeding concise word cap fails" \
     "word concise cap" \
     --prompts-dir "$dir/prompts"
+
+  dir="$(run_case_dir cards-empty-fail)"
+  add_cards_fixture "$dir"
+  : >"$dir/prompts/cards/ground-truth.md"
+  assert_fail_match "empty card fails" \
+    "empty card" \
+    --prompts-dir "$dir/prompts"
+
+  dir="$(run_case_dir cards-duplicate-row-fail)"
+  add_cards_fixture "$dir"
+  sed -i '/ground-truth.md/p' "$dir/prompts/cards/README.md"
+  assert_fail_match "card listed twice fails" \
+    "duplicate card row" \
+    --prompts-dir "$dir/prompts"
+
+  dir="$(run_case_dir cards-no-trigger-fail)"
+  add_cards_fixture "$dir"
+  replace_literal_in_file "$dir/prompts/cards/README.md" 'Decisions and research' ''
+  assert_fail_match "card row without a trigger fails" \
+    "orphan card not cataloged" \
+    --prompts-dir "$dir/prompts"
+
+  dir="$(run_case_dir cards-owner-is-card-fail)"
+  add_cards_fixture "$dir"
+  replace_literal_in_file "$dir/prompts/cards/README.md" '[ROOT.md](../ROOT.md)' '[ground-truth.md](ground-truth.md)'
+  assert_fail_match "card row whose Deep Owner is a card fails" \
+    "orphan card not cataloged" \
+    --prompts-dir "$dir/prompts"
 }

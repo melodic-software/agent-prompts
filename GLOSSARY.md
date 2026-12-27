@@ -18,12 +18,9 @@ portable fallbacks when no native capability applies.
 
 ## Preset
 
-Canonical user-facing name for a curated or user-saved bundle of domain
-vocabulary slices (shown on the **Presets** tab in the Composer and defined in
-`prompts/vocabulary/`).
+A curated bundle of domain vocabulary slices, defined in `prompts/vocabulary/`.
 
-Avoid: `Package` in user-facing copy or new identifiers. (`packages` remains
-only as a legacy internal `VocabViewMode` and component identifier in `web/`.)
+Avoid: `Package`.
 
 ## Slice
 

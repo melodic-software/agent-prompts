@@ -146,9 +146,9 @@ EOF
   cat >"$dir/tasks/README.md" <<'EOF'
 # Tasks
 
-| Task Slice | Category | Slot | Files |
-| :--- | :--- | :--- | :--- |
-| [sample-task](sample-task/README.md) | Performance | Task | `prompt.md`, `verbatim.md` |
+| Task Slice | Category | Slot | Files | Key Parameters |
+| :--- | :--- | :--- | :--- | :--- |
+| [sample-task](sample-task/README.md) | Performance | Task | `prompt.md`, `verbatim.md` | `PAGINATION_STYLE`, `OUTPUT_MODE` |
 EOF
 
   cat >"$dir/tasks/sample-task/README.md" <<EOF
@@ -498,6 +498,22 @@ test_parameter_parity_drift() {
   assert_fail_match "unbackticked parameter default drift fails" \
     "malformed parameter" \
     --prompts-dir "$dir/prompts"
+
+  dir="$(run_case_dir param-missing-catalog)"
+  replace_literal_in_file "$dir/tasks/README.md" "\`PAGINATION_STYLE\`, " ''
+  assert_fail_match "parameter missing from tasks/README.md fails" \
+    "task catalog Key Parameters .* differ from" \
+    --prompts-dir "$dir/prompts"
+}
+
+test_symlinked_file() {
+  local dir
+  dir="$(run_case_dir symlinked-verbatim)"
+  mv "$dir/tasks/sample-task/verbatim.md" "$dir/outside.md"
+  ln -s "$dir/outside.md" "$dir/tasks/sample-task/verbatim.md"
+  assert_fail_match "symlinked verbatim.md fails" \
+    "symlink skips every content check" \
+    --prompts-dir "$dir/prompts"
 }
 
 test_host_path_in_verbatim() {
@@ -514,6 +530,7 @@ test_end_to_end_merge_gate() {
   dir="$(run_case_dir end-to-end-without-merge-gate)"
   insert_after_literal_in_file "$dir/tasks/sample-task/prompt.md" "- \`OUTPUT_MODE\`" "- \`DELIVERY_MODE\`: \`end-to-end\` (\`end-to-end\` | \`ask-before-merge\`)"
   insert_after_literal_in_file "$dir/tasks/sample-task/README.md" "| \`OUTPUT_MODE\`" "| \`DELIVERY_MODE\` | \`end-to-end\` | \`end-to-end\` |"
+  replace_literal_in_file "$dir/tasks/README.md" "\`OUTPUT_MODE\` |" "\`OUTPUT_MODE\`, \`DELIVERY_MODE\` |"
   assert_fail_match "task defaulting to end-to-end without the merge gate fails" \
     "defaults to end-to-end without the merge gate" \
     --prompts-dir "$dir/prompts"
@@ -951,6 +968,7 @@ main() {
   test_broken_depth2_parent_link
   test_broken_quick_use_raw_url
   test_parameter_parity_drift
+  test_symlinked_file
   test_host_path_in_verbatim
   test_standalone_universal_leaks
   test_standalone_universal_ask_first_stops

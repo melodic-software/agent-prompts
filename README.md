@@ -4,10 +4,6 @@ A vendor-agnostic operating prompt library for coding agents (`prompts/`), paire
 
 ## Quick Start
 
-### 0. Prompt Composer Web App (Hosted on GitHub Pages)
-
-Browse, filter, configure parameters, preview rendered or raw Markdown, manage local browser profiles and defaults, and copy prompts in one click across five top-level tabs (**`Prompts`**, **`Cards`**, **`Rules`**, **`Vocabulary`**, and **`Guides`**) at [melodic-software.github.io/agent-prompts](https://melodic-software.github.io/agent-prompts/) (built from `web/` with zero server state; custom profiles, local prompts, and custom vocabulary lists stay strictly in your browser). Downstream deployments may optionally expose a read-only opt-in organization profile (OFF by default) by setting repository Actions variables `OPT_IN_ORG_PROFILE_URL` (public `https://` raw Markdown URL) and optional `OPT_IN_ORG_PROFILE_NAME`.
-
 ### 1. Copy-Paste Starters (Recommended)
 
 Browse [starters/README.md](starters/README.md) for clean `.md` starters you can copy with one click and submit directly to any AI session:
@@ -19,23 +15,7 @@ Browse [starters/README.md](starters/README.md) for clean `.md` starters you can
 
 Pin `main` to a commit SHA or release tag if an index-cached fetcher serves stale default-branch content. For system prompts or custom instructions, paste [prompts/ROOT.md](prompts/ROOT.md) directly without `---` or `## Task`.
 
-### 2. Local CLI (`agent-prompts`)
-
-Run the thin Node 24 CLI directly from a checkout (`cli/` workspace, zero runtime dependencies) to list catalog entries, compose prompts with the exact same engine as `web/`, or emit lifecycle cards and vocabularies without regenerating static bundles:
-
-```bash
-node cli/bin/agent-prompts.mjs list [prompts|cards|vocab|adapters|tasks|workflows] [--json]
-node cli/bin/agent-prompts.mjs compose [slug] [--mode compact|inline|task-only] [--adapter <slug>] \
-  [--delivery ask-before-merge|end-to-end|ask-before-commit|read-only] \
-  [--context progressive|exhaustive] [--stage <stage>] [--vocab <slug1,slug2>] \
-  [--profile-url <url>] [--task "<text>"] [--json]
-node cli/bin/agent-prompts.mjs card <slug...> [--json]
-node cli/bin/agent-prompts.mjs vocab <slug...> [--format terms|diagnostic|urls] [--json]
-```
-
-After `npm ci`, you can also invoke the local workspace binary without hitting the npm registry via `npx --no-install agent-prompts <command>`. Pass `--repo <path>` to target any checkout dynamically; edits to files on disk are reflected immediately. Run `node cli/bin/agent-prompts.mjs help [command]` for all flags.
-
-### 3. Mount Locally in a Repository
+### 2. Mount Locally in a Repository
 
 Copy or submodule `prompts/` into your project and add one pointer line in your repository instruction file directing agents to read `prompts/ROOT.md`. Attach at most one matching file from [adapters/](adapters/README.md) in your harness configuration when you want runtime-specific environment discovery and upstream documentation links. Repository-local rules take precedence over both the harness adapter and library defaults while keeping safety and truthfulness invariants intact.
 
@@ -58,10 +38,7 @@ agent-prompts/
 │   └── lib/scan-vocab-slice.awk           # Slice heading and trailing-gloss scanner for check-vocabulary.sh
 ├── .github/workflows/
 │   ├── maintenance-check-links-online.yml # Weekly and manual online link check via lychee
-│   ├── pr-require-checks.yml              # CI pipeline (run-checks, check-prompts, check-web)
-│   └── release-deploy-pages.yml           # Builds web/ and publishes the static Composer to GitHub Pages
-├── web/                                   # Static Prompt Composer app (Vite + React + strict TS, zero server state)
-├── cli/                                   # Thin Node 24 CLI (`agent-prompts` bin) reusing `web/src/domain/` directly
+│   └── pr-require-checks.yml              # CI pipeline (run-checks, check-prompts, check-evals)
 ├── starters/                              # Human copy-paste starter prompts (.md, zero meta-headers)
 │   ├── README.md                          # Human index table covering all starters
 │   ├── remote-fetch.md                    # Compact portable remote-fetch starter
@@ -107,7 +84,7 @@ Every file under `prompts/` (`ROOT.md`, `README.md`, `cards/`, `references/`, `v
 
 ## Local Validation
 
-Run the read-only pre-PR wrapper from the repository root before opening a pull request. It is the `checks.prePrCommand` in `automation.json` and runs shell syntax, JSON, the validator and both test suites, and the eval tests; it skips (with a `SKIP:` notice on stderr) the workspace typecheck and web/CLI tests when `node_modules` or `npm` is absent:
+Run the read-only pre-PR wrapper from the repository root before opening a pull request. It is the `checks.prePrCommand` in `automation.json` and runs shell syntax, JSON, the validator and both test suites, and the eval tests:
 
 ```bash
 bash scripts/pre-pr-check.sh

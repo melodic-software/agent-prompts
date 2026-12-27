@@ -7,6 +7,7 @@ function flush_slice() {
   if (prev_file == "") return
   if (prev_lines > max_lines) printf "LINES\034%s\034%d\034\034\034\n", prev_file, prev_lines
   if (!has_h1) printf "NO_H1\034%s\0341\034\034\034\n", prev_file
+  if (!has_terms) printf "NO_TERMS\034%s\0341\034\034\034\n", prev_file
 }
 
 FNR == 1 {
@@ -14,14 +15,11 @@ FNR == 1 {
   prev_file = FILENAME
   prev_lines = 0
   has_h1 = 0
+  has_terms = 0
   prev_h = 0
-  in_fence = 0
 }
 
 { prev_lines = FNR }
-
-/^```/ { in_fence = !in_fence; next }
-in_fence { next }
 
 /^#{1,6} / {
   match($0, /^#+/)
@@ -47,7 +45,12 @@ in_fence { next }
   next
 }
 
+NF && (prev_h < 2 || !/^[-*][[:space:]]+[^[:space:]]/) {
+  printf "SLICE_STRAY\034%s\034%d\034%s\034\034\n", FILENAME, FNR, $0
+}
+
 /^[-*][[:space:]]+/ {
+  has_terms = 1
   body = $0
   sub(/^[-*][[:space:]]+/, "", body)
   sub(/[[:space:]]+$/, "", body)
