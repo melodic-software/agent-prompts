@@ -14,7 +14,7 @@
 
 ## Data-Oriented Runtime
 
-- Entity-Component-System (ECS)
+- Entity-Component-System / ECS
 - Scene graph vs. flat transform hierarchies
 - Archetype / chunked SoA storage
 - Sparse sets

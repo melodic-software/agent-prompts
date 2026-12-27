@@ -14,6 +14,7 @@ readonly FLOW_SLICE_LINK_RE='^\.\./([a-z0-9]+(-[a-z0-9]+)*)/([a-z0-9]+(-[a-z0-9]
 readonly VOCAB_COMPOUND_RE='(^|-)and(-|$)|(^|-)or(-|$)'
 readonly CONJUNCTION_RE='(^|[^[:alnum:]_])(and|or)([^[:alnum:]_]|$)'
 readonly SLICE_MAX_LINES=94 FLOW_MAX_LINES=80 MAX_FLOW_STAGE_LINKS=6
+readonly SLICE_MAX_GLOSS_CHARS=140
 readonly AWK_TABLE_LIB='
   function split_row(line, out,    row, n, i) {
     row = line; sub(/[[:space:]]+$/, "", row); gsub(/\\\|/, "\035", row)
@@ -48,7 +49,7 @@ Validates the 3-hop vocabulary hierarchy under <prompts-dir>/${VOCAB_DIRNAME}/:
   1. Root index (${VOCAB_DIRNAME}/${CATALOG_FILENAME}): 5-col ## Domains (4 Macro Families, title parity, reserves ${FLOWS_DIRNAME}/), ## Guided Flows (links ${FLOWS_DIRNAME}/${CATALOG_FILENAME}), ## Presets, links only <domain>/${CATALOG_FILENAME} or ${FLOWS_DIRNAME}/${CATALOG_FILENAME}, slice count parity, max depth 1.
   2. Guided flows (${VOCAB_DIRNAME}/${FLOWS_DIRNAME}/${CATALOG_FILENAME} + ${FLOWS_DIRNAME}/<slug>.md): 4-col index with 1:1 file parity, non-compound slugs, H1 title/slug parity, zero and/or archetypes, <=${FLOW_MAX_LINES} lines/flow, valid modifier syntax/stages (0-5), 5-col stage tables (0.-5., <=${MAX_FLOW_STAGE_LINKS} base links, ../<domain>/<slug>.md owner parity).
   3. Domain sub-indexes (<domain>/${CATALOG_FILENAME}): sibling-only links, MD001 heading progression, 5-col tables, closed 10-tag Scope enum, SSOT Related slugs (no broken/self links), zero orphans.
-  4. Atomic slices (<domain>/<slug>.md): valid non-compound slugs, global uniqueness, <95 lines, MD001, zero and/or H1 titles and H2 headings, H3+ ban, single-trailing-gloss bullet paren hygiene, zero cross-file links or duplicate bullets.
+  4. Atomic slices (<domain>/<slug>.md): valid non-compound slugs, global uniqueness, <95 lines, MD001, zero and/or H1 titles and H2 headings, H3+ ban, single-trailing-gloss bullet paren hygiene (<=${SLICE_MAX_GLOSS_CHARS} chars, no bare acronym parens), zero cross-file links or duplicate bullets.
   5. Graph hygiene: every slice has in_deg >= 1 and 100% reachability across ${FLOWS_DIRNAME}/*.md union Presets.
 
 Exit: ${EXIT_OK} on pass, ${EXIT_FAIL} on validation failure, ${EXIT_USAGE} on usage error.
@@ -786,7 +787,7 @@ validate_slice_links_and_content() {
     return 0
   fi
   local scan_out
-  if ! scan_out="$(LC_ALL=C awk -v max_lines="$SLICE_MAX_LINES" -f "$scanner" "${ALL_SLICE_FILES[@]}")"; then
+  if ! scan_out="$(LC_ALL=C awk -v max_lines="$SLICE_MAX_LINES" -v max_gloss_chars="$SLICE_MAX_GLOSS_CHARS" -f "$scanner" "${ALL_SLICE_FILES[@]}")"; then
     fail "vocabulary slice scanner failed ($scanner)"
     return 0
   fi
@@ -805,6 +806,8 @@ validate_slice_links_and_content() {
       BULLET_PAREN_NESTED) fail "nested or unbalanced parentheses in vocabulary bullet at $f:$a1: $a2" ;;
       BULLET_PAREN_MULTI) fail "multiple parenthetical groups ($a2) in vocabulary bullet (at most 1 trailing gloss allowed) at $f:$a1: $a3" ;;
       BULLET_PAREN_MID) fail "parenthetical group must be a single non-empty trailing gloss preceded by whitespace at $f:$a1: $a2" ;;
+      BULLET_GLOSS_LEN) fail "trailing gloss exceeds ${SLICE_MAX_GLOSS_CHARS}-char cap ($a2 chars) in $f:$a1: $a3" ;;
+      BULLET_GLOSS_ACRONYM) fail "bare trailing acronym paren '($a2)' not permitted (use inline 'Term / $a2') in $f:$a1: $a3" ;;
       *) ;;
     esac
   done <<<"$scan_out"

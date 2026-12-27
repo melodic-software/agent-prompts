@@ -10,14 +10,14 @@
 ## Breaking Down a Scene
 
 - Purpose of a scene vs. objective of a character (what the scene must do for the whole story vs. what one person in it wants)
-- Scene beat (a small change inside a scene, such as a new subject or a new way of getting what one wants; the word "beat" in a script's dialogue means only a pause)
+- Scene beat (small shift in topic or tactic inside a scene; distinct from a script dialogue "beat" denoting a brief pause)
 - Obstacle (whatever stands between a character and the aim, and so builds tension)
 - Beats as a staging plan (people move and the camera changes where a beat turns, not at random)
 
 ## Staging the Action
 
 - Mise-en-scène (everything placed before the camera: setting, props, light, costume, makeup, and the way people behave)
-- Scene blocking (rehearsing and fixing where performers move and where the camera stands through each beat of a scene; distinct from a 3D or level-design greybox blockout)
+- Scene blocking (rehearsing and fixing performer movement and camera placement per beat; distinct from 3D or level greybox blockout)
 - Deep vs. shallow space (important things stand near and far vs. all in about one plane; says nothing about what is sharp)
 - Frontal staging vs. direct address (figures face the camera squarely vs. they also speak to it)
 - Pause, burst, pause (a still moment before and after each fast one, so that a fight can be read; described for Hong Kong action films)
@@ -26,7 +26,7 @@
 ## Ways to Cover a Scene
 
 - Camera setup (one position of the camera with the lighting arranged for it; every new setup costs set time; distinct from narrative setup and payoff)
-- Planned shot vs. take vs. editorial shot (an intended continuous camera view on the shot list vs. one recorded attempt while rolling vs. a media span placed in a cut; one setup can yield multiple planned shots and one take can feed several editorial shots)
+- Planned shot vs. take vs. editorial shot (shot-list view vs. one recorded attempt vs. media span in a cut; one setup can yield many planned shots, one take many editorial shots)
 - Single-setup scene / sequence shot (a whole scene in one long take; the staging replaces the editing, so little can be repaired later)
 - Coverage vs. shot-by-shot shooting (several angles repeat most of the scene and leave the choice to the editor vs. each shot is made for one moment, with little overlap)
 - Matching reversals (two facing shots mirror each other in size, lens, and height; a small accidental difference looks like a mistake)

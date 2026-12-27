@@ -24,8 +24,8 @@
 - Company move (cast and crew change the location during the shoot, which costs hours)
 - Turnaround, two meanings (the rest between two working days vs. a project that one studio has dropped and another may take over)
 - Pickup vs. reshoot (a small missing piece filmed later vs. whole scenes made again)
-- Principal photography vs. second unit (the main shoot, from the first to the last planned day, vs. a separate small crew for shots without the main actors, such as driving or backgrounds)
-- Production breakdown vs. story breakdown (listing every cast member, prop, location, costume, and effect needed per scene on a breakdown sheet vs. mapping scene-by-scene dramatic beats, objectives, and story changes)
+- Principal photography vs. second unit (primary shoot across planned days vs. smaller separate crew capturing shots without principal cast)
+- Production breakdown vs. story breakdown (itemizing cast, props, locations, wardrobe, and effects per scene vs. mapping dramatic beats, goals, and turns)
 - Eighth (one eighth of a script page, the unit for planning shooting time)
 - Story day / script day (a numbered day inside the story that keeps clothes, wounds, and light consistent; not a shooting day)
 - Shooting schedule (order and length of the shoot, sorted by what is practical)
@@ -36,7 +36,7 @@
 
 ## People on Set
 
-- Producer vs. executive producer vs. line producer (carries the film from idea to delivery vs. often brings in money or rights vs. runs budget and logistics; credits vary by country and by film or television)
+- Producer vs. executive producer vs. line producer (shepherds concept to delivery vs. secures financing or rights vs. manages budget and logistics; credits vary)
 - First assistant director (plans the shooting days and keeps the set running, so that the director can direct)
 - Script supervisor (watches continuity and timing, notes the preferred takes, and speaks for the editor on set)
 - Gaffer vs. key grip (head of lighting vs. head of the grips, who support camera and lights with stands, flags, rigs, and dollies)
@@ -44,7 +44,7 @@
 - Production manager / UPM (runs daily logistics, crew, and spending under the line producer; in animation also the schedule)
 - Director of photography / cinematographer / DP (leads camera and light, and plans the look with the director)
 - Digital imaging technician / DIT (checks the recorded pictures on set and helps with exposure and first color)
-- Post-production supervisor (joins during pre-production prep to align dailies, color, VFX turnover specs, finishing budget and schedule, and delivery requirements before capture, then runs finishing through final delivery)
+- Post-production supervisor (aligns dailies, color, VFX turnover specs, finishing budget, schedule, and delivery in prep, then runs finishing to delivery)
 - Commissioner / commissioning editor (decides which programs a channel pays for)
 - Video village (the place away from the camera where people watch the picture on screens)
 - Closed set and barrier garment (only essential people may be there, without phones; a covering that prevents contact in an intimate scene)
@@ -52,7 +52,7 @@
 ## Editorial Review
 
 - Dailies / rushes (the shots of one day, watched soon afterward)
-- Director's cut vs. final cut (the version the director finishes without interference, or a later release under that name, vs. the last word on the released film, which a contract gives to somebody)
+- Director's cut vs. final cut (version the director finishes without interference, or a later release so named, vs. contractual last word on the released film)
 - Test screening (an unfinished film is shown to people from outside, and their reactions are collected)
 - Marked-up script / lined script (lines drawn through the script show which shot covers which words)
 - Preferred take / circled take (the attempt the director likes best, marked for the editor)

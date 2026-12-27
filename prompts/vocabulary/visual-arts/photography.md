@@ -50,7 +50,7 @@
 ## Changing a Picture Honestly
 
 - Cropping (cutting away the edges of a picture)
-- Toning vs. dodging and burning (brightness, contrast, and color of the whole picture vs. chosen areas lightened or darkened by hand; in a darkroom, toning means changing a print with chemicals)
+- Toning vs. dodging and burning (global tone and color adjustment vs. local lightening and darkening; in darkrooms, toning alters prints chemically)
 - Cloning vs. retouching (pixels are copied over something to hide or repeat it vs. the wider work of changing how a subject looks afterward, such as smoothing skin)
 - Staging in photography (a scene is arranged, and viewers are left to believe that it happened by itself)
 - Photo caption (who, what, where, when, and how the picture was made; alt text is for people who cannot see it)

@@ -26,8 +26,8 @@
 - Space switching (world, root, pelvis, prop parent constraints)
 - Gimbal lock Euler rotation-order selection and curve cleanup
 - Joint limits / angular constraints
-- Linear blend skinning (LBS)
-- Dual-quaternion skinning (DQS)
+- Linear blend skinning / LBS
+- Dual-quaternion skinning / DQS
 - Blend shapes / morph targets
 - Corrective blend shapes
 - Facial rigging (FACS: a system that describes every visible face movement as action units, the smallest movements, made by one or a few muscles)
@@ -57,8 +57,8 @@
 
 ## Procedural Kinematics
 
-- Forward kinematics (FK)
-- Inverse kinematics (IK)
+- Forward kinematics / FK
+- Inverse kinematics / IK
 - Two-bone IK / FABRIK / CCD
 - Foot planting / foot locking
 - Foot-skate suppression

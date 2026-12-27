@@ -40,8 +40,8 @@
 - Preference alignment via RLHF/PPO with KL-divergence anchoring
 - Direct preference optimization (DPO, KTO unpaired, ORPO reference-free)
 - Outcome Reward Models vs. Process Reward Models (ORM vs. PRM)
-- Reinforcement Learning with Verifiable Rewards on code/math (RLVR)
-- Group Relative Policy Optimization without a value critic (GRPO)
+- Reinforcement Learning with Verifiable Rewards / RLVR on code/math
+- Group Relative Policy Optimization / GRPO without a value critic
 - On-policy vs. off-policy sampling and reward-model over-optimization
 
 ## Model Consolidation
@@ -58,5 +58,5 @@
 - Training-serving skew detection (preprocessing and tokenizer parity)
 - Point-in-time feature-store joins preventing temporal target leakage
 - Dataset lineage manifests, seed logging, and reproducible training
-- Model publish vs. public release (registering a versioned checkpoint in an internal model registry with dataset/code lineage, evaluation gate, and permitted internal use vs. external or public model distribution requiring separate release, safety, and licensing sign-off)
-- Model card and promotion gate (documenting intended scope, evaluation limits, known failure modes, and explicit promotion criteria before moving a trained checkpoint from experimentation to staging or production serving)
+- Model publish vs. public release (internal registry checkpoint with lineage, eval gate, and internal use vs. public release needing separate safety and licensing sign-off)
+- Model card and promotion gate (intended scope, eval limits, known failure modes, and criteria before moving a checkpoint from experimentation to staging or production)

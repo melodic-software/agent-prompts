@@ -64,7 +64,8 @@
 - Route-based and interaction-triggered code splitting (dynamic `import()`)
 - ES module static analysis, side-effect flags, and dead-code tree shaking
 - Native browser Import Maps for runtime module resolution (`<script type="importmap">`)
-- Target-environment layering (inside each feature, code is sorted by where it runs: everywhere, browser, or Node; each layer may use only itself and the one that runs everywhere)
+- Feature-Sliced Design / FSD (frontend architecture partitioning code by business feature slices with unidirectional layer import boundaries)
+- Target-environment layering (sorting feature code by runtime target—shared, browser, or server—so each layer imports only itself and the shared layer)
 - Server/edge-side fragment composition (Edge-Side Includes, streaming micro-frontend assembly)
 - Micro-frontend composition (build packages, runtime federation, Web Components, iframes)
 - Cross-micro-frontend contract seams (shell routing, custom events, tokens)

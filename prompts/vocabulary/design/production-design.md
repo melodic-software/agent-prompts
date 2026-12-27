@@ -6,7 +6,7 @@
 - Forced perspective (things built too small or too large, or placed nearer or farther, so that size and distance deceive)
 - Rear projection (a filmed background thrown onto a screen behind the actors)
 - Flat vs. wild wall (a light, movable piece of scenery that stands in for a wall vs. a wall that can be taken out to make room for the camera)
-- Backing vs. translight (a large picture behind windows or doors that shows the world outside vs. a huge printed one that can be lit from the front or behind, for day or night)
+- Backing vs. translight (large exterior picture behind windows or doors vs. huge printed backdrop lit from front or behind for day or night)
 - Scale model of the set / foamcore model (for trying people, cameras, and light; a filmed miniature is something else)
 - Scenic painting and scenic finish (surfaces painted to look like other materials or places; the last paint and texture layer that makes them believable)
 - Practical (a lamp, faucet, or door on the set that really works)
@@ -15,7 +15,7 @@
 
 ## Planning the Look
 
-- Production designer vs. art director (leads the look of the whole film world vs. turns that look into drawings, schedules, budgets, and finished sets; some guides use both names for one job)
+- Production designer vs. art director (leads the film world's look vs. turns it into drawings, schedules, budgets, and sets; some guides use both names for one job)
 - Art department (the people who make the physical world of a film; in games it usually also makes the characters)
 - Standby (British name for the person who looks after one department's work during filming)
 - Look book (pictures collected in one document that show the tone and visual style before anything is built)

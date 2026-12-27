@@ -13,7 +13,7 @@
 
 ## Inner-Loop Feedback
 
-- Time to First Hello World (TTFHW)
+- Time to First Hello World / TTFHW
 - Inner-loop latency (edit-compile-test-reload)
 - Hot reload and watch-mode incrementalism
 - Fast local verification hooks

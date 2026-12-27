@@ -46,7 +46,7 @@
 ## Monitoring Vantage Points
 
 - Synthetic monitoring / black-box probing
-- Real User Monitoring (RUM)
+- Real User Monitoring / RUM
 - White-box vs. black-box telemetry
 - Heartbeat / dead-man's-switch monitoring
 - In-kernel bytecode observability (low-overhead syscall/network tracing)

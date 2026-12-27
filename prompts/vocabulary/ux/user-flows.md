@@ -25,7 +25,7 @@
 
 ## First-Time Onboarding
 
-- First-time user experience (FTUE)
+- First-time user experience / FTUE
 - Time-to-value / TTV compression
 - Gradual engagement (deferring account gates)
 - Template-seeded empty-state onboarding (blank-canvas mitigation)

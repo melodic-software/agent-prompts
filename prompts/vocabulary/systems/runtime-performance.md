@@ -8,7 +8,7 @@
 - Tail-at-scale (fan-out amplification, hedged and tied requests)
 - Hitching and jitter
 - Cold-start latency and prewarming
-- Time-to-first-byte (TTFB)
+- Time-to-first-byte / TTFB
 - Amortization and steady-state throughput
 - I/O-bound vs. compute-bound workloads
 
@@ -32,7 +32,7 @@
 - Hardware prefetcher friendliness
 - Data-Oriented Design (Structure of Arrays vs. Array of Structures)
 - Branch prediction and branchless hot paths
-- SIMD / vectorization and Instruction-Level Parallelism (ILP)
+- SIMD / vectorization and Instruction-Level Parallelism / ILP
 - NUMA locality
 - CPU affinity and core pinning
 - Thermal and power throttling

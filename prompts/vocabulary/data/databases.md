@@ -19,11 +19,11 @@
 
 ## Concurrency Control
 
-- Multi-Version Concurrency Control (MVCC)
+- Multi-Version Concurrency Control / MVCC
 - Two-Phase Locking (2PL / strict 2PL)
 - Shared, exclusive, and intent locks
 - Predicate and index-range / gap locks
-- Serializable Snapshot Isolation (SSI)
+- Serializable Snapshot Isolation / SSI
 - Optimistic concurrency control (CAS, version numbers)
 - Pessimistic locking
 - Deadlock detection and wait-for graphs
@@ -33,7 +33,7 @@
 - B-Trees / B+Trees (in-place pages, page splits, latch crabbing)
 - LSM-Trees (MemTable, SSTables, Bloom filters, write buffer)
 - Compaction strategies (size-tiered, leveled, FIFO)
-- Write-Ahead Logging (WAL)
+- Write-Ahead Logging / WAL
 - Checkpointing and ARIES recovery
 - Read, write, and space amplification
 - Buffer pool management and page cache

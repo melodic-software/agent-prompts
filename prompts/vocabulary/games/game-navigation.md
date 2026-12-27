@@ -29,7 +29,7 @@
 
 - Flocking / boids (separation, alignment, cohesion)
 - Formation movement (a group keeps its shape while it follows a path)
-- Reciprocal velocity obstacles (RVO)
+- Reciprocal velocity obstacles / RVO
 - Optimal reciprocal collision avoidance / ORCA (each of two characters takes half of the duty to swerve)
 - Dynamic local avoidance layers (steer around things that move, which a planned path does not foresee)
 - Influence maps (a grid whose values show, for example, how dangerous or crowded each place is)

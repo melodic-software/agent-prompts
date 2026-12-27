@@ -2,15 +2,15 @@
 
 ## Service Objectives
 
-- Service Level Indicators (SLIs)
-- Service Level Objectives (SLOs)
-- Service Level Agreements (SLAs)
+- Service Level Indicators / SLIs
+- Service Level Objectives / SLOs
+- Service Level Agreements / SLAs
 - Error budgets and error-budget policies
 - Multi-window multi-burn-rate alerting
 - Composite availability math (serial vs. parallel dependencies)
 - Hard vs. soft dependency availability budgets
 - Availability nines and downtime budgets
-- Production Readiness Reviews (PRR)
+- Production Readiness Reviews / PRR
 - Toil vs. engineering work
 - Empirical baselines over aspirational targets
 - Mean Time to Detect and Mean Time to Mitigate (MTTD, MTTM)
@@ -33,7 +33,7 @@
 
 - Priority-based load shedding
 - LIFO vs. FIFO overload queue management
-- Controlled Delay queue management (CoDel)
+- Controlled Delay / CoDel queue management
 - Adaptive concurrency limits (AIMD, gradient)
 - Graceful degradation and brownouts
 - Static stability (data plane survives control-plane outage)
@@ -57,7 +57,7 @@
 - Warm standby, pilot light, and cold backup
 - Multi-zone vs. multi-region failover and split-brain prevention
 - Automated backup integrity verification and restore drills
-- Point-in-time recovery for data corruption (PITR)
+- Point-in-time recovery / PITR for data corruption
 
 ## Incident Response
 

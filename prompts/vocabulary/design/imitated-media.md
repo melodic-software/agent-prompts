@@ -10,7 +10,7 @@
 - Transit-map diagram (thick lines at fixed angles, plain signs with one meaning, much empty ground)
 - Woodcut / linocut (the raised surface prints and the carved parts stay paper-white: bold black shapes, angular lines, visible gouge marks, often a single ink)
 - Japanese color woodblock print / ukiyo-e print (clear flat contour lines, flat areas of color, hand-graded bokashi bands often in sky or water, flattened space)
-- Screen-printed poster (a few flat inks laid one over another through stencils, large simple shapes; inks slightly out of register or grainy when the handmade side should show)
+- Screen-printed poster (few flat inks layered through stencils in large simple shapes; slight misregistration or grain when showing the handmade side)
 - Illuminated manuscript page (handwritten text with decorated initials and borders, small bright pictures, and gold leaf that catches the light)
 - Persian or early Mughal miniature painting (bright color and gold, even light without shadows, high viewpoint, little depth, fine patterns on cloth)
 - Black-figure vase painting (black profiles with scratched inner lines on a clay-colored ground, pattern bands)

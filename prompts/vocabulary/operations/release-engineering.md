@@ -19,7 +19,7 @@
 - Feature-flag ownership and expiry hygiene
 - Dead-flag pruning
 - Canary releases
-- Automated Canary Analysis (ACA)
+- Automated Canary Analysis / ACA
 - Automated SLO burn-rate rollback gates
 - Blue-green deployments
 - Rolling updates with surge and unavailable budgets
@@ -38,12 +38,12 @@
 - Forced-upgrade client version floors (`min_supported_version`)
 - Scream tests (traffic-gated brownout retirement before removal)
 - Graceful deprecation and sunset windows
-- Sunset tombstone archival and End-of-Life retirement (EOL)
+- Sunset tombstone archival and End-of-Life / EOL retirement
 
 ## Release Versioning
 
-- Semantic Versioning (SemVer)
-- Calendar Versioning (CalVer)
+- Semantic Versioning / SemVer
+- Calendar Versioning / CalVer
 - Pre-release identifiers and release candidates
 - ABI and symbol versioning for binary compatibility
 - Automated release-notes generation
@@ -53,6 +53,6 @@
 
 - DORA Deployment Frequency
 - DORA Lead Time for Changes
-- DORA Change Failure Rate (CFR)
+- DORA Change Failure Rate / CFR
 - DORA Failed Deployment Recovery Time (formerly MTTR)
 - DORA Rework Rate

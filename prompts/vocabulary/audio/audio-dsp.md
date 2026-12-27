@@ -18,7 +18,7 @@
 
 - IIR / biquad filters
 - FIR linear-phase filters
-- State-variable filters (SVF)
+- State-variable filters / SVF
 - Zero-delay feedback / ZDF topology-preserving virtual-analog filters
 - Filter stability / coefficient smoothing
 - Parametric EQ / shelving filters
@@ -45,7 +45,7 @@
 - LUFS / LKFS (integrated, short-term, momentary)
 - True Peak / dBTP oversampled metering
 - Inter-sample clipping prevention
-- Loudness range (LRA)
+- Loudness range / LRA
 - Dynamic range / crest factor
 
 ## Audio Codecs

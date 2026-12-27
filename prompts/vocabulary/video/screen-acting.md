@@ -29,4 +29,4 @@
 
 - Performance capture vs. motion capture (face, fingers, and fine expression are recorded too vs. often the movement of the body alone; many use both names for the same thing)
 - Eyes lead the head (the look moves first and the head follows, as in most living movement)
-- Idle motion of the body (tiny balancing and breathing movements of a figure that does nothing else; in two small tests a swaying figure's pain looked a little stronger and touched viewers a little more than a frozen one's)
+- Idle motion of the body (subtle balancing and breathing in a still figure; in two small tests, slightly heightened perceived pain vs. a frozen pose)

@@ -18,7 +18,7 @@
 ## Child Online Protection
 
 - Verifiable parental consent (US: a parent's yes, with reasonable proof that it is the parent, before data about a child under 13 is collected)
-- Age of digital consent (common name for the age from which a child may agree alone to the use of personal data; 16 in the EU unless a country sets a lower one, never below 13)
+- Age of digital consent (minimum age for a child to consent alone to personal-data processing; 16 in the EU unless lowered nationally, floor 13)
 - Mixed audience (US rule: made for children too, but not mainly for them; ask the age before collecting anything else)
 - Neutral age question (no age is filled in beforehand, and nothing hints at the answer that opens the door)
 - User-to-user service (British law: any online service on which one user can meet what another one made or wrote)

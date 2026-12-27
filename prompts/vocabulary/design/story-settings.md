@@ -19,7 +19,7 @@
 
 - Steampunk (Victorian and Edwardian dress and engineering pushed into invented steam machines: brass, rivets, gears, gauges, pipes, leather)
 - Atomic Age / Googie retrofuture (about 1945 to 1970: starbursts, boomerangs, atom shapes, fins, upswept roofs, saucers, cheerful advertising; also called atompunk)
-- Cassette futurism (the future as seen in the 1970s and 1980s: bulky angular hardware, chunky keys and switches, small amber or green tube screens, printed labels; worn surfaces make it a used future)
+- Cassette futurism (future as imagined in the 1970s–80s: bulky angular hardware, chunky keys, amber or green tube screens, labels; wear makes a used future)
 - Spotless new-looking future (large smooth panels, thin gaps, white surfaces, glass, lines of light, nothing worn; the opposite of a used future)
 - Grounded near-future spacecraft (white modules, bolts, hatches, handrails, labels, physical switches; today's space engineering carried a step further)
 - 1970s science-fiction paperback cover art (huge, bulky, brightly colored ships and machines rearing over landscapes and skies, with people tiny or absent, smooth airbrushed paint)
@@ -48,7 +48,7 @@
 - Cyberpunk (near future of powerful companies, networks, altered bodies, and poor lives; can be clay or pixels)
 - Dark fantasy (a magic world with the dread, cruelty, or monsters of horror)
 - Gothic (castles, churches, crypts, vampires, and night)
-- Noir / film noir (detectives, killers, femmes fatales, and corrupt cities, after crime films of the 1940s and 1950s; low-key black and white is common, not required)
+- Noir / film noir (detectives, killers, femmes fatales, and corrupt cities from 1940s–1950s crime films; low-key black and white is common, not required)
 - Post-apocalyptic wasteland (few people living among the remains of war, plague, or disaster)
 - Wild West (the American frontier of the 1800s: saloons, dust, hats, revolvers)
 - Folklore and myth (gods, spirits, and creatures from the traditional stories of a real people; name the people)

@@ -2,11 +2,11 @@
 
 ## What the Story Is About
 
-- Logline vs. pitch and pitch materials (one or two sentences with the hero, the trouble, and the stakes vs. presenting the idea—spoken or written—to win support, backed by a one-sheet, pitch deck, or lookbook; distinct from an internal animation storyboard pitch)
-- Premise vs. theme (the "what if" from which characters and plot grow vs. what the story is really about beneath its events; some writers use "premise" for the claim a story proves)
+- Logline vs. pitch and pitch materials (brief hero, conflict, and stakes vs. external pitch backed by one-sheet, deck, or lookbook; not an internal board pitch)
+- Premise vs. theme (the "what if" seed driving plot vs. underlying meaning beneath events; some use "premise" for the story's thesis)
 - Genre (a family of stories that share a kind of setting, character, plot, and theme)
 - Stakes (what the character loses if they fail)
-- Protagonist vs. antagonist (the central character, whose choices drive the story, vs. whoever or whatever works against that character's goal, which can be a storm or a friend)
+- Protagonist vs. antagonist (central character whose choices drive the story vs. any opposing force, human or environmental, blocking that goal)
 - Character arc vs. emotional arc (how a person changes from beginning to end vs. the rise and fall of feeling over the whole story, which studies estimate from its words)
 - Motivated vs. earned (a line or act follows believably from what came before vs. the story has laid enough groundwork for a big moment)
 
@@ -18,7 +18,7 @@
 - Hero's journey / monomyth (Joseph Campbell's model of departure, trial, and changed return; the claim that all myths share it is a popular myth itself and disputed)
 - Story circle (writer Dan Harmon's own eight steps: a character leaves the familiar, gets a wish, pays for it, and returns changed)
 - Nonlinear story vs. flashback (events are told out of their order in time vs. one scene from the past placed in the present)
-- Narrative sequence vs. effects sequence (several story scenes that together complete one larger step, such as a heist, vs. an editorial or VFX shot grouping managed across post-production departments; link units explicitly when IDs diverge)
+- Narrative sequence vs. effects sequence (story scenes forming one larger dramatic step vs. post-production editorial or VFX shot group; map IDs explicitly when they diverge)
 
 ## Turns of the Plot
 
@@ -32,7 +32,7 @@
 
 ## Building a Scene
 
-- Narrative scene vs. production scene (a unit of story in one place at one time where something changes vs. a numbered capture and breakdown unit on the shooting schedule; distinct from a single camera view called a scene in some animation workflows)
+- Narrative scene vs. production scene (continuous story unit of time, place, and change vs. numbered schedule breakdown unit; distinct from animation camera-view scenes)
 - Scene and sequel (a pair: an attempt that goes wrong, then the reaction and new decision)
 - Dilemma (a choice in which every option costs something; an obstacle only blocks)
 - Set piece (a large, self-contained scene planned as a high point)
@@ -53,7 +53,7 @@
 ## Planning Documents
 
 - Synopsis (a short prose summary of the story arc and ending, used for quick reading or pitches)
-- Treatment vs. scriptment (prose conveying the intended screen experience before scripting vs. a longer treatment that already includes selected scripted scenes and dialogue; local usage varies)
+- Treatment vs. scriptment (prose conveying the screen experience before scripting vs. expanded treatment with selected scripted scenes and dialogue; usage varies)
 - Breaking story / to break a story (working out the main events of a story before the script is written)
 - Beat sheet vs. step outline (only the key events, without dialogue, vs. numbered scenes in plain sentences, each following from the last)
 - Outline (a plan of causal structure, turns, and pacing before drafting, at whatever level of detail the round requires)

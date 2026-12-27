@@ -4,7 +4,7 @@
 
 - North Star metric
 - Actionable input drivers vs. vanity metrics
-- Overall Evaluation Criterion (OEC)
+- Overall Evaluation Criterion / OEC
 - Guardrail and counter-metrics
 - Goodhart's Law
 - Leading vs. lagging indicators
@@ -22,7 +22,7 @@
 - Hypothesis-driven A/B testing (falsifiable prediction, OEC, stopping rule)
 - Randomization unit (user, session, cluster, geo)
 - Triggered analysis (filtering evaluation to exposed units)
-- Statistical power and Minimum Detectable Effect (MDE)
+- Statistical power and Minimum Detectable Effect / MDE
 - Ratio metrics and delta-method variance
 - Confidence intervals and p-value hygiene
 - A/A validation test
@@ -31,11 +31,11 @@
 
 ## Statistical Integrity
 
-- Sample Ratio Mismatch (SRM)
+- Sample Ratio Mismatch / SRM
 - Peeking and optional-stopping inflation
 - Sequential testing
 - Multiple-testing correction (Bonferroni, Benjamini–Hochberg)
-- Variance reduction (CUPED)
+- CUPED variance reduction (adjusts experiment metrics using pre-experiment covariates)
 - Novelty and primacy effects
 - Simpson's paradox
 - Network interference and spillover (cluster randomization)
@@ -43,7 +43,7 @@
 ## Quasi-Experiments
 
 - Geo-lift and switchback quasi-experiments
-- Difference-in-differences causal estimation (DiD)
+- Difference-in-differences / DiD causal estimation
 - Holdout groups and long-term effect measurement
 
 ## Learning Loops

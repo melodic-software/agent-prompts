@@ -2,7 +2,7 @@
 
 ## Production Leadership
 
-- Game director (answers for the whole game, its schedule and money included; elsewhere the creative director or the lead designer decides the same things, so ask who decides what)
+- Game director (owns overall game, schedule, and budget; elsewhere creative director or lead designer holds this authority, so confirm)
 - Self-managing teams vs. ladder of producers (teams choose their work and may stop their own game vs. producers of several ranks plan and lead; two schools)
 - Outsourcing manager (looks after contracts, dates, and quality of work done outside the studio)
 

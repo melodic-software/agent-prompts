@@ -5,9 +5,9 @@
 - Confidentiality, integrity, authenticity, and non-repudiation
 - Symmetric encryption
 - Asymmetric cryptography (public-key)
-- Authenticated Encryption with Associated Data (AEAD)
+- Authenticated Encryption with Associated Data / AEAD
 - Unauthenticated mode hazards (ECB, CBC malleability, encrypt-and-MAC)
-- Message Authentication Codes (HMAC)
+- Message Authentication Codes / MAC and HMAC
 - Digital signatures
 - Ephemeral key agreement (Diffie-Hellman / ECDH)
 - Cryptographic hash functions (preimage and collision resistance)
@@ -24,13 +24,13 @@
 
 ## Cryptographic Randomness
 
-- Cryptographically Secure PRNGs (CSPRNG)
+- Cryptographically Secure PRNGs / CSPRNG
 - Entropy sources
 - Nonce / IV uniqueness and reuse hazards
 
 ## Public Key Infrastructure
 
-- Public Key Infrastructure (PKI)
+- Public Key Infrastructure / PKI
 - X.509 certificate chains and trust anchors
 - Certificate validation (hostname, expiry, key usage, chain)
 - Certificate revocation (CRL, OCSP stapling, short-lived certs)
@@ -39,10 +39,10 @@
 
 ## Cryptographic Protocols
 
-- Perfect Forward Secrecy (PFS)
+- Perfect Forward Secrecy / PFS
 - Post-compromise security
 - Hybrid classical and post-quantum key exchange and signatures (ML-KEM, ML-DSA)
-- Threshold cryptography and multi-party computation signing (MPC)
+- Threshold cryptography and multi-party computation / MPC signing
 
 ## Key Lifecycle
 

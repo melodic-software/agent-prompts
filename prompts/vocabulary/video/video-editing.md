@@ -3,8 +3,8 @@
 ## Editorial Structure
 
 - Murch's Rule of Six (emotion, story, rhythm, eye-trace, 2D/3D space)
-- Cut milestones and approved cut (selects reel, assembly, rough cut, fine cut, picture lock; an approved cut designates a specific cut version cleared for a stated downstream use, distinct from a working cut or full picture lock)
-- Cut, three senses (an edit version of a sequence, an edit point where two shots meet, or a removal request; confirm which sense is meant before altering a timeline)
+- Cut milestones and approved cut (selects, assembly, rough, fine, picture lock; approved cut clears a version for named downstream use, not working cut or full lock)
+- Cut, three senses (sequence edit version, join point between shots, or removal request; confirm sense before altering a timeline)
 - Eye-trace continuity aligning focal landing zones across adjacent cuts
 - Pacing modulation and average shot length / ASL rhythmic control
 - Reaction holds and cutting on emotional inflection over line ends
@@ -56,10 +56,10 @@
 - Layer-stack timelines vs. directed-acyclic node-graph dataflow models
 - Track timeline vs. keyframe dopesheet vs. speed/value graph editors
 - Nested sequences and pre-compositions with upstream ripple propagation
-- Offline proxy transcoding, online conform, and reconform (relinking proxies to camera masters, and rebuilding or updating an edit after recuts while tracking invalidated downstream VFX, color, and sound turnovers)
+- Offline proxy transcoding, online conform, and reconform (relinking proxies to masters and updating recuts while tracking invalidated VFX, color, and sound turnovers)
 - Frame rate and time base (distinguishing capture rate from edit playback rate and rational tick bases; mixed rates require explicit pull-down or retiming rules)
 - SMPTE timecode (drop-frame 29.97/59.94 vs. non-drop-frame counting)
-- Source range vs. timeline range (the span of original media vs. its placement in an edit; exchange media version, frame rate, time base, and inclusive vs. exclusive end-point conventions so notes survive recuts)
+- Source range vs. timeline range (original media span vs. edit placement; exchange media version, fps, time base, and endpoint inclusivity so notes survive recuts)
 - Handles (extra source frames delivered before the in-point and after the out-point so transitions, trims, and VFX pulls remain flexible)
 - Timeline interchange formats (EDL, AAF, XML, OpenTimelineIO / OTIO)
 - Reference-movie visual diffing, timecode burn-ins, and turnover specs

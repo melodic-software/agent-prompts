@@ -31,9 +31,9 @@
 
 ## Surface Texturing
 
-- Normal mapping (a picture of surface directions changes how light falls, but not the shape, so the outline stays flat; tangent-space vs. object-space, MikkTSpace)
+- Normal mapping (surface-direction map alters lighting without changing geometry, keeping silhouettes flat; tangent-space vs. object-space, MikkTSpace)
 - Bump / height maps (a gray picture of heights; used as a bump map it changes only the shading, like a normal map)
-- Parallax occlusion mapping (POM)
+- Parallax occlusion mapping / POM
 - Tessellation (the graphics card cuts a coarse shape into many small triangles)
 - Displacement mapping (a height picture moves the surface itself, so bumps are real shape; often used with tessellation)
 - Detail maps and macro-micro material variation (tiling high-frequency normal and micro-roughness breakup layered over macro masks)
@@ -44,7 +44,7 @@
 - Material layering / height-blend masks
 - Sparse virtual texturing vs. runtime virtual texturing (paged offline megatexture streaming vs. on-the-fly cached procedural terrain shading)
 - Scanned / photogrammetry materials
-- Delighting (shadows and highlights are removed from a photographed color texture, so that only the lamps of the scene make them; dark stains and shadows are hard to tell apart)
+- Delighting (removes shadows and highlights from photographed albedo so only scene lights cast them; dark stains and shadows are hard to separate)
 
 ## Surface Weathering
 

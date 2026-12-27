@@ -53,5 +53,5 @@
 - Deterministic enforcement ladder (code, schemas, evals, prose)
 - Bounded execution budgets (step, token, wall-clock, cost caps)
 - Loop, retry-thrash, and stall detection
-- Human-in-the-loop approval gates for irreversible actions (HITL)
+- Human-in-the-loop / HITL approval gates for irreversible actions
 - Reversibility-calibrated autonomous stewardship and noop backoff

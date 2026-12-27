@@ -55,7 +55,7 @@
 - Lifelike shapes under dramatic light (strong contrast, deep shadow, or one color laid over everything)
 - Stylized realism (materials and shadows behave as in life, while jaws, hands, and houses are exaggerated)
 - Semi-realistic look (believable bodies and materials with simplified or idealized features, such as cleaner skin, larger eyes, and styled hair)
-- Graphic realism (realistic proportions and scale, but simplified forms, few materials, and strong graphic design and color; one studio's term, so always explain it)
+- Graphic realism (realistic proportions and scale with simplified forms, few materials, and strong graphic design and color; one studio's term, explain it)
 - Black-and-white film look (lifelike grays, deep blacks, film grain or scratches, film framing)
 
 ## Ambiguous Words to Resolve First

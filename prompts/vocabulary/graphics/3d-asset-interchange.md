@@ -2,7 +2,7 @@
 
 ## Runtime Geometry Roles
 
-- Geometry roles (render geometry as intended final image source vs. runtime LODs for rendering cost vs. viewport or layout proxies as cheap editing stand-ins vs. collision proxies for physics geometry)
+- Geometry roles (final-image render geometry vs. runtime LODs for draw cost vs. cheap viewport/layout editing stand-ins vs. physics collision proxies)
 - Modular character (a figure built from separate parts, so outfits can be swapped)
 
 ## LOD Optimization
@@ -28,7 +28,7 @@
 
 - Automated asset validation gates (polycount, UV bounds, naming, scale)
 - Publishing an asset (handing on the checked result of a task for the next step, kept apart from the working file; not the same as publishing a game)
-- Revision vs. variant (a changed version that still serves the same use vs. one made for another situation, such as the damaged form of an object; not everybody separates the words this way)
+- Revision vs. variant (an updated version serving the same use vs. an alternate form made for a different situation; not all teams separate the two terms)
 - Non-destructive source-to-runtime export pipelines
 - Authoring format vs. delivery format (keeps the data needed for further editing vs. leaves it out, so that the file is small and quick to load)
 - KTX2-class supercompressed universal GPU texture packaging

@@ -10,27 +10,27 @@
 
 ## Intermediate Representations
 
-- Intermediate representation (IR)
-- Control-flow graphs and basic blocks (CFG)
+- Intermediate representation / IR
+- Control-flow graphs / CFG and basic blocks
 - Dominator trees and dominance frontiers
-- Static Single Assignment form and phi nodes (SSA)
+- Static Single Assignment / SSA form and phi nodes
 - Sea-of-nodes IR
-- Continuation-passing style IR (CPS)
+- Continuation-passing style / CPS IR
 - Defunctionalization and closure conversion
 - Monomorphization vs. type erasure
 
 ## Middle-End Optimizations
 
 - Constant folding and constant propagation
-- Copy propagation and common subexpression elimination (CSE)
-- Global value numbering (GVN)
-- Partial redundancy elimination (PRE)
-- Dead code elimination and unreachable code removal (DCE)
+- Copy propagation and common subexpression elimination / CSE
+- Global value numbering / GVN
+- Partial redundancy elimination / PRE
+- Dead code elimination / DCE and unreachable code removal
 - Function inlining and devirtualization
-- Tail-call optimization (TCO)
-- Escape analysis and scalar replacement of aggregates (SROA)
+- Tail-call optimization / TCO
+- Escape analysis and scalar replacement of aggregates / SROA
 - Points-to and alias analysis for memory disambiguation
-- Loop-invariant code motion (LICM)
+- Loop-invariant code motion / LICM
 - Loop unrolling, loop fusion, loop tiling / blocking, and strength reduction
 - Auto-vectorization and polyhedral loop optimization
 - Equality saturation and e-graphs
@@ -44,8 +44,8 @@
 - Peephole optimization
 - Calling conventions, stack frames, and ABI layout
 - DWARF debug metadata and dynamic linking (PLT / GOT)
-- Link-Time Optimization (LTO)
-- Profile-Guided Optimization (PGO)
+- Link-Time Optimization / LTO
+- Profile-Guided Optimization / PGO
 - Translation validation and verified compilation
 
 ## Adaptive Runtime Compilation
@@ -53,7 +53,7 @@
 - Ahead-of-Time vs. Just-in-Time compilation (AOT vs. JIT)
 - Tiered compilation (interpreter, baseline JIT, optimizing JIT)
 - Method-based vs. tracing JIT compilation
-- On-Stack Replacement (OSR)
+- On-Stack Replacement / OSR
 - Speculative optimization and deoptimization (bailouts)
-- Inline caching and polymorphic inline caches (PICs)
+- Inline caching and polymorphic inline caches / PICs
 - Bytecode virtual machines (stack vs. register VMs)

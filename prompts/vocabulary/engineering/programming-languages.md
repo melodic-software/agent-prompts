@@ -11,7 +11,7 @@
 - Full abstraction
 - Contextual equivalence
 - Curry-Howard correspondence (proofs as programs)
-- Normalization by evaluation (NbE)
+- Normalization by evaluation / NbE
 - Strong normalization vs. Turing completeness
 
 ## Type Systems
@@ -21,7 +21,7 @@
 - Parametric polymorphism / System F and ad-hoc polymorphism
 - Subtyping and variance (covariant, contravariant, invariant)
 - Algebraic data types (sum and product types)
-- Generalized Algebraic Data Types (GADTs)
+- Generalized Algebraic Data Types / GADTs
 - Rank-N polymorphism and existential types
 - Reified vs. erased generics
 - Row polymorphism and structural records
@@ -49,7 +49,7 @@
 - Call-by-value, call-by-name, and call-by-need
 - Strict vs. lazy evaluation and thunks
 - Lexical vs. dynamic scoping and closures
-- Continuation-passing style (CPS)
+- Continuation-passing style / CPS
 - First-class and delimited continuations (`shift` / `reset`)
 - Coroutines and generators
 - Dynamic dispatch vs. multiple dispatch

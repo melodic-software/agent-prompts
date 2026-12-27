@@ -4,7 +4,7 @@
 
 - Costume design (what each character wears, and what it says about them; fashion design has no story to serve)
 - Superhero costume (chest emblem, mask, cape, tight suit, two or three colors per hero)
-- Costume breakdown vs. costume change (the list of what everybody wears in every scene, with copies, or in concept art a drawing of one outfit's layers vs. one new outfit tied to a point in the story)
+- Costume breakdown vs. costume change (list of everyone's scene outfits and copies, or a layered-outfit concept drawing vs. a new outfit tied to a story point)
 - Crowd costume / background costume (clothes for background people, planned as one group)
 - Swatch (a small piece of cloth for judging color, weight, and texture)
 

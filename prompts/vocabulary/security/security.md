@@ -18,7 +18,7 @@
 ## Threat Modeling
 
 - Explicit trust boundaries and attack surface minimization
-- Data-flow diagrams (DFDs)
+- Data-flow diagrams / DFDs
 - STRIDE and PASTA threat modeling
 - Attack trees and abuse / misuse cases
 - CVE reachability analysis, EPSS scoring, and VEX exploitability triage
@@ -28,7 +28,7 @@
 
 - SQL injection and parameterized queries
 - OS command injection
-- Server-Side Template Injection (SSTI)
+- Server-Side Template Injection / SSTI
 - LDAP and XPath injection
 - Context-aware output encoding
 - Input canonicalization and allowlist validation
@@ -36,7 +36,7 @@
 - Content Security Policy / CSP and Trusted Types
 - Cross-Site Request Forgery (CSRF — `SameSite`, `Origin`, tokens)
 - Server-Side Request Forgery (SSRF — egress allowlists, DNS rebinding, metadata)
-- XML External Entity injection prevention (XXE)
+- XML External Entity / XXE injection prevention
 - Open redirect
 - Clickjacking and framing protection
 - Browser security headers (`HSTS`, `COOP`, `COEP`, `CORP`)
@@ -48,7 +48,7 @@
 - Unsafe deserialization
 - Prototype pollution
 - HTTP request smuggling and desync
-- Catastrophic regex backtracking (ReDoS)
+- Catastrophic regex backtracking / ReDoS
 - Zip slip and decompression bombs
 - Memory-safety flaws (buffer overflow, use-after-free, integer overflow)
 - Replay attacks
@@ -62,15 +62,15 @@
 - MicroVMs and WebAssembly VM isolates
 - Default-deny network policies and egress filtering
 - Mandatory tenant-context propagation
-- Row-level security (RLS)
+- Row-level security / RLS
 
 ## Software Supply Chain
 
 - Dependency pinning and lockfile integrity checksums
 - Transitive dependency auditing
 - Typosquatting and dependency confusion prevention
-- Software Bill of Materials (SBOM)
-- Signed build provenance and supply-chain integrity levels (SLSA)
+- Software Bill of Materials / SBOM
+- SLSA signed build provenance and supply-chain integrity levels
 - Hermetic reproducible builds
 - Artifact signing and verification
 - Dynamic Application Security Testing / DAST and runtime security probing

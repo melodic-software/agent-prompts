@@ -20,7 +20,7 @@
 - Extreme (the drawing where a movement reaches its farthest point; many call any key pose that, so ask which is meant)
 - Mixed ones and twos / frame-rate modulation (ones, twos, threes, and holds inside one motion; the second name is a critic's)
 - Apparent motion (the brain sees movement in a row of still pictures; "persistence of vision" is the popular but disproved explanation)
-- Smoothness threshold vs. strobing (the lowest number of poses a second that still looks smooth, higher for faster movement, vs. a shape that no longer overlaps its last position, so separate images show)
+- Smoothness threshold vs. strobing (lowest poses per second still looking smooth, rising with speed, vs. a shape no longer overlapping its prior frame so separate images show)
 - Line test / pencil test (plain drawings played at speed to judge movement before color)
 - Full animation (whole figures redrawn often, with little reuse; the name states an amount, not a quality)
 

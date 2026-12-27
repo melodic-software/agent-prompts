@@ -9,7 +9,7 @@
 - Short-lived access tokens
 - Refresh token rotation and reuse detection
 - Sender-constrained tokens (DPoP, mTLS certificate-bound)
-- Mutual TLS (mTLS)
+- Mutual TLS / mTLS
 - Token introspection vs. stateless JWT validation
 - JWT pitfalls (`alg: none`, key confusion, `aud` / `iss` / `exp` checks)
 - Step-up authentication
@@ -27,25 +27,25 @@
 
 ## Account Lifecycle
 
-- Account takeover recovery hygiene (ATO)
-- Identity lifecycle provisioning and deprovisioning (SCIM)
+- Account takeover / ATO recovery hygiene
+- SCIM identity lifecycle provisioning and deprovisioning
 
 ## Access Control Models
 
-- Role-Based Access Control (RBAC)
-- Attribute-Based Access Control (ABAC)
+- Role-Based Access Control / RBAC
+- Attribute-Based Access Control / ABAC
 - Relationship-Based Access Control (ReBAC / tuple graphs)
 - Capability-Based Access Control
 - Discretionary vs. Mandatory Access Control (DAC vs. MAC)
 - Default-deny policy evaluation
 - Policy-as-Code with Policy Decision Point and Enforcement Point (PDP, PEP)
-- Separation of Duties (SoD)
-- Just-in-Time and ephemeral privilege elevation (JIT)
+- Separation of Duties / SoD
+- Just-in-Time / JIT and ephemeral privilege elevation
 
 ## Authorization Vulnerabilities
 
 - Broken Object-Level Authorization (BOLA / IDOR)
-- Broken Function-Level Authorization (BFLA)
+- Broken Function-Level Authorization / BFLA
 - Broken Object Property-Level Authorization (BOPLA / mass assignment)
 - Horizontal privilege escalation
 - Vertical privilege escalation

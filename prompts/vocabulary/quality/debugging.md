@@ -30,7 +30,7 @@
 - Crash vs. hang (the program ends vs. it still runs but no longer answers)
 - Off-by-one error (fencepost)
 - Race condition and data race
-- Time-of-Check to Time-of-Use (TOCTOU)
+- Time-of-Check to Time-of-Use / TOCTOU
 - Floating-point and rounding drift
 - Clock, timezone, DST, and leap-year boundary defects
 - Character encoding and normalization defects (mojibake)
@@ -40,8 +40,8 @@
 
 - Symptom vs. root-cause separation
 - 5 Whys causal inquiry
-- Fault Tree Analysis (FTA)
-- Ishikawa diagrams (Fishbone)
+- Fault Tree Analysis / FTA
+- Ishikawa / fishbone diagrams
 - Environment health verification before bug classification
 - Baseline regression comparison
 - Failing-first regression test pinning

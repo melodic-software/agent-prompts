@@ -42,7 +42,7 @@
 - Blocking vs. non-blocking comment labels
 - Full-fix-only inline code suggestions
 - Automation-first style enforcement
-- Rubber-stamping anti-pattern (LGTM)
+- Rubber-stamping / LGTM anti-pattern
 - Bikeshedding (Law of Triviality)
 - Nitpick fatigue and review bottlenecks
 

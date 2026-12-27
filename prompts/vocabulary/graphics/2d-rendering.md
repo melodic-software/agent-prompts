@@ -41,7 +41,7 @@
 - 2D raycast visibility polygons (shadow-casting occluder segments)
 - Hard and soft penumbra 2D shadow-volume projection
 - Jump Flooding Algorithm / JFA 2D distance-field generation
-- 2D SDF ray-marched global illumination (GI)
+- 2D SDF ray-marched global illumination / GI
 - 2D Radiance Cascades (multi-scale angular-spatial light probes)
 - Emissive sprite extraction and selective 2D bloom masks
 - Light-cookie projection and animated caustic overlays

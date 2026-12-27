@@ -36,19 +36,19 @@
 ## Memory Models
 
 - Atomic operations
-- Compare-and-Swap (CAS)
-- Load-Link / Store-Conditional (LL/SC)
+- Compare-and-Swap / CAS
+- Load-Link/Store-Conditional / LL/SC
 - Fetch-and-Add
 - Memory ordering (happens-before, seq-cst, acquire-release, relaxed)
 - Memory fences / barriers
-- Store buffers and cache coherency (MESI)
+- Store buffers and MESI cache coherency
 
 ## Non-Blocking Progress
 
 - Progress guarantees (wait-free, lock-free, obstruction-free)
 - ABA problem and tagged pointers
 - Hazard pointers
-- Epoch-based reclamation and Quiescent-State-Based Reclamation (QSBR)
+- Epoch-based reclamation and Quiescent-State-Based Reclamation / QSBR
 - Lock-free SPSC, MPSC, and MPMC ring-buffers
 
 ## Concurrency Hazards
@@ -58,13 +58,13 @@
 - Livelock
 - Starvation and fairness
 - Data race vs. race condition
-- Time-of-check to time-of-use race (TOCTOU)
+- Time-of-check to time-of-use / TOCTOU race
 - Atomicity violation and order violation
 - Lock contention and lock convoying
 - Priority inversion, priority inheritance, and priority ceiling
 - Thundering herd and spurious wakeups
 - Timing-dependent flakiness
-- Dynamic partial-order reduction (DPOR)
+- Dynamic partial-order reduction / DPOR
 
 ## Deterministic Runtime State
 

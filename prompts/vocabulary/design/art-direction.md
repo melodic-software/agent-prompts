@@ -4,13 +4,13 @@
 
 - Visual pillars (3–5 verifiable aesthetic criteria arbitrating visual production choices)
 - Living style bible (canonical do/don't paint-overs, material targets, proportion rules, and motif catalogs)
-- Visual target / target frame (example of intended appearance and visual hierarchy, often a mock-up or still rather than a finished vertical slice; record what was simulated and which runtime or gameplay questions remain open)
-- Beautiful corner / beauty corner (polished in-engine area for evaluating visual direction, shaders, and lighting; gameplay, full-level budgets, repeatable production throughput, and runtime performance each require separate evidence)
+- Visual target / target frame (intended look and hierarchy mock-up or still, not a vertical slice; log simulated elements and open runtime or gameplay questions)
+- Beautiful corner / beauty corner (polished in-engine area for look, shaders, lighting; gameplay, level budgets, throughput, and runtime performance require separate evidence)
 - Primary-reference curation discipline (anchoring look development in real-world craft over derivative tropes)
 - Silhouette readability gate (solid black-fill recognition check at expected viewing and gameplay distances)
 - Grayscale value-check and squint review gates (validating graphic clarity before hue or surface-detail polish)
 - Visual-noise budgeting and readability-over-realism arbitration across gameplay and UI focal zones
-- Visual development / visdev vs. look development / lookdev (pre-production exploration of world shapes, color, composition, and mood vs. testing how 3D geometry, shaders, materials, and lighting realize rendered appearance across disciplines)
+- Visual development / visdev vs. look development / lookdev (pre-production shape, color, composition, and mood exploration vs. testing how 3D geometry, shaders, materials, and lighting render)
 - Cross-sensory aesthetic unity (aligning visual language, motion cadence, soundscape, and interface tone into one cohesive sensory identity)
 - Visual-mechanical honesty (ensuring surface readability, scale cues, and visual weight faithfully reflect interactive collision and gameplay behavior)
 - Structured art-direction paint-over feedback loops for internal teams and external co-development partners
@@ -18,8 +18,8 @@
 
 ## Form Hierarchy
 
-- Archetypal shape language (optional starting heuristic associating circles with warmth, squares with stability, and triangles with speed or threat; cultural context and silhouette readability in-scene override fixed rules)
-- Big-medium-small form-ratio heuristic (70-20-10 starting massing proportion across characters, props, and architecture; verify legibility at intended viewing scale rather than treating ratios as fixed rules)
+- Archetypal shape language (optional heuristic: circles warmth, squares stability, triangles speed or threat; cultural context and in-scene silhouette read override)
+- Big-medium-small form-ratio heuristic (70-20-10 starting massing for characters, props, and architecture; verify viewing-scale legibility rather than enforcing fixed rules)
 - 60-30-10 dominant, secondary, and accent balance heuristic (optional starting allocation for value, color, or detail density across compositions, verified in context rather than enforced rigidly)
 - Detail-density rest zones (quiet low-frequency surfaces framing high-frequency focal clusters)
 - Oversized chamfered silhouettes and deliberate proportion exaggeration for distance readability

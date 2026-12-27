@@ -62,7 +62,7 @@
 
 - Browser storage tiers (`localStorage`, `IndexedDB`, Cache API, OPFS)
 - Origin storage quotas, persistent storage grants, and LRU origin eviction
-- Origin Private File System synchronous worker access handles (OPFS)
+- Origin Private File System / OPFS synchronous worker access handles
 - Third-party storage partitioning (top-level site and origin keying across storage tiers)
 
 ## Script Execution
@@ -72,5 +72,5 @@
 - Dense packed vs. holey array storage transitions and element-kind deoptimization
 - WebAssembly linear memory, streaming instantiation, and host marshaling
 - WebAssembly 3.0 capabilities (WasmGC managed types, Memory64, multiple memories, tail calls, exception handling)
-- JS Promise Integration for async host-import suspension (JSPI)
+- JS Promise Integration / JSPI for async host-import suspension
 - Detached DOM subtree retention and `WeakRef` / `FinalizationRegistry` hooks

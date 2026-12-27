@@ -26,7 +26,7 @@
 - GPU parallel radix sort and Morton-code spatial reordering
 - Ping-pong double-buffered compute passes for iterative simulation kernels
 - Atomic contention mitigation via workgroup-local pre-reduction
-- Software rasterization (a program on the graphics card draws the shapes itself instead of the fixed triangle hardware; can be faster for tiny triangles and very thin hair)
+- Software rasterization (a GPU program rasterizes shapes instead of fixed triangle hardware; can beat fixed hardware on tiny triangles and thin hair)
 - Fullscreen-triangle post-process dispatch (avoiding quad diagonal helper overhead)
 
 ## Ray-Tracing Pipeline

@@ -757,6 +757,108 @@ test_slice_h2_srp_h3_ban_and_bullet_parens() {
   fi
 }
 
+test_slice_gloss_length_and_acronym_gates() {
+  local dir gloss140 gloss141 gloss140_utf8 gloss141_utf8 acr slug
+  gloss140="$(printf '%140s' '' | tr ' ' 'a')"
+  gloss141="$(printf '%141s' '' | tr ' ' 'a')"
+  gloss140_utf8="$(printf '%139s' '' | tr ' ' 'a')–"
+  gloss141_utf8="$(printf '%140s' '' | tr ' ' 'a')–"
+
+  dir="$(run_case_dir bullet-gloss-140-chars-passes)"
+  printf '\n- Boundary gloss (%s)\n' "$gloss140" >>"$dir/prompts/vocabulary/design/typography.md"
+  assert_pass "inner gloss of exactly 140 chars passes" \
+    --prompts-dir "$dir/prompts"
+
+  dir="$(run_case_dir bullet-gloss-141-chars-fails)"
+  printf '\n- Oversize gloss (%s)\n' "$gloss141" >>"$dir/prompts/vocabulary/design/typography.md"
+  assert_fail_match "inner gloss of 141 chars fails" \
+    "trailing gloss exceeds 140-char cap \(141 chars\)" \
+    --prompts-dir "$dir/prompts"
+
+  dir="$(run_case_dir bullet-gloss-140-utf8-chars-passes)"
+  printf '\n- Non-ASCII boundary gloss (%s)\n' "$gloss140_utf8" >>"$dir/prompts/vocabulary/design/typography.md"
+  assert_pass "non-ASCII inner gloss of exactly 140 chars (142 UTF-8 bytes) passes" \
+    --prompts-dir "$dir/prompts"
+
+  dir="$(run_case_dir bullet-gloss-141-utf8-chars-fails)"
+  printf '\n- Non-ASCII oversize gloss (%s)\n' "$gloss141_utf8" >>"$dir/prompts/vocabulary/design/typography.md"
+  assert_fail_match "non-ASCII inner gloss of 141 chars (143 UTF-8 bytes) fails" \
+    "trailing gloss exceeds 140-char cap \(141 chars\)" \
+    --prompts-dir "$dir/prompts"
+
+  for acr in SRP HyDE C2PA 2PC P/D NASA-TLX mTLS fBm; do
+    slug="${acr//\//-}"
+    dir="$(run_case_dir "bullet-bare-acronym-${slug}")"
+    printf '\n- Sample term (%s)\n' "$acr" >>"$dir/prompts/vocabulary/design/typography.md"
+    assert_fail_match "bare trailing acronym (${acr}) fails" \
+      "bare trailing acronym paren '\(${acr}\)' not permitted \(use inline 'Term / ${acr}'\)" \
+      --prompts-dir "$dir/prompts"
+  done
+
+  dir="$(run_case_dir bullet-gloss-lowercase-single-word-passes)"
+  printf '\n- Restitution (bounciness)\n' >>"$dir/prompts/vocabulary/design/typography.md"
+  assert_pass "lowercase single-word gloss (bounciness) passes" \
+    --prompts-dir "$dir/prompts"
+
+  dir="$(run_case_dir bullet-inline-slash-acronym-passes)"
+  printf '\n- Single Responsibility Principle / SRP\n' >>"$dir/prompts/vocabulary/design/typography.md"
+  assert_pass "inline 'Single Responsibility Principle / SRP' passes" \
+    --prompts-dir "$dir/prompts"
+
+  dir="$(run_case_dir bullet-gloss-titlecase-proper-noun-passes)"
+  printf '\n- Dimensional modeling (Kimball)\n' >>"$dir/prompts/vocabulary/design/typography.md"
+  assert_pass "TitleCase proper noun gloss (Kimball) passes" \
+    --prompts-dir "$dir/prompts"
+
+  dir="$(run_case_dir bullet-gloss-hyphenated-prose-passes)"
+  printf '\n- Lazy hydration (On-demand)\n' >>"$dir/prompts/vocabulary/design/typography.md"
+  assert_pass "capitalized hyphenated prose gloss (On-demand) passes" \
+    --prompts-dir "$dir/prompts"
+
+  dir="$(run_case_dir bullet-gloss-spaced-multi-acronym-passes)"
+  printf '\n- Real-time transport protocol (RTP / RTCP)\n' >>"$dir/prompts/vocabulary/design/typography.md"
+  assert_pass "spaced paired-variant/protocol parenthetical (RTP / RTCP) passes (Gate D bans only single-token bare acronyms)" \
+    --prompts-dir "$dir/prompts"
+
+  local awk_bin loc out rc ok_file bad_file tested_awks=0 scanner="$SCRIPT_DIR/lib/scan-vocab-slice.awk"
+  dir="$(run_case_dir scanner-utf8-locale-parity)"
+  ok_file="$dir/utf8-140.md"
+  bad_file="$dir/utf8-141.md"
+  printf '# UTF8\n\n## Gloss\n\n- Boundary (%s)\n' "$gloss140_utf8" >"$ok_file"
+  printf '# UTF8\n\n## Gloss\n\n- Oversize (%s)\n' "$gloss141_utf8" >"$bad_file"
+  for awk_bin in gawk mawk; do
+    if ! command -v "$awk_bin" >/dev/null 2>&1; then
+      printf 'SKIP: %s not installed\n' "$awk_bin"
+      continue
+    fi
+    tested_awks=$((tested_awks + 1))
+    for loc in C C.UTF-8; do
+      rc=0
+      out="$(LC_ALL="$loc" "$awk_bin" -v max_lines=94 -v max_gloss_chars=140 -f "$scanner" "$ok_file" 2>&1)" || rc=$?
+      if ((rc == 0)) && ! grep -q "BULLET_GLOSS_LEN" <<<"$out"; then
+        passed=$((passed + 1))
+        printf 'PASS: %s under LC_ALL=%s accepts 140-char UTF-8 gloss (142 bytes)\n' "$awk_bin" "$loc"
+      else
+        failed=$((failed + 1))
+        printf 'FAIL: %s under LC_ALL=%s accepts 140-char UTF-8 gloss (got exit %s)\n%s\n' "$awk_bin" "$loc" "$rc" "$out" >&2
+      fi
+      rc=0
+      out="$(LC_ALL="$loc" "$awk_bin" -v max_lines=94 -v max_gloss_chars=140 -f "$scanner" "$bad_file" 2>&1)" || rc=$?
+      if ((rc == 0)) && grep -q $'BULLET_GLOSS_LEN\034'"$bad_file"$'\0345\034141\034' <<<"$out"; then
+        passed=$((passed + 1))
+        printf 'PASS: %s under LC_ALL=%s reports 141 chars for 141-char UTF-8 gloss (143 bytes)\n' "$awk_bin" "$loc"
+      else
+        failed=$((failed + 1))
+        printf 'FAIL: %s under LC_ALL=%s reports 141 chars for 141-char UTF-8 gloss (got exit %s)\n%s\n' "$awk_bin" "$loc" "$rc" "$out" >&2
+      fi
+    done
+  done
+  if ((tested_awks == 0)); then
+    failed=$((failed + 1))
+    printf 'FAIL: scanner UTF-8 locale parity check requires at least one of gawk or mawk\n' >&2
+  fi
+}
+
 main() {
   make_vocab_fixture "$FIXTURE_TEMPLATE"
 
@@ -773,6 +875,7 @@ main() {
   test_presets_root_and_domain_local
   test_slice_links_content_and_paths
   test_slice_h2_srp_h3_ban_and_bullet_parens
+  test_slice_gloss_length_and_acronym_gates
 
   finish_tests
 }

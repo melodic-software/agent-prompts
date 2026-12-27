@@ -35,7 +35,7 @@
 
 ## Fault-Injection Simulation
 
-- Deterministic Simulation Testing (DST)
+- Deterministic Simulation Testing / DST
 - Simulated network, disk, scheduler, and virtual clock
 - Reproducible seed replay
 - Deterministic fault injection (packet loss, partitions, corruption, skew)

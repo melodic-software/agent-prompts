@@ -24,10 +24,10 @@
 
 ## Structural Generation
 
-- Wave Function Collapse (WFC)
+- Wave Function Collapse / WFC
 - Model synthesis
 - Arc consistency / constraint propagation
-- Binary space partitioning (BSP)
+- Binary space partitioning / BSP
 - Room-and-corridor dungeon layouts
 - Graph-based dungeon grammars
 - Mission-graph vs. space-graph separation (lock-and-key decoupling)
@@ -56,7 +56,7 @@
 - Perlin gradient noise
 - Simplex noise
 - Cellular / Worley / Voronoi noise
-- Fractal Brownian motion (fBm)
+- Fractal Brownian motion / fBm
 - Ridged multifractal noise
 - Billow noise
 - Domain warping

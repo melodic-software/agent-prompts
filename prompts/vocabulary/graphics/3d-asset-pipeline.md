@@ -2,7 +2,7 @@
 
 ## Modeling Topology
 
-- Functional blockout (major masses at target scale with working pivots, clearances, and contact points checked for silhouette, motion, and early engine import before final topology, sculpting, or UVs)
+- Functional blockout (target-scale masses with pivots, clearances, and contacts checked for silhouette, motion, and import before final topology, sculpt, or UVs)
 - Quads vs. triangles vs. n-gons (subdivision vs. runtime triangulation)
 - Subdivision surface / SubD edge creasing and limit-surface evaluation
 - Silhouette-preserving edge flow and contour density allocation
@@ -44,7 +44,7 @@
 
 - Modular trim sheets (shared architectural moldings, panels, and edges)
 - Snap-grid modular environment kits (shared wall, floor, and corner metrics)
-- Channel-packed utility maps (ORM, RMA, MRAO: channel order is shader- and spec-specific—for example glTF 2.0 ORM maps red=occlusion, green=roughness, blue=metalness while RMA reorders channels; verify channel mapping, sampling convention, and shader binding)
+- Channel-packed utility maps (ORM, RMA, MRAO: order is shader-specific; glTF 2.0 uses R=occlusion, G=roughness, B=metalness; verify mapping, sampling, and binding)
 - Compact color-palette UV strip sampling for low-memory stylized props
 - Vertex painting (color values painted onto a model's corner points, often to blend dirt or wear)
 - Vertex color RGBA channel packing (storing independent blend weights, foliage wind phase, ambient occlusion, or wear masks per vertex channel)

@@ -15,7 +15,7 @@
 - JSON Merge Patch (RFC 7396)
 - JSON Patch (RFC 6902)
 - Explicit update masks
-- Long-Running Operations (LROs)
+- Long-Running Operations / LROs
 - Polling vs. callback completion
 - Batch and bulk partial-failure semantics
 - Safe vs. idempotent HTTP methods (RFC 9110)

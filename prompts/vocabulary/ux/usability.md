@@ -2,7 +2,7 @@
 
 ## Usability Heuristics
 
-- ISO 9241-110:2020 interaction principles (suitability for the user's tasks, self-descriptiveness, conformity with user expectations, learnability, controllability, use error robustness, user engagement)
+- ISO 9241-110:2020 interaction principles (task suitability, self-descriptiveness, conformity with expectations, learnability, controllability, use-error robustness, user engagement)
 - ISO 9241-210 human-centered design lifecycle (context of use, user requirements, design solutions, iterative evaluation)
 - Visibility of system status
 - Match between system and real-world domain language
@@ -18,7 +18,7 @@
 
 ## Human Error Prevention
 
-- Skill-, rule-, and knowledge-based error levels (SRK)
+- Skill-, rule-, and knowledge-based / SRK error levels
 - Slips (execution errors)
 - Lapses (memory errors)
 - Mistakes (intention and planning errors — rule-based, knowledge-based)
@@ -58,9 +58,9 @@
 - User error rate
 - Lostness metric (navigational efficiency ratio of visited states to optimal path)
 - Behavioral frustration signals (rage clicks, dead clicks, error clicks, pointer thrashing)
-- Cognitive workload rating (NASA-TLX)
+- NASA-TLX cognitive workload rating
 - Task-level vs. test-level satisfaction scales (post-task ease vs. post-session perceived usability)
-- System Usability Scale (SUS)
+- System Usability Scale / SUS
 - UMUX-Lite
-- Single Ease Question (SEQ)
+- Single Ease Question / SEQ
 - HEART framework (happiness, engagement, adoption, retention, task success; Goals–Signals–Metrics mapping)

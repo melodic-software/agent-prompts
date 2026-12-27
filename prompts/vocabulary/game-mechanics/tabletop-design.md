@@ -59,5 +59,5 @@
 
 ## Tabletop Publishing
 
-- Developer in tabletop games (helps the designer and the publisher finish a game: refines the design, runs playtests, keeps the rules current; duties vary, and in video games the word means whoever makes the game)
+- Developer in tabletop games (refines the design, runs playtests, and keeps rules current for designer and publisher; duties vary; in video games, whoever makes the game)
 - Reprint vs. new edition (the same game printed again, at most with typing errors fixed, vs. a clearly revised one with new art, layout, or mechanisms)
