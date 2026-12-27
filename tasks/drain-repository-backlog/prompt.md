@@ -19,7 +19,7 @@ Drain the open backlog for `TARGET` cleanly according to the parameter values ab
 2. **Drain open pull requests (when `WORK_SCOPE` is `pull-requests` or `all`):**
    - Rank PRs by impact, mergeability, and dependency order.
    - Under `read-only`, report the disposition plan without mutating PRs, branches, or files.
-   - Otherwise, for each valid PR: resolve failing checks, review feedback, and merge conflicts in an isolated worktree, verify all automated checks are green, and complete commit, push, and merge steps per `DELIVERY_MODE` (`ask-before-commit` stops after local verification, `ask-before-merge` stops after green PR checks before merge, `end-to-end` completes the merge once the merge gate passes).
+   - Otherwise, for each valid PR: resolve failing checks, review feedback, and merge conflicts in an isolated worktree, verify all automated checks are green, and complete commit, push, and merge steps per `DELIVERY_MODE` (`ask-before-commit` stops after local verification, `ask-before-merge` stops after green PR checks before merge, `end-to-end` merges low-risk PRs once the merge gate passes and holds high-blast-radius PRs (architecture, schema/public contract, security/trust boundary, permission/cost control, or irreversible data/infrastructure; hold when uncertain) for explicit pre-approval).
    - For deprecated, superseded, or stale PRs: under `close-with-evidence`, close each with concise evidence naming the superseding commit, PR, or reason; under `leave-open`, flag each in the closeout ledger without closing it.
 
 3. **Drain workable work items (when `WORK_SCOPE` is `work-items` or `all`):**
