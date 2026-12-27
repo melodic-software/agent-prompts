@@ -15,7 +15,7 @@ export function resolveTimeoutMs(raw, fallback = DEFAULT_TIMEOUT_MS) {
   return value;
 }
 
-export function formatTimeoutBudgetNotice(timeoutMs) {
+function formatTimeoutBudgetNotice(timeoutMs) {
   const safeTimeoutMs = resolveTimeoutMs(timeoutMs);
   const timeoutSec = Math.max(1, Math.ceil(safeTimeoutMs / 1000));
   return `Time budget: ${timeoutSec}s (${safeTimeoutMs} ms). Pace tool calls and finish with a complete final response before the limit.`;
