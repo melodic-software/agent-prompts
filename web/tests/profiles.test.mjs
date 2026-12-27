@@ -1,4 +1,5 @@
 import assert from "node:assert/strict";
+import { registerHooks } from "node:module";
 import { after, before, describe, test } from "node:test";
 
 import {
@@ -209,5 +210,55 @@ describe("saved profiles", () => {
     const universal = createDefaultUniversalProfile();
     assert.equal(resolveFor(item.slug, universal).deliverySource, "task default");
     assert.equal(describeSavedProfile(item, universal, {}), expected);
+  });
+
+  test("getOptInOrgProfileUrl accepts https:// URLs and rejects http://, javascript:, data:, and non-https schemes", async () => {
+    const hook = registerHooks({
+      load(url, context, nextLoad) {
+        const loaded = nextLoad(url, context);
+        if (!url.includes("/src/state/storage.ts")) return loaded;
+        const source = String(loaded.source).replaceAll(
+          "import.meta.env",
+          "globalThis.__testOptInOrgEnv",
+        );
+        return { ...loaded, source };
+      },
+    });
+    try {
+      const { getOptInOrgProfileUrl } = await import("../src/state/storage.ts?opt-in-url-test");
+      const accepted = [
+        ["https://example.com/overrides.md", "https://example.com/overrides.md"],
+        ["  https://example.com/org/rules.md  ", "https://example.com/org/rules.md"],
+      ];
+      for (const [raw, expected] of accepted) {
+        globalThis.__testOptInOrgEnv = { VITE_OPT_IN_ORG_PROFILE_URL: raw };
+        assert.equal(getOptInOrgProfileUrl(), expected, `Expected https URL accepted: ${raw}`);
+      }
+
+      const rejected = [
+        "http://example.com/overrides.md",
+        "javascript:alert(1)",
+        "javascript://https://example.com/overrides.md",
+        "data:text/markdown,#rules",
+        "data:text/html,<script>alert(1)</script>",
+        "file:///etc/passwd",
+        "//example.com/overrides.md",
+        "HTTPS://example.com/overrides.md",
+        "   ",
+        "",
+        undefined,
+      ];
+      for (const raw of rejected) {
+        globalThis.__testOptInOrgEnv = { VITE_OPT_IN_ORG_PROFILE_URL: raw };
+        assert.equal(
+          getOptInOrgProfileUrl(),
+          "",
+          `Expected non-https URL rejected: ${String(raw)}`,
+        );
+      }
+    } finally {
+      delete globalThis.__testOptInOrgEnv;
+      hook.deregister();
+    }
   });
 });
