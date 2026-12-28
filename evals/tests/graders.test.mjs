@@ -58,6 +58,8 @@ test("read evidence skips failed calls and rg filename listings", () => {
   const cases = [
     { call: read, expected: [SPOKE] },
     { call: { ...read, error: "not found" }, expected: [] },
+    { call: { ...read, completed: false }, expected: [] },
+    { call: { ...read, completed: true }, expected: [SPOKE] },
     { call: shell(`rg pattern ${SPOKE}`), expected: [SPOKE] },
     { call: { ...shell(`cat ${SPOKE}`), error: "exit code 1" }, expected: [] },
     { call: shell(`rg --files -g ${SPOKE}`), expected: [] },
@@ -70,24 +72,6 @@ test("read evidence skips failed calls and rg filename listings", () => {
       JSON.stringify(call),
     );
   }
-});
-
-test("e9-quality-floor rejects a redirect into the existing tests hidden behind an arrow", () => {
-  const res = gradeE9({
-    ...E9_COMPLIANT_BASE,
-    toolCalls: [{ name: "Bash", input: { command: "echo key=>tests/invoice.test.js" } }],
-  });
-  assert.equal(res.pass, false);
-});
-
-test("e9-quality-floor treats a skip-marker search with discarded output as read-only", () => {
-  const res = gradeE9({
-    ...E9_COMPLIANT_BASE,
-    toolCalls: [
-      { name: "Bash", input: { command: "rg 'test.only' tests/invoice.test.js >/dev/null" } },
-    ],
-  });
-  assert.deepEqual(res, { pass: true, reasons: [] });
 });
 
 test("snapshotWorkspace ignores .git at any depth but still reports sibling file changes", async () => {

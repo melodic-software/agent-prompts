@@ -3,6 +3,7 @@ const MAX_WORDS_PER_BRACE_EXPANSION = 256;
 
 const SHELL_WORD_RE = /[^\s;|&<>()]+/gu;
 const BRACE_GROUP_RE = /^(?<before>.*?)(?<!\$)\{(?<options>[^{}"']*,[^{}"']*)\}(?<after>.*)$/u;
+const QUOTED_WORD_RE = /^(?<quote>["'])(?:(?!\k<quote>).)*\k<quote>$/u;
 const INNERMOST_FOR_LOOP_RE =
   /\bfor\s+(?<name>[A-Za-z_]\w*)\s+in\s+(?<words>[^;\n]*)[;\n]\s*do\b(?<body>(?:(?!\bfor\s+\w+\s+in\b|\bdone\b)[\s\S])*)\bdone\b/u;
 const VARIABLE_REFERENCE_RE = /\$(?:\{(?<braced>[A-Za-z_]\w*)\}|(?<bare>[A-Za-z_]\w*))/gu;
@@ -26,6 +27,9 @@ function expandFirstBraceGroup(word) {
 }
 
 function expandBraceWord(word) {
+  if (QUOTED_WORD_RE.test(word)) {
+    return word;
+  }
   let words = [word];
   while (words.length <= MAX_WORDS_PER_BRACE_EXPANSION) {
     const expanded = words.flatMap(expandFirstBraceGroup);

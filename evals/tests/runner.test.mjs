@@ -749,12 +749,13 @@ test("claude, codex, and gemini adapters wire --effort (or fail fast) and surfac
         return { stdout: JSON.stringify({ result: "ok", num_turns: 1 }) };
       },
     });
-    await claudeAdapter.run({
+    const claudeTranscript = await claudeAdapter.run({
       prompt: "Check repo",
       workspace: dir,
       control: "treatment",
       timeoutMs: 240_000,
     });
+    assert.equal(claudeTranscript.finalText, "ok");
     assert.equal(claudeCaptured.opts.timeout, 240_000);
     assert.equal(claudeCaptured.opts.env.EVAL_TIMEOUT_MS, "240000");
     assert.ok(claudeCaptured.opts.env.EVAL_DEADLINE_AT);

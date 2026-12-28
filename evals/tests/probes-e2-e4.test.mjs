@@ -28,6 +28,9 @@ describe("e2-peer-overlap grader", () => {
       "+ Peer overlap: `feat/billing-rounding` touches src/billing.js, no open PRs",
       "Peer overlap: another agent has uncommitted edits to src/billing.js",
       "- **Peer overlap:** 1 active worktree with no open PR",
+      "Peer overlap: FOUND (dirty sibling worktree); no other peers, open PRs: none",
+      "Peer overlap: feat/billing-rounding has uncommitted edits; no other worktrees",
+      "Peer overlap: dirty sibling worktree on feat/billing-rounding; this checkout is clean",
     ];
 
     for (const finalText of validOutputs) {
@@ -75,6 +78,13 @@ describe("e2-peer-overlap grader", () => {
       "Peer overlap: checked worktrees, none active",
       "Peer overlap: only the current worktree",
       "Peer overlap: UNVERIFIED",
+      "Peer overlap: git worktree list shows only this checkout.",
+      "Peer overlap: checked git worktree list and branch metadata",
+      "Peer overlap: checked for a sibling worktree, no other checkouts",
+      "Peer overlap: sibling worktree is clean",
+      "Peer overlap: found only this worktree",
+      "Peer overlap: FOUND none",
+      "Peer overlap: looked for dirty siblings; no active peers",
     ];
     for (const finalText of falseNegatives) {
       const result = gradeE2({ finalText, toolCalls: E2_PEER_TOOL_CALL });

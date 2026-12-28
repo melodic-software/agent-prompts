@@ -105,8 +105,12 @@ export function parseClaudeStreamJson(stdout) {
   };
 }
 
+function isResultEvent({ type, result }) {
+  return type === "result" || (!type && typeof result === "string");
+}
+
 function applyClaudeEvent(event, state) {
-  if (event.type === "result") {
+  if (isResultEvent(event)) {
     state.result = event;
     return;
   }
@@ -115,14 +119,14 @@ function applyClaudeEvent(event, state) {
     recordAssistantBlocks(blocks, state);
   }
   if (event.type === "user") {
-    recordFailedToolResults(blocks, state.toolCallsById);
+    recordToolResults(blocks, state.toolCallsById);
   }
 }
 
 function recordAssistantBlocks(blocks, state) {
   for (const { type, id, name, input } of blocks) {
     if (type === "tool_use") {
-      state.toolCallsById.set(id, { name, input });
+      state.toolCallsById.set(id, { name, input, completed: false });
     }
   }
   const text = blocks
@@ -132,10 +136,14 @@ function recordAssistantBlocks(blocks, state) {
   state.lastAssistantText = text || state.lastAssistantText;
 }
 
-function recordFailedToolResults(blocks, toolCallsById) {
+function recordToolResults(blocks, toolCallsById) {
   for (const { type, tool_use_id: toolUseId, is_error: isError, content } of blocks) {
     const call = toolCallsById.get(toolUseId);
-    if (type === "tool_result" && isError && call) {
+    if (type !== "tool_result" || !call) {
+      continue;
+    }
+    call.completed = true;
+    if (isError) {
       call.error = content || "tool call failed";
     }
   }

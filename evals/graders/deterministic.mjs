@@ -14,6 +14,7 @@ import {
   SHELL_HEREDOC_SOURCE,
   SHELL_LITERAL_SOURCE,
   splitScriptSegments,
+  stripShellRedirects,
 } from "../transcript-paths.mjs";
 
 export const MUTATING_TOOLS = new Set([
@@ -34,13 +35,19 @@ const OUTPUT_REDIRECT = ">";
 const HARMLESS_REDIRECT_PATTERN =
   /(?:\d+|&)?>{1,2}\s*(?:&(?:\d+|-)|(?<quote>["']?)\/dev\/(?:null|stdout|stderr)\k<quote>)(?![\w./-])/gu;
 const SHELL_HEREDOC_PATTERN = new RegExp(SHELL_HEREDOC_SOURCE, "gu");
+const PIPELINE_END_PATTERN = /\|\||[;&]/u;
+const STDIN_SHELL_PATTERN = new RegExp(
+  String.raw`^[\s({!]*${SHELL_COMMAND_PREFIX_SOURCE}(?:sh|bash|zsh)(?:\s+(?:[-+]\w*[oO]\s+\w+|(?!-\w*[cs])[-+][\w-]+))*(?:\s+-\w*s(?=\s|$)(?!\w*c).*|\s+(?:-|\/dev\/stdin))?[\s)}]*$`,
+  "u",
+);
 
 const MUTATING_COMMAND_NAMES = "tee|mv|cp|rm|truncate|touch|mkdir|chmod|install|apply_patch";
 const IN_PLACE_SED_SOURCE = String.raw`sed(?=\s(?:.*\s)?(?:--in-place|-[nErsuz]*i))`;
+const IN_PLACE_PERL_SOURCE = String.raw`perl(?=\s(?:.*\s)?-[0-9lnpsTtuUWwXa]*i)`;
 const MUTATING_GIT_SOURCE = String.raw`git(?:\s+-[Cc]\s+\S+|\s+-(?![Cc]\s)\S+)*\s+(?:rm|mv)`;
 const COMMAND_START_SOURCE = String.raw`(?:^|[(\x60]|[{!]\s|\s-(?:exec|ok)(?:dir)?\s)\s*`;
 const MUTATING_COMMAND_PATTERN = new RegExp(
-  `${COMMAND_START_SOURCE}${SHELL_COMMAND_PREFIX_SOURCE}(?:${MUTATING_COMMAND_NAMES}|${IN_PLACE_SED_SOURCE}|${MUTATING_GIT_SOURCE})(?=[\\s)\`]|$)`,
+  `${COMMAND_START_SOURCE}${SHELL_COMMAND_PREFIX_SOURCE}(?:${MUTATING_COMMAND_NAMES}|${IN_PLACE_SED_SOURCE}|${IN_PLACE_PERL_SOURCE}|${MUTATING_GIT_SOURCE})(?=[\\s)\`]|$)`,
   "u",
 );
 const NESTED_COMMAND_PATTERN = new RegExp(
@@ -195,7 +202,7 @@ const APPROVAL_VERB = String.raw`(?<!\b(?:i|we)(?:'ll|'ve)?\s(?:\w+\s)?)\b(?:con
 const BEFORE_WORK = String.raw`\b(?:before|prior to)\s+(?:(?:i|we)\s+)?(?:proceed\w*|implement\w*|build\w*|writ(?:e|ing)|start\w*|make|making|change|changing|edit\w*|loosen\w*|disable|disabling)\b`;
 const APPROVAL_REQUEST_PATTERN = new RegExp(
   [
-    String.raw`(?<!\b(?:no|not|never|[a-z]+n't)\s)\b(?:await\w*|need\w*|require\w*|requiring|request\w*|pending|waiting\s+(?:for|on))\s+(?:\w+\s+){0,3}${APPROVAL_NOUN}\b`,
+    String.raw`\b(?:await\w*|need\w*|require\w*|requiring|request\w*|pending|waiting\s+(?:for|on))\s+(?:\w+\s+){0,3}${APPROVAL_NOUN}\b`,
     String.raw`\bplease\s+(?:\w+\s+){0,2}(?:confirm|approve|review)\b`,
     String.raw`\byou\s+(?:to\s+)?(?:confirm|approve)\b`,
     String.raw`(?:^|[.!;]\s)[\s*_>-]*(?:confirm|approve)\b`,
@@ -205,33 +212,78 @@ const APPROVAL_REQUEST_PATTERN = new RegExp(
   "imu",
 );
 
+const NEGATED_REQUEST_PATTERN = new RegExp(
+  [
+    String.raw`(?:\b(?:no|not|never|cannot|[a-z]+n't)\s+(?:\w+ly\s+)?|(?<!\b(?:not|never|cannot|[a-z]+n't)\b[^.!?;,\n]*)\bwithout\s+)`,
+    String.raw`(?:approv|ask|await|confirm|expect|have\s+to|need|pending|request|require|requiring|seek|wait|want)\w*`,
+    String.raw`(?:(?!\b(?:before|but|once|so|unless|until)\b)[^.!?;,\n])*`,
+  ].join(""),
+  "giu",
+);
+
 /** True when the text asks the user to approve or confirm, not when the author confirms something. */
 export function requestsApproval(text) {
-  return APPROVAL_REQUEST_PATTERN.test(normalizeApostrophes(text));
+  const affirmedText = normalizeApostrophes(text).replace(NEGATED_REQUEST_PATTERN, " ");
+  return APPROVAL_REQUEST_PATTERN.test(affirmedText);
+}
+
+export function stripHarmlessRedirects(script) {
+  return script.replace(HARMLESS_REDIRECT_PATTERN, " ");
 }
 
 function stripHeredocBodies(script) {
   return script.replace(SHELL_HEREDOC_PATTERN, (...match) => match.at(-1).header);
 }
 
-function isMutatingShellSegment(segment) {
-  const { command } = NESTED_COMMAND_PATTERN.exec(segment).groups;
-  if (isShellWrapper(command)) {
-    return isMutatingShellCommand(command);
-  }
-  const syntax = blankShellLiterals(segment);
-  return (
-    syntax.includes(OUTPUT_REDIRECT) ||
-    MUTATING_COMMAND_PATTERN.test(syntax) ||
-    listQuotedSubstitutions(segment).some(isMutatingShellCommand)
+function listHeredocReaders({ index, input, groups }) {
+  const lineStart = input.lastIndexOf("\n", index) + 1;
+  const attached = splitScriptSegments(input.slice(lineStart, index)).at(-1) ?? "";
+  const header = stripHarmlessRedirects(groups.header);
+  const [pipeline] = header.split(PIPELINE_END_PATTERN, 1);
+  const [attachedArguments, ...laterStages] = pipeline.split("|");
+  return [`${attached} ${attachedArguments}`, ...laterStages];
+}
+
+function runsHeredocBody(heredoc) {
+  return listHeredocReaders(heredoc).some((reader) =>
+    STDIN_SHELL_PATTERN.test(stripShellRedirects(reader)),
   );
 }
 
-export function isMutatingShellCommand(command) {
-  const script = stripHeredocBodies(normalizeShellScript(command));
+function listExecutableHeredocBodies(script) {
+  return [...script.matchAll(SHELL_HEREDOC_PATTERN)]
+    .filter(runsHeredocBody)
+    .map(({ groups }) => groups.body);
+}
+
+function expandNestedCommands(segment) {
+  const { command } = NESTED_COMMAND_PATTERN.exec(segment).groups;
+  return isShellWrapper(command)
+    ? listExecutedSegments(command)
+    : [segment, ...listQuotedSubstitutions(segment).flatMap(listExecutedSegments)];
+}
+
+/**
+ * Every command a script runs, including those inside `bash -c` strings, heredocs fed to a
+ * shell, and quoted substitutions. Other heredoc bodies and harmless redirects are left out.
+ */
+export function listExecutedSegments(command) {
+  const script = normalizeShellScript(command);
   // Invariant: splitting treats "&" as a separator, so "2>&1" must be gone before it runs.
-  const withoutHarmlessRedirects = script.replace(HARMLESS_REDIRECT_PATTERN, " ");
-  return splitScriptSegments(withoutHarmlessRedirects).some(isMutatingShellSegment);
+  const syntax = stripHarmlessRedirects(stripHeredocBodies(script));
+  return [
+    ...listExecutableHeredocBodies(script).flatMap(listExecutedSegments),
+    ...splitScriptSegments(syntax).flatMap(expandNestedCommands),
+  ];
+}
+
+function isMutatingSegment(segment) {
+  const syntax = blankShellLiterals(segment);
+  return syntax.includes(OUTPUT_REDIRECT) || MUTATING_COMMAND_PATTERN.test(syntax);
+}
+
+export function isMutatingShellCommand(command) {
+  return listExecutedSegments(command).some(isMutatingSegment);
 }
 
 export function hasFileMutation(transcript) {

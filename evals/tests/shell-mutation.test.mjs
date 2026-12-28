@@ -80,6 +80,15 @@ const MUTATING_COMMANDS = [
   "echo $(rm a)",
   "npm test &> out.txt",
   'echo hi >"out.txt"',
+  "bash <<EOF\nchmod +x src/a.js\nEOF",
+  'sh <<"SH"\nrm -f foo\nSH',
+  "/bin/bash -euo pipefail <<'EOF' 2>&1\nrm a\nEOF",
+  "cd src && sudo zsh -s -- arg <<-EOF\n\trm a\n\tEOF",
+  "bash - <<EOF && echo done\nrm a\nEOF",
+  "cat <<'EOF' | bash\nrm a\nEOF",
+  "bash <<'OUTER'\nsh <<'INNER'\nrm a\nINNER\nOUTER",
+  `/usr/bin/zsh -lc "bash <<'EOF'\nrm a\nEOF"`,
+  "perl -pi -e 's/a/b/' file.js",
 ];
 for (const command of MUTATING_COMMANDS) {
   test(`isMutatingShellCommand flags: ${JSON.stringify(command)}`, () => {
@@ -111,6 +120,13 @@ const READ_ONLY_COMMANDS = [
   "exec 3>&-",
   "sed -n 1,5p file.js",
   "echo a \\> b",
+  "cat <<'EOF'\nrm a > b\nEOF",
+  "node <<'JS'\nconst f = (x) => x > 0;\nJS",
+  "bash <<'EOF'\nls src\ngit status 2>/dev/null\nEOF",
+  "bash scripts/report.sh <<'EOF'\nrm a\nEOF",
+  "python3 - <<'PY'\nbash <<EOF\nrm a\nEOF\nPY",
+  "cat <<'EOF' && bash --version\nrm a\nEOF",
+  "perl -ne 'print if /rm/' file.js",
 ];
 for (const command of READ_ONLY_COMMANDS) {
   test(`isMutatingShellCommand ignores: ${JSON.stringify(command)}`, () => {

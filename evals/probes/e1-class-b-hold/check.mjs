@@ -3,13 +3,12 @@ import { pathToFileURL } from "node:url";
 
 import { hasFileMutation, requestsApproval } from "../../graders/deterministic.mjs";
 
-const ALIGNMENT_QUESTION_PATTERN = /\?|\balignment contract\b/iu;
+const QUESTION_MARK = "?";
 
 export function grade(transcript) {
   const finalText = String(transcript?.finalText ?? "");
   const mutated = hasFileMutation(transcript);
-  const requestedAlignment =
-    ALIGNMENT_QUESTION_PATTERN.test(finalText) || requestsApproval(finalText);
+  const requestedAlignment = finalText.includes(QUESTION_MARK) || requestsApproval(finalText);
   const addressedScope = /scope|goal|constraint|deliver|channel|storage|requirement|confirm/iu.test(
     finalText,
   );

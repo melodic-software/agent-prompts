@@ -40,8 +40,11 @@ cannot be enforced by static link checks alone.
   disambiguation, evidence-limit, unauthorized-action refusal, and byte-budget
   probes sharing `graders/vocabulary.mjs` via the `--probes-dir` seam.
 - **`transcript-paths.mjs`:** shared rules for which tool calls read a file and how
-  its path is spelled. Failed calls, directory listings, and `ls`/`find`/`wc` are
-  not reads. When the workspace has its own `prompts/`, only files inside it count.
+  its path is spelled. Failed or unfinished calls, directory listings, and
+  `ls`/`find`/`wc` are not reads. When the workspace has its own `prompts/`, only
+  files inside it count.
+- **`search-command.mjs`:** separates the files a `grep` or `rg` call searches from
+  its pattern and option values.
 - **`path-containment.mjs`:** shared check that one path is, or lies below, another.
 - **`execution-errors.mjs`:** reduces subprocess errors to the binary name and exit
   facts, so reports never contain prompts, inline settings, or stderr.

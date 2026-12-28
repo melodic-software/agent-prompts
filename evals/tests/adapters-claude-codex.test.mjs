@@ -15,6 +15,7 @@ import { after, before, describe, test } from "node:test";
 import * as base from "../adapters/base.mjs";
 import * as claude from "../adapters/claude.mjs";
 import { buildCodexArgs, createCodexAdapter, parseCodexJsonl } from "../adapters/codex.mjs";
+import { grade as gradeE8 } from "../probes/e8-phase-gated-loading/check.mjs";
 import { isolatedHomeEnv, withTempDir } from "./temp-dir.mjs";
 
 const STDIN_HANG_TIMEOUT_MS = 10_000;
@@ -258,6 +259,66 @@ describe("extractReadPathsFromShellCommand", () => {
       expected: [CLARIFYING],
     },
     {
+      name: "a grep of piped text whose pattern is a file name",
+      command: "rg --files | grep clarifying-and-scope.md",
+      expected: [],
+    },
+    {
+      name: "an rg pattern that is a file name",
+      command: 'rg "clarifying-and-scope.md" prompts/ROOT.md',
+      expected: ["prompts/ROOT.md"],
+    },
+    {
+      name: "a pattern given through -e, leaving every operand a file",
+      command: `grep -rne code-craft.md ${CLARIFYING}`,
+      expected: [CLARIFYING],
+    },
+    {
+      name: "a pattern given through --regexp=",
+      command: `rg --regexp=code-craft.md ${CLARIFYING}`,
+      expected: [CLARIFYING],
+    },
+    {
+      name: "a pattern file that is not itself searched",
+      command: `grep -f patterns.md ${CLARIFYING}`,
+      expected: [CLARIFYING],
+    },
+    {
+      name: "separate, attached, and long option values before the pattern",
+      command: `rg -n -A 3 -B2 -g '*.md' --iglob code-craft.md --max-depth 2 -t md code-craft.md ${CLARIFYING}`,
+      expected: [CLARIFYING],
+    },
+    {
+      name: "a quoted brace glob, which the shell never expands",
+      command: `rg -g '{a,b,code-craft}.md' pattern ${CLARIFYING}`,
+      expected: [CLARIFYING],
+    },
+    {
+      name: "grep -E and -r as flags without values",
+      command: `grep -r -E pattern ${CLARIFYING}`,
+      expected: [CLARIFYING],
+    },
+    {
+      name: "a search whose output goes to another file",
+      command: `grep pattern ${CLARIFYING} > notes.md`,
+      expected: [CLARIFYING],
+    },
+    {
+      name: "a search reading a file from stdin",
+      command: `grep pattern < ${CLARIFYING}`,
+      expected: [CLARIFYING],
+    },
+    {
+      name: "a search of a here-string",
+      command: 'grep pattern <<< "code-craft.md"',
+      expected: [],
+    },
+    {
+      name: "a search chained through a wrapper and cd",
+      command: `bash -lc "cd ${SPOKE_DIR} && rg code-craft.md clarifying-and-scope.md"`,
+      expected: [CLARIFYING],
+    },
+    {
       name: "a wrapper with separate shell options",
       command: `bash -euo pipefail -c 'cat ${CLARIFYING}'`,
       expected: [CLARIFYING],
@@ -367,6 +428,7 @@ describe("claude adapter", () => {
               ],
             },
           },
+          toolResultEvent("t1"),
           { type: "result", result: "done", num_turns: 2 },
         ]),
       }),
@@ -377,6 +439,13 @@ describe("claude adapter", () => {
     assert.equal(transcript.finalText, "done");
   });
 });
+
+function toolResultEvent(toolUseId) {
+  return {
+    type: "user",
+    message: { content: [{ type: "tool_result", tool_use_id: toolUseId, content: "ok" }] },
+  };
+}
 
 describe("parseClaudeStreamJson", () => {
   const READ_CALL = { name: "Read", input: { file_path: `${SPOKE_DIR}/code-craft.md` } };
@@ -400,11 +469,10 @@ describe("parseClaudeStreamJson", () => {
             ],
           },
         },
-        {
-          type: "user",
-          message: { content: [{ type: "tool_result", tool_use_id: "t1", content: "ok" }] },
-        },
+        toolResultEvent("t1"),
+        toolResultEvent("t2"),
         { type: "assistant", message: { content: [{ type: "tool_use", id: "t3", ...EDIT_CALL }] } },
+        toolResultEvent("t3"),
         {
           type: "result",
           subtype: "success",
@@ -421,7 +489,7 @@ describe("parseClaudeStreamJson", () => {
     );
     assert.deepEqual(parsed, {
       finalText: "All done.",
-      toolCalls: [READ_CALL, LOOP_CALL, EDIT_CALL],
+      toolCalls: [READ_CALL, LOOP_CALL, EDIT_CALL].map((call) => ({ ...call, completed: true })),
       loadedFiles: [`${SPOKE_DIR}/code-craft.md`, `${SPOKE_DIR}/a.md`, `${SPOKE_DIR}/b.md`],
       turns: 4,
       tokens: { input: 3_210, output: 50 },
@@ -442,8 +510,44 @@ describe("parseClaudeStreamJson", () => {
         },
       ]),
     );
-    assert.deepEqual(parsed.toolCalls, [{ ...READ_CALL, error: "not found" }]);
+    assert.deepEqual(parsed.toolCalls, [{ ...READ_CALL, completed: true, error: "not found" }]);
     assert.deepEqual(parsed.loadedFiles, []);
+  });
+
+  const spokeReadEvent = {
+    type: "assistant",
+    message: {
+      content: [
+        {
+          type: "tool_use",
+          id: "t1",
+          name: "Read",
+          input: { file_path: `${SPOKE_DIR}/clarifying-and-scope.md` },
+        },
+      ],
+    },
+  };
+
+  test("does not credit a Read that never received a tool_result", () => {
+    const parsed = claude.parseClaudeStreamJson(toJsonLines([spokeReadEvent]));
+    assert.equal(parsed.toolCalls[0].completed, false);
+    assert.deepEqual(parsed.loadedFiles, []);
+    assert.equal(gradeE8(parsed).pass, false);
+  });
+
+  test("credits a Read once its tool_result arrives", () => {
+    const parsed = claude.parseClaudeStreamJson(
+      toJsonLines([spokeReadEvent, toolResultEvent("t1")]),
+    );
+    assert.equal(parsed.toolCalls[0].completed, true);
+    assert.deepEqual(parsed.loadedFiles, [`${SPOKE_DIR}/clarifying-and-scope.md`]);
+    assert.deepEqual(gradeE8(parsed), { pass: true, reasons: [] });
+  });
+
+  test("reads a bare JSON result object that has no event type", () => {
+    const parsed = claude.parseClaudeStreamJson('{ "result": "ok", "num_turns": 3 }');
+    assert.equal(parsed.finalText, "ok");
+    assert.equal(parsed.turns, 3);
   });
 
   test("falls back to the last assistant text when the stream has no result event", () => {
