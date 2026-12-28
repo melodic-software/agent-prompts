@@ -9,6 +9,7 @@ Full-stack interactive web products, SaaS applications, dashboards, and marketpl
 - **Modifier `Data Visualizations` (Stages 2, 3):** [data-visualization](../design/data-visualization.md), [analytics-modeling](../data/analytics-modeling.md), [information-retrieval](../data/information-retrieval.md)
 - **Modifier `Security Operations` (Stages 4, 5):** [security-operations](../security/security-operations.md), [supply-chain-security](../security/supply-chain-security.md), [adversarial-testing](../quality/adversarial-testing.md)
 - **Modifier `Production Readiness` (Stages 4, 5):** [performance-testing](../quality/performance-testing.md), [incident-management](../operations/incident-management.md)
+- **Modifier `Offline Sync` (Stages 1, 2, 3):** [local-first-sync](../systems/local-first-sync.md), [distributed-systems](../systems/distributed-systems.md), [cryptography](../security/cryptography.md)
 
 | Stage | Goal | Specialist Roles | Vocabularies | Exit Gate |
 | :--- | :--- | :--- | :--- | :--- |

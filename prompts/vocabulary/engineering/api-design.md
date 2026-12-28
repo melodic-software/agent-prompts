@@ -53,6 +53,9 @@
 - Thin notification vs. snapshot payloads
 - Webhook retry visibility and exponential backoff
 - Webhook dead-letter inspection
+- Subscription endpoint ownership challenge
+- Outbound destination allowlisting against request forgery
+- Failing-endpoint suspension with replay on re-enable
 - Long polling (the server holds a request open and answers only when there is news)
 - Server-Sent Events cursor resumption (SSE, `Last-Event-ID`)
 
