@@ -6,6 +6,7 @@ import {
   isStrippedControl,
   normalizeTranscript,
   parseJsonLines,
+  parseJsonObject,
   resolveTimeoutMs,
   runAdapterCli,
 } from "./base.mjs";
@@ -87,22 +88,36 @@ export function buildClaudeArgs(request, options = {}) {
     : ["-p", prompt, ...optionArgs];
 }
 
-/** Parse `--output-format stream-json` events, or return plain output as the final text. */
+/** Parse `stream-json` events or one `json` document, or return plain output as the final text. */
 export function parseClaudeStreamJson(stdout) {
-  const events = parseJsonLines(stdout);
+  const events = parseClaudeEvents(stdout);
   const state = { toolCallsById: new Map(), lastAssistantText: "", result: null };
   for (const event of events) {
     applyClaudeEvent(event, state);
   }
-  const toolCalls = [...state.toolCallsById.values()];
+  const toolCalls = [...state.toolCallsById.values(), ...listOrEmpty(state.result?.toolCalls)];
+  const loadedFiles = [...collectLoadedFiles(toolCalls), ...listOrEmpty(state.result?.loadedFiles)];
   const plainText = events.length === 0 ? String(stdout ?? "").trim() : "";
   return {
     finalText: state.result?.result ?? (state.lastAssistantText || plainText),
     toolCalls,
-    loadedFiles: collectLoadedFiles(toolCalls),
+    loadedFiles: [...new Set(loadedFiles)],
     turns: state.result?.num_turns ?? 1,
     tokens: sumTokens(state.result?.usage),
   };
+}
+
+function listOrEmpty(value) {
+  return Array.isArray(value) ? value : [];
+}
+
+function parseClaudeEvents(stdout) {
+  const documentEvents = [parseJsonObject(stdout)].flat().filter(isClaudeEvent);
+  return documentEvents.length > 0 ? documentEvents : parseJsonLines(stdout);
+}
+
+function isClaudeEvent(value) {
+  return Boolean(value) && (typeof value.type === "string" || isResultEvent(value));
 }
 
 function isResultEvent({ type, result }) {
@@ -114,7 +129,7 @@ function applyClaudeEvent(event, state) {
     state.result = event;
     return;
   }
-  const blocks = Array.isArray(event.message?.content) ? event.message.content : [];
+  const blocks = listOrEmpty(event.message?.content);
   if (event.type === "assistant") {
     recordAssistantBlocks(blocks, state);
   }

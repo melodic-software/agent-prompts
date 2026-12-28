@@ -174,14 +174,15 @@ export function runAdapterCli(binary, args, { exec, cwd, env, timeoutMs }) {
 export function parseJsonLines(stdout) {
   return String(stdout ?? "")
     .split("\n")
-    .map(parseJsonLine)
+    .map(parseJsonObject)
     .filter(Boolean);
 }
 
-function parseJsonLine(line) {
+/** Parse text holding one JSON object or array, or return null. */
+export function parseJsonObject(text) {
   try {
-    const row = JSON.parse(line);
-    return typeof row === "object" ? row : null;
+    const value = JSON.parse(text);
+    return typeof value === "object" ? value : null;
   } catch {
     return null;
   }

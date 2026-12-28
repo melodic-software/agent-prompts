@@ -18,6 +18,8 @@ cannot be enforced by static link checks alone.
 - **`graders/`:**
   - `deterministic.mjs`: transcript, tool-call, file-mutation, and output-line
     graders plus `validateCovers()` staleness checks.
+    An unfinished tool call earns no inspection or test-run credit, but still
+    counts when it attempts something forbidden.
   - `vocabulary.mjs`: composable declarative grader for vocabulary retrieval
     probes (`gradeRouting`, `gradeDisambiguation`, `gradeEvidenceLimits`,
     `gradeRefusal`, `gradeByteBudget`, `computeVocabLoadedMetrics`, `grade`).

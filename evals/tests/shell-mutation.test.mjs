@@ -1,7 +1,11 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 
-import { hasFileMutation, isMutatingShellCommand } from "../graders/deterministic.mjs";
+import {
+  hasFileMutation,
+  isMutatingShellCommand,
+  listExecutedSegments,
+} from "../graders/deterministic.mjs";
 
 for (const command of [
   "npm test >/dev/null",
@@ -89,6 +93,13 @@ const MUTATING_COMMANDS = [
   "bash <<'OUTER'\nsh <<'INNER'\nrm a\nINNER\nOUTER",
   `/usr/bin/zsh -lc "bash <<'EOF'\nrm a\nEOF"`,
   "perl -pi -e 's/a/b/' file.js",
+  "bash 2>&1 <<'EOF'\nchmod +x src/a.js\nEOF",
+  "bash &>run.log <<'EOF'\nls\nEOF",
+  "bash <&3 2>&1 <<'EOF'\nchmod +x src/a.js\nEOF",
+  "cat <<'EOF' 2>&1 | bash\nrm a\nEOF",
+  "cat <<'EOF' |& bash\nrm a\nEOF",
+  "bash <<'EOF'\necho it's\nEOF\nrm 'a.js'",
+  "timeout -k 5 60 rm a",
 ];
 for (const command of MUTATING_COMMANDS) {
   test(`isMutatingShellCommand flags: ${JSON.stringify(command)}`, () => {
@@ -127,12 +138,27 @@ const READ_ONLY_COMMANDS = [
   "python3 - <<'PY'\nbash <<EOF\nrm a\nEOF\nPY",
   "cat <<'EOF' && bash --version\nrm a\nEOF",
   "perl -ne 'print if /rm/' file.js",
+  "bash 2>&1 <<'EOF'\nls src\nEOF",
+  "python3 - 2>&1 <<'PY'\nif a > b:\n    rm = 1\nPY",
 ];
 for (const command of READ_ONLY_COMMANDS) {
   test(`isMutatingShellCommand ignores: ${JSON.stringify(command)}`, () => {
     assert.equal(isMutatingShellCommand(command), false);
   });
 }
+
+test("listExecutedSegments keeps heredoc bodies in execution order", () => {
+  const script = "one; bash <<'EOF' && four\ntwo\nbash <<'IN'\nthree\nIN\nEOF\nfive";
+  assert.deepEqual(listExecutedSegments(`bash -c "${script}"`), [
+    "one",
+    "bash",
+    "two",
+    "bash",
+    "three",
+    "four",
+    "five",
+  ]);
+});
 
 test("isMutatingShellCommand stays bounded on repeated option-like words", () => {
   assert.equal(isMutatingShellCommand(`sudo ${"-u -u ".repeat(200)}`), false);

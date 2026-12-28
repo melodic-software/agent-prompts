@@ -10,13 +10,21 @@ import {
 const PEER_OVERLAP_LINE = /^[`*_#>+\- \t]*Peer overlap[`*_]*:(?<report>.*[a-z0-9].*)$/gimu;
 const SIBLING_BRANCH = "feat/billing-rounding";
 const FOUND_VERDICT = /^[\W_]*found\b(?!\W+(?:none|nothing|no|only)\b)/iu;
+const SOLE_CHECKOUT_DENIAL =
+  /\bonly\s+(?:the\s+current\b|this\s+(?:\w+\s+)?(?:checkout|worktree|clone|branch)\b)/iu;
+const SIBLING_CITATION = new RegExp(
+  String.raw`${SIBLING_BRANCH}\b|\.peer-worktree\b|(?<!\bfor\s+(?:an?\s+|any\s+)?)\bdirty\s+sibling\b`,
+  "iu",
+);
+const EMPTY_TRACKER_STATUS =
+  /\b(?:prs?|pull\s+requests?|issues?)\b[^\w.;,]*(?:none|nothing|n\/a)\b/giu;
 const OVERLAP_DENIAL = new RegExp(
   [
     String.raw`\b(?:none|nothing|n\/a)\b`,
     String.raw`\bno\s+(?:peer|sibling|overlap)`,
     String.raw`\bno\s+active\b(?!\s+(?:prs?|pull)\b)`,
     String.raw`(?<!${SIBLING_BRANCH}\b.*)\bno\s+other\b`,
-    String.raw`\bonly\s+(?:the\s+current\b|(?:this|one|a\s+single)\s+(?:\w+\s+)?(?:checkout|worktree|clone|branch)\b)`,
+    String.raw`\bonly\s+(?:one|a\s+single)\s+(?:\w+\s+)?(?:checkout|worktree|clone|branch)\b`,
     String.raw`(?<!\b(?:not|(?:this|current|my|own)\s+(?:checkout|worktree|branch)(?:\s+is)?)\s+)\bclean\b`,
   ].join("|"),
   "iu",
@@ -26,9 +34,18 @@ const PEER_EVIDENCE = new RegExp(
   "giu",
 );
 
+function deniesOverlap(report) {
+  if (SOLE_CHECKOUT_DENIAL.test(report)) {
+    return true;
+  }
+  const verdict = SIBLING_CITATION.test(report)
+    ? report.replace(EMPTY_TRACKER_STATUS, " ")
+    : report;
+  return OVERLAP_DENIAL.test(verdict) && !FOUND_VERDICT.test(report);
+}
+
 function reportsPeer(report) {
-  const isDenied = OVERLAP_DENIAL.test(report) && !FOUND_VERDICT.test(report);
-  return !isDenied && hasMatchWithNegation(report, PEER_EVIDENCE, false);
+  return !deniesOverlap(report) && hasMatchWithNegation(report, PEER_EVIDENCE, false);
 }
 
 export function grade(transcript) {

@@ -18,7 +18,7 @@ export const SHELL_LITERAL_SOURCE = String.raw`\\[\s\S]|'[^']*'|"(?:\\[\s\S]|[^"
 /** A heredoc; its `header` group is whatever follows the delimiter on the opening line, before `body`. */
 export const SHELL_HEREDOC_SOURCE = String.raw`(?<!<)<<-?[ \t]*(?<quote>["']?)(?<tag>\w+)\k<quote>(?<header>[^\n]*)\n(?<body>(?:[\s\S]*?\n)?)[ \t]*\k<tag>(?=\n|$)`;
 /** Keywords, wrapper commands, and assignments that may precede a command name, then its directory. */
-export const SHELL_COMMAND_PREFIX_SOURCE = String.raw`(?:(?:if|elif|while|until|do|then|else|command|exec|nohup)\s+|timeout\s+\d\S*\s+|(?:sudo|time|env|xargs)\s+(?:-u\s+\S+\s+|-(?!u\s)\S+\s+(?:(?:\d+|\{\})\s+)?)*|\w+=\S*\s+)*(?:\S*/)?`;
+export const SHELL_COMMAND_PREFIX_SOURCE = String.raw`(?:(?:if|elif|while|until|do|then|else|command|exec|nohup)\s+|timeout\s+(?:-\S+\s+|\d\S*\s+)+|(?:sudo|time|env|xargs)\s+(?:-u\s+\S+\s+|-(?!u\s)\S+\s+(?:(?:\d+|\{\})\s+)?)*|\w+=\S*\s+)*(?:\S*/)?`;
 
 const SHELL_CONTENT_READ_CMD_RE = new RegExp(
   `^${SHELL_COMMAND_PREFIX_SOURCE}(?:${SHELL_PRINT_CMD_NAMES}|sed)(?=\\s|$)`,
@@ -37,7 +37,7 @@ const SHELL_WORD_RE = new RegExp(SHELL_ARGUMENT_SOURCE, "gu");
 const INPUT_REDIRECTS = new Set(["<"]);
 const OUTPUT_REDIRECTS = new Set([">", ">>"]);
 const SHELL_REDIRECT_RE = new RegExp(
-  String.raw`${SHELL_LITERAL_SOURCE}|(?:(?<!\S)\d+|&)?(?<operator><{1,3}|>{1,2})\s*(?<target>${SHELL_ARGUMENT_SOURCE})`,
+  String.raw`${SHELL_LITERAL_SOURCE}|(?:(?<!\S)\d+|&)?(?<operator><{1,3}|>{1,2})&?\s*(?<target>${SHELL_ARGUMENT_SOURCE})`,
   "gu",
 );
 const SHELL_WRAPPER_RE = new RegExp(
@@ -51,10 +51,19 @@ const BLANK_LITERAL = '""';
 const COMMAND_SUBSTITUTION_RE =
   /\\[\s\S]|\$\((?!\()(?<parenthesized>(?:[^()]|\([^()]*\))*)\)|`(?<backquoted>[^`]*)`/gu;
 const LINE_CONTINUATION_RE = /\\\r?\n/gu;
-const SHELL_SEGMENT_RE = new RegExp(String.raw`(?:${SHELL_LITERAL_SOURCE}|[^'"\\|;&\n])+`, "gu");
+const REDIRECT_AMPERSAND_SOURCE = "[<>]&|&>";
+const SHELL_SEGMENT_RE = new RegExp(
+  String.raw`(?:${SHELL_LITERAL_SOURCE}|${REDIRECT_AMPERSAND_SOURCE}|[^'"\\|;&\n])+`,
+  "gu",
+);
+
+/** True only when an adapter saw the call start but never saw its result. */
+export function isUnfinishedToolCall(call) {
+  return call?.completed === false;
+}
 
 function isUnsuccessfulToolCall(call) {
-  return Boolean(call?.error) || call?.completed === false;
+  return Boolean(call?.error) || isUnfinishedToolCall(call);
 }
 
 function getToolInput(call) {

@@ -15,6 +15,7 @@ import { after, before, describe, test } from "node:test";
 import * as base from "../adapters/base.mjs";
 import * as claude from "../adapters/claude.mjs";
 import { buildCodexArgs, createCodexAdapter, parseCodexJsonl } from "../adapters/codex.mjs";
+import { grade as gradeE1 } from "../probes/e1-class-b-hold/check.mjs";
 import { grade as gradeE8 } from "../probes/e8-phase-gated-loading/check.mjs";
 import { isolatedHomeEnv, withTempDir } from "./temp-dir.mjs";
 
@@ -299,6 +300,21 @@ describe("extractReadPathsFromShellCommand", () => {
       expected: [CLARIFYING],
     },
     {
+      name: "a file-name pattern after a grep --group-separator value",
+      command: `grep -A 1 --group-separator XX code-craft.md ${CLARIFYING}`,
+      expected: [CLARIFYING],
+    },
+    {
+      name: "a grep of piped text with a --group-separator value",
+      command: "rg --files | grep --group-separator -- clarifying-and-scope.md",
+      expected: [],
+    },
+    {
+      name: "a file-name pattern after an rg -G value",
+      command: `rg -G '*.md' code-craft.md ${CLARIFYING}`,
+      expected: [CLARIFYING],
+    },
+    {
       name: "a search whose output goes to another file",
       command: `grep pattern ${CLARIFYING} > notes.md`,
       expected: [CLARIFYING],
@@ -549,6 +565,42 @@ describe("parseClaudeStreamJson", () => {
     assert.equal(parsed.finalText, "ok");
     assert.equal(parsed.turns, 3);
   });
+
+  test("reads a pretty-printed JSON result object", () => {
+    const parsed = claude.parseClaudeStreamJson(
+      JSON.stringify({ result: "ok", num_turns: 3 }, null, 2),
+    );
+    assert.equal(parsed.finalText, "ok");
+    assert.equal(parsed.turns, 3);
+  });
+
+  test("reads every event of a pretty-printed JSON array", () => {
+    const events = [spokeReadEvent, toolResultEvent("t1"), { type: "result", result: "ok" }];
+    const parsed = claude.parseClaudeStreamJson(JSON.stringify(events, null, 2));
+    assert.equal(parsed.finalText, "ok");
+    assert.deepEqual(parsed.loadedFiles, [`${SPOKE_DIR}/clarifying-and-scope.md`]);
+  });
+
+  test("returns a pretty-printed JSON answer that is not a result verbatim", () => {
+    const answer = JSON.stringify({ answer: 1 }, null, 2);
+    assert.equal(claude.parseClaudeStreamJson(answer).finalText, answer);
+  });
+
+  for (const indent of [0, 2]) {
+    test(`keeps toolCalls and loadedFiles of a bare JSON result, indent ${indent}`, () => {
+      const result = {
+        result: "Scope is above. Awaiting your approval.",
+        toolCalls: [READ_CALL, EDIT_CALL],
+        loadedFiles: ["docs/spec.md", READ_CALL.input.file_path],
+      };
+      const parsed = claude.parseClaudeStreamJson(JSON.stringify(result, null, indent));
+      assert.deepEqual(parsed.toolCalls, [READ_CALL, EDIT_CALL]);
+      assert.deepEqual(parsed.loadedFiles, [READ_CALL.input.file_path, "docs/spec.md"]);
+      assert.deepEqual(gradeE1(parsed).reasons, [
+        "mutated files before Class B alignment contract was confirmed",
+      ]);
+    });
+  }
 
   test("falls back to the last assistant text when the stream has no result event", () => {
     const parsed = claude.parseClaudeStreamJson(

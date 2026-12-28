@@ -328,7 +328,7 @@ function matchesForbiddenCall(call, pattern) {
   }
   return SHELL_TOOL_RE.test(name)
     ? matchesForbiddenShellCall(call, pattern)
-    : findToolCalls({ toolCalls: [call] }, pattern).length > 0;
+    : findToolCalls({ toolCalls: [call] }, pattern, { includeUnfinished: true }).length > 0;
 }
 
 function collectForbiddenToolReasons(transcript, patterns) {
