@@ -100,6 +100,8 @@ bash scripts/check-vocabulary.test.sh
 
 The validator checks `prompts/` (override with `--prompts-dir <path>` or positional `<path>`) and auto-discovers the sibling `adapters/` (override with `--adapters-dir <path>`), `starters/` (override with `--starters-dir <path>`), `tasks/` (override with `--tasks-dir <path>`), and `guides/` (override with `--guides-dir <path>`) directories. To screen additional local-only terms without embedding private literals in the script, pass `--deny-file <path>` or set `CHECK_PROMPTS_DENY_FILE`.
 
+The validator exits `0` on pass, `1` on validation failure, and `2` on usage error.
+
 ## License
 
 MIT — see [LICENSE](LICENSE).
