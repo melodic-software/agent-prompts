@@ -11,7 +11,7 @@ Cloud infrastructure provisioning, container orchestration, platform engineering
 | Infrastructure | [infrastructure.md](infrastructure.md) | Backend, Distributed | `container-orchestration`, `reliability`, `observability`, `networking`, `platform-engineering` | IaC, cloud topology, capacity planning, failure domains, multi-tenancy, and FinOps |
 | Container Orchestration | [container-orchestration.md](container-orchestration.md) | Backend, Distributed | `infrastructure`, `operating-systems`, `storage-systems`, `release-engineering` | OCI image hardening, control-plane scheduling, lifecycle probes, autoscaling, service meshes, stateful workloads, and cluster tenancy |
 | Platform Engineering | [platform-engineering.md](platform-engineering.md) | Universal, Backend | `developer-experience`, `infrastructure`, `continuous-integration`, `release-engineering` | Internal platforms as products, paved roads, service catalogs, self-service, standards distribution, and adoption metrics |
-| Release Engineering | [release-engineering.md](release-engineering.md) | Universal, Backend | `continuous-integration`, `container-orchestration`, `reliability`, `infrastructure`, `platform-engineering` | Progressive delivery, versioning, artifacts, deprecation, migrations, and safe rollbacks |
+| Release Engineering | [release-engineering.md](release-engineering.md) | Universal, Backend | `continuous-integration`, `container-orchestration`, `reliability`, `infrastructure`, `platform-engineering`, `software-architecture` | Progressive delivery, versioning, artifacts, deprecation, migrations, and safe rollbacks |
 
 ### Site Reliability
 

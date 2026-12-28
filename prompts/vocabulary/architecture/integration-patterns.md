@@ -48,6 +48,3 @@
 - Durable enqueue before acknowledgment
 - Out-of-order redelivery tolerance (compare resource versions, not arrival order)
 - Reconciliation polling as a missed-delivery backstop
-- Subscription endpoint ownership challenge
-- Outbound destination allowlisting against request forgery
-- Failing-endpoint suspension with replay on re-enable
