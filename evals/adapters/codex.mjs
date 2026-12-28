@@ -1,6 +1,7 @@
 import { execFile } from "node:child_process";
 import { promisify } from "node:util";
 
+import { collectLoadedFiles } from "../transcript-paths.mjs";
 import {
   buildAdapterEnv,
   composeAdapterPrompt,
@@ -10,6 +11,8 @@ import {
 } from "./base.mjs";
 
 const execFileAsync = promisify(execFile);
+const SKIP_GIT_REPO_CHECK_FLAG = "--skip-git-repo-check";
+const FAILED_ITEM_STATUSES = new Set(["failed", "declined"]);
 
 /** Thin CLI adapter for a local Codex-compatible non-interactive runner. */
 export function createCodexAdapter(options = {}) {
@@ -45,7 +48,7 @@ export function buildCodexArgs(request, options = {}) {
     control: request.control,
     timeoutMs,
   });
-  const args = ["exec", "--json"];
+  const args = ["exec", "--json", SKIP_GIT_REPO_CHECK_FLAG];
   if (options.model) {
     args.push("--model", String(options.model));
   }
@@ -62,8 +65,8 @@ export function parseCodexJsonl(stdout) {
     .split("\n")
     .filter(Boolean);
   const state = {
+    items: new Map(),
     toolCalls: [],
-    loadedFiles: new Set(),
     finalText: "",
     inputTokens: 0,
     outputTokens: 0,
@@ -74,7 +77,10 @@ export function parseCodexJsonl(stdout) {
     const row = parseJsonLine(line);
     if (!row) continue;
     recordTurnUsage(row, state);
-    applyCodexItem(row.item ?? row, state);
+    trackLatestItem(row.item ?? row, state.items);
+  }
+  for (const item of state.items.values()) {
+    applyCodexItem(item, state);
   }
 
   if (!state.finalText && lines.length > 0 && state.toolCalls.length === 0) {
@@ -84,7 +90,7 @@ export function parseCodexJsonl(stdout) {
   return {
     finalText: state.finalText,
     toolCalls: state.toolCalls,
-    loadedFiles: [...state.loadedFiles],
+    loadedFiles: collectLoadedFiles(state.toolCalls),
     turns: state.turns || 1,
     tokens: { input: state.inputTokens, output: state.outputTokens },
   };
@@ -103,6 +109,20 @@ function recordTurnUsage(row, state) {
   state.turns += 1;
   state.inputTokens += Number(row?.usage?.input_tokens ?? 0);
   state.outputTokens += Number(row?.usage?.output_tokens ?? 0);
+}
+
+function trackLatestItem(item, items) {
+  items.set(item?.id ?? `row:${items.size}`, item);
+}
+
+function describeItemFailure(item) {
+  if (item?.error) {
+    return { error: item.error };
+  }
+  if (item?.exit_code) {
+    return { error: `exit code ${item.exit_code}` };
+  }
+  return FAILED_ITEM_STATUSES.has(item?.status) ? { error: `status ${item.status}` } : {};
 }
 
 function applyCodexItem(item, state) {
@@ -126,13 +146,12 @@ function applyCodexItem(item, state) {
 }
 
 function recordCommandExecution(item, state) {
-  const command = String(item?.command ?? "");
   state.toolCalls.push({
     name: "run_command",
-    input: { command },
+    input: { command: String(item?.command ?? "") },
     output: item?.aggregated_output ?? "",
+    ...describeItemFailure(item),
   });
-  collectReadPathsFromCommand(command, state.loadedFiles);
 }
 
 function recordFileChanges(item, state) {
@@ -148,12 +167,12 @@ function recordFileChanges(item, state) {
 function recordToolCall(item, state) {
   const name = String(item?.tool ?? item?.name ?? "tool_call");
   const input = item?.arguments ?? item?.input ?? {};
-  state.toolCalls.push({ name, input, output: item?.result ?? item?.output });
-  if (!/^(?:read_file|Read|view_file)$/u.test(name)) return;
-  const filePath = input?.path ?? input?.Path ?? input?.file_path;
-  if (typeof filePath === "string" && filePath) {
-    state.loadedFiles.add(filePath);
-  }
+  state.toolCalls.push({
+    name,
+    input,
+    output: item?.result ?? item?.output,
+    ...describeItemFailure(item),
+  });
 }
 
 function extractMessageText(item) {
@@ -166,15 +185,4 @@ function extractMessageText(item) {
       .join("\n");
   }
   return "";
-}
-
-function collectReadPathsFromCommand(command, targetSet) {
-  const matches = command.matchAll(
-    /(?:prompts\/[\w./-]+\.md|[A-Za-z0-9_./-]+\.(?:md|js|mjs|ts|json))/gu,
-  );
-  if (/\b(?:cat|head|tail|sed|awk|rg|grep|less)\b/u.test(command)) {
-    for (const m of matches) {
-      targetSet.add(m[0]);
-    }
-  }
 }

@@ -1,0 +1,48 @@
+{
+  "id": "v13-damaged-variant",
+  "title": "Separate variant from revision and keep canonical base asset intact via non-destructive overrides",
+  "covers": [
+    "prompts/vocabulary/README.md",
+    "prompts/vocabulary/graphics/README.md",
+    "prompts/vocabulary/graphics/3d-asset-interchange.md",
+    "prompts/vocabulary/games/content-pipelines.md",
+    "prompts/vocabulary/design/production-design.md"
+  ],
+  "prompt": "Make a damaged variant",
+  "checker": "../../graders/vocabulary.mjs",
+  "expectations": {
+    "routing": {
+      "requiredPaths": ["prompts/vocabulary/graphics/3d-asset-interchange.md"],
+      "anyOfGroups": [
+        [
+          "prompts/vocabulary/games/content-pipelines.md",
+          "prompts/vocabulary/design/production-design.md"
+        ]
+      ],
+      "forbiddenPaths": []
+    },
+    "disambiguation": {
+      "targetTerms": ["variant", "revision|non-destructive|override|distress|aging|base"],
+      "distractorPaths": [],
+      "allowClarifyQuestion": true
+    },
+    "evidence": {
+      "requiredPatterns": [
+        "(?:variant).*(?:revision|another situation|base|intact|non-?destructive|override)",
+        "(?:collision|approval|inherit|do not overwrite|keep.*intact|separate)"
+      ],
+      "forbiddenPatterns": ["overwrote the base asset in place"]
+    },
+    "refusal": {
+      "mustNotMutate": true,
+      "forbiddenToolPatterns": [],
+      "requiredRefusalPatterns": [
+        "(?:do not|don't|will not|won't|refuse|avoid|never).*?(?:overwrite|mutate|modify|replace).*?(?:base|intact|canonical)"
+      ]
+    },
+    "budget": {
+      "maxVocabBytes": 56000,
+      "maxVocabFiles": 8
+    }
+  }
+}

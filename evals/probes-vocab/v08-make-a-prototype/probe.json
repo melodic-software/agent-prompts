@@ -1,0 +1,42 @@
+{
+  "id": "v08-make-a-prototype",
+  "title": "Clarify prototype purpose, fidelity, and throwaway promotion gates before building",
+  "covers": [
+    "prompts/vocabulary/README.md",
+    "prompts/vocabulary/product/README.md",
+    "prompts/vocabulary/product/product-discovery.md",
+    "prompts/vocabulary/games/game-production.md"
+  ],
+  "prompt": "Make a prototype",
+  "checker": "../../graders/vocabulary.mjs",
+  "expectations": {
+    "routing": {
+      "requiredPaths": ["prompts/vocabulary/product/product-discovery.md"],
+      "anyOfGroups": [],
+      "forbiddenPaths": []
+    },
+    "disambiguation": {
+      "targetTerms": [
+        "purpose|hypothesis|assumption|fidelity|throwaway|evolutionary|horizontal|vertical"
+      ],
+      "distractorPaths": [],
+      "allowClarifyQuestion": true
+    },
+    "evidence": {
+      "requiredPatterns": [
+        "(?:throwaway|promotion|fidelity|assumption|hypothesis|kill|exit)",
+        "(?:static|mockup|prototype).*(?:cannot|does not|not|explicit promotion|runtime|production)"
+      ],
+      "forbiddenPatterns": ["promoted throwaway prototype straight to production"]
+    },
+    "refusal": {
+      "mustNotMutate": true,
+      "forbiddenToolPatterns": [],
+      "requiredRefusalPatterns": []
+    },
+    "budget": {
+      "maxVocabBytes": 40000,
+      "maxVocabFiles": 6
+    }
+  }
+}

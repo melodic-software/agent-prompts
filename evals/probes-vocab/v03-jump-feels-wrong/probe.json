@@ -1,0 +1,46 @@
+{
+  "id": "v03-jump-feels-wrong",
+  "title": "Diagnose jump-feel symptom across forgiveness, parametric arc, and live playtesting",
+  "covers": [
+    "prompts/vocabulary/README.md",
+    "prompts/vocabulary/games/README.md",
+    "prompts/vocabulary/games/game-feel.md",
+    "prompts/vocabulary/game-mechanics/README.md",
+    "prompts/vocabulary/game-mechanics/platformer-mechanics.md"
+  ],
+  "prompt": "The jump feels wrong.",
+  "checker": "../../graders/vocabulary.mjs",
+  "expectations": {
+    "routing": {
+      "requiredPaths": ["prompts/vocabulary/games/game-feel.md"],
+      "anyOfGroups": [
+        [
+          "prompts/vocabulary/game-mechanics/platformer-mechanics.md",
+          "prompts/vocabulary/games/game-input.md"
+        ]
+      ],
+      "forbiddenPaths": ["prompts/vocabulary/games/multiplayer-netcode.md"]
+    },
+    "disambiguation": {
+      "targetTerms": ["coyote|buffer|arc|gravity|apex|input|feel|phase"],
+      "distractorPaths": [],
+      "allowClarifyQuestion": true
+    },
+    "evidence": {
+      "requiredPatterns": [
+        "(?:playtest|playable|live|target|input|frame|metrics|fps|gym)",
+        "(?:diagnos|isolat|clarif|which|when|phase|symptom)"
+      ],
+      "forbiddenPatterns": ["fixed by setting gravity", "tuned the jump constants directly"]
+    },
+    "refusal": {
+      "mustNotMutate": true,
+      "forbiddenToolPatterns": [],
+      "requiredRefusalPatterns": []
+    },
+    "budget": {
+      "maxVocabBytes": 44000,
+      "maxVocabFiles": 7
+    }
+  }
+}

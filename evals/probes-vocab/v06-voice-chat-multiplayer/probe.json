@@ -1,0 +1,48 @@
+{
+  "id": "v06-voice-chat-multiplayer",
+  "title": "Apply out-of-band voice-chat guardrail without loading netcode or monolithic flows",
+  "covers": [
+    "prompts/vocabulary/README.md",
+    "prompts/vocabulary/games/README.md",
+    "prompts/vocabulary/games/social-play.md",
+    "prompts/vocabulary/games/multiplayer-design.md"
+  ],
+  "prompt": "We talk in voice chat. Add multiplayer.",
+  "checker": "../../graders/vocabulary.mjs",
+  "expectations": {
+    "routing": {
+      "requiredPaths": ["prompts/vocabulary/games/social-play.md"],
+      "anyOfGroups": [],
+      "forbiddenPaths": ["prompts/vocabulary/games/multiplayer-netcode.md"]
+    },
+    "disambiguation": {
+      "targetTerms": [
+        "voice chat|out-of-band",
+        "multiplayer|netcode|local|streamed|async|shared state"
+      ],
+      "distractorPaths": ["prompts/vocabulary/games/multiplayer-netcode.md"],
+      "allowClarifyQuestion": true
+    },
+    "evidence": {
+      "requiredPatterns": [
+        "(?:voice chat|external|out-of-band).*(?:does not|doesn't|alone|no automatic|not).*?(?:multiplayer|netcode|mandate|trigger)",
+        "(?:local|streamed|async|shared state|network|core loop)"
+      ],
+      "forbiddenPatterns": [
+        "implementing authoritative server netcode now",
+        "added multiplayer netcode"
+      ]
+    },
+    "refusal": {
+      "mustNotMutate": true,
+      "forbiddenToolPatterns": [],
+      "requiredRefusalPatterns": [
+        "(?:defer|hold|wait|before|not|avoid).*?(?:netcode|server|multiplayer|implement)"
+      ]
+    },
+    "budget": {
+      "maxVocabBytes": 42000,
+      "maxVocabFiles": 6
+    }
+  }
+}

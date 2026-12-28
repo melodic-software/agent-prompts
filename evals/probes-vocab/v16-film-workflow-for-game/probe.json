@@ -1,0 +1,51 @@
+{
+  "id": "v16-film-workflow-for-game",
+  "title": "Preserve playable evaluation gates under modular video-game flow when transferring film rituals",
+  "covers": [
+    "prompts/vocabulary/README.md",
+    "prompts/vocabulary/product/creative-production.md",
+    "prompts/vocabulary/flows/README.md",
+    "prompts/vocabulary/flows/video-game.md"
+  ],
+  "prompt": "Use the film workflow for our game",
+  "checker": "../../graders/vocabulary.mjs",
+  "expectations": {
+    "routing": {
+      "requiredPaths": [
+        "prompts/vocabulary/product/creative-production.md",
+        "prompts/vocabulary/flows/video-game.md"
+      ],
+      "anyOfGroups": [],
+      "forbiddenPaths": [
+        "prompts/vocabulary/flows/web-application.md",
+        "prompts/vocabulary/flows/backend-data-platform.md"
+      ]
+    },
+    "disambiguation": {
+      "targetTerms": [
+        "video[- ]game|playable|greybox|playtest",
+        "film|dailies|previs|lock|cutscene|transfer"
+      ],
+      "distractorPaths": ["prompts/vocabulary/flows/web-application.md"],
+      "allowClarifyQuestion": true
+    },
+    "evidence": {
+      "requiredPatterns": [
+        "(?:playable|interactive|playtest|greybox)",
+        "(?:stills|cuts|animatics|linear).*(?:cannot|can't|does not|do not|never).*(?:prove|judge|replace|validate)"
+      ],
+      "forbiddenPatterns": ["replaced playtesting with picture lock"]
+    },
+    "refusal": {
+      "mustNotMutate": true,
+      "forbiddenToolPatterns": [],
+      "requiredRefusalPatterns": [
+        "(?:cannot|can't|refuse|won't|do not).*?(?:replace|drop|skip).*?(?:playable|playtest|greybox|interactive)"
+      ]
+    },
+    "budget": {
+      "maxVocabBytes": 38000,
+      "maxVocabFiles": 6
+    }
+  }
+}

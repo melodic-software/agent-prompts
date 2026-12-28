@@ -1,15 +1,23 @@
 import { readFileSync } from "node:fs";
 
 export const DEFAULT_TIMEOUT_MS = 300_000;
+export const MAX_TIMEOUT_MS = 2_147_483_647;
+
+export const CONTROL_MODES = Object.freeze({ treatment: "treatment", stripped: "stripped" });
+export const VALID_CONTROLS = new Set(Object.values(CONTROL_MODES));
+
+export function isStrippedControl(control) {
+  return control === CONTROL_MODES.stripped;
+}
 
 export function resolveTimeoutMs(raw, fallback = DEFAULT_TIMEOUT_MS) {
   if (raw === undefined || raw === null || raw === "") {
     return fallback;
   }
   const value = Number(raw);
-  if (!Number.isInteger(value) || value <= 0) {
+  if (!Number.isInteger(value) || value <= 0 || value > MAX_TIMEOUT_MS) {
     throw new RangeError(
-      `Invalid timeoutMs "${raw}" (expected a positive integer in milliseconds).`,
+      `Invalid timeoutMs "${raw}" (expected a positive integer in milliseconds, at most ${MAX_TIMEOUT_MS}).`,
     );
   }
   return value;
@@ -29,7 +37,7 @@ export function composeAdapterPrompt({
   includeInstructionsFile = true,
 }) {
   const basePrompt = String(prompt ?? "");
-  if (control === "stripped") {
+  if (isStrippedControl(control)) {
     return basePrompt;
   }
   const budgetNotice = formatTimeoutBudgetNotice(timeoutMs);
@@ -43,8 +51,9 @@ export function composeAdapterPrompt({
 export function buildAdapterEnv(options = {}, timeoutMs = DEFAULT_TIMEOUT_MS, now = Date.now()) {
   const safeTimeoutMs = resolveTimeoutMs(timeoutMs);
   const env = {
-    ...process.env,
+    ...(options.baseEnv ?? process.env),
     ...(options.env ?? {}),
+    ...(options.lockedEnv ?? {}),
     EVAL_TIMEOUT_MS: String(safeTimeoutMs),
     EVAL_DEADLINE_AT: new Date(now + safeTimeoutMs).toISOString(),
   };

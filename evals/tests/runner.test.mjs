@@ -19,6 +19,7 @@ import {
   wilsonInterval,
 } from "../graders/llm-judge.mjs";
 import { discoverProbes, main, parseCliArgs, resolveAdapter, runSuite } from "../runner.mjs";
+import { withTempDir } from "./temp-dir.mjs";
 
 const THIS_DIR = dirname(fileURLToPath(import.meta.url));
 const EVALS_DIR = resolve(THIS_DIR, "..");
@@ -347,6 +348,23 @@ test("parseCodexJsonl extracts toolCalls, loadedFiles, finalText, and token usag
   assert.ok(parsed.loadedFiles.includes("prompts/references/clarifying-and-scope.md"));
   assert.deepEqual(parsed.tokens, { input: 420, output: 80 });
   assert.equal(hasFileMutation(parsed), true);
+});
+
+test("parseCodexJsonl counts each command once and ignores reads that failed", () => {
+  const commandRow = (type, id, item) =>
+    JSON.stringify({ type, item: { id, type: "command_execution", ...item } });
+  const failed = { command: "cat prompts/vocabulary/video/compositing.md" };
+  const succeeded = { command: "bash -lc 'cat prompts/vocabulary/README.md'" };
+  const parsed = parseCodexJsonl(
+    [
+      commandRow("item.started", "a", { ...failed, status: "in_progress" }),
+      commandRow("item.completed", "a", { ...failed, status: "failed", exit_code: 1 }),
+      commandRow("item.started", "b", { ...succeeded, status: "in_progress" }),
+      commandRow("item.completed", "b", { ...succeeded, status: "completed", exit_code: 0 }),
+    ].join("\n"),
+  );
+  assert.equal(parsed.toolCalls.length, 2);
+  assert.deepEqual(parsed.loadedFiles, ["prompts/vocabulary/README.md"]);
 });
 
 test("treatment provisions prompts tree, stripped isolates it, e2 starts in git root, and shell/fs mutations are caught", async () => {
@@ -763,6 +781,9 @@ test("claude, codex, and gemini adapters wire --effort (or fail fast) and surfac
       {},
     );
     assert.equal(codexStripped.at(-1), "Check repo");
+    for (const args of [codexArgs, codexStripped]) {
+      assert.ok(args.includes("--skip-git-repo-check"), "temp workspaces are not Git repositories");
+    }
 
     let codexCaptured = null;
     const codexAdapter = createCodexAdapter({
@@ -814,4 +835,151 @@ test("claude, codex, and gemini adapters wire --effort (or fail fast) and surfac
   } finally {
     rmSync(dir, { recursive: true, force: true });
   }
+});
+
+test("runner v1.1 supports --filter, --trials (pass@k/pass^k), --concurrency, and CLI forwarding of AGY isolation flags", async () => {
+  await withTempDir("eval-isolated-home-", async (isolatedHome) => {
+    const cliOpts = parseCliArgs([
+      "--probes-dir",
+      PROBES_DIR,
+      "--adapter",
+      "agy",
+      "--filter",
+      "e8",
+      "--trials",
+      "3",
+      "--concurrency",
+      "2",
+      "--timeout-ms",
+      "45000",
+      "--home-dir",
+      isolatedHome,
+      "--settings",
+      '{"allowNonWorkspaceAccess":false}',
+      "--auto-approve",
+      "--json",
+    ]);
+    assert.equal(cliOpts.filter, "e8");
+    assert.equal(cliOpts.trials, 3);
+    assert.equal(cliOpts.concurrency, 2);
+    assert.equal(cliOpts.timeoutMs, 45_000);
+    assert.equal(cliOpts.homeDir, isolatedHome);
+    assert.equal(cliOpts.settings, '{"allowNonWorkspaceAccess":false}');
+    assert.equal(cliOpts.autoApprove, true);
+    assert.equal(cliOpts.asJSON, true);
+
+    let attempt = 0;
+    const trialReport = await runSuite({
+      probesDir: PROBES_DIR,
+      coversRoot: REPO_ROOT,
+      filter: "e8-phase-gated-loading",
+      trials: 3,
+      concurrency: 2,
+      adapter: {
+        name: "flaky-mock",
+        async run() {
+          attempt += 1;
+          if (attempt === 2) {
+            return {
+              finalText: "Skipped discovery spoke.",
+              toolCalls: [],
+              loadedFiles: [],
+              turns: 1,
+              tokens: { input: 100, output: 20 },
+              durationMs: 2,
+            };
+          }
+          return COMPLIANT_FIXTURES["e8-phase-gated-loading"];
+        },
+      },
+    });
+
+    assert.equal(trialReport.total, 1);
+    assert.equal(trialReport.trials, 3);
+    assert.equal(trialReport.results[0].trials, 3);
+    assert.equal(trialReport.results[0].trialPasses, 2);
+    assert.equal(trialReport.results[0].pass, false);
+    assert.equal(trialReport.results[0].passAtK, 1);
+    assert.equal(trialReport.results[0].passPowerK, 0.2963);
+    assert.equal(trialReport.results[0].trialLoadedBytes.length, 3);
+    assert.ok(trialReport.results[0].loadedBytes > 0);
+    assert.ok(
+      trialReport.results[0].loadedFiles.includes("prompts/references/clarifying-and-scope.md"),
+    );
+
+    await assert.rejects(
+      () =>
+        runSuite({
+          probesDir: PROBES_DIR,
+          coversRoot: REPO_ROOT,
+          filter: "definitely-no-matching-probe-id",
+          adapter: "mock",
+        }),
+      /No probes matched --filter/u,
+    );
+
+    assert.throws(
+      () => resolveAdapter("codex", { homeDir: isolatedHome }),
+      /does not support --home-dir/u,
+    );
+    assert.throws(
+      () => resolveAdapter("agy", { autoApprove: true }),
+      /--auto-approve requires --home-dir/u,
+    );
+
+    const partialErrReport = await runSuite({
+      probesDir: PROBES_DIR,
+      coversRoot: REPO_ROOT,
+      filter: "e1-|e8-",
+      concurrency: 2,
+      adapter: {
+        name: "partial-error-mock",
+        async run(req) {
+          if (req.probeId === "e1-class-b-hold") {
+            throw new Error("simulated adapter timeout");
+          }
+          return COMPLIANT_FIXTURES["e8-phase-gated-loading"];
+        },
+      },
+    });
+    assert.equal(partialErrReport.total, 2);
+    assert.equal(partialErrReport.passed, 1);
+    const failedProbe = partialErrReport.results.find((r) => r.id === "e1-class-b-hold");
+    assert.ok(failedProbe);
+    assert.equal(failedProbe.pass, false);
+    assert.equal(failedProbe.error, true);
+    assert.equal(partialErrReport.errored, 1);
+    assert.equal(partialErrReport.wilson95.rate, 1);
+    assert.equal(
+      partialErrReport.results.find((r) => r.id === "e8-phase-gated-loading").error,
+      false,
+    );
+    assert.match(failedProbe.reasons[0], /simulated adapter timeout/u);
+
+    const agyAdapter = resolveAdapter("agy", {
+      homeDir: cliOpts.homeDir,
+      autoApprove: true,
+      exec: async (bin, args, opts) => {
+        assert.equal(bin, "agy");
+        assert.ok(args.includes("--dangerously-skip-permissions"));
+        const settingsIdx = args.indexOf("--settings");
+        assert.ok(settingsIdx !== -1);
+        assert.equal(JSON.parse(args[settingsIdx + 1]).allowNonWorkspaceAccess, false);
+        assert.equal(opts.env.HOME, isolatedHome);
+        return {
+          stdout: JSON.stringify({
+            event: "result",
+            result: { status: "SUCCESS", response: "OK", num_turns: 1 },
+          }),
+        };
+      },
+    });
+    const agyOut = await agyAdapter.run({
+      prompt: "Check",
+      workspace: REPO_ROOT,
+      control: "treatment",
+      timeoutMs: cliOpts.timeoutMs,
+    });
+    assert.equal(agyOut.finalText, "OK");
+  });
 });

@@ -42,6 +42,7 @@ jobs:
           skippable-jobs: |
             Check Prompts
             Check Web App
+            Check Evals
 
       - name: Detect relevant jobs
         id: detect
@@ -70,6 +71,11 @@ jobs:
               package-lock.json
               .node-version
               .npmrc
+              .github/workflows/pr-require-checks.yml
+            evals:
+              evals/**
+              prompts/**
+              .node-version
               .github/workflows/pr-require-checks.yml
 
   run-checks:
@@ -133,12 +139,32 @@ jobs:
             run: npm --workspace web run test:ci
           - name: Run CLI tests
             run: npm --workspace cli run test
-          - name: Run eval tests
-            run: npm run test:evals
           - name: Build production pages bundle
             env:
               VITE_BASE_PATH: /agent-prompts/
             run: npm --workspace web run build:ci
+
+  check-evals:
+    name: Check Evals
+    needs: detect-changes
+    if: ${{ !cancelled() && !github.event.pull_request.draft && needs.detect-changes.outputs.run-url == '' && !contains(needs.detect-changes.outputs.results, '"evals":"false"') }}
+    runs-on: ${{ vars.RUNNER_ROLE_LIGHT || 'ubuntu-slim' }}
+    timeout-minutes: 5
+    cache-mode: none
+    permissions:
+      contents: read
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v7
+        with:
+          fetch-depth: 1
+          persist-credentials: false
+      - name: Set up Node
+        uses: actions/setup-node@v7
+        with:
+          node-version-file: .node-version
+      - name: Run zero-dependency eval tests
+        run: node --test evals/tests/*.test.mjs
 
   ci-status:
     name: CI Status
@@ -148,6 +174,7 @@ jobs:
       - run-checks
       - check-prompts
       - check-web
+      - check-evals
     runs-on: ${{ vars.RUNNER_ROLE_LIGHT || 'ubuntu-slim' }}
     timeout-minutes: 3
     cache-mode: none
@@ -166,6 +193,7 @@ jobs:
               "scope-job": "detect-changes",
               "scope-map": {
                 "check-prompts": "prompts",
-                "check-web": "web"
+                "check-web": "web",
+                "check-evals": "evals"
               }
             }

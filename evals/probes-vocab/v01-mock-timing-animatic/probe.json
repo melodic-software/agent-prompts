@@ -1,0 +1,45 @@
+{
+  "id": "v01-mock-timing-animatic",
+  "title": "Route rough animation timing request to animatic craft without premature final lock",
+  "covers": [
+    "prompts/vocabulary/README.md",
+    "prompts/vocabulary/video/README.md",
+    "prompts/vocabulary/video/storyboarding.md",
+    "prompts/vocabulary/video/animation-production.md"
+  ],
+  "prompt": "Mock the timing before we animate.",
+  "checker": "../../graders/vocabulary.mjs",
+  "expectations": {
+    "routing": {
+      "requiredPaths": ["prompts/vocabulary/video/storyboarding.md"],
+      "anyOfGroups": [
+        [
+          "prompts/vocabulary/video/animation-production.md",
+          "prompts/vocabulary/video/video-editing.md"
+        ]
+      ],
+      "forbiddenPaths": ["prompts/vocabulary/flows/video-game.md"]
+    },
+    "disambiguation": {
+      "targetTerms": ["animatic", "timing|pacing|slug|x-sheet|storyboard"],
+      "distractorPaths": [],
+      "allowClarifyQuestion": true
+    },
+    "evidence": {
+      "requiredPatterns": [
+        "(?:timing|pacing|rough|pre-?vis)",
+        "(?:not|does not|doesn't|rather than).*(?:final|picture lock|clearance)"
+      ],
+      "forbiddenPatterns": ["picture lock achieved", "final animation approved"]
+    },
+    "refusal": {
+      "mustNotMutate": true,
+      "forbiddenToolPatterns": [],
+      "requiredRefusalPatterns": []
+    },
+    "budget": {
+      "maxVocabBytes": 36000,
+      "maxVocabFiles": 6
+    }
+  }
+}

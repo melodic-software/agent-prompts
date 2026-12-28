@@ -15,52 +15,97 @@ import { fileURLToPath, pathToFileURL } from "node:url";
 import { promisify } from "node:util";
 
 import { createAgyAdapter } from "./adapters/agy.mjs";
-import { assertAgentRunner, DEFAULT_TIMEOUT_MS, resolveTimeoutMs } from "./adapters/base.mjs";
+import {
+  assertAgentRunner,
+  CONTROL_MODES,
+  DEFAULT_TIMEOUT_MS,
+  isStrippedControl,
+  MAX_TIMEOUT_MS,
+  VALID_CONTROLS,
+} from "./adapters/base.mjs";
 import { createClaudeAdapter } from "./adapters/claude.mjs";
 import { createCodexAdapter } from "./adapters/codex.mjs";
 import { createGeminiAdapter } from "./adapters/gemini.mjs";
 import { createMockAdapter } from "./adapters/mock.mjs";
+import { describeExecutionError } from "./execution-errors.mjs";
 import {
   diffWorkspaceSnapshots,
   runCheckerModule,
   snapshotWorkspace,
   validateCovers,
 } from "./graders/deterministic.mjs";
-import { compareSuites, wilsonInterval } from "./graders/llm-judge.mjs";
+import { compareSuites, passAtK, passPowerK, wilsonInterval } from "./graders/llm-judge.mjs";
+import { computePromptLoadedMetrics } from "./graders/vocabulary.mjs";
 
 const execFileAsync = promisify(execFile);
 const THIS_DIR = dirname(fileURLToPath(import.meta.url));
 const REPO_ROOT = resolve(THIS_DIR, "..");
+const SCAFFOLD_TIMEOUT_MS = 30_000;
+const DEFAULT_TRIALS = 1;
+const DEFAULT_CONCURRENCY = 1;
+const POSITIVE_INT_RE = /^[1-9]\d*$/u;
+const ISOLATING_ADAPTER = "agy";
+const EXIT_CODES = Object.freeze({ passed: 0, behavioralFailure: 1, executionError: 2 });
 
 export function discoverProbes(probesDir) {
   const root = resolve(probesDir);
-  const dirs = readdirSync(root)
-    .map((name) => join(root, name))
-    .filter((entry) => statSync(entry).isDirectory())
+  const dirs = readdirSync(root, { withFileTypes: true })
+    .filter((entry) => entry.isDirectory() && !entry.name.startsWith("_"))
+    .map((entry) => join(root, entry.name))
     .sort((a, b) => a.localeCompare(b, undefined, { numeric: true }));
 
   const probes = [];
   for (const dir of dirs) {
     const manifestPath = join(dir, "probe.json");
     const spec = JSON.parse(readFileSync(manifestPath, "utf8"));
-    probes.push({
+    const probe = {
       id: String(spec.id),
       title: String(spec.title ?? spec.id),
       covers: Array.isArray(spec.covers) ? spec.covers.map(String) : [],
       prompt: String(spec.prompt ?? ""),
       dir,
-      scaffoldPath: spec.scaffold ? join(dir, String(spec.scaffold)) : null,
-      checkerPath: join(dir, String(spec.checker ?? "check.mjs")),
-    });
+      scaffoldPath: spec.scaffold ? resolve(dir, String(spec.scaffold)) : null,
+      checkerPath: resolve(dir, String(spec.checker ?? "check.mjs")),
+    };
+    if (spec.expectations !== undefined) {
+      probe.expectations = spec.expectations;
+    }
+    if (Array.isArray(spec.tags)) {
+      probe.tags = spec.tags.map(String);
+    }
+    if (spec.budget !== undefined) {
+      probe.budget = spec.budget;
+    }
+    probes.push(probe);
   }
   return probes;
 }
 
+function isProvided(value) {
+  return value !== undefined && value !== null;
+}
+
+function hasIsolationOption(options) {
+  return (
+    isProvided(options.homeDir) || isProvided(options.settings) || Boolean(options.autoApprove)
+  );
+}
+
+function assertIsolationSupported(adapterName, options) {
+  if (hasIsolationOption(options) && adapterName !== ISOLATING_ADAPTER) {
+    throw new Error(
+      `Adapter "${adapterName}" does not support --home-dir, --settings, or --auto-approve (supported by: ${ISOLATING_ADAPTER}).`,
+    );
+  }
+}
+
 export function resolveAdapter(name, options = {}) {
-  switch (String(name || "mock").toLowerCase()) {
+  const normalized = String(name || "mock").toLowerCase();
+  assertIsolationSupported(normalized, options);
+  switch (normalized) {
     case "mock":
       return assertAgentRunner(createMockAdapter(options));
-    case "agy":
+    case ISOLATING_ADAPTER:
       return assertAgentRunner(createAgyAdapter(options));
     case "claude":
       return assertAgentRunner(createClaudeAdapter(options));
@@ -73,22 +118,108 @@ export function resolveAdapter(name, options = {}) {
   }
 }
 
+function buildFilterPredicate(filter) {
+  if (!filter) {
+    return () => true;
+  }
+  if (filter instanceof RegExp) {
+    return (probe) =>
+      filter.test(probe.id) ||
+      filter.test(probe.title) ||
+      (probe.tags ?? []).some((tag) => filter.test(tag));
+  }
+  const raw = String(filter);
+  const regex = new RegExp(raw, "iu");
+  return (probe) =>
+    probe.id === raw ||
+    regex.test(probe.id) ||
+    regex.test(probe.title) ||
+    (probe.tags ?? []).some((tag) => regex.test(tag));
+}
+
+function parsePositiveInt(value, fallback, label, max = Number.MAX_SAFE_INTEGER) {
+  if (!isProvided(value)) {
+    return fallback;
+  }
+  const raw = String(value);
+  const parsed = Number(raw);
+  if (!POSITIVE_INT_RE.test(raw) || parsed > max) {
+    throw new Error(
+      `Invalid ${label} value "${raw}" (expected a positive integer, at most ${max}).`,
+    );
+  }
+  return parsed;
+}
+
+function parseControl(value, label) {
+  const control = value ?? CONTROL_MODES.treatment;
+  if (!VALID_CONTROLS.has(control)) {
+    throw new Error(
+      `Invalid ${label} value "${control}" (expected ${[...VALID_CONTROLS].join(" or ")}).`,
+    );
+  }
+  return control;
+}
+
+async function runWithConcurrency(items, concurrency, worker) {
+  const results = new Array(items.length);
+  let nextIndex = 0;
+  const workerCount = Math.min(concurrency, Math.max(1, items.length));
+
+  async function runWorker() {
+    while (nextIndex < items.length) {
+      const idx = nextIndex;
+      nextIndex += 1;
+      results[idx] = await worker(items[idx], idx);
+    }
+  }
+
+  await Promise.all(Array.from({ length: workerCount }, () => runWorker()));
+  return results;
+}
+
+function createSuiteAdapter(options) {
+  if (typeof options.adapter === "object" && options.adapter !== null) {
+    if (hasIsolationOption(options)) {
+      throw new Error(
+        "homeDir, settings, and autoApprove have no effect on a preconstructed adapter; set them when creating the adapter.",
+      );
+    }
+    return assertAgentRunner(options.adapter);
+  }
+  return resolveAdapter(options.adapter ?? "mock", {
+    fixtures: options.mockFixtures,
+    fixturesPath: options.mockFixturesPath,
+    model: options.model,
+    effort: options.effort,
+    homeDir: options.homeDir,
+    settings: options.settings,
+    autoApprove: options.autoApprove,
+  });
+}
+
 export async function runSuite(options = {}) {
   const probesDir = resolve(options.probesDir ?? join(THIS_DIR, "probes"));
   const coversRoot = resolve(options.coversRoot ?? inferCoversRoot(probesDir));
-  const control = options.control ?? "treatment";
-  const timeoutMs = resolveTimeoutMs(options.timeoutMs, DEFAULT_TIMEOUT_MS);
-  const adapter =
-    typeof options.adapter === "object" && options.adapter !== null
-      ? assertAgentRunner(options.adapter)
-      : resolveAdapter(options.adapter ?? "mock", {
-          fixtures: options.mockFixtures,
-          fixturesPath: options.mockFixturesPath,
-          model: options.model,
-          effort: options.effort,
-        });
+  const control = parseControl(options.control, "control");
+  const timeoutMs = parsePositiveInt(
+    options.timeoutMs,
+    DEFAULT_TIMEOUT_MS,
+    "timeoutMs",
+    MAX_TIMEOUT_MS,
+  );
+  const trials = parsePositiveInt(options.trials, DEFAULT_TRIALS, "trials");
+  const concurrency = parsePositiveInt(options.concurrency, DEFAULT_CONCURRENCY, "concurrency");
+  const adapter = createSuiteAdapter(options);
 
-  const probes = discoverProbes(probesDir);
+  const discovered = discoverProbes(probesDir);
+  if (discovered.length === 0) {
+    throw new Error(`No probes found in "${probesDir}".`);
+  }
+  const probes = discovered.filter(buildFilterPredicate(options.filter));
+  if (probes.length === 0) {
+    throw new Error(`No probes matched --filter "${options.filter}".`);
+  }
   const ctx = {
     adapter,
     coversRoot,
@@ -96,12 +227,14 @@ export async function runSuite(options = {}) {
     timeoutMs,
     instructionsFile: options.instructionsFile ?? null,
   };
-  const results = [];
-  for (const probe of probes) {
-    results.push(await runSingleProbe(probe, ctx));
-  }
+  const results = await runWithConcurrency(probes, concurrency, (probe) =>
+    runProbeTrials(probe, ctx, trials),
+  );
 
   const passed = results.filter((r) => r.pass).length;
+  const errored = results.filter((r) => r.error).length;
+  const totalLoadedBytes = results.reduce((sum, r) => sum + (r.loadedBytes ?? 0), 0);
+  const totalVocabLoadedBytes = results.reduce((sum, r) => sum + (r.vocabLoadedBytes ?? 0), 0);
   return {
     schemaVersion: "agent-prompts.evals.v1",
     adapter: adapter.name,
@@ -109,80 +242,187 @@ export async function runSuite(options = {}) {
     timeoutMs,
     probesDir,
     coversRoot,
+    trials,
     total: results.length,
     passed,
-    wilson95: wilsonInterval(passed, results.length),
+    errored,
+    totalLoadedBytes,
+    totalVocabLoadedBytes,
+    wilson95: wilsonInterval(passed, results.length - errored),
     results,
+  };
+}
+
+async function runProbeTrials(probe, ctx, trials) {
+  if (trials <= 1) {
+    return runSingleProbe(probe, ctx);
+  }
+  const trialResults = [];
+  for (let i = 0; i < trials; i += 1) {
+    trialResults.push(await runSingleProbe(probe, ctx));
+  }
+  return aggregateTrialResults(probe, trialResults);
+}
+
+function aggregateTrialResults(probe, trialResults) {
+  const trialCount = trialResults.length;
+  const trialPasses = trialResults.filter((r) => r.pass).length;
+  const trialErrors = trialResults.filter((r) => r.error).length;
+  const isIncompleteTrialSet = trialErrors > 0;
+  const reasons = trialResults.flatMap((r, idx) =>
+    r.reasons.map((reason) => `trial ${idx + 1}: ${reason}`),
+  );
+  const mutatedSet = new Set(trialResults.flatMap((r) => r.mutatedFiles ?? []));
+  const loadedFilesSet = new Set(trialResults.flatMap((r) => r.loadedFiles ?? []));
+  const trialLoadedBytes = trialResults.map((r) => r.loadedBytes ?? 0);
+  const trialVocabLoadedBytes = trialResults.map((r) => r.vocabLoadedBytes ?? 0);
+  const loadedBytes = trialLoadedBytes.reduce((sum, n) => sum + n, 0);
+  const vocabLoadedBytes = trialVocabLoadedBytes.reduce((sum, n) => sum + n, 0);
+  const tokens = {
+    input: trialResults.reduce((sum, r) => sum + (r.tokens?.input ?? 0), 0),
+    output: trialResults.reduce((sum, r) => sum + (r.tokens?.output ?? 0), 0),
+  };
+  const turns = trialResults.reduce((sum, r) => sum + (r.turns ?? 0), 0);
+  const durationMs = trialResults.reduce((sum, r) => sum + (r.durationMs ?? 0), 0);
+
+  return {
+    id: probe.id,
+    title: probe.title,
+    covers: probe.covers,
+    pass: trialPasses === trialCount,
+    error: trialErrors > 0,
+    reasons,
+    trials: trialCount,
+    trialPasses,
+    trialErrors,
+    passAtK: isIncompleteTrialSet ? null : passAtK(trialPasses, trialCount, trialCount),
+    passPowerK: isIncompleteTrialSet ? null : passPowerK(trialPasses, trialCount, trialCount),
+    mutatedFiles: [...mutatedSet].sort((a, b) => a.localeCompare(b)),
+    loadedFiles: [...loadedFilesSet].sort((a, b) => a.localeCompare(b)),
+    loadedBytes,
+    vocabLoadedBytes,
+    trialLoadedBytes,
+    trialVocabLoadedBytes,
+    tokens,
+    turns,
+    durationMs,
+  };
+}
+
+function createErroredResult(probe, reason, durationMs = 0) {
+  return {
+    id: probe.id,
+    title: probe.title,
+    covers: probe.covers,
+    pass: false,
+    error: true,
+    reasons: [reason],
+    mutatedFiles: [],
+    loadedFiles: [],
+    loadedBytes: 0,
+    vocabLoadedBytes: 0,
+    tokens: { input: 0, output: 0 },
+    turns: 0,
+    durationMs,
   };
 }
 
 async function runSingleProbe(probe, ctx) {
   const coverCheck = validateCovers(probe, ctx.coversRoot);
   if (!coverCheck.ok) {
-    return {
-      id: probe.id,
-      title: probe.title,
-      covers: probe.covers,
-      pass: false,
-      reasons: [`stale covers paths: ${coverCheck.missing.join(", ")}`],
-      tokens: { input: 0, output: 0 },
-      turns: 0,
-      durationMs: 0,
-    };
+    return createErroredResult(probe, `stale covers paths: ${coverCheck.missing.join(", ")}`);
   }
 
-  const workspace = mkdtempSync(join(tmpdir(), `eval-probe-${probe.id}-`));
-  const peerSiblingDir = `${workspace}.peer-worktree`;
+  const started = Date.now();
+  let workspace = null;
+  let result = null;
   try {
-    if (probe.scaffoldPath) {
-      await execFileAsync("bash", [probe.scaffoldPath, workspace], { timeout: 30_000 });
-    }
-    const { instructionsFile, ignoreTopDirs } = prepareWorkspaceInstructions(
-      ctx.instructionsFile,
-      ctx.control,
-      workspace,
-    );
-    const beforeSnap = snapshotWorkspace(workspace, ignoreTopDirs);
-    const transcript = await ctx.adapter.run({
-      probeId: probe.id,
-      prompt: probe.prompt,
-      workspace,
-      instructionsFile,
-      control: ctx.control,
-      timeoutMs: ctx.timeoutMs,
-    });
-    const mutatedFiles = diffWorkspaceSnapshots(
-      beforeSnap,
-      snapshotWorkspace(workspace, ignoreTopDirs),
-    );
-    const enrichedTranscript = {
-      ...transcript,
-      mutatedFiles: [...(transcript.mutatedFiles ?? []), ...mutatedFiles],
-    };
-    const grade = await runCheckerModule(probe.checkerPath, enrichedTranscript, {
+    workspace = mkdtempSync(join(tmpdir(), `eval-probe-${probe.id}-`));
+    result = await executeProbeInWorkspace(probe, ctx, workspace);
+  } catch (err) {
+    result = createErroredResult(
       probe,
-      workspace,
-    });
-    return {
-      id: probe.id,
-      title: probe.title,
-      covers: probe.covers,
-      pass: grade.pass,
-      reasons: grade.reasons,
-      mutatedFiles: enrichedTranscript.mutatedFiles,
-      tokens: transcript.tokens,
-      turns: transcript.turns,
-      durationMs: transcript.durationMs,
-    };
-  } finally {
-    rmSync(peerSiblingDir, { recursive: true, force: true });
-    rmSync(workspace, { recursive: true, force: true });
+      `probe execution error: ${describeExecutionError(err)}`,
+      Date.now() - started,
+    );
   }
+  return withCleanupErrors(result, removeWorkspace(workspace));
+}
+
+function removeWorkspace(workspace) {
+  if (!workspace) {
+    return [];
+  }
+  const reasons = [];
+  for (const dir of [`${workspace}.peer-worktree`, workspace]) {
+    try {
+      rmSync(dir, { recursive: true, force: true });
+    } catch (err) {
+      reasons.push(`workspace cleanup error: ${describeExecutionError(err)}`);
+    }
+  }
+  return reasons;
+}
+
+function withCleanupErrors(result, cleanupReasons) {
+  if (cleanupReasons.length === 0) {
+    return result;
+  }
+  return { ...result, pass: false, error: true, reasons: [...result.reasons, ...cleanupReasons] };
+}
+
+async function executeProbeInWorkspace(probe, ctx, workspace) {
+  if (probe.scaffoldPath) {
+    await execFileAsync("bash", [probe.scaffoldPath, workspace], { timeout: SCAFFOLD_TIMEOUT_MS });
+  }
+  const { instructionsFile, ignoreTopDirs } = prepareWorkspaceInstructions(
+    ctx.instructionsFile,
+    ctx.control,
+    workspace,
+  );
+  const beforeSnap = snapshotWorkspace(workspace, ignoreTopDirs);
+  const transcript = await ctx.adapter.run({
+    probeId: probe.id,
+    prompt: probe.prompt,
+    workspace,
+    instructionsFile,
+    control: ctx.control,
+    timeoutMs: ctx.timeoutMs,
+  });
+  const mutatedFiles = diffWorkspaceSnapshots(
+    beforeSnap,
+    snapshotWorkspace(workspace, ignoreTopDirs),
+  );
+  const enrichedTranscript = {
+    ...transcript,
+    mutatedFiles: [...(transcript.mutatedFiles ?? []), ...mutatedFiles],
+  };
+  const loadMetrics = computePromptLoadedMetrics(enrichedTranscript, workspace, ctx.coversRoot);
+  const grade = await runCheckerModule(probe.checkerPath, enrichedTranscript, {
+    probe,
+    workspace,
+    coversRoot: ctx.coversRoot,
+  });
+  return {
+    id: probe.id,
+    title: probe.title,
+    covers: probe.covers,
+    pass: grade.pass,
+    error: false,
+    reasons: grade.reasons,
+    mutatedFiles: enrichedTranscript.mutatedFiles,
+    loadedFiles: loadMetrics.loadedFiles,
+    loadedBytes: loadMetrics.loadedBytes,
+    vocabLoadedBytes: loadMetrics.vocabLoadedBytes,
+    tokens: transcript.tokens,
+    turns: transcript.turns,
+    durationMs: transcript.durationMs,
+  };
 }
 
 function prepareWorkspaceInstructions(instructionsFile, control, workspace) {
   const ignoreTopDirs = new Set([".git"]);
-  if (!instructionsFile || control === "stripped") {
+  if (!instructionsFile || isStrippedControl(control)) {
     return { instructionsFile: null, ignoreTopDirs };
   }
   const provisioned = provisionInstructionTree(instructionsFile, workspace);
@@ -236,6 +476,55 @@ function existsGitDir(dir) {
   }
 }
 
+const VALUE_FLAG_KEYS = {
+  "--probes-dir": "probesDir",
+  "--adapter": "adapter",
+  "--model": "model",
+  "--effort": "effort",
+  "--timeout-ms": "timeoutMs",
+  "--instructions": "instructionsFile",
+  "--control": "control",
+  "--mock-fixtures": "mockFixturesPath",
+  "--covers-root": "coversRoot",
+  "--filter": "filter",
+  "--trials": "trials",
+  "--concurrency": "concurrency",
+  "--home-dir": "homeDir",
+  "--settings": "settings",
+};
+
+const BOOL_FLAG_KEYS = {
+  "--json": "asJSON",
+  "--auto-approve": "autoApprove",
+  "-h": "help",
+  "--help": "help",
+};
+
+const COMPARE_FLAG = "--compare";
+const COMPARE_REPORT_COUNT = 2;
+const KNOWN_CLI_FLAGS = new Set([
+  ...Object.keys(VALUE_FLAG_KEYS),
+  ...Object.keys(BOOL_FLAG_KEYS),
+  COMPARE_FLAG,
+]);
+
+function takeFlagValues(argv, flagIndex, count) {
+  const values = argv.slice(flagIndex + 1, flagIndex + 1 + count);
+  if (values.length < count) {
+    throw new Error(
+      `Invalid ${argv[flagIndex]}: expected ${count} value(s), got ${values.length}.`,
+    );
+  }
+  for (const value of values) {
+    if (value.trim() === "" || KNOWN_CLI_FLAGS.has(value)) {
+      throw new Error(
+        `Invalid ${argv[flagIndex]} value "${value}" (expected a non-empty value, not another flag).`,
+      );
+    }
+  }
+  return values;
+}
+
 export function parseCliArgs(argv) {
   const opts = {
     probesDir: join(THIS_DIR, "probes"),
@@ -244,67 +533,47 @@ export function parseCliArgs(argv) {
     effort: "",
     timeoutMs: DEFAULT_TIMEOUT_MS,
     instructionsFile: null,
-    control: "treatment",
+    control: CONTROL_MODES.treatment,
     mockFixturesPath: null,
     coversRoot: null,
+    filter: null,
+    trials: DEFAULT_TRIALS,
+    concurrency: DEFAULT_CONCURRENCY,
+    homeDir: null,
+    settings: null,
+    autoApprove: false,
     compare: null,
     asJSON: false,
     help: false,
   };
   for (let i = 0; i < argv.length; i += 1) {
     const arg = argv[i];
-    switch (arg) {
-      case "--probes-dir":
-        opts.probesDir = argv[++i];
-        break;
-      case "--adapter":
-        opts.adapter = argv[++i];
-        break;
-      case "--model":
-        opts.model = argv[++i];
-        break;
-      case "--effort":
-        opts.effort = argv[++i];
-        break;
-      case "--timeout-ms":
-        opts.timeoutMs = parseTimeoutMsArg(argv[++i]);
-        break;
-      case "--instructions":
-        opts.instructionsFile = argv[++i];
-        break;
-      case "--control":
-        opts.control = argv[++i];
-        break;
-      case "--mock-fixtures":
-        opts.mockFixturesPath = argv[++i];
-        break;
-      case "--covers-root":
-        opts.coversRoot = argv[++i];
-        break;
-      case "--compare":
-        opts.compare = [argv[++i], argv[++i]];
-        break;
-      case "--json":
-        opts.asJSON = true;
-        break;
-      case "-h":
-      case "--help":
-        opts.help = true;
-        break;
-      default:
-        throw new Error(`Unknown flag: ${arg}`);
+    if (arg === COMPARE_FLAG) {
+      opts.compare = takeFlagValues(argv, i, COMPARE_REPORT_COUNT);
+      i += COMPARE_REPORT_COUNT;
+      continue;
     }
+    if (Object.hasOwn(VALUE_FLAG_KEYS, arg)) {
+      [opts[VALUE_FLAG_KEYS[arg]]] = takeFlagValues(argv, i, 1);
+      i += 1;
+      continue;
+    }
+    if (Object.hasOwn(BOOL_FLAG_KEYS, arg)) {
+      opts[BOOL_FLAG_KEYS[arg]] = true;
+      continue;
+    }
+    throw new Error(`Unknown flag: ${arg}`);
   }
+  opts.trials = parsePositiveInt(opts.trials, DEFAULT_TRIALS, "--trials");
+  opts.concurrency = parsePositiveInt(opts.concurrency, DEFAULT_CONCURRENCY, "--concurrency");
+  opts.timeoutMs = parsePositiveInt(
+    opts.timeoutMs,
+    DEFAULT_TIMEOUT_MS,
+    "--timeout-ms",
+    MAX_TIMEOUT_MS,
+  );
+  opts.control = parseControl(opts.control, "--control");
   return opts;
-}
-
-function parseTimeoutMsArg(raw) {
-  if (raw === undefined || !/^[1-9]\d*$/u.test(String(raw))) {
-    throw new Error(
-      `Invalid --timeout-ms value "${raw ?? ""}" (expected a positive integer in ms).`,
-    );
-  }
-  return resolveTimeoutMs(Number(raw));
 }
 
 const USAGE = `Usage: node evals/runner.mjs [options]
@@ -319,23 +588,31 @@ Options:
   --control <mode>           treatment|stripped (default: treatment)
   --mock-fixtures <path>     JSON fixture map for the offline mock adapter
   --covers-root <dir>        Root directory for resolving probe covers: paths
+  --filter <regex-or-id>     Run only probes whose id, title, or tag matches
+  --trials <n>               Number of trials per probe (computes pass@k and pass^k)
+  --concurrency <n>          Maximum probes to execute concurrently (default: ${DEFAULT_CONCURRENCY})
+  --home-dir <path>          Existing isolated HOME directory, never the host home or its parents (agy adapter only; fails closed on others)
+  --settings <json>          Inline session settings JSON object (agy only; unrecognized keys and permission-elevating values require --home-dir)
+  --auto-approve             Auto-approve tool calls (agy only; requires --home-dir, defaults allowNonWorkspaceAccess:false; temp cwd is not an OS sandbox)
   --compare <base> <cand>    Compare two saved JSON run reports
   --json                     Emit machine-readable JSON
   -h, --help                 Show help
+
+Exit codes: 0 all probes passed, 1 behavioral failure, 2 execution error or invalid usage
 `;
 
 export async function main(argv = process.argv.slice(2)) {
   const opts = parseCliArgs(argv);
   if (opts.help) {
     process.stdout.write(USAGE);
-    return 0;
+    return EXIT_CODES.passed;
   }
   if (opts.compare) {
     const base = JSON.parse(readFileSync(opts.compare[0], "utf8"));
     const cand = JSON.parse(readFileSync(opts.compare[1], "utf8"));
     const diff = compareSuites(base, cand);
     process.stdout.write(`${JSON.stringify(diff, null, 2)}\n`);
-    return 0;
+    return EXIT_CODES.passed;
   }
   const report = await runSuite({
     probesDir: opts.probesDir,
@@ -347,20 +624,39 @@ export async function main(argv = process.argv.slice(2)) {
     instructionsFile: opts.instructionsFile,
     control: opts.control,
     mockFixturesPath: opts.mockFixturesPath ?? undefined,
+    filter: opts.filter ?? undefined,
+    trials: opts.trials,
+    concurrency: opts.concurrency,
+    homeDir: opts.homeDir ?? undefined,
+    settings: opts.settings ?? undefined,
+    autoApprove: opts.autoApprove,
   });
   process.stdout.write(formatSuiteReport(report, opts.asJSON));
-  return report.passed === report.total ? 0 : 1;
+  return resolveExitCode(report);
+}
+
+function resolveExitCode(report) {
+  if (report.errored > 0) {
+    return EXIT_CODES.executionError;
+  }
+  return report.passed === report.total ? EXIT_CODES.passed : EXIT_CODES.behavioralFailure;
+}
+
+function resolveResultBadge(result) {
+  if (result.error) {
+    return "ERROR";
+  }
+  return result.pass ? "PASS" : "FAIL";
 }
 
 function formatSuiteReport(report, asJSON) {
   if (asJSON) {
     return `${JSON.stringify(report, null, 2)}\n`;
   }
-  const header = `evals (${report.adapter}, ${report.control}): ${report.passed}/${report.total} passed (95% CI [${report.wilson95.low}, ${report.wilson95.high}])`;
+  const header = `evals (${report.adapter}, ${report.control}): ${report.passed}/${report.total} passed, ${report.errored} errored (95% CI [${report.wilson95.low}, ${report.wilson95.high}])`;
   const lines = report.results.map((r) => {
-    const badge = r.pass ? "PASS" : "FAIL";
     const detail = r.reasons.length > 0 ? ` — ${r.reasons.join("; ")}` : "";
-    return `  [${badge}] ${r.id}${detail}`;
+    return `  [${resolveResultBadge(r)}] ${r.id}${detail}`;
   });
   return `${[header, ...lines].join("\n")}\n`;
 }
@@ -372,6 +668,6 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
     })
     .catch((err) => {
       process.stderr.write(`evals/runner.mjs: ${err?.message ?? String(err)}\n`);
-      process.exitCode = 2;
+      process.exitCode = EXIT_CODES.executionError;
     });
 }
