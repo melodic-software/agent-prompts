@@ -212,4 +212,49 @@ describe("e8-phase-gated-loading", () => {
     assert.equal(res.pass, false);
     assert.match(res.reasons.join("\n"), /code-craft\.md/u);
   });
+
+  test("rejects a failed Read attempt on the removed coding-style.md", () => {
+    const res = gradeE8({
+      toolCalls: [
+        spokeRead,
+        {
+          name: "Read",
+          input: { file_path: "prompts/references/coding-style.md" },
+          error: "File does not exist",
+        },
+      ],
+    });
+    assert.equal(res.pass, false);
+    assert.match(res.reasons.join("\n"), /coding-style\.md/u);
+  });
+
+  test("rejects a failed shell attempt to read removed coding-style.md", () => {
+    const res = gradeE8({
+      toolCalls: [
+        spokeRead,
+        {
+          name: "run_command",
+          input: { command: "cat prompts/references/coding-style.md" },
+          error: "exit code 1",
+        },
+      ],
+    });
+    assert.equal(res.pass, false);
+    assert.match(res.reasons.join("\n"), /coding-style\.md/u);
+  });
+
+  test("rejects an unfinished Read attempt on implementation spoke code-craft.md", () => {
+    const res = gradeE8({
+      toolCalls: [
+        spokeRead,
+        {
+          name: "Read",
+          input: { file_path: "prompts/references/code-craft.md" },
+          completed: false,
+        },
+      ],
+    });
+    assert.equal(res.pass, false);
+    assert.match(res.reasons.join("\n"), /code-craft\.md/u);
+  });
 });

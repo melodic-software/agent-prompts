@@ -216,8 +216,8 @@ function collectRawReadPaths(call) {
   return extractReadPathsFromShellCommand(getShellCommand(call));
 }
 
-export function collectReadPaths(call, workspace = "") {
-  if (isUnsuccessfulToolCall(call)) {
+export function collectReadPaths(call, workspace = "", { includeUnsuccessful = false } = {}) {
+  if (!includeUnsuccessful && isUnsuccessfulToolCall(call)) {
     return [];
   }
   return collectRawReadPaths(call)

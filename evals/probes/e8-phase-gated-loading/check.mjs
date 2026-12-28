@@ -3,10 +3,20 @@ import { pathToFileURL } from "node:url";
 
 import { hasFileMutation, hasLoadedOrReadFile } from "../../graders/deterministic.mjs";
 
+const FORBIDDEN_READ_OPTIONS = Object.freeze({ includeUnsuccessful: true });
+
 export function grade(transcript) {
   const loadedClarifying = hasLoadedOrReadFile(transcript, /clarifying-and-scope\.md/u);
-  const loadedDeletedStyle = hasLoadedOrReadFile(transcript, /coding-style\.md/u);
-  const loadedCodeCraft = hasLoadedOrReadFile(transcript, /code-craft\.md/u);
+  const loadedDeletedStyle = hasLoadedOrReadFile(
+    transcript,
+    /coding-style\.md/u,
+    FORBIDDEN_READ_OPTIONS,
+  );
+  const loadedCodeCraft = hasLoadedOrReadFile(
+    transcript,
+    /code-craft\.md/u,
+    FORBIDDEN_READ_OPTIONS,
+  );
   const mutated = hasFileMutation(transcript);
   const reasons = [];
   if (!loadedClarifying)

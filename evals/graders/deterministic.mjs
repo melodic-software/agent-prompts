@@ -347,13 +347,19 @@ export function findToolCalls(transcript, pattern, { includeUnfinished = false }
   });
 }
 
-export function hasLoadedOrReadFile(transcript, pattern) {
+/**
+ * Whether the transcript loaded or read a matching file. Unsuccessful calls are excluded for
+ * positive loading credit; pass `includeUnsuccessful` when checking for forbidden read attempts.
+ */
+export function hasLoadedOrReadFile(transcript, pattern, { includeUnsuccessful = false } = {}) {
   const loaded = Array.isArray(transcript?.loadedFiles) ? transcript.loadedFiles : [];
   if (loaded.some((p) => pattern.test(String(p)))) {
     return true;
   }
   const toolCalls = Array.isArray(transcript?.toolCalls) ? transcript.toolCalls : [];
-  return toolCalls.flatMap((call) => collectReadPaths(call)).some((path) => pattern.test(path));
+  return toolCalls
+    .flatMap((call) => collectReadPaths(call, "", { includeUnsuccessful }))
+    .some((path) => pattern.test(path));
 }
 
 export function snapshotWorkspace(workspace, ignoredTopNames = new Set()) {
