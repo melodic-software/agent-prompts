@@ -19,5 +19,5 @@ Operating system kernels, storage engines, memory management, CPU/runtime perfor
 | Title | File | Scope | Related | When to Load |
 | :--- | :--- | :--- | :--- | :--- |
 | Networking | [networking.md](networking.md) | Backend, Distributed | `distributed-systems`, `security`, `video-streaming`, `multiplayer-netcode` | Transport protocols, TLS, congestion control, DNS, proxying, load balancing, and wire efficiency |
-| Distributed Systems | [distributed-systems.md](distributed-systems.md) | Backend, Distributed | `concurrency`, `storage-systems`, `messaging`, `reliability`, `local-first-sync` | Consensus, replication, consistency models, clocks, and failure modes |
+| Distributed Systems | [distributed-systems.md](distributed-systems.md) | Backend, Distributed | `concurrency`, `storage-systems`, `messaging`, `stream-processing`, `reliability`, `local-first-sync` | Consensus, replication, consistency models, clocks, and failure modes |
 | Local-First Sync | [local-first-sync.md](local-first-sync.md) | Web, Distributed | `distributed-systems`, `frontend-architecture`, `cryptography`, `ui-states` | Offline-first replicas, CRDT/OT convergence, causal sync, rebasing, partial replication, and encrypted sync |

@@ -26,7 +26,7 @@
 - USE method (Utilization, Saturation, Errors)
 - Causal and critical-path trace analysis
 - High-cardinality, high-dimensionality unknown-unknowns exploration
-- Anomaly detection
+- Time-series anomaly detection
 
 ## Telemetry Governance
 

@@ -7,7 +7,6 @@
 - Sub-stepping
 - Frame-rate independence
 - Pause layering vs. time scale (chosen parts, such as menus, keep running while the rest stops vs. all game time runs slower, faster, or not at all)
-- Floating-point determinism
 - Deterministic simulation ordering
 - Deterministic PRNG stream isolation
 - Deterministic replay version-pinning across engine patches

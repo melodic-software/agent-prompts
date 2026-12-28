@@ -3,7 +3,7 @@
 ## Frame-by-Frame Cel Craft
 
 - Key drawings (storytelling extremes)
-- Line of action (primary gesture curve driving pose clarity)
+- Line of action (primary dynamic C- or S-curve gesture thrust anchoring pose energy and clarity)
 - Breakdown drawings (passing poses and arc inflection)
 - In-between drawings and spacing charts (visual ease-in / ease-out tick marks)
 - Exposure sheets / X-sheets and frame dopesheets

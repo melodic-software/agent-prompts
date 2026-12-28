@@ -16,7 +16,6 @@
 ## Figure Production Sheets
 
 - Proportion canons (head-count grids and deliberate heroic or stylized anatomical distortion ratios)
-- Line of action (unified dynamic C- or S-curve thrust anchoring pose energy and intent)
 - Contrapposto weight-shift counterbalance (opposing shoulder-to-pelvis angles expressing grounded weight)
 - Gesture-drawing rhythm capture (pinch-vs.-stretch torso dynamics and directional limb flow)
 - Orthographic turnarounds (aligned front, side, back, and three-quarter neutral views on shared height guides)

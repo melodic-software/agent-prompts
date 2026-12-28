@@ -11,7 +11,7 @@
 
 ## Ergonomic Interface Craft
 
-- Pit of Success
+- Pit of Success (making the right path the easiest path)
 - Principle of Least Astonishment / POLA
 - Progressive disclosure in APIs
 - Composable escape hatches

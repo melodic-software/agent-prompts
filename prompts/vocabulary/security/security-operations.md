@@ -20,7 +20,7 @@
 
 - Hypothesis-driven proactive threat hunting (searching telemetry for unalerted adversary activity beyond static signatures)
 - Indicators of Compromise / IOC vs. behavioral TTP detections (ephemeral artifact matching vs. Pyramid of Pain behavioral analytics)
-- Deception engineering and canary honeytokens (zero-false-positive tripwire credentials and decoy assets signaling intrusion)
+- Deception engineering and canary honeytokens (high-fidelity, low-false-positive tripwire credentials and decoy assets signaling intrusion)
 - Purple-team adversary emulation and continuous detection validation (pairing offensive TTP replay with live rule verification)
 
 ## Security Incident Response
