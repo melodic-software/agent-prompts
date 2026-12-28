@@ -16,7 +16,7 @@ Human-facing starter prompts ready to copy and paste into any AI session. Every 
 | [remote-fetch-task.md](remote-fetch-task.md) | Composing `ROOT.md` + optional adapter + a saved task from [tasks/README.md](../tasks/README.md) + optional per-task harness overlay | Compact remote-fetch (task composition) |
 | [self-contained.md](self-contained.md) | Pasting full inline operating rules into offline, restricted-fetch, or hybrid sessions | Full self-contained (`ROOT.md` + task) |
 | [standalone-universal.md](standalone-universal.md) | **Universal anytime core (front-loaded, mid-session, or end):** lean (<= 3,000 bytes), zero-URL, org- and harness-agnostic core with `Overrides` + `Task` slots | Standalone anytime core (zero external URLs or org names) |
-| [engineering-rules.md](engineering-rules.md) | Giving any agent the full rules for modules, contracts, reuse, names, identifiers, metadata, structure and checks | Standalone rules (zero URLs or org names) |
+| [engineering-rules.md](engineering-rules.md) | Giving any agent the full standing principles for alignment, architecture, identity, structure, enforcement, observability and delivery | Standalone principles (zero URLs or org names) |
 | [requirements-interview.md](requirements-interview.md) | Running a structured multi-round requirements interview and read-only plan before coding | Focused remote-fetch (workflow) |
 | [architecture-and-design.md](architecture-and-design.md) | Comparing architectural options, defining boundaries, or planning structural refactors | Focused remote-fetch (reference) |
 | [debug-and-recover.md](debug-and-recover.md) | Investigating a bug, failing check, flaky test, or stalled retry loop | Focused remote-fetch (workflow) |
