@@ -23,13 +23,13 @@ Fetch and follow verbatim (complete raw text, no summarization or filtering):
 
 | Parameter | Default | Allowed Values / Format |
 | :--- | :--- | :--- |
-| `METRIC` | `<measurable metric and better direction>` | Single primary metric and improvement direction (e.g., `p95 latency ms, lower is better`) |
-| `TARGET` | `<numeric target + minimum iteration floor>` | Checkable stop predicate pairing target and attempt floor (e.g., `>= 50% faster and >= 10 iterations`) |
-| `WORKLOAD` | `<representative workload or fixture>` | Realistic workload or fixture reproducing the symptom |
-| `REGRESSION_GATE` | `<required test command>` | Test command that stays green on every kept commit |
+| `METRIC` | `<measurable metric and better direction>` | Single primary metric and improvement direction, e.g., `p95 latency ms, lower is better` |
+| `TARGET` | `<numeric target + minimum iteration floor>` | Checkable stop predicate pairing target and attempt floor, e.g., `>= 50% faster and >= 10 iterations` |
+| `WORKLOAD` | `<representative workload or fixture>` | Realistic case reproducing the symptom |
+| `REGRESSION_GATE` | `<required test command>` | Tests that remain green on every kept commit |
 | `OUTPUT_MODE` | `apply` | `apply` \| `plan-only` |
-| `TIME_BUDGET` | `none` | `none` or wall-clock duration (e.g., `60m`, reserving the final 10-15% to serialize winners and clean worktrees) |
-| `HARNESS_OVERLAY` | `auto` | `auto` \| `none` \| explicit `harnesses/<slug>.md` path or URL |
+| `TIME_BUDGET` | `none` | Optional wall-clock limit, e.g., `60m`, reserving the final 10-15% to serialize accepted winners, clean temporary worktrees, and report cleanly |
+| `HARNESS_OVERLAY` | `auto` | `auto` \| `none` \| explicit overlay path or URL |
 
 ## Execution Notes
 

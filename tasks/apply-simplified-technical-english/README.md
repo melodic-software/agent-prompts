@@ -8,7 +8,8 @@ Paste under `## Overrides` in [remote-fetch-task.md](../../starters/remote-fetch
 
 ```markdown
 Fetch and follow verbatim (complete raw text, no summarization or filtering):
-https://raw.githubusercontent.com/melodic-software/agent-prompts/main/tasks/apply-simplified-technical-english/verbatim.md
+
+- Task: https://raw.githubusercontent.com/melodic-software/agent-prompts/main/tasks/apply-simplified-technical-english/verbatim.md
 ```
 
 ## Attribution

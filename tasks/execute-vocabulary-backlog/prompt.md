@@ -1,7 +1,7 @@
 ## Parameters
 
 - `SCOPE`: `current-repository` (target repository, directory, UI surface, or artifact scope)
-- `VOCABULARY_REFS`: `<required>` (one or more vocabulary slice raw URLs, section selections, or inline term lists)
+- `VOCABULARY_REFS`: `<required>` (one or more vocabulary slice raw URLs or paths under the supplied `Prompts base`, selected `##` sections, or inline term lists)
 - `TRACKER_MODE`: `issue-tracker` (`issue-tracker` | `local-json` | `chat-checklist`)
 - `EXECUTION_MODE`: `audit-and-plan` (`audit-and-plan` | `end-to-end-waves`)
 - `DESIGN_SYSTEM_POSTURE`: `align-brownfield` (`align-brownfield` | `challenge-greenfield`)

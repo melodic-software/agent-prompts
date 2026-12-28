@@ -8,7 +8,8 @@ Paste into any web- or shell-capable agent (or open [prompt.md](prompt.md) and c
 
 ```markdown
 Fetch and follow verbatim (complete raw text, no summarization or filtering):
-https://raw.githubusercontent.com/melodic-software/agent-prompts/main/tasks/tighten-copywriting/prompt.md
+
+- Task: https://raw.githubusercontent.com/melodic-software/agent-prompts/main/tasks/tighten-copywriting/prompt.md
 ```
 
 ## Attribution
@@ -22,7 +23,7 @@ https://raw.githubusercontent.com/melodic-software/agent-prompts/main/tasks/tigh
 
 | Parameter | Default | Allowed Values / Format |
 | :--- | :--- | :--- |
-| `SCOPE` | `current-repository` | `current-repository` or explicit UI/docs path list |
+| `SCOPE` | `current-repository` | `current-repository` or explicit UI, copy, or docs paths |
 | `AUDIENCE` | `product-users` | `product-users` \| `developers` \| `mixed` |
 | `OUTPUT_MODE` | `apply` | `read-only` \| `apply` |
 

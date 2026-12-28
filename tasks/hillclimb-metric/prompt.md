@@ -1,7 +1,7 @@
 ## Parameters
 
-- `METRIC`: `<measurable metric and better direction>` (single primary metric and improvement direction)
-- `TARGET`: `<numeric target + minimum iteration floor>` (checkable stop predicate pairing target and attempt floor)
+- `METRIC`: `<measurable metric and better direction>` (single primary metric and improvement direction, e.g., `p95 latency ms, lower is better`)
+- `TARGET`: `<numeric target + minimum iteration floor>` (checkable stop predicate pairing target and attempt floor, e.g., `>= 50% faster and >= 10 iterations`)
 - `WORKLOAD`: `<representative workload or fixture>` (realistic case reproducing the symptom)
 - `REGRESSION_GATE`: `<required test command>` (tests that remain green on every kept commit)
 - `OUTPUT_MODE`: `apply` (`apply` | `plan-only`)

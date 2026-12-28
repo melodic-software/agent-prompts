@@ -4,7 +4,7 @@ Create or maintain a reproducible formal verification check and cold-runnable re
 
 ## Quick Use
 
-Paste into any web- or shell-capable agent (or open [prompt.md](prompt.md) and click **Copy raw file**; untouched create-mode original: [verbatim.md](verbatim.md)):
+Paste into any web- or shell-capable agent (or open [prompt.md](prompt.md) and click **Copy raw file**; untouched original: [verbatim.md](verbatim.md)):
 
 ```markdown
 Fetch and follow verbatim (complete raw text, no summarization or filtering):

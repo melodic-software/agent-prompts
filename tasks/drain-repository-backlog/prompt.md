@@ -1,6 +1,6 @@
 ## Parameters
 
-- `TARGET`: `current-repository` (or `<owner>/<repo>` / full repository URL)
+- `TARGET`: `current-repository` (`current-repository`, `<owner>/<repo>`, or full repository URL)
 - `WORK_SCOPE`: `all` (`pull-requests` | `work-items` | `all`)
 - `STALE_PR_POLICY`: `close-with-evidence` (`close-with-evidence` | `leave-open`)
 - `WORK_ITEM_FILTER`: `all-workable` (`all-workable` | `label:<name>` | `milestone:<name>` | `ids:<id1,id2>`)

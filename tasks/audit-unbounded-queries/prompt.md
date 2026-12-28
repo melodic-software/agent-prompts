@@ -3,7 +3,7 @@
 - `SCOPE`: `current-repository` (or explicit path/service list)
 - `PAGINATION_STYLE`: `cursor` (`cursor` | `keyset` | `streaming`)
 - `MAX_PAGE_SIZE`: `100` (enforced upper bound per page, or domain-appropriate cap)
-- `SEED_ROW_COUNT`: `50000` (synthetic scale test size)
+- `SEED_ROW_COUNT`: `50000` (synthetic row count for the bounded-memory load test)
 - `OUTPUT_MODE`: `read-only` (`read-only` | `apply`)
 
 ## Prompt

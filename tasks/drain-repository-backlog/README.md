@@ -29,7 +29,7 @@ Fetch and follow verbatim (complete raw text, no summarization or filtering):
 | `WORK_ITEM_FILTER` | `all-workable` | `all-workable` \| `label:<name>` \| `milestone:<name>` \| `ids:<id1,id2>` |
 | `UNCLEAR_ITEM_ACTION` | `interview-first` | `interview-first` \| `skip-and-report` |
 | `DELIVERY_MODE` | `end-to-end` | `end-to-end` \| `ask-before-merge` \| `ask-before-commit` \| `read-only` |
-| `HARNESS_OVERLAY` | `auto` | `auto` \| `none` \| explicit `harnesses/<slug>.md` path or URL |
+| `HARNESS_OVERLAY` | `auto` | `auto` \| `none` \| explicit overlay path or URL |
 
 ## Execution Notes
 

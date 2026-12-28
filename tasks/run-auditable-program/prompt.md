@@ -1,6 +1,6 @@
 ## Parameters
 
-- `PROGRAM_GOAL`: `<describe multi-phase goal and falsifiable done predicate>` (ambitious migration, multi-part change, or unattended program)
+- `PROGRAM_GOAL`: `<describe multi-phase goal and falsifiable done predicate>` (migration, multi-part change, or unattended program, paired with a falsifiable completion predicate)
 - `LOG_PATH`: `decisions.tsv` (`decisions.tsv` or `.audit/<task-slug>.tsv` for concurrent runs)
 - `COMMIT_TRAIL`: `auto` (`auto` | `local-only` | `commit`)
 - `OUTPUT_MODE`: `plan-then-execute` (`plan-then-execute` | `plan-only` | `execute`)

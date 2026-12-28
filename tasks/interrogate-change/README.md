@@ -24,9 +24,9 @@ Fetch and follow verbatim (complete raw text, no summarization or filtering):
 | Parameter | Default | Allowed Values / Format |
 | :--- | :--- | :--- |
 | `TARGET_CHANGE` | `current-branch-diff` | `current-branch-diff`, commit SHA, PR number, or explicit diff/design scope |
-| `ADVERSARY_COUNT` | `2-3` | Positive integer or small range of parallel independent adversaries |
-| `OUTPUT_MODE` | `read-only` | `read-only` (report verified findings only; never apply fixes) |
-| `HARNESS_OVERLAY` | `auto` | `auto` \| `none` \| explicit `harnesses/<slug>.md` path or URL |
+| `ADVERSARY_COUNT` | `2-3` | Parallel independent adversaries trying to break the change |
+| `OUTPUT_MODE` | `read-only` | `read-only` |
+| `HARNESS_OVERLAY` | `auto` | `auto` \| `none` \| explicit overlay path or URL |
 
 ## Execution Notes
 

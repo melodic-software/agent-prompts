@@ -23,12 +23,12 @@ Fetch and follow verbatim (complete raw text, no summarization or filtering):
 
 | Parameter | Default | Allowed Values / Format |
 | :--- | :--- | :--- |
-| `PROGRAM_GOAL` | `<describe multi-phase goal and falsifiable done predicate>` | Multi-phase goal paired with a falsifiable completion predicate |
+| `PROGRAM_GOAL` | `<describe multi-phase goal and falsifiable done predicate>` | Migration, multi-part change, or unattended program, paired with a falsifiable completion predicate |
 | `LOG_PATH` | `decisions.tsv` | `decisions.tsv` or `.audit/<task-slug>.tsv` for concurrent runs |
 | `COMMIT_TRAIL` | `auto` | `auto` \| `local-only` \| `commit` |
 | `OUTPUT_MODE` | `plan-then-execute` | `plan-then-execute` \| `plan-only` \| `execute` |
-| `TIME_BUDGET` | `none` | `none` or wall-clock duration (e.g., `60m`, reserving the final 10-15% for Phase E closeout) |
-| `HARNESS_OVERLAY` | `auto` | `auto` \| `none` \| explicit `harnesses/<slug>.md` path or URL |
+| `TIME_BUDGET` | `none` | Optional wall-clock limit, e.g., `60m`, reserving the final 10-15% to verify, flush `LOG_PATH`, audit transcripts, and hand back cleanly |
+| `HARNESS_OVERLAY` | `auto` | `auto` \| `none` \| explicit overlay path or URL |
 
 ## Execution Notes
 

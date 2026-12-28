@@ -27,7 +27,7 @@ Fetch and follow verbatim (complete raw text, no summarization or filtering):
 | `INCLUDE_DOCS` | `false` | `false` \| `true` |
 | `VERIFY_LEVEL` | `standard` | `standard` \| `strict` \| `light` |
 | `DELIVERY_MODE` | `ask-before-merge` | `ask-before-merge` \| `end-to-end` \| `ask-before-commit` \| `read-only` |
-| `HARNESS_OVERLAY` | `auto` | `auto` \| `none` \| explicit `harnesses/<slug>.md` path or URL |
+| `HARNESS_OVERLAY` | `auto` | `auto` \| `none` \| explicit overlay path or URL |
 
 ## Execution Notes
 

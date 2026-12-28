@@ -22,7 +22,7 @@ Fetch and follow verbatim (complete raw text, no summarization or filtering):
 
 | Parameter | Default | Allowed Values / Format |
 | :--- | :--- | :--- |
-| `TARGET_ARTIFACTS` | `reports, notebooks, and benchmark summaries in scope` | Explicit report, notebook, chart, or benchmark paths to audit |
+| `TARGET_ARTIFACTS` | `reports, notebooks, and benchmark summaries in scope` | Explicit report, notebook, figure, or benchmark paths to audit |
 | `MAX_FINDINGS` | `10` | Positive integer cap on deduplicated root-cause findings |
 
 ## Execution Notes

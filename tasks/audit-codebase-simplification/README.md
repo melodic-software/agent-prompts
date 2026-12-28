@@ -8,7 +8,8 @@ Paste into any web- or shell-capable agent (or open [prompt.md](prompt.md) and c
 
 ```markdown
 Fetch and follow verbatim (complete raw text, no summarization or filtering):
-https://raw.githubusercontent.com/melodic-software/agent-prompts/main/tasks/audit-codebase-simplification/prompt.md
+
+- Task: https://raw.githubusercontent.com/melodic-software/agent-prompts/main/tasks/audit-codebase-simplification/prompt.md
 ```
 
 ## Attribution
@@ -22,6 +23,6 @@ https://raw.githubusercontent.com/melodic-software/agent-prompts/main/tasks/audi
 
 | Parameter | Default | Allowed Values / Format |
 | :--- | :--- | :--- |
-| `SCOPE` | `current-repository` | `current-repository` or explicit path/directory list |
+| `SCOPE` | `current-repository` | `current-repository` or explicit repository/path list |
 | `STACK_FOCUS` | `auto` | `auto` \| `frontend-web` \| `backend-service` \| `cli-library` \| `full-stack` |
 | `OUTPUT_MODE` | `read-only` | `read-only` \| `apply` |

@@ -19,6 +19,8 @@ source "$SCRIPT_DIR/lib/check-isolation-tests.sh"
 source "$SCRIPT_DIR/lib/check-starters-tests.sh"
 # shellcheck source=lib/check-kernel-tests.sh disable=SC1091  # outside-limit: standalone shellcheck runs without -x and cannot follow SCRIPT_DIR sources: https://www.shellcheck.net/wiki/SC1091
 source "$SCRIPT_DIR/lib/check-kernel-tests.sh"
+# shellcheck source=lib/check-copies-tests.sh disable=SC1091  # outside-limit: standalone shellcheck runs without -x and cannot follow SCRIPT_DIR sources: https://www.shellcheck.net/wiki/SC1091
+source "$SCRIPT_DIR/lib/check-copies-tests.sh"
 # shellcheck source=lib/check-preloader-tests.sh disable=SC1091  # outside-limit: standalone shellcheck runs without -x and cannot follow SCRIPT_DIR sources: https://www.shellcheck.net/wiki/SC1091
 source "$SCRIPT_DIR/lib/check-preloader-tests.sh"
 # shellcheck source=lib/check-cards-tests.sh disable=SC1091  # outside-limit: standalone shellcheck runs without -x and cannot follow SCRIPT_DIR sources: https://www.shellcheck.net/wiki/SC1091
@@ -153,9 +155,9 @@ EOF
   cat >"$dir/tasks/README.md" <<'EOF'
 # Tasks
 
-| Task Slice | Category | Slot | Files | Key Parameters |
-| :--- | :--- | :--- | :--- | :--- |
-| [sample-task](sample-task/README.md) | Performance | Task | `prompt.md`, `verbatim.md` | `PAGINATION_STYLE`, `OUTPUT_MODE` |
+| Task Slice | Category | Slot | Files | Key Parameters | Harness Overlays |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| [sample-task](sample-task/README.md) | Performance | Task | `prompt.md`, `verbatim.md` | `PAGINATION_STYLE`, `OUTPUT_MODE` | `antigravity`, `claude-code` |
 EOF
 
   cat >"$dir/tasks/sample-task/README.md" <<EOF
@@ -163,10 +165,13 @@ EOF
 
 ## Quick Use
 
+Paste into any web- or shell-capable agent (or open [prompt.md](prompt.md) and click **Copy raw file**; untouched original: [verbatim.md](verbatim.md)):
+
 \`\`\`markdown
-Fetch verbatim:
-${RAW_BASE}/tasks/sample-task/prompt.md
-\`${RAW_BASE}/tasks/sample-task/harnesses/<harness-slug>.md\`
+Fetch and follow verbatim (complete raw text, no summarization or filtering):
+
+- Task: ${RAW_BASE}/tasks/sample-task/prompt.md
+- Optional harness overlay: \`${RAW_BASE}/tasks/sample-task/harnesses/<harness-slug>.md\`
 \`\`\`
 
 ## Attribution
@@ -477,55 +482,12 @@ test_broken_quick_use_raw_url() {
     --prompts-dir "$dir/prompts"
 }
 
-test_parameter_parity_drift() {
-  local dir
-  dir="$(run_case_dir param-default-drift)"
-  replace_literal_in_file "$dir/tasks/sample-task/README.md" "\`read-only\` | \`read-only\`" "\`apply\` | \`read-only\`"
-  assert_fail_match "parameter default drift between README.md and prompt.md fails" \
-    "parameter OUTPUT_MODE default drift" \
-    --prompts-dir "$dir/prompts"
-
-  dir="$(run_case_dir param-missing-readme)"
-  insert_after_literal_in_file "$dir/tasks/sample-task/prompt.md" '## Parameters' "- \`EXTRA_FLAG\`: \`false\`"
-  assert_fail_match "parameter missing from slice README.md fails" \
-    "parameter EXTRA_FLAG in .* missing from" \
-    --prompts-dir "$dir/prompts"
-
-  dir="$(run_case_dir param-malformed-unbackticked)"
-  replace_literal_in_file "$dir/tasks/sample-task/prompt.md" "- \`OUTPUT_MODE\`: \`read-only\`" "- \`OUTPUT_MODE\`: read-only"
-  replace_literal_in_file "$dir/tasks/sample-task/README.md" "| \`OUTPUT_MODE\` | \`read-only\` |" "| \`OUTPUT_MODE\` | apply |"
-  assert_fail_match "unbackticked parameter default drift fails" \
-    "malformed parameter" \
-    --prompts-dir "$dir/prompts"
-
-  dir="$(run_case_dir param-missing-catalog)"
-  replace_literal_in_file "$dir/tasks/README.md" "\`PAGINATION_STYLE\`, " ''
-  assert_fail_match "parameter missing from tasks/README.md fails" \
-    "task catalog Key Parameters .* differ from" \
-    --prompts-dir "$dir/prompts"
-}
-
 test_host_path_in_verbatim() {
   local dir
   dir="$(run_case_dir host-path-verbatim)"
   printf '\nRead %s/alice/secret.txt\n' "/home" >>"$dir/tasks/sample-task/verbatim.md"
   assert_fail_match "host path in verbatim.md fails" \
     "host filesystem path" \
-    --prompts-dir "$dir/prompts"
-}
-
-test_end_to_end_merge_gate() {
-  local dir gate='Do not merge, enable auto-merge, or join a merge queue until every required check and every review the repository runs has passed.'
-  dir="$(run_case_dir end-to-end-without-merge-gate)"
-  insert_after_literal_in_file "$dir/tasks/sample-task/prompt.md" "- \`OUTPUT_MODE\`" "- \`DELIVERY_MODE\`: \`end-to-end\` (\`end-to-end\` | \`ask-before-merge\`)"
-  insert_after_literal_in_file "$dir/tasks/sample-task/README.md" "| \`OUTPUT_MODE\`" "| \`DELIVERY_MODE\` | \`end-to-end\` | \`end-to-end\` |"
-  replace_literal_in_file "$dir/tasks/README.md" "\`OUTPUT_MODE\` |" "\`OUTPUT_MODE\`, \`DELIVERY_MODE\` |"
-  assert_fail_match "task defaulting to end-to-end without the merge gate fails" \
-    "defaults to end-to-end without the merge gate" \
-    --prompts-dir "$dir/prompts"
-
-  printf '\n%s\n' "$gate" >>"$dir/tasks/sample-task/prompt.md"
-  assert_pass "task defaulting to end-to-end with the merge gate passes" \
     --prompts-dir "$dir/prompts"
 }
 
@@ -966,7 +928,7 @@ main() {
   test_stray_file_path_bypass
   test_broken_depth2_parent_link
   test_broken_quick_use_raw_url
-  test_parameter_parity_drift
+  test_task_copy_drift
   test_symlinked_file
   test_symlinked_content_root
   test_host_path_in_verbatim

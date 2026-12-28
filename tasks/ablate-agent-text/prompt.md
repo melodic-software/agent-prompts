@@ -2,9 +2,9 @@
 
 - `SCOPE`: `current-repository` (or explicit repository/path list)
 - `TASK_COUNT`: `1-2` (representative real tasks from the target repository)
-- `REPLICATES`: `3` (fresh isolated runs per condition)
-- `PRUNE_RULE`: `drop the larger text set unless its median beats the smaller set by at least 2 points with no probe regressions`
-- `CONDITIONS`: `A: full current instructions/skills | B: domain-only instructions | C: minimal root instructions only (0 skills/extra docs)`
+- `REPLICATES`: `3` (fresh isolated runs per condition; `>= 3` recommended for median stability)
+- `PRUNE_RULE`: `drop the larger text set unless its median beats the smaller set by at least 2 points with no probe regressions` (pre-registered numeric or objective decision threshold)
+- `CONDITIONS`: `A: full current instructions/skills | B: domain-only instructions | C: minimal root instructions only (0 skills/extra docs)` (ordered ablation arms differing strictly in the text under test)
 - `OUTPUT_MODE`: `read-only` (`read-only` | `apply`)
 - `HARNESS_OVERLAY`: `auto` (`auto` | `none` | explicit overlay path or URL — if this prompt was loaded from a local checkout or remote starter alongside `harnesses/<slug>.md`, apply the matching runtime overlay; on raw copy-paste into an unrelated repository, do not search the target repository for `harnesses/` and instead use your runtime's native isolated workspace, transcript-inspection, and independent judging capabilities directly)
 

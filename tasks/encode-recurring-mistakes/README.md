@@ -24,7 +24,7 @@ Fetch and follow verbatim (complete raw text, no summarization or filtering):
 | :--- | :--- | :--- |
 | `SCOPE` | `current-repository` | `current-repository` or explicit directory/module list |
 | `HISTORY_WINDOW` | `last-50-commits-and-recent-prs` | Commit range, PR window, or review history scope |
-| `MIN_OCCURRENCES` | `2` | Positive integer minimum repeated occurrences to count as a mistake class |
+| `MIN_OCCURRENCES` | `2` | Minimum repeated occurrences to count as a mistake class |
 | `OUTPUT_MODE` | `read-only` | `read-only` \| `apply` |
 
 ## Execution Notes

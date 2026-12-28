@@ -1,7 +1,7 @@
 ## Parameters
 
 - `BASE_REF`: `merge-base` (`merge-base` | `main` | `<branch-or-sha>` — default resolves the merge base against the repository's default branch and includes uncommitted working-tree changes)
-- `FOCUS_AREAS`: `all` (`all` | `auth-authz` | `injection` | `data-exposure` | `supply-chain` | `llm-agent` | custom comma-separated areas)
+- `FOCUS_AREAS`: `all` (`all` | `auth-authz` | `injection` | `data-exposure` | `supply-chain` | `llm-agent` | `<custom comma-separated areas>`)
 - `CONFIDENCE_FLOOR`: `8/10` (minimum exploitability confidence from `1/10` to `10/10`; list candidates below this threshold in the coverage summary instead of reporting them as findings)
 
 ## Prompt

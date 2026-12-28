@@ -2,7 +2,7 @@
 
 - `CLAIM`: `<state exact speedup, regression, or comparison claim>` (the concrete claim under test)
 - `BENCHMARK_SCOPE`: `current-repository` (`current-repository` or explicit benchmark script/target path)
-- `RUNS_PER_SIDE`: `5` (minimum interleaved alternating runs per side)
+- `RUNS_PER_SIDE`: `5` (minimum interleaved alternating runs per side; `>= 5` recommended)
 - `MODE`: `full-vet` (`full-vet` | `quick-ballpark`)
 
 ## Prompt

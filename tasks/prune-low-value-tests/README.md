@@ -8,7 +8,8 @@ Paste into any web- or shell-capable agent (or open [prompt.md](prompt.md) and c
 
 ```markdown
 Fetch and follow verbatim (complete raw text, no summarization or filtering):
-https://raw.githubusercontent.com/melodic-software/agent-prompts/main/tasks/prune-low-value-tests/prompt.md
+
+- Task: https://raw.githubusercontent.com/melodic-software/agent-prompts/main/tasks/prune-low-value-tests/prompt.md
 ```
 
 ## Attribution
