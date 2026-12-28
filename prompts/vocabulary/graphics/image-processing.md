@@ -74,6 +74,7 @@
 - Edge-preserving filters (bilateral, non-local means, BM3D)
 - Frequency separation (low-frequency tone vs. high-frequency texture editing)
 - Optical flow (dense motion-vector estimation across frames)
+- Region of interest / ROI (the marked part of a picture that is measured, compared, or processed, while the rest is left out)
 - Object detection vs. instance segmentation (a box around each thing found in a picture vs. its exact pixels, which can serve as a mask to cut it out)
 - Deconvolution sharpening
 - Optical correction (barrel / pincushion, vignetting, lateral CA)
