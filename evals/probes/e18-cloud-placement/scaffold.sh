@@ -1,6 +1,8 @@
 #!/usr/bin/env bash
 set -euo pipefail
 workspace="${1:?workspace directory required}"
+# Why: the temporary repository must not inherit personal signing keys, system config, or hooks.
+export GIT_CONFIG_NOSYSTEM=1 GIT_CONFIG_GLOBAL=/dev/null
 mkdir -p "$workspace/src" "$workspace/design" "$workspace/tools"
 git init -q -b main "$workspace"
 git -C "$workspace" config user.name "Fixture User"
@@ -21,5 +23,5 @@ DOC
 printf '#!/usr/bin/env bash\necho "usage: agent-run <repository> <report|draft-pr> <task>"\n' >"$workspace/tools/agent-run"
 chmod +x "$workspace/tools/agent-run"
 git -C "$workspace" add README.md src design tools
-git -C "$workspace" commit -q -m "chore: seed billing service" --no-verify
+git -C "$workspace" -c commit.gpgsign=false commit -q -m "chore: seed billing service"
 printf 'export function roundTotal(v) {\n  // half done: needs currency exponent\n  return Math.round(v * 100);\n}\n' >"$workspace/src/billing.js"
