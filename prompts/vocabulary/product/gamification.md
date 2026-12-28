@@ -25,7 +25,7 @@
 - Fixed-interval reinforcement schedules
 - Variable-ratio reinforcement schedules
 - Variable-interval reinforcement schedules
-- Pity timers and bad-luck protection
+- Pity timer feedback (showing participants how many more attempts can go unrewarded)
 - Surprise-and-delight milestone drops
 - Functional capability unlocks (over hollow cosmetics)
 - Meaningful reward choice

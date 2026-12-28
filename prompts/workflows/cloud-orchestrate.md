@@ -6,6 +6,9 @@ Run when operating a local session as a thin human-in-the-loop orchestrator acro
 
 - **Keep local:** interactive alignment and interviews, subjective UI/UX and visual taste review, fast surgical edits, GPU/host-bound tasks, and multi-repository orchestration.
 - **Offload to remote/cloud:** architecture scans, retrospective audits, documentation ablation, code tidying/simplification, broad research, and parallel independent repository slices that run isolated on remote compute and return bounded structured artifacts.
+- **Automate first:** Route recurring delivery work (triage, audits, upkeep, review prep) to remote automation before doing it by hand, keeping people on intent and sign-off.
+- **Preserve active quota:** Spread local delegation across the available harnesses rather than draining the active session's quota.
+- **Mind latency:** Place each slice where it finishes soonest end-to-end; batch dispatches and avoid serial round trips.
 
 ## Invocation Parity and Transport
 

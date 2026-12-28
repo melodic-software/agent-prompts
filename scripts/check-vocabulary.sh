@@ -41,7 +41,7 @@ Validates the 3-hop vocabulary hierarchy under <prompts-dir>/${VOCAB_DIRNAME}/:
   1. Root index (${VOCAB_DIRNAME}/${CATALOG_FILENAME}): 5-col ## Domains (4 Macro Families, title parity, reserves ${FLOWS_DIRNAME}/), ## Guided Flows (links ${FLOWS_DIRNAME}/${CATALOG_FILENAME}), ## Presets, links only <domain>/${CATALOG_FILENAME} or ${FLOWS_DIRNAME}/${CATALOG_FILENAME}, slice count parity, max depth 1.
   2. Guided flows (${VOCAB_DIRNAME}/${FLOWS_DIRNAME}/${CATALOG_FILENAME} + ${FLOWS_DIRNAME}/<slug>.md): 4-col index with 1:1 file parity, non-compound slugs, H1 title/slug parity, zero and/or archetypes, <=${FLOW_MAX_LINES} lines/flow, valid modifier syntax/stages (0-5), 5-col stage tables (0.-5., <=${MAX_FLOW_STAGE_LINKS} base links, ../<domain>/<slug>.md owner parity).
   3. Domain sub-indexes (<domain>/${CATALOG_FILENAME}): sibling-only links, MD001 heading progression, 5-col tables, closed 10-tag Scope enum, SSOT Related slugs (no broken/self links), zero orphans.
-  4. Atomic slices (<domain>/<slug>.md): valid non-compound slugs, global uniqueness, <95 lines, MD001, zero and/or H1 titles and H2 headings, H3+ ban, single-trailing-gloss bullet paren hygiene (<=${SLICE_MAX_GLOSS_CHARS} chars, no bare acronym parens), only flat bullets under H2s (>=1), zero cross-file links or duplicate bullets.
+  4. Atomic slices (<domain>/<slug>.md): valid non-compound slugs, global uniqueness, <95 lines, MD001, no and/or in H1 or H2, no ampersands in H2, H3+ ban, single-trailing-gloss bullet paren hygiene (<=${SLICE_MAX_GLOSS_CHARS} chars, no bare acronym parens), only flat bullets under H2s (>=1), no cross-file links, unique normalized bullets within and across slices.
   5. Graph hygiene: every slice has in_deg >= 1 and 100% reachability across ${FLOWS_DIRNAME}/*.md union Presets.
 
 Exit: ${EXIT_OK} on pass, ${EXIT_FAIL} on validation failure, ${EXIT_USAGE} on usage error.
@@ -779,6 +779,7 @@ validate_slice_links_and_content() {
       SLICE_STRAY) fail "vocabulary slice may hold only headings and flat bullets under an H2: $f:$a1: $a2" ;;
       SLICE_H1) check_no_and_or "slice H1 title" "$a2" "$f:$a1" ;;
       SLICE_H2) check_no_and_or "slice H2 heading" "$a2" "$f:$a1" ;;
+      SLICE_H2_AMPERSAND) fail "forbidden ampersand in slice H2 heading '$a2' at $f:$a1 (split into single-concern headings)" ;;
       SLICE_H3) fail "subheading level H3+ not permitted inside vocabulary slice (H${a2} '${a3}'): $f:$a1" ;;
       SLICE_MD001) fail "heading level skip (MD001: H${a2} to H${a3}, H2 required before H3) in $f:$a1" ;;
       DUP_BULLET) fail "duplicate vocabulary bullet in $f:$a1 (also in $a2:$a3): $a4" ;;
