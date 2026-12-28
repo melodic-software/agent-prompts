@@ -1,4 +1,7 @@
 node_modules/
 __pycache__/
+web/dist/
+web/src/generated/manifest.json
+*.tsbuildinfo
 .claude/worktrees/
 .work/

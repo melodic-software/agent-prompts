@@ -1,0 +1,291 @@
+import { isDeliveryMode } from "../domain/effectiveSettings.ts";
+import { isLifecycleStage } from "../domain/lifecycleStages.ts";
+import { createDefaultUniversalProfile, createProfileDefaults } from "../domain/sources.ts";
+import type { PersistedState, Profile, ThemeMode, VocabDoc, VocabPreset } from "../domain/types.ts";
+import {
+  extractPreviewTerms,
+  extractVocabMetadata,
+  migrateVocabSlugs,
+} from "../domain/vocabulary.ts";
+
+const STATE_KEY = "agent_prompts_state_v1";
+const PREFS_KEY = "agent_prompts_prefs_v1";
+const SESSION_DEFAULTS_OPEN_KEY = "agent_prompts_session_defaults_open_v1";
+
+interface PersistedPrefs {
+  readonly themeMode: ThemeMode;
+}
+
+export function normalizeProfile(raw: Partial<Profile>): Profile {
+  const base = createDefaultUniversalProfile();
+  const rawRecord = raw as Record<string, unknown>;
+  const { codingStyleOn: _legacyCodingStyle, ...cleanRaw } = rawRecord;
+  return {
+    ...base,
+    ...(cleanRaw as Partial<Profile>),
+    deliveryMode: isDeliveryMode(raw.deliveryMode) ? raw.deliveryMode : base.deliveryMode,
+    lifecycleStage: isLifecycleStage(raw.lifecycleStage) ? raw.lifecycleStage : "auto",
+    customRuleRefs: nonEmptyStringArray(raw.customRuleRefs),
+    defaultVocabs: migrateVocabSlugs(nonEmptyStringArray(raw.defaultVocabs)),
+  };
+}
+
+export function normalizeUniversalProfile(raw: Partial<Profile>): Profile {
+  return { ...normalizeProfile(raw), id: "universal", name: "Universal", builtin: true };
+}
+
+export function normalizeCustomProfile(raw: Partial<Profile>): Profile {
+  return { ...normalizeProfile(raw), builtin: false, optInDeploy: false };
+}
+
+function nonEmptyString(value: unknown, fallback: string): string {
+  return typeof value === "string" && value ? value : fallback;
+}
+
+function stringOrEmpty(value: unknown): string {
+  return typeof value === "string" ? value : "";
+}
+
+function numberOr(value: unknown, fallback: number): number {
+  return typeof value === "number" ? value : fallback;
+}
+
+function nonEmptyStringArray(value: unknown): string[] {
+  if (!Array.isArray(value)) return [];
+  return value.filter((item): item is string => typeof item === "string" && item.length > 0);
+}
+
+export function normalizeLocalVocab(raw: Partial<VocabDoc>): VocabDoc {
+  const content = stringOrEmpty(raw.content);
+  const slug = nonEmptyString(raw.slug, nonEmptyString(raw.id, "local-vocab"));
+  const cluster = nonEmptyString(raw.cluster, "Custom");
+  const meta = extractVocabMetadata(content);
+  const parsedScope = nonEmptyStringArray(raw.scope);
+  const parsedPreview = nonEmptyStringArray(raw.previewTerms);
+  return {
+    id: nonEmptyString(raw.id, slug),
+    slug,
+    title: nonEmptyString(raw.title, slug),
+    path: stringOrEmpty(raw.path),
+    domainSlug: nonEmptyString(raw.domainSlug, "local"),
+    domain: nonEmptyString(raw.domain, cluster),
+    familySlug: "local",
+    cluster,
+    subGroup: nonEmptyString(raw.subGroup, "Local"),
+    tierOrder: numberOr(raw.tierOrder, 99),
+    scope: parsedScope.length > 0 ? parsedScope : ["Local"],
+    related: nonEmptyStringArray(raw.related),
+    previewTerms: parsedPreview.length > 0 ? parsedPreview : extractPreviewTerms(content),
+    summary: stringOrEmpty(raw.summary),
+    headings: Array.isArray(raw.headings) ? raw.headings : meta.headings,
+    termCount: numberOr(raw.termCount, meta.termCount),
+    lines: numberOr(raw.lines, meta.lines),
+    bytes: numberOr(raw.bytes, meta.bytes),
+    updatedAt: stringOrEmpty(raw.updatedAt),
+    content,
+    isLocal: true,
+  };
+}
+
+export function normalizeCustomPreset(
+  raw: Partial<VocabPreset>,
+  validSlugs?: ReadonlySet<string>,
+): VocabPreset {
+  const name = nonEmptyString(raw.name, "Custom preset");
+  return {
+    id: nonEmptyString(raw.id, `custom-${name.toLowerCase()}`),
+    name,
+    summary: stringOrEmpty(raw.summary),
+    slugs: migrateVocabSlugs(nonEmptyStringArray(raw.slugs), validSlugs),
+    domainSlug: typeof raw.domainSlug === "string" ? raw.domainSlug : null,
+    isCustom: true,
+  };
+}
+
+export function normalizeCustomPresets(raws: readonly Partial<VocabPreset>[]): VocabPreset[] {
+  return raws
+    .map((preset) => normalizeCustomPreset(preset))
+    .filter((preset) => preset.slugs.length > 0);
+}
+
+export function loadPersistedState(): PersistedState {
+  const fallback: PersistedState = {
+    selectedSlug: "ablate-agent-text",
+    pinned: ["ablate-agent-text", "drain-repository-backlog"],
+    universalProfile: createDefaultUniversalProfile(),
+    customProfiles: [],
+    orgOptInEnabled: false,
+    activeProfileId: "universal",
+    overridesOn: true,
+    localPrompts: [],
+    localVocabs: [],
+    customVocabPresets: [],
+  };
+
+  try {
+    const raw = localStorage.getItem(STATE_KEY);
+    if (!raw) return fallback;
+    const parsed = JSON.parse(raw) as Partial<PersistedState>;
+    const customProfiles = Array.isArray(parsed.customProfiles)
+      ? parsed.customProfiles.map((p) => normalizeCustomProfile(p))
+      : [];
+    return {
+      selectedSlug: nonEmptyString(parsed.selectedSlug, fallback.selectedSlug),
+      pinned: Array.isArray(parsed.pinned) ? parsed.pinned : fallback.pinned,
+      universalProfile: normalizeUniversalProfile(parsed.universalProfile ?? {}),
+      customProfiles,
+      orgOptInEnabled: Boolean(parsed.orgOptInEnabled),
+      activeProfileId: nonEmptyString(parsed.activeProfileId, fallback.activeProfileId),
+      overridesOn: parsed.overridesOn === undefined ? true : Boolean(parsed.overridesOn),
+      localPrompts: Array.isArray(parsed.localPrompts) ? parsed.localPrompts : [],
+      localVocabs: Array.isArray(parsed.localVocabs)
+        ? parsed.localVocabs.map((item) => normalizeLocalVocab(item))
+        : [],
+      customVocabPresets: Array.isArray(parsed.customVocabPresets)
+        ? normalizeCustomPresets(parsed.customVocabPresets)
+        : [],
+    };
+  } catch {
+    return fallback;
+  }
+}
+
+export type StorageWriteResult =
+  { readonly ok: true } | { readonly ok: false; readonly error: string };
+
+export type RemoteOverridesResult =
+  | { readonly ok: true; readonly text: string }
+  | { readonly ok: false; readonly error: string; readonly aborted?: boolean };
+
+function describeStorageError(error: unknown): string {
+  if (error instanceof Error && error.name === "QuotaExceededError") {
+    return "Browser storage is full. Export a JSON backup to avoid losing changes.";
+  }
+  if (error instanceof Error && error.message) {
+    return `Could not save to browser storage (${error.message}).`;
+  }
+  return "Could not save to browser storage (storage unavailable or quota exceeded).";
+}
+
+export function savePersistedState(state: PersistedState): StorageWriteResult {
+  try {
+    localStorage.setItem(STATE_KEY, JSON.stringify(state));
+    return { ok: true };
+  } catch (error) {
+    return { ok: false, error: describeStorageError(error) };
+  }
+}
+
+export function loadThemeMode(): ThemeMode {
+  try {
+    const raw = localStorage.getItem(PREFS_KEY);
+    if (!raw) return "system";
+    const parsed = JSON.parse(raw) as Partial<PersistedPrefs>;
+    if (
+      parsed.themeMode === "system" ||
+      parsed.themeMode === "light" ||
+      parsed.themeMode === "dark"
+    ) {
+      return parsed.themeMode;
+    }
+    return "system";
+  } catch {
+    return "system";
+  }
+}
+
+export function saveThemeMode(themeMode: ThemeMode): StorageWriteResult {
+  try {
+    localStorage.setItem(PREFS_KEY, JSON.stringify({ themeMode }));
+    return { ok: true };
+  } catch (error) {
+    return { ok: false, error: describeStorageError(error) };
+  }
+}
+
+export function loadSessionDefaultsOpen(): boolean {
+  try {
+    return localStorage.getItem(SESSION_DEFAULTS_OPEN_KEY) === "1";
+  } catch {
+    return false;
+  }
+}
+
+export function saveSessionDefaultsOpen(open: boolean): StorageWriteResult {
+  try {
+    localStorage.setItem(SESSION_DEFAULTS_OPEN_KEY, open ? "1" : "0");
+    return { ok: true };
+  } catch (error) {
+    return { ok: false, error: describeStorageError(error) };
+  }
+}
+
+export function applyDocumentTheme(themeMode: ThemeMode): void {
+  const prefersDark =
+    typeof window !== "undefined" &&
+    Boolean(window.matchMedia?.("(prefers-color-scheme: dark)").matches);
+  const dark = themeMode === "dark" || (themeMode === "system" && prefersDark);
+  document.documentElement.classList.add("no-transitions");
+  Object.assign(document.documentElement.dataset, { theme: dark ? "dark" : "light", themeMode });
+  requestAnimationFrame(() => document.documentElement.classList.remove("no-transitions"));
+}
+
+export async function copyToClipboard(text: string): Promise<boolean> {
+  try {
+    await navigator.clipboard.writeText(text);
+    return true;
+  } catch {
+    const ta = document.createElement("textarea");
+    ta.value = text;
+    ta.setAttribute("readonly", "");
+    ta.style.cssText = "position:fixed;top:-9999px;left:-9999px;opacity:0;pointer-events:none;";
+    document.body.appendChild(ta);
+    ta.select();
+    const copied = document.execCommand("copy");
+    document.body.removeChild(ta);
+    const sel = window.getSelection?.();
+    if (sel) sel.removeAllRanges();
+    return copied;
+  }
+}
+
+export function getOptInOrgProfileUrl(): string {
+  const raw = import.meta.env.VITE_OPT_IN_ORG_PROFILE_URL?.trim();
+  return raw && /^https:\/\//.test(raw) ? raw : "";
+}
+
+export function getOptInOrgProfileName(): string {
+  return import.meta.env.VITE_OPT_IN_ORG_PROFILE_NAME?.trim() ?? "";
+}
+
+export async function fetchRemoteOverrides(
+  url: string,
+  signal: AbortSignal,
+): Promise<RemoteOverridesResult> {
+  try {
+    const res = await fetch(url, { signal });
+    if (!res.ok) {
+      const statusLabel = res.statusText ? `${res.status} ${res.statusText}` : `HTTP ${res.status}`;
+      return { ok: false, error: `Could not load organization profile (${statusLabel}).` };
+    }
+    return { ok: true, text: (await res.text()).trim() };
+  } catch (error) {
+    if (signal.aborted || (error instanceof Error && error.name === "AbortError")) {
+      return { ok: false, error: "Request cancelled.", aborted: true };
+    }
+    const detail = error instanceof Error && error.message ? `: ${error.message}` : "";
+    return { ok: false, error: `Could not reach organization profile${detail}.` };
+  }
+}
+
+export function createOptInOrgProfile(url: string, name: string, body: string): Profile {
+  const cleanName = name.trim();
+  return {
+    id: "deploy-org-opt-in",
+    name: cleanName ? `${cleanName} (opt-in)` : "Organization default (opt-in)",
+    optInDeploy: true,
+    ...createProfileDefaults(),
+    url,
+    body,
+  };
+}

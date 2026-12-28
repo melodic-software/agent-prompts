@@ -1,0 +1,299 @@
+import type { CardStage } from "../taxonomy.ts";
+
+export type { CardStage };
+export type ActiveTab = "prompts" | "cards" | "rules" | "vocabulary" | "guides";
+export type DeliveryMode = "ask-before-merge" | "end-to-end" | "ask-before-commit" | "read-only";
+
+export type ContextLoading = "progressive" | "exhaustive";
+export type OutputMode = "inline" | "compact" | "task-only";
+export type LifecycleStage =
+  "auto" | "discover" | "prototype" | "design" | "implement" | "verify" | "deliver" | "custom";
+export type VocabCopyMode = "terms" | "diagnostic" | "urls";
+export type VocabViewMode = "flows" | "domains" | "all" | "packages";
+export type VocabPresetType = "all" | "saved" | "cross" | "domain";
+export type VocabSortMode = "tier" | "title" | "terms" | "selected";
+export type VocabDensity = "cards" | "compact";
+export type ThemeMode = "system" | "light" | "dark";
+export type RenderView = "rendered" | "raw";
+export type SortMode = "pinned" | "az" | "updated";
+export type RefPin = "main" | "sha";
+
+type ParamKind = "segmented" | "select" | "hybrid" | "number" | "textarea" | "text" | "harness";
+
+export interface ParamSpec {
+  readonly name: string;
+  readonly default: string;
+  readonly allowed: string;
+  readonly kind: ParamKind;
+  readonly options: readonly string[];
+  readonly presets: readonly string[];
+}
+
+export interface PromptItem {
+  readonly slug: string;
+  readonly kind: "general" | "task" | "workflow";
+  readonly title: string;
+  readonly summary: string;
+  readonly category: string;
+  readonly slot: string;
+  readonly sourceLabel: string;
+  readonly sourceUrl: string;
+  readonly updatedAt: string;
+  readonly primaryFile: string;
+  readonly primaryPath: string;
+  readonly starterPath?: string;
+  readonly readmeMd: string;
+  readonly promptMd: string | null;
+  readonly verbatimMd: string | null;
+  readonly harnesses: Readonly<Record<string, string>>;
+  readonly params: readonly ParamSpec[];
+  readonly isLocal?: boolean;
+}
+
+interface AdapterDoc {
+  readonly slug: string;
+  readonly path: string;
+  readonly updatedAt: string;
+  readonly content: string;
+}
+
+export interface RuleBindAction {
+  readonly type: "use-adapter" | "open-prompt";
+  readonly slug: string;
+  readonly label: string;
+}
+
+export interface RuleDoc {
+  readonly id: string;
+  readonly title: string;
+  readonly path: string;
+  readonly group: string;
+  readonly lines: number;
+  readonly bytes: number;
+  readonly updatedAt: string;
+  readonly content: string;
+  readonly bindAction: RuleBindAction | null;
+}
+
+interface VocabSubGroupMeta {
+  readonly name: string;
+  readonly count: number;
+}
+
+export interface VocabDomain {
+  readonly slug: string;
+  readonly title: string;
+  readonly family: string;
+  readonly familySlug: string;
+  readonly summary: string;
+  readonly path: string;
+  readonly subGroups: readonly VocabSubGroupMeta[];
+  readonly scopes: readonly string[];
+  readonly vocabCount: number;
+  readonly lines: number;
+  readonly bytes: number;
+  readonly updatedAt: string;
+  readonly content: string;
+}
+
+export interface VocabDoc {
+  readonly id: string;
+  readonly slug: string;
+  readonly title: string;
+  readonly path: string;
+  readonly domainSlug: string;
+  readonly domain: string;
+  readonly familySlug: string;
+  readonly cluster: string;
+  readonly subGroup: string;
+  readonly tierOrder: number;
+  readonly scope: readonly string[];
+  readonly related: readonly string[];
+  readonly previewTerms: readonly string[];
+  readonly summary: string;
+  readonly headings: readonly string[];
+  readonly termCount: number;
+  readonly lines: number;
+  readonly bytes: number;
+  readonly updatedAt: string;
+  readonly content: string;
+  readonly isLocal?: boolean;
+}
+
+export interface VocabPreset {
+  readonly id: string;
+  readonly name: string;
+  readonly summary: string;
+  readonly slugs: readonly string[];
+  readonly domainSlug: string | null;
+  readonly isCustom?: boolean;
+}
+
+interface VocabFlowModifier {
+  readonly id: string;
+  readonly label: string;
+  readonly stages: readonly number[];
+  readonly slugs: readonly string[];
+}
+
+export interface VocabFlowStage {
+  readonly order: number;
+  readonly name: string;
+  readonly isPrevis: boolean;
+  readonly goal: string;
+  readonly roles: readonly string[];
+  readonly slugs: readonly string[];
+  readonly exitGate: string;
+}
+
+export interface VocabFlow {
+  readonly id: string;
+  readonly path: string;
+  readonly name: string;
+  readonly summary: string;
+  readonly modifiers: readonly VocabFlowModifier[];
+  readonly stages: readonly VocabFlowStage[];
+}
+
+export interface VocabInspectContext {
+  readonly sourceLabel: string;
+  readonly slugs: readonly string[];
+}
+
+export interface PromptCard {
+  readonly slug: string;
+  readonly stage: CardStage;
+  readonly stageOrder: number;
+  readonly catalogOrder: number;
+  readonly isAnytime: boolean;
+  readonly title: string;
+  readonly whenToUse: string;
+  readonly deepOwnerPath: string;
+  readonly deepOwnerLabel: string;
+  readonly path: string;
+  readonly words: number;
+  readonly lines: number;
+  readonly bytes: number;
+  readonly updatedAt: string;
+  readonly content: string;
+}
+
+interface GuideDoc {
+  readonly id: string;
+  readonly slug: string;
+  readonly title: string;
+  readonly category: string;
+  readonly summary: string;
+  readonly path: string;
+  readonly lines: number;
+  readonly bytes: number;
+  readonly updatedAt: string;
+  readonly content: string;
+}
+
+export interface DocLinkTarget {
+  readonly tab: ActiveTab;
+  readonly id: string;
+}
+
+export interface Manifest {
+  readonly repo: string;
+  readonly headSha: string;
+  readonly standalone: string;
+  readonly selfContained: string;
+  readonly remoteTask: string;
+  readonly adapters: Readonly<Record<string, AdapterDoc>>;
+  readonly prompts: readonly PromptItem[];
+  readonly rulesDocs: readonly RuleDoc[];
+  readonly vocabDomains: readonly VocabDomain[];
+  readonly vocabularies: readonly VocabDoc[];
+  readonly vocabPresets: readonly VocabPreset[];
+  readonly vocabFlows: readonly VocabFlow[];
+  readonly vocabularyIndex: RuleDoc;
+  readonly cards: readonly PromptCard[];
+  readonly guides: readonly GuideDoc[];
+}
+
+export interface Profile {
+  readonly id: string;
+  readonly name: string;
+  readonly builtin?: boolean;
+  readonly optInDeploy?: boolean;
+  readonly deliveryMode: DeliveryMode;
+  readonly contextLoading: ContextLoading;
+  readonly defaultScope: string;
+  readonly harness: string;
+  readonly outputMode: OutputMode;
+  readonly wrapperOn: boolean;
+  readonly lifecycleStage?: LifecycleStage;
+  readonly customRuleRefs?: readonly string[];
+  readonly voiceSteOn: boolean;
+  readonly defaultVocabs?: readonly string[];
+  readonly url: string;
+  readonly body: string;
+}
+
+export interface SessionOverrides {
+  readonly wrapperOn: boolean | null;
+  readonly lifecycleStage: LifecycleStage | null;
+  readonly customRuleRefs: readonly string[] | null;
+  readonly outputMode: OutputMode | null;
+  readonly deliveryMode: DeliveryMode | null;
+  readonly contextLoading: ContextLoading | null;
+  readonly scope: string | null;
+  readonly harness: string | null;
+  readonly voiceSteOn: boolean | null;
+  readonly vocabs: readonly string[] | null;
+  readonly refPin: RefPin;
+}
+
+export interface EffectiveSettings {
+  readonly wrapperOn: boolean;
+  readonly lifecycleStage: LifecycleStage;
+  readonly customRuleRefs: readonly string[];
+  readonly outputMode: OutputMode;
+  readonly deliveryMode: DeliveryMode;
+  readonly deliverySource: string;
+  readonly contextLoading: ContextLoading;
+  readonly scope: string;
+  readonly harness: string;
+  readonly voiceSteOn: boolean;
+  readonly vocabSlugs: readonly string[];
+  readonly refPin: RefPin;
+  readonly isModifiedFromProfile: boolean;
+}
+
+export interface AssembledPrompt {
+  readonly text: string;
+  readonly effective: EffectiveSettings;
+}
+
+export type ParamValuesMap = Readonly<Record<string, Readonly<Record<string, string>>>>;
+
+export interface SourceFileEntry {
+  readonly path: string | null;
+  readonly content: string;
+}
+
+export interface PersistedState {
+  readonly selectedSlug: string;
+  readonly pinned: readonly string[];
+  readonly universalProfile: Profile;
+  readonly customProfiles: readonly Profile[];
+  readonly orgOptInEnabled: boolean;
+  readonly activeProfileId: string;
+  readonly overridesOn: boolean;
+  readonly localPrompts: readonly PromptItem[];
+  readonly localVocabs: readonly VocabDoc[];
+  readonly customVocabPresets: readonly VocabPreset[];
+}
+
+export interface BackupPayload {
+  readonly version: number;
+  readonly universalProfile: Profile;
+  readonly customProfiles: readonly Profile[];
+  readonly localPrompts: readonly PromptItem[];
+  readonly localVocabs: readonly VocabDoc[];
+  readonly customVocabPresets: readonly VocabPreset[];
+  readonly pinned: readonly string[];
+}

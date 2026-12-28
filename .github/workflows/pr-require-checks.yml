@@ -41,6 +41,7 @@ jobs:
         with:
           skippable-jobs: |
             Check Prompts
+            Check Web App
             Check Evals
 
       - name: Detect relevant jobs
@@ -56,6 +57,20 @@ jobs:
               tasks/**
               guides/**
               scripts/**
+              .github/workflows/pr-require-checks.yml
+            web:
+              .github/standards/tsconfig/**
+              web/**
+              cli/**
+              prompts/**
+              adapters/**
+              starters/**
+              tasks/**
+              guides/**
+              package.json
+              package-lock.json
+              .node-version
+              .npmrc
               .github/workflows/pr-require-checks.yml
             evals:
               evals/**
@@ -94,6 +109,41 @@ jobs:
           - name: Run vocabulary validator regression tests
             run: bash scripts/check-vocabulary.test.sh
 
+  check-web:
+    name: Check Web App
+    needs: detect-changes
+    if: ${{ !cancelled() && !github.event.pull_request.draft && needs.detect-changes.outputs.run-url == '' && !contains(needs.detect-changes.outputs.results, '"web":"false"') }}
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 10
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v7
+        with:
+          fetch-depth: 1
+          persist-credentials: false
+      - name: Set up Node
+        uses: actions/setup-node@v7
+        with:
+          node-version-file: .node-version
+          cache: npm
+      - name: Install workspace dependencies
+        run: npm ci --ignore-scripts --no-audit --no-fund
+      - name: Build prompt manifest
+        run: npm run manifest
+      - parallel:
+          - name: Typecheck web workspace
+            run: npm --workspace web run typecheck:ci
+          - name: Typecheck CLI workspace
+            run: npm --workspace cli run typecheck
+          - name: Run web tests
+            run: npm --workspace web run test:ci
+          - name: Run CLI tests
+            run: npm --workspace cli run test
+          - name: Build production pages bundle
+            env:
+              VITE_BASE_PATH: /agent-prompts/
+            run: npm --workspace web run build:ci
+
   check-evals:
     name: Check Evals
     needs: detect-changes
@@ -123,6 +173,7 @@ jobs:
       - detect-changes
       - run-checks
       - check-prompts
+      - check-web
       - check-evals
     runs-on: ${{ vars.RUNNER_ROLE_LIGHT || 'ubuntu-slim' }}
     timeout-minutes: 3
@@ -142,6 +193,7 @@ jobs:
               "scope-job": "detect-changes",
               "scope-map": {
                 "check-prompts": "prompts",
+                "check-web": "web",
                 "check-evals": "evals"
               }
             }
