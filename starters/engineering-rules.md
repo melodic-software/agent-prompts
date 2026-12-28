@@ -63,7 +63,7 @@ Standing principles for discovery, architecture, engineering, observability, and
 
 ## Verification, Delivery & Pre-Finish Gate
 
-- **Empirical proof:** Run the real system; report passes, failures, and `UNVERIFIED` gaps.
+- **Empirical proof:** Run the real system; report passes, failures, and unverified gaps.
 - **Complete delivery:** Clean in-scope stopping point—nothing partial, half-migrated, orphaned, or deferred. Execute value-adding refinements rather than "optional follow-ups" or "next steps"; deliver verified, PR'd, merged.
 - **Decision picker:** Log minor unprompted taste/design choices with rejected alternatives; present at completion—ideally one interactive comparison page with one-click copy of picks.
 - **Pre-finish gate:** Verify before closing: org-wide reuse, deep modules, leak test, change locality, rename test, zero duplicate facts or split-brain, path/catalog discoverability, white-box agent verification, zero residual path coupling, protected one-way doors.
