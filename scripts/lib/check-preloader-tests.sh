@@ -1,16 +1,18 @@
 # shellcheck shell=bash
 
+copy_validator_without_preloader() {
+  local dir="$1" src_bin="$2" src_scripts="$3" src_root="$4"
+  mkdir -p "$dir/bin/lib"
+  cp "$src_bin" "$dir/bin/check-prompts.sh"
+  cp "$src_scripts/lib/"check-{common,starters,kernel,isolation}.sh "$src_scripts/lib/awk-common.awk" "$dir/bin/lib/"
+  cp "$src_root/prompts/taxonomy.json" "$dir/prompts/taxonomy.json"
+}
+
 # shellcheck disable=SC2154  # outside-limit: test harness globals (VALIDATOR, SCRIPT_DIR, REPO_ROOT, passed, failed) are initialized by scripts/check-prompts.test.sh: https://www.shellcheck.net/wiki/SC2154
 test_preloader_fails_closed() {
   local dir out rc
   dir="$(run_case_dir preloader-missing-fails-closed)"
-  mkdir -p "$dir/bin/lib"
-  cp "$VALIDATOR" "$dir/bin/check-prompts.sh"
-  cp "$SCRIPT_DIR/lib/check-common.sh" "$dir/bin/lib/check-common.sh"
-  cp "$SCRIPT_DIR/lib/check-starters.sh" "$dir/bin/lib/check-starters.sh"
-  cp "$SCRIPT_DIR/lib/check-isolation.sh" "$dir/bin/lib/check-isolation.sh"
-  cp "$SCRIPT_DIR/lib/awk-common.awk" "$dir/bin/lib/awk-common.awk"
-  cp "$REPO_ROOT/prompts/taxonomy.json" "$dir/prompts/taxonomy.json"
+  copy_validator_without_preloader "$dir" "$VALIDATOR" "$SCRIPT_DIR" "$REPO_ROOT"
   rc=0
   out="$("$dir/bin/check-prompts.sh" --prompts-dir "$dir/prompts" 2>&1)" || rc=$?
   if ((rc != 0)) && grep -qE "missing or unreadable prompt preloader helper" <<<"$out"; then
@@ -22,13 +24,7 @@ test_preloader_fails_closed() {
   fi
 
   dir="$(run_case_dir preloader-broken-awk-fails-closed)"
-  mkdir -p "$dir/bin/lib"
-  cp "$VALIDATOR" "$dir/bin/check-prompts.sh"
-  cp "$SCRIPT_DIR/lib/check-common.sh" "$dir/bin/lib/check-common.sh"
-  cp "$SCRIPT_DIR/lib/check-starters.sh" "$dir/bin/lib/check-starters.sh"
-  cp "$SCRIPT_DIR/lib/check-isolation.sh" "$dir/bin/lib/check-isolation.sh"
-  cp "$SCRIPT_DIR/lib/awk-common.awk" "$dir/bin/lib/awk-common.awk"
-  cp "$REPO_ROOT/prompts/taxonomy.json" "$dir/prompts/taxonomy.json"
+  copy_validator_without_preloader "$dir" "$VALIDATOR" "$SCRIPT_DIR" "$REPO_ROOT"
   printf '{ invalid ( awk syntax\n' >"$dir/bin/lib/preload-prompts.awk"
   rc=0
   out="$("$dir/bin/check-prompts.sh" --prompts-dir "$dir/prompts" 2>&1)" || rc=$?

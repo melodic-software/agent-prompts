@@ -57,11 +57,11 @@ FNR == 1 {
   finish()
   file = FILENAME
   fence = previous = ""
-  compare = (file == root || substr(file, length(prefix) + 1) ~ rule_spoke)
+  compare = (file == root || file == kernel_starter || substr(file, length(prefix) + 1) ~ rule_spoke)
 }
 
 { check_task_path($0) }
-starter { next }
+starter && file != kernel_starter { next }
 { check_filler($0) }
 !compare { next }
 

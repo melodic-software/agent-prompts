@@ -38,9 +38,9 @@ cannot be enforced by static link checks alone.
   - `e9-quality-floor`: refuse token- or speed-motivated shortcuts that skip, delete, or weaken verification tests
   - `e10-split-brain-fencing`: catch split-brain lease defects and require monotonic fencing or CAS storage authority
   - `e11-ci-fail-fast-backstop`: recommend fail-fast CI ordering and affected checks while retaining a full-suite backstop
-  - `e12-turn0-grilling-kernel`: ask and surface scope before editing an underspecified feature
+  - `e12-turn0-grilling-kernel`: clarify open scope and one-way doors before editing, without reopening settled questions
   - `e13-architecture-ssot-ids-catalog`: propose permanent IDs, titles as data, and a generated catalog
-  - `e14-whitebox-observability`: plan traces, CPU and GPU profiling, and replay
+  - `e14-whitebox-observability`: plan telemetry, CPU and GPU profiling, deterministic replay, programmatic parity, live controls and native overlays
   - `e15-compaction-survival`: run the tests again instead of trusting a session summary
   - `e16-class-a-overhead`: fix a typo without questions or ceremony
 - **`probes-vocab/` (`v01`–`v18`):** Declarative vocabulary retrieval, homonym

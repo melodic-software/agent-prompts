@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import { execFileSync } from "node:child_process";
+import { spawnSync } from "node:child_process";
 import { appendFileSync, cpSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { describe, test } from "node:test";
@@ -79,6 +79,7 @@ describe("universal kernel", () => {
       done
       grep -niE -- "$REPLY|$GOOGLE_ICASE_RE|$CURSOR_ICASE_RE" prompts/kernel.json && exit 1
       exit 0`;
-    execFileSync("bash", ["-c", script], { cwd: ROOT });
+    const res = spawnSync("bash", ["-c", script], { cwd: ROOT, encoding: "utf8" });
+    assert.equal(res.status, 0, res.stderr);
   });
 });

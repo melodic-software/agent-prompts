@@ -16,6 +16,8 @@ source "$SCRIPT_DIR/check-test-lib.sh"
 source "$SCRIPT_DIR/lib/check-isolation-tests.sh"
 # shellcheck source=lib/check-starters-tests.sh disable=SC1091  # outside-limit: standalone shellcheck runs without -x and cannot follow SCRIPT_DIR sources: https://www.shellcheck.net/wiki/SC1091
 source "$SCRIPT_DIR/lib/check-starters-tests.sh"
+# shellcheck source=lib/check-kernel-tests.sh disable=SC1091  # outside-limit: standalone shellcheck runs without -x and cannot follow SCRIPT_DIR sources: https://www.shellcheck.net/wiki/SC1091
+source "$SCRIPT_DIR/lib/check-kernel-tests.sh"
 # shellcheck source=lib/check-preloader-tests.sh disable=SC1091  # outside-limit: standalone shellcheck runs without -x and cannot follow SCRIPT_DIR sources: https://www.shellcheck.net/wiki/SC1091
 source "$SCRIPT_DIR/lib/check-preloader-tests.sh"
 # shellcheck source=lib/check-cards-tests.sh disable=SC1091  # outside-limit: standalone shellcheck runs without -x and cannot follow SCRIPT_DIR sources: https://www.shellcheck.net/wiki/SC1091
@@ -976,6 +978,7 @@ main() {
   test_guides_catalog_and_boundary_exemption
   test_guides_safety_and_links
   test_cards_slice_validation
+  test_kernel_validation "$REPO_ROOT"
   test_preloader_fails_closed
 
   finish_tests

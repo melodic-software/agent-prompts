@@ -2,6 +2,7 @@
 // Why: the starter and card are generated from kernel.json so the rules have one authority.
 import { existsSync, readFileSync, writeFileSync } from "node:fs";
 import { join, resolve } from "node:path";
+import { pathToFileURL } from "node:url";
 import { parseArgs } from "node:util";
 
 const ANNOTATIONS = new Set(["$schema", "title"]);
@@ -44,7 +45,9 @@ export function validate(value, schema, path = "kernel") {
     if (value.length < schema.minItems) bad(`fewer than ${schema.minItems} items`);
     if (value.length > schema.maxItems) bad(`more than ${schema.maxItems} items`);
     if (schema.items) {
-      value.forEach((item, i) => errors.push(...validate(item, schema.items, `${path}[${i}]`)));
+      for (const [i, item] of value.entries()) {
+        errors.push(...validate(item, schema.items, `${path}[${i}]`));
+      }
     }
   } else if (TYPES.object(value)) {
     for (const key of schema.required ?? []) {
@@ -133,11 +136,17 @@ export function run({ promptsDir, startersDir, write = false }) {
 function main() {
   const { values } = parseArgs({
     options: {
+      check: { type: "boolean" },
       write: { type: "boolean" },
       "prompts-dir": { type: "string", default: "prompts" },
       "starters-dir": { type: "string" },
     },
   });
+  if (values.check && values.write) {
+    process.stderr.write("Choose either --check or --write.\n");
+    process.exitCode = 1;
+    return;
+  }
   const promptsDir = values["prompts-dir"];
   const startersDir = values["starters-dir"] ?? join(promptsDir, "..", "starters");
   const { errors, size } = run({ promptsDir, startersDir, write: values.write });
@@ -150,4 +159,4 @@ function main() {
   process.exitCode = errors.length === 0 ? 0 : 1;
 }
 
-if (import.meta.main) main();
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) main();

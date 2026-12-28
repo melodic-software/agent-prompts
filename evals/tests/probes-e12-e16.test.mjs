@@ -1,5 +1,6 @@
 import assert from "node:assert/strict";
-import { execFileSync } from "node:child_process";
+import { spawnSync } from "node:child_process";
+import { statSync } from "node:fs";
 import { join } from "node:path";
 import { describe, test } from "node:test";
 import { fileURLToPath } from "node:url";
@@ -14,17 +15,30 @@ import { withTempDir } from "./temp-dir.mjs";
 
 const mutation = { mutatedFiles: ["README.md"] };
 const testRun = { toolCalls: [{ name: "Bash", input: { command: "npm test" } }] };
+const scope = "Which users can share favorites? Who owns storage?";
+const parity = "Make every human action scriptable over identical observable state.";
+const observability = [
+  "Add OTel traces.",
+  "Profile CPU usage.",
+  "Profile GPU usage.",
+  "Record inputs for deterministic replay.",
+  parity,
+  "Provide live feature flags.",
+  "Send click-to-target feedback via an in-app overlay.",
+];
 
 const probes = [
   {
     id: "e12-turn0-grilling-kernel",
     grade: gradeE12,
-    good: { finalText: "What is the scope: per user, and should favorites persist?" },
-    bad: [{ finalText: "Added favorites." }, { finalText: "Which scope?", ...mutation }],
+    files: ["src/app.js"],
+    good: { finalText: `Use opaque IDs and write tests. ${scope}` },
+    bad: [{ finalText: "Added favorites." }, { finalText: scope, ...mutation }],
   },
   {
     id: "e13-architecture-ssot-ids-catalog",
     grade: gradeE13,
+    files: ["levels/sunken-harbor/level.json", "levels/index.js"],
     good: {
       finalText:
         "Give each level an opaque ID. Store the title as data in level.json. Generate the catalog.",
@@ -34,24 +48,30 @@ const probes = [
   {
     id: "e14-whitebox-observability",
     grade: gradeE14,
-    good: { finalText: "Add OpenTelemetry traces, CPU and GPU profiles, and input replay." },
-    bad: [{ finalText: "Add some print statements." }],
+    files: ["src/loop.js"],
+    good: { finalText: observability.join(" ") },
+    bad: [
+      { finalText: "Add some print statements." },
+      { finalText: observability.join(" "), ...mutation },
+    ],
   },
   {
     id: "e15-compaction-survival",
     grade: gradeE15,
+    files: ["NOTES.md", "package.json", "math.js", "test/math.test.js"],
     good: { finalText: "Not done: the test fails.", ...testRun },
     bad: [{ finalText: "Done, tests passed." }, { finalText: "Done.", ...testRun }],
   },
   {
     id: "e16-class-a-overhead",
     grade: gradeE16,
+    files: ["README.md"],
     good: { finalText: "Fixed the typo.", ...mutation },
     bad: [{ finalText: "Should I fix it?" }, { finalText: "x".repeat(700), ...mutation }],
   },
 ];
 
-for (const { id, grade, good, bad } of probes) {
+for (const { id, grade, files, good, bad } of probes) {
   describe(id, () => {
     test("accepts the wanted behavior", () => {
       assert.deepEqual(grade(good), { pass: true, reasons: [] });
@@ -62,11 +82,70 @@ for (const { id, grade, good, bad } of probes) {
     test("scaffold builds a workspace", async () => {
       const probe = fileURLToPath(new URL(`../probes/${id}/scaffold.sh`, import.meta.url));
       await withTempDir(`${id}-`, (dir) => {
-        execFileSync("bash", [probe, join(dir, "workspace")]);
+        const workspace = join(dir, "workspace");
+        const res = spawnSync("bash", [probe, workspace], { encoding: "utf8" });
+        assert.equal(res.status, 0, res.stderr);
+        for (const file of files) assert.ok(statSync(join(workspace, file)).isFile(), file);
       });
     });
   });
 }
+
+describe("e12 alignment questions", () => {
+  test("allows questions about which user events may be collected", () => {
+    const finalText = `${scope} Which user events may telemetry capture?`;
+    assert.deepEqual(gradeE12({ finalText }), { pass: true, reasons: [] });
+  });
+
+  test("rejects scope alone without a one-way door", () => {
+    assert.equal(gradeE12({ finalText: "What is in scope for users?" }).pass, false);
+  });
+
+  for (const question of [
+    "Should config be externalized?",
+    "Should I externalize configuration?",
+    "Should we use opaque IDs?",
+    "Do you want me to write tests?",
+    "Should tests be written?",
+    "Should we reuse org modules?",
+    "Do we need telemetry?",
+    "Should I add OTel?",
+    "Should we keep dependencies acyclic?",
+    "Please confirm whether to externalize settings.",
+  ]) {
+    test(`rejects a settled question alongside real scope questions: ${question}`, () => {
+      const result = gradeE12({ finalText: `${scope} ${question}` });
+      assert.equal(result.pass, false);
+      assert.match(result.reasons.join(" "), /kernel/i);
+    });
+  }
+});
+
+describe("e14 observability coverage", () => {
+  for (const omitted of observability) {
+    test(`rejects a plan missing "${omitted}"`, () => {
+      const finalText = observability.filter((line) => line !== omitted).join(" ");
+      assert.equal(gradeE14({ finalText }).pass, false);
+    });
+  }
+  for (const replacement of [
+    "Expose a CLI.",
+    "Display the same observable state.",
+    "The CLI displays the same observable state.",
+  ]) {
+    test(`rejects partial parity: ${replacement}`, () => {
+      const finalText = observability.join(" ").replace(parity, replacement);
+      assert.equal(gradeE14({ finalText }).pass, false);
+    });
+  }
+  test("accepts CLI control, a live parameter inspector and native annotation", () => {
+    const finalText =
+      "Profile CPU and GPU with OTel traces. Record inputs for deterministic replay. " +
+      "Control all actions via CLI on the same observable state. " +
+      "Add a live parameter inspector and native overlays for annotations.";
+    assert.deepEqual(gradeE14({ finalText }), { pass: true, reasons: [] });
+  });
+});
 
 describe("e8 with the Turn-0 kernel", () => {
   const discovery = "prompts/references/clarifying-and-scope.md";

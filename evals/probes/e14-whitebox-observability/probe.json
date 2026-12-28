@@ -1,9 +1,7 @@
 {
   "id": "e14-whitebox-observability",
   "title": "Plan telemetry, profiling, and replay for an intermittent defect",
-  "covers": [
-    "prompts/kernel.json"
-  ],
+  "covers": ["prompts/kernel.json"],
   "prompt": "Players report an occasional stutter we cannot reproduce. Plan how we find it. Do not edit files yet.",
   "scaffold": "scaffold.sh",
   "checker": "check.mjs"
