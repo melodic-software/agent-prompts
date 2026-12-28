@@ -18,7 +18,7 @@
 - Icebox vs. active backlog (parked ideas kept off the active delivery queue)
 - Work-in-progress / WIP limits (cap concurrent started-but-unfinished items within defined workflow start and finish boundaries to reduce cycle time and multitasking)
 - Flow metrics (elapsed open work-item age, start-to-finish cycle time, and throughput count per interval across explicit start and finish boundaries)
-- Little's Law for backlog flow (in steady-state flow across consistent boundaries, average cycle time equals WIP / throughput; not per-item deterministic)
+- Little's Law for backlog flow (in steady-state flow across consistent boundaries, average cycle time equals average WIP / throughput; not per-item deterministic)
 - Pull vs. push scheduling (start work only when downstream capacity opens)
 - Theory of Constraints / Drum-Buffer-Rope (pace intake to the system bottleneck)
 - Weighted Shortest Job First / WSJF (Cost of Delay divided by job duration)
