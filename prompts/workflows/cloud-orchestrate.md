@@ -9,7 +9,7 @@ Run when operating a local session as a thin human-in-the-loop orchestrator acro
 
 ## Invocation Parity and Transport
 
-- **Cross-harness parity:** Use whichever delegation surface the active harness exposes (MCP server, delegation CLI shim, or repo preflight dispatch CLI) with identical contracts. Report missing allowlists, workflow refusals, or dispatch restrictions verbatim rather than widening permissions or working around refusals.
+- **Cross-harness parity:** Use whichever delegation surface the active harness exposes (MCP server, delegation CLI shim, or repo preflight dispatch CLI) with identical contracts. Separate transient capacity refusals from permanent policy refusals: when a concurrency cap or API reserve is reached, wait event-driven on the returned active run IDs or retry-after timestamp and retry rather than falling back to local work; on permanent policy refusals or missing tools, work locally and report the refusal verbatim without widening permissions or working around it.
 - **Event-driven fallback:** Prefer a local SSE event console when reachable; degrade transparently to native remote-host event streams and artifact APIs when unreachable without masking HTTP 4xx/5xx validation errors or replaying ambiguous mutating requests.
 
 ## Orchestration Loop
@@ -21,7 +21,7 @@ Run when operating a local session as a thin human-in-the-loop orchestrator acro
 
 ### Step 2: Decompose and Dispatch
 
-1. Pick the narrowest execution shape: file linked work items with explicit path exclusions, dependencies, and acceptance criteria for tracked multi-step slices; default ephemeral remote runs to `readonly`, requesting `draft-pr` or held `pr` only when write/PR effects are authorized, and fail closed if the active seam restricts dispatch. `readonly` runs have no shell or live web access, so attach needed docs as prefetch URLs and keep command-running work out of them. Check the seam's instruction and prefetch limits first; decompose or attach issue/PR pointers rather than truncating silently.
+1. Pick the narrowest execution shape: file linked work items with explicit path exclusions, dependencies, and acceptance criteria for tracked multi-step slices; default ephemeral remote runs to `readonly` (no shell or live web access; attach needed docs as prefetch URLs), use `verify` for sandboxed test runs that return a report only with no repository writes, and request `draft-pr` or held `pr` only when write/PR effects are authorized. Fail closed if the active seam restricts dispatch. Check the seam's instruction and prefetch limits first; decompose or attach issue/PR pointers rather than truncating silently.
 2. For multi-repo reads, attach read-only sibling context within visibility bounds (never exposing private repos into public targets). For multi-repo writes, keep orchestration local and fan out one scoped remote run per target repository with siblings attached read-only.
 3. Done when: every remote slice has a recorded issue, PR, or workflow run ID and zero unapproved side effects were started.
 
