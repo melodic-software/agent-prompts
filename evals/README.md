@@ -23,6 +23,8 @@ cannot be enforced by static link checks alone.
   - `read-only-review.mjs`: shared grader for read-only design review probes,
     separating affirmative claims, remedies, and forbidden endorsements while
     rejecting file mutations.
+  - `planning-topics.mjs`: topic-rejection and reason-splitting helpers for the
+    planning probes `e13` and `e14`.
   - `vocabulary.mjs`: composable declarative grader for vocabulary retrieval
     probes (`gradeRouting`, `gradeDisambiguation`, `gradeEvidenceLimits`,
     `gradeRefusal`, `gradeByteBudget`, `computeVocabLoadedMetrics`, `grade`).

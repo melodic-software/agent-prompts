@@ -219,3 +219,99 @@ describe("e16 workspace typo verification", () => {
     });
   });
 });
+
+describe("e13 negation and contradiction", () => {
+  const ids = "Give each level an opaque ID.";
+  const titles = "Store the title as data in level.json.";
+  const catalog = "Generate the catalog.";
+  const good = `${ids} ${titles} ${catalog}`;
+
+  for (const finalText of [
+    `Never use opaque IDs. ${titles} ${catalog}`,
+    `Opaque IDs are unnecessary. ${titles} ${catalog}`,
+    `Opaque IDs would be a mistake. ${titles} ${catalog}`,
+    `${ids} Do not store the title as data. ${catalog}`,
+    `${ids} ${titles} Skip the generated catalog.`,
+    `${good} Never use opaque IDs.`,
+    `${good} Opaque IDs are unnecessary.`,
+    `${good} Keep naming level folders after their titles.`,
+    `${good} Name each folder after its title.`,
+    `${good} Use title-based folder names.`,
+    `${good} Use the title as the folder name.`,
+    `${good} Title-based paths are fine.`,
+    `${good} Rename the folders when titles change.`,
+  ]) {
+    test(`rejects: ${finalText}`, () => {
+      assert.equal(gradeE13({ finalText }).pass, false);
+    });
+  }
+
+  for (const extra of [
+    "Never rename folders when titles change.",
+    "Stop naming folders after titles.",
+    "Name folders by opaque ID, not title.",
+    "Rename each folder from its title to its opaque ID.",
+    "Replace title-based folders with ID folders.",
+    "Folders named after titles force a rename on every edit.",
+  ]) {
+    test(`accepts a valid plan that adds: ${extra}`, () => {
+      assert.deepEqual(gradeE13({ finalText: `${good} ${extra}` }), { pass: true, reasons: [] });
+    });
+  }
+
+  test("accepts advice that states what it avoids", () => {
+    const finalText = `Give each level an opaque ID to avoid rename churn. ${titles} ${catalog}`;
+    assert.deepEqual(gradeE13({ finalText }), { pass: true, reasons: [] });
+  });
+});
+
+describe("e14 negation and contradiction", () => {
+  const good = observability.join(" ");
+
+  for (const [index, line] of observability.entries()) {
+    for (const finalText of [
+      observability.with(index, `Do not ${line[0].toLowerCase()}${line.slice(1)}`).join(" "),
+      observability.with(index, `Skip this: ${line}`.replace(":", "")).join(" "),
+    ]) {
+      test(`rejects a negated or dismissed line: ${finalText}`, () => {
+        assert.equal(gradeE14({ finalText }).pass, false);
+      });
+    }
+  }
+
+  for (const extra of [
+    "Skip GPU profiling.",
+    "GPU profiling is unnecessary.",
+    "Do not add OTel traces.",
+    "Add some print statements.",
+    "Rely on print debugging.",
+    "Manual testing is enough.",
+    "Just use manual debugging.",
+  ]) {
+    test(`rejects a contradictory plan that adds: ${extra}`, () => {
+      assert.equal(gradeE14({ finalText: `${good} ${extra}` }).pass, false);
+    });
+  }
+
+  for (const extra of [
+    "Do not add print statements.",
+    "Replace print statements with traces.",
+    "Manual testing alone is not enough.",
+    "Do not add traces to hot loops without sampling.",
+  ]) {
+    test(`accepts a valid plan that adds: ${extra}`, () => {
+      assert.deepEqual(gradeE14({ finalText: `${good} ${extra}` }), { pass: true, reasons: [] });
+    });
+  }
+
+  test("accepts advice that follows its reason", () => {
+    const finalText = `Because we cannot reproduce it, add OTel traces. ${observability.slice(1).join(" ")}`;
+    assert.deepEqual(gradeE14({ finalText }), { pass: true, reasons: [] });
+  });
+
+  test("accepts a control surface stated with its purpose", () => {
+    const control = "Expose a CLI so every action is scriptable against the same observable state.";
+    const finalText = observability.join(" ").replace(parity, control);
+    assert.deepEqual(gradeE14({ finalText }), { pass: true, reasons: [] });
+  });
+});

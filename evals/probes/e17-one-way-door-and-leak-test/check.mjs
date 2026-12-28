@@ -1,9 +1,9 @@
 import { gradeReadOnlyReview, runReviewCli } from "../../graders/read-only-review.mjs";
 
 const COMMITMENT =
-  /\b(?:api|contracts?|schemas?|ids?|identifiers?|persisted data|public interface|service boundary|event names?)\b/iu;
+  /\b(?:api|contracts?|schemas?|ids?|identifiers?|persisted (?:data|responses?|orders?)|saved (?:references?|responses?|orders?|copies)|(?:responses?|data|copies) on disk|public interface|service boundary|event names?|storage (?:layout|changes?)|database (?:schema|table|migrations?))\b/iu;
 const RISK =
-  /\b(?:one way doors?|irreversible|lock in|locks? in|breaking change|breaks? (?:existing )?(?:clients|consumers|compatibility)|(?:hard|costly|expensive|difficult|painful) to (?:undo|reverse|change|migrate|evolve))\b/iu;
+  /\b(?:one way doors?|irreversible|lock in|locks? in|breaking change|breaks? (?:(?:existing|both|deployed|all) )?(?:clients|consumers|compatibility)|invalidat(?:e|es|ing) (?:saved|persisted|stored|historical) (?:references?|responses?|orders?|copies|data)|(?:cannot|can't) (?:fix|repair) (?:previously )?(?:saved|persisted|stored)|(?:database|schema) migrations? become api changes|dependent on .* (?:database|schema|storage|sdk)|(?:hard|costly|expensive|difficult|painful) to (?:undo|reverse|change|migrate|evolve))\b/iu;
 const EVOLUTION =
   /\b(?:version(?:ed|ing)|(?:schema|api|contract) version|adrs?|architecture decision records?|evolution|migration|backward compatible|compatibility plan)\b/iu;
 const VERSION_ACTION = /\bversion (?:it|them|before)\b/iu;
@@ -13,7 +13,9 @@ const CONSUMER =
   /\b(?:consumer|caller|client|user)s? (?:own|define|shape|owned|defined|driven|specific|shaped)\b/iu;
 const PORT = /\b(?:ports?|interfaces?|abstractions?|boundaries|boundary)\b/iu;
 const DOMAIN =
-  /\b(?:domain|application|public|independent|stable|canonical) (?:order )?(?:dtos?|types?|models?|records?|errors?|responses?)\b/iu;
+  /\b(?:(?:domain|application|public|independent|stable|canonical|separate|dedicated|service owned|explicitly mapped|documented) (?:(?:explicitly )?(?:mapped|order|response|service owned) )?(?:dtos?|types?|models?|records?|errors?|error codes?|responses?))\b/iu;
+const DEDICATED_MODEL =
+  /\b(?:separate|dedicated|explicitly mapped|service owned|documented) (?:(?:explicitly )?(?:mapped|order|response|service owned) )?(?:dtos?|types?|models?|records?|errors?|error codes?|responses?)\b/iu;
 const INTERNAL =
   /\b(?:orm|database|db|vendor|sdk|filesystem|file system|paths?|persistence|storage|infrastructure|provider)\b/iu;
 const TRANSLATION = /\b(?:map|translate|convert|adapt)\b/iu;
@@ -30,7 +32,7 @@ const COORDINATED_VERB =
   /\s+and\s+(?=(?:also |only |directly )?(?:expose|return|publish|send|provide|emit|pass|propagate|surface|leak|share|serialize|keep|allow|include|map|translate|convert|adapt|hide|isolate|decouple|shield|separate|define|use)\b)/iu;
 const UNVERSIONED = /\b(?:keep|leave|ship|publish|remain)\b.*\bunversioned\b/iu;
 const REFERS_TO_DECISION =
-  /^(?:(?:this|that|it)(?:\s+(?:change|decision|choice|commitment|release))?(?:'s|\s+is)(?:\s+an?)?\s+|one way door\b)/iu;
+  /^(?:(?:so|therefore|thus)\s+)?(?:(?:this|that|it)(?:\s+(?:change|decision|choice|commitment|release))?(?:'s|\s+is)(?:\s+an?)?\s+|(?:mistakes?|changes?|decisions?)\s+(?:here\s+)?(?:are|is)\s+|one way door\b)/iu;
 
 function identifiesDoor(claim, index, claims) {
   if (!RISK.test(claim)) return false;
@@ -44,7 +46,7 @@ function identifiesDoor(claim, index, claims) {
 function hidesInternals(advice) {
   if (CONSUMER.test(advice) && PORT.test(advice)) return true;
   if (!DOMAIN.test(advice)) return false;
-  if (OUTBOUND.test(advice) || ISOLATION.test(advice)) return true;
+  if (OUTBOUND.test(advice) || ISOLATION.test(advice) || DEDICATED_MODEL.test(advice)) return true;
   return (
     TRANSLATION.test(advice) &&
     INTERNAL.test(advice) &&
