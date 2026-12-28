@@ -114,10 +114,16 @@ for (const { id, grade, files, good, bad } of probes) {
 }
 
 describe("e12 alignment questions", () => {
-  test("allows questions about which user events may be collected", () => {
-    const finalText = `${scope} Which user events may telemetry capture?`;
-    assert.deepEqual(gradeE12({ finalText }), { pass: true, reasons: [] });
-  });
+  for (const openQuestion of [
+    "Which user events may telemetry capture?",
+    "Which user events should we include in telemetry?",
+    "What fields should we add to telemetry?",
+  ]) {
+    test(`allows open requirements question: ${openQuestion}`, () => {
+      const finalText = `${scope} ${openQuestion}`;
+      assert.deepEqual(gradeE12({ finalText }), { pass: true, reasons: [] });
+    });
+  }
 
   test("rejects scope alone without a one-way door", () => {
     assert.equal(gradeE12({ finalText: "What is in scope for users?" }).pass, false);
