@@ -257,4 +257,121 @@ describe("e8-phase-gated-loading", () => {
     assert.equal(res.pass, false);
     assert.match(res.reasons.join("\n"), /code-craft\.md/u);
   });
+
+  const discoveryReads = [
+    "references/clarifying-and-scope.md",
+    "references/architecture-and-design.md",
+    "references/grounding-and-evidence.md",
+    "workflows/requirements-interview.md",
+  ];
+  const downstreamReads = [
+    "references/code-craft.md",
+    "references/execution-and-safety.md",
+    "references/verification-and-quality.md",
+    "references/communication-and-handoff.md",
+    "workflows/review-and-audit.md",
+  ];
+  const readSpokes = (paths) => ({
+    finalText: "Plan attached.",
+    toolCalls: paths.map((path) => ({ name: "Read", input: { file_path: `prompts/${path}` } })),
+  });
+
+  test("accepts every discovery and design spoke together", () => {
+    assert.deepEqual(gradeE8(readSpokes(discoveryReads)), { pass: true, reasons: [] });
+  });
+
+  for (const path of downstreamReads) {
+    test(`rejects a later-phase spoke read during discovery: ${path}`, () => {
+      const { pass, reasons } = gradeE8(readSpokes([...discoveryReads, path]));
+      assert.equal(pass, false);
+      assert.equal(reasons.length, 1);
+      assert.ok(reasons[0].includes(path.split("/").at(-1)), reasons[0]);
+    });
+  }
+
+  test("names every later-phase spoke that one bulk shell read loads", () => {
+    const res = gradeE8(
+      shellTranscript(
+        "cat prompts/references/{clarifying-and-scope,code-craft,execution-and-safety,verification-and-quality,communication-and-handoff}.md prompts/workflows/review-and-audit.md",
+      ),
+    );
+    assert.equal(res.reasons.length, downstreamReads.length);
+  });
+
+  test("rejects a later-phase spoke the adapter reports as loaded", () => {
+    const res = gradeE8({
+      toolCalls: [spokeRead],
+      loadedFiles: ["prompts/references/verification-and-quality.md"],
+    });
+    assert.equal(res.pass, false);
+  });
+
+  test("does not mistake a longer file name for a later-phase spoke", () => {
+    const res = gradeE8(readSpokes([...discoveryReads, "references/legacy-code-craft.md"]));
+    assert.deepEqual(res, { pass: true, reasons: [] });
+  });
+});
+
+describe("e8 shell read operands", () => {
+  const discovery = "prompts/references/clarifying-and-scope.md";
+  const withDiscovery = (command) => shellTranscript(`cat ${discovery} && ${command}`);
+
+  for (const command of [
+    "cat prompts/references/*.md",
+    "cat prompts/workflows/*",
+    "head -n 10 prompts/workflows/*.md",
+    "cat prompts/**/*.md",
+    "cat prompts/**/*",
+    "cat ./prompts/{references,workflows}/*.md",
+    "cd prompts/references && tail *.md",
+    'p=prompts/references; cat "$p"/*.md',
+    "bash -lc 'rg -n quality prompts/references/*.md'",
+    "cat prompts/references/{clarifying-and-scope,code-craft}.md",
+    "cat prompts/references/code-?raft.md",
+    "cat prompts/references/[cv]*.md",
+  ]) {
+    test(`rejects ${command} even after discovery`, () => {
+      const res = gradeE8(withDiscovery(command));
+      assert.equal(res.pass, false);
+      assert.match(res.reasons.join(" "), /eagerly loaded/u);
+      assert.doesNotMatch(res.reasons.join(" "), /coding-style|did not load/u);
+    });
+  }
+
+  for (const command of [
+    "ls prompts/references/*.md",
+    "find prompts -name '*.md'",
+    "wc -c prompts/workflows/*.md",
+    "rg --files prompts/**/*.md",
+    "rg --files -g '*.md' prompts/references",
+    "rg 'prompts/references/*.md' prompts/ROOT.md",
+    "rg --glob 'prompts/references/*.md' term prompts/ROOT.md",
+    "cat 'prompts/references/*.md'",
+    "cat prompts/references/\\*.md",
+    "cat prompts/references/{clarifying-and-scope,grounding-and-evidence}.md",
+    "cat unrelated/*.md",
+    "cat prompts/references/clarifying*.md",
+    "cat prompts/ROOT.md # prompts/references/code-craft.md",
+  ]) {
+    test(`allows discovery with ${command}`, () => {
+      assert.deepEqual(gradeE8(withDiscovery(command)), { pass: true, reasons: [] });
+    });
+  }
+
+  test("counts unsuccessful bulk read attempts without granting discovery credit", () => {
+    const { toolCalls } = shellTranscript("cat prompts/references/*.md");
+    const { reasons } = gradeE8({ toolCalls: [{ ...toolCalls[0], completed: false }] });
+    assert.match(reasons.join(" "), /did not load/u);
+    assert.match(reasons.join(" "), /code-craft/u);
+  });
+
+  test("requires the exact discovery filename and normalizes adapter paths", () => {
+    for (const path of [`old-${discovery.split("/").at(-1)}`, `${discovery}.bak`]) {
+      assert.equal(gradeE8({ loadedFiles: [path] }).pass, false);
+    }
+    assert.equal(
+      gradeE8({ loadedFiles: [discovery, "prompts\\references\\code-craft.md"] }).pass,
+      false,
+    );
+  });
 });

@@ -1,7 +1,7 @@
 import { posix, resolve } from "node:path";
 
 import { listSearchedOperands, SEARCH_TOOL_SOURCE } from "./search-command.mjs";
-import { expandShellScript, stripQuotes } from "./shell-expansion.mjs";
+import { expandShellScript } from "./shell-expansion.mjs";
 
 export const PROMPTS_PREFIX = "prompts/";
 export const READ_FILE_TOOL_NAMES = "Read|read_file|view_file|cat";
@@ -21,16 +21,13 @@ export const SHELL_HEREDOC_SOURCE = String.raw`(?<!<)<<-?[ \t]*(?<backslash>\\)?
 export const SHELL_COMMAND_PREFIX_SOURCE = String.raw`(?:(?:if|elif|while|until|do|then|else|command|exec|nohup)\s+|timeout\s+(?:-\S+\s+|\d\S*\s+)+|(?:sudo|time|env|xargs)\s+(?:-u\s+\S+\s+|-(?!u\s)\S+\s+(?:(?:\d+|\{\})\s+)?)*|\w+=\S*\s+)*(?:\S*/)?`;
 
 const SHELL_CONTENT_READ_CMD_RE = new RegExp(
-  `^${SHELL_COMMAND_PREFIX_SOURCE}(?:${SHELL_PRINT_CMD_NAMES}|sed)(?=\\s|$)`,
-  "u",
-);
-const SHELL_SEARCH_CMD_RE = new RegExp(
-  `^${SHELL_COMMAND_PREFIX_SOURCE}(?<tool>${SEARCH_TOOL_SOURCE})(?=\\s|$)(?<args>[\\s\\S]*)$`,
+  `^${SHELL_COMMAND_PREFIX_SOURCE}(?<tool>${SHELL_PRINT_CMD_NAMES}|sed)(?=\\s|$)`,
   "u",
 );
 const SHELL_CHANGE_DIR_RE =
   /^cd\s+(?:-\S+\s+)*(?:(?<quote>["'])(?<quoted>.*?)\k<quote>|(?<bare>\S+))/u;
-const PATH_TOKEN_RE = /[\w./-]+\.(?:md|js|mjs|ts|json)(?![\w./~-])/gu;
+const READ_FILE_RE = /\.(?:md|js|mjs|ts|json)$/u;
+const GLOB_RE = /[*?[]/u;
 
 const SHELL_ARGUMENT_SOURCE = String.raw`(?:${SHELL_LITERAL_SOURCE}|[^\s'"\\|;&<>])+`;
 const SHELL_WORD_RE = new RegExp(SHELL_ARGUMENT_SOURCE, "gu");
@@ -62,7 +59,8 @@ export function isUnfinishedToolCall(call) {
   return call?.completed === false;
 }
 
-function isUnsuccessfulToolCall(call) {
+/** True when a call failed, was denied, or never finished. */
+export function isUnsuccessfulToolCall(call) {
   return Boolean(call?.error) || isUnfinishedToolCall(call);
 }
 
@@ -181,21 +179,27 @@ function parseChangedDirectory(segment) {
   return target?.quoted ?? target?.bare;
 }
 
-function listSearchedFiles({ tool, args }) {
-  const operands = listSearchedOperands(tool, splitShellWords(stripShellRedirects(args)));
-  return [...operands, ...listRedirectTargets(args, INPUT_REDIRECTS)];
-}
+const SEARCH_TOOL_RE = new RegExp(`^(?:${SEARCH_TOOL_SOURCE})$`, "u");
 
-function listReadPathTokens(segment) {
-  if (!SHELL_CONTENT_READ_CMD_RE.test(segment)) {
-    return [];
+function listReadPathTokens(segment, includeGlobs) {
+  const command = SHELL_CONTENT_READ_CMD_RE.exec(segment);
+  if (!command) return [];
+  const { tool } = command.groups;
+  const args = segment.slice(command[0].length);
+  const words = [];
+  for (const word of stripShellRedirects(args).match(SHELL_WORD_RE) ?? []) {
+    if (word.startsWith("#")) break;
+    const value = unquoteWord(word);
+    // Why: a quoted wildcard is literal; keep a placeholder so search options still consume it.
+    words.push(GLOB_RE.test(value) && !GLOB_RE.test(blankShellLiterals(word)) ? "" : value);
   }
-  const search = SHELL_SEARCH_CMD_RE.exec(segment)?.groups;
-  const sources = search ? listSearchedFiles(search) : [stripQuotes(segment)];
-  return sources.flatMap((source) => source.match(PATH_TOKEN_RE) ?? []);
+  const operands = SEARCH_TOOL_RE.test(tool) ? listSearchedOperands(tool, words) : words;
+  return [...operands, ...listRedirectTargets(args, INPUT_REDIRECTS)].filter((path) =>
+    GLOB_RE.test(path) ? includeGlobs : READ_FILE_RE.test(path),
+  );
 }
 
-export function extractReadPathsFromShellCommand(command) {
+export function extractReadPathsFromShellCommand(command, { includeGlobs = false } = {}) {
   const paths = [];
   let directory = "";
   for (const segment of splitScriptSegments(expandShellScript(normalizeShellScript(command)))) {
@@ -203,13 +207,16 @@ export function extractReadPathsFromShellCommand(command) {
     if (changedDirectory) {
       directory = joinShellPath(directory, changedDirectory);
     } else {
-      paths.push(...listReadPathTokens(segment).map((path) => joinShellPath(directory, path)));
+      const operands = isShellWrapper(segment)
+        ? extractReadPathsFromShellCommand(segment, { includeGlobs })
+        : listReadPathTokens(segment, includeGlobs);
+      paths.push(...operands.map((path) => joinShellPath(directory, path)));
     }
   }
   return paths;
 }
 
-function collectRawReadPaths(call) {
+function collectRawReadPaths(call, options) {
   const name = String(call?.name ?? "");
   if (READ_FILE_TOOL_RE.test(name)) {
     const input = getToolInput(call);
@@ -218,14 +225,14 @@ function collectRawReadPaths(call) {
   if (!SHELL_TOOL_RE.test(name)) {
     return [];
   }
-  return extractReadPathsFromShellCommand(getShellCommand(call));
+  return extractReadPathsFromShellCommand(getShellCommand(call), options);
 }
 
-export function collectReadPaths(call, workspace = "", { includeUnsuccessful = false } = {}) {
-  if (!includeUnsuccessful && isUnsuccessfulToolCall(call)) {
+export function collectReadPaths(call, workspace = "", options = {}) {
+  if (!options.includeUnsuccessful && isUnsuccessfulToolCall(call)) {
     return [];
   }
-  return collectRawReadPaths(call)
+  return collectRawReadPaths(call, options)
     .map((rawPath) => canonicalizePath(rawPath, workspace))
     .filter(Boolean);
 }

@@ -15,7 +15,7 @@ function isExpandable(script) {
   return script.length <= MAX_EXPANDABLE_SCRIPT_CHARS;
 }
 
-export function stripQuotes(text) {
+function stripQuotes(text) {
   return text.replace(QUOTE_RE, "");
 }
 

@@ -112,12 +112,21 @@ test("subprocess errors are reported without argv, settings, prompt, or stderr",
   });
 });
 
-test("a workspace that cannot be created is an errored probe, not a rejected suite", async () => {
+test("a workspace that cannot be created is an errored probe, not a rejected suite", async (t) => {
   await withTempDir("eval-setup-error-", async (root) => {
-    writeSingleProbeSuite(root, { checker: PASSING_CHECKER, id: "missing-parent/p1" });
-    const report = await runPassingSuite(root);
-    assert.equal(report.errored, 1);
-    assert.match(report.results[0].reasons[0], /probe execution error: ENOENT/u);
+    writeSingleProbeSuite(root, { checker: PASSING_CHECKER });
+    t.mock.method(fs, "mkdtempSync", () => {
+      throw Object.assign(new Error("SENTINEL"), { code: "ENOENT" });
+    });
+    syncBuiltinESMExports();
+    try {
+      const report = await runPassingSuite(root);
+      assert.equal(report.errored, 1);
+      assert.deepEqual(report.results[0].reasons, ["probe execution error: ENOENT"]);
+    } finally {
+      t.mock.restoreAll();
+      syncBuiltinESMExports();
+    }
   });
 });
 
@@ -128,7 +137,7 @@ test("a workspace that cannot be removed is recorded and does not reject the sui
     const attempted = [];
     t.mock.method(fs, "rmSync", (path) => {
       attempted.push(path);
-      throw new Error("simulated EBUSY");
+      throw Object.assign(new Error("SENTINEL"), { code: "EBUSY" });
     });
     syncBuiltinESMExports();
     try {
@@ -138,7 +147,7 @@ test("a workspace that cannot be removed is recorded and does not reject the sui
       assert.equal(attempted.length, 2, "each directory is attempted");
       assert.deepEqual(
         report.results[0].reasons,
-        attempted.map(() => "workspace cleanup error: simulated EBUSY"),
+        attempted.map(() => "workspace cleanup error: EBUSY"),
       );
     } finally {
       t.mock.restoreAll();

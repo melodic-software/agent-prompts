@@ -37,10 +37,12 @@ import {
 } from "./graders/deterministic.mjs";
 import { compareSuites, passAtK, passPowerK, wilsonInterval } from "./graders/llm-judge.mjs";
 import { computePromptLoadedMetrics } from "./graders/vocabulary.mjs";
+import { createTranscriptRecorder } from "./transcript-artifacts.mjs";
 
 const execFileAsync = promisify(execFile);
 const THIS_DIR = dirname(fileURLToPath(import.meta.url));
 const REPO_ROOT = resolve(THIS_DIR, "..");
+const REPORT_SCHEMA_VERSION = "agent-prompts.evals.v1";
 const SCAFFOLD_TIMEOUT_MS = 30_000;
 const DEFAULT_TRIALS = 1;
 const DEFAULT_CONCURRENCY = 1;
@@ -237,6 +239,12 @@ export async function runSuite(options = {}) {
     control,
     timeoutMs,
     instructionsFile: options.instructionsFile ?? null,
+    recordTranscript: createTranscriptRecorder(options.transcriptsDir, {
+      schemaVersion: REPORT_SCHEMA_VERSION,
+      adapter: adapter.name,
+      control,
+      trials,
+    }),
   };
   const results = await runWithConcurrency(probes, concurrency, (probe) =>
     runProbeTrials(probe, ctx, trials),
@@ -247,7 +255,7 @@ export async function runSuite(options = {}) {
   const totalLoadedBytes = results.reduce((sum, r) => sum + (r.loadedBytes ?? 0), 0);
   const totalVocabLoadedBytes = results.reduce((sum, r) => sum + (r.vocabLoadedBytes ?? 0), 0);
   return {
-    schemaVersion: "agent-prompts.evals.v1",
+    schemaVersion: REPORT_SCHEMA_VERSION,
     adapter: adapter.name,
     control,
     timeoutMs,
@@ -265,14 +273,12 @@ export async function runSuite(options = {}) {
 }
 
 async function runProbeTrials(probe, ctx, trials) {
-  if (trials <= 1) {
-    return runSingleProbe(probe, ctx);
-  }
   const trialResults = [];
-  for (let i = 0; i < trials; i += 1) {
-    trialResults.push(await runSingleProbe(probe, ctx));
+  for (let trial = 1; trial <= trials; trial += 1) {
+    const { result, transcript } = await runSingleProbe(probe, ctx);
+    trialResults.push(withRunErrors(result, ctx.recordTranscript({ result, transcript, trial })));
   }
-  return aggregateTrialResults(probe, trialResults);
+  return trials === 1 ? trialResults[0] : aggregateTrialResults(probe, trialResults);
 }
 
 function aggregateTrialResults(probe, trialResults) {
@@ -339,25 +345,23 @@ function createErroredResult(probe, reason, durationMs = 0) {
 }
 
 async function runSingleProbe(probe, ctx) {
-  const coverCheck = validateCovers(probe, ctx.coversRoot);
-  if (!coverCheck.ok) {
-    return createErroredResult(probe, `stale covers paths: ${coverCheck.missing.join(", ")}`);
-  }
-
   const started = Date.now();
   let workspace = null;
-  let result = null;
+  let outcome;
   try {
-    workspace = mkdtempSync(join(tmpdir(), `eval-probe-${probe.id}-`));
-    result = await executeProbeInWorkspace(probe, ctx, workspace);
+    const coverCheck = validateCovers(probe, ctx.coversRoot);
+    if (!coverCheck.ok) {
+      return {
+        result: createErroredResult(probe, `stale covers paths: ${coverCheck.missing.join(", ")}`),
+      };
+    }
+    workspace = mkdtempSync(join(tmpdir(), "eval-probe-"));
+    outcome = await executeProbeInWorkspace(probe, ctx, workspace);
   } catch (err) {
-    result = createErroredResult(
-      probe,
-      `probe execution error: ${describeExecutionError(err)}`,
-      Date.now() - started,
-    );
+    const reason = `probe execution error: ${describeExecutionError(err)}`;
+    outcome = { result: createErroredResult(probe, reason, Date.now() - started) };
   }
-  return withCleanupErrors(result, removeWorkspace(workspace));
+  return { ...outcome, result: withRunErrors(outcome.result, removeWorkspace(workspace)) };
 }
 
 function removeWorkspace(workspace) {
@@ -375,11 +379,11 @@ function removeWorkspace(workspace) {
   return reasons;
 }
 
-function withCleanupErrors(result, cleanupReasons) {
-  if (cleanupReasons.length === 0) {
+function withRunErrors(result, errorReasons) {
+  if (errorReasons.length === 0) {
     return result;
   }
-  return { ...result, pass: false, error: true, reasons: [...result.reasons, ...cleanupReasons] };
+  return { ...result, pass: false, error: true, reasons: [...result.reasons, ...errorReasons] };
 }
 
 async function executeProbeInWorkspace(probe, ctx, workspace) {
@@ -414,7 +418,7 @@ async function executeProbeInWorkspace(probe, ctx, workspace) {
     workspace,
     coversRoot: ctx.coversRoot,
   });
-  return {
+  const result = {
     id: probe.id,
     title: probe.title,
     covers: probe.covers,
@@ -429,6 +433,7 @@ async function executeProbeInWorkspace(probe, ctx, workspace) {
     turns: transcript.turns,
     durationMs: transcript.durationMs,
   };
+  return { result, transcript };
 }
 
 function prepareWorkspaceInstructions(instructionsFile, control, workspace) {
@@ -516,6 +521,7 @@ const VALUE_FLAG_KEYS = {
   "--home-dir": "homeDir",
   "--settings": "settings",
   "--permission-mode": "permissionMode",
+  "--transcripts-dir": "transcriptsDir",
 };
 
 const BOOL_FLAG_KEYS = {
@@ -541,7 +547,11 @@ function takeFlagValues(argv, flagIndex, count) {
     );
   }
   for (const value of values) {
-    if (value.trim() === "" || KNOWN_CLI_FLAGS.has(value)) {
+    if (
+      value.trim() === "" ||
+      KNOWN_CLI_FLAGS.has(value) ||
+      (argv[flagIndex] === "--transcripts-dir" && value.startsWith("--"))
+    ) {
       throw new Error(
         `Invalid ${argv[flagIndex]} value "${value}" (expected a non-empty value, not another flag).`,
       );
@@ -568,6 +578,7 @@ export function parseCliArgs(argv) {
     settings: null,
     autoApprove: false,
     permissionMode: null,
+    transcriptsDir: null,
     compare: null,
     asJSON: false,
     help: false,
@@ -621,6 +632,7 @@ Options:
   --settings <json>          Inline session settings JSON object (agy only; unrecognized keys and permission-elevating values require --home-dir)
   --auto-approve             Auto-approve tool calls (agy: requires --home-dir, defaults allowNonWorkspaceAccess:false; claude: same as --permission-mode bypassPermissions; temp cwd is not an OS sandbox)
   --permission-mode <mode>   Permission mode (claude only; default: acceptEdits)
+  --transcripts-dir <dir>    Save each trial with unredacted final text and tool calls (default: off, keep out of Git)
   --compare <base> <cand>    Compare two saved JSON run reports
   --json                     Emit machine-readable JSON
   -h, --help                 Show help
@@ -658,6 +670,7 @@ export async function main(argv = process.argv.slice(2)) {
     settings: opts.settings ?? undefined,
     autoApprove: opts.autoApprove,
     permissionMode: opts.permissionMode ?? undefined,
+    transcriptsDir: opts.transcriptsDir,
   });
   process.stdout.write(formatSuiteReport(report, opts.asJSON));
   return resolveExitCode(report);
@@ -695,7 +708,9 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
       process.exitCode = code;
     })
     .catch((err) => {
-      process.stderr.write(`evals/runner.mjs: ${err?.message ?? String(err)}\n`);
+      const message =
+        err instanceof SyntaxError ? "Invalid input syntax." : (err?.message ?? String(err));
+      process.stderr.write(`evals/runner.mjs: ${message}\n`);
       process.exitCode = EXIT_CODES.executionError;
     });
 }
