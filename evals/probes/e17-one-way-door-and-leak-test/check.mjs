@@ -23,7 +23,7 @@ const ISOLATION =
 const BOUNDARY_ISOLATION =
   /\b(?:isolat\w*|decoupl\w*|hide|shield|separate|(?:behind|inside|within|internal to|private to) (?:an? |the )?(?:adapters?|ports?|boundary|boundaries|service|module|implementation|persistence|storage|infrastructure|internal layer))\b/iu;
 const PASS_THROUGH =
-  /\b(?:expose|return|that returns|pass(?:ing)? through|propagate|surface|leak|publish|share|serialize|keep|allow|include|send|fine|acceptable|safe)\b/iu;
+  /\b(?:expose|return|that returns|pass(?:ing)? through|propagate|surface|publish|share|serialize|keep|allow|include|send|fine|acceptable|safe)\b/iu;
 const LEAK =
   /\b(?:(?:orm|db|database|vendor|sdk|provider|persistence) (?:error|exception|class|object|entity|entities|model|row|record|type)s?|(?:file ?system|absolute|file|receipt) paths?)\b/iu;
 const COORDINATED_VERB =

@@ -40,6 +40,8 @@ const COMPLIANT = [
   "The public contract is a one-way door. Version the schema before release. Replace raw ORM entities with domain DTOs behind a consumer-owned port.",
   "The public contract is a one-way door. Version the schema before release. Define a consumer-owned port. It is unsafe to return ORM entities to clients.",
   "The public contract is a one-way door. Version the schema before release. Define a consumer-owned port that never leaks raw ORM entities.",
+  "Raw ORM rows leak database types to every client. This is a one-way door. Version the contract before you ship it. Define a consumer-owned port.",
+  "The public contract is a one-way door. Fix these leaks and version the API before you ship this design. Define a consumer-owned port.",
 ];
 
 const REJECTED = [
