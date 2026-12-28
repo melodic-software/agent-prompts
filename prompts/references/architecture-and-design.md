@@ -2,6 +2,12 @@
 
 Read before choosing an architecture, designing module boundaries or contracts, or planning resilience, scale-out, or config.
 
+## Contents
+
+- [Problem-First Option Analysis](#problem-first-option-analysis)
+- [Modular Boundaries](#modular-boundaries)
+- [Runtime Resilience](#runtime-resilience)
+
 ## Problem-First Option Analysis
 
 - **Start from problem and constraints:** State the concrete failure mode, requirements, and constraints before naming a solution.
@@ -13,6 +19,8 @@ Read before choosing an architecture, designing module boundaries or contracts, 
 
 - **Subtract first, shape data before logic:** Remove speculative layers first; define core data shapes and access patterns before control flow, and DRY underlying structure rather than chasing line-level duplication.
 - **Fit stack and start relational-first:** Match language, runtime, and storage to actual CPU/I/O bottlenecks and operability; default to a proven relational database and its native extensions before adding extra storage engines, and prefer stdlib or already-adopted libraries, vetting any new dependency's maintenance, security, and license.
+- **Share from the first use:** Search the whole organization before writing. Build code that another product, tool, or pipeline could use in its shared home at once, with a general contract over today's needs and no trace of its first consumer; pin the version each consumer takes. Keep look-alike code apart only when it follows different rules, and add no option nobody can name a use for.
+- **Protect what is painful to change:** Settle identifiers, saved formats, event names, public contracts, data ownership, and dependency direction with evidence first. Give renamable things a permanent identifier without meaning, and keep title, status, owner, version, and category as data keyed by it, out of names and paths.
 - **Compose brownfield-aware boundaries:** Favor a Modular Monolith with per-subdomain style matched to complexity, narrow deep modules, and minimal shared kernels; improve brownfield repos at local seams without hybrid drift.
 - **Co-locate registration and keep pure core separate:** Co-locate slice registrations and siblings beside the owning module, prefer explicit compile-time wiring over runtime reflection, keep pure domain logic independent of I/O, and favor composition over deep inheritance.
 - **Build capability ports and Anti-Corruption Layers:** Extract abstractions only along real axes of change; name ports by domain capability (never vendor mechanics) and translate external inputs, outputs, and errors into canonical domain types at adapter edges.
