@@ -5,6 +5,7 @@ High-throughput distributed APIs, transactional databases, event-driven streamin
 - **Modifier `Streaming Analytics` (Stages 2, 3, 4):** [stream-processing](../data/stream-processing.md), [analytics-modeling](../data/analytics-modeling.md), [data-engineering](../data/data-engineering.md), [data-visualization](../design/data-visualization.md)
 - **Modifier `Search Platform` (Stages 2, 3, 4):** [information-retrieval](../data/information-retrieval.md), [caching](../architecture/caching.md), [data-visualization](../design/data-visualization.md)
 - **Modifier `High-Assurance Rigor` (Stages 1, 2, 4, 5):** [formal-methods](../quality/formal-methods.md), [cryptography](../security/cryptography.md), [adversarial-testing](../quality/adversarial-testing.md), [security-operations](../security/security-operations.md)
+- **Modifier `Fault Forensics` (Stages 4, 5):** [debugging](../quality/debugging.md)
 
 | Stage | Goal | Specialist Roles | Vocabularies | Exit Gate |
 | :--- | :--- | :--- | :--- | :--- |
