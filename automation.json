@@ -7,7 +7,7 @@
     }
   },
   "checks": {
-    "languages": ["markdown", "yaml", "javascript", "shell"],
+    "languages": ["markdown", "yaml", "typescript", "javascript", "shell"],
     "tools": [
       "typos",
       "gitleaks",

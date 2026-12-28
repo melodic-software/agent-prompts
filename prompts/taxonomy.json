@@ -4,10 +4,26 @@
     "anytime": "Anytime"
   },
   "vocabFamilies": [
-    "Product Experience",
-    "Software Craft",
-    "Platform Infrastructure",
-    "Creative Media"
+    {
+      "slug": "product-experience",
+      "label": "Product Experience",
+      "description": "Product viability, human interaction, interface copy, and visual direction"
+    },
+    {
+      "slug": "software-craft",
+      "label": "Software Craft",
+      "description": "Software architecture, engineering, quality verification, and artificial intelligence"
+    },
+    {
+      "slug": "platform-infrastructure",
+      "label": "Platform Infrastructure",
+      "description": "Data systems, computing systems, production operations, and security"
+    },
+    {
+      "slug": "creative-media",
+      "label": "Creative Media",
+      "description": "Computer graphics, video production, audio craft, game craft, and game mechanics"
+    }
   ],
   "vocabScopes": [
     "Universal",

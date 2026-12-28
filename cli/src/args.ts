@@ -1,0 +1,228 @@
+import type { RefPin, VocabCopyMode } from "../../web/src/domain/types.ts";
+import {
+  COMMAND_NAMES,
+  type CommandName,
+  DEFAULT_LIST_KIND,
+  DEFAULT_REF_PIN,
+  DEFAULT_VOCAB_FORMAT,
+  FLAGS,
+  LIST_KINDS,
+  type ListKind,
+  VOCAB_FORMATS,
+} from "./constants.ts";
+import { usageError } from "./errors.ts";
+import { type ComposeCommand, parseComposeArgs } from "./parseCompose.ts";
+import {
+  consumeOptionValue,
+  isCommandName,
+  isHelpFlag,
+  isListKind,
+  isVocabFormat,
+  parseCommaSlugs,
+  parseRefPinOption,
+  type SharedOptionsState,
+  splitOptionToken,
+  type TokenCursor,
+  tryApplySharedOption,
+} from "./parseTokens.ts";
+
+export type { ComposeCommand };
+
+export interface ListCommand {
+  readonly command: "list";
+  readonly kind: ListKind;
+  readonly json: boolean;
+  readonly repoPath: string | null;
+}
+
+interface ExportCatalogCommand {
+  readonly command: "catalog";
+  readonly json: boolean;
+  readonly repoPath: string | null;
+}
+
+export interface CardCommand {
+  readonly command: "card";
+  readonly slugs: readonly string[];
+  readonly json: boolean;
+  readonly repoPath: string | null;
+}
+
+export interface VocabCommand {
+  readonly command: "vocab";
+  readonly slugs: readonly string[];
+  readonly format: VocabCopyMode;
+  readonly refPin: RefPin;
+  readonly json: boolean;
+  readonly repoPath: string | null;
+}
+
+interface HelpCommand {
+  readonly command: "help";
+  readonly topic: CommandName | null;
+}
+
+export type CatalogCommand =
+  ListCommand | ExportCatalogCommand | ComposeCommand | CardCommand | VocabCommand;
+export type ParsedCommand = CatalogCommand | HelpCommand;
+
+function parseHelpArgs(argv: readonly string[]): HelpCommand {
+  if (argv.length === 0) return { command: "help", topic: null };
+  if (argv.length > 1) {
+    throw usageError(`Unexpected extra argument "${argv[1] ?? ""}" for help.`);
+  }
+  const topic = argv[0] ?? "";
+  if (isHelpFlag(topic)) return { command: "help", topic: null };
+  if (!isCommandName(topic)) {
+    throw usageError(`Unknown command "${topic}". Expected one of: ${COMMAND_NAMES.join(", ")}.`);
+  }
+  return { command: "help", topic };
+}
+
+function parseListArgs(argv: readonly string[], initialShared: SharedOptionsState): ParsedCommand {
+  const shared: SharedOptionsState = { ...initialShared };
+  const positionals: string[] = [];
+  const cursor: TokenCursor = { argv, index: 0 };
+
+  for (; cursor.index < argv.length; cursor.index += 1) {
+    const token = argv[cursor.index] ?? "";
+    const { flag, inlineValue } = splitOptionToken(token);
+    if (isHelpFlag(flag)) return { command: "help", topic: "list" };
+    if (tryApplySharedOption(shared, cursor, flag, inlineValue)) continue;
+    if (token.startsWith("-")) throw usageError(`Unknown option "${flag}" for list.`);
+    positionals.push(token);
+  }
+
+  if (positionals.length > 1) {
+    throw usageError(`Unexpected extra argument "${positionals[1] ?? ""}" for list.`);
+  }
+  const rawKind = positionals[0] ?? DEFAULT_LIST_KIND;
+  if (!isListKind(rawKind)) {
+    throw usageError(
+      `Unknown list target "${rawKind}". Expected one of: ${LIST_KINDS.join(", ")}.`,
+    );
+  }
+  return { command: "list", kind: rawKind, ...shared };
+}
+
+function parseCatalogArgs(
+  argv: readonly string[],
+  initialShared: SharedOptionsState,
+): ParsedCommand {
+  const shared: SharedOptionsState = { ...initialShared };
+  const cursor: TokenCursor = { argv, index: 0 };
+
+  for (; cursor.index < argv.length; cursor.index += 1) {
+    const token = argv[cursor.index] ?? "";
+    const { flag, inlineValue } = splitOptionToken(token);
+    if (isHelpFlag(flag)) return { command: "help", topic: "catalog" };
+    if (tryApplySharedOption(shared, cursor, flag, inlineValue)) continue;
+    throw usageError(`Unexpected argument "${token}" for catalog.`);
+  }
+  return { command: "catalog", ...shared };
+}
+
+function parseCardArgs(argv: readonly string[], initialShared: SharedOptionsState): ParsedCommand {
+  const shared: SharedOptionsState = { ...initialShared };
+  const slugs: string[] = [];
+  const cursor: TokenCursor = { argv, index: 0 };
+
+  for (; cursor.index < argv.length; cursor.index += 1) {
+    const token = argv[cursor.index] ?? "";
+    const { flag, inlineValue } = splitOptionToken(token);
+    if (isHelpFlag(flag)) return { command: "help", topic: "card" };
+    if (tryApplySharedOption(shared, cursor, flag, inlineValue)) continue;
+    if (token.startsWith("-")) throw usageError(`Unknown option "${flag}" for card.`);
+    slugs.push(...parseCommaSlugs(token, "card"));
+  }
+
+  if (slugs.length === 0) throw usageError("Command card requires at least one <slug>.");
+  return { command: "card", slugs, ...shared };
+}
+
+interface MutableVocabState extends SharedOptionsState {
+  format: VocabCopyMode;
+  refPin: RefPin;
+}
+
+function applyVocabOption(
+  state: MutableVocabState,
+  cursor: TokenCursor,
+  flag: string,
+  inlineValue: string | null,
+): boolean {
+  if (tryApplySharedOption(state, cursor, flag, inlineValue)) return true;
+  if (flag === FLAGS.FORMAT) {
+    const value = consumeOptionValue(cursor, flag, inlineValue);
+    if (!isVocabFormat(value)) {
+      throw usageError(
+        `Invalid ${FLAGS.FORMAT} value "${value}". Expected one of: ${VOCAB_FORMATS.join(", ")}.`,
+      );
+    }
+    state.format = value;
+    return true;
+  }
+  if (flag === FLAGS.REF) {
+    state.refPin = parseRefPinOption(consumeOptionValue(cursor, flag, inlineValue));
+    return true;
+  }
+  return false;
+}
+
+function parseVocabArgs(argv: readonly string[], initialShared: SharedOptionsState): ParsedCommand {
+  const state: MutableVocabState = {
+    format: DEFAULT_VOCAB_FORMAT,
+    refPin: DEFAULT_REF_PIN,
+    ...initialShared,
+  };
+  const slugs: string[] = [];
+  const cursor: TokenCursor = { argv, index: 0 };
+
+  for (; cursor.index < argv.length; cursor.index += 1) {
+    const token = argv[cursor.index] ?? "";
+    const { flag, inlineValue } = splitOptionToken(token);
+    if (isHelpFlag(flag)) return { command: "help", topic: "vocab" };
+    if (applyVocabOption(state, cursor, flag, inlineValue)) continue;
+    if (token.startsWith("-")) throw usageError(`Unknown option "${flag}" for vocab.`);
+    slugs.push(...parseCommaSlugs(token, "vocab"));
+  }
+
+  if (slugs.length === 0) throw usageError("Command vocab requires at least one <slug>.");
+  return { command: "vocab", slugs, ...state };
+}
+
+export function parseCliArgs(argv: readonly string[]): ParsedCommand {
+  const shared: SharedOptionsState = { json: false, repoPath: null };
+  const cursor: TokenCursor = { argv, index: 0 };
+
+  while (cursor.index < argv.length) {
+    const token = argv[cursor.index] ?? "";
+    const { flag, inlineValue } = splitOptionToken(token);
+    if (isHelpFlag(flag)) return { command: "help", topic: null };
+    if (tryApplySharedOption(shared, cursor, flag, inlineValue)) {
+      cursor.index += 1;
+      continue;
+    }
+    if (token.startsWith("-")) throw usageError(`Unknown global option "${flag}".`);
+    if (!isCommandName(token)) {
+      throw usageError(`Unknown command "${token}". Expected one of: ${COMMAND_NAMES.join(", ")}.`);
+    }
+    const rest = argv.slice(cursor.index + 1);
+    switch (token) {
+      case "help":
+        return parseHelpArgs(rest);
+      case "list":
+        return parseListArgs(rest, shared);
+      case "catalog":
+        return parseCatalogArgs(rest, shared);
+      case "compose":
+        return parseComposeArgs(rest, shared);
+      case "card":
+        return parseCardArgs(rest, shared);
+      case "vocab":
+        return parseVocabArgs(rest, shared);
+    }
+  }
+
+  return { command: "help", topic: null };
+}

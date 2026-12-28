@@ -39,3 +39,12 @@ bash scripts/check-prompts.test.sh
 bash scripts/check-vocabulary.test.sh
 node --test evals/tests/*.test.mjs
 python3 -m unittest tests/test_mine_prompts.py
+
+if [[ -d node_modules ]] && command -v npm >/dev/null 2>&1; then
+  export NO_UPDATE_NOTIFIER=1 NPM_CONFIG_UPDATE_NOTIFIER=false
+  npm run typecheck
+  npm --workspace web run test
+  npm --workspace cli run test
+else
+  echo "SKIP: node_modules or npm unavailable; workspace typecheck and web/cli tests skipped (CI runs them)" >&2
+fi

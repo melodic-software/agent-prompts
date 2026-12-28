@@ -19,6 +19,14 @@
         "evals/probes/e17-one-way-door-and-leak-test/check.mjs"
       ],
       "project": ["evals/**/*.mjs"]
+    },
+    "web": {
+      "entry": ["{browser-tests,tests}/*.test.mjs"],
+      "project": ["src/**/*.{ts,tsx}", "{browser-tests,scripts,tests}/**/*.mjs"]
+    },
+    "cli": {
+      "entry": ["tests/*.test.mjs"],
+      "project": ["bin/**/*.mjs", "src/**/*.ts", "tests/**/*.mjs"]
     }
   }
 }
