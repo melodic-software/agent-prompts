@@ -166,13 +166,21 @@ export function useThemeAndTitleSync(
 export function usePersistAppState(
   state: PersistedState,
   reportStorageResult: (key: StorageErrorKey, result: StorageWriteResult) => void,
-  keepStoredUntilChanged: boolean,
+  unreadable: string,
 ): void {
-  const savedRef = useRef<Partial<PersistedState>>(keepStoredUntilChanged ? state : {});
+  const savedRef = useRef<Partial<PersistedState>>(unreadable ? state : {});
+  const keepsUnreadableRef = useRef(unreadable !== "");
+  useEffect(() => {
+    if (unreadable) reportStorageResult("state", { ok: false, error: unreadable });
+  }, [unreadable, reportStorageResult]);
+  // Why: opening a link selects a prompt, which must not replace data that could not be read.
   useEffect(() => {
     const saved = savedRef.current;
-    const keys = Object.keys(state) as (keyof PersistedState)[];
+    const keys = (Object.keys(state) as (keyof PersistedState)[]).filter(
+      (key) => key !== "selectedSlug" || !keepsUnreadableRef.current,
+    );
     if (keys.every((key) => state[key] === saved[key])) return;
+    keepsUnreadableRef.current = false;
     savedRef.current = state;
     reportStorageResult("state", savePersistedState(state));
   });

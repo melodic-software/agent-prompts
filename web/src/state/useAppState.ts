@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo, useState } from "react";
+import { useCallback, useMemo, useState } from "react";
 
 import {
   buildSavedProfile,
@@ -60,9 +60,6 @@ export function useAppState(manifest: Manifest) {
     });
     return { initial: loaded, unreadable: message };
   });
-  useEffect(() => {
-    if (unreadable) showToast(unreadable, { tone: "error", persistent: true });
-  }, [unreadable, showToast]);
 
   const [themeMode, setThemeMode] = useState<ThemeMode>(loadThemeMode);
   const [sessionDefaultsOpen, setSessionDefaultsOpen] = useState(loadSessionDefaultsOpen);
@@ -159,7 +156,7 @@ export function useAppState(manifest: Manifest) {
       customVocabPresets: vocab.customVocabPresets,
     },
     profiles.reportStorageResult,
-    unreadable !== "",
+    unreadable,
   );
   useThemeAndTitleSync(themeMode, nav, view, selectedItem.title, profiles.reportStorageResult);
 
