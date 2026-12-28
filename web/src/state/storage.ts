@@ -180,15 +180,18 @@ export function normalizeCustomPresets(raws: readonly unknown[]): VocabPreset[] 
     .filter((preset) => preset.slugs.length > 0);
 }
 
-function keepUnreadableState(raw: string): void {
+function keepUnreadableState(raw: string): string {
   try {
     localStorage.setItem(UNREADABLE_STATE_KEY, raw);
+    return `Your saved data could not be read. A copy is in browser storage under "${UNREADABLE_STATE_KEY}".`;
   } catch {
-    return;
+    return "Your saved data could not be read or copied. Your next change replaces it.";
   }
 }
 
-export function loadPersistedState(): PersistedState {
+export function loadPersistedState(
+  onUnreadable: (message: string) => void = () => {},
+): PersistedState {
   const fallback: PersistedState = {
     selectedSlug: "ablate-agent-text",
     pinned: ["ablate-agent-text", "drain-repository-backlog"],
@@ -229,7 +232,7 @@ export function loadPersistedState(): PersistedState {
         : [],
     };
   } catch {
-    if (raw) keepUnreadableState(raw);
+    if (raw) onUnreadable(keepUnreadableState(raw));
     return fallback;
   }
 }

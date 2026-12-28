@@ -118,19 +118,6 @@ export function buildVocabCompactUrls(docs: readonly VocabDoc[], baseUrl: string
   return parts.join("\n\n").trim();
 }
 
-function matchesVocabCluster(
-  doc: VocabDoc,
-  cluster: string,
-  selectedIds: ReadonlySet<string>,
-  onlyLocal: boolean,
-): boolean {
-  if (onlyLocal && !doc.isLocal) return false;
-  if (cluster === "Local") return Boolean(doc.isLocal);
-  if (cluster === "Selected") return selectedIds.has(doc.slug) || selectedIds.has(doc.id);
-  if (cluster === "All") return true;
-  return doc.cluster === cluster;
-}
-
 function matchesVocabTerms(doc: VocabDoc, terms: readonly string[]): boolean {
   return matchesSearchTerms(
     [doc.title, doc.slug, doc.cluster, doc.summary, ...doc.headings, doc.content],
@@ -138,18 +125,9 @@ function matchesVocabTerms(doc: VocabDoc, terms: readonly string[]): boolean {
   );
 }
 
-export function filterVocabDocs(
-  docs: readonly VocabDoc[],
-  query: string,
-  cluster = "All",
-  selectedIds: ReadonlySet<string> = new Set(),
-  onlyLocal = false,
-): VocabDoc[] {
+export function filterVocabDocs(docs: readonly VocabDoc[], query: string): VocabDoc[] {
   const terms = parseSearchTerms(query);
-  return docs.filter(
-    (doc) =>
-      matchesVocabCluster(doc, cluster, selectedIds, onlyLocal) && matchesVocabTerms(doc, terms),
-  );
+  return docs.filter((doc) => matchesVocabTerms(doc, terms));
 }
 
 export function estimateVocabTokens(docs: readonly VocabDoc[]): number {

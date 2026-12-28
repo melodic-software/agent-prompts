@@ -171,25 +171,13 @@ describe("vocabulary domain helpers", () => {
     });
     const allDocs = [...manifest.vocabularies, localDoc];
 
-    const byBulletTerm = filterVocabDocs(allDocs, "x-height kerning", "All", new Set());
+    const byBulletTerm = filterVocabDocs(allDocs, "x-height kerning");
     assert.ok(byBulletTerm.some((d) => d.slug === "typography"));
-
-    const byLocalOnly = filterVocabDocs(allDocs, "nostro", "All", new Set(), true);
     assert.deepEqual(
-      byLocalOnly.map((d) => d.slug),
+      filterVocabDocs(allDocs, "nostro").map((d) => d.slug),
       ["local-custom"],
     );
-
-    const bySelected = filterVocabDocs(allDocs, "", "Selected", new Set(["typography", "layout"]));
-    assert.deepEqual(
-      bySelected.map((d) => d.slug),
-      ["layout", "typography"],
-    );
-
-    const aiDomain = manifest.vocabDomains.find((d) => d.slug === "ai");
-    assert.ok(aiDomain);
-    const byCluster = filterVocabDocs(allDocs, "", aiDomain.title, new Set());
-    assert.equal(byCluster.length, aiDomain.vocabCount);
+    assert.equal(filterVocabDocs(allDocs, " ").length, allDocs.length);
   });
 
   test("buildRelatedGraph, getRelatedVocabs, getSelectionSuggestions, and getAdjacentDomains use SSOT links", () => {

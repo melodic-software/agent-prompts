@@ -196,12 +196,21 @@ export interface DocLinkTarget {
   readonly id: string;
 }
 
+interface StarterDoc {
+  readonly path: string;
+  readonly content: string;
+}
+
+interface ComposerStarters {
+  readonly standalone: StarterDoc;
+  readonly selfContained: StarterDoc;
+  readonly remoteTask: StarterDoc;
+}
+
 export interface Manifest {
   readonly repo: string;
   readonly headSha: string;
-  readonly standalone: string;
-  readonly selfContained: string;
-  readonly remoteTask: string;
+  readonly composerStarters: ComposerStarters;
   readonly adapters: Readonly<Record<string, AdapterDoc>>;
   readonly prompts: readonly PromptItem[];
   readonly rulesDocs: readonly RuleDoc[];

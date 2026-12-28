@@ -36,5 +36,10 @@
     "3D",
     "XR",
     "Media"
-  ]
+  ],
+  "composerStarters": {
+    "standalone": "standalone-universal",
+    "selfContained": "self-contained",
+    "remoteTask": "remote-fetch-task"
+  }
 }

@@ -1,5 +1,6 @@
 import path from "node:path";
 
+import taxonomy from "../../prompts/taxonomy.json" with { type: "json" };
 import { splitTableRow } from "../src/domain/tableRow.ts";
 
 const STARTERS_DIR = "starters";
@@ -38,4 +39,18 @@ export function readStarters(ctx) {
       sourcePath: RULES_SOURCE_RE.exec(content)?.[1] ?? null,
     };
   });
+}
+
+export function selectComposerStarters(starters) {
+  const select = (slug) => {
+    const starter = starters.find((candidate) => candidate.slug === slug);
+    if (!starter) throw new Error(`prompts/taxonomy.json names an unknown starter: ${slug}`);
+    return { path: starter.starterPath, content: starter.content };
+  };
+  const { standalone, selfContained, remoteTask } = taxonomy.composerStarters;
+  return {
+    standalone: select(standalone),
+    selfContained: select(selfContained),
+    remoteTask: select(remoteTask),
+  };
 }

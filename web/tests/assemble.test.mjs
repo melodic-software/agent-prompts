@@ -125,7 +125,7 @@ describe("prompt assembly", () => {
 
   test("supports local {{PARAM}} substitution and URL-only profile fallback", () => {
     const localItem = {
-      ...createGeneralSessionItem(manifest.headSha),
+      ...createGeneralSessionItem(manifest),
       slug: "local-check",
       kind: "task",
       slot: "Task",
@@ -164,7 +164,7 @@ describe("prompt assembly", () => {
   test("inserts parameter and scope values as written, including dollar signs", () => {
     const value = "$& $$ $' $`";
     const localItem = {
-      ...createGeneralSessionItem(manifest.headSha),
+      ...createGeneralSessionItem(manifest),
       slug: "local-dollar",
       kind: "task",
       isLocal: true,
@@ -176,7 +176,7 @@ describe("prompt assembly", () => {
     const task = assemble(localItem, { paramValues: { "local-dollar": { AMOUNT: value } } });
     assert.ok(task.text.includes(`Price ${value} now.`));
 
-    const general = assemble(createGeneralSessionItem(manifest.headSha), {
+    const general = assemble(createGeneralSessionItem(manifest), {
       overrides: { outputMode: "inline", scope: value },
     });
     assert.ok(general.text.includes(`- \`SCOPE\`: \`${value}\``));
@@ -198,7 +198,7 @@ describe("prompt assembly", () => {
 
   test("compact mode labels a local override as the task when universal rules are off", () => {
     const localItem = {
-      ...createGeneralSessionItem(manifest.headSha),
+      ...createGeneralSessionItem(manifest),
       slug: "local-voice",
       kind: "task",
       slot: "Overrides / Standalone",
@@ -228,7 +228,7 @@ describe("prompt assembly", () => {
   });
 
   test("preserves general-session brief and effective settings in task-only mode", () => {
-    const general = createGeneralSessionItem(manifest.headSha);
+    const general = createGeneralSessionItem(manifest);
     const out = assemble(general, {
       profile: {
         ...createDefaultUniversalProfile(),
@@ -294,7 +294,7 @@ describe("prompt assembly", () => {
     assert.equal((inlineOut.text.match(/^## Overrides$/gm) ?? []).length, 1);
     assert.match(inlineOut.text, /Keep hooks under 3 seconds\./);
 
-    const generalInlineOut = assemble(createGeneralSessionItem(manifest.headSha), {
+    const generalInlineOut = assemble(createGeneralSessionItem(manifest), {
       profile: optInProfile,
       overridesOn: true,
       overrides: { outputMode: "inline" },
@@ -302,7 +302,7 @@ describe("prompt assembly", () => {
     assert.equal((generalInlineOut.text.match(/^## Overrides$/gm) ?? []).length, 1);
     assert.doesNotMatch(generalInlineOut.text, /## Overrides\s*\n+---\s*\n+## Overrides/);
 
-    const universalGeneralOut = assemble(createGeneralSessionItem(manifest.headSha), {
+    const universalGeneralOut = assemble(createGeneralSessionItem(manifest), {
       overrides: { outputMode: "inline" },
     });
     assert.equal((universalGeneralOut.text.match(/^## Overrides$/gm) ?? []).length, 0);
@@ -320,7 +320,7 @@ describe("prompt assembly", () => {
   });
 
   test("honors General session EMPTY_TASK_MODE across apply-to-session, omit, and audit-repo", () => {
-    const general = createGeneralSessionItem(manifest.headSha);
+    const general = createGeneralSessionItem(manifest);
 
     const defaultOut = assemble(general);
     assert.match(
@@ -500,7 +500,7 @@ describe("prompt assembly", () => {
     assert.equal(profile.outputMode, "compact");
     assert.equal(profile.lifecycleStage, "auto");
 
-    const out = assemble(createGeneralSessionItem(manifest.headSha), { profile });
+    const out = assemble(createGeneralSessionItem(manifest), { profile });
     assert.equal(out.effective.outputMode, "compact");
     assert.match(out.text, /- Rules: .*\/prompts\/ROOT\.md/);
     assert.doesNotMatch(out.text, /- Stage module:/);
@@ -508,7 +508,7 @@ describe("prompt assembly", () => {
   });
 
   test("emits stage modules and Stage Context in Compact URLs mode", () => {
-    const out = assemble(createGeneralSessionItem(manifest.headSha), {
+    const out = assemble(createGeneralSessionItem(manifest), {
       overrides: {
         outputMode: "compact",
         lifecycleStage: "design",
@@ -523,7 +523,7 @@ describe("prompt assembly", () => {
   });
 
   test("preserves delivery and context-loading contracts in staged Inline output", () => {
-    const out = assemble(createGeneralSessionItem(manifest.headSha), {
+    const out = assemble(createGeneralSessionItem(manifest), {
       overrides: {
         outputMode: "inline",
         lifecycleStage: "implement",
@@ -533,7 +533,9 @@ describe("prompt assembly", () => {
     });
     assert.match(out.text, /# Operating Rules/);
     assert.doesNotMatch(out.text, /## Read When/);
-    const standaloneModes = /`DELIVERY_MODE`: `[^`]+` (\(.+\))/.exec(manifest.standalone)?.[1];
+    const standaloneModes = /`DELIVERY_MODE`: `[^`]+` (\(.+\))/.exec(
+      manifest.composerStarters.standalone.content,
+    )?.[1];
     assert.ok(standaloneModes, "Expected the delivery modes in the standalone starter");
     assert.ok(out.text.includes(`- \`DELIVERY_MODE\`: \`ask-before-commit\` ${standaloneModes}`));
     assert.match(out.text, /- `CONTEXT_LOADING`: `exhaustive` \(/);
@@ -545,7 +547,7 @@ describe("prompt assembly", () => {
 
   test("a value that looks like a placeholder is kept as typed", () => {
     const item = {
-      ...createGeneralSessionItem(manifest.headSha),
+      ...createGeneralSessionItem(manifest),
       slug: "local-placeholders",
       kind: "task",
       isLocal: true,
@@ -566,7 +568,7 @@ describe("prompt assembly", () => {
       outputMode: "inline",
     };
     const textOf = (extra) =>
-      assemble(createGeneralSessionItem(manifest.headSha), {
+      assemble(createGeneralSessionItem(manifest), {
         overridesOn: true,
         profile: { ...profile, ...extra },
       }).text;
@@ -575,7 +577,7 @@ describe("prompt assembly", () => {
   });
 
   test("composes Custom rule modules without Stage Context in Inline mode", () => {
-    const out = assemble(createGeneralSessionItem(manifest.headSha), {
+    const out = assemble(createGeneralSessionItem(manifest), {
       overrides: {
         outputMode: "inline",
         lifecycleStage: "custom",
@@ -588,7 +590,7 @@ describe("prompt assembly", () => {
   });
 
   test("suppresses stage modules and Stage Context when wrapperOn is false", () => {
-    const out = assemble(createGeneralSessionItem(manifest.headSha), {
+    const out = assemble(createGeneralSessionItem(manifest), {
       overrides: {
         outputMode: "compact",
         wrapperOn: false,
@@ -600,7 +602,7 @@ describe("prompt assembly", () => {
   });
 
   test("exposes active rule docs in Source files except in task-only mode", () => {
-    const general = createGeneralSessionItem(manifest.headSha);
+    const general = createGeneralSessionItem(manifest);
     const stageDocs = resolveStageRuleDocs(manifest, "implement", []);
     const sourceFiles = buildSourceFilesMap(manifest, general, [], stageDocs);
     assert.ok(sourceFiles["references/code-craft.md"]);
@@ -623,7 +625,7 @@ describe("prompt assembly", () => {
   });
 
   test("detects session modification across lifecycleStage and customRuleRefs", () => {
-    const general = createGeneralSessionItem(manifest.headSha);
+    const general = createGeneralSessionItem(manifest);
     const byStage = assemble(general, { overrides: { lifecycleStage: "verify" } });
     assert.equal(byStage.effective.isModifiedFromProfile, true);
 

@@ -166,7 +166,7 @@ describe("agent-prompts CLI compose parity with assemble.ts", () => {
     assert.equal(res.code, EXIT_OK);
     assert.equal(res.stderr, "");
 
-    const generalItem = createGeneralSessionItem(sharedManifest.headSha);
+    const generalItem = createGeneralSessionItem(sharedManifest);
     const expected = buildAssembledPrompt({
       manifest: sharedManifest,
       item: generalItem,

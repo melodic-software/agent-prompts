@@ -31,7 +31,10 @@ export function createDefaultUniversalProfile(): Profile {
   return { id: "universal", name: "Universal", builtin: true, ...createProfileDefaults() };
 }
 
-export function createGeneralSessionItem(headSha: string): PromptItem {
+export function createGeneralSessionItem({
+  headSha,
+  composerStarters: { standalone },
+}: Pick<Manifest, "headSha" | "composerStarters">): PromptItem {
   return {
     slug: GENERAL_SLUG,
     kind: "general",
@@ -43,8 +46,8 @@ export function createGeneralSessionItem(headSha: string): PromptItem {
     sourceLabel: "Built-in starter",
     sourceUrl: "",
     updatedAt: headSha || "latest",
-    primaryFile: "standalone-universal.md",
-    primaryPath: "starters/standalone-universal.md",
+    primaryFile: fileNameOf(standalone.path),
+    primaryPath: standalone.path,
     readmeMd: "",
     promptMd: "",
     verbatimMd: null,
@@ -70,6 +73,8 @@ export function createGeneralSessionItem(headSha: string): PromptItem {
   };
 }
 
+const fileNameOf = (filePath: string): string => filePath.slice(filePath.lastIndexOf("/") + 1);
+
 export function rawBaseUrl(manifest: Manifest, refPin: RefPin): string {
   const ref = refPin === "sha" ? manifest.headSha : "main";
   return `https://raw.githubusercontent.com/${manifest.repo}/${ref}`;
@@ -85,20 +90,10 @@ export function githubBlobUrl(manifest: Manifest, refPin: RefPin, relPath: strin
 }
 
 function buildGeneralSourceFiles(manifest: Manifest): Record<string, SourceFileEntry> {
-  return {
-    "standalone-universal.md": {
-      path: "starters/standalone-universal.md",
-      content: manifest.standalone,
-    },
-    "self-contained.md": {
-      path: "starters/self-contained.md",
-      content: manifest.selfContained,
-    },
-    "remote-fetch-task.md": {
-      path: "starters/remote-fetch-task.md",
-      content: manifest.remoteTask,
-    },
-  };
+  const { standalone, selfContained, remoteTask } = manifest.composerStarters;
+  return Object.fromEntries(
+    [standalone, selfContained, remoteTask].map((starter) => [fileNameOf(starter.path), starter]),
+  );
 }
 
 function buildTaskSourceFiles(item: PromptItem): Record<string, SourceFileEntry> {
