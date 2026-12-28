@@ -287,14 +287,6 @@ test_clean_baseline_and_cursor_pagination() {
     --prompts-dir "$dir/prompts"
 }
 
-test_runs_through_symlink() {
-  local dir
-  dir="$(run_case_dir symlinked-validator)"
-  ln -s "$VALIDATOR" "$dir/check-prompts"
-  VALIDATOR_LINK="$dir/check-prompts" assert_pass "validator started through a symlink finds its helpers" \
-    --prompts-dir "$dir/prompts"
-}
-
 test_vendor_leak_in_prompt() {
   local dir
   dir="$(run_case_dir vendor-leak)"
@@ -942,13 +934,23 @@ test_guides_safety_and_links() {
     --guides-dir "$alt_guides"
 }
 
+test_prompt_miner_unit_tests() {
+  if (cd "$REPO_ROOT" && python3 -m unittest tests/test_mine_prompts.py); then
+    passed=$((passed + 1))
+    printf 'PASS: prompt miner unit tests pass\n'
+  else
+    failed=$((failed + 1))
+    printf 'FAIL: prompt miner unit tests failed\n' >&2
+  fi
+}
+
 main() {
   make_baseline_fixture "$FIXTURE_TEMPLATE"
 
   test_clean_repository
   test_prompt_guards
   test_clean_baseline_and_cursor_pagination
-  test_runs_through_symlink
+  test_runs_through_symlink "$VALIDATOR"
   test_vendor_leak_in_prompt
   test_cursorrules_and_cursor_ide_catch
   test_static_model_tokens
@@ -983,7 +985,7 @@ main() {
   test_guides_safety_and_links
   test_cards_slice_validation
   test_kernel_validation "$REPO_ROOT"
-  test_prompt_miner_unit_tests "$REPO_ROOT"
+  test_prompt_miner_unit_tests
   test_preloader_fails_closed
   test_pre_pr_check_node_version_guard "$REPO_ROOT" "$TMP_ROOT"
 

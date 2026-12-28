@@ -1,16 +1,5 @@
 # shellcheck shell=bash
 
-test_prompt_miner_unit_tests() {
-  local repo_root="$1"
-  if (cd "$repo_root" && python3 -m unittest tests/test_mine_prompts.py); then
-    passed=$((passed + 1))
-    printf 'PASS: prompt miner unit tests pass\n'
-  else
-    failed=$((failed + 1))
-    printf 'FAIL: prompt miner unit tests failed\n' >&2
-  fi
-}
-
 assert_pre_pr_node_version_result() {
   local repo_root="$1" tmp_root="$2" label="$3" mock_version="$4" expected_rc="$5"
   local bin_dir="$tmp_root/pre-pr-node-$label"
