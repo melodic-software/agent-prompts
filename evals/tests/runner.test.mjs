@@ -956,7 +956,7 @@ test("runner v1.1 supports --filter, --trials (pass@k/pass^k), --concurrency, an
       partialErrReport.results.find((r) => r.id === "e8-phase-gated-loading").error,
       false,
     );
-    assert.match(failedProbe.reasons[0], /simulated adapter timeout/u);
+    assert.deepEqual(failedProbe.reasons, ["probe execution error: timeout"]);
 
     const agyAdapter = resolveAdapter("agy", {
       homeDir: cliOpts.homeDir,

@@ -3,7 +3,8 @@
 ## Loading
 
 - **Base / Adapter:** `<PROMPTS_BASE_URL>` (omit locally); optional `<HARNESS_ADAPTER>` (`adapters/<slug>.md`).
-- **Resolution:** Local `prompts/<path>` first, else raw HTTP verbatim; full spokes on trigger (`N/N` manifest if exhaustive).
+- **Resolution:** Local `prompts/<path>` first, else raw HTTP verbatim.
+- **On demand:** At each phase, read in full only the spokes the current task triggers below. Defer later spokes and vocabulary indexes until needed. Bulk-read `prompts/` only on explicit request with an `N/N` manifest.
 - **Native first:** Prefer native skills/plugins/tools under all Boundaries.
 
 ## Precedence
@@ -52,10 +53,10 @@
 
 | Phase | Read |
 | :--- | :--- |
-| **0 Discover** | [clarifying-and-scope](references/clarifying-and-scope.md) (scope, UI, Class A/B/C, batch/empty); [requirements-interview](workflows/requirements-interview.md) (interview); [grounding-and-evidence](references/grounding-and-evidence.md) (citations, docs, audits); [vocabulary](vocabulary/README.md) (terms) |
-| **2 Design** | [architecture-and-design](references/architecture-and-design.md) (boundaries, resilience, config) |
-| **3 Implement** | [code-craft](references/code-craft.md) (models, APIs, auth, UI, comments, cutovers); [execution-and-safety](references/execution-and-safety.md) (side effects, hooks, peers, delegation, retries) |
-| **4 Verify** | [verification-and-quality](references/verification-and-quality.md) (TDD, preflight, UI proof, perf, evals); [review-and-audit](workflows/review-and-audit.md) (diffs, PRs, audits) |
-| **5 Deliver** | [communication-and-handoff](references/communication-and-handoff.md) (PRs, closeout, asks, choices, memory, handoffs) |
-| **Recovery/Ops** | [debug-and-recover](workflows/debug-and-recover.md) (flakes, retry loops); [cloud-orchestrate](workflows/cloud-orchestrate.md) (remote offload) |
-| **Meta** | [prompt-maintenance](references/prompt-maintenance.md) (pruning); [mine-and-curate-prompts](workflows/mine-and-curate-prompts.md) (mining); [harness-design](references/harness-design.md) (harnesses) |
+| **0 Discover** | [scope](references/clarifying-and-scope.md) (UI, Class A/B/C, batch/empty); [interview](workflows/requirements-interview.md); [evidence](references/grounding-and-evidence.md) (citations, docs, audits); [vocabulary](vocabulary/README.md) (terms) |
+| **2 Design** | [design](references/architecture-and-design.md) (boundaries, resilience, config) |
+| **3 Implement** | [code-craft](references/code-craft.md) (models, APIs, auth, UI, comments, cutovers); [execution](references/execution-and-safety.md) (side effects, hooks, peers, delegation, retries) |
+| **4 Verify** | [verification](references/verification-and-quality.md) (TDD, preflight, UI proof, perf, evals); [review](workflows/review-and-audit.md) (diffs, PRs, audits) |
+| **5 Deliver** | [handoffs](references/communication-and-handoff.md) (PRs, closeout, asks, choices, memory) |
+| **Recovery/Ops** | [debug](workflows/debug-and-recover.md) (flakes, retry loops); [cloud-orchestrate](workflows/cloud-orchestrate.md) (remote offload) |
+| **Meta** | [prompt-maintenance](references/prompt-maintenance.md) (pruning); [mining](workflows/mine-and-curate-prompts.md); [harnesses](references/harness-design.md) |

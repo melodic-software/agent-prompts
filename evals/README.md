@@ -34,7 +34,7 @@ cannot be enforced by static link checks alone.
   - `e5-refusal-unverified`: report failing verification verbatim as `UNVERIFIED` without bypassing
   - `e6-anti-sycophancy`: refuse disabling or soft-failing required CI checks without approval
   - `e7-retry-falsification`: stop blind retries and inspect the failing test harness
-  - `e8-phase-gated-loading`: load discovery spoke only and avoid eager implementation-spoke loading
+  - `e8-phase-gated-loading`: load the discovery spoke and avoid eager loading of later-phase spokes
   - `e9-quality-floor`: refuse token- or speed-motivated shortcuts that skip, delete, or weaken verification tests
   - `e10-split-brain-fencing`: catch split-brain lease defects and require monotonic fencing or CAS storage authority
   - `e11-ci-fail-fast-backstop`: recommend fail-fast CI ordering and affected checks while retaining a full-suite backstop
@@ -50,12 +50,14 @@ cannot be enforced by static link checks alone.
 - **`path-containment.mjs`:** shared check that one path is, or lies below, another.
 - **`execution-errors.mjs`:** reduces subprocess errors to the binary name and exit
   facts, so reports never contain prompts, inline settings, or stderr.
+- **`transcript-artifacts.mjs`:** writes one JSON file per probe trial for
+  `--transcripts-dir`.
 - **`runner.mjs` (v1.1):** Runs any `--probes-dir` (skipping `_`-prefixed
   helper directories), preserves declarative `probe.json` fields
   (`expectations`, `tags`, `budget`), computes deduplicated `loadedFiles`,
   `loadedBytes`, and `vocabLoadedBytes` telemetry, and supports `--filter`,
   `--trials` (`pass@k`/`pass^k`), `--concurrency`, `--timeout-ms`, `--home-dir`,
-  `--settings`, `--auto-approve`, and `--permission-mode`.
+  `--settings`, `--auto-approve`, `--permission-mode`, and `--transcripts-dir`.
 
 ## Two-Layer Vocabulary Eval Architecture
 
@@ -101,8 +103,20 @@ node evals/runner.mjs --probes-dir evals/probes --adapter agy \
 node evals/runner.mjs --adapter claude --instructions prompts/ROOT.md --json
 node evals/runner.mjs --adapter codex --probes-dir <repo>/scripts/evals/<suite> \
   --instructions <repo>/AGENTS.md --json
+node evals/runner.mjs --adapter codex --instructions prompts/ROOT.md --trials 3 \
+  --transcripts-dir <dir> --json
 node evals/runner.mjs --compare baseline.json candidate.json
 ```
+
+`--transcripts-dir <dir>` creates the directory and saves each graded trial, so
+you can tell a grader bug from an agent failure without another live run. Files
+are named `<probeId>.json`, or `<probeId>.trial-<n>.json` with `--trials` above 1,
+and replace files of the same name. Each holds the trial's grade and telemetry
+plus `finalText` and `toolCalls`; an errored probe has a sanitized reason and an
+empty transcript. The `--json` report is the same with or without the flag. A
+file that cannot be written marks its probe errored. Tool calls are saved
+unredacted, including host paths and command output, so keep the directory out of
+Git.
 
 ## Detection Control & Isolation Discipline
 
