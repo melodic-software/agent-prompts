@@ -228,8 +228,8 @@ export function VocabularyView(props: VocabularyViewProps) {
             type="button"
             className="vocab-mode-tab"
             title="Single-session task bundles for audits, sweeps, and focused craft"
-            aria-pressed={!inspectingDoc && vocab.vocabMode === "packages"}
-            onClick={() => vocab.setVocabMode("packages")}
+            aria-pressed={!inspectingDoc && vocab.vocabMode === "presets"}
+            onClick={() => vocab.setVocabMode("presets")}
           >
             Presets <span className="mode-count tabular">{allPresets.length}</span>
           </button>

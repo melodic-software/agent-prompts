@@ -168,7 +168,7 @@ export function useAppState(manifest: Manifest) {
   const currentRoute = deriveAppRoute({
     nav,
     view,
-    selectedSlug,
+    selectedSlug: selectedItem.slug,
     selectedRuleId: docs.selectedRuleId,
     activeRuleSection: docs.activeRuleSection,
     activeGuideId: docs.activeGuideId,
@@ -366,10 +366,16 @@ export function useAppState(manifest: Manifest) {
     setSessionOverrides((prev) => ({ ...prev, ...patch }));
   const resetSession = () => {
     const prev = sessionOverrides;
+    const { slug } = selectedItem;
+    const { DELIVERY_MODE: savedMode, ...otherParams } = paramValues[slug] ?? {};
     setSessionOverrides(EMPTY_SESSION_OVERRIDES);
+    if (savedMode !== undefined) setParamValues((p) => ({ ...p, [slug]: otherParams }));
     showToast(
       "Reset to profile defaults",
-      undoToast(() => setSessionOverrides(prev)),
+      undoToast(() => {
+        if (savedMode !== undefined) setParam(slug, "DELIVERY_MODE", savedMode);
+        setSessionOverrides(prev);
+      }),
     );
   };
 

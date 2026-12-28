@@ -1,4 +1,8 @@
-import { CONTEXT_LOADING_MODES, DELIVERY_MODES } from "../../web/src/domain/effectiveSettings.ts";
+import {
+  CONTEXT_LOADING_MODES,
+  DELIVERY_MODES,
+  OUTPUT_MODES,
+} from "../../web/src/domain/effectiveSettings.ts";
 import { LIFECYCLE_STAGE_SPECS } from "../../web/src/domain/lifecycleStages.ts";
 import {
   CLI_NAME,
@@ -8,7 +12,6 @@ import {
   DEFAULT_VOCAB_FORMAT,
   FLAGS,
   LIST_KINDS,
-  OUTPUT_MODES,
   REF_PINS,
   VOCAB_FORMATS,
 } from "./constants.ts";

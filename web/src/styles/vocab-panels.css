@@ -1,16 +1,16 @@
-.vocab-packages-view {
+.vocab-presets-view {
   display: flex;
   flex-direction: column;
   gap: 24px;
 }
 
-.pkg-section {
+.vocab-preset-section {
   display: flex;
   flex-direction: column;
   gap: 12px;
 }
 
-.pkg-section-title {
+.vocab-preset-section-title {
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -18,19 +18,19 @@
   flex-wrap: wrap;
 }
 
-.pkg-section-title h2 {
+.vocab-preset-section-title h2 {
   margin: 0;
   font-size: 1rem;
   font-weight: 700;
 }
 
-.pkg-grid {
+.vocab-preset-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
   gap: 16px;
 }
 
-.pkg-card {
+.vocab-preset-card {
   background: var(--surface);
   border: var(--hairline) solid var(--border-card);
   border-radius: var(--radius-md);
@@ -42,35 +42,35 @@
   min-width: 0;
 }
 
-.pkg-card.active-pkg {
+.vocab-preset-card.active-preset {
   border: 2px solid var(--accent);
   background: var(--selected-bg);
 }
 
-.pkg-head {
+.vocab-preset-head {
   display: flex;
   justify-content: space-between;
   align-items: flex-start;
   gap: 10px;
 }
 
-.pkg-head h3 {
+.vocab-preset-head h3 {
   margin: 0;
   font-size: 1.02rem;
 }
 
-.pkg-metrics {
+.vocab-preset-metrics {
   margin-top: 3px;
 }
 
-.pkg-head-right {
+.vocab-preset-head-right {
   display: flex;
   align-items: center;
   gap: 6px;
   flex-shrink: 0;
 }
 
-.pkg-status {
+.vocab-preset-status {
   font-family: var(--mono);
   font-size: 0.72rem;
   padding: 2px 8px;
@@ -80,18 +80,18 @@
   font-weight: 650;
 }
 
-.pkg-delete-btn {
+.vocab-preset-delete-btn {
   width: 28px;
   height: 28px;
 }
 
-.pkg-chips {
+.vocab-preset-chips {
   display: flex;
   flex-wrap: wrap;
   gap: 6px;
 }
 
-.pkg-chip {
+.vocab-preset-chip {
   border: 1px solid var(--dom-bd, var(--border-card));
   background: var(--dom-bg, var(--surface-subtle));
   color: var(--dom-ink, var(--ink));
@@ -101,11 +101,11 @@
   font-weight: 600;
 }
 
-.pkg-chip-static {
+.vocab-preset-chip-static {
   cursor: default;
 }
 
-.pkg-foot {
+.vocab-preset-foot {
   margin-top: auto;
   padding-top: 10px;
   border-top: 1px solid var(--border);
@@ -116,7 +116,7 @@
   flex-wrap: wrap;
 }
 
-.pkg-foot-primary {
+.vocab-preset-foot-primary {
   display: flex;
   gap: 8px;
   flex-wrap: wrap;
@@ -499,7 +499,7 @@
 @media (max-width: 680px) {
   .domain-cards-grid,
   .vocab-cards-grid,
-  .pkg-grid {
+  .vocab-preset-grid {
     grid-template-columns: 1fr;
   }
 

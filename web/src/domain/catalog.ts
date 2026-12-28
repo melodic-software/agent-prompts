@@ -131,7 +131,12 @@ function listEntries(manifest: Manifest): readonly CatalogEntry[] {
   ];
 }
 
+export function hasCommit({ headSha }: Pick<Manifest, "headSha">): boolean {
+  return /^[0-9a-f]{7,40}$/.test(headSha);
+}
+
 export function buildCatalog(manifest: Manifest): Catalog {
+  if (!hasCommit(manifest)) throw new Error("Cannot pin the catalog: no Git commit found.");
   const rawBase = rawBaseUrl(manifest, "sha");
   const pageBase = defaultPagesBaseUrl(manifest.repo);
   return {

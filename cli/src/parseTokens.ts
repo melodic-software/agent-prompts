@@ -1,4 +1,4 @@
-import { CONTEXT_LOADING_MODES } from "../../web/src/domain/effectiveSettings.ts";
+import { CONTEXT_LOADING_MODES, OUTPUT_MODES } from "../../web/src/domain/effectiveSettings.ts";
 import type {
   ContextLoading,
   OutputMode,
@@ -11,7 +11,6 @@ import {
   FLAGS,
   LIST_KINDS,
   type ListKind,
-  OUTPUT_MODES,
   REF_PINS,
   VOCAB_FORMATS,
 } from "./constants.ts";
@@ -90,8 +89,10 @@ export function consumeOptionValue(
     return inlineValue;
   }
   const next = cursor.argv[cursor.index + 1];
-  if (next === undefined || next.startsWith("-")) {
-    throw usageError(`Option ${flag} requires a value.`);
+  if (next === undefined || /^-\S/.test(next)) {
+    throw usageError(
+      `Option ${flag} requires a value. Write ${flag}=<value> if it starts with "-".`,
+    );
   }
   if (!next) {
     throw usageError(`Option ${flag} requires a non-empty value.`);

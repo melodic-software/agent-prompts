@@ -255,6 +255,22 @@ describe("using the page", { concurrency: true }, () => {
     assert.deepEqual(errors, []);
   });
 
+  test("shows a message above an open dialog", async (t) => {
+    const { page, errors } = await openPage(t, { hash: "#/prompts/general" });
+    await page.getByTestId("profile-trigger").click();
+    await page.getByRole("button", { name: "Edit defaults…" }).click();
+    const dialog = page.locator("dialog[open]");
+    await dialog.waitFor();
+    await dialog.locator('input[type="file"]').setInputFiles({
+      name: "broken.json",
+      mimeType: "application/json",
+      buffer: Buffer.from("not JSON"),
+    });
+    await dialog.locator("button", { hasText: "Import JSON" }).click();
+    await page.locator(".toast.show:popover-open").waitFor({ timeout: 5000 });
+    assert.deepEqual(errors, []);
+  });
+
   test("adds the organization's profile only after it is turned on", {
     skip: PAGE_URL ? "the published page names its own organization" : false,
   }, async (t) => {

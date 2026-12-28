@@ -173,10 +173,14 @@ export function useProfilesState(options: {
     showToast(`Saved defaults for "${updated.name}"`);
   }
 
+  function returnToUniversal() {
+    setActiveProfileId("universal");
+    onResetSession();
+  }
+
   function deleteProfile(profileId: string) {
     setCustomProfiles((prev) => prev.filter((p) => p.id !== profileId));
-    if (activeProfileId === profileId) setActiveProfileId("universal");
-    onResetSession();
+    if (activeProfileId === profileId) returnToUniversal();
     showToast("Profile deleted");
   }
 
@@ -186,13 +190,13 @@ export function useProfilesState(options: {
     if (next && optInOrgProfile) {
       announcedOptInRef.current = true;
       setActiveProfileId(optInOrgProfile.id);
+      onResetSession();
     } else {
       announcedOptInRef.current = false;
       setOptInOrgBody("");
-      if (activeProfileId === optInOrgProfile?.id) setActiveProfileId("universal");
+      if (activeProfileId === optInOrgProfile?.id) returnToUniversal();
       showToast("Opt-in organization profile disabled");
     }
-    onResetSession();
   }
 
   function selectProfile(id: string) {

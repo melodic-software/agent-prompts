@@ -44,7 +44,6 @@ interface LocalVocabFooterProps {
   readonly existing: VocabDoc | null;
   readonly validationError: string;
   readonly confirmDelete: boolean;
-  readonly canSubmit: boolean;
   readonly onRequestDelete: () => void;
   readonly onCancelDelete: () => void;
   readonly onConfirmDelete: (slug: string) => void;
@@ -55,7 +54,6 @@ function LocalVocabFooter({
   existing,
   validationError,
   confirmDelete,
-  canSubmit,
   onRequestDelete,
   onCancelDelete,
   onConfirmDelete,
@@ -117,7 +115,7 @@ function LocalVocabFooter({
           <button type="button" className="btn btn-secondary" onClick={onCancel}>
             Cancel
           </button>
-          <button type="submit" className="btn btn-primary" disabled={!canSubmit}>
+          <button type="submit" className="btn btn-primary">
             Save list
           </button>
         </div>
@@ -165,7 +163,6 @@ export function LocalVocabDialog(props: LocalVocabDialogProps) {
 
   const trimmedTitle = title.trim();
   const trimmedBody = body.trim();
-  const canSubmit = Boolean(trimmedTitle && trimmedBody);
   const titleInvalid = Boolean(validationError && !trimmedTitle);
   const bodyInvalid = Boolean(validationError && !trimmedBody);
 
@@ -298,7 +295,6 @@ export function LocalVocabDialog(props: LocalVocabDialogProps) {
             existing={existing}
             validationError={validationError}
             confirmDelete={confirmDelete}
-            canSubmit={canSubmit}
             onRequestDelete={() => setConfirmDelete(true)}
             onCancelDelete={() => setConfirmDelete(false)}
             onConfirmDelete={(slug) => {

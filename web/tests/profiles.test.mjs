@@ -15,7 +15,7 @@ import {
   loadPersistedState,
   savePersistedState,
 } from "../src/state/storage.ts";
-import { findPrompt } from "./support.mjs";
+import { findPrompt, manifest } from "./support.mjs";
 
 const DELIVERY_MODES = ["ask-before-merge", "end-to-end", "ask-before-commit", "read-only"];
 const INVALID_DELIVERY_MODES = ["yolo", "", null, 7, undefined];
@@ -88,6 +88,12 @@ describe("saved profiles", () => {
     }
   });
 
+  test("saved data that cannot be read is kept under another key", () => {
+    localStorage.setItem("agent_prompts_state_v1", "{broken");
+    assert.equal(loadPersistedState().activeProfileId, "universal");
+    assert.equal(localStorage.getItem("agent_prompts_state_v1_unreadable"), "{broken");
+  });
+
   for (const [label, restore] of RESTORE_PATHS) {
     test(`${label} keeps a custom profile custom and asking before merge`, async () => {
       const { customProfiles } = await restore({ customProfiles: [NEW_PROFILE] });
@@ -124,6 +130,24 @@ describe("saved profiles", () => {
         assert.equal(restored.universalProfile.deliveryMode, "ask-before-merge");
         assert.equal(restored.customProfiles[0].deliveryMode, "ask-before-merge");
       }
+    });
+
+    test(`${label} keeps the valid entries beside damaged ones`, async () => {
+      const slugs = [manifest.vocabularies[0].slug];
+      const restored = await restore({
+        universalProfile: { body: null, url: null, defaultScope: null, outputMode: "loud" },
+        customProfiles: [null, NEW_PROFILE, { name: "No ID" }],
+        localVocabs: [null, { slug: "local-x-1", title: "X", content: "# X\n\n- term" }],
+        customVocabPresets: [null, { id: "custom-x", name: "X", slugs }],
+      });
+      const { universalProfile } = restored;
+      assert.deepEqual(universalProfile, createDefaultUniversalProfile());
+      assert.deepEqual(
+        [restored.customProfiles, restored.localVocabs, restored.customVocabPresets].map((list) =>
+          list.map((entry) => entry.id),
+        ),
+        [["custom-1"], ["local-x-1"], ["custom-x"]],
+      );
     });
 
     test(`${label} repairs or drops damaged local prompts`, async () => {

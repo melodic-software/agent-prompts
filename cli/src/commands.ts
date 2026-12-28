@@ -1,6 +1,6 @@
 import { buildAssembledPrompt, EMPTY_SESSION_OVERRIDES } from "../../web/src/domain/assemble.ts";
 import { composeCombinedCards } from "../../web/src/domain/cards.ts";
-import { buildCatalog } from "../../web/src/domain/catalog.ts";
+import { buildCatalog, hasCommit } from "../../web/src/domain/catalog.ts";
 import {
   createDefaultUniversalProfile,
   createGeneralSessionItem,
@@ -99,13 +99,17 @@ function resolveStrictCardSlugs(manifest: Manifest, slugs: readonly string[]): r
   return Array.from(new Set(slugs));
 }
 
+function requireCommit(manifest: Manifest): void {
+  if (!hasCommit(manifest)) {
+    throw runtimeError("Cannot pin URLs: no Git commit found in this checkout.");
+  }
+}
+
 export function executeExportCatalogCommand(
   manifest: Manifest,
   warn: (message: string) => void,
 ): string {
-  if (!/^[0-9a-f]{7,40}$/.test(manifest.headSha)) {
-    throw runtimeError("Cannot pin the catalog: no Git commit found in this checkout.");
-  }
+  requireCommit(manifest);
   warnIfPlaceholderRepo(manifest, warn);
   return formatCatalog(buildCatalog(manifest));
 }
@@ -241,6 +245,7 @@ export function executeComposeCommand(
   });
 
   if (assembled.effective.outputMode === "compact") {
+    if (cmd.refPin === "sha") requireCommit(manifest);
     warnIfPlaceholderRepo(manifest, warn, `${FLAGS.MODE} inline`);
   }
 
@@ -268,6 +273,7 @@ export function executeVocabCommand(
       text = buildVocabDiagnosticPrompt(docs);
       break;
     case "urls":
+      if (cmd.refPin === "sha") requireCommit(manifest);
       warnIfPlaceholderRepo(manifest, warn, `${FLAGS.FORMAT} terms`);
       text = buildVocabCompactUrls(docs, rawBaseUrl(manifest, cmd.refPin));
       break;

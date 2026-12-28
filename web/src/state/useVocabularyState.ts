@@ -171,12 +171,12 @@ export function useVocabularyState(options: {
   function setVocabMode(mode: VocabViewMode) {
     enterMode(mode);
     if (mode === "flows") setActiveFlowId(null);
-    if (mode === "packages") resetPresetFilters("all");
+    if (mode === "presets") resetPresetFilters("all");
     if (mode === "domains" || mode === "all") resetListFilters();
     scrollWindowToTop();
   }
   function openPresetsForDomain(domainSlug: string) {
-    enterMode("packages");
+    enterMode("presets");
     resetPresetFilters(domainSlug);
     scrollWindowToTop();
   }

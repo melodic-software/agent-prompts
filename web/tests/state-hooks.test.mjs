@@ -265,6 +265,30 @@ describe("state hooks", () => {
     assert.equal(hook.current.visible, false);
   });
 
+  test("deleting an unused profile keeps the session's settings", async () => {
+    const mine = { ...createDefaultUniversalProfile(), builtin: false };
+    let resets = 0;
+    const hook = await renderHook(() =>
+      useProfilesState({
+        initial: {
+          ...loadPersistedState(),
+          customProfiles: ["a", "b"].map((id) => ({ ...mine, id })),
+          activeProfileId: "a",
+        },
+        onResetSession: () => {
+          resets += 1;
+        },
+        showToast: () => {},
+        optInOrgUrl: "",
+        optInOrgName: "",
+      }),
+    );
+    await act(() => hook.current.deleteProfile("b"));
+    assert.deepEqual([hook.current.activeProfileId, resets], ["a", 0]);
+    await act(() => hook.current.deleteProfile("a"));
+    assert.deepEqual([hook.current.activeProfileId, resets], ["universal", 1]);
+  });
+
   test("new, attached, and bound items open the Composer", async () => {
     const hook = await renderHook(() => useAppState(manifest));
     const leaveComposer = () =>
@@ -512,7 +536,7 @@ describe("state hooks", () => {
     const env = installRoutingFakes(t, `#/vocabulary/presets?preset=${preset.id}`);
     const hook = await renderHook(() => useAppState(manifest));
     assert.equal(hook.current.nav, "vocabulary");
-    assert.equal(hook.current.vocab.vocabMode, "packages");
+    assert.equal(hook.current.vocab.vocabMode, "presets");
     assert.equal(hook.current.vocab.activePresetId, preset.id);
     assert.ok(env.scrolled.some((entry) => entry.target === `[data-preset-id="${preset.id}"]`));
   });
@@ -539,6 +563,16 @@ describe("state hooks", () => {
     await act(() => hook.current.resetSession());
     assert.equal(hook.current.sessionOverrides.harness, null);
     await act(() => hook.current.toast.action.onAction());
+    assert.equal(hook.current.sessionOverrides.harness, "codex");
+
+    const task = "drain-repository-backlog";
+    await act(() => hook.current.setSelectedSlug(task));
+    await act(() => hook.current.setParam(task, "DELIVERY_MODE", "read-only"));
+    await act(() => hook.current.resetSession());
+    assert.equal(hook.current.paramValues[task].DELIVERY_MODE, undefined);
+    assert.equal(hook.current.paramValues[task].SCOPE, "web/");
+    await act(() => hook.current.toast.action.onAction());
+    assert.equal(hook.current.paramValues[task].DELIVERY_MODE, "read-only");
     assert.equal(hook.current.sessionOverrides.harness, "codex");
 
     await act(() =>

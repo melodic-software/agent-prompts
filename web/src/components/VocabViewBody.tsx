@@ -5,7 +5,7 @@ import { VocabDomainDetail } from "./VocabDomainDetail.tsx";
 import { VocabDomainsLanding } from "./VocabDomainsLanding.tsx";
 import { VocabGuidedFlowsView } from "./VocabGuidedFlowsView.tsx";
 import { VocabInspector } from "./VocabInspector.tsx";
-import { VocabPackagesView } from "./VocabPackagesView.tsx";
+import { VocabPresetsView } from "./VocabPresetsView.tsx";
 import type { VocabOrchestrateTarget, VocabularyViewProps } from "./vocabViewContracts.ts";
 
 interface VocabViewBodyProps {
@@ -140,7 +140,7 @@ export function VocabViewBody(props: VocabViewBodyProps) {
         onOnlySelectedChange={vocab.setVocabOnlySelected}
         onSearchChange={vocab.setVocabSearch}
         onDensityChange={vocab.setVocabDensity}
-        onViewPackages={() => vocab.openPresetsForDomain(activeDomain.slug)}
+        onViewPresets={() => vocab.openPresetsForDomain(activeDomain.slug)}
         onOpenRecommend={onOpenRecommend}
         onToggleSelect={vocab.toggleVocabSelection}
         onInspect={onInspect}
@@ -210,7 +210,7 @@ export function VocabViewBody(props: VocabViewBodyProps) {
   }
 
   return (
-    <VocabPackagesView
+    <VocabPresetsView
       domains={manifest.vocabDomains}
       allVocabs={allVocabs}
       vocabBySlug={vocabBySlug}
@@ -227,9 +227,9 @@ export function VocabViewBody(props: VocabViewBodyProps) {
       onPresetSearchChange={vocab.setPresetSearch}
       onPresetTypeChange={vocab.setPresetType}
       onActivePresetChange={vocab.setActivePresetId}
-      onSelectPackage={vocab.applyPreset}
-      onAddPackage={vocab.addPresetToSelection}
-      onAttachPackage={viewProps.onAttachToComposer}
+      onSelectPreset={vocab.applyPreset}
+      onAddPreset={vocab.addPresetToSelection}
+      onAttachPreset={viewProps.onAttachToComposer}
       onDeleteCustomPreset={vocab.deleteCustomPreset}
       onCopyText={viewProps.onCopyText}
       onInspect={onInspect}

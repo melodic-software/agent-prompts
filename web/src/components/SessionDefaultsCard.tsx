@@ -231,7 +231,7 @@ export function SessionDefaultsCard(props: SessionDefaultsCardProps) {
                 <button type="button" className="btn btn-quiet btn-sm" onClick={onResetSession}>
                   Reset to profile
                 </button>
-                {activeProfile.optInDeploy ? null : (
+                {activeProfile.optInDeploy || !effective.canSaveToProfile ? null : (
                   <button
                     type="button"
                     className="btn btn-secondary btn-sm"

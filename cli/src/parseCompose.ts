@@ -2,6 +2,7 @@ import {
   CONTEXT_LOADING_MODES,
   DELIVERY_MODES,
   isDeliveryMode,
+  OUTPUT_MODES,
 } from "../../web/src/domain/effectiveSettings.ts";
 import { isLifecycleStage, LIFECYCLE_STAGE_SPECS } from "../../web/src/domain/lifecycleStages.ts";
 import type {
@@ -11,7 +12,7 @@ import type {
   OutputMode,
   RefPin,
 } from "../../web/src/domain/types.ts";
-import { DEFAULT_REF_PIN, FLAGS, OUTPUT_MODES } from "./constants.ts";
+import { DEFAULT_REF_PIN, FLAGS } from "./constants.ts";
 import { usageError } from "./errors.ts";
 import {
   consumeOptionValue,

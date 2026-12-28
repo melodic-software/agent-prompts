@@ -55,7 +55,7 @@ export function renderParameterizedBody(
   }
 
   let inParams = false;
-  let result = raw
+  return raw
     .split("\n")
     .map((ln) => {
       if (ln.startsWith("## ")) {
@@ -70,10 +70,9 @@ export function renderParameterizedBody(
       }
       return ln;
     })
-    .join("\n");
-
-  for (const [key, value] of valueMap) result = result.replaceAll(`{{${key}}}`, () => value);
-  return result.trim();
+    .join("\n")
+    .replace(/\{\{([A-Z0-9_]+)\}\}/g, (placeholder, key) => valueMap.get(key) ?? placeholder)
+    .trim();
 }
 
 const DEFAULT_GENERAL_EMPTY_TASK_DIRECTIVE =

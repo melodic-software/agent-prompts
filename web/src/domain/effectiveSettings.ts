@@ -3,6 +3,7 @@ import type {
   ContextLoading,
   DeliveryMode,
   EffectiveSettings,
+  OutputMode,
   ParamValuesMap,
   Profile,
   PromptItem,
@@ -30,6 +31,7 @@ export const DELIVERY_MODES: readonly DeliveryMode[] = [
   "read-only",
 ];
 
+export const OUTPUT_MODES: readonly OutputMode[] = ["compact", "inline", "task-only"];
 export const CONTEXT_LOADING_MODES: readonly ContextLoading[] = ["progressive", "exhaustive"];
 
 export function isDeliveryMode(value: unknown): value is DeliveryMode {
@@ -47,7 +49,7 @@ function isReadOnlyTask(item: PromptItem, paramValues: ParamValuesMap): boolean 
 type DeliverySetting = Pick<EffectiveSettings, "deliveryMode" | "deliverySource">;
 type ProfileSettings = Omit<
   EffectiveSettings,
-  "deliverySource" | "refPin" | "isModifiedFromProfile"
+  "deliverySource" | "refPin" | "isModifiedFromProfile" | "canSaveToProfile"
 >;
 
 function resolveDefaultDelivery(
@@ -89,7 +91,7 @@ function resolveDeliverySetting(
   return fallback;
 }
 
-function isModifiedFrom(
+function differsFromDefaults(
   defaults: ProfileSettings,
   resolved: ProfileSettings,
   sessionOverrides: SessionOverrides,
@@ -110,8 +112,7 @@ function isModifiedFrom(
     resolved.harness !== defaults.harness ||
     resolved.voiceSteOn !== defaults.voiceSteOn ||
     !sameStringList(resolved.vocabSlugs, defaults.vocabSlugs) ||
-    explicitVocabsInTaskOnly ||
-    sessionOverrides.refPin !== "main"
+    explicitVocabsInTaskOnly
   );
 }
 
@@ -150,7 +151,14 @@ export function resolveEffectiveSettings(
 
   return {
     ...resolved,
-    isModifiedFromProfile: isModifiedFrom(defaults, resolved, sessionOverrides),
+    isModifiedFromProfile:
+      differsFromDefaults(defaults, resolved, sessionOverrides) ||
+      sessionOverrides.refPin !== "main",
+    canSaveToProfile: differsFromDefaults(
+      defaults,
+      { ...resolved, deliveryMode: sessionOverrides.deliveryMode ?? defaults.deliveryMode },
+      sessionOverrides,
+    ),
   };
 }
 

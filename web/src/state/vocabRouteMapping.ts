@@ -135,7 +135,7 @@ export function applyVocabRouteKind(route: VocabRoute, deps: VocabRouteApplyDeps
     deps.enterMode("all");
     deps.resetListFilters(route);
   } else {
-    deps.enterMode("packages");
+    deps.enterMode("presets");
     deps.resetPresetFilters(route.domain, route.presetId);
   }
 }
