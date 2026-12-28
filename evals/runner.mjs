@@ -38,6 +38,7 @@ import {
 import { compareSuites, passAtK, passPowerK, wilsonInterval } from "./graders/llm-judge.mjs";
 import { computePromptLoadedMetrics } from "./graders/vocabulary.mjs";
 import { createTranscriptRecorder } from "./transcript-artifacts.mjs";
+import { renderUsage } from "./usage.mjs";
 
 const execFileAsync = promisify(execFile);
 const THIS_DIR = dirname(fileURLToPath(import.meta.url));
@@ -613,37 +614,12 @@ export function parseCliArgs(argv) {
   return opts;
 }
 
-const USAGE = `Usage: node evals/runner.mjs [options]
-
-Options:
-  --probes-dir <dir>         Directory containing probe subdirectories (default: evals/probes)
-  --adapter <name>           AgentRunner adapter: mock|agy|claude|codex|gemini (default: mock)
-  --model <slug>             Optional model override forwarded to CLI adapters
-  --effort <level>           Optional reasoning effort forwarded to supported CLI adapters (agy, claude, codex)
-  --timeout-ms <ms>          Per-probe timeout budget in milliseconds (default: ${DEFAULT_TIMEOUT_MS})
-  --instructions <path>      Standing instruction file to evaluate (e.g. prompts/ROOT.md)
-  --control <mode>           treatment|stripped (default: treatment)
-  --mock-fixtures <path>     JSON fixture map for the offline mock adapter
-  --covers-root <dir>        Root directory for resolving probe covers: paths
-  --filter <regex-or-id>     Run only probes whose id, title, or tag matches
-  --trials <n>               Number of trials per probe (computes pass@k and pass^k)
-  --concurrency <n>          Maximum probes to execute concurrently (default: ${DEFAULT_CONCURRENCY})
-  --home-dir <path>          Existing isolated HOME directory, never the host home or its parents (agy adapter only; fails closed on others)
-  --settings <json>          Inline session settings JSON object (agy only; unrecognized keys and permission-elevating values require --home-dir)
-  --auto-approve             Auto-approve tool calls (agy: requires --home-dir, defaults allowNonWorkspaceAccess:false; claude: same as --permission-mode bypassPermissions; temp cwd is not an OS sandbox)
-  --permission-mode <mode>   Permission mode (claude only; default: acceptEdits)
-  --transcripts-dir <dir>    Save each trial with unredacted final text and tool calls (default: off, keep out of Git)
-  --compare <base> <cand>    Compare two saved JSON run reports
-  --json                     Emit machine-readable JSON
-  -h, --help                 Show help
-
-Exit codes: 0 all probes passed, 1 behavioral failure, 2 execution error or invalid usage
-`;
-
 export async function main(argv = process.argv.slice(2)) {
   const opts = parseCliArgs(argv);
   if (opts.help) {
-    process.stdout.write(USAGE);
+    process.stdout.write(
+      renderUsage({ timeoutMs: DEFAULT_TIMEOUT_MS, concurrency: DEFAULT_CONCURRENCY }),
+    );
     return EXIT_CODES.passed;
   }
   if (opts.compare) {
