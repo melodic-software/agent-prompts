@@ -40,6 +40,7 @@
 ## Lookdev Graphics QA
 
 - Look development / reference matching / A/B captures / blind review
+- Wedge (one setting is raised in small, labeled steps on the same frame and the best is picked by eye; settings that affect each other need a grid)
 - Neutral turntable (rotates in calibrated neutral light with color chart and gray/chrome balls; checks isolated look, not gameplay readability or frame budget)
 - Two versions in one light vs. one version in several lights (shows whether the model got better vs. whether it holds up when the light changes)
 - Clay render (plain material without albedo or roughness maps to judge geometry and silhouette; hides map faults unless normal maps stay active)

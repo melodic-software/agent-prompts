@@ -15,6 +15,7 @@
 - Smear frames
 - Animation cancelling / cancel windows
 - Secondary action (a smaller action that supports the main one and must never outshine it)
+- Body English (a body leans or twists as if to steer what it no longer controls; acting it out makes a faked landing or join believable)
 - Appeal (whatever people like to look at in a design or movement: charm, simplicity, magnetism; not the same as cute)
 - Tame and tsume (slow gathering of force, then quick release; a common pattern in Japanese animation)
 - Curve overshoot (the computed line between two keys swings past them, so a foot sinks into the floor; an error, not a chosen overshoot)

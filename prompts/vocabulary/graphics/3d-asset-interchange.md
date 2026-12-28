@@ -11,6 +11,7 @@
 - Quadric Error Metrics / QEM automated mesh decimation with UV-seam preservation
 - Pre-export vertex-cache, overdraw, and vertex-fetch triangle reordering
 - Octahedral impostor baking (multi-angle billboard cards for distant assets)
+- Crowd level of detail / LOD (full figures up close, filmed or rendered cards further out, and plain specks of color where nobody can make out a person)
 - Draw-call and material-slot consolidation (texture atlasing and merge passes)
 
 ## Rig Binding Prep

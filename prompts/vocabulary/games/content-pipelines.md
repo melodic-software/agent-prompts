@@ -5,7 +5,9 @@
 - Intermediate representation / canonical schema (decoupled authoring format cooked to any target engine)
 - Source-to-cooked asset conditioning pipeline (deterministic transform from raw source to runtime binary)
 - Layered tool-to-engine adapter seam (isolating reusable authoring tools from engine-specific exporters)
+- Production pipeline (each stage with its tool and the file it hands on; where two tools share no format, a converter is needed)
 - Rule-of-Three tool extraction (promoting prototype utilities into shared cross-project tools once proven)
+- Lightweight vs. full production pipeline (a short chain of ready-made tools vs. the heavy chain built for hard work; simple jobs should not carry the heavy chain's cost)
 - Declarative content schemas (typed versioned definitions enabling validation, diffing, and migration)
 - Schema migration codemods (automated forward upgrades preserving content across format changes)
 

@@ -39,6 +39,7 @@
 - Detail maps and macro-micro material variation (tiling high-frequency normal and micro-roughness breakup layered over macro masks)
 - Procedural filter-width fading (attenuating micro-relief below pixel footprint)
 - Triplanar mapping
+- Rest position / pinned vs. swimming texture (coordinates stored from one undeformed pose ride along vs. are recomputed each frame, so the picture slides)
 - Texture bombing / stochastic anti-tiling
 - Deferred and D-Buffer decals vs. mesh decals (volume-projected G-buffer or pre-lighting buffer overlays vs. surface-hugging geometry strips)
 - Material layering / height-blend masks

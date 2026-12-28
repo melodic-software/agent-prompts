@@ -41,7 +41,9 @@
 ## Scene Projection
 
 - Matte painting (a painted or assembled picture that extends a real or modeled place)
-- 2.5D camera projection mapping matte paintings onto proxy geometry
+- 2.5D camera projection / camera mapping (a picture is cast from a camera onto simple geometry; a vertex's UV is where that camera sees it; big faces warp)
+- Projection coverage (one picture paints only what its camera saw; hidden or steeply angled surfaces need a patch from a second view)
+- Baked-in light (a projected photograph keeps the sun it was taken under, so one light direction is agreed before any is shot)
 
 ## Lens Calibration
 

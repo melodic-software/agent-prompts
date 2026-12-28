@@ -9,6 +9,7 @@
 ## Planning the Work
 
 - VFX breakdown (a list of every shot that may need effects, with the assumed method)
+- Mixed-technique shot (model, painting, projection, and full CG each do the part they do best, instead of one method for the whole)
 - Fix it in post vs. fix it in pre (a problem on set is left for later repair, usually at higher cost, vs. solved during preparation)
 - Vendor / effects house (an outside company hired to make part of the work)
 - Turnover (the chosen, cut footage and its data go to the effects team, so that work can start)
@@ -35,6 +36,7 @@
 ## Scale Miniatures
 
 - Miniature and its scale (a small physical model filmed so that it looks full size; written like 1:4, and small ones fail with water and fire)
+- Photographed miniature (stills of a model are projected onto simple geometry, which frees the camera from the model's size and speed limits)
 
 ## Virtual Production
 
