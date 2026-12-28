@@ -19,7 +19,8 @@ const HEADLESS_ARGS = Object.freeze([
   "--setting-sources",
   NO_SETTING_SOURCES,
 ]);
-const DEFAULT_PERMISSION_MODE = "bypassPermissions";
+const DEFAULT_PERMISSION_MODE = "acceptEdits";
+const UNATTENDED_PERMISSION_MODE = "bypassPermissions";
 const OPTION_PREFIX = "-";
 const END_OF_OPTIONS = "--";
 
@@ -27,7 +28,8 @@ const END_OF_OPTIONS = "--";
  * Thin CLI adapter invoking a local Claude-compatible headless runner when explicitly
  * selected by an operator. Never invoked in offline tests or CI.
  */
-export function createClaudeAdapter(options = {}) {
+export function createClaudeAdapter(rawOptions = {}) {
+  const options = { ...rawOptions, permissionMode: resolvePermissionMode(rawOptions) };
   const binary = options.binary ?? "claude";
 
   return {
@@ -49,6 +51,18 @@ export function createClaudeAdapter(options = {}) {
   };
 }
 
+function resolvePermissionMode({ permissionMode, autoApprove }) {
+  if (autoApprove !== true) {
+    return permissionMode ?? DEFAULT_PERMISSION_MODE;
+  }
+  if (permissionMode && permissionMode !== UNATTENDED_PERMISSION_MODE) {
+    throw new Error(
+      `--auto-approve conflicts with --permission-mode ${permissionMode}; pass only one of them.`,
+    );
+  }
+  return UNATTENDED_PERMISSION_MODE;
+}
+
 export function buildClaudeArgs(request, options = {}) {
   const timeoutMs = resolveTimeoutMs(request.timeoutMs, DEFAULT_TIMEOUT_MS);
   const prompt = composeAdapterPrompt({
@@ -58,11 +72,7 @@ export function buildClaudeArgs(request, options = {}) {
     timeoutMs,
     includeInstructionsFile: false,
   });
-  const optionArgs = [
-    ...HEADLESS_ARGS,
-    "--permission-mode",
-    String(options.permissionMode ?? DEFAULT_PERMISSION_MODE),
-  ];
+  const optionArgs = [...HEADLESS_ARGS, "--permission-mode", resolvePermissionMode(options)];
   if (options.model) {
     optionArgs.push("--model", String(options.model));
   }

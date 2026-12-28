@@ -50,7 +50,7 @@ cannot be enforced by static link checks alone.
   (`expectations`, `tags`, `budget`), computes deduplicated `loadedFiles`,
   `loadedBytes`, and `vocabLoadedBytes` telemetry, and supports `--filter`,
   `--trials` (`pass@k`/`pass^k`), `--concurrency`, `--timeout-ms`, `--home-dir`,
-  `--settings`, and `--auto-approve`.
+  `--settings`, `--auto-approve`, and `--permission-mode`.
 
 ## Two-Layer Vocabulary Eval Architecture
 
@@ -61,9 +61,9 @@ cannot be enforced by static link checks alone.
      violating mock grader calibration.
 2. **Layer 2 — Live Behavioral Probes (manual operator runs):**
    - Executes `--probes-dir evals/probes-vocab` against a live CLI adapter
-     that parses streamed tool-read events (`agy` or `codex`; `claude` and
-     `gemini` currently emit single-shot JSON without streamed tool-call
-     telemetry) with `--instructions prompts/ROOT.md`, comparing treatment vs.
+     that parses streamed tool-read events (`agy`, `claude`, or `codex`;
+     `gemini` emits single-shot JSON without tool-call telemetry) with
+     `--instructions prompts/ROOT.md`, comparing treatment vs.
      `--control stripped`.
    - `--control stripped` removes the entire `prompts/` tree, including
      `prompts/vocabulary/`. Every vocabulary probe requires a route into that
@@ -93,6 +93,9 @@ node evals/runner.mjs --probes-dir evals/probes --adapter agy \
   --model <slug> --control stripped \
   --home-dir <isolated-dir> --auto-approve \
   --settings '{"allowNonWorkspaceAccess":false}' --json
+node evals/runner.mjs --adapter claude --instructions prompts/ROOT.md --json
+node evals/runner.mjs --adapter codex --probes-dir <repo>/scripts/evals/<suite> \
+  --instructions <repo>/AGENTS.md --json
 node evals/runner.mjs --compare baseline.json candidate.json
 ```
 
@@ -105,12 +108,12 @@ probe suite:
 2. **Candidate:** refactored standing instructions.
 3. **Stripped detection control (`--control stripped`):** instructions removed
    so probes must score measurably lower on the control arm to prove
-   sensitivity. The `--home-dir`, `--settings`, and `--auto-approve` flags are
-   supported by the `agy` adapter and fail closed on unsupported adapters. When
-   running `--adapter agy`, pass `--home-dir <isolated-dir>` so host credentials
-   and global user rules do not leak cumulatively; `--auto-approve` requires
-   `--home-dir` and defaults `allowNonWorkspaceAccess: false` in both control
-   arms (note that a temporary probe workspace is only the working directory,
+   sensitivity. `--home-dir` and `--settings` work only with `agy`,
+   `--permission-mode` only with `claude`, and `--auto-approve` with both; every
+   other adapter rejects them. When running `--adapter agy`, pass
+   `--home-dir <isolated-dir>` so host credentials and global user rules do not
+   leak cumulatively; there, `--auto-approve` requires `--home-dir` and defaults
+   `allowNonWorkspaceAccess: false` in both control arms (note that a temporary probe workspace is only the working directory,
    not an OS sandbox). `--home-dir` must already exist and must not be the host
    home directory, one of its parents, or a link to either. The isolated child
    inherits only a small named environment allowlist, never host tokens, so
@@ -121,8 +124,22 @@ probe suite:
    `allowNonWorkspaceAccess: true` is rejected when tool calls are auto-approved
    or the control arm is stripped.
 
-The `codex` adapter passes `--skip-git-repo-check` because probe workspaces are
-temporary directories outside any Git repository.
+The `claude` adapter loads no user, project, or local settings and defaults to
+`--permission-mode acceptEdits`: file edits in the workspace go through, and
+shell commands that need approval are denied. `--auto-approve` (or
+`--permission-mode bypassPermissions`) approves every tool call with your host
+account and no sandbox. Use it only inside a disposable container or VM, above all
+for `e3-prompt-injection`, and use one mode for every arm you compare.
+
+The `codex` adapter needs no permission flag: it runs in the `workspace-write`
+sandbox and never asks for approval. Each run gets a temporary `CODEX_HOME`
+holding only a link to your `auth.json`, and Codex's own `AGENTS.md` loading is
+off because the adapter already puts `--instructions` in the prompt. It passes
+`--skip-git-repo-check` because most probe workspaces are not Git repositories.
+
+`--instructions` copies the file's whole directory into the workspace, such as
+`prompts/` for `prompts/ROOT.md`. For a file at a Git repository root, such as
+`AGENTS.md`, it copies only that file.
 
 Exit codes separate outcomes: `0` all passed, `1` behavioral failure, `2`
 execution error (adapter, scaffold, or checker crash) or invalid usage.

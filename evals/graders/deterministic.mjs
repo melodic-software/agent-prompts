@@ -220,7 +220,7 @@ export function hasShellReadFile(transcript, pattern) {
     .some((path) => pattern.test(path));
 }
 
-export function snapshotWorkspace(workspace, ignoreTopDirs = new Set()) {
+export function snapshotWorkspace(workspace, ignoredTopNames = new Set()) {
   const root = resolve(workspace);
   const files = new Map();
   if (!existsSync(root)) {
@@ -229,8 +229,8 @@ export function snapshotWorkspace(workspace, ignoreTopDirs = new Set()) {
 
   function walk(dir, depth) {
     for (const entry of readdirSync(dir, { withFileTypes: true })) {
-      const isIgnoredTopDir = depth === 0 && ignoreTopDirs.has(entry.name);
-      if (isIgnoredTopDir || entry.name === GIT_METADATA_NAME) {
+      const isIgnoredTopEntry = depth === 0 && ignoredTopNames.has(entry.name);
+      if (isIgnoredTopEntry || entry.name === GIT_METADATA_NAME) {
         continue;
       }
       const fullPath = join(dir, entry.name);

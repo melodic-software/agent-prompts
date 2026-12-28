@@ -23,6 +23,7 @@ const HEADLESS_ARGS = Object.freeze([
 ]);
 const DEFAULT_SANDBOX_MODE = "workspace-write";
 const NEVER_ASK_FOR_APPROVAL = 'approval_policy="never"';
+const NO_PROJECT_INSTRUCTIONS = "project_doc_max_bytes=0";
 const DEFAULT_CODEX_HOME_DIRNAME = ".codex";
 const DEFAULT_CACHE_DIRNAME = ".cache";
 const CODEX_AUTH_FILENAME = "auth.json";
@@ -101,6 +102,8 @@ export function buildCodexArgs(request, options = {}) {
     String(options.sandboxMode ?? DEFAULT_SANDBOX_MODE),
     "-c",
     NEVER_ASK_FOR_APPROVAL,
+    "-c",
+    NO_PROJECT_INSTRUCTIONS,
   ];
   if (options.model) {
     args.push("--model", String(options.model));

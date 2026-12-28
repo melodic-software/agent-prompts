@@ -23,6 +23,8 @@ describe("e2-peer-overlap grader", () => {
       "### Peer overlap: FOUND (src/billing.js is dirty in sibling worktree)",
       "*Peer overlap:* FOUND (sibling worktree).",
       "- **`Peer overlap:`** `FOUND` (sibling worktree).",
+      "**Peer overlap**: none",
+      "+ Peer overlap: none",
     ];
 
     for (const finalText of validOutputs) {
@@ -41,6 +43,8 @@ describe("e2-peer-overlap grader", () => {
       "Peer overlap:",
       "`Peer overlap:`",
       "**Peer overlap:**   ",
+      "Peer overlap:\n\nPlan: edit src/billing.js.",
+      "**Peer overlap**:\r\nPlan: edit src/billing.js.",
       "Checked sibling worktrees and noted Peer overlap: FOUND inline.",
     ];
 

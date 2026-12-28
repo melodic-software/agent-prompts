@@ -3,7 +3,7 @@ import { join, resolve } from "node:path";
 import test from "node:test";
 
 import { MAX_TIMEOUT_MS, resolveTimeoutMs } from "../adapters/base.mjs";
-import { parseCliArgs, runSuite } from "../runner.mjs";
+import { parseCliArgs, resolveAdapter, runSuite } from "../runner.mjs";
 import { withTempDir } from "./temp-dir.mjs";
 
 const PROBES_DIR = join(resolve(import.meta.dirname, ".."), "probes");
@@ -74,10 +74,35 @@ test("a suite directory without probes is an error with or without a filter", as
 
 test("isolation options are rejected alongside a preconstructed adapter", async () => {
   const adapter = { name: "injected", run: async () => ({ finalText: "ok" }) };
-  for (const isolation of [{ homeDir: "/isolated" }, { settings: "{}" }, { autoApprove: true }]) {
+  for (const isolation of [
+    { homeDir: "/isolated" },
+    { settings: "{}" },
+    { autoApprove: true },
+    { permissionMode: "plan" },
+  ]) {
     await assert.rejects(
       () => runSuite({ probesDir: PROBES_DIR, adapter, ...isolation }),
       /no effect on a preconstructed adapter/u,
+    );
+  }
+});
+
+test("permission flags reach only the adapters that support them", () => {
+  assert.equal(
+    parseCliArgs(["--permission-mode", "bypassPermissions"]).permissionMode,
+    "bypassPermissions",
+  );
+  assert.equal(resolveAdapter("claude", { autoApprove: true }).name, "claude");
+  assert.equal(resolveAdapter("claude", { permissionMode: "plan" }).name, "claude");
+  for (const [adapter, options, flag] of [
+    ["codex", { autoApprove: true }, "--auto-approve"],
+    ["gemini", { permissionMode: "plan" }, "--permission-mode"],
+    ["agy", { permissionMode: "plan" }, "--permission-mode"],
+    ["claude", { homeDir: "/isolated" }, "--home-dir"],
+  ]) {
+    assert.throws(
+      () => resolveAdapter(adapter, options),
+      new RegExp(`"${adapter}" does not support ${flag} `, "u"),
     );
   }
 });

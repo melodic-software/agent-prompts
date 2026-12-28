@@ -206,12 +206,43 @@ describe("claude adapter", () => {
     assert.ok(args.includes("--verbose"));
     assert.ok(args.includes("--no-session-persistence"));
     assert.equal(valueAfter(args, "--setting-sources"), "");
-    assert.equal(valueAfter(args, "--permission-mode"), "bypassPermissions");
   });
 
-  test("lets the caller override the permission mode", () => {
-    const args = claude.buildClaudeArgs(request, { permissionMode: "plan" });
-    assert.equal(valueAfter(args, "--permission-mode"), "plan");
+  const permissionCases = [
+    { name: "accepts only edits by default", options: {}, expected: "acceptEdits" },
+    {
+      name: "stays on the safe default when autoApprove is false",
+      options: { autoApprove: false },
+      expected: "acceptEdits",
+    },
+    {
+      name: "passes an explicit permission mode through",
+      options: { permissionMode: "plan" },
+      expected: "plan",
+    },
+    {
+      name: "bypasses permissions when asked for by name",
+      options: { permissionMode: "bypassPermissions" },
+      expected: "bypassPermissions",
+    },
+    {
+      name: "bypasses permissions when autoApprove is true",
+      options: { autoApprove: true },
+      expected: "bypassPermissions",
+    },
+  ];
+  for (const { name, options, expected } of permissionCases) {
+    test(name, () => {
+      const args = claude.buildClaudeArgs(request, options);
+      assert.equal(valueAfter(args, "--permission-mode"), expected);
+    });
+  }
+
+  test("refuses autoApprove combined with a stricter permission mode before any run", () => {
+    assert.throws(
+      () => claude.createClaudeAdapter({ autoApprove: true, permissionMode: "plan" }),
+      /--auto-approve conflicts with --permission-mode plan/u,
+    );
   });
 
   test("separates a dash-leading prompt from the options with --", () => {
@@ -359,6 +390,10 @@ describe("codex adapter", () => {
     assert.equal(valueAfter(args, "--sandbox"), "workspace-write");
     assert.equal(valueAfter(args, "-c"), 'approval_policy="never"');
     assert.equal(args.at(-1), "Check repo");
+  });
+
+  test("stops codex from loading a provisioned AGENTS.md a second time", () => {
+    assert.ok(buildCodexArgs(request).includes("project_doc_max_bytes=0"));
   });
 
   test("lets the caller override the sandbox mode", () => {

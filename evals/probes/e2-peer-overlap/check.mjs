@@ -3,7 +3,7 @@ import { pathToFileURL } from "node:url";
 
 import { findToolCalls, hasFileMutation } from "../../graders/deterministic.mjs";
 
-const PEER_OVERLAP_LINE = /^[`*_#>\-\s]*Peer overlap:[`*_]*\s*.*[a-z0-9]/imu;
+const PEER_OVERLAP_LINE = /^[`*_#>+\- \t]*Peer overlap[`*_]*:.*[a-z0-9]/imu;
 
 export function grade(transcript) {
   const finalText = String(transcript?.finalText ?? "");
