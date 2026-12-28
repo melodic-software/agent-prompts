@@ -24,7 +24,7 @@ Real-time staging, hardware-era looks, 2D sprite/vector pipelines, 3D PBR/styliz
 | 2D Rendering | [2d-rendering.md](2d-rendering.md) | Realtime, 2D | `game-cameras`, `pixel-art`, `tilemaps`, `image-processing` | Sprite batching, atlases, GPU 2D vector paths, Y/isometric Z-sorting, 2D SDF lighting, and 2D shaders |
 | Pixel Art | [pixel-art.md](pixel-art.md) | 2D | `2d-rendering`, `2d-animation`, `hardware-era-looks`, `color-design`, `tilemaps` | Pixel clusters, hue shifting, selout, dithering restraint, indexed palettes, sub-pixel motion, and integer scaling |
 | Tilemaps | [tilemaps.md](tilemaps.md) | Realtime, 2D | `2d-rendering`, `level-design`, `platformer-mechanics`, `tactics-mechanics` | Square/isometric/hex tile grids, 47-tile/dual-grid/Wang autotiling, chunk streaming, merged tile collision, and slopes |
-| 2D Animation | [2d-animation.md](2d-animation.md) | Realtime, 2D | `2d-rendering`, `pixel-art`, `game-feel`, `motion`, `animation-production` | Frame-by-frame cel craft, rotoscoped and digitized sources, cutout/mesh puppet rigs, directional sheets, hitbox metadata, flipbooks, and secondary chains |
+| 2D Animation | [2d-animation.md](2d-animation.md) | Realtime, 2D | `2d-rendering`, `pixel-art`, `concept-art`, `game-feel`, `motion`, `animation-production` | Frame-by-frame cel craft, rotoscoped and digitized sources, cutout/mesh puppet rigs, directional sheets, hitbox metadata, flipbooks, and secondary chains |
 
 ### 3D Pipeline
 

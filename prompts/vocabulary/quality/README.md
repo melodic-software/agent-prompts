@@ -10,7 +10,7 @@ Test engineering, performance testing, adversarial verification, static program 
 | :--- | :--- | :--- | :--- | :--- |
 | Testing | [testing.md](testing.md) | Universal | `adversarial-testing`, `code-craft`, `continuous-integration`, `debugging`, `performance-testing` | TDD, exploratory charters, pairwise arrays, test doubles, behavioral/contract coverage, hermetic fixtures, repo-local Feature Maps, agent-in-the-loop verification, and static screenshots vs. runtime execution proof |
 | Performance Testing | [performance-testing.md](performance-testing.md) | Universal, Backend | `testing`, `runtime-performance`, `reliability`, `observability` | Workload models, load/stress/soak/spike/breakpoint tests, coordinated omission, saturation analysis, and regression gates |
-| Adversarial Testing | [adversarial-testing.md](adversarial-testing.md) | Universal, Backend | `testing`, `security`, `formal-methods`, `distributed-systems` | Fuzzing, property-based testing, mutation testing, fault injection, and deterministic simulation testing |
+| Adversarial Testing | [adversarial-testing.md](adversarial-testing.md) | Universal, Backend | `testing`, `security`, `security-operations`, `formal-methods`, `distributed-systems` | Fuzzing, property-based testing, mutation testing, fault injection, and deterministic simulation testing |
 | Debugging | [debugging.md](debugging.md) | Universal | `observability`, `testing`, `runtime-performance`, `concurrency`, `incident-management` | Root-cause isolation, deterministic reproduction, bisection, hypothesis testing, runtime sanitizers, and diagnostics |
 
 ### Formal Rigor

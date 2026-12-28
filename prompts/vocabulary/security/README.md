@@ -17,5 +17,5 @@ Threat modeling, defensive architecture, supply-chain security, security operati
 
 | Title | File | Scope | Related | When to Load |
 | :--- | :--- | :--- | :--- | :--- |
-| Identity | [identity.md](identity.md) | Web, Backend | `security`, `cryptography`, `privacy`, `api-design` | Authentication, authorization models, session/token lifecycles, federation, and least privilege |
+| Identity | [identity.md](identity.md) | Web, Backend | `security`, `security-operations`, `cryptography`, `privacy`, `api-design` | Authentication, authorization models, session/token lifecycles, federation, and least privilege |
 | Privacy | [privacy.md](privacy.md) | Universal, Backend | `security`, `identity`, `ethical-design`, `data-engineering` | Data minimization, anonymization, consent, retention lifecycles, and regulatory controls |

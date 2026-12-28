@@ -33,7 +33,7 @@ Code craftsmanship, defect-focused review, developer interfaces across APIs/SDKs
 
 | Title | File | Scope | Related | When to Load |
 | :--- | :--- | :--- | :--- | :--- |
-| Build Systems | [build-systems.md](build-systems.md) | Universal | `continuous-integration`, `compilers`, `developer-experience`, `release-engineering` | Build DAGs, hermetic sandboxing, remote execution/caching, linking, bundling, codegen, and monorepo dependency resolution |
-| Continuous Integration | [continuous-integration.md](continuous-integration.md) | Universal | `build-systems`, `release-engineering`, `testing`, `static-analysis`, `platform-engineering` | Trunk-based branching, merge queues, tiered CI pipelines, test sharding, flake quarantine, ephemeral runners, and OIDC isolation |
+| Build Systems | [build-systems.md](build-systems.md) | Universal | `continuous-integration`, `supply-chain-security`, `compilers`, `developer-experience`, `release-engineering` | Build DAGs, hermetic sandboxing, remote execution/caching, linking, bundling, codegen, and monorepo dependency resolution |
+| Continuous Integration | [continuous-integration.md](continuous-integration.md) | Universal | `build-systems`, `supply-chain-security`, `release-engineering`, `testing`, `static-analysis`, `platform-engineering` | Trunk-based branching, merge queues, tiered CI pipelines, test sharding, flake quarantine, ephemeral runners, and OIDC isolation |
 | Programming Languages | [programming-languages.md](programming-languages.md) | Universal | `compilers`, `formal-methods`, `static-analysis`, `sdk-design` | Type systems, algebraic effects, ownership/linearity, inference, and formal semantics |
 | Compilers | [compilers.md](compilers.md) | Universal | `programming-languages`, `build-systems`, `memory-management`, `runtime-performance` | Parsing, IRs, SSA, optimization passes, register allocation, code generation, and JITs |

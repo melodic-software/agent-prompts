@@ -16,6 +16,6 @@ Modular system structure, non-functional quality attributes, domain modeling, as
 
 | Title | File | Scope | Related | When to Load |
 | :--- | :--- | :--- | :--- | :--- |
-| Messaging | [messaging.md](messaging.md) | Backend, Distributed | `distributed-systems`, `data-engineering`, `domain-modeling`, `integration-patterns`, `reliability` | Queues, event streams, delivery semantics, outbox/inbox, sagas, backpressure, and dead-lettering |
+| Messaging | [messaging.md](messaging.md) | Backend, Distributed | `distributed-systems`, `data-engineering`, `stream-processing`, `domain-modeling`, `integration-patterns`, `reliability` | Queues, event streams, delivery semantics, outbox/inbox, sagas, backpressure, and dead-lettering |
 | Integration Patterns | [integration-patterns.md](integration-patterns.md) | Backend, Distributed | `messaging`, `api-design`, `domain-modeling`, `data-engineering` | Routing, transformation, state-transfer boundaries, sync/async contracts, and webhook consumption |
 | Caching | [caching.md](caching.md) | Backend, Distributed | `databases`, `runtime-performance`, `distributed-systems`, `networking` | Cache topologies, eviction, invalidation, stampede prevention, coherence, and TTL strategies |

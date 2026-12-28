@@ -8,7 +8,7 @@ Transactional storage engines, data pipelines, stateful stream processing, analy
 
 | Title | File | Scope | Related | When to Load |
 | :--- | :--- | :--- | :--- | :--- |
-| Databases | [databases.md](databases.md) | Backend, Distributed | `caching`, `data-engineering`, `distributed-systems`, `domain-modeling` | Storage engines, indexing, transactions, isolation levels, query plans, and online schema evolution |
+| Databases | [databases.md](databases.md) | Backend, Distributed | `caching`, `data-engineering`, `stream-processing`, `analytics-modeling`, `distributed-systems`, `domain-modeling` | Storage engines, indexing, transactions, isolation levels, query plans, and online schema evolution |
 | Data Engineering | [data-engineering.md](data-engineering.md) | Backend, Distributed | `databases`, `stream-processing`, `analytics-modeling`, `messaging`, `integration-patterns`, `distributed-systems`, `privacy` | Data ingestion, CDC, backfills, lakehouse storage formats, data contracts, lineage, and data governance |
 
 ### Processing

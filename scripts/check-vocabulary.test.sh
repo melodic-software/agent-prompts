@@ -638,6 +638,25 @@ test_slice_links_content_and_paths() {
   assert_pass "bullet ampersands and distinct glosses on the same term pass" \
     --prompts-dir "$dir/prompts"
 
+  dir="$(run_case_dir cross-file-bare-then-glossed-lead)"
+  printf -- '- Modular scale (harmonious typographic ratio)\n' >>"$dir/prompts/vocabulary/ux/usability.md"
+  assert_fail_match "bare-then-glossed duplicate term lead across slices fails" \
+    "duplicate bare-vs-glossed vocabulary term lead in .*ux/usability\.md:7 \(also in .*design/typography\.md:5\): Modular scale" \
+    --prompts-dir "$dir/prompts"
+
+  dir="$(run_case_dir cross-file-glossed-then-bare-lead)"
+  printf -- '- Baseline grid (vertical alignment rhythm)\n' >>"$dir/prompts/vocabulary/design/typography.md"
+  printf -- '- Baseline grid\n' >>"$dir/prompts/vocabulary/ux/usability.md"
+  assert_fail_match "glossed-then-bare duplicate term lead across slices fails" \
+    "duplicate bare-vs-glossed vocabulary term lead in .*ux/usability\.md:7 \(also in .*design/typography\.md:7\): Baseline grid" \
+    --prompts-dir "$dir/prompts"
+
+  dir="$(run_case_dir same-file-bare-vs-glossed-lead)"
+  printf -- '- Modular scale (harmonious typographic ratio)\n' >>"$dir/prompts/vocabulary/design/typography.md"
+  assert_fail_match "bare-vs-glossed duplicate term lead within one slice fails" \
+    "duplicate bare-vs-glossed vocabulary term lead in .*design/typography\.md:7 \(also in .*design/typography\.md:5\): Modular scale" \
+    --prompts-dir "$dir/prompts"
+
   dir="$(run_case_dir slice-exceeds-94-lines)"
   for i in $(seq 1 90); do
     printf -- '- Term %s\n' "$i" >>"$dir/prompts/vocabulary/design/typography.md"

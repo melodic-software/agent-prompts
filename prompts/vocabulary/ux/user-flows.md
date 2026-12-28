@@ -10,7 +10,6 @@
 - Dead-end prevention and constructive fallback routing (expired links, revoked access, missing records)
 - Progressive disclosure
 - Safe non-destructive defaults
-- Pit of success (making the right path the easiest path)
 - Low floor, high ceiling (easy start with expert depth)
 - Explicit escape hatches
 - Post-auth intent preservation and redirect restoration

@@ -50,7 +50,7 @@
 ## Execution Guardrails
 
 - Shift left (moving recurring agent fixes into types, lints, tests)
-- Deterministic enforcement ladder (code, schemas, evals, prose)
+- Agent enforcement ladder (code, schemas, evals, prose)
 - Bounded execution budgets (step, token, wall-clock, cost caps)
 - Loop, retry-thrash, and stall detection
 - Human-in-the-loop / HITL approval gates for irreversible actions

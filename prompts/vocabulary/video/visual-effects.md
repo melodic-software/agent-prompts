@@ -52,7 +52,6 @@
 ## Shot Versioning
 
 - Lineup sheet (instructions for one shot: frames, speed changes, layers, and their order)
-- Handles (spare frames before and after a shot, so the cut can still move a little)
 - Version (one numbered attempt at a shot; every change gets a new number)
 - Version zero / v000 (the plate sent through the effects house's pipeline and back with no effects added, to prove that its color survives before the work starts)
 - Slate (an information frame before a shot: name, version, date, notes; not the clapperboard)
