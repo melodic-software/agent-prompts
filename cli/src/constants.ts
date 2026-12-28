@@ -1,4 +1,4 @@
-import type { OutputMode, RefPin, VocabCopyMode } from "../../web/src/domain/types.ts";
+import type { RefPin, VocabCopyMode } from "../../web/src/domain/types.ts";
 
 export const CLI_NAME = "agent-prompts";
 
@@ -15,7 +15,6 @@ export const LIST_KINDS = ["prompts", "cards", "vocab", "adapters", "tasks", "wo
 export type ListKind = (typeof LIST_KINDS)[number];
 export const DEFAULT_LIST_KIND: ListKind = "prompts";
 
-export const OUTPUT_MODES: readonly OutputMode[] = ["compact", "inline", "task-only"];
 export const VOCAB_FORMATS: readonly VocabCopyMode[] = ["terms", "diagnostic", "urls"];
 export const DEFAULT_VOCAB_FORMAT: VocabCopyMode = "terms";
 export const REF_PINS: readonly RefPin[] = ["main", "sha"];

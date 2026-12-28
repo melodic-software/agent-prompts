@@ -1,17 +1,13 @@
 import assert from "node:assert/strict";
-import path from "node:path";
-import { after, before, describe, test } from "node:test";
-import { fileURLToPath } from "node:url";
+import { describe, test } from "node:test";
 
 import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
-import { createServer } from "vite";
 
 import { findRuleDocByRoutePath, parseHashRoute } from "../src/domain/routing.ts";
 import { createDefaultUniversalProfile } from "../src/domain/sources.ts";
+import { startComponentServer } from "./component-server.mjs";
 import { manifest } from "./support.mjs";
-
-const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 
 function Probe({ component, run }) {
   const tree = component(run.props);
@@ -28,21 +24,10 @@ function findById(node, id) {
 }
 
 describe("form and search fields", () => {
-  let server;
-
-  before(async () => {
-    server = await createServer({
-      root,
-      configFile: false,
-      appType: "custom",
-      optimizeDeps: { noDiscovery: true },
-      server: { middlewareMode: true, hmr: false, ws: false, watch: null },
-    });
-  });
-  after(() => server.close());
+  const loadComponent = startComponentServer();
 
   async function load(file, name = file) {
-    return (await server.ssrLoadModule(`/src/components/${file}.tsx`))[name];
+    return (await loadComponent(file))[name];
   }
 
   const railProps = { items: [], activeSlug: "", onSearchChange() {}, onSelectPrompt() {} };

@@ -1,16 +1,13 @@
 import assert from "node:assert/strict";
-import path from "node:path";
-import { after, before, describe, test } from "node:test";
-import { fileURLToPath } from "node:url";
+import { describe, test } from "node:test";
 
 import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
-import { createServer } from "vite";
 
 import { resolveFlowStageSlugs } from "../src/domain/vocabulary.ts";
+import { startComponentServer } from "./component-server.mjs";
 import { manifest } from "./support.mjs";
 
-const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const rawBase = "https://raw.githubusercontent.com/org/repo/main";
 const noop = () => {};
 
@@ -99,18 +96,7 @@ test("resolveFlowStageSlugs keeps base slugs first and adds overlapping modifier
 });
 
 describe("vocabulary copy actions", () => {
-  let server;
-
-  before(async () => {
-    server = await createServer({
-      root,
-      configFile: false,
-      appType: "custom",
-      optimizeDeps: { noDiscovery: true },
-      server: { middlewareMode: true, hmr: false, ws: false, watch: null },
-    });
-  });
-  after(() => server.close());
+  const loadComponent = startComponentServer();
 
   function renderWithSteps(component, props, steps) {
     const run = { component, props, steps: [...steps] };
@@ -118,12 +104,12 @@ describe("vocabulary copy actions", () => {
   }
 
   async function renderSteps(name, props, steps = []) {
-    const module = await server.ssrLoadModule(`/src/components/${name}.tsx`);
+    const module = await loadComponent(name);
     return renderWithSteps(module[name], props, steps);
   }
 
   test("flow detail labels modifier slices by their first source and shows stage totals", async () => {
-    const module = await server.ssrLoadModule("/src/components/VocabFlowStageFocus.tsx");
+    const module = await loadComponent("VocabFlowStageFocus");
     const html = renderToStaticMarkup(createElement(module.VocabFlowDetail, flowProps));
     assert.equal(html.match(/Modifier: First</g)?.length, 1);
     assert.equal(html.match(/Modifier: Second</g)?.length, 1);
@@ -139,16 +125,14 @@ describe("vocabulary copy actions", () => {
   });
 
   test("stage totals use the singular for a stage with one slice", async () => {
-    const module = await server.ssrLoadModule("/src/components/VocabFlowStageFocus.tsx");
+    const module = await loadComponent("VocabFlowStageFocus");
     const props = { ...flowProps, activeModifierIds: new Set() };
     const html = renderToStaticMarkup(createElement(module.VocabFlowDetail, props));
     assert.equal(html.match(/>1 slice · ~[1-9][\d,]* tok</g)?.length, 2);
   });
 
   test("copy stage brief marks its button copied only after the copy succeeds", async () => {
-    const { VocabFlowDetail } = await server.ssrLoadModule(
-      "/src/components/VocabFlowStageFocus.tsx",
-    );
+    const { VocabFlowDetail } = await loadComponent("VocabFlowStageFocus");
     let card;
     renderWithSteps(VocabFlowDetail, flowProps, [
       (tree) => {

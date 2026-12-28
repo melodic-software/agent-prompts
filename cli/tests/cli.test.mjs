@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import { execFileSync } from "node:child_process";
+import { execFileSync, spawnSync } from "node:child_process";
 import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
@@ -47,22 +47,12 @@ function runCli(argv, options = {}) {
 }
 
 function runBin(argv, cwd = repoDir, env = process.env) {
-  try {
-    const stdout = execFileSync(process.execPath, [binPath, ...argv], {
-      cwd,
-      env,
-      encoding: "utf8",
-      stdio: ["ignore", "pipe", "pipe"],
-    });
-    return { code: 0, stdout, stderr: "" };
-  } catch (error) {
-    const err = error;
-    return {
-      code: typeof err.status === "number" ? err.status : 1,
-      stdout: typeof err.stdout === "string" ? err.stdout : "",
-      stderr: typeof err.stderr === "string" ? err.stderr : "",
-    };
-  }
+  const { status, stdout, stderr } = spawnSync(process.execPath, [binPath, ...argv], {
+    cwd,
+    env,
+    encoding: "utf8",
+  });
+  return { code: status, stdout, stderr };
 }
 
 function copyFixtureRepo(tmpRepo) {
@@ -473,11 +463,21 @@ describe("agent-prompts CLI validation and exit codes", () => {
     assert.equal(catalogRes.code, EXIT_OK);
     assert.match(catalogRes.stderr, /owner\/agent-prompts/);
 
-    const unpinned = runCli(["catalog"], {
-      loadCatalog: () => ({ ...sharedManifest, headSha: "main" }),
-    });
-    assert.notEqual(unpinned.code, EXIT_OK);
-    assert.match(unpinned.stderr, /no Git commit/);
+    for (const argv of [
+      ["catalog"],
+      ["compose", "--ref", "sha"],
+      ["vocab", vocabSlug, "--format", "urls", "--ref", "sha"],
+    ]) {
+      const unpinned = runCli(argv, {
+        loadCatalog: () => ({ ...sharedManifest, headSha: "main" }),
+      });
+      assert.notEqual(unpinned.code, EXIT_OK);
+      assert.match(unpinned.stderr, /no Git commit/);
+    }
+
+    const bullet = runCli(["compose", "--task", "- fix the parser"]);
+    assert.equal(bullet.code, EXIT_OK);
+    assert.match(bullet.stdout, /\n- fix the parser/);
 
     for (const argv of [
       ["compose", "--mode", "inline"],

@@ -134,11 +134,11 @@ function CuratorImportBody({
           <div className="import-feedback-row">
             <span className="filter-label tabular">Matched ({parsedImport.matched.length})</span>
             {parsedImport.matched.length > 0 ? (
-              <div className="pkg-chips">
+              <div className="vocab-preset-chips">
                 {parsedImport.matched.map((doc) => (
                   <span
                     key={doc.slug}
-                    className="pkg-chip pkg-chip-static"
+                    className="vocab-preset-chip vocab-preset-chip-static"
                     data-family={getVocabFamilyKey(doc)}
                   >
                     {doc.title}
@@ -153,7 +153,7 @@ function CuratorImportBody({
           {parsedImport.unknown.length > 0 ? (
             <div className="import-feedback-row">
               <span className="filter-label tabular">Unknown ({parsedImport.unknown.length})</span>
-              <div className="pkg-chips">
+              <div className="vocab-preset-chips">
                 {parsedImport.unknown.map((slug) => (
                   <span key={slug} className="tag tag-warn input-mono">
                     {slug}

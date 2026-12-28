@@ -126,7 +126,7 @@ function detectRepoSlug(ctx, preferEnvRepo) {
     return validEnv;
   }
   const remote = ctx.runGit(["remote", "get-url", "origin"]);
-  const matched = /github\.com[:/]([^/]+\/[^/.]+?)(?:\.git)?$/.exec(remote);
+  const matched = /github\.com[:/]([^/\s]+\/[^/\s]+?)(?:\.git)?\/?$/.exec(remote);
   if (matched?.[1]) {
     return matched[1];
   }
@@ -152,7 +152,7 @@ function classifyParam(name, defaultValue, allowed) {
       return {
         kind: "hybrid",
         options: [],
-        presets: opts.filter((o) => o !== "custom"),
+        presets: opts.filter((o) => o !== "custom" && !/<[^>]+>/.test(o)),
       };
     }
     return {

@@ -1,34 +1,23 @@
 import assert from "node:assert/strict";
-import { after, before, describe, test } from "node:test";
-import { fileURLToPath } from "node:url";
+import { before, describe, test } from "node:test";
 
 import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
-import { createServer } from "vite";
 
 import { buildDocsByPath, normalizePosixPath, slugifyHeading } from "../src/domain/markdown.ts";
+import { startComponentServer } from "./component-server.mjs";
 import { manifest } from "./support.mjs";
 
 const BLOB_BASE = "https://github.com/owner/repo/blob/main";
 const docsByPath = buildDocsByPath(manifest);
 
-let server;
+const loadComponent = startComponentServer();
 let MarkdownView;
 let InlineCodeText;
 
 before(async () => {
-  server = await createServer({
-    root: fileURLToPath(new URL("../", import.meta.url)),
-    configFile: false,
-    appType: "custom",
-    optimizeDeps: { noDiscovery: true },
-    server: { middlewareMode: true, hmr: false, ws: false, watch: null },
-  });
-  ({ MarkdownView, InlineCodeText } = await server.ssrLoadModule(
-    "/src/components/MarkdownContent.tsx",
-  ));
+  ({ MarkdownView, InlineCodeText } = await loadComponent("MarkdownContent"));
 });
-after(() => server.close());
 
 function renderDoc(content, currentDocPath, headingOffset) {
   return renderToStaticMarkup(

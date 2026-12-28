@@ -22,7 +22,7 @@ import { Icon } from "./Icons.tsx";
 import { SearchField } from "./SearchField.tsx";
 import { SegmentedControl } from "./SegmentedControl.tsx";
 
-interface VocabPackagesViewProps {
+interface VocabPresetsViewProps {
   readonly domains: readonly VocabDomain[];
   readonly allVocabs: readonly VocabDoc[];
   readonly vocabBySlug: ReadonlyMap<string, VocabDoc>;
@@ -39,9 +39,9 @@ interface VocabPackagesViewProps {
   readonly onPresetSearchChange: (value: string) => void;
   readonly onPresetTypeChange: (type: VocabPresetType) => void;
   readonly onActivePresetChange?: (presetId: string | null) => void;
-  readonly onSelectPackage: (slugs: readonly string[], name: string) => void;
-  readonly onAddPackage: (slugs: readonly string[], name: string) => void;
-  readonly onAttachPackage: (slugs: readonly string[]) => void;
+  readonly onSelectPreset: (slugs: readonly string[], name: string) => void;
+  readonly onAddPreset: (slugs: readonly string[], name: string) => void;
+  readonly onAttachPreset: (slugs: readonly string[]) => void;
   readonly onDeleteCustomPreset: (id: string) => void;
   readonly onCopyText?: (
     text: string,
@@ -51,16 +51,16 @@ interface VocabPackagesViewProps {
   readonly onInspect: (slug: string, context?: VocabInspectContext | null) => void;
 }
 
-interface VocabPackageCardProps
+interface VocabPresetCardProps
   extends Pick<
-    VocabPackagesViewProps,
+    VocabPresetsViewProps,
     | "allVocabs"
     | "vocabBySlug"
     | "domainBySlug"
     | "selectedVocabSet"
-    | "onSelectPackage"
-    | "onAddPackage"
-    | "onAttachPackage"
+    | "onSelectPreset"
+    | "onAddPreset"
+    | "onAttachPreset"
     | "onDeleteCustomPreset"
     | "onInspect"
   > {
@@ -134,7 +134,7 @@ function PresetCopyButton(props: {
   );
 }
 
-function VocabPackageCard(props: VocabPackageCardProps) {
+function VocabPresetCard(props: VocabPresetCardProps) {
   const { preset, allVocabs, vocabBySlug, domainBySlug, selectedVocabSet } = props;
   const resolvedDocs = useMemo(
     () => resolveVocabDocs(allVocabs, preset.slugs),
@@ -150,7 +150,7 @@ function VocabPackageCard(props: VocabPackageCardProps) {
   const estTokens = useMemo(() => estimateVocabTokens(resolvedDocs), [resolvedDocs]);
   const statusLabel = formatPackageStatus(matchedCount, preset.slugs.length, isFull);
   const primaryDomain = preset.domainSlug ? domainBySlug.get(preset.domainSlug) : null;
-  const cardClass = `pkg-card${isFull ? " active-pkg" : ""}${props.isHighlighted ? " preset-highlight" : ""}`;
+  const cardClass = `vocab-preset-card${isFull ? " active-preset" : ""}${props.isHighlighted ? " preset-highlight" : ""}`;
 
   return (
     <article
@@ -159,21 +159,21 @@ function VocabPackageCard(props: VocabPackageCardProps) {
       data-preset-id={preset.id}
       data-testid={`vocab-preset-${preset.id}`}
     >
-      <div className="pkg-head">
+      <div className="vocab-preset-head">
         <div>
           <h3>{preset.name}</h3>
-          <div className="vocab-mono-meta tabular pkg-metrics">
+          <div className="vocab-mono-meta tabular vocab-preset-metrics">
             {preset.slugs.length} slices · {totalTerms.toLocaleString()} terms · ~
             {estTokens.toLocaleString()} tok
           </div>
         </div>
 
-        <div className="pkg-head-right">
-          {statusLabel ? <span className="pkg-status tabular">{statusLabel}</span> : null}
+        <div className="vocab-preset-head-right">
+          {statusLabel ? <span className="vocab-preset-status tabular">{statusLabel}</span> : null}
           {preset.isCustom ? (
             <button
               type="button"
-              className="btn-icon pkg-delete-btn"
+              className="btn-icon vocab-preset-delete-btn"
               aria-label={`Delete saved preset ${preset.name}`}
               onClick={() => props.onDeleteCustomPreset(preset.id)}
             >
@@ -185,7 +185,7 @@ function VocabPackageCard(props: VocabPackageCardProps) {
 
       {preset.summary ? <p className="vocab-card-summary">{preset.summary}</p> : null}
 
-      <div className="pkg-chips">
+      <div className="vocab-preset-chips">
         {preset.slugs.map((slug) => {
           const doc = vocabBySlug.get(slug);
           const famKey = doc ? getVocabFamilyKey(doc) : (primaryDomain?.familySlug ?? "local");
@@ -193,7 +193,7 @@ function VocabPackageCard(props: VocabPackageCardProps) {
             <button
               key={slug}
               type="button"
-              className="pkg-chip"
+              className="vocab-preset-chip"
               data-family={famKey}
               onClick={() =>
                 props.onInspect(slug, { sourceLabel: preset.name, slugs: preset.slugs })
@@ -205,28 +205,28 @@ function VocabPackageCard(props: VocabPackageCardProps) {
         })}
       </div>
 
-      <div className="pkg-foot">
-        <div className="pkg-foot-primary">
+      <div className="vocab-preset-foot">
+        <div className="vocab-preset-foot-primary">
           <button
             type="button"
             className="btn btn-primary btn-sm"
-            onClick={() => props.onSelectPackage(preset.slugs, preset.name)}
+            onClick={() => props.onSelectPreset(preset.slugs, preset.name)}
           >
             Select preset
           </button>
           <button
             type="button"
             className="btn btn-secondary btn-sm"
-            onClick={() => props.onAddPackage(preset.slugs, preset.name)}
+            onClick={() => props.onAddPreset(preset.slugs, preset.name)}
           >
             + Add to current
           </button>
         </div>
-        <div className="pkg-foot-primary">
+        <div className="vocab-preset-foot-primary">
           <button
             type="button"
             className="btn btn-quiet btn-sm"
-            onClick={() => props.onAttachPackage(preset.slugs)}
+            onClick={() => props.onAttachPreset(preset.slugs)}
           >
             Attach to Composer
           </button>
@@ -258,7 +258,7 @@ function VocabPackageCard(props: VocabPackageCardProps) {
   );
 }
 
-export function VocabPackagesView({
+export function VocabPresetsView({
   domains,
   allVocabs,
   vocabBySlug,
@@ -275,13 +275,13 @@ export function VocabPackagesView({
   onPresetSearchChange,
   onPresetTypeChange,
   onActivePresetChange,
-  onSelectPackage,
-  onAddPackage,
-  onAttachPackage,
+  onSelectPreset,
+  onAddPreset,
+  onAttachPreset,
   onDeleteCustomPreset,
   onCopyText,
   onInspect,
-}: VocabPackagesViewProps) {
+}: VocabPresetsViewProps) {
   const { copiedKey, markCopied } = useCopiedKey();
   const familyGroups = useMemo(() => groupDomainsByFamily(domains), [domains]);
 
@@ -341,7 +341,7 @@ export function VocabPackagesView({
   }
 
   return (
-    <div className="vocab-packages-view">
+    <div className="vocab-presets-view">
       <search className="vocab-filter-bar" aria-label="Filter presets">
         <div className="vocab-filter-row">
           <SearchField
@@ -395,17 +395,17 @@ export function VocabPackagesView({
         </div>
       ) : (
         groups.map((group) => (
-          <section key={group.title} className="pkg-section">
-            <div className="pkg-section-title">
+          <section key={group.title} className="vocab-preset-section">
+            <div className="vocab-preset-section-title">
               <h2>{group.title}</h2>
               <span className="vocab-mono-meta tabular">
                 {group.items.length} preset{group.items.length === 1 ? "" : "s"}
               </span>
             </div>
 
-            <div className="pkg-grid">
+            <div className="vocab-preset-grid">
               {group.items.map((preset) => (
-                <VocabPackageCard
+                <VocabPresetCard
                   key={preset.id}
                   preset={preset}
                   allVocabs={allVocabs}
@@ -415,9 +415,9 @@ export function VocabPackagesView({
                   isHighlighted={activePresetId === preset.id}
                   copiedKey={copiedKey}
                   hasRawBase={Boolean(rawBase)}
-                  onSelectPackage={onSelectPackage}
-                  onAddPackage={onAddPackage}
-                  onAttachPackage={onAttachPackage}
+                  onSelectPreset={onSelectPreset}
+                  onAddPreset={onAddPreset}
+                  onAttachPreset={onAttachPreset}
                   onDeleteCustomPreset={onDeleteCustomPreset}
                   onCopyPresetLink={handleCopyPresetLink}
                   onCopyPresetRawUrls={handleCopyPresetRawUrls}

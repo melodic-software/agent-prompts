@@ -113,7 +113,7 @@ jobs:
     name: Check Web App
     needs: detect-changes
     if: ${{ !cancelled() && !github.event.pull_request.draft && needs.detect-changes.outputs.run-url == '' && !contains(needs.detect-changes.outputs.results, '"web":"false"') }}
-    runs-on: ubuntu-24.04-arm
+    runs-on: ${{ vars.RUNNER_ROLE_BUILD || 'ubuntu-24.04' }}
     timeout-minutes: 10
     steps:
       - name: Check out repository
@@ -139,14 +139,10 @@ jobs:
             run: npm --workspace web run test:ci
           - name: Run CLI tests
             run: npm --workspace cli run test
-          - name: Build production pages bundle
-            env:
-              VITE_BASE_PATH: /agent-prompts/
-            run: npm --workspace web run build:ci
           - name: Install the browser
             run: npx playwright-core install --with-deps --no-shell chromium
       - name: Open every document in a browser
-        run: npm --workspace web run test:browser
+        run: npm --workspace web run test:browser:ci
 
   check-evals:
     name: Check Evals

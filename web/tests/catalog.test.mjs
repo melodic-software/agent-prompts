@@ -75,3 +75,12 @@ describe("agent catalog", () => {
     }
   });
 });
+
+test("no suggested value is a placeholder", () => {
+  const presets = manifest.prompts.flatMap(({ params }) => params.flatMap((p) => p.presets));
+  assert.ok(presets.length > 0);
+  assert.deepEqual(
+    presets.filter((preset) => /<[^>]+>/.test(preset)),
+    [],
+  );
+});

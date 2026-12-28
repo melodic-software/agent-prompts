@@ -210,6 +210,7 @@ describe("prompt assembly", () => {
     assert.match(withRules.text, /\n## Local override\n\nWrite short sentences\./);
     const standalone = assemble(localItem, { overrides: { wrapperOn: false } });
     assert.match(standalone.text, /\n## Task\n\nWrite short sentences\./);
+    assert.match(standalone.text, /^## Overrides\n/);
   });
 
   test("exposes verbatim.md as primary source file on verbatim-only tasks and both files when prompt.md exists", () => {
@@ -540,6 +541,35 @@ describe("prompt assembly", () => {
     assert.match(out.text, /# Execution and Safety/);
     assert.match(out.text, /# Verification and Quality/);
     assert.match(out.text, /Stage 3: Implement/);
+  });
+
+  test("a value that looks like a placeholder is kept as typed", () => {
+    const item = {
+      ...createGeneralSessionItem(manifest.headSha),
+      slug: "local-placeholders",
+      kind: "task",
+      isLocal: true,
+      promptMd: "{{A}} {{B}} {{C}}",
+      params: ["A", "B"].map((name) => ({ name, default: "", allowed: "value" })),
+    };
+    const paramValues = { [item.slug]: { A: "{{B}}", B: "two" } };
+    assert.match(assemble(item, { paramValues }).text, /\{\{B\}\} two \{\{C\}\}/);
+  });
+
+  test("inline mode keeps a profile's link beside its own text", () => {
+    const profile = {
+      ...createDefaultUniversalProfile(),
+      url: "https://example.com/rules.md",
+      body: "- Own rule",
+      outputMode: "inline",
+    };
+    const textOf = (extra) =>
+      assemble(createGeneralSessionItem(manifest.headSha), {
+        overridesOn: true,
+        profile: { ...profile, ...extra },
+      }).text;
+    assert.match(textOf({}), /- Own rule[\s\S]*https:\/\/example\.com\/rules\.md/);
+    assert.doesNotMatch(textOf({ optInDeploy: true }), /example\.com/);
   });
 
   test("composes Custom rule modules without Stage Context in Inline mode", () => {

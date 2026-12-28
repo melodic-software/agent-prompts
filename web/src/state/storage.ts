@@ -1,4 +1,8 @@
-import { isDeliveryMode } from "../domain/effectiveSettings.ts";
+import {
+  CONTEXT_LOADING_MODES,
+  isDeliveryMode,
+  OUTPUT_MODES,
+} from "../domain/effectiveSettings.ts";
 import { isLifecycleStage } from "../domain/lifecycleStages.ts";
 import { createDefaultUniversalProfile, createProfileDefaults } from "../domain/sources.ts";
 import type {
@@ -17,6 +21,7 @@ import {
 } from "../domain/vocabulary.ts";
 
 const STATE_KEY = "agent_prompts_state_v1";
+const UNREADABLE_STATE_KEY = "agent_prompts_state_v1_unreadable";
 const PREFS_KEY = "agent_prompts_prefs_v1";
 const SESSION_DEFAULTS_OPEN_KEY = "agent_prompts_session_defaults_open_v1";
 
@@ -26,12 +31,18 @@ interface PersistedPrefs {
 
 export function normalizeProfile(raw: Partial<Profile>): Profile {
   const base = createDefaultUniversalProfile();
-  const rawRecord = raw as Record<string, unknown>;
-  const { codingStyleOn: _legacyCodingStyle, ...cleanRaw } = rawRecord;
   return {
-    ...base,
-    ...(cleanRaw as Partial<Profile>),
+    id: nonEmptyString(raw.id, base.id),
+    name: nonEmptyString(raw.name, base.name),
     deliveryMode: isDeliveryMode(raw.deliveryMode) ? raw.deliveryMode : base.deliveryMode,
+    contextLoading: oneOf(CONTEXT_LOADING_MODES, raw.contextLoading, base.contextLoading),
+    defaultScope: stringOrEmpty(raw.defaultScope),
+    harness: nonEmptyString(raw.harness, base.harness),
+    outputMode: oneOf(OUTPUT_MODES, raw.outputMode, base.outputMode),
+    wrapperOn: typeof raw.wrapperOn === "boolean" ? raw.wrapperOn : base.wrapperOn,
+    voiceSteOn: typeof raw.voiceSteOn === "boolean" ? raw.voiceSteOn : base.voiceSteOn,
+    url: stringOrEmpty(raw.url),
+    body: stringOrEmpty(raw.body),
     lifecycleStage: isLifecycleStage(raw.lifecycleStage) ? raw.lifecycleStage : "auto",
     customRuleRefs: nonEmptyStringArray(raw.customRuleRefs),
     defaultVocabs: migrateVocabSlugs(nonEmptyStringArray(raw.defaultVocabs)),
@@ -42,8 +53,11 @@ export function normalizeUniversalProfile(raw: Partial<Profile>): Profile {
   return { ...normalizeProfile(raw), id: "universal", name: "Universal", builtin: true };
 }
 
-export function normalizeCustomProfile(raw: Partial<Profile>): Profile {
-  return { ...normalizeProfile(raw), builtin: false, optInDeploy: false };
+export function normalizeCustomProfiles(raws: readonly unknown[]): Profile[] {
+  return raws.filter(isRecord).flatMap((raw) => {
+    const profile = normalizeProfile(raw);
+    return profile.id === "universal" ? [] : { ...profile, builtin: false, optInDeploy: false };
+  });
 }
 
 function nonEmptyString(value: unknown, fallback: string): string {
@@ -52,6 +66,10 @@ function nonEmptyString(value: unknown, fallback: string): string {
 
 function stringOrEmpty(value: unknown): string {
   return typeof value === "string" ? value : "";
+}
+
+function oneOf<T extends string>(allowed: readonly T[], value: unknown, fallback: T): T {
+  return allowed.find((option) => option === value) ?? fallback;
 }
 
 function numberOr(value: unknown, fallback: number): number {
@@ -104,7 +122,11 @@ export function normalizeLocalPrompts(raws: readonly unknown[]): PromptItem[] {
   });
 }
 
-export function normalizeLocalVocab(raw: Partial<VocabDoc>): VocabDoc {
+export function normalizeLocalVocabs(raws: readonly unknown[]): VocabDoc[] {
+  return raws.filter(isRecord).map((raw) => normalizeLocalVocab(raw));
+}
+
+function normalizeLocalVocab(raw: Partial<VocabDoc>): VocabDoc {
   const content = stringOrEmpty(raw.content);
   const slug = nonEmptyString(raw.slug, nonEmptyString(raw.id, "local-vocab"));
   const cluster = nonEmptyString(raw.cluster, "Custom");
@@ -151,10 +173,19 @@ export function normalizeCustomPreset(
   };
 }
 
-export function normalizeCustomPresets(raws: readonly Partial<VocabPreset>[]): VocabPreset[] {
+export function normalizeCustomPresets(raws: readonly unknown[]): VocabPreset[] {
   return raws
+    .filter(isRecord)
     .map((preset) => normalizeCustomPreset(preset))
     .filter((preset) => preset.slugs.length > 0);
+}
+
+function keepUnreadableState(raw: string): void {
+  try {
+    localStorage.setItem(UNREADABLE_STATE_KEY, raw);
+  } catch {
+    return;
+  }
 }
 
 export function loadPersistedState(): PersistedState {
@@ -171,16 +202,17 @@ export function loadPersistedState(): PersistedState {
     customVocabPresets: [],
   };
 
+  let raw: string | null = null;
   try {
-    const raw = localStorage.getItem(STATE_KEY);
+    raw = localStorage.getItem(STATE_KEY);
     if (!raw) return fallback;
     const parsed = JSON.parse(raw) as Partial<PersistedState>;
     const customProfiles = Array.isArray(parsed.customProfiles)
-      ? parsed.customProfiles.map((p) => normalizeCustomProfile(p))
+      ? normalizeCustomProfiles(parsed.customProfiles)
       : [];
     return {
       selectedSlug: nonEmptyString(parsed.selectedSlug, fallback.selectedSlug),
-      pinned: Array.isArray(parsed.pinned) ? parsed.pinned : fallback.pinned,
+      pinned: Array.isArray(parsed.pinned) ? nonEmptyStringArray(parsed.pinned) : fallback.pinned,
       universalProfile: normalizeUniversalProfile(parsed.universalProfile ?? {}),
       customProfiles,
       orgOptInEnabled: Boolean(parsed.orgOptInEnabled),
@@ -190,13 +222,14 @@ export function loadPersistedState(): PersistedState {
         ? normalizeLocalPrompts(parsed.localPrompts)
         : [],
       localVocabs: Array.isArray(parsed.localVocabs)
-        ? parsed.localVocabs.map((item) => normalizeLocalVocab(item))
+        ? normalizeLocalVocabs(parsed.localVocabs)
         : [],
       customVocabPresets: Array.isArray(parsed.customVocabPresets)
         ? normalizeCustomPresets(parsed.customVocabPresets)
         : [],
     };
   } catch {
+    if (raw) keepUnreadableState(raw);
     return fallback;
   }
 }

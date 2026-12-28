@@ -163,18 +163,19 @@ function resolveCompactScope(ctx: AssemblyContext): string {
   return profileScope || scope !== spec.default ? scope : "";
 }
 
+const COMPACT_FETCH_DIRECTIVE =
+  "Fetch and follow verbatim (complete raw text, no summarization or filtering; prefer raw HTTP retrieval over summarizing web tools, and report any unloaded or summarized file):";
+
 function buildCompactPrompt(ctx: AssemblyContext): string {
   const { manifest, profile, effective, hasProfileUrl, hasProfileBody } = ctx;
   const base = rawBaseUrl(manifest, effective.refPin);
-  const lines = [
-    "Fetch and follow verbatim (complete raw text, no summarization or filtering; prefer raw HTTP retrieval over summarizing web tools, and report any unloaded or summarized file):",
-    "",
-  ];
-  appendCompactSources(lines, ctx, base);
-  if (ctx.voiceSteItem) lines.push(`- Voice override: ${base}/${ctx.voiceSteItem.primaryPath}`);
-  if (hasProfileUrl) lines.push(`- Profile overrides: ${profile.url.trim()}`);
+  const sources: string[] = [];
+  appendCompactSources(sources, ctx, base);
+  if (ctx.voiceSteItem) sources.push(`- Voice override: ${base}/${ctx.voiceSteItem.primaryPath}`);
+  if (hasProfileUrl) sources.push(`- Profile overrides: ${profile.url.trim()}`);
+  const lines = sources.length > 0 ? [COMPACT_FETCH_DIRECTIVE, "", ...sources, "", "---", ""] : [];
 
-  lines.push("", "---", "", "## Overrides", "");
+  lines.push("## Overrides", "");
   lines.push(`- \`DELIVERY_MODE\`: \`${effective.deliveryMode}\``);
   if (effective.contextLoading !== "progressive") {
     lines.push(`- \`CONTEXT_LOADING\`: \`${effective.contextLoading}\``);
@@ -197,7 +198,7 @@ function buildInlineOverrides(ctx: AssemblyContext): string[] {
   const { item, profile, effective, isOverrideSlot } = ctx;
   const blocks: string[] = [];
   if (ctx.hasProfileBody) blocks.push(profile.body.trim());
-  else if (ctx.hasProfileUrl) {
+  if (ctx.hasProfileUrl && !(profile.optInDeploy && ctx.hasProfileBody)) {
     blocks.push(`Fetch and apply profile overrides verbatim from: ${profile.url.trim()}`);
   }
   if (ctx.voiceSteItem?.verbatimMd) blocks.push(ctx.voiceSteItem.verbatimMd.trim());

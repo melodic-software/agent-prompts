@@ -38,7 +38,7 @@ import {
 } from "../src/domain/vocabulary.ts";
 import {
   normalizeCustomPreset,
-  normalizeLocalVocab,
+  normalizeLocalVocabs,
   normalizeProfile,
 } from "../src/state/storage.ts";
 import { findVocab, makeLocalVocab, manifest } from "./support.mjs";
@@ -350,14 +350,16 @@ describe("vocabulary domain helpers", () => {
     assert.deepEqual(parsed.unknown, []);
   });
 
-  test("normalizeLocalVocab and normalizeCustomPreset migrate legacy records safely", () => {
-    const legacyDoc = normalizeLocalVocab({
-      id: "legacy-craft",
-      slug: "legacy-craft",
-      title: "Legacy Craft",
-      cluster: "My Team",
-      content: "# Legacy Craft\n\n## Core\n\n- First hook\n- Second hook\n",
-    });
+  test("normalizeLocalVocabs and normalizeCustomPreset migrate legacy records safely", () => {
+    const [legacyDoc] = normalizeLocalVocabs([
+      {
+        id: "legacy-craft",
+        slug: "legacy-craft",
+        title: "Legacy Craft",
+        cluster: "My Team",
+        content: "# Legacy Craft\n\n## Core\n\n- First hook\n- Second hook\n",
+      },
+    ]);
     assert.equal(legacyDoc.domainSlug, "local");
     assert.equal(legacyDoc.domain, "My Team");
     assert.equal(legacyDoc.subGroup, "Local");
@@ -366,13 +368,15 @@ describe("vocabulary domain helpers", () => {
     assert.deepEqual(legacyDoc.previewTerms, ["First hook", "Second hook"]);
     assert.equal(legacyDoc.termCount, 2);
 
-    const malformedDoc = normalizeLocalVocab({
-      slug: "bad-types",
-      scope: "not-an-array",
-      related: 42,
-      previewTerms: null,
-      content: "- Safe term\n",
-    });
+    const [malformedDoc] = normalizeLocalVocabs([
+      {
+        slug: "bad-types",
+        scope: "not-an-array",
+        related: 42,
+        previewTerms: null,
+        content: "- Safe term\n",
+      },
+    ]);
     assert.deepEqual(malformedDoc.scope, ["Local"]);
     assert.deepEqual(malformedDoc.related, []);
     assert.deepEqual(malformedDoc.previewTerms, ["Safe term"]);
@@ -726,7 +730,7 @@ describe("vocabulary domain helpers", () => {
     assert.equal(fromAll.backLabel, "All Lists");
 
     const fromPresets = navigate({
-      vocabMode: "packages",
+      vocabMode: "presets",
     });
     assert.equal(fromPresets.backLabel, "Presets");
 

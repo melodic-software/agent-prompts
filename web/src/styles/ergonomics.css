@@ -28,7 +28,14 @@ html {
   contain: layout style;
 }
 
-:is(.catalog-card, .domain-card, .vocab-card, .vocab-compact-row, .pkg-card, .flow-landing-card) {
+:is(
+  .catalog-card,
+  .domain-card,
+  .vocab-card,
+  .vocab-compact-row,
+  .vocab-preset-card,
+  .flow-landing-card
+) {
   content-visibility: auto;
   contain-intrinsic-size: auto 180px;
 }
@@ -144,9 +151,9 @@ label:has(> input.sr-only:focus-visible) {
 }
 
 @media (pointer: coarse) {
-  :is(.pin-btn, .segmented button, .chip, .btn-sm, .btn-icon, .pkg-delete-btn),
+  :is(.pin-btn, .segmented button, .chip, .btn-sm, .btn-icon, .vocab-preset-delete-btn),
   :is(.toast-dismiss, .toast-undo, .profile-trigger, .preset-chip, .crumb-btn, .rel-link),
-  :is(.pkg-chip, .suggest-chip, .flow-mod-pill, .related-toggle) {
+  :is(.vocab-preset-chip, .suggest-chip, .flow-mod-pill, .related-toggle) {
     min-height: 44px;
     min-width: 44px;
   }
@@ -192,7 +199,7 @@ label:has(> input.sr-only:focus-visible) {
   }
 
   :is(.btn-secondary, .input, .select, .textarea, .catalog-card, .domain-card, .vocab-card, .toast),
-  :is(.vocab-compact-row, .pkg-card, .flow-landing-card, .flow-stage-focus, .aside-panel),
+  :is(.vocab-compact-row, .vocab-preset-card, .flow-landing-card, .flow-stage-focus, .aside-panel),
   :is(.popover-panel, .vocab-picker-popover) {
     border: 1px solid var(--border-strong);
   }
@@ -210,9 +217,16 @@ label:has(> input.sr-only:focus-visible) {
   }
 
   :is(.btn, .btn-icon, .profile-trigger, .segmented, .segmented button, .chip, .tag),
-  :is(.dom-pill, .scope-pill, .flow-mod-pill, .pkg-chip, .suggest-chip, dialog),
+  :is(.dom-pill, .scope-pill, .flow-mod-pill, .vocab-preset-chip, .suggest-chip, dialog),
   :is(.preset-chip, .vocab-chip, .tray-chip, .vocab-term-chip, .dom-badge, .scope-badge, .toast),
-  :is(.switch-btn, .catalog-card, .domain-card, .vocab-card, .vocab-compact-row, .pkg-card),
+  :is(
+    .switch-btn,
+    .catalog-card,
+    .domain-card,
+    .vocab-card,
+    .vocab-compact-row,
+    .vocab-preset-card
+  ),
   :is(.aside-panel, .popover-panel, .vocab-picker-popover),
   :is(.vocab-tray, .toast-undo, .toast-dismiss, .inline-status-row, .retry-banner, .brand-dot),
   :is(.dialog-confirm-bar, .status-dot, .dom-dot) {
@@ -226,7 +240,7 @@ label:has(> input.sr-only:focus-visible) {
     .active,
     .selected
   ),
-  :is(.active-pkg, .is-active, .preset-highlight, .status-dot.on) {
+  :is(.active-preset, .is-active, .preset-highlight, .status-dot.on) {
     border-color: Highlight;
   }
 

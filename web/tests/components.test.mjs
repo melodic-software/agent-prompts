@@ -1,15 +1,15 @@
 import assert from "node:assert/strict";
 import fs from "node:fs";
 import path from "node:path";
-import { after, before, describe, test } from "node:test";
+import { describe, test } from "node:test";
 import { fileURLToPath } from "node:url";
 
 import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
-import { createServer } from "vite";
 
 import { buildShareUrl } from "../src/domain/routing.ts";
 import { createDefaultUniversalProfile } from "../src/domain/sources.ts";
+import { startComponentServer } from "./component-server.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const manifest = JSON.parse(
@@ -35,26 +35,15 @@ function Probe({ component, run }) {
 }
 
 describe("rendered views", () => {
-  let server;
-
-  before(async () => {
-    server = await createServer({
-      root,
-      configFile: false,
-      appType: "custom",
-      optimizeDeps: { noDiscovery: true },
-      server: { middlewareMode: true, hmr: false, ws: false, watch: null },
-    });
-  });
-  after(() => server.close());
+  const loadComponent = startComponentServer();
 
   async function render(name, props) {
-    const module = await server.ssrLoadModule(`/src/components/${name}.tsx`);
+    const module = await loadComponent(name);
     return renderToStaticMarkup(createElement(module[name], props));
   }
 
   async function renderSteps(name, initialProps, steps, file = name) {
-    const module = await server.ssrLoadModule(`/src/components/${file}.tsx`);
+    const module = await loadComponent(file);
     const run = { props: initialProps, steps: [...steps] };
     return renderToStaticMarkup(createElement(Probe, { component: module[name], run }));
   }
@@ -246,9 +235,9 @@ describe("rendered views", () => {
       rawBase: "https://raw.githubusercontent.com/org/repo/main",
       shareUrlFor: (route) => buildShareUrl("https://example.test/app/", route),
     };
-    const html = await render("VocabPackagesView", props);
+    const html = await render("VocabPresetsView", props);
     assert.match(html, />Saved Presets<.*>C<.*>Cross-Context Presets<.*>B<.*Local Presets<.*>A</);
-    assert.match(html, /class="pkg-card preset-highlight"[^>]*data-preset-id="b"/);
+    assert.match(html, /class="vocab-preset-card preset-highlight"[^>]*data-preset-id="b"/);
     assert.match(
       html,
       /data-testid="preset-copy-link-b"[^>]*aria-label="Copy link to B preset"[^>]*>.*Copy link/,
@@ -398,7 +387,7 @@ describe("rendered views", () => {
       onOnlySelectedChange() {},
       onSearchChange() {},
       onDensityChange() {},
-      onViewPackages() {},
+      onViewPresets() {},
       onOpenRecommend() {},
       onToggleSelect() {},
       onInspect() {},

@@ -30,11 +30,19 @@ export const ToastBar = memo(function ToastBar({ store }: ToastBarProps) {
     };
   }, [store]);
 
+  // Why: an open dialog covers everything outside the top layer, and the latest popover is on top.
+  useEffect(() => {
+    const el = containerRef.current;
+    if (!el?.isConnected || nonce === 0) return;
+    if (el.matches(":popover-open")) el.hidePopover();
+    if (visible) el.showPopover();
+  }, [visible, nonce]);
+
   const isError = tone === "error";
   const classes = `toast ${visible ? "show" : ""} ${isError ? "toast-error" : ""}`.trim();
 
   return (
-    <div ref={containerRef} className={classes}>
+    <div ref={containerRef} className={classes} popover="manual">
       <span
         role="status"
         aria-live="polite"

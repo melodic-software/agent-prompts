@@ -339,8 +339,8 @@ dialog::backdrop {
 
 .toast {
   position: fixed;
-  top: 68px;
-  right: 20px;
+  inset: 68px 20px auto auto;
+  margin: 0;
   z-index: 80;
   padding: 10px 16px;
   border-radius: var(--radius-md);

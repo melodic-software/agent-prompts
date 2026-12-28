@@ -34,7 +34,7 @@ interface VocabDomainDetailProps {
   readonly onOnlySelectedChange: (next: boolean) => void;
   readonly onSearchChange: (value: string) => void;
   readonly onDensityChange: (density: VocabDensity) => void;
-  readonly onViewPackages: () => void;
+  readonly onViewPresets: () => void;
   readonly onOpenRecommend: (domainSlug: string) => void;
   readonly onToggleSelect: (slug: string) => void;
   readonly onInspect: (slug: string, context?: VocabInspectContext | null) => void;
@@ -52,7 +52,7 @@ interface DomainBannerActionsProps {
   readonly rawBase?: string | undefined;
   readonly shareUrlFor?: ((route: AppRoute) => string) | undefined;
   readonly selectedShareSlugs?: readonly string[] | undefined;
-  readonly onViewPackages: () => void;
+  readonly onViewPresets: () => void;
   readonly onOpenRecommend: (domainSlug: string) => void;
   readonly onCopyText?:
     | ((text: string, toastMessage?: string, onCopied?: () => void) => Promise<void>)
@@ -65,7 +65,7 @@ function DomainBannerActions({
   rawBase,
   shareUrlFor,
   selectedShareSlugs,
-  onViewPackages,
+  onViewPresets,
   onOpenRecommend,
   onCopyText,
 }: DomainBannerActionsProps) {
@@ -91,7 +91,7 @@ function DomainBannerActions({
   return (
     <div className="domain-banner-actions">
       {domainPresetCount > 0 ? (
-        <button type="button" className="btn btn-primary btn-sm tabular" onClick={onViewPackages}>
+        <button type="button" className="btn btn-primary btn-sm tabular" onClick={onViewPresets}>
           View {domainPresetCount} matching preset{domainPresetCount === 1 ? "" : "s"} →
         </button>
       ) : null}
@@ -153,7 +153,7 @@ export function VocabDomainDetail(props: VocabDomainDetailProps) {
     onOnlySelectedChange,
     onSearchChange,
     onDensityChange,
-    onViewPackages,
+    onViewPresets,
     onOpenRecommend,
     onToggleSelect,
     onInspect,
@@ -283,7 +283,7 @@ export function VocabDomainDetail(props: VocabDomainDetailProps) {
           rawBase={rawBase}
           shareUrlFor={shareUrlFor}
           selectedShareSlugs={selectedShareSlugs}
-          onViewPackages={onViewPackages}
+          onViewPresets={onViewPresets}
           onOpenRecommend={onOpenRecommend}
           onCopyText={onCopyText}
         />

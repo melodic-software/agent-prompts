@@ -245,7 +245,7 @@ function resolveReturnViewLabel(
   activeDomain: VocabDomain | null | undefined,
 ): string {
   if (vocabMode === "flows") return "Guided Flows";
-  if (vocabMode === "packages") return "Presets";
+  if (vocabMode === "presets") return "Presets";
   if (vocabMode === "all") return "All Lists";
   if (vocabMode === "domains") return activeDomain?.title ?? "All Domains";
   return activeDomain?.title ?? "All Lists";

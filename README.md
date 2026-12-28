@@ -115,10 +115,10 @@ bash scripts/check-prompts.test.sh
 bash scripts/check-vocabulary.test.sh
 ```
 
-CI also opens every document in a browser. To run that locally, use `npm --workspace web run test:browser` with these optional variables:
+CI also opens every document in a browser. To run that locally, install with `npm ci` and `npx playwright-core install --no-shell chromium`, then use `npm --workspace web run test:browser` with these optional variables:
 
 - `PAGE_URL`: test a published page instead of a fresh build.
-- `BROWSER_ADAPTER`: a module whose `open(cleanUp)` returns a browser, such as one from the `browser-launcher` library in `melodic-software/games`.
+- `BROWSER_ADAPTER`: use another browser instead of the installed Chromium: a module whose `open(cleanUp)` returns a browser, such as one from the `browser-launcher` library in `melodic-software/games`.
 - `SCREENSHOT_DIR`: save a picture of every tab.
 
 The validator checks `prompts/` (override with `--prompts-dir <path>` or positional `<path>`) and auto-discovers the sibling `adapters/` (override with `--adapters-dir <path>`), `starters/` (override with `--starters-dir <path>`), `tasks/` (override with `--tasks-dir <path>`), and `guides/` (override with `--guides-dir <path>`) directories. To screen additional local-only terms without embedding private literals in the script, pass `--deny-file <path>` or set `CHECK_PROMPTS_DENY_FILE`.

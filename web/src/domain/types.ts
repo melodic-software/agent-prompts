@@ -9,7 +9,7 @@ export type OutputMode = "inline" | "compact" | "task-only";
 export type LifecycleStage =
   "auto" | "discover" | "prototype" | "design" | "implement" | "verify" | "deliver" | "custom";
 export type VocabCopyMode = "terms" | "diagnostic" | "urls";
-export type VocabViewMode = "flows" | "domains" | "all" | "packages";
+export type VocabViewMode = "flows" | "domains" | "all" | "presets";
 export type VocabPresetType = "all" | "saved" | "cross" | "domain";
 export type VocabSortMode = "tier" | "title" | "terms" | "selected";
 export type VocabDensity = "cards" | "compact";
@@ -261,6 +261,7 @@ export interface EffectiveSettings {
   readonly vocabSlugs: readonly string[];
   readonly refPin: RefPin;
   readonly isModifiedFromProfile: boolean;
+  readonly canSaveToProfile: boolean;
 }
 
 export interface AssembledPrompt {

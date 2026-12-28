@@ -94,8 +94,8 @@ export function VocabSelectionTray(props: VocabSelectionTrayProps) {
   } = props;
 
   const [expanded, setExpanded] = useState(false);
-  const [savingPackage, setSavingPackage] = useState(false);
-  const [packageName, setPackageName] = useState("");
+  const [savingPreset, setSavingPreset] = useState(false);
+  const [presetName, setPresetName] = useState("");
 
   if (selectedVocabs.length === 0) return null;
 
@@ -106,19 +106,19 @@ export function VocabSelectionTray(props: VocabSelectionTrayProps) {
 
   function handleSaveSubmit(event: React.FormEvent<HTMLFormElement>) {
     event.preventDefault();
-    const clean = packageName.trim();
+    const clean = presetName.trim();
     if (!clean) return;
     onSaveCustomPreset(
       clean,
       selectedVocabs.map((d) => d.slug),
     );
-    setPackageName("");
-    setSavingPackage(false);
+    setPresetName("");
+    setSavingPreset(false);
   }
 
   function handleClear() {
     onClearSelection();
-    setSavingPackage(false);
+    setSavingPreset(false);
     setExpanded(false);
   }
 
@@ -201,13 +201,13 @@ export function VocabSelectionTray(props: VocabSelectionTrayProps) {
             copiedLink={copiedLink}
             shareCount={shareableCount ?? selectedVocabs.length}
             onCopyShareLink={onCopyShareLink}
-            onToggleSave={() => setSavingPackage((v) => !v)}
+            onToggleSave={() => setSavingPreset((v) => !v)}
             onClear={handleClear}
           />
         </div>
       </div>
 
-      {savingPackage ? (
+      {savingPreset ? (
         <form className="tray-save-form" onSubmit={handleSaveSubmit}>
           <input
             type="text"
@@ -215,8 +215,8 @@ export function VocabSelectionTray(props: VocabSelectionTrayProps) {
             aria-label="Preset name"
             className="input"
             placeholder="Preset name (e.g. 2D Cozy Tactical Roguelite)"
-            value={packageName}
-            onChange={(e) => setPackageName(e.target.value)}
+            value={presetName}
+            onChange={(e) => setPresetName(e.target.value)}
           />
           <button type="submit" className="btn btn-primary btn-sm tabular">
             Save ({selectedVocabs.length})
@@ -224,7 +224,7 @@ export function VocabSelectionTray(props: VocabSelectionTrayProps) {
           <button
             type="button"
             className="btn btn-quiet btn-sm"
-            onClick={() => setSavingPackage(false)}
+            onClick={() => setSavingPreset(false)}
           >
             Cancel
           </button>
