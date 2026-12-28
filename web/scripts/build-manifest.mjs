@@ -427,6 +427,11 @@ function buildRulesDocs(ctx, adapterFiles, workflowPrompts, starters) {
   return rulesDocs;
 }
 
+/**
+ * @param {string} targetRepoDir
+ * @param {{ includeGitDates?: boolean, preferEnvRepo?: boolean }} [options]
+ * @returns {import("../src/domain/types.ts").Manifest}
+ */
 export function loadManifestFromRepo(targetRepoDir, options = {}) {
   const ctx = createRepoContext(targetRepoDir, options);
   const repoSlug = detectRepoSlug(ctx, Boolean(options.preferEnvRepo));

@@ -2,11 +2,11 @@ import { type AppRoute, buildShareUrl, defaultPagesBaseUrl } from "./routing.ts"
 import { rawBaseUrl } from "./sources.ts";
 import type { Manifest, ParamSpec, PromptItem, RuleDoc } from "./types.ts";
 
-export const CATALOG_SCHEMA_VERSION = 1;
+const CATALOG_SCHEMA_VERSION = 1;
 
 type CatalogParam = Pick<ParamSpec, "name" | "default" | "allowed">;
 
-export interface CatalogItem {
+interface CatalogItem {
   readonly id: string;
   readonly kind: string;
   readonly title: string;

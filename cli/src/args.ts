@@ -35,7 +35,7 @@ export interface ListCommand {
   readonly repoPath: string | null;
 }
 
-export interface ExportCatalogCommand {
+interface ExportCatalogCommand {
   readonly command: "catalog";
   readonly json: boolean;
   readonly repoPath: string | null;
