@@ -136,7 +136,7 @@ export function run({ promptsDir, startersDir, write = false }) {
     errors.push(...syncOutputs(outputs, { write, fix: "node tools/render-kernel.mjs --write" }));
   }
   const summary = `kernel\tbytes=${size.bytes}\tlines=${size.lines}\treanchor_bytes=${size.reanchorBytes}`;
-  return { errors, summary };
+  return { errors, size, summary };
 }
 
 function main() {
