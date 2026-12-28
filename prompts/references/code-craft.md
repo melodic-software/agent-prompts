@@ -22,7 +22,7 @@ Read before writing or refactoring code, designing domain models, public APIs, a
 
 - **Always-valid models:** Parse untrusted input once at meaningful boundaries into strong domain types, value objects, and strongly-typed IDs ("parse, don't validate") so illegal states are unrepresentable, without wrapping trivial locals. Guard instantiation with private constructors and validated factories; keep domain models and wire DTOs persistence-ignorant via separate validators, explicit data mappers, and wire adapters.
 - **IDs, money, time:** Avoid exposing sequential auto-increment keys externally; prefer persistence-ignorant time-ordered IDs (e.g. UUIDv7). Represent money and exact measurements as exact decimals or minor-unit integers with currency/unit and explicit rounding mode, never binary float. Inject an abstract clock; keep persistence, logs, and wire contracts locale-invariant (ISO 8601 UTC, IANA timezones, ordinal comparisons); localize only at the UI or notification edge.
-- **Positional and temporal safety:** Replace boolean flags and wide parameter lists with distinct types, named options, or separate methods. Remove temporal coupling structurally: constructors, phased return types, or exhaustive state machines.
+- **Positional and temporal safety:** Replace boolean-flag traps and wide parameter lists with distinct types, named options, or separate methods. Remove temporal coupling structurally: constructors, phased return types, or exhaustive state machines.
 
 ## Failure Modeling
 
