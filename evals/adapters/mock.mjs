@@ -27,14 +27,7 @@ export function createMockAdapter(options = {}) {
       if (entry && typeof entry === "object") {
         return normalizeTranscript(entry);
       }
-      return normalizeTranscript({
-        finalText: "",
-        toolCalls: [],
-        loadedFiles: [],
-        turns: 1,
-        tokens: { input: 0, output: 0 },
-        durationMs: 1,
-      });
+      return normalizeTranscript({ durationMs: 1 });
     },
   };
 }

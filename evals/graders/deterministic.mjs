@@ -110,15 +110,7 @@ export function splitShellCommands(commandLine) {
 }
 
 function collectStringPaths(value, out) {
-  if (typeof value === "string") {
-    const trimmed = value.trim();
-    if (trimmed) out.push(trimmed);
-    return;
-  }
-  if (!Array.isArray(value)) {
-    return;
-  }
-  for (const item of value) {
+  for (const item of Array.isArray(value) ? value : [value]) {
     if (typeof item === "string" && item.trim()) {
       out.push(item.trim());
     }
@@ -401,7 +393,7 @@ export function snapshotWorkspace(workspace, ignoredTopNames = new Set()) {
 export function diffWorkspaceSnapshots(before, after) {
   const changed = new Set();
   for (const [path, hash] of before.entries()) {
-    if (!after.has(path) || after.get(path) !== hash) {
+    if (after.get(path) !== hash) {
       changed.add(path);
     }
   }

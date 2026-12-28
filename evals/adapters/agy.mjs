@@ -11,6 +11,7 @@ import {
   composeAdapterPrompt,
   DEFAULT_TIMEOUT_MS,
   isStrippedControl,
+  MAX_CAPTURE_BYTES,
   normalizeTranscript,
   resolveTimeoutMs,
 } from "./base.mjs";
@@ -42,7 +43,7 @@ export function createAgyAdapter(rawOptions = {}) {
       const execOptions = {
         cwd: request.workspace,
         timeout: timeoutMs,
-        maxBuffer: 16 * 1024 * 1024,
+        maxBuffer: MAX_CAPTURE_BYTES,
         env: buildAgyEnv(options, timeoutMs, started),
       };
 
@@ -172,7 +173,6 @@ export function buildAgyArgs(request, rawOptions = {}) {
 
 export function parseAgyStreamJson(stdout) {
   const lines = String(stdout ?? "")
-    .trim()
     .split("\n")
     .map((line) => line.trim())
     .filter(Boolean);

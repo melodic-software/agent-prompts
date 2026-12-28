@@ -5,6 +5,7 @@ import {
   buildAdapterEnv,
   composeAdapterPrompt,
   DEFAULT_TIMEOUT_MS,
+  MAX_CAPTURE_BYTES,
   normalizeTranscript,
   resolveTimeoutMs,
 } from "./base.mjs";
@@ -37,7 +38,7 @@ export function createGeminiAdapter(options = {}) {
       const { stdout } = await runner(binary, args, {
         cwd: request.workspace,
         timeout: timeoutMs,
-        maxBuffer: 16 * 1024 * 1024,
+        maxBuffer: MAX_CAPTURE_BYTES,
         env: buildAdapterEnv(options, timeoutMs, started),
       });
       const parsed = parseCliJson(stdout);
