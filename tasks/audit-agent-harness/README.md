@@ -24,7 +24,7 @@ Fetch and follow verbatim (complete raw text, no summarization or filtering):
 
 | Parameter | Default | Allowed Values / Format |
 | :--- | :--- | :--- |
-| `SCOPE` | `current-repository` | Explicit repository, prompt/skill directory, or harness codebase path list |
+| `SCOPE` | `current-repository` | `current-repository` or explicit repository, prompt/skill directory, or harness codebase path list |
 | `AUDIT_SURFACE` | `both` | `prompts` \| `harness` \| `both` |
 | `UNATTENDED_RUNS` | `auto` | `auto` \| `yes` \| `no` |
 | `OUTPUT_MODE` | `read-only` | `read-only` \| `apply` |

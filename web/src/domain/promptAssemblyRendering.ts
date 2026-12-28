@@ -10,6 +10,17 @@ export function sameStringList(a: readonly string[], b: readonly string[]): bool
   return a.length === b.length && a.every((v, idx) => v === b[idx]);
 }
 
+export function savedParamValue(
+  item: PromptItem,
+  name: string,
+  paramValues: ParamValuesMap,
+): string | undefined {
+  const saved = paramValues[item.slug]?.[name];
+  const options = item.params.find((p) => p.name === name)?.options ?? [];
+  if (saved !== undefined && options.length > 0 && !options.includes(saved)) return undefined;
+  return saved;
+}
+
 export function getParamValue(
   item: PromptItem,
   name: string,
@@ -17,7 +28,7 @@ export function getParamValue(
   profile: Profile,
   sessionOverrides: SessionOverrides,
 ): string {
-  const saved = paramValues[item.slug]?.[name];
+  const saved = savedParamValue(item, name, paramValues);
   if (saved !== undefined) return saved;
   if (name === "SCOPE") {
     const effScope = (sessionOverrides.scope ?? profile.defaultScope).trim();

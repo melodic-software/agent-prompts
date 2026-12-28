@@ -1,4 +1,4 @@
-import { sameStringList } from "./promptAssemblyRendering.ts";
+import { sameStringList, savedParamValue } from "./promptAssemblyRendering.ts";
 import type {
   ContextLoading,
   DeliveryMode,
@@ -41,8 +41,7 @@ export function isDeliveryMode(value: unknown): value is DeliveryMode {
 function isReadOnlyTask(item: PromptItem, paramValues: ParamValuesMap): boolean {
   const spec = item.params.find((p) => p.name === "OUTPUT_MODE");
   if (!spec) return false;
-  const { OUTPUT_MODE: saved } = paramValues[item.slug] ?? {};
-  const outputMode = saved ?? spec.default;
+  const outputMode = savedParamValue(item, "OUTPUT_MODE", paramValues) ?? spec.default;
   return outputMode === "read-only" || outputMode === "report-only" || outputMode === "plan-only";
 }
 

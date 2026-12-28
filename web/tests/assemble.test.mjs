@@ -39,7 +39,11 @@ describe("prompt assembly", () => {
     );
     assert.ok(readOnly.length > 0);
     for (const item of readOnly) {
-      assert.match(assemble(item).text, /- `DELIVERY_MODE`: `read-only`/, item.slug);
+      const stale = { paramValues: { [item.slug]: { OUTPUT_MODE: "apply" } } };
+      for (const { text } of [assemble(item), assemble(item, stale)]) {
+        assert.match(text, /- `DELIVERY_MODE`: `read-only`/, item.slug);
+        assert.doesNotMatch(text, /`OUTPUT_MODE`: `?apply/, item.slug);
+      }
     }
   });
 

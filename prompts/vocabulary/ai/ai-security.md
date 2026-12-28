@@ -6,7 +6,7 @@
 - Direct prompt injection and multi-turn jailbreak resistance
 - Indirect prompt injection (retrieved docs, web pages, tool outputs)
 - Cross-modal prompt injection (hidden text in images, audio, metadata)
-- Hidden-markup indirect injection defense (asymmetric stop-only trust)
+- Hidden-markup indirect injection defense (untrusted text may only halt work)
 - Spotlighting (delimiting, datamarking, and encoding untrusted spans)
 - Untrusted-data framing and structural delimiter isolation
 - Dual-LLM privilege separation (quarantined reader vs. planner)

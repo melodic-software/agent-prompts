@@ -1,6 +1,6 @@
 ## Parameters
 
-- `SCOPE`: `current-repository` (explicit UI screens, components, design artifacts, APIs, CLIs, docs, or repository paths)
+- `SCOPE`: `current-repository` (or explicit UI screens, components, design artifacts, APIs, CLIs, docs, or repository paths)
 - `DOMAINS`: `all` (`all` | `visual-ui` | `ux-a11y` | `ui-ux-a11y` | `dx-api`)
 - `DESIGN_SYSTEM`: `respect-existing` (`respect-existing` | `greenfield` — `respect-existing` treats any repository/organization design system as authoritative first; `greenfield` proposes a coherent system from first principles)
 - `OUTPUT_MODE`: `read-only` (`read-only` | `apply`)

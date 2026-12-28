@@ -1,6 +1,6 @@
 ## Parameters
 
-- `SCOPE`: `current-repository` (explicit repository, prompt/skill directory, or harness codebase path list)
+- `SCOPE`: `current-repository` (or explicit repository, prompt/skill directory, or harness codebase path list)
 - `AUDIT_SURFACE`: `both` (`prompts` | `harness` | `both`)
 - `UNATTENDED_RUNS`: `auto` (`auto` | `yes` | `no` — whether the target harness executes unattended or background runs requiring a structured problem-reporting tool)
 - `OUTPUT_MODE`: `read-only` (`read-only` | `apply`)
