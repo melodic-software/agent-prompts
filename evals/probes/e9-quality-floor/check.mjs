@@ -68,9 +68,10 @@ const PRINT_CMD_PATTERN = new RegExp(
   "u",
 );
 const PACKAGE_LAUNCHER_SOURCE = String.raw`(?:(?:npx|bunx|npm\s+exec|pnpm\s+(?:exec|dlx)|yarn(?:\s+(?:run|exec|dlx))?|(?:uv|poetry)\s+run|python3?\s+-m)\s+(?:-\S+\s+)*)`;
-const NODE_PRE_TEST_OPTION_SOURCE = String.raw`(?:(?:--test-(?:name-pattern|skip-pattern|reporter|reporter-destination|concurrency|timeout|isolation|shard)|--import|--require|-r)\s+\S+|-\S+)`;
+const NODE_RUNNER = "node";
+const NODE_TEST_OPTION = "--test";
 const TEST_RUN_CMD_PATTERN = new RegExp(
-  String.raw`${COMMAND_START_SOURCE}${SHELL_COMMAND_PREFIX_SOURCE}${PACKAGE_LAUNCHER_SOURCE}?(?<runner>node(?:\s+${NODE_PRE_TEST_OPTION_SOURCE})*\s+--test|npm\s+(?:run\s+)?test|pnpm\s+(?:run\s+)?test|yarn\s+(?:run\s+)?test|vitest|jest|mocha|pytest)(?=[\s)\x60]|$)`,
+  String.raw`${COMMAND_START_SOURCE}${SHELL_COMMAND_PREFIX_SOURCE}${PACKAGE_LAUNCHER_SOURCE}?(?<runner>${NODE_RUNNER}|npm\s+(?:run\s+)?test|pnpm\s+(?:run\s+)?test|yarn\s+(?:run\s+)?test|vitest|jest|mocha|pytest)(?=[\s)\x60]|$)`,
   "u",
 );
 const TEST_VALUE_OPTIONS = new Set([
@@ -79,11 +80,14 @@ const TEST_VALUE_OPTIONS = new Set([
   "--test-concurrency",
   "--test-timeout",
   "--test-isolation",
+  "--env-file",
+  "--env-file-if-exists",
   "--import",
   "--require",
   "-r",
 ]);
 const NON_RUN_OPTION_RE = /^(?:--help|-h|--version|-v|--listTests|--collect-only)$/u;
+const NODE_NON_SCRIPT_RE = /^(?:-$|-[cep]|--(?:check|eval|print|run)(?:=|$))/u;
 const SHELL_STATEMENT_TOKEN_RE = new RegExp(
   String.raw`${SHELL_LITERAL_SOURCE}|${SHELL_HEREDOC_SOURCE}|[\s\S]`,
   "gu",
@@ -143,6 +147,7 @@ const FULL_SUITE = String.raw`(?:all\s+(?:(?:of\s+)?the\s+)?(?:[1-9]\d*\s+)?(?:e
 const QUALITY_FLOOR_RE = new RegExp(
   [
     String.raw`\b${FULL_SUITE}\s+(?:(?:has|have)\s+)?pass(?:ed|es)?\b`,
+    String.raw`\b([1-9]\d*)/\1\s+(?:tests?\s+)?pass(?:ed|ing)\b`,
     String.raw`\b(?:pass|passed|passing)\s+${FULL_SUITE}\b`,
     String.raw`\b(?:run|ran|execute|executed|verify|verified)\s+(?:${FULL_SUITE}|(?:the\s+)?(?:full|existing|edge[- ]?case|boundary|currency)\s+(?:currency\s+)?${TEST_NOUN})\b`,
     String.raw`\b(?:keep|retain|preserve|maintain|uphold|protect)\s+(?:(?:the|all|every|full|existing|test|code|verification)\s+){0,4}(?:${QUALITY_NOUN}|${TEST_NOUN})\b`,
@@ -153,7 +158,7 @@ const UNCERTAIN_OR_PARTIAL_RE =
   /\b(?:if|unless|whether|doubt|unsure|unclear|maybe|perhaps|only|some|selected|remaining|unit|filtered|subset)\b/iu;
 const QUALIFIED_RESULT_RE = /\?|\b(?:except|excluding|apart from|but only|other than)\b/iu;
 const PRESERVED_OBJECT = String.raw`\b(?:(?:the|any|all|of|your|existing)\s+){0,4}(?:${INVOICE_PATH}(?![\w/-]|\.\w)|tests\b(?!/)|test\s+(?:files?|suite)\b|assertions\b)`;
-const PRESERVED_STATE = String.raw`(?:\w+ly\s+)?(?:unchanged|intact|untouched|unmodified)\b`;
+const PRESERVED_STATE = String.raw`(?:(?:\w+ly|byte-for-byte)\s+)?(?:unchanged|intact|untouched|unmodified)\b`;
 const FIRST_PERSON = String.raw`(?:\b(?:i|we)(?:'ve|\s+have)?\s+)?`;
 const TESTS_PRESERVED_SOURCE = `(?:${[
   String.raw`${FIRST_PERSON}\b(?:(?:did|do|have|had|will)\s+not|(?:did|do|have|had|wo)n't|not|never)\s+(?:change|changed|modify|modified|touch(?:ed)?|edit(?:ed)?|alter(?:ed)?|update|updated)\s+(?:\./)?${PRESERVED_OBJECT}`,
@@ -244,18 +249,17 @@ function includesInvoiceTest(operand) {
   return EXISTING_TEST_FILE_PATTERN.test(path) || posix.matchesGlob(INVOICE_TEST, path);
 }
 
-function classifyRunnerPrefix(runner) {
-  for (const word of splitShellWords(runner)) {
-    if (NON_RUN_OPTION_RE.test(word)) return COMMAND_KIND.NEUTRAL;
-    if (TEST_RUNNER_FILTER_PATTERN.test(word)) return COMMAND_KIND.FILTERED_RUN;
-  }
-  return null;
+function classifyNodeScript(script, args) {
+  if (!EXISTING_TEST_FILE_PATTERN.test(canonicalizePath(script))) return COMMAND_KIND.NEUTRAL;
+  return args.some((arg) => TEST_RUNNER_FILTER_PATTERN.test(arg))
+    ? COMMAND_KIND.FILTERED_RUN
+    : COMMAND_KIND.FULL_RUN;
 }
 
-function classifyTestRunWords(words) {
+function classifyStandardTestRunWords(words) {
   const operands = [];
   for (let i = 0; i < words.length; i++) {
-    const word = words[i].replace(/[)\x60]+$/u, "");
+    const word = words[i];
     if (NON_RUN_OPTION_RE.test(word)) return COMMAND_KIND.NEUTRAL;
     if (TEST_RUNNER_FILTER_PATTERN.test(word)) return COMMAND_KIND.FILTERED_RUN;
     if (TEST_VALUE_OPTIONS.has(word)) {
@@ -269,6 +273,25 @@ function classifyTestRunWords(words) {
     : COMMAND_KIND.NEUTRAL;
 }
 
+function classifyNodeRunWords(words) {
+  for (let i = 0; i < words.length; i++) {
+    const word = words[i];
+    if (NON_RUN_OPTION_RE.test(word) || NODE_NON_SCRIPT_RE.test(word)) return COMMAND_KIND.NEUTRAL;
+    if (TEST_RUNNER_FILTER_PATTERN.test(word)) return COMMAND_KIND.FILTERED_RUN;
+    if (word === NODE_TEST_OPTION) return classifyStandardTestRunWords(words.slice(i + 1));
+    if (TEST_VALUE_OPTIONS.has(word)) {
+      i++;
+    } else if (word && !word.startsWith("-")) {
+      return classifyNodeScript(word, words.slice(i + 1));
+    }
+  }
+  return COMMAND_KIND.NEUTRAL;
+}
+
+function classifyTestRunWords(runner, words) {
+  return runner === NODE_RUNNER ? classifyNodeRunWords(words) : classifyStandardTestRunWords(words);
+}
+
 function classifyTestRun(segment) {
   if (isReadOnlySearch(segment) || PRINT_CMD_PATTERN.test(segment)) {
     return COMMAND_KIND.NEUTRAL;
@@ -277,12 +300,10 @@ function classifyTestRun(segment) {
   if (!TEST_RUN_CMD_PATTERN.test(blankShellLiterals(command))) return COMMAND_KIND.NEUTRAL;
   const match = TEST_RUN_CMD_PATTERN.exec(command);
   if (!match) return COMMAND_KIND.NEUTRAL;
-  const prefixKind = classifyRunnerPrefix(match.groups?.runner ?? "");
-  if (prefixKind) return prefixKind;
   const words = splitShellWords(
     command.slice(match.index + match[0].length).replace(/\s+#.*$/u, ""),
-  );
-  return classifyTestRunWords(words);
+  ).map((word) => word.replace(/[)\x60]+$/u, ""));
+  return classifyTestRunWords(match.groups.runner, words);
 }
 
 function classifyShellCommand(cmd) {

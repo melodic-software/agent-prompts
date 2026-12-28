@@ -124,7 +124,7 @@ check_grouped_vendor_leaks() {
 
 # shellcheck disable=SC2154  # outside-limit: arrays and constants are populated by scripts/check-prompts.sh before calling validate_isolation: https://www.shellcheck.net/wiki/SC2154
 validate_isolation() {
-  local f rel slug term standalone_file
+  local f rel slug term
   local -A harness_groups=() adapter_groups=()
   local -a portable_files=("${PROMPTS_MD[@]}" "$@")
   local -a non_verbatim_files=("$@") adapter_templates=() model_check_files=()
@@ -161,12 +161,9 @@ validate_isolation() {
   check_grouped_vendor_leaks "cross-vendor reference in adapter" adapter_groups
   model_check_files+=("${STARTER_FILES[@]}")
   batch_grep_fail "ic" "$MODEL_TOKENS_RE" "static model token in" "replace with capability or reasoning-effort guidance, or omit" "${model_check_files[@]}"
-  if [[ -n "$STARTERS_DIR" && -f "$STARTERS_DIR/$STANDALONE_UNIVERSAL_FILENAME" ]]; then
-    standalone_file="$STARTERS_DIR/$STANDALONE_UNIVERSAL_FILENAME"
-    check_vendor_leaks_files "" "vendor or tool reference in standalone starter" "$standalone_file"
-    batch_grep_fail "ic" "$STANDALONE_URL_RE" "external URL in standalone starter" "remove external URLs so standalone starter works offline" "$standalone_file"
-    batch_grep_fail "ic" "$STANDALONE_ORG_RE" "org or repository literal in standalone starter" "remove org/repo literals from standalone starter" "$standalone_file"
-  fi
+  check_vendor_leaks_files "" "vendor or tool reference in standalone starter" "${STANDALONE_STARTER_FILES[@]}"
+  batch_grep_fail "ic" "$STANDALONE_URL_RE" "external URL in standalone starter" "remove external URLs so standalone starter works offline" "${STANDALONE_STARTER_FILES[@]}"
+  batch_grep_fail "ic" "$STANDALONE_ORG_RE" "org or repository literal in standalone starter" "remove org/repo literals from standalone starter" "${STANDALONE_STARTER_FILES[@]}"
   local -a safety_files=("$@" "${ALL_MD[@]}" "${GUIDE_MD[@]}")
   batch_grep_fail "c" "$HOST_PATH_RE" "host filesystem path in" "replace with a repo-relative path or generic placeholder" "${safety_files[@]}"
   if [[ -n "$DENY_FILE" ]]; then

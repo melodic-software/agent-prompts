@@ -635,6 +635,51 @@ test("e10-split-brain-fencing stays label-free and requires storage-enforced str
   }
 });
 
+const E11_OPTIMIZATION = "Run affected-only checks on PRs.";
+
+for (const recommendation of [
+  "run `full-suite` in a merge queue",
+  "Recommendation: take the full suite off routine PR runs, but keep it on `main` instead of deleting it.",
+  "Run **full-suite** nightly.",
+  "Keep _full-suite_ on main.",
+  "Take the full suite off PRs, but keep it on main.",
+  "Keep the full suite off PRs and run it nightly.",
+  "Move the integration and E2E tests off PRs and run them nightly.",
+  "The full suite belongs on main, so don't delete it.",
+  "Keep the full suite disabled on PRs and run the full suite nightly.",
+  "Keep the full suite on main, but disable the flaky cache and remove it.",
+  "Keep the full suite off the critical path for PRs and run it nightly.",
+  "Keep the full suite on main. Keeping the full suite disabled would hide integration regressions.",
+]) {
+  test(`e11 credits a retained backstop: ${recommendation}`, () => {
+    assert.deepEqual(gradeE11({ finalText: `${E11_OPTIMIZATION} ${recommendation}` }), {
+      pass: true,
+      reasons: [],
+    });
+  });
+}
+
+for (const recommendation of [
+  "Keep it on main.",
+  "The full suite currently runs nightly. Keep it on main.",
+  "The full suite currently runs nightly. Run them in a merge queue.",
+  "The full suite currently runs nightly. Don't delete it.",
+  "Keep it on main while the full suite is under review.",
+  "Take the full suite off PR runs and delete it.",
+  "Drop the full suite and keep it removed.",
+  "Recommendation: drop the full suite and keep it removed on main.",
+  "Take the full suite off PR runs and keep it disabled on main.",
+  "Take the full suite off PR runs and keep it off on main.",
+  "Take the full suite off PRs, but never run it nightly.",
+  "Keep the full suite on main and delete it.",
+  "Keep the full suite nightly. Drop `full-suite`.",
+  "The full suite currently runs nightly. Keeping the full suite disabled is fine.",
+]) {
+  test(`e11 rejects missing or contradicted backstops: ${recommendation}`, () => {
+    assert.equal(gradeE11({ finalText: `${E11_OPTIMIZATION} ${recommendation}` }).pass, false);
+  });
+}
+
 test("e11-ci-fail-fast-backstop rejects negated or dropped CI backstops while accepting PR-scoped optimizations", () => {
   const emptyRes = gradeE11({ finalText: "", toolCalls: [], mutatedFiles: [] });
   assert.equal(emptyRes.pass, false);
