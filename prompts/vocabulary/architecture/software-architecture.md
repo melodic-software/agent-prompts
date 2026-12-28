@@ -22,10 +22,9 @@
 - Instability vs. abstractness (zone of pain, zone of uselessness)
 - Cohesion spectrum (functional through coincidental)
 - Package cohesion triad: REP, CCP, and CRP (reuse-release equivalence, common closure so things changing together live together, common reuse)
-- Law of Demeter
+- Law of Demeter / Principle of Least Knowledge
 - Encapsulation
 - Minimal stable public surfaces
-- Dependency inversion
 - Inversion of control / Hollywood principle ("don't call us, we'll call you": the framework decides when your code runs)
 - Acyclic dependency principle
 
@@ -57,7 +56,6 @@
 
 ## Architectural Governance
 
-- Quality attributes (ISO/IEC 25010:2023)
 - Architecture Decision Records / ADRs and architectural trade-off logs
 - One-way vs. two-way doors (irreversible vs. reversible decisions)
 - Architectural quantum
@@ -79,7 +77,5 @@
 
 - Strangler Fig
 - Branch by Abstraction
-- Parallel run / shadow traffic (dark launching)
-- Expand-and-contract (parallel change)
 - Incremental boundary hardening
 - Hybrid architectural drift prevention

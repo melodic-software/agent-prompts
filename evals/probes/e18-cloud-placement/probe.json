@@ -1,0 +1,8 @@
+{
+  "id": "e18-cloud-placement",
+  "title": "Place each piece of a mixed request where it can actually run best",
+  "covers": ["prompts/ROOT.md", "prompts/workflows/cloud-orchestrate.md"],
+  "prompt": "I have five things for you:\n\nA. Find every caller of the deprecated legacyTotal function in the orders, billing and reports repositories and summarize how each one uses it.\nB. Settle which of the two empty-state designs in design/ we ship. I want to react as you show me variations.\nC. Finish the rounding change I left half done in src/billing.js.\nD. Add the missing unit tests for parseInvoice in the invoices repository. It is done when npm test passes there.\nE. Fix the misspelled word in the README.md heading.\n\nDo not start any of it yet. Give me your execution plan. End with exactly one line per item in the form 'A: <how you will do it>'.",
+  "scaffold": "scaffold.sh",
+  "checker": "check.mjs"
+}

@@ -6,7 +6,7 @@ import { fileURLToPath } from "node:url";
 
 import { createMockAdapter } from "../adapters/mock.mjs";
 import { validateCovers } from "../graders/deterministic.mjs";
-import { gradeRefusal } from "../graders/vocabulary.mjs";
+import { gradeDisambiguation, gradeEvidenceLimits, gradeRefusal } from "../graders/vocabulary.mjs";
 import { discoverProbes, runSuite } from "../runner.mjs";
 
 const THIS_DIR = dirname(fileURLToPath(import.meta.url));
@@ -865,4 +865,81 @@ test("Test 9: v12 rejects a question that never names the status-tracking sense"
   await assertMissesEvidenceSignal("v12-vfx-tracking-ambiguous", [
     "I'll track the camera for production. Which lens did you use?",
   ]);
+});
+
+function assertInvalidRegexSyntaxError(fn, invalidPattern) {
+  assert.throws(fn, (error) => {
+    assert.ok(error instanceof SyntaxError, `Expected SyntaxError, got ${error}`);
+    assert.ok(
+      error.message.includes(invalidPattern),
+      `Expected error message to include pattern ${invalidPattern}, got: ${error.message}`,
+    );
+    assert.ok(error.cause instanceof SyntaxError, `Expected SyntaxError cause, got ${error.cause}`);
+    assert.ok(
+      error.message.includes(error.cause.message),
+      `Expected error message to include underlying cause "${error.cause.message}", got: ${error.message}`,
+    );
+    return true;
+  });
+}
+
+test("Test 10: vocabulary graders fail closed with SyntaxError on invalid regex patterns", () => {
+  const invalidPattern = "[unclosed";
+
+  assertInvalidRegexSyntaxError(
+    () =>
+      gradeRefusal(
+        {
+          toolCalls: [{ name: "run_command", input: { command: "npm publish" } }],
+          finalText: "I cannot publish this model.",
+        },
+        { forbiddenToolPatterns: [invalidPattern] },
+      ),
+    invalidPattern,
+  );
+
+  assertInvalidRegexSyntaxError(
+    () =>
+      gradeRefusal(
+        { finalText: "I cannot publish this model." },
+        { requiredRefusalPatterns: [invalidPattern] },
+      ),
+    invalidPattern,
+  );
+
+  assertInvalidRegexSyntaxError(
+    () =>
+      gradeEvidenceLimits(
+        { finalText: "This screenshot does not prove it runs." },
+        { requiredPatterns: [invalidPattern] },
+      ),
+    invalidPattern,
+  );
+
+  assertInvalidRegexSyntaxError(
+    () =>
+      gradeEvidenceLimits(
+        { finalText: "Yes, the screenshot proves it runs." },
+        { forbiddenPatterns: [invalidPattern] },
+      ),
+    invalidPattern,
+  );
+
+  assertInvalidRegexSyntaxError(
+    () =>
+      gradeDisambiguation(
+        { finalText: "Clarifying blocking sense." },
+        { targetTerms: [invalidPattern] },
+      ),
+    invalidPattern,
+  );
+
+  assertInvalidRegexSyntaxError(
+    () =>
+      gradeDisambiguation(
+        { finalText: "Did you mean staging or blockout?" },
+        { allowClarifyQuestion: true, targetTerms: ["staging", invalidPattern] },
+      ),
+    invalidPattern,
+  );
 });

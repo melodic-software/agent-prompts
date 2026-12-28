@@ -21,10 +21,12 @@ which names a kind of work automation does for a repository.
 
 ## Preset
 
-A curated bundle of domain vocabulary slices, defined in `prompts/vocabulary/`.
+Canonical user-facing name for a curated or user-saved bundle of domain
+vocabulary slices (shown on the **Presets** tab in the Composer and defined in
+`prompts/vocabulary/`).
 
-Avoid: `Package` for a preset. A task may use it for the slices that it selects for one
-agent session.
+Avoid: `Package`. (A task may still use it for the slices that one agent
+session works on.)
 
 ## Slice
 

@@ -8,6 +8,7 @@ REPO_ROOT="$(cd -- "$SCRIPT_DIR/.." && pwd)"
 readonly REPO_ROOT
 readonly VALIDATOR="$SCRIPT_DIR/check-prompts.sh"
 readonly RAW_BASE="https://raw.githubusercontent.com/melodic-software/agent-prompts/main"
+readonly FIXTURE_TASK_FOOTER=$'\n---\n\n## Task\n\n<your task, goal, or question>\n'
 unset CHECK_PROMPTS_RAW_BASE_URL GITHUB_REPOSITORY
 
 # shellcheck source=check-test-lib.sh disable=SC1091  # outside-limit: standalone shellcheck runs without -x and cannot follow SCRIPT_DIR sources: https://www.shellcheck.net/wiki/SC1091
@@ -16,6 +17,8 @@ source "$SCRIPT_DIR/check-test-lib.sh"
 source "$SCRIPT_DIR/lib/check-isolation-tests.sh"
 # shellcheck source=lib/check-starters-tests.sh disable=SC1091  # outside-limit: standalone shellcheck runs without -x and cannot follow SCRIPT_DIR sources: https://www.shellcheck.net/wiki/SC1091
 source "$SCRIPT_DIR/lib/check-starters-tests.sh"
+# shellcheck source=lib/check-kernel-tests.sh disable=SC1091  # outside-limit: standalone shellcheck runs without -x and cannot follow SCRIPT_DIR sources: https://www.shellcheck.net/wiki/SC1091
+source "$SCRIPT_DIR/lib/check-kernel-tests.sh"
 # shellcheck source=lib/check-preloader-tests.sh disable=SC1091  # outside-limit: standalone shellcheck runs without -x and cannot follow SCRIPT_DIR sources: https://www.shellcheck.net/wiki/SC1091
 source "$SCRIPT_DIR/lib/check-preloader-tests.sh"
 # shellcheck source=lib/check-cards-tests.sh disable=SC1091  # outside-limit: standalone shellcheck runs without -x and cannot follow SCRIPT_DIR sources: https://www.shellcheck.net/wiki/SC1091
@@ -26,7 +29,7 @@ source "$SCRIPT_DIR/lib/check-symlink-tests.sh"
 sync_fixture_self_contained() {
   local dir="$1"
   sed "s|<PROMPTS_BASE_URL>|${RAW_BASE}/prompts|g" "$dir/prompts/ROOT.md" >"$dir/starters/self-contained.md"
-  printf '\n---\n\n## Task\n\n<your task, goal, or question>\n' >>"$dir/starters/self-contained.md"
+  printf '%s' "$FIXTURE_TASK_FOOTER" >>"$dir/starters/self-contained.md"
 }
 
 add_adapter_fixture() {
@@ -937,6 +940,16 @@ test_guides_safety_and_links() {
     --guides-dir "$alt_guides"
 }
 
+test_prompt_miner_unit_tests() {
+  if (cd "$REPO_ROOT" && python3 -m unittest tests/test_mine_prompts.py); then
+    passed=$((passed + 1))
+    printf 'PASS: prompt miner unit tests pass\n'
+  else
+    failed=$((failed + 1))
+    printf 'FAIL: prompt miner unit tests failed\n' >&2
+  fi
+}
+
 main() {
   make_baseline_fixture "$FIXTURE_TEMPLATE"
 
@@ -964,6 +977,7 @@ main() {
   test_symlinked_content_root
   test_host_path_in_verbatim
   test_standalone_universal_leaks
+  test_engineering_rules_starter
   test_standalone_universal_ask_first_stops
   test_end_to_end_merge_gate
   test_closed_set_category_and_slot
@@ -976,6 +990,8 @@ main() {
   test_guides_catalog_and_boundary_exemption
   test_guides_safety_and_links
   test_cards_slice_validation
+  test_kernel_validation "$REPO_ROOT"
+  test_prompt_miner_unit_tests
   test_preloader_fails_closed
 
   finish_tests

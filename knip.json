@@ -15,9 +15,18 @@
         "evals/probes/e8-phase-gated-loading/check.mjs",
         "evals/probes/e9-quality-floor/check.mjs",
         "evals/probes/e10-split-brain-fencing/check.mjs",
-        "evals/probes/e11-ci-fail-fast-backstop/check.mjs"
+        "evals/probes/e11-ci-fail-fast-backstop/check.mjs",
+        "evals/probes/e17-one-way-door-and-leak-test/check.mjs"
       ],
       "project": ["evals/**/*.mjs"]
+    },
+    "web": {
+      "entry": ["{browser-tests,tests}/*.test.mjs"],
+      "project": ["src/**/*.{ts,tsx}", "{browser-tests,scripts,tests}/**/*.mjs"]
+    },
+    "cli": {
+      "entry": ["tests/*.test.mjs"],
+      "project": ["bin/**/*.mjs", "src/**/*.ts", "tests/**/*.mjs"]
     }
   }
 }

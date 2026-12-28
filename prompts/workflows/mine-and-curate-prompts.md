@@ -4,7 +4,7 @@ Run periodically or after major sessions to distill recurring user corrections a
 
 ## Step 1: Extract and De-Identify
 
-1. Gather user prompts, multi-turn corrections, interview answers, and review feedback from recent session transcripts into scratch outside the prompt library.
+1. Gather user prompts, multi-turn corrections, interview answers, and review feedback from recent session transcripts into scratch outside the prompt library. Where this library is checked out, `python3 tools/mine-prompts.py --deny-file <file> <transcripts>` de-identifies and deduplicates them; review its output, since it cannot detect unlisted names.
 2. Exclude synthetic test runs from recurrence counts so probe volume does not skew signal frequency.
 3. Strip personal names, usernames, organization/repository names, vendor/model literals, and host paths, mapping concrete terms to generic concepts.
 4. Done when: extracted prompts are deduplicated by exact text and free of identifying or vendor literals.

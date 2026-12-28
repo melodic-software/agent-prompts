@@ -9,6 +9,8 @@ readonly SCRIPT_DIR
 source "$SCRIPT_DIR/lib/check-common.sh"
 # shellcheck source=lib/check-starters.sh disable=SC1091  # outside-limit: standalone shellcheck runs without -x and cannot follow SCRIPT_DIR sources: https://www.shellcheck.net/wiki/SC1091
 source "$SCRIPT_DIR/lib/check-starters.sh"
+# shellcheck source=lib/check-kernel.sh disable=SC1091  # outside-limit: standalone shellcheck runs without -x and cannot follow SCRIPT_DIR sources: https://www.shellcheck.net/wiki/SC1091
+source "$SCRIPT_DIR/lib/check-kernel.sh"
 # shellcheck source=lib/check-isolation.sh disable=SC1091  # outside-limit: standalone shellcheck runs without -x and cannot follow SCRIPT_DIR sources: https://www.shellcheck.net/wiki/SC1091
 source "$SCRIPT_DIR/lib/check-isolation.sh"
 
@@ -66,6 +68,7 @@ Checks operating prompts (${DEFAULT_PROMPTS_DIR}/) and optional sibling ${ADAPTE
   9. Keep task references out of reusable prompts and starters (${TASK_PATH_CHECK}).
  10. Remove vague qualifiers and filler from prompts (${FILLER_CHECK}).
  11. Keep rules of ${DUPLICATE_RULE_MIN_WORDS}+ words in a single core file (${DUPLICATE_RULE_CHECK}).
+ 12. Validate kernel.json against its schema, budgets, pointers, and generated starter and card.
 
 Exit: ${EXIT_OK} on pass, ${EXIT_FAIL} on validation failure, ${EXIT_USAGE} on usage error.
 USAGE
@@ -969,7 +972,8 @@ main() {
   validate_guides
   validate_line_caps_and_toc
   validate_byte_caps
-  validate_isolation
+  validate_kernel "$PROMPTS_DIR" "$STARTERS_DIR" "$SCRIPT_DIR/../tools/render-kernel.mjs"
+  validate_isolation "${KERNEL_FILES[@]}"
   print_summary
   ((failures == 0)) && exit "$EXIT_OK"
   exit "$EXIT_FAIL"

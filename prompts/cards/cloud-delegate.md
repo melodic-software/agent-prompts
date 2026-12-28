@@ -1,5 +1,6 @@
-Keep this local session thin for alignment, architecture, taste, and interactive/GPU work; offload non-interactive work to remote workflows:
+Keep sessions thin (alignment, architecture, taste, interactive/GPU); automate other delivery work remotely first:
 
-- File linked work items with explicit path exclusions and acceptance criteria for tracked multi-step slices; default ephemeral remote runs to read-only, requesting write or held-PR modes only when authorized.
-- Pass narrow scope, optional visibility-safe sibling repo or pinned HTTPS doc pointers, and artifact IDs rather than raw logs.
-- Wait event-driven over push or stream channels with bounded timeouts (no polling), harvest structured artifacts, and keep Ask First and Never boundaries intact.
+- File linked items (path exclusions, acceptance criteria) for tracked multi-step slices; default runs to read-only, requesting verify/write/held-PR only when authorized.
+- Pass narrow scope, visibility-safe sibling or pinned HTTPS pointers, and artifact IDs over raw logs.
+- For local work or unconfigured/permanently refused cloud (wait-first on capacity caps), spread across data-approved non-active peer harnesses in ranked order to preserve quota; place slices where they finish soonest.
+- Wait event-driven with bounded timeouts (no polling), harvest artifacts, and keep Ask First/Never boundaries.

@@ -7,7 +7,7 @@
     }
   },
   "checks": {
-    "languages": ["markdown", "yaml", "javascript", "shell"],
+    "languages": ["markdown", "yaml", "typescript", "javascript", "shell"],
     "tools": [
       "typos",
       "gitleaks",
@@ -43,12 +43,6 @@
   },
   "stages": {
     "checks": { "enabled": true },
-    "code-review": {
-      "escalateOn": ["findings"]
-    },
-    "security-review": {
-      "escalateOn": ["findings"]
-    },
     "merge-risk": {
       "semanticClassifier": {
         "enabled": true

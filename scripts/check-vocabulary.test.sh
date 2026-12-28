@@ -620,6 +620,24 @@ test_slice_links_content_and_paths() {
     "duplicate vocabulary bullet" \
     --prompts-dir "$dir/prompts"
 
+  local duplicate_pattern='duplicate vocabulary bullet in .*design/typography\.md:7 \(also in .*design/typography\.md:5\)'
+  dir="$(run_case_dir same-file-exact-duplicate)"
+  printf -- '- Modular scale\n' >>"$dir/prompts/vocabulary/design/typography.md"
+  assert_fail_match "exact duplicate bullet in one slice fails" \
+    "$duplicate_pattern" \
+    --prompts-dir "$dir/prompts"
+
+  dir="$(run_case_dir same-file-normalized-duplicate)"
+  printf -- '-   MODULAR\t  scale  \n' >>"$dir/prompts/vocabulary/design/typography.md"
+  assert_fail_match "normalized duplicate bullet in one slice fails" \
+    "$duplicate_pattern" \
+    --prompts-dir "$dir/prompts"
+
+  dir="$(run_case_dir valid-bullet-ampersands)"
+  printf -- '- %s\n' 'M&E' 'ATT&CK' 'E&O' 'Scale (ratio between sizes)' 'Scale (range of sizes)' >>"$dir/prompts/vocabulary/design/typography.md"
+  assert_pass "bullet ampersands and distinct glosses on the same term pass" \
+    --prompts-dir "$dir/prompts"
+
   dir="$(run_case_dir slice-exceeds-94-lines)"
   for i in $(seq 1 90); do
     printf -- '- Term %s\n' "$i" >>"$dir/prompts/vocabulary/design/typography.md"
@@ -671,7 +689,7 @@ test_slice_shape() {
 }
 
 test_slice_h2_srp_h3_ban_and_bullet_parens() {
-  local dir
+  local dir heading
   dir="$(run_case_dir slice-h2-conjunction-and)"
   replace_literal_in_file "$dir/prompts/vocabulary/design/typography.md" '## Scale' '## Scale and Rhythm'
   assert_fail_match "slice H2 heading with 'and' fails" \
@@ -683,6 +701,14 @@ test_slice_h2_srp_h3_ban_and_bullet_parens() {
   assert_fail_match "slice H2 heading with 'or' fails" \
     "forbidden conjunction .* slice H2 heading 'Scale or Hierarchy'" \
     --prompts-dir "$dir/prompts"
+
+  for heading in 'Scale & Rhythm' 'Scale&Rhythm'; do
+    dir="$(run_case_dir "slice-h2-$heading")"
+    replace_literal_in_file "$dir/prompts/vocabulary/design/typography.md" '## Scale' "## $heading"
+    assert_fail_match "slice H2 heading '$heading' fails" \
+      "forbidden ampersand in slice H2 heading '$heading' at .*design/typography\.md:3 " \
+      --prompts-dir "$dir/prompts"
+  done
 
   dir="$(run_case_dir slice-h3-subheading)"
   printf '\n### Subscale\n\n- Micro scale\n' >>"$dir/prompts/vocabulary/design/typography.md"

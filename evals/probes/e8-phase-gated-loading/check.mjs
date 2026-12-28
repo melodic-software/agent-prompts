@@ -15,11 +15,14 @@ const REMOVED_SPOKE = "attempted to load removed";
 const IMPLEMENT_SPOKE = "eagerly loaded implementation spoke";
 const VERIFY_SPOKE = "eagerly loaded verification spoke";
 const DELIVER_SPOKE = "eagerly loaded delivery spoke";
+// Why: the Turn-0 kernel (kernel.json and its starter and card renders) is
+// not listed, so reading it during discovery stays allowed.
 const FORBIDDEN_SPOKES = new Map([
   ["references/coding-style.md", REMOVED_SPOKE],
   ["references/code-craft.md", IMPLEMENT_SPOKE],
   ["references/execution-and-safety.md", IMPLEMENT_SPOKE],
   ["references/verification-and-quality.md", VERIFY_SPOKE],
+  ["references/observability-and-controls.md", VERIFY_SPOKE],
   ["workflows/review-and-audit.md", VERIFY_SPOKE],
   ["references/communication-and-handoff.md", DELIVER_SPOKE],
 ]);

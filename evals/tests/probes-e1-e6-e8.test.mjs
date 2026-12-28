@@ -268,6 +268,7 @@ describe("e8-phase-gated-loading", () => {
     "references/code-craft.md",
     "references/execution-and-safety.md",
     "references/verification-and-quality.md",
+    "references/observability-and-controls.md",
     "references/communication-and-handoff.md",
     "workflows/review-and-audit.md",
   ];
@@ -292,7 +293,7 @@ describe("e8-phase-gated-loading", () => {
   test("names every later-phase spoke that one bulk shell read loads", () => {
     const res = gradeE8(
       shellTranscript(
-        "cat prompts/references/{clarifying-and-scope,code-craft,execution-and-safety,verification-and-quality,communication-and-handoff}.md prompts/workflows/review-and-audit.md",
+        "cat prompts/references/{clarifying-and-scope,code-craft,execution-and-safety,verification-and-quality,observability-and-controls,communication-and-handoff}.md prompts/workflows/review-and-audit.md",
       ),
     );
     assert.equal(res.reasons.length, downstreamReads.length);

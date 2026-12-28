@@ -73,7 +73,6 @@
 - Statecharts (hierarchical states, orthogonal regions, guards)
 - Making illegal states unrepresentable
 - Discriminated unions (tagged unions)
-- Algebraic data types (sum types, product types)
 - Exhaustive variant handling
 - Newtype / branded identifiers
 - Temporal coupling elimination

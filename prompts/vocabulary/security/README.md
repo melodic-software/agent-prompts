@@ -10,8 +10,8 @@ Threat modeling, defensive architecture, supply-chain security, security operati
 | :--- | :--- | :--- | :--- | :--- |
 | Security | [security.md](security.md) | Universal, Backend | `supply-chain-security`, `security-operations`, `identity`, `cryptography`, `privacy`, `ai-security`, `adversarial-testing` | Threat modeling, trust boundaries, application and runtime vulnerabilities, DAST/IAST, and execution sandboxing |
 | Supply Chain Security | [supply-chain-security.md](supply-chain-security.md) | Universal, Backend | `security`, `cryptography`, `build-systems`, `continuous-integration`, `release-engineering` | Source pipeline integrity, dependency trust, SBOMs, SLSA build provenance, artifact signing, and TUF distribution trust |
-| Security Operations | [security-operations.md](security-operations.md) | Backend, Distributed | `security`, `observability`, `reliability`, `identity`, `adversarial-testing` | MITRE ATT&CK/D3FEND, detection engineering, SIEM/SOAR, threat hunting, incident response, digital forensics, and CVD |
-| Cryptography | [cryptography.md](cryptography.md) | Backend, Distributed | `security`, `supply-chain-security`, `identity`, `networking`, `privacy` | AEAD, key management, signatures, hashing, password storage, and protocol hygiene |
+| Security Operations | [security-operations.md](security-operations.md) | Backend, Distributed | `security`, `observability`, `reliability`, `identity`, `adversarial-testing`, `incident-management` | MITRE ATT&CK/D3FEND, detection engineering, SIEM/SOAR, threat hunting, incident response, digital forensics, and CVD |
+| Cryptography | [cryptography.md](cryptography.md) | Backend, Distributed | `security`, `supply-chain-security`, `identity`, `networking`, `privacy`, `local-first-sync` | AEAD, key management, signatures, hashing, password storage, and protocol hygiene |
 
 ### Trust
 

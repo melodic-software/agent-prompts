@@ -1,0 +1,26 @@
+{
+  "$schema": "https://raw.githubusercontent.com/melodic-software/standards/main/components/markdown-existence/repository-config.schema.json",
+  "schemaVersion": 1,
+  "allow": [
+    {
+      "glob": "prompts/**",
+      "reason": "Prompts are what this repository exists to deliver."
+    },
+    {
+      "glob": "tasks/**",
+      "reason": "Saved tasks are prompts."
+    },
+    {
+      "glob": "starters/**",
+      "reason": "Starters are prompts that people copy."
+    },
+    {
+      "glob": "adapters/**",
+      "reason": "Adapters are prompts for one harness."
+    },
+    {
+      "glob": "guides/**",
+      "reason": "Guides are delivered with the prompts."
+    }
+  ]
+}

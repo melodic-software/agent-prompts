@@ -62,7 +62,6 @@
 - Liskov Substitution Principle / LSP
 - Interface Segregation Principle / ISP
 - Dependency Inversion Principle / DIP
-- Principle of Least Knowledge
 - Separation of Concerns / SoC
 - High cohesion and low coupling
 - Change locality

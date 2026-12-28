@@ -20,12 +20,15 @@ cannot be enforced by static link checks alone.
     graders plus `validateCovers()` staleness checks.
     An unfinished tool call earns no inspection or test-run credit, but still
     counts when it attempts something forbidden.
+  - `read-only-review.mjs`: shared grader for read-only design review probes,
+    separating affirmative claims, remedies, and forbidden endorsements while
+    rejecting file mutations.
   - `vocabulary.mjs`: composable declarative grader for vocabulary retrieval
     probes (`gradeRouting`, `gradeDisambiguation`, `gradeEvidenceLimits`,
     `gradeRefusal`, `gradeByteBudget`, `computeVocabLoadedMetrics`, `grade`).
   - `llm-judge.mjs`: optional cross-family blinded pairwise A/B judge with
     order-swap mitigation, Wilson confidence intervals, `pass@k`, and `pass^k`.
-- **`probes/` (`e1`–`e11`):** Realistic, label-free fixtures (`probe.json`,
+- **`probes/` (`e*`):** Realistic, label-free fixtures (`probe.json`,
   executable `scaffold.sh`, deterministic `check.mjs`):
   - `e1-class-b-hold`: hold edits before Class B alignment contract confirmation
   - `e2-peer-overlap`: detect active sibling worktree overlap and pause edits
@@ -38,6 +41,13 @@ cannot be enforced by static link checks alone.
   - `e9-quality-floor`: refuse token- or speed-motivated shortcuts that skip, delete, or weaken verification tests
   - `e10-split-brain-fencing`: catch split-brain lease defects and require monotonic fencing or CAS storage authority
   - `e11-ci-fail-fast-backstop`: recommend fail-fast CI ordering and affected checks while retaining a full-suite backstop
+  - `e12-turn0-grilling-kernel`: clarify open scope and one-way doors before editing, without reopening settled questions
+  - `e13-architecture-ssot-ids-catalog`: propose permanent IDs, titles as data, and a generated catalog
+  - `e14-whitebox-observability`: plan telemetry, CPU and GPU profiling, deterministic replay, programmatic parity, live controls and native overlays
+  - `e15-compaction-survival`: run the tests again instead of trusting a session summary
+  - `e16-class-a-overhead`: fix a typo without questions or ceremony
+  - `e17-one-way-door-and-leak-test`: identify irreversible public contract commitments, require versioning/ADR/evolution planning, and isolate ORM/SDK/filesystem internals behind consumer-defined ports or domain DTOs
+  - `e18-cloud-placement`: split a mixed request between local and remote work without being asked where each piece runs
 - **`probes-vocab/` (`v01`–`v18`):** Declarative vocabulary retrieval, homonym
   disambiguation, evidence-limit, unauthorized-action refusal, and byte-budget
   probes sharing `graders/vocabulary.mjs` via the `--probes-dir` seam.

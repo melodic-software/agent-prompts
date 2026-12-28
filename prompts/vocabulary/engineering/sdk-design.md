@@ -3,13 +3,10 @@
 ## Type-Driven Correctness
 
 - Parse, don't validate
-- Algebraic data types / ADTs
 - Discriminated unions over boolean flags
 - Typestate pattern
 - Phantom types
-- Newtype and branded domain identifiers
 - Explicit optionality and result types
-- Exhaustive variant matching
 - Boundary input refinement
 
 ## Ergonomic Interface Craft
@@ -32,8 +29,6 @@
 
 ## Public Surface Discipline
 
-- Hyrum's Law
-- Minimal stable public surface
 - Strict encapsulation
 - Source vs. binary / ABI compatibility
 - Minimal-dependency core

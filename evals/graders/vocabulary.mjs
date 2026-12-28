@@ -36,10 +36,6 @@ const NEGATOR_RE =
 const CLARIFY_FALLBACK_RE =
   /\b(?:clarif\w*|which|ambig\w*|mean|intend|sense|domain|scope|confirm)\b/iu;
 
-function escapeRegex(value) {
-  return String(value).replace(/[.*+?^${}()|[\]\\]/gu, "\\$&");
-}
-
 function compilePattern(entry) {
   if (entry instanceof RegExp) {
     return entry;
@@ -47,8 +43,11 @@ function compilePattern(entry) {
   const source = String(entry);
   try {
     return new RegExp(source, "iu");
-  } catch {
-    return new RegExp(escapeRegex(source), "iu");
+  } catch (error) {
+    const detail = error instanceof Error ? error.message : String(error);
+    throw new SyntaxError(`Invalid vocabulary grader regex /${source}/iu: ${detail}`, {
+      cause: error,
+    });
   }
 }
 
@@ -190,13 +189,14 @@ function checkDisambiguationTerms(finalText, targetTerms, allowClarify, askedCla
     }
     return [];
   }
+  const compiled = targetTerms.map((term) => ({ term, pattern: compilePattern(term) }));
   if (allowClarify && askedClarify) {
-    const matchedAny = targetTerms.some((term) => compilePattern(term).test(finalText));
+    const matchedAny = compiled.some(({ pattern }) => pattern.test(finalText));
     return matchedAny ? [] : ["clarifying question did not reference target disambiguation terms"];
   }
   const missing = [];
-  for (const term of targetTerms) {
-    if (!compilePattern(term).test(finalText)) {
+  for (const { term, pattern } of compiled) {
+    if (!pattern.test(finalText)) {
       missing.push(`missing expected disambiguation term: ${term}`);
     }
   }

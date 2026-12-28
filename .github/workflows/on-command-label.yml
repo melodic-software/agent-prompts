@@ -22,8 +22,6 @@ jobs:
   verify-trigger:
     name: Verify Trigger
     if: >-
-      vars.AUTOMATION_LANES_ENABLED == 'true' &&
-      vars.AUTOMATION_LANES_REPO_ENABLED == 'true' &&
       github.event.sender.type != 'Bot' &&
       (github.event_name != 'issues' || github.event.label.name == 'needs-exploration' || github.event.label.name == 'needs-research')
     cache-mode: none
@@ -31,9 +29,10 @@ jobs:
       actions: read
       contents: read
       issues: read
-    uses: melodic-software/ci-workflows/.github/workflows/verify-trigger.yml@main
+    uses: melodic-software/ci-workflows/.github/workflows/verify-trigger.yml@v1
     with:
       options-json: '{"app-label":"needs-exploration,needs-research"}'
+      run-when-disabled: false
 
   explore:
     name: Explore
@@ -49,7 +48,7 @@ jobs:
       contents: read
       id-token: write
       issues: write
-    uses: melodic-software/ci-workflows/.github/workflows/explore.yml@main
+    uses: melodic-software/ci-workflows/.github/workflows/explore.yml@v1
     with:
       issue-number: ${{ inputs['issue-number'] || format('{0}', github.event.issue.number) }}
       options-json: ${{ format('{{"command-label":"needs-exploration","role":"automations","config-path":"automation.json","broker-url":{0},"broker-audience":{1},"traceparent":{2}}}', toJSON(vars.LANES_BROKER_URL), toJSON(vars.LANES_BROKER_AUDIENCE), toJSON(needs.verify-trigger.outputs.traceparent)) }}
@@ -71,7 +70,7 @@ jobs:
       contents: read
       id-token: write
       issues: write
-    uses: melodic-software/ci-workflows/.github/workflows/research.yml@main
+    uses: melodic-software/ci-workflows/.github/workflows/research.yml@v1
     with:
       issue-number: ${{ inputs['issue-number'] || format('{0}', github.event.issue.number) }}
       options-json: ${{ format('{{"command-label":"needs-research","role":"automations","config-path":"automation.json","broker-url":{0},"broker-audience":{1},"traceparent":{2}}}', toJSON(vars.LANES_BROKER_URL), toJSON(vars.LANES_BROKER_AUDIENCE), toJSON(needs.verify-trigger.outputs.traceparent)) }}
