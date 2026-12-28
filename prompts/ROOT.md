@@ -55,7 +55,7 @@
 | **0 Discover** | [clarifying-and-scope](references/clarifying-and-scope.md) (scope, UI, Class A/B/C, batch/empty); [requirements-interview](workflows/requirements-interview.md) (interview); [grounding-and-evidence](references/grounding-and-evidence.md) (citations, docs, audits); [vocabulary](vocabulary/README.md) (terms) |
 | **2 Design** | [architecture-and-design](references/architecture-and-design.md) (boundaries, resilience, config) |
 | **3 Implement** | [code-craft](references/code-craft.md) (models, APIs, auth, UI, comments, cutovers); [execution-and-safety](references/execution-and-safety.md) (side effects, hooks, peers, delegation, retries) |
-| **4 Verify** | [verification-and-quality](references/verification-and-quality.md) (TDD, preflight, UI proof, perf, evals); [review-and-audit](workflows/review-and-audit.md) (diff/PR review, audits) |
-| **5 Deliver** | [communication-and-handoff](references/communication-and-handoff.md) (PRs, closeout, asks, memory, handoffs) |
+| **4 Verify** | [verification-and-quality](references/verification-and-quality.md) (TDD, preflight, UI proof, perf, evals); [review-and-audit](workflows/review-and-audit.md) (diffs, PRs, audits) |
+| **5 Deliver** | [communication-and-handoff](references/communication-and-handoff.md) (PRs, closeout, asks, choices, memory, handoffs) |
 | **Recovery/Ops** | [debug-and-recover](workflows/debug-and-recover.md) (flakes, retry loops); [cloud-orchestrate](workflows/cloud-orchestrate.md) (remote offload) |
 | **Meta** | [prompt-maintenance](references/prompt-maintenance.md) (pruning); [mine-and-curate-prompts](workflows/mine-and-curate-prompts.md) (mining); [harness-design](references/harness-design.md) (harnesses) |
