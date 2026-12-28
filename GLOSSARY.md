@@ -20,7 +20,8 @@ portable fallbacks when no native capability applies.
 
 A curated bundle of domain vocabulary slices, defined in `prompts/vocabulary/`.
 
-Avoid: `Package`.
+Avoid: `Package` for a preset. A task may use it for the slices that it selects for one
+agent session.
 
 ## Slice
 

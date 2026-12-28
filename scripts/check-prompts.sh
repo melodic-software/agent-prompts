@@ -410,7 +410,7 @@ validate_no_symlinks() {
   while IFS= read -r link; do
     [[ -n "$link" ]] || continue
     fail "symlink skips every content check: $link (Fix: commit the file itself)"
-  done < <(find "$PROMPTS_DIR" ${ADAPTERS_DIR:+"$ADAPTERS_DIR"} ${STARTERS_DIR:+"$STARTERS_DIR"} ${TASKS_DIR:+"$TASKS_DIR"} ${GUIDES_DIR:+"$GUIDES_DIR"} -mindepth 1 -type l | LC_ALL=C sort)
+  done < <(find "$PROMPTS_DIR" ${ADAPTERS_DIR:+"$ADAPTERS_DIR"} ${STARTERS_DIR:+"$STARTERS_DIR"} ${TASKS_DIR:+"$TASKS_DIR"} ${GUIDES_DIR:+"$GUIDES_DIR"} -type l | LC_ALL=C sort)
 }
 
 parent_prefix_to_repo_root_var() {

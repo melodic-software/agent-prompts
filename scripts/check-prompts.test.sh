@@ -516,6 +516,16 @@ test_symlinked_file() {
     --prompts-dir "$dir/prompts"
 }
 
+test_symlinked_content_root() {
+  local dir
+  dir="$(run_case_dir symlinked-tasks-root)"
+  mv "$dir/tasks" "$dir/outside"
+  ln -s "$dir/outside" "$dir/tasks"
+  assert_fail_match "symlinked tasks/ fails" \
+    "symlink skips every content check: .*/tasks " \
+    --prompts-dir "$dir/prompts"
+}
+
 test_host_path_in_verbatim() {
   local dir
   dir="$(run_case_dir host-path-verbatim)"
@@ -969,6 +979,7 @@ main() {
   test_broken_quick_use_raw_url
   test_parameter_parity_drift
   test_symlinked_file
+  test_symlinked_content_root
   test_host_path_in_verbatim
   test_standalone_universal_leaks
   test_standalone_universal_ask_first_stops
