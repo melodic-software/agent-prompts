@@ -68,7 +68,7 @@ dependencies:
             - 'actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a'
     'melodic-software/ci-workflows@main':
         ref: 'main'
-        commit: 'sha1-2f4499b4b2f126a9dea32574db745f48dc1c7240'
+        commit: 'sha1-c3853f46755ade877c901c9cffb7b00c8e0529cb'
         owner_id: 58273638
         repo_id: 1277198087
         uses:
