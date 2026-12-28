@@ -4,17 +4,7 @@
   "engines": {
     "node": ">=24"
   },
-  "workspaces": [
-    "web",
-    "cli"
-  ],
   "scripts": {
-    "manifest": "npm --workspace web run manifest",
-    "dev": "npm --workspace web run dev",
-    "typecheck": "npm --workspace web run typecheck && npm --workspace cli run typecheck",
-    "test:evals": "node --test evals/tests/*.test.mjs",
-    "test": "npm --workspace web run test && npm --workspace cli run test && npm run test:evals",
-    "build": "npm --workspace web run build",
-    "preview": "npm --workspace web run preview"
+    "test": "node --test evals/tests/*.test.mjs"
   }
 }

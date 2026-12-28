@@ -64,7 +64,7 @@ load_taxonomy_lines() {
   if command -v jq >/dev/null 2>&1; then
     case "$key" in
       card_stages) jq -r '.cardStages.lifecycle[], .cardStages.anytime' "$taxonomy_file" ;;
-      vocab_families) jq -r '.vocabFamilies[].label' "$taxonomy_file" ;;
+      vocab_families) jq -r '.vocabFamilies[]' "$taxonomy_file" ;;
       vocab_scopes) jq -r '.vocabScopes[]' "$taxonomy_file" ;;
       *)
         echo "check-common.sh: unknown taxonomy key: $key" >&2
@@ -79,7 +79,7 @@ load_taxonomy_lines() {
       const items = k === "card_stages"
         ? [...t.cardStages.lifecycle, t.cardStages.anytime]
         : k === "vocab_families"
-          ? t.vocabFamilies.map((f) => f.label)
+          ? t.vocabFamilies
           : k === "vocab_scopes"
             ? t.vocabScopes
             : null;
@@ -95,7 +95,7 @@ k = sys.argv[2]
 if k == "card_stages":
     items = [*t["cardStages"]["lifecycle"], t["cardStages"]["anytime"]]
 elif k == "vocab_families":
-    items = [f["label"] for f in t["vocabFamilies"]]
+    items = t["vocabFamilies"]
 elif k == "vocab_scopes":
     items = t["vocabScopes"]
 else:

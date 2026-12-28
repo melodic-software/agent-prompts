@@ -190,6 +190,12 @@ test_root_index_rules() {
     "missing or empty ## Presets table" \
     --prompts-dir "$dir/prompts"
 
+  dir="$(run_case_dir duplicate-domain-row)"
+  insert_after_literal_in_file "$dir/prompts/vocabulary/README.md" 'design/README.md' "$(grep -F 'design/README.md' "$dir/prompts/vocabulary/README.md")"
+  assert_fail_match "domain listed twice in root ## Domains fails" \
+    "duplicate domain row 'design'" \
+    --prompts-dir "$dir/prompts"
+
   dir="$(run_case_dir invalid-macro-family)"
   replace_literal_in_file "$dir/prompts/vocabulary/README.md" '| Visual Design | Product Experience |' '| Visual Design | Enterprise Core |'
   assert_fail_match "invalid Macro Family in root ## Domains fails" \
@@ -523,6 +529,12 @@ test_domain_subindex_tables_and_related() {
     "orphan vocabulary slice not linked from" \
     --prompts-dir "$dir/prompts"
 
+  dir="$(run_case_dir duplicate-slice-row)"
+  insert_after_literal_in_file "$dir/prompts/vocabulary/design/README.md" 'typography.md' "$(grep -F 'typography.md' "$dir/prompts/vocabulary/design/README.md")"
+  assert_fail_match "slice listed twice in domain README.md fails" \
+    "duplicate slice row 'typography.md'" \
+    --prompts-dir "$dir/prompts"
+
   dir="$(run_case_dir bad-column-count)"
   replace_literal_in_file "$dir/prompts/vocabulary/design/README.md" '| Type scales and rhythm |' ''
   assert_fail_match "slice table row without 5 columns fails" \
@@ -632,6 +644,30 @@ test_slice_links_content_and_paths() {
     printf 'FAIL: relative ../prompts path resolves cleanly\n'
     failed=$((failed + 1))
   fi
+}
+
+test_slice_shape() {
+  local dir stray n=0
+  for stray in 'Prose line.' '  - Nested term' '1. Numbered term' '```'; do
+    n=$((n + 1))
+    dir="$(run_case_dir "slice-stray-$n")"
+    printf '%s\n' "$stray" >>"$dir/prompts/vocabulary/design/typography.md"
+    assert_fail_match "slice line '$stray' fails" \
+      "only headings and flat bullets under an H2" \
+      --prompts-dir "$dir/prompts"
+  done
+
+  dir="$(run_case_dir slice-without-h2)"
+  replace_literal_in_file "$dir/prompts/vocabulary/design/typography.md" '## Scale' ''
+  assert_fail_match "slice bullet outside an H2 fails" \
+    "only headings and flat bullets under an H2" \
+    --prompts-dir "$dir/prompts"
+
+  dir="$(run_case_dir slice-without-terms)"
+  printf '# Typography\n\n## Scale\n' >"$dir/prompts/vocabulary/design/typography.md"
+  assert_fail_match "slice without terms fails" \
+    "vocabulary slice has no terms" \
+    --prompts-dir "$dir/prompts"
 }
 
 test_slice_h2_srp_h3_ban_and_bullet_parens() {
@@ -897,6 +933,7 @@ main() {
   test_domain_subindex_tables_and_related
   test_presets_root_and_domain_local
   test_slice_links_content_and_paths
+  test_slice_shape
   test_slice_h2_srp_h3_ban_and_bullet_parens
   test_slice_gloss_length_and_acronym_gates
 
