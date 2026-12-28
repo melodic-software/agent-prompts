@@ -126,17 +126,18 @@ check_grouped_vendor_leaks() {
 validate_isolation() {
   local f rel slug term
   local -A harness_groups=() adapter_groups=()
-  local -a non_verbatim_md=() adapter_templates=() model_check_files=()
-  for f in "${ALL_MD[@]}"; do [[ "${TASK_FILE_ROLE[$f]:-}" == verbatim ]] || non_verbatim_md+=("$f"); done
-  batch_grep_fail "c" "$SHOUTING_RE" "all-caps shouting marker in" "rewrite in lowercase plain imperative with explicit condition/reason" "${non_verbatim_md[@]}"
+  local -a portable_files=("${PROMPTS_MD[@]}" "$@")
+  local -a non_verbatim_files=("$@") adapter_templates=() model_check_files=()
+  for f in "${ALL_MD[@]}"; do [[ "${TASK_FILE_ROLE[$f]:-}" == verbatim ]] || non_verbatim_files+=("$f"); done
+  batch_grep_fail "c" "$SHOUTING_RE" "all-caps shouting marker in" "rewrite in lowercase plain imperative with explicit condition/reason" "${non_verbatim_files[@]}"
   check_prompt_text "$SCRIPT_DIR/lib/scan-prompt-prose.awk" "$ROOT_FILE" "$PROMPTS_DIR" "$STARTERS_DIR" "$TASKS_DIRNAME" \
-    "$PROMPTS_DIR/$VOCAB_DIRNAME/flows/video-production.md" catalog="$CATALOG_FILENAME" "${PROMPTS_MD[@]}" starter=1 "${STARTER_MD[@]}"
-  local -a core_files=("${PROMPTS_MD[@]}" "${TASK_PROMPT_MD[@]}")
+    "$PROMPTS_DIR/$VOCAB_DIRNAME/flows/video-production.md" kernel_starter="${1:+$STARTERS_DIR/engineering-rules.md}" catalog="$CATALOG_FILENAME" "${portable_files[@]}" starter=1 "${STARTER_MD[@]}"
+  local -a core_files=("${portable_files[@]}" "${TASK_PROMPT_MD[@]}")
   check_vendor_leaks_files "" "vendor or tool reference in core file" "${core_files[@]}"
   batch_grep_fail "ic" "$STANDALONE_ORG_RE" "org or repository literal in" "parameterize or replace with generic capability wording" "${core_files[@]}" "${ADAPTER_MD[@]}"
-  batch_grep_fail "c" "$Q1_ORG_TOOLS_RE" "org-specific tool or config reference in portable prompt" "replace with generic capability terms and keep concrete org CLI syntax in organization overrides/runbooks" "${PROMPTS_MD[@]}"
-  batch_grep_fail "c" "$Q1_VENDOR_TYPES_RE" "vendor SDK or cloud-provider identifier in portable prompt" "replace with capability-oriented generic naming" "${PROMPTS_MD[@]}"
-  batch_grep_fail "c" "$Q1_CLR_TOKENS_RE" "language-specific runtime token in portable prompt" "express as a language-agnostic principle or let downstream consumer linters enforce it" "${PROMPTS_MD[@]}"
+  batch_grep_fail "c" "$Q1_ORG_TOOLS_RE" "org-specific tool or config reference in portable prompt" "replace with generic capability terms and keep concrete org CLI syntax in organization overrides/runbooks" "${portable_files[@]}"
+  batch_grep_fail "c" "$Q1_VENDOR_TYPES_RE" "vendor SDK or cloud-provider identifier in portable prompt" "replace with capability-oriented generic naming" "${portable_files[@]}"
+  batch_grep_fail "c" "$Q1_CLR_TOKENS_RE" "language-specific runtime token in portable prompt" "express as a language-agnostic principle or let downstream consumer linters enforce it" "${portable_files[@]}"
   model_check_files+=("${core_files[@]}")
   for f in "${TASK_HARNESS_MD[@]}"; do
     slug="${f##*/}"
@@ -163,7 +164,7 @@ validate_isolation() {
   check_vendor_leaks_files "" "vendor or tool reference in standalone starter" "${STANDALONE_STARTER_FILES[@]}"
   batch_grep_fail "ic" "$STANDALONE_URL_RE" "external URL in standalone starter" "remove external URLs so standalone starter works offline" "${STANDALONE_STARTER_FILES[@]}"
   batch_grep_fail "ic" "$STANDALONE_ORG_RE" "org or repository literal in standalone starter" "remove org/repo literals from standalone starter" "${STANDALONE_STARTER_FILES[@]}"
-  local -a safety_files=("${ALL_MD[@]}" "${GUIDE_MD[@]}")
+  local -a safety_files=("$@" "${ALL_MD[@]}" "${GUIDE_MD[@]}")
   batch_grep_fail "c" "$HOST_PATH_RE" "host filesystem path in" "replace with a repo-relative path or generic placeholder" "${safety_files[@]}"
   if [[ -n "$DENY_FILE" ]]; then
     while IFS= read -r term || [[ -n "$term" ]]; do

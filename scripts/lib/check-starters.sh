@@ -16,13 +16,6 @@ expected_self_contained() {
   printf '%s' "$SELF_CONTAINED_FOOTER"
 }
 
-validate_task_footer() {
-  local file="$1" reference_starter="$2" LC_ALL=C
-  if ! tail -c "${#SELF_CONTAINED_FOOTER}" -- "$file" | cmp -s - <(printf '%s' "$SELF_CONTAINED_FOOTER"); then
-    fail "$file must end with the exact task footer (Fix: copy the final separator and Task section from $reference_starter through the final newline)"
-  fi
-}
-
 extract_canonical_core_slice() {
   local file="$1" end_a="$2" end_b="${3:-}"
   awk -v ea="$end_a" -v eb="$end_b" '
@@ -82,7 +75,6 @@ validate_starters() {
           "$standalone_universal_filename" | "$ENGINEERING_RULES_FILENAME") STANDALONE_STARTER_FILES+=("$f") ;;
           *) ;;
         esac
-        if [[ "$rel" == "$ENGINEERING_RULES_FILENAME" ]]; then validate_task_footer "$f" "$self_contained_filename"; fi
         starters=$((starters + 1))
         normalize_path_var "$f"
         if [[ -f "$starters_readme" && -z "${starter_catalog_targets[$REPLY]:-}" ]]; then fail "starter not cataloged in $starters_readme: $f (Fix: add a Markdown link row for $rel in $starters_readme)"; fi

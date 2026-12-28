@@ -2,13 +2,19 @@
 
 Run when operating a local session as a thin human-in-the-loop orchestrator across local and remote/cloud work through a configured delegation CLI or MCP seam.
 
+## Contents
+
+- [Local vs. Cloud Decision Matrix](#local-vs-cloud-decision-matrix)
+- [Invocation Parity and Transport](#invocation-parity-and-transport)
+- [Orchestration Loop](#orchestration-loop)
+
 ## Local vs. Cloud Decision Matrix
 
 - **Keep local:** interactive alignment and interviews, subjective UI/UX and visual taste review, fast surgical edits, GPU/host-bound tasks, and multi-repository orchestration.
-- **Offload to remote/cloud:** architecture scans, retrospective audits, documentation ablation, code tidying/simplification, broad research, and parallel independent repository slices that run isolated on remote compute and return bounded structured artifacts.
+- **Offload to remote/cloud:** prefer ad-hoc cloud agents and automated SDLC pipelines or CI/CD workflows for heavy isolated builds, full test suites, architecture scans, retrospective audits, documentation ablation, code tidying/simplification, broad research, and parallel independent repository slices (especially to protect local CPU, RAM, I/O, disk, and temp-space headroom) that run isolated on remote compute and return bounded structured artifacts.
 - **Automate first:** Route recurring delivery work (triage, audits, upkeep, review prep) to remote automation before doing it by hand, keeping people on intent and sign-off.
-- **Preserve active quota:** Spread local delegation across the available harnesses rather than draining the active session's quota.
-- **Mind latency:** Place each slice where it finishes soonest end-to-end; batch dispatches and avoid serial round trips.
+- **Preserve active quota:** When work stays local or cloud dispatch is unconfigured or permanently refused (never on transient capacity waits, and only for work independently authorized locally), probe installed local harnesses, filter to providers approved for the repository's data, and spread eligible delegation across distinct non-active peer harnesses in the live organization or user ranked harness, model, and effort preference order (staying in the active session if none qualify) rather than draining the active session's quota.
+- **Mind latency:** Place each slice where it finishes soonest end-to-end; batch dispatches, avoid serial round trips, and bound handoff overhead so delegation does not inflate end-to-end wall-clock cycle time.
 
 ## Invocation Parity and Transport
 
@@ -19,7 +25,7 @@ Run when operating a local session as a thin human-in-the-loop orchestrator acro
 
 ### Step 1: Probe Headroom and Targets
 
-1. Check local host headroom, `Peer overlap:`, allowlisted repositories, permitted workflows, and event-stream support before queuing heavy local or remote work.
+1. Check local host headroom (CPU, RAM, I/O, disk, and temp space), installed peer harnesses approved for the repository's data (for local fallback), `Peer overlap:`, allowlisted repositories, permitted workflows, and event-stream support before queuing heavy local or remote work.
 2. Done when: target repositories, permitted workflows, and local vs. remote placement are confirmed.
 
 ### Step 2: Decompose and Dispatch

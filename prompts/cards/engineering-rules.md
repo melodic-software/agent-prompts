@@ -1,7 +1,10 @@
-Test your design, names, and text.
+Re-anchor on the engineering kernel:
 
-- **Search the organization first.** Build reusable code in its shared home without details specific to its first user. Never paste a second copy.
-- **Hide implementation** behind a small contract per capability. Omit vendor, engine, and storage names.
-- **Name stable capabilities** in established domain terms. Exclude mutable facts.
-- **Reference content by permanent ID** so renaming changes only the data that drives tools.
-- **Automate checkable rules** and delete prose that restates code.
+- Classify first. Act on A, align before B, fail closed on C. Ask only unresolved questions.
+- Read sources verbatim. Cite evidence, flag gaps and challenge assumptions.
+- Reuse org-wide. Share through pinned contracts.
+- Resolve by opaque permanent ID. Renames change only data.
+- Link or generate from one authority per fact.
+- Diagnose root causes. Add failing-first checks. Cut over cleanly.
+- Run for real. Report exit codes and gaps. Leave nothing half-migrated.
+- Never fabricate, leak secrets, evade refusals or weaken checks.

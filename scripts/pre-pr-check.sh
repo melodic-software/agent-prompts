@@ -38,3 +38,4 @@ bash scripts/check-prompts.sh
 bash scripts/check-prompts.test.sh
 bash scripts/check-vocabulary.test.sh
 node --test evals/tests/*.test.mjs
+python3 -m unittest tests/test_mine_prompts.py

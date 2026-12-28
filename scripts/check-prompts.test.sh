@@ -17,6 +17,8 @@ source "$SCRIPT_DIR/check-test-lib.sh"
 source "$SCRIPT_DIR/lib/check-isolation-tests.sh"
 # shellcheck source=lib/check-starters-tests.sh disable=SC1091  # outside-limit: standalone shellcheck runs without -x and cannot follow SCRIPT_DIR sources: https://www.shellcheck.net/wiki/SC1091
 source "$SCRIPT_DIR/lib/check-starters-tests.sh"
+# shellcheck source=lib/check-kernel-tests.sh disable=SC1091  # outside-limit: standalone shellcheck runs without -x and cannot follow SCRIPT_DIR sources: https://www.shellcheck.net/wiki/SC1091
+source "$SCRIPT_DIR/lib/check-kernel-tests.sh"
 # shellcheck source=lib/check-preloader-tests.sh disable=SC1091  # outside-limit: standalone shellcheck runs without -x and cannot follow SCRIPT_DIR sources: https://www.shellcheck.net/wiki/SC1091
 source "$SCRIPT_DIR/lib/check-preloader-tests.sh"
 # shellcheck source=lib/check-cards-tests.sh disable=SC1091  # outside-limit: standalone shellcheck runs without -x and cannot follow SCRIPT_DIR sources: https://www.shellcheck.net/wiki/SC1091
@@ -938,6 +940,16 @@ test_guides_safety_and_links() {
     --guides-dir "$alt_guides"
 }
 
+test_prompt_miner_unit_tests() {
+  if (cd "$REPO_ROOT" && python3 -m unittest tests/test_mine_prompts.py); then
+    passed=$((passed + 1))
+    printf 'PASS: prompt miner unit tests pass\n'
+  else
+    failed=$((failed + 1))
+    printf 'FAIL: prompt miner unit tests failed\n' >&2
+  fi
+}
+
 main() {
   make_baseline_fixture "$FIXTURE_TEMPLATE"
 
@@ -965,7 +977,7 @@ main() {
   test_symlinked_content_root
   test_host_path_in_verbatim
   test_standalone_universal_leaks
-  test_engineering_rules_starter "$FIXTURE_TASK_FOOTER"
+  test_engineering_rules_starter
   test_standalone_universal_ask_first_stops
   test_end_to_end_merge_gate
   test_closed_set_category_and_slot
@@ -978,6 +990,8 @@ main() {
   test_guides_catalog_and_boundary_exemption
   test_guides_safety_and_links
   test_cards_slice_validation
+  test_kernel_validation "$REPO_ROOT"
+  test_prompt_miner_unit_tests
   test_preloader_fails_closed
 
   finish_tests
