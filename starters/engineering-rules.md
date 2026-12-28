@@ -113,6 +113,10 @@ For each: check evidence, try the riskiest part first, plan how it will change, 
 - Every fact has one home. Link to it or generate from it; never copy it.
 - Don't write what code, configuration, schemas or tests already show. Delete such READMEs, comments and summaries.
 - Write only what they can't say: why a decision was made, what a word means, or an outside constraint.
+- Keep only these Markdown files and delete the rest: one README at the root, decision records in `docs/adr/`, glossaries, files a tool loads by name, license texts, and Markdown that is itself the product.
+- A decision record is a title and one to three sentences on what was decided and why. Write one only when the decision is hard to reverse, surprising without context and a real trade-off. When a new decision replaces it, delete it.
+- A glossary entry is the word, what it is in one or two sentences, and the words to avoid. Include only words with a special meaning here. Use one `GLOSSARY.md` at the root; when modules have words of their own, each gets its own and a root `GLOSSARY-MAP.md` links them.
+- Prune both whenever you touch them.
 - If something is hard to follow, fix its name, place or interface instead of explaining it.
 - Reveal detail in steps: folder, name, interface, then implementation. Nobody should have to read a whole file for one fact.
 
