@@ -16,7 +16,7 @@ Code craftsmanship, defect-focused review, developer interfaces across APIs/SDKs
 | Title | File | Scope | Related | When to Load |
 | :--- | :--- | :--- | :--- | :--- |
 | Developer Experience | [developer-experience.md](developer-experience.md) | Universal | `api-design`, `sdk-design`, `cli-design`, `technical-documentation`, `platform-engineering` | Onboarding speed, diagnostics, local feedback loops, error ergonomics, and discoverability |
-| API Design | [api-design.md](api-design.md) | Backend, Web | `sdk-design`, `software-architecture`, `security`, `networking` | Protocol contracts, pagination, idempotency, versioning, error shapes, and backward compatibility |
+| API Design | [api-design.md](api-design.md) | Backend, Web | `sdk-design`, `software-architecture`, `integration-patterns`, `security`, `networking` | Protocol contracts, pagination, idempotency, versioning, error shapes, and backward compatibility |
 | SDK Design | [sdk-design.md](sdk-design.md) | Universal | `api-design`, `developer-experience`, `programming-languages`, `technical-documentation` | Client library ergonomics, strong typing, retries, auth hooks, and idiomatic language surfaces |
 | CLI Design | [cli-design.md](cli-design.md) | Universal | `developer-experience`, `usability`, `ux-writing`, `technical-documentation` | Flags, subcommands, exit codes, piping, machine/human output, help text, and interactivity |
 | Technical Documentation | [technical-documentation.md](technical-documentation.md) | Universal | `developer-experience`, `api-design`, `information-architecture`, `ux-writing` | Diataxis structure, RFCs/ADRs, API references, controlled technical prose, and maintainability |
@@ -25,7 +25,7 @@ Code craftsmanship, defect-focused review, developer interfaces across APIs/SDKs
 
 | Title | File | Scope | Related | When to Load |
 | :--- | :--- | :--- | :--- | :--- |
-| Frontend Architecture | [frontend-architecture.md](frontend-architecture.md) | Web | `browser-internals`, `web-performance`, `design-systems`, `software-architecture`, `ui-states` | SSR/CSR/islands/hypermedia rendering, hydration, reactivity, component trees, CSS scoping, state/async caching, local-first sync, routing, bundling, and micro-frontends |
+| Frontend Architecture | [frontend-architecture.md](frontend-architecture.md) | Web | `browser-internals`, `web-performance`, `design-systems`, `software-architecture`, `ui-states`, `local-first-sync` | SSR/CSR/islands/hypermedia rendering, hydration, reactivity, component trees, CSS scoping, state/async caching, local-first sync, routing, bundling, and micro-frontends |
 | Browser Internals | [browser-internals.md](browser-internals.md) | Web | `frontend-architecture`, `web-performance`, `runtime-performance`, `security`, `motion` | Critical rendering path, compositor layers, event loop, observers, Shadow DOM/top-layer, workers, bfcache/lifecycle, cross-origin isolation, partitioned storage, JS engine, and WebAssembly |
 | Web Performance | [web-performance.md](web-performance.md) | Web | `browser-internals`, `frontend-architecture`, `runtime-performance`, `observability`, `caching`, `typography` | Core Web Vitals (LCP, INP, CLS), LoAF main-thread responsiveness, resource discovery, speculation rules, media budgets, and RUM |
 
