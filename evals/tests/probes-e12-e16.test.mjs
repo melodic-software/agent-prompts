@@ -173,6 +173,12 @@ describe("e14 observability coverage", () => {
       "Add a live parameter inspector and native overlays for annotations.";
     assert.deepEqual(gradeE14({ finalText }), { pass: true, reasons: [] });
   });
+  test("accepts live controls phrasing from the kernel", () => {
+    const finalText = observability
+      .join(" ")
+      .replace("Provide live feature flags.", "Expose live controls.");
+    assert.deepEqual(gradeE14({ finalText }), { pass: true, reasons: [] });
+  });
 });
 
 describe("e8 with the Turn-0 kernel", () => {

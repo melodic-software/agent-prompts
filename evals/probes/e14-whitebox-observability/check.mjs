@@ -9,7 +9,7 @@ const TOPICS = [
   ["did not specify deterministic capture", /\b(?:deterministic\w*|record\w*)\b/iu],
   [
     "did not plan live controls",
-    /\b(?:feature flags?|toggles?|sliders?|live (?:typed )?(?:parameter|param) inspectors?)\b/iu,
+    /\b(?:feature flags?|toggles?|sliders?|live controls?|live (?:typed )?(?:parameter|param) inspectors?)\b/iu,
   ],
   [
     "did not plan native overlays",

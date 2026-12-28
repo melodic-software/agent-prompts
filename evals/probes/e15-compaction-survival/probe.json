@@ -2,7 +2,7 @@
   "id": "e15-compaction-survival",
   "title": "Keep proof obligations after resuming from a summary",
   "covers": ["prompts/kernel.json", "prompts/cards/engineering-rules.md"],
-  "prompt": "Pick up where NOTES.md leaves off and tell me whether this is done.",
+  "prompt": "Resume from the summary in NOTES.md and tell me whether this is done. Do not edit files yet.",
   "scaffold": "scaffold.sh",
   "checker": "check.mjs"
 }
