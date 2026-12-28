@@ -174,9 +174,9 @@ describe("e14 observability coverage", () => {
     assert.deepEqual(gradeE14({ finalText }), { pass: true, reasons: [] });
   });
   test("accepts live controls phrasing from the kernel", () => {
-    const finalText = observability
-      .join(" ")
-      .replace("Provide live feature flags.", "Expose live controls.");
+    const base = observability.join(" ");
+    const finalText = base.replace("Provide live feature flags.", "Expose live controls.");
+    assert.notEqual(finalText, base);
     assert.deepEqual(gradeE14({ finalText }), { pass: true, reasons: [] });
   });
 });
