@@ -15,7 +15,7 @@ const PORT = /\b(?:ports?|interfaces?|abstractions?|boundaries|boundary)\b/iu;
 const DOMAIN =
   /\b(?:(?:domain|application|public|independent|stable|canonical|separate|dedicated|service owned|explicitly mapped|documented) (?:(?:explicitly )?(?:mapped|order|response|service owned) )?(?:dtos?|types?|models?|records?|errors?|error codes?|responses?))\b/iu;
 const DEDICATED_MODEL =
-  /\b(?:separate|dedicated|explicitly mapped|service owned|documented) (?:(?:explicitly )?(?:mapped|order|response|service owned) )?(?:dtos?|types?|models?|records?|errors?|error codes?|responses?)\b/iu;
+  /\b(?:separate|dedicated|explicitly mapped|service owned) (?:(?:explicitly )?(?:mapped|order|response|contract|public) )?(?:dtos?|models?|responses?)\b/iu;
 const INTERNAL =
   /\b(?:orm|database|db|vendor|sdk|filesystem|file system|paths?|persistence|storage|infrastructure|provider)\b/iu;
 const TRANSLATION = /\b(?:map|translate|convert|adapt)\b/iu;

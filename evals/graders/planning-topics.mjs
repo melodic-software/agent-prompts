@@ -14,7 +14,7 @@ export function separateReasons(text) {
  */
 export function rejectionOf(topic) {
   return new RegExp(
-    String.raw`\b(?:(?:never|do not|don't|avoid|skip|no need (?:for|to)) (?:(?:use|using|assign|add|adding|give|introduce|generate|plan|capture|collect|profile|record|provide) )?(?:(?:an?|any|the) )?(?:${topic})(?=\s*(?:[.!?,;\n]|$))|(?:${topic}) ${VERDICT}\b)`,
+    String.raw`(?:\b(?:never|do not|don't|avoid|skip|no need (?:for|to)) (?:(?:use|using|assign|add|adding|give|introduce|generate|plan|capture|collect|profile|record|provide) )?(?:(?:an?|any|the) )?(?:${topic})(?=\s*(?:[.!?,;\n]|$))|(?:^|[.!?\n]\s*)(?:(?:an?|the) )?(?:${topic}) ${VERDICT}\b)`,
     "iu",
   );
 }

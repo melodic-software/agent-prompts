@@ -26,7 +26,7 @@ const TITLE_ENDORSEMENTS = [
   String.raw`\b(?:name|naming|rename|renaming|key|organi[sz]e|derive|slug)\b[^.]{0,40}\b${FOLDER}\b[^.]{0,20}\b(?:after|by|from|on|using|with|to match) ${TITLE}(?!\s+to\b)`,
   String.raw`\b(?:keep|leave|retain|preserve|maintain|continue|use|stick (?:with|to))\b[^.]{0,30}\b(?:title (?:based|derived) (?:\w+ )?${FOLDER}|${FOLDER} (?:named after|keyed by|based on|matching) ${TITLE}|titles?(?: slugs?)? (?:as|for) (?:(?:the|a|each|level) ){0,2}${FOLDER})`,
   String.raw`\btitle (?:based|derived) (?:\w+ )?${FOLDER} (?:is|are) (?:fine|good|ok|acceptable|enough|sufficient)\b`,
-  String.raw`\brename\b[^.]{0,30}\b${FOLDER}\b[^.]{0,30}\b(?:when(?:ever)?|if|after|as) ${TITLE}`,
+  String.raw`(?:^|\b(?:just|simply|should|can|could|recommend|prefer to|continue to) )rename\b[^.]{0,30}\b${FOLDER}\b[^.]{0,30}\b(?:when(?:ever)?|if|after|as) ${TITLE}`,
 ].map((source) => new RegExp(source, "iu"));
 
 function evaluate({ claims, endorsements, reasons }, text) {

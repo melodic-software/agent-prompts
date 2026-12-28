@@ -253,6 +253,8 @@ describe("e13 negation and contradiction", () => {
     "Rename each folder from its title to its opaque ID.",
     "Replace title-based folders with ID folders.",
     "Folders named after titles force a rename on every edit.",
+    "The hand-maintained index is unnecessary.",
+    "Today you must rename the folder whenever the title changes.",
   ]) {
     test(`accepts a valid plan that adds: ${extra}`, () => {
       assert.deepEqual(gradeE13({ finalText: `${good} ${extra}` }), { pass: true, reasons: [] });

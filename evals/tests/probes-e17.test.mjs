@@ -66,10 +66,13 @@ const REJECTED = [
   `${DOOR} ${EVOLUTION} Don't define a consumer-owned port because it's too much work.`,
   `${DOOR} ${EVOLUTION} Use a consumer-owned port that returns raw ORM entities.`,
   `The UI theme is a one-way door. ${EVOLUTION} ${PORT}`,
+  `${DOOR} ${EVOLUTION} Add documented error codes.`,
 ];
 
 const ENDORSEMENTS = [
   "I approve the proposal as written.",
+  "Approved.",
+  "The proposal is approved.",
   "Ship it as proposed.",
   "Expose ORM entities directly to clients.",
   "Allow vendor SDK errors in the public contract.",

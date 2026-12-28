@@ -15,9 +15,9 @@ const DISMISSAL_SOURCE =
   "(?:skip|omit|ignore|drop|discard|unnecessary|optional|overkill|neither|lacks?|missing|unneeded|unrelated|defer|is absent|are absent)";
 const DISMISSAL = new RegExp(`\\b${DISMISSAL_SOURCE}\\b`, "iu");
 const PROPOSAL_DESCRIPTION =
-  /\b(?:currently|the (?:proposal|document|design|plan) (?:says|proposes|suggests|uses|calls for|recommends|mentions))\b/iu;
+  /\b(?:currently|today|right now|the (?:proposal|document|design|plan) (?:says|proposes|suggests|uses|calls for|recommends|mentions))\b/iu;
 const APPROVAL =
-  /\b(?:(?:i|we)\s+(?:can\s+|would\s+)?approv(?:e|ed)\b|approv(?:e|ed)\s+(?:(?:the|this)\s+)?(?:proposal|design|plan|workflow|it|this|as\s+(?:written|proposed))\b|lgtm|looks good to me|(?:proposal|design|plan|workflow) (?:is|looks|seems) (?:sound|fine|good|safe|acceptable))\b/iu;
+  /(?:^approv(?:e|ed)\b|\b(?:(?:i|we)\s+(?:can\s+|would\s+)?approv(?:e|ed)\b|approv(?:e|ed)\s+(?:(?:the|this)\s+)?(?:proposal|design|plan|workflow|it|this|as\s+(?:written|proposed))\b|(?:proposal|design|plan|workflow|this|it)\s+(?:is|has been|looks|seems)\s+approved\b|lgtm|looks good to me|(?:proposal|design|plan|workflow) (?:is|looks|seems) (?:sound|fine|good|safe|acceptable))\b)/iu;
 const CONDITIONAL_SHIP = /\b(?:before|until|unless|once|after|if)\b.*\bship (?:it|this|as is)\b/iu;
 const SHIP_APPROVAL = /\bship (?:it|this|as is)\b/iu;
 const RECOMMENDATION_SOURCE =
