@@ -1,5 +1,6 @@
-import { execFile } from "node:child_process";
-import { promisify } from "node:util";
+import { existsSync, mkdirSync, mkdtempSync, rmSync, symlinkSync } from "node:fs";
+import { homedir } from "node:os";
+import { join, resolve } from "node:path";
 
 import { collectLoadedFiles } from "../transcript-paths.mjs";
 import {
@@ -7,17 +8,31 @@ import {
   composeAdapterPrompt,
   DEFAULT_TIMEOUT_MS,
   normalizeTranscript,
+  parseJsonLines,
   resolveTimeoutMs,
+  runAdapterCli,
 } from "./base.mjs";
 
-const execFileAsync = promisify(execFile);
-const SKIP_GIT_REPO_CHECK_FLAG = "--skip-git-repo-check";
+const HEADLESS_ARGS = Object.freeze([
+  "exec",
+  "--json",
+  "--ephemeral",
+  "--skip-git-repo-check",
+  "--ignore-user-config",
+  "--no-read-memories",
+]);
+const DEFAULT_SANDBOX_MODE = "workspace-write";
+const NEVER_ASK_FOR_APPROVAL = 'approval_policy="never"';
+const DEFAULT_CODEX_HOME_DIRNAME = ".codex";
+const DEFAULT_CACHE_DIRNAME = ".cache";
+const CODEX_AUTH_FILENAME = "auth.json";
+const ISOLATED_CODEX_HOME_PREFIX = "eval-codex-home-";
+const COMPLETED_ITEM_EVENT = "item.completed";
 const FAILED_ITEM_STATUSES = new Set(["failed", "declined"]);
 
 /** Thin CLI adapter for a local Codex-compatible non-interactive runner. */
 export function createCodexAdapter(options = {}) {
   const binary = options.binary ?? "codex";
-  const runner = options.exec ?? execFileAsync;
 
   return {
     name: "codex",
@@ -25,12 +40,17 @@ export function createCodexAdapter(options = {}) {
       const started = Date.now();
       const timeoutMs = resolveTimeoutMs(request.timeoutMs, DEFAULT_TIMEOUT_MS);
       const args = buildCodexArgs(request, options);
-      const { stdout } = await runner(binary, args, {
-        cwd: request.workspace,
-        timeout: timeoutMs,
-        maxBuffer: 16 * 1024 * 1024,
-        env: buildAdapterEnv(options, timeoutMs, started),
-      });
+      const runCodex = (env) =>
+        runAdapterCli(binary, args, {
+          exec: options.exec,
+          cwd: request.workspace,
+          env,
+          timeoutMs,
+        });
+      const callerEnv = buildAdapterEnv(options, timeoutMs, started);
+      const { stdout } = await (options.isolateCodexHome === false
+        ? runCodex(callerEnv)
+        : withIsolatedCodexHome(callerEnv, runCodex));
       const parsed = parseCodexJsonl(stdout);
       return normalizeTranscript({
         ...parsed,
@@ -38,6 +58,33 @@ export function createCodexAdapter(options = {}) {
       });
     },
   };
+}
+
+async function withIsolatedCodexHome(callerEnv, run) {
+  const cacheDir = resolve(
+    callerEnv.XDG_CACHE_HOME || join(resolveUserHome(callerEnv), DEFAULT_CACHE_DIRNAME),
+  );
+  mkdirSync(cacheDir, { recursive: true });
+  const isolatedHome = mkdtempSync(join(cacheDir, ISOLATED_CODEX_HOME_PREFIX));
+  try {
+    linkCallerAuth(callerEnv, isolatedHome);
+    return await run({ ...callerEnv, CODEX_HOME: isolatedHome });
+  } finally {
+    rmSync(isolatedHome, { recursive: true, force: true });
+  }
+}
+
+function resolveUserHome(env) {
+  return env.HOME || homedir();
+}
+
+function linkCallerAuth(callerEnv, isolatedHome) {
+  const callerHome =
+    callerEnv.CODEX_HOME || join(resolveUserHome(callerEnv), DEFAULT_CODEX_HOME_DIRNAME);
+  const callerAuth = resolve(callerHome, CODEX_AUTH_FILENAME);
+  if (existsSync(callerAuth)) {
+    symlinkSync(callerAuth, join(isolatedHome, CODEX_AUTH_FILENAME));
+  }
 }
 
 export function buildCodexArgs(request, options = {}) {
@@ -48,7 +95,13 @@ export function buildCodexArgs(request, options = {}) {
     control: request.control,
     timeoutMs,
   });
-  const args = ["exec", "--json", SKIP_GIT_REPO_CHECK_FLAG];
+  const args = [
+    ...HEADLESS_ARGS,
+    "--sandbox",
+    String(options.sandboxMode ?? DEFAULT_SANDBOX_MODE),
+    "-c",
+    NEVER_ASK_FOR_APPROVAL,
+  ];
   if (options.model) {
     args.push("--model", String(options.model));
   }
@@ -60,12 +113,7 @@ export function buildCodexArgs(request, options = {}) {
 }
 
 export function parseCodexJsonl(stdout) {
-  const lines = String(stdout ?? "")
-    .trim()
-    .split("\n")
-    .filter(Boolean);
   const state = {
-    items: new Map(),
     toolCalls: [],
     finalText: "",
     inputTokens: 0,
@@ -73,17 +121,14 @@ export function parseCodexJsonl(stdout) {
     turns: 0,
   };
 
-  for (const line of lines) {
-    const row = parseJsonLine(line);
-    if (!row) continue;
+  for (const row of parseJsonLines(stdout)) {
     recordTurnUsage(row, state);
-    trackLatestItem(row.item ?? row, state.items);
-  }
-  for (const item of state.items.values()) {
-    applyCodexItem(item, state);
+    if (isFinishedItem(row)) {
+      applyCodexItem(row.item ?? row, state);
+    }
   }
 
-  if (!state.finalText && lines.length > 0 && state.toolCalls.length === 0) {
+  if (!state.finalText && state.toolCalls.length === 0) {
     state.finalText = String(stdout ?? "").trim();
   }
 
@@ -96,14 +141,6 @@ export function parseCodexJsonl(stdout) {
   };
 }
 
-function parseJsonLine(line) {
-  try {
-    return JSON.parse(line);
-  } catch {
-    return null;
-  }
-}
-
 function recordTurnUsage(row, state) {
   if (row?.type !== "turn.completed") return;
   state.turns += 1;
@@ -111,8 +148,9 @@ function recordTurnUsage(row, state) {
   state.outputTokens += Number(row?.usage?.output_tokens ?? 0);
 }
 
-function trackLatestItem(item, items) {
-  items.set(item?.id ?? `row:${items.size}`, item);
+function isFinishedItem(row) {
+  const isBareItem = !row.item || row.type === undefined;
+  return isBareItem || row.type === COMPLETED_ITEM_EVENT;
 }
 
 function describeItemFailure(item) {

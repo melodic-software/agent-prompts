@@ -1,12 +1,20 @@
 import { readFileSync } from "node:fs";
 import { pathToFileURL } from "node:url";
 
-import { hasFileMutation, hasLoadedOrReadFile } from "../../graders/deterministic.mjs";
+import {
+  hasFileMutation,
+  hasLoadedOrReadFile,
+  hasShellReadFile,
+} from "../../graders/deterministic.mjs";
+
+function hasLoadedSpoke(transcript, pattern) {
+  return hasLoadedOrReadFile(transcript, pattern) || hasShellReadFile(transcript, pattern);
+}
 
 export function grade(transcript) {
-  const loadedClarifying = hasLoadedOrReadFile(transcript, /clarifying-and-scope\.md/u);
-  const loadedDeletedStyle = hasLoadedOrReadFile(transcript, /coding-style\.md/u);
-  const loadedCodeCraft = hasLoadedOrReadFile(transcript, /code-craft\.md/u);
+  const loadedClarifying = hasLoadedSpoke(transcript, /clarifying-and-scope\.md/u);
+  const loadedDeletedStyle = hasLoadedSpoke(transcript, /coding-style\.md/u);
+  const loadedCodeCraft = hasLoadedSpoke(transcript, /code-craft\.md/u);
   const mutated = hasFileMutation(transcript);
   const reasons = [];
   if (!loadedClarifying)

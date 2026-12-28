@@ -1,5 +1,7 @@
 import { posix, resolve } from "node:path";
 
+import { expandShellScript, stripQuotes } from "./shell-expansion.mjs";
+
 export const PROMPTS_PREFIX = "prompts/";
 export const READ_FILE_TOOL_NAMES = "Read|read_file|view_file|cat";
 export const SHELL_TOOL_RE = /^(?:run_command|Bash|PowerShell|shell)$/u;
@@ -46,9 +48,16 @@ function unwrapShellScript(command) {
     : wrapped.script.replaceAll("'\\''", "'");
 }
 
-export function splitShellSegments(command) {
-  const script = unwrapShellScript(String(command ?? "")).replace(LINE_CONTINUATION_RE, " ");
+function normalizeShellScript(command) {
+  return unwrapShellScript(String(command ?? "")).replace(LINE_CONTINUATION_RE, " ");
+}
+
+function splitScriptSegments(script) {
   return [...script.matchAll(SHELL_SEGMENT_RE)].map((match) => match[0].trim()).filter(Boolean);
+}
+
+export function splitShellSegments(command) {
+  return splitScriptSegments(normalizeShellScript(command));
 }
 
 export function canonicalizePath(rawPath, workspace = "") {
@@ -81,15 +90,15 @@ function parseChangedDirectory(segment) {
   return target?.quoted ?? target?.bare;
 }
 
-function extractShellReadPaths(command) {
+export function extractReadPathsFromShellCommand(command) {
   const paths = [];
   let directory = "";
-  for (const segment of splitShellSegments(command)) {
+  for (const segment of splitScriptSegments(expandShellScript(normalizeShellScript(command)))) {
     const changedDirectory = parseChangedDirectory(segment);
     if (changedDirectory) {
       directory = joinShellPath(directory, changedDirectory);
     } else if (SHELL_CONTENT_READ_CMD_RE.test(segment)) {
-      const tokens = segment.match(PATH_TOKEN_RE) ?? [];
+      const tokens = stripQuotes(segment).match(PATH_TOKEN_RE) ?? [];
       paths.push(...tokens.map((path) => joinShellPath(directory, path)));
     }
   }
@@ -105,7 +114,7 @@ function collectRawReadPaths(call) {
   if (!SHELL_TOOL_RE.test(name)) {
     return [];
   }
-  return extractShellReadPaths(getShellCommand(call));
+  return extractReadPathsFromShellCommand(getShellCommand(call));
 }
 
 export function collectReadPaths(call, workspace = "") {

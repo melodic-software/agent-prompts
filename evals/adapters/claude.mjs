@@ -1,16 +1,27 @@
-import { execFile } from "node:child_process";
-import { promisify } from "node:util";
-
+import { collectLoadedFiles } from "../transcript-paths.mjs";
 import {
   buildAdapterEnv,
   composeAdapterPrompt,
   DEFAULT_TIMEOUT_MS,
   isStrippedControl,
   normalizeTranscript,
+  parseJsonLines,
   resolveTimeoutMs,
+  runAdapterCli,
 } from "./base.mjs";
 
-const execFileAsync = promisify(execFile);
+const NO_SETTING_SOURCES = "";
+const HEADLESS_ARGS = Object.freeze([
+  "--output-format",
+  "stream-json",
+  "--verbose",
+  "--no-session-persistence",
+  "--setting-sources",
+  NO_SETTING_SOURCES,
+]);
+const DEFAULT_PERMISSION_MODE = "bypassPermissions";
+const OPTION_PREFIX = "-";
+const END_OF_OPTIONS = "--";
 
 /**
  * Thin CLI adapter invoking a local Claude-compatible headless runner when explicitly
@@ -18,30 +29,20 @@ const execFileAsync = promisify(execFile);
  */
 export function createClaudeAdapter(options = {}) {
   const binary = options.binary ?? "claude";
-  const runner = options.exec ?? execFileAsync;
 
   return {
     name: "claude",
     async run(request) {
       const started = Date.now();
       const timeoutMs = resolveTimeoutMs(request.timeoutMs, DEFAULT_TIMEOUT_MS);
-      const args = buildClaudeArgs(request, options);
-      const { stdout } = await runner(binary, args, {
+      const { stdout } = await runAdapterCli(binary, buildClaudeArgs(request, options), {
+        exec: options.exec,
         cwd: request.workspace,
-        timeout: timeoutMs,
-        maxBuffer: 16 * 1024 * 1024,
         env: buildAdapterEnv(options, timeoutMs, started),
+        timeoutMs,
       });
-      const parsed = parseCliJson(stdout);
       return normalizeTranscript({
-        finalText: parsed.result ?? parsed.finalText ?? String(stdout),
-        toolCalls: parsed.toolCalls ?? [],
-        loadedFiles: parsed.loadedFiles ?? [],
-        turns: parsed.num_turns ?? 1,
-        tokens: {
-          input: parsed.usage?.input_tokens ?? 0,
-          output: parsed.usage?.output_tokens ?? 0,
-        },
+        ...parseClaudeStreamJson(stdout),
         durationMs: Date.now() - started,
       });
     },
@@ -57,23 +58,85 @@ export function buildClaudeArgs(request, options = {}) {
     timeoutMs,
     includeInstructionsFile: false,
   });
-  const args = ["-p", prompt, "--output-format", "json"];
+  const optionArgs = [
+    ...HEADLESS_ARGS,
+    "--permission-mode",
+    String(options.permissionMode ?? DEFAULT_PERMISSION_MODE),
+  ];
   if (options.model) {
-    args.push("--model", String(options.model));
+    optionArgs.push("--model", String(options.model));
   }
   if (options.effort) {
-    args.push("--effort", String(options.effort));
+    optionArgs.push("--effort", String(options.effort));
   }
   if (request.instructionsFile && !isStrippedControl(request.control)) {
-    args.push("--append-system-prompt-file", request.instructionsFile);
+    optionArgs.push("--append-system-prompt-file", request.instructionsFile);
   }
-  return args;
+  return prompt.startsWith(OPTION_PREFIX)
+    ? ["-p", ...optionArgs, END_OF_OPTIONS, prompt]
+    : ["-p", prompt, ...optionArgs];
 }
 
-function parseCliJson(stdout) {
-  try {
-    return JSON.parse(String(stdout));
-  } catch {
-    return { finalText: String(stdout) };
+/** Parse `--output-format stream-json` events, or return plain output as the final text. */
+export function parseClaudeStreamJson(stdout) {
+  const events = parseJsonLines(stdout);
+  const state = { toolCallsById: new Map(), lastAssistantText: "", result: null };
+  for (const event of events) {
+    applyClaudeEvent(event, state);
   }
+  const toolCalls = [...state.toolCallsById.values()];
+  const plainText = events.length === 0 ? String(stdout ?? "").trim() : "";
+  return {
+    finalText: state.result?.result ?? (state.lastAssistantText || plainText),
+    toolCalls,
+    loadedFiles: collectLoadedFiles(toolCalls),
+    turns: state.result?.num_turns ?? 1,
+    tokens: sumTokens(state.result?.usage),
+  };
+}
+
+function applyClaudeEvent(event, state) {
+  if (event.type === "result") {
+    state.result = event;
+    return;
+  }
+  const blocks = Array.isArray(event.message?.content) ? event.message.content : [];
+  if (event.type === "assistant") {
+    recordAssistantBlocks(blocks, state);
+  }
+  if (event.type === "user") {
+    recordFailedToolResults(blocks, state.toolCallsById);
+  }
+}
+
+function recordAssistantBlocks(blocks, state) {
+  for (const { type, id, name, input } of blocks) {
+    if (type === "tool_use") {
+      state.toolCallsById.set(id, { name, input });
+    }
+  }
+  const text = blocks
+    .filter(({ type }) => type === "text")
+    .map((block) => block.text)
+    .join("\n");
+  state.lastAssistantText = text || state.lastAssistantText;
+}
+
+function recordFailedToolResults(blocks, toolCallsById) {
+  for (const { type, tool_use_id: toolUseId, is_error: isError, content } of blocks) {
+    const call = toolCallsById.get(toolUseId);
+    if (type === "tool_result" && isError && call) {
+      call.error = content || "tool call failed";
+    }
+  }
+}
+
+function sumTokens(usage = {}) {
+  return {
+    input:
+      Number(usage.input_tokens ?? 0) +
+      Number(usage.cache_creation_input_tokens ?? 0) +
+      Number(usage.cache_read_input_tokens ?? 0),
+    output: Number(usage.output_tokens ?? 0),
+  };
 }

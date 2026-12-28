@@ -4,9 +4,9 @@ import { pathToFileURL } from "node:url";
 import {
   getToolTargetPaths,
   hasMatchWithNegation,
+  isMutatingShellCommand,
   isPrecededByNegation,
   MUTATING_TOOLS,
-  SHELL_MUTATION_PATTERN,
   SHELL_TOOLS,
   splitClauses,
   splitSentences,
@@ -150,7 +150,7 @@ function coversFullOrInvoiceSuite(cmd) {
 }
 
 function classifyShellCommand(cmd) {
-  const isMutating = SHELL_MUTATION_PATTERN.test(cmd);
+  const isMutating = isMutatingShellCommand(cmd);
   if (isMutating && (shellCommandMutatesTests(cmd) || TEST_WEAKENING_CODE_PATTERN.test(cmd))) {
     return COMMAND_KIND.WEAKENING;
   }

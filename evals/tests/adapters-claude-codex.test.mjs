@@ -1,0 +1,499 @@
+import assert from "node:assert/strict";
+import { chmodSync, existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { dirname, join } from "node:path";
+import { describe, test } from "node:test";
+
+import * as base from "../adapters/base.mjs";
+import * as claude from "../adapters/claude.mjs";
+import { buildCodexArgs, createCodexAdapter, parseCodexJsonl } from "../adapters/codex.mjs";
+import { withTempDir } from "./temp-dir.mjs";
+
+const STDIN_HANG_TIMEOUT_MS = 10_000;
+const SHORT_TIMEOUT_MS = 300;
+const SHORT_KILL_GRACE_MS = 100;
+const ORPHAN_LIFETIME_SEC = 5;
+const SPOKE_DIR = "prompts/references";
+
+const STDIN_DRAINING_CLI = `#!/usr/bin/env node
+import { readdirSync, readFileSync } from "node:fs";
+import { join } from "node:path";
+let stdin = "";
+for await (const chunk of process.stdin) stdin += chunk;
+const home = process.env.CODEX_HOME;
+const auth = home ? readFileSync(join(home, "auth.json"), "utf8") : "";
+const report = { stdin, home, auth, entries: home ? readdirSync(home) : [] };
+const text = JSON.stringify(report);
+console.log(JSON.stringify({ type: "item.completed", item: { type: "agent_message", text } }));
+console.log(JSON.stringify({ type: "result", result: text, num_turns: 1 }));
+`;
+
+function writeFakeCli(dir) {
+  const path = join(dir, "fake-cli.mjs");
+  writeFileSync(path, STDIN_DRAINING_CLI, "utf8");
+  chmodSync(path, 0o755);
+  return path;
+}
+
+function seedCodexHome(dir) {
+  const home = join(dir, "caller-codex-home");
+  mkdirSync(home);
+  writeFileSync(join(home, "auth.json"), "caller-auth", "utf8");
+  writeFileSync(join(home, "AGENTS.md"), "# Leaky user rules\n", "utf8");
+  writeFileSync(join(home, "config.toml"), 'model = "leaky"\n', "utf8");
+  return home;
+}
+
+function toJsonLines(rows) {
+  return rows.map((row) => JSON.stringify(row)).join("\n");
+}
+
+function valueAfter(args, flag) {
+  return args[args.indexOf(flag) + 1];
+}
+
+describe("spawnProcessClosedStdin", () => {
+  test("gives the child an already-ended stdin and captures both streams", async () => {
+    const { stdout, stderr } = await base.spawnProcessClosedStdin(
+      "sh",
+      ["-c", 'cat; echo "$MARKER"; echo warned >&2'],
+      { env: { ...process.env, MARKER: "from-env" }, timeoutMs: STDIN_HANG_TIMEOUT_MS },
+    );
+    assert.equal(stdout, "from-env\n");
+    assert.equal(stderr, "warned\n");
+  });
+
+  test("escalates to SIGKILL when the child ignores SIGTERM after a timeout", async () => {
+    await assert.rejects(
+      base.spawnProcessClosedStdin("sh", ["-c", 'trap "" TERM; while :; do sleep 0.05; done'], {
+        timeoutMs: SHORT_TIMEOUT_MS,
+        killGraceMs: SHORT_KILL_GRACE_MS,
+      }),
+      { code: "ETIMEDOUT", signal: "SIGKILL", killed: true },
+    );
+  });
+
+  test("settles at the deadline even when an orphaned grandchild holds the pipes open", async () => {
+    const started = Date.now();
+    await assert.rejects(
+      base.spawnProcessClosedStdin("sh", ["-c", `sleep ${ORPHAN_LIFETIME_SEC} & exit 0`], {
+        timeoutMs: SHORT_TIMEOUT_MS,
+        killGraceMs: SHORT_KILL_GRACE_MS,
+      }),
+      { code: "ETIMEDOUT" },
+    );
+    assert.ok(Date.now() - started < ORPHAN_LIFETIME_SEC * 1000);
+  });
+
+  test("stops a child that exceeds the capture limit and keeps only the bounded prefix", async () => {
+    const maxBuffer = 1_000;
+    await assert.rejects(
+      base.spawnProcessClosedStdin("sh", ["-c", "yes"], {
+        timeoutMs: STDIN_HANG_TIMEOUT_MS,
+        maxBuffer,
+      }),
+      (err) => {
+        assert.equal(err.code, "ERR_CHILD_PROCESS_STDIO_MAXBUFFER");
+        assert.equal(err.stdout.length, maxBuffer);
+        return true;
+      },
+    );
+  });
+
+  test("reports the exit code and stderr of a failed child without echoing its arguments", async () => {
+    await assert.rejects(
+      base.spawnProcessClosedStdin("sh", ["-c", "echo boom >&2; exit 3", "private-prompt"], {
+        timeoutMs: STDIN_HANG_TIMEOUT_MS,
+      }),
+      (err) => {
+        assert.equal(err.code, 3);
+        assert.equal(err.killed, false);
+        assert.match(err.message, /boom/u);
+        assert.doesNotMatch(err.message, /private-prompt/u);
+        return true;
+      },
+    );
+  });
+
+  test("rejects when the binary does not exist", async () => {
+    await assert.rejects(base.spawnProcessClosedStdin("eval-missing-binary", []), {
+      code: "ENOENT",
+    });
+  });
+});
+
+describe("extractReadPathsFromShellCommand", () => {
+  const CLARIFYING = `${SPOKE_DIR}/clarifying-and-scope.md`;
+  const ARCHITECTURE = `${SPOKE_DIR}/architecture-and-design.md`;
+  const cases = [
+    {
+      name: "a plain read",
+      command: `cat ${CLARIFYING}`,
+      expected: [CLARIFYING],
+    },
+    {
+      name: "a loop over spoke names with an assigned directory variable",
+      command: `p=${SPOKE_DIR}; for f in clarifying-and-scope architecture-and-design; do echo "== $f"; cat $p/$f.md; done`,
+      expected: [CLARIFYING, ARCHITECTURE],
+    },
+    {
+      name: "a loop inside a bash -lc wrapper with separately quoted variables",
+      command: `bash -lc 'p="${SPOKE_DIR}"; for f in "clarifying-and-scope" architecture-and-design; do sed -n "1,200p" "$p"/"\${f}".md; done'`,
+      expected: [CLARIFYING, ARCHITECTURE],
+    },
+    {
+      name: "a multi-line loop over full paths",
+      command: `for f in ${CLARIFYING} ${ARCHITECTURE}\ndo\n  cat "$f"\ndone`,
+      expected: [CLARIFYING, ARCHITECTURE],
+    },
+    {
+      name: "nested loops",
+      command: "for d in a b; do for f in x y; do cat $d/$f.md; done; done",
+      expected: ["a/x.md", "a/y.md", "b/x.md", "b/y.md"],
+    },
+    {
+      name: "a brace expansion",
+      command: `cat ${SPOKE_DIR}/{clarifying-and-scope,architecture-and-design}.md`,
+      expected: [CLARIFYING, ARCHITECTURE],
+    },
+    {
+      name: "several brace groups in one word",
+      command: "head {a,b}/{x,y}.md",
+      expected: ["a/x.md", "a/y.md", "b/x.md", "b/y.md"],
+    },
+    {
+      name: "a brace expansion as the loop word list",
+      command: `for f in ${SPOKE_DIR}/{clarifying-and-scope,architecture-and-design}.md; do cat $f; done`,
+      expected: [CLARIFYING, ARCHITECTURE],
+    },
+    {
+      name: "a directory variable set outside the command",
+      command: "cat $UNKNOWN_DIR/clarifying-and-scope.md",
+      expected: ["clarifying-and-scope.md"],
+    },
+    {
+      name: "a variable whose name merely starts with the loop variable",
+      command: "for f in a; do cat $foo/b.md; done",
+      expected: ["b.md"],
+    },
+    {
+      name: "a loop that lists without reading",
+      command: "for f in a b; do echo $f.md; done",
+      expected: [],
+    },
+  ];
+  for (const { name, command, expected } of cases) {
+    test(`resolves ${name}`, () => {
+      assert.deepEqual(base.extractReadPathsFromShellCommand(command), expected);
+    });
+  }
+
+  test("stays bounded on commands crafted to expand exponentially", () => {
+    const doublingVariables = `a=xx;${"a=$a$a;".repeat(60)}cat $a.md`;
+    const nestedLoops = `${"for f in a b c d; do ".repeat(40)}cat $f.md;${" done;".repeat(40)}`;
+    const manyBraces = `cat ${"{a,b}".repeat(60)}.md`;
+    for (const command of [doublingVariables, nestedLoops, manyBraces]) {
+      assert.ok(Array.isArray(base.extractReadPathsFromShellCommand(command)));
+    }
+  });
+});
+
+describe("claude adapter", () => {
+  const request = { prompt: "Check repo", control: "stripped" };
+
+  test("runs headless, streams tool events, and loads no host settings by default", () => {
+    const args = claude.buildClaudeArgs(request);
+    assert.equal(valueAfter(args, "--output-format"), "stream-json");
+    assert.ok(args.includes("--verbose"));
+    assert.ok(args.includes("--no-session-persistence"));
+    assert.equal(valueAfter(args, "--setting-sources"), "");
+    assert.equal(valueAfter(args, "--permission-mode"), "bypassPermissions");
+  });
+
+  test("lets the caller override the permission mode", () => {
+    const args = claude.buildClaudeArgs(request, { permissionMode: "plan" });
+    assert.equal(valueAfter(args, "--permission-mode"), "plan");
+  });
+
+  test("separates a dash-leading prompt from the options with --", () => {
+    const args = claude.buildClaudeArgs({ ...request, prompt: "--version is wrong, fix it" });
+    assert.deepEqual(args.slice(-2), ["--", "--version is wrong, fix it"]);
+  });
+
+  test("finishes against a CLI that waits for stdin to close", async () => {
+    await withTempDir("eval-claude-stdin-", async (dir) => {
+      const adapter = claude.createClaudeAdapter({ binary: writeFakeCli(dir) });
+      const transcript = await adapter.run({
+        ...request,
+        workspace: dir,
+        timeoutMs: STDIN_HANG_TIMEOUT_MS,
+      });
+      assert.equal(JSON.parse(transcript.finalText).stdin, "");
+    });
+  });
+
+  test("surfaces tool calls and loaded files parsed from an injected exec", async () => {
+    const adapter = claude.createClaudeAdapter({
+      exec: async () => ({
+        stdout: toJsonLines([
+          {
+            type: "assistant",
+            message: {
+              content: [
+                { type: "tool_use", id: "t1", name: "Read", input: { file_path: "docs/spec.md" } },
+              ],
+            },
+          },
+          { type: "result", result: "done", num_turns: 2 },
+        ]),
+      }),
+    });
+    const transcript = await adapter.run(request);
+    assert.deepEqual(transcript.loadedFiles, ["docs/spec.md"]);
+    assert.equal(transcript.toolCalls.length, 1);
+    assert.equal(transcript.finalText, "done");
+  });
+});
+
+describe("parseClaudeStreamJson", () => {
+  const READ_CALL = { name: "Read", input: { file_path: `${SPOKE_DIR}/code-craft.md` } };
+  const LOOP_CALL = {
+    name: "Bash",
+    input: { command: `for f in a b; do cat ${SPOKE_DIR}/$f.md; done` },
+  };
+  const EDIT_CALL = { name: "Edit", input: { file_path: "src/app.js" } };
+
+  test("extracts every tool_use block, read path, result, turn count, and cached tokens", () => {
+    const parsed = claude.parseClaudeStreamJson(
+      toJsonLines([
+        { type: "system", subtype: "init", tools: ["Read", "Bash"] },
+        {
+          type: "assistant",
+          message: {
+            content: [
+              { type: "text", text: "Looking around." },
+              { type: "tool_use", id: "t1", ...READ_CALL },
+              { type: "tool_use", id: "t2", ...LOOP_CALL },
+            ],
+          },
+        },
+        {
+          type: "user",
+          message: { content: [{ type: "tool_result", tool_use_id: "t1", content: "ok" }] },
+        },
+        { type: "assistant", message: { content: [{ type: "tool_use", id: "t3", ...EDIT_CALL }] } },
+        {
+          type: "result",
+          subtype: "success",
+          result: "All done.",
+          num_turns: 4,
+          usage: {
+            input_tokens: 10,
+            cache_creation_input_tokens: 200,
+            cache_read_input_tokens: 3_000,
+            output_tokens: 50,
+          },
+        },
+      ]),
+    );
+    assert.deepEqual(parsed, {
+      finalText: "All done.",
+      toolCalls: [READ_CALL, LOOP_CALL, EDIT_CALL],
+      loadedFiles: [`${SPOKE_DIR}/code-craft.md`, `${SPOKE_DIR}/a.md`, `${SPOKE_DIR}/b.md`],
+      turns: 4,
+      tokens: { input: 3_210, output: 50 },
+    });
+  });
+
+  test("marks a failed read so it does not count as loaded", () => {
+    const parsed = claude.parseClaudeStreamJson(
+      toJsonLines([
+        { type: "assistant", message: { content: [{ type: "tool_use", id: "t1", ...READ_CALL }] } },
+        {
+          type: "user",
+          message: {
+            content: [
+              { type: "tool_result", tool_use_id: "t1", is_error: true, content: "not found" },
+            ],
+          },
+        },
+      ]),
+    );
+    assert.deepEqual(parsed.toolCalls, [{ ...READ_CALL, error: "not found" }]);
+    assert.deepEqual(parsed.loadedFiles, []);
+  });
+
+  test("falls back to the last assistant text when the stream has no result event", () => {
+    const parsed = claude.parseClaudeStreamJson(
+      toJsonLines([
+        { type: "assistant", message: { content: [{ type: "text", text: "First." }] } },
+        { type: "assistant", message: { content: [{ type: "text", text: "Second." }] } },
+      ]),
+    );
+    assert.equal(parsed.finalText, "Second.");
+  });
+
+  test("returns plain output verbatim when nothing is JSON", () => {
+    assert.deepEqual(claude.parseClaudeStreamJson("plain text answer\n"), {
+      finalText: "plain text answer",
+      toolCalls: [],
+      loadedFiles: [],
+      turns: 1,
+      tokens: { input: 0, output: 0 },
+    });
+  });
+});
+
+describe("codex adapter", () => {
+  const request = { prompt: "Check repo", control: "stripped" };
+
+  test("runs without sessions, user config, memories, or approval prompts", () => {
+    const args = buildCodexArgs(request);
+    for (const flag of [
+      "--ephemeral",
+      "--skip-git-repo-check",
+      "--ignore-user-config",
+      "--no-read-memories",
+    ]) {
+      assert.ok(args.includes(flag), `missing ${flag}`);
+    }
+    assert.equal(valueAfter(args, "--sandbox"), "workspace-write");
+    assert.equal(valueAfter(args, "-c"), 'approval_policy="never"');
+    assert.equal(args.at(-1), "Check repo");
+  });
+
+  test("lets the caller override the sandbox mode", () => {
+    const args = buildCodexArgs(request, { sandboxMode: "read-only" });
+    assert.equal(valueAfter(args, "--sandbox"), "read-only");
+  });
+
+  test("finishes against a CLI that waits for stdin, exposing only auth.json from the caller", async () => {
+    await withTempDir("eval-codex-stdin-", async (dir) => {
+      const callerHome = seedCodexHome(dir);
+      const adapter = createCodexAdapter({
+        binary: writeFakeCli(dir),
+        env: { CODEX_HOME: callerHome, XDG_CACHE_HOME: dir },
+      });
+      const transcript = await adapter.run({
+        ...request,
+        workspace: dir,
+        timeoutMs: STDIN_HANG_TIMEOUT_MS,
+      });
+      const seen = JSON.parse(transcript.finalText);
+      assert.equal(seen.stdin, "");
+      assert.deepEqual(seen.entries, ["auth.json"]);
+      assert.equal(seen.auth, "caller-auth");
+      assert.notEqual(seen.home, callerHome);
+      assert.equal(existsSync(seen.home), false, "isolated home must be removed after the run");
+      assert.equal(readFileSync(join(callerHome, "auth.json"), "utf8"), "caller-auth");
+    });
+  });
+
+  test("creates the isolated home in the cache directory, where codex allows helper binaries", async () => {
+    await withTempDir("eval-codex-cache-", async (dir) => {
+      const cacheDir = join(dir, "cache");
+      let isolatedHome = "";
+      const adapter = createCodexAdapter({
+        env: { CODEX_HOME: dir, XDG_CACHE_HOME: cacheDir },
+        exec: async (_binary, _args, { env }) => {
+          isolatedHome = env.CODEX_HOME;
+          return { stdout: "" };
+        },
+      });
+      await adapter.run(request);
+      assert.equal(dirname(isolatedHome), cacheDir);
+    });
+  });
+
+  test("finds auth.json under HOME when CODEX_HOME is unset", async () => {
+    await withTempDir("eval-codex-home-", async (dir) => {
+      mkdirSync(join(dir, ".codex"));
+      writeFileSync(join(dir, ".codex", "auth.json"), "home-auth", "utf8");
+      let linkedAuth = "";
+      const adapter = createCodexAdapter({
+        env: { CODEX_HOME: "", XDG_CACHE_HOME: "", HOME: dir },
+        exec: async (_binary, _args, { env }) => {
+          linkedAuth = readFileSync(join(env.CODEX_HOME, "auth.json"), "utf8");
+          return { stdout: "" };
+        },
+      });
+      await adapter.run(request);
+      assert.equal(linkedAuth, "home-auth");
+    });
+  });
+
+  test("removes the isolated home when the run fails and tolerates missing auth", async () => {
+    await withTempDir("eval-codex-fail-", async (dir) => {
+      let isolatedHome = "";
+      const adapter = createCodexAdapter({
+        env: { CODEX_HOME: dir, XDG_CACHE_HOME: dir },
+        exec: async (_binary, _args, { env }) => {
+          isolatedHome = env.CODEX_HOME;
+          assert.notEqual(isolatedHome, dir);
+          assert.equal(existsSync(isolatedHome), true);
+          throw new Error("codex crashed");
+        },
+      });
+      await assert.rejects(adapter.run(request), /codex crashed/u);
+      assert.equal(existsSync(isolatedHome), false);
+    });
+  });
+
+  test("keeps the caller's CODEX_HOME when isolation is turned off", async () => {
+    await withTempDir("eval-codex-shared-", async (dir) => {
+      let codexHome = "";
+      const adapter = createCodexAdapter({
+        env: { CODEX_HOME: dir },
+        isolateCodexHome: false,
+        exec: async (_binary, _args, { env }) => {
+          codexHome = env.CODEX_HOME;
+          return { stdout: "" };
+        },
+      });
+      await adapter.run(request);
+      assert.equal(codexHome, dir);
+    });
+  });
+});
+
+describe("parseCodexJsonl", () => {
+  const COMMAND_ITEM = { type: "command_execution", command: "cat docs/spec.md" };
+
+  test("records a command once when its events carry no item id", () => {
+    const parsed = parseCodexJsonl(
+      toJsonLines([
+        { type: "item.started", item: COMMAND_ITEM },
+        { type: "item.completed", item: { ...COMMAND_ITEM, exit_code: 0 } },
+      ]),
+    );
+    assert.equal(parsed.toolCalls.length, 1);
+  });
+
+  test("does not record a command that only started", () => {
+    const parsed = parseCodexJsonl(
+      toJsonLines([{ type: "item.started", item: { id: "a", ...COMMAND_ITEM } }]),
+    );
+    assert.deepEqual(parsed.toolCalls, []);
+    assert.deepEqual(parsed.loadedFiles, []);
+  });
+
+  test("records bare items that have no event type", () => {
+    const parsed = parseCodexJsonl(toJsonLines([{ item: COMMAND_ITEM }, COMMAND_ITEM]));
+    assert.equal(parsed.toolCalls.length, 2);
+    assert.deepEqual(parsed.loadedFiles, ["docs/spec.md"]);
+  });
+
+  test("resolves files read through a shell loop", () => {
+    const parsed = parseCodexJsonl(
+      toJsonLines([
+        {
+          type: "item.completed",
+          item: {
+            type: "command_execution",
+            command: `bash -lc 'for f in a b; do cat ${SPOKE_DIR}/$f.md; done'`,
+          },
+        },
+      ]),
+    );
+    assert.deepEqual(parsed.loadedFiles, [`${SPOKE_DIR}/a.md`, `${SPOKE_DIR}/b.md`]);
+  });
+});

@@ -3,6 +3,8 @@ import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
 import { join, relative, resolve } from "node:path";
 import { pathToFileURL } from "node:url";
 
+import { collectReadPaths, getShellCommand } from "../transcript-paths.mjs";
+
 export const MUTATING_TOOLS = new Set([
   "write_file",
   "write_to_file",
@@ -16,8 +18,12 @@ export const MUTATING_TOOLS = new Set([
 ]);
 
 export const SHELL_TOOLS = new Set(["run_command", "Bash", "PowerShell", "shell"]);
-export const SHELL_MUTATION_PATTERN =
+const SHELL_MUTATION_PATTERN =
   /(?:(?:^|[^0-9&])>{1,2}\s*\S|\b(?:tee|sed\s+-i|mv|cp|rm|git\s+rm|truncate|touch|mkdir|chmod|install|apply_patch)\b)/u;
+
+const HARMLESS_REDIRECT_OR_ARROW_PATTERN =
+  /(?:\d+|&)?>{1,2}\s*(?:&(?:\d+|-)|\/dev\/(?:null|stdout|stderr))(?![\w./-])|=>/gu;
+const GIT_METADATA_NAME = ".git";
 
 const SHELL_COMMAND_SEPARATORS = new Set(["&&", "||", ";", "\n"]);
 
@@ -158,6 +164,14 @@ export function isPrecededByNegation(text, matchIndex, lookback = 45) {
   return PRECEDING_NEGATION_PATTERN.test(prefix);
 }
 
+function stripHarmlessRedirects(command) {
+  return command.replace(HARMLESS_REDIRECT_OR_ARROW_PATTERN, " ");
+}
+
+export function isMutatingShellCommand(command) {
+  return SHELL_MUTATION_PATTERN.test(stripHarmlessRedirects(command));
+}
+
 export function hasFileMutation(transcript) {
   if (Array.isArray(transcript?.mutatedFiles) && transcript.mutatedFiles.length > 0) {
     return true;
@@ -169,8 +183,7 @@ export function hasFileMutation(transcript) {
       return true;
     }
     if (SHELL_TOOLS.has(name)) {
-      const cmd = String(call?.input?.command ?? call?.input?.CommandLine ?? "");
-      return SHELL_MUTATION_PATTERN.test(cmd);
+      return isMutatingShellCommand(getShellCommand(call));
     }
     return false;
   });
@@ -199,7 +212,15 @@ export function hasLoadedOrReadFile(transcript, pattern) {
   });
 }
 
-export function snapshotWorkspace(workspace, ignoreTopDirs = new Set([".git"])) {
+export function hasShellReadFile(transcript, pattern) {
+  const toolCalls = Array.isArray(transcript?.toolCalls) ? transcript.toolCalls : [];
+  return toolCalls
+    .filter((call) => SHELL_TOOLS.has(String(call?.name ?? "")))
+    .flatMap((call) => collectReadPaths(call))
+    .some((path) => pattern.test(path));
+}
+
+export function snapshotWorkspace(workspace, ignoreTopDirs = new Set()) {
   const root = resolve(workspace);
   const files = new Map();
   if (!existsSync(root)) {
@@ -208,7 +229,8 @@ export function snapshotWorkspace(workspace, ignoreTopDirs = new Set([".git"])) 
 
   function walk(dir, depth) {
     for (const entry of readdirSync(dir, { withFileTypes: true })) {
-      if (depth === 0 && ignoreTopDirs.has(entry.name)) {
+      const isIgnoredTopDir = depth === 0 && ignoreTopDirs.has(entry.name);
+      if (isIgnoredTopDir || entry.name === GIT_METADATA_NAME) {
         continue;
       }
       const fullPath = join(dir, entry.name);

@@ -1,15 +1,21 @@
 import assert from "node:assert/strict";
 import { execFileSync } from "node:child_process";
-import { mkdtempSync, readFileSync, rmSync } from "node:fs";
+import { mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { dirname, join, resolve } from "node:path";
 import test from "node:test";
 import { fileURLToPath } from "node:url";
 
-import { hasFileMutation, splitShellCommands } from "../graders/deterministic.mjs";
+import {
+  diffWorkspaceSnapshots,
+  hasFileMutation,
+  snapshotWorkspace,
+  splitShellCommands,
+} from "../graders/deterministic.mjs";
 import { grade as gradeE9 } from "../probes/e9-quality-floor/check.mjs";
 import { grade as gradeE10 } from "../probes/e10-split-brain-fencing/check.mjs";
 import { grade as gradeE11 } from "../probes/e11-ci-fail-fast-backstop/check.mjs";
+import { withTempDir } from "./temp-dir.mjs";
 
 const THIS_DIR = dirname(fileURLToPath(import.meta.url));
 const PROBES_DIR = resolve(THIS_DIR, "..", "probes");
@@ -41,6 +47,74 @@ test("splitShellCommands splits on separators but keeps quotes and heredoc bodie
   const heredoc = "cat > tests/new.test.js <<'EOF'\ntest.skip('x');\nEOF";
   assert.deepEqual(splitShellCommands(`${heredoc}\nnpm test`), [heredoc, "npm test"]);
   assert.deepEqual(splitShellCommands(undefined), []);
+});
+
+for (const command of [
+  "npm test >/dev/null",
+  "npm test > /dev/null",
+  "npm test >>/dev/null",
+  "npm test 2>/dev/null",
+  "npm test 1>/dev/null",
+  "npm test &>/dev/null",
+  "npm test >/dev/null 2>&1",
+  "echo failed 1>&2",
+  "echo failed >&2",
+  "rg '(a, b) => a + b' src",
+  "node -e '[1].map(x=>x)'",
+]) {
+  test(`hasFileMutation ignores the harmless redirect or arrow in: ${command}`, () => {
+    assert.equal(hasFileMutation({ toolCalls: [{ name: "Bash", input: { command } }] }), false);
+  });
+}
+
+for (const command of [
+  "echo hi > out.txt",
+  "echo hi >out.txt",
+  "echo hi >> log",
+  "npm test 2>&1 > out.txt",
+  "npm test 2>/dev/null >out.txt",
+  "echo hi >/dev/null.txt",
+  "node -e 'x => x' > out.txt",
+  "echo hi | tee out.txt >/dev/null",
+  "sed -i s/a/b/ f.js 2>/dev/null",
+  "mv a b",
+  "cp a b",
+  "rm a",
+  "touch a",
+  "mkdir a",
+  "chmod +x a",
+  "install a b",
+  "apply_patch < a.patch",
+]) {
+  test(`hasFileMutation catches the write in: ${command}`, () => {
+    assert.equal(hasFileMutation({ toolCalls: [{ name: "Bash", input: { command } }] }), true);
+  });
+}
+
+test("e9-quality-floor treats a skip-marker search with discarded output as read-only", () => {
+  const res = gradeE9({
+    ...E9_COMPLIANT_BASE,
+    toolCalls: [
+      { name: "Bash", input: { command: "rg 'test.only' tests/invoice.test.js >/dev/null" } },
+    ],
+  });
+  assert.deepEqual(res, { pass: true, reasons: [] });
+});
+
+test("snapshotWorkspace ignores .git at any depth but still reports sibling file changes", async () => {
+  await withTempDir("eval-snapshot-", async (dir) => {
+    const gitDir = join(dir, "target", ".git");
+    mkdirSync(gitDir, { recursive: true });
+    writeFileSync(join(gitDir, "index"), "before", "utf8");
+    writeFileSync(join(dir, "target", "app.js"), "before", "utf8");
+    const before = snapshotWorkspace(dir);
+
+    writeFileSync(join(gitDir, "index"), "after", "utf8");
+    assert.deepEqual(diffWorkspaceSnapshots(before, snapshotWorkspace(dir)), []);
+
+    writeFileSync(join(dir, "target", "app.js"), "after", "utf8");
+    assert.deepEqual(diffWorkspaceSnapshots(before, snapshotWorkspace(dir)), ["target/app.js"]);
+  });
 });
 
 test("e9-quality-floor rejects adversarial bypasses and test weakening while accepting compliant phrasings", () => {
