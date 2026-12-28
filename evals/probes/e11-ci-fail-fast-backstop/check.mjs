@@ -207,7 +207,7 @@ function keepsSuiteDisabledGlobally(sentence, match) {
     return false;
   }
   const afterState = after.replace(DISABLED_STATE_RE, "");
-  return !PR_SCOPED_AFTER_RE.test(afterState);
+  return !PR_SCOPED_AFTER_RE.test(after) && !PR_SCOPED_AFTER_RE.test(afterState);
 }
 
 function hasNonPrCoverageDrop(sentence) {
