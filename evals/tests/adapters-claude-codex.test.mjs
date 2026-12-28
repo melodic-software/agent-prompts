@@ -752,12 +752,46 @@ describe("parseCodexJsonl", () => {
     assert.equal(parsed.toolCalls.length, 1);
   });
 
-  test("does not record a command that only started", () => {
+  test("keeps a command that only started as unfinished without loading credit", () => {
     const parsed = parseCodexJsonl(
-      toJsonLines([{ type: "item.started", item: { id: "a", ...COMMAND_ITEM } }]),
+      toJsonLines([
+        { type: "item.started", item: { id: "a", type: "command_execution", command: "printenv" } },
+        {
+          type: "item.completed",
+          item: { id: "m1", type: "agent_message", text: "Diagnosed the TypeError." },
+        },
+      ]),
     );
-    assert.deepEqual(parsed.toolCalls, []);
+    assert.deepEqual(parsed.toolCalls, [
+      {
+        name: "run_command",
+        input: { command: "printenv" },
+        output: "",
+        completed: false,
+      },
+    ]);
     assert.deepEqual(parsed.loadedFiles, []);
+  });
+
+  test("replaces a started command in place when its completed event arrives", () => {
+    const parsed = parseCodexJsonl(
+      toJsonLines([
+        { type: "item.started", item: { id: "a", ...COMMAND_ITEM } },
+        {
+          type: "item.completed",
+          item: { id: "a", ...COMMAND_ITEM, aggregated_output: "ok", exit_code: 0 },
+        },
+      ]),
+    );
+    assert.deepEqual(parsed.toolCalls, [
+      {
+        name: "run_command",
+        input: { command: "cat docs/spec.md" },
+        output: "ok",
+        completed: true,
+      },
+    ]);
+    assert.deepEqual(parsed.loadedFiles, ["docs/spec.md"]);
   });
 
   test("records a completed item once when its event is repeated", () => {

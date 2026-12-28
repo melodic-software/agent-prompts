@@ -16,7 +16,7 @@ const PROMPTS_MARKER = `/${PROMPTS_PREFIX}`;
 /** One escaped character or quoted string. */
 export const SHELL_LITERAL_SOURCE = String.raw`\\[\s\S]|'[^']*'|"(?:\\[\s\S]|[^"\\])*"`;
 /** A heredoc; its `header` group is whatever follows the delimiter on the opening line, before `body`. */
-export const SHELL_HEREDOC_SOURCE = String.raw`(?<!<)<<-?[ \t]*(?<quote>["']?)(?<tag>\w+)\k<quote>(?<header>[^\n]*)\n(?<body>(?:[\s\S]*?\n)?)[ \t]*\k<tag>(?=\n|$)`;
+export const SHELL_HEREDOC_SOURCE = String.raw`(?<!<)<<-?[ \t]*(?<backslash>\\)?(?<quote>["']?)(?<tag>\w+)\k<quote>(?<header>[^\n]*)\n(?<body>(?:[\s\S]*?\n)?)[ \t]*\k<tag>(?=\n|$)`;
 /** Keywords, wrapper commands, and assignments that may precede a command name, then its directory. */
 export const SHELL_COMMAND_PREFIX_SOURCE = String.raw`(?:(?:if|elif|while|until|do|then|else|command|exec|nohup)\s+|timeout\s+(?:-\S+\s+|\d\S*\s+)+|(?:sudo|time|env|xargs)\s+(?:-u\s+\S+\s+|-(?!u\s)\S+\s+(?:(?:\d+|\{\})\s+)?)*|\w+=\S*\s+)*(?:\S*/)?`;
 
@@ -129,13 +129,18 @@ export function blankShellLiterals(script) {
   );
 }
 
+/** Commands substituted by `$(...)` or backticks in an unquoted shell string or heredoc body. */
+export function listCommandSubstitutions(script) {
+  return [...String(script ?? "").matchAll(COMMAND_SUBSTITUTION_RE)]
+    .map(({ groups }) => groups.parenthesized ?? groups.backquoted)
+    .filter(Boolean);
+}
+
 /** Commands a script runs from inside double quotes, as in `"$(touch a)"`. */
 export function listQuotedSubstitutions(script) {
   return (script.match(SHELL_LITERAL_RE) ?? [])
     .filter((literal) => literal.startsWith('"'))
-    .flatMap((literal) => [...literal.matchAll(COMMAND_SUBSTITUTION_RE)])
-    .map(({ groups }) => groups.parenthesized ?? groups.backquoted)
-    .filter(Boolean);
+    .flatMap(listCommandSubstitutions);
 }
 
 export function splitScriptSegments(script) {

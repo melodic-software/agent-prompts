@@ -9,6 +9,7 @@ import {
   getShellCommand,
   isShellWrapper,
   isUnfinishedToolCall,
+  listCommandSubstitutions,
   listQuotedSubstitutions,
   normalizeShellScript,
   SHELL_COMMAND_PREFIX_SOURCE,
@@ -263,15 +264,21 @@ function decodeHeredocBody(segment) {
 
 function inlineHeredocBodies(script) {
   return script.replace(SHELL_HEREDOC_PATTERN, (...captures) => {
-    const [index, input, { header, body }] = captures.slice(-3);
+    const [index, input, { backslash, quote, header, body }] = captures.slice(-3);
     const pipelineEnd = header.search(PIPELINE_END_PATTERN);
     const pipelineTail = pipelineEnd === -1 ? header : header.slice(0, pipelineEnd);
     const isExecuted = listHeredocReaders({ index, input }, pipelineTail).some((reader) =>
       STDIN_SHELL_PATTERN.test(stripShellRedirects(reader)),
     );
+    const isQuotedDelimiter = Boolean(backslash || quote);
+    const nestedBody = isExecuted
+      ? body
+      : isQuotedDelimiter
+        ? ""
+        : listCommandSubstitutions(body).join("\n");
     // Why: encoded, a stray quote in the body cannot pair with one in the surrounding script.
-    return isExecuted
-      ? `${pipelineTail}\n${encodeHeredocBody(body)}\n${header.slice(pipelineTail.length)}`
+    return nestedBody
+      ? `${pipelineTail}\n${encodeHeredocBody(nestedBody)}\n${header.slice(pipelineTail.length)}`
       : header;
   });
 }

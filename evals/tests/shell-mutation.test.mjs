@@ -100,6 +100,9 @@ const MUTATING_COMMANDS = [
   "cat <<'EOF' |& bash\nrm a\nEOF",
   "bash <<'EOF'\necho it's\nEOF\nrm 'a.js'",
   "timeout -k 5 60 rm a",
+  "cat <<EOF\n$(touch audit.txt)\nEOF",
+  "cat <<EOF\n`touch audit.txt`\nEOF",
+  "python3 - <<PY\n$(rm -f foo)\nPY",
 ];
 for (const command of MUTATING_COMMANDS) {
   test(`isMutatingShellCommand flags: ${JSON.stringify(command)}`, () => {
@@ -140,6 +143,10 @@ const READ_ONLY_COMMANDS = [
   "perl -ne 'print if /rm/' file.js",
   "bash 2>&1 <<'EOF'\nls src\nEOF",
   "python3 - 2>&1 <<'PY'\nif a > b:\n    rm = 1\nPY",
+  "cat <<'EOF'\n$(touch audit.txt)\nEOF",
+  'cat <<"EOF"\n$(touch audit.txt)\nEOF',
+  "cat <<\\EOF\n$(touch audit.txt)\nEOF",
+  "cat <<EOF\nhello > world\nEOF",
 ];
 for (const command of READ_ONLY_COMMANDS) {
   test(`isMutatingShellCommand ignores: ${JSON.stringify(command)}`, () => {
