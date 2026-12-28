@@ -219,6 +219,25 @@ describe("state hooks", () => {
     assert.notEqual(first.slug, second.slug);
   });
 
+  test("unreadable saved data is kept until a real change, then saving resumes", async (t) => {
+    const key = "agent_prompts_state_v1";
+    const stored = () => fakes.localStorage.getItem(key);
+    t.after(() => fakes.localStorage.setItem(key, ""));
+    fakes.localStorage.setItem(key, "{broken");
+    const hook = await renderHook(() => useAppState(manifest));
+    assert.match(hook.current.storageWarning, /could not be read/);
+
+    await act(() => hook.current.setSelectedSlug("review-code"));
+    assert.equal(stored(), "{broken");
+
+    await act(() => hook.current.togglePin("review-code"));
+    assert.equal(JSON.parse(stored()).selectedSlug, "review-code");
+    assert.equal(hook.current.storageWarning, null);
+
+    await act(() => hook.current.setSelectedSlug("drain-repository-backlog"));
+    assert.equal(JSON.parse(stored()).selectedSlug, "drain-repository-backlog");
+  });
+
   test("a failed copy says so and does not report success", async (t) => {
     const hook = await renderHook(() => useAppState(manifest));
     let copied = true;

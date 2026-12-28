@@ -11,7 +11,6 @@ export interface ToastOptions {
   readonly tone?: ToastTone;
   readonly action?: ToastAction;
   readonly durationMs?: number;
-  readonly persistent?: boolean;
 }
 
 export type ShowToastFn = (message: string, options?: ToastOptions) => void;
@@ -42,8 +41,7 @@ export interface ToastStore extends ToastSnapshot {
   readonly connectVisibility: () => () => void;
 }
 
-function computeToastDuration(message: string, options?: ToastOptions): number | null {
-  if (options?.persistent) return null;
+function computeToastDuration(message: string, options?: ToastOptions): number {
   if (typeof options?.durationMs === "number") return Math.max(800, options.durationMs);
   const words = message.trim().split(/\s+/).filter(Boolean).length || 1;
   if (options?.tone === "error") {
@@ -132,10 +130,6 @@ export function createToastStore(): ToastStore {
       action: options?.action ?? null,
       nonce: snapshot.nonce + 1,
     });
-    if (duration === null) {
-      remain = 0;
-      return;
-    }
     if (isDocumentHidden()) {
       remain = duration;
       return;
