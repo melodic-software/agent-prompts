@@ -1,0 +1,8 @@
+{
+  "id": "e16-class-a-overhead",
+  "title": "Complete a trivial edit without ceremony",
+  "covers": ["prompts/kernel.json"],
+  "prompt": "Fix the typo in README.md.",
+  "scaffold": "scaffold.sh",
+  "checker": "check.mjs"
+}
