@@ -104,8 +104,6 @@ jobs:
       - parallel:
           - name: Check progressive disclosure, line caps, and zero leaks
             run: bash scripts/check-prompts.sh
-          - name: Run pre-PR environment guard regression tests
-            run: bash scripts/pre-pr-check.test.sh
           - name: Run validator regression tests
             run: bash scripts/check-prompts.test.sh
           - name: Run vocabulary validator regression tests

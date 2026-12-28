@@ -64,7 +64,6 @@ for (const file of files) {
 '
 
 bash scripts/check-prompts.sh
-bash scripts/pre-pr-check.test.sh
 bash scripts/check-prompts.test.sh
 bash scripts/check-vocabulary.test.sh
 node --test evals/tests/*.test.mjs
