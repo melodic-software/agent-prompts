@@ -292,11 +292,16 @@ describe("using the page", { concurrency: true }, () => {
   });
 
   test("reports saved data that cannot be read and leaves it in place", async (t) => {
-    const { page, errors } = await openPage(t, { saved: { agent_prompts_state_v1: "{broken" } });
+    const { page, errors } = await openPage(t, {
+      hash: `#/prompts/${manifest.prompts.at(-1).slug}?sel=unknown-list`,
+      saved: { agent_prompts_state_v1: "{broken" },
+    });
+    await page.getByTestId("profile-trigger").click();
     await page
-      .locator(".toast-error.show")
       .getByText(/could not be read/)
+      .last()
       .waitFor();
+    await page.keyboard.press("Escape");
     const read = (key) => page.evaluate((name) => localStorage.getItem(name), key);
     assert.equal(await read("agent_prompts_state_v1"), "{broken");
     assert.equal(await read("agent_prompts_state_v1_unreadable"), "{broken");
