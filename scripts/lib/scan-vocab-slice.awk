@@ -1,6 +1,7 @@
 BEGIN {
   utf8_byte_mode = (length("\342\200\223") > 1)
   utf8_cont_re = "[\200-\277]"
+  h2_ampersand = "&"
 }
 
 function flush_slice() {
@@ -32,7 +33,9 @@ FNR == 1 {
       printf "SLICE_H1\034%s\034%d\034%s\034\034\n", FILENAME, FNR, ht
     }
   } else if (lvl == 2) {
-    if (tolower(ht) ~ /(^|[^[:alnum:]_])(and|or)([^[:alnum:]_]|$)/) {
+    if (index(ht, h2_ampersand)) {
+      printf "SLICE_H2_AMPERSAND\034%s\034%d\034%s\034\034\n", FILENAME, FNR, ht
+    } else if (tolower(ht) ~ /(^|[^[:alnum:]_])(and|or)([^[:alnum:]_]|$)/) {
       printf "SLICE_H2\034%s\034%d\034%s\034\034\n", FILENAME, FNR, ht
     }
   } else if (lvl >= 3) {
@@ -59,9 +62,7 @@ NF && (prev_h < 2 || !/^[-*][[:space:]]+[^[:space:]]/) {
   key = tolower(norm)
   if (key == "") next
   if (key in first_file) {
-    if (first_file[key] != FILENAME) {
-      printf "DUP_BULLET\034%s\034%d\034%s\034%d\034%s\n", FILENAME, FNR, first_file[key], first_ln[key], norm
-    }
+    printf "DUP_BULLET\034%s\034%d\034%s\034%d\034%s\n", FILENAME, FNR, first_file[key], first_ln[key], norm
   } else {
     first_file[key] = FILENAME
     first_ln[key] = FNR

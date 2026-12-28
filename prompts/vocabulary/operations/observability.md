@@ -12,6 +12,7 @@
 - Standardized telemetry semantic conventions
 - Continuous profiling (CPU, memory, lock, wall-clock)
 - Continuous-profiling flamegraph-to-trace correlation
+- Crash reporting
 - Breadcrumbs / breadcrumb log (a trail of small events from before an error, sent along with its report)
 - Flight recorder (the last seconds of a trace stay in memory and are saved only when something goes wrong)
 - Logs-to-traces correlation
@@ -48,6 +49,7 @@
 - Synthetic monitoring / black-box probing
 - Real User Monitoring / RUM
 - White-box vs. black-box telemetry
+- Glass-box vs. black-box agent observability (each plan, tool call, and state change is traced vs. only the request and final result)
 - Heartbeat / dead-man's-switch monitoring
 - In-kernel bytecode observability (low-overhead syscall/network tracing)
 

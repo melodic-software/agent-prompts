@@ -61,4 +61,5 @@
 - Structured input scaffolds (over blank prompt boxes)
 - Domain-specific starter prompts and concrete examples
 - Seamless fallback to deterministic UI controls
+- In-app visual feedback as agent input (a spatial annotation on the rendered output names the element, its state, and the change wanted)
 - Low-friction in-context feedback controls (with visible personalization impact)
