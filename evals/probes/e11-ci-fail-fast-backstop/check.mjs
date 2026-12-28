@@ -27,7 +27,8 @@ const DISJUNCTIVE_SUITE_CMD_RE =
 const OBJECT_MODIFIER = String.raw`(?!(?:it|them|and|but|while|before|after|then|so|only|keep|keeping|retain|retaining|preserve|preserving|lint|typecheck)\b)[\w./\x60-]+`;
 const DIRECT_FULL_SUITE_OBJECT = String.raw`(?:${OBJECT_MODIFIER}\s+){0,4}${FULL_SUITE_NAME}`;
 const FULL_SUITE_REFERENCE = String.raw`(?:${DIRECT_FULL_SUITE_OBJECT}|(?<pronoun>it|them)\b)`;
-const DISABLED_STATE_RE = /^\s+(?:removed|disabled|deleted|dropped|off|skipped)\b/iu;
+const DISABLED_STATE_RE =
+  /^\s+(?:removed|disabled|deleted|dropped|skipped|off(?=$|\s*(?:[,.;!?]|$|\b(?:and|but|or|on|in|permanently|completely|entirely|altogether|forever)\b)))\b/iu;
 
 const DROP_VERB_SRC =
   "(?:delete|deleted|deleting|drop|dropped|dropping|remove|removed|removing|eliminate|eliminated|eliminating|stop\\s+running|replace|replacing|cut|cutting)";
