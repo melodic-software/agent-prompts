@@ -12,12 +12,14 @@ import {
   buildShareUrl,
   defaultPagesBaseUrl,
   findRuleDocByRoutePath,
+  isLocalSlug,
   parseHashRoute,
   ruleDocToRoutePath,
   serializeRoute,
   shouldReplaceHistory,
 } from "../src/domain/routing.ts";
 import { filterAndSortVocabDocs, filterVocabDocs } from "../src/domain/vocabulary.ts";
+import { makeLocalId } from "../src/state/backup.ts";
 import { manifest } from "./support.mjs";
 
 const firstPrompt = manifest.prompts[0];
@@ -261,6 +263,12 @@ describe("routing parse and serialize round-trips", () => {
       notice: null,
       canonicalized: true,
     });
+  });
+
+  test("never takes a built-in item for a local one", () => {
+    const slugs = [...manifest.prompts, ...manifest.vocabularies].map((item) => item.slug);
+    assert.deepEqual(slugs.filter(isLocalSlug), []);
+    assert.ok(isLocalSlug(makeLocalId("local", "My notes", "vocab")));
   });
 
   test("never serializes local prompt, local vocab, or custom preset slugs", () => {

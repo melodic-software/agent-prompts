@@ -19,6 +19,7 @@ Human-facing starter prompts ready to copy and paste into any AI session. Every 
 | [engineering-rules.md](engineering-rules.md) | Giving any agent the compact kernel for alignment, architecture, identity, structure, enforcement, observability and delivery (generated from `prompts/kernel.json`) | Standalone principles (zero URLs or org names) |
 | [requirements-interview.md](requirements-interview.md) | Running a structured multi-round requirements interview and read-only plan before coding | Focused remote-fetch (workflow) |
 | [architecture-and-design.md](architecture-and-design.md) | Comparing architectural options, defining boundaries, or planning structural refactors | Focused remote-fetch (reference) |
+| [cloud-orchestrate.md](cloud-orchestrate.md) | Splitting work between a local session and cloud runs, then collecting the results | Focused remote-fetch (workflow) |
 | [debug-and-recover.md](debug-and-recover.md) | Investigating a bug, failing check, flaky test, or stalled retry loop | Focused remote-fetch (workflow) |
 | [review-and-audit.md](review-and-audit.md) | Reviewing a diff, branch, or pull request adversarially or running a closed-set audit | Focused remote-fetch (workflow) |
 | [mine-and-curate-prompts.md](mine-and-curate-prompts.md) | Mining past session transcripts into lean, contradiction-free prompt updates | Focused remote-fetch (workflow) |

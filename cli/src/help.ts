@@ -21,6 +21,7 @@ function buildGlobalHelp(): string {
     "",
     "Commands:",
     `  list [kind]         List catalog entries (${LIST_KINDS.join("|")}; default: ${DEFAULT_LIST_KIND})`,
+    "  catalog             Print every catalog item as JSON, as published beside the page",
     "  compose [slug]      Assemble a prompt using the canonical composition engine",
     "  card <slug...>      Compose one or more canonical lifecycle cards in stage order",
     "  vocab <slug...>     Render one or more vocabulary slices",
@@ -43,6 +44,18 @@ function buildListHelp(): string {
     "",
     "Options:",
     `  ${FLAGS.JSON}              Emit structured JSON output`,
+    `  ${FLAGS.REPO} <path>       Path to an agent-prompts repository checkout`,
+    `  ${FLAGS.HELP_SHORT}, ${FLAGS.HELP}          Show this help`,
+  ].join("\n");
+}
+
+function buildCatalogHelp(): string {
+  return [
+    `Usage: ${CLI_NAME} catalog [options]`,
+    "",
+    "Print every catalog item as JSON, with its raw file URL and page link.",
+    "",
+    "Options:",
     `  ${FLAGS.REPO} <path>       Path to an agent-prompts repository checkout`,
     `  ${FLAGS.HELP_SHORT}, ${FLAGS.HELP}          Show this help`,
   ].join("\n");
@@ -109,6 +122,8 @@ export function buildHelpText(topic: CommandName | null): string {
       return buildGlobalHelp();
     case "list":
       return buildListHelp();
+    case "catalog":
+      return buildCatalogHelp();
     case "compose":
       return buildComposeHelp();
     case "card":

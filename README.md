@@ -25,6 +25,7 @@ Run the thin Node 24 CLI directly from a checkout (`cli/` workspace, zero runtim
 
 ```bash
 node cli/bin/agent-prompts.mjs list [prompts|cards|vocab|adapters|tasks|workflows] [--json]
+node cli/bin/agent-prompts.mjs catalog
 node cli/bin/agent-prompts.mjs compose [slug] [--mode compact|inline|task-only] [--adapter <slug>] \
   [--delivery ask-before-merge|end-to-end|ask-before-commit|read-only] \
   [--context progressive|exhaustive] [--stage <stage>] [--vocab <slug1,slug2>] \
@@ -32,6 +33,8 @@ node cli/bin/agent-prompts.mjs compose [slug] [--mode compact|inline|task-only] 
 node cli/bin/agent-prompts.mjs card <slug...> [--json]
 node cli/bin/agent-prompts.mjs vocab <slug...> [--format terms|diagnostic|urls] [--json]
 ```
+
+Agents without a checkout can read the same list from [`catalog.json`](https://melodic-software.github.io/agent-prompts/catalog.json) ([schema](web/public/catalog.schema.json)): each item has its raw file URL at the published commit, its page link and its parameters.
 
 After `npm ci`, you can also invoke the local workspace binary without hitting the npm registry via `npx --no-install agent-prompts <command>`. Pass `--repo <path>` to target any checkout dynamically; edits to files on disk are reflected immediately. Run `node cli/bin/agent-prompts.mjs help [command]` for all flags.
 
@@ -120,6 +123,12 @@ bash scripts/check-prompts.sh
 bash scripts/check-prompts.test.sh
 bash scripts/check-vocabulary.test.sh
 ```
+
+CI also opens every document in a browser. To run that locally, use `npm --workspace web run test:browser` with these optional variables:
+
+- `PAGE_URL`: test a published page instead of a fresh build.
+- `BROWSER_ADAPTER`: a module whose `open(cleanUp)` returns a browser, such as one from the `browser-launcher` library in `melodic-software/games`.
+- `SCREENSHOT_DIR`: save a picture of every tab.
 
 The validator checks `prompts/` (override with `--prompts-dir <path>` or positional `<path>`) and auto-discovers the sibling `adapters/` (override with `--adapters-dir <path>`), `starters/` (override with `--starters-dir <path>`), `tasks/` (override with `--tasks-dir <path>`), and `guides/` (override with `--guides-dir <path>`) directories. To screen additional local-only terms without embedding private literals in the script, pass `--deny-file <path>` or set `CHECK_PROMPTS_DENY_FILE`.
 

@@ -1,3 +1,4 @@
+import type { Catalog } from "../../web/src/domain/catalog.ts";
 import type {
   AssembledPrompt,
   PromptCard,
@@ -28,6 +29,10 @@ function formatTable(rows: readonly (readonly string[])[]): string {
         .join(COLUMN_GAP),
     )
     .join("\n");
+}
+
+export function formatCatalog(catalog: Catalog): string {
+  return formatJson(catalog);
 }
 
 export function formatPromptList(items: readonly PromptItem[], json: boolean): string {

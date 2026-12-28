@@ -68,7 +68,7 @@ const GENERAL_ALIAS = "general";
 
 const ok = (route: AppRoute): PartialRoute => ({ route, notice: null });
 const miss = (route: AppRoute, notice: string): PartialRoute => ({ route, notice });
-export const isLocalSlug = (slug: string): boolean => slug.startsWith("local-");
+export const isLocalSlug = (slug: string): boolean => /^local-(.+-\d+|vocab)$/.test(slug);
 const canonicalPromptSlug = (slug: string): string =>
   slug === GENERAL_ALIAS ? GENERAL_SLUG : slug;
 

@@ -1,0 +1,80 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Prompt catalog",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["$schema", "schemaVersion", "repo", "commit", "items"],
+  "properties": {
+    "$schema": { "type": "string", "format": "uri" },
+    "schemaVersion": { "const": 1 },
+    "repo": { "type": "string", "pattern": "^[^/\\s]+/[^/\\s]+$" },
+    "commit": { "type": "string", "pattern": "^[0-9a-f]{7,40}$" },
+    "items": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/item" } }
+  },
+  "$defs": {
+    "item": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "kind",
+        "title",
+        "summary",
+        "category",
+        "path",
+        "rawUrl",
+        "pageUrl",
+        "params"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z-]+:[A-Za-z0-9-]+$",
+          "description": "Stable key: the kind and the slug."
+        },
+        "kind": {
+          "enum": [
+            "adapter",
+            "card",
+            "guide",
+            "reference",
+            "rule",
+            "starter",
+            "task",
+            "vocabulary",
+            "vocabulary-domain",
+            "vocabulary-flow",
+            "workflow"
+          ]
+        },
+        "title": { "type": "string", "minLength": 1 },
+        "summary": { "type": "string" },
+        "category": { "type": "string", "minLength": 1 },
+        "path": { "type": "string", "description": "File in the repository." },
+        "rawUrl": {
+          "type": "string",
+          "format": "uri",
+          "description": "The full text at the commit of this catalog."
+        },
+        "pageUrl": {
+          "type": "string",
+          "format": "uri",
+          "description": "The same item on the Prompt Composer page."
+        },
+        "params": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["name", "default", "allowed"],
+            "properties": {
+              "name": { "type": "string", "minLength": 1 },
+              "default": { "type": "string" },
+              "allowed": { "type": "string" }
+            }
+          }
+        }
+      }
+    }
+  }
+}

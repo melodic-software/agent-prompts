@@ -4,6 +4,7 @@ import { loadCatalog } from "./catalog.ts";
 import {
   executeCardCommand,
   executeComposeCommand,
+  executeExportCatalogCommand,
   executeListCommand,
   executeVocabCommand,
 } from "./commands.ts";
@@ -43,6 +44,8 @@ function executeCatalogCommand(
   switch (parsed.command) {
     case "list":
       return executeListCommand(manifest, parsed);
+    case "catalog":
+      return executeExportCatalogCommand(manifest);
     case "compose":
       return executeComposeCommand(manifest, parsed, warn);
     case "card":

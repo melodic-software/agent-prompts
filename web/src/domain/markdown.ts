@@ -166,12 +166,11 @@ function branchFor(
   if (token.type === "link_open") return resolveLink(String(token.attrGet("href") ?? ""), options);
   if (token.type === "heading_open") {
     const level = Number(token.tag.slice(1)) + normalizeHeadingOffset(options.headingOffset);
-    // Existing anchors retain entity names written literally in the source.
-    const heading = (next?.content ?? "").replaceAll("&", "&amp;");
+    const headingWithEntityNames = (next?.content ?? "").replaceAll("&", "&amp;");
     return {
       type: "heading",
       level: Math.min(6, level),
-      id: nextUniqueHeadingId(heading, headingCounts),
+      id: nextUniqueHeadingId(headingWithEntityNames, headingCounts),
     };
   }
   if (token.tag === "ol") {
@@ -215,7 +214,6 @@ function flattenTokens(tokens: readonly Token[]): readonly FlatToken[] {
   });
 }
 
-/** Returns the list that receives what the branch holds. A link that is not allowed keeps its text. */
 function openBranch(nodes: MarkdownNode[], branch: MarkdownBranch | null): MarkdownNode[] {
   if (!branch) return nodes;
   const children: MarkdownNode[] = [];

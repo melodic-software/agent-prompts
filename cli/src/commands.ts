@@ -1,5 +1,6 @@
 import { buildAssembledPrompt, EMPTY_SESSION_OVERRIDES } from "../../web/src/domain/assemble.ts";
 import { composeCombinedCards } from "../../web/src/domain/cards.ts";
+import { buildCatalog } from "../../web/src/domain/catalog.ts";
 import {
   createDefaultUniversalProfile,
   createGeneralSessionItem,
@@ -37,6 +38,7 @@ import {
   formatAdapterList,
   formatCardList,
   formatCardsOutput,
+  formatCatalog,
   formatComposeOutput,
   formatPromptList,
   formatVocabList,
@@ -95,6 +97,10 @@ function resolveStrictCardSlugs(manifest: Manifest, slugs: readonly string[]): r
     );
   }
   return Array.from(new Set(slugs));
+}
+
+export function executeExportCatalogCommand(manifest: Manifest): string {
+  return formatCatalog(buildCatalog(manifest));
 }
 
 export function executeListCommand(manifest: Manifest, cmd: ListCommand): string {

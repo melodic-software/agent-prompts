@@ -21,8 +21,8 @@
       "project": ["evals/**/*.mjs"]
     },
     "web": {
-      "entry": ["tests/*.test.mjs"],
-      "project": ["src/**/*.{ts,tsx}", "scripts/**/*.mjs", "tests/**/*.mjs"]
+      "entry": ["{browser-tests,tests}/*.test.mjs"],
+      "project": ["src/**/*.{ts,tsx}", "{browser-tests,scripts,tests}/**/*.mjs"]
     },
     "cli": {
       "entry": ["tests/*.test.mjs"],

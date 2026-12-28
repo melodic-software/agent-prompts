@@ -518,12 +518,10 @@ describe("prompt assembly", () => {
     });
     assert.match(out.text, /# Operating Rules/);
     assert.doesNotMatch(out.text, /## Read When/);
-    assert.match(
-      out.text,
-      /`end-to-end` = pre-approves low-risk merges and live post-merge check, high-blast-radius needs explicit pre-approval/,
-    );
-    assert.match(out.text, /`ask-before-commit` = verify locally then ask before commit\/push\/PR/);
-    assert.match(out.text, /`exhaustive` = enumerate and read 100% of scoped files verbatim/);
+    const standaloneModes = /`DELIVERY_MODE`: `[^`]+` (\(.+\))/.exec(manifest.standalone)?.[1];
+    assert.ok(standaloneModes, "Expected the delivery modes in the standalone starter");
+    assert.ok(out.text.includes(`- \`DELIVERY_MODE\`: \`ask-before-commit\` ${standaloneModes}`));
+    assert.match(out.text, /- `CONTEXT_LOADING`: `exhaustive` \(/);
     assert.match(out.text, /# Code Craft/);
     assert.match(out.text, /# Execution and Safety/);
     assert.match(out.text, /# Verification and Quality/);

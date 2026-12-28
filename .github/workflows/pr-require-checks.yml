@@ -143,6 +143,10 @@ jobs:
             env:
               VITE_BASE_PATH: /agent-prompts/
             run: npm --workspace web run build:ci
+          - name: Install the browser
+            run: npx playwright-core install --with-deps --no-shell chromium
+      - name: Open every document in a browser
+        run: npm --workspace web run test:browser
 
   check-evals:
     name: Check Evals

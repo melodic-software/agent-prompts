@@ -8,7 +8,7 @@ export const EXIT_USAGE = 2;
 
 export type ExitCode = typeof EXIT_OK | typeof EXIT_ERROR | typeof EXIT_USAGE;
 
-export const COMMAND_NAMES = ["list", "compose", "card", "vocab", "help"] as const;
+export const COMMAND_NAMES = ["list", "catalog", "compose", "card", "vocab", "help"] as const;
 export type CommandName = (typeof COMMAND_NAMES)[number];
 
 export const LIST_KINDS = ["prompts", "cards", "vocab", "adapters", "tasks", "workflows"] as const;

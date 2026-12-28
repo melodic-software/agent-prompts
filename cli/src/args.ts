@@ -35,6 +35,12 @@ export interface ListCommand {
   readonly repoPath: string | null;
 }
 
+export interface ExportCatalogCommand {
+  readonly command: "catalog";
+  readonly json: boolean;
+  readonly repoPath: string | null;
+}
+
 export interface CardCommand {
   readonly command: "card";
   readonly slugs: readonly string[];
@@ -56,7 +62,8 @@ interface HelpCommand {
   readonly topic: CommandName | null;
 }
 
-export type CatalogCommand = ListCommand | ComposeCommand | CardCommand | VocabCommand;
+export type CatalogCommand =
+  ListCommand | ExportCatalogCommand | ComposeCommand | CardCommand | VocabCommand;
 export type ParsedCommand = CatalogCommand | HelpCommand;
 
 function parseHelpArgs(argv: readonly string[]): HelpCommand {
@@ -96,6 +103,23 @@ function parseListArgs(argv: readonly string[], initialShared: SharedOptionsStat
     );
   }
   return { command: "list", kind: rawKind, ...shared };
+}
+
+function parseCatalogArgs(
+  argv: readonly string[],
+  initialShared: SharedOptionsState,
+): ParsedCommand {
+  const shared: SharedOptionsState = { ...initialShared };
+  const cursor: TokenCursor = { argv, index: 0 };
+
+  for (; cursor.index < argv.length; cursor.index += 1) {
+    const token = argv[cursor.index] ?? "";
+    const { flag, inlineValue } = splitOptionToken(token);
+    if (isHelpFlag(flag)) return { command: "help", topic: "catalog" };
+    if (tryApplySharedOption(shared, cursor, flag, inlineValue)) continue;
+    throw usageError(`Unexpected argument "${token}" for catalog.`);
+  }
+  return { command: "catalog", ...shared };
 }
 
 function parseCardArgs(argv: readonly string[], initialShared: SharedOptionsState): ParsedCommand {
@@ -189,6 +213,8 @@ export function parseCliArgs(argv: readonly string[]): ParsedCommand {
         return parseHelpArgs(rest);
       case "list":
         return parseListArgs(rest, shared);
+      case "catalog":
+        return parseCatalogArgs(rest, shared);
       case "compose":
         return parseComposeArgs(rest, shared);
       case "card":

@@ -62,15 +62,11 @@ const COMPACT_EXCLUDED_PARAMS = new Set([
   "EMPTY_TASK_MODE",
 ]);
 
-function buildDefaultsBlock(effective: EffectiveSettings): string {
-  const defs = [
-    "## Defaults",
-    "",
-    `- \`DELIVERY_MODE\`: \`${effective.deliveryMode}\` (\`end-to-end\` = pre-approves low-risk merges and live post-merge check, high-blast-radius needs explicit pre-approval; \`ask-before-merge\` = through PR and green checks then ask before merge; \`ask-before-commit\` = verify locally then ask before commit/push/PR; \`read-only\` = zero edits)`,
-    `- \`CONTEXT_LOADING\`: \`${effective.contextLoading}\` (\`progressive\` = on-demand verbatim reads; \`exhaustive\` = enumerate and read 100% of scoped files verbatim with an \`N/N\` coverage manifest marking gaps \`UNVERIFIED\`)`,
-  ];
-  if (effective.scope.trim()) defs.push(`- \`SCOPE\`: \`${effective.scope.trim()}\``);
-  return defs.join("\n");
+function buildDefaultsBlock(standalone: string, effective: EffectiveSettings): string {
+  const [defaults = ""] = applyStandaloneEffectiveDefaults(standalone, effective).split(
+    /\n(?=## )/,
+  );
+  return defaults.trim();
 }
 
 function buildTaskOnlyPrompt(ctx: AssemblyContext): string {
@@ -204,7 +200,7 @@ function buildInlineOverrides(ctx: AssemblyContext): string[] {
 function appendInlineWrapperSections(sections: string[], ctx: AssemblyContext): void {
   const { manifest, effective, stageRuleDocs } = ctx;
   if (!effective.wrapperOn) {
-    sections.push(buildDefaultsBlock(effective));
+    sections.push(buildDefaultsBlock(manifest.standalone, effective));
     return;
   }
   if (effective.lifecycleStage === "auto") {
@@ -215,7 +211,7 @@ function appendInlineWrapperSections(sections: string[], ctx: AssemblyContext): 
     );
     return;
   }
-  sections.push(buildDefaultsBlock(effective));
+  sections.push(buildDefaultsBlock(manifest.standalone, effective));
   const rootCore = extractRootCoreInline(manifest);
   if (rootCore) sections.push(rootCore);
   for (const ruleDoc of stageRuleDocs) sections.push(ruleDoc.content.trim());

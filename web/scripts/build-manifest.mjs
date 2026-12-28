@@ -3,9 +3,11 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
+import { buildCatalog } from "../src/domain/catalog.ts";
 import { splitTableRow } from "../src/domain/tableRow.ts";
 import { buildCards } from "./build-cards-manifest.mjs";
 import { buildGuides } from "./build-guides-manifest.mjs";
+import { readStarters } from "./build-starters-manifest.mjs";
 import {
   buildVocabData,
   buildVocabFlows,
@@ -34,6 +36,7 @@ const webDir = path.resolve(scriptDir, "..");
 const defaultRepoDir = path.resolve(webDir, "..");
 const outDir = path.join(webDir, "src", "generated");
 const outFile = path.join(outDir, "manifest.json");
+const catalogFile = path.join(webDir, "public", "catalog.json");
 
 function assertLexicalContainment(allowedRoot, candidatePath, label) {
   const resolvedRoot = path.resolve(allowedRoot);
@@ -331,51 +334,10 @@ function buildTaskPrompt(ctx, tasksRoot, slug, catMap) {
   };
 }
 
-const FOCUSED_WORKFLOWS = [
-  [
-    "requirements-interview",
-    "Requirements interview",
-    "Interview to clarify intent, goals, and edge cases before designing or coding.",
-    "prompts/workflows/requirements-interview.md",
-  ],
-  [
-    "architecture-and-design",
-    "Architecture and design",
-    "Design interfaces, module boundaries, contracts, and tradeoffs before implementation.",
-    "prompts/references/architecture-and-design.md",
-  ],
-  [
-    "debug-and-recover",
-    "Debug and recover",
-    "Reproduce, isolate root cause with evidence, fix minimally, and add regression coverage.",
-    "prompts/workflows/debug-and-recover.md",
-  ],
-  [
-    "review-and-audit",
-    "Review and audit",
-    "Audit a repository or diff for highest-impact correctness, friction, and reliability issues.",
-    "prompts/workflows/review-and-audit.md",
-  ],
-  [
-    "mine-and-curate-prompts",
-    "Mine and curate prompts",
-    "Extract reusable instructions from recent work without bloating root docs.",
-    "prompts/workflows/mine-and-curate-prompts.md",
-  ],
-];
-
-const WRAPPER_TEMPLATES = [
-  ["standalone-universal.md", "Standalone universal starter"],
-  ["self-contained.md", "Self-contained operating rules starter"],
-  ["remote-fetch.md", "Remote fetch starter"],
-  ["remote-fetch-with-adapter.md", "Remote fetch with adapter starter"],
-  ["remote-fetch-task.md", "Remote fetch task starter"],
-];
-
-function buildWorkflowPrompts(ctx) {
-  return FOCUSED_WORKFLOWS.map(([slug, title, summary, workflowRef]) => {
-    const starterPath = `starters/${slug}.md`;
-    return {
+function buildWorkflowPrompts(ctx, starters) {
+  return starters
+    .filter((starter) => starter.sourcePath)
+    .map(({ slug, title, summary, starterPath, content, sourcePath }) => ({
       slug: `workflow-${slug}`,
       kind: "workflow",
       title,
@@ -384,12 +346,12 @@ function buildWorkflowPrompts(ctx) {
       slot: "Task",
       sourceLabel: "Built-in workflow",
       sourceUrl: "",
-      updatedAt: ctx.gitLastDate(workflowRef),
-      primaryFile: `${slug}.md`,
-      primaryPath: workflowRef,
+      updatedAt: ctx.gitLastDate(sourcePath),
+      primaryFile: path.basename(sourcePath),
+      primaryPath: sourcePath,
       starterPath,
-      readmeMd: ctx.readText(starterPath),
-      promptMd: ctx.readText(workflowRef),
+      readmeMd: content,
+      promptMd: ctx.readText(sourcePath),
       verbatimMd: null,
       harnesses: {},
       params: [
@@ -402,8 +364,7 @@ function buildWorkflowPrompts(ctx) {
           presets: [],
         },
       ],
-    };
-  });
+    }));
 }
 
 function readAdapters(ctx, adapterFiles) {
@@ -435,7 +396,7 @@ function readRuleDoc(ctx, relPath, group, customTitle, bindAction) {
   };
 }
 
-function buildRulesDocs(ctx, adapterFiles, workflowPrompts) {
+function buildRulesDocs(ctx, adapterFiles, workflowPrompts, starters) {
   const workflowSlugByPath = new Map(workflowPrompts.map((p) => [p.primaryPath, p.slug]));
   const openWorkflowAction = (relPath) => {
     const slug = workflowSlugByPath.get(relPath);
@@ -460,8 +421,8 @@ function buildRulesDocs(ctx, adapterFiles, workflowPrompts) {
       }),
     );
   }
-  for (const [name, customTitle] of WRAPPER_TEMPLATES) {
-    rulesDocs.push(readRuleDoc(ctx, `starters/${name}`, "Wrapper templates", customTitle));
+  for (const { title, starterPath } of starters.filter((starter) => !starter.sourcePath)) {
+    rulesDocs.push(readRuleDoc(ctx, starterPath, "Starters", `${title} starter`));
   }
   return rulesDocs;
 }
@@ -478,7 +439,8 @@ export function loadManifestFromRepo(targetRepoDir, options = {}) {
     .map((d) => d.name)
     .sort((a, b) => a.localeCompare(b));
 
-  const workflowPrompts = buildWorkflowPrompts(ctx);
+  const starters = readStarters(ctx);
+  const workflowPrompts = buildWorkflowPrompts(ctx, starters);
   const prompts = [
     ...taskDirs.map((slug) => buildTaskPrompt(ctx, tasksRoot, slug, catMap)),
     ...workflowPrompts,
@@ -488,7 +450,7 @@ export function loadManifestFromRepo(targetRepoDir, options = {}) {
     .listSortedMarkdown("adapters")
     .filter((f) => f !== "README.md" && f !== "_template.md");
 
-  const rulesDocs = buildRulesDocs(ctx, adapterFiles, workflowPrompts);
+  const rulesDocs = buildRulesDocs(ctx, adapterFiles, workflowPrompts, starters);
   const { vocabDomains, vocabularies, vocabPresets, vocabFlows, vocabularyIndex } = buildVocabData(
     ctx,
     { readRuleDoc, firstLineTitle, parseReadmeSummary },
@@ -534,6 +496,7 @@ function buildManifest() {
 
   fs.mkdirSync(outDir, { recursive: true });
   fs.writeFileSync(outFile, `${JSON.stringify(manifest, null, 2)}\n`, "utf8");
+  fs.writeFileSync(catalogFile, `${JSON.stringify(buildCatalog(manifest), null, 2)}\n`, "utf8");
   process.stdout.write(
     `manifest: repo=${manifest.repo} head=${manifest.headSha} prompts=${manifest.prompts.length} adapters=${adapterCount} rules=${manifest.rulesDocs.length} cards=${manifest.cards.length} domains=${manifest.vocabDomains.length} vocabs=${manifest.vocabularies.length} presets=${manifest.vocabPresets.length} flows=${manifest.vocabFlows.length} guides=${manifest.guides.length}\n`,
   );
