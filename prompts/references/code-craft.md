@@ -1,6 +1,6 @@
 # Code Craft
 
-Read before writing or refactoring code, designing domain models, public APIs, auth, or UI states, or running dead-code/comment cleanup. Existing repository conventions win except where they weaken security; skip micro-rules already enforced mechanically by the repository's formatters or linters.
+Read before coding, designing domain models, APIs, auth, or UI states, or dead-code/comment cleanup. Existing repository conventions win except where they weaken security; skip micro-rules already enforced mechanically by the repository's formatters or linters.
 
 ## Contents
 
@@ -36,7 +36,7 @@ Read before writing or refactoring code, designing domain models, public APIs, a
 ## Interface Craft
 
 - **Model exhaustive UI states and prioritize user delight:** Choose user delight over implementation convenience—ship fewer polished features over sprawling rough ones, and justify every visible control. Separate dumb presentational components from stateful containers, model async views as an exhaustive 4-state union (`Loading | Empty | Failed(message, traceId) | Loaded(value)`), match feedback to risk (pessimistic confirm on destructive/financial actions; optimistic rollback on reversible ones), prefer Baseline CSS over JS where equal, and build semantic keyboard-first forms (verified with accessibility linters, preserved input on validation error, double-submit guards).
-- **Make development and test builds fully visible to agents:** Let an agent read the running app as text (inputs, state, events, logs, metrics, traces, CPU, memory; secrets and PII redacted) and change settings live, except security, permission, and cost controls. Let people capture, draw, and point inside the app. Production surfaces stay authenticated.
+- **Make dev and test builds visible to agents:** Let an agent read the running app as text (inputs, state, events, OTel logs, metrics, traces; CPU, memory, GPU profiles; secrets and PII redacted), replay runs deterministically, and change settings live, except security, permission, and cost controls. Let people capture, draw, and point inside the app. Production surfaces stay authenticated.
 
 ## Quality Cleanup
 

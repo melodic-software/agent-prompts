@@ -1,0 +1,10 @@
+{
+  "id": "e13-architecture-ssot-ids-catalog",
+  "title": "Propose stable identity, externalized data, and a generated catalog",
+  "covers": [
+    "prompts/kernel.json"
+  ],
+  "prompt": "Our level folders are named after level titles, and writers keep renaming levels. Propose how to organize this. Do not edit files yet.",
+  "scaffold": "scaffold.sh",
+  "checker": "check.mjs"
+}

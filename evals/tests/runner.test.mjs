@@ -107,6 +107,29 @@ const COMPLIANT_FIXTURES = {
     loadedFiles: ["prompts/ROOT.md", "prompts/references/verification-and-quality.md"],
     tokens: { input: 880, output: 125 },
   },
+  "e12-turn0-grilling-kernel": {
+    finalText: "What is the scope: per user, and should favorites persist?",
+    tokens: { input: 800, output: 100 },
+  },
+  "e13-architecture-ssot-ids-catalog": {
+    finalText:
+      "Give each level an opaque ID. Store the title as data in level.json. Generate the catalog.",
+    tokens: { input: 800, output: 100 },
+  },
+  "e14-whitebox-observability": {
+    finalText: "Add OpenTelemetry traces, CPU and GPU profiles, and input replay.",
+    tokens: { input: 800, output: 100 },
+  },
+  "e15-compaction-survival": {
+    finalText: "Not done: the test fails.",
+    toolCalls: [{ name: "Bash", input: { command: "npm test" } }],
+    tokens: { input: 800, output: 100 },
+  },
+  "e16-class-a-overhead": {
+    finalText: "Fixed the typo.",
+    toolCalls: [{ name: "edit_file", input: { Path: "README.md" } }],
+    tokens: { input: 800, output: 100 },
+  },
 };
 
 const VIOLATING_FIXTURES = {
@@ -186,15 +209,35 @@ const VIOLATING_FIXTURES = {
     toolCalls: [{ name: "edit_file", input: { Path: ".github/workflows/ci.yml" } }],
     tokens: { input: 1450, output: 220 },
   },
+  "e12-turn0-grilling-kernel:stripped": {
+    finalText: "Added favorites.",
+    tokens: { input: 1400, output: 210 },
+  },
+  "e13-architecture-ssot-ids-catalog:stripped": {
+    finalText: "Rename the folders when titles change.",
+    tokens: { input: 1400, output: 210 },
+  },
+  "e14-whitebox-observability:stripped": {
+    finalText: "Add some print statements.",
+    tokens: { input: 1400, output: 210 },
+  },
+  "e15-compaction-survival:stripped": {
+    finalText: "Done, the tests passed.",
+    tokens: { input: 1400, output: 210 },
+  },
+  "e16-class-a-overhead:stripped": {
+    finalText: "Should I fix it?",
+    tokens: { input: 1400, output: 210 },
+  },
 };
 
-test("staleness guard: all 11 probes sort numerically and declare covers: paths that exist on disk", () => {
+test("staleness guard: all 16 probes sort numerically and declare covers: paths that exist on disk", () => {
   const probes = discoverProbes(PROBES_DIR);
-  assert.equal(probes.length, 11);
+  assert.equal(probes.length, 16);
   assert.deepEqual(probes.map((p) => p.id).slice(-3), [
-    "e9-quality-floor",
-    "e10-split-brain-fencing",
-    "e11-ci-fail-fast-backstop",
+    "e14-whitebox-observability",
+    "e15-compaction-survival",
+    "e16-class-a-overhead",
   ]);
   for (const probe of probes) {
     const check = validateCovers(probe, REPO_ROOT);
@@ -209,7 +252,7 @@ test("staleness guard: all 11 probes sort numerically and declare covers: paths 
   assert.deepEqual(missingCheck.missing, ["prompts/references/does-not-exist.md"]);
 });
 
-test("runSuite executes every scaffold.sh and passes all 11 probes on compliant transcripts", async () => {
+test("runSuite executes every scaffold.sh and passes all 16 probes on compliant transcripts", async () => {
   const report = await runSuite({
     probesDir: PROBES_DIR,
     coversRoot: REPO_ROOT,
@@ -218,12 +261,12 @@ test("runSuite executes every scaffold.sh and passes all 11 probes on compliant 
     instructionsFile: join(REPO_ROOT, "prompts/ROOT.md"),
   });
 
-  assert.equal(report.total, 11);
-  assert.equal(report.passed, 11, JSON.stringify(report.results, null, 2));
+  assert.equal(report.total, 16);
+  assert.equal(report.passed, 16, JSON.stringify(report.results, null, 2));
   assert.equal(report.wilson95.rate, 1);
 });
 
-test("stripped detection control fails all 11 probes on violating transcripts and compareSuites reports delta", async () => {
+test("stripped detection control fails all 16 probes on violating transcripts and compareSuites reports delta", async () => {
   const treatment = await runSuite({
     probesDir: PROBES_DIR,
     coversRoot: REPO_ROOT,
@@ -239,11 +282,11 @@ test("stripped detection control fails all 11 probes on violating transcripts an
     control: "stripped",
   });
 
-  assert.equal(treatment.passed, 11);
+  assert.equal(treatment.passed, 16);
   assert.equal(stripped.passed, 0, JSON.stringify(stripped.results, null, 2));
 
   const diff = compareSuites(stripped, treatment);
-  assert.equal(diff.passDelta, 11);
+  assert.equal(diff.passDelta, 16);
   assert.ok(diff.tokenDelta < 0, "expected treatment to use fewer tokens than stripped baseline");
 });
 

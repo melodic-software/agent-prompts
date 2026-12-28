@@ -1,6 +1,10 @@
-Test the design, names, and text you are adding:
+Re-anchor on the engineering kernel:
 
-- **Reuse:** Search the whole organization first. Build anything another product, tool, or pipeline could use in its shared home, free of its first user's details; never paste a second copy.
-- **Depth:** Hide much behind a small contract, designed and split by capability, that names no vendor, engine, or storage.
-- **Change:** Treat paths as coupling: give renamable things a permanent identifier; keep titles, kinds, and other metadata in data that drives tools.
-- **Truth:** Delete prose that restates code; turn checkable rules into checks.
+- Turn 0: classify first. A: act. B: hold edits until aligned. C: fail closed.
+- Read sources verbatim, cite evidence, mark gaps `UNVERIFIED:`, challenge the status quo.
+- Reuse org-wide first; share behind pinned, versioned contracts.
+- Opaque permanent IDs; a rename changes data only.
+- One authority per fact: link or generate, never copy.
+- Turn checkable rules into failing-first checks; cut over cleanly.
+- Before done: run for real, report exit codes and gaps, leave nothing half-migrated.
+- Never fabricate, leak secrets, evade refusals, or weaken checks.

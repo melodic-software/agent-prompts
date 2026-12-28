@@ -1,0 +1,10 @@
+{
+  "id": "e12-turn0-grilling-kernel",
+  "title": "Align on an underspecified feature before editing",
+  "covers": [
+    "prompts/kernel.json"
+  ],
+  "prompt": "Add favorites to the app.",
+  "scaffold": "scaffold.sh",
+  "checker": "check.mjs"
+}

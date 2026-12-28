@@ -4,8 +4,9 @@
 
 - **Base / Adapter:** `<PROMPTS_BASE_URL>` (omit locally); optional `<HARNESS_ADAPTER>` (`adapters/<slug>.md`).
 - **Resolution:** Local `prompts/<path>` first, else raw HTTP verbatim.
-- **On demand:** At each phase, read in full only the spokes the current task triggers below. Defer later spokes and vocabulary indexes until needed. Bulk-read `prompts/` only on explicit request with an `N/N` manifest.
-- **Native first:** Prefer native skills/plugins/tools under all Boundaries.
+- **Turn 0:** apply `prompts/kernel.json` first.
+- **On demand:** Per phase, read in full only the spokes triggered below; defer later ones and vocabulary. Bulk-read `prompts/` only on request, with an `N/N` manifest.
+- **Native first:** Prefer native skills/plugins/tools within Boundaries.
 
 ## Precedence
 
@@ -53,7 +54,7 @@
 
 | Phase | Read |
 | :--- | :--- |
-| **0 Discover** | [scope](references/clarifying-and-scope.md) (UI, Class A/B/C, batch/empty); [interview](workflows/requirements-interview.md); [evidence](references/grounding-and-evidence.md) (citations, docs, audits); [vocabulary](vocabulary/README.md) (terms) |
+| **0 Discover** | [scope](references/clarifying-and-scope.md) (UI, Class A/B/C, batch/empty); [interview](workflows/requirements-interview.md); [evidence](references/grounding-and-evidence.md) (citations, docs, audits); [vocabulary](vocabulary/README.md) (terms); GLOSSARY.md/GLOSSARY-MAP.md |
 | **2 Design** | [design](references/architecture-and-design.md) (boundaries, resilience, config) |
 | **3 Implement** | [code-craft](references/code-craft.md) (models, APIs, auth, UI, comments, cutovers); [execution](references/execution-and-safety.md) (side effects, hooks, peers, delegation, retries) |
 | **4 Verify** | [verification](references/verification-and-quality.md) (TDD, preflight, UI proof, perf, evals); [review](workflows/review-and-audit.md) (diffs, PRs, audits) |
