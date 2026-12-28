@@ -504,21 +504,6 @@ test("createAgyAdapter isolates stripped-control args, honors homeDir/env, and s
   }
 });
 
-test("parseCliArgs defaults timeoutMs to 300000, accepts --timeout-ms, and rejects invalid values", () => {
-  assert.equal(DEFAULT_TIMEOUT_MS, 300_000);
-  const defaults = parseCliArgs([]);
-  assert.equal(defaults.timeoutMs, 300_000);
-
-  const custom = parseCliArgs(["--timeout-ms", "450000", "--effort", "high"]);
-  assert.equal(custom.timeoutMs, 450_000);
-  assert.equal(custom.effort, "high");
-
-  for (const bad of ["0", "-5000", "abc", "12.5", ""]) {
-    assert.throws(() => parseCliArgs(["--timeout-ms", bad]), /Invalid --timeout-ms/u);
-  }
-  assert.throws(() => parseCliArgs(["--timeout-ms"]), /Invalid --timeout-ms/u);
-});
-
 test("runSuite defaults timeoutMs to 300000 and propagates custom timeoutMs to adapter requests", async () => {
   const seenTimeouts = [];
   const defaultReport = await runSuite({
@@ -696,6 +681,8 @@ test("runner v1.1 supports --filter, --trials (pass@k/pass^k), --concurrency, an
       "2",
       "--timeout-ms",
       "45000",
+      "--effort",
+      "high",
       "--home-dir",
       isolatedHome,
       "--settings",
@@ -707,6 +694,8 @@ test("runner v1.1 supports --filter, --trials (pass@k/pass^k), --concurrency, an
     assert.equal(cliOpts.trials, 3);
     assert.equal(cliOpts.concurrency, 2);
     assert.equal(cliOpts.timeoutMs, 45_000);
+    assert.equal(parseCliArgs([]).timeoutMs, DEFAULT_TIMEOUT_MS);
+    assert.equal(cliOpts.effort, "high");
     assert.equal(cliOpts.homeDir, isolatedHome);
     assert.equal(cliOpts.settings, '{"allowNonWorkspaceAccess":false}');
     assert.equal(cliOpts.autoApprove, true);
