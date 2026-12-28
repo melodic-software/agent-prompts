@@ -345,6 +345,13 @@ describe("markdown rendering", () => {
     );
   });
 
+  test("shows an image as a link with its alternative text", () => {
+    assert.match(
+      renderDoc("![Architecture **diagram**](https://example.com/arch.png)"),
+      /<a href="https:\/\/example.com\/arch.png"[^>]*>Architecture diagram<\/a>/,
+    );
+  });
+
   test("leaves unsupported targets as text and linkifies only bare HTTP(S) URLs", () => {
     for (const href of [
       "mailto:a@example.com",

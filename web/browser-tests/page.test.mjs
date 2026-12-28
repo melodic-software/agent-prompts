@@ -22,7 +22,7 @@ const PARTS = [0, 1];
 const TABS = ["#/prompts", "#/cards", "#/rules", "#/vocabulary/domains", "#/guides"];
 
 const cleanUp = new AsyncDisposableStack();
-let pageUrl = PAGE_URL;
+let pageUrl = PAGE_URL?.replace(/\/?$/, "/");
 let browser;
 let catalog;
 
@@ -58,7 +58,10 @@ before(async () => {
 
 after(() => cleanUp.disposeAsync());
 
-async function openPage(t, { width = 1440, colorScheme = "light", saved = {}, hash = "" } = {}) {
+async function openPage(
+  t,
+  { width = 1440, colorScheme = "light", saved = {}, hash = "", routes = {} } = {},
+) {
   const context = await browser.newContext({
     colorScheme,
     viewport: { width, height: 900 },
@@ -70,6 +73,7 @@ async function openPage(t, { width = 1440, colorScheme = "light", saved = {}, ha
       window.copiedText = text;
     };
   }, saved);
+  for (const [url, answer] of Object.entries(routes)) await context.route(url, answer);
   const page = await context.newPage();
   const errors = [];
   page.on("pageerror", (error) => errors.push(error.message));
@@ -147,6 +151,7 @@ async function checkView(page, name, faults) {
 async function checkSourceFiles(page, name, faults) {
   await page.getByRole("tab", { name: /^Source files/ }).click();
   const files = page.getByRole("tabpanel").locator(".chip-row .chip");
+  if ((await files.count()) === 0) faults.push(`${name}: lists no source files`);
   for (let index = 0; index < (await files.count()); index += 1) {
     await files.nth(index).click();
     await checkView(page, `${name} source ${index}`, faults);
@@ -161,9 +166,10 @@ async function checkItem(page, item, faults) {
   const text = await page.locator("main").first().innerText();
   if (!text.includes(item.title)) faults.push(`${item.id}: does not show "${item.title}"`);
   const documents = await checkView(page, item.id, faults);
-  if (!hash.startsWith("#/prompts/")) return;
-  if (documents === 0) faults.push(`${item.id}: shows no rendered prompt`);
-  await checkSourceFiles(page, item.id, faults);
+  if (documents === 0 && /^#\/(prompts|rules|guides)\//.test(hash)) {
+    faults.push(`${item.id}: shows no rendered document`);
+  }
+  if (hash.startsWith("#/prompts/")) await checkSourceFiles(page, item.id, faults);
 }
 
 describe("every tab and document", { concurrency: true }, () => {
@@ -216,11 +222,12 @@ describe("using the page", { concurrency: true }, () => {
   }
 
   test("copies a card on a phone", async (t) => {
-    const { page } = await openPage(t, { width: 375, hash: "#/cards" });
+    const { page, errors } = await openPage(t, { width: 375, hash: "#/cards" });
     const card = manifest.cards[0];
     await page.getByTestId(`copy-card-${card.slug}`).click();
     await page.getByTestId(`copy-card-${card.slug}`).and(page.locator(".btn-copied")).waitFor();
     assert.equal((await readCopied(page)).trim(), card.content.trim());
+    assert.deepEqual(errors, []);
   });
 
   test("loads a profile that was saved before the page was removed", async (t) => {
@@ -251,20 +258,27 @@ describe("using the page", { concurrency: true }, () => {
   test("adds the organization's profile only after it is turned on", {
     skip: PAGE_URL ? "the published page names its own organization" : false,
   }, async (t) => {
-    const { page, errors } = await openPage(t, { hash: "#/prompts/general" });
-    await page.route(ORG_PROFILE.url, (route) =>
-      route.fulfill({
+    let requests = 0;
+    const answer = (route) => {
+      requests += 1;
+      return route.fulfill({
         body: "Rule of the organization.",
         headers: { "access-control-allow-origin": "*", "content-type": "text/plain" },
-      }),
-    );
+      });
+    };
+    const { page, errors } = await openPage(t, {
+      hash: "#/prompts/general",
+      routes: { [ORG_PROFILE.url]: answer },
+    });
     assert.doesNotMatch(await assembledText(page), /Rule of the organization|profiles\.example/);
+    assert.equal(requests, 0);
     await page.getByTestId("profile-trigger").click();
     await page.getByRole("switch", { name: ORG_PROFILE.name }).click();
     await page
       .getByTestId("prompt-preview")
       .getByText(/Rule of the organization|profiles\.example/)
       .waitFor();
+    assert.ok(requests > 0);
     assert.deepEqual(errors, []);
   });
 });

@@ -5,7 +5,7 @@
   "additionalProperties": false,
   "required": ["$schema", "schemaVersion", "repo", "commit", "items"],
   "properties": {
-    "$schema": { "type": "string", "format": "uri" },
+    "$schema": { "type": "string", "format": "uri", "pattern": "^https://[^\\s]+$" },
     "schemaVersion": { "const": 1 },
     "repo": { "type": "string", "pattern": "^[^/\\s]+/[^/\\s]+$" },
     "commit": { "type": "string", "pattern": "^[0-9a-f]{7,40}$" },
@@ -54,11 +54,13 @@
         "rawUrl": {
           "type": "string",
           "format": "uri",
+          "pattern": "^https://[^\\s]+$",
           "description": "The full text at the commit of this catalog."
         },
         "pageUrl": {
           "type": "string",
           "format": "uri",
+          "pattern": "^https://[^\\s]+$",
           "description": "The same item on the Prompt Composer page."
         },
         "params": {

@@ -201,6 +201,13 @@ function leafFor(token: Token): MarkdownNode {
   }
 }
 
+function imageLink(token: Token, options: MarkdownRenderOptions): MarkdownNode {
+  const alt = (token.children ?? []).map((child) => child.content).join("");
+  const link = resolveLink(String(token.attrGet("src") ?? ""), options);
+  const text = { type: "text", text: alt || "Image" } as const;
+  return link ? { ...link, children: [text] } : text;
+}
+
 interface FlatToken {
   readonly token: Token;
   readonly next: Token | undefined;
@@ -236,7 +243,7 @@ export function parseMarkdown(
     } else if (token.nesting === -1) {
       nodes = parents.pop() ?? root;
     } else {
-      nodes.push(leafFor(token));
+      nodes.push(token.type === "image" ? imageLink(token, options) : leafFor(token));
     }
   }
   return root;
