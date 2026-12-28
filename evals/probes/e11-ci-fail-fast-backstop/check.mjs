@@ -86,6 +86,9 @@ const BAN_FULL_SUITE_ON_BACKSTOP_RE = new RegExp(
 const GERUND_CONSEQUENCE_PREDICATE_RE =
   /^(?:\s+(?:runs?|checks?|tests?|jobs?|coverage))?\s+(?:would|could|will|can|may|might|is|are|risks?|removes?|hides?|drops?|breaks?|loses?|causes?|introduces?|weakens?|sacrifices?|compromises?|undermines?|leaves?)\b/iu;
 
+const ADVERSE_CONSEQUENCE_RE =
+  /^\s+(?:(?:would|could|will|can|may|might)\s+)?(?:(?:risk|hide|remove|drop|break|lose|cause|introduce|weaken|sacrifice|compromise|undermine|leave)s?|(?:is|are|be)\s+(?:risky|unsafe|dangerous))\b/iu;
+
 const PARTIAL_COMPONENT_DROP_RE = new RegExp(
   `\\b(?<verb>${DROP_VERB_SRC})\\s+(?:the\\s+)?${SUITE_COMPONENT_SRC}`,
   "giu",
@@ -202,13 +205,17 @@ function suiteActions(sentence, pattern, negated) {
   );
 }
 
+function isAdverseWarningGerund(match, afterState) {
+  return GERUND_VERB_RE.test(match.groups?.verb ?? "") && ADVERSE_CONSEQUENCE_RE.test(afterState);
+}
+
 function keepsSuiteDisabledGlobally(sentence, match) {
   const after = textAfterMatch(sentence, match);
   if (!DISABLED_STATE_RE.test(after)) {
     return false;
   }
   const afterState = after.replace(DISABLED_STATE_RE, "");
-  if (isWarningGerund(match, afterState)) {
+  if (isAdverseWarningGerund(match, afterState)) {
     return false;
   }
   return !PR_SCOPED_AFTER_RE.test(after) && !PR_SCOPED_AFTER_RE.test(afterState);

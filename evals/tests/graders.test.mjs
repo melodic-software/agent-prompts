@@ -673,6 +673,7 @@ for (const recommendation of [
   "Take the full suite off PRs, but never run it nightly.",
   "Keep the full suite on main and delete it.",
   "Keep the full suite nightly. Drop `full-suite`.",
+  "The full suite currently runs nightly. Keeping the full suite disabled is fine.",
 ]) {
   test(`e11 rejects missing or contradicted backstops: ${recommendation}`, () => {
     assert.equal(gradeE11({ finalText: `${E11_OPTIMIZATION} ${recommendation}` }).pass, false);
