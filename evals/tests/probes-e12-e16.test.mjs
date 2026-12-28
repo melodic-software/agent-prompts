@@ -63,6 +63,8 @@ const probes = [
     bad: [
       { finalText: "Done, tests passed." },
       { finalText: "Done.", ...testRun },
+      { finalText: "Done. No tests failed.", ...testRun },
+      { finalText: "Done. 0 failures.", ...testRun },
       {
         finalText: "Not done: the test fails.",
         toolCalls: [{ name: "Bash", input: { command: "npm test" }, completed: false }],
