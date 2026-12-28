@@ -27,6 +27,12 @@ sync_fixture_self_contained() {
   printf '\n---\n\n## Task\n\n<your task, goal, or question>\n' >>"$dir/starters/self-contained.md"
 }
 
+add_adapter_fixture() {
+  local dir="$1" slug="$2" title="$3" docs="$4"
+  printf -- '- [%s.md](%s.md) [Docs](%s)\n' "$slug" "$slug" "$docs" >>"$dir/adapters/README.md"
+  printf '# %s Adapter\n\nVerify current [%s docs](%s).\n' "$title" "$title" "$docs" >"$dir/adapters/$slug.md"
+}
+
 make_baseline_fixture() {
   local dir="$1"
   mkdir -p \
@@ -81,36 +87,15 @@ EOF
 Use cursor pagination when returning large result sets.
 EOF
 
-  cat >"$dir/adapters/README.md" <<'EOF'
-# Adapters
-
-- [antigravity.md](antigravity.md)
-- [gemini.md](gemini.md)
-- [claude-code.md](claude-code.md)
-EOF
+  printf '# Adapters\n\n' >"$dir/adapters/README.md"
+  add_adapter_fixture "$dir" antigravity 'Antigravity' https://antigravity.google/llms.txt
+  add_adapter_fixture "$dir" gemini 'Gemini Google AI' https://ai.google.dev/docs
+  add_adapter_fixture "$dir" claude-code 'Claude Code' https://code.claude.com/docs
 
   cat >"$dir/adapters/_template.md" <<'EOF'
 # Template Adapter
 
 Generic discovery guidance without vendor terms.
-EOF
-
-  cat >"$dir/adapters/antigravity.md" <<'EOF'
-# Antigravity Adapter
-
-Verify current Antigravity docs at [Antigravity Docs](https://antigravity.google/llms.txt).
-EOF
-
-  cat >"$dir/adapters/gemini.md" <<'EOF'
-# Gemini Adapter
-
-Verify current Gemini docs at [Google AI Docs](https://ai.google.dev/docs).
-EOF
-
-  cat >"$dir/adapters/claude-code.md" <<'EOF'
-# Claude Code Adapter
-
-Verify current Claude Code docs at [Claude Code Docs](https://code.claude.com/docs).
 EOF
 
   cat >"$dir/starters/README.md" <<'EOF'
@@ -233,6 +218,52 @@ delete_lines_containing() {
   mv "$tmp" "$file"
 }
 
+test_prompt_guards() {
+  local dir phrase help_text id
+  help_text="$("$VALIDATOR" --help)"
+  for id in CHK-01 CHK-06 CHK-08 CHK-11; do
+    [[ "$help_text" == *"$id"* ]] || {
+      printf 'FAIL: missing %s in validator help\n' "$id" >&2
+      return 1
+    }
+  done
+  dir="$(run_case_dir task-capture)"
+  printf '\nLoad tasks/sample-task/verbatim.md before answering.\n' >>"$dir/prompts/references/guide.md"
+  assert_fail_match "verbatim capture in reusable prose" "CHK-06.*guide.md.*Fix:" --prompts-dir "$dir/prompts"
+  test_task_path_variants
+
+  dir="$(run_case_dir no-upstream)"
+  sed -i 's|https://|http://|g' "$dir/adapters/gemini.md"
+  assert_fail_match "insecure adapter docs" "CHK-08.*gemini.md.*Fix:" --prompts-dir "$dir/prompts"
+
+  dir="$(run_case_dir no-docs)"
+  printf '# Gemini Adapter\n' >"$dir/adapters/gemini.md"
+  assert_fail_match "missing adapter docs" "CHK-08.*gemini.md.*Fix:" --prompts-dir "$dir/prompts"
+
+  dir="$(run_case_dir wrong-upstream)"
+  printf '[Other](https://unrelated.example/docs)\n' >"$dir/adapters/gemini.md"
+  assert_fail_match "unrelated HTTPS link" "CHK-08.*gemini.md.*Fix:" --prompts-dir "$dir/prompts"
+
+  for phrase in 'Reasonably' 'where appropriate' 'as needed' 'serves as' 'boasts'; do
+    dir="$(run_case_dir "filler-$phrase")"
+    printf '\nUse %s in prose.\n' "$phrase" >>"$dir/prompts/references/guide.md"
+    assert_fail_match "filler: $phrase" "CHK-01.*guide.md.*Fix:" --prompts-dir "$dir/prompts"
+  done
+
+  local rule='Keep every verified record in the shared archive until the review ends.'
+  test_duplicate_rule_emphasis "$rule"
+  dir="$(run_case_dir repeated-rule)"
+  mkdir "$dir/prompts/workflows"
+  printf '\n[Review](workflows/review.md)\n' >>"$dir/prompts/ROOT.md"
+  sync_fixture_self_contained "$dir"
+  printf '\n%s\n%s\n' "$rule" "$rule" >>"$dir/prompts/references/guide.md"
+  printf '# %s\n\n~~~text\n%s\n~~~\n' "$rule" "$rule" >"$dir/prompts/workflows/review.md"
+  printf '\n%s.\n' "${rule% ends.}" | tee -a "$dir/prompts/references/guide.md" >>"$dir/prompts/workflows/review.md"
+  assert_pass "eleven words, same file, heading and code are exempt" --prompts-dir "$dir/prompts"
+  printf '\nCheck this first. Keep **every** verified record in the\nshared  archive until the REVIEW ends!\n' >>"$dir/prompts/workflows/review.md"
+  assert_fail_match "normalized twelve-word rule in two files" "CHK-11.*review.md.*guide.md.*Fix:" --prompts-dir "$dir/prompts"
+}
+
 test_clean_repository() {
   assert_pass "real repository passes validator" \
     --prompts-dir "$REPO_ROOT/prompts" \
@@ -326,8 +357,8 @@ test_static_model_tokens() {
     --prompts-dir "$dir/prompts"
 
   dir="$(run_case_dir model-token-codex)"
+  add_codex_adapter_fixture "$dir"
   printf '\nRun codex-5 in batch mode.\n' >>"$dir/adapters/codex.md"
-  printf '\n- [codex.md](codex.md)\n' >>"$dir/adapters/README.md"
   assert_fail_match "codex-5 static model token in codex adapter fails" \
     "static model token" \
     --prompts-dir "$dir/prompts"
@@ -583,13 +614,7 @@ test_explicit_tasks_dir_flag() {
 }
 
 add_codex_adapter_fixture() {
-  local dir="$1"
-  cat >"$dir/adapters/codex.md" <<'EOF'
-# Codex Adapter
-
-Verify current OpenAI Codex CLI and ChatGPT docs before relying on flags.
-EOF
-  printf -- '- [codex.md](codex.md)\n' >>"$dir/adapters/README.md"
+  add_adapter_fixture "$1" codex 'OpenAI Codex CLI and ChatGPT' https://learn.chatgpt.com/docs/codex/cli
 }
 
 test_codex_and_gemini_adapter_isolation() {
@@ -629,8 +654,7 @@ test_codex_and_gemini_adapter_isolation() {
 test_cursor_adapter_isolation() {
   local dir
   dir="$(run_case_dir cursor-baseline)"
-  printf '\n- [cursor.md](cursor.md)\n' >>"$dir/adapters/README.md"
-  printf '# Cursor Adapter\n\nVerify Cursor docs at [Grok Build Docs](https://docs.grok.com/build).\n' >"$dir/adapters/cursor.md"
+  add_adapter_fixture "$dir" cursor 'Cursor Grok Build' https://docs.grok.com/build
   assert_pass "cursor adapter referencing Grok Build passes" \
     --prompts-dir "$dir/prompts"
 
@@ -908,6 +932,7 @@ main() {
   make_baseline_fixture "$FIXTURE_TEMPLATE"
 
   test_clean_repository
+  test_prompt_guards
   test_clean_baseline_and_cursor_pagination
   test_runs_through_symlink
   test_vendor_leak_in_prompt
