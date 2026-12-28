@@ -1,6 +1,6 @@
 ## Parameters
 
-- `TARGET`: `current-repository` (or `<owner>/<repo>` / full repository URL)
+- `TARGET`: `current-repository` (`current-repository`, `<owner>/<repo>`, or full repository URL)
 - `WORK_SCOPE`: `all` (`pull-requests` | `work-items` | `all`)
 - `STALE_PR_POLICY`: `close-with-evidence` (`close-with-evidence` | `leave-open`)
 - `WORK_ITEM_FILTER`: `all-workable` (`all-workable` | `label:<name>` | `milestone:<name>` | `ids:<id1,id2>`)
@@ -20,7 +20,7 @@ Drain the open backlog for `TARGET` cleanly according to the parameter values ab
    - Rank PRs by impact, mergeability, and dependency order.
    - Under `read-only`, report the disposition plan without mutating PRs, branches, or files.
    - Otherwise, for each valid PR: resolve failing checks, review feedback, and merge conflicts in an isolated worktree, verify all automated checks are green, and complete commit, push, and merge steps per `DELIVERY_MODE` (`ask-before-commit` stops after local verification, `ask-before-merge` stops after green PR checks before merge, `end-to-end` merges low-risk PRs once the merge gate passes and holds high-blast-radius PRs (architecture, schema/public contract, security/trust boundary, permission/cost control, or irreversible data/infrastructure; hold when uncertain) for explicit pre-approval).
-   - For deprecated, superseded, or stale PRs: under `close-with-evidence`, close each with concise evidence naming the superseding commit, PR, or reason; under `leave-open`, flag each in the closeout ledger without closing it.
+   - For deprecated, superseded, or stale PRs: under `close-with-evidence` (unless `DELIVERY_MODE` is `read-only`), close each with concise evidence naming the superseding commit, PR, or reason; under `leave-open`, flag each in the closeout ledger without closing it.
 
 3. **Drain workable work items (when `WORK_SCOPE` is `work-items` or `all`):**
    - Evaluate every matching work item for a clear goal, intent, vision, scope, and verifiable acceptance criteria.

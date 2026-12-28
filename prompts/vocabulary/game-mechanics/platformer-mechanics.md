@@ -3,7 +3,7 @@
 ## Traversal Physics
 
 - Parametric jump-arc math (gravity and launch velocity from height and time)
-- Generous player hurtbox vs. generous stomp and pickup hitboxes
+- Small player hurtbox vs. enlarged stomp and pickup hitboxes (both err in the player's favor)
 - Multi-jump and air-jump chaining
 - Wall-slide friction and wall-jump directional lockout windows
 - Wall-cling stamina budgets and vertical chimney kicks

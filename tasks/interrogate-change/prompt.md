@@ -1,7 +1,7 @@
 ## Parameters
 
 - `TARGET_CHANGE`: `current-branch-diff` (`current-branch-diff`, commit SHA, PR number, or explicit diff/design scope)
-- `ADVERSARY_COUNT`: `2-3` (parallel independent adversaries trying to break the change)
+- `ADVERSARY_COUNT`: `2-3` (positive integer or small range; parallel independent adversaries trying to break the change)
 - `OUTPUT_MODE`: `read-only` (`read-only` — report verified findings only; never apply fixes)
 - `HARNESS_OVERLAY`: `auto` (`auto` | `none` | explicit overlay path or URL — if this prompt was loaded from a local checkout or remote starter alongside `harnesses/<slug>.md`, apply the matching runtime overlay; on raw copy-paste into an unrelated repository, do not search the target repository for `harnesses/` and instead use your runtime's native isolated parallel worktrees and independent command verification capabilities directly)
 

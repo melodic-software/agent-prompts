@@ -16,7 +16,7 @@ Run a structured, behavior-preserving simplification sweep over `SCOPE` in depen
 
 2. **Filter and protect exclusions:**
    - Keep source code, build/project configuration, and lint/format configuration.
-   - Exclude lockfiles, data fixtures, vendored/generated/externally synced directories (record externally synced paths as read-only deferrals rather than editing them), and agent/enforcement configuration unless explicitly authorized.
+   - Exclude lockfiles, data fixtures, vendored/generated/externally synced directories (record externally synced paths as read-only deferrals rather than editing them), and agent or enforcement configuration (permissions, hooks, CI, and merge gates) unless explicitly authorized. Never loosen a lint rule to make code pass.
    - Protect append-only and historical records unconditionally (changelogs, release histories, accepted decision records, or any file declaring itself append-only or immutable)—even when `INCLUDE_DOCS` is `true`.
 
 3. **Group by ecosystem in dependency order:**

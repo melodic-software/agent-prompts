@@ -14,7 +14,7 @@ Human-facing starter prompts ready to copy and paste into any AI session. Every 
 | [remote-fetch.md](remote-fetch.md) | Starting any general task in a web- or shell-capable session without a harness adapter | Compact remote-fetch (portable) |
 | [remote-fetch-with-adapter.md](remote-fetch-with-adapter.md) | Starting any general task with a canonical runtime binding from [adapters/README.md](../adapters/README.md) | Compact remote-fetch (with adapter) |
 | [remote-fetch-task.md](remote-fetch-task.md) | Composing `ROOT.md` + optional adapter + a saved task from [tasks/README.md](../tasks/README.md) + optional per-task harness overlay | Compact remote-fetch (task composition) |
-| [self-contained.md](self-contained.md) | Pasting full inline operating rules into offline, restricted-fetch, or hybrid sessions | Full self-contained (`ROOT.md` + task) |
+| [self-contained.md](self-contained.md) | Pasting the `ROOT.md` rules inline when fetching is limited; the kernel and on-demand files still load from a local `prompts/` or the raw URL, so use `standalone-universal.md` or `engineering-rules.md` when fully offline | Full self-contained (`ROOT.md` + task) |
 | [standalone-universal.md](standalone-universal.md) | **Universal anytime core (front-loaded, mid-session, or end):** lean (<= 3,000 bytes), zero-URL, org- and harness-agnostic core with `Overrides` + `Task` slots | Standalone anytime core (zero external URLs or org names) |
 | [engineering-rules.md](engineering-rules.md) | Giving any agent the compact kernel for alignment, architecture, identity, structure, enforcement, observability and delivery (generated from `prompts/kernel.json`) | Standalone principles (zero URLs or org names) |
 | [requirements-interview.md](requirements-interview.md) | Running a structured multi-round requirements interview and read-only plan before coding | Focused remote-fetch (workflow) |
@@ -26,6 +26,6 @@ Human-facing starter prompts ready to copy and paste into any AI session. Every 
 
 ## Usage Notes
 
-1. Open any starter above, click **Copy raw file**, and replace the `<...>` placeholder(s) before submitting.
+1. Open any starter above, click **Copy raw file**, and replace the `<...>` placeholder(s), or type under the empty `## Task` heading where there is none, before submitting.
 2. Pin `main` to a commit SHA or release tag if an index-cached fetcher serves stale default-branch content.
-3. For system prompts, custom instructions, or repository mounts, copy [prompts/ROOT.md](../prompts/ROOT.md) directly without `---` or `## Task`.
+3. For system prompts or custom instructions, copy [prompts/ROOT.md](../prompts/ROOT.md) without `---` or `## Task`. Unless the agent has a local `prompts/` folder, replace `<PROMPTS_BASE_URL>` with your raw `prompts/` URL so the kernel and on-demand files load. For repository mounts, copy or submodule the whole `prompts/` folder.

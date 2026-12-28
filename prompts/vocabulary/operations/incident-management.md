@@ -19,7 +19,7 @@
 ## Command Structure
 
 - Incident Command System / ICS
-- Incident Commander (directs the response, holds every role not yet delegated, and makes no repairs)
+- Incident Commander (directs the response, holds every role not yet delegated, and hands off repairs first)
 - Operations lead (heads the only group that changes the system during the incident)
 - Communications lead with customer and internal liaisons
 - Scribe (records decisions, actions, and times as they happen)

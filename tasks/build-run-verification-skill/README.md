@@ -22,7 +22,7 @@ Fetch and follow verbatim (complete raw text, no summarization or filtering):
 
 | Parameter | Default | Allowed Values / Format |
 | :--- | :--- | :--- |
-| `TARGET_SCOPE` | `current repository` | `current repository` or explicit app, package, or service path |
+| `TARGET_SCOPE` | `current repository` | `current repository` or explicit application, service, or package path |
 | `OUTPUT_FORMAT` | `repository verification guide + smoke script` | `repository verification guide + smoke script` \| `verification guide only` \| `smoke script only` |
 | `MODE` | `create` | `create` \| `maintain` |
 

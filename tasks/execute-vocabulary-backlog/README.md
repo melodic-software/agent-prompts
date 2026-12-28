@@ -14,7 +14,7 @@ Fetch and follow verbatim (complete raw text, no summarization or filtering):
 
 ## Overrides
 
-- `VOCABULARY_REFS`: `<paste vocabulary slice raw URLs or selected sections here>`
+- `VOCABULARY_REFS`: `<one or more vocabulary slice raw URLs or paths under the supplied Prompts base, selected ## sections, or inline term lists>`
 ```
 
 ## Attribution
@@ -28,11 +28,11 @@ Fetch and follow verbatim (complete raw text, no summarization or filtering):
 | Parameter | Default | Allowed Values / Format |
 | :--- | :--- | :--- |
 | `SCOPE` | `current-repository` | Target repository, directory, UI surface, or artifact scope |
-| `VOCABULARY_REFS` | `<required>` | One or more vocabulary slice raw URLs, selected `##` sections, or inline term lists |
+| `VOCABULARY_REFS` | `<required>` | One or more vocabulary slice raw URLs or paths under the supplied `Prompts base`, selected `##` sections, or inline term lists |
 | `TRACKER_MODE` | `issue-tracker` | `issue-tracker` \| `local-json` \| `chat-checklist` |
 | `EXECUTION_MODE` | `audit-and-plan` | `audit-and-plan` \| `end-to-end-waves` |
 | `DESIGN_SYSTEM_POSTURE` | `align-brownfield` | `align-brownfield` \| `challenge-greenfield` |
-| `TIME_BUDGET` | `none` | `none` or wall-clock duration (e.g., `45m`, reserving the final 10-15% to flush state and hand off cleanly) |
+| `TIME_BUDGET` | `none` | Optional wall-clock limit, e.g., `45m`, reserving the final 10-15% to flush durable tracker state, progress log, and handoff summary |
 
 ## Execution Notes
 

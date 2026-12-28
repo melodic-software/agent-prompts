@@ -29,11 +29,11 @@
 - Composition vs. sound recording (melody, harmony, and words, whoever performs them, vs. one fixed performance, also called the master; they often have different owners)
 - Synchronization license vs. master use license (permission to put the composition together with pictures vs. to use one particular recording; a known song needs both)
 - Production music / library music (ready-made music whose song and recording are licensed together)
-- Sound-alike (a new recording that imitates another; US copyright in the old recording does not forbid it, but the composition stays protected)
+- Sound-alike (a new recording that imitates another; US recording copyright allows it, but the composition and a known voice may be protected)
 - Music cue sheet (all music used, with length, kind of use, and who must be paid)
 
 ## Limits of Copyright
 
 - Fair use (a US defense for some uses without permission, weighed case by case; no fixed percentage or credit line makes a use fair)
 - Work made for hire (a US rule that makes the employer or buyer the legal author, only in defined cases)
-- Human authorship (a US condition for copyright; prompts alone do not meet it, says the Copyright Office)
+- Human authorship (a US condition for copyright; in 2025 the Copyright Office said that prompts alone do not meet it)

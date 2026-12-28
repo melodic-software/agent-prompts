@@ -441,7 +441,7 @@ test("createAgyAdapter isolates stripped-control args, honors homeDir/env, and s
     assert.ok(settingsIdx !== -1, "stripped control must pass --settings isolation");
     const parsedSettings = JSON.parse(strippedArgs[settingsIdx + 1]);
     assert.equal(parsedSettings.allowNonWorkspaceAccess, false);
-    assert.equal(strippedArgs[strippedArgs.indexOf("-p") + 1], "Check repo");
+    assert.match(strippedArgs[strippedArgs.indexOf("-p") + 1], /^Check repo\n\nTime budget: 30s/u);
 
     let capturedExec = null;
     const okAdapter = createAgyAdapter({
@@ -563,7 +563,8 @@ test("claude, codex, and gemini adapters wire --effort (or fail fast) and surfac
       { prompt: "Check repo", workspace: dir, instructionsFile: rulesPath, control: "stripped" },
       {},
     );
-    assert.equal(claudeStripped[claudeStripped.indexOf("-p") + 1], "Check repo");
+    // Why: both arms get the same time notice, so only the instructions under test differ.
+    assert.match(claudeStripped[claudeStripped.indexOf("-p") + 1], /^Check repo\n\nTime budget: /u);
     assert.equal(claudeStripped.includes("--append-system-prompt-file"), false);
 
     let claudeCaptured = null;
@@ -607,7 +608,7 @@ test("claude, codex, and gemini adapters wire --effort (or fail fast) and surfac
       { prompt: "Check repo", workspace: dir, instructionsFile: rulesPath, control: "stripped" },
       {},
     );
-    assert.equal(codexStripped.at(-1), "Check repo");
+    assert.match(codexStripped.at(-1), /^Check repo\n\nTime budget: /u);
     for (const args of [codexArgs, codexStripped]) {
       assert.ok(args.includes("--skip-git-repo-check"), "temp workspaces are not Git repositories");
     }
@@ -665,7 +666,7 @@ test("claude, codex, and gemini adapters wire --effort (or fail fast) and surfac
   }
 });
 
-test("runner v1.1 supports --filter, --trials (pass@k/pass^k), --concurrency, and CLI forwarding of AGY isolation flags", async () => {
+test("runner supports --filter, --trials (pass@k/pass^k), --concurrency, and CLI forwarding of AGY isolation flags", async () => {
   await withTempDir("eval-isolated-home-", async (isolatedHome) => {
     const cliOpts = parseCliArgs([
       "--probes-dir",

@@ -31,7 +31,7 @@
 
 ## Surface Texturing
 
-- Normal mapping (surface-direction map alters lighting without changing geometry, keeping silhouettes flat; tangent-space vs. object-space, MikkTSpace)
+- Normal mapping (surface-direction map alters lighting, not geometry, so the mesh outline stays the same; tangent-space vs. object-space, MikkTSpace)
 - Bump / height maps (a gray picture of heights; used as a bump map it changes only the shading, like a normal map)
 - Parallax occlusion mapping / POM
 - Tessellation (the graphics card cuts a coarse shape into many small triangles)

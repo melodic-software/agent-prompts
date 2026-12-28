@@ -34,7 +34,7 @@
 - Policy / process manager
 - Anemic vs. rich domain model
 - Domain invariants
-- Preemptive pluralization
+- Preemptive pluralization (modeling one as many early, only where a second is likely and widening later is costly)
 
 ## Application Layer Patterns
 

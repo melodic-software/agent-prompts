@@ -8,7 +8,7 @@
 - CLS session-window scoring (impact fraction × distance fraction)
 - First Contentful Paint / FCP and Navigation Timing milestones
 - Speed Index synthetic visual progress vs. field paint milestones
-- Soft-navigation SPA attribution vs. hard-navigation document timings (experimental WICG)
+- Soft-navigation SPA attribution vs. hard-navigation document timings (soft-navigation metrics are still experimental)
 - TBT lab proxy vs. INP field responsiveness (superseding legacy FID/TTI)
 
 ## Main-Thread Responsiveness

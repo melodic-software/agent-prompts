@@ -35,7 +35,7 @@
 - Hit confirmation
 - Directional recoil
 - Juice (constant, generous feedback to what the player does)
-- Sense of agency vs. outcome / temporal binding (explicit felt authorship vs. implicit perceived action-outcome compression, not inferable from comments or 1:1 with agency)
+- Sense of agency vs. outcome / temporal binding (a player's felt authorship vs. action and result seeming closer in time; the two can disagree, and player comments do not show the second)
 - Pseudo-haptic weight (a thing seems heavy because it moves less than the hand that moves it)
 - Feedback layering (sound, visual, haptic)
 - Aim assist / bullet magnetism

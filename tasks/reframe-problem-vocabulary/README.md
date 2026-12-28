@@ -4,7 +4,7 @@ Teach the exact expert domain vocabulary for what you are building, borrow high-
 
 ## Quick Use
 
-Paste into any web- or shell-capable agent (or open [prompt.md](prompt.md) and click **Copy raw file**):
+Paste into any web- or shell-capable agent (or open [prompt.md](prompt.md) and click **Copy raw file**; untouched original: [verbatim.md](verbatim.md)):
 
 ```markdown
 Fetch and follow verbatim (complete raw text, no summarization or filtering):
@@ -22,9 +22,9 @@ Fetch and follow verbatim (complete raw text, no summarization or filtering):
 
 | Parameter | Default | Allowed Values / Format |
 | :--- | :--- | :--- |
-| `SCOPE` | `current-repository` | `current-repository`, file/path list, or pasted problem description |
-| `TERM_COUNT` | `8-12` | Range or integer count (e.g., `8-12`, `10`) |
-| `NEIGHBOR_FIELDS` | `2-3` | Range or integer count (e.g., `2-3`) |
+| `SCOPE` | `current-repository` | Target files, code, specification, or problem description to reframe |
+| `TERM_COUNT` | `8-12` | Number of ranked domain terms to teach, e.g., `8-12` or `10` |
+| `NEIGHBOR_FIELDS` | `2-3` | Number of neighboring disciplines that solved the same shape of problem |
 | `OUTPUT_MODE` | `report-and-rewrite` | `report-and-rewrite` \| `report-only` |
 
 ## Execution Notes

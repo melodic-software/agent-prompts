@@ -56,7 +56,7 @@
 - Subscription endpoint ownership challenge
 - Outbound destination allowlisting against request forgery
 - Failing-endpoint suspension with replay on re-enable
-- Long polling (the server holds a request open and answers only when there is news)
+- Long polling (the server holds a request open until there is news or a timeout; the client then asks again)
 - Server-Sent Events cursor resumption (SSE, `Last-Event-ID`)
 
 ## Contract Lifecycle

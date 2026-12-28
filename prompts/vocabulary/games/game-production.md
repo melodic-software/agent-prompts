@@ -30,7 +30,7 @@
 
 - Cross-discipline department handoffs and feature pods (co-locating design, art, audio, and engineering around playable vertical features)
 - Toolmaking-alongside-game-making (budgeting continuous authoring-pipeline and live-tuning investment in lockstep with content production)
-- Shared modular core vs. title-specific Rule-of-Three governance (promoting game code into shared libraries only after three proven cross-title uses)
+- Shared modular core vs. title-specific code (code another title could use goes into the shared core from its first use; code with one game's own rules stays with that game)
 - AAA, AA, and indie (loose industry labels that go by budget and team size; indie also means independent of a large parent company)
 - Game developer vs. game publisher (makes the game vs. pays for it, checks its progress, and brings it to market)
 - Game producer vs. creative director (runs schedule, teams, and milestones vs. shapes the idea of the game; duties and titles vary by studio)

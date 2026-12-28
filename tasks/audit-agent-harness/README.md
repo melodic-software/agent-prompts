@@ -24,11 +24,11 @@ Fetch and follow verbatim (complete raw text, no summarization or filtering):
 
 | Parameter | Default | Allowed Values / Format |
 | :--- | :--- | :--- |
-| `SCOPE` | `current-repository` | `current-repository` or explicit prompt, skill, or harness directory/path list |
+| `SCOPE` | `current-repository` | `current-repository` or explicit repository, prompt/skill directory, or harness codebase path list |
 | `AUDIT_SURFACE` | `both` | `prompts` \| `harness` \| `both` |
 | `UNATTENDED_RUNS` | `auto` | `auto` \| `yes` \| `no` |
 | `OUTPUT_MODE` | `read-only` | `read-only` \| `apply` |
-| `HARNESS_OVERLAY` | `auto` | `auto` \| `none` \| explicit `harnesses/<slug>.md` path or URL |
+| `HARNESS_OVERLAY` | `auto` | `auto` \| `none` \| explicit overlay path or URL |
 
 ## Execution Notes
 

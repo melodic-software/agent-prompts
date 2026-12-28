@@ -33,6 +33,20 @@ function assemble(
 }
 
 describe("prompt assembly", () => {
+  test("never asks a strictly read-only task to deliver changes", () => {
+    const readOnly = manifest.prompts.filter((p) =>
+      /^Perform a strictly read-only\b/mu.test(p.promptMd ?? ""),
+    );
+    assert.ok(readOnly.length > 0);
+    for (const item of readOnly) {
+      const stale = { paramValues: { [item.slug]: { OUTPUT_MODE: "apply" } } };
+      for (const { text } of [assemble(item), assemble(item, stale)]) {
+        assert.match(text, /- `DELIVERY_MODE`: `read-only`/, item.slug);
+        assert.doesNotMatch(text, /`OUTPUT_MODE`: `?apply/, item.slug);
+      }
+    }
+  });
+
   test("substitutes backticked task parameters and preserves escaped CONDITIONS", () => {
     const item = findPrompt("ablate-agent-text");
     const out = assemble(item, {
@@ -470,6 +484,7 @@ describe("prompt assembly", () => {
       paramValues: { "audit-dependencies": { OUTPUT_MODE: "apply" } },
     });
     assert.match(applied.text, /- `DELIVERY_MODE`: `ask-before-merge`/);
+    assert.match(applied.text, /- `DELIVERY_MODE`: `ask-before-merge` \(`end-to-end` = /);
 
     const editing = assemble(findPrompt("tighten-copywriting"));
     assert.match(editing.text, /- `DELIVERY_MODE`: `ask-before-merge`/);

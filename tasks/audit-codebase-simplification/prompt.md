@@ -17,7 +17,7 @@ Do a comprehensive audit of `SCOPE` (adapting checks idiomatically to `STACK_FOC
 - Where could we improve perceived performance through immediate feedback, optimistic updates, or preventing layout shifts (when UI is in scope)?
 - What code could we delete entirely without changing observable behavior or user experience?
 
-Prioritize simplicity, readability, maintainability, and performance. Avoid premature optimization and unnecessary abstractions. Prefer explicit, readable code over clever solutions.
+Avoid premature optimization and unnecessary abstractions. Prefer explicit, readable code over clever solutions.
 
 Provide concrete examples from the codebase (`path:line`) and prioritize findings by impact. Execute per `OUTPUT_MODE` (report only under `read-only`, or apply high-impact simplifications incrementally with passing verification under `apply`).
 

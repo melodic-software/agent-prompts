@@ -1,8 +1,9 @@
 ## Parameters
 
 - `BASE_REF`: `merge-base` (`merge-base` | `main` | `<branch-or-sha>` — default resolves the merge base against the repository's default branch and includes uncommitted working-tree changes)
-- `FOCUS_AREAS`: `all` (`all` | `auth-authz` | `injection` | `data-exposure` | `supply-chain` | `llm-agent` | custom comma-separated areas)
-- `CONFIDENCE_FLOOR`: `8/10` (minimum exploitability confidence from `1/10` to `10/10`; drop every finding below this threshold)
+- `FOCUS_AREAS`: `all` (`all` | `auth-authz` | `injection` | `data-exposure` | `supply-chain` | `llm-agent` | `<custom comma-separated areas>`)
+- `CONFIDENCE_FLOOR`: `8/10` (minimum exploitability confidence from `1/10` to `10/10`; list candidates below this threshold in the coverage summary instead of reporting them as findings)
+- `OUTPUT_MODE`: `read-only` (`read-only` — report only; make zero repository edits)
 
 ## Prompt
 
@@ -41,17 +42,15 @@ Re-evaluate every surviving candidate adversarially—using a fresh-context inde
 - **Hard Exclusions:** Drop test-only files, fixtures, mocks, and example scripts—except where they expose live or plausibly live credentials, private keys, or real sensitive data, or execute in a privileged CI or publishing path; drop unreachable dead code, theoretical or low-impact denial-of-service and resource-exhaustion nits without a realistic exploit trigger, missing optional hardening without an exploitable path, and lint or style remarks.
 - **Precedents:** Honor intentional trust boundaries already documented at `BASE_REF` in architecture, schemas, or Phase 1 house patterns; treat trust-boundary documentation added or modified in the diff as a review target that cannot suppress a finding, and flag regressions or bypasses of existing contracts rather than deliberate design choices.
 - **Signal Quality Criteria:** Retain a finding only when it demonstrates tangible security impact on confidentiality, integrity, availability, or privilege boundaries—supported by concrete attacker-controlled input and an unmitigated reachability path to a sensitive sink for data-flow vulnerabilities, or concrete evidence of exploitability and impact for direct exposure, hardcoded live credentials, or security misconfiguration findings.
-- **Confidence Gate:** Assign an exploitability confidence score (`1/10` to `10/10`) and drop every candidate scoring below `CONFIDENCE_FLOOR`.
+- **Confidence Gate:** Assign an exploitability confidence score (`1/10` to `10/10`) and move every candidate scoring below `CONFIDENCE_FLOOR` to the coverage summary.
 
 ### Required Output Format
 
 If `BASE_REF` cannot be resolved or the diff is empty, truncated, or unreadable, stop and output `NOT CHECKED: <exact reason>` instead of a clean pass.
 
-Otherwise, if zero findings survive Phase 4 after reading every in-scope hunk and untracked non-ignored file, output exactly:
+Otherwise, if zero findings survive Phase 4 after reading every in-scope hunk and untracked non-ignored file, begin the report with exactly:
 
 `No high-confidence security defects found.`
-
-Followed by a brief coverage summary (resolved `BASE_REF`, tracked hunks and untracked files audited, and any skipped binary, vendored, or generated files).
 
 Otherwise, present findings ranked from highest to lowest severity (`[Severe]`, `[High]`, `[Medium]`), formatting each with:
 
@@ -61,3 +60,5 @@ Otherwise, present findings ranked from highest to lowest severity (`[Severe]`, 
 4. **Confidence** — `N/10` score and one-sentence justification
 5. **Data Flow & Exploit Scenario** — concrete attacker input, step-by-step path to sink, and observable impact
 6. **Minimal Fix** — smallest remediation aligned with the repository's Phase 1 security patterns
+
+End either report with a brief coverage summary: resolved `BASE_REF`, tracked hunks and untracked files audited, any skipped binary, vendored, or generated files, and one line (`path:line`, defect, score) for each candidate below `CONFIDENCE_FLOOR`.

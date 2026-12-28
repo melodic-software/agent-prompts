@@ -2,12 +2,12 @@
 
 ## Camera Projections
 
-- Orthographic projection (zero foreshortening)
+- Orthographic projection (parallel lines of sight, so things keep their size at any distance; tilted faces still look shorter)
 - Perspective projection (pinhole frustum and focal length)
 - Axonometric projection family
 - True isometric projection (35.264-degree pitch, 45-degree yaw)
 - 2:1 dimetric projection (pixel-aligned isometric ratio)
-- Trimetric projection (three-axis foreshortening)
+- Trimetric projection (each of the three axes is foreshortened by a different amount)
 - Oblique projection (cabinet, cavalier, and top-down wall-height)
 - Fixed-angle diorama and 2.5D sprite-in-3D perspective
 - Near and far clip planes with depth-precision budgeting

@@ -6,6 +6,7 @@ import { describe, test } from "node:test";
 
 import { Ajv2020 } from "ajv/dist/2020.js";
 
+import { buildCatalog } from "../src/domain/catalog.ts";
 import { parseHashRoute } from "../src/domain/routing.ts";
 import { manifest } from "./support.mjs";
 
@@ -65,6 +66,24 @@ describe("agent catalog", () => {
       [],
       "The catalog lists files that do not exist",
     );
+  });
+
+  test("describes every on-demand reference and workflow", () => {
+    const onDemand = catalog.items.filter(({ path: file }) =>
+      /^prompts\/(references|workflows)\//.test(file),
+    );
+    assert.ok(onDemand.length > 0);
+    assert.deepEqual(
+      onDemand.filter((item) => !item.summary).map((item) => item.path),
+      [],
+    );
+  });
+
+  test("keeps the last summary line of a rule that has no final newline", () => {
+    const doc = manifest.rulesDocs.find((d) => d.path.endsWith("/clarifying-and-scope.md"));
+    const edited = { ...doc, content: "# Scope\n\nFirst.\nLast." };
+    const { items } = buildCatalog({ ...manifest, rulesDocs: [edited] });
+    assert.equal(items.find((item) => item.path === doc.path).summary, "First. Last.");
   });
 
   test("links every item to a page view that opens it", () => {

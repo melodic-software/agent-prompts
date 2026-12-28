@@ -45,7 +45,7 @@ export const LIFECYCLE_STAGE_SPECS: readonly LifecycleStageSpec[] = [
     entryReconcile:
       "Survey live repository state, open issues/PRs, prior briefs, and settled decisions before interviewing or proposing scope.",
     exitCriterion:
-      "The problem, goals, constraints, non-goals, and acceptance criteria are settled and recorded on disk.",
+      "The problem, goals, constraints, non-goals, and acceptance criteria are settled and recorded on disk (in the reply under `read-only`).",
   },
   {
     id: "prototype",
@@ -61,7 +61,7 @@ export const LIFECYCLE_STAGE_SPECS: readonly LifecycleStageSpec[] = [
     entryReconcile:
       "Read the Stage 0 brief, settled decisions, and live workspace state; keep artifacts explicitly throwaway and fidelity-matched.",
     exitCriterion:
-      "The approved look-and-feel or spike proof is recorded on disk, along with the rejected options and why.",
+      "The approved look-and-feel or spike proof is recorded on disk (in the reply under `read-only`), along with the rejected options and why.",
   },
   {
     id: "design",
@@ -78,7 +78,7 @@ export const LIFECYCLE_STAGE_SPECS: readonly LifecycleStageSpec[] = [
     entryReconcile:
       "Read Stage 0–1 brief, approved prototype/decisions, and 2–5 vetted repository exemplars before specifying contracts and boundaries.",
     exitCriterion:
-      "The reviewed technical design, ADRs, and file-level task contract are recorded on disk.",
+      "The reviewed technical design, ADRs, and file-level task contract are recorded on disk (in the reply under `read-only`).",
   },
   {
     id: "implement",
@@ -92,7 +92,7 @@ export const LIFECYCLE_STAGE_SPECS: readonly LifecycleStageSpec[] = [
       "prompts/references/verification-and-quality.md",
     ],
     entryReconcile:
-      "Reconcile the approved plan and any handoff file against live git status, active branch/worktree, and test output before editing—never re-litigate settled decisions.",
+      "Reconcile the approved plan and any handoff file against live git status, active branch/worktree, and test output before editing. Reopen a settled decision only when new evidence contradicts it.",
     exitCriterion:
       "The change is complete, its affected checks pass, and touched files, check results, and rejected approaches are reported.",
   },
@@ -110,7 +110,7 @@ export const LIFECYCLE_STAGE_SPECS: readonly LifecycleStageSpec[] = [
     entryReconcile:
       "Inspect actual git diff, live runtime/UI evidence, and approved acceptance criteria directly—never trust prior session summaries without verification.",
     exitCriterion:
-      "Exact commands, verbatim pass/fail counts, live proof, and remaining defects or UNVERIFIED gaps are recorded on disk.",
+      "Exact commands, verbatim pass/fail counts, live proof, and remaining defects or UNVERIFIED gaps are recorded on disk (in the reply under `read-only`).",
   },
   {
     id: "deliver",

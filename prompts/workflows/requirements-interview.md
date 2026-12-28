@@ -10,7 +10,7 @@ Run for Class B work (features, architectural shifts, unapproved UI, or ambiguou
 
 ## Step 2: Run Focused Interview Rounds
 
-1. Ask 3–5 high-leverage questions per round (or rapid 1–3 question rounds while unblocked work proceeds), ordered from highest-impact vision, goals, intent, domain vocabulary, and boundary choices down to edge cases and failure modes. Make each question self-contained on first ask.
+1. Ask only questions whose answers would change the plan, at most 5 per round (at most 3 while unblocked work proceeds), ordered from highest-impact vision, goals, intent, domain vocabulary, and boundary choices down to edge cases and failure modes. Make each question self-contained on first ask.
 2. For every decision question, provide:
    - 2–3 concrete viable options (including the simplest option).
    - A recommended default backed by evidence or engineering judgment.

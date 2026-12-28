@@ -33,7 +33,7 @@
 - Constructable Stylesheets shared across shadow roots (`adoptedStyleSheets`)
 - Composed event retargeting across shadow boundaries
 - Custom Elements lifecycle callbacks and form-associated internals
-- Top-layer promotion bypassing `z-index` clipping (`<dialog>`, Popover API)
+- Top-layer promotion escaping `z-index` stacking and ancestor `overflow` clipping (`<dialog>` opened as a modal, Popover API)
 - Inert subtrees blocking hit-testing, focus, and accessibility (`inert` attribute)
 
 ## Worker Threads

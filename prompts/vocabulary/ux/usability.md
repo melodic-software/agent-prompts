@@ -56,7 +56,7 @@
 - Assisted vs. unassisted task success (separating independent completion from moderator-rescued completion)
 - Time on task
 - User error rate
-- Lostness metric (navigational efficiency ratio of visited states to optimal path)
+- Lostness metric (0 for an optimal path and higher when users get lost; computed from unique, total, and minimum page counts)
 - Behavioral frustration signals (rage clicks, dead clicks, error clicks, pointer thrashing)
 - NASA-TLX cognitive workload rating
 - Task-level vs. test-level satisfaction scales (post-task ease vs. post-session perceived usability)

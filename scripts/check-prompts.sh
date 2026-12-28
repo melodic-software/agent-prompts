@@ -11,6 +11,8 @@ source "$SCRIPT_DIR/lib/check-common.sh"
 source "$SCRIPT_DIR/lib/check-starters.sh"
 # shellcheck source=lib/check-kernel.sh disable=SC1091  # outside-limit: standalone shellcheck runs without -x and cannot follow SCRIPT_DIR sources: https://www.shellcheck.net/wiki/SC1091
 source "$SCRIPT_DIR/lib/check-kernel.sh"
+# shellcheck source=lib/check-copies.sh disable=SC1091  # outside-limit: standalone shellcheck runs without -x and cannot follow SCRIPT_DIR sources: https://www.shellcheck.net/wiki/SC1091
+source "$SCRIPT_DIR/lib/check-copies.sh"
 # shellcheck source=lib/check-isolation.sh disable=SC1091  # outside-limit: standalone shellcheck runs without -x and cannot follow SCRIPT_DIR sources: https://www.shellcheck.net/wiki/SC1091
 source "$SCRIPT_DIR/lib/check-isolation.sh"
 
@@ -29,7 +31,6 @@ readonly TOC_ANCHOR_MARKER='](#' ADAPTER_FORBIDDEN_LINK='](adapters/<slug>.md)'
 readonly ADAPTER_LOAD_TOKEN="\`adapters/<slug>.md\`"
 readonly SLUG_MD_RE='^[a-z0-9]+(-[a-z0-9]+)*\.md$' TASK_SLUG_RE='^[a-z0-9]+(-[a-z0-9]+)*$'
 readonly RAW_GITHUB_URL_RE='https://raw\.githubusercontent\.com/[^[:space:]`)"'\'']+'
-readonly README_PARAM_ROW_RE="^\\|[[:space:]]*\`([A-Z][A-Z0-9_]*)\`[[:space:]]*\\|"
 readonly BACKTICK_SPOKE_CHAIN_RE='^(prompts/)?(references|workflows|cards|vocabulary)/[^[:space:]]+\.md$'
 
 declare -rA VALID_TASK_CATEGORIES=(['Code Quality']=1 ['Performance']=1 ['Testing']=1 ['UX & Copy']=1 ['Agent Ops']=1 ['Backlog']=1)
@@ -49,7 +50,7 @@ declare -a PROMPTS_MD=() ADAPTER_MD=() STARTER_MD=() TASK_MD=() GUIDE_MD=()
 declare -a TASK_PROMPT_MD=() TASK_HARNESS_MD=() ALL_MD=()
 declare -A MD_LINKS_CACHE=() BT_PATHS_CACHE=() TOC_COUNT_CACHE=() H2_COUNT_CACHE=() TASK_FILE_ROLE=()
 declare -A WORD_COUNT_CACHE=() EM_DASH_CACHE=() END_TO_END_CACHE=() MERGE_GATE_CACHE=() PRELOADED_FILES_CACHE=()
-declare -A RAW_URL_LINES_CACHE=() PARAM_LINES_CACHE=()
+declare -A RAW_URL_LINES_CACHE=()
 declare -A FILE_LINES_CACHE=() FILE_BYTES_CACHE=() TASK_HARNESS_FILES_BY_SLICE=()
 
 usage() {
@@ -60,9 +61,9 @@ Checks operating prompts (${DEFAULT_PROMPTS_DIR}/) and optional sibling ${ADAPTE
   1. Markdown, backticked .md, and raw <raw-base-url>/... pointers resolve (unresolved = 0; defaults via --raw-base-url, CHECK_PROMPTS_RAW_BASE_URL, git origin, GITHUB_REPOSITORY, or ${DEFAULT_RAW_REPO_BASE_URL}).
   2. Core spokes link in 1 hop from ${ROOT_FILENAME} (orphans = 0, chains = 0); ${VOCAB_DIRNAME}/ permits at most 1 concise ${ROOT_FILENAME} pointer to ${VOCAB_DIRNAME}/${CATALOG_FILENAME} (never deeper ${VOCAB_DIRNAME}/ targets), with controlled 3-hop ${VOCAB_DIRNAME}/${CATALOG_FILENAME} -> ${VOCAB_DIRNAME}/<domain>/${CATALOG_FILENAME} -> atomic ${VOCAB_DIRNAME}/<domain>/<slug>.md + Presets.
   3. Adapters use registered slugs and link the official HTTPS documentation listed in ${ADAPTERS_DIRNAME}/${CATALOG_FILENAME} (${ADAPTER_DOCS_CHECK}). No chains. Keep ${ADAPTER_LOAD_TOKEN} in ${ROOT_FILENAME}.
-  4. Starters are cataloged in ${STARTERS_DIRNAME}/${CATALOG_FILENAME}, sync ${SELF_CONTAINED_FILENAME}, and keep ${STANDALONE_UNIVERSAL_FILENAME} leak-free with exact ${ROOT_FILENAME} Core Invariants + Boundaries parity.
-  5. Task slices follow allowed files, catalog/Category/Slot sets, catalog<->README<->${TASK_PROMPT_FILENAME} param parity, the merge gate on end-to-end defaults, and ${TASK_HARNESSES_DIRNAME}/ isolation; ${GUIDES_DIRNAME}/ catalog stays linked and exempt from agent prose checks.
-  6. ${ROOT_FILENAME} <= ${ROOT_MAX_LINES} lines (notice > ${ROOT_TARGET_LINES}); files <= ${SPOKE_MAX_LINES} lines (notice > ${ADAPTER_TARGET_LINES}); TOC required > ${TOC_REQUIRED_LINES} lines (or > ${TOC_REQUIRED_BYTES} bytes with >=${TOC_MIN_H2} H2 headings on refs/workflows); ${ROOT_FILENAME} <= ${ROOT_MAX_BYTES} bytes, ${STANDALONE_UNIVERSAL_FILENAME} <= ${STANDALONE_MAX_BYTES} bytes, and each reference or workflow <= ${SPOKE_MAX_BYTES} bytes.
+  4. Starters are cataloged in ${STARTERS_DIRNAME}/${CATALOG_FILENAME}; ${STANDALONE_UNIVERSAL_FILENAME} is leak-free; text copied from ${ROOT_FILENAME} or a task ${TASK_PROMPT_FILENAME} matches tools/render-copies.mjs.
+  5. Task slices follow allowed files, catalog/Category/Slot sets, the merge gate on end-to-end defaults, and ${TASK_HARNESSES_DIRNAME}/ isolation; ${GUIDES_DIRNAME}/ catalog stays linked and exempt from agent prose checks.
+  6. ${ROOT_FILENAME} <= ${ROOT_MAX_LINES} lines (notice > ${ROOT_TARGET_LINES}); files <= ${SPOKE_MAX_LINES} lines (adapters and task harness overlays: notice > ${ADAPTER_TARGET_LINES}); TOC required > ${TOC_REQUIRED_LINES} lines (or > ${TOC_REQUIRED_BYTES} bytes with >=${TOC_MIN_H2} H2 headings on refs/workflows); ${ROOT_FILENAME} <= ${ROOT_MAX_BYTES} bytes, ${STANDALONE_UNIVERSAL_FILENAME} <= ${STANDALONE_MAX_BYTES} bytes, each reference or workflow <= ${SPOKE_MAX_BYTES} bytes, and each card <= ${CARD_MAX_WORDS} words with no em dash.
   7. Zero all-caps shouting markers (IMPORTANT, MUST, NEVER, CRITICAL, ALWAYS, REQUIRED, MANDATORY, STRICTLY, ESSENTIAL) outside ${TASK_VERBATIM_FILENAME}.
   8. Core zero vendor/model/host-path leaks; overlays single-vendor; all files pass host-path and --deny-file screens.
   9. Keep task references out of reusable prompts and starters (${TASK_PATH_CHECK}).
@@ -147,7 +148,6 @@ preload_link_caches() {
       D) END_TO_END_CACHE[$file]=1 ;;
       G) MERGE_GATE_CACHE[$file]=1 ;;
       U) RAW_URL_LINES_CACHE[$file]+="${ln}"$'\t'"${target}"$'\n' ;;
-      P) PARAM_LINES_CACHE[$file]+="${target}"$'\n' ;;
       *) ;;
     esac
   done <<<"$scan_out"
@@ -718,55 +718,7 @@ validate_task_catalog_metadata() {
     col_slot="$REPLY"
     if [[ -z "${VALID_TASK_CATEGORIES[$col_cat]:-}" ]]; then fail "invalid task category '$col_cat' in $tasks_readme:$ln (allowed: Code Quality, Performance, Testing, UX & Copy, Agent Ops, Backlog)"; fi
     if [[ -z "${VALID_TASK_SLOTS[$col_slot]:-}" ]]; then fail "invalid task slot '$col_slot' in $tasks_readme:$ln (allowed: Task, Overrides / Standalone)"; fi
-    rest="${rest#*|*|}"
-    trim_ws_var "${rest%%|*}"
-    if [[ -n "$target" ]]; then task_catalog_params[$target]="$REPLY"; fi
   done <"$tasks_readme"
-}
-
-parse_task_param_section() {
-  local _ptp_file="$1" _ptp_pat="$2" _ptp_any_pat="$3" _ptp_err="$4" _ptp_unescape="$5" _ptp_map="$6"
-  local -n _ptp_out="$_ptp_map"
-  local line name default
-  [[ -n "${PARAM_LINES_CACHE[$_ptp_file]:-}" ]] || return 0
-  while IFS= read -r line; do
-    if [[ "$line" =~ $_ptp_pat ]]; then
-      name="${BASH_REMATCH[1]}"
-      default="${BASH_REMATCH[2]}"
-      ((_ptp_unescape == 1)) && default="${default//\\|/|}"
-      _ptp_out["$name"]="$default"
-    elif [[ "$line" =~ $_ptp_any_pat ]]; then
-      fail "${_ptp_err} $_ptp_file (expected backticked name and default): $line"
-    fi
-  done <<<"${PARAM_LINES_CACHE[$_ptp_file]}"
-}
-
-validate_task_parameter_parity() {
-  local slice_readme="$1" prompt_file="$2" name
-  local -A prompt_params=() readme_params=()
-  local prompt_param_re="^-[[:space:]]+\`([A-Z][A-Z0-9_]*)\`:[[:space:]]+\`([^\`]+)\`" prompt_param_any_re="^-[[:space:]]+\`([A-Z][A-Z0-9_]*)\`"
-  local readme_param_re="^\\|[[:space:]]*\`([A-Z][A-Z0-9_]*)\`[[:space:]]*\\|[[:space:]]*\`([^\`]+)\`[[:space:]]*\\|"
-  parse_task_param_section "$prompt_file" "$prompt_param_re" "$prompt_param_any_re" "malformed parameter entry in" 0 prompt_params
-  parse_task_param_section "$slice_readme" "$readme_param_re" "$README_PARAM_ROW_RE" "malformed parameter table row in" 1 readme_params
-  for name in "${!prompt_params[@]}"; do
-    if [[ ! -v "readme_params[$name]" ]]; then
-      fail "parameter $name in $prompt_file missing from $slice_readme"
-    elif [[ "${readme_params[$name]}" != "${prompt_params[$name]}" ]]; then
-      fail "parameter $name default drift between $prompt_file (${prompt_params[$name]}) and $slice_readme (${readme_params[$name]})"
-    fi
-  done
-  for name in "${!readme_params[@]}"; do
-    if [[ ! -v "prompt_params[$name]" ]]; then fail "parameter $name in $slice_readme missing from $prompt_file"; fi
-  done
-}
-
-validate_task_catalog_params() {
-  local slice_readme="$1" listed="$2" line expected=""
-  while IFS= read -r line; do
-    if [[ "$line" =~ $README_PARAM_ROW_RE ]]; then expected+="${expected:+, }\`${BASH_REMATCH[1]}\`"; fi
-  done <<<"${PARAM_LINES_CACHE[$slice_readme]:-}"
-  [[ "$listed" == *\`* ]] || listed=""
-  if [[ "$listed" != "$expected" ]]; then fail "task catalog Key Parameters (${listed:-none}) differ from $slice_readme (${expected:-none})"; fi
 }
 
 validate_merge_gate() {
@@ -830,7 +782,6 @@ validate_task_slice() {
   if [[ -f "$slice_readme" ]]; then
     normalize_path_var "$slice_readme"
     if [[ -f "$tasks_readme" && -z "${task_catalog_targets[$REPLY]:-}" ]]; then fail_orphan "task slice not cataloged in $tasks_readme: $slice_dir"; fi
-    if [[ -v "task_catalog_params[$REPLY]" ]]; then validate_task_catalog_params "$slice_readme" "${task_catalog_params[$REPLY]}"; fi
     collect_linked_targets "$slice_readme" "$slice_dir" slice_readme_targets
     validate_raw_urls_in_file "$slice_readme" "task"
   else
@@ -844,7 +795,6 @@ validate_task_slice() {
     TASK_PROMPT_MD+=("$prompt_file")
     validate_merge_gate "$prompt_file"
     verify_slice_member_linked "$prompt_file" "$slice_readme" "task prompt" slice_readme_targets
-    if [[ -f "$slice_readme" ]]; then validate_task_parameter_parity "$slice_readme" "$prompt_file"; fi
   fi
   if [[ -f "$verbatim_file" ]]; then
     has_prompt=1
@@ -869,7 +819,7 @@ validate_task_slice() {
 validate_tasks() {
   [[ -n "$TASKS_DIR" ]] || return 0
   local tasks_readme="$TASKS_DIR/$CATALOG_FILENAME" slice_dir
-  local -A task_catalog_targets=() task_catalog_params=()
+  local -A task_catalog_targets=()
   if [[ -f "$tasks_readme" ]]; then validate_task_catalog_metadata "$tasks_readme"; fi
   validate_task_file_layout
   local -a task_slice_dirs=()
@@ -967,12 +917,13 @@ main() {
   validate_core_hub_and_spoke
   validate_cards
   validate_adapters
-  validate_starters "$STARTERS_DIR" "$ROOT_FILE" "$CATALOG_FILENAME" "$STARTERS_DIRNAME" "$SLUG_MD_RE" "$SELF_CONTAINED_FILENAME" "$STANDALONE_UNIVERSAL_FILENAME" "$DEFAULT_PROMPTS_DIR" "${ALLOWED_RAW_BASE_URLS[@]}"
+  validate_starters "$STARTERS_DIR" "$CATALOG_FILENAME" "$STARTERS_DIRNAME" "$SLUG_MD_RE" "$STANDALONE_UNIVERSAL_FILENAME"
   validate_tasks
   validate_guides
   validate_line_caps_and_toc
   validate_byte_caps
   validate_kernel "$PROMPTS_DIR" "$STARTERS_DIR" "$SCRIPT_DIR/../tools/render-kernel.mjs"
+  validate_copies "$SCRIPT_DIR/../tools/render-copies.mjs" "$PROMPTS_DIR" "$STARTERS_DIR" "$TASKS_DIR" "${ALLOWED_RAW_BASE_URLS[@]}"
   validate_isolation "${KERNEL_FILES[@]}"
   print_summary
   ((failures == 0)) && exit "$EXIT_OK"

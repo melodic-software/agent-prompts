@@ -9,7 +9,7 @@
 - Orphan pixels (isolated single-pixel noise artifacts)
 - Pixel-perfect line and ellipse rasterization (Bresenham symmetry)
 - Deliberately placed pixels vs. plain downscaling (steps and clusters chosen by the artist vs. stray dots left when a photo, model, or 3D render is shrunk)
-- Mixels avoidance (forbidding mixed or non-uniform texel sizes)
+- Mixels avoidance (mixed texel sizes in one scene look like a scaling error; a separate high-resolution UI layer is a deliberate choice)
 - Pixel-density parity across characters, tiles, and props
 - Silhouette readability at tiny canvas resolutions (8x8 to 32x32)
 - Pixel-grid rotation artifacts (clean redraw vs. nearest-neighbor skew)
@@ -21,7 +21,7 @@
 - Hue shifting (cooling shadows toward blue/violet, warming highlights)
 - Value ramps and luminance contrast separation
 - Cross-ramping (shared midtone bridges across adjacent hues)
-- Pillow shading avoidance (centering light around silhouette edges)
+- Pillow shading avoidance (light in the middle that darkens toward every outline, whatever the light source)
 - Pixel-art banding avoidance (parallel stair-stepped shading hugging outlines)
 - Manual pixel anti-aliasing (bridge-tone placement along stair edges)
 - Selective outlining / selout (light-modulated tinted silhouettes)

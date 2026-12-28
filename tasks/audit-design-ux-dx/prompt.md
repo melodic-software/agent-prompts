@@ -1,6 +1,6 @@
 ## Parameters
 
-- `SCOPE`: `current-repository` (explicit UI screens, components, design artifacts, APIs, CLIs, docs, or repository paths)
+- `SCOPE`: `current-repository` (or explicit UI screens, components, design artifacts, APIs, CLIs, docs, or repository paths)
 - `DOMAINS`: `all` (`all` | `visual-ui` | `ux-a11y` | `ui-ux-a11y` | `dx-api`)
 - `DESIGN_SYSTEM`: `respect-existing` (`respect-existing` | `greenfield` — `respect-existing` treats any repository/organization design system as authoritative first; `greenfield` proposes a coherent system from first principles)
 - `OUTPUT_MODE`: `read-only` (`read-only` | `apply`)
@@ -9,7 +9,7 @@
 
 Perform an evidence-based, impact-ranked, platform-agnostic Design, UI, UX, Accessibility, and Developer Experience (DX) audit of `SCOPE` covering the selected `DOMAINS`, honoring `DESIGN_SYSTEM` (when `respect-existing`, audit within and enforce the repository's existing design tokens, components, and conventions rather than inventing conflicting styles).
 
-Inspect actual code, rendered UI (when runnable), APIs, CLIs, and docs directly—never guess from filenames or summaries. Evaluate every applicable area below:
+Inspect actual code, rendered UI (when runnable), APIs, CLIs, and docs directly, and base every finding on what you inspected. Evaluate every applicable area below:
 
 1. **Visual design (`visual-ui`, `ui-ux-a11y`, `all`):** focal point and hierarchy, spacing and alignment, typography (45–75 character body measure, tabular numerals in aligned columns, truncation and overflow), semantic color across light, dark, and system themes, and zero cumulative layout shift.
 
@@ -34,4 +34,4 @@ Inspect actual code, rendered UI (when runnable), APIs, CLIs, and docs directly�
    - `[P3]` Polish and refinement (microinteractions, optical alignment, extra progressive disclosure)
    - Format every finding with: **ID & Title**, **Principle Violated** (exact domain + concept), **Location / Scope** (`path:line`, screen, or endpoint), **Mechanism of Failure**, and **Actionable Remediation**.
 
-Execute per `OUTPUT_MODE` (report only under `read-only`; under `apply`, implement highest-severity fixes incrementally with passing build, lint, test, and live visual verification).
+Execute per `OUTPUT_MODE` (report only under `read-only`; under `apply`, implement `P0` and `P1` fixes incrementally with passing build, lint, test, and live visual verification).

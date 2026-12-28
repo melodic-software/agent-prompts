@@ -49,7 +49,7 @@
 - Participatory vs. performative mode (the maker openly meets and questions people vs. uses personal experience to reach a wider understanding)
 - Poetic vs. reflexive mode (built on association, rhythm, and pattern vs. shows how documentaries make their claim to truth)
 - Cinéma vérité (life filmed with light equipment; some authors mean pure watching, others a maker who provokes)
-- Reconstruction / reenactment (an openly labeled restaging of a real event)
+- Reconstruction / reenactment (a restaging of a real event; without a label, viewers can take it for real footage)
 - Archive material / archive footage (older recordings reused, and marked when their age matters)
 - Outward transparency (telling the audience which material was generated or altered; inward transparency is the record kept by the team)
 

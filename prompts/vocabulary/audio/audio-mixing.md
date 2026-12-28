@@ -45,7 +45,7 @@
 
 ## Mastering Delivery
 
-- Linear-phase vs. minimum-phase mastering EQ avoiding transient pre-ringing
+- Linear-phase vs. minimum-phase mastering EQ (linear phase can ring before a transient; minimum phase does not, but shifts phase)
 - Micro-dynamics preservation protecting crest factor against over-limiting
 - True-peak brickwall limiting enforcing -1.0 to -2.0 dBTP headroom ceiling
 - Bit-depth reduction using TPDF dither and noise shaping to 16-bit PCM

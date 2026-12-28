@@ -2,6 +2,7 @@
 
 - `TARGET_ARTIFACTS`: `reports, notebooks, and benchmark summaries in scope` (explicit report, notebook, figure, or benchmark paths to audit)
 - `MAX_FINDINGS`: `10` (positive integer cap on deduplicated root-cause findings)
+- `OUTPUT_MODE`: `read-only` (`read-only` — report only; make zero repository edits)
 
 ## Prompt
 

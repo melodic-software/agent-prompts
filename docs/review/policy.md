@@ -4,7 +4,7 @@ Repository-specific review policy for `melodic-software/agent-prompts` (public v
 
 ## Risk
 
-- **Prompt-injection and untrusted verbatim isolation:** Keep `tasks/*/verbatim.md` strictly isolated from agent-consumed `prompts/` and starters so third-party verbatim captures cannot smuggle instructions into reusable operating prompts.
+- **Prompt-injection and untrusted verbatim isolation:** Never copy or link `tasks/*/verbatim.md` text from agent-consumed `prompts/` or starters, except the link in `starters/remote-fetch-task.md`, so third-party verbatim captures cannot smuggle instructions into reusable operating prompts.
 - **Static web app and Pages security:** Keep `web/` strictly client-side with zero server state, no unsafe HTML injection when rendering Markdown previews, and safe handling of optional read-only `OPT_IN_ORG_PROFILE_URL` fetches. Keep `.github/workflows/release-deploy-pages.yml` pinned and scoped to `main`.
 - **Public org-neutrality:** Never leak private repository references, personal machine paths, or internal credentials into prompts, adapters, guides, or web assets.
 

@@ -45,7 +45,7 @@
 - CLDR list formatting and locale-aware collation (sorting)
 - Locale-sensitive search normalization (cautious diacritic folding preserving locale-distinct letters)
 - CLDR cardinal and ordinal grammatical plural categories (zero, one, two, few, many, other)
-- Unicode MessageFormat 2 grammatical inflection and parameterization (LDML; gender, case, plural, ordinal; zero string concatenation)
+- Unicode MessageFormat 2 variant selection and parameterization (LDML; gender, case, plural, ordinal; zero string concatenation)
 
 ## Cultural Neutrality
 

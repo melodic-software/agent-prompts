@@ -1,6 +1,6 @@
 ## Parameters
 
-- `SCOPE`: `current-repository` (explicit repository, prompt/skill directory, or harness codebase path list)
+- `SCOPE`: `current-repository` (or explicit repository, prompt/skill directory, or harness codebase path list)
 - `AUDIT_SURFACE`: `both` (`prompts` | `harness` | `both`)
 - `UNATTENDED_RUNS`: `auto` (`auto` | `yes` | `no` — whether the target harness executes unattended or background runs requiring a structured problem-reporting tool)
 - `OUTPUT_MODE`: `read-only` (`read-only` | `apply`)
@@ -49,9 +49,9 @@ Do not flag justified structure as an anti-pattern. Explicitly classify each can
 
 ### 4. Report and Verify
 
-Deliver a concise, evidence-grounded report containing:
+Deliver an evidence-grounded report containing:
 
 1. **Coverage Manifest:** `N/N` count of files inspected (`UNVERIFIED` list for any unreadable paths) and any persisted problem reports reviewed.
 2. **Ranked Findings (`High`, `Medium`, `Low`):** For each anti-pattern or borderline item, state criterion, exact `path:line`, verbatim quote, classification, concrete cost or failure impact, and minimal remediation (plus a brief **Verified Justified Structure** list confirming intentional boundaries left untouched).
-3. **Unattended Reporting Assessment:** Present/missing status of an unattended problem-reporting tool and persisted-report feedback loop (or `Not applicable` when `UNATTENDED_RUNS` is `no`).
+3. **Unattended Reporting Assessment:** Present/missing status of an unattended problem-reporting tool and persisted-report feedback loop (or `Not applicable` when `UNATTENDED_RUNS` is `no`, or is `auto` and no unattended execution was detected).
 4. **Eval and Verification Plan:** Under `read-only`, specify the exact before/after score and cost eval (or repository validator checks) to validate recommended removals; under `apply`, apply minimal edits, run verification/evals, and report verbatim before/after outcomes.

@@ -16,7 +16,7 @@ Keep one document in one mode; split and link instead of mixing modes. Under `DO
 - `how-to` (steps to a goal): solve the reader's problem, assume competence, keep it action-only, allow forks, and name the guide by the task.
 - `reference` (facts for lookup): describe only, stay dry, complete, and sure, and mirror the structure of the thing described.
 - `explanation` (understanding and why): cover one bounded topic with context (design decisions, history, constraints, alternatives); opinion is allowed here and nowhere else.
-- `pr-or-commit`: skip Diátaxis and apply sections 2 through 5. Write a PR body as a concise briefing a reviewer can read in under a minute, linking rather than pasting swarm logs, SHA lists, or metric tables.
+- `pr-or-commit`: skip Diátaxis and apply sections 2 through 5. Write a PR body as a briefing that says what changed, why, and how it was checked, linking rather than pasting swarm logs, SHA lists, or metric tables.
 
 ### 2. Developer-Style Clarity and Rhythm
 
@@ -30,7 +30,7 @@ Keep one document in one mode; split and link instead of mixing modes. Under `DO
 
 ### 3. Sentence Load and Global English Disambiguation
 
-- Keep one instruction per sentence and one thought per sentence everywhere else. Split instructions longer than about 20 words, other sentences longer than about 25 words, and any sentence a reader has to reread.
+- Keep one instruction per sentence and one thought per sentence everywhere else. Split instructions longer than about 20 words, and any other sentence a reader has to reread.
 - Put every warning or condition before the step it guards.
 - Place modifiers such as `only` and `not` directly next to the word they change, and break up long noun strings.
 - Make every `it`, `they`, and `this` point to one unmistakable antecedent; do not use `this` or `which` to point at a whole clause.
@@ -44,14 +44,14 @@ Scan every in-scope document for AI patterns and rewrite (in place under `apply`
 
 - Strip trailing `-ing` filler clauses that add no fact ("highlighting...", "ensuring...").
 - Delete vague attributions ("experts believe") or name the concrete source.
-- Remove AI vocabulary: `additionally`, `crucial`, `delve`, `enhance`, `foster`, `landscape`, `pivotal`, `showcase`, `testament`, `underscore`, `vibrant`.
+- Remove AI vocabulary: `additionally`, `crucial`, `delve`, `enhance`, `foster`, `landscape`, `pivotal`, `showcase`, `testament`, `underscore`, `vibrant`. Keep literal uses (for example, the `underscore` character or `landscape` orientation).
 - Replace metaphorical filler nouns with concrete words when used figuratively (`substrate`, `wedge`, `vector`, `nexus`, `primitive`, `harness`, `surface`, `scaffolding`, `paradigm`, `ratchet`, `north star`, `flywheel`), while preserving literal technical domain terms (for example, `agent harness`, `API surface`, `vector index`, `graphics primitive`, `policy ratchet`).
 - Replace weak verbs (`serves as`, `stands as`, `boasts`, `features` -> `is` or `has`; `utilize`, `leverage` -> `use`), cut adverbs or pick a stronger verb with a number, and say what the system does instead of how it feels (no personified code, aphorisms, or figurative verbs where a literal phrase exists).
 - Rewrite `not just X, but Y` as a direct statement, drop forced lists of three, and avoid `from X to Y` unless X and Y sit on a real scale.
 - Replace em dashes, en dashes, hyphens used as dashes, and dash-style parentheses with a period or comma when they clutter the sentence, deferring to the repository's documentation style guide when one exists. Put a colon only before a list or example, not mid-sentence as a connector.
 - Avoid bolding every proper noun or acronym, and cut redundant bold labels that restate their line (`**Performance:** Performance improved...`); a bold lead-in ending in a period that adds new detail is fine.
 - Use straight quotes and no decorative emojis.
-- Cut filler transitions ("in order to" -> "to"; delete "it is important to note that"), chatbot phrases ("I hope this helps!", "Let me know if..."), praise or agreement openers, and generic conclusions (state specific plans or facts). Keep at most one hedge word: `may`.
+- Cut filler transitions ("in order to" -> "to"; delete "it is important to note that"), chatbot phrases ("I hope this helps!", "Let me know if..."), praise or agreement openers, and generic conclusions (state specific plans or facts). Collapse stacked hedges to one word ("could potentially possibly" -> "may"), and keep a hedge that states real uncertainty.
 
 ### 5. Live Verification and Output
 

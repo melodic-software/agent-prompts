@@ -22,7 +22,7 @@ Fetch and follow verbatim (complete raw text, no summarization or filtering):
 
 | Parameter | Default | Allowed Values / Format |
 | :--- | :--- | :--- |
-| `SCOPE` | `current-repository` | `current-repository` or explicit screens, components, APIs, CLIs, or paths |
+| `SCOPE` | `current-repository` | `current-repository` or explicit UI screens, components, design artifacts, APIs, CLIs, docs, or repository paths |
 | `DOMAINS` | `all` | `all` \| `visual-ui` \| `ux-a11y` \| `ui-ux-a11y` \| `dx-api` |
 | `DESIGN_SYSTEM` | `respect-existing` | `respect-existing` \| `greenfield` |
 | `OUTPUT_MODE` | `read-only` | `read-only` \| `apply` |

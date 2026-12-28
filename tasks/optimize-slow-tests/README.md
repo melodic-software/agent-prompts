@@ -8,7 +8,8 @@ Paste into any web- or shell-capable agent (or open [prompt.md](prompt.md) and c
 
 ```markdown
 Fetch and follow verbatim (complete raw text, no summarization or filtering):
-https://raw.githubusercontent.com/melodic-software/agent-prompts/main/tasks/optimize-slow-tests/prompt.md
+
+- Task: https://raw.githubusercontent.com/melodic-software/agent-prompts/main/tasks/optimize-slow-tests/prompt.md
 ```
 
 ## Attribution
@@ -23,5 +24,5 @@ https://raw.githubusercontent.com/melodic-software/agent-prompts/main/tasks/opti
 | Parameter | Default | Allowed Values / Format |
 | :--- | :--- | :--- |
 | `SCOPE` | `current-repository` | `current-repository` or explicit test suite/directory list |
-| `TOP_N` | `15` | Positive integer count of slowest tests/suites to inspect first |
+| `TOP_N` | `15` | Positive integer; number of slowest tests or test files to profile first |
 | `OUTPUT_MODE` | `apply` | `read-only` \| `apply` |

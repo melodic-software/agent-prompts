@@ -24,13 +24,13 @@ Fetch and follow verbatim (complete raw text, no summarization or filtering):
 
 | Parameter | Default | Allowed Values / Format |
 | :--- | :--- | :--- |
-| `SCOPE` | `current-repository` | `current-repository` or explicit path/directory list |
-| `TASK_COUNT` | `1-2` | Positive integer or small range of representative real tasks |
-| `REPLICATES` | `3` | Positive integer (`>= 3` recommended for median stability) |
-| `PRUNE_RULE` | `drop the larger text set unless its median beats the smaller set by at least 2 points with no probe regressions` | Pre-registered numeric/objective decision threshold |
+| `SCOPE` | `current-repository` | `current-repository` or explicit repository/path list |
+| `TASK_COUNT` | `1-2` | Positive integer or small range; representative real tasks from the target repository |
+| `REPLICATES` | `3` | Positive integer; fresh isolated runs per condition; `>= 3` recommended for median stability |
+| `PRUNE_RULE` | `drop the larger text set unless its median beats the smaller set by at least 2 points with no probe regressions` | Pre-registered numeric or objective decision threshold |
 | `CONDITIONS` | `A: full current instructions/skills \| B: domain-only instructions \| C: minimal root instructions only (0 skills/extra docs)` | Ordered ablation arms differing strictly in the text under test |
 | `OUTPUT_MODE` | `read-only` | `read-only` \| `apply` |
-| `HARNESS_OVERLAY` | `auto` | `auto` \| `none` \| explicit `harnesses/<slug>.md` path or URL |
+| `HARNESS_OVERLAY` | `auto` | `auto` \| `none` \| explicit overlay path or URL |
 
 ## Execution Notes
 
@@ -44,5 +44,5 @@ Load the matching overlay alongside [prompt.md](prompt.md) to bind runtime-speci
 | Harness | Overlay | Native Capabilities Bound |
 | :--- | :--- | :--- |
 | Antigravity | [harnesses/antigravity.md](harnesses/antigravity.md) | `run_workflow` branch clones (avoiding `/swarm` for replicates), `.agents/rules/` parity, local `ablate-agent-text` skill, workspace-scoped transcript audit paths |
-| Claude Code | [harnesses/claude-code.md](harnesses/claude-code.md) | `CLAUDE.md` / `.claude/rules/` / `.claude/skills/` inventory, sanitized isolated git worktrees, workspace-scoped `.jsonl` transcript audits, fresh-session blinded judge |
+| Claude Code | [harnesses/claude-code.md](harnesses/claude-code.md) | `CLAUDE.md` / `.claude/rules/` / `.claude/skills/` inventory, sanitized isolated clones, workspace-scoped `.jsonl` transcript audits, fresh-session blinded judge |
 | Cursor | [harnesses/cursor.md](harnesses/cursor.md) | `.cursor/rules/*.mdc` (`alwaysApply`/`globs`) and `.cursor/skills/` inventory, sanitized isolated worktrees or background agents, workspace-scoped `agent-transcripts/` audits |

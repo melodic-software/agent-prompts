@@ -9,4 +9,4 @@ Audit the test suite in `SCOPE` and delete low-value tests. Do not rewrite low-v
 
 - **Targets:** Brittle snapshots, "renders without crashing" smoke stubs, static copy or CSS class-name checks, "was it called" mock-wiring assertions without observable behavior proof, over-mocked tautological tests, tests of trivial getters/wiring, and duplicate tests covering the same path.
 - **Survival rule:** For each remaining test, name the specific regression or bug it would catch. If you cannot name one, delete it (or flag it for deletion under `read-only`).
-- **Proof:** Run the test suite before and after and report verbatim before/after test count, pass status, and runtime.
+- **Proof:** Under `apply`, run the test suite before and after and report verbatim before/after test count, pass status, and runtime; under `read-only`, run it once and report the baseline.

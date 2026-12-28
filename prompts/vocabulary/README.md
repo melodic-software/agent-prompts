@@ -5,12 +5,13 @@ Atomic domain term lists organized into 18 bounded contexts across four macro fa
 ## Usage
 
 - **Guided lifecycle flows:** Start with `## Guided Flows` below (backed by `flows/README.md`) for end-to-end projects moving from discovery through a cheap throwaway Pre-Vis alignment gate to production and operations.
-- **Three-hop progressive disclosure:** Pick 1–3 relevant domains from `## Domains`, open only those `<domain>/README.md` sub-indexes to filter slices by `Scope` and `When to Load`, and fetch only the matched `<slug>.md` files.
+- **Three-hop progressive disclosure:** Pick 1–3 relevant domains from `## Domains` (or one preset, which may span more), open only those `<domain>/README.md` sub-indexes to filter slices by `Scope` and `When to Load`, and fetch only the matched `<slug>.md` files.
 - **Cross-domain traversal:** Follow `Related` slugs in each domain sub-index across boundaries without bulk-loading unrelated folders.
 - **Precision hooks, not checklists:** Apply only concepts that solve a real constraint at the task's scale and criticality.
 - **Brownfield alignment by default:** Follow established design systems, architectures, and local ubiquitous-language glossaries first; challenge established patterns only when live evidence proves migration value outweighs cost.
-- **Canonical ordering:** Keep domain sub-indexes and atomic slices ordered conceptually—Macro → Micro and foundational → applied → guardrails (preserving canonical models such as POUR and lifecycle stages)—rather than alphabetically; reserve alphabetical ordering for flat lookup registries and optional UI sort controls.
-- **Path resolution:** Resolve slices relative to this index: `prompts/vocabulary/<domain>/<slug>.md` locally or `<PROMPTS_BASE_URL>/vocabulary/<domain>/<slug>.md` when fetching remotely.
+- **Ambiguous terms:** Where a gloss says to ask, look first in reference images, style guides, and existing assets; ask the user only when they do not settle it.
+- **Canonical ordering (only when maintaining this vocabulary or its web UI):** Keep domain sub-indexes and atomic slices ordered conceptually—Macro → Micro and foundational → applied → guardrails (preserving canonical models such as POUR and lifecycle stages)—rather than alphabetically; reserve alphabetical ordering for flat lookup registries and optional UI sort controls.
+- **Path resolution:** Slices live at `prompts/vocabulary/<domain>/<slug>.md` locally or `<PROMPTS_BASE_URL>/vocabulary/<domain>/<slug>.md` when fetching remotely. Preset and `Related` slugs omit the domain; each slug exists in one domain only, so find its folder by filename search locally or in the likeliest domain sub-index remotely, rather than guessing a URL.
 
 ## Domains
 

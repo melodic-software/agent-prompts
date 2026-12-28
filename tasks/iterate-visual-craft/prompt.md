@@ -27,7 +27,7 @@ Lock `EXECUTION_BUDGET` upfront so rendering, geometry, animation, and UI choice
 - **`interactive web`:** prioritize smooth layout, paint, typography, responsive viewports, and accessible interaction states without layout shift or jank.
 - **`offline quality-first render`:** prioritize physical and perceptual fidelity, lighting accuracy, and detail over interactive frame rate.
 
-When `OUTPUT_MODE` is `apply`, build a rough but complete end-to-end vertical pass first—establishing silhouette, composition, lighting hierarchy, and core interaction—before investing in secondary polish. When `OUTPUT_MODE` is `report-only`, skip authoring and evaluate the existing deliverable directly against `EXECUTION_BUDGET`.
+When `OUTPUT_MODE` is `apply` and `TARGET_DELIVERABLE` does not exist yet, build a rough but complete end-to-end vertical pass first—establishing silhouette, composition, lighting hierarchy, and core interaction—before investing in secondary polish. When it already exists, start from its current state. When `OUTPUT_MODE` is `report-only`, skip authoring and evaluate the existing deliverable directly against `EXECUTION_BUDGET`.
 
 ### 3. Live Visual Inspection
 
@@ -44,11 +44,11 @@ Treat the working state as a draft. Execute up to `MAX_CRITIQUE_ROUNDS` bounded 
 1. **Snapshot baseline:** capture labeled baseline frames or recordings (and record the clean baseline code/asset state when `OUTPUT_MODE` is `apply`).
 2. **Fresh-context critique:** dispatch a fresh, uncontaminated subagent reviewer—without author rationale or implementation excuses—to inspect the rendered captures and interactive behavior like a picky domain specialist and list concrete, prioritized flaws.
 3. **Focused polish pass:** when `OUTPUT_MODE` is `apply`, implement one tightly scoped polish pass addressing the highest-impact critique items without violating `EXECUTION_BUDGET` or disturbing unmarked elements (when `OUTPUT_MODE` is `report-only`, stop here and emit the prioritized critique plus concrete remediation plan).
-4. **Blind A/B comparison (`OUTPUT_MODE: apply`):** capture updated frames under identical camera, viewport, and seed conditions and compare baseline vs. candidate blindly; keep the revision only if it demonstrably beats the baseline without performance or correctness regressions—otherwise revert to the baseline and stop early.
+4. **Blind A/B comparison (`OUTPUT_MODE: apply`):** capture updated frames under identical camera, viewport, and seed conditions and have a fresh reviewer compare them without knowing which is the baseline; keep the revision only if it demonstrably beats the baseline without performance or correctness regressions—otherwise revert to the baseline and stop early.
 
 ### 5. Evidence Report
 
-Conclude with a concise, factual report covering:
+Conclude with a factual report covering:
 
 - Locked `EXECUTION_BUDGET`, active `OUTPUT_MODE`, and any cross-source reference contradictions identified in Step 1.
 - Each critique round run (accepted, reverted, or report-only) with before/after visual evidence and performance or liveness proof.

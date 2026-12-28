@@ -2,7 +2,7 @@
 
 - `SCOPE`: `current-repository` (or explicit directory/module list)
 - `HISTORY_WINDOW`: `last-50-commits-and-recent-prs` (commit range, PR window, or review history scope)
-- `MIN_OCCURRENCES`: `2` (minimum repeated occurrences to count as a mistake class)
+- `MIN_OCCURRENCES`: `2` (positive integer; minimum repeated occurrences to count as a mistake class)
 - `OUTPUT_MODE`: `read-only` (`read-only` | `apply`)
 
 ## Prompt

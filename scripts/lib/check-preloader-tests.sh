@@ -4,7 +4,7 @@ copy_validator_without_preloader() {
   local dir="$1" src_bin="$2" src_scripts="$3" src_root="$4"
   mkdir -p "$dir/bin/lib"
   cp "$src_bin" "$dir/bin/check-prompts.sh"
-  cp "$src_scripts/lib/"check-{common,starters,kernel,isolation}.sh "$src_scripts/lib/awk-common.awk" "$dir/bin/lib/"
+  cp "$src_scripts/lib/"check-{common,starters,kernel,copies,isolation}.sh "$src_scripts/lib/awk-common.awk" "$dir/bin/lib/"
   cp "$src_root/prompts/taxonomy.json" "$dir/prompts/taxonomy.json"
 }
 

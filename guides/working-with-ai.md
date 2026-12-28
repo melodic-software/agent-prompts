@@ -21,9 +21,9 @@ Do not treat an agent session as an anonymous dumping ground for unrelated reque
 
 ### 2. Default to one capable agent loading skills on demand; split only for isolation
 
-A single capable agent that loads domain skills and context on demand outperforms fixed org-chart specialist handoffs on coupled work—avoiding duplicate file lookups, fragmented context, and coordination tax. Split into a separate session or sub-agent only when isolation earns its cost: read-only exploration that would pollute main context, strictly disjoint parallel writes, or author-independent final verification.
+A single capable agent that loads domain skills and context on demand outperforms fixed org-chart specialist handoffs on coupled work—avoiding duplicate file lookups, fragmented context, and coordination tax. Split into a separate session or sub-agent only when isolation earns its cost: read-only exploration that would pollute main context, strictly disjoint parallel writes, or one independent review of finished security-sensitive or hard-to-reverse work.
 
-**Operator takeaway:** Keep coupled work in one main loop with on-demand skills; use fresh contexts specifically for parallel disjoint tracks or independent final verification so the author does not grade high-risk work alone.
+**Operator takeaway:** Keep coupled work in one main loop with on-demand skills; use fresh contexts specifically for parallel disjoint tracks or one independent review of high-risk work, so its author does not grade it alone.
 
 ### 3. Delegate research instead of doing it yourself
 
@@ -73,7 +73,7 @@ Tell the agent what fails in production if a detail goes wrong (data loss, broke
 
 ### 10. Ask for compressed answers when context gets noisy
 
-Long threads accumulate stale logs, superseded plans, and verbose explanations that bury the signal. Explicitly ask for tightly compressed output—bulleted deltas, exact file paths, concrete numbers, and blockers only—whenever a conversation grows long or noisy.
+Long threads accumulate stale logs, superseded plans, and verbose explanations that bury the signal. When a conversation grows long or noisy, ask for only what you need next: what changed, exact file paths, key numbers, and blockers, in full sentences.
 
 **Operator takeaway:** Compression restores readability for you and preserves attention budget for the agent.
 
@@ -83,11 +83,11 @@ Reserve maximum-effort or frontier reasoning tiers for genuinely hard tasks: sub
 
 **Operator takeaway:** Match model capability and reasoning budget to task complexity; script zero-judgment chores outright.
 
-### 12. Use calm, high-standards ("calm rage") prompting to surface sharper corrections
+### 12. Name the defect and the bar, calmly
 
-When an agent cuts corners, rationalizes a partial fix, or delivers sloppy work, do not accept mediocrity or vent aimlessly. If work looks shallow rather than careless, check whether raising the runtime reasoning-effort level fixes it before escalating prompt tone; when standards genuinely slip, deliver calm, direct, uncompromising feedback naming the exact defect, rejecting weak excuses, stating the required engineering bar, and insisting on root-cause resolution.
+When an agent cuts corners, rationalizes a partial fix, or delivers sloppy work, do not accept it or vent. If work looks shallow rather than careless, check whether raising the runtime reasoning-effort level fixes it before escalating prompt tone; when standards genuinely slip, calmly name the exact defect, state the required bar, and ask for a root-cause fix.
 
-**Operator takeaway:** Firm, specific, unemotional pushback consistently snaps agents out of sycophantic shortcuts into rigorous engineering.
+**Operator takeaway:** A named defect and a clear bar give the agent something to fix; pressure does not.
 
 ### 13. Scope feedback tightly — or replace a drifting agent with a fresh one
 
@@ -129,9 +129,9 @@ Mechanical build and unit checks prove code compiles, not that the product works
 
 ## Session Continuity and Voice
 
-### 19. End every session with a concise handoff note
+### 19. Leave a handoff note when work stops unfinished
 
-Before closing a working session—or whenever switching threads—have the agent write a compact handoff capturing active branch/worktree, modified files, verified checks, open blockers, settled decisions, and the exact next action. Persist it in a tracked doc, issue, or local scratch note rather than leaving it trapped in scrollback.
+When you pause unfinished work or switch threads, have the agent write a handoff capturing the goal, active branch/worktree, modified files, verified checks, open blockers, settled decisions, rejected approaches, and the exact next action. Persist it in a tracked doc, issue, or local scratch note rather than leaving it trapped in scrollback.
 
 **Operator takeaway:** Durable handoff notes make every fresh session pick up cleanly without expensive rediscovery.
 

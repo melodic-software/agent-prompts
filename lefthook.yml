@@ -14,5 +14,5 @@ pre-commit:
   parallel: true
   commands:
     check-prompts:
-      glob: "{prompts,adapters,starters,tasks,guides}/**/*.md"
+      glob: "{prompts,adapters,starters,tasks,guides}/**/*.{md,json}"
       run: bash scripts/check-prompts.sh

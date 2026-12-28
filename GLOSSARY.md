@@ -5,8 +5,9 @@ Repository-local ubiquitous language for `agent-prompts`.
 ## Adapter
 
 Optional single-runtime discovery binding under `adapters/<slug>.md` operating
-at precedence rank 3. Each adapter stays vendor-isolated and points to official
-upstream docs without duplicating the shared discovery contract in
+at precedence rank 3. Each adapter stays vendor-isolated, restates briefly the
+discovery rules its runtime needs (agents do not load the catalog), and points
+to official upstream docs. The full contract for authors is in
 [`adapters/README.md`](adapters/README.md).
 
 ## Capability

@@ -23,11 +23,12 @@ Fetch and follow verbatim (complete raw text, no summarization or filtering):
 
 | Parameter | Default | Allowed Values / Format |
 | :--- | :--- | :--- |
-| `PROJECT_BRIEF` | `current-repository` | `current-repository`, file/path list, or pasted project brief / specification |
-| `DOMAINS` | `auto` | `auto` or comma-separated domain slugs (e.g., `design, ux`, `games, graphics, audio`) |
-| `SCOPE_CONSTRAINTS` | `none` | `none` or explicit platform, stack, genre, or exclusion constraints (e.g., `2D web, no XR`) |
+| `PROJECT_BRIEF` | `current-repository` | Target repository, file/path list, architecture doc, or pasted project brief |
+| `DOMAINS` | `auto` | `auto` or comma-separated domain folder slugs such as `design, ux` or `games, graphics, audio` |
+| `SCOPE_CONSTRAINTS` | `none` | `none` or explicit platform, stack, genre, or exclusion constraints such as `2D web, no XR` |
 | `MODE` | `single-session` | `single-session` \| `multi-agent-packages` |
-| `MAX_SLICES_PER_PACKAGE` | `6` | Positive integer cap per selected package (e.g., `4`, `6`, `8`) |
+| `MAX_SLICES_PER_PACKAGE` | `6` | Positive integer; maximum vocabulary slices per selected package |
+| `OUTPUT_MODE` | `read-only` | `read-only` |
 
 ## Execution Notes
 

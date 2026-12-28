@@ -17,9 +17,9 @@ at most one matching `adapters/<slug>.md` alongside `prompts/ROOT.md`.
 ## Enabling an Adapter
 
 1. **Remote paste:** Include the raw adapter URL in the compact remote-fetch
-   opener, or under `## Loading` in `prompts/ROOT.md` set **Prompts base**
-   (`<PROMPTS_BASE_URL>`) to the hosted `prompts/` URL and **Harness adapter**
-   (`<HARNESS_ADAPTER>`) to the raw adapter URL (for example,
+   opener, or on the **Base/Adapter** line under `## Loading` in
+   `prompts/ROOT.md` set `<PROMPTS_BASE_URL>` to the hosted `prompts/` URL and
+   `<HARNESS_ADAPTER>` to the raw adapter URL (for example,
    `https://<raw-host>/<owner>/<repo>/<ref>/adapters/<slug>.md`; leave unset
    for portable mode).
 2. **Local mount:** Attach `prompts/ROOT.md` plus the matching
@@ -57,6 +57,6 @@ filename) and verify every contract rule before adding a row above:
 - **Strict isolation:** Name only the target harness family (zero cross-vendor
   mentions), include zero `.md` links (`chains = 0`), and exclude personal,
   organization, repository, operating-system, and host-path literals.
-- **Lean size and prose:** Target 15–26 lines (validator notice above 100
-  lines; strictly under 100 lines without a table of contents) and omit
-  all-caps emphasis markers.
+- **Lean size and prose:** Target 15–26 lines (above 100 lines the validator
+  prints a notice and requires a table of contents) and omit all-caps emphasis
+  markers.

@@ -46,7 +46,7 @@
 - Partial segments / live edge / DVR sliding window
 - Common encryption / CENC and DRM key rotation
 - Server-side ad insertion / SSAI with SCTE-35 splice markers
-- Timed-text and caption standards (WebVTT, TTML, CEA-708)
+- Timed-text and caption standards (WebVTT, TTML, CTA-708 / CEA-708)
 
 ## Media Timing
 
@@ -62,6 +62,6 @@
 - Low-latency ingest and egress protocols (SRT, WHIP / WHEP)
 - Jitter buffer
 - Forward error correction / FEC
-- NACK / PLI / FIR keyframe recovery
+- NACK vs. PLI / FIR (reports lost packets, which may be resent vs. reports a damaged picture, or requires a full keyframe)
 - Simulcast vs. scalable video coding / SVC
 - Bandwidth estimation / congestion control

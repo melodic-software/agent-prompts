@@ -1,9 +1,10 @@
 #!/usr/bin/env node
 // Why: the starter and card are generated from kernel.json so the rules have one authority.
-import { existsSync, readFileSync, writeFileSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 import { join, resolve } from "node:path";
 import { pathToFileURL } from "node:url";
-import { parseArgs } from "node:util";
+
+import { runRenderer, syncOutputs } from "./lib/renderer.mjs";
 
 const ANNOTATIONS = new Set(["$schema", "title"]);
 const KEYWORDS = new Set([
@@ -27,6 +28,7 @@ const TYPES = {
   integer: Number.isInteger,
   boolean: (v) => typeof v === "boolean",
 };
+const SCRIPT = "tools/render-kernel.mjs";
 const TASK_FOOTER = ["## Task", "", "<your task, goal, or question>"];
 
 function validateScalars(value, schema, bad) {
@@ -117,7 +119,7 @@ function contractErrors(kernel, repoRoot, size) {
   return errors;
 }
 
-export function run({ promptsDir, startersDir, write = false }) {
+export function run({ promptsDir, startersDir, write = false, fix = `node ${SCRIPT} --write` }) {
   const readJson = (name) => JSON.parse(readFileSync(join(promptsDir, name), "utf8"));
   const kernel = readJson("kernel.json");
   const schemaErrors = validate(kernel, readJson("kernel.schema.json"));
@@ -126,45 +128,31 @@ export function run({ promptsDir, startersDir, write = false }) {
   const card = renderCard(kernel);
   const size = measure(starter, card);
   const errors = contractErrors(kernel, resolve(promptsDir, ".."), size);
+  const source = "kernel.json";
   const outputs = [
-    [join(startersDir, "engineering-rules.md"), starter],
-    [join(promptsDir, "cards", "engineering-rules.md"), card],
+    { path: join(startersDir, "engineering-rules.md"), text: starter, source },
+    { path: join(promptsDir, "cards", "engineering-rules.md"), text: card, source },
   ];
   if (errors.length === 0) {
-    for (const [path, text] of outputs) {
-      if (write) writeFileSync(path, text);
-      else if (!existsSync(path) || readFileSync(path, "utf8") !== text) {
-        errors.push(`${path} drifted from kernel.json (Fix: node tools/render-kernel.mjs --write)`);
-      }
-    }
+    errors.push(...syncOutputs(outputs, { write, fix }));
   }
-  return { errors, size };
+  const summary = `kernel\tbytes=${size.bytes}\tlines=${size.lines}\treanchor_bytes=${size.reanchorBytes}`;
+  return { errors, size, summary };
 }
 
 function main() {
-  const { values } = parseArgs({
+  runRenderer({
+    script: SCRIPT,
     options: {
-      check: { type: "boolean" },
-      write: { type: "boolean" },
       "prompts-dir": { type: "string", default: "prompts" },
       "starters-dir": { type: "string" },
     },
+    run: (values) => {
+      const promptsDir = values["prompts-dir"];
+      const startersDir = values["starters-dir"] ?? join(promptsDir, "..", "starters");
+      return run({ promptsDir, startersDir, write: values.write, fix: values.fix });
+    },
   });
-  if (values.check && values.write) {
-    process.stderr.write("Choose either --check or --write.\n");
-    process.exitCode = 1;
-    return;
-  }
-  const promptsDir = values["prompts-dir"];
-  const startersDir = values["starters-dir"] ?? join(promptsDir, "..", "starters");
-  const { errors, size } = run({ promptsDir, startersDir, write: values.write });
-  for (const error of errors) process.stderr.write(`${error}\n`);
-  if (size) {
-    process.stdout.write(
-      `kernel\tbytes=${size.bytes}\tlines=${size.lines}\treanchor_bytes=${size.reanchorBytes}\n`,
-    );
-  }
-  process.exitCode = errors.length === 0 ? 0 : 1;
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) main();

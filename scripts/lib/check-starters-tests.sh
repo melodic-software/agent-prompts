@@ -32,13 +32,13 @@ test_standalone_universal_ask_first_stops() {
   dir="$(run_case_dir standalone-missing-stop)"
   delete_lines_containing "$dir/starters/standalone-universal.md" 'External posts or installing host tools.'
   assert_fail_match "standalone-universal.md missing a ROOT.md Ask First stop fails" \
-    "missing Ask First stop from .*ROOT.md: - External posts or installing host tools." \
+    "standalone-universal.md drifted from .*ROOT.md.*Fix:" \
     --prompts-dir "$dir/prompts"
 
   dir="$(run_case_dir standalone-reworded-stop)"
   replace_literal_in_file "$dir/starters/standalone-universal.md" 'outside task scope.' 'when they seem risky.'
   assert_fail_match "standalone-universal.md rewording a ROOT.md Ask First stop fails" \
-    "missing Ask First stop from .*ROOT.md: - Destructive actions outside task scope." \
+    "standalone-universal.md drifted from .*ROOT.md.*Fix:" \
     --prompts-dir "$dir/prompts"
 
   dir="$(run_case_dir root-without-stops)"
@@ -51,7 +51,7 @@ test_standalone_universal_ask_first_stops() {
   dir="$(run_case_dir standalone-core-parity-drift)"
   replace_literal_in_file "$dir/starters/standalone-universal.md" 'Verify live state verbatim.' 'Guess from memory.'
   assert_fail_match "standalone-universal.md drifting from ROOT.md Core Invariants fails" \
-    "Core Invariants \+ Boundaries drifted from" \
+    "standalone-universal.md drifted from .*ROOT.md.*Fix:" \
     --prompts-dir "$dir/prompts"
 
   dir="$(run_case_dir root-missing-core-invariants)"
@@ -59,5 +59,25 @@ test_standalone_universal_ask_first_stops() {
   sync_fixture_self_contained "$dir"
   assert_fail_match "ROOT.md missing Core Invariants heading fails closed" \
     "missing '## Core Invariants' section" \
+    --prompts-dir "$dir/prompts"
+
+  dir="$(run_case_dir ask-first-outside-core)"
+  delete_lines_containing "$dir/prompts/ROOT.md" '### Ask First'
+  printf '\n### Ask First\n\n- Destructive actions outside task scope.\n' >>"$dir/prompts/ROOT.md"
+  sync_fixture_self_contained "$dir"
+  assert_fail_match "Ask First stops outside the copied core rules fail" \
+    "has no Ask First stops in its core rules" \
+    --prompts-dir "$dir/prompts"
+
+  dir="$(run_case_dir standalone-without-separator)"
+  delete_lines_containing "$dir/starters/standalone-universal.md" '---'
+  assert_fail_match "standalone-universal.md without its separator fails" \
+    "standalone-universal.md has no '---' after '## Core Invariants'" \
+    --prompts-dir "$dir/prompts"
+
+  dir="$(run_case_dir self-contained-hand-edit)"
+  replace_literal_in_file "$dir/starters/self-contained.md" 'Fabricate output.' 'Fabricate much.'
+  assert_fail_match "self-contained.md drifting from ROOT.md fails" \
+    "self-contained.md drifted from .*ROOT.md.*Fix:" \
     --prompts-dir "$dir/prompts"
 }

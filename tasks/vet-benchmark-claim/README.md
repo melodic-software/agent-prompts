@@ -22,9 +22,9 @@ Fetch and follow verbatim (complete raw text, no summarization or filtering):
 
 | Parameter | Default | Allowed Values / Format |
 | :--- | :--- | :--- |
-| `CLAIM` | `<state exact speedup, regression, or comparison claim>` | Concrete performance claim sentence to test |
+| `CLAIM` | `<state exact speedup, regression, or comparison claim>` | The concrete claim under test |
 | `BENCHMARK_SCOPE` | `current-repository` | `current-repository` or explicit benchmark script/target path |
-| `RUNS_PER_SIDE` | `5` | Minimum interleaved alternating runs per side (`>= 5` recommended) |
+| `RUNS_PER_SIDE` | `5` | Minimum interleaved alternating runs per side; `>= 5` recommended |
 | `MODE` | `full-vet` | `full-vet` \| `quick-ballpark` |
 
 ## Execution Notes

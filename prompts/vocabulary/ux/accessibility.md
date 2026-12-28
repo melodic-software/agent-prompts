@@ -36,13 +36,13 @@
 - Zero keyboard focus traps
 - Character Key Shortcuts safeguard (disable, remap, or focus-only for single-key shortcuts, WCAG 2.1.4)
 - Logical programmatic and visual focus order
-- Focus Visible and Focus Appearance (visible indicator, WCAG 2.4.7; >=2 CSS px perimeter and >=3:1 contrast change, WCAG 2.4.13)
+- Focus Visible and Focus Appearance (visible indicator, WCAG 2.4.7 AA; area of >=2 CSS px perimeter and >=3:1 change between states, WCAG 2.4.13 AAA)
 - Focus Not Obscured (sticky headers, footers, banners, WCAG 2.4.11)
 - Bypass Blocks (skip-to-main-content links and landmark jumps, WCAG 2.4.1)
 - Descriptive page titles and SPA route-change focus and announcement management (WCAG 2.4.2)
 - Timing adjustable and pause, stop, hide controls (WCAG 2.2.1 and 2.2.2)
 - Photosensitive seizure safety (<=3 flashes/s or below flash threshold, WCAG 2.3.1)
-- Vestibular safety and interaction-animation opt-out (WCAG 2.3.3, `prefers-reduced-motion`)
+- Vestibular safety and interaction-animation opt-out (WCAG 2.3.3 AAA, `prefers-reduced-motion`)
 - Single-pointer alternatives for multipoint and path-based gestures (WCAG 2.5.1)
 - Dragging Movements single-pointer alternative (WCAG 2.5.7)
 - Target Size Minimum and Enhanced (24×24 CSS px or 24 px spacing, WCAG 2.5.8; 44×44 CSS px enhanced, WCAG 2.5.5)
@@ -64,7 +64,7 @@
 
 - Native semantic platform controls first
 - WAI-ARIA Authoring Practices Guide / APG composite widget contracts
-- Logical heading hierarchy (nested ranks without skipped descending levels, WCAG 1.3.1 / 2.4.6)
+- Logical heading hierarchy (no levels skipped going down, as good practice, not a WCAG failure by itself; WCAG 1.3.1 marked-up and 2.4.6 descriptive headings)
 - Landmark regions (`banner`, `navigation`, `main`, `search`, `complementary`, `contentinfo`; unique labels for repeated landmarks or `region`)
 - Programmatic name, role, value, and state
 - Accessible Name and Description computation (AccName: label vs. helper and error description)

@@ -95,7 +95,7 @@ batch_grep_fail() {
 
 check_vendor_leaks_files() {
   local exclude="$1" msg_prefix="$2" icase_re
-  local fix_hint="replace with vendor-agnostic capability wording or move harness-specific detail to adapters/<slug>.md"
+  local fix_hint="replace with vendor-agnostic capability wording or move harness-specific detail to adapters/<slug>.md (for a task, tasks/<task>/harnesses/<slug>.md)"
   shift 2
   (($# > 0)) || return 0
   build_word_vendor_re "$exclude"

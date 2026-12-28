@@ -1,18 +1,8 @@
-FNR == 1 {
-  in_fence = 0
-  in_params = 0
-}
+FNR == 1 { in_fence = 0 }
 /^```/ { in_fence = !in_fence }
 
 {
   if (!in_fence && /^## /) h2[FILENAME]++
-  if ($0 == "## Parameters") {
-    in_params = 1
-  } else if (in_params && /^## /) {
-    in_params = 0
-  } else if (in_params) {
-    printf "P\034%s\034%d\034%s\n", FILENAME, FNR, $0
-  }
   ws = $0
   words[FILENAME] += gsub(/[^[:space:]]+/, "&", ws)
   if (!(FILENAME in emdash_hit) && index($0, emdash) > 0) emdash_hit[FILENAME] = 1

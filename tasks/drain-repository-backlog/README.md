@@ -29,7 +29,7 @@ Fetch and follow verbatim (complete raw text, no summarization or filtering):
 | `WORK_ITEM_FILTER` | `all-workable` | `all-workable` \| `label:<name>` \| `milestone:<name>` \| `ids:<id1,id2>` |
 | `UNCLEAR_ITEM_ACTION` | `interview-first` | `interview-first` \| `skip-and-report` |
 | `DELIVERY_MODE` | `end-to-end` | `end-to-end` \| `ask-before-merge` \| `ask-before-commit` \| `read-only` |
-| `HARNESS_OVERLAY` | `auto` | `auto` \| `none` \| explicit `harnesses/<slug>.md` path or URL |
+| `HARNESS_OVERLAY` | `auto` | `auto` \| `none` \| explicit overlay path or URL |
 
 ## Execution Notes
 
@@ -46,4 +46,4 @@ Load the matching overlay alongside [prompt.md](prompt.md) to bind native interv
 | Harness | Overlay | Native Capabilities Bound |
 | :--- | :--- | :--- |
 | Antigravity | [harnesses/antigravity.md](harnesses/antigravity.md) | `/grill-me` for unclear work items, `/plan`, isolated worktrees, parallel subagents, `/goal` or `/teamwork` recommendations |
-| Claude Code | [harnesses/claude-code.md](harnesses/claude-code.md) | `EnterPlanMode` / `AskUserQuestion` interviews, `/simplify` on large diffs, isolated worktrees (`EnterWorktree`), bundled commit/PR skills |
+| Claude Code | [harnesses/claude-code.md](harnesses/claude-code.md) | `EnterPlanMode` / `AskUserQuestion` interviews, `/simplify` on large diffs, isolated worktrees (`EnterWorktree`), callable commit/PR skills |

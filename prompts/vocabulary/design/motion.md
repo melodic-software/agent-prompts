@@ -54,4 +54,4 @@
 ## Motion Safety
 
 - Reduced-motion equivalents (crossfade or instant state change)
-- Vestibular-trigger avoidance (large-scale zoom, spin, parallax, and rapid strobe motion)
+- Vestibular and flash-trigger avoidance (large-scale zoom, spin, and parallax; for every user, keep flashes at <=3/s or below the flash threshold)

@@ -23,8 +23,8 @@ Fetch and follow verbatim (complete raw text, no summarization or filtering):
 | Parameter | Default | Allowed Values / Format |
 | :--- | :--- | :--- |
 | `RESEARCH_QUESTION` | `<state your research question>` | Specific technical, architectural, or strategic question to investigate |
-| `DECISION_CONTEXT` | `general evaluation` | Decision, constraints, or audience the research informs |
-| `RECENCY_WINDOW` | `current consensus` | `current consensus` or explicit cutoff (e.g., `last 12 months`, `since 2025`) |
+| `DECISION_CONTEXT` | `general evaluation` | Decision, constraints, or audience the synthesis informs |
+| `RECENCY_WINDOW` | `current consensus` | `current consensus` or explicit time cutoff such as `last 12 months` or `since 2025` |
 
 ## Execution Notes
 

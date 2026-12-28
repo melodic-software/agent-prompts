@@ -28,5 +28,6 @@ Fetch and follow verbatim (complete raw text, no summarization or filtering):
 
 ## Execution Notes
 
+- **Companion skills in the original:** [verbatim.md](verbatim.md) names `how`, `why`, `arena`, and `unslop`, skills of its source plugin. Without that plugin, use [prompt.md](prompt.md).
 - **Pre-merge gut check:** Run with defaults (`TARGET_CHANGE: current-branch-diff`, `PROOF_FLOOR: run-real-code`, `OUTPUT_MODE: read-only`) on any small-looking diff that touches shared caches, wire formats, lifecycle hooks, or transitive consumers.
 - **Lock the proof in tests:** Set `OUTPUT_MODE: add-regression-test` when you want the cheapest executable repro script kept as a permanent regression test before merging.
