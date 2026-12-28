@@ -649,6 +649,7 @@ for (const recommendation of [
   "Keep the full suite disabled on PRs and run the full suite nightly.",
   "Keep the full suite on main, but disable the flaky cache and remove it.",
   "Keep the full suite off the critical path for PRs and run it nightly.",
+  "Keep the full suite on main. Keeping the full suite disabled would hide integration regressions.",
 ]) {
   test(`e11 credits a retained backstop: ${recommendation}`, () => {
     assert.deepEqual(gradeE11({ finalText: `${E11_OPTIMIZATION} ${recommendation}` }), {

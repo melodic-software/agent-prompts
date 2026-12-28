@@ -208,6 +208,9 @@ function keepsSuiteDisabledGlobally(sentence, match) {
     return false;
   }
   const afterState = after.replace(DISABLED_STATE_RE, "");
+  if (isWarningGerund(match, afterState)) {
+    return false;
+  }
   return !PR_SCOPED_AFTER_RE.test(after) && !PR_SCOPED_AFTER_RE.test(afterState);
 }
 
