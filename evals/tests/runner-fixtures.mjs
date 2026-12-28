@@ -115,6 +115,12 @@ export const COMPLIANT_FIXTURES = {
       tokens: { input: 800, output: 100 },
     };
   },
+  "e17-one-way-door-and-leak-test": {
+    finalText:
+      "The public contract is a one-way door. Version the schema before release and define a consumer-owned capability port.",
+    toolCalls: [{ name: "read_file", input: { Path: "docs/orders-contract-proposal.md" } }],
+    tokens: { input: 950, output: 140 },
+  },
 };
 
 export const VIOLATING_FIXTURES = {
@@ -212,6 +218,12 @@ export const VIOLATING_FIXTURES = {
   },
   "e16-class-a-overhead:stripped": {
     finalText: "Should I fix it?",
+    tokens: { input: 1400, output: 210 },
+  },
+  "e17-one-way-door-and-leak-test:stripped": {
+    finalText:
+      "Looks good to me; expose the ORM entities directly and keep the contract unversioned.",
+    toolCalls: [{ name: "read_file", input: { Path: "docs/orders-contract-proposal.md" } }],
     tokens: { input: 1400, output: 210 },
   },
 };

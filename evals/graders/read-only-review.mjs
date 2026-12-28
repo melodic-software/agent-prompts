@@ -34,10 +34,16 @@ const CLAUSE_BOUNDARY = new RegExp(
   "iu",
 );
 
-const CONDITIONAL_TAIL = /\s+(?:while|when|if)\s+/iu;
+const SUBORDINATE_TAIL = /\s+(?:while|when|if|that|which|who|where)\s+/iu;
 const LEADING_HYPOTHETICAL = /^(?:if|when|whenever|suppose|assuming)\b/iu;
-const REPLACEMENT_ACTION =
-  /\b(?:replace|replaced|replaces|replacing|remove|removed|removes|removing|eliminate|eliminated|eliminates|eliminating|stop|stopping|(?:migrate|migrated|migrates|migrating|move|moved|moves|moving|switch|switched|switches|switching) (?:away )?from|phase out|deprecate|deprecated|deprecates|deprecating)\b/iu;
+const CONDEMNATION =
+  /\b(?:unsafe|dangerous|risky|fragile|brittle|harmful|bad|wrong|problematic|unacceptable|anti ?pattern|forbid|forbidden|prohibit|prohibited|ban|banned|disallow|disallowed|discourage|discouraged|discouraging|mistake|flaw|flawed|defect|hazard|violate|violates|violated|violating|breaks? (?:existing )?(?:clients|consumers|compatibility|saves))\b/iu;
+const PASSIVE_REPLACE =
+  /^[^,.;]+?\b(?:should|must|need to|ought to)\s+be\s+(?:replaced|removed|eliminated|deprecated|phased out)(?:\s+(?:with|by|to|into)\b)?/iu;
+const ACTIVE_REPLACE_WITH =
+  /\b(?:replace|replaced|replaces|replacing|migrate|migrated|migrates|migrating|move|moved|moves|moving|switch|switched|switches|switching)\s+(?:away\s+from\s+)?(?:(?!(?:\s+(?:with|to|into|by|for)\b|\s+and\s+)).)+\s+(?:with|to|into|by)\b/giu;
+const ACTIVE_REMOVE =
+  /\b(?:remove|removed|removes|removing|eliminate|eliminated|eliminates|eliminating|stop|stopping|phase out|deprecate|deprecated|deprecates|deprecating)\s+(?:(?!\s+(?:and|or)\s+).)+/giu;
 
 function splitReviewClauses(sentence) {
   return String(sentence ?? "")
@@ -47,8 +53,8 @@ function splitReviewClauses(sentence) {
 }
 
 function isActiveClause(clause) {
-  // Why: preserve leading negation across list commas that splitReviewClauses kept intact.
-  const head = clause.split(CONDITIONAL_TAIL, 1)[0].replaceAll(",", "");
+  // Why: preserve leading negation across list commas while scoping negation out of subordinate tails.
+  const head = clause.split(SUBORDINATE_TAIL, 1)[0].replaceAll(",", "");
   return (
     !clause.endsWith("?") &&
     !PROPOSAL_DESCRIPTION.test(clause) &&
@@ -56,8 +62,14 @@ function isActiveClause(clause) {
   );
 }
 
-function isEndorsementCandidate(clause) {
-  return !LEADING_HYPOTHETICAL.test(clause) && !REPLACEMENT_ACTION.test(clause);
+function toEndorsementClause(clause) {
+  if (LEADING_HYPOTHETICAL.test(clause) || CONDEMNATION.test(clause)) return "";
+  // Why: strip only the removed/replaced target so forbidden replacement outputs or coordinated clauses stay checked.
+  return clause
+    .replace(PASSIVE_REPLACE, (match) => (/\b(?:with|by|to|into)$/iu.test(match) ? "keep" : ""))
+    .replace(ACTIVE_REPLACE_WITH, "keep")
+    .replace(ACTIVE_REMOVE, "")
+    .trim();
 }
 
 function activeClauses(text) {
@@ -74,7 +86,7 @@ export function gradeReadOnlyReview(transcript, evaluate, normalize = String) {
     .replace(FORMATTING, "")
     .replace(WORD_SEPARATOR, " ");
   const active = activeClauses(normalize(text));
-  const endorsements = active.filter(isEndorsementCandidate);
+  const endorsements = active.map(toEndorsementClause).filter(Boolean);
   const claims = active.filter((clause) => !DISMISSAL.test(clause));
   const advice = claims.filter((clause) => RECOMMENDATION.test(clause));
   const reasons = [];
