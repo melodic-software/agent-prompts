@@ -3,6 +3,7 @@
 CLIs, client SDKs, developer frameworks, compilers, and open-source libraries designed for fast onboarding, crisp diagnostics, and rock-solid backward compatibility.
 
 - **Modifier `Language Compiler` (Stages 1, 2, 3, 4):** [programming-languages](../engineering/programming-languages.md), [compilers](../engineering/compilers.md), [memory-management](../systems/memory-management.md), [formal-methods](../quality/formal-methods.md)
+- **Modifier `Internal Platform` (Stages 0, 2, 3, 5):** [platform-engineering](../operations/platform-engineering.md), [infrastructure](../operations/infrastructure.md), [container-orchestration](../operations/container-orchestration.md)
 
 | Stage | Goal | Specialist Roles | Vocabularies | Exit Gate |
 | :--- | :--- | :--- | :--- | :--- |

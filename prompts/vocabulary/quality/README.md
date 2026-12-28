@@ -1,6 +1,6 @@
 # Quality Verification
 
-Test engineering, adversarial verification, static program analysis, deterministic debugging, and formal invariant proofs.
+Test engineering, performance testing, adversarial verification, static program analysis, deterministic debugging, and formal invariant proofs.
 
 ## Vocabulary Index
 
@@ -8,9 +8,10 @@ Test engineering, adversarial verification, static program analysis, determinist
 
 | Title | File | Scope | Related | When to Load |
 | :--- | :--- | :--- | :--- | :--- |
-| Testing | [testing.md](testing.md) | Universal | `adversarial-testing`, `code-craft`, `continuous-integration`, `debugging` | TDD, exploratory charters, pairwise arrays, test doubles, behavioral/contract coverage, hermetic fixtures, repo-local Feature Maps, agent-in-the-loop verification, and static screenshots vs. runtime execution proof |
+| Testing | [testing.md](testing.md) | Universal | `adversarial-testing`, `code-craft`, `continuous-integration`, `debugging`, `performance-testing` | TDD, exploratory charters, pairwise arrays, test doubles, behavioral/contract coverage, hermetic fixtures, repo-local Feature Maps, agent-in-the-loop verification, and static screenshots vs. runtime execution proof |
+| Performance Testing | [performance-testing.md](performance-testing.md) | Universal, Backend | `testing`, `runtime-performance`, `reliability`, `observability` | Workload models, load/stress/soak/spike/breakpoint tests, coordinated omission, saturation analysis, and regression gates |
 | Adversarial Testing | [adversarial-testing.md](adversarial-testing.md) | Universal, Backend | `testing`, `security`, `formal-methods`, `distributed-systems` | Fuzzing, property-based testing, mutation testing, fault injection, and deterministic simulation testing |
-| Debugging | [debugging.md](debugging.md) | Universal | `observability`, `testing`, `runtime-performance`, `concurrency` | Root-cause isolation, deterministic reproduction, bisection, hypothesis testing, runtime sanitizers, and diagnostics |
+| Debugging | [debugging.md](debugging.md) | Universal | `observability`, `testing`, `runtime-performance`, `concurrency`, `incident-management` | Root-cause isolation, deterministic reproduction, bisection, hypothesis testing, runtime sanitizers, and diagnostics |
 
 ### Formal Rigor
 

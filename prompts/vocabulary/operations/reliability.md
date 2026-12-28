@@ -13,7 +13,6 @@
 - Production Readiness Reviews / PRR
 - Toil vs. engineering work
 - Empirical baselines over aspirational targets
-- Mean Time to Detect and Mean Time to Mitigate (MTTD, MTTM)
 
 ## Failure Containment
 
@@ -46,8 +45,6 @@
 - Chaos engineering and steady-state hypotheses
 - Fault injection (latency, packet loss, blackout, resource exhaustion)
 - Blast-radius bounding and abort switches
-- GameDays, Wheel of Misfortune, and disaster recovery drills
-- Endurance/soak and breakpoint load profiling
 - Synthetic production canary transactions
 
 ## Disaster Recovery
@@ -57,14 +54,5 @@
 - Warm standby, pilot light, and cold backup
 - Multi-zone vs. multi-region failover and split-brain prevention
 - Automated backup integrity verification and restore drills
+- Disaster recovery failover drills
 - Point-in-time recovery / PITR for data corruption
-
-## Incident Response
-
-- Incident Command System (Commander, Comms, Ops, Scribe)
-- Severity classification and status communication cadence
-- Mitigation-first triage over root-cause-first debugging
-- Operational runbooks
-- Blameless postmortems (contributing factors over human-error blame)
-- Systemic follow-up actions and closure tracking
-- Crash reporting and regression bisection

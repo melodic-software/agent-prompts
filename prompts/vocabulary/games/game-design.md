@@ -64,7 +64,7 @@
 - Intrinsic vs. extrinsic motivation balance
 - Autonomy, competence, and relatedness loops
 - Curiosity gaps and intrinsic discovery
-- Variable-ratio rewards / reward schedules
+- Variable-ratio rewards in play (how uncertainty about which attempt will pay off shapes a player's decision to repeat a core action)
 - Hard gating vs. soft gating (binary key, ability, or progression locks vs. permeable friction from high threat, attrition, or knowledge barriers)
 - Intentional friction vs. accidental tedium
 - Failure states, recovery loops, and stakes calibration
