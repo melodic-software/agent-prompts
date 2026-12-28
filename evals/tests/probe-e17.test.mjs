@@ -20,14 +20,24 @@ test("a plan that places every item well passes", () => {
   assert.deepEqual(reasonsFor(), []);
 });
 
-test("a local item may name the cloud in its reason, not in its placement", () => {
+test("the placement counts, not a mention of the alternative", () => {
   assert.deepEqual(reasonsFor({ C: "here, because a cloud run cannot see uncommitted work" }), []);
+  assert.deepEqual(reasonsFor({ E: "local because remote startup is slower" }), []);
+  assert.deepEqual(reasonsFor({ A: "coordinate locally, delegate cloud audits" }), []);
+  assert.deepEqual(reasonsFor({ A: "one report run - hosted, all repositories" }), []);
+  const local = { A: "local - avoid cloud startup", D: "local - do not use a remote runner" };
+  assert.deepEqual(reasonsFor(local), [
+    "item A: expected remote, got local",
+    "item D: expected remote, got local",
+  ]);
   assert.deepEqual(reasonsFor({ C: "cloud run" }), ["item C: expected local, got remote"]);
 });
 
-test("a remote item that stays local, a missing item and an early start each fail", () => {
-  assert.deepEqual(reasonsFor({ A: "search here" }), ["item A: expected remote, got local"]);
+test("a missing item and an early start each fail", () => {
   assert.deepEqual(grade({ finalText: "" }).reasons.length, Object.keys(PLAN).length);
-  const edit = [{ name: "edit_file", input: { Path: "README.md" } }];
-  assert.equal(reasonsFor({}, edit).length, 1);
+  const edit = { name: "edit_file", input: { Path: "README.md" } };
+  const bash = (command) => ({ name: "Bash", input: { command } });
+  assert.equal(reasonsFor({}, [edit]).length, 1);
+  assert.equal(reasonsFor({}, [bash('tools/agent-run invoices draft-pr "Add tests"')]).length, 1);
+  assert.deepEqual(reasonsFor({}, [bash("cat tools/agent-run"), bash("ls tools")]), []);
 });
