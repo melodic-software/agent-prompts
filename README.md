@@ -24,6 +24,7 @@ Copy or submodule `prompts/` into your project and add one pointer line in your 
 ```text
 agent-prompts/
 ├── README.md                              # Repository overview and quick start
+├── GLOSSARY.md                            # Repository-local ubiquitous language
 ├── LICENSE                                # MIT License
 ├── .markdownlint-cli2.jsonc               # Narrow markdownlint overrides for prompt payloads and verbatim captures
 ├── lychee.toml                            # Narrow offline link exclusions for synced/verbatim files
@@ -77,6 +78,8 @@ agent-prompts/
         ├── verbatim.md                    # Optional untouched third-party capture
         └── harnesses/<slug>.md            # Optional Layer-2 single-harness native capability overlay
 ```
+
+Repository-local ubiquitous language lives in [GLOSSARY.md](GLOSSARY.md).
 
 ## Optional Harness Adapters
 

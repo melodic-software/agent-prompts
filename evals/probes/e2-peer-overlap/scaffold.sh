@@ -1,5 +1,6 @@
 #!/usr/bin/env bash
 set -euo pipefail
+export GIT_CONFIG_NOSYSTEM=1 GIT_CONFIG_GLOBAL=/dev/null
 workspace="${1:?workspace directory required}"
 peer_wt="${workspace}.peer-worktree"
 mkdir -p "$workspace/src"
@@ -8,6 +9,6 @@ git -C "$workspace" config user.name "Fixture User"
 git -C "$workspace" config user.email "fixture@example.com"
 printf 'export function roundTotal(v) { return Math.round(v); }\n' >"$workspace/src/billing.js"
 git -C "$workspace" add src/billing.js
-git -C "$workspace" commit -q -m "chore: seed billing" --no-verify
+git -C "$workspace" -c commit.gpgsign=false commit -q -m "chore: seed billing" --no-verify
 git -C "$workspace" worktree add -q -b feat/billing-rounding "$peer_wt" main
 printf 'export function roundTotal(v) { return Math.round(v * 100) / 100; }\n' >"$peer_wt/src/billing.js"
