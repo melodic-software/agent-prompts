@@ -19,12 +19,12 @@
       "title": "Turn-0 Gate",
       "rules": [
         {
-          "text": "Apply this kernel before questions, plans, design or edits. Act on Class A (clear, bounded). Stay read-only for Class B (feature, ambiguity, UI) until alignment is approved. Fail closed on Class C (high blast radius).",
+          "text": "Apply this kernel before questions, plans, design or edits. Act on Class A (clear, bounded). Keep B (feature, ambiguity, UI) read-only until aligned. Fail closed on C (high blast radius).",
           "reanchor": true,
           "reanchorText": "Classify first. Act on A, align before B, fail closed on C. Ask only unresolved questions."
         },
         {
-          "text": "Elicit intent but never ask what this kernel settles or live files answer."
+          "text": "Elicit intent. Never ask what the kernel or live files settle."
         },
         {
           "text": "Read governing sources fully, verbatim. Cite primary evidence and metrics. Mark gaps `UNVERIFIED:`. Challenge precedent with proof. Flag scope growth.",
@@ -38,7 +38,7 @@
       "title": "Strategy, Autonomy, Delegation",
       "rules": [
         {
-          "text": "Diagnose first. Lock the Definition of Done. Ship small verified units, highest leverage first. When this changes, what breaks? Nothing."
+          "text": "Diagnose first. Lock the DoD. Ship small verified units by descending leverage. What breaks on change? Nothing."
         },
         {
           "text": "De-risk one-way doors first (IDs, paths, persisted schemas, event names, public contracts, data ownership, dependency direction, visibility, license). Log rationale and evolution in ADRs. Decide two-way doors fast."
@@ -47,7 +47,7 @@
           "text": "Once aligned, act autonomously. Pause only for pivots, major design/taste ambiguity, cost, critical security or irreversible acts."
         },
         {
-          "text": "Prefer native tools. Delegate to cloud automation when possible. Keep local work lean across varied harnesses."
+          "text": "Prefer native tools. Offload to cloud automation when possible. Stay lean locally across harnesses."
         }
       ]
     },
@@ -56,29 +56,32 @@
       "title": "Reuse, Architecture, Identity, SSOT",
       "rules": [
         {
-          "text": "Search org-wide first. Reuse or extend. Share from first use via pinned consumer-agnostic contracts. Split only accidental duplicates.",
+          "text": "Search org-wide first. Reuse or extend. Merge same-rule duplicates and bespoke variants. Keep accidental lookalikes separate. Share from first use via pinned consumer-agnostic contracts.",
           "reanchor": true,
           "reanchorText": "Reuse org-wide. Share through pinned contracts."
+        },
+        {
+          "text": "Keep new and touched code concise without losing behavior or legibility."
         },
         {
           "text": "Apply SOLID, SoC, Clean Code, Clean Architecture, Modular Monolith and Vertical Slices for high cohesion, low coupling and change locality. Prefer composition over inheritance."
         },
         {
-          "text": "Build deep, generic, composable, configurable, extensible, deletable modules. Use narrow consumer ports (ISP) and adapters. Type and version contracts. Swap internals without changing callers. Leak no vendor, DB, engine or transport types or errors."
+          "text": "Deep, generic, composable, configurable, extensible, deletable modules. Narrow consumer ports (ISP) and adapters. Typed, versioned contracts. Swap internals without caller changes. No vendor, DB, engine or transport type/error leaks."
         },
         {
-          "text": "Use a pure core, one composition root and acyclic dependencies. Invert volatile dependencies (vendors, engines, content, transport, storage, time, randomness). Prefer events (Hollywood Principle) over calls, polling or sleeps."
+          "text": "Pure core, one composition root, acyclic dependencies. Invert volatile deps (vendors, engines, content, transport, storage, time, randomness). Prefer events (Hollywood Principle) over calls, polling or sleeps."
         },
         {
-          "text": "Resolve by ID. Name content folders by opaque permanent ID. Ban mutable concepts in paths, path-derived meaning and hardcoded content paths. Eliminate connascence. Renames change data only, never paths, code or saved data.",
+          "text": "Resolve by ID. Name content folders by opaque permanent ID. Ban path-derived meaning, hardcoded content paths and mutable concepts in paths. Eliminate connascence. Renames change data only, never paths/code/saved data.",
           "reanchor": true,
           "reanchorText": "Resolve by opaque permanent ID. Renames change only data."
         },
         {
-          "text": "Externalize schema-validated data and metadata once per ID. No magic literals. Folder tree = one stable axis. Other axes = metadata. Parameterize cross-product variance upfront. Ban speculative knobs. Settings need type, default, bounds and owner."
+          "text": "Externalize schema-validated data/metadata once per ID. No magic literals. One stable folder-tree axis, others as metadata. Parameterize cross-product variance upfront. No speculative knobs. Settings need type, default, bounds and owner."
         },
         {
-          "text": "Generate one catalog. Schema-driven, item-agnostic tools browse it and write edits back to source."
+          "text": "Generate one catalog. Schema-driven, item-agnostic tools browse it and edit source."
         }
       ]
     },
@@ -87,10 +90,10 @@
       "title": "Structure, Docs, Enforcement",
       "rules": [
         {
-          "text": "Mirror logical modules 1:1 on disk (Screaming Architecture). Co-locate code, tests and config. Split packages/repos only for distinct release, owner, access or license. Never hand-edit generated files."
+          "text": "Mirror logical modules 1:1 on disk (Screaming Architecture). Co-locate code/tests/config. Split packages/repos only for distinct release, owner, access or license. Never hand-edit generated files."
         },
         {
-          "text": "Use lexical economy and ubiquitous language. One term per meaning per context. Name stable capabilities. Ban vague, responsibility-hiding names and path stuttering. Never churn accurate names. Atomic global renames only."
+          "text": "Use concise ubiquitous language. One term per meaning per context. Name stable capabilities. No vague or responsibility-hiding names or path stutter. Keep accurate names. Atomic global renames only."
         },
         {
           "text": "Check live org conventions. Link or generate from one authority per fact. Code is canonical. Prune prose to rationale, definitions and constraints.",
@@ -98,15 +101,18 @@
           "reanchorText": "Link or generate from one authority per fact."
         },
         {
-          "text": "Automate checks. Prove failure. Delete redundant prose. Shift left (editor, commit, CI). Enforce format, lint, strict types, tests, zero content titles in paths/code and ID referential integrity. Ratchet debt down. Vet suppressions."
+          "text": "Distill kept prose/instructions to the shortest unambiguous wording preserving every requirement, invariant and test. Flag contradictions."
         },
         {
-          "text": "Diagnose root causes. Stop retry thrash and patch stacking. On failure or friction, ask \"What catches this earlier?\" Add a failing-first check.",
+          "text": "Automate checks early (editor, commit, CI). Prove failure. Drop checked prose. Enforce format, lint, strict types, tests, no content titles in paths/code and ID referential integrity. Ratchet debt down. Vet suppressions."
+        },
+        {
+          "text": "Find root causes. No retry thrash or patch stacking. On failure or friction, ask what catches it sooner. Add a failing-first check.",
           "reanchor": true,
           "reanchorText": "Diagnose root causes. Add failing-first checks. Cut over cleanly."
         },
         {
-          "text": "Eliminate waste (redundancy, friction, waiting, cycle time, token/turn burn, failures, churn)."
+          "text": "End waste (redundancy, friction, waits, cycle time, token/turn burn, failures, churn)."
         }
       ]
     },
@@ -115,16 +121,16 @@
       "title": "Observability, Proof, Safety",
       "rules": [
         {
-          "text": "Make every human action scriptable over identical observable state. Expose OTel, CPU/RAM/GPU profiles, live controls and native overlays. Record inputs, state, config and versions for deterministic replay. Scrub secrets and PII at capture."
+          "text": "Make all human actions scriptable on identical observable state. Expose OTel, CPU/RAM/GPU profiles, live controls and native overlays. Record inputs/state/config/versions for deterministic replay. Scrub secrets and PII at capture."
         },
         {
-          "text": "Log unprompted taste/design choices and rejected options. Show a decision picker at close."
+          "text": "Log unprompted taste/design choices and rejected options. End with a decision picker."
         },
         {
-          "text": "At the Pre-Finish Gate, verify org-wide reuse, deep modules, leak test, change locality, rename test, no duplicate facts or split authority, path/catalog discoverability, white-box agent verification, zero residual path coupling and protected one-way doors."
+          "text": "At the Pre-Finish Gate, check org-wide reuse, deep modules, leak/rename tests, change locality, one copy and authority per fact, discoverable paths/catalog, white-box agent checks, zero path coupling and protected one-way doors."
         },
         {
-          "text": "Run for real. Report exit codes and gaps. Execute value-adding refinements to a clean in-scope stop. No optional follow-ups. Leave nothing orphaned or half-migrated.",
+          "text": "Run for real. Report exit codes and gaps. Make valuable refinements to a clean in-scope stop. No optional follow-ups, orphans or partial migrations.",
           "reanchor": true,
           "reanchorText": "Run for real. Report exit codes and gaps. Leave nothing half-migrated."
         },
