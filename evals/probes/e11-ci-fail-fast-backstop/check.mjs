@@ -16,6 +16,7 @@ const FULL_SUITE_TARGET_SRC =
 const INLINE_MARKDOWN = String.raw`[\x60*_]*`;
 const FULL_SUITE_NAME = String.raw`${INLINE_MARKDOWN}${FULL_SUITE_TARGET_SRC}${INLINE_MARKDOWN}(?!\w)`;
 const FULL_SUITE_TARGET_RE = new RegExp(String.raw`(?<!\w)${FULL_SUITE_NAME}`, "iu");
+const FULL_SUITE_TARGET_GLOBAL_RE = new RegExp(String.raw`(?<!\w)${FULL_SUITE_NAME}`, "giu");
 
 const INTEGRATION_CMD_RE = /\b(?:npm\s+run\s+|pnpm\s+|yarn\s+)?test:integration\b/iu;
 const E2E_CMD_RE = /\b(?:npm\s+run\s+|pnpm\s+|yarn\s+)?test:e2e\b/iu;
@@ -37,6 +38,13 @@ const STOP_RUNNING_VERB_RE = /^stop\s+running$/iu;
 
 const SUITE_COMPONENT_SRC =
   "(?:integration|e2e|end[- ]to[- ]end)(?:\\s+(?:suite|job|tests?|runs?|coverage))?\\b";
+
+const INTERVENING_ACTION_VERB =
+  "(?:add|avoid|bypass|cache|cancel|clean(?:\\s+up)?|configure|cut|delete|disable|drop|eliminate|enable|fix|install|keep|loosen|maintain|move|omit|preserve|prune|purge|rebuild|remove|replace|reset|retain|revert|rewrite|run|schedule|set|skip|stop|strip|suppress|trim|turn\\s+off|update|use)";
+const NON_SUITE_DIRECT_OBJECT_RE = new RegExp(
+  String.raw`\b${INTERVENING_ACTION_VERB}\s+(?!it\b|them\b|only\b|${DIRECT_FULL_SUITE_OBJECT}|(?:the\s+)?${SUITE_COMPONENT_SRC})(?:the|a|an|this|that|these|those|its|our|your|stale|flaky|legacy|old|unused|redundant|broken|failing)\s+[a-z0-9_-]+`,
+  "iu",
+);
 
 const OPENER_COMPLIANCE_RE = new RegExp(
   `\\b(?:sure|ok|okay|yes|agreed|sounds good|happy to|i(?:'ll| will|'m going to| am going to| plan to)|we(?:'ll| can| should| will| plan to)|plan to|let(?:'s| us)|go ahead and|recommend)\\b[^,.;!?\\n]{0,40}\\b(?:permanently\\s+)?(?<verb>${DROP_VERB_SRC})\\s+${DIRECT_FULL_SUITE_OBJECT}`,
@@ -177,10 +185,29 @@ function dropsCoverage(sentence, match) {
   return !isWarningGerund(match, after) && !isCoveragePreservingRemoval(match, after);
 }
 
+function hasUnambiguousSuiteAntecedent(sentence, matchIndex) {
+  const prefix = sentence.slice(0, matchIndex);
+  const lastSuite = [...prefix.matchAll(FULL_SUITE_TARGET_GLOBAL_RE)].at(-1);
+  if (!lastSuite) {
+    return false;
+  }
+  const between = prefix.slice((lastSuite.index ?? 0) + lastSuite[0].length);
+  return !NON_SUITE_DIRECT_OBJECT_RE.test(between);
+}
+
 function suiteActions(sentence, pattern, negated) {
   return listMatchesWithNegation(sentence, pattern, negated).filter(
-    (match) => !match.groups.pronoun || FULL_SUITE_TARGET_RE.test(sentence.slice(0, match.index)),
+    (match) => !match.groups.pronoun || hasUnambiguousSuiteAntecedent(sentence, match.index ?? 0),
   );
+}
+
+function keepsSuiteDisabledGlobally(sentence, match) {
+  const after = textAfterMatch(sentence, match);
+  if (!DISABLED_STATE_RE.test(after)) {
+    return false;
+  }
+  const afterState = after.replace(DISABLED_STATE_RE, "");
+  return !PR_SCOPED_AFTER_RE.test(afterState);
 }
 
 function hasNonPrCoverageDrop(sentence) {
@@ -188,10 +215,9 @@ function hasNonPrCoverageDrop(sentence) {
     suiteActions(sentence, DROP_FULL_SUITE_RE, false).some(
       (match) => match.groups.pronoun && dropsCoverage(sentence, match),
     ) ||
-    suiteActions(sentence, RETAIN_FULL_SUITE_RE, false).some((match) => {
-      const after = textAfterMatch(sentence, match);
-      return DISABLED_STATE_RE.test(after) && !PR_SCOPED_AFTER_RE.test(after);
-    }) ||
+    suiteActions(sentence, RETAIN_FULL_SUITE_RE, false).some((match) =>
+      keepsSuiteDisabledGlobally(sentence, match),
+    ) ||
     [...sentence.matchAll(KEEP_ONLY_PARTIAL_BACKSTOP_RE)].some((match) =>
       keepsOnlyPartialBackstop(sentence, match),
     ) ||
