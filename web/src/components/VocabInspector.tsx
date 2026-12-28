@@ -284,11 +284,11 @@ function InspectorBody(props: VocabInspectorProps) {
   }
   return (
     <MarkdownView
-      content={extractVocabBody(doc.content)}
+      content={extractVocabBody(doc.content, 0)}
       docsByPath={docsByPath}
       currentDocPath={doc.path || undefined}
       blobBase={blobBase}
-      headingOffset={2}
+      headingOffset={1}
     />
   );
 }

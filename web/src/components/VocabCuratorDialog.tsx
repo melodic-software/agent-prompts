@@ -250,7 +250,7 @@ export function VocabCuratorDialog(props: VocabCuratorDialogProps) {
           <div>
             <h2 id="curatorDialogTitle">
               {mode === "recommend"
-                ? "Ask an agent to pick your vocabulary package"
+                ? "Ask an agent to pick your vocabulary slices"
                 : "Import vocabulary slugs"}
             </h2>
             <p>

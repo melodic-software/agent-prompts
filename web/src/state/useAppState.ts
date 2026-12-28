@@ -286,7 +286,7 @@ export function useAppState(manifest: Manifest) {
     const defaultVocabs = resolveVocabSlugs(vocab.allVocabs, saved.defaultVocabs ?? []);
     const updated: Profile = { ...saved, defaultVocabs };
     profiles.applyProfileUpdate(updated);
-    setSessionOverrides(EMPTY_SESSION_OVERRIDES);
+    setSessionOverrides((prev) => ({ ...EMPTY_SESSION_OVERRIDES, refPin: prev.refPin }));
     showToast(describeSavedProfile(selectedItem, updated, paramValues));
   }
 

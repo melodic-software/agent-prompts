@@ -13,7 +13,7 @@ Browse, filter, configure parameters, preview rendered or raw Markdown, manage l
 Browse [starters/README.md](starters/README.md) for clean `.md` starters you can copy with one click and submit directly to any AI session:
 
 - **Universal anytime starters:** [starters/remote-fetch.md](starters/remote-fetch.md) (portable), [starters/remote-fetch-with-adapter.md](starters/remote-fetch-with-adapter.md) (with a canonical `<slug>` from [adapters/README.md](adapters/README.md)), [starters/remote-fetch-task.md](starters/remote-fetch-task.md) (composes `ROOT.md` + optional adapter + a saved task + optional per-task harness overlay), [starters/self-contained.md](starters/self-contained.md) (full inline `ROOT.md` + task boundary for offline or hybrid sessions), and [starters/standalone-universal.md](starters/standalone-universal.md) (zero-dependency, org- and harness-agnostic standalone prompt with `Overrides` + `Task` footer).
-- **Focused workflow and reference starters:** Pre-routed remote-fetch openers for [requirements interviews](starters/requirements-interview.md), [architecture and design](starters/architecture-and-design.md), [debugging and recovery](starters/debug-and-recover.md), [adversarial review and audit](starters/review-and-audit.md), and [transcript mining and curation](starters/mine-and-curate-prompts.md).
+- **Focused workflow and reference starters:** Pre-routed remote-fetch openers for [requirements interviews](starters/requirements-interview.md), [architecture and design](starters/architecture-and-design.md), [cloud orchestration](starters/cloud-orchestrate.md), [debugging and recovery](starters/debug-and-recover.md), [adversarial review and audit](starters/review-and-audit.md), and [transcript mining and curation](starters/mine-and-curate-prompts.md).
 - **Saved task prompts:** Browse [tasks/README.md](tasks/README.md) (sole catalog SSOT) for isolated, source-attributed task and audit prompts (`prompt.md` portable parameterized cores, optional `verbatim.md` originals, `## Quick Use` raw-URL handoff snippets, and optional `harnesses/<slug>.md` native capability overlays).
 - **Human operator playbooks:** Browse [guides/README.md](guides/README.md) for practical human-facing playbooks (such as [guides/working-with-ai.md](guides/working-with-ai.md)) kept cleanly separated from agent-consumed `prompts/`.
 
@@ -66,17 +66,8 @@ agent-prompts/
 ├── web/                                   # Static Prompt Composer app (Vite + React + strict TS, zero server state)
 ├── cli/                                   # Thin Node 24 CLI (`agent-prompts` bin) reusing `web/src/domain/` directly
 ├── starters/                              # Human copy-paste starter prompts (.md, zero meta-headers)
-│   ├── README.md                          # Human index table covering all starters
-│   ├── remote-fetch.md                    # Compact portable remote-fetch starter
-│   ├── remote-fetch-with-adapter.md       # Compact remote-fetch starter with optional adapter line
-│   ├── remote-fetch-task.md               # Compact remote-fetch starter composing Rules + Adapter + Task + Overlay
-│   ├── self-contained.md                  # Full inline ROOT.md + task boundary (offline/hybrid)
-│   ├── standalone-universal.md            # Zero-dependency org/harness-agnostic prompt with Overrides + Task
-│   ├── requirements-interview.md          # Focused starter: requirements interview and read-only plan
-│   ├── architecture-and-design.md         # Focused starter: architecture and design analysis
-│   ├── debug-and-recover.md               # Focused starter: debugging and loop recovery
-│   ├── review-and-audit.md                # Focused starter: adversarial review and closed-set audit
-│   └── mine-and-curate-prompts.md         # Focused starter: transcript mining and prompt curation
+│   ├── README.md                          # Index of every starter; the page and the catalog are built from it
+│   └── <slug>.md                          # One starter
 ├── prompts/                               # Agent-consumed library (100% vendor-, org-, user-, and host-free)
 │   ├── ROOT.md                            # Always-loaded root prompt
 │   ├── README.md                          # Fork-portable library guide

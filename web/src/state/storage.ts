@@ -1,7 +1,15 @@
 import { isDeliveryMode } from "../domain/effectiveSettings.ts";
 import { isLifecycleStage } from "../domain/lifecycleStages.ts";
 import { createDefaultUniversalProfile, createProfileDefaults } from "../domain/sources.ts";
-import type { PersistedState, Profile, ThemeMode, VocabDoc, VocabPreset } from "../domain/types.ts";
+import type {
+  ParamSpec,
+  PersistedState,
+  Profile,
+  PromptItem,
+  ThemeMode,
+  VocabDoc,
+  VocabPreset,
+} from "../domain/types.ts";
 import {
   extractPreviewTerms,
   extractVocabMetadata,
@@ -53,6 +61,47 @@ function numberOr(value: unknown, fallback: number): number {
 function nonEmptyStringArray(value: unknown): string[] {
   if (!Array.isArray(value)) return [];
   return value.filter((item): item is string => typeof item === "string" && item.length > 0);
+}
+
+const isRecord = (value: unknown): value is Record<string, unknown> =>
+  typeof value === "object" && value !== null && !Array.isArray(value);
+
+function normalizeParam(raw: Record<string, unknown>): ParamSpec {
+  return {
+    name: stringOrEmpty(raw.name),
+    default: stringOrEmpty(raw.default),
+    allowed: nonEmptyString(raw.allowed, "value"),
+    kind: "text",
+    options: [],
+    presets: [],
+  };
+}
+
+export function normalizeLocalPrompts(raws: readonly unknown[]): PromptItem[] {
+  return raws.filter(isRecord).flatMap((raw) => {
+    const slug = stringOrEmpty(raw.slug);
+    if (!slug) return [];
+    const params = Array.isArray(raw.params) ? raw.params.filter(isRecord) : [];
+    return {
+      slug,
+      kind: "task",
+      title: nonEmptyString(raw.title, slug),
+      summary: stringOrEmpty(raw.summary),
+      category: nonEmptyString(raw.category, "Custom"),
+      slot: nonEmptyString(raw.slot, "Task"),
+      sourceLabel: nonEmptyString(raw.sourceLabel, "Local browser storage"),
+      sourceUrl: "",
+      updatedAt: stringOrEmpty(raw.updatedAt),
+      primaryFile: "prompt.md",
+      primaryPath: "",
+      readmeMd: stringOrEmpty(raw.readmeMd),
+      promptMd: stringOrEmpty(raw.promptMd),
+      verbatimMd: null,
+      harnesses: {},
+      params: params.map(normalizeParam).filter((param) => param.name),
+      isLocal: true,
+    };
+  });
 }
 
 export function normalizeLocalVocab(raw: Partial<VocabDoc>): VocabDoc {
@@ -137,7 +186,9 @@ export function loadPersistedState(): PersistedState {
       orgOptInEnabled: Boolean(parsed.orgOptInEnabled),
       activeProfileId: nonEmptyString(parsed.activeProfileId, fallback.activeProfileId),
       overridesOn: parsed.overridesOn === undefined ? true : Boolean(parsed.overridesOn),
-      localPrompts: Array.isArray(parsed.localPrompts) ? parsed.localPrompts : [],
+      localPrompts: Array.isArray(parsed.localPrompts)
+        ? normalizeLocalPrompts(parsed.localPrompts)
+        : [],
       localVocabs: Array.isArray(parsed.localVocabs)
         ? parsed.localVocabs.map((item) => normalizeLocalVocab(item))
         : [],

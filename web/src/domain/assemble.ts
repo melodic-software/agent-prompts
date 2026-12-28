@@ -60,6 +60,7 @@ const COMPACT_EXCLUDED_PARAMS = new Set([
   "DELIVERY_MODE",
   "TASK_BRIEF",
   "EMPTY_TASK_MODE",
+  "SCOPE",
 ]);
 
 function buildDefaultsBlock(standalone: string, effective: EffectiveSettings): string {
@@ -154,6 +155,14 @@ function appendCompactParamsAndTask(lines: string[], ctx: AssemblyContext): void
   }
 }
 
+function resolveCompactScope(ctx: AssemblyContext): string {
+  const spec = ctx.item.params.find((param) => param.name === "SCOPE");
+  const profileScope = ctx.effective.scope.trim();
+  if (!spec) return profileScope;
+  const scope = ctx.param("SCOPE").trim();
+  return profileScope || scope !== spec.default ? scope : "";
+}
+
 function buildCompactPrompt(ctx: AssemblyContext): string {
   const { manifest, profile, effective, hasProfileUrl, hasProfileBody } = ctx;
   const base = rawBaseUrl(manifest, effective.refPin);
@@ -170,7 +179,8 @@ function buildCompactPrompt(ctx: AssemblyContext): string {
   if (effective.contextLoading !== "progressive") {
     lines.push(`- \`CONTEXT_LOADING\`: \`${effective.contextLoading}\``);
   }
-  if (effective.scope.trim()) lines.push(`- \`SCOPE\`: \`${effective.scope.trim()}\``);
+  const scope = resolveCompactScope(ctx);
+  if (scope) lines.push(`- \`SCOPE\`: \`${scope}\``);
   if (hasProfileBody && !(profile.optInDeploy && hasProfileUrl)) {
     lines.push("", profile.body.trim());
   }

@@ -170,9 +170,9 @@ describe("state hooks", () => {
     await act(() => hook.current.applyImportedSlugs(["missing"]));
     assert.deepEqual(hook.current.selectedVocabIds, [SECOND, FIRST, THIRD]);
     assert.deepEqual(toasts, [
-      'Selected "Pair" (1 slices)',
-      "Added 2 slices to selection",
-      "Added 2 imported slices",
+      'Selected "Pair" (1 slice)',
+      "Added 1 slice to selection",
+      "Added 1 imported slice",
     ]);
   });
 
@@ -197,7 +197,7 @@ describe("state hooks", () => {
     const [named, unnamed] = hook.current.customVocabPresets;
     assert.match(named.id, /^custom-my-preset-\d+$/);
     assert.deepEqual(named.slugs, [FIRST]);
-    assert.match(unnamed.id, /^custom-package-\d+$/);
+    assert.match(unnamed.id, /^custom-preset-\d+$/);
 
     const payload = { existingSlug: null, title: "My List", cluster: "", summary: "", body: "- a" };
     await act(() => hook.current.saveLocalVocab(payload));
@@ -296,7 +296,9 @@ describe("state hooks", () => {
     assert.equal(hook.current.sessionOverrides.harness, "codex");
     assert.match(hook.current.selectedSlug, /^local-my-prompt-\d+$/);
 
+    await act(() => hook.current.patchSession({ refPin: "sha" }));
     await act(() => hook.current.saveSessionToProfile());
+    assert.equal(hook.current.sessionOverrides.refPin, "sha");
     assert.deepEqual(hook.current.universalProfile.defaultVocabs, [FIRST]);
   });
 

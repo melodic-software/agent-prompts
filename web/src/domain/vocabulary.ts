@@ -34,7 +34,7 @@ const VOCAB_INLINE_FRAMING =
 const DIAGNOSTIC_PROMPT_LEAD =
   "Evaluate the target project against the domain vocabulary below. Identify up to three highest-impact improvements where a named concept solves a concrete gap—for each, state the problem, the change to make, and how to verify success; skip weak fits.";
 
-export function extractVocabBody(rawMd: string): string {
+export function extractVocabBody(rawMd: string, headingShift = 2): string {
   const lines = rawMd.replaceAll("\r\n", "\n").split("\n");
   const out: string[] = [];
   let strippedH1 = false;
@@ -58,7 +58,7 @@ export function extractVocabBody(rawMd: string): string {
     }
     const headingMatch = /^(#{2,6})\s+(.+)$/.exec(line);
     if (headingMatch?.[1] && headingMatch[2]) {
-      const nextLevel = Math.min(6, headingMatch[1].length + 2);
+      const nextLevel = Math.min(6, headingMatch[1].length + headingShift);
       out.push(`${"#".repeat(nextLevel)} ${headingMatch[2]}`);
       continue;
     }

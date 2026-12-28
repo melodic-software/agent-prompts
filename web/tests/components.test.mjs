@@ -316,7 +316,7 @@ describe("rendered views", () => {
     const proseInspectorHtml = await render("VocabInspector", {
       doc: {
         ...doc,
-        content: "# Top heading\n\n# Nested heading\n\nPlain summary without sections",
+        content: "# Top heading\n\n## Section\n\n### Part\n\nPlain summary without sections",
       },
       domain,
       allVocabs: [doc],
@@ -343,7 +343,7 @@ describe("rendered views", () => {
       onRenderViewChange() {},
       async onCopyText() {},
     });
-    assert.match(proseInspectorHtml, /<h3[^>]*>Nested heading<\/h3>/);
+    assert.match(proseInspectorHtml, /<h3[^>]*>Section<\/h3>.*<h4[^>]*>Part<\/h4>/s);
     assert.doesNotMatch(proseInspectorHtml, /<h1[\s>]/);
 
     const localInspectorHtml = await render("VocabInspector", {

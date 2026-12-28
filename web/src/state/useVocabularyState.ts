@@ -263,22 +263,24 @@ export function useVocabularyState(options: {
     const valid = resolveVocabSlugs(allVocabs, slugs);
     if (additive) addToSelection(valid);
     else setSelectedVocabIds(valid);
-    return valid.length;
+    const known = additive ? new Set(selectedVocabIds) : new Set<string>();
+    return valid.filter((slug) => !known.has(slug)).length;
   }
   function applyPreset(slugs: readonly string[], presetName?: string) {
     const count = applySelection(slugs, false);
-    if (presetName) showToast(`Selected "${presetName}" (${count} slices)`);
+    if (presetName) showToast(`Selected "${presetName}" (${vh.pluralizeSlices(count)})`);
   }
   function addPresetToSelection(slugs: readonly string[], presetName?: string) {
     const count = applySelection(slugs, true);
-    const label = presetName ? `"${presetName}" (${count} slices)` : `${count} slices`;
+    const slices = vh.pluralizeSlices(count);
+    const label = presetName ? `"${presetName}" (${slices})` : slices;
     showToast(`Added ${label} to selection`);
   }
   function applyImportedSlugs(slugs: readonly string[], additive = false) {
     const valid = resolveVocabSlugs(allVocabs, slugs);
     if (valid.length === 0) return;
-    applySelection(valid, additive);
-    showToast(`${additive ? "Added" : "Selected"} ${vh.pluralizeSlices(valid.length, "imported")}`);
+    const count = applySelection(valid, additive);
+    showToast(`${additive ? "Added" : "Selected"} ${vh.pluralizeSlices(count, "imported")}`);
   }
 
   function saveLocalVocab(payload: LocalVocabPayload) {

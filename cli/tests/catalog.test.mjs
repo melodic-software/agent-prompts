@@ -1,8 +1,10 @@
 import assert from "node:assert/strict";
 import { execFileSync } from "node:child_process";
-import fs from "node:fs";
 import path from "node:path";
 import { test } from "node:test";
+
+import { loadManifestFromRepo } from "../../web/scripts/build-manifest.mjs";
+import { buildCatalog } from "../../web/src/domain/catalog.ts";
 
 const repoDir = path.resolve(import.meta.dirname, "../..");
 const runCli = (...args) =>
@@ -13,10 +15,7 @@ const runCli = (...args) =>
   );
 
 test("the catalog command prints the items that the page publishes", () => {
-  const published = JSON.parse(
-    fs.readFileSync(path.join(repoDir, "web/public/catalog.json"), "utf8"),
-  );
-  assert.deepEqual(runCli("catalog"), published);
+  assert.deepEqual(runCli("catalog"), buildCatalog(loadManifestFromRepo(repoDir)));
 });
 
 test("every composable prompt of the list command is in the catalog", () => {

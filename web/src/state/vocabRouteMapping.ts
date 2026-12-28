@@ -47,7 +47,7 @@ export const pluralizeSlices = (count: number, prefix = ""): string =>
   `${count} ${prefix ? `${prefix} ` : ""}slice${count === 1 ? "" : "s"}`;
 
 export const createCustomPreset = (name: string, slugs: readonly string[]): VocabPreset => ({
-  id: makeLocalId("custom", name, "package"),
+  id: makeLocalId("custom", name, "preset"),
   name,
   summary: pluralizeSlices(slugs.length, "saved domain"),
   slugs,

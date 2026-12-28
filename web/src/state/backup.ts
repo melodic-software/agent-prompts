@@ -3,6 +3,7 @@ import { extractPreviewTerms, extractVocabMetadata } from "../domain/vocabulary.
 import {
   normalizeCustomPresets,
   normalizeCustomProfile,
+  normalizeLocalPrompts,
   normalizeLocalVocab,
   normalizeUniversalProfile,
 } from "./storage.ts";
@@ -45,6 +46,9 @@ export function readBackupJsonFile(
         : undefined;
       onSuccess({
         ...parsed,
+        localPrompts: Array.isArray(parsed.localPrompts)
+          ? normalizeLocalPrompts(parsed.localPrompts)
+          : undefined,
         universalProfile: normalizedUniversal,
         customProfiles: normalizedCustom,
         localVocabs: normalizedLocalVocabs,
@@ -110,6 +114,11 @@ export function buildLocalPromptItem(payload: {
       isLocal: true,
     },
   };
+}
+
+export function stripOwnTitle({ title, content }: Pick<VocabDoc, "title" | "content">): string {
+  const heading = `# ${title}\n`;
+  return content.startsWith(heading) ? content.slice(heading.length).trimStart() : content;
 }
 
 export function buildLocalVocabDoc(payload: {

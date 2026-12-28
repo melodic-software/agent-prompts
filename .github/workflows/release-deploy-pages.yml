@@ -27,6 +27,7 @@ concurrency:
 jobs:
   build:
     name: Build Pages Bundle
+    if: github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
     runs-on: ${{ vars.RUNNER_ROLE_LIGHT || 'ubuntu-slim' }}
     timeout-minutes: 10
     permissions:
@@ -60,6 +61,7 @@ jobs:
 
   deploy:
     name: Deploy Pages
+    if: github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
     needs: build
     runs-on: ${{ vars.RUNNER_ROLE_HOSTED_LIGHT || 'ubuntu-slim' }}
     timeout-minutes: 5

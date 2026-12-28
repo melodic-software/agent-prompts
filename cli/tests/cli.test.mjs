@@ -469,6 +469,16 @@ describe("agent-prompts CLI validation and exit codes", () => {
     assert.match(urlsRes.stderr, /owner\/agent-prompts/);
     assert.match(urlsRes.stderr, /--format terms/);
 
+    const catalogRes = runPlaceholder(["catalog"]);
+    assert.equal(catalogRes.code, EXIT_OK);
+    assert.match(catalogRes.stderr, /owner\/agent-prompts/);
+
+    const unpinned = runCli(["catalog"], {
+      loadCatalog: () => ({ ...sharedManifest, headSha: "main" }),
+    });
+    assert.notEqual(unpinned.code, EXIT_OK);
+    assert.match(unpinned.stderr, /no Git commit/);
+
     for (const argv of [
       ["compose", "--mode", "inline"],
       ["compose", "--mode", "task-only"],

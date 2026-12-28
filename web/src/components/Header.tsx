@@ -253,6 +253,7 @@ export function Header(props: HeaderProps) {
                         fontWeight: selected ? 600 : undefined,
                       }}
                       onClick={() => {
+                        activeTriggerRef.current?.focus();
                         onSelectProfile(p.id);
                         setPopoverOpen(false);
                       }}

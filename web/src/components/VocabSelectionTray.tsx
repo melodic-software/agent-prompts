@@ -125,7 +125,7 @@ export function VocabSelectionTray(props: VocabSelectionTrayProps) {
   return (
     <aside
       className={`vocab-tray ${expanded ? "is-expanded" : ""}`}
-      aria-label="Selected vocabulary package"
+      aria-label="Selected vocabulary slices"
       data-testid="vocab-action-bar"
     >
       <div className="tray-top">

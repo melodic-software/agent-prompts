@@ -45,7 +45,7 @@ function executeCatalogCommand(
     case "list":
       return executeListCommand(manifest, parsed);
     case "catalog":
-      return executeExportCatalogCommand(manifest);
+      return executeExportCatalogCommand(manifest, warn);
     case "compose":
       return executeComposeCommand(manifest, parsed, warn);
     case "card":

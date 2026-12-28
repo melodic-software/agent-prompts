@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 
 import type { VocabDoc } from "../domain/types.ts";
+import { stripOwnTitle } from "../state/backup.ts";
 import { useModalDialog } from "../state/uiHooks.ts";
 import type { LocalVocabPayload } from "../state/useVocabularyState.ts";
 import { Icon } from "./Icons.tsx";
@@ -130,7 +131,7 @@ export function LocalVocabDialog(props: LocalVocabDialogProps) {
   const initialTitle = existing?.title ?? "";
   const initialCluster = existing?.cluster ?? "Custom";
   const initialSummary = existing?.summary ?? "";
-  const initialBody = existing?.content ?? DEFAULT_LOCAL_VOCAB_BODY;
+  const initialBody = existing ? stripOwnTitle(existing) : DEFAULT_LOCAL_VOCAB_BODY;
 
   const [title, setTitle] = useState(initialTitle);
   const [cluster, setCluster] = useState(initialCluster);

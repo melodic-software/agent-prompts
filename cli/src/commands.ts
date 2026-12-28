@@ -99,7 +99,14 @@ function resolveStrictCardSlugs(manifest: Manifest, slugs: readonly string[]): r
   return Array.from(new Set(slugs));
 }
 
-export function executeExportCatalogCommand(manifest: Manifest): string {
+export function executeExportCatalogCommand(
+  manifest: Manifest,
+  warn: (message: string) => void,
+): string {
+  if (!/^[0-9a-f]{7,40}$/.test(manifest.headSha)) {
+    throw runtimeError("Cannot pin the catalog: no Git commit found in this checkout.");
+  }
+  warnIfPlaceholderRepo(manifest, warn);
   return formatCatalog(buildCatalog(manifest));
 }
 
@@ -187,11 +194,11 @@ function validateAndBuildParams(
 function warnIfPlaceholderRepo(
   manifest: Manifest,
   warn: (message: string) => void,
-  offlineSuggestion: string,
+  offlineSuggestion = "",
 ): void {
   if (manifest.repo !== FALLBACK_REPO_SLUG) return;
   warn(
-    `warning: repository slug fell back to "${FALLBACK_REPO_SLUG}" (no GitHub origin remote detected); generated raw URLs will not resolve. Configure a GitHub "origin" remote or use ${offlineSuggestion}.`,
+    `warning: repository slug fell back to "${FALLBACK_REPO_SLUG}" (no GitHub origin remote detected); generated raw URLs will not resolve. Configure a GitHub "origin" remote${offlineSuggestion && ` or use ${offlineSuggestion}`}.`,
   );
 }
 

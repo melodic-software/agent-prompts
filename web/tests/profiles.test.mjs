@@ -9,7 +9,7 @@ import {
   resolveEffectiveSettings,
 } from "../src/domain/effectiveSettings.ts";
 import { createDefaultUniversalProfile } from "../src/domain/sources.ts";
-import { readBackupJsonFile } from "../src/state/backup.ts";
+import { buildLocalVocabDoc, readBackupJsonFile, stripOwnTitle } from "../src/state/backup.ts";
 import {
   createOptInOrgProfile,
   loadPersistedState,
@@ -124,6 +124,21 @@ describe("saved profiles", () => {
         assert.equal(restored.universalProfile.deliveryMode, "ask-before-merge");
         assert.equal(restored.customProfiles[0].deliveryMode, "ask-before-merge");
       }
+    });
+
+    test(`${label} repairs or drops damaged local prompts`, async () => {
+      const { localPrompts } = await restore({
+        localPrompts: [
+          { slug: "local-a-1", title: "A", promptMd: "Do it", sourceUrl: "javascript:alert(1)" },
+          { title: "No slug" },
+          null,
+        ],
+      });
+      assert.equal(localPrompts.length, 1);
+      const [prompt] = localPrompts;
+      assert.equal(prompt.sourceUrl, "");
+      assert.deepEqual([prompt.params, prompt.harnesses, prompt.isLocal], [[], {}, true]);
+      assert.equal(prompt.promptMd, "Do it");
     });
 
     test(`${label} pins the universal profile identity and drops empty presets`, async () => {
@@ -261,4 +276,11 @@ describe("saved profiles", () => {
       hook.deregister();
     }
   });
+});
+
+test("a renamed local vocabulary gets its new title as heading", () => {
+  const payload = { existingSlug: "local-a-1", cluster: "Custom", summary: "", body: "- term" };
+  const { doc } = buildLocalVocabDoc({ ...payload, title: "Old" });
+  const renamed = buildLocalVocabDoc({ ...payload, title: "New", body: stripOwnTitle(doc) });
+  assert.match(renamed.doc.content, /^# New\n\n- term$/);
 });

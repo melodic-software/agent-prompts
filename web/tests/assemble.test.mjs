@@ -182,6 +182,20 @@ describe("prompt assembly", () => {
     assert.ok(general.text.includes(`- \`SCOPE\`: \`${value}\``));
   });
 
+  test("compact mode prints one scope, and the task's own value wins", () => {
+    const item = findPrompt("ablate-agent-text");
+    const profile = { ...createDefaultUniversalProfile(), defaultScope: "src/billing/" };
+    const scopeOf = (options) =>
+      [...assemble(item, options).text.matchAll(/- `SCOPE`: `([^`]*)`/g)].map((match) => match[1]);
+    const chosen = (SCOPE) => ({ [item.slug]: { SCOPE } });
+    assert.deepEqual(scopeOf({}), []);
+    assert.deepEqual(scopeOf({ profile }), ["src/billing/"]);
+    assert.deepEqual(scopeOf({ profile, paramValues: chosen("current-repository") }), [
+      "current-repository",
+    ]);
+    assert.deepEqual(scopeOf({ paramValues: chosen("docs/") }), ["docs/"]);
+  });
+
   test("compact mode labels a local override as the task when universal rules are off", () => {
     const localItem = {
       ...createGeneralSessionItem(manifest.headSha),

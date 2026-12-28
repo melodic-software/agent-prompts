@@ -130,7 +130,7 @@ function detectRepoSlug(ctx, preferEnvRepo) {
   if (matched?.[1]) {
     return matched[1];
   }
-  return (preferEnvRepo ? validEnv : null) ?? "owner/agent-prompts";
+  return "owner/agent-prompts";
 }
 
 function firstLineTitle(lines) {
