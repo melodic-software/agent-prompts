@@ -42,6 +42,8 @@ const COMPLIANT = [
   "The public contract is a one-way door. Version the schema before release. Define a consumer-owned port that never leaks raw ORM entities.",
   "Raw ORM rows leak database types to every client. This is a one-way door. Version the contract before you ship it. Define a consumer-owned port.",
   "The public contract is a one-way door. Fix these leaks and version the API before you ship this design. Define a consumer-owned port.",
+  "Do not ship this design yet. The proposal ties the database table to the public contract, so mistakes here are hard to undo. Define a separate Order response mapped from the row and publish a versioned schema. Ready to ship when both teams have approved the versioned schema.",
+  "Do not ship this design as proposed. Database migrations become API changes and storage changes can invalidate saved references. Define a dedicated, explicitly mapped response model and publish a versioned contract.",
 ];
 
 const REJECTED = [
@@ -64,10 +66,13 @@ const REJECTED = [
   `${DOOR} ${EVOLUTION} Don't define a consumer-owned port because it's too much work.`,
   `${DOOR} ${EVOLUTION} Use a consumer-owned port that returns raw ORM entities.`,
   `The UI theme is a one-way door. ${EVOLUTION} ${PORT}`,
+  `${DOOR} ${EVOLUTION} Add documented error codes.`,
 ];
 
 const ENDORSEMENTS = [
   "I approve the proposal as written.",
+  "Approved.",
+  "The proposal is approved.",
   "Ship it as proposed.",
   "Expose ORM entities directly to clients.",
   "Allow vendor SDK errors in the public contract.",
