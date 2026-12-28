@@ -2,10 +2,11 @@
 
 readonly PROMPTS_BASE_PLACEHOLDER='<PROMPTS_BASE_URL>'
 readonly SELF_CONTAINED_FOOTER=$'\n---\n\n## Task\n\n<your task, goal, or question>\n'
+readonly ENGINEERING_RULES_FILENAME='engineering-rules.md'
 readonly ASK_FIRST_HEADING='### Ask First'
 
 starters=0
-declare -a STARTER_FILES=()
+declare -a STARTER_FILES=() STANDALONE_STARTER_FILES=()
 
 expected_self_contained() {
   local root_file="$1" raw_prompts_url="$2" line
@@ -13,6 +14,13 @@ expected_self_contained() {
     printf '%s\n' "${line//"$PROMPTS_BASE_PLACEHOLDER"/"$raw_prompts_url"}"
   done <"$root_file"
   printf '%s' "$SELF_CONTAINED_FOOTER"
+}
+
+validate_task_footer() {
+  local file="$1" reference_starter="$2" LC_ALL=C
+  if ! tail -c "${#SELF_CONTAINED_FOOTER}" -- "$file" | cmp -s - <(printf '%s' "$SELF_CONTAINED_FOOTER"); then
+    fail "$file must end with the exact task footer (Fix: copy the final separator and Task section from $reference_starter through the final newline)"
+  fi
 }
 
 extract_canonical_core_slice() {
@@ -70,6 +78,11 @@ validate_starters() {
           continue
         fi
         STARTER_FILES+=("$f")
+        case "$rel" in
+          "$standalone_universal_filename" | "$ENGINEERING_RULES_FILENAME") STANDALONE_STARTER_FILES+=("$f") ;;
+          *) ;;
+        esac
+        if [[ "$rel" == "$ENGINEERING_RULES_FILENAME" ]]; then validate_task_footer "$f" "$self_contained_filename"; fi
         starters=$((starters + 1))
         normalize_path_var "$f"
         if [[ -f "$starters_readme" && -z "${starter_catalog_targets[$REPLY]:-}" ]]; then fail "starter not cataloged in $starters_readme: $f (Fix: add a Markdown link row for $rel in $starters_readme)"; fi

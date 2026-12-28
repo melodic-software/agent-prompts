@@ -8,6 +8,7 @@ REPO_ROOT="$(cd -- "$SCRIPT_DIR/.." && pwd)"
 readonly REPO_ROOT
 readonly VALIDATOR="$SCRIPT_DIR/check-prompts.sh"
 readonly RAW_BASE="https://raw.githubusercontent.com/melodic-software/agent-prompts/main"
+readonly FIXTURE_TASK_FOOTER=$'\n---\n\n## Task\n\n<your task, goal, or question>\n'
 unset CHECK_PROMPTS_RAW_BASE_URL GITHUB_REPOSITORY
 
 # shellcheck source=check-test-lib.sh disable=SC1091  # outside-limit: standalone shellcheck runs without -x and cannot follow SCRIPT_DIR sources: https://www.shellcheck.net/wiki/SC1091
@@ -26,7 +27,7 @@ source "$SCRIPT_DIR/lib/check-symlink-tests.sh"
 sync_fixture_self_contained() {
   local dir="$1"
   sed "s|<PROMPTS_BASE_URL>|${RAW_BASE}/prompts|g" "$dir/prompts/ROOT.md" >"$dir/starters/self-contained.md"
-  printf '\n---\n\n## Task\n\n<your task, goal, or question>\n' >>"$dir/starters/self-contained.md"
+  printf '%s' "$FIXTURE_TASK_FOOTER" >>"$dir/starters/self-contained.md"
 }
 
 add_adapter_fixture() {
@@ -964,6 +965,7 @@ main() {
   test_symlinked_content_root
   test_host_path_in_verbatim
   test_standalone_universal_leaks
+  test_engineering_rules_starter "$FIXTURE_TASK_FOOTER"
   test_standalone_universal_ask_first_stops
   test_end_to_end_merge_gate
   test_closed_set_category_and_slot
