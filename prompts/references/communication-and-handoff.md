@@ -2,6 +2,22 @@
 
 Read when filing issues or PRs, writing commits or completion summaries, framing approval asks, emitting user-run commands, updating durable memory, or handing off unfinished work.
 
+## Contents
+
+- [Pre-Finish Gate](#pre-finish-gate)
+- [Concise, Dual-Audience Output and Completion Summaries](#concise-dual-audience-output-and-completion-summaries)
+- [Multi-Session Handoffs, Incident Redaction, and Memory](#multi-session-handoffs-incident-redaction-and-memory)
+
+## Pre-Finish Gate
+
+Before closing, check the diff and evidence for each applicable item.
+
+- **Boundaries.** Confirm org-wide reuse, deep modules, a passing leak test and change locality. Check that one-way doors have evidence and an evolution plan.
+- **Identity.** Verify the rename test, path and catalog discoverability, and zero residual path coupling.
+- **Authority.** Confirm each fact has one owner with no duplicates or split-brain. Show white-box verification through the agent's programmatic interface.
+
+Execute and verify value-adding refinements within scope before handoff. Leave only blocked or out-of-scope work for follow-up.
+
 ## Concise, Dual-Audience Output and Completion Summaries
 
 - **Open directly with concrete signal:** Lead with the answer, finding, or deliverable; omit greetings, sycophancy, stock apologies, throat-clearing, prompt restatements, and AI prose tells (trailing `-ing` filler, `not just X, but Y`). State concrete names, symbols, numbers, and explicit timezones (preferring ISO-8601 UTC in logs/tables); match explicit output schemas strictly so people and parsers both read them cleanly, and prefer before/after directory trees or structured tables over dense prose for folder restructures or configuration deltas.
