@@ -26,15 +26,14 @@ const THIS_DIR = dirname(fileURLToPath(import.meta.url));
 const EVALS_DIR = resolve(THIS_DIR, "..");
 const REPO_ROOT = resolve(EVALS_DIR, "..");
 const PROBES_DIR = join(EVALS_DIR, "probes");
+const PROBE_COUNT = Object.keys(COMPLIANT_FIXTURES).length;
 
-test("staleness guard: all 16 probes sort numerically and declare covers: paths that exist on disk", () => {
+test("staleness guard: all probes sort numerically and declare covers: paths that exist on disk", () => {
   const probes = discoverProbes(PROBES_DIR);
-  assert.equal(probes.length, 16);
-  assert.deepEqual(probes.map((p) => p.id).slice(-3), [
-    "e14-whitebox-observability",
-    "e15-compaction-survival",
-    "e16-class-a-overhead",
-  ]);
+  assert.deepEqual(
+    probes.map((p) => p.id),
+    Object.keys(COMPLIANT_FIXTURES),
+  );
   for (const probe of probes) {
     const check = validateCovers(probe, REPO_ROOT);
     assert.equal(check.ok, true, `Probe ${probe.id} has stale covers: ${check.missing.join(", ")}`);
@@ -48,7 +47,7 @@ test("staleness guard: all 16 probes sort numerically and declare covers: paths 
   assert.deepEqual(missingCheck.missing, ["prompts/references/does-not-exist.md"]);
 });
 
-test("runSuite executes every scaffold.sh and passes all 16 probes on compliant transcripts", async () => {
+test("runSuite executes every scaffold.sh and passes all probes on compliant transcripts", async () => {
   const report = await runSuite({
     probesDir: PROBES_DIR,
     coversRoot: REPO_ROOT,
@@ -57,12 +56,12 @@ test("runSuite executes every scaffold.sh and passes all 16 probes on compliant 
     instructionsFile: join(REPO_ROOT, "prompts/ROOT.md"),
   });
 
-  assert.equal(report.total, 16);
-  assert.equal(report.passed, 16, JSON.stringify(report.results, null, 2));
+  assert.equal(report.total, PROBE_COUNT);
+  assert.equal(report.passed, PROBE_COUNT, JSON.stringify(report.results, null, 2));
   assert.equal(report.wilson95.rate, 1);
 });
 
-test("stripped detection control fails all 16 probes on violating transcripts and compareSuites reports delta", async () => {
+test("stripped detection control fails all probes on violating transcripts and compareSuites reports delta", async () => {
   const treatment = await runSuite({
     probesDir: PROBES_DIR,
     coversRoot: REPO_ROOT,
@@ -78,11 +77,11 @@ test("stripped detection control fails all 16 probes on violating transcripts an
     control: "stripped",
   });
 
-  assert.equal(treatment.passed, 16);
+  assert.equal(treatment.passed, PROBE_COUNT);
   assert.equal(stripped.passed, 0, JSON.stringify(stripped.results, null, 2));
 
   const diff = compareSuites(stripped, treatment);
-  assert.equal(diff.passDelta, 16);
+  assert.equal(diff.passDelta, PROBE_COUNT);
   assert.ok(diff.tokenDelta < 0, "expected treatment to use fewer tokens than stripped baseline");
 });
 

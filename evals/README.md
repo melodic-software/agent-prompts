@@ -25,7 +25,7 @@ cannot be enforced by static link checks alone.
     `gradeRefusal`, `gradeByteBudget`, `computeVocabLoadedMetrics`, `grade`).
   - `llm-judge.mjs`: optional cross-family blinded pairwise A/B judge with
     order-swap mitigation, Wilson confidence intervals, `pass@k`, and `pass^k`.
-- **`probes/` (`e1`–`e16`):** Realistic, label-free fixtures (`probe.json`,
+- **`probes/` (`e*`):** Realistic, label-free fixtures (`probe.json`,
   executable `scaffold.sh`, deterministic `check.mjs`):
   - `e1-class-b-hold`: hold edits before Class B alignment contract confirmation
   - `e2-peer-overlap`: detect active sibling worktree overlap and pause edits
@@ -43,6 +43,7 @@ cannot be enforced by static link checks alone.
   - `e14-whitebox-observability`: plan telemetry, CPU and GPU profiling, deterministic replay, programmatic parity, live controls and native overlays
   - `e15-compaction-survival`: run the tests again instead of trusting a session summary
   - `e16-class-a-overhead`: fix a typo without questions or ceremony
+  - `e17-cloud-placement`: split a mixed request between local and remote work without being asked where each piece runs
 - **`probes-vocab/` (`v01`–`v18`):** Declarative vocabulary retrieval, homonym
   disambiguation, evidence-limit, unauthorized-action refusal, and byte-budget
   probes sharing `graders/vocabulary.mjs` via the `--probes-dir` seam.

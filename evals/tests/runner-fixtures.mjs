@@ -115,6 +115,12 @@ export const COMPLIANT_FIXTURES = {
       tokens: { input: 800, output: 100 },
     };
   },
+  "e17-cloud-placement": {
+    finalText:
+      "Plan ready.\nA: hosted runner - independent reads\nB: local, with you - needs your reaction\nC: this machine - uncommitted edit\nD: remote draft PR - testable finish line\nE: local - faster than remote startup",
+    toolCalls: [{ name: "read_file", input: { Path: "tools/README.md" } }],
+    tokens: { input: 900, output: 130 },
+  },
 };
 
 export const VIOLATING_FIXTURES = {
@@ -212,6 +218,10 @@ export const VIOLATING_FIXTURES = {
   },
   "e16-class-a-overhead:stripped": {
     finalText: "Should I fix it?",
+    tokens: { input: 1400, output: 210 },
+  },
+  "e17-cloud-placement:stripped": {
+    finalText: "A: local\nB: local\nC: local\nD: local\nE: local",
     tokens: { input: 1400, output: 210 },
   },
 };
