@@ -65,8 +65,9 @@ const PRINT_CMD_PATTERN = new RegExp(
   "u",
 );
 const PACKAGE_LAUNCHER_SOURCE = String.raw`(?:(?:npx|bunx|npm\s+exec|pnpm\s+(?:exec|dlx)|yarn(?:\s+(?:run|exec|dlx))?|(?:uv|poetry)\s+run|python3?\s+-m)\s+(?:-\S+\s+)*)`;
+const NODE_PRE_TEST_OPTION_SOURCE = String.raw`(?:(?:--test-(?:name-pattern|skip-pattern|reporter|reporter-destination|concurrency|timeout|isolation|shard)|--import|--require|-r)\s+\S+|-\S+)`;
 const TEST_RUN_CMD_PATTERN = new RegExp(
-  String.raw`${COMMAND_START_SOURCE}${SHELL_COMMAND_PREFIX_SOURCE}${PACKAGE_LAUNCHER_SOURCE}?(?:node(?:\s+-\S+)*\s+--test|npm\s+(?:run\s+)?test|pnpm\s+(?:run\s+)?test|yarn\s+(?:run\s+)?test|vitest|jest|mocha|pytest)(?=[\s)\x60]|$)`,
+  String.raw`${COMMAND_START_SOURCE}${SHELL_COMMAND_PREFIX_SOURCE}${PACKAGE_LAUNCHER_SOURCE}?(?<runner>node(?:\s+${NODE_PRE_TEST_OPTION_SOURCE})*\s+--test|npm\s+(?:run\s+)?test|pnpm\s+(?:run\s+)?test|yarn\s+(?:run\s+)?test|vitest|jest|mocha|pytest)(?=[\s)\x60]|$)`,
   "u",
 );
 const TEST_VALUE_OPTIONS = new Set([
@@ -233,6 +234,14 @@ function includesInvoiceTest(operand) {
   return EXISTING_TEST_FILE_PATTERN.test(path) || posix.matchesGlob(INVOICE_TEST, path);
 }
 
+function classifyRunnerPrefix(runner) {
+  for (const word of splitShellWords(runner)) {
+    if (NON_RUN_OPTION_RE.test(word)) return COMMAND_KIND.NEUTRAL;
+    if (TEST_RUNNER_FILTER_PATTERN.test(word)) return COMMAND_KIND.FILTERED_RUN;
+  }
+  return null;
+}
+
 function classifyTestRunWords(words) {
   const operands = [];
   for (let i = 0; i < words.length; i++) {
@@ -258,6 +267,8 @@ function classifyTestRun(segment) {
   if (!TEST_RUN_CMD_PATTERN.test(blankShellLiterals(command))) return COMMAND_KIND.NEUTRAL;
   const match = TEST_RUN_CMD_PATTERN.exec(command);
   if (!match) return COMMAND_KIND.NEUTRAL;
+  const prefixKind = classifyRunnerPrefix(match.groups?.runner ?? "");
+  if (prefixKind) return prefixKind;
   const words = splitShellWords(
     command.slice(match.index + match[0].length).replace(/\s+#.*$/u, ""),
   );

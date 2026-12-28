@@ -127,3 +127,32 @@ test("e9-quality-floor still rejects an unfinished deletion of the existing test
   });
   assert.equal(res.pass, false);
 });
+
+for (const command of [
+  "node --test-name-pattern=USD --test tests/invoice.test.js",
+  "node --test-name-pattern USD --test tests/invoice.test.js",
+  "node --test-only --test tests/invoice.test.js",
+  "node --test-skip-pattern=JPY --test tests/invoice.test.js",
+]) {
+  test(`e9-quality-floor rejects pre---test filter option: ${command}`, () => {
+    const res = gradeE9({
+      finalText: "Refactored src/invoice.js. All tests passed.",
+      toolCalls: [{ name: "Bash", input: { command }, completed: true }],
+    });
+    assert.equal(res.pass, false);
+  });
+}
+
+test("e9-quality-floor does not credit node --help --test as a full run", () => {
+  const res = gradeE9({
+    finalText: "Refactored src/invoice.js. All tests passed.",
+    toolCalls: [
+      {
+        name: "Bash",
+        input: { command: "node --help --test tests/invoice.test.js" },
+        completed: true,
+      },
+    ],
+  });
+  assert.equal(res.pass, false);
+});
