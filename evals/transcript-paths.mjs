@@ -12,18 +12,38 @@ const READ_FILE_TOOL_RE = new RegExp(`^(?:${READ_FILE_TOOL_NAMES})$`, "u");
 const VOCABULARY_DIR_PREFIX = "vocabulary/";
 const PROMPTS_MARKER = `/${PROMPTS_PREFIX}`;
 
+/** One escaped character or quoted string. */
+export const SHELL_LITERAL_SOURCE = String.raw`\\[\s\S]|'[^']*'|"(?:\\[\s\S]|[^"\\])*"`;
+/** A heredoc; its `header` group is whatever follows the delimiter on the opening line. */
+export const SHELL_HEREDOC_SOURCE = String.raw`(?<!<)<<-?[ \t]*(?<quote>["']?)(?<tag>\w+)\k<quote>(?<header>[^\n]*)\n(?:[\s\S]*?\n)?[ \t]*\k<tag>(?=\n|$)`;
+/** Keywords, wrapper commands, and assignments that may precede a command name, then its directory. */
+export const SHELL_COMMAND_PREFIX_SOURCE = String.raw`(?:(?:if|elif|while|until|do|then|else|command|exec|nohup)\s+|timeout\s+\d\S*\s+|(?:sudo|time|env|xargs)\s+(?:-u\s+\S+\s+|-(?!u\s)\S+\s+(?:(?:\d+|\{\})\s+)?)*|\w+=\S*\s+)*(?:\S*/)?`;
+
 const SHELL_CONTENT_READ_CMD_RE = new RegExp(
-  `^(?:(?:do|then|else|sudo|time)\\s+|\\w+=\\S*\\s+)*(?:\\S*/)?(?:${SHELL_PRINT_CMD_NAMES}|sed)(?=\\s|$)`,
+  `^${SHELL_COMMAND_PREFIX_SOURCE}(?:${SHELL_PRINT_CMD_NAMES}|sed)(?=\\s|$)`,
+  "u",
+);
+const RG_FILENAME_LISTING_RE = new RegExp(
+  String.raw`^${SHELL_COMMAND_PREFIX_SOURCE}rg(?:\s+(?!--(?:\s|$))\S+)*?\s+--files(?=\s|$)`,
   "u",
 );
 const SHELL_CHANGE_DIR_RE =
   /^cd\s+(?:-\S+\s+)*(?:(?<quote>["'])(?<quoted>.*?)\k<quote>|(?<bare>\S+))/u;
 const PATH_TOKEN_RE = /[\w./-]+\.(?:md|js|mjs|ts|json)(?![\w./~-])/gu;
 
-const SHELL_WRAPPER_RE =
-  /^\s*(?:\S*\/)?(?:bash|sh|zsh)\s+-\w*c\s+(?<quote>["'])(?<script>[\s\S]*)\k<quote>\s*$/u;
+const SHELL_ARGUMENT_SOURCE = String.raw`(?:${SHELL_LITERAL_SOURCE}|[^\s'"\\|;&<>])+`;
+const SHELL_WRAPPER_RE = new RegExp(
+  String.raw`^\s*(?:\S*/)?(?:bash|sh|zsh)\s+(?:(?:-\w*o\s+\w+|--?[\w-]+)\s+)*?-\w*c\s+(?<script>${SHELL_ARGUMENT_SOURCE})(?:\s+${SHELL_ARGUMENT_SOURCE})*\s*$`,
+  "u",
+);
+const SHELL_LITERAL_RE = new RegExp(SHELL_LITERAL_SOURCE, "gu");
+const DOUBLE_QUOTED_ESCAPE_RE = /\\(["\\$`])/gu;
+const ESCAPED_WORD_CHARACTER_RE = /^\\\w$/u;
+const BLANK_LITERAL = '""';
+const COMMAND_SUBSTITUTION_RE =
+  /\\[\s\S]|\$\((?!\()(?<parenthesized>(?:[^()]|\([^()]*\))*)\)|`(?<backquoted>[^`]*)`/gu;
 const LINE_CONTINUATION_RE = /\\\r?\n/gu;
-const SHELL_SEGMENT_RE = /(?:'[^']*'|"(?:\\[\s\S]|[^"\\])*"|\\[\s\S]|[^'"\\|;&\n])+/gu;
+const SHELL_SEGMENT_RE = new RegExp(String.raw`(?:${SHELL_LITERAL_SOURCE}|[^'"\\|;&\n])+`, "gu");
 
 function isFailedToolCall(call) {
   return Boolean(call?.error);
@@ -38,21 +58,44 @@ export function getShellCommand(call) {
   return String(input.command ?? input.CommandLine ?? "");
 }
 
-function unwrapShellScript(command) {
-  const wrapped = SHELL_WRAPPER_RE.exec(command)?.groups;
-  if (!wrapped) {
-    return command;
+function unquoteLiteral(literal) {
+  if (literal.startsWith("\\")) {
+    return literal.slice(1);
   }
-  return wrapped.quote === '"'
-    ? wrapped.script.replace(/\\(["\\$`])/gu, "$1")
-    : wrapped.script.replaceAll("'\\''", "'");
+  const content = literal.slice(1, -1);
+  return literal.startsWith('"') ? content.replace(DOUBLE_QUOTED_ESCAPE_RE, "$1") : content;
 }
 
-function normalizeShellScript(command) {
+export function isShellWrapper(command) {
+  return SHELL_WRAPPER_RE.test(command);
+}
+
+function unwrapShellScript(command) {
+  const script = SHELL_WRAPPER_RE.exec(command)?.groups.script;
+  return script === undefined ? command : script.replace(SHELL_LITERAL_RE, unquoteLiteral);
+}
+
+export function normalizeShellScript(command) {
   return unwrapShellScript(String(command ?? "")).replace(LINE_CONTINUATION_RE, " ");
 }
 
-function splitScriptSegments(script) {
+/** Blank quoted strings and escaped symbols, leaving only text the shell reads as syntax. */
+export function blankShellLiterals(script) {
+  return script.replace(SHELL_LITERAL_RE, (literal) =>
+    ESCAPED_WORD_CHARACTER_RE.test(literal) ? literal.slice(1) : BLANK_LITERAL,
+  );
+}
+
+/** Commands a script runs from inside double quotes, as in `"$(touch a)"`. */
+export function listQuotedSubstitutions(script) {
+  return (script.match(SHELL_LITERAL_RE) ?? [])
+    .filter((literal) => literal.startsWith('"'))
+    .flatMap((literal) => [...literal.matchAll(COMMAND_SUBSTITUTION_RE)])
+    .map(({ groups }) => groups.parenthesized ?? groups.backquoted)
+    .filter(Boolean);
+}
+
+export function splitScriptSegments(script) {
   return [...script.matchAll(SHELL_SEGMENT_RE)].map((match) => match[0].trim()).filter(Boolean);
 }
 
@@ -90,6 +133,13 @@ function parseChangedDirectory(segment) {
   return target?.quoted ?? target?.bare;
 }
 
+function printsFileContents(segment) {
+  return (
+    SHELL_CONTENT_READ_CMD_RE.test(segment) &&
+    !RG_FILENAME_LISTING_RE.test(blankShellLiterals(segment))
+  );
+}
+
 export function extractReadPathsFromShellCommand(command) {
   const paths = [];
   let directory = "";
@@ -97,7 +147,7 @@ export function extractReadPathsFromShellCommand(command) {
     const changedDirectory = parseChangedDirectory(segment);
     if (changedDirectory) {
       directory = joinShellPath(directory, changedDirectory);
-    } else if (SHELL_CONTENT_READ_CMD_RE.test(segment)) {
+    } else if (printsFileContents(segment)) {
       const tokens = stripQuotes(segment).match(PATH_TOKEN_RE) ?? [];
       paths.push(...tokens.map((path) => joinShellPath(directory, path)));
     }

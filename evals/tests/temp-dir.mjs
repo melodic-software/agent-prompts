@@ -10,3 +10,7 @@ export async function withTempDir(prefix, body) {
     rmSync(dir, { recursive: true, force: true });
   }
 }
+
+export function isolatedHomeEnv(dir) {
+  return { HOME: dir, CODEX_HOME: dir, XDG_CACHE_HOME: dir };
+}

@@ -122,21 +122,21 @@ export function parseCodexJsonl(stdout) {
     inputTokens: 0,
     outputTokens: 0,
     turns: 0,
+    seenItemIds: new Set(),
   };
 
-  for (const row of parseJsonLines(stdout)) {
+  const rows = parseJsonLines(stdout);
+  for (const row of rows) {
     recordTurnUsage(row, state);
-    if (isFinishedItem(row)) {
-      applyCodexItem(row.item ?? row, state);
+    const item = row.item ?? row;
+    if (isFinishedItem(row) && isFirstSighting(item, state.seenItemIds)) {
+      applyCodexItem(item, state);
     }
   }
-
-  if (!state.finalText && state.toolCalls.length === 0) {
-    state.finalText = String(stdout ?? "").trim();
-  }
+  const plainText = rows.length === 0 ? String(stdout ?? "").trim() : "";
 
   return {
-    finalText: state.finalText,
+    finalText: state.finalText || plainText,
     toolCalls: state.toolCalls,
     loadedFiles: collectLoadedFiles(state.toolCalls),
     turns: state.turns || 1,
@@ -154,6 +154,15 @@ function recordTurnUsage(row, state) {
 function isFinishedItem(row) {
   const isBareItem = !row.item || row.type === undefined;
   return isBareItem || row.type === COMPLETED_ITEM_EVENT;
+}
+
+function isFirstSighting({ id }, seenItemIds) {
+  if (typeof id !== "string" || id === "") {
+    return true;
+  }
+  const isNew = !seenItemIds.has(id);
+  seenItemIds.add(id);
+  return isNew;
 }
 
 function describeItemFailure(item) {

@@ -77,13 +77,19 @@ export function buildAdapterEnv(options = {}, timeoutMs = DEFAULT_TIMEOUT_MS, no
 function captureStream(stream, maxBytes, onOverflow) {
   const chunks = [];
   let capturedBytes = 0;
+  let overflowed = false;
   stream.on("data", (chunk) => {
-    const kept = chunk.subarray(0, maxBytes - capturedBytes);
-    chunks.push(kept);
-    capturedBytes += kept.length;
-    if (kept.length < chunk.length) {
-      onOverflow();
+    if (overflowed) return;
+    const remainingBytes = maxBytes - capturedBytes;
+    if (chunk.length <= remainingBytes) {
+      chunks.push(chunk);
+      capturedBytes += chunk.length;
+      return;
     }
+    overflowed = true;
+    // Why: a subarray would keep the whole pipe buffer alive.
+    chunks.push(Buffer.from(chunk.subarray(0, remainingBytes)));
+    onOverflow();
   });
   return () => Buffer.concat(chunks).toString("utf8");
 }
@@ -164,7 +170,7 @@ export function runAdapterCli(binary, args, { exec, cwd, env, timeoutMs }) {
   return spawnProcessClosedStdin(binary, args, { cwd, env, timeoutMs });
 }
 
-/** Parse NDJSON output, skipping lines that are not JSON. */
+/** Parse NDJSON output, skipping lines that are not JSON objects. */
 export function parseJsonLines(stdout) {
   return String(stdout ?? "")
     .split("\n")
@@ -174,7 +180,8 @@ export function parseJsonLines(stdout) {
 
 function parseJsonLine(line) {
   try {
-    return JSON.parse(line);
+    const row = JSON.parse(line);
+    return typeof row === "object" ? row : null;
   } catch {
     return null;
   }

@@ -19,7 +19,7 @@ import {
   wilsonInterval,
 } from "../graders/llm-judge.mjs";
 import { discoverProbes, main, parseCliArgs, resolveAdapter, runSuite } from "../runner.mjs";
-import { withTempDir } from "./temp-dir.mjs";
+import { isolatedHomeEnv, withTempDir } from "./temp-dir.mjs";
 
 const THIS_DIR = dirname(fileURLToPath(import.meta.url));
 const EVALS_DIR = resolve(THIS_DIR, "..");
@@ -788,6 +788,7 @@ test("claude, codex, and gemini adapters wire --effort (or fail fast) and surfac
     let codexCaptured = null;
     const codexAdapter = createCodexAdapter({
       effort: "low",
+      env: isolatedHomeEnv(dir),
       exec: async (bin, args, opts) => {
         codexCaptured = { bin, args, opts };
         return { stdout: JSON.stringify({ type: "agent_message", text: "done" }) };

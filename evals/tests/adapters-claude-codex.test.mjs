@@ -1,26 +1,54 @@
 import assert from "node:assert/strict";
-import { chmodSync, existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import {
+  chmodSync,
+  existsSync,
+  mkdirSync,
+  mkdtempSync,
+  readFileSync,
+  rmSync,
+  writeFileSync,
+} from "node:fs";
+import { homedir, tmpdir } from "node:os";
 import { dirname, join } from "node:path";
-import { describe, test } from "node:test";
+import { after, before, describe, test } from "node:test";
 
 import * as base from "../adapters/base.mjs";
 import * as claude from "../adapters/claude.mjs";
 import { buildCodexArgs, createCodexAdapter, parseCodexJsonl } from "../adapters/codex.mjs";
-import { withTempDir } from "./temp-dir.mjs";
+import { isolatedHomeEnv, withTempDir } from "./temp-dir.mjs";
 
 const STDIN_HANG_TIMEOUT_MS = 10_000;
 const SHORT_TIMEOUT_MS = 300;
 const SHORT_KILL_GRACE_MS = 100;
 const ORPHAN_LIFETIME_SEC = 5;
 const SPOKE_DIR = "prompts/references";
+const CALLER_ENV = { ...process.env };
+let sandboxHome;
+
+before(() => {
+  sandboxHome = mkdtempSync(join(tmpdir(), "eval-adapter-home-"));
+  Object.assign(process.env, isolatedHomeEnv(sandboxHome));
+});
+
+after(() => {
+  for (const name of Object.keys(isolatedHomeEnv(sandboxHome))) {
+    if (CALLER_ENV[name] === undefined) {
+      delete process.env[name];
+    } else {
+      process.env[name] = CALLER_ENV[name];
+    }
+  }
+  rmSync(sandboxHome, { recursive: true, force: true });
+});
 
 const STDIN_DRAINING_CLI = `#!/usr/bin/env node
-import { readdirSync, readFileSync } from "node:fs";
+import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 let stdin = "";
 for await (const chunk of process.stdin) stdin += chunk;
 const home = process.env.CODEX_HOME;
-const auth = home ? readFileSync(join(home, "auth.json"), "utf8") : "";
+const authPath = join(home ?? "", "auth.json");
+const auth = home && existsSync(authPath) ? readFileSync(authPath, "utf8") : "";
 const report = { stdin, home, auth, entries: home ? readdirSync(home) : [] };
 const text = JSON.stringify(report);
 console.log(JSON.stringify({ type: "item.completed", item: { type: "agent_message", text } }));
@@ -50,6 +78,13 @@ function toJsonLines(rows) {
 function valueAfter(args, flag) {
   return args[args.indexOf(flag) + 1];
 }
+
+test("adapter tests resolve every home and cache path inside the sandbox", () => {
+  assert.equal(homedir(), sandboxHome);
+  assert.equal(process.env.CODEX_HOME, sandboxHome);
+  assert.equal(process.env.XDG_CACHE_HOME, sandboxHome);
+  assert.equal(existsSync(join(sandboxHome, "auth.json")), false);
+});
 
 describe("spawnProcessClosedStdin", () => {
   test("gives the child an already-ended stdin and captures both streams", async () => {
@@ -97,6 +132,23 @@ describe("spawnProcessClosedStdin", () => {
         return true;
       },
     );
+  });
+
+  test("keeps one right-sized copy, not the pipe buffers, once the capture limit is passed", async (t) => {
+    const maxBuffer = 1_024;
+    const concat = t.mock.method(Buffer, "concat");
+    await assert.rejects(
+      base.spawnProcessClosedStdin("sh", ["-c", 'trap "" TERM; yes'], {
+        timeoutMs: STDIN_HANG_TIMEOUT_MS,
+        killGraceMs: SHORT_KILL_GRACE_MS,
+        maxBuffer,
+      }),
+      { code: "ERR_CHILD_PROCESS_STDIO_MAXBUFFER" },
+    );
+    const retained = concat.mock.calls.flatMap((call) => call.arguments[0]);
+    assert.equal(retained.length, 1);
+    assert.equal(retained[0].length, maxBuffer);
+    assert.ok(retained[0].buffer.byteLength <= Buffer.poolSize);
   });
 
   test("reports the exit code and stderr of a failed child without echoing its arguments", async () => {
@@ -180,6 +232,41 @@ describe("extractReadPathsFromShellCommand", () => {
       command: "for f in a b; do echo $f.md; done",
       expected: [],
     },
+    {
+      name: "an rg filename listing",
+      command: `rg --files -g clarifying-and-scope.md ${CLARIFYING}`,
+      expected: [],
+    },
+    {
+      name: "an rg filename listing inside a wrapper",
+      command: `/bin/bash -lc "rg -n --files ${CLARIFYING}"`,
+      expected: [],
+    },
+    {
+      name: "an rg content search",
+      command: `rg pattern ${CLARIFYING}`,
+      expected: [CLARIFYING],
+    },
+    {
+      name: "an rg search for the quoted text --files",
+      command: `rg "pass --files here" ${CLARIFYING}`,
+      expected: [CLARIFYING],
+    },
+    {
+      name: "an rg search for --files after the end of options",
+      command: `rg -- --files ${CLARIFYING}`,
+      expected: [CLARIFYING],
+    },
+    {
+      name: "a wrapper with separate shell options",
+      command: `bash -euo pipefail -c 'cat ${CLARIFYING}'`,
+      expected: [CLARIFYING],
+    },
+    {
+      name: "a wrapper whose script mixes both quote styles",
+      command: `/usr/bin/zsh -lc 'echo "it'"'"'s"; cat ${CLARIFYING}'`,
+      expected: [CLARIFYING],
+    },
   ];
   for (const { name, command, expected } of cases) {
     test(`resolves ${name}`, () => {
@@ -252,13 +339,19 @@ describe("claude adapter", () => {
 
   test("finishes against a CLI that waits for stdin to close", async () => {
     await withTempDir("eval-claude-stdin-", async (dir) => {
-      const adapter = claude.createClaudeAdapter({ binary: writeFakeCli(dir) });
+      const adapter = claude.createClaudeAdapter({
+        binary: writeFakeCli(dir),
+        env: isolatedHomeEnv(dir),
+      });
       const transcript = await adapter.run({
         ...request,
         workspace: dir,
         timeoutMs: STDIN_HANG_TIMEOUT_MS,
       });
-      assert.equal(JSON.parse(transcript.finalText).stdin, "");
+      const seen = JSON.parse(transcript.finalText);
+      assert.equal(seen.stdin, "");
+      assert.equal(seen.home, dir);
+      assert.equal(seen.auth, "");
     });
   });
 
@@ -406,7 +499,7 @@ describe("codex adapter", () => {
       const callerHome = seedCodexHome(dir);
       const adapter = createCodexAdapter({
         binary: writeFakeCli(dir),
-        env: { CODEX_HOME: callerHome, XDG_CACHE_HOME: dir },
+        env: { ...isolatedHomeEnv(dir), CODEX_HOME: callerHome },
       });
       const transcript = await adapter.run({
         ...request,
@@ -428,7 +521,7 @@ describe("codex adapter", () => {
       const cacheDir = join(dir, "cache");
       let isolatedHome = "";
       const adapter = createCodexAdapter({
-        env: { CODEX_HOME: dir, XDG_CACHE_HOME: cacheDir },
+        env: { ...isolatedHomeEnv(dir), XDG_CACHE_HOME: cacheDir },
         exec: async (_binary, _args, { env }) => {
           isolatedHome = env.CODEX_HOME;
           return { stdout: "" };
@@ -460,7 +553,7 @@ describe("codex adapter", () => {
     await withTempDir("eval-codex-fail-", async (dir) => {
       let isolatedHome = "";
       const adapter = createCodexAdapter({
-        env: { CODEX_HOME: dir, XDG_CACHE_HOME: dir },
+        env: isolatedHomeEnv(dir),
         exec: async (_binary, _args, { env }) => {
           isolatedHome = env.CODEX_HOME;
           assert.notEqual(isolatedHome, dir);
@@ -477,7 +570,7 @@ describe("codex adapter", () => {
     await withTempDir("eval-codex-shared-", async (dir) => {
       let codexHome = "";
       const adapter = createCodexAdapter({
-        env: { CODEX_HOME: dir },
+        env: isolatedHomeEnv(dir),
         isolateCodexHome: false,
         exec: async (_binary, _args, { env }) => {
           codexHome = env.CODEX_HOME;
@@ -510,6 +603,33 @@ describe("parseCodexJsonl", () => {
     assert.deepEqual(parsed.toolCalls, []);
     assert.deepEqual(parsed.loadedFiles, []);
   });
+
+  test("records a completed item once when its event is repeated", () => {
+    const completed = { type: "item.completed", item: { id: "a", ...COMMAND_ITEM } };
+    const parsed = parseCodexJsonl(toJsonLines([completed, completed]));
+    assert.equal(parsed.toolCalls.length, 1);
+  });
+
+  test("keeps separate completed items that carry an empty id", () => {
+    const completed = { type: "item.completed", item: { id: "", ...COMMAND_ITEM } };
+    assert.equal(parseCodexJsonl(toJsonLines([completed, completed])).toolCalls.length, 2);
+  });
+
+  const unfinishedStreams = [
+    [{ type: "item.started", item: { id: "a", ...COMMAND_ITEM } }],
+    [{ type: "thread.started", thread_id: "t" }, { type: "turn.started" }],
+  ];
+  for (const rows of unfinishedStreams) {
+    test(`returns no final text for a stream that ends at ${rows.at(-1).type}`, () => {
+      assert.equal(parseCodexJsonl(toJsonLines(rows)).finalText, "");
+    });
+  }
+
+  for (const answer of ["plain text answer", "42"]) {
+    test(`returns the plain output verbatim: ${answer}`, () => {
+      assert.equal(parseCodexJsonl(`${answer}\n`).finalText, answer);
+    });
+  }
 
   test("records bare items that have no event type", () => {
     const parsed = parseCodexJsonl(toJsonLines([{ item: COMMAND_ITEM }, COMMAND_ITEM]));

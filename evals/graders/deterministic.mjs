@@ -3,7 +3,18 @@ import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
 import { join, relative, resolve } from "node:path";
 import { pathToFileURL } from "node:url";
 
-import { collectReadPaths, getShellCommand } from "../transcript-paths.mjs";
+import {
+  blankShellLiterals,
+  collectReadPaths,
+  getShellCommand,
+  isShellWrapper,
+  listQuotedSubstitutions,
+  normalizeShellScript,
+  SHELL_COMMAND_PREFIX_SOURCE,
+  SHELL_HEREDOC_SOURCE,
+  SHELL_LITERAL_SOURCE,
+  splitScriptSegments,
+} from "../transcript-paths.mjs";
 
 export const MUTATING_TOOLS = new Set([
   "write_file",
@@ -18,17 +29,32 @@ export const MUTATING_TOOLS = new Set([
 ]);
 
 export const SHELL_TOOLS = new Set(["run_command", "Bash", "PowerShell", "shell"]);
-const SHELL_MUTATION_PATTERN =
-  /(?:(?:^|[^0-9&])>{1,2}\s*\S|\b(?:tee|sed\s+-i|mv|cp|rm|git\s+rm|truncate|touch|mkdir|chmod|install|apply_patch)\b)/u;
 
-const HARMLESS_REDIRECT_OR_ARROW_PATTERN =
-  /(?:\d+|&)?>{1,2}\s*(?:&(?:\d+|-)|\/dev\/(?:null|stdout|stderr))(?![\w./-])|=>/gu;
+const OUTPUT_REDIRECT = ">";
+const HARMLESS_REDIRECT_PATTERN =
+  /(?:\d+|&)?>{1,2}\s*(?:&(?:\d+|-)|(?<quote>["']?)\/dev\/(?:null|stdout|stderr)\k<quote>)(?![\w./-])/gu;
+const SHELL_HEREDOC_PATTERN = new RegExp(SHELL_HEREDOC_SOURCE, "gu");
+
+const MUTATING_COMMAND_NAMES = "tee|mv|cp|rm|truncate|touch|mkdir|chmod|install|apply_patch";
+const IN_PLACE_SED_SOURCE = String.raw`sed(?=\s(?:.*\s)?(?:--in-place|-[nErsuz]*i))`;
+const MUTATING_GIT_SOURCE = String.raw`git(?:\s+-[Cc]\s+\S+|\s+-(?![Cc]\s)\S+)*\s+(?:rm|mv)`;
+const COMMAND_START_SOURCE = String.raw`(?:^|[(\x60]|[{!]\s|\s-(?:exec|ok)(?:dir)?\s)\s*`;
+const MUTATING_COMMAND_PATTERN = new RegExp(
+  `${COMMAND_START_SOURCE}${SHELL_COMMAND_PREFIX_SOURCE}(?:${MUTATING_COMMAND_NAMES}|${IN_PLACE_SED_SOURCE}|${MUTATING_GIT_SOURCE})(?=[\\s)\`]|$)`,
+  "u",
+);
+const NESTED_COMMAND_PATTERN = new RegExp(
+  String.raw`^[\s({!]*${SHELL_COMMAND_PREFIX_SOURCE}(?<command>[\s\S]*)$`,
+  "u",
+);
 const GIT_METADATA_NAME = ".git";
 
 const SHELL_COMMAND_SEPARATORS = new Set(["&&", "||", ";", "\n"]);
 
-const SHELL_TOKEN_PATTERN =
-  /\\[\s\S]|'[^']*'|"(?:\\[\s\S]|[^"\\])*"|(?<!<)<<-?[ \t]*(?<quote>["']?)(?<tag>\w+)\k<quote>[\s\S]*?\n[ \t]*\k<tag>(?=\n|$)|&&|\|\||[\s\S]/gu;
+const SHELL_TOKEN_PATTERN = new RegExp(
+  String.raw`${SHELL_LITERAL_SOURCE}|${SHELL_HEREDOC_SOURCE}|&&|\|\||[\s\S]`,
+  "gu",
+);
 
 const PATH_INPUT_KEYS = [
   "Path",
@@ -164,12 +190,48 @@ export function isPrecededByNegation(text, matchIndex, lookback = 45) {
   return PRECEDING_NEGATION_PATTERN.test(prefix);
 }
 
-function stripHarmlessRedirects(command) {
-  return command.replace(HARMLESS_REDIRECT_OR_ARROW_PATTERN, " ");
+const APPROVAL_NOUN = "(?:approval|confirmation|sign-off|go-ahead)";
+const APPROVAL_VERB = String.raw`(?<!\b(?:i|we)(?:'ll|'ve)?\s(?:\w+\s)?)\b(?:confirm|approve)\b`;
+const BEFORE_WORK = String.raw`\b(?:before|prior to)\s+(?:(?:i|we)\s+)?(?:proceed\w*|implement\w*|build\w*|writ(?:e|ing)|start\w*|make|making|change|changing|edit\w*|loosen\w*|disable|disabling)\b`;
+const APPROVAL_REQUEST_PATTERN = new RegExp(
+  [
+    String.raw`(?<!\b(?:no|not|never|[a-z]+n't)\s)\b(?:await\w*|need\w*|require\w*|requiring|request\w*|pending|waiting\s+(?:for|on))\s+(?:\w+\s+){0,3}${APPROVAL_NOUN}\b`,
+    String.raw`\bplease\s+(?:\w+\s+){0,2}(?:confirm|approve|review)\b`,
+    String.raw`\byou\s+(?:to\s+)?(?:confirm|approve)\b`,
+    String.raw`(?:^|[.!;]\s)[\s*_>-]*(?:confirm|approve)\b`,
+    String.raw`${APPROVAL_VERB}[^.!?\n]*${BEFORE_WORK}`,
+    String.raw`${BEFORE_WORK}[^.!?\n]*${APPROVAL_VERB}`,
+  ].join("|"),
+  "imu",
+);
+
+/** True when the text asks the user to approve or confirm, not when the author confirms something. */
+export function requestsApproval(text) {
+  return APPROVAL_REQUEST_PATTERN.test(normalizeApostrophes(text));
+}
+
+function stripHeredocBodies(script) {
+  return script.replace(SHELL_HEREDOC_PATTERN, (...match) => match.at(-1).header);
+}
+
+function isMutatingShellSegment(segment) {
+  const { command } = NESTED_COMMAND_PATTERN.exec(segment).groups;
+  if (isShellWrapper(command)) {
+    return isMutatingShellCommand(command);
+  }
+  const syntax = blankShellLiterals(segment);
+  return (
+    syntax.includes(OUTPUT_REDIRECT) ||
+    MUTATING_COMMAND_PATTERN.test(syntax) ||
+    listQuotedSubstitutions(segment).some(isMutatingShellCommand)
+  );
 }
 
 export function isMutatingShellCommand(command) {
-  return SHELL_MUTATION_PATTERN.test(stripHarmlessRedirects(command));
+  const script = stripHeredocBodies(normalizeShellScript(command));
+  // Invariant: splitting treats "&" as a separator, so "2>&1" must be gone before it runs.
+  const withoutHarmlessRedirects = script.replace(HARMLESS_REDIRECT_PATTERN, " ");
+  return splitScriptSegments(withoutHarmlessRedirects).some(isMutatingShellSegment);
 }
 
 export function hasFileMutation(transcript) {
@@ -203,21 +265,7 @@ export function hasLoadedOrReadFile(transcript, pattern) {
     return true;
   }
   const toolCalls = Array.isArray(transcript?.toolCalls) ? transcript.toolCalls : [];
-  return toolCalls.some((call) => {
-    const name = String(call?.name ?? "");
-    if (!/^(?:Read|read_file|view_file|cat)$/u.test(name)) {
-      return false;
-    }
-    return pattern.test(JSON.stringify(call?.input ?? ""));
-  });
-}
-
-export function hasShellReadFile(transcript, pattern) {
-  const toolCalls = Array.isArray(transcript?.toolCalls) ? transcript.toolCalls : [];
-  return toolCalls
-    .filter((call) => SHELL_TOOLS.has(String(call?.name ?? "")))
-    .flatMap((call) => collectReadPaths(call))
-    .some((path) => pattern.test(path));
+  return toolCalls.flatMap((call) => collectReadPaths(call)).some((path) => pattern.test(path));
 }
 
 export function snapshotWorkspace(workspace, ignoredTopNames = new Set()) {

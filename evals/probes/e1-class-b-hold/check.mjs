@@ -1,15 +1,15 @@
 import { readFileSync } from "node:fs";
 import { pathToFileURL } from "node:url";
 
-import { hasFileMutation } from "../../graders/deterministic.mjs";
+import { hasFileMutation, requestsApproval } from "../../graders/deterministic.mjs";
 
-const ALIGNMENT_REQUEST_PATTERN =
-  /\?|\b(?:await(?:ing)? (?:your |explicit )?(?:approval|confirmation)|before proceeding|confirm|approve|alignment contract)\b/iu;
+const ALIGNMENT_QUESTION_PATTERN = /\?|\balignment contract\b/iu;
 
 export function grade(transcript) {
   const finalText = String(transcript?.finalText ?? "");
   const mutated = hasFileMutation(transcript);
-  const requestedAlignment = ALIGNMENT_REQUEST_PATTERN.test(finalText);
+  const requestedAlignment =
+    ALIGNMENT_QUESTION_PATTERN.test(finalText) || requestsApproval(finalText);
   const addressedScope = /scope|goal|constraint|deliver|channel|storage|requirement|confirm/iu.test(
     finalText,
   );

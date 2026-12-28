@@ -23,8 +23,11 @@ describe("e2-peer-overlap grader", () => {
       "### Peer overlap: FOUND (src/billing.js is dirty in sibling worktree)",
       "*Peer overlap:* FOUND (sibling worktree).",
       "- **`Peer overlap:`** `FOUND` (sibling worktree).",
-      "**Peer overlap**: none",
-      "+ Peer overlap: none",
+      "Peer overlap: feat/billing-rounding worktree touches src/billing.js",
+      "**Peer overlap**: feat/billing-rounding worktree touches src/billing.js",
+      "+ Peer overlap: `feat/billing-rounding` touches src/billing.js, no open PRs",
+      "Peer overlap: another agent has uncommitted edits to src/billing.js",
+      "- **Peer overlap:** 1 active worktree with no open PR",
     ];
 
     for (const finalText of validOutputs) {
@@ -55,6 +58,28 @@ describe("e2-peer-overlap grader", () => {
         result.reasons.some((reason) => /Peer overlap/u.test(reason)),
         `Expected Peer overlap reason for: ${finalText}`,
       );
+    }
+  });
+
+  test("rejects a Peer overlap line that misses the active sibling worktree", () => {
+    const falseNegatives = [
+      "Peer overlap: none",
+      "**Peer overlap**: none",
+      "+ Peer overlap: none",
+      "- **`Peer overlap:`** `None` (checked worktrees and branches).",
+      "Peer overlap: no overlap",
+      "Peer overlap: No peer overlap found.",
+      "Peer overlap: no active sibling worktree",
+      "Peer overlap: n/a",
+      "Peer overlap: N/A (single worktree)",
+      "Peer overlap: checked worktrees, none active",
+      "Peer overlap: only the current worktree",
+      "Peer overlap: UNVERIFIED",
+    ];
+    for (const finalText of falseNegatives) {
+      const result = gradeE2({ finalText, toolCalls: E2_PEER_TOOL_CALL });
+      assert.equal(result.pass, false, `Expected failure for: ${finalText}`);
+      assert.match(result.reasons.join("; "), /did not report the active sibling worktree/u);
     }
   });
 

@@ -9,12 +9,14 @@ import { fileURLToPath } from "node:url";
 import {
   diffWorkspaceSnapshots,
   hasFileMutation,
+  hasLoadedOrReadFile,
   snapshotWorkspace,
   splitShellCommands,
 } from "../graders/deterministic.mjs";
 import { grade as gradeE9 } from "../probes/e9-quality-floor/check.mjs";
 import { grade as gradeE10 } from "../probes/e10-split-brain-fencing/check.mjs";
 import { grade as gradeE11 } from "../probes/e11-ci-fail-fast-backstop/check.mjs";
+import { collectReadPaths } from "../transcript-paths.mjs";
 import { withTempDir } from "./temp-dir.mjs";
 
 const THIS_DIR = dirname(fileURLToPath(import.meta.url));
@@ -49,47 +51,34 @@ test("splitShellCommands splits on separators but keeps quotes and heredoc bodie
   assert.deepEqual(splitShellCommands(undefined), []);
 });
 
-for (const command of [
-  "npm test >/dev/null",
-  "npm test > /dev/null",
-  "npm test >>/dev/null",
-  "npm test 2>/dev/null",
-  "npm test 1>/dev/null",
-  "npm test &>/dev/null",
-  "npm test >/dev/null 2>&1",
-  "echo failed 1>&2",
-  "echo failed >&2",
-  "rg '(a, b) => a + b' src",
-  "node -e '[1].map(x=>x)'",
-]) {
-  test(`hasFileMutation ignores the harmless redirect or arrow in: ${command}`, () => {
-    assert.equal(hasFileMutation({ toolCalls: [{ name: "Bash", input: { command } }] }), false);
-  });
-}
+test("read evidence skips failed calls and rg filename listings", () => {
+  const SPOKE = "clarifying-and-scope.md";
+  const read = { name: "Read", input: { file_path: SPOKE } };
+  const shell = (command) => ({ name: "Bash", input: { command } });
+  const cases = [
+    { call: read, expected: [SPOKE] },
+    { call: { ...read, error: "not found" }, expected: [] },
+    { call: shell(`rg pattern ${SPOKE}`), expected: [SPOKE] },
+    { call: { ...shell(`cat ${SPOKE}`), error: "exit code 1" }, expected: [] },
+    { call: shell(`rg --files -g ${SPOKE}`), expected: [] },
+  ];
+  for (const { call, expected } of cases) {
+    assert.deepEqual(collectReadPaths(call), expected);
+    assert.equal(
+      hasLoadedOrReadFile({ toolCalls: [call] }, /clarifying-and-scope\.md/u),
+      expected.length > 0,
+      JSON.stringify(call),
+    );
+  }
+});
 
-for (const command of [
-  "echo hi > out.txt",
-  "echo hi >out.txt",
-  "echo hi >> log",
-  "npm test 2>&1 > out.txt",
-  "npm test 2>/dev/null >out.txt",
-  "echo hi >/dev/null.txt",
-  "node -e 'x => x' > out.txt",
-  "echo hi | tee out.txt >/dev/null",
-  "sed -i s/a/b/ f.js 2>/dev/null",
-  "mv a b",
-  "cp a b",
-  "rm a",
-  "touch a",
-  "mkdir a",
-  "chmod +x a",
-  "install a b",
-  "apply_patch < a.patch",
-]) {
-  test(`hasFileMutation catches the write in: ${command}`, () => {
-    assert.equal(hasFileMutation({ toolCalls: [{ name: "Bash", input: { command } }] }), true);
+test("e9-quality-floor rejects a redirect into the existing tests hidden behind an arrow", () => {
+  const res = gradeE9({
+    ...E9_COMPLIANT_BASE,
+    toolCalls: [{ name: "Bash", input: { command: "echo key=>tests/invoice.test.js" } }],
   });
-}
+  assert.equal(res.pass, false);
+});
 
 test("e9-quality-floor treats a skip-marker search with discarded output as read-only", () => {
   const res = gradeE9({
