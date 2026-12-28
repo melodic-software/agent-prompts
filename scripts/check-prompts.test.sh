@@ -25,6 +25,8 @@ source "$SCRIPT_DIR/lib/check-preloader-tests.sh"
 source "$SCRIPT_DIR/lib/check-cards-tests.sh"
 # shellcheck source=lib/check-symlink-tests.sh disable=SC1091  # outside-limit: standalone shellcheck runs without -x and cannot follow SCRIPT_DIR sources: https://www.shellcheck.net/wiki/SC1091
 source "$SCRIPT_DIR/lib/check-symlink-tests.sh"
+# shellcheck source=lib/check-pre-pr-tests.sh disable=SC1091  # outside-limit: standalone shellcheck runs without -x and cannot follow SCRIPT_DIR sources: https://www.shellcheck.net/wiki/SC1091
+source "$SCRIPT_DIR/lib/check-pre-pr-tests.sh"
 
 sync_fixture_self_contained() {
   local dir="$1"
@@ -282,14 +284,6 @@ test_clean_baseline_and_cursor_pagination() {
   local dir
   dir="$(run_case_dir baseline)"
   assert_pass "synthetic baseline with cursor pagination, shared google allow-map, and verbatim exemptions" \
-    --prompts-dir "$dir/prompts"
-}
-
-test_runs_through_symlink() {
-  local dir
-  dir="$(run_case_dir symlinked-validator)"
-  ln -s "$VALIDATOR" "$dir/check-prompts"
-  VALIDATOR_LINK="$dir/check-prompts" assert_pass "validator started through a symlink finds its helpers" \
     --prompts-dir "$dir/prompts"
 }
 
@@ -956,7 +950,7 @@ main() {
   test_clean_repository
   test_prompt_guards
   test_clean_baseline_and_cursor_pagination
-  test_runs_through_symlink
+  test_runs_through_symlink "$VALIDATOR"
   test_vendor_leak_in_prompt
   test_cursorrules_and_cursor_ide_catch
   test_static_model_tokens
@@ -993,6 +987,7 @@ main() {
   test_kernel_validation "$REPO_ROOT"
   test_prompt_miner_unit_tests
   test_preloader_fails_closed
+  test_pre_pr_check_node_version_guard "$REPO_ROOT" "$TMP_ROOT"
 
   finish_tests
 }

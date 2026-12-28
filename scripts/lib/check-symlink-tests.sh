@@ -1,5 +1,13 @@
 # shellcheck shell=bash
 
+test_runs_through_symlink() {
+  local validator="$1" dir
+  dir="$(run_case_dir symlinked-validator)"
+  ln -s "$validator" "$dir/check-prompts"
+  VALIDATOR_LINK="$dir/check-prompts" assert_pass "validator started through a symlink finds its helpers" \
+    --prompts-dir "$dir/prompts"
+}
+
 test_symlinked_file() {
   local dir
   dir="$(run_case_dir symlinked-verbatim)"
