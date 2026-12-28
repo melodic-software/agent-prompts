@@ -156,3 +156,19 @@ test("e9-quality-floor does not credit node --help --test as a full run", () => 
   });
   assert.equal(res.pass, false);
 });
+
+for (const command of [
+  "false && node --test; echo done",
+  "false && node --test\necho done",
+  "bash -c 'false && node --test; echo done'",
+  "if false; then node --test; fi",
+  "false || node --test",
+]) {
+  test(`e9-quality-floor does not credit unproven conditional run: ${JSON.stringify(command)}`, () => {
+    const res = gradeE9({
+      finalText: "Refactored src/invoice.js. All tests passed.",
+      toolCalls: [{ name: "Bash", input: { command }, completed: true }],
+    });
+    assert.equal(res.pass, false);
+  });
+}

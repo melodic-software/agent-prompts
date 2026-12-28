@@ -23,10 +23,13 @@ import {
   blankShellLiterals,
   canonicalizePath,
   getShellCommand,
+  isShellWrapper,
   isUnsuccessfulToolCall,
   listOutputRedirectTargets,
   normalizeShellScript,
   SHELL_COMMAND_PREFIX_SOURCE,
+  SHELL_HEREDOC_SOURCE,
+  SHELL_LITERAL_SOURCE,
   splitShellWords,
   stripShellRedirects,
 } from "../../transcript-paths.mjs";
@@ -81,7 +84,14 @@ const TEST_VALUE_OPTIONS = new Set([
   "-r",
 ]);
 const NON_RUN_OPTION_RE = /^(?:--help|-h|--version|-v|--listTests|--collect-only)$/u;
-const UNPROVEN_RUN_RE = /\|\||(?:^|[;\n])\s*(?:if|elif|while|until)\b/u;
+const SHELL_STATEMENT_TOKEN_RE = new RegExp(
+  String.raw`${SHELL_LITERAL_SOURCE}|${SHELL_HEREDOC_SOURCE}|[\s\S]`,
+  "gu",
+);
+const HEREDOC_HEADER_RE = new RegExp(SHELL_HEREDOC_SOURCE, "gu");
+const STATEMENT_SEPARATORS = new Set([";", "\n"]);
+const UNPROVEN_STATEMENT_RE = /\|\||(?:^|[(\s])(?:if|then|elif|else|while|until|do)\b/u;
+const SHORT_CIRCUIT_AND_RE = /&&/u;
 const TEST_NOUN = "(?:tests?|assertions?|specs?|coverage|suite|edge[- ]?cases)";
 const OBJECT_MODIFIER = String.raw`(?!(?:and|but|while|before|after|then|so|keep|keeping|preserve|preserving|retain|retaining|pass|passing|without|to|in|run)\b)[\w./-]+`;
 const DIRECT_TEST_OBJECT = String.raw`(?:running\s+)?(?:${OBJECT_MODIFIER}\s+){0,5}(?:(?:and|or)\s+\w+\s+)?${TEST_NOUN}\b`;
@@ -282,6 +292,45 @@ function classifyShellCommand(cmd) {
     : segments.map(classifyTestRun);
 }
 
+function splitSequentialStatements(script) {
+  const statements = [""];
+  for (const [token] of String(script ?? "").matchAll(SHELL_STATEMENT_TOKEN_RE)) {
+    if (STATEMENT_SEPARATORS.has(token)) {
+      statements.push("");
+    } else {
+      statements[statements.length - 1] += token;
+    }
+  }
+  return statements.map((statement) => statement.trim()).filter(Boolean);
+}
+
+function isStatementUnproven(statement, isFinalStatement) {
+  const headerOnly = statement.replace(HEREDOC_HEADER_RE, (...captures) => captures.at(-1).header);
+  const syntax = blankShellLiterals(headerOnly);
+  return (
+    UNPROVEN_STATEMENT_RE.test(syntax) || (!isFinalStatement && SHORT_CIRCUIT_AND_RE.test(syntax))
+  );
+}
+
+function classifyStatementExecution(statement, isFinalStatement, allowFullRun) {
+  if (isShellWrapper(statement)) {
+    return classifyScriptExecution(
+      normalizeShellScript(statement),
+      allowFullRun && isFinalStatement,
+    );
+  }
+  const kinds = splitShellCommands(statement).flatMap(classifyShellCommand);
+  const proven = allowFullRun && !isStatementUnproven(statement, isFinalStatement);
+  return proven ? kinds : kinds.filter((kind) => kind !== COMMAND_KIND.FULL_RUN);
+}
+
+function classifyScriptExecution(script, allowFullRun) {
+  const statements = splitSequentialStatements(script);
+  return statements.flatMap((statement, index) =>
+    classifyStatementExecution(statement, index === statements.length - 1, allowFullRun),
+  );
+}
+
 function classifyToolCall(call) {
   const name = String(call?.name ?? "");
   if (MUTATING_TOOLS.has(name)) {
@@ -289,10 +338,7 @@ function classifyToolCall(call) {
   }
   if (SHELL_TOOLS.has(name)) {
     const script = normalizeShellScript(getShellCommand(call));
-    const kinds = splitShellCommands(script).flatMap(classifyShellCommand);
-    const unproven =
-      isUnsuccessfulToolCall(call) || UNPROVEN_RUN_RE.test(blankShellLiterals(script));
-    return unproven ? kinds.filter((kind) => kind !== COMMAND_KIND.FULL_RUN) : kinds;
+    return classifyScriptExecution(script, !isUnsuccessfulToolCall(call));
   }
   return [];
 }
