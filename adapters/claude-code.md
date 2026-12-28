@@ -9,7 +9,7 @@ truthfulness, write-fence, or HIL alignment invariants).
 - Inspect live session capabilities (tools, slash commands, skills, plugins,
   hooks, MCP servers, local instruction files) before loading core workflows;
   never assume unlisted capabilities are enabled, and fall back to `ROOT.md`
-  when absent.
+  when absent or non-interactive.
 - Preserve Class A/B/C HIL alignment across runtime modes: never let permissive
   approval modes bypass midstream intent/security interrupts or Class C gates,
   and in headless sessions escalate unmet alignment gates rather than guessing.

@@ -28,6 +28,7 @@ const TYPES = {
   integer: Number.isInteger,
   boolean: (v) => typeof v === "boolean",
 };
+const SCRIPT = "tools/render-kernel.mjs";
 const TASK_FOOTER = ["## Task", "", "<your task, goal, or question>"];
 
 function validateScalars(value, schema, bad) {
@@ -118,7 +119,7 @@ function contractErrors(kernel, repoRoot, size) {
   return errors;
 }
 
-export function run({ promptsDir, startersDir, write = false }) {
+export function run({ promptsDir, startersDir, write = false, fix = `node ${SCRIPT} --write` }) {
   const readJson = (name) => JSON.parse(readFileSync(join(promptsDir, name), "utf8"));
   const kernel = readJson("kernel.json");
   const schemaErrors = validate(kernel, readJson("kernel.schema.json"));
@@ -133,7 +134,7 @@ export function run({ promptsDir, startersDir, write = false }) {
     { path: join(promptsDir, "cards", "engineering-rules.md"), text: card, source },
   ];
   if (errors.length === 0) {
-    errors.push(...syncOutputs(outputs, { write, fix: "node tools/render-kernel.mjs --write" }));
+    errors.push(...syncOutputs(outputs, { write, fix }));
   }
   const summary = `kernel\tbytes=${size.bytes}\tlines=${size.lines}\treanchor_bytes=${size.reanchorBytes}`;
   return { errors, size, summary };
@@ -141,6 +142,7 @@ export function run({ promptsDir, startersDir, write = false }) {
 
 function main() {
   runRenderer({
+    script: SCRIPT,
     options: {
       "prompts-dir": { type: "string", default: "prompts" },
       "starters-dir": { type: "string" },
@@ -148,7 +150,7 @@ function main() {
     run: (values) => {
       const promptsDir = values["prompts-dir"];
       const startersDir = values["starters-dir"] ?? join(promptsDir, "..", "starters");
-      return run({ promptsDir, startersDir, write: values.write });
+      return run({ promptsDir, startersDir, write: values.write, fix: values.fix });
     },
   });
 }

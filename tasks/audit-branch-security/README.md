@@ -25,6 +25,7 @@ Fetch and follow verbatim (complete raw text, no summarization or filtering):
 | `BASE_REF` | `merge-base` | `merge-base` \| `main` \| `<branch-or-sha>` |
 | `FOCUS_AREAS` | `all` | `all` \| `auth-authz` \| `injection` \| `data-exposure` \| `supply-chain` \| `llm-agent` \| `<custom comma-separated areas>` |
 | `CONFIDENCE_FLOOR` | `8/10` | Minimum exploitability confidence from `1/10` to `10/10`; list candidates below this threshold in the coverage summary instead of reporting them as findings |
+| `OUTPUT_MODE` | `read-only` | `read-only` |
 
 ## Execution Notes
 

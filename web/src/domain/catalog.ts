@@ -66,8 +66,10 @@ function ruleEntry(doc: RuleDoc): CatalogEntry {
     kind: ruleKind(doc.path),
     title: doc.title,
     summary:
-      /^# [^\n]+\n+((?:[^#\-\n][^\n]*\n)+)/.exec(doc.content)?.[1]?.trim().replace(/\n/g, " ") ??
-      "",
+      /^# [^\n]+\n+((?:[^#\-\n][^\n]*(?:\n|$))+)/
+        .exec(doc.content)?.[1]
+        ?.trim()
+        .replace(/\n/g, " ") ?? "",
     category: doc.group,
     path: doc.path,
     route: { kind: "rule", rulePath: doc.path, section: null },

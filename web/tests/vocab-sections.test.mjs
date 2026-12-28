@@ -252,6 +252,17 @@ describe("buildOrchestrateBacklogPrompt", () => {
     content: "# Brand Glossary\n\n## Voice\n\n- Crisp cadence (short clauses)",
   });
 
+  test("leaves the required vocabulary empty when nothing is selected", () => {
+    const prompt = buildOrchestrateBacklogPrompt({
+      docs: [],
+      rawBase,
+      trackerMode: "issue-tracker",
+      executionMode: "audit-and-plan",
+      posture: "align-brownfield",
+    });
+    assert.match(prompt, /- `VOCABULARY_REFS`: `<required>`/);
+  });
+
   test("emits task prompt URL, repo slice URLs, and embedded local docs when no subset is selected", () => {
     const prompt = buildOrchestrateBacklogPrompt({
       docs: [typography, layout, localDoc],

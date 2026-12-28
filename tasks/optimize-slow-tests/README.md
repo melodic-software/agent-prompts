@@ -24,5 +24,5 @@ Fetch and follow verbatim (complete raw text, no summarization or filtering):
 | Parameter | Default | Allowed Values / Format |
 | :--- | :--- | :--- |
 | `SCOPE` | `current-repository` | `current-repository` or explicit test suite/directory list |
-| `TOP_N` | `15` | Number of slowest tests or test files to profile first |
+| `TOP_N` | `15` | Positive integer; number of slowest tests or test files to profile first |
 | `OUTPUT_MODE` | `apply` | `read-only` \| `apply` |

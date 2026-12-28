@@ -25,7 +25,7 @@ Fetch and follow verbatim (complete raw text, no summarization or filtering):
 | Parameter | Default | Allowed Values / Format |
 | :--- | :--- | :--- |
 | `APP_TARGET` | `local-dev-server` | `local-dev-server` or explicit app URL / route list |
-| `VIEWPORTS` | `mobile,desktop` | Comma-separated viewport widths or presets |
+| `VIEWPORTS` | `mobile,desktop` | Comma-separated viewport widths or presets that cover both narrow mobile and desktop |
 | `NETWORK_PROFILE` | `slow-no-cache` | `slow-no-cache` \| `fast-3g-no-cache` \| `<latency ms, download kbps, upload kbps>` |
 | `OUTPUT_MODE` | `apply` | `read-only` \| `apply` |
 | `HARNESS_OVERLAY` | `auto` | `auto` \| `none` \| explicit overlay path or URL |

@@ -1,7 +1,7 @@
 ## Parameters
 
 - `SCOPE`: `current-repository` (or explicit test suite/directory list)
-- `TOP_N`: `15` (number of slowest tests or test files to profile first)
+- `TOP_N`: `15` (positive integer; number of slowest tests or test files to profile first)
 - `OUTPUT_MODE`: `apply` (`read-only` | `apply`)
 
 ## Prompt

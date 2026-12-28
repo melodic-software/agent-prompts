@@ -43,6 +43,26 @@ test_task_copy_drift() {
   assert_fail_match "overlay missing from tasks/README.md fails" \
     "tasks/README.md drifted from the task folders" \
     --prompts-dir "$dir/prompts"
+
+  dir="$(run_case_dir last-parameter-removed)"
+  printf '## Prompt\n\nAudit list endpoints.\n' >"$dir/tasks/sample-task/prompt.md"
+  replace_literal_in_file "$dir/tasks/README.md" "\`PAGINATION_STYLE\`, \`OUTPUT_MODE\`" 'None'
+  assert_fail_match "parameter table left after the last parameter is removed fails" \
+    "sample-task/README.md drifted from" \
+    --prompts-dir "$dir/prompts"
+
+  dir="$(run_case_dir catalog-row-spacing)"
+  replace_literal_in_file "$dir/tasks/README.md" '| [sample-task]' '|  [sample-task]'
+  replace_literal_in_file "$dir/tasks/README.md" "\`PAGINATION_STYLE\`, " ''
+  assert_fail_match "catalog drift behind extra spaces fails" \
+    "tasks/README.md drifted from the task folders" \
+    --prompts-dir "$dir/prompts"
+
+  dir="$(run_case_dir empty-prompt)"
+  : >"$dir/tasks/sample-task/prompt.md"
+  assert_fail_match "empty prompt.md fails" \
+    "sample-task/prompt.md is empty.*Fix:" \
+    --prompts-dir "$dir/prompts"
 }
 
 test_end_to_end_merge_gate() {

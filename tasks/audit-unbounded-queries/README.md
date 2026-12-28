@@ -25,6 +25,6 @@ Fetch and follow verbatim (complete raw text, no summarization or filtering):
 | :--- | :--- | :--- |
 | `SCOPE` | `current-repository` | `current-repository` or explicit path/service list |
 | `PAGINATION_STYLE` | `cursor` | `cursor` \| `keyset` \| `streaming` |
-| `MAX_PAGE_SIZE` | `100` | Enforced upper bound per page, or domain-appropriate cap |
-| `SEED_ROW_COUNT` | `50000` | Synthetic row count for the bounded-memory load test |
+| `MAX_PAGE_SIZE` | `100` | Positive integer; enforced upper bound per page, or domain-appropriate cap |
+| `SEED_ROW_COUNT` | `50000` | Positive integer; synthetic row count for the bounded-memory load test |
 | `OUTPUT_MODE` | `read-only` | `read-only` \| `apply` |

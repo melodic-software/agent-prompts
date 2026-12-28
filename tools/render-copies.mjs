@@ -11,6 +11,8 @@ const TASK_FOOTER = "\n---\n\n## Task\n\n<your task, goal, or question>\n";
 const REQUIRED = "<required>";
 const PARAM_LINE = /^- `([A-Z][A-Z0-9_]*)`: `([^`]+)`(?: \((.+)\))?$/;
 const TABLE_CELL = /(?<!\\)\|/;
+const CATALOG_LINK = /^\[[^\]]+\]\(([^)/]+)\/README\.md\)$/;
+const GENERATED_COLUMNS = ["Files", "Key Parameters", "Harness Overlays"];
 const FETCH_LINE = "Fetch and follow verbatim (complete raw text, no summarization or filtering):";
 
 const readIfExists = (path) => (existsSync(path) ? readFileSync(path, "utf8") : null);
@@ -24,7 +26,7 @@ function findSection(lines, heading, isEnd) {
     if (start >= 0 && isEnd(line)) return { start, end: i };
     if (start < 0 && line === heading) start = i;
   }
-  return start < 0 ? null : { start, end: lines.length };
+  return start < 0 ? null : { start, end: lines.length, open: true };
 }
 
 const isH2 = (line) => line.startsWith("## ");
@@ -33,25 +35,28 @@ function replaceSection(text, heading, isEnd, body, path) {
   const lines = text.split("\n");
   const found = findSection(lines, heading, isEnd);
   if (!found) throw new Error(`${path} missing '${heading}' section (Fix: restore the heading)`);
+  if (found.open && isEnd !== isH2) {
+    throw new Error(`${path} has no '---' after '${heading}' (Fix: restore the separator)`);
+  }
   lines.splice(found.start, found.end - found.start, ...body);
   return lines.join("\n");
 }
 
 function readCoreRules(root, rootPath) {
   const lines = root.split("\n");
-  const askFirst = findSection(lines, "### Ask First", (line) => line.startsWith("#"));
-  if (!askFirst || !lines.slice(askFirst.start, askFirst.end).some((l) => l.startsWith("- "))) {
-    throw new Error(`${rootPath} has no Ask First stops (Fix: list them under '### Ask First')`);
-  }
-  const core = findSection(
-    lines,
-    "## Core Invariants",
-    (line) => line === "## Symptom Triage" || line === "## Read When",
-  );
-  if (!core) {
+  const isCoreEnd = (line) => line === "## Symptom Triage" || line === "## Read When";
+  const found = findSection(lines, "## Core Invariants", isCoreEnd);
+  if (!found) {
     throw new Error(`${rootPath} missing '## Core Invariants' section (Fix: restore the heading)`);
   }
-  return lines.slice(core.start, core.end);
+  const core = lines.slice(found.start, found.end);
+  const askFirst = findSection(core, "### Ask First", (line) => line.startsWith("#"));
+  if (!askFirst || !core.slice(askFirst.start, askFirst.end).some((l) => l.startsWith("- "))) {
+    throw new Error(
+      `${rootPath} has no Ask First stops in its core rules (Fix: list them under '### Ask First', before '## Symptom Triage')`,
+    );
+  }
+  return core;
 }
 
 function parseParams(promptMd, path) {
@@ -116,6 +121,7 @@ function readTask(tasksDir, slug) {
   const dir = join(tasksDir, slug);
   const promptPath = join(dir, "prompt.md");
   const promptMd = readIfExists(promptPath);
+  if (promptMd?.trim() === "") throw new Error(`${promptPath} is empty (Fix: write or delete it)`);
   const harnessDir = join(dir, "harnesses");
   const overlays = existsSync(harnessDir) ? readdirSync(harnessDir) : [];
   return {
@@ -147,16 +153,19 @@ function renderCatalogRow(line, header, task) {
 
 function renderCatalog(catalog, tasks, path) {
   let header = [];
+  const listed = new Set();
   const lines = catalog.split("\n").map((line) => {
-    if (line.startsWith("| Task Slice |")) {
-      header = line.split("|").map((name) => name.trim());
-      for (const name of ["Files", "Key Parameters", "Harness Overlays"]) {
-        if (!header.includes(name)) throw new Error(`${path} has no ${name} column (Fix: add it)`);
-      }
-    }
-    const task = tasks.get(/^\| \[[^\]]+\]\(([^)/]+)\/README\.md\) \|/.exec(line)?.[1]);
-    return task && header.length > 0 ? renderCatalogRow(line, header, task) : line;
+    const names = line.split("|").map((name) => name.trim());
+    if (names[1] === "Task Slice") header = names;
+    const slug = CATALOG_LINK.exec(names[1] ?? "")?.[1];
+    if (!tasks.has(slug)) return line;
+    listed.add(slug);
+    return renderCatalogRow(line, header, tasks.get(slug));
   });
+  const missingColumn = GENERATED_COLUMNS.find((name) => !header.includes(name));
+  if (missingColumn) throw new Error(`${path} has no ${missingColumn} column (Fix: add it)`);
+  const unlisted = [...tasks.keys()].find((slug) => !listed.has(slug));
+  if (unlisted) throw new Error(`${path} has no table row for ${unlisted} (Fix: add one)`);
   return lines.join("\n");
 }
 
@@ -198,7 +207,10 @@ function planStarters(plan, promptsDir, startersDir) {
 
 function renderTaskReadme(current, task, base, path) {
   const text = replaceSection(current, "## Quick Use", isH2, renderQuickUse(task, base), path);
-  if (task.params.length === 0) return text;
+  if (task.params.length === 0) {
+    const hasTable = findSection(text.split("\n"), "## Parameters", isH2) !== null;
+    return hasTable ? replaceSection(text, "## Parameters", isH2, [], path) : text;
+  }
   return replaceSection(text, "## Parameters", isH2, renderParams(task.params), path);
 }
 
@@ -221,13 +233,11 @@ function planTasks(plan, tasksDir) {
   }
 }
 
-function run({ promptsDir, startersDir, tasksDir, rawBases, write = false }) {
+function run({ promptsDir, startersDir, tasksDir, rawBases, write, fix }) {
   const plan = createPlan(rawBases);
   if (startersDir) planStarters(plan, promptsDir, startersDir);
   if (tasksDir) planTasks(plan, tasksDir);
   if (plan.errors.length > 0) return { errors: plan.errors };
-  const forkFlag = rawBases[0] === DEFAULT_RAW_BASE ? "" : ` --raw-base-url ${rawBases[0]}`;
-  const fix = `node tools/render-copies.mjs --write${forkFlag}`;
   return {
     errors: syncOutputs(plan.outputs, { write, fix }),
     summary: `copies\tfiles=${plan.outputs.length}`,
@@ -236,6 +246,7 @@ function run({ promptsDir, startersDir, tasksDir, rawBases, write = false }) {
 
 function main() {
   runRenderer({
+    script: "tools/render-copies.mjs",
     options: {
       "prompts-dir": { type: "string", default: "prompts" },
       "starters-dir": { type: "string", default: "starters" },
@@ -249,6 +260,7 @@ function main() {
         tasksDir: values["tasks-dir"],
         rawBases: values["raw-base-url"],
         write: values.write,
+        fix: values.fix,
       }),
   });
 }

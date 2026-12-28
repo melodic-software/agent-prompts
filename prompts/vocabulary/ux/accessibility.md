@@ -36,7 +36,7 @@
 - Zero keyboard focus traps
 - Character Key Shortcuts safeguard (disable, remap, or focus-only for single-key shortcuts, WCAG 2.1.4)
 - Logical programmatic and visual focus order
-- Focus Visible and Focus Appearance (visible indicator, WCAG 2.4.7 AA; >=2 CSS px perimeter and >=3:1 contrast change, WCAG 2.4.13 AAA)
+- Focus Visible and Focus Appearance (visible indicator, WCAG 2.4.7 AA; area of >=2 CSS px perimeter and >=3:1 change between states, WCAG 2.4.13 AAA)
 - Focus Not Obscured (sticky headers, footers, banners, WCAG 2.4.11)
 - Bypass Blocks (skip-to-main-content links and landmark jumps, WCAG 2.4.1)
 - Descriptive page titles and SPA route-change focus and announcement management (WCAG 2.4.2)

@@ -25,7 +25,7 @@ Fetch and follow verbatim (complete raw text, no summarization or filtering):
 | Parameter | Default | Allowed Values / Format |
 | :--- | :--- | :--- |
 | `SCOPE` | `current-project` | Target repository, codebase, document set, or deliverable |
-| `OPTION_COUNT` | `5` | Bounded number of distinct high-variance architectural options to compare |
+| `OPTION_COUNT` | `5` | Positive integer; bounded number of distinct high-variance architectural options to compare |
 | `OUTPUT_MODE` | `diagnose-then-apply` | `diagnose-then-apply` \| `diagnose-only` \| `apply` |
 | `TIME_BUDGET` | `none` | Optional wall-clock limit, e.g., `30m`, reserving the final 10-15% to verify, clean up, and hand back cleanly |
 | `MAX_ITERATIONS` | `3` | Bounded simplification and verification passes before stopping and reporting |

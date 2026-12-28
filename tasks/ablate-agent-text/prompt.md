@@ -1,8 +1,8 @@
 ## Parameters
 
 - `SCOPE`: `current-repository` (or explicit repository/path list)
-- `TASK_COUNT`: `1-2` (representative real tasks from the target repository)
-- `REPLICATES`: `3` (fresh isolated runs per condition; `>= 3` recommended for median stability)
+- `TASK_COUNT`: `1-2` (positive integer or small range; representative real tasks from the target repository)
+- `REPLICATES`: `3` (positive integer; fresh isolated runs per condition; `>= 3` recommended for median stability)
 - `PRUNE_RULE`: `drop the larger text set unless its median beats the smaller set by at least 2 points with no probe regressions` (pre-registered numeric or objective decision threshold)
 - `CONDITIONS`: `A: full current instructions/skills | B: domain-only instructions | C: minimal root instructions only (0 skills/extra docs)` (ordered ablation arms differing strictly in the text under test)
 - `OUTPUT_MODE`: `read-only` (`read-only` | `apply`)

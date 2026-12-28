@@ -25,8 +25,8 @@ Fetch and follow verbatim (complete raw text, no summarization or filtering):
 | Parameter | Default | Allowed Values / Format |
 | :--- | :--- | :--- |
 | `SCOPE` | `current-repository` | `current-repository` or explicit repository/path list |
-| `TASK_COUNT` | `1-2` | Representative real tasks from the target repository |
-| `REPLICATES` | `3` | Fresh isolated runs per condition; `>= 3` recommended for median stability |
+| `TASK_COUNT` | `1-2` | Positive integer or small range; representative real tasks from the target repository |
+| `REPLICATES` | `3` | Positive integer; fresh isolated runs per condition; `>= 3` recommended for median stability |
 | `PRUNE_RULE` | `drop the larger text set unless its median beats the smaller set by at least 2 points with no probe regressions` | Pre-registered numeric or objective decision threshold |
 | `CONDITIONS` | `A: full current instructions/skills \| B: domain-only instructions \| C: minimal root instructions only (0 skills/extra docs)` | Ordered ablation arms differing strictly in the text under test |
 | `OUTPUT_MODE` | `read-only` | `read-only` \| `apply` |

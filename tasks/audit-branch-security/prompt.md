@@ -3,6 +3,7 @@
 - `BASE_REF`: `merge-base` (`merge-base` | `main` | `<branch-or-sha>` — default resolves the merge base against the repository's default branch and includes uncommitted working-tree changes)
 - `FOCUS_AREAS`: `all` (`all` | `auth-authz` | `injection` | `data-exposure` | `supply-chain` | `llm-agent` | `<custom comma-separated areas>`)
 - `CONFIDENCE_FLOOR`: `8/10` (minimum exploitability confidence from `1/10` to `10/10`; list candidates below this threshold in the coverage summary instead of reporting them as findings)
+- `OUTPUT_MODE`: `read-only` (`read-only` — report only; make zero repository edits)
 
 ## Prompt
 
@@ -47,7 +48,7 @@ Re-evaluate every surviving candidate adversarially—using a fresh-context inde
 
 If `BASE_REF` cannot be resolved or the diff is empty, truncated, or unreadable, stop and output `NOT CHECKED: <exact reason>` instead of a clean pass.
 
-Otherwise, if zero findings survive Phase 4 after reading every in-scope hunk and untracked non-ignored file, output exactly:
+Otherwise, if zero findings survive Phase 4 after reading every in-scope hunk and untracked non-ignored file, begin the report with exactly:
 
 `No high-confidence security defects found.`
 

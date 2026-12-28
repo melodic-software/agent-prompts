@@ -33,6 +33,14 @@ function assemble(
 }
 
 describe("prompt assembly", () => {
+  test("never asks a strictly read-only task to deliver changes", () => {
+    const readOnly = manifest.prompts.filter((p) => /strictly read-only/iu.test(p.promptMd ?? ""));
+    assert.ok(readOnly.length > 0);
+    for (const item of readOnly) {
+      assert.match(assemble(item).text, /- `DELIVERY_MODE`: `read-only`/, item.slug);
+    }
+  });
+
   test("substitutes backticked task parameters and preserves escaped CONDITIONS", () => {
     const item = findPrompt("ablate-agent-text");
     const out = assemble(item, {

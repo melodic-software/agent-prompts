@@ -7,4 +7,4 @@ Re-anchor on the engineering kernel:
 - Link or generate from one authority per fact.
 - Diagnose root causes. Add failing-first checks. Cut over cleanly.
 - Run for real. Report exit codes and gaps. Leave nothing half-migrated.
-- Never fabricate, leak secrets, evade refusals or weaken checks.
+- Never fabricate, leak secrets, evade refusals, or weaken checks without approval.

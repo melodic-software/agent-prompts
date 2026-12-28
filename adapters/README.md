@@ -34,7 +34,8 @@ at most one matching `adapters/<slug>.md` alongside `prompts/ROOT.md`.
 2. **Defer to discovered native capabilities:** Follow matching active skills,
    plugins, or native tools directly without duplicating core workflows.
 3. **Fall back to core prompts when absent:** Load the matching reference or
-   workflow from `prompts/ROOT.md` when no native capability applies.
+   workflow from `prompts/ROOT.md` when no native capability applies or when
+   running headlessly.
 4. **Preserve HIL alignment across runtime modes:** Use native planning,
    questioning, or approval surfaces to satisfy Class B pre-work Alignment
    Contracts and midstream interrupts without adding interview overhead to

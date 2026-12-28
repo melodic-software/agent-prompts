@@ -24,7 +24,7 @@ Fetch and follow verbatim (complete raw text, no summarization or filtering):
 | Parameter | Default | Allowed Values / Format |
 | :--- | :--- | :--- |
 | `TARGET_CHANGE` | `current-branch-diff` | `current-branch-diff`, commit SHA, PR number, or explicit diff/design scope |
-| `ADVERSARY_COUNT` | `2-3` | Parallel independent adversaries trying to break the change |
+| `ADVERSARY_COUNT` | `2-3` | Positive integer or small range; parallel independent adversaries trying to break the change |
 | `OUTPUT_MODE` | `read-only` | `read-only` |
 | `HARNESS_OVERLAY` | `auto` | `auto` \| `none` \| explicit overlay path or URL |
 

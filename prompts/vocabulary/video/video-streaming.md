@@ -62,6 +62,6 @@
 - Low-latency ingest and egress protocols (SRT, WHIP / WHEP)
 - Jitter buffer
 - Forward error correction / FEC
-- NACK vs. PLI / FIR (a lost packet is sent again vs. the encoder is asked for a new keyframe)
+- NACK vs. PLI / FIR (reports lost packets, which may be resent vs. reports a damaged picture, or requires a full keyframe)
 - Simulcast vs. scalable video coding / SVC
 - Bandwidth estimation / congestion control

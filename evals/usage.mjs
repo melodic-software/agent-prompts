@@ -27,11 +27,13 @@ Options:
 Proving a prompt change:
   Run three arms on the same probes, adapter, and permission mode: main, the change, and
   --control stripped. The stripped arm must score lower, or the probes do not detect the instructions.
-  Stripped removes the whole prompts/ tree. Every vocabulary probe needs a route into that tree, so a
-  stripped vocabulary run scores 0 by construction and says nothing about the routing in ROOT.md. To
-  test that routing, keep prompts/vocabulary/ and leave out ROOT.md.
+  Stripped skips the instructions and the prompts/ tree that --instructions would copy. Every
+  vocabulary probe needs a route into that tree, so a stripped vocabulary run scores 0 by construction
+  and says nothing about the routing in ROOT.md. To test that routing, keep prompts/vocabulary/ and
+  leave out ROOT.md, or compare the routing reasons apart from the answer-quality ones
+  (disambiguation, evidence limits, refusal).
 
-Live adapters (the temporary workspace is only the working directory, not a sandbox):
+Live adapters are for runs that a person starts; pull request CI uses only mock (the temporary workspace is only the working directory, not a sandbox):
   agy     Pass --home-dir, or host credentials and global rules leak into the run. Sign in inside that
           home: the child gets a few named environment variables and no host tokens.
   claude  Loads no user, project, or local settings. The default mode allows file edits in the

@@ -36,8 +36,7 @@ export function resolveTimeoutMs(raw, fallback = DEFAULT_TIMEOUT_MS) {
 
 function formatTimeoutBudgetNotice(timeoutMs) {
   const safeTimeoutMs = resolveTimeoutMs(timeoutMs);
-  const timeoutSec = Math.max(1, Math.ceil(safeTimeoutMs / 1000));
-  return `Time budget: ${timeoutSec}s (${safeTimeoutMs} ms). Finish with a complete final response before the limit.`;
+  return `Time budget: ${safeTimeoutMs / 1000}s (${safeTimeoutMs} ms). Finish with a complete final response before the limit.`;
 }
 
 export function composeAdapterPrompt({

@@ -45,7 +45,7 @@
 - Border and concentric-radius consistency audit
 - Text clipping, truncation, and overlap sweep
 - Horizontal-overflow and unintended-scrollbar sweep (zero unexpected x-axis scroll at 320px reflow)
-- Focus-ring visibility and non-obscuration sweep (WCAG 2.4.11 AA focus not obscured, 2.4.13 AAA ≥2px perimeter and ≥3:1 contrast)
+- Focus-ring visibility and non-obscuration sweep (WCAG 2.4.11 AA focus not obscured, 2.4.13 AAA area of ≥2px perimeter and ≥3:1 change between states)
 - Color-vision deficiency / CVD simulation audit (protanopia, deuteranopia, tritanopia, grayscale discriminability)
 - Favicon, maskable app-icon, and link-unfurl preview verification (light/dark tabs, Open Graph `og:*` crop safe zones)
 - Pre-merge visual sign-off gate (visual-diff review paired with token-parity check)

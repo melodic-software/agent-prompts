@@ -24,6 +24,7 @@ Fetch and follow verbatim (complete raw text, no summarization or filtering):
 | :--- | :--- | :--- |
 | `TARGET_ARTIFACTS` | `reports, notebooks, and benchmark summaries in scope` | Explicit report, notebook, figure, or benchmark paths to audit |
 | `MAX_FINDINGS` | `10` | Positive integer cap on deduplicated root-cause findings |
+| `OUTPUT_MODE` | `read-only` | `read-only` |
 
 ## Execution Notes
 

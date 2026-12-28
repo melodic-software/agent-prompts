@@ -8,7 +8,7 @@
 
 Build or maintain a deterministic, cold-start end-to-end verification harness, Repo-Local Feature Map, and reusable run guide for `TARGET_SCOPE`, delivered according to `OUTPUT_FORMAT` and `MODE`. Document and automate only behavior directly observed during live execution; this limit also covers commands, flags, and troubleshooting notes.
 
-- When `MODE` is `create`, discover the runtime archetype, verify live flows from a cold start, and author the verification guide, Repo-Local Feature Map, and smoke script from scratch.
+- When `MODE` is `create`, discover the runtime archetype, verify live flows from a cold start, and author the artifacts that `OUTPUT_FORMAT` selects from scratch.
 - When `MODE` is `maintain`, audit existing verification guides, Repo-Local Feature Map entries, and smoke scripts against live runtime behavior; update them strictly for intentional product, route, or interface drift, and never weaken assertions or edit Feature Map expectations to mask a genuine regression—report broken flows as defects instead.
 
 ### 1. Detect Project Archetype

@@ -61,6 +61,20 @@ test_standalone_universal_ask_first_stops() {
     "missing '## Core Invariants' section" \
     --prompts-dir "$dir/prompts"
 
+  dir="$(run_case_dir ask-first-outside-core)"
+  delete_lines_containing "$dir/prompts/ROOT.md" '### Ask First'
+  printf '\n### Ask First\n\n- Destructive actions outside task scope.\n' >>"$dir/prompts/ROOT.md"
+  sync_fixture_self_contained "$dir"
+  assert_fail_match "Ask First stops outside the copied core rules fail" \
+    "has no Ask First stops in its core rules" \
+    --prompts-dir "$dir/prompts"
+
+  dir="$(run_case_dir standalone-without-separator)"
+  delete_lines_containing "$dir/starters/standalone-universal.md" '---'
+  assert_fail_match "standalone-universal.md without its separator fails" \
+    "standalone-universal.md has no '---' after '## Core Invariants'" \
+    --prompts-dir "$dir/prompts"
+
   dir="$(run_case_dir self-contained-hand-edit)"
   replace_literal_in_file "$dir/starters/self-contained.md" 'Fabricate output.' 'Fabricate much.'
   assert_fail_match "self-contained.md drifting from ROOT.md fails" \

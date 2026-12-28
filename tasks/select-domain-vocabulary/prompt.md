@@ -4,7 +4,8 @@
 - `DOMAINS`: `auto` (`auto` or comma-separated domain folder slugs such as `design, ux` or `games, graphics, audio`)
 - `SCOPE_CONSTRAINTS`: `none` (`none` or explicit platform, stack, genre, or exclusion constraints such as `2D web, no XR`)
 - `MODE`: `single-session` (`single-session` | `multi-agent-packages`)
-- `MAX_SLICES_PER_PACKAGE`: `6` (maximum vocabulary slices per selected package)
+- `MAX_SLICES_PER_PACKAGE`: `6` (positive integer; maximum vocabulary slices per selected package)
+- `OUTPUT_MODE`: `read-only` (`read-only` — report only; make zero repository edits)
 
 ## Prompt
 

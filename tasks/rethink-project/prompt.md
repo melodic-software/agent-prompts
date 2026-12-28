@@ -1,7 +1,7 @@
 ## Parameters
 
 - `SCOPE`: `current-project` (target repository, codebase, document set, or deliverable)
-- `OPTION_COUNT`: `5` (bounded number of distinct high-variance architectural options to compare)
+- `OPTION_COUNT`: `5` (positive integer; bounded number of distinct high-variance architectural options to compare)
 - `OUTPUT_MODE`: `diagnose-then-apply` (`diagnose-then-apply` | `diagnose-only` | `apply`)
 - `TIME_BUDGET`: `none` (optional wall-clock limit, e.g., `30m`, reserving the final 10-15% to verify, clean up, and hand back cleanly)
 - `MAX_ITERATIONS`: `3` (bounded simplification and verification passes before stopping and reporting)
@@ -29,7 +29,7 @@ Step back from accumulated patches and complexity in `SCOPE`: recover true inten
 ### 4. Simplify (Bounded)
 
 - Under `diagnose-only`, make zero repository edits and produce the concrete before/after simplification plan only.
-- Under `diagnose-then-apply`, deliver the Section 6 briefing first, then do only clearly reversible, non-conflicting cleanup, which this mode authorizes. Genuine forks and high-blast-radius rewrites wait for the owner's answer.
+- Under `diagnose-then-apply`, deliver the Section 6 briefing first, pause for decisions on genuine forks or high-blast-radius rewrites, and proceed with clearly reversible, non-conflicting cleanup only when the user asks for it, in the request or after the briefing.
 - Under `apply`, pin expected behavior with minimal characterization tests before rewriting, then simplify in at most `MAX_ITERATIONS` focused passes: delete dead code, duplicate paths, unused flags, speculative layers, and prose restating what tooling already enforces; keep one source of truth; simplify user-facing surfaces to one clear primary action per screen or section. Confirm every rewrite reduces total cognitive load rather than scattering complexity across more files.
 
 ### 5. Prove With Bounded Deterministic Checks
@@ -40,7 +40,7 @@ Step back from accumulated patches and complexity in `SCOPE`: recover true inten
 
 ### 6. Stop Criteria and Deliverable
 
-Stop cleanly once the 7-item briefing below is delivered (under `diagnose-only`), once the reversible cleanup is verified and open forks are batched for owner input (under `diagnose-then-apply`), or once planned simplifications pass deterministic verification, `MAX_ITERATIONS` is reached, or `TIME_BUDGET` enters its final 10-15% wrap-up reserve (under `apply` — stop starting new passes, verify or revert any incomplete edit, and report remaining items cleanly). Do not run open-ended perfection loops after checks pass.
+Stop cleanly once the 7-item briefing below is delivered (under `diagnose-only`), once open forks are batched for owner input and any requested cleanup is verified (under `diagnose-then-apply`), or once planned simplifications pass deterministic verification, `MAX_ITERATIONS` is reached, or `TIME_BUDGET` enters its final 10-15% wrap-up reserve (in any mode that edits — stop starting new passes, verify or revert any incomplete edit, and report remaining items cleanly). Do not run open-ended perfection loops after checks pass.
 
 Deliver one concise, numbered briefing in plain English:
 

@@ -50,7 +50,7 @@ Audit every surviving citation before synthesis. Replace secondary blog posts, n
 
 ### 6. Deliver Decision-Ready Synthesis
 
-Structure the final deliverable into four sections:
+Structure the final deliverable into these sections:
 
 1. **Executive Answer:** Direct answer or recommendation calibrated to `DECISION_CONTEXT` and `RECENCY_WINDOW`, stating key conditions that would reverse the conclusion.
 2. **Verified Findings by Angle:** Synthesis organized by the investigative angles, citing verified primary URLs with version or publication dates.
