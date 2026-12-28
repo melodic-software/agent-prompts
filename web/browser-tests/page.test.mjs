@@ -291,6 +291,18 @@ describe("using the page", { concurrency: true }, () => {
     assert.deepEqual(errors, []);
   });
 
+  test("reports saved data that cannot be read and leaves it in place", async (t) => {
+    const { page, errors } = await openPage(t, { saved: { agent_prompts_state_v1: "{broken" } });
+    await page
+      .locator(".toast-error.show")
+      .getByText(/could not be read/)
+      .waitFor();
+    const read = (key) => page.evaluate((name) => localStorage.getItem(name), key);
+    assert.equal(await read("agent_prompts_state_v1"), "{broken");
+    assert.equal(await read("agent_prompts_state_v1_unreadable"), "{broken");
+    assert.deepEqual(errors, []);
+  });
+
   test("adds the organization's profile only after it is turned on", {
     skip: PAGE_URL ? "the published page names its own organization" : false,
   }, async (t) => {

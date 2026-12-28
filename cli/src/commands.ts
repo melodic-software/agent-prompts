@@ -47,7 +47,7 @@ import {
 
 function resolvePromptItem(manifest: Manifest, rawSlug: string | null): PromptItem {
   if (rawSlug === null || rawSlug === GENERAL_ALIAS || rawSlug === GENERAL_SLUG) {
-    return createGeneralSessionItem(manifest.headSha);
+    return createGeneralSessionItem(manifest);
   }
   const exact = manifest.prompts.find((prompt) => prompt.slug === rawSlug);
   if (exact) return exact;

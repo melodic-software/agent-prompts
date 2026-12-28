@@ -27,7 +27,7 @@ function textOutsideCode(nodes) {
 
 test("every manifest document parses without raw Markdown outside code", () => {
   const docsByPath = buildDocsByPath(manifest);
-  const prompts = [createGeneralSessionItem(manifest.headSha), ...manifest.prompts];
+  const prompts = [createGeneralSessionItem(manifest), ...manifest.prompts];
   const documents = [
     manifest.vocabularyIndex,
     ...manifest.rulesDocs,

@@ -166,8 +166,9 @@ export function useThemeAndTitleSync(
 export function usePersistAppState(
   state: PersistedState,
   reportStorageResult: (key: StorageErrorKey, result: StorageWriteResult) => void,
+  keepStoredUntilChanged: boolean,
 ): void {
-  const savedRef = useRef<Partial<PersistedState>>({});
+  const savedRef = useRef<Partial<PersistedState>>(keepStoredUntilChanged ? state : {});
   useEffect(() => {
     const saved = savedRef.current;
     const keys = Object.keys(state) as (keyof PersistedState)[];

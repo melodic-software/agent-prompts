@@ -75,7 +75,7 @@ function buildTaskOnlyPrompt(ctx: AssemblyContext): string {
   let body: string;
   if (item.kind === "general") {
     const baseDoc = stripStandalonePlaceholderFooter(
-      applyStandaloneEffectiveDefaults(manifest.standalone, effective),
+      applyStandaloneEffectiveDefaults(manifest.composerStarters.standalone.content, effective),
     );
     const taskBody = ctx.generalTask();
     const parts = [baseDoc];
@@ -211,18 +211,18 @@ function buildInlineOverrides(ctx: AssemblyContext): string[] {
 function appendInlineWrapperSections(sections: string[], ctx: AssemblyContext): void {
   const { manifest, effective, stageRuleDocs } = ctx;
   if (!effective.wrapperOn) {
-    sections.push(buildDefaultsBlock(manifest.standalone, effective));
+    sections.push(buildDefaultsBlock(manifest.composerStarters.standalone.content, effective));
     return;
   }
   if (effective.lifecycleStage === "auto") {
     sections.push(
       stripStandalonePlaceholderFooter(
-        applyStandaloneEffectiveDefaults(manifest.standalone, effective),
+        applyStandaloneEffectiveDefaults(manifest.composerStarters.standalone.content, effective),
       ),
     );
     return;
   }
-  sections.push(buildDefaultsBlock(manifest.standalone, effective));
+  sections.push(buildDefaultsBlock(manifest.composerStarters.standalone.content, effective));
   const rootCore = extractRootCoreInline(manifest);
   if (rootCore) sections.push(rootCore);
   for (const ruleDoc of stageRuleDocs) sections.push(ruleDoc.content.trim());

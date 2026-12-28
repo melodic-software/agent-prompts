@@ -90,7 +90,10 @@ describe("saved profiles", () => {
 
   test("saved data that cannot be read is kept under another key", () => {
     localStorage.setItem("agent_prompts_state_v1", "{broken");
-    assert.equal(loadPersistedState().activeProfileId, "universal");
+    const messages = [];
+    const loaded = loadPersistedState((message) => messages.push(message));
+    assert.equal(loaded.activeProfileId, "universal");
+    assert.equal(messages.length, 1);
     assert.equal(localStorage.getItem("agent_prompts_state_v1_unreadable"), "{broken");
   });
 

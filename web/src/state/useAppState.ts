@@ -1,4 +1,4 @@
-import { useCallback, useMemo, useState } from "react";
+import { useCallback, useEffect, useMemo, useState } from "react";
 
 import {
   buildSavedProfile,
@@ -51,9 +51,18 @@ export type { PendingDocHash };
 type LocalPromptPayload = Parameters<typeof buildLocalPromptItem>[0];
 
 export function useAppState(manifest: Manifest) {
-  const initial = useMemo(() => loadPersistedState(), []);
   const toast = useToastStore();
   const { showToast } = toast;
+  const [{ initial, unreadable }] = useState(() => {
+    let message = "";
+    const loaded = loadPersistedState((text) => {
+      message = text;
+    });
+    return { initial: loaded, unreadable: message };
+  });
+  useEffect(() => {
+    if (unreadable) showToast(unreadable, { tone: "error", persistent: true });
+  }, [unreadable, showToast]);
 
   const [themeMode, setThemeMode] = useState<ThemeMode>(loadThemeMode);
   const [sessionDefaultsOpen, setSessionDefaultsOpen] = useState(loadSessionDefaultsOpen);
@@ -114,7 +123,7 @@ export function useAppState(manifest: Manifest) {
     showToast,
   });
 
-  const generalItem = useMemo(() => createGeneralSessionItem(manifest.headSha), [manifest.headSha]);
+  const generalItem = useMemo(() => createGeneralSessionItem(manifest), [manifest]);
   const allPrompts = useMemo<readonly PromptItem[]>(
     () => [generalItem, ...manifest.prompts, ...localPrompts],
     [generalItem, manifest.prompts, localPrompts],
@@ -150,6 +159,7 @@ export function useAppState(manifest: Manifest) {
       customVocabPresets: vocab.customVocabPresets,
     },
     profiles.reportStorageResult,
+    unreadable !== "",
   );
   useThemeAndTitleSync(themeMode, nav, view, selectedItem.title, profiles.reportStorageResult);
 

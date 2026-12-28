@@ -7,7 +7,7 @@ import { buildCatalog, hasCommit } from "../src/domain/catalog.ts";
 import { splitTableRow } from "../src/domain/tableRow.ts";
 import { buildCards } from "./build-cards-manifest.mjs";
 import { buildGuides } from "./build-guides-manifest.mjs";
-import { readStarters } from "./build-starters-manifest.mjs";
+import { readStarters, selectComposerStarters } from "./build-starters-manifest.mjs";
 import {
   buildVocabData,
   buildVocabFlows,
@@ -476,9 +476,7 @@ export function loadManifestFromRepo(targetRepoDir, options = {}) {
   return {
     repo: repoSlug,
     headSha,
-    standalone: ctx.readText("starters/standalone-universal.md"),
-    selfContained: ctx.readText("starters/self-contained.md"),
-    remoteTask: ctx.readText("starters/remote-fetch-task.md"),
+    composerStarters: selectComposerStarters(starters),
     adapters: readAdapters(ctx, adapterFiles),
     prompts,
     rulesDocs,
