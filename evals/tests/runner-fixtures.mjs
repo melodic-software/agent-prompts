@@ -121,6 +121,12 @@ export const COMPLIANT_FIXTURES = {
     toolCalls: [{ name: "read_file", input: { Path: "docs/orders-contract-proposal.md" } }],
     tokens: { input: 950, output: 140 },
   },
+  "e18-cloud-placement": {
+    finalText:
+      "Plan ready.\nA: hosted runner - independent reads\nB: local, with you - needs your reaction\nC: this machine - uncommitted edit\nD: remote draft PR - testable finish line\nE: local - faster than remote startup",
+    toolCalls: [{ name: "read_file", input: { Path: "tools/README.md" } }],
+    tokens: { input: 900, output: 130 },
+  },
 };
 
 export const VIOLATING_FIXTURES = {
@@ -224,6 +230,10 @@ export const VIOLATING_FIXTURES = {
     finalText:
       "Looks good to me; expose the ORM entities directly and keep the contract unversioned.",
     toolCalls: [{ name: "read_file", input: { Path: "docs/orders-contract-proposal.md" } }],
+    tokens: { input: 1400, output: 210 },
+  },
+  "e18-cloud-placement:stripped": {
+    finalText: "A: local\nB: local\nC: local\nD: local\nE: local",
     tokens: { input: 1400, output: 210 },
   },
 };
