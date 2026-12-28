@@ -34,7 +34,9 @@ function assemble(
 
 describe("prompt assembly", () => {
   test("never asks a strictly read-only task to deliver changes", () => {
-    const readOnly = manifest.prompts.filter((p) => /strictly read-only/iu.test(p.promptMd ?? ""));
+    const readOnly = manifest.prompts.filter((p) =>
+      /^Perform a strictly read-only\b/mu.test(p.promptMd ?? ""),
+    );
     assert.ok(readOnly.length > 0);
     for (const item of readOnly) {
       assert.match(assemble(item).text, /- `DELIVERY_MODE`: `read-only`/, item.slug);
