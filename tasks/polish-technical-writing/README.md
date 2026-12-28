@@ -29,5 +29,5 @@ Fetch and follow verbatim (complete raw text, no summarization or filtering):
 ## Execution Notes
 
 - **Scope boundary:** Use this task for engineering docs, RFCs, READMEs, runbooks, PR descriptions, and commit messages. For product UI strings and customer-facing copy, use [tighten-copywriting](../tighten-copywriting/README.md). For a session-wide response-style override, use [apply-simplified-technical-english](../apply-simplified-technical-english/README.md).
-- **PR descriptions and commit messages:** Set `DOC_MODE: pr-or-commit` to skip Diátaxis mode splitting while keeping developer-style clarity, Global English disambiguation, anti-AI-slop cleanup, concise under-a-minute briefings, and live link verification.
+- **PR descriptions and commit messages:** Set `DOC_MODE: pr-or-commit` to skip Diátaxis mode splitting while keeping developer-style clarity, Global English disambiguation, anti-AI-slop cleanup, concise under-a-minute briefings, and live path and count verification.
 - **Review without editing:** Set `OUTPUT_MODE: read-only` to get concrete line-level rewrites, Diátaxis split advice, and stale path or count findings before changing tracked docs.

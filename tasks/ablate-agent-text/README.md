@@ -44,5 +44,5 @@ Load the matching overlay alongside [prompt.md](prompt.md) to bind runtime-speci
 | Harness | Overlay | Native Capabilities Bound |
 | :--- | :--- | :--- |
 | Antigravity | [harnesses/antigravity.md](harnesses/antigravity.md) | `run_workflow` branch clones (avoiding `/swarm` for replicates), `.agents/rules/` parity, local `ablate-agent-text` skill, workspace-scoped transcript audit paths |
-| Claude Code | [harnesses/claude-code.md](harnesses/claude-code.md) | `CLAUDE.md` / `.claude/rules/` / `.claude/skills/` inventory, sanitized isolated git worktrees, workspace-scoped `.jsonl` transcript audits, fresh-session blinded judge |
+| Claude Code | [harnesses/claude-code.md](harnesses/claude-code.md) | `CLAUDE.md` / `.claude/rules/` / `.claude/skills/` inventory, sanitized isolated clones, workspace-scoped `.jsonl` transcript audits, fresh-session blinded judge |
 | Cursor | [harnesses/cursor.md](harnesses/cursor.md) | `.cursor/rules/*.mdc` (`alwaysApply`/`globs`) and `.cursor/skills/` inventory, sanitized isolated worktrees or background agents, workspace-scoped `agent-transcripts/` audits |

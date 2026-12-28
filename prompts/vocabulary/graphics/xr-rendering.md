@@ -24,7 +24,7 @@
 - Asynchronous Spacewarp / ASW and motion-vector frame synthesis
 - Positional depth-buffer reprojection (translation-aware late correction)
 - Low-persistence display strobing (eliminating head-turn motion smear)
-- Strict 72 / 90 / 120 Hz refresh-rate lock (zero frame-drop tolerance)
+- Refresh-rate lock (every frame meets the headset's active rate, such as 72, 90, or 120 Hz, because missed frames cause judder and discomfort)
 - Standalone mobile-headset thermal and battery headroom budgeting
 - Dynamic foveation and resolution scaling under GPU frame spikes
 - Phase-synced frame submission and compositor timing pacing

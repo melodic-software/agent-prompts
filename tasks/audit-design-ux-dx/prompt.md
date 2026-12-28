@@ -9,7 +9,7 @@
 
 Perform an evidence-based, impact-ranked, platform-agnostic Design, UI, UX, Accessibility, and Developer Experience (DX) audit of `SCOPE` covering the selected `DOMAINS`, honoring `DESIGN_SYSTEM` (when `respect-existing`, audit within and enforce the repository's existing design tokens, components, and conventions rather than inventing conflicting styles).
 
-Inspect actual code, rendered UI (when runnable), APIs, CLIs, and docs directly—never guess from filenames or summaries. Evaluate every applicable area below:
+Inspect actual code, rendered UI (when runnable), APIs, CLIs, and docs directly, and base every finding on what you inspected. Evaluate every applicable area below:
 
 1. **Visual design (`visual-ui`, `ui-ux-a11y`, `all`):** focal point and hierarchy, spacing and alignment, typography (45–75 character body measure, tabular numerals in aligned columns, truncation and overflow), semantic color across light, dark, and system themes, and zero cumulative layout shift.
 

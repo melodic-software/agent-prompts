@@ -291,6 +291,10 @@ describe("vocabulary domain helpers", () => {
       "https://raw.githubusercontent.com/owner/repo/main",
     );
     assert.match(autoPrompt, /tasks\/select-domain-vocabulary\/prompt\.md/);
+    assert.match(
+      autoPrompt,
+      /Prompts base: https:\/\/raw\.githubusercontent\.com\/owner\/repo\/main\/prompts/,
+    );
     assert.match(autoPrompt, /DOMAINS: auto/);
     assert.match(autoPrompt, /Import slugs/);
 

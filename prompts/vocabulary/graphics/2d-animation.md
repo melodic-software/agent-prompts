@@ -2,7 +2,7 @@
 
 ## Frame-by-Frame Cel Craft
 
-- Key drawings (storytelling extremes)
+- Key drawings (the main poses that tell the story of the movement)
 - Line of action (primary dynamic C- or S-curve gesture thrust anchoring pose energy and clarity)
 - Breakdown drawings (passing poses and arc inflection)
 - In-between drawings and spacing charts (visual ease-in / ease-out tick marks)

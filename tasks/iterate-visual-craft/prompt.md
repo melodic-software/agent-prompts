@@ -27,7 +27,7 @@ Lock `EXECUTION_BUDGET` upfront so rendering, geometry, animation, and UI choice
 - **`interactive web`:** prioritize smooth layout, paint, typography, responsive viewports, and accessible interaction states without layout shift or jank.
 - **`offline quality-first render`:** prioritize physical and perceptual fidelity, lighting accuracy, and detail over interactive frame rate.
 
-When `OUTPUT_MODE` is `apply`, build a rough but complete end-to-end vertical pass first—establishing silhouette, composition, lighting hierarchy, and core interaction—before investing in secondary polish. When `OUTPUT_MODE` is `report-only`, skip authoring and evaluate the existing deliverable directly against `EXECUTION_BUDGET`.
+When `OUTPUT_MODE` is `apply` and `TARGET_DELIVERABLE` does not exist yet, build a rough but complete end-to-end vertical pass first—establishing silhouette, composition, lighting hierarchy, and core interaction—before investing in secondary polish. When it already exists, start from its current state. When `OUTPUT_MODE` is `report-only`, skip authoring and evaluate the existing deliverable directly against `EXECUTION_BUDGET`.
 
 ### 3. Live Visual Inspection
 
@@ -48,7 +48,7 @@ Treat the working state as a draft. Execute up to `MAX_CRITIQUE_ROUNDS` bounded 
 
 ### 5. Evidence Report
 
-Conclude with a concise, factual report covering:
+Conclude with a factual report covering:
 
 - Locked `EXECUTION_BUDGET`, active `OUTPUT_MODE`, and any cross-source reference contradictions identified in Step 1.
 - Each critique round run (accepted, reverted, or report-only) with before/after visual evidence and performance or liveness proof.

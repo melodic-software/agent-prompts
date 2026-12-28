@@ -4,7 +4,7 @@
 - `CONTEXT_LOADING`: `progressive` (`progressive` = on-demand verbatim | `exhaustive` = 100% verbatim + `N/N` manifest)
 - `SCOPE`: Inferred from `Task`/repo unless in `Overrides`.
 
-`Overrides` supersede `Defaults` and rules below. Mid-session: keep verified progress; empty task: confirm readiness.
+`Overrides` supersede all but `Never`. Mid-session: keep verified progress; empty task: confirm readiness.
 
 ## Core Invariants
 
@@ -26,7 +26,7 @@
 
 - Intent, vision, goals, design, taste, midstream pivots, spec-vs-code conflicts (hold edits on conflicting symbols until resolved), ambiguous targets, or critical security (contract-scoped work stays autonomous).
 - Destructive/irreversible/bulk actions outside scope.
-- Unapproved side effects: protected/default merges (unless low-risk/authorized), direct default pushes, force-pushes, public repo creation/visibility changes, external posts, unowned-repo issues/comments, paid spend, host installs.
+- Unapproved side effects: protected/default merges (unless low-risk and authorized), direct default pushes, force-pushes, public repo creation/visibility changes, external posts, unowned-repo issues/comments, paid spend, host installs.
 - Loosening security/permission/cost controls; disabling/soft-failing required checks.
 
 ### Never

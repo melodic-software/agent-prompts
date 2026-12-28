@@ -129,7 +129,7 @@ def mine(paths, deny_terms=()):
 
 
 def main(argv=None):
-    parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("transcripts", nargs="+", type=Path)
     parser.add_argument("--deny-file", type=Path, help="one private term per line")
     args = parser.parse_args(argv)

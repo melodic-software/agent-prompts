@@ -67,6 +67,17 @@ describe("agent catalog", () => {
     );
   });
 
+  test("describes every on-demand reference and workflow", () => {
+    const onDemand = catalog.items.filter(({ path: file }) =>
+      /^prompts\/(references|workflows)\//.test(file),
+    );
+    assert.ok(onDemand.length > 0);
+    assert.deepEqual(
+      onDemand.filter((item) => !item.summary).map((item) => item.path),
+      [],
+    );
+  });
+
   test("links every item to a page view that opens it", () => {
     for (const item of catalog.items) {
       const { notice, canonicalized } = parseHashRoute(new URL(item.pageUrl).hash, manifest);

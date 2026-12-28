@@ -37,7 +37,7 @@
 - Value-grouped albedo discipline (constraining background surface reflectance to narrow mid-value bands)
 - Value-key taxonomy (high-key open, mid-key grounded, low-key moody, high-contrast chiaroscuro)
 - Color scripting (beat-by-beat miniature palette strips charting scene-to-scene emotional arcs)
-- Saturation and value budgets reserving peak chroma and contrast strictly for focal and interactive subjects
+- Saturation and value budgets reserving peak chroma and contrast for focal and interactive subjects
 - Foreground-to-background value separation pushing distant planes toward the atmospheric key
 - Material separation (differentiating adjacent surfaces by roughness, specular response, and value contrast so materials never merge into clay)
 - Temperature polarity contrast pairing warm key illumination with cool ambient fill (or intentional inversion)

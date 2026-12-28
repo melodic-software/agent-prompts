@@ -2,7 +2,7 @@
 
 ## Test Quality Pillars
 
-- Four unit-testing pillars (regression, refactoring, speed, clarity)
+- Four unit-testing pillars (protection against regressions, resistance to refactoring, fast feedback, maintainability)
 - Classical vs. London testing schools (Detroit vs. Mockist)
 - Observable behavior and final-state assertions
 - Eliminating tautological and change-detector tests
@@ -68,7 +68,7 @@
 - Unordered collection assertions
 - Test-order dependency detection
 - Randomized test-order execution
-- Flaky-test quarantine and root-cause remediation (a test that fails now and then without a change still runs, but stops nobody until it is repaired)
+- Flaky-test quarantine vs. root-cause remediation (a flaky test still runs but blocks nobody, which hides its signal, vs. the cause is found and repaired)
 - Empirical flake stress verification (repeated, parallel, and shuffled runs)
 - Fixed-sleep and timeout-padding anti-patterns
 - Diff-scoped and affected-first test selection

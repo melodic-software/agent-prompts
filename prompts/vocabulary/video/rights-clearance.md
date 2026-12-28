@@ -36,4 +36,4 @@
 
 - Fair use (a US defense for some uses without permission, weighed case by case; no fixed percentage or credit line makes a use fair)
 - Work made for hire (a US rule that makes the employer or buyer the legal author, only in defined cases)
-- Human authorship (a US condition for copyright; prompts alone do not meet it, says the Copyright Office)
+- Human authorship (a US condition for copyright; in 2025 the Copyright Office said that prompts alone do not meet it)

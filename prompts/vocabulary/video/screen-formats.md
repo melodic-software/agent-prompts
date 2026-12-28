@@ -15,7 +15,7 @@
 - 16:9 vs. 16:10 (1.78, televisions, monitors, and online video, vs. 1.6, a slightly taller shape on many laptops and some handhelds)
 - Flat vs. scope (the two usual cinema shapes: 1.85 vs. 2.39, loosely called 2.35 or 2.40; scope can be made with or without anamorphic lenses)
 - 2:1 / 18:9 on phones (between 16:9 and scope; used by many streaming series)
-- IMAX film ratio vs. digital IMAX ratio (1.43 vs. 1.90; always write the number)
+- IMAX film ratio vs. digital IMAX ratio (1.43 vs. 1.90; both are called IMAX, so give the number)
 - Vertical video / 9:16 (composed for a phone held upright; a strip cut from a wide picture was not)
 
 ## Format Scale

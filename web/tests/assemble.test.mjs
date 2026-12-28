@@ -470,6 +470,7 @@ describe("prompt assembly", () => {
       paramValues: { "audit-dependencies": { OUTPUT_MODE: "apply" } },
     });
     assert.match(applied.text, /- `DELIVERY_MODE`: `ask-before-merge`/);
+    assert.match(applied.text, /- `DELIVERY_MODE`: `ask-before-merge` \(`end-to-end` = /);
 
     const editing = assemble(findPrompt("tighten-copywriting"));
     assert.match(editing.text, /- `DELIVERY_MODE`: `ask-before-merge`/);

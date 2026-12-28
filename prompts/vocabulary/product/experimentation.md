@@ -21,7 +21,7 @@
 
 - Hypothesis-driven A/B testing (falsifiable prediction, OEC, stopping rule)
 - Randomization unit (user, session, cluster, geo)
-- Triggered analysis (filtering evaluation to exposed units)
+- Triggered analysis (limits the evaluation, in every arm, to units whose experience the change did or would have altered)
 - Statistical power and Minimum Detectable Effect / MDE
 - Ratio metrics and delta-method variance
 - Confidence intervals and p-value hygiene

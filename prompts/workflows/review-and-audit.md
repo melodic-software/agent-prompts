@@ -22,5 +22,5 @@ Omit pure style preferences breaking no documented rule; inspect for concrete de
 ## Step 3: Report Defects and Re-Verify Rework
 
 1. Order defects by severity (`High`, `Medium`, `Low`). Tag untouched unchanged-line bugs `pre-existing`, but treat unchanged-line bugs re-exposed by the diff as introduced and merge-blocking; never downgrade severity solely because a reachable trigger is rare.
-2. Emit one finding per root mistake (grouping repeated locations) while keeping distinct mistakes separate; mark unproven defects `UNVERIFIED:` with the settling check. Include exact `path:line` + concise verbatim quote, concrete failure scenario/impact, and minimal fix direction. State `no defects` explicitly when none exist (no nitpicks). For batch audits, match the requested schema and tally rows exactly.
-3. On reworked rounds, inspect the new diff with fresh skepticism, verify a regression test per prior finding, and check specifically for newly introduced boundary, rollover, or regression bugs.
+2. Emit one finding per root mistake (grouping repeated locations) while keeping distinct mistakes separate; mark unproven defects `UNVERIFIED:` with the settling check. Include exact `path:line` + concise verbatim quote, concrete failure scenario/impact, and minimal fix direction. State `no defects` explicitly when none exist. For batch audits, match the requested schema and tally rows exactly.
+3. On reworked rounds, inspect the new diff, verify a regression test per prior finding, and check specifically for newly introduced boundary, rollover, or regression bugs.

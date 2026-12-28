@@ -52,7 +52,7 @@
 - Continuation-passing style / CPS
 - First-class and delimited continuations (`shift` / `reset`)
 - Coroutines and generators
-- Dynamic dispatch vs. multiple dispatch
+- Static vs. dynamic dispatch and single vs. multiple dispatch
 
 ## Metaprogramming
 

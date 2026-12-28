@@ -1,6 +1,6 @@
 # Rethink Project ("The Master Prompt")
 
-Step back from accumulated AI-assisted patches and complexity: reread raw prompts and full transcripts with strong recency bias, recover true intent, compare bounded high-variance options, question big-picture decisions, ruthlessly simplify core abstractions, and empirically prove every claim.
+Step back from accumulated AI-assisted patches and complexity: reread raw prompts and full transcripts with strong recency bias, recover true intent, compare bounded high-variance options, question big-picture decisions, simplify core abstractions, and empirically prove every claim.
 
 ## Quick Use
 

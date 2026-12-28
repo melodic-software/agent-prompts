@@ -6,7 +6,7 @@
 - Symmetric encryption
 - Asymmetric cryptography (public-key)
 - Authenticated Encryption with Associated Data / AEAD
-- Unauthenticated mode hazards (ECB, CBC malleability, encrypt-and-MAC)
+- Insecure encryption modes and compositions (ECB pattern leakage, CBC malleability without a MAC, encrypt-and-MAC)
 - Message Authentication Codes / MAC and HMAC
 - Digital signatures
 - Ephemeral key agreement (Diffie-Hellman / ECDH)
@@ -19,7 +19,7 @@
 - Key Derivation Functions (HKDF extract-and-expand)
 - Salted memory-hard password KDFs (Argon2id, scrypt)
 - Work-factor and cost-parameter tuning
-- Per-record random salts and peppers
+- Per-record random salts and a shared pepper (a random value stored with each hash, and one secret for all hashes kept outside the database)
 - Domain separation
 
 ## Cryptographic Randomness

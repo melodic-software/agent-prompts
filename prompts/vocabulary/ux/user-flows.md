@@ -37,7 +37,7 @@
 
 - Protective vs. accidental friction (intentional vs. unintended friction)
 - Blast-radius-scaled confirmation ladder (undo toast → inline confirm → typed confirmation)
-- Undo-first recovery over blocking confirmation dialogs
+- Undo-first recovery over blocking confirmation dialogs for reversible actions (destructive or financial ones still ask for confirmation)
 - Undoable bulk-action flows
 - Destructive-action spatial separation and automaticity prevention (avoiding "cry-wolf" dialogs)
 - Safe mid-flow cancellation and draft-preserving exit

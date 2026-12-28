@@ -36,7 +36,7 @@
 - Seam hiding and airlock loading corridors
 - Open-zone triangle-rule sightline composition
 - Points-of-interest / POI density and pacing
-- The 40-second rule (horizon cadence)
+- The 40-second rule (one open-world studio's rule of thumb: while traveling, the player meets something worth noticing about every 40 seconds)
 - Invisible-wall avoidance / diegetic boundaries
 - Spawn-point safety and sightline shielding
 - Stage hazard (a part of the place that can hurt or hinder players, whoever is ahead; often with a switch to turn it off)

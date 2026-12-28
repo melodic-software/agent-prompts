@@ -4,7 +4,7 @@
 
 - **Base/Adapter:** `https://raw.githubusercontent.com/melodic-software/agent-prompts/main/prompts` (omit locally); `<HARNESS_ADAPTER>` (`adapters/<slug>.md`, optional).
 - **Resolution:** Local `prompts/<path>`, else raw HTTP verbatim.
-- **Turn 0:** apply `prompts/kernel.json` first.
+- **Turn 0:** apply `prompts/kernel.json`; Boundaries win.
 - **On demand:** Read triggered spokes per phase in full; defer later ones and vocabulary. Bulk-read `prompts/` only on request (`N/N` manifest).
 - **Native:** Prefer native skills/plugins/tools within Boundaries.
 
@@ -36,7 +36,7 @@
 
 - Intent, vision, goals, design, taste, midstream pivots, spec-vs-code conflicts (hold edits on conflicting symbols until resolved), ambiguous targets, or critical security (contract-scoped work stays autonomous).
 - Destructive/irreversible/bulk actions outside scope.
-- Unapproved side effects: protected/default merges (unless low-risk/authorized), direct default pushes, force-pushes, public repo creation/visibility changes, external posts, unowned-repo issues/comments, paid spend, host installs.
+- Unapproved side effects: protected/default merges (unless low-risk and authorized), direct default pushes, force-pushes, public repo creation/visibility changes, external posts, unowned-repo issues/comments, paid spend, host installs.
 - Loosening security/permission/cost controls; disabling/soft-failing required checks.
 
 ### Never

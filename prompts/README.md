@@ -25,7 +25,7 @@ Pin `<ref>` to a commit SHA or release tag if an index-cached fetcher serves sta
 
 ### Form B: Full Self-Contained Prompt (Offline, Hybrid, or System Prompt)
 
-Copy [ROOT.md](ROOT.md) verbatim (opening with `# Operating Rules`). Leave **Prompts base** and **Harness adapter** under `## Loading` unchanged for offline mode, or substitute your raw `https://<raw-host>/<owner>/<repo>/<ref>/prompts` base URL (and optional raw adapter URL) for hybrid mode so matching rows in `## Read When` fetch on demand.
+Copy [ROOT.md](ROOT.md) verbatim (opening with `# Operating Rules`). Leave `<PROMPTS_BASE_URL>` and `<HARNESS_ADAPTER>` under `## Loading` unchanged for offline mode, or substitute your raw `https://<raw-host>/<owner>/<repo>/<ref>/prompts` base URL (and optional raw adapter URL) for hybrid mode so matching rows in `## Read When` fetch on demand. In offline mode, also paste [kernel.json](kernel.json), which `ROOT.md` applies first.
 
 For single-message chat paste, append a task boundary at the end:
 
@@ -37,7 +37,7 @@ For single-message chat paste, append a task boundary at the end:
 <your task, goal, or question>
 ```
 
-For system prompts or custom instructions, paste [ROOT.md](ROOT.md) as-is without `---` or `## Task`.
+For system prompts or custom instructions, paste [ROOT.md](ROOT.md) without `---` or `## Task`. Unless the agent has a local `prompts/` folder, replace `<PROMPTS_BASE_URL>` with your raw `prompts/` URL.
 
 ### Mount Locally in a Repository
 
@@ -50,6 +50,7 @@ For system prompts or custom instructions, paste [ROOT.md](ROOT.md) as-is withou
 ### Entry Point
 
 - [ROOT.md](ROOT.md) — Core invariants, boundaries, precedence, symptom triage, and `Read When` routing table.
+- [kernel.json](kernel.json) — Turn-0 engineering kernel that `ROOT.md` applies first; source of the generated engineering-rules starter and card.
 
 ### Reference Guides (`references/`)
 

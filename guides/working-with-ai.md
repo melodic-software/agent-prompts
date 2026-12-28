@@ -21,9 +21,9 @@ Do not treat an agent session as an anonymous dumping ground for unrelated reque
 
 ### 2. Default to one capable agent loading skills on demand; split only for isolation
 
-A single capable agent that loads domain skills and context on demand outperforms fixed org-chart specialist handoffs on coupled work—avoiding duplicate file lookups, fragmented context, and coordination tax. Split into a separate session or sub-agent only when isolation earns its cost: read-only exploration that would pollute main context, strictly disjoint parallel writes, or author-independent final verification.
+A single capable agent that loads domain skills and context on demand outperforms fixed org-chart specialist handoffs on coupled work—avoiding duplicate file lookups, fragmented context, and coordination tax. Split into a separate session or sub-agent only when isolation earns its cost: read-only exploration that would pollute main context, strictly disjoint parallel writes, or one independent review of finished security-sensitive or hard-to-reverse work.
 
-**Operator takeaway:** Keep coupled work in one main loop with on-demand skills; use fresh contexts specifically for parallel disjoint tracks or independent final verification so the author does not grade high-risk work alone.
+**Operator takeaway:** Keep coupled work in one main loop with on-demand skills; use fresh contexts specifically for parallel disjoint tracks or one independent review of high-risk work, so its author does not grade it alone.
 
 ### 3. Delegate research instead of doing it yourself
 
@@ -129,9 +129,9 @@ Mechanical build and unit checks prove code compiles, not that the product works
 
 ## Session Continuity and Voice
 
-### 19. End every session with a concise handoff note
+### 19. Leave a handoff note when work stops unfinished
 
-Before closing a working session—or whenever switching threads—have the agent write a compact handoff capturing active branch/worktree, modified files, verified checks, open blockers, settled decisions, and the exact next action. Persist it in a tracked doc, issue, or local scratch note rather than leaving it trapped in scrollback.
+When you pause unfinished work or switch threads, have the agent write a handoff capturing the goal, active branch/worktree, modified files, verified checks, open blockers, settled decisions, rejected approaches, and the exact next action. Persist it in a tracked doc, issue, or local scratch note rather than leaving it trapped in scrollback.
 
 **Operator takeaway:** Durable handoff notes make every fresh session pick up cleanly without expensive rediscovery.
 

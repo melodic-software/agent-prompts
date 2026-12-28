@@ -4,7 +4,7 @@ Concise response-style directive using approximately 80% ASD-STE100 (Simplified 
 
 ## Quick Use
 
-Paste under `## Overrides` in any starter or at session start (or open [verbatim.md](verbatim.md) and click **Copy raw file**):
+Paste under `## Overrides` in [remote-fetch-task.md](../../starters/remote-fetch-task.md) or [standalone-universal.md](../../starters/standalone-universal.md), or at the start of any session (or open [verbatim.md](verbatim.md) and click **Copy raw file**):
 
 ```markdown
 Fetch and follow verbatim (complete raw text, no summarization or filtering):

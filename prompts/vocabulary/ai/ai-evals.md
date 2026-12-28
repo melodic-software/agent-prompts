@@ -29,8 +29,8 @@
 
 ## Stochastic Metrics
 
-- `pass@k` (capability across `k` independent attempts)
-- `pass^k` (production consistency across `k` consecutive trials)
+- `pass@k` (chance that at least one of `k` independent attempts passes; measures capability)
+- `pass^k` (chance that all `k` attempts pass; measures consistency)
 - Tool-use accuracy metrics (selection, arguments, ordering, side effects)
 - Online implicit quality signals (accept, edit, revert rates)
 - Multi-trial variance and bootstrap confidence intervals

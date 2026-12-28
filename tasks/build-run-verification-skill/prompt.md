@@ -6,7 +6,7 @@
 
 ## Prompt
 
-Build or maintain a deterministic, cold-start end-to-end verification harness, Repo-Local Feature Map, and reusable run guide for `TARGET_SCOPE`, delivered according to `OUTPUT_FORMAT` and `MODE`. Document and automate only behavior directly observed during live execution—avoid guessed commands, unverified flags, or speculative troubleshooting notes.
+Build or maintain a deterministic, cold-start end-to-end verification harness, Repo-Local Feature Map, and reusable run guide for `TARGET_SCOPE`, delivered according to `OUTPUT_FORMAT` and `MODE`. Document and automate only behavior directly observed during live execution; this limit also covers commands, flags, and troubleshooting notes.
 
 - When `MODE` is `create`, discover the runtime archetype, verify live flows from a cold start, and author the verification guide, Repo-Local Feature Map, and smoke script from scratch.
 - When `MODE` is `maintain`, audit existing verification guides, Repo-Local Feature Map entries, and smoke scripts against live runtime behavior; update them strictly for intentional product, route, or interface drift, and never weaken assertions or edit Feature Map expectations to mask a genuine regression—report broken flows as defects instead.
@@ -52,7 +52,7 @@ Guarantee deterministic cleanup on both success and failure paths (using exit tr
 
 Write or refresh the deliverables matching `OUTPUT_FORMAT` and `MODE` in portable, OS-agnostic form following repository conventions:
 
-1. **Verification guide:** detected archetype, prerequisites, cold-start command, explicit readiness marker and timeout, end-to-end interaction checks (including visual, console, network, and GPU/shader checks where applicable), clean teardown procedure, and an **Observed Gotchas** section containing solely pitfalls actually encountered and confirmed during this run.
+1. **Verification guide:** detected archetype, prerequisites, cold-start command, explicit readiness marker and timeout, end-to-end interaction checks (including visual, console, network, and GPU/shader checks where applicable), clean teardown procedure, and an **Observed Gotchas** section containing solely pitfalls actually encountered and confirmed during this run (under `maintain`, also keep earlier entries unless this run shows they no longer apply).
 2. **Repo-Local Feature Map:** maintain a lightweight, harness-agnostic index plus one concise file per verified user-facing flow documenting flow goal, entry path, exact control schemes and interaction thresholds (keybindings, pointer/gamepad mappings, deadzones, viewport/timing bounds), stable selectors or CLI/IPC bridge commands, observable end-state and side-effect proof, and observed gotchas. Update entries strictly for intentional drift—never alter Feature Map expectations to mask a regression.
 3. **Smoke script:** self-contained, deterministic script encoding cold start, readiness polling, end-to-end assertion, and guaranteed teardown.
 4. **Final proof:** run the written smoke script (or documented procedure) once from a fresh cold start after all edits and report the observed result, exit status, verified interaction, and clean port/process teardown.

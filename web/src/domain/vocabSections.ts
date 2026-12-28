@@ -184,6 +184,7 @@ export function buildOrchestrateBacklogPrompt(options: {
     "",
     "## Overrides",
     "",
+    "- `VOCABULARY_REFS`: the vocabulary slices, sections, and terms supplied in this prompt",
     `- \`TRACKER_MODE\`: \`${trackerMode}\``,
     `- \`EXECUTION_MODE\`: \`${executionMode}\``,
     `- \`DESIGN_SYSTEM_POSTURE\`: \`${posture}\``,

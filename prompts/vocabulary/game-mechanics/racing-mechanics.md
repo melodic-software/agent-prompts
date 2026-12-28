@@ -7,7 +7,7 @@
 - Ackermann steering geometry and toe-angle alignment
 - Traction circle budgeting (braking, cornering, acceleration)
 - Understeer push vs. oversteer tail-slide balance
-- Pitch, roll, and yaw weight transfer under load
+- Weight transfer under load (pitch when braking or accelerating, roll when cornering)
 - Suspension spring stiffness, damping, camber, and anti-roll bars
 - Aerodynamic downforce, drag, and slipstream drafting
 - Dirty air and turbulent-wake aerodynamic downforce loss

@@ -361,8 +361,9 @@ export function buildVocabRecommendPrompt(domainSlug: string | null, baseRawUrl:
   const scope = domainSlug || "auto";
   return [
     `Run tasks/select-domain-vocabulary/prompt.md (${taskRef}) against this project.`,
+    ...(cleanBase ? [`Prompts base: ${cleanBase}/prompts`] : []),
     `DOMAINS: ${scope}`,
-    "MODE: single-session (or multi-agent-packages)",
+    "MODE: single-session",
     "MAX_SLICES_PER_PACKAGE: 6",
     "",
     "Use 3-hop progressive disclosure (prompts/vocabulary/README.md -> <domain>/README.md -> <slug>.md), follow Related slugs across domain boundaries when needed, and return a comma-separated slug list ready for Import slugs.",

@@ -17,9 +17,9 @@ at most one matching `adapters/<slug>.md` alongside `prompts/ROOT.md`.
 ## Enabling an Adapter
 
 1. **Remote paste:** Include the raw adapter URL in the compact remote-fetch
-   opener, or under `## Loading` in `prompts/ROOT.md` set **Prompts base**
-   (`<PROMPTS_BASE_URL>`) to the hosted `prompts/` URL and **Harness adapter**
-   (`<HARNESS_ADAPTER>`) to the raw adapter URL (for example,
+   opener, or on the **Base/Adapter** line under `## Loading` in
+   `prompts/ROOT.md` set `<PROMPTS_BASE_URL>` to the hosted `prompts/` URL and
+   `<HARNESS_ADAPTER>` to the raw adapter URL (for example,
    `https://<raw-host>/<owner>/<repo>/<ref>/adapters/<slug>.md`; leave unset
    for portable mode).
 2. **Local mount:** Attach `prompts/ROOT.md` plus the matching
@@ -34,8 +34,7 @@ at most one matching `adapters/<slug>.md` alongside `prompts/ROOT.md`.
 2. **Defer to discovered native capabilities:** Follow matching active skills,
    plugins, or native tools directly without duplicating core workflows.
 3. **Fall back to core prompts when absent:** Load the matching reference or
-   workflow from `prompts/ROOT.md` when no native capability applies or when
-   running headlessly.
+   workflow from `prompts/ROOT.md` when no native capability applies.
 4. **Preserve HIL alignment across runtime modes:** Use native planning,
    questioning, or approval surfaces to satisfy Class B pre-work Alignment
    Contracts and midstream interrupts without adding interview overhead to
@@ -57,6 +56,6 @@ filename) and verify every contract rule before adding a row above:
 - **Strict isolation:** Name only the target harness family (zero cross-vendor
   mentions), include zero `.md` links (`chains = 0`), and exclude personal,
   organization, repository, operating-system, and host-path literals.
-- **Lean size and prose:** Target 15–26 lines (validator notice above 100
-  lines; strictly under 100 lines without a table of contents) and omit
-  all-caps emphasis markers.
+- **Lean size and prose:** Target 15–26 lines (above 100 lines the validator
+  prints a notice and requires a table of contents) and omit all-caps emphasis
+  markers.

@@ -2,9 +2,9 @@
 
 Zero-dependency Node 24 ESM behavioral evaluation suite for standing operating
 rules (`prompts/ROOT.md`, progressive-disclosure spokes, and domain vocabulary
-retrieval). Remains strictly vendor-, harness-, and organization-agnostic
-(`Q1`) while verifying high-risk judgment rules and semantic routing that
-cannot be enforced by static link checks alone.
+retrieval). Verifies high-risk judgment rules and semantic routing that static
+link checks alone cannot enforce. Keep probes and graders vendor-, harness-, and
+organization-agnostic; runtime specifics belong in `adapters/`.
 
 ## Architecture
 

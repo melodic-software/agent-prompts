@@ -12,12 +12,12 @@ Browse, filter, configure parameters, preview rendered or raw Markdown, manage l
 
 Browse [starters/README.md](starters/README.md) for clean `.md` starters you can copy with one click and submit directly to any AI session:
 
-- **Universal anytime starters:** [starters/remote-fetch.md](starters/remote-fetch.md) (portable), [starters/remote-fetch-with-adapter.md](starters/remote-fetch-with-adapter.md) (with a canonical `<slug>` from [adapters/README.md](adapters/README.md)), [starters/remote-fetch-task.md](starters/remote-fetch-task.md) (composes `ROOT.md` + optional adapter + a saved task + optional per-task harness overlay), [starters/self-contained.md](starters/self-contained.md) (full inline `ROOT.md` + task boundary for offline or hybrid sessions), and [starters/standalone-universal.md](starters/standalone-universal.md) (zero-dependency, org- and harness-agnostic standalone prompt with `Overrides` + `Task` footer).
+- **Universal anytime starters:** [starters/remote-fetch.md](starters/remote-fetch.md) (portable), [starters/remote-fetch-with-adapter.md](starters/remote-fetch-with-adapter.md) (with a canonical `<slug>` from [adapters/README.md](adapters/README.md)), [starters/remote-fetch-task.md](starters/remote-fetch-task.md) (composes `ROOT.md` + optional adapter + a saved task + optional per-task harness overlay), [starters/self-contained.md](starters/self-contained.md) (full inline `ROOT.md` + task boundary for limited-fetch or hybrid sessions; the kernel and on-demand files still need a local `prompts/` or the raw URL), and [starters/standalone-universal.md](starters/standalone-universal.md) (zero-dependency, org- and harness-agnostic standalone prompt with `Overrides` + `Task` footer).
 - **Focused workflow and reference starters:** Pre-routed remote-fetch openers for [requirements interviews](starters/requirements-interview.md), [architecture and design](starters/architecture-and-design.md), [cloud orchestration](starters/cloud-orchestrate.md), [debugging and recovery](starters/debug-and-recover.md), [adversarial review and audit](starters/review-and-audit.md), and [transcript mining and curation](starters/mine-and-curate-prompts.md).
 - **Saved task prompts:** Browse [tasks/README.md](tasks/README.md) (sole catalog SSOT) for isolated, source-attributed task and audit prompts (`prompt.md` portable parameterized cores, optional `verbatim.md` originals, `## Quick Use` raw-URL handoff snippets, and optional `harnesses/<slug>.md` native capability overlays).
 - **Human operator playbooks:** Browse [guides/README.md](guides/README.md) for practical human-facing playbooks (such as [guides/working-with-ai.md](guides/working-with-ai.md)) kept cleanly separated from agent-consumed `prompts/`.
 
-Pin `main` to a commit SHA or release tag if an index-cached fetcher serves stale default-branch content. For system prompts or custom instructions, paste [prompts/ROOT.md](prompts/ROOT.md) directly without `---` or `## Task`.
+Pin `main` to a commit SHA or release tag if an index-cached fetcher serves stale default-branch content. For system prompts or custom instructions, paste [prompts/ROOT.md](prompts/ROOT.md) without `---` or `## Task`. Unless the agent has a local `prompts/` folder, replace `<PROMPTS_BASE_URL>` with your raw `prompts/` URL.
 
 ### 2. Local CLI (`agent-prompts`)
 
@@ -66,11 +66,13 @@ agent-prompts/
 │   └── release-deploy-pages.yml           # Builds web/ and publishes the static Composer to GitHub Pages
 ├── web/                                   # Static Prompt Composer app (Vite + React + strict TS, zero server state)
 ├── cli/                                   # Thin Node 24 CLI (`agent-prompts` bin) reusing `web/src/domain/` directly
+├── evals/                                 # Behavioral probes, graders and offline tests for the prompts (see evals/README.md)
 ├── starters/                              # Human copy-paste starter prompts (.md, zero meta-headers)
 │   ├── README.md                          # Index of every starter; the page and the catalog are built from it
 │   └── <slug>.md                          # One starter
 ├── prompts/                               # Agent-consumed library (100% vendor-, org-, user-, and host-free)
 │   ├── ROOT.md                            # Always-loaded root prompt
+│   ├── kernel.json                        # Turn-0 engineering rules that ROOT.md applies first
 │   ├── README.md                          # Fork-portable library guide
 │   ├── cards/                             # Short composable lifecycle recency nudges and session controls + README.md catalog
 │   ├── references/                        # On-demand lookup guides
@@ -104,7 +106,7 @@ Every file under `prompts/` (`ROOT.md`, `README.md`, `cards/`, `references/`, `v
 
 ## Local Validation
 
-Run the read-only pre-PR wrapper from the repository root before opening a pull request. It is the `checks.prePrCommand` in `automation.json` and runs shell syntax, JSON, the validator and both test suites, and the eval tests; it skips (with a `SKIP:` notice on stderr) the workspace typecheck and web/CLI tests when `node_modules` or `npm` is absent:
+Run the read-only pre-PR wrapper from the repository root before opening a pull request. It is the `checks.prePrCommand` in `automation.json` and runs shell syntax, JSON, the validator and both test suites, the eval tests, and the prompt-miner unit tests (needs `python3`); it skips (with a `SKIP:` notice on stderr) the workspace typecheck and web/CLI tests when `node_modules` or `npm` is absent:
 
 ```bash
 bash scripts/pre-pr-check.sh
@@ -116,6 +118,8 @@ The wrapper runs these standalone commands, which can also be run individually:
 bash scripts/check-prompts.sh
 bash scripts/check-prompts.test.sh
 bash scripts/check-vocabulary.test.sh
+node --test evals/tests/*.test.mjs
+python3 -m unittest tests/test_mine_prompts.py
 ```
 
 CI also opens every document in a browser. To run that locally, install with `npm ci` and `npx playwright-core install --no-shell chromium`, then use `npm --workspace web run test:browser` with these optional variables:

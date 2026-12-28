@@ -27,7 +27,7 @@
 - Concierge MVP
 - Wizard-of-Oz test
 - Painted-door / fake-door demand test
-- Smoke test
+- Smoke test of demand (a page or ad for something not built yet, to count who responds; not the build check of the same name)
 
 ## Cheap Alignment Prototyping
 

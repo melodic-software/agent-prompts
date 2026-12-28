@@ -20,7 +20,7 @@
 - Client-side prediction
 - Server reconciliation
 - Input sequence numbering
-- Network rubber-banding
+- Network rubber-banding (a fault to reduce: the player snaps back when the server corrects a wrong prediction; not the catch-up help of the same name)
 - Error smoothing / visual convergence
 - Entity interpolation
 - Interpolation delay buffer

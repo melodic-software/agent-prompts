@@ -34,7 +34,7 @@
 - T-stop photometric transmission vs. geometric F-stop aperture consistency
 - 180-degree shutter-angle rule (natural blur vs. staccato or smear angles)
 - Overcranking vs. undercranking (filming at a higher frame rate for slow motion vs. a lower one for fast motion)
-- Temporal aliasing / wagon-wheel effect (motion frequency outpacing frame rate)
+- Temporal aliasing / wagon-wheel effect (motion that repeats faster than half the frame rate looks slowed, still, or reversed)
 - Exposure balancing across dual-native ISO, neutral-density, and T-stop
 - Gray card (a neutral card that reflects 18 percent of the light, halfway between black and white to the eye)
 - Incident vs. spot exposure metering and false-color stop placement

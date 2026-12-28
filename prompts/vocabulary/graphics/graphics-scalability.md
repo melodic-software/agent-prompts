@@ -5,7 +5,7 @@
 - Hardware tier auto-detection by probe vs. by start-up benchmark (reads GPU, VRAM, CPU, and HDR specs vs. runs a short CPU/GPU test; either proposes initial quality tiers)
 - Live VRAM budget meter projecting memory delta per graphics toggle before apply
 - Real-time CPU, GPU, system-RAM, and VRAM utilization telemetry breakdown
-- Built-in deterministic hardware stress benchmark reporting min, average, p99, and 1%-low FPS
+- Built-in deterministic hardware stress benchmark reporting min, average, and 1%-low FPS alongside p99 frame time
 - Benchmark frametime histogram and CPU-bound vs. GPU-bound bottleneck split report
 - Cold-boot PSO shader pre-warming screen with progress bar (preventing runtime traversal stutter)
 - Integrated-GPU and handheld power-envelope fallback profiles (battery and thermal caps)

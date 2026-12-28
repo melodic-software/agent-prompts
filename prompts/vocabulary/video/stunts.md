@@ -35,5 +35,5 @@
 
 ## Ballistic Effects
 
-- Blank vs. dummy round (powder and no bullet, still dangerous, vs. no powder, to show a weapon being loaded; it should rattle when shaken)
+- Blank vs. dummy round (powder and no bullet, still dangerous, vs. no powder, to show loading; it should rattle when shaken, but the armorer still checks each one)
 - Squib (a small explosive charge that imitates a bullet hit)

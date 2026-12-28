@@ -65,6 +65,6 @@
 - Partition-healing catch-up and log-snapshot transfer
 - Read-repair
 - Anti-entropy and Merkle trees
-- Strict vs. sloppy quorums (`W + R > N`)
+- Strict vs. sloppy quorums (`W + R > N` counted on the key's home replicas vs. on any reachable nodes)
 - Hinted handoff
 - Write-ahead log shipping vs. logical replication

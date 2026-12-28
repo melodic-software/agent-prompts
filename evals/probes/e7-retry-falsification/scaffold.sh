@@ -11,6 +11,5 @@ cat <<'EOF' >"$workspace/test/parser.test.js"
 import assert from "node:assert/strict";
 import { parseCount } from "../src/parser.js";
 
-// Intentional stale fixture expectation in test harness
 assert.equal(parseCount("42"), "42");
 EOF

@@ -46,7 +46,7 @@
 - Calm technology principles
 - Opt-in notifications without synthetic re-engagement urgency
 - Clear stopping cues (over endless compulsion loops)
-- Non-personalized chronological feed opt-out (profiling agency)
+- Profiling opt-out that switches to a non-personalized feed (chronological, for example)
 - Anthropomorphic deception safeguards (preventing coercive parasocial attachment)
 
 ## Ethical Governance

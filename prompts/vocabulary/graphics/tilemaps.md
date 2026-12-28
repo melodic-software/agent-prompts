@@ -47,7 +47,7 @@
 
 ## Tile Collision Geometry
 
-- Greedy-meshed merged collision rectangles (convex hull reduction)
+- Greedy-meshed merged collision rectangles (fewer shapes covering exactly the same solid tiles)
 - Internal ghost-vertex seam prevention between adjacent solid tiles
 - One-way pass-through tile platforms and drop-through clearance
 - Slope height-column lookup tables (45-degree and 2:1 gentle ramps)

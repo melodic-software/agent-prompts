@@ -51,7 +51,7 @@
 ## Audio Codecs
 
 - Uncompressed PCM
-- Lossless and low-latency perceptual codecs (FLAC, AAC, Vorbis)
+- Lossless vs. perceptual codecs (FLAC vs. AAC and Vorbis)
 - Psychoacoustic masking / MDCT subband coding
 - Gapless looping / encoder-delay priming compensation
 

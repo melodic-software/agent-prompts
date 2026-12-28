@@ -27,7 +27,7 @@
 - Ping-pong double-buffered compute passes for iterative simulation kernels
 - Atomic contention mitigation via workgroup-local pre-reduction
 - Software rasterization (a GPU program rasterizes shapes instead of fixed triangle hardware; can beat fixed hardware on tiny triangles and thin hair)
-- Fullscreen-triangle post-process dispatch (avoiding quad diagonal helper overhead)
+- Fullscreen-triangle post-process draw (avoiding quad diagonal helper overhead)
 
 ## Ray-Tracing Pipeline
 

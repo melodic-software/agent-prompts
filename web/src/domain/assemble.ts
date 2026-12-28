@@ -176,9 +176,15 @@ function buildCompactPrompt(ctx: AssemblyContext): string {
   const lines = sources.length > 0 ? [COMPACT_FETCH_DIRECTIVE, "", ...sources, "", "---", ""] : [];
 
   lines.push("## Overrides", "");
-  lines.push(`- \`DELIVERY_MODE\`: \`${effective.deliveryMode}\``);
+  const defaultLines = buildDefaultsBlock(
+    manifest.composerStarters.standalone.content,
+    effective,
+  ).split("\n");
+  const settingLine = (name: string, value: string): string =>
+    defaultLines.find((line) => line.startsWith(`- \`${name}\`:`)) ?? `- \`${name}\`: \`${value}\``;
+  lines.push(settingLine("DELIVERY_MODE", effective.deliveryMode));
   if (effective.contextLoading !== "progressive") {
-    lines.push(`- \`CONTEXT_LOADING\`: \`${effective.contextLoading}\``);
+    lines.push(settingLine("CONTEXT_LOADING", effective.contextLoading));
   }
   const scope = resolveCompactScope(ctx);
   if (scope) lines.push(`- \`SCOPE\`: \`${scope}\``);

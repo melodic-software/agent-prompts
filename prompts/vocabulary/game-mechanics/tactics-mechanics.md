@@ -48,7 +48,7 @@
 - Deterministic zero-RNG damage vs. probabilistic hit rolls
 - Hit-graze-crit banded resolution tables
 - Displayed hit-chance vs. perceived fairness calibration
-- Two-roll probability shaping / 2RN for hit-chance consistency
+- Two-roll probability shaping / 2RN (averaging two rolls so high displayed hit chances land more often than shown and low ones less)
 - Armor-shredding and shield-cracking order of operations
 - Telegraphed enemy intent and deterministic puzzle-tactics
 - Overkill waste vs. guaranteed-lethal finish planning
