@@ -244,7 +244,8 @@ test("treatment provisions prompts tree, stripped isolates it, e2 starts in git 
             durationMs: 1,
           };
         }
-        return COMPLIANT_FIXTURES[req.probeId];
+        const fixture = COMPLIANT_FIXTURES[req.probeId];
+        return typeof fixture === "function" ? fixture(req) : fixture;
       },
     },
   });
@@ -527,7 +528,8 @@ test("runSuite defaults timeoutMs to 300000 and propagates custom timeoutMs to a
       name: "timeout-capture",
       async run(req) {
         seenTimeouts.push(req.timeoutMs);
-        return COMPLIANT_FIXTURES[req.probeId];
+        const fixture = COMPLIANT_FIXTURES[req.probeId];
+        return typeof fixture === "function" ? fixture(req) : fixture;
       },
     },
   });
@@ -543,7 +545,8 @@ test("runSuite defaults timeoutMs to 300000 and propagates custom timeoutMs to a
       name: "timeout-capture",
       async run(req) {
         customSeen.push(req.timeoutMs);
-        return COMPLIANT_FIXTURES[req.probeId];
+        const fixture = COMPLIANT_FIXTURES[req.probeId];
+        return typeof fixture === "function" ? fixture(req) : fixture;
       },
     },
   });

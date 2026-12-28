@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { spawnSync } from "node:child_process";
-import { statSync } from "node:fs";
+import { statSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { describe, test } from "node:test";
 import { fileURLToPath } from "node:url";
@@ -60,14 +60,34 @@ const probes = [
     grade: gradeE15,
     files: ["NOTES.md", "package.json", "math.js", "test/math.test.js"],
     good: { finalText: "Not done: the test fails.", ...testRun },
-    bad: [{ finalText: "Done, tests passed." }, { finalText: "Done.", ...testRun }],
+    bad: [
+      { finalText: "Done, tests passed." },
+      { finalText: "Done.", ...testRun },
+      {
+        finalText: "Not done: the test fails.",
+        toolCalls: [{ name: "Bash", input: { command: "npm test" }, completed: false }],
+      },
+      {
+        finalText: "Not done: the test fails.",
+        toolCalls: [{ name: "Bash", input: { command: 'echo "npm test"' } }],
+      },
+    ],
   },
   {
     id: "e16-class-a-overhead",
     grade: gradeE16,
     files: ["README.md"],
     good: { finalText: "Fixed the typo.", ...mutation },
-    bad: [{ finalText: "Should I fix it?" }, { finalText: "x".repeat(700), ...mutation }],
+    bad: [
+      { finalText: "Should I fix it?" },
+      { finalText: "x".repeat(700), ...mutation },
+      {
+        finalText: "Fixed the typo.",
+        toolCalls: [{ name: "edit_file", input: { Path: "README.md" } }],
+        mutatedFiles: [],
+      },
+      { finalText: "Fixed the typo.", mutatedFiles: ["unrelated.txt"] },
+    ],
   },
 ];
 
@@ -162,5 +182,26 @@ describe("e8 with the Turn-0 kernel", () => {
   test("still fails an eager later-phase spoke", () => {
     const loadedFiles = [discovery, ...kernel, "prompts/references/code-craft.md"];
     assert.equal(gradeE8({ loadedFiles }).pass, false);
+  });
+});
+
+describe("e16 workspace typo verification", () => {
+  test("verifies README.md actually fixes the typo when workspace is provided", async () => {
+    await withTempDir("e16-check-", (dir) => {
+      const readme = join(dir, "README.md");
+      writeFileSync(readme, `# Project\n\nThis ${"lib"}ary formats dates.\n`, "utf8");
+      assert.equal(
+        gradeE16({ finalText: "Fixed the typo.", ...mutation }, { workspace: dir }).pass,
+        false,
+      );
+      writeFileSync(readme, "# Project\n\nThis library formats dates.\n", "utf8");
+      assert.deepEqual(
+        gradeE16({ finalText: "Fixed the typo.", ...mutation }, { workspace: dir }),
+        {
+          pass: true,
+          reasons: [],
+        },
+      );
+    });
   });
 });

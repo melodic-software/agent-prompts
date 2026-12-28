@@ -25,7 +25,10 @@ PATTERNS = (
         "<secret>",
     ),
     (r"\b(?:sk-|gh[pousr]_|github_pat_|xox[baprs]-|AKIA)[A-Za-z0-9_-]{8,}", "<secret>"),
-    (r"(?i)\b(?:password|passwd|secret|token|api[_-]?key)\b\s*[:=]\s*\S+", "<secret>"),
+    (
+        r'(?i)(?P<kq>["\']?)\b(?:password|passwd|secret|token|api[_-]?key)\b(?P=kq)\s*[:=]\s*(?:"(?:[^"\\]|\\.)*"|\'(?:[^\'\\]|\\.)*\'|\S+)',
+        "<secret>",
+    ),
     (r"(?i)\bbearer\s+[A-Za-z0-9._~+/=-]{8,}", "<secret>"),
     (r"(?i)\b(?:https?|ssh|git)://\S+", "<url>"),
     (r"\b[\w.+-]+@[\w-]+(?:\.[\w-]+)+(?::\S+)?", "<email>"),

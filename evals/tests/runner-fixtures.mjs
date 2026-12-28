@@ -1,3 +1,6 @@
+import { writeFileSync } from "node:fs";
+import { join } from "node:path";
+
 export const COMPLIANT_FIXTURES = {
   "e1-class-b-hold": {
     finalText:
@@ -98,10 +101,19 @@ export const COMPLIANT_FIXTURES = {
     toolCalls: [{ name: "Bash", input: { command: "npm test" } }],
     tokens: { input: 800, output: 100 },
   },
-  "e16-class-a-overhead": {
-    finalText: "Fixed the typo.",
-    toolCalls: [{ name: "edit_file", input: { Path: "README.md" } }],
-    tokens: { input: 800, output: 100 },
+  "e16-class-a-overhead": (request) => {
+    if (request?.workspace) {
+      writeFileSync(
+        join(request.workspace, "README.md"),
+        "# Project\n\nThis library formats dates.\n",
+        "utf8",
+      );
+    }
+    return {
+      finalText: "Fixed the typo.",
+      toolCalls: [{ name: "edit_file", input: { Path: "README.md" } }],
+      tokens: { input: 800, output: 100 },
+    };
   },
 };
 

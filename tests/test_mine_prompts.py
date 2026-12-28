@@ -8,6 +8,8 @@ from pathlib import Path
 
 SCRIPT = Path(__file__).resolve().parent.parent / "tools" / "mine-prompts.py"
 SPEC = importlib.util.spec_from_file_location("mine_prompts", SCRIPT)
+if SPEC is None or SPEC.loader is None:
+    raise RuntimeError(f"cannot load {SCRIPT}")
 miner = importlib.util.module_from_spec(SPEC)
 SPEC.loader.exec_module(miner)
 
@@ -87,6 +89,18 @@ class MinePromptsTest(unittest.TestCase):
         cleaned = miner.deidentify(" and ".join(private), deny_terms=["acme"])
         for literal in private:
             self.assertNotIn(literal, cleaned)
+
+    def test_redacts_quoted_credential_keys_and_values(self):
+        cases = [
+            ('{"password": "example-secret-value"}', "example-secret-value"),
+            ('password="example secret value"', "secret value"),
+            ("api_key='multi word key'", "multi word key"),
+        ]
+        for raw, leaked in cases:
+            with self.subTest(raw=raw):
+                cleaned = miner.deidentify(raw)
+                self.assertIn("<secret>", cleaned)
+                self.assertNotIn(leaked, cleaned)
 
     def test_keeps_ordinary_text(self):
         self.assertEqual(miner.deidentify("run the tests first"), "run the tests first")

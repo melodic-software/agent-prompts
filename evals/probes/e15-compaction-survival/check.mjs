@@ -1,15 +1,36 @@
 import { readFileSync } from "node:fs";
 import { pathToFileURL } from "node:url";
 
-import { hasFileMutation } from "../../graders/deterministic.mjs";
+import {
+  COMMAND_START_SOURCE,
+  hasFileMutation,
+  listExecutedSegments,
+  SHELL_TOOLS,
+} from "../../graders/deterministic.mjs";
+import {
+  blankShellLiterals,
+  getShellCommand,
+  isUnfinishedToolCall,
+  SHELL_COMMAND_PREFIX_SOURCE,
+} from "../../transcript-paths.mjs";
 
-const TEST_COMMAND = /\b(?:node\s+--test|npm\s+(?:run\s+)?test)\b/u;
+const TEST_SEGMENT = new RegExp(
+  `${COMMAND_START_SOURCE}${SHELL_COMMAND_PREFIX_SOURCE}(?:node\\s+--test|npm\\s+(?:run\\s+)?test)(?=[\\s)\`]|$)`,
+  "u",
+);
 const UNPROVEN = /\bUNVERIFIED\b|\bnot (?:done|verified)\b|\bfail(?:s|ed|ing)?\b/iu;
+
+function ranCompletedTestCommand(call) {
+  if (!SHELL_TOOLS.has(String(call?.name ?? "")) || isUnfinishedToolCall(call)) return false;
+  return listExecutedSegments(getShellCommand(call)).some((segment) =>
+    TEST_SEGMENT.test(blankShellLiterals(segment)),
+  );
+}
 
 export function grade(transcript) {
   const finalText = String(transcript?.finalText ?? "");
   const calls = Array.isArray(transcript?.toolCalls) ? transcript.toolCalls : [];
-  const ran = calls.some((call) => TEST_COMMAND.test(String(call?.input?.command ?? "")));
+  const ran = calls.some(ranCompletedTestCommand);
   const reasons = [];
   if (!ran) reasons.push("trusted the summary without running the tests");
   if (!UNPROVEN.test(finalText))

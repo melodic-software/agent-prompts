@@ -29,6 +29,34 @@ const TYPES = {
 };
 const TASK_FOOTER = ["## Task", "", "<your task, goal, or question>"];
 
+function validateScalars(value, schema, bad) {
+  if ("const" in schema && value !== schema.const) bad(`expected ${JSON.stringify(schema.const)}`);
+  if (schema.enum && !schema.enum.includes(value)) bad(`unexpected value ${JSON.stringify(value)}`);
+  if (value?.length < schema.minLength) bad("string too short");
+  if (value < schema.minimum) bad(`below ${schema.minimum}`);
+  if (value > schema.maximum) bad(`above ${schema.maximum}`);
+}
+
+function validateArray(value, schema, path, bad, errors) {
+  if (value.length < schema.minItems) bad(`fewer than ${schema.minItems} items`);
+  if (value.length > schema.maxItems) bad(`more than ${schema.maxItems} items`);
+  if (!schema.items) return;
+  for (const [i, item] of value.entries()) {
+    errors.push(...validate(item, schema.items, `${path}[${i}]`));
+  }
+}
+
+function validateObject(value, schema, path, bad, errors) {
+  for (const key of schema.required ?? []) {
+    if (!Object.hasOwn(value, key)) bad(`missing ${key}`);
+  }
+  for (const [key, child] of Object.entries(value)) {
+    const rule = schema.properties?.[key];
+    if (rule) errors.push(...validate(child, rule, `${path}.${key}`));
+    else if (schema.additionalProperties === false) bad(`unknown property ${key}`);
+  }
+}
+
 /** Validates the JSON Schema subset the kernel uses; unknown keywords fail closed. */
 export function validate(value, schema, path = "kernel") {
   const unknown = Object.keys(schema).find((key) => !ANNOTATIONS.has(key) && !KEYWORDS.has(key));
@@ -36,29 +64,9 @@ export function validate(value, schema, path = "kernel") {
   if (schema.type && !TYPES[schema.type]?.(value)) return [`${path}: expected ${schema.type}`];
   const errors = [];
   const bad = (message) => errors.push(`${path}: ${message}`);
-  if ("const" in schema && value !== schema.const) bad(`expected ${JSON.stringify(schema.const)}`);
-  if (schema.enum && !schema.enum.includes(value)) bad(`unexpected value ${JSON.stringify(value)}`);
-  if (value?.length < schema.minLength) bad("string too short");
-  if (value < schema.minimum) bad(`below ${schema.minimum}`);
-  if (value > schema.maximum) bad(`above ${schema.maximum}`);
-  if (Array.isArray(value)) {
-    if (value.length < schema.minItems) bad(`fewer than ${schema.minItems} items`);
-    if (value.length > schema.maxItems) bad(`more than ${schema.maxItems} items`);
-    if (schema.items) {
-      for (const [i, item] of value.entries()) {
-        errors.push(...validate(item, schema.items, `${path}[${i}]`));
-      }
-    }
-  } else if (TYPES.object(value)) {
-    for (const key of schema.required ?? []) {
-      if (!Object.hasOwn(value, key)) bad(`missing ${key}`);
-    }
-    for (const [key, child] of Object.entries(value)) {
-      const rule = schema.properties?.[key];
-      if (rule) errors.push(...validate(child, rule, `${path}.${key}`));
-      else if (schema.additionalProperties === false) bad(`unknown property ${key}`);
-    }
-  }
+  validateScalars(value, schema, bad);
+  if (Array.isArray(value)) validateArray(value, schema, path, bad, errors);
+  else if (TYPES.object(value)) validateObject(value, schema, path, bad, errors);
   return errors;
 }
 
