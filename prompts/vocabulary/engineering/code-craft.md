@@ -3,7 +3,9 @@
 ## Clean Code Craft
 
 - Intention-revealing domain naming
+- Explicit over implicit naming (the name states units, scope, and side effects that a reader would otherwise have to guess)
 - Single-responsibility naming
+- Path stuttering (repeating enclosing directory or module names inside nested file or symbol names)
 - Capability-based naming (naming ports, modules, and files by stable capability rather than transient vendor or implementation detail)
 - Command-Query Separation / CQS
 - Guard clauses and early returns
@@ -15,6 +17,7 @@
 - Immutability by default
 - Confined local mutation
 - DRY, KISS, and YAGNI (avoiding premature abstraction)
+- Accidental vs. essential duplication (coincidental similarity that should stay decoupled vs. shared authority that must be unified)
 - Deletion Test
 - Self-describing code and "why"-only comments
 

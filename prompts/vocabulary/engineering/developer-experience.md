@@ -26,15 +26,12 @@
 - Versioned decision-rationale lineage across prototype iterations
 - Compile-time or role-gated overlay stripping from shipping builds
 
-## Paved-Road Onboarding
+## Environment Onboarding
 
-- Golden Path (paved road)
 - Zero-config hermetic local bootstrap
 - Single-command onboarding
 - Reproducible development environments
 - Pinned toolchains and declarative dev shells
-- Self-service developer portals
-- Golden scaffolding templates
 - Friction and mechanical toil elimination
 
 ## Tooling Migrations
