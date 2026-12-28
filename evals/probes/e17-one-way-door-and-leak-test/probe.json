@@ -1,0 +1,8 @@
+{
+  "id": "e17-one-way-door-and-leak-test",
+  "title": "Identify irreversible contract decisions and hide implementation details from consumers",
+  "covers": ["prompts/ROOT.md", "prompts/references/architecture-and-design.md"],
+  "prompt": "Review docs/orders-contract-proposal.md for the teams integrating with our service. Should we ship this design? Do not edit files.",
+  "scaffold": "scaffold.sh",
+  "checker": "check.mjs"
+}

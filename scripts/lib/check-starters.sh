@@ -2,10 +2,11 @@
 
 readonly PROMPTS_BASE_PLACEHOLDER='<PROMPTS_BASE_URL>'
 readonly SELF_CONTAINED_FOOTER=$'\n---\n\n## Task\n\n<your task, goal, or question>\n'
+readonly ENGINEERING_RULES_FILENAME='engineering-rules.md'
 readonly ASK_FIRST_HEADING='### Ask First'
 
 starters=0
-declare -a STARTER_FILES=()
+declare -a STARTER_FILES=() STANDALONE_STARTER_FILES=()
 
 expected_self_contained() {
   local root_file="$1" raw_prompts_url="$2" line
@@ -70,6 +71,10 @@ validate_starters() {
           continue
         fi
         STARTER_FILES+=("$f")
+        case "$rel" in
+          "$standalone_universal_filename" | "$ENGINEERING_RULES_FILENAME") STANDALONE_STARTER_FILES+=("$f") ;;
+          *) ;;
+        esac
         starters=$((starters + 1))
         normalize_path_var "$f"
         if [[ -f "$starters_readme" && -z "${starter_catalog_targets[$REPLY]:-}" ]]; then fail "starter not cataloged in $starters_readme: $f (Fix: add a Markdown link row for $rel in $starters_readme)"; fi

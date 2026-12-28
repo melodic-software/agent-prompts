@@ -1,5 +1,24 @@
 # shellcheck shell=bash
 
+test_engineering_rules_starter() {
+  local starter="engineering-rules.md" dir file
+  dir="$(run_case_dir engineering-rules)"
+  file="$dir/starters/$starter"
+  printf '\n- [%s](%s)\n' "$starter" "$starter" >>"$dir/starters/README.md"
+
+  printf 'Use stable names.\n' >"$file"
+  assert_pass "portable $starter passes standalone isolation checks" --prompts-dir "$dir/prompts"
+
+  printf 'See https://example.com/rules.md\n' >"$file"
+  assert_fail_match "URL in $starter" "external URL in standalone starter.*$starter.*Fix:" --prompts-dir "$dir/prompts"
+
+  printf 'Follow melodic-software conventions.\n' >"$file"
+  assert_fail_match "org literal in $starter" "org or repository literal in standalone starter.*$starter.*Fix:" --prompts-dir "$dir/prompts"
+
+  printf 'Use Claude.\n' >"$file"
+  assert_fail_match "vendor in $starter" "vendor or tool reference in standalone starter.*$starter.*Fix:" --prompts-dir "$dir/prompts"
+}
+
 test_org_leaks_across_core_and_adapters() {
   local dir
   dir="$(run_case_dir org-leak-prompt-ref)"

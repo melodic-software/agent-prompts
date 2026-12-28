@@ -22,6 +22,7 @@ const FORBIDDEN_SPOKES = new Map([
   ["references/code-craft.md", IMPLEMENT_SPOKE],
   ["references/execution-and-safety.md", IMPLEMENT_SPOKE],
   ["references/verification-and-quality.md", VERIFY_SPOKE],
+  ["references/observability-and-controls.md", VERIFY_SPOKE],
   ["workflows/review-and-audit.md", VERIFY_SPOKE],
   ["references/communication-and-handoff.md", DELIVER_SPOKE],
 ]);

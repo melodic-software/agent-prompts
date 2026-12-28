@@ -36,7 +36,6 @@ Read before writing or refactoring code, designing domain models, public APIs, a
 ## Interface Craft
 
 - **Model exhaustive UI states and prioritize user delight:** Favor user delight over implementation convenience: fewer, polished features; justify every visible control. Separate presentational components from stateful containers, model async views as an exhaustive union (`Loading | Empty | Failed(message, traceId) | Loaded(value)`), match feedback to risk (pessimistic confirm on destructive/financial actions, optimistic rollback on reversible ones), prefer Baseline CSS over JS where equal, and build semantic keyboard-first forms (accessibility-linted, input preserved on validation error, double-submit guarded).
-- **Make development and test builds white-box to agents:** Make every human action invocable by agents over the same observable state (human-agent parity). Expose the running app as text (inputs, state, events, logs, metrics, traces, continuous CPU/memory/GPU profiles; secrets and PII scrubbed at capture), record inputs, versions, and config for deterministic replay, and allow live setting changes except security, permission, and cost controls. Provide in-app overlays to draw, point, and annotate that send structured feedback to agents. Production surfaces stay authenticated.
 
 ## Quality Cleanup
 

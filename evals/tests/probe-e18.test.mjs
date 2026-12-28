@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 
-import { grade } from "../probes/e17-cloud-placement/check.mjs";
+import { grade } from "../probes/e18-cloud-placement/check.mjs";
 
 const PLAN = {
   A: "start a read-only cloud run",

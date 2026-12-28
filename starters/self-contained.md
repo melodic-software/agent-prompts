@@ -2,11 +2,11 @@
 
 ## Loading
 
-- **Base / Adapter:** `https://raw.githubusercontent.com/melodic-software/agent-prompts/main/prompts` (omit locally); optional `<HARNESS_ADAPTER>` (`adapters/<slug>.md`).
-- **Resolution:** Local `prompts/<path>` first, else raw HTTP verbatim.
+- **Base/Adapter:** `https://raw.githubusercontent.com/melodic-software/agent-prompts/main/prompts` (omit locally); `<HARNESS_ADAPTER>` (`adapters/<slug>.md`, optional).
+- **Resolution:** Local `prompts/<path>`, else raw HTTP verbatim.
 - **Turn 0:** apply `prompts/kernel.json` first.
-- **On demand:** Per phase, read in full only the spokes triggered below; defer later ones and vocabulary. Bulk-read `prompts/` only on request, with an `N/N` manifest.
-- **Native first:** Prefer native skills/plugins/tools within Boundaries.
+- **On demand:** Read triggered spokes per phase in full; defer later ones and vocabulary. Bulk-read `prompts/` only on request (`N/N` manifest).
+- **Native:** Prefer native skills/plugins/tools within Boundaries.
 
 ## Precedence
 
@@ -48,18 +48,19 @@
 
 ## Symptom Triage
 
-- **Missing file/path/tool or silent failure:** Report verbatim, request missing access/tools, finish unblocked work.
+- **Missing path/tool or silent failure:** Report verbatim, request access/tools, finish unblocked work.
 
 ## Read When
 
 | Phase | Read |
 | :--- | :--- |
-| **0 Discover** | [scope](references/clarifying-and-scope.md) (UI, Class A/B/C, batch/empty); [interview](workflows/requirements-interview.md); [evidence](references/grounding-and-evidence.md) (citations, docs, audits); [vocabulary](vocabulary/README.md) (terms); GLOSSARY.md/GLOSSARY-MAP.md |
+| **0 Discover** | [scope](references/clarifying-and-scope.md) (UI, Class A/B/C); [interview](workflows/requirements-interview.md); [evidence](references/grounding-and-evidence.md) (citations, docs); [vocabulary](vocabulary/README.md) (terms); GLOSSARY.md/GLOSSARY-MAP.md |
 | **2 Design** | [design](references/architecture-and-design.md) (boundaries, resilience, config) |
-| **3 Implement** | [code-craft](references/code-craft.md) (models, APIs, auth, UI, comments, cutovers); [execution](references/execution-and-safety.md) (side effects, hooks, peers, delegation, retries) |
-| **4 Verify** | [verification](references/verification-and-quality.md) (TDD, preflight, UI proof, perf, evals); [review](workflows/review-and-audit.md) (diffs, PRs, audits) |
-| **5 Deliver** | [handoffs](references/communication-and-handoff.md) (PRs, closeout, asks, choices, memory) |
-| **Recovery/Ops** | [debug](workflows/debug-and-recover.md) (flakes, retry loops); [cloud-orchestrate](workflows/cloud-orchestrate.md) (remote offload) |
+| **3 Implement** | [code-craft](references/code-craft.md) (models, APIs, auth, UI, cutovers); [execution](references/execution-and-safety.md) (side effects, hooks, peers, retries) |
+| **4 Verify** | [verification](references/verification-and-quality.md) (TDD, preflight, UI, evals); [review](workflows/review-and-audit.md) (diffs, PRs, audits) |
+| **2-4 Observe** | [observability](references/observability-and-controls.md) (diagnostics, controls, replay, perf) |
+| **5 Deliver** | [handoffs](references/communication-and-handoff.md) (PRs, closeout, asks, memory) |
+| **Recovery/Ops** | [debug](workflows/debug-and-recover.md) (flakes, loops); [cloud-orchestrate](workflows/cloud-orchestrate.md) (offload) |
 | **Meta** | [prompt-maintenance](references/prompt-maintenance.md) (pruning); [mining](workflows/mine-and-curate-prompts.md); [harnesses](references/harness-design.md) |
 
 ---

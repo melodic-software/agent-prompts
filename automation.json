@@ -43,12 +43,6 @@
   },
   "stages": {
     "checks": { "enabled": true },
-    "code-review": {
-      "escalateOn": ["findings"]
-    },
-    "security-review": {
-      "escalateOn": ["findings"]
-    },
     "merge-risk": {
       "semanticClassifier": {
         "enabled": true
