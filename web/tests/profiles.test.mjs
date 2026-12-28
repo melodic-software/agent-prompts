@@ -302,6 +302,22 @@ describe("saved profiles", () => {
   });
 });
 
+test("saving is offered only when it would change the profile", () => {
+  const item = findPrompt("drain-repository-backlog");
+  const profile = createDefaultUniversalProfile();
+  const canSave = (overrides, paramValues = {}) =>
+    resolveEffectiveSettings(
+      item,
+      profile,
+      { ...EMPTY_SESSION_OVERRIDES, ...overrides },
+      paramValues,
+    ).canSaveToProfile;
+  assert.equal(canSave({ deliveryMode: "ask-before-merge" }), false);
+  assert.equal(canSave({ refPin: "sha" }), false);
+  assert.equal(canSave({}, { [item.slug]: { DELIVERY_MODE: "read-only" } }), false);
+  assert.equal(canSave({ deliveryMode: "read-only" }), true);
+});
+
 test("a renamed local vocabulary gets its new title as heading", () => {
   const payload = { existingSlug: "local-a-1", cluster: "Custom", summary: "", body: "- term" };
   const { doc } = buildLocalVocabDoc({ ...payload, title: "Old" });

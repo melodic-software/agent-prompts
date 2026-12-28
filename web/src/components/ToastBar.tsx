@@ -1,4 +1,5 @@
-import { memo, useEffect, useRef, useSyncExternalStore } from "react";
+import { memo, useEffect, useLayoutEffect, useRef, useState, useSyncExternalStore } from "react";
+import { createPortal } from "react-dom";
 
 import type { ToastStore } from "../state/useToast.ts";
 import { Icon } from "./Icons.tsx";
@@ -7,7 +8,29 @@ interface ToastBarProps {
   readonly store: ToastStore;
 }
 
+// Why: everything outside an open modal dialog ignores clicks, so the message moves into it.
 export const ToastBar = memo(function ToastBar({ store }: ToastBarProps) {
+  const { nonce } = useSyncExternalStore(store.subscribe, store.getSnapshot, store.getSnapshot);
+  const [host, setHost] = useState<HTMLDialogElement | null>(null);
+
+  useLayoutEffect(() => {
+    if (nonce === 0) return;
+    const dialogs = document.querySelectorAll<HTMLDialogElement>("dialog[open]");
+    setHost([...dialogs].at(-1) ?? null);
+  }, [nonce]);
+
+  useEffect(() => {
+    if (!host) return;
+    const leave = () => setHost(null);
+    host.addEventListener("close", leave);
+    return () => host.removeEventListener("close", leave);
+  }, [host]);
+
+  const message = <ToastMessage store={store} />;
+  return host ? createPortal(message, host) : message;
+});
+
+function ToastMessage({ store }: ToastBarProps) {
   const { message, visible, tone, action, nonce } = useSyncExternalStore(
     store.subscribe,
     store.getSnapshot,
@@ -30,10 +53,9 @@ export const ToastBar = memo(function ToastBar({ store }: ToastBarProps) {
     };
   }, [store]);
 
-  // Why: an open dialog covers everything outside the top layer, and the latest popover is on top.
   useEffect(() => {
     const el = containerRef.current;
-    if (!el?.isConnected || nonce === 0) return;
+    if (!el || nonce === 0) return;
     if (el.matches(":popover-open")) el.hidePopover();
     if (visible) el.showPopover();
   }, [visible, nonce]);
@@ -86,4 +108,4 @@ export const ToastBar = memo(function ToastBar({ store }: ToastBarProps) {
       ) : null}
     </div>
   );
-});
+}
