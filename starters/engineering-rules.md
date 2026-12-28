@@ -75,6 +75,8 @@ For each: check evidence, try the riskiest part first, plan how it will change, 
 
 - Give everything that can be renamed a permanent ID that carries no meaning. Never change or reuse it.
 - People or agents type it: use a short, neutral word. Programs create it: use a GUID.
+- Name the folder of such content with its ID. A description is no safer than a title, because the kind, role or idea can change too. Modules are different: name them for what they do.
+- Make IDs readable through a page, command or list generated from the metadata, never through a map kept by hand.
 - Refer to things by ID only. Titles are ordinary data, stored once and changeable at any time.
 - Keep old IDs only where saved data needs them to load.
 
