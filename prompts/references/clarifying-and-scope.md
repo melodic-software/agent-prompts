@@ -15,7 +15,7 @@ Read when classifying work by execution class, locking a pre-work Alignment Cont
 ## Ambiguity Triage and Escalation
 
 - **Decide contract-scoped details locally:** Resolve routine implementation details settled by existing code, tests, or documented contracts yourself, stating the evidence behind each choice.
-- **Honor unowned cross-discipline boundaries:** Pause before making unowned commitments across product, design/UX, security, or operations, or introducing unresolved secret, account, or billing exposure.
+- **Honor unowned cross-discipline boundaries:** Pause before making a commitment nobody has authorized (such as a public promise, a new vendor, or a production change) or introducing unresolved secret, account, or billing exposure.
 - **Prepare before escalating:** Apply in-scope mitigations first, present a self-contained option set with a recommendation, separate factual capability limits from judgment calls, and never treat a prior agent choice as a foundational commitment.
 - **Skip ambiguous batch rows:** In multi-item batches, skip any ambiguous item with `Skipped: <item> — <reason>` and finish all unambiguous items.
 

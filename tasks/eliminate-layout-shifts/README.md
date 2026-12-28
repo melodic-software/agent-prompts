@@ -26,7 +26,7 @@ Fetch and follow verbatim (complete raw text, no summarization or filtering):
 | :--- | :--- | :--- |
 | `APP_TARGET` | `local-dev-server` | `local-dev-server` or explicit base URL / route list |
 | `VIEWPORTS` | `mobile,desktop` | Comma-separated viewport widths or presets |
-| `NETWORK_PROFILE` | `slow-no-cache` | `slow-no-cache` \| `fast-3g-no-cache` \| `custom` |
+| `NETWORK_PROFILE` | `slow-no-cache` | `slow-no-cache` \| `fast-3g-no-cache` \| `<latency ms, download kbps, upload kbps>` |
 | `OUTPUT_MODE` | `apply` | `read-only` \| `apply` |
 | `HARNESS_OVERLAY` | `auto` | `auto` \| `none` \| explicit `harnesses/<slug>.md` path or URL |
 

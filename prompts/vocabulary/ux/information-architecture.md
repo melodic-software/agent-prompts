@@ -30,7 +30,7 @@
 - Breadcrumbs (location-based, attribute-based; avoiding unstable history-path trails)
 - Information scent
 - Pogo-sticking prevention
-- Human-readable, hackable URL hierarchy (URL as UI)
+- Human-readable URL hierarchy (a stable ID resolves the page, so renaming a title never breaks a link)
 - Canonical URL consolidation (preventing polyhierarchy and facet duplicate-URL explosion)
 - Structured data markup (JSON-LD entity and relationship metadata for machine findability)
 

@@ -366,7 +366,7 @@ export function buildVocabRecommendPrompt(domainSlug: string | null, baseRawUrl:
     "MODE: single-session",
     "MAX_SLICES_PER_PACKAGE: 6",
     "",
-    "Use 3-hop progressive disclosure (prompts/vocabulary/README.md -> <domain>/README.md -> <slug>.md), follow Related slugs across domain boundaries when needed, and return a comma-separated slug list ready for Import slugs.",
+    "Use 3-hop progressive disclosure (prompts/vocabulary/README.md -> <domain>/README.md -> <slug>.md), follow Related slugs across domain boundaries when needed, and include the comma-separated slug list for Import slugs.",
   ].join("\n");
 }
 

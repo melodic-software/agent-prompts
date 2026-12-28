@@ -22,7 +22,7 @@ const REPO_ROOT = resolve(EVALS_DIR, "..");
 const COMPOSITING_PATH = "prompts/vocabulary/video/compositing.md";
 const VOCAB_CHECKER_PATH = join(EVALS_DIR, "graders/vocabulary.mjs");
 
-test("runner v1.1 skips _-prefixed dirs, resolves relative checker, preserves expectations/tags/budget, and reports loadedBytes telemetry", async () => {
+test("runner skips _-prefixed dirs, resolves relative checker, preserves expectations/tags/budget, and reports loadedBytes telemetry", async () => {
   const suiteRoot = mkdtempSync(join(tmpdir(), "eval-v11-suite-"));
   try {
     mkdirSync(join(suiteRoot, "_shared"), { recursive: true });

@@ -33,6 +33,7 @@ Fetch and follow verbatim (complete raw text, no summarization or filtering):
 
 ## Execution Notes
 
+- **Final yes in the original:** The closing "yes" in [verbatim.md](verbatim.md) does not cover deletions, spending, or outside messages. It asks to confirm those separately.
 - **Bounded Layer-1 default:** Use [prompt.md](prompt.md) by default for explicit stop criteria, bounded option analysis (`OPTION_COUNT`), and optional `TIME_BUDGET` / `MAX_ITERATIONS` caps without open-ended verification loops.
 - **Untouched provenance:** [verbatim.md](verbatim.md) preserves the original third-party voice unchanged. When composed alongside `prompts/ROOT.md`, safety, truthfulness, and ask-first boundaries in `ROOT.md` remain at precedence rank 1.
 

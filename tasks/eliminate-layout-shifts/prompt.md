@@ -2,7 +2,7 @@
 
 - `APP_TARGET`: `local-dev-server` (or explicit app URL / route list)
 - `VIEWPORTS`: `mobile,desktop` (comma-separated viewport widths or presets)
-- `NETWORK_PROFILE`: `slow-no-cache` (`slow-no-cache` | `fast-3g-no-cache` | `custom`)
+- `NETWORK_PROFILE`: `slow-no-cache` (`slow-no-cache` | `fast-3g-no-cache` | `<latency ms, download kbps, upload kbps>`)
 - `OUTPUT_MODE`: `apply` (`read-only` | `apply`)
 - `HARNESS_OVERLAY`: `auto` (`auto` | `none` | explicit overlay path or URL — if this prompt was loaded from a local checkout or remote starter alongside `harnesses/<slug>.md`, apply the matching runtime overlay; on raw copy-paste into an unrelated repository, do not search the target repository for `harnesses/` and instead use your runtime's native browser automation, throttling, and recording capabilities directly)
 

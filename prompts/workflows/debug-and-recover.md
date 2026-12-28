@@ -26,5 +26,5 @@ Run when investigating a bug, failing check, flaky test, or stalled retry loop.
 
 ## Step 4: Apply Minimal Fix and Prove Recovery
 
-1. Write a failing-first test capturing the failing boundary condition (confirm red), apply the minimal fix, and run the targeted test, related suite, and linters (`Verification:` with verbatim output).
+1. Write a failing-first test capturing the failing boundary condition (confirm red), apply the minimal fix, and run the targeted test, related suite, and linters (`Verification:` with commands, exit codes, and counts).
 2. For timing or flake fixes, stress-verify determinism across repeated consecutive, parallel, and shuffled-order runs and report exact run count and pass/fail ratio; delete a flaky test only when equivalent deterministic coverage of the same invariant is confirmed.

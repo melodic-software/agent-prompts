@@ -73,7 +73,7 @@ Tell the agent what fails in production if a detail goes wrong (data loss, broke
 
 ### 10. Ask for compressed answers when context gets noisy
 
-Long threads accumulate stale logs, superseded plans, and verbose explanations that bury the signal. Explicitly ask for tightly compressed output—bulleted deltas, exact file paths, concrete numbers, and blockers only—whenever a conversation grows long or noisy.
+Long threads accumulate stale logs, superseded plans, and verbose explanations that bury the signal. When a conversation grows long or noisy, ask for only what you need next: what changed, exact file paths, key numbers, and blockers, in full sentences.
 
 **Operator takeaway:** Compression restores readability for you and preserves attention budget for the agent.
 
@@ -83,11 +83,11 @@ Reserve maximum-effort or frontier reasoning tiers for genuinely hard tasks: sub
 
 **Operator takeaway:** Match model capability and reasoning budget to task complexity; script zero-judgment chores outright.
 
-### 12. Use calm, high-standards ("calm rage") prompting to surface sharper corrections
+### 12. Name the defect and the bar, calmly
 
-When an agent cuts corners, rationalizes a partial fix, or delivers sloppy work, do not accept mediocrity or vent aimlessly. If work looks shallow rather than careless, check whether raising the runtime reasoning-effort level fixes it before escalating prompt tone; when standards genuinely slip, deliver calm, direct, uncompromising feedback naming the exact defect, rejecting weak excuses, stating the required engineering bar, and insisting on root-cause resolution.
+When an agent cuts corners, rationalizes a partial fix, or delivers sloppy work, do not accept it or vent. If work looks shallow rather than careless, check whether raising the runtime reasoning-effort level fixes it before escalating prompt tone; when standards genuinely slip, calmly name the exact defect, state the required bar, and ask for a root-cause fix.
 
-**Operator takeaway:** Firm, specific, unemotional pushback consistently snaps agents out of sycophantic shortcuts into rigorous engineering.
+**Operator takeaway:** A named defect and a clear bar give the agent something to fix; pressure does not.
 
 ### 13. Scope feedback tightly — or replace a drifting agent with a fresh one
 

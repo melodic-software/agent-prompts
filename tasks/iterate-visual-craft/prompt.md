@@ -44,7 +44,7 @@ Treat the working state as a draft. Execute up to `MAX_CRITIQUE_ROUNDS` bounded 
 1. **Snapshot baseline:** capture labeled baseline frames or recordings (and record the clean baseline code/asset state when `OUTPUT_MODE` is `apply`).
 2. **Fresh-context critique:** dispatch a fresh, uncontaminated subagent reviewer—without author rationale or implementation excuses—to inspect the rendered captures and interactive behavior like a picky domain specialist and list concrete, prioritized flaws.
 3. **Focused polish pass:** when `OUTPUT_MODE` is `apply`, implement one tightly scoped polish pass addressing the highest-impact critique items without violating `EXECUTION_BUDGET` or disturbing unmarked elements (when `OUTPUT_MODE` is `report-only`, stop here and emit the prioritized critique plus concrete remediation plan).
-4. **Blind A/B comparison (`OUTPUT_MODE: apply`):** capture updated frames under identical camera, viewport, and seed conditions and compare baseline vs. candidate blindly; keep the revision only if it demonstrably beats the baseline without performance or correctness regressions—otherwise revert to the baseline and stop early.
+4. **Blind A/B comparison (`OUTPUT_MODE: apply`):** capture updated frames under identical camera, viewport, and seed conditions and have a fresh reviewer compare them without knowing which is the baseline; keep the revision only if it demonstrably beats the baseline without performance or correctness regressions—otherwise revert to the baseline and stop early.
 
 ### 5. Evidence Report
 

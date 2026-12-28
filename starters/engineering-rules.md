@@ -18,7 +18,7 @@
 - Search org-wide first; reuse/extend/consolidate; share from first use via pinned consumer-agnostic contracts. Split only accidental duplicates.
 - Apply SOLID/SoC/Clean Code/Clean Architecture/Modular Monolith/Vertical Slices (high cohesion, low coupling, change locality); composition over inheritance; shortest viable code preserving behavior/clarity.
 - Build deep/generic/composable/configurable/extensible/deletable modules with narrow consumer ports (ISP) & adapters; type/version contracts; swap internals without caller changes; leak no vendor/DB/engine/transport types/errors.
-- Pure core, one composition root, acyclic dependencies; invert volatile deps (vendors/engines/content/transport/storage/time/randomness); prefer events (Hollywood Principle) over calls/polling/sleeps.
+- Pure core, one composition root, acyclic dependencies; invert volatile deps (vendors/engines/content/transport/storage/time/randomness); prefer events (Hollywood Principle) over polling/sleeps.
 - Resolve by ID; name content folders by opaque permanent ID; ban mutable concepts in paths, path-derived meaning, hardcoded content paths; eliminate connascence; renames change data only, never paths/code/saved data.
 - Externalize schema-validated data/metadata once per ID; no magic literals. Folder tree = one stable axis, other axes = metadata. Parameterize cross-product variance upfront; ban speculative knobs. Settings need type/default/bounds/owner.
 - Generate one catalog; schema-driven, item-agnostic tools browse it and write edits back to source.

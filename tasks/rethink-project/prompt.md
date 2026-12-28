@@ -29,7 +29,7 @@ Step back from accumulated patches and complexity in `SCOPE`: recover true inten
 ### 4. Simplify (Bounded)
 
 - Under `diagnose-only`, make zero repository edits and produce the concrete before/after simplification plan only.
-- Under `diagnose-then-apply`, deliver the Section 6 briefing first, pause for decisions on genuine forks or high-blast-radius rewrites, and proceed only on clearly reversible, non-conflicting cleanup if requested.
+- Under `diagnose-then-apply`, deliver the Section 6 briefing first, then do only clearly reversible, non-conflicting cleanup, which this mode authorizes. Genuine forks and high-blast-radius rewrites wait for the owner's answer.
 - Under `apply`, pin expected behavior with minimal characterization tests before rewriting, then simplify in at most `MAX_ITERATIONS` focused passes: delete dead code, duplicate paths, unused flags, speculative layers, and prose restating what tooling already enforces; keep one source of truth; simplify user-facing surfaces to one clear primary action per screen or section. Confirm every rewrite reduces total cognitive load rather than scattering complexity across more files.
 
 ### 5. Prove With Bounded Deterministic Checks
@@ -40,7 +40,7 @@ Step back from accumulated patches and complexity in `SCOPE`: recover true inten
 
 ### 6. Stop Criteria and Deliverable
 
-Stop cleanly once the 7-item briefing below is delivered (under `diagnose-only`), once open forks are batched for owner input (under `diagnose-then-apply`), or once planned simplifications pass deterministic verification, `MAX_ITERATIONS` is reached, or `TIME_BUDGET` enters its final 10-15% wrap-up reserve (under `apply` — stop starting new passes, verify or revert any incomplete edit, and report remaining items cleanly). Do not run open-ended perfection loops after checks pass.
+Stop cleanly once the 7-item briefing below is delivered (under `diagnose-only`), once the reversible cleanup is verified and open forks are batched for owner input (under `diagnose-then-apply`), or once planned simplifications pass deterministic verification, `MAX_ITERATIONS` is reached, or `TIME_BUDGET` enters its final 10-15% wrap-up reserve (under `apply` — stop starting new passes, verify or revert any incomplete edit, and report remaining items cleanly). Do not run open-ended perfection loops after checks pass.
 
 Deliver one concise, numbered briefing in plain English:
 

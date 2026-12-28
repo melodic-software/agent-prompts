@@ -411,7 +411,8 @@ describe("claude adapter", () => {
 
   test("separates a dash-leading prompt from the options with --", () => {
     const args = claude.buildClaudeArgs({ ...request, prompt: "--version is wrong, fix it" });
-    assert.deepEqual(args.slice(-2), ["--", "--version is wrong, fix it"]);
+    assert.equal(args.at(-2), "--");
+    assert.match(args.at(-1), /^--version is wrong, fix it\n\nTime budget: /u);
   });
 
   test("finishes against a CLI that waits for stdin to close", async () => {
@@ -638,7 +639,7 @@ describe("codex adapter", () => {
     }
     assert.equal(valueAfter(args, "--sandbox"), "workspace-write");
     assert.equal(valueAfter(args, "-c"), 'approval_policy="never"');
-    assert.equal(args.at(-1), "Check repo");
+    assert.match(args.at(-1), /^Check repo\n\nTime budget: /u);
   });
 
   test("stops codex from loading a provisioned AGENTS.md a second time", () => {

@@ -34,4 +34,4 @@ Inspect actual code, rendered UI (when runnable), APIs, CLIs, and docs directly,
    - `[P3]` Polish and refinement (microinteractions, optical alignment, extra progressive disclosure)
    - Format every finding with: **ID & Title**, **Principle Violated** (exact domain + concept), **Location / Scope** (`path:line`, screen, or endpoint), **Mechanism of Failure**, and **Actionable Remediation**.
 
-Execute per `OUTPUT_MODE` (report only under `read-only`; under `apply`, implement highest-severity fixes incrementally with passing build, lint, test, and live visual verification).
+Execute per `OUTPUT_MODE` (report only under `read-only`; under `apply`, implement `P0` and `P1` fixes incrementally with passing build, lint, test, and live visual verification).

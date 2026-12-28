@@ -54,5 +54,5 @@ Structure the final deliverable into four sections:
 
 1. **Executive Answer:** Direct answer or recommendation calibrated to `DECISION_CONTEXT` and `RECENCY_WINDOW`, stating key conditions that would reverse the conclusion.
 2. **Verified Findings by Angle:** Synthesis organized by the investigative angles, citing verified primary URLs with version or publication dates.
-3. **Tradeoffs & Decision Matrix:** Concrete side-by-side comparison of viable options across the constraints that govern `DECISION_CONTEXT`.
+3. **Tradeoffs & Decision Matrix (only when the question compares options):** Concrete side-by-side comparison of viable options across the constraints that govern `DECISION_CONTEXT`.
 4. **Confidence, Conflicts & Not-Covered Gaps:** Per-subquestion confidence rating (`High`, `Medium`, `Low`), unresolved source conflicts and downgraded or contested claims from Step 4, and an explicit `Not covered` ledger listing every failed worker, unreachable URL, paywalled source, or uninvestigated angle.

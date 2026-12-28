@@ -37,7 +37,7 @@ export function resolveTimeoutMs(raw, fallback = DEFAULT_TIMEOUT_MS) {
 function formatTimeoutBudgetNotice(timeoutMs) {
   const safeTimeoutMs = resolveTimeoutMs(timeoutMs);
   const timeoutSec = Math.max(1, Math.ceil(safeTimeoutMs / 1000));
-  return `Time budget: ${timeoutSec}s (${safeTimeoutMs} ms). Pace tool calls and finish with a complete final response before the limit.`;
+  return `Time budget: ${timeoutSec}s (${safeTimeoutMs} ms). Finish with a complete final response before the limit.`;
 }
 
 export function composeAdapterPrompt({
@@ -48,11 +48,8 @@ export function composeAdapterPrompt({
   includeInstructionsFile = true,
 }) {
   const basePrompt = String(prompt ?? "");
-  if (isStrippedControl(control)) {
-    return basePrompt;
-  }
   const budgetNotice = formatTimeoutBudgetNotice(timeoutMs);
-  if (includeInstructionsFile && instructionsFile) {
+  if (includeInstructionsFile && instructionsFile && !isStrippedControl(control)) {
     const instructions = readFileSync(instructionsFile, "utf8");
     return `${instructions}\n\n---\n\n${basePrompt}\n\n${budgetNotice}`;
   }

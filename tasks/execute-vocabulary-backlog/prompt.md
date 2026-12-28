@@ -23,7 +23,7 @@ If `VOCABULARY_REFS` is empty or left as `<required>`, stop before opening an au
 
 - Make zero repository edits during Phases 1 and 2 in every `EXECUTION_MODE`.
 - Load each referenced vocabulary slice (or selected sections) verbatim.
-- Default to a **single-agent read-only pass** for small/medium scopes or `<=3` slices so one context window inspects code once without cold re-reads; fan out one **read-only specialist worker** per vocabulary slice (or per `##` section on dense slices) only when slice count (`>3`) or scope volume genuinely exceeds one context window. Disclose single-agent vs. fan-out mode in the summary. Each pass inspects actual code, live UI/artifacts, or specs in `SCOPE` directly and returns only a compact structured findings list containing:
+- Default to a **single-agent read-only pass** whenever the slices and scope fit in one context window, so one agent inspects code once without cold re-reads; fan out one **read-only specialist worker** per vocabulary slice (or per `##` section on dense slices) only when more than 3 slices or a large scope no longer fit in one context window. Disclose single-agent vs. fan-out mode in the summary. Each pass inspects actual code, live UI/artifacts, or specs in `SCOPE` directly and returns only a compact structured findings list containing:
   - `term` (exact vocabulary concept violated or missing)
   - `location` (`path:line`, route, or component)
   - `severity` (`P0` blocker | `P1` major friction | `P2` ergonomic/consistency | `P3` polish)
@@ -48,8 +48,8 @@ Record the synthesized backlog in the durable store matching `TRACKER_MODE`:
 
 Then execute per `EXECUTION_MODE`:
 
-- **`audit-and-plan`:** Stop after publishing the durable backlog and top-impact summary for human review before making code edits (writing the local inventory file is the only permitted write under `local-json`).
+- **`audit-and-plan`:** Stop after publishing the durable backlog and top-impact summary for human review before making code edits (under `local-json`, the inventory file and its progress log are the only permitted writes).
 - **`end-to-end-waves`:** Drain the backlog wave by wave respecting `depends_on`. Dispatch isolated workers (one per file-disjoint track in an isolated branch or worktree), require passing build/lint/test and the coordinator's own review of the worker's diff, plus one fresh-context review when the track is security-sensitive or hard to reverse, before marking any item `done` with verbatim evidence, update the durable tracker and progress log after every wave, and leave the workspace clean on handoff. Follow the active `DELIVERY_MODE` when one is supplied (for example, stop at green PRs under `ask-before-merge`); when merging is authorized, do not merge, enable auto-merge, or join a merge queue until every required check and every review the repository runs has passed on the pull request's current head commit—otherwise leave the PR open and report it.
 - **Time-budget wrap-up and unattended problem reporting:** When `TIME_BUDGET` is set and remaining time enters the final 10-15% reserve, stop launching new slices or waves, finish or cleanly revert any in-progress edit, flush the durable tracker and progress log, and hand back with exact remaining work. Report any task or environment problems hit during the run (missing files, credentials that fail, tools that fail silently without an error) using the runtime's structured problem-reporting tool when available and in an explicit `Environment / Task Problems` ledger with the exact symptom and cost.
 
-Ground every finding, architectural choice, and verification claim in empirical evidence, measurements, and current authoritative primary sources.
+Ground every finding in the inspected code. Add measurements or current primary sources where the claim depends on them.

@@ -16,7 +16,7 @@ Keep one document in one mode; split and link instead of mixing modes. Under `DO
 - `how-to` (steps to a goal): solve the reader's problem, assume competence, keep it action-only, allow forks, and name the guide by the task.
 - `reference` (facts for lookup): describe only, stay dry, complete, and sure, and mirror the structure of the thing described.
 - `explanation` (understanding and why): cover one bounded topic with context (design decisions, history, constraints, alternatives); opinion is allowed here and nowhere else.
-- `pr-or-commit`: skip Diátaxis and apply sections 2 through 5. Write a PR body as a concise briefing a reviewer can read in under a minute, linking rather than pasting swarm logs, SHA lists, or metric tables.
+- `pr-or-commit`: skip Diátaxis and apply sections 2 through 5. Write a PR body as a briefing that says what changed, why, and how it was checked, linking rather than pasting swarm logs, SHA lists, or metric tables.
 
 ### 2. Developer-Style Clarity and Rhythm
 
