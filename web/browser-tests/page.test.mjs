@@ -277,6 +277,20 @@ describe("using the page", { concurrency: true }, () => {
     assert.deepEqual(errors, []);
   });
 
+  test("shows the next message after the page with the open dialog is left", async (t) => {
+    const { slug } = manifest.vocabularies[0];
+    const { page, errors } = await openPage(t, { hash: `#/vocabulary/domains?sel=${slug}` });
+    await page.getByTestId("tray-orchestrate-btn").click();
+    const dialog = page.getByTestId("vocab-orchestrate-dialog");
+    await dialog.getByRole("button", { name: /copy/i }).first().click();
+    await dialog.locator(".toast.show").waitFor();
+    await goTo(page, "#/cards");
+    await dialog.waitFor({ state: "detached" });
+    await page.getByTestId(`copy-card-${manifest.cards[0].slug}`).click();
+    await page.locator(".toast.show").waitFor({ timeout: 5000 });
+    assert.deepEqual(errors, []);
+  });
+
   test("adds the organization's profile only after it is turned on", {
     skip: PAGE_URL ? "the published page names its own organization" : false,
   }, async (t) => {

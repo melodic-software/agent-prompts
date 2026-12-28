@@ -55,7 +55,7 @@ function ToastMessage({ store }: ToastBarProps) {
 
   useEffect(() => {
     const el = containerRef.current;
-    if (!el || nonce === 0) return;
+    if (!el?.isConnected || nonce === 0) return;
     if (el.matches(":popover-open")) el.hidePopover();
     if (visible) el.showPopover();
   }, [visible, nonce]);
