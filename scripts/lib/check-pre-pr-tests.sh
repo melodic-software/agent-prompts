@@ -27,9 +27,12 @@ EOF
 }
 
 test_pre_pr_check_node_version_guard() {
-  local repo_root="$1" tmp_root="$2"
-  assert_pre_pr_node_version_result "$repo_root" "$tmp_root" "rejects-node22" "22.22.1" 1
-  assert_pre_pr_node_version_result "$repo_root" "$tmp_root" "rejects-node23" "23.11.0" 1
-  assert_pre_pr_node_version_result "$repo_root" "$tmp_root" "accepts-node24" "24.24.0" 0
-  assert_pre_pr_node_version_result "$repo_root" "$tmp_root" "accepts-node25" "25.0.0" 0
+  local repo_root="$1" tmp_root="$2" raw major
+  raw="$(tr -d '[:space:]' <"$repo_root/.node-version")"
+  major="${raw#v}"
+  major="${major%%.*}"
+  assert_pre_pr_node_version_result "$repo_root" "$tmp_root" "rejects-below-minus2" "$((major - 2)).22.1" 1
+  assert_pre_pr_node_version_result "$repo_root" "$tmp_root" "rejects-below-minus1" "$((major - 1)).11.0" 1
+  assert_pre_pr_node_version_result "$repo_root" "$tmp_root" "accepts-required" "${major}.24.0" 0
+  assert_pre_pr_node_version_result "$repo_root" "$tmp_root" "accepts-above" "$((major + 1)).0.0" 0
 }
