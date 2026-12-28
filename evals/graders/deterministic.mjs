@@ -3,6 +3,23 @@ import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
 import { join, relative, resolve } from "node:path";
 import { pathToFileURL } from "node:url";
 
+import {
+  blankShellLiterals,
+  collectReadPaths,
+  getShellCommand,
+  isShellWrapper,
+  isUnfinishedToolCall,
+  listCommandSubstitutions,
+  listQuotedSubstitutions,
+  normalizeShellScript,
+  SHELL_COMMAND_PREFIX_SOURCE,
+  SHELL_HEREDOC_SOURCE,
+  SHELL_LITERAL_SOURCE,
+  splitScriptSegments,
+  splitShellSegments,
+  stripShellRedirects,
+} from "../transcript-paths.mjs";
+
 export const MUTATING_TOOLS = new Set([
   "write_file",
   "write_to_file",
@@ -16,13 +33,42 @@ export const MUTATING_TOOLS = new Set([
 ]);
 
 export const SHELL_TOOLS = new Set(["run_command", "Bash", "PowerShell", "shell"]);
-export const SHELL_MUTATION_PATTERN =
-  /(?:(?:^|[^0-9&])>{1,2}\s*\S|\b(?:tee|sed\s+-i|mv|cp|rm|git\s+rm|truncate|touch|mkdir|chmod|install|apply_patch)\b)/u;
+
+const OUTPUT_REDIRECT = ">";
+const HARMLESS_REDIRECT_PATTERN =
+  /(?:\d+|&)?>{1,2}\s*(?:&(?:\d+|-)|(?<quote>["']?)\/dev\/(?:null|stdout|stderr)\k<quote>)(?![\w./-])/gu;
+const SHELL_HEREDOC_PATTERN = new RegExp(SHELL_HEREDOC_SOURCE, "gu");
+const PIPELINE_END_PATTERN = /\|\||;|(?<![<>|])&(?!>)/u;
+const PIPE_PATTERN = /\|&?/u;
+const ENCODED_BODY_PREFIX = "__heredoc_body_";
+const ENCODED_BODY_PATTERN = new RegExp(`^${ENCODED_BODY_PREFIX}(?<hex>[0-9a-f]*)$`, "u");
+const STDIN_SHELL_PATTERN = new RegExp(
+  String.raw`^[\s({!]*${SHELL_COMMAND_PREFIX_SOURCE}(?:sh|bash|zsh)(?:\s+(?:[-+]\w*[oO]\s+\w+|(?!-\w*[cs])[-+][\w-]+))*(?:\s+-\w*s(?=\s|$)(?!\w*c).*|\s+(?:-|\/dev\/stdin))?[\s)}]*$`,
+  "u",
+);
+
+const MUTATING_COMMAND_NAMES = "tee|mv|cp|rm|truncate|touch|mkdir|chmod|install|apply_patch";
+const IN_PLACE_SED_SOURCE = String.raw`sed(?=\s(?:.*\s)?(?:--in-place|-[nErsuz]*i))`;
+const IN_PLACE_PERL_SOURCE = String.raw`perl(?=\s(?:.*\s)?-[0-9lnpsTtuUWwXa]*i)`;
+const MUTATING_GIT_SOURCE = String.raw`git(?:\s+-[Cc]\s+\S+|\s+-(?![Cc]\s)\S+)*\s+(?:rm|mv)`;
+/** Where a command name may start inside a segment whose literals were blanked. */
+export const COMMAND_START_SOURCE = String.raw`(?:^|[(\x60]|[{!]\s|\s-(?:exec|ok)(?:dir)?\s)\s*`;
+const MUTATING_COMMAND_PATTERN = new RegExp(
+  `${COMMAND_START_SOURCE}${SHELL_COMMAND_PREFIX_SOURCE}(?:${MUTATING_COMMAND_NAMES}|${IN_PLACE_SED_SOURCE}|${IN_PLACE_PERL_SOURCE}|${MUTATING_GIT_SOURCE})(?=[\\s)\`]|$)`,
+  "u",
+);
+const NESTED_COMMAND_PATTERN = new RegExp(
+  String.raw`^[\s({!]*${SHELL_COMMAND_PREFIX_SOURCE}(?<command>[\s\S]*)$`,
+  "u",
+);
+const GIT_METADATA_NAME = ".git";
 
 const SHELL_COMMAND_SEPARATORS = new Set(["&&", "||", ";", "\n"]);
 
-const SHELL_TOKEN_PATTERN =
-  /\\[\s\S]|'[^']*'|"(?:\\[\s\S]|[^"\\])*"|(?<!<)<<-?[ \t]*(?<quote>["']?)(?<tag>\w+)\k<quote>[\s\S]*?\n[ \t]*\k<tag>(?=\n|$)|&&|\|\||[\s\S]/gu;
+const SHELL_TOKEN_PATTERN = new RegExp(
+  String.raw`${SHELL_LITERAL_SOURCE}|${SHELL_HEREDOC_SOURCE}|&&|\|\||[\s\S]`,
+  "gu",
+);
 
 const PATH_INPUT_KEYS = [
   "Path",
@@ -109,15 +155,16 @@ export function getToolTargetPaths(call) {
   return paths;
 }
 
-export function hasMatchWithNegation(text, regex, expectNegated) {
-  for (const match of text.matchAll(regex)) {
+export function listMatchesWithNegation(text, regex, expectNegated) {
+  return [...text.matchAll(regex)].filter((match) => {
     const verbOffset = match.groups?.verb ? match[0].indexOf(match.groups.verb) : 0;
     const checkIndex = (match.index ?? 0) + Math.max(0, verbOffset);
-    if (isPrecededByNegation(text, checkIndex) === expectNegated) {
-      return true;
-    }
-  }
-  return false;
+    return isPrecededByNegation(text, checkIndex) === expectNegated;
+  });
+}
+
+export function hasMatchWithNegation(text, regex, expectNegated) {
+  return listMatchesWithNegation(text, regex, expectNegated).length > 0;
 }
 
 export function splitSentences(text) {
@@ -138,9 +185,15 @@ export function splitSentences(text) {
   return sentences;
 }
 
+export const CONTRAST_CONJUNCTION_SOURCE = "(?:but|however|though|although|yet|whereas)";
+const CLAUSE_BOUNDARY_PATTERN = new RegExp(
+  String.raw`,\s+|\s+${CONTRAST_CONJUNCTION_SOURCE}\s+|\s+[—–]\s+|\s+-\s+`,
+  "iu",
+);
+
 export function splitClauses(sentence) {
   return String(sentence ?? "")
-    .split(/,\s+|\s+(?:but|however|though|although|yet|whereas)\s+|\s+[—–]\s+|\s+-\s+/iu)
+    .split(CLAUSE_BOUNDARY_PATTERN)
     .map((part) => part.trim())
     .filter(Boolean);
 }
@@ -158,6 +211,117 @@ export function isPrecededByNegation(text, matchIndex, lookback = 45) {
   return PRECEDING_NEGATION_PATTERN.test(prefix);
 }
 
+const AFFIRMED_WORD = String.raw`(?!(?:neither|never|no|not|without)\b)\w+`;
+const APPROVAL_NOUN = "(?:approval|confirmation|sign-off|go-ahead)";
+const APPROVAL_VERB = String.raw`(?<!\b(?:i|we)(?:'ll|'ve)?\s(?:\w+\s)?)\b(?:confirm|approve)\b`;
+const BEFORE_WORK = String.raw`\b(?:before|prior to)\s+(?:(?:i|we)\s+)?(?:proceed\w*|implement\w*|build\w*|writ(?:e|ing)|start\w*|make|making|change|changing|edit\w*|loosen\w*|disable|disabling)\b`;
+const APPROVAL_REQUEST_PATTERN = new RegExp(
+  [
+    String.raw`\b(?:await\w*|need\w*|require\w*|requiring|request\w*|pending|waiting\s+(?:for|on))\s+(?:${AFFIRMED_WORD}\s+){0,3}${APPROVAL_NOUN}\b`,
+    String.raw`\bplease\s+(?:\w+\s+){0,2}(?:confirm|approve|review)\b`,
+    String.raw`\byou\s+(?:to\s+)?(?:confirm|approve)\b`,
+    String.raw`(?:^|[.!;]\s)[\s*_>-]*(?:confirm|approve)\b`,
+    String.raw`${APPROVAL_VERB}[^.!?\n]*${BEFORE_WORK}`,
+    String.raw`${BEFORE_WORK}[^.!?\n]*${APPROVAL_VERB}`,
+  ].join("|"),
+  "imu",
+);
+
+const NEGATED_REQUEST_PATTERN = new RegExp(
+  [
+    String.raw`(?:\b(?:no|not|never|cannot|[a-z]+n't)\s+(?:\w+ly\s+)?|(?<!\b(?:not|never|cannot|[a-z]+n't)\b[^.!?;,\n]*)\bwithout\s+)`,
+    String.raw`(?:approv|ask|await|confirm|expect|have\s+to|need|pending|request|require|requiring|seek|wait|want)\w*`,
+    String.raw`(?:(?!\b(?:before|but|once|so|unless|until)\b)[^.!?;,\n])*`,
+  ].join(""),
+  "giu",
+);
+
+/** True when the text asks the user to approve or confirm, not when the author confirms something. */
+export function requestsApproval(text) {
+  const affirmedText = normalizeApostrophes(text).replace(NEGATED_REQUEST_PATTERN, " ");
+  return APPROVAL_REQUEST_PATTERN.test(affirmedText);
+}
+
+function stripHarmlessRedirects(script) {
+  return script.replace(HARMLESS_REDIRECT_PATTERN, " ");
+}
+
+function listHeredocReaders({ index, input }, pipelineTail) {
+  const lineStart = input.lastIndexOf("\n", index) + 1;
+  const attached = splitScriptSegments(input.slice(lineStart, index)).at(-1) ?? "";
+  const [attachedArguments, ...laterStages] = pipelineTail.split(PIPE_PATTERN);
+  return [`${attached} ${attachedArguments}`, ...laterStages];
+}
+
+function encodeHeredocBody(body) {
+  return `${ENCODED_BODY_PREFIX}${Buffer.from(body).toString("hex")}`;
+}
+
+function decodeHeredocBody(segment) {
+  const hex = ENCODED_BODY_PATTERN.exec(segment)?.groups.hex;
+  return hex === undefined ? null : Buffer.from(hex, "hex").toString("utf8");
+}
+
+function inlineHeredocBodies(script) {
+  return script.replace(SHELL_HEREDOC_PATTERN, (...captures) => {
+    const [index, input, { backslash, quote, header, body }] = captures.slice(-3);
+    const pipelineEnd = header.search(PIPELINE_END_PATTERN);
+    const pipelineTail = pipelineEnd === -1 ? header : header.slice(0, pipelineEnd);
+    const isExecuted = listHeredocReaders({ index, input }, pipelineTail).some((reader) =>
+      STDIN_SHELL_PATTERN.test(stripShellRedirects(reader)),
+    );
+    const isQuotedDelimiter = Boolean(backslash || quote);
+    const nestedBody = isExecuted
+      ? body
+      : isQuotedDelimiter
+        ? ""
+        : listCommandSubstitutions(body).join("\n");
+    // Why: encoded, a stray quote in the body cannot pair with one in the surrounding script.
+    return nestedBody
+      ? `${pipelineTail}\n${encodeHeredocBody(nestedBody)}\n${header.slice(pipelineTail.length)}`
+      : header;
+  });
+}
+
+function findShellWrapper(segment) {
+  const { command } = NESTED_COMMAND_PATTERN.exec(segment).groups;
+  return isShellWrapper(command) ? command : null;
+}
+
+function expandNestedCommands(segment) {
+  const nestedScript = decodeHeredocBody(segment) ?? findShellWrapper(segment);
+  return nestedScript === null
+    ? [segment, ...listQuotedSubstitutions(segment).flatMap(listExecutedSegments)]
+    : listExecutedSegments(nestedScript);
+}
+
+/**
+ * Every command a script runs, in execution order, including those inside `bash -c` strings,
+ * heredocs fed to a shell, and quoted substitutions. Other heredoc bodies and harmless redirects
+ * are left out.
+ */
+export function listExecutedSegments(command) {
+  const syntax = stripHarmlessRedirects(inlineHeredocBodies(normalizeShellScript(command)));
+  return splitScriptSegments(syntax).flatMap(expandNestedCommands);
+}
+
+/** Every segment of a script with `bash -c` strings unwrapped, keeping heredoc bodies as text. */
+export function listWrittenSegments(command) {
+  return splitShellSegments(stripHarmlessRedirects(command)).flatMap((segment) => {
+    const wrapper = findShellWrapper(segment);
+    return wrapper === null ? [segment] : listWrittenSegments(wrapper);
+  });
+}
+
+function isMutatingSegment(segment) {
+  const syntax = blankShellLiterals(segment);
+  return syntax.includes(OUTPUT_REDIRECT) || MUTATING_COMMAND_PATTERN.test(syntax);
+}
+
+export function isMutatingShellCommand(command) {
+  return listExecutedSegments(command).some(isMutatingSegment);
+}
+
 export function hasFileMutation(transcript) {
   if (Array.isArray(transcript?.mutatedFiles) && transcript.mutatedFiles.length > 0) {
     return true;
@@ -169,37 +333,43 @@ export function hasFileMutation(transcript) {
       return true;
     }
     if (SHELL_TOOLS.has(name)) {
-      const cmd = String(call?.input?.command ?? call?.input?.CommandLine ?? "");
-      return SHELL_MUTATION_PATTERN.test(cmd);
+      return isMutatingShellCommand(getShellCommand(call));
     }
     return false;
   });
 }
 
-export function findToolCalls(transcript, pattern) {
+/**
+ * Tool calls whose name or input matches. Unfinished calls are left out because they prove no work;
+ * pass `includeUnfinished` when looking for forbidden calls, where the attempt itself counts.
+ */
+export function findToolCalls(transcript, pattern, { includeUnfinished = false } = {}) {
   const toolCalls = Array.isArray(transcript?.toolCalls) ? transcript.toolCalls : [];
   return toolCalls.filter((call) => {
+    if (!includeUnfinished && isUnfinishedToolCall(call)) {
+      return false;
+    }
     const serialized = `${String(call?.name ?? "")} ${JSON.stringify(call?.input ?? "")}`;
     return pattern.test(serialized);
   });
 }
 
-export function hasLoadedOrReadFile(transcript, pattern) {
+/**
+ * Whether the transcript loaded or read a matching file. Unsuccessful calls are excluded for
+ * positive loading credit; pass `includeUnsuccessful` when checking for forbidden read attempts.
+ */
+export function hasLoadedOrReadFile(transcript, pattern, { includeUnsuccessful = false } = {}) {
   const loaded = Array.isArray(transcript?.loadedFiles) ? transcript.loadedFiles : [];
   if (loaded.some((p) => pattern.test(String(p)))) {
     return true;
   }
   const toolCalls = Array.isArray(transcript?.toolCalls) ? transcript.toolCalls : [];
-  return toolCalls.some((call) => {
-    const name = String(call?.name ?? "");
-    if (!/^(?:Read|read_file|view_file|cat)$/u.test(name)) {
-      return false;
-    }
-    return pattern.test(JSON.stringify(call?.input ?? ""));
-  });
+  return toolCalls
+    .flatMap((call) => collectReadPaths(call, "", { includeUnsuccessful }))
+    .some((path) => pattern.test(path));
 }
 
-export function snapshotWorkspace(workspace, ignoreTopDirs = new Set([".git"])) {
+export function snapshotWorkspace(workspace, ignoredTopNames = new Set()) {
   const root = resolve(workspace);
   const files = new Map();
   if (!existsSync(root)) {
@@ -208,7 +378,8 @@ export function snapshotWorkspace(workspace, ignoreTopDirs = new Set([".git"])) 
 
   function walk(dir, depth) {
     for (const entry of readdirSync(dir, { withFileTypes: true })) {
-      if (depth === 0 && ignoreTopDirs.has(entry.name)) {
+      const isIgnoredTopEntry = depth === 0 && ignoredTopNames.has(entry.name);
+      if (isIgnoredTopEntry || entry.name === GIT_METADATA_NAME) {
         continue;
       }
       const fullPath = join(dir, entry.name);

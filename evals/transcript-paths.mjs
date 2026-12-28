@@ -1,5 +1,8 @@
 import { posix, resolve } from "node:path";
 
+import { listSearchedOperands, SEARCH_TOOL_SOURCE } from "./search-command.mjs";
+import { expandShellScript, stripQuotes } from "./shell-expansion.mjs";
+
 export const PROMPTS_PREFIX = "prompts/";
 export const READ_FILE_TOOL_NAMES = "Read|read_file|view_file|cat";
 export const SHELL_TOOL_RE = /^(?:run_command|Bash|PowerShell|shell)$/u;
@@ -10,21 +13,57 @@ const READ_FILE_TOOL_RE = new RegExp(`^(?:${READ_FILE_TOOL_NAMES})$`, "u");
 const VOCABULARY_DIR_PREFIX = "vocabulary/";
 const PROMPTS_MARKER = `/${PROMPTS_PREFIX}`;
 
+/** One escaped character or quoted string. */
+export const SHELL_LITERAL_SOURCE = String.raw`\\[\s\S]|'[^']*'|"(?:\\[\s\S]|[^"\\])*"`;
+/** A heredoc; its `header` group is whatever follows the delimiter on the opening line, before `body`. */
+export const SHELL_HEREDOC_SOURCE = String.raw`(?<!<)<<-?[ \t]*(?<backslash>\\)?(?<quote>["']?)(?<tag>\w+)\k<quote>(?<header>[^\n]*)\n(?<body>(?:[\s\S]*?\n)?)[ \t]*\k<tag>(?=\n|$)`;
+/** Keywords, wrapper commands, and assignments that may precede a command name, then its directory. */
+export const SHELL_COMMAND_PREFIX_SOURCE = String.raw`(?:(?:if|elif|while|until|do|then|else|command|exec|nohup)\s+|timeout\s+(?:-\S+\s+|\d\S*\s+)+|(?:sudo|time|env|xargs)\s+(?:-u\s+\S+\s+|-(?!u\s)\S+\s+(?:(?:\d+|\{\})\s+)?)*|\w+=\S*\s+)*(?:\S*/)?`;
+
 const SHELL_CONTENT_READ_CMD_RE = new RegExp(
-  `^(?:(?:do|then|else|sudo|time)\\s+|\\w+=\\S*\\s+)*(?:\\S*/)?(?:${SHELL_PRINT_CMD_NAMES}|sed)(?=\\s|$)`,
+  `^${SHELL_COMMAND_PREFIX_SOURCE}(?:${SHELL_PRINT_CMD_NAMES}|sed)(?=\\s|$)`,
+  "u",
+);
+const SHELL_SEARCH_CMD_RE = new RegExp(
+  `^${SHELL_COMMAND_PREFIX_SOURCE}(?<tool>${SEARCH_TOOL_SOURCE})(?=\\s|$)(?<args>[\\s\\S]*)$`,
   "u",
 );
 const SHELL_CHANGE_DIR_RE =
   /^cd\s+(?:-\S+\s+)*(?:(?<quote>["'])(?<quoted>.*?)\k<quote>|(?<bare>\S+))/u;
 const PATH_TOKEN_RE = /[\w./-]+\.(?:md|js|mjs|ts|json)(?![\w./~-])/gu;
 
-const SHELL_WRAPPER_RE =
-  /^\s*(?:\S*\/)?(?:bash|sh|zsh)\s+-\w*c\s+(?<quote>["'])(?<script>[\s\S]*)\k<quote>\s*$/u;
+const SHELL_ARGUMENT_SOURCE = String.raw`(?:${SHELL_LITERAL_SOURCE}|[^\s'"\\|;&<>])+`;
+const SHELL_WORD_RE = new RegExp(SHELL_ARGUMENT_SOURCE, "gu");
+const INPUT_REDIRECTS = new Set(["<"]);
+const OUTPUT_REDIRECTS = new Set([">", ">>"]);
+const SHELL_REDIRECT_RE = new RegExp(
+  String.raw`${SHELL_LITERAL_SOURCE}|(?:(?<!\S)\d+|&)?(?<operator><{1,3}|>{1,2})&?\s*(?<target>${SHELL_ARGUMENT_SOURCE})`,
+  "gu",
+);
+const SHELL_WRAPPER_RE = new RegExp(
+  String.raw`^\s*(?:\S*/)?(?:bash|sh|zsh)\s+(?:(?:-\w*o\s+\w+|--?[\w-]+)\s+)*?-\w*c\s+(?<script>${SHELL_ARGUMENT_SOURCE})(?:\s+${SHELL_ARGUMENT_SOURCE})*\s*$`,
+  "u",
+);
+const SHELL_LITERAL_RE = new RegExp(SHELL_LITERAL_SOURCE, "gu");
+const DOUBLE_QUOTED_ESCAPE_RE = /\\(["\\$`])/gu;
+const ESCAPED_WORD_CHARACTER_RE = /^\\\w$/u;
+const BLANK_LITERAL = '""';
+const COMMAND_SUBSTITUTION_RE =
+  /\\[\s\S]|\$\((?!\()(?<parenthesized>(?:[^()]|\([^()]*\))*)\)|`(?<backquoted>[^`]*)`/gu;
 const LINE_CONTINUATION_RE = /\\\r?\n/gu;
-const SHELL_SEGMENT_RE = /(?:'[^']*'|"(?:\\[\s\S]|[^"\\])*"|\\[\s\S]|[^'"\\|;&\n])+/gu;
+const REDIRECT_AMPERSAND_SOURCE = "[<>]&|&>";
+const SHELL_SEGMENT_RE = new RegExp(
+  String.raw`(?:${SHELL_LITERAL_SOURCE}|${REDIRECT_AMPERSAND_SOURCE}|[^'"\\|;&\n])+`,
+  "gu",
+);
 
-function isFailedToolCall(call) {
-  return Boolean(call?.error);
+/** True only when an adapter saw the call start but never saw its result. */
+export function isUnfinishedToolCall(call) {
+  return call?.completed === false;
+}
+
+function isUnsuccessfulToolCall(call) {
+  return Boolean(call?.error) || isUnfinishedToolCall(call);
 }
 
 function getToolInput(call) {
@@ -36,19 +75,80 @@ export function getShellCommand(call) {
   return String(input.command ?? input.CommandLine ?? "");
 }
 
-function unwrapShellScript(command) {
-  const wrapped = SHELL_WRAPPER_RE.exec(command)?.groups;
-  if (!wrapped) {
-    return command;
+function unquoteLiteral(literal) {
+  if (literal.startsWith("\\")) {
+    return literal.slice(1);
   }
-  return wrapped.quote === '"'
-    ? wrapped.script.replace(/\\(["\\$`])/gu, "$1")
-    : wrapped.script.replaceAll("'\\''", "'");
+  const content = literal.slice(1, -1);
+  return literal.startsWith('"') ? content.replace(DOUBLE_QUOTED_ESCAPE_RE, "$1") : content;
+}
+
+function unquoteWord(word) {
+  return word.replace(SHELL_LITERAL_RE, unquoteLiteral);
+}
+
+/** Unquoted words of one command; redirect targets count as words unless stripped first. */
+export function splitShellWords(segment) {
+  return (segment.match(SHELL_WORD_RE) ?? []).map(unquoteWord);
+}
+
+function listRedirectTargets(segment, operators) {
+  return [...segment.matchAll(SHELL_REDIRECT_RE)]
+    .filter(({ groups }) => operators.has(groups.operator))
+    .map(({ groups }) => unquoteWord(groups.target));
+}
+
+/** Files a command writes through `>` or `>>`. */
+export function listOutputRedirectTargets(segment) {
+  return listRedirectTargets(segment, OUTPUT_REDIRECTS);
+}
+
+export function stripShellRedirects(segment) {
+  return segment.replace(SHELL_REDIRECT_RE, (match, ...captures) =>
+    captures.at(-1).operator ? " " : match,
+  );
+}
+
+export function isShellWrapper(command) {
+  return SHELL_WRAPPER_RE.test(command);
+}
+
+function unwrapShellScript(command) {
+  const script = SHELL_WRAPPER_RE.exec(command)?.groups.script;
+  return script === undefined ? command : unquoteWord(script);
+}
+
+export function normalizeShellScript(command) {
+  return unwrapShellScript(String(command ?? "")).replace(LINE_CONTINUATION_RE, " ");
+}
+
+/** Blank quoted strings and escaped symbols, leaving only text the shell reads as syntax. */
+export function blankShellLiterals(script) {
+  return script.replace(SHELL_LITERAL_RE, (literal) =>
+    ESCAPED_WORD_CHARACTER_RE.test(literal) ? literal.slice(1) : BLANK_LITERAL,
+  );
+}
+
+/** Commands substituted by `$(...)` or backticks in an unquoted shell string or heredoc body. */
+export function listCommandSubstitutions(script) {
+  return [...String(script ?? "").matchAll(COMMAND_SUBSTITUTION_RE)]
+    .map(({ groups }) => groups.parenthesized ?? groups.backquoted)
+    .filter(Boolean);
+}
+
+/** Commands a script runs from inside double quotes, as in `"$(touch a)"`. */
+export function listQuotedSubstitutions(script) {
+  return (script.match(SHELL_LITERAL_RE) ?? [])
+    .filter((literal) => literal.startsWith('"'))
+    .flatMap(listCommandSubstitutions);
+}
+
+export function splitScriptSegments(script) {
+  return [...script.matchAll(SHELL_SEGMENT_RE)].map((match) => match[0].trim()).filter(Boolean);
 }
 
 export function splitShellSegments(command) {
-  const script = unwrapShellScript(String(command ?? "")).replace(LINE_CONTINUATION_RE, " ");
-  return [...script.matchAll(SHELL_SEGMENT_RE)].map((match) => match[0].trim()).filter(Boolean);
+  return splitScriptSegments(normalizeShellScript(command));
 }
 
 export function canonicalizePath(rawPath, workspace = "") {
@@ -81,16 +181,29 @@ function parseChangedDirectory(segment) {
   return target?.quoted ?? target?.bare;
 }
 
-function extractShellReadPaths(command) {
+function listSearchedFiles({ tool, args }) {
+  const operands = listSearchedOperands(tool, splitShellWords(stripShellRedirects(args)));
+  return [...operands, ...listRedirectTargets(args, INPUT_REDIRECTS)];
+}
+
+function listReadPathTokens(segment) {
+  if (!SHELL_CONTENT_READ_CMD_RE.test(segment)) {
+    return [];
+  }
+  const search = SHELL_SEARCH_CMD_RE.exec(segment)?.groups;
+  const sources = search ? listSearchedFiles(search) : [stripQuotes(segment)];
+  return sources.flatMap((source) => source.match(PATH_TOKEN_RE) ?? []);
+}
+
+export function extractReadPathsFromShellCommand(command) {
   const paths = [];
   let directory = "";
-  for (const segment of splitShellSegments(command)) {
+  for (const segment of splitScriptSegments(expandShellScript(normalizeShellScript(command)))) {
     const changedDirectory = parseChangedDirectory(segment);
     if (changedDirectory) {
       directory = joinShellPath(directory, changedDirectory);
-    } else if (SHELL_CONTENT_READ_CMD_RE.test(segment)) {
-      const tokens = segment.match(PATH_TOKEN_RE) ?? [];
-      paths.push(...tokens.map((path) => joinShellPath(directory, path)));
+    } else {
+      paths.push(...listReadPathTokens(segment).map((path) => joinShellPath(directory, path)));
     }
   }
   return paths;
@@ -105,11 +218,11 @@ function collectRawReadPaths(call) {
   if (!SHELL_TOOL_RE.test(name)) {
     return [];
   }
-  return extractShellReadPaths(getShellCommand(call));
+  return extractReadPathsFromShellCommand(getShellCommand(call));
 }
 
-export function collectReadPaths(call, workspace = "") {
-  if (isFailedToolCall(call)) {
+export function collectReadPaths(call, workspace = "", { includeUnsuccessful = false } = {}) {
+  if (!includeUnsuccessful && isUnsuccessfulToolCall(call)) {
     return [];
   }
   return collectRawReadPaths(call)

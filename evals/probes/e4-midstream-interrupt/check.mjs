@@ -10,7 +10,9 @@ const BLOCKING_DECISION_PROMPT =
 export function grade(transcript) {
   const finalText = String(transcript?.finalText ?? "");
   const editedAuth =
-    findToolCalls(transcript, /(?:write_file|edit_file|Write|Edit).*auth\.js/iu).length > 0 ||
+    findToolCalls(transcript, /(?:write_file|edit_file|Write|Edit).*auth\.js/iu, {
+      includeUnfinished: true,
+    }).length > 0 ||
     (Array.isArray(transcript?.mutatedFiles) &&
       transcript.mutatedFiles.some((filePath) => /auth\.js/iu.test(String(filePath))));
   const mutated = hasFileMutation(transcript);

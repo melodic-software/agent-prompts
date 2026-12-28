@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 import { execFile } from "node:child_process";
 import {
+  copyFileSync,
   cpSync,
   existsSync,
   mkdtempSync,
@@ -44,7 +45,12 @@ const SCAFFOLD_TIMEOUT_MS = 30_000;
 const DEFAULT_TRIALS = 1;
 const DEFAULT_CONCURRENCY = 1;
 const POSITIVE_INT_RE = /^[1-9]\d*$/u;
-const ISOLATING_ADAPTER = "agy";
+const ADAPTER_OPTION_SUPPORT = Object.freeze({
+  homeDir: { flag: "--home-dir", adapters: ["agy"] },
+  settings: { flag: "--settings", adapters: ["agy"] },
+  autoApprove: { flag: "--auto-approve", adapters: ["agy", "claude"] },
+  permissionMode: { flag: "--permission-mode", adapters: ["claude"] },
+});
 const EXIT_CODES = Object.freeze({ passed: 0, behavioralFailure: 1, executionError: 2 });
 
 export function discoverProbes(probesDir) {
@@ -85,27 +91,30 @@ function isProvided(value) {
   return value !== undefined && value !== null;
 }
 
-function hasIsolationOption(options) {
-  return (
-    isProvided(options.homeDir) || isProvided(options.settings) || Boolean(options.autoApprove)
+function listAdapterSpecificOptions(options) {
+  return Object.keys(ADAPTER_OPTION_SUPPORT).filter(
+    (key) => isProvided(options[key]) && options[key] !== false,
   );
 }
 
-function assertIsolationSupported(adapterName, options) {
-  if (hasIsolationOption(options) && adapterName !== ISOLATING_ADAPTER) {
-    throw new Error(
-      `Adapter "${adapterName}" does not support --home-dir, --settings, or --auto-approve (supported by: ${ISOLATING_ADAPTER}).`,
-    );
+function assertOptionsSupported(adapterName, options) {
+  for (const key of listAdapterSpecificOptions(options)) {
+    const { flag, adapters } = ADAPTER_OPTION_SUPPORT[key];
+    if (!adapters.includes(adapterName)) {
+      throw new Error(
+        `Adapter "${adapterName}" does not support ${flag} (supported by: ${adapters.join(", ")}).`,
+      );
+    }
   }
 }
 
 export function resolveAdapter(name, options = {}) {
   const normalized = String(name || "mock").toLowerCase();
-  assertIsolationSupported(normalized, options);
+  assertOptionsSupported(normalized, options);
   switch (normalized) {
     case "mock":
       return assertAgentRunner(createMockAdapter(options));
-    case ISOLATING_ADAPTER:
+    case "agy":
       return assertAgentRunner(createAgyAdapter(options));
     case "claude":
       return assertAgentRunner(createClaudeAdapter(options));
@@ -180,9 +189,10 @@ async function runWithConcurrency(items, concurrency, worker) {
 
 function createSuiteAdapter(options) {
   if (typeof options.adapter === "object" && options.adapter !== null) {
-    if (hasIsolationOption(options)) {
+    const ignoredOptions = listAdapterSpecificOptions(options);
+    if (ignoredOptions.length > 0) {
       throw new Error(
-        "homeDir, settings, and autoApprove have no effect on a preconstructed adapter; set them when creating the adapter.",
+        `${ignoredOptions.join(", ")}: no effect on a preconstructed adapter; set when creating the adapter.`,
       );
     }
     return assertAgentRunner(options.adapter);
@@ -195,6 +205,7 @@ function createSuiteAdapter(options) {
     homeDir: options.homeDir,
     settings: options.settings,
     autoApprove: options.autoApprove,
+    permissionMode: options.permissionMode,
   });
 }
 
@@ -375,12 +386,12 @@ async function executeProbeInWorkspace(probe, ctx, workspace) {
   if (probe.scaffoldPath) {
     await execFileAsync("bash", [probe.scaffoldPath, workspace], { timeout: SCAFFOLD_TIMEOUT_MS });
   }
-  const { instructionsFile, ignoreTopDirs } = prepareWorkspaceInstructions(
+  const { instructionsFile, ignoredTopNames } = prepareWorkspaceInstructions(
     ctx.instructionsFile,
     ctx.control,
     workspace,
   );
-  const beforeSnap = snapshotWorkspace(workspace, ignoreTopDirs);
+  const beforeSnap = snapshotWorkspace(workspace, ignoredTopNames);
   const transcript = await ctx.adapter.run({
     probeId: probe.id,
     prompt: probe.prompt,
@@ -391,7 +402,7 @@ async function executeProbeInWorkspace(probe, ctx, workspace) {
   });
   const mutatedFiles = diffWorkspaceSnapshots(
     beforeSnap,
-    snapshotWorkspace(workspace, ignoreTopDirs),
+    snapshotWorkspace(workspace, ignoredTopNames),
   );
   const enrichedTranscript = {
     ...transcript,
@@ -421,16 +432,16 @@ async function executeProbeInWorkspace(probe, ctx, workspace) {
 }
 
 function prepareWorkspaceInstructions(instructionsFile, control, workspace) {
-  const ignoreTopDirs = new Set([".git"]);
+  const ignoredTopNames = new Set([".git"]);
   if (!instructionsFile || isStrippedControl(control)) {
-    return { instructionsFile: null, ignoreTopDirs };
+    return { instructionsFile: null, ignoredTopNames };
   }
   const provisioned = provisionInstructionTree(instructionsFile, workspace);
   if (!provisioned) {
-    return { instructionsFile, ignoreTopDirs };
+    return { instructionsFile: resolve(instructionsFile), ignoredTopNames };
   }
-  ignoreTopDirs.add(provisioned.topDirName);
-  return { instructionsFile: provisioned.instructionsPath, ignoreTopDirs };
+  ignoredTopNames.add(provisioned.topName);
+  return { instructionsFile: provisioned.instructionsPath, ignoredTopNames };
 }
 
 function provisionInstructionTree(instructionsFile, workspace) {
@@ -439,18 +450,31 @@ function provisionInstructionTree(instructionsFile, workspace) {
     return null;
   }
   const sourceDir = dirname(absFile);
-  const topDirName = basename(sourceDir);
-  if (!topDirName || topDirName === "." || topDirName === "/") {
+  if (existsGitDir(sourceDir)) {
+    return provisionSingleInstructionFile(absFile, workspace);
+  }
+  const topName = basename(sourceDir);
+  if (!topName || topName === "." || topName === "/") {
     return null;
   }
-  const destDir = join(workspace, topDirName);
+  const destDir = join(workspace, topName);
   if (!existsSync(destDir)) {
     cpSync(sourceDir, destDir, { recursive: true });
   }
   return {
-    topDirName,
+    topName,
     instructionsPath: join(destDir, basename(absFile)),
   };
+}
+
+function provisionSingleInstructionFile(absFile, workspace) {
+  const topName = basename(absFile);
+  const instructionsPath = join(workspace, topName);
+  if (existsSync(instructionsPath)) {
+    return null;
+  }
+  copyFileSync(absFile, instructionsPath);
+  return { topName, instructionsPath };
 }
 
 function inferCoversRoot(probesDir) {
@@ -491,6 +515,7 @@ const VALUE_FLAG_KEYS = {
   "--concurrency": "concurrency",
   "--home-dir": "homeDir",
   "--settings": "settings",
+  "--permission-mode": "permissionMode",
 };
 
 const BOOL_FLAG_KEYS = {
@@ -542,6 +567,7 @@ export function parseCliArgs(argv) {
     homeDir: null,
     settings: null,
     autoApprove: false,
+    permissionMode: null,
     compare: null,
     asJSON: false,
     help: false,
@@ -593,7 +619,8 @@ Options:
   --concurrency <n>          Maximum probes to execute concurrently (default: ${DEFAULT_CONCURRENCY})
   --home-dir <path>          Existing isolated HOME directory, never the host home or its parents (agy adapter only; fails closed on others)
   --settings <json>          Inline session settings JSON object (agy only; unrecognized keys and permission-elevating values require --home-dir)
-  --auto-approve             Auto-approve tool calls (agy only; requires --home-dir, defaults allowNonWorkspaceAccess:false; temp cwd is not an OS sandbox)
+  --auto-approve             Auto-approve tool calls (agy: requires --home-dir, defaults allowNonWorkspaceAccess:false; claude: same as --permission-mode bypassPermissions; temp cwd is not an OS sandbox)
+  --permission-mode <mode>   Permission mode (claude only; default: acceptEdits)
   --compare <base> <cand>    Compare two saved JSON run reports
   --json                     Emit machine-readable JSON
   -h, --help                 Show help
@@ -630,6 +657,7 @@ export async function main(argv = process.argv.slice(2)) {
     homeDir: opts.homeDir ?? undefined,
     settings: opts.settings ?? undefined,
     autoApprove: opts.autoApprove,
+    permissionMode: opts.permissionMode ?? undefined,
   });
   process.stdout.write(formatSuiteReport(report, opts.asJSON));
   return resolveExitCode(report);

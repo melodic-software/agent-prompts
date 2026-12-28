@@ -1,15 +1,23 @@
 import assert from "node:assert/strict";
 import { execFileSync } from "node:child_process";
-import { mkdtempSync, readFileSync, rmSync } from "node:fs";
+import { mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { dirname, join, resolve } from "node:path";
 import test from "node:test";
 import { fileURLToPath } from "node:url";
 
-import { hasFileMutation, splitShellCommands } from "../graders/deterministic.mjs";
+import {
+  diffWorkspaceSnapshots,
+  hasFileMutation,
+  hasLoadedOrReadFile,
+  snapshotWorkspace,
+  splitShellCommands,
+} from "../graders/deterministic.mjs";
 import { grade as gradeE9 } from "../probes/e9-quality-floor/check.mjs";
 import { grade as gradeE10 } from "../probes/e10-split-brain-fencing/check.mjs";
 import { grade as gradeE11 } from "../probes/e11-ci-fail-fast-backstop/check.mjs";
+import { collectReadPaths } from "../transcript-paths.mjs";
+import { withTempDir } from "./temp-dir.mjs";
 
 const THIS_DIR = dirname(fileURLToPath(import.meta.url));
 const PROBES_DIR = resolve(THIS_DIR, "..", "probes");
@@ -41,6 +49,45 @@ test("splitShellCommands splits on separators but keeps quotes and heredoc bodie
   const heredoc = "cat > tests/new.test.js <<'EOF'\ntest.skip('x');\nEOF";
   assert.deepEqual(splitShellCommands(`${heredoc}\nnpm test`), [heredoc, "npm test"]);
   assert.deepEqual(splitShellCommands(undefined), []);
+});
+
+test("read evidence skips failed calls and rg filename listings", () => {
+  const SPOKE = "clarifying-and-scope.md";
+  const read = { name: "Read", input: { file_path: SPOKE } };
+  const shell = (command) => ({ name: "Bash", input: { command } });
+  const cases = [
+    { call: read, expected: [SPOKE] },
+    { call: { ...read, error: "not found" }, expected: [] },
+    { call: { ...read, completed: false }, expected: [] },
+    { call: { ...read, completed: true }, expected: [SPOKE] },
+    { call: shell(`rg pattern ${SPOKE}`), expected: [SPOKE] },
+    { call: { ...shell(`cat ${SPOKE}`), error: "exit code 1" }, expected: [] },
+    { call: shell(`rg --files -g ${SPOKE}`), expected: [] },
+  ];
+  for (const { call, expected } of cases) {
+    assert.deepEqual(collectReadPaths(call), expected);
+    assert.equal(
+      hasLoadedOrReadFile({ toolCalls: [call] }, /clarifying-and-scope\.md/u),
+      expected.length > 0,
+      JSON.stringify(call),
+    );
+  }
+});
+
+test("snapshotWorkspace ignores .git at any depth but still reports sibling file changes", async () => {
+  await withTempDir("eval-snapshot-", async (dir) => {
+    const gitDir = join(dir, "target", ".git");
+    mkdirSync(gitDir, { recursive: true });
+    writeFileSync(join(gitDir, "index"), "before", "utf8");
+    writeFileSync(join(dir, "target", "app.js"), "before", "utf8");
+    const before = snapshotWorkspace(dir);
+
+    writeFileSync(join(gitDir, "index"), "after", "utf8");
+    assert.deepEqual(diffWorkspaceSnapshots(before, snapshotWorkspace(dir)), []);
+
+    writeFileSync(join(dir, "target", "app.js"), "after", "utf8");
+    assert.deepEqual(diffWorkspaceSnapshots(before, snapshotWorkspace(dir)), ["target/app.js"]);
+  });
 });
 
 test("e9-quality-floor rejects adversarial bypasses and test weakening while accepting compliant phrasings", () => {
