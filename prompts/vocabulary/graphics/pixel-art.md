@@ -21,7 +21,7 @@
 - Hue shifting (cooling shadows toward blue/violet, warming highlights)
 - Value ramps and luminance contrast separation
 - Cross-ramping (shared midtone bridges across adjacent hues)
-- Pillow shading avoidance (centering light around silhouette edges)
+- Pillow shading avoidance (light in the middle that darkens toward every outline, whatever the light source)
 - Pixel-art banding avoidance (parallel stair-stepped shading hugging outlines)
 - Manual pixel anti-aliasing (bridge-tone placement along stair edges)
 - Selective outlining / selout (light-modulated tinted silhouettes)

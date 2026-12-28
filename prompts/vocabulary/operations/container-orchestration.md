@@ -32,7 +32,7 @@
 - Startup, readiness, and liveness probes (liveness free of external deps)
 - Init containers completing ordered pre-flight setup before main startup
 - Exponential restart-backoff damping preventing tight crash-loop thrashing
-- Readiness-gate traffic detachment before graceful `SIGTERM` delivery
+- Traffic detachment before graceful `SIGTERM` delivery (not automatic: both start together, so a pre-stop delay covers the gap)
 - Pre-stop lifecycle hooks absorbing endpoint-propagation lag during drain
 - Termination grace periods bounding clean drain before forced `SIGKILL`
 

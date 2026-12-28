@@ -4,7 +4,7 @@
 
 - Physically based rendering / PBR
 - Linear color space / HDR rendering
-- Radiometry (radiant flux, irradiance, radiance, luminous intensity)
+- Radiometry (radiant flux, irradiance, radiance, radiant intensity)
 - The rendering equation
 - Path tracing (draws a picture by following many random light paths through the scene; the more paths, the less grain)
 - Monte Carlo integration

@@ -43,7 +43,7 @@
 - Spectral repair and noise extraction (hum notches, spectral subtraction)
 - Transient-designer punch sculpting (independent attack and sustain gain)
 - Harmonic exciters, bit-crushing, waveshaping grit, and ring modulation
-- Sub-harmonic synthesis and low-frequency effects / LFE impact weight (30–80 Hz .1 channel)
+- Sub-harmonic synthesis and low-frequency effects / LFE impact weight (mostly 30–80 Hz; the .1 channel reaches about 120 Hz)
 - Doppler-pitch whoosh passes and swept filters for high-speed pass-bys
 - Phase-aligned impact stacking preventing low-end sub cancellation
 - Envelope-followed filter modulation coupling timbre to impact velocity

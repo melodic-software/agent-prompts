@@ -8,9 +8,9 @@
 ## Movement Quality
 
 - Effort in the sense of Laban (how a movement is done, described by space, time, weight, and flow)
-- Sudden vs. sustained (the time quality: urgent and quick vs. drawn out; in one study, watchers recognized sudden best)
+- Sudden vs. sustained (the time quality: urgent and quick vs. drawn out; watchers recognized sudden best in Kim et al. 2021)
 - Direct vs. indirect (the space quality: aimed at one point vs. taking in many)
-- Strong vs. light movement (the weight quality: forceful vs. delicate; in the same study, light was recognized worst)
+- Strong vs. light movement (the weight quality: forceful vs. delicate; watchers recognized light worst in Kim et al. 2021)
 - Bound vs. free (the flow quality: controlled and stoppable vs. released and running on)
 - Effort action (one of eight mixes of weight, time, and space, such as press, flick, or glide)
 - Passive weight (giving in to gravity: limp, heavy, or collapsing)

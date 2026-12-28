@@ -48,7 +48,7 @@
 
 ## Icon Semantics
 
-- Standalone informative `<svg role="img">` vs. decorative `aria-hidden="true"` inside labeled controls (`aria-label` or `<title>` + `aria-labelledby` vs. `focusable="false"`)
+- Standalone informative `<svg role="img">` vs. decorative `aria-hidden="true"` inside labeled controls (`aria-label` or `<title>` + `aria-labelledby`)
 - Glyph-level directional mirroring flags (flipping directional arrow vectors while locking clock, checkmark, media-play, and physical-handedness glyphs)
 - Active-state and informative-glyph non-text contrast conformance (minimum 3:1 against adjacent surfaces per WCAG 1.4.11; inactive controls exempt)
 - Forced-colors icon foreground preservation (SVG `currentColor` with CSS system keywords `CanvasText`/`ButtonText`/`LinkText`/`GrayText` and `mask-image` fallback)

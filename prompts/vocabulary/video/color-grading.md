@@ -2,7 +2,7 @@
 
 ## Color Pipeline Architecture
 
-- ACES scene-referred workflow (IDT ingest, working space, RRT/ODT output)
+- ACES scene-referred workflow (IDT ingest, working space, Output Transform, which ACES 1 split into RRT and ODT)
 - Camera-log working spaces vs. linear-light exposure-stop grading response
 - Color Space Transform / CST node placement isolating wide-gamut grades
 - Technical log-to-display transform LUTs vs. creative look LUTs

@@ -2,7 +2,7 @@
 
 ## Psychological Dread
 
-- Dread vs. terror vs. shock (anticipation vs. confrontation vs. startle)
+- Dread vs. horror vs. shock (anticipation vs. confrontation vs. startle)
 - Tension-release scare cadence and fatigue prevention
 - Safe-room sanctuary contrast and relief rituals
 - Anticipation silence and sudden sonic-drop vacuums
