@@ -3,7 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
-import { buildCatalog } from "../src/domain/catalog.ts";
+import { buildCatalog, hasCommit } from "../src/domain/catalog.ts";
 import { splitTableRow } from "../src/domain/tableRow.ts";
 import { buildCards } from "./build-cards-manifest.mjs";
 import { buildGuides } from "./build-guides-manifest.mjs";
@@ -501,7 +501,12 @@ function buildManifest() {
 
   fs.mkdirSync(outDir, { recursive: true });
   fs.writeFileSync(outFile, `${JSON.stringify(manifest, null, 2)}\n`, "utf8");
-  fs.writeFileSync(catalogFile, `${JSON.stringify(buildCatalog(manifest), null, 2)}\n`, "utf8");
+  if (hasCommit(manifest)) {
+    fs.writeFileSync(catalogFile, `${JSON.stringify(buildCatalog(manifest), null, 2)}\n`, "utf8");
+  } else {
+    fs.rmSync(catalogFile, { force: true });
+    process.stderr.write("warning: no Git commit found; catalog.json is not written.\n");
+  }
   process.stdout.write(
     `manifest: repo=${manifest.repo} head=${manifest.headSha} prompts=${manifest.prompts.length} adapters=${adapterCount} rules=${manifest.rulesDocs.length} cards=${manifest.cards.length} domains=${manifest.vocabDomains.length} vocabs=${manifest.vocabularies.length} presets=${manifest.vocabPresets.length} flows=${manifest.vocabFlows.length} guides=${manifest.guides.length}\n`,
   );

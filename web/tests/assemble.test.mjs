@@ -549,11 +549,13 @@ describe("prompt assembly", () => {
       slug: "local-placeholders",
       kind: "task",
       isLocal: true,
-      promptMd: "{{A}} {{B}} {{C}}",
+      promptMd: "{{A}} {{B}} {{C}}\n\n## Parameters\n\n- `A`: `x`",
       params: ["A", "B"].map((name) => ({ name, default: "", allowed: "value" })),
     };
     const paramValues = { [item.slug]: { A: "{{B}}", B: "two" } };
-    assert.match(assemble(item, { paramValues }).text, /\{\{B\}\} two \{\{C\}\}/);
+    const { text } = assemble(item, { paramValues });
+    assert.match(text, /\{\{B\}\} two \{\{C\}\}/);
+    assert.match(text, /- `A`: `\{\{B\}\}`/);
   });
 
   test("inline mode keeps a profile's link beside its own text", () => {

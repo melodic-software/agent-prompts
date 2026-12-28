@@ -155,8 +155,8 @@ export function resolveEffectiveSettings(
       differsFromDefaults(defaults, resolved, sessionOverrides) ||
       sessionOverrides.refPin !== "main",
     canSaveToProfile: differsFromDefaults(
-      defaults,
-      { ...resolved, deliveryMode: sessionOverrides.deliveryMode ?? defaults.deliveryMode },
+      { ...defaults, deliveryMode: profile.deliveryMode },
+      { ...resolved, deliveryMode: sessionOverrides.deliveryMode ?? profile.deliveryMode },
       sessionOverrides,
     ),
   };

@@ -267,7 +267,27 @@ describe("using the page", { concurrency: true }, () => {
       buffer: Buffer.from("not JSON"),
     });
     await dialog.locator("button", { hasText: "Import JSON" }).click();
-    await page.locator(".toast.show:popover-open").waitFor({ timeout: 5000 });
+    await page.locator(".toast.show").waitFor();
+    await page.getByRole("button", { name: "Dismiss notification" }).click({ timeout: 5000 });
+    await page.locator(".toast.show").waitFor({ state: "detached" });
+    assert.equal(await dialog.count(), 1, "dismissing the message closed the dialog");
+    await page.keyboard.press("Escape");
+    await dialog.waitFor({ state: "detached" });
+    assert.equal(await page.locator(".toast").count(), 1);
+    assert.deepEqual(errors, []);
+  });
+
+  test("shows the next message after the page with the open dialog is left", async (t) => {
+    const { slug } = manifest.vocabularies[0];
+    const { page, errors } = await openPage(t, { hash: `#/vocabulary/domains?sel=${slug}` });
+    await page.getByTestId("tray-orchestrate-btn").click();
+    const dialog = page.getByTestId("vocab-orchestrate-dialog");
+    await dialog.getByRole("button", { name: /copy/i }).first().click();
+    await dialog.locator(".toast.show").waitFor();
+    await goTo(page, "#/cards");
+    await dialog.waitFor({ state: "detached" });
+    await page.getByTestId(`copy-card-${manifest.cards[0].slug}`).click();
+    await page.locator(".toast.show").waitFor({ timeout: 5000 });
     assert.deepEqual(errors, []);
   });
 

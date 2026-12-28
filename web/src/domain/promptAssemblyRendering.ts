@@ -54,24 +54,25 @@ export function renderParameterizedBody(
     }
   }
 
+  const fill = (text: string) =>
+    text.replace(/\{\{([A-Z0-9_]+)\}\}/g, (placeholder, key) => valueMap.get(key) ?? placeholder);
   let inParams = false;
   return raw
     .split("\n")
     .map((ln) => {
       if (ln.startsWith("## ")) {
         inParams = ln.startsWith("## Parameters");
-        return ln;
+        return fill(ln);
       }
       if (inParams) {
         const matched = /^(\s*-\s*`([A-Z0-9_]+)`:\s*)`[^`]*`(.*)$/.exec(ln);
         if (matched?.[1] && matched[2] && valueMap.has(matched[2])) {
-          return `${matched[1]}\`${valueMap.get(matched[2]) ?? ""}\`${matched[3] ?? ""}`;
+          return `${fill(matched[1])}\`${valueMap.get(matched[2]) ?? ""}\`${fill(matched[3] ?? "")}`;
         }
       }
-      return ln;
+      return fill(ln);
     })
     .join("\n")
-    .replace(/\{\{([A-Z0-9_]+)\}\}/g, (placeholder, key) => valueMap.get(key) ?? placeholder)
     .trim();
 }
 

@@ -85,7 +85,7 @@ const PRESET_GROUPS: readonly (readonly [VocabPresetType, string])[] = [
   ["domain", "Context-Local Presets"],
 ];
 
-function formatPackageStatus(matchedCount: number, total: number, isFull: boolean): string | null {
+function formatPresetStatus(matchedCount: number, total: number, isFull: boolean): string | null {
   if (matchedCount <= 0) return null;
   return isFull ? "Active ✓" : `${matchedCount}/${total} selected`;
 }
@@ -148,7 +148,7 @@ function VocabPresetCard(props: VocabPresetCardProps) {
   const isFull = matchedCount === preset.slugs.length && preset.slugs.length > 0;
   const totalTerms = resolvedDocs.reduce((sum, doc) => sum + doc.termCount, 0);
   const estTokens = useMemo(() => estimateVocabTokens(resolvedDocs), [resolvedDocs]);
-  const statusLabel = formatPackageStatus(matchedCount, preset.slugs.length, isFull);
+  const statusLabel = formatPresetStatus(matchedCount, preset.slugs.length, isFull);
   const primaryDomain = preset.domainSlug ? domainBySlug.get(preset.domainSlug) : null;
   const cardClass = `vocab-preset-card${isFull ? " active-preset" : ""}${props.isHighlighted ? " preset-highlight" : ""}`;
 
