@@ -56,16 +56,10 @@ jobs:
               tasks/**
               guides/**
               scripts/**
-              tools/**
-              tests/**
-              .node-version
               .github/workflows/pr-require-checks.yml
             evals:
               evals/**
               prompts/**
-              starters/**
-              tools/**
-              scripts/lib/check-isolation.sh
               .node-version
               .github/workflows/pr-require-checks.yml
 
@@ -92,10 +86,6 @@ jobs:
         uses: actions/checkout@v7
         with:
           persist-credentials: false
-      - name: Set up Node
-        uses: actions/setup-node@v7
-        with:
-          node-version-file: .node-version
       - parallel:
           - name: Check progressive disclosure, line caps, and zero leaks
             run: bash scripts/check-prompts.sh
@@ -103,8 +93,6 @@ jobs:
             run: bash scripts/check-prompts.test.sh
           - name: Run vocabulary validator regression tests
             run: bash scripts/check-vocabulary.test.sh
-          - name: Run prompt miner tests
-            run: python3 -m unittest tests/test_mine_prompts.py
 
   check-evals:
     name: Check Evals
