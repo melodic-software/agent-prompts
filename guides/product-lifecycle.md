@@ -68,12 +68,12 @@ These controls recur at every stage; each stage section describes its own gate.
 - **Design to constraints:** Choose theme, setting and scope inside the [hard constraints](problem-solving.md#problem-framing) and what the tools and team already do well.
 - **Producibility:** Develop the idea and its method together. For every scene or feature, state how it will be made and its hardest risk; change ideas that have no good answer.
 - **Technology readiness level:** Rate each key method on the [nine-level scale](https://www.nasa.gov/directorates/somd/space-communications-navigation-program/technology-readiness-levels/), from basic principles observed to proven in use. Test the least ready one with today's tools before planning around it; if it fails, redesign or park the idea.
-- **Uncanny valley** (the [unease that nearly human figures cause](https://en.wikipedia.org/wiki/Uncanny_valley)): If the budget cannot finish realism convincingly, commit to stylized shape and movement together from the start.
+- **Uncanny valley** (the [unease that nearly human figures cause](https://spectrum.ieee.org/the-uncanny-valley)): If the budget cannot finish realism convincingly, commit to stylized shape and movement together from the start.
 
 ### Pitch
 
-- **High concept:** State the premise in [one short, appealing sentence](https://en.wikipedia.org/wiki/High-concept). In an "X meets Y" pitch, say what is taken from each work and check that the crossing does not already exist.
-- **Treatment:** Write the story or design as [plain prose, before the script](https://en.wikipedia.org/wiki/Film_treatment) or specification. Settle subject, characters, conflict and intended feeling there, and approve it before recruiting or choosing methods.
+- **High concept:** State the premise in [one simple sentence](https://utpress.utexas.edu/9780292790919/). In an "X meets Y" pitch, say what is taken from each work and check that the crossing does not already exist.
+- **Treatment:** Write the story or design in prose as [the basis of the script](https://www.wga.org/uploadedFiles/contracts/mba20.pdf#page=30) or specification. Settle subject, characters, conflict and intended feeling there, and approve it before recruiting or choosing methods.
 - **Tone sample:** Draw one representative scene in full. It proves a tone that words cannot and exposes the problems the project must solve.
 - **Mood image or target image:** Label every pitch picture as one or the other, and never publish a mood image as a promise of the finished product.
 - **Bake-off:** Give several makers the same brief for a short, paid pitch or hard sample. Choose one and expand it in stages, or stop if none works.
@@ -160,7 +160,7 @@ These controls recur at every stage; each stage section describes its own gate.
 - **Final pixel:** Decide early whether the engine or tool output is the finished picture or receives a finishing pass. This sets what must be exported and where every fix happens.
 - **Deferred difficulty** ("fix it in post"): When a plan pushes a hard part to a later stage, ask what that stage would have to create from nothing. Then solve, simplify or drop it now.
 - **Manual fallback:** List the cases that an automated or live method cannot handle, budget a manual route for them, and choose a setup that leaves that route open.
-- **Takeover** (digital takeover): List every place where one method, form or take changes to another, what will hide the join, and the pose, position and light to record on both sides.
+- **Takeover** (digital takeover): List every place where one method, form or take [changes to another](https://www.fxguide.com/fxfeatured/the-bourne-legacy/), what will hide the join, and the pose, position and light to record on both sides.
 - **Source requirements:** Write down the final result's speed, light, angle and surroundings before making source material. Reject inputs that contradict them.
 - **Motion capture scope:** Before booking, state the number of performers, whether fingers and faces are included, and which props are tracked.
 - **Location choice:** Before fixing a location, engine or platform, check it against the features and equipment the work needs, because it decides which ideas remain possible. Price the real place with the smallest possible team before paying for a replica.
@@ -233,8 +233,8 @@ Methods that hold at any stage, such as the proof of concept, walking skeleton a
 ### Capture
 
 - **Dailies** (rushes): Review the latest raw output every day against one stated pass condition. Leave the setup untouched until the review shows whether a redo is needed.
-- **Slap comp** (a quick, rough composite): Before clearing a set or ending any step that is costly to repeat, join the captured parts roughly and prove they fit.
-- **Safety take** (protection shot): While the setup stands or the event lasts, also record what a simpler, proven method would need. Keep it until the ambitious version is approved.
+- **Slap comp** (a quick, [rough composite](https://vpglossary.com/vesglossary/slop-comp-slap-comp/)): Before clearing a set or ending any step that is costly to repeat, join the captured parts roughly and prove they fit.
+- **Safety take:** While the setup stands or the event lasts, also record [what a simpler, proven method would need](https://www.fxguide.com/fxfeatured/spectre-acular-special-effects/). Keep it until the ambitious version is approved.
 - **Redundancy:** For a step that cannot be repeated, run a simple independent recording. Before a long unattended run, list the shared resources that could fail together and spread the load over independent supplies.
 - **Clean plate** (the shot without its subject): Record one from the same camera position, plus a version with a stand-in and a wide spare. Ask the next stage what else it needs, such as extra angles or safe versions of dangerous action.
 - **Coverage:** At the stage that cannot be repeated, capture more angles and longer takes than the minimum, so that timing and selection can still change at a cheaper stage.
@@ -251,7 +251,7 @@ Methods that hold at any stage, such as the proof of concept, walking skeleton a
 - **Turntable review:** Before an asset enters a scene, review it beside its reference, rotating under fixed neutral light with close-ups, so that all assets are judged under equal conditions. See [Look Development](production-pipelines.md#look-development).
 - **Publishing:** Keep work private or limited to one scene until it is proven. Then release it by a deliberate, checked step as the version everyone uses.
 - **Input preparation:** Plan preparation as its own task with its own check, such as closed meshes, correct scale and named parts, before simulation or processing.
-- **Selection ratio** (like a film's [shooting ratio](https://en.wikipedia.org/wiki/Shooting_ratio)): Treat selection as the main labor of generated work. Write rejection rules, filter automatically, choose by eye, and budget by attempts per accepted result.
+- **Selection ratio** (like a film's [shooting ratio](https://www.fxguide.com/fxfeatured/actually-using-sora/)): Treat selection as the main labor of generated work. Write rejection rules, filter automatically, choose by eye, and budget by attempts per accepted result.
 - **Provenance record:** For each generated asset, record whose work it draws on and whether it competes with them. Prefer your own sketches, footage and models as the source.
 
 ### Supervision
@@ -274,7 +274,7 @@ Methods that hold at any stage, such as the proof of concept, walking skeleton a
 - **Test screening** (playtest in games): Show complete but unfinished versions to outsiders several times and log each reaction with its time. Treat a complaint as a symptom with several possible causes, not an order to cut. If the rough version does not hold attention, polish will not save it.
 - **Postvis** (postvisualization): Place rough stand-ins in the real footage or build, approve feeling, timing and placement, and use that version as the brief for final effects. See [Visual Effects Editorial](production-pipelines.md#visual-effects-editorial).
 - **Consolidation:** Once the whole can be judged in sequence, merge scenes, levels or features that do the same job. Do not polish all of them.
-- **Pickups:** Fill gaps with [small additional shots](https://en.wikipedia.org/wiki/Pick-up_%28filmmaking%29) before considering a reshoot of whole scenes. Test each gap with a cheap stand-in first.
+- **Pickups:** Fill gaps with a few extra shots [after the main shoot](https://www.fxguide.com/fxfeatured/michael_bay_and_the_edit_of_transformers/) before considering a reshoot of whole scenes. Test each gap with a cheap stand-in first.
 - **Shortest readable length:** Make versions a few frames shorter each time and pick the shortest that still reads. Try playing a weak moment faster before spending more on it.
 - **Strongest first:** Open on the most genuine or polished material. Keep weaker or generated pieces few and short, between strong ones.
 - **Picture lock:** [Approve the order and duration of the shots](https://vfs.edu/news/film-production-stages) before final effects, sound and polish begin. If a later step changes a locked part, review the finished work that depends on it.
@@ -289,7 +289,7 @@ Methods that hold at any stage, such as the proof of concept, walking skeleton a
 - **Compositing time:** Plan time after the first render or working build, and receive output in separate layers so that parts can be balanced without redoing the whole.
 - **Generated footage as raw plate:** Plan a finishing stage in which people correct generated output, layer in exact elements and match it to the rest.
 - **Controlled imperfection:** Computer-made results often look too clean. Near the end, add a limited pass of small errors in timing, surface and placement.
-- **Gamma slam:** After the last color or exposure change, push brightness and contrast to extremes and view every added element, so that hidden mismatches show.
+- **Gain and gamma check:** After the last color or exposure change, push the [viewer's gain and gamma](https://learn.foundry.com/nuke/17.1/content/getting_started/using_interface/using_viewer_controls.html) to extremes and view every added element, so that hidden mismatches show.
 
 ### Stabilization
 
@@ -317,9 +317,9 @@ Methods that hold at any stage, such as the proof of concept, walking skeleton a
 
 ### Certification
 
-- **Platform certification:** Console makers test a build against their own requirements before sale. Read the requirements in Pre-Production, run them as an internal checklist, and reserve time for a failed submission. One platform marks the faults that [must be fixed before the next submission](https://learn.microsoft.com/en-us/gaming/game-publishing/publishing-processes/managed-creators/publishing-processes-disc-and-digital-certification).
-- **Gold** (release to manufacturing): Approve the exact version to be copied. For discs, one platform requires [a separate approval after certification](https://learn.microsoft.com/en-us/gaming/game-publishing/publishing-processes/managed-creators/publishing-processes-rtm).
-- **Age rating:** Submit the most extreme content as well as typical play. For boxed games, one ratings board asks for [a video of both and disclosure of relevant locked content](https://www.esrb.org/ratings/ratings-process/). New markets can need [further ratings](https://learn.microsoft.com/en-us/gaming/game-publishing/publishing-processes/managed-creators/publishing-processes-post-release-lifecycle).
+- **Platform certification:** Console makers test a build against their own requirements before sale. Read the requirements in Pre-Production, run them as an internal checklist, and reserve time for a failed submission. One platform marks the faults that [must be fixed before the next submission](https://docs.xbox.com/publishing/game-publishing/publishing-processes/managed-creators/publishing-processes-disc-and-digital-certification).
+- **Gold** (release to manufacturing): Approve the exact version to be copied. For discs, one platform requires [a separate approval after certification](https://docs.xbox.com/publishing/game-publishing/publishing-processes/managed-creators/publishing-processes-rtm).
+- **Age rating:** Submit the most extreme content as well as typical play. For boxed games, one ratings board asks for [a video of both and disclosure of relevant locked content](https://www.esrb.org/ratings/ratings-process/). New markets can need [further ratings](https://docs.xbox.com/publishing/game-publishing/publishing-processes/managed-creators/publishing-processes-post-release-lifecycle).
 
 ## Release
 
@@ -336,14 +336,14 @@ Methods that hold at any stage, such as the proof of concept, walking skeleton a
 - **Load test:** Test at the expected peak plus a margin. Prepare to limit traffic or switch off costly features (graceful degradation), because launch day demand is a guess.
 - **Bulk content check:** Before publishing content produced in bulk, run an automatic check, have a person review a sample, and define a plain default for failures.
 - **Launch timing:** Avoid dates when the people who can fix it are away or a larger event takes the audience. List the [hard deadlines and external events](https://sre.google/sre-book/launch-checklist/).
-- **Release notes:** State what changed, what is known to be broken and what users must do. Brief support staff before the public.
+- **Release notes:** State what changed, what is known to be broken and what users must do.
 
 ### Legal Readiness
 
 - **Clearance check:** Before release, confirm that every item in the rights record is signed and covers each medium, territory and date of the planned release. Clearing belongs in [Pre-Production](#rights-clearance).
 - **Claim fallback:** List all third-party material and prepare a version that works without it, plus a second outlet, in case a platform blocks the original.
 - **Errors and omissions insurance:** This covers claims such as infringement. Ask early whether the buyer requires it; [one public film fund does](https://www.bfi.org.uk/get-funding-support/create-films-tv-or-new-formats-storytelling/discovery-impact-feature-funding/applying-bfi-national-lottery-discovery-feature-funding).
-- **Purchase wording:** If buyers receive a revocable license and not ownership, say so at the point of sale. A [2024 California bill](https://sjud.senate.ca.gov/system/files/2024-06/ab-2426-irwin-sjud-analysis.pdf) set out such a duty for digital goods; check the current law in each market.
+- **Purchase wording:** If buyers receive a revocable license and not ownership, say so at the point of sale. A California law [signed in 2024](https://www.gov.ca.gov/2024/09/24/governor-newsom-signs-consumer-protection-bills-targeting-medical-debt-overdraft-fees-and-unfair-subscription-practices/) restricts words such as "buy" for [digital goods that are only licensed](https://sjud.senate.ca.gov/system/files/2024-06/ab-2426-irwin-sjud-analysis.pdf), with exceptions; check the current law in each market.
 
 ### Marketing Assets
 
@@ -358,7 +358,7 @@ Methods that hold at any stage, such as the proof of concept, walking skeleton a
 - **Deployment and release:** Separate installing a version from [turning a feature on for users](https://martinfowler.com/articles/feature-toggles.html). A feature flag lets you switch it off without a new installation. Remove the flag when the rollout is complete.
 - **Canary release:** Give the change to a small part of the traffic and [compare it with an unchanged control](https://sre.google/workbook/canarying-releases/). Set the measures and stop limits first.
 - **Staged rollout:** Widen in steps and hold at each for long enough to see faults. One mobile store sends automatic updates to [1, 2, 5, 10, 20, 50 and 100 percent of users over seven days](https://developer.apple.com/help/app-store-connect/update-your-app/release-a-version-update-in-phases). Another offers staged rollout [only for updates, not for a first publication](https://support.google.com/googleplay/android-developer/answer/6346149?hl=en).
-- **Soft launch:** Release a game or app in a few markets first and measure retention, stability and revenue. Decide in advance what would delay the wide launch.
+- **Soft launch:** Release a game or app in [a few markets first](https://unity.com/glossary/soft-launch) and measure retention, stability and revenue. Decide in advance what would delay the wide launch.
 - **Paid early access:** Sell a playable unfinished version only if it is [worth its price today](https://partner.steamgames.com/doc/store/earlyaccess) and you could finish it without the income.
 - **Release window:** Films and series are often sold window by window, such as cinema, home video, pay television, streaming and free television. Law can fix the timing. France sets [four months from cinema release to home video](https://lienhardt.com/wp-content/uploads/2025/04/Arrete-du-13-fevrier-2025-accord-portant-chronologie-des-medias-du-6-fevrier-2025.pdf) as its general rule, with a shorter period in some cases.
 - **Day-one patch:** Work found after the master is approved can ship as an update on release day. Plan its certification, and keep the version on the disc playable.
@@ -388,9 +388,9 @@ Methods that hold at any stage, such as the proof of concept, walking skeleton a
 ### Support
 
 - **Early life support** (hypercare): Keep the project team on call [between deployment and full acceptance into operation](https://www.bu.edu/tech/files/2018/10/ITIL%C2%AE-glossary-and-abbreviations.pdf). Set the end condition in advance.
-- **Support tiers:** Route simple questions to self-service and front-line staff, and only product faults to makers. Give each request one owner.
+- **Support tiers:** Route simple questions to self-service and [front-line staff](https://www.bu.edu/tech/files/2018/10/ITIL%C2%AE-glossary-and-abbreviations.pdf#page=34), and only product faults to makers. Give each request one owner.
 - **Known error record:** Publish each [diagnosed fault with its workaround](https://www.bu.edu/tech/files/2018/10/ITIL%C2%AE-glossary-and-abbreviations.pdf), so that support answers once.
-- **Support period:** Decide it early and state the end date at the time of sale. In the European Union this becomes a duty for most connected hardware and software from [11 December 2027](https://digital-strategy.ec.europa.eu/en/policies/cra-summary), with at least [five years of vulnerability handling](https://www.european-cyber-resilience-act.com/Cyber_Resilience_Act_Article_13.html), or the expected time of use if shorter.
+- **Support period:** Decide it early and state the end date at the time of sale. In the European Union this becomes a duty for most connected hardware and software from [11 December 2027](https://digital-strategy.ec.europa.eu/en/policies/cra-summary), with at least [five years of vulnerability handling](https://publications.europa.eu/resource/celex/32024R2847), or the expected time of use if shorter.
 - **Grandfathering:** When a price, rule or interface changes, state whether existing users keep the old terms, which ones, and until what date.
 
 ### Incidents
@@ -402,16 +402,16 @@ Methods that hold at any stage, such as the proof of concept, walking skeleton a
 ### Maintenance
 
 - **Maintenance types:** Budget separately for [corrective, preventive, adaptive, additive, perfective and emergency](https://ieeecs-media.computer.org/media/education/swebok/swebok-v4.pdf) work. Adaptive work, such as a new operating system, arrives even when nothing is broken.
-- **Hotfix:** Change as little as possible, test the fault and its neighbors, and merge the fix back into the main version so that it does not return.
-- **Patch certification:** On consoles, updates may need testing again. One platform [shortens this for games that first passed with no open faults](https://learn.microsoft.com/en-us/gaming/game-publishing/publishing-processes/managed-creators/publishing-processes-post-release-lifecycle), but not for updates that add major functions, such as multiplayer.
+- **Hotfix:** Change as little as possible, test the fault and its neighbors, and [merge the fix back](https://nvie.com/posts/a-successful-git-branching-model/) into the main version so that it does not return.
+- **Patch certification:** On consoles, updates may need testing again. One platform [shortens this for games that first passed with no open faults](https://docs.xbox.com/publishing/game-publishing/publishing-processes/managed-creators/publishing-processes-post-release-lifecycle), but not for updates that add major functions, such as multiplayer.
 - **Save and data compatibility:** Test every update against data created by old versions. Keep a backup before converting anything.
 - **Recovery measures:** Track [change fail rate and failed deployment recovery time](https://dora.dev/guides/dora-metrics-four-keys/). Together they show whether updates are safe to make often.
 
 ### Live Operations
 
 - **Content cadence:** Plan [seasons and events](https://heroiclabs.com/blog/what-is-a-live-service-game/) on a calendar the team can sustain. Hold finished content in reserve before announcing a rhythm.
-- **Economy tuning:** Change prices, rewards and difficulty in small steps against a stated measure. Explain changes that affect what people have paid for.
-- **Promotion calendar:** Book discounts early. One console store needs [pricing plans at least three weeks ahead](https://learn.microsoft.com/en-us/gaming/game-publishing/publishing-processes/managed-creators/publishing-processes-post-release-lifecycle).
+- **Economy tuning:** Change prices, rewards and difficulty in small steps against a stated measure, and [monitor the effect](https://docs.unity.com/en-us/remote-config) of each.
+- **Promotion calendar:** Book discounts early. One console store needs [pricing plans at least three weeks ahead](https://docs.xbox.com/publishing/game-publishing/publishing-processes/managed-creators/publishing-processes-post-release-lifecycle).
 - **Community feedback:** Collect it in one place, reply with decisions, and separate frequent complaints from loud ones.
 
 ### Continued Distribution
@@ -450,9 +450,9 @@ Methods that hold at any stage, such as the proof of concept, walking skeleton a
 - **Shutdown order:** Stop new sales and in-product purchases first, let people use what they bought, then close services. Include [other shops that sell keys](https://partner.steamgames.com/doc/store/retire_app).
 - **User notice:** Tell people [what is changing, why, what to do and what happens to their data](https://www.gov.uk/service-manual/agile-delivery/retiring-your-service). Reach those who do not use the digital channel as well.
 - **End-of-life plan:** Decide in design whether the product works without your servers. Options are an offline mode, a final patch or a server release. For games, the European Commission says that it cannot propose a legal duty at this stage and is [encouraging an industry code of conduct](https://citizens-initiative.europa.eu/stop-destroying-videogames-commissions-reply-european-citizens-initiative_en) instead.
-- **Data disposition:** Offer export, then transfer or erase. European Union law forbids keeping personal data in identifiable form [longer than its purpose requires](https://gdpr-info.eu/art-5-gdpr/), and people may [demand erasure](https://gdpr-info.eu/art-17-gdpr/), with exceptions. Sanitize storage by [a recognized method: clear, purge or destroy](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-88r2.pdf).
+- **Data disposition:** Offer export, then transfer or erase. European Union law forbids keeping personal data in identifiable form longer than its purpose requires, and people may demand erasure, with exceptions ([Articles 5 and 17](https://publications.europa.eu/resource/celex/32016R0679)). Sanitize storage by [a recognized method: clear, purge or destroy](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-88r2.pdf).
 - **Redirects:** Keep old addresses working and pointing somewhere useful. UK government services do so for [up to a year after retirement](https://www.gov.uk/service-manual/agile-delivery/retiring-your-service).
-- **Final teardown:** Revoke credentials, cancel paid services, close accounts and release names only when nobody could misuse them.
+- **Final teardown:** Revoke credentials, cancel paid services, close accounts and release names only when [nobody could misuse them](https://learn.microsoft.com/en-us/azure/security/fundamentals/subdomain-takeover).
 
 ### Rights Expiry
 
@@ -476,7 +476,7 @@ Methods that hold at any stage, such as the proof of concept, walking skeleton a
 
 ### Reuse
 
-- **Asset reuse:** Move approved assets into the [reuse library](problem-solving.md#continuous-improvement) with their rights, scale, format and last known use. Unlabeled assets are rebuilt.
+- **Asset reuse:** Move approved assets into the [asset library](problem-solving.md#continuous-improvement) with their rights, scale, format and last known use. Unlabeled assets are rebuilt.
 - **Tool reuse:** Let one project pay for the tools, then start the next at once on the same tools, before the knowledge fades, and spend its time on creative choices.
 - **Feedback to Concept:** Send lessons, reusable parts and unmet needs back to Concept. A successor product starts there with its own greenlight.
 
@@ -504,7 +504,7 @@ A **gate** asks whether to continue. A **lock** freezes one thing so that others
 | Final | Visual effects | Gate, per shot | [The director has approved the version](https://help.autodesk.com/cloudhelp/ENU/SG-Tutorials/files/SG_Tutorials_tu_tracking_statuses_html.html) | Finishing, for that shot |
 | Quality control acceptance | Television, film | Gate | The master [passes the technical specification](https://assets-corporate.channel4.com/_flysystem/s3/documents/2023-03/ProgrammeDeliverySpecificationFile_DPP-Channel4_v5.2.pdf) | Finishing |
 | Release candidate | Games, software | Milestone | [No submission blockers remain](https://deviantlegal.com/guide/game-developers-guide-publishing-agreements/milestone-schedules-advance-payments/) | Within Finishing |
-| Certification | Console games, some apps | Gate | The platform holder [approves the build](https://learn.microsoft.com/en-us/gaming/game-publishing/publishing-processes/managed-creators/publishing-processes-disc-and-digital-certification) | Finishing |
+| Certification | Console games, some apps | Gate | The platform holder [approves the build](https://docs.xbox.com/publishing/game-publishing/publishing-processes/managed-creators/publishing-processes-disc-and-digital-certification) | Finishing |
 | Gold | Games | Gate | [Certified and approved for release](https://gamedevproducer.com/posts/what-is-a-game-milestone-alpha-beta-gold/) | Finishing |
 | Launch review | Software | Gate | [The launch checklist is satisfied](https://sre.google/sre-book/reliable-product-launches/) | Within Release |
 | General availability | Software | Milestone | [Production ready and supported](https://cloud.google.com/maps-platform/terms/launch-stages/) | Release |
@@ -525,7 +525,7 @@ Stages name the dominant work, not a strict sequence. UK tax guidance says that 
 
 ### Going Back
 
-Go back when evidence breaks the decision that an earlier gate made. Return to the stage that made it, and no further.
+Go back when evidence breaks the decision that an earlier gate made. Return to the stage that made it, and no further. The table gives typical cases as working advice, not as a standard.
 
 | Evidence | Return to | First action |
 | --- | --- | --- |
@@ -534,8 +534,8 @@ Go back when evidence breaks the decision that an earlier gate made. Return to t
 | The slice looks right but cannot be repeated | Pre-Production | Fix the pipeline; make a second sample |
 | A story gap appears in the edit | Production | Try a new cut, then a pickup, then a reshoot |
 | A locked item must change | The step after the lock | List and recheck all work that used it |
-| Certification or quality control fails | Finishing | Fix, retest the whole candidate, resubmit |
-| The canary is worse than the control | Finishing | Roll back first, then diagnose |
+| Certification or quality control fails | Finishing | [Fix](https://docs.xbox.com/publishing/game-publishing/publishing-processes/managed-creators/publishing-processes-disc-and-digital-certification), retest the whole candidate, resubmit |
+| The canary is worse than the control | Finishing | [Roll back first](https://sre.google/workbook/canarying-releases/), then diagnose |
 | Users need something the design cannot give | Concept | Open a new version as its own project |
 
 - **Cost of change:** The later the return, the more finished work is thrown away, which is why gates come before the expensive steps.
@@ -547,7 +547,7 @@ A false friend is a word that looks familiar but means something else in another
 
 | Word | Film, television, animation, visual effects | Games | Software |
 | --- | --- | --- | --- |
-| Alpha | The image channel that [stores opacity](https://en.wikipedia.org/wiki/Alpha_compositing) | Late milestone: [every feature is in, quality is not final](https://gamedevproducer.com/posts/what-is-a-game-milestone-alpha-beta-gold/) | UK government: [early prototypes](https://www.gov.uk/service-manual/agile-delivery/how-the-alpha-phase-works). Elsewhere: an early, unstable version |
+| Alpha | The image channel that [stores opacity](https://alvyray.com/Memos/CG/Microsoft/7_alpha.pdf) | Late milestone: [every feature is in, quality is not final](https://gamedevproducer.com/posts/what-is-a-game-milestone-alpha-beta-gold/) | UK government: [early prototypes](https://www.gov.uk/service-manual/agile-delivery/how-the-alpha-phase-works). Elsewhere: an early, unstable version |
 | Archive | Master material under long-term care, or the institution that keeps it | The released build and its source | Often only compressed or inactive files |
 | Beta | Not a standard stage | [All content is in; bugs are being fixed](https://gamedevproducer.com/posts/what-is-a-game-milestone-alpha-beta-gold/) | UK government: [building the real service](https://www.gov.uk/service-manual/agile-delivery/how-the-beta-phase-works). Elsewhere: a test version for outside users |
 | Breakdown | A list of what a script needs, or a reel showing how an effect was made | A list of work by feature or asset | A plan divided into tasks |
@@ -560,10 +560,10 @@ A false friend is a word that looks familiar but means something else in another
 | Lock | [The edit is approved](https://vfs.edu/news/film-production-stages); also a fixed camera | [No new features or content](https://deviantlegal.com/guide/game-developers-guide-publishing-agreements/milestone-schedules-advance-payments/) | Control over who may change a file or record |
 | Master | [The finished version from which all copies are made](https://www.imfug.com/explainer/imf-explainer-en/) | [Gold master](https://deviantlegal.com/guide/game-developers-guide-publishing-agreements/milestone-schedules-advance-payments/): the version approved for copying | An older name for the main branch of code |
 | Offline | [Editing with small copies of the footage](https://workflow.deganz.co.nz/glossary/); "online" is the final picture assembly | Playing without a connection | Not connected, or not running |
-| Pilot | [A single episode made to sell and test a series](https://en.wikipedia.org/wiki/Television_pilot) | Rare; "prototype" is usual | A trial with a few users |
+| Pilot | [A single episode made to sell and test a series](https://www.vulture.com/2013/11/tv-pilots-endangered-species.html) | Rare; "prototype" is usual | A trial with a few users |
 | Pipeline | The departments and tools that shots pass through | The route of assets into the engine | Automated steps from code to deployment |
 | Post-production | [Editing, sound and effects before release](https://www.gov.uk/hmrc-internal-manuals/creative-industries-expenditure-credit-manual/crec010400) | [Testing and polish before release](https://learn.unity.com/tutorial/the-real-time-production-cycle), or [work after it](https://www.albany.edu/cehc/communications/how-are-video-games-made) | Not used |
-| Postmortem | A review of the finished show, mainly in animation and visual effects | [A review of the whole project](https://arxiv.org/pdf/2009.02445.pdf) | [A record of one incident](https://sre.google/sre-book/postmortem-culture/) |
+| Postmortem | [A review of finished work](https://www.fxguide.com/fxfeatured/nim-labs-studio-management/), mainly in visual effects | [A review of the whole project](https://arxiv.org/pdf/2009.02445.pdf) | [A record of one incident](https://sre.google/sre-book/postmortem-culture/) |
 | Production | [The shoot, or the entire project](https://vfs.edu/news/film-production-stages) | [The stage in which the game is built](https://learn.unity.com/tutorial/the-real-time-production-cycle) | The environment that real users use |
 | Publish | [Save an approved version](https://caveacademy.com/wiki/production/production-statuses/) for the next department | Fund, market and sell the game | Make a package or page available |
 | Release | The public opening, by window and territory | The day the game goes on sale | A version, or [turning a feature on](https://martinfowler.com/articles/feature-toggles.html), as distinct from deploying it |

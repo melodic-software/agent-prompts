@@ -109,7 +109,7 @@ Settle border cases in this order:
 5. Animate the performances inside the approved layout.
 6. Simulate hair, cloth and effects from the approved animation.
 7. Light and render in passes.
-8. Composite; conform the finished shots to the locked cut, then grade.
+8. Composite; assemble and grade the film as in [Digital Intermediate](post-production-pipelines.md#digital-intermediate).
 9. Mix the sound and export the masters.
 
 **Watch for:** the raw render is not the final image; reserve time for compositing and grading.
@@ -178,12 +178,14 @@ Settle border cases in this order:
 
 **Use for:** moving a sculpted design, prototype or prop into 3D without losing the hand of its maker.
 
-1. Sculpt, finish and paint the physical model; approve it.
-2. Digitize its shape by scanning, or by touching key points with a tracked stylus and joining them into a mesh.
-3. Record its paint separately; transfer the color to the digital model.
-4. Compare the digital dimensions with the physical ones.
-5. Name one version the master; if the object is finished further by hand, scan it again as built and replace the digital master.
+1. Sculpt the design as a physical model, large enough for the precision of the digitizer.
+2. Review it from every side under light; approve it.
+3. Digitize its shape by scanning, or by touching the crossings of a grid drawn on the surface with a tracked stylus.
+4. Join the points into a mesh; reduce a dense scan to the points that the model needs.
+5. Rig and animate the digital model.
 6. Keep the physical model as a lighting reference for the shoot.
+
+**Source:** [Digitizing clay sculpts for computer animation](https://beforesandafters.com/2019/11/06/some-of-your-favorite-cg-toy-story-characters-actually-began-as-clay-sculpts/), [From scanned maquette to digital character](https://beforesandafters.com/2021/08/17/stuffie-to-stuntie-to-cgi/)
 
 ### Gaussian Splatting
 
@@ -319,28 +321,30 @@ Settle border cases in this order:
 
 ### Handmade Element Digitizing
 
-**Use for:** bringing drawn, painted or carved character into textures, particles, interfaces and 3D models.
+**Use for:** bringing drawn or painted character into textures and 3D models.
 
-1. Make the marks, material samples or one master ornament by hand.
-2. Scan or photograph them in flat, even light.
-3. Clean them and cut them out; store them as a reusable set with transparency.
-4. Convert each to the form needed: decal, stencil, height map, stamp, particle sprite or vector outline.
-5. Build geometry from vector outlines; store flat colors on the vertices when no texture is wanted.
-6. Place the elements by hand where they are seen closely; scatter copies elsewhere.
-7. Align brush strokes with form, motion or light by one stated rule.
-8. Look for visible repeats; vary or replace them.
+1. Build a small physical test to learn how the material folds and passes light.
+2. Draw or paint the elements by hand, laid out flat.
+3. Scan a color target; adjust the scanner or camera to it.
+4. Scan or photograph all elements with the same settings; check their accuracy.
+5. Correct color and tone; straighten and crop.
+6. Apply the images as textures; add one that records how light passes through the material, if it is thin.
+7. Fold or shape the flat pieces into the 3D form.
+
+**Source:** [Digital characters made from hand-drawn paper](https://beforesandafters.com/2022/10/03/heres-how-one-director-tackled-the-delicate-art-of-rendering-characters-made-of-paper/), [Technical guidelines for digitizing](https://www.digitizationguidelines.gov/guidelines/FADGITechnicalGuidelinesforDigitizingCulturalHeritageMaterials_ThirdEdition_05092023.pdf)
 
 ### Procedural Modeling
 
 **Use for:** families of related shapes, forms that must stay adjustable, and shapes that nature makes better than hands.
 
-1. Define the inputs: guide curve, area, dimensions and random seed.
-2. Build the shape as a chain of adjustable operations; keep every step editable.
-3. Run a simulation where physical behavior gives the form, such as inflated cloth or settling smoke.
+1. Define the inputs that must stay adjustable, such as style, dimensions and placement.
+2. Build the shape as a network of operations; keep every step editable.
+3. Run a simulation where physical behavior gives the form, such as erosion; store the chosen moment as geometry.
 4. Generate several variants from different settings (wedging); approve one.
-5. Freeze the approved result as static geometry; convert volumes to a surface and delete loose fragments.
-6. Add detail and materials.
-7. Publish the frozen mesh together with its settings and seed.
+5. Freeze the approved result as static geometry; convert volumes to polygons where the next program needs them.
+6. Package the network as a reusable asset that shows only the controls its users need.
+
+**Source:** [Introduction to reusable procedural assets](https://www.sidefx.com/docs/houdini/assets/intro.html), [Storing generated geometry](https://www.sidefx.com/docs/houdini/nodes/sop/stash.html)
 
 ### Asset Interchange
 
@@ -430,12 +434,14 @@ Settle border cases in this order:
 
 **Use for:** the setting of a game, story, exhibition or future scenario.
 
-1. State one premise as a question: what if this changed?
-2. Study serious nonfiction on it; chart its direct consequences, then theirs, as a futures wheel.
-3. Build a timeline of what changes, what decays and what survives.
-4. Derive places, objects, customs and rules from the timeline.
-5. Test each design by asking which consequence explains it.
+1. State one change; imagine that it has already happened.
+2. Chart its direct consequences around it, then theirs, as a futures wheel.
+3. Continue to the longer-term consequences; date each ring to make a timeline.
+4. Compare or combine several wheels.
+5. Derive places, objects, customs and rules from the timeline; check how they connect.
 6. Record the approved facts in the production bible (see [Product Lifecycle](product-lifecycle.md)).
+
+**Source:** [Government toolkit for futures thinking](https://assets.publishing.service.gov.uk/media/66c4493f057d859c0e8fa778/futures-toolkit-edition-2.pdf), [Virtual production field guide](https://cdn2.unrealengine.com/vp-field-guide-v1-3-01-f0bce45b6319.pdf)
 
 ## Animation
 
@@ -483,29 +489,32 @@ Settle border cases in this order:
 
 ### Rotomation
 
-**Use for:** matching a digital body to filmed movement, for contact, shadows or a full digital remake of a take.
+**Use for:** matching a digital body to filmed movement, for contact, shadows or partial replacement of a performer.
 
-1. Film the performance with final framing and pacing; add witness cameras, which record the same action from other angles.
-2. Solve the main camera.
-3. Fit a body model of the performer's true proportions to the footage.
-4. Match the poses frame by frame; check them from the witness views.
-5. Lock the contacts with floor, props and other bodies.
-6. Keep the matched motion as an approved base.
-7. Exaggerate or transfer it on a separate layer if the shot is fully digital.
-8. Render and composite against the original for comparison.
+1. Scan the performer in the final costume, so that the digital body has the same shape.
+2. Film the performance; add witness cameras, which record the same action from other angles.
+3. Film a clean plate of every take in which part of the body will be replaced.
+4. Solve the main camera.
+5. Match the rigged digital body to the performer frame by frame; check it from the witness views.
+6. Carry the small movements of the performance over to any digital parts that the performer lacks.
+7. Light, render and composite.
+
+**Source:** [Making a partly digital robot](https://www.fxguide.com/fxfeatured/ex-machina-the-making-of-ava/), [Replacing a performer with a digital robot](https://www.fxguide.com/fxfeatured/the-practical-and-digital-tech-behind-chappie/)
 
 ### Paired Animation
 
-**Use for:** fights, dances, handshakes, carried objects and synchronized game takedowns.
+**Use for:** takedowns, assisted climbs, handovers and other contact between characters, above all in games.
 
-1. List the starting states, characters and props that the action must support.
-2. Choose the character who drives the action.
-3. Block the driver first.
-4. Add the partner; mark contacts and reactions.
-5. Adjust the driver to fit; alternate until both work.
-6. Fit the action to its fixed duration; make a variant for each starting state.
-7. Define where each character returns to normal control.
-8. Test the alignment and contacts from every camera angle in use.
+1. Place one shared reference point in the scene; play every character, prop and camera relative to it.
+2. Block the action of all characters with quick poses; playtest it before adding detail.
+3. Capture the performers with stand-in props placed to the measurements of the scene.
+4. Choose the takes; align them with the reference point; cut the loops and blends.
+5. Split the action into an entry, holds and an exit wherever it must wait for the player.
+6. Add a reference point for each direction from which a character may arrive.
+7. Match the first and last poses to normal movement, so that the change of control stays unseen.
+8. Once the scene is settled, polish the timing, the camera and every point of contact.
+
+**Source:** [How interactive cinematics are animated](https://www.gameanim.com/2018/03/09/interactive-cinematics-in-uncharted-4/)
 
 ### Procedural Character Animation
 
@@ -521,17 +530,17 @@ Settle border cases in this order:
 
 ### Virtual Camera
 
-**Use for:** finding shots in a finished or rough 3D scene; also game cameras and architectural walkthroughs.
+**Use for:** finding shots in a 3D scene.
 
-1. Load the environment; explore it and render candidate angles as a contact sheet.
-2. Block the whole action continuously; approve it.
-3. Loop the action, or replay the recorded performance, while operating a tracked handheld camera.
-4. Record several takes; choose one.
-5. Clean the path; adjust the framing, lens and timing.
-6. Add handheld sway last as a separate layer, keyed by hand or tracked from a real camera.
-7. Export the approved path to animation and lighting.
+1. Build the set digitally; scout it in virtual reality; approve the locations.
+2. Animate or motion-capture the whole action; approve it.
+3. Load the animation and simplified assets into a real-time engine on the stage.
+4. Play the action while operating a tracked physical camera or a handheld virtual one.
+5. Record every take; choose one in the edit.
+6. Return the scene and the chosen camera to animation; finish movement, lighting and surfaces.
+7. Check the lens and framing of each shot once more before the final render.
 
-**Watch for:** added shake that exposes the edge of the picture; render spare picture around the frame (overscan).
+**Source:** [Virtual production on a fully digital film](https://www.fxguide.com/fxfeatured/how-virtual-production-worked-on-set-of-the-lion-king/), [Virtual production field guide](https://cdn2.unrealengine.com/vp-field-guide-v1-3-01-f0bce45b6319.pdf)
 
 ## Simulation
 
@@ -576,7 +585,7 @@ Settle border cases in this order:
 3. Set scale, temperature, buoyancy and wind.
 4. Move the burning front across unburned fuel; emit only from the front and remove spent fuel.
 5. Lean the flames with the wind, and preheat and dry the fuel ahead of them.
-6. Build an explosion in order: flash and shock wave, expanding fireball, thrown debris, rising smoke.
+6. Build an explosion as separate stages, such as fireball, debris and smoke, in the order that the reference shows.
 7. Delay blast effects by distance from the source.
 8. Match the flame light on nearby surfaces, frame by frame.
 9. Check each stage alone, then all together.
@@ -640,16 +649,18 @@ Settle border cases in this order:
 
 ### Plate Photography
 
-**Use for:** recording every filmed layer that a composite needs; also product and interactive photography.
+**Use for:** recording every filmed layer that a composite needs.
 
-1. List the layers; choose one main plate that holds the lead performance and the hardest element to isolate.
-2. Rehearse with stand-ins; film a reference pass for timing, contact and eyelines.
-3. Film the main plate without the stand-ins.
-4. Repeat the camera move on the empty set for the clean plate.
-5. Film the remaining performers and elements with the same camera angle, lens, light and timing.
-6. Film light-emitting elements such as sparks on black; film solid ones against a screen.
-7. Record lighting and lens reference before the setup changes.
-8. Test the layers in a rough composite before leaving the set.
+1. Plan exactly which plates each shot needs.
+2. Set the camera move; repeat it for every plate.
+3. Film the element that is hardest to control first.
+4. Film the lead performer; line the action up with the earlier plates in a live overlay.
+5. Film a double or stand-in in the same action as a reference for light and contact.
+6. Film the remaining elements with the same move; film foreground objects that block the subject separately.
+7. Film the empty set as a clean plate.
+8. Record lighting reference.
+
+**Source:** [Planning the plates of a slow-motion commercial](https://www.fxguide.com/fxfeatured/crafting-a-super-slow-mo-spot/), [Filming the passes for a body change](https://www.fxguide.com/fxfeatured/case-study-how-to-make-a-captain-america-wimp/)
 
 ### Motion Control Photography
 
@@ -668,16 +679,18 @@ Settle border cases in this order:
 
 ### Practical Effects
 
-**Use for:** real effects and reactions timed to digital or triggered events, in film, stage shows, theme parks and scripted game moments.
+**Use for:** real explosions, impacts and mechanical effects timed to the action.
 
-1. Agree on a beat list with one shared moment of impact.
-2. Choose the real part of each beat: light, dent, splash, moving object or performer reaction.
-3. Measure the lead-in of each element; count start times back from the impact.
-4. Rehearse slowly; have the responsible safety specialist approve every hazard.
-5. Trigger the action from the arrival of the camera, performer or player where possible.
-6. Film the interaction; repeat the camera move on the empty set.
-7. Remove the rigging; animate the digital cause to meet the real effect on its exact frame.
-8. Cover the join with matching light, dust or debris.
+1. Storyboard the sequence; test it in an animatic.
+2. Choose the method for each part; name the team responsible for it.
+3. Notify every department; obtain permits and licensed operators; prepare emergency procedures (see these [safety guidelines](https://www.csatf.org/wp-content/uploads/2018/05/16PYROTECHNIC.pdf)).
+4. Test each effect in advance; time it against the action.
+5. Trigger the effect in a timed sequence, or from the position of the moving object.
+6. Prepare replacement parts, so that the set can be reset quickly for another take.
+7. Film the dangerous action with the stunt unit first, then with the actors.
+8. Combine the filmed elements in the composite.
+
+**Source:** [Five practical effects explained by their supervisor](https://beforesandafters.com/2021/10/14/the-sfx-supervisor-on-no-time-to-die-breaks-down-the-films-five-biggest-practical-effects/), [Planning a train explosion](https://beforesandafters.com/2025/09/05/orchestrating-a-bullet-train-explosion/)
 
 ### LED In-Camera Visual Effects
 
@@ -710,18 +723,20 @@ Settle border cases in this order:
 
 ### Miniature Photography
 
-**Use for:** large places, vehicles and disasters filmed from scale models; also product and exhibition work.
+**Use for:** large places, vehicles and disasters filmed from scale models.
 
-1. Choose the scale from the action, lens and closest camera position.
-2. Build the detailed foreground, simpler distance and backdrop in that order; add tiny figures for scale.
-3. Match the dressing and light of any second scale or full-size set.
-4. Raise the frame rate for falling, burning or splashing action by about the square root of the scale: roughly four times normal for a 1:16 model.
-5. Light for deep focus; test exposure and movement.
-6. Film the model; record the camera height, angle, lens and distance.
-7. Film the full-size performers at the scaled camera position with matching light.
-8. Combine the scales in the composite, or join them on a camera move.
+1. Storyboard the sequence; choose the shots that need a model.
+2. Choose the scale from the action, the detail and the depth of field that each shot needs.
+3. Film the full-size set and performers first where possible; scan the set, so that the model matches it.
+4. Build the model intact; then add the damage.
+5. Match the light and the camera position to the full-size footage.
+6. Light for a small aperture, which keeps the whole model in focus.
+7. Raise the frame rate for moving action. By the physics of [free fall](https://openstax.org/books/university-physics-volume-1/pages/3-5-free-fall), it rises with the square root of the scale: four times normal for a 1:16 model. One trade rule of thumb multiplies by the full scale instead, so test.
+8. Film with several cameras; composite the model with the full-size footage.
 
-**Watch for:** water, fire and dust do not shrink with the model; build as large as the budget permits.
+**Watch for:** water and fire do not shrink with the model; test a substitute material or a larger scale.
+
+**Source:** [Lighting and filming a miniature](https://theasc.com/article/frankenstein-miniature-cinematography/), [Planning a train explosion](https://beforesandafters.com/2025/09/05/orchestrating-a-bullet-train-explosion/)
 
 ### Slit-Scan Photography
 
@@ -751,15 +766,18 @@ Settle border cases in this order:
 
 ### Matching Existing Footage
 
-**Use for:** adding new scenes to archive material, reshoots, restorations and continuing brand imagery.
+**Use for:** adding a new performer to finished footage, archive scenes and reshoots.
 
-1. Find the material that cannot change; clear the rights to use it.
-2. Record its light, shadows, lens, camera height, costume and eyelines.
-3. Design a setting and staging that explain all of them.
-4. Shoot the new material to that recipe.
-5. Track the old camera; align the new material with it.
-6. Composite; match contact shadows, color, focus, motion and grain.
-7. Cut old and new side by side; correct what gives the new part away.
+1. Obtain the best master of the footage; group its shots by light, lens and difficulty.
+2. Track the original camera; rebuild rough geometry of the place; estimate the lens and time of day.
+3. Paint out the original subject to make a clean plate.
+4. Measure the original action; mark its positions on the new set.
+5. Rehearse the performer against the original in a live overlay; match the light.
+6. Film slightly wider than the final frame, which leaves room for tracking.
+7. Check each take in a quick composite.
+8. Extract the performer; lock the track; match the lens and motion blur of the original.
+
+**Source:** [Adding an actor to a film of the past](https://beforesandafters.com/2026/12/21/heres-how-actual-footage-from-rocky-was-used-in-i-play-rocky/), [Adding an actor to a finished film](https://beforesandafters.com/2021/05/29/tig-notaros-greenscreen-shoot-her-digi-double-and-the-vfx-required-to-place-her-into-the-already-filmed-army-of-the-dead/)
 
 ## Generative Media
 
@@ -876,32 +894,32 @@ Settle border cases in this order:
 
 ### Multipart Fabrication
 
-**Use for:** large, multicolor or multi-material objects, from props to exhibits and product models.
+**Use for:** printed objects that are too large for the machine, or whose parts need different orientations.
 
-1. Approve a small master model.
-2. Split the model where material, color, machine size or assembly requires it. To enlarge a sculpture, slice it into numbered cross-sections that interlock as ribs.
-3. Design joints that align in only one way; allow for material tolerance.
-4. Print or cut one joint as a test.
-5. Make all parts of one material in one batch.
-6. Assemble dry; correct the fit; then join.
-7. Build and refine the surface across the seams.
+1. Split the model where size, strength, surface quality or support material requires it.
+2. Add plugs, dowels, snaps or a dovetail that align the parts.
+3. Leave a tolerance in every fit; adjust it by trial, because it depends on size, orientation and material.
+4. Print the parts, each in its best orientation.
+5. Clean the faces to be joined; sand them lightly where the glue needs it.
+6. Glue the parts together.
+
+**Source:** [Cutting a model into parts](https://help.prusa3d.com/article/cut-tool_1779), [Modeling for 3D printing](https://help.prusa3d.com/article/modeling-with-3d-printing-in-mind_164135)
 
 ## Software Engineering
 
 ### Productization
 
-**Use for:** moving an effect, tool, game mechanic or device from first proof to dependable use.
+**Use for:** turning an effect, tool, service or device from first proof into a product that others can use.
 
-1. Search for a published method or existing implementation; then test the core idea with a crude working version.
-2. Put it in the hands of its users; keep only what proves useful or fun.
-3. Build a works-like prototype for function and a looks-like prototype for form; then combine them.
-4. Use it on one real production; list every failure.
-5. Rebuild it for harsh conditions, with tests that use the earlier results as the reference.
-6. Redesign the controls for users without expert knowledge.
-7. Package it with one-step installation and short instructions.
-8. Release it to a small group; add one requested feature per round of real use.
+1. Name the riskiest assumptions; test them with prototypes that are only as complex as the test needs.
+2. For a physical product, test form and function in separate models; then combine them in one that [looks and works like the product](https://ocw.mit.edu/courses/15-783j-product-design-and-development-spring-2006/resources/cls8_prototyping/).
+3. Decide which idea to take forward; expect to discard the prototype code.
+4. Build the chosen idea for real.
+5. Release it to a limited number of invited users; improve it from their feedback.
+6. Open it to everyone once it can run at scale; keep the system that it replaces running until then.
+7. Measure its performance; keep improving it.
 
-**Watch for:** a prototype that works for its maker is not yet a tool for others.
+**Source:** [Prototyping phase of a public service](https://www.gov.uk/service-manual/agile-delivery/how-the-alpha-phase-works), [Trial release of a public service](https://www.gov.uk/service-manual/agile-delivery/how-the-beta-phase-works)
 
 ### Continuous Delivery
 
@@ -933,16 +951,18 @@ Settle border cases in this order:
 
 ### Event-Driven Automation
 
-**Use for:** monitoring, alerts, interactive exhibits, stage cues and custom input devices.
+**Use for:** sorting a stream of images, readings or messages, and asking a person only when needed.
 
-1. Define the event, the allowed delay and the cost of a false or missed detection.
-2. Connect the sensor or stream; log its raw signal.
-3. Detect candidates with a fast, simple test; extract measurements with ordinary code.
-4. Save the evidence; remove duplicates.
-5. Send only the candidates to a slower model or a person, with one narrow question.
-6. Compare the answer with a threshold; decide the action.
-7. Trigger the action over a standard protocol; record the result.
-8. Test each link alone, then the chain; define a safe state for failure.
+1. Define the event and the response that it needs.
+2. Collect the data; convert it to one agreed format.
+3. Run a general detector over everything; discard the items without a confident detection.
+4. Remove repeated false detections, such as one fixed object found in the same place many times.
+5. Send the remaining items to a specific classifier.
+6. Set a confidence threshold; send results below it to a person, with a random sample of the rest.
+7. Act on the accepted results.
+8. Use the corrections to train the next version.
+
+**Source:** [Pipeline for reviewing camera trap images](https://arxiv.org/abs/1907.06772), [Human review of uncertain predictions](https://docs.aws.amazon.com/sagemaker/latest/dg/a2i-use-augmented-ai-a2i-human-review-loops.html)
 
 ### Batch Processing
 

@@ -12,17 +12,19 @@ This guide gives the order of work after the pictures and sound exist: joining s
 
 ### Plate Preparation
 
-**Use for:** clean footage for tracking, compositing or editing; also photo retouching.
+**Use for:** clean footage for tracking, compositing or editing.
 
 1. List what must go: wires, markers, rigs, crew or the original subject.
-2. Build a clean background from an empty take, neighboring frames or paint.
-3. Paint one complete key frame; approve it.
-4. Carry the repair to neighboring frames by tracking; repaint where it stops fitting.
-5. Fix flicker, unwanted shake and color shifts.
-6. Match the grain of the original.
-7. Check for shimmer at full speed; hand over the clean plate before any replacement is added.
+2. Build a clean background from an empty take; where none exists, merge the unobstructed parts of several frames.
+3. Hold the area still by stabilizing it, or track the repair into place.
+4. Paint one frame; carry the repair to the others with the tracked motion.
+5. Restore the original motion if the area was stabilized.
+6. Remove flicker; match the grain of the original.
+7. Play the shot at full speed; correct what still moves or shimmers.
 
-**Watch for:** traces of the old element, whose outline would limit the new one.
+**Watch for:** paint made separately on every frame, which flickers when the shot plays.
+
+**Source:** [Techniques for removing wires](https://www.fxguide.com/fxfeatured/the_art_of_wire_removal/), [Compositing software user guide](https://thefoundry.s3.amazonaws.com/products/nuke/releases/17.1v3/Nuke17.1v3_UserGuide.pdf)
 
 ### Matchmove Integration
 
@@ -113,18 +115,17 @@ This guide gives the order of work after the pictures and sound exist: joining s
 
 ### Effects Compositing
 
-**Use for:** energy beams, muzzle flashes, trails, dissolves and added weather; also motion graphics and interface effects.
+**Use for:** energy beams, magic, trails and other invented effects around filmed performers.
 
-1. Block the timing of the effect with simple shapes; approve it.
-2. Track the camera and the objects; prepare a clean plate for anything that vanishes.
-3. Isolate the source, or draw its bright core.
-4. Break the edge with moving noise; animate one threshold for a dissolve.
-5. Add tight, medium and wide glows in turn.
-6. Generate trails from the tracked object, fading with age; place rain or snow at several depths.
-7. Light, wet or shade the surroundings on the same frames.
-8. Toggle each layer; keep every control separate.
+1. Block the scale and motion of the effect in concept art and previsualization; use them to guide the shoot.
+2. Track the camera, the performers and the set, so that the effect can move with them and light them.
+3. Build the base shape of the effect; approve it.
+4. Add secondary elements driven by its motion, such as particles, dust or flames.
+5. Light it from the reference recorded on set; add the light that the effect itself casts.
+6. Render depth layers as separate passes.
+7. Test the layers in a rough composite; then finish the final one.
 
-**Watch for:** rain without wet ground, spray, droplets and haze reads as an overlay.
+**Source:** [Making a magic effect step by step](https://beforesandafters.com/2021/05/05/step-by-step-making-magic-for-a-discovery-of-witches/), [Making a magic blast](https://beforesandafters.com/2021/03/24/how-to-make-a-magic-witch-blast/)
 
 ### Split-Screen Compositing
 
@@ -161,39 +162,44 @@ This guide gives the order of work after the pictures and sound exist: joining s
 
 **Use for:** partial sets, stages and rooms continued by digital or painted scenery.
 
-1. Design the whole place; end the built part on a natural edge or behind foreground objects.
-2. Build only what performers touch or stand on; put it on a motion base if it must move.
-3. Film the set; scan it and record its light.
-4. Solve the camera; extract the performers.
-5. Fill the middle distance with 3D models.
-6. Fill the far distance with painted scenery or camera-facing cards of real moving subjects.
-7. Match haze, focus and grain across the join.
+1. Choose where the real set ends and the digital one begins; keep as many real elements as possible.
+2. Film the set; scan it.
+3. Use the scan as the base of a rough layout; approve the layout.
+4. Build 3D models where the scenery is close or the camera moves far.
+5. Project paintings onto simple geometry, or place them on flat cards, for the distance.
+6. Add moving elements, such as water, haze and people.
+7. Light, render and composite; show the shot for approval while it can still change.
+
+**Source:** [Building digital environments](https://beforesandafters.com/2021/01/28/building-vfx-environments-get-these-pro-tips-from-hybride/), [Extending the sets of a period series](https://www.fxguide.com/fxfeatured/brainstorming-more-vfx-on-boardwalk-empire/)
 
 ### Digital Augmentation
 
-**Use for:** a puppet, makeup, model or prop that works on camera except for a few features.
+**Use for:** a puppet, makeup or prop that works on camera except for a few features.
 
-1. Approve one physical master; decide what it cannot do.
-2. Film the real object doing everything it can do well.
-3. Scan it in the same finish.
-4. Track the scan to the footage.
-5. Animate only the missing part, or warp the real pixels through the tracked mesh.
-6. Render the changed area together with its immediate surroundings.
-7. Place the blend in a quiet area away from the visible seam.
-8. Compare with the original frame by frame; restore every real area that still works.
+1. Decide what the real object cannot do; build and film the rest for real, with tracking markers.
+2. Scan the object; record the light on set.
+3. Test its range of motion; keep the digital version within the same limits.
+4. Track the footage; match the digital version to it.
+5. Light and render the digital parts from the recorded light.
+6. Remove the markers; prepare the edges for the blend.
+7. Composite over the original; keep every real feature and highlight that still works.
+
+**Source:** [Adding digital parts to a made-up face](https://beforesandafters.com/2021/03/26/what-it-takes-to-make-visions-face/), [Mixing a puppet with its digital version](https://beforesandafters.com/2024/04/29/heres-how-practical-slimer-puppetry-was-mixed-with-cg-for-ghostbusters-frozen-empire/)
 
 ### Stand-In Replacement
 
-**Use for:** creatures, vehicles and props represented on set by something cheap; also mixed-reality products.
+**Use for:** creatures and other digital characters represented on set by something cheap.
 
-1. Approve the size and behavior of the digital object.
-2. Build a stand-in to those measurements; pad it if performers fight or hold it.
-3. Film real contact, light and dust with the stand-in; film a clean plate.
-4. Track the stand-in; keep its timing and weight.
-5. Cover it with the digital version, or remove it and restore the background.
-6. Match pose, light and lens exactly where real and digital versions meet.
-7. Cross-fade during movement when a real object turns digital in midshot.
-8. Return to untouched footage at the ends where the shot permits.
+1. Fix the size of the digital character early; test it on set with flat cutouts.
+2. Build a stand-in to that size, or slightly smaller, so that the digital version covers it; pad one for stunts.
+3. Rehearse with the stand-in to set eyelines, timing and contact.
+4. Film a pass with the stand-in; use separate weighted or furry pieces where performers touch the character.
+5. Repeat the shot without the stand-in; film a clean plate.
+6. Cover the stand-in with the digital version, or paint it out.
+
+**Watch for:** colored light that the stand-in reflects onto performers and set.
+
+**Source:** [Stand-ins for a giant digital dog](https://beforesandafters.com/2021/12/01/behind-the-stuffies-and-stand-ins-used-to-make-clifford-the-big-red-dog/), [Puppet stand-ins on set](https://beforesandafters.com/2020/07/20/behind-the-scenes-with-the-on-set-stand-ins-in-his-dark-materials/)
 
 ## Performance Replacement
 
@@ -215,44 +221,48 @@ This guide gives the order of work after the pictures and sound exist: joining s
 
 ### Body Replacement
 
-**Use for:** a missing limb, altered body, suited character or a different person in a finished shot.
+**Use for:** a missing limb, altered body or suited character.
 
 1. Obtain consent and clear rights as in [Face Replacement](#face-replacement).
-2. Scan the performer; mark the clothing or use a tracking suit.
-3. Film any contact for real; shoot a clean plate and witness views.
-4. Lock the edit; solve the camera and track the body.
-5. Remove the original part and restore the background.
-6. Rebuild the replacement back past a natural joint, or cut out the new performer.
-7. Render the touched surfaces too, with their shadows and dents.
-8. Refine the edges; match color, focus, blur and grain.
-9. Check the join frame by frame.
+2. Scan the performer in the final costume; mark the part to be replaced, for example with a solid color.
+3. Film the performance with witness cameras; film a clean plate of every take.
+4. Track the camera and the body.
+5. Restore the background behind the removed part; paint a key frame and carry it with the camera motion.
+6. Cut out the objects in front of that part; put them back over the repair.
+7. Fit, light and render the replacement.
+8. Composite with soft edges.
+
+**Source:** [Making a partly digital robot](https://www.fxguide.com/fxfeatured/ex-machina-the-making-of-ava/), [Removing the legs of a performer](https://beforesandafters.com/2024/07/08/erasing-lieutenant-dans-legs-from-the-point-of-view-of-a-digital-artist-on-forrest-gump/)
 
 ### Digital Re-Aging
 
-**Use for:** de-aging or aging one role across many years; also missing-person images, exhibitions and character studies.
+**Use for:** de-aging or aging one role across many years.
 
-1. Obtain the person's consent, or that of an authorized representative; clear every source image.
-2. Collect dated reference; group it by age, angle and light.
-3. Rebuild the person at an age with good reference.
-4. Verify the likeness beside the reference, still and moving.
-5. Change the approved version to the target age: bone support, volume, skin, hair, then movement.
-6. Track and composite it, or apply a re-aging model through a controlled mask.
-7. Check that the performance and age stay consistent across the sequence.
+1. Obtain the [informed consent](https://www.sagaftra.org/sites/default/files/sa_documents/DigitalReplicas.pdf) of the performer or of the estate.
+2. Collect dated reference; sort it by age, angle and light.
+3. Test the method by recreating a known shot from the target age.
+4. Scan the face and its expressions; build a present-day version and one at the target age.
+5. Film the performance with extra cameras that help to track the head.
+6. Match the present-day version to the performance first; then transfer the motion to the target age.
+7. Compare the result with reference from the same angle, and beside the original take.
+8. Blend, light and composite; treat the hands and other visible skin too.
 
-**Watch for:** an investigative or historical image is an estimate; label it as such.
+**Source:** [Methods for de-aging a lead actor](https://beforesandafters.com/2024/01/14/heres-the-different-tech-and-artistry-industrial-light-magic-employed-to-de-age-harrison-ford-for-indiana-jones-and-the-dial-of-destiny/), [De-aging without markers](https://www.fxguide.com/fxfeatured/de-aging-the-irishman/)
 
 ### Digital Makeup
 
-**Use for:** blemish repair, wounds, tattoos and continuity fixes on a moving face or product.
+**Use for:** aging, wounds, tattoos and repairs on a moving face.
 
-1. Obtain the performer's consent to the change; confirm any contract limits.
-2. Track a 3D model to the moving surface.
-3. Project the footage onto the model; unwrap it into a stable texture.
-4. Retouch one approved frame in that texture space.
-5. Extend the repair across the shot; add frames where expression or light changes.
-6. Project it back through the camera.
-7. Blend it over the original; restore pores, highlights and grain.
-8. Review in motion for swimming and lost expression.
+1. Obtain the [informed consent](https://www.sagaftra.org/sites/default/files/sa_documents/DigitalReplicas.pdf) of the performer.
+2. Place tracking dots where the change needs them; film the performance.
+3. Film a double in the same position as a reference for light and skin texture.
+4. Develop the look; approve it.
+5. Track the face, or compute the motion of its pixels (motion vectors).
+6. Paint one reference frame; carry the paint through the shot with that motion.
+7. Paint a new reference frame where the carried paint drifts or softens.
+8. Composite over the original; keep its expression lines and highlights.
+
+**Source:** [Aging an actor with digital makeup](https://beforesandafters.com/2019/05/15/ageing-captain-america-endgame-digital-make-up/), [Carrying paint with motion vectors](https://beforesandafters.com/2020/07/28/everything-you-wanted-to-know-about-the-history-of-nukes-smart-vectors/)
 
 ### Visual Dubbing
 
@@ -302,14 +312,16 @@ This guide gives the order of work after the pictures and sound exist: joining s
 
 ### Retiming
 
-**Use for:** slow motion, speed ramps and frame-rate conversion for film, sport and game capture.
+**Use for:** slow motion, speed ramps and frame-rate conversion.
 
-1. Fix the delivery frame rate; capture at a higher rate where the slowdown is planned.
+1. Capture at a higher frame rate where the slowdown is planned.
 2. Set the speed curve; preview it with simple frame blending.
-3. Generate the in-between frames from motion estimation (optical flow), at least as many as the slowest part needs.
-4. Repair torn edges, crossing limbs and repeated patterns.
-5. Rebuild motion blur for the final speed.
-6. Retime tracking data, simulation and sound with the same curve; play it all in the cut.
+3. Generate the in-between frames from motion estimation (optical flow).
+4. Separate foreground from background with a matte where pixels drag between them.
+5. Set the shutter time to rebuild motion blur for the final speed.
+6. When the edit changes the speed of an effects shot, retime its [stored simulation](https://beforesandafters.com/2021/03/24/how-to-make-a-magic-witch-blast/) as well.
+
+**Source:** [How optical flow is used](https://www.fxguide.com/fxfeatured/art_of_optical_flow/), [Retiming tool reference](https://learn.foundry.com/nuke/content/reference_guide/time_nodes/kronos.html)
 
 ### Day for Night
 
@@ -324,17 +336,17 @@ This guide gives the order of work after the pictures and sound exist: joining s
 
 ### Period Look
 
-**Use for:** work that must look as if it came from an earlier medium or a specific style; also games with a retro style.
+**Use for:** work that must look as if it came from an earlier medium; also games with a retro style.
 
-1. Collect many authentic examples; name the repeated, measurable traits.
-2. Find out how the originals were made and what limited their makers.
-3. Turn those limits into approved rules for lens, light, movement, color and effects.
-4. Capture clean at high quality, inside those rules.
-5. Do all tracking, compositing and paint on the clean material.
-6. Pass the combined picture once through the real old medium, or through an accurate simulation of it.
-7. Compare with the examples; correct the rules before adding more wear.
+1. Collect and sort authentic examples, including the original equipment or media.
+2. Find out what limited the originals; turn those limits into rules, such as a fixed pixel grid.
+3. Test the look early on the largest screen that will show it.
+4. Make the work inside those rules.
+5. Finish the picture clean; raise contrast and sharpness if the old medium will soften them.
+6. Record the finished picture onto the real medium and capture it back; for pixel art, enlarge it without smoothing.
+7. Repeat the pass with other settings; choose the best result.
 
-**Watch for:** the damage belongs to the whole finished picture; elements degraded one by one do not match.
+**Source:** [Recording a finished sequence to videotape](https://beforesandafters.com/2026/12/29/a-graphic-opening-in-vhs/), [Recreating old game graphics](https://beforesandafters.com/2023/05/23/how-turning-off-the-rasterize-button-helped-make-the-tetris-retro-pixel-art-scenes-possible/)
 
 ### Film Restoration
 
