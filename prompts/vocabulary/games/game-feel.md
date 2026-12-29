@@ -34,7 +34,9 @@
 
 - Hitstop / freeze frames (only the two fighters stop for a moment on a hit vs. the whole game stops; some players use both words for the same thing)
 - Impact frame (a stark, often one-color picture shown for a split second on a hit, while hitstop only pauses the fighters; at most three flashes a second)
+- Delayed result of a strike (nothing happens for a short beat after a fast cut, then the target splits; set the length of that beat separately from the hit effect)
 - Impact feedback vs. hit confirm (whatever is struck answers at once with a jolt, mark, or sound vs. a fighting-game player checks that a hit landed before following it up)
+- Damage states / destruction stages (an object looks cracked, then broken, before it is gone, so every hit counts and players see how much it can still take)
 - Directional recoil
 - Reaction force (whatever strikes, fires, or pushes is pushed back equally hard; on a hit, jolt the attacker's blade and shoulder, not only the target)
 - Juice (constant, generous feedback to what the player does)

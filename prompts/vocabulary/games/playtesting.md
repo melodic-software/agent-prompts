@@ -10,7 +10,7 @@
 - Theater preview (a public performance before the official opening, while the show is still being changed)
 - Blind first-time user playtesting (zero-hint observation)
 - Moderated think-aloud playtest sessions
-- Single-exposure fresh-tester pools (first-impression validation)
+- Kleenex test / single-exposure fresh-tester pools (first-impression validation: each tester plays once, unaided; note where you want to step in)
 - Longitudinal multi-session retention playtests
 - Focused combat, economy, and difficulty tuning sessions
 - Accessibility playtesting with disabled players

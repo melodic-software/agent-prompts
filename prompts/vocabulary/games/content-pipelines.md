@@ -8,6 +8,7 @@
 - Plug-in vs. standalone tool (runs inside a host program people already use and cannot work without it vs. runs by itself, as one more program to open)
 - Production pipeline (each stage with its tool and the file it hands on; where two tools share no format, a converter is needed)
 - Glue code (code that only joins tools not built to work together; a lot of it ties you to their quirks, so put the tools behind one common interface)
+- Round trip / round-tripping (a file goes to another tool and comes back; each crossing takes time and can lose data, so test one asset there and back first)
 - Share-from-first-use tools (a tool another project could use is built in its shared home at once, with no trace of the project that needed it first)
 - Lightweight vs. full production pipeline (a short chain of ready-made tools vs. the heavy chain built for hard work; simple jobs should not carry the heavy chain's cost)
 - Bespoke / one-off vs. reusable (made for one use vs. built to serve many; how widely it will be used decides how robust to make it and how much time to spend)

@@ -17,7 +17,7 @@
 - Cour and jardin (French names for stage left and stage right that never depend on the viewer)
 - Wings and masking (hidden space at both sides where people wait to enter; drapes or scenery that hide what the audience should not see)
 - Sight line in a theater (a line from the outermost seats, showing how much of the stage they can see)
-- Fourth wall (the imaginary wall between stage and audience; characters act as if nobody watches)
+- Fourth wall vs. breaking the fourth wall (an imaginary wall between stage and audience; characters act as if nobody watches vs. address the audience)
 - Levels and spike marks (raised platforms at different heights; marks on the floor for furniture and scenery)
 - Marking out / taping out (the floor plan of a set or room is taped at full size on a bare floor, to rehearse and judge the real distances before it is built)
 
@@ -50,6 +50,7 @@
 - Pepper's ghost (an angled clear pane mirrors a hidden, lit figure into the scene; it only adds light, so black vanishes; often miscalled a hologram)
 - Tracking vs. cue only in light cues (each cue stores only what changes, so an edit carries on, vs. an edit that leaves later cues as they were)
 - Block in light cues (a mark that stops earlier edits from changing this cue and those after it)
+- DMX512 (the standard signal for stage lights: 512 numbered channels, each 0 to 255; it does not check for errors, so keep dangerous effects off it)
 
 ## Performance Traditions
 
@@ -57,4 +58,5 @@
 - Rod puppet vs. marionette (held up and steered by rods, mostly from below, vs. hung on strings from above, so that its limbs swing like pendulums)
 - Visible puppeteer and shared breath (in plain sight, but the audience agrees to overlook the person; several puppeteers move on one breath, that of the puppet)
 - Whiteface and auguste (a clown pair: one elegant and serious, one comic who gets it wrong)
+- Slapstick vs. physical comedy (exaggerated, exactly timed blows and mishaps vs. all humor made with the body, not words; cause and result must be easy to see)
 - Mie (a Kabuki pose struck and frozen at the height of feeling)

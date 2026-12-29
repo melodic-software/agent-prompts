@@ -17,6 +17,7 @@
 - One-to-two frame monochrome impact flashes (high-contrast hit bursts)
 - Rotoscoping (tracing drawings over filmed movement, frame by frame, for lifelike motion)
 - Drawing over a 3D reference (a vehicle or machine that is hard to draw as it turns is modeled first, then traced frame by frame, so that its perspective holds)
+- Hybrid animation / 2D-3D integration (rigid things that turn, such as vehicles, are 3D models shaded to look drawn, while expressive characters stay hand-drawn)
 - Limited animation economy (held bodies with animated mouth and eye overlays)
 - Pencil mileage (the number of lines in a design; all are redrawn in every new drawing, so each line that is not needed adds work throughout)
 - Silhouette-first rough-pass blocking before cleanup and ink
@@ -24,6 +25,7 @@
 - Extreme (the drawing where a movement reaches its farthest point; many call any key pose that, so ask which is meant)
 - Mixed ones and twos / frame-rate modulation (ones, twos, threes, and holds inside one motion; the second name is a critic's)
 - Apparent motion (the brain sees movement in a row of still pictures; "persistence of vision" is the popular but disproved explanation)
+- Flicker fusion threshold (light flashing faster than about 50 to 60 times a second, more if bright, looks steady; swapping two pictures each frame at 60 fps gives 30)
 - Smoothness threshold vs. strobing (lowest poses per second still looking smooth, rising with speed, vs. a shape no longer overlapping its prior frame so separate images show)
 - Strobing on twos against a pan (a figure held two frames slips and jitters while the background moves every frame; put it on ones or, if it stands still, pan it too)
 - Line test / pencil test (plain drawings played at speed to judge movement before color)
@@ -32,6 +34,7 @@
 ## 2D Puppet Rigging
 
 - 2D skeletal cutout puppet hierarchies (layered limb parts)
+- Cutout animation (flat pieces from drawings or sliced photos are moved, turned, and scaled; for a brief transformation, test this before building a 3D model)
 - Slot-attachment swapping (weapons, hands, facial expressions)
 - Cosmetic skin packs sharing one canonical 2D rig topology
 - 2D free-form deformation / FFD mesh cages

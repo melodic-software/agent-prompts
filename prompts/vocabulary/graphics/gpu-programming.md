@@ -49,7 +49,7 @@
 - Explicit texture-gradient and explicit-LOD sampling in non-uniform control flow
 - Half-precision `fp16` vs. `fp32` shader arithmetic (doubled ALU throughput and lower VGPR register pressure vs. precision and overflow hazards)
 - Static vs. dynamic shader branching and wave divergence (compile-time variant elimination vs. runtime SIMD lane masking and loop scalarization)
-- Fast-math reassociation, `NaN`/`Inf` propagation, and denormal-flush hazards
+- Fast-math reassociation, `NaN`/`Inf` propagation, and denormal-flush hazards (one invalid result, as from dividing by zero, spreads as black or white pixels; fix its source, as fast math may drop checks for it)
 - Invariant position outputs via `invariant` qualifier (preventing multi-pass Z-fighting)
 - Bit-packing and octahedral normal encoding for compact buffer bandwidth
 

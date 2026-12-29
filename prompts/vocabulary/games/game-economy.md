@@ -10,7 +10,8 @@
 - Order-book and auction price-discovery mechanics
 - Soft currency vs. hard currency vs. specialized tokens
 - Inflation, deflation, and currency-velocity tracking
-- Mudflation and power-creep decay controls
+- Time price (what a thing costs in time needed to earn it; put every item and reward in minutes of play, so that different currencies compare)
+- Mudflation and power-creep decay controls (old goods lose value as new ones flow in, or as each release outdoes the last; plan limits and costs early)
 - Wealth-concentration Gini monitoring and luxury sinks
 - Item durability, repair, and upkeep drains
 - Structure decay upkeep drains (anti-clutter territory maintenance)
@@ -71,6 +72,7 @@
 - Transparent drop-rate odds disclosure
 - Direct-purchase clarity over opaque randomized boxes
 - Anti-FOMO non-expiring reward tracks
+- Artificial scarcity (a limit on goods that could be copied freely; mark for each whether it serves play or only pressure to buy)
 - Single-currency pricing legibility (no obscured bundle math)
 - Spending caps, purchase confirmation, and minor safeguards
 - Free-to-play progression parity (zero artificial paywalls)

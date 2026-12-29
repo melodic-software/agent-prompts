@@ -41,7 +41,15 @@
 ## Visual Craft Audits
 
 - Tell / giveaway (a small detail that exposes a fake, such as a strap melting into a shirt; search the background too, not only the subject)
+- Webbing in a cut-out (the mask closes small gaps between fingers, hair strands, or chair legs, so old background stays there; check that each gap is open)
+- Archviz look (evenly clean, sharp, and empty, like an architect's presentation render; add wear, clutter, people, and uneven light so it seems lived in)
+- Countable-detail check (count a fixed feature, such as seams, buttons, or fingers, in each picture; a count that differs with nothing hidden is a fault)
 - Shadow consistency (draw lines from shadows through the parts casting them; under one sun or lamp they meet at one point or run parallel; eyes often miss errors)
+- Specular highlight consistency (a highlight mirrors its lamp, so place, shape, and color hint at the light; if two objects disagree, one may be pasted in)
+- Reflection consistency (each mirror, window, or wet floor must show an added or replaced thing from its own flipped view; list every shiny surface and check it)
+- Image forensics / tamper check (grain, compression blocks, light, or perspective that disagree within a picture hint at an edit; try it on your composites)
+- Scale check against a known object (from a thing of known size equally far away, work out how tall people and doors are; absurd answers expose a fake or error)
+- Vanishing-point check (extend edges that are parallel in reality; each set must meet in one point or stay parallel; generated pictures often fail)
 - Visual-diff inspection modes (curtain swipe, onion-skin overlay, alternating blink/flicker, difference heatmap)
 - Pixel snapping and sub-pixel alignment audit
 - Border and concentric-radius consistency audit

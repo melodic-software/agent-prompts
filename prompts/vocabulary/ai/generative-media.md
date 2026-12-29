@@ -4,6 +4,7 @@
 
 - Pixel-space vs. latent-space diffusion and VAE latent compression
 - VAE channel capacity, fine-detail artifacts, and tiled decoding
+- Latent space and learned prior (a compact learned space where similar things lie close together, and a learned sense of what is likely; staying near both limits odd results)
 - Flow matching and rectified-flow straight ODE velocity trajectories
 - U-Net vs. Diffusion Transformer denoising backbones (convolutional vs. DiT / MMDiT)
 - Noise schedules (linear, cosine, log-SNR, resolution-shifted steps)
@@ -40,9 +41,11 @@
 - Spatiotemporal video synthesis (3D causal VAEs, temporal attention)
 - Text-to-video vs. image-to-video vs. video-to-video (from words alone vs. a still that sets the look, so describe the motion, vs. footage that gets a new look but keeps its layout and movement)
 - Temporal coherence / temporal consistency vs. identity persistence (neighboring frames agree, with no flicker, vs. a face stays the same person all through; judge in motion, and check the physics too)
+- Morphing vs. identity drift (limbs or overlapping subjects melt together or change shape vs. a face, outfit, or product slowly loses its own details; check crossings)
 - Cross-shot consistency / multi-shot consistency (people, places, and props change when shots are generated alone; feed the same approved references and descriptions into every one)
 - Motion-trajectory, optical-flow, and explicit camera-path conditioning
 - Motion transfer (filmed acting, the driving video, moves a character in a still picture; act instead of describing, and check the start pose the tool needs)
+- Face swap vs. face reenactment (another person's face is laid onto a filmed performance vs. a face stays the same but copies someone else's expressions)
 - First-and-last-frame video / keyframe interpolation vs. video extension (the model fills in movement between two approved stills vs. continues a clip past its end; repeated extension can drift)
 
 ## Neural Audio Synthesis
@@ -67,6 +70,7 @@
 - Vision-language model / VLM (answers questions about pictures or video in words; good for captions and first checks; it can miss small details, so give it close crops)
 - Video quality evaluation (FVD, temporal flicker, motion smoothness)
 - Object permanence test / disappear-and-reappear test (hide a thing, or turn the camera away and back; if it returns changed for no reason, the model does not remember the scene)
+- Geometric consistency / 3D consistency (rigid things keep one shape and correct perspective as the view moves; generated pictures often fail, so take no measurements from them)
 - Conservation of mass (matter can move, mix, or change form, but its total amount stays the same; generated video often breaks this, so compare amounts over time)
 - Audio generation metrics (FAD, speaker similarity, speech WER)
 - Artifact triage (check the weak spots: hands, teeth, lettering, shadows, reflections, unworkable objects, and extra faces on 3D heads, the Janus problem)

@@ -12,10 +12,11 @@
 - Importance sampling / Multiple Importance Sampling / MIS
 - Low-discrepancy sequences (Sobol, Halton, stratified, Owen scrambling)
 - Next-event estimation / NEE
-- Russian roulette
+- Russian roulette and bounce limit / ray depth (weak light paths end at random vs. all end after a set number of bounces; if glass turns black, raise the transmission limit)
 - Resampled importance sampling / RIS
 - ReSTIR DI / GI and stochastic many-light sampling
 - Path guiding (learned directional sampling distributions)
+- Photon mapping and light tracing (paths start at the lamps, and photon mapping stores them for a camera pass; finds light focused by glass or water that is otherwise noisy)
 - Spectral path tracing (wavelength-sampled dispersion and fluorescence)
 - Nested dielectrics (IOR priority stack for overlapping refractive media)
 - Ray differentials (propagated ray footprints for texture filtering)
@@ -27,13 +28,14 @@
 - Direct lighting
 - Shading terminator (the border on a rounded surface where the lit side turns into the dark side)
 - Three-point lighting (a key light sets direction and shadows, a weaker fill brightens the shadows, a rim light from behind parts the subject from the background)
-- Motivated lighting
+- Motivated lighting (every light needs a believable source; a surface brighter than the window or sky that lights it gives away a hidden lamp)
 - Directional light vs. point light (parallel rays of constant strength, for the sun, vs. rays that spread and fade, for a lamp; seen from above, only lamp shadows fan out)
 - Area lights (LTC / linearly transformed cosines)
 - Photometric lights / IES profiles
 - Physical light units (lamps in lumens or candela, sunlight in lux, so real values can be reused; set camera exposure to match or the picture turns white or black)
 - Tiled / clustered lighting
 - Light linking / lighting channels / light layers (a lamp lights only chosen objects, such as a rim light on the character but not the wall; shadow linking picks what blocks the lamp)
+- Per-light diffuse and specular control (each lamp's matte and shiny effect is scaled alone, which is not physical; a fill light without shine leaves no telltale glint)
 - Emissive material / emission map (all or part of a surface shines in the dark; in game engines, lighting nearby things often needs global illumination; a halo needs bloom)
 
 ## Global Illumination
@@ -48,7 +50,7 @@
 - Dynamic surfel, voxel, and signed-distance-field GI (real-time multi-bounce indirect irradiance using surface caches without offline baking)
 - Voxel Cone Tracing / VCT for multi-bounce diffuse and glossy GI
 - Screen-space GI / SSGI
-- Light probes / spherical harmonics / SH / baked lightmaps
+- Light probes / spherical harmonics / SH / baked lightmaps (light stored in advance at points, as a few numbers per point, or on surfaces; too coarse for sharp reflections)
 - Lighting scenario (light baked in advance for one state, such as an hour of the day or lamps on, and switched while the game runs)
 - Pre-baked multi-direction ambient irradiance light-fields mixed dynamically for flickering canopy light inside interiors and cockpits
 - Constant ambient light vs. hemisphere light (one even light on every side vs. sky color from above and ground color from below; either looks flat without a main light)
@@ -69,7 +71,7 @@
 - Shadow cascade texel snapping and cascade blending (light-space quantization preventing shimmering edges and seam pops during camera translation)
 - Virtual shadow maps
 - Ray-traced shadows
-- PCF / PCSS soft shadows
+- Penumbra and PCF / PCSS soft shadows (the half-lit rim of a shadow widens with distance from the object; PCF blurs it evenly, PCSS widens it)
 - Contact shadow (dark shadow right where a thing touches its support; without it the thing seems to float; engines add it as a short-range extra shadow)
 - Distance field shadows (ray-marched mesh SDF soft penumbras from closest-approach occlusion ratios)
 - Shadow bias / acne / peter-panning / normal-offset bias
@@ -88,5 +90,5 @@
 - Screen-space reflections / SSR vs. ray-traced reflections (reuse what is already on screen, so hidden or off-screen things go missing, vs. trace rays to find them at higher cost)
 - Planar reflection (the scene drawn again, at extra cost, from a camera mirrored in a flat surface; a puddle shows a car's underside, not just a flipped picture)
 - Environment map / environment reflections (a stored picture of the place that shiny things mirror; without it metal looks too dark; with a wrong one a car in a tunnel mirrors the sky)
-- Reflection probes and parallax-corrected cubemaps (box-projected local environment reflections)
+- Reflection probes and parallax-corrected cubemaps (a box-projected local environment puts near walls in the right place; a plain cubemap treats all as far off)
 - Glossy reflections / hybrid reflections

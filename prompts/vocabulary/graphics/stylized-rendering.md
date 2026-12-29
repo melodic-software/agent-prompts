@@ -2,13 +2,13 @@
 
 ## Illustrative Shading
 
-- Cel / toon quantized irradiance bands
+- Cel / toon quantized irradiance bands (light falls in a few hard steps; several lamps can overbrighten or muddle them, so shade a figure from one key light)
 - 1D stepped diffuse ramp textures (artist-authored shadow terminators)
 - Half-Lambert and wrapped diffuse shading / wrap lighting (light reaches a little past the usual shadow edge, softening harsh shadow dropoff)
 - Gooch warm-to-cool technical and illustrative shading
 - Artistic shadow-line custom normal editing (sculpted face-shadow control)
 - Shadow-threshold SDF face masks (clean directional cast shapes)
-- Stylized Fresnel rim highlights (hard-edged or light-gated silhouettes)
+- Stylized Fresnel rim highlights / facing ratio (surfaces seen edge-on get brighter or more solid; cut hard or kept to the lit side; for ghosts, shields, or bubbles)
 - Stepped and anisotropic Kajiya-Kay hair specular bands
 - MatCap sphere-mapped view-space shading (material capture)
 - Unlit hand-painted diffuse with baked directional ambient gradients
@@ -49,6 +49,7 @@
 - Point-cloud rendering (separate dots mark the surfaces, with no polygons joining them)
 - Smooth voxel isosurface extraction (Marching Cubes / Dual Contouring)
 - Stepped 3D animation / 3D on twos (each pose lasts two or three of 24 frames a second, as a finished look, as in drawn work; figures can stutter if the camera moves smoothly)
+- Drawn face on a 3D head (eyes and mouth are pictures swapped on the surface, with see-through parts, so they can take any shape without bending the mesh)
 - Tilt-shift miniature diorama depth-of-field framing
 - Papercraft, cardboard-cutout, and folded-crease shading aesthetics
 - Monochrome, high-contrast noir, and selective spot-color grading
@@ -57,7 +58,7 @@
 ## Stylized World Readability
 
 - Normal-transferred foliage canopies (spherical / dome proxy normals)
-- Alpha-card painterly leaf clusters with view-facing billboarding
+- Foliage cards / alpha-card painterly leaf clusters with view-facing billboarding (leaf pictures on see-through planes; cheap, but flat up close and costly where they overlap)
 - Stylized toon water (depth-intersection foam rings and stepped caustics)
 - Planar stylized grass blades aligned with underlying terrain color
 - Gradient-mapped atmospheric distance fog (depth-color key framing)

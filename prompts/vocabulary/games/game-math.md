@@ -10,7 +10,7 @@
 - Parenting / parent constraint vs. position constraint (moves and turns with its carrier, like a sword in a hand, vs. follows its position but never turns with it, like the sky around a camera)
 - Normal-matrix inverse-transpose transformation
 - Degrees of freedom (the separate ways a thing can move: in 3D, a free solid body has three slides and three turns, a hinge one turn; lock the unwanted ones)
-- Euler / Tait-Bryan angles and gimbal lock
+- Euler / Tait-Bryan angles and gimbal lock (two of three turn axes line up, so a pan becomes a roll near straight up or down; use quaternions)
 - Unit quaternions and axis-angle rotation representation
 - Dual quaternions (rigid-transform interpolation without scale shear)
 - Quaternion SLERP vs. NLERP and shortest-arc hemisphere alignment
@@ -27,10 +27,12 @@
 - Closed-loop vs. open-loop control (measures the result and keeps correcting, as cruise control or a PID controller does, vs. never checks, so a disturbance goes uncorrected)
 - Quadratic and cubic Bézier curves (De Casteljau evaluation)
 - Cubic Hermite splines (position-and-tangent control)
-- Catmull-Rom and centripetal interpolating splines
+- Catmull-Rom and centripetal interpolating splines (a smooth curve through every given point; turns per-frame blade positions into an arc, not a polygon)
 - B-splines and NURBS curve evaluation
+- Spline / path following (a tube, road, or camera runs along a curve set by a few control points, so moving a point reshapes all that follows it)
 - Arc-length parameterization and constant-speed lookup sampling
 - Frenet-Serret and rotation-minimizing parallel-transport frames
+- Lissajous curve (a looping line drawn by two swings at right angles; their speed ratio sets the shape, so animate ratio or phase, not the line)
 - Bilinear, trilinear, and bicubic grid interpolation
 
 ## Analytic Geometry

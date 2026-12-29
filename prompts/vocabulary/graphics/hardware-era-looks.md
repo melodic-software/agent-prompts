@@ -44,6 +44,7 @@
 - Quad-based 32-bit console 3D (models from four-cornered pieces, mesh of empty dots in place of see-through surfaces)
 - Blurry-texture 64-bit console 3D (tiny textures stretched and smoothed by filtering, softened edges, steady corners, often fog)
 - Early 3D accelerator look (late 1990s PC: smoothly filtered, slightly blurry textures, see-through glows and smoke, colored light, fog)
+- Early computer-graphics look (1980s: mirror balls and hard shadows of Whitted-style ray tracing, flying chrome logos; to imitate it, omit soft shadows and bounced light)
 - Jaggies on console 3D (about 2000: many more polygons, but stair-stepped edges and interlacing artifacts on a television)
 - Two-screen handheld 3D (few polygons, hard bright little surface pictures, a gap between two pictures)
 - Standalone-headset 3D (light baked into the surfaces, few moving shadows, simple shapes, little flowing cloth)
@@ -60,6 +61,7 @@
 
 - Sprite flicker (figures blink when more of them stand in a row than the chip can show)
 - Raster bars / copper bars (horizontal bands of color changed from line to line, often animated; common in demos and older games)
+- Combing / interlaced look (moving edges split into lines like comb teeth when interlaced video is shown whole on a modern screen; to imitate it, add it last, at output)
 - Line scrolling (each screen line shifted by its own amount, so a flat picture ripples like water or a floor recedes into depth)
 - Sprite scaling (flat pictures drawn larger as they come nearer, rushing at the player)
 - Mode 7-style floor (one flat background rotated, scaled, and tilted line by line into ground up to the horizon; nothing on it has height)

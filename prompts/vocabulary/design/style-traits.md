@@ -54,6 +54,7 @@
 - Physically based materials / PBR look (each surface answers light as in life, so rough or polished metal, cloth, wet stone, and skin can be told apart by their shine)
 - Glossy surfaces (a white highlight spot or streak on every round thing above strong clean color)
 - Worn surfaces / weathering (edges rubbed bare, scratches, stains, and dirt gathered in the corners, placed where use would cause them)
+- Tool marks (adze, saw, hammer, and mold each leave their own traces; name the maker's tool for a surface instead of asking for general wear or noise)
 - Dense small detail (rivets, cables, cracks, and rubble leave no large area empty)
 - Supergraphics (oversized stripes, shapes, letters, or arrows across walls, floors, and ceilings, often wrapping corners and changing how the space reads)
 

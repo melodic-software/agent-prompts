@@ -3,6 +3,7 @@
 ## Pretraining Foundations
 
 - Inductive bias (assumptions built into a model before training, such as that nearby pixels belong together; good ones save data, wrong ones hurt results)
+- Loss function (the score of how wrong an answer is, which training lowers; a model learns only what it rewards, so score each kind of error that matters)
 - Compute-optimal vs. inference-optimal over-training scaling laws
 - Loss-to-downstream capability prediction and scaling-law extrapolation
 - Data-centric AI (improve the examples before the model's design: find where it fails, then fix wrong labels or add examples of exactly that case)
@@ -14,8 +15,10 @@
 - Sequence packing with cross-document attention masking
 - Positional-encoding context extension (RoPE scaling, YaRN, ALiBi)
 - Domain gap / domain shift (a model does worse where real use differs from its examples; a smaller set close to real use can beat a larger general one)
+- Data augmentation (examples are recolored, turned, cropped, or recombined at random as they load, so a small set teaches more; the right answer must still hold)
 - Synthetic data generation, verifier rejection sampling, and diversity
 - Synthetic training data from rendering (each picture comes with exact outlines, distances, and positions as its answers; vary the renders, and test on real pictures)
+- Domain randomization (light, materials, clutter, and camera vary at random within set ranges, so a model trained on renders copes with reality; log the seed)
 - Model-collapse prevention (human-data mixing and decay monitoring)
 
 ## Distributed Pretraining

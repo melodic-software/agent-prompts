@@ -14,6 +14,7 @@
 
 - Sequence of shots (several shots that belong together by place, time, or idea)
 - Key shot (one of the most important shots of a sequence, often a wide view; it is lit and approved first, and other shots start from its light setup)
+- Sequence lighting / master light rig (one approved light setup serves all shots of a scene, and each shot may change it only a little, so that the place looks the same)
 - Animation scene vs. shot vs. workspace (in some 2D pipelines a scene is one camera view, i.e. a live-action shot; a 3D workspace file holds one or many; confirm naming)
 - Cut in anime (one continuous shot, the unit in which work is handed out and counted)
 - Layout vs. final layout / layout finaling (initial shot staging of background, positions, and camera vs. post-animation camera, framing, and focus polish)

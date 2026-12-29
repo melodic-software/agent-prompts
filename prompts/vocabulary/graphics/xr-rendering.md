@@ -3,8 +3,10 @@
 ## Stereoscopic Pipeline
 
 - Binocular vs. monocular depth cues (the two eyes' differing views, which show nearby normal maps and picture cards as flat, vs. size, overlap, and shading, seen on any screen)
+- Native stereo vs. stereo conversion (shot or rendered once per eye vs. depth added later to one flat picture; check smoke, glass, and picture cards in both eyes)
 - Single-pass instanced and multi-view stereo rendering
 - Interpupillary distance / IPD and eye-separation scale fidelity
+- Head-coupled perspective / fish-tank VR (a flat screen seems deep when redrawn for one tracked viewer's eyes; a second viewer sees it bent)
 - Vergence-accommodation conflict mitigation
 - Stereo comfort depth budget (avoiding near-clip and extreme parallax strain)
 - Fixed and eye-tracked foveated rendering (peripheral shading-rate reduction)
@@ -57,6 +59,7 @@
 - Real-time environment depth occlusion (virtual objects behind real furniture)
 - Shadow catcher vs. occluder / holdout object (invisible copy of a real surface that shows only shadows cast on it, so added objects look grounded, vs. one that hides things behind it)
 - Scene-mesh reconstruction and semantic plane detection (walls, floors, tables)
+- Digital twin (a virtual copy fed by data from the real thing, to try risky changes on; list what must be true and what may be approximate)
 - Persistent world-locked spatial anchors and multi-user co-location
 - Real-world lighting and environmental reflection-probe estimation
 - Additive-display black-as-transparent contrast budgeting

@@ -40,16 +40,20 @@
 
 - Study from life / reference study (watch the real subject at length and note the few traits and movement habits that define it; then check the work against that list)
 - Real-world reference for invented things (study something real of similar size or build, such as an elephant for a huge monster, and carry over how it moves)
+- Dynamic similarity / Froude number (longer legs swing more slowly, and gaits match only if speed grows with the square root of leg length; give each size its own walk)
 - Motion study in serial photographs (one movement split into many still pictures, as Muybridge did with people and animals)
 - Stabilizing on the subject vs. the background (a point on the subject is held still to study its pose vs. a fixed point in the scenery to cancel camera movement and see the subject's path)
 - Live-action reference / video reference (the animator or a skilled performer is filmed with similar clothes, props, and space, to study weight, timing, and acting, not to trace)
 - Exaggeration / pushing the reference (poses, timing, or feeling are made stronger or clearer than in life or the footage; keep some things natural; one pushed alone may stand out)
 - Contact, down, passing, and up (the four poses that carry a walk: both feet on the ground, weight sinking, legs crossing, body highest)
+- Flare / landing flare (just before touchdown a flyer tilts up to trade speed for lift; without it, a landing looks like a glide that simply stops)
 - Blocking in stepped keys (each main pose is held until the next one, so that poses are judged before the movement between them)
 - Spline and polish passes (the computer fills in the movement between the poses, then arcs, offsets, and small details are refined)
 - Path of action vs. spacing (where a part travels vs. how far it moves in each frame; when one curve controls both, fast arcs go flat)
 - Motion path / arc tracking (the route of a hand, foot, or nose drawn over many frames, to find kinks)
+- Stray keyframe / rogue key (one leftover or misplaced key makes a body or camera hitch for a moment; look for spikes in the curves of its value and speed)
 - Twinning (both sides of the body mirror each other, which often looks lifeless)
+- Visible hand of the animator (movement too straight, even, or neat shows that someone placed it; vary the speed, bend the path, and wind up before big moves)
 
 ## Measuring Motion against a Video
 

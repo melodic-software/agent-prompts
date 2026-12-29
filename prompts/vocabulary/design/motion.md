@@ -3,11 +3,13 @@
 ## Functional Choreography
 
 - Functional animation (spatial continuity, causality, hierarchy)
+- Motion graphics / motion design (moving type, shapes, and symbols that explain or set a mood, not characters; brief them by what the viewer must learn)
 - Productive vs. expressive motion registers (calibrating kinetic energy to task frequency and tone)
 - Micro-interaction anatomy (trigger, rules, feedback, loops and modes)
 - Frequency-gated motion (less animation on high-frequency actions)
 - Standard duration scale
-- Choreography and tight stagger
+- Choreography and tight stagger (linked items start a small, set delay apart, so a chain reads as a sequence with a direction; tune the gap in milliseconds)
+- Paired elements / matched easing (two things that must move as one need the same start, duration, and easing curve, or they drift apart in the middle)
 - Choreography staging (parent-before-child reveal and exit-before-enter sequencing)
 - Asymmetric enter/exit duration
 - Focal guidance
@@ -25,6 +27,8 @@
 - Piecewise-linear easing curves (declarative multi-stop curves approximating springs and bounces)
 - Linear curves (continuous scrubbing, gesture progress, constant-speed loops, simple dissolves)
 - Seamless loop / perfect loop (all that moves, random wobble included, completes whole cycles; the last frame leads into the first without repeating it)
+- Loop point (the frame where a repeat jumps back to its start; hide it inside a movement or behind a passing object, with place and speed matching)
+- Loop variation (on some passes a small detail or the length of a pause changes, so a short cycle feels less mechanical and rewards a second look)
 
 ## Spatial Transitions
 

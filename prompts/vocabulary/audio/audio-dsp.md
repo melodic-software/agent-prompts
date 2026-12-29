@@ -6,7 +6,7 @@
 - Oversampling
 - Resampling / sample-rate conversion
 - Bit depth
-- Fixed-point vs. floating-point audio
+- Fixed-point vs. floating-point audio (a hard ceiling vs. room far above and below it; process in 32-bit float, reduce at export; an overloaded microphone still clips)
 - Quantization noise
 - TPDF dithering
 - Fast Fourier Transform / FFT and Short-Time Fourier Transform / STFT
@@ -53,6 +53,7 @@
 
 - Uncompressed PCM
 - Lossless vs. perceptual codecs (FLAC vs. AAC and Vorbis)
+- Lossy transcode / fake lossless (compressed sound saved in a lossless file stays damaged; a hard ceiling near 16 kHz in a spectrogram is a typical sign)
 - Psychoacoustic masking / MDCT subband coding
 - Gapless looping / encoder-delay priming compensation
 

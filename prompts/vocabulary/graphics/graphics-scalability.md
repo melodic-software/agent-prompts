@@ -14,6 +14,7 @@
 ## Quality Scalability Tiers
 
 - Structured scalability tier ladders (Off, Low, Medium, High, Ultra, Extreme)
+- Performance mode vs. quality mode (a game favors frame rate vs. resolution and detail; say which to protect before tuning, as one costs the other)
 - Shadow cascade resolution, draw distance, and soft-shadow sample count tiers
 - Volumetric fog, cloud, and light-shaft froxel resolution and ray-march step budgets
 - Reflection fidelity tiers (probe fallback, screen-space, hybrid ray-traced reflections)

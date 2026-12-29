@@ -63,7 +63,7 @@
 ## Surface Layering
 
 - Border vs. shadow separation
-- Layered elevation shadows
+- Layered elevation shadows (several soft, faint shadows stacked under one card or flat figure lift it off the page; higher things get wider, softer ones)
 - Inset top highlights (specular upper-edge rim for raised surfaces)
 - Elevation plane hierarchy (base, raised, floating, and modal scrim tiers)
 - Dividers vs. whitespace separation

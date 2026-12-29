@@ -53,3 +53,4 @@
 
 - Cosmetic vs. functional utility boundaries
 - Anti-farming and anti-gaming safeguards
+- Perverse incentive / cobra effect (a reward makes harmful behavior pay, as when people breed the pests that earn a bounty; look for the cheapest way to win it)

@@ -15,6 +15,7 @@
 - Virtual reference resolution and aspect-fit viewport scaling
 - Sub-texel mipmap bleeding suppression in 2D atlases
 - Premultiplied-alpha sprite compositing and edge-fringe hygiene
+- Transparency checkerboard (editors show empty pixels as gray and white squares; image generators may paint those squares in, so check for a real alpha channel)
 - Additive, multiply, and screen 2D blend-mode batching breaks
 
 ## Depth Layer Composition
@@ -37,6 +38,7 @@
 
 - 2D normal-mapped sprites (tangent-space directional and point shading)
 - 2D specular, roughness, and rim-light sprite masks
+- Fake rim light from an inner glow (a glow just inside a flat figure's outline, masked away except on the side facing the lamp, passes for an edge light)
 - Multiplicative ambient and colored lightmap compositing
 - 2D raycast visibility polygons (shadow-casting occluder segments)
 - Hard and soft penumbra 2D shadow-volume projection
@@ -46,7 +48,7 @@
 - Emissive sprite extraction and selective 2D bloom masks
 - Light-cookie projection and animated caustic overlays
 - Planar 2D water reflections with sine and noise ripple distortion
-- Projected drop shadows and sheared skew-sprite shadows
+- Drop shadow vs. projected shadow / sheared skew-sprite shadow (an even, offset copy makes a thing seem to float vs. a slanted one on the ground makes it stand; sharp at the contact, softer farther off)
 - Day-night ambient ramp tinting and palette-graded lighting
 
 ## GPU 2D Vector Path Rendering

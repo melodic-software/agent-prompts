@@ -69,6 +69,7 @@
 - Horizon leveling and automatic slope-pitch alignment
 - Wall-proximity nudge and corner-clipping prevention
 - Camera attractor / cue focus (a place that pulls the camera toward it when the player is near)
+- Through-the-lens camera control (say where on screen a subject should sit and how large; software then works out where the camera must stand and point)
 - Shot quality score (a program's rating of how clearly a camera sees its target; whether the shot is good is still for a person to judge)
 - Minimum shot duration vs. activation delay (an automatic camera must stay this long vs. waits this long before it switches to a new one)
 

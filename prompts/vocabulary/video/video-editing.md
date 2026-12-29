@@ -6,12 +6,12 @@
 - Cut milestones and approved cut (selects, assembly, rough, fine, picture lock; approved cut clears a version for named downstream use, not working cut or full lock)
 - Cut, three senses (sequence edit version, join point between shots, or removal request; confirm sense before altering a timeline)
 - Eye-trace continuity aligning focal landing zones across adjacent cuts
-- Pacing modulation and average shot length / ASL rhythmic control
+- Pacing modulation, air, and average shot length / ASL rhythmic control (vary how long shots run; where beats feel rushed, leave air: an empty pause)
 - Fast cutting vs. overcutting (short shots add energy vs. change before viewers can read them; if so, widen the view or hold each shot until its action is clear)
 - Reaction holds and cutting on emotional inflection over line ends
 - Parallel editing and crosscutting interleaving simultaneous threads
 - Structural paper edit and radio cut assembling dialogue spine first
-- Scene economy (entering late, exiting early, trimming dead air)
+- Scene economy / cutting shoe leather (entering late, exiting early, trimming dead air, and skipping footage of people only getting from place to place)
 - Screenings, notes-triage discipline, and cut-version branching
 - Cutting to performance (the cut follows the best acting, even when details do not match; one school of editing)
 
@@ -32,20 +32,21 @@
 - Dissolve, fade, and wipe (one shot melts into the next, sinks to or rises from a plain color, usually black, or is pushed out by a moving line)
 - Iris in / iris out (a round mask opens to begin a scene or closes to end it)
 - Superimposition / double exposure (two pictures lie over each other in one frame, each clearest where the other is dark; used for ghosts, visions, or one actor in two roles)
+- Split screen / multi-image screen (several pictures share the frame; line an inset up with the view to show the same spot at another time)
 - Holding an action vs. cutting away early (it is shown to its end so that viewers can feel it vs. left unfinished to push the story on)
 - Unbroken take as proof (a feat or product demo shown from start to finish without a cut is easier to believe; a cut at the key moment invites doubt)
 - Freeze frame (one frame is repeated so that the action seems to stop; it ends a story, stresses a moment, or gives time to name a person)
 - Montage sequence (a stretch of time told in a few short, typical pictures; not the same as montage as a theory)
 - Montage modes (metric, rhythmic, tonal, overtonal, intellectual)
-- Constructive editing (a scene is built only from details, with no view of the whole; viewers join them into one event, even if filmed at different places or times)
-- Cutaways, insert bridges, and B-roll concealing dialogue splice edits
+- Constructive editing vs. creative geography (an event built only from details, never seen whole, vs. separate places joined so they seem to be one)
+- Cutaways, insert bridges, and B-roll concealing dialogue splice edits (a brief look at something else also hides a mismatch, a swap, or an effect's limits)
 - Cutting around (a weak, costly, or impossible moment is left out; shots before and after it, or a reaction, let viewers fill the gap)
 - Audio pre-lap and sound bridges smoothing abrupt location transitions
-- Hard cut (a plain, instant change of shot; a jump cut also skips time within nearly the same view)
+- Hard cut vs. flash cut (a plain, instant change of shot; if the view barely changes, it is a jump cut, vs. a shot of a few frames, felt more than read)
 - Reaction shot (someone responds; often stronger than the event itself)
 - Pillow shot (a quiet view of a place or object between scenes, without the characters; what it means is disputed)
-- Pan and zoom on stills / Ken Burns effect (moving slowly across a still picture; perspective does not change)
-- Punch-in / reframing in post (the edit enlarges part of the picture for a tighter view or to crop out a flaw; detail softens unless the source has spare pixels)
+- Pan and zoom on stills / Ken Burns effect vs. 2.5D parallax move (a slow move over a still, perspective unchanged, vs. the still is cut into layers, holes filled, so near parts shift more)
+- Punch-in / reframing in post (the edit enlarges part of the picture to tighten or hide a flaw; detail softens without spare pixels; 360-degree video allows any angle)
 
 ## Non-Linear Editing (NLE) Mechanics
 
@@ -55,7 +56,7 @@
 - Dynamic J-K-L transport trimming and top-and-tail cut precision
 - Track locking, sync-lock propagation, and out-of-sync offset indicators
 - Multicam clip grouping and sync (timecode jam-sync, waveform, slate)
-- Retime vs. speed ramp (a clip is made faster, slower, or reversed in editing vs. its speed glides from one rate to another within a shot, to stress a moment)
+- Retime vs. speed ramp vs. time warp (one new speed, or reverse, vs. gliding between speeds to stress a moment vs. a curve shifting chosen moments, to sync two takes)
 - Nearest frame vs. frame blending vs. optical flow (at a new speed, frames repeat or drop, which stutters, vs. mix, which looks doubled, vs. are computed, which can warp where things cross)
 - Dual-system audio sync, bin taxonomy, metadata tags, and markers
 - Subclipping, pancake timeline assembly, and audition-stack alternates
@@ -65,7 +66,7 @@
 - Non-destructive edit timelines preserving camera-original masters intact
 - Adjustment layers and re-orderable procedural modifier effect stacks
 - Layer-stack timelines vs. directed-acyclic node-graph dataflow models
-- Track timeline vs. keyframe dopesheet vs. speed/value graph editors
+- Track timeline vs. keyframe dopesheet vs. speed/value graph editors (clips laid along time vs. a chart of when keys fall vs. curves, or F-curves, of value or speed; fix jerky or dull motion there)
 - Nested sequence / precomp vs. pre-render (clips or layers grouped as one; a change inside shows wherever it is used, vs. a saved movie or image files, fast but frozen until redone)
 - Offline proxy transcoding, online conform, and reconform (relinking proxies to masters and updating recuts while tracking invalidated VFX, color, and sound turnovers)
 - Frame rate and time base (distinguishing capture rate from edit playback rate and rational tick bases; mixed rates require explicit pull-down or retiming rules)

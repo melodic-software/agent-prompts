@@ -28,6 +28,7 @@
 ## Several People
 
 - Unison vs. canon in dance (the same movement at the same time vs. one after another)
+- Kaleidoscopic choreography / Busby Berkeley style (groups form moving symmetrical patterns made for the camera, often filmed from straight above)
 - Movement synchrony (how closely the movements of a group are linked in time; unison is its strictest form)
 - Viewpoints and kinesthetic response (a training method that names qualities of time and space for a group; an immediate reaction to a movement outside yourself)
 - Occlusion in staging (one person hides another from the watcher)

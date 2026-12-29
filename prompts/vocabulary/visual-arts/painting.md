@@ -15,7 +15,9 @@
 ## Form Delineation
 
 - Contour line vs. cross-contour line (follows the edges and inner ridges of a form vs. wraps around it and shows its volume)
+- Economy of line (as few marks as possible, each with a purpose; drop every line whose loss does not hurt the reading, in faces, icons, and diagrams)
 - Lost-and-found line (fades out and returns, so that the viewer completes the shape)
+- Suggested detail / indication (a few well-shaped marks let the mind complete leaves, waves, or bricks; save full detail for the focal point)
 - Hard edge vs. soft edge in paint (a sudden, crisp change between two areas vs. a gradual one that looks rounded, hazy, or far off)
 - Sfumato (very gradual changes of tone, without outlines, like smoke)
 - Foreshortening (something is drawn shorter because it points toward or away from us)
@@ -23,6 +25,7 @@
 ## Light on Form
 
 - Value scale (a row of gray steps from white to black, used to compare and limit lights and darks)
+- Shape from shading (the eye reads volume from light and dark, assuming light from above; painted shade can fake a form, but a moving light exposes it)
 - Form shadow vs. cast shadow (the object's own dark side vs. the shadow it throws onto something else)
 - Halftone in painting (a middle tone on the lit side; in printing, dots that imitate gray)
 - Core shadow vs. occlusion shadow (the dark band just past the edge of the light vs. the darkest spot, where surfaces touch)
@@ -48,6 +51,8 @@
 - Naturalism vs. expressionism (things shown close to how they look vs. shape and color bent to show a feeling)
 - Abstract art (works with shape, color, and mark instead of picturing visible things accurately)
 - Trompe l'oeil (a picture made to be taken for the real thing)
+- Anamorphosis / anamorphic illusion (a distorted picture that looks right only from one viewpoint or in a curved mirror; moving away reveals the trick)
+- Non finito (parts left rough or unfinished on purpose; in a game or film, such parts can show what is not yet known or remembered, and sharpen later)
 
 ## Critical Analysis
 

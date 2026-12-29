@@ -4,7 +4,7 @@
 
 - Containers vs. codecs
 - Video with alpha vs. packed alpha (the codec itself stores transparency vs. an ordinary video carries the mask as extra picture for a shader to apply)
-- Mezzanine editing codecs vs. delivery distribution codecs
+- Mezzanine editing codecs vs. delivery distribution codecs (large files that lose almost nothing between steps vs. small ones made once, at the end)
 - Elementary streams / multiplexing and demultiplexing
 - Chroma subsampling (4:4:4, 4:2:2, 4:2:0)
 - Color-matrix, primaries, and transfer signaling (CICP / NCLX)
@@ -30,7 +30,7 @@
 ## Perceptual Quality
 
 - Perceptual video quality metrics (VMAF, SSIM / MS-SSIM, PSNR)
-- Compression artifacts (blocking, ringing, mosquito noise)
+- Compression artifacts (blocking, ringing, mosquito noise; rain, sparks, and confetti break first, so test the busiest second at the final bitrate)
 - Temporal pumping / banding
 
 ## Adaptive Delivery
@@ -54,6 +54,7 @@
 - Presentation timestamps / PTS vs. decode timestamps / DTS
 - Timebase / clock drift compensation
 - Constant frame rate / CFR vs. variable frame rate / VFR
+- Interlaced vs. progressive video (each frame is two sets of alternating lines, often from different moments, vs. whole; deinterlace before masking)
 - Frame-rate conversion, 3:2 pulldown telecine, and deinterlacing
 
 ## Real-Time Transport

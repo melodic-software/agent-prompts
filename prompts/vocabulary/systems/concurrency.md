@@ -15,6 +15,7 @@
 - Async cancellation safety and drop-safety invariants
 - Work-stealing schedulers
 - Thread-per-core architecture
+- Domain decomposition and halo exchange (a big grid is cut into regions for many machines, which swap border values at every step, so no seam shows)
 
 ## Synchronization Primitives
 

@@ -4,6 +4,7 @@
 
 - Macro design (a few pages or one table that outline the whole game before full production; the details come later)
 - Iron triangle / triple constraint (scope, time, and cost pull on each other; say which is fixed and which may give, or quality pays for it)
+- Fixed price vs. time and materials (the maker carries extra cost, so define what counts as a change, vs. the client pays for hours and materials, delays too)
 - Work breakdown structure / WBS (the finished product, not the team, is split until each part, listed once, can be checked alone and given to one owner)
 - Problem decomposition / divide and conquer (a problem too hard to solve whole is split until each piece has a known method, then the answers are joined; a WBS splits the product)
 - Reduction to a known problem (restate the task as one already solved, such as finding the shortest route, and use its proven method instead of a homemade one)
@@ -21,6 +22,7 @@
 - Levels of done (one author's scale of how far a feature goes for now: judgeable, integrated, shippable, or polished; work may stop at any level)
 - Circuit breaker (timebox cap that halts runaway work for re-scoping rather than silently extending)
 - Scope creep / feature creep (unplanned extras keep coming in while date and budget stay; weigh each: refuse it, defer it, or pay with time, money, or a cut elsewhere)
+- Development hell (a project is reworked for years as its aim, audience, or leaders keep changing; set a date or test at which it ships, shrinks, or stops)
 - Frozen show (theater: from a set day before the opening, nothing in script, music, or stage is changed anymore; software calls it a freeze)
 
 ## Backlog Flow
@@ -53,6 +55,7 @@
 - Planning fallacy (people expect their own plan to run on time although they know that similar ones ran late)
 - Outside view / reference class (a guess from what similar projects really took, not from the plan itself)
 - Three-point estimation vs. PERT (optimistic, most-likely, pessimistic inputs for risk ranges vs. a fixed weighting rule; state distribution, weights, and historical basis)
+- Effort vs. duration (hours somebody must work vs. time from start to finish, unattended machine runs included; report both, since one hides the other)
 - Planning poker (everybody shows a guess at the same moment, then people explain, and the group guesses again)
 - Evidence-based scheduling (one maker's method: each person's old guesses, set against the real times, give a range of possible dates)
 

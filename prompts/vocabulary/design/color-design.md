@@ -5,7 +5,7 @@
 - Hue, chroma, and lightness
 - Tinted vs. achromatic neutrals (intentional hue undertone over flat gray)
 - Tints, shades, and tones
-- Additive vs. subtractive color mixing
+- Additive vs. subtractive color mixing (colored lights add up toward white vs. paints and inks absorb light, so mixes darken; add for glows, multiply for paint)
 - Perceptual color temperature (warm–cool hue polarity)
 - Monochromatic, analogous, complementary, split-complementary, and triadic harmony
 - 60–30–10 chromatic proportion (neutral, secondary, accent)

@@ -20,8 +20,10 @@
 
 - Max bone-influence capping per vertex (4-bone / 8-bone skinning budgets)
 - Skin-weight normalization and stray-influence pruning
+- Soft-to-rigid falloff (skin movement fades out before it meets armor or a shell, so its edge moves with the hard part; an abrupt change opens gaps or cuts through)
 - T-pose vs. A-pose canonical bind-pose ergonomics
 - Range-of-motion test / ROM sequence (a rig moves each joint to its limits to expose badly bending skin or clothes; an actor does the same to calibrate motion capture)
+- Blendshape interference / crosstalk (controls meant to be separate disturb each other, so moving one slider spoils another; remove the overlap or model the link on purpose)
 
 ## Collision Proxies
 
@@ -41,3 +43,4 @@
 - Open runtime asset interchange (glTF 2.0 binary and PBR extensions)
 - Layered scene-assembly interchange (OpenUSD composition arcs)
 - Geometry cache / point cache (each frame's finished shape, saved for fast replay, even in other programs, as in Alembic; holds no rig or simulation, so keep the source)
+- Baking a simulation to keyframes (run physics until one result looks right, then record it as editable keys; it replays the same every time but no longer reacts)

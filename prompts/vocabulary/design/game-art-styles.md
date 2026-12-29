@@ -49,6 +49,7 @@
 ## Kinds of Realism
 
 - Photorealism (true proportions, materials, light, and small faults; a still could pass for a photograph)
+- Hyperreal look / heightened reality (lifelike detail pushed past life in contrast, drama, or scale; hold one level throughout, or the odd part looks like an error)
 - Filmic look (lifelike scene as if shot with a real film camera: lens blur and distortion, film grain, wide frame, graded color)
 - Everyday life shown without glamour (ordinary faces and places, natural light, worn things)
 - Accurate copy of a real car, track, stadium, or city (measured, often by laser scan, and correct even where not pretty)

@@ -40,6 +40,7 @@
 - Content light level metadata (MaxCLL / MaxFALL)
 - HLG (ARIB STD-B67 / ITU-R BT.2100)
 - Diffuse white / HDR headroom
+- Middle gray (the agreed midtone, about 18 percent reflectance, against which exposure and materials are set, so parts made separately match)
 - Reference white calibration
 - Display-referred peak luminance
 

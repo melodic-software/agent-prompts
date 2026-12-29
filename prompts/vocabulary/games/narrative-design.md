@@ -4,7 +4,7 @@
 
 - Linear narrative spine
 - Branching narrative trees
-- Foldback / bottleneck structure (string-of-pearls)
+- Foldback / branch and bottleneck structure / string of pearls (paths split, then rejoin at shared key scenes, so choice stays wide but work limited)
 - Hub-and-spoke narrative progression
 - Parallel-tracks / faction-path narratives
 - Quality-based narrative / QBN and storylets
@@ -39,10 +39,13 @@
 - Story bible / show bible (a shared document that keeps characters, tone, and world consistent as writers join; also the name of a long selling document)
 - Canon vs. retcon (the official facts of a story world vs. a later change to facts already told; before making one, find every part that relies on the old fact)
 - Want vs. need (the goal a character pursues openly vs. what the character lacks without knowing it; some writers reject the split as a planning tool)
+- Visible character arc (one feature, such as hair, posture, or clothing, changes at story turning points; list each state among the assets)
 - Diegetic world rules and internal consistency
+- Living world (places and people go on while the player is away; after a time skip, state what each faction and character did meanwhile)
 - Extrapolation in worldbuilding (change a few facts of the real world, keep the rest, and work out what follows for daily life; otherwise the idea is only decoration)
 - Limitations over powers / Sanderson's second law (one writer's rule: what a power costs or cannot do interests people more than what it can do; never drop a limit just to solve the plot)
 - Tone pillars and narrative-design pillars
+- Tonal shift vs. tonal whiplash (a planned change of mood vs. an abrupt one that throws people out; name each mood and the point where it turns)
 - Narrative cadence across gameplay loops
 - Macro narrative prosody (alternating staccato dramatic intensity with legato reflective breathing room)
 
@@ -60,6 +63,7 @@
 
 - Quest state machines (undiscovered, active, failed, complete)
 - Branching quest objectives and alternate resolutions
+- Fetch quest (collect listed items and bring them back; dull unless each item has its own choice, danger, or story, so add one or cut the errand)
 - Sequence-breaking resilience and state recovery
 - Orphaned-quest and soft-lock prevention
 - Companion approval and relationship state graphs

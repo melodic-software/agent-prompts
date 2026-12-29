@@ -7,7 +7,7 @@ Linear visual storytelling from art direction, storyboarding, and cinematography
 - **Modifier `Script Development` (Stages 0, 1):** [screenwriting](../video/screenwriting.md), [series-writing](../video/series-writing.md)
 - **Modifier `Release Formats` (Stages 0, 2, 3, 4):** [screen-formats](../video/screen-formats.md)
 - **Modifier `Licensed Material` (Stages 0, 3, 4):** [rights-clearance](../video/rights-clearance.md)
-- **Modifier `Effects Shots` (Stages 0, 1, 2, 3):** [visual-effects](../video/visual-effects.md), [practical-effects](../video/practical-effects.md), [virtual-production](../video/virtual-production.md), [stunts](../video/stunts.md)
+- **Modifier `Effects Shots` (Stages 0, 1, 2, 3):** [visual-effects](../video/visual-effects.md), [practical-effects](../video/practical-effects.md), [virtual-production](../video/virtual-production.md), [plate-preparation](../video/plate-preparation.md), [stunts](../video/stunts.md)
 - **Modifier `Animated Film` (Stages 0, 1, 2, 3):** [animation-production](../video/animation-production.md)
 - **Modifier `Live Broadcast` (Stages 0, 2, 5):** [live-production](../video/live-production.md)
 - **Modifier `Story World` (Stages 0, 1):** [story-settings](../design/story-settings.md)

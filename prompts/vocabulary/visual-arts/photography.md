@@ -17,7 +17,9 @@
 - Handheld rule / reciprocal rule (a rough limit for a full-size sensor: no longer than one over the focal length; subject movement still blurs)
 - Panning shot in photography (the camera follows a moving subject with a slow shutter: sharp subject, streaked background)
 - Long exposure (the shutter stays open for seconds, so that movement becomes trails or mist)
+- Light painting (in a long exposure, a moved lamp draws a glowing line or lights a dark scene bit by bit; copy the line for trails that build up, then fade)
 - Burst vs. focus stacking (many pictures in a second to choose from vs. several focus distances combined into one sharp picture)
+- Slit-scan (each strip of the picture records a different moment, so moving things stretch, smear, or form a tunnel; a shader can sample time per row)
 
 ## Supplemental Lighting
 
@@ -54,7 +56,9 @@
 ## Changing a Picture Honestly
 
 - Cropping (cutting away the edges of a picture)
+- Flop vs. flip (mirrored left to right vs. turned upside down; lettering, hair parting, or a scar on the wrong side gives a flop away)
 - Toning vs. dodging and burning (global tone and color adjustment vs. local lightening and darkening; in darkrooms, toning alters prints chemically)
+- HDR look / overcooked HDR (strong local contrast everywhere, with halos and no calm area; lower it, and let some parts stay flat, dark, or bright)
 - Cloning vs. retouching (pixels are copied over something to hide or repeat it vs. the wider work of changing how a subject looks afterward, such as smoothing skin)
 - Staging in photography (a scene is arranged, and viewers are left to believe that it happened by itself)
 - Photo caption (who, what, where, when, and how the picture was made; alt text is for people who cannot see it)

@@ -4,6 +4,7 @@
 
 - Binaural rendering
 - Head-related transfer function / HRTF
+- Sound localization (time and level differences between the ears, and how the outer ear colors tone, tell where a sound is; test by pointing with eyes closed)
 - Interaural time difference / ITD
 - Interaural level difference / ILD
 - Pinna spectral elevation cues

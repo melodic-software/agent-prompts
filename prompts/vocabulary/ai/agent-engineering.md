@@ -47,6 +47,7 @@
 - Semantic-topic memory retrieval (avoiding surface keyword overlap)
 - Knowledge elicitation (interview and watch an expert to bring out tacit knowledge, what is done by feel, before writing steps for an agent to follow)
 - Skill compression (shifting craft from mechanics to judgment)
+- Vibe coding (an AI writes the code and the maker judges only how it runs, not the code itself; fits a throwaway prototype, risky for what must last)
 - Reusable project run-skill and smoke-harness distillation
 
 ## Execution Guardrails

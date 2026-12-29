@@ -12,6 +12,7 @@
 - Story-arc customer-as-hero framing
 - Unique mechanism (how the promise works)
 - Claim–proof pairing (substantiating every assertion with evidence)
+- Two-sided message (admitting a real limit beside the praise works best on people likely to object; fake reviews copy this, so mild criticism proves nothing)
 - Proof taxonomy (quantified metrics, demonstrations, third-party validation, mechanism logic)
 - Open loop and curiosity gap
 - Objection preemption and risk reversal

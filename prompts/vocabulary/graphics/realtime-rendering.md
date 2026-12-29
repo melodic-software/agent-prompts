@@ -31,7 +31,7 @@
 - Split-layer cockpit and view-model foreground passes (isolated depth range and motion-blur exclusion keeping foreground cabins sharp while world motion blurs)
 - GPU synchronization (barriers, fences, semaphores)
 - Swapchain / VSync / VRR / mailbox presentation
-- Shader stages (vertex, tessellation, mesh, fragment, compute, ray)
+- Shader and shader stages (a program on the graphics card, such as for how a surface answers light; stages: vertex, tessellation, mesh, fragment, compute, ray)
 - GPU work graphs (device-side producer-consumer node dispatch)
 - Subgroup / wave intrinsics
 - Bindless rendering / bindless resources
@@ -49,14 +49,16 @@
 - Hierarchical Z-buffer / HZB
 - LOD / HLOD / impostors (level of detail: simpler shapes and proxies for distant geometry)
 - Card / billboard (a flat picture, often turned to face the camera, stands in for a small or far-off solid thing; circling or rising above it exposes the trick)
+- Unlit vs. lit card (footage on a flat panel keeps its filmed light, which must match the scene, vs. also takes the scene's, so film it in even light)
 - Asset streaming
 - Terrain geometry clipmaps (camera-centered nested regular heightfield grids streaming seamless terrain LOD)
-- Virtualized geometry / meshlets / mesh shaders
+- Virtualized geometry / meshlets / mesh shaders (models split into clusters, drawn only as fine as the view needs, without handmade LODs; mesh shaders are programs that draw clusters)
 - Meshlet cluster and normal-cone backface culling (per-cluster bounding-sphere frustum, HZB occlusion, and normal-cone rejection before rasterization)
 - Post-transform vertex cache / mesh quantization
 - GPU block texture compression format roles (BC1/BC3 legacy color, BC4 scalar masks, BC5 two-channel normals, BC6H HDR, BC7 hero LDR, ASTC, and ETC2)
 - GPU particle systems
 - Ray marching / SDF signed distance fields / sphere tracing
+- Implicit vs. explicit representation (a function asked point by point, such as a distance field, vs. a list of parts, such as triangles or splats, often faster to draw and edit)
 - Alpha blending vs. alpha testing, alpha-to-coverage, and temporally resolved dithered alpha (sorted translucency vs. binary cutout vs. MSAA/TAA stochastic coverage)
 - Order-independent transparency / OIT
 - Transparent depth prepass (a ghost or fading figure writes its depth before its color, so its own inner and far parts do not show through the front)

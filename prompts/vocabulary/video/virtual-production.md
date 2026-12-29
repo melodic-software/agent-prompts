@@ -16,6 +16,8 @@
 
 - In-camera VFX / ICVFX and inner frustum (an LED wall redraws what the moving camera sees, its inner frustum, so depth looks right; focus on the wall risks wavy moire; expect cleanup)
 - Interactive lighting (a fire, blast, spell, or LED wall throws matching, changing light on actors and set, or the effect looks pasted on; not viewer-controlled)
+- Pixel mapping of lamps (lamps take color and brightness live from part of the video, so light on faces follows the picture; lights in a 3D scene can do the same)
 - Pixel pitch (the distance between neighboring lights on an LED wall, in millimeters)
+- Screen flicker on camera / refresh mismatch (a screen redrawn out of step with the shutter records as bands, flashes, or half pictures; sync both, test slow motion)
 - Color rendition (how truly a lamp or LED wall shows the colors of skin and cloth; the wall's own picture can look right anyway)
 - Array plates (several cameras on one vehicle film all around at once; the joined picture gives any car window's view later, but check the seams)

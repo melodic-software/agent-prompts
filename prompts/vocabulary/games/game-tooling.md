@@ -11,6 +11,7 @@
 - Bidirectional live-tweak export to diffable VCS config and preset files (keeping committed tuning parameters separate from build-bound observation annotations)
 - Diff-against-baseline parameter export for targeted balance commits
 - Changed-value marker with one-press reset (a sign beside each value that no longer has its default)
+- Transform gizmo and axis constraint (handles that move, turn, or scale a thing along one chosen axis, so its other values cannot change by accident)
 - Named preset A/B hot-swapping during active play sessions
 - Hot-reload dirty-state conflict guards (preserving unsaved local tweaks across file reloads)
 

@@ -29,8 +29,8 @@
 
 ## Skeletal Rigging
 
-- Skeleton hierarchy / bind pose
-- Control-rig vs. deform-skeleton separation
+- Skeleton hierarchy / bind pose / rest pose (bones linked parent to child, and the neutral pose the skin was attached in; if that pose flashes on screen, animation is missing)
+- Control-rig vs. deform-skeleton separation (a few named handles, such as wing speed or jaw, that animators move vs. the hidden bones that bend the mesh; plan both before animating)
 - Driver / driven key (one control sets other values by rule, such as wheel turn from distance traveled, so one edit keeps every linked part in step)
 - Space switching (world, root, pelvis, prop parent constraints)
 - Gimbal lock Euler rotation-order selection and curve cleanup
@@ -38,7 +38,7 @@
 - Skin weights / weight painting (painted values say how strongly each bone pulls each point of a surface; repaint them when a sleeve follows the wrong arm)
 - Linear blend skinning / LBS vs. dual-quaternion skinning / DQS (how bones bend a surface: the usual method pinches a twisted forearm like a candy wrapper vs. one that keeps it thick but can bulge at bends)
 - Blend shapes / morph targets / shape keys (sculpted versions of one mesh, mixed by weights; all need the same points in the same order, so make them from one model)
-- Corrective blend shapes vs. shot sculpting (a sculpted fix that returns whenever the pose does vs. a fix made for one shot only, with the rig left alone)
+- Corrective blend shapes / combination shapes vs. shot sculpting (a sculpted fix that returns with a pose, or when two shapes mix, such as smile and blink, vs. one for a single shot, leaving the rig alone)
 - Facial rigging (FACS: a system that describes every visible face movement as action units, the smallest movements, made by one or a few muscles)
 - Viseme vs. phoneme (the mouth shape that several speech sounds share vs. one speech sound; map many to one, and always close the lips on M, B, and P)
 - Coarticulation (neighboring speech sounds change each other's mouth shape, so fixed shapes in a row look wrong)
@@ -60,7 +60,7 @@
 - Motion matching
 - Trajectory prediction
 - Inertialization
-- Cross-fade blending
+- Cross-fade blending vs. animation pop (one clip fades into the next vs. a sudden jump between poses, often as a hand takes hold; blend it, or reach with inverse kinematics)
 - Distance matching vs. pose warping (a clip advances by distance moved, not by time, vs. its pose is bent to fit the path; stride warping fits step length to the real speed)
 - Animation events / notifies
 - Motion warping (a recorded movement is bent so that it ends at a chosen place)
@@ -68,9 +68,9 @@
 ## Procedural Kinematics
 
 - Forward kinematics / FK
-- Inverse kinematics / IK
-- Two-bone IK / FABRIK / CCD
-- Foot planting / foot locking
+- Inverse kinematics / IK (fix where a hand or foot must be, and the joints behind it are worked out; lock contacts this way when bodies differ in proportion)
+- Two-bone IK vs. FABRIK / CCD vs. spline IK (exact answer for an arm or leg vs. repeated approximation for longer chains vs. bones laid along one curve, for tails and tentacles)
+- Foot planting / foot locking / counter-animation (a planted foot is pinned to its spot, or moved back exactly as far as the body moves forward, for the whole contact)
 - Foot sliding / foot skate (a planted foot drifts over the ground: travel and steps disagree, often after editing or retargeting; pin it until it should lift)
 - Terrain adaptation
 - Look-at / aim-offset constraints
@@ -82,11 +82,11 @@
 
 - Passive vs. active motion (a coat moves only when the body or wind moves it vs. a living tail also moves itself; springs alone leave a tail limp)
 - Spring-damper secondary motion / spring bones (hair, tails, and straps swing by calculation, not by hand; stiffness pulls them back to their pose, damping calms the wobble)
-- Ragdoll
-- Active / powered ragdoll
+- Ragdoll, full vs. partial (physics moves the whole limp body vs. only what lies below a chosen joint, by a blend weight, while animation drives the rest)
+- Active / powered ragdoll (joint motors pull a simulated body toward an animated pose, so it braces and flails as it falls; motor strength sets stiff to limp)
 - Stable-PD / SPD joint-torque pose-tracking controllers
-- Ragdoll-to-animation get-up pose matching and state blending
-- Physical hit reactions
+- Ragdoll-to-animation get-up pose matching and state blending (blend from the pose in which the body landed into a fitting get-up clip; going limp, pass on the clip's speed, or it snaps)
+- Physical vs. canned hit reactions (computed from where and how hard a body was struck vs. one fixed clip that plays the same each time and ignores ground, walls, and force)
 - Directional additive hit-reactions
 - Muscle and skin simulation / muscle system (bones drive muscles, muscles move fat, and skin slides over them; a thick soft layer lags and jiggles, a lean animal's barely moves)
 - Rigged vs. simulated cloth, hair, and props (moved by bones, which any object can have, so it hits the planned pose, vs. by physics, which reacts by itself but is hard to direct)

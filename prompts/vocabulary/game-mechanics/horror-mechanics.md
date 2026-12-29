@@ -3,22 +3,28 @@
 ## Psychological Dread
 
 - Dread vs. horror vs. shock (anticipation vs. confrontation vs. startle)
+- Body horror (fear from a body that breaks, mutates, or deforms against its owner's will; agree early how much injury and pain may be shown)
 - Tension-release scare cadence and fatigue prevention
 - Safe-room sanctuary contrast and relief rituals
 - Anticipation silence and sudden sonic-drop vacuums
+- Slow burn (tension grows slowly from plain, believable normality; protect that quiet opening from cuts, because a later break needs it)
 - Uncanny valley distortions and subtly wrong environments
+- Reversed human anatomy (a familiar body with a misplaced face or joints bent the wrong way disturbs; a standard human animation rig can often be reused)
 - Monster reveal cadence and psychological habituation delay
 - Partial reveal vs. full reveal (only a sound, shadow, or limb, so players imagine and fear the rest vs. the whole creature, shown once they must understand or fight it)
+- Traces of an unseen creature (moving earth, bending posts, or dragged objects track where it is; cheap, tense, and a fair warning to the player)
 - False alarms, decoy scares, and crying-wolf restraint
+- Stillness scare (a figure holds still until it passes for an object, then makes one small, clear move; a constant idle animation would spoil it)
 - Claustrophobic corridor framing and restricted sightlines
 - Blind corners, narrow flashlight cones, and peripheral shadows
+- Strobe reveal (a threat shows only in brief flashes and moves in the dark between them, nearer each time; limit flashes to three a second)
 - Subverted safe spaces and breached sanctuary expectations
 - Unreliable perception and shifting off-screen geometry
 - Environmental aftermath clues foreshadowing upcoming threats
 - Vulnerability exposure during slow physical interactions
 - Diegetic threat cues (radio static, heartbeat audio, light flicker)
 - Isolation framing and broken-communication dread
-- Architectural impossibility and subtly looping hallways
+- Architectural impossibility and subtly looping hallways (the player is moved unseen between two identical stretches, so walking on never ends)
 
 ## Survival Friction
 
@@ -41,7 +47,7 @@
 
 ## Threat Loops
 
-- Persistent unkillable stalker patrol and pursuit loops
+- Persistent unkillable stalker patrol and pursuit loops (a steady walk and no flinch when hit can make the hunter feel inevitable, even if it can be outrun)
 - Dynamic threat pressure and room-search AI tension
 - Hide-or-flee loops (breath-holding, peeking, chase sprints)
 - Line-of-sight freeze entities and gaze-aversion threats

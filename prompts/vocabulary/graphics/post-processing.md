@@ -8,7 +8,7 @@
 
 ## Tone Mapping
 
-- Tone mapping (ACES / AgX / PBR Neutral)
+- Tone mapping (ACES, AgX, PBR Neutral: fits a scene's wide brightness range to a screen; if highlights burn out, check this curve before the lights)
 - Path to white (the brighter a colored light, the whiter it is shown, so a beam gets a white core and a colored glow instead of one flat color)
 - Local exposure and local tone mapping (edge-aware multi-scale luminance compression preserving shadow and highlight detail together)
 - Color grading / LUT / white balance
@@ -20,13 +20,15 @@
 - Depth of field as a scale cue (strong blur in front of and behind the subject makes a scene look like a tiny model; keep giants and wide vistas mostly sharp)
 - Bokeh (the look of out-of-focus parts, above all the discs that lights become: round or angular like the lens opening, oval with an anamorphic lens)
 - Near-field CoC tile dilation and scatter-as-gather bokeh (preventing blocky halos where out-of-focus foreground overlaps sharp backgrounds)
-- Camera vs. per-object motion blur (velocity-buffer gather reconstruction separating camera motion from deforming geometry)
+- Camera vs. per-object motion blur (the whole view smears vs. only what moves, bending parts included, gathered from a velocity buffer; set and test each alone)
 - Vector blur vs. accumulation motion blur (each pixel smears in a straight line, wrong on spinning wheels, vs. many moments of one frame averaged; too few show as steps)
+- Motion blur added in post (smear computed from tracked motion, for footage choppy from a fast shutter or a speed-up; check spray and crossing things for errors)
 - Blur before tone mapping (motion blur, defocus, and bloom use the unclipped light values, so that a moving lamp leaves a bright streak, not a muddy smear)
 - Bloom / glow (light seems to spill past the edges of very bright areas, so they look brighter than the screen can show; easily overdone)
 - Karis-average progressive downsample-upsample bloom pyramid (firefly suppression)
 - Halation (light bounces back off the film base and leaves a soft, often reddish halo around very bright spots and edges; part of a film look)
 - Lens flare (strong light bouncing inside a lens adds streaks, haze, and a row of ghost spots through the picture's center; a covered light causes none)
+- Camera lens effect / lens hit (drops, dust, or debris strike the lens and partly block the view, which puts the viewer inside the event; keep it brief)
 - Chromatic aberration / color fringing (a lens fails to bring all colors to one point, so borders of light and dark get colored rims; added to look filmed, removed to look clean)
 - Vignetting / vignette (the corners are darker than the middle, as with a real lens; it pulls the eye inward, so avoid it where the edges hold information)
 - Lens distortion / barrel vs. pincushion (straight lines bow outward, common in wide lenses, vs. inward; a render added to filmed footage needs the same bend to blend in)
@@ -43,7 +45,7 @@
 - Disocclusion boiling and reactive masks (temporal history rejection weights mitigating fizz on uncovered pixels, particles, and translucency)
 - Neighborhood clamping / variance clipping
 - Hard camera-cut temporal-history flush (discontinuity reset across cuts)
-- Spatial-temporal denoising (SVGF / a-trous)
+- Spatial-temporal denoising (SVGF, a-trous: grain is smoothed by mixing nearby pixels and earlier frames; check moving edges and fine texture for smears)
 - Denoiser albedo demodulation/remodulation with normal/depth edge-stopping weights
 - AOV mask-preserving denoising (exempting fine strands or facets from blur)
 - Temporal flicker / shimmer / edge chatter (each frame looks fine alone, but edges and fine detail jump between frames; judge masks, denoised renders, and generated video in motion)

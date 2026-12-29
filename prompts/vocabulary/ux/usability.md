@@ -26,6 +26,7 @@
 - Violations vs. unintended errors (workarounds signaling misaligned system constraints)
 - Poka-yoke (error proofing)
 - Forcing functions (interlocks, lock-ins, lockouts)
+- Arm, then fire (a dangerous action takes separate deliberate steps, such as lift the cover, arm, and press, and a clear sign shows when it is live)
 - Swiss Cheese defense-in-depth error model (layered safeguards preventing single-point failure)
 
 ## Usability Evaluation
@@ -47,6 +48,7 @@
 - Keystroke-Level Model / KLM and GOMS modeling (analytical execution-time prediction for frequent workflows)
 - Dogfooding and friction logging
 - Paper-cut usability audits
+- Quality-of-life feature / QoL (a small convenience, such as autosave or snapping, removes daily friction and leaves the main function as it is; plan a pass for these)
 
 ## Usability Metrics
 

@@ -85,7 +85,7 @@
 - Optical flow (dense motion-vector estimation across frames)
 - Depth from stereo / stereo triangulation (a point's shift between two views a known distance apart gives its depth; plain, repeating, shiny, or half-hidden areas go wrong)
 - Region of interest / ROI (the marked part of a picture that is measured, compared, or processed, while the rest is left out)
-- Object detection vs. instance segmentation (a box around each thing found in a picture vs. its exact pixels, which can serve as a mask to cut it out)
+- Object detection vs. semantic vs. instance segmentation (a box around each thing vs. a kind, such as hair, for every pixel vs. each thing's exact pixels, a mask to cut it out)
 - Image matting vs. segmentation (each edge pixel gets a degree of transparency and the subject's own color, so hair and blur survive, vs. simply in or out)
 - Closed-set vs. open-vocabulary detection (finds only the kinds of thing it was trained on, so check its list first, vs. looks for what a text prompt names, without retraining)
 - Deconvolution sharpening

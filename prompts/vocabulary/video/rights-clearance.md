@@ -14,7 +14,7 @@
 
 - Signed release (written permission from a person or owner to use a face, a place, or a work)
 - Model release vs. property release (signed by the person shown vs. by the owner of recognizable property; both for commercial use)
-- Publicity and personality rights (rights of the person in the picture; the photographer's open license does not cover them)
+- Publicity and personality rights / likeness rights (control over mainly commercial use of a face, name, or voice, in places even after death; a photo's open license omits them)
 - Digital replica (a digital voice or picture of a real person that could pass for them; union contracts and some laws ask for consent, and definitions differ)
 
 ## Pictures

@@ -13,6 +13,7 @@
 - Dirty air and turbulent-wake aerodynamic downforce loss
 - Open, limited-slip, and locked differential behavior
 - Engine torque curves, power bands, and gear-ratio spacing
+- Power-to-weight ratio (engine power divided by mass; compare acceleration by it, not by raw power; top speed depends more on power and air drag)
 - Driver assists (ABS braking, traction control, stability control)
 - Surface grip transitions (asphalt, wet, gravel, grass, curbs)
 - Manual clutch, rev-matching, and sequential-shift gearing

@@ -4,8 +4,10 @@
 
 - Enemy-role triads and chessboard synergies (flankers flushing cover into sniper lanes, heavies shielding casters)
 - Point-budget wave authoring balancing enemy threat weights, roster variety, and player cognitive load
+- Horde (many weak enemies that threaten by surrounding and overwhelming; let them close exits, press from all sides, and fill the view)
 - Distinct role differentiation ensuring every enemy archetype demands a unique positional or tactical response
 - Target-priority triage ladders forcing active switching among healers, summoners, disruptors, and rushers
+- Fodder enemy / mook (a weak, common opponent that exists to make the player look skilled; judge it by how good it feels to beat)
 - Escalating compound pairings introducing solo enemy archetypes safely before combining emergent multi-role squads
 - Instant silhouette, color-key, and audio-cue differentiation across enemy classes in cluttered arenas
 - Dynamic reinforcement triggers gated by enemy kill thresholds, boss health phases, or arena timers
@@ -22,12 +24,14 @@
 ## Skirmish Pacing
 
 - Combat-space pacing envelopes (approach tension, skirmish build-up, peak climax, and post-encounter decompression beats)
+- Action fatigue (nonstop action of one kind numbs people; give each stretch a new goal, tactic, setback, or quiet moment, or cut it)
 - Attack-token slot coordination capping simultaneous melee and ranged attackers to keep crowd pressure readable
 - Off-screen enemy aggression suppression reducing blindside strikes and enforcing unmistakable directional audio cues
 - Intensity directors dynamically modulating spawn cadence, peak-stress spikes, and breather valleys
 - Credit-based procedural spawners accumulating director currency to purchase context-scaled packs and elite variants
 - Attrition curves and resource-drain budgeting calibrating health, ammo, and cooldown depletion across multi-room gauntlets
 - Strategic checkpoint and resupply placement anchoring recovery right before difficulty spikes without draining tension
+- Alternative combat objective (something to protect, reach, or prevent besides defeating every enemy, so each move is a choice; try it before adding enemies)
 
 ## Boss Choreography
 
@@ -35,6 +39,7 @@
 - Boss phase choreography and moveset escalation introducing combo extensions, cadence shifts, and new patterns at HP gates
 - Mid-fight state and arena transformations reshaping cover, floor geometry, hazards, and visibility between phases
 - Multi-boss sightline and aggro alternation coordinating active-passive handoffs to prevent unfair overlapping blindsides
+- Legendary action and legendary resistance (a lone boss also acts between players' turns and can shrug off a few effects a day, so one enemy can stand up to a group)
 - Puzzle-boss weak-point reveals requiring environmental triggers, armor stripping, or mechanic mastery to open damage windows
 - Add-management phases and split-attention triage interleaving crowd control with primary boss pressure
 - Enrage timers enforcing explicit DPS or mechanics checks (escalating soft arena pressure vs. hard wipe thresholds)

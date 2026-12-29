@@ -1,6 +1,6 @@
 # Video Production
 
-Screenwriting, series writing, film production, picture shapes, rights clearance, directing, screen acting, sequential storyboarding, cinematography optics and lighting, camera movement, editorial cutting, visual effects, stunts, animation production, live production, trailers, scene-referred compositing, color grading, and adaptive video streaming delivery.
+Screenwriting, series writing, film production, picture shapes, rights clearance, directing, screen acting, sequential storyboarding, cinematography optics and lighting, camera movement, editorial cutting, visual effects, stunts, animation production, live production, trailers, plate preparation, scene-referred compositing, color grading, and adaptive video streaming delivery.
 
 ## Vocabulary Index
 
@@ -31,7 +31,8 @@ Screenwriting, series writing, film production, picture shapes, rights clearance
 | Live Production | [live-production.md](live-production.md) | Media | `directing`, `video-editing`, `video-streaming`, `multiplayer-design`, `cinematography`, `theater` | Control room, crew commands, rundowns, news items, sports replays, and the observer camera of a broadcast game match |
 | Trailers | [trailers.md](trailers.md) | Media | `marketing`, `video-editing`, `storyboarding`, `cutscene-design`, `sound-design` | Kinds of trailers and teasers for films and games, building the cut, and honest use of game footage |
 | Video Editing | [video-editing.md](video-editing.md) | Media | `storyboarding`, `cinematography`, `compositing`, `visual-effects`, `sound-design`, `screen-formats`, `trailers`, `creative-production` | Editorial cut stages, continuity/montage pacing, transitions, titles and words on screen, NLE mechanics, J/L cuts, timecode, frame rates, source/timeline ranges, handles, reconform, proxies, and non-destructive authoring |
-| Compositing | [compositing.md](compositing.md) | 2D, 3D, Media | `color-grading`, `image-processing`, `video-editing`, `game-vfx`, `visual-effects` | Scene-referred linear alpha math, keying/matting, rotoscoping, camera and object matchmove tracking (not status tracking), lens distortion, and optical integration |
+| Plate Preparation | [plate-preparation.md](plate-preparation.md) | 2D, Media | `compositing`, `visual-effects`, `image-processing` | Keying green screens, matting, rotoscoping, spill, clean plates, and paint-outs |
+| Compositing | [compositing.md](compositing.md) | 2D, 3D, Media | `plate-preparation`, `color-grading`, `image-processing`, `video-editing`, `game-vfx`, `visual-effects` | Scene-referred linear alpha math, camera and object matchmove tracking (not status tracking), lens distortion, and optical integration |
 | Color Grading | [color-grading.md](color-grading.md) | Media | `color-science`, `compositing`, `cinematography`, `video-streaming` | ACES color-managed looks, primary continuity matching, secondary sculpting, scopes, HDR trims, and broadcast delivery |
 
 ### Delivery
@@ -51,4 +52,4 @@ Screenwriting, series writing, film production, picture shapes, rights clearance
 | Trailer Cut | `trailers`, `storyboarding`, `video-editing`, `sound-design`, `marketing` | Planning and cutting a short video that announces, explains, or launches something |
 | Film Shoot Plan | `film-production`, `rights-clearance`, `directing`, `storyboarding`, `production-design`, `costume-design`, `cinematography` | Taking a script through rights, funding, schedule, and crew to the first day of shooting |
 | Editorial Storyboard Previs | `storyboarding`, `directing`, `cinematography`, `video-editing`, `sound-design` | Timed storyboard reviews, beat boards, shot blocking, and animatic validation with scratch audio |
-| Film Post Finishing | `video-editing`, `compositing`, `color-grading`, `sound-design`, `audio-mixing`, `video-streaming` | Offline-to-online editorial finishing, VFX compositing, color grading, audio mixing, and streaming delivery |
+| Film Post Finishing | `video-editing`, `plate-preparation`, `compositing`, `color-grading`, `sound-design`, `audio-mixing`, `video-streaming` | Offline-to-online editorial finishing, VFX compositing, color grading, audio mixing, and streaming delivery |

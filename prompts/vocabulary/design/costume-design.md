@@ -7,6 +7,7 @@
 - Costume breakdown vs. costume change (list of everyone's scene outfits and copies, or a layered-outfit concept drawing vs. a new outfit tied to a story point)
 - Crowd costume / background costume (clothes for background people, planned as one group)
 - Swatch (a small piece of cloth for judging color, weight, and texture)
+- Drape (how cloth falls, folds, and swings through its weight and stiffness; a substitute can look right at rest but wrong in motion; test it moving)
 
 ## Costume Preparation
 

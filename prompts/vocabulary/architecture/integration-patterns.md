@@ -28,6 +28,7 @@
 ## Message Transformation
 
 - Envelope wrapper
+- In-band vs. out-of-band signaling (control data travels inside the content, which can imitate or damage it, vs. on a channel of its own, such as a mask layer)
 - Message translator and normalizer
 - Content enricher
 - Content filter (strips fields from a message rather than dropping the whole message)

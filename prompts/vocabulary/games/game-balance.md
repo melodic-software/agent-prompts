@@ -5,11 +5,12 @@
 - Lame-duck phase (the winner is as good as known, but play goes on)
 - Safe lead (from sports statistics: a lead that will hold in, say, nine matches out of ten with this much time left)
 - Lead change (the moment another player goes in front)
+- Outcome uncertainty (nobody can tell yet who will win, which is thought to hold interest; in many simulated runs, check how early the winner is clear)
 - Shot clock (a time limit for each attack, so that the side in front cannot just hold the ball)
 
 ## Many Players at One Table
 
-- Player elimination (somebody is out before the game ends, and waits)
+- Player elimination (somebody is out before the game ends, and waits; keep rounds short, or give another life or a small role to those who are out)
 - Leader bashing / kill the leader (everybody attacks whoever is in front; it keeps the match close, but doing well can feel like a punishment)
 - Sandbagging in a match (playing worse on purpose, or only looking worse, so as not to become a target)
 - Turtling (avoiding fights while rivals wear each other down; distinct from camping, holding one spot to ambush opponents)

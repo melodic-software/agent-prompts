@@ -8,10 +8,12 @@
 - Movement stance profiles (sprint, walk, crouch, prone)
 - Corner-peeking, leaning, and keyhole observation
 - Silhouette contrast against bright doorways and skylights
+- Active camouflage / cloaking (a surface shows what lies behind it; real attempts work best from one viewpoint, so choose perfect hiding or a shimmer at the edges)
 - Light-source extinguishing (switches, snuffing, EMP)
 - Environmental noise-masking (thunder, machinery, intercoms)
 - Peripheral vs. central vision-cone detection speed
 - Electronic sensor evasion (cameras, laser grids, motion detectors)
+- Signature per sensor (how strongly a thing shows to sight, heat, radar, or sound; rate each apart, so hiding from one does not hide it from all)
 - Guard patrol-route observation and timing gaps
 - Footprint trails, bloodstains, and open-door suspicion clues
 - Night-vision, thermal, and acoustic-pulse recon tools
@@ -47,6 +49,7 @@
 - Breaking line-of-sight and last-known-position lures
 - Alert-to-search escalation tiers (investigate, sweep, combat, lockdown)
 - Fail-forward stealth recovery (break contact, reposition, reset to caution)
+- Objective that forces exposure (required tasks make noise, show light, or lead into the open, so progress and safety pull against each other)
 - Guard radio check-ins and missing-patrolman suspicion
 - Panic-room retreats and target evacuation triggers
 - Smoke bombs, flashbangs, and rapid disengage escapes

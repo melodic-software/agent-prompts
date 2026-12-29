@@ -13,6 +13,7 @@
 - Pre-production greenlight gate (playtest proof for target experience and audience plus art target, feasibility, scope, and residual risk before full production)
 - Gameplay vertical slice vs. production vertical slice (representative playable systems and loop vs. integrated ship-quality slice via the target pipeline; state which)
 - Vertical-slice end-to-end pipeline proof (validating asset authoring, build automation, and runtime budgets through every department)
+- Tech demo / technology demonstration (a short piece that proves a technique runs; ask for a vertical slice to learn whether it is fun and what it costs)
 - Second production sample / repeatability check (second comparable unit tracking setup, recurring work, waits, defects, and rework separately before forecasting throughput)
 - Horizontal slice (full-breadth structural skeleton covering wide scope at limited depth)
 

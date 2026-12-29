@@ -28,6 +28,7 @@
 - Spiking the lens (a figure looks into the camera when it should not, which breaks the illusion; direct address does it on purpose)
 - Pre-read vs. callback (first audition for the casting director alone vs. a later one for the director and others who decide)
 - Business (small physical activity given to a character during a scene; blocking is where people stand and move)
+- Open posture vs. closed posture (chest and hands uncovered vs. crossed or shielded; opening up in steps can show growing trust, though context matters)
 - Weighted prop vs. mimed load (a truly heavy object vs. one only acted as heavy; viewers often see the difference in how the body moves, so film or capture real weight)
 
 ## Digital Performance
@@ -36,7 +37,13 @@
 - Optical vs. inertial vs. markerless motion capture (cameras follow markers, exact but slow to attach and tied to a studio, vs. worn sensors, whose position drifts, vs. plain video, less exact)
 - Digital puppetry (a performer plays a digital figure live through a gamepad, hand device, or webcam, so timing is acted out instead of set frame by frame)
 - Eyes lead the action (the look locks on the target first, then the head follows, then the body; a longer lead shows more thought, a reflex needs almost none)
+- Change of expression / emotional shift (a feeling reads best, and shows thought, when the face starts from another; name start, end, and first move; avoid fast movement)
+- Take vs. double take (a strong visible reaction vs. a look, a look away, and a snap back as it sinks in; hold the pause so viewers see the thought)
 - Eyebrow animation (brows can show complex feelings even on a face without a mouth, are readable from afar, and often move just before the mouth or head)
+- Perceived animacy (in a study of doll and human faces, mostly the eyes decided whether a face seemed alive; give robots and creatures a clear gaze and blinks)
 - Beat gesture (a small hand movement timed to a stressed word; put new speech over old movement and the body no longer fits, so redo more than the lips)
 - Idle motion of the body (subtle balancing and breathing in a still figure; in two small tests, slightly heightened perceived pain vs. a frozen pose)
+- Weightless movement vs. slow motion (steady drift until something is touched, limbs at normal speed, and a counter-move for each push vs. ordinary action merely slowed)
 - Anticipatory postural adjustment (the body braces just before its own quick move or a push or load it expects; animate that, and the sway if the force never comes)
+- Corrective submovement (a reaching hand first lands slightly off, often short, then makes a small correction; a perfectly smooth path looks guided on a rail)
+- Rider inertia (somebody on a mount or in a vehicle lifts as it drops, slams down a moment later, and braces; sideways sway alone shows no force)

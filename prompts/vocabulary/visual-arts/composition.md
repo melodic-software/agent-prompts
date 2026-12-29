@@ -8,6 +8,7 @@
 - Centered composition (the main subject sits in the middle; the two sides need not match)
 - Subordination (every part supports one dominant element)
 - Repetition with variation (a form returns with small changes, so it unites without looking copied)
+- Droste effect / mise en abyme (a picture holds a smaller copy of itself, and so on; suits screens, doors, and menus; the French term also means a story within a story)
 - Hierarchical proportion / hieratic scale (the important figure is bigger, whatever its real size or distance)
 - Pregnant moment (the single instant, just before the climax, that best suggests what came before and what follows)
 
@@ -29,6 +30,7 @@
 ## Pictorial Space
 
 - Picture plane (the flat surface of the picture, imagined as a window)
+- Breaking the frame / frame break (one part crosses the panel, card, or letterbox edge and seems to come forward; cut it out cleanly and use it rarely)
 - Depth cue (any sign in a picture that tells how far away things are)
 - Ground plane (the floor a picture implies; what meets it lower in the picture looks nearer; a gap between a thing and its shadow shows how high it floats)
 - Overlap (one object partly covers another, which shows which is nearer; not a tangent, where edges only touch)
