@@ -20,6 +20,7 @@
 - Long tail of sales (what a game earns in the months and years after release)
 - Back catalog (older works that still bring in money)
 - Remaster vs. remake (the same work with better picture and sound vs. the work built again, free to differ; names are loose, so state what may change)
+- Downloadable content / DLC / add-on content (extra content delivered apart from the base game, free or paid; settle early how saves and play work without it)
 - Expansion vs. supporter pack (more game vs. small extras bought to say thanks)
 - Attach rate (the share of a game's buyers who also buy an extra)
 - Season pass (one payment for extras that come out later; a season itself is a stretch of time with new things to play)
@@ -35,6 +36,8 @@
 ## Store Submission
 
 - Demo vs. playtest build (a small free part that helps people decide to buy vs. a separate version for testers that collects findings)
+- Demo before vs. after launch (one PC store advises waiting for launch, yet its demo festival needs one before; decide by what the demo is for)
+- Public test label vs. internal milestone (a store's alpha, beta, or early access says outsiders may play an unfinished build vs. a written bar the team meets)
 - Soft launch (release in a few regions first, measured against goals set beforehand, to decide whether the game goes worldwide)
 - Store capsule (the cover picture of a game in a store, made in several fixed sizes)
 - Credits policy (written rules for who is named and in which role, covering everyone who worked on the game, contractors included)

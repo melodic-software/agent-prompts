@@ -2,7 +2,7 @@
 
 ## Plan Architecture
 
-- Macro design (a few pages or one table that outline the whole game before full production; the details come later)
+- Macro design (a few pages or one table that outline the whole game before production; micro design, the detail, follows just before a part is built)
 - Iron triangle / triple constraint (scope, time, and cost pull on each other; say which is fixed and which may give, or quality pays for it)
 - Fixed price vs. time and materials (the maker carries extra cost, so define what counts as a change, vs. the client pays for hours and materials, delays too)
 - Work breakdown structure / WBS (the finished product, not the team, is split until each part, listed once, can be checked alone and given to one owner)
@@ -20,6 +20,7 @@
 - Concentric development (build the core well first, then add ring after ring, so that there is something to show whenever time runs out)
 - Go, kill, hold, recycle (the four answers a review gate can give: go on, stop for good, wait, or do the last stage again)
 - Levels of done (one author's scale of how far a feature goes for now: judgeable, integrated, shippable, or polished; work may stop at any level)
+- Incremental vs. iterative development (add pieces vs. rework existing ones; plan both)
 - Circuit breaker (timebox cap that halts runaway work for re-scoping rather than silently extending)
 - Scope creep / feature creep (unplanned extras keep coming in while date and budget stay; weigh each: refuse it, defer it, or pay with time, money, or a cut elsewhere)
 - Development hell (a project sits stalled before production, often for years, over money, legal, or creative trouble; set a date to move on or stop)
@@ -35,7 +36,7 @@
 - Theory of Constraints / Drum-Buffer-Rope (the bottleneck sets the pace: keep a small queue before it, start work only as fast as it finishes, and improve it before any other step)
 - Suboptimization (improving one part can make the whole worse, as when one step gets easier but its work lands on a later one; judge by the end result)
 - Weighted Shortest Job First / WSJF (Cost of Delay divided by job duration)
-- Definition of Ready (minimum clarity required before work enters active delivery)
+- Definition of Ready (minimum clarity before work enters delivery; optional in Scrum; use it to ask, not as a gate)
 - Definition of Done (shared completion criteria; marking a task done covers only its declared acceptance scope, not dependent integration or release)
 
 ## Critical Path Scheduling

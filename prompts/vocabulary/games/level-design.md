@@ -2,15 +2,15 @@
 
 ## Spatial Architecture
 
-- Player-scale metrics (reach, jump arc, crouch, step-up)
-- Metrics bible (canonical traversal, cover, and clearance dimensions)
+- Player-scale metrics vs. building metrics (measured facts such as reach, jump arc, crouch, and step-up vs. sizes the team chooses, such as door width)
+- Metrics bible (the one agreed list of canonical traversal, cover, and clearance dimensions, shown beside the measured limits of the player)
 - Sight-height and eye-level architectural proportions
 - Perceived scale vs. real-world scale (how big a place feels vs. its measured size; judge through the game camera: third person often needs larger rooms and doors)
 - Modular architectural grid and snap ratios
 - Paper map / 2D top-down schematic
 - Bubble diagram / spatial topology graph
 - Playable blockout vs. art blockout (greybox/whitebox navigable space testing metrics, movement, and choices vs. block-in shaping visual mass, landmarks, and readability)
-- Scale gym / movement metrics testbed (a room for makers only with one of every size, to try what the figure can reach, climb, and pass; also called a metrics zoo)
+- Scale gym / movement metrics testbed (makers' room of graded gaps, ledges, and slopes with sizes shown; also a metrics zoo; rerun after a movement change)
 - Cover height tiers (waist-high, chest-high, full-height)
 - Chokepoints and flank routes
 - Verticality and elevation advantage
@@ -21,6 +21,8 @@
 - Modular kit vs. kitbashing (parts planned on one size grid so that they snap together and are reused vs. parts taken from separate kits and combined)
 - Set dressing and prop readability pass
 - Drop simulation (while building a scene, let props fall and collide into a natural-looking pile, then stop at the best moment and save those positions)
+- Level pass (one round of work with one aim and a list of what not to do yet, such as no lighting during layout)
+- Breadth-first passes vs. level by level (every level finishes one pass before any starts the next vs. one level is completed before the next begins)
 
 ## Progression Topology
 

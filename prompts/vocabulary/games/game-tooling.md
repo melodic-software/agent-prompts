@@ -6,6 +6,7 @@
 - Schema- and reflection-driven parameter inspectors
 - Live-tweak parameter scrubbers, sliders, and response-curve editors
 - Typed runtime console variables / CVars with bounds clamping and change hooks
+- Configuration scope vs. precedence (where a setting applies, such as one player or a whole save, vs. which source wins; show each value with its source)
 - In-world and HUD click-to-annotate feedback pins (entity/widget identity, directional markup arrows, camera pose, rationale)
 - Capture context and observation provenance (build, scene, pose, entity, preset, time base, inputs; mark missing fields unknown; separate observation, expectation, remedy from config)
 - Bidirectional live-tweak export to diffable VCS config and preset files (keeping committed tuning parameters separate from build-bound observation annotations)

@@ -4,7 +4,7 @@ Human-facing playbooks for working effectively with coding agents, and for solvi
 
 ## Guide Index
 
-Each idea belongs to one guide: a method that fits any work goes in Problem Solving, the ordered steps of making one kind of thing in Production Pipelines (Post-Production Pipelines for joining, changing and finishing recorded material), what a stage of a product needs in Product Lifecycle, and the running of agent sessions in Working with AI. Terms alone belong in the [vocabulary lists](../prompts/vocabulary/README.md).
+Each idea belongs to one guide: a method that fits any work goes in Problem Solving, the ordered steps of making one kind of thing in Production Pipelines (Post-Production Pipelines for joining, changing and finishing recorded material), what a stage of a product needs in Product Lifecycle, how the builds and scales of a game fit together in Game Development, where to split a system into reusable, configurable parts in Modular Design, and the running of agent sessions in Working with AI. Terms alone belong in the [vocabulary lists](../prompts/vocabulary/README.md).
 
 | Guide | Category | Summary |
 | :--- | :--- | :--- |
@@ -13,3 +13,5 @@ Each idea belongs to one guide: a method that fits any work goes in Problem Solv
 | [Production Pipelines](production-pipelines.md) | Process Reference | The ordered steps, handoffs and common failures of established pipelines in film, television, games, software and graphics, grouped by what each one hands over. |
 | [Post-Production Pipelines](post-production-pipelines.md) | Process Reference | The ordered steps for compositing pictures, replacing or altering a filmed performance, and finishing picture and sound. |
 | [Product Lifecycle](product-lifecycle.md) | Process Reference | What to do, deliver and decide at each stage from concept to retirement, for software, games, film and television, with the milestone names that differ between them. |
+| [Game Development](game-development.md) | Process Reference | What each build of a game is for, from test maps to a sequel, and how work divides from the whole product down to one change, with an owner, a document and a proof of completion at each scale. |
+| [Modular Design](modular-design.md) | Method Reference | How to draw boundaries, prove them, and make parts of games and other software reusable, configurable and extensible, including data or code, extension points, saves and add-on content. |

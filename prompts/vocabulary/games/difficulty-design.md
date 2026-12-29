@@ -23,6 +23,7 @@
 ## Difficulty Selection
 
 - Difficulty level / difficulty preset vs. assist option (one named choice that changes many values at once vs. help with one barrier)
+- Difficulty preset as data (each preset is a named set of values for separate levers, such as enemy count, enemy health, and supplies, not one multiplier)
 - Upfront choice vs. change at any time (picked before the first real play, so partly a guess vs. adjustable later without losing progress)
 - Descriptive vs. demeaning level names (says what changes and whom it suits vs. mocks the player for choosing it)
 - Themed level names (words from the game's world instead of a ranking; need a plain line that says what changes)

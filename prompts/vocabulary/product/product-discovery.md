@@ -59,7 +59,7 @@
 - Scope hammering
 - Explicit no-gos and rabbit-hole de-risking
 - Betting table
-- Thin vertical slices (narrow end-to-end delivery increments of user value, distinct from a representative game-production vertical slice)
+- Thin vertical slices (narrow end-to-end increments of user value, unlike one technical layer; distinct from a representative game-production vertical slice)
 
 ## Prioritization
 

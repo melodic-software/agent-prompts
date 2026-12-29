@@ -59,6 +59,6 @@
 - Design lock (canonical mechanics, look, and proportions frozen before mass asset production)
 - Layout / blocking lock (spatial staging, camera paths, and timing frozen before final detail)
 - Picture lock (cut and timing stabilized for finishing, reconformable via change control when post-lock edits reopen affected sound, color, or VFX checks)
-- Content lock (agreed scope and asset roster frozen for finishing, stating what polish or fixes may still land and which downstream checks reopen)
+- Content lock (scope and assets frozen for finishing; name who allows exceptions and which checks reopen; games set it before beta or close to release)
 - Cross-medium workflow transfer (film visualization, dailies, and locks transfer to games only with playable evaluation, never judging runtime play from stills or cuts)
 - Delivery specification / master QC (final technical manifest verifying every deliverable before release)

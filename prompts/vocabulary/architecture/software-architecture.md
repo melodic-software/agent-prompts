@@ -4,11 +4,11 @@
 
 - Composable primitives
 - Deep vs. shallow modules
-- Information hiding vs. information leakage
-- Conceptual vs. temporal decomposition
+- Information hiding vs. information leakage (list what is likely to change and give each decision one owner vs. several modules know it and change together)
+- Conceptual vs. temporal decomposition (cut by what a part knows vs. by the order things happen, which spreads one decision over several modules)
 - Pulling complexity downward
 - Pass-through method and variable elimination
-- General-purpose vs. special-purpose interfaces
+- General-purpose vs. special-purpose interfaces (fits uses beyond today's without adding features nobody needs yet vs. shaped around its first caller)
 - Tactical vs. strategic programming
 - Cognitive load
 - Change amplification
@@ -19,7 +19,7 @@
 - Static connascence (name, type, meaning, position, algorithm)
 - Dynamic connascence (execution, timing, value, identity)
 - Afferent vs. efferent coupling
-- Instability vs. abstractness (zone of pain, zone of uselessness)
+- Instability vs. abstractness (zone of pain, zone of uselessness; stable means hard to change because much depends on it, not good or finished)
 - Cohesion spectrum (functional through coincidental)
 - Package cohesion triad: REP, CCP, and CRP (reuse-release equivalence, common closure so things changing together live together, common reuse)
 - Law of Demeter / Principle of Least Knowledge
@@ -39,6 +39,17 @@
 - Microkernel / plugin architecture
 - Pipes-and-filters / pipeline
 - Blackboard architecture
+- Module vs. plugin vs. package (unit of compiling and visibility vs. unit switched on or off vs. unit versioned and shipped; none implies the others)
+
+## Product Families
+
+- Commonality vs. variability (for a named set of products, what is true of all vs. what differs, each with its range; list both before drawing a boundary)
+- Variation point (a place where a choice between products is left open on purpose; record its allowed values, default, and owner, and a named use for each)
+- Binding time (when a choice becomes fixed: writing, building, starting, or running; later is more flexible and leaves more states to test)
+- Core asset vs. product (a part designed, kept, and improved for several products vs. one product built from such parts plus a little of its own)
+- Harvested vs. foundation platform (factored out of working products as they repeat vs. built before the products, with more risk of missing what they need)
+- Reusable by design vs. proven reusable (independent of its first user and tested apart from it vs. used unchanged by a second real product)
+- Clone-and-own (copy a part and maintain the copy apart; every shared fix must be repeated, so do it only when the two will follow different rules)
 
 ## Distributed Topologies
 

@@ -59,7 +59,7 @@
 - Session-Based Test Management / SBTM exploratory charters
 - Equivalence partitioning and boundary-value analysis
 - Challenge set (a few hard cases, each made to probe one known difficulty, show what breaks; a random sample is still needed to predict normal results)
-- Pairwise and t-wise combinatorial covering arrays
+- Pairwise and t-wise combinatorial covering arrays (test every pair or triple of options, not every mix; pairs alone miss faults that need three or more)
 - State-transition and decision-table test design
 - Branch and MC/DC coverage over raw line coverage
 - Meszaros test smells (Mystery Guest, Fragile Test, Assertion Roulette)

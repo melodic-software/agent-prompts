@@ -18,7 +18,7 @@
 - Confined local mutation
 - DRY, KISS, and YAGNI (avoiding premature abstraction)
 - Accidental vs. essential duplication (coincidental similarity that should stay decoupled vs. shared authority that must be unified)
-- Rule of three / three strikes (the same code in two places, or a chore done twice by hand, is fine; the third time, extract the shared part or write a script)
+- Rule of three / three strikes (common advice: extract at the third copy or manual chore; recommended here: two copies of the same rule are already too many)
 - Deletion Test
 - Self-describing code and "why"-only comments
 
@@ -31,6 +31,7 @@
 - Divergent Change and Shotgun Surgery
 - Parallel Inheritance Hierarchies
 - Dead Code and Speculative Generality
+- Wrong abstraction (shared code gains a parameter and a branch for each user; put it back into the callers, then share only what is truly the same)
 - Zombie code and commented-out code elimination
 - Cruft, stale shims, and code-to-artifact drift
 - Working against the grain (work that goes against a tool's own way of doing things turns clumsy and slow; learn that way, or choose another tool)

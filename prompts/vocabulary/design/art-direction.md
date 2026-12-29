@@ -7,7 +7,7 @@
 - Creative limitation / creative constraint (a limit, given or self-imposed, drives the idea: pick subjects that make a tool's weak spots look intended, or go without color)
 - Living style bible (canonical do/don't paint-overs, material targets, proportion rules, and motif catalogs)
 - Visual target / target frame (intended look and hierarchy mock-up or still, not a vertical slice; log simulated elements and open runtime or gameplay questions)
-- Beautiful corner / beauty corner (polished in-engine area for look, shaders, lighting; gameplay, level budgets, throughput, and runtime performance require separate evidence)
+- Beautiful corner / beauty corner (about one screen at final art and sound in the engine; proves the look, not play, cost at scale, or frame rate; some mean a vertical slice)
 - Primary-reference curation discipline (anchoring look development in real-world craft over derivative tropes)
 - Stylistic analysis (several works in one style are compared; choices that recur, such as line width or number of tones, can become rules for new work)
 - Coherent stylization vs. style as a filter (shapes, textures, and lighting all follow one look vs. a shader laid over ordinary shapes, so only the surface has style)

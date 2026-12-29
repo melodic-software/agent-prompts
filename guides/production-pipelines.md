@@ -366,16 +366,17 @@ Settle border cases in this order:
 
 **Use for:** game levels, film sets, exhibitions and buildings.
 
-1. Draw a dimensioned plan on paper; mark routes, sight lines and important views.
+1. Sketch an abstract plan with routes, connections, sight lines and important views; add dimensions only where a stage or a real building fixes them.
 2. Build every space from simple shapes at true scale; this rough version is the blockout, or graybox.
 3. Assemble the whole; walk, play or film through it.
-4. Revise until layout, movement and timing work; approve the blockout.
-5. List what the setting needs; fill common pieces from a library that suits the region and season.
-6. Make the distinctive pieces yourself.
-7. Replace the simple shapes with finished pieces; keep the approved dimensions.
-8. Dress, light and optimize the result; compare it with the blockout.
+4. Revise until layout, movement and timing work; approve the blockout, and state which dimensions are fixed and which may still move.
+5. For a game, add encounters, objectives and scripted events to the simple shapes; play again and correct the layout.
+6. List what the setting needs; fill common pieces from a library that suits the region and season.
+7. Make the distinctive pieces yourself.
+8. Replace the simple shapes with finished pieces; keep the fixed dimensions.
+9. Dress, light and optimize the result; compare it with the blockout.
 
-**Watch for:** finishing raises quality only; a layout change goes back to the blockout.
+**Watch for:** detailed maps drawn first. One studio found [proportionally accurate plans a poor use of time](http://blog.joelburgess.com/2014/07/gdc-2014-transcript-iterative-level.html), because its building kits set the layout, and kept its maps abstract. A [published level process](https://book.leveldesignbook.com/process/overview) places scripting between blockout and art. Art can improve a layout: [agree what is precious and what is flexible](https://book.leveldesignbook.com/process/blockout), and play again after any layout change. Where the appeal lies in art or story, [a blockout may answer nothing](https://book.leveldesignbook.com/process/blockout); finish a small sample first.
 
 ### Modular Environment Kit
 
@@ -383,7 +384,7 @@ Settle border cases in this order:
 
 1. List the parts that recur across the place.
 2. Fix the grid, dimensions, pivot points and style rules.
-3. Build rough versions; test that every part connects to the others.
+3. Build rough versions; test that every part connects to the others, and have a level designer [try to break the kit](http://blog.joelburgess.com/2013/04/skyrims-modular-level-design-gdc-2013.html) by using it in ways it was not meant for.
 4. Approve the kit; finish one part completely before making variants.
 5. Assemble the environment from the kit; keep the parts separate and editable.
 6. Hide repetition with decals, trim, damage and variation.

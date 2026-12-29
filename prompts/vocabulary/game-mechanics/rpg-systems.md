@@ -42,7 +42,7 @@
 
 ## Status Resolution
 
-- Buff and debuff duration refresh vs. stack intensity
+- Buff and debuff duration refresh vs. stack intensity (the stacking rule: refresh, add, cap, or keep apart; fix it and the order of modifiers before adding many)
 - Damage-over-time / DoT and heal-over-time / HoT ticks
 - Crowd-control statuses (stun, root, silence, sleep, charm)
 - Crowd-control diminishing returns and immunity windows
