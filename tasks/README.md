@@ -17,7 +17,7 @@ Closed category set: `Code Quality`, `Performance`, `Testing`, `UX & Copy`, `Age
 
 | Task Slice | Category | Slot | Files | Key Parameters | Harness Overlays | Source |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| [ablate-agent-text](ablate-agent-text/README.md) | Agent Ops | Task | `prompt.md`, `verbatim.md` | `SCOPE`, `TASK_COUNT`, `REPLICATES`, `PRUNE_RULE`, `CONDITIONS`, `OUTPUT_MODE`, `HARNESS_OVERLAY` | `antigravity`, `claude-code`, `cursor` | Lauren Tan (`@poteto`) / `pstack` |
+| [ablate-agent-text](ablate-agent-text/README.md) | Agent Ops | Task | `prompt.md`, `verbatim.md` | `SCOPE`, `SURFACES`, `BUDGET_GUARDRAIL`, `TASK_COUNT`, `REPLICATES`, `PRUNE_RULE`, `CONDITIONS`, `OUTPUT_MODE`, `HARNESS_OVERLAY` | `antigravity`, `claude-code`, `cursor` | Lauren Tan (`@poteto`) / `pstack` |
 | [apply-simplified-technical-english](apply-simplified-technical-english/README.md) | UX & Copy | Overrides / Standalone | `verbatim.md` | None (verbatim) | None | Thomas Yu (`@tommyyu`) / `@karpathy` |
 | [audit-agent-harness](audit-agent-harness/README.md) | Agent Ops | Task | `prompt.md` | `SCOPE`, `AUDIT_SURFACE`, `UNATTENDED_RUNS`, `OUTPUT_MODE`, `HARNESS_OVERLAY` | `claude-code` | Lance Martin (adapted from claude.dev Unhobbling Agent Harnesses) |
 | [audit-analysis-fidelity](audit-analysis-fidelity/README.md) | Code Quality | Task | `prompt.md` | `TARGET_ARTIFACTS`, `MAX_FINDINGS`, `OUTPUT_MODE` | None | Original (`agent-prompts`) |
