@@ -32,7 +32,7 @@
 ## Secondary Grading
 
 - Primary vs. secondary correction (the whole picture changes vs. only one color range or one area; get the whole right first, then the parts)
-- Qualifier / HSL or 3D qualifier (a mask, or matte, made from a chosen range of hue, saturation, or brightness; clean and blur it, or its edges may flicker)
+- Qualifier / HSL, LCH, or 3D qualifier (a mask, or matte, made from a chosen range of hue, saturation, or brightness; clean and blur it, or its edges may flicker)
 - Tracked shape-mask grading windows and soft vignettes sculpting key-to-fill focus
 - Inverted-matte secondary grading dimming backgrounds while holding subjects
 - Global darkening vs. protected light sources (all is dimmed, so flashes and lamps look weak, vs. they are masked and stay the brightest)
@@ -46,7 +46,7 @@
 - Film-print emulation (photochemical density, toe/shoulder roll-off, halation)
 - Film intermediate / film-out and scan back (the finished digital picture is recorded on real film and scanned again for a film-like look; every shot picks up the same real grain)
 - Gate weave, film grain, and highlight bloom (the picture drifts slightly as film shifts in camera or projector, grain shows, and bright areas glow; add each subtly; crop bare edges)
-- Shared finishing pass (one grade and grain over all parts makes mixed sources feel like one picture; even out their own grain and blur first, or it doubles)
+- Shared finishing pass (remove each part's own grain, combine, then add one grain over the whole picture, so mixed sources look shot together)
 - Temporal and spatial noise reduction staged before high-contrast grades
 - Deflicker (evens out brightness that jumps between frames, from lamps, time-lapse, or frames processed one by one; too much smears fine detail)
 

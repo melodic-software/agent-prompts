@@ -16,7 +16,7 @@
 - Smoothed Particle Hydrodynamics / SPH density and pressure forces
 - Position-Based Fluids / PBF incompressibility constraints
 - Viscosity vs. surface tension (resistance to flowing, as in honey, vs. a skin that pulls into beads and widens holes in thin sheets; set the two separately)
-- Sheets, ligaments, and droplets (thrown liquid thins to a sheet, pulls into strands, then beads into drops; without strands it looks like loose particles)
+- Sheets, ligaments, and droplets (thrown liquid flattens to a sheet, breaks into strands, then into drops; starting with finished drops skips real stages)
 - Smoothing-kernel radius, XSPH artificial viscosity, and surface tension
 - PIC vs. FLIP vs. APIC hybrid particle-grid velocity transfer (how liquid particles trade speed with a pressure grid: PIC dulls motion, noisy FLIP suits big rough water, APIC small or thick fluids)
 - Material Point Method / MPM for elastoplastic continuum media (snow, mud, foam)
@@ -33,7 +33,7 @@
 
 - Rigid body vs. soft body (keeps its shape, like a rock or shard of glass, vs. bends and tends to spring back, like flesh or rubber; decide before choosing a solver)
 - Elastic vs. plastic deformation (springs back to shape vs. stays bent or dented once past a limit; set that limit for each material, or sheet metal acts like rubber)
-- Damage evolution / stiffness degradation (once damage starts, a material weakens bit by bit, so it sags and stretches before it lets go; for slow tearing or collapse)
+- Damage evolution / stiffness degradation (once damage starts, a material loses stiffness bit by bit until it fails; for slow tearing or collapse, not a snap)
 - Structural / stretch, shear, and dihedral-bending cloth constraints (resist lengthening, skewing, and folding; low bend stiffness wrinkles finely, high gives fewer, larger folds)
 - Cloth mesh resolution / particle distance (folds cannot be finer than the simulated mesh; for small wrinkles, refine it, which is slower, or add a wrinkle normal map)
 - Compliance-weighted XPBD sub-stepping for stiff inextensible cloth

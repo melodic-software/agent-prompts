@@ -4,7 +4,7 @@
 
 - Image verification / provenance check (before a picture or clip counts as evidence, find its first source, date, and place, and whether it was generated, staged, or altered)
 - Reverse engineering a look or effect (list the ways it could have been made, rule some out by clues in the picture, then test the rest with a rough rebuild)
-- Master copy in art (copy an admired work closely to learn its maker's methods before making your own; elsewhere, the original from which copies are made)
+- Master copy in art (copy an admired work closely to learn how its maker drew, blocked in color, and built up layers; an exercise, not a forgery)
 - Image planes / blueprints vs. single-photo reference (orthographic front/side/back views vs. one perspective photo leaving depth, lens distortion, scale, and unseen sides under-constrained)
 - Camera match to a still photo (a virtual camera's position, angle, and field of view are set until known model points land on the photo; then compare or project)
 - View-specific distortions in model sheets (drawings of one figure from several sides that no single solid shape can match; choose which view wins before modeling)
@@ -28,7 +28,7 @@
 ## Animating by Hand
 
 - Armature (the jointed metal or wire skeleton inside a stop-motion puppet; some 3D programs use the word for a figure's bones)
-- Replacement animation (ready-made figures, faces, or parts are swapped from frame to frame, so that no single puppet or 3D model must bend into every shape)
+- Replacement animation (a separate ready-made figure, face, or part is swapped in for each step of a movement, instead of bending one jointed puppet)
 - Surface gauge (a stand with a pointer that keeps the last position of a puppet's part, so that the next small move can be judged in all three directions)
 - Frame toggling (flipping between the live camera picture and the last frames taken, to see a move before it is shot)
 - Face kit (one studio's name for a fixed set of printed expressions, used again throughout a film)
@@ -43,7 +43,7 @@
 - Dynamic similarity / Froude number (longer legs swing more slowly, and gaits match only if speed grows with the square root of leg length; give each size its own walk)
 - Motion study in serial photographs (one movement split into many still pictures, as Muybridge did with people and animals)
 - Stabilizing on the subject vs. the background (a point on the subject is held still to study its pose vs. a fixed point in the scenery to cancel camera movement and see the subject's path)
-- Live-action reference / video reference (the animator or a skilled performer is filmed with similar clothes, props, and space, to study weight, timing, and acting, not to trace)
+- Live-action reference / video reference (a performer or the animator is filmed acting out the scene, to study gestures and emotion before animating it)
 - Exaggeration / pushing the reference (poses, timing, or feeling are made stronger or clearer than in life or the footage; keep some things natural; one pushed alone may stand out)
 - Contact, down, passing, and up (the four poses that carry a walk: both feet on the ground, weight sinking, legs crossing, body highest)
 - Flare / landing flare (just before touchdown a flyer tilts up to trade speed for lift; without it, a landing looks like a glide that simply stops)

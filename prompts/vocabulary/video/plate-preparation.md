@@ -9,7 +9,7 @@
 - Image-based keying / clean-plate keying (each pixel is compared with a picture of the empty screen, not one picked color, so an uneven screen matters less and fine edges survive)
 - Core matte vs. edge matte (a solid inner mask keeps the body opaque vs. a soft outer mask holds hair and blur; one mask for both leaves holes or bad edges)
 - Clip black and clip white vs. choke (nearly empty areas are set fully empty and nearly solid ones fully solid vs. the edge shrinks inward; overdone, either kills hair and blur)
-- Garbage matte vs. holdout matte (rough mask removing clutter vs. one cutting a layer where a nearer thing covers it or shielding a keyed subject; in fire, cut only partly)
+- Garbage matte vs. holdout matte (rough mask removing clutter vs. one that stops a new layer covering a nearer thing or protects a subject being keyed)
 - Multi-pass keying (a badly lit green or blue screen gets a separate key for each shade, and what each key removes adds up; one setting leaves noise behind)
 - Color spill vs. despill / spill suppression (backdrop light tints edges and shiny parts vs. that tint is removed; removal can shift skin tones and darken edges, so correct after)
 - Additive keying (a normal key empties glass, glare, and smoke; this adds their light over the new background; clear glass must also bend what is behind it)

@@ -55,7 +55,7 @@
 ## QA Test Design
 
 - Test as you fly (test the thing the way it will really be used; each difference from real use is a risk to list and to check another way)
-- Envelope expansion / build-up approach (start where the risk is low, then add speed, load, or freedom in small steps; at any surprise, stop and find the cause first)
+- Envelope expansion / build-up approach (start at a proven condition, then add speed, load, or freedom in small steps; check each result before the next)
 - Session-Based Test Management / SBTM exploratory charters
 - Equivalence partitioning and boundary-value analysis
 - Challenge set (a few hard cases, each made to probe one known difficulty, show what breaks; a random sample is still needed to predict normal results)

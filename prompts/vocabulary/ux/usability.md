@@ -48,7 +48,7 @@
 - Keystroke-Level Model / KLM and GOMS modeling (analytical execution-time prediction for frequent workflows)
 - Dogfooding and friction logging
 - Paper-cut usability audits
-- Quality-of-life feature / QoL (a small convenience, such as autosave or snapping, removes daily friction and leaves the main function as it is; plan a pass for these)
+- Quality-of-life feature / QoL (a change that makes a game or program easier to use while leaving how it plays as it is; plan a pass for these)
 
 ## Usability Metrics
 

@@ -12,7 +12,7 @@
 - Importance sampling / Multiple Importance Sampling / MIS
 - Low-discrepancy sequences (Sobol, Halton, stratified, Owen scrambling)
 - Next-event estimation / NEE
-- Russian roulette and bounce limit / ray depth (weak light paths end at random vs. all end after a set number of bounces; if glass turns black, raise the transmission limit)
+- Russian roulette and bounce limit / ray depth (weak light paths end at random vs. all end after a set number of bounces; many layers of glass need a higher limit)
 - Resampled importance sampling / RIS
 - ReSTIR DI / GI and stochastic many-light sampling
 - Path guiding (learned directional sampling distributions)

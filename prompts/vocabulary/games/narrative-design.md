@@ -42,7 +42,7 @@
 - Visible character arc (one feature, such as hair, posture, or clothing, changes at story turning points; list each state among the assets)
 - Diegetic world rules and internal consistency
 - Living world (places and people go on while the player is away; after a time skip, state what each faction and character did meanwhile)
-- Extrapolation in worldbuilding (change a few facts of the real world, keep the rest, and work out what follows for daily life; otherwise the idea is only decoration)
+- Extrapolation in worldbuilding (put a few changes into a world of known facts, then work out how people respond; the responses show what a change means)
 - Limitations over powers / Sanderson's second law (one writer's rule: what a power costs or cannot do interests people more than what it can do; never drop a limit just to solve the plot)
 - Tone pillars and narrative-design pillars
 - Tonal shift vs. tonal whiplash (a planned change of mood vs. an abrupt one that throws people out; name each mood and the point where it turns)
@@ -63,7 +63,7 @@
 
 - Quest state machines (undiscovered, active, failed, complete)
 - Branching quest objectives and alternate resolutions
-- Fetch quest (collect listed items and bring them back; dull unless each item has its own choice, danger, or story, so add one or cut the errand)
+- Fetch quest (collect listed items and bring them back; dull unless the return brings a real choice, a good scene, or a secret, so add one or cut it)
 - Sequence-breaking resilience and state recovery
 - Orphaned-quest and soft-lock prevention
 - Companion approval and relationship state graphs

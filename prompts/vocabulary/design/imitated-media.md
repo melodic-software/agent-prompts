@@ -48,7 +48,7 @@
 - Fake computer desktop / fake operating system (the game takes place on a made-up computer screen with windows, folders, and a pointer)
 - Screenlife (a story told wholly through the windows, calls, and pointer on a device's screen; decide whose screen it is and what guides the eye)
 - Early homemade web page (tiled backgrounds, blinking signs, counters, clashing type)
-- Split-flap display (each letter flips through hinged half-cards, wrong ones first, until the right one lands with a clatter, as on old station boards)
+- Split-flap display (each letter is split across two flaps, which turn past other letters until the right one lands with a clack, as in old stations)
 
 ## Real Materials
 

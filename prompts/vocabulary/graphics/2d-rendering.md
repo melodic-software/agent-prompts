@@ -48,7 +48,7 @@
 - Emissive sprite extraction and selective 2D bloom masks
 - Light-cookie projection and animated caustic overlays
 - Planar 2D water reflections with sine and noise ripple distortion
-- Drop shadow vs. projected shadow / sheared skew-sprite shadow (an even, offset copy makes a thing seem to float vs. a slanted one on the ground makes it stand; sharp at the contact, softer farther off)
+- Drop shadow vs. projected shadow (an offset copy makes a thing seem to float vs. a shadow cast on the ground shows where it stands; sharpest at contact)
 - Day-night ambient ramp tinting and palette-graded lighting
 
 ## GPU 2D Vector Path Rendering

@@ -52,7 +52,6 @@
 - Abstract art (works with shape, color, and mark instead of picturing visible things accurately)
 - Trompe l'oeil (a picture made to be taken for the real thing)
 - Anamorphosis / anamorphic illusion (a distorted picture that looks right only from one viewpoint or in a curved mirror; moving away reveals the trick)
-- Non finito (parts left rough or unfinished on purpose; in a game or film, such parts can show what is not yet known or remembered, and sharpen later)
 
 ## Critical Analysis
 

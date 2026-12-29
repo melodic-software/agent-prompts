@@ -53,7 +53,7 @@
 
 - Uncompressed PCM
 - Lossless vs. perceptual codecs (FLAC vs. AAC and Vorbis)
-- Lossy transcode / fake lossless (compressed sound saved in a lossless file stays damaged; a hard ceiling near 16 kHz in a spectrogram is a typical sign)
+- Lossy audio re-saved as lossless (what MP3 or AAC discarded stays lost; a hard ceiling near 16 kHz in a spectrogram is typical of 128 kbps)
 - Psychoacoustic masking / MDCT subband coding
 - Gapless looping / encoder-delay priming compensation
 

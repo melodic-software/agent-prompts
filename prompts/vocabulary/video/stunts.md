@@ -24,7 +24,7 @@
 - Stunt air bag (chosen by height and weight, and inspected before each use)
 - Wirework / wire assist (a performer moves in a harness on lines; sudden acceleration is a danger; without a push-off and weighted landing it floats)
 - Texas switch (actor and double trade places behind something, in one shot without a cut)
-- Stunt dummy (a life-size figure takes the performer's place, to test a dangerous stunt first or to take a fall seen only from far away)
+- Stunt dummy (a lifelike figure takes the performer's place, to test a dangerous stunt first or to be thrown, hit, or blown up on camera)
 - Skip framing / skip printing (frames are dropped at a steady rate, so a stunt done slowly plays fast; move every limb equally slowly, or the arms seem to flail)
 - Full burn vs. partial burn (flames on much of the body or near the head vs. one limited area; each person needs a safety crew, so simulate crowds)
 

@@ -12,13 +12,13 @@
 ## Breaking Down a Scene
 
 - Purpose of a scene or shot vs. objective of a character (what it must do for the story, which guides camera, light, and sound, vs. what one person in it wants)
-- Scene beat vs. action beat (a small shift in topic or tactic vs. one action or reaction, used to time a fight or shot; in script dialogue, "beat" means a brief pause)
+- Scene beat vs. action beat (a small change of subject, feeling, or behavior within a scene vs. one moment of a fight or chase; strung together in planning)
 - Character beat (a short moment inside a scene or fight, such as a look or a choice, that shows what someone feels or wants; give it a clear view)
 - Obstacle (whatever stands between a character and the aim, and so builds tension)
 - Scene turn / value change (something that matters to a character, such as trust or safety, is better or worse by the end; if not, ask why the scene is there)
 - Beats as a staging plan (people move and the camera changes where a beat turns, not at random)
 - Staging to the light (place people and camera where the main light already works best, instead of relighting the scene for every view)
-- Telling detail (one concrete, unexpected thing that only this place or person could produce; it implies more than extra description or action)
+- Telling detail (one concrete thing that captures what is unique about a person or place and suggests a meaning without stating it; cut weaker details)
 
 ## Staging the Action
 
@@ -41,7 +41,7 @@
 - Camera setup (one position of the camera with the lighting arranged for it; every new setup costs set time; distinct from narrative setup and payoff)
 - Planned shot vs. take vs. editorial shot (shot-list view vs. one recorded attempt vs. media span in a cut; one setup can yield many planned shots, one take many editorial shots)
 - Safety take (one more recording after a good one, made while the setup still stands, as a backup in case a fault is found only later)
-- Oner / sequence shot, real vs. faked (a whole scene in one long take, so staging replaces editing and little can be fixed later, vs. shorter takes joined at hidden seams)
+- Oner / sequence shot, real vs. faked (a whole scene in one unbroken take, not covered from several angles, vs. several takes joined at hidden seams)
 - Coverage vs. shot-by-shot shooting (several angles repeat most of the scene and leave the choice to the editor vs. each shot is made for one moment, with little overlap)
 - Matching reversals (two facing shots mirror each other in size, lens, and height; a small accidental difference looks like a mistake)
 - Internal vs. external reversals (the camera stands between the two people, so we take part, vs. outside them, so we watch)

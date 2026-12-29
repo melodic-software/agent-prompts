@@ -40,7 +40,7 @@
 - Content light level metadata (MaxCLL / MaxFALL)
 - HLG (ARIB STD-B67 / ITU-R BT.2100)
 - Diffuse white / HDR headroom
-- Middle gray (the agreed midtone, about 18 percent reflectance, against which exposure and materials are set, so parts made separately match)
+- Middle gray (the midtone, about 18 percent reflectance, that light meters and auto exposure aim for; film a gray card in each setup to match shots)
 - Reference white calibration
 - Display-referred peak luminance
 
@@ -53,7 +53,7 @@
 - Assign profile vs. convert to profile (relabels the same numbers, so the look changes, vs. rewrites the numbers to keep the look; assign only to fix a missing or wrong label)
 - OpenColorIO / OCIO pipeline configs and role-based transforms
 - Display calibration and Delta-E verification probes
-- Test pattern / test card (an artificial picture of known colors, fine lines, and smooth ramps, checked after every step to find the one that damages it)
+- Test pattern (an artificial picture of known colors, fine lines, and smooth ramps, checked after every step to find the one that damages it)
 - CICP / NCLX signaling
 - Rendering intents (perceptual, colorimetric, saturation)
 - Gamut mapping

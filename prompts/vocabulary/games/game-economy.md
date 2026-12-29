@@ -11,7 +11,7 @@
 - Soft currency vs. hard currency vs. specialized tokens
 - Inflation, deflation, and currency-velocity tracking
 - Time price (what a thing costs in time needed to earn it; put every item and reward in minutes of play, so that different currencies compare)
-- Mudflation and power-creep decay controls (old goods lose value as new ones flow in, or as each release outdoes the last; plan limits and costs early)
+- Mudflation and power-creep decay controls (old goods lose value as stronger ones arrive; use item decay, item removal, or goals beyond a higher level cap)
 - Wealth-concentration Gini monitoring and luxury sinks
 - Item durability, repair, and upkeep drains
 - Structure decay upkeep drains (anti-clutter territory maintenance)

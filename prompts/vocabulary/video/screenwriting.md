@@ -7,7 +7,7 @@
 - Genre (a family of stories that share a kind of setting, character, plot, and theme)
 - Stakes (what the character loses if they fail; a small personal loss often grips more than a threat to the world, so tie the big danger to one)
 - Protagonist vs. antagonist (central character whose choices drive the story vs. any opposing force, human or environmental, blocking that goal)
-- Foil vs. straight man (a character whose contrast makes another's traits stand out vs. the calm partner whose reactions make the other's chaos funny)
+- Foil vs. straight man (a character whose contrast makes another's traits stand out vs. the serious partner who feeds the comedian lines to joke on)
 - Villain as the hero of their own story (the opponent believes they are right; write that reason in their own words before writing their scenes)
 - Character arc vs. emotional arc (how a person changes from beginning to end vs. the rise and fall of feeling over the whole story, which studies estimate from its words)
 - Motivated vs. earned (a line or act follows believably from what came before vs. the story has laid enough groundwork for a big moment)
@@ -18,7 +18,7 @@
 - Three-act structure (setup, confrontation, and resolution, often about a quarter, a half, and a quarter; a disputed model, not a law)
 - Four-act structure (setup, complication, development, and climax of roughly equal length; a rival model, not the four breaks for advertising in television)
 - Hero's journey / monomyth (Joseph Campbell's model of departure, trial, and changed return; the claim that all myths share it is a popular myth itself and disputed)
-- Ordinary world (normal life shown before the story disturbs it; without it, viewers cannot tell what is strange or what the character may lose)
+- Ordinary world (normal life shown before the story disturbs it, so that the strange new world stands out by contrast)
 - Story circle (writer Dan Harmon's own eight steps: a character leaves the familiar, gets a wish, pays for it, and returns changed)
 - Nonlinear story vs. flashback (events are told out of their order in time vs. one scene from the past placed in the present)
 - Narrative sequence vs. effects sequence (story scenes forming one larger dramatic step vs. post-production editorial or VFX shot group; map IDs explicitly when they diverge)
@@ -41,7 +41,7 @@
 - Scene and sequel (a pair: an attempt that goes wrong, then the reaction and new decision)
 - Dilemma (a choice in which every option costs something; an obstacle only blocks)
 - Set piece (a large, self-contained scene planned as a high point; it costs a lot, so ask first what the story would lose without it)
-- Comic relief vs. bathos (a light moment that releases tension vs. a sudden drop from serious to silly, which robs an event of weight; mark where jokes are banned)
+- Comic relief vs. bathos (a light moment that releases tension vs. an abrupt drop from lofty to commonplace that makes the serious part ridiculous)
 - Button / kicker (a last line or image that closes a scene with a point; other fields use "kicker" for a lamp or a light news story)
 
 ## What the Audience Learns

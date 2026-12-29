@@ -14,7 +14,7 @@
 - Build vs. buy / make or buy (look first for a ready-made part to use or adapt; build only what it cannot do or what sets the work apart, and count the upkeep of both)
 - Boring technology vs. innovation tokens (tools with well-known limits and failures as the default vs. a small fixed number of new tools, kept for what makes the project special)
 - Trade study / trade-off study (agree on the criteria first, judge a wide range of workable options by them, and record why each was kept or dropped)
-- Bake-off (rival tools, models, or suppliers do the same real task, scored on criteria set beforehand; a seller's own demo proves little)
+- Bake-off (rival tools, models, or suppliers are tested side by side on your own real work and scored against measures agreed beforehand)
 - Rolling-wave planning (detail near-term work thoroughly; keep distant milestones coarse)
 - Working backward / reverse planning (fix the end result or the due date first, then go back step by step to find what each earlier step must deliver, and by when)
 - Concentric development (build the core well first, then add ring after ring, so that there is something to show whenever time runs out)
@@ -22,7 +22,7 @@
 - Levels of done (one author's scale of how far a feature goes for now: judgeable, integrated, shippable, or polished; work may stop at any level)
 - Circuit breaker (timebox cap that halts runaway work for re-scoping rather than silently extending)
 - Scope creep / feature creep (unplanned extras keep coming in while date and budget stay; weigh each: refuse it, defer it, or pay with time, money, or a cut elsewhere)
-- Development hell (a project is reworked for years as its aim, audience, or leaders keep changing; set a date or test at which it ships, shrinks, or stops)
+- Development hell (a project sits stalled before production, often for years, over money, legal, or creative trouble; set a date to move on or stop)
 - Frozen show (theater: from a set day before the opening, nothing in script, music, or stage is changed anymore; software calls it a freeze)
 
 ## Backlog Flow
@@ -42,7 +42,7 @@
 
 - Critical Path Method / CPM (longest dependent task chain setting minimum project duration)
 - Float / slack (how long a task can slip without delaying the milestone)
-- Long-lead item (a part, license, or approval so slow to get that it can delay the whole; list these first and request them before the rest is settled)
+- Long-lead item (a part or material that takes so long to get that it must be ordered before the rest to keep the schedule; list these first)
 - Contingency reserve (time and money held back for trouble that past work shows is likely; size it from the listed risks and past jobs, and expect to spend it)
 - Critical Chain buffers (centralized project and feeding buffers replacing padded task estimates)
 - RAID log (Risks, Assumptions, Issues, Dependencies register)

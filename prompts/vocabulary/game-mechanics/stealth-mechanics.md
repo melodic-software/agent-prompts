@@ -8,7 +8,7 @@
 - Movement stance profiles (sprint, walk, crouch, prone)
 - Corner-peeking, leaning, and keyhole observation
 - Silhouette contrast against bright doorways and skylights
-- Active camouflage / cloaking (a surface shows what lies behind it; real attempts work best from one viewpoint, so choose perfect hiding or a shimmer at the edges)
+- Active camouflage / cloaking (a surface shows what lies behind it; real attempts work best from one viewpoint, so decide how moving past reveals it)
 - Light-source extinguishing (switches, snuffing, EMP)
 - Environmental noise-masking (thunder, machinery, intercoms)
 - Peripheral vs. central vision-cone detection speed
@@ -49,7 +49,7 @@
 - Breaking line-of-sight and last-known-position lures
 - Alert-to-search escalation tiers (investigate, sweep, combat, lockdown)
 - Fail-forward stealth recovery (break contact, reposition, reset to caution)
-- Objective that forces exposure (required tasks make noise, show light, or lead into the open, so progress and safety pull against each other)
+- Objective that forces exposure (the way to the goal crosses loud floors or open space, so getting closer means risking being heard or seen)
 - Guard radio check-ins and missing-patrolman suspicion
 - Panic-room retreats and target evacuation triggers
 - Smoke bombs, flashbangs, and rapid disengage escapes

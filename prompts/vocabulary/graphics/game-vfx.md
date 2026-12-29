@@ -10,7 +10,7 @@
 - Lifecycle curves (size, velocity, drag, rotation, alpha over normalized age)
 - Curl-noise turbulence, vortex, and 3D vector-field advection
 - Effector / falloff field (an invisible, movable region changes the copies, particles, or fragments inside it, less so toward its edge)
-- Particle attractor / target points (a force pulls particles to a point, grid, or shape; add drag so they settle; a little noise looks alive, noise alone looks aimless)
+- Particle attractor / target points (a force pulls particles toward a point, a surface, or a set of points; add drag to slow them and keep them together)
 - Simulation upres / upressing (fine detail is added on top of an approved low-resolution simulation; running it again at higher resolution can change the movement)
 - World-space trailing vs. local-space attached simulation frames
 - Camera-facing billboard, axis-locked, and velocity-stretched particles
@@ -58,7 +58,7 @@
 - Interior material (faces exposed by a cut or break get a material of their own, such as raw wood or bare brick; bark or paint belongs only on the outside)
 - Interior pieces for destruction (an object to be blown up needs contents, such as floors, pipes, and wires, that fly out; a broken empty shell looks fake)
 - Primary vs. secondary simulation (large chunks or water move first vs. dust, pebbles, or spray emitted from that motion as fine detail; approve the first before the second)
-- Swap hidden by an effect (a flash, smoke, or debris covers the instant one thing replaces another, such as a whole object and its broken pieces)
+- Swap timed to an effect (at the instant of the break, the whole object is hidden, its ready-made pieces are shown, and a particle burst and sound play)
 - Dynamic debris settling, fade-out, and sleeping-body cleanup
 - Gibs / gibbing (pieces that a body or object bursts into when destroyed, or the act; gore can raise the age rating, so agree on the amount early)
 - Interactive persistent trail render buffers (snow, mud, sand, water ripples)
@@ -68,9 +68,9 @@
 - Negative phase of a blast (after the outward push, pressure drops and air rushes back in; pull dust and leaves inward, more weakly, as a second beat)
 - Global wind (one wind drives plants, cloth, hair, and smoke alike, and moving bodies add gusts; with separate winds, smoke can drift against the trees)
 - Wind-driven foliage and cloth impulse reactions to nearby blasts
-- Buoyant plume vs. jet (hot gas rises by itself in widening, rolling billows vs. is forced out under pressure as a fast stream, as from a blowtorch)
+- Buoyant plume vs. jet (hot gas rises because it is lighter than the air vs. is driven out of an opening by its own momentum; both widen as they mix)
 - Volumetric smoke-billow intersection and dissipation plumes
-- Vortex ring / toroidal vortex (a doughnut of gas or water that rolls inside out as it travels; a large rising fireball curls into one, which makes the mushroom cap)
+- Vortex ring / toroidal vortex (a doughnut of fluid that keeps circulating around its own ring as it travels; a large rising fireball rolls up into one)
 - Screen-edge status overlays (frost creep, impact vignette, damage flash)
 
 ## VFX Readability

@@ -11,8 +11,8 @@
 
 - VFX breakdown, two meanings (a list of every shot that may need effects, with the assumed method, vs. a video that shows how finished shots were made)
 - Full-CG shot vs. plate-based shot (nothing was filmed: framing is free, but shake and lens flaws appear only if added vs. real footage sets the framing and brings the flaws)
-- Mixed-technique shot vs. intercutting techniques (model, puppet, and CG each do what they do best in one picture vs. take turns by shot, such as puppet close-ups and CG full-body views)
-- CG augmentation vs. CG replacement / virtual reskin (keep what was filmed and add only what is missing vs. track a plain vehicle or actor and cover it entirely; motion and dust stay real)
+- Mixed-technique shot vs. intercutting techniques (puppet and CG share one picture, each doing part of the work, vs. take turns by shot, so they must match exactly)
+- CG augmentation vs. CG replacement / reskinning (keep what was filmed and add or repair parts vs. track a filmed vehicle or creature and cover it with a digital one)
 - Fix it in post vs. fix it in pre (a problem on set is left for later repair, usually at higher cost, vs. solved during preparation)
 - Vendor / effects house (an outside company hired to make part of the work)
 - Turnover (the chosen, cut footage and its data go to the effects team, so that work can start)
@@ -20,7 +20,7 @@
 ## Who Does It
 
 - VFX supervisor vs. VFX producer (answers for how effects look and are made vs. for schedule, money, and people)
-- Technical director in effects / FX TD, lighting TD (builds the simulations, light setups, and tools that shots need; not a manager, nor the live-television job)
+- Technical director in effects / FX TD, lighting TD (an artist with technical skills who builds simulations or lights and renders shots; not a manager)
 - Data wrangler (records camera, lens, light, and position data on set for later use)
 
 ## Material from the Set
@@ -38,11 +38,11 @@
 ## Digital Doubles
 
 - Face replacement vs. head replacement vs. digital body (put an actor's face or whole head on a filmed double, or a digital body under the real head; swap as little as works, to keep real acting)
-- Floating head (a real or swapped head looks loose above its body; match light and color at the neck, add the head's shadow, and let the body move the neck)
-- Rotomation / body tracking (a digital body copies a filmed person frame by frame, so that added clothes, shadows, and water fit; rotoscoping only traces outlines)
+- Head-to-neck match (a swapped head looks wrong if neck length, proportions, or light differ from the body; replace the head and neck together)
+- Rotomation / body tracking (a digital body is matched to a filmed person, often frame by frame, so added reflections and light fit; rotoscoping only traces outlines)
 - CG takeover / digi-double handover (within one shot a filmed person becomes a digital one, or back; photos of the actor at that moment let light and color match)
 - Matte reveal between two states (two full versions, such as living and skeleton, run in step, and a moving mask picks which shows where; no true morph needed)
-- Motion limits of the original (a digital copy that moves faster or bends further than what it replaces gives itself away; measure speed and joint range, then cap both)
+- Motion limits of the original (a digital copy that must match a puppet or machine keeps to its speed and range of movement; measure both, then cap them)
 
 ## Shot Versioning
 
@@ -50,5 +50,5 @@
 - Version (one numbered attempt at a shot; every change gets a new number)
 - Version zero / v000 (the plate sent through the effects house's pipeline and back with no effects added, to prove that its color survives before the work starts)
 - Slate (an information frame before a shot: name, version, date, notes; not the clapperboard)
-- Temp comp / slap comp (a rough first combination: shows whether the parts fit while they can still be changed, and fills the place until the final one)
+- Temp comp / slap comp (a rough first combination that shows how the parts fit in space and color while they can still be changed)
 - CBB / could be better (a conditional final: minor-flaw shot approved near delivery for optional polish if time and budget allow)

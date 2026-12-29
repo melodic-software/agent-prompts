@@ -27,7 +27,7 @@
 - Sheen / cloth fuzz (tiny fibers catch light at the edges and send some of it back; without this layer, dark fabric looks like smooth plastic)
 - Anisotropy / anisotropic reflection (fine grooves or fibers stretch the shine across the grain, as on brushed metal, hair, or satin; name the grain direction)
 - Glints / sparkle (tiny mirror-like facets in snow, glitter, or car paint blink as the view or light moves; a smooth highlight or fixed dots miss this)
-- Retroreflection (light goes back to where it came from, so road signs, safety vests, and animal eyes flare only for a viewer beside the lamp)
+- Retroreflection (light goes back to where it came from, so warning signs and bicycle reflectors look bright to a viewer beside the lamp, such as a driver)
 - Hair and fur BCSDF (curve scattering with longitudinal, azimuthal, and medulla lobes)
 - Subsurface scattering (SSS / random-walk / screen-space: light enters skin, wax, or marble, spreads inside, and comes out nearby, which makes the surface look soft)
 - Plastic look (skin, marble, or leaves seem molded from plastic: the shine is too even or no light enters them; vary roughness, add subsurface scattering)
@@ -65,7 +65,7 @@
 ## Surface Weathering
 
 - Surface imperfections / specular break-up vs. weathering / patina (faint smudges and fine scratches in the roughness map break up the shine, even on a new thing, vs. rust, chips, and stains that show age)
-- Wetness / puddles / wet map (water darkens matter by its porosity and lowers roughness, but hardly changes smooth glass or metal; a map records where it fades)
+- Wetness and puddles (water darkens porous matter and makes it smoother, but hardly changes polished glass or metal; paint a mask to place the puddles)
 - Snow / dust accumulation
 
 ## Water Shading
@@ -80,7 +80,7 @@
 - Foam / whitecaps / shoreline wetness
 - Rain streaks / splashes
 - Texture-space simulation / UV-space simulation (drips, sweat, or frost are computed flat in the model's UV layout and shown as wetness and shading, not real liquid)
-- Snell's window and total internal reflection (from under water, the world above shrinks to a bright circle overhead; around it the surface is dark or mirrors what is below)
+- Snell's window and total internal reflection (from under water, the world above fits in a cone 97 degrees wide; outside it, the surface mirrors what is below)
 - Underwater scattering / absorption (Beer-Lambert law: with distance red fades first and contrast drops; do not lay one flat blue tint over the scene)
 
 ## Natural Surfaces

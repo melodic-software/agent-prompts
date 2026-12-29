@@ -20,7 +20,7 @@
 ## Alpha Compositing
 
 - Matte / alpha channel (a gray picture that says how much of each pixel belongs to the subject: white keeps, black removes, gray is partly see-through)
-- Premultiplied vs. straight alpha (colors saved already dimmed by the pixel's opacity vs. at full strength; reading one as the other leaves dark or colored fringes)
+- Premultiplied vs. straight / unassociated alpha (colors saved already dimmed by the pixel's opacity vs. at full strength; reading one as the other leaves dark or colored fringes)
 - Matte fringe / halo (a thin outline of old background left in half-see-through edge pixels; recover the subject's own color there)
 - Porter-Duff compositing algebra (source-over, destination-out, XOR)
 - Blend mode / transfer mode (how a layer mixes with those below; add or screen makes black vanish, multiply or darken makes white vanish, so often no mask is needed)

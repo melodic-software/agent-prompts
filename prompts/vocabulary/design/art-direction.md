@@ -11,7 +11,6 @@
 - Primary-reference curation discipline (anchoring look development in real-world craft over derivative tropes)
 - Stylistic analysis (several works in one style are compared; choices that recur, such as line width or number of tones, can become rules for new work)
 - Coherent stylization vs. style as a filter (shapes, textures, and lighting all follow one look vs. a shader laid over ordinary shapes, so only the surface has style)
-- Reserving a style for one kind of moment (if exaggeration serves only comedy, restraint still reads as serious; keep the strongest treatment for what counts)
 - Imitating the process vs. the surface (to copy another medium, list and obey its limits, such as few colors or stiff joints, vs. lay a filter over a picture made without them)
 - Homage vs. pastiche (a respectful nod to a known work, not a copy, vs. a piece made wholly in its style; name what may be recognized and what must be new)
 - Silhouette readability gate (solid black-fill recognition check at expected viewing and gameplay distances)

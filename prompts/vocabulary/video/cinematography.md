@@ -78,7 +78,7 @@
 - Color temperature in kelvin (warmth of white light; lower is warmer: 3200 studio tungsten lamps, 5600 daylight; match mixed lamps with gels, or contrast warm and cool)
 - Light falloff / inverse-square law (twice as far from a small lamp, a quarter of the light arrives, so a near lamp leaves the background dark; sunlight stays even)
 - Eye light / catchlight (a lamp's visible reflection in the eye, or the lamp placed to make it)
-- Family of angles (all directions from which a shiny surface mirrors light into the lens; place a white card there for shine, move lamps out to stop glare)
+- Family of angles (all directions from which a shiny surface mirrors light into the lens; fill it with a large light for shine, keep lights out to avoid it)
 - Specular highlight shaping and atmospheric haze
 - Practical dimming curves and flicker-free high-frame-rate ballast control
 - Amber drift (a filament lamp turns more orange as it dims; LEDs and lamps in 3D software usually do not, so shift their color too for a believable fade)

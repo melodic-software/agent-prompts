@@ -49,7 +49,7 @@
 - Point-cloud rendering (separate dots mark the surfaces, with no polygons joining them)
 - Smooth voxel isosurface extraction (Marching Cubes / Dual Contouring)
 - Stepped 3D animation / 3D on twos (each pose lasts two or three of 24 frames a second, as a finished look, as in drawn work; figures can stutter if the camera moves smoothly)
-- Drawn face on a 3D head (eyes and mouth are pictures swapped on the surface, with see-through parts, so they can take any shape without bending the mesh)
+- Drawn face on a 3D head (eyes and mouth are pictures on the surface, layered with see-through parts; shifting the picture changes the expression)
 - Tilt-shift miniature diorama depth-of-field framing
 - Papercraft, cardboard-cutout, and folded-crease shading aesthetics
 - Monochrome, high-contrast noir, and selective spot-color grading

@@ -46,7 +46,7 @@
 - Gameplay-camera FOV validation (verifying silhouettes, framing, and spatial reads at actual in-game camera angles and field of view)
 - Collision-envelope and modular-grid parity callouts (aligning decorative silhouettes to navigation clearance, hitboxes, and snap-grid increments)
 - Scale-reference figures embedded across environment concepts locking unmistakable architectural sizing
-- Levels of scale / nested detail (big shapes contain medium ones, and those small and tiny ones, without big jumps in size, so each closer look finds more)
+- Levels of scale (big shapes contain medium ones, and those many more small ones, without big jumps in size, so each closer look finds more)
 - Set-dressing vignette callouts establishing lived-in prop clusters and local storytelling accents
 - Time-of-day and weather-state key-art passes defining lighting shifts across a single location
 

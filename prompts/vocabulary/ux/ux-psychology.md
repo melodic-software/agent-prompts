@@ -48,10 +48,10 @@
 - Peak–end rule (with duration neglect; judging an experience by its strongest moment and end)
 - Goal-gradient effect (and endowed progress)
 - Labor illusion (operational transparency increasing perceived value)
-- Effort heuristic (people value work more when they can see how much effort went into it, so leave traces of the hand or show how it was made)
+- Effort heuristic (people often rate work as better when told it took more effort; repeat studies gave mixed results, so test it before relying on it)
 - Hot–cold empathy gap
 - Availability heuristic
-- Expectation bias (people see what they expect and miss what contradicts it; viewers warned of fakes also flag real footage, so ask an unwarned viewer first)
+- Expectation bias (people see or hear what they expect and act on it; viewers warned of a fake often flag real videos too, so ask an unwarned viewer first)
 - Anchoring effect (the first number or fact that people hear pulls their later guesses toward it)
 - Framing effect
 - Default and status-quo bias

@@ -17,7 +17,7 @@
 - Handheld rule / reciprocal rule (a rough limit for a full-size sensor: no longer than one over the focal length; subject movement still blurs)
 - Panning shot in photography (the camera follows a moving subject with a slow shutter: sharp subject, streaked background)
 - Long exposure (the shutter stays open for seconds, so that movement becomes trails or mist)
-- Light painting (in a long exposure, a moved lamp draws a glowing line or lights a dark scene bit by bit; copy the line for trails that build up, then fade)
+- Light painting (in a long exposure, a moved lamp draws a glowing line or lights the scene from out of view; copy the line for trails that build up)
 - Burst vs. focus stacking (many pictures in a second to choose from vs. several focus distances combined into one sharp picture)
 - Slit-scan (each strip of the picture records a different moment, so moving things stretch, smear, or form a tunnel; a shader can sample time per row)
 

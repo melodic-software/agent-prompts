@@ -40,7 +40,7 @@
 ## Combat Survivability
 
 - Armor-plate replenishment vs. regenerating shields
-- Ablative armor (a layer that is burned or worn away as it absorbs hits, so protection visibly runs out instead of refilling like a shield)
+- Ablative armor (a layer that burns or wears away as it protects, like a spacecraft heat shield, so cover visibly runs out instead of refilling)
 - Segmented health bars and healing channel times
 - Downed-state bleed-out and squad revive pressure
 - Suppression blur and incoming-hit aim-punch flinch

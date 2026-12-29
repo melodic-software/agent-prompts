@@ -23,7 +23,7 @@
 - Soft-to-rigid falloff (skin movement fades out before it meets armor or a shell, so its edge moves with the hard part; an abrupt change opens gaps or cuts through)
 - T-pose vs. A-pose canonical bind-pose ergonomics
 - Range-of-motion test / ROM sequence (a rig moves each joint to its limits to expose badly bending skin or clothes; an actor does the same to calibrate motion capture)
-- Blendshape interference / crosstalk (controls meant to be separate disturb each other, so moving one slider spoils another; remove the overlap or model the link on purpose)
+- Blendshape interference (shapes overlap, so moving one slider spoils the effect of another; resculpt to cut the overlap, or adjust to compensate)
 
 ## Collision Proxies
 

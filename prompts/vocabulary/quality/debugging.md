@@ -12,7 +12,7 @@
 - Automated commit-history regression bisection
 - Delta debugging (automated input minimization)
 - Differential debugging (working vs. failing comparison)
-- Known-good substitution / serial substitution (swap suspected parts one at a time for known good ones; if a swap ends the fault, that part is involved; two bad parts can mask each other)
+- Known-good substitution (swap one suspected part at a time for one known to work; if the fault goes, that part was bad; an untested spare can add a new fault)
 - Rubber-duck debugging
 - Causal-chain walkthroughs
 - Conditional breakpoints and watchpoints
@@ -45,7 +45,7 @@
 - 5 Whys causal inquiry
 - Fault Tree Analysis / FTA
 - Ishikawa / fishbone diagrams
-- Differential diagnosis / process of elimination (list possible causes, likeliest first; rule out any whose unavoidable effects are missing; test the one left, as the list may be incomplete)
+- Differential diagnosis / process of elimination (list possible causes, rate how likely each is, then test to support or rule out; do not stop at the first good fit)
 - Environment health verification before bug classification
 - Baseline regression comparison
 - Failing-first regression test pinning

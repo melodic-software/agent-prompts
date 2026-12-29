@@ -28,7 +28,7 @@
 - Structure from motion / SfM (software matches points across photos to find where each was taken and a rough 3D shape; blur, blank walls, or low overlap break it)
 - Camera intrinsics vs. extrinsics (focal length, image center, and lens distortion vs. position and direction; if both are known, skip the slow, error-prone solve)
 - Surface reconstruction (turns a point cloud, the loose dots from a scan, into a joined mesh; filter out stray points first, or the shape comes out distorted)
-- Non-Lambertian surface (looks different from each angle, as gloss, metal, and glass do; photo scans often leave holes there, so coat it matte or model it by hand)
+- Non-Lambertian surface (its look changes with the viewing angle, as with gloss and glass; photo scans fail there, so dust it dull or model it by hand)
 - Radiance field vs. textured mesh (a scene learned from photos, such as a NeRF, that looks real but is hard to edit or relight vs. a surface that ordinary 3D tools can edit)
 - View-dependent vs. view-independent appearance (changes as the viewer moves, as shine does, vs. one stored color per point, which freezes highlights)
 - Gaussian splatting / 3DGS (a radiance field of millions of soft colored blobs; draws in real time, faster than most NeRFs, but files are large and light is baked in)

@@ -8,7 +8,7 @@
 - Centered composition (the main subject sits in the middle; the two sides need not match)
 - Subordination (every part supports one dominant element)
 - Repetition with variation (a form returns with small changes, so it unites without looking copied)
-- Droste effect / mise en abyme (a picture holds a smaller copy of itself, and so on; suits screens, doors, and menus; the French term also means a story within a story)
+- Droste effect / mise en abyme (a picture holds a smaller copy of itself, and so on; the French term also means a story within a story that mirrors it)
 - Hierarchical proportion / hieratic scale (the important figure is bigger, whatever its real size or distance)
 - Pregnant moment (the single instant, just before the climax, that best suggests what came before and what follows)
 
@@ -30,9 +30,9 @@
 ## Pictorial Space
 
 - Picture plane (the flat surface of the picture, imagined as a window)
-- Breaking the frame / frame break (one part crosses the panel, card, or letterbox edge and seems to come forward; cut it out cleanly and use it rarely)
+- Breaking the frame / frame break (one part, such as a leaping fish, crosses the black bars at the picture's edge; the surprise grips viewers, so use it rarely)
 - Depth cue (any sign in a picture that tells how far away things are)
-- Ground plane (the floor a picture implies; what meets it lower in the picture looks nearer; a gap between a thing and its shadow shows how high it floats)
+- Ground plane (the floor a picture implies; what meets it lower in the picture looks nearer; a gap between a thing and its shadow shows that it floats)
 - Overlap (one object partly covers another, which shows which is nearer; not a tangent, where edges only touch)
 - Relative size vs. texture gradient (a familiar thing drawn smaller looks farther away vs. a surface pattern grows finer with distance)
 - Vanishing point vs. horizon line (where parallel edges seem to meet vs. the viewer's eye level; receding level edges of anything pasted in must aim at that line)
@@ -46,7 +46,7 @@
 - Pop-out (one item is found at once because it clearly differs from neighbors that are alike)
 - Crowding (something beside the point of gaze cannot be recognized, because its neighbors are too close)
 - Contrast masking (busy detail makes a flaw within it harder to see, so put joins there and spend the care on smooth areas; not a matte or cutout)
-- Motion masking (fast movement makes fine flaws, such as trembling surfaces, harder to see, but not missing parts; spend the care on calm, held views)
+- Motion masking (fast movement makes small flaws and changes harder to see; spend the care on calm, held views)
 - Scanpath (the order of stops and jumps that one viewer's eyes make)
 - Heat map vs. saliency map (where measured viewers looked vs. a computed guess, which gets weaker once viewers have a task)
 - Center bias vs. center preference (people look first at the middle of a screen vs. they like a single subject best near the middle)

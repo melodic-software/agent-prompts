@@ -35,7 +35,7 @@
 - One-way valves and drop-downs
 - Backtracking with transformed context
 - Point-of-no-return boundaries
-- Loading tunnel (a closed or winding passage, such as an airlock, hides the join between two areas and slows the player while the next one loads unseen)
+- Loading tunnel (a closed or winding passage, often with a door, hides the join between two areas and slows the player while the next one loads unseen)
 - Impossible space vs. non-Euclidean space (rooms overlap or join as no real building could vs. space itself is curved; games loosely call both non-Euclidean, so ask)
 - Open-zone triangle-rule sightline composition
 - Points-of-interest / POI density and pacing
@@ -50,7 +50,7 @@
 - Players rarely look up (a rule of thumb: things overhead go unseen unless light, contrast, or movement draws the eye, so add one and check in a playtest)
 - Visual landmarks and architectural beacons
 - Focal magnet / weenie (distant landmark pulling player curiosity)
-- Local relief (the height difference within the visible area; to make a peak or tower look huge, lower and flatten the ground around it)
+- Local relief (the height difference between nearby high and low ground; to make a peak or tower look huge, lower and flatten the ground around it)
 - Leading lines and floor-flow vectors
 - Value and color contrast for path hierarchy
 - Light-as-guide / lighting breadcrumbs
@@ -81,7 +81,7 @@
 ## Environmental Storytelling
 
 - Environmental storytelling vignettes
-- Static base with a few moving elements (a still crowd or painted view seems alive once a few detailed figures move; animate those, not the mass)
+- Static base with a few moving elements (a still picture or painted view gains life when parts such as water or a boat move gently; animate those alone)
 - Spatial narrative archaeology (lived-in world traces)
 - Ambient life and background ecosystems (creatures, plants, and crowds that live in a place on their own; give each a reaction to the player, such as fleeing)
 - Weather as rule vs. decoration (wind, rain, or dust changes what the player can do vs. only how the place looks and sounds)

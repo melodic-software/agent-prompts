@@ -3,13 +3,13 @@
 ## Functional Choreography
 
 - Functional animation (spatial continuity, causality, hierarchy)
-- Motion graphics / motion design (moving type, shapes, and symbols that explain or set a mood, not characters; brief them by what the viewer must learn)
+- Motion graphics / motion design (animated titles, logos, and shapes that tell a story or link scenes; brief them by what the viewer must learn)
 - Productive vs. expressive motion registers (calibrating kinetic energy to task frequency and tone)
 - Micro-interaction anatomy (trigger, rules, feedback, loops and modes)
 - Frequency-gated motion (less animation on high-frequency actions)
 - Standard duration scale
 - Choreography and tight stagger (linked items start a small, set delay apart, so a chain reads as a sequence with a direction; tune the gap in milliseconds)
-- Paired elements / matched easing (two things that must move as one need the same start, duration, and easing curve, or they drift apart in the middle)
+- Matched easing (two things that must move as one need the same start, duration, and easing curve, or their speeds differ and they part midway)
 - Choreography staging (parent-before-child reveal and exit-before-enter sequencing)
 - Asymmetric enter/exit duration
 - Focal guidance

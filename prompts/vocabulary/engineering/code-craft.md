@@ -33,7 +33,7 @@
 - Dead Code and Speculative Generality
 - Zombie code and commented-out code elimination
 - Cruft, stale shims, and code-to-artifact drift
-- Fighting the framework / working against the grain (every step needs a workaround; learn the tool's own way of doing the job, or choose another tool)
+- Working against the grain (work that goes against a tool's own way of doing things turns clumsy and slow; learn that way, or choose another tool)
 - Duplicate Code, Lazy Class, and Data Class
 - Feature Envy and Inappropriate Intimacy
 - Message Chains and Middle Man

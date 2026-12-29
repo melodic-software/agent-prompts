@@ -11,7 +11,7 @@
 - Onion skinning (ghosted previous and next frame references)
 - Registration in animation / peg registration (every drawing or sprite frame is lined up on the same pins, marks, or origin point; a slip shows as jitter)
 - Animating on ones, twos, and threes (each drawing stays for one, two, or three of the usual 24 frames a second; twos halve the work and suit most motion; fast moves need ones)
-- Moving hold vs. dead hold (a held pose keeps drifting, breathing, and blinking a little vs. freezing completely, which looks lifeless, above all in 3D)
+- Moving hold vs. frozen pose (a held pose keeps drifting slightly, with small breaths and eye movement, vs. stopping fully, which looks lifeless in 3D)
 - Line boil (deliberate frame-to-frame hand-inked wobble)
 - Dry-brush speed multiples and motion-arc stretch frames
 - One-to-two frame monochrome impact flashes (high-contrast hit bursts)

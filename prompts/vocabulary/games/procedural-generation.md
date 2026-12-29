@@ -17,7 +17,7 @@
 - Heightfield / heightmap (one height per point of a flat grid; cheap for terrain or water, but it cannot form caves, overhangs, or curling waves)
 - Terracing (a height map is cut to a few levels, so smooth hills become flat steps, mesas, or fields that are also easy to walk and build on)
 - Digital elevation model / DEM (measured heights of real ground on a grid, a base for believable terrain; some include trees and buildings; check the license)
-- Vertical exaggeration (heights are enlarged but widths are not, because true-scale terrain often looks flat; state the factor where accuracy matters)
+- Vertical exaggeration (heights are enlarged but widths are not, so land looks steeper and more dramatic than it is; state the factor where accuracy matters)
 - Signed distance field / SDF voxel terrain
 - Marching Cubes and Dual Contouring isosurface extraction
 - Hydraulic erosion

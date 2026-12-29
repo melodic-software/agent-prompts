@@ -7,12 +7,12 @@
 - Tension-release scare cadence and fatigue prevention
 - Safe-room sanctuary contrast and relief rituals
 - Anticipation silence and sudden sonic-drop vacuums
-- Slow burn (tension grows slowly from plain, believable normality; protect that quiet opening from cuts, because a later break needs it)
+- Slow burn (tension builds up gradually instead of bursting out at once; protect the quiet opening from cuts, since the build-up is the point)
 - Uncanny valley distortions and subtly wrong environments
-- Reversed human anatomy (a familiar body with a misplaced face or joints bent the wrong way disturbs; a standard human animation rig can often be reused)
+- Reversed human anatomy (limbs that move backwards make a familiar body chilling; wrong facial proportions disturb most on a lifelike face)
 - Monster reveal cadence and psychological habituation delay
 - Partial reveal vs. full reveal (only a sound, shadow, or limb, so players imagine and fear the rest vs. the whole creature, shown once they must understand or fight it)
-- Traces of an unseen creature (moving earth, bending posts, or dragged objects track where it is; cheap, tense, and a fair warning to the player)
+- Traces of an unseen creature (a faint sound or half-seen shape puts players on guard; what they imagine scares more than a clear, close view)
 - False alarms, decoy scares, and crying-wolf restraint
 - Stillness scare (a figure holds still until it passes for an object, then makes one small, clear move; a constant idle animation would spoil it)
 - Claustrophobic corridor framing and restricted sightlines
@@ -47,7 +47,7 @@
 
 ## Threat Loops
 
-- Persistent unkillable stalker patrol and pursuit loops (a steady walk and no flinch when hit can make the hunter feel inevitable, even if it can be outrun)
+- Persistent unkillable stalker patrol and pursuit loops (it can be avoided, not killed; it searches, follows noise, and its real footsteps warn players)
 - Dynamic threat pressure and room-search AI tension
 - Hide-or-flee loops (breath-holding, peeking, chase sprints)
 - Line-of-sight freeze entities and gaze-aversion threats

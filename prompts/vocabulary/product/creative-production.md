@@ -6,23 +6,23 @@
 - Pitch deck / treatment (compact commercial and narrative blueprint before funding)
 - Previs, techvis, stuntvis, postvis (creative staging, physical/engine feasibility, action planning with safety sign-off left to specialists, and post-capture placeholders)
 - Creative vs. logistical authority split (director owning vision vs. line producer owning schedule and budget)
-- Conceptual integrity (the whole follows one set of ideas, decided by one person or a few who agree; a good idea that does not fit is left out)
+- Conceptual integrity (the whole design is consistent, as if from one mind, so one person often decides; without it, parts keep changing and do not match)
 - Department head sign-off / greenlight package (cross-department feasibility approval before scaling)
-- Design for manufacturability / DFM (suit a design early to the tool, engine, or process that will make it, such as by using fewer parts, so every copy is easy and cheap to make)
+- Design for manufacturability / DFM (suit a design early to the process that will make it, such as with fewer setups, so each copy is easy and cheap to make)
 - Table read / scratch-track pass (early full-script timing and tone verification before production)
 
 ## Breakdown Tracking
 
-- Master asset list / asset bible (one list gives each character, prop, set, and system a unique name and description that all shots, files, and prompts reuse)
+- Asset list and shot casting (one list holds every character, prop, and set under an agreed name; each shot picks from it, so nothing is left out)
 - Shot, sequence, and feature breakdown (decomposing script or design into department work units)
-- Assigning work by character vs. by shot (one maker keeps a figure the same throughout vs. one does everyone in a shot, so the moment holds together; check where the parts meet)
+- Assigning work by character vs. by shot (one lead animator is responsible for a figure through the whole film vs. each shot is a task given to one artist)
 - Production ontology (entity semantics keeping kind, parts, inputs, evidence, approval, logical asset, source file, engine object, and review media distinct)
 - Dependency matrix (upstream-to-downstream department readiness links)
 - Production record separation (keeping observation, work item, review version, publish, and approval decision distinct rather than collapsing status into one label)
 - Asset status state machine (explicit lifecycle stages from in-progress through review to final without equating a workflow label to formal sign-off)
 - Recurring vs. one-time cost (paid again in every drawing, shot, camera, or variant vs. paid once; find what repeats and simplify it at the source)
 - Break-even point (the number of copies above which costly setup with a low cost per copy wins, so estimate your number first; in sales, income covers cost)
-- Complexity tiering / bidding (grade each shot or asset hero, mid-tier, or background by difficulty and closeness to the viewer; then estimate its cost per department)
+- Complexity tiering / bidding (shots are sorted into easy, medium, and hard, and the cost is estimated from the count of each; recheck, as grades change)
 - Value engineering (ask what each costly part is for, then serve that purpose for less; the name is often misused for plain cost cuts that sacrifice the purpose)
 
 ## Department Turnovers
@@ -32,7 +32,7 @@
 - Pipeline publish contract (governed handoff—new version, in-place update, or refusal—recording exact revision, destination, and permitted use; not public release)
 - No silent approval transfer (source edits, new revisions, or publishes never inherit prior sign-off; approvals bind to one named revision and stated use)
 - Version lineage / provenance graph (traceable parent-child history across asset revisions)
-- Change impact analysis vs. change order (a list of a change's knock-on work, cost, delay, and risks, made before agreeing, vs. the approved record that alters agreed or locked work)
+- Change impact analysis vs. change order (a study, before approval, of what a change does to cost, schedule, and other parts vs. the signed order to make it)
 - Department kickback (returning an off-spec turnover upstream before downstream work starts)
 
 ## Review Dailies

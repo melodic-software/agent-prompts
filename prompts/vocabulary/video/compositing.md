@@ -43,7 +43,7 @@
 ## Optical Integration
 
 - Integration vs. pasted-on look (an added thing is hidden by nearer things and lit, shadowed, blurred, and grained like the scene vs. seeming to lie on top)
-- Foreground and background parts of one effect (smoke, dust, or rain passes in front of, around, and behind a subject; all of it on top reads as pasted on)
+- Foreground and background parts of one effect (smoke around a subject needs some of it in front and some behind; split it by depth or use a holdout matte)
 - Perspective mismatch (a part seen from another camera tilt, height, or distance than its scene looks pasted in; settle all three before the part is made)
 - Black-level and white-point matching (an added part's darkest tones, shadows, and brightest tones are matched to the scene at the same distance before its color is adjusted)
 - Matching the light (every layer needs the same light direction, softness, color, and strength, and must dim and flicker in step; matched color alone looks wrong)

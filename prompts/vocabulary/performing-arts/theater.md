@@ -19,7 +19,7 @@
 - Sight line in a theater (a line from the outermost seats, showing how much of the stage they can see)
 - Fourth wall vs. breaking the fourth wall (an imaginary wall between stage and audience; characters act as if nobody watches vs. address the audience)
 - Levels and spike marks (raised platforms at different heights; marks on the floor for furniture and scenery)
-- Marking out / taping out (the floor plan of a set or room is taped at full size on a bare floor, to rehearse and judge the real distances before it is built)
+- Marking out / markup (the ground plan of a set, with furniture positions, is taped on the rehearsal room floor, so actors rehearse in the real layout)
 
 ## Facing the Audience
 

@@ -4,8 +4,7 @@
 
 - Set design vs. set decoration (the space and its walls vs. the furniture, fabrics, pictures, and small things that fill it)
 - Forced perspective (things built too small or too large, or placed nearer or farther, so size and distance deceive; twice as far looks half as big)
-- Duplicate set / double set (a flipped copy of the room, seen through an empty mirror frame or clear floor, plays the reflection; doubles must copy every move in step)
-- Poor man's process (a parked vehicle seems to drive because lights or reflections sweep past it one after another; light that stays still on faces gives it away)
+- Duplicate set (an empty mirror frame opens onto a flipped copy of the room; performers on both sides must copy each other's moves in step)
 - Process trailer / low loader (the car rides on a low trailer along a real road, so scenery, light, and jolts are real and the actor need not drive)
 - Rear projection / back projection (a filmed background thrown from behind onto a screen in back of the actors; a softer picture or jolts the actors do not share give it away)
 - Flat vs. wild wall (a light, movable piece of scenery that stands in for a wall vs. a wall that can be taken out to make room for the camera)
@@ -49,7 +48,7 @@
 - Multiples / repeats (several matching copies, so filming can go on after damage or for doubles)
 - Breakaway prop (made to break safely, such as a bottle of sugar glass)
 - Parts of a sword (blade, often with a groove, the fuller, to save weight; cross-guard; grip; pommel, a balancing end weight; name each part you want)
-- Pre-scoring / pre-cutting (weak lines are cut into a model, prop, or simulated object beforehand, so that it breaks apart where planned)
+- Pre-scoring / pre-cutting (weak lines are cut into a model or simulated object beforehand, so that it breaks apart where planned)
 - Graphic prop (a made thing with writing or pictures on it, such as a letter or label)
 - Fictional brand vs. greeking (an invented name and logo vs. hiding real ones; greeking is not placeholder Latin text here)
 - Livery (the colors and markings that show which group a vehicle belongs to; keep them as a separate layer over one model, legible from afar)

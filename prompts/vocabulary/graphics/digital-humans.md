@@ -66,7 +66,7 @@
 - Corneal refraction (the iris lies behind a clear dome that shifts its image as the view turns; an iris painted flat on the eyeball lacks this depth)
 - Limbus vs. limbal ring (soft cornea-sclera border vs. dark ring around the iris that shifts with corneal refraction; some texts use both names for the ring)
 - Iris caustic (a bright patch on the side of the iris away from the lamp, where the cornea gathers the light)
-- Pupil dilation and constriction (pupils widen in the dark or with strong feeling and shrink in bright light; a size that never changes looks lifeless in close-up)
+- Pupil dilation and constriction (pupils widen in the dark or with strong feeling and shrink in bright light; animate them so close-up emotion looks real)
 - Tear line / tear meniscus (the thin wet edge between eyeball and lid; it catches highlights and softens the border)
 - Lacrimal caruncle (the small pink bump in the inner corner of the eye; tears gather there, so it is one of the shiniest spots of a face)
 - Eye reflection occlusion (lids and lashes block part of what the eye would mirror; without it the eye does not seem to belong to the face)

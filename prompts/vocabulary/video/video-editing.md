@@ -20,7 +20,7 @@
 - Match on action (cutting mid-motion to mask edits via momentum)
 - Eyeline continuity and shot/reverse-shot conversational rhythm
 - 30-degree rule preventing unintentional jump cuts on single subjects
-- Motivated cut (a look, a sound, a move, or a story need calls for the new view, which must add something; without a reason the cut can feel jarring)
+- Motivated cut (something in the shot, such as a look or an event, gives the reason to change the view, and the new view adds information)
 - Split edits — J-cuts vs. L-cuts (audio leads picture vs. audio trails picture)
 - Match cut / match dissolve (two scenes are joined by a similar shape, called a graphic match, or by movement, sound, or idea; easier to notice than a match on action)
 - Deliberate jump cuts, elliptical compression, and rhythmic smash cuts
@@ -40,9 +40,9 @@
 - Montage modes (metric, rhythmic, tonal, overtonal, intellectual)
 - Constructive editing vs. creative geography (an event built only from details, never seen whole, vs. separate places joined so they seem to be one)
 - Cutaways, insert bridges, and B-roll concealing dialogue splice edits (a brief look at something else also hides a mismatch, a swap, or an effect's limits)
-- Cutting around (a weak, costly, or impossible moment is left out; shots before and after it, or a reaction, let viewers fill the gap)
+- Cutting around (a weak part of a take is left out or hidden by cutting to something else, such as a cutaway or a reaction)
 - Audio pre-lap and sound bridges smoothing abrupt location transitions
-- Hard cut vs. flash cut (a plain, instant change of shot; if the view barely changes, it is a jump cut, vs. a shot of a few frames, felt more than read)
+- Hard cut vs. flash cut (one shot instantly replaces another; if the view barely changes, it is a jump cut, vs. a burst of shots of one to three frames)
 - Reaction shot (someone responds; often stronger than the event itself)
 - Pillow shot (a quiet view of a place or object between scenes, without the characters; what it means is disputed)
 - Pan and zoom on stills / Ken Burns effect vs. 2.5D parallax move (a slow move over a still, perspective unchanged, vs. the still is cut into layers, holes filled, so near parts shift more)

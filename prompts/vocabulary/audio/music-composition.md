@@ -54,7 +54,7 @@
 - Needle drop (an existing recorded song used as the music of a scene)
 - Mickey-mousing (the music copies each movement on screen, often for comedy)
 - Empathetic vs. anempathetic sound (its mood matches the scene vs. it stays indifferent to what happens)
-- Click track vs. streamer (a metronome in the headphones keeps musicians in time with the picture and other takes vs. a line crossing the picture warns of a cue)
+- Click track vs. streamer (a metronome click keeps recording musicians in time vs. a colored bar crosses the picture and lands exactly on a cue)
 - Free timing (conducting by eye to marks in the picture, without a metronome)
 - Music editor vs. music supervisor (times, fits, and cuts the music vs. finds existing music and handles its licenses)
 

@@ -43,7 +43,7 @@
 ## Motion Execution
 
 - Motion control / moco (a computer-driven camera repeats a move exactly, so separately filmed layers line up; lights and props can repeat too; actors must match it)
-- Run-up and run-out of a camera move (room to reach full speed before the used part and slow down after it, so joined takes match in speed)
+- Run-up / pre-roll of a camera move (a motorized rig needs room to back up and reach full speed before the first used frame; do not start at its limit)
 - Physically plausible vs. impossible camera (a virtual camera moves as a real rig or person could, so it looks filmed, vs. flies anywhere, which is easy but can look artificial)
 - Judder / strobing in a pan (the background jumps from frame to frame because the camera turns too fast for the frame rate)
 - Seven-second pan (a starting point against judder at 24 frames per second: one picture width in no less than seven seconds)

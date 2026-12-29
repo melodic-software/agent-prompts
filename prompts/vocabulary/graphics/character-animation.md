@@ -3,13 +3,13 @@
 ## Animation Principles
 
 - Anticipation / wind-up (a smaller move first, often the opposite way, that gathers force and readies the viewer; leaving it out makes the action a surprise)
-- Follow-through vs. overshoot and settle (loose parts trail on after the body stops vs. the moving part itself goes slightly past its end pose and eases back, which suggests weight)
+- Follow-through vs. overshoot and settle (loose parts trail on after the body stops vs. the pose itself goes slightly past its end and eases back; both avoid a dead stop)
 - Overlapping action and drag (parts of a body move at different times and rates, and loose or heavy ones trail behind; if all move as one, it looks stiff)
 - Squash and stretch (flattening and lengthening make a thing look soft; keep its volume constant, or it seems to shrink and grow; rigid things stay as they are)
 - Arcs vs. ballistic motion (limbs swing along curves vs. a body's center in free flight keeps to one parabola and falls ever faster; slowing before contact looks fake)
 - Secondary motion (cloth, hair, and flesh driven by the main movement; without it a figure can look stiff; unlike a secondary action, it is not done on purpose)
 - Staging
-- Easing curves (how speed changes between two key poses; constant speed looks mechanical, but slowing to a stop at every key chops one move into several)
+- Easing curves (how speed changes between two key poses; constant speed looks robotic, so let things speed up as they start and slow as they stop)
 - Spacing / timing charts
 - Keyframe animation vs. motion capture vs. procedural animation (posed by hand vs. recorded from a performer vs. computed by rules or physics; mix them, as in a recorded walk with computed foot placement)
 - Pose-to-pose vs. straight-ahead (main poses first, then the frames between, for control of timing, vs. frame by frame in order, lively but apt to lose timing and size)
@@ -29,7 +29,7 @@
 
 ## Skeletal Rigging
 
-- Skeleton hierarchy / bind pose / rest pose (bones linked parent to child, and the neutral pose the skin was attached in; if that pose flashes on screen, animation is missing)
+- Skeleton hierarchy / bind pose / rest pose (bones linked parent to child, and the pose the skin was attached in, the only one that leaves it undeformed)
 - Control-rig vs. deform-skeleton separation (a few named handles, such as wing speed or jaw, that animators move vs. the hidden bones that bend the mesh; plan both before animating)
 - Driver / driven key (one control sets other values by rule, such as wheel turn from distance traveled, so one edit keeps every linked part in step)
 - Space switching (world, root, pelvis, prop parent constraints)
@@ -38,7 +38,7 @@
 - Skin weights / weight painting (painted values say how strongly each bone pulls each point of a surface; repaint them when a sleeve follows the wrong arm)
 - Linear blend skinning / LBS vs. dual-quaternion skinning / DQS (how bones bend a surface: the usual method pinches a twisted forearm like a candy wrapper vs. one that keeps it thick but can bulge at bends)
 - Blend shapes / morph targets / shape keys (sculpted versions of one mesh, mixed by weights; all need the same points in the same order, so make them from one model)
-- Corrective blend shapes / combination shapes vs. shot sculpting (a sculpted fix that returns with a pose, or when two shapes mix, such as smile and blink, vs. one for a single shot, leaving the rig alone)
+- Corrective blend shapes / combination shapes (a sculpted fix for skin that bends badly in a pose / one driven by other shapes, for when they mix badly)
 - Facial rigging (FACS: a system that describes every visible face movement as action units, the smallest movements, made by one or a few muscles)
 - Viseme vs. phoneme (the mouth shape that several speech sounds share vs. one speech sound; map many to one, and always close the lips on M, B, and P)
 - Coarticulation (neighboring speech sounds change each other's mouth shape, so fixed shapes in a row look wrong)
@@ -80,7 +80,7 @@
 
 ## Physics-Driven Motion
 
-- Passive vs. active motion (a coat moves only when the body or wind moves it vs. a living tail also moves itself; springs alone leave a tail limp)
+- Passive vs. active motion (a coat moves only when the body or wind moves it vs. a living tail can also move itself, so animate that part separately)
 - Spring-damper secondary motion / spring bones (hair, tails, and straps swing by calculation, not by hand; stiffness pulls them back to their pose, damping calms the wobble)
 - Ragdoll, full vs. partial (physics moves the whole limp body vs. only what lies below a chosen joint, by a blend weight, while animation drives the rest)
 - Active / powered ragdoll (joint motors pull a simulated body toward an animated pose, so it braces and flails as it falls; motor strength sets stiff to limp)
@@ -90,5 +90,5 @@
 - Directional additive hit-reactions
 - Muscle and skin simulation / muscle system (bones drive muscles, muscles move fat, and skin slides over them; a thick soft layer lags and jiggles, a lean animal's barely moves)
 - Rigged vs. simulated cloth, hair, and props (moved by bones, which any object can have, so it hits the planned pose, vs. by physics, which reacts by itself but is hard to direct)
-- Contact deformation (skin, cloth, or a cushion dents and bulges where something presses on it; without this, touching things seem to float or cut into each other)
+- Contact deformation (skin dents or bulges where something presses on it, such as a hand on a face; plain skinning lets the parts pass into each other)
 - Reaction delay and force mismatch (the time between a hit and the visible response; a reaction too weak or too strong for the push; both make a hit less believable)
