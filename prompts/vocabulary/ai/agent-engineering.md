@@ -27,6 +27,7 @@
 
 ## Orchestration Topologies
 
+- Agent harness vs. test harness vs. evaluation harness (lets a model act as an agent vs. drivers and test doubles that run a test suite vs. runs and scores evals)
 - Deterministic workflows vs. autonomous agent loops
 - Prompt chaining
 - Intent and capability routing
@@ -56,5 +57,5 @@
 - Agent enforcement ladder (code, schemas, evals, prose)
 - Bounded execution budgets (step, token, wall-clock, cost caps)
 - Loop, retry-thrash, and stall detection
-- Human-in-the-loop / HITL approval gates for irreversible actions
+- Human-in-the-loop / HITL approval gate (for irreversible actions; name who decides, on what, and which step waits, as the term alone is vague)
 - Reversibility-calibrated autonomous stewardship and noop backoff

@@ -21,7 +21,7 @@
 ## Agent Believability
 
 - Non-player character / NPC vs. bot (an inhabitant of the game world, such as an enemy, an ally, or a merchant vs. a stand-in that plays a human player's part)
-- Playtesting agent (a computer player that tries the game out for its makers, to find faults or measure balance)
+- Playtesting agent (a program that plays the game for its makers; say what it measures, such as faults or balance, because it cannot show fun)
 - Companion AI / buddy AI (an ally that should stay near and help without getting in the way)
 - Good AI vs. fun AI (an opponent that tries to win vs. a part of the design that serves the experience)
 - Illusion of intelligence (players see a mind behind clear reactions, speech, and movement, even when the rules are simple)

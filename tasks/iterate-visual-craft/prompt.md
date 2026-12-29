@@ -34,7 +34,7 @@ When `OUTPUT_MODE` is `apply` and `TARGET_DELIVERABLE` does not exist yet, build
 Spend the core iteration loop observing and exercising the live deliverable like a real user:
 
 1. Render or capture representative frames across key viewports, camera angles, lighting conditions, and interactive states, zooming in on focal surfaces, edges, typography, and motion seams.
-2. Play through or drive the real interactive flow end to end; verify visual liveness (non-blank, non-NaN frames; zero shader, GPU, console, or network errors; healthy frame pacing within `EXECUTION_BUDGET`).
+2. Play through or drive the real interactive flow end to end; verify visual liveness (non-blank, non-NaN frames; zero shader, GPU, console, or network errors; frame pacing within `EXECUTION_BUDGET`, measured on a hardware renderer or reported as not measured).
 3. Rank defects by perceptual and experiential impact; when `OUTPUT_MODE` is `apply`, fix the worst composition, readability, lighting, or feel flaws first (when `OUTPUT_MODE` is `report-only`, record the ranked defects without modifying repository files).
 
 ### 4. Fresh-Subagent Critique Gate
@@ -44,7 +44,7 @@ Treat the working state as a draft. Execute up to `MAX_CRITIQUE_ROUNDS` bounded 
 1. **Snapshot baseline:** capture labeled baseline frames or recordings (and record the clean baseline code/asset state when `OUTPUT_MODE` is `apply`).
 2. **Fresh-context critique:** dispatch a fresh, uncontaminated subagent reviewer—without author rationale or implementation excuses—to inspect the rendered captures and interactive behavior like a picky domain specialist and list concrete, prioritized flaws.
 3. **Focused polish pass:** when `OUTPUT_MODE` is `apply`, implement one tightly scoped polish pass addressing the highest-impact critique items without violating `EXECUTION_BUDGET` or disturbing unmarked elements (when `OUTPUT_MODE` is `report-only`, stop here and emit the prioritized critique plus concrete remediation plan).
-4. **Blind A/B comparison (`OUTPUT_MODE: apply`):** capture updated frames under identical camera, viewport, and seed conditions and have a fresh reviewer compare them without knowing which is the baseline; keep the revision only if it demonstrably beats the baseline without performance or correctness regressions—otherwise revert to the baseline and stop early.
+4. **Blind A/B comparison (`OUTPUT_MODE: apply`):** capture updated frames under identical camera, viewport, and seed conditions and have two fresh reviewers compare them, each in the opposite order and neither knowing which is the baseline; a split is a tie. Keep the revision only if both choose it without performance or correctness regressions; otherwise revert to the baseline and stop early.
 
 ### 5. Evidence Report
 

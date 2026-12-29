@@ -41,7 +41,7 @@
 - Soft launch (release in a few regions first, measured against goals set beforehand, to decide whether the game goes worldwide)
 - Store capsule (the cover picture of a game in a store, made in several fixed sizes)
 - Credits policy (written rules for who is named and in which role, covering everyone who worked on the game, contractors included)
-- AI-content disclosure (telling the store which content AI made before release and which it makes while the game runs)
+- AI-content disclosure (telling a store what generative AI made; each store sets its own scope, so reread its page before submitting)
 
 ## When Sales End
 

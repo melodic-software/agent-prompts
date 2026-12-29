@@ -334,7 +334,7 @@ Hold a cut review at fixed points: after the vertical slice, at the middle of pr
 - The player's purpose and the question to answer.
 - What to leave out.
 - Fixed values, budgets and interfaces, and who owns them.
-- The level of done and the proof, including the test map to add or update. An agent can prove that a build loads, scenarios pass and the frame rate holds; people must judge fun, feel and look.
+- The level of done and the proof, including the test map to add or update. An agent can show that a build loads, that stated rules held in the scenarios it ran, and that real input leads from start to ending. It cannot show that no fault remains. People judge fun, feel and look; see [Checking an Agent's Build](#checking-an-agents-build).
 - What the agent may change alone, and what it must escalate.
 
 **Have the agent ask back** before it builds, when the brief does not say:
@@ -344,3 +344,24 @@ Hold a cut review at fixed points: after the vertical slice, at the middle of pr
 - What gives way if time runs out?
 
 **Refuse:** polish on an unproven idea, a feature that runs only in its test room, a changed shared value without a list of users, and "done" without a playable build.
+
+### Checking an Agent's Build
+
+The table and the advice are recommendations; the linked findings are the evidence behind them.
+
+| Question | Evidence to ask for | Who decides |
+| --- | --- | --- |
+| Is a rule of the game kept? | A check of the game's state at every step, seen to fail on a planted fault | Script |
+| Can a player reach and use every button and control? | A run with real key, pointer or touch input in the exported build | Script, then you |
+| Does it move at the right speed and time? | Position and time from the game's state, against the values in the brief. Do not rely on a model that watches a recording: in a preprint on synthetic clips, models found faults that show only in motion [at close to chance](https://arxiv.org/abs/2605.21443) | Script |
+| Does it look right? | Captures beside the reference | You |
+| Does it run smoothly on a weak phone or computer? | Frame times on the [weakest supported device](#performance-budget); a browser's device mode is [only an approximation](https://developer.chrome.com/docs/devtools/device-mode) | Script, then you |
+| Is it fun, fair and clear, and does it feel right? | People playing | You and new players |
+
+- **A build that runs can still break its rules.** In a preprint on game logic tasks in one engine, [74% of failed scenarios](https://arxiv.org/abs/2609.21562) came from work that ran but broke a required behavior.
+- **A clean report is not a pass.** In a preprint with one planted fault in each 3D scene, [about ten graduate students found 83% and the best agent tested 42%](https://arxiv.org/abs/2609.40325), although all were told the kind of fault. Ask what was covered and what was not checked.
+- **Test systems together.** In a preprint on 60 tasks in one engine, [32% of the submissions that passed every check of the separate mechanisms](https://arxiv.org/abs/2612.34164) failed a check of how systems work together. Pause during an action, restart, and reload a save. Keep some of these as held-out tests, which the agent has not seen.
+- **After the first playable:** order repairs of named faults, and keep the best build, not the latest. In a preprint with one model and 30 starting builds of small browser scenes, [human ratings rose after notes from players or developers and fell after an agent's checklist report](https://arxiv.org/abs/2611.38800). The fall has no reported significance test, and after adjustment for raters the lead of players' notes over the checklist was significant with only one of two tools. So play the build yourself, and send what you saw, what you expected, where, and what must stay.
+- **New players:** one researcher recommends [six of each type of player for a round that looks for problems, and 100 for measuring](https://gamesuserresearch.com/how-many-players-do-i-need-for-a-playtest/). Do not let six decide which version is better.
+- **Ideas:** write your own first. In a peer-reviewed experiment with 60 people on a writing task, not on games, those who [used a language model from the beginning had ideas closer to the model's own](https://arxiv.org/abs/2502.06197); the number of ideas did not differ significantly.
+- **Connecting to an engine:** choose the technology before the agent reads makers' pages, which can steer it: [one framework's page for agents](https://phaser.io/llms.txt) tells assistants to start people on a product whose tools spend paid credits. Begin with files, command line and tests. For scenes and assets, look first for the engine maker's own connection. One maker warns that connected tools [run with your full local permissions](https://docs.unity.com/en-us/unity-cli/unity-cli-security), and that packages and assets can run code. Commit first, and keep secrets out of the project.

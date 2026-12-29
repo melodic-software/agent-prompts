@@ -49,7 +49,7 @@ Before ambiguous, open-ended, or high-risk work begins, ask the agent to restate
 
 When you lack precision in an unfamiliar domain (colorimetry, rollback netcode, formal verification, visual hierarchy), ask the agent to map the field's core terms and trade-offs before asking it to build anything. You can also load matching atomic term lists from [prompts/vocabulary/README.md](../prompts/vocabulary/README.md) or run [tasks/reframe-problem-vocabulary/README.md](../tasks/reframe-problem-vocabulary/README.md).
 
-**Operator takeaway:** Accurate domain vocabulary compresses vague wishes into exact engineering specifications.
+**Operator takeaway:** The right term helps you say what you mean; state the rule and the numbers as well.
 
 ### 7. Question the agent instead of only commanding it
 
@@ -117,9 +117,9 @@ After a major milestone or recurring failure pattern, run a short retrospective 
 
 ### 17. Build verification and feedback loops directly into the workflow
 
-Never rely on prose alone to enforce quality. Shift review criteria left into fast local hooks, linters, type checks, architecture tests, contract tests, and CI gates so the agent receives immediate, objective pass/fail feedback while it works.
+Never rely on prose alone to enforce quality: in a preprint on 2,053 checkable rules from agent instruction files, [54% were followed in every commit examined and 37% in none](https://arxiv.org/abs/2611.13709). Read the figures as rough: half of the rules had three such commits or fewer, and some of the checking scripts were wrong. Shift review criteria left into fast local hooks, linters, type checks, architecture tests, contract tests, and CI gates so the agent receives immediate, objective pass/fail feedback while it works.
 
-**Operator takeaway:** Tight automated feedback loops multiply agent reliability more than longer prompt instructions ever will.
+**Operator takeaway:** Give the agent a check that it can run, and keep some held-out tests that it cannot see. In a preprint on 30 systems programming tasks, [agents passed the visible tests and still failed some held-out tests that combined the same features](https://arxiv.org/abs/2605.21384).
 
 ### 18. Let agents test the product themselves end to end
 
@@ -149,7 +149,7 @@ Portable operator habits distilled from field practice with frontier coding mode
 
 Stop micromanaging step-by-step recipes when a frontier model can plan directly against a clear objective. Give it the complete outcome, hard constraints, and a deterministic scorer or pass/fail gate—and explicitly disambiguate execution budgets up front (for example, real-time `60fps` interactive rendering versus an offline quality-first render) so it never optimizes the wrong paradigm.
 
-**Operator takeaway:** Outcome plus measurable scorer beats brittle micro-instructions; always lock real-time versus offline budgets upfront.
+**Operator takeaway:** Outcome plus measurable scorer beats brittle micro-instructions; always lock real-time versus offline budgets upfront. A scorer covers rules and limits, not fun or taste; judge those yourself.
 
 ### 22. Attach raw drawings, screenshots, and marked-up diffs directly
 
@@ -159,7 +159,7 @@ Hand agents raw visual inputs—sketches, wireframes, style tiles, live screensh
 
 ### 23. Pre-specify control schemes and interaction thresholds in a Feature Map
 
-Before asking an agent to build, playtest, or verify a screen-driven app or game, capture exact control schemes, keybindings, pointer/gamepad mappings, deadzones, stable selectors, and observable end-state proofs in a repo-local Feature Map (see [tasks/build-run-verification-skill/README.md](../tasks/build-run-verification-skill/README.md)). Update the Feature Map only for intentional drift—never to mask a regression.
+Before asking an agent to build, drive, or verify a screen-driven app or game, capture exact control schemes, keybindings, pointer/gamepad mappings, deadzones, stable selectors, and observable end-state proofs in a repo-local Feature Map (see [tasks/build-run-verification-skill/README.md](../tasks/build-run-verification-skill/README.md)). Update the Feature Map only for intentional drift, never to mask a regression.
 
 **Operator takeaway:** Explicit controls and interaction thresholds turn vague UI or gameplay checks into repeatable, stateless verification loops.
 

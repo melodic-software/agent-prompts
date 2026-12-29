@@ -38,4 +38,4 @@
 - Fair use (a US defense for some uses without permission, weighed case by case; no fixed percentage or credit line makes a use fair)
 - Freedom of panorama (a legal exception for picturing works in public places; US law covers buildings, not statues, and some countries bar commercial use)
 - Work made for hire (a US rule that makes the employer or buyer the legal author, only in defined cases)
-- Human authorship (a US condition for copyright; in 2025 the Copyright Office said that prompts alone do not meet it)
+- Human authorship (a US condition for copyright; the Copyright Office says that with current tools prompts alone do not meet it; creative edits can)
