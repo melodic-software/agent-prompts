@@ -53,7 +53,7 @@
 
 ## Lookdev Graphics QA
 
-- Side-by-side comparison / A/B comparison (copy and reference share framing, pose, and light, and sit next to each other or alternate in one spot, so each difference shows)
+- Side-by-side comparison / A/B comparison / reference matching (copy and reference share framing, pose, and light, and sit next to each other or alternate in one spot, so each difference shows)
 - Validation against ground truth (first rebuild a case whose true result is known, such as a photographed scene; a match earns trust in the method only for similar cases)
 - Wedge (one setting is raised in small, labeled steps on the same frame and the best is picked by eye; settings that affect each other need a grid)
 - Blind comparison / blind review (judges see unlabeled options in random order and are not told which is new, real, or whose, because knowing it pulls the score)

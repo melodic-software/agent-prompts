@@ -16,7 +16,7 @@
 
 ## Matte Isolation
 
-- Chroma keying / green screen / blue screen (a backdrop is made see-through, often where its green or blue outweighs other colors; light it evenly, and keep that color off the subject)
+- Chroma keying / green screen / blue screen (a backdrop is removed, often by color difference, where green or blue exceeds other colors; light it evenly, and keep its color off people)
 - Chroma key suit / green suit (a helper or body part in the key color moves things in shot, then is removed; also film the scene without it, to fill the gap)
 - Luma key vs. saturation key vs. difference key (picks by brightness, such as fire on black, vs. by color strength vs. by what differs from a clean plate, the same view left empty)
 - Core matte vs. edge matte (a solid inner mask keeps the body opaque vs. a soft outer mask holds hair and blur; one mask for both leaves holes or bad edges)
@@ -40,9 +40,9 @@
 ## Motion Tracking
 
 - 1-point, 2-point, and 4-point corner-pin 2D tracking (optical T/R/S motion recovery from footage, distinct from production shot-status tracking)
-- Planar tracking and screen replacement (a flat surface is followed as a whole, so a new sign or phone picture takes on its perspective; blend old reflections back over it)
+- Planar tracking and screen replacement (a flat surface is followed as a whole, by a homography, so a new sign or phone picture takes its perspective; keep old reflections on top)
 - Optical-flow UV STMap warping for non-rigid cloth and skin paint fixes
-- 3D camera tracking / matchmove (the camera's path and lens are worked out from footage so added things stay put; distinct from production shot-status tracking)
+- 3D camera tracking / camera solve / matchmove (camera path and lens are worked out from footage so added things stay put; low reprojection error is good; not shot-status tracking)
 - Rigid 6-DOF object tracking aligning CG props inside moving plates
 - Track drift / slipping vs. locked track (an added thing slides off its spot as the picture moves vs. holds it on every frame; a grid laid on the surface shows small slips)
 - Stabilize and unstabilize (cancel a thing's motion, do the delicate work while it stands still, then restore the motion; put back only the patch to keep detail)

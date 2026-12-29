@@ -39,7 +39,7 @@
 
 - Spatiotemporal video synthesis (3D causal VAEs, temporal attention)
 - Text-to-video vs. image-to-video vs. video-to-video (from words alone vs. a still that sets the look, so describe the motion, vs. footage that gets a new look but keeps its layout and movement)
-- Temporal coherence / temporal consistency (neighboring frames agree; frames made one by one flicker and faces drift; judge the clip in motion, and check its physics separately)
+- Temporal coherence / temporal consistency vs. identity persistence (neighboring frames agree, with no flicker, vs. a face stays the same person all through; judge in motion, and check the physics too)
 - Cross-shot consistency / multi-shot consistency (people, places, and props change when shots are generated alone; feed the same approved references and descriptions into every one)
 - Motion-trajectory, optical-flow, and explicit camera-path conditioning
 - Motion transfer (filmed acting, the driving video, moves a character in a still picture; act instead of describing, and check the start pose the tool needs)

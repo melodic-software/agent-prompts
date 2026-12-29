@@ -3,7 +3,7 @@
 ## Camera Projections
 
 - Orthographic projection (parallel lines of sight, so things keep their size at any distance; tilted faces still look shorter)
-- Perspective projection (sight lines meet at the camera, so far things look smaller; a thing coming straight at it grows in place; longer focal length, narrower view)
+- Perspective projection / pinhole camera model (sight lines meet at the camera, so far things look smaller; a thing coming straight at it grows in place; longer focal length, narrower view)
 - Axonometric projection family
 - True isometric projection (35.264-degree pitch, 45-degree yaw)
 - 2:1 dimetric projection (pixel-aligned isometric ratio)
