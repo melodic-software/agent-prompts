@@ -212,7 +212,7 @@ Methods that hold at any stage, such as the proof of concept, walking skeleton a
 - **Chain of title:** Show [unbroken ownership of every underlying right](https://www.bfi.org.uk/get-funding-support/create-films-tv-or-new-formats-storytelling/discovery-impact-feature-funding/applying-bfi-national-lottery-discovery-feature-funding), from the original author to you. Expect a financier or distributor to ask for it.
 - **Assignment or license:** Hold a signed document from the maker of every outside asset, however small or informal, and keep one rights record. An assignment transfers ownership; a license only permits use, so note its [media, territory and term](https://www.amyemitchell.com/wp-content/uploads/ELI2015-Chapter8-Article.pdf).
 - **Layered rights:** For scanned, photographed or generated assets, list each layer separately (capture, subject, design, brand, place) and who holds it.
-- **License check:** For each generative tool or model, check separately the license of its code, the license of its trained weights and the terms for the output you will sell.
+- **License check:** For each generative tool or model, check separately the license of its code, the license of its trained weights and the terms for the output you will sell. The right to sell can depend on the plan in force when the asset was made: at one music generator, [a later subscription does not cover earlier songs by default](https://help.suno.com/en/articles/2425729).
 - **Likeness consent:** Obtain and record a person's direct consent before making a synthetic version of their face or voice. Without it, the work stops.
 - **Licensor guidelines:** Agree a document with the property's owner on what is allowed, forbidden and encouraged, and make it part of everyone's brief.
 
@@ -256,7 +256,7 @@ Methods that hold at any stage, such as the proof of concept, walking skeleton a
 - **Publishing:** Keep work private or limited to one scene until it is proven. Then release it by a deliberate, checked step as the version everyone uses.
 - **Input preparation:** Plan preparation as its own task with its own check, such as closed meshes, correct scale and named parts, before simulation or processing.
 - **Selection ratio** (like a film's [shooting ratio](https://www.fxguide.com/fxfeatured/actually-using-sora/)): Treat selection as the main labor of generated work. Write rejection rules, filter automatically, choose by eye, and budget by attempts per accepted result.
-- **Provenance record:** For each generated asset, record whose work it draws on and whether it competes with them. Prefer your own sketches, footage and models as the source.
+- **Provenance record:** For each generated asset, record the file, tool and version, plan, date, prompts, saved terms, inputs and your rights to them, human changes, any real person shown or heard, and whether it is a placeholder. Note whose work it draws on and whether it competes with them, and prefer your own sketches, footage and models as the source. The record feeds the [rights check](#rights-clearance) and does not replace it; an unknown right counts as none. For a small game, a commit note with the saved terms can do.
 
 ### Supervision
 
@@ -305,7 +305,7 @@ Methods that hold at any stage, such as the proof of concept, walking skeleton a
 ### Localization
 
 - **Internationalization:** [Design the product so that it can be localized](https://www.w3.org/International/questions/qa-i18n): separate text from code and allow for other scripts, formats and lengths. Do this in Pre-Production, because retrofitting costs far more.
-- **Pseudolocalization:** [Test with altered placeholder text before any translation exists](https://learn.microsoft.com/en-us/globalization/methodology/pseudolocalization), to find clipped layouts and text left in the code.
+- **Pseudolocalization:** [Test with altered placeholder text before any translation exists](https://learn.microsoft.com/en-us/globalization/methodology/pseudolocalization), to find clipped layouts and text left in the code. The same page suggests 40% more length for English source text. Short labels grow more: IBM figures quoted by the W3C give, for European languages, [an average of two to three times the English length for up to 10 characters](https://www.w3.org/International/articles/article-text-size.en.html).
 - **String freeze:** Lock the source text [so that translators work on words that no longer change](https://handbook.gnome.org/release-planning/freezes.html). For film and television the equivalent is the locked cut, because dubbing and subtitles follow its timing.
 - **Music and effects track** (M&E): Keep dialogue apart from music and effects, and keep a textless picture, so that a new language needs no new effects mix or grade.
 - **Localization review:** Have native speakers check the translation in the running product or finished picture, not in a spreadsheet. Include store pages, trailers and support text.
@@ -348,6 +348,25 @@ Methods that hold at any stage, such as the proof of concept, walking skeleton a
 - **Claim fallback:** List all third-party material and prepare a version that works without it, plus a second outlet, in case a platform blocks the original.
 - **Errors and omissions insurance:** This covers claims such as infringement. Ask early whether the buyer requires it; [one public film fund does](https://www.bfi.org.uk/get-funding-support/create-films-tv-or-new-formats-storytelling/discovery-impact-feature-funding/applying-bfi-national-lottery-discovery-feature-funding).
 - **Purchase wording:** If buyers receive a revocable license and not ownership, say so at the point of sale. A California law [signed in 2024](https://www.gov.ca.gov/2024/09/24/governor-newsom-signs-consumer-protection-bills-targeting-medical-debt-overdraft-fees-and-unfair-subscription-practices/) restricts words such as "buy" for [digital goods that are only licensed](https://sjud.senate.ca.gov/system/files/2024-06/ab-2426-irwin-sjud-analysis.pdf), with exceptions; check the current law in each market.
+
+### AI-Generated Content
+
+Here the term means content [created with a trained model](https://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia), not by an algorithm without training data. Rules differ and change, so answer these questions from the official page before you generate the first asset, because a store may refuse it, and again at every submission. This is not legal advice.
+
+| Who asks | Question to answer | Official page |
+| --- | --- | --- |
+| Steam | What generated content reaches players, and what stops illegal content if the game generates content while it runs? | [Content survey](https://partner.steamgames.com/doc/gettingstarted/contentsurvey) |
+| itch.io | Does the project contain material made by generative AI, as the site defines it? | [Quality guidelines](https://itch.io/docs/creators/quality-guidelines) |
+| Poki | Can you show, on request, which tools you used and how, with prompts and iterations? | [Content and player safety](https://developers.poki.com/guide/content-player-safety) |
+| Playdate Catalog | Is generated art, sound or text accepted, and how is AI-assisted code flagged? | [AI disclosure](https://help.play.date/catalog-developer/ai-disclosure/) |
+| Google Play, Microsoft Store | Does the product itself generate content while it runs, and which duties follow? | [Google](https://support.google.com/googleplay/android-developer/answer/14094294?hl=en), [Microsoft, 11.16](https://learn.microsoft.com/en-us/windows/apps/publish/store-policies) |
+| European Union | Could an image, sound or video falsely pass as authentic, and does an AI system talk to players or generate content for them? | [Transparency rules](https://digital-strategy.ec.europa.eu/en/factpages/quick-facts-transparency-rules-ai-systems) |
+| South Korea | Do you provide AI to players in the game, or only use it as a tool? | [Ministry summary of its guidelines](https://www.msit.go.kr/eng/bbs/view.do?sCode=eng&mId=4&bbsSeqNo=42&nttSeqNo=1215) |
+| US Copyright Office | Which parts did a person create, and which generated parts must an application exclude? | [Registration guidance](https://www.copyright.gov/ai/ai_policy_guidance.pdf) |
+
+- **Authorship in the United States:** the Copyright Office concluded in 2025 that, with the technology then available, [prompts alone do not give enough human control](https://www.copyright.gov/ai/Copyright-and-Artificial-Intelligence-Part-2-Copyrightability-Report.pdf). Human expression that remains visible, creative selection or arrangement, and creative changes can be protected. Keep dated drafts and edits.
+- **Ownership by contract:** a tool's maker can hand over only the rights it has. One assigns its rights ["if any" and warns that other users may receive similar output](https://openai.com/policies/row-terms-of-use/).
+- **Release check:** ship no placeholder and no asset without a [record](#asset-control), and include third-party notices. A filter for public code is not proof of originality: one vendor says that its agents [may still produce matches when it is set to block](https://docs.github.com/en/copilot/responsible-use/agents). Do not ask an agent to port a named project unless its license allows your use.
 
 ### Marketing Assets
 

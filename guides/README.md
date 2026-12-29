@@ -8,7 +8,7 @@ Each idea belongs to one guide: a method that fits any work goes in Problem Solv
 
 | Guide | Category | Summary |
 | :--- | :--- | :--- |
-| [Working with AI](working-with-ai.md) | Operator Playbook | Twenty-five field-tested habits for delegating bounded work, framing problems, managing context hygiene, closing verification loops, preserving session continuity, and mastering frontier visual/game craft. |
+| [Working with AI](working-with-ai.md) | Operator Playbook | Twenty-five practical habits for delegating bounded work, framing problems, managing context hygiene, closing verification loops, preserving session continuity, and mastering frontier visual/game craft. |
 | [Problem Solving](problem-solving.md) | Method Reference | Established methods for framing, researching, breaking down, planning, prototyping, testing, designing, judging and fixing any kind of work, each with what to do and why it works. |
 | [Production Pipelines](production-pipelines.md) | Process Reference | The ordered steps, handoffs and common failures of established pipelines in film, television, games, software and graphics, grouped by what each one hands over. |
 | [Post-Production Pipelines](post-production-pipelines.md) | Process Reference | The ordered steps for compositing pictures, replacing or altering a filmed performance, and finishing picture and sound. |

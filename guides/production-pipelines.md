@@ -14,7 +14,7 @@ This guide gives the order of work for making things: film and television, games
 - [Animation](#animation): [Keyframe Animation](#keyframe-animation), [Animation to a Locked Track](#animation-to-a-locked-track), [Motion Retargeting](#motion-retargeting), [Rotomation](#rotomation), [Paired Animation](#paired-animation), [Procedural Character Animation](#procedural-character-animation), [Virtual Camera](#virtual-camera)
 - [Simulation](#simulation): [Coarse-to-Fine Simulation](#coarse-to-fine-simulation), [Destruction Simulation](#destruction-simulation), [Fire Simulation](#fire-simulation), [Water Simulation](#water-simulation), [Character Effects](#character-effects), [Crowd Simulation](#crowd-simulation), [Simulation Study](#simulation-study)
 - [Photography](#photography): [Plate Photography](#plate-photography), [Motion Control Photography](#motion-control-photography), [Practical Effects](#practical-effects), [LED In-Camera Visual Effects](#led-in-camera-visual-effects), [In-Camera Compositing](#in-camera-compositing), [Miniature Photography](#miniature-photography), [Slit-Scan Photography](#slit-scan-photography), [Stop Motion Animation](#stop-motion-animation), [Matching Existing Footage](#matching-existing-footage)
-- [Generative Media](#generative-media): [Structure-Guided Generation](#structure-guided-generation), [Video Stylization](#video-stylization), [Long-Form Generated Video](#long-form-generated-video), [Image Inpainting](#image-inpainting), [Generative Model Fine-Tuning](#generative-model-fine-tuning), [Image-to-3D Generation](#image-to-3d-generation)
+- [Generative Media](#generative-media): [Structure-Guided Generation](#structure-guided-generation), [Video Stylization](#video-stylization), [Long-Form Generated Video](#long-form-generated-video), [Image Inpainting](#image-inpainting), [Generative Model Fine-Tuning](#generative-model-fine-tuning), [Image-to-3D Generation](#image-to-3d-generation), [Acceptance Checks for Generated Assets](#acceptance-checks-for-generated-assets)
 - [Physical Fabrication](#physical-fabrication): [Prosthetic Fabrication](#prosthetic-fabrication), [Mold Casting](#mold-casting), [Multipart Fabrication](#multipart-fabrication)
 - [Software Engineering](#software-engineering): [Productization](#productization), [Continuous Delivery](#continuous-delivery), [Machine Learning Model Development](#machine-learning-model-development), [Event-Driven Automation](#event-driven-automation), [Batch Processing](#batch-processing)
 - Continued in [Post-Production Pipelines](post-production-pipelines.md): Compositing, Performance Replacement and Finishing
@@ -859,9 +859,20 @@ Settle border cases in this order:
 2. Generate several cheap, rough models.
 3. Choose one by silhouette and proportion.
 4. Refine and texture only that one.
-5. Repair holes, hidden sides, scale and topology.
-6. Import it; test it at the intended distance.
+5. Repair holes, hidden sides, scale and topology. Before reducing the mesh, merge vertices that share a position but keep the texture coordinates of each corner; in an audit of one game, [reducing without this step tore a model apart](https://doi.org/10.5281/zenodo.23228592) (preprint).
+6. Import it; check its height and which way it faces; test it at the intended distance.
 7. Use it as background, or as reference for [3D Asset Production](#3d-asset-production).
+
+### Acceptance Checks for Generated Assets
+
+Recommended before an asset enters the build. For translations, see [Localization](product-lifecycle.md#localization).
+
+| Asset | A script checks | A person judges |
+| --- | --- | --- |
+| Pixel art | Canvas size, colors against the palette, and no partly transparent pixels unless intended; in a preprint, [every image from two models exceeded the requested number of colors](https://arxiv.org/abs/2611.40102) | The animation, looping at game speed |
+| Music loop | Loop points, and silence at the ends, because encoders of compressed audio [usually add padding](https://developer.chrome.com/blog/media-source-extensions-for-audio) | Several loops on the target device |
+| Voice | Transcript against the script | Every unusual name, because [a transcript can score well while one word is mispronounced](https://arxiv.org/abs/2607.02633) (preprint) |
+| Puzzle level, quest | A solver finishes it, and [its stored solution replays in the packaged game](https://arxiv.org/abs/2609.32208); every ending is reachable. A solver that stops at its limit has not shown that no solution exists | Many in a row, for repetition |
 
 ## Physical Fabrication
 

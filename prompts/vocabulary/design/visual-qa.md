@@ -33,7 +33,7 @@
 
 - Boundary-cardinality visual fixtures (zero, single, and maximum-density populations)
 - Ultra-long unbroken strings
-- Pseudolocalized, CJK, tall-diacritic, and mixed-direction bidi stress copy (30–50% expansion)
+- Pseudolocalized, CJK, tall-diacritic, and mixed-direction bidi stress copy (30–50% longer; two to three times as long for labels of 10 characters or fewer)
 - Missing, broken, and slow-loading media
 - Extreme numeric magnitudes
 - Failure-state snapshot coverage (inline error, offline banner, degraded fallback)

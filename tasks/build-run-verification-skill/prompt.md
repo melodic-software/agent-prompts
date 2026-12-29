@@ -39,7 +39,7 @@ A passing build or unit-test suite is insufficient. Execute and assert at least 
 | Browser web app | server responds and a page marker appears | Real user action in an automated browser: inspected screenshot, zero unexpected console errors, clean network responses |
 | Desktop GUI | window, accessibility, or log signal appears | Real UI interaction: inspected capture and clean runtime logs |
 | Library/SDK | the build or package import succeeds | Minimal external consumer script using the public API: asserted output |
-| Interactive game / real-time simulation | scene-ready marker, tick counter (`tick > 0`), or debug-bridge signal | Seeded scripted input through the drive-and-capture bridge: non-blank, non-NaN frames, zero shader, GPU validation, or console errors, expected state transition, and healthy frame pacing |
+| Interactive game / real-time simulation | scene-ready marker, tick counter (`tick > 0`), or debug-bridge signal | Seeded scripted input through the drive-and-capture bridge: non-blank, non-NaN frames, zero shader, GPU validation, or console errors, and the expected state transition. One path driven by real key, pointer, or touch events, because direct bridge calls do not test the controls. Renderer named; healthy frame pacing on a hardware renderer, or reported as not measured, because software rendering runs on the CPU |
 
 ### 5. Port-Scoped, Clean Teardown
 

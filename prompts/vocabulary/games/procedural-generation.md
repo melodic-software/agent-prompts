@@ -57,6 +57,7 @@
 - Mixed-initiative procedural generation
 - Online vs. offline generation / runtime vs. design-time (built while people play, for endless variety and little storage, vs. made ahead, so it can be checked and fixed)
 - Grammar / Markov procedural text generation
+- AI-generated vs. procedural content (made by a model trained on data vs. by an algorithm without training data; stores can treat them differently)
 
 ## Procedural Noise
 

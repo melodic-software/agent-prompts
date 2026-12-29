@@ -168,7 +168,7 @@ Decide location and interface at the first use, function by present need, and th
 | No second user has appeared | Leave it in place, claim "one user", and add nothing for imagined ones |
 | You want to call it proven reusable | Show a second real user. A third, unlike the first two, is stronger evidence |
 
-This departs from the majority on location only, and by judgment. Direction and a neutral name are cheap at the start, while a part that waits absorbs its first user's assumptions and invites a copy. The risk is a misjudged future user; the limits in the first row keep that mistake small.
+This rule is a preference, not a finding: it departs from most sources read, on location only. Direction and a neutral name are cheap at the start, while a part that waits absorbs its first user's assumptions and invites a copy. The risk is a misjudged future user; the limits in the first row keep that mistake small.
 
 - **Wrong abstraction:** If shared code gains a parameter and a branch for each user, [put the code back into each caller](https://sandimetz.com/blog/2016/1/20/the-wrong-abstraction), delete what that caller does not use, then extract only what is still the same rule.
 - **Throwaway copy:** Copy freely in an experiment that will be deleted. A copy that ships is either the same logic, which gets extracted, or different rules, which get a recorded reason.
