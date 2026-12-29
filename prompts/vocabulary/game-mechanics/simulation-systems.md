@@ -18,6 +18,10 @@
 - Thermoregulation coupling (ambient temperature, wind chill, wetness, insulation)
 - Shelter enclosure validation and weather-protection checks
 - Structural stability and load-bearing collapse graphs
+- Fuel continuity and firebreaks (fire passes between closely packed fuel; a gap with nothing to burn stops it unless embers jump over, so place gaps on purpose)
+- Fire front vs. spotting (the main line advances from fuel to fuel vs. windblown embers start new fires ahead of it; limit repeat jumps, or the whole map burns)
+- Fire propagation (each object holds fuel, heat, and moisture; past an ignition point it burns and heats its neighbors, so spread has causes, not dice rolls)
+- Fire triangle (fuel, heat, and oxygen must all be present; model all three, and water, smothering, or a gap puts fire out by rule, not as a special case)
 - Craft-from-nearby-storage logistics ergonomics
 
 ## Urban Infrastructure

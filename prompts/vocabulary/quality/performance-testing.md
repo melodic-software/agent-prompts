@@ -33,6 +33,7 @@
 - Warm-up exclusion window (compilation, caches, and connection pools settle before measurement starts)
 - Steady-state detection (checked from the data, because some runs never settle)
 - Repeated-run variance and confidence intervals
+- Accuracy vs. precision (results close to the true value vs. close to one another; averaging runs evens out scatter, never a steady miss; calibration can fix that)
 - Comparable baselines and production-representative workloads
 - Micro- vs. macro-benchmarking
 - Active benchmarking (the system is analyzed during the run to confirm what limits it)

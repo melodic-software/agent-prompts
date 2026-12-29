@@ -12,8 +12,12 @@
 
 - Uncanny valley (a figure that is almost human but not quite makes people uneasy; the effect appears only under some conditions)
 - Perceptual mismatch (parts of one figure look real to different degrees, such as artificial eyes in a lifelike face; a well-supported cause of the uncanny valley)
+- Behavioral realism vs. form realism (how lifelike a figure moves and reacts vs. how real it looks; judge each alone, as better looks may not make poor motion convincing)
+- Perceptual expertise (long practice with one kind of thing, like faces, sharpens the eye for small differences; check the familiar more strictly than the invented)
 - Likeness reference board (photos of one person from many angles, ideally from one session, so that light, lens, and age match)
 - Digital double (a computer-made copy of an actor, built from detailed scans)
+- Neural face swap / deepfake vs. CG head (a trained model repaints the face, weakest in full profile or behind a hand, vs. a 3D model that keeps its shape from any angle)
+- Digital re-aging / de-aging (a face is made older or younger yet stays the same person; hands, neck, posture, and movement have to match the new age)
 
 ## Face Capture
 
@@ -21,8 +25,13 @@
 - One light at a time / OLAT (photos with a single lamp on each time; the digital face is rendered in the same light and compared lamp by lamp)
 - Cross-polarized vs. parallel-polarized photos (filters on lamp and camera remove the surface shine or keep it; the difference of the two is mostly the shine)
 - Spherical gradient illumination (four smooth light patterns around a face; comparing the photos tells which way each spot of skin faces)
+- Volumetric capture / 4D capture (many cameras record a performance as moving 3D, seen from any side; it only replays what was filmed, so new acting needs a posable model)
+- Head-mounted camera / HMC (a small helmet camera films the face while the body moves freely; a loose helmet shakes the picture, and turning the head changes the light)
+- Rigid stabilization / face stabilization (the movement of the whole head is removed from a face capture, so that only the expression remains and can go on another head)
 - Template fitting / registration (one standard face mesh is bent to match each scan, so that textures and expressions can be shared between faces)
 - Morphable face model (one face mesh with directions of change learned from many scans; mixing them gives new faces)
+- Solve vs. retarget (recorded movement is fitted to the performer's own digital copy vs. passed on to another character; check the first before the second)
+- Facial retargeting (an actor's expression moves to a differently built face; match its meaning, not its exact shape: a chimpanzee's bared teeth can show fear)
 
 ## Form of the Face
 
@@ -54,11 +63,14 @@
 ## Eyes
 
 - Sclera, iris, and cornea (the off-white, finely veined part of the eye, its colored part, and the clear front that bends light and mirrors lamps sharply)
+- Corneal refraction (the iris lies behind a clear dome that shifts its image as the view turns; an iris painted flat on the eyeball lacks this depth)
 - Limbus vs. limbal ring (soft cornea-sclera border vs. dark ring around the iris that shifts with corneal refraction; some texts use both names for the ring)
 - Iris caustic (a bright patch on the side of the iris away from the lamp, where the cornea gathers the light)
+- Pupil dilation and constriction (pupils widen in the dark or with strong feeling and shrink in bright light; animate them so close-up emotion looks real)
 - Tear line / tear meniscus (the thin wet edge between eyeball and lid; it catches highlights and softens the border)
 - Lacrimal caruncle (the small pink bump in the inner corner of the eye; tears gather there, so it is one of the shiniest spots of a face)
 - Eye reflection occlusion (lids and lashes block part of what the eye would mirror; without it the eye does not seem to belong to the face)
+- Dead eyes (a face looks as if nobody were behind it; check gaze, eye darts, lids, brows, and eye light before reworking the rest)
 
 ## Teeth
 
@@ -75,6 +87,7 @@
 - Onset, apex, and offset (the rise, peak, and fade of an expression; changing their length changes how genuine a smile seems)
 - Micro-expression (over within half a second, or within a fifth in stricter definitions; not the same as a faint expression)
 - Soft eyes (the lids and the skin around the eye are pushed and pulled as the eyeball turns)
+- Upper-face motion (brows, lids, and eyes have to act too while a character speaks; lip-sync alone leaves them still, and the face looks stiff)
 - Sticky lips (lips peel apart little by little in speech instead of opening all at once)
 - Wrinkle maps (extra relief pictures for a stretched and a squeezed face, faded in by region)
 - Animated delta maps (textures that store only the change from the resting face, so they can be small)

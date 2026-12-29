@@ -34,6 +34,7 @@
 
 - Pan-law compensation (-3 dB / -4.5 dB center attenuation across panorama)
 - LCR vs. proportional panning anchoring bass/lead center and spreading pads
+- Stereo image (where each sound seems to sit between left and right, and how wide and deep; wide separates, narrow focuses; check it in mono)
 - Mid-Side matrix EQ and dynamics (M/S processing tightening mono bass and wide air)
 - Haas precedence delay widening (10–30 ms checked for comb filtering)
 - Phase alignment and polarity checks across multi-mic drums and dialogue

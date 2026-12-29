@@ -17,8 +17,9 @@
 - Cour and jardin (French names for stage left and stage right that never depend on the viewer)
 - Wings and masking (hidden space at both sides where people wait to enter; drapes or scenery that hide what the audience should not see)
 - Sight line in a theater (a line from the outermost seats, showing how much of the stage they can see)
-- Fourth wall (the imaginary wall between stage and audience; characters act as if nobody watches)
+- Fourth wall vs. breaking the fourth wall (an imaginary wall between stage and audience; characters act as if nobody watches vs. address the audience)
 - Levels and spike marks (raised platforms at different heights; marks on the floor for furniture and scenery)
+- Marking out / markup (the ground plan of a set, with furniture positions, is taped on the rehearsal room floor, so actors rehearse in the real layout)
 
 ## Facing the Audience
 
@@ -34,6 +35,7 @@
 - Paper tech vs. dry tech (all cues are put in order in a meeting vs. light, sound, and scene changes are run without performers)
 - Prompt book (the master script with every movement and every cue written in place)
 - Cue, standby, and go (one planned change; the call that it is coming; the only word that starts it, always spoken last)
+- Visual cue in theater / vis (the operator starts the change on seeing something happen on stage, such as a hand on a light switch, without a spoken go)
 - Follow cue vs. hang cue (starts a set time after the previous cue begins vs. after it ends; some software names them differently)
 
 ## Stage Light
@@ -45,12 +47,16 @@
 - Side light (carves the body; the usual choice for dance)
 - Top light vs. up light (from straight above, with dark eye sockets, vs. from below, unnatural and often frightening)
 - Stage wash vs. gobo (soft, even light over a large area vs. a cut plate in a lamp that throws a pattern, such as leaves)
+- Pepper's ghost (an angled clear pane mirrors a hidden, lit figure into the scene; it only adds light, so black vanishes; often miscalled a hologram)
 - Tracking vs. cue only in light cues (each cue stores only what changes, so an edit carries on, vs. an edit that leaves later cues as they were)
 - Block in light cues (a mark that stops earlier edits from changing this cue and those after it)
+- DMX512 (the standard signal for stage lights: 512 numbered channels, each 0 to 255; it does not check for errors, so keep dangerous effects off it)
 
 ## Performance Traditions
 
 - Manipulation in puppetry / puppeteering (moving a puppet so that it seems alive; some puppeteers reject the word)
+- Rod puppet vs. marionette (held up and steered by rods, mostly from below, vs. hung on strings from above, so that its limbs swing like pendulums)
 - Visible puppeteer and shared breath (in plain sight, but the audience agrees to overlook the person; several puppeteers move on one breath, that of the puppet)
 - Whiteface and auguste (a clown pair: one elegant and serious, one comic who gets it wrong)
+- Slapstick vs. physical comedy (exaggerated, exactly timed blows and mishaps vs. all humor made with the body, not words; cause and result must be easy to see)
 - Mie (a Kabuki pose struck and frozen at the height of feeling)

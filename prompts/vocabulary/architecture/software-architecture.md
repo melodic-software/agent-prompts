@@ -31,7 +31,7 @@
 ## Modular Topologies
 
 - Layered architecture (closed vs. open layers, sinkhole anti-pattern)
-- Hexagonal / Ports and Adapters
+- Hexagonal / Ports and Adapters (the core logic runs headless, without a user interface or database; app, web service, tests, and storage connect through thin adapters)
 - Onion / Clean Architecture (dependency rule)
 - Screaming Architecture (top-level directories and module boundaries express domain capabilities rather than frameworks or technical layers)
 - Modular monolith
@@ -58,6 +58,7 @@
 
 - Architecture Decision Records / ADRs and architectural trade-off logs
 - One-way vs. two-way doors (irreversible vs. reversible decisions)
+- Vendor lock-in (leaving a tool, format, or service costs so much that its owner sets the terms; keep work in open formats and test the export early)
 - Architectural quantum
 - Evolutionary fitness functions (atomic, holistic, triggered, continuous)
 - C4 abstraction levels (Context, Container, Component, Code)

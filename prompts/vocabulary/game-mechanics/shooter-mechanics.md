@@ -3,14 +3,18 @@
 ## Weapon Gunplay
 
 - Hitscan traces vs. projectile velocity and lead
+- Leading the target / deflection shooting (aim where it will be when the shot arrives; give computer shooters an adjustable error, so players can dodge)
+- Tracer / tracer round (a bright streak along a shot's path, often on only some shots; it shows where shots go but also gives away the shooter)
 - Gravity bullet drop and ballistic travel arcs
 - Surface penetration and wall-bang damage attenuation
 - Ricochet bounce angles and deflection shots
 - Distance-based damage falloff curves
 - Headshot and critical-zone multipliers
 - Deterministic recoil spray patterns vs. random spread
+- Recoil recovery (how fast the aim returns after a shot; tune it per weapon, apart from the size of the kick; a quick return also makes a shooter look skilled)
 - First-shot accuracy and movement-inaccuracy penalties
 - Aim-down-sights / ADS vs. hip-fire spread tradeoffs
+- Isosceles vs. Weaver stance (two pistol poses: square to the target with both arms stretched out evenly vs. one arm pushing while the other pulls)
 - Scope sway, breath-hold stabilization, and optic glint
 - Tactical vs. empty-magazine reload durations
 - Active-reload timed bonuses and jam penalties
@@ -25,6 +29,7 @@
 - Splash-damage radii and self-damage rocket jumping
 - Frag, flashbang, smoke, concussion, and area-denial grenades
 - Deployable cover, recon sensors, and tactical gadgets
+- Cover vs. concealment (stops shots vs. only hides whoever is behind it; decide for each object whether it does one, both, or neither, and make that visible)
 - Corner-leaning and slice-the-pie angle clearing
 - Peeker's advantage and angle-holding geometry
 - Slide-canceling, momentum-hopping, and air-strafing gunplay
@@ -35,6 +40,7 @@
 ## Combat Survivability
 
 - Armor-plate replenishment vs. regenerating shields
+- Ablative armor (a layer that burns or wears away as it protects, like a spacecraft heat shield, so cover visibly runs out instead of refilling)
 - Segmented health bars and healing channel times
 - Downed-state bleed-out and squad revive pressure
 - Suppression blur and incoming-hit aim-punch flinch

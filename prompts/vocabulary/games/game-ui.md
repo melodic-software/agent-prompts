@@ -8,6 +8,7 @@
 - Meta UI (full-screen sensory overlays)
 - Diegetic-to-non-diegetic register consistency (unifying typography, iconography, color coding, and motion grammar across in-world and screen-space layers)
 - In-world state replacement (conveying health, ammo, cooldowns, or threats through physical world cues instead of redundant HUD meters)
+- Fictional user interface / FUI (an invented screen or hologram that helps tell a story; fix each gesture and what it does before animating the graphics)
 - Dynamic / contextual HUD auto-hide
 - Minimalist and HUD-less toggle modes
 - 10-foot UI legibility (living-room viewing scale)

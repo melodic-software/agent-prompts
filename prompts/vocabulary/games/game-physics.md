@@ -32,10 +32,12 @@
 - Warm starting
 - Baumgarte stabilization
 - Split impulse
-- Mass / inertia tensor / center of mass
+- Mass vs. inertia tensor vs. center of mass (how hard a body is to push vs. to turn about each axis vs. its balance point; set that point low and a car tips over less easily)
 - Linear and angular velocity
-- Impulse vs. force
-- Restitution (bounciness)
+- Instantaneous center of rotation / moving pivot (a body rolling without slipping turns about its contact point; when it tumbles, move the pivot to each new edge, or it skids)
+- Gravity scale (multiplies gravity for one object; lower it if a fall is too quick to follow, raise it if falls feel floaty; match similar objects)
+- Impulse vs. force (one instant change of speed, for a hit or explosion, vs. a push at every physics step; an impulse sent every frame ties speed to frame rate)
+- Restitution / bounciness (share of speed kept after a bounce: 0 lands dead, 1 loses nothing; what should feel heavy needs almost none and a quick stop)
 - Static and dynamic friction / Coulomb friction cone
 - Physical material / surface type (a label on a surface that sets friction and bounce, and by which the game picks footstep sounds and impact marks)
 - Simulation islands
@@ -49,7 +51,9 @@
 - Swing-twist ragdoll angular limits
 - Slider / prismatic joints
 - Distance / spring-damper constraints
-- Joint motor limits / breakable joints
+- Natural frequency and resonance (a weight on a spring swings at its own rate, faster if stiff, slower if heavy; pushes timed to it build a huge swing unless damped)
+- Breakable joint vs. joint motor limit (comes apart once the load passes a set force vs. caps how hard a powered joint can push; weaken the joint that should fail first)
+- Joint motor / joint drive (a force that turns a joint toward a set speed or angle, so a tail or limb acts by itself yet still reacts to collisions)
 - Center-of-pressure / CoP balance recovery and support-polygon stability for articulated bodies
 
 ## Time Integration
@@ -61,7 +65,7 @@
 
 ## Kinematic Controllers
 
-- Static vs. kinematic vs. dynamic rigid bodies
+- Static vs. kinematic vs. dynamic rigid bodies (never moves vs. is moved only by code or animation, yet pushes others vs. is moved by forces; drive one, let the rest react)
 - Trigger volumes (notice what enters or leaves them but stop nothing)
 - Character controller capsule sweep
 - Collide-and-slide / depenetration

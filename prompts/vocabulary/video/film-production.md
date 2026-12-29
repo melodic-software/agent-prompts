@@ -14,6 +14,7 @@
 - Deferral (a fee that is paid later, out of the film's income)
 - Completion guarantee / completion bond (a kind of insurance: a company promises investors to get the film finished if the producer cannot)
 - Recoupment (investors get their money back out of the film's income)
+- Production value (how expensive and well made a work looks, not what it cost or whether it is good; one careful finish on every scene raises it)
 
 ## Planning the Shoot
 
@@ -22,6 +23,7 @@
 - Day out of days / DOOD (a chart of the days on which each actor works, waits, or travels)
 - Call sheet (the plan for one shooting day: who must be where, and when)
 - Company move (cast and crew change the location during the shoot, which costs hours)
+- Back to one / reset (everyone and the camera return to where they started for another take; count the reset time when planning how many takes fit)
 - Turnaround, two meanings (the rest between two working days vs. a project that one studio has dropped and another may take over)
 - Pickup vs. reshoot (a small missing piece filmed later vs. whole scenes made again)
 - Principal photography vs. second unit (primary shoot across planned days vs. smaller separate crew capturing shots without principal cast)
@@ -30,6 +32,7 @@
 - Story day / script day (a numbered day inside the story that keeps clothes, wounds, and light consistent; not a shooting day)
 - Shooting schedule (order and length of the shoot, sorted by what is practical)
 - Cover set / weather cover (an indoor set kept ready in case weather stops filming outdoors)
+- X for Y, as in night for day (what is really filmed comes first, what it pretends to be second; list what could give the cheat away)
 - Sides (short script extracts for an audition or one day's work)
 - Production report (what was really shot today, with people, hours, and problems; the call sheet is the plan)
 - Wrap (the end of work on a day, a place, or the whole shoot)

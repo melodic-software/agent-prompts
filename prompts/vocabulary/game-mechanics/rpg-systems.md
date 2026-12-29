@@ -63,3 +63,4 @@
 - Enchantment upgrades, tempering, and corruption gambles
 - Rest-refillable consumable pools (elixir-syndrome hoarding mitigation)
 - Weight-tier equip load and gear-loadout presets
+- Stack limit / maximum stack size (how many identical items share one inventory slot; set it per item type, and say whether weight counts too)

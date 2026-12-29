@@ -40,7 +40,7 @@
 ## Group Tactics
 
 - AI director / pacing manager vs. character AI (watches the whole game and decides when pressure rises or rests vs. moves one creature by what it senses itself)
-- Combat tokens / attack slots (only so many enemies may attack one target at once; the others wait)
+- Kung-fu circle / combat tokens / attack slots (only so many enemies may attack one target at once; let the others circle or feint to hide the wait)
 - Squad coordination
 - Squad shared blackboards and tactical intel propagation
 - Flanking / suppression

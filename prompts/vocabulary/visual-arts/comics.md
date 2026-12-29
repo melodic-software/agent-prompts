@@ -22,6 +22,7 @@
 ## Graphic Symbols
 
 - Emanata (drawn signs around a figure that show feelings or ideas)
+- Amplification through simplification (with inessential detail gone, the few features left speak louder; keep the two or three that carry the meaning)
 - Motion lines and implied motion (drawn streaks that show the path of a moving thing; movement sensed in a picture that stands still)
 - Action star (a burst shape that replaces the picture of an impact)
 

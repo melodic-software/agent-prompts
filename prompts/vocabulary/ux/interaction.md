@@ -18,6 +18,7 @@
 - Feedforward (outcome preview before commitment)
 - What-if preview / subjunctive interface (several possible results are set up, seen, and adjusted side by side)
 - Direct manipulation with continuous visual tracking
+- Control-display gain (how far a thing on screen moves per hand movement; too low needs repeated strokes, very high slows picking tiny targets)
 - Inline editing (click-to-edit with explicit commit and Escape revert)
 - Drag-to-scrub numeric controls (continuous value adjustment with modifier precision)
 - Spatial snapping and alignment guides (magnetic detents during direct manipulation)

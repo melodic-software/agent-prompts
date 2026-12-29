@@ -7,6 +7,7 @@
 - Costume breakdown vs. costume change (list of everyone's scene outfits and copies, or a layered-outfit concept drawing vs. a new outfit tied to a story point)
 - Crowd costume / background costume (clothes for background people, planned as one group)
 - Swatch (a small piece of cloth for judging color, weight, and texture)
+- Drape (how cloth falls, folds, and swings through its weight and stiffness; a substitute can look right at rest but wrong in motion; test it moving)
 
 ## Costume Preparation
 
@@ -21,3 +22,4 @@
 - Prosthetics vs. appliance (shaped pieces attached to the skin to change a face or body vs. one such piece, cast from a mold for a filming day)
 - Trauma makeup / casualty effects (makeup that shows wounds, bruises, or illness)
 - Makeup stages (the planned steps of one makeup, such as growing injuries)
+- Digital makeup / beauty work (skin, wrinkles, or features are retouched on a filmed face; each patch is tracked to the face, or it slides when the head moves)

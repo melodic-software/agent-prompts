@@ -22,6 +22,7 @@
 - Fluent builders vs. immutable constructors
 - Sensible zero-values
 - Convention over configuration
+- Opinionated vs. unopinionated tool (one built-in way with ready presets, quick to start but hard to bend, vs. every choice left open, which can stall beginners)
 - Explicit side-effect and I/O injection boundaries
 - Composable request/response middleware and interceptors
 - Pluggable HTTP and RPC transport abstraction

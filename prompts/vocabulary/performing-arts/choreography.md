@@ -19,6 +19,7 @@
 
 - Kinesphere (the space around a body that its limbs reach while it stays in one place)
 - Topography / floor pattern (the pattern a movement draws on the floor)
+- Movement vocabulary (the moves and manners that mark one dancer, character, or style; a double or second animator must learn them to pass as the same character)
 - Movement phrasing (single movements join into one longer expression)
 - Stillness (a chosen rest between movements that lets the next one be read)
 - Corporeal mime (drama carried by the whole body, above all the trunk, instead of gestures that replace words)
@@ -27,6 +28,7 @@
 ## Several People
 
 - Unison vs. canon in dance (the same movement at the same time vs. one after another)
+- Kaleidoscopic choreography / Busby Berkeley style (groups form moving symmetrical patterns made for the camera, often filmed from straight above)
 - Movement synchrony (how closely the movements of a group are linked in time; unison is its strictest form)
 - Viewpoints and kinesthetic response (a training method that names qualities of time and space for a group; an immediate reaction to a movement outside yourself)
 - Occlusion in staging (one person hides another from the watcher)

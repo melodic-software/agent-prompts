@@ -63,11 +63,11 @@
 ## Surface Layering
 
 - Border vs. shadow separation
-- Layered elevation shadows
+- Layered elevation shadows (several soft, faint shadows stacked under one card or flat figure lift it off the page; higher things get wider, softer ones)
 - Inset top highlights (specular upper-edge rim for raised surfaces)
 - Elevation plane hierarchy (base, raised, floating, and modal scrim tiers)
 - Dividers vs. whitespace separation
 - Progressive edge-fade scrims (masked scroll gradients softening clipped overflow edges)
 - Backdrop translucency attenuation (blur and luminance dimming separating floating chrome from scrolling content)
-- Composited blend isolation (preventing blend-mode bleed across layered surfaces)
+- Isolated group / group isolation (layers in a group blend only with each other, so a blend mode inside never mixes with the page or picture below; CSS `isolation: isolate`)
 - Anchored contextual elevation (binding floating layers spatially to invoking triggers)

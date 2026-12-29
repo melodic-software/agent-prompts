@@ -56,6 +56,7 @@
 - Yomi (layered opponent prediction)
 - Intransitivity / rock-paper-scissors dynamics
 - Orthogonal unit and ability differentiation
+- Reskin / retheme (a new look over the same rules and numbers; nothing plays differently, so ask whether new behavior is wanted too)
 - Synergy vs. anti-synergy design
 - Information horizon (perfect, imperfect, hidden)
 

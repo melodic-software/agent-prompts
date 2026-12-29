@@ -18,6 +18,7 @@
 - Progressive disclosure of instructions, skills, and tools
 - Context rot and signal-to-noise degradation
 - Lost-in-the-middle attention dilution
+- Feature extraction (a program turns raw video or logs into a small table of numbers first, and the model reads that instead of every frame or line)
 - Loss-aware compaction and summarization fidelity
 - Verbatim-quote compaction anchoring and check-result ledgers
 - Externalized file-backed state and scratchpads
@@ -44,7 +45,9 @@
 - Structured agent memory (episodic, semantic, procedural)
 - Memory-vs.-work-log separation (pruning ephemeral status and task-only rules)
 - Semantic-topic memory retrieval (avoiding surface keyword overlap)
+- Knowledge elicitation (interview and watch an expert to bring out tacit knowledge, what is done by feel, before writing steps for an agent to follow)
 - Skill compression (shifting craft from mechanics to judgment)
+- Vibe coding (an AI writes the code and the maker judges only how it runs, not the code itself; fits a throwaway prototype, risky for what must last)
 - Reusable project run-skill and smoke-harness distillation
 
 ## Execution Guardrails

@@ -18,9 +18,11 @@
 ## Speculative Futures
 
 - Steampunk (Victorian and Edwardian dress and engineering pushed into invented steam machines: brass, rivets, gears, gauges, pipes, leather)
+- Retrofuturism (the future as an earlier period pictured it, built from that period's shapes, clothes, and machines; name the decade whose future you want)
 - Atomic Age / Googie retrofuture (about 1945 to 1970: starbursts, boomerangs, atom shapes, fins, upswept roofs, saucers, cheerful advertising; also called atompunk)
 - Cassette futurism (future as imagined in the 1970s–80s: bulky angular hardware, chunky keys, amber or green tube screens, labels; wear makes a used future)
 - Spotless new-looking future (large smooth panels, thin gaps, white surfaces, glass, lines of light, nothing worn; the opposite of a used future)
+- Used future (advanced technology looks worn, dirty, and patched, as if the world existed before the story; put wear where hands and weather reach)
 - Grounded near-future spacecraft (white modules, bolts, hatches, handrails, labels, physical switches; today's space engineering carried a step further)
 - 1970s science-fiction paperback cover art (huge, bulky, brightly colored ships and machines rearing over landscapes and skies, with people tiny or absent, smooth airbrushed paint)
 - Y2K aesthetic (late 1990s to early 2000s: blobby electronics, chrome, silver, gradients, tight shiny clothes, wraparound sunglasses)
@@ -47,6 +49,7 @@
 
 - Cyberpunk (near future of powerful companies, networks, altered bodies, and poor lives; can be clay or pixels)
 - Dark fantasy (a magic world with the dread, cruelty, or monsters of horror)
+- Kaiju (Japanese giant-monster stories: a huge creature wrecks cities and often stands for a larger fear, such as nuclear war; decide which fear)
 - Gothic (castles, churches, crypts, vampires, and night)
 - Noir / film noir (detectives, killers, femmes fatales, and corrupt cities from 1940s–1950s crime films; low-key black and white is common, not required)
 - Post-apocalyptic wasteland (few people living among the remains of war, plague, or disaster)

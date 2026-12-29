@@ -25,6 +25,7 @@
 - Critical Incident Technique / CIT (probing specific recent failures, workarounds, and high-friction episodes)
 - Contextual inquiry (master-apprentice observation in real work environments with artifact-anchored probing)
 - Field ethnography and naturalistic shadowing (uncovering tacit habits, interruptions, and offline workarounds)
+- Desire path (a shortcut or workaround many people make; it shows a design gap; building it in, called paving the cowpaths, can also lock in a bad habit)
 - Longitudinal diary studies (capturing recurring behaviors, triggers, and attitude drift over time)
 - Experience sampling method / ESM (brief in-the-moment prompts minimizing recall distortion)
 - Comparative concept testing (multiple low-fidelity alternatives inviting honest trade-off critique)

@@ -3,12 +3,15 @@
 ## Supervised Modeling
 
 - Bias-variance tradeoff and effective capacity in finite-sample regimes
+- Interpolation vs. extrapolation (estimating between known examples, generally safer, vs. beyond them, where errors can be large; collect examples past each extreme)
 - Regularization (L1 sparsity, L2 shrinkage, elastic net, early stopping)
+- Overfitting (a model repeats its examples well but fails on new ones; test on unseen cases, unless a narrow tool for one known job is all you need)
 - Linear and Generalized Linear Models (GLMs — link functions, offsets)
 - Support Vector Machines (SVM margin maximization, kernels, hinge loss)
 - Bagging and random forests (bootstrap aggregation, feature subsampling)
 - Gradient-Boosted Decision Trees (GBDTs — residual fitting, shrinkage)
 - GBDT domain biases (monotonic and interaction constraints, missing paths)
+- Data-driven vs. mechanistic model (learns behavior from recorded examples, useful where rules are hidden or keep failing, vs. is built from known causes)
 
 ## Feature Engineering
 
@@ -23,6 +26,8 @@
 - Grouped, stratified, and nested CV separating tuning from evaluation
 - Purged and embargoed temporal k-fold CV preventing look-ahead overlap
 - Class imbalance (cost-sensitive weights, focal loss, threshold tuning)
+- Prediction vs. decision rule (a model gives a score or forecast vs. a separate plain rule turns it into an action; kept apart, the rule can change without retraining)
+- Decision threshold / confidence threshold (the lowest score that counts as a yes; lowering it means fewer misses but usually more false alarms, so set it by which mistake costs more)
 - Discrimination metrics (PR-AUC vs. ROC-AUC, F-beta, Matthews MCC)
 
 ## Probability Calibration

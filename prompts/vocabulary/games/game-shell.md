@@ -11,6 +11,7 @@
 - Main-menu continuity (resume-first hierarchy)
 - Save-slot manager (timestamps, thumbnails, progression summary)
 - Loading screens (tips, lore cards, interactive continuity)
+- Hidden loading / masked loading (a ride, slow door, or talk covers the wait; measure the load, then give players at least that long something to do)
 
 ## Pause Overlays
 

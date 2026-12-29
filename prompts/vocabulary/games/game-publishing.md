@@ -19,6 +19,7 @@
 
 - Long tail of sales (what a game earns in the months and years after release)
 - Back catalog (older works that still bring in money)
+- Remaster vs. remake (the same work with better picture and sound vs. the work built again, free to differ; names are loose, so state what may change)
 - Expansion vs. supporter pack (more game vs. small extras bought to say thanks)
 - Attach rate (the share of a game's buyers who also buy an extra)
 - Season pass (one payment for extras that come out later; a season itself is a stretch of time with new things to play)

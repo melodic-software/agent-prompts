@@ -14,13 +14,14 @@
 
 - Signed release (written permission from a person or owner to use a face, a place, or a work)
 - Model release vs. property release (signed by the person shown vs. by the owner of recognizable property; both for commercial use)
-- Publicity and personality rights (rights of the person in the picture; the photographer's open license does not cover them)
+- Publicity and personality rights / likeness rights (control over mainly commercial use of a face, name, or voice, in places even after death; a photo's open license omits them)
 - Digital replica (a digital voice or picture of a real person that could pass for them; union contracts and some laws ask for consent, and definitions differ)
 
 ## Pictures
 
 - Artwork license (a picture may be used in a stated way for a stated time; the artist keeps the copyright)
 - Artist reference license (permission to base an illustration on a photograph, within stated limits)
+- Rights in the picture vs. in the thing shown (rights in a photo or scan give none in the statue or toy it shows; an asset made from it may need both permissions)
 - Editorial use vs. commercial use (a picture informs or comments vs. promotes or sells something)
 - Copyright management information / CMI (name, title, and terms attached to a work; removing them can be unlawful)
 
@@ -35,5 +36,6 @@
 ## Limits of Copyright
 
 - Fair use (a US defense for some uses without permission, weighed case by case; no fixed percentage or credit line makes a use fair)
+- Freedom of panorama (a legal exception for picturing works in public places; US law covers buildings, not statues, and some countries bar commercial use)
 - Work made for hire (a US rule that makes the employer or buyer the legal author, only in defined cases)
 - Human authorship (a US condition for copyright; in 2025 the Copyright Office said that prompts alone do not meet it)

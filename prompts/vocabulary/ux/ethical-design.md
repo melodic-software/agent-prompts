@@ -21,6 +21,7 @@
 - Hidden costs (drip pricing)
 - Hidden subscription and forced continuity (silent auto-renewal)
 - Bait and switch
+- Enshittification (a platform gets worse once its users are locked in, because squeezing them pays more than serving them; check export and exit cost first)
 - Comparison prevention
 - Currency confusion (obscured real-money value)
 - Confirmshaming
@@ -33,7 +34,8 @@
 - Pay-or-consent coercion (consent walls gating access behind tracking)
 - Fake urgency (fabricated countdowns)
 - Fake scarcity
-- Fake social proof
+- Deceptive progress bar (it races ahead and then crawls, so a long wait looks nearly over; tie it to real work, or say that the time is unknown)
+- Fake social proof / astroturfing (invented reviews, crowds, or counters pass for real public support; show real data only, never made-up placeholders)
 - Disguised advertisements
 - Friend spam (unauthorized contact harvesting)
 - Nagging (repeated re-prompting after refusal)

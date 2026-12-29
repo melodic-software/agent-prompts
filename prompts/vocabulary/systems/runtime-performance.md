@@ -14,6 +14,7 @@
 
 ## Analytical Models
 
+- Back-of-the-envelope estimate / Fermi estimate (multiply rough numbers before building; if even the best case misses the budget, drop the option; a pass still needs measuring)
 - Little's Law (`L = λW`)
 - Amdahl's Law and Gustafson's Law
 - Universal Scalability Law (USL — contention and coherency penalty)

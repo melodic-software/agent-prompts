@@ -13,10 +13,12 @@
 - Production Readiness Reviews / PRR
 - Toil vs. engineering work
 - Empirical baselines over aspirational targets
+- Design basis / design load (the worst case a system is built for, stated with how rarely it is expected; decide as well what happens beyond it)
 
 ## Failure Containment
 
-- Cascading failures
+- Single point of failure / SPOF (a part, tool, step, or person whose loss stops everything because there is no backup; find each one, then add a spare or a second path)
+- Cascading failures vs. common-cause failure (one breakdown overloads or damages the next vs. one event breaks several parts at once, identical spares included)
 - Metastable failures
 - Gray failures (partial silent degradation)
 - Retry storms and positive feedback loops
@@ -26,6 +28,7 @@
 - Explicit resource lifecycles
 - Timeout budgets and deadline propagation
 - Fail-fast semantics
+- Fail-safe design (when a part fails, the system ends in its least harmful state, as when lost power sets the brakes; ask this of every part)
 - Handshaking and health-based admission
 
 ## Overload Protection

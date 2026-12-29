@@ -5,7 +5,7 @@
 - Hue, chroma, and lightness
 - Tinted vs. achromatic neutrals (intentional hue undertone over flat gray)
 - Tints, shades, and tones
-- Additive vs. subtractive color mixing
+- Additive vs. subtractive color mixing (colored lights add up toward white vs. paints and inks absorb light, so mixes darken; add for glows, multiply for paint)
 - Perceptual color temperature (warm–cool hue polarity)
 - Monochromatic, analogous, complementary, split-complementary, and triadic harmony
 - 60–30–10 chromatic proportion (neutral, secondary, accent)
@@ -28,6 +28,7 @@
 - Afterimage effects
 - Bezold effect
 - Chromatic vibration
+- Memory color (the color people remember for skin, sky, or grass, often stronger than the real one; they judge a picture by it, so check these first)
 - Dark-mode halation (bright-on-pure-black optical irradiation, aggravated by astigmatism)
 - Color-vision deficiency (protan, deutan, and tritan anomalies, dichromacy, and achromatopsia)
 - Equiluminance / isoluminance (two colors equally light but different in hue; their border looks weak, and movement looks slower)

@@ -27,6 +27,7 @@
 
 ## Crowd Simulation
 
+- Crowd simulation (many figures move and choose ready-made animation clips by rules, so nobody animates each one; vary looks and timing, or they seem cloned)
 - Flocking / boids (separation, alignment, cohesion)
 - Formation movement (a group keeps its shape while it follows a path)
 - Reciprocal velocity obstacles / RVO

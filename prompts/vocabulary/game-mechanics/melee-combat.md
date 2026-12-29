@@ -7,15 +7,17 @@
 - Animation-cancel hierarchy (dodge, parry, jump, special)
 - Mid-combo weapon switching and switch-attacks
 - Combat stances and grip-mode switching
+- Weapon-specific moveset (each attack uses what only this weapon can do, such as hooking a limb; cut moves that suit any weapon equally well)
 - Cleave arcs, thrust reach, and sweet-spot spacing
 - Tip-hit vs. blade-center damage zones
 - Sub-stepped weapon-arc capsule sweeps (preventing high-speed swing tunneling)
 - Root-motion vs. procedural lunge displacement tradeoffs
 - Hit, clash, and trade priority resolution rules
-- Stamina budgeting and exhaustion states
+- Stamina budgeting and exhaustion states (players cannot feel the character's tiredness, so make it seen and heard, not only shown as a bar)
 - Charge-up risk vs. interrupt windows
 - Off-hand tools and secondary combat arts
 - Gap-closing lunges and target-snap dashes
+- Paired animation / synced animation (two characters line up and play matching clips, so they stay in contact during a throw or takedown; usually neither can react until it ends)
 
 ## Defensive Counterplay
 
@@ -45,5 +47,5 @@
 - Posture-type and elemental vulnerability exploitation
 - Interactive environmental hazards in melee arenas
 - Combo-variety style grading meters
-- Stagger-lock prevention and boss armor resets
+- Stagger-lock / stunlock prevention (each hit in a chain stuns for less time, or a downed fighter cannot be downed again, so no one is trapped)
 - Zero-damage and parry-only encounter mastery

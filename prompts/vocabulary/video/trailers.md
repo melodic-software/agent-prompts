@@ -14,9 +14,11 @@
 
 - Cold open of a trailer (it begins inside a short, striking scene, before any logo; not the opening scene of an episode)
 - Rising action (shots are ordered so that excitement grows toward the end)
+- Money shot (the one striking picture that sells the whole work; choose it early and polish it most; the word also has a sexual sense)
 - Trailer accent (a small burst of picture or sound that lifts the pace or stresses an idea)
 - Stopdown (a sudden stop of the music that releases tension and gives the next moment weight)
 - End slate / end card (the last still picture: name, date, platforms, logos, rating)
+- Trailer button / trailer stinger (one short beat after the title or apparent end: a joke, a scare, or a hint of what comes next)
 
 ## Honest Footage
 

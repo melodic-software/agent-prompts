@@ -12,6 +12,7 @@
 - Hardware-inspired instrument UI (tactile dials, recessed readouts, bezel cues, physical status indicators)
 - Web brutalism (raw unstyled utilitarian structure)
 - Neo-brutalism (curated thick borders, zero-blur offset shadows, bold saturated fills)
+- Antidesign / deliberately crude style (ugly or clumsy on purpose; repeat a few chosen flaws consistently and keep the rest clear, or it looks like failure; wrong for most products)
 - Monochrome and duotone systems
 - High-density workstation and terminal aesthetics
 
@@ -19,7 +20,7 @@
 
 - Flat design (zero-depth geometric clarity)
 - Flat 2.0 / semi-flat elevation (subtle shadows and edge cues restoring interactive signifiers)
-- Skeuomorphism (real-world physical surface metaphors)
+- Skeuomorphism / skeuomorph (real-world physical surface metaphors; a feature the original needed stays as ornament, so that something new feels familiar)
 - Neumorphism / soft UI (extruded low-contrast relief requiring explicit 3:1 contrast borders on controls)
 - Claymorphism (plump, rounded, soft-shaded 3D surfaces)
 - Glossy gel-era UI (translucent buttons, specular top highlights, luminous gloss)

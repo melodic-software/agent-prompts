@@ -14,6 +14,7 @@
 - Key art vs. one-sheet (the main picture from which store pictures, posters, and banners are made vs. the standard film poster)
 - Gameplay screenshot (a still picture of real play; not a cinematic still or concept art)
 - Custom thumbnail / poster frame (the chosen still that stands for a video before it plays)
+- Opening hook / scroll stopper (the first seconds give a reason to stay, such as a surprise, question, or striking picture; judge it at phone size among other posts)
 
 ## Storefront Release
 

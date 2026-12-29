@@ -7,8 +7,10 @@
 - Homogeneous coordinates and 4×4 TRS transform matrices
 - Transform composition order (T·R·S column-vector vs. S·R·T row-vector)
 - Local-to-world and world-to-local matrix inversion
+- Parenting / parent constraint vs. position constraint (moves and turns with its carrier, like a sword in a hand, vs. follows its position but never turns with it, like the sky around a camera)
 - Normal-matrix inverse-transpose transformation
-- Euler / Tait-Bryan angles and gimbal lock
+- Degrees of freedom (the separate ways a thing can move: in 3D, a free solid body has three slides and three turns, a hinge one turn; lock the unwanted ones)
+- Euler / Tait-Bryan angles and gimbal lock (two of three turn axes line up, so a pan becomes a roll near straight up or down; use quaternions)
 - Unit quaternions and axis-angle rotation representation
 - Dual quaternions (rigid-transform interpolation without scale shear)
 - Quaternion SLERP vs. NLERP and shortest-arc hemisphere alignment
@@ -22,17 +24,21 @@
 - Smoothstep, smootherstep, and custom shaping polynomials
 - Frame-rate-independent exponential damping (`1 - exp(-lambda * dt)`)
 - Critically damped spring-damper analytic integration
+- Closed-loop vs. open-loop control (measures the result and keeps correcting, as cruise control or a PID controller does, vs. never checks, so a disturbance goes uncorrected)
 - Quadratic and cubic Bézier curves (De Casteljau evaluation)
 - Cubic Hermite splines (position-and-tangent control)
-- Catmull-Rom and centripetal interpolating splines
+- Catmull-Rom and centripetal interpolating splines (a smooth curve through every given point; turns per-frame blade positions into an arc, not a polygon)
 - B-splines and NURBS curve evaluation
+- Spline / path following (a tube, road, or camera runs along a curve set by a few control points, so moving a point reshapes all that follows it)
 - Arc-length parameterization and constant-speed lookup sampling
 - Frenet-Serret and rotation-minimizing parallel-transport frames
+- Lissajous curve (a looping line drawn by two swings at right angles; their speed ratio sets the shape, so animate ratio or phase, not the line)
 - Bilinear, trilinear, and bicubic grid interpolation
 
 ## Analytic Geometry
 
 - Dot product projections and cross product surface normals
+- Align to normal (an object's up axis turns to point straight out of the surface, its normal, so rocks and props sit flush on a slope; keep trees upright)
 - Back-face orientation and polygon winding order (CW vs. CCW)
 - Ray-primitive intersection tests (plane, sphere, slab AABB, and Möller-Trumbore triangle)
 - Line-segment closest-point and capsule-capsule distance queries
@@ -63,6 +69,7 @@
 ## Numerical Stability
 
 - Floating-point precision loss and catastrophic cancellation
+- Integration drift / accumulated error (small errors add up step by step until a position, angle, or picture is far off; correct it regularly against a fixed reference)
 - Floating origin / camera-relative coordinates (avoiding 32-bit float jitter)
 - Reversed-Z NDC depth precision (floating-point far-plane distribution)
 - Relative vs. absolute epsilon tolerances for geometry predicates

@@ -19,6 +19,7 @@
 
 - Multi-die probability curves contrasting flat single-die variance against peaked bell-curve summed distributions
 - Dice-pool hit-counting and custom-face symbol math shaping success-rate granularity
+- Advantage and disadvantage (roll twice and keep the better or the worse; shifts the odds without stacked bonuses or a higher maximum)
 - Luck-mitigation economies (reroll tokens, pip-adjustment modifiers, shared dice drafting, and fail-forward consolations)
 - Bag-building and chit-pull sampling without replacement guaranteeing variance convergence over cycles
 - Multi-use cards forcing meaningful opportunity costs among action effects, resource spending, and scoring modes
@@ -53,8 +54,10 @@
 
 - Tabletop RPG / TTRPG progress clocks and linked countdown tracks visualizing multi-step threats and racing stakes
 - Fiction-first adjudication establishing narrative position and effect before invoking mechanical dice resolution
+- Rules as written vs. rules as intended / RAW vs. RAI (the exact text vs. what its author meant; say which one to follow and report where they differ)
 - Mixed-success resolution bands sustaining forward momentum (critical, clean hit, success-at-a-cost, and complication-on-miss)
 - Fail-forward scene resolution preventing dead-end failed checks that stall narrative flow without changing stakes
+- Theater of the mind (a scene lives only in words and imagination, without map or models; try this before building, as it may be enough)
 - Collaborative safety tools, lines-and-veils boundaries, and session-zero tone contracts
 
 ## Tabletop Publishing

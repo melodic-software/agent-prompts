@@ -6,7 +6,10 @@
 - Classical vs. London testing schools (Detroit vs. Mockist)
 - Observable behavior and final-state assertions
 - Eliminating tautological and change-detector tests
+- Positive control vs. negative control (a case that must set off a check vs. one that must not; until the first is caught, silence proves nothing)
 - Independent test oracles
+- Reference implementation (a trusted version of a method or standard that shows the correct behavior, to check other versions against; it need not be fit to ship)
+- Hindcast / backtest (a forecast or simulation is run on a past event and checked against what happened; a case it was tuned on proves little)
 - Humble Object pattern
 - Unit, integration, and end-to-end test scopes
 - Test size taxonomy (small, medium, large resource boundaries)
@@ -51,8 +54,11 @@
 
 ## QA Test Design
 
+- Test as you fly (test the thing the way it will really be used; each difference from real use is a risk to list and to check another way)
+- Envelope expansion / build-up approach (start at a proven condition, then add speed, load, or freedom in small steps; check each result before the next)
 - Session-Based Test Management / SBTM exploratory charters
 - Equivalence partitioning and boundary-value analysis
+- Challenge set (a few hard cases, each made to probe one known difficulty, show what breaks; a random sample is still needed to predict normal results)
 - Pairwise and t-wise combinatorial covering arrays
 - State-transition and decision-table test design
 - Branch and MC/DC coverage over raw line coverage

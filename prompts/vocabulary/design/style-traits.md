@@ -7,6 +7,7 @@
 - Heroic proportions / muscular heroes (about eight and a half heads tall, so the head looks small; chest and shoulders far broader than in life, muscles clearly drawn)
 - Chunky figures (thick and short-legged; hands, feet, shoulders, and weapons all thickened alike)
 - Super-deformed / chibi figures (two to three heads tall; the head is the largest part, limbs are short)
+- Baby schema / Kindchenschema (large head, high forehead, big eyes, round cheeks, small nose and mouth, short plump limbs look cute; tone them down for a mature look)
 - Anime figures (usually large expressive eyes, very small nose and mouth, hair drawn as a few solid strands; most are five to eight heads tall)
 - Semi-realistic anime figures (natural proportions, smaller eyes, a nose with a bridge, but still drawn with line and even color)
 - Round cartoon figures (ball or bean bodies, large eyes, short firm limbs or none)
@@ -53,6 +54,7 @@
 - Physically based materials / PBR look (each surface answers light as in life, so rough or polished metal, cloth, wet stone, and skin can be told apart by their shine)
 - Glossy surfaces (a white highlight spot or streak on every round thing above strong clean color)
 - Worn surfaces / weathering (edges rubbed bare, scratches, stains, and dirt gathered in the corners, placed where use would cause them)
+- Tool marks (adze, saw, hammer, and mold each leave their own traces; name the maker's tool for a surface instead of asking for general wear or noise)
 - Dense small detail (rivets, cables, cracks, and rubble leave no large area empty)
 - Supergraphics (oversized stripes, shapes, letters, or arrows across walls, floors, and ceilings, often wrapping corners and changing how the space reads)
 

@@ -48,9 +48,9 @@
 - Automated adversarial red-teaming and jailbreak regression suites
 - Safety evaluation tradeoffs (attack success vs. false-refusal rates)
 - Deceptive alignment, eval awareness, and capability sandbagging
-- Specification gaming, reward hacking, and covert scheming evals
+- Specification gaming, reward hacking, and covert scheming evals (does a model meet a goal's wording but miss its intent, or hide what it does? State in the goal what does not count)
 - Mechanistic interpretability (linear probes for deception and intent)
 - Sparse Autoencoders / SAEs for monosemantic feature circuit auditing
 - Activation steering and representation engineering for behavior control
 - Statistical text watermarking (greenlist token-bias detection vs. paraphrasing)
-- Imperceptible media watermarking and C2PA synthetic-media provenance
+- Imperceptible media watermarking and C2PA synthetic-media provenance (a hidden signal or signed record shows where a file came from; finding none proves nothing)

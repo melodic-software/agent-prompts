@@ -38,6 +38,8 @@
 - Crop vs. mask / matte (part of the picture is cut off for good vs. only covered, so the cover can move or be lifted)
 - Format extraction (a wide picture cut out of a taller original for ordinary movie theaters)
 - Pan and scan (somebody chooses, shot by shot, which part of a wide picture fills a narrower screen; not a camera move)
+- Recomposing vs. cropping for a new shape (figures, titles, and background are moved and scaled one by one vs. cut off at the edges; the first needs separate layers or the 3D scene)
+- Frame extension / canvas extension (the real picture stays and a matching surround is built for a wider shape or pull-back; match grain, focus, and light at the join)
 - Stretch (width and height change unequally, so circles become ovals)
 - Letterboxing, pillarboxing, and windowboxing (bars above and below, at the sides, or all around keep the whole picture in another shape)
 - Baked-in bars (black bars stored as part of the video, so no player can remove them)
@@ -52,5 +54,5 @@
 
 ## Changing Shape during the Film
 
-- Expanding aspect ratio / shifting aspect ratio (the frame changes shape at planned moments, within a shot or at a cut, often growing taller where the screen allows it)
+- Expanding aspect ratio / shifting aspect ratio (the frame changes shape in a shot or at a cut, often growing taller where screens allow, to mark a story turn, such as a world opening up)
 - Expanded aspect ratio (a version or scene that shows more picture above and below than the ordinary release; a zoom adds none)

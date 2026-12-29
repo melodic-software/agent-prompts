@@ -24,6 +24,8 @@
 - Micro/macro readings (dense detail resolving into coherent macro structure, Tufte)
 - Sparklines and horizon charts
 - KPI rows, hero figures, and stat tiles (value, delta, sparkline)
+- Concrete scale (a hard-to-grasp amount is set beside a familiar thing at true proportion, or counted in familiar objects, known as unitization)
+- Ghosted vs. cutaway vs. exploded view (a see-through shell shows inner parts in place vs. a piece of shell is removed vs. the parts are pulled apart)
 - Progress meters and part-to-whole bars (100% stacked, waffle, Marimekko)
 - Heatmap and matrix plots
 - Hierarchical and flow charts (treemap, sunburst, icicle, Sankey, alluvial, chord, node-link)
@@ -36,6 +38,7 @@
 - Chartjunk elimination
 - Lie Factor
 - Zero-baseline honesty (bar and area charts)
+- Datum (the agreed zero that things are measured from; the tallest mountain changes with it, so state it before comparing two numbers)
 - Explicit log-scale disclosure (preventing linear-growth misinterpretation)
 - Null-vs.-zero visual distinction (explicit gap or hatch vs. zero baseline mark)
 - Dual-axis distortion avoidance
@@ -59,6 +62,7 @@
 ## Data Palettes
 
 - Perceptually uniform colormaps (monotonic luminance; avoiding rainbow/jet false boundaries)
+- False-color composite vs. pseudocolor (unseen bands such as infrared are shown as visible colors vs. one measured value gets a color scale; add a legend)
 - Color-blind-safe sequential, diverging, and categorical palettes
 - Categorical hue ceiling (6–8 distinguishable hues; fold long tails or facet)
 - Entity-stable color assignment (binding hue to identity rather than filter rank)

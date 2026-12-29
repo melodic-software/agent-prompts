@@ -2,8 +2,11 @@
 
 ## Stereoscopic Pipeline
 
+- Binocular vs. monocular depth cues (the two eyes' differing views, which show nearby normal maps and picture cards as flat, vs. size, overlap, and shading, seen on any screen)
+- Native stereo vs. stereo conversion (shot or rendered once per eye vs. depth added later to one flat picture; check smoke, glass, and picture cards in both eyes)
 - Single-pass instanced and multi-view stereo rendering
 - Interpupillary distance / IPD and eye-separation scale fidelity
+- Head-coupled perspective / fish-tank VR (a flat screen seems deep when redrawn for one tracked viewer's eyes; a second viewer sees it bent)
 - Vergence-accommodation conflict mitigation
 - Stereo comfort depth budget (avoiding near-clip and extreme parallax strain)
 - Fixed and eye-tracked foveated rendering (peripheral shading-rate reduction)
@@ -35,6 +38,7 @@
 - 3DoF vs. 6DoF head and controller tracking (rotational vs. positional and rotational)
 - Room-scale guardian and play-space boundary warnings
 - Seated vs. standing eye-height calibration and floor-level anchoring
+- Eye-height scaling (a headset viewpoint set too low tends to make things look bigger, too high smaller, mostly in bare scenes; match the wearer's eye height)
 - Articulated hand presence and physics-hand solid collision
 - OpenXR action-set and interaction-profile input abstraction
 - Optical hand-tracking gestures and gaze-plus-pinch indirect interaction
@@ -53,13 +57,14 @@
 
 - Video passthrough vs. optical see-through displays (camera-reprojected MR vs. additive AR)
 - Real-time environment depth occlusion (virtual objects behind real furniture)
+- Shadow catcher vs. occluder / holdout object (invisible copy of a real surface that shows only shadows cast on it, so added objects look grounded, vs. one that hides things behind it)
 - Scene-mesh reconstruction and semantic plane detection (walls, floors, tables)
+- Digital twin (a virtual copy fed by data from the real thing, to try risky changes on; list what must be true and what may be approximate)
 - Persistent world-locked spatial anchors and multi-user co-location
 - Real-world lighting and environmental reflection-probe estimation
 - Additive-display black-as-transparent contrast budgeting
 - Angular-size UI legibility (degrees of visual angle and PPD budgets)
 - World-locked vs. body-locked vs. head-locked diegetic interfaces
 - Depth-matched reticle and laser-pointer placement (avoiding double vision)
-- Shadow-catcher planes grounding virtual assets onto physical surfaces
 - Passthrough edge-feathering and portal transitions between MR and VR
 - Privacy-preserving local-only spatial mesh processing

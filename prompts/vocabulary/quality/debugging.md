@@ -2,15 +2,17 @@
 
 ## Scientific Debugging Methodology
 
-- Scientific method debugging (observe, hypothesize, predict, verify)
+- Scientific debugging / scientific method (name a cause that fits the facts, predict what a test of it will show, run it, compare, and note the result before the next guess)
 - Steps to reproduce, expected result, and actual result (the core of a useful fault report)
-- Minimal Reproducible Example (MRE / MCVE)
+- Minimal reproducible example / MRE / MCVE (the smallest setup that still shows the fault; remove parts one by one; if the fault leaves and returns with a part, that part is involved)
 - Single-hypothesis testing
+- Diagnostic value of evidence / diagnosticity (a finding that fits every explanation favors none, so choose the test whose result would differ from one explanation to the next)
 - Binary search fault isolation
 - Wolf Fence algorithm
 - Automated commit-history regression bisection
 - Delta debugging (automated input minimization)
 - Differential debugging (working vs. failing comparison)
+- Known-good substitution (swap one suspected part at a time for one known to work; if the fault goes, that part was bad; an untested spare can add a new fault)
 - Rubber-duck debugging
 - Causal-chain walkthroughs
 - Conditional breakpoints and watchpoints
@@ -39,9 +41,11 @@
 ## Root-Cause Isolation
 
 - Symptom vs. root-cause separation
+- Fault signature (the typical pattern one kind of fault leaves; a clue, not proof: color bands can come from too few color levels or from compression)
 - 5 Whys causal inquiry
 - Fault Tree Analysis / FTA
 - Ishikawa / fishbone diagrams
+- Differential diagnosis / process of elimination (list possible causes, rate how likely each is, then test to support or rule out; do not stop at the first good fit)
 - Environment health verification before bug classification
 - Baseline regression comparison
 - Failing-first regression test pinning

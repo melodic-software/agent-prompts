@@ -32,6 +32,7 @@
 
 - Post-Training Quantization vs. Quantization-Aware Training (PTQ vs. QAT)
 - Weight-only vs. weight-activation quantization (W4A16, FP8, FP4, INT4)
+- Model memory footprint (parameter count times bytes per parameter gives the memory for the weights; leave room for context, picture size, or clip length)
 - Outlier-aware and Hessian-guided quantization (AWQ, GPTQ, SmoothQuant)
 - Group-wise scaling, zero-point calibration, and per-token scales
 - Kernel fusion (fused RMSNorm, RoPE, SwiGLU, and quantized GEMM/GEMV)

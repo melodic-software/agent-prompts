@@ -6,6 +6,7 @@
 - Temporal coupling budgets across integration hops
 - Acceptance acknowledgment vs. outcome confirmation
 - Integration styles (file transfer, shared database, remote invocation, messaging)
+- Watch folder / hot folder (a program handles each file put into a folder, so tools need no direct link; move files in only when complete, or half a file gets read)
 - Canonical data model vs. pairwise translation (central schema governance traded for fewer mappings)
 - Anti-corruption translator placement (which side of the boundary owns the foreign-model mapping)
 
@@ -27,6 +28,7 @@
 ## Message Transformation
 
 - Envelope wrapper
+- In-band vs. out-of-band signaling (control data travels inside the content, which can imitate or damage it, vs. on a channel of its own, such as a mask layer)
 - Message translator and normalizer
 - Content enricher
 - Content filter (strips fields from a message rather than dropping the whole message)

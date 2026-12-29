@@ -14,6 +14,7 @@
 - Real-time parameter controls / RTPCs
 - Tempo / beat grid synchronization
 - Musical intensity curves
+- Audio-reactive visuals / music visualization (loudness, beat, or bass drives size, color, or speed; list which sound feature moves what before building)
 
 ## Runtime Sound Sources
 
