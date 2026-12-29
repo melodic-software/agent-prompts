@@ -3,6 +3,7 @@
 ## Weapon Gunplay
 
 - Hitscan traces vs. projectile velocity and lead
+- Tracer / tracer round (a bright streak along a shot's path, often on only some shots; it shows where shots go but also gives away the shooter)
 - Gravity bullet drop and ballistic travel arcs
 - Surface penetration and wall-bang damage attenuation
 - Ricochet bounce angles and deflection shots
@@ -25,6 +26,7 @@
 - Splash-damage radii and self-damage rocket jumping
 - Frag, flashbang, smoke, concussion, and area-denial grenades
 - Deployable cover, recon sensors, and tactical gadgets
+- Cover vs. concealment (stops shots vs. only hides whoever is behind it; decide for each object whether it does one, both, or neither, and make that visible)
 - Corner-leaning and slice-the-pie angle clearing
 - Peeker's advantage and angle-holding geometry
 - Slide-canceling, momentum-hopping, and air-strafing gunplay

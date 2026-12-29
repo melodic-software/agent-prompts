@@ -2,6 +2,7 @@
 
 ## Stereoscopic Pipeline
 
+- Binocular vs. monocular depth cues (the two eyes' differing views, which show nearby normal maps and picture cards as flat, vs. size, overlap, and shading, seen on any screen)
 - Single-pass instanced and multi-view stereo rendering
 - Interpupillary distance / IPD and eye-separation scale fidelity
 - Vergence-accommodation conflict mitigation
@@ -35,6 +36,7 @@
 - 3DoF vs. 6DoF head and controller tracking (rotational vs. positional and rotational)
 - Room-scale guardian and play-space boundary warnings
 - Seated vs. standing eye-height calibration and floor-level anchoring
+- Eye-height scaling (a headset viewpoint set too low tends to make things look bigger, too high smaller, mostly in bare scenes; match the wearer's eye height)
 - Articulated hand presence and physics-hand solid collision
 - OpenXR action-set and interaction-profile input abstraction
 - Optical hand-tracking gestures and gaze-plus-pinch indirect interaction
@@ -53,6 +55,7 @@
 
 - Video passthrough vs. optical see-through displays (camera-reprojected MR vs. additive AR)
 - Real-time environment depth occlusion (virtual objects behind real furniture)
+- Shadow catcher vs. occluder / holdout object (invisible copy of a real surface that shows only shadows cast on it, so added objects look grounded, vs. one that hides things behind it)
 - Scene-mesh reconstruction and semantic plane detection (walls, floors, tables)
 - Persistent world-locked spatial anchors and multi-user co-location
 - Real-world lighting and environmental reflection-probe estimation
@@ -60,6 +63,5 @@
 - Angular-size UI legibility (degrees of visual angle and PPD budgets)
 - World-locked vs. body-locked vs. head-locked diegetic interfaces
 - Depth-matched reticle and laser-pointer placement (avoiding double vision)
-- Shadow-catcher planes grounding virtual assets onto physical surfaces
 - Passthrough edge-feathering and portal transitions between MR and VR
 - Privacy-preserving local-only spatial mesh processing

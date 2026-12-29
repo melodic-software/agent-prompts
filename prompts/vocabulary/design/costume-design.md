@@ -21,3 +21,4 @@
 - Prosthetics vs. appliance (shaped pieces attached to the skin to change a face or body vs. one such piece, cast from a mold for a filming day)
 - Trauma makeup / casualty effects (makeup that shows wounds, bruises, or illness)
 - Makeup stages (the planned steps of one makeup, such as growing injuries)
+- Digital makeup / beauty work (skin, wrinkles, or features are retouched on a filmed face; each patch is tracked to the face, or it slides when the head moves)

@@ -21,14 +21,14 @@
 
 - 180-degree axis of action preserving left-right spatial geography
 - Neutral-axis bridge shots and motivated camera-cross axis resets
-- Eyeline match geometry (consistent gaze height, angle, and target)
+- Eyeline match (a look must aim at its target's place and height from shot to shot, or people filmed apart seem to look past each other)
 - Screen-direction continuity matching entry and exit vectors across cuts
 - Reverse-angle orientation and multi-character triangle blocking
-- Establishing-to-detail spatial progression anchoring scene geography
+- Scene geography (whether viewers can tell where people, threats, and exits are; go from a wide establishing shot to details; too many close views lose it)
 - Staging depth planes (foreground, midground, background parallax)
 - Pose-to-pose hook-up continuity across scene cuts and transitions
 - Temporal ellipsis and visual transition bridges between beats
-- Spatial cheat adjustments preserving perceived screen balance
+- Cheat / cheating for the camera (a position, shape, or light is wrong in space but makes this view look right and balanced; redo it when the view moves)
 
 ## Animatic Timing
 
@@ -52,7 +52,7 @@
 - Lighting study / sun-path previs (sun angle, shadows, and rigging are tried on a rough model; the lighting plan then fixes one sun direction per place)
 - Stuntvis (action-choreography visualization of planned wire paths and timing; safety review and sign-off remain with production specialists)
 - Postvis (temporary CG stand-ins composited over live plates to check editorial continuity and pacing; not final VFX)
-- Virtual-camera scouting and real-time handheld motion-capture blocking
+- Virtual camera rig / VCam (a tracked tablet or phone, carried like a camera, shows the digital set live, so shots can be scouted, tried, and recorded by hand)
 - Camera-path turnover via OpenUSD and Alembic with lens metadata
 - Previs-to-set witness-camera calibration and scale-reference markers
 - Pitchvis (short concept visualization made to win support or funding before production; persuades on tone rather than proving technical feasibility)

@@ -9,7 +9,7 @@
 
 ## Hair Geometry
 
-- Clumps, flyaways, and frizz (hairs that gather into locks, single hairs that leave them, and small random bends along a hair)
+- Clumps, flyaways, and frizz (hairs gathered into locks, single hairs that leave them, and small random bends along a hair; clumps add realism, and wet hair clumps more)
 - Hairline and baby hair (the edge where the hair begins, and the short, fine hairs there that soften the change from hair to skin)
 - Tightly coiled hair (centimeter-scale curls, spongy at the scalp and gathered into coils outward; most published hair methods target straight or wavy hair)
 - Vellus hair / peach fuzz (very fine, short facial hair that shows as a soft edge against the light)

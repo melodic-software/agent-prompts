@@ -2,7 +2,8 @@
 
 ## Frame Budgets
 
-- Frame budget
+- Real-time vs. offline rendering / pre-rendering (milliseconds per picture, so quality gives way to speed, vs. minutes or hours; choose offline when nothing must react to a user)
+- Frame budget / frame-time budget (the milliseconds one picture may take, 33.3 at 30 frames per second, 16.7 at 60; every effect spends from it, and going over causes a hitch)
 - Frame pacing
 - Percentile frame times (p99 / 1% lows)
 - Hitches / stutter
@@ -42,11 +43,12 @@
 ## Geometry Submission
 
 - Draw calls / state changes
-- Instancing / batching
+- Instancing vs. batching (one model drawn many times in one call, each copy with its own place and size, vs. different models that share a material merged into one)
 - GPU-driven rendering / indirect draws
 - Culling (frustum, occlusion, distance, backface, subpixel)
 - Hierarchical Z-buffer / HZB
 - LOD / HLOD / impostors (level of detail: simpler shapes and proxies for distant geometry)
+- Card / billboard (a flat picture, often turned to face the camera, stands in for a small or far-off solid thing; circling or rising above it exposes the trick)
 - Asset streaming
 - Terrain geometry clipmaps (camera-centered nested regular heightfield grids streaming seamless terrain LOD)
 - Virtualized geometry / meshlets / mesh shaders
@@ -57,5 +59,6 @@
 - Ray marching / SDF signed distance fields / sphere tracing
 - Alpha blending vs. alpha testing, alpha-to-coverage, and temporally resolved dithered alpha (sorted translucency vs. binary cutout vs. MSAA/TAA stochastic coverage)
 - Order-independent transparency / OIT
+- Transparent depth prepass (a ghost or fading figure writes its depth before its color, so its own inner and far parts do not show through the front)
 - Dynamic resolution scaling (fewer pixels are drawn while the graphics card is overloaded, so that the frame rate holds)
 - Variable rate shading / VRS

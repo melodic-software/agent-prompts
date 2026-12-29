@@ -5,6 +5,7 @@
 - Player-scale metrics (reach, jump arc, crouch, step-up)
 - Metrics bible (canonical traversal, cover, and clearance dimensions)
 - Sight-height and eye-level architectural proportions
+- Perceived scale vs. real-world scale (how big a place feels vs. its measured size; judge through the game camera: third person often needs larger rooms and doors)
 - Modular architectural grid and snap ratios
 - Paper map / 2D top-down schematic
 - Bubble diagram / spatial topology graph
@@ -17,8 +18,9 @@
 - Compression-and-expansion spatial rhythm (tight passages opening to grand rooms)
 - Prospect and refuge spatial contrast (open vistas vs. sheltered cover)
 - Arena geometry and combat sightline cones
-- Kitbashing and modular kit assembly
+- Modular kit vs. kitbashing (parts planned on one size grid so that they snap together and are reused vs. parts taken from separate kits and combined)
 - Set dressing and prop readability pass
+- Drop simulation (while building a scene, let props fall and collide into a natural-looking pile, then stop at the best moment and save those positions)
 
 ## Progression Topology
 
@@ -33,7 +35,8 @@
 - One-way valves and drop-downs
 - Backtracking with transformed context
 - Point-of-no-return boundaries
-- Seam hiding and airlock loading corridors
+- Loading tunnel (a closed or winding passage, such as an airlock, hides the join between two areas and slows the player while the next one loads unseen)
+- Impossible space vs. non-Euclidean space (rooms overlap or join as no real building could vs. space itself is curved; games loosely call both non-Euclidean, so ask)
 - Open-zone triangle-rule sightline composition
 - Points-of-interest / POI density and pacing
 - The 40-second rule (one open-world studio's rule of thumb: while traveling, the player meets something worth noticing about every 40 seconds)
@@ -44,6 +47,7 @@
 ## Spatial Wayfinding
 
 - Sightlines and compositional framing
+- Players rarely look up (a rule of thumb: things overhead go unseen unless light, contrast, or movement draws the eye, so add one and check in a playtest)
 - Visual landmarks and architectural beacons
 - Focal magnet / weenie (distant landmark pulling player curiosity)
 - Leading lines and floor-flow vectors

@@ -7,6 +7,7 @@
 - Heroic proportions / muscular heroes (about eight and a half heads tall, so the head looks small; chest and shoulders far broader than in life, muscles clearly drawn)
 - Chunky figures (thick and short-legged; hands, feet, shoulders, and weapons all thickened alike)
 - Super-deformed / chibi figures (two to three heads tall; the head is the largest part, limbs are short)
+- Baby schema / Kindchenschema (large head, high forehead, big eyes, round cheeks, small nose and mouth, short plump limbs look cute; tone them down for a mature look)
 - Anime figures (usually large expressive eyes, very small nose and mouth, hair drawn as a few solid strands; most are five to eight heads tall)
 - Semi-realistic anime figures (natural proportions, smaller eyes, a nose with a bridge, but still drawn with line and even color)
 - Round cartoon figures (ball or bean bodies, large eyes, short firm limbs or none)

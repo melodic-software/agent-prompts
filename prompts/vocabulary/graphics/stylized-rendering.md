@@ -48,7 +48,7 @@
 - Per-vertex voxel ambient occlusion (corner-neighbor darkening)
 - Point-cloud rendering (separate dots mark the surfaces, with no polygons joining them)
 - Smooth voxel isosurface extraction (Marching Cubes / Dual Contouring)
-- Stop-motion stepped animation cadence (on-twos / on-threes 3D playback)
+- Stepped 3D animation / 3D on twos (each pose lasts two or three of 24 frames a second, as a finished look, as in drawn work; figures can stutter if the camera moves smoothly)
 - Tilt-shift miniature diorama depth-of-field framing
 - Papercraft, cardboard-cutout, and folded-crease shading aesthetics
 - Monochrome, high-contrast noir, and selective spot-color grading

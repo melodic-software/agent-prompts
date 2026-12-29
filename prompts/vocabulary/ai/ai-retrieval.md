@@ -41,3 +41,4 @@
 - Context relevance and unanswerable-query abstention
 - Separating retrieval misses from synthesis failures
 - Evidence provenance and inline citation verification
+- Corroboration vs. circular reporting (independent sources agree vs. many reports repeat one origin and count as one; trace each to its primary source, the original record)

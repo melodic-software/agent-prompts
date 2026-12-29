@@ -22,6 +22,7 @@
 - Day out of days / DOOD (a chart of the days on which each actor works, waits, or travels)
 - Call sheet (the plan for one shooting day: who must be where, and when)
 - Company move (cast and crew change the location during the shoot, which costs hours)
+- Back to one / reset (people, props, and camera return to their start for another take; a shot with effects can need half an hour, so plan how many takes fit)
 - Turnaround, two meanings (the rest between two working days vs. a project that one studio has dropped and another may take over)
 - Pickup vs. reshoot (a small missing piece filmed later vs. whole scenes made again)
 - Principal photography vs. second unit (primary shoot across planned days vs. smaller separate crew capturing shots without principal cast)

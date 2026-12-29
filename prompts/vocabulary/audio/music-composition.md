@@ -5,6 +5,7 @@
 - Melodic contour design (arch, wave, step-vs-leap balance, pitch climax)
 - Motivic cell development (fragmentation, augmentation, inversion, sequence)
 - Leitmotif architecture transforming character themes across emotional arcs
+- Musical hook (the short phrase, riff, or sound that stands out and stays in memory; choose it on purpose and let it return, often in the chorus)
 - Call-and-response phrasing, antecedent-consequent periods, sentence forms
 - Large-scale structural forms (binary, ternary ABA, rondo, sonata, variations)
 - Seamless loop-safe phrasing (pickup turnarounds, tail wraparound, closure)
@@ -53,7 +54,7 @@
 - Needle drop (an existing recorded song used as the music of a scene)
 - Mickey-mousing (the music copies each movement on screen, often for comedy)
 - Empathetic vs. anempathetic sound (its mood matches the scene vs. it stays indifferent to what happens)
-- Click track vs. streamer (a metronome in the musicians' headphones vs. a line crossing the picture to warn that a cue is coming)
+- Click track vs. streamer (a metronome in the headphones keeps musicians in time with the picture and other takes vs. a line crossing the picture warns of a cue)
 - Free timing (conducting by eye to marks in the picture, without a metronome)
 - Music editor vs. music supervisor (times, fits, and cuts the music vs. finds existing music and handles its licenses)
 

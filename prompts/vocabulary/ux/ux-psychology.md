@@ -38,7 +38,7 @@
 - Mere-exposure effect
 - Banner blindness
 - Change blindness
-- Inattentional blindness
+- Inattentional blindness (people busy with a task miss plainly visible things they did not expect; make a vital warning a step in that task)
 - Habituation and alert fatigue
 - Aesthetic–usability effect
 
@@ -49,6 +49,7 @@
 - Labor illusion (operational transparency increasing perceived value)
 - Hot–cold empathy gap
 - Availability heuristic
+- Expectation bias (people see what they expect and miss what contradicts it; viewers warned of fakes also flag real footage, so ask an unwarned viewer first)
 - Anchoring effect (the first number or fact that people hear pulls their later guesses toward it)
 - Framing effect
 - Default and status-quo bias

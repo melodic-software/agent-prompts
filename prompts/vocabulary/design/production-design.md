@@ -4,14 +4,21 @@
 
 - Set design vs. set decoration (the space and its walls vs. the furniture, fabrics, pictures, and small things that fill it)
 - Forced perspective (things built too small or too large, or placed nearer or farther, so that size and distance deceive)
-- Rear projection (a filmed background thrown onto a screen behind the actors)
+- Duplicate set / double set (a flipped copy of the room, seen through an empty mirror frame or clear floor, plays the reflection; doubles must copy every move in step)
+- Poor man's process (a parked vehicle seems to drive because lights or reflections sweep past it one after another; light that stays still on faces gives it away)
+- Rear projection / back projection (a filmed background thrown from behind onto a screen in back of the actors; a softer picture or jolts the actors do not share give it away)
 - Flat vs. wild wall (a light, movable piece of scenery that stands in for a wall vs. a wall that can be taken out to make room for the camera)
-- Backing vs. translight (large exterior picture behind windows or doors vs. huge printed backdrop lit from front or behind for day or night)
+- Rotating set (camera and room turn together, so the room looks still, and a person who stays at its lowest point seems to walk up the walls)
+- Motion base / set on a gimbal (a powered platform tilts a whole set or cockpit, so people and props react to real movement; not a camera gimbal)
+- Backing / backdrop vs. translight (a big picture outside a set's windows, horizon and scale matched to the camera, vs. a translucent photo that glows when lit from behind)
 - Scale model of the set / foamcore model (for trying people, cameras, and light; a filmed miniature is something else)
 - Scenic painting and scenic finish (surfaces painted to look like other materials or places; the last paint and texture layer that makes them believable)
 - Practical (a lamp, faucet, or door on the set that really works)
+- Build to camera / dress to camera (build and furnish only what planned shots show, arranged to suit the frame; a reverse angle or wider lens exposes the gaps)
+- Set extension (only the part near the actors is really built; a painting, model, or CG continues it and must match its detail and light)
 - Shoot-off (the camera sees past the edge of the set)
 - Hot set vs. strike (ready or still in use, so nothing may be moved, vs. taken away because it is no longer needed)
+- Redress / set redress (an existing set gets other furniture, layout, and light to pass for a new place; cheaper than building, but must not be recognized)
 
 ## Planning the Look
 
@@ -31,10 +38,12 @@
 ## Production Props
 
 - Prop vs. set dressing (a thing an actor handles vs. a thing that only belongs to the room)
-- Hero prop (the detailed version of a prop, made to be seen close up)
+- Incidental detail / reality effect (a few small things that serve neither plot, character, nor theme; having no purpose, they make a place seem real)
+- Hero prop vs. stunt prop (look-alike builds of one thing: detailed, often working, for close-ups vs. foam or rubber for hits, falls, and throws)
 - Personal prop (belongs to one character, such as a watch or cane)
 - Multiples / repeats (several matching copies, so filming can go on after damage or for doubles)
 - Breakaway prop (made to break safely, such as a bottle of sugar glass)
+- Pre-scoring / pre-cutting (weak lines are cut into a model, prop, or simulated object beforehand, so that it breaks apart where planned)
 - Graphic prop (a made thing with writing or pictures on it, such as a letter or label)
 - Fictional brand vs. greeking (an invented name and logo vs. hiding real ones; greeking is not placeholder Latin text here)
 

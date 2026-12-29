@@ -5,6 +5,7 @@
 - Intrinsic vs. extrinsic hallucination (confabulation)
 - Sycophancy (agreeing with flawed user premises)
 - Uncalibrated confidence and overconfident extrapolation
+- Out-of-distribution input / OOD (a case unlike the training data, such as an odd angle or rare thing; the model can be sure and wrong, so add a reference or human check)
 - Mode collapse and repetition loops
 - Refusal over-triggering (false-positive refusals)
 - Nondeterminism and sampling-temperature sensitivity
@@ -26,6 +27,7 @@
 
 ## Serving Governance
 
+- Open-weight vs. closed model (you can download and run your own copy, within its license, and it stays as it is, vs. the provider runs it and may change or retire it)
 - Upstream model-version pinning and silent-drift detection
 - Shadow deployment and canary prompt rollouts
 - Semantic caching with invalidation and tenant isolation

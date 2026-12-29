@@ -16,6 +16,7 @@
 
 ## Failure Containment
 
+- Single point of failure / SPOF (a part, tool, step, or person whose loss stops everything because there is no backup; find each one, then add a spare or a second path)
 - Cascading failures
 - Metastable failures
 - Gray failures (partial silent degradation)

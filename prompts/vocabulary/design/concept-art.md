@@ -9,6 +9,7 @@
 - Divergent blue-sky ideation vs. production-constrained convergent design lock-down
 - Cross-domain visual synthesis fusing disparate structural, biological, and industrial references
 - Function-first mechanical plausibility (hinges, fasteners, load paths, ergonomics, and wear logic)
+- Greebles / nurnies (small parts without a function hint at machinery and make a thing look complex and large; leave quiet areas between them)
 - Color roughs and lighting-variant keys testing mood alternatives over locked value thumbnails
 - Tangent avoidance (eliminating accidental edge alignments that collapse foreground-background depth)
 - Contour vs. interior line-weight hierarchy (bold outer silhouette, medium overlap planes, fine internal details)
@@ -16,6 +17,7 @@
 ## Figure Production Sheets
 
 - Proportion canons (head-count grids and deliberate heroic or stylized anatomical distortion ratios)
+- Square-cube law (a body doubled in height, width, and depth is four times as strong but eight times as heavy; a believable giant needs thicker legs)
 - Contrapposto weight-shift counterbalance (opposing shoulder-to-pelvis angles expressing grounded weight)
 - Gesture-drawing rhythm capture (pinch-vs.-stretch torso dynamics and directional limb flow)
 - Orthographic turnarounds (aligned front, side, back, and three-quarter neutral views on shared height guides)
@@ -23,7 +25,8 @@
 - Expression and head-turn sheets (extreme emotional beats, asymmetrical nuances, and phoneme reference poses)
 - Layered costume breakdowns separating undergarments, straps, fasteners, and detachable gear
 - Action-pose and silhouette-in-motion key sheets demonstrating character personality and weapon ergonomics
-- Creature comparative-anatomy grounding (skeletal leverage, center of gravity, and believable locomotion mechanics)
+- Comparative anatomy (mammals share a skeleton plan: a horse's "backward knee" is its ankle; give invented creatures joints, balance, and gait from real animals)
+- Man-in-a-suit look (a creature moved by a person, in a costume or by motion capture, still reads as human; change limb lengths, leg joints, and gait)
 
 ## Environment Staging
 
@@ -47,7 +50,7 @@
 - Exploded-view mechanical and prop schematics showing internal hinges, reload sequences, and state changes
 - State sheet / gameplay-affordance concept sheet (charting visual state transitions only for props whose changes affect player interpretation or movement, rather than every prop)
 - Paintover / 3D greybox blockout paintover (exploring visual changes over a 3D blockout or capture without locking lighting or optics; retest form and readability in motion)
-- 3D kitbashing assembly combining modular geometry primitives for rapid silhouette and lighting exploration
+- Kitbashing (a new model is quickly put together from parts of ready-made ones, as a test or the final model; match parts in scale, detail, and style)
 - Photobashing integration matching perspective horizon, focal blur, value key, and light direction seamlessly
 - Orthographic decal, textile-pattern, and graphic-signage flats ready for direct texture authoring
 - Camera-proximity fidelity tiering (allocating detail callouts to hero assets over distant background props)

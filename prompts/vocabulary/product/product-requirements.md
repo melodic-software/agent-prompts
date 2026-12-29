@@ -17,6 +17,7 @@
 - Product-facing Service Level Objectives / SLOs and performance budgets
 - Explicit non-goals and out-of-scope boundaries
 - Constraints vs. preferences vs. open assumptions
+- Key driving requirement / driving requirement (a requirement of any priority that has a large effect on cost, schedule, or design; find these few before choosing a method)
 - User-visible edge cases and failure-mode contracts
 - System invariants, preconditions, and postconditions
 - Backward-compatibility and data-migration requirements

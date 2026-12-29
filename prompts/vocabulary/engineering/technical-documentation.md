@@ -13,7 +13,7 @@
 - Architecture Decision Records / ADRs
 - Request for Comments / RFCs
 - Technical Design Documents
-- Tradeoff matrices and option analysis
+- Decision matrix / trade-off matrix (a table scores each option on the same weighted criteria; if slightly different weights change the winner, scores alone cannot decide)
 - Specification by Example
 - Assessable non-functional requirements
 - Epistemic separation (facts, assumptions, inferences, recommendations)

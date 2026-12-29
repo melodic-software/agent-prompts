@@ -40,6 +40,8 @@
 
 ## Visual Craft Audits
 
+- Tell / giveaway (a small detail that exposes a fake, such as a strap melting into a shirt; search the background too, not only the subject)
+- Shadow consistency (draw lines from shadows through the parts casting them; under one sun or lamp they meet at one point or run parallel; eyes often miss errors)
 - Visual-diff inspection modes (curtain swipe, onion-skin overlay, alternating blink/flicker, difference heatmap)
 - Pixel snapping and sub-pixel alignment audit
 - Border and concentric-radius consistency audit

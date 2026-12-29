@@ -69,5 +69,5 @@
 - Dividers vs. whitespace separation
 - Progressive edge-fade scrims (masked scroll gradients softening clipped overflow edges)
 - Backdrop translucency attenuation (blur and luminance dimming separating floating chrome from scrolling content)
-- Composited blend isolation (preventing blend-mode bleed across layered surfaces)
+- Isolated group / group isolation (layers in a group blend only with each other, so a blend mode inside never mixes with the page or picture below; CSS `isolation: isolate`)
 - Anchored contextual elevation (binding floating layers spatially to invoking triggers)

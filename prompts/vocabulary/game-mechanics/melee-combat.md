@@ -16,6 +16,7 @@
 - Charge-up risk vs. interrupt windows
 - Off-hand tools and secondary combat arts
 - Gap-closing lunges and target-snap dashes
+- Paired animation / synced animation (two characters line up and play matching clips, so they stay in contact during a throw or takedown; usually neither can react until it ends)
 
 ## Defensive Counterplay
 

@@ -3,6 +3,7 @@
 ## Color Pipeline Architecture
 
 - ACES scene-referred workflow (IDT ingest, working space, Output Transform, which ACES 1 split into RRT and ODT)
+- Log footage (video stored to keep detail in shadows and highlights; it looks flat and washed out, so convert it for the display before judging it)
 - Camera-log working spaces vs. linear-light exposure-stop grading response
 - Color Space Transform / CST node placement isolating wide-gamut grades
 - Technical log-to-display transform LUTs vs. creative look LUTs
@@ -19,6 +20,7 @@
 - Log-mode shadow, midtone, and highlight wheels with tunable pivot ranges
 - Printer-light offset (uniform linear exposure and neutral balance shifts)
 - S-curve contrast and midtone pivot anchoring across dynamic range
+- Lifted blacks vs. crushed blacks (the darkest tones are raised to gray, which looks milky, vs. many dark tones merge into pure black, so detail is lost)
 - Shot-to-shot continuity matching (black floor, skin luma, neutral gray)
 - Split-screen gallery stills and hero-frame anchoring across mixed cameras
 - 24-patch color-checker baseline alignment (gray ramp and hue vectors)
@@ -27,7 +29,8 @@
 
 ## Secondary Grading
 
-- 3D HSL and LCH qualifiers (matte extraction with clean denoise and blur)
+- Primary vs. secondary correction (the whole picture changes vs. only one color range or one area; get the whole right first, then the parts)
+- Qualifier / HSL or 3D qualifier (a mask, or matte, made from a chosen range of hue, saturation, or brightness; clean and blur it, or its edges may flicker)
 - Tracked shape-mask grading windows and soft vignettes sculpting key-to-fill focus
 - Inverted-matte secondary grading dimming backgrounds while holding subjects
 - Hue-vs-hue, hue-vs-saturation, hue-vs-luminance, and luma-vs-sat curves
@@ -38,8 +41,10 @@
 ## Image Finishing
 
 - Film-print emulation (photochemical density, toe/shoulder roll-off, halation)
-- Gate weave, fine grain structure, and highlight bloom optical finishing
+- Film intermediate / film-out and scan back (the finished digital picture is recorded on real film and scanned again for a film-like look; every shot picks up the same real grain)
+- Gate weave, film grain, and highlight bloom (the picture drifts slightly as film shifts in camera or projector, grain shows, and bright areas glow; add each subtly; crop bare edges)
 - Temporal and spatial noise reduction staged before high-contrast grades
+- Deflicker (evens out brightness that jumps between frames, from lamps, time-lapse, or frames processed one by one; too much smears fine detail)
 
 ## Color Scopes
 

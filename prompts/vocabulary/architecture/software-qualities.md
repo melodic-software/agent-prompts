@@ -66,8 +66,10 @@
 - High cohesion and low coupling
 - Change locality
 - Composition over inheritance
+- Combinatorial explosion (each new option multiplies the combinations to build, test, and maintain; cap the options, retire old ones, and test chosen mixes)
 - Fail-fast principle
 - Robustness principle
+- Tolerance stack-up (small allowed errors add up along a chain, so parts that each pass can form a whole that fails; set a limit for the whole and measure it)
 - Gall's Law
 - Brooks's Law
 - Hyrum's Law (implicit observable-behavior contracts)

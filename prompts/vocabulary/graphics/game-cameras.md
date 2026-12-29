@@ -3,15 +3,16 @@
 ## Camera Projections
 
 - Orthographic projection (parallel lines of sight, so things keep their size at any distance; tilted faces still look shorter)
-- Perspective projection (pinhole frustum and focal length)
+- Perspective projection (sight lines meet at the camera, so far things look smaller; a thing coming straight at it grows in place; longer focal length, narrower view)
 - Axonometric projection family
 - True isometric projection (35.264-degree pitch, 45-degree yaw)
 - 2:1 dimetric projection (pixel-aligned isometric ratio)
 - Trimetric projection (each of the three axes is foreshortened by a different amount)
 - Oblique projection (cabinet, cavalier, and top-down wall-height)
 - Fixed-angle diorama and 2.5D sprite-in-3D perspective
+- View frustum / camera frustum (the space a perspective camera sees, a pyramid without its tip; things fully outside need no drawing, but their shadows may fall into view)
 - Near and far clip planes with depth-precision budgeting
-- Asymmetric frustum and oblique near-plane clipping
+- Off-axis projection / asymmetric frustum vs. oblique near-plane clipping (view skewed for an off-center eye, as at a window, vs. near cutoff tilted onto a mirror, so things behind the mirror stay out of its picture)
 - Dolly zoom (focal-length vs. distance compensation)
 - Parallax depth layers and depth-ratio scroll speeds
 

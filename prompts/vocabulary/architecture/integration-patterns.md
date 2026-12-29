@@ -6,6 +6,7 @@
 - Temporal coupling budgets across integration hops
 - Acceptance acknowledgment vs. outcome confirmation
 - Integration styles (file transfer, shared database, remote invocation, messaging)
+- Watch folder / hot folder (a program handles each file put into a folder, so tools need no direct link; move files in only when complete, or half a file gets read)
 - Canonical data model vs. pairwise translation (central schema governance traded for fewer mappings)
 - Anti-corruption translator placement (which side of the boundary owns the foreign-model mapping)
 

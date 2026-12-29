@@ -3,14 +3,24 @@
 ## Plan Architecture
 
 - Macro design (a few pages or one table that outline the whole game before full production; the details come later)
+- Iron triangle / triple constraint (scope, time, and cost pull on each other; say which is fixed and which may give, or quality pays for it)
 - Work breakdown structure / WBS (the finished product, not the team, is split until each part, listed once, can be checked alone and given to one owner)
+- Problem decomposition / divide and conquer (a problem too hard to solve whole is split until each piece has a known method, then the answers are joined; a WBS splits the product)
+- Reduction to a known problem (restate the task as one already solved, such as finding the shortest route, and use its proven method instead of a homemade one)
+- Process map / process flowchart (draw every step as it is really done, with who does it and what it hands on; missing, repeated, or misplaced steps then show)
 - Known unknowns / R&D backlog (walk the whole design first and list all that nobody knows how to do yet; each entry becomes a small experiment)
+- Prior-art search / literature review (before inventing a method, search by the field's terms for papers and code on the same problem; in patent law, a check that an idea is new)
+- Build vs. buy / make or buy (look first for a ready-made part to use or adapt; build only what it cannot do or what sets the work apart, and count the upkeep of both)
+- Boring technology vs. innovation tokens (tools with well-known limits and failures as the default vs. a small fixed number of new tools, kept for what makes the project special)
+- Trade study / trade-off study (agree on the criteria first, judge a wide range of workable options by them, and record why each was kept or dropped)
+- Bake-off (rival tools, models, or suppliers do the same real task, scored on criteria set beforehand; a seller's own demo proves little)
 - Rolling-wave planning (detail near-term work thoroughly; keep distant milestones coarse)
+- Working backward / reverse planning (fix the end result or the due date first, then go back step by step to find what each earlier step must deliver, and by when)
 - Concentric development (build the core well first, then add ring after ring, so that there is something to show whenever time runs out)
 - Go, kill, hold, recycle (the four answers a review gate can give: go on, stop for good, wait, or do the last stage again)
 - Levels of done (one author's scale of how far a feature goes for now: judgeable, integrated, shippable, or polished; work may stop at any level)
 - Circuit breaker (timebox cap that halts runaway work for re-scoping rather than silently extending)
-- Feature creep (extras that nobody planned keep coming in)
+- Scope creep / feature creep (unplanned extras keep coming in while date and budget stay; weigh each: refuse it, defer it, or pay with time, money, or a cut elsewhere)
 - Frozen show (theater: from a set day before the opening, nothing in script, music, or stage is changed anymore; software calls it a freeze)
 
 ## Backlog Flow
@@ -20,7 +30,8 @@
 - Flow metrics (elapsed open work-item age, start-to-finish cycle time, and throughput count per interval across explicit start and finish boundaries)
 - Little's Law for backlog flow (in steady-state flow across consistent boundaries, average cycle time equals average WIP / throughput; not per-item deterministic)
 - Pull vs. push scheduling (start work only when downstream capacity opens)
-- Theory of Constraints / Drum-Buffer-Rope (pace intake to the system bottleneck)
+- Theory of Constraints / Drum-Buffer-Rope (the bottleneck sets the pace: keep a small queue before it, start work only as fast as it finishes, and improve it before any other step)
+- Suboptimization (improving one part can make the whole worse, as when one step gets easier but its work lands on a later one; judge by the end result)
 - Weighted Shortest Job First / WSJF (Cost of Delay divided by job duration)
 - Definition of Ready (minimum clarity required before work enters active delivery)
 - Definition of Done (shared completion criteria; marking a task done covers only its declared acceptance scope, not dependent integration or release)
@@ -29,9 +40,12 @@
 
 - Critical Path Method / CPM (longest dependent task chain setting minimum project duration)
 - Float / slack (how long a task can slip without delaying the milestone)
+- Long-lead item (a part, license, or approval so slow to get that it can delay the whole; list these first and request them before the rest is settled)
+- Contingency reserve (time and money held back for trouble that past work shows is likely; size it from the listed risks and past jobs, and expect to spend it)
 - Critical Chain buffers (centralized project and feeding buffers replacing padded task estimates)
 - RAID log (Risks, Assumptions, Issues, Dependencies register)
 - Technology readiness level / TRL (from 1, a basic idea, through proof of concept to 9, proven in real use; drops again when the system or setting changes)
+- Proof of concept vs. pilot project (a rough test that shows only whether the idea can work vs. a small real run that shows time, cost, and faults before the full one)
 - Fallback position (for each unproven part, a method known to work is named in advance, with the finding that makes the team switch to it)
 
 ## Estimation
@@ -46,6 +60,7 @@
 
 - Directly Responsible Individual / DRI (single named owner with final decision authority)
 - RACI matrix (Responsible, Accountable, Consulted, Informed role clarity)
+- Commander's intent (a short statement of the purpose and the end result that counts, so that people can choose another way when the plan stops fitting)
 - Consent decision (a plan passes when nobody sees harm in it for the shared aim; liking it is not needed)
 - Rough consensus (every objection was answered, though not every one was followed)
 - Lazy consensus (silence until a set day counts as a yes)

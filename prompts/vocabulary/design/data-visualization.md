@@ -24,6 +24,7 @@
 - Micro/macro readings (dense detail resolving into coherent macro structure, Tufte)
 - Sparklines and horizon charts
 - KPI rows, hero figures, and stat tiles (value, delta, sparkline)
+- Concrete scale (a hard-to-grasp amount is set beside a familiar thing at true proportion, or counted in familiar objects, known as unitization)
 - Progress meters and part-to-whole bars (100% stacked, waffle, Marimekko)
 - Heatmap and matrix plots
 - Hierarchical and flow charts (treemap, sunburst, icicle, Sankey, alluvial, chord, node-link)

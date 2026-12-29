@@ -8,7 +8,7 @@
 - Anticipation silence and sudden sonic-drop vacuums
 - Uncanny valley distortions and subtly wrong environments
 - Monster reveal cadence and psychological habituation delay
-- Unseen threat ambiguity and imagination-driven fear
+- Partial reveal vs. full reveal (only a sound, shadow, or limb, so players imagine and fear the rest vs. the whole creature, shown once they must understand or fight it)
 - False alarms, decoy scares, and crying-wolf restraint
 - Claustrophobic corridor framing and restricted sightlines
 - Blind corners, narrow flashlight cones, and peripheral shadows

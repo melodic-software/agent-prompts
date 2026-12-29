@@ -21,6 +21,7 @@
 ## Building the Scene in an Engine
 
 - Animatic, layout, final (timed drawings, then simple figures with real cameras, then finished animation; each step is cheaper to change than the next)
+- Virtual cinematography (filming with a virtual camera inside a 3D scene; once a performance is captured, camera angle, lens, and light can still be changed)
 - Real-time multi-track sequencer choreography (camera, animation, audio, lighting tracks)
 - Camera-cut track (the line in the timeline that says which camera we look through)
 - Sub-sequence (a sequence placed inside a larger one, so that several people can work on parts of a scene)

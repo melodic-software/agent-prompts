@@ -11,6 +11,7 @@
 - TPDF dithering
 - Fast Fourier Transform / FFT and Short-Time Fourier Transform / STFT
 - Window functions / overlap-add
+- Spectrogram (a picture of sound, to find faults by eye: time across, pitch upward, loud is bright; hum shows as horizontal lines, clicks as vertical)
 - Phase response / group delay
 - DC offset removal and decibel scales (dBFS, dBTP, dBSPL)
 

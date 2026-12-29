@@ -18,6 +18,7 @@
 - Confined local mutation
 - DRY, KISS, and YAGNI (avoiding premature abstraction)
 - Accidental vs. essential duplication (coincidental similarity that should stay decoupled vs. shared authority that must be unified)
+- Rule of three / three strikes (the same code in two places, or a chore done twice by hand, is fine; the third time, extract the shared part or write a script)
 - Deletion Test
 - Self-describing code and "why"-only comments
 
@@ -32,6 +33,7 @@
 - Dead Code and Speculative Generality
 - Zombie code and commented-out code elimination
 - Cruft, stale shims, and code-to-artifact drift
+- Fighting the framework / working against the grain (every step needs a workaround; learn the tool's own way of doing the job, or choose another tool)
 - Duplicate Code, Lazy Class, and Data Class
 - Feature Envy and Inappropriate Intimacy
 - Message Chains and Middle Man

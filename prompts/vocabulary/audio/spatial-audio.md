@@ -41,7 +41,7 @@
 - Image-source method
 - Ray-traced acoustics
 - Reverb zones / spatial blending
-- Reverb decay time / RT60
+- Reverb decay time / RT60 (seconds for a sound to fade by 60 decibels after its source stops; longer in big rooms with hard walls, so set it to fit the room shown)
 - Pre-delay / wet-dry balance
 - Convolution reverb (impulse responses / IRs)
 - Binaural room impulse responses / BRIR combining HRTF and room acoustics

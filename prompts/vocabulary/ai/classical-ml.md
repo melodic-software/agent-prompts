@@ -23,6 +23,8 @@
 - Grouped, stratified, and nested CV separating tuning from evaluation
 - Purged and embargoed temporal k-fold CV preventing look-ahead overlap
 - Class imbalance (cost-sensitive weights, focal loss, threshold tuning)
+- Prediction vs. decision rule (a model gives a score or forecast vs. a separate plain rule turns it into an action; kept apart, the rule can change without retraining)
+- Decision threshold / confidence threshold (the lowest score that counts as a yes; lowering it means fewer misses but usually more false alarms, so set it by which mistake costs more)
 - Discrimination metrics (PR-AUC vs. ROC-AUC, F-beta, Matthews MCC)
 
 ## Probability Calibration

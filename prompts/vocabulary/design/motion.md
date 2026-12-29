@@ -24,6 +24,7 @@
 - Asymmetric easing curves (ease-out enter, ease-in exit, ease-in-out move)
 - Piecewise-linear easing curves (declarative multi-stop curves approximating springs and bounces)
 - Linear curves (continuous scrubbing, gesture progress, constant-speed loops, simple dissolves)
+- Seamless loop / perfect loop (all that moves, random wobble included, completes whole cycles; the last frame leads into the first without repeating it)
 
 ## Spatial Transitions
 
@@ -38,6 +39,7 @@
 - FLIP layout projection (First, Last, Invert, Play)
 - Motion paths and curved trajectories (arcing diagonal travel over rigid linear vectors)
 - Directional masking and clip-path reveals (revealing content through moving bounds without inner layout shift)
+- Trim path / line-drawing animation (only the stretch of a path between a start and an end mark shows; moving a mark makes a line or tube draw itself in place)
 - Anticipation, follow-through, and restrained overshoot
 - Value-change transitions (rolling tabular digits, cross-fading counters, restrained increment pulse)
 - Rubber-banding and boundary resistance (overscroll elasticity)

@@ -13,6 +13,7 @@
 - Token introspection vs. stateless JWT validation
 - JWT pitfalls (`alg: none`, key confusion, `aud` / `iss` / `exp` checks)
 - Step-up authentication
+- Out-of-band verification (confirm a request over a channel known beforehand, not the one it came by, because voices, faces, and messages can be faked)
 - Credential stuffing and brute-force defenses
 
 ## Session Lifecycle

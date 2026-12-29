@@ -2,7 +2,8 @@
 
 ## Fluid Solvers
 
-- Navier-Stokes advection-diffusion-projection operator splitting
+- Eulerian vs. Lagrangian simulation (fixed grid cells, where liquid stays incompressible but splashes blur away, vs. moving particles, which keep splashes but compress easily)
+- Navier-Stokes operator splitting into advection, diffusion, and projection (one time step in parts: carry the flow along, spread motion by viscosity, correct it to keep volume; water can often skip viscosity)
 - Marker-and-Cell / MAC staggered velocity grids
 - Semi-Lagrangian, MacCormack, and BFECC advection schemes
 - Jacobi, Gauss-Seidel, and multigrid pressure-Poisson projection
@@ -10,23 +11,32 @@
 - Courant-Friedrichs-Lewy / CFL timestep stability condition
 - Smoothed Particle Hydrodynamics / SPH density and pressure forces
 - Position-Based Fluids / PBF incompressibility constraints
+- Viscosity vs. surface tension (resistance to flowing, as in honey, vs. a skin that pulls into beads and widens holes in thin sheets; set the two separately)
 - Smoothing-kernel radius, XSPH artificial viscosity, and surface tension
-- PIC / FLIP / APIC hybrid particle-grid velocity transfer
+- PIC vs. FLIP vs. APIC hybrid particle-grid velocity transfer (how liquid particles trade speed with a pressure grid: PIC dulls motion, noisy FLIP suits big rough water, APIC small or thick fluids)
 - Material Point Method / MPM for elastoplastic continuum media (snow, mud, foam)
+- Fluid surfacing / surface reconstruction from particles (one smooth skin over simulated liquid points, so they do not look like beads: a full mesh or, cheaper, only the side in view)
 - Depth-averaged Shallow-Water Equations / SWE and virtual-pipe flux columns
 - CPU/GPU Gerstner and FFT wave-height query synchronization for buoyancy hulls
+- Whitewater / spray, foam, and bubbles (particles added in a second pass where water churns: spray flies, foam rides the surface, bubbles rise; the main water can stay coarse)
+- Art-directed simulation / controlled simulation (the physics still runs while added forces or target shapes steer it; use no more force than needed, or it looks unnatural)
+- Guided liquid simulation / guide shape (hand animation or a cheap coarse run sets the big motion; only a thin layer over it is solved in detail and stays close to it)
 
 ## Deformable Bodies
 
-- Structural, shear, and dihedral-bending cloth mesh constraints
+- Rigid body vs. soft body (keeps its shape, like a rock or shard of glass, vs. bends and tends to spring back, like flesh or rubber; decide before choosing a solver)
+- Elastic vs. plastic deformation (springs back to shape vs. stays bent or dented once past a limit; set that limit for each material, or sheet metal acts like rubber)
+- Structural / stretch, shear, and dihedral-bending cloth constraints (resist lengthening, skewing, and folding; low bend stiffness wrinkles finely, high gives fewer, larger folds)
 - Compliance-weighted XPBD sub-stepping for stiff inextensible cloth
 - Long-Range Attachment / LRA tether constraints (preventing over-stretching)
+- Pin vs. glue constraint (chosen points follow a fixed or moving target vs. nearby surfaces stick together, for good or until pulled past a set limit)
 - Cloth self-collision, spatial-hash proximity checks, and body capsule proxies
 - Aerodynamic cloth drag and normal-projected wind-field forces
+- Simulation mesh vs. render mesh (physics moves a coarse shape that drives a detailed one; smooth or refine the detailed one without a new run, then check for clipping)
 - Tetrahedral Finite Element Method / FEM volumetric soft bodies
 - Neo-Hookean and corotational elasticity with volume preservation
 - Cosserat torsion-aware rods (strands, cables, foliage stems, hair)
-- Two-way rigid-deformable contact coupling
+- One-way vs. two-way coupling (one simulation moves another and feels nothing back, fine if the reaction is slight, vs. both react, as when a crate dents a cushion)
 
 ## Granular Fracture Dynamics
 
@@ -35,14 +45,17 @@
 - Thermal phase transitions (melting, freezing, vaporization, combustion)
 - Dirty-chunk sleep rectangles and alternating scan-parity traversal
 - Discrete Element Method / DEM contact-force granular packs
-- Drucker-Prager granular plasticity and cohesion yield criteria
-- Pre-fractured Voronoi and boolean cell authoring vs. runtime fracture slicing
+- Drucker-Prager yield criterion, granular plasticity, and cohesion (grains hold until a sliding push beats friction plus stickiness, then flow; near-zero stickiness for dry sand, more for damp sand)
+- Fracture pattern (wood splits along the grain, struck window glass cracks in rays and rings, concrete breaks into chunks; one pattern for all looks false)
+- Voronoi or boolean pre-fracturing vs. dynamic / runtime fracture (cut beforehand into ready pieces, cheap but blind to where the hit lands, vs. cut at the impact, costlier)
 - Connectivity-graph stress and strain propagation across structural bonds
-- Load-bearing detachment and unsupported-island collapse checks
+- Stress concentration / stress riser (force crowds at inner corners, notches, holes, and small contact points; start cracks and dents there, or damage looks arbitrary)
+- Progressive collapse and unsupported-island checks (a lost support overloads its neighbors, which fail in turn; after each break, recheck loads and drop any piece cut off from support)
 - Hierarchical intact-chunk clustering until bond-impulse failure thresholds
 
 ## Fluid-Body Dynamics
 
+- Quadratic drag vs. linear damping (fast bodies in air: twice the speed, four times the drag, vs. a simple engine setting: twice the speed, twice the drag; can look floaty)
 - Airfoil angle of attack / AoA and chord-line flow alignment
 - Lift and drag `C_L` / `C_D` polar curves across Reynolds regimes
 - Aerodynamic stall onset, post-stall buffeting, and control-surface authority

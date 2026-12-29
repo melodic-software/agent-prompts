@@ -19,6 +19,9 @@
 
 ## Controlled Experimentation Design
 
+- One factor at a time / OFAT (change one thing per run and keep the rest fixed, so its effect shows; then test the chosen changes together, because they can interact)
+- Ablation study (take one part out of the finished whole and test again; if the result hardly drops, that part probably does little)
+- Strong vs. weak baseline (compare a new method with the best known one, well tuned, at equal time or quality, vs. with a poor or untuned one; that win proves little)
 - Hypothesis-driven A/B testing (falsifiable prediction, OEC, stopping rule)
 - Randomization unit (user, session, cluster, geo)
 - Triggered analysis (limits the evaluation, in every arm, to units whose experience the change did or would have altered)

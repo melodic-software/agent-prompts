@@ -38,6 +38,7 @@
 - Crop vs. mask / matte (part of the picture is cut off for good vs. only covered, so the cover can move or be lifted)
 - Format extraction (a wide picture cut out of a taller original for ordinary movie theaters)
 - Pan and scan (somebody chooses, shot by shot, which part of a wide picture fills a narrower screen; not a camera move)
+- Recomposing vs. cropping for a new shape (figures, titles, and background are moved and scaled one by one vs. cut off at the edges; the first needs separate layers or the 3D scene)
 - Stretch (width and height change unequally, so circles become ovals)
 - Letterboxing, pillarboxing, and windowboxing (bars above and below, at the sides, or all around keep the whole picture in another shape)
 - Baked-in bars (black bars stored as part of the video, so no player can remove them)

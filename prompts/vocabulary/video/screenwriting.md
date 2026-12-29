@@ -19,9 +19,11 @@
 - Story circle (writer Dan Harmon's own eight steps: a character leaves the familiar, gets a wish, pays for it, and returns changed)
 - Nonlinear story vs. flashback (events are told out of their order in time vs. one scene from the past placed in the present)
 - Narrative sequence vs. effects sequence (story scenes forming one larger dramatic step vs. post-production editorial or VFX shot group; map IDs explicitly when they diverge)
+- Story beat (one event, decision, or discovery whose results drive the scenes after it; a scene beat is only a small shift inside one scene)
 
 ## Turns of the Plot
 
+- Narrative hook (an opening that makes people want to go on, such as a striking moment or an unanswered question, with the explanation left for later)
 - Inciting incident vs. lock-in (the early event that gives the main character a goal vs. the later point after which that character can no longer walk away)
 - Turning point / act break (an event after which the story runs in a different direction)
 - Midpoint (the middle of the story, where the main character often meets a first success or failure)
@@ -35,7 +37,7 @@
 - Narrative scene vs. production scene (continuous story unit of time, place, and change vs. numbered schedule breakdown unit; distinct from animation camera-view scenes)
 - Scene and sequel (a pair: an attempt that goes wrong, then the reaction and new decision)
 - Dilemma (a choice in which every option costs something; an obstacle only blocks)
-- Set piece (a large, self-contained scene planned as a high point)
+- Set piece (a large, self-contained scene planned as a high point; it costs a lot, so ask first what the story would lose without it)
 - Button / kicker (a last line or image that closes a scene with a point; other fields use "kicker" for a lamp or a light news story)
 
 ## What the Audience Learns

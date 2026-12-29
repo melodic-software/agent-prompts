@@ -22,19 +22,23 @@
 - Slope handling
 - Momentum preservation
 - Weight / heft / weight transfer
-- Inertia
+- Inertia (a heavy body needs visible time and force to start, stop, or turn; a giant that changes direction as fast as a person looks small)
+- Optic flow (nearby things streaming past show how fast the view moves; empty sky, sea, or space can feel slow until cloud wisps, buoys, or dust go by)
 - Input responsiveness / input sanitization
 - Sub-100ms control-loop responsiveness threshold (a rule of thumb from office software; how much delay harms play depends on the game and the action)
 - Input lag vs. input jitter (the time from a press to the visible answer vs. that time changing from moment to moment)
+- Jank (dropped or late frames in web and app work; in games, also rough or clumsy behavior, sometimes part of the charm; ask which is meant)
 - Oil (one maker's word for quiet help that takes needless effort out of an action; juice adds, oil removes)
 
 ## Combat Feel
 
 - Hitstop / freeze frames (only the two fighters stop for a moment on a hit vs. the whole game stops; some players use both words for the same thing)
-- Impact frame
-- Hit confirmation
+- Impact frame (a stark, often one-color picture shown for a split second on a hit, while hitstop only pauses the fighters; at most three flashes a second)
+- Impact feedback vs. hit confirm (whatever is struck answers at once with a jolt, mark, or sound vs. a fighting-game player checks that a hit landed before following it up)
 - Directional recoil
+- Reaction force (whatever strikes, fires, or pushes is pushed back equally hard; on a hit, jolt the attacker's blade and shoulder, not only the target)
 - Juice (constant, generous feedback to what the player does)
+- Successive contrast (a peak feels bigger right after something smaller; darken, quiet, slow, or simplify the moment before it instead of raising the peak)
 - Sense of agency vs. outcome / temporal binding (a player's felt authorship vs. action and result seeming closer in time; the two can disagree, and player comments do not show the second)
 - Pseudo-haptic weight (a thing seems heavy because it moves less than the hand that moves it)
 - Feedback layering (sound, visual, haptic)

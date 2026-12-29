@@ -9,6 +9,7 @@
 
 ## What Can Raise the Age
 
+- Implied vs. detailed violence (harm is only suggested, as in a crash with nobody seen hurt, vs. shown as blood, wounds, or pain, which raises the age)
 - Paid random item / loot box (buyers pay before they know what they get)
 - Simulated gambling (betting without real money, mostly casino games)
 - Pressure to play (rewards for coming back on time, or losses for staying away)

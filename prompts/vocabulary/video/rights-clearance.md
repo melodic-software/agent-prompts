@@ -21,6 +21,7 @@
 
 - Artwork license (a picture may be used in a stated way for a stated time; the artist keeps the copyright)
 - Artist reference license (permission to base an illustration on a photograph, within stated limits)
+- Rights in the picture vs. in the thing shown (rights in a photo or scan give none in the statue or toy it shows; an asset made from it may need both permissions)
 - Editorial use vs. commercial use (a picture informs or comments vs. promotes or sells something)
 - Copyright management information / CMI (name, title, and terms attached to a work; removing them can be unlawful)
 
@@ -35,5 +36,6 @@
 ## Limits of Copyright
 
 - Fair use (a US defense for some uses without permission, weighed case by case; no fixed percentage or credit line makes a use fair)
+- Freedom of panorama (a legal exception for picturing works in public places; US law covers buildings, not statues, and some countries bar commercial use)
 - Work made for hire (a US rule that makes the employer or buyer the legal author, only in defined cases)
 - Human authorship (a US condition for copyright; in 2025 the Copyright Office said that prompts alone do not meet it)

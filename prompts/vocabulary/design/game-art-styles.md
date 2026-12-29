@@ -34,7 +34,7 @@
 - Voxel look / voxel art (everything built from equal cubes on one grid, so slopes and curves turn into steps)
 - Diorama look / miniature look (the scene seems a small model set with figurines, seen from above, blurred near and far as in tilt-shift photographs)
 - Blue-sky look / blue-sky gaming (press and fan name for bright, cheerful game worlds with strong colors, the opposite of gray-brown realism)
-- Cartoon figures in a real-looking place (smooth drawn figures against rough lifelike scenery; the clash is the idea)
+- Mixed media / hybrid animation (drawn, modeled, or filmed pictures are visibly combined, as with cartoon figures in a lifelike place; decide if they blend or clash)
 - Neon vector look (bright glowing lines on black, after the vector displays of early arcade games)
 
 ## Low-Resolution Looks

@@ -9,17 +9,20 @@
 
 ## Breaking Down a Scene
 
-- Purpose of a scene vs. objective of a character (what the scene must do for the whole story vs. what one person in it wants)
-- Scene beat (small shift in topic or tactic inside a scene; distinct from a script dialogue "beat" denoting a brief pause)
+- Purpose of a scene or shot vs. objective of a character (what it must do for the story, which guides camera, light, and sound, vs. what one person in it wants)
+- Scene beat vs. action beat (a small shift in topic or tactic vs. one action or reaction, used to time a fight or shot; in script dialogue, "beat" means a brief pause)
 - Obstacle (whatever stands between a character and the aim, and so builds tension)
+- Scene turn / value change (something that matters to a character, such as trust or safety, is better or worse by the end; if not, ask why the scene is there)
 - Beats as a staging plan (people move and the camera changes where a beat turns, not at random)
 
 ## Staging the Action
 
 - Mise-en-scène (everything placed before the camera: setting, props, light, costume, makeup, and the way people behave)
 - Scene blocking (rehearsing and fixing performer movement and camera placement per beat; distinct from 3D or level greybox blockout)
+- Screen left and screen right / camera left and camera right (sides as the viewer sees them; a figure facing us has its own right arm on screen left)
 - Deep vs. shallow space (important things stand near and far vs. all in about one plane; says nothing about what is sharp)
 - Frontal staging vs. direct address (figures face the camera squarely vs. they also speak to it)
+- Action legibility (viewers can tell who does what to whom, and with what result; if not, steady the camera, widen the view, or let moves finish before a cut)
 - Pause, burst, pause (a still moment before and after each fast one, so that a fight can be read; described for Hong Kong action films)
 - Tableau staging (action arranged like a stage picture in one wide, mostly unmoving view)
 
@@ -27,7 +30,8 @@
 
 - Camera setup (one position of the camera with the lighting arranged for it; every new setup costs set time; distinct from narrative setup and payoff)
 - Planned shot vs. take vs. editorial shot (shot-list view vs. one recorded attempt vs. media span in a cut; one setup can yield many planned shots, one take many editorial shots)
-- Single-setup scene / sequence shot (a whole scene in one long take; the staging replaces the editing, so little can be repaired later)
+- Safety take (one more recording after a good one, made while the setup still stands, as a backup in case a fault is found only later)
+- Oner / sequence shot, real vs. faked (a whole scene in one long take, so staging replaces editing and little can be fixed later, vs. shorter takes joined at hidden seams)
 - Coverage vs. shot-by-shot shooting (several angles repeat most of the scene and leave the choice to the editor vs. each shot is made for one moment, with little overlap)
 - Matching reversals (two facing shots mirror each other in size, lens, and height; a small accidental difference looks like a mistake)
 - Internal vs. external reversals (the camera stands between the two people, so we take part, vs. outside them, so we watch)
@@ -40,6 +44,7 @@
 
 ## Directorial Concepts
 
+- Suspension of disbelief (people knowingly take an unreal story or picture as real for a while; a broken story rule or an exposed trick makes that hard)
 - Real time (story time and viewing time are equal; one long take is not required, and it can be faked)
 - Auteur (a director seen as the true author of a film; an idea of critics, and disputed)
 

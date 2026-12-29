@@ -32,7 +32,9 @@
 - Worn film / film damage (specks that change in each frame, flicker, scratches, grain, dark corners)
 - VHS / camcorder look (colors shifted or bleeding sideways, tracking errors and noise bands, soft low-detail picture, shaking hand, date stamp)
 - Fisheye lens (curbs, walls, and horizon bow toward the edges; near things are huge)
+- Found footage / diegetic camera (the pictures pass as recordings made inside the story; settle for each shot who or what records it, from where, and why)
 - Body camera / bodycam look (wide bent lens at chest height, sway as the wearer moves, sometimes blurred faces as in released police footage)
+- Thermal camera look (brightness shows heat, not light: warm is white in white-hot mode, black in black-hot; night vision amplifies faint light instead)
 - Television sports broadcast (high stadium camera, score graphics, close-ups, instant replays)
 - Augmented reality / camera passthrough (live camera picture of the player's own room or street with game things placed in it)
 

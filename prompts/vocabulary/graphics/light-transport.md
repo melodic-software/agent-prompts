@@ -7,6 +7,7 @@
 - Radiometry (radiant flux, irradiance, radiance, radiant intensity)
 - The rendering equation
 - Path tracing (draws a picture by following many random light paths through the scene; the more paths, the less grain)
+- Samples per pixel / sample count (random light paths averaged per pixel; too few leave speckled noise, more take longer; a denoiser hides it but can blur or flicker)
 - Monte Carlo integration
 - Importance sampling / Multiple Importance Sampling / MIS
 - Low-discrepancy sequences (Sobol, Halton, stratified, Owen scrambling)
@@ -25,18 +26,22 @@
 
 - Direct lighting
 - Shading terminator (the border on a rounded surface where the lit side turns into the dark side)
-- Three-point lighting (key, fill, rim)
+- Three-point lighting (a key light sets direction and shadows, a weaker fill brightens the shadows, a rim light from behind parts the subject from the background)
 - Motivated lighting
+- Directional light vs. point light (parallel rays of constant strength, for the sun, vs. rays that spread and fade, for a lamp; seen from above, only lamp shadows fan out)
 - Area lights (LTC / linearly transformed cosines)
 - Photometric lights / IES profiles
+- Physical light units (lamps in lumens or candela, sunlight in lux, so real values can be reused; set camera exposure to match or the picture turns white or black)
 - Tiled / clustered lighting
-- Emissive surface lighting (self-illuminated geometry feeding area-light GI and selective HDR bloom)
+- Light linking / lighting channels / light layers (a lamp lights only chosen objects, such as a rim light on the character but not the wall; shadow linking picks what blocks the lamp)
+- Emissive material / emission map (all or part of a surface shines in the dark; in game engines, lighting nearby things often needs global illumination; a halo needs bloom)
 
 ## Global Illumination
 
-- Global illumination / multi-bounce GI
+- Global illumination / GI / indirect light (light arriving after one or more bounces off surfaces, not straight from a lamp; without it, unlit areas turn black or need a flat fill)
 - Hybrid real-time GI
-- Refractive and reflective caustics (focused light patterns cast through curved transmissive or specular surfaces)
+- Color bleeding (bounced light carries the color of what it hit, so a red wall reddens the floor; if no bounces are computed, a weak colored lamp fakes it)
+- Caustics (bright patterns where water, curved glass, or metal focuses light; renderers often skip them; an animated projected pattern can stand in)
 - Radiance cache / irradiance cache
 - Dynamic diffuse global illumination / DDGI probes
 - Light leaking and visibility-weighted probe culling (radiance bleeding through thin geometry from coarse lightmaps, unoccluded probes, or shadow bias)
@@ -46,7 +51,8 @@
 - Light probes / spherical harmonics / SH / baked lightmaps
 - Lighting scenario (light baked in advance for one state, such as an hour of the day or lamps on, and switched while the game runs)
 - Pre-baked multi-direction ambient irradiance light-fields mixed dynamically for flickering canopy light inside interiors and cockpits
-- Image-based lighting / IBL and prefiltered split-sum environment maps
+- Constant ambient light vs. hemisphere light (one even light on every side vs. sky color from above and ground color from below; either looks flat without a main light)
+- Image-based lighting / IBL / dome light (a picture of the whole surroundings acts as the lamp, so objects match the place and metal has something to mirror)
 
 ## Captured Light
 
@@ -64,21 +70,23 @@
 - Virtual shadow maps
 - Ray-traced shadows
 - PCF / PCSS soft shadows
-- Contact shadows
+- Contact shadow (dark shadow right where a thing touches its support; without it the thing seems to float; engines add it as a short-range extra shadow)
 - Distance field shadows (ray-marched mesh SDF soft penumbras from closest-approach occlusion ratios)
 - Shadow bias / acne / peter-panning / normal-offset bias
 - Capsule shadows
+- Ray visibility / shadows-only object (an object is hidden from the camera but still casts shadows, shows in mirrors, or gives light, so it can shade a scene unseen)
 
 ## Ambient Occlusion
 
-- Ambient occlusion (SSAO / GTAO / RTAO)
+- Ambient occlusion / AO (creases darken where nearby surfaces block ambient light; it should not dim direct light; methods include SSAO, GTAO, RTAO)
 - Horizon-based ambient occlusion
 - Distance field ambient occlusion (large-scale dynamic sky occlusion traced against scene SDFs)
 - Specular occlusion / bent normals
 
 ## Reflections
 
-- Screen-space reflections / SSR
-- Ray-traced reflections / planar reflections
+- Screen-space reflections / SSR vs. ray-traced reflections (reuse what is already on screen, so hidden or off-screen things go missing, vs. trace rays to find them at higher cost)
+- Planar reflection (the scene drawn again, at extra cost, from a camera mirrored in a flat surface; a puddle shows a car's underside, not just a flipped picture)
+- Environment map / environment reflections (a stored picture of the place that shiny things mirror; without it metal looks too dark; with a wrong one a car in a tunnel mirrors the sky)
 - Reflection probes and parallax-corrected cubemaps (box-projected local environment reflections)
 - Glossy reflections / hybrid reflections

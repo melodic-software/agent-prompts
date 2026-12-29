@@ -4,6 +4,7 @@
 
 - Exposure in photography (how much light the sensor collects, set by lens opening and time; editing changes only the brightness of the picture)
 - Stop (one doubling or halving of light; an f-stop is a setting of the lens opening)
+- Stopping down vs. opening up (a smaller lens opening, for less light and a deeper zone in focus, vs. a larger one, for more light and a blurrier background)
 - Shutter speed / exposure time (how long light is collected; decides whether movement freezes or smears)
 - Exposure triangle (a popular teaching picture linking lens opening, time, and ISO; misleading, because ISO adds no light)
 - EV100 vs. exposure compensation (one more lets in half the light as a camera setting, but stands for twice the light as a scene brightness, vs. plus means a brighter picture)
@@ -30,11 +31,14 @@
 ## Kinds of Pictures
 
 - Candid (people who were not posed or directed; not the same as secret or without consent)
+- Snapshot aesthetic (a deliberate style that looks casual: off-center, tilted, everyday; ask for it when pictures look too neatly arranged)
 - Documentary photography (straightforward pictures of real people, places, and events; not neutral truth, because the photographer still chooses)
 - Headshot (a portrait of head and shoulders made to identify or present someone)
 - Fashion editorial vs. lookbook (clothes shown as a story or mood for a publication vs. a brand's collection being worn, made to present the clothes)
 - Product-only shot vs. lifestyle shot (the article alone on a plain background vs. in use, in a believable setting)
+- Infinity cove / infinity cyclorama (a plain background curved into the floor, so that no corner shows and the space seems endless; light the curve evenly, or it shows)
 - Flat lay (objects arranged on a surface and photographed from straight above)
+- Macro photography (pictures of tiny things, strictly at life size or larger on the sensor; only a thin layer is sharp, so focus stacking is often used)
 - Scale shot vs. scale bar (a product beside something familiar vs. a line that shows a known real length)
 - Virtual photography / in-game photography (deliberate pictures made inside a game world; whether it is photography is disputed)
 

@@ -5,9 +5,13 @@
 - Intermediate representation / canonical schema (decoupled authoring format cooked to any target engine)
 - Source-to-cooked asset conditioning pipeline (deterministic transform from raw source to runtime binary)
 - Layered tool-to-engine adapter seam (isolating reusable authoring tools from engine-specific exporters)
+- Plug-in vs. standalone tool (runs inside a host program people already use and cannot work without it vs. runs by itself, as one more program to open)
 - Production pipeline (each stage with its tool and the file it hands on; where two tools share no format, a converter is needed)
+- Glue code (code that only joins tools not built to work together; a lot of it ties you to their quirks, so put the tools behind one common interface)
 - Share-from-first-use tools (a tool another project could use is built in its shared home at once, with no trace of the project that needed it first)
 - Lightweight vs. full production pipeline (a short chain of ready-made tools vs. the heavy chain built for hard work; simple jobs should not carry the heavy chain's cost)
+- Bespoke / one-off vs. reusable (made for one use vs. built to serve many; how widely it will be used decides how robust to make it and how much time to spend)
+- Productization (making an in-house tool fit to sell or share: easy install, sound defaults, tests, instructions; by one estimate this triples the work)
 - Declarative content schemas (typed versioned definitions enabling validation, diffing, and migration)
 - Schema migration codemods (automated forward upgrades preserving content across format changes)
 
@@ -16,12 +20,14 @@
 - Prefab / archetype inheritance (reusable composite templates propagating base edits automatically)
 - Sparse overrides (storing only modified fields over a base template to keep diffs clean)
 - Non-destructive layered composition (stacking department edits without mutating upstream sources)
+- Baked in / burned in vs. editable (merged for good into the picture or file, such as light or captions, vs. kept separate; save the separate parts before merging)
 - Reference vs. copy-on-write instancing (shared canonical assets with per-instance parameter overrides)
+- Procedural workflow (a saved chain of steps makes the result, so changing an early step or swapping the input redoes the rest; need not involve chance)
 - Parametric templates (constraint-driven generators exposing safe tunable knobs over raw data)
 
 ## Authoring Surfaces
 
-- Node-graph / dataflow authoring (visual directed graphs for shaders, behavior, dialogue, or generation)
+- Node graph / node-based editor (boxes are steps and wires pass results on; for shaders, effects, dialogue, or generated content; for game logic, called visual scripting)
 - Table-driven / spreadsheet authoring (bulk editing stats, loot, dialogue, or balance in structured grids)
 - Domain-specific authoring DSLs (human- and agent-readable text formats built for clean git diffs)
 - Validation-on-save linters (immediate schema, budget, reference, and naming checks during editing)
@@ -34,6 +40,8 @@
 - Content-addressed asset cache (keying cooked outputs by input, dependency, and tool hashes)
 - Asset-manifest / registry indexing (stable logical IDs decoupled from fragile filesystem paths)
 - Deterministic batch conditioning (reproducible headless CLI builds for CI and parallel workers)
+- Render farm (many computers each render different frames of one job; every one needs access to all input files, and only the failed frames are rerun)
+- Render time per frame (multiply it by the frame count and divide by the number of machines to estimate the wait; test frames from across the whole shot)
 - Asset dependency / orphan auditing (flagging broken references, cycles, and unreferenced bloat)
 
 ## Shortened Feedback Loops

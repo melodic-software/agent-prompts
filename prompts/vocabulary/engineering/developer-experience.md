@@ -14,7 +14,7 @@
 ## Inner-Loop Feedback
 
 - Time to First Hello World / TTFHW
-- Inner-loop latency (edit-compile-test-reload)
+- Iteration time / inner-loop latency (the wait to see a change's result, through build, test, and reload; when it is long, people try fewer ideas and lose focus, so cut it early)
 - Hot reload and watch-mode incrementalism
 - Fast local verification hooks
 - Seconds-scale commit-time budget

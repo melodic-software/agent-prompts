@@ -12,7 +12,8 @@
 - Tempo-rhythm (how fast an action or feeling is, and how intense)
 - Stanislavski's system vs. Method acting (the original Russian training vs. what American teachers of stage and film acting made of it; the two names are often mixed up)
 - Repetition exercise (two actors repeat one phrase and react to each other, so that attention leaves oneself; from the Meisner technique)
-- Realistic vs. stylized performance (small, everyday behavior vs. exaggeration on purpose)
+- Realistic vs. stylized performance (small, everyday behavior vs. exaggeration on purpose; ask for less with "underplay it", for more with "play it broader")
+- Naturalistic vs. anthropomorphic animal performance (only what the species really does, which can leave feelings hard to read, vs. human faces and gestures; agree which before animating)
 - Improvisation (actors invent words or actions inside an agreed situation)
 
 ## In Front of the Camera
@@ -20,13 +21,22 @@
 - Hitting a mark (reaching the agreed spot at the agreed moment, because camera and focus were set for it)
 - Playing to the shot size (a close-up shows a twitch that nobody sees from far away, so the size of the acting follows the size of the shot)
 - Repeatable performance (the same movement on the same word in every take, so that the angles can be cut together)
+- Anticipating in acting / telegraphing (reacting before the cause arrives, so it looks staged; a surprise push should move the body first and drag the head after it)
 - Emotional continuity (the right state of mind for this point of the story, although scenes are shot in another order)
 - Off-camera partner (the actor beside the camera whom a close-up is played to; sometimes there is only an empty chair)
+- Eyeline marker (a ball or mark placed where an added character's eyes will be, so that actors look at the right point and the gazes meet)
+- Spiking the lens (a figure looks into the camera when it should not, which breaks the illusion; direct address does it on purpose)
 - Pre-read vs. callback (first audition for the casting director alone vs. a later one for the director and others who decide)
 - Business (small physical activity given to a character during a scene; blocking is where people stand and move)
+- Weighted prop vs. mimed load (a truly heavy object vs. one only acted as heavy; viewers often see the difference in how the body moves, so film or capture real weight)
 
 ## Digital Performance
 
 - Performance capture vs. motion capture (face, fingers, and fine expression are recorded too vs. often the movement of the body alone; many use both names for the same thing)
-- Eyes lead the head (the look moves first and the head follows, as in most living movement)
+- Optical vs. inertial vs. markerless motion capture (cameras follow markers, exact but slow to attach and tied to a studio, vs. worn sensors, whose position drifts, vs. plain video, less exact)
+- Digital puppetry (a performer plays a digital figure live through a gamepad, hand device, or webcam, so timing is acted out instead of set frame by frame)
+- Eyes lead the action (the look locks on the target first, then the head follows, then the body; a longer lead shows more thought, a reflex needs almost none)
+- Eyebrow animation (brows can show complex feelings even on a face without a mouth, are readable from afar, and often move just before the mouth or head)
+- Beat gesture (a small hand movement timed to a stressed word; put new speech over old movement and the body no longer fits, so redo more than the lips)
 - Idle motion of the body (subtle balancing and breathing in a still figure; in two small tests, slightly heightened perceived pain vs. a frozen pose)
+- Anticipatory postural adjustment (the body braces just before its own quick move or a push or load it expects; animate that, and the sway if the force never comes)

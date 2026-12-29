@@ -28,6 +28,7 @@
 - Afterimage effects
 - Bezold effect
 - Chromatic vibration
+- Memory color (the color people remember for skin, sky, or grass, often stronger than the real one; they judge a picture by it, so check these first)
 - Dark-mode halation (bright-on-pure-black optical irradiation, aggravated by astigmatism)
 - Color-vision deficiency (protan, deutan, and tritan anomalies, dichromacy, and achromatopsia)
 - Equiluminance / isoluminance (two colors equally light but different in hue; their border looks weak, and movement looks slower)
