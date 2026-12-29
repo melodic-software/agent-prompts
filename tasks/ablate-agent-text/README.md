@@ -30,7 +30,7 @@ Fetch and follow verbatim (complete raw text, no summarization or filtering):
 | `TASK_COUNT` | `1-2` | Positive integer or small range; representative real tasks from the target repository |
 | `REPLICATES` | `3` | Positive integer; fresh isolated runs per condition; `>= 3` recommended for median stability |
 | `PRUNE_RULE` | `drop the larger text set unless its median beats the smaller set by at least 2 points with no probe regressions` | Pre-registered numeric or objective decision threshold |
-| `CONDITIONS` | `A: full current instructions/skills \| B: domain-only instructions \| C: minimal root instructions only (0 skills/extra docs)` | Ordered ablation arms differing strictly in the text under test |
+| `CONDITIONS` | `auto` | `auto` \| explicit ordered ablation arms differing strictly in the selected `SURFACES` |
 | `OUTPUT_MODE` | `read-only` | `read-only` \| `draft-pr` \| `apply` |
 | `HARNESS_OVERLAY` | `auto` | `auto` \| `none` \| explicit overlay path or URL |
 

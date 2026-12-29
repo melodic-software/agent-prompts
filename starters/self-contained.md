@@ -36,7 +36,7 @@
 
 - Intent, vision, goals, design, taste, pivots, spec-vs-code conflicts (hold conflicting symbols until resolved), ambiguous targets, or critical security (contract-scoped work stays autonomous).
 - Destructive/irreversible/bulk actions outside scope.
-- Protected/default merges (unless low-risk/authorized), direct default pushes, force-pushes, public repo creation/visibility, external posts, unowned-repo issues/comments, spend, host installs.
+- Protected/default merges (unless low-risk and authorized), direct default pushes, force-pushes, public repo creation/visibility, external posts, unowned-repo issues/comments, spend, host installs.
 - Loosening security/permission/cost controls; disabling/soft-failing required checks.
 
 ### Never
