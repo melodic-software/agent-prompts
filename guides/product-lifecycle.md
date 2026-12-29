@@ -272,7 +272,7 @@ Methods that hold at any stage, such as the proof of concept, walking skeleton a
 
 - **Rough cut:** Assemble a complete early cut or build with clearly marked placeholders, so that pacing is judged on the whole and downstream teams can start in parallel. Hand them clean originals, so that no placeholder passes for source material.
 - **Test screening** (playtest in games): Show complete but unfinished versions to outsiders several times and log each reaction with its time. Treat a complaint as a symptom with several possible causes, not an order to cut. If the rough version does not hold attention, polish will not save it.
-- **Postvis** (postvisualization): Place rough stand-ins in the real footage or build, approve feeling, timing and placement, and use that version as the brief for final effects. See [Postvisualization](production-pipelines.md#visual-effects-editorial).
+- **Postvis** (postvisualization): Place rough stand-ins in the real footage or build, approve feeling, timing and placement, and use that version as the brief for final effects. See [Visual Effects Editorial](production-pipelines.md#visual-effects-editorial).
 - **Consolidation:** Once the whole can be judged in sequence, merge scenes, levels or features that do the same job. Do not polish all of them.
 - **Pickups:** Fill gaps with [small additional shots](https://en.wikipedia.org/wiki/Pick-up_%28filmmaking%29) before considering a reshoot of whole scenes. Test each gap with a cheap stand-in first.
 - **Shortest readable length:** Make versions a few frames shorter each time and pick the shortest that still reads. Try playing a weak moment faster before spending more on it.
