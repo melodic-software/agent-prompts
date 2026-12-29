@@ -27,7 +27,7 @@ Inspect the inventoried surfaces across all four groups, citing exact `path:line
    - **Redundant review steps:** intermediate evaluator models checking every build stage or tool call instead of a single final completion check with bounded failure-feedback retries.
    - **Reasoning scaffolds:** prompts demanding visible brainstorming/thinking tags, scripted step-by-step reasoning narration, or dedicated think tools when built-in interleaved thinking is available.
 2. **Over-prescribing how to solve problems:**
-   - **Fixed process guidance:** rigid step sequences where order does not matter, outdated rules lacking *when* and *why* they apply, or blanket style prohibitions that ignore local codebase idiom.
+   - **Fixed process guidance:** rigid step sequences where order does not matter, outdated rules lacking *when* and *why* they apply, or blanket style prohibitions unsupported by live checks or architectural intent.
    - **Narrow tools:** overlapping single-purpose tools that cap agent strategy where general simple-interface tools (shell, file, SQL) perform better; distinguish and keep narrow tools that enforce a real security/permission boundary or are backed by eval proof.
    - **Mis-calibrated sub-agents:** mandatory delegation rules or fixed org-chart specialist roles that fragment context and duplicate lookups instead of defaulting to one agent with on-demand skills and context-driven delegation.
 3. **Hiding or distorting resource signals:**

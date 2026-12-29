@@ -16,7 +16,7 @@ Repository-specific review policy for `melodic-software/agent-prompts` (public v
 ## Decisions
 
 - Escalate changes to core operating principles in `prompts/ROOT.md`, public Prompt Composer product scope, opt-in org-profile behavior, or starter composition contracts.
-- Escalate any removal of `web/`, `cli/` or the Pages deploy. State who uses it and which usage data is missing; that no program calls it does not show that it is unused ([ADR 0001](../adr/0001-keep-the-prompt-composer-for-people-and-agents.md)).
+- Escalate any removal of `web/`, `cli/` or the Pages deploy. GitHub Pages gives no visit data, so confirm usage with the owner and state that visit data is missing; that no program calls the static composer does not show that it is unused.
 - Routine adapter refreshes, new cataloged tasks with passing `check-prompts.sh` validation, guide edits, and `web/` bug fixes proceed autonomously.
 
 ## Break-glass
