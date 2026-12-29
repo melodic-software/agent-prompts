@@ -8,7 +8,7 @@ Modular system structure, non-functional quality attributes, domain modeling, as
 
 | Title | File | Scope | Related | When to Load |
 | :--- | :--- | :--- | :--- | :--- |
-| Software Architecture | [software-architecture.md](software-architecture.md) | Universal | `software-qualities`, `domain-modeling`, `distributed-systems`, `code-craft`, `release-engineering` | Modular boundaries, architectural styles, coupling/cohesion, evolutionary seams, and brownfield modernization |
+| Software Architecture | [software-architecture.md](software-architecture.md) | Universal | `software-qualities`, `domain-modeling`, `distributed-systems`, `code-craft`, `release-engineering` | Modular boundaries, architectural styles, coupling/cohesion, product families and variation points, proof of reuse, evolutionary seams, and brownfield modernization |
 | Software Qualities | [software-qualities.md](software-qualities.md) | Universal | `software-architecture`, `reliability`, `runtime-performance`, `product-requirements` | Runtime/evolution quality attributes, non-functional tradeoffs, and engineering laws |
 | Domain Modeling | [domain-modeling.md](domain-modeling.md) | Universal, Backend | `software-architecture`, `databases`, `messaging`, `integration-patterns`, `product-discovery` | Bounded contexts, ubiquitous language, aggregates, value objects, invariants, and domain events |
 

@@ -32,7 +32,7 @@
 - Fun score (an average rating for a whole game; the number alone says little, and asking people why they gave it helps the makers more)
 - Validated player questionnaire (a tested set of sentences about how play felt; once sentences are dropped or reworded, it is no longer the tested one)
 - Playtest-issue severity triaging and rapid iteration cycles
-- Continuous playtesting cadence and symptom-vs.-prescription triage (watch players every week, treat what they report as a symptom, and find its cause rather than build the fix they suggest)
+- Continuous playtesting cadence and symptom-vs.-prescription triage (as often as decisions need it, for some teams weekly; seek the cause, not the fix players suggest)
 
 ## Telemetry Observation
 

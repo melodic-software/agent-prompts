@@ -29,6 +29,7 @@
 - Core loop (recurring player activity with direct consequences, distinct from the engine simulation tick or game loop)
 - Progression / meta loop (accumulated changes and decisions across runs or sessions that reshape later attempts)
 - Macro / micro loops (nested gameplay rhythms across moment-to-moment, encounter, and session timescales)
+- Loop vs. arc (an activity repeated while understanding grows vs. content used up once, such as a story scene; ask of each feature which it is)
 - Short-, medium-, and long-term goal arcs
 - Flow state / flow channel
 - Tension-and-release pacing arcs

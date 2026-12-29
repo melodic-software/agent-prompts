@@ -30,6 +30,7 @@
 - Sync test (one computer steps back, plays the same moment again, and compares; a difference warns that two players' matches would drift apart)
 - Checking vs. testing (automatable rule verification vs. exploratory learning through play; some teams call both testing)
 - Automated playtest (a program plays the way a person would and reports what broke; it says nothing about fun)
+- Integration test map vs. actor test (a small level that reports pass or fail by itself, slow, so keep few, vs. one object checked in a bare world, fast)
 
 ## Choosing What to Test
 
@@ -42,7 +43,7 @@
 - Headless bot fuzzing and automated traversal sweeps
 - Deterministic replay capture for bug reproduction
 - Crash minidumps, symbol servers, and automated stack bucketing
-- Save-file backward-compatibility and schema-migration QA
+- Save-file backward-compatibility and schema-migration QA (keep real saves from every release and load them all by script; also open a new save in an old version)
 - Corrupt-save, power-loss, and mid-write recovery testing
 - Suspend-resume, sleep-wake, and controller-disconnect stress checks
 - Frame-pacing, shader-stutter, and cold-boot hitch profiling
@@ -52,6 +53,7 @@
 - Platform certification and technical-requirements compliance (the console maker's own test before release)
 - Platform cert edge cases (license revocation, storage-full / sign-out save)
 - Platform cert runtime gates (suspend-resume timeouts, UGC blocklists)
+- Pre-release notice (one console maker requires a beta or preview to say before play that it is unfinished and may crash)
 - Age-rating content review and regional compliance audits
 - Localization, font-fallback, and RTL / CJK truncation QA
 - Accessibility-compliance verification passes

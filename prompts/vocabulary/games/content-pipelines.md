@@ -19,8 +19,9 @@
 ## Non-Destructive Composition
 
 - Prefab / archetype inheritance (reusable composite templates propagating base edits automatically)
-- Sparse overrides (storing only modified fields over a base template to keep diffs clean)
+- Sparse overrides (storing only modified fields over a base template keeps diffs clean, but later base edits never reach an overridden field)
 - Non-destructive layered composition (stacking department edits without mutating upstream sources)
+- Per-feature data layer (all data changes of one feature are kept as one set of overrides, switched on as a unit; report two layers that change one field)
 - Baked in / burned in vs. editable (merged for good into the picture or file, such as light or captions, vs. kept separate; save the separate parts before merging)
 - Reference vs. copy-on-write instancing (shared canonical assets with per-instance parameter overrides)
 - Procedural workflow (a saved chain of steps makes the result, so changing an early step or swapping the input redoes the rest; need not involve chance)
@@ -29,7 +30,8 @@
 ## Authoring Surfaces
 
 - Node graph / node-based editor (boxes are steps and wires pass results on; for shaders, effects, dialogue, or generated content; for game logic, called visual scripting)
-- Table-driven / spreadsheet authoring (bulk editing stats, loot, dialogue, or balance in structured grids)
+- Table-driven / spreadsheet authoring (bulk editing stats, loot, dialogue, or balance in structured grids; name one master copy and import it by script)
+- Data table vs. data asset (rows of one shape, easy to compare and edit in bulk, vs. one file per item, so two people can edit two items at the same time)
 - Domain-specific authoring DSLs (human- and agent-readable text formats built for clean git diffs)
 - Validation-on-save linters (immediate schema, budget, reference, and naming checks during editing)
 - Dry-run diff preview (inspecting computed pipeline outputs before writing or publishing changes)
@@ -40,14 +42,18 @@
 - Dependency-graph asset compiler (rebuilding only targets whose inputs or recipes changed)
 - Content-addressed asset cache (keying cooked outputs by input, dependency, and tool hashes)
 - Asset-manifest / registry indexing (stable logical IDs decoupled from fragile filesystem paths)
+- Content redirect (an old name points to its successor, so saves, levels, and mods still find a renamed item; never give an old identifier to a new item)
 - Deterministic batch conditioning (reproducible headless CLI builds for CI and parallel workers)
 - Render farm (many computers each render different frames of one job; every one needs access to all input files, and only the failed frames are rerun)
 - Render time per frame (multiply it by the frame count and divide by the number of machines to estimate the wait; test frames from across the whole shot)
 - Asset dependency / orphan auditing (flagging broken references, cycles, and unreferenced bloat)
+- Asset audit test / data validation (rules for references, names, and budgets, run over the whole project by the build server, not only on a file being saved)
 
 ## Shortened Feedback Loops
 
-- Standalone feature gym / test zoo (isolated micro-scene testing one mechanic or asset without booting the full game)
+- Standalone feature gym / feature test room (a small level for trying one system, such as combat, without the full game; put each tool and foe in reach, plus a reset)
+- Test zoo / asset zoo (all assets of a kind side by side, with a scale figure and several lights; generate it by script to keep it current; names vary)
+- Museum level (working examples of one system, right and wrong uses, with short notes, so that a newcomer can use it without asking its author)
 - Live-link authoring bridge (streaming edits from external authoring tools directly into a running viewport)
 - Hot-reload asset swapping (reloading modified data, shaders, or scripts without restarting runtime state)
 - Batch variant contact-sheet generator and generated alternatives (rendering parameter grids into discardable candidates tied to their inputs; preserve explicit human overrides when regenerating)
