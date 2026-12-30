@@ -32,7 +32,6 @@ const STARTED_ITEM_EVENT = "item.started";
 const COMPLETED_ITEM_EVENT = "item.completed";
 const FAILED_ITEM_STATUSES = new Set(["failed", "declined"]);
 
-/** Thin CLI adapter for a local Codex-compatible non-interactive runner. */
 export function createCodexAdapter(options = {}) {
   const binary = options.binary ?? "codex";
 

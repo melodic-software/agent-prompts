@@ -10,8 +10,7 @@ Repository-specific review policy for `melodic-software/agent-prompts` (public v
 
 ## Architecture
 
-- **Clean layer separation:** Preserve strict boundaries between vendor-agnostic `prompts/`, decoupled `adapters/`, copy-paste `starters/`, source-attributed `tasks/` (with `tasks/README.md` as sole catalog SSOT), human playbooks in `guides/`, and the Vite + React + strict TypeScript `web/` app.
-- **Automated prompt invariants:** Keep `scripts/check-prompts.sh` and `scripts/check-prompts.test.sh` passing (structure, size budgets, starter synchronization, and verbatim isolation) alongside `web/` typecheck, build, and `biome`/`knip` checks.
+- **Clean layer separation:** Preserve boundaries between vendor-agnostic `prompts/`, decoupled `adapters/`, copy-paste `starters/`, source-attributed `tasks/`, human `guides/`, and the client-side `web/` app.
 
 ## Decisions
 

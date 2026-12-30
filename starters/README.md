@@ -2,11 +2,6 @@
 
 Human-facing starter prompts ready to copy and paste into any AI session. Every starter is stored as a clean `.md` file with zero meta-headers so GitHub renders it legibly and provides a one-click **Copy raw file** button.
 
-- **`starters/`** — Raw copy-paste prompts humans submit to any AI session.
-- **`prompts/`** — What agents read at runtime (vendor-, organization-, user-, and host-free rules, references, and workflows).
-- **`adapters/`** — Optional single-runtime discovery bindings paired with `prompts/`.
-- **`tasks/`** — Isolated, source-attributed saved task and audit slices paired with optional per-task harness overlays.
-
 ## Starter Index
 
 | Starter | When to Paste | Mode |

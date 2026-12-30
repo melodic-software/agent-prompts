@@ -25,10 +25,6 @@ const UNATTENDED_PERMISSION_MODE = "bypassPermissions";
 const OPTION_PREFIX = "-";
 const END_OF_OPTIONS = "--";
 
-/**
- * Thin CLI adapter invoking a local Claude-compatible headless runner when explicitly
- * selected by an operator. Never invoked in offline tests or CI.
- */
 export function createClaudeAdapter(rawOptions = {}) {
   const options = { ...rawOptions, permissionMode: resolvePermissionMode(rawOptions) };
   const binary = options.binary ?? "claude";

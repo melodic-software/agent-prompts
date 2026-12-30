@@ -59,7 +59,6 @@ export function isUnfinishedToolCall(call) {
   return call?.completed === false;
 }
 
-/** True when a call failed, was denied, or never finished. */
 export function isUnsuccessfulToolCall(call) {
   return Boolean(call?.error) || isUnfinishedToolCall(call);
 }
@@ -96,7 +95,6 @@ function listRedirectTargets(segment, operators) {
     .map(({ groups }) => unquoteWord(groups.target));
 }
 
-/** Files a command writes through `>` or `>>`. */
 export function listOutputRedirectTargets(segment) {
   return listRedirectTargets(segment, OUTPUT_REDIRECTS);
 }
@@ -134,7 +132,6 @@ export function listCommandSubstitutions(script) {
     .filter(Boolean);
 }
 
-/** Commands a script runs from inside double quotes, as in `"$(touch a)"`. */
 export function listQuotedSubstitutions(script) {
   return (script.match(SHELL_LITERAL_RE) ?? [])
     .filter((literal) => literal.startsWith('"'))

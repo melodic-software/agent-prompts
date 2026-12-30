@@ -2,10 +2,6 @@ import { readFileSync } from "node:fs";
 
 import { CONTROL_MODES, isStrippedControl, normalizeTranscript } from "./base.mjs";
 
-/**
- * Deterministic offline mock adapter for unit testing and zero-spend suite validation.
- * Reads canned RunTranscript fixtures by probeId (either in-memory or from a JSON file).
- */
 export function createMockAdapter(options = {}) {
   let fixtures = options.fixtures ?? {};
   if (typeof options.fixturesPath === "string" && options.fixturesPath.length > 0) {

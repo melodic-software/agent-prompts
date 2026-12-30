@@ -24,10 +24,6 @@ const SAFE_NON_ELEVATING_SETTINGS_KEYS = new Set(["allowNonWorkspaceAccess", "to
 const AGY_SUCCESS_STATUS = "SUCCESS";
 const AGY_STEP_ERROR_STATE = "ERROR";
 
-/**
- * Thin CLI adapter for headless Antigravity CLI (`agy`) runs using NDJSON
- * `--output-format stream-json`. Never invoked in offline tests or CI.
- */
 export function createAgyAdapter(rawOptions = {}) {
   const options = resolveAgyOptions(rawOptions);
   const binary = options.binary ?? "agy";

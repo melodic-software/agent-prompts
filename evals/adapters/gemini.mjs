@@ -19,10 +19,6 @@ function assertGeminiEffortSupported(effort) {
   }
 }
 
-/**
- * Thin CLI adapter invoking a local Gemini-compatible headless runner when
- * explicitly selected by an operator. Never invoked in offline tests or CI.
- */
 export function createGeminiAdapter(options = {}) {
   assertGeminiEffortSupported(options.effort);
   const binary = options.binary ?? "gemini";

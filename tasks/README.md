@@ -4,16 +4,12 @@ Isolated, source-attributed task and audit prompts organized as self-contained v
 
 ## Slice Structure
 
-Each slice uses a lowercase imperative `<verb>-<noun>` directory name and separates concerns by filename contract:
-
-- **`README.md`** — `Quick Use` raw URLs, standardized attribution (`Author`, optional `Date`, `Source`, `Mode`), parameter enum reference, optional execution notes, and harness overlay index.
-- **`prompt.md`** — Layer-1 portable, parameterized core prompt (100% vendor-, harness-, model-, org-, and shouting-free; linted Markdown with one-click **Copy raw file**).
-- **`verbatim.md`** — Optional untouched third-party prompt capture preserved verbatim for provenance or verbatim-only saves (exempt from vendor, shouting, and markdownlint checks; screened for host paths and secrets).
-- **`harnesses/<slug>.md`** — Optional Layer-2 single-harness capability overlay that binds explicit native commands, skills, rule paths, or runtime pitfalls without duplicating `prompt.md` or bleeding across runtimes.
+- **`README.md`** — `Quick Use` raw URLs, attribution (`Author`, optional `Date`, `Source`, `Mode`), parameter reference, execution notes, and overlay index.
+- **`prompt.md`** — Layer-1 portable, parameterized core prompt.
+- **`verbatim.md`** — Optional untouched third-party prompt capture preserved for provenance.
+- **`harnesses/<slug>.md`** — Optional Layer-2 single-harness overlay binding native capabilities without duplicating `prompt.md`.
 
 ## Task Catalog
-
-Closed category set: `Code Quality`, `Performance`, `Testing`, `UX & Copy`, `Agent Ops`, `Backlog`. Closed slot set: `Task`, `Overrides / Standalone`.
 
 | Task Slice | Category | Slot | Files | Key Parameters | Harness Overlays | Source |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -56,4 +52,3 @@ Closed category set: `Code Quality`, `Performance`, `Testing`, `UX & Copy`, `Age
 1. Open any slice's `README.md` to copy its 1-click `## Quick Use` raw-URL snippet, or open `prompt.md` (or `verbatim.md`) and click **Copy raw file**.
 2. To compose a saved task with full operating rules and an optional session adapter, use [starters/remote-fetch-task.md](../starters/remote-fetch-task.md) (and optionally paste `tasks/apply-simplified-technical-english/verbatim.md` under `## Overrides`).
 3. When running in a harness listed under `harnesses/`, pass or let the agent load the matching `harnesses/<slug>.md` overlay so native commands, skills, and rule paths are used without losing portability in `prompt.md`.
-4. Every slice directory under `tasks/` must be listed in this catalog (`orphans = 0`) using a valid closed-set `Category` and `Slot`.
