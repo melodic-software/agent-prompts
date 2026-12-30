@@ -341,11 +341,7 @@ describe("web architecture invariants", () => {
       adapterSlugs
         .map((slug) => ({
           path: `adapters/${slug}.md`,
-          bindAction: {
-            type: "use-adapter",
-            slug,
-            label: `Use ${slug} adapter`,
-          },
+          bindAction: { type: "use-adapter", slug, label: `Use ${slug} adapter` },
         }))
         .sort((a, b) => a.path.localeCompare(b.path)),
     );

@@ -94,18 +94,12 @@ export function VocabDomainsLanding(props: VocabDomainsLandingProps) {
   }, [allVocabs, selectedVocabSet]);
 
   const searchInspectContext = useMemo<VocabInspectContext>(
-    () => ({
-      sourceLabel: `Search “${trimmedQuery}”`,
-      slugs: instantMatches.map((d) => d.slug),
-    }),
+    () => ({ sourceLabel: `Search “${trimmedQuery}”`, slugs: instantMatches.map((d) => d.slug) }),
     [trimmedQuery, instantMatches],
   );
 
   const localInspectContext = useMemo<VocabInspectContext>(
-    () => ({
-      sourceLabel: "Local vocabularies",
-      slugs: localVocabs.map((d) => d.slug),
-    }),
+    () => ({ sourceLabel: "Local vocabularies", slugs: localVocabs.map((d) => d.slug) }),
     [localVocabs],
   );
 

@@ -151,10 +151,7 @@ function StageStepper(props: VocabFlowDetailProps & { readonly stageOrder: numbe
   const { activeFlow: flow, stageOrder, activeModifierIds, vocabBySlug, onSelectStage } = props;
   const stageMetas = useMemo(
     () =>
-      flow.stages.map((st) => ({
-        st,
-        ...getStageMeta(flow, st, activeModifierIds, vocabBySlug),
-      })),
+      flow.stages.map((st) => ({ st, ...getStageMeta(flow, st, activeModifierIds, vocabBySlug) })),
     [flow, activeModifierIds, vocabBySlug],
   );
   return (

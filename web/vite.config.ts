@@ -8,10 +8,6 @@ export default defineConfig(({ mode }) => {
   return {
     base,
     plugins: [react()],
-    build: {
-      outDir: "dist",
-      emptyOutDir: true,
-      sourcemap: false,
-    },
+    build: { outDir: "dist", emptyOutDir: true, sourcemap: false },
   };
 });

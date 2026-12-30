@@ -486,10 +486,7 @@ describe("state hooks", () => {
       hook.current.setSelectedSlug("drain-repository-backlog");
       hook.current.setView("composer");
     });
-    assert.deepEqual(env.calls.at(-1), {
-      type: "push",
-      url: "#/prompts/drain-repository-backlog",
-    });
+    assert.deepEqual(env.calls.at(-1), { type: "push", url: "#/prompts/drain-repository-backlog" });
 
     await act(() => hook.current.attachVocabsToComposer([FIRST]));
     assert.deepEqual(env.calls.at(-1), {
@@ -501,16 +498,10 @@ describe("state hooks", () => {
       hook.current.setNav("vocabulary");
       hook.current.vocab.setVocabMode("all");
     });
-    assert.deepEqual(env.calls.at(-1), {
-      type: "push",
-      url: "#/vocabulary/lists",
-    });
+    assert.deepEqual(env.calls.at(-1), { type: "push", url: "#/vocabulary/lists" });
 
     await act(() => hook.current.vocab.setVocabSearch("motion"));
-    assert.deepEqual(env.calls.at(-1), {
-      type: "replace",
-      url: "#/vocabulary/lists?q=motion",
-    });
+    assert.deepEqual(env.calls.at(-1), { type: "replace", url: "#/vocabulary/lists?q=motion" });
   });
 
   test("popstate and hashchange handle Back/Forward navigation and ignore skip-link fragments", async (t) => {

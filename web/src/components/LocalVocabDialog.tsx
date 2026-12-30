@@ -145,11 +145,7 @@ export function LocalVocabDialog(props: LocalVocabDialogProps) {
     body !== initialBody;
 
   const { dialogRef, confirmingClose, requestClose, confirmDiscard, cancelDiscard } =
-    useModalDialog({
-      open,
-      onClose,
-      isDirty,
-    });
+    useModalDialog({ open, onClose, isDirty });
 
   useEffect(() => {
     if (!open) return;

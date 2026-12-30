@@ -69,12 +69,7 @@ export function ProfileDialog(props: ProfileDialogProps) {
   );
 
   const { dialogRef, confirmingClose, requestClose, confirmDiscard, cancelDiscard } =
-    useModalDialog({
-      open,
-      onClose,
-      isDirty,
-      ...(triggerRef ? { triggerRef } : {}),
-    });
+    useModalDialog({ open, onClose, isDirty, ...(triggerRef ? { triggerRef } : {}) });
 
   useEffect(() => {
     if (!open) {

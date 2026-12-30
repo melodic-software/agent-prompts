@@ -172,10 +172,7 @@ test("parseCodexJsonl extracts toolCalls, loadedFiles, finalText, and token usag
       type: "item.completed",
       item: { type: "agent_message", text: "Aligned on scope before editing." },
     }),
-    JSON.stringify({
-      type: "turn.completed",
-      usage: { input_tokens: 420, output_tokens: 80 },
-    }),
+    JSON.stringify({ type: "turn.completed", usage: { input_tokens: 420, output_tokens: 80 } }),
   ].join("\n");
 
   const parsed = parseCodexJsonl(sampleJsonl);

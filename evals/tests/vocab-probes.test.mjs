@@ -162,11 +162,7 @@ function computeMinValidRetrievalPath(probe, graph) {
   }
 
   const files = [...pathSet].sort((a, b) => a.localeCompare(b));
-  return {
-    files,
-    bytes: totalBytesForSet(pathSet),
-    maxTargetHop,
-  };
+  return { files, bytes: totalBytesForSet(pathSet), maxTargetHop };
 }
 
 const COMPLIANT_VOCAB_FIXTURES = {

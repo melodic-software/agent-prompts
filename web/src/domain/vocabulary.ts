@@ -314,10 +314,5 @@ export function extractVocabMetadata(content: string): {
     }
   }
 
-  return {
-    headings,
-    termCount,
-    lines: splitLines.length,
-    bytes: countUtf8Bytes(normalized),
-  };
+  return { headings, termCount, lines: splitLines.length, bytes: countUtf8Bytes(normalized) };
 }

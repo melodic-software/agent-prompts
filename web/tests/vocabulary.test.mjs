@@ -245,10 +245,7 @@ describe("vocabulary domain helpers", () => {
         domainOrder,
         ...options,
       });
-    const gamesTiered = listVocabs({
-      domainSlug: "games",
-      sort: "tier",
-    });
+    const gamesTiered = listVocabs({ domainSlug: "games", sort: "tier" });
     const expectedGamesCount = manifest.vocabularies.filter((v) => v.domainSlug === "games").length;
     assert.equal(gamesTiered.length, expectedGamesCount);
     for (let i = 1; i < gamesTiered.length; i++) {
@@ -258,18 +255,11 @@ describe("vocabulary domain helpers", () => {
       );
     }
 
-    const scoped2d = listVocabs({
-      domainSlug: "graphics",
-      scope: "2D",
-      sort: "title",
-    });
+    const scoped2d = listVocabs({ domainSlug: "graphics", scope: "2D", sort: "title" });
     assert.ok(scoped2d.length >= 4);
     assert.ok(scoped2d.every((d) => d.scope.includes("2D")));
 
-    const selectedFirst = listVocabs({
-      selectedIds: new Set(["audio-dsp"]),
-      sort: "selected",
-    });
+    const selectedFirst = listVocabs({ selectedIds: new Set(["audio-dsp"]), sort: "selected" });
     assert.equal(selectedFirst[0]?.slug, "audio-dsp");
   });
 
@@ -710,32 +700,21 @@ describe("vocabulary domain helpers", () => {
     assert.equal(outOfContext.prevDoc?.slug ?? null, audioDocs[audioIdx - 1]?.slug ?? null);
     assert.equal(outOfContext.nextDoc?.slug ?? null, audioDocs[audioIdx + 1]?.slug ?? null);
 
-    const fromFlows = navigate({
-      vocabMode: "flows",
-    });
+    const fromFlows = navigate({ vocabMode: "flows" });
     assert.equal(fromFlows.backLabel, "Guided Flows");
     assert.equal(fromFlows.sourceLabel, audioDomain?.title);
 
-    const fromAll = navigate({
-      vocabMode: "all",
-    });
+    const fromAll = navigate({ vocabMode: "all" });
     assert.equal(fromAll.backLabel, "All Lists");
 
-    const fromPresets = navigate({
-      vocabMode: "presets",
-    });
+    const fromPresets = navigate({ vocabMode: "presets" });
     assert.equal(fromPresets.backLabel, "Presets");
 
-    const fromActiveDomain = navigate({
-      vocabMode: "domains",
-      activeDomain: designDomain,
-    });
+    const fromActiveDomain = navigate({ vocabMode: "domains", activeDomain: designDomain });
     assert.equal(fromActiveDomain.backLabel, designDomain?.title);
     assert.equal(fromActiveDomain.sourceLabel, audioDomain?.title);
 
-    const fromDomainsLanding = navigate({
-      vocabMode: "domains",
-    });
+    const fromDomainsLanding = navigate({ vocabMode: "domains" });
     assert.equal(fromDomainsLanding.backLabel, "All Domains");
   });
 });

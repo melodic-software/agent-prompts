@@ -220,10 +220,7 @@ describe("rendered views", () => {
       { id: "b", name: "B", summary: "", slugs: [sampleDoc.slug], domainSlug: null },
       { id: "c", name: "C", summary: "", slugs: [sampleDoc.slug], domainSlug: "d", isCustom: true },
     ];
-    const maps = {
-      vocabBySlug: new Map([[sampleDoc.slug, sampleDoc]]),
-      domainBySlug: new Map(),
-    };
+    const maps = { vocabBySlug: new Map([[sampleDoc.slug, sampleDoc]]), domainBySlug: new Map() };
     const props = {
       ...vocab,
       allVocabs: [sampleDoc],

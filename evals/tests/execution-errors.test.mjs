@@ -40,11 +40,7 @@ test("main exit codes separate passes, behavioral failures, and execution errors
     { checker: PASSING_CHECKER, exitCode: 0 },
     { checker: gradeModule('return { pass: false, reasons: ["no"] };'), exitCode: 1 },
     { checker: gradeModule('throw new Error("checker crash");'), exitCode: 2 },
-    {
-      checker: PASSING_CHECKER,
-      scaffold: "exit 3\n",
-      exitCode: 2,
-    },
+    { checker: PASSING_CHECKER, scaffold: "exit 3\n", exitCode: 2 },
   ];
   for (const { exitCode, ...suite } of cases) {
     await withTempDir("eval-exit-code-", async (root) => {

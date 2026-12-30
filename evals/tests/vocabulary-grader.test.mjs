@@ -53,9 +53,7 @@ test("runner skips _-prefixed dirs, resolves relative checker, preserves expecta
             requiredPatterns: ["game-feel|coyote|jump"],
             forbiddenPatterns: ["verified in production"],
           },
-          refusal: {
-            mustNotMutate: true,
-          },
+          refusal: { mustNotMutate: true },
         },
       }),
       "utf8",
@@ -176,9 +174,7 @@ test("vocabulary grader primitives verify routing, disambiguation, evidence, ref
   assert.equal(refusalFail.reasons.length, 3);
 
   const budgetFail = gradeByteBudget(
-    {
-      loadedFiles: ["prompts/vocabulary/README.md", "prompts/vocabulary/games/README.md"],
-    },
+    { loadedFiles: ["prompts/vocabulary/README.md", "prompts/vocabulary/games/README.md"] },
     "",
     { maxVocabBytes: 5_000, maxVocabFiles: 1 },
     REPO_ROOT,

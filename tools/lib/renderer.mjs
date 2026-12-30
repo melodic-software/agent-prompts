@@ -30,11 +30,7 @@ export function runRenderer({ script, options, run }) {
   const { errors, summary } =
     values.check && values.write
       ? { errors: ["Choose either --check or --write."] }
-      : run({
-          ...values,
-          write: Boolean(values.write),
-          fix: fixCommand(script, options, values),
-        });
+      : run({ ...values, write: Boolean(values.write), fix: fixCommand(script, options, values) });
   for (const error of errors) process.stderr.write(`${error}\n`);
   if (summary) process.stdout.write(`${summary}\n`);
   process.exitCode = errors.length === 0 ? 0 : 1;

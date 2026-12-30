@@ -66,12 +66,7 @@ function appendBulletItem(section: MutableSection, rawTerm: string): void {
   const raw = rawTerm.trim();
   if (!raw) return;
   const { lead, gloss } = splitTermGloss(raw);
-  section.items.push({
-    id: `${section.id}:${section.items.length}`,
-    raw,
-    lead,
-    gloss,
-  });
+  section.items.push({ id: `${section.id}:${section.items.length}`, raw, lead, gloss });
 }
 
 export function parseVocabSections(content: string): VocabSection[] {

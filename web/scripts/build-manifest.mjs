@@ -155,19 +155,11 @@ function classifyParam(name, defaultValue, allowed) {
         presets: opts.filter((o) => o !== "custom" && !/<[^>]+>/.test(o)),
       };
     }
-    return {
-      kind: opts.length <= 3 ? "segmented" : "select",
-      options: opts,
-      presets: [],
-    };
+    return { kind: opts.length <= 3 ? "segmented" : "select", options: opts, presets: [] };
   }
 
   if (name === "VIEWPORTS") {
-    return {
-      kind: "hybrid",
-      options: [],
-      presets: ["mobile,desktop", "375,1440", "375,768,1440"],
-    };
+    return { kind: "hybrid", options: [], presets: ["mobile,desktop", "375,1440", "375,768,1440"] };
   }
 
   if (/^\d+$/.test(defaultValue)) {
@@ -231,10 +223,7 @@ function readCategoryMap(ctx) {
     const cols = splitTableRow(line);
     const linkMatch = /^\[([^\]]+)\]/.exec(cols[0] ?? "");
     if (linkMatch?.[1]) {
-      catMap.set(linkMatch[1], {
-        category: cols[1] ?? "Other",
-        slot: cols[2] ?? "Task",
-      });
+      catMap.set(linkMatch[1], { category: cols[1] ?? "Other", slot: cols[2] ?? "Task" });
     }
   }
   return catMap;
@@ -266,12 +255,7 @@ function parseParamRow(ln) {
   const name = cols[0].replaceAll("`", "");
   const defaultValue = cols[1].replace(/^`|`$/g, "");
   const allowed = cols[2];
-  return {
-    name,
-    default: defaultValue,
-    allowed,
-    ...classifyParam(name, defaultValue, allowed),
-  };
+  return { name, default: defaultValue, allowed, ...classifyParam(name, defaultValue, allowed) };
 }
 
 function parseReadmeParams(readmeLines) {

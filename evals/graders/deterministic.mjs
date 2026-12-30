@@ -417,10 +417,7 @@ export function validateCovers(probe, coversRoot) {
   const covers = Array.isArray(probe?.covers) ? probe.covers : [];
   const missing = [];
   if (covers.length === 0) {
-    return {
-      ok: false,
-      missing: ["(probe.covers must list at least one prompt or rule path)"],
-    };
+    return { ok: false, missing: ["(probe.covers must list at least one prompt or rule path)"] };
   }
   for (const relPath of covers) {
     const fullPath = resolve(coversRoot, String(relPath));

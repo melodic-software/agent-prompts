@@ -59,93 +59,45 @@ describe("routing parse and serialize round-trips", () => {
 
   test("round-trips every route kind with query parameters", () => {
     const cases = [
-      {
-        route: { kind: "prompts-catalog" },
-        hash: "#/prompts",
-      },
-      {
-        route: { kind: "cards", stage: "all", sel: [] },
-        hash: "#/cards",
-      },
+      { route: { kind: "prompts-catalog" }, hash: "#/prompts" },
+      { route: { kind: "cards", stage: "all", sel: [] }, hash: "#/cards" },
       {
         route: { kind: "cards", stage: "2 Design", sel: [firstCard.slug, secondCard.slug] },
         hash: `#/cards?stage=2%20Design&sel=${firstCard.slug},${secondCard.slug}`,
       },
       {
-        route: {
-          kind: "prompt",
-          slug: "__general__",
-          sel: [firstVocab.slug, secondVocab.slug],
-        },
+        route: { kind: "prompt", slug: "__general__", sel: [firstVocab.slug, secondVocab.slug] },
         hash: `#/prompts/general?sel=${firstVocab.slug},${secondVocab.slug}`,
       },
       {
-        route: {
-          kind: "prompt",
-          slug: firstPrompt.slug,
-          sel: [firstVocab.slug],
-        },
+        route: { kind: "prompt", slug: firstPrompt.slug, sel: [firstVocab.slug] },
         hash: `#/prompts/${firstPrompt.slug}?sel=${firstVocab.slug}`,
       },
       {
-        route: {
-          kind: "rule",
-          rulePath: "ROOT.md",
-          section: "core-principles",
-        },
+        route: { kind: "rule", rulePath: "ROOT.md", section: "core-principles" },
         hash: "#/rules/ROOT.md?section=core-principles",
       },
       {
-        route: {
-          kind: "rule",
-          rulePath: "references/code-craft.md",
-          section: null,
-        },
+        route: { kind: "rule", rulePath: "references/code-craft.md", section: null },
         hash: "#/rules/references/code-craft.md",
       },
       {
-        route: {
-          kind: "rule",
-          rulePath: "adapters/codex.md",
-          section: "usage",
-        },
+        route: { kind: "rule", rulePath: "adapters/codex.md", section: "usage" },
         hash: "#/rules/adapters/codex.md?section=usage",
       },
       {
-        route: {
-          kind: "vocab-flows",
-          flowId: null,
-          stage: null,
-          sel: [],
-        },
+        route: { kind: "vocab-flows", flowId: null, stage: null, sel: [] },
         hash: "#/vocabulary/flows",
       },
       {
-        route: {
-          kind: "vocab-flows",
-          flowId: firstFlow.id,
-          stage: null,
-          sel: [firstVocab.slug],
-        },
+        route: { kind: "vocab-flows", flowId: firstFlow.id, stage: null, sel: [firstVocab.slug] },
         hash: `#/vocabulary/flows/${firstFlow.id}?sel=${firstVocab.slug}`,
       },
       {
-        route: {
-          kind: "vocab-flows",
-          flowId: firstFlow.id,
-          stage: 3,
-          sel: [firstVocab.slug],
-        },
+        route: { kind: "vocab-flows", flowId: firstFlow.id, stage: 3, sel: [firstVocab.slug] },
         hash: `#/vocabulary/flows/${firstFlow.id}?stage=3&sel=${firstVocab.slug}`,
       },
-      {
-        route: {
-          kind: "vocab-domains",
-          domainSlug: null,
-          sel: [],
-        },
-        hash: "#/vocabulary/domains",
-      },
+      { route: { kind: "vocab-domains", domainSlug: null, sel: [] }, hash: "#/vocabulary/domains" },
       {
         route: {
           kind: "vocab-domains",
@@ -197,11 +149,7 @@ describe("routing parse and serialize round-trips", () => {
         hash: `#/vocabulary/presets?domain=${firstDomain.slug}&preset=${firstPreset.id}&sel=${firstVocab.slug}`,
       },
       {
-        route: {
-          kind: "guide",
-          slug: firstGuide.slug,
-          section: "getting-started",
-        },
+        route: { kind: "guide", slug: firstGuide.slug, section: "getting-started" },
         hash: `#/guides/${firstGuide.slug}?section=getting-started`,
       },
     ];
@@ -315,12 +263,7 @@ describe("routing parse and serialize round-trips", () => {
       "#/vocabulary/lists",
     );
     assert.equal(
-      serializeRoute({
-        kind: "vocab-flows",
-        flowId: null,
-        stage: 2,
-        sel: [],
-      }),
+      serializeRoute({ kind: "vocab-flows", flowId: null, stage: 2, sel: [] }),
       "#/vocabulary/flows",
     );
   });
@@ -445,11 +388,7 @@ describe("history replacement policy and share URL builders", () => {
     assert.equal(defaultPagesBaseUrl("exampleorg"), "https://exampleorg.github.io/");
     assert.equal(defaultPagesBaseUrl(""), "/");
 
-    const route = {
-      kind: "prompt",
-      slug: firstPrompt.slug,
-      sel: [firstVocab.slug],
-    };
+    const route = { kind: "prompt", slug: firstPrompt.slug, sel: [firstVocab.slug] };
     assert.equal(
       buildShareUrl("https://example.github.io/agent-prompts/?old=1#old", route),
       `https://example.github.io/agent-prompts/#/prompts/${firstPrompt.slug}?sel=${firstVocab.slug}`,

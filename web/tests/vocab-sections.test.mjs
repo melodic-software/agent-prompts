@@ -16,28 +16,19 @@ describe("splitTermGloss", () => {
     assert.deepEqual(splitTermGloss("X-height"), { lead: "X-height", gloss: "" });
     assert.deepEqual(
       splitTermGloss("Serif sub-classifications (old-style, transitional, Didone, glyphic)"),
-      {
-        lead: "Serif sub-classifications",
-        gloss: "(old-style, transitional, Didone, glyphic)",
-      },
+      { lead: "Serif sub-classifications", gloss: "(old-style, transitional, Didone, glyphic)" },
     );
     assert.deepEqual(splitTermGloss("Term (nested (inner) gloss)"), {
       lead: "Term",
       gloss: "(nested (inner) gloss)",
     });
-    assert.deepEqual(splitTermGloss("Foo (bar) (baz)"), {
-      lead: "Foo (bar)",
-      gloss: "(baz)",
-    });
+    assert.deepEqual(splitTermGloss("Foo (bar) (baz)"), { lead: "Foo (bar)", gloss: "(baz)" });
   });
 
   test("ignores parens inside backticks, unbalanced parens, and non-gloss parens", () => {
     assert.deepEqual(
       splitTermGloss("Zoom-safe fluid type scaling (anchoring `clamp()` slopes in root units)"),
-      {
-        lead: "Zoom-safe fluid type scaling",
-        gloss: "(anchoring `clamp()` slopes in root units)",
-      },
+      { lead: "Zoom-safe fluid type scaling", gloss: "(anchoring `clamp()` slopes in root units)" },
     );
     assert.deepEqual(splitTermGloss("Token rule (accepts literal `(` inside backticks)"), {
       lead: "Token rule",
