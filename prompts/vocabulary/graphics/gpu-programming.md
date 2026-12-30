@@ -9,7 +9,7 @@
 - Staging and ring-buffer host-to-device upload streams
 - Multi-frame-in-flight fence synchronization and per-frame ring reclamation
 - Async GPU-to-CPU readback queues without pipeline-flush stalls
-- Zero-engine and browser GPU device-lost detection and resource recreation (the system or browser takes the graphics card away while the program runs, and the program has to notice and load its pictures again)
+- Zero-engine and browser GPU device-lost detection and resource recreation (the system or browser takes the graphics card away mid-run; get a new device and rebuild every buffer, texture, and shader)
 - Device-pixel-ratio / DPR canvas-resize and swapchain target synchronization
 - External video, canvas, and hardware-surface texture zero-copy import
 - Persistent buffer mapping and explicit cache-flush / invalidate coherency
@@ -26,7 +26,7 @@
 - GPU parallel radix sort and Morton-code spatial reordering
 - Ping-pong double-buffered compute passes for iterative simulation kernels
 - Atomic contention mitigation via workgroup-local pre-reduction
-- Software rasterization (a GPU program rasterizes shapes instead of fixed triangle hardware; can beat fixed hardware on tiny triangles and thin hair)
+- Software rasterization, two meanings (slow drawing on the CPU without graphics hardware vs. a GPU program that can beat fixed hardware on tiny triangles and thin hair)
 - Fullscreen-triangle post-process draw (avoiding quad diagonal helper overhead)
 
 ## Ray-Tracing Pipeline

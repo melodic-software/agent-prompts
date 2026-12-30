@@ -38,6 +38,7 @@
 
 ## Runtime Playback
 
+- Audio event vs. audio file (the name that game code calls to start or stop a sound vs. a recording; one event may use many files)
 - Sound priority / audio prioritization
 - Voice limiting
 - Voice stealing (quietest, oldest, lowest-priority)

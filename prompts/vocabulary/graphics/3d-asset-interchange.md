@@ -8,6 +8,7 @@
 
 ## LOD Optimization
 
+- LOD0 / base LOD (in games, the most detailed version of a model, shown up close; higher numbers mean simpler versions, so a higher LOD is not a better one)
 - Screen coverage / screen size (the share of the picture a thing fills; find its largest value and the output resolution before deciding how much detail to build)
 - Progressive LOD chain authoring (screen-size transition thresholds)
 - Quadric Error Metrics / QEM automated mesh decimation with UV-seam preservation

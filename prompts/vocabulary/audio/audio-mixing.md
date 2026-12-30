@@ -4,10 +4,11 @@
 
 - End-to-end gain staging (nominal -18 dBFS RMS calibration and headroom)
 - Top-down vs. bottom-up mix workflow (mix-bus glue vs. anchor foundation)
-- Hierarchical bus topology (channels, submixes, VCA groups, print stems)
+- Hierarchical bus topology (channels, submixes, master bus, print stems)
 - Clip-gain pre-fader leveling smoothing vocal dynamics before compression
 - Mix automation passes (fader rides, send throws, sweeps, structural mutes)
 - Broadcast and cinema stems (Dialogue/Music/Effects DME and filled M&E)
+- Stem vs. track (one group, such as all drums, mixed into one file vs. a single recording, such as the snare alone; say which you need)
 - Loudness-matched reference A/B checks preventing fatigue and tonal drift
 - Mix-template bus discipline maintaining consistent phase and recall
 - Calibrated listening level / reference level (room speakers are set with a test signal, so that every mix is judged equally loud)

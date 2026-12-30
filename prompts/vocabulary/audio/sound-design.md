@@ -4,6 +4,7 @@
 
 - Transducer selection (condenser, dynamic, ribbon, contact, hydrophone)
 - Polar-pattern rejection (cardioid, hypercardioid, shotgun, figure-8, omni)
+- Proximity effect (a directional microphone very close to its source boosts the bass; move it back or cut the lows)
 - Stereo miking arrays (X/Y coincident, ORTF, A/B spaced, Mid-Side decode)
 - Field recording hygiene (windscreen, shock mount, 96/192 kHz headroom)
 - Foley (sounds of steps, cloth, and handled props, performed in time with the picture, often with stand-in objects; match surface, weight, and gait)

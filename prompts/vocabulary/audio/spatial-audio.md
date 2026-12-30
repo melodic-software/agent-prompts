@@ -23,6 +23,7 @@
 ## Acoustic Propagation
 
 - Distance attenuation curves (inverse, logarithmic, custom rolloff)
+- Minimum vs. maximum distance of a sound (where fading starts vs. its set end; past that a sound is silent, stays faint, or fades on, depending on the curve)
 - High-frequency air absorption
 - Doppler effect
 - Sound occlusion
@@ -32,7 +33,6 @@
 - Acoustic portals
 - Acoustic geometry simplification
 - Listener cone / source directivity
-- Proximity effect
 - Transmission loss
 
 ## Room Acoustics

@@ -34,6 +34,7 @@
 
 ## Camera Rigs
 
+- Virtual camera in an engine vs. rendering camera (a described viewpoint that can take control vs. the one camera that draws the picture; a chooser script picks a viewpoint and blends)
 - First-person view / FPV rig and viewmodel separation
 - Third-person follow / TPV orbit rig
 - Over-the-shoulder / OTS offset framing and shoulder swap
@@ -49,6 +50,7 @@
 
 ## Camera Behavior
 
+- Follow target vs. look-at target (what the camera moves along with vs. what it turns toward; often the same thing, but each can be set alone)
 - Spring-arm occlusion pullback and collision whisker probes
 - Camera-to-target occluder dither-fade, cutaway, and silhouette X-ray (fading or cutting foreground walls and roofs blocking line of sight to the player)
 - Camera priority stack and weighted blend curves

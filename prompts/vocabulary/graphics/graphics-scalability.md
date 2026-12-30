@@ -3,11 +3,12 @@
 ## Hardware Detection
 
 - Hardware tier auto-detection by probe vs. by start-up benchmark (reads GPU, VRAM, CPU, and HDR specs vs. runs a short CPU/GPU test; either proposes initial quality tiers)
+- Software renderer / software adapter (the CPU stands in for the graphics card, as SwiftShader or WARP does on many test servers; ignore timings taken there)
 - Live VRAM budget meter projecting memory delta per graphics toggle before apply
 - Real-time CPU, GPU, system-RAM, and VRAM utilization telemetry breakdown
 - Built-in deterministic hardware stress benchmark reporting min, average, and 1%-low FPS alongside p99 frame time
 - Benchmark frametime histogram and CPU-bound vs. GPU-bound bottleneck split report
-- Cold-boot PSO shader pre-warming screen with progress bar (preventing runtime traversal stutter)
+- Cold-boot PSO shader pre-warming screen with progress bar (prevents shader-compilation stutter during play, not hitches from loading the world)
 - Integrated-GPU and handheld power-envelope fallback profiles (battery and thermal caps)
 - Live-apply vs. restart-required graphics setting badges with revert-on-timeout confirmation
 
@@ -38,6 +39,7 @@
 
 ## Neural Upscaling
 
+- Render resolution vs. output resolution (size at which the 3D scene is drawn vs. size sent to the screen; draw text and menus at the second to keep them sharp)
 - Spatial vs. temporal neural super-resolution reconstruction pipelines
 - Render-scale quality presets with custom scale sliders (Quality, Balanced, Performance, Ultra Performance tiers)
 - Native-resolution temporal neural anti-aliasing (full internal resolution without downscaling)

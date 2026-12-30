@@ -21,6 +21,8 @@
 - Verifiable parental consent (US: a parent's yes, with reasonable proof that it is the parent, before data about a child under 13 is collected)
 - Age of digital consent (minimum age for a child to consent alone to personal-data processing; 16 in the EU unless lowered nationally, floor 13)
 - Mixed audience (US rule: made for children too, but not mainly for them; ask the age before collecting anything else)
+- Age rating vs. child-directed service (which ages the content suits vs. a US privacy test of whether it targets children; a low rating does not settle it)
 - Neutral age question (no age is filled in beforehand, and nothing hints at the answer that opens the door)
 - User-to-user service (British law: any online service on which one user can meet what another one made or wrote)
 - Age assurance (ways to find out how old a user is; some phone systems pass an age group to the app instead of a birthday)
+- Age verification vs. age estimation (proves an age, for example with an ID, vs. guesses it, for example from a face; a typed birthday is neither)

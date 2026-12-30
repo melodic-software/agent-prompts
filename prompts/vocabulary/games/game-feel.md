@@ -2,6 +2,7 @@
 
 ## Movement Feel
 
+- Game feel vs. juice (how controlling something feels from moment to moment vs. only the extra feedback on top; for stiff movement, tune before adding juice)
 - Coyote time (a jump still counts for a moment after leaving the ledge)
 - Jump buffering (a jump pressed just before landing fires on landing)
 - Time to react vs. timing window (how long a danger is visible before the player must act vs. how early or late a press still counts)

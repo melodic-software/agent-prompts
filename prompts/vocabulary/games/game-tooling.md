@@ -49,6 +49,7 @@
 
 - Deterministic drive-and-capture CLI / IPC / script verification bridge
 - Scripted input-and-camera verification scenarios with repeatable frame timing
+- Headless vs. off-screen rendering (runs without a window, in some engines with no picture at all, vs. draws unseen, so the picture can be saved)
 - Headless offscreen frame and video capture for visual inspection
 - Shader-compilation and GPU validation-layer error gates
 - Blank, black-frame, and constant-color output liveness assertions

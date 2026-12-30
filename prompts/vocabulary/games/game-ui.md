@@ -5,7 +5,7 @@
 - Non-diegetic HUD (screen-space overlay)
 - Diegetic UI (in-world physical readouts)
 - Spatial UI (world-anchored floating signifiers)
-- Meta UI (full-screen sensory overlays)
+- Meta UI (part of the story but drawn flat on the screen, not placed in the world, such as blood splatter for wounds or the hero's phone)
 - Diegetic-to-non-diegetic register consistency (unifying typography, iconography, color coding, and motion grammar across in-world and screen-space layers)
 - In-world state replacement (conveying health, ammo, cooldowns, or threats through physical world cues instead of redundant HUD meters)
 - Fictional user interface / FUI (an invented screen or hologram that helps tell a story; fix each gesture and what it does before animating the graphics)

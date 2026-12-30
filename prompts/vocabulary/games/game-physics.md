@@ -9,6 +9,7 @@
 - Bounding volumes (AABB, OBB, sphere, capsule)
 - Convex hull / k-DOP bounds
 - Approximate convex decomposition / ACD
+- Convex vs. concave / triangle-mesh collision shape (no dents, so fit for moving bodies, vs. follows every hollow, so for fixed scenery; build a hollow moving thing from several convex ones)
 - Separating Axis Theorem / SAT
 - Gilbert-Johnson-Keerthi / GJK
 - Expanding Polytope Algorithm / EPA
@@ -41,6 +42,7 @@
 - Static and dynamic friction / Coulomb friction cone
 - Physical material / surface type (a label on a surface that sets friction and bounce, and by which the game picks footstep sounds and impact marks)
 - Simulation islands
+- Local vs. cross-platform determinism (same inputs, same result on one machine and build vs. on any computer; enough for test replays vs. needed for lockstep across machines)
 - Island sort-order and SIMD cross-platform determinism hazards
 - Sleeping / island deactivation
 

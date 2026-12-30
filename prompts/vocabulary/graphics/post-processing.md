@@ -9,6 +9,7 @@
 ## Tone Mapping
 
 - Tone mapping (ACES, AgX, PBR Neutral: fits a scene's wide brightness range to a screen; if highlights burn out, check this curve before the lights)
+- HDR rendering vs. HDR output (the renderer keeps light values above white, whatever the screen, vs. sends a brighter range to an HDR display)
 - Path to white (the brighter a colored light, the whiter it is shown, so a beam gets a white core and a colored glow instead of one flat color)
 - Local exposure and local tone mapping (edge-aware multi-scale luminance compression preserving shadow and highlight detail together)
 - Color grading / LUT / white balance

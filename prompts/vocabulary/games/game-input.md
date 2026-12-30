@@ -40,6 +40,7 @@
 - High-frequency device polling and input-queue draining
 - Sub-frame input timestamps and intra-tick event ordering
 - Input-latency pipeline budgeting (scan, poll, sim, present)
+- Local latency / input lag vs. network latency (from a press to the picture on one machine vs. the trip between machines; players call both lag, so ask)
 - Low-latency frame-queue pacing (render-ahead limiting)
 - Hardware debouncing and software chatter filtering
 - Fixed-tick input sampling and latched edge flags

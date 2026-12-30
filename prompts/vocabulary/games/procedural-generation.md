@@ -34,6 +34,7 @@
 - Arc consistency / constraint propagation
 - Binary space partitioning / BSP
 - Room-and-corridor dungeon layouts
+- Prefab, two meanings (in generated levels, a hand-made room or area, also called a vault, vs. in engines, a template whose copies follow its edits)
 - Graph-based dungeon grammars
 - Mission-graph vs. space-graph separation (lock-and-key decoupling)
 - Voronoi and Delaunay dual graphs for region and road topology

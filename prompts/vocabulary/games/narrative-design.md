@@ -4,10 +4,12 @@
 
 - Linear narrative spine
 - Branching narrative trees
-- Foldback / branch and bottleneck structure / string of pearls (paths split, then rejoin at shared key scenes, so choice stays wide but work limited)
+- Foldback / branch and bottleneck structure (paths split, then rejoin at shared key scenes, so choice stays wide but work limited)
+- String of pearls vs. foldback (one fixed story with free play between its scenes vs. a story whose paths really split before they rejoin)
 - Hub-and-spoke narrative progression
 - Parallel-tracks / faction-path narratives
 - Quality-based narrative / QBN and storylets
+- Quality-based vs. salience-based narrative (the player picks among unlocked story pieces vs. the game itself plays the piece that fits the moment best)
 - World-state blackboard / narrative flags
 - Reactive consequences and delayed callbacks
 - Illusion of choice vs. systemic consequence

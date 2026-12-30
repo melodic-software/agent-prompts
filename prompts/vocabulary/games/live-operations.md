@@ -7,6 +7,7 @@
 - Patch-friendly packaging (group files by level or feature and keep their order fixed, so a small change makes a small download; compare two builds to check)
 - Rolling fleet deploys and version-skew compatibility windows
 - Canary rollouts and automated crash-rate rollback triggers
+- Rollback, three meanings (an older build goes live, player data returns to a backup and later progress is lost, or netcode rewinds and replays; state which)
 - Server-side kill switches and remote feature-flag rollbacks (switching off may not undo what was saved while it was on)
 - Incident postmortems, player compensation, and clear patch notes
 
