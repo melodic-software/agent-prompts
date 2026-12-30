@@ -60,14 +60,13 @@ jobs:
               guides/**
               package.json
               package-lock.json
-              .node-version
               .npmrc
               .github/workflows/pr-require-checks.yml
               .github/workflows/_ci.yml
             evals:
               evals/**
               prompts/**
-              .node-version
+              package.json
               .github/workflows/pr-require-checks.yml
               .github/workflows/_ci.yml
   run-checks:
@@ -120,7 +119,7 @@ jobs:
       - name: Set up Node
         uses: actions/setup-node@v7
         with:
-          node-version-file: .node-version
+          node-version-file: package.json
           cache: npm
       - name: Install workspace dependencies
         run: npm ci --ignore-scripts --no-audit --no-fund
@@ -158,6 +157,6 @@ jobs:
       - name: Set up Node
         uses: actions/setup-node@v7
         with:
-          node-version-file: .node-version
+          node-version-file: package.json
       - name: Run zero-dependency eval tests
         run: node --test evals/tests/*.test.mjs
