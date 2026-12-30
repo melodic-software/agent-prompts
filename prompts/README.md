@@ -1,6 +1,6 @@
 # Agent Operating Prompts
 
-A portable prompt library for software engineering, research, architecture, review, and maintenance. Every file inside `prompts/` (`ROOT.md`, `README.md`, `cards/`, `references/`, `vocabulary/`, and `workflows/`) contains zero vendor, model, tool, repository, organization, operating-system, or personal literals, except published standards and named techniques.
+A portable prompt library for software engineering, research, architecture, review, and maintenance, free of vendor, model, tool, repository, organization, operating-system, and personal literals (except published standards and named techniques).
 
 ## Quick Start
 
@@ -45,11 +45,6 @@ For system prompts or custom instructions, paste [ROOT.md](ROOT.md) without `---
 2. Add one pointer line in your repository instruction file directing agents to read [ROOT.md](ROOT.md).
 3. Repository-local rules override library defaults and optional harness adapters on project conventions while keeping safety and truthfulness invariants intact.
 
-## Finding a File
-
-[ROOT.md](ROOT.md) routes to every reference and workflow. [cards/README.md](cards/README.md) indexes the lifecycle cards and [vocabulary/README.md](vocabulary/README.md) the domain vocabularies. [kernel.json](kernel.json) is the source of the generated engineering-rules starter and card.
-
 ## Maintenance
 
-- Run `scripts/check-prompts.sh` for mechanical enforcement of context budgets, one-hop routing, TOC thresholds, and zero-leak portability, and follow [references/prompt-maintenance.md](references/prompt-maintenance.md) for adherence prose standards, evaluation triage, and anti-bloat pruning.
-- Follow [workflows/mine-and-curate-prompts.md](workflows/mine-and-curate-prompts.md) periodically to distill recurring signals, consolidate duplicates, and prune rules that newer models follow natively.
+- Run `scripts/check-prompts.sh` (`--help` for checks), and follow [references/prompt-maintenance.md](references/prompt-maintenance.md) and [workflows/mine-and-curate-prompts.md](workflows/mine-and-curate-prompts.md) for prose standards, evaluation triage, and pruning.

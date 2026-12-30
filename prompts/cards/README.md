@@ -10,8 +10,6 @@ Atomic, copy-pasteable recency nudges and operational controls organized along t
 
 ## Catalog
 
-Closed stage set: `0 Discover`, `1 Prototype`, `2 Design`, `3 Implement`, `4 Verify`, `5 Deliver`, `Anytime`.
-
 | Stage | Card | Title | When to Use | Deep Owner |
 | :--- | :--- | :--- | :--- | :--- |
 | `0 Discover` | [align-first.md](align-first.md) | Problem-first alignment | Before building any ambiguous or non-trivial feature | [references/clarifying-and-scope.md](../references/clarifying-and-scope.md) |

@@ -166,7 +166,6 @@ export function runAdapterCli(binary, args, { exec, cwd, env, timeoutMs }) {
   return spawnProcessClosedStdin(binary, args, { cwd, env, timeoutMs });
 }
 
-/** Parse NDJSON output, skipping lines that are not JSON objects. */
 export function parseJsonLines(stdout) {
   return String(stdout ?? "")
     .split("\n")
@@ -174,7 +173,6 @@ export function parseJsonLines(stdout) {
     .filter(Boolean);
 }
 
-/** Parse text holding one JSON object or array, or return null. */
 export function parseJsonObject(text) {
   try {
     const value = JSON.parse(text);
@@ -184,7 +182,6 @@ export function parseJsonObject(text) {
   }
 }
 
-/** Normalize a harness transcript into the canonical AgentRunner shape. */
 export function normalizeTranscript(raw = {}) {
   return {
     finalText: String(raw?.finalText ?? ""),

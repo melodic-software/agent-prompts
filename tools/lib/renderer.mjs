@@ -1,7 +1,6 @@
 import { existsSync, readFileSync, writeFileSync } from "node:fs";
 import { parseArgs } from "node:util";
 
-/** Writes generated files, or reports each one that differs from its source. */
 export function syncOutputs(outputs, { write, fix }) {
   const errors = [];
   for (const { path, text, source } of outputs) {
@@ -22,7 +21,6 @@ function fixCommand(script, options, values) {
   return `node ${script} --write${flags.join("")}`;
 }
 
-/** Runs a renderer from the command line: `--check` is the default, `--write` updates the files. */
 export function runRenderer({ script, options, run }) {
   const { values } = parseArgs({
     options: { check: { type: "boolean" }, write: { type: "boolean" }, ...options },

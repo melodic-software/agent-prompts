@@ -1,4 +1,3 @@
-/** Help text for evals/runner.mjs, including what the options cannot show. */
 export function renderUsage({ timeoutMs, concurrency }) {
   return `Usage: node evals/runner.mjs [options]
 
