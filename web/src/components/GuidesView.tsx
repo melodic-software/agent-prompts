@@ -68,11 +68,7 @@ export function GuidesView(props: GuidesViewProps) {
   const shareUrl = useMemo(
     () =>
       selected && buildShareUrl
-        ? buildShareUrl({
-            kind: "guide",
-            slug: selected.slug,
-            section: displayedSection,
-          })
+        ? buildShareUrl({ kind: "guide", slug: selected.slug, section: displayedSection })
         : undefined,
     [selected, displayedSection, buildShareUrl],
   );

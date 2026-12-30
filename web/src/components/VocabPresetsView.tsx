@@ -323,12 +323,7 @@ export function VocabPresetsView({
 
   function handleCopyPresetLink(preset: VocabPreset) {
     if (!shareUrlFor || !onCopyText) return;
-    const url = shareUrlFor({
-      kind: "vocab-presets",
-      presetId: preset.id,
-      domain: "all",
-      sel: [],
-    });
+    const url = shareUrlFor({ kind: "vocab-presets", presetId: preset.id, domain: "all", sel: [] });
     void onCopyText(url, "Copied shareable link", () => markCopied(`link:${preset.id}`));
   }
 

@@ -43,21 +43,13 @@ export function createCodexAdapter(options = {}) {
       const timeoutMs = resolveTimeoutMs(request.timeoutMs, DEFAULT_TIMEOUT_MS);
       const args = buildCodexArgs(request, options);
       const runCodex = (env) =>
-        runAdapterCli(binary, args, {
-          exec: options.exec,
-          cwd: request.workspace,
-          env,
-          timeoutMs,
-        });
+        runAdapterCli(binary, args, { exec: options.exec, cwd: request.workspace, env, timeoutMs });
       const callerEnv = buildAdapterEnv(options, timeoutMs, started);
       const { stdout } = await (options.isolateCodexHome === false
         ? runCodex(callerEnv)
         : withIsolatedCodexHome(callerEnv, runCodex));
       const parsed = parseCodexJsonl(stdout);
-      return normalizeTranscript({
-        ...parsed,
-        durationMs: Date.now() - started,
-      });
+      return normalizeTranscript({ ...parsed, durationMs: Date.now() - started });
     },
   };
 }

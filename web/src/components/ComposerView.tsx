@@ -135,15 +135,7 @@ export function ComposerView(props: ComposerViewProps) {
   );
   const railItems = useMemo(
     () =>
-      railOpen
-        ? filterAndSortPrompts({
-            prompts,
-            search,
-            category: "All",
-            sort,
-            pinned,
-          })
-        : [],
+      railOpen ? filterAndSortPrompts({ prompts, search, category: "All", sort, pinned }) : [],
     [railOpen, prompts, search, sort, pinned],
   );
   const attachedNonLocalSlugs = useMemo(

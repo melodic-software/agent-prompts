@@ -49,10 +49,7 @@ export function createAgyAdapter(rawOptions = {}) {
       const { stdout } = await runner(binary, args, execOptions);
       const parsed = parseAgyStreamJson(stdout);
       assertAgyRunSucceeded(parsed);
-      return normalizeTranscript({
-        ...parsed,
-        durationMs: Date.now() - started,
-      });
+      return normalizeTranscript({ ...parsed, durationMs: Date.now() - started });
     },
   };
 }

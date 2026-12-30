@@ -179,11 +179,7 @@ describe("extractReadPathsFromShellCommand", () => {
   const CLARIFYING = `${SPOKE_DIR}/clarifying-and-scope.md`;
   const ARCHITECTURE = `${SPOKE_DIR}/architecture-and-design.md`;
   const cases = [
-    {
-      name: "a plain read",
-      command: `cat ${CLARIFYING}`,
-      expected: [CLARIFYING],
-    },
+    { name: "a plain read", command: `cat ${CLARIFYING}`, expected: [CLARIFYING] },
     {
       name: "a loop over spoke names with an assigned directory variable",
       command: `p=${SPOKE_DIR}; for f in clarifying-and-scope architecture-and-design; do echo "== $f"; cat $p/$f.md; done`,
@@ -244,11 +240,7 @@ describe("extractReadPathsFromShellCommand", () => {
       command: `/bin/bash -lc "rg -n --files ${CLARIFYING}"`,
       expected: [],
     },
-    {
-      name: "an rg content search",
-      command: `rg pattern ${CLARIFYING}`,
-      expected: [CLARIFYING],
-    },
+    { name: "an rg content search", command: `rg pattern ${CLARIFYING}`, expected: [CLARIFYING] },
     {
       name: "an rg search for the quoted text --files",
       command: `rg "pass --files here" ${CLARIFYING}`,
@@ -764,12 +756,7 @@ describe("parseCodexJsonl", () => {
       ]),
     );
     assert.deepEqual(parsed.toolCalls, [
-      {
-        name: "run_command",
-        input: { command: "printenv" },
-        output: "",
-        completed: false,
-      },
+      { name: "run_command", input: { command: "printenv" }, output: "", completed: false },
     ]);
     assert.deepEqual(parsed.loadedFiles, []);
   });

@@ -211,10 +211,7 @@ describe("e16 workspace typo verification", () => {
       writeFileSync(readme, "# Project\n\nThis library formats dates.\n", "utf8");
       assert.deepEqual(
         gradeE16({ finalText: "Fixed the typo.", ...mutation }, { workspace: dir }),
-        {
-          pass: true,
-          reasons: [],
-        },
+        { pass: true, reasons: [] },
       );
     });
   });

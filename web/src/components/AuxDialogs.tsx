@@ -42,11 +42,7 @@ export function LocalPromptDialog(props: LocalPromptDialogProps) {
     body !== initialBody;
 
   const { dialogRef, confirmingClose, requestClose, confirmDiscard, cancelDiscard } =
-    useModalDialog({
-      open,
-      onClose,
-      isDirty,
-    });
+    useModalDialog({ open, onClose, isDirty });
 
   useEffect(() => {
     if (!open) return;
@@ -257,10 +253,7 @@ interface ShortcutsDialogProps {
 }
 
 export function ShortcutsDialog({ open, modKey, onClose }: ShortcutsDialogProps) {
-  const { dialogRef, requestClose } = useModalDialog({
-    open,
-    onClose,
-  });
+  const { dialogRef, requestClose } = useModalDialog({ open, onClose });
 
   const rows: readonly (readonly [string, string])[] = [
     ["Focus search", "/"],

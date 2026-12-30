@@ -62,10 +62,7 @@ async function openPage(
   t,
   { width = 1440, colorScheme = "light", saved = {}, hash = "", routes = {} } = {},
 ) {
-  const context = await browser.newContext({
-    colorScheme,
-    viewport: { width, height: 900 },
-  });
+  const context = await browser.newContext({ colorScheme, viewport: { width, height: 900 } });
   t.after(() => context.close());
   await context.addInitScript((entries) => {
     for (const [key, value] of Object.entries(entries)) localStorage.setItem(key, value);
@@ -261,7 +258,8 @@ describe("using the page", { concurrency: true }, () => {
     await page.getByRole("button", { name: "Edit defaults…" }).click();
     const dialog = page.locator("dialog[open]");
     await dialog.waitFor();
-    await dialog.locator('input[type="file"]').setInputFiles({
+    const fileInput = dialog.locator('input[type="file"]');
+    await fileInput.setInputFiles({
       name: "broken.json",
       mimeType: "application/json",
       buffer: Buffer.from("not JSON"),

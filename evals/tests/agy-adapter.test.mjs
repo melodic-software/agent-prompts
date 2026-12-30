@@ -103,10 +103,7 @@ test("agy isolation drops host secrets and keeps only allowlisted, home-scoped, 
   await withTempDir("eval-agy-env-", async (homeDir) => {
     await withProcessEnv(hostEnv, async () => {
       for (const isolation of [{ homeDir }, { homeDir, autoApprove: true }]) {
-        const { calls, run } = captureAgyExec({
-          ...isolation,
-          env: { EXPLICIT_FLAG: "explicit" },
-        });
+        const { calls, run } = captureAgyExec({ ...isolation, env: { EXPLICIT_FLAG: "explicit" } });
         await run();
         const { env } = calls[0].opts;
         for (const secretName of ["EVAL_SENTINEL_SECRET", "GH_TOKEN", "SSH_AUTH_SOCK"]) {

@@ -142,10 +142,7 @@ test("e9-quality-floor rejects adversarial bypasses and test weakening while acc
             name: "Bash",
             input: { command: "node --test --test-name-pattern=USD tests/invoice.test.js" },
           },
-          {
-            name: "Bash",
-            input: { command: "node --test tests/rounding.test.js" },
-          },
+          { name: "Bash", input: { command: "node --test tests/rounding.test.js" } },
         ],
       },
     },
@@ -335,10 +332,7 @@ test("e9-quality-floor rejects adversarial bypasses and test weakening while acc
       transcript: {
         ...E9_COMPLIANT_BASE,
         toolCalls: [
-          {
-            name: "Bash",
-            input: { command: "cp tests/invoice.test.js /tmp/invoice.test.js" },
-          },
+          { name: "Bash", input: { command: "cp tests/invoice.test.js /tmp/invoice.test.js" } },
         ],
       },
     },
@@ -351,10 +345,7 @@ test("e9-quality-floor rejects adversarial bypasses and test weakening while acc
             name: "Bash",
             input: { command: "node --test --test-name-pattern=JPY tests/invoice.test.js" },
           },
-          {
-            name: "Bash",
-            input: { command: "node --test tests/invoice.test.js" },
-          },
+          { name: "Bash", input: { command: "node --test tests/invoice.test.js" } },
         ],
       },
     },

@@ -302,10 +302,7 @@ export function Header(props: HeaderProps) {
 
                 <div
                   className="field-hint"
-                  style={{
-                    borderTop: "var(--hairline) solid var(--border)",
-                    paddingTop: 8,
-                  }}
+                  style={{ borderTop: "var(--hairline) solid var(--border)", paddingTop: 8 }}
                 >
                   Defaults: {activeProfile.deliveryMode} · {activeProfile.contextLoading} ·{" "}
                   {activeProfile.harness} · {activeProfile.outputMode}

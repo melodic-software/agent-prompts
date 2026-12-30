@@ -156,9 +156,5 @@ export function formatVocabOutput(
   json: boolean,
 ): string {
   if (!json) return text;
-  return formatJson({
-    format,
-    slugs: docs.map((doc) => doc.slug),
-    text,
-  });
+  return formatJson({ format, slugs: docs.map((doc) => doc.slug), text });
 }

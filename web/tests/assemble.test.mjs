@@ -52,12 +52,7 @@ describe("prompt assembly", () => {
     const out = assemble(item, {
       overridesOn: true,
       overrides: { outputMode: "inline" },
-      paramValues: {
-        "ablate-agent-text": {
-          OUTPUT_MODE: "apply",
-          REPLICATES: "5",
-        },
-      },
+      paramValues: { "ablate-agent-text": { OUTPUT_MODE: "apply", REPLICATES: "5" } },
     });
 
     assert.match(out.text, /- `OUTPUT_MODE`: `apply`/);
@@ -82,11 +77,7 @@ describe("prompt assembly", () => {
     const item = findPrompt("drain-repository-backlog");
     const out = assemble(item, {
       overridesOn: true,
-      overrides: {
-        outputMode: "compact",
-        harness: "claude-code",
-        refPin: "sha",
-      },
+      overrides: { outputMode: "compact", harness: "claude-code", refPin: "sha" },
     });
 
     assert.match(
@@ -101,10 +92,7 @@ describe("prompt assembly", () => {
 
     const autoOut = assemble(item, {
       overridesOn: true,
-      overrides: {
-        outputMode: "compact",
-        harness: "auto",
-      },
+      overrides: { outputMode: "compact", harness: "auto" },
     });
     assert.match(
       autoOut.text,
@@ -124,11 +112,7 @@ describe("prompt assembly", () => {
         body: "- Custom override bullet",
       },
       overridesOn: true,
-      overrides: {
-        outputMode: "inline",
-        harness: "codex",
-        voiceSteOn: true,
-      },
+      overrides: { outputMode: "inline", harness: "codex", voiceSteOn: true },
     });
 
     assert.match(out.text, /## Harness adapter \(codex\)/);
@@ -253,12 +237,8 @@ describe("prompt assembly", () => {
         contextLoading: "exhaustive",
         defaultScope: "src/billing/",
       },
-      overrides: {
-        outputMode: "task-only",
-      },
-      paramValues: {
-        [general.slug]: { TASK_BRIEF: "Audit invoice reconciliation invariants." },
-      },
+      overrides: { outputMode: "task-only" },
+      paramValues: { [general.slug]: { TASK_BRIEF: "Audit invoice reconciliation invariants." } },
     });
 
     assert.match(out.text, /- `DELIVERY_MODE`: `read-only`/);
@@ -277,9 +257,7 @@ describe("prompt assembly", () => {
         builtin: false,
         deliveryMode: "read-only",
       },
-      paramValues: {
-        "drain-repository-backlog": { DELIVERY_MODE: "end-to-end" },
-      },
+      paramValues: { "drain-repository-backlog": { DELIVERY_MODE: "end-to-end" } },
     });
 
     assert.equal(out.effective.deliveryMode, "end-to-end");
@@ -383,10 +361,7 @@ describe("prompt assembly", () => {
     };
 
     const inlineOut = assemble(item, {
-      overrides: {
-        outputMode: "inline",
-        vocabs: ["typography"],
-      },
+      overrides: { outputMode: "inline", vocabs: ["typography"] },
       vocabDocs: [typography],
     });
     const taskPos = inlineOut.text.indexOf("## Task");
@@ -395,11 +370,7 @@ describe("prompt assembly", () => {
     assert.match(inlineOut.text, /### Typography\n\n#### Letterform Anatomy/);
 
     const compactOut = assemble(item, {
-      overrides: {
-        outputMode: "compact",
-        refPin: "sha",
-        vocabs: ["typography", "local-billing"],
-      },
+      overrides: { outputMode: "compact", refPin: "sha", vocabs: ["typography", "local-billing"] },
       vocabDocs: [typography, localVocab],
     });
     assert.match(
@@ -441,18 +412,12 @@ describe("prompt assembly", () => {
 
     const taskOnlyExplicit = assemble(item, {
       profile: profileWithVocab,
-      overrides: {
-        outputMode: "task-only",
-        vocabs: ["typography"],
-      },
+      overrides: { outputMode: "task-only", vocabs: ["typography"] },
     });
     assert.match(taskOnlyExplicit.text, /## Domain Vocabulary/);
     assert.match(taskOnlyExplicit.text, /### Typography/);
 
-    const taskOnlyProfile = {
-      ...profileWithVocab,
-      outputMode: "task-only",
-    };
+    const taskOnlyProfile = { ...profileWithVocab, outputMode: "task-only" };
     const taskOnlyDefault = assemble(item, { profile: taskOnlyProfile });
     assert.equal(taskOnlyDefault.effective.isModifiedFromProfile, false);
     assert.doesNotMatch(taskOnlyDefault.text, /## Domain Vocabulary/);
@@ -524,10 +489,7 @@ describe("prompt assembly", () => {
 
   test("emits stage modules and Stage Context in Compact URLs mode", () => {
     const out = assemble(createGeneralSessionItem(manifest), {
-      overrides: {
-        outputMode: "compact",
-        lifecycleStage: "design",
-      },
+      overrides: { outputMode: "compact", lifecycleStage: "design" },
     });
     assert.match(out.text, /- Stage module: .*\/prompts\/references\/architecture-and-design\.md/);
     assert.match(out.text, /- Stage module: .*\/prompts\/references\/code-craft\.md/);
@@ -606,11 +568,7 @@ describe("prompt assembly", () => {
 
   test("suppresses stage modules and Stage Context when wrapperOn is false", () => {
     const out = assemble(createGeneralSessionItem(manifest), {
-      overrides: {
-        outputMode: "compact",
-        wrapperOn: false,
-        lifecycleStage: "implement",
-      },
+      overrides: { outputMode: "compact", wrapperOn: false, lifecycleStage: "implement" },
     });
     assert.doesNotMatch(out.text, /- Stage module:/);
     assert.doesNotMatch(out.text, /## Stage Context/);
@@ -631,10 +589,7 @@ describe("prompt assembly", () => {
     assert.deepEqual(taskOnlyActive, []);
 
     const taskOnlyOut = assemble(general, {
-      overrides: {
-        outputMode: "task-only",
-        lifecycleStage: "implement",
-      },
+      overrides: { outputMode: "task-only", lifecycleStage: "implement" },
     });
     assert.match(taskOnlyOut.text, /Stage 3: Implement/);
   });
@@ -645,9 +600,7 @@ describe("prompt assembly", () => {
     assert.equal(byStage.effective.isModifiedFromProfile, true);
 
     const byCustom = assemble(general, {
-      overrides: {
-        customRuleRefs: ["prompts/references/code-craft.md"],
-      },
+      overrides: { customRuleRefs: ["prompts/references/code-craft.md"] },
     });
     assert.equal(byCustom.effective.isModifiedFromProfile, true);
   });

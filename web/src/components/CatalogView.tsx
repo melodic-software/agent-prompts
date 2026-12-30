@@ -121,14 +121,7 @@ export function CatalogView(props: CatalogViewProps) {
   const { copiedKey, markCopied } = useCopiedKey();
 
   const filtered = useMemo(
-    () =>
-      filterAndSortPrompts({
-        prompts,
-        search,
-        category,
-        sort,
-        pinned,
-      }),
+    () => filterAndSortPrompts({ prompts, search, category, sort, pinned }),
     [prompts, search, category, sort, pinned],
   );
   const categories = useMemo(() => getCategories(prompts, pinned), [prompts, pinned]);

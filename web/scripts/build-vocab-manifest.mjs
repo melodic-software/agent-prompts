@@ -45,11 +45,7 @@ function extractLinkedSliceRefs(cell) {
   const refs = [];
   for (const match of (cell ?? "").matchAll(LINKED_SLICE_RE)) {
     if (match[2] && match[3]) {
-      refs.push({
-        hasParentPrefix: Boolean(match[1]),
-        domainSlug: match[2],
-        slug: match[3],
-      });
+      refs.push({ hasParentPrefix: Boolean(match[1]), domainSlug: match[2], slug: match[3] });
     }
   }
   return refs;
@@ -90,13 +86,7 @@ function parseRootDomainRow(line) {
     );
   }
   const slug = fiveColLink[2];
-  return {
-    slug,
-    title: cols[0],
-    family,
-    familySlug: slugifyId(family),
-    summary: cols[4],
-  };
+  return { slug, title: cols[0], family, familySlug: slugifyId(family), summary: cols[4] };
 }
 
 export function parseRootVocabularyReadme(readmeContent) {
@@ -152,16 +142,7 @@ function parseFlowStageRow(line) {
   const linkedRefs = extractLinkedSliceRefs(cols[3]);
   const exitGate = cols[4];
   if (!name || slugs.length === 0) return null;
-  return {
-    order,
-    name,
-    isPrevis: order === 1,
-    goal,
-    roles,
-    slugs,
-    exitGate,
-    linkedRefs,
-  };
+  return { order, name, isPrevis: order === 1, goal, roles, slugs, exitGate, linkedRefs };
 }
 
 function finalizeParsedFlow(draft) {
@@ -209,12 +190,7 @@ function parseFlowIndexRow(line) {
     );
   }
   const id = linkMatch[2];
-  return {
-    id,
-    name,
-    file: `${id}.md`,
-    path: `${FLOWS_DIR_REL}/${id}.md`,
-  };
+  return { id, name, file: `${id}.md`, path: `${FLOWS_DIR_REL}/${id}.md` };
 }
 
 export function parseVocabFlowIndex(content) {
@@ -315,10 +291,7 @@ export function buildVocabFlows(ctx) {
   }
 
   return indexEntries.map((entry) => {
-    const parsed = parseVocabFlowFile(ctx.readText(entry.path), {
-      id: entry.id,
-      path: entry.path,
-    });
+    const parsed = parseVocabFlowFile(ctx.readText(entry.path), { id: entry.id, path: entry.path });
     if (parsed.name !== entry.name) {
       throw new Error(
         `Flow "${entry.id}" H1 "${parsed.name}" does not match ${FLOWS_INDEX_REL} label "${entry.name}"`,

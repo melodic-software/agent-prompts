@@ -467,10 +467,7 @@ function provisionInstructionTree(instructionsFile, workspace) {
   if (!existsSync(destDir)) {
     cpSync(sourceDir, destDir, { recursive: true });
   }
-  return {
-    topName,
-    instructionsPath: join(destDir, basename(absFile)),
-  };
+  return { topName, instructionsPath: join(destDir, basename(absFile)) };
 }
 
 function provisionSingleInstructionFile(absFile, workspace) {
