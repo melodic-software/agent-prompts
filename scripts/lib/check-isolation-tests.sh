@@ -216,15 +216,21 @@ EOF
     "org-specific tool or config reference in portable prompt.*Fix:" \
     --prompts-dir "$dir/prompts"
 
-  dir="$(run_case_dir q1-cloud-delegate-standalone-backtick-fail)"
-  printf '\nOffload batches via %s.\n' "\`cloud-delegate\`" >>"$dir/prompts/references/guide.md"
-  assert_fail_match "standalone backticked cloud-delegate before period fails" \
+  dir="$(run_case_dir q1-cloud-agent-standalone-backtick-fail)"
+  printf '\nOffload batches via %s.\n' "\`cloud-agent\`" >>"$dir/prompts/references/guide.md"
+  assert_fail_match "standalone backticked cloud-agent before period fails" \
     "org-specific tool or config reference in portable prompt.*Fix:" \
     --prompts-dir "$dir/prompts"
 
-  dir="$(run_case_dir q1-cloud-delegate-standalone-space-fail)"
-  printf '\nUse %s for remote work.\n' "\`cloud-delegate\`" >>"$dir/prompts/references/guide.md"
-  assert_fail_match "standalone backticked cloud-delegate before space fails" \
+  dir="$(run_case_dir q1-cloud-agent-standalone-space-fail)"
+  printf '\nUse %s for remote work.\n' "\`cloud-agent\`" >>"$dir/prompts/references/guide.md"
+  assert_fail_match "standalone backticked cloud-agent before space fails" \
+    "org-specific tool or config reference in portable prompt.*Fix:" \
+    --prompts-dir "$dir/prompts"
+
+  dir="$(run_case_dir q1-github-wait-standalone-fail)"
+  printf '\nWait with %s.\n' "\`github-wait\`" >>"$dir/prompts/references/guide.md"
+  assert_fail_match "standalone backticked github-wait fails" \
     "org-specific tool or config reference in portable prompt.*Fix:" \
     --prompts-dir "$dir/prompts"
 
@@ -242,13 +248,13 @@ EOF
 
   dir="$(run_case_dir q1-card-filename-pass)"
   add_cards_fixture "$dir"
-  cat >"$dir/prompts/cards/cloud-delegate.md" <<'EOF'
+  cat >"$dir/prompts/cards/cloud-agent.md" <<'EOF'
 Keep local sessions thin and offload non-interactive work:
 
 - Dispatch bounded remote runs through the configured delegation seam.
 EOF
-  printf '| %s | [cloud-delegate.md](cloud-delegate.md) | Cloud delegation | Offload non-interactive work | [ROOT.md](../ROOT.md) |\n' "\`Anytime\`" >>"$dir/prompts/cards/README.md"
-  assert_pass "card filename cloud-delegate.md in cards/README.md does not false-positive Q1 check" \
+  printf '| %s | [cloud-agent.md](cloud-agent.md) | Cloud delegation | Offload non-interactive work | [ROOT.md](../ROOT.md) |\n' "\`Anytime\`" >>"$dir/prompts/cards/README.md"
+  assert_pass "card filename cloud-agent.md in cards/README.md does not false-positive Q1 check" \
     --prompts-dir "$dir/prompts"
 }
 
