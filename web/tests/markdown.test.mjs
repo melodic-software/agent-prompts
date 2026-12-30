@@ -254,7 +254,7 @@ describe("markdown rendering", () => {
       "<script>alert(1)</script> [bad](javascript:alert(1)) [ok](https://example.com)",
     );
 
-    assert.doesNotMatch(html, /<script>/);
+    assert.doesNotMatch(html, /<script/i);
     assert.match(html, /&lt;script&gt;alert\(1\)&lt;\/script&gt;/);
     assert.doesNotMatch(html, /href="javascript:/);
     assert.match(html, /\[bad\]\(javascript:alert\(1\)\)/);
