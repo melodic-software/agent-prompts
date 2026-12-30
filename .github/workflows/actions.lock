@@ -29,6 +29,7 @@ workflows:
         - 'actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346'
         - 'actions/setup-node@v7'
         - 'actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf'
+        - 'melodic-software/ci-workflows@main'
 dependencies:
     'actions/checkout@v7':
         ref: 'v7'
@@ -69,7 +70,7 @@ dependencies:
             - 'actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a'
     'melodic-software/ci-workflows@main':
         ref: 'main'
-        commit: 'sha1-f61bc3030196fabb71820c047b25eba38a7a61f5'
+        commit: 'sha1-15086564356ce1fb8b2012bc8589f25a6379cf63'
         owner_id: 58273638
         repo_id: 1277198087
         uses:
