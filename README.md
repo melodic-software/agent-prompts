@@ -36,6 +36,12 @@ Copy or submodule `prompts/` into your project and point your repository instruc
 - Live behavioral evals: `node evals/runner.mjs --help`
 - Browser smoke tests (after `npm ci` and `npx playwright-core install --no-shell chromium`): `npm --workspace web run test:browser` (see [web/browser-tests/page.test.mjs](web/browser-tests/page.test.mjs) for optional env overrides)
 
+The type check and `npm run build` read [shared files](https://github.com/melodic-software/standards/blob/main/components/shared-files/README.md) that `shared-files.json` lists. `scripts/pre-pr-check.sh` fetches them. Alone, in a POSIX shell after `lefthook install`:
+
+```bash
+node "${STANDARDS_DIR:-$(git rev-parse --git-path info/lefthook-remotes/standards-main)}/components/shared-files/fetch-shared-files.mjs"
+```
+
 Shared terms live in [GLOSSARY.md](GLOSSARY.md).
 
 ## License

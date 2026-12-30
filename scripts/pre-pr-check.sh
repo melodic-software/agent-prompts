@@ -36,6 +36,7 @@ python3 -m unittest tests/test_mine_prompts.py
 
 if [[ -d node_modules ]] && command -v npm >/dev/null 2>&1; then
   export NO_UPDATE_NOTIFIER=1 NPM_CONFIG_UPDATE_NOTIFIER=false
+  node "${STANDARDS_DIR:-$(git rev-parse --git-path info/lefthook-remotes/standards-main)}/components/shared-files/fetch-shared-files.mjs"
   npm run typecheck
   npm --workspace web run test
   npm --workspace cli run test
