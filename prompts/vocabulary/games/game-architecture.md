@@ -56,6 +56,7 @@
 
 - Engine-core vs. game-specific dependency decoupling (one-way, acyclic imports; proof: the shared part builds with every game folder absent, and a wrong import fails)
 - Engine vs. shared core vs. genre layer vs. game code (one way to layer: any game, own rule-free parts, similar games, one title; place a part as low as it fits)
+- Game engine vs. rendering library (usually also covers physics, audio, input, and assets, often with an editor, vs. only draws, such as three.js, so the game adds the rest)
 - Genre-specific vs. general engine (most engines lean toward the games they were built for; before adopting one, try the new game's riskiest needs in it)
 - Extension point (a documented place where a package adds something without editing the base, which never names it; build each at its first real use)
 - Optional feature module / game feature plugin (code, content, and data of one feature, switched as a unit; the game runs without it and says so if a save needs it)
