@@ -48,11 +48,13 @@ Every file under `prompts/` (`ROOT.md`, `README.md`, `cards/`, `references/`, `v
 
 ## Local Validation
 
-Run the read-only pre-PR wrapper from the repository root before opening a pull request. It is the `checks.prePrCommand` in `automation.json` and runs shell syntax, JSON, the validator and both test suites, the eval tests, and the prompt-miner unit tests (needs `python3`); it skips (with a `SKIP:` notice on stderr) the workspace typecheck and web/CLI tests when `node_modules` or `npm` is absent:
+Run the read-only pre-PR wrapper from the repository root before opening a pull request. It is the `checks.prePrCommand` in `automation.json` and runs the validator and both test suites, the eval tests, and the prompt-miner unit tests (needs `python3`); it skips (with a `SKIP:` notice on stderr) the workspace typecheck and web/CLI tests when `node_modules` or `npm` is absent:
 
 ```bash
 bash scripts/pre-pr-check.sh
 ```
+
+It does not check the syntax of shell and JSON files. The Git hooks do that after `lefthook install`, and so does CI.
 
 The wrapper runs these standalone commands, which can also be run individually:
 
