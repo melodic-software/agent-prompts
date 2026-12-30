@@ -54,7 +54,7 @@ Run the read-only pre-PR wrapper from the repository root before opening a pull 
 bash scripts/pre-pr-check.sh
 ```
 
-In a new clone, first run `npm ci` and `lefthook run shared-files`. The second command installs the Git hooks and fetches the compiler settings that `shared-files.json` lists; the type check needs them. The hooks and CI check the syntax of shell and JSON files.
+It does not check the syntax of shell and JSON files. The Git hooks do that after `lefthook install`, and so does CI.
 
 The wrapper runs these standalone commands, which can also be run individually:
 

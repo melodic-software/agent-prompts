@@ -48,8 +48,6 @@ jobs:
         uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6.0.0
       - name: Install workspace dependencies
         run: npm ci --ignore-scripts --no-audit --no-fund
-      - name: Fetch shared files
-        uses: melodic-software/ci-workflows/.github/actions/download-shared-files@main
       - name: Build static composer site
         env:
           VITE_BASE_PATH: /agent-prompts/

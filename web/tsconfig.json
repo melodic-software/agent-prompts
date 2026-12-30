@@ -1,5 +1,5 @@
 {
-  "extends": "../.shared-files/standards/components/tsconfig/tsconfig.json",
+  "extends": "../.github/standards/tsconfig/tsconfig.json",
   "compilerOptions": {
     "target": "ES2023",
     "lib": ["ES2023", "DOM", "DOM.Iterable"],
