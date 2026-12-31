@@ -34,6 +34,8 @@ export type AppWindow =
 
 export interface Place {
   readonly hash: string;
+  /** The place in the history of this tab. A window shares the one of its page. */
+  readonly at: number;
   /** Counts the changes of the page, also when the same address is opened again. */
   readonly visit: number;
   readonly cause: "load" | "link" | "press" | "back";
@@ -55,35 +57,38 @@ export interface GoOptions {
 
 interface Entry {
   readonly ownEntry: true;
+  readonly place: number;
   readonly window?: AppWindow;
 }
 
 const PLACES_KEY = "agent_prompts_places_v1";
-const OWN_ENTRY: Entry = { ownEntry: true };
 const START_ADDRESSES = new Map(
   Object.entries(TAB_STARTS).map(([tab, route]) => [href(route), tab as Tab]),
 );
 const NAMES_A_PLACE = /[?&](section|stage)=|^#\/cards\/./;
 
+const entryOf = (place: number): Entry => ({ ownEntry: true, place });
 const readEntry = (state: unknown): Partial<Entry> => (isRecord(state) ? state : {});
 
 const isAddress = (hash: string): boolean => /^#?$|^#\//.test(hash);
 
 function readPlaces() {
   const raw = readSessionJson(PLACES_KEY);
-  const { scroll, last } = isRecord(raw) ? raw : {};
+  const { scroll, leftAt, last } = isRecord(raw) ? raw : {};
+  const toTop = (top: unknown) => (typeof top === "number" ? top : 0);
   return {
-    scroll: mapRecord(scroll, (top) => (typeof top === "number" ? top : 0)),
+    scroll: mapRecord(scroll, toTop),
+    leftAt: mapRecord(leftAt, toTop),
     last: mapRecord(last, (address) => (typeof address === "string" ? address : "")),
   };
 }
 
 /**
  * Which page is open. The address is the only thing that says it; the history of the browser keeps the windows, and
- * this tab keeps how far each page was scrolled.
+ * this tab keeps how far each address and each place in the history was scrolled, and where each part was left.
  */
 export function createNavigation() {
-  const { scroll, last } = readPlaces();
+  const { scroll, leftAt, last } = readPlaces();
   const listeners = new Set<() => void>();
   let openTab: Tab | null = null;
   let isClosing = false;
@@ -92,15 +97,20 @@ export function createNavigation() {
 
   function readFirstPlace(): Place {
     const { hash = "" } = window.location;
-    const { ownEntry = false, window: left } = readEntry(window.history.state);
-    if (left) window.history.replaceState(OWN_ENTRY, "", hash);
+    const {
+      ownEntry = false,
+      place: at = Date.now(),
+      window: left,
+    } = readEntry(window.history.state);
+    if (left) window.history.replaceState(entryOf(at), "", hash);
     return {
       hash: isAddress(hash) ? hash : "",
+      at,
       visit: 1,
       cause: "load",
       isForeign: !ownEntry,
       isSearchHit: false,
-      scroll: ownEntry ? (scroll[withoutSection(hash)] ?? null) : null,
+      scroll: ownEntry ? (scroll[at] ?? null) : null,
       notice: null,
       window: null,
     };
@@ -111,7 +121,7 @@ export function createNavigation() {
     for (const listener of listeners) listener();
   }
 
-  function visit(hash: string, next: Pick<Place, "cause"> & Partial<Place>): void {
+  function visit(hash: string, next: Pick<Place, "cause" | "at"> & Partial<Place>): void {
     show({
       isForeign: false,
       isSearchHit: false,
@@ -125,19 +135,20 @@ export function createNavigation() {
   }
 
   function savePlaces(): void {
-    scroll[withoutSection(place.hash)] = Math.round(window.scrollY ?? 0);
-    writeSessionJson(PLACES_KEY, { scroll, last });
+    const top = Math.round(window.scrollY ?? 0);
+    scroll[place.hash] = top;
+    scroll[place.at] = top;
+    if (openTab) leftAt[openTab] = top;
+    writeSessionJson(PLACES_KEY, { scroll, leftAt, last });
   }
 
   function findScroll(target: string): number | null {
     const tab = START_ADDRESSES.get(target);
-    const isReturn =
-      openTab !== null &&
-      Object.entries(last).some(([name, address]) => name !== openTab && address === target);
     if (target === "#/" || (tab !== undefined && tab === openTab)) return 0;
-    return NAMES_A_PLACE.test(target) && !isReturn
-      ? null
-      : (scroll[withoutSection(target)] ?? null);
+    const [returnsTo] =
+      Object.entries(last).find(([name, address]) => name !== openTab && address === target) ?? [];
+    if (openTab && returnsTo) return leftAt[returnsTo] ?? null;
+    return NAMES_A_PLACE.test(target) ? null : (scroll[target] ?? null);
   }
 
   function go(target: string, options: GoOptions = {}): void {
@@ -148,10 +159,12 @@ export function createNavigation() {
       return;
     }
     savePlaces();
-    if (replace || place.window || target === place.hash) {
-      window.history.replaceState(OWN_ENTRY, "", target);
-    } else window.history.pushState(OWN_ENTRY, "", target);
+    const staysInPlace = replace || target === place.hash;
+    const at = staysInPlace ? place.at : place.at + 1;
+    if (staysInPlace || place.window) window.history.replaceState(entryOf(at), "", target);
+    else window.history.pushState(entryOf(at), "", target);
     visit(target, {
+      at,
       cause: "press",
       isSearchHit,
       scroll: isSearchHit ? null : findScroll(target),
@@ -163,7 +176,7 @@ export function createNavigation() {
       waiting.push(() => openWindow(next));
       return;
     }
-    const entry: Entry = { ...OWN_ENTRY, window: next };
+    const entry: Entry = { ...entryOf(place.at), window: next };
     if (place.window) window.history.replaceState(entry, "", place.hash);
     else window.history.pushState(entry, "", place.hash);
     show({ window: next });
@@ -178,18 +191,23 @@ export function createNavigation() {
 
   function onPopState(): void {
     const { hash } = window.location;
-    const { ownEntry = false, window: opened = null } = readEntry(window.history.state);
+    const {
+      ownEntry = false,
+      place: at = place.at + 1,
+      window: opened = null,
+    } = readEntry(window.history.state);
     isClosing = false;
     if (!isAddress(hash)) {
-      window.history.replaceState(OWN_ENTRY, "", place.hash);
+      window.history.replaceState(entryOf(place.at), "", place.hash);
       focusFragment(hash);
-    } else if (hash === place.hash) show({ window: opened });
+    } else if (hash === place.hash && at === place.at) show({ window: opened });
     else {
       savePlaces();
       visit(hash, {
+        at,
         cause: ownEntry ? "back" : "link",
         isForeign: !ownEntry,
-        scroll: ownEntry ? (scroll[withoutSection(hash)] ?? null) : null,
+        scroll: ownEntry ? (scroll[at] ?? null) : null,
         window: opened,
       });
     }
@@ -240,7 +258,7 @@ export function createNavigation() {
       openTab = tabOf(route);
       last[openTab] = withoutSection(hash);
       const { state } = window.history;
-      window.history.replaceState({ ...readEntry(state), ...OWN_ENTRY }, "", hash);
+      window.history.replaceState({ ...readEntry(state), ...entryOf(place.at) }, "", hash);
       show({ hash, notice, isForeign: false });
     },
     lastPlaceIn: (tab: Tab): string | null => last[tab] || null,
