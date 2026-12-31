@@ -3,12 +3,10 @@ import type { VocabDomain } from "../domain/types.ts";
 import { manifest } from "../library.ts";
 import { categoryLook, domainLook, familyLook, KIND, type Look, textLook } from "../look/look.ts";
 
-/** One layer around a page: a step up. */
-export interface Layer {
+interface Layer {
   readonly label: string;
   readonly route: AppRoute;
   readonly look: Look;
-  /** Colors of what is inside, for a layer without a color of its own. */
   readonly hues?: readonly string[];
 }
 

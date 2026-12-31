@@ -5,6 +5,8 @@ import { resolveFlowStageSlugs, resolveVocabDocs } from "../domain/vocabulary.ts
 import { useApp } from "../frame/AppContext.tsx";
 import { PageHead } from "../frame/PageHead.tsx";
 import { manifest } from "../library.ts";
+import { Icon } from "../look/Icon.tsx";
+import { stageLook } from "../look/look.ts";
 import { AllOfThem, ListRows, ListsBar } from "./ListRows.tsx";
 
 type FlowsRoute = Extract<AppRoute, { readonly kind: "vocab-flows" }>;
@@ -44,13 +46,15 @@ interface StageProps {
 function Stage({ flow, stage, modifiers }: StageProps) {
   const { vocab } = useApp();
   const { order, name, goal, roles, exitGate } = stage;
+  const { hue, icon } = stageLook(order);
   const docs = resolveVocabDocs(
     vocab.allVocabs,
     resolveFlowStageSlugs(flow, stage, new Set(modifiers)),
   );
   return (
-    <section className="list-group flow-stage" data-stage={order}>
+    <section className="list-group flow-stage" data-stage={order} data-hue={hue}>
       <h2>
+        <Icon name={icon} />
         {order} {name}
       </h2>
       <p>{goal}</p>

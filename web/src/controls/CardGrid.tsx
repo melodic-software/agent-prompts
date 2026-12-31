@@ -2,6 +2,8 @@ import { groupCardsByStage } from "../domain/cards.ts";
 import type { PromptCard } from "../domain/types.ts";
 import { useApp } from "../frame/AppContext.tsx";
 import { manifest } from "../library.ts";
+import { Icon } from "../look/Icon.tsx";
+import { cardStageLook } from "../look/look.ts";
 import { Row } from "./Row.tsx";
 
 type Stage = ReturnType<typeof groupCardsByStage>[number];
@@ -34,24 +36,20 @@ export function CardGrid({ withCopy, openCard = null }: CardGridProps) {
       isOpen={openCard === slug}
       onSwitch={() => cards.toggleSelect(slug)}
       {...(withCopy
-        ? {
-            copy: {
-              kind: "extras",
-              task: "",
-              lists: [],
-              cards: [slug],
-              ownRules: false,
-            },
-          }
+        ? { copy: { kind: "extras", task: "", lists: [], cards: [slug], ownRules: false } }
         : {})}
     />
   );
   const section = ({ stage, cards: rows }: Stage) => {
     const half = Math.ceil(rows.length / 2);
     const isSplit = stage === ANYTIME[0]?.stage;
+    const { hue, icon } = cardStageLook(stage);
     return (
-      <section key={stage} data-stage={stage}>
-        <Heading>{stageName(stage)}</Heading>
+      <section key={stage} data-stage={stage} data-hue={hue}>
+        <Heading>
+          <Icon name={icon} />
+          {stageName(stage)}
+        </Heading>
         {isSplit ? (
           <div className="card-halves">
             <div>{rows.slice(0, half).map(row)}</div>
