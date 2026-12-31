@@ -1,5 +1,4 @@
 import { VOCAB_SCOPES } from "../taxonomy.ts";
-import type { ListFilter } from "./addresses.ts";
 import type { VocabDoc, VocabPreset } from "./types.ts";
 
 export const CANONICAL_VOCAB_SCOPES: readonly string[] = VOCAB_SCOPES;
@@ -84,10 +83,7 @@ export function getRelatedVocabs(
   docs: readonly VocabDoc[],
   graph: ReadonlyMap<string, ReadonlySet<string>>,
   vocabBySlug?: ReadonlyMap<string, VocabDoc>,
-): {
-  readonly sameDomain: readonly VocabDoc[];
-  readonly crossDomain: readonly VocabDoc[];
-} {
+): { readonly sameDomain: readonly VocabDoc[]; readonly crossDomain: readonly VocabDoc[] } {
   const bySlug = vocabBySlug ?? new Map(docs.map((d) => [d.slug, d]));
   const source = bySlug.get(slug);
   const neighborSlugs = graph.get(slug);
@@ -108,20 +104,10 @@ export function getRelatedVocabs(
   return { sameDomain, crossDomain };
 }
 
-/** True for a list that an address with filters asks for. */
-export const matchesListFilter = (doc: VocabDoc, filter: ListFilter): boolean =>
-  (!filter.domain || doc.domainSlug === filter.domain) &&
-  (!filter.family || doc.familySlug === filter.family) &&
-  (!filter.scope || doc.scope.includes(filter.scope)) &&
-  (!filter.universal || doc.scope.includes("Universal"));
-
 export function parseSlugListInput(
   raw: string,
   docs: readonly VocabDoc[],
-): {
-  readonly matched: readonly VocabDoc[];
-  readonly unknown: readonly string[];
-} {
+): { readonly matched: readonly VocabDoc[]; readonly unknown: readonly string[] } {
   const bySlug = new Map(docs.map((d) => [d.slug.toLowerCase(), d]));
   const tokens = raw
     .split(/[\s,;]+/)

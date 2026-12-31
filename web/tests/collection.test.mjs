@@ -26,7 +26,6 @@ import {
   toPresetEntries,
 } from "../src/domain/collectionVocabulary.ts";
 import { describeChosen, describeMiss, describeResult } from "../src/domain/collectionWords.ts";
-import { matchesListFilter } from "../src/domain/vocabulary.ts";
 import { findVocab, makeLocalVocab, manifest } from "./support.mjs";
 
 const COLLECTIONS = {
@@ -65,6 +64,12 @@ function randomFilters(name, { roll, pick }) {
   }
   return filters;
 }
+
+const fits = (doc, { domain, family, scope, universal }) =>
+  (!domain || doc.domainSlug === domain) &&
+  (!family || doc.familySlug === family) &&
+  (!scope || doc.scope.includes(scope)) &&
+  (!universal || doc.scope.includes("Universal"));
 
 describe("the order at the start", () => {
   test("presets stand from A to Z in one list, with the own ones among them", () => {
@@ -228,7 +233,7 @@ describe("filters", () => {
     for (const filter of [{ family }, { domain }, { scope: "Web" }, { scope: "Web", domain }]) {
       for (const asked of [filter, { ...filter, universal: true }]) {
         const { count } = show("lists", { filters: filtersOf(asked) });
-        const expected = manifest.vocabularies.filter((doc) => matchesListFilter(doc, asked));
+        const expected = manifest.vocabularies.filter((doc) => fits(doc, asked));
         assert.equal(count, expected.length, JSON.stringify(asked));
         assert.deepEqual(toListFilter(filtersOf(asked)), asked);
       }

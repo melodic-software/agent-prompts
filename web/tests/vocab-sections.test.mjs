@@ -6,8 +6,7 @@ import {
   parseVocabSections,
   splitTermGloss,
 } from "../src/domain/vocabSections.ts";
-import { matchesListFilter } from "../src/domain/vocabulary.ts";
-import { findVocab, makeLocalVocab, manifest } from "./support.mjs";
+import { findVocab, manifest } from "./support.mjs";
 
 describe("splitTermGloss", () => {
   test("splits trailing parenthetical gloss while preserving plain terms", () => {
@@ -175,21 +174,4 @@ test("parseVocabSections keeps ids unique when a heading matches a numbered dupl
     );
   assert.deepEqual(idsFor(["Foo", "Foo", "Foo 1"]), ["foo", "foo-1", "foo-1-1"]);
   assert.deepEqual(idsFor(["Foo 1", "Foo", "Foo", "Foo"]), ["foo-1", "foo", "foo-2", "foo-3"]);
-});
-
-test("an address with filters shows the lists that fit all of them, own ones too", () => {
-  const own = makeLocalVocab({ slug: "local-universal", scope: ["Universal", "Local"] });
-  const docs = [...manifest.vocabularies, own];
-  const shown = (filter) => docs.filter((doc) => matchesListFilter(doc, filter));
-  assert.equal(shown({}).length, docs.length);
-  const family = shown({ family: "product-experience" });
-  assert.ok(family.length > 0 && family.every((doc) => doc.familySlug === "product-experience"));
-  const universal = shown({ universal: true });
-  assert.ok(universal.includes(own));
-  const both = shown({ family: "product-experience", universal: true });
-  assert.ok(both.length > 0 && both.length < universal.length);
-  assert.ok(both.every((doc) => family.includes(doc) && universal.includes(doc)));
-  const web = shown({ domain: "design", scope: "Web" });
-  assert.ok(web.length > 0);
-  assert.ok(web.every((doc) => doc.domainSlug === "design" && doc.scope.includes("Web")));
 });

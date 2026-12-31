@@ -8,7 +8,6 @@ export {
   extractPreviewTerms,
   getRelatedVocabs,
   LEGACY_VOCAB_SLUG_ALIASES,
-  matchesListFilter,
   migrateVocabSlugs,
   parseSlugListInput,
   presetMatchesDomain,
@@ -213,10 +212,5 @@ export function extractVocabMetadata(content: string): {
     }
   }
 
-  return {
-    headings,
-    termCount,
-    lines: splitLines.length,
-    bytes: countUtf8Bytes(normalized),
-  };
+  return { headings, termCount, lines: splitLines.length, bytes: countUtf8Bytes(normalized) };
 }
