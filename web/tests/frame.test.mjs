@@ -51,8 +51,8 @@ describe("the bar", () => {
   test("names what is on, on every page that can take it", async () => {
     const page = await open("#/cards");
     await page.change(({ cards }) => cards.toggleSelect("ground-truth"));
-    assert.match(page.bar(), /Without a prompt.*Empirical grounding.*Copy without prompt/);
-    assert.match(page.bar(), /Go to a prompt/);
+    assert.match(page.bar(), /For a running session.*Empirical grounding.*Copy without prompt/);
+    assert.match(page.bar(), /For a new one, choose a prompt/);
     await page.change(({ go }) => go({ kind: "prompt", slug: "audit-unbounded-queries" }));
     assert.match(page.bar(), /Audit Unbounded Queries.*Empirical grounding.*Copy prompt/);
   });
@@ -62,6 +62,6 @@ describe("the bar", () => {
     await page.change(({ cards }) => cards.toggleSelect("ground-truth"));
     assert.match(page.bar(), /Switched on “Empirical grounding” Undo/);
     await page.change(({ undoLastStep }) => undoLastStep());
-    assert.doesNotMatch(page.bar(), /Without a prompt/);
+    assert.doesNotMatch(page.bar(), /For a running session/);
   });
 });

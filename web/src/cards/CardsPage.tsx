@@ -10,7 +10,8 @@ type CardsRoute = Extract<AppRoute, { readonly kind: "cards" }>;
 export function CardsPage({ route }: { readonly route: CardsRoute }) {
   const { cards, lists, copyLink, tabHref } = useApp();
   const hasCards = cards.selectedSlugs.length > 0;
-  const isOn = hasCards || lists.on.length > 0;
+  const { included, lines } = cards.ownRules;
+  const isOn = hasCards || lists.on.length > 0 || (included && lines > 0);
   return (
     <>
       <PageHead
@@ -20,7 +21,7 @@ export function CardsPage({ route }: { readonly route: CardsRoute }) {
       />
       <CardGrid withCopy={true} openCard={route.card ?? null} />
       <Bar
-        name={isOn ? "Without a prompt" : null}
+        name={isOn ? "For a running session" : null}
         request={isOn ? { from: "extras", take: ["lists", "cards", "own-rules"] } : null}
         label="Copy without prompt"
         copyAs={
@@ -36,7 +37,7 @@ export function CardsPage({ route }: { readonly route: CardsRoute }) {
         }
       >
         <a className="text-button" href={tabHref("prompts")}>
-          Go to a prompt
+          For a new one, choose a prompt
         </a>
       </Bar>
     </>
