@@ -6,7 +6,6 @@ import type { Look } from "../look/look.ts";
 interface ListGroupProps {
   readonly hue: Look["hue"];
   readonly icon?: Look["icon"];
-  /** Without a name the group is only a panel. */
   readonly name?: string | undefined;
   readonly tools?: ReactNode;
   readonly children: ReactNode;

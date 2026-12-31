@@ -9,6 +9,11 @@ import { setupBrowser, titleOf } from "./browser.mjs";
 const START = { kind: "prompt", slug: GENERAL_SLUG };
 
 const waitForFocus = (locator) => locator.and(locator.page().locator(":focus")).waitFor();
+const getsFocus = (locator) =>
+  waitForFocus(locator).then(
+    () => true,
+    () => false,
+  );
 
 const { open } = setupBrowser();
 
@@ -56,7 +61,7 @@ describe("moving through the page", { concurrency: true }, () => {
       for (let stop = 0; stop <= index; stop += 1) await page.keyboard.press("Tab");
       await waitForFocus(page.getByRole("button", { name }));
       await page.keyboard.press("Enter");
-      await waitForFocus(target);
+      assert.equal(await getsFocus(target), true, name);
     }
   });
 
@@ -80,7 +85,7 @@ describe("moving through the page", { concurrency: true }, () => {
       await page.getByRole("dialog").waitFor();
       await page.keyboard.press("Escape");
       await page.getByRole("dialog").waitFor({ state: "detached" });
-      await waitForFocus(button);
+      assert.equal(await getsFocus(button), true, name);
     }
   });
 });
