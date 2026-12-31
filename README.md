@@ -34,7 +34,7 @@ Copy or submodule `prompts/` into your project and point your repository instruc
 - Pre-PR checks (prompts, vocabularies, evals, miner, and workspace tests when `node_modules` is present): `bash scripts/pre-pr-check.sh`
 - Validator options: `bash scripts/check-prompts.sh --help`
 - Live behavioral evals: `node evals/runner.mjs --help`
-- Browser smoke tests (after `npm ci` and `npx playwright-core install --no-shell chromium`): `npm --workspace web run test:browser` (see [web/browser-tests/page.test.mjs](web/browser-tests/page.test.mjs) for optional env overrides)
+- Browser smoke tests (after `npm ci` and `npx playwright-core install --no-shell chromium`): `npm --workspace web run test:browser` (see [web/browser-tests/browser.mjs](web/browser-tests/browser.mjs) for optional env overrides)
 
 The type check and `npm run build` read [shared files](https://github.com/melodic-software/standards/blob/main/components/shared-files/README.md) that `shared-files.json` lists. `scripts/pre-pr-check.sh` fetches them. Alone, in a POSIX shell after `lefthook install`:
 

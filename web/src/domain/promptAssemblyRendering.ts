@@ -37,11 +37,12 @@ export function renderParameterizedBody(item: PromptItem, param: (name: string) 
   const raw = item.promptMd ?? item.verbatimMd ?? "";
   if (!raw) return "";
 
-  if (item.kind === "workflow") {
-    const brief = param("TASK_BRIEF").trim();
-    return brief ? `${raw.trim()}\n\n## Task brief\n\n${brief}` : raw.trim();
-  }
+  const brief = param("TASK_BRIEF").trim();
+  const body = item.kind === "workflow" ? raw.trim() : fillParameters(raw, item, param);
+  return brief ? `${body}\n\n## Task brief\n\n${brief}` : body;
+}
 
+function fillParameters(raw: string, item: PromptItem, param: (name: string) => string): string {
   const valueMap = new Map(item.params.map(({ name }) => [name, param(name)]));
 
   const fill = (text: string) =>

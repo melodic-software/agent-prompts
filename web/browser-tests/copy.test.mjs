@@ -31,9 +31,7 @@ describe("Copy", () => {
     assert.ok(copied.includes(TASK));
   });
 
-  test("of a prompt from the library takes the typed task", {
-    todo: "the field takes the words, but only General session and the workflows copy them",
-  }, async (t) => {
+  test("of a prompt from the library takes the typed task", async (t) => {
     const page = await open(t, { kind: "prompt", slug: taskPrompt.slug });
     await page.getByLabel("Task for this session").fill(TASK);
     assert.ok((await pressCopy(page, "Copy prompt")).includes(TASK));

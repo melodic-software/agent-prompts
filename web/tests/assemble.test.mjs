@@ -31,6 +31,20 @@ function assemble(
 }
 
 describe("prompt assembly", () => {
+  test("every prompt takes the typed task once, in every form", () => {
+    const brief = "Look at the invoices first.";
+    const own = { ...manifest.prompts[0], slug: "local-own-1", isLocal: true };
+    for (const item of [...manifest.prompts, own, createGeneralSessionItem(manifest)]) {
+      const paramValues = { [item.slug]: { TASK_BRIEF: brief } };
+      for (const outputMode of ["compact", "inline", "task-only"]) {
+        const { text } = assemble(item, { overrides: { outputMode }, paramValues });
+        assert.equal(text.split(brief).length, 2, `${item.slug}, ${outputMode}`);
+        const without = assemble(item, { overrides: { outputMode } }).text;
+        assert.doesNotMatch(without, /^## Task brief$/m, `${item.slug}, ${outputMode}`);
+      }
+    }
+  });
+
   test("never asks a strictly read-only task to deliver changes", () => {
     const readOnly = manifest.prompts.filter((p) =>
       /^Perform a strictly read-only\b/mu.test(p.promptMd ?? ""),

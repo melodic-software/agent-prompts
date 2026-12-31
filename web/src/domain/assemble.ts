@@ -126,31 +126,30 @@ function appendCompactSources(lines: string[], ctx: AssemblyContext, base: strin
   }
 }
 
-function appendCompactParamsAndTask(lines: string[], ctx: AssemblyContext): void {
+function findCompactTask(ctx: AssemblyContext): readonly [heading: string, text: string] {
   const { item, effective, isOverrideSlot } = ctx;
+  if (item.kind === "general") return ["## Task", ctx.generalTask()];
+  if (item.isLocal) {
+    const isOverride = isOverrideSlot && effective.wrapperOn;
+    return [isOverride ? "## Local override" : "## Task", ctx.renderBody()];
+  }
+  const brief = ctx.param("TASK_BRIEF").trim();
+  return [item.kind === "workflow" ? "## Task" : "## Task brief", brief];
+}
+
+function appendCompactParamsAndTask(lines: string[], ctx: AssemblyContext): void {
+  const { item } = ctx;
   const customParams = item.params
     .filter((p) => !COMPACT_EXCLUDED_PARAMS.has(p.name))
-    .map((p) => ({
-      name: p.name,
-      default: p.default,
-      value: ctx.param(p.name),
-    }))
+    .map((p) => ({ name: p.name, default: p.default, value: ctx.param(p.name) }))
     .filter((p) => p.value !== p.default);
   if (customParams.length > 0) {
     lines.push("", "## Parameters", "");
     for (const p of customParams) lines.push(`- \`${p.name}\`: \`${p.value}\``);
   }
   if (ctx.stageContextBlock) lines.push("", ctx.stageContextBlock);
-  if (item.kind === "general") {
-    const taskBody = ctx.generalTask();
-    if (taskBody) lines.push("", "## Task", "", taskBody);
-  } else if (item.kind === "workflow") {
-    const brief = ctx.param("TASK_BRIEF").trim();
-    if (brief) lines.push("", "## Task", "", brief);
-  } else if (item.isLocal) {
-    const heading = isOverrideSlot && effective.wrapperOn ? "## Local override" : "## Task";
-    lines.push("", heading, "", ctx.renderBody());
-  }
+  const [heading, task] = findCompactTask(ctx);
+  if (task) lines.push("", heading, "", task);
 }
 
 function resolveCompactScope(ctx: AssemblyContext): string {
