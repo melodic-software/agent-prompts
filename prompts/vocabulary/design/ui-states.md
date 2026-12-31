@@ -21,6 +21,8 @@
 - Inert / background-blocked state (`inert` attribute, `[inert]` selector)
 - Target / fragment-highlighted state (`:target`)
 - Visited
+- Unread / new (a dot, a count, or bold text until the item has been seen)
+- Media playback state (playing, paused, seeking, buffering, stalled, muted)
 - Dragging / valid vs. invalid drop-target state
 - Pristine / untouched vs. touched / blurred field state
 - Pre-interaction vs. user-invalid / user-valid state (`:user-invalid`, `:user-valid`, `aria-invalid`)
@@ -31,6 +33,7 @@
 
 - Enabled
 - Disabled vs. focusable disabled (`aria-disabled` with discoverable rationale)
+- Disabled vs. hidden (can still become usable, so it stays in view vs. this person may not use it at all, so it is left out)
 - Read-only
 - Permission-gated (explaining access path)
 - Locked, archived, and deprecated
@@ -66,6 +69,7 @@
 ## Fault Recovery States
 
 - Field and group validation error state (`aria-invalid`, summary anchor cues)
+- Warning vs. error (something is wrong but work can go on vs. it failed or is blocked)
 - Partial batch failure
 - Degraded / fallback mode
 - Rate-limited / throttled

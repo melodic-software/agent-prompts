@@ -1,6 +1,6 @@
 # User Experience
 
-User research, information architecture, interaction flows, usability diagnostics, inclusive accessibility, behavioral psychology, ethical safeguards, and interface copy.
+User research, information architecture, interaction flows, interface components, collections of items, usability diagnostics, inclusive accessibility, behavioral psychology, ethical safeguards, and interface copy.
 
 ## Vocabulary Index
 
@@ -14,11 +14,13 @@ User research, information architecture, interaction flows, usability diagnostic
 
 | Title | File | Scope | Related | When to Load |
 | :--- | :--- | :--- | :--- | :--- |
-| Information Architecture | [information-architecture.md](information-architecture.md) | Universal, Web | `user-flows`, `user-research`, `usability`, `ux-psychology`, `layout`, `information-retrieval`, `ux-writing` | Taxonomies, content modeling, labeling, navigation, wayfinding, search ergonomics, faceted filtering, and findability UX |
+| Information Architecture | [information-architecture.md](information-architecture.md) | Universal, Web | `user-flows`, `user-research`, `usability`, `ux-psychology`, `layout`, `information-retrieval`, `ux-writing`, `collection-views` | Taxonomies, content modeling, labeling, navigation, wayfinding, search ergonomics, faceted filtering, and findability UX |
 | User Flows | [user-flows.md](user-flows.md) | Universal, Web | `information-architecture`, `forms`, `usability`, `ui-states` | Journeys, service blueprints, onboarding, branching paths, handoff continuity, confirmation safeguards, and recovery flows |
 | Usability | [usability.md](usability.md) | Universal | `user-research`, `ux-psychology`, `interaction`, `accessibility` | Heuristics, ISO interaction principles, human-error proofing, usability testing, severity rating, and usability metrics |
-| Interaction | [interaction.md](interaction.md) | Universal, Web | `usability`, `motion`, `ui-states`, `game-ui`, `accessibility`, `data-visualization`, `ai-interaction-design` | Affordances, direct manipulation, perceived responsiveness, multimodal pointer/touch ergonomics, and layered overlays |
-| Forms | [forms.md](forms.md) | Web | `user-flows`, `ui-states`, `ux-writing`, `accessibility`, `internationalization` | Form layout, labeling, input ergonomics, autofill, inline validation, error recovery, multi-step branching, and submission resilience |
+| Interaction | [interaction.md](interaction.md) | Universal, Web | `usability`, `motion`, `ui-states`, `game-ui`, `accessibility`, `data-visualization`, `ai-interaction-design`, `ui-components`, `collection-views` | Affordances, direct manipulation, perceived responsiveness, multimodal pointer/touch ergonomics, shortcuts and other accelerators, and layered overlays |
+| UI Components | [ui-components.md](ui-components.md) | Universal, Web | `interaction`, `forms`, `ui-states`, `design-systems`, `accessibility`, `layout`, `ux-writing`, `user-flows`, `collection-views` | Naming a part of the screen: navigation, menus and buttons, input controls, overlays, cards and tags, messages, tooltips, tours, and other help |
+| Collection Views | [collection-views.md](collection-views.md) | Universal, Web | `ui-components`, `information-architecture`, `interaction`, `ui-states`, `layout`, `user-flows`, `frontend-architecture`, `web-performance` | Lists, tables, boards, and feeds: sorting, grouping, filters, saved views, selection, bulk actions, columns, and return to the same place |
+| Forms | [forms.md](forms.md) | Web | `user-flows`, `ui-states`, `ux-writing`, `accessibility`, `internationalization`, `ui-components` | Form layout, labeling, input ergonomics, autofill, inline validation, error recovery, multi-step branching, and submission resilience |
 | AI Interaction Design | [ai-interaction-design.md](ai-interaction-design.md) | Universal, AI | `agent-engineering`, `ai-reliability`, `ux-writing`, `ui-states`, `interaction`, `ethical-design` | Generative UI, mixed-initiative agency, trust calibration, streaming and multimodal ergonomics, context scaffolds, and human-in-the-loop review |
 
 ### Inclusive Craft
