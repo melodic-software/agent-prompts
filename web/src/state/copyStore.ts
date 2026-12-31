@@ -1,7 +1,7 @@
 import { type CopyChoice, endSession } from "../domain/copyChoice.ts";
 import type { TickedTerms } from "../domain/types.ts";
 import type { TermsForm } from "../domain/vocabForm.ts";
-import { isRecord, nonEmptyStringArray } from "./storage.ts";
+import { isRecord, nonEmptyStringArray, saveIfPossible } from "./storage.ts";
 import {
   mapRecord,
   readList,
@@ -109,13 +109,7 @@ function readEntries(): readonly CopyEntry[] {
   }
 }
 
-function writeEntries(entries: readonly CopyEntry[]): void {
-  try {
-    localStorage.setItem(COPIES_KEY, JSON.stringify(entries));
-  } catch {
-    // Why: a full storage must not stop a copy. This tab still knows it.
-  }
-}
+const writeEntries = (entries: readonly CopyEntry[]) => saveIfPossible(COPIES_KEY, entries);
 
 /** The last copies, newest first. The browser keeps what was chosen, never the text and never words for one task. */
 export function createCopyStore() {

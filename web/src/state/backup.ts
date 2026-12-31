@@ -8,6 +8,7 @@ import {
   normalizeLocalPrompts,
   normalizeLocalVocabs,
   normalizeUniversalProfile,
+  saveIfPossible,
 } from "./storage.ts";
 
 const BACKUP_VERSION = 1;
@@ -103,11 +104,7 @@ export function readLastBackup(): LastBackup | null {
 }
 
 export function writeLastBackup(backup: LastBackup): void {
-  try {
-    localStorage.setItem(LAST_BACKUP_KEY, JSON.stringify(backup));
-  } catch {
-    // Why: the file is what counts. Without room for its date, only the date is not known later.
-  }
+  saveIfPossible(LAST_BACKUP_KEY, backup);
 }
 
 /** Asks the browser not to clear the data of this page when it runs out of room. */
@@ -126,7 +123,7 @@ export interface OwnPromptInput extends OwnTextInput {
   readonly category: string;
   readonly slot: string;
   /** The prompt that this one is a duplicate of: its fields keep their defaults and hints. */
-  readonly from?: string | undefined;
+  readonly from: string | null;
 }
 
 export interface OwnListInput extends OwnTextInput {
@@ -148,11 +145,7 @@ function listFields(body: string, known: readonly ParamSpec[]): readonly ParamSp
   const kept = known.filter(({ name }) => names.includes(name) || body.includes(`\`${name}\``));
   const added = [...new Set(names)].filter((name) => !kept.some((spec) => spec.name === name));
   return [
-    ...kept.map(({ name, default: standard, allowed }) => ({
-      name,
-      default: standard,
-      allowed,
-    })),
+    ...kept.map(({ name, default: standard, allowed }) => ({ name, default: standard, allowed })),
     ...added.map((name) => ({ name, default: "", allowed: "value" })),
   ].map((spec) => ({ ...spec, kind: "text", options: [], presets: [] }));
 }

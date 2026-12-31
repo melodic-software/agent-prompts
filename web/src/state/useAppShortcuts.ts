@@ -3,10 +3,7 @@ import { useEffect, useEffectEvent } from "react";
 const FIELD_TAGS = new Set(["INPUT", "TEXTAREA", "SELECT"]);
 function isEditableNode(node: unknown): boolean {
   if (!node || typeof node !== "object") return false;
-  const el = node as {
-    readonly tagName?: string;
-    readonly isContentEditable?: boolean;
-  };
+  const el = node as { readonly tagName?: string; readonly isContentEditable?: boolean };
   if (typeof el.tagName === "string" && FIELD_TAGS.has(el.tagName)) return true;
   return Boolean(el.isContentEditable);
 }
@@ -19,10 +16,7 @@ const TEXTLESS_INPUTS = new Set(["checkbox", "radio", "button", "submit", "file"
 
 function isTextEntry(node: unknown): boolean {
   if (!isEditableNode(node)) return false;
-  const { tagName, type = "" } = node as {
-    readonly tagName?: string;
-    readonly type?: string;
-  };
+  const { tagName, type = "" } = node as { readonly tagName?: string; readonly type?: string };
   return tagName !== "SELECT" && !(tagName === "INPUT" && TEXTLESS_INPUTS.has(type));
 }
 
@@ -58,7 +52,6 @@ function canRunPlainShortcut(event: KeyboardEvent): boolean {
 
 function handleUndoShortcut(event: KeyboardEvent, onUndo: () => void): void {
   if (isTextEntry(event.target) || isTextEntry(document.activeElement)) return;
-  // Why: the browser would otherwise undo typing in a field that no longer has the focus.
   event.preventDefault();
   onUndo();
 }
@@ -76,7 +69,6 @@ export function useAppShortcuts(options: AppShortcuts) {
   const onKeyDown = useEffectEvent((event: KeyboardEvent) => {
     if (isComposingEvent(event)) return;
     if (isCopyShortcut(event)) {
-      // Why: the browser would otherwise open its own tools where the page has nothing to copy.
       event.preventDefault();
       if (!event.repeat) onCopy();
     } else if (isUndoShortcut(event)) {

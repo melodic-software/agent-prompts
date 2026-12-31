@@ -305,13 +305,26 @@ export function savePersistedState(state: PersistedState): StorageWriteResult {
   }
 }
 
-export function loadPrefs(): Prefs {
-  let raw: unknown = null;
+function readJson(key: string): unknown {
   try {
-    raw = JSON.parse(localStorage.getItem(PREFS_KEY) ?? "null");
+    return JSON.parse(localStorage.getItem(key) ?? "null");
   } catch {
-    // Why: without its preferences the page still works.
+    return null;
   }
+}
+
+/** Saves what the page can do without. False: the browser had no room or refused. */
+export function saveIfPossible(key: string, value: unknown): boolean {
+  try {
+    localStorage.setItem(key, JSON.stringify(value));
+    return true;
+  } catch {
+    return false;
+  }
+}
+
+export function loadPrefs(): Prefs {
+  const raw = readJson(PREFS_KEY);
   const saved = isRecord(raw) ? raw : {};
   return {
     themeMode: oneOf(THEME_MODES, saved.themeMode, "system"),
@@ -336,10 +349,7 @@ export function applyDocumentTheme(themeMode: ThemeMode): void {
     Boolean(window.matchMedia?.("(prefers-color-scheme: dark)").matches);
   const dark = themeMode === "dark" || (themeMode === "system" && prefersDark);
   document.documentElement.classList.add("no-transitions");
-  Object.assign(document.documentElement.dataset, {
-    theme: dark ? "dark" : "light",
-    themeMode,
-  });
+  Object.assign(document.documentElement.dataset, { theme: dark ? "dark" : "light", themeMode });
   requestAnimationFrame(() => document.documentElement.classList.remove("no-transitions"));
 }
 
@@ -379,10 +389,7 @@ export async function fetchRemoteOverrides(
     const res = await fetch(url, { signal });
     if (!res.ok) {
       const statusLabel = res.statusText ? `${res.status} ${res.statusText}` : `HTTP ${res.status}`;
-      return {
-        ok: false,
-        error: `Could not load organization profile (${statusLabel}).`,
-      };
+      return { ok: false, error: `Could not load organization profile (${statusLabel}).` };
     }
     return { ok: true, text: (await res.text()).trim() };
   } catch (error) {
@@ -390,10 +397,7 @@ export async function fetchRemoteOverrides(
       return { ok: false, error: "Request cancelled.", aborted: true };
     }
     const detail = error instanceof Error && error.message ? `: ${error.message}` : "";
-    return {
-      ok: false,
-      error: `Could not reach organization profile${detail}.`,
-    };
+    return { ok: false, error: `Could not reach organization profile${detail}.` };
   }
 }
 

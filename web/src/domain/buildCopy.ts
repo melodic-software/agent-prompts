@@ -88,7 +88,6 @@ function takeTicked(doc: VocabDoc, ticked: readonly string[] = []): ChosenList {
   const terms = ids.filter((id) => chosen.has(id)).length;
   if (terms === 0 || terms === ids.length) return whole;
   const content = buildSelectedTermsMarkdown(title, sections, chosen);
-  // Why: the address of the file would lead the agent to the whole list.
   return { doc: { ...doc, content, path: "" }, item: { slug, title, terms } };
 }
 
@@ -105,7 +104,6 @@ const itemsOf = (lists: readonly ChosenList[]) => lists.map(({ item }) => item);
 const formPart = (words: readonly string[]): CopyPart[] =>
   words.length > 0 ? [{ kind: "form", words }] : [];
 
-// Why: beside a prompt or a task, the lists have no purpose of their own.
 const besideTask = ({ explained = false }: TermsForm): TermsForm => ({ explained, purpose: null });
 
 function omit<T>(record: Readonly<Record<string, T>>, name: string): Record<string, T> {
@@ -130,11 +128,7 @@ function assembleChoice(context: PromptContext, choice: PromptChoice): Assembled
     item,
     profile,
     overridesOn: choice.overridesOn,
-    sessionOverrides: {
-      ...EMPTY_SESSION_OVERRIDES,
-      ...choice.settings,
-      vocabs: choice.lists,
-    },
+    sessionOverrides: { ...EMPTY_SESSION_OVERRIDES, ...choice.settings, vocabs: choice.lists },
     paramValues: { [item.slug]: choice.values },
     vocabDocs: inForm(
       docsOf(chooseLists(library, choice.lists ?? profile.defaultVocabs ?? [], choice.terms)),
@@ -150,9 +144,7 @@ function findChanges(context: PromptContext, choice: PromptChoice, base: Assembl
     assembleChoice(context, { ...choice, ...without }).text !== base.text;
   const mattersWithout = (name: keyof PromptSettings) =>
     choice.settings[name] !== EMPTY_PROMPT_SETTINGS[name] &&
-    matters({
-      settings: { ...choice.settings, [name]: EMPTY_PROMPT_SETTINGS[name] },
-    });
+    matters({ settings: { ...choice.settings, [name]: EMPTY_PROMPT_SETTINGS[name] } });
 
   const specs = item.params.filter(({ name }) => !NOT_A_VALUE.has(name));
   const scopeIsValue = specs.some(({ name }) => name === "SCOPE");
@@ -179,9 +171,7 @@ function valueParts(
   { specs, changed, task }: ReturnType<typeof findChanges>,
 ): CopyPart[] {
   const valueFor = (name: string) =>
-    getEffectiveParamValue(item, name, effective, {
-      [item.slug]: choice.values,
-    });
+    getEffectiveParamValue(item, name, effective, { [item.slug]: choice.values });
   const missing = specs
     .map(({ name }) => name)
     .filter((name) => isValueMissing(item, valueFor(name)));
@@ -203,7 +193,6 @@ function listsPart(
   { effective }: AssembledPrompt,
 ): CopyPart[] {
   const ofProfile = profile.defaultVocabs ?? [];
-  // Why: a copy without the operating rules takes the lists of the profile only when a person switched them on.
   const slugs = effective.outputMode === "task-only" ? (lists ?? []) : (lists ?? ofProfile);
   const items = itemsOf(chooseLists(library, slugs, terms));
   const leavesOut = resolveVocabDocs(library.vocabs, ofProfile).length > 0;
@@ -374,10 +363,7 @@ function buildTerms({ vocabs, manifest, learning }: CopyLibrary, choice: TermsCh
 
 function buildDocument({ manifest }: CopyLibrary, { path }: DocumentChoice): BuiltCopy {
   const doc = [...manifest.rulesDocs, ...manifest.guides].find((entry) => entry.path === path);
-  return {
-    text: doc?.content ?? "",
-    parts: [{ kind: "document", title: doc?.title ?? path }],
-  };
+  return { text: doc?.content ?? "", parts: [{ kind: "document", title: doc?.title ?? path }] };
 }
 
 function exists(library: CopyLibrary, choice: CopyChoice): boolean {

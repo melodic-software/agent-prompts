@@ -113,7 +113,6 @@ export function Markdown(props: MarkdownProps) {
   const { docsByPath } = useApp();
   const base = route ? JSON.stringify(route) : "";
   const ownPrefix = `${useId()}-`;
-  // Why: several parts stand on one page, and their headings must not take the ids of its fields.
   const idPrefix = size === "page" ? "" : ownPrefix;
   const nodes = useMemo(() => {
     const page = base ? (JSON.parse(base) as AppRoute) : null;

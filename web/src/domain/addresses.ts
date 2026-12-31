@@ -67,7 +67,6 @@ const GENERAL_ALIAS = "general";
 
 export const isLocalSlug = (slug: string): boolean => /^local-(.+-\d+|vocab)$/.test(slug);
 
-// Why: the name of a preset of the library may begin alike.
 const isOwnPresetId = (id: string): boolean => /^custom-(.+-)?\d+$/.test(id);
 
 export const canonicalPromptSlug = (slug: string): string =>

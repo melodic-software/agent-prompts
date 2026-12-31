@@ -75,7 +75,6 @@ function fitsList(
   { lists }: LearningQuestion,
   { list, isOwn }: LearningSubject,
 ): boolean {
-  // Why: nobody can know what an own list is about, except the person who wrote it.
   if (lists === undefined || isOwn) return true;
   const group = listGroups[lists];
   if (!group || group.except.includes(list.slug)) return false;
@@ -122,8 +121,6 @@ export function writeQuestion({ text }: LearningQuestion, subject: LearningSubje
   return text.replaceAll(/\{(field|list|terms)\}/g, (gap, name: string) => values[name] ?? gap);
 }
 
-// Why: a space as "+" instead of "%20" lets 103 instead of 60 lists fit into one address, and encodeURIComponent
-// throws on half of a surrogate pair, which an own list can hold.
 const encode = (question: string): string =>
   encodeURIComponent(question.replaceAll(/\p{Surrogate}/gu, "?")).replaceAll("%20", "+");
 

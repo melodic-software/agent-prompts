@@ -67,7 +67,6 @@ function createBrowser(window, document) {
       entries[at] = { hash: String(url), state };
       show();
     },
-    // Why: a browser tells the page about it later, never inside the call.
     back: () => queueMicrotask(() => travel(-1)),
   };
 
@@ -91,11 +90,7 @@ function createBrowser(window, document) {
       window.scrollY = top;
       scrolled.push(top);
     },
-    matchMedia: () => ({
-      matches: false,
-      addEventListener() {},
-      removeEventListener() {},
-    }),
+    matchMedia: () => ({ matches: false, addEventListener() {}, removeEventListener() {} }),
   });
   Object.assign(document, {
     getElementById: (id) => elements.get(`#${id}`) ?? null,

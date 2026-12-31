@@ -43,7 +43,6 @@ export function useNavigation(manifest: Manifest, work: Work) {
     [place.hash, shelf],
   );
   const found = useMemo(() => choosePlace(asked, shelf), [asked, shelf]);
-  // Why: the same page keeps its route while only the things around it change.
   const [kept, setKept] = useState(found.route);
   const route = href(kept) === href(found.route) ? kept : found.route;
   if (route !== kept) setKept(route);

@@ -30,7 +30,6 @@ function useValue(item: PromptItem, { name, default: preset }: ParamSpec) {
     value,
     isNeeded,
     isMissing: isNeeded && !value.trim(),
-    // Why: the next words replace the default and the words of the last task.
     isReplaced: value === preset || app.isCopiedValue(item.slug, name),
     change: (next: string) =>
       app.setParam(item.slug, name, next === "" && isNeeded ? preset : next),

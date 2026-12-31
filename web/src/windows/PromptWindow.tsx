@@ -23,6 +23,7 @@ export function PromptWindow({ slug, from }: PromptWindowProps) {
       onSave={(newTitle, body) => {
         const saved = saveLocalPrompt({
           existingSlug: slug ?? null,
+          from: from ?? null,
           title: newTitle,
           category: item?.category ?? "Own",
           slot: item?.slot ?? "Task",

@@ -82,10 +82,7 @@ interface UndoStep extends UndoOffer {
   readonly after: Partial<Work>;
 }
 
-function readSteps(): {
-  readonly steps: readonly UndoStep[];
-  readonly offered: boolean;
-} {
+function readSteps(): { readonly steps: readonly UndoStep[]; readonly offered: boolean } {
   const raw = readSessionJson(UNDO_KEY);
   if (!isRecord(raw) || !Array.isArray(raw.steps)) return { steps: [], offered: false };
   const steps = (raw.steps as readonly UndoStep[]).map((step) => ({
@@ -178,7 +175,6 @@ export function createWorkStore(): WorkStore {
 
   function save(): void {
     if (pending.length === 0) return;
-    // Why: opening a link selects a prompt, which must not replace data that could not be read.
     if (unreadable && pending.every(({ key }) => key === "selectedSlug")) return;
     const next = replay();
     if (next === stored) {
@@ -204,7 +200,6 @@ export function createWorkStore(): WorkStore {
     after: Partial<Work>,
     { isQuiet = false }: StepOptions = {},
   ): void {
-    // Why: a number is never used again after Undo, so that a new step always shows as new.
     lastStepId += 1;
     steps = [...steps, { id: lastStepId, label, isQuiet, before, after }].slice(-MAX_STEPS);
     offered = true;
@@ -284,7 +279,6 @@ export function createWorkStore(): WorkStore {
   };
 
   function step(label: string, change: () => void, options?: StepOptions): boolean {
-    // Why: a step inside a step belongs to it, so that one Undo takes back all of it.
     if (running) {
       change();
       return true;
@@ -332,7 +326,6 @@ export function createWorkStore(): WorkStore {
     const now = work.temporaryRules;
     if (now !== before) {
       rules.restart(now);
-      // Why: a tab that still runs an older build of this page writes its whole, possibly older, state.
       if (mostlyGone(before, now) && !rules.has(before)) rules.keep(before);
     }
     save();

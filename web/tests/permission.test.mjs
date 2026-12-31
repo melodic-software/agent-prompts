@@ -14,10 +14,7 @@ const DELIVERY = ["read-only", "ask-before-commit", "ask-before-merge", "end-to-
 const FORMATS = ["compact", "inline", "task-only"];
 const items = [createGeneralSessionItem(manifest), ...manifest.prompts];
 
-const universal = (fields = {}) => ({
-  ...createDefaultUniversalProfile(),
-  ...fields,
-});
+const universal = (fields = {}) => ({ ...createDefaultUniversalProfile(), ...fields });
 
 function assemble(item, { overrides = {}, profile = universal(), values = {} } = {}) {
   return buildAssembledPrompt({
@@ -35,7 +32,6 @@ const valuesIn = (text, name) =>
 
 function modesIn(item, text) {
   const own = item.params.find((param) => param.name === "OUTPUT_MODE");
-  // Why: a compact copy names the mode only when it is not the prompt's own default.
   const outputMode = own ? (valuesIn(text, "OUTPUT_MODE").at(-1) ?? own.default) : null;
   return { outputMode, deliveries: valuesIn(text, "DELIVERY_MODE") };
 }
@@ -67,31 +63,21 @@ describe("what an agent may do", () => {
 
   test("the stricter side wins and says that it decided", () => {
     const audit = findPrompt("audit-dependencies");
-    const asked = assemble(audit, {
-      overrides: { deliveryMode: "end-to-end" },
-    }).effective;
+    const asked = assemble(audit, { overrides: { deliveryMode: "end-to-end" } }).effective;
     assert.equal(asked.deliveryMode, "read-only");
     assert.equal(asked.deliverySource, "task output mode");
     assert.deepEqual([asked.taskOutputMode, asked.heldBackBy], ["read-only", "OUTPUT_MODE"]);
 
     const values = { OUTPUT_MODE: "apply" };
-    const held = assemble(audit, {
-      values,
-      overrides: { deliveryMode: "read-only" },
-    }).effective;
+    const held = assemble(audit, { values, overrides: { deliveryMode: "read-only" } }).effective;
     assert.deepEqual([held.taskOutputMode, held.heldBackBy], ["read-only", "DELIVERY_MODE"]);
 
-    const agreed = assemble(audit, {
-      values,
-      overrides: { deliveryMode: "end-to-end" },
-    }).effective;
+    const agreed = assemble(audit, { values, overrides: { deliveryMode: "end-to-end" } }).effective;
     assert.equal(agreed.deliveryMode, "end-to-end");
     assert.deepEqual([agreed.taskOutputMode, agreed.heldBackBy], ["apply", null]);
 
     const program = findPrompt("run-auditable-program");
-    const plan = assemble(program, {
-      overrides: { deliveryMode: "read-only" },
-    });
+    const plan = assemble(program, { overrides: { deliveryMode: "read-only" } });
     assert.equal(plan.effective.taskOutputMode, "plan-only");
     assert.match(plan.text, /- `OUTPUT_MODE`: `plan-only`/);
   });

@@ -66,13 +66,7 @@ function choosePromptRow(library: CopyLibrary, settings: CopySettings, slug: str
     item && profile
       ? stricterOnPage(item, profile, page.settings.deliveryMode, settings.paramValues)
       : null;
-  // Why: what was set or typed for a prompt leaves the page only from the page that shows it. A stricter permission
-  // goes along, so that no copy lets the agent do more than its own page says.
-  return {
-    ...page,
-    settings: { ...EMPTY_PROMPT_SETTINGS, deliveryMode },
-    values: {},
-  };
+  return { ...page, settings: { ...EMPTY_PROMPT_SETTINGS, deliveryMode }, values: {} };
 }
 
 type ExtrasRequest = Extract<CopyRequest, { readonly from: "extras" }>;

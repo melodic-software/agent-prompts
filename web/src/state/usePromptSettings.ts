@@ -44,10 +44,7 @@ export function usePromptSettings(options: Options) {
   const { promptSettings, attachedVocabs, paramValues } = work;
 
   const sessionOverrides = useMemo<SessionOverrides>(
-    () => ({
-      ...(promptSettings[slug] ?? EMPTY_PROMPT_SETTINGS),
-      vocabs: attachedVocabs,
-    }),
+    () => ({ ...(promptSettings[slug] ?? EMPTY_PROMPT_SETTINGS), vocabs: attachedVocabs }),
     [promptSettings, slug, attachedVocabs],
   );
 
@@ -67,13 +64,9 @@ export function usePromptSettings(options: Options) {
       if (vocabs !== undefined) store.set("attachedVocabs", vocabs);
       if (Object.keys(settings).length > 0) patchPrompt(slug, settings);
     };
-    // Why: each letter of a typed scope would be a step.
     const isTyped = Object.keys(settings).every((name) => name === "scope") && vocabs === undefined;
     if (isTyped) return change();
-    const [first = "the settings"] = describeOverrides({
-      ...EMPTY_PROMPT_SETTINGS,
-      ...settings,
-    });
+    const [first = "the settings"] = describeOverrides({ ...EMPTY_PROMPT_SETTINGS, ...settings });
     store.step(`Changed for this prompt: ${first}`, change, QUIET);
   }
 
@@ -132,10 +125,7 @@ export function usePromptSettings(options: Options) {
     const updated = buildSavedProfile(item, profile, sessionOverrides, paramValues);
     store.step(describeSavedProfile(item, updated, paramValues), () => {
       onSaveProfile(updated);
-      patchSession({
-        ...EMPTY_PROMPT_SETTINGS,
-        refPin: sessionOverrides.refPin,
-      });
+      patchSession({ ...EMPTY_PROMPT_SETTINGS, refPin: sessionOverrides.refPin });
     });
   }
 

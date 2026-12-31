@@ -24,7 +24,6 @@ export function useDoubleClickGuard(): void {
   useEffect(() => {
     let previous: Click | null = null;
     function onClick(event: MouseEvent) {
-      // Why: a click from the keyboard or from a label has no count and no place.
       if (event.detail === 0) return;
       const { target, timeStamp: at, clientX: x, clientY: y } = event;
       const control = (target as Element | null)?.closest?.(CONTROLS) ?? null;

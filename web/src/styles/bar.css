@@ -38,7 +38,6 @@
   white-space: nowrap;
 }
 
-/* Why: the line cuts what is too long, but never the outline of the focus. */
 .bar-now,
 .bar-status {
   margin: -2px -4px;
@@ -629,7 +628,6 @@ main:has(.bar-notice) {
     border: 0;
   }
 
-  /* Why: the keyboard takes half of the screen; one row with Copy is enough while somebody types. */
   :root:has(main :is(input:not([type="checkbox"]), textarea):focus) {
     --bar-height: 56px;
 

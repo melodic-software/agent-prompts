@@ -237,7 +237,6 @@ export function createNavigation() {
       };
     },
     connect() {
-      // Why: the browser would scroll before the page of the address is there.
       window.history.scrollRestoration = "manual";
       window.addEventListener("popstate", onPopState);
       window.addEventListener("pagehide", savePlaces);

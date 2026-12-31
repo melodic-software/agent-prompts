@@ -35,7 +35,6 @@ function Undo({ offer: { label, isNewest }, isShort }: UndoProps) {
   const ref = useRef<HTMLSpanElement>(null);
   useLayoutEffect(() => {
     const buttons = ref.current;
-    // Why: the undo key takes the step back too, and then the focused button goes away.
     return () => {
       if (buttons?.contains(document.activeElement)) focusFirst(MAIN_COPY, PAGE_TITLE);
     };

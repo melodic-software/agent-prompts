@@ -31,7 +31,6 @@ readonly TOC_ANCHOR_MARKER='](#' ADAPTER_FORBIDDEN_LINK='](adapters/<slug>.md)'
 readonly ADAPTER_LOAD_TOKEN="\`adapters/<slug>.md\`"
 readonly SLUG_MD_RE='^[a-z0-9]+(-[a-z0-9]+)*\.md$' TASK_SLUG_RE='^[a-z0-9]+(-[a-z0-9]+)*$'
 readonly RAW_GITHUB_URL_RE='https://raw\.githubusercontent\.com/[^[:space:]`)"'\'']+'
-# Why: a card is pasted into sessions that never loaded ROOT.md or the kernel.
 readonly CARD_UNDEFINED_TERM_RE='Ask First|/Never|Never (boundar|list)|[Cc]lass(es)? [ABC]([^A-Za-z]|$)|(on|before) [ABC]([^A-Za-z]|$)|Turn[- ]0|Alignment Contract|Read When|Pre-Finish Gate|[Kk]ernel'
 readonly BACKTICK_SPOKE_CHAIN_RE='^(prompts/)?(references|workflows|cards|vocabulary)/[^[:space:]]+\.md$'
 

@@ -23,6 +23,7 @@ const OWN_PROMPT = {
   slot: "Task",
   summary: "",
   body: "Do {{THING}}",
+  from: null,
 };
 
 describe("the state of the page", () => {
@@ -107,10 +108,7 @@ describe("the state of the page", () => {
 
   test("deleting a profile keeps the session's settings", async () => {
     const mine = { ...createDefaultUniversalProfile(), builtin: false };
-    saveState({
-      customProfiles: ["a", "b"].map((id) => ({ ...mine, id })),
-      activeProfileId: "a",
-    });
+    saveState({ customProfiles: ["a", "b"].map((id) => ({ ...mine, id })), activeProfileId: "a" });
     const hook = await openTab();
     await act(() => hook.current.patchSession({ harness: "codex" }));
     for (const [id, expected] of [
@@ -139,11 +137,7 @@ describe("the state of the page", () => {
 
   test("a new profile starts from the default settings and deleted lists leave every profile", async () => {
     const created = createNewProfile();
-    assert.deepEqual(created, {
-      ...createProfileDefaults(),
-      id: created.id,
-      name: "New profile",
-    });
+    assert.deepEqual(created, { ...createProfileDefaults(), id: created.id, name: "New profile" });
 
     const list = { slug: "local-a-1", title: "A", content: "# A\n\n- term" };
     saveState({ localVocabs: [list] });

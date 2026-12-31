@@ -176,7 +176,6 @@ function findPresets(rest: readonly string[], context: Context): Found {
       : notFound("preset", [name], all);
   }
   const domain = vocabDomains.find(({ slug }) => slug === params.get("domain")?.trim());
-  // Why: the presets of one domain stand on its page.
   return { route: domain ? { kind: "vocab-domain", domainSlug: domain.slug } : all };
 }
 

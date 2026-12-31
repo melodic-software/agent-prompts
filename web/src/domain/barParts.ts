@@ -36,7 +36,6 @@ const bar = (
   tone: BarPart["tone"] = "normal",
 ): BarPart => ({ id, words, tone, change });
 
-// Why: the name in front of the parts says these already.
 const notInBar = (): readonly BarPart[] => [];
 const plain = (part: CopyPart): readonly BarPart[] => [bar(part.kind, describePart(part))];
 

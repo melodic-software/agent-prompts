@@ -233,7 +233,7 @@ describe("keeping work", () => {
       save({ pinned: [TASK], temporaryRules: "rules" });
       const a = await openTab();
       const prompt = { title: "Mine", category: "C", slot: "Task", summary: "s", body: "b" };
-      await act(() => a.current.saveLocalPrompt({ existingSlug: null, ...prompt }));
+      await act(() => a.current.saveLocalPrompt({ existingSlug: null, from: null, ...prompt }));
       const [{ slug }] = stored().localPrompts;
       await act(() => a.current.togglePin(slug));
       await act(() => a.current.deleteLocalPrompt(slug));
