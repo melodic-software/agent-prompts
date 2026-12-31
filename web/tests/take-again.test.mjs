@@ -109,6 +109,8 @@ describe("one command for every copy", () => {
       assert.equal(new Set(recent.map(({ sentence }) => sentence)).size, requests.length);
       for (const { id } of recent) await again(next, id);
       assert.deepEqual(copied.slice(requests.length + 1), [card, rule, list, rules, prompt]);
+      const idsOf = (copies) => copies.map(({ id }) => id).sort();
+      assert.deepEqual(idsOf(next.current.copies.recent), idsOf(recent));
     });
 
     test("every form and purpose of a copy is still there in a new tab", async () => {

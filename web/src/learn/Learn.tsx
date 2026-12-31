@@ -1,4 +1,4 @@
-import { useId, useMemo, useState } from "react";
+import { type KeyboardEvent, type ReactNode, useId, useMemo, useState } from "react";
 
 import { SwitchLine } from "../controls/Switch.tsx";
 import { chooseSubject } from "../domain/learning.ts";
@@ -10,11 +10,42 @@ import type { Learner } from "./useLearner.ts";
 
 const HEAD_LINK = ".learn[data-words] > :is(a, button)";
 
+function openQuestions(event: KeyboardEvent<HTMLElement>): void {
+  const button = event.currentTarget.nextElementSibling;
+  if (event.key !== "ArrowDown" || !(button instanceof HTMLButtonElement)) return;
+  event.preventDefault();
+  button.focus();
+  button.click();
+}
+
 interface LearnProps {
   readonly learner: Learner;
   readonly name: string;
   readonly ids?: readonly string[];
   readonly hasWords?: boolean;
+}
+
+interface MenuButtonProps {
+  readonly menuId: string;
+  readonly name: string;
+  readonly besideLink: boolean;
+  readonly hasWords: boolean;
+  readonly children: ReactNode;
+}
+
+function MenuButton({ menuId, name, besideLink, hasWords, children }: MenuButtonProps) {
+  return (
+    <button
+      type="button"
+      tabIndex={besideLink && !hasWords ? -1 : undefined}
+      popoverTarget={menuId}
+      aria-label={besideLink ? `More questions: ${name}` : `Learn: ${name}`}
+      title={besideLink ? "More questions" : "Questions to learn from"}
+    >
+      {children}
+      <Icon name="down" />
+    </button>
+  );
 }
 
 export function Learn({ learner, name, ids, hasWords = false }: LearnProps) {
@@ -47,19 +78,15 @@ export function Learn({ learner, name, ids, hasWords = false }: LearnProps) {
           rel="noopener noreferrer"
           aria-label={`Learn: ${name}`}
           title={`${main.label}: opens ${learning.service.name} in a new tab`}
+          aria-keyshortcuts={hasWords ? undefined : "ArrowDown"}
+          onKeyDown={hasWords ? undefined : openQuestions}
         >
           {cap}
         </a>
       ) : null}
-      <button
-        type="button"
-        popoverTarget={menuId}
-        aria-label={isLink ? `More questions: ${name}` : `Learn: ${name}`}
-        title={isLink ? "More questions" : "Questions to learn from"}
-      >
+      <MenuButton menuId={menuId} name={name} besideLink={isLink} hasWords={hasWords}>
         {isLink ? null : cap}
-        <Icon name="down" />
-      </button>
+      </MenuButton>
       <section
         id={menuId}
         className="menu learn-menu"

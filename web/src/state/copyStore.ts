@@ -24,9 +24,7 @@ const text = (value: unknown): string => (typeof value === "string" ? value : ""
 const oneOf = <T extends string>(options: readonly T[], value: unknown): T =>
   options.find((option) => option === value) ?? (options[0] as T);
 
-function readTerms(raw: Readonly<Record<string, unknown>>): {
-  readonly terms?: TickedTerms;
-} {
+function readTerms(raw: Readonly<Record<string, unknown>>): { readonly terms?: TickedTerms } {
   const terms = mapRecord(raw.terms, nonEmptyStringArray);
   return Object.keys(terms).length > 0 ? { terms } : {};
 }
@@ -123,10 +121,7 @@ function writeEntries(entries: readonly CopyEntry[]): void {
 export function createCopyStore() {
   let entries = readEntries();
   let inTab = new Map<string, CopyChoice>();
-  let restorable: {
-    entries: readonly CopyEntry[];
-    inTab: Map<string, CopyChoice>;
-  } | null = null;
+  let restorable: { entries: readonly CopyEntry[]; inTab: Map<string, CopyChoice> } | null = null;
   const listeners = new Set<() => void>();
   let snapshot: readonly CopyEntry[] = [];
 
@@ -142,10 +137,7 @@ export function createCopyStore() {
       TAB_KEY,
       Object.fromEntries([...inTab].map(([id, choice]) => [id, endSession(choice)])),
     );
-    snapshot = entries.map((entry) => ({
-      ...entry,
-      choice: inTab.get(entry.id) ?? entry.choice,
-    }));
+    snapshot = entries.map((entry) => ({ ...entry, choice: inTab.get(entry.id) ?? entry.choice }));
     for (const listener of listeners) listener();
   }
   refresh(entries);
@@ -166,11 +158,13 @@ export function createCopyStore() {
       return () => window.removeEventListener("storage", onStorage);
     },
     add(choice: CopyChoice, kept: CopyChoice, at: number) {
-      const id = `${at.toString(36)}-${Math.random().toString(36).slice(2, 8)}`;
       const same = JSON.stringify(choice);
-      const others = readEntries().filter(
-        (entry) => JSON.stringify(inTab.get(entry.id) ?? entry.choice) !== same,
-      );
+      const isSame = (entry: CopyEntry) =>
+        JSON.stringify(inTab.get(entry.id) ?? entry.choice) === same;
+      const known = readEntries();
+      const id =
+        known.find(isSame)?.id ?? `${at.toString(36)}-${Math.random().toString(36).slice(2, 8)}`;
+      const others = known.filter((entry) => !isSame(entry));
       const next = [{ id, at, choice: endSession(kept) }, ...others].slice(0, MAX_COPIES);
       inTab.set(id, choice);
       writeEntries(next);
