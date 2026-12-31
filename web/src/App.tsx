@@ -143,6 +143,7 @@ function AppMainContent({ app, onOpenLocalPrompt, onOpenLocalVocab }: AppMainCon
             sessionOverrides: app.sessionOverrides,
             paramValues: app.paramValues,
             vocabDocs: app.attachedVocabs,
+            addendum: app.cards.addendum,
           });
           void app.copyText(text, `Copied "${item.title}"`, onCopied);
         }}
@@ -167,6 +168,8 @@ function AppMainContent({ app, onOpenLocalPrompt, onOpenLocalVocab }: AppMainCon
       allVocabs={app.vocab.allVocabs}
       vocabPresets={app.vocab.allVocabPresets}
       attachedVocabs={app.attachedVocabs}
+      cards={manifest.cards}
+      cardsState={app.cards}
       docsByPath={app.docsByPath}
       pinned={app.pinned}
       search={app.search}

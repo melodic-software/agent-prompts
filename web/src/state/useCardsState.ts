@@ -1,10 +1,15 @@
 import { useCallback, useMemo, useState } from "react";
 
-import { resolveCardSlugs, resolveCardStageParam } from "../domain/cards.ts";
+import {
+  composeSessionAddendum,
+  resolveCardSlugs,
+  resolveCardStageParam,
+} from "../domain/cards.ts";
 import type { CardsRoute } from "../domain/routing.ts";
 import type { Manifest } from "../domain/types.ts";
 
-export function useCardsState(manifest: Manifest) {
+export function useCardsState(manifest: Manifest, initialTemporaryRules = "") {
+  const [temporaryRules, setTemporaryRules] = useState(initialTemporaryRules);
   const [stageFilter, setStageFilter] = useState("all");
   const [search, setSearch] = useState("");
   const [selectedSlugs, setSelectedSlugs] = useState<readonly string[]>([]);
@@ -35,7 +40,13 @@ export function useCardsState(manifest: Manifest) {
     [stageFilter, selectedSlugs],
   );
 
+  const addendum = useMemo(
+    () => composeSessionAddendum(manifest.cards, selectedSlugs, temporaryRules),
+    [manifest.cards, selectedSlugs, temporaryRules],
+  );
+
   return {
+    addendum,
     stageFilter,
     setStageFilter,
     search,
@@ -46,5 +57,7 @@ export function useCardsState(manifest: Manifest) {
     clearFilters,
     applyCardsRoute,
     currentCardsRoute,
+    temporaryRules,
+    setTemporaryRules,
   };
 }

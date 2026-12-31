@@ -644,6 +644,8 @@ describe("rendered views", () => {
         search: "",
         setSearch() {},
         selectedSlugs: selected,
+        temporaryRules: "",
+        setTemporaryRules() {},
         toggleSelect() {},
         clearSelection() {},
         clearFilters() {},

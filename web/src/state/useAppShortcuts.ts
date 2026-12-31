@@ -1,4 +1,4 @@
-import { useEffect } from "react";
+import { useCallback, useEffect, useState } from "react";
 
 import { buildAssembledPrompt } from "../domain/assemble.ts";
 import type {
@@ -85,10 +85,27 @@ export interface UseAppShortcutsOptions {
   readonly sessionOverrides: SessionOverrides;
   readonly paramValues: ParamValuesMap;
   readonly attachedVocabs: readonly VocabDoc[];
+  readonly addendum: string;
   readonly copyText: (text: string, message?: string) => Promise<void>;
   readonly onOpenPicker: () => void;
   readonly onOpenShortcuts?: () => void;
   readonly canCopyPrompt?: boolean;
+}
+
+/** Open state of the dialogs that the shortcuts open. */
+export function useShortcutDialogs() {
+  const [pickerOpen, setPickerOpen] = useState(false);
+  const [shortcutsOpen, setShortcutsOpen] = useState(false);
+  const openPicker = useCallback(() => setPickerOpen(true), []);
+  const openShortcuts = useCallback(() => setShortcutsOpen(true), []);
+  return {
+    pickerOpen,
+    setPickerOpen,
+    openPicker,
+    shortcutsOpen,
+    setShortcutsOpen,
+    openShortcuts,
+  };
 }
 
 export function useAppShortcuts(options: UseAppShortcutsOptions) {
@@ -100,6 +117,7 @@ export function useAppShortcuts(options: UseAppShortcutsOptions) {
     sessionOverrides,
     paramValues,
     attachedVocabs,
+    addendum,
     copyText,
     onOpenPicker,
     onOpenShortcuts,
@@ -118,6 +136,7 @@ export function useAppShortcuts(options: UseAppShortcutsOptions) {
         sessionOverrides,
         paramValues,
         vocabDocs: attachedVocabs,
+        addendum,
       });
       void copyText(text, `Copied "${selectedItem.title}"`);
     }
@@ -145,6 +164,7 @@ export function useAppShortcuts(options: UseAppShortcutsOptions) {
     sessionOverrides,
     paramValues,
     attachedVocabs,
+    addendum,
     copyText,
     onOpenPicker,
     onOpenShortcuts,

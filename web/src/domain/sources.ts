@@ -20,7 +20,6 @@ export function createProfileDefaults(): Omit<Profile, "id" | "name" | "builtin"
     wrapperOn: true,
     lifecycleStage: "auto",
     customRuleRefs: [],
-    voiceSteOn: false,
     defaultVocabs: [],
     url: "",
     body: "",

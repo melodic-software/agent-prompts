@@ -218,6 +218,51 @@ describe("using the page", { concurrency: true }, () => {
     return (await page.getByTestId("prompt-preview").locator("pre").textContent()).trim();
   }
 
+  test("switches cards and temporary rules on by keyboard on a phone", async (t) => {
+    const { page, errors } = await openPage(t, { width: 375, hash: "#/prompts/ablate-agent-text" });
+    const panel = page.getByTestId("card-switches");
+    const fits = () =>
+      page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth);
+    const copied = () => page.evaluate(() => window.copiedText);
+    const shoot = (name) =>
+      SCREENSHOT_DIR && page.screenshot({ path: path.join(SCREENSHOT_DIR, `${name}.png`) });
+
+    await panel.getByRole("button", { name: /^Cards/ }).focus();
+    await page.keyboard.press("Enter");
+    await page.getByTestId("switch-card-socratic-teaching").focus();
+    await page.keyboard.press("Space");
+    await panel.getByTestId("temporary-rules").focus();
+    await page.keyboard.type("Use the staging database only.");
+    assert.ok(await fits(), "the prompt page scrolls sideways");
+    await page.getByTestId("temporary-rules").scrollIntoViewIfNeeded();
+    await shoot("prompt-card-switches-375");
+
+    await page.keyboard.press("Control+Shift+C");
+    await page.waitForFunction(() => window.copiedText);
+    assert.match(await copied(), /Teach me while we work/);
+    assert.ok((await copied()).endsWith("## Temporary rules\n\nUse the staging database only."));
+
+    await page.reload();
+    await page.locator("main").first().waitFor();
+    await goTo(page, "#/cards");
+    assert.equal(
+      await page.getByTestId("temporary-rules").inputValue(),
+      "Use the staging database only.",
+    );
+    await page.getByTestId("select-card-rules-check").focus();
+    await page.keyboard.press("Enter");
+    await page.getByTestId("copy-combined-cards").focus();
+    await page.keyboard.press("Enter");
+    await page.waitForFunction(() => window.copiedText?.includes("Rules check"));
+    assert.ok((await copied()).endsWith("Use the staging database only."));
+    await page.getByTestId("copy-cards-link").click();
+    await page.waitForFunction(() => window.copiedText?.includes("#/cards"));
+    assert.doesNotMatch(await copied(), /staging/);
+    assert.ok(await fits(), "the cards page scrolls sideways");
+    await shoot("cards-temporary-rules-375");
+    assert.deepEqual(errors, []);
+  });
+
   test("copies a card on a phone", async (t) => {
     const { page, errors } = await openPage(t, { width: 375, hash: "#/cards" });
     const card = manifest.cards[0];

@@ -19,7 +19,6 @@ export const EMPTY_SESSION_OVERRIDES: SessionOverrides = {
   contextLoading: null,
   scope: null,
   harness: null,
-  voiceSteOn: null,
   vocabs: null,
   refPin: "main",
 };
@@ -109,7 +108,6 @@ function differsFromDefaults(
     resolved.contextLoading !== defaults.contextLoading ||
     resolved.scope.trim() !== defaults.scope.trim() ||
     resolved.harness !== defaults.harness ||
-    resolved.voiceSteOn !== defaults.voiceSteOn ||
     !sameStringList(resolved.vocabSlugs, defaults.vocabSlugs) ||
     explicitVocabsInTaskOnly
   );
@@ -131,7 +129,6 @@ export function resolveEffectiveSettings(
     contextLoading: profile.contextLoading,
     scope: profile.defaultScope,
     harness: profile.harness,
-    voiceSteOn: profile.voiceSteOn,
     vocabSlugs: profile.defaultVocabs ?? [],
   };
   const resolved = {
@@ -143,7 +140,6 @@ export function resolveEffectiveSettings(
     contextLoading: sessionOverrides.contextLoading ?? defaults.contextLoading,
     scope: sessionOverrides.scope ?? defaults.scope,
     harness: sessionOverrides.harness ?? defaults.harness,
-    voiceSteOn: sessionOverrides.voiceSteOn ?? defaults.voiceSteOn,
     vocabSlugs: sessionOverrides.vocabs ?? defaults.vocabSlugs,
     refPin: sessionOverrides.refPin,
   };
@@ -178,7 +174,6 @@ export function buildSavedProfile(
     contextLoading: eff.contextLoading,
     defaultScope: eff.scope,
     harness: eff.harness,
-    voiceSteOn: eff.voiceSteOn,
     defaultVocabs: eff.vocabSlugs,
   };
 }

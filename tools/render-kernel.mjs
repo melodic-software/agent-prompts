@@ -85,7 +85,7 @@ export function renderCard(kernel) {
     .flatMap((section) => section.rules)
     .filter((rule) => rule.reanchor)
     .map((rule) => `- ${rule.reanchorText}`);
-  return `${["Re-anchor on the engineering kernel:", "", ...bullets].join("\n")}\n`;
+  return `${["Re-anchor on the engineering rules:", "", ...bullets].join("\n")}\n`;
 }
 
 function measure(starter, card) {

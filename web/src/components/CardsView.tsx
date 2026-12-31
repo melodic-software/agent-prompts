@@ -4,6 +4,7 @@ import {
   ALL_CARD_STAGES,
   ANYTIME_CARD_STAGE,
   composeCombinedCards,
+  composeSessionAddendum,
   filterCards,
   groupLifecycleCards,
   selectAnytimeCards,
@@ -17,6 +18,7 @@ import { Icon } from "./Icons.tsx";
 import { InlineCodeText } from "./MarkdownContent.tsx";
 import { SearchEmptyState } from "./SearchEmptyState.tsx";
 import { SearchField } from "./SearchField.tsx";
+import { TemporaryRulesField } from "./TemporaryRulesField.tsx";
 
 interface CardsViewProps {
   readonly cards: readonly PromptCard[];
@@ -140,6 +142,8 @@ export function CardsView({ cards, state, buildShareUrl, onCopyText, onOpenDoc }
     [cards, state.selectedSlugs],
   );
 
+  const copyable = composeSessionAddendum(cards, state.selectedSlugs, state.temporaryRules);
+
   const stageCounts = useMemo(() => {
     const counts = new Map<string, number>();
     for (const card of cards) counts.set(card.stage, (counts.get(card.stage) ?? 0) + 1);
@@ -151,11 +155,13 @@ export function CardsView({ cards, state, buildShareUrl, onCopyText, onOpenDoc }
   }
 
   function copyCombined() {
-    if (!combined.text) return;
+    if (!copyable) return;
     const count = combined.ordered.length;
     onCopyText(
-      combined.text,
-      `Copied ${count} combined card${count === 1 ? "" : "s"} (${combined.totalWords}w)`,
+      copyable,
+      count === 0
+        ? "Copied temporary rules"
+        : `Copied ${count} combined card${count === 1 ? "" : "s"} (${combined.totalWords}w)`,
       () => markCopied("__combined__"),
     );
   }
@@ -166,12 +172,12 @@ export function CardsView({ cards, state, buildShareUrl, onCopyText, onOpenDoc }
   }
 
   return (
-    <div className={`cards-view ${combined.ordered.length > 0 ? "has-tray" : ""}`.trim()}>
+    <div className={`cards-view ${copyable ? "has-tray" : ""}`.trim()}>
       <header className="cards-header">
         <div>
           <h1 className="cards-title">Injectable prompt cards</h1>
           <p className="cards-subtitle">
-            Short recency nudges with zero startup tokens. Follow the 0-to-5 sequence as work
+            Short rules to add at any time in a session. Follow the 0-to-5 sequence as work
             progresses, or click Anytime controls to steer concurrent sessions.
           </p>
         </div>
@@ -215,6 +221,8 @@ export function CardsView({ cards, state, buildShareUrl, onCopyText, onOpenDoc }
             );
           })}
         </fieldset>
+
+        <TemporaryRulesField value={state.temporaryRules} onChange={state.setTemporaryRules} />
       </header>
 
       {filtered.length === 0 ? (
@@ -298,7 +306,7 @@ export function CardsView({ cards, state, buildShareUrl, onCopyText, onOpenDoc }
         </div>
       )}
 
-      {combined.ordered.length > 0 ? (
+      {copyable ? (
         <aside
           className="cards-tray"
           aria-label="Combined cards selection"

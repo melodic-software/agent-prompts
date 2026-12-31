@@ -98,3 +98,15 @@ export function composeCombinedCards(
   const totalWords = ordered.reduce((sum, card) => sum + card.words, 0);
   return { text, ordered, totalWords };
 }
+
+/** The text a session adds after a prompt: the cards that are on, then the person's own rules. */
+export function composeSessionAddendum(
+  cards: readonly PromptCard[],
+  selectedSlugs: readonly string[],
+  temporaryRules: string,
+): string {
+  const own = temporaryRules.trim();
+  return [composeCombinedCards(cards, selectedSlugs).text, own && `## Temporary rules\n\n${own}`]
+    .filter(Boolean)
+    .join("\n\n");
+}

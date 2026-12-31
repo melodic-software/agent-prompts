@@ -46,6 +46,16 @@ test_cards_slice_validation() {
     "em-dash not permitted in card payload" \
     --prompts-dir "$dir/prompts"
 
+  local term
+  for term in 'Keep Ask First boundaries.' 'Act on A, align before B.' 'Fail closed on Class C.'; do
+    dir="$(run_case_dir cards-undefined-term-fail)"
+    add_cards_fixture "$dir"
+    printf '\n- %s\n' "$term" >>"$dir/prompts/cards/ground-truth.md"
+    assert_fail_match "card using an undefined term fails: $term" \
+      "term only ROOT.md or the kernel defines" \
+      --prompts-dir "$dir/prompts"
+  done
+
   dir="$(run_case_dir cards-word-cap-fail)"
   add_cards_fixture "$dir"
   printf 'Word %.0s' {1..100} >"$dir/prompts/cards/ground-truth.md"

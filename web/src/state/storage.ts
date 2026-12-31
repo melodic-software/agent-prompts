@@ -40,7 +40,6 @@ export function normalizeProfile(raw: Partial<Profile>): Profile {
     harness: nonEmptyString(raw.harness, base.harness),
     outputMode: oneOf(OUTPUT_MODES, raw.outputMode, base.outputMode),
     wrapperOn: typeof raw.wrapperOn === "boolean" ? raw.wrapperOn : base.wrapperOn,
-    voiceSteOn: typeof raw.voiceSteOn === "boolean" ? raw.voiceSteOn : base.voiceSteOn,
     url: stringOrEmpty(raw.url),
     body: stringOrEmpty(raw.body),
     lifecycleStage: isLifecycleStage(raw.lifecycleStage) ? raw.lifecycleStage : "auto",
@@ -203,6 +202,7 @@ export function loadPersistedState(
     localPrompts: [],
     localVocabs: [],
     customVocabPresets: [],
+    temporaryRules: "",
   };
 
   let raw: string | null = null;
@@ -230,6 +230,7 @@ export function loadPersistedState(
       customVocabPresets: Array.isArray(parsed.customVocabPresets)
         ? normalizeCustomPresets(parsed.customVocabPresets)
         : [],
+      temporaryRules: stringOrEmpty(parsed.temporaryRules),
     };
   } catch {
     if (raw) onUnreadable(keepUnreadableState(raw));

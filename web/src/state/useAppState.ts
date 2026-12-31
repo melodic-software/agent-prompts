@@ -30,7 +30,7 @@ import {
   saveSessionDefaultsOpen,
 } from "./storage.ts";
 import { restoreMissingItem, scrollWindowToTop, toggleInSet, undoToast } from "./uiHooks.ts";
-import { useAppShortcuts } from "./useAppShortcuts.ts";
+import { useAppShortcuts, useShortcutDialogs } from "./useAppShortcuts.ts";
 import { useCardsState } from "./useCardsState.ts";
 import { useProfilesState } from "./useProfilesState.ts";
 import { useToastStore } from "./useToast.ts";
@@ -78,9 +78,8 @@ export function useAppState(manifest: Manifest) {
   const [paramValues, setParamValues] = useState<ParamValuesMap>({});
   const [localPrompts, setLocalPrompts] = useState<readonly PromptItem[]>(initial.localPrompts);
   const docs = useDocPaneState(manifest);
-  const cards = useCardsState(manifest);
-  const [pickerOpen, setPickerOpen] = useState(false);
-  const [shortcutsOpen, setShortcutsOpen] = useState(false);
+  const cards = useCardsState(manifest, initial.temporaryRules);
+  const dialogs = useShortcutDialogs();
 
   const profiles = useProfilesState({
     initial,
@@ -154,6 +153,7 @@ export function useAppState(manifest: Manifest) {
       localPrompts,
       localVocabs: vocab.localVocabs,
       customVocabPresets: vocab.customVocabPresets,
+      temporaryRules: cards.temporaryRules,
     },
     profiles.reportStorageResult,
     unreadable,
@@ -168,9 +168,6 @@ export function useAppState(manifest: Manifest) {
     },
     [showToast],
   );
-
-  const openPicker = useCallback(() => setPickerOpen(true), []);
-  const openShortcuts = useCallback(() => setShortcutsOpen(true), []);
 
   const currentRoute = deriveAppRoute({
     nav,
@@ -222,9 +219,10 @@ export function useAppState(manifest: Manifest) {
     sessionOverrides,
     paramValues,
     attachedVocabs,
+    addendum: cards.addendum,
     copyText,
-    onOpenPicker: openPicker,
-    onOpenShortcuts: openShortcuts,
+    onOpenPicker: dialogs.openPicker,
+    onOpenShortcuts: dialogs.openShortcuts,
     canCopyPrompt: nav === "prompts" && view === "composer",
   });
 
@@ -305,6 +303,7 @@ export function useAppState(manifest: Manifest) {
       localVocabs: vocab.localVocabs,
       customVocabPresets: vocab.customVocabPresets,
       pinned: pinnedSlugs,
+      temporaryRules: cards.temporaryRules,
     });
     showToast("Exported local backup JSON");
   }
@@ -316,6 +315,7 @@ export function useAppState(manifest: Manifest) {
         profiles.importProfiles(parsed.universalProfile, parsed.customProfiles);
         if (Array.isArray(parsed.localPrompts)) setLocalPrompts(parsed.localPrompts);
         vocab.importVocabBackup(parsed.localVocabs, parsed.customVocabPresets);
+        if (parsed.temporaryRules !== undefined) cards.setTemporaryRules(parsed.temporaryRules);
         if (Array.isArray(parsed.pinned)) setPinned(new Set(parsed.pinned));
         showToast("Imported local backup JSON");
       },
@@ -419,10 +419,7 @@ export function useAppState(manifest: Manifest) {
     allPrompts,
     selectedItem,
     ...docs,
-    pickerOpen,
-    setPickerOpen,
-    shortcutsOpen,
-    setShortcutsOpen,
+    ...dialogs,
     currentRoute,
     shareBaseHref,
     buildShareUrlForRoute,

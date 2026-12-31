@@ -31,7 +31,6 @@ const NEW_PROFILE = {
   wrapperOn: true,
   lifecycleStage: "auto",
   customRuleRefs: [],
-  voiceSteOn: false,
   defaultVocabs: [],
   url: "https://example.com/overrides.md",
   body: "- Team bullet",

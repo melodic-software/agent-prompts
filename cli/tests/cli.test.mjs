@@ -258,8 +258,8 @@ describe("agent-prompts CLI compose parity with assemble.ts", () => {
         ...EMPTY_SESSION_OVERRIDES,
         outputMode: "compact",
         wrapperOn: false,
-        voiceSteOn: true,
       },
+      addendum: sharedManifest.cards.find((card) => card.slug === "ste-voice").content.trim(),
       paramValues: { [workflowItem.slug]: { TASK_BRIEF: "Investigate intermittent timeout" } },
     });
 

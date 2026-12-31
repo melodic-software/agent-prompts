@@ -1,5 +1,5 @@
 Maximize safe autonomy and execute directly:
 
 - Execute authorized commits, pushes, PRs, check fixes, merges, deploys, and browser actions directly; never hand routine steps back.
-- Keep standing Ask First and Never boundaries intact; beyond those, escalate only for intent, vision, goals, subjective taste, critical security, or added paid spend.
+- Every approval and prohibition in your loaded instructions stays in force. Beyond those, escalate only for intent, vision, goals, subjective taste, critical security, added paid spend, publishing in my name, or new or changed standards, names, and conventions.
 - When a true auth or elevation wall requires my terminal, emit one copy-paste-safe, idempotent command block in exact order.

@@ -50,10 +50,7 @@ interface AssemblyContext {
   readonly isOverrideSlot: boolean;
   readonly hasProfileBody: boolean;
   readonly hasProfileUrl: boolean;
-  readonly voiceSteItem: PromptItem | null;
 }
-
-const STE_PROMPT_SLUG = "apply-simplified-technical-english";
 
 const COMPACT_EXCLUDED_PARAMS = new Set([
   "HARNESS_OVERLAY",
@@ -171,7 +168,6 @@ function buildCompactPrompt(ctx: AssemblyContext): string {
   const base = rawBaseUrl(manifest, effective.refPin);
   const sources: string[] = [];
   appendCompactSources(sources, ctx, base);
-  if (ctx.voiceSteItem) sources.push(`- Voice override: ${base}/${ctx.voiceSteItem.primaryPath}`);
   if (hasProfileUrl) sources.push(`- Profile overrides: ${profile.url.trim()}`);
   const lines = sources.length > 0 ? [COMPACT_FETCH_DIRECTIVE, "", ...sources, "", "---", ""] : [];
 
@@ -207,7 +203,6 @@ function buildInlineOverrides(ctx: AssemblyContext): string[] {
   if (ctx.hasProfileUrl && !(profile.optInDeploy && ctx.hasProfileBody)) {
     blocks.push(`Fetch and apply profile overrides verbatim from: ${profile.url.trim()}`);
   }
-  if (ctx.voiceSteItem?.verbatimMd) blocks.push(ctx.voiceSteItem.verbatimMd.trim());
   if (item.kind !== "general" && isOverrideSlot && effective.wrapperOn) {
     blocks.push(ctx.renderBody());
   }
@@ -258,15 +253,6 @@ function buildInlinePrompt(ctx: AssemblyContext): string {
   return sections.join("\n\n---\n\n").trim();
 }
 
-export function supportsVoiceSte(item: PromptItem): boolean {
-  return item.slug !== STE_PROMPT_SLUG;
-}
-
-function findVoiceSteItem(manifest: Manifest, item: PromptItem): PromptItem | null {
-  if (!supportsVoiceSte(item)) return null;
-  return manifest.prompts.find((p) => p.slug === STE_PROMPT_SLUG) ?? null;
-}
-
 export function buildAssembledPrompt(options: {
   readonly manifest: Manifest;
   readonly item: PromptItem;
@@ -275,6 +261,7 @@ export function buildAssembledPrompt(options: {
   readonly sessionOverrides: SessionOverrides;
   readonly paramValues: ParamValuesMap;
   readonly vocabDocs?: readonly VocabDoc[];
+  readonly addendum?: string;
 }): AssembledPrompt {
   const { manifest, item, profile, overridesOn, sessionOverrides, paramValues } = options;
   const effective = resolveEffectiveSettings(item, profile, sessionOverrides, paramValues);
@@ -305,10 +292,13 @@ export function buildAssembledPrompt(options: {
     isOverrideSlot: item.slot.toLowerCase().includes("override"),
     hasProfileBody: overridesOn && profile.body.trim().length > 0,
     hasProfileUrl: overridesOn && profile.url.trim().length > 0,
-    voiceSteItem: effective.voiceSteOn ? findVoiceSteItem(manifest, item) : null,
   };
 
-  if (effective.outputMode === "task-only") return { text: buildTaskOnlyPrompt(ctx), effective };
-  if (effective.outputMode === "compact") return { text: buildCompactPrompt(ctx), effective };
-  return { text: buildInlinePrompt(ctx), effective };
+  const build = {
+    "task-only": buildTaskOnlyPrompt,
+    compact: buildCompactPrompt,
+    inline: buildInlinePrompt,
+  }[effective.outputMode];
+  const text = [build(ctx), options.addendum].filter(Boolean).join("\n\n---\n\n");
+  return { text, effective };
 }

@@ -1,4 +1,3 @@
-import { supportsVoiceSte } from "../domain/assemble.ts";
 import { CONTEXT_LOADING_MODES, DELIVERY_MODES } from "../domain/effectiveSettings.ts";
 import { getLifecycleStageSpec } from "../domain/lifecycleStages.ts";
 import type {
@@ -42,7 +41,6 @@ function buildSessionSummaryParts(effective: EffectiveSettings, headSha: string)
     effective.contextLoading,
   ];
   if (effective.scope.trim()) parts.push(`scope: ${effective.scope.trim()}`);
-  if (effective.voiceSteOn) parts.push("80% STE");
   if (effective.refPin === "sha") parts.push(`pin: ${headSha}`);
   return parts;
 }
@@ -186,15 +184,6 @@ export function SessionDefaultsCard(props: SessionDefaultsCardProps) {
                   onChange={(e) => onPatchSession({ scope: e.target.value })}
                 />
               </div>
-
-              {supportsVoiceSte(item) ? (
-                <SwitchRow
-                  title="80% STE voice override"
-                  hint="Concise active-voice replies"
-                  checked={effective.voiceSteOn}
-                  onToggle={() => onPatchSession({ voiceSteOn: !effective.voiceSteOn })}
-                />
-              ) : null}
 
               {effective.outputMode === "compact" ? (
                 <SwitchRow

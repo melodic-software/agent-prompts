@@ -11,6 +11,7 @@ import type {
   Manifest,
   ParamValuesMap,
   Profile,
+  PromptCard,
   PromptItem,
   RenderView,
   SessionOverrides,
@@ -19,6 +20,8 @@ import type {
   VocabPreset,
 } from "../domain/types.ts";
 import { useCopiedKey } from "../state/uiHooks.ts";
+import type { useCardsState } from "../state/useCardsState.ts";
+import { CardSwitches } from "./CardSwitches.tsx";
 import { ComposerHeader } from "./ComposerHeader.tsx";
 import { ComposerRail } from "./ComposerRail.tsx";
 import { Icon } from "./Icons.tsx";
@@ -38,6 +41,8 @@ interface ComposerViewProps {
   readonly allVocabs: readonly VocabDoc[];
   readonly vocabPresets: readonly VocabPreset[];
   readonly attachedVocabs: readonly VocabDoc[];
+  readonly cards: readonly PromptCard[];
+  readonly cardsState: ReturnType<typeof useCardsState>;
   readonly docsByPath: ReadonlyMap<string, DocLinkTarget>;
   readonly pinned: ReadonlySet<string>;
   readonly search: string;
@@ -81,6 +86,8 @@ export function ComposerView(props: ComposerViewProps) {
     allVocabs,
     vocabPresets,
     attachedVocabs,
+    cards,
+    cardsState,
     docsByPath,
     pinned,
     search,
@@ -120,8 +127,18 @@ export function ComposerView(props: ComposerViewProps) {
         sessionOverrides,
         paramValues,
         vocabDocs: attachedVocabs,
+        addendum: cardsState.addendum,
       }),
-    [manifest, item, activeProfile, overridesOn, sessionOverrides, paramValues, attachedVocabs],
+    [
+      manifest,
+      item,
+      activeProfile,
+      overridesOn,
+      sessionOverrides,
+      paramValues,
+      attachedVocabs,
+      cardsState.addendum,
+    ],
   );
   const eff = assembled.effective;
   const activeRuleDocs = useMemo(() => resolveActiveRuleDocs(manifest, eff), [manifest, eff]);
@@ -220,6 +237,8 @@ export function ComposerView(props: ComposerViewProps) {
             onResetSession={onResetSession}
             onSaveSessionToProfile={onSaveSessionToProfile}
           />
+
+          <CardSwitches cards={cards} state={cardsState} />
 
           <VocabPickerCard
             allVocabs={allVocabs}

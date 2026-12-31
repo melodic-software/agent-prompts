@@ -236,7 +236,6 @@ export interface Profile {
   readonly wrapperOn: boolean;
   readonly lifecycleStage?: LifecycleStage;
   readonly customRuleRefs?: readonly string[];
-  readonly voiceSteOn: boolean;
   readonly defaultVocabs?: readonly string[];
   readonly url: string;
   readonly body: string;
@@ -251,7 +250,6 @@ export interface SessionOverrides {
   readonly contextLoading: ContextLoading | null;
   readonly scope: string | null;
   readonly harness: string | null;
-  readonly voiceSteOn: boolean | null;
   readonly vocabs: readonly string[] | null;
   readonly refPin: RefPin;
 }
@@ -266,7 +264,6 @@ export interface EffectiveSettings {
   readonly contextLoading: ContextLoading;
   readonly scope: string;
   readonly harness: string;
-  readonly voiceSteOn: boolean;
   readonly vocabSlugs: readonly string[];
   readonly refPin: RefPin;
   readonly isModifiedFromProfile: boolean;
@@ -296,6 +293,7 @@ export interface PersistedState {
   readonly localPrompts: readonly PromptItem[];
   readonly localVocabs: readonly VocabDoc[];
   readonly customVocabPresets: readonly VocabPreset[];
+  readonly temporaryRules: string;
 }
 
 export interface BackupPayload {
@@ -306,4 +304,5 @@ export interface BackupPayload {
   readonly localVocabs: readonly VocabDoc[];
   readonly customVocabPresets: readonly VocabPreset[];
   readonly pinned: readonly string[];
+  readonly temporaryRules: string;
 }

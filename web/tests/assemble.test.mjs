@@ -19,6 +19,7 @@ function assemble(
     overrides = {},
     paramValues = {},
     vocabDocs,
+    addendum,
   } = {},
 ) {
   return buildAssembledPrompt({
@@ -29,6 +30,7 @@ function assemble(
     sessionOverrides: { ...EMPTY_SESSION_OVERRIDES, ...overrides },
     paramValues,
     vocabDocs,
+    addendum,
   });
 }
 
@@ -100,7 +102,7 @@ describe("prompt assembly", () => {
     );
   });
 
-  test("includes adapter symmetrically in Inline mode and composes 80% STE voice", () => {
+  test("includes adapter symmetrically in Inline mode and appends the addendum last", () => {
     const item = findPrompt("audit-dependencies");
     const out = assemble(item, {
       profile: {
@@ -112,13 +114,14 @@ describe("prompt assembly", () => {
         body: "- Custom override bullet",
       },
       overridesOn: true,
-      overrides: { outputMode: "inline", harness: "codex", voiceSteOn: true },
+      overrides: { outputMode: "inline", harness: "codex" },
+      addendum: "ADDENDUM",
     });
 
     assert.match(out.text, /## Harness adapter \(codex\)/);
     assert.match(out.text, /- `DELIVERY_MODE`: `read-only`/);
     assert.match(out.text, /- Custom override bullet/);
-    assert.match(out.text, /ASD-STE100/);
+    assert.ok(out.text.endsWith("\n\n---\n\nADDENDUM"));
   });
 
   test("supports local {{PARAM}} substitution and URL-only profile fallback", () => {

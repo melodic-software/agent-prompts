@@ -165,22 +165,13 @@ export function ProfileDefaultsFields(props: ProfileDefaultsFieldsProps) {
         onChange={(defaultVocabs) => onChange({ ...draft, defaultVocabs })}
       />
 
-      <div className="two-col">
-        <SwitchRow
-          title="Include universal rules"
-          className="profile-switch-box"
-          checked={draft.wrapperOn}
-          disabled={readOnly}
-          onToggle={() => onChange({ ...draft, wrapperOn: !draft.wrapperOn })}
-        />
-        <SwitchRow
-          title="80% STE voice"
-          className="profile-switch-box"
-          checked={draft.voiceSteOn}
-          disabled={readOnly}
-          onToggle={() => onChange({ ...draft, voiceSteOn: !draft.voiceSteOn })}
-        />
-      </div>
+      <SwitchRow
+        title="Include universal rules"
+        className="profile-switch-box"
+        checked={draft.wrapperOn}
+        disabled={readOnly}
+        onToggle={() => onChange({ ...draft, wrapperOn: !draft.wrapperOn })}
+      />
 
       <div className="field">
         <HintedLabel htmlFor="pfUrl" label="Public raw overrides URL" hint="Optional" />

@@ -1,5 +1,5 @@
 import { buildAssembledPrompt, EMPTY_SESSION_OVERRIDES } from "../../web/src/domain/assemble.ts";
-import { composeCombinedCards } from "../../web/src/domain/cards.ts";
+import { composeCombinedCards, composeSessionAddendum } from "../../web/src/domain/cards.ts";
 import { buildCatalog, hasCommit } from "../../web/src/domain/catalog.ts";
 import {
   createDefaultUniversalProfile,
@@ -206,6 +206,8 @@ function warnIfPlaceholderRepo(
   );
 }
 
+const VOICE_STE_CARD = "ste-voice";
+
 export function executeComposeCommand(
   manifest: Manifest,
   cmd: ComposeCommand,
@@ -229,7 +231,6 @@ export function executeComposeCommand(
     contextLoading: cmd.context,
     scope: cmd.scope,
     harness,
-    voiceSteOn: cmd.voiceSte ? true : null,
     vocabs: vocabDocs ? vocabDocs.map((doc) => doc.slug) : null,
     refPin: cmd.refPin,
   };
@@ -242,6 +243,7 @@ export function executeComposeCommand(
     sessionOverrides,
     paramValues,
     ...(vocabDocs ? { vocabDocs } : {}),
+    addendum: composeSessionAddendum(manifest.cards, cmd.voiceSte ? [VOICE_STE_CARD] : [], ""),
   });
 
   if (assembled.effective.outputMode === "compact") {

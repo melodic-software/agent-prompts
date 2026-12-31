@@ -53,6 +53,8 @@ export function readBackupJsonFile(
         customProfiles: normalizedCustom,
         localVocabs: normalizedLocalVocabs,
         customVocabPresets: normalizedCustomPresets,
+        temporaryRules:
+          typeof parsed.temporaryRules === "string" ? parsed.temporaryRules : undefined,
       });
     } catch {
       onError();
