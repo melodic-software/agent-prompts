@@ -345,7 +345,10 @@ describe("copies of lists, terms and documents", () => {
     const ids = ["zeta:0", "zeta:1"];
     const section = buildCopy(lib, { ...base, ids, purpose: null });
     assert.equal(section.text, "# Words\n\n## Zeta\n\n- beta\n- alpha");
-    assert.equal(describeParts(section.parts), "Words, Zeta, 2 terms, nothing else");
+    assert.equal(
+      describeParts(section.parts),
+      "Words, Zeta, 2 terms, without explanations, nothing else",
+    );
     const explained = buildCopy(lib, { ...base, ids, explained: true });
     assert.ok(explained.text.endsWith("# Words\n\n## Zeta\n\n- beta (second)\n- alpha (first)"));
     assert.equal(
@@ -354,7 +357,10 @@ describe("copies of lists, terms and documents", () => {
     );
     const list = buildCopy(lib, { ...base, format: "checklist", ids: ["zeta:1", "eta:0"] });
     assert.equal(list.text, "# Words\n\n## Zeta\n\n- [ ] alpha\n\n## Eta\n\n- [ ] gamma");
-    assert.equal(describeParts(list.parts), "Words, 2 terms, as a checklist, nothing else");
+    assert.equal(
+      describeParts(list.parts),
+      "Words, 2 terms, as a checklist, without explanations, nothing else",
+    );
     assert.equal(buildCopy(lib, { ...base, ids: ["gone:3"] }), null);
   });
 

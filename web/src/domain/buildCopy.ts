@@ -32,6 +32,7 @@ import type {
 } from "./types.ts";
 import {
   describeForm,
+  describeListForm,
   inForm,
   requestBesideTask,
   requestFor,
@@ -287,7 +288,7 @@ function buildLists(library: CopyLibrary, choice: ListsChoice): BuiltCopy {
     }),
     parts: [
       { kind: "lists", items: itemsOf(lists) },
-      ...formPart(describeForm(choice, choice.format)),
+      ...formPart(describeListForm(choice, choice.format)),
     ],
   };
 }
@@ -356,7 +357,7 @@ function buildTerms({ vocabs, manifest, learning }: CopyLibrary, choice: TermsCh
         title: sections.length === 1 ? `${title}, ${sections[0]?.title}` : title,
         count,
       },
-      ...formPart(describeForm(choice, choice.format)),
+      ...formPart(describeListForm(choice, choice.format)),
     ],
   };
 }

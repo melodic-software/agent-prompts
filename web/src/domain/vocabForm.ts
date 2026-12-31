@@ -62,3 +62,12 @@ export function describeForm(form: TermsForm, format: ListFormat = "terms"): rea
     ...(explained ? ["with explanations"] : []),
   ];
 }
+
+/** The page shows explanations beside the terms, so a copy of only these terms says that it leaves them out. */
+export const describeListForm = (
+  form: TermsForm,
+  format: ListFormat = "terms",
+): readonly string[] =>
+  form.explained || format === "urls"
+    ? describeForm(form, format)
+    : [...describeForm(form, format), "without explanations"];

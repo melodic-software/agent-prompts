@@ -115,7 +115,7 @@ function takeTerms(app: App, { doc, route, ids, total }: ListBarProps) {
   if (ids.length === 0) {
     const chosen = { slugs: [slug] };
     return {
-      hint: total > 0 ? pluralizeTerms(total) : "",
+      hint: total > 0 ? `${pluralizeTerms(total)}, without explanations` : "",
       request: chooseLists(chosen),
       label: "Copy list",
       copyAs: otherListCopies(app, chosen, page),
@@ -123,7 +123,7 @@ function takeTerms(app: App, { doc, route, ids, total }: ListBarProps) {
   }
   const terms = chooseTerms(slug, ids);
   return {
-    hint: `${ids.length} of ${pluralizeTerms(total)}`,
+    hint: `${ids.length} of ${pluralizeTerms(total)}, without explanations`,
     explanation: `Copy takes the ${pluralizeTerms(ids.length)} you ticked, not the whole list`,
     request: terms,
     label: `Copy ${pluralizeTerms(ids.length)}`,
