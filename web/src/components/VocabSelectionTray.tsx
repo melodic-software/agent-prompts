@@ -149,6 +149,7 @@ export function VocabSelectionTray(props: VocabSelectionTrayProps) {
               type="button"
               className={`btn btn-primary btn-sm${copiedAction ? " btn-copied" : ""}`}
               data-testid="vocab-copy-btn"
+              data-main-copy=""
               onClick={onCopySelected}
             >
               <Icon name={copyIcon} small />

@@ -135,6 +135,7 @@ export function QuickPickerDialog(props: QuickPickerDialogProps) {
                   <button
                     key={p.slug}
                     id={`picker-opt-${p.slug}`}
+                    data-copy-slug={p.slug}
                     type="button"
                     role="option"
                     aria-selected={isHighlighted}

@@ -1,16 +1,16 @@
 import { useEffect, useId, useMemo, useRef, useState } from "react";
 
+import type { TermsChoice } from "../domain/copyChoice.ts";
 import type { VocabDoc } from "../domain/types.ts";
 import {
   buildSelectedTermsMarkdown,
-  formatSectionMarkdown,
   parseVocabSections,
   sortVocabSections,
   type VocabSection,
   type VocabTermItem,
   type VocabTermOrder,
 } from "../domain/vocabSections.ts";
-import { type CopyTextFn, toggleInSet, useCopiedKey } from "../state/uiHooks.ts";
+import { type CopyFn, toggleInSet, useCopiedKey } from "../state/uiHooks.ts";
 import { CopyActionButton } from "./CopyActionButton.tsx";
 import { InlineCodeText } from "./MarkdownContent.tsx";
 import { SegmentedControl } from "./SegmentedControl.tsx";
@@ -32,7 +32,7 @@ export interface VocabInspectorSectionsProps {
   readonly tickedTerms: readonly string[];
   readonly onTickTerms: (ids: readonly string[]) => void;
   readonly onClearTickedTerms: () => void;
-  readonly onCopyText: CopyTextFn;
+  readonly onCopy: CopyFn;
   readonly onOrchestrateSelected?: ((selectedMarkdown: string) => void) | undefined;
 }
 
@@ -232,7 +232,7 @@ function VocabSectionCard(props: {
 
 export function VocabInspectorSections(props: VocabInspectorSectionsProps) {
   const { doc, tickedTerms, onTickTerms, onClearTickedTerms } = props;
-  const { onCopyText, onOrchestrateSelected } = props;
+  const { onCopy, onOrchestrateSelected } = props;
   const [displayMode, setDisplayMode] = useState<VocabDisplayMode>("full");
   const [termOrder, setTermOrder] = useState<VocabTermOrder>("conceptual");
   const { copiedKey, markCopied } = useCopiedKey();
@@ -263,26 +263,10 @@ export function VocabInspectorSections(props: VocabInspectorSectionsProps) {
     onTickTerms([...next]);
   }
 
-  function handleCopySelected(asChecklist: boolean) {
-    const markdown = buildSelectedTermsMarkdown(doc.title, sections, selectedIds, {
-      asChecklist,
-      termsOnly,
-    });
-    if (!markdown) return;
-    const key = asChecklist ? "checklist" : "selected";
-    const message = asChecklist
-      ? `Copied ${pluralize(selectedIds.size, "term")} as checklist`
-      : `Copied ${pluralize(selectedIds.size, "selected term")}`;
-    void onCopyText(markdown, message, () => markCopied(key));
-  }
-
-  function handleCopySection(section: VocabSection) {
-    void onCopyText(
-      formatSectionMarkdown(section.title, section.items, termsOnly),
-      `Copied "${section.title}" (${pluralize(section.items.length, "term")})`,
-      () => markCopied(`section:${section.id}`),
+  const copyTerms = (shape: TermsChoice["shape"], ids: readonly string[], key: string) =>
+    void onCopy({ kind: "terms", slug: doc.slug, ids, shape, termsOnly, order: termOrder }, () =>
+      markCopied(key),
     );
-  }
 
   function handleOrchestrate() {
     if (!onOrchestrateSelected) return;
@@ -314,8 +298,8 @@ export function VocabInspectorSections(props: VocabInspectorSectionsProps) {
         selectedSectionCount={selectedSectionCount}
         copiedKey={copiedKey}
         hasOrchestrate={Boolean(onOrchestrateSelected)}
-        onCopySelected={() => handleCopySelected(false)}
-        onCopyChecklist={() => handleCopySelected(true)}
+        onCopySelected={() => copyTerms("terms", [...selectedIds], "selected")}
+        onCopyChecklist={() => copyTerms("checklist", [...selectedIds], "checklist")}
         onOrchestrate={handleOrchestrate}
         onClear={onClearTickedTerms}
       />
@@ -330,7 +314,13 @@ export function VocabInspectorSections(props: VocabInspectorSectionsProps) {
             copied={copiedKey === `section:${section.id}`}
             onToggleSection={handleToggleSection}
             onToggleItem={(id) => onTickTerms([...toggleInSet(selectedIds, id)])}
-            onCopySection={handleCopySection}
+            onCopySection={({ id, items }) =>
+              copyTerms(
+                "section",
+                items.map((item) => item.id),
+                `section:${id}`,
+              )
+            }
           />
         ))}
       </div>

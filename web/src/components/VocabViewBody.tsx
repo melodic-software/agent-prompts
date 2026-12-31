@@ -78,6 +78,7 @@ export function VocabViewBody(props: VocabViewBodyProps) {
         onAttachSingle={(slug) => viewProps.onAttachToComposer([slug])}
         onEditLocalVocab={viewProps.onEditLocalVocab}
         onRenderViewChange={viewProps.onRenderViewChange}
+        onCopy={viewProps.onCopy}
         onCopyText={viewProps.onCopyText}
         tickedTerms={vocab.tickedTerms[inspectingDoc.slug] ?? []}
         onTickTerms={(ids) => vocab.setTickedTerms(inspectingDoc.slug, ids)}
@@ -98,7 +99,6 @@ export function VocabViewBody(props: VocabViewBodyProps) {
         activeModifierIds={vocab.activeFlowModifiers}
         vocabBySlug={vocabBySlug}
         selectedVocabSet={selectedVocabSet}
-        copyMode={vocab.vocabCopyMode}
         rawBase={rawBase}
         shareUrlFor={shareUrlFor}
         selectedShareSlugs={nonLocalSelectedSlugs}

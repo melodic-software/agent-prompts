@@ -1,24 +1,14 @@
 import { useMemo, useRef, useState } from "react";
 
-import { LIST_FORMAT_LABELS } from "../domain/copyFormats.ts";
 import {
   type AppRoute,
   buildShareUrl as buildShareUrlHelper,
   defaultPagesBaseUrl,
 } from "../domain/routing.ts";
 import { blobBaseUrl, rawBaseUrl } from "../domain/sources.ts";
-import type {
-  VocabCopyMode,
-  VocabDoc,
-  VocabDomain,
-  VocabInspectContext,
-  VocabViewMode,
-} from "../domain/types.ts";
+import type { VocabDoc, VocabDomain, VocabInspectContext, VocabViewMode } from "../domain/types.ts";
 import {
   buildRelatedGraph,
-  buildVocabCompactUrls,
-  buildVocabDiagnosticPrompt,
-  buildVocabTermSnippet,
   getSelectionSuggestions,
   presetMatchesDomain,
 } from "../domain/vocabulary.ts";
@@ -31,12 +21,6 @@ import { VocabViewBody } from "./VocabViewBody.tsx";
 import type { VocabOrchestrateTarget, VocabularyViewProps } from "./vocabViewContracts.ts";
 
 export type { VocabOrchestrateTarget, VocabularyViewProps } from "./vocabViewContracts.ts";
-
-function buildCopyOutput(docs: readonly VocabDoc[], mode: VocabCopyMode, rawBase: string): string {
-  if (mode === "diagnostic") return buildVocabDiagnosticPrompt(docs);
-  if (mode === "urls") return buildVocabCompactUrls(docs, rawBase);
-  return buildVocabTermSnippet(docs);
-}
 
 function resolveCurrentVocabDocId(
   inspectingDoc: VocabDoc | null,
@@ -123,21 +107,15 @@ export function VocabularyView(props: VocabularyViewProps) {
     scrollElementIntoView(containerRef.current);
   }
 
-  function handleCopySingle(doc: VocabDoc) {
-    const text = buildCopyOutput([doc], vocab.vocabCopyMode, rawBase);
-    const label = LIST_FORMAT_LABELS[vocab.vocabCopyMode];
-    void props.onCopyText(text, `Copied "${doc.title}" (${label})`);
+  function handleCopySingle({ slug }: VocabDoc) {
+    void props.onCopy({ kind: "lists", slugs: [slug], format: "terms" });
   }
 
   function handleCopySelected() {
-    if (selectedVocabs.length === 0) return;
-    const text = buildCopyOutput(selectedVocabs, vocab.vocabCopyMode, rawBase);
-    const label = LIST_FORMAT_LABELS[vocab.vocabCopyMode];
-    const msg =
-      selectedVocabs.length === 1 && selectedVocabs[0]
-        ? `Copied "${selectedVocabs[0].title}" (${label})`
-        : `Copied ${selectedVocabs.length} vocabulary slices (${label})`;
-    void props.onCopyText(text, msg, () => markCopied("selected"));
+    const slugs = selectedVocabs.map((doc) => doc.slug);
+    void props.onCopy({ kind: "lists", slugs, format: vocab.vocabCopyMode }, () =>
+      markCopied("selected"),
+    );
   }
 
   function handleCopyTrayLink() {

@@ -103,6 +103,7 @@ function ComposerActions(props: ComposerHeaderProps) {
         icon="copy"
         label="Copy prompt"
         testId="copy-prompt-btn"
+        isMain
         title={`Copy prompt (${modKey}+Shift+C)`}
         onClick={onCopyPrompt}
       />

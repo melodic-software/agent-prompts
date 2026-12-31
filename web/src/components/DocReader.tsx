@@ -2,7 +2,7 @@ import { type ReactNode, useEffect, useRef } from "react";
 
 import { blobBaseUrl, rawBaseUrl } from "../domain/sources.ts";
 import type { DocLinkTarget, Manifest, RefPin, RenderView, RuleDoc } from "../domain/types.ts";
-import { useCopiedKey } from "../state/uiHooks.ts";
+import { type CopyFn, type CopyTextFn, useCopiedKey } from "../state/uiHooks.ts";
 import { CopyActionButton } from "./CopyActionButton.tsx";
 import { MarkdownView } from "./MarkdownContent.tsx";
 import { RenderViewToggle } from "./SegmentedControl.tsx";
@@ -21,15 +21,12 @@ interface DocReaderProps {
   readonly renderView: RenderView;
   readonly docsByPath: ReadonlyMap<string, DocLinkTarget>;
   readonly onRenderViewChange: (mode: RenderView) => void;
-  readonly onCopyText: (
-    text: string,
-    toastMessage?: string,
-    onCopied?: () => void,
-  ) => Promise<void>;
+  readonly onCopy: CopyFn;
+  readonly onCopyText: CopyTextFn;
 }
 
 export function DocReader(props: DocReaderProps) {
-  const { manifest, refPin, doc, summary, shareUrl, renderView, onCopyText } = props;
+  const { manifest, refPin, doc, summary, shareUrl, renderView, onCopy, onCopyText } = props;
   const { copiedKey, markCopied } = useCopiedKey();
   const docViewportRef = useRef<HTMLDivElement>(null);
 
@@ -102,8 +99,9 @@ export function DocReader(props: DocReaderProps) {
             copied={copiedKey === "md"}
             icon="copy"
             label="Copy markdown"
+            isMain
             onClick={() =>
-              void onCopyText(doc.content, `Copied ${doc.path}`, () => markCopied("md"))
+              void onCopy({ kind: "document", path: doc.path }, () => markCopied("md"))
             }
           />
         </div>

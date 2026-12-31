@@ -3,7 +3,7 @@ import { useMemo } from "react";
 import { filterAndSortPrompts, getCategories, paginateItems } from "../domain/filter.ts";
 import { GENERAL_SLUG } from "../domain/sources.ts";
 import type { Profile, PromptItem, SortMode } from "../domain/types.ts";
-import { useCopiedKey, usePopover } from "../state/uiHooks.ts";
+import { type CopyFn, useCopiedKey, usePopover } from "../state/uiHooks.ts";
 import { Icon } from "./Icons.tsx";
 import { InlineCodeText } from "./MarkdownContent.tsx";
 import { SearchField } from "./SearchField.tsx";
@@ -23,7 +23,7 @@ interface CatalogViewProps {
   readonly onPageChange: (page: number) => void;
   readonly onOpenPrompt: (slug: string) => void;
   readonly onTogglePin: (slug: string) => void;
-  readonly onQuickCopy: (item: PromptItem, onCopied: () => void) => void;
+  readonly onCopy: CopyFn;
   readonly onNewLocalPrompt: () => void;
   readonly onClearFilters: () => void;
 }
@@ -49,7 +49,7 @@ function CatalogCard(props: CatalogCardProps) {
   const pinAction = isPinned ? "Unpin" : "Pin";
 
   return (
-    <li className="catalog-card" data-card-slug={item.slug}>
+    <li className="catalog-card" data-copy-slug={item.slug}>
       <button type="button" className="catalog-card-body" onClick={() => onOpenPrompt(item.slug)}>
         <span className="catalog-card-title">{item.title}</span>
         <span className="catalog-card-summary">
@@ -112,7 +112,7 @@ export function CatalogView(props: CatalogViewProps) {
     onPageChange,
     onOpenPrompt,
     onTogglePin,
-    onQuickCopy,
+    onCopy,
     onNewLocalPrompt,
     onClearFilters,
   } = props;
@@ -227,7 +227,9 @@ export function CatalogView(props: CatalogViewProps) {
               copied={copiedKey === item.slug}
               onOpenPrompt={onOpenPrompt}
               onTogglePin={onTogglePin}
-              onQuickCopy={(prompt) => onQuickCopy(prompt, () => markCopied(prompt.slug))}
+              onQuickCopy={({ slug }) =>
+                void onCopy({ from: "prompt-list", slug }, () => markCopied(slug))
+              }
             />
           ))}
         </ul>

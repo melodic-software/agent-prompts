@@ -36,8 +36,10 @@ function AppMainContent({ app, onOpenLocalPrompt, onOpenLocalVocab }: AppMainCon
       <CardsView
         cards={manifest.cards}
         state={app.cards}
+        combined={app.copies.preview({ from: "extras", take: ["cards", "own-rules"] })}
         buildShareUrl={app.buildShareUrlForRoute}
-        onCopyText={app.copyText}
+        onCopy={app.copies.copy}
+        onCopyText={app.copies.copyText}
         onOpenDoc={app.openDoc}
       />
     );
@@ -60,7 +62,8 @@ function AppMainContent({ app, onOpenLocalPrompt, onOpenLocalVocab }: AppMainCon
         onSectionChange={app.setActiveRuleSection}
         onRenderViewChange={app.setRenderView}
         onBindAction={app.applyRuleBindAction}
-        onCopyText={app.copyText}
+        onCopy={app.copies.copy}
+        onCopyText={app.copies.copyText}
         onOpenDoc={app.openDoc}
       />
     );
@@ -80,7 +83,8 @@ function AppMainContent({ app, onOpenLocalPrompt, onOpenLocalVocab }: AppMainCon
         onNewLocalVocab={() => onOpenLocalVocab(null)}
         onEditLocalVocab={onOpenLocalVocab}
         onRenderViewChange={app.setRenderView}
-        onCopyText={app.copyText}
+        onCopy={app.copies.copy}
+        onCopyText={app.copies.copyText}
         onOpenDoc={app.openDoc}
       />
     );
@@ -102,7 +106,8 @@ function AppMainContent({ app, onOpenLocalPrompt, onOpenLocalVocab }: AppMainCon
         onSelectGuide={app.setActiveGuideId}
         onSectionChange={app.setActiveGuideSection}
         onRenderViewChange={app.setRenderView}
-        onCopyText={app.copyText}
+        onCopy={app.copies.copy}
+        onCopyText={app.copies.copyText}
         onOpenDoc={app.openDoc}
       />
     );
@@ -134,7 +139,7 @@ function AppMainContent({ app, onOpenLocalPrompt, onOpenLocalVocab }: AppMainCon
           scrollWindowToTop();
         }}
         onTogglePin={app.togglePin}
-        onQuickCopy={app.quickCopy}
+        onCopy={app.copies.copy}
         onNewLocalPrompt={() => onOpenLocalPrompt(null)}
         onClearFilters={() => {
           app.setSearch("");
@@ -150,7 +155,7 @@ function AppMainContent({ app, onOpenLocalPrompt, onOpenLocalVocab }: AppMainCon
       prompts={app.allPrompts}
       item={app.selectedItem}
       activeProfile={app.activeProfile}
-      overridesOn={app.overridesOn}
+      page={app.copies.page}
       sessionOverrides={app.sessionOverrides}
       paramValues={app.paramValues}
       allVocabs={app.vocab.allVocabs}
@@ -159,7 +164,6 @@ function AppMainContent({ app, onOpenLocalPrompt, onOpenLocalVocab }: AppMainCon
       cards={manifest.cards}
       cardsState={app.cards}
       isCopiedValue={app.isCopiedValue}
-      onPromptCopied={app.noteValuesCopied}
       docsByPath={app.docsByPath}
       pinned={app.pinned}
       search={app.search}
@@ -186,7 +190,8 @@ function AppMainContent({ app, onOpenLocalPrompt, onOpenLocalVocab }: AppMainCon
       onResetSession={app.resetSession}
       onSaveSessionToProfile={app.saveSessionToProfile}
       onRenderViewChange={app.setRenderView}
-      onCopyText={app.copyText}
+      onCopy={app.copies.copy}
+      onCopyText={app.copies.copyText}
       onOpenDoc={app.openDoc}
       onBrowseVocabulary={() => app.setNav("vocabulary")}
     />

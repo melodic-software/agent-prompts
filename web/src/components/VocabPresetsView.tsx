@@ -17,7 +17,7 @@ import {
   presetMatchesDomain,
   resolveVocabDocs,
 } from "../domain/vocabulary.ts";
-import { useCopiedKey } from "../state/uiHooks.ts";
+import { type CopyTextFn, useCopiedKey } from "../state/uiHooks.ts";
 import { Icon } from "./Icons.tsx";
 import { SearchField } from "./SearchField.tsx";
 import { SegmentedControl } from "./SegmentedControl.tsx";
@@ -43,11 +43,7 @@ interface VocabPresetsViewProps {
   readonly onAddPreset: (slugs: readonly string[], name: string) => void;
   readonly onAttachPreset: (slugs: readonly string[]) => void;
   readonly onDeleteCustomPreset: (id: string) => void;
-  readonly onCopyText?: (
-    text: string,
-    toastMessage?: string,
-    onCopied?: () => void,
-  ) => Promise<void>;
+  readonly onCopyText?: CopyTextFn | undefined;
   readonly onInspect: (slug: string, context?: VocabInspectContext | null) => void;
 }
 

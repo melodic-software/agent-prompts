@@ -1,13 +1,7 @@
 import { useMemo } from "react";
 
 import type { AppRoute } from "../domain/routing.ts";
-import type {
-  VocabCopyMode,
-  VocabDoc,
-  VocabFlow,
-  VocabInspectContext,
-  VocabViewMode,
-} from "../domain/types.ts";
+import type { VocabDoc, VocabFlow, VocabInspectContext, VocabViewMode } from "../domain/types.ts";
 import type { CopyTextFn } from "../state/uiHooks.ts";
 import { VocabFlowDetail } from "./VocabFlowStageFocus.tsx";
 
@@ -47,7 +41,6 @@ interface VocabGuidedFlowsViewProps {
   readonly activeModifierIds: ReadonlySet<string>;
   readonly vocabBySlug: ReadonlyMap<string, VocabDoc>;
   readonly selectedVocabSet: ReadonlySet<string>;
-  readonly copyMode: VocabCopyMode;
   readonly rawBase: string;
   readonly shareUrlFor?: ((route: AppRoute) => string) | undefined;
   readonly selectedShareSlugs?: readonly string[] | undefined;
@@ -116,7 +109,6 @@ export function VocabGuidedFlowsView(props: VocabGuidedFlowsViewProps) {
         activeModifierIds={props.activeModifierIds}
         vocabBySlug={props.vocabBySlug}
         selectedVocabSet={props.selectedVocabSet}
-        copyMode={props.copyMode}
         rawBase={props.rawBase}
         shareUrlFor={props.shareUrlFor}
         selectedShareSlugs={props.selectedShareSlugs}

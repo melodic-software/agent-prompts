@@ -1,0 +1,327 @@
+import assert from "node:assert/strict";
+import { after, beforeEach, describe, test } from "node:test";
+
+import { catchCopies } from "./copies.mjs";
+import { act, registerViteEnvHook, setupHookHarness } from "./hook-harness.mjs";
+import { manifest } from "./support.mjs";
+
+const STATE_KEY = "agent_prompts_state_v1";
+const COPIES_KEY = "agent_prompts_copies_v1";
+const TAB_KEY = "agent_prompts_tab_copies_v1";
+const GENERAL = "__general__";
+const AUDIT = "audit-unbounded-queries";
+const [CARD_A, CARD_B] = manifest.cards;
+const [LIST] = manifest.vocabularies;
+const [RULE] = manifest.rulesDocs;
+const RULES = "- never touch the billing module\n- answer in haiku";
+const TASK = "Fix the private client login";
+const FROM_PAGE = { from: "prompt-page", slug: GENERAL };
+const FROM_LIST = { from: "prompt-list", slug: GENERAL };
+const deliveryIn = (text) => /`DELIVERY_MODE`: `([^`]+)`/.exec(text)?.[1];
+
+describe("one command for every copy", () => {
+  let viteEnvHook;
+  let useAppState;
+  let copied;
+  const { fakes, renderHook, reloadHook } = setupHookHarness(async () => {
+    viteEnvHook = registerViteEnvHook();
+    ({ useAppState } = await import("../src/state/useAppState.ts"));
+  });
+  after(() => viteEnvHook.deregister());
+  beforeEach((t) => {
+    fakes.localStorage.clear();
+    copied = catchCopies(t, fakes);
+  });
+
+  const openTab = () => renderHook(() => useAppState(manifest));
+  const reloadTab = () => reloadHook(() => useAppState(manifest));
+  const save = (state) => fakes.localStorage.setItem(STATE_KEY, JSON.stringify(state));
+  const copyAs = (tab, request) => act(() => tab.current.copies.copy(request));
+  const again = (tab, id) => act(() => tab.current.copies.takeAgain(id));
+  const inBrowser = () => fakes.localStorage.getItem(COPIES_KEY);
+
+  async function openUsualSet() {
+    save({ temporaryRules: RULES, selectedSlug: GENERAL });
+    const tab = await openTab();
+    await act(() => tab.current.cards.toggleSelect(CARD_A.slug));
+    await act(() => tab.current.cards.toggleSelect(CARD_B.slug));
+    await act(() => tab.current.setParam(GENERAL, "TASK_BRIEF", TASK));
+    return tab;
+  }
+
+  describe("take again", () => {
+    test("the same tab gives the identical text, also after a reload, and switches nothing on", async () => {
+      const tab = await openUsualSet();
+      await copyAs(tab, FROM_PAGE);
+      await act(() => tab.current.cards.clearSelection());
+      await again(tab);
+      const reloaded = await reloadTab();
+      await again(reloaded);
+      assert.match(copied[0], new RegExp(TASK));
+      assert.match(copied[0], /answer in haiku/);
+      assert.deepEqual(copied, Array(3).fill(copied[0]));
+      assert.deepEqual(reloaded.current.cards.selectedSlugs, []);
+    });
+
+    test("a new tab gives it without the words for the task and with the own rules of now", async () => {
+      const tab = await openUsualSet();
+      await copyAs(tab, FROM_PAGE);
+      await act(() => tab.current.cards.setTemporaryRules("- the rules of today"));
+      const next = await openTab();
+      assert.match(next.current.copies.recent[0].sentence, /own rules, 1 line/);
+      await again(next);
+      const text = copied.at(-1);
+      assert.match(text, /the rules of today/);
+      assert.doesNotMatch(text, /answer in haiku|private client/);
+      assert.ok(text.includes(CARD_A.content.trim()) && text.includes(CARD_B.content.trim()));
+      assert.deepEqual(next.current.cards.selectedSlugs, []);
+    });
+
+    test("the browser keeps neither the own rules nor the words for the task", async () => {
+      const tab = await openUsualSet();
+      await copyAs(tab, FROM_PAGE);
+      await copyAs(tab, { from: "extras", take: ["task", "own-rules"] });
+      assert.equal(JSON.parse(inBrowser()).length, 2);
+      assert.doesNotMatch(inBrowser(), /haiku|private client/);
+      assert.doesNotMatch(fakes.sessionStorage.getItem(TAB_KEY), /haiku/);
+    });
+
+    test("end-to-end chosen for one session ends with a reload", async () => {
+      const tab = await openUsualSet();
+      await act(() => tab.current.patchSession({ deliveryMode: "end-to-end" }));
+      await copyAs(tab, FROM_PAGE);
+      await again(tab);
+      assert.deepEqual(copied.map(deliveryIn), ["end-to-end", "end-to-end"]);
+      const reloaded = await reloadTab();
+      assert.doesNotMatch(reloaded.current.copies.recent[0].sentence, /without asking/);
+      await again(reloaded);
+      assert.equal(deliveryIn(copied.at(-1)), "ask-before-merge");
+    });
+
+    test("every kind of copy comes back, newest first, each once", async () => {
+      const requests = [
+        FROM_LIST,
+        { kind: "extras", task: "", lists: [], cards: [CARD_A.slug], ownRules: false },
+        { from: "extras", take: ["own-rules"] },
+        { kind: "lists", slugs: [LIST.slug], format: "terms" },
+        { kind: "document", path: RULE.path },
+      ];
+      save({ temporaryRules: RULES });
+      const tab = await openTab();
+      for (const request of [...requests, requests[1]]) await copyAs(tab, request);
+      const [prompt, card, rules, list, rule] = copied;
+      const next = await openTab();
+      const { recent } = next.current.copies;
+      assert.equal(new Set(recent.map(({ sentence }) => sentence)).size, requests.length);
+      for (const { id } of recent) await again(next, id);
+      assert.deepEqual(copied.slice(requests.length + 1), [card, rule, list, rules, prompt]);
+    });
+
+    test("the list holds the last eight and can be emptied", async () => {
+      const tab = await openTab();
+      for (const { slug } of manifest.cards.slice(0, 9)) {
+        await copyAs(tab, { kind: "extras", task: "", lists: [], cards: [slug], ownRules: false });
+      }
+      assert.equal(tab.current.copies.recent.length, 8);
+      assert.match(tab.current.copies.recent[0].sentence, new RegExp(manifest.cards[8].title));
+      await act(() => tab.current.copies.removeRecent());
+      assert.deepEqual(tab.current.copies.recent, []);
+      assert.equal(inBrowser(), "[]");
+      assert.equal(fakes.sessionStorage.getItem(TAB_KEY), "{}");
+      assert.equal(tab.current.copies.takeAgain(), false);
+    });
+
+    test("a copy in another tab arrives, and neither tab drops a copy of the other", async () => {
+      const a = await openTab();
+      const b = await openTab();
+      await copyAs(a, FROM_LIST);
+      await copyAs(b, { kind: "document", path: RULE.path });
+      await act(() =>
+        fakes.window.dispatchEvent(Object.assign(new Event("storage"), { key: COPIES_KEY })),
+      );
+      assert.equal(a.current.copies.recent.length, 2);
+      assert.equal(b.current.copies.recent.length, 2);
+    });
+
+    test("entries that are broken or whose parts are gone do not show", async () => {
+      const card = { kind: "extras", task: "", lists: [], cards: [CARD_A.slug], ownRules: false };
+      const entry = (id, choice) => ({ id, at: 1, choice });
+      fakes.localStorage.setItem(
+        COPIES_KEY,
+        JSON.stringify([
+          7,
+          entry("a", { kind: "toString" }),
+          entry("b", { ...card, cards: ["gone"] }),
+          entry("c", { kind: "lists" }),
+          entry("d", card),
+        ]),
+      );
+      const tab = await openTab();
+      assert.deepEqual(
+        tab.current.copies.recent.map(({ id }) => id),
+        ["d"],
+      );
+      fakes.localStorage.setItem(COPIES_KEY, "{broken");
+      assert.deepEqual((await openTab()).current.copies.recent, []);
+    });
+  });
+
+  describe("what the page says", () => {
+    test("the sentence names the parts and the time, and stays true or says that it is not", async () => {
+      const tab = await openUsualSet();
+      assert.equal(tab.current.copies.status, null);
+      await copyAs(tab, FROM_LIST);
+      const { status } = tab.current.copies;
+      assert.match(
+        status.sentence,
+        /^Copied \d\d:\d\d: General session · ask-before-merge · 2 cards/,
+      );
+      assert.match(status.sentence, /left on its page: task.* · own rules, 2 lines$/);
+      assert.equal(tab.current.toast.message, status.sentence);
+      assert.equal(status.matches, true);
+      await act(() => tab.current.cards.toggleSelect(CARD_B.slug));
+      assert.equal(tab.current.copies.status.matches, false);
+      assert.equal(tab.current.copies.status.sentence, status.sentence);
+      await act(() => tab.current.cards.toggleSelect(CARD_B.slug));
+      assert.equal(tab.current.copies.status.matches, true);
+      await act(() => tab.current.cards.setTemporaryRules(""));
+      assert.equal(tab.current.copies.status.ownRulesGone, true);
+    });
+
+    test("a refused clipboard is an error until the next change, and nothing is remembered", async () => {
+      const tab = await openUsualSet();
+      fakes.document.execCommand = () => false;
+      await copyAs(tab, FROM_PAGE);
+      assert.equal(tab.current.copies.status.state, "failed");
+      assert.equal(tab.current.toast.tone, "error");
+      assert.deepEqual(tab.current.copies.recent, []);
+      assert.equal(tab.current.isCopiedValue(GENERAL, "TASK_BRIEF"), false);
+      await act(() => tab.current.cards.toggleSelect(CARD_B.slug));
+      assert.equal(tab.current.copies.status, null);
+    });
+
+    test("the additions of the list are those of its copies, own rules last, and none on a fresh page", async () => {
+      assert.deepEqual((await openTab()).current.copies.additions, []);
+      const tab = await openUsualSet();
+      assert.deepEqual(
+        tab.current.copies.additions.map(({ kind }) => kind),
+        ["cards", "own-rules"],
+      );
+    });
+
+    test("the text on the page of a prompt is the text of its copy", async () => {
+      const tab = await openUsualSet();
+      await copyAs(tab, FROM_PAGE);
+      assert.equal(copied[0], tab.current.copies.page.text);
+      assert.deepEqual(tab.current.copies.status.parts, tab.current.copies.page.parts);
+    });
+
+    test("one step makes a prompt that merges without asking ask first", async () => {
+      const drain = { slug: "drain-repository-backlog", title: "Drain" };
+      const tab = await openTab();
+      const request = { from: "prompt-list", slug: drain.slug };
+      assert.equal(deliveryIn(tab.current.copies.preview(request).text), "end-to-end");
+      await act(() => tab.current.askBeforeMerging(drain));
+      assert.equal(deliveryIn(tab.current.copies.preview(request).text), "ask-before-merge");
+      await act(() => tab.current.undoLastStep());
+      assert.equal(deliveryIn(tab.current.copies.preview(request).text), "end-to-end");
+    });
+  });
+
+  describe("the extras", () => {
+    test("own rules alone, one card and the cards leave everything on", async () => {
+      const tab = await openUsualSet();
+      await copyAs(tab, { from: "extras", take: ["own-rules"] });
+      const { slug } = CARD_B;
+      const oneCard = { kind: "extras", task: "", lists: [], cards: [slug], ownRules: false };
+      await copyAs(tab, oneCard);
+      await copyAs(tab, { from: "extras", take: ["cards"] });
+      assert.match(copied[0], /answer in haiku/);
+      assert.ok(!copied[0].includes(CARD_A.content.trim()));
+      assert.equal(copied[1].trim(), CARD_B.content.trim());
+      assert.doesNotMatch(copied[2], /answer in haiku/);
+      assert.ok(copied[2].includes(CARD_A.content.trim()));
+      assert.deepEqual(tab.current.cards.selectedSlugs, [CARD_A.slug, CARD_B.slug]);
+      assert.equal(tab.current.cards.temporaryRules, RULES);
+    });
+
+    test("nothing to take is no copy and says so", async () => {
+      const tab = await openTab();
+      await copyAs(tab, { from: "extras", take: ["cards", "own-rules"] });
+      assert.deepEqual(copied, []);
+      assert.equal(tab.current.toast.message, "There is nothing to copy");
+      assert.equal(tab.current.copies.status, null);
+    });
+  });
+
+  describe("the copy key", () => {
+    const MARKED = '[data-copy-slug][aria-selected="true"]';
+    const row = (slug) => ({ getAttribute: () => slug, closest: () => row(slug) });
+    const front = ({ marked = null, buttons = [] } = {}) => ({
+      querySelector: (selector) => (selector === MARKED ? marked : null),
+      querySelectorAll: (selector) => (selector === "[data-main-copy]" ? buttons : []),
+    });
+
+    function showPage(t, { page = front(), dialogs = [], focus = null }) {
+      const added = {
+        activeElement: focus,
+        querySelector: page.querySelector,
+        querySelectorAll: (selector) =>
+          selector === "dialog[open]" ? dialogs : page.querySelectorAll(selector),
+      };
+      Object.assign(fakes.document, added);
+      t.after(() => {
+        for (const name of Object.keys(added)) delete fakes.document[name];
+      });
+    }
+
+    function mainCopy(pressed, name, { disabled = false, hidden = false } = {}) {
+      return { disabled, closest: () => (hidden ? {} : null), click: () => pressed.push(name) };
+    }
+
+    const pressKey = () => {
+      const init = { key: "C", ctrlKey: true, shiftKey: true };
+      const event = Object.assign(new Event("keydown", { cancelable: true }), init);
+      return act(() => fakes.window.dispatchEvent(event));
+    };
+
+    test("it presses the main Copy that can be used, in the front window", async (t) => {
+      const pressed = [];
+      await openTab();
+      const page = front({
+        buttons: [
+          mainCopy(pressed, "hidden", { hidden: true }),
+          mainCopy(pressed, "disabled", { disabled: true }),
+          mainCopy(pressed, "page"),
+        ],
+      });
+      showPage(t, { page });
+      await pressKey();
+      const dialog = front({ buttons: [mainCopy(pressed, "dialog")] });
+      showPage(t, { page, dialogs: [front(), dialog] });
+      await pressKey();
+      assert.deepEqual(pressed, ["page", "dialog"]);
+    });
+
+    test("it copies the row with the mark or the focus as its button does", async (t) => {
+      const tab = await openTab();
+      showPage(t, { dialogs: [front({ marked: row(AUDIT) })] });
+      await pressKey();
+      showPage(t, { focus: row(GENERAL) });
+      await pressKey();
+      const { preview } = tab.current.copies;
+      assert.deepEqual(copied, [
+        preview({ from: "prompt-list", slug: AUDIT }).text,
+        preview(FROM_LIST).text,
+      ]);
+    });
+
+    test("with nothing to copy it says so and leaves the clipboard alone", async (t) => {
+      const tab = await openTab();
+      showPage(t, {});
+      await pressKey();
+      assert.deepEqual(copied, []);
+      assert.equal(tab.current.toast.message, "There is nothing to copy here");
+    });
+  });
+});

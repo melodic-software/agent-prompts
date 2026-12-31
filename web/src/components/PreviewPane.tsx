@@ -1,6 +1,6 @@
 import { type KeyboardEvent, useId, useRef, useState } from "react";
 
-import { FORMAT_OPTIONS } from "../domain/copyFormats.ts";
+import type { offerFormats } from "../domain/copyFormats.ts";
 import { blobBaseUrl, githubBlobUrl } from "../domain/sources.ts";
 import type {
   ActiveTab,
@@ -11,6 +11,7 @@ import type {
   RenderView,
   SourceFileEntry,
 } from "../domain/types.ts";
+import type { CopyTextFn } from "../state/uiHooks.ts";
 import { Icon } from "./Icons.tsx";
 import { MarkdownView, useMarkdownNavigation } from "./MarkdownContent.tsx";
 import { RenderViewToggle, SegmentedControl } from "./SegmentedControl.tsx";
@@ -19,14 +20,14 @@ import { Switch } from "./Switch.tsx";
 interface PreviewPaneProps {
   readonly manifest: Manifest;
   readonly assembledText: string;
-  readonly outputMode: OutputMode;
+  readonly formats: ReturnType<typeof offerFormats>;
   readonly refPin: RefPin;
   readonly renderView: RenderView;
   readonly filesMap: Readonly<Record<string, SourceFileEntry>>;
   readonly docsByPath: ReadonlyMap<string, DocLinkTarget>;
   readonly onOutputModeChange: (mode: OutputMode) => void;
   readonly onRenderViewChange: (mode: RenderView) => void;
-  readonly onCopyText: (text: string, toastMessage?: string) => Promise<void>;
+  readonly onCopyText: CopyTextFn;
   readonly onOpenDoc: (tab: ActiveTab, id: string, hash?: string) => void;
 }
 
@@ -145,7 +146,7 @@ export function PreviewPane(props: PreviewPaneProps) {
   const {
     manifest,
     assembledText,
-    outputMode,
+    formats,
     refPin,
     renderView,
     filesMap,
@@ -243,8 +244,8 @@ export function PreviewPane(props: PreviewPaneProps) {
           {composeTab === "assembled" ? (
             <SegmentedControl
               ariaLabel="Output format"
-              options={FORMAT_OPTIONS}
-              value={outputMode}
+              options={formats.options}
+              value={formats.chosen}
               testId="output-mode"
               onChange={onOutputModeChange}
             />

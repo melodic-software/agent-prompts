@@ -17,7 +17,7 @@ import {
   getVocabFamilyKey,
   resolveInspectorNavigation,
 } from "../domain/vocabulary.ts";
-import { useCopiedKey } from "../state/uiHooks.ts";
+import { type CopyFn, type CopyTextFn, useCopiedKey } from "../state/uiHooks.ts";
 import { Icon } from "./Icons.tsx";
 import { MarkdownView } from "./MarkdownContent.tsx";
 import { RenderViewToggle } from "./SegmentedControl.tsx";
@@ -25,7 +25,6 @@ import { VocabSelectToggle } from "./VocabCard.tsx";
 import { VocabInspectorSections } from "./VocabInspectorSections.tsx";
 
 const RELATED_PREVIEW_CAP = 6;
-const NOOP_COPY = (): void => {};
 
 interface VocabInspectorProps {
   readonly doc: VocabDoc;
@@ -52,9 +51,8 @@ interface VocabInspectorProps {
   readonly onAttachSingle: (slug: string) => void;
   readonly onEditLocalVocab: (doc: VocabDoc) => void;
   readonly onRenderViewChange: (mode: RenderView) => void;
-  readonly onCopyText?:
-    | ((text: string, toastMessage?: string, onCopied?: () => void) => Promise<void>)
-    | undefined;
+  readonly onCopy: CopyFn;
+  readonly onCopyText?: CopyTextFn | undefined;
   readonly onOrchestrateSelected?: ((doc: VocabDoc, selectedMarkdown: string) => void) | undefined;
   readonly tickedTerms: readonly string[];
   readonly onTickTerms: (ids: readonly string[]) => void;
@@ -271,14 +269,14 @@ function InspectorNavBar(
 }
 
 function InspectorBody(props: VocabInspectorProps) {
-  const { doc, renderView, docsByPath, blobBase, onCopyText, onOrchestrateSelected } = props;
+  const { doc, renderView, docsByPath, blobBase, onCopy, onOrchestrateSelected } = props;
   const hasSections = useMemo(() => parseVocabSections(doc.content).length > 0, [doc.content]);
   if (renderView !== "rendered") return <pre className="inspector-raw">{doc.content}</pre>;
   if (hasSections) {
     return (
       <VocabInspectorSections
         doc={doc}
-        onCopyText={onCopyText ?? NOOP_COPY}
+        onCopy={onCopy}
         tickedTerms={props.tickedTerms}
         onTickTerms={props.onTickTerms}
         onClearTickedTerms={props.onClearTickedTerms}
@@ -370,6 +368,7 @@ export function VocabInspector(props: VocabInspectorProps) {
               <button
                 type="button"
                 className="btn btn-primary btn-sm"
+                data-main-copy=""
                 onClick={() => props.onCopySingle(doc)}
               >
                 <Icon name="copy" small /> Copy

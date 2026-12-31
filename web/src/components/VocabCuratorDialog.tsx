@@ -20,7 +20,7 @@ interface VocabCuratorDialogProps {
   readonly rawBase: string;
   readonly onClose: () => void;
   readonly onSwitchMode: (mode: "recommend" | "import") => void;
-  readonly onCopyPrompt: (text: string) => Promise<void>;
+  readonly onCopyPrompt: (text: string) => void;
   readonly onApplySlugs: (slugs: readonly string[], additive: boolean) => void;
 }
 
@@ -83,7 +83,12 @@ function CuratorRecommendBody({
           <button type="button" className="btn btn-secondary" onClick={onClose}>
             Close
           </button>
-          <button type="button" className="btn btn-primary" onClick={onCopyAndClose}>
+          <button
+            type="button"
+            className="btn btn-primary"
+            data-main-copy=""
+            onClick={onCopyAndClose}
+          >
             <Icon name="copy" small /> Copy prompt
           </button>
         </div>

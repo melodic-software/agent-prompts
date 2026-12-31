@@ -3,7 +3,7 @@ import { useMemo } from "react";
 import type { AppRoute } from "../domain/routing.ts";
 import type { VocabDensity, VocabDoc, VocabDomain, VocabInspectContext } from "../domain/types.ts";
 import { filterAndSortVocabDocs, getAdjacentDomains } from "../domain/vocabulary.ts";
-import { useCopiedKey } from "../state/uiHooks.ts";
+import { type CopyTextFn, useCopiedKey } from "../state/uiHooks.ts";
 import { Icon } from "./Icons.tsx";
 import { SearchField } from "./SearchField.tsx";
 import { VocabDensityToggle } from "./SegmentedControl.tsx";
@@ -39,11 +39,7 @@ interface VocabDomainDetailProps {
   readonly onToggleSelect: (slug: string) => void;
   readonly onInspect: (slug: string, context?: VocabInspectContext | null) => void;
   readonly onCopySingle: (doc: VocabDoc) => void;
-  readonly onCopyText?: (
-    text: string,
-    toastMessage?: string,
-    onCopied?: () => void,
-  ) => Promise<void>;
+  readonly onCopyText?: CopyTextFn | undefined;
 }
 
 interface DomainBannerActionsProps {
@@ -54,9 +50,7 @@ interface DomainBannerActionsProps {
   readonly selectedShareSlugs?: readonly string[] | undefined;
   readonly onViewPresets: () => void;
   readonly onOpenRecommend: (domainSlug: string) => void;
-  readonly onCopyText?:
-    | ((text: string, toastMessage?: string, onCopied?: () => void) => Promise<void>)
-    | undefined;
+  readonly onCopyText?: CopyTextFn | undefined;
 }
 
 function DomainBannerActions({

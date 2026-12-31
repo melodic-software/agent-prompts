@@ -1,5 +1,6 @@
 import { useMemo } from "react";
 
+import type { BuiltCopy } from "../domain/buildCopy.ts";
 import {
   ALL_CARD_STAGES,
   ANYTIME_CARD_STAGE,
@@ -8,10 +9,11 @@ import {
   groupLifecycleCards,
   selectAnytimeCards,
 } from "../domain/cards.ts";
+import { countWords, describeParts } from "../domain/copyParts.ts";
 import { describeLinkCopy } from "../domain/linkContents.ts";
 import type { AppRoute } from "../domain/routing.ts";
 import type { ActiveTab, PromptCard } from "../domain/types.ts";
-import { useCopiedKey } from "../state/uiHooks.ts";
+import { type CopyFn, type CopyTextFn, useCopiedKey } from "../state/uiHooks.ts";
 import type { useCardsState } from "../state/useCardsState.ts";
 import { CopyActionButton } from "./CopyActionButton.tsx";
 import { Icon } from "./Icons.tsx";
@@ -23,9 +25,16 @@ import { TemporaryRulesField } from "./TemporaryRulesField.tsx";
 interface CardsViewProps {
   readonly cards: readonly PromptCard[];
   readonly state: ReturnType<typeof useCardsState>;
+  readonly combined: BuiltCopy | null;
   readonly buildShareUrl: (route: AppRoute) => string;
-  readonly onCopyText: (text: string, message?: string, onCopied?: () => void) => void;
+  readonly onCopy: CopyFn;
+  readonly onCopyText: CopyTextFn;
   readonly onOpenDoc: (tab: ActiveTab, id: string, hash?: string) => void;
+}
+
+function describeContents({ text, parts }: BuiltCopy): string {
+  const contents = parts.filter(({ kind }) => kind !== "prompt");
+  return `${describeParts(contents, true)} · ${countWords(text)}w`;
 }
 
 function CardPayloadPreview({ content }: { readonly content: string }) {
@@ -127,7 +136,8 @@ function SoundboardCardTile({
   );
 }
 
-export function CardsView({ cards, state, buildShareUrl, onCopyText, onOpenDoc }: CardsViewProps) {
+export function CardsView(props: CardsViewProps) {
+  const { cards, state, combined, buildShareUrl, onCopy, onCopyText, onOpenDoc } = props;
   const { copiedKey, markCopied } = useCopiedKey();
 
   const filtered = useMemo(
@@ -137,12 +147,10 @@ export function CardsView({ cards, state, buildShareUrl, onCopyText, onOpenDoc }
   const lifecycleGroups = useMemo(() => groupLifecycleCards(filtered), [filtered]);
   const anytimeCards = useMemo(() => selectAnytimeCards(filtered), [filtered]);
   const selectedSet = useMemo(() => new Set(state.selectedSlugs), [state.selectedSlugs]);
-  const combined = useMemo(
-    () => composeCombinedCards(cards, state.selectedSlugs),
+  const selectedCards = useMemo(
+    () => composeCombinedCards(cards, state.selectedSlugs).ordered,
     [cards, state.selectedSlugs],
   );
-
-  const copyable = state.addendum;
 
   const stageCounts = useMemo(() => {
     const counts = new Map<string, number>();
@@ -150,32 +158,25 @@ export function CardsView({ cards, state, buildShareUrl, onCopyText, onOpenDoc }
     return counts;
   }, [cards]);
 
-  function copySingleCard(card: PromptCard) {
-    onCopyText(card.content.trim(), `Copied "${card.title}"`, () => markCopied(card.slug));
+  function copySingleCard({ slug }: PromptCard) {
+    const choice = { kind: "extras", task: "", lists: [], cards: [slug], ownRules: false } as const;
+    void onCopy(choice, () => markCopied(slug));
   }
 
   function copyCombined() {
-    if (!copyable) return;
-    const count = combined.ordered.length;
-    onCopyText(
-      copyable,
-      count === 0
-        ? "Copied temporary rules"
-        : `Copied ${count} combined card${count === 1 ? "" : "s"} (${combined.totalWords}w)`,
-      () => markCopied("__combined__"),
-    );
+    void onCopy({ from: "extras", take: ["cards", "own-rules"] }, () => markCopied("__combined__"));
   }
 
   function copyShareLink() {
     const href = buildShareUrl(state.currentCardsRoute);
     const ownRules = state.ownRules.included && state.temporaryRules.trim() !== "";
-    onCopyText(href, describeLinkCopy("Copied cards link", { ownRules }), () =>
+    void onCopyText(href, describeLinkCopy("Copied cards link", { ownRules }), () =>
       markCopied("__link__"),
     );
   }
 
   return (
-    <div className={`cards-view ${copyable ? "has-tray" : ""}`.trim()}>
+    <div className={`cards-view ${combined ? "has-tray" : ""}`.trim()}>
       <header className="cards-header">
         <div>
           <h1 className="cards-title">Injectable prompt cards</h1>
@@ -313,7 +314,7 @@ export function CardsView({ cards, state, buildShareUrl, onCopyText, onOpenDoc }
         </div>
       )}
 
-      {copyable ? (
+      {combined ? (
         <aside
           className="cards-tray"
           aria-label="Combined cards selection"
@@ -321,10 +322,8 @@ export function CardsView({ cards, state, buildShareUrl, onCopyText, onOpenDoc }
         >
           <div className="cards-tray-inner">
             <div className="cards-tray-pills">
-              <span className="cards-tray-count tabular">
-                {combined.ordered.length} selected · {combined.totalWords}w
-              </span>
-              {combined.ordered.map((card) => (
+              <span className="cards-tray-count tabular">{describeContents(combined)}</span>
+              {selectedCards.map((card) => (
                 <button
                   key={card.slug}
                   type="button"
@@ -345,6 +344,7 @@ export function CardsView({ cards, state, buildShareUrl, onCopyText, onOpenDoc }
                 icon="copy"
                 label="Copy combined"
                 testId="copy-combined-cards"
+                isMain
                 onClick={copyCombined}
               />
               <CopyActionButton

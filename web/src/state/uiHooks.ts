@@ -1,5 +1,11 @@
 import { type RefObject, useCallback, useEffect, useEffectEvent, useRef, useState } from "react";
 
+import type { CopyRequest } from "../domain/copyChoice.ts";
+
+/** Copies what the button stands for, says what was taken and remembers it. */
+export type CopyFn = (request: CopyRequest, onCopied?: () => void) => Promise<void> | void;
+
+/** Copies a link or another plain text. */
 export type CopyTextFn = (
   text: string,
   message: string,

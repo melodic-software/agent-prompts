@@ -1,11 +1,6 @@
 import { useCallback, useMemo, useState } from "react";
 
-import {
-  composeSessionAddendum,
-  pluralizeCards,
-  resolveCardSlugs,
-  resolveCardStageParam,
-} from "../domain/cards.ts";
+import { pluralizeCards, resolveCardSlugs, resolveCardStageParam } from "../domain/cards.ts";
 import { countLines, type RulesVersion } from "../domain/ownRules.ts";
 import type { CardsRoute } from "../domain/routing.ts";
 import type { Manifest } from "../domain/types.ts";
@@ -19,7 +14,13 @@ function useOwnRules({
   saving,
 }: ReturnType<typeof useWork>) {
   const { temporaryRules: text, ownRulesOn } = work;
-  const setIncluded = useCallback((on: boolean) => store.set("ownRulesOn", on), [store]);
+  const setIncluded = useCallback(
+    (on: boolean) => {
+      if (on) store.set("ownRulesOn", true);
+      else store.step("Own rules left out of the copies", () => store.set("ownRulesOn", false));
+    },
+    [store],
+  );
   const restore = useCallback(
     ({ text: earlier }: RulesVersion) => {
       store.step("Restored earlier temporary rules", () => store.set("temporaryRules", earlier));
@@ -93,18 +94,7 @@ export function useCardsState(manifest: Manifest, session: ReturnType<typeof use
     [stageFilter, selectedSlugs],
   );
 
-  const addendum = useMemo(
-    () =>
-      composeSessionAddendum(
-        manifest.cards,
-        selectedSlugs,
-        ownRules.included ? temporaryRules : "",
-      ),
-    [manifest.cards, selectedSlugs, ownRules.included, temporaryRules],
-  );
-
   return {
-    addendum,
     stageFilter,
     setStageFilter,
     search,

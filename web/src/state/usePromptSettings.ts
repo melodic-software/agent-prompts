@@ -64,6 +64,11 @@ export function usePromptSettings(options: Options) {
     store.step(`Removed ${what} from the prompt`, () => patchSession({ vocabs: slugs }));
   }
 
+  const askBeforeMerging = ({ slug: target, title }: Pick<PromptItem, "slug" | "title">) =>
+    store.step(`"${title}" asks before it merges`, () =>
+      patchPrompt(target, { deliveryMode: "ask-before-merge" }),
+    );
+
   function setParam(target: string, name: string, value: string) {
     store.set("paramValues", (prev) => ({
       ...prev,
@@ -110,6 +115,7 @@ export function usePromptSettings(options: Options) {
     attachedVocabs,
     patchSession,
     changeAttachedVocabs,
+    askBeforeMerging,
     setParam,
     resetParams,
     resetSession,

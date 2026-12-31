@@ -135,7 +135,7 @@ describe("keeping work", () => {
         const a = await openTab();
         await act(() => lose(a.current));
         await act(() => a.current.togglePin(TASK));
-        await act(() => a.current.copyText("text", "Copied"));
+        await act(() => a.current.copies.copyText("text", "Copied"));
         assert.deepEqual(copied, ["text"]);
         const b = await reloadTab();
         const { loss, restore } = b.current.cards.ownRules;
@@ -205,15 +205,21 @@ describe("keeping work", () => {
       assert.equal(a.current.cards.ownRules.loss, null);
     });
 
-    test("they can stay out of this tab and stay saved", async () => {
+    test("they can stay out of this tab and stay saved", async (t) => {
+      const copied = catchCopies(t, fakes);
+      const copyFrom = async (tab) => {
+        await act(() => tab.current.copies.copy({ from: "prompt-list", slug: TASK }));
+        return copied.at(-1);
+      };
       save({ temporaryRules: RULES });
       const a = await openTab();
-      assert.match(a.current.cards.addendum, /rule 130/);
+      assert.match(await copyFrom(a), /rule 130/);
       await act(() => a.current.cards.ownRules.setIncluded(false));
-      assert.equal(a.current.cards.addendum, "");
-      assert.equal((await reloadTab()).current.cards.addendum, "");
+      assert.doesNotMatch(await copyFrom(a), /rule 130/);
+      assert.equal(a.current.undoOffer.label, "Own rules left out of the copies");
+      assert.doesNotMatch(await copyFrom(await reloadTab()), /rule 130/);
       assert.equal(stored().temporaryRules, RULES);
-      assert.match((await openTab()).current.cards.addendum, /rule 130/);
+      assert.match(await copyFrom(await openTab()), /rule 130/);
     });
   });
 
@@ -225,7 +231,7 @@ describe("keeping work", () => {
       await act(() => a.current.cards.toggleSelect(CARD_A));
       await act(() => a.current.cards.toggleSelect(CARD_B));
       await act(() => a.current.cards.clearSelection());
-      await act(() => a.current.copyText("text", "Copied"));
+      await act(() => a.current.copies.copyText("text", "Copied"));
       assert.equal(a.current.undoOffer.label, "Cleared 2 cards");
       const b = await reloadTab();
       assert.equal(b.current.undoOffer.label, "Cleared 2 cards");
@@ -394,17 +400,17 @@ describe("keeping work", () => {
       const copied = catchCopies(t, fakes);
       const a = await openTab();
       await act(() => a.current.setParam(TASK, "SCOPE", "private-client-scope"));
-      const item = a.current.allPrompts.find(({ slug }) => slug === TASK);
-      await act(() => a.current.quickCopy(item));
+      await act(() => a.current.copies.copy({ from: "prompt-list", slug: TASK }));
       assert.equal(copied.length, 1);
       assert.doesNotMatch(copied[0], /private-client-scope/);
     });
 
-    test("typed values count as copied until they change", async () => {
+    test("typed values count as copied until they change", async (t) => {
+      catchCopies(t, fakes);
       const a = await openTab();
       await act(() => a.current.setParam(TASK, "SCOPE", "web/"));
       assert.equal(a.current.isCopiedValue(TASK, "SCOPE"), false);
-      await act(() => a.current.noteValuesCopied(TASK));
+      await act(() => a.current.copies.copy({ from: "prompt-page", slug: TASK }));
       assert.equal(a.current.isCopiedValue(TASK, "SCOPE"), true);
       assert.equal((await reloadTab()).current.isCopiedValue(TASK, "SCOPE"), true);
       const b = await reloadTab();

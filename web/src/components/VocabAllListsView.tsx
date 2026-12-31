@@ -11,7 +11,7 @@ import type {
 } from "../domain/types.ts";
 import type { VocabFamilyGroup } from "../domain/vocabGraph.ts";
 import { filterAndSortVocabDocs, groupDomainsByFamily } from "../domain/vocabulary.ts";
-import { scrollElementIntoView, useCopiedKey } from "../state/uiHooks.ts";
+import { type CopyTextFn, scrollElementIntoView, useCopiedKey } from "../state/uiHooks.ts";
 import { Icon } from "./Icons.tsx";
 import { SearchField } from "./SearchField.tsx";
 import { VocabDensityToggle } from "./SegmentedControl.tsx";
@@ -50,9 +50,7 @@ interface VocabAllListsViewProps {
   readonly onToggleSelect: (slug: string) => void;
   readonly onInspect: (slug: string, context?: VocabInspectContext | null) => void;
   readonly onCopySingle: (doc: VocabDoc) => void;
-  readonly onCopyText?:
-    | ((text: string, toastMessage?: string, onCopied?: () => void) => Promise<void>)
-    | undefined;
+  readonly onCopyText?: CopyTextFn | undefined;
 }
 
 type FilterRowProps = Pick<

@@ -1,10 +1,8 @@
 import { useCallback, useMemo, useState } from "react";
 
-import { buildAssembledPrompt } from "../domain/assemble.ts";
 import { pluralizeCards } from "../domain/cards.ts";
-import { EMPTY_PROMPT_SETTINGS, pluralizeLists } from "../domain/effectiveSettings.ts";
+import { pluralizeLists } from "../domain/effectiveSettings.ts";
 import { buildDocsByPath } from "../domain/markdown.ts";
-import { stricterOnPage } from "../domain/permission.ts";
 import { sameStringList } from "../domain/promptAssemblyRendering.ts";
 import { type AppRoute, buildShareUrl } from "../domain/routing.ts";
 import { createGeneralSessionItem } from "../domain/sources.ts";
@@ -19,16 +17,13 @@ import type {
 } from "../domain/types.ts";
 import { resolveVocabSlugs } from "../domain/vocabulary.ts";
 import { buildLocalPromptItem } from "./backup.ts";
-import {
-  copyToClipboard,
-  loadSessionDefaultsOpen,
-  loadThemeMode,
-  saveSessionDefaultsOpen,
-} from "./storage.ts";
+import { findCopyTarget } from "./copyKey.ts";
+import { loadSessionDefaultsOpen, loadThemeMode, saveSessionDefaultsOpen } from "./storage.ts";
 import { scrollWindowToTop } from "./uiHooks.ts";
 import { useAppShortcuts, useShortcutDialogs } from "./useAppShortcuts.ts";
 import { useBackup } from "./useBackup.ts";
 import { useCardsState } from "./useCardsState.ts";
+import { useCopies } from "./useCopies.ts";
 import { useProfilesState } from "./useProfilesState.ts";
 import { usePromptSettings } from "./usePromptSettings.ts";
 import { useToastStore } from "./useToast.ts";
@@ -42,7 +37,7 @@ import {
   useUrlSync,
 } from "./useUrlSync.ts";
 import { useVocabularyState } from "./useVocabularyState.ts";
-import { lastUndoAction, useWork, useWorkMessages } from "./useWork.ts";
+import { useWork, useWorkMessages } from "./useWork.ts";
 
 export type { PendingDocHash };
 
@@ -53,7 +48,7 @@ export function useAppState(manifest: Manifest) {
   const { showToast } = toast;
   const session = useWork();
   const { store, work, saving, undoOffer, unreadable } = session;
-  const { selectedSlug, promptSettings, paramValues, copiedValues, localPrompts } = work;
+  const { selectedSlug, paramValues, copiedValues, localPrompts } = work;
   useWorkMessages(session, showToast);
 
   const [themeMode, setThemeMode] = useState<ThemeMode>(loadThemeMode);
@@ -96,25 +91,20 @@ export function useAppState(manifest: Manifest) {
     allVocabs: vocab.allVocabs,
     onSaveProfile: profiles.applyProfileUpdate,
   });
-  const { sessionOverrides, effectiveVocabSlugs, attachedVocabs, patchSession } = settings;
+  const { effectiveVocabSlugs, patchSession } = settings;
+  const copies = useCopies({
+    manifest,
+    session,
+    prompts: allPrompts,
+    profiles: profiles.allProfiles,
+    vocabs: vocab.allVocabs,
+    item: selectedItem,
+    profile: profiles.activeProfile,
+    showToast,
+  });
 
   useThemeAndTitleSync(themeMode, nav, view, selectedItem.title, profiles.reportStorageResult);
 
-  const copyText = useCallback(
-    async (text: string, message?: string, onCopied?: () => void) => {
-      if (!(await copyToClipboard(text))) return showToast("Could not copy to the clipboard");
-      if (message) showToast(message, lastUndoAction(store));
-      onCopied?.();
-    },
-    [showToast, store],
-  );
-  const noteValuesCopied = useCallback(
-    (slug: string) => {
-      const { [slug]: values = {} } = store.getSnapshot().work.paramValues;
-      store.set("copiedValues", (prev) => ({ ...prev, [slug]: values }));
-    },
-    [store],
-  );
   const isCopiedValue = (slug: string, name: string): boolean => {
     const value = paramValues[slug]?.[name];
     return Boolean(value?.trim()) && copiedValues[slug]?.[name] === value;
@@ -194,21 +184,17 @@ export function useAppState(manifest: Manifest) {
     [shareBaseHref],
   );
 
+  function pressCopyKey() {
+    const target = findCopyTarget();
+    if (target && "press" in target) return target.press();
+    if (target) return void copies.copy({ from: "prompt-list", slug: target.slug });
+    showToast("There is nothing to copy here");
+  }
   useAppShortcuts({
-    manifest,
-    selectedItem,
-    activeProfile: profiles.activeProfile,
-    overridesOn: profiles.overridesOn,
-    sessionOverrides,
-    paramValues,
-    attachedVocabs,
-    addendum: cards.addendum,
-    copyText,
-    onPromptCopied: noteValuesCopied,
+    onCopy: pressCopyKey,
     onUndo: undoLastStep,
     onOpenPicker: dialogs.openPicker,
     onOpenShortcuts: dialogs.openShortcuts,
-    canCopyPrompt: nav === "prompts" && view === "composer",
   });
 
   const openDoc = useCallback(
@@ -250,28 +236,6 @@ export function useAppState(manifest: Manifest) {
     showComposer();
     const total = all.length > resolved.length ? `, ${all.length} in all` : "";
     showToast(`Attached ${pluralizeLists(resolved.length)} to Composer${total}`);
-  }
-
-  function quickCopy(item: PromptItem, onCopied?: () => void) {
-    const { activeProfile } = profiles;
-    const { deliveryMode } = promptSettings[item.slug] ?? EMPTY_PROMPT_SETTINGS;
-    const { text } = buildAssembledPrompt({
-      manifest,
-      item,
-      profile: activeProfile,
-      overridesOn: profiles.overridesOn,
-      // Why: what was set or typed for a prompt leaves the page only from the page that shows it. A stricter permission
-      // goes along, so that no copy lets the agent do more than its own page says.
-      sessionOverrides: {
-        ...EMPTY_PROMPT_SETTINGS,
-        vocabs: work.attachedVocabs,
-        deliveryMode: stricterOnPage(item, activeProfile, deliveryMode, paramValues),
-      },
-      paramValues: {},
-      vocabDocs: attachedVocabs,
-      addendum: cards.addendum,
-    });
-    void copyText(text, `Copied "${item.title}"`, onCopied);
   }
 
   const togglePin = (slug: string) =>
@@ -365,8 +329,6 @@ export function useAppState(manifest: Manifest) {
     },
     ...settings,
     paramValues,
-    quickCopy,
-    noteValuesCopied,
     isCopiedValue,
     allPrompts,
     selectedItem,
@@ -380,7 +342,7 @@ export function useAppState(manifest: Manifest) {
     vocab,
     openDoc,
     attachVocabsToComposer,
-    copyText,
+    copies,
     togglePin,
     saveLocalPrompt,
     deleteLocalPrompt,

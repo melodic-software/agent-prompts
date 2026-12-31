@@ -153,6 +153,7 @@ export function VocabOrchestrateDialog(props: VocabOrchestrateDialogProps) {
                 icon="copy"
                 label="Copy Orchestrate Prompt"
                 testId="orch-copy-prompt-btn"
+                isMain
                 onClick={handleCopyPrompt}
               />
             </div>

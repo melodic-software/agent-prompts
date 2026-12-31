@@ -3,6 +3,7 @@ import { useCallback, useMemo, useRef } from "react";
 import { matchesSearchTerms, parseSearchTerms } from "../domain/filter.ts";
 import type { AppRoute } from "../domain/routing.ts";
 import type { ActiveTab, DocLinkTarget, Manifest, RefPin, RenderView } from "../domain/types.ts";
+import type { CopyFn, CopyTextFn } from "../state/uiHooks.ts";
 import type { PendingDocHash } from "../state/useAppState.ts";
 import { DocReader } from "./DocReader.tsx";
 import { useMarkdownNavigation } from "./MarkdownContent.tsx";
@@ -24,11 +25,8 @@ interface GuidesViewProps {
   readonly onSelectGuide: (slug: string) => void;
   readonly onSectionChange?: (section: string | null) => void;
   readonly onRenderViewChange: (mode: RenderView) => void;
-  readonly onCopyText: (
-    text: string,
-    toastMessage?: string,
-    onCopied?: () => void,
-  ) => Promise<void>;
+  readonly onCopy: CopyFn;
+  readonly onCopyText: CopyTextFn;
   readonly onOpenDoc: (tab: ActiveTab, id: string, hash?: string) => void;
 }
 
@@ -48,6 +46,7 @@ export function GuidesView(props: GuidesViewProps) {
     onSelectGuide,
     onSectionChange,
     onRenderViewChange,
+    onCopy,
     onCopyText,
     onOpenDoc,
   } = props;
@@ -161,6 +160,7 @@ export function GuidesView(props: GuidesViewProps) {
           renderView={renderView}
           docsByPath={docsByPath}
           onRenderViewChange={onRenderViewChange}
+          onCopy={onCopy}
           onCopyText={onCopyText}
         />
       ) : null}

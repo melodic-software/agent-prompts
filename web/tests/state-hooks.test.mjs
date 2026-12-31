@@ -257,7 +257,8 @@ describe("state hooks", () => {
     t.after(() => {
       for (const name of Object.keys(added)) delete fakes.document[name];
     });
-    const copy = () => act(() => hook.current.copyText("text", "Copied it", () => confirmations++));
+    const copy = () =>
+      act(() => hook.current.copies.copyText("text", "Copied it", () => confirmations++));
 
     await copy();
     assert.equal(hook.current.toast.message, "Copied it");

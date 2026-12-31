@@ -41,7 +41,6 @@ const flowProps = {
   activeModifierIds: allModifierIds,
   vocabBySlug: new Map(manifest.vocabularies.map((v) => [v.slug, v])),
   selectedVocabSet: new Set(),
-  copyMode: "terms",
   rawBase,
   onBack: noop,
   onSelectFlow: noop,
@@ -157,13 +156,13 @@ describe("vocabulary copy actions", () => {
     assert.deepEqual(messages, Array(2).fill("Copied brief for Sample · Stage 1: Shape"));
   });
 
-  test("copy section emits the whole section as Markdown and marks its button copied", async () => {
-    const calls = [];
+  test("the copy buttons of a list ask for their terms in the shown form, and mark themselves copied", async () => {
+    const requests = [];
     const props = {
       doc,
-      tickedTerms: [],
-      onCopyText(text, message, onCopied) {
-        calls.push([text, message]);
+      tickedTerms: ["anatomy:1"],
+      onCopy(request, onCopied) {
+        requests.push(request);
         onCopied();
       },
     };
@@ -179,15 +178,30 @@ describe("vocabulary copy actions", () => {
 
     const showTermsOnly = (tree) =>
       findProps(tree, (p) => p.testId === "vocab-display-mode").onChange("terms");
-    await renderSteps("VocabInspectorSections", props, [showTermsOnly, copySection]);
-    assert.deepEqual(calls, [
-      ["## Anatomy\n\n- X-height\n- Ink traps (corner notches)", 'Copied "Anatomy" (2 terms)'],
-      ["## Anatomy\n\n- X-height\n- Ink traps", 'Copied "Anatomy" (2 terms)'],
+    const copySelected = (tree) => {
+      const strip = findProps(tree, (p) => p.onCopyChecklist);
+      strip.onCopySelected();
+      strip.onCopyChecklist();
+    };
+    await renderSteps("VocabInspectorSections", props, [showTermsOnly, copySelected]);
+    const section = {
+      kind: "terms",
+      slug: doc.slug,
+      ids: ["anatomy:0", "anatomy:1"],
+      shape: "section",
+      termsOnly: false,
+      order: "conceptual",
+    };
+    const selected = { ...section, ids: ["anatomy:1"], termsOnly: true };
+    assert.deepEqual(requests, [
+      section,
+      { ...selected, shape: "terms" },
+      { ...selected, shape: "checklist" },
     ]);
   });
 
   test("selection copy buttons stay disabled until a term is selected", async () => {
-    const props = { doc, tickedTerms: [], onCopyText: noop };
+    const props = { doc, tickedTerms: [], onCopy: noop };
     const ticked = [];
     const idle = await renderSteps(
       "VocabInspectorSections",
@@ -207,29 +221,6 @@ describe("vocabulary copy actions", () => {
     assert.doesNotMatch(buttonMarkup(selected, secondary), /disabled/);
     assert.match(buttonMarkup(selected, primary), /Copy selected</);
     assert.match(buttonMarkup(selected, secondary), /Copy as checklist</);
-  });
-
-  test("copy messages use the singular for one term", async () => {
-    const messages = [];
-    const props = {
-      doc: { ...doc, content: "# Sample\n\n## Anatomy\n\n- X-height" },
-      tickedTerms: ["anatomy:0"],
-      onCopyText: (_text, message) => messages.push(message),
-    };
-    await renderSteps("VocabInspectorSections", props, [
-      (tree) => {
-        const strip = findProps(tree, (p) => p.onCopyChecklist);
-        strip.onCopySelected();
-        strip.onCopyChecklist();
-        const card = findProps(tree, (p) => p.onCopySection);
-        card.onCopySection(card.section);
-      },
-    ]);
-    assert.deepEqual(messages, [
-      "Copied 1 selected term",
-      "Copied 1 term as checklist",
-      'Copied "Anatomy" (1 term)',
-    ]);
   });
 
   test("orchestrate dialog copy button keeps the full-size primary style", async () => {

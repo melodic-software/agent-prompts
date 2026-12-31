@@ -27,7 +27,7 @@ const CLEAN_TAB: TabState = {
   drafts: {},
 };
 
-function mapRecord<T>(value: unknown, read: (entry: unknown) => T): Record<string, T> {
+export function mapRecord<T>(value: unknown, read: (entry: unknown) => T): Record<string, T> {
   if (!isRecord(value)) return {};
   return Object.fromEntries(Object.entries(value).map(([key, entry]) => [key, read(entry)]));
 }
@@ -35,9 +35,10 @@ function mapRecord<T>(value: unknown, read: (entry: unknown) => T): Record<strin
 const readValues = (value: unknown): ParamValuesMap =>
   mapRecord(value, (values) => mapRecord(values, (text) => (typeof text === "string" ? text : "")));
 
-const readList = (value: unknown) => (Array.isArray(value) ? nonEmptyStringArray(value) : null);
+export const readList = (value: unknown) =>
+  Array.isArray(value) ? nonEmptyStringArray(value) : null;
 
-function readSettings(value: unknown): PromptSettings {
+export function readSettings(value: unknown): PromptSettings {
   const raw = isRecord(value) ? value : {};
   const text = (entry: unknown) => (typeof entry === "string" ? entry : null);
   return {

@@ -10,6 +10,7 @@ import type {
   RenderView,
   RuleBindAction,
 } from "../domain/types.ts";
+import type { CopyFn, CopyTextFn } from "../state/uiHooks.ts";
 import type { PendingDocHash } from "../state/useAppState.ts";
 import { DocReader } from "./DocReader.tsx";
 import { useMarkdownNavigation } from "./MarkdownContent.tsx";
@@ -32,11 +33,8 @@ interface RulesViewProps {
   readonly onSectionChange?: (section: string | null) => void;
   readonly onRenderViewChange: (mode: RenderView) => void;
   readonly onBindAction: (action: RuleBindAction) => void;
-  readonly onCopyText: (
-    text: string,
-    toastMessage?: string,
-    onCopied?: () => void,
-  ) => Promise<void>;
+  readonly onCopy: CopyFn;
+  readonly onCopyText: CopyTextFn;
   readonly onOpenDoc: (tab: ActiveTab, id: string, hash?: string) => void;
 }
 
@@ -57,6 +55,7 @@ export function RulesView(props: RulesViewProps) {
     onSectionChange,
     onRenderViewChange,
     onBindAction,
+    onCopy,
     onCopyText,
     onOpenDoc,
   } = props;
@@ -189,6 +188,7 @@ export function RulesView(props: RulesViewProps) {
           renderView={renderView}
           docsByPath={docsByPath}
           onRenderViewChange={onRenderViewChange}
+          onCopy={onCopy}
           onCopyText={onCopyText}
         />
       ) : null}

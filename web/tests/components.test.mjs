@@ -184,7 +184,13 @@ describe("rendered views", () => {
     const html = await render("PreviewPane", {
       manifest,
       assembledText: "# Title\n\nBody text",
-      outputMode: "compact",
+      formats: {
+        options: [
+          ["compact", "Links"],
+          ["inline", "Full text"],
+        ],
+        chosen: "compact",
+      },
       refPin: "main",
       renderView: "rendered",
       filesMap: { "ROOT.md": { path: "prompts/ROOT.md", content: "# Root" } },
@@ -233,7 +239,7 @@ describe("rendered views", () => {
     assert.match(withResults, /<div id="pickerListbox" role="listbox"/);
     assert.match(
       withResults,
-      /<button id="picker-opt-[^"]+" type="button" role="option" aria-selected="true" tabindex="-1"/,
+      /<button id="picker-opt-([^"]+)" data-copy-slug="\1" type="button" role="option" aria-selected="true" tabindex="-1"/,
     );
     assert.doesNotMatch(withResults, /<li[^>]*role="option"/);
 
@@ -466,7 +472,6 @@ describe("rendered views", () => {
       activeModifierIds: new Set(),
       vocabBySlug,
       selectedVocabSet: new Set(),
-      copyMode: "terms",
       rawBase,
       shareUrlFor,
       onModeChange() {},
@@ -493,7 +498,6 @@ describe("rendered views", () => {
     const trayHtml = await render("VocabSelectionTray", {
       selectedVocabs: [doc],
       suggestions: [],
-      copyMode: "terms",
       copiedAction: false,
       copiedLink: false,
       shareableCount: 1,
@@ -514,7 +518,6 @@ describe("rendered views", () => {
     const localOnlyTrayHtml = await render("VocabSelectionTray", {
       selectedVocabs: [{ ...doc, slug: "local-only", isLocal: true }],
       suggestions: [],
-      copyMode: "terms",
       copiedAction: false,
       copiedLink: false,
       shareableCount: 0,
@@ -589,7 +592,6 @@ describe("rendered views", () => {
       activeModifierIds: new Set(),
       vocabBySlug,
       selectedVocabSet: new Set(),
-      copyMode: "terms",
       rawBase: "https://raw.githubusercontent.com/org/repo/main",
       onModeChange() {},
       onSelectFlow() {},
@@ -705,7 +707,6 @@ describe("rendered views", () => {
         search: "",
         setSearch() {},
         selectedSlugs: selected,
-        addendum: "text",
         ownRules: { included: true, saving: { state: "saved", at: null } },
         temporaryRules: "",
         setTemporaryRules() {},
@@ -715,7 +716,16 @@ describe("rendered views", () => {
         applyCardsRoute() {},
         currentCardsRoute: { kind: "cards", stage: "all", sel: selected },
       },
+      combined: {
+        text: "one two three",
+        parts: [
+          { kind: "prompt", title: null },
+          { kind: "cards", titles: ["A", "B"] },
+          { kind: "own-rules", included: true, lines: 130 },
+        ],
+      },
       buildShareUrl: (route) => buildShareUrl("https://example.test/app/", route),
+      onCopy() {},
       onCopyText() {},
       onOpenDoc() {},
     });
@@ -725,7 +735,7 @@ describe("rendered views", () => {
     assert.match(html, /data-testid="cards-stage-all"/);
     assert.match(html, /data-testid="cards-stage-anytime"/);
     assert.match(html, /data-testid="cards-tray"/);
-    assert.match(html, /2 selected/);
+    assert.match(html, /2 cards · own rules, 130 lines · 3w/);
     assert.match(html, /data-testid="copy-combined-cards"/);
     assert.match(html, /Deep ref/);
   });

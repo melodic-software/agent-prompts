@@ -10,6 +10,7 @@ interface CopyActionButtonProps {
   readonly ariaLabel?: string;
   readonly title?: string;
   readonly disabled?: boolean;
+  readonly isMain?: boolean;
   readonly onClick: () => void;
 }
 
@@ -23,6 +24,7 @@ export function CopyActionButton({
   ariaLabel,
   title,
   disabled,
+  isMain = false,
   onClick,
 }: CopyActionButtonProps) {
   return (
@@ -31,6 +33,7 @@ export function CopyActionButton({
       className={`btn btn-${variant}${small ? " btn-sm" : ""}${copied ? " btn-copied" : ""}`}
       disabled={disabled}
       data-testid={testId}
+      data-main-copy={isMain ? "" : undefined}
       aria-label={ariaLabel}
       title={title}
       onClick={onClick}

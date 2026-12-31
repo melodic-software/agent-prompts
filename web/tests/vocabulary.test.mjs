@@ -608,12 +608,10 @@ describe("vocabulary domain helpers", () => {
       flowName: flow.name,
       stage: flow.stages[1],
       docs: resolveVocabDocs(manifest.vocabularies, stage1Slugs),
-      copyMode: "urls",
-      rawBase: "https://raw.githubusercontent.com/owner/repo/main",
     });
     assert.match(brief, /## Sample Build — Stage 1: Pre-Vis Gate/);
     assert.match(brief, /\*\*Exit Gate:\*\* Kill or commit/);
-    assert.match(brief, /prompts\/vocabulary\/design\/typography\.md/);
+    assert.match(brief, /### Typography/);
   });
 
   test("groups domains by macro family, matches presets across domains, and walks filtered inspector context", () => {

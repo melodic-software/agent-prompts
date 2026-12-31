@@ -1,6 +1,5 @@
 import { useMemo } from "react";
 
-import { buildAssembledPrompt } from "../domain/assemble.ts";
 import { describeOverrides } from "../domain/effectiveSettings.ts";
 import { filterAndSortPrompts } from "../domain/filter.ts";
 import { resolveActiveRuleDocs } from "../domain/lifecycleStages.ts";
@@ -21,8 +20,9 @@ import type {
   VocabDoc,
   VocabPreset,
 } from "../domain/types.ts";
-import { useCopiedKey } from "../state/uiHooks.ts";
+import { type CopyFn, type CopyTextFn, useCopiedKey } from "../state/uiHooks.ts";
 import type { useCardsState } from "../state/useCardsState.ts";
+import type { useCopies } from "../state/useCopies.ts";
 import { CardSwitches } from "./CardSwitches.tsx";
 import { ComposerHeader } from "./ComposerHeader.tsx";
 import { ComposerRail } from "./ComposerRail.tsx";
@@ -37,7 +37,7 @@ interface ComposerViewProps {
   readonly prompts: readonly PromptItem[];
   readonly item: PromptItem;
   readonly activeProfile: Profile;
-  readonly overridesOn: boolean;
+  readonly page: ReturnType<typeof useCopies>["page"];
   readonly sessionOverrides: SessionOverrides;
   readonly paramValues: ParamValuesMap;
   readonly allVocabs: readonly VocabDoc[];
@@ -66,15 +66,11 @@ interface ComposerViewProps {
   readonly onPatchSession: (patch: Partial<SessionOverrides>) => void;
   readonly onChangeVocabs: (slugs: readonly string[]) => void;
   readonly isCopiedValue: (slug: string, name: string) => boolean;
-  readonly onPromptCopied: (slug: string) => void;
   readonly onResetSession: () => void;
   readonly onSaveSessionToProfile: () => void;
   readonly onRenderViewChange: (mode: RenderView) => void;
-  readonly onCopyText: (
-    text: string,
-    toastMessage?: string,
-    onCopied?: () => void,
-  ) => Promise<void>;
+  readonly onCopy: CopyFn;
+  readonly onCopyText: CopyTextFn;
   readonly onOpenDoc: (tab: ActiveTab, id: string, hash?: string) => void;
   readonly onBrowseVocabulary: () => void;
 }
@@ -85,7 +81,7 @@ export function ComposerView(props: ComposerViewProps) {
     prompts,
     item,
     activeProfile,
-    overridesOn,
+    page,
     sessionOverrides,
     paramValues,
     allVocabs,
@@ -114,10 +110,10 @@ export function ComposerView(props: ComposerViewProps) {
     onPatchSession,
     onChangeVocabs,
     isCopiedValue,
-    onPromptCopied,
     onResetSession,
     onSaveSessionToProfile,
     onRenderViewChange,
+    onCopy,
     onCopyText,
     onOpenDoc,
     onBrowseVocabulary,
@@ -125,30 +121,7 @@ export function ComposerView(props: ComposerViewProps) {
 
   const { copiedKey, markCopied } = useCopiedKey();
 
-  const assembled = useMemo(
-    () =>
-      buildAssembledPrompt({
-        manifest,
-        item,
-        profile: activeProfile,
-        overridesOn,
-        sessionOverrides,
-        paramValues,
-        vocabDocs: attachedVocabs,
-        addendum: cardsState.addendum,
-      }),
-    [
-      manifest,
-      item,
-      activeProfile,
-      overridesOn,
-      sessionOverrides,
-      paramValues,
-      attachedVocabs,
-      cardsState.addendum,
-    ],
-  );
-  const eff = assembled.effective;
+  const { effective: eff, formats } = page;
   const activeRuleDocs = useMemo(() => resolveActiveRuleDocs(manifest, eff), [manifest, eff]);
   const filesMap = useMemo(
     () => buildSourceFilesMap(manifest, item, attachedVocabs, activeRuleDocs),
@@ -240,10 +213,7 @@ export function ComposerView(props: ComposerViewProps) {
               void onCopyText(url, "Copied raw Markdown URL", () => markCopied("raw"))
             }
             onCopyPrompt={() =>
-              void onCopyText(assembled.text, undefined, () => {
-                markCopied("prompt");
-                onPromptCopied(item.slug);
-              })
+              void onCopy({ from: "prompt-page", slug: item.slug }, () => markCopied("prompt"))
             }
           />
 
@@ -288,8 +258,8 @@ export function ComposerView(props: ComposerViewProps) {
 
             <PreviewPane
               manifest={manifest}
-              assembledText={assembled.text}
-              outputMode={eff.outputMode}
+              assembledText={page.text}
+              formats={formats}
               refPin={eff.refPin}
               renderView={renderView}
               filesMap={filesMap}

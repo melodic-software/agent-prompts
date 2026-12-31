@@ -26,11 +26,12 @@ describe("settings of one prompt", () => {
     await act(() => tab.current.setSelectedSlug(GENERAL));
     return tab;
   };
-  const promptOf = (tab, slug) => tab.current.allPrompts.find((item) => item.slug === slug);
 
   async function copyFromList(t, tab, slugs) {
     const copied = catchCopies(t, fakes);
-    for (const slug of slugs) await act(() => tab.current.quickCopy(promptOf(tab, slug)));
+    for (const slug of slugs) {
+      await act(() => tab.current.copies.copy({ from: "prompt-list", slug }));
+    }
     return copied;
   }
 

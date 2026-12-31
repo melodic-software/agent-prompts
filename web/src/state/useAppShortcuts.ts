@@ -1,14 +1,4 @@
-import { useCallback, useEffect, useState } from "react";
-
-import { buildAssembledPrompt } from "../domain/assemble.ts";
-import type {
-  Manifest,
-  ParamValuesMap,
-  Profile,
-  PromptItem,
-  SessionOverrides,
-  VocabDoc,
-} from "../domain/types.ts";
+import { useCallback, useEffect, useEffectEvent, useState } from "react";
 
 const FIELD_TAGS = new Set(["INPUT", "TEXTAREA", "SELECT"]);
 const SEARCH_INPUT_IDS = [
@@ -90,20 +80,10 @@ function handlePlainShortcut(event: KeyboardEvent, onOpenShortcuts?: () => void)
 }
 
 export interface UseAppShortcutsOptions {
-  readonly manifest: Manifest;
-  readonly selectedItem: PromptItem;
-  readonly activeProfile: Profile;
-  readonly overridesOn: boolean;
-  readonly sessionOverrides: SessionOverrides;
-  readonly paramValues: ParamValuesMap;
-  readonly attachedVocabs: readonly VocabDoc[];
-  readonly addendum: string;
-  readonly copyText: (text: string, message?: string, onCopied?: () => void) => Promise<void>;
-  readonly onPromptCopied: (slug: string) => void;
+  readonly onCopy: () => void;
   readonly onUndo: () => void;
   readonly onOpenPicker: () => void;
   readonly onOpenShortcuts?: () => void;
-  readonly canCopyPrompt?: boolean;
 }
 
 /** Open state of the dialogs that the shortcuts open. */
@@ -130,75 +110,25 @@ function handleUndoShortcut(event: KeyboardEvent, onUndo: () => void): void {
 }
 
 export function useAppShortcuts(options: UseAppShortcutsOptions) {
-  const {
-    manifest,
-    selectedItem,
-    activeProfile,
-    overridesOn,
-    sessionOverrides,
-    paramValues,
-    attachedVocabs,
-    addendum,
-    copyText,
-    onPromptCopied,
-    onUndo,
-    onOpenPicker,
-    onOpenShortcuts,
-    canCopyPrompt,
-  } = options;
+  const { onCopy, onUndo, onOpenPicker, onOpenShortcuts } = options;
+
+  const onKeyDown = useEffectEvent((event: KeyboardEvent) => {
+    if (isComposingEvent(event)) return;
+    if (isCopyShortcut(event)) {
+      // Why: the browser would otherwise open its own tools where the page has nothing to copy.
+      event.preventDefault();
+      if (!event.repeat) onCopy();
+    } else if (isUndoShortcut(event)) {
+      handleUndoShortcut(event, onUndo);
+    } else if (isPickerShortcut(event)) {
+      event.preventDefault();
+      onOpenPicker();
+    } else handlePlainShortcut(event, onOpenShortcuts);
+  });
 
   useEffect(() => {
-    function triggerCopy(event: KeyboardEvent) {
-      if (hasOpenDialog() || !(canCopyPrompt ?? true)) return;
-      event.preventDefault();
-      const { text } = buildAssembledPrompt({
-        manifest,
-        item: selectedItem,
-        profile: activeProfile,
-        overridesOn,
-        sessionOverrides,
-        paramValues,
-        vocabDocs: attachedVocabs,
-        addendum,
-      });
-      void copyText(text, `Copied "${selectedItem.title}"`, () =>
-        onPromptCopied(selectedItem.slug),
-      );
-    }
-
-    function onKeyDown(event: KeyboardEvent) {
-      if (isComposingEvent(event)) return;
-      if (isCopyShortcut(event)) {
-        triggerCopy(event);
-        return;
-      }
-      if (isUndoShortcut(event)) {
-        handleUndoShortcut(event, onUndo);
-        return;
-      }
-      if (isPickerShortcut(event)) {
-        event.preventDefault();
-        onOpenPicker();
-        return;
-      }
-      handlePlainShortcut(event, onOpenShortcuts);
-    }
-    window.addEventListener("keydown", onKeyDown);
-    return () => window.removeEventListener("keydown", onKeyDown);
-  }, [
-    manifest,
-    selectedItem,
-    activeProfile,
-    overridesOn,
-    sessionOverrides,
-    paramValues,
-    attachedVocabs,
-    addendum,
-    copyText,
-    onPromptCopied,
-    onUndo,
-    onOpenPicker,
-    onOpenShortcuts,
-    canCopyPrompt,
-  ]);
+    const listen = (event: KeyboardEvent) => onKeyDown(event);
+    window.addEventListener("keydown", listen);
+    return () => window.removeEventListener("keydown", listen);
+  }, []);
 }

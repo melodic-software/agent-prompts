@@ -1,13 +1,7 @@
 import { useMemo, useState } from "react";
 
 import type { AppRoute } from "../domain/routing.ts";
-import type {
-  VocabCopyMode,
-  VocabDoc,
-  VocabFlow,
-  VocabFlowStage,
-  VocabInspectContext,
-} from "../domain/types.ts";
+import type { VocabDoc, VocabFlow, VocabFlowStage, VocabInspectContext } from "../domain/types.ts";
 import {
   buildFlowStageBrief,
   buildModifierSources,
@@ -35,7 +29,6 @@ export interface VocabFlowDetailProps {
   readonly activeModifierIds: ReadonlySet<string>;
   readonly vocabBySlug: ReadonlyMap<string, VocabDoc>;
   readonly selectedVocabSet: ReadonlySet<string>;
-  readonly copyMode: VocabCopyMode;
   readonly rawBase: string;
   readonly shareUrlFor?: ((route: AppRoute) => string) | undefined;
   readonly selectedShareSlugs?: readonly string[] | undefined;
@@ -200,8 +193,6 @@ function StageFocusCard(props: VocabFlowDetailProps & { readonly stage: VocabFlo
       flowName: flow.name,
       stage,
       docs,
-      copyMode: props.copyMode,
-      rawBase: props.rawBase,
     };
     void props.onCopyText(buildFlowStageBrief(brief), `Copied brief for ${label}`, () =>
       markCopied("brief"),

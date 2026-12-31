@@ -7,6 +7,7 @@ import type {
   RenderView,
   VocabDoc,
 } from "../domain/types.ts";
+import type { CopyFn, CopyTextFn } from "../state/uiHooks.ts";
 import type { PendingDocHash } from "../state/useAppState.ts";
 import type { useVocabularyState } from "../state/useVocabularyState.ts";
 
@@ -28,11 +29,8 @@ export interface VocabularyViewProps {
   readonly onNewLocalVocab: () => void;
   readonly onEditLocalVocab: (doc: VocabDoc) => void;
   readonly onRenderViewChange: (mode: RenderView) => void;
-  readonly onCopyText: (
-    text: string,
-    toastMessage?: string,
-    onCopied?: () => void,
-  ) => Promise<void>;
+  readonly onCopy: CopyFn;
+  readonly onCopyText: CopyTextFn;
   readonly onOpenDoc: (tab: ActiveTab, id: string, hash?: string) => void;
   readonly buildShareUrl?: (route: AppRoute) => string;
 }
