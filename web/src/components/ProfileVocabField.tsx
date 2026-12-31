@@ -2,6 +2,7 @@ import { useMemo, useState } from "react";
 
 import type { Profile, VocabDoc } from "../domain/types.ts";
 import { filterVocabDocs, resolveVocabDocs } from "../domain/vocabulary.ts";
+import type { BackupReview } from "../state/backup.ts";
 import type { RemoteOverridesStatus } from "../state/useProfilesState.ts";
 import { Icon } from "./Icons.tsx";
 import { SearchEmptyState } from "./SearchEmptyState.tsx";
@@ -10,7 +11,7 @@ export function ProfileDialogBanners(props: {
   readonly confirmingClose: boolean;
   readonly onCancelDiscard: () => void;
   readonly onConfirmDiscard: () => void;
-  readonly pendingImportFile: File | null;
+  readonly importReview: BackupReview | null;
   readonly onCancelImport: () => void;
   readonly onConfirmImport: () => void;
   readonly remoteOverridesStatus: RemoteOverridesStatus;
@@ -22,7 +23,7 @@ export function ProfileDialogBanners(props: {
     confirmingClose,
     onCancelDiscard,
     onConfirmDiscard,
-    pendingImportFile,
+    importReview,
     onCancelImport,
     onConfirmImport,
     remoteOverridesStatus,
@@ -47,11 +48,13 @@ export function ProfileDialogBanners(props: {
         </div>
       ) : null}
 
-      {pendingImportFile ? (
+      {importReview ? (
         <div className="dialog-confirm-bar" role="alert">
           <span>
-            Import backup &ldquo;{pendingImportFile.name}&rdquo;? This overwrites saved profiles and
-            local items.
+            Import backup &ldquo;{importReview.fileName}&rdquo;?{" "}
+            {importReview.replaces.length > 0
+              ? `It replaces ${importReview.replaces.join(", ")}. You can undo this.`
+              : "Everything in it is already here."}
           </span>
           <div style={{ display: "flex", gap: 8 }}>
             <button type="button" className="btn btn-secondary btn-sm" onClick={onCancelImport}>

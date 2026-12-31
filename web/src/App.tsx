@@ -12,11 +12,11 @@ import { QuickPickerDialog } from "./components/QuickPickerDialog.tsx";
 import { RulesView } from "./components/RulesView.tsx";
 import { ToastBar } from "./components/ToastBar.tsx";
 import { VocabularyView } from "./components/VocabularyView.tsx";
-import { buildAssembledPrompt } from "./domain/assemble.ts";
 import type { Manifest, PromptItem, VocabDoc } from "./domain/types.ts";
 import rawManifest from "./generated/manifest.json";
 import { scrollWindowToTop } from "./state/uiHooks.ts";
 import { useAppState } from "./state/useAppState.ts";
+import { useDoubleClickGuard } from "./state/useDoubleClickGuard.ts";
 
 const manifest = rawManifest as unknown as Manifest;
 const IS_MAC =
@@ -134,19 +134,7 @@ function AppMainContent({ app, onOpenLocalPrompt, onOpenLocalVocab }: AppMainCon
           scrollWindowToTop();
         }}
         onTogglePin={app.togglePin}
-        onQuickCopy={(item, onCopied) => {
-          const { text } = buildAssembledPrompt({
-            manifest,
-            item,
-            profile: app.activeProfile,
-            overridesOn: app.overridesOn,
-            sessionOverrides: app.sessionOverrides,
-            paramValues: app.paramValues,
-            vocabDocs: app.attachedVocabs,
-            addendum: app.cards.addendum,
-          });
-          void app.copyText(text, `Copied "${item.title}"`, onCopied);
-        }}
+        onQuickCopy={app.quickCopy}
         onNewLocalPrompt={() => onOpenLocalPrompt(null)}
         onClearFilters={() => {
           app.setSearch("");
@@ -170,6 +158,8 @@ function AppMainContent({ app, onOpenLocalPrompt, onOpenLocalVocab }: AppMainCon
       attachedVocabs={app.attachedVocabs}
       cards={manifest.cards}
       cardsState={app.cards}
+      isCopiedValue={app.isCopiedValue}
+      onPromptCopied={app.noteValuesCopied}
       docsByPath={app.docsByPath}
       pinned={app.pinned}
       search={app.search}
@@ -192,6 +182,7 @@ function AppMainContent({ app, onOpenLocalPrompt, onOpenLocalVocab }: AppMainCon
       onSetParam={app.setParam}
       onResetParams={app.resetParams}
       onPatchSession={app.patchSession}
+      onChangeVocabs={app.changeAttachedVocabs}
       onResetSession={app.resetSession}
       onSaveSessionToProfile={app.saveSessionToProfile}
       onRenderViewChange={app.setRenderView}
@@ -204,6 +195,7 @@ function AppMainContent({ app, onOpenLocalPrompt, onOpenLocalVocab }: AppMainCon
 
 export function App() {
   const app = useAppState(manifest);
+  useDoubleClickGuard();
   const [profileDialogOpen, setProfileDialogOpen] = useState(false);
   const [localDialogOpen, setLocalDialogOpen] = useState(false);
   const [editingLocalPrompt, setEditingLocalPrompt] = useState<PromptItem | null>(null);
@@ -244,7 +236,7 @@ export function App() {
         onSelectNav={app.setNav}
         onOpenPicker={() => app.setPickerOpen(true)}
         onSelectProfile={app.selectProfile}
-        onToggleOverrides={() => app.setOverridesOn((v) => !v)}
+        onToggleOverrides={app.toggleOverrides}
         onToggleOrgOptIn={app.toggleOrgOptIn}
         onRetryRemoteOverrides={app.retryRemoteOverrides}
         onOpenProfileDialog={() => setProfileDialogOpen(true)}
@@ -277,18 +269,20 @@ export function App() {
         remoteOverridesError={app.remoteOverridesError}
         storageWarning={app.storageWarning}
         onClose={() => setProfileDialogOpen(false)}
-        onCreateProfile={app.createProfile}
+        drafts={app.drafts}
         onDuplicateProfile={app.duplicateProfile}
         onSaveProfile={app.saveProfile}
         onDeleteProfile={app.deleteProfile}
         onRetryRemoteOverrides={app.retryRemoteOverrides}
         onExportJson={app.handleExportJson}
-        onImportJson={app.handleImportJson}
+        onReviewImport={app.reviewImport}
+        onImport={app.applyImport}
       />
 
       <LocalPromptDialog
         open={localDialogOpen}
         existing={editingLocalPrompt}
+        drafts={app.drafts}
         onClose={() => setLocalDialogOpen(false)}
         onSave={app.saveLocalPrompt}
         onDelete={app.deleteLocalPrompt}
@@ -297,6 +291,7 @@ export function App() {
       <LocalVocabDialog
         open={localVocabDialogOpen}
         existing={editingLocalVocab}
+        drafts={app.drafts}
         clusters={vocabClusters}
         onClose={() => setLocalVocabDialogOpen(false)}
         onSave={app.vocab.saveLocalVocab}

@@ -4,7 +4,7 @@ import { after, describe, test } from "node:test";
 import { useState } from "react";
 
 import { ruleDocToRoutePath, serializeRoute } from "../src/domain/routing.ts";
-import { createDefaultUniversalProfile } from "../src/domain/sources.ts";
+import { createDefaultUniversalProfile, createNewProfile } from "../src/domain/sources.ts";
 import {
   act,
   FakeElement,
@@ -47,6 +47,7 @@ describe("state hooks", () => {
   let useProfilesState;
   let useToast;
   let useVocabularyState;
+  let useWork;
   let uiHooks;
 
   const { fakes, renderHook } = setupHookHarness(async () => {
@@ -56,20 +57,23 @@ describe("state hooks", () => {
     ({ useProfilesState } = await import("../src/state/useProfilesState.ts"));
     ({ useToast } = await import("../src/state/useToast.ts"));
     ({ useVocabularyState } = await import("../src/state/useVocabularyState.ts"));
+    ({ useWork } = await import("../src/state/useWork.ts"));
     uiHooks = await import("../src/state/uiHooks.ts");
   });
 
   after(() => viteEnvHook.deregister());
 
-  async function renderVocabulary(options = {}) {
+  const saveState = (state) =>
+    fakes.localStorage.setItem("agent_prompts_state_v1", JSON.stringify(state));
+
+  async function renderVocabulary(saved = {}) {
+    saveState(saved);
     const toasts = [];
     const hook = await renderHook(() =>
       useVocabularyState({
         manifest,
-        initialLocalVocabs: [],
-        initialCustomPresets: [],
+        session: useWork(),
         showToast: (message) => toasts.push(message),
-        ...options,
       }),
     );
     return { hook, toasts };
@@ -161,7 +165,7 @@ describe("state hooks", () => {
 
   test("selection changes keep known slugs once and in order", async () => {
     const { hook, toasts } = await renderVocabulary();
-    await act(() => hook.current.applyPreset([SECOND, "missing", SECOND], "Pair"));
+    await act(() => hook.current.addPresetToSelection([SECOND, "missing", SECOND], "Pair"));
     assert.deepEqual(hook.current.selectedVocabIds, [SECOND]);
     await act(() => hook.current.addPresetToSelection([FIRST, SECOND]));
     assert.deepEqual(hook.current.selectedVocabIds, [SECOND, FIRST]);
@@ -170,24 +174,22 @@ describe("state hooks", () => {
     await act(() => hook.current.applyImportedSlugs(["missing"]));
     assert.deepEqual(hook.current.selectedVocabIds, [SECOND, FIRST, THIRD]);
     assert.deepEqual(toasts, [
-      'Selected "Pair" (1 slice)',
+      'Added "Pair" (1 slice) to selection',
       "Added 1 slice to selection",
       "Added 1 imported slice",
     ]);
   });
 
-  test("startup and backup import keep the same saved presets", async () => {
+  test("a saved preset is offered with the lists that exist", async () => {
     const presets = [
       { id: "a", name: "A", summary: "", slugs: [FIRST, "missing"], domainSlug: null },
       { id: "b", name: "B", summary: "", slugs: ["missing"], domainSlug: null },
     ];
-    const expected = [{ ...presets[0], slugs: [FIRST] }];
-    const { hook } = await renderVocabulary({ initialCustomPresets: presets });
-    assert.deepEqual(hook.current.customVocabPresets, expected);
-    await act(() => hook.current.importVocabBackup(undefined, []));
-    assert.deepEqual(hook.current.customVocabPresets, []);
-    await act(() => hook.current.importVocabBackup(undefined, presets));
-    assert.deepEqual(hook.current.customVocabPresets, expected);
+    const { hook } = await renderVocabulary({ customVocabPresets: presets });
+    assert.deepEqual(
+      hook.current.customVocabPresets.map(({ id, slugs }) => [id, slugs]),
+      [["a", [FIRST]]],
+    );
   });
 
   test("saved presets and local lists get slugs from their names", async () => {
@@ -284,28 +286,22 @@ describe("state hooks", () => {
     assert.equal(hook.current.visible, false);
   });
 
-  test("deleting an unused profile keeps the session's settings", async () => {
+  test("deleting a profile keeps the session's settings", async () => {
     const mine = { ...createDefaultUniversalProfile(), builtin: false };
-    let resets = 0;
-    const hook = await renderHook(() =>
-      useProfilesState({
-        initial: {
-          ...loadPersistedState(),
-          customProfiles: ["a", "b"].map((id) => ({ ...mine, id })),
-          activeProfileId: "a",
-        },
-        onResetSession: () => {
-          resets += 1;
-        },
-        showToast: () => {},
-        optInOrgUrl: "",
-        optInOrgName: "",
-      }),
-    );
-    await act(() => hook.current.deleteProfile("b"));
-    assert.deepEqual([hook.current.activeProfileId, resets], ["a", 0]);
-    await act(() => hook.current.deleteProfile("a"));
-    assert.deepEqual([hook.current.activeProfileId, resets], ["universal", 1]);
+    saveState({
+      customProfiles: ["a", "b"].map((id) => ({ ...mine, id })),
+      activeProfileId: "a",
+    });
+    const hook = await renderHook(() => useAppState(manifest));
+    await act(() => hook.current.patchSession({ harness: "codex" }));
+    for (const [id, expected] of [
+      ["b", "a"],
+      ["a", "universal"],
+    ]) {
+      await act(() => hook.current.deleteProfile(id));
+      assert.equal(hook.current.activeProfile.id, expected);
+      assert.equal(hook.current.sessionOverrides.harness, "codex");
+    }
   });
 
   test("new, attached, and bound items open the Composer", async () => {
@@ -417,21 +413,24 @@ describe("state hooks", () => {
   });
 
   test("a new profile starts from the default settings and deleted lists leave every profile", async () => {
-    const hook = await renderHook(() => useAppState(manifest));
-    await act(() => hook.current.createProfile());
-    const created = hook.current.customProfiles.at(-1);
+    const created = createNewProfile();
     const { builtin, ...defaults } = createDefaultUniversalProfile();
     assert.equal(builtin, true);
     assert.deepEqual(created, { ...defaults, id: created.id, name: "New profile" });
 
-    await act(() => hook.current.saveProfile({ ...created, defaultVocabs: [FIRST, SECOND] }));
+    const list = { slug: "local-a-1", title: "A", content: "# A\n\n- term" };
+    saveState({ localVocabs: [list] });
+    const hook = await renderHook(() => useAppState(manifest));
+    await act(() =>
+      hook.current.saveProfile({ ...created, defaultVocabs: [list.slug, SECOND] }, { use: true }),
+    );
     const universal = { ...hook.current.universalProfile, defaultVocabs: [THIRD] };
-    await act(() => hook.current.applyProfileUpdate(universal));
-    await act(() => hook.current.pruneVocabSlug(FIRST));
+    await act(() => hook.current.saveProfile(universal));
+    await act(() => hook.current.vocab.deleteLocalVocab(list.slug));
     assert.deepEqual(hook.current.customProfiles.at(-1).defaultVocabs, [SECOND]);
     assert.equal(hook.current.universalProfile, universal);
-    await act(() => hook.current.pruneVocabSlug(THIRD));
-    assert.deepEqual(hook.current.universalProfile.defaultVocabs, []);
+    await act(() => hook.current.undoLastStep());
+    assert.deepEqual(hook.current.customProfiles.at(-1).defaultVocabs, [list.slug, SECOND]);
   });
 
   const installRoutingFakes = (t, initialHash = "") =>
@@ -554,7 +553,7 @@ describe("state hooks", () => {
   test("undo toasts restore cleared selection, reset params/session, and deleted local items", async () => {
     const hook = await renderHook(() => useAppState(manifest));
 
-    await act(() => hook.current.vocab.applyPreset([FIRST, SECOND]));
+    await act(() => hook.current.vocab.addPresetToSelection([FIRST, SECOND]));
     await act(() => hook.current.vocab.clearVocabSelection());
     assert.deepEqual(hook.current.vocab.selectedVocabIds, []);
     assert.equal(hook.current.toast.message, "Cleared 2 slices");
@@ -683,46 +682,33 @@ describe("state hooks", () => {
     assert.equal(hook.current.confirmingClose, true);
   });
 
-  test("popstate back to a prompt route preserves local vocabularies and explicit empty selection", async (t) => {
+  test("Back to a prompt keeps the lists of this tab and a link brings its own", async (t) => {
     const env = installRoutingFakes(t, "#/prompts/drain-repository-backlog");
     const hook = await renderHook(() => useAppState(manifest));
-
-    await act(() =>
-      hook.current.vocab.saveLocalVocab({
-        existingSlug: null,
-        title: "Local Terms",
-        cluster: "",
-        summary: "",
-        body: "- alpha",
-      }),
-    );
-    const localSlug = hook.current.vocab.localVocabs[0].slug;
-    await act(() => hook.current.attachVocabsToComposer([localSlug]));
-    assert.deepEqual(hook.current.sessionOverrides.vocabs, [localSlug]);
-
-    await act(() => hook.current.openDoc("rules", manifest.rulesDocs[0].id));
-    env.location.hash = "#/prompts/drain-repository-backlog";
-    await act(() => fakes.window.dispatchEvent(new Event("popstate")));
-    assert.equal(hook.current.nav, "prompts");
-    assert.equal(hook.current.view, "composer");
-    assert.deepEqual(hook.current.sessionOverrides.vocabs, [localSlug]);
-
-    env.location.hash = `#/prompts/drain-repository-backlog?sel=${FIRST}`;
-    await act(() => fakes.window.dispatchEvent(new Event("popstate")));
-    assert.deepEqual(hook.current.sessionOverrides.vocabs, [FIRST, localSlug]);
-
+    const promptEntry = env.currentEntry();
     await act(() =>
       hook.current.saveProfile({ ...hook.current.universalProfile, defaultVocabs: [FIRST] }),
     );
-    await act(() => hook.current.attachVocabsToComposer([]));
-    assert.deepEqual(hook.current.sessionOverrides.vocabs, []);
-    assert.deepEqual(hook.current.attachedVocabs, []);
+    await act(() => hook.current.changeAttachedVocabs([SECOND]));
 
     await act(() => hook.current.openDoc("rules", manifest.rulesDocs[0].id));
-    env.location.hash = "#/prompts/drain-repository-backlog";
-    await act(() => fakes.window.dispatchEvent(new Event("popstate")));
-    assert.deepEqual(hook.current.sessionOverrides.vocabs, []);
+    await env.traverse(promptEntry);
+    assert.equal(hook.current.nav, "prompts");
+    assert.equal(hook.current.view, "composer");
+    assert.deepEqual(hook.current.sessionOverrides.vocabs, [SECOND]);
+    assert.equal(env.location.hash, `#/prompts/drain-repository-backlog?sel=${SECOND}`);
+
+    await env.openLink(`#/prompts/drain-repository-backlog?sel=${THIRD}`);
+    assert.deepEqual(hook.current.sessionOverrides.vocabs, [THIRD]);
+    assert.equal(hook.current.toast.message, "The link attached 1 vocabulary list");
+    await act(() => hook.current.toast.action.onAction());
+    assert.deepEqual(hook.current.sessionOverrides.vocabs, [SECOND]);
+
+    await act(() => hook.current.changeAttachedVocabs([]));
     assert.deepEqual(hook.current.attachedVocabs, []);
+    await act(() => hook.current.openDoc("rules", manifest.rulesDocs[0].id));
+    await env.traverse(promptEntry);
+    assert.deepEqual(hook.current.sessionOverrides.vocabs, []);
   });
 
   test("useProfilesState handles remote overrides lifecycle and per-key storage warnings", async (t) => {
@@ -736,11 +722,10 @@ describe("state hooks", () => {
     const toasts = [];
     const flush = () => act(() => new Promise((resolve) => setTimeout(resolve, 0)));
     const orgUrl = "https://org.example.test/overrides.md";
-    const initial = { ...loadPersistedState(), orgOptInEnabled: true };
+    saveState({ orgOptInEnabled: true });
     const hook = await renderHook(() =>
       useProfilesState({
-        initial,
-        onResetSession: () => {},
+        session: useWork(),
         showToast: (message, opts) => toasts.push({ message, tone: opts?.tone }),
         optInOrgUrl: orgUrl,
         optInOrgName: "Acme",
@@ -805,6 +790,8 @@ describe("state hooks", () => {
     });
 
     const appHook = await renderHook(() => useAppState(manifest));
+    assert.equal(appHook.current.storageWarning, null);
+    await act(() => appHook.current.togglePin("review-code"));
     assert.match(appHook.current.storageWarning, /Browser storage is full/);
     await act(() => appHook.current.setThemeMode("dark"));
     assert.match(appHook.current.storageWarning, /Browser storage is full/);
@@ -860,39 +847,19 @@ describe("state hooks", () => {
     ]);
   });
 
-  test("popstate on vocabulary routes restores empty and non-empty sel while preserving local slugs", async (t) => {
+  test("Back and Forward on Vocabulary keep the selection of this tab", async (t) => {
     const env = installRoutingFakes(t, "#/vocabulary/domains");
     const hook = await renderHook(() => useAppState(manifest));
+    const emptyEntry = env.currentEntry();
+    await act(() => hook.current.vocab.addPresetToSelection([FIRST, SECOND]));
+    await act(() => hook.current.vocab.setVocabMode("presets"));
+    await env.traverse(emptyEntry);
+    assert.equal(hook.current.vocab.vocabMode, "domains");
+    assert.deepEqual(hook.current.vocab.selectedVocabIds, [FIRST, SECOND]);
 
-    await act(() =>
-      hook.current.vocab.saveLocalVocab({
-        existingSlug: null,
-        title: "Local Slice",
-        cluster: "",
-        summary: "",
-        body: "- term",
-      }),
-    );
-    const localSlug = hook.current.vocab.localVocabs[0].slug;
-    assert.deepEqual(hook.current.vocab.selectedVocabIds, [localSlug]);
-
-    env.location.hash = `#/vocabulary/domains?sel=${FIRST},${SECOND}`;
-    await act(() => fakes.window.dispatchEvent(new Event("popstate")));
-    assert.deepEqual(hook.current.vocab.selectedVocabIds, [FIRST, SECOND, localSlug]);
-
-    env.location.hash = "#/vocabulary/domains";
-    await act(() => fakes.window.dispatchEvent(new Event("popstate")));
-    assert.deepEqual(hook.current.vocab.selectedVocabIds, [localSlug]);
-
-    env.location.hash = `#/vocabulary/flows?sel=${THIRD}`;
-    await act(() => fakes.window.dispatchEvent(new Event("popstate")));
-    assert.deepEqual(hook.current.vocab.selectedVocabIds, [THIRD, localSlug]);
-
-    await act(() => hook.current.vocab.deleteLocalVocab(localSlug));
+    await env.openLink(`#/vocabulary/flows?sel=${THIRD}`);
     assert.deepEqual(hook.current.vocab.selectedVocabIds, [THIRD]);
-
-    env.location.hash = "#/vocabulary/flows";
-    await act(() => fakes.window.dispatchEvent(new Event("popstate")));
-    assert.deepEqual(hook.current.vocab.selectedVocabIds, []);
+    await env.openLink("#/vocabulary/domains");
+    assert.deepEqual(hook.current.vocab.selectedVocabIds, [THIRD]);
   });
 });

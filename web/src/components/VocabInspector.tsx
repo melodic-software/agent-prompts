@@ -56,6 +56,9 @@ interface VocabInspectorProps {
     | ((text: string, toastMessage?: string, onCopied?: () => void) => Promise<void>)
     | undefined;
   readonly onOrchestrateSelected?: ((doc: VocabDoc, selectedMarkdown: string) => void) | undefined;
+  readonly tickedTerms: readonly string[];
+  readonly onTickTerms: (ids: readonly string[]) => void;
+  readonly onClearTickedTerms: () => void;
 }
 
 function RelatedItemRow(props: {
@@ -276,6 +279,9 @@ function InspectorBody(props: VocabInspectorProps) {
       <VocabInspectorSections
         doc={doc}
         onCopyText={onCopyText ?? NOOP_COPY}
+        tickedTerms={props.tickedTerms}
+        onTickTerms={props.onTickTerms}
+        onClearTickedTerms={props.onClearTickedTerms}
         onOrchestrateSelected={
           onOrchestrateSelected ? (md) => onOrchestrateSelected(doc, md) : undefined
         }

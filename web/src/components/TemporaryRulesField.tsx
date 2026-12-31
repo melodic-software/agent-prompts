@@ -1,18 +1,22 @@
 import { useId } from "react";
 
+import type { Saving } from "../state/workStore.ts";
+
 interface TemporaryRulesFieldProps {
   readonly value: string;
+  readonly saving: Saving;
   readonly onChange: (value: string) => void;
 }
 
-export function TemporaryRulesField({ value, onChange }: TemporaryRulesFieldProps) {
+export function TemporaryRulesField({ value, saving, onChange }: TemporaryRulesFieldProps) {
   const id = useId();
   return (
     <div className="field">
       <div className="field-label">
         <label htmlFor={id}>Temporary rules</label>
         <span id={`${id}-hint`} className="field-hint">
-          Copied last. Saved in this browser, never in a link.
+          Copied last. {saving.state === "failed" ? "Not saved" : "Saved"} in this browser, never in
+          a link.
         </span>
       </div>
       <textarea

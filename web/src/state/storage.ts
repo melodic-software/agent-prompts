@@ -20,7 +20,7 @@ import {
   migrateVocabSlugs,
 } from "../domain/vocabulary.ts";
 
-const STATE_KEY = "agent_prompts_state_v1";
+export const STATE_KEY = "agent_prompts_state_v1";
 const UNREADABLE_STATE_KEY = "agent_prompts_state_v1_unreadable";
 const PREFS_KEY = "agent_prompts_prefs_v1";
 const SESSION_DEFAULTS_OPEN_KEY = "agent_prompts_session_defaults_open_v1";
@@ -63,7 +63,7 @@ function nonEmptyString(value: unknown, fallback: string): string {
   return typeof value === "string" && value ? value : fallback;
 }
 
-function stringOrEmpty(value: unknown): string {
+export function stringOrEmpty(value: unknown): string {
   return typeof value === "string" ? value : "";
 }
 
@@ -75,12 +75,12 @@ function numberOr(value: unknown, fallback: number): number {
   return typeof value === "number" ? value : fallback;
 }
 
-function nonEmptyStringArray(value: unknown): string[] {
+export function nonEmptyStringArray(value: unknown): string[] {
   if (!Array.isArray(value)) return [];
   return value.filter((item): item is string => typeof item === "string" && item.length > 0);
 }
 
-const isRecord = (value: unknown): value is Record<string, unknown> =>
+export const isRecord = (value: unknown): value is Record<string, unknown> =>
   typeof value === "object" && value !== null && !Array.isArray(value);
 
 function normalizeParam(raw: Record<string, unknown>): ParamSpec {
@@ -182,16 +182,31 @@ export function normalizeCustomPresets(raws: readonly unknown[]): VocabPreset[] 
 function keepUnreadableState(raw: string): string {
   try {
     localStorage.setItem(UNREADABLE_STATE_KEY, raw);
-    return `Your saved data could not be read. A copy is in browser storage under "${UNREADABLE_STATE_KEY}".`;
+    return "Your saved data could not be read. A copy of it is kept.";
   } catch {
     return "Your saved data could not be read or copied. Your next change replaces it.";
   }
 }
 
-export function loadPersistedState(
-  onUnreadable: (message: string) => void = () => {},
-): PersistedState {
-  const fallback: PersistedState = {
+export function readUnreadableCopy(): string {
+  try {
+    return localStorage.getItem(UNREADABLE_STATE_KEY) ?? "";
+  } catch {
+    return "";
+  }
+}
+
+/** The saved state as it is stored; empty when there is none or the browser refuses to read it. */
+export function readRawState(): string {
+  try {
+    return localStorage.getItem(STATE_KEY) ?? "";
+  } catch {
+    return "";
+  }
+}
+
+function createDefaultState(): PersistedState {
+  return {
     selectedSlug: "ablate-agent-text",
     pinned: ["ablate-agent-text", "drain-repository-backlog"],
     universalProfile: createDefaultUniversalProfile(),
@@ -204,37 +219,43 @@ export function loadPersistedState(
     customVocabPresets: [],
     temporaryRules: "",
   };
+}
 
-  let raw: string | null = null;
+export function parsePersistedState(raw: string): PersistedState {
+  const fallback = createDefaultState();
+  const parsed = JSON.parse(raw) as Partial<PersistedState>;
+  const customProfiles = Array.isArray(parsed.customProfiles)
+    ? normalizeCustomProfiles(parsed.customProfiles)
+    : [];
+  return {
+    selectedSlug: nonEmptyString(parsed.selectedSlug, fallback.selectedSlug),
+    pinned: Array.isArray(parsed.pinned) ? nonEmptyStringArray(parsed.pinned) : fallback.pinned,
+    universalProfile: normalizeUniversalProfile(parsed.universalProfile ?? {}),
+    customProfiles,
+    orgOptInEnabled: Boolean(parsed.orgOptInEnabled),
+    activeProfileId: nonEmptyString(parsed.activeProfileId, fallback.activeProfileId),
+    overridesOn: parsed.overridesOn === undefined ? true : Boolean(parsed.overridesOn),
+    localPrompts: Array.isArray(parsed.localPrompts)
+      ? normalizeLocalPrompts(parsed.localPrompts)
+      : [],
+    localVocabs: Array.isArray(parsed.localVocabs) ? normalizeLocalVocabs(parsed.localVocabs) : [],
+    customVocabPresets: Array.isArray(parsed.customVocabPresets)
+      ? normalizeCustomPresets(parsed.customVocabPresets)
+      : [],
+    temporaryRules: stringOrEmpty(parsed.temporaryRules),
+  };
+}
+
+export function loadPersistedState(
+  onUnreadable: (message: string) => void = () => {},
+): PersistedState {
+  const raw = readRawState();
+  if (!raw) return createDefaultState();
   try {
-    raw = localStorage.getItem(STATE_KEY);
-    if (!raw) return fallback;
-    const parsed = JSON.parse(raw) as Partial<PersistedState>;
-    const customProfiles = Array.isArray(parsed.customProfiles)
-      ? normalizeCustomProfiles(parsed.customProfiles)
-      : [];
-    return {
-      selectedSlug: nonEmptyString(parsed.selectedSlug, fallback.selectedSlug),
-      pinned: Array.isArray(parsed.pinned) ? nonEmptyStringArray(parsed.pinned) : fallback.pinned,
-      universalProfile: normalizeUniversalProfile(parsed.universalProfile ?? {}),
-      customProfiles,
-      orgOptInEnabled: Boolean(parsed.orgOptInEnabled),
-      activeProfileId: nonEmptyString(parsed.activeProfileId, fallback.activeProfileId),
-      overridesOn: parsed.overridesOn === undefined ? true : Boolean(parsed.overridesOn),
-      localPrompts: Array.isArray(parsed.localPrompts)
-        ? normalizeLocalPrompts(parsed.localPrompts)
-        : [],
-      localVocabs: Array.isArray(parsed.localVocabs)
-        ? normalizeLocalVocabs(parsed.localVocabs)
-        : [],
-      customVocabPresets: Array.isArray(parsed.customVocabPresets)
-        ? normalizeCustomPresets(parsed.customVocabPresets)
-        : [],
-      temporaryRules: stringOrEmpty(parsed.temporaryRules),
-    };
+    return parsePersistedState(raw);
   } catch {
-    if (raw) onUnreadable(keepUnreadableState(raw));
-    return fallback;
+    onUnreadable(keepUnreadableState(raw));
+    return createDefaultState();
   }
 }
 

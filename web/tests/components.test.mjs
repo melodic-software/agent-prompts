@@ -4,7 +4,7 @@ import path from "node:path";
 import { describe, test } from "node:test";
 import { fileURLToPath } from "node:url";
 
-import { createElement } from "react";
+import { createElement, useState } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
 
 import { buildShareUrl } from "../src/domain/routing.ts";
@@ -29,7 +29,9 @@ function typeInto(id, value) {
 }
 
 function Probe({ component, run }) {
-  const tree = component(run.props);
+  const [values, setValues] = useState({});
+  const drafts = { values, write: (key, draft) => setValues({ ...values, [key]: draft }) };
+  const tree = component({ drafts, ...run.props });
   run.props = { ...run.props, ...run.steps.shift()?.(tree) };
   return tree;
 }
@@ -48,7 +50,7 @@ describe("rendered views", () => {
     return renderToStaticMarkup(createElement(Probe, { component: module[name], run }));
   }
 
-  test("a profile that changes while its dialog is open replaces the old draft", async () => {
+  test("typed profile changes outlive a change of the stored profile", async () => {
     const mine = {
       ...createDefaultUniversalProfile(),
       id: "custom-1",
@@ -62,18 +64,71 @@ describe("rendered views", () => {
       adapterSlugs: [],
       allVocabs: [],
       onClose() {},
-      onSaveProfile: (profile) => saved.push(profile.name),
+      onSaveProfile: (profile) => saved.push([profile.name, profile.defaultScope]),
     };
     const submit = (tree) =>
-      findProps(tree, (candidate) => candidate.onSubmit).onSubmit({ preventDefault() {} });
-    const edit = typeInto("pfName", "Edited");
-    await renderSteps("ProfileDialog", props, [edit, submit]);
-    const importProfile = (tree) => {
-      edit(tree);
-      return { profiles: [{ ...mine, name: "Imported" }] };
+      findProps(tree, (candidate) => candidate.onSubmit).onSubmit({
+        preventDefault() {},
+        nativeEvent: {},
+      });
+    const editThenImport = (tree) => {
+      typeInto("pfName", "Edited")(tree);
+      return { profiles: [{ ...mine, name: "Imported", defaultScope: "docs/" }] };
     };
-    await renderSteps("ProfileDialog", props, [importProfile, submit]);
-    assert.deepEqual(saved, ["Edited", "Imported"]);
+    await renderSteps("ProfileDialog", props, [editThenImport, submit]);
+    assert.deepEqual(saved, [["Edited", "docs/"]]);
+  });
+
+  test("a new profile is stored only when it is saved", async () => {
+    const saved = [];
+    const props = {
+      profiles: [createDefaultUniversalProfile()],
+      activeProfileId: "universal",
+      adapterSlugs: [],
+      allVocabs: [],
+      onClose() {},
+      onSaveProfile: (profile) => saved.push(profile.name),
+    };
+    const create = (tree) => findProps(tree, (candidate) => candidate.onCreate).onCreate();
+    const html = await renderSteps("ProfileDialog", props, [create]);
+    assert.match(html, /id="pfName"[^>]*value="New profile"/);
+    assert.deepEqual(saved, []);
+    const submit = (tree) =>
+      findProps(tree, (candidate) => candidate.onSubmit).onSubmit({
+        preventDefault() {},
+        nativeEvent: {},
+      });
+    await renderSteps("ProfileDialog", props, [create, typeInto("pfName", "Mine"), submit]);
+    assert.deepEqual(saved, ["Mine"]);
+  });
+
+  test("only Save and use changes the profile in use", async () => {
+    const universal = createDefaultUniversalProfile();
+    const mine = { ...universal, id: "custom-1", name: "Mine", builtin: false };
+    const calls = [];
+    const props = {
+      profiles: [universal, mine],
+      activeProfileId: "universal",
+      adapterSlugs: [],
+      allVocabs: [],
+      onClose() {},
+      onSaveProfile: (profile, options) => calls.push([profile.id, options.use]),
+    };
+    assert.doesNotMatch(await renderSteps("ProfileDialog", props, []), /Save and use/);
+    const select = (tree) => findProps(tree, (candidate) => candidate.onCreate).onSelect(mine.id);
+    const submit = (value) => (tree) =>
+      findProps(tree, (candidate) => candidate.onSubmit).onSubmit({
+        preventDefault() {},
+        nativeEvent: { submitter: { getAttribute: () => value } },
+      });
+    const html = await renderSteps("ProfileDialog", props, [select]);
+    assert.match(html, /<button type="submit" value="use"[^>]*>Save and use</);
+    await renderSteps("ProfileDialog", props, [select, submit(null)]);
+    await renderSteps("ProfileDialog", props, [select, submit("use")]);
+    assert.deepEqual(calls, [
+      ["custom-1", false],
+      ["custom-1", true],
+    ]);
   });
 
   test("a local prompt needs text in every required field", async () => {
@@ -255,6 +310,7 @@ describe("rendered views", () => {
     const vocabBySlug = new Map(manifest.vocabularies.map((v) => [v.slug, v]));
 
     const inspectorHtml = await render("VocabInspector", {
+      tickedTerms: [],
       doc: {
         ...doc,
         content:
@@ -300,6 +356,7 @@ describe("rendered views", () => {
     assert.doesNotMatch(inspectorHtml, /<h1[\s>]/);
 
     const proseInspectorHtml = await render("VocabInspector", {
+      tickedTerms: [],
       doc: {
         ...doc,
         content: "# Top heading\n\n## Section\n\n### Part\n\nPlain summary without sections",
@@ -333,6 +390,7 @@ describe("rendered views", () => {
     assert.doesNotMatch(proseInspectorHtml, /<h1[\s>]/);
 
     const localInspectorHtml = await render("VocabInspector", {
+      tickedTerms: [],
       doc: { ...doc, slug: "local-test", path: "", isLocal: true },
       domain: null,
       allVocabs: [],
@@ -472,6 +530,7 @@ describe("rendered views", () => {
     assert.ok(!localOnlyTrayHtml.includes('data-testid="tray-copy-link-btn"'));
 
     const localDialogHtml = await render("LocalVocabDialog", {
+      drafts: { values: {}, write() {} },
       open: true,
       existing: null,
       clusters: ["Custom"],
@@ -502,6 +561,7 @@ describe("rendered views", () => {
     const sampleDoc = manifest.vocabularies.find((v) => v.headings.length >= 2);
     const html = await render("VocabInspectorSections", {
       doc: sampleDoc,
+      tickedTerms: [],
       onCopyText() {},
       onOrchestrateSelected() {},
     });
@@ -516,6 +576,7 @@ describe("rendered views", () => {
 
     const noSectionHtml = await render("VocabInspectorSections", {
       doc: { ...sampleDoc, content: "# Plain Doc\n\nJust prose without section headings." },
+      tickedTerms: [],
       onCopyText() {},
     });
     assert.equal(noSectionHtml, "");
@@ -644,6 +705,8 @@ describe("rendered views", () => {
         search: "",
         setSearch() {},
         selectedSlugs: selected,
+        addendum: "text",
+        ownRules: { included: true, saving: { state: "saved", at: null } },
         temporaryRules: "",
         setTemporaryRules() {},
         toggleSelect() {},

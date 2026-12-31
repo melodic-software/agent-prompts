@@ -29,6 +29,9 @@ const TERM_ORDERS: readonly (readonly [VocabTermOrder, string])[] = [
 
 export interface VocabInspectorSectionsProps {
   readonly doc: VocabDoc;
+  readonly tickedTerms: readonly string[];
+  readonly onTickTerms: (ids: readonly string[]) => void;
+  readonly onClearTickedTerms: () => void;
   readonly onCopyText: CopyTextFn;
   readonly onOrchestrateSelected?: ((selectedMarkdown: string) => void) | undefined;
 }
@@ -228,20 +231,17 @@ function VocabSectionCard(props: {
 }
 
 export function VocabInspectorSections(props: VocabInspectorSectionsProps) {
-  const { doc, onCopyText, onOrchestrateSelected } = props;
-  const docKey = `${doc.slug}\0${doc.content}`;
-  const [prevDocKey, setPrevDocKey] = useState(docKey);
+  const { doc, tickedTerms, onTickTerms, onClearTickedTerms } = props;
+  const { onCopyText, onOrchestrateSelected } = props;
   const [displayMode, setDisplayMode] = useState<VocabDisplayMode>("full");
   const [termOrder, setTermOrder] = useState<VocabTermOrder>("conceptual");
-  const [selectedIds, setSelectedIds] = useState<ReadonlySet<string>>(() => new Set());
   const { copiedKey, markCopied } = useCopiedKey();
 
-  if (prevDocKey !== docKey) {
-    setPrevDocKey(docKey);
-    setSelectedIds(new Set());
-  }
-
   const parsedSections = useMemo(() => parseVocabSections(doc.content), [doc.content]);
+  const selectedIds = useMemo<ReadonlySet<string>>(() => {
+    const ids = new Set(parsedSections.flatMap((section) => section.items.map((item) => item.id)));
+    return new Set(tickedTerms.filter((id) => ids.has(id)));
+  }, [parsedSections, tickedTerms]);
   const sections = useMemo(
     () => sortVocabSections(parsedSections, termOrder),
     [parsedSections, termOrder],
@@ -255,14 +255,12 @@ export function VocabInspectorSections(props: VocabInspectorSectionsProps) {
   ).length;
 
   function handleToggleSection(section: VocabSection, checked: boolean) {
-    setSelectedIds((prev) => {
-      const next = new Set(prev);
-      for (const item of section.items) {
-        if (checked) next.add(item.id);
-        else next.delete(item.id);
-      }
-      return next;
-    });
+    const next = new Set(selectedIds);
+    for (const item of section.items) {
+      if (checked) next.add(item.id);
+      else next.delete(item.id);
+    }
+    onTickTerms([...next]);
   }
 
   function handleCopySelected(asChecklist: boolean) {
@@ -319,7 +317,7 @@ export function VocabInspectorSections(props: VocabInspectorSectionsProps) {
         onCopySelected={() => handleCopySelected(false)}
         onCopyChecklist={() => handleCopySelected(true)}
         onOrchestrate={handleOrchestrate}
-        onClear={() => setSelectedIds(new Set())}
+        onClear={onClearTickedTerms}
       />
 
       <div className={termsOnly ? "vocab-sections-stack compact-grid" : "vocab-sections-stack"}>
@@ -331,7 +329,7 @@ export function VocabInspectorSections(props: VocabInspectorSectionsProps) {
             selectedIds={selectedIds}
             copied={copiedKey === `section:${section.id}`}
             onToggleSection={handleToggleSection}
-            onToggleItem={(id) => setSelectedIds((prev) => toggleInSet(prev, id))}
+            onToggleItem={(id) => onTickTerms([...toggleInSet(selectedIds, id)])}
             onCopySection={handleCopySection}
           />
         ))}

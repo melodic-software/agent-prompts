@@ -79,6 +79,9 @@ export function VocabViewBody(props: VocabViewBodyProps) {
         onEditLocalVocab={viewProps.onEditLocalVocab}
         onRenderViewChange={viewProps.onRenderViewChange}
         onCopyText={viewProps.onCopyText}
+        tickedTerms={vocab.tickedTerms[inspectingDoc.slug] ?? []}
+        onTickTerms={(ids) => vocab.setTickedTerms(inspectingDoc.slug, ids)}
+        onClearTickedTerms={() => vocab.clearTickedTerms(inspectingDoc.slug)}
         onOrchestrateSelected={(doc, selectedMarkdown) =>
           onOpenOrchestrate?.({ docs: [doc], selectedMarkdown, titleLabel: doc.title })
         }
@@ -103,7 +106,7 @@ export function VocabViewBody(props: VocabViewBodyProps) {
         onSelectFlow={vocab.setActiveFlowId}
         onSelectStage={vocab.setActiveFlowStage}
         onToggleModifier={vocab.toggleFlowModifier}
-        onLoadStage={vocab.applyPreset}
+        onLoadStage={vocab.addPresetToSelection}
         onAddStage={vocab.addPresetToSelection}
         onOrchestrateStage={(docs: readonly VocabDoc[], titleLabel: string) =>
           onOpenOrchestrate?.({ docs, titleLabel })
@@ -227,7 +230,7 @@ export function VocabViewBody(props: VocabViewBodyProps) {
       onPresetSearchChange={vocab.setPresetSearch}
       onPresetTypeChange={vocab.setPresetType}
       onActivePresetChange={vocab.setActivePresetId}
-      onSelectPreset={vocab.applyPreset}
+      onSelectPreset={vocab.addPresetToSelection}
       onAddPreset={vocab.addPresetToSelection}
       onAttachPreset={viewProps.onAttachToComposer}
       onDeleteCustomPreset={vocab.deleteCustomPreset}

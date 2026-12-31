@@ -4,11 +4,11 @@ import {
   ALL_CARD_STAGES,
   ANYTIME_CARD_STAGE,
   composeCombinedCards,
-  composeSessionAddendum,
   filterCards,
   groupLifecycleCards,
   selectAnytimeCards,
 } from "../domain/cards.ts";
+import { describeLinkCopy } from "../domain/linkContents.ts";
 import type { AppRoute } from "../domain/routing.ts";
 import type { ActiveTab, PromptCard } from "../domain/types.ts";
 import { useCopiedKey } from "../state/uiHooks.ts";
@@ -142,7 +142,7 @@ export function CardsView({ cards, state, buildShareUrl, onCopyText, onOpenDoc }
     [cards, state.selectedSlugs],
   );
 
-  const copyable = composeSessionAddendum(cards, state.selectedSlugs, state.temporaryRules);
+  const copyable = state.addendum;
 
   const stageCounts = useMemo(() => {
     const counts = new Map<string, number>();
@@ -168,7 +168,10 @@ export function CardsView({ cards, state, buildShareUrl, onCopyText, onOpenDoc }
 
   function copyShareLink() {
     const href = buildShareUrl(state.currentCardsRoute);
-    onCopyText(href, "Copied cards link", () => markCopied("__link__"));
+    const ownRules = state.ownRules.included && state.temporaryRules.trim() !== "";
+    onCopyText(href, describeLinkCopy("Copied cards link", { ownRules }), () =>
+      markCopied("__link__"),
+    );
   }
 
   return (
@@ -222,7 +225,11 @@ export function CardsView({ cards, state, buildShareUrl, onCopyText, onOpenDoc }
           })}
         </fieldset>
 
-        <TemporaryRulesField value={state.temporaryRules} onChange={state.setTemporaryRules} />
+        <TemporaryRulesField
+          value={state.temporaryRules}
+          saving={state.ownRules.saving}
+          onChange={state.setTemporaryRules}
+        />
       </header>
 
       {filtered.length === 0 ? (
@@ -323,7 +330,7 @@ export function CardsView({ cards, state, buildShareUrl, onCopyText, onOpenDoc }
                   type="button"
                   className="chip is-active"
                   title={`Remove ${card.title}`}
-                  onClick={() => state.toggleSelect(card.slug)}
+                  onClick={() => state.removeCard(card.slug)}
                 >
                   <span>{card.slug}</span>
                   <Icon name="close" small />

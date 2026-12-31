@@ -189,3 +189,24 @@ export function describeSavedProfile(
     ? message
     : `${message}; this task still uses ${eff.deliveryMode}`;
 }
+
+/** The settings of this session that differ from the profile, in words. */
+export function describeOverrides(overrides: SessionOverrides): readonly string[] {
+  const { vocabs, deliveryMode, outputMode } = overrides;
+  const lists = vocabs?.length ?? 0;
+  return [
+    deliveryMode && `delivery mode ${deliveryMode}`,
+    outputMode && `output ${outputMode}`,
+    overrides.contextLoading && "context loading",
+    overrides.scope && "scope",
+    overrides.harness && "harness adapter",
+    overrides.lifecycleStage && "lifecycle stage",
+    overrides.customRuleRefs && "rule files",
+    overrides.wrapperOn !== null && "wrapper",
+    overrides.refPin !== "main" && "pinned version",
+    lists > 0 && pluralizeLists(lists),
+  ].filter((part): part is string => Boolean(part));
+}
+
+export const pluralizeLists = (count: number): string =>
+  `${count} vocabulary list${count === 1 ? "" : "s"}`;

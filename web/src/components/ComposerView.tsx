@@ -1,8 +1,10 @@
 import { useMemo } from "react";
 
 import { buildAssembledPrompt } from "../domain/assemble.ts";
+import { describeOverrides } from "../domain/effectiveSettings.ts";
 import { filterAndSortPrompts } from "../domain/filter.ts";
 import { resolveActiveRuleDocs } from "../domain/lifecycleStages.ts";
+import { describeLinkCopy } from "../domain/linkContents.ts";
 import type { AppRoute } from "../domain/routing.ts";
 import { buildSourceFilesMap, rawBaseUrl } from "../domain/sources.ts";
 import type {
@@ -62,6 +64,9 @@ interface ComposerViewProps {
   readonly onSetParam: (slug: string, name: string, value: string) => void;
   readonly onResetParams: (slug: string) => void;
   readonly onPatchSession: (patch: Partial<SessionOverrides>) => void;
+  readonly onChangeVocabs: (slugs: readonly string[]) => void;
+  readonly isCopiedValue: (slug: string, name: string) => boolean;
+  readonly onPromptCopied: (slug: string) => void;
   readonly onResetSession: () => void;
   readonly onSaveSessionToProfile: () => void;
   readonly onRenderViewChange: (mode: RenderView) => void;
@@ -107,6 +112,9 @@ export function ComposerView(props: ComposerViewProps) {
     onSetParam,
     onResetParams,
     onPatchSession,
+    onChangeVocabs,
+    isCopiedValue,
+    onPromptCopied,
     onResetSession,
     onSaveSessionToProfile,
     onRenderViewChange,
@@ -167,6 +175,15 @@ export function ComposerView(props: ComposerViewProps) {
     [item.isLocal, item.primaryPath, item.slug, attachedNonLocalSlugs, buildShareUrl],
   );
 
+  const { vocabs: _inLink, ...otherSettings } = sessionOverrides;
+  const linkOmissions = {
+    cards: cardsState.selectedSlugs.length,
+    ownRules: cardsState.ownRules.included && cardsState.temporaryRules.trim() !== "",
+    values: Object.values(paramValues[item.slug] ?? {}).some((value) => value.trim() !== ""),
+    settings: describeOverrides({ ...otherSettings, vocabs: null }).length > 0,
+    localLists: attachedVocabs.length - attachedNonLocalSlugs.length,
+  };
+
   return (
     <>
       <div className="composer-top-strip">
@@ -216,13 +233,18 @@ export function ComposerView(props: ComposerViewProps) {
             onEditLocalPrompt={onEditLocalPrompt}
             onTogglePin={onTogglePin}
             onCopyLink={(url) =>
-              void onCopyText(url, "Copied shareable link", () => markCopied("link"))
+              void onCopyText(url, describeLinkCopy("Copied shareable link", linkOmissions), () =>
+                markCopied("link"),
+              )
             }
             onCopyRawUrl={(url) =>
               void onCopyText(url, "Copied raw Markdown URL", () => markCopied("raw"))
             }
             onCopyPrompt={() =>
-              void onCopyText(assembled.text, undefined, () => markCopied("prompt"))
+              void onCopyText(assembled.text, undefined, () => {
+                markCopied("prompt");
+                onPromptCopied(item.slug);
+              })
             }
           />
 
@@ -246,7 +268,7 @@ export function ComposerView(props: ComposerViewProps) {
             attachedVocabs={attachedVocabs}
             outputMode={eff.outputMode}
             isExplicitSessionOverride={sessionOverrides.vocabs !== null}
-            onChangeVocabs={(slugs) => onPatchSession({ vocabs: slugs })}
+            onChangeVocabs={onChangeVocabs}
             onBrowseAll={onBrowseVocabulary}
           />
 
@@ -260,6 +282,7 @@ export function ComposerView(props: ComposerViewProps) {
                   paramValues={paramValues}
                   activeProfile={activeProfile}
                   sessionOverrides={sessionOverrides}
+                  isCopiedValue={isCopiedValue}
                   onSetParam={onSetParam}
                   onResetParams={onResetParams}
                 />

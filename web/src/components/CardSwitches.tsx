@@ -18,7 +18,7 @@ export function CardSwitches({ cards, state }: CardSwitchesProps) {
   const { ordered } = composeCombinedCards(cards, state.selectedSlugs);
   const summary = [
     ordered.length > 0 ? ordered.map((card) => card.title).join(", ") : "No cards on",
-    state.temporaryRules.trim() ? "temporary rules" : "",
+    state.ownRules.included && state.temporaryRules.trim() ? "temporary rules" : "",
   ];
 
   return (
@@ -40,7 +40,11 @@ export function CardSwitches({ cards, state }: CardSwitchesProps) {
       <div id={regionId} className={`collapse-region ${open ? "open" : ""}`} inert={!open}>
         <div className="collapse-inner">
           <div className="collapse-body">
-            <TemporaryRulesField value={state.temporaryRules} onChange={state.setTemporaryRules} />
+            <TemporaryRulesField
+              value={state.temporaryRules}
+              saving={state.ownRules.saving}
+              onChange={state.setTemporaryRules}
+            />
             <div className="card-switch-groups">
               {groupCardsByStage(cards).map((group) => (
                 <section key={group.stage} aria-label={group.stage}>

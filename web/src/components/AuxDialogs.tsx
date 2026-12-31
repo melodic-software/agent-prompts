@@ -1,12 +1,11 @@
-import { useEffect, useState } from "react";
-
 import type { PromptItem } from "../domain/types.ts";
-import { useModalDialog } from "../state/uiHooks.ts";
+import { type DraftStore, useDraft, useModalDialog } from "../state/uiHooks.ts";
 import { Icon } from "./Icons.tsx";
 
 interface LocalPromptDialogProps {
   readonly open: boolean;
   readonly existing: PromptItem | null;
+  readonly drafts: DraftStore;
   readonly onClose: () => void;
   readonly onSave: (payload: {
     readonly existingSlug: string | null;
@@ -20,39 +19,23 @@ interface LocalPromptDialogProps {
 }
 
 export function LocalPromptDialog(props: LocalPromptDialogProps) {
-  const { open, existing, onClose, onSave, onDelete } = props;
-  const [title, setTitle] = useState("");
-  const [category, setCategory] = useState("Custom");
-  const [slot, setSlot] = useState("Task");
-  const [summary, setSummary] = useState("");
-  const [body, setBody] = useState("");
-  const [confirmDelete, setConfirmDelete] = useState(false);
+  const { open, existing, drafts, onSave, onDelete } = props;
+  const { fields, isDirty, patch, clear } = useDraft(drafts, `prompt:${existing?.slug ?? "new"}`, {
+    title: existing?.title ?? "",
+    category: existing?.category ?? "Custom",
+    slot: existing?.slot ?? "Task",
+    summary: existing?.summary ?? "",
+    body: existing?.promptMd ?? "",
+  });
+  const { title, category, slot, summary, body } = fields;
 
-  const initialTitle = existing?.title ?? "";
-  const initialCategory = existing?.category ?? "Custom";
-  const initialSlot = existing?.slot ?? "Task";
-  const initialSummary = existing?.summary ?? "";
-  const initialBody = existing?.promptMd ?? "";
-
-  const isDirty =
-    title !== initialTitle ||
-    category !== initialCategory ||
-    slot !== initialSlot ||
-    summary !== initialSummary ||
-    body !== initialBody;
+  function onClose() {
+    clear();
+    props.onClose();
+  }
 
   const { dialogRef, confirmingClose, requestClose, confirmDiscard, cancelDiscard } =
     useModalDialog({ open, onClose, isDirty });
-
-  useEffect(() => {
-    if (!open) return;
-    setTitle(initialTitle);
-    setCategory(initialCategory);
-    setSlot(initialSlot);
-    setSummary(initialSummary);
-    setBody(initialBody);
-    setConfirmDelete(false);
-  }, [open, initialTitle, initialCategory, initialSlot, initialSummary, initialBody]);
 
   function handleSubmit(event: React.FormEvent<HTMLFormElement>) {
     event.preventDefault();
@@ -113,7 +96,7 @@ export function LocalPromptDialog(props: LocalPromptDialogProps) {
               className="input"
               placeholder="e.g., Audit incident timeline"
               value={title}
-              onChange={(e) => setTitle(e.target.value)}
+              onChange={(e) => patch({ title: e.target.value })}
             />
           </div>
 
@@ -128,7 +111,7 @@ export function LocalPromptDialog(props: LocalPromptDialogProps) {
                 required
                 className="input"
                 value={category}
-                onChange={(e) => setCategory(e.target.value)}
+                onChange={(e) => patch({ category: e.target.value })}
               />
             </div>
             <div className="field">
@@ -139,7 +122,7 @@ export function LocalPromptDialog(props: LocalPromptDialogProps) {
                 id="lpSlot"
                 className="select"
                 value={slot}
-                onChange={(e) => setSlot(e.target.value)}
+                onChange={(e) => patch({ slot: e.target.value })}
               >
                 <option value="Task">Task</option>
                 <option value="Overrides / Standalone">Overrides / Standalone</option>
@@ -158,7 +141,7 @@ export function LocalPromptDialog(props: LocalPromptDialogProps) {
               className="input"
               placeholder="Summarize timeline, impact, and follow-up actions."
               value={summary}
-              onChange={(e) => setSummary(e.target.value)}
+              onChange={(e) => patch({ summary: e.target.value })}
             />
           </div>
 
@@ -177,34 +160,9 @@ export function LocalPromptDialog(props: LocalPromptDialogProps) {
               rows={6}
               placeholder="Analyze {{TARGET}} and report root cause with evidence."
               value={body}
-              onChange={(e) => setBody(e.target.value)}
+              onChange={(e) => patch({ body: e.target.value })}
             />
           </div>
-
-          {confirmDelete && existing ? (
-            <div className="callout">
-              <span>Delete this local prompt?</span>
-              <div style={{ display: "flex", gap: 8 }}>
-                <button
-                  type="button"
-                  className="btn btn-secondary btn-sm"
-                  onClick={() => setConfirmDelete(false)}
-                >
-                  Cancel
-                </button>
-                <button
-                  type="button"
-                  className="btn btn-danger btn-sm"
-                  onClick={() => {
-                    onDelete(existing.slug);
-                    onClose();
-                  }}
-                >
-                  Delete prompt
-                </button>
-              </div>
-            </div>
-          ) : null}
 
           <div
             style={{
@@ -220,7 +178,10 @@ export function LocalPromptDialog(props: LocalPromptDialogProps) {
                 type="button"
                 className="btn btn-quiet btn-sm"
                 style={{ color: "var(--danger)" }}
-                onClick={() => setConfirmDelete(true)}
+                onClick={() => {
+                  onDelete(existing.slug);
+                  onClose();
+                }}
               >
                 Delete
               </button>

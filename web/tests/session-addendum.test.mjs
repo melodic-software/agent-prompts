@@ -6,7 +6,7 @@ import { composeSessionAddendum } from "../src/domain/cards.ts";
 import { EMPTY_SESSION_OVERRIDES } from "../src/domain/effectiveSettings.ts";
 import { serializeRoute } from "../src/domain/routing.ts";
 import { createDefaultUniversalProfile, createGeneralSessionItem } from "../src/domain/sources.ts";
-import { exportBackupJson, readBackupJsonFile } from "../src/state/backup.ts";
+import { exportBackupJson, parseBackup } from "../src/state/backup.ts";
 import { loadPersistedState, savePersistedState } from "../src/state/storage.ts";
 import { manifest } from "./support.mjs";
 
@@ -70,7 +70,6 @@ describe("cards and temporary rules on a prompt", () => {
     const saved = {
       localStorage: globalThis.localStorage,
       document: globalThis.document,
-      FileReader: globalThis.FileReader,
     };
     t.after(() => Object.assign(globalThis, saved));
     t.mock.method(URL, "createObjectURL", (blob) => {
@@ -84,12 +83,6 @@ describe("cards and temporary rules on a prompt", () => {
         setItem: (key, value) => store.set(key, value),
       },
       document: { createElement: () => ({ click() {} }) },
-      FileReader: class {
-        readAsText(text) {
-          this.result = text;
-          this.onload();
-        }
-      },
     });
 
     savePersistedState({ ...loadPersistedState(), temporaryRules: RULES });
@@ -97,8 +90,6 @@ describe("cards and temporary rules on a prompt", () => {
     assert.equal(reloaded.temporaryRules, RULES);
 
     exportBackupJson(reloaded);
-    let imported;
-    readBackupJsonFile(await exported.text(), (parsed) => (imported = parsed), assert.fail);
-    assert.equal(imported.temporaryRules, RULES);
+    assert.equal(parseBackup(await exported.text()).temporaryRules, RULES);
   });
 });

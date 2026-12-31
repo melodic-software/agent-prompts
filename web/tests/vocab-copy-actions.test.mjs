@@ -161,6 +161,7 @@ describe("vocabulary copy actions", () => {
     const calls = [];
     const props = {
       doc,
+      tickedTerms: [],
       onCopyText(text, message, onCopied) {
         calls.push([text, message]);
         onCopied();
@@ -186,10 +187,18 @@ describe("vocabulary copy actions", () => {
   });
 
   test("selection copy buttons stay disabled until a term is selected", async () => {
-    const idle = await renderSteps("VocabInspectorSections", { doc, onCopyText: noop });
-    const selected = await renderSteps("VocabInspectorSections", { doc, onCopyText: noop }, [
-      (tree) => findProps(tree, (p) => p.onToggleItem).onToggleItem("anatomy:0"),
-    ]);
+    const props = { doc, tickedTerms: [], onCopyText: noop };
+    const ticked = [];
+    const idle = await renderSteps(
+      "VocabInspectorSections",
+      { ...props, onTickTerms: (ids) => ticked.push(ids) },
+      [(tree) => findProps(tree, (p) => p.onToggleItem).onToggleItem("anatomy:0")],
+    );
+    assert.deepEqual(ticked, [["anatomy:0"]]);
+    const selected = await renderSteps("VocabInspectorSections", {
+      ...props,
+      tickedTerms: ["anatomy:0", "no-longer-there:3"],
+    });
     const primary = "vocab-copy-selected-btn";
     const secondary = "vocab-copy-checklist-btn";
     assert.match(buttonMarkup(idle, primary), /class="btn btn-primary btn-sm" disabled=""/);
@@ -204,10 +213,10 @@ describe("vocabulary copy actions", () => {
     const messages = [];
     const props = {
       doc: { ...doc, content: "# Sample\n\n## Anatomy\n\n- X-height" },
+      tickedTerms: ["anatomy:0"],
       onCopyText: (_text, message) => messages.push(message),
     };
     await renderSteps("VocabInspectorSections", props, [
-      (tree) => findProps(tree, (p) => p.onToggleItem).onToggleItem("anatomy:0"),
       (tree) => {
         const strip = findProps(tree, (p) => p.onCopyChecklist);
         strip.onCopySelected();

@@ -77,7 +77,8 @@ export function VocabPickerCard(props: VocabPickerCardProps) {
   }
 
   function applyPreset(slugs: readonly string[]) {
-    onChangeVocabs(resolveVocabSlugs(allVocabs, slugs));
+    const added = resolveVocabSlugs(allVocabs, slugs).filter((slug) => !attachedSet.has(slug));
+    onChangeVocabs([...attachedVocabs.map((v) => v.slug), ...added]);
   }
 
   return (

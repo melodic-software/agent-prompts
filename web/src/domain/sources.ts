@@ -30,6 +30,10 @@ export function createDefaultUniversalProfile(): Profile {
   return { id: "universal", name: "Universal", builtin: true, ...createProfileDefaults() };
 }
 
+export function createNewProfile(): Profile {
+  return { id: `custom-${Date.now()}`, name: "New profile", ...createProfileDefaults() };
+}
+
 export function createGeneralSessionItem({
   headSha,
   composerStarters: { standalone },

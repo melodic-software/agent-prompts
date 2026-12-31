@@ -306,3 +306,22 @@ export interface BackupPayload {
   readonly pinned: readonly string[];
   readonly temporaryRules: string;
 }
+
+/** What belongs to one browser tab: it survives a reload there, and a new tab starts without it. */
+export interface TabState {
+  readonly cardSlugs: readonly string[];
+  readonly selectedVocabSlugs: readonly string[];
+  readonly tickedTerms: Readonly<Record<string, readonly string[]>>;
+  readonly sessionOverrides: SessionOverrides;
+  readonly paramValues: ParamValuesMap;
+  /** The values as they were when their prompt was last copied. */
+  readonly copiedValues: ParamValuesMap;
+  readonly ownRulesOn: boolean;
+  readonly vocabCopyMode: VocabCopyMode;
+  readonly drafts: Readonly<Record<string, Readonly<Record<string, unknown>>>>;
+}
+
+/** Saved for new tabs, but another tab never changes them in this one. */
+export type TabChoice = "selectedSlug" | "activeProfileId" | "overridesOn" | "orgOptInEnabled";
+
+export type Work = PersistedState & TabState;

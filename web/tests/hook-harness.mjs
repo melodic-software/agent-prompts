@@ -26,8 +26,16 @@ function Probe({ useHook, result }) {
   return null;
 }
 
+function createStorage() {
+  const entries = new Map();
+  return {
+    getItem: (key) => entries.get(key) ?? null,
+    setItem: (key, value) => entries.set(key, value),
+    clear: () => entries.clear(),
+  };
+}
+
 function createFakes() {
-  const store = new Map();
   const document = new FakeElement(null);
   document.nodeType = 9;
   document.nodeName = "#document";
@@ -40,10 +48,8 @@ function createFakes() {
   return {
     document,
     window,
-    localStorage: {
-      getItem: (key) => store.get(key) ?? null,
-      setItem: (key, value) => store.set(key, value),
-    },
+    localStorage: createStorage(),
+    sessionStorage: createStorage(),
     requestAnimationFrame: (callback) => callback(),
     IS_REACT_ACT_ENVIRONMENT: true,
   };
@@ -88,7 +94,7 @@ export function setupHookHarness(loadHooks) {
     }
   });
 
-  async function renderHook(useHook) {
+  async function mount(useHook) {
     const result = {};
     const root = createRoot(new FakeElement(fakes.document));
     roots.push(root);
@@ -96,7 +102,19 @@ export function setupHookHarness(loadHooks) {
     return result;
   }
 
-  return { fakes, renderHook };
+  function renderHook(useHook) {
+    fakes.sessionStorage.clear();
+    return mount(useHook);
+  }
+
+  async function reloadHook(useHook) {
+    await act(() => {
+      for (const root of roots.splice(0)) root.unmount();
+    });
+    return mount(useHook);
+  }
+
+  return { fakes, renderHook, reloadHook };
 }
 
 export function installRoutingFakes(fakes, t, initialHash = "") {
@@ -109,15 +127,30 @@ export function installRoutingFakes(fakes, t, initialHash = "") {
     hash: initialHash,
   };
   const history = {
-    pushState(_state, _title, url) {
+    state: null,
+    pushState(state, _title, url) {
       calls.push({ type: "push", url: String(url) });
+      history.state = state;
       location.hash = String(url);
     },
-    replaceState(_state, _title, url) {
+    replaceState(state, _title, url) {
+      history.state = state;
+      if (url === undefined) return;
       calls.push({ type: "replace", url: String(url) });
       location.hash = String(url);
     },
   };
+  function openLink(hash) {
+    history.state = null;
+    location.hash = hash;
+    return act(() => fakes.window.dispatchEvent(new Event("popstate")));
+  }
+  function traverse(entry) {
+    history.state = entry.state;
+    location.hash = entry.hash;
+    return act(() => fakes.window.dispatchEvent(new Event("popstate")));
+  }
+  const currentEntry = () => ({ state: history.state, hash: location.hash });
   const prevScrollTo = fakes.window.scrollTo;
   const prevGetElementById = fakes.document.getElementById;
   const prevQuerySelector = fakes.document.querySelector;
@@ -146,5 +179,5 @@ export function installRoutingFakes(fakes, t, initialHash = "") {
     if (prevQuerySelector === undefined) delete fakes.document.querySelector;
     else fakes.document.querySelector = prevQuerySelector;
   });
-  return { location, calls, scrolled };
+  return { location, calls, scrolled, openLink, traverse, currentEntry };
 }

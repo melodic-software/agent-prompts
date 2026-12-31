@@ -1,6 +1,6 @@
-import { isLocalSlug, normalizeFlowStage, type VocabRoute } from "../domain/routing.ts";
+import { normalizeFlowStage, type VocabRoute } from "../domain/routing.ts";
 import type { VocabDoc, VocabPreset, VocabViewMode } from "../domain/types.ts";
-import { migrateVocabSlugs, resolveVocabSlugs } from "../domain/vocabulary.ts";
+import { migrateVocabSlugs } from "../domain/vocabulary.ts";
 import { makeLocalId } from "./backup.ts";
 
 export interface ListFilterReset {
@@ -24,22 +24,20 @@ export function retainValidPresets(
 export const appendUniqueSlugs = (prev: readonly string[], slugs: readonly string[]): string[] =>
   Array.from(new Set([...prev, ...slugs]));
 
-export const mergeRouteSelection = (
-  prev: readonly string[],
-  allVocabs: readonly VocabDoc[],
-  sel: readonly string[],
-): string[] => appendUniqueSlugs(resolveVocabSlugs(allVocabs, sel), prev.filter(isLocalSlug));
-
 export const toggleSlugInList = (prev: readonly string[], slug: string): string[] =>
   prev.includes(slug) ? prev.filter((id) => id !== slug) : [...prev, slug];
 
 export const removeSlugFromPresets = (
   presets: readonly VocabPreset[],
   slug: string,
-): VocabPreset[] =>
-  presets
-    .map((p) => ({ ...p, slugs: p.slugs.filter((s) => s !== slug) }))
-    .filter((p) => p.slugs.length > 0);
+): readonly VocabPreset[] =>
+  presets.some((p) => p.slugs.includes(slug))
+    ? presets
+        .map((p) =>
+          p.slugs.includes(slug) ? { ...p, slugs: p.slugs.filter((s) => s !== slug) } : p,
+        )
+        .filter((p) => p.slugs.length > 0)
+    : presets;
 
 export const clearIfLocal = (value: string): string => (value === "local" ? "all" : value);
 

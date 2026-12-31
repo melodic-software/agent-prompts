@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { type FocusEvent, useState } from "react";
 
 import { getParamValue } from "../domain/assemble.ts";
 import type {
@@ -9,6 +9,7 @@ import type {
   PromptItem,
   SessionOverrides,
 } from "../domain/types.ts";
+import { scheduleFrame } from "../state/uiHooks.ts";
 import { Icon } from "./Icons.tsx";
 
 interface ParametersCardProps {
@@ -18,6 +19,7 @@ interface ParametersCardProps {
   readonly paramValues: ParamValuesMap;
   readonly activeProfile: Profile;
   readonly sessionOverrides: SessionOverrides;
+  readonly isCopiedValue: (slug: string, name: string) => boolean;
   readonly onSetParam: (slug: string, name: string, value: string) => void;
   readonly onResetParams: (slug: string) => void;
 }
@@ -31,6 +33,7 @@ const EMPTY_TASK_OPTION_LABELS: Record<string, string> = {
 interface ParamFieldProps {
   readonly param: ParamSpec;
   readonly val: string;
+  readonly isCopied: boolean;
   readonly onChange: (value: string) => void;
 }
 
@@ -51,12 +54,15 @@ function SegmentedParamField({ param, val, onChange }: ParamFieldProps) {
   );
 }
 
-function ParamField({ param, val, onChange }: ParamFieldProps) {
+function ParamField(props: ParamFieldProps) {
+  const { param, val, isCopied, onChange } = props;
   const id = `param-${param.name}`;
   const hintId = `${id}-hint`;
-  if (param.kind === "segmented") {
-    return <SegmentedParamField param={param} val={val} onChange={onChange} />;
+  // Why: after a copy the next typing replaces the words of the last task.
+  function selectCopied({ currentTarget }: FocusEvent<HTMLInputElement | HTMLTextAreaElement>) {
+    if (isCopied) scheduleFrame(() => currentTarget.select());
   }
+  if (param.kind === "segmented") return <SegmentedParamField {...props} />;
   if (param.kind === "select") {
     return (
       <div className="field">
@@ -90,6 +96,7 @@ function ParamField({ param, val, onChange }: ParamFieldProps) {
           aria-describedby={hintId}
           className="input input-mono"
           value={val}
+          onFocus={selectCopied}
           onChange={(e) => onChange(e.target.value)}
         />
         <div className="preset-chips">
@@ -126,6 +133,7 @@ function ParamField({ param, val, onChange }: ParamFieldProps) {
           rows={3}
           placeholder={param.allowed}
           value={val}
+          onFocus={selectCopied}
           onChange={(e) => onChange(e.target.value)}
         />
       </div>
@@ -144,6 +152,7 @@ function ParamField({ param, val, onChange }: ParamFieldProps) {
         spellCheck={false}
         className="input input-mono"
         value={val}
+        onFocus={selectCopied}
         onChange={(e) => onChange(e.target.value)}
       />
     </div>
@@ -158,6 +167,7 @@ export function ParametersCard(props: ParametersCardProps) {
     paramValues,
     activeProfile,
     sessionOverrides,
+    isCopiedValue,
     onSetParam,
     onResetParams,
   } = props;
@@ -213,6 +223,7 @@ export function ParametersCard(props: ParametersCardProps) {
                   key={param.name}
                   param={param}
                   val={val}
+                  isCopied={isCopiedValue(item.slug, param.name)}
                   onChange={(nextVal) => onSetParam(item.slug, param.name, nextVal)}
                 />
               );

@@ -1,6 +1,10 @@
+import { keepIdentity } from "../domain/changes.ts";
+import { countLines, pluralizeLines } from "../domain/ownRules.ts";
 import type { BackupPayload, PromptItem, VocabDoc } from "../domain/types.ts";
 import { extractPreviewTerms, extractVocabMetadata } from "../domain/vocabulary.ts";
 import {
+  isRecord,
+  nonEmptyStringArray,
   normalizeCustomPresets,
   normalizeCustomProfiles,
   normalizeLocalPrompts,
@@ -8,59 +12,100 @@ import {
   normalizeUniversalProfile,
 } from "./storage.ts";
 
-type ImportedBackup = {
-  readonly [Key in keyof BackupPayload]?: BackupPayload[Key] | undefined;
+const BACKUP_VERSION = 1;
+
+export type BackupContents = {
+  readonly [Key in Exclude<keyof BackupPayload, "version">]?: BackupPayload[Key];
 };
 
-export function exportBackupJson(payload: Omit<BackupPayload, "version">): void {
-  const json = JSON.stringify({ version: 1, ...payload }, null, 2);
-  const blob = new Blob([json], { type: "application/json" });
+export interface BackupReview {
+  readonly fileName: string;
+  readonly contents: BackupContents;
+  /** What an import would replace, for example "temporary rules (130 lines, then 1 line)". */
+  readonly replaces: readonly string[];
+}
+
+export function downloadText(name: string, text: string): void {
+  const blob = new Blob([text], { type: "application/json" });
   const url = URL.createObjectURL(blob);
   const anchor = document.createElement("a");
   anchor.href = url;
-  anchor.download = "agent-prompts-local-backup.json";
+  anchor.download = name;
   anchor.click();
   URL.revokeObjectURL(url);
 }
 
-export function readBackupJsonFile(
-  file: File,
-  onSuccess: (parsed: ImportedBackup) => void,
-  onError: () => void,
-): void {
-  const reader = new FileReader();
-  reader.onload = () => {
-    try {
-      const parsed = JSON.parse(String(reader.result)) as Partial<BackupPayload>;
-      const normalizedUniversal = parsed.universalProfile
-        ? normalizeUniversalProfile(parsed.universalProfile)
-        : undefined;
-      const normalizedCustom = Array.isArray(parsed.customProfiles)
-        ? normalizeCustomProfiles(parsed.customProfiles)
-        : undefined;
-      const normalizedLocalVocabs = Array.isArray(parsed.localVocabs)
-        ? normalizeLocalVocabs(parsed.localVocabs)
-        : undefined;
-      const normalizedCustomPresets = Array.isArray(parsed.customVocabPresets)
-        ? normalizeCustomPresets(parsed.customVocabPresets)
-        : undefined;
-      onSuccess({
-        ...parsed,
-        localPrompts: Array.isArray(parsed.localPrompts)
-          ? normalizeLocalPrompts(parsed.localPrompts)
-          : undefined,
-        universalProfile: normalizedUniversal,
-        customProfiles: normalizedCustom,
-        localVocabs: normalizedLocalVocabs,
-        customVocabPresets: normalizedCustomPresets,
-        temporaryRules:
-          typeof parsed.temporaryRules === "string" ? parsed.temporaryRules : undefined,
-      });
-    } catch {
-      onError();
-    }
+export function exportBackupJson(payload: Omit<BackupPayload, "version">): void {
+  downloadText(
+    "agent-prompts-local-backup.json",
+    JSON.stringify({ version: BACKUP_VERSION, ...payload }, null, 2),
+  );
+}
+
+/** The saved parts in the text of a backup file, or null when it is not a backup of this page. */
+export function parseBackup(text: string): BackupContents | null {
+  let raw: unknown;
+  try {
+    raw = JSON.parse(text);
+  } catch {
+    return null;
+  }
+  if (!isRecord(raw) || raw.version !== BACKUP_VERSION) return null;
+  const contents: BackupContents = {
+    ...(isRecord(raw.universalProfile)
+      ? { universalProfile: normalizeUniversalProfile(raw.universalProfile) }
+      : {}),
+    ...(Array.isArray(raw.customProfiles)
+      ? { customProfiles: normalizeCustomProfiles(raw.customProfiles) }
+      : {}),
+    ...(Array.isArray(raw.localPrompts)
+      ? { localPrompts: normalizeLocalPrompts(raw.localPrompts) }
+      : {}),
+    ...(Array.isArray(raw.localVocabs)
+      ? { localVocabs: normalizeLocalVocabs(raw.localVocabs) }
+      : {}),
+    ...(Array.isArray(raw.customVocabPresets)
+      ? { customVocabPresets: normalizeCustomPresets(raw.customVocabPresets) }
+      : {}),
+    ...(Array.isArray(raw.pinned) ? { pinned: nonEmptyStringArray(raw.pinned) } : {}),
+    ...(typeof raw.temporaryRules === "string" ? { temporaryRules: raw.temporaryRules } : {}),
   };
-  reader.readAsText(file);
+  return Object.keys(contents).length > 0 ? contents : null;
+}
+
+const describeRules = (text: string): string => pluralizeLines(countLines(text));
+
+function describeReplacements(contents: BackupContents, saved: BackupContents): string[] {
+  const names = {
+    temporaryRules: "temporary rules",
+    universalProfile: "Universal profile",
+    customProfiles: "own profiles",
+    localPrompts: "own prompts",
+    localVocabs: "own vocabulary lists",
+    customVocabPresets: "saved presets",
+    pinned: "pins",
+  } as const;
+  return (Object.keys(names) as (keyof typeof names)[]).flatMap((key) => {
+    const next = contents[key];
+    const now = saved[key];
+    if (next === undefined || keepIdentity<unknown>(now, next) === now) return [];
+    if (typeof next === "string") {
+      return `${names[key]} (${describeRules(String(now))}, then ${describeRules(next)})`;
+    }
+    if (Array.isArray(next) && Array.isArray(now)) {
+      return `${names[key]} (${now.length}, then ${next.length})`;
+    }
+    return names[key];
+  });
+}
+
+export async function reviewBackup(
+  file: File,
+  saved: BackupContents,
+): Promise<BackupReview | null> {
+  const contents = parseBackup(await file.text().catch(() => ""));
+  if (!contents) return null;
+  return { fileName: file.name, contents, replaces: describeReplacements(contents, saved) };
 }
 
 export function makeLocalId(prefix: string, title: string, fallback: string): string {

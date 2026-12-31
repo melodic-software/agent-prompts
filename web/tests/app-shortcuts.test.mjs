@@ -21,6 +21,8 @@ describe("useAppShortcuts", () => {
       selector === "dialog[open]" && openDialog ? {} : null;
 
     const copied = [];
+    const promptCopies = [];
+    let undos = 0;
     let pickerOpens = 0;
     let shortcutOpens = 0;
     const selectedItem = manifest.prompts[0];
@@ -36,8 +38,13 @@ describe("useAppShortcuts", () => {
         sessionOverrides: EMPTY_SESSION_OVERRIDES,
         paramValues: {},
         attachedVocabs: [],
-        copyText: async (text, message) => {
+        copyText: async (text, message, onCopied) => {
           copied.push({ text, message });
+          onCopied();
+        },
+        onPromptCopied: (slug) => promptCopies.push(slug),
+        onUndo: () => {
+          undos += 1;
         },
         onOpenPicker: () => {
           pickerOpens += 1;
@@ -70,6 +77,7 @@ describe("useAppShortcuts", () => {
     assert.equal(composerCopy.defaultPrevented, true);
     assert.equal(copied.length, 1);
     assert.equal(copied[0].message, `Copied "${selectedItem.title}"`);
+    assert.deepEqual(promptCopies, [selectedItem.slug]);
 
     fakes.document.activeElement = { tagName: "INPUT" };
     const inputCopy = await press({ key: "c", metaKey: true, shiftKey: true });
@@ -110,6 +118,24 @@ describe("useAppShortcuts", () => {
     const catalogCopy = await press(copyKeys);
     assert.equal(catalogCopy.defaultPrevented, false);
     assert.equal(copied.length, 2);
+
+    const undoKeys = { key: "z", ctrlKey: true };
+    for (const [activeElement, runs] of [
+      [null, true],
+      [{ tagName: "INPUT", type: "checkbox" }, true],
+      [{ tagName: "SELECT" }, true],
+      [{ tagName: "TEXTAREA" }, false],
+      [{ tagName: "INPUT", type: "search" }, false],
+    ]) {
+      fakes.document.activeElement = activeElement;
+      const before = undos;
+      const event = await press(undoKeys);
+      assert.equal(undos - before, runs ? 1 : 0, JSON.stringify(activeElement));
+      assert.equal(event.defaultPrevented, runs);
+    }
+    fakes.document.activeElement = null;
+    const redo = await press({ ...undoKeys, shiftKey: true });
+    assert.equal(redo.defaultPrevented, false);
 
     let cardsSearchFocused = 0;
     fakes.document.getElementById = (id) =>

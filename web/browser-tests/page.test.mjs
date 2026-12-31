@@ -307,7 +307,6 @@ describe("using the page", { concurrency: true }, () => {
       mimeType: "application/json",
       buffer: Buffer.from("not JSON"),
     });
-    await dialog.locator("button", { hasText: "Import JSON" }).click();
     await page.locator(".toast.show").waitFor();
     await page.getByRole("button", { name: "Dismiss notification" }).click({ timeout: 5000 });
     await page.locator(".toast.show").waitFor({ state: "detached" });

@@ -31,6 +31,14 @@ function isEditableContext(event: KeyboardEvent): boolean {
   return isEditableNode(event.target) || isEditableNode(document.activeElement);
 }
 
+const TEXTLESS_INPUTS = new Set(["checkbox", "radio", "button", "submit", "file", "range"]);
+
+function isTextEntry(node: unknown): boolean {
+  if (!isEditableNode(node)) return false;
+  const { tagName, type = "" } = node as { readonly tagName?: string; readonly type?: string };
+  return tagName !== "SELECT" && !(tagName === "INPUT" && TEXTLESS_INPUTS.has(type));
+}
+
 function hasOpenDialog(): boolean {
   return Boolean(
     typeof document.querySelector === "function" && document.querySelector("dialog[open]"),
@@ -61,6 +69,10 @@ function isPickerShortcut(event: KeyboardEvent): boolean {
   return isModKey(event) && !event.shiftKey && !event.altKey && event.key.toLowerCase() === "k";
 }
 
+function isUndoShortcut(event: KeyboardEvent): boolean {
+  return isModKey(event) && !event.shiftKey && !event.altKey && event.key.toLowerCase() === "z";
+}
+
 function canRunPlainShortcut(event: KeyboardEvent): boolean {
   return !isModKey(event) && !event.altKey && !isEditableContext(event) && !hasOpenDialog();
 }
@@ -86,7 +98,9 @@ export interface UseAppShortcutsOptions {
   readonly paramValues: ParamValuesMap;
   readonly attachedVocabs: readonly VocabDoc[];
   readonly addendum: string;
-  readonly copyText: (text: string, message?: string) => Promise<void>;
+  readonly copyText: (text: string, message?: string, onCopied?: () => void) => Promise<void>;
+  readonly onPromptCopied: (slug: string) => void;
+  readonly onUndo: () => void;
   readonly onOpenPicker: () => void;
   readonly onOpenShortcuts?: () => void;
   readonly canCopyPrompt?: boolean;
@@ -108,6 +122,13 @@ export function useShortcutDialogs() {
   };
 }
 
+function handleUndoShortcut(event: KeyboardEvent, onUndo: () => void): void {
+  if (isTextEntry(event.target) || isTextEntry(document.activeElement)) return;
+  // Why: the browser would otherwise undo typing in a field that no longer has the focus.
+  event.preventDefault();
+  onUndo();
+}
+
 export function useAppShortcuts(options: UseAppShortcutsOptions) {
   const {
     manifest,
@@ -119,6 +140,8 @@ export function useAppShortcuts(options: UseAppShortcutsOptions) {
     attachedVocabs,
     addendum,
     copyText,
+    onPromptCopied,
+    onUndo,
     onOpenPicker,
     onOpenShortcuts,
     canCopyPrompt,
@@ -138,13 +161,19 @@ export function useAppShortcuts(options: UseAppShortcutsOptions) {
         vocabDocs: attachedVocabs,
         addendum,
       });
-      void copyText(text, `Copied "${selectedItem.title}"`);
+      void copyText(text, `Copied "${selectedItem.title}"`, () =>
+        onPromptCopied(selectedItem.slug),
+      );
     }
 
     function onKeyDown(event: KeyboardEvent) {
       if (isComposingEvent(event)) return;
       if (isCopyShortcut(event)) {
         triggerCopy(event);
+        return;
+      }
+      if (isUndoShortcut(event)) {
+        handleUndoShortcut(event, onUndo);
         return;
       }
       if (isPickerShortcut(event)) {
@@ -166,6 +195,8 @@ export function useAppShortcuts(options: UseAppShortcutsOptions) {
     attachedVocabs,
     addendum,
     copyText,
+    onPromptCopied,
+    onUndo,
     onOpenPicker,
     onOpenShortcuts,
     canCopyPrompt,

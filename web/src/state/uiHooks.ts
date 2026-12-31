@@ -1,7 +1,5 @@
 import { type RefObject, useCallback, useEffect, useEffectEvent, useRef, useState } from "react";
 
-import type { ToastOptions } from "./useToast.ts";
-
 export type CopyTextFn = (
   text: string,
   message: string,
@@ -65,34 +63,10 @@ export function scrollSectionTarget(sectionId: string): void {
   scrollElementIntoView(target, "start");
 }
 
-export function undoToast(onAction: () => void): ToastOptions {
-  return { action: { label: "Undo", onAction } };
-}
-
 export function toggleInSet(prev: ReadonlySet<string>, value: string): Set<string> {
   const next = new Set(prev);
   if (next.has(value)) next.delete(value);
   else next.add(value);
-  return next;
-}
-
-export function restoreMissingItem<T>(
-  list: readonly T[],
-  item: T,
-  matches: (entry: T) => boolean,
-): readonly T[] {
-  return list.some(matches) ? list : [...list, item];
-}
-
-export function restoreAffectedItems<T extends { readonly id: string }>(
-  list: readonly T[],
-  affected: readonly T[],
-): readonly T[] {
-  const byId = new Map(affected.map((item) => [item.id, item]));
-  let next: readonly T[] = list.map((item) => byId.get(item.id) ?? item);
-  for (const item of affected) {
-    next = restoreMissingItem(next, item, (entry) => entry.id === item.id);
-  }
   return next;
 }
 
@@ -332,4 +306,24 @@ export function useCopiedKey() {
   }
 
   return { copiedKey: copied?.key ?? null, markCopied };
+}
+
+export interface DraftStore {
+  readonly values: Readonly<Record<string, Readonly<Record<string, unknown>>>>;
+  readonly write: (key: string, draft: Readonly<Record<string, unknown>> | null) => void;
+}
+
+/** The fields of a dialog. What was typed stays in this browser tab, also after a reload, until `clear`. */
+export function useDraft<T extends object>(drafts: DraftStore, key: string, initial: T) {
+  const typed = drafts.values[key] as Partial<T> | undefined;
+  const fields: T = typed ? { ...initial, ...typed } : initial;
+  const isDirty = JSON.stringify(fields) !== JSON.stringify(initial);
+  return {
+    fields,
+    isDirty,
+    patch: (change: Partial<T>) => drafts.write(key, { ...typed, ...change }),
+    clear: () => {
+      if (typed) drafts.write(key, null);
+    },
+  };
 }

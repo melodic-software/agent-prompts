@@ -1,7 +1,6 @@
 import { useCallback, useEffect, useEffectEvent, useMemo, useRef, useState } from "react";
 
 import { filterRulesDocs, matchesSearchTerms, parseSearchTerms } from "../domain/filter.ts";
-import { sameStringList } from "../domain/promptAssemblyRendering.ts";
 import {
   type AppRoute,
   type CardsRoute,
@@ -9,7 +8,6 @@ import {
   findGuideBySlug,
   findRuleDocByRoutePath,
   isDefaultEmptyHash,
-  isLocalSlug,
   type ParsedRouteResult,
   parseHashRoute,
   ruleDocToRoutePath,
@@ -17,20 +15,8 @@ import {
   shouldReplaceHistory,
   type VocabRoute,
 } from "../domain/routing.ts";
-import type {
-  ActiveTab,
-  Manifest,
-  PersistedState,
-  RuleDoc,
-  SessionOverrides,
-  ThemeMode,
-} from "../domain/types.ts";
-import {
-  applyDocumentTheme,
-  type StorageWriteResult,
-  savePersistedState,
-  saveThemeMode,
-} from "./storage.ts";
+import type { ActiveTab, Manifest, RuleDoc, ThemeMode } from "../domain/types.ts";
+import { applyDocumentTheme, type StorageWriteResult, saveThemeMode } from "./storage.ts";
 import {
   scheduleFrame,
   scrollElementIntoView,
@@ -119,10 +105,15 @@ function hasBrowserRouting(): boolean {
   return typeof window !== "undefined" && Boolean(window.location && window.history);
 }
 
+const OWN_ENTRY = { ownEntry: true };
+
+const isOwnEntry = (state: unknown): boolean =>
+  typeof state === "object" && state !== null && "ownEntry" in state;
+
 function writeHistoryHash(routeHash: string, replace: boolean): void {
   if (routeHash === (window.location.hash ?? "")) return;
-  if (replace) window.history.replaceState(null, "", routeHash);
-  else window.history.pushState(null, "", routeHash);
+  if (replace) window.history.replaceState(OWN_ENTRY, "", routeHash);
+  else window.history.pushState(OWN_ENTRY, "", routeHash);
 }
 
 function escapeAttrValue(value: string): string {
@@ -161,29 +152,6 @@ export function useThemeAndTitleSync(
     else if (view === "catalog") document.title = "Agent prompts";
     else document.title = `${selectedTitle} — Agent prompts`;
   }, [nav, view, selectedTitle]);
-}
-
-export function usePersistAppState(
-  state: PersistedState,
-  reportStorageResult: (key: StorageErrorKey, result: StorageWriteResult) => void,
-  unreadable: string,
-): void {
-  const savedRef = useRef<Partial<PersistedState>>(unreadable ? state : {});
-  const keepsUnreadableRef = useRef(unreadable !== "");
-  useEffect(() => {
-    if (unreadable) reportStorageResult("state", { ok: false, error: unreadable });
-  }, [unreadable, reportStorageResult]);
-  // Why: opening a link selects a prompt, which must not replace data that could not be read.
-  useEffect(() => {
-    const saved = savedRef.current;
-    const keys = (Object.keys(state) as (keyof PersistedState)[]).filter(
-      (key) => key !== "selectedSlug" || !keepsUnreadableRef.current,
-    );
-    if (keys.every((key) => state[key] === saved[key])) return;
-    keepsUnreadableRef.current = false;
-    savedRef.current = state;
-    reportStorageResult("state", savePersistedState(state));
-  });
 }
 
 export interface DeriveAppRouteInput {
@@ -230,24 +198,13 @@ export interface AppRouteDispatchDeps {
   readonly setNav: (tab: ActiveTab) => void;
   readonly setView: (view: "catalog" | "composer") => void;
   readonly setSelectedSlug: (slug: string) => void;
-  readonly setSessionOverrides: (updater: (prev: SessionOverrides) => SessionOverrides) => void;
   readonly setRuleDoc: (id: string, section: string | null) => void;
   readonly setGuideDoc: (slug: string, section: string | null) => void;
   readonly setPendingSection: (tab: ActiveTab, id: string, section: string | null) => void;
   readonly applyVocabRoute: (route: VocabRoute) => void;
   readonly applyCardsRoute: (route: CardsRoute) => void;
-}
-
-function applyPromptRouteVocabs(prev: SessionOverrides, sel: readonly string[]): SessionOverrides {
-  const existing = prev.vocabs;
-  if (existing !== null) {
-    const shareable = existing.filter((slug) => !isLocalSlug(slug));
-    if (sameStringList(shareable, sel)) return prev;
-  }
-  const locals = existing?.filter(isLocalSlug) ?? [];
-  const merged = Array.from(new Set([...sel, ...locals]));
-  if (merged.length > 0) return { ...prev, vocabs: merged };
-  return existing === null ? prev : { ...prev, vocabs: null };
+  /** Switches on what the link names. */
+  readonly applySelection: (route: Extract<AppRoute, { readonly sel: unknown }>) => void;
 }
 
 function dispatchDocRoute(
@@ -262,28 +219,32 @@ function dispatchDocRoute(
     setDoc(docId, section);
     deps.setPendingSection(tab, docId, section);
   }
-  if (!section) scrollWindowToTop();
 }
 
-export function dispatchAppRoute(next: AppRoute, deps: AppRouteDispatchDeps): void {
+/** Shows the page of the route. Only a link changes what is selected; Back, Forward and a reload do not. */
+export function dispatchAppRoute(
+  next: AppRoute,
+  deps: AppRouteDispatchDeps,
+  isLink: boolean,
+): void {
+  if (isLink && "sel" in next && next.sel.length > 0) deps.applySelection(next);
+  const staysInPlace =
+    ("section" in next && next.section) || (next.kind === "vocab-presets" && next.presetId);
+  if (isLink && !staysInPlace) scrollWindowToTop();
   if (next.kind === "prompts-catalog") {
     deps.setNav("prompts");
     deps.setView("catalog");
-    scrollWindowToTop();
     return;
   }
   if (next.kind === "cards") {
     deps.setNav("cards");
     deps.applyCardsRoute(next);
-    scrollWindowToTop();
     return;
   }
   if (next.kind === "prompt") {
     deps.setNav("prompts");
     deps.setView("composer");
     deps.setSelectedSlug(next.slug);
-    deps.setSessionOverrides((prev) => applyPromptRouteVocabs(prev, next.sel));
-    scrollWindowToTop();
     return;
   }
   if (next.kind === "rule") {
@@ -299,13 +260,12 @@ export function dispatchAppRoute(next: AppRoute, deps: AppRouteDispatchDeps): vo
   }
   deps.setNav("vocabulary");
   deps.applyVocabRoute(next);
-  if (next.kind !== "vocab-presets" || !next.presetId) scrollWindowToTop();
 }
 
 export interface UseUrlSyncOptions {
   readonly manifest: Manifest;
   readonly route: AppRoute;
-  readonly applyRoute: (route: AppRoute) => void;
+  readonly applyRoute: (route: AppRoute, isLink: boolean) => void;
   readonly showToast: ShowToastFn;
   readonly searchTextKey?: string;
   readonly extraPromptSlugs?: ReadonlySet<string> | readonly string[];
@@ -329,14 +289,16 @@ export function useUrlSync(options: UseUrlSyncOptions): void {
   );
 
   const applyParsedRoute = useEffectEvent((parsed: ParsedRouteResult, rawHash: string) => {
+    const isLink = !isOwnEntry(window.history.state);
     const canonicalHash = serializeRoute(parsed.route);
-    if (parsed.canonicalized) window.history.replaceState(null, "", canonicalHash);
+    if (parsed.canonicalized) window.history.replaceState(OWN_ENTRY, "", canonicalHash);
+    else window.history.replaceState(OWN_ENTRY, "");
     lastKnownHashRef.current = parsed.canonicalized ? canonicalHash : rawHash;
     if (parsed.notice) showToast(parsed.notice, { tone: "info" });
     const nextToken = pendingUrlSyncTokenRef.current + 1;
     pendingUrlSyncTokenRef.current = nextToken;
     prevRouteRef.current = parsed.route;
-    applyRoute(parsed.route);
+    applyRoute(parsed.route, isLink);
     setSyncToken(nextToken);
   });
 
@@ -378,6 +340,9 @@ export function useUrlSync(options: UseUrlSyncOptions): void {
       handledSyncTokenRef.current = syncToken;
       prevRouteRef.current = activeRoute;
       prevSearchKeyRef.current = searchTextKey;
+      // Why: an older entry may name another selection than the one this tab has now.
+      if (syncToken > 0) writeHistoryHash(routeHash, true);
+      lastKnownHashRef.current = routeHash;
       return;
     }
     const searchChanged =
