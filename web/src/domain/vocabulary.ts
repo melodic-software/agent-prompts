@@ -1,6 +1,5 @@
 import { matchesSearchTerms, parseSearchTerms } from "./filter.ts";
 import type {
-  VocabCopyMode,
   VocabDoc,
   VocabDomain,
   VocabFlow,
@@ -189,24 +188,12 @@ export function resolveFlowStageSlugs(
   return [...stage.slugs, ...buildModifierSources(flow, stage, activeModifierIds).keys()];
 }
 
-function formatStageVocabBlock(
-  docs: readonly VocabDoc[],
-  copyMode: VocabCopyMode,
-  rawBase: string,
-): string {
-  if (copyMode === "diagnostic") return buildVocabDiagnosticPrompt(docs);
-  if (copyMode === "urls") return buildVocabCompactUrls(docs, rawBase);
-  return buildVocabInlineSection(docs);
-}
-
 export function buildFlowStageBrief(options: {
   readonly flowName: string;
   readonly stage: VocabFlowStage;
   readonly docs: readonly VocabDoc[];
-  readonly copyMode: VocabCopyMode;
-  readonly rawBase: string;
 }): string {
-  const { flowName, stage, docs, copyMode, rawBase } = options;
+  const { flowName, stage, docs } = options;
   const header = [
     `## ${flowName} — Stage ${stage.order}: ${stage.name}`,
     "",
@@ -214,7 +201,7 @@ export function buildFlowStageBrief(options: {
     `- **Specialist Roles:** ${stage.roles.join(", ")}`,
     `- **Exit Gate:** ${stage.exitGate}`,
   ].join("\n");
-  const vocabBlock = formatStageVocabBlock(docs, copyMode, rawBase);
+  const vocabBlock = buildVocabInlineSection(docs);
   return vocabBlock ? `${header}\n\n${vocabBlock}` : header;
 }
 
