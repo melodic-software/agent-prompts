@@ -132,7 +132,11 @@ function appendCompactParamsAndTask(lines: string[], ctx: AssemblyContext): void
   const { item, effective, isOverrideSlot } = ctx;
   const customParams = item.params
     .filter((p) => !COMPACT_EXCLUDED_PARAMS.has(p.name))
-    .map((p) => ({ name: p.name, default: p.default, value: ctx.param(p.name) }))
+    .map((p) => ({
+      name: p.name,
+      default: p.default,
+      value: ctx.param(p.name),
+    }))
     .filter((p) => p.value !== p.default);
   if (customParams.length > 0) {
     lines.push("", "## Parameters", "");

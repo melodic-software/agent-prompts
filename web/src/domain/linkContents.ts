@@ -13,10 +13,10 @@ export function describeLinkCopy(message: string, omissions: LinkOmissions): str
   const { cards = 0, ownRules, values, settings, localLists = 0 } = omissions;
   const missing = [
     cards > 0 && pluralizeCards(cards),
-    localLists > 0 && `${localLists} local list${localLists === 1 ? "" : "s"}`,
-    values && "typed values",
-    settings && "session settings",
-    ownRules && "temporary rules",
+    localLists > 0 && `${localLists} own list${localLists === 1 ? "" : "s"}`,
+    values && "values",
+    settings && "settings",
+    ownRules && "your rules",
   ].filter(Boolean);
   return missing.length > 0 ? `${message}, without: ${missing.join(", ")}` : message;
 }

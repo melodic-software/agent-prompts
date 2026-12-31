@@ -5,10 +5,9 @@ export interface RulesVersion {
   readonly settled: boolean;
 }
 
-export interface RulesLoss {
-  readonly version: RulesVersion;
-  readonly linesBefore: number;
-  readonly linesNow: number;
+/** The text that most of the own rules went missing from. */
+export interface RulesLoss extends RulesVersion {
+  readonly lines: number;
 }
 
 const MAX_VERSIONS = 10;
@@ -77,5 +76,5 @@ export function findRulesLoss(
 ): RulesLoss | null {
   const [version] = versions;
   if (!version || version.settled || !mostlyGone(version.text, current)) return null;
-  return { version, linesBefore: countLines(version.text), linesNow: countLines(current) };
+  return { ...version, lines: countLines(version.text) };
 }

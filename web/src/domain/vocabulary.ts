@@ -1,27 +1,13 @@
-import { matchesSearchTerms, parseSearchTerms, sortByName } from "./filter.ts";
-import type {
-  VocabDoc,
-  VocabDomain,
-  VocabFlow,
-  VocabFlowStage,
-  VocabInspectContext,
-  VocabViewMode,
-} from "./types.ts";
+import type { VocabDoc, VocabFlow, VocabFlowStage } from "./types.ts";
 import { LEGACY_VOCAB_SLUG_ALIASES } from "./vocabGraph.ts";
 
 export {
   buildRelatedGraph,
-  buildVocabRecommendPrompt,
   CANONICAL_VOCAB_SCOPES,
   extractPreviewTerms,
-  filterAndSortVocabDocs,
-  getAdjacentDomains,
   getRelatedVocabs,
-  getSelectionSuggestions,
-  getVocabDomainKey,
-  getVocabFamilyKey,
-  groupDomainsByFamily,
   LEGACY_VOCAB_SLUG_ALIASES,
+  matchesListFilter,
   migrateVocabSlugs,
   parseSlugListInput,
   presetMatchesDomain,
@@ -117,24 +103,6 @@ export function buildVocabCompactUrls(docs: readonly VocabDoc[], baseUrl: string
   return parts.join("\n\n").trim();
 }
 
-function matchesVocabTerms(doc: VocabDoc, terms: readonly string[]): boolean {
-  return matchesSearchTerms(
-    [doc.title, doc.slug, doc.cluster, doc.summary, ...doc.headings, doc.content],
-    terms,
-  );
-}
-
-export function filterVocabDocs(docs: readonly VocabDoc[], query: string): VocabDoc[] {
-  const terms = parseSearchTerms(query);
-  const hits = docs.filter((doc) => matchesVocabTerms(doc, terms));
-  return sortByName(hits, query, (doc) => doc.title);
-}
-
-export function estimateVocabTokens(docs: readonly VocabDoc[]): number {
-  if (docs.length === 0) return 0;
-  return Math.ceil(buildVocabInlineSection(docs).length / 4);
-}
-
 export function resolveVocabDocs(
   allVocabs: readonly VocabDoc[],
   slugs: readonly string[],
@@ -165,7 +133,7 @@ export function resolveVocabSlugs(
   return resolveVocabDocs(allVocabs, slugs).map((doc) => doc.slug);
 }
 
-export function buildModifierSources(
+function buildModifierSources(
   flow: VocabFlow,
   stage: VocabFlowStage,
   activeModifierIds: ReadonlySet<string>,
@@ -206,67 +174,6 @@ export function buildFlowStageBrief(options: {
   return vocabBlock ? `${header}\n\n${vocabBlock}` : header;
 }
 
-function resolveReturnViewLabel(
-  vocabMode: VocabViewMode | undefined,
-  activeDomain: VocabDomain | null | undefined,
-): string {
-  if (vocabMode === "flows") return "Guided Flows";
-  if (vocabMode === "presets") return "Presets";
-  if (vocabMode === "all") return "All Lists";
-  if (vocabMode === "domains") return activeDomain?.title ?? "All Domains";
-  return activeDomain?.title ?? "All Lists";
-}
-
-export function resolveInspectorNavigation(options: {
-  readonly doc: VocabDoc;
-  readonly domain: VocabDomain | null;
-  readonly allVocabs: readonly VocabDoc[];
-  readonly vocabBySlug: ReadonlyMap<string, VocabDoc>;
-  readonly inspectContext: VocabInspectContext | null;
-  readonly vocabMode?: VocabViewMode;
-  readonly activeDomain?: VocabDomain | null;
-}): {
-  readonly sourceLabel: string;
-  readonly backLabel: string;
-  readonly docs: readonly VocabDoc[];
-  readonly index: number;
-  readonly prevDoc: VocabDoc | null;
-  readonly nextDoc: VocabDoc | null;
-} {
-  const { doc, domain, allVocabs, vocabBySlug, inspectContext, vocabMode, activeDomain } = options;
-  const contextDocs = inspectContext
-    ? inspectContext.slugs
-        .map((slug) => vocabBySlug.get(slug))
-        .filter((item): item is VocabDoc => Boolean(item))
-    : [];
-  const inContextIdx = contextDocs.findIndex((item) => item.slug === doc.slug);
-
-  let sourceLabel: string;
-  let docs: readonly VocabDoc[];
-  let index: number;
-
-  if (inspectContext && inContextIdx >= 0) {
-    sourceLabel = inspectContext.sourceLabel;
-    docs = contextDocs;
-    index = inContextIdx;
-  } else {
-    const domainDocs = allVocabs.filter((item) => item.domainSlug === doc.domainSlug);
-    const domainIdx = domainDocs.findIndex((item) => item.slug === doc.slug);
-    sourceLabel = domain?.title ?? "All Lists";
-    docs = domainDocs.length > 0 ? domainDocs : allVocabs;
-    index = domainIdx >= 0 ? domainIdx : allVocabs.findIndex((item) => item.slug === doc.slug);
-  }
-
-  return {
-    sourceLabel,
-    backLabel: inspectContext?.sourceLabel ?? resolveReturnViewLabel(vocabMode, activeDomain),
-    docs,
-    index,
-    prevDoc: index > 0 ? (docs[index - 1] ?? null) : null,
-    nextDoc: index >= 0 && index < docs.length - 1 ? (docs[index + 1] ?? null) : null,
-  };
-}
-
 function countUtf8Bytes(text: string): number {
   let bytes = 0;
   for (let i = 0; i < text.length; i++) {
@@ -302,5 +209,10 @@ export function extractVocabMetadata(content: string): {
     }
   }
 
-  return { headings, termCount, lines: splitLines.length, bytes: countUtf8Bytes(normalized) };
+  return {
+    headings,
+    termCount,
+    lines: splitLines.length,
+    bytes: countUtf8Bytes(normalized),
+  };
 }

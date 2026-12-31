@@ -1,7 +1,6 @@
 import type { CardStage } from "../taxonomy.ts";
 
 export type { CardStage };
-export type ActiveTab = "prompts" | "cards" | "rules" | "vocabulary" | "guides";
 export type DeliveryMode = "ask-before-merge" | "end-to-end" | "ask-before-commit" | "read-only";
 
 /** "prompt-default" lets each prompt decide, as shipped; a delivery mode holds for all prompts. */
@@ -14,13 +13,7 @@ export type OutputMode = "inline" | "compact" | "task-only";
 export type LifecycleStage =
   "auto" | "discover" | "prototype" | "design" | "implement" | "verify" | "deliver" | "custom";
 export type VocabCopyMode = "terms" | "diagnostic" | "urls";
-export type VocabViewMode = "flows" | "domains" | "all" | "presets";
-export type VocabPresetType = "all" | "saved" | "cross" | "domain";
-export type VocabSortMode = "tier" | "title" | "terms" | "selected";
-export type VocabDensity = "cards" | "compact";
 export type ThemeMode = "system" | "light" | "dark";
-export type RenderView = "rendered" | "raw";
-export type SortMode = "pinned" | "az" | "updated";
 export type RefPin = "main" | "sha";
 
 type ParamKind = "segmented" | "select" | "hybrid" | "number" | "textarea" | "text" | "harness";
@@ -160,11 +153,6 @@ export interface VocabFlow {
   readonly stages: readonly VocabFlowStage[];
 }
 
-export interface VocabInspectContext {
-  readonly sourceLabel: string;
-  readonly slugs: readonly string[];
-}
-
 export interface PromptCard {
   readonly slug: string;
   readonly stage: CardStage;
@@ -194,11 +182,6 @@ interface GuideDoc {
   readonly bytes: number;
   readonly updatedAt: string;
   readonly content: string;
-}
-
-export interface DocLinkTarget {
-  readonly tab: ActiveTab;
-  readonly id: string;
 }
 
 interface StarterDoc {
@@ -296,11 +279,6 @@ export interface AssembledPrompt {
 
 export type ParamValuesMap = Readonly<Record<string, Readonly<Record<string, string>>>>;
 
-export interface SourceFileEntry {
-  readonly path: string | null;
-  readonly content: string;
-}
-
 export interface PersistedState {
   readonly selectedSlug: string;
   readonly pinned: readonly string[];
@@ -326,19 +304,28 @@ export interface BackupPayload {
   readonly temporaryRules: string;
 }
 
+export type TickedTerms = Readonly<Record<string, readonly string[]>>;
+
+export interface DocLinkTarget {
+  readonly tab: "prompts" | "cards" | "rules" | "vocabulary" | "guides";
+  readonly id: string;
+}
+
 /** What belongs to one browser tab: it survives a reload there, and a new tab starts without it. */
 export interface TabState {
   readonly cardSlugs: readonly string[];
-  readonly selectedVocabSlugs: readonly string[];
-  readonly tickedTerms: Readonly<Record<string, readonly string[]>>;
+  /** The ids of the ticked terms by the slug of their list. */
+  readonly tickedTerms: TickedTerms;
   readonly promptSettings: Readonly<Record<string, PromptSettings>>;
-  /** The lists attached for every prompt; null while the profile decides. */
+  /** The lists that are on; null while the profile decides. */
   readonly attachedVocabs: readonly string[] | null;
   readonly paramValues: ParamValuesMap;
   /** The values as they were when their prompt was last copied. */
   readonly copiedValues: ParamValuesMap;
   readonly ownRulesOn: boolean;
-  readonly vocabCopyMode: VocabCopyMode;
+  /** The kinds of project that were chosen for a flow, by the id of the flow. */
+  readonly flowModifiers: Readonly<Record<string, readonly string[]>>;
+  readonly textPanelOpen: boolean;
   readonly drafts: Readonly<Record<string, Readonly<Record<string, unknown>>>>;
 }
 

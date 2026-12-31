@@ -1,19 +1,29 @@
 import type {
+  OutputMode,
   PersistedState,
   PromptItem,
   PromptSettings,
   TabState,
+  TickedTerms,
   VocabCopyMode,
 } from "./types.ts";
-import type { VocabTermOrder } from "./vocabSections.ts";
+import type {
+  OrchestrateDesignPosture,
+  OrchestrateExecutionMode,
+  OrchestrateTrackerMode,
+} from "./vocabSections.ts";
 
 interface Extras {
   readonly cards: readonly string[];
   readonly ownRules: boolean;
 }
 
+interface WithTerms {
+  readonly terms?: TickedTerms;
+}
+
 /** A prompt as it was copied: enough to build its text again with the own rules of now. */
-export interface PromptChoice extends Extras {
+export interface PromptChoice extends Extras, WithTerms {
   readonly kind: "prompt";
   readonly slug: string;
   readonly profileId: string;
@@ -25,16 +35,19 @@ export interface PromptChoice extends Extras {
 }
 
 /** What goes along with a prompt, without the prompt. */
-export interface ExtrasChoice extends Extras {
+export interface ExtrasChoice extends Extras, WithTerms {
   readonly kind: "extras";
   readonly task: string;
   readonly lists: readonly string[];
 }
 
-export interface ListsChoice {
+/** "plain" leaves the explanations of the terms out. */
+export type ListFormat = VocabCopyMode | "plain" | "checklist";
+
+export interface ListsChoice extends WithTerms {
   readonly kind: "lists";
   readonly slugs: readonly string[];
-  readonly format: VocabCopyMode;
+  readonly format: ListFormat;
 }
 
 export interface TermsChoice {
@@ -43,7 +56,23 @@ export interface TermsChoice {
   readonly ids: readonly string[];
   readonly shape: "section" | "terms" | "checklist";
   readonly termsOnly: boolean;
-  readonly order: VocabTermOrder;
+}
+
+/** One stage of a flow as a brief for an agent. */
+export interface StageChoice {
+  readonly kind: "stage";
+  readonly flowId: string;
+  readonly stage: number;
+  readonly modifiers: readonly string[];
+}
+
+/** The order to check a project against the terms of some lists. */
+export interface AssignmentChoice extends WithTerms {
+  readonly kind: "assignment";
+  readonly slugs: readonly string[];
+  readonly work: OrchestrateExecutionMode;
+  readonly tracker: OrchestrateTrackerMode;
+  readonly design: OrchestrateDesignPosture;
 }
 
 export interface DocumentChoice {
@@ -51,13 +80,25 @@ export interface DocumentChoice {
   readonly path: string;
 }
 
-export type CopyChoice = PromptChoice | ExtrasChoice | ListsChoice | TermsChoice | DocumentChoice;
+export type CopyChoice =
+  | PromptChoice
+  | ExtrasChoice
+  | ListsChoice
+  | TermsChoice
+  | StageChoice
+  | AssignmentChoice
+  | DocumentChoice;
 
 export type ExtraKind = "task" | "lists" | "cards" | "own-rules";
 
 /** A copy button says what it stands for; what is set at the time of the press decides the choice. */
 export type CopyRequest =
-  | { readonly from: "prompt-page" | "prompt-list"; readonly slug: string }
+  | {
+      readonly from: "prompt-page" | "prompt-list";
+      readonly slug: string;
+      /** Another form of the text for this copy only. */
+      readonly outputMode?: OutputMode;
+    }
   | { readonly from: "extras"; readonly take: readonly ExtraKind[] }
   | CopyChoice;
 
@@ -68,6 +109,7 @@ export type CopySettings = Pick<
   | "overridesOn"
   | "promptSettings"
   | "attachedVocabs"
+  | "tickedTerms"
   | "paramValues"
   | "cardSlugs"
   | "ownRulesOn"
@@ -75,6 +117,11 @@ export type CopySettings = Pick<
 
 /** `<…>` stands where a person has to say something. */
 export const isPlaceholder = (value: string): boolean => /^<.+>$/s.test(value.trim());
+
+/** True while a copied text would hold a gap in the place of this value. */
+export function isValueMissing({ isLocal }: PromptItem, value: string): boolean {
+  return isPlaceholder(value) || (isLocal === true && value.trim() === "");
+}
 
 function isTaskWord(item: PromptItem | undefined, name: string): boolean {
   if (name === "TASK_BRIEF") return true;

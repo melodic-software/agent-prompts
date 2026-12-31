@@ -1,5 +1,4 @@
 import { CARD_STAGE_ANYTIME, CARD_STAGES_LIFECYCLE } from "../taxonomy.ts";
-import { matchesSearchTerms, parseSearchTerms } from "./filter.ts";
 import type { CardStage, PromptCard } from "./types.ts";
 
 const LIFECYCLE_CARD_STAGES: readonly CardStage[] = CARD_STAGES_LIFECYCLE;
@@ -22,60 +21,12 @@ export function resolveCardSlugs(
   return Array.from(new Set(slugs.map((s) => s.trim()).filter((s) => valid.has(s))));
 }
 
-export function parseCardsHashRoute(
-  rest: readonly string[],
-  params: URLSearchParams,
-  cards: readonly PromptCard[],
-): { readonly stage: string; readonly sel: readonly string[]; readonly notice: string | null } {
-  const stage = resolveCardStageParam(params.get("stage"));
-  const rawSel =
-    params
-      .get("sel")
-      ?.split(",")
-      .map((s) => s.trim()) ?? [];
-  const sel = resolveCardSlugs(cards, rawSel);
-  if (rest.length === 0) return { stage, sel, notice: null };
-  const slug = rest[0] ?? "";
-  if (rest.length === 1 && cards.some((card) => card.slug === slug)) {
-    return { stage, sel: resolveCardSlugs(cards, [slug, ...sel]), notice: null };
-  }
-  return {
-    stage: "all",
-    sel,
-    notice: `Card "${rest.join("/")}" was not found. Showing all cards.`,
-  };
-}
-
-export function serializeCardsHashRoute(stage: string, sel: readonly string[]): string {
-  const parts: string[] = [];
-  const normalizedStage = resolveCardStageParam(stage);
-  if (normalizedStage !== "all") parts.push(`stage=${encodeURIComponent(normalizedStage)}`);
-  const cleanSel = Array.from(new Set(sel.map((s) => s.trim()).filter(Boolean)));
-  if (cleanSel.length > 0) parts.push(`sel=${cleanSel.map(encodeURIComponent).join(",")}`);
-  return parts.length > 0 ? `#/cards?${parts.join("&")}` : "#/cards";
-}
-
-export function filterCards(
-  cards: readonly PromptCard[],
-  options: { readonly query: string; readonly stage: string },
-): readonly PromptCard[] {
-  const terms = parseSearchTerms(options.query);
-  const stage = options.stage;
-  return cards.filter((card) => {
-    if (stage !== "all" && card.stage !== stage) return false;
-    return matchesSearchTerms(
-      [card.title, card.slug, card.stage, card.whenToUse, card.content],
-      terms,
-    );
-  });
-}
-
 interface CardStageGroup {
   readonly stage: CardStage;
   readonly cards: readonly PromptCard[];
 }
 
-/** Stages in the order of the work, and the cards of each stage by title. */
+/** Stages in the order of the work, and the cards of each stage in the order in which they are copied. */
 export function groupCardsByStage(
   cards: readonly PromptCard[],
   stages: readonly CardStage[] = ALL_CARD_STAGES,
@@ -85,17 +36,9 @@ export function groupCardsByStage(
       stage,
       cards: cards
         .filter((card) => card.stage === stage)
-        .sort((a, b) => a.title.localeCompare(b.title, "en")),
+        .sort((a, b) => a.catalogOrder - b.catalogOrder),
     }))
     .filter((group) => group.cards.length > 0);
-}
-
-export function groupLifecycleCards(cards: readonly PromptCard[]): readonly CardStageGroup[] {
-  return groupCardsByStage(cards, LIFECYCLE_CARD_STAGES);
-}
-
-export function selectAnytimeCards(cards: readonly PromptCard[]): readonly PromptCard[] {
-  return groupCardsByStage(cards, [ANYTIME_CARD_STAGE])[0]?.cards ?? [];
 }
 
 export const pluralizeCards = (count: number): string => `${count} card${count === 1 ? "" : "s"}`;
@@ -103,7 +46,11 @@ export const pluralizeCards = (count: number): string => `${count} card${count =
 export function composeCombinedCards(
   cards: readonly PromptCard[],
   selectedSlugs: readonly string[],
-): { readonly text: string; readonly ordered: readonly PromptCard[]; readonly totalWords: number } {
+): {
+  readonly text: string;
+  readonly ordered: readonly PromptCard[];
+  readonly totalWords: number;
+} {
   const selected = new Set(selectedSlugs);
   const ordered = cards
     .filter((card) => selected.has(card.slug))
@@ -120,7 +67,7 @@ export function composeSessionAddendum(
   temporaryRules: string,
 ): string {
   const own = temporaryRules.trim();
-  return [composeCombinedCards(cards, selectedSlugs).text, own && `## Temporary rules\n\n${own}`]
+  return [composeCombinedCards(cards, selectedSlugs).text, own && `## My rules\n\n${own}`]
     .filter(Boolean)
     .join("\n\n");
 }

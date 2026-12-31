@@ -1,4 +1,3 @@
-import { compareLabels } from "./filter.ts";
 import { nextUniqueHeadingId } from "./markdown.ts";
 import type { VocabDoc } from "./types.ts";
 import { buildVocabLocalFallbackSection, isRepoVocab } from "./vocabulary.ts";
@@ -15,8 +14,6 @@ export type VocabSection = {
   readonly title: string;
   readonly items: readonly VocabTermItem[];
 };
-
-export type VocabTermOrder = "conceptual" | "alpha";
 
 export type OrchestrateTrackerMode = "issue-tracker" | "local-json" | "chat-checklist";
 
@@ -53,7 +50,10 @@ export function splitTermGloss(raw: string): { lead: string; gloss: string } {
   if (start <= 0 || start >= trimmed.length - 2 || !/\s/.test(trimmed[start - 1] ?? "")) {
     return { lead: trimmed, gloss: "" };
   }
-  return { lead: trimmed.slice(0, start).trimEnd(), gloss: trimmed.slice(start) };
+  return {
+    lead: trimmed.slice(0, start).trimEnd(),
+    gloss: trimmed.slice(start),
+  };
 }
 
 type MutableSection = {
@@ -66,7 +66,12 @@ function appendBulletItem(section: MutableSection, rawTerm: string): void {
   const raw = rawTerm.trim();
   if (!raw) return;
   const { lead, gloss } = splitTermGloss(raw);
-  section.items.push({ id: `${section.id}:${section.items.length}`, raw, lead, gloss });
+  section.items.push({
+    id: `${section.id}:${section.items.length}`,
+    raw,
+    lead,
+    gloss,
+  });
 }
 
 export function parseVocabSections(content: string): VocabSection[] {
@@ -97,21 +102,6 @@ export function parseVocabSections(content: string): VocabSection[] {
   }
 
   return sections.filter((section) => section.items.length > 0);
-}
-
-export function sortVocabSections(
-  sections: readonly VocabSection[],
-  order: VocabTermOrder,
-): VocabSection[] {
-  if (order === "conceptual") return [...sections];
-  return [...sections]
-    .sort((a, b) => compareLabels(a.title, b.title))
-    .map((section) => ({
-      ...section,
-      items: [...section.items].sort(
-        (a, b) => compareLabels(a.lead, b.lead) || compareLabels(a.raw, b.raw),
-      ),
-    }));
 }
 
 export function formatSectionMarkdown(

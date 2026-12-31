@@ -11,10 +11,13 @@ import type {
 import type { CopyPart } from "./copyParts.ts";
 import { EMPTY_PROMPT_SETTINGS } from "./effectiveSettings.ts";
 import { stricterOnPage } from "./permission.ts";
+import { rawBaseUrl } from "./sources.ts";
 import { resolveVocabSlugs } from "./vocabulary.ts";
 
 export interface ResolvedCopy extends BuiltCopy {
   readonly choice: CopyChoice;
+  /** The agent has to fetch files from the web. */
+  readonly hasLinksToFetch: boolean;
 }
 
 const findProfile = ({ profiles }: CopyLibrary, { activeProfileId }: CopySettings) =>
@@ -23,6 +26,17 @@ const findProfile = ({ profiles }: CopyLibrary, { activeProfileId }: CopySetting
 const attachedLists = ({ vocabs }: CopyLibrary, { attachedVocabs }: CopySettings) =>
   attachedVocabs && resolveVocabSlugs(vocabs, attachedVocabs);
 
+function ticksOf({ tickedTerms }: CopySettings, slugs: readonly string[]) {
+  const entries = slugs.flatMap((slug) => {
+    const ids = tickedTerms[slug] ?? [];
+    return ids.length > 0 ? [[slug, ids] as const] : [];
+  });
+  return entries.length > 0 ? { terms: Object.fromEntries(entries) } : {};
+}
+
+const profileLists = (library: CopyLibrary, settings: CopySettings) =>
+  resolveVocabSlugs(library.vocabs, findProfile(library, settings)?.defaultVocabs ?? []);
+
 /** The copy that the page of a prompt stands for: everything that is set there. */
 export function choosePromptPage(
   library: CopyLibrary,
@@ -30,6 +44,7 @@ export function choosePromptPage(
   slug: string,
 ): PromptChoice {
   const { promptSettings, paramValues, overridesOn, ownRulesOn, cardSlugs } = settings;
+  const lists = attachedLists(library, settings);
   return {
     kind: "prompt",
     slug,
@@ -37,7 +52,8 @@ export function choosePromptPage(
     overridesOn,
     settings: promptSettings[slug] ?? EMPTY_PROMPT_SETTINGS,
     values: paramValues[slug] ?? {},
-    lists: attachedLists(library, settings),
+    lists,
+    ...ticksOf(settings, lists ?? profileLists(library, settings)),
     cards: resolveCardSlugs(library.manifest.cards, cardSlugs),
     ownRules: ownRulesOn,
   };
@@ -53,7 +69,11 @@ function choosePromptRow(library: CopyLibrary, settings: CopySettings, slug: str
       : null;
   // Why: what was set or typed for a prompt leaves the page only from the page that shows it. A stricter permission
   // goes along, so that no copy lets the agent do more than its own page says.
-  return { ...page, settings: { ...EMPTY_PROMPT_SETTINGS, deliveryMode }, values: {} };
+  return {
+    ...page,
+    settings: { ...EMPTY_PROMPT_SETTINGS, deliveryMode },
+    values: {},
+  };
 }
 
 function chooseExtras(
@@ -62,16 +82,17 @@ function chooseExtras(
   take: readonly ExtraKind[],
 ): ExtrasChoice {
   const { selectedSlug, paramValues, cardSlugs, ownRulesOn } = settings;
-  const lists =
-    attachedLists(library, settings) ??
-    resolveVocabSlugs(library.vocabs, findProfile(library, settings)?.defaultVocabs ?? []);
+  const lists = take.includes("lists")
+    ? (attachedLists(library, settings) ?? profileLists(library, settings))
+    : [];
   const cards = resolveCardSlugs(library.manifest.cards, cardSlugs);
   const { TASK_BRIEF: task = "" } = paramValues[selectedSlug] ?? {};
   const asksOnlyForRules = take.length === 1;
   return {
     kind: "extras",
     task: take.includes("task") ? task : "",
-    lists: take.includes("lists") ? lists : [],
+    lists,
+    ...ticksOf(settings, lists),
     cards: take.includes("cards") ? cards : [],
     ownRules: take.includes("own-rules") && (ownRulesOn || asksOnlyForRules),
   };
@@ -81,7 +102,9 @@ function choose(library: CopyLibrary, settings: CopySettings, request: CopyReque
   if ("kind" in request) return request;
   if (request.from === "extras") return chooseExtras(library, settings, request.take);
   const chooseFor = request.from === "prompt-page" ? choosePromptPage : choosePromptRow;
-  return chooseFor(library, settings, request.slug);
+  const choice = chooseFor(library, settings, request.slug);
+  const { outputMode } = request;
+  return outputMode ? { ...choice, settings: { ...choice.settings, outputMode } } : choice;
 }
 
 const LEFT_WORDS: Partial<Record<CopyPart["kind"], string>> = {
@@ -120,6 +143,7 @@ export function resolveCopy(
   return {
     text: built.text,
     choice,
+    hasLinksToFetch: built.text.includes(rawBaseUrl(library.manifest, "main").replace(/main$/, "")),
     parts: [...parts.slice(0, at), ...left, ...parts.slice(at)],
   };
 }

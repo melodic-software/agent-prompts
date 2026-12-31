@@ -1,14 +1,13 @@
-import type { OutputMode, VocabCopyMode } from "./types.ts";
+import type { ListFormat } from "./copyChoice.ts";
+import type { OutputMode } from "./types.ts";
 
 type Option<T extends string> = readonly [value: T, label: string];
 
-const LINKS = "Links";
-
 /** One name per copy format for the whole page: it says what the person gets. */
 export const FORMAT_LABELS: Readonly<Record<OutputMode, string>> = {
-  compact: LINKS,
+  compact: "Links",
   inline: "Full text",
-  "task-only": "Task text only",
+  "task-only": "Without the operating rules",
 };
 
 export const FORMAT_OPTIONS: readonly Option<OutputMode>[] = [
@@ -17,17 +16,13 @@ export const FORMAT_OPTIONS: readonly Option<OutputMode>[] = [
   ["task-only", FORMAT_LABELS["task-only"]],
 ];
 
-export const LIST_FORMAT_LABELS: Readonly<Record<VocabCopyMode, string>> = {
-  terms: "Terms",
-  diagnostic: "Review task",
-  urls: LINKS,
+export const LIST_FORMAT_LABELS: Readonly<Record<ListFormat, string>> = {
+  terms: "with explanations",
+  plain: "without explanations",
+  checklist: "as a checklist",
+  diagnostic: "for a review of the last answer",
+  urls: "as addresses",
 };
-
-export const LIST_FORMAT_OPTIONS: readonly Option<VocabCopyMode>[] = [
-  ["terms", LIST_FORMAT_LABELS.terms],
-  ["diagnostic", LIST_FORMAT_LABELS.diagnostic],
-  ["urls", LIST_FORMAT_LABELS.urls],
-];
 
 /** The formats that give different texts. `chosen` is the one offered whose text the setting gives. */
 export function offerFormats(

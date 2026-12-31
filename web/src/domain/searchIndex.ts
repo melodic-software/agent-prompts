@@ -197,7 +197,10 @@ function indexVocabulary(doc: VocabDoc): readonly IndexedItem[] {
   const own = Boolean(doc.isLocal);
   const sections = parseVocabSections(doc.content);
   const terms = sections.flatMap(({ id, title, items }) =>
-    plainBlocks([title, ...items.map((item) => item.raw.replaceAll("`", ""))], { id, title }),
+    plainBlocks([title, ...items.map((item) => item.raw.replaceAll("`", ""))], {
+      id,
+      title,
+    }),
   );
   return [
     indexItem({
@@ -252,7 +255,10 @@ function indexFlow(flow: VocabFlow): IndexedItem {
     blocks: [
       ...plainBlocks([flow.summary]),
       ...flow.stages.flatMap(({ order, name, goal, roles, exitGate }) =>
-        plainBlocks([name, goal, roles.join(", "), exitGate], { id: String(order), title: name }),
+        plainBlocks([name, goal, roles.join(", "), exitGate], {
+          id: String(order),
+          title: name,
+        }),
       ),
     ],
   });
@@ -304,21 +310,30 @@ export function indexLibrary(manifest: Manifest): SearchIndex {
   ];
 }
 
-/** Everything the person made. Cheap to build again after each change. */
-export function indexOwnItems(own: OwnItems, manifest: Manifest): SearchIndex {
+type OwnPages = Pick<OwnItems, "localPrompts" | "localVocabs" | "customVocabPresets">;
+
+/** What the person made that has a page of its own. */
+export function indexOwnPages(own: OwnPages, manifest: Manifest): SearchIndex {
   const vocabTitles = titlesBySlug([...manifest.vocabularies, ...own.localVocabs]);
   return [
     ...own.localPrompts.map(indexPrompt),
+    ...own.localVocabs.flatMap(indexVocabulary),
+    ...own.customVocabPresets.map((preset) => indexPreset(preset, vocabTitles)),
+  ];
+}
+
+/** Everything the person made. Cheap to build again after each change. */
+export function indexOwnItems(own: OwnItems, manifest: Manifest): SearchIndex {
+  return [
+    ...indexOwnPages(own, manifest),
     indexItem({
       kind: "own-rules",
       id: "own-rules",
-      name: "Temporary rules",
+      name: "Your rules",
       own: true,
-      otherNames: ["own rules", "standing rules"],
+      otherNames: ["my rules", "own rules", "standing rules", "temporary rules"],
       blocks: markdownBlocks(own.temporaryRules),
     }),
-    ...own.localVocabs.flatMap(indexVocabulary),
-    ...own.customVocabPresets.map((preset) => indexPreset(preset, vocabTitles)),
     ...[own.universalProfile, ...own.customProfiles].map((profile) =>
       indexItem({
         kind: "profile",

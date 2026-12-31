@@ -14,7 +14,10 @@ const PASSAGES_PER_HIT = 2;
 const EXCERPT_BEFORE = 48;
 const EXCERPT_AFTER = 120;
 
-const TEXT_MATCH = { phrase: NAME_MATCH.none, words: NAME_MATCH.none + 1 } as const;
+const TEXT_MATCH = {
+  phrase: NAME_MATCH.none,
+  words: NAME_MATCH.none + 1,
+} as const;
 const NO_MATCH = NAME_MATCH.none + 2;
 
 interface SearchPassage {
@@ -82,7 +85,11 @@ interface Token {
 
 function tokenize(text: string): readonly Token[] {
   return Array.from(text.matchAll(/[\p{L}\p{N}\p{M}]+/gu)).flatMap(({ 0: raw, index }) =>
-    searchWords(raw).map((word) => ({ word, start: index, end: index + raw.length })),
+    searchWords(raw).map((word) => ({
+      word,
+      start: index,
+      end: index + raw.length,
+    })),
   );
 }
 
@@ -163,7 +170,10 @@ const ofKinds = (index: SearchIndex, kinds: readonly SearchKind[] | undefined): 
 export function search(
   index: SearchIndex,
   query: string,
-  options: { readonly kinds?: readonly SearchKind[]; readonly limit?: number } = {},
+  options: {
+    readonly kinds?: readonly SearchKind[];
+    readonly limit?: number;
+  } = {},
 ): SearchResult {
   const typed = parseQuery(query);
   const ranked = ofKinds(index, options.kinds)

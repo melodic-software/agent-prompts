@@ -1,4 +1,4 @@
-import { describeProfileDelivery, resolvePermission } from "./permission.ts";
+import { describePermission, resolvePermission } from "./permission.ts";
 import { sameStringList } from "./promptAssemblyRendering.ts";
 import type {
   ContextLoading,
@@ -24,7 +24,10 @@ export const EMPTY_PROMPT_SETTINGS: PromptSettings = {
   refPin: "main",
 };
 
-export const EMPTY_SESSION_OVERRIDES: SessionOverrides = { ...EMPTY_PROMPT_SETTINGS, vocabs: null };
+export const EMPTY_SESSION_OVERRIDES: SessionOverrides = {
+  ...EMPTY_PROMPT_SETTINGS,
+  vocabs: null,
+};
 
 export const OUTPUT_MODES: readonly OutputMode[] = ["compact", "inline", "task-only"];
 export const CONTEXT_LOADING_MODES: readonly ContextLoading[] = ["progressive", "exhaustive"];
@@ -37,16 +40,7 @@ type ProfileSettings = Omit<
   | "canSaveToProfile"
 >;
 
-function differsFromDefaults(
-  defaults: ProfileSettings,
-  resolved: ProfileSettings,
-  sessionOverrides: SessionOverrides,
-): boolean {
-  const explicitVocabsInTaskOnly =
-    resolved.outputMode === "task-only" &&
-    sessionOverrides.vocabs !== null &&
-    resolved.vocabSlugs.length > 0;
-
+function differsFromDefaults(defaults: ProfileSettings, resolved: ProfileSettings): boolean {
   return (
     resolved.wrapperOn !== defaults.wrapperOn ||
     resolved.lifecycleStage !== defaults.lifecycleStage ||
@@ -55,9 +49,7 @@ function differsFromDefaults(
     resolved.deliveryMode !== defaults.deliveryMode ||
     resolved.contextLoading !== defaults.contextLoading ||
     resolved.scope.trim() !== defaults.scope.trim() ||
-    resolved.harness !== defaults.harness ||
-    !sameStringList(resolved.vocabSlugs, defaults.vocabSlugs) ||
-    explicitVocabsInTaskOnly
+    resolved.harness !== defaults.harness
   );
 }
 
@@ -67,10 +59,7 @@ export function resolveEffectiveSettings(
   sessionOverrides: SessionOverrides,
   paramValues: ParamValuesMap,
 ): EffectiveSettings {
-  const { DELIVERY_MODE: _chosenHere, ...otherValues } = paramValues[item.slug] ?? {};
-  const byProfile = resolvePermission(item, profile, null, {
-    [item.slug]: otherValues,
-  });
+  const byProfile = resolvePermission(item, profile, null, {});
   const permission = resolvePermission(item, profile, sessionOverrides.deliveryMode, paramValues);
   const defaults: ProfileSettings = {
     wrapperOn: profile.wrapperOn,
@@ -99,15 +88,13 @@ export function resolveEffectiveSettings(
   return {
     ...resolved,
     isModifiedFromProfile:
-      differsFromDefaults(defaults, resolved, sessionOverrides) ||
-      sessionOverrides.refPin !== "main",
+      differsFromDefaults(defaults, resolved) || sessionOverrides.refPin !== "main",
     canSaveToProfile:
       (sessionOverrides.deliveryMode ?? profile.deliveryMode) !== profile.deliveryMode ||
-      differsFromDefaults(
-        defaults,
-        { ...resolved, deliveryMode: defaults.deliveryMode },
-        sessionOverrides,
-      ),
+      differsFromDefaults(defaults, {
+        ...resolved,
+        deliveryMode: defaults.deliveryMode,
+      }),
   };
 }
 
@@ -128,7 +115,6 @@ export function buildSavedProfile(
     contextLoading: eff.contextLoading,
     defaultScope: eff.scope,
     harness: eff.harness,
-    defaultVocabs: eff.vocabSlugs,
   };
 }
 
@@ -138,27 +124,26 @@ export function describeSavedProfile(
   paramValues: ParamValuesMap,
 ): string {
   const eff = resolveEffectiveSettings(item, saved, EMPTY_SESSION_OVERRIDES, paramValues);
-  const message = `Saved defaults to "${saved.name}" (delivery mode: ${describeProfileDelivery(saved.deliveryMode)})`;
-  return eff.deliveryMode === saved.deliveryMode
+  const message = `Saved to profile “${saved.name}” (${describePermission(saved.deliveryMode)})`;
+  return eff.deliveryMode === saved.deliveryMode || saved.deliveryMode === "prompt-default"
     ? message
-    : `${message}; this task uses ${eff.deliveryMode}`;
+    : `${message}; here it stays ${describePermission(eff.deliveryMode)}`;
 }
 
 /** What is set for a prompt instead of what the profile says, in words. */
 export function describeOverrides(overrides: PromptSettings): readonly string[] {
   const { deliveryMode, outputMode } = overrides;
   return [
-    deliveryMode && `delivery mode ${deliveryMode}`,
-    outputMode && `output ${outputMode}`,
-    overrides.contextLoading && "context loading",
+    deliveryMode && describePermission(deliveryMode),
+    outputMode && "form of the text",
+    overrides.contextLoading && "reading the rules",
     overrides.scope && "scope",
-    overrides.harness && "harness adapter",
-    overrides.lifecycleStage && "lifecycle stage",
+    overrides.harness && "coding agent",
+    overrides.lifecycleStage && "stage of the work",
     overrides.customRuleRefs && "rule files",
-    overrides.wrapperOn !== null && "wrapper",
-    overrides.refPin !== "main" && "pinned version",
+    overrides.wrapperOn !== null && "operating rules",
+    overrides.refPin !== "main" && "version of the rules",
   ].filter((part): part is string => Boolean(part));
 }
 
-export const pluralizeLists = (count: number): string =>
-  `${count} vocabulary list${count === 1 ? "" : "s"}`;
+export const pluralizeLists = (count: number): string => `${count} list${count === 1 ? "" : "s"}`;
