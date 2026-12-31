@@ -12,5 +12,5 @@ export function startComponentServer() {
     server: { middlewareMode: true, hmr: false, ws: false, watch: null },
   });
   after(async () => (await started).close());
-  return async (file) => (await started).ssrLoadModule(`/src/components/${file}.tsx`);
+  return async (file) => (await started).ssrLoadModule(`/src/${file}`);
 }
