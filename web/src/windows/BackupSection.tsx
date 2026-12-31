@@ -4,6 +4,7 @@ import { countLines, pluralizeLines } from "../domain/ownRules.ts";
 import { type App, useApp } from "../frame/AppContext.tsx";
 import type { BackupReview } from "../state/backup.ts";
 import { dayOf } from "../state/clock.ts";
+import { Panel } from "./Panel.tsx";
 
 interface Part {
   readonly name: string;
@@ -21,21 +22,13 @@ function compare(app: App, { contents }: BackupReview): readonly Part[] {
       now: rules(cards.temporaryRules),
       after: contents.temporaryRules === undefined ? "stays" : rules(contents.temporaryRules),
     },
-    {
-      name: "Profiles",
-      now: String(customProfiles.length),
-      after: count(contents.customProfiles),
-    },
+    { name: "Profiles", now: String(customProfiles.length), after: count(contents.customProfiles) },
     {
       name: "Prompts",
       now: String(allPrompts.filter(({ isLocal }) => isLocal).length),
       after: count(contents.localPrompts),
     },
-    {
-      name: "Lists",
-      now: String(vocab.localVocabs.length),
-      after: count(contents.localVocabs),
-    },
+    { name: "Lists", now: String(vocab.localVocabs.length), after: count(contents.localVocabs) },
     {
       name: "Presets",
       now: String(vocab.customVocabPresets.length),
@@ -71,7 +64,7 @@ function Review({ review, onEnd }: { readonly review: BackupReview; readonly onE
       <p className="setting-acts">
         <button
           type="button"
-          className="button"
+          className="button button-main"
           onClick={() => {
             app.applyImport(review);
             onEnd();
@@ -103,34 +96,30 @@ export function BackupSection() {
     setRefused(found ? "" : file.name);
   };
   return (
-    <div className="setting">
-      <span>Backup</span>
-      <div>
-        <p className="muted">{describeLast(lastBackup)}</p>
-        <p className="setting-acts">
-          <button type="button" className="button" onClick={handleExportJson}>
-            Save backup
-          </button>
-          <label className="button file-button">
-            Restore…
-            <input
-              type="file"
-              className="unseen"
-              accept="application/json,.json"
-              onChange={(event) => {
-                void read(event.target.files?.[0]);
-                event.target.value = "";
-              }}
-            />
-          </label>
+    <Panel icon="database" title="Backup" note={describeLast(lastBackup)}>
+      <p className="setting-acts">
+        <button type="button" className="button" onClick={handleExportJson}>
+          Save backup
+        </button>
+        <label className="button file-button">
+          Restore…
+          <input
+            type="file"
+            className="unseen"
+            accept="application/json,.json"
+            onChange={(event) => {
+              void read(event.target.files?.[0]);
+              event.target.value = "";
+            }}
+          />
+        </label>
+      </p>
+      {refused ? (
+        <p className="danger" role="alert">
+          “{refused}” is not a backup of this page. Nothing was changed.
         </p>
-        {refused ? (
-          <p className="danger" role="alert">
-            “{refused}” is not a backup of this page. Nothing was changed.
-          </p>
-        ) : null}
-        {review ? <Review review={review} onEnd={() => setReview(null)} /> : null}
-      </div>
-    </div>
+      ) : null}
+      {review ? <Review review={review} onEnd={() => setReview(null)} /> : null}
+    </Panel>
   );
 }

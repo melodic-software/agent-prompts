@@ -1,5 +1,3 @@
-import type { ReactNode } from "react";
-
 import { CopyButton } from "../controls/CopyButton.tsx";
 import { href } from "../domain/addresses.ts";
 import { mayMergeWithoutAsking } from "../domain/copyParts.ts";
@@ -7,22 +5,11 @@ import { pluralizeLists } from "../domain/effectiveSettings.ts";
 import { searchWords } from "../domain/filter.ts";
 import type { SearchHit as Hit } from "../domain/search.ts";
 import { useApp } from "../frame/AppContext.tsx";
-import { manifest } from "../library.ts";
+import { Icon } from "../look/Icon.tsx";
+import { placeOfHit } from "./hitLooks.ts";
 import { copyOf, routeOf } from "./hitTargets.ts";
+import { summaryOf } from "./hitTexts.ts";
 import { SETTING_ENTRIES } from "./settingEntries.ts";
-
-const KINDS = {
-  prompt: "Prompt",
-  card: "Card",
-  "own-rules": "Your rules",
-  rule: "Rule",
-  vocabulary: "List",
-  preset: "Preset",
-  flow: "Flow",
-  guide: "Guide",
-  profile: "Profile",
-  setting: "Setting",
-} as const;
 
 function MarkedName({ name, query }: { readonly name: string; readonly query: string }) {
   const typed = searchWords(query);
@@ -42,8 +29,8 @@ function MarkedName({ name, query }: { readonly name: string; readonly query: st
   });
 }
 
-function usePurpose({ item, passages }: Hit): ReactNode {
-  const { allPrompts, vocab } = useApp();
+function Purpose({ hit: { item, passages } }: { readonly hit: Hit }) {
+  const app = useApp();
   const [passage] = passages;
   if (passage) {
     return (
@@ -54,16 +41,10 @@ function usePurpose({ item, passages }: Hit): ReactNode {
       </>
     );
   }
-  const { kind, id, context } = item;
-  if (kind === "prompt") return allPrompts.find(({ slug }) => slug === id)?.summary;
-  if (kind === "card") return manifest.cards.find(({ slug }) => slug === id)?.whenToUse;
-  if (kind === "vocabulary") return vocab.allVocabs.find(({ slug }) => slug === id)?.summary;
-  if (kind === "guide") return manifest.guides.find(({ slug }) => slug === id)?.summary;
-  if (kind === "preset") {
-    return vocab.allVocabPresets.find((preset) => preset.id === id)?.summary || context;
-  }
-  if (kind === "flow") return manifest.vocabFlows.find((flow) => flow.id === id)?.summary;
-  return kind === "section" ? null : context;
+  const summary = summaryOf(item, app);
+  if (item.kind !== "preset") return summary;
+  const count = app.vocab.allVocabPresets.find(({ id }) => id === item.id)?.slugs.length ?? 0;
+  return [pluralizeLists(count), summary].filter(Boolean).join(" · ");
 }
 
 function PromptWarning({ slug }: { readonly slug: string }) {
@@ -74,13 +55,6 @@ function PromptWarning({ slug }: { readonly slug: string }) {
     ...(missing > 0 ? [`Needs ${missing} value${missing === 1 ? "" : "s"}`] : []),
   ];
   return words.length > 0 ? <span className="warn">{words.join(" · ")}. </span> : null;
-}
-
-function useKind({ item }: Hit): string {
-  const { allVocabPresets } = useApp().vocab;
-  if (item.kind === "section") return `Section of ${item.context}`;
-  const count = allVocabPresets.find(({ id }) => id === item.id)?.slugs.length ?? 0;
-  return item.kind === "preset" ? `Preset · ${pluralizeLists(count)}` : KINDS[item.kind];
 }
 
 interface SearchHitProps {
@@ -96,16 +70,19 @@ export function SearchHit({ hit, query, isMarked, onMark }: SearchHitProps) {
   const { kind, id, name } = hit.item;
   const route = routeOf(hit, app.vocab.allVocabs);
   const request = copyOf(hit, app.vocab);
-  const purpose = usePurpose(hit);
+  const { look, label } = placeOfHit(hit, app.vocab);
   const words = (
     <>
+      <span className="hit-sign" data-hue={look.hue}>
+        <Icon name={look.icon} />
+      </span>
       <span className="hit-name">
         <MarkedName name={name} query={query} />
       </span>
-      <span className="hit-kind">{useKind(hit)}</span>
+      <span className="hit-place">{label}</span>
       <span className="hit-purpose">
         {kind === "prompt" ? <PromptWarning slug={id} /> : null}
-        {purpose}
+        <Purpose hit={hit} />
       </span>
     </>
   );

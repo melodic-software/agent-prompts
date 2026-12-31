@@ -1,15 +1,159 @@
-/* Why: a field to write in shows its room at once. */
+.window {
+  width: min(640px, 100vw - 24px);
+  max-height: min(800px, 100dvh - 32px);
+  padding: 0;
+  overflow: hidden;
+  border: 1px solid var(--control);
+  border-radius: var(--radius-l);
+  background: var(--panel);
+  color: var(--ink);
+  box-shadow: var(--shadow-l);
+}
+
+.window[open] {
+  display: flex;
+  flex-direction: column;
+}
+
+.window::backdrop {
+  background: var(--backdrop);
+}
+
+.window-head {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-2) var(--space-2) var(--space-2) var(--space-4);
+  background: var(--pale);
+  color: var(--deep);
+}
+
+.window-head h2 {
+  flex: 1;
+  min-width: 0;
+  font-size: var(--text-xl);
+  font-weight: 700;
+  line-height: var(--line-xl);
+  overflow-wrap: anywhere;
+}
+
+.window-head > .icon {
+  width: 22px;
+  height: 22px;
+}
+
+.window-head .icon-button {
+  width: 36px;
+  height: 36px;
+  color: inherit;
+}
+
+.window-head .icon-button:hover {
+  background: var(--t3);
+}
+
+.window-body {
+  flex: 1;
+  min-height: 0;
+  padding: var(--space-4);
+  overflow: auto;
+}
+
+.window-foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2) var(--space-4);
+  padding: var(--space-3) var(--space-4);
+  border-top: 1px solid var(--hair);
+}
+
 .window textarea {
   field-sizing: fixed;
 }
 
-.settings section + section {
-  margin-top: var(--space-6);
+.settings-window {
+  width: min(900px, 100vw - 24px);
 }
 
-.settings h3 {
+.text-window {
+  width: min(860px, 100vw - 24px);
+}
+
+.window-body:is(.panels, .profile-panels) {
+  background: var(--t1);
+}
+
+.panels {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-rows: auto auto 1fr;
+  gap: 10px;
+  align-content: start;
+  align-items: start;
+}
+
+.panels > :first-child {
+  grid-row: 1 / -1;
+}
+
+.panel {
+  border-radius: var(--radius-m);
+  overflow: clip;
+  background: var(--panel);
+  box-shadow: var(--shadow);
+}
+
+.panel > :is(header, summary) {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: 38px;
+  padding: var(--space-1) 14px;
+  background: var(--pale);
+  color: var(--deep);
+}
+
+.panel > summary {
+  list-style: none;
+}
+
+.panel > summary::-webkit-details-marker {
+  display: none;
+}
+
+.panel > summary:hover {
+  background: var(--t2);
+}
+
+.panel > summary:focus-visible {
+  outline-offset: -2px;
+}
+
+.panel > :is(header, summary) h3 {
+  flex: 1;
   font-size: var(--text-m);
+  font-weight: 700;
   line-height: var(--line-m);
+}
+
+.panel > :is(header, summary) .icon {
+  width: 18px;
+  height: 18px;
+  color: var(--edge);
+}
+
+.profile-panels > .panel {
+  margin-top: 10px;
+}
+
+.panel[open] > summary .icon-down {
+  transform: rotate(180deg);
+}
+
+.panel > div {
+  container: panel / inline-size;
+  padding: 10px 14px 14px;
 }
 
 .setting {
@@ -23,6 +167,7 @@
 
 .setting > :is(span, label) {
   padding-top: 7px;
+  font-weight: 600;
 }
 
 .setting textarea,
@@ -44,26 +189,46 @@
   padding-top: 7px;
 }
 
-.settings .permission {
+.panel .permission {
   padding-block: var(--space-2);
-}
-
-.settings .permission-meaning {
-  flex-basis: 100%;
 }
 
 .profile-row {
   display: flex;
   align-items: center;
-  gap: var(--space-4);
-  min-height: 36px;
-  border-bottom: 1px solid var(--hair);
+  gap: var(--space-1);
+  min-height: 40px;
+  margin-bottom: 2px;
+  padding: 2px var(--space-1) 2px var(--space-3);
+  border-radius: var(--radius-s);
 }
 
-.profile-row > :first-child {
+.profile-row:hover {
+  background: var(--t1);
+}
+
+.profile-row[aria-current] {
+  background: var(--solid);
+  color: var(--on-solid);
+}
+
+.profile-row .icon-check {
+  color: inherit;
+}
+
+.profile-row > span {
   flex: 1;
   min-width: 0;
+  font-weight: 600;
   overflow-wrap: anywhere;
+}
+
+.profile-row > small {
+  padding-inline: var(--space-2);
+}
+
+.panel > div > .quiet-button {
+  color: var(--deep);
 }
 
 .choice {
@@ -78,15 +243,28 @@
   outline-offset: 2px;
 }
 
-.keys > div {
+.key-list > div {
   display: grid;
-  grid-template-columns: 120px 1fr;
+  grid-template-columns: 116px minmax(0, 1fr);
+  align-items: baseline;
   gap: var(--space-2);
-  min-height: 24px;
+  min-height: 28px;
 }
 
-.keys dt {
-  color: var(--ink-muted);
+.key-list dt {
+  display: flex;
+  gap: var(--space-1);
+}
+
+.key-list kbd {
+  padding: 1px 6px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-s);
+  background: var(--t1);
+  color: var(--deep);
+  font-family: inherit;
+  font-size: var(--text-s);
+  white-space: nowrap;
 }
 
 .restore {
@@ -110,12 +288,20 @@
 
 .stacked-fields > label {
   display: block;
-  margin: var(--space-3) 0 var(--space-1);
+  margin: var(--space-4) 0 var(--space-1);
   font-weight: 600;
 }
 
-.stacked-fields > label span {
-  font-weight: 400;
+.stacked-fields > label:first-child {
+  margin-top: 0;
+}
+
+.stacked-fields > label .danger {
+  padding: 1px 7px;
+  border-radius: 9px;
+  background: var(--danger-tint);
+  font-size: var(--text-s);
+  font-weight: 600;
 }
 
 .stacked-fields > p {
@@ -136,10 +322,43 @@
 
 .question legend {
   margin-bottom: var(--space-1);
-  font-weight: 600;
+  font-weight: 700;
+}
+
+@container panel (width < 480px) {
+  .setting {
+    grid-template-columns: 96px minmax(0, 1fr);
+  }
 }
 
 @media (width < 860px) {
+  .window {
+    height: calc(100dvh - 24px);
+    max-height: none;
+  }
+
+  .window-body {
+    padding: var(--space-3);
+  }
+
+  .window-head .icon-button {
+    width: 44px;
+    height: 44px;
+  }
+
+  .panels {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: none;
+  }
+
+  .panels > :first-child {
+    grid-row: auto;
+  }
+
+  .profile-row {
+    min-height: 48px;
+  }
+
   .choice {
     min-height: 44px;
   }
@@ -158,5 +377,16 @@
 
   .setting > :is(span, label) {
     font-weight: 600;
+  }
+}
+
+@media (forced-colors: active) {
+  .window-head,
+  .panel > header {
+    border-bottom: 1px solid CanvasText;
+  }
+
+  .panel {
+    border: 1px solid CanvasText;
   }
 }

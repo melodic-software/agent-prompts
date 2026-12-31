@@ -6,6 +6,7 @@ import type { TickedTerms } from "../domain/types.ts";
 import { resolveVocabDocs } from "../domain/vocabulary.ts";
 import { useApp } from "../frame/AppContext.tsx";
 import { Dialog } from "../frame/Dialog.tsx";
+import { KIND } from "../look/look.ts";
 
 interface QuestionProps<T extends string> {
   readonly question: string;
@@ -51,16 +52,12 @@ export function AssignmentWindow({ slugs, terms }: AssignmentWindowProps) {
   const patch = (change: Partial<typeof FIRST>) => setAnswers({ ...answers, ...change });
   const take = () => {
     closeWindow();
-    void copies.copy({
-      kind: "assignment",
-      slugs,
-      ...(terms ? { terms } : {}),
-      ...answers,
-    });
+    void copies.copy({ kind: "assignment", slugs, ...(terms ? { terms } : {}), ...answers });
   };
   return (
     <Dialog
       title="Assignment"
+      sign={KIND.vocabulary}
       main={{ label: "Copy assignment", run: take, isCopy: true }}
       onClose={closeWindow}
     >

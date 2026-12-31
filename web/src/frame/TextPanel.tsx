@@ -46,6 +46,7 @@ export function TextPanel({ text, hasLinksToFetch, isMarked, onClose }: TextPane
       }}
     >
       <header>
+        <Icon name="text" />
         <h2>
           Text that Copy takes <small>{countWords(text).toLocaleString("en")} words</small>
         </h2>

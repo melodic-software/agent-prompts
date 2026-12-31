@@ -1,16 +1,19 @@
 import { type ReactNode, useMemo } from "react";
 
+import { Tile } from "../controls/Tile.tsx";
 import { listBarParts, type PartChange } from "../domain/barParts.ts";
 import type { CopyRequest } from "../domain/copyChoice.ts";
 import type { CopyPart } from "../domain/copyParts.ts";
 import { Icon } from "../look/Icon.tsx";
 import { useApp } from "./AppContext.tsx";
+import { BarAction } from "./BarAction.tsx";
 import { BarLine, PARTS_SHEET, PhoneLine } from "./BarLine.tsx";
 import { BarNotice } from "./BarNotice.tsx";
 import { BarStatus, StatusWords, UndoButton } from "./BarStatus.tsx";
 import { type CopyAs, CopyAsItems, CopyAsMenu } from "./CopyAsMenu.tsx";
 import { changeAndFocus, MAIN_COPY, PAGE_TITLE, UNDO, valueFieldId } from "./focus.ts";
 import { PartsList } from "./PartsList.tsx";
+import { placeOf } from "./places.ts";
 import { TextPanel } from "./TextPanel.tsx";
 import { NARROW, useMediaQuery } from "./useMediaQuery.ts";
 
@@ -39,13 +42,11 @@ function MainCopy({ request, label }: { readonly request: CopyRequest; readonly 
       id="main-copy"
       data-main-copy=""
       aria-keyshortcuts="Control+Shift+C Meta+Shift+C"
+      title="Ctrl+Shift+C"
       onClick={() => void copies.copy(request)}
     >
       <Icon name={describeStatus(request).isTaken ? "check" : "copy"} />
       {label}
-      <span className="keys" aria-hidden="true">
-        Ctrl+Shift+C
-      </span>
     </button>
   );
 }
@@ -68,58 +69,63 @@ function Parts({ parts, request }: Pick<LineProps, "parts" | "request">) {
   return <PartsList parts={listBarParts(parts ?? [])} onChange={change} />;
 }
 
-function ShowText({ className }: { readonly className: "menu-item" | "text-button" }) {
+const IN_SHEET = "menu-item menu-entry";
+
+interface ActionProps {
+  readonly className: typeof IN_SHEET | "quiet-button";
+}
+
+function ShowText({ className }: ActionProps) {
   const { textPanel } = useApp();
   return (
-    <button
-      type="button"
+    <BarAction
       className={className}
+      icon="text"
+      label={textPanel.isOpen ? "Hide text" : "Show text"}
       aria-expanded={textPanel.isOpen}
-      popoverTarget={className === "menu-item" ? PARTS_SHEET : undefined}
+      popoverTarget={className === IN_SHEET ? PARTS_SHEET : undefined}
       onClick={() => textPanel.setOpen(!textPanel.isOpen)}
-    >
-      {textPanel.isOpen ? "Hide text" : "Show text"}
-    </button>
+    />
   );
 }
 
-function StartOver({ className }: { readonly className: "menu-item" | "text-button" }) {
+function StartOver({ className }: ActionProps) {
   const { canStartOver, startOver } = useApp();
   if (!canStartOver) return null;
   return (
-    <button
-      type="button"
+    <BarAction
       className={className}
+      icon="undo"
+      label="Start over"
       onClick={() => changeAndFocus(startOver, UNDO, MAIN_COPY, PAGE_TITLE)}
-    >
-      Start over
-    </button>
+    />
   );
 }
 
 function WideBar(props: LineProps) {
   const { name, hint, explanation, request, label, copyAs = [], parts, children } = props;
-  const { canStartOver } = useApp();
+  const { route } = useApp();
   const explained = explanation ? <span className="muted">{explanation}</span> : null;
   return (
     <div className="bar-line">
+      {name === null ? null : <Tile look={placeOf(route).look} />}
       <div className="bar-words">
         {name === null ? null : (
           <BarLine
             name={name}
             parts={parts}
-            measureKey={JSON.stringify([name, hint, explanation, parts, canStartOver])}
+            measureKey={JSON.stringify([name, hint, explanation, parts])}
             hint={hint}
             longForm={parts ? <Parts parts={parts} request={request} /> : explained}
           >
             {children}
-            <StartOver className="text-button" />
           </BarLine>
         )}
         <BarStatus request={request} />
       </div>
       <div className="bar-controls">
-        {name !== null && request ? <ShowText className="text-button" /> : null}
+        {name === null ? null : <StartOver className="quiet-button" />}
+        {name !== null && request ? <ShowText className="quiet-button" /> : null}
         {copyAs.length > 0 ? <CopyAsMenu entries={copyAs} /> : null}
         {name !== null && request ? <MainCopy request={request} label={label} /> : null}
       </div>
@@ -130,15 +136,24 @@ function WideBar(props: LineProps) {
 function PhoneBar(props: LineProps) {
   const { name, hint = "", explanation = hint, request, label, parts } = props;
   const { text, isEarlier } = useApp().describeStatus(request);
-  const showsName = name !== null && (text === "" || isEarlier);
-  return (
-    <div className="bar-line">
-      {name === null ? <span /> : <PhoneLine parts={parts} words={explanation} />}
-      <div className="bar-phone-words">
-        {showsName ? <strong>{name}</strong> : <StatusWords request={request} />}
+  if (name === null) {
+    return (
+      <div className="bar-line" data-single="">
+        <StatusWords request={request} />
         <UndoButton isShort />
       </div>
-      {name !== null && request ? <MainCopy request={request} label={label} /> : <span />}
+    );
+  }
+  return (
+    <div className="bar-line">
+      <div className="bar-phone-now">
+        <PhoneLine parts={parts} words={explanation} />
+        <UndoButton isShort />
+      </div>
+      <div className="bar-phone-words">
+        {text === "" || isEarlier ? <strong>{name}</strong> : <StatusWords request={request} />}
+        {request ? <MainCopy request={request} label={label} /> : null}
+      </div>
     </div>
   );
 }
@@ -148,30 +163,38 @@ function SheetActions({ name, request, copyAs = [], children }: BarProps) {
   return (
     <div className="menu-group">
       {children ? <div className="sheet-own">{children}</div> : null}
-      {name !== null && request ? <ShowText className="menu-item" /> : null}
+      {name !== null && request ? <ShowText className={IN_SHEET} /> : null}
       <CopyAsItems entries={copyAs} menuId={PARTS_SHEET} />
       {describeStatus(request).canCopyAgain ? (
-        <button
-          type="button"
-          className="menu-item"
+        <BarAction
+          className={IN_SHEET}
+          icon="copy"
+          label="Copy again"
           popoverTarget={PARTS_SHEET}
           onClick={() => copies.takeAgain()}
-        >
-          Copy again
-        </button>
+        />
       ) : null}
       {copies.recent.length > 0 ? (
-        <button
-          type="button"
-          className="menu-item"
+        <BarAction
+          className={IN_SHEET}
+          icon="clock"
+          label="Earlier copies"
           popoverTarget={PARTS_SHEET}
           onClick={() => openWindow({ kind: "search", query: "" })}
-        >
-          Earlier copies
-        </button>
+        />
       ) : null}
-      <StartOver className="menu-item" />
+      <StartOver className={IN_SHEET} />
     </div>
+  );
+}
+
+function SheetHead({ name, hint, explanation = hint }: BarProps) {
+  return (
+    <p className="sheet-head">
+      <Tile look={placeOf(useApp().route).look} />
+      <strong>{name}</strong>
+      {explanation ? <span className="muted">{explanation}</span> : null}
+    </p>
   );
 }
 
@@ -212,7 +235,8 @@ export function Bar(props: BarProps) {
       <BarNotice />
       <Line {...props} parts={parts} />
       <div id={PARTS_SHEET} className="menu parts-sheet" popover="auto">
-        <Parts parts={parts} request={request} />
+        {name === null ? null : <SheetHead {...props} />}
+        {parts ? <Parts parts={parts} request={request} /> : null}
         {isNarrow ? <SheetActions {...props} /> : null}
       </div>
       <ShownText built={built} />

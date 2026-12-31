@@ -1,11 +1,14 @@
 import { useState } from "react";
 
 import { createNewProfile } from "../domain/sources.ts";
-import type { ThemeMode } from "../domain/types.ts";
+import type { Profile, ThemeMode } from "../domain/types.ts";
 import { useApp } from "../frame/AppContext.tsx";
 import { Dialog } from "../frame/Dialog.tsx";
+import { Icon } from "../look/Icon.tsx";
+import { KIND } from "../look/look.ts";
 import { BackupSection } from "./BackupSection.tsx";
 import { NEW_PROFILE } from "./newProfile.ts";
+import { Panel } from "./Panel.tsx";
 import { ProfileForm } from "./ProfileForm.tsx";
 import { Setting } from "./SettingsForm.tsx";
 
@@ -16,10 +19,10 @@ const THEMES: readonly (readonly [ThemeMode, string])[] = [
 ];
 
 const KEYS = [
-  ["Ctrl+K, /", "Search"],
-  ["Ctrl+Shift+C", "Copy what the main button takes"],
-  ["Ctrl+Z", "Undo, outside of fields"],
-  ["Esc", "Close what is in front"],
+  [["Ctrl+K", "/"], "Search"],
+  [["Ctrl+Shift+C"], "Copy what the main button takes"],
+  [["Ctrl+Z"], "Undo, outside of fields"],
+  [["Esc"], "Close what is in front"],
 ] as const;
 
 function OrganizationRow() {
@@ -38,61 +41,69 @@ function OrganizationRow() {
   return (
     <div className="profile-row">
       <span>{optInOrgProfile.name}</span>
-      <button type="button" className="text-button" onClick={app.toggleOrgOptIn}>
+      <button type="button" className="quiet-button" onClick={app.toggleOrgOptIn}>
         Use
       </button>
     </div>
   );
 }
 
-function Profiles({ onEdit }: { readonly onEdit: (id: string) => void }) {
-  const { allProfiles, activeProfile, selectProfile, remoteOverridesStatus } = useApp();
+function ProfileRow({
+  profile,
+  onEdit,
+}: {
+  readonly profile: Profile;
+  readonly onEdit: () => void;
+}) {
+  const { activeProfile, selectProfile, remoteOverridesStatus } = useApp();
+  const { id, name, optInDeploy } = profile;
+  const inUse = id === activeProfile.id;
   return (
-    <section>
-      <h3>Profiles</h3>
-      {allProfiles.map(({ id, name, optInDeploy }) => (
-        <div key={id} className="profile-row">
-          <span>{name}</span>
-          {optInDeploy && remoteOverridesStatus === "loading" ? (
-            <span className="muted">Loading…</span>
-          ) : null}
-          {id === activeProfile.id ? (
-            <span className="muted">in use</span>
-          ) : (
-            <button
-              type="button"
-              className="text-button"
-              aria-label={`Use ${name}`}
-              onClick={() => selectProfile(id)}
-            >
-              Use
-            </button>
-          )}
-          {optInDeploy ? null : (
-            <button
-              type="button"
-              className="text-button"
-              aria-label={`Edit ${name}`}
-              onClick={() => onEdit(id)}
-            >
-              Edit
-            </button>
-          )}
-        </div>
-      ))}
-      <OrganizationRow />
-      <button type="button" className="text-button" onClick={() => onEdit(NEW_PROFILE)}>
-        New profile
-      </button>
-    </section>
+    <div className="profile-row" aria-current={inUse || undefined}>
+      {inUse ? <Icon name="check" /> : null}
+      <span>{name}</span>
+      {optInDeploy && remoteOverridesStatus === "loading" ? <small>Loading…</small> : null}
+      {inUse ? (
+        <small>in use</small>
+      ) : (
+        <button
+          type="button"
+          className="quiet-button"
+          aria-label={`Use ${name}`}
+          onClick={() => selectProfile(id)}
+        >
+          Use
+        </button>
+      )}
+      {optInDeploy ? null : (
+        <button type="button" className="quiet-button" aria-label={`Edit ${name}`} onClick={onEdit}>
+          <Icon name="pen" />
+          Edit
+        </button>
+      )}
+    </div>
   );
 }
 
-function ThisBrowser() {
-  const { themeMode, setThemeMode, slashOpensSearch, setSlashOpensSearch } = useApp();
+function Profiles({ onEdit }: { readonly onEdit: (id: string) => void }) {
   return (
-    <section>
-      <h3>This browser</h3>
+    <Panel icon="person" title="Profiles">
+      {useApp().allProfiles.map((profile) => (
+        <ProfileRow key={profile.id} profile={profile} onEdit={() => onEdit(profile.id)} />
+      ))}
+      <OrganizationRow />
+      <button type="button" className="quiet-button" onClick={() => onEdit(NEW_PROFILE)}>
+        <Icon name="plus" />
+        New profile
+      </button>
+    </Panel>
+  );
+}
+
+function Appearance() {
+  const { themeMode, setThemeMode } = useApp();
+  return (
+    <Panel icon="palette" title="Look">
       <Setting label="Theme">
         {(id) => (
           <select
@@ -108,29 +119,35 @@ function ThisBrowser() {
           </select>
         )}
       </Setting>
-      <BackupSection />
-      <div className="setting">
-        <span>Keys</span>
-        <div>
-          <dl className="keys">
-            {KEYS.map(([key, effect]) => (
-              <div key={key}>
-                <dt>{key}</dt>
-                <dd>{effect}</dd>
-              </div>
-            ))}
-          </dl>
-          <label className="choice">
-            <input
-              type="checkbox"
-              checked={slashOpensSearch}
-              onChange={(event) => setSlashOpensSearch(event.target.checked)}
-            />
-            / opens Search
-          </label>
-        </div>
-      </div>
-    </section>
+    </Panel>
+  );
+}
+
+function Keys() {
+  const { slashOpensSearch, setSlashOpensSearch } = useApp();
+  return (
+    <Panel icon="bolt" title="Keys">
+      <dl className="key-list">
+        {KEYS.map(([keys, effect]) => (
+          <div key={effect}>
+            <dt>
+              {keys.map((key) => (
+                <kbd key={key}>{key}</kbd>
+              ))}
+            </dt>
+            <dd>{effect}</dd>
+          </div>
+        ))}
+      </dl>
+      <label className="choice">
+        <input
+          type="checkbox"
+          checked={slashOpensSearch}
+          onChange={(event) => setSlashOpensSearch(event.target.checked)}
+        />
+        / opens Search
+      </label>
+    </Panel>
   );
 }
 
@@ -151,10 +168,17 @@ export function SettingsWindow({ profileId }: { readonly profileId?: string | un
     );
   }
   return (
-    <Dialog title="Settings" onClose={closeWindow}>
-      <div className="window-body settings">
+    <Dialog
+      title="Settings"
+      name="settings-window"
+      sign={{ icon: KIND.settings.icon }}
+      onClose={closeWindow}
+    >
+      <div className="window-body panels">
         <Profiles onEdit={setEditing} />
-        <ThisBrowser />
+        <Appearance />
+        <BackupSection />
+        <Keys />
       </div>
     </Dialog>
   );

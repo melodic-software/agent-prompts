@@ -1,4 +1,5 @@
 import { pluralizeLines } from "../domain/ownRules.ts";
+import { Icon } from "../look/Icon.tsx";
 import { useApp } from "./AppContext.tsx";
 import { changeAndFocus, MAIN_COPY, PAGE_TITLE } from "./focus.ts";
 
@@ -9,6 +10,7 @@ export function BarNotice() {
   if (notice === "not-saved") {
     return (
       <p className="bar-notice" data-tone="danger">
+        <Icon name="warn" />
         <span>Not saved in this browser.</span>
         <button type="button" className="text-button" onClick={handleExportJson}>
           Save backup
@@ -22,6 +24,7 @@ export function BarNotice() {
   if (notice === "unreadable") {
     return (
       <p className="bar-notice" data-tone="danger">
+        <Icon name="warn" />
         <span>Your saved data could not be read. A copy of it is kept.</span>
         <button type="button" className="text-button" onClick={exportUnreadable}>
           Save that copy
@@ -34,6 +37,7 @@ export function BarNotice() {
   const settle = (answer: () => void) => () => changeAndFocus(answer, MAIN_COPY, PAGE_TITLE);
   return (
     <p className="bar-notice">
+      <Icon name="warn" />
       <span>
         Your rules have {pluralizeLines(lines)} now, before {loss.lines}.
       </span>

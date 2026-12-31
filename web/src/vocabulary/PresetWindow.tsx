@@ -4,6 +4,7 @@ import { pluralizeLists } from "../domain/effectiveSettings.ts";
 import { resolveVocabDocs } from "../domain/vocabulary.ts";
 import { useApp } from "../frame/AppContext.tsx";
 import { Dialog } from "../frame/Dialog.tsx";
+import { SIGN } from "../frame/places.ts";
 import { useDraft } from "../state/uiHooks.ts";
 
 const DRAFT = { name: "" };
@@ -26,7 +27,12 @@ export function PresetWindow() {
     else closeWindow();
   };
   return (
-    <Dialog title="Save as preset" main={{ label: "Save preset", run: save }} onClose={closeWindow}>
+    <Dialog
+      title="Save as preset"
+      sign={SIGN.presets}
+      main={{ label: "Save preset", run: save }}
+      onClose={closeWindow}
+    >
       <div className="window-body stacked-fields">
         <label htmlFor="preset-name">
           Name {isMissing ? <span className="danger">needed</span> : null}

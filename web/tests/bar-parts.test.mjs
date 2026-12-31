@@ -2,6 +2,8 @@ import assert from "node:assert/strict";
 import { describe, test } from "node:test";
 
 import { listBarParts, shortenForPhone, shortenParts } from "../src/domain/barParts.ts";
+import { signOf } from "../src/frame/partSigns.ts";
+import { KIND } from "../src/look/look.ts";
 
 const VALUES = [
   { name: "SCOPE", value: "services/orders" },
@@ -68,6 +70,19 @@ describe("the parts of the bar", () => {
         ["Your rules, 1 line", "normal", "rules-off"],
       ],
     );
+  });
+
+  test("a kind of thing has its color and icon; a warning stands above the kind", () => {
+    const own = { kind: "own-rules", included: true, lines: 3 };
+    const signs = new Map(
+      listBarParts([...PARTS, own]).map(({ id, words, tone }) => [words, signOf(id, tone)]),
+    );
+    assert.deepEqual(signs.get("Empirical grounding"), KIND.cards);
+    assert.deepEqual(signs.get("Usability, 10 terms"), KIND.vocabulary);
+    assert.deepEqual(signs.get("Your rules, 3 lines"), KIND.own);
+    assert.deepEqual(signs.get("Your rules left out"), { icon: "warn" });
+    assert.deepEqual(signs.get("Merge without asking"), { icon: "warn" });
+    assert.deepEqual(signs.get("Task: Fix the login"), {});
   });
 
   test("the short form counts what the long one names", () => {
