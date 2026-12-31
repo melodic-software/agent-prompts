@@ -14,6 +14,7 @@ import {
   estimateVocabTokens,
   extractVocabBody,
   getRelatedVocabs,
+  getSubGroupLabel,
   getVocabFamilyKey,
   resolveInspectorNavigation,
 } from "../domain/vocabulary.ts";
@@ -73,7 +74,7 @@ function RelatedItemRow(props: {
           {item.title}
         </button>
         <span className="related-item-meta">
-          {item.domain} · {item.subGroup}
+          {[item.domain, getSubGroupLabel(item)].filter(Boolean).join(" · ")}
         </span>
       </div>
       <button
@@ -208,6 +209,7 @@ function InspectorNavBar(
   const { doc, domain, navState, onBackToResults, onBackToDomains, onDrillDomain, onInspect } =
     props;
   const { prevDoc, nextDoc, backLabel } = navState;
+  const subGroup = getSubGroupLabel(doc);
   return (
     <div className="inspector-nav-bar">
       <nav className="vocab-breadcrumbs" aria-label="Breadcrumb">
@@ -224,14 +226,18 @@ function InspectorNavBar(
             <button type="button" className="crumb-btn" onClick={() => onDrillDomain(domain.slug)}>
               {domain.title}
             </button>
-            <CrumbSep />
-            <button
-              type="button"
-              className="crumb-btn"
-              onClick={() => onDrillDomain(domain.slug, doc.subGroup)}
-            >
-              {doc.subGroup}
-            </button>
+            {subGroup ? (
+              <>
+                <CrumbSep />
+                <button
+                  type="button"
+                  className="crumb-btn"
+                  onClick={() => onDrillDomain(domain.slug, subGroup)}
+                >
+                  {subGroup}
+                </button>
+              </>
+            ) : null}
           </>
         ) : null}
         <CrumbSep />
@@ -298,6 +304,7 @@ export function VocabInspector(props: VocabInspectorProps) {
   const { selectedVocabSet, relatedGraph, onInspect, onToggleSelect } = props;
 
   const familyKey = getVocabFamilyKey(doc);
+  const subGroup = getSubGroupLabel(doc);
   const selected = selectedVocabSet.has(doc.slug);
   const estTokens = useMemo(() => estimateVocabTokens([doc]), [doc]);
   const { sameDomain, crossDomain } = useMemo(
@@ -339,7 +346,7 @@ export function VocabInspector(props: VocabInspectorProps) {
                   <span className="dom-dot" />
                   {doc.domain}
                 </span>
-                <span className="scope-badge">{doc.subGroup}</span>
+                {subGroup ? <span className="scope-badge">{subGroup}</span> : null}
                 {doc.scope.map((sc) => (
                   <span key={sc} className="scope-badge">
                     {sc}

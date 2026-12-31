@@ -31,6 +31,17 @@
 - Haptic confirmation (discrete selection, impact, and notification pulses)
 - Switch vs. checkbox semantics (immediate apply vs. deferred submit)
 
+## Expert Accelerators
+
+- Shortcut key vs. access key (runs a command from anywhere vs. Alt and then letters, shown on the controls, walk through the screen)
+- Shortcut list (one key, often `?`, shows every keyboard shortcut of the page)
+- Type-ahead selection (typing the first letters jumps to the next entry in a list that begins with them)
+- Default button (the one that Enter presses; never make it a destructive one)
+- Swipe actions (a swipe on a row offers its one to three most frequent actions; keep them in a menu too)
+- Copy button (puts a value, such as an ID or a link, on the clipboard in one step and confirms it)
+- Recent items vs. favorites (the system lists what was used last vs. people mark what they want to keep at hand)
+- Customization vs. personalization (people change the interface themselves vs. the system changes it for them)
+
 ## Perceived Responsiveness
 
 - Response-time perception limits (~0.1s instant, ~1s uninterrupted flow, ~10s attention limit)

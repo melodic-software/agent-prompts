@@ -21,7 +21,7 @@
 - Go, kill, hold, recycle (the four answers a review gate can give: go on, stop for good, wait, or do the last stage again)
 - Levels of done (one author's scale of how far a feature goes for now: judgeable, integrated, shippable, or polished; work may stop at any level)
 - Incremental vs. iterative development (add pieces vs. rework existing ones; plan both)
-- Circuit breaker (timebox cap that halts runaway work for re-scoping rather than silently extending)
+- Circuit breaker (timebox that ends late work for re-scoping; in software, cuts off failing calls)
 - Scope creep / feature creep (unplanned extras keep coming in while date and budget stay; weigh each: refuse it, defer it, or pay with time, money, or a cut elsewhere)
 - Development hell (a project sits stalled before production, often for years, over money, legal, or creative trouble; set a date to move on or stop)
 - Frozen show (theater: from a set day before the opening, nothing in script, music, or stage is changed anymore; software calls it a freeze)
@@ -76,7 +76,7 @@
 - Crunch (prolonged overtime for a deadline; observational industry surveys link it to poorer self-reported outcomes, without proving causality)
 - Psychological safety (people on a team can admit a fault or ask for help without being punished for it)
 - Social loafing (people try less hard in group work than alone, above all when their own part cannot be seen)
-- Bus factor (how few unavailable people stall the project)
+- Bus factor / truck factor (how few departures stall the project)
 
 ## Review Cadence
 

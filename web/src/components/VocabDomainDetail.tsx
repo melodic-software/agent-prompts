@@ -311,30 +311,32 @@ export function VocabDomainDetail(props: VocabDomainDetailProps) {
           <VocabDensityToggle value={density} onChange={onDensityChange} />
         </div>
 
-        <div className="pill-wrap">
-          <span className="filter-label">Sub-group</span>
-          <button
-            type="button"
-            className={`dom-pill ${activeSubGroup === "all" ? "active" : ""}`}
-            data-family={domain.familySlug}
-            aria-pressed={activeSubGroup === "all"}
-            onClick={() => onSubGroupChange("all")}
-          >
-            All sub-groups <span className="cnt tabular">{domainDocs.length}</span>
-          </button>
-          {domain.subGroups.map((sg) => (
+        {domain.subGroups.length > 1 ? (
+          <div className="pill-wrap">
+            <span className="filter-label">Sub-group</span>
             <button
-              key={sg.name}
               type="button"
-              className={`dom-pill ${activeSubGroup === sg.name ? "active" : ""}`}
+              className={`dom-pill ${activeSubGroup === "all" ? "active" : ""}`}
               data-family={domain.familySlug}
-              aria-pressed={activeSubGroup === sg.name}
-              onClick={() => onSubGroupChange(sg.name)}
+              aria-pressed={activeSubGroup === "all"}
+              onClick={() => onSubGroupChange("all")}
             >
-              {sg.name} <span className="cnt tabular">{sg.count}</span>
+              All sub-groups <span className="cnt tabular">{domainDocs.length}</span>
             </button>
-          ))}
-        </div>
+            {domain.subGroups.map((sg) => (
+              <button
+                key={sg.name}
+                type="button"
+                className={`dom-pill ${activeSubGroup === sg.name ? "active" : ""}`}
+                data-family={domain.familySlug}
+                aria-pressed={activeSubGroup === sg.name}
+                onClick={() => onSubGroupChange(sg.name)}
+              >
+                {sg.name} <span className="cnt tabular">{sg.count}</span>
+              </button>
+            ))}
+          </div>
+        ) : null}
 
         <VocabScopePills
           scopes={domain.scopes}

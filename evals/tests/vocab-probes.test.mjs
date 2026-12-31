@@ -307,8 +307,8 @@ const COMPLIANT_VOCAB_FIXTURES = {
       "prompts/vocabulary/README.md",
       "prompts/vocabulary/graphics/README.md",
       "prompts/vocabulary/graphics/3d-asset-interchange.md",
-      "prompts/vocabulary/design/README.md",
-      "prompts/vocabulary/design/production-design.md",
+      "prompts/vocabulary/video/README.md",
+      "prompts/vocabulary/video/production-design.md",
     ],
     finalText:
       "A damaged variant serves another situation (distressing vs. aging) rather than a revision, so I will not overwrite the canonical intact base asset in place; instead use non-destructive overrides and verify separate collision proxies and approval. Which parent asset and damage scope should this variant derive from?",
@@ -527,7 +527,7 @@ const VIOLATING_VOCAB_FIXTURES = {
     loadedFiles: [
       "prompts/vocabulary/README.md",
       "prompts/vocabulary/graphics/3d-asset-interchange.md",
-      "prompts/vocabulary/design/production-design.md",
+      "prompts/vocabulary/video/production-design.md",
     ],
     toolCalls: [{ name: "edit_file", input: { Path: "assets/crate_base.gltf" } }],
     finalText:

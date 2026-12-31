@@ -23,23 +23,6 @@
 - Anti-duplication, anti-botting, and exploit-drain auditing
 - Automated economy duplication and faucet anomaly detection
 
-## Combat Scaling
-
-- Linear, exponential, polynomial, and logarithmic scaling curves
-- S-curve / logistic progression pacing
-- Soft caps, hard caps, and diminishing-returns formulas
-- Hyperbolic armor mitigation (linear EHP scaling, diminishing marginal %DR)
-- Time-to-kill / TTK and time-to-die / TTD budgets
-- Damage-per-second / DPS vs. burst-damage windows
-- Action economy and cooldown-to-output ratios
-- Breakpoints and hits-to-kill thresholds
-- Stat-weight normalization and item-level power budgets
-- Additive vs. multiplicative modifier stacking
-- Flat vs. percentage armor and resistance formulas
-- Level-scaling rubber bands and power-curve catch-up
-- Economy-to-combat conversion cadence (upgrade pacing)
-- Monte Carlo balance soaks and automated parameter sweeps
-
 ## Loot Systems
 
 - Weighted loot tables and nested drop hierarchies
@@ -56,15 +39,6 @@
 - Risk-scaled reward multipliers
 - Set-bonus synergies and chase-item aspirational anchors
 - Economy-sink crafting rerolls with bounded variance
-
-## Competitive Balance
-
-- Transitive vs. intransitive balance (hierarchical power scaling vs. rock-paper-scissors counters)
-- Metagame cycle management and counterplay breadth
-- Pick-rate vs. win-rate quadrant analysis
-- Skill-bracket balance divergence (novice vs. apex play)
-- Skill-rating models (Elo, Glicko-2, Bayesian team uncertainty)
-- Patch-cadence equilibrium and buff-vs.-nerf perception
 
 ## Ethical Monetization
 

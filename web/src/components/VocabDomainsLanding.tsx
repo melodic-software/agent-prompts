@@ -12,6 +12,19 @@ import { VocabDocItems } from "./VocabDocItems.tsx";
 
 const NO_SELECTION: ReadonlySet<string> = new Set();
 
+function SubGroupChips({ subGroups }: Pick<VocabDomain, "subGroups">) {
+  if (subGroups.length < 2) return null;
+  return (
+    <div className="tier-breakdown">
+      {subGroups.map(({ name, count }) => (
+        <span key={name} className="tier-chip">
+          {name} <strong className="tabular">{count}</strong>
+        </span>
+      ))}
+    </div>
+  );
+}
+
 interface VocabDomainsLandingProps {
   readonly domains: readonly VocabDomain[];
   readonly allVocabs: readonly VocabDoc[];
@@ -224,13 +237,7 @@ export function VocabDomainsLanding(props: VocabDomainsLandingProps) {
                         </span>
                       </div>
                       <p className="domain-card-desc">{domain.summary}</p>
-                      <div className="tier-breakdown">
-                        {domain.subGroups.map((sg) => (
-                          <span key={sg.name} className="tier-chip">
-                            {sg.name} <strong className="tabular">{sg.count}</strong>
-                          </span>
-                        ))}
-                      </div>
+                      <SubGroupChips subGroups={domain.subGroups} />
                       <div className="domain-card-foot">
                         <span className="domain-related-inline">
                           {adjacent.length > 0

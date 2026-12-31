@@ -7,6 +7,9 @@
 - Humanist, geometric, and neo-grotesque proportions
 - True italic vs. oblique slant (cursive glyph substitution vs. sheared roman geometry)
 - Display vs. text cuts (optical size adaptation across body and headline ranges)
+- Condensed vs. extended width (letters redrawn narrow, to fit more in a row, vs. wide; never squeeze or stretch a normal font instead)
+- Superfamily (serif, sans-serif, and other families built on one skeleton, so they pair safely)
+- System font / web-safe font (already on most devices, so nothing is downloaded; a system's own font differs between systems)
 - X-height
 - Cap height
 - Script baselines (alphabetic, ideographic, and hanging baseline alignment)
@@ -21,6 +24,7 @@
 
 - Typographic hierarchy
 - Modular type scale
+- Text styles / type ramp (named sets of size, weight, and line height, such as display, title, body, and caption; ask for a role, not a size)
 - Zoom-safe fluid type scaling (anchoring fluid `clamp()` slopes in root-relative units for 200% zoom)
 - Font-relative typographic units (`cap`, `ex`, `ch`, `ic`, `lh`, `rlh`; `ic` for CJK measure)
 - Font pairing (role contrast with structural harmony)
@@ -40,6 +44,7 @@
 - Optical margin alignment and hanging punctuation (overhanging quotes, hyphens, and curved glyphs)
 - Typographic punctuation (curly quotes, en-dash, em-dash, prime marks)
 - Ligatures (standard `liga`, contextual alternates `calt`, discretionary `dlig`; disabled in code and wide tracking)
+- All-caps setting (for short labels and titles only, with extra letter spacing at small sizes; longer text in capitals is hard to read)
 - True small caps (OpenType `smcp` and `c2sc` over faux-scaled capitals)
 - OpenType glyph alternates and positional forms (stylistic sets, slashed zero, true fractions, superscripts, case-sensitive punctuation)
 - Font synthesis suppression (disabling faux bold, faux italic, and faux small caps)
@@ -47,6 +52,8 @@
 - Orphans, widows, and runts
 - Rivers and rag balance
 - Hyphenation and justification (word/prefix/suffix minimums and consecutive-hyphen ladder caps)
+- Hanging indent (the first line starts further left than the rest, so the first words of each list entry stand out)
+- Drop cap (a large first letter several lines tall that opens an article or a chapter; decoration for reading pages, not for tools)
 - Underline offset, thickness, and ink-skipping (descender-clearing underlines)
 
 ## Reading Resilience

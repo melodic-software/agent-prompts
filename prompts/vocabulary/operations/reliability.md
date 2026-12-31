@@ -6,7 +6,7 @@
 - Service Level Objectives / SLOs
 - Service Level Agreements / SLAs
 - Error budgets and error-budget policies
-- Multi-window multi-burn-rate alerting
+- Error-budget burn rate (how fast a service uses up its error budget, relative to its SLO)
 - Composite availability math (serial vs. parallel dependencies)
 - Hard vs. soft dependency availability budgets
 - Availability nines and downtime budgets
@@ -22,7 +22,7 @@
 - Metastable failures
 - Gray failures (partial silent degradation)
 - Retry storms and positive feedback loops
-- Circuit breakers (closed, open, half-open)
+- Circuit breakers (closed, open, half-open: calls to a failing service are cut off; in planning, a time limit that ends a project)
 - Bulkheads (thread-pool, connection-pool, process, cell isolation)
 - Bounded queues
 - Explicit resource lifecycles
@@ -46,9 +46,9 @@
 ## Chaos Engineering
 
 - Chaos engineering and steady-state hypotheses
-- Fault injection (latency, packet loss, blackout, resource exhaustion)
+- Fault injection (latency, packet loss, blackout, resource exhaustion; into a running system)
 - Blast-radius bounding and abort switches
-- Synthetic production canary transactions
+- Synthetic production canary transactions (scripts act like a customer on a schedule; not a canary release)
 
 ## Disaster Recovery
 

@@ -38,7 +38,6 @@
 
 - Breadboarding (places, affordances, connections)
 - Fat-marker sketching
-- Style tiles and element collages
 - Prototype purpose (role for use served, look-and-feel for experience, implementation for how it works, integration for how parts fit together)
 - Horizontal vs. vertical prototypes (broad surface coverage across flows vs. deep end-to-end slice of one flow)
 - Wireframe vs. mockup vs. prototype (structure and hierarchy vs. static proposed look, not always final vs. model exploring a question—static, paper, acted, or interactive)
@@ -68,4 +67,3 @@
 - RICE and ICE scoring
 - MoSCoW triage (must, should, could, won't this time)
 - Opportunity scoring
-- Reversible two-way doors vs. irreversible one-way doors

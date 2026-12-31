@@ -67,7 +67,7 @@
 
 ## Architectural Governance
 
-- Architecture Decision Records / ADRs and architectural trade-off logs
+- Architecture Decision Records / ADRs (each holds one decision, its reasons, and its trade-offs; together they form the decision log)
 - One-way vs. two-way doors (irreversible vs. reversible decisions)
 - Vendor lock-in (leaving a tool, format, or service costs so much that its owner sets the terms; keep work in open formats and test the export early)
 - Architectural quantum

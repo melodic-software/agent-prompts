@@ -16,7 +16,6 @@
 
 ## Optical Effects
 
-- Depth of field vs. circle of confusion (how deep the sharp zone is, shrinking with a wide lens opening or a near subject, vs. the disc that each point outside it blurs into)
 - Depth of field as a scale cue (strong blur in front of and behind the subject makes a scene look like a tiny model; keep giants and wide vistas mostly sharp)
 - Bokeh (the look of out-of-focus parts, above all the discs that lights become: round or angular like the lens opening, oval with an anamorphic lens)
 - Near-field CoC tile dilation and scatter-as-gather bokeh (preventing blocky halos where out-of-focus foreground overlaps sharp backgrounds)

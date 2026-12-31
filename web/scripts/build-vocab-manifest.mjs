@@ -327,13 +327,22 @@ function parseDomainEntryRow(line, context) {
   };
 }
 
-function parseDomainReadme(domainMeta, readmeContent, helpers) {
+function listSubGroups(ungrouped, subGroups, domainSlug) {
+  if (subGroups.length === 0) return [ungrouped];
+  if (ungrouped.count === 0) return subGroups;
+  throw new Error(
+    `prompts/vocabulary/${domainSlug}/README.md lists ${ungrouped.count} file(s) above the first ### heading`,
+  );
+}
+
+export function parseDomainReadme(domainMeta, readmeContent, helpers) {
   const rawLines = readmeContent.split(/\r?\n/);
   const h1Title = helpers.firstLineTitle(rawLines) || domainMeta.title;
   const summary = helpers.parseReadmeSummary(rawLines) || domainMeta.summary;
   const entries = [];
   const subGroups = [];
-  let currentSubGroup = null;
+  const ungrouped = { name: h1Title, count: 0, tierOrder: 0 };
+  let currentSubGroup = ungrouped;
   let inPresets = false;
 
   for (const rawLine of rawLines.slice(1)) {
@@ -348,7 +357,6 @@ function parseDomainReadme(domainMeta, readmeContent, helpers) {
       subGroups.push(currentSubGroup);
       continue;
     }
-    if (!currentSubGroup) continue;
     const entry = parseDomainEntryRow(line, {
       domainSlug: domainMeta.slug,
       domainTitle: h1Title,
@@ -369,7 +377,10 @@ function parseDomainReadme(domainMeta, readmeContent, helpers) {
     title: h1Title,
     summary,
     entries,
-    subGroups: subGroups.map(({ name, count }) => ({ name, count })),
+    subGroups: listSubGroups(ungrouped, subGroups, domainMeta.slug).map(({ name, count }) => ({
+      name,
+      count,
+    })),
     presets,
   };
 }
