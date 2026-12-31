@@ -1,4 +1,3 @@
-import { keepIdentity } from "../domain/changes.ts";
 import {
   addVersion,
   isRestOfLoss,
@@ -6,7 +5,8 @@ import {
   type RulesVersion,
   settleVersions,
 } from "../domain/ownRules.ts";
-import { isRecord, saveIfPossible } from "./storage.ts";
+import { isRecord } from "./storage.ts";
+import { createStoredValue } from "./storedValue.ts";
 
 export const VERSIONS_KEY = "agent_prompts_rules_versions_v1";
 const RUN_GAP_MS = 5000;
@@ -24,41 +24,41 @@ interface RulesHistory {
   readonly makeRoom: () => boolean;
 }
 
-function readVersions(): Versions {
-  try {
-    const parsed: unknown = JSON.parse(localStorage.getItem(VERSIONS_KEY) ?? "[]");
-    if (!Array.isArray(parsed)) return [];
-    return parsed
-      .filter(isRecord)
-      .flatMap(({ text, replacedAt, settled }) =>
-        typeof text === "string" && typeof replacedAt === "number"
-          ? [{ text, replacedAt, settled: settled === true }]
-          : [],
-      );
-  } catch {
-    return [];
-  }
+function readVersions(raw: unknown): Versions {
+  if (!Array.isArray(raw)) return [];
+  return raw
+    .filter(isRecord)
+    .flatMap(({ text, replacedAt, settled }) =>
+      typeof text === "string" && typeof replacedAt === "number"
+        ? [{ text, replacedAt, settled: settled === true }]
+        : [],
+    );
 }
 
-const writeVersions = (versions: Versions): boolean => saveIfPossible(VERSIONS_KEY, versions);
+const hasText = (versions: Versions, text: string): boolean =>
+  versions.some((version) => version.text === text);
 
 export function createRulesHistory(initial: string): RulesHistory {
-  let versions = readVersions();
-  let storedCount = versions.length;
+  const stored = createStoredValue(VERSIONS_KEY, readVersions);
   let runStart = initial;
   let longest = initial;
   let lastEditAt = 0;
 
-  const isStored = () => storedCount === versions.length;
-
-  function change(next: (versions: Versions) => Versions): void {
-    const current = isStored() ? readVersions() : versions;
-    versions = next(current);
-    if (versions === current || writeVersions(versions)) storedCount = versions.length;
-    else storedCount = Math.min(current.length, versions.length - 1);
+  function keep(text: string): void {
+    const at = Date.now();
+    stored.change((versions) => addVersion(versions, text, at));
   }
 
-  const keep = (text: string) => change((list) => addVersion(list, text, Date.now()));
+  function makeRoom(): boolean {
+    const all = stored.refresh();
+    const complete = (versions: Versions) => [
+      ...versions,
+      ...all.filter(({ text }) => !hasText(versions, text)),
+    ];
+    let count = Math.min(stored.getSaved().length - 1, all.length);
+    while (count >= 0 && !stored.saveLess(all.slice(0, count), complete)) count -= 1;
+    return count >= 0;
+  }
 
   function restart(text: string): void {
     runStart = text;
@@ -66,10 +66,10 @@ export function createRulesHistory(initial: string): RulesHistory {
   }
 
   return {
-    getVersions: () => versions,
-    has: (text) => versions.some((version) => version.text === text),
+    getVersions: stored.get,
+    has: (text) => hasText(stored.get(), text),
     keep,
-    settle: () => change(settleVersions),
+    settle: () => void stored.change(settleVersions),
     restart,
     noteEdit: (before, after) => {
       if (Date.now() - lastEditAt > RUN_GAP_MS) {
@@ -78,23 +78,14 @@ export function createRulesHistory(initial: string): RulesHistory {
       }
       lastEditAt = Date.now();
       const lost = [before, runStart, longest].find(
-        (text) => mostlyGone(text, after) && !isRestOfLoss(versions, text),
+        (text) => mostlyGone(text, after) && !isRestOfLoss(stored.get(), text),
       );
       if (lost === undefined) return null;
       keep(lost);
       restart(after);
       return lost;
     },
-    refresh: () => {
-      if (!isStored()) return;
-      versions = keepIdentity(versions, readVersions());
-      storedCount = versions.length;
-    },
-    makeRoom: () => {
-      if (storedCount <= 0) return false;
-      storedCount -= 1;
-      writeVersions(versions.slice(0, storedCount));
-      return true;
-    },
+    refresh: () => void stored.refresh(),
+    makeRoom,
   };
 }

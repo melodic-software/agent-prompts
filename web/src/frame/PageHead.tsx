@@ -1,5 +1,6 @@
 import type { CSSProperties, ReactNode } from "react";
 
+import { InlineCode } from "../controls/InlineCode.tsx";
 import { href } from "../domain/addresses.ts";
 import { Cluster } from "../look/Cluster.tsx";
 import { Icon } from "../look/Icon.tsx";
@@ -40,7 +41,9 @@ export function PageHead({ title, lead, actions }: PageHeadProps) {
         )}
         <div className="head-words">
           <h1 tabIndex={-1}>{title}</h1>
-          {lead ? <p className="lead">{lead}</p> : null}
+          {lead ? (
+            <p className="lead">{typeof lead === "string" ? <InlineCode text={lead} /> : lead}</p>
+          ) : null}
         </div>
         {actions ? <div className="head-actions">{actions}</div> : null}
       </header>

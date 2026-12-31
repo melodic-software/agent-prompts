@@ -2,6 +2,7 @@ import { TAB_STARTS } from "../domain/addresses.ts";
 import { useApp } from "../frame/AppContext.tsx";
 import { stripOwnTitle } from "../state/backup.ts";
 import { OwnTextForm } from "./OwnTextForm.tsx";
+import { useLastKnown } from "./useLastKnown.ts";
 
 interface ListWindowProps {
   readonly slug?: string | undefined;
@@ -10,7 +11,7 @@ interface ListWindowProps {
 
 export function ListWindow({ slug, from }: ListWindowProps) {
   const { vocab, go } = useApp();
-  const doc = vocab.allVocabs.find((list) => list.slug === (slug ?? from));
+  const doc = useLastKnown(vocab.allVocabs.find((list) => list.slug === (slug ?? from)));
   const title = doc?.title ?? "";
   return (
     <OwnTextForm

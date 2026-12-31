@@ -1,7 +1,8 @@
 import { type CopyChoice, endSession } from "../domain/copyChoice.ts";
 import type { TickedTerms } from "../domain/types.ts";
 import type { TermsForm } from "../domain/vocabForm.ts";
-import { isRecord, nonEmptyStringArray, saveIfPossible } from "./storage.ts";
+import { isRecord, nonEmptyStringArray } from "./storage.ts";
+import { createStoredValue, watchStorage } from "./storedValue.ts";
 import {
   mapRecord,
   readList,
@@ -95,24 +96,22 @@ function readChoice(value: unknown): CopyChoice | null {
   return { kind, ...READERS[kind](value) } as CopyChoice;
 }
 
-function readEntries(): readonly CopyEntry[] {
-  try {
-    const raw: unknown = JSON.parse(localStorage.getItem(COPIES_KEY) ?? "[]");
-    return (Array.isArray(raw) ? raw : []).flatMap((entry: unknown) => {
-      if (!isRecord(entry)) return [];
-      const choice = readChoice(entry.choice);
-      const { id, at } = entry;
-      return choice && typeof id === "string" && typeof at === "number" ? [{ id, at, choice }] : [];
-    });
-  } catch {
-    return [];
-  }
+function readEntries(raw: unknown): readonly CopyEntry[] {
+  return (Array.isArray(raw) ? raw : []).flatMap((entry: unknown) => {
+    if (!isRecord(entry)) return [];
+    const choice = readChoice(entry.choice);
+    const { id, at } = entry;
+    return choice && typeof id === "string" && typeof at === "number" ? [{ id, at, choice }] : [];
+  });
 }
 
-const writeEntries = (entries: readonly CopyEntry[]) => saveIfPossible(COPIES_KEY, entries);
+const idsOf = (entries: readonly CopyEntry[]): ReadonlySet<string> =>
+  new Set(entries.map(({ id }) => id));
+const without = (entries: readonly CopyEntry[], ids: ReadonlySet<string>) =>
+  entries.filter(({ id }) => !ids.has(id));
 
 export function createCopyStore() {
-  let entries = readEntries();
+  const stored = createStoredValue(COPIES_KEY, readEntries);
   let inTab = new Map<string, CopyChoice>();
   let restorable: { entries: readonly CopyEntry[]; inTab: Map<string, CopyChoice> } | null = null;
   const listeners = new Set<() => void>();
@@ -122,9 +121,9 @@ export function createCopyStore() {
     if (raw) inTab.set(id, raw);
   }
 
-  function refresh(next: readonly CopyEntry[]) {
-    entries = next;
-    const known = new Set(entries.map(({ id }) => id));
+  function publish() {
+    const entries = stored.get();
+    const known = idsOf(entries);
     inTab = new Map([...inTab].filter(([id]) => known.has(id)));
     writeSessionJson(
       TAB_KEY,
@@ -133,7 +132,7 @@ export function createCopyStore() {
     snapshot = entries.map((entry) => ({ ...entry, choice: inTab.get(entry.id) ?? entry.choice }));
     for (const listener of listeners) listener();
   }
-  refresh(entries);
+  publish();
 
   return {
     getSnapshot: () => snapshot,
@@ -143,43 +142,39 @@ export function createCopyStore() {
         listeners.delete(listener);
       };
     },
-    connect() {
-      const onStorage = ({ key }: StorageEvent) => {
-        if (key === null || key === COPIES_KEY) refresh(readEntries());
-      };
-      window.addEventListener("storage", onStorage);
-      return () => window.removeEventListener("storage", onStorage);
-    },
+    connect: () =>
+      watchStorage([COPIES_KEY], () => {
+        stored.refresh();
+        publish();
+      }),
     add(choice: CopyChoice, kept: CopyChoice, at: number) {
       const same = JSON.stringify(choice);
-      const isSame = (entry: CopyEntry) =>
-        JSON.stringify(inTab.get(entry.id) ?? entry.choice) === same;
-      const known = readEntries();
-      const id =
-        known.find(isSame)?.id ?? `${at.toString(36)}-${Math.random().toString(36).slice(2, 8)}`;
-      const others = known.filter((entry) => !isSame(entry));
-      const next = [{ id, at, choice: endSession(kept) }, ...others].slice(0, MAX_COPIES);
+      const replaced = stored
+        .refresh()
+        .filter((entry) => JSON.stringify(inTab.get(entry.id) ?? entry.choice) === same);
+      const id = replaced[0]?.id ?? `${at.toString(36)}-${Math.random().toString(36).slice(2, 8)}`;
+      const entry = { id, at, choice: endSession(kept) };
+      const gone = idsOf([entry, ...replaced]);
       inTab.set(id, choice);
-      writeEntries(next);
-      refresh(next);
+      stored.change((entries) => [entry, ...without(entries, gone)].slice(0, MAX_COPIES));
+      publish();
     },
     clear() {
+      const entries = stored.refresh();
+      const gone = idsOf(entries);
       restorable = { entries, inTab };
-      writeEntries([]);
-      refresh([]);
+      stored.change((others) => without(others, gone));
+      publish();
     },
     restore() {
       if (!restorable) return;
-      const kept = readEntries();
-      const known = new Set(kept.map(({ id }) => id));
-      const next = [...kept, ...restorable.entries.filter(({ id }) => !known.has(id))].slice(
-        0,
-        MAX_COPIES,
-      );
-      for (const [id, choice] of restorable.inTab) inTab.set(id, choice);
+      const { entries: removed, inTab: choices } = restorable;
       restorable = null;
-      writeEntries(next);
-      refresh(next);
+      for (const [id, choice] of choices) inTab.set(id, choice);
+      stored.change((entries) =>
+        [...entries, ...without(removed, idsOf(entries))].slice(0, MAX_COPIES),
+      );
+      publish();
     },
   };
 }

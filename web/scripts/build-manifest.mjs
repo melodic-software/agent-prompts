@@ -265,8 +265,6 @@ function buildTaskPrompt(ctx, tasksRoot, slug, catMap) {
   const { sourceLabel, sourceUrl } = parseAttribution(readme);
   const catInfo = catMap.get(slug) ?? { category: "Other", slot: "Task" };
   const params = parseReadmeParams(readmeLines);
-  const outputMode = params.find((param) => param.name === "OUTPUT_MODE");
-  if (outputMode) checkOutputModes(outputMode, taxonomy.outputModes, slug);
 
   return {
     slug,
@@ -449,6 +447,10 @@ function buildManifest() {
     includeGitDates: true,
     preferEnvRepo: true,
   });
+  for (const { slug, params } of manifest.prompts) {
+    const outputMode = params.find(({ name }) => name === "OUTPUT_MODE");
+    if (outputMode) checkOutputModes(outputMode, taxonomy.outputModes, slug);
+  }
   const adapterCount = Object.keys(manifest.adapters).length;
 
   fs.mkdirSync(outDir, { recursive: true });

@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useState } from "react";
+import { useEffect } from "react";
 
 import { LEARNING, type LearningQuestion } from "../config.ts";
 import {
@@ -8,11 +8,12 @@ import {
   offerLearning,
   questionsFor,
 } from "../domain/learning.ts";
-import { applyDocumentTheme, loadPrefs, type Prefs, savePrefs } from "./storage.ts";
+import { applyDocumentTheme, PREFS_KEY, type Prefs, readPrefs } from "./storage.ts";
 import type { SayFn } from "./useMessages.ts";
+import { useStoredValue } from "./useStoredValue.ts";
 
 export function usePrefs(say: SayFn) {
-  const [prefs, setPrefs] = useState(loadPrefs);
+  const [prefs, changePrefs] = useStoredValue(PREFS_KEY, readPrefs);
   const { themeMode } = prefs;
 
   useEffect(() => {
@@ -24,15 +25,10 @@ export function usePrefs(say: SayFn) {
     return () => mql.removeEventListener("change", listener);
   }, [themeMode]);
 
-  const change = useCallback(
-    (patch: Partial<Prefs>) => {
-      const next = { ...prefs, ...patch };
-      setPrefs(next);
-      const result = savePrefs(next);
-      if (!result.ok) say(result.error, "danger");
-    },
-    [prefs, say],
-  );
+  function change(patch: Partial<Prefs>) {
+    const result = changePrefs((saved) => ({ ...saved, ...patch }));
+    if (!result.ok) say(result.error, "danger");
+  }
 
   const service = findService(LEARNING, prefs.learningService);
   const learning = {

@@ -121,6 +121,11 @@ function nameWhatStays(
   return left.length > 0 ? [{ kind: "left-on-page", what: [...new Set(left)] }] : [];
 }
 
+function addressesOf(library: CopyLibrary, settings: CopySettings): readonly string[] {
+  const ofLibrary = rawBaseUrl(library.manifest, "main").replace(/main$/, "");
+  return [ofLibrary, findProfile(library, settings)?.url.trim() ?? ""].filter(Boolean);
+}
+
 export function resolveCopy(
   library: CopyLibrary,
   settings: CopySettings,
@@ -137,7 +142,7 @@ export function resolveCopy(
   return {
     text: built.text,
     choice,
-    hasLinksToFetch: built.text.includes(rawBaseUrl(library.manifest, "main").replace(/main$/, "")),
+    hasLinksToFetch: addressesOf(library, settings).some((address) => built.text.includes(address)),
     parts: [...parts.slice(0, at), ...left, ...parts.slice(at)],
   };
 }

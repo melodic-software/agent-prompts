@@ -9,14 +9,12 @@ import {
   normalizeLocalPrompts,
   normalizeLocalVocabs,
   normalizeUniversalProfile,
-  saveIfPossible,
 } from "./storage.ts";
 
 const BACKUP_VERSION = 1;
 
-export type BackupContents = {
-  readonly [Key in Exclude<keyof BackupPayload, "version">]?: BackupPayload[Key];
-};
+export type BackupParts = Omit<BackupPayload, "version">;
+export type BackupContents = Partial<BackupParts>;
 
 export interface BackupReview {
   readonly fileName: string;
@@ -33,7 +31,7 @@ export function downloadText(name: string, text: string): void {
   URL.revokeObjectURL(url);
 }
 
-export function exportBackupJson(payload: Omit<BackupPayload, "version">): void {
+export function exportBackupJson(payload: BackupParts): void {
   downloadText(
     "agent-prompts-local-backup.json",
     JSON.stringify({ version: BACKUP_VERSION, ...payload }, null, 2),
@@ -74,19 +72,24 @@ function readContents(raw: Record<string, unknown>): BackupContents {
   };
 }
 
+export const normalizeParts = (parts: BackupParts): BackupParts => ({
+  ...parts,
+  ...readContents({ ...parts }),
+});
+
 export async function reviewBackup(file: File): Promise<BackupReview | null> {
   const contents = parseBackup(await file.text().catch(() => ""));
   return contents && { fileName: file.name, contents };
 }
 
-const LAST_BACKUP_KEY = "agent_prompts_backup_v1";
+export const LAST_BACKUP_KEY = "agent_prompts_backup_v1";
 
 export interface LastBackup {
   readonly at: number;
   readonly fingerprint: string;
 }
 
-export function takeFingerprint(payload: Omit<BackupPayload, "version">): string {
+export function takeFingerprint(payload: BackupParts): string {
   const text = JSON.stringify(readContents({ ...payload }));
   let hash = 0;
   for (let at = 0; at < text.length; at += 1) {
@@ -95,19 +98,10 @@ export function takeFingerprint(payload: Omit<BackupPayload, "version">): string
   return `${text.length}:${hash}`;
 }
 
-export function readLastBackup(): LastBackup | null {
-  try {
-    const raw: unknown = JSON.parse(localStorage.getItem(LAST_BACKUP_KEY) ?? "null");
-    if (!isRecord(raw)) return null;
-    const { at, fingerprint } = raw;
-    return typeof at === "number" && typeof fingerprint === "string" ? { at, fingerprint } : null;
-  } catch {
-    return null;
-  }
-}
-
-export function writeLastBackup(backup: LastBackup): void {
-  saveIfPossible(LAST_BACKUP_KEY, backup);
+export function readLastBackup(raw: unknown): LastBackup | null {
+  if (!isRecord(raw)) return null;
+  const { at, fingerprint } = raw;
+  return typeof at === "number" && typeof fingerprint === "string" ? { at, fingerprint } : null;
 }
 
 export function askToKeepData(): void {

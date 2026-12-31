@@ -8,9 +8,9 @@ import { resolveFlowStageSlugs } from "../src/domain/vocabulary.ts";
 import { stageLook } from "../src/look/look.ts";
 import { chooseLists, otherListCopies } from "../src/vocabulary/listCopies.ts";
 import { setupPages } from "./page-harness.mjs";
-import { findVocab, manifest } from "./support.mjs";
+import { findVocab, makeLocalVocab, manifest } from "./support.mjs";
 
-const { browser, open } = setupPages();
+const { browser, fakes, open } = setupPages();
 
 const partsOf = (html, pattern) => [...html.matchAll(pattern)].map(([, part]) => part);
 const groupsIn = (html) =>
@@ -59,13 +59,61 @@ describe("the pages of Vocabulary", () => {
     const ids = parseVocabSections(content)[0].items.map(({ id }) => id);
     const whole = chooseLists({ slugs: [slug] });
     const some = { kind: "terms", slug, ids, format: "terms" };
-    for (const main of [whole, some]) {
-      const forms = otherListCopies(app, { slugs: [slug] }, route, main);
+    for (const [main, terms] of [[whole], [some, { [slug]: ids }]]) {
+      const chosen = { slugs: [slug], ...(terms ? { terms } : {}) };
+      const forms = otherListCopies(app, chosen, route, main);
       const requests = [main, ...forms.flatMap(({ request }) => request ?? [])];
       const texts = requests.map((request) => app.copies.preview(request).text);
       assert.ok(texts.length > 5);
       assert.equal(new Set(texts).size, texts.length);
     }
+  });
+
+  test("the addresses are those of whole lists, also while only some terms are ticked", async () => {
+    const { slug, path, content } = findVocab("composition");
+    const { app } = await open("#/vocabulary");
+    const [{ id }] = parseVocabSections(content)[0].items;
+    const forms = otherListCopies(app, { slugs: [slug], terms: { [slug]: [id] } }, app.route);
+    const { request } = forms.find(({ label }) => label === "Addresses");
+    const { text } = app.copies.preview(request);
+    assert.ok(text.endsWith(`/main/${path}`), text);
+  });
+
+  test("an own list is not offered to others, and has no address", async (t) => {
+    const own = makeLocalVocab({ id: "local-mine-1", slug: "local-mine-1" });
+    fakes.localStorage.setItem("agent_prompts_state_v1", JSON.stringify({ localVocabs: [own] }));
+    t.after(() => fakes.localStorage.clear());
+    const { app } = await open("#/vocabulary");
+    const formsOf = (...slugs) => otherListCopies(app, { slugs }, app.route);
+    const textsOf = (forms) =>
+      forms.flatMap(({ request }) => (request ? app.copies.preview(request).text : []));
+    const asksToPublish = (forms) => textsOf(forms).some((text) => /pull request/.test(text));
+    const labelsOf = (forms) => forms.map(({ label }) => label);
+
+    assert.ok(asksToPublish(formsOf("usability")));
+    assert.ok(!asksToPublish(formsOf(own.slug)));
+    assert.ok(!asksToPublish(formsOf("usability", own.slug)));
+    assert.ok(!labelsOf(formsOf(own.slug)).includes("Addresses"));
+
+    const mixed = formsOf("usability", own.slug).find(({ label }) => label === "Addresses");
+    const { text } = app.copies.preview(mixed.request);
+    assert.ok(text.includes(`/main/${findVocab("usability").path}`));
+    assert.ok(text.includes("Custom term (local gloss)"));
+  });
+
+  test("a domain shows the presets that the filter of the presets finds for it", async () => {
+    const presetsOf = (html) =>
+      groupsIn(html).find(({ name }) => name === "Presets in this domain")?.lists ?? [];
+    for (const { slug } of manifest.vocabDomains) {
+      const page = await open(`#/vocabulary/domains/${slug}`);
+      const filtered = (await open(`#/vocabulary/presets?in=${slug}`)).html();
+      const names = partsOf(filtered, /<b>(.*?)<\/b>/g);
+      const shown = presetsOf(page.html());
+      assert.equal(shown.length, names.length, slug);
+      assert.deepEqual(new Set(shown), new Set(names), slug);
+    }
+    const design = (await open("#/vocabulary/domains/design")).html();
+    assert.ok(presetsOf(design).includes("UI Visual Polish"));
   });
 
   test("ticked terms become what the bar copies", async () => {

@@ -155,6 +155,7 @@ export function useProfilesState(options: {
   }
 
   function saveProfile(updated: Profile, options: { readonly use?: boolean } = {}) {
+    if (updated.optInDeploy) return;
     const switches = options.use === true && updated.id !== activeProfile.id;
     const label = `Saved profile “${updated.name}”`;
     store.step(switches ? `${label}. ${describeSwitch(updated.name)}` : label, () => {
@@ -164,8 +165,9 @@ export function useProfilesState(options: {
   }
 
   function deleteProfile(profileId: string) {
-    const name = customProfiles.find((p) => p.id === profileId)?.name ?? "";
-    store.step(`Deleted profile “${name}”`, () => {
+    const profile = customProfiles.find((p) => p.id === profileId);
+    if (!profile) return;
+    store.step(`Deleted profile “${profile.name}”`, () => {
       store.set("customProfiles", (prev) => prev.filter((p) => p.id !== profileId));
       if (activeProfileId === profileId) store.set("activeProfileId", "universal");
     });

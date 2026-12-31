@@ -73,9 +73,12 @@ export const flowStageId = (order: number): string => `stage-${order}`;
 const isOwnFilter = ({ domain, scope }: ListFilter): boolean =>
   domain === OWN_DOMAIN || (scope !== undefined && !CANONICAL_VOCAB_SCOPES.includes(scope));
 
+type Query = Readonly<Record<string, string | number | boolean | null | undefined>>;
+
 const readQuery = (query = ""): Query => Object.fromEntries(new URLSearchParams(query));
 
-type Query = Readonly<Record<string, string | number | boolean | null | undefined>>;
+const asksForOwn = (view = ""): boolean =>
+  (new URLSearchParams(view).get("in") ?? "").split(",").includes(OWN_DOMAIN);
 
 function withQuery(path: string, query: Query, sel: readonly string[]): string {
   const parts = Object.entries(query).flatMap(([key, value]) => {
@@ -151,6 +154,7 @@ export function buildShareUrl(
 export function canBeShared(route: AppRoute): boolean {
   if (route.kind === "own-rules") return false;
   if (route.kind === "vocab-lists") return !isOwnFilter(route.filter ?? {});
+  if (route.kind === "vocab-presets") return !asksForOwn(route.view);
   if (route.kind === "prompt" || route.kind === "vocab-list") return !isLocalSlug(route.slug);
   return !(route.kind === "vocab-preset" && isOwnPresetId(route.presetId));
 }

@@ -76,6 +76,10 @@
         "backlog": {
           "enum": ["audit-and-plan", "end-to-end-waves"],
           "description": "The EXECUTION_MODE of tasks/execute-vocabulary-backlog. Only a purpose with one is offered for an assignment."
+        },
+        "libraryOnly": {
+          "const": true,
+          "description": "Set it where the agent may publish the list. The purpose is then not offered while an own list goes along."
         }
       }
     }

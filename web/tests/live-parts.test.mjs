@@ -1,19 +1,21 @@
 import assert from "node:assert/strict";
 import { afterEach, beforeEach, describe, test } from "node:test";
 
-import { createDefaultUniversalProfile } from "../src/domain/sources.ts";
+import { createDefaultUniversalProfile, createNewProfile } from "../src/domain/sources.ts";
 import { act } from "./hook-harness.mjs";
 import { setupLiveParts } from "./live-part.mjs";
 
 const STATE_KEY = "agent_prompts_state_v1";
 const OLD = "- Tell me first what you will do.\n- Give each agent its own worktree.";
 const NEW = "- Write the tests first.\n- Never push to the main branch.";
+const OWN = { existingSlug: null, title: "Mine", summary: "", body: "- one" };
 const KEEP_NEW = "Keep only the new one";
 
 const { fakes, open, close } = setupLiveParts();
 beforeEach(() => fakes.localStorage.clear());
 afterEach(close);
 
+const saveState = (state) => fakes.localStorage.setItem(STATE_KEY, JSON.stringify(state));
 const openSettings = (change) => open("windows/SettingsWindow.tsx", "SettingsWindow", { change });
 
 describe("the note about a text pasted behind the old one", () => {
@@ -51,6 +53,19 @@ describe("the note about a text pasted behind the old one", () => {
     assert.match(page.app.cards.temporaryRules, /other tab/);
     assert.ok(!page.names("button").includes(KEEP_NEW));
   });
+});
+
+test("earlier texts kept at the same moment are separate rows", async (t) => {
+  const said = t.mock.method(console, "error", () => {});
+  const versions = [OLD, NEW].map((text) => ({ text, replacedAt: 5000, settled: true }));
+  const page = await open("reading/EarlierTexts.tsx", "EarlierTexts", {
+    change: (app) => ({
+      ...app,
+      cards: { ...app.cards, ownRules: { ...app.cards.ownRules, versions } },
+    }),
+  });
+  assert.equal(page.names("li").length, 2);
+  assert.equal(said.mock.callCount(), 0);
 });
 
 describe("profiles in Settings", () => {
@@ -96,14 +111,70 @@ describe("profiles in Settings", () => {
   });
 });
 
+describe("the form of a profile", () => {
+  async function openForm() {
+    saveState({ customProfiles: [{ id: "custom-1", name: "Mine" }] });
+    const page = await openSettings();
+    await page.press("Edit Mine");
+    await page.change(({ drafts }) => drafts.write("profile:custom-1", { body: "- Typed" }));
+    return page;
+  }
+
+  test("Duplicate takes what the form shows", async () => {
+    const page = await openForm();
+    await page.press("Duplicate");
+    assert.deepEqual(
+      page.app.customProfiles.map(({ name, body }) => [name, body]),
+      [
+        ["Mine", ""],
+        ["Mine (copy)", "- Typed"],
+      ],
+    );
+    assert.deepEqual(page.app.drafts.values, {});
+  });
+
+  test("stays open with the typed text when another tab deletes the profile", async () => {
+    const page = await openForm();
+    saveState({ customProfiles: [] });
+    await act(() =>
+      fakes.window.dispatchEvent(Object.assign(new Event("storage"), { key: STATE_KEY })),
+    );
+    assert.deepEqual(page.app.customProfiles, []);
+    await page.press("Save and use");
+    assert.deepEqual(
+      page.app.customProfiles.map(({ id, name, body }) => [id, name, body]),
+      [["custom-1", "Mine", "- Typed"]],
+    );
+  });
+
+  test("is not offered under your rules for the profile of the organization", async () => {
+    const activeProfile = {
+      ...createDefaultUniversalProfile(),
+      id: "deploy-org-opt-in",
+      name: "Acme",
+      body: "- Theirs",
+      builtin: false,
+      optInDeploy: true,
+    };
+    const page = await open("reading/YourRulesPage.tsx", "YourRulesPage", {
+      hash: "#/rules/own",
+      change: (app) => ({ ...app, activeProfile }),
+    });
+    assert.ok(page.names("p").some((words) => words.includes("Acme adds 1 line")));
+    assert.ok(!page.names("button").includes("Edit them"));
+  });
+});
+
 describe("the review before a restore", () => {
   const universal = createDefaultUniversalProfile();
-  async function review(contents) {
+  async function reviewAll(contents) {
     const page = await open("windows/BackupSection.tsx", "BackupSection");
     const text = JSON.stringify({ version: 1, ...contents });
     await page.chooseFile(new File([text], "backup.json"));
-    return page.rows().find(([name]) => name === "Universal profile");
+    return page.rows().slice(1);
   }
+  const rowOf = (rows, wanted) => rows.find(([name]) => name === wanted);
+  const review = async (contents) => rowOf(await reviewAll(contents), "Universal profile");
   const CASES = [
     ["nothing about it", {}, "stays"],
     ["the same settings", { universalProfile: universal }, "As the prompt says"],
@@ -132,4 +203,54 @@ describe("the review before a restore", () => {
       ]);
     });
   }
+
+  const CUSTOM = { id: "custom-1", name: "Mine", body: "- a\n- b" };
+
+  test("shows each profile that changes, is new or goes away", async () => {
+    saveState({ customProfiles: [CUSTOM, { id: "custom-2", name: "Old" }] });
+    const rows = await reviewAll({
+      customProfiles: [
+        { ...CUSTOM, deliveryMode: "end-to-end", body: "- a\n- evil", url: "https://x.test/r.md" },
+        { id: "custom-3", name: "New", defaultScope: "src/" },
+      ],
+    });
+    assert.deepEqual(rowOf(rows, "Profiles"), ["Profiles", "2", "2, 2 new or changed"]);
+    assert.deepEqual(rowOf(rows, "Profile “Mine”"), [
+      "Profile “Mine”",
+      "Ask before merge, 2 lines of rules",
+      "Merge without asking, 2 lines of other rules, more rules from https://x.test/r.md",
+    ]);
+    assert.deepEqual(rowOf(rows, "Profile “Old”"), [
+      "Profile “Old”",
+      "Ask before merge",
+      "removed",
+    ]);
+    assert.deepEqual(rowOf(rows, "Profile “New”"), [
+      "Profile “New”",
+      "none",
+      "Ask before merge, other settings",
+    ]);
+  });
+
+  test("says when a text of the same length is another one", async () => {
+    saveState({ temporaryRules: "- a", pinned: ["review-code"] });
+    const rows = await reviewAll({ temporaryRules: "- b", pinned: ["audit-dependencies"] });
+    assert.deepEqual(rowOf(rows, "Your rules"), ["Your rules", "1 line", "1 line, other text"]);
+    assert.deepEqual(rowOf(rows, "Pins"), ["Pins", "1", "1, 1 new or changed"]);
+  });
+
+  test("shows no change for a file with what is here", async () => {
+    const page = await open("windows/BackupSection.tsx", "BackupSection");
+    await page.change((app) => {
+      app.saveProfile(createNewProfile());
+      app.saveLocalPrompt({ ...OWN, category: "Own", slot: "Task", from: null });
+      const list = app.vocab.saveLocalVocab({ ...OWN, cluster: "Custom" });
+      app.vocab.saveCustomPreset("Pack", [list]);
+    });
+    const text = JSON.stringify({ version: 1, ...page.app.savedParts });
+    await page.chooseFile(new File([text], "backup.json"));
+    const rows = page.rows().slice(1);
+    assert.equal(rows.length, 7);
+    for (const [name, now, after] of rows) assert.equal(after, now, name);
+  });
 });

@@ -59,7 +59,8 @@ export function ProfileForm({ profile, isNew, onBack }: ProfileFormProps) {
               type="button"
               className="text-button"
               onClick={() => {
-                duplicateProfile(profile);
+                duplicateProfile({ ...fields, name: fields.name.trim() || profile.name });
+                clear();
                 onBack();
               }}
             >

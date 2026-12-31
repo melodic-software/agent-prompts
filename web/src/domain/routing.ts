@@ -23,7 +23,16 @@ export interface Shelf {
 }
 
 export interface MissingThing {
-  readonly what: "prompt" | "card" | "rule" | "guide" | "list" | "preset" | "flow" | "page";
+  readonly what:
+    | "prompt"
+    | "card"
+    | "rule"
+    | "guide"
+    | "domain"
+    | "list"
+    | "preset"
+    | "flow"
+    | "page";
   readonly name: string;
 }
 
@@ -43,6 +52,7 @@ export const KINDS_OF_MISSING: Readonly<Record<MissingThing["what"], readonly Se
   card: ["card"],
   rule: ["rule"],
   guide: ["guide"],
+  domain: [],
   list: ["vocabulary"],
   preset: ["preset"],
   flow: ["flow"],
@@ -217,6 +227,14 @@ function findDomainOrList(rest: readonly string[], context: Context): Found {
   };
 }
 
+function findDomain(rest: readonly string[], context: Context): Found {
+  if (rest.length === 0) return { route: TAB_STARTS.vocabulary };
+  const found = findDomainOrList(rest, context);
+  return found.missing && rest.length === 1
+    ? notFound("domain", rest, TAB_STARTS.vocabulary)
+    : found;
+}
+
 function findVocabulary(rest: readonly string[], context: Context): Found {
   const [sub, ...tail] = rest;
   switch (sub) {
@@ -227,7 +245,7 @@ function findVocabulary(rest: readonly string[], context: Context): Found {
     case "presets":
       return findPresets(tail, context);
     case "domains":
-      return tail.length > 0 ? findDomainOrList(tail, context) : { route: TAB_STARTS.vocabulary };
+      return findDomain(tail, context);
     case "lists": {
       if (tail.length > 0) return findDomainOrList(tail, context);
       const filter = readListFilter(context);

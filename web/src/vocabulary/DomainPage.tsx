@@ -1,5 +1,6 @@
 import type { AppRoute } from "../domain/addresses.ts";
 import type { VocabDoc } from "../domain/types.ts";
+import { presetMatchesDomain } from "../domain/vocabulary.ts";
 import { useApp } from "../frame/AppContext.tsx";
 import { PageHead } from "../frame/PageHead.tsx";
 import { SIGN } from "../frame/places.ts";
@@ -9,6 +10,8 @@ import { ListGroup } from "./ListGroup.tsx";
 import { AllOfThem, ListRows, ListsBar, PresetRows } from "./ListRows.tsx";
 
 type DomainRoute = Extract<AppRoute, { readonly kind: "vocab-domain" }>;
+
+const LIST_BY_SLUG = new Map(manifest.vocabularies.map((doc) => [doc.slug, doc]));
 
 const byTitle = (a: VocabDoc, b: VocabDoc) => a.title.localeCompare(b.title, "en");
 
@@ -20,7 +23,9 @@ export function DomainPage({ route }: { readonly route: DomainRoute }) {
   const { hue } = domainLook(slug);
   const docs = manifest.vocabularies.filter(({ domainSlug }) => domainSlug === slug);
   const groups = [...new Set(docs.map(({ subGroup }) => subGroup))];
-  const presets = vocab.allVocabPresets.filter(({ domainSlug }) => domainSlug === slug);
+  const presets = vocab.allVocabPresets.filter((preset) =>
+    presetMatchesDomain(preset, slug, LIST_BY_SLUG),
+  );
   return (
     <>
       <PageHead

@@ -1,3 +1,4 @@
+import { searchKey, searchWords } from "./filter.ts";
 import type { VocabDoc, VocabFlow, VocabFlowStage } from "./types.ts";
 import { LEGACY_VOCAB_SLUG_ALIASES } from "./vocabGraph.ts";
 import { splitTermGloss } from "./vocabSections.ts";
@@ -13,44 +14,34 @@ export {
   presetMatchesDomain,
 } from "./vocabGraph.ts";
 
-export function extractVocabBody(rawMd: string, headingShift = 2): string {
-  const lines = rawMd.replaceAll("\r\n", "\n").split("\n");
+export const isSameName = (a: string, b: string): boolean =>
+  searchKey(searchWords(a)) === searchKey(searchWords(b));
+
+const LEVEL_OF_LIST = 3;
+
+function placeHeading(marks: string, text: string, title: string): readonly string[] {
+  const isTitle = marks.length === 1 && isSameName(text, title);
+  const level = Math.max(LEVEL_OF_LIST + 1, Math.min(6, marks.length + LEVEL_OF_LIST - 1));
+  return isTitle ? [] : [`${"#".repeat(level)} ${text}`];
+}
+
+export function extractVocabBody(content: string, title: string): string {
   const out: string[] = [];
-  let strippedH1 = false;
-  let skippingContents = false;
-
-  for (const line of lines) {
-    if (!strippedH1 && /^#\s+/.test(line)) {
-      strippedH1 = true;
-      continue;
-    }
-    if (/^##\s+Contents\s*$/i.test(line.trim())) {
-      skippingContents = true;
-      continue;
-    }
-    if (skippingContents) {
-      if (/^##\s+/.test(line)) {
-        skippingContents = false;
-      } else {
-        continue;
-      }
-    }
-    const headingMatch = /^(#{2,6})\s+(.+)$/.exec(line);
-    if (headingMatch?.[1] && headingMatch[2]) {
-      const nextLevel = Math.min(6, headingMatch[1].length + headingShift);
-      out.push(`${"#".repeat(nextLevel)} ${headingMatch[2]}`);
-      continue;
-    }
-    out.push(line);
+  let isCode = false;
+  let isContents = false;
+  for (const line of content.replaceAll("\r\n", "\n").split("\n")) {
+    if (/^\s*(```|~~~)/.test(line)) isCode = !isCode;
+    const [, marks = "", text = ""] = (!isCode && /^(#{1,6})\s+(.+)$/.exec(line)) || [];
+    if (marks && marks.length < 3) isContents = /^##\s+Contents\s*$/i.test(line);
+    if (!isContents) out.push(...(marks ? placeHeading(marks, text, title) : [line]));
   }
-
   return out.join("\n").trim();
 }
 
 function renderVocabBlocks(docs: readonly VocabDoc[]): string {
   return docs
     .map((doc) => {
-      const body = extractVocabBody(doc.content);
+      const body = extractVocabBody(doc.content, doc.title);
       return body ? `### ${doc.title}\n\n${body}` : `### ${doc.title}`;
     })
     .join("\n\n");

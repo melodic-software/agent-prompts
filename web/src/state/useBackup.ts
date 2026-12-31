@@ -1,22 +1,24 @@
 import { useMemo, useState } from "react";
 
-import type { BackupPayload, Profile, Work } from "../domain/types.ts";
+import type { Profile, Work } from "../domain/types.ts";
 import {
   askToKeepData,
   type BackupContents,
+  type BackupParts,
   type BackupReview,
   downloadText,
   exportBackupJson,
+  LAST_BACKUP_KEY,
   readLastBackup,
   reviewBackup,
   takeFingerprint,
-  writeLastBackup,
 } from "./backup.ts";
 import { readUnreadableState } from "./storage.ts";
 import type { SayFn } from "./useMessages.ts";
+import { useStoredValue } from "./useStoredValue.ts";
 import type { Session } from "./useWork.ts";
 
-function usePayload(work: Work): Omit<BackupPayload, "version"> {
+function usePayload(work: Work): BackupParts {
   const { universalProfile, customProfiles, localPrompts, localVocabs } = work;
   const { customVocabPresets, pinned, temporaryRules } = work;
   return useMemo(
@@ -50,15 +52,14 @@ interface BackupOptions {
 export function useBackup({ session, activeProfileId, say }: BackupOptions) {
   const { store, work } = session;
   const payload = usePayload(work);
-  const [last, setLast] = useState(readLastBackup);
+  const [last, changeLast] = useStoredValue(LAST_BACKUP_KEY, readLastBackup);
   const [isUnreadableSaved, setUnreadableSaved] = useState(false);
 
   function handleExportJson() {
     exportBackupJson(payload);
     askToKeepData();
     const backup = { at: Date.now(), fingerprint: takeFingerprint(payload) };
-    writeLastBackup(backup);
-    setLast(backup);
+    changeLast(() => backup);
     say("Saved a backup file");
   }
 
@@ -99,6 +100,7 @@ export function useBackup({ session, activeProfileId, say }: BackupOptions) {
   }
 
   return {
+    savedParts: payload,
     handleExportJson,
     lastBackup,
     reviewImport,

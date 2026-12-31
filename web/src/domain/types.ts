@@ -135,7 +135,6 @@ interface VocabFlowModifier {
 export interface VocabFlowStage {
   readonly order: number;
   readonly name: string;
-  readonly isPrevis: boolean;
   readonly goal: string;
   readonly roles: readonly string[];
   readonly slugs: readonly string[];

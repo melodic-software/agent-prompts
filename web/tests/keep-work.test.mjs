@@ -297,6 +297,45 @@ describe("keeping work", () => {
       assert.equal(a.current.undoOffer, null);
     });
 
+    function limitTab(t, isBlocked) {
+      const { setItem } = fakes.sessionStorage;
+      fakes.sessionStorage.setItem = (key, value) => {
+        if (isBlocked(key, value)) throw new Error("full");
+        setItem(key, value);
+      };
+      t.after(() => {
+        fakes.sessionStorage.setItem = setItem;
+      });
+    }
+
+    test("it works when the browser cannot keep the steps", async (t) => {
+      save({ pinned: [] });
+      const a = await openTab();
+      limitTab(t, () => true);
+      await act(() => a.current.togglePin(TASK));
+      assert.equal(a.current.undoOffer.label.startsWith("Pinned"), true);
+      await act(() => a.current.undoLastStep());
+      assert.deepEqual([...a.current.pinned], []);
+    });
+
+    test("old steps make room for the choices of the tab", async (t) => {
+      const sizes = new Map();
+      const a = await openTab();
+      limitTab(t, (key, value) => {
+        const others = [...sizes].filter(([name]) => name !== key).map(([, size]) => size);
+        const total = others.reduce((sum, size) => sum + size, value.length);
+        if (total > 4000) return true;
+        sizes.set(key, value.length);
+        return false;
+      });
+      for (const count of [40, 41]) {
+        await act(() => a.current.cards.ownRules.restore({ text: lines(count) }));
+      }
+      await act(() => a.current.drafts.write("prompt:new", { text: lines(60) }));
+      const b = await reloadTab();
+      assert.equal(b.current.drafts.values["prompt:new"]?.text, lines(60));
+    });
+
     test("dismissing ends the offer and not the history", async () => {
       const a = await openTab();
       await act(() => a.current.cards.toggleSelect(CARD_A));
@@ -460,6 +499,50 @@ describe("keeping work", () => {
       await act(() => a.current.cards.setTemporaryRules("the current text"));
       assert.equal(a.current.saving.state, "saved");
       assert.equal(stored().temporaryRules, "the current text");
+      assert.equal(a.current.cards.ownRules.versions.length, 2);
+    });
+
+    test("a change that is taken back leaves nothing unsaved", async (t) => {
+      save({ pinned: [] });
+      const a = await openTab();
+      failWrites(t, (key) => key === STATE_KEY);
+      await act(() => a.current.togglePin(TASK));
+      assert.equal(a.current.notice, "not-saved");
+      await act(() => a.current.undoLastStep());
+      assert.equal(a.current.saving.state, "saved");
+      assert.equal(a.current.notice, null);
+      const leave = new Event("beforeunload", { cancelable: true });
+      fakes.window.dispatchEvent(leave);
+      assert.equal(leave.defaultPrevented, false);
+    });
+
+    test("a retry keeps what another tab saved in the meantime", async (t) => {
+      save({ pinned: [] });
+      const a = await openTab();
+      const recover = failWrites(t, (key) => key === STATE_KEY);
+      await act(() => a.current.togglePin(TASK));
+      recover();
+      save({ pinned: [], temporaryRules: "from the other tab" });
+      await act(() => a.current.retrySave());
+      assert.equal(stored().temporaryRules, "from the other tab");
+      assert.deepEqual(stored().pinned, [TASK]);
+    });
+
+    test("an earlier text that could not be saved stays in the tab", async (t) => {
+      t.mock.timers.enable({ apis: ["setTimeout", "Date"], now: 1_000_000 });
+      const key = "agent_prompts_rules_versions_v1";
+      save({ temporaryRules: RULES });
+      const a = await openTab();
+      failWrites(t, (blocked) => blocked === key);
+      await act(() => a.current.cards.setTemporaryRules(""));
+      await act(() => a.current.cards.ownRules.keepCurrent());
+      await act(() => a.current.cards.ownRules.keepCurrent());
+      t.mock.timers.tick(1000);
+      await tellTabs(key);
+      assert.deepEqual(
+        a.current.cards.ownRules.versions.map(({ text }) => text),
+        [RULES],
+      );
     });
 
     test("data that cannot be read is offered as a file, without the name of its storage key", async (t) => {

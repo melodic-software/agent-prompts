@@ -4,6 +4,7 @@ import { canBeShared } from "../domain/addresses.ts";
 import type { ListsChoice, TermsChoice } from "../domain/copyChoice.ts";
 import type { TickedTerms } from "../domain/types.ts";
 import type { ListFormat } from "../domain/vocabForm.ts";
+import { isRepoVocab, resolveVocabDocs } from "../domain/vocabulary.ts";
 import type { App } from "../frame/AppContext.tsx";
 import type { CopyAs } from "../frame/CopyAsMenu.tsx";
 
@@ -25,14 +26,26 @@ export function listsThatAreOn({ lists }: App): ChosenLists {
 
 const OTHER_PURPOSES = PURPOSES.purposes.filter(({ id }) => id !== PURPOSES.default);
 
+function offerAddresses(slugs: readonly string[], isAllLibrary: boolean): CopyAs {
+  const request = chooseLists({ slugs }, "urls");
+  return {
+    label: "Addresses",
+    about: "The agent loads the lists with their explanations; it needs internet.",
+    request: isAllLibrary ? request : { ...request, explained: true },
+  };
+}
+
 export function otherListCopies(
   app: App,
   chosen: ChosenLists,
   route: AppRoute,
   main: ListsChoice | TermsChoice = chooseLists(chosen),
 ): readonly CopyAs[] {
+  const docs = resolveVocabDocs(app.vocab.allVocabs, chosen.slugs);
+  const isAllLibrary = docs.every(isRepoVocab);
+  const purposes = OTHER_PURPOSES.filter(({ libraryOnly }) => isAllLibrary || !libraryOnly);
   return [
-    ...OTHER_PURPOSES.map(({ id, label, about }) => ({
+    ...purposes.map(({ id, label, about }) => ({
       label,
       about,
       request: { ...main, purpose: id },
@@ -57,11 +70,7 @@ export function otherListCopies(
       about: "Each term with a box to tick.",
       request: { ...main, format: "checklist" },
     },
-    {
-      label: "Addresses",
-      about: "The agent loads the lists with their explanations; it needs internet.",
-      request: chooseLists(chosen, "urls"),
-    },
+    ...(docs.some(isRepoVocab) ? [offerAddresses(chosen.slugs, isAllLibrary)] : []),
     ...(canBeShared(route)
       ? [
           {

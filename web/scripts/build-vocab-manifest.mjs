@@ -142,7 +142,7 @@ function parseFlowStageRow(line) {
   const linkedRefs = extractLinkedSliceRefs(cols[3]);
   const exitGate = cols[4];
   if (!name || slugs.length === 0) return null;
-  return { order, name, isPrevis: order === 1, goal, roles, slugs, exitGate, linkedRefs };
+  return { order, name, goal, roles, slugs, exitGate, linkedRefs };
 }
 
 function finalizeParsedFlow(draft) {

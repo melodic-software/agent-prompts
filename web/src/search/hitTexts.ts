@@ -2,11 +2,12 @@ import type { SearchHit } from "../domain/search.ts";
 import type { SearchItem, SearchKind } from "../domain/searchIndex.ts";
 import { GENERAL_SLUG } from "../domain/sources.ts";
 import { parseVocabSections } from "../domain/vocabSections.ts";
-import { resolveVocabDocs } from "../domain/vocabulary.ts";
+import { isSameName, resolveVocabDocs } from "../domain/vocabulary.ts";
 import type { App } from "../frame/AppContext.tsx";
 import { manifest } from "../library.ts";
 
 const PREVIEW_LINES = 40;
+const FIRST_HEADING = /^# (.*)\n+/;
 const CONTENTS = /^## Contents\n[\s\S]*?(?=^## )/m;
 
 type Things = Pick<App, "allPrompts" | "allProfiles" | "cards" | "vocab">;
@@ -67,11 +68,13 @@ export const summaryOf = (item: SearchItem, things: Things): string =>
 export function previewOf({ item, passages }: SearchHit, things: Things): string {
   const body = (BODIES[item.kind](item, things) ?? "")
     .replaceAll("\r\n", "\n")
-    .replace(/^# .*\n+/, "")
+    .replace(FIRST_HEADING, (line, heading: string) =>
+      item.own && !isSameName(heading, item.name) ? line : "",
+    )
     .replace(CONTENTS, "");
   const lines = body.split("\n");
   const title = passages[0]?.section?.title;
-  const at = lines.findIndex((line) => /^#+ /.test(line) && line.replace(/^#+ /, "") === title);
+  const at = lines.findIndex((line) => title && /^#+ /.test(line) && isSameName(line, title));
   const start = Math.max(0, at);
   return lines.slice(start, start + PREVIEW_LINES).join("\n");
 }

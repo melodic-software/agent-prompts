@@ -48,6 +48,25 @@ describe("the fields of a prompt", () => {
     );
   });
 
+  test("the output mode offers only what a chosen read only allows, and says so", async () => {
+    const slug = "rethink-project";
+    const page = await open(`#/prompts/${slug}`);
+    const field = () => fieldOf(page, "OUTPUT_MODE");
+    const blocked = () =>
+      [...field().matchAll(/<option([^>]*)>([^<]*)</g)]
+        .filter(([, attributes]) => attributes.includes("disabled"))
+        .map(([, , words]) => words);
+    assert.deepEqual(blocked(), []);
+    await page.change((app) => app.setParam(slug, "OUTPUT_MODE", "diagnose-only"));
+    assert.deepEqual(blocked(), []);
+    await page.change((app) => app.setPermission(slug, "read-only"));
+    assert.deepEqual(blocked(), ["diagnose-then-apply", "apply"]);
+    assert.match(field(), /aria-describedby="value-OUTPUT_MODE-hint"/);
+    assert.match(field(), /<small id="value-OUTPUT_MODE-hint">Read only is set above\.</);
+    await page.change((app) => app.setPermission(slug, "ask-before-merge"));
+    assert.deepEqual(blocked(), []);
+  });
+
   test("an empty field of an own prompt is marked where the bar says that it is missing", async () => {
     const page = await openOwnPrompt();
     assert.match(page.bar(), /Name is missing/);

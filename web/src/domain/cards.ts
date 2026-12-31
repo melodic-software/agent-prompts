@@ -26,19 +26,11 @@ interface CardStageGroup {
   readonly cards: readonly PromptCard[];
 }
 
-export function groupCardsByStage(
-  cards: readonly PromptCard[],
-  stages: readonly CardStage[] = ALL_CARD_STAGES,
-): readonly CardStageGroup[] {
-  return stages
-    .map((stage) => ({
-      stage,
-      cards: cards
-        .filter((card) => card.stage === stage)
-        .sort((a, b) => a.catalogOrder - b.catalogOrder),
-    }))
-    .filter((group) => group.cards.length > 0);
-}
+export const groupCardsByStage = (cards: readonly PromptCard[]): readonly CardStageGroup[] =>
+  ALL_CARD_STAGES.map((stage) => ({
+    stage,
+    cards: cards.filter((card) => card.stage === stage),
+  })).filter((group) => group.cards.length > 0);
 
 export const pluralizeCards = (count: number): string => `${count} card${count === 1 ? "" : "s"}`;
 

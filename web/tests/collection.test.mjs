@@ -207,9 +207,22 @@ describe("filters", () => {
   test("a preset is found by the domain of each of its lists and as one across domains", () => {
     const preset = manifest.vocabPresets.find(({ domainSlug }) => domainSlug === null);
     for (const slug of [...preset.slugs.map((slug) => findVocab(slug).domainSlug), "across"]) {
-      const shown = shownIn(show("presets", { filters: { domain: [slug] } }));
-      assert.ok(shown.some((entry) => entry.preset === preset || entry.preset.id === preset.id));
+      const result = show("presets", { filters: { in: [slug] } });
+      assert.ok(result.isNarrowed && result.count < manifest.vocabPresets.length, slug);
+      assert.ok(
+        shownIn(result).some((entry) => entry.preset.id === preset.id),
+        slug,
+      );
     }
+    const [{ slug: stranger }] = manifest.vocabDomains.filter(
+      ({ slug }) => !preset.slugs.some((list) => findVocab(list).domainSlug === slug),
+    );
+    const others = shownIn(show("presets", { filters: { in: [stranger] } }));
+    assert.ok(others.every((entry) => entry.preset.id !== preset.id));
+  });
+
+  test("a filter that the collection does not have is refused", () => {
+    assert.throws(() => show("presets", { filters: { domain: ["ux"] } }), /No such filter: domain/);
   });
 
   test("a value that nothing has shows nothing and says so", () => {

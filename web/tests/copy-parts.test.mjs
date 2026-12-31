@@ -180,6 +180,20 @@ describe("the parts of a copied prompt", () => {
     assert.match(sentence(fromPage(GENERAL, { ownRulesOn: false })), /Your rules left out$/);
   });
 
+  test("a copy that names the address of a profile has something to fetch", () => {
+    const url = "https://example.com/team.md";
+    const lib = { ...library, profiles: [universal, { ...custom, url }] };
+    const state = {
+      activeProfileId: custom.id,
+      attachedVocabs: [],
+      promptSettings: { [GENERAL]: { ...EMPTY_PROMPT_SETTINGS, outputMode: "inline" } },
+    };
+    const copy = fromPage(GENERAL, state, lib);
+    assert.ok(copy.text.includes(url));
+    assert.equal(copy.hasLinksToFetch, true);
+    assert.equal(fromPage(GENERAL, state).hasLinksToFetch, false);
+  });
+
   test("the rules of the profile are offered only where a copy can hold them", () => {
     for (const { slug } of prompts) {
       for (const outputMode of FORMATS) {

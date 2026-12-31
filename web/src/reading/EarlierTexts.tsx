@@ -17,7 +17,7 @@ export function EarlierTexts() {
       <div id={MENU} className="menu earlier-texts" popover="auto">
         <ul>
           {versions.map((version) => (
-            <li key={version.replacedAt}>
+            <li key={version.text}>
               <span>
                 {describeMoment(version.replacedAt)}
                 <small className="muted"> {pluralizeLines(countLines(version.text))}</small>

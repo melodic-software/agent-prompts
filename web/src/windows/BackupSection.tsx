@@ -3,77 +3,114 @@ import { useState } from "react";
 import { keepIdentity } from "../domain/changes.ts";
 import { countLines, pluralizeLines } from "../domain/ownRules.ts";
 import { describePermission } from "../domain/permission.ts";
+import { createProfileDefaults } from "../domain/sources.ts";
 import type { Profile } from "../domain/types.ts";
 import { type App, useApp } from "../frame/AppContext.tsx";
-import type { BackupContents, BackupReview } from "../state/backup.ts";
+import {
+  type BackupContents,
+  type BackupParts,
+  type BackupReview,
+  normalizeParts,
+} from "../state/backup.ts";
 import { dayOf } from "../state/clock.ts";
 import { Panel } from "./Panel.tsx";
-
-type Parts = Required<BackupContents>;
 
 interface PartWords<Value> {
   readonly name: string;
   readonly describe: (value: Value, now: Value) => string;
 }
 
-const describeRules = (text: string) => pluralizeLines(countLines(text));
-const describeCount = (items: readonly unknown[]) => String(items.length);
+interface Row {
+  readonly id: string;
+  readonly name: string;
+  readonly now: string;
+  readonly after: string;
+}
 
-function hasOtherChanges(profile: Profile, now: Profile): boolean {
-  const hasSameLines = countLines(profile.body) === countLines(now.body);
-  const { deliveryMode, url } = now;
-  const rest = { ...profile, deliveryMode, url, body: hasSameLines ? profile.body : now.body };
-  return keepIdentity(now, rest) !== now;
+const isSame = (now: unknown, after: unknown): boolean => keepIdentity(now, after) === now;
+const isOtherText = (text: string, now: string): boolean =>
+  text !== now && countLines(text) === countLines(now);
+
+const describeRules = (text: string, now: string): string =>
+  `${pluralizeLines(countLines(text))}${isOtherText(text, now) ? ", other text" : ""}`;
+
+function describeItems(items: readonly unknown[], now: readonly unknown[]): string {
+  const changed = items.filter((item) => !now.some((known) => isSame(known, item))).length;
+  return changed > 0 ? `${items.length}, ${changed} new or changed` : String(items.length);
 }
 
 function describeProfile(profile: Profile, now: Profile): string {
   const { deliveryMode, body, url } = profile;
+  const rules = isOtherText(body, now.body) ? "other rules" : "rules";
   return [
     describePermission(deliveryMode),
-    body.trim() && `${describeRules(body)} of rules`,
+    body.trim() && `${pluralizeLines(countLines(body))} of ${rules}`,
     url.trim() && `more rules from ${url.trim()}`,
-    hasOtherChanges(profile, now) && "other settings",
+    !isSame({ ...now, deliveryMode, body, url }, profile) && "other settings",
   ]
     .filter(Boolean)
     .join(", ");
 }
 
-const PARTS: { readonly [Key in keyof Parts]: PartWords<Parts[Key]> } = {
+const PARTS: { readonly [Key in keyof BackupParts]: PartWords<BackupParts[Key]> } = {
   temporaryRules: { name: "Your rules", describe: describeRules },
   universalProfile: { name: "Universal profile", describe: describeProfile },
-  customProfiles: { name: "Profiles", describe: describeCount },
-  localPrompts: { name: "Prompts", describe: describeCount },
-  localVocabs: { name: "Lists", describe: describeCount },
-  customVocabPresets: { name: "Presets", describe: describeCount },
-  pinned: { name: "Pins", describe: describeCount },
+  customProfiles: { name: "Profiles", describe: describeItems },
+  localPrompts: { name: "Prompts", describe: describeItems },
+  localVocabs: { name: "Lists", describe: describeItems },
+  customVocabPresets: { name: "Presets", describe: describeItems },
+  pinned: { name: "Pins", describe: describeItems },
 };
-const PART_KEYS = Object.keys(PARTS) as (keyof Parts)[];
+const PART_KEYS = Object.keys(PARTS) as (keyof BackupParts)[];
 
-const readParts = ({ cards, vocab, allPrompts, pinned, ...app }: App): Parts => ({
-  temporaryRules: cards.temporaryRules,
-  universalProfile: app.universalProfile,
-  customProfiles: app.customProfiles,
-  localPrompts: allPrompts.filter(({ isLocal }) => isLocal),
-  localVocabs: vocab.localVocabs,
-  customVocabPresets: vocab.customVocabPresets,
-  pinned: [...pinned],
-});
-
-function compare<Key extends keyof Parts>(key: Key, parts: Parts, contents: BackupContents) {
-  const { name, describe }: PartWords<Parts[Key]> = PARTS[key];
-  const now = parts[key];
-  const after: Parts[Key] | undefined = contents[key];
+function compareProfile(id: string, now: Profile | undefined, after: Profile | undefined): Row {
+  const { name = "" } = after ?? now ?? {};
+  const plain = { ...createProfileDefaults(), id, name, builtin: false, optInDeploy: false };
   return {
+    id: `profile-${id}`,
+    name: `Profile “${name}”`,
+    now: now ? describeProfile(now, now) : "none",
+    after: after ? describeProfile(after, now ?? plain) : "removed",
+  };
+}
+
+function compareProfiles(now: readonly Profile[], after: readonly Profile[] = now): Row[] {
+  const ids = [...new Set([...now, ...after].map(({ id }) => id))];
+  return ids.flatMap((id) => {
+    const before = now.find((profile) => profile.id === id);
+    const next = after.find((profile) => profile.id === id);
+    return isSame(before, next) ? [] : [compareProfile(id, before, next)];
+  });
+}
+
+function compare<Key extends keyof BackupParts>(
+  key: Key,
+  parts: BackupParts,
+  contents: BackupContents,
+): Row {
+  const { name, describe }: PartWords<BackupParts[Key]> = PARTS[key];
+  const now = parts[key];
+  const after: BackupParts[Key] | undefined = contents[key];
+  return {
+    id: key,
     name,
     now: describe(now, now),
     after: after === undefined ? "stays" : describe(after, now),
   };
 }
 
+function compareAll(parts: BackupParts, contents: BackupContents): Row[] {
+  return PART_KEYS.flatMap((key) => [
+    compare(key, parts, contents),
+    ...(key === "customProfiles"
+      ? compareProfiles(parts.customProfiles, contents.customProfiles)
+      : []),
+  ]);
+}
+
 function Review({ review, onEnd }: { readonly review: BackupReview; readonly onEnd: () => void }) {
   const app = useApp();
-  const parts = readParts(app);
-  const rows = PART_KEYS.map((key) => compare(key, parts, review.contents));
+  const rows = compareAll(normalizeParts(app.savedParts), review.contents);
   return (
     <div className="restore">
       <p>“{review.fileName}” replaces what is here now:</p>
@@ -86,8 +123,8 @@ function Review({ review, onEnd }: { readonly review: BackupReview; readonly onE
           </tr>
         </thead>
         <tbody>
-          {rows.map(({ name, now, after }) => (
-            <tr key={name}>
+          {rows.map(({ id, name, now, after }) => (
+            <tr key={id}>
               <th scope="row">{name}</th>
               <td>{now}</td>
               <td className={after === "stays" ? "muted" : undefined}>{after}</td>

@@ -44,6 +44,7 @@ export interface Purpose {
   readonly words: string;
   readonly text: string;
   readonly backlog?: BacklogMode;
+  readonly libraryOnly?: boolean;
 }
 
 interface PurposeConfig {

@@ -2,9 +2,10 @@ import { CardGrid } from "../controls/CardGrid.tsx";
 import { PermissionButtons } from "../controls/PermissionButtons.tsx";
 import { YourRulesRow } from "../controls/YourRulesRow.tsx";
 import { canBeShared } from "../domain/addresses.ts";
+import { offerFormats } from "../domain/copyFormats.ts";
 import { allowedPermissions, describePermission, resolvePermission } from "../domain/permission.ts";
 import { blobBaseUrl, GENERAL_SLUG, rawBaseUrl } from "../domain/sources.ts";
-import type { PromptItem } from "../domain/types.ts";
+import type { OutputMode, PromptItem } from "../domain/types.ts";
 import { type App, useApp } from "../frame/AppContext.tsx";
 import { Bar } from "../frame/Bar.tsx";
 import type { CopyAs } from "../frame/CopyAsMenu.tsx";
@@ -18,26 +19,27 @@ import { ListsThatAreOn, MoreSettings, PromptText } from "./PromptExtras.tsx";
 import { TaskField } from "./TaskField.tsx";
 import { ValueFields } from "./ValueFields.tsx";
 
+const ABOUT_FORMS: Readonly<Record<OutputMode, string>> = {
+  compact: "Short; the agent fetches the files.",
+  inline: "Everything is in the text; the agent needs no internet.",
+  "task-only": "This prompt with its values, cards, lists and your rules.",
+};
+
+function otherForms({ copies }: App, slug: string): readonly CopyAs[] {
+  const takeAs = (outputMode: OutputMode) => ({ from: "prompt-page", slug, outputMode }) as const;
+  const { options, chosen } = offerFormats(
+    copies.page.effective.outputMode,
+    (form) => copies.preview(takeAs(form))?.text ?? "",
+  );
+  return options
+    .filter(([form]) => form !== chosen)
+    .map(([form, label]) => ({ label, about: ABOUT_FORMS[form], request: takeAs(form) }));
+}
+
 function otherCopies(app: App, { slug, primaryPath }: PromptItem): readonly CopyAs[] {
   const route = { kind: "prompt", slug } as const;
-  const isInline = app.copies.page.effective.outputMode === "inline";
   return [
-    isInline
-      ? {
-          label: "Links",
-          about: "Short; the agent fetches the files.",
-          request: { from: "prompt-page", slug, outputMode: "compact" },
-        }
-      : {
-          label: "Full text",
-          about: "Everything is in the text; the agent needs no internet.",
-          request: { from: "prompt-page", slug, outputMode: "inline" },
-        },
-    {
-      label: "Without the operating rules",
-      about: "This prompt with its values, cards, lists and your rules.",
-      request: { from: "prompt-page", slug, outputMode: "task-only" },
-    },
+    ...otherForms(app, slug),
     {
       label: "Without the prompt",
       about: "Task, cards, lists and your rules, for a session that already runs.",

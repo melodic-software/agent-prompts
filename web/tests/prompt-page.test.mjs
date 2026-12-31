@@ -48,6 +48,23 @@ describe("the page of a prompt", () => {
     assert.match(page.html(), /<h2>Vocabulary lists<\/h2><span>2 on<\/span>/);
   });
 
+  test("offers every other form of the text, and no form that gives the same text", async () => {
+    const FORMS = ["Links", "Full text", "Without the operating rules"];
+    const offered = (page) => {
+      const [, menu = ""] = page.html().split('<div id="copy-as"');
+      return FORMS.filter((form) => menu.includes(`<span>${form}<small>`));
+    };
+    const page = await open("#/prompts/audit-unbounded-queries");
+    for (const [at, outputMode] of ["compact", "inline", "task-only"].entries()) {
+      await page.change(({ patchSession }) => patchSession({ outputMode }));
+      assert.deepEqual(offered(page), FORMS.toSpliced(at, 1), outputMode);
+    }
+    const general = await open("#/prompts/general");
+    assert.deepEqual(offered(general), ["Full text"]);
+    await general.change(({ patchSession }) => patchSession({ outputMode: "task-only" }));
+    assert.deepEqual(offered(general), ["Links"]);
+  });
+
   test("marks the open prompt in the list", async () => {
     const page = await open("#/prompts/audit-unbounded-queries");
     assert.match(

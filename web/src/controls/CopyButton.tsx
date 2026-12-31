@@ -9,9 +9,11 @@ interface CopyButtonProps {
 }
 
 export function CopyButton({ name, request, isMain = false }: CopyButtonProps) {
-  const { copy, status } = useApp().copies;
+  const { copy, status, preview } = useApp().copies;
   const isLast =
-    status?.state === "copied" && JSON.stringify(status.request) === JSON.stringify(request);
+    status?.state === "copied" &&
+    JSON.stringify(status.request) === JSON.stringify(request) &&
+    preview(request)?.text === status.text;
   return (
     <button
       type="button"

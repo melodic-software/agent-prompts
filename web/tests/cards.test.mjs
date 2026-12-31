@@ -12,16 +12,19 @@ import {
 import { manifest } from "./support.mjs";
 
 describe("injectable prompt cards domain", () => {
-  test("every card stands in the group of its stage, in the order in which it is copied", () => {
-    const groups = groupCardsByStage([...manifest.cards].reverse());
+  test("every card stands in the group of its stage, in the order in which it was given", () => {
+    const given = [...manifest.cards].reverse();
+    const groups = groupCardsByStage(given);
     assert.deepEqual(
       groups.map(({ stage }) => stage),
       ALL_CARD_STAGES,
     );
-    const shown = groups.flatMap(({ cards }) => cards.map(({ slug }) => slug));
-    const copied = composeCombinedCards(manifest.cards, shown).ordered.map(({ slug }) => slug);
-    assert.deepEqual(shown, copied);
-    assert.equal(shown.length, manifest.cards.length);
+    for (const { stage, cards } of groups) {
+      assert.deepEqual(
+        cards,
+        given.filter((card) => card.stage === stage),
+      );
+    }
   });
 
   test("composes combined cards in canonical stage order regardless of click order", () => {

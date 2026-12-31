@@ -6,11 +6,7 @@ import {
   describeSavedProfile,
   EMPTY_PROMPT_SETTINGS,
 } from "../domain/effectiveSettings.ts";
-import {
-  choosePermission,
-  describePermission,
-  permissionForOutputMode,
-} from "../domain/permission.ts";
+import { choosePermission, describePermission } from "../domain/permission.ts";
 import type {
   DeliveryMode,
   ParamValuesMap,
@@ -88,19 +84,11 @@ export function usePromptSettings(options: Options) {
     );
   }
 
-  function setOutputMode(prompt: PromptItem, value: string) {
-    const now = promptSettings[prompt.slug]?.deliveryMode ?? null;
-    const deliveryMode = permissionForOutputMode(prompt, profile, value, now);
-    writeValue(prompt.slug, "OUTPUT_MODE", value);
-    if (deliveryMode !== now) patchPrompt(prompt.slug, { deliveryMode });
-  }
-
   function setParam(target: string, name: string, value: string) {
     const prompt = prompts.find((candidate) => candidate.slug === target);
     const spec = prompt?.params.find((param) => param.name === name);
     const change = () => {
-      if (prompt && name === "OUTPUT_MODE") setOutputMode(prompt, value);
-      else writeValue(target, name, value);
+      writeValue(target, name, value);
       if (name === "DELIVERY_MODE") patchPrompt(target, { deliveryMode: null });
     };
     if (!spec || spec.options.length === 0) return change();

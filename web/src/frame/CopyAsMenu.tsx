@@ -59,7 +59,7 @@ const MENU = "copy-as";
 export function CopyAsMenu({ entries }: { readonly entries: readonly CopyAs[] }) {
   return (
     <>
-      <BarAction className="quiet-button" icon="more" label="Copy as…" popoverTarget={MENU} />
+      <BarAction className="quiet-button" icon="more" label="Copy as…" opens={MENU} />
       <div id={MENU} className="menu" popover="auto">
         <CopyAsItems entries={entries} menuId={MENU} />
       </div>

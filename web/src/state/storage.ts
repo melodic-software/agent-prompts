@@ -24,7 +24,7 @@ import {
 
 export const STATE_KEY = "agent_prompts_state_v1";
 const UNREADABLE_STATE_KEY = "agent_prompts_state_v1_unreadable";
-const PREFS_KEY = "agent_prompts_prefs_v1";
+export const PREFS_KEY = "agent_prompts_prefs_v1";
 
 export interface Prefs {
   readonly themeMode: ThemeMode;
@@ -33,6 +33,7 @@ export interface Prefs {
   readonly learningService: string;
 }
 
+const ORGANIZATION_ID = "deploy-org-opt-in";
 const THEME_MODES: readonly ThemeMode[] = ["system", "light", "dark"];
 
 export function normalizeProfile(raw: Partial<Profile>): Profile {
@@ -73,7 +74,9 @@ export function normalizeUniversalProfile(raw: Partial<Profile>): Profile {
 export function normalizeCustomProfiles(raws: readonly unknown[]): Profile[] {
   return raws.filter(isRecord).flatMap((raw) => {
     const profile = normalizeProfile(raw);
-    return profile.id === "universal" ? [] : { ...profile, builtin: false, optInDeploy: false };
+    if (profile.id === "universal") return [];
+    const id = profile.id === ORGANIZATION_ID ? "custom-organization" : profile.id;
+    return { ...profile, id, builtin: false, optInDeploy: false };
   });
 }
 
@@ -195,15 +198,12 @@ export function normalizeCustomPresets(raws: readonly unknown[]): VocabPreset[] 
 }
 
 function keepUnreadableState(raw: string): string {
-  try {
-    localStorage.setItem(UNREADABLE_STATE_KEY, raw);
-    return "Your saved data could not be read. A copy of it is kept.";
-  } catch {
-    return "Your saved data could not be read or copied. Your next change replaces it.";
-  }
+  return writeText(UNREADABLE_STATE_KEY, raw).ok
+    ? "Your saved data could not be read. A copy of it is kept."
+    : "Your saved data could not be read or copied. Your next change replaces it.";
 }
 
-function readText(key: string): string {
+export function readText(key: string): string {
   try {
     return localStorage.getItem(key) ?? "";
   } catch {
@@ -295,34 +295,19 @@ function describeStorageError(error: unknown): string {
   return "Could not save to browser storage (storage unavailable or quota exceeded).";
 }
 
-export function savePersistedState(state: PersistedState): StorageWriteResult {
+export function writeText(key: string, text: string): StorageWriteResult {
   try {
-    localStorage.setItem(STATE_KEY, JSON.stringify(state));
+    localStorage.setItem(key, text);
     return { ok: true };
   } catch (error) {
     return { ok: false, error: describeStorageError(error) };
   }
 }
 
-function readJson(key: string): unknown {
-  try {
-    return JSON.parse(localStorage.getItem(key) ?? "null");
-  } catch {
-    return null;
-  }
-}
+export const savePersistedState = (state: PersistedState): StorageWriteResult =>
+  writeText(STATE_KEY, JSON.stringify(state));
 
-export function saveIfPossible(key: string, value: unknown): boolean {
-  try {
-    localStorage.setItem(key, JSON.stringify(value));
-    return true;
-  } catch {
-    return false;
-  }
-}
-
-export function loadPrefs(): Prefs {
-  const raw = readJson(PREFS_KEY);
+export function readPrefs(raw: unknown): Prefs {
   const saved = isRecord(raw) ? raw : {};
   return {
     themeMode: oneOf(THEME_MODES, saved.themeMode, "system"),
@@ -330,15 +315,6 @@ export function loadPrefs(): Prefs {
     learningOn: saved.learningOn !== false,
     learningService: stringOrEmpty(saved.learningService),
   };
-}
-
-export function savePrefs(prefs: Prefs): StorageWriteResult {
-  try {
-    localStorage.setItem(PREFS_KEY, JSON.stringify(prefs));
-    return { ok: true };
-  } catch (error) {
-    return { ok: false, error: describeStorageError(error) };
-  }
 }
 
 export function applyDocumentTheme(themeMode: ThemeMode): void {
@@ -400,7 +376,7 @@ export async function fetchRemoteOverrides(
 export function createOptInOrgProfile(url: string, name: string, body: string): Profile {
   const cleanName = name.trim();
   return {
-    id: "deploy-org-opt-in",
+    id: ORGANIZATION_ID,
     name: cleanName ? `${cleanName} (opt-in)` : "Organization default (opt-in)",
     optInDeploy: true,
     ...createProfileDefaults(),

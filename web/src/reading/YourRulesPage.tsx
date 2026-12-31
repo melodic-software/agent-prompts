@@ -85,13 +85,15 @@ export function YourRulesPage() {
           {profileLines > 0 ? (
             <p className="your-rules-profile muted">
               The profile {activeProfile.name} adds {pluralizeLines(profileLines)} of its own.{" "}
-              <button
-                type="button"
-                className="text-button"
-                onClick={() => openWindow({ kind: "settings", profileId: activeProfile.id })}
-              >
-                Edit them
-              </button>
+              {activeProfile.optInDeploy ? null : (
+                <button
+                  type="button"
+                  className="text-button"
+                  onClick={() => openWindow({ kind: "settings", profileId: activeProfile.id })}
+                >
+                  Edit them
+                </button>
+              )}
             </p>
           ) : null}
         </div>

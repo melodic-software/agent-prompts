@@ -21,9 +21,9 @@ export function PresetWindow() {
       return;
     }
     const id = vocab.saveCustomPreset(fields.name, lists.on);
+    if (!id) return closeWindow();
     clear();
-    if (id) go({ kind: "vocab-preset", presetId: id });
-    else closeWindow();
+    go({ kind: "vocab-preset", presetId: id });
   };
   return (
     <Dialog

@@ -208,6 +208,8 @@ describe("an address that leads nowhere", () => {
       ["#/rules/xyz.zz", "#/rules/own", "rule"],
       ["#/guides/xyz", "#/rules/own", "guide"],
       ["#/vocabulary/xyz/qqq", "#/vocabulary", "list"],
+      ["#/vocabulary/domains/ux/qqq", "#/vocabulary", "list"],
+      ["#/vocabulary/domains/usabilty", "#/vocabulary", "domain"],
       ["#/vocabulary/flows/xyz", "#/vocabulary/flows", "flow"],
       ["#/vocabulary/presets/xyz", "#/vocabulary/presets", "preset"],
       ["#/no/such", "#/prompts/general", "page"],
@@ -249,6 +251,17 @@ describe("a link to send", () => {
       assert.deepEqual(found.route, route);
       assert.deepEqual(found.switchesOn?.slugs ?? null, takes ? slugs : null, hash);
     }
+  });
+
+  test("is not offered for the own presets among all", () => {
+    const isShared = (view) => canBeShared({ kind: "vocab-presets", view });
+    assert.deepEqual(["in=local", "in=ux%2Clocal", "in=ux", "find=local", ""].map(isShared), [
+      false,
+      false,
+      true,
+      true,
+      true,
+    ]);
   });
 
   test("is not offered for own things", () => {

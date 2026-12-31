@@ -150,7 +150,7 @@ interface MutableVocabState extends SharedOptionsState {
   format: ListFormat;
   purpose: string | null;
   explained: boolean;
-  refPin: RefPin;
+  refPin: RefPin | null;
 }
 
 function applyVocabOption(
@@ -192,12 +192,27 @@ function applyVocabOption(
   return false;
 }
 
+function rejectOptionsWithoutEffect(state: MutableVocabState): void {
+  const { format, purpose, explained, refPin } = state;
+  if (format === "checklist" && purpose !== null) {
+    throw usageError(`A checklist holds no words to an agent: leave out ${FLAGS.PURPOSE}.`);
+  }
+  if (format === "urls" && explained) {
+    throw usageError(
+      `The files behind the addresses hold the explanations: leave out ${FLAGS.EXPLAINED}.`,
+    );
+  }
+  if (format !== "urls" && refPin !== null) {
+    throw usageError(`${FLAGS.REF} pins addresses: use it with ${FLAGS.FORMAT} urls.`);
+  }
+}
+
 function parseVocabArgs(argv: readonly string[], initialShared: SharedOptionsState): ParsedCommand {
   const state: MutableVocabState = {
     format: DEFAULT_VOCAB_FORMAT,
     purpose: null,
     explained: false,
-    refPin: DEFAULT_REF_PIN,
+    refPin: null,
     ...initialShared,
   };
   const slugs: string[] = [];
@@ -213,10 +228,14 @@ function parseVocabArgs(argv: readonly string[], initialShared: SharedOptionsSta
   }
 
   if (slugs.length === 0) throw usageError("Command vocab requires at least one <slug>.");
-  if (state.format === "checklist" && state.purpose !== null) {
-    throw usageError(`A checklist holds no words to an agent: leave out ${FLAGS.PURPOSE}.`);
-  }
-  return { command: "vocab", slugs, ...state, purpose: state.purpose ?? DEFAULT_VOCAB_PURPOSE };
+  rejectOptionsWithoutEffect(state);
+  return {
+    command: "vocab",
+    slugs,
+    ...state,
+    purpose: state.purpose ?? DEFAULT_VOCAB_PURPOSE,
+    refPin: state.refPin ?? DEFAULT_REF_PIN,
+  };
 }
 
 export function parseCliArgs(argv: readonly string[]): ParsedCommand {

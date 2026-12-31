@@ -83,7 +83,7 @@ function ShowText({ className }: ActionProps) {
       icon="text"
       label={textPanel.isOpen ? "Hide text" : "Show text"}
       aria-expanded={textPanel.isOpen}
-      popoverTarget={className === IN_SHEET ? PARTS_SHEET : undefined}
+      closes={className === IN_SHEET ? PARTS_SHEET : undefined}
       onClick={() => textPanel.setOpen(!textPanel.isOpen)}
     />
   );
@@ -170,7 +170,7 @@ function SheetActions({ name, request, copyAs = [], children }: BarProps) {
           className={IN_SHEET}
           icon="copy"
           label="Copy again"
-          popoverTarget={PARTS_SHEET}
+          closes={PARTS_SHEET}
           onClick={() => copies.takeAgain()}
         />
       ) : null}
@@ -179,7 +179,7 @@ function SheetActions({ name, request, copyAs = [], children }: BarProps) {
           className={IN_SHEET}
           icon="clock"
           label="Earlier copies"
-          popoverTarget={PARTS_SHEET}
+          closes={PARTS_SHEET}
           onClick={() => openWindow({ kind: "search", query: "" })}
         />
       ) : null}

@@ -19,7 +19,6 @@
   --space-4: 1rem;
   --space-5: 1.25rem;
   --space-6: 1.5rem;
-  --space-7: 2rem;
   --space-8: 3rem;
 
   --radius-s: 6px;
@@ -31,19 +30,11 @@
   --safe-bottom: env(safe-area-inset-bottom, 0px);
   --bar-space: calc(var(--bar-height) + var(--safe-bottom));
   --panel-width: 480px;
-  --page-side: 28px;
-}
-
-@media (width < 1100px) {
-  :root {
-    --page-side: 24px;
-  }
 }
 
 @media (width < 860px) {
   :root {
     --bar-height: 86px;
-    --page-side: 16px;
   }
 }
 
@@ -67,7 +58,6 @@ html[data-theme="light"] {
   --ok: oklch(0.44 0.12 150);
   --shadow: 0 1px 2px oklch(0.3 0.03 262 / 0.08);
   --shadow-l: 0 18px 48px oklch(0.25 0.04 262 / 0.24), 0 2px 8px oklch(0.25 0.04 262 / 0.12);
-  --thumb: oklch(0.3 0.02 262 / 0.32);
   --warn: oklch(0.52 0.14 66);
   --warn-tint: oklch(0.955 0.038 80);
   --backdrop: oklch(0 0 none / 0.45);
@@ -93,7 +83,6 @@ html[data-theme="dark"] {
   --ok: oklch(0.82 0.14 152);
   --shadow: none;
   --shadow-l: 0 0 0 1px oklch(1 0 none / 0.16), 0 20px 48px oklch(0 0 none / 0.62);
-  --thumb: oklch(1 0 none / 0.3);
   --warn: oklch(0.78 0.12 75);
   --warn-tint: oklch(0.265 0.04 75);
   --backdrop: oklch(0 0 none / 0.45);

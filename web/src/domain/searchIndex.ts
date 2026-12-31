@@ -10,6 +10,7 @@ import type {
   VocabPreset,
 } from "./types.ts";
 import { parseVocabSections } from "./vocabSections.ts";
+import { isSameName } from "./vocabulary.ts";
 
 export const SEARCH_KINDS = [
   "prompt",
@@ -151,7 +152,7 @@ function textUnits(nodes: readonly MarkdownNode[]): readonly TextUnit[] {
   return [...units, { text: inline, heading: null }];
 }
 
-function markdownBlocks(markdown: string): readonly SearchBlock[] {
+function markdownBlocks(markdown: string, name: string): readonly SearchBlock[] {
   const blocks: SearchBlock[] = [];
   let section: SearchSection | null = null;
   let inContents = false;
@@ -161,7 +162,8 @@ function markdownBlocks(markdown: string): readonly SearchBlock[] {
       inContents = text.toLowerCase() === "contents";
       section = heading.level === 1 ? null : { id: heading.id, title: text };
     }
-    if (text && !inContents && heading?.level !== 1) blocks.push({ text, section });
+    const isTitle = heading?.level === 1 && isSameName(text, name);
+    if (text && !inContents && !isTitle) blocks.push({ text, section });
   }
   return blocks;
 }
@@ -181,7 +183,7 @@ function indexPrompt(prompt: PromptItem): IndexedItem {
         prompt.params.map((param) => param.name).join(", "),
         prompt.sourceLabel,
       ]),
-      ...(own ? markdownBlocks(prompt.promptMd ?? "") : []),
+      ...(own ? markdownBlocks(prompt.promptMd ?? "", prompt.title) : []),
     ],
   });
 }
@@ -202,7 +204,7 @@ function indexVocabulary(doc: VocabDoc): readonly IndexedItem[] {
       otherNames: own ? [] : [doc.slug],
       blocks: [
         ...plainBlocks([doc.summary]),
-        ...(sections.length > 0 ? terms : markdownBlocks(doc.content)),
+        ...(sections.length > 0 ? terms : markdownBlocks(doc.content, doc.title)),
         ...plainBlocks([doc.subGroup]),
       ],
     }),
@@ -266,7 +268,7 @@ export function indexLibrary(manifest: Manifest): SearchIndex {
         name: card.title,
         context: card.stage,
         otherNames: [card.slug],
-        blocks: [...plainBlocks([card.whenToUse]), ...markdownBlocks(card.content)],
+        blocks: [...plainBlocks([card.whenToUse]), ...markdownBlocks(card.content, card.title)],
       }),
     ),
     ...manifest.rulesDocs.map((doc) =>
@@ -276,7 +278,7 @@ export function indexLibrary(manifest: Manifest): SearchIndex {
         name: doc.title,
         context: doc.group,
         otherNames: [doc.path.slice(doc.path.lastIndexOf("/") + 1).replace(/\.md$/, "")],
-        blocks: markdownBlocks(doc.content),
+        blocks: markdownBlocks(doc.content, doc.title),
       }),
     ),
     ...manifest.vocabularies.flatMap(indexVocabulary),
@@ -290,7 +292,7 @@ export function indexLibrary(manifest: Manifest): SearchIndex {
         id: guide.slug,
         name: guide.title,
         context: guide.category,
-        blocks: [...plainBlocks([guide.summary]), ...markdownBlocks(guide.content)],
+        blocks: [...plainBlocks([guide.summary]), ...markdownBlocks(guide.content, guide.title)],
       }),
     ),
   ];
@@ -307,16 +309,18 @@ export function indexOwnPages(own: OwnPages, manifest: Manifest): SearchIndex {
   ];
 }
 
+const OWN_RULES = "Your rules";
+
 export function indexOwnItems(own: OwnItems, manifest: Manifest): SearchIndex {
   return [
     ...indexOwnPages(own, manifest),
     indexItem({
       kind: "own-rules",
       id: "own-rules",
-      name: "Your rules",
+      name: OWN_RULES,
       own: true,
       otherNames: ["my rules", "own rules", "standing rules", "temporary rules"],
-      blocks: markdownBlocks(own.temporaryRules),
+      blocks: markdownBlocks(own.temporaryRules, OWN_RULES),
     }),
     ...[own.universalProfile, ...own.customProfiles].map((profile) =>
       indexItem({
@@ -324,7 +328,7 @@ export function indexOwnItems(own: OwnItems, manifest: Manifest): SearchIndex {
         id: profile.id,
         name: profile.name,
         own: true,
-        blocks: markdownBlocks(profile.body),
+        blocks: markdownBlocks(profile.body, profile.name),
       }),
     ),
   ];

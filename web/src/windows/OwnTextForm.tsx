@@ -20,12 +20,17 @@ interface OwnTextFormProps {
 export function OwnTextForm(props: OwnTextFormProps) {
   const { thing, draftKey, start, hint, onSave, onDelete } = props;
   const { drafts, closeWindow } = useApp();
-  const { fields, isDirty, patch, clear } = useDraft(drafts, draftKey, { ...start, typedAt: 0 });
-  const [wasDraft] = useState(isDirty);
-  const [isAsked, setIsAsked] = useState(false);
+  const { fields, patch, clear } = useDraft(drafts, draftKey, { ...start, typedAt: 0 });
   const { title, text, typedAt } = fields;
+  const differs = (now: typeof start) => now.title !== start.title || now.text !== start.text;
+  const isChanged = differs(fields);
+  const [wasDraft] = useState(isChanged);
+  const [isAsked, setIsAsked] = useState(false);
   const lacks = { title: isAsked && !title.trim(), text: isAsked && !text.trim() };
-  const type = (change: Partial<typeof start>) => patch({ ...change, typedAt: Date.now() });
+  const type = (change: Partial<typeof start>) => {
+    if (differs({ title, text, ...change })) patch({ ...change, typedAt: Date.now() });
+    else clear();
+  };
   const save = () => {
     const empty = title.trim() ? (text.trim() ? null : "own-text") : "own-title";
     if (empty) {
@@ -59,7 +64,7 @@ export function OwnTextForm(props: OwnTextFormProps) {
       onClose={closeWindow}
     >
       <div className="window-body stacked-fields">
-        {wasDraft && isDirty ? (
+        {wasDraft && isChanged ? (
           <p className="page-note">
             Draft of {dayOf(typedAt)}.{" "}
             <button type="button" className="text-button" onClick={clear}>

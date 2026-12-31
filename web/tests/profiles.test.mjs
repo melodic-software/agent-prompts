@@ -100,6 +100,16 @@ describe("saved profiles", () => {
       assert.deepEqual(customProfiles, [{ ...NEW_PROFILE, builtin: false, optInDeploy: false }]);
     });
 
+    test(`${label} keeps a custom profile apart from the one of the organization`, () => {
+      const { customProfiles } = restore({
+        customProfiles: [{ ...NEW_PROFILE, id: "deploy-org-opt-in", body: "- Mine" }],
+      });
+      assert.deepEqual(
+        customProfiles.map(({ id, body }) => [id, body]),
+        [["custom-organization", "- Mine"]],
+      );
+    });
+
     test(`${label} keeps every valid saved delivery mode`, () => {
       for (const deliveryMode of DELIVERY_MODES) {
         const restored = restore({

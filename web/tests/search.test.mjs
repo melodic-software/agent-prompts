@@ -335,6 +335,31 @@ describe("own items", () => {
     assert.ok(labels("local sample", index).includes("preset: My mix"));
   });
 
+  test("are found by a first heading that says something else than the name", () => {
+    const heading = "# Deployment policy\n\nAsk first.";
+    const profile = { ...createDefaultUniversalProfile(), id: "work", name: "Work", body: heading };
+    const prompt = { ...findPrompt("audit-dependencies"), slug: "local-a-1", isLocal: true };
+    const written = {
+      "own-rules": { temporaryRules: heading },
+      prompt: { localPrompts: [{ ...prompt, promptMd: heading }] },
+      vocabulary: { localVocabs: [makeLocalVocab({ content: heading })] },
+      profile: { customProfiles: [profile] },
+    };
+    for (const [kind, fields] of Object.entries(written)) {
+      const { hits } = search(ownIndex(fields), "deployment");
+      assert.deepEqual(
+        hits.map(({ item }) => item.kind),
+        [kind],
+      );
+    }
+    const repeated = ownIndex({ customProfiles: [{ ...profile, body: "# Work\n\nAsk first." }] });
+    const { blocks } = repeated.find(({ id }) => id === "work");
+    assert.deepEqual(
+      blocks.map(({ text }) => text),
+      ["Ask first."],
+    );
+  });
+
   test("come before things of the page with the same name", () => {
     const [first, second] = search(index, "Audit Dependencies").hits;
     assert.deepEqual([first.item.id, first.item.own], ["local-audit-1", true]);

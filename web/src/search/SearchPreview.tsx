@@ -1,5 +1,6 @@
 import { memo } from "react";
 
+import { InlineCode } from "../controls/InlineCode.tsx";
 import { Markdown } from "../controls/Markdown.tsx";
 import { ScrollArea } from "../controls/ScrollArea.tsx";
 import type { SearchHit } from "../domain/search.ts";
@@ -23,7 +24,11 @@ export const SearchPreview = memo(function SearchPreview({ hit }: { readonly hit
         <p>{label || KIND_SIGNS[kind].title}</p>
       </header>
       <ScrollArea key={[kind, id, section?.id].join(" ")}>
-        {summary ? <p className="search-summary">{summary}</p> : null}
+        {summary ? (
+          <p className="search-summary">
+            <InlineCode text={summary} />
+          </p>
+        ) : null}
         <Markdown content={previewOf(hit, app)} headingOffset={2} />
       </ScrollArea>
     </aside>

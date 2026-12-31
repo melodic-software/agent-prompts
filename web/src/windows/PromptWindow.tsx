@@ -1,6 +1,7 @@
 import { TAB_STARTS } from "../domain/addresses.ts";
 import { useApp } from "../frame/AppContext.tsx";
 import { OwnTextForm } from "./OwnTextForm.tsx";
+import { useLastKnown } from "./useLastKnown.ts";
 
 interface PromptWindowProps {
   readonly slug?: string | undefined;
@@ -9,7 +10,7 @@ interface PromptWindowProps {
 
 export function PromptWindow({ slug, from }: PromptWindowProps) {
   const { allPrompts, saveLocalPrompt, deleteLocalPrompt, go } = useApp();
-  const item = allPrompts.find((prompt) => prompt.slug === (slug ?? from));
+  const item = useLastKnown(allPrompts.find((prompt) => prompt.slug === (slug ?? from)));
   const title = item?.title ?? "";
   return (
     <OwnTextForm

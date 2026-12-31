@@ -51,12 +51,45 @@ describe("vocabulary domain helpers", () => {
       "- Nested detail",
     ].join("\n");
 
-    const body = extractVocabBody(raw);
+    const body = extractVocabBody(raw, "Sample Domain");
     assert.doesNotMatch(body, /^# Sample Domain/m);
     assert.doesNotMatch(body, /Contents/);
     assert.match(body, /^#### Core$/m);
     assert.match(body, /^##### Details$/m);
     assert.match(body, /- First term/);
+  });
+
+  test("several lists keep the headings and the code that a person wrote", () => {
+    const content = [
+      "# Deployment policy",
+      "## Core",
+      "- Rollout",
+      "```sh",
+      "# install",
+      "```",
+      "# Later",
+      "- Rollback",
+    ].join("\n\n");
+    const own = makeLocalVocab({ title: "Ops", content });
+    const text = buildVocabText([own, findVocab("typography")], "");
+    assert.ok(
+      text.startsWith(
+        [
+          "## Domain Vocabulary",
+          "### Ops",
+          "#### Deployment policy",
+          "#### Core",
+          "- Rollout",
+          "```sh",
+          "# install",
+          "```",
+          "#### Later",
+          "- Rollback",
+          "### Typography",
+        ].join("\n\n"),
+      ),
+      text.slice(0, 300),
+    );
   });
 
   test("extractPreviewTerms extracts leading terms while skipping ## Contents", () => {
@@ -401,8 +434,14 @@ describe("vocabulary domain helpers", () => {
     assert.deepEqual(flow.modifiers[0]?.stages, [1, 2]);
     assert.deepEqual(flow.modifiers[0]?.slugs, ["typography", "layout"]);
     assert.equal(flow.stages.length, 2);
-    assert.equal(flow.stages[0]?.isPrevis, false);
-    assert.equal(flow.stages[1]?.isPrevis, true);
+    assert.deepEqual(Object.keys(flow.stages[1]), [
+      "order",
+      "name",
+      "goal",
+      "roles",
+      "slugs",
+      "exitGate",
+    ]);
     assert.deepEqual(flow.stages[0]?.roles, ["PM", "Architect"]);
 
     assert.throws(

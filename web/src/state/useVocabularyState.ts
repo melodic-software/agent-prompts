@@ -3,6 +3,7 @@ import { useMemo } from "react";
 import { pluralizeTerms } from "../domain/copyParts.ts";
 import { pluralizeLists } from "../domain/effectiveSettings.ts";
 import type { Manifest, Profile, VocabDoc, VocabPreset } from "../domain/types.ts";
+import { parseVocabSections } from "../domain/vocabSections.ts";
 import { resolveVocabDocs, resolveVocabSlugs } from "../domain/vocabulary.ts";
 import { buildLocalVocabDoc, type OwnListInput } from "./backup.ts";
 import type { SayFn } from "./useMessages.ts";
@@ -18,6 +19,17 @@ export const withSaved = <T extends { readonly slug: string }>(
   items.some(({ slug }) => slug === saved.slug)
     ? items.map((item) => (item.slug === saved.slug ? saved : item))
     : [...items, saved];
+
+const nameTerms = ({ content }: VocabDoc) =>
+  parseVocabSections(content).flatMap(({ title, items }) =>
+    items.map(({ id, lead }) => ({ id, name: `${title}: ${lead}` })),
+  );
+
+function findTicksAgain(before: VocabDoc, after: VocabDoc, ids: readonly string[]) {
+  const ticked = nameTerms(before).filter(({ id }) => ids.includes(id));
+  const names = new Set(ticked.map(({ name }) => name));
+  return nameTerms(after).flatMap(({ id, name }) => (names.has(name) ? [id] : []));
+}
 
 interface ListsOptions {
   readonly session: Session;
@@ -116,9 +128,16 @@ export function useVocabularyState({ manifest, session, say }: Options) {
 
   function saveLocalVocab(input: OwnListInput): string {
     const doc = buildLocalVocabDoc(input);
-    store.step(`Saved “${doc.title}”`, () =>
-      store.set("localVocabs", (prev) => withSaved(prev, doc)),
-    );
+    const before = localVocabs.find(({ slug }) => slug === doc.slug);
+    store.step(`Saved “${doc.title}”`, () => {
+      store.set("localVocabs", (prev) => withSaved(prev, doc));
+      store.set("tickedTerms", (prev) => {
+        const { [doc.slug]: ticked, ...others } = prev;
+        if (!before || !ticked) return prev;
+        const ids = findTicksAgain(before, doc, ticked);
+        return ids.length > 0 ? { ...others, [doc.slug]: ids } : others;
+      });
+    });
     return doc.slug;
   }
 

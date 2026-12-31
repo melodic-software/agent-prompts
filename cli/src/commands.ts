@@ -239,7 +239,11 @@ export function executeComposeCommand(
     sessionOverrides,
     paramValues,
     ...(vocabDocs ? { vocabDocs: inForm(vocabDocs, cmd) } : {}),
-    addendum: composeSessionAddendum(manifest.cards, cmd.voiceSte ? [VOICE_STE_CARD] : [], ""),
+    addendum: composeSessionAddendum(
+      manifest.cards,
+      cmd.voiceSte ? resolveStrictCardSlugs(manifest, [VOICE_STE_CARD]) : [],
+      "",
+    ),
   });
 
   if (assembled.effective.outputMode === "compact") {

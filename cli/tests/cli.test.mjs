@@ -351,6 +351,8 @@ describe("agent-prompts CLI validation and exit codes", () => {
       ["vocab", "api-design", "--format", "invalid"],
       ["vocab", "api-design", "--purpose", "invalid"],
       ["vocab", "api-design", "--format", "checklist", "--purpose", "check"],
+      ["vocab", "api-design", "--format", "urls", "--explained"],
+      ["vocab", "api-design", "--ref", "sha"],
       ["compose", "--explained"],
       ["vocab", "api-design", "--explained=yes"],
       ["vocab", "api-design", "--unknown"],
@@ -443,6 +445,14 @@ describe("agent-prompts CLI validation and exit codes", () => {
     const badRepo = runBin(["--repo", "/nonexistent/path/to/repo", "list"]);
     assert.equal(badRepo.code, EXIT_ERROR);
     assert.match(badRepo.stderr, /Invalid prompt repository/);
+  });
+
+  test("a checkout without the card behind --voice-ste is an error, not a silent omission", () => {
+    const res = runCli(["compose", "--voice-ste"], {
+      loadCatalog: () => ({ ...sharedManifest, cards: [] }),
+    });
+    assert.equal(res.code, EXIT_ERROR);
+    assert.match(res.stderr, /Unknown card slug\(s\): ste-voice/);
   });
 
   test("warns on stderr when emitting raw URLs from a fallback placeholder repo, and stays silent offline", () => {

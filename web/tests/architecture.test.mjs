@@ -441,7 +441,6 @@ describe("web architecture invariants", () => {
       `Flow "${flow.name}" modifier count must match ${flow.path}`,
     );
     for (const stage of flow.stages) {
-      assert.equal(stage.isPrevis, stage.order === 1);
       assert.ok(stage.slugs.length > 0, `Flow "${flow.name}" Stage ${stage.order} needs slugs`);
       for (const slug of stage.slugs) {
         assert.ok(

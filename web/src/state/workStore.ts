@@ -17,6 +17,7 @@ import {
   STATE_KEY,
   savePersistedState,
 } from "./storage.ts";
+import { watchStorage } from "./storedValue.ts";
 import {
   listEndToEnd,
   loadTabRecord,
@@ -111,7 +112,9 @@ export function createWorkStore(): WorkStore {
   let tab: TabRecord = withoutEndToEnd(loadedTab);
   let { steps, offered } = readSteps();
   let lastStepId = steps.at(-1)?.id ?? 0;
-  let saving: Saving = { state: "saved", at: null };
+  let keptSteps = steps;
+  let savedAt: number | null = null;
+  let failure = "";
   let work: Work = compose();
   let running = false;
   const rules = createRulesHistory(work.temporaryRules);
@@ -123,8 +126,13 @@ export function createWorkStore(): WorkStore {
   function replay(): PersistedState {
     const values: Record<string, unknown> = { ...stored };
     for (const { key, next } of pending) values[key] = next(values[key] as never);
-    const changed = pending.some(({ key }) => values[key] !== stored[key]);
-    return changed ? (values as unknown as PersistedState) : stored;
+    return keepIdentity(stored, values as unknown as PersistedState);
+  }
+
+  function readSaving(): Saving {
+    return pending.length > 0 && failure
+      ? { state: "failed", error: failure }
+      : { state: "saved", at: savedAt };
   }
 
   function compose(): Work {
@@ -138,7 +146,7 @@ export function createWorkStore(): WorkStore {
       undoOffer: last ? { id: last.id, label: last.label, isQuiet: last.isQuiet } : null,
       rulesVersions: rules.getVersions().filter((version) => version.text !== work.temporaryRules),
       rulesLoss: findRulesLoss(rules.getVersions(), work.temporaryRules),
-      saving,
+      saving: readSaving(),
       unreadable,
     };
   }
@@ -160,9 +168,19 @@ export function createWorkStore(): WorkStore {
     unreadable = "";
   }
 
+  function writeKeptSteps(): boolean {
+    return writeSessionJson(UNDO_KEY, { steps: keptSteps, offered });
+  }
+
   function saveSteps(): void {
-    while (!writeSessionJson(UNDO_KEY, { steps, offered }) && steps.length > 0) {
-      steps = steps.slice(1);
+    keptSteps = steps;
+    while (!writeKeptSteps() && keptSteps.length > 0) keptSteps = keptSteps.slice(1);
+  }
+
+  function saveTab(): void {
+    while (!saveTabRecord(tab) && keptSteps.length > 0) {
+      keptSteps = keptSteps.slice(1);
+      writeKeptSteps();
     }
   }
 
@@ -170,21 +188,20 @@ export function createWorkStore(): WorkStore {
     if (pending.length === 0) return;
     if (unreadable && pending.every(({ key }) => key === "selectedSlug")) return;
     const next = replay();
-    if (next === stored) {
-      pending = [];
-      return;
+    if (next !== stored) {
+      let result = savePersistedState(next);
+      while (!result.ok && rules.makeRoom()) result = savePersistedState(next);
+      if (!result.ok) {
+        failure = result.error;
+        return;
+      }
+      stored = next;
+      raw = readRawState();
+      unreadable = "";
+      savedAt = Date.now();
     }
-    let result = savePersistedState(next);
-    while (!result.ok && rules.makeRoom()) result = savePersistedState(next);
-    if (!result.ok) {
-      saving = { state: "failed", error: result.error };
-      return;
-    }
-    stored = next;
-    raw = readRawState();
     pending = [];
-    unreadable = "";
-    saving = { state: "saved", at: Date.now() };
+    failure = "";
   }
 
   function pushStep(
@@ -250,7 +267,7 @@ export function createWorkStore(): WorkStore {
     if (newRules !== shownRules && newRules !== otherRules) {
       noteRulesEdit(shownRules, newRules, isStep);
     }
-    if (tab !== tabBefore) saveTabRecord(tab);
+    if (tab !== tabBefore) saveTab();
     save();
     emit();
   }
@@ -312,6 +329,10 @@ export function createWorkStore(): WorkStore {
       refreshTimer = setTimeout(refresh, wait);
       return;
     }
+    takeNews();
+  }
+
+  function takeNews(): void {
     const before = work.temporaryRules;
     pull();
     rules.refresh();
@@ -326,20 +347,15 @@ export function createWorkStore(): WorkStore {
   }
 
   function connect(): () => void {
-    const onStorage = ({ key }: StorageEvent) => {
-      if (key === STATE_KEY || key === VERSIONS_KEY) refresh();
-    };
     const onLeave = (event: BeforeUnloadEvent) => {
-      if (saving.state === "failed") event.preventDefault();
+      if (readSaving().state === "failed") event.preventDefault();
     };
-    saveTabRecord(tab);
-    window.addEventListener("storage", onStorage);
-    window.addEventListener("pageshow", refresh);
+    saveTab();
+    const stopWatching = watchStorage([STATE_KEY, VERSIONS_KEY], refresh);
     window.addEventListener("beforeunload", onLeave);
     return () => {
       if (refreshTimer !== null) clearTimeout(refreshTimer);
-      window.removeEventListener("storage", onStorage);
-      window.removeEventListener("pageshow", refresh);
+      stopWatching();
       window.removeEventListener("beforeunload", onLeave);
     };
   }
@@ -364,10 +380,7 @@ export function createWorkStore(): WorkStore {
       rules.settle();
       emit();
     },
-    retrySave: () => {
-      save();
-      emit();
-    },
+    retrySave: takeNews,
     connect,
     endedEndToEnd: listEndToEnd(loadedTab),
   };

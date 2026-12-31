@@ -7,6 +7,7 @@ import { PartIcon } from "./PartsList.tsx";
 import { signOf } from "./partSigns.ts";
 
 export const PARTS_SHEET = "all-parts";
+const WITHOUT_WORDS = "More";
 
 const SEPARATOR = " · ";
 const CHEVRON = 20;
@@ -129,16 +130,18 @@ export function PhoneLine({ parts, words }: PhoneLineProps) {
         sum + measure(word) + CHIP + (signOf(id, tone).icon ? CHIP_ICON : 0),
       0,
     );
-  const shown =
-    parts && parts.length > 0
-      ? toShortWords(
-          shortenForPhone(parts, (text) => measureChips(text, parts) <= width - CHEVRON),
-          parts,
-        )
-      : null;
+  const short = parts
+    ? shortenForPhone(parts, (text) => measureChips(text, parts) <= width - CHEVRON)
+    : "";
   return (
     <button ref={ref} type="button" className="parts-short" popoverTarget={PARTS_SHEET}>
-      <span className="parts-words">{shown ? <ShortWords words={shown} /> : words}</span>
+      <span className="parts-words">
+        {parts && short ? (
+          <ShortWords words={toShortWords(short, parts)} />
+        ) : (
+          words || WITHOUT_WORDS
+        )}
+      </span>
       <Icon name="up" />
     </button>
   );

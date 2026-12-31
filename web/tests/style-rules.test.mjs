@@ -40,3 +40,20 @@ test("a touch device does not zoom into a field, because no field has small text
     .filter((selector) => (selector.match(/[.#:[]/g) ?? []).length > 1);
   assert.deepEqual(stronger, []);
 });
+
+test("the copy that measures your rules is as wide as the field, also beside a scrollbar", () => {
+  assert.match(bodyOf(".your-rules-page > .rules-measure"), /overflow: hidden;/);
+});
+
+test("every value with a name is used", () => {
+  const declared = new Set(rules.flatMap(({ body }) => body.match(/--[\w-]+(?=:)/g) ?? []));
+  const css = fs
+    .readdirSync(DIR)
+    .map((file) => fs.readFileSync(new URL(file, DIR), "utf8"))
+    .join("\n");
+  const used = new Set([...css.matchAll(/var\((--[\w-]+)/g)].map(([, name]) => name));
+  assert.deepEqual(
+    [...declared].filter((name) => !used.has(name)),
+    [],
+  );
+});

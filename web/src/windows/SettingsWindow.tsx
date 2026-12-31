@@ -94,14 +94,19 @@ function ProfileRow({
   );
 }
 
-function Profiles({ onEdit }: { readonly onEdit: (id: string) => void }) {
+interface ProfilesProps {
+  readonly onEdit: (profile: Profile) => void;
+  readonly onNew: () => void;
+}
+
+function Profiles({ onEdit, onNew }: ProfilesProps) {
   return (
     <Panel icon="person" title="Profiles">
       {useApp().allProfiles.map((profile) => (
-        <ProfileRow key={profile.id} profile={profile} onEdit={() => onEdit(profile.id)} />
+        <ProfileRow key={profile.id} profile={profile} onEdit={() => onEdit(profile)} />
       ))}
       <OrganizationRow />
-      <button type="button" className="quiet-button" onClick={() => onEdit(NEW_PROFILE)}>
+      <button type="button" className="quiet-button" onClick={onNew}>
         <Icon name="plus" />
         New profile
       </button>
@@ -160,19 +165,32 @@ function Keys() {
   );
 }
 
-function NewProfileForm({ onBack }: { readonly onBack: () => void }) {
-  const [profile] = useState(createNewProfile);
-  return <ProfileForm profile={profile} isNew onBack={onBack} />;
+interface Edited {
+  readonly profile: Profile;
+  readonly isNew: boolean;
+}
+
+const startNew = (): Edited => ({ profile: createNewProfile(), isNew: true });
+
+function findEdited(profiles: readonly Profile[], wanted: string | undefined): Edited | null {
+  if (wanted === NEW_PROFILE) return startNew();
+  const profile = profiles.find(({ id }) => id === wanted);
+  return profile && !profile.optInDeploy ? { profile, isNew: false } : null;
 }
 
 export function SettingsWindow({ profileId }: { readonly profileId?: string | undefined }) {
   const { allProfiles, closeWindow } = useApp();
-  const [editing, setEditing] = useState<string | null>(profileId ?? null);
-  const showSettings = () => setEditing(null);
-  if (editing === NEW_PROFILE) return <NewProfileForm onBack={showSettings} />;
-  const profile = allProfiles.find(({ id }) => id === editing);
-  if (profile) {
-    return <ProfileForm key={profile.id} profile={profile} isNew={false} onBack={showSettings} />;
+  const [edited, setEdited] = useState(() => findEdited(allProfiles, profileId));
+  if (edited) {
+    const { profile, isNew } = edited;
+    return (
+      <ProfileForm
+        key={profile.id}
+        profile={allProfiles.find(({ id }) => id === profile.id) ?? profile}
+        isNew={isNew}
+        onBack={() => setEdited(null)}
+      />
+    );
   }
   return (
     <Dialog
@@ -182,7 +200,10 @@ export function SettingsWindow({ profileId }: { readonly profileId?: string | un
       onClose={closeWindow}
     >
       <div className="window-body panels">
-        <Profiles onEdit={setEditing} />
+        <Profiles
+          onEdit={(profile) => setEdited({ profile, isNew: false })}
+          onNew={() => setEdited(startNew())}
+        />
         <Appearance />
         <BackupSection />
         <Keys />

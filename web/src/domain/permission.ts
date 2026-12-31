@@ -143,16 +143,11 @@ export function choosePermission(
   return { deliveryMode, outputMode: next === standard ? null : next };
 }
 
-export function permissionForOutputMode(
-  item: PromptItem,
-  profile: Profile,
-  value: string,
-  session: DeliveryMode | null,
-): DeliveryMode | null {
-  const byProfile = chooseByProfile(item, profile).deliveryMode;
-  if (isReadingMode(value) || (session ?? byProfile) !== "read-only") return session;
-  return byProfile === "read-only" ? "ask-before-commit" : null;
-}
+export const isReadOnlyChosen = ({
+  deliveryMode,
+  heldBackBy,
+}: Pick<Permission, "deliveryMode" | "heldBackBy">): boolean =>
+  deliveryMode === "read-only" && heldBackBy !== "OUTPUT_MODE";
 
 export function stricterOnPage(
   item: PromptItem,

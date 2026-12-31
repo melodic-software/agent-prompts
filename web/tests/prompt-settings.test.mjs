@@ -104,6 +104,29 @@ describe("settings of one prompt", () => {
     assert.equal(reloaded.current.sessionOverrides.harness, "codex");
   });
 
+  for (const [state, custom, choose] of [
+    ["on the page", "end-to-end", (tab, slug) => tab.current.setPermission(slug, "read-only")],
+    ["in the profile", "read-only", () => {}],
+  ]) {
+    test(`read only, chosen ${state}, stays when any value of the prompt changes`, async () => {
+      const profile = { id: "custom-1", name: "Mine", deliveryMode: custom };
+      fakes.localStorage.setItem(STATE_KEY, JSON.stringify({ customProfiles: [profile] }));
+      const tab = await openTab();
+      await act(() => tab.current.selectProfile("custom-1"));
+      for (const { slug, params } of manifest.prompts) {
+        await openPrompt(slug);
+        await act(() => choose(tab, slug));
+        for (const { name, options } of params.filter((param) => param.name !== "DELIVERY_MODE")) {
+          for (const option of options) {
+            await act(() => tab.current.setParam(slug, name, option));
+            const { deliveryMode } = tab.current.copies.page.effective;
+            assert.equal(deliveryMode, "read-only", `${slug}: ${name} ${option}`);
+          }
+        }
+      }
+    });
+  }
+
   test("the permission that is chosen is the one in the copy, for every prompt and from every state", async () => {
     const tab = await openTab();
     for (const item of tab.current.allPrompts) {

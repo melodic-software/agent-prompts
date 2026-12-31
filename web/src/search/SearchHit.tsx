@@ -1,4 +1,5 @@
 import { CopyButton } from "../controls/CopyButton.tsx";
+import { InlineCode } from "../controls/InlineCode.tsx";
 import { href } from "../domain/addresses.ts";
 import { mayMergeWithoutAsking } from "../domain/copyParts.ts";
 import { pluralizeLists } from "../domain/effectiveSettings.ts";
@@ -42,7 +43,7 @@ function Purpose({ hit: { item, passages } }: { readonly hit: Hit }) {
     );
   }
   const summary = summaryOf(item, app);
-  if (item.kind !== "preset") return summary;
+  if (item.kind !== "preset") return <InlineCode text={summary} />;
   const count = app.vocab.allVocabPresets.find(({ id }) => id === item.id)?.slugs.length ?? 0;
   return [pluralizeLists(count), summary].filter(Boolean).join(" · ");
 }

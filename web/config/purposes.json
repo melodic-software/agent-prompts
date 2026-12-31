@@ -30,7 +30,8 @@
       "label": "Extend this list",
       "about": "The agent improves the list itself and opens a draft pull request.",
       "words": "to extend the list",
-      "text": "Improve the vocabulary below itself, not our work. Find what experts in its field use and what is missing, and what is outdated, duplicated or in the wrong list. Check each change against at least two current, authoritative sources, and keep to the form of the list. Show me the changes with their sources first; once I agree, open a draft pull request in https://github.com/melodic-software/agent-prompts, where the lists are in prompts/vocabulary."
+      "text": "Improve the vocabulary below itself, not our work. Find what experts in its field use and what is missing, and what is outdated, duplicated or in the wrong list. Check each change against at least two current, authoritative sources, and keep to the form of the list. Show me the changes with their sources first; once I agree, open a draft pull request in https://github.com/melodic-software/agent-prompts, where the lists are in prompts/vocabulary.",
+      "libraryOnly": true
     }
   ],
   "withTask": "The vocabulary helps with the task and is not a task of its own: use its terms where they fit. Conventions and glossaries of the project come first, unless evidence shows that a change is worth its cost.",

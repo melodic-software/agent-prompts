@@ -146,15 +146,19 @@ interface ActiveFilter<T> {
   readonly chosen: ReadonlySet<string>;
 }
 
-const readFilters = <T>(
+function readFilters<T>(
   { description, table }: PreparedCollection<T>,
   { filters }: CollectionView,
-): readonly ActiveFilter<T>[] =>
-  description.filters.map((field) => ({
+): readonly ActiveFilter<T>[] {
+  const known = description.filters.map(({ id }) => id);
+  const unknown = Object.keys(filters).filter((id) => !known.includes(id));
+  if (unknown.length > 0) throw new Error(`No such filter: ${unknown.join(", ")}`);
+  return description.filters.map((field) => ({
     field,
     table: table(field),
     chosen: new Set(filters[field.id] ?? []),
   }));
+}
 
 function findFailures<T>(filters: readonly ActiveFilter<T>[], place: number): readonly number[] {
   const failures: number[] = [];

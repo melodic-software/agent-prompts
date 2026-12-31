@@ -147,9 +147,11 @@ describe("the state of the page", () => {
     );
     const universal = { ...hook.current.universalProfile, defaultVocabs: [THIRD] };
     await act(() => hook.current.saveProfile(universal));
+    const saved = hook.current.universalProfile;
+    assert.deepEqual(saved, universal);
     await act(() => hook.current.vocab.deleteLocalVocab(list.slug));
     assert.deepEqual(hook.current.customProfiles.at(-1).defaultVocabs, [SECOND]);
-    assert.equal(hook.current.universalProfile, universal);
+    assert.equal(hook.current.universalProfile, saved);
     await act(() => hook.current.undoLastStep());
     assert.deepEqual(hook.current.customProfiles.at(-1).defaultVocabs, [list.slug, SECOND]);
   });
@@ -265,6 +267,25 @@ describe("the state of the page", () => {
       assert.match(saidBy(tab), /^Ticked 1 term in “/);
       await act(() => tab.current.undoLastStep());
       assert.equal(text(), whole);
+    });
+
+    test("an edit of an own list leaves the ticks on their terms", async () => {
+      const tab = await openTab();
+      const save = async (existingSlug, body) => {
+        let slug;
+        await act(() => {
+          slug = tab.current.vocab.saveLocalVocab({ ...OWN_LIST, existingSlug, body });
+        });
+        return slug;
+      };
+      const slug = await save(null, "## Core\n\n- One\n- Two (old)\n- Three");
+      await act(() => tab.current.lists.setTicks(slug, ["core:1"]));
+      await save(slug, "## Core\n\n- Two (new)\n- Three");
+      assert.deepEqual(tab.current.lists.ticks, { [slug]: ["core:0"] });
+      await act(() => tab.current.undoLastStep());
+      assert.deepEqual(tab.current.lists.ticks, { [slug]: ["core:1"] });
+      await save(slug, "## Core\n\n- Three");
+      assert.deepEqual(tab.current.lists.ticks, {});
     });
 
     test("a deleted own list leaves every choice, and Undo returns it to all of them", async () => {

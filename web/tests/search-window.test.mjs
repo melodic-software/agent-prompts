@@ -48,6 +48,22 @@ describe("a hit", () => {
     assert.equal(first, `## ${hit.passages[0].section.title}`);
   });
 
+  test("keeps a first heading that says something else than the name", () => {
+    const item = { kind: "own-rules", id: "own-rules", name: "Your rules", own: true };
+    const previewOf = (temporaryRules) =>
+      texts.previewOf({ item, passages: [] }, { ...things, cards: { temporaryRules } });
+    assert.equal(previewOf("# Deployment policy\n\n- a"), "# Deployment policy\n\n- a");
+    assert.equal(previewOf("# Your rules\n\n- a"), "- a");
+  });
+
+  test("shows the part under a heading with code in it", () => {
+    const item = { kind: "own-rules", id: "own-rules", name: "Your rules", own: true };
+    const cards = { temporaryRules: "- a\n\n## Use `git` well\n\n- b" };
+    const passages = [{ section: { id: "use-git-well", title: "Use git well" } }];
+    const preview = texts.previewOf({ item, passages }, { ...things, cards });
+    assert.equal(preview, "## Use `git` well\n\n- b");
+  });
+
   test("of every kind in the library opens a page that exists", () => {
     const lost = index
       .map((item) => href(targets.routeOf({ item, passages: [] }, manifest.vocabularies)))
