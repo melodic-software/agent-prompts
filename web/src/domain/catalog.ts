@@ -98,11 +98,7 @@ function listEntries(manifest: Manifest): readonly CatalogEntry[] {
       summary: vocab.summary,
       category: vocab.domain,
       path: vocab.path,
-      route: {
-        kind: "vocab-list",
-        domainSlug: vocab.domainSlug,
-        slug: vocab.slug,
-      } as const,
+      route: { kind: "vocab-list", domainSlug: vocab.domainSlug, slug: vocab.slug } as const,
     })),
     ...manifest.vocabDomains.map((domain) => ({
       slug: domain.slug,

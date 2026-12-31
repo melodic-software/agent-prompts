@@ -15,12 +15,7 @@ interface ChosenLists {
 export const chooseLists = (
   { slugs, terms }: ChosenLists,
   format: ListFormat = "terms",
-): ListsChoice => ({
-  kind: "lists",
-  slugs,
-  format,
-  ...(terms ? { terms } : {}),
-});
+): ListsChoice => ({ kind: "lists", slugs, format, ...(terms ? { terms } : {}) });
 
 /** The lists that are on, with the terms that are ticked in them. */
 export function listsThatAreOn({ lists }: App): ChosenLists {

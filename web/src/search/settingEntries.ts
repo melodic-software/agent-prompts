@@ -10,30 +10,15 @@ const openSettings = ({ openWindow }: App): void => openWindow({ kind: "settings
 
 /** The settings and small acts that Search finds by name. */
 export const SETTING_ENTRIES: readonly SettingEntry[] = [
-  {
-    id: "theme",
-    name: "Theme",
-    otherNames: ["dark", "light", "appearance"],
-    open: openSettings,
-  },
+  { id: "theme", name: "Theme", otherNames: ["dark", "light", "appearance"], open: openSettings },
   {
     id: "back-up",
     name: "Save backup",
     otherNames: ["export", "back up", "download"],
     open: openSettings,
   },
-  {
-    id: "restore",
-    name: "Restore…",
-    otherNames: ["import", "backup"],
-    open: openSettings,
-  },
-  {
-    id: "profiles",
-    name: "Profiles",
-    otherNames: ["defaults"],
-    open: openSettings,
-  },
+  { id: "restore", name: "Restore…", otherNames: ["import", "backup"], open: openSettings },
+  { id: "profiles", name: "Profiles", otherNames: ["defaults"], open: openSettings },
   {
     id: "new-profile",
     name: "New profile",
@@ -52,10 +37,5 @@ export const SETTING_ENTRIES: readonly SettingEntry[] = [
     otherNames: ["new vocabulary list"],
     open: ({ openWindow }) => openWindow({ kind: "edit-list" }),
   },
-  {
-    id: "keys",
-    name: "Keys",
-    otherNames: ["shortcuts", "keyboard"],
-    open: openSettings,
-  },
+  { id: "keys", name: "Keys", otherNames: ["shortcuts", "keyboard"], open: openSettings },
 ];

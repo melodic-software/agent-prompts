@@ -37,11 +37,7 @@ export function routeOf(
     case "preset":
       return { kind: "vocab-preset", presetId: id };
     case "flow":
-      return {
-        kind: "vocab-flow",
-        flowId: id,
-        stage: section === null ? null : Number(section),
-      };
+      return { kind: "vocab-flow", flowId: id, stage: section === null ? null : Number(section) };
     case "profile":
     case "setting":
       return null;
@@ -76,10 +72,7 @@ function oneSection(
 
 interface OwnThings {
   readonly allVocabs: readonly VocabDoc[];
-  readonly allVocabPresets: readonly {
-    readonly id: string;
-    readonly slugs: readonly string[];
-  }[];
+  readonly allVocabPresets: readonly { readonly id: string; readonly slugs: readonly string[] }[];
 }
 
 /** What Copy on a hit takes: this one thing. A prompt takes the cards, lists and rules that are on with it. */

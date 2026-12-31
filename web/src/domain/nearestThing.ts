@@ -75,10 +75,7 @@ export function choosePlace(
     const nearest = findNearestRoute(missing, shelf);
     const text = `There is no ${missing.what} “${missing.name}”.`;
     return nearest
-      ? {
-          route: nearest,
-          notice: { text: `${text} This is the nearest one.`, search: null },
-        }
+      ? { route: nearest, notice: { text: `${text} This is the nearest one.`, search: null } }
       : { route, notice: { text, search: missing.name } };
   }
   if (unknown.length === 0) return { route, notice: null };
@@ -87,10 +84,7 @@ export function choosePlace(
     unknown.length === 1 ? `a ${kind} that does not exist` : `${kind}s that do not exist`;
   return {
     route,
-    notice: {
-      text: `The link names ${what}: ${listNames(unknown)}.`,
-      search: null,
-    },
+    notice: { text: `The link names ${what}: ${listNames(unknown)}.`, search: null },
   };
 }
 

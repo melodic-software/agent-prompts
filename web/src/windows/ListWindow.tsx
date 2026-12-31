@@ -16,10 +16,7 @@ export function ListWindow({ slug, from }: ListWindowProps) {
     <OwnTextForm
       thing="list"
       draftKey={`list:${slug ?? from ?? "new"}`}
-      start={{
-        title: from ? `${title} (own)` : title,
-        text: doc ? stripOwnTitle(doc) : "",
-      }}
+      start={{ title: from ? `${title} (own)` : title, text: doc ? stripOwnTitle(doc) : "" }}
       hint="“## Heading” starts a section, “- term (explanation)” is a term."
       onSave={(newTitle, body) => {
         const saved = vocab.saveLocalVocab({

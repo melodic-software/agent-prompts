@@ -1,7 +1,4 @@
-const LABEL_COLLATOR = new Intl.Collator(undefined, {
-  sensitivity: "base",
-  numeric: true,
-});
+const LABEL_COLLATOR = new Intl.Collator(undefined, { sensitivity: "base", numeric: true });
 
 export function compareLabels(a: string, b: string): number {
   return LABEL_COLLATOR.compare(a, b);
@@ -26,13 +23,7 @@ export function searchKey(words: readonly string[]): string {
   return words.map((word) => ` ${word}`).join("");
 }
 
-export const NAME_MATCH = {
-  exact: 0,
-  begins: 1,
-  words: 2,
-  contains: 3,
-  none: 4,
-} as const;
+export const NAME_MATCH = { exact: 0, begins: 1, words: 2, contains: 3, none: 4 } as const;
 
 /** How well a name fits what was typed; smaller is better. The one ranking of all searches. */
 export function rankName(nameKey: string, words: readonly string[]): number {

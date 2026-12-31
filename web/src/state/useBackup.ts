@@ -63,11 +63,7 @@ export function useBackup({ session, activeProfileId, say }: BackupOptions) {
   }
 
   const lastBackup = useMemo(
-    () =>
-      last && {
-        at: last.at,
-        changedSince: last.fingerprint !== takeFingerprint(payload),
-      },
+    () => last && { at: last.at, changedSince: last.fingerprint !== takeFingerprint(payload) },
     [last, payload],
   );
 

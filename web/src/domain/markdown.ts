@@ -27,11 +27,7 @@ const CONTAINERS = [
 
 type MarkdownLink =
   | { readonly type: "link" | "anchor"; readonly href: string }
-  | {
-      readonly type: "docLink";
-      readonly target: DocLinkTarget;
-      readonly hash: string;
-    };
+  | { readonly type: "docLink"; readonly target: DocLinkTarget; readonly hash: string };
 
 type MarkdownBranch =
   | MarkdownLink
@@ -41,21 +37,13 @@ type MarkdownBranch =
 
 export type MarkdownNode =
   | { readonly type: "text" | "code"; readonly text: string }
-  | {
-      readonly type: "codeBlock";
-      readonly text: string;
-      readonly language: string;
-    }
+  | { readonly type: "codeBlock"; readonly text: string; readonly language: string }
   | { readonly type: "hr" | "br" }
   | (MarkdownBranch & { readonly children: readonly MarkdownNode[] });
 
 const HTTP_URL = /^https?:\/\/[^/?#\s]/i;
 const RELATIVE_URL = /^(?!\/\/)[^:/?#]*(?:[/?#]|$)/;
-const markdown = new MarkdownIt({
-  html: false,
-  linkify: true,
-  typographer: false,
-});
+const markdown = new MarkdownIt({ html: false, linkify: true, typographer: false });
 markdown.linkify.set({ fuzzyLink: false, fuzzyEmail: false });
 markdown.validateLink = (href) => HTTP_URL.test(href) || RELATIVE_URL.test(href);
 
@@ -109,10 +97,7 @@ export function buildDocsByPath(
     map.set(doc.path, { tab: "rules", id: doc.id });
   }
   if (manifest.vocabularyIndex) {
-    map.set(manifest.vocabularyIndex.path, {
-      tab: "vocabulary",
-      id: "__index__",
-    });
+    map.set(manifest.vocabularyIndex.path, { tab: "vocabulary", id: "__index__" });
   }
   map.set(VOCAB_FLOWS_INDEX_PATH, { tab: "vocabulary", id: "__flows__" });
   for (const flow of manifest.vocabFlows ?? []) {
@@ -201,11 +186,7 @@ function leafFor(token: Token): MarkdownNode {
     case "fence":
     case "code_block": {
       const language = (token.info.trim().split(/\s+/, 1)[0] ?? "").replace(/[^a-zA-Z0-9_-]/g, "");
-      return {
-        type: "codeBlock",
-        text: token.content.replace(/\n$/, ""),
-        language,
-      };
+      return { type: "codeBlock", text: token.content.replace(/\n$/, ""), language };
     }
     case "code_inline":
       return { type: "code", text: token.content };

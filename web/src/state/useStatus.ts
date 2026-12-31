@@ -30,10 +30,7 @@ function sayCopy(
   const missing = findMissing(status.parts);
   const isOfPage = JSON.stringify(status.request) === JSON.stringify(request);
   if (isOfPage && !isTaken) {
-    return {
-      text: `Changed since the copy at ${clockTime(status.at)}`,
-      tone: "plain",
-    };
+    return { text: `Changed since the copy at ${clockTime(status.at)}`, tone: "plain" };
   }
   const what = isTaken ? "" : `: ${describeParts(status.parts, true)}`;
   const copied = `${withTimes(status)}${what}`;
@@ -77,11 +74,7 @@ export interface Announcement {
 export function announce(message: Message | null, status: CopyStatus | null): Announcement {
   if (message) {
     const { id, text, tone, isQuiet } = message;
-    return {
-      id: `message-${id}`,
-      text: isQuiet ? "" : text,
-      isAlert: tone === "danger",
-    };
+    return { id: `message-${id}`, text: isQuiet ? "" : text, isAlert: tone === "danger" };
   }
   if (!status) return { id: "", text: "", isAlert: false };
   const id = `copy-${status.at}`;

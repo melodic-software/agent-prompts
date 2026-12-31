@@ -42,10 +42,7 @@ export function splitTermGloss(raw: string): { lead: string; gloss: string } {
   if (start <= 0 || start >= trimmed.length - 2 || !/\s/.test(trimmed[start - 1] ?? "")) {
     return { lead: trimmed, gloss: "" };
   }
-  return {
-    lead: trimmed.slice(0, start).trimEnd(),
-    gloss: trimmed.slice(start),
-  };
+  return { lead: trimmed.slice(0, start).trimEnd(), gloss: trimmed.slice(start) };
 }
 
 type MutableSection = {
@@ -58,12 +55,7 @@ function appendBulletItem(section: MutableSection, rawTerm: string): void {
   const raw = rawTerm.trim();
   if (!raw) return;
   const { lead, gloss } = splitTermGloss(raw);
-  section.items.push({
-    id: `${section.id}:${section.items.length}`,
-    raw,
-    lead,
-    gloss,
-  });
+  section.items.push({ id: `${section.id}:${section.items.length}`, raw, lead, gloss });
 }
 
 export function parseVocabSections(content: string): VocabSection[] {

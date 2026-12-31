@@ -46,11 +46,7 @@ export const pluralizeCards = (count: number): string => `${count} card${count =
 export function composeCombinedCards(
   cards: readonly PromptCard[],
   selectedSlugs: readonly string[],
-): {
-  readonly text: string;
-  readonly ordered: readonly PromptCard[];
-  readonly totalWords: number;
-} {
+): { readonly text: string; readonly ordered: readonly PromptCard[]; readonly totalWords: number } {
   const selected = new Set(selectedSlugs);
   const ordered = cards
     .filter((card) => selected.has(card.slug))

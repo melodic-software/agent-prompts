@@ -30,11 +30,7 @@ export function createDefaultUniversalProfile(): Profile {
 }
 
 export function createNewProfile(): Profile {
-  return {
-    id: `custom-${Date.now()}`,
-    name: "New profile",
-    ...createProfileDefaults(),
-  };
+  return { id: `custom-${Date.now()}`, name: "New profile", ...createProfileDefaults() };
 }
 
 export function createGeneralSessionItem({

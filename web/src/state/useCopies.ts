@@ -76,14 +76,7 @@ export function useCopies(options: Options) {
   const [last, setLast] = useState<LastCopy | null>(null);
 
   const library = useMemo<CopyLibrary>(
-    () => ({
-      manifest,
-      prompts,
-      profiles,
-      vocabs,
-      ownRules: work.temporaryRules,
-      learning,
-    }),
+    () => ({ manifest, prompts, profiles, vocabs, ownRules: work.temporaryRules, learning }),
     [manifest, prompts, profiles, vocabs, work.temporaryRules, learning],
   );
   const { activeProfileId, overridesOn, promptSettings, attachedVocabs, tickedTerms } = work;
@@ -166,10 +159,7 @@ export function useCopies(options: Options) {
       copyStore.add(choice, withoutTaskWords(choice, prompts), at);
       if ("from" in request && request.from === "prompt-page") {
         const { [request.slug]: values = {} } = settings.paramValues;
-        store.set("copiedValues", (prev) => ({
-          ...prev,
-          [request.slug]: values,
-        }));
+        store.set("copiedValues", (prev) => ({ ...prev, [request.slug]: values }));
       }
     },
     [library, settings, prompts, send, say, copyStore, store],

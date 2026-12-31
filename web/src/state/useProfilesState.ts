@@ -17,10 +17,7 @@ const OPT_IN_ORG_NAME = getOptInOrgProfileName();
 export type RemoteOverridesStatus = "idle" | "loading" | "ready" | "error";
 export function withoutDefaultVocab(profile: Profile, slug: string): Profile {
   return profile.defaultVocabs?.includes(slug)
-    ? {
-        ...profile,
-        defaultVocabs: profile.defaultVocabs.filter((s) => s !== slug),
-      }
+    ? { ...profile, defaultVocabs: profile.defaultVocabs.filter((s) => s !== slug) }
     : profile;
 }
 

@@ -24,10 +24,7 @@ export const EMPTY_PROMPT_SETTINGS: PromptSettings = {
   refPin: "main",
 };
 
-export const EMPTY_SESSION_OVERRIDES: SessionOverrides = {
-  ...EMPTY_PROMPT_SETTINGS,
-  vocabs: null,
-};
+export const EMPTY_SESSION_OVERRIDES: SessionOverrides = { ...EMPTY_PROMPT_SETTINGS, vocabs: null };
 
 export const OUTPUT_MODES: readonly OutputMode[] = ["compact", "inline", "task-only"];
 export const CONTEXT_LOADING_MODES: readonly ContextLoading[] = ["progressive", "exhaustive"];
@@ -91,10 +88,7 @@ export function resolveEffectiveSettings(
       differsFromDefaults(defaults, resolved) || sessionOverrides.refPin !== "main",
     canSaveToProfile:
       (sessionOverrides.deliveryMode ?? profile.deliveryMode) !== profile.deliveryMode ||
-      differsFromDefaults(defaults, {
-        ...resolved,
-        deliveryMode: defaults.deliveryMode,
-      }),
+      differsFromDefaults(defaults, { ...resolved, deliveryMode: defaults.deliveryMode }),
   };
 }
 

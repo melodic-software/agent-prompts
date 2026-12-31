@@ -58,10 +58,7 @@ describe("cards and own rules on a prompt", () => {
   test("the own rules survive a reload, an export and an import", async (t) => {
     const store = new Map();
     let exported;
-    const saved = {
-      localStorage: globalThis.localStorage,
-      document: globalThis.document,
-    };
+    const saved = { localStorage: globalThis.localStorage, document: globalThis.document };
     t.after(() => Object.assign(globalThis, saved));
     t.mock.method(URL, "createObjectURL", (blob) => {
       exported = blob;

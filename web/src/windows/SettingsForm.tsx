@@ -340,14 +340,8 @@ function ProfileSettingsForm({
 }
 
 type SettingsFormProps =
-  | {
-      readonly of: "prompt";
-      readonly onChange: (patch: Partial<PromptSettings>) => void;
-    }
-  | {
-      readonly of: Profile;
-      readonly onChange: (patch: Partial<Profile>) => void;
-    };
+  | { readonly of: "prompt"; readonly onChange: (patch: Partial<PromptSettings>) => void }
+  | { readonly of: Profile; readonly onChange: (patch: Partial<Profile>) => void };
 
 /** The rare settings of a copy: for one prompt instead of what the profile says, or for the profile itself. */
 export function SettingsForm(props: SettingsFormProps) {

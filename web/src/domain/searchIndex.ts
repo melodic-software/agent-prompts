@@ -197,10 +197,7 @@ function indexVocabulary(doc: VocabDoc): readonly IndexedItem[] {
   const own = Boolean(doc.isLocal);
   const sections = parseVocabSections(doc.content);
   const terms = sections.flatMap(({ id, title, items }) =>
-    plainBlocks([title, ...items.map((item) => item.raw.replaceAll("`", ""))], {
-      id,
-      title,
-    }),
+    plainBlocks([title, ...items.map((item) => item.raw.replaceAll("`", ""))], { id, title }),
   );
   return [
     indexItem({
@@ -255,10 +252,7 @@ function indexFlow(flow: VocabFlow): IndexedItem {
     blocks: [
       ...plainBlocks([flow.summary]),
       ...flow.stages.flatMap(({ order, name, goal, roles, exitGate }) =>
-        plainBlocks([name, goal, roles.join(", "), exitGate], {
-          id: String(order),
-          title: name,
-        }),
+        plainBlocks([name, goal, roles.join(", "), exitGate], { id: String(order), title: name }),
       ),
     ],
   });

@@ -40,19 +40,11 @@ export type CopyPart =
   | { readonly kind: "stage"; readonly flow: string; readonly stage: string }
   | { readonly kind: "assignment" }
   | { readonly kind: "document"; readonly title: string }
-  | {
-      readonly kind: "setting";
-      readonly name: keyof PromptSettings;
-      readonly words: string;
-    }
+  | { readonly kind: "setting"; readonly name: keyof PromptSettings; readonly words: string }
   | { readonly kind: "profile"; readonly name: string }
   | { readonly kind: "overrides"; readonly included: boolean }
   | { readonly kind: "left-on-page"; readonly what: readonly string[] }
-  | {
-      readonly kind: "own-rules";
-      readonly included: boolean;
-      readonly lines: number;
-    };
+  | { readonly kind: "own-rules"; readonly included: boolean; readonly lines: number };
 
 const capitalize = (word: string): string => word.charAt(0).toUpperCase() + word.slice(1);
 

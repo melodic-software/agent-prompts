@@ -32,11 +32,7 @@ interface PermissionWords {
 
 /** What the agent may do, from the least freedom to the most, in the words of the page. */
 export const PERMISSIONS: readonly PermissionWords[] = [
-  {
-    mode: "read-only",
-    label: "Read only",
-    meaning: "Looks and reports. Changes nothing.",
-  },
+  { mode: "read-only", label: "Read only", meaning: "Looks and reports. Changes nothing." },
   {
     mode: "ask-before-commit",
     label: "Ask before commit",

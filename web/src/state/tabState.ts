@@ -79,12 +79,7 @@ export function withoutEndToEnd<T extends Partial<TabState>>(state: T): T {
   return {
     ...state,
     ...(chosen.length > 0
-      ? {
-          promptSettings: {
-            ...promptSettings,
-            ...Object.fromEntries(settings),
-          },
-        }
+      ? { promptSettings: { ...promptSettings, ...Object.fromEntries(settings) } }
       : {}),
     ...(asked.length > 0 ? { paramValues: { ...paramValues, ...Object.fromEntries(values) } } : {}),
   };
@@ -92,13 +87,7 @@ export function withoutEndToEnd<T extends Partial<TabState>>(state: T): T {
 
 export function loadTabRecord(saved: PersistedState): TabRecord {
   const { selectedSlug, activeProfileId, overridesOn, orgOptInEnabled } = saved;
-  const fresh = {
-    ...CLEAN_TAB,
-    selectedSlug,
-    activeProfileId,
-    overridesOn,
-    orgOptInEnabled,
-  };
+  const fresh = { ...CLEAN_TAB, selectedSlug, activeProfileId, overridesOn, orgOptInEnabled };
   const raw = readSessionJson(TAB_KEY);
   if (!isRecord(raw)) return fresh;
   return {
