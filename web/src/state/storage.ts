@@ -29,6 +29,10 @@ const PREFS_KEY = "agent_prompts_prefs_v1";
 export interface Prefs {
   readonly themeMode: ThemeMode;
   readonly slashOpensSearch: boolean;
+  /** Links to a search service that explains terms. */
+  readonly learningOn: boolean;
+  /** The id of that service; empty until a person chooses one. */
+  readonly learningService: string;
 }
 
 const THEME_MODES: readonly ThemeMode[] = ["system", "light", "dark"];
@@ -312,6 +316,8 @@ export function loadPrefs(): Prefs {
   return {
     themeMode: oneOf(THEME_MODES, saved.themeMode, "system"),
     slashOpensSearch: saved.slashOpensSearch !== false,
+    learningOn: saved.learningOn !== false,
+    learningService: stringOrEmpty(saved.learningService),
   };
 }
 
