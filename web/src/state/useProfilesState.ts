@@ -7,32 +7,32 @@ import {
   fetchRemoteOverrides,
   getOptInOrgProfileName,
   getOptInOrgProfileUrl,
-  type StorageWriteResult,
 } from "./storage.ts";
-import type { ShowToastFn, ToastOptions } from "./useToast.ts";
-import type { useWork } from "./useWork.ts";
+import type { SayFn } from "./useMessages.ts";
+import type { Session } from "./useWork.ts";
 
 const OPT_IN_ORG_URL = getOptInOrgProfileUrl();
 const OPT_IN_ORG_NAME = getOptInOrgProfileName();
 
 export type RemoteOverridesStatus = "idle" | "loading" | "ready" | "error";
-export type StorageErrorKey = "theme" | "sessionDefaults";
-
 export function withoutDefaultVocab(profile: Profile, slug: string): Profile {
   return profile.defaultVocabs?.includes(slug)
-    ? { ...profile, defaultVocabs: profile.defaultVocabs.filter((s) => s !== slug) }
+    ? {
+        ...profile,
+        defaultVocabs: profile.defaultVocabs.filter((s) => s !== slug),
+      }
     : profile;
 }
 
 export function useProfilesState(options: {
-  readonly session: ReturnType<typeof useWork>;
-  readonly showToast: ShowToastFn;
+  readonly session: Session;
+  readonly say: SayFn;
   readonly optInOrgUrl?: string;
   readonly optInOrgName?: string;
 }) {
   const {
     session: { store, work },
-    showToast,
+    say,
     optInOrgUrl = OPT_IN_ORG_URL,
     optInOrgName = OPT_IN_ORG_NAME,
   } = options;
@@ -44,20 +44,9 @@ export function useProfilesState(options: {
     orgOptInEnabled ? "loading" : "idle",
   );
   const [remoteOverridesError, setRemoteOverridesError] = useState<string | null>(null);
-  const [storageErrors, setStorageErrors] = useState<Record<StorageErrorKey, string | null>>({
-    theme: null,
-    sessionDefaults: null,
-  });
   const announcedOptInRef = useRef(false);
   const remoteAbortRef = useRef<AbortController | null>(null);
-  const lastStorageErrorsRef = useRef<Record<StorageErrorKey, string | null>>({
-    theme: null,
-    sessionDefaults: null,
-  });
-
-  const notifyToast = useEffectEvent((message: string, toastOptions?: ToastOptions) => {
-    showToast(message, toastOptions);
-  });
+  const tell = useEffectEvent<SayFn>((text, tone) => say(text, tone));
 
   const optInOrgProfile = useMemo(
     () => (optInOrgUrl ? createOptInOrgProfile(optInOrgUrl, optInOrgName, optInOrgBody) : null),
@@ -76,12 +65,12 @@ export function useProfilesState(options: {
         setOptInOrgBody(result.text);
         setRemoteOverridesStatus("ready");
         setRemoteOverridesError(null);
-        if (announceOnSuccess) notifyToast("Opt-in organization profile loaded");
+        if (announceOnSuccess) tell("The profile of the organization is loaded");
         return;
       }
       setRemoteOverridesStatus("error");
       setRemoteOverridesError(result.error);
-      notifyToast(result.error, { tone: "error" });
+      tell(result.error, "danger");
     });
   }, []);
 
@@ -107,16 +96,6 @@ export function useProfilesState(options: {
     runRemoteFetch(optInOrgUrl, true);
   }, [optInOrgUrl, orgOptInEnabled, runRemoteFetch]);
 
-  const reportStorageResult = useCallback((key: StorageErrorKey, result: StorageWriteResult) => {
-    const nextError = result.ok ? null : result.error;
-    if (lastStorageErrorsRef.current[key] === nextError) return;
-    lastStorageErrorsRef.current[key] = nextError;
-    setStorageErrors((prev) => (prev[key] === nextError ? prev : { ...prev, [key]: nextError }));
-    if (nextError) notifyToast(nextError, { tone: "error" });
-  }, []);
-
-  const storageWarning = storageErrors.theme ?? storageErrors.sessionDefaults;
-
   const allProfiles = useMemo<readonly Profile[]>(() => {
     const list: Profile[] = [universalProfile];
     if (optInOrgProfile && orgOptInEnabled) list.push(optInOrgProfile);
@@ -134,7 +113,7 @@ export function useProfilesState(options: {
   useEffect(() => {
     if (!activeIsMissing) lastNameRef.current = activeName;
     else if (lastNameRef.current !== activeName) {
-      notifyToast(`"${lastNameRef.current}" was deleted. This tab uses "${activeName}" now.`);
+      tell(`Profile “${lastNameRef.current}” was deleted. This tab uses “${activeName}” now.`);
       lastNameRef.current = activeName;
     }
   }, [activeIsMissing, activeName]);
@@ -149,20 +128,21 @@ export function useProfilesState(options: {
     const ended = Object.values(work.promptSettings).flatMap(describeOverrides);
     const lists = work.attachedVocabs?.length ?? 0;
     const removed = [...new Set(ended), ...(lists > 0 ? [pluralizeLists(lists)] : [])];
-    const message = `Switched profile to "${name}"`;
-    return removed.length > 0 ? `${message}, removed: ${removed.join(", ")}` : message;
+    const message = `Profile “${name}” is in use`;
+    return removed.length > 0 ? `${message}; cleared: ${removed.join(", ")}` : message;
   }
 
   function duplicateProfile(source: Profile): Profile {
     const copy: Profile = {
       ...source,
       id: `custom-${Date.now()}`,
-      name: `${source.name.replace(/\s*\(opt-in\)$/i, "")} (custom)`,
+      name: `${source.name.replace(/\s*\(opt-in\)$/i, "")} (copy)`,
       builtin: false,
       optInDeploy: false,
     };
-    store.set("customProfiles", (prev) => [...prev, copy]);
-    showToast(`Created editable copy "${copy.name}"`);
+    store.step(`Made profile “${copy.name}”`, () =>
+      store.set("customProfiles", (prev) => [...prev, copy]),
+    );
     return copy;
   }
 
@@ -179,7 +159,7 @@ export function useProfilesState(options: {
 
   function saveProfile(updated: Profile, options: { readonly use?: boolean } = {}) {
     const switches = options.use === true && updated.id !== activeProfile.id;
-    const label = `Saved defaults for "${updated.name}"`;
+    const label = `Saved profile “${updated.name}”`;
     store.step(switches ? `${label}. ${describeSwitch(updated.name)}` : label, () => {
       applyProfileUpdate(updated);
       if (switches) activate(updated);
@@ -188,7 +168,7 @@ export function useProfilesState(options: {
 
   function deleteProfile(profileId: string) {
     const name = customProfiles.find((p) => p.id === profileId)?.name ?? "";
-    store.step(`Deleted profile "${name}"`, () => {
+    store.step(`Deleted profile “${name}”`, () => {
       store.set("customProfiles", (prev) => prev.filter((p) => p.id !== profileId));
       if (activeProfileId === profileId) store.set("activeProfileId", "universal");
     });
@@ -201,7 +181,7 @@ export function useProfilesState(options: {
     const target = next ? optInOrgProfile : universalProfile;
     const switches = next || activeProfileId === optInOrgProfile.id;
     if (!next) setOptInOrgBody("");
-    const label = switches ? describeSwitch(target.name) : "Opt-in organization profile disabled";
+    const label = switches ? describeSwitch(target.name) : "The profile of the organization is off";
     store.step(label, () => {
       store.set("orgOptInEnabled", next);
       if (switches) activate(target);
@@ -222,11 +202,9 @@ export function useProfilesState(options: {
     remoteOverridesStatus,
     remoteOverridesError,
     retryRemoteOverrides,
-    storageWarning,
-    reportStorageResult,
     activeProfileId,
     overridesOn,
-    toggleOverrides: () => store.set("overridesOn", (on) => !on),
+    includeProfileRules: () => store.set("overridesOn", true),
     allProfiles,
     activeProfile,
     duplicateProfile,

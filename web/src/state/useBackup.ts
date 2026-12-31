@@ -1,28 +1,26 @@
-import type { Profile } from "../domain/types.ts";
+import { useMemo, useState } from "react";
+
+import type { BackupPayload, Profile, Work } from "../domain/types.ts";
 import {
+  askToKeepData,
   type BackupContents,
   type BackupReview,
   downloadText,
   exportBackupJson,
+  readLastBackup,
   reviewBackup,
+  takeFingerprint,
+  writeLastBackup,
 } from "./backup.ts";
 import { readUnreadableCopy } from "./storage.ts";
-import type { ShowToastFn } from "./useToast.ts";
-import { lastUndoAction, type useWork } from "./useWork.ts";
+import type { SayFn } from "./useMessages.ts";
+import type { Session } from "./useWork.ts";
 
-interface BackupOptions {
-  readonly session: ReturnType<typeof useWork>;
-  readonly activeProfileId: string;
-  readonly showToast: ShowToastFn;
-}
-
-export function useBackup({ session, activeProfileId, showToast }: BackupOptions) {
-  const { store, work } = session;
-
-  function handleExportJson() {
-    const { universalProfile, customProfiles, localPrompts, localVocabs } = work;
-    const { customVocabPresets, pinned, temporaryRules } = work;
-    exportBackupJson({
+function usePayload(work: Work): Omit<BackupPayload, "version"> {
+  const { universalProfile, customProfiles, localPrompts, localVocabs } = work;
+  const { customVocabPresets, pinned, temporaryRules } = work;
+  return useMemo(
+    () => ({
       universalProfile,
       customProfiles,
       localPrompts,
@@ -30,17 +28,52 @@ export function useBackup({ session, activeProfileId, showToast }: BackupOptions
       customVocabPresets,
       pinned,
       temporaryRules,
-    });
-    showToast("Exported local backup JSON", lastUndoAction(store));
+    }),
+    [
+      universalProfile,
+      customProfiles,
+      localPrompts,
+      localVocabs,
+      customVocabPresets,
+      pinned,
+      temporaryRules,
+    ],
+  );
+}
+
+interface BackupOptions {
+  readonly session: Session;
+  readonly activeProfileId: string;
+  readonly say: SayFn;
+}
+
+export function useBackup({ session, activeProfileId, say }: BackupOptions) {
+  const { store, work } = session;
+  const payload = usePayload(work);
+  const [last, setLast] = useState(readLastBackup);
+  const [isUnreadableSaved, setUnreadableSaved] = useState(false);
+
+  function handleExportJson() {
+    exportBackupJson(payload);
+    askToKeepData();
+    const backup = { at: Date.now(), fingerprint: takeFingerprint(payload) };
+    writeLastBackup(backup);
+    setLast(backup);
+    say("Saved a backup file");
   }
 
+  const lastBackup = useMemo(
+    () =>
+      last && {
+        at: last.at,
+        changedSince: last.fingerprint !== takeFingerprint(payload),
+      },
+    [last, payload],
+  );
+
   async function reviewImport(file: File): Promise<BackupReview | null> {
-    const review = await reviewBackup(file, store.getSnapshot().work);
-    if (!review) {
-      showToast(`"${file.name}" is not a backup of this page. Nothing was changed.`, {
-        tone: "error",
-      });
-    }
+    const review = await reviewBackup(file);
+    if (!review) say(`“${file.name}” is not a backup of this page. Nothing was changed.`, "danger");
     return review;
   }
 
@@ -50,7 +83,7 @@ export function useBackup({ session, activeProfileId, showToast }: BackupOptions
       contents.customProfiles !== undefined &&
       work.customProfiles.some(isActive) &&
       !contents.customProfiles.some(isActive);
-    store.step(`Imported "${fileName}"`, () => {
+    store.step(`Restored “${fileName}”`, () => {
       for (const key of Object.keys(contents) as (keyof BackupContents)[]) {
         const value = contents[key];
         if (value !== undefined) store.set(key, value);
@@ -61,9 +94,13 @@ export function useBackup({ session, activeProfileId, showToast }: BackupOptions
 
   return {
     handleExportJson,
+    lastBackup,
     reviewImport,
     applyImport,
-    exportUnreadable: () =>
-      downloadText("agent-prompts-unreadable-data.json", readUnreadableCopy()),
+    isUnreadableSaved,
+    exportUnreadable: () => {
+      downloadText("agent-prompts-unreadable-data.json", readUnreadableCopy());
+      setUnreadableSaved(true);
+    },
   };
 }

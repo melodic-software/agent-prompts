@@ -1,0 +1,36 @@
+import { useCallback, useEffect, useState } from "react";
+
+import { applyDocumentTheme, loadPrefs, type Prefs, savePrefs } from "./storage.ts";
+import type { SayFn } from "./useMessages.ts";
+
+/** How the page looks and answers. A choice is applied and saved at once. */
+export function usePrefs(say: SayFn) {
+  const [prefs, setPrefs] = useState(loadPrefs);
+  const { themeMode } = prefs;
+
+  useEffect(() => {
+    applyDocumentTheme(themeMode);
+    if (themeMode !== "system" || !window.matchMedia) return;
+    const mql = window.matchMedia("(prefers-color-scheme: dark)");
+    const listener = () => applyDocumentTheme("system");
+    mql.addEventListener("change", listener);
+    return () => mql.removeEventListener("change", listener);
+  }, [themeMode]);
+
+  const change = useCallback(
+    (patch: Partial<Prefs>) => {
+      const next = { ...prefs, ...patch };
+      setPrefs(next);
+      const result = savePrefs(next);
+      if (!result.ok) say(result.error, "danger");
+    },
+    [prefs, say],
+  );
+
+  return {
+    themeMode,
+    setThemeMode: (mode: Prefs["themeMode"]) => change({ themeMode: mode }),
+    slashOpensSearch: prefs.slashOpensSearch,
+    setSlashOpensSearch: (on: boolean) => change({ slashOpensSearch: on }),
+  };
+}

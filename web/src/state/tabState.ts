@@ -16,14 +16,14 @@ export type TabRecord = TabState & Pick<PersistedState, TabChoice>;
 
 const CLEAN_TAB: TabState = {
   cardSlugs: [],
-  selectedVocabSlugs: [],
   tickedTerms: {},
   promptSettings: {},
   attachedVocabs: null,
   paramValues: {},
   copiedValues: {},
   ownRulesOn: true,
-  vocabCopyMode: "terms",
+  flowModifiers: {},
+  textPanelOpen: false,
   drafts: {},
 };
 
@@ -54,6 +54,16 @@ export function readSettings(value: unknown): PromptSettings {
   };
 }
 
+/** The prompts for which a person chose here that the agent may merge without asking. */
+export function listEndToEnd({ promptSettings, paramValues }: TabState): readonly string[] {
+  const slugs = [...Object.keys(promptSettings), ...Object.keys(paramValues)];
+  return [...new Set(slugs)].filter(
+    (slug) =>
+      promptSettings[slug]?.deliveryMode === "end-to-end" ||
+      paramValues[slug]?.DELIVERY_MODE === "end-to-end",
+  );
+}
+
 /** The highest permission holds for the page it was chosen on: it does not come back after a reload. */
 export function withoutEndToEnd<T extends Partial<TabState>>(state: T): T {
   const { promptSettings = {}, paramValues = {} } = state;
@@ -69,7 +79,12 @@ export function withoutEndToEnd<T extends Partial<TabState>>(state: T): T {
   return {
     ...state,
     ...(chosen.length > 0
-      ? { promptSettings: { ...promptSettings, ...Object.fromEntries(settings) } }
+      ? {
+          promptSettings: {
+            ...promptSettings,
+            ...Object.fromEntries(settings),
+          },
+        }
       : {}),
     ...(asked.length > 0 ? { paramValues: { ...paramValues, ...Object.fromEntries(values) } } : {}),
   };
@@ -77,22 +92,25 @@ export function withoutEndToEnd<T extends Partial<TabState>>(state: T): T {
 
 export function loadTabRecord(saved: PersistedState): TabRecord {
   const { selectedSlug, activeProfileId, overridesOn, orgOptInEnabled } = saved;
-  const fresh = { ...CLEAN_TAB, selectedSlug, activeProfileId, overridesOn, orgOptInEnabled };
+  const fresh = {
+    ...CLEAN_TAB,
+    selectedSlug,
+    activeProfileId,
+    overridesOn,
+    orgOptInEnabled,
+  };
   const raw = readSessionJson(TAB_KEY);
   if (!isRecord(raw)) return fresh;
   return {
     cardSlugs: nonEmptyStringArray(raw.cardSlugs),
-    selectedVocabSlugs: nonEmptyStringArray(raw.selectedVocabSlugs),
     tickedTerms: mapRecord(raw.tickedTerms, nonEmptyStringArray),
     promptSettings: mapRecord(raw.promptSettings, readSettings),
     attachedVocabs: readList(raw.attachedVocabs),
     paramValues: readValues(raw.paramValues),
     copiedValues: readValues(raw.copiedValues),
     ownRulesOn: raw.ownRulesOn !== false,
-    vocabCopyMode:
-      raw.vocabCopyMode === "diagnostic" || raw.vocabCopyMode === "urls"
-        ? raw.vocabCopyMode
-        : "terms",
+    flowModifiers: mapRecord(raw.flowModifiers, nonEmptyStringArray),
+    textPanelOpen: raw.textPanelOpen === true,
     drafts: mapRecord(raw.drafts, (draft) => (isRecord(draft) ? draft : {})),
     selectedSlug: typeof raw.selectedSlug === "string" ? raw.selectedSlug : selectedSlug,
     activeProfileId:

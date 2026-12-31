@@ -1,113 +1,63 @@
-import { useCallback, useMemo, useState } from "react";
+import { useMemo } from "react";
 
-import { pluralizeCards, resolveCardSlugs, resolveCardStageParam } from "../domain/cards.ts";
-import { countLines, type RulesVersion } from "../domain/ownRules.ts";
-import type { CardsRoute } from "../domain/routing.ts";
+import { resolveCardSlugs } from "../domain/cards.ts";
+import { countLines } from "../domain/ownRules.ts";
 import type { Manifest } from "../domain/types.ts";
-import type { useWork } from "./useWork.ts";
+import type { Session } from "./useWork.ts";
 
-function useOwnRules({
-  store,
-  work,
-  rulesVersions,
-  rulesLoss,
-  saving,
-}: ReturnType<typeof useWork>) {
+const QUIET = { isQuiet: true };
+
+function useOwnRules({ store, work, rulesVersions, rulesLoss, saving }: Session) {
   const { temporaryRules: text, ownRulesOn } = work;
-  const setIncluded = useCallback(
-    (on: boolean) => {
-      if (on) store.set("ownRulesOn", true);
-      else store.step("Own rules left out of the copies", () => store.set("ownRulesOn", false));
-    },
-    [store],
-  );
-  const restore = useCallback(
-    ({ text: earlier }: RulesVersion) => {
-      store.step("Restored earlier temporary rules", () => store.set("temporaryRules", earlier));
-    },
-    [store],
-  );
   return {
     lines: countLines(text),
     included: ownRulesOn,
-    setIncluded,
+    setIncluded: (on: boolean, options = QUIET) => {
+      const label = on ? "Switched on your rules" : "Switched off your rules";
+      store.step(label, () => store.set("ownRulesOn", on), options);
+    },
     versions: rulesVersions,
-    restore,
+    restore: ({ text: earlier }: { readonly text: string }) => {
+      store.step("Brought back an earlier text of your rules", () =>
+        store.set("temporaryRules", earlier),
+      );
+    },
+    keepOnly: (part: string) => {
+      store.step("Kept only the new text of your rules", () => store.set("temporaryRules", part));
+      store.settleRules();
+    },
     loss: rulesLoss,
     keepCurrent: store.settleRules,
     saving,
   };
 }
 
-export function useCardsState(manifest: Manifest, session: ReturnType<typeof useWork>) {
+export function useCardsState(manifest: Manifest, session: Session) {
   const { store, work } = session;
-  const { temporaryRules } = work;
-  const [stageFilter, setStageFilter] = useState("all");
-  const [search, setSearch] = useState("");
   const selectedSlugs = useMemo(
     () => resolveCardSlugs(manifest.cards, work.cardSlugs),
     [manifest.cards, work.cardSlugs],
   );
   const ownRules = useOwnRules(session);
 
-  const setTemporaryRules = useCallback(
-    (text: string) => store.set("temporaryRules", text),
-    [store],
-  );
-
-  const toggleSelect = useCallback(
-    (slug: string) =>
-      store.set("cardSlugs", (prev) =>
-        prev.includes(slug) ? prev.filter((item) => item !== slug) : [...prev, slug],
-      ),
-    [store],
-  );
-
-  const removeCard = useCallback(
-    (slug: string) => {
-      const title = manifest.cards.find((card) => card.slug === slug)?.title ?? slug;
-      store.step(`Removed "${title}"`, () =>
-        store.set("cardSlugs", (prev) => prev.filter((item) => item !== slug)),
-      );
-    },
-    [manifest.cards, store],
-  );
-
-  const clearSelection = useCallback(() => {
-    store.step(`Cleared ${pluralizeCards(selectedSlugs.length)}`, () => {
-      store.set("cardSlugs", (prev) => (prev.length > 0 ? [] : prev));
-    });
-  }, [selectedSlugs, store]);
-
-  const clearFilters = useCallback(() => {
-    setSearch("");
-    setStageFilter("all");
-  }, []);
-
-  const applyCardsRoute = useCallback(
-    (route: CardsRoute) => setStageFilter(resolveCardStageParam(route.stage)),
-    [],
-  );
-
-  const currentCardsRoute = useMemo<CardsRoute>(
-    () => ({ kind: "cards", stage: stageFilter, sel: selectedSlugs }),
-    [stageFilter, selectedSlugs],
-  );
+  function toggleSelect(slug: string, options = QUIET) {
+    const title = manifest.cards.find((card) => card.slug === slug)?.title ?? slug;
+    const isOn = selectedSlugs.includes(slug);
+    store.step(
+      `Switched ${isOn ? "off" : "on"} “${title}”`,
+      () =>
+        store.set("cardSlugs", (prev) =>
+          isOn ? prev.filter((item) => item !== slug) : [...prev, slug],
+        ),
+      options,
+    );
+  }
 
   return {
-    stageFilter,
-    setStageFilter,
-    search,
-    setSearch,
     selectedSlugs,
     toggleSelect,
-    removeCard,
-    clearSelection,
-    clearFilters,
-    applyCardsRoute,
-    currentCardsRoute,
-    temporaryRules,
-    setTemporaryRules,
+    temporaryRules: work.temporaryRules,
+    setTemporaryRules: (text: string) => store.set("temporaryRules", text),
     ownRules,
   };
 }

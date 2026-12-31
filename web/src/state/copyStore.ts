@@ -1,4 +1,5 @@
 import { type CopyChoice, endSession } from "../domain/copyChoice.ts";
+import type { TickedTerms } from "../domain/types.ts";
 import { isRecord, nonEmptyStringArray } from "./storage.ts";
 import {
   mapRecord,
@@ -22,12 +23,20 @@ const text = (value: unknown): string => (typeof value === "string" ? value : ""
 const oneOf = <T extends string>(options: readonly T[], value: unknown): T =>
   options.find((option) => option === value) ?? (options[0] as T);
 
+function readTerms(raw: Readonly<Record<string, unknown>>): {
+  readonly terms?: TickedTerms;
+} {
+  const terms = mapRecord(raw.terms, nonEmptyStringArray);
+  return Object.keys(terms).length > 0 ? { terms } : {};
+}
+
 const READERS: {
   readonly [K in CopyChoice["kind"]]: (
     raw: Readonly<Record<string, unknown>>,
   ) => Omit<Extract<CopyChoice, { kind: K }>, "kind">;
 } = {
   prompt: (raw) => ({
+    ...readTerms(raw),
     slug: text(raw.slug),
     profileId: text(raw.profileId),
     overridesOn: raw.overridesOn === true,
@@ -38,21 +47,34 @@ const READERS: {
     ownRules: raw.ownRules === true,
   }),
   extras: (raw) => ({
+    ...readTerms(raw),
     task: text(raw.task),
     lists: readList(raw.lists) ?? [],
     cards: readList(raw.cards) ?? [],
     ownRules: raw.ownRules === true,
   }),
   lists: (raw) => ({
+    ...readTerms(raw),
     slugs: nonEmptyStringArray(raw.slugs),
-    format: oneOf(["terms", "diagnostic", "urls"], raw.format),
+    format: oneOf(["terms", "plain", "checklist", "diagnostic", "urls"], raw.format),
   }),
   terms: (raw) => ({
     slug: text(raw.slug),
     ids: nonEmptyStringArray(raw.ids),
     shape: oneOf(["section", "terms", "checklist"], raw.shape),
     termsOnly: raw.termsOnly === true,
-    order: oneOf(["conceptual", "alpha"], raw.order),
+  }),
+  stage: (raw) => ({
+    flowId: text(raw.flowId),
+    stage: typeof raw.stage === "number" ? raw.stage : 0,
+    modifiers: nonEmptyStringArray(raw.modifiers),
+  }),
+  assignment: (raw) => ({
+    ...readTerms(raw),
+    slugs: nonEmptyStringArray(raw.slugs),
+    work: oneOf(["audit-and-plan", "end-to-end-waves"], raw.work),
+    tracker: oneOf(["issue-tracker", "local-json", "chat-checklist"], raw.tracker),
+    design: oneOf(["align-brownfield", "challenge-greenfield"], raw.design),
   }),
   document: (raw) => ({ path: text(raw.path) }),
 };
@@ -90,6 +112,10 @@ function writeEntries(entries: readonly CopyEntry[]): void {
 export function createCopyStore() {
   let entries = readEntries();
   let inTab = new Map<string, CopyChoice>();
+  let restorable: {
+    entries: readonly CopyEntry[];
+    inTab: Map<string, CopyChoice>;
+  } | null = null;
   const listeners = new Set<() => void>();
   let snapshot: readonly CopyEntry[] = [];
 
@@ -105,7 +131,10 @@ export function createCopyStore() {
       TAB_KEY,
       Object.fromEntries([...inTab].map(([id, choice]) => [id, endSession(choice)])),
     );
-    snapshot = entries.map((entry) => ({ ...entry, choice: inTab.get(entry.id) ?? entry.choice }));
+    snapshot = entries.map((entry) => ({
+      ...entry,
+      choice: inTab.get(entry.id) ?? entry.choice,
+    }));
     for (const listener of listeners) listener();
   }
   refresh(entries);
@@ -137,8 +166,22 @@ export function createCopyStore() {
       refresh(next);
     },
     clear() {
+      restorable = { entries, inTab };
       writeEntries([]);
       refresh([]);
+    },
+    restore() {
+      if (!restorable) return;
+      const kept = readEntries();
+      const known = new Set(kept.map(({ id }) => id));
+      const next = [...kept, ...restorable.entries.filter(({ id }) => !known.has(id))].slice(
+        0,
+        MAX_COPIES,
+      );
+      for (const [id, choice] of restorable.inTab) inTab.set(id, choice);
+      restorable = null;
+      writeEntries(next);
+      refresh(next);
     },
   };
 }

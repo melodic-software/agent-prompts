@@ -2,47 +2,53 @@ import { useMemo } from "react";
 
 import {
   buildSavedProfile,
+  describeOverrides,
   describeSavedProfile,
   EMPTY_PROMPT_SETTINGS,
-  EMPTY_SESSION_OVERRIDES,
-  pluralizeLists,
 } from "../domain/effectiveSettings.ts";
+import {
+  choosePermission,
+  describePermission,
+  permissionForOutputMode,
+} from "../domain/permission.ts";
 import type {
+  DeliveryMode,
+  ParamValuesMap,
   Profile,
   PromptItem,
   PromptSettings,
   SessionOverrides,
-  VocabDoc,
 } from "../domain/types.ts";
-import { resolveVocabDocs, resolveVocabSlugs } from "../domain/vocabulary.ts";
-import type { useWork } from "./useWork.ts";
+import type { Session } from "./useWork.ts";
+
+const QUIET = { isQuiet: true };
 
 interface Options {
-  readonly session: Pick<ReturnType<typeof useWork>, "store" | "work">;
+  readonly session: Pick<Session, "store" | "work">;
+  readonly prompts: readonly PromptItem[];
   readonly item: PromptItem;
   readonly profile: Profile;
-  readonly allVocabs: readonly VocabDoc[];
   readonly onSaveProfile: (profile: Profile) => void;
 }
 
-/** What is set for the prompt on the page. Only the attached lists are shared by all prompts. */
+function withoutValue(values: ParamValuesMap, slug: string, name: string): ParamValuesMap {
+  const { [name]: removed, ...others } = values[slug] ?? {};
+  return removed === undefined ? values : { ...values, [slug]: others };
+}
+
+/** What is set for the prompt on the page. Only the lists are shared by all prompts. */
 export function usePromptSettings(options: Options) {
-  const { session, item, profile, allVocabs, onSaveProfile } = options;
+  const { session, prompts, item, profile, onSaveProfile } = options;
   const { store, work } = session;
   const { slug } = item;
-  const { promptSettings, attachedVocabs: attachedSlugs, paramValues } = work;
+  const { promptSettings, attachedVocabs, paramValues } = work;
 
   const sessionOverrides = useMemo<SessionOverrides>(
-    () => ({ ...(promptSettings[slug] ?? EMPTY_PROMPT_SETTINGS), vocabs: attachedSlugs }),
-    [promptSettings, slug, attachedSlugs],
-  );
-  const effectiveVocabSlugs = useMemo(
-    () => attachedSlugs ?? profile.defaultVocabs ?? [],
-    [attachedSlugs, profile.defaultVocabs],
-  );
-  const attachedVocabs = useMemo(
-    () => resolveVocabDocs(allVocabs, effectiveVocabSlugs),
-    [allVocabs, effectiveVocabSlugs],
+    () => ({
+      ...(promptSettings[slug] ?? EMPTY_PROMPT_SETTINGS),
+      vocabs: attachedVocabs,
+    }),
+    [promptSettings, slug, attachedVocabs],
   );
 
   const patchPrompt = (target: string, patch: Partial<PromptSettings>) =>
@@ -50,74 +56,98 @@ export function usePromptSettings(options: Options) {
       ...prev,
       [target]: { ...(prev[target] ?? EMPTY_PROMPT_SETTINGS), ...patch },
     }));
-
-  function patchSession({ vocabs, ...settings }: Partial<SessionOverrides>) {
-    if (vocabs !== undefined) store.set("attachedVocabs", vocabs);
-    if (Object.keys(settings).length > 0) patchPrompt(slug, settings);
-  }
-
-  function changeAttachedVocabs(slugs: readonly string[]) {
-    const removed = attachedVocabs.filter((doc) => !slugs.includes(doc.slug));
-    const [first] = removed;
-    if (!first) return patchSession({ vocabs: slugs });
-    const what = removed.length === 1 ? `"${first.title}"` : pluralizeLists(removed.length);
-    store.step(`Removed ${what} from the prompt`, () => patchSession({ vocabs: slugs }));
-  }
-
-  const askBeforeMerging = ({ slug: target, title }: Pick<PromptItem, "slug" | "title">) =>
-    store.step(`"${title}" asks before it merges`, () =>
-      patchPrompt(target, { deliveryMode: "ask-before-merge" }),
-    );
-
-  function setParam(target: string, name: string, value: string) {
+  const writeValue = (target: string, name: string, value: string) =>
     store.set("paramValues", (prev) => ({
       ...prev,
       [target]: { ...(prev[target] ?? {}), [name]: value },
     }));
-    if (name === "DELIVERY_MODE") patchPrompt(target, { deliveryMode: null });
+
+  function patchSession({ vocabs, ...settings }: Partial<SessionOverrides>) {
+    const change = () => {
+      if (vocabs !== undefined) store.set("attachedVocabs", vocabs);
+      if (Object.keys(settings).length > 0) patchPrompt(slug, settings);
+    };
+    // Why: each letter of a typed scope would be a step.
+    const isTyped = Object.keys(settings).every((name) => name === "scope") && vocabs === undefined;
+    if (isTyped) return change();
+    const [first = "the settings"] = describeOverrides({
+      ...EMPTY_PROMPT_SETTINGS,
+      ...settings,
+    });
+    store.step(`Changed for this prompt: ${first}`, change, QUIET);
   }
 
-  function resetParams(target: string) {
-    if (Object.keys(paramValues[target] ?? {}).length === 0) return;
-    store.step("Parameters reset", () =>
-      store.set("paramValues", ({ [target]: _removed, ...rest }) => rest),
+  function setPermission(target: string, mode: DeliveryMode, stepOptions = QUIET) {
+    const prompt = prompts.find((candidate) => candidate.slug === target);
+    if (!prompt) return;
+    const { deliveryMode, outputMode } = choosePermission(prompt, profile, mode, paramValues);
+    store.step(
+      `Set to ${describePermission(mode)}`,
+      () => {
+        if ((promptSettings[target]?.deliveryMode ?? null) !== deliveryMode) {
+          patchPrompt(target, { deliveryMode });
+        }
+        store.set("paramValues", (prev) => withoutValue(prev, target, "DELIVERY_MODE"));
+        if (outputMode === null) {
+          store.set("paramValues", (prev) => withoutValue(prev, target, "OUTPUT_MODE"));
+        } else if (outputMode !== undefined) writeValue(target, "OUTPUT_MODE", outputMode);
+      },
+      stepOptions,
     );
   }
 
+  function setOutputMode(prompt: PromptItem, value: string) {
+    const now = promptSettings[prompt.slug]?.deliveryMode ?? null;
+    const deliveryMode = permissionForOutputMode(prompt, profile, value, now);
+    writeValue(prompt.slug, "OUTPUT_MODE", value);
+    if (deliveryMode !== now) patchPrompt(prompt.slug, { deliveryMode });
+  }
+
+  function setParam(target: string, name: string, value: string) {
+    const prompt = prompts.find((candidate) => candidate.slug === target);
+    const spec = prompt?.params.find((param) => param.name === name);
+    const change = () => {
+      if (prompt && name === "OUTPUT_MODE") setOutputMode(prompt, value);
+      else writeValue(target, name, value);
+      if (name === "DELIVERY_MODE") patchPrompt(target, { deliveryMode: null });
+    };
+    if (!spec || spec.options.length === 0) return change();
+    store.step(`Chose ${value}`, change, QUIET);
+  }
+
   function resetSession() {
-    store.step("Reset to profile defaults", () => {
-      store.set("attachedVocabs", null);
+    store.step("Back to the profile", () => {
       store.set("promptSettings", (prev) => {
         const { [slug]: own, ...others } = prev;
         return own ? others : prev;
       });
-      store.set("paramValues", (prev) => {
-        const { DELIVERY_MODE: savedMode, ...others } = prev[slug] ?? {};
-        return savedMode === undefined ? prev : { ...prev, [slug]: others };
-      });
+      for (const name of ["DELIVERY_MODE", "OUTPUT_MODE"]) {
+        store.set("paramValues", (prev) => withoutValue(prev, slug, name));
+      }
     });
   }
 
   function saveSessionToProfile() {
     if (profile.optInDeploy) return;
-    const saved = buildSavedProfile(item, profile, sessionOverrides, paramValues);
-    const defaultVocabs = resolveVocabSlugs(allVocabs, saved.defaultVocabs ?? []);
-    const updated: Profile = { ...saved, defaultVocabs };
+    const updated = buildSavedProfile(item, profile, sessionOverrides, paramValues);
     store.step(describeSavedProfile(item, updated, paramValues), () => {
       onSaveProfile(updated);
-      patchSession({ ...EMPTY_SESSION_OVERRIDES, refPin: sessionOverrides.refPin });
+      patchSession({
+        ...EMPTY_PROMPT_SETTINGS,
+        refPin: sessionOverrides.refPin,
+      });
     });
   }
 
   return {
     sessionOverrides,
-    effectiveVocabSlugs,
-    attachedVocabs,
     patchSession,
-    changeAttachedVocabs,
-    askBeforeMerging,
+    setPermission,
     setParam,
-    resetParams,
+    clearParam: (target: string, name: string) =>
+      store.set("paramValues", (prev) => withoutValue(prev, target, name)),
+    clearSetting: (target: string, name: keyof PromptSettings) =>
+      patchPrompt(target, { [name]: EMPTY_PROMPT_SETTINGS[name] }),
     resetSession,
     saveSessionToProfile,
   };

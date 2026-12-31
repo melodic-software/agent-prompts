@@ -1,7 +1,11 @@
 import { CONTEXT_LOADING_MODES, OUTPUT_MODES } from "../domain/effectiveSettings.ts";
 import { isLifecycleStage } from "../domain/lifecycleStages.ts";
 import { isProfileDelivery } from "../domain/permission.ts";
-import { createDefaultUniversalProfile, createProfileDefaults } from "../domain/sources.ts";
+import {
+  createDefaultUniversalProfile,
+  createProfileDefaults,
+  GENERAL_SLUG,
+} from "../domain/sources.ts";
 import type {
   ParamSpec,
   PersistedState,
@@ -20,11 +24,14 @@ import {
 export const STATE_KEY = "agent_prompts_state_v1";
 const UNREADABLE_STATE_KEY = "agent_prompts_state_v1_unreadable";
 const PREFS_KEY = "agent_prompts_prefs_v1";
-const SESSION_DEFAULTS_OPEN_KEY = "agent_prompts_session_defaults_open_v1";
 
-interface PersistedPrefs {
+/** How the page looks and answers in this browser. */
+export interface Prefs {
   readonly themeMode: ThemeMode;
+  readonly slashOpensSearch: boolean;
 }
+
+const THEME_MODES: readonly ThemeMode[] = ["system", "light", "dark"];
 
 export function normalizeProfile(raw: Partial<Profile>): Profile {
   const base = createProfileDefaults();
@@ -216,7 +223,7 @@ export function readRawState(): string {
 
 function createDefaultState(): PersistedState {
   return {
-    selectedSlug: "ablate-agent-text",
+    selectedSlug: GENERAL_SLUG,
     pinned: ["ablate-agent-text", "drain-repository-backlog"],
     universalProfile: createDefaultUniversalProfile(),
     customProfiles: [],
@@ -277,7 +284,7 @@ export type RemoteOverridesResult =
 
 function describeStorageError(error: unknown): string {
   if (error instanceof Error && error.name === "QuotaExceededError") {
-    return "Browser storage is full. Export a JSON backup to avoid losing changes.";
+    return "The storage of this browser is full. Save a backup, so that no change is lost.";
   }
   if (error instanceof Error && error.message) {
     return `Could not save to browser storage (${error.message}).`;
@@ -294,44 +301,23 @@ export function savePersistedState(state: PersistedState): StorageWriteResult {
   }
 }
 
-export function loadThemeMode(): ThemeMode {
+export function loadPrefs(): Prefs {
+  let raw: unknown = null;
   try {
-    const raw = localStorage.getItem(PREFS_KEY);
-    if (!raw) return "system";
-    const parsed = JSON.parse(raw) as Partial<PersistedPrefs>;
-    if (
-      parsed.themeMode === "system" ||
-      parsed.themeMode === "light" ||
-      parsed.themeMode === "dark"
-    ) {
-      return parsed.themeMode;
-    }
-    return "system";
+    raw = JSON.parse(localStorage.getItem(PREFS_KEY) ?? "null");
   } catch {
-    return "system";
+    // Why: without its preferences the page still works.
   }
+  const saved = isRecord(raw) ? raw : {};
+  return {
+    themeMode: oneOf(THEME_MODES, saved.themeMode, "system"),
+    slashOpensSearch: saved.slashOpensSearch !== false,
+  };
 }
 
-export function saveThemeMode(themeMode: ThemeMode): StorageWriteResult {
+export function savePrefs(prefs: Prefs): StorageWriteResult {
   try {
-    localStorage.setItem(PREFS_KEY, JSON.stringify({ themeMode }));
-    return { ok: true };
-  } catch (error) {
-    return { ok: false, error: describeStorageError(error) };
-  }
-}
-
-export function loadSessionDefaultsOpen(): boolean {
-  try {
-    return localStorage.getItem(SESSION_DEFAULTS_OPEN_KEY) === "1";
-  } catch {
-    return false;
-  }
-}
-
-export function saveSessionDefaultsOpen(open: boolean): StorageWriteResult {
-  try {
-    localStorage.setItem(SESSION_DEFAULTS_OPEN_KEY, open ? "1" : "0");
+    localStorage.setItem(PREFS_KEY, JSON.stringify(prefs));
     return { ok: true };
   } catch (error) {
     return { ok: false, error: describeStorageError(error) };
@@ -344,7 +330,10 @@ export function applyDocumentTheme(themeMode: ThemeMode): void {
     Boolean(window.matchMedia?.("(prefers-color-scheme: dark)").matches);
   const dark = themeMode === "dark" || (themeMode === "system" && prefersDark);
   document.documentElement.classList.add("no-transitions");
-  Object.assign(document.documentElement.dataset, { theme: dark ? "dark" : "light", themeMode });
+  Object.assign(document.documentElement.dataset, {
+    theme: dark ? "dark" : "light",
+    themeMode,
+  });
   requestAnimationFrame(() => document.documentElement.classList.remove("no-transitions"));
 }
 
@@ -384,7 +373,10 @@ export async function fetchRemoteOverrides(
     const res = await fetch(url, { signal });
     if (!res.ok) {
       const statusLabel = res.statusText ? `${res.status} ${res.statusText}` : `HTTP ${res.status}`;
-      return { ok: false, error: `Could not load organization profile (${statusLabel}).` };
+      return {
+        ok: false,
+        error: `Could not load organization profile (${statusLabel}).`,
+      };
     }
     return { ok: true, text: (await res.text()).trim() };
   } catch (error) {
@@ -392,7 +384,10 @@ export async function fetchRemoteOverrides(
       return { ok: false, error: "Request cancelled.", aborted: true };
     }
     const detail = error instanceof Error && error.message ? `: ${error.message}` : "";
-    return { ok: false, error: `Could not reach organization profile${detail}.` };
+    return {
+      ok: false,
+      error: `Could not reach organization profile${detail}.`,
+    };
   }
 }
 

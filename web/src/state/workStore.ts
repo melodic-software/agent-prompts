@@ -18,6 +18,7 @@ import {
   savePersistedState,
 } from "./storage.ts";
 import {
+  listEndToEnd,
   loadTabRecord,
   readSessionJson,
   saveTabRecord,
@@ -34,9 +35,15 @@ export type Saving =
   | { readonly state: "saved"; readonly at: number | null }
   | { readonly state: "failed"; readonly error: string };
 
+export interface StepOptions {
+  /** The control that was pressed says it itself, so that the page does not say it a second time. */
+  readonly isQuiet?: boolean;
+}
+
 interface UndoOffer {
   readonly id: number;
   readonly label: string;
+  readonly isQuiet: boolean;
 }
 
 interface WorkSnapshot {
@@ -55,15 +62,15 @@ export interface WorkStore {
   readonly subscribe: (listener: () => void) => () => void;
   readonly set: <Key extends keyof Work>(key: Key, next: Setter<Key>) => void;
   /** Runs `run` as one step that Undo takes back as a whole. False when it changed nothing. */
-  readonly step: (label: string, run: () => void) => boolean;
+  readonly step: (label: string, run: () => void, options?: StepOptions) => boolean;
   /** Takes the last step back and returns its label. */
   readonly undo: () => string | null;
   readonly dismissUndo: () => void;
   readonly settleRules: () => void;
   readonly retrySave: () => void;
   readonly connect: () => () => void;
-  /** True when a reload ended the permission end-to-end. */
-  readonly endedEndToEnd: boolean;
+  /** The prompts for which a reload ended the permission to merge without asking. */
+  readonly endedEndToEnd: readonly string[];
 }
 
 interface PendingWrite {
@@ -76,7 +83,10 @@ interface UndoStep extends UndoOffer {
   readonly after: Partial<Work>;
 }
 
-function readSteps(): { readonly steps: readonly UndoStep[]; readonly offered: boolean } {
+function readSteps(): {
+  readonly steps: readonly UndoStep[];
+  readonly offered: boolean;
+} {
   const raw = readSessionJson(UNDO_KEY);
   if (!isRecord(raw) || !Array.isArray(raw.steps)) return { steps: [], offered: false };
   const steps = (raw.steps as readonly UndoStep[]).map((step) => ({
@@ -95,7 +105,7 @@ function pick(work: Work, keys: readonly (keyof Work)[]): Partial<Work> {
 }
 
 const describeRulesLoss = (before: string): string =>
-  `Removed most of the temporary rules (${pluralizeLines(countLines(before))} before)`;
+  `Removed most of your rules (${pluralizeLines(countLines(before))} before)`;
 
 /**
  * The one place for everything the person set up or saved. What is saved is shared by all browser tabs: each write
@@ -136,7 +146,7 @@ export function createWorkStore(): WorkStore {
     const last = offered ? steps.at(-1) : undefined;
     return {
       work,
-      undoOffer: last ? { id: last.id, label: last.label } : null,
+      undoOffer: last ? { id: last.id, label: last.label, isQuiet: last.isQuiet } : null,
       rulesVersions: rules.getVersions().filter((version) => version.text !== work.temporaryRules),
       rulesLoss: findRulesLoss(rules.getVersions(), work.temporaryRules),
       saving,
@@ -189,10 +199,15 @@ export function createWorkStore(): WorkStore {
     saving = { state: "saved", at: Date.now() };
   }
 
-  function pushStep(label: string, before: Partial<Work>, after: Partial<Work>): void {
+  function pushStep(
+    label: string,
+    before: Partial<Work>,
+    after: Partial<Work>,
+    { isQuiet = false }: StepOptions = {},
+  ): void {
     // Why: a number is never used again after Undo, so that a new step always shows as new.
     lastStepId += 1;
-    steps = [...steps, { id: lastStepId, label, before, after }].slice(-MAX_STEPS);
+    steps = [...steps, { id: lastStepId, label, isQuiet, before, after }].slice(-MAX_STEPS);
     offered = true;
     saveSteps();
   }
@@ -269,7 +284,12 @@ export function createWorkStore(): WorkStore {
     }, false);
   };
 
-  function step(label: string, change: () => void): boolean {
+  function step(label: string, change: () => void, options?: StepOptions): boolean {
+    // Why: a step inside a step belongs to it, so that one Undo takes back all of it.
+    if (running) {
+      change();
+      return true;
+    }
     let before = work;
     run(() => {
       before = work;
@@ -277,7 +297,7 @@ export function createWorkStore(): WorkStore {
     }, true);
     const keys = changedKeys(before, work);
     if (keys.length === 0) return false;
-    pushStep(label, pick(before, keys), pick(work, keys));
+    pushStep(label, pick(before, keys), pick(work, keys), options);
     emit();
     return true;
   }
@@ -364,6 +384,6 @@ export function createWorkStore(): WorkStore {
       emit();
     },
     connect,
-    endedEndToEnd: tab !== loadedTab,
+    endedEndToEnd: listEndToEnd(loadedTab),
   };
 }

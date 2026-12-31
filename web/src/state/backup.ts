@@ -1,6 +1,4 @@
-import { keepIdentity } from "../domain/changes.ts";
-import { countLines, pluralizeLines } from "../domain/ownRules.ts";
-import type { BackupPayload, PromptItem, VocabDoc } from "../domain/types.ts";
+import type { BackupPayload, ParamSpec, PromptItem, VocabDoc } from "../domain/types.ts";
 import { extractPreviewTerms, extractVocabMetadata } from "../domain/vocabulary.ts";
 import {
   isRecord,
@@ -21,8 +19,6 @@ export type BackupContents = {
 export interface BackupReview {
   readonly fileName: string;
   readonly contents: BackupContents;
-  /** What an import would replace, for example "temporary rules (130 lines, then 1 line)". */
-  readonly replaces: readonly string[];
 }
 
 export function downloadText(name: string, text: string): void {
@@ -73,93 +69,116 @@ export function parseBackup(text: string): BackupContents | null {
   return Object.keys(contents).length > 0 ? contents : null;
 }
 
-const describeRules = (text: string): string => pluralizeLines(countLines(text));
-
-function describeReplacements(contents: BackupContents, saved: BackupContents): string[] {
-  const names = {
-    temporaryRules: "temporary rules",
-    universalProfile: "Universal profile",
-    customProfiles: "own profiles",
-    localPrompts: "own prompts",
-    localVocabs: "own vocabulary lists",
-    customVocabPresets: "saved presets",
-    pinned: "pins",
-  } as const;
-  return (Object.keys(names) as (keyof typeof names)[]).flatMap((key) => {
-    const next = contents[key];
-    const now = saved[key];
-    if (next === undefined || keepIdentity<unknown>(now, next) === now) return [];
-    if (typeof next === "string") {
-      return `${names[key]} (${describeRules(String(now))}, then ${describeRules(next)})`;
-    }
-    if (Array.isArray(next) && Array.isArray(now)) {
-      return `${names[key]} (${now.length}, then ${next.length})`;
-    }
-    return names[key];
-  });
-}
-
-export async function reviewBackup(
-  file: File,
-  saved: BackupContents,
-): Promise<BackupReview | null> {
+export async function reviewBackup(file: File): Promise<BackupReview | null> {
   const contents = parseBackup(await file.text().catch(() => ""));
-  if (!contents) return null;
-  return { fileName: file.name, contents, replaces: describeReplacements(contents, saved) };
+  return contents && { fileName: file.name, contents };
 }
 
-export function makeLocalId(prefix: string, title: string, fallback: string): string {
+const LAST_BACKUP_KEY = "agent_prompts_backup_v1";
+
+export interface LastBackup {
+  readonly at: number;
+  /** Tells whether something was changed since, without a second copy of the work. */
+  readonly fingerprint: string;
+}
+
+export function takeFingerprint(payload: Omit<BackupPayload, "version">): string {
+  const text = JSON.stringify(payload);
+  let hash = 0;
+  for (let at = 0; at < text.length; at += 1) {
+    hash = (Math.imul(hash, 31) + text.charCodeAt(at)) | 0;
+  }
+  return `${text.length}:${hash}`;
+}
+
+export function readLastBackup(): LastBackup | null {
+  try {
+    const raw: unknown = JSON.parse(localStorage.getItem(LAST_BACKUP_KEY) ?? "null");
+    if (!isRecord(raw)) return null;
+    const { at, fingerprint } = raw;
+    return typeof at === "number" && typeof fingerprint === "string" ? { at, fingerprint } : null;
+  } catch {
+    return null;
+  }
+}
+
+export function writeLastBackup(backup: LastBackup): void {
+  try {
+    localStorage.setItem(LAST_BACKUP_KEY, JSON.stringify(backup));
+  } catch {
+    // Why: the file is what counts. Without room for its date, only the date is not known later.
+  }
+}
+
+/** Asks the browser not to clear the data of this page when it runs out of room. */
+export function askToKeepData(): void {
+  void globalThis.navigator?.storage?.persist?.().catch(() => false);
+}
+
+/** What a person types for an own prompt or list. */
+export interface OwnTextInput {
+  readonly existingSlug: string | null;
+  readonly title: string;
+  readonly summary: string;
+  readonly body: string;
+}
+
+export interface OwnPromptInput extends OwnTextInput {
+  readonly category: string;
+  readonly slot: string;
+  /** The prompt that this one is a duplicate of: its fields keep their defaults and hints. */
+  readonly from?: string | undefined;
+}
+
+export interface OwnListInput extends OwnTextInput {
+  readonly cluster: string;
+}
+
+function makeLocalId(title: string, fallback: string): string {
   const baseSlug = title
     .toLowerCase()
     .replace(/[^a-z0-9]+/g, "-")
     .replace(/(^-|-$)/g, "");
-  return `${prefix}-${baseSlug || fallback}-${Date.now()}`;
+  return `local-${baseSlug || fallback}-${Date.now()}`;
 }
 
-export function buildLocalPromptItem(payload: {
-  readonly existingSlug: string | null;
-  readonly title: string;
-  readonly category: string;
-  readonly slot: string;
-  readonly summary: string;
-  readonly body: string;
-}): { readonly item: PromptItem; readonly isNew: boolean } {
-  const matches = Array.from(payload.body.matchAll(/\{\{([A-Z0-9_]+)\}\}/g));
-  const uniqueNames = Array.from(
-    new Set(matches.map((m) => m[1]).filter((n): n is string => Boolean(n))),
-  );
-  const params = uniqueNames.map((name) => ({
-    name,
-    default: "",
-    allowed: "value",
-    kind: "text" as const,
-    options: [] as readonly string[],
-    presets: [] as readonly string[],
-  }));
-  const today = new Date().toISOString().slice(0, 10);
-  const slug = payload.existingSlug ?? makeLocalId("local", payload.title, "prompt");
+const today = (): string => new Date().toISOString().slice(0, 10);
 
+function listFields(body: string, known: readonly ParamSpec[]): readonly ParamSpec[] {
+  const names = Array.from(body.matchAll(/\{\{([A-Z0-9_]+)\}\}/g), ([, name = ""]) => name);
+  const kept = known.filter(({ name }) => names.includes(name) || body.includes(`\`${name}\``));
+  const added = [...new Set(names)].filter((name) => !kept.some((spec) => spec.name === name));
+  return [
+    ...kept.map(({ name, default: standard, allowed }) => ({
+      name,
+      default: standard,
+      allowed,
+    })),
+    ...added.map((name) => ({ name, default: "", allowed: "value" })),
+  ].map((spec) => ({ ...spec, kind: "text", options: [], presets: [] }));
+}
+
+/** An own prompt. `source` is the prompt that it was before, or the one that it is a duplicate of. */
+export function buildLocalPromptItem(input: OwnPromptInput, source: PromptItem | null): PromptItem {
+  const { existingSlug, title, body } = input;
   return {
-    isNew: payload.existingSlug === null,
-    item: {
-      slug,
-      kind: "task",
-      title: payload.title,
-      summary: payload.summary,
-      category: payload.category,
-      slot: payload.slot,
-      sourceLabel: "Local browser storage",
-      sourceUrl: "",
-      updatedAt: today,
-      primaryFile: "prompt.md",
-      primaryPath: "",
-      readmeMd: `# ${payload.title}\n\nStored locally in browser storage.`,
-      promptMd: payload.body,
-      verbatimMd: null,
-      harnesses: {},
-      params,
-      isLocal: true,
-    },
+    slug: existingSlug ?? makeLocalId(title, "prompt"),
+    kind: "task",
+    title,
+    summary: input.summary,
+    category: input.category,
+    slot: input.slot,
+    sourceLabel: "Local browser storage",
+    sourceUrl: "",
+    updatedAt: today(),
+    primaryFile: "prompt.md",
+    primaryPath: "",
+    readmeMd: `# ${title}\n\nStored locally in browser storage.`,
+    promptMd: body,
+    verbatimMd: null,
+    harnesses: {},
+    params: listFields(body, source?.params ?? []),
+    isLocal: true,
   };
 }
 
@@ -168,44 +187,30 @@ export function stripOwnTitle({ title, content }: Pick<VocabDoc, "title" | "cont
   return content.startsWith(heading) ? content.slice(heading.length).trimStart() : content;
 }
 
-export function buildLocalVocabDoc(payload: {
-  readonly existingSlug: string | null;
-  readonly title: string;
-  readonly cluster: string;
-  readonly summary: string;
-  readonly body: string;
-}): { readonly doc: VocabDoc; readonly isNew: boolean } {
-  const today = new Date().toISOString().slice(0, 10);
-  const slug = payload.existingSlug ?? makeLocalId("local", payload.title, "vocab");
-  const trimmedBody = payload.body.trim();
-  const content = /^#\s+/.test(trimmedBody) ? trimmedBody : `# ${payload.title}\n\n${trimmedBody}`;
-  const meta = extractVocabMetadata(content);
-  const cluster = payload.cluster.trim() || "Custom";
-
+export function buildLocalVocabDoc(input: OwnListInput): VocabDoc {
+  const { existingSlug, title } = input;
+  const slug = existingSlug ?? makeLocalId(title, "vocab");
+  const body = input.body.trim();
+  const content = /^#\s+/.test(body) ? body : `# ${title}\n\n${body}`;
+  const cluster = input.cluster.trim() || "Custom";
   return {
-    isNew: payload.existingSlug === null,
-    doc: {
-      id: slug,
-      slug,
-      title: payload.title,
-      path: "",
-      domainSlug: "local",
-      domain: cluster,
-      familySlug: "local",
-      cluster,
-      subGroup: "Local",
-      tierOrder: 99,
-      scope: ["Local"],
-      related: [],
-      previewTerms: extractPreviewTerms(content),
-      summary: payload.summary.trim(),
-      headings: meta.headings,
-      termCount: meta.termCount,
-      lines: meta.lines,
-      bytes: meta.bytes,
-      updatedAt: today,
-      content,
-      isLocal: true,
-    },
+    id: slug,
+    slug,
+    title,
+    path: "",
+    domainSlug: "local",
+    domain: cluster,
+    familySlug: "local",
+    cluster,
+    subGroup: "Local",
+    tierOrder: 99,
+    scope: ["Local"],
+    related: [],
+    previewTerms: extractPreviewTerms(content),
+    summary: input.summary.trim(),
+    ...extractVocabMetadata(content),
+    updatedAt: today(),
+    content,
+    isLocal: true,
   };
 }

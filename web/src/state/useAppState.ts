@@ -1,325 +1,323 @@
-import { useCallback, useMemo, useState } from "react";
+import { useCallback, useMemo } from "react";
 
+import {
+  type AppRoute,
+  buildShareUrl,
+  defaultPagesBaseUrl,
+  href,
+  isLocalSlug,
+} from "../domain/addresses.ts";
+import type { PartChange } from "../domain/barParts.ts";
 import { pluralizeCards } from "../domain/cards.ts";
+import { type CopyRequest, isValueMissing } from "../domain/copyChoice.ts";
+import { readableName } from "../domain/copyParts.ts";
 import { pluralizeLists } from "../domain/effectiveSettings.ts";
+import { describeLinkCopy } from "../domain/linkContents.ts";
 import { buildDocsByPath } from "../domain/markdown.ts";
+import { describePermission, resolvePermission } from "../domain/permission.ts";
 import { sameStringList } from "../domain/promptAssemblyRendering.ts";
-import { type AppRoute, buildShareUrl } from "../domain/routing.ts";
+import type { ParsedAddress } from "../domain/routing.ts";
 import { createGeneralSessionItem } from "../domain/sources.ts";
-import type {
-  ActiveTab,
-  Manifest,
-  PromptItem,
-  RenderView,
-  RuleBindAction,
-  SortMode,
-  ThemeMode,
-} from "../domain/types.ts";
-import { resolveVocabSlugs } from "../domain/vocabulary.ts";
-import { buildLocalPromptItem } from "./backup.ts";
+import { planStartOver } from "../domain/startOver.ts";
+import type { Manifest, PromptItem, RuleBindAction } from "../domain/types.ts";
+import { buildLocalPromptItem, type OwnPromptInput } from "./backup.ts";
 import { findCopyTarget } from "./copyKey.ts";
-import { loadSessionDefaultsOpen, loadThemeMode, saveSessionDefaultsOpen } from "./storage.ts";
-import { scrollWindowToTop } from "./uiHooks.ts";
-import { useAppShortcuts, useShortcutDialogs } from "./useAppShortcuts.ts";
+import { useAppShortcuts } from "./useAppShortcuts.ts";
 import { useBackup } from "./useBackup.ts";
 import { useCardsState } from "./useCardsState.ts";
 import { useCopies } from "./useCopies.ts";
+import { useMessages, useStepMessages } from "./useMessages.ts";
+import { useArrival, useNavigation } from "./useNavigation.ts";
+import { usePrefs } from "./usePrefs.ts";
 import { useProfilesState } from "./useProfilesState.ts";
 import { usePromptSettings } from "./usePromptSettings.ts";
-import { useToastStore } from "./useToast.ts";
-import {
-  deriveAppRoute,
-  dispatchAppRoute,
-  getShareBaseHref,
-  type PendingDocHash,
-  useDocPaneState,
-  useThemeAndTitleSync,
-  useUrlSync,
-} from "./useUrlSync.ts";
-import { useVocabularyState } from "./useVocabularyState.ts";
-import { useWork, useWorkMessages } from "./useWork.ts";
+import { announce, describeStatus } from "./useStatus.ts";
+import { useLists, useVocabularyState } from "./useVocabularyState.ts";
+import { useWork } from "./useWork.ts";
 
-export type { PendingDocHash };
+const SPOKEN = { isQuiet: false };
 
-type LocalPromptPayload = Parameters<typeof buildLocalPromptItem>[0];
+function getShareBaseHref(repo: string): string {
+  const { origin = "", pathname = "" } = window.location;
+  return origin && origin !== "null" ? `${origin}${pathname}` : defaultPagesBaseUrl(repo);
+}
 
 export function useAppState(manifest: Manifest) {
-  const toast = useToastStore();
-  const { showToast } = toast;
   const session = useWork();
   const { store, work, saving, undoOffer, unreadable } = session;
-  const { selectedSlug, paramValues, copiedValues, localPrompts } = work;
-  useWorkMessages(session, showToast);
+  const { paramValues, copiedValues, localPrompts } = work;
+  const { message, show, say, clear } = useMessages();
+  useStepMessages(session, show);
+  const prefs = usePrefs(say);
 
-  const [themeMode, setThemeMode] = useState<ThemeMode>(loadThemeMode);
-  const [sessionDefaultsOpen, setSessionDefaultsOpen] = useState(loadSessionDefaultsOpen);
-  const [nav, setNav] = useState<ActiveTab>("prompts");
-  const [view, setView] = useState<"catalog" | "composer">("catalog");
-  const [railOpen, setRailOpen] = useState(false);
-  const [renderView, setRenderView] = useState<RenderView>("rendered");
-  const [search, setSearchRaw] = useState("");
-  const [category, setCategory] = useState("All");
-  const [sort, setSort] = useState<SortMode>("pinned");
-  const [page, setPage] = useState(1);
-  const pinned = useMemo(() => new Set(work.pinned), [work.pinned]);
-  const setSelectedSlug = useCallback((slug: string) => store.set("selectedSlug", slug), [store]);
-  const docs = useDocPaneState(manifest);
+  const nav = useNavigation(manifest, work);
+  const { route, navigation, place } = nav;
+
+  const profiles = useProfilesState({ session, say });
+  const { activeProfile, allProfiles } = profiles;
+  const { flowAddons, ...vocab } = useVocabularyState({
+    manifest,
+    session,
+    say,
+  });
+  const { allVocabs } = vocab;
+  const { docs: attachedVocabs, lists } = useLists({
+    session,
+    allVocabs,
+    profile: activeProfile,
+  });
   const cards = useCardsState(manifest, session);
-  const dialogs = useShortcutDialogs();
-
-  const profiles = useProfilesState({ session, showToast });
-  const vocab = useVocabularyState({ manifest, session, showToast });
-  const backup = useBackup({ session, activeProfileId: profiles.activeProfile.id, showToast });
+  const backup = useBackup({ session, activeProfileId: activeProfile.id, say });
 
   const generalItem = useMemo(() => createGeneralSessionItem(manifest), [manifest]);
   const allPrompts = useMemo<readonly PromptItem[]>(
     () => [generalItem, ...manifest.prompts, ...localPrompts],
     [generalItem, manifest.prompts, localPrompts],
   );
+  const openSlug = route.kind === "prompt" ? route.slug : work.selectedSlug;
   const selectedItem = useMemo(
-    () => allPrompts.find((p) => p.slug === selectedSlug) ?? generalItem,
-    [allPrompts, selectedSlug, generalItem],
+    () => allPrompts.find((prompt) => prompt.slug === openSlug) ?? generalItem,
+    [allPrompts, openSlug, generalItem],
   );
   const docsByPath = useMemo(
     () => buildDocsByPath(manifest, vocab.localVocabs),
     [manifest, vocab.localVocabs],
   );
-  const settings = usePromptSettings({
+  const { clearParam, clearSetting, ...settings } = usePromptSettings({
     session,
+    prompts: allPrompts,
     item: selectedItem,
-    profile: profiles.activeProfile,
-    allVocabs: vocab.allVocabs,
+    profile: activeProfile,
     onSaveProfile: profiles.applyProfileUpdate,
   });
-  const { effectiveVocabSlugs, patchSession } = settings;
   const copies = useCopies({
     manifest,
     session,
     prompts: allPrompts,
-    profiles: profiles.allProfiles,
-    vocabs: vocab.allVocabs,
+    profiles: allProfiles,
+    vocabs: allVocabs,
     item: selectedItem,
-    profile: profiles.activeProfile,
-    showToast,
+    profile: activeProfile,
+    page: place.visit,
+    say,
+    onCopied: clear,
   });
 
-  useThemeAndTitleSync(themeMode, nav, view, selectedItem.title, profiles.reportStorageResult);
+  function switchFromLink({ kind, slugs }: NonNullable<ParsedAddress["switchesOn"]>) {
+    const isCards = kind === "cards";
+    if (sameStringList(isCards ? cards.selectedSlugs : lists.on, slugs)) return;
+    const what = isCards ? pluralizeCards(slugs.length) : pluralizeLists(slugs.length);
+    store.step(`The link switched on ${what}`, () =>
+      store.set(isCards ? "cardSlugs" : "attachedVocabs", slugs),
+    );
+  }
+  function sayWhatTheReloadEnded() {
+    const [first] = store.endedEndToEnd;
+    const slug = store.endedEndToEnd.find((ended) => ended === selectedItem.slug) ?? first;
+    const item = allPrompts.find((prompt) => prompt.slug === slug);
+    if (place.cause !== "load" || !item) return;
+    const chosen = work.promptSettings[item.slug]?.deliveryMode ?? null;
+    const { deliveryMode } = resolvePermission(item, activeProfile, chosen, paramValues);
+    const where = item === selectedItem ? "" : ` for “${item.title}”`;
+    say(`After the reload: ${describePermission(deliveryMode)} again${where}`);
+  }
+  useArrival({
+    ...nav,
+    valuesToFill: selectedItem.params
+      .filter(({ name, default: standard }) => {
+        const value = paramValues[selectedItem.slug]?.[name] ?? standard;
+        return value === standard || isValueMissing(selectedItem, value);
+      })
+      .map(({ name }) => name),
+    onSwitch: switchFromLink,
+    onArrive: () => {
+      if (route.kind === "prompt") store.set("selectedSlug", route.slug);
+      sayWhatTheReloadEnded();
+    },
+  });
 
   const isCopiedValue = (slug: string, name: string): boolean => {
     const value = paramValues[slug]?.[name];
     return Boolean(value?.trim()) && copiedValues[slug]?.[name] === value;
   };
+
   const undoLastStep = useCallback(() => {
     const label = store.undo();
-    if (label) showToast(`Undone: ${label}`);
-  }, [showToast, store]);
-
-  const currentRoute = deriveAppRoute({
-    nav,
-    view,
-    selectedSlug: selectedItem.slug,
-    selectedRuleId: docs.selectedRuleId,
-    activeRuleSection: docs.activeRuleSection,
-    activeGuideId: docs.activeGuideId,
-    activeGuideSection: docs.activeGuideSection,
-    effectiveRuleDoc: docs.effectiveRuleDoc,
-    effectiveGuideDoc: docs.effectiveGuideDoc,
-    vocabRoute: vocab.currentVocabRoute,
-    cardsRoute: cards.currentCardsRoute,
-    composerVocabSlugs: effectiveVocabSlugs,
-  });
-
-  function applySelection({ kind, sel }: Extract<AppRoute, { readonly sel: unknown }>) {
-    function choose(before: readonly string[], message: string, change: () => void) {
-      if (sameStringList(before, sel)) return;
-      if (before.length > 0) store.step(message, change);
-      else {
-        change();
-        showToast(message);
-      }
-    }
-    if (kind === "cards") {
-      choose(work.cardSlugs, `The link switched on ${pluralizeCards(sel.length)}`, () =>
-        store.set("cardSlugs", sel),
-      );
-    } else if (kind === "prompt") {
-      choose(effectiveVocabSlugs, `The link attached ${pluralizeLists(sel.length)}`, () =>
-        patchSession({ vocabs: sel }),
-      );
-    } else {
-      choose(work.selectedVocabSlugs, `The link selected ${pluralizeLists(sel.length)}`, () =>
-        store.set("selectedVocabSlugs", sel),
-      );
-    }
+    if (label) say(`Undone: ${label}`);
+  }, [say, store]);
+  function dismissUndo() {
+    if (message?.stepId === undoOffer?.id) clear();
+    store.dismissUndo();
   }
 
-  useUrlSync({
-    manifest,
-    route: currentRoute,
-    applyRoute: (next, isLink) =>
-      dispatchAppRoute(
-        next,
-        {
-          manifest,
-          setNav,
-          setView,
-          setSelectedSlug,
-          setRuleDoc: docs.setRuleDoc,
-          setGuideDoc: docs.setGuideDoc,
-          setPendingSection: docs.setPendingSection,
-          applyVocabRoute: vocab.applyVocabRoute,
-          applyCardsRoute: cards.applyCardsRoute,
-          applySelection,
-        },
-        isLink,
-      ),
-    showToast,
-    searchTextKey: nav === "rules" ? docs.ruleSearch : nav === "guides" ? docs.guidesSearch : "",
-    extraPromptSlugs: localPrompts.map((p) => p.slug),
-  });
-
-  const shareBaseHref = useMemo(() => getShareBaseHref(manifest.repo), [manifest.repo]);
-  const buildShareUrlForRoute = useCallback(
-    (route: AppRoute) => buildShareUrl(shareBaseHref, route),
-    [shareBaseHref],
-  );
-
-  function pressCopyKey() {
-    const target = findCopyTarget();
-    if (target && "press" in target) return target.press();
-    if (target) return void copies.copy({ from: "prompt-list", slug: target.slug });
-    showToast("There is nothing to copy here");
-  }
   useAppShortcuts({
-    onCopy: pressCopyKey,
+    onCopy: () => {
+      const target = findCopyTarget();
+      if (target && "press" in target) target.press();
+      else if (target) void copies.copy({ from: "prompt-list", slug: target.slug });
+      else say("There is nothing to copy here");
+    },
     onUndo: undoLastStep,
-    onOpenPicker: dialogs.openPicker,
-    onOpenShortcuts: dialogs.openShortcuts,
+    onSearch: () => navigation.openWindow({ kind: "search" }),
+    slashOpensSearch: prefs.slashOpensSearch,
   });
 
-  const openDoc = useCallback(
-    (tab: ActiveTab, id: string, hash?: string) => {
-      setNav(tab);
-      if (tab === "rules") docs.setRuleDoc(id, hash ?? null);
-      else if (tab === "vocabulary") vocab.openVocabDoc(id, hash);
-      else if (tab === "guides") docs.setGuideDoc(id, hash ?? null);
-      else if (tab === "prompts") {
-        setSelectedSlug(id);
-        setView("composer");
-      }
-      docs.setPendingSection(tab, id, hash ?? null);
-      if (!hash) scrollWindowToTop();
-    },
-    [
-      docs.setGuideDoc,
-      docs.setPendingSection,
-      docs.setRuleDoc,
-      setSelectedSlug,
-      vocab.openVocabDoc,
-    ],
-  );
-
-  const setSearch = (value: string) => {
-    setSearchRaw(value);
-    setPage(1);
-  };
-  const showComposer = () => {
-    setNav("prompts");
-    setView("composer");
-  };
-
-  function attachVocabsToComposer(slugs: readonly string[]) {
-    const resolved = resolveVocabSlugs(vocab.allVocabs, slugs);
-    if (resolved.length === 0) return;
-    const all = Array.from(new Set([...effectiveVocabSlugs, ...resolved]));
-    patchSession({ vocabs: all });
-    showComposer();
-    const total = all.length > resolved.length ? `, ${all.length} in all` : "";
-    showToast(`Attached ${pluralizeLists(resolved.length)} to Composer${total}`);
+  function changePart(change: PartChange, request: CopyRequest) {
+    const slug = "slug" in request && "from" in request ? request.slug : selectedItem.slug;
+    switch (change.kind) {
+      case "ask-before-merge":
+        return settings.setPermission(slug, "ask-before-merge", SPOKEN);
+      case "clear-task":
+        return void store.step("Cleared the task", () => clearParam(slug, "TASK_BRIEF"));
+      case "reset-value":
+        return void store.step(`Set back “${readableName(change.name)}”`, () => {
+          clearParam(slug, change.name);
+          if (change.name === "SCOPE") clearSetting(slug, "scope");
+        });
+      case "reset-setting":
+        return void store.step("Set back to the profile", () => clearSetting(slug, change.name));
+      case "card-off":
+        return cards.toggleSelect(change.slug, SPOKEN);
+      case "list-off":
+        return lists.setOn([change.slug], false, SPOKEN);
+      case "rules-off":
+      case "rules-on":
+        return cards.ownRules.setIncluded(change.kind === "rules-on", SPOKEN);
+      case "profile-rules-on":
+        return void store.step(
+          "Switched on the rules of the profile",
+          profiles.includeProfileRules,
+        );
+      case "focus-value":
+        return undefined;
+    }
   }
 
-  const togglePin = (slug: string) =>
-    store.set("pinned", (prev) =>
-      prev.includes(slug) ? prev.filter((item) => item !== slug) : [...prev, slug],
-    );
+  const freshStart = planStartOver(work, allPrompts);
+  function startOver() {
+    if (!freshStart) return;
+    const { label, cleared } = freshStart;
+    store.step(label, () => {
+      for (const key of Object.keys(cleared) as (keyof typeof cleared)[]) {
+        store.set(key, cleared[key]);
+      }
+    });
+  }
 
-  function saveLocalPrompt(payload: LocalPromptPayload) {
-    const { item, isNew } = buildLocalPromptItem(payload);
-    const message = `Saved "${item.title}"`;
-    if (isNew) {
-      store.set("localPrompts", (prev) => [...prev, item]);
-      setSelectedSlug(item.slug);
-      store.set("pinned", (prev) => [...prev, item.slug]);
-      showToast(message);
-    } else {
-      store.step(message, () =>
-        store.set("localPrompts", (prev) => prev.map((p) => (p.slug === item.slug ? item : p))),
-      );
-    }
-    showComposer();
+  function copyLink(target: AppRoute, listsToSend: readonly string[] = lists.on) {
+    const isCards = target.kind === "cards";
+    const isPrompt = target.kind === "prompt";
+    const takesLists = isPrompt || target.kind.startsWith("vocab-");
+    const sent = isCards ? cards.selectedSlugs : takesLists ? listsToSend : [];
+    const url = buildShareUrl(getShareBaseHref(manifest.repo), target, sent);
+    const { parts } = copies.page;
+    const has = (kind: string) => isPrompt && parts.some((part) => part.kind === kind);
+    const left = describeLinkCopy("Copied the link", {
+      cards: isPrompt ? cards.selectedSlugs.length : 0,
+      localLists: isCards ? 0 : sent.filter(isLocalSlug).length,
+      values: isPrompt && parts.some((part) => part.kind === "values" && part.changed.length > 0),
+      settings: has("setting"),
+      ownRules: (isPrompt || isCards) && cards.ownRules.included && cards.ownRules.lines > 0,
+    });
+    return copies.copyText(url, left);
+  }
+
+  const pinned = useMemo(() => new Set(work.pinned), [work.pinned]);
+  const go = (target: AppRoute, options?: Parameters<typeof navigation.go>[1]) =>
+    navigation.go(href(target), options);
+
+  const togglePin = (slug: string) => {
+    const title = allPrompts.find((item) => item.slug === slug)?.title ?? slug;
+    const isPinned = pinned.has(slug);
+    store.step(`${isPinned ? "Unpinned" : "Pinned"} “${title}”`, () =>
+      store.set("pinned", (prev) =>
+        isPinned ? prev.filter((item) => item !== slug) : [...prev, slug],
+      ),
+    );
+  };
+
+  function saveLocalPrompt(input: OwnPromptInput): string {
+    const { existingSlug, from } = input;
+    const source = allPrompts.find(({ slug }) => slug === (existingSlug ?? from)) ?? null;
+    const item = buildLocalPromptItem(input, source);
+    store.step(`Saved “${item.title}”`, () =>
+      store.set("localPrompts", (prev) =>
+        existingSlug === null
+          ? [...prev, item]
+          : prev.map((known) => (known.slug === item.slug ? item : known)),
+      ),
+    );
+    return item.slug;
   }
 
   function deleteLocalPrompt(slug: string) {
     const title = localPrompts.find((item) => item.slug === slug)?.title ?? slug;
-    store.step(`Deleted "${title}"`, () => {
+    store.step(`Deleted “${title}”`, () => {
       store.set("localPrompts", (prev) => prev.filter((item) => item.slug !== slug));
       store.set("pinned", (prev) =>
         prev.includes(slug) ? prev.filter((item) => item !== slug) : prev,
       );
-      setSelectedSlug("ablate-agent-text");
     });
-    setView("catalog");
+  }
+
+  function deleteCustomPreset(id: string) {
+    if (route.kind === "vocab-preset" && route.presetId === id) {
+      go({ kind: "vocab-presets" }, { replace: true });
+    }
+    vocab.deleteCustomPreset(id);
   }
 
   function applyRuleBindAction(action: RuleBindAction) {
     if (action.type === "use-adapter") {
-      store.step(`Harness adapter set to ${action.slug}`, () =>
-        patchSession({ harness: action.slug }),
+      store.step(`Coding agent for this prompt: ${action.label}`, () =>
+        settings.patchSession({ harness: action.slug }),
       );
-    } else setSelectedSlug(action.slug);
-    showComposer();
+      go({ kind: "prompt", slug: selectedItem.slug });
+    } else go({ kind: "prompt", slug: action.slug });
   }
 
-  const toggleSessionDefaultsOpen = () => {
-    const next = !sessionDefaultsOpen;
-    setSessionDefaultsOpen(next);
-    profiles.reportStorageResult("sessionDefaults", saveSessionDefaultsOpen(next));
-  };
+  const notice =
+    saving.state === "failed"
+      ? "not-saved"
+      : unreadable && !backup.isUnreadableSaved
+        ? "unreadable"
+        : cards.ownRules.loss
+          ? "rules-loss"
+          : null;
+
   return {
-    toast,
-    themeMode,
-    setThemeMode,
-    sessionDefaultsOpen,
-    toggleSessionDefaultsOpen,
-    nav,
-    setNav,
-    view,
-    setView,
-    railOpen,
-    setRailOpen,
-    selectedSlug,
-    setSelectedSlug,
-    renderView,
-    setRenderView,
-    search,
-    setSearch,
-    category,
-    setCategory,
-    sort,
-    setSort,
-    page,
-    setPage,
-    pinned,
+    route,
+    tab: nav.tab,
+    tabHref: nav.tabHref,
+    go,
+    placeNotice: nav.placeNotice,
+    window: place.window,
+    openWindow: navigation.openWindow,
+    closeWindow: navigation.closeWindow,
+    ...prefs,
     ...profiles,
     ...backup,
-    storageWarning:
-      saving.state === "failed" ? saving.error : unreadable || profiles.storageWarning,
+    ...settings,
     saving,
     retrySave: store.retrySave,
-    unreadable,
-    undoOffer,
+    notice: notice as "not-saved" | "unreadable" | "rules-loss" | null,
+    say,
+    announcement: announce(message, copies.status),
+    describeStatus: (request: CopyRequest | null) => describeStatus(message, copies, request),
+    undoOffer: undoOffer && {
+      ...undoOffer,
+      isNewest: message?.stepId === undoOffer.id,
+    },
     undoLastStep,
-    dismissUndo: store.dismissUndo,
+    dismissUndo,
+    canStartOver: freshStart !== null,
+    startOver,
+    changePart,
+    copyLink,
+    textPanel: {
+      isOpen: work.textPanelOpen,
+      setOpen: (isOpen: boolean) => store.set("textPanelOpen", isOpen),
+    },
     drafts: {
       values: work.drafts,
       write: (key: string, draft: Readonly<Record<string, unknown>> | null) =>
@@ -327,25 +325,25 @@ export function useAppState(manifest: Manifest) {
           draft ? { ...others, [key]: draft } : others,
         ),
     },
-    ...settings,
     paramValues,
     isCopiedValue,
     allPrompts,
     selectedItem,
-    ...docs,
-    ...dialogs,
-    currentRoute,
-    shareBaseHref,
-    buildShareUrlForRoute,
-    docsByPath,
-    cards,
-    vocab,
-    openDoc,
-    attachVocabsToComposer,
-    copies,
+    pinned,
     togglePin,
     saveLocalPrompt,
     deleteLocalPrompt,
+    docsByPath,
+    cards,
+    lists,
+    attachedVocabs,
+    flowAddons,
+    vocab: {
+      ...vocab,
+      deleteCustomPreset,
+      clearTickedTerms: (slug: string) => lists.setTicks(slug, [], SPOKEN),
+    },
+    copies,
     applyRuleBindAction,
   };
 }
