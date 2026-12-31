@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import { describe, test } from "node:test";
 
 import { parseMarkdown } from "../src/domain/markdown.ts";
-import { countHitsElsewhere, findNearest, search } from "../src/domain/search.ts";
+import { findNearest, search } from "../src/domain/search.ts";
 import {
   indexLibrary,
   indexOwnItems,
@@ -197,7 +197,6 @@ describe("the ranking", () => {
   test("gives nothing when nothing or only punctuation is typed", () => {
     for (const query of ["", "   ", "?!"]) {
       assert.deepEqual(search(everything, query), { hits: [], total: 0 });
-      assert.deepEqual(countHitsElsewhere(everything, query, ["rule"]), []);
       assert.deepEqual(findNearest(everything, query, ["vocabulary"]), []);
     }
   });
@@ -350,51 +349,6 @@ describe("own items", () => {
 });
 
 describe("a search without a hit", () => {
-  const tabs = {
-    prompts: ["prompt"],
-    cards: ["card"],
-    rules: ["own-rules", "rule"],
-    guides: ["guide"],
-    lists: ["vocabulary"],
-  };
-  const totalOf = (query, kinds) => search(everything, query, { kinds }).total;
-
-  test("names the other kinds with exactly the number of hits that they show", () => {
-    const elsewhere = countHitsElsewhere(everything, "usability", tabs.rules);
-    assert.ok(elsewhere.some(({ kind }) => kind === "guide"));
-    const otherKinds = SEARCH_KINDS.filter((kind) => kind !== "section");
-    for (const query of [
-      "socratic teaching",
-      "usability",
-      "unbounded queries",
-      "secret",
-      "two failed corrections",
-      "zzqq",
-    ]) {
-      const counts = otherKinds
-        .map((kind) => ({ kind, count: totalOf(query, [kind]) }))
-        .filter(({ count }) => count > 0);
-      for (const [tab, kinds] of Object.entries(tabs)) {
-        const expected = totalOf(query, kinds) > 0 ? [] : counts;
-        assert.deepEqual(
-          countHitsElsewhere(everything, query, kinds),
-          expected,
-          `${query}, ${tab}`,
-        );
-      }
-    }
-  });
-
-  test("may leave out sections, because each comes with its list", () => {
-    for (const query of ["error prev", "roles", "usability", "ability", "forms", "a"]) {
-      const { hits } = search(everything, query, noLimit);
-      const idsOf = (kind) => hits.filter((h) => h.item.kind === kind).map((h) => h.item.id);
-      const lists = new Set(idsOf("vocabulary"));
-      const alone = idsOf("section").filter((id) => !lists.has(id));
-      assert.deepEqual(alone, [], query);
-    }
-  });
-
   test("offers the nearest lists only when no list has all the words", () => {
     const nearest = findNearest(everything, "words about slow database queries", ["vocabulary"]);
     assert.equal(nearest.length, 5);
@@ -408,7 +362,6 @@ describe("a search without a hit", () => {
 test("answers a key press in less than one frame of 16 ms", () => {
   const steps = {
     search: (query) => search(everything, query),
-    counts: (query) => countHitsElsewhere(everything, query, ["profile"]),
     nearest: (query) => findNearest(everything, query, ["vocabulary"]),
   };
   const queries = ["a", "of the", "usability", "zzqq", "words about slow database queries"];

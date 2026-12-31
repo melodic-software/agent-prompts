@@ -217,11 +217,6 @@ input:is([type="checkbox"], [type="radio"]) {
   background: var(--accent-hover);
 }
 
-.button-main[data-tone="warn"] {
-  background: var(--warn);
-  color: var(--surface);
-}
-
 .button-main:disabled {
   background: var(--hover);
   color: var(--ink-muted);

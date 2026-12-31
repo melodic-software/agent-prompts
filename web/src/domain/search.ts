@@ -46,11 +46,6 @@ export interface SearchResult {
   readonly total: number;
 }
 
-export interface KindCount {
-  readonly kind: SearchKind;
-  readonly count: number;
-}
-
 interface TypedQuery {
   readonly text: string;
   readonly words: readonly string[];
@@ -196,29 +191,6 @@ export function search(
     hits: ranked.slice(0, options.limit ?? DEFAULT_LIMIT).map(({ item }) => toHit(item, typed)),
     total: ranked.length,
   };
-}
-
-/**
- * For a search without a hit among the searched kinds: the other kinds that have hits, with their
- * number. Empty when the search has a hit itself. Sections are not counted, because the list of a
- * matching section always matches too.
- */
-export function countHitsElsewhere(
-  index: SearchIndex,
-  query: string,
-  searched: readonly SearchKind[],
-): readonly KindCount[] {
-  const typed = parseQuery(query);
-  const counts = new Map<SearchKind, number>();
-  for (const item of index) {
-    if (rankItem(item, typed) === NO_MATCH) continue;
-    if (searched.includes(item.kind)) return [];
-    if (item.kind !== "section") counts.set(item.kind, (counts.get(item.kind) ?? 0) + 1);
-  }
-  return SEARCH_KINDS.flatMap((kind) => {
-    const count = counts.get(kind);
-    return count ? [{ kind, count }] : [];
-  });
 }
 
 /**

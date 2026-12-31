@@ -13,9 +13,6 @@ import { ListsThatAreOn, MoreSettings, PromptText } from "./PromptExtras.tsx";
 import { TaskAndRules } from "./TaskAndRules.tsx";
 import { ValueFields } from "./ValueFields.tsx";
 
-const GENERAL_LEAD =
-  "Paste it into a coding agent to start any session: rules for good work, plus the cards and your own rules that are on here.";
-
 function otherCopies(app: App, { slug, primaryPath }: PromptItem): readonly CopyAs[] {
   const route = { kind: "prompt", slug } as const;
   const isInline = app.copies.page.effective.outputMode === "inline";
@@ -112,11 +109,7 @@ export function PromptPage() {
   const cardsOn = cards.selectedSlugs.length;
   return (
     <>
-      <PageHead
-        title={title}
-        lead={slug === GENERAL_SLUG ? GENERAL_LEAD : summary}
-        actions={<Actions item={item} />}
-      />
+      <PageHead title={title} lead={summary} actions={<Actions item={item} />} />
       <PermissionButtons
         value={effective.deliveryMode}
         allowed={allowedPermissions(item)}
