@@ -98,6 +98,8 @@ export function selectAnytimeCards(cards: readonly PromptCard[]): readonly Promp
   return groupCardsByStage(cards, [ANYTIME_CARD_STAGE])[0]?.cards ?? [];
 }
 
+export const pluralizeCards = (count: number): string => `${count} card${count === 1 ? "" : "s"}`;
+
 export function composeCombinedCards(
   cards: readonly PromptCard[],
   selectedSlugs: readonly string[],
