@@ -200,21 +200,28 @@ function SheetHead({ name, hint, explanation = hint }: BarProps) {
 
 type Built = ReturnType<typeof usePreview>;
 
+function describeText(choice: NonNullable<Built>["choice"] | undefined, outputMode: string) {
+  if (choice?.kind === "extras")
+    return "There is no prompt in it: this is for a session that already runs.";
+  const hasLinks =
+    choice?.kind === "lists"
+      ? choice.format === "urls"
+      : choice?.kind === "prompt" && outputMode === "compact";
+  return hasLinks
+    ? "The agent fetches the linked files from the web."
+    : "Everything is in the text.";
+}
+
 function ShownText({ built }: { readonly built: Built }) {
   const { copies, textPanel } = useApp();
   const { failedText, dismissFailure, page } = copies;
   const text = failedText ?? (textPanel.isOpen ? built?.text : null);
   if (text == null) return null;
-  const choice = built?.choice;
-  const hasLinks =
-    choice?.kind === "lists"
-      ? choice.format === "urls"
-      : choice?.kind === "prompt" && page.effective.outputMode === "compact";
   const close = () => (failedText === null ? textPanel.setOpen(false) : dismissFailure());
   return (
     <TextPanel
       text={text}
-      hasLinksToFetch={hasLinks}
+      note={describeText(built?.choice, page.effective.outputMode)}
       isMarked={failedText !== null}
       onClose={() => changeAndFocus(close, MAIN_COPY)}
     />

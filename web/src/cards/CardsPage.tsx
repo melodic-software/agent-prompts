@@ -8,7 +8,7 @@ import { PageHead } from "../frame/PageHead.tsx";
 type CardsRoute = Extract<AppRoute, { readonly kind: "cards" }>;
 
 export function CardsPage({ route }: { readonly route: CardsRoute }) {
-  const { cards, lists, copyLink } = useApp();
+  const { cards, lists, copyLink, tabHref } = useApp();
   const hasCards = cards.selectedSlugs.length > 0;
   const isOn = hasCards || lists.on.length > 0;
   return (
@@ -34,7 +34,11 @@ export function CardsPage({ route }: { readonly route: CardsRoute }) {
               ]
             : []
         }
-      />
+      >
+        <a className="text-button" href={tabHref("prompts")}>
+          Go to a prompt
+        </a>
+      </Bar>
     </>
   );
 }
