@@ -1,4 +1,4 @@
-import { matchesSearchTerms, parseSearchTerms } from "./filter.ts";
+import { matchesSearchTerms, parseSearchTerms, sortByName } from "./filter.ts";
 import type {
   VocabCopyMode,
   VocabDoc,
@@ -127,7 +127,8 @@ function matchesVocabTerms(doc: VocabDoc, terms: readonly string[]): boolean {
 
 export function filterVocabDocs(docs: readonly VocabDoc[], query: string): VocabDoc[] {
   const terms = parseSearchTerms(query);
-  return docs.filter((doc) => matchesVocabTerms(doc, terms));
+  const hits = docs.filter((doc) => matchesVocabTerms(doc, terms));
+  return sortByName(hits, query, (doc) => doc.title);
 }
 
 export function estimateVocabTokens(docs: readonly VocabDoc[]): number {

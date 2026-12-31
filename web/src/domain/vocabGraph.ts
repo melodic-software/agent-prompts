@@ -1,5 +1,5 @@
 import { VOCAB_FAMILIES, VOCAB_SCOPES } from "../taxonomy.ts";
-import { matchesSearchTerms, parseSearchTerms } from "./filter.ts";
+import { matchesSearchTerms, parseSearchTerms, sortByName } from "./filter.ts";
 import type { VocabDoc, VocabDomain, VocabPreset, VocabSortMode } from "./types.ts";
 
 export const CANONICAL_VOCAB_SCOPES: readonly string[] = VOCAB_SCOPES;
@@ -348,9 +348,10 @@ export function filterAndSortVocabDocs(options: {
   };
 
   const sortContext: VocabSortContext = { sort, selectedIds, domainOrder, docOrder };
-  return docs
+  const hits = docs
     .filter((doc) => matchesVocabFilters(doc, criteria))
     .sort((a, b) => compareVocabDocs(a, b, sortContext));
+  return sortByName(hits, query, (doc) => doc.title);
 }
 
 export function buildVocabRecommendPrompt(domainSlug: string | null, baseRawUrl: string): string {

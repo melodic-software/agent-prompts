@@ -24,6 +24,44 @@ export function matchesSearchTerms(fields: readonly string[], terms: readonly st
   return terms.every((word) => haystack.includes(foldSearchText(word)));
 }
 
+/** The words of a text as every search compares them: without case, accents or punctuation. */
+export function searchWords(text: string): string[] {
+  return foldSearchText(text)
+    .split(/[^\p{L}\p{N}\p{M}]+/u)
+    .filter(Boolean);
+}
+
+/** Words with a space before each, so that " aud" is found only where a word begins. */
+export function searchKey(words: readonly string[]): string {
+  return words.map((word) => ` ${word}`).join("");
+}
+
+export const NAME_MATCH = { exact: 0, begins: 1, words: 2, contains: 3, none: 4 } as const;
+
+/** How well a name fits what was typed; smaller is better. The one ranking of all searches. */
+export function rankName(nameKey: string, words: readonly string[]): number {
+  if (words.length === 0) return NAME_MATCH.none;
+  const typed = searchKey(words);
+  if (nameKey === typed) return NAME_MATCH.exact;
+  if (nameKey.startsWith(typed)) return NAME_MATCH.begins;
+  if (words.every((word) => nameKey.includes(` ${word}`))) return NAME_MATCH.words;
+  if (words.every((word) => nameKey.includes(word))) return NAME_MATCH.contains;
+  return NAME_MATCH.none;
+}
+
+/** Puts the names that fit best first and keeps the given order among equals. */
+export function sortByName<T>(
+  items: readonly T[],
+  query: string,
+  nameOf: (item: T) => string,
+): T[] {
+  const words = searchWords(query);
+  return items
+    .map((item) => ({ item, rank: rankName(searchKey(searchWords(nameOf(item))), words) }))
+    .sort((a, b) => a.rank - b.rank)
+    .map(({ item }) => item);
+}
+
 function comparePrompts(
   a: PromptItem,
   b: PromptItem,
@@ -63,7 +101,8 @@ export function filterAndSortPrompts(options: {
     );
   });
 
-  return filtered.sort((a, b) => comparePrompts(a, b, sort, pinned));
+  filtered.sort((a, b) => comparePrompts(a, b, sort, pinned));
+  return sortByName(filtered, search, (p) => p.title);
 }
 
 export function getCategories(
@@ -130,5 +169,6 @@ export function buildPaginationWindow(
 
 export function filterRulesDocs(docs: readonly RuleDoc[], search: string): RuleDoc[] {
   const terms = parseSearchTerms(search);
-  return docs.filter((d) => matchesSearchTerms([d.title, d.path, d.group], terms));
+  const hits = docs.filter((d) => matchesSearchTerms([d.title, d.path, d.group], terms));
+  return sortByName(hits, search, (d) => d.title);
 }
