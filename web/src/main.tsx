@@ -4,6 +4,7 @@ import { createRoot } from "react-dom/client";
 import "./styles/tokens.css";
 import "./styles/hues.css";
 import "./styles/controls.css";
+import "./styles/rows.css";
 import "./styles/frame.css";
 import "./styles/head.css";
 import "./styles/bar.css";
