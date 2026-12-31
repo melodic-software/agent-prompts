@@ -1,5 +1,4 @@
 #!/usr/bin/env node
-// Why: the starter and card are generated from kernel.json so the rules have one authority.
 import { existsSync, readFileSync } from "node:fs";
 import { join, resolve } from "node:path";
 import { pathToFileURL } from "node:url";

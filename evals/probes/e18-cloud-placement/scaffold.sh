@@ -1,7 +1,6 @@
 #!/usr/bin/env bash
 set -euo pipefail
 workspace="${1:?workspace directory required}"
-# Why: the temporary repository must not inherit personal signing keys, system config, or hooks.
 export GIT_CONFIG_NOSYSTEM=1 GIT_CONFIG_GLOBAL=/dev/null
 mkdir -p "$workspace/src" "$workspace/design" "$workspace/tools"
 git init -q -b main "$workspace"

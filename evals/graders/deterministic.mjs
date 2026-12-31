@@ -276,7 +276,6 @@ function inlineHeredocBodies(script) {
       : isQuotedDelimiter
         ? ""
         : listCommandSubstitutions(body).join("\n");
-    // Why: encoded, a stray quote in the body cannot pair with one in the surrounding script.
     return nestedBody
       ? `${pipelineTail}\n${encodeHeredocBody(nestedBody)}\n${header.slice(pipelineTail.length)}`
       : header;

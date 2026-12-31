@@ -14,7 +14,6 @@ import sys
 from collections import Counter
 from pathlib import Path
 
-# Why: model and vendor literals come from the prompt validator so they have one home.
 SCREENS = (
     Path(__file__).resolve().parent.parent / "scripts" / "lib" / "check-isolation.sh"
 )

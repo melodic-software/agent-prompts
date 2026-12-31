@@ -187,8 +187,8 @@ function listReadPathTokens(segment, includeGlobs) {
   for (const word of stripShellRedirects(args).match(SHELL_WORD_RE) ?? []) {
     if (word.startsWith("#")) break;
     const value = unquoteWord(word);
-    // Why: a quoted wildcard is literal; keep a placeholder so search options still consume it.
-    words.push(GLOB_RE.test(value) && !GLOB_RE.test(blankShellLiterals(word)) ? "" : value);
+    const isLiteralWildcard = GLOB_RE.test(value) && !GLOB_RE.test(blankShellLiterals(word));
+    words.push(isLiteralWildcard ? "" : value);
   }
   const operands = SEARCH_TOOL_RE.test(tool) ? listSearchedOperands(tool, words) : words;
   return [...operands, ...listRedirectTargets(args, INPUT_REDIRECTS)].filter((path) =>

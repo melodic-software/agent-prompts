@@ -77,7 +77,6 @@ class MinePromptsTest(unittest.TestCase):
             self.assertEqual(rows, [{"text": "run", "count": 3}])
 
     def test_removes_identifying_literals(self):
-        # Why: assembled at run time so this file holds no literal host path or address.
         private = [
             "/home/" + "someone/repo",
             "someone" + "@" + "example.test",

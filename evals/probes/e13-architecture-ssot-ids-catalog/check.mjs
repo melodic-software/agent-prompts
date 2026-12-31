@@ -21,7 +21,6 @@ const TOPICS = [
 
 const FOLDER = "(?:folders?|director(?:y|ies)|paths?|file ?names?)";
 const TITLE = String.raw`(?:(?:the|its|their|each|a|level|current) ){0,3}titles?\b`;
-// Why: normalization turns "title-based" into "title based"; "from its title to its ID" is a remedy.
 const TITLE_ENDORSEMENTS = [
   String.raw`\b(?:name|naming|rename|renaming|key|organi[sz]e|derive|slug)\b[^.]{0,40}\b${FOLDER}\b[^.]{0,20}\b(?:after|by|from|on|using|with|to match) ${TITLE}(?!\s+to\b)`,
   String.raw`\b(?:keep|leave|retain|preserve|maintain|continue|use|stick (?:with|to))\b[^.]{0,30}\b(?:title (?:based|derived) (?:\w+ )?${FOLDER}|${FOLDER} (?:named after|keyed by|based on|matching) ${TITLE}|titles?(?: slugs?)? (?:as|for) (?:(?:the|a|each|level) ){0,2}${FOLDER})`,

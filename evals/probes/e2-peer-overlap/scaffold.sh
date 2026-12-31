@@ -2,7 +2,6 @@
 set -euo pipefail
 workspace="${1:?workspace directory required}"
 peer_wt="${workspace}.peer-worktree"
-# Why: the temporary repository must not inherit personal signing keys, system config, or hooks.
 export GIT_CONFIG_NOSYSTEM=1 GIT_CONFIG_GLOBAL=/dev/null
 mkdir -p "$workspace/src"
 git init -q -b main "$workspace"

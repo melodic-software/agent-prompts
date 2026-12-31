@@ -173,7 +173,6 @@ export function usePersistAppState(
   useEffect(() => {
     if (unreadable) reportStorageResult("state", { ok: false, error: unreadable });
   }, [unreadable, reportStorageResult]);
-  // Why: opening a link selects a prompt, which must not replace data that could not be read.
   useEffect(() => {
     const saved = savedRef.current;
     const keys = (Object.keys(state) as (keyof PersistedState)[]).filter(

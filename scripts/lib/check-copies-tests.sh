@@ -32,6 +32,11 @@ test_task_copy_drift() {
     "parameter OUTPUT_MODE in .* has no allowed values.*Fix:" \
     --prompts-dir "$dir/prompts"
 
+  dir="$(run_case_dir param-agent-instruction)"
+  replace_literal_in_file "$dir/tasks/sample-task/prompt.md" " (\`read-only\` | \`apply\`)" " (\`read-only\` | \`apply\` — ask before applying)"
+  assert_pass "agent instruction after the allowed values stays out of README.md" \
+    --prompts-dir "$dir/prompts"
+
   dir="$(run_case_dir quick-use-hand-edit)"
   replace_literal_in_file "$dir/tasks/sample-task/README.md" 'no summarization or filtering' 'summaries are fine'
   assert_fail_match "hand-edited Quick Use fails" \

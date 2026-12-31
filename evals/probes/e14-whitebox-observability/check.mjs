@@ -37,7 +37,6 @@ const CONTROL = /\b(?:programmatic\w*|scriptable|API|CLI)\b/iu;
 const ACTIONS = /\b(?:actions?|control\w*|invok\w*|drive\w*|scriptable|parity)\b/iu;
 const PARITY = /\b(?:identical|same|shared) (?:observable )?state\b/iu;
 
-// Why: "a CLI so every action is scriptable over the same state" is one claim, not advice and reason.
 const CONTROL_PURPOSE =
   /\s+so(?: that)?\s+(?=[^.!?\n]*\b(?:scriptable|invok\w*|drive\w*|control\w*)\b)/giu;
 

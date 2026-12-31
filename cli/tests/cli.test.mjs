@@ -668,7 +668,7 @@ describe("agent-prompts CLI architecture invariants", () => {
     );
   });
 
-  test("bans unjustified suppressions and bare TODO/FIXME markers in cli/src", () => {
+  test("bans unjustified suppressions and TODO/FIXME markers in cli/src", () => {
     const srcDir = path.join(cliDir, "src");
     const files = fs
       .readdirSync(srcDir)
@@ -676,9 +676,8 @@ describe("agent-prompts CLI architecture invariants", () => {
       .map((name) => path.join(srcDir, name));
     const lineRules = [
       {
-        match: (line) =>
-          /\b(?:TODO|FIXME|XXX|HACK)\b/u.test(line) && !/(?:#\d+|https?:\/\/\S+)/u.test(line),
-        message: "bare TODO/FIXME/XXX/HACK must link an issue (#123 or URL)",
+        match: (line) => /\b(?:TODO|FIXME|XXX|HACK)\b/u.test(line),
+        message: "open work belongs in an issue, not in a TODO/FIXME/XXX/HACK marker",
       },
       {
         match: (line) =>
