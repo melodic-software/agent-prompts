@@ -6,6 +6,10 @@
 - Inverted pyramid structure
 - Verb-first explicit calls to action ("Delete project" over "OK")
 - One verb per action (consistent action labeling)
+- Delete vs. remove (destroys the thing vs. takes it off this list, while it still exists)
+- Clear vs. reset (empties the field vs. brings back the last saved values)
+- Close vs. cancel (puts a window or message away vs. stops the action; warn if work is lost)
+- Ellipsis on a command ("Export…" says that a question follows before anything happens)
 - Action-outcome verb parity (matching trigger, dialog CTA, and feedback verbs)
 - Self-evident layout over instructional prose (designing out needless explanations)
 - Sentence-case consistency

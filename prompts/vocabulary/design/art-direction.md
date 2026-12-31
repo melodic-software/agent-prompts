@@ -60,6 +60,7 @@
 ## Brand Identity
 
 - Brand-architecture visual cohesion (branded house unified system vs. house of brands autonomous identities vs. endorsed sub-brands)
+- Logotype vs. logomark vs. lockup (the name as styled lettering vs. the symbol alone vs. parts in one fixed arrangement)
 - Responsive mark simplification (full signature lockup → compact logomark → micro-favicon optical reduction)
 - Mark clear-space exclusion zones and minimum reproduction-size legibility thresholds
 - Cross-touchpoint voice cohesion unifying product UI, motion, illustration, packaging, and marketing art

@@ -1,25 +1,25 @@
 # Domain Vocabulary
 
-Atomic domain term lists organized into 18 bounded contexts across four macro families, paired with staged lifecycle flows in `flows/README.md`. Read this root index first, open only the matching `<domain>/README.md` sub-indexes or guided flow index, and load only the matching atomic `<slug>.md` slices.
+Atomic domain term lists organized into 18 bounded contexts across four macro families, paired with staged lifecycle flows in `flows/README.md`. Read this index first, then open only the matching sub-indexes, then only the matching `<slug>.md` slices.
 
 ## Usage
 
-- **Guided lifecycle flows:** Start with `## Guided Flows` below (backed by `flows/README.md`) for end-to-end projects moving from discovery through a cheap throwaway Pre-Vis alignment gate to production and operations.
+- **Guided lifecycle flows:** For end-to-end projects, start with `## Guided Flows` below.
 - **Three-hop progressive disclosure:** Pick 1–3 relevant domains from `## Domains` (or one preset, which may span more), open only those `<domain>/README.md` sub-indexes to filter slices by `Scope` and `When to Load`, and fetch only the matched `<slug>.md` files.
-- **Cross-domain traversal:** Follow `Related` slugs in each domain sub-index across boundaries without bulk-loading unrelated folders.
+- **Cross-domain traversal:** Follow `Related` slugs in each sub-index; never bulk-load unrelated folders.
 - **Precision hooks, not checklists:** Apply only concepts that solve a real constraint at the task's scale and criticality.
-- **Brownfield alignment by default:** Follow established design systems, architectures, and local ubiquitous-language glossaries first; challenge established patterns only when live evidence proves migration value outweighs cost.
+- **Brownfield alignment by default:** Follow established design systems, architectures, and local glossaries first; challenge them only when live evidence proves migration value outweighs cost.
 - **Ambiguous terms:** Where a gloss says to ask, look first in reference images, style guides, and existing assets; ask the user only when they do not settle it.
-- **Canonical ordering (only when maintaining this vocabulary or its web UI):** Keep domain sub-indexes and atomic slices ordered conceptually—Macro → Micro and foundational → applied → guardrails (preserving canonical models such as POUR and lifecycle stages)—rather than alphabetically; reserve alphabetical ordering for flat lookup registries and optional UI sort controls.
-- **Path resolution:** Slices live at `prompts/vocabulary/<domain>/<slug>.md` locally or `<PROMPTS_BASE_URL>/vocabulary/<domain>/<slug>.md` when fetching remotely. Preset and `Related` slugs omit the domain; each slug exists in one domain only, so find its folder by filename search locally or in the likeliest domain sub-index remotely, rather than guessing a URL.
+- **Canonical ordering (only when maintaining this vocabulary or its web UI):** Order sub-indexes and slices conceptually—Macro → Micro and foundational → applied → guardrails (preserving canonical models such as POUR and lifecycle stages); use alphabetical order only for flat lookup registries and optional UI sort controls.
+- **Path resolution:** Slices live at `prompts/vocabulary/<domain>/<slug>.md` locally or `<PROMPTS_BASE_URL>/vocabulary/<domain>/<slug>.md` when fetching remotely. Preset and `Related` slugs omit the domain; each slug exists in one domain only, so find its folder by filename search locally or in the likeliest sub-index remotely; never guess a URL.
 
 ## Domains
 
 | Domain | Family | Index | Slices | Covers |
 | :--- | :--- | :--- | :--- | :--- |
 | Product | Product Experience | [product/README.md](product/README.md) | 8 | Discovery, PRDs, project planning, creative production pipelines, experimentation, retention pricing, gamification, and marketing |
-| User Experience | Product Experience | [ux/README.md](ux/README.md) | 14 | User research, IA, user flows, usability, interaction, forms, accessibility, i18n, AI UX, psychology, ethics, and copy |
-| Visual Design | Product Experience | [design/README.md](design/README.md) | 19 | Art direction, concept art, game art styles, style traits, imitated media, production design, costume design, story settings, hierarchy, layout, styles, typography, iconography, color, motion, design systems, data viz, and QA |
+| User Experience | Product Experience | [ux/README.md](ux/README.md) | 16 | User research, IA, user flows, usability, interaction, UI components, lists and tables, forms, accessibility, i18n, AI UX, psychology, ethics, and copy |
+| Visual Design | Product Experience | [design/README.md](design/README.md) | 21 | Art direction, concept art, game art styles, style traits, imitated media, production design, costume design, story settings, hierarchy, layout, styles, typography, iconography, color, motion, design systems, imagery, data viz, dashboards, specialist tools, and QA |
 | Software Architecture | Software Craft | [architecture/README.md](architecture/README.md) | 6 | Modular architecture, quality attributes, domain modeling, asynchronous messaging, integration patterns, and caching |
 | Software Engineering | Software Craft | [engineering/README.md](engineering/README.md) | 14 | Code craft, review, DX, API/SDK/CLI design, docs, frontend architecture, browser internals, web perf, builds, CI, languages, and compilers |
 | Quality Verification | Software Craft | [quality/README.md](quality/README.md) | 6 | Testing, performance testing, adversarial verification, static analysis, deterministic debugging, and formal methods |
@@ -42,7 +42,7 @@ End-to-end 6-stage lifecycle maps (Stages 0–5, with Stage 1 enforcing a cheap 
 
 ## Presets
 
-Single-session task, audit, and craft bundles across bounded contexts (domain-local bundles live inside `graphics/README.md`, `video/README.md`, `visual-arts/README.md`, `games/README.md`, and `game-mechanics/README.md`):
+Single-session task, audit, and craft bundles across bounded contexts (the `graphics`, `video`, `visual-arts`, `games`, and `game-mechanics` indexes hold their own bundles):
 
 | Preset | Vocabularies | When to Use |
 | :--- | :--- | :--- |
