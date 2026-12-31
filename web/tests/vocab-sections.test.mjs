@@ -2,7 +2,6 @@ import assert from "node:assert/strict";
 import { describe, test } from "node:test";
 
 import {
-  buildOrchestrateBacklogPrompt,
   buildSelectedTermsMarkdown,
   parseVocabSections,
   splitTermGloss,
@@ -151,11 +150,9 @@ describe("buildSelectedTermsMarkdown", () => {
     );
   });
 
-  test("formats bullets, checklists, termsOnly, and partial section selections", () => {
-    const picked = new Set(["anatomy:1", "scale:0"]);
-
+  test("keeps the heading of every section that has a chosen term", () => {
     assert.equal(
-      buildSelectedTermsMarkdown("Typography", sampleSections, picked),
+      buildSelectedTermsMarkdown("Typography", sampleSections, new Set(["anatomy:1", "scale:0"])),
       [
         "# Typography",
         "",
@@ -168,37 +165,6 @@ describe("buildSelectedTermsMarkdown", () => {
         "- Measure (45–75 characters)",
       ].join("\n"),
     );
-
-    assert.equal(
-      buildSelectedTermsMarkdown("Typography", sampleSections, picked, { asChecklist: true }),
-      [
-        "# Typography",
-        "",
-        "## Anatomy",
-        "",
-        "- [ ] Ink traps (corner notches)",
-        "",
-        "## Scale",
-        "",
-        "- [ ] Measure (45–75 characters)",
-      ].join("\n"),
-    );
-
-    assert.equal(
-      buildSelectedTermsMarkdown("Typography", sampleSections, picked, { termsOnly: true }),
-      ["# Typography", "", "## Anatomy", "", "- Ink traps", "", "## Scale", "", "- Measure"].join(
-        "\n",
-      ),
-    );
-
-    const singleSection = new Set(["scale:1"]);
-    assert.equal(
-      buildSelectedTermsMarkdown("Typography", sampleSections, singleSection, {
-        asChecklist: true,
-        termsOnly: true,
-      }),
-      ["# Typography", "", "## Scale", "", "- [ ] Kerning"].join("\n"),
-    );
   });
 });
 
@@ -209,107 +175,6 @@ test("parseVocabSections keeps ids unique when a heading matches a numbered dupl
     );
   assert.deepEqual(idsFor(["Foo", "Foo", "Foo 1"]), ["foo", "foo-1", "foo-1-1"]);
   assert.deepEqual(idsFor(["Foo 1", "Foo", "Foo", "Foo"]), ["foo-1", "foo", "foo-2", "foo-3"]);
-});
-
-describe("buildOrchestrateBacklogPrompt", () => {
-  const rawBase = "https://raw.githubusercontent.com/example-org/example-repo/main/";
-  const typography = findVocab("typography");
-  const layout = findVocab("layout");
-  const localDoc = makeLocalVocab({
-    id: "local-brand",
-    slug: "local-brand",
-    title: "Brand Glossary",
-    content: "# Brand Glossary\n\n## Voice\n\n- Crisp cadence (short clauses)",
-  });
-
-  test("leaves the required vocabulary empty when nothing is selected", () => {
-    const prompt = buildOrchestrateBacklogPrompt({
-      docs: [],
-      rawBase,
-      trackerMode: "issue-tracker",
-      executionMode: "audit-and-plan",
-      posture: "align-brownfield",
-    });
-    assert.match(prompt, /- `VOCABULARY_REFS`: `<required>`/);
-  });
-
-  test("emits task prompt URL, repo slice URLs, and embedded local docs when no subset is selected", () => {
-    const prompt = buildOrchestrateBacklogPrompt({
-      docs: [typography, layout, localDoc],
-      rawBase,
-      trackerMode: "issue-tracker",
-      executionMode: "audit-and-plan",
-      posture: "align-brownfield",
-    });
-
-    assert.match(prompt, /Fetch and follow verbatim/);
-    assert.match(
-      prompt,
-      /- Task: https:\/\/raw\.githubusercontent\.com\/example-org\/example-repo\/main\/tasks\/execute-vocabulary-backlog\/prompt\.md/,
-    );
-    assert.match(
-      prompt,
-      /https:\/\/raw\.githubusercontent\.com\/example-org\/example-repo\/main\/prompts\/vocabulary\/design\/typography\.md/,
-    );
-    assert.match(
-      prompt,
-      /https:\/\/raw\.githubusercontent\.com\/example-org\/example-repo\/main\/prompts\/vocabulary\/design\/layout\.md/,
-    );
-    assert.doesNotMatch(prompt, /local-brand\.md/);
-    assert.match(prompt, /## Domain Vocabulary \(Local\)/);
-    assert.match(prompt, /### Brand Glossary/);
-    assert.doesNotMatch(prompt, /## Selected Section & Term Scope/);
-    assert.doesNotMatch(prompt, /## Orchestration Protocol/);
-    assert.doesNotMatch(prompt, /backlog\.json/);
-    assert.match(prompt, /`VOCABULARY_REFS`: the vocabulary slices/);
-    assert.match(prompt, /`TRACKER_MODE`: `issue-tracker`/);
-    assert.match(prompt, /`EXECUTION_MODE`: `audit-and-plan`/);
-    assert.match(prompt, /`DESIGN_SYSTEM_POSTURE`: `align-brownfield`/);
-  });
-
-  test("omits full local fallback and enforces calm lowercase scope constraint when selectedMarkdown is provided", () => {
-    const prompt = buildOrchestrateBacklogPrompt({
-      docs: [typography, localDoc],
-      rawBase,
-      trackerMode: "chat-checklist",
-      executionMode: "audit-and-plan",
-      posture: "align-brownfield",
-      selectedMarkdown: "# Typography\n\n## Anatomy\n\n- Ink traps (corner notches)",
-    });
-
-    assert.doesNotMatch(prompt, /## Domain Vocabulary \(Local\)/);
-    assert.doesNotMatch(prompt, /### Brand Glossary/);
-    assert.match(prompt, /## Selected Section & Term Scope/);
-    assert.match(prompt, /- Ink traps \(corner notches\)/);
-    assert.match(prompt, /Audit and remediate only the sections and terms listed under/);
-    assert.doesNotMatch(prompt, /\bONLY\b/);
-  });
-
-  test("supports every tracker, execution, and posture mode without duplicating protocol prose", () => {
-    const trackerModes = ["issue-tracker", "local-json", "chat-checklist"];
-    const executionModes = ["audit-and-plan", "end-to-end-waves"];
-    const postures = ["align-brownfield", "challenge-greenfield"];
-
-    for (const trackerMode of trackerModes) {
-      for (const executionMode of executionModes) {
-        for (const posture of postures) {
-          const out = buildOrchestrateBacklogPrompt({
-            docs: [typography],
-            rawBase: "https://raw.githubusercontent.com/example-org/example-repo/main",
-            trackerMode,
-            executionMode,
-            posture,
-          });
-          assert.match(out, new RegExp(`\`TRACKER_MODE\`: \`${trackerMode}\``));
-          assert.match(out, new RegExp(`\`EXECUTION_MODE\`: \`${executionMode}\``));
-          assert.match(out, new RegExp(`\`DESIGN_SYSTEM_POSTURE\`: \`${posture}\``));
-          assert.doesNotMatch(out, /## Selected Section & Term Scope/);
-          assert.doesNotMatch(out, /## Orchestration Protocol/);
-          assert.doesNotMatch(out, /backlog\.json/);
-        }
-      }
-    }
-  });
 });
 
 test("an address with filters shows the lists that fit all of them, own ones too", () => {

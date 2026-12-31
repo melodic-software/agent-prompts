@@ -364,7 +364,7 @@ describe("prompt assembly", () => {
         `- Vocabulary: https://raw\\.githubusercontent\\.com/.+/${manifest.headSha}/prompts/vocabulary/design/typography\\.md`,
       ),
     );
-    assert.match(compactOut.text, /## Domain Vocabulary \(Local\)/);
+    assert.match(compactOut.text, /## Domain Vocabulary\n/);
     assert.match(compactOut.text, /### Billing Domain\n\n#### Ledger/);
 
     const profileWithVocab = {
@@ -381,6 +381,9 @@ describe("prompt assembly", () => {
     });
     assert.deepEqual(inheritedInline.effective.vocabSlugs, ["typography"]);
     assert.match(inheritedInline.text, /## Domain Vocabulary/);
+    const inheritedCompact = assemble(item, { profile: profileWithVocab });
+    assert.doesNotMatch(inheritedCompact.text, /typography\.md/);
+    assert.match(inheritedCompact.text, /### Typography\n\n#### Letterform Anatomy/);
 
     const clearedOverride = assemble(item, {
       profile: profileWithVocab,

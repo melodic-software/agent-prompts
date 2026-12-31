@@ -34,6 +34,7 @@ export interface ComposeCommand {
   readonly context: ContextLoading | null;
   readonly stage: LifecycleStage | null;
   readonly vocabs: readonly string[] | null;
+  readonly explained: boolean;
   readonly voiceSte: boolean;
   readonly noWrapper: boolean;
   readonly profileUrl: string | null;
@@ -52,6 +53,7 @@ interface MutableComposeState extends SharedOptionsState {
   context: ContextLoading | null;
   stage: LifecycleStage | null;
   vocabs: string[] | null;
+  explained: boolean;
   voiceSte: boolean;
   noWrapper: boolean;
   profileUrl: string | null;
@@ -69,6 +71,7 @@ function createInitialComposeState(initialShared: SharedOptionsState): MutableCo
     context: null,
     stage: null,
     vocabs: null,
+    explained: false,
     voiceSte: false,
     noWrapper: false,
     profileUrl: null,
@@ -162,6 +165,11 @@ function applyComposeBooleanFlag(
   if (flag === FLAGS.VOICE_STE) {
     rejectInlineValue(flag, inlineValue);
     state.voiceSte = true;
+    return true;
+  }
+  if (flag === FLAGS.EXPLAINED) {
+    rejectInlineValue(flag, inlineValue);
+    state.explained = true;
     return true;
   }
   if (flag === FLAGS.NO_WRAPPER) {

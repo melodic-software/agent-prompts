@@ -14,13 +14,8 @@ import {
   createGeneralSessionItem,
   rawBaseUrl,
 } from "../../web/src/domain/sources.ts";
-import {
-  buildVocabCompactUrls,
-  buildVocabDiagnosticPrompt,
-  buildVocabTermSnippet,
-  LEGACY_VOCAB_SLUG_ALIASES,
-  resolveVocabDocs,
-} from "../../web/src/domain/vocabulary.ts";
+import { inForm, writeLists } from "../../web/src/domain/vocabForm.ts";
+import { LEGACY_VOCAB_SLUG_ALIASES, resolveVocabDocs } from "../../web/src/domain/vocabulary.ts";
 import { EXIT_ERROR, EXIT_OK, EXIT_USAGE } from "../src/constants.ts";
 import { main } from "../src/main.ts";
 
@@ -183,10 +178,20 @@ describe("agent-prompts CLI compose parity with assemble.ts", () => {
         vocabs: [vocabA, vocabB],
       },
       paramValues: { [generalItem.slug]: { TASK_BRIEF: taskText } },
-      vocabDocs: resolveVocabDocs(sharedManifest.vocabularies, [vocabA, vocabB]),
+      vocabDocs: inForm(resolveVocabDocs(sharedManifest.vocabularies, [vocabA, vocabB]), {}),
     });
 
     assert.equal(res.stdout, `${expected.text}\n`);
+  });
+
+  test("attaches vocabulary without its explanations unless they are asked for", () => {
+    const args = ["compose", "--mode", "compact", "--vocab", "composition"];
+    const terms = runCli(args).stdout;
+    assert.match(terms, /^- Counterchange$/m);
+    assert.doesNotMatch(terms, /composition\.md/);
+    const explained = runCli([...args, "--explained"]).stdout;
+    assert.match(explained, /- Vocabulary: \S+\/composition\.md/);
+    assert.doesNotMatch(explained, /^- Counterchange/m);
   });
 
   test("composes task prompt across compact, inline, and task-only modes with exact parity", () => {
@@ -291,26 +296,25 @@ describe("agent-prompts CLI card and vocab commands", () => {
     assert.equal(parsed.totalWords, discover.words + deliver.words);
   });
 
-  test("renders vocab slices in terms, diagnostic, and urls formats with exact parity", () => {
-    const first = sharedManifest.vocabularies[0];
-    const second = sharedManifest.vocabularies[1];
-    assert.ok(first && second);
-    const docs = [first, second];
-
-    const termsRes = runCli(["vocab", first.slug, second.slug]);
-    assert.equal(termsRes.code, EXIT_OK);
-    assert.equal(termsRes.stdout, `${buildVocabTermSnippet(docs)}\n`);
-
-    const diagRes = runCli(["vocab", first.slug, second.slug, "--format", "diagnostic"]);
-    assert.equal(diagRes.code, EXIT_OK);
-    assert.equal(diagRes.stdout, `${buildVocabDiagnosticPrompt(docs)}\n`);
-
-    const urlsRes = runCli(["vocab", first.slug, second.slug, "--format", "urls", "--ref", "sha"]);
-    assert.equal(urlsRes.code, EXIT_OK);
-    assert.equal(
-      urlsRes.stdout,
-      `${buildVocabCompactUrls(docs, rawBaseUrl(sharedManifest, "sha"))}\n`,
-    );
+  test("renders vocab slices in every format, for every purpose, with exact parity", () => {
+    const slugs = ["composition", "typography"];
+    const docs = resolveVocabDocs(sharedManifest.vocabularies, slugs);
+    const expected = (form, pin = "main") =>
+      `${writeLists({ docs, format: "terms", rawBase: rawBaseUrl(sharedManifest, pin), ...form })}\n`;
+    const cases = [
+      [[], expected({})],
+      [["--explained"], expected({ explained: true })],
+      [["--purpose", "check"], expected({ purpose: "check" })],
+      [["--purpose=none"], expected({ purpose: null })],
+      [["--format", "checklist"], expected({ format: "checklist" })],
+      [["--format", "urls", "--ref", "sha"], expected({ format: "urls" }, "sha")],
+    ];
+    for (const [options, text] of cases) {
+      const res = runCli(["vocab", ...slugs, ...options]);
+      assert.equal(res.code, EXIT_OK, options.join(" "));
+      assert.equal(res.stdout, text, options.join(" "));
+    }
+    assert.equal(new Set(cases.map(([, text]) => text)).size, cases.length);
 
     const legacyEntry = Object.entries(LEGACY_VOCAB_SLUG_ALIASES)[0];
     if (legacyEntry) {
@@ -349,6 +353,8 @@ describe("agent-prompts CLI validation and exit codes", () => {
       ["card", "--unknown"],
       ["vocab"],
       ["vocab", "api-design", "--format", "invalid"],
+      ["vocab", "api-design", "--purpose", "invalid"],
+      ["vocab", "api-design", "--explained=yes"],
       ["vocab", "api-design", "--unknown"],
     ];
 
@@ -485,7 +491,7 @@ describe("agent-prompts CLI validation and exit codes", () => {
       ["card", cardSlug],
       ["list", "adapters"],
       ["vocab", vocabSlug, "--format", "terms"],
-      ["vocab", vocabSlug, "--format", "diagnostic"],
+      ["vocab", vocabSlug, "--purpose", "check"],
     ]) {
       const offlineRes = runPlaceholder(argv);
       assert.equal(offlineRes.code, EXIT_OK);

@@ -1,3 +1,4 @@
+import type { DesignPosture, TrackerMode } from "./assignment.ts";
 import type {
   OutputMode,
   PersistedState,
@@ -5,13 +6,8 @@ import type {
   PromptSettings,
   TabState,
   TickedTerms,
-  VocabCopyMode,
 } from "./types.ts";
-import type {
-  OrchestrateDesignPosture,
-  OrchestrateExecutionMode,
-  OrchestrateTrackerMode,
-} from "./vocabSections.ts";
+import type { ListFormat, TermsForm } from "./vocabForm.ts";
 
 interface Extras {
   readonly cards: readonly string[];
@@ -23,7 +19,7 @@ interface WithTerms {
 }
 
 /** A prompt as it was copied: enough to build its text again with the own rules of now. */
-export interface PromptChoice extends Extras, WithTerms {
+export interface PromptChoice extends Extras, WithTerms, Pick<TermsForm, "explained"> {
   readonly kind: "prompt";
   readonly slug: string;
   readonly profileId: string;
@@ -35,31 +31,28 @@ export interface PromptChoice extends Extras, WithTerms {
 }
 
 /** What goes along with a prompt, without the prompt. */
-export interface ExtrasChoice extends Extras, WithTerms {
+export interface ExtrasChoice extends Extras, WithTerms, TermsForm {
   readonly kind: "extras";
   readonly task: string;
   readonly lists: readonly string[];
 }
 
-/** "plain" leaves the explanations of the terms out. */
-export type ListFormat = VocabCopyMode | "plain" | "checklist";
-
-export interface ListsChoice extends WithTerms {
+export interface ListsChoice extends WithTerms, TermsForm {
   readonly kind: "lists";
   readonly slugs: readonly string[];
   readonly format: ListFormat;
 }
 
-export interface TermsChoice {
+/** Some terms of one list, ticked or not: one term, one section or the ones that a search found. */
+export interface TermsChoice extends TermsForm {
   readonly kind: "terms";
   readonly slug: string;
   readonly ids: readonly string[];
-  readonly shape: "section" | "terms" | "checklist";
-  readonly termsOnly: boolean;
+  readonly format: Exclude<ListFormat, "urls">;
 }
 
 /** One stage of a flow as a brief for an agent. */
-export interface StageChoice {
+export interface StageChoice extends TermsForm {
   readonly kind: "stage";
   readonly flowId: string;
   readonly stage: number;
@@ -67,12 +60,13 @@ export interface StageChoice {
 }
 
 /** The order to check a project against the terms of some lists. */
-export interface AssignmentChoice extends WithTerms {
+export interface AssignmentChoice extends WithTerms, Pick<TermsForm, "explained"> {
   readonly kind: "assignment";
   readonly slugs: readonly string[];
-  readonly work: OrchestrateExecutionMode;
-  readonly tracker: OrchestrateTrackerMode;
-  readonly design: OrchestrateDesignPosture;
+  /** The id of one of the `ASSIGNMENT_PURPOSES`. */
+  readonly purpose: string;
+  readonly tracker: TrackerMode;
+  readonly design: DesignPosture;
 }
 
 export interface DocumentChoice {
@@ -98,8 +92,10 @@ export type CopyRequest =
       readonly slug: string;
       /** Another form of the text for this copy only. */
       readonly outputMode?: OutputMode;
+      /** With the explanations of the terms, for this copy only. */
+      readonly explained?: boolean;
     }
-  | { readonly from: "extras"; readonly take: readonly ExtraKind[] }
+  | ({ readonly from: "extras"; readonly take: readonly ExtraKind[] } & TermsForm)
   | CopyChoice;
 
 export type CopySettings = Pick<

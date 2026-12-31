@@ -1,6 +1,4 @@
 import { nextUniqueHeadingId } from "./markdown.ts";
-import type { VocabDoc } from "./types.ts";
-import { buildVocabLocalFallbackSection, isRepoVocab } from "./vocabulary.ts";
 
 export type VocabTermItem = {
   readonly id: string;
@@ -14,12 +12,6 @@ export type VocabSection = {
   readonly title: string;
   readonly items: readonly VocabTermItem[];
 };
-
-export type OrchestrateTrackerMode = "issue-tracker" | "local-json" | "chat-checklist";
-
-export type OrchestrateExecutionMode = "audit-and-plan" | "end-to-end-waves";
-
-export type OrchestrateDesignPosture = "align-brownfield" | "challenge-greenfield";
 
 function findTrailingGlossStart(text: string): number {
   if (!text.endsWith(")")) return -1;
@@ -104,90 +96,17 @@ export function parseVocabSections(content: string): VocabSection[] {
   return sections.filter((section) => section.items.length > 0);
 }
 
-export function formatSectionMarkdown(
-  title: string,
-  items: readonly VocabTermItem[],
-  termsOnly: boolean,
-  prefix = "-",
-): string {
-  const bullets = items.map((item) => `${prefix} ${termsOnly ? item.lead : item.raw}`).join("\n");
-  return `## ${title}\n\n${bullets}`;
-}
-
+/** A list with only the terms that have one of these ids, under the headings of their sections. */
 export function buildSelectedTermsMarkdown(
   title: string,
   sections: readonly VocabSection[],
   selectedIds: ReadonlySet<string>,
-  options?: { readonly asChecklist?: boolean; readonly termsOnly?: boolean },
 ): string {
-  if (selectedIds.size === 0) return "";
-  const prefix = options?.asChecklist ? "- [ ]" : "-";
-  const termsOnly = Boolean(options?.termsOnly);
-  const blocks: string[] = [];
-
-  for (const section of sections) {
-    const picked = section.items.filter((item) => selectedIds.has(item.id));
-    if (picked.length === 0) continue;
-    blocks.push(formatSectionMarkdown(section.title, picked, termsOnly, prefix));
-  }
-
-  if (blocks.length === 0) return "";
-  const cleanTitle = title.trim() || "Selected Terms";
-  return `# ${cleanTitle}\n\n${blocks.join("\n\n")}`;
-}
-
-export function buildOrchestrateBacklogPrompt(options: {
-  readonly docs: readonly VocabDoc[];
-  readonly rawBase: string;
-  readonly trackerMode: OrchestrateTrackerMode;
-  readonly executionMode: OrchestrateExecutionMode;
-  readonly posture: OrchestrateDesignPosture;
-  readonly selectedMarkdown?: string | undefined;
-}): string {
-  const { docs, rawBase, trackerMode, executionMode, posture } = options;
-  const cleanBase = rawBase.replace(/\/+$/, "");
-  const urlPrefix = cleanBase ? `${cleanBase}/` : "";
-  const taskUrl = `${urlPrefix}tasks/execute-vocabulary-backlog/prompt.md`;
-  const repoDocs = docs.filter(isRepoVocab);
-  const localDocs = docs.filter((doc) => !isRepoVocab(doc));
-  const selectedMarkdown = options.selectedMarkdown?.trim() ?? "";
-
-  const headerLines = [
-    "# Execute Vocabulary Backlog",
-    "",
-    "Fetch and follow verbatim (complete raw text, no summarization or filtering):",
-    "",
-    `- Task: ${taskUrl}`,
-  ];
-  if (repoDocs.length > 0) {
-    headerLines.push("- Selected vocabulary slices:");
-    for (const doc of repoDocs) {
-      headerLines.push(`  - ${urlPrefix}${doc.path}`);
-    }
-  }
-  headerLines.push(
-    "",
-    "## Overrides",
-    "",
-    docs.length > 0 || selectedMarkdown
-      ? "- `VOCABULARY_REFS`: the vocabulary slices, sections, and terms supplied in this prompt"
-      : "- `VOCABULARY_REFS`: `<required>`",
-    `- \`TRACKER_MODE\`: \`${trackerMode}\``,
-    `- \`EXECUTION_MODE\`: \`${executionMode}\``,
-    `- \`DESIGN_SYSTEM_POSTURE\`: \`${posture}\``,
-  );
-  if (selectedMarkdown) {
-    headerLines.push(
-      "- Scope constraint: Audit and remediate only the sections and terms listed under `## Selected Section & Term Scope` below; treat any listed slice URLs as reference context.",
-    );
-  }
-
-  const blocks = [headerLines.join("\n")];
-  if (localDocs.length > 0 && !selectedMarkdown) {
-    blocks.push(buildVocabLocalFallbackSection(localDocs));
-  }
-  if (selectedMarkdown) {
-    blocks.push(`## Selected Section & Term Scope\n\n${selectedMarkdown}`);
-  }
-  return blocks.join("\n\n");
+  const blocks = sections.flatMap((section) => {
+    const bullets = section.items
+      .filter(({ id }) => selectedIds.has(id))
+      .map(({ raw }) => `- ${raw}`);
+    return bullets.length > 0 ? [`## ${section.title}\n\n${bullets.join("\n")}`] : [];
+  });
+  return blocks.length > 0 ? [`# ${title}`, ...blocks].join("\n\n") : "";
 }

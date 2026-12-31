@@ -16,13 +16,8 @@ import type {
   SessionOverrides,
   VocabDoc,
 } from "../../web/src/domain/types.ts";
-import {
-  buildVocabCompactUrls,
-  buildVocabDiagnosticPrompt,
-  buildVocabTermSnippet,
-  LEGACY_VOCAB_SLUG_ALIASES,
-  resolveVocabDocs,
-} from "../../web/src/domain/vocabulary.ts";
+import { inForm, writeLists } from "../../web/src/domain/vocabForm.ts";
+import { LEGACY_VOCAB_SLUG_ALIASES, resolveVocabDocs } from "../../web/src/domain/vocabulary.ts";
 import type { CardCommand, ComposeCommand, ListCommand, VocabCommand } from "./args.ts";
 import {
   AUTO_ADAPTER,
@@ -30,6 +25,7 @@ import {
   FLAGS,
   GENERAL_ALIAS,
   HARNESS_OVERLAY_PARAM,
+  NO_PURPOSE,
   TASK_BRIEF_PARAM,
   WORKFLOW_SLUG_PREFIX,
 } from "./constants.ts";
@@ -242,7 +238,7 @@ export function executeComposeCommand(
     overridesOn,
     sessionOverrides,
     paramValues,
-    ...(vocabDocs ? { vocabDocs } : {}),
+    ...(vocabDocs ? { vocabDocs: inForm(vocabDocs, cmd) } : {}),
     addendum: composeSessionAddendum(manifest.cards, cmd.voiceSte ? [VOICE_STE_CARD] : [], ""),
   });
 
@@ -266,19 +262,16 @@ export function executeVocabCommand(
   warn: (message: string) => void = () => {},
 ): string {
   const docs = resolveStrictVocabDocs(manifest, cmd.slugs);
-  let text: string;
-  switch (cmd.format) {
-    case "terms":
-      text = buildVocabTermSnippet(docs);
-      break;
-    case "diagnostic":
-      text = buildVocabDiagnosticPrompt(docs);
-      break;
-    case "urls":
-      if (cmd.refPin === "sha") requireCommit(manifest);
-      warnIfPlaceholderRepo(manifest, warn, `${FLAGS.FORMAT} terms`);
-      text = buildVocabCompactUrls(docs, rawBaseUrl(manifest, cmd.refPin));
-      break;
+  if (cmd.format === "urls") {
+    if (cmd.refPin === "sha") requireCommit(manifest);
+    warnIfPlaceholderRepo(manifest, warn, `${FLAGS.FORMAT} terms`);
   }
+  const text = writeLists({
+    docs,
+    format: cmd.format,
+    explained: cmd.explained,
+    purpose: cmd.purpose === NO_PURPOSE ? null : cmd.purpose,
+    rawBase: rawBaseUrl(manifest, cmd.refPin),
+  });
   return formatVocabOutput(cmd.format, docs, text, cmd.json);
 }

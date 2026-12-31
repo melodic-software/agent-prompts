@@ -12,7 +12,6 @@ export type ContextLoading = "progressive" | "exhaustive";
 export type OutputMode = "inline" | "compact" | "task-only";
 export type LifecycleStage =
   "auto" | "discover" | "prototype" | "design" | "implement" | "verify" | "deliver" | "custom";
-export type VocabCopyMode = "terms" | "diagnostic" | "urls";
 export type ThemeMode = "system" | "light" | "dark";
 export type RefPin = "main" | "sha";
 

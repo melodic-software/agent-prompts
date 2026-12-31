@@ -4,7 +4,6 @@ import type {
   CopyChoice,
   CopyRequest,
   CopySettings,
-  ExtraKind,
   ExtrasChoice,
   PromptChoice,
 } from "./copyChoice.ts";
@@ -76,10 +75,12 @@ function choosePromptRow(library: CopyLibrary, settings: CopySettings, slug: str
   };
 }
 
+type ExtrasRequest = Extract<CopyRequest, { readonly from: "extras" }>;
+
 function chooseExtras(
   library: CopyLibrary,
   settings: CopySettings,
-  take: readonly ExtraKind[],
+  { from: _from, take, ...form }: ExtrasRequest,
 ): ExtrasChoice {
   const { selectedSlug, paramValues, cardSlugs, ownRulesOn } = settings;
   const lists = take.includes("lists")
@@ -89,6 +90,7 @@ function chooseExtras(
   const { TASK_BRIEF: task = "" } = paramValues[selectedSlug] ?? {};
   const asksOnlyForRules = take.length === 1;
   return {
+    ...form,
     kind: "extras",
     task: take.includes("task") ? task : "",
     lists,
@@ -100,10 +102,11 @@ function chooseExtras(
 
 function choose(library: CopyLibrary, settings: CopySettings, request: CopyRequest): CopyChoice {
   if ("kind" in request) return request;
-  if (request.from === "extras") return chooseExtras(library, settings, request.take);
+  if (request.from === "extras") return chooseExtras(library, settings, request);
   const chooseFor = request.from === "prompt-page" ? choosePromptPage : choosePromptRow;
-  const choice = chooseFor(library, settings, request.slug);
-  const { outputMode } = request;
+  const { outputMode, explained, slug } = request;
+  const page = chooseFor(library, settings, slug);
+  const choice = explained ? { ...page, explained } : page;
   return outputMode ? { ...choice, settings: { ...choice.settings, outputMode } } : choice;
 }
 

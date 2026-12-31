@@ -1,10 +1,6 @@
 import { CONTEXT_LOADING_MODES, OUTPUT_MODES } from "../../web/src/domain/effectiveSettings.ts";
-import type {
-  ContextLoading,
-  OutputMode,
-  RefPin,
-  VocabCopyMode,
-} from "../../web/src/domain/types.ts";
+import type { ContextLoading, OutputMode, RefPin } from "../../web/src/domain/types.ts";
+import type { ListFormat } from "../../web/src/domain/vocabForm.ts";
 import {
   COMMAND_NAMES,
   type CommandName,
@@ -65,7 +61,7 @@ export function isContextLoading(value: string): value is ContextLoading {
   return CONTEXT_LOADING_MODES.some((mode) => mode === value);
 }
 
-export function isVocabFormat(value: string): value is VocabCopyMode {
+export function isVocabFormat(value: string): value is ListFormat {
   return VOCAB_FORMATS.some((format) => format === value);
 }
 

@@ -311,15 +311,27 @@ describe("a copy without the prompt", () => {
 });
 
 describe("copies of lists, terms and documents", () => {
-  test("the parts name the lists and what the format gives", () => {
+  test("the parts name the lists and the form of the text", () => {
     const choice = { kind: "lists", slugs: [LIST_A.slug, LOCAL.slug], format: "urls" };
     const copy = buildCopy(library, choice);
     assert.match(copy.text, new RegExp(`Vocabulary: https://.*${LIST_A.path}`));
-    assert.equal(describeParts(copy.parts), `${LIST_A.title} list, Mine only list, as addresses`);
-    const sentences = ["terms", "plain", "checklist", "diagnostic", "urls"].map((format) =>
-      describeParts(buildCopy(library, { ...choice, format }).parts),
+    assert.equal(
+      describeParts(copy.parts),
+      `${LIST_A.title} list, Mine only list, as addresses, to discuss`,
     );
-    assert.equal(new Set(sentences).size, 5);
+    const forms = [
+      { format: "terms" },
+      { format: "terms", purpose: "check" },
+      { format: "terms", purpose: "change" },
+      { format: "terms", purpose: null },
+      { format: "terms", explained: true },
+      { format: "checklist" },
+      { format: "checklist", explained: true },
+      { format: "urls" },
+    ];
+    const copies = forms.map((form) => buildCopy(library, { ...choice, ...form }));
+    assert.equal(new Set(copies.map(({ text }) => text)).size, forms.length);
+    assert.equal(new Set(copies.map(({ parts }) => describeParts(parts))).size, forms.length);
   });
 
   test("terms are named with their list, their number and their form", () => {
@@ -329,24 +341,21 @@ describe("copies of lists, terms and documents", () => {
       content: "# Words\n\n## Zeta\n\n- beta (second)\n- alpha (first)\n\n## Eta\n\n- gamma",
     });
     const lib = { ...library, vocabs: [doc] };
-    const base = { kind: "terms", slug: doc.slug, termsOnly: false };
-    const section = buildCopy(lib, { ...base, shape: "section", ids: ["zeta:0", "zeta:1"] });
-    assert.equal(section.text, "## Zeta\n\n- beta (second)\n- alpha (first)");
+    const base = { kind: "terms", slug: doc.slug, format: "terms" };
+    const ids = ["zeta:0", "zeta:1"];
+    const section = buildCopy(lib, { ...base, ids, purpose: null });
+    assert.equal(section.text, "# Words\n\n## Zeta\n\n- beta\n- alpha");
+    assert.equal(describeParts(section.parts), "Words, Zeta, 2 terms, nothing else");
+    const explained = buildCopy(lib, { ...base, ids, explained: true });
+    assert.ok(explained.text.endsWith("# Words\n\n## Zeta\n\n- beta (second)\n- alpha (first)"));
     assert.equal(
-      describeParts(section.parts),
-      "Words, Zeta, 2 terms, with explanations, nothing else",
+      describeParts(explained.parts),
+      "Words, Zeta, 2 terms, to discuss, with explanations, nothing else",
     );
-    const list = buildCopy(lib, {
-      ...base,
-      shape: "checklist",
-      ids: ["zeta:1", "eta:0"],
-      termsOnly: true,
-    });
+    const list = buildCopy(lib, { ...base, format: "checklist", ids: ["zeta:1", "eta:0"] });
     assert.equal(list.text, "# Words\n\n## Zeta\n\n- [ ] alpha\n\n## Eta\n\n- [ ] gamma");
-    assert.equal(
-      describeParts(list.parts),
-      "Words, 2 terms, as a checklist, without explanations, nothing else",
-    );
+    assert.equal(describeParts(list.parts), "Words, 2 terms, as a checklist, nothing else");
+    assert.equal(buildCopy(lib, { ...base, ids: ["gone:3"] }), null);
   });
 
   test("a rule and a guide are copied whole", () => {
@@ -385,7 +394,7 @@ describe("ticked terms", () => {
       {
         kind: "assignment",
         slugs: [LIST_A.slug],
-        work: "audit-and-plan",
+        purpose: "check",
         tracker: "issue-tracker",
         design: "align-brownfield",
         terms: ticks,
@@ -395,8 +404,8 @@ describe("ticked terms", () => {
     for (const request of requests) {
       const copy = resolveCopy(library, { ...CLEAN, ...state }, request);
       const label = JSON.stringify(request);
-      assert.ok(copy.text.includes(TICK_A.raw) && copy.text.includes(TICK_B.raw), label);
-      assert.ok(!copy.text.includes(other.raw), label);
+      assert.ok(copy.text.includes(TICK_A.lead) && copy.text.includes(TICK_B.lead), label);
+      assert.ok(!copy.text.includes(other.lead), label);
       assert.match(describeParts(copy.parts), new RegExp(`${LIST_A.title}, 2 terms`), label);
     }
   });

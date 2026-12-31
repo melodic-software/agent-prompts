@@ -42,9 +42,8 @@ const plain = (part: CopyPart): readonly BarPart[] => [bar(part.kind, describePa
 
 const BAR_PARTS: ForEachPart<readonly BarPart[]> = {
   prompt: notInBar,
-  "list-format": notInBar,
   terms: notInBar,
-  "terms-shape": notInBar,
+  form: notInBar,
   stage: notInBar,
   assignment: notInBar,
   document: notInBar,

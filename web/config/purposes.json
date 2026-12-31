@@ -26,7 +26,7 @@
       "backlog": "end-to-end-waves"
     }
   ],
-  "withTask": "Use the terms below where they fit the task; they are not a task of their own. Conventions and glossaries of the project come first, unless evidence shows that a change is worth its cost.",
+  "withTask": "The vocabulary helps with the task and is not a task of its own: use its terms where they fit. Conventions and glossaries of the project come first, unless evidence shows that a change is worth its cost.",
   "sense": "Read each term in the sense of its list and section; if two meanings remain, ask me which one I mean.",
   "links": "If I ask what something means or want to see pictures, do not explain at length: give me a link that I open myself, with a short URL-encoded question instead of QUESTION and nothing private or specific to this project in it: {ask}",
   "pictures": "for pictures {pictures}"
