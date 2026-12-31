@@ -5,7 +5,7 @@
 - Primary attributes vs. derived combat statistics
 - Additive vs. multiplicative damage modifier buckets
 - Flat armor mitigation vs. percentage damage reduction
-- Armor shred and hyperbolic armor mitigation (linear EHP, diminishing marginal %DR)
+- Armor shred
 - Resistance, immunity, absorption, and vulnerability matrices
 - Elemental weakness tables and cross-element reactions
 - Critical hit chance, critical multiplier, and glancing blows

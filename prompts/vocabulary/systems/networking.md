@@ -52,7 +52,7 @@
 - Distributed quota enforcement
 - Bounded timeouts (connect, read, write, overall deadline)
 - Exponential backoff with full / decorrelated jitter
-- Retry budgets and retry-storm prevention
+- Retry budgets (a cap on how many retries a process may send, so that a failing service is not flooded)
 - Idempotent retry safety and hedged requests
 - Delta encoding and wire compression
 

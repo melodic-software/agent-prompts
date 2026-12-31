@@ -18,7 +18,7 @@
 - Operational kill switches
 - Feature-flag ownership and expiry hygiene
 - Dead-flag pruning
-- Canary releases
+- Canary releases (a few users get the new version first; in monitoring a canary is a scripted check, in security a planted bait)
 - Automated Canary Analysis / ACA
 - Automated SLO burn-rate rollback gates
 - Blue-green deployments

@@ -634,8 +634,8 @@ test_slice_links_content_and_paths() {
     --prompts-dir "$dir/prompts"
 
   dir="$(run_case_dir valid-bullet-ampersands)"
-  printf -- '- %s\n' 'M&E' 'ATT&CK' 'E&O' 'Scale (ratio between sizes)' 'Scale (range of sizes)' >>"$dir/prompts/vocabulary/design/typography.md"
-  assert_pass "bullet ampersands and distinct glosses on the same term pass" \
+  printf -- '- %s\n' 'M&E' 'ATT&CK' 'E&O' 'Type scale (ratio between sizes)' 'Scale range (span of sizes)' >>"$dir/prompts/vocabulary/design/typography.md"
+  assert_pass "bullet ampersands and distinct leads with glosses pass" \
     --prompts-dir "$dir/prompts"
 
   dir="$(run_case_dir cross-file-bare-then-glossed-lead)"
@@ -655,6 +655,19 @@ test_slice_links_content_and_paths() {
   printf -- '- Modular scale (harmonious typographic ratio)\n' >>"$dir/prompts/vocabulary/design/typography.md"
   assert_fail_match "bare-vs-glossed duplicate term lead within one slice fails" \
     "duplicate bare-vs-glossed vocabulary term lead in .*design/typography\.md:7 \(also in .*design/typography\.md:5\): Modular scale" \
+    --prompts-dir "$dir/prompts"
+
+  dir="$(run_case_dir cross-file-glossed-leads)"
+  printf -- '- Baseline grid (vertical alignment rhythm)\n' >>"$dir/prompts/vocabulary/design/typography.md"
+  printf -- '- baseline  grid (shared line for text rows)\n' >>"$dir/prompts/vocabulary/ux/usability.md"
+  assert_fail_match "two glossed entries with the same lead across slices fail" \
+    "duplicate glossed vocabulary term lead in .*ux/usability\.md:7 \(also in .*design/typography\.md:7\): baseline grid" \
+    --prompts-dir "$dir/prompts"
+
+  dir="$(run_case_dir same-file-glossed-leads)"
+  printf -- '- %s\n' 'Scale (ratio between sizes)' 'Scale (range of sizes)' >>"$dir/prompts/vocabulary/design/typography.md"
+  assert_fail_match "two glossed entries with the same lead within one slice fail" \
+    "duplicate glossed vocabulary term lead in .*design/typography\.md:8 \(also in .*design/typography\.md:7\): Scale" \
     --prompts-dir "$dir/prompts"
 
   dir="$(run_case_dir slice-exceeds-94-lines)"

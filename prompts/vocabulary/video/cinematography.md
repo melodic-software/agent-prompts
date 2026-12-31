@@ -25,7 +25,8 @@
 - Normal lens (roughly 50 mm on 36 mm width, appearing undistorted; one study ties this to preferred viewing distance, not eye optics)
 - Prime vs. zoom lens (one fixed focal length vs. a range that can change during the shot)
 - Probe lens (a long, thin lens reaches in among tiny things at insect height; more stays sharp than with most macro lenses, so a model can look real)
-- Depth of field, circle of confusion / CoC, and hyperfocal distance
+- Depth of field vs. circle of confusion / CoC (how deep the sharp zone is, shrinking with a wide lens opening or a near subject, vs. the disc that each point outside it blurs into)
+- Hyperfocal distance (the nearest focus setting that still keeps far-off things acceptably sharp)
 - Deep vs. shallow focus (near and far are sharp together vs. only one plane is)
 - Rack focus, focus pulling, and witness-mark distance staging
 - Focus hunting (autofocus drifts back and forth past the subject without settling; add it to a virtual camera that should pass for a phone)
