@@ -1,0 +1,291 @@
+.row {
+  position: relative;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: start;
+  margin-inline: calc(-1 * var(--space-2));
+  border-radius: var(--radius-s);
+}
+
+.row:not(:has(> .switch)) {
+  grid-template-columns: minmax(0, 1fr) auto;
+}
+
+.row:hover {
+  background: var(--t1);
+}
+
+.row[data-on] {
+  background: var(--t3);
+}
+
+.row > .switch {
+  margin: 4px 0 4px var(--space-2);
+}
+
+.row-words {
+  display: block;
+  min-width: 0;
+  padding: 6px var(--space-2) 7px;
+  color: inherit;
+}
+
+.row-name {
+  display: block;
+  font-weight: 600;
+}
+
+a.row-name {
+  width: fit-content;
+  color: var(--ink);
+}
+
+:is(.row:hover, .row[data-on]) .row-name {
+  color: var(--deep);
+}
+
+.row-purpose {
+  display: block;
+  color: var(--ink-muted);
+  font-size: var(--text-s);
+  line-height: var(--line-s);
+}
+
+.row-controls {
+  display: flex;
+  align-items: center;
+  padding: 2px var(--space-1) 0 0;
+}
+
+:is(.row, .your-rules) .copy-button {
+  min-width: 28px;
+  color: var(--ink-muted);
+}
+
+:is(.row, .your-rules) .copy-button:hover {
+  background: var(--t3);
+  color: var(--deep);
+}
+
+:is(.row, .your-rules) .copy-word {
+  display: none;
+}
+
+@media (hover: hover) {
+  .row:not(:hover, :focus-within) .copy-button:not([data-done]) {
+    opacity: 0;
+  }
+}
+
+.row[data-card] {
+  --controls: 32px;
+
+  grid-template-columns: auto minmax(0, 1fr);
+}
+
+.row[data-card]:has(.copy-button) {
+  --controls: 60px;
+}
+
+.row[data-card] > :is(.row-words, .row-controls) {
+  grid-area: 1 / 2;
+}
+
+.row[data-card] > .row-controls {
+  justify-self: end;
+}
+
+.row[data-card] .row-name {
+  padding-right: var(--controls);
+}
+
+:where(.row) [aria-expanded="true"] .icon {
+  transform: rotate(180deg);
+}
+
+.row > .reading {
+  grid-column: 1 / -1;
+  padding: 0 var(--space-3) var(--space-3);
+}
+
+.card-grid {
+  container-type: inline-size;
+  margin-top: 10px;
+}
+
+.card-columns {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 10px;
+  align-items: start;
+}
+
+.card-stages {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 10px;
+}
+
+.card-stage {
+  border-radius: var(--radius-m);
+  overflow: clip;
+  background: var(--panel);
+  box-shadow: var(--shadow);
+}
+
+.card-stage > :is(h2, h3) {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: 34px;
+  padding: var(--space-1) 14px;
+  background: var(--pale);
+  color: var(--deep);
+  font-size: var(--text-m);
+  font-weight: 700;
+  line-height: var(--line-m);
+}
+
+.card-stage > :is(h2, h3) .icon {
+  width: 18px;
+  height: 18px;
+  color: var(--edge);
+}
+
+.card-stage > :is(h2, h3) small {
+  font-weight: 400;
+}
+
+.card-rows {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: start;
+  column-gap: 6px;
+  padding: var(--space-1);
+}
+
+.card-rows .row {
+  margin-inline: 0;
+}
+
+.card-rows .row + .row,
+.card-rows > div + div {
+  margin-top: 2px;
+}
+
+@container (width >= 600px) {
+  .card-columns {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .card-stages:nth-child(3) {
+    grid-column: 1 / -1;
+  }
+
+  .card-rows:has(> :nth-child(2)) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .card-rows > div + div {
+    margin-top: 0;
+  }
+}
+
+@container (width >= 1040px) {
+  .card-columns {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 2fr);
+  }
+
+  .card-stages:nth-child(3) {
+    grid-column: 3;
+  }
+}
+
+.your-rules {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 2px var(--space-1);
+  min-width: 0;
+  color: var(--deep);
+}
+
+.your-rules-name {
+  flex: 1;
+  padding-inline: 6px var(--space-1);
+  color: var(--ink);
+  white-space: nowrap;
+}
+
+.your-rules > .switch {
+  margin-inline: var(--space-1);
+}
+
+.your-rules-text {
+  flex-basis: 100%;
+  overflow: hidden;
+  color: var(--ink-muted);
+  font-size: var(--text-s);
+  line-height: var(--line-s);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.head-actions > .your-rules {
+  width: 350px;
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--radius-m);
+  background: var(--panel);
+}
+
+@media (width < 860px) {
+  .row > .switch {
+    margin-block: 10px;
+  }
+
+  .row-words {
+    min-height: 44px;
+    padding-top: var(--space-3);
+  }
+
+  .row-controls {
+    padding: 0;
+  }
+
+  .row[data-card] {
+    --controls: 44px;
+  }
+
+  .row[data-card]:has(.copy-button) {
+    --controls: 88px;
+  }
+
+  .row[data-card] .row-purpose {
+    margin-top: var(--space-2);
+  }
+
+  :is(.row, .your-rules) .copy-button {
+    min-width: 44px;
+  }
+
+  .head-actions:has(> .your-rules) {
+    flex-basis: 100%;
+  }
+
+  .head-actions > .your-rules {
+    width: 100%;
+    padding-inline: var(--space-2);
+  }
+
+  .your-rules .quiet-button {
+    padding-inline: var(--space-2);
+  }
+}
+
+@media (forced-colors: active) {
+  .card-stage,
+  .card-stage > :is(h2, h3),
+  .head-actions > .your-rules {
+    border: 1px solid CanvasText;
+  }
+}

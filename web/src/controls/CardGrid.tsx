@@ -4,15 +4,25 @@ import { useApp } from "../frame/AppContext.tsx";
 import { manifest } from "../library.ts";
 import { Icon } from "../look/Icon.tsx";
 import { cardStageLook } from "../look/look.ts";
+import { CARD_STAGE_ANYTIME } from "../taxonomy.ts";
 import { Row } from "./Row.tsx";
 
-type Stage = ReturnType<typeof groupCardsByStage>[number];
+const byTitle = (a: PromptCard, b: PromptCard) => a.title.localeCompare(b.title, "en");
 
-const STAGES_IN_ORDER = groupCardsByStage(manifest.cards);
-const LIFECYCLE = STAGES_IN_ORDER.slice(0, -1);
-const ANYTIME = STAGES_IN_ORDER.slice(-1);
-const EARLY = LIFECYCLE.slice(0, 3);
-const LATE = LIFECYCLE.slice(3);
+const STAGES = groupCardsByStage(manifest.cards).map(({ stage, cards }) => ({
+  stage,
+  cards: cards.toSorted(byTitle),
+}));
+type Stage = (typeof STAGES)[number];
+
+function inHalves<T>(items: readonly T[]): readonly (readonly T[])[] {
+  const half = Math.ceil(items.length / 2);
+  return [items.slice(0, half), items.slice(half)].filter((part) => part.length > 0);
+}
+
+const isAnytime = ({ stage }: Stage) => stage === CARD_STAGE_ANYTIME;
+const WORK = inHalves(STAGES.filter((group) => !isAnytime(group)));
+const ANYTIME = STAGES.filter(isAnytime);
 
 const stageName = (stage: string): string => stage.replace(/^\d+\s+/, "");
 
@@ -21,7 +31,7 @@ interface CardGridProps {
   readonly openCard?: string | null;
 }
 
-/** The cards in fixed groups. The order is the order in which they are copied, whatever is on. */
+/** The cards in fixed groups, A to Z in each. Nothing moves when a card is switched on or opened. */
 export function CardGrid({ withCopy, openCard = null }: CardGridProps) {
   const { cards } = useApp();
   const Heading = withCopy ? "h2" : "h3";
@@ -40,33 +50,29 @@ export function CardGrid({ withCopy, openCard = null }: CardGridProps) {
         : {})}
     />
   );
-  const section = ({ stage, cards: rows }: Stage) => {
-    const half = Math.ceil(rows.length / 2);
-    const isSplit = stage === ANYTIME[0]?.stage;
+  const panel = (group: Stage) => {
+    const { stage, cards: rows } = group;
     const { hue, icon } = cardStageLook(stage);
     return (
-      <section key={stage} data-stage={stage} data-hue={hue}>
+      <section key={stage} className="card-stage" data-stage={stage} data-hue={hue}>
         <Heading>
           <Icon name={icon} />
-          {stageName(stage)}
+          {stageName(stage)} <small>{rows.length}</small>
         </Heading>
-        {isSplit ? (
-          <div className="card-halves">
-            <div>{rows.slice(0, half).map(row)}</div>
-            <div>{rows.slice(half).map(row)}</div>
-          </div>
-        ) : (
-          rows.map(row)
-        )}
+        <div className="card-rows">
+          {(isAnytime(group) ? inHalves(rows) : [rows]).map((part) => (
+            <div key={part[0]?.slug}>{part.map(row)}</div>
+          ))}
+        </div>
       </section>
     );
   };
   return (
-    <div className="card-grid" data-page={withCopy ? "cards" : "prompt"}>
+    <div className="card-grid">
       <div className="card-columns">
-        {[EARLY, LATE, ANYTIME].map((stages) => (
+        {[...WORK, ANYTIME].map((stages) => (
           <div key={stages[0]?.stage} className="card-stages">
-            {stages.map(section)}
+            {stages.map(panel)}
           </div>
         ))}
       </div>

@@ -58,6 +58,7 @@ export function Row(props: RowProps) {
       )}
       <span className="row-controls">
         {children}
+        {copy ? <CopyButton name={name} request={copy} /> : null}
         {text ? (
           <button
             type="button"
@@ -70,7 +71,6 @@ export function Row(props: RowProps) {
             <Icon name="down" />
           </button>
         ) : null}
-        {copy ? <CopyButton name={name} request={copy} /> : null}
       </span>
       {text && open ? <Markdown content={text} headingOffset={2} /> : null}
     </div>

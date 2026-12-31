@@ -4,23 +4,36 @@ import { GENERAL_SLUG } from "../domain/sources.ts";
 import type { PromptItem } from "../domain/types.ts";
 import { useApp } from "../frame/AppContext.tsx";
 import { manifest } from "../library.ts";
+import { Icon } from "../look/Icon.tsx";
+import { domainLook, KIND } from "../look/look.ts";
 import { SettingsForm } from "../windows/SettingsForm.tsx";
+import { PartHead } from "./PartHead.tsx";
 
 /** The lists that go with every prompt, by name. They are switched on the tab Vocabulary. */
 export function ListsThatAreOn() {
   const { attachedVocabs } = useApp();
   return (
-    <section>
-      <div className="section-name">
-        <h2>Vocabulary lists</h2>
-        {attachedVocabs.length === 0 ? <span className="muted">None on.</span> : null}
-        {attachedVocabs.map(({ slug, domainSlug, title }) => (
-          <a key={slug} href={href({ kind: "vocab-list", domainSlug, slug })}>
-            {title}
-          </a>
-        ))}
-        <a href={href(TAB_STARTS.vocabulary)}>Choose lists</a>
-      </div>
+    <section className="prompt-part">
+      <PartHead look={KIND.vocabulary} title="Vocabulary lists" count={attachedVocabs.length}>
+        {attachedVocabs.map(({ slug, domainSlug, title, isLocal }) => {
+          const { hue, icon } = isLocal ? KIND.own : domainLook(domainSlug);
+          return (
+            <a
+              key={slug}
+              className="chip"
+              data-hue={hue}
+              href={href({ kind: "vocab-list", domainSlug, slug })}
+            >
+              <Icon name={icon} />
+              {title}
+            </a>
+          );
+        })}
+        <a className="quiet-button" href={href(TAB_STARTS.vocabulary)}>
+          <Icon name="plus" />
+          Choose lists
+        </a>
+      </PartHead>
     </section>
   );
 }
@@ -58,8 +71,9 @@ export function MoreSettings({ item }: { readonly item: PromptItem }) {
   const { effective, parts } = copies.page;
   const changed = parts.flatMap((part) => (part.kind === "setting" ? [part.words] : []));
   return (
-    <details className="more">
+    <details className="more prompt-more" data-hue={KIND.settings.hue}>
       <summary>
+        <Icon name={KIND.settings.icon} />
         <h2>More settings for this prompt</h2>
         {changed.length > 0 ? <span className="muted">{changed.join(" · ")}</span> : null}
       </summary>
@@ -83,14 +97,20 @@ export function MoreSettings({ item }: { readonly item: PromptItem }) {
   );
 }
 
-export function PromptText({ item }: { readonly item: PromptItem }) {
+interface PromptTextProps {
+  readonly item: PromptItem;
+  readonly hue: string;
+}
+
+export function PromptText({ item, hue }: PromptTextProps) {
   const isGeneral = item.slug === GENERAL_SLUG;
   const text = isGeneral
     ? manifest.composerStarters.standalone.content
     : (item.promptMd ?? item.verbatimMd ?? "");
   return (
-    <details className="more">
+    <details className="more prompt-more" data-hue={hue}>
       <summary>
+        <Icon name="text" />
         <h2>What this prompt says</h2>
       </summary>
       <Markdown content={text} path={item.primaryPath} headingOffset={2} />

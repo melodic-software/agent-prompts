@@ -18,11 +18,13 @@ export function CopyButton({ name, request, isMain = false }: CopyButtonProps) {
       type="button"
       className="copy-button"
       aria-label={`Copy ${name}`}
+      title={`Copy ${name}`}
+      data-done={isLast || undefined}
       data-main-copy={isMain ? "" : undefined}
       onClick={() => void copy(request)}
     >
       <Icon name={isLast ? "check" : "copy"} />
-      Copy
+      <span className="copy-word">Copy</span>
     </button>
   );
 }

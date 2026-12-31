@@ -10,6 +10,10 @@ import { useSectionInView } from "../frame/useSectionInView.ts";
 import { manifest } from "../library.ts";
 import { domainLook, KIND } from "../look/look.ts";
 
+const DOMAINS_BY_NAME = manifest.vocabDomains.toSorted((a, b) =>
+  a.title.localeCompare(b.title, "en"),
+);
+
 export function VocabularyList() {
   const { route, vocab, lists, openWindow } = useApp();
   const { allVocabs, allVocabPresets } = vocab;
@@ -77,7 +81,7 @@ export function VocabularyList() {
           : []),
         {
           title: "Domains",
-          items: manifest.vocabDomains.map(({ slug, title, vocabCount }) => ({
+          items: DOMAINS_BY_NAME.map(({ slug, title, vocabCount }) => ({
             label: title,
             look: domainLook(slug),
             href: href({ kind: "vocab-domain", domainSlug: slug }),

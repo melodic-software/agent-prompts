@@ -16,10 +16,8 @@ export function CardsPage({ route }: { readonly route: CardsRoute }) {
       <PageHead
         title="Cards"
         lead="Short rules for a session. Copy one into a running session, or switch cards on: they then go with every prompt that you copy."
+        actions={<YourRulesRow withCopy={true} />}
       />
-      <div className="cards-rules">
-        <YourRulesRow withCopy={true} />
-      </div>
       <CardGrid withCopy={true} openCard={route.card ?? null} />
       <Bar
         name={isOn ? "Without a prompt" : null}

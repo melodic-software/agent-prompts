@@ -1,7 +1,9 @@
 import assert from "node:assert/strict";
 import { describe, test } from "node:test";
 
+import { PERMISSIONS } from "../src/domain/permission.ts";
 import { setupPages } from "./page-harness.mjs";
+import { manifest } from "./support.mjs";
 
 const { open } = setupPages();
 
@@ -22,6 +24,28 @@ describe("the page of a prompt", () => {
     await page.change(({ go }) => go({ kind: "cards" }));
     await page.change(({ go }) => go({ kind: "prompt", slug: "audit-unbounded-queries" }));
     assert.match(page.html(), /id="value-SCOPE"[^>]*value="src\/orders"/);
+  });
+
+  test("shows what the agent may do as one row of choices with one pressed", async () => {
+    const slug = "audit-unbounded-queries";
+    const page = await open(`#/prompts/${slug}`);
+    for (const { mode } of PERMISSIONS) {
+      await page.change(({ setPermission }) => setPermission(slug, mode));
+      const buttons = page.html().match(/<button[^>]*data-value="[^"]+"[^>]*>/g);
+      const pressed = buttons.filter((button) => button.includes('aria-pressed="true"'));
+      assert.equal(buttons.length, PERMISSIONS.length);
+      assert.equal(pressed.length, 1);
+      assert.ok(pressed[0].includes(`data-value="${mode}"`), mode);
+    }
+  });
+
+  test("names the cards and lists that are on by number", async () => {
+    const page = await open("#/prompts/audit-unbounded-queries");
+    assert.match(page.html(), /<h2>Cards<\/h2><span>none on<\/span>/);
+    await page.change(({ cards }) => cards.toggleSelect(manifest.cards[0].slug));
+    await page.change(({ lists }) => lists.setOn(["usability", "layout"], true));
+    assert.match(page.html(), /<h2>Cards<\/h2><span>1 on<\/span>/);
+    assert.match(page.html(), /<h2>Vocabulary lists<\/h2><span>2 on<\/span>/);
   });
 
   test("marks the open prompt in the list", async () => {

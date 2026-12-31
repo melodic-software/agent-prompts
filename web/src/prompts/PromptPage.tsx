@@ -1,5 +1,6 @@
 import { CardGrid } from "../controls/CardGrid.tsx";
 import { PermissionButtons } from "../controls/PermissionButtons.tsx";
+import { YourRulesRow } from "../controls/YourRulesRow.tsx";
 import { canBeShared } from "../domain/addresses.ts";
 import { allowedPermissions, describePermission, resolvePermission } from "../domain/permission.ts";
 import { blobBaseUrl, GENERAL_SLUG, rawBaseUrl } from "../domain/sources.ts";
@@ -8,9 +9,13 @@ import { type App, useApp } from "../frame/AppContext.tsx";
 import { Bar } from "../frame/Bar.tsx";
 import type { CopyAs } from "../frame/CopyAsMenu.tsx";
 import { PageHead } from "../frame/PageHead.tsx";
+import { placeOf } from "../frame/places.ts";
 import { manifest } from "../library.ts";
+import { Icon } from "../look/Icon.tsx";
+import { KIND } from "../look/look.ts";
+import { PartHead } from "./PartHead.tsx";
 import { ListsThatAreOn, MoreSettings, PromptText } from "./PromptExtras.tsx";
-import { TaskAndRules } from "./TaskAndRules.tsx";
+import { TaskField } from "./TaskField.tsx";
 import { ValueFields } from "./ValueFields.tsx";
 
 function otherCopies(app: App, { slug, primaryPath }: PromptItem): readonly CopyAs[] {
@@ -36,10 +41,7 @@ function otherCopies(app: App, { slug, primaryPath }: PromptItem): readonly Copy
     {
       label: "Without the prompt",
       about: "Task, cards, lists and your rules, for a session that already runs.",
-      request: {
-        from: "extras",
-        take: ["task", "lists", "cards", "own-rules"],
-      },
+      request: { from: "extras", take: ["task", "lists", "cards", "own-rules"] },
     },
     ...(canBeShared(route)
       ? [
@@ -69,29 +71,32 @@ function Actions({ item }: { readonly item: PromptItem }) {
     <>
       {slug === GENERAL_SLUG ? null : (
         <>
-          <button type="button" className="text-button" onClick={() => togglePin(slug)}>
+          <button type="button" className="quiet-button" onClick={() => togglePin(slug)}>
+            <Icon name="pin" />
             {pinned.has(slug) ? "Unpin" : "Pin"}
           </button>
           <button
             type="button"
-            className="text-button"
+            className="quiet-button"
             onClick={() =>
               openWindow(
                 isLocal ? { kind: "edit-prompt", slug } : { kind: "edit-prompt", from: slug },
               )
             }
           >
+            <Icon name={isLocal ? "pen" : "duplicate"} />
             {isLocal ? "Edit" : "Duplicate"}
           </button>
         </>
       )}
       {isLocal ? null : (
         <a
-          className="text-button"
+          className="quiet-button"
           href={`${blobBaseUrl(manifest, "main")}/${primaryPath}`}
           target="_blank"
           rel="noopener noreferrer"
         >
+          <Icon name="external" />
           Source
         </a>
       )}
@@ -106,31 +111,38 @@ export function PromptPage() {
   const { slug, title, summary } = item;
   const { effective } = copies.page;
   const byProfile = resolvePermission(item, activeProfile, null, {}).deliveryMode;
-  const cardsOn = cards.selectedSlugs.length;
+  const { hue } = placeOf(app.route).look;
   return (
     <>
-      <PageHead title={title} lead={summary} actions={<Actions item={item} />} />
-      <PermissionButtons
-        value={effective.deliveryMode}
-        allowed={allowedPermissions(item)}
-        onChange={(mode) => app.setPermission(slug, mode)}
-        note={
-          byProfile === effective.deliveryMode
-            ? null
-            : `Profile ${activeProfile.name}: ${describePermission(byProfile)}.`
-        }
-      />
-      <ValueFields item={item} />
-      <TaskAndRules item={item} />
-      <div className="section-name">
-        <h2>Cards</h2>
-        {cardsOn > 0 ? <span>{cardsOn} on</span> : null}
-        <span className="muted">What is on goes with every prompt that you copy.</span>
+      <div className="prompt-sheet" data-hue={hue}>
+        <PageHead title={title} lead={summary} actions={<Actions item={item} />} />
+        <div className="prompt-setup">
+          <PermissionButtons
+            value={effective.deliveryMode}
+            allowed={allowedPermissions(item)}
+            onChange={(mode) => app.setPermission(slug, mode)}
+            note={
+              byProfile === effective.deliveryMode
+                ? null
+                : `Profile ${activeProfile.name}: ${describePermission(byProfile)}.`
+            }
+          />
+          <YourRulesRow withCopy={false} />
+        </div>
+        <div className="values">
+          <ValueFields item={item} />
+          <TaskField item={item} />
+        </div>
       </div>
-      <CardGrid withCopy={false} />
+      <section className="prompt-part">
+        <PartHead look={KIND.cards} title="Cards" count={cards.selectedSlugs.length}>
+          <span className="muted">What is on goes with every prompt that you copy.</span>
+        </PartHead>
+        <CardGrid withCopy={false} />
+      </section>
       <ListsThatAreOn />
       <MoreSettings item={item} />
-      <PromptText item={item} />
+      <PromptText item={item} hue={hue} />
       <Bar
         name={title}
         request={{ from: "prompt-page", slug }}

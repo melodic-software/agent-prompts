@@ -6,6 +6,7 @@ import { getEffectiveParamValue } from "../domain/promptAssemblyRendering.ts";
 import type { ParamSpec, PromptItem } from "../domain/types.ts";
 import { useApp } from "../frame/AppContext.tsx";
 import { valueFieldId } from "../frame/focus.ts";
+import { Icon } from "../look/Icon.tsx";
 import { TASK_OUTPUT_MODES } from "../taxonomy.ts";
 
 const LONG_TEXT = 48;
@@ -114,7 +115,11 @@ function ValueField({ item, spec }: { readonly item: PromptItem; readonly spec: 
     >
       <label htmlFor={id} title={spec.name}>
         {readableName(spec.name)}
-        {own.isMissing ? <span className="warn"> needed</span> : null}
+        {own.isMissing ? (
+          <span className="needed">
+            <Icon name="warn" /> needed
+          </span>
+        ) : null}
       </label>
       <Field spec={spec} own={own} />
       {allowed ? <small id={`${id}-hint`}>{allowed}</small> : null}
@@ -123,13 +128,7 @@ function ValueField({ item, spec }: { readonly item: PromptItem; readonly spec: 
 }
 
 export function ValueFields({ item }: { readonly item: PromptItem }) {
-  const specs = item.params.filter(needsField);
-  if (specs.length === 0) return null;
-  return (
-    <div className="values">
-      {specs.map((spec) => (
-        <ValueField key={spec.name} item={item} spec={spec} />
-      ))}
-    </div>
-  );
+  return item.params
+    .filter(needsField)
+    .map((spec) => <ValueField key={spec.name} item={item} spec={spec} />);
 }
