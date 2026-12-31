@@ -1,0 +1,118 @@
+.page[data-tab="prompts"] .permission {
+  margin-top: var(--space-3);
+}
+
+.values {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(230px, 100%), 1fr));
+  gap: var(--space-4) var(--space-5);
+  margin-top: var(--space-4);
+}
+
+.value {
+  min-width: 0;
+}
+
+.value[data-long] {
+  grid-column: 1 / -1;
+}
+
+.value > label {
+  display: block;
+  margin-bottom: var(--space-1);
+  font-weight: 600;
+}
+
+.value > label .warn {
+  font-weight: 400;
+}
+
+.value > small {
+  display: block;
+  margin-top: var(--space-1);
+  color: var(--ink-muted);
+  overflow-wrap: anywhere;
+}
+
+.value[data-missing] > :is(input, textarea) {
+  border-color: var(--warn);
+}
+
+.task-and-rules {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-4) var(--space-6);
+  align-items: start;
+  margin-top: var(--space-4);
+}
+
+.task-and-rules > :first-child > label {
+  display: block;
+}
+
+.task-and-rules textarea {
+  min-height: 54px;
+  max-height: 40dvh;
+  margin-top: var(--space-1);
+}
+
+/* Why: the word "Your rules" stands on the line of the word "Task for this session". */
+.task-and-rules .row {
+  margin-top: -6px;
+}
+
+.section-name + .card-grid {
+  margin-top: var(--space-2);
+}
+
+.more {
+  margin-top: var(--space-4);
+}
+
+.more > summary {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0 var(--space-3);
+  width: fit-content;
+  min-height: 28px;
+  list-style: none;
+}
+
+.more > summary::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border: solid var(--ink-muted);
+  border-width: 0 1.5px 1.5px 0;
+  transform: translateY(-2px) rotate(-45deg);
+}
+
+.more[open] > summary::before {
+  transform: translateY(-3px) rotate(45deg);
+}
+
+.more > :not(summary) {
+  max-width: 720px;
+  padding: var(--space-2) 0 var(--space-3) 19px;
+}
+
+.more-acts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2) var(--space-4);
+  padding-top: var(--space-3);
+}
+
+@media (width < 860px) {
+  .more > summary {
+    align-items: center;
+    min-height: 44px;
+  }
+}
+
+@media (width < 640px) {
+  .task-and-rules {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
