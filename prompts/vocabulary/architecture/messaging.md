@@ -37,7 +37,7 @@
 ## Distributed Sagas
 
 - Sagas and workflow orchestration
-- Choreography vs. orchestration
+- Choreography vs. orchestration (services react to each other's events vs. one coordinator commands them; in dance, composed movement)
 - Process manager
 - Compensating transactions
 - Pivot transaction

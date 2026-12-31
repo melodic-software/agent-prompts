@@ -1,6 +1,6 @@
 # Product
 
-Product discovery, requirements framing, project planning, cross-medium creative production pipelines, controlled experimentation, retention strategy, marketing, and behavioral progression systems.
+Product discovery, requirements framing, project planning, cross-medium creative production pipelines, controlled experimentation, retention strategy, gamification, marketing, and copywriting.
 
 ## Vocabulary Index
 
@@ -21,3 +21,4 @@ Product discovery, requirements framing, project planning, cross-medium creative
 | Retention Mechanics | [retention-mechanics.md](retention-mechanics.md) | Web, Backend | `behavioral-design`, `gamification`, `experimentation`, `ethical-design`, `marketing` | Activation loops, pricing models, packaging fences, lifecycle messaging, notification hygiene, and win-back flows |
 | Gamification | [gamification.md](gamification.md) | Universal | `behavioral-design`, `retention-mechanics`, `game-design`, `game-economy` | Motivation taxonomies, progression loops, mastery milestones, feedback rewards, streaks, and ethical pacing |
 | Marketing | [marketing.md](marketing.md) | Universal, Media | `trailers`, `copywriting`, `experimentation`, `game-production`, `ethical-design` | Message and plan, key art, store pages and release events, press and creators, honest advertising, kinds of ads, and advertising figures |
+| Copywriting | [copywriting.md](copywriting.md) | Universal, Web | `ux-writing`, `behavioral-design`, `experimentation`, `ethical-design`, `marketing` | Competitive positioning, value propositions, persuasive framing, message hierarchy, conversion copy, and rhetoric |

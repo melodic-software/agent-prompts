@@ -13,7 +13,7 @@
 - Continuous profiling (CPU, memory, lock, wall-clock)
 - Continuous-profiling flamegraph-to-trace correlation
 - Crash reporting
-- Breadcrumbs / breadcrumb log (a trail of small events from before an error, sent along with its report)
+- Breadcrumbs / breadcrumb log (small events from before an error, sent with its report; on a web page, links that show where you are)
 - Flight recorder (the last seconds of a trace stay in memory and are saved only when something goes wrong)
 - Logs-to-traces correlation
 - Metric-to-trace exemplars
@@ -56,7 +56,7 @@
 ## Operational Alerting
 
 - Symptom-based paging over cause-based alerts
-- SLO burn-rate alerting and error-budget telemetry
+- SLO burn-rate alerting / multi-window multi-burn-rate alerting (alert when a long and a short window both use up the error budget too fast)
 - Alert fatigue prevention
 - Actionable runbook links
 - Alert deduplication, grouping, and inhibition

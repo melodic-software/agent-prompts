@@ -56,7 +56,7 @@
 - Leading lines and floor-flow vectors
 - Value and color contrast for path hierarchy
 - Light-as-guide / lighting breadcrumbs
-- Breadcrumbing / resource-trail signposting
+- Breadcrumbing / resource-trail signposting (a line of items leads the player on; in error reports, breadcrumbs are past events)
 - Visual signposting and diegetic signage
 - Traversal affordances (climbable, mantleable, breakable cues)
 - Silhouette readability against background noise

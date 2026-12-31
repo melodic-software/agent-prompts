@@ -47,6 +47,7 @@
 ## Multi-Step Flows
 
 - Multi-step wizard and progress stepper
+- Task list page (a long form split into tasks with a status each, done in any order and over several visits)
 - One-thing-per-page progressive flows (for complex or branching questionnaires)
 - Conditional field branching
 - Check-answers review step with per-field change return links (WCAG 3.3.4)

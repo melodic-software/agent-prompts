@@ -13,7 +13,6 @@
 - View frustum / camera frustum (the space a perspective camera sees, a pyramid without its tip; things fully outside need no drawing, but their shadows may fall into view)
 - Near and far clip planes with depth-precision budgeting
 - Off-axis projection / asymmetric frustum vs. oblique near-plane clipping (view skewed for an off-center eye, as at a window, vs. near cutoff tilted onto a mirror, so things behind the mirror stay out of its picture)
-- Dolly zoom (focal-length vs. distance compensation)
 - Parallax depth layers and depth-ratio scroll speeds
 
 ## Named Game Views

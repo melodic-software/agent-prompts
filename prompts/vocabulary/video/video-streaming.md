@@ -6,7 +6,6 @@
 - Video with alpha vs. packed alpha (the codec itself stores transparency vs. an ordinary video carries the mask as extra picture for a shader to apply)
 - Mezzanine editing codecs vs. delivery distribution codecs (large files that lose almost nothing between steps vs. small ones made once, at the end)
 - Elementary streams / multiplexing and demultiplexing
-- Chroma subsampling (4:4:4, 4:2:2, 4:2:0)
 - Color-matrix, primaries, and transfer signaling (CICP / NCLX)
 - Dynamic HDR metadata (per-scene and per-frame tone-mapping curves)
 - Full-range vs. limited-range luma

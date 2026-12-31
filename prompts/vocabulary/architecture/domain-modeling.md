@@ -31,7 +31,7 @@
 - Repository
 - Factory
 - Specification
-- Policy / process manager
+- Domain policy (a rule of the business that answers an event by starting the next command)
 - Anemic vs. rich domain model
 - Domain invariants
 - Preemptive pluralization (modeling one as many early, only where a second is likely and widening later is costly)

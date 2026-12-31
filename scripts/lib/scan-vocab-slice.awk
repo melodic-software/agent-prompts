@@ -135,7 +135,9 @@ NF && (prev_h < 2 || !/^[-*][[:space:]]+[^[:space:]]/) {
         if (lead_key in first_bare_file) {
           printf "DUP_BULLET_BARE_LEAD\034%s\034%d\034%s\034%d\034%s\n", FILENAME, FNR, first_bare_file[lead_key], first_bare_ln[lead_key], lead
         }
-        if (!(lead_key in first_glossed_file)) {
+        if (lead_key in first_glossed_file) {
+          printf "DUP_BULLET_GLOSSED_LEAD\034%s\034%d\034%s\034%d\034%s\n", FILENAME, FNR, first_glossed_file[lead_key], first_glossed_ln[lead_key], lead
+        } else {
           first_glossed_file[lead_key] = FILENAME
           first_glossed_ln[lead_key] = FNR
         }

@@ -4,7 +4,7 @@ Evaluation-driven LLM agents, retrieval-augmented assistants, and tool-using wor
 
 - **Modifier `Hybrid RAG` (Stages 1, 2, 3):** [ai-retrieval](../ai/ai-retrieval.md), [information-retrieval](../data/information-retrieval.md), [databases](../data/databases.md), [data-engineering](../data/data-engineering.md)
 - **Modifier `Custom Model Pipeline` (Stages 1, 2, 3, 4):** [classical-ml](../ai/classical-ml.md), [model-training](../ai/model-training.md), [llm-inference](../ai/llm-inference.md), [generative-media](../ai/generative-media.md)
-- **Modifier `Interactive Assistant UI` (Stages 1, 3, 4):** [ai-interaction-design](../ux/ai-interaction-design.md), [ui-states](../design/ui-states.md), [ux-writing](../ux/ux-writing.md), [accessibility](../ux/accessibility.md)
+- **Modifier `Interactive Assistant UI` (Stages 1, 3, 4):** [ai-interaction-design](../ux/ai-interaction-design.md), [ui-states](../ux/ui-states.md), [ux-writing](../ux/ux-writing.md), [accessibility](../ux/accessibility.md)
 
 | Stage | Goal | Specialist Roles | Vocabularies | Exit Gate |
 | :--- | :--- | :--- | :--- | :--- |

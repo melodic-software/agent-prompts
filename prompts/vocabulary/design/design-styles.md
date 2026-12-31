@@ -18,6 +18,7 @@
 
 ## Surface Tactility
 
+- Interface material (the texture of a surface: solid, frosted, tinted, or dimming; a thicker, more opaque one keeps text on it easier to read)
 - Flat design (zero-depth geometric clarity)
 - Flat 2.0 / semi-flat elevation (subtle shadows and edge cues restoring interactive signifiers)
 - Skeuomorphism / skeuomorph (real-world physical surface metaphors; a feature the original needed stays as ornament, so that something new feels familiar)
@@ -31,6 +32,7 @@
 - Spatial volumetric depth planes (floating translucent chrome suspended over recessed content canvases)
 - Tactile micro-bevels and recessed wells (subtle inner shadow and top-edge highlight pairing for raised or inset controls)
 - Parametric corner geometries (superellipse, squircle, bevel, scoop, notch)
+- Pill shape (a bar with fully round ends, used for tags, for a selection in a list, and for the tracks of switches and sliders)
 - Hairline borders (crisp 1px/sub-pixel surface edge definition)
 - Subtle surface noise and grain (tactile finish and gradient-banding mitigation)
 - Tactile paper and print-inspired surfaces (risograph, letterpress, halftone)
@@ -46,6 +48,7 @@
 - Isometric and axonometric illustration
 - Low-fidelity bitmap UI (dithered chrome, pixel borders, retro desktop window metaphors)
 - Retrofuturist UI revivals (period-grounded graphic and interface palette homages)
+- Frutiger Aero (optimistic look of the mid-2000s to early 2010s: gloss, blue sky, grass, water, lens flares; more than glossy buttons)
 - Synthwave UI palette (dark 1980s revival: pink beside cyan neon, perspective grids, chrome accents)
 - Vaporwave UI palette (early-computer nostalgia: checkered grids, pastel pink, violet, turquoise)
 - Kinetic and expressive typography

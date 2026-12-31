@@ -39,7 +39,7 @@
 
 - Model extraction and distillation theft via API query harvesting
 - Membership inference and attribute inference against trained models
-- Verbatim training-data memorization leakage and canary audits
+- Verbatim training-data memorization leakage and canary audits (a canary here is a made-up string planted in the training data to see if the model repeats it)
 - Embedding inversion attacks reconstructing text from dense vectors
 - Multi-tenant inference isolation (KV-cache timing side channels)
 

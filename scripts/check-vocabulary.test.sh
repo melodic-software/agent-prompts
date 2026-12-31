@@ -388,10 +388,10 @@ EOF
   add_design_slice "$dir" "layout" "Layout" "Spatial rhythm"
   add_design_slice "$dir" "motion" "Motion" "Easing curves"
   add_design_slice "$dir" "visual-qa" "Visual QA" "Snapshot diffing"
-  add_design_slice "$dir" "ui-states" "UI States" "Empty state recovery"
+  add_design_slice "$dir" "iconography" "Iconography" "Optical grid"
   add_design_slice "$dir" "design-styles" "Design Styles" "Surface materiality"
   replace_literal_in_file "$dir/prompts/vocabulary/README.md" '| 2 | Typography' '| 7 | Typography'
-  replace_literal_in_file "$dir/prompts/vocabulary/flows/web-application.md" '| 2. Architect | Lock contracts | Staff Engineer | [usability](../ux/usability.md) |' '| 2. Architect | Lock contracts | Staff Engineer | [usability](../ux/usability.md), [typography](../design/typography.md), [color-design](../design/color-design.md), [layout](../design/layout.md), [motion](../design/motion.md), [visual-qa](../design/visual-qa.md), [ui-states](../design/ui-states.md) |'
+  replace_literal_in_file "$dir/prompts/vocabulary/flows/web-application.md" '| 2. Architect | Lock contracts | Staff Engineer | [usability](../ux/usability.md) |' '| 2. Architect | Lock contracts | Staff Engineer | [usability](../ux/usability.md), [typography](../design/typography.md), [color-design](../design/color-design.md), [layout](../design/layout.md), [motion](../design/motion.md), [visual-qa](../design/visual-qa.md), [iconography](../design/iconography.md) |'
   assert_fail_match "flow stage with > 6 base links fails" \
     "exceeds max 6 base links \(found 7\)" \
     --prompts-dir "$dir/prompts"
@@ -634,8 +634,8 @@ test_slice_links_content_and_paths() {
     --prompts-dir "$dir/prompts"
 
   dir="$(run_case_dir valid-bullet-ampersands)"
-  printf -- '- %s\n' 'M&E' 'ATT&CK' 'E&O' 'Scale (ratio between sizes)' 'Scale (range of sizes)' >>"$dir/prompts/vocabulary/design/typography.md"
-  assert_pass "bullet ampersands and distinct glosses on the same term pass" \
+  printf -- '- %s\n' 'M&E' 'ATT&CK' 'E&O' 'Type scale (ratio between sizes)' 'Scale range (span of sizes)' >>"$dir/prompts/vocabulary/design/typography.md"
+  assert_pass "bullet ampersands and distinct leads with glosses pass" \
     --prompts-dir "$dir/prompts"
 
   dir="$(run_case_dir cross-file-bare-then-glossed-lead)"
@@ -655,6 +655,19 @@ test_slice_links_content_and_paths() {
   printf -- '- Modular scale (harmonious typographic ratio)\n' >>"$dir/prompts/vocabulary/design/typography.md"
   assert_fail_match "bare-vs-glossed duplicate term lead within one slice fails" \
     "duplicate bare-vs-glossed vocabulary term lead in .*design/typography\.md:7 \(also in .*design/typography\.md:5\): Modular scale" \
+    --prompts-dir "$dir/prompts"
+
+  dir="$(run_case_dir cross-file-glossed-leads)"
+  printf -- '- Baseline grid (vertical alignment rhythm)\n' >>"$dir/prompts/vocabulary/design/typography.md"
+  printf -- '- baseline  grid (shared line for text rows)\n' >>"$dir/prompts/vocabulary/ux/usability.md"
+  assert_fail_match "two glossed entries with the same lead across slices fail" \
+    "duplicate glossed vocabulary term lead in .*ux/usability\.md:7 \(also in .*design/typography\.md:7\): baseline grid" \
+    --prompts-dir "$dir/prompts"
+
+  dir="$(run_case_dir same-file-glossed-leads)"
+  printf -- '- %s\n' 'Scale (ratio between sizes)' 'Scale (range of sizes)' >>"$dir/prompts/vocabulary/design/typography.md"
+  assert_fail_match "two glossed entries with the same lead within one slice fail" \
+    "duplicate glossed vocabulary term lead in .*design/typography\.md:8 \(also in .*design/typography\.md:7\): Scale" \
     --prompts-dir "$dir/prompts"
 
   dir="$(run_case_dir slice-exceeds-94-lines)"

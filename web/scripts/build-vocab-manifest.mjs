@@ -336,6 +336,11 @@ function parseDomainReadme(domainMeta, readmeContent, helpers) {
   let currentSubGroup = null;
   let inPresets = false;
 
+  function openSubGroup(name) {
+    currentSubGroup = { name, count: 0, tierOrder: subGroups.length };
+    subGroups.push(currentSubGroup);
+  }
+
   for (const rawLine of rawLines.slice(1)) {
     const line = rawLine.trim();
     if (line.startsWith("## ")) {
@@ -344,18 +349,18 @@ function parseDomainReadme(domainMeta, readmeContent, helpers) {
     }
     if (inPresets) continue;
     if (line.startsWith("### ")) {
-      currentSubGroup = { name: line.slice(4).trim(), count: 0, tierOrder: subGroups.length };
-      subGroups.push(currentSubGroup);
+      openSubGroup(line.slice(4).trim());
       continue;
     }
-    if (!currentSubGroup) continue;
+    // A small domain lists its slices without headings; they form one group named after the domain.
     const entry = parseDomainEntryRow(line, {
       domainSlug: domainMeta.slug,
       domainTitle: h1Title,
-      subGroup: currentSubGroup.name,
-      tierOrder: currentSubGroup.tierOrder,
+      subGroup: currentSubGroup?.name ?? h1Title,
+      tierOrder: currentSubGroup?.tierOrder ?? 0,
     });
     if (entry) {
+      if (!currentSubGroup) openSubGroup(h1Title);
       entries.push(entry);
       currentSubGroup.count += 1;
     }

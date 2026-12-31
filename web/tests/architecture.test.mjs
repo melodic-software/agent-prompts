@@ -462,6 +462,17 @@ describe("web architecture invariants", () => {
     }
   }
 
+  test("a domain index without sub-group headings becomes one group named after the domain", () => {
+    const data = manifest.vocabDomains.find((domain) => domain.slug === "data");
+    const docs = manifest.vocabularies.filter((vocab) => vocab.domainSlug === "data");
+    assert.doesNotMatch(
+      fs.readFileSync(path.join(repoDir, "prompts/vocabulary/data/README.md"), "utf8"),
+      /^### /m,
+    );
+    assert.deepEqual(data.subGroups, [{ name: data.title, count: docs.length }]);
+    assert.ok(docs.every((vocab) => vocab.subGroup === data.title && vocab.tierOrder === 0));
+  });
+
   test("generated manifest covers every 3-hop prompts/vocabulary/<domain>/<slug>.md file and domain 1:1", () => {
     const vocabRoot = path.join(repoDir, "prompts", "vocabulary");
     const domainDirs = listDirs(vocabRoot).filter((dir) => !RESERVED_VOCAB_DIRS.has(dir));

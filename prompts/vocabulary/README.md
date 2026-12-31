@@ -1,25 +1,25 @@
 # Domain Vocabulary
 
-Atomic domain term lists organized into 18 bounded contexts across four macro families, paired with staged lifecycle flows in `flows/README.md`. Read this root index first, open only the matching `<domain>/README.md` sub-indexes or guided flow index, and load only the matching atomic `<slug>.md` slices.
+Atomic domain term lists organized into 18 bounded contexts across four macro families, paired with staged lifecycle flows in `flows/README.md`. Read this index first, then open only the matching sub-indexes, then only the matching `<slug>.md` slices.
 
 ## Usage
 
-- **Guided lifecycle flows:** Start with `## Guided Flows` below (backed by `flows/README.md`) for end-to-end projects moving from discovery through a cheap throwaway Pre-Vis alignment gate to production and operations.
+- **Guided lifecycle flows:** For end-to-end projects, start with `## Guided Flows` below.
 - **Three-hop progressive disclosure:** Pick 1–3 relevant domains from `## Domains` (or one preset, which may span more), open only those `<domain>/README.md` sub-indexes to filter slices by `Scope` and `When to Load`, and fetch only the matched `<slug>.md` files.
-- **Cross-domain traversal:** Follow `Related` slugs in each domain sub-index across boundaries without bulk-loading unrelated folders.
+- **Cross-domain traversal:** Follow `Related` slugs in each sub-index; never bulk-load unrelated folders.
 - **Precision hooks, not checklists:** Apply only concepts that solve a real constraint at the task's scale and criticality.
-- **Brownfield alignment by default:** Follow established design systems, architectures, and local ubiquitous-language glossaries first; challenge established patterns only when live evidence proves migration value outweighs cost.
+- **Brownfield alignment by default:** Follow established design systems, architectures, and local glossaries first; challenge them only when live evidence proves migration value outweighs cost.
 - **Ambiguous terms:** Where a gloss says to ask, look first in reference images, style guides, and existing assets; ask the user only when they do not settle it.
-- **Canonical ordering (only when maintaining this vocabulary or its web UI):** Keep domain sub-indexes and atomic slices ordered conceptually—Macro → Micro and foundational → applied → guardrails (preserving canonical models such as POUR and lifecycle stages)—rather than alphabetically; reserve alphabetical ordering for flat lookup registries and optional UI sort controls.
-- **Path resolution:** Slices live at `prompts/vocabulary/<domain>/<slug>.md` locally or `<PROMPTS_BASE_URL>/vocabulary/<domain>/<slug>.md` when fetching remotely. Preset and `Related` slugs omit the domain; each slug exists in one domain only, so find its folder by filename search locally or in the likeliest domain sub-index remotely, rather than guessing a URL.
+- **Canonical ordering (only when maintaining this vocabulary or its web UI):** Order sub-indexes and slices conceptually—Macro → Micro and foundational → applied → guardrails (preserving canonical models such as POUR and lifecycle stages); use alphabetical order only for flat lookup registries and optional UI sort controls.
+- **Path resolution:** Slices live at `prompts/vocabulary/<domain>/<slug>.md` locally or `<PROMPTS_BASE_URL>/vocabulary/<domain>/<slug>.md` when fetching remotely. Preset and `Related` slugs omit the domain; each slug exists in one domain only, so find its folder by filename search locally or in the likeliest sub-index remotely; never guess a URL.
 
 ## Domains
 
 | Domain | Family | Index | Slices | Covers |
 | :--- | :--- | :--- | :--- | :--- |
-| Product | Product Experience | [product/README.md](product/README.md) | 8 | Discovery, PRDs, project planning, creative production pipelines, experimentation, retention pricing, gamification, and marketing |
-| User Experience | Product Experience | [ux/README.md](ux/README.md) | 14 | User research, IA, user flows, usability, interaction, forms, accessibility, i18n, AI UX, psychology, ethics, and copy |
-| Visual Design | Product Experience | [design/README.md](design/README.md) | 19 | Art direction, concept art, game art styles, style traits, imitated media, production design, costume design, story settings, hierarchy, layout, styles, typography, iconography, color, motion, design systems, data viz, and QA |
+| Product | Product Experience | [product/README.md](product/README.md) | 9 | Discovery, PRDs, project planning, creative production pipelines, experimentation, retention pricing, gamification, marketing, and copywriting |
+| User Experience | Product Experience | [ux/README.md](ux/README.md) | 16 | User research, IA, user flows, usability, interaction, UI components, lists and tables, UI states, forms, accessibility, i18n, AI UX, psychology, ethics, and UX writing |
+| Visual Design | Product Experience | [design/README.md](design/README.md) | 19 | Art direction, concept art, game art styles, style traits, imitated media, costume design, story settings, hierarchy, layout, styles, typography, iconography, color, motion, design systems, imagery, data viz, dashboards, specialist tools, and QA |
 | Software Architecture | Software Craft | [architecture/README.md](architecture/README.md) | 6 | Modular architecture, quality attributes, domain modeling, asynchronous messaging, integration patterns, and caching |
 | Software Engineering | Software Craft | [engineering/README.md](engineering/README.md) | 14 | Code craft, review, DX, API/SDK/CLI design, docs, frontend architecture, browser internals, web perf, builds, CI, languages, and compilers |
 | Quality Verification | Software Craft | [quality/README.md](quality/README.md) | 6 | Testing, performance testing, adversarial verification, static analysis, deterministic debugging, and formal methods |
@@ -31,7 +31,7 @@ Atomic domain term lists organized into 18 bounded contexts across four macro fa
 | Computer Graphics | Creative Media | [graphics/README.md](graphics/README.md) | 24 | Real-time staging, hardware-era looks, 2D sprites/vectors, 3D PBR/stylized rendering, asset interchange, post-processing, atmospheric rendering, digital humans, hair grooming, work from reference, GPU compute/voxels, graphics scalability, XR stereoscopy, color science, and image processing |
 | Visual Arts | Creative Media | [visual-arts/README.md](visual-arts/README.md) | 4 | Pictorial composition, painting, photography, comics, and picture books |
 | Performing Arts | Creative Media | [performing-arts/README.md](performing-arts/README.md) | 2 | Theater stages, rehearsal, cue calling, stage light, puppetry, dance notation, movement quality, and group movement |
-| Video Production | Creative Media | [video/README.md](video/README.md) | 22 | Screenwriting, series writing, film production, screen formats, rights clearance, directing, screen acting, storyboarding, cinematography, camera movement, stunts, practical effects, virtual production, visual effects, animation production, live production, trailers, video editing, plate preparation, scene-referred compositing, color grading, and adaptive video streaming |
+| Video Production | Creative Media | [video/README.md](video/README.md) | 23 | Screenwriting, series writing, film production, screen formats, rights clearance, directing, screen acting, storyboarding, cinematography, camera movement, production design, stunts, practical effects, virtual production, visual effects, animation production, live production, trailers, video editing, plate preparation, scene-referred compositing, color grading, and adaptive video streaming |
 | Audio | Creative Media | [audio/README.md](audio/README.md) | 6 | Sound design, music composition, audio mixing, adaptive interactive audio, 3D spatial acoustics, and real-time audio DSP |
 | Game Craft | Creative Media | [games/README.md](games/README.md) | 35 | Core game design, difficulty design, balance, tutorials, social play, genre taxonomy, feel, levels, encounters, narrative, cutscenes, game UI, game shell, accessibility, economy, input, production, studio roles, playtesting, fault testing, law, age ratings, publishing, live operations, engine/continuum physics, game AI, navigation/steering, game tooling, content pipelines, and netcode |
 | Game Mechanics | Creative Media | [game-mechanics/README.md](game-mechanics/README.md) | 16 | Action, strategy, tabletop, simulation, and atmospheric genre mechanics across platformers, combat, RPG, roguelikes, cards, puzzles, and stealth |
@@ -42,7 +42,7 @@ End-to-end 6-stage lifecycle maps (Stages 0–5, with Stage 1 enforcing a cheap 
 
 ## Presets
 
-Single-session task, audit, and craft bundles across bounded contexts (domain-local bundles live inside `graphics/README.md`, `video/README.md`, `visual-arts/README.md`, `games/README.md`, and `game-mechanics/README.md`):
+Single-session task, audit, and craft bundles across bounded contexts (the `graphics`, `video`, `visual-arts`, `games`, and `game-mechanics` indexes hold their own bundles):
 
 | Preset | Vocabularies | When to Use |
 | :--- | :--- | :--- |
