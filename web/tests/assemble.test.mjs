@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 import { describe, test } from "node:test";
 
 import { buildAssembledPrompt } from "../src/domain/assemble.ts";
+import { toParamSpec } from "../src/domain/classifyParam.ts";
 import { EMPTY_SESSION_OVERRIDES } from "../src/domain/effectiveSettings.ts";
 import { createDefaultUniversalProfile, createGeneralSessionItem } from "../src/domain/sources.ts";
 import { normalizeProfile } from "../src/state/storage.ts";
@@ -34,7 +35,13 @@ describe("prompt assembly", () => {
   test("every prompt takes the typed task once, in every form", () => {
     const brief = "Look at the invoices first.";
     const own = { ...manifest.prompts[0], slug: "local-own-1", isLocal: true };
-    for (const item of [...manifest.prompts, own, createGeneralSessionItem(manifest)]) {
+    const params = [{ name: "TASK_BRIEF", default: "", allowed: "value" }].map(toParamSpec);
+    const placed = [
+      "Do {{TASK_BRIEF}} now.",
+      "Do it.\n\n## Parameters\n\n- `TASK_BRIEF`: `none`",
+    ].map((promptMd, at) => ({ ...own, slug: `local-placed-${at}`, promptMd, params }));
+    const general = createGeneralSessionItem(manifest);
+    for (const item of [...manifest.prompts, own, ...placed, general]) {
       const paramValues = { [item.slug]: { TASK_BRIEF: brief } };
       for (const outputMode of ["compact", "inline", "task-only"]) {
         const { text } = assemble(item, { overrides: { outputMode }, paramValues });

@@ -173,7 +173,7 @@ main {
   width: 100%;
   min-width: 0;
   max-width: 1720px;
-  padding: 14px 20px calc(var(--bar-height) + 32px) var(--space-2);
+  padding: 14px 20px calc(var(--bar-space) + 32px) var(--space-2);
 }
 
 .page[data-tab="cards"] main {
@@ -183,12 +183,12 @@ main {
 
 main :is(h1, h2, h3, h4, [id]) {
   scroll-margin: calc(var(--header-height) + var(--space-4)) 0
-    calc(var(--bar-height) + var(--space-4));
+    calc(var(--bar-space) + var(--space-4));
 }
 
 main :is(a, button, input, select, textarea) {
   scroll-margin: calc(var(--header-height) + var(--space-4)) 0
-    calc(var(--bar-height) + var(--space-4));
+    calc(var(--bar-space) + var(--space-4));
 }
 
 .page-note {
@@ -208,7 +208,7 @@ main :is(a, button, input, select, textarea) {
   position: sticky;
   top: var(--header-height);
   height: calc(100dvh - var(--header-height));
-  padding: 14px var(--space-2) calc(var(--bar-height) + var(--space-5)) var(--space-3);
+  padding: 14px var(--space-2) calc(var(--bar-space) + var(--space-5)) var(--space-3);
   overflow: auto;
 }
 
@@ -406,7 +406,7 @@ main :is(a, button, input, select, textarea) {
 
   main,
   .page[data-tab="cards"] main {
-    padding: 10px var(--space-3) calc(var(--bar-height) + 40px);
+    padding: 10px var(--space-3) calc(var(--bar-space) + 40px);
   }
 
   .side-list {

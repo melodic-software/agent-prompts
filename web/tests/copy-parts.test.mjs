@@ -180,6 +180,27 @@ describe("the parts of a copied prompt", () => {
     assert.match(sentence(fromPage(GENERAL, { ownRulesOn: false })), /Your rules left out$/);
   });
 
+  test("the rules of the profile are offered only where a copy can hold them", () => {
+    for (const { slug } of prompts) {
+      for (const outputMode of FORMATS) {
+        const [on, off] = [true, false].map((overridesOn) =>
+          fromPage(slug, {
+            activeProfileId: withText.id,
+            overridesOn,
+            promptSettings: { [slug]: { ...EMPTY_PROMPT_SETTINGS, outputMode } },
+          }),
+        );
+        const carries = on.text !== off.text;
+        assert.deepEqual(partOf(on, "overrides"), {
+          kind: "overrides",
+          included: carries,
+          canInclude: false,
+        });
+        assert.equal(partOf(off, "overrides").canInclude, carries);
+      }
+    }
+  });
+
   for (const [name, value, words] of [
     ["contextLoading", "exhaustive", "All rules read first"],
     ["scope", "zz/", "Scope: zz/"],

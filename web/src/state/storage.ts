@@ -1,3 +1,4 @@
+import { toParamSpec } from "../domain/classifyParam.ts";
 import { CONTEXT_LOADING_MODES, OUTPUT_MODES } from "../domain/effectiveSettings.ts";
 import { isLifecycleStage } from "../domain/lifecycleStages.ts";
 import { isProfileDelivery } from "../domain/permission.ts";
@@ -101,14 +102,11 @@ export const isRecord = (value: unknown): value is Record<string, unknown> =>
   typeof value === "object" && value !== null && !Array.isArray(value);
 
 function normalizeParam(raw: Record<string, unknown>): ParamSpec {
-  return {
+  return toParamSpec({
     name: stringOrEmpty(raw.name),
     default: stringOrEmpty(raw.default),
     allowed: nonEmptyString(raw.allowed, "value"),
-    kind: "text",
-    options: [],
-    presets: [],
-  };
+  });
 }
 
 export function normalizeLocalPrompts(raws: readonly unknown[]): PromptItem[] {
@@ -205,20 +203,19 @@ function keepUnreadableState(raw: string): string {
   }
 }
 
-export function readUnreadableCopy(): string {
+function readText(key: string): string {
   try {
-    return localStorage.getItem(UNREADABLE_STATE_KEY) ?? "";
+    return localStorage.getItem(key) ?? "";
   } catch {
     return "";
   }
 }
 
-export function readRawState(): string {
-  try {
-    return localStorage.getItem(STATE_KEY) ?? "";
-  } catch {
-    return "";
-  }
+export const readRawState = (): string => readText(STATE_KEY);
+
+export function readUnreadableState(): string {
+  const raw = readRawState();
+  return raw && !parseIfReadable(raw) ? raw : readText(UNREADABLE_STATE_KEY);
 }
 
 function createDefaultState(): PersistedState {
@@ -262,17 +259,23 @@ export function parsePersistedState(raw: string): PersistedState {
   };
 }
 
+function parseIfReadable(raw: string): PersistedState | null {
+  try {
+    return parsePersistedState(raw);
+  } catch {
+    return null;
+  }
+}
+
 export function loadPersistedState(
   onUnreadable: (message: string) => void = () => {},
 ): PersistedState {
   const raw = readRawState();
   if (!raw) return createDefaultState();
-  try {
-    return parsePersistedState(raw);
-  } catch {
-    onUnreadable(keepUnreadableState(raw));
-    return createDefaultState();
-  }
+  const state = parseIfReadable(raw);
+  if (state) return state;
+  onUnreadable(keepUnreadableState(raw));
+  return createDefaultState();
 }
 
 export type StorageWriteResult =
@@ -343,9 +346,7 @@ export function applyDocumentTheme(themeMode: ThemeMode): void {
     typeof window !== "undefined" &&
     Boolean(window.matchMedia?.("(prefers-color-scheme: dark)").matches);
   const dark = themeMode === "dark" || (themeMode === "system" && prefersDark);
-  document.documentElement.classList.add("no-transitions");
   Object.assign(document.documentElement.dataset, { theme: dark ? "dark" : "light", themeMode });
-  requestAnimationFrame(() => document.documentElement.classList.remove("no-transitions"));
 }
 
 export async function copyToClipboard(text: string): Promise<boolean> {

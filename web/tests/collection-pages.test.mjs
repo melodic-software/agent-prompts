@@ -1,11 +1,17 @@
 import assert from "node:assert/strict";
-import { describe, test } from "node:test";
+import { before, describe, test } from "node:test";
+
+import { createElement } from "react";
 
 import { canBeShared, href } from "../src/domain/addresses.ts";
+import { searchFor } from "../src/domain/collectionView.ts";
+import { startComponentServer } from "./component-server.mjs";
+import { act } from "./hook-harness.mjs";
 import { setupPages } from "./page-harness.mjs";
-import { findVocab, manifest } from "./support.mjs";
+import { findVocab, makeLocalVocab, manifest } from "./support.mjs";
 
-const { open } = setupPages();
+const { fakes, browser, open } = setupPages();
+const load = startComponentServer();
 
 const [DOMAIN] = manifest.vocabDomains;
 const FAMILY = { kind: "vocab-lists", filter: { family: DOMAIN.familySlug } };
@@ -101,6 +107,23 @@ describe("the overview of the vocabulary", () => {
     assert.match(html, /Clear search and filters/);
   });
 
+  test("the filter of an address goes without the search, the order and the groups", async () => {
+    const view = "find=design&sort=-terms&group=domain";
+    const kept = `href="#/vocabulary/lists?${view.replaceAll("&", "&amp;")}"`;
+    const found = await openWith(href(FAMILY), `${view}&page=2`);
+    assert.ok(found.includes(`<a class="collection-chip" ${kept}>`));
+
+    const { title, familySlug } = findVocab("usability");
+    const other = manifest.vocabDomains.find((d) => d.familySlug !== familySlug);
+    const search = `find=${encodeURIComponent(title)}`;
+    const filter = { family: other.familySlug, domain: findVocab("usability").domainSlug };
+    const missed = await openWith(href({ kind: "vocab-lists", filter }), search);
+    assert.match(
+      missed,
+      new RegExp(`<a class="button" href="[^"]*domain=[^"]*&amp;${search}">Without “Family: `),
+    );
+  });
+
   test("no pages while everything stands on one", async () => {
     assert.doesNotMatch(await openWith("#/vocabulary"), /collection-pages/);
   });
@@ -132,6 +155,43 @@ describe("what is set on a collection stands in its address", () => {
     assert.equal(canBeShared(page.app.route), false);
   });
 
+  test("every filter that is offered can be opened by its address", async (t) => {
+    const scopes = [["Local"], ["web"], ["Law, tax"], [" Farm "]];
+    const localVocabs = scopes.map((scope, at) =>
+      makeLocalVocab({ id: `local-list-${at}`, slug: `local-list-${at}`, scope }),
+    );
+    fakes.localStorage.setItem("agent_prompts_state_v1", JSON.stringify({ localVocabs }));
+    t.after(() => fakes.localStorage.clear());
+    const readOptions = (html, label) => {
+      const [, menu] = new RegExp(`<select aria-label="${label}".*?>(.*?)</select>`, "s").exec(
+        html,
+      );
+      return [...menu.matchAll(/<option value="([^"]+)"( selected="")?/g)];
+    };
+    const start = await openWith("#/vocabulary");
+    for (const [label, id] of [
+      ["Domain", "domain"],
+      ["Scope", "scope"],
+    ]) {
+      const values = readOptions(start, label).map(([, value]) => value);
+      assert.ok(id === "domain" || scopes.flat().every((scope) => values.includes(scope)));
+      for (const value of values) {
+        const page = await open(href({ kind: "vocab-lists", filter: { [id]: value } }));
+        assert.deepEqual(page.app.route.filter, { [id]: value });
+        const chosen = readOptions(mainOf(page.html()), label).filter(([, , isOn]) => isOn);
+        assert.deepEqual(
+          chosen.map(([, name]) => name),
+          [value],
+        );
+      }
+    }
+  });
+
+  test("a scope of your own lists is not a link for others", () => {
+    const isShared = (scope) => canBeShared({ kind: "vocab-lists", filter: { scope } });
+    assert.deepEqual([isShared("Local"), isShared("Web")], [false, true]);
+  });
+
   test("a value that does not exist counts as not set", async () => {
     const html = await openWith("#/vocabulary", "sort=nonsense&page=-3&group=xyzzy");
     assert.equal(html, await openWith("#/vocabulary"));
@@ -141,6 +201,72 @@ describe("what is set on a collection stands in its address", () => {
     const page = await open("#/vocabulary/presets?in=ux&sort=-lists");
     assert.equal(addressOf(page), "#/vocabulary/presets?in=ux&sort=-lists");
   });
+});
+
+function PageProbe({ page, onRender }) {
+  onRender(page().props.children[0].props.collection);
+  return null;
+}
+
+function AppProbe({ useApp, AppContext, Page, onRender }) {
+  const app = useApp();
+  const page = () => Page({ route: app.route });
+  return createElement(AppContext, { value: app }, createElement(PageProbe, { page, onRender }));
+}
+
+describe("the search of a collection", () => {
+  let AppContext;
+  let pages;
+  let useAppState;
+  let createRoot;
+
+  before(async () => {
+    ({ AppContext } = await load("frame/AppContext.tsx"));
+    const { AllLists } = await load("vocabulary/AllLists.tsx");
+    const { PresetsPage } = await load("vocabulary/PresetPages.tsx");
+    pages = { "#/vocabulary": AllLists, "#/vocabulary/presets": PresetsPage };
+    ({ useAppState } = await import("../src/state/useAppState.ts"));
+    ({ createRoot } = await import("react-dom/client"));
+  });
+
+  async function openSearch(t, address) {
+    let collection;
+    const props = {
+      AppContext,
+      Page: pages[address],
+      useApp: () => useAppState(manifest),
+      onRender: (rendered) => {
+        collection = rendered;
+      },
+    };
+    fakes.sessionStorage.clear();
+    browser.openAt(address);
+    const root = createRoot(new fakes.Element(fakes.document));
+    t.after(() => act(() => root.unmount()));
+    await act(() => root.render(createElement(AppProbe, props)));
+    return {
+      query: () => collection.view.query,
+      type: (query) => act(() => collection.change(searchFor(collection.view, query))),
+    };
+  }
+
+  for (const address of ["#/vocabulary", "#/vocabulary/presets"]) {
+    test(`keeps every character that is typed at ${address}`, async (t) => {
+      const { query, type } = await openSearch(t, address);
+      for (const typed of ["foo", "foo ", "foo bar", "foo bar ", "foo bar b", "it's (new)! "]) {
+        await type(typed);
+        assert.equal(query(), typed);
+      }
+    });
+
+    test(`follows another address at ${address}`, async (t) => {
+      const { query, type } = await openSearch(t, address);
+      await type("foo bar ");
+      const lists = address.replace(/vocabulary$/, "vocabulary/lists");
+      await browser.typeAddress(`${lists}?find=other+words`);
+      assert.equal(query(), "other words");
+    });
+  }
 });
 
 describe("the presets", () => {

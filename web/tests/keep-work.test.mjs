@@ -100,6 +100,42 @@ describe("keeping work", () => {
       );
     });
 
+    for (const [key, saveIn, removeIn] of [
+      [
+        "localVocabs",
+        ({ vocab }, input) => vocab.saveLocalVocab({ cluster: "Custom", ...input }),
+        ({ vocab }, slug) => vocab.deleteLocalVocab(slug),
+      ],
+      [
+        "localPrompts",
+        ({ saveLocalPrompt }, input) =>
+          saveLocalPrompt({ category: "Own", slot: "Task", from: null, ...input }),
+        ({ deleteLocalPrompt }, slug) => deleteLocalPrompt(slug),
+      ],
+    ]) {
+      test(`an edit is saved after another tab deleted the text (${key})`, async () => {
+        const input = { existingSlug: null, title: "Mine", summary: "", body: "- first" };
+        const a = await openTab();
+        let slug;
+        await act(() => {
+          slug = saveIn(a.current, input);
+        });
+        const b = await openTab();
+        await act(() => removeIn(a.current, slug));
+        await tellTabs();
+        assert.deepEqual(stored()[key], []);
+        await act(() => saveIn(b.current, { ...input, existingSlug: slug, body: "- edited" }));
+        assert.deepEqual(
+          stored()[key].map((item) => item.slug),
+          [slug],
+        );
+        assert.match(JSON.stringify(stored()[key]), /- edited/);
+        await act(() => saveIn(b.current, { ...input, existingSlug: slug, body: "- again" }));
+        assert.equal(stored()[key].length, 1);
+        assert.match(JSON.stringify(stored()[key]), /- again/);
+      });
+    }
+
     test("an older build that writes its whole state does not take the own rules away", async (t) => {
       t.mock.timers.enable({ apis: ["setTimeout", "Date"], now: 1_000_000 });
       const a = await openTab();

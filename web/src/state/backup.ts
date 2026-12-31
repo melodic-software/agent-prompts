@@ -1,3 +1,4 @@
+import { toParamSpec } from "../domain/classifyParam.ts";
 import type { BackupPayload, ParamSpec, PromptItem, VocabDoc } from "../domain/types.ts";
 import { extractPreviewTerms, extractVocabMetadata } from "../domain/vocabulary.ts";
 import {
@@ -47,7 +48,12 @@ export function parseBackup(text: string): BackupContents | null {
     return null;
   }
   if (!isRecord(raw) || raw.version !== BACKUP_VERSION) return null;
-  const contents: BackupContents = {
+  const contents = readContents(raw);
+  return Object.keys(contents).length > 0 ? contents : null;
+}
+
+function readContents(raw: Record<string, unknown>): BackupContents {
+  return {
     ...(isRecord(raw.universalProfile)
       ? { universalProfile: normalizeUniversalProfile(raw.universalProfile) }
       : {}),
@@ -66,7 +72,6 @@ export function parseBackup(text: string): BackupContents | null {
     ...(Array.isArray(raw.pinned) ? { pinned: nonEmptyStringArray(raw.pinned) } : {}),
     ...(typeof raw.temporaryRules === "string" ? { temporaryRules: raw.temporaryRules } : {}),
   };
-  return Object.keys(contents).length > 0 ? contents : null;
 }
 
 export async function reviewBackup(file: File): Promise<BackupReview | null> {
@@ -82,7 +87,7 @@ export interface LastBackup {
 }
 
 export function takeFingerprint(payload: Omit<BackupPayload, "version">): string {
-  const text = JSON.stringify(payload);
+  const text = JSON.stringify(readContents({ ...payload }));
   let hash = 0;
   for (let at = 0; at < text.length; at += 1) {
     hash = (Math.imul(hash, 31) + text.charCodeAt(at)) | 0;
@@ -140,10 +145,9 @@ function listFields(body: string, known: readonly ParamSpec[]): readonly ParamSp
   const names = Array.from(body.matchAll(/\{\{([A-Z0-9_]+)\}\}/g), ([, name = ""]) => name);
   const kept = known.filter(({ name }) => names.includes(name) || body.includes(`\`${name}\``));
   const added = [...new Set(names)].filter((name) => !kept.some((spec) => spec.name === name));
-  return [
-    ...kept.map(({ name, default: standard, allowed }) => ({ name, default: standard, allowed })),
-    ...added.map((name) => ({ name, default: "", allowed: "value" })),
-  ].map((spec) => ({ ...spec, kind: "text", options: [], presets: [] }));
+  return [...kept, ...added.map((name) => ({ name, default: "", allowed: "value" }))].map(
+    toParamSpec,
+  );
 }
 
 export function buildLocalPromptItem(input: OwnPromptInput, source: PromptItem | null): PromptItem {

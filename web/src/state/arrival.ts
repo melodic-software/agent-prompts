@@ -1,4 +1,4 @@
-import type { AppRoute } from "../domain/addresses.ts";
+import { type AppRoute, flowStageId } from "../domain/addresses.ts";
 import { focusFirst, PAGE_TITLE, valueFieldId } from "../frame/focus.ts";
 import type { Place } from "./navigation.ts";
 
@@ -10,8 +10,9 @@ const findByData = (name: string, value: string): HTMLElement | null =>
 function findNamedPlace(route: AppRoute): HTMLElement | null {
   if ("section" in route && route.section) return document.getElementById(route.section);
   if (route.kind === "cards" && route.card) return findByData("card", route.card);
-  if ("stage" in route && route.stage !== null && route.stage !== undefined) {
-    return findByData("stage", String(route.stage));
+  if (route.kind === "cards" && route.stage) return findByData("stage", route.stage);
+  if (route.kind === "vocab-flow" && typeof route.stage === "number") {
+    return document.getElementById(flowStageId(route.stage));
   }
   return null;
 }

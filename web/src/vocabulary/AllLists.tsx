@@ -5,7 +5,12 @@ import { CollectionSection } from "../collection/CollectionSection.tsx";
 import { type AskedFilters, useCollection } from "../collection/useCollection.ts";
 import { type AppRoute, href, OWN_DOMAIN, TAB_STARTS } from "../domain/addresses.ts";
 import type { CollectionGroup } from "../domain/collectionResult.ts";
-import { formatView, readView } from "../domain/collectionView.ts";
+import {
+  type CollectionView,
+  chooseValues,
+  formatView,
+  readView,
+} from "../domain/collectionView.ts";
 import { describeLists, filtersOf, toListFilter } from "../domain/collectionVocabulary.ts";
 import type { VocabDoc } from "../domain/types.ts";
 import { useApp } from "../frame/AppContext.tsx";
@@ -20,6 +25,17 @@ type AllListsRoute = Extract<AppRoute, { readonly kind: "vocab-lists" }>;
 const LISTS = describeLists(manifest.vocabDomains);
 const CHOOSE_FOR_ME = href({ kind: "prompt", slug: "select-domain-vocabulary" });
 
+const viewOf = ({ filter, view = "" }: AllListsRoute): CollectionView => ({
+  ...readView(LISTS, view),
+  filters: filtersOf(filter),
+});
+
+const routeTo = (view: CollectionView): AllListsRoute => ({
+  kind: "vocab-lists",
+  filter: toListFilter(view.filters),
+  view: formatView(LISTS, { ...view, filters: {} }),
+});
+
 function splitFilters({ filter }: AllListsRoute) {
   const { family, universal, ...own } = filtersOf(filter);
   const fixed = { ...(family ? { family } : {}), ...(universal ? { universal } : {}) };
@@ -27,14 +43,11 @@ function splitFilters({ filter }: AllListsRoute) {
 }
 
 function askedIn(route: AllListsRoute): AskedFilters {
-  const { fixed: filters, own } = splitFilters(route);
+  const { fixed: filters } = splitFilters(route);
   return {
     filters,
     hrefToAll: Object.keys(filters).length > 0 ? href(TAB_STARTS.vocabulary) : "",
-    hrefWithout(id) {
-      const others = Object.fromEntries(Object.entries(filters).filter(([name]) => name !== id));
-      return href({ kind: "vocab-lists", filter: toListFilter({ ...own, ...others }) });
-    },
+    hrefWithout: (id) => href(routeTo(chooseValues(viewOf(route), id, []))),
   };
 }
 
@@ -127,18 +140,9 @@ export function AllLists({ route }: { readonly route: AllListsRoute }) {
   const collection = useCollection({
     description: LISTS,
     entries: vocab.allVocabs,
-    written: formatView(LISTS, {
-      ...readView(LISTS, route.view ?? ""),
-      filters: splitFilters(route).own,
-    }),
-    onWrite(written) {
-      const { filters, ...view } = readView(LISTS, written);
-      restate({
-        kind: "vocab-lists",
-        filter: toListFilter({ ...filters, ...asked.filters }),
-        view: formatView(LISTS, { ...view, filters: {} }),
-      });
-    },
+    view: { ...viewOf(route), filters: splitFilters(route).own },
+    onChange: (view) =>
+      restate(routeTo({ ...view, filters: { ...view.filters, ...asked.filters } })),
     asked,
   });
   const { groups, noteOf } = collection.result;

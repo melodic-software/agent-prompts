@@ -26,7 +26,7 @@ function hasOpenDialog(): boolean {
   );
 }
 
-function isComposingEvent(event: KeyboardEvent): boolean {
+export function isComposingEvent(event: KeyboardEvent): boolean {
   return event.isComposing || event.keyCode === 229;
 }
 

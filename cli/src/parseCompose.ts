@@ -231,5 +231,8 @@ export function parseComposeArgs(
   if (positionals.length > 1) {
     throw usageError(`Unexpected extra argument "${positionals[1] ?? ""}" for compose.`);
   }
+  if (state.explained && state.vocabs === null) {
+    throw usageError(`${FLAGS.EXPLAINED} explains the lists of ${FLAGS.VOCAB}: name at least one.`);
+  }
   return { command: "compose", slug: positionals[0] ?? null, ...state };
 }

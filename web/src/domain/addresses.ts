@@ -1,4 +1,5 @@
 import { GENERAL_SLUG } from "./sources.ts";
+import { CANONICAL_VOCAB_SCOPES } from "./vocabGraph.ts";
 
 export type AppRoute =
   | { readonly kind: "prompt"; readonly slug: string }
@@ -66,6 +67,11 @@ const encodePath = (path: string): string =>
   path.split("/").filter(Boolean).map(encodeURIComponent).join("/");
 
 export const OWN_DOMAIN = "local";
+
+export const flowStageId = (order: number): string => `stage-${order}`;
+
+const isOwnFilter = ({ domain, scope }: ListFilter): boolean =>
+  domain === OWN_DOMAIN || (scope !== undefined && !CANONICAL_VOCAB_SCOPES.includes(scope));
 
 const readQuery = (query = ""): Query => Object.fromEntries(new URLSearchParams(query));
 
@@ -144,7 +150,7 @@ export function buildShareUrl(
 
 export function canBeShared(route: AppRoute): boolean {
   if (route.kind === "own-rules") return false;
-  if (route.kind === "vocab-lists") return route.filter?.domain !== OWN_DOMAIN;
+  if (route.kind === "vocab-lists") return !isOwnFilter(route.filter ?? {});
   if (route.kind === "prompt" || route.kind === "vocab-list") return !isLocalSlug(route.slug);
   return !(route.kind === "vocab-preset" && isOwnPresetId(route.presetId));
 }

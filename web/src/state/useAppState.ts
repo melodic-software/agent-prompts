@@ -21,7 +21,7 @@ import { createGeneralSessionItem } from "../domain/sources.ts";
 import { planStartOver } from "../domain/startOver.ts";
 import type { Manifest, PromptItem, RuleBindAction } from "../domain/types.ts";
 import { buildLocalPromptItem, type OwnPromptInput } from "./backup.ts";
-import { findCopyTarget } from "./copyKey.ts";
+import { findMainCopy } from "./copyKey.ts";
 import { useAppShortcuts } from "./useAppShortcuts.ts";
 import { useBackup } from "./useBackup.ts";
 import { useCardsState } from "./useCardsState.ts";
@@ -33,7 +33,7 @@ import { usePrefs } from "./usePrefs.ts";
 import { useProfilesState } from "./useProfilesState.ts";
 import { usePromptSettings } from "./usePromptSettings.ts";
 import { announce, describeStatus } from "./useStatus.ts";
-import { useLists, useVocabularyState } from "./useVocabularyState.ts";
+import { useLists, useVocabularyState, withSaved } from "./useVocabularyState.ts";
 import { useWork } from "./useWork.ts";
 
 const SPOKEN = { isQuiet: false };
@@ -147,9 +147,8 @@ export function useAppState(manifest: Manifest) {
   useDoubleClickGuard();
   useAppShortcuts({
     onCopy: () => {
-      const target = findCopyTarget();
-      if (target && "press" in target) target.press();
-      else if (target) void copies.copy({ from: "prompt-list", slug: target.slug });
+      const main = findMainCopy();
+      if (main) main.click();
       else say("There is nothing to copy here");
     },
     onUndo: undoLastStep,
@@ -236,11 +235,7 @@ export function useAppState(manifest: Manifest) {
     const source = allPrompts.find(({ slug }) => slug === (existingSlug ?? from)) ?? null;
     const item = buildLocalPromptItem(input, source);
     store.step(`Saved “${item.title}”`, () =>
-      store.set("localPrompts", (prev) =>
-        existingSlug === null
-          ? [...prev, item]
-          : prev.map((known) => (known.slug === item.slug ? item : known)),
-      ),
+      store.set("localPrompts", (prev) => withSaved(prev, item)),
     );
     return item.slug;
   }
@@ -296,6 +291,7 @@ export function useAppState(manifest: Manifest) {
     ...settings,
     saving,
     retrySave: store.retrySave,
+    unreadable,
     notice: notice as "not-saved" | "unreadable" | "rules-loss" | null,
     say,
     announcement: announce(message, copies.status),

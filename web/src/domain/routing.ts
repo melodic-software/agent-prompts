@@ -132,10 +132,20 @@ function findGuide(rest: readonly string[], context: Context): Found {
   return { route: { kind: "guide", slug: guide.slug, ...sectionIn(context) } };
 }
 
-function readListFilter({ shelf, params }: Context): ListFilter | null {
+function findScope({ shelf, params }: Context): string | undefined {
+  const known = [...CANONICAL_VOCAB_SCOPES, ...shelf.localVocabs.flatMap(({ scope }) => scope)];
+  const asked = params.get("scope") ?? "";
+  const lowered = asked.trim().toLowerCase();
+  return (
+    known.find((name) => name === asked) ?? known.find((name) => name.toLowerCase() === lowered)
+  );
+}
+
+function readListFilter(context: Context): ListFilter | null {
+  const { shelf, params } = context;
   const { vocabDomains } = shelf.manifest;
   const read = (key: string) => params.get(key)?.trim().toLowerCase() ?? "";
-  const scope = CANONICAL_VOCAB_SCOPES.find((name) => name.toLowerCase() === read("scope"));
+  const scope = findScope(context);
   const domain = [OWN_DOMAIN, ...vocabDomains.map(({ slug }) => slug)].find(
     (slug) => slug === read("domain"),
   );

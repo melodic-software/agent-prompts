@@ -282,6 +282,10 @@
   text-align: start;
 }
 
+.restore td {
+  overflow-wrap: anywhere;
+}
+
 .restore tbody th {
   font-weight: 400;
 }

@@ -16,6 +16,7 @@ import { useMediaQuery } from "../frame/useMediaQuery.ts";
 import { manifest } from "../library.ts";
 import { Icon } from "../look/Icon.tsx";
 import { KIND } from "../look/look.ts";
+import { isComposingEvent } from "../state/useAppShortcuts.ts";
 import { EarlierCopies } from "./EarlierCopies.tsx";
 import { type GroupedHits, groupHits } from "./groupHits.ts";
 import { HitGroup } from "./HitGroup.tsx";
@@ -211,7 +212,7 @@ export function SearchWindow({ query: asked = "" }: { readonly query?: string | 
     if (typed) box.current?.querySelector<HTMLElement>("[data-marked] [data-hit]")?.click();
   };
   const moveOrOpen = (event: KeyboardEvent) => {
-    if (!box.current || isInPreview(event.target)) return;
+    if (!box.current || isInPreview(event.target) || isComposingEvent(event.nativeEvent)) return;
     const step = STEPS[event.key];
     const opens = event.key === "Enter" && event.target instanceof HTMLInputElement;
     if (step === undefined && !opens) return;

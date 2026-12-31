@@ -153,8 +153,13 @@ function findChanges(context: PromptContext, choice: PromptChoice, base: Assembl
     (name) => SETTING_WORDS[name] && !(name === "scope" && scopeIsValue) && mattersWithout(name),
   );
   const { TASK_BRIEF: task = "" } = choice.values;
+  const { overridesOn } = choice;
+  const carriesOverrides = matters({ overridesOn: !overridesOn });
   return {
-    overrides: choice.overridesOn && matters({ overridesOn: false }),
+    overrides: {
+      included: overridesOn && carriesOverrides,
+      canInclude: !overridesOn && carriesOverrides,
+    },
     specs,
     changed: specs.filter(isChanged).map(({ name }) => name),
     settings,
@@ -198,10 +203,15 @@ function listsPart(
   return [{ kind: "lists", items }, ...formPart(describeForm(besideTask({ explained })))];
 }
 
-function profileParts({ library, profile }: PromptContext, included: boolean): CopyPart[] {
+function profileParts(
+  { library, profile }: PromptContext,
+  overrides: ReturnType<typeof findChanges>["overrides"],
+): CopyPart[] {
   const parts: CopyPart[] = [];
   if (library.profiles.length > 1) parts.push({ kind: "profile", name: profile.name });
-  if (profile.body.trim() || profile.url.trim()) parts.push({ kind: "overrides", included });
+  if (profile.body.trim() || profile.url.trim()) {
+    parts.push({ kind: "overrides", ...overrides });
+  }
   return parts;
 }
 

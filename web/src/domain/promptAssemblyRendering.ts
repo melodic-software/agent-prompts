@@ -37,8 +37,11 @@ export function renderParameterizedBody(item: PromptItem, param: (name: string) 
   if (!raw) return "";
 
   const brief = param("TASK_BRIEF").trim();
-  const body = item.kind === "workflow" ? raw.trim() : fillParameters(raw, item, param);
-  return brief ? `${body}\n\n## Task brief\n\n${brief}` : body;
+  const fillWith = (value: (name: string) => string) =>
+    item.kind === "workflow" ? raw.trim() : fillParameters(raw, item, value);
+  const body = fillWith(param);
+  const isPlaced = body !== fillWith((name) => (name === "TASK_BRIEF" ? "" : param(name)));
+  return brief && !isPlaced ? `${body}\n\n## Task brief\n\n${brief}` : body;
 }
 
 function fillParameters(raw: string, item: PromptItem, param: (name: string) => string): string {

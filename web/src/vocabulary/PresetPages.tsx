@@ -6,7 +6,7 @@ import { useCollection } from "../collection/useCollection.ts";
 import { CopyButton } from "../controls/CopyButton.tsx";
 import { type AppRoute, href } from "../domain/addresses.ts";
 import { applyCollection, prepareCollection } from "../domain/collectionResult.ts";
-import { DEFAULT_VIEW } from "../domain/collectionView.ts";
+import { DEFAULT_VIEW, formatView, readView } from "../domain/collectionView.ts";
 import {
   describeLists,
   describePresets,
@@ -62,8 +62,8 @@ export function PresetsPage({ route }: { readonly route: PresetsRoute }) {
   const collection = useCollection({
     description: PRESETS,
     entries,
-    written: route.view ?? "",
-    onWrite: (view) => restate({ kind: "vocab-presets", view }),
+    view: readView(PRESETS, route.view ?? ""),
+    onChange: (view) => restate({ kind: "vocab-presets", view: formatView(PRESETS, view) }),
   });
   return (
     <>

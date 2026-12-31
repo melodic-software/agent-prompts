@@ -1,6 +1,7 @@
 import type { DesignPosture, TrackerMode } from "./assignment.ts";
 import type {
   OutputMode,
+  ParamSpec,
   PersistedState,
   PromptItem,
   PromptSettings,
@@ -101,16 +102,20 @@ export type CopySettings = Pick<
   | "ownRulesOn"
 >;
 
-export const isPlaceholder = (value: string): boolean => /^<.+>$/s.test(value.trim());
+const isPlaceholder = (preset: string): boolean => /^<.+>$/s.test(preset.trim());
 
-export function isValueMissing({ isLocal }: PromptItem, value: string): boolean {
-  return isPlaceholder(value) || (isLocal === true && value.trim() === "");
+export const needsOwnWords = ({ default: preset }: ParamSpec): boolean =>
+  preset.trim() === "" || isPlaceholder(preset);
+
+export function isValueMissing({ isLocal, params }: PromptItem, value: string): boolean {
+  if (value.trim() === "") return isLocal === true;
+  return params.some(({ default: preset }) => isPlaceholder(preset) && preset === value);
 }
 
 function isTaskWord(item: PromptItem | undefined, name: string): boolean {
   if (name === "TASK_BRIEF") return true;
   const spec = item?.params.find((param) => param.name === name);
-  return !spec || isPlaceholder(spec.default);
+  return !spec || needsOwnWords(spec);
 }
 
 export function endSession(choice: CopyChoice): CopyChoice {

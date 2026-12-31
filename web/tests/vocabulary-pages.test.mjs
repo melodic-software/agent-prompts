@@ -10,11 +10,11 @@ import { chooseLists, otherListCopies } from "../src/vocabulary/listCopies.ts";
 import { setupPages } from "./page-harness.mjs";
 import { findVocab, manifest } from "./support.mjs";
 
-const { open } = setupPages();
+const { browser, open } = setupPages();
 
 const partsOf = (html, pattern) => [...html.matchAll(pattern)].map(([, part]) => part);
 const groupsIn = (html) =>
-  [...html.matchAll(/<section class="list-group" data-hue="([^"]*)">(.*?)<\/section>/gs)].map(
+  [...html.matchAll(/<section[^>]* class="list-group" data-hue="([^"]*)">(.*?)<\/section>/gs)].map(
     ([, hue, inside]) => ({
       hue,
       name: partsOf(inside, /<h2>(.*?)<\/h2>/gs)[0],
@@ -126,6 +126,18 @@ describe("the pages of Vocabulary", () => {
         assert.ok(inside.includes(`Done when:</strong> ${renderToStaticMarkup(exitGate)}`));
         assert.equal(lists.length, slugs.length);
       });
+    }
+  });
+
+  test("an address with a stage of a flow leads to this stage", async () => {
+    const [{ id, stages }] = manifest.vocabFlows;
+    const flowPage = `#/vocabulary/flows/${id}`;
+    const ids = partsOf((await open(flowPage)).html(), /<section id="([^"]*)" class="list-group"/g);
+    assert.equal(ids.length, stages.length);
+    for (const name of ids) browser.showElement(`#${name}`);
+    for (const [at, { order }] of stages.entries()) {
+      await browser.press(`${flowPage}?stage=${order}`);
+      assert.equal(browser.scrolled.at(-1), `#${ids[at]}`);
     }
   });
 

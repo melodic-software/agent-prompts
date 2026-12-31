@@ -1,4 +1,4 @@
-import { type AppRoute, href } from "../domain/addresses.ts";
+import { type AppRoute, flowStageId, href } from "../domain/addresses.ts";
 import type { VocabFlow, VocabFlowStage } from "../domain/types.ts";
 import { resolveFlowStageSlugs, resolveVocabDocs } from "../domain/vocabulary.ts";
 import { useApp } from "../frame/AppContext.tsx";
@@ -71,6 +71,7 @@ function Stage({ flow, stage, modifiers }: StageProps) {
   );
   return (
     <ListGroup
+      id={flowStageId(order)}
       hue={hue}
       icon={icon}
       name={`${order} ${name}`}

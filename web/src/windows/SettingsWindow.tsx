@@ -55,7 +55,7 @@ function ProfileRow({
   readonly profile: Profile;
   readonly onEdit: () => void;
 }) {
-  const { activeProfile, selectProfile, remoteOverridesStatus } = useApp();
+  const { activeProfile, selectProfile, toggleOrgOptIn, remoteOverridesStatus } = useApp();
   const { id, name, optInDeploy } = profile;
   const inUse = id === activeProfile.id;
   return (
@@ -75,7 +75,16 @@ function ProfileRow({
           Use
         </button>
       )}
-      {optInDeploy ? null : (
+      {optInDeploy ? (
+        <button
+          type="button"
+          className="quiet-button"
+          aria-label={`Turn off ${name}`}
+          onClick={toggleOrgOptIn}
+        >
+          Turn off
+        </button>
+      ) : (
         <button type="button" className="quiet-button" aria-label={`Edit ${name}`} onClick={onEdit}>
           <Icon name="pen" />
           Edit
@@ -151,21 +160,19 @@ function Keys() {
   );
 }
 
+function NewProfileForm({ onBack }: { readonly onBack: () => void }) {
+  const [profile] = useState(createNewProfile);
+  return <ProfileForm profile={profile} isNew onBack={onBack} />;
+}
+
 export function SettingsWindow({ profileId }: { readonly profileId?: string | undefined }) {
   const { allProfiles, closeWindow } = useApp();
   const [editing, setEditing] = useState<string | null>(profileId ?? null);
-  const [blank] = useState(createNewProfile);
-  const isNew = editing === NEW_PROFILE;
-  const profile = isNew ? blank : allProfiles.find(({ id }) => id === editing);
+  const showSettings = () => setEditing(null);
+  if (editing === NEW_PROFILE) return <NewProfileForm onBack={showSettings} />;
+  const profile = allProfiles.find(({ id }) => id === editing);
   if (profile) {
-    return (
-      <ProfileForm
-        key={profile.id}
-        profile={profile}
-        isNew={isNew}
-        onBack={() => setEditing(null)}
-      />
-    );
+    return <ProfileForm key={profile.id} profile={profile} isNew={false} onBack={showSettings} />;
   }
   return (
     <Dialog

@@ -10,7 +10,6 @@ const STATE_KEY = "agent_prompts_state_v1";
 const COPIES_KEY = "agent_prompts_copies_v1";
 const TAB_KEY = "agent_prompts_tab_copies_v1";
 const GENERAL = "__general__";
-const AUDIT = "audit-unbounded-queries";
 const [CARD_A, CARD_B] = manifest.cards;
 const [LIST] = manifest.vocabularies;
 const [RULE] = manifest.rulesDocs;
@@ -78,6 +77,25 @@ describe("one command for every copy", () => {
       assert.equal(JSON.parse(inBrowser()).length, 2);
       assert.doesNotMatch(inBrowser(), /haiku|private client/);
       assert.doesNotMatch(fakes.sessionStorage.getItem(TAB_KEY), /haiku/);
+    });
+
+    test("the browser does not keep what was typed into a field without a preset", async () => {
+      const slug = "local-letter";
+      const params = [
+        { name: "CLIENT", default: "", allowed: "value" },
+        { name: "TONE", default: "calm", allowed: "value" },
+      ];
+      const promptMd = "Write to {{CLIENT}} in a {{TONE}} tone.";
+      save({ localPrompts: [{ slug, title: "Letter", promptMd, params }] });
+      const tab = await openTab(`#/prompts/${slug}`);
+      await act(() => tab.current.setParam(slug, "CLIENT", "Private Client Ltd"));
+      await act(() => tab.current.setParam(slug, "TONE", "warm"));
+      await copyAs(tab, { from: "prompt-page", slug });
+      assert.match(copied[0], /Write to Private Client Ltd in a warm tone/);
+      assert.doesNotMatch(inBrowser(), /Private Client/);
+      assert.match(inBrowser(), /warm/);
+      await again(await reloadTab());
+      assert.equal(copied[1], copied[0]);
     });
 
     test("end-to-end chosen for one session ends with a reload", async () => {
@@ -332,26 +350,20 @@ describe("one command for every copy", () => {
   });
 
   describe("the copy key", () => {
-    const MARKED = '[data-copy-slug][aria-selected="true"]';
     const MAIN = "[data-main-copy]:enabled";
     const reach = (isHidden) => (isHidden ? {} : null);
-    const row = (slug, { hidden = false } = {}) => ({
-      getAttribute: () => slug,
-      closest: (selector) => (selector === "[data-copy-slug]" ? row(slug) : reach(hidden)),
-    });
-    const front = ({ marked = [], buttons = [] } = {}) => ({
-      querySelectorAll: (selector) => ({ [MARKED]: marked, [MAIN]: buttons })[selector] ?? [],
+    const front = ({ buttons = [] } = {}) => ({
+      querySelectorAll: (selector) => (selector === MAIN ? buttons : []),
     });
 
-    function showPage(t, { page = front(), dialogs = [], focus = null }) {
+    function showPage(t, { page = front(), dialogs = [] }) {
       const added = {
-        activeElement: focus,
         querySelectorAll: (selector) =>
           selector === "dialog[open]" ? dialogs : page.querySelectorAll(selector),
       };
-      const { activeElement, querySelectorAll } = fakes.document;
+      const { querySelectorAll } = fakes.document;
       Object.assign(fakes.document, added);
-      t.after(() => Object.assign(fakes.document, { activeElement, querySelectorAll }));
+      t.after(() => Object.assign(fakes.document, { querySelectorAll }));
     }
 
     function mainCopy(pressed, name, { hidden = false } = {}) {
@@ -368,7 +380,6 @@ describe("one command for every copy", () => {
       const pressed = [];
       await openTab();
       const page = front({
-        marked: [row(AUDIT, { hidden: true })],
         buttons: [mainCopy(pressed, "hidden", { hidden: true }), mainCopy(pressed, "page")],
       });
       showPage(t, { page });
@@ -377,19 +388,6 @@ describe("one command for every copy", () => {
       showPage(t, { page, dialogs: [front(), dialog] });
       await pressKey();
       assert.deepEqual(pressed, ["page", "dialog"]);
-    });
-
-    test("it copies the row with the mark or the focus as its button does", async (t) => {
-      const tab = await openTab();
-      showPage(t, { dialogs: [front({ marked: [row(AUDIT)] })] });
-      await pressKey();
-      showPage(t, { focus: row(GENERAL) });
-      await pressKey();
-      const { preview } = tab.current.copies;
-      assert.deepEqual(copied, [
-        preview({ from: "prompt-list", slug: AUDIT }).text,
-        preview(FROM_LIST).text,
-      ]);
     });
 
     test("with nothing to copy it says so and leaves the clipboard alone", async (t) => {

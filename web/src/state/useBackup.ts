@@ -12,7 +12,7 @@ import {
   takeFingerprint,
   writeLastBackup,
 } from "./backup.ts";
-import { readUnreadableCopy } from "./storage.ts";
+import { readUnreadableState } from "./storage.ts";
 import type { SayFn } from "./useMessages.ts";
 import type { Session } from "./useWork.ts";
 
@@ -88,15 +88,22 @@ export function useBackup({ session, activeProfileId, say }: BackupOptions) {
     });
   }
 
+  function exportUnreadable() {
+    const text = readUnreadableState();
+    if (!text) {
+      say("The data that could not be read is no longer in this browser", "danger");
+      return;
+    }
+    downloadText("agent-prompts-unreadable-data.json", text);
+    setUnreadableSaved(true);
+  }
+
   return {
     handleExportJson,
     lastBackup,
     reviewImport,
     applyImport,
     isUnreadableSaved,
-    exportUnreadable: () => {
-      downloadText("agent-prompts-unreadable-data.json", readUnreadableCopy());
-      setUnreadableSaved(true);
-    },
+    exportUnreadable,
   };
 }

@@ -25,7 +25,7 @@
 .reading-rail {
   position: sticky;
   top: calc(var(--header-height) + 14px);
-  max-height: calc(100dvh - var(--header-height) - var(--bar-height) - 28px);
+  max-height: calc(100dvh - var(--header-height) - var(--bar-space) - 28px);
   padding: var(--space-3) 10px 14px;
   overflow: auto;
   border-radius: var(--radius-l);
@@ -93,7 +93,7 @@
 .your-rules-page {
   display: flex;
   flex-direction: column;
-  height: calc(100dvh - var(--header-height) - var(--bar-height) - 28px);
+  height: calc(100dvh - var(--header-height) - var(--bar-space) - 28px);
 }
 
 .your-rules-page > * {

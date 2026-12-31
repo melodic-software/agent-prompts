@@ -1,7 +1,15 @@
 const isRecord = (value: unknown): value is Record<string, unknown> =>
   typeof value === "object" && value !== null && !Array.isArray(value);
 
-const idOf = (entry: unknown): unknown => (isRecord(entry) ? (entry.id ?? entry.slug) : entry);
+function idOf(entry: unknown): unknown {
+  if (Array.isArray(entry)) return undefined;
+  return isRecord(entry) ? (entry.id ?? entry.slug ?? entry.name) : entry;
+}
+
+function hasOwnIds(list: readonly unknown[]): boolean {
+  const ids = list.filter((entry) => typeof entry === "object").map(idOf);
+  return !ids.includes(undefined) && new Set(ids).size === ids.length;
+}
 
 const allKeys = (...records: readonly Record<string, unknown>[]): string[] =>
   Array.from(new Set(records.flatMap((record) => Object.keys(record))));
@@ -35,6 +43,7 @@ export function applyChange(from: unknown, to: unknown, onto: unknown): unknown 
   if (sameValue(from, to)) return onto;
   if (sameValue(from, onto)) return to;
   if (Array.isArray(from) && Array.isArray(to) && Array.isArray(onto)) {
+    if (![from, to, onto].every(hasOwnIds)) return to;
     const before = new Map(from.map((entry) => [idOf(entry), entry]));
     const after = new Map(to.map((entry) => [idOf(entry), entry]));
     const present = new Set(onto.map(idOf));

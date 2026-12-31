@@ -350,6 +350,8 @@ describe("agent-prompts CLI validation and exit codes", () => {
       ["vocab"],
       ["vocab", "api-design", "--format", "invalid"],
       ["vocab", "api-design", "--purpose", "invalid"],
+      ["vocab", "api-design", "--format", "checklist", "--purpose", "check"],
+      ["compose", "--explained"],
       ["vocab", "api-design", "--explained=yes"],
       ["vocab", "api-design", "--unknown"],
     ];

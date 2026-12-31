@@ -1,13 +1,15 @@
-import { useEffect, useMemo, useRef } from "react";
+import { useMemo, useRef } from "react";
 
 import { ScrollArea } from "../controls/ScrollArea.tsx";
 import { countWords } from "../domain/copyParts.ts";
 import { Icon } from "../look/Icon.tsx";
+import type { CopyStatus } from "../state/useCopies.ts";
+import { useMarkedText } from "./useMarkedText.ts";
 
 interface TextPanelProps {
   readonly text: string;
-  readonly note: string;
-  readonly isMarked: boolean;
+  readonly note: string | null;
+  readonly status: CopyStatus | null;
   readonly onClose: () => void;
 }
 
@@ -26,14 +28,10 @@ function toBlocks(text: string): readonly Block[] {
   });
 }
 
-export function TextPanel({ text, note, isMarked, onClose }: TextPanelProps) {
+export function TextPanel({ text, note, status, onClose }: TextPanelProps) {
   const ref = useRef<HTMLDivElement>(null);
   const blocks = useMemo(() => toBlocks(text), [text]);
-  useEffect(() => {
-    if (!isMarked || !ref.current) return;
-    ref.current.focus();
-    window.getSelection()?.selectAllChildren(ref.current);
-  }, [isMarked]);
+  useMarkedText(ref, status);
   return (
     <aside
       className="text-panel"
@@ -52,7 +50,7 @@ export function TextPanel({ text, note, isMarked, onClose }: TextPanelProps) {
         <button type="button" className="icon-button" aria-label="Close the text" onClick={onClose}>
           <Icon name="close" />
         </button>
-        <p>{note}</p>
+        {note === null ? null : <p>{note}</p>}
       </header>
       <ScrollArea ref={ref}>
         <pre>

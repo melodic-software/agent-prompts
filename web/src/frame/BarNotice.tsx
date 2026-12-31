@@ -5,7 +5,7 @@ import { changeAndFocus, MAIN_COPY, PAGE_TITLE } from "./focus.ts";
 
 export function BarNotice() {
   const app = useApp();
-  const { notice, cards, handleExportJson, retrySave, exportUnreadable } = app;
+  const { notice, cards, handleExportJson, retrySave, exportUnreadable, unreadable } = app;
   if (notice === "not-saved") {
     return (
       <p className="bar-notice" data-tone="danger">
@@ -24,9 +24,9 @@ export function BarNotice() {
     return (
       <p className="bar-notice" data-tone="danger">
         <Icon name="warn" />
-        <span>Your saved data could not be read. A copy of it is kept.</span>
+        <span>{unreadable}</span>
         <button type="button" className="text-button" onClick={exportUnreadable}>
-          Save that copy
+          Save it as a file
         </button>
       </p>
     );

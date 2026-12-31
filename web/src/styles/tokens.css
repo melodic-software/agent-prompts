@@ -28,6 +28,8 @@
 
   --header-height: 56px;
   --bar-height: 64px;
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --bar-space: calc(var(--bar-height) + var(--safe-bottom));
   --panel-width: 480px;
   --page-side: 28px;
 }

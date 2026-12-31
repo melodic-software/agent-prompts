@@ -544,6 +544,12 @@ a.copy-button {
   }
 }
 
+@media (pointer: coarse) {
+  :root :is(input, select, textarea):not(.search-field input) {
+    font-size: 1rem;
+  }
+}
+
 @media (forced-colors: active) {
   .tile {
     border: 1px solid CanvasText;

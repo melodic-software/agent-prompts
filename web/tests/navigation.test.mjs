@@ -114,7 +114,7 @@ describe("navigation", () => {
     for (const [address, element] of [
       ["#/rules/ROOT.md?section=purpose", "#purpose"],
       [`#/cards/${CARD_A}`, `[data-card="${CARD_A}"]`],
-      ["#/vocabulary/flows/web-application?stage=3", '[data-stage="3"]'],
+      ["#/vocabulary/flows/web-application?stage=3", "#stage-3"],
     ]) {
       browser.showElement(element);
       await browser.press(address);

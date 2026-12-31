@@ -23,6 +23,25 @@ describe("applyChange", () => {
     const from = { a: 1, gone: 2 };
     assert.deepEqual(applyChange(from, { a: 3 }, { ...from, b: 4 }), { a: 3, b: 4 });
   });
+
+  const field = (name, standard = "") => ({ name, default: standard });
+
+  test("fields are known by their name when both sides changed them", () => {
+    const from = [field("A"), field("B"), field("C")];
+    const onto = [field("A", "mine"), field("B"), field("C"), field("D")];
+    assert.deepEqual(applyChange(from, [field("A"), field("B", "new")], onto), [
+      field("A", "mine"),
+      field("B", "new"),
+      field("D"),
+    ]);
+  });
+
+  test("a list whose entries cannot be told apart is replaced as a whole", () => {
+    const to = [{ text: "a" }, { text: "b" }];
+    assert.deepEqual(applyChange([...to, { text: "c" }], to, [{ text: "x" }, { text: "y" }]), to);
+    const twins = [field("A", "1"), field("A", "2")];
+    assert.deepEqual(applyChange([field("A")], twins, [field("A", "3")]), twins);
+  });
 });
 
 test("keepIdentity reuses what is equal, also inside lists and records", () => {

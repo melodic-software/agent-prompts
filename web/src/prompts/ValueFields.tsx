@@ -1,6 +1,6 @@
 import type { FocusEvent } from "react";
 
-import { isPlaceholder } from "../domain/copyChoice.ts";
+import { isValueMissing, needsOwnWords } from "../domain/copyChoice.ts";
 import { readableName } from "../domain/copyParts.ts";
 import { getEffectiveParamValue } from "../domain/promptAssemblyRendering.ts";
 import type { ParamSpec, PromptItem } from "../domain/types.ts";
@@ -21,23 +21,26 @@ function needsField({ name, kind, options }: ParamSpec): boolean {
   );
 }
 
-function useValue(item: PromptItem, { name, default: preset }: ParamSpec) {
+function useValue(item: PromptItem, spec: ParamSpec) {
   const app = useApp();
-  const isNeeded = isPlaceholder(preset);
+  const { name, default: preset } = spec;
+  const isNeeded = needsOwnWords(spec);
   const inText = getEffectiveParamValue(item, name, app.copies.page.effective, app.paramValues);
-  const value = isPlaceholder(inText) ? "" : inText;
+  const value = isNeeded && inText === preset ? "" : inText;
   return {
     value,
     isNeeded,
-    isMissing: isNeeded && !value.trim(),
+    isMissing: isValueMissing(item, inText),
     isReplaced: value === preset || app.isCopiedValue(item.slug, name),
     change: (next: string) =>
-      app.setParam(item.slug, name, next === "" && isNeeded ? preset : next),
+      app.setParam(item.slug, name, next.trim() === "" && isNeeded ? preset : next),
   };
 }
 
-const isLongText = ({ kind, default: preset }: ParamSpec): boolean =>
-  kind === "textarea" || preset.length > LONG_TEXT;
+const isLongText = (spec: ParamSpec): boolean =>
+  spec.kind === "textarea" ||
+  spec.default.length > LONG_TEXT ||
+  (spec.kind === "text" && needsOwnWords(spec));
 
 function describeAllowed({ allowed, options }: ParamSpec): string {
   const words = allowed.replaceAll("`", "");
@@ -56,7 +59,7 @@ function TextField({ spec, own }: FieldProps) {
   const field = {
     id,
     value,
-    placeholder: isNeeded ? spec.default.trim().slice(1, -1) : undefined,
+    placeholder: (isNeeded && spec.default.trim().slice(1, -1)) || undefined,
     "aria-describedby": describeAllowed(spec) ? `${id}-hint` : undefined,
     onFocus: ({ target }: FocusEvent<HTMLInputElement | HTMLTextAreaElement>) => {
       if (isReplaced) target.select();

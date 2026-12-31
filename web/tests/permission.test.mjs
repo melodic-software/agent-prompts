@@ -4,9 +4,12 @@ import { describe, test } from "node:test";
 import taxonomy from "../../prompts/taxonomy.json" with { type: "json" };
 import { checkOutputModes } from "../scripts/output-modes.mjs";
 import { buildAssembledPrompt } from "../src/domain/assemble.ts";
+import { toParamSpec } from "../src/domain/classifyParam.ts";
 import { EMPTY_SESSION_OVERRIDES } from "../src/domain/effectiveSettings.ts";
+import { allowedPermissions, choosePermission } from "../src/domain/permission.ts";
 import { createDefaultUniversalProfile, createGeneralSessionItem } from "../src/domain/sources.ts";
-import { normalizeUniversalProfile } from "../src/state/storage.ts";
+import { buildLocalPromptItem } from "../src/state/backup.ts";
+import { normalizeLocalPrompts, normalizeUniversalProfile } from "../src/state/storage.ts";
 import { findPrompt, manifest } from "./support.mjs";
 
 const READING = ["read-only", "report-only", "plan-only", "diagnose-only"];
@@ -101,7 +104,11 @@ describe("what an agent may do", () => {
     const writing = deliveries(universal({ deliveryMode: "ask-before-commit" })).filter(
       ([, mode]) => mode !== "read-only",
     );
-    assert.equal(writing.length, items.length - 14);
+    const reading = items.filter(({ params }) =>
+      READING.includes(params.find(({ name }) => name === "OUTPUT_MODE")?.default),
+    );
+    assert.ok(reading.length > 0);
+    assert.equal(writing.length, items.length - reading.length);
     assert.ok(writing.every(([, mode]) => mode === "ask-before-commit"));
   });
 
@@ -116,6 +123,63 @@ describe("what an agent may do", () => {
     const chosen = reload(universal({ deliveryMode: "ask-before-merge" }));
     assert.equal(deliveryOf(chosen), "ask-before-merge");
     assert.equal(deliveryOf(reload(normalizeUniversalProfile(chosen))), "ask-before-merge");
+  });
+});
+
+describe("an own copy of a prompt", () => {
+  const copyOf = (source) =>
+    buildLocalPromptItem(
+      {
+        existingSlug: null,
+        from: source.slug,
+        title: source.title,
+        summary: "",
+        category: "Own",
+        slot: source.slot,
+        body: source.promptMd ?? source.verbatimMd,
+      },
+      source,
+    );
+  const reloaded = (item) => {
+    const params = item.params.map(({ name, default: standard, allowed }) => ({
+      name,
+      default: standard,
+      allowed,
+      kind: "text",
+      options: [],
+      presets: [],
+    }));
+    return normalizeLocalPrompts(JSON.parse(JSON.stringify([{ ...item, params }])))[0];
+  };
+
+  test("may change what its source may change, also when an older build saved it", () => {
+    const source = findPrompt("audit-dependencies");
+    for (const item of [copyOf(source), reloaded(copyOf(source))]) {
+      assert.deepEqual(allowedPermissions(item), allowedPermissions(source));
+      const { deliveryMode, outputMode } = choosePermission(
+        item,
+        universal(),
+        "ask-before-merge",
+        {},
+      );
+      const values = { OUTPUT_MODE: outputMode };
+      const { text, effective } = assemble(item, { values, overrides: { deliveryMode } });
+      assert.equal(effective.deliveryMode, "ask-before-merge");
+      assert.deepEqual(new Set(valuesIn(text, "OUTPUT_MODE")), new Set(["apply"]));
+    }
+  });
+
+  test("has the fields of its source, and every shipped field is known by its written form", () => {
+    for (const source of manifest.prompts.filter(({ kind }) => kind === "task")) {
+      assert.deepEqual(source.params.map(toParamSpec), source.params);
+      const copy = copyOf(source);
+      const known = new Set(copy.params.map(({ name }) => name));
+      assert.deepEqual(
+        copy.params,
+        source.params.filter(({ name }) => known.has(name)),
+      );
+      assert.deepEqual(reloaded(copy).params, copy.params);
+    }
   });
 });
 

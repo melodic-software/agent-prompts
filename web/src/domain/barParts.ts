@@ -78,10 +78,12 @@ const BAR_PARTS: ForEachPart<readonly BarPart[]> = {
   setting: ({ name, words }) => [bar(`setting:${name}`, words, { kind: "reset-setting", name })],
   profile: plain,
   "left-on-page": plain,
-  overrides: (part) =>
-    part.included
-      ? []
-      : [bar("overrides", describePart(part), { kind: "profile-rules-on" }, "warn")],
+  overrides: (part) => {
+    if (part.included) return [];
+    return part.canInclude
+      ? [bar("overrides", describePart(part), { kind: "profile-rules-on" }, "warn")]
+      : [bar("overrides", describePart(part), null, "muted")];
+  },
   "own-rules": (part) =>
     part.included
       ? [bar("own-rules", describePart(part), { kind: "rules-off" })]
@@ -114,7 +116,7 @@ interface ShortPart {
 }
 
 const isLeftOut = (part: CopyPart): boolean =>
-  (part.kind === "own-rules" || part.kind === "overrides") && !part.included;
+  (part.kind === "own-rules" && !part.included) || (part.kind === "overrides" && part.canInclude);
 
 function toShortPart(part: CopyPart): ShortPart {
   const place = PHONE_ORDER.indexOf(isLeftOut(part) ? "rules-left-out" : part.kind);

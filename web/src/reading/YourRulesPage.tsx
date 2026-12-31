@@ -17,11 +17,16 @@ const LEAD =
 const EXAMPLE = "- Tell me first what you will do.\n- Give each agent its own worktree.";
 const LONG_ENOUGH = 40;
 
-function findNewText(before: string, after: string): string | null {
+interface Pasted {
+  readonly whole: string;
+  readonly added: string;
+}
+
+function findPasted(before: string, after: string): Pasted | null {
   const old = before.trim();
   if (old.length < LONG_ENOUGH || !after.includes(old)) return null;
   const added = after.replace(old, () => "").trim();
-  return added.length >= old.length / 2 ? added : null;
+  return added.length >= old.length / 2 ? { whole: after, added } : null;
 }
 
 export function YourRulesPage() {
@@ -29,7 +34,7 @@ export function YourRulesPage() {
   const isBeside = useSectionsBeside();
   const { route, cards, saving, activeProfile, handleExportJson, openWindow } = useApp();
   const { temporaryRules: text, setTemporaryRules, ownRules } = cards;
-  const [newText, setNewText] = useState<string | null>(null);
+  const [pasted, setPasted] = useState<Pasted | null>(null);
   const { lines, included, setIncluded } = ownRules;
   const profileLines = activeProfile.builtin ? 0 : countLines(activeProfile.body);
   const saved =
@@ -53,17 +58,14 @@ export function YourRulesPage() {
               Save backup
             </button>
           </div>
-          {newText ? (
+          {pasted?.whole === text ? (
             <p className="page-note">
               <Icon name="warn" />
               The field holds the old and the new text.{" "}
               <button
                 type="button"
                 className="text-button"
-                onClick={() => {
-                  ownRules.keepOnly(newText);
-                  setNewText(null);
-                }}
+                onClick={() => ownRules.keepOnly(pasted.added)}
               >
                 Keep only the new one
               </button>
@@ -76,7 +78,7 @@ export function YourRulesPage() {
             value={text}
             placeholder={EXAMPLE}
             onChange={({ target }) => {
-              setNewText(findNewText(text, target.value));
+              setPasted(findPasted(text, target.value));
               setTemporaryRules(target.value);
             }}
           />

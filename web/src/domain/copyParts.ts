@@ -39,7 +39,7 @@ export type CopyPart =
   | { readonly kind: "document"; readonly title: string }
   | { readonly kind: "setting"; readonly name: keyof PromptSettings; readonly words: string }
   | { readonly kind: "profile"; readonly name: string }
-  | { readonly kind: "overrides"; readonly included: boolean }
+  | { readonly kind: "overrides"; readonly included: boolean; readonly canInclude: boolean }
   | { readonly kind: "left-on-page"; readonly what: readonly string[] }
   | { readonly kind: "own-rules"; readonly included: boolean; readonly lines: number };
 
@@ -134,8 +134,10 @@ const WORDS: ForEachPart<string, [short: boolean]> = {
   document: ({ title }) => title,
   setting: ({ words }) => words,
   profile: ({ name }) => `Profile ${name}`,
-  overrides: ({ included }) =>
-    included ? "rules of the profile" : "Rules of the profile left out",
+  overrides: ({ included, canInclude }) => {
+    if (included) return "rules of the profile";
+    return canInclude ? "Rules of the profile left out" : "This form has no rules of the profile";
+  },
   "left-on-page": ({ what }) => `left on its page: ${what.join(", ")}`,
   "own-rules": ({ included, lines }, short) => {
     if (!included) return "Your rules left out";

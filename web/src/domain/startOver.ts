@@ -26,6 +26,30 @@ function countValues(paramValues: TabState["paramValues"], prompts: readonly Pro
   return { values, hasTask };
 }
 
+type Named = Exclude<keyof typeof CLEARED, "copiedValues" | "ownRulesOn">;
+type NameWords = (tab: TabState, prompts: readonly PromptItem[]) => readonly (string | false)[];
+
+const NAMES: Readonly<Record<Named, NameWords>> = {
+  cardSlugs: ({ cardSlugs }) => [cardSlugs.length > 0 && pluralizeCards(cardSlugs.length)],
+  attachedVocabs: ({ attachedVocabs: lists }) => [
+    lists !== null && (lists.length > 0 ? pluralizeLists(lists.length) : "the choice of lists"),
+  ],
+  tickedTerms: ({ tickedTerms }) => [Object.keys(tickedTerms).length > 0 && "the ticked terms"],
+  flowModifiers: ({ flowModifiers }) => [
+    Object.values(flowModifiers).some((ids) => ids.length > 0) && "the lists added to flows",
+  ],
+  paramValues: ({ paramValues }, prompts) => {
+    const { values, hasTask } = countValues(paramValues, prompts);
+    return [hasTask && "the task", values > 0 && `${values} value${values === 1 ? "" : "s"}`];
+  },
+  promptSettings: ({ promptSettings }) => {
+    const changed = Object.values(promptSettings).filter(
+      (setting) => describeOverrides(setting).length > 0,
+    ).length;
+    return [changed > 0 && `the settings of ${changed} prompt${changed === 1 ? "" : "s"}`];
+  },
+};
+
 function joinWords(words: readonly string[]): string {
   const [last = "", ...others] = [...words].reverse();
   return others.length > 0 ? `${others.reverse().join(", ")} and ${last}` : last;
@@ -35,20 +59,10 @@ export function planStartOver(
   tab: TabState,
   prompts: readonly PromptItem[],
 ): { readonly label: string; readonly cleared: typeof CLEARED } | null {
-  const { cardSlugs, attachedVocabs, tickedTerms, promptSettings, paramValues, ownRulesOn } = tab;
-  const { values, hasTask } = countValues(paramValues, prompts);
-  const settings = Object.values(promptSettings).filter(
-    (setting) => describeOverrides(setting).length > 0,
-  ).length;
-  const lists = attachedVocabs?.length ?? 0;
-  const words = [
-    cardSlugs.length > 0 && pluralizeCards(cardSlugs.length),
-    attachedVocabs !== null && (lists > 0 ? pluralizeLists(lists) : "the choice of lists"),
-    Object.keys(tickedTerms).length > 0 && "the ticked terms",
-    hasTask && "the task",
-    values > 0 && `${values} value${values === 1 ? "" : "s"}`,
-    settings > 0 && `the settings of ${settings} prompt${settings === 1 ? "" : "s"}`,
-  ].filter((word) => word !== false);
+  const { ownRulesOn } = tab;
+  const words = Object.values(NAMES)
+    .flatMap((name) => name(tab, prompts))
+    .filter((word) => word !== false);
   if (words.length === 0 && ownRulesOn) return null;
   const cleared = words.length > 0 ? `${joinWords(words)} cleared` : "";
   const rules = ownRulesOn ? "" : "your rules are on again";

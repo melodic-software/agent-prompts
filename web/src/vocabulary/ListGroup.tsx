@@ -4,6 +4,7 @@ import { Icon } from "../look/Icon.tsx";
 import type { Look } from "../look/look.ts";
 
 interface ListGroupProps {
+  readonly id?: string;
   readonly hue: Look["hue"];
   readonly icon?: Look["icon"];
   readonly name?: string | undefined;
@@ -11,9 +12,9 @@ interface ListGroupProps {
   readonly children: ReactNode;
 }
 
-export function ListGroup({ hue, icon, name, tools, children }: ListGroupProps) {
+export function ListGroup({ id, hue, icon, name, tools, children }: ListGroupProps) {
   return (
-    <section className="list-group" data-hue={hue}>
+    <section id={id} className="list-group" data-hue={hue}>
       {name ? (
         <header>
           {icon ? <Icon name={icon} /> : null}

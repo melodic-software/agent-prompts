@@ -11,6 +11,14 @@ import type { Session } from "./useWork.ts";
 
 const QUIET = { isQuiet: true };
 
+export const withSaved = <T extends { readonly slug: string }>(
+  items: readonly T[],
+  saved: T,
+): readonly T[] =>
+  items.some(({ slug }) => slug === saved.slug)
+    ? items.map((item) => (item.slug === saved.slug ? saved : item))
+    : [...items, saved];
+
 interface ListsOptions {
   readonly session: Session;
   readonly profile: Profile;
@@ -109,11 +117,7 @@ export function useVocabularyState({ manifest, session, say }: Options) {
   function saveLocalVocab(input: OwnListInput): string {
     const doc = buildLocalVocabDoc(input);
     store.step(`Saved “${doc.title}”`, () =>
-      store.set("localVocabs", (prev) =>
-        input.existingSlug
-          ? prev.map((item) => (item.slug === doc.slug ? doc : item))
-          : [...prev, doc],
-      ),
+      store.set("localVocabs", (prev) => withSaved(prev, doc)),
     );
     return doc.slug;
   }

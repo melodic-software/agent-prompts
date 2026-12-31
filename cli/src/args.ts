@@ -148,7 +148,7 @@ function parseCardArgs(argv: readonly string[], initialShared: SharedOptionsStat
 
 interface MutableVocabState extends SharedOptionsState {
   format: ListFormat;
-  purpose: string;
+  purpose: string | null;
   explained: boolean;
   refPin: RefPin;
 }
@@ -164,7 +164,7 @@ function applyVocabOption(
     const value = consumeOptionValue(cursor, flag, inlineValue);
     if (!isVocabFormat(value)) {
       throw usageError(
-        `Invalid ${FLAGS.FORMAT} value "${value}". Expected one of: ${VOCAB_FORMATS.join(", ")}.`,
+        `Invalid ${FLAGS.FORMAT} value "${value}". Expected one of: ${VOCAB_FORMATS.join(", ")}. ${FLAGS.PURPOSE} says what the agent should do with the terms.`,
       );
     }
     state.format = value;
@@ -195,7 +195,7 @@ function applyVocabOption(
 function parseVocabArgs(argv: readonly string[], initialShared: SharedOptionsState): ParsedCommand {
   const state: MutableVocabState = {
     format: DEFAULT_VOCAB_FORMAT,
-    purpose: DEFAULT_VOCAB_PURPOSE,
+    purpose: null,
     explained: false,
     refPin: DEFAULT_REF_PIN,
     ...initialShared,
@@ -213,7 +213,10 @@ function parseVocabArgs(argv: readonly string[], initialShared: SharedOptionsSta
   }
 
   if (slugs.length === 0) throw usageError("Command vocab requires at least one <slug>.");
-  return { command: "vocab", slugs, ...state };
+  if (state.format === "checklist" && state.purpose !== null) {
+    throw usageError(`A checklist holds no words to an agent: leave out ${FLAGS.PURPOSE}.`);
+  }
+  return { command: "vocab", slugs, ...state, purpose: state.purpose ?? DEFAULT_VOCAB_PURPOSE };
 }
 
 export function parseCliArgs(argv: readonly string[]): ParsedCommand {

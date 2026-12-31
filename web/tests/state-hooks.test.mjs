@@ -430,6 +430,71 @@ describe("the state of the page", () => {
     assert.equal(reloaded.current.lastBackup.changedSince, true);
   });
 
+  test("a reload alone does not count as a change since the last backup", async (t) => {
+    t.mock.method(URL, "createObjectURL", () => "blob:x");
+    t.mock.method(URL, "revokeObjectURL", () => {});
+    fakes.document.createElement = () => ({ click() {} });
+    t.after(() => delete fakes.document.createElement);
+    const tab = await openTab();
+    await act(() => {
+      tab.current.saveProfile(createNewProfile());
+      tab.current.saveLocalPrompt(OWN_PROMPT);
+      const list = tab.current.vocab.saveLocalVocab(OWN_LIST);
+      tab.current.vocab.saveCustomPreset("Pack", [FIRST, list]);
+      tab.current.cards.setTemporaryRules("- mine");
+    });
+    await act(() => tab.current.handleExportJson());
+    const reloaded = await reloadTab();
+    assert.equal(reloaded.current.customProfiles.length, 1);
+    assert.equal(reloaded.current.lastBackup.changedSince, false);
+  });
+
+  test("unreadable data is saved to a file also when no copy of it could be kept", async (t) => {
+    const { setItem } = fakes.localStorage;
+    const copyKey = "agent_prompts_state_v1_unreadable";
+    setItem("agent_prompts_state_v1", "{broken now");
+    setItem(copyKey, "{broken long ago");
+    fakes.localStorage.setItem = (key, value) => {
+      if (key === copyKey) throw new Error("full");
+      setItem(key, value);
+    };
+    fakes.document.createElement = () => ({ click() {} });
+    t.after(() => {
+      fakes.localStorage.setItem = setItem;
+      delete fakes.document.createElement;
+    });
+    const blobs = [];
+    t.mock.method(URL, "createObjectURL", (blob) => {
+      blobs.push(blob);
+      return "blob:x";
+    });
+    t.mock.method(URL, "revokeObjectURL", () => {});
+    const tab = await openTab();
+    await act(() => tab.current.exportUnreadable());
+    assert.equal(await blobs[0].text(), "{broken now");
+    assert.equal(tab.current.notice, null);
+  });
+
+  test("unreadable data that is gone is not reported as saved", async (t) => {
+    fakes.localStorage.setItem("agent_prompts_state_v1", "{broken");
+    const createUrl = t.mock.method(URL, "createObjectURL", () => "blob:x");
+    const tab = await openTab();
+    fakes.localStorage.clear();
+    await act(() => tab.current.exportUnreadable());
+    assert.equal(createUrl.mock.callCount(), 0);
+    assert.equal(tab.current.notice, "unreadable");
+    assert.match(saidBy(tab), /no longer in this browser/);
+  });
+
+  test("a change of the theme sets no class that no style sheet knows", async (t) => {
+    const { classList, dataset } = fakes.document.documentElement;
+    const add = t.mock.method(classList, "add");
+    const tab = await openTab();
+    await act(() => tab.current.setThemeMode("dark"));
+    assert.equal(dataset.theme, "dark");
+    assert.equal(add.mock.callCount(), 0);
+  });
+
   test("the look and the search key are kept in this browser", async () => {
     const tab = await openTab();
     assert.equal(tab.current.slashOpensSearch, true);
