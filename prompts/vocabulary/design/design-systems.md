@@ -17,6 +17,7 @@
 
 ## Component Architecture
 
+- Component vs. pattern (one reusable element, such as a button, vs. a reusable combination that solves a common task, such as logging in)
 - Multi-tier component taxonomy (foundations → headless/styled primitives → domain recipes and product sub-systems)
 - Atomic Design hierarchy (atoms, molecules, organisms, templates, pages)
 - Component anatomy specification (explicit named structural parts and sub-elements aligned with WAI-ARIA patterns)
@@ -38,6 +39,7 @@
 
 ## System Governance
 
+- Design system vs. component library (shared decisions, foundations, and guidance plus the parts vs. only the reusable parts)
 - Governance topology models (centralized core team vs. federated contributor guild vs. hybrid core-plus-federated)
 - Multi-brand and white-label token isolation (separating brand-mutable surface tokens from structurally invariant layout and accessibility tokens)
 - Design-to-code parity contracts (1:1 naming, variant APIs, and token bindings across design libraries and code)

@@ -15,6 +15,7 @@
 
 ## Grid Systems
 
+- Fluid vs. fixed vs. hybrid grid (columns stretch, so items grow, vs. boxes keep their size and wrap, so more fit, vs. only one dimension stretches)
 - Column grid
 - Modular grid
 - Manuscript grid
@@ -23,6 +24,7 @@
 - Baseline grid (cross-column horizontal alignment)
 - Bento grid (asymmetric multi-span card matrix)
 - Margins, gutters, flowlines, hanglines, and spatial zones
+- Key line in layout (a vertical or horizontal line on which several objects align; not the keyline shapes of an icon grid)
 - Subgrid nested-track alignment
 - Masonry / single-axis lane packing (waterfall track packing)
 - Full-bleed breakout grid tracks (edge-to-edge rails inside constrained columns)
@@ -35,6 +37,7 @@
 - Container-aware responsiveness
 - Container query units and scroll-state queries (container-relative sizing; stuck, snapped, and overflowing states)
 - Responsive breakpoint ladders
+- Window size classes (a few named size ranges, such as compact, medium, and expanded, decide the layout instead of device names)
 - Mobile-first vs. desktop-dense ergonomics
 - Thumb-zone reach framing (bottom-anchored primary actions on handhelds)
 - Adaptive navigation transformations
@@ -50,6 +53,7 @@
 
 ## Multi-Surface Patterns
 
+- UI shell (the shared frame of header, side navigation, and panels that stays in place while the content changes)
 - Compact, comfortable, and spacious density modes
 - List–detail / master–detail layout
 - Split-pane layout
@@ -57,4 +61,5 @@
 - Fixed vs. intrinsic table column sizing
 - Sticky headers and pinned lead columns
 - Progressive column priority (responsive table stacking/folding)
+- Feed layout vs. feed pattern (equal items in a grid that gains columns with width vs. a list that loads more articles as the reader scrolls)
 - Horizontal-overflow containment

@@ -42,6 +42,8 @@
 - Semantic foreground–background pairing contracts (verified ink-on-surface pairs)
 - Automatic contrast-paired ink selection (choosing highest-contrast foreground against dynamic backgrounds)
 - Relative channel derivation (computing hover, subtle-surface, and border steps from base L/C/H channels)
+- Dynamic color (the palette is made from the user's wallpaper or color choice; decide which brand and status colors must not follow)
+- Color harmonization (a fixed color shifts its hue slightly toward the theme color, so it fits but stays recognizable)
 - Interactive state ramps (rest, hover, active, selected, visited, and focus-ring tokens)
 - Border contrast tiers (structural hairline vs. 3:1 interactive control boundaries)
 - Feedback and status semantics (success, warning, danger, info)

@@ -2,11 +2,11 @@
 
 Full-stack interactive web products, SaaS applications, dashboards, and marketplaces moving from opportunity discovery and cheap throwaway wireframes to production reliability.
 
-- **Modifier `Visual Craft` (Stages 1, 3):** [visual-hierarchy](../design/visual-hierarchy.md), [typography](../design/typography.md), [color-design](../design/color-design.md), [iconography](../design/iconography.md), [motion](../design/motion.md), [design-systems](../design/design-systems.md)
+- **Modifier `Visual Craft` (Stages 1, 3):** [visual-hierarchy](../design/visual-hierarchy.md), [typography](../design/typography.md), [color-design](../design/color-design.md), [iconography](../design/iconography.md), [interface-imagery](../design/interface-imagery.md), [motion](../design/motion.md), [design-systems](../design/design-systems.md)
 - **Modifier `AI Features` (Stages 2, 3, 4):** [ai-interaction-design](../ux/ai-interaction-design.md), [agent-engineering](../ai/agent-engineering.md), [ai-reliability](../ai/ai-reliability.md), [ai-security](../ai/ai-security.md), [ai-evals](../ai/ai-evals.md)
 - **Modifier `Browser Performance` (Stages 2, 3):** [browser-internals](../engineering/browser-internals.md), [web-performance](../engineering/web-performance.md), [runtime-performance](../systems/runtime-performance.md)
 - **Modifier `Growth Telemetry` (Stages 0, 5):** [experimentation](../product/experimentation.md), [retention-mechanics](../product/retention-mechanics.md), [gamification](../product/gamification.md), [copywriting](../ux/copywriting.md), [marketing](../product/marketing.md)
-- **Modifier `Data Visualizations` (Stages 2, 3):** [data-visualization](../design/data-visualization.md), [analytics-modeling](../data/analytics-modeling.md), [information-retrieval](../data/information-retrieval.md)
+- **Modifier `Data Visualizations` (Stages 2, 3):** [data-visualization](../design/data-visualization.md), [dense-interfaces](../design/dense-interfaces.md), [analytics-modeling](../data/analytics-modeling.md), [information-retrieval](../data/information-retrieval.md)
 - **Modifier `Security Operations` (Stages 4, 5):** [security-operations](../security/security-operations.md), [supply-chain-security](../security/supply-chain-security.md), [adversarial-testing](../quality/adversarial-testing.md)
 - **Modifier `Production Readiness` (Stages 4, 5):** [performance-testing](../quality/performance-testing.md), [incident-management](../operations/incident-management.md)
 - **Modifier `Offline Sync` (Stages 1, 2, 3):** [local-first-sync](../systems/local-first-sync.md), [distributed-systems](../systems/distributed-systems.md), [cryptography](../security/cryptography.md)

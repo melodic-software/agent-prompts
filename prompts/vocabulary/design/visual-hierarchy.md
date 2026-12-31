@@ -62,12 +62,18 @@
 
 ## Surface Layering
 
+- Interface chrome vs. content (the bars, menus, and controls around the edge vs. what the user came for; not the browser of that name)
 - Border vs. shadow separation
 - Layered elevation shadows (several soft, faint shadows stacked under one card or flat figure lift it off the page; higher things get wider, softer ones)
+- Key shadow vs. ambient shadow (sharp and offset, it draws the edge vs. soft and spread out, it shows distance; elevated surfaces often use both)
 - Inset top highlights (specular upper-edge rim for raised surfaces)
 - Elevation plane hierarchy (base, raised, floating, and modal scrim tiers)
+- Sunken surface / well (a backdrop one step below the page that holds other things, such as a board column full of cards)
+- Tonal layering (nested areas differ by background tone alone, without a shadow; in dark themes each added layer is usually one step lighter)
 - Dividers vs. whitespace separation
 - Progressive edge-fade scrims (masked scroll gradients softening clipped overflow edges)
+- Overflow shadow / scroll shadow (a shadow along the edge where content is cut off, showing that more can be scrolled into view)
 - Backdrop translucency attenuation (blur and luminance dimming separating floating chrome from scrolling content)
 - Isolated group / group isolation (layers in a group blend only with each other, so a blend mode inside never mixes with the page or picture below; CSS `isolation: isolate`)
 - Anchored contextual elevation (binding floating layers spatially to invoking triggers)
+- Beak (the small triangle that ties a floating callout or popover to the thing it belongs to)

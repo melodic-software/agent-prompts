@@ -48,8 +48,19 @@
 - Value-change transitions (rolling tabular digits, cross-fading counters, restrained increment pulse)
 - Rubber-banding and boundary resistance (overscroll elasticity)
 - Tactile press feedback (scale on tap)
+- Scroll-triggered vs. scroll-driven animation (passing a point starts a normal timed animation vs. the scroll position itself moves it)
 - Scroll-progress vs. view-progress timelines (container scroll offset vs. element viewport entry, cover, and exit ranges)
 - Restrained parallax
+- Scrollytelling (a story or chart changes step by step as the reader scrolls; plan the small-screen version from the start)
+- Scrolljacking / scroll hijacking (the page changes the speed or direction of scrolling; it can disorient, so it needs a strong reason)
+
+## Small Animations
+
+- Pulse vs. breathe (only the opacity rises and falls vs. opacity and size together; both say that something is still going on)
+- Bounce vs. wiggle (one springy hop confirms an action vs. a short move to and fro points at something people might overlook)
+- Shimmer (a band of light crosses gray placeholder shapes while content loads)
+- Ripple in interfaces (a see-through layer spreads over a control on press; it belongs to the look of Material Design)
+- Marquee / ticker (text or logos run sideways without end; stop it for reduced motion; not the marquee that selects objects)
 
 ## Compositing Performance
 
