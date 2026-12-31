@@ -1,13 +1,27 @@
 import assert from "node:assert/strict";
 import { describe, test } from "node:test";
 
+import { renderToStaticMarkup } from "react-dom/server";
+
 import { parseVocabSections } from "../src/domain/vocabSections.ts";
 import { resolveFlowStageSlugs } from "../src/domain/vocabulary.ts";
+import { stageLook } from "../src/look/look.ts";
 import { chooseLists, otherListCopies } from "../src/vocabulary/listCopies.ts";
 import { setupPages } from "./page-harness.mjs";
 import { findVocab, manifest } from "./support.mjs";
 
 const { open } = setupPages();
+
+const partsOf = (html, pattern) => [...html.matchAll(pattern)].map(([, part]) => part);
+const groupsIn = (html) =>
+  [...html.matchAll(/<section class="list-group" data-hue="([^"]*)">(.*?)<\/section>/gs)].map(
+    ([, hue, inside]) => ({
+      hue,
+      name: partsOf(inside, /<h2>(.*?)<\/h2>/gs)[0],
+      lists: partsOf(inside, /<a class="row-name"[^>]*>(.*?)<\/a>/gs),
+      inside,
+    }),
+  );
 
 const stage = { order: 1, name: "Shape", slugs: ["layout"] };
 const flow = {
@@ -61,5 +75,70 @@ describe("the pages of Vocabulary", () => {
     const [term] = parseVocabSections(content)[0].items;
     await page.change(({ lists }) => lists.setTicks(slug, [term.id]));
     assert.match(page.bar(), /Copy 1 term/);
+  });
+
+  test("a domain shows each list once, A to Z inside its group, with its count of terms", async () => {
+    for (const { slug } of manifest.vocabDomains) {
+      const docs = manifest.vocabularies.filter(({ domainSlug }) => domainSlug === slug);
+      const names = [...new Set(docs.map(({ subGroup }) => subGroup))];
+      const groups = groupsIn((await open(`#/vocabulary/${slug}`)).html()).slice(0, names.length);
+      assert.deepEqual(
+        groups.map(({ name }) => name),
+        names.length > 1 ? names.map((name) => renderToStaticMarkup(name)) : [undefined],
+      );
+      groups.forEach(({ lists, inside }, index) => {
+        const inGroup = docs.filter(({ subGroup }) => subGroup === names[index]);
+        const titles = inGroup.map(({ title }) => title);
+        assert.deepEqual(
+          lists,
+          titles
+            .sort((a, b) => a.localeCompare(b, "en"))
+            .map((title) => renderToStaticMarkup(title)),
+        );
+        for (const { termCount } of inGroup) assert.ok(inside.includes(`>${termCount} term`));
+      });
+    }
+  });
+
+  test("a list that is on is marked in its row", async () => {
+    const { domainSlug, slug, title } = findVocab("usability");
+    const page = await open(`#/vocabulary/${domainSlug}`);
+    const rowsOn = () => page.html().match(/<div class="row" data-on="true"/g)?.length ?? 0;
+    assert.equal(rowsOn(), 0, `${title} is off at the start`);
+    await page.change(({ lists }) => lists.setOn([slug], true));
+    assert.equal(rowsOn(), 1);
+  });
+
+  test("a flow shows its stages in order, each with its color, goal, end and lists", async () => {
+    for (const { id, stages } of manifest.vocabFlows) {
+      const groups = groupsIn((await open(`#/vocabulary/flows/${id}`)).html());
+      assert.deepEqual(
+        groups.map(({ name }) => name),
+        stages.map(({ order, name }) => renderToStaticMarkup(`${order} ${name}`)),
+      );
+      assert.deepEqual(
+        groups.map(({ hue }) => hue),
+        stages.map(({ order }) => stageLook(order).hue),
+      );
+      groups.forEach(({ lists, inside }, index) => {
+        const { goal, exitGate, slugs } = stages[index];
+        assert.ok(inside.includes(renderToStaticMarkup(goal)));
+        assert.ok(inside.includes(`Done when:</strong> ${renderToStaticMarkup(exitGate)}`));
+        assert.equal(lists.length, slugs.length);
+      });
+    }
+  });
+
+  test("the page of all flows names every stage of every flow", async () => {
+    const names = partsOf(
+      (await open("#/vocabulary/flows")).html(),
+      /<li data-hue="[^"]*"><span class="stop">.*?<\/span>(.*?)<\/li>/gs,
+    );
+    assert.deepEqual(
+      names,
+      manifest.vocabFlows.flatMap(({ stages }) =>
+        stages.map(({ name }) => renderToStaticMarkup(name)),
+      ),
+    );
   });
 });
