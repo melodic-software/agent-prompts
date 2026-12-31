@@ -54,7 +54,7 @@
 - Join strategies (nested loop, hash join, sort-merge join)
 - Query batching and N+1 query elimination
 - Set-based operations and selective projection
-- Keyset / cursor-based pagination vs. offset pagination
+- Keyset pagination / seek method vs. offset pagination (filter for rows after the last one seen vs. skip a row count, slower the further in)
 - Streaming and chunking
 - Connection pooling and prepared statements
 - Materialized views

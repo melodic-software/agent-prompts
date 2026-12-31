@@ -6,7 +6,7 @@
 
 * {
   scrollbar-width: thin;
-  scrollbar-color: var(--ink-faint) transparent;
+  scrollbar-color: var(--ink-muted) transparent;
 }
 
 html {
@@ -81,7 +81,7 @@ fieldset {
 }
 
 a {
-  color: var(--accent);
+  color: var(--solid);
   text-decoration: none;
 }
 
@@ -137,7 +137,7 @@ small,
 }
 
 :focus-visible {
-  outline: 2px solid var(--accent);
+  outline: 2px solid var(--solid);
   outline-offset: 2px;
   border-radius: var(--radius-s);
 }
@@ -152,9 +152,31 @@ small,
   flex: none;
   fill: none;
   stroke: currentcolor;
-  stroke-width: 1.8;
+  stroke-width: 2;
   stroke-linecap: round;
   stroke-linejoin: round;
+}
+
+.icon .tone {
+  fill: currentcolor;
+  fill-opacity: 0.22;
+}
+
+.cluster {
+  display: inline-flex;
+  flex: none;
+  flex-wrap: wrap;
+  gap: 2px;
+  align-content: center;
+  justify-content: center;
+  width: 22px;
+}
+
+.cluster span {
+  width: 6px;
+  height: 6px;
+  border-radius: 2px;
+  background: var(--edge);
 }
 
 input:not([type]),
@@ -164,9 +186,9 @@ select {
   width: 100%;
   min-height: 34px;
   padding: 6px 10px;
-  border: 1px solid var(--line-control);
+  border: 1px solid var(--control);
   border-radius: var(--radius-s);
-  background: var(--surface);
+  background: var(--panel);
 }
 
 textarea {
@@ -185,7 +207,7 @@ input:is([type="checkbox"], [type="radio"]) {
   height: 16px;
   margin: 0;
   flex: none;
-  accent-color: var(--accent);
+  accent-color: var(--solid);
 }
 
 .button {
@@ -195,30 +217,30 @@ input:is([type="checkbox"], [type="radio"]) {
   gap: var(--space-2);
   min-height: 34px;
   padding: 0 var(--space-4);
-  border: 1px solid var(--line-control);
+  border: 1px solid var(--control);
   border-radius: var(--radius-s);
-  background: var(--surface);
+  background: var(--panel);
   font-weight: 600;
   white-space: nowrap;
 }
 
 .button:hover {
-  background: var(--hover);
+  background: var(--t2);
 }
 
 .button-main {
   min-height: 40px;
   border-color: transparent;
-  background: var(--accent);
-  color: var(--on-accent);
+  background: var(--action);
+  color: var(--on-action);
 }
 
 .button-main:hover {
-  background: var(--accent-hover);
+  background: var(--action-hover);
 }
 
 .button-main:disabled {
-  background: var(--hover);
+  background: var(--t2);
   color: var(--ink-muted);
 }
 
@@ -230,7 +252,7 @@ input:is([type="checkbox"], [type="radio"]) {
   padding: 0;
   border: 0;
   background: none;
-  color: var(--accent);
+  color: var(--solid);
   font-weight: 400;
   text-align: start;
 }
@@ -249,11 +271,11 @@ input:is([type="checkbox"], [type="radio"]) {
   border: 0;
   border-radius: var(--radius-s);
   background: none;
-  color: var(--ink-faint);
+  color: var(--ink-muted);
 }
 
 .icon-button:hover {
-  background: var(--hover);
+  background: var(--t2);
   color: var(--ink);
 }
 
@@ -269,7 +291,7 @@ input:is([type="checkbox"], [type="radio"]) {
   border: 0;
   border-radius: var(--radius-s);
   background: none;
-  color: var(--accent);
+  color: var(--solid);
   font-size: var(--text-s);
 }
 
@@ -278,7 +300,7 @@ a.copy-button {
 }
 
 .copy-button:hover {
-  background: var(--hover);
+  background: var(--t2);
 }
 
 .copy-button .icon {
@@ -298,7 +320,7 @@ a.copy-button {
   position: relative;
   width: 30px;
   height: 18px;
-  border: 1.5px solid var(--ink-faint);
+  border: 1.5px solid var(--ink-muted);
   border-radius: 9px;
   appearance: none;
   background: transparent;
@@ -313,7 +335,7 @@ a.copy-button {
   width: 10px;
   height: 10px;
   border-radius: 50%;
-  background: var(--ink-faint);
+  background: var(--ink-muted);
 }
 
 @media (prefers-reduced-motion: no-preference) {
@@ -323,12 +345,12 @@ a.copy-button {
 }
 
 .switch:checked {
-  border-color: var(--accent);
-  background: var(--accent);
+  border-color: var(--solid);
+  background: var(--solid);
 }
 
 .switch:checked::after {
-  background: var(--on-accent);
+  background: var(--on-solid);
   transform: translateX(12px);
 }
 
@@ -366,7 +388,7 @@ a.row-name {
 }
 
 .row[data-on] {
-  background: var(--selected);
+  background: var(--t3);
 }
 
 .row > .switch {
@@ -542,11 +564,11 @@ a.row-name {
 }
 
 .permission-button:hover {
-  background: var(--hover);
+  background: var(--t2);
 }
 
 .permission-button[aria-pressed="true"] {
-  background: var(--selected);
+  background: var(--t3);
   font-weight: 600;
 }
 

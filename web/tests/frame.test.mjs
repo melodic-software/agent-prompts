@@ -7,13 +7,14 @@ import { manifest } from "./support.mjs";
 const { open } = setupPages();
 const [flow] = manifest.vocabFlows;
 const [preset] = manifest.vocabPresets;
+const ux = manifest.vocabDomains.find(({ slug }) => slug === "ux");
 
 const PAGES = [
   ["#/", "General session", "Copy prompt"],
   ["#/prompts/audit-unbounded-queries", "Audit Unbounded Queries", "Copy prompt"],
   ["#/cards", "Cards", null],
   ["#/vocabulary", "Vocabulary", null],
-  ["#/vocabulary/domains/ux", "User Experience", "Copy all 14 lists"],
+  ["#/vocabulary/domains/ux", "User Experience", `Copy all ${ux.vocabCount} lists`],
   ["#/vocabulary/ux/usability", "Usability", "Copy list"],
   ["#/vocabulary/presets", "Presets", null],
   [

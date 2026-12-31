@@ -1,6 +1,6 @@
 import type { CopyRequest } from "../domain/copyChoice.ts";
 import { useApp } from "../frame/AppContext.tsx";
-import { Icon } from "./Icons.tsx";
+import { Icon } from "../look/Icon.tsx";
 
 interface CopyButtonProps {
   readonly name: string;

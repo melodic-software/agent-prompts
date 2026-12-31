@@ -1,8 +1,8 @@
 import { useEffect, useMemo, useRef } from "react";
 
-import { Icon } from "../controls/Icons.tsx";
 import { ScrollArea } from "../controls/ScrollArea.tsx";
 import { countWords } from "../domain/copyParts.ts";
+import { Icon } from "../look/Icon.tsx";
 
 interface TextPanelProps {
   readonly text: string;

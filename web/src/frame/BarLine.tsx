@@ -1,8 +1,8 @@
 import { type ReactNode, type RefObject, useLayoutEffect, useRef, useState } from "react";
 
-import { Icon } from "../controls/Icons.tsx";
 import { listBarParts, shortenForPhone, shortenParts } from "../domain/barParts.ts";
 import type { CopyPart } from "../domain/copyParts.ts";
+import { Icon } from "../look/Icon.tsx";
 
 export const PARTS_SHEET = "all-parts";
 

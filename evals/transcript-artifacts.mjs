@@ -12,7 +12,6 @@ function buildArtifactName(probeId, trial, trials) {
 }
 
 function writeArtifact(root, name, data) {
-  // Why: replace the directory entry so an existing link cannot redirect the write.
   const staging = mkdtempSync(join(root, ".trial-"));
   try {
     const temp = join(staging, "transcript.json");

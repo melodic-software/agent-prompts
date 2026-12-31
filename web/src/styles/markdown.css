@@ -43,26 +43,26 @@
 .reading :not(pre) > code {
   padding: 1px var(--space-1);
   border-radius: var(--radius-s);
-  background: var(--code);
+  background: var(--panel-2);
 }
 
 .reading-code {
   padding: var(--space-3) var(--space-4);
   border-radius: var(--radius-s);
-  background: var(--code);
+  background: var(--panel-2);
   line-height: var(--line-m);
 }
 
 .reading blockquote {
   padding-left: var(--space-4);
-  border-left: 1px solid var(--line-control);
+  border-left: 1px solid var(--control);
   color: var(--ink-muted);
 }
 
 .reading hr {
   margin: var(--space-6) 0;
   border: 0;
-  border-top: 1px solid var(--line);
+  border-top: 1px solid var(--hair);
 }
 
 .reading-table table {
@@ -74,7 +74,7 @@
 .reading-table :is(th, td) {
   min-width: 110px;
   padding: 6px var(--space-3) 6px 0;
-  border-bottom: 1px solid var(--line);
+  border-bottom: 1px solid var(--hair);
   text-align: start;
   vertical-align: top;
 }

@@ -1,5 +1,4 @@
 #!/usr/bin/env node
-// Why: starters, task READMEs and the task catalog repeat ROOT.md and prompt.md, so the repeats are generated.
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 
@@ -9,6 +8,7 @@ const DEFAULT_RAW_BASE = "https://raw.githubusercontent.com/melodic-software/age
 const BASE_PLACEHOLDER = "<PROMPTS_BASE_URL>";
 const TASK_FOOTER = "\n---\n\n## Task\n\n<your task, goal, or question>\n";
 const REQUIRED = "<required>";
+const AGENT_INSTRUCTION_SEPARATOR = " — ";
 const PARAM_LINE = /^- `([A-Z][A-Z0-9_]*)`: `([^`]+)`(?: \((.+)\))?$/;
 const TABLE_CELL = /(?<!\\)\|/;
 const CATALOG_LINK = /^\[[^\]]+\]\(([^)/]+)\/README\.md\)$/;
@@ -76,8 +76,8 @@ function parseParams(promptMd, path) {
         `parameter ${name} in ${path} has no allowed values (Fix: add them in (...))`,
       );
     }
-    // Invariant: text after " — " instructs the agent, so only the text before it reaches the table.
-    const allowed = detail.split(" — ")[0].replace(/^or /, `\`${defaultValue}\` or `);
+    const [values] = detail.split(AGENT_INSTRUCTION_SEPARATOR);
+    const allowed = values.replace(/^or /, `\`${defaultValue}\` or `);
     return { name, defaultValue, allowed };
   });
 }

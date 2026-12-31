@@ -7,6 +7,7 @@ import { useApp } from "../frame/AppContext.tsx";
 import { type Entry, type EntryGroup, SideList } from "../frame/SideList.tsx";
 import { useSectionInView } from "../frame/useSectionInView.ts";
 import { manifest } from "../library.ts";
+import { KIND, textLook } from "../look/look.ts";
 
 type Guide = Manifest["guides"][number];
 
@@ -88,6 +89,7 @@ export function ReadingList() {
       items: [
         {
           label: "Your rules",
+          look: KIND.own,
           href: href({ kind: "own-rules" }),
           current: route.kind === "own-rules",
         },
@@ -95,19 +97,18 @@ export function ReadingList() {
     },
     {
       title: "Guides, for you",
+      look: textLook("Guides"),
       items: manifest.guides.map(({ id, slug, title }) =>
         textEntry(id, title, { kind: "guide", slug }),
       ),
     },
     ...RULE_GROUPS.map(([title, names]) => ({
       title,
+      look: textLook(names[0]),
       items: manifest.rulesDocs
         .filter(({ group }) => (names as readonly string[]).includes(group))
         .map((doc) =>
-          textEntry(doc.id, doc.title, {
-            kind: "rule",
-            rulePath: rulePathOf(doc.path),
-          }),
+          textEntry(doc.id, doc.title, { kind: "rule", rulePath: rulePathOf(doc.path) }),
         ),
     })),
   ];

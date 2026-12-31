@@ -10,8 +10,8 @@
   gap: var(--space-4);
   height: var(--bar-height);
   padding-inline: 24px;
-  border-top: 1px solid var(--line);
-  background: var(--surface);
+  border-top: 1px solid var(--hair);
+  background: var(--panel);
 }
 
 .bar-words {
@@ -83,7 +83,7 @@
 
 .part .part-act {
   margin-left: var(--space-2);
-  color: var(--accent);
+  color: var(--solid);
 }
 
 .part .icon-button {
@@ -108,7 +108,7 @@
 }
 
 .parts-short:hover {
-  color: var(--accent);
+  color: var(--solid);
 }
 
 .bar-status {
@@ -186,7 +186,7 @@
   gap: var(--space-4);
   min-height: 36px;
   padding-inline: 24px;
-  border-top: 1px solid var(--line);
+  border-top: 1px solid var(--hair);
   background: var(--warn-tint);
 }
 
@@ -207,11 +207,11 @@ main:has(.bar-notice) {
   margin: 0;
   padding: 6px;
   overflow: auto;
-  border: 1px solid var(--line-control);
+  border: 1px solid var(--control);
   border-radius: var(--radius-l);
-  background: var(--surface);
+  background: var(--panel);
   color: var(--ink);
-  box-shadow: var(--shadow-lg);
+  box-shadow: var(--shadow-l);
 }
 
 .menu-item {
@@ -226,7 +226,7 @@ main:has(.bar-notice) {
 }
 
 .menu-item:hover {
-  background: var(--hover);
+  background: var(--t2);
   text-decoration: none;
 }
 
@@ -258,7 +258,7 @@ main:has(.bar-notice) {
 .menu-group {
   margin-top: 6px;
   padding-top: 6px;
-  border-top: 1px solid var(--line);
+  border-top: 1px solid var(--hair);
 }
 
 .text-panel {
@@ -269,9 +269,9 @@ main:has(.bar-notice) {
   flex-direction: column;
   width: var(--panel-width);
   max-width: 100vw;
-  border-left: 1px solid var(--line);
-  background: var(--code);
-  box-shadow: var(--shadow-lg);
+  border-left: 1px solid var(--hair);
+  background: var(--panel-2);
+  box-shadow: var(--shadow-l);
 }
 
 .text-panel header {
@@ -279,7 +279,7 @@ main:has(.bar-notice) {
   grid-template-columns: 1fr auto;
   align-items: center;
   padding: var(--space-2) var(--space-2) var(--space-2) var(--space-4);
-  border-bottom: 1px solid var(--line);
+  border-bottom: 1px solid var(--hair);
 }
 
 .text-panel header p {

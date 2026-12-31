@@ -58,7 +58,7 @@
 - Rendering intents (perceptual, colorimetric, saturation)
 - Gamut mapping
 - Hue-preserving compression / chromaticity-preserving desaturation
-- Tone mapping / view transforms (ACES 2.0, AgX, Filmic, PBR Neutral)
+- View transforms (convert scene-referred to display-referred color: ACES 2.0, AgX, Filmic, PBR Neutral)
 - Highlight roll-off (how gradually bright tones fade to white, set by the tone curve's upper bend, the shoulder; an abrupt cut leaves flat, hard-edged patches)
 - 1D / 3D LUTs
 - Shaper LUTs

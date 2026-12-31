@@ -51,4 +51,4 @@
 - Explicit code ownership manifests
 - Risk-tiered approval gates
 - Review-policy trust boundary (untrusted configs; blocking suppressions)
-- Knowledge-sharing bus factor (the smallest number of people whose leaving would stop the work; also called the truck factor)
+- Knowledge sharing through review (more people know the code, which raises the bus factor)

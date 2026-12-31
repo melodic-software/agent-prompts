@@ -1,5 +1,5 @@
-import { Icon } from "../controls/Icons.tsx";
 import type { BarPart, PartChange } from "../domain/barParts.ts";
+import { Icon } from "../look/Icon.tsx";
 
 interface PartsListProps {
   readonly parts: readonly BarPart[];

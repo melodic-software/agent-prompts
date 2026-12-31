@@ -1,8 +1,8 @@
 import { type ReactNode, useEffect, useId, useState } from "react";
 
 import type { CopyRequest } from "../domain/copyChoice.ts";
+import { Icon } from "../look/Icon.tsx";
 import { CopyButton } from "./CopyButton.tsx";
-import { Icon } from "./Icons.tsx";
 import { Markdown } from "./Markdown.tsx";
 import { Switch } from "./Switch.tsx";
 

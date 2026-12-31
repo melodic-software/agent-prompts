@@ -1,8 +1,12 @@
 import { useLayoutEffect, useRef } from "react";
 
+import { Icon } from "../look/Icon.tsx";
+import type { Look } from "../look/look.ts";
+
 export interface Entry {
   readonly label: string;
   readonly href: string;
+  readonly look?: Look;
   /** At the right: a number. */
   readonly note?: string;
   readonly current?: boolean;
@@ -14,6 +18,7 @@ export interface Entry {
 
 export interface EntryGroup {
   readonly title: string;
+  readonly look?: Look;
   readonly items: readonly Entry[];
 }
 
@@ -31,9 +36,10 @@ const STEP = "\xa0\xa0\xa0";
 function Entries({ items }: { readonly items: readonly Entry[] }) {
   return (
     <ul>
-      {items.map(({ label, href, note, current, on, inside = [], isSection }) => (
-        <li key={href}>
+      {items.map(({ label, href, look, note, current, on, inside = [], isSection }) => (
+        <li key={href} data-hue={look?.hue}>
           <a href={href} aria-current={current ? (isSection ? "location" : "page") : undefined}>
+            {look ? <Icon name={look.icon} /> : null}
             <span>{label}</span>
             {on || note ? <small>{[on && "on", note].filter(Boolean).join(" · ")}</small> : null}
           </a>
@@ -59,10 +65,7 @@ function open(href: string): void {
 }
 
 function SideSelect({ label, groups, action }: SideListProps) {
-  const flat = groups.map(({ title, items }) => ({
-    title,
-    items: flatten(items),
-  }));
+  const flat = groups.map(({ title, items }) => ({ title, items: flatten(items) }));
   const all = flat.flatMap(({ items }) => items);
   const current = all.findLast((item) => item.current && !item.isSection)?.href ?? "";
   const sections = all.filter(({ isSection }) => isSection);
@@ -139,9 +142,14 @@ export function SideList(props: SideListProps) {
         aria-label={label}
         onScroll={(event) => scrolledTo.set(label, event.currentTarget.scrollTop)}
       >
-        {groups.map(({ title, items }) => (
-          <section key={title}>
-            {title ? <h2>{title}</h2> : null}
+        {groups.map(({ title, look, items }) => (
+          <section key={title} data-hue={look?.hue} data-group={title ? "" : undefined}>
+            {title ? (
+              <h2>
+                {look ? <Icon name={look.icon} /> : null}
+                {title}
+              </h2>
+            ) : null}
             <Entries items={items} />
           </section>
         ))}

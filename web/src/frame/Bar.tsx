@@ -1,9 +1,9 @@
 import { type ReactNode, useMemo } from "react";
 
-import { Icon } from "../controls/Icons.tsx";
 import { listBarParts, type PartChange } from "../domain/barParts.ts";
 import type { CopyRequest } from "../domain/copyChoice.ts";
 import type { CopyPart } from "../domain/copyParts.ts";
+import { Icon } from "../look/Icon.tsx";
 import { useApp } from "./AppContext.tsx";
 import { BarLine, PARTS_SHEET, PhoneLine } from "./BarLine.tsx";
 import { BarNotice } from "./BarNotice.tsx";

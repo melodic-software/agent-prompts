@@ -1,5 +1,12 @@
 # Iconography
 
+## Icon Kinds
+
+- Interface icon vs. app icon (a simple sign for an action or object inside the product vs. a richer picture that stands for the whole product)
+- Pictogram vs. icon (a larger, more detailed picture of an idea, about 48px and up, vs. a small sign for a control or status)
+- Emoji vs. icon (a text character that each system draws in its own style and colors vs. a sign drawn for the product that follows its theme)
+- Resemblance vs. reference vs. arbitrary icon (shows the thing itself vs. something related to it vs. a shape people must learn; label the last)
+
 ## Optical Grids
 
 - Keyline grid normalization (square, circle, portrait, and landscape bounding shapes equalizing perceived area)
@@ -24,6 +31,8 @@
 - Filled vs. outlined active-state pairing (matched optical mass across selected and resting states)
 - Multi-tone and duotone layering conventions (primary foreground stroke paired with translucent secondary fill)
 - Internal glyph negative-space knockouts (cutout clearance around crossing strokes and diagonal disable slashes)
+- Enclosed icon (a circle or square around the sign, which can make it easier to read at small sizes)
+- Icon modifier (a small added sign, such as a plus or slash, that changes the meaning; a badge instead reports news or a count)
 - External status-badge attachment anchors (consistent quadrant, scale, and cutout clearance for dots and counters)
 - Metaphor recognizability and cross-cultural visual literacy (avoiding region-specific visual puns)
 - Icon-plus-label pairing for novel, destructive, or ambiguous actions (icon-only reserved for universal idioms)

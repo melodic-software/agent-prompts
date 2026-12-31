@@ -77,7 +77,7 @@ interface VocabSubGroupMeta {
   readonly count: number;
 }
 
-interface VocabDomain {
+export interface VocabDomain {
   readonly slug: string;
   readonly title: string;
   readonly family: string;

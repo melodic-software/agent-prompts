@@ -31,8 +31,6 @@
 - Aging-related bug (leaks, handle exhaustion, state drift)
 - Crash vs. hang (the program ends vs. it still runs but no longer answers)
 - Off-by-one error (fencepost)
-- Race condition and data race
-- Time-of-Check to Time-of-Use / TOCTOU
 - Floating-point and rounding drift
 - Clock, timezone, DST, and leap-year boundary defects
 - Character encoding and normalization defects (mojibake)

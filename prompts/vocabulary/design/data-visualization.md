@@ -13,6 +13,8 @@
 
 ## Chart Taxonomy
 
+- Infographic vs. data visualization (text, pictures, and often charts that explain one subject on their own vs. a graphic of a data set)
+- Chart anatomy (title, axes, ticks, axis titles, legend, graph frame, and tooltip; name the part that should change)
 - Task-matched chart selection
 - Line and area charts (continuous trends)
 - Aspect-ratio slope banking (Cleveland 45° heuristic calibrated with visible baselines and slope-ratio perception)
@@ -27,6 +29,7 @@
 - Concrete scale (a hard-to-grasp amount is set beside a familiar thing at true proportion, or counted in familiar objects, known as unitization)
 - Ghosted vs. cutaway vs. exploded view (a see-through shell shows inner parts in place vs. a piece of shell is removed vs. the parts are pulled apart)
 - Progress meters and part-to-whole bars (100% stacked, waffle, Marimekko)
+- Pie vs. donut chart (shares of a whole as slices vs. as a ring, whose middle can hold one big number)
 - Heatmap and matrix plots
 - Hierarchical and flow charts (treemap, sunburst, icicle, Sankey, alluvial, chord, node-link)
 - Choropleth vs. proportional-symbol vs. cartogram tradeoffs (normalized rates and Modifiable Areal Unit Problem awareness)
@@ -41,6 +44,7 @@
 - Datum (the agreed zero that things are measured from; the tallest mountain changes with it, so state it before comparing two numbers)
 - Explicit log-scale disclosure (preventing linear-growth misinterpretation)
 - Null-vs.-zero visual distinction (explicit gap or hatch vs. zero baseline mark)
+- Axis break (part of the scale is skipped and marked as skipped, so extreme values fit; bars still need an axis from zero)
 - Dual-axis distortion avoidance
 - Area-vs.-radius scaling honesty
 - Overplotting mitigation (opacity, jitter, hexbin, contour)

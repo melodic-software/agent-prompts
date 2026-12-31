@@ -11,17 +11,6 @@
   },
   "checks": {
     "languages": ["markdown", "yaml", "typescript", "javascript", "shell"],
-    "tools": [
-      "typos",
-      "gitleaks",
-      "markdownlint-cli2",
-      "shellcheck",
-      "actionlint",
-      "zizmor",
-      "knip",
-      "ast-grep",
-      "osv-scanner"
-    ],
     "staticAnalysis": {
       "mode": "enforcing"
     },
@@ -41,6 +30,13 @@
         "profile": {
           "workType": "security"
         }
+      },
+      "ad-hoc": {
+        "profile": {
+          "capabilityTier": "strong"
+        },
+        "effort": "high",
+        "maxTurns": 200
       }
     }
   },

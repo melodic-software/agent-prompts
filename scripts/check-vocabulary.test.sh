@@ -10,139 +10,8 @@ readonly VALIDATOR="$SCRIPT_DIR/check-vocabulary.sh"
 
 # shellcheck source=check-test-lib.sh disable=SC1091  # outside-limit: standalone shellcheck runs without -x and cannot follow SCRIPT_DIR sources: https://www.shellcheck.net/wiki/SC1091
 source "$SCRIPT_DIR/check-test-lib.sh"
-
-make_vocab_fixture() {
-  local dir="$1"
-  mkdir -p "$dir/prompts/vocabulary/design" "$dir/prompts/vocabulary/ux" "$dir/prompts/vocabulary/flows" "$dir/prompts/references"
-
-  cat >"$dir/prompts/references/guide.md" <<'EOF'
-# Guide
-
-Reference document.
-EOF
-
-  cat >"$dir/prompts/vocabulary/README.md" <<'EOF'
-# Domain Vocabulary
-
-## Domains
-
-| Domain | Family | Index | Slices | Covers |
-| :--- | :--- | :--- | :--- | :--- |
-| Visual Design | Product Experience | [design/README.md](design/README.md) | 2 | Typography, color |
-| User Experience | Product Experience | [ux/README.md](ux/README.md) | 1 | Usability fundamentals |
-
-## Guided Flows
-
-End-to-end 6-stage lifecycle maps: open [flows/README.md](flows/README.md) to pick a project archetype.
-
-## Presets
-
-| Preset | Vocabularies | When to Use |
-| :--- | :--- | :--- |
-| UI Craft | `typography`, `color-design`, `usability` | Building visual interfaces |
-EOF
-
-  cat >"$dir/prompts/vocabulary/flows/README.md" <<'EOF'
-# Guided Flows
-
-End-to-end lifecycle sequences.
-
-## Flow Index
-
-| Archetype | File | Stages | Best For |
-| :--- | :--- | :--- | :--- |
-| Web Application | [web-application.md](web-application.md) | 6 | Interactive web products |
-EOF
-
-  cat >"$dir/prompts/vocabulary/flows/web-application.md" <<'EOF'
-# Web Application
-
-End-to-end lifecycle from discovery through operations.
-
-- **Modifier `Inclusive Pass` (Stages 1, 4):** [usability](../ux/usability.md)
-
-| Stage | Goal | Specialist Roles | Vocabularies | Exit Gate |
-| :--- | :--- | :--- | :--- | :--- |
-| 0. Frame | Define scope | Product Lead | [usability](../ux/usability.md) | Problem brief approved |
-| 1. Pre-Vis | Cheap alignment | UX Designer | [typography](../design/typography.md), [color-design](../design/color-design.md) | Prototype approved |
-| 2. Architect | Lock contracts | Staff Engineer | [usability](../ux/usability.md) | Interfaces approved |
-| 3. Build | Deliver slice | Frontend Engineer | [typography](../design/typography.md), [color-design](../design/color-design.md) | Vertical slice green |
-| 4. Verify | Validate craft | QA Engineer | [usability](../ux/usability.md), [typography](../design/typography.md) | Zero critical defects |
-| 5. Operate | Sustain service | SRE | [color-design](../design/color-design.md) | Telemetry nominal |
-EOF
-
-  cat >"$dir/prompts/vocabulary/design/README.md" <<'EOF'
-# Visual Design
-
-## Vocabulary Index
-
-### Visual Foundations
-
-| Title | File | Scope | Related | When to Load |
-| :--- | :--- | :--- | :--- | :--- |
-| Typography | [typography.md](typography.md) | Web, Universal | `color-design`, `usability` | Type scales and rhythm |
-| Color Design | [color-design.md](color-design.md) | Web, Media | `typography`, `usability` | Palettes and contrast |
-EOF
-
-  cat >"$dir/prompts/vocabulary/design/typography.md" <<'EOF'
-# Typography
-
-## Scale
-
-- Modular scale
-- Optical sizing
-EOF
-
-  cat >"$dir/prompts/vocabulary/design/color-design.md" <<'EOF'
-# Color Design
-
-## Contrast
-
-- Perceptual contrast
-- Semantic tokens
-EOF
-
-  cat >"$dir/prompts/vocabulary/ux/README.md" <<'EOF'
-# User Experience
-
-## Vocabulary Index
-
-| Title | File | Scope | Related | When to Load |
-| :--- | :--- | :--- | :--- | :--- |
-| Usability | [usability.md](usability.md) | Universal, Web | `typography`, `color-design` | Heuristics and learnability |
-
-## Presets
-
-| Preset | Vocabularies | When to Use |
-| :--- | :--- | :--- |
-| Usability Audit | `usability`, `typography` | Evaluating friction and legibility |
-EOF
-
-  cat >"$dir/prompts/vocabulary/ux/usability.md" <<'EOF'
-# Usability
-
-## Heuristics
-
-- Error prevention
-- Recognition over recall
-EOF
-}
-
-truncate_from_line() {
-  local file="$1" heading="$2" tmp="$1.tmp"
-  HEADING="$heading" awk '
-    BEGIN { heading = ENVIRON["HEADING"] }
-    $0 == heading { exit }
-    { print }
-  ' "$file" >"$tmp"
-  mv "$tmp" "$file"
-}
-
-add_design_slice() {
-  local dir="$1" slug="$2" title="$3" bullet="$4"
-  printf '# %s\n\n## Core\n\n- %s\n' "$title" "$bullet" >"$dir/prompts/vocabulary/design/${slug}.md"
-  insert_after_literal_in_file "$dir/prompts/vocabulary/design/README.md" 'color-design.md' "| ${title} | [${slug}.md](${slug}.md) | Web | \`typography\` | Extra slice |"
-}
+# shellcheck source=lib/check-vocabulary-fixture.sh disable=SC1091  # outside-limit: standalone shellcheck runs without -x and cannot follow SCRIPT_DIR sources: https://www.shellcheck.net/wiki/SC1091
+source "$SCRIPT_DIR/lib/check-vocabulary-fixture.sh"
 
 test_real_repository() {
   assert_pass "real repository vocabulary passes check-vocabulary.sh" \
@@ -388,10 +257,10 @@ EOF
   add_design_slice "$dir" "layout" "Layout" "Spatial rhythm"
   add_design_slice "$dir" "motion" "Motion" "Easing curves"
   add_design_slice "$dir" "visual-qa" "Visual QA" "Snapshot diffing"
-  add_design_slice "$dir" "ui-states" "UI States" "Empty state recovery"
+  add_design_slice "$dir" "iconography" "Iconography" "Optical grid"
   add_design_slice "$dir" "design-styles" "Design Styles" "Surface materiality"
   replace_literal_in_file "$dir/prompts/vocabulary/README.md" '| 2 | Typography' '| 7 | Typography'
-  replace_literal_in_file "$dir/prompts/vocabulary/flows/web-application.md" '| 2. Architect | Lock contracts | Staff Engineer | [usability](../ux/usability.md) |' '| 2. Architect | Lock contracts | Staff Engineer | [usability](../ux/usability.md), [typography](../design/typography.md), [color-design](../design/color-design.md), [layout](../design/layout.md), [motion](../design/motion.md), [visual-qa](../design/visual-qa.md), [ui-states](../design/ui-states.md) |'
+  replace_literal_in_file "$dir/prompts/vocabulary/flows/web-application.md" '| 2. Architect | Lock contracts | Staff Engineer | [usability](../ux/usability.md) |' '| 2. Architect | Lock contracts | Staff Engineer | [usability](../ux/usability.md), [typography](../design/typography.md), [color-design](../design/color-design.md), [layout](../design/layout.md), [motion](../design/motion.md), [visual-qa](../design/visual-qa.md), [iconography](../design/iconography.md) |'
   assert_fail_match "flow stage with > 6 base links fails" \
     "exceeds max 6 base links \(found 7\)" \
     --prompts-dir "$dir/prompts"
@@ -634,8 +503,8 @@ test_slice_links_content_and_paths() {
     --prompts-dir "$dir/prompts"
 
   dir="$(run_case_dir valid-bullet-ampersands)"
-  printf -- '- %s\n' 'M&E' 'ATT&CK' 'E&O' 'Scale (ratio between sizes)' 'Scale (range of sizes)' >>"$dir/prompts/vocabulary/design/typography.md"
-  assert_pass "bullet ampersands and distinct glosses on the same term pass" \
+  printf -- '- %s\n' 'M&E' 'ATT&CK' 'E&O' 'Type scale (ratio between sizes)' 'Scale range (span of sizes)' >>"$dir/prompts/vocabulary/design/typography.md"
+  assert_pass "bullet ampersands and distinct leads with glosses pass" \
     --prompts-dir "$dir/prompts"
 
   dir="$(run_case_dir cross-file-bare-then-glossed-lead)"
@@ -655,6 +524,19 @@ test_slice_links_content_and_paths() {
   printf -- '- Modular scale (harmonious typographic ratio)\n' >>"$dir/prompts/vocabulary/design/typography.md"
   assert_fail_match "bare-vs-glossed duplicate term lead within one slice fails" \
     "duplicate bare-vs-glossed vocabulary term lead in .*design/typography\.md:7 \(also in .*design/typography\.md:5\): Modular scale" \
+    --prompts-dir "$dir/prompts"
+
+  dir="$(run_case_dir cross-file-glossed-leads)"
+  printf -- '- Baseline grid (vertical alignment rhythm)\n' >>"$dir/prompts/vocabulary/design/typography.md"
+  printf -- '- baseline  grid (shared line for text rows)\n' >>"$dir/prompts/vocabulary/ux/usability.md"
+  assert_fail_match "two glossed entries with the same lead across slices fail" \
+    "duplicate glossed vocabulary term lead in .*ux/usability\.md:7 \(also in .*design/typography\.md:7\): baseline grid" \
+    --prompts-dir "$dir/prompts"
+
+  dir="$(run_case_dir same-file-glossed-leads)"
+  printf -- '- %s\n' 'Scale (ratio between sizes)' 'Scale (range of sizes)' >>"$dir/prompts/vocabulary/design/typography.md"
+  assert_fail_match "two glossed entries with the same lead within one slice fail" \
+    "duplicate glossed vocabulary term lead in .*design/typography\.md:8 \(also in .*design/typography\.md:7\): Scale" \
     --prompts-dir "$dir/prompts"
 
   dir="$(run_case_dir slice-exceeds-94-lines)"

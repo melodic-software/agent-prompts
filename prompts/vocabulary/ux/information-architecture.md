@@ -45,6 +45,7 @@
 
 ## Faceted Filtering
 
+- Filter vs. facet (anything that narrows a list vs. one of several filters that each cover another property)
 - Faceted navigation
 - Multi-filter boolean composition (OR within a facet, AND across facets)
 - Interactive vs. batch filtering tradeoffs (auto-apply vs. explicit-apply)

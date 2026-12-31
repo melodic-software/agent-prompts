@@ -8,7 +8,7 @@
 
 .domain-names h2 {
   padding-bottom: var(--space-1);
-  border-bottom: 1px solid var(--line);
+  border-bottom: 1px solid var(--hair);
   font-size: var(--text-m);
   line-height: var(--line-m);
 }
@@ -39,16 +39,16 @@
 }
 
 .list-names a:hover {
-  background: var(--hover);
+  background: var(--t2);
   text-decoration: none;
 }
 
 .list-names a[data-on] {
-  background: var(--selected);
+  background: var(--t3);
 }
 
 .list-names .icon {
-  color: var(--accent);
+  color: var(--solid);
 }
 
 .all-of-them {
@@ -141,11 +141,11 @@ h2 > .term {
 }
 
 .term:hover {
-  background: var(--hover);
+  background: var(--t2);
 }
 
 .term:has(:checked) {
-  background: var(--selected);
+  background: var(--t3);
 }
 
 .term > input {

@@ -37,7 +37,6 @@ const VALUE_OPTIONS_BY_TOOL = Object.freeze({
     "-d",
     "-E",
     "-g",
-    // Why: rg rejects -G, but ag takes a file filter there, so its value is never a searched file.
     "-G",
     "-j",
     "-M",

@@ -3,6 +3,7 @@ import type { AppRoute } from "./domain/addresses.ts";
 import { type App, useApp } from "./frame/AppContext.tsx";
 import { focusFirst, MAIN_COPY, PAGE_TITLE } from "./frame/focus.ts";
 import { Header } from "./frame/Header.tsx";
+import { TAB_LOOKS } from "./frame/places.ts";
 import { PromptList } from "./prompts/PromptList.tsx";
 import { PromptPage } from "./prompts/PromptPage.tsx";
 import { ReadingList } from "./reading/ReadingList.tsx";
@@ -99,7 +100,7 @@ export function Layout() {
         Skip to Copy
       </button>
       <Header />
-      <div className="page" data-tab={tab}>
+      <div className="page" data-tab={tab} data-hue={TAB_LOOKS[tab].hue}>
         {List ? <List /> : null}
         <main>
           <PlaceNote />

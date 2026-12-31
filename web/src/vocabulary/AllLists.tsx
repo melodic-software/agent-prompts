@@ -1,18 +1,15 @@
-import { Icon } from "../controls/Icons.tsx";
 import { type AppRoute, href, TAB_STARTS } from "../domain/addresses.ts";
 import type { VocabDoc } from "../domain/types.ts";
 import { matchesListFilter } from "../domain/vocabulary.ts";
 import { useApp } from "../frame/AppContext.tsx";
 import { PageHead } from "../frame/PageHead.tsx";
 import { manifest } from "../library.ts";
+import { Icon } from "../look/Icon.tsx";
 import { ListsBar } from "./ListRows.tsx";
 
 type AllListsRoute = Extract<AppRoute, { readonly kind: "vocab-lists" }>;
 
-const CHOOSE_FOR_ME = href({
-  kind: "prompt",
-  slug: "select-domain-vocabulary",
-});
+const CHOOSE_FOR_ME = href({ kind: "prompt", slug: "select-domain-vocabulary" });
 
 function Names({ docs }: { readonly docs: readonly VocabDoc[] }) {
   const { lists } = useApp();

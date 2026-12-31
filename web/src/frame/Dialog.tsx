@@ -1,14 +1,10 @@
 import { type KeyboardEventHandler, type ReactNode, useLayoutEffect, useRef } from "react";
 
-import { Icon } from "../controls/Icons.tsx";
+import { Icon } from "../look/Icon.tsx";
 
 interface DialogProps {
   readonly title: string;
-  readonly main?: {
-    readonly label: string;
-    readonly run: () => void;
-    readonly isCopy?: boolean;
-  };
+  readonly main?: { readonly label: string; readonly run: () => void; readonly isCopy?: boolean };
   readonly onClose: () => void;
   readonly onKeyDown?: KeyboardEventHandler<HTMLDialogElement>;
   readonly more?: ReactNode;

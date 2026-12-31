@@ -1,6 +1,6 @@
-import { Icon } from "../controls/Icons.tsx";
 import { describePart, describeParts } from "../domain/copyParts.ts";
 import { useApp } from "../frame/AppContext.tsx";
+import { Icon } from "../look/Icon.tsx";
 
 const SHOWN = 8;
 

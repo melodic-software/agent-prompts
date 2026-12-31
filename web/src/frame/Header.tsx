@@ -1,6 +1,7 @@
-import { Icon } from "../controls/Icons.tsx";
 import { href, TAB_STARTS, type Tab, tabOf } from "../domain/addresses.ts";
+import { Icon } from "../look/Icon.tsx";
 import { useApp } from "./AppContext.tsx";
+import { TAB_LOOKS } from "./places.ts";
 
 const TABS: readonly (readonly [tab: Tab, word: string])[] = [
   ["prompts", "Prompts"],
@@ -13,8 +14,13 @@ export function Header() {
   const { route, tabHref, openWindow, allProfiles, activeProfile } = useApp();
   const openTab = tabOf(route);
   return (
-    <header className="header">
+    <header className="header" data-hue={TAB_LOOKS[openTab].hue}>
       <a className="site-name" href={href(TAB_STARTS.prompts)}>
+        <span className="site-mark" aria-hidden="true">
+          {TABS.map(([tab]) => (
+            <span key={tab} data-hue={TAB_LOOKS[tab].hue} />
+          ))}
+        </span>
         Agent prompts
       </a>
       <nav className="tabs" aria-label="Main">
@@ -22,9 +28,10 @@ export function Header() {
           <a
             key={tab}
             href={tabHref(tab)}
-            data-word={word}
+            data-hue={TAB_LOOKS[tab].hue}
             aria-current={tab === openTab ? "page" : undefined}
           >
+            <Icon name={TAB_LOOKS[tab].icon} />
             {word}
           </a>
         ))}

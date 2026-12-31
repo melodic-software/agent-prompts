@@ -6,7 +6,7 @@
     "prompts/vocabulary/graphics/README.md",
     "prompts/vocabulary/graphics/3d-asset-interchange.md",
     "prompts/vocabulary/games/content-pipelines.md",
-    "prompts/vocabulary/design/production-design.md"
+    "prompts/vocabulary/video/production-design.md"
   ],
   "prompt": "Make a damaged variant",
   "checker": "../../graders/vocabulary.mjs",
@@ -16,7 +16,7 @@
       "anyOfGroups": [
         [
           "prompts/vocabulary/games/content-pipelines.md",
-          "prompts/vocabulary/design/production-design.md"
+          "prompts/vocabulary/video/production-design.md"
         ]
       ],
       "forbiddenPaths": []

@@ -25,7 +25,7 @@
 
 ## Pagination Semantics
 
-- Keyset and cursor-based pagination
+- Pagination by cursor (each response names the point where the next page starts)
 - Opaque page tokens (`page_size` / `page_token`)
 - Offset-pagination drift prevention
 

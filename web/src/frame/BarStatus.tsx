@@ -1,7 +1,7 @@
 import { useLayoutEffect, useRef } from "react";
 
-import { Icon } from "../controls/Icons.tsx";
 import type { CopyRequest } from "../domain/copyChoice.ts";
+import { Icon } from "../look/Icon.tsx";
 import { type App, useApp } from "./AppContext.tsx";
 import { changeAndFocus, focusFirst, MAIN_COPY, PAGE_TITLE } from "./focus.ts";
 

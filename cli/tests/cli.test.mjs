@@ -259,11 +259,7 @@ describe("agent-prompts CLI compose parity with assemble.ts", () => {
       item: workflowItem,
       profile: createDefaultUniversalProfile(),
       overridesOn: false,
-      sessionOverrides: {
-        ...EMPTY_SESSION_OVERRIDES,
-        outputMode: "compact",
-        wrapperOn: false,
-      },
+      sessionOverrides: { ...EMPTY_SESSION_OVERRIDES, outputMode: "compact", wrapperOn: false },
       addendum: sharedManifest.cards.find((card) => card.slug === "ste-voice").content.trim(),
       paramValues: { [workflowItem.slug]: { TASK_BRIEF: "Investigate intermittent timeout" } },
     });
@@ -674,7 +670,7 @@ describe("agent-prompts CLI architecture invariants", () => {
     );
   });
 
-  test("bans unjustified suppressions and bare TODO/FIXME markers in cli/src", () => {
+  test("bans unjustified suppressions and TODO/FIXME markers in cli/src", () => {
     const srcDir = path.join(cliDir, "src");
     const files = fs
       .readdirSync(srcDir)
@@ -682,9 +678,8 @@ describe("agent-prompts CLI architecture invariants", () => {
       .map((name) => path.join(srcDir, name));
     const lineRules = [
       {
-        match: (line) =>
-          /\b(?:TODO|FIXME|XXX|HACK)\b/u.test(line) && !/(?:#\d+|https?:\/\/\S+)/u.test(line),
-        message: "bare TODO/FIXME/XXX/HACK must link an issue (#123 or URL)",
+        match: (line) => /\b(?:TODO|FIXME|XXX|HACK)\b/u.test(line),
+        message: "open work belongs in an issue, not in a TODO/FIXME/XXX/HACK marker",
       },
       {
         match: (line) =>

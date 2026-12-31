@@ -4,9 +4,11 @@ import { href, TAB_STARTS } from "../domain/addresses.ts";
 import type { VocabDoc } from "../domain/types.ts";
 import { parseVocabSections } from "../domain/vocabSections.ts";
 import { useApp } from "../frame/AppContext.tsx";
+import { SIGN } from "../frame/places.ts";
 import { type Entry, SideList } from "../frame/SideList.tsx";
 import { useSectionInView } from "../frame/useSectionInView.ts";
 import { manifest } from "../library.ts";
+import { domainLook, KIND } from "../look/look.ts";
 
 export function VocabularyList() {
   const { route, vocab, lists, openWindow } = useApp();
@@ -49,29 +51,35 @@ export function VocabularyList() {
           items: [
             {
               label: "All lists",
+              look: KIND.vocabulary,
               href: href(TAB_STARTS.vocabulary),
               note: String(allVocabs.length),
               current: route.kind === "vocab-lists",
             },
             {
               label: "Presets",
+              look: SIGN.presets,
               href: href({ kind: "vocab-presets" }),
               note: String(allVocabPresets.length),
               current: route.kind === "vocab-presets" || route.kind === "vocab-preset",
             },
             {
               label: "Flows",
+              look: SIGN.flows,
               href: href({ kind: "vocab-flows" }),
               note: String(manifest.vocabFlows.length),
               current: route.kind === "vocab-flows" || route.kind === "vocab-flow",
             },
           ],
         },
-        ...(own.length > 0 ? [{ title: "Your lists", items: own.map(listEntry) }] : []),
+        ...(own.length > 0
+          ? [{ title: "Your lists", look: KIND.own, items: own.map(listEntry) }]
+          : []),
         {
           title: "Domains",
           items: manifest.vocabDomains.map(({ slug, title, vocabCount }) => ({
             label: title,
+            look: domainLook(slug),
             href: href({ kind: "vocab-domain", domainSlug: slug }),
             note: String(vocabCount),
             current: route.kind === "vocab-domain" && route.domainSlug === slug,
@@ -79,10 +87,7 @@ export function VocabularyList() {
           })),
         },
       ]}
-      action={{
-        label: "New list",
-        run: () => openWindow({ kind: "edit-list" }),
-      }}
+      action={{ label: "New list", run: () => openWindow({ kind: "edit-list" }) }}
     />
   );
 }

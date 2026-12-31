@@ -1,6 +1,5 @@
 import { type KeyboardEvent, useMemo, useRef, useState } from "react";
 
-import { Icon } from "../controls/Icons.tsx";
 import { TAB_STARTS } from "../domain/addresses.ts";
 import { pluralizeLists } from "../domain/effectiveSettings.ts";
 import { findNearest, type SearchHit as Hit, search } from "../domain/search.ts";
@@ -15,6 +14,7 @@ import { parseSlugListInput } from "../domain/vocabulary.ts";
 import { useApp } from "../frame/AppContext.tsx";
 import { Dialog } from "../frame/Dialog.tsx";
 import { manifest } from "../library.ts";
+import { Icon } from "../look/Icon.tsx";
 import { EarlierCopies } from "./EarlierCopies.tsx";
 import { SearchHit } from "./SearchHit.tsx";
 import { SETTING_ENTRIES } from "./settingEntries.ts";

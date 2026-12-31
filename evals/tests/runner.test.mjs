@@ -1,4 +1,5 @@
 import assert from "node:assert/strict";
+import { spawnSync } from "node:child_process";
 import { existsSync, mkdirSync, mkdtempSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { dirname, join, resolve } from "node:path";
@@ -60,6 +61,26 @@ test("runSuite executes every scaffold.sh and passes all probes on compliant tra
   assert.equal(report.passed, PROBE_COUNT, JSON.stringify(report.results, null, 2));
   assert.equal(report.wilson95.rate, 1);
 });
+
+for (const source of ["GIT_CONFIG_GLOBAL", "GIT_CONFIG_SYSTEM"]) {
+  test(`no scaffold runs a hook configured in ${source}`, async () => {
+    await withTempDir("eval-scaffold-git-", (dir) => {
+      const config = join(dir, "gitconfig");
+      const hook = join(dir, "pre-commit");
+      writeFileSync(config, `[core]\n\thooksPath = ${dir}\n`, "utf8");
+      writeFileSync(hook, "#!/bin/sh\nexit 1\n", { mode: 0o755 });
+      const scaffolded = discoverProbes(PROBES_DIR).filter(({ scaffoldPath }) => scaffoldPath);
+      assert.ok(scaffolded.length > 0);
+      for (const { id, scaffoldPath } of scaffolded) {
+        const { status, stderr } = spawnSync("bash", [scaffoldPath, join(dir, id)], {
+          encoding: "utf8",
+          env: { ...process.env, [source]: config },
+        });
+        assert.equal(status, 0, `${id}: ${stderr}`);
+      }
+    });
+  });
+}
 
 test("stripped detection control fails all probes on violating transcripts and compareSuites reports delta", async () => {
   const treatment = await runSuite({
@@ -560,7 +581,6 @@ test("claude, codex, and gemini adapters wire --effort (or fail fast) and surfac
       { prompt: "Check repo", workspace: dir, instructionsFile: rulesPath, control: "stripped" },
       {},
     );
-    // Why: both arms get the same time notice, so only the instructions under test differ.
     assert.match(claudeStripped[claudeStripped.indexOf("-p") + 1], /^Check repo\n\nTime budget: /u);
     assert.equal(claudeStripped.includes("--append-system-prompt-file"), false);
 

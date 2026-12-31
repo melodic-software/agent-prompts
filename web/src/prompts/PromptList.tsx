@@ -3,6 +3,7 @@ import { GENERAL_SLUG } from "../domain/sources.ts";
 import type { PromptItem } from "../domain/types.ts";
 import { useApp } from "../frame/AppContext.tsx";
 import { type Entry, SideList } from "../frame/SideList.tsx";
+import { categoryLook, KIND } from "../look/look.ts";
 
 const byTitle = (a: PromptItem, b: PromptItem) => a.title.localeCompare(b.title, "en");
 
@@ -30,16 +31,16 @@ export function PromptList() {
       label="Prompts"
       groups={[
         { title: "", items: top.map(toEntry) },
-        ...(own.length > 0 ? [{ title: "Your prompts", items: own.map(toEntry) }] : []),
+        ...(own.length > 0
+          ? [{ title: "Your prompts", look: KIND.own, items: own.map(toEntry) }]
+          : []),
         ...categories.map((category) => ({
           title: category,
+          look: categoryLook(category),
           items: shipped.filter((item) => item.category === category).map(toEntry),
         })),
       ]}
-      action={{
-        label: "New prompt",
-        run: () => openWindow({ kind: "edit-prompt" }),
-      }}
+      action={{ label: "New prompt", run: () => openWindow({ kind: "edit-prompt" }) }}
     />
   );
 }

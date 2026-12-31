@@ -38,6 +38,6 @@
 - Deterministic Simulation Testing / DST
 - Simulated network, disk, scheduler, and virtual clock
 - Reproducible seed replay
-- Deterministic fault injection (packet loss, partitions, corruption, skew)
+- Deterministic fault injection (packet loss, partitions, corruption, skew; inside a simulator, so a failing run can be replayed)
 - Linearizability and serializability history checking
-- Adversarial fault injection and chaos-style invariant assertions
+- Invariant assertions under injected faults
