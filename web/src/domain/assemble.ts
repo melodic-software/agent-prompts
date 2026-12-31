@@ -6,7 +6,7 @@ import {
 } from "./lifecycleStages.ts";
 import {
   applyStandaloneEffectiveDefaults,
-  getParamValue,
+  getEffectiveParamValue,
   renderParameterizedBody,
   resolveGeneralTaskSection,
   stripStandalonePlaceholderFooter,
@@ -30,7 +30,6 @@ import {
   resolveVocabDocs,
 } from "./vocabulary.ts";
 
-export { getParamValue } from "./promptAssemblyRendering.ts";
 export { EMPTY_SESSION_OVERRIDES };
 
 interface AssemblyContext {
@@ -273,15 +272,15 @@ export function buildAssembledPrompt(options: {
     : "";
   const vocabDocs =
     options.vocabDocs ?? resolveVocabDocs(manifest.vocabularies ?? [], effective.vocabSlugs);
+  const param = (name: string) => getEffectiveParamValue(item, name, effective, paramValues);
   const ctx: AssemblyContext = {
     manifest,
     item,
     profile,
     effective,
-    param: (name) => getParamValue(item, name, paramValues, profile, sessionOverrides),
-    renderBody: () =>
-      renderParameterizedBody(item, effective, paramValues, profile, sessionOverrides),
-    generalTask: () => resolveGeneralTaskSection(item, paramValues, profile, sessionOverrides),
+    param,
+    renderBody: () => renderParameterizedBody(item, param),
+    generalTask: () => resolveGeneralTaskSection(param),
     stageRuleDocs,
     stageContextBlock,
     vocabDocs,

@@ -1,5 +1,6 @@
 import { useMemo, useRef, useState } from "react";
 
+import { LIST_FORMAT_LABELS } from "../domain/copyFormats.ts";
 import {
   type AppRoute,
   buildShareUrl as buildShareUrlHelper,
@@ -25,7 +26,7 @@ import { scrollElementIntoView, useCopiedKey } from "../state/uiHooks.ts";
 import { useMarkdownNavigation } from "./MarkdownContent.tsx";
 import { type CuratorDialogMode, VocabCuratorDialog } from "./VocabCuratorDialog.tsx";
 import { VocabOrchestrateDialog } from "./VocabOrchestrateDialog.tsx";
-import { COPY_LABELS, VocabSelectionTray } from "./VocabSelectionTray.tsx";
+import { VocabSelectionTray } from "./VocabSelectionTray.tsx";
 import { VocabViewBody } from "./VocabViewBody.tsx";
 import type { VocabOrchestrateTarget, VocabularyViewProps } from "./vocabViewContracts.ts";
 
@@ -124,14 +125,14 @@ export function VocabularyView(props: VocabularyViewProps) {
 
   function handleCopySingle(doc: VocabDoc) {
     const text = buildCopyOutput([doc], vocab.vocabCopyMode, rawBase);
-    const label = COPY_LABELS[vocab.vocabCopyMode];
+    const label = LIST_FORMAT_LABELS[vocab.vocabCopyMode];
     void props.onCopyText(text, `Copied "${doc.title}" (${label})`);
   }
 
   function handleCopySelected() {
     if (selectedVocabs.length === 0) return;
     const text = buildCopyOutput(selectedVocabs, vocab.vocabCopyMode, rawBase);
-    const label = COPY_LABELS[vocab.vocabCopyMode];
+    const label = LIST_FORMAT_LABELS[vocab.vocabCopyMode];
     const msg =
       selectedVocabs.length === 1 && selectedVocabs[0]
         ? `Copied "${selectedVocabs[0].title}" (${label})`

@@ -280,8 +280,6 @@ export function ComposerView(props: ComposerViewProps) {
                   visibleParams={visibleParams}
                   effective={eff}
                   paramValues={paramValues}
-                  activeProfile={activeProfile}
-                  sessionOverrides={sessionOverrides}
                   isCopiedValue={isCopiedValue}
                   onSetParam={onSetParam}
                   onResetParams={onResetParams}

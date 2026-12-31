@@ -4,6 +4,11 @@ export type { CardStage };
 export type ActiveTab = "prompts" | "cards" | "rules" | "vocabulary" | "guides";
 export type DeliveryMode = "ask-before-merge" | "end-to-end" | "ask-before-commit" | "read-only";
 
+/** "prompt-default" lets each prompt decide, as shipped; a delivery mode holds for all prompts. */
+export type ProfileDelivery = DeliveryMode | "prompt-default";
+export type DeliverySource =
+  "session override" | "task parameter" | "task output mode" | "task default" | "profile default";
+
 export type ContextLoading = "progressive" | "exhaustive";
 export type OutputMode = "inline" | "compact" | "task-only";
 export type LifecycleStage =
@@ -228,7 +233,9 @@ export interface Profile {
   readonly name: string;
   readonly builtin?: boolean;
   readonly optInDeploy?: boolean;
-  readonly deliveryMode: DeliveryMode;
+  readonly deliveryMode: ProfileDelivery;
+  /** Set by builds that know "prompt-default"; without it, ask-before-merge of Universal was never a choice. */
+  readonly deliveryRevision?: 2;
   readonly contextLoading: ContextLoading;
   readonly defaultScope: string;
   readonly harness: string;
@@ -254,13 +261,21 @@ export interface SessionOverrides {
   readonly refPin: RefPin;
 }
 
-export interface EffectiveSettings {
+/** What an agent may do, decided once for the delivery mode and the prompt's own OUTPUT_MODE. */
+export interface Permission {
+  readonly deliveryMode: DeliveryMode;
+  readonly deliverySource: DeliverySource;
+  /** The OUTPUT_MODE in the text; null for a prompt without one. */
+  readonly taskOutputMode: string | null;
+  /** The field that holds the other one back because it is stricter. */
+  readonly heldBackBy: "OUTPUT_MODE" | "DELIVERY_MODE" | null;
+}
+
+export interface EffectiveSettings extends Permission {
   readonly wrapperOn: boolean;
   readonly lifecycleStage: LifecycleStage;
   readonly customRuleRefs: readonly string[];
   readonly outputMode: OutputMode;
-  readonly deliveryMode: DeliveryMode;
-  readonly deliverySource: string;
   readonly contextLoading: ContextLoading;
   readonly scope: string;
   readonly harness: string;

@@ -1,10 +1,11 @@
-import { sameStringList, savedParamValue } from "./promptAssemblyRendering.ts";
+import { describeProfileDelivery, resolvePermission } from "./permission.ts";
+import { sameStringList } from "./promptAssemblyRendering.ts";
 import type {
   ContextLoading,
-  DeliveryMode,
   EffectiveSettings,
   OutputMode,
   ParamValuesMap,
+  Permission,
   Profile,
   PromptItem,
   SessionOverrides,
@@ -23,71 +24,16 @@ export const EMPTY_SESSION_OVERRIDES: SessionOverrides = {
   refPin: "main",
 };
 
-export const DELIVERY_MODES: readonly DeliveryMode[] = [
-  "ask-before-merge",
-  "end-to-end",
-  "ask-before-commit",
-  "read-only",
-];
-
 export const OUTPUT_MODES: readonly OutputMode[] = ["compact", "inline", "task-only"];
 export const CONTEXT_LOADING_MODES: readonly ContextLoading[] = ["progressive", "exhaustive"];
 
-export function isDeliveryMode(value: unknown): value is DeliveryMode {
-  return DELIVERY_MODES.some((mode) => mode === value);
-}
-
-function isReadOnlyTask(item: PromptItem, paramValues: ParamValuesMap): boolean {
-  const spec = item.params.find((p) => p.name === "OUTPUT_MODE");
-  if (!spec) return false;
-  const outputMode = savedParamValue(item, "OUTPUT_MODE", paramValues) ?? spec.default;
-  return outputMode === "read-only" || outputMode === "report-only" || outputMode === "plan-only";
-}
-
-type DeliverySetting = Pick<EffectiveSettings, "deliveryMode" | "deliverySource">;
 type ProfileSettings = Omit<
   EffectiveSettings,
-  "deliverySource" | "refPin" | "isModifiedFromProfile" | "canSaveToProfile"
+  | Exclude<keyof Permission, "deliveryMode">
+  | "refPin"
+  | "isModifiedFromProfile"
+  | "canSaveToProfile"
 >;
-
-function resolveDefaultDelivery(
-  item: PromptItem,
-  profile: Profile,
-  paramValues: ParamValuesMap,
-): DeliverySetting {
-  if (isReadOnlyTask(item, paramValues)) {
-    return { deliveryMode: "read-only", deliverySource: "task output mode" };
-  }
-  const taskDefault = item.params.find((p) => p.name === "DELIVERY_MODE")?.default;
-  if (
-    profile.builtin &&
-    profile.deliveryMode === "ask-before-merge" &&
-    isDeliveryMode(taskDefault)
-  ) {
-    return { deliveryMode: taskDefault, deliverySource: "task default" };
-  }
-  return { deliveryMode: profile.deliveryMode, deliverySource: "profile default" };
-}
-
-function resolveDeliverySetting(
-  item: PromptItem,
-  sessionOverrides: SessionOverrides,
-  paramValues: ParamValuesMap,
-  fallback: DeliverySetting,
-): DeliverySetting {
-  if (sessionOverrides.deliveryMode !== null) {
-    return { deliveryMode: sessionOverrides.deliveryMode, deliverySource: "session override" };
-  }
-  const { DELIVERY_MODE: saved } = paramValues[item.slug] ?? {};
-  if (
-    !isReadOnlyTask(item, paramValues) &&
-    item.params.some((p) => p.name === "DELIVERY_MODE") &&
-    isDeliveryMode(saved)
-  ) {
-    return { deliveryMode: saved, deliverySource: "task parameter" };
-  }
-  return fallback;
-}
 
 function differsFromDefaults(
   defaults: ProfileSettings,
@@ -119,13 +65,17 @@ export function resolveEffectiveSettings(
   sessionOverrides: SessionOverrides,
   paramValues: ParamValuesMap,
 ): EffectiveSettings {
-  const defaultDelivery = resolveDefaultDelivery(item, profile, paramValues);
+  const { DELIVERY_MODE: _chosenHere, ...otherValues } = paramValues[item.slug] ?? {};
+  const byProfile = resolvePermission(item, profile, null, {
+    [item.slug]: otherValues,
+  });
+  const permission = resolvePermission(item, profile, sessionOverrides.deliveryMode, paramValues);
   const defaults: ProfileSettings = {
     wrapperOn: profile.wrapperOn,
     lifecycleStage: profile.lifecycleStage ?? "auto",
     customRuleRefs: profile.customRuleRefs ?? [],
     outputMode: profile.outputMode,
-    deliveryMode: defaultDelivery.deliveryMode,
+    deliveryMode: byProfile.deliveryMode,
     contextLoading: profile.contextLoading,
     scope: profile.defaultScope,
     harness: profile.harness,
@@ -136,7 +86,7 @@ export function resolveEffectiveSettings(
     lifecycleStage: sessionOverrides.lifecycleStage ?? defaults.lifecycleStage,
     customRuleRefs: sessionOverrides.customRuleRefs ?? defaults.customRuleRefs,
     outputMode: sessionOverrides.outputMode ?? defaults.outputMode,
-    ...resolveDeliverySetting(item, sessionOverrides, paramValues, defaultDelivery),
+    ...permission,
     contextLoading: sessionOverrides.contextLoading ?? defaults.contextLoading,
     scope: sessionOverrides.scope ?? defaults.scope,
     harness: sessionOverrides.harness ?? defaults.harness,
@@ -149,11 +99,13 @@ export function resolveEffectiveSettings(
     isModifiedFromProfile:
       differsFromDefaults(defaults, resolved, sessionOverrides) ||
       sessionOverrides.refPin !== "main",
-    canSaveToProfile: differsFromDefaults(
-      { ...defaults, deliveryMode: profile.deliveryMode },
-      { ...resolved, deliveryMode: sessionOverrides.deliveryMode ?? profile.deliveryMode },
-      sessionOverrides,
-    ),
+    canSaveToProfile:
+      (sessionOverrides.deliveryMode ?? profile.deliveryMode) !== profile.deliveryMode ||
+      differsFromDefaults(
+        defaults,
+        { ...resolved, deliveryMode: defaults.deliveryMode },
+        sessionOverrides,
+      ),
   };
 }
 
@@ -184,10 +136,10 @@ export function describeSavedProfile(
   paramValues: ParamValuesMap,
 ): string {
   const eff = resolveEffectiveSettings(item, saved, EMPTY_SESSION_OVERRIDES, paramValues);
-  const message = `Saved defaults to "${saved.name}" (delivery mode: ${saved.deliveryMode})`;
+  const message = `Saved defaults to "${saved.name}" (delivery mode: ${describeProfileDelivery(saved.deliveryMode)})`;
   return eff.deliveryMode === saved.deliveryMode
     ? message
-    : `${message}; this task still uses ${eff.deliveryMode}`;
+    : `${message}; this task uses ${eff.deliveryMode}`;
 }
 
 /** The settings of this session that differ from the profile, in words. */

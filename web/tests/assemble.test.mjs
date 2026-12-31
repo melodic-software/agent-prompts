@@ -457,7 +457,7 @@ describe("prompt assembly", () => {
     const editing = assemble(findPrompt("tighten-copywriting"));
     assert.match(editing.text, /- `DELIVERY_MODE`: `ask-before-merge`/);
 
-    const picked = assemble(findPrompt("audit-dependencies"), {
+    const picked = assemble(findPrompt("tighten-copywriting"), {
       overrides: { deliveryMode: "ask-before-commit" },
     });
     assert.match(picked.text, /- `DELIVERY_MODE`: `ask-before-commit`/);

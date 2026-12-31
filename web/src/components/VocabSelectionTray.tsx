@@ -1,21 +1,10 @@
 import { useState } from "react";
 
+import { LIST_FORMAT_OPTIONS } from "../domain/copyFormats.ts";
 import type { VocabCopyMode, VocabDoc } from "../domain/types.ts";
 import { estimateVocabTokens, getVocabFamilyKey } from "../domain/vocabulary.ts";
 import { Icon } from "./Icons.tsx";
 import { SegmentedControl } from "./SegmentedControl.tsx";
-
-export const COPY_LABELS: Readonly<Record<VocabCopyMode, string>> = {
-  terms: "Term list",
-  diagnostic: "Diagnostic",
-  urls: "Compact URLs",
-};
-
-const COPY_MODES: readonly (readonly [VocabCopyMode, string])[] = [
-  ["terms", COPY_LABELS.terms],
-  ["diagnostic", COPY_LABELS.diagnostic],
-  ["urls", COPY_LABELS.urls],
-];
 
 interface VocabSelectionTrayProps {
   readonly selectedVocabs: readonly VocabDoc[];
@@ -149,7 +138,7 @@ export function VocabSelectionTray(props: VocabSelectionTrayProps) {
           <div className="tray-secondary tray-copy-mode-wrap">
             <SegmentedControl
               ariaLabel="Vocabulary copy mode"
-              options={COPY_MODES}
+              options={LIST_FORMAT_OPTIONS}
               value={copyMode}
               onChange={onCopyModeChange}
             />

@@ -1,10 +1,10 @@
 import {
   CONTEXT_LOADING_MODES,
   EMPTY_SESSION_OVERRIDES,
-  isDeliveryMode,
   OUTPUT_MODES,
 } from "../domain/effectiveSettings.ts";
 import { isLifecycleStage } from "../domain/lifecycleStages.ts";
+import { isDeliveryMode } from "../domain/permission.ts";
 import type {
   ParamValuesMap,
   PersistedState,

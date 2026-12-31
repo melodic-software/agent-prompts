@@ -1,10 +1,6 @@
-import {
-  CONTEXT_LOADING_MODES,
-  DELIVERY_MODES,
-  isDeliveryMode,
-  OUTPUT_MODES,
-} from "../../web/src/domain/effectiveSettings.ts";
+import { CONTEXT_LOADING_MODES, OUTPUT_MODES } from "../../web/src/domain/effectiveSettings.ts";
 import { isLifecycleStage, LIFECYCLE_STAGE_SPECS } from "../../web/src/domain/lifecycleStages.ts";
+import { DELIVERY_MODES, isDeliveryMode } from "../../web/src/domain/permission.ts";
 import type {
   ContextLoading,
   DeliveryMode,

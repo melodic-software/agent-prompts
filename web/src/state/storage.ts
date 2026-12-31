@@ -1,9 +1,6 @@
-import {
-  CONTEXT_LOADING_MODES,
-  isDeliveryMode,
-  OUTPUT_MODES,
-} from "../domain/effectiveSettings.ts";
+import { CONTEXT_LOADING_MODES, OUTPUT_MODES } from "../domain/effectiveSettings.ts";
 import { isLifecycleStage } from "../domain/lifecycleStages.ts";
+import { isProfileDelivery } from "../domain/permission.ts";
 import { createDefaultUniversalProfile, createProfileDefaults } from "../domain/sources.ts";
 import type {
   ParamSpec,
@@ -30,11 +27,11 @@ interface PersistedPrefs {
 }
 
 export function normalizeProfile(raw: Partial<Profile>): Profile {
-  const base = createDefaultUniversalProfile();
+  const base = createProfileDefaults();
   return {
-    id: nonEmptyString(raw.id, base.id),
-    name: nonEmptyString(raw.name, base.name),
-    deliveryMode: isDeliveryMode(raw.deliveryMode) ? raw.deliveryMode : base.deliveryMode,
+    id: nonEmptyString(raw.id, "universal"),
+    name: nonEmptyString(raw.name, "Universal"),
+    deliveryMode: isProfileDelivery(raw.deliveryMode) ? raw.deliveryMode : base.deliveryMode,
     contextLoading: oneOf(CONTEXT_LOADING_MODES, raw.contextLoading, base.contextLoading),
     defaultScope: stringOrEmpty(raw.defaultScope),
     harness: nonEmptyString(raw.harness, base.harness),
@@ -49,7 +46,19 @@ export function normalizeProfile(raw: Partial<Profile>): Profile {
 }
 
 export function normalizeUniversalProfile(raw: Partial<Profile>): Profile {
-  return { ...normalizeProfile(raw), id: "universal", name: "Universal", builtin: true };
+  const shipped = createDefaultUniversalProfile();
+  const isChoice =
+    isProfileDelivery(raw.deliveryMode) &&
+    (raw.deliveryRevision === 2 || raw.deliveryMode !== "ask-before-merge");
+  const profile = normalizeProfile(raw);
+  return {
+    ...profile,
+    id: shipped.id,
+    name: shipped.name,
+    builtin: true,
+    deliveryMode: isChoice ? profile.deliveryMode : shipped.deliveryMode,
+    deliveryRevision: 2,
+  };
 }
 
 export function normalizeCustomProfiles(raws: readonly unknown[]): Profile[] {

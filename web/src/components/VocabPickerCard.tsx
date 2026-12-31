@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 
+import { FORMAT_LABELS } from "../domain/copyFormats.ts";
 import type { OutputMode, VocabDoc, VocabPreset } from "../domain/types.ts";
 import {
   estimateVocabTokens,
@@ -89,7 +90,7 @@ export function VocabPickerCard(props: VocabPickerCardProps) {
           {sizeBadge ? <span className="tag tag-accent tabular">{sizeBadge}</span> : null}
           {skippedProfileDefaultInTaskOnly ? (
             <span className="field-hint">
-              Profile default skipped in Task only{" "}
+              Profile default skipped in {FORMAT_LABELS["task-only"]}{" "}
               <button
                 type="button"
                 className="md-rel-link"

@@ -1,9 +1,6 @@
-import {
-  CONTEXT_LOADING_MODES,
-  DELIVERY_MODES,
-  OUTPUT_MODES,
-} from "../../web/src/domain/effectiveSettings.ts";
+import { CONTEXT_LOADING_MODES, OUTPUT_MODES } from "../../web/src/domain/effectiveSettings.ts";
 import { LIFECYCLE_STAGE_SPECS } from "../../web/src/domain/lifecycleStages.ts";
+import { DELIVERY_MODES } from "../../web/src/domain/permission.ts";
 import {
   CLI_NAME,
   type CommandName,

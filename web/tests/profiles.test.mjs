@@ -8,7 +8,7 @@ import {
   EMPTY_SESSION_OVERRIDES,
   resolveEffectiveSettings,
 } from "../src/domain/effectiveSettings.ts";
-import { createDefaultUniversalProfile } from "../src/domain/sources.ts";
+import { createDefaultUniversalProfile, createProfileDefaults } from "../src/domain/sources.ts";
 import { buildLocalVocabDoc, parseBackup, stripOwnTitle } from "../src/state/backup.ts";
 import {
   createOptInOrgProfile,
@@ -112,13 +112,13 @@ describe("saved profiles", () => {
       }
     });
 
-    test(`${label} falls back to ask-before-merge for an invalid delivery mode`, () => {
+    test(`${label} falls back to the shipped delivery mode for an invalid one`, () => {
       for (const deliveryMode of INVALID_DELIVERY_MODES) {
         const restored = restore({
           universalProfile: { ...createDefaultUniversalProfile(), deliveryMode },
           customProfiles: [{ ...NEW_PROFILE, deliveryMode }],
         });
-        assert.equal(restored.universalProfile.deliveryMode, "ask-before-merge");
+        assert.equal(restored.universalProfile.deliveryMode, "prompt-default");
         assert.equal(restored.customProfiles[0].deliveryMode, "ask-before-merge");
       }
     });
@@ -171,8 +171,8 @@ describe("saved profiles", () => {
   }
 
   test("the opt-in organization profile uses the default settings", () => {
-    const { builtin, ...defaults } = createDefaultUniversalProfile();
-    assert.equal(builtin, true);
+    const defaults = createProfileDefaults();
+    assert.equal(defaults.deliveryMode, "ask-before-merge");
     assert.deepEqual(createOptInOrgProfile("https://example.com/o.md", " Org ", "- Rule"), {
       ...defaults,
       id: "deploy-org-opt-in",
@@ -191,7 +191,7 @@ describe("saved profiles", () => {
       {},
     );
     assert.equal(saved.defaultScope, "src/");
-    assert.equal(saved.deliveryMode, "ask-before-merge");
+    assert.equal(saved.deliveryMode, "prompt-default");
     assert.equal(resolveFor("tighten-copywriting", saved).deliveryMode, "ask-before-merge");
   });
 
@@ -233,10 +233,10 @@ describe("saved profiles", () => {
     );
   });
 
-  test("the save message says when the task still uses its own delivery mode", () => {
+  test("the save message says when the task uses its own delivery mode", () => {
     const item = findPrompt("drain-repository-backlog");
     const expected =
-      'Saved defaults to "Universal" (delivery mode: ask-before-merge); this task still uses end-to-end';
+      'Saved defaults to "Universal" (delivery mode: As the prompt says); this task uses end-to-end';
     const universal = createDefaultUniversalProfile();
     assert.equal(resolveFor(item.slug, universal).deliverySource, "task default");
     assert.equal(describeSavedProfile(item, universal, {}), expected);
@@ -303,7 +303,7 @@ test("saving is offered only when it would change the profile", () => {
       { ...EMPTY_SESSION_OVERRIDES, ...overrides },
       paramValues,
     ).canSaveToProfile;
-  assert.equal(canSave({ deliveryMode: "ask-before-merge" }), false);
+  assert.equal(canSave({ deliveryMode: "ask-before-merge" }), true);
   assert.equal(canSave({ refPin: "sha" }), false);
   assert.equal(canSave({}, { [item.slug]: { DELIVERY_MODE: "read-only" } }), false);
   assert.equal(canSave({ deliveryMode: "read-only" }), true);

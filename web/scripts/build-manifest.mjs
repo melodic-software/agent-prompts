@@ -3,6 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
+import taxonomy from "../../prompts/taxonomy.json" with { type: "json" };
 import { buildCatalog, hasCommit } from "../src/domain/catalog.ts";
 import { splitTableRow } from "../src/domain/tableRow.ts";
 import { buildCards } from "./build-cards-manifest.mjs";
@@ -19,6 +20,7 @@ import {
   RESERVED_VOCAB_DIRS,
   validateVocabFlows,
 } from "./build-vocab-manifest.mjs";
+import { checkOutputModes } from "./output-modes.mjs";
 
 export {
   buildVocabFlows,
@@ -297,6 +299,9 @@ function buildTaskPrompt(ctx, tasksRoot, slug, catMap) {
   const primaryFile = promptMd === null ? "verbatim.md" : "prompt.md";
   const { sourceLabel, sourceUrl } = parseAttribution(readme);
   const catInfo = catMap.get(slug) ?? { category: "Other", slot: "Task" };
+  const params = parseReadmeParams(readmeLines);
+  const outputMode = params.find((param) => param.name === "OUTPUT_MODE");
+  if (outputMode) checkOutputModes(outputMode, taxonomy.outputModes, slug);
 
   return {
     slug,
@@ -314,7 +319,7 @@ function buildTaskPrompt(ctx, tasksRoot, slug, catMap) {
     promptMd,
     verbatimMd,
     harnesses: readTaskHarnesses(ctx, slug),
-    params: parseReadmeParams(readmeLines),
+    params,
   };
 }
 

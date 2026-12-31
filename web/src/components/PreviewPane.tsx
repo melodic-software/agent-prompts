@@ -1,5 +1,6 @@
 import { type KeyboardEvent, useId, useRef, useState } from "react";
 
+import { FORMAT_OPTIONS } from "../domain/copyFormats.ts";
 import { blobBaseUrl, githubBlobUrl } from "../domain/sources.ts";
 import type {
   ActiveTab,
@@ -28,12 +29,6 @@ interface PreviewPaneProps {
   readonly onCopyText: (text: string, toastMessage?: string) => Promise<void>;
   readonly onOpenDoc: (tab: ActiveTab, id: string, hash?: string) => void;
 }
-
-const OUTPUT_MODES: readonly (readonly [OutputMode, string])[] = [
-  ["compact", "Compact URLs"],
-  ["inline", "Inline"],
-  ["task-only", "Task only"],
-];
 
 const PANEL_STYLE = { display: "flex", flexDirection: "column", gap: 12, minWidth: 0 } as const;
 
@@ -248,7 +243,7 @@ export function PreviewPane(props: PreviewPaneProps) {
           {composeTab === "assembled" ? (
             <SegmentedControl
               ariaLabel="Output format"
-              options={OUTPUT_MODES}
+              options={FORMAT_OPTIONS}
               value={outputMode}
               testId="output-mode"
               onChange={onOutputModeChange}

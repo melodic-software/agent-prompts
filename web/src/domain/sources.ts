@@ -27,7 +27,14 @@ export function createProfileDefaults(): Omit<Profile, "id" | "name" | "builtin"
 }
 
 export function createDefaultUniversalProfile(): Profile {
-  return { id: "universal", name: "Universal", builtin: true, ...createProfileDefaults() };
+  return {
+    ...createProfileDefaults(),
+    id: "universal",
+    name: "Universal",
+    builtin: true,
+    deliveryMode: "prompt-default",
+    deliveryRevision: 2,
+  };
 }
 
 export function createNewProfile(): Profile {

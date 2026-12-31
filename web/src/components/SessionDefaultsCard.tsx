@@ -1,5 +1,6 @@
-import { CONTEXT_LOADING_MODES, DELIVERY_MODES } from "../domain/effectiveSettings.ts";
+import { CONTEXT_LOADING_MODES } from "../domain/effectiveSettings.ts";
 import { getLifecycleStageSpec } from "../domain/lifecycleStages.ts";
+import { DELIVERY_MODES } from "../domain/permission.ts";
 import type {
   DeliveryMode,
   EffectiveSettings,

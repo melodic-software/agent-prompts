@@ -1,6 +1,8 @@
-import { CONTEXT_LOADING_MODES, DELIVERY_MODES } from "../domain/effectiveSettings.ts";
+import { FORMAT_OPTIONS } from "../domain/copyFormats.ts";
+import { CONTEXT_LOADING_MODES } from "../domain/effectiveSettings.ts";
 import { LIFECYCLE_STAGE_SPECS } from "../domain/lifecycleStages.ts";
-import type { LifecycleStage, OutputMode, Profile, VocabDoc } from "../domain/types.ts";
+import { DELIVERY_MODES, describeProfileDelivery } from "../domain/permission.ts";
+import type { LifecycleStage, Profile, ProfileDelivery, VocabDoc } from "../domain/types.ts";
 import { ProfileVocabField } from "./ProfileVocabField.tsx";
 import { SwitchRow } from "./Switch.tsx";
 
@@ -17,11 +19,9 @@ type SelectOption<T extends string> = readonly [value: T, label: string];
 
 const selfLabeled = <T extends string>(value: T): SelectOption<T> => [value, value];
 
-const OUTPUT_OPTIONS: readonly SelectOption<OutputMode>[] = [
-  ["compact", "Compact URLs (recommended)"],
-  ["inline", "Inline (modular)"],
-  ["task-only", "Task only"],
-];
+const DELIVERY_OPTIONS = (["prompt-default", ...DELIVERY_MODES] as const).map(
+  (mode): SelectOption<ProfileDelivery> => [mode, describeProfileDelivery(mode)],
+);
 
 function ProfileSelectField<T extends string>(props: {
   readonly id: string;
@@ -80,7 +80,7 @@ export function ProfileDefaultsFields(props: ProfileDefaultsFieldsProps) {
           id="pfDelivery"
           label="Default delivery mode"
           value={draft.deliveryMode}
-          options={DELIVERY_MODES.map(selfLabeled)}
+          options={DELIVERY_OPTIONS}
           disabled={readOnly}
           onChange={(deliveryMode) => onChange({ ...draft, deliveryMode })}
         />
@@ -107,7 +107,7 @@ export function ProfileDefaultsFields(props: ProfileDefaultsFieldsProps) {
           id="pfOutput"
           label="Default copy format"
           value={draft.outputMode}
-          options={OUTPUT_OPTIONS}
+          options={FORMAT_OPTIONS}
           disabled={readOnly}
           onChange={(outputMode) => onChange({ ...draft, outputMode })}
         />

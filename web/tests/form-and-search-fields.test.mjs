@@ -119,15 +119,15 @@ describe("form and search fields", () => {
     assert.ok(
       html.includes(
         select("pfOutput", "Default copy format", [
-          ["compact", "Compact URLs (recommended)"],
-          ["inline", "Inline (modular)"],
-          ["task-only", "Task only"],
+          ["compact", "Links"],
+          ["inline", "Full text"],
+          ["task-only", "Task text only"],
         ]),
       ),
     );
     assert.match(
       html,
-      /for="pfDelivery">Default delivery mode<\/label><select id="pfDelivery" class="select"><option value="([^"]+)"[^>]*>\1</,
+      /for="pfDelivery">Default delivery mode<\/label><select id="pfDelivery" class="select"><option value="prompt-default" selected="">As the prompt says<\/option><option value="([^"]+)">\1</,
     );
     assert.match(
       html,

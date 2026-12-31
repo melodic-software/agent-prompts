@@ -1,5 +1,7 @@
 import type { RefObject } from "react";
 
+import { FORMAT_LABELS } from "../domain/copyFormats.ts";
+import { describeProfileDelivery } from "../domain/permission.ts";
 import type { ActiveTab, Profile, ThemeMode, VocabDoc } from "../domain/types.ts";
 import { resolveVocabDocs } from "../domain/vocabulary.ts";
 import { usePopover } from "../state/uiHooks.ts";
@@ -304,8 +306,9 @@ export function Header(props: HeaderProps) {
                   className="field-hint"
                   style={{ borderTop: "var(--hairline) solid var(--border)", paddingTop: 8 }}
                 >
-                  Defaults: {activeProfile.deliveryMode} · {activeProfile.contextLoading} ·{" "}
-                  {activeProfile.harness} · {activeProfile.outputMode}
+                  Defaults: {describeProfileDelivery(activeProfile.deliveryMode)} ·{" "}
+                  {activeProfile.contextLoading} · {activeProfile.harness} ·{" "}
+                  {FORMAT_LABELS[activeProfile.outputMode]}
                   {defaultVocabCount > 0 ? ` · ${defaultVocabCount} vocab` : ""}
                 </div>
               </div>

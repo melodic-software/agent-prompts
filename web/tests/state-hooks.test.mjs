@@ -4,7 +4,11 @@ import { after, describe, test } from "node:test";
 import { useState } from "react";
 
 import { ruleDocToRoutePath, serializeRoute } from "../src/domain/routing.ts";
-import { createDefaultUniversalProfile, createNewProfile } from "../src/domain/sources.ts";
+import {
+  createDefaultUniversalProfile,
+  createNewProfile,
+  createProfileDefaults,
+} from "../src/domain/sources.ts";
 import {
   act,
   FakeElement,
@@ -414,9 +418,11 @@ describe("state hooks", () => {
 
   test("a new profile starts from the default settings and deleted lists leave every profile", async () => {
     const created = createNewProfile();
-    const { builtin, ...defaults } = createDefaultUniversalProfile();
-    assert.equal(builtin, true);
-    assert.deepEqual(created, { ...defaults, id: created.id, name: "New profile" });
+    assert.deepEqual(created, {
+      ...createProfileDefaults(),
+      id: created.id,
+      name: "New profile",
+    });
 
     const list = { slug: "local-a-1", title: "A", content: "# A\n\n- term" };
     saveState({ localVocabs: [list] });

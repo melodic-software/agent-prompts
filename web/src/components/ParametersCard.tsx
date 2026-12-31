@@ -1,14 +1,7 @@
 import { type FocusEvent, useState } from "react";
 
-import { getParamValue } from "../domain/assemble.ts";
-import type {
-  EffectiveSettings,
-  ParamSpec,
-  ParamValuesMap,
-  Profile,
-  PromptItem,
-  SessionOverrides,
-} from "../domain/types.ts";
+import { getEffectiveParamValue } from "../domain/promptAssemblyRendering.ts";
+import type { EffectiveSettings, ParamSpec, ParamValuesMap, PromptItem } from "../domain/types.ts";
 import { scheduleFrame } from "../state/uiHooks.ts";
 import { Icon } from "./Icons.tsx";
 
@@ -17,8 +10,6 @@ interface ParametersCardProps {
   readonly visibleParams: readonly ParamSpec[];
   readonly effective: EffectiveSettings;
   readonly paramValues: ParamValuesMap;
-  readonly activeProfile: Profile;
-  readonly sessionOverrides: SessionOverrides;
   readonly isCopiedValue: (slug: string, name: string) => boolean;
   readonly onSetParam: (slug: string, name: string, value: string) => void;
   readonly onResetParams: (slug: string) => void;
@@ -160,22 +151,12 @@ function ParamField(props: ParamFieldProps) {
 }
 
 export function ParametersCard(props: ParametersCardProps) {
-  const {
-    item,
-    visibleParams,
-    effective,
-    paramValues,
-    activeProfile,
-    sessionOverrides,
-    isCopiedValue,
-    onSetParam,
-    onResetParams,
-  } = props;
+  const { item, visibleParams, effective, paramValues, isCopiedValue, onSetParam, onResetParams } =
+    props;
 
   const [open, setOpen] = useState(true);
-  const taskBriefFilled =
-    getParamValue(item, "TASK_BRIEF", paramValues, activeProfile, sessionOverrides).trim().length >
-    0;
+  const shownValue = (name: string) => getEffectiveParamValue(item, name, effective, paramValues);
+  const taskBriefFilled = shownValue("TASK_BRIEF").trim().length > 0;
   const renderedParams = visibleParams.filter(
     (param) => !(param.name === "EMPTY_TASK_MODE" && taskBriefFilled),
   );
@@ -213,21 +194,15 @@ export function ParametersCard(props: ParametersCardProps) {
       <div id="paramsRegion" className={`collapse-region ${open ? "open" : ""}`} inert={!open}>
         <div className="collapse-inner">
           <div className="collapse-body">
-            {renderedParams.map((param) => {
-              const val =
-                param.name === "DELIVERY_MODE"
-                  ? effective.deliveryMode
-                  : getParamValue(item, param.name, paramValues, activeProfile, sessionOverrides);
-              return (
-                <ParamField
-                  key={param.name}
-                  param={param}
-                  val={val}
-                  isCopied={isCopiedValue(item.slug, param.name)}
-                  onChange={(nextVal) => onSetParam(item.slug, param.name, nextVal)}
-                />
-              );
-            })}
+            {renderedParams.map((param) => (
+              <ParamField
+                key={param.name}
+                param={param}
+                val={shownValue(param.name)}
+                isCopied={isCopiedValue(item.slug, param.name)}
+                onChange={(nextVal) => onSetParam(item.slug, param.name, nextVal)}
+              />
+            ))}
 
             <div style={{ display: "flex", justifyContent: "flex-end" }}>
               <button
