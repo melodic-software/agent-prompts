@@ -71,7 +71,7 @@ function oneSection(
   const section = sections.find(({ id }) => id === sectionId);
   if (!section) return null;
   const ids = section.items.map(({ id }) => id);
-  return { kind: "terms", slug, ids, shape: "section", termsOnly: false };
+  return { kind: "terms", slug, ids, format: "terms" };
 }
 
 interface OwnThings {

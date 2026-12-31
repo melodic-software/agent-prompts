@@ -1,6 +1,6 @@
 import { nextUniqueHeadingId } from "./markdown.ts";
 
-export type VocabTermItem = {
+type VocabTermItem = {
   readonly id: string;
   readonly raw: string;
   readonly lead: string;

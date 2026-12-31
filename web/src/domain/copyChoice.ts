@@ -83,7 +83,7 @@ export type CopyChoice =
   | AssignmentChoice
   | DocumentChoice;
 
-export type ExtraKind = "task" | "lists" | "cards" | "own-rules";
+type ExtraKind = "task" | "lists" | "cards" | "own-rules";
 
 /** A copy button says what it stands for; what is set at the time of the press decides the choice. */
 export type CopyRequest =

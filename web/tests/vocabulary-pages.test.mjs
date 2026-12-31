@@ -3,6 +3,7 @@ import { describe, test } from "node:test";
 
 import { parseVocabSections } from "../src/domain/vocabSections.ts";
 import { resolveFlowStageSlugs } from "../src/domain/vocabulary.ts";
+import { chooseLists, otherListCopies } from "../src/vocabulary/listCopies.ts";
 import { setupPages } from "./page-harness.mjs";
 import { findVocab, manifest } from "./support.mjs";
 
@@ -35,6 +36,22 @@ describe("the pages of Vocabulary", () => {
       ({ domainSlug, slug }) => !html.includes(`href="#/vocabulary/${domainSlug}/${slug}"`),
     );
     assert.deepEqual(lost, []);
+  });
+
+  test("every other form of a list and of ticked terms gives another text than Copy", async () => {
+    const { domainSlug, slug, content } = findVocab("composition");
+    const route = { kind: "vocab-list", domain: domainSlug, slug };
+    const { app } = await open(`#/vocabulary/${domainSlug}/${slug}`);
+    const ids = parseVocabSections(content)[0].items.map(({ id }) => id);
+    const whole = chooseLists({ slugs: [slug] });
+    const some = { kind: "terms", slug, ids, format: "terms" };
+    for (const main of [whole, some]) {
+      const forms = otherListCopies(app, { slugs: [slug] }, route, main);
+      const requests = [main, ...forms.flatMap(({ request }) => request ?? [])];
+      const texts = requests.map((request) => app.copies.preview(request).text);
+      assert.ok(texts.length > 5);
+      assert.equal(new Set(texts).size, texts.length);
+    }
   });
 
   test("ticked terms become what the bar copies", async () => {

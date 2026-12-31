@@ -91,18 +91,14 @@ function takeTerms(app: App, { doc, route, ids, total }: ListBarProps) {
     kind: "terms",
     slug,
     ids,
-    shape: "terms",
-    termsOnly: false,
+    format: "terms",
   } as const;
   return {
     hint: `${ids.length} of ${pluralizeTerms(total)}`,
     explanation: `Copy takes the ${pluralizeTerms(ids.length)} you ticked, not the whole list`,
     request: terms,
     label: `Copy ${pluralizeTerms(ids.length)}`,
-    copyAs: otherListCopies(app, { slugs: [slug], terms: { [slug]: ids } }, page, {
-      plain: { ...terms, termsOnly: true },
-      checklist: { ...terms, shape: "checklist" },
-    }),
+    copyAs: otherListCopies(app, { slugs: [slug], terms: { [slug]: ids } }, page, terms),
   };
 }
 
