@@ -333,13 +333,9 @@ function parseDomainReadme(domainMeta, readmeContent, helpers) {
   const summary = helpers.parseReadmeSummary(rawLines) || domainMeta.summary;
   const entries = [];
   const subGroups = [];
-  let currentSubGroup = null;
+  const ungrouped = { name: h1Title, count: 0, tierOrder: 0 };
+  let currentSubGroup = ungrouped;
   let inPresets = false;
-
-  function openSubGroup(name) {
-    currentSubGroup = { name, count: 0, tierOrder: subGroups.length };
-    subGroups.push(currentSubGroup);
-  }
 
   for (const rawLine of rawLines.slice(1)) {
     const line = rawLine.trim();
@@ -349,18 +345,17 @@ function parseDomainReadme(domainMeta, readmeContent, helpers) {
     }
     if (inPresets) continue;
     if (line.startsWith("### ")) {
-      openSubGroup(line.slice(4).trim());
+      currentSubGroup = { name: line.slice(4).trim(), count: 0, tierOrder: subGroups.length };
+      subGroups.push(currentSubGroup);
       continue;
     }
-    // A small domain lists its slices without headings; they form one group named after the domain.
     const entry = parseDomainEntryRow(line, {
       domainSlug: domainMeta.slug,
       domainTitle: h1Title,
-      subGroup: currentSubGroup?.name ?? h1Title,
-      tierOrder: currentSubGroup?.tierOrder ?? 0,
+      subGroup: currentSubGroup.name,
+      tierOrder: currentSubGroup.tierOrder,
     });
     if (entry) {
-      if (!currentSubGroup) openSubGroup(h1Title);
       entries.push(entry);
       currentSubGroup.count += 1;
     }
@@ -374,7 +369,9 @@ function parseDomainReadme(domainMeta, readmeContent, helpers) {
     title: h1Title,
     summary,
     entries,
-    subGroups: subGroups.map(({ name, count }) => ({ name, count })),
+    subGroups: [ungrouped, ...subGroups]
+      .filter(({ count }) => count > 0)
+      .map(({ name, count }) => ({ name, count })),
     presets,
   };
 }
