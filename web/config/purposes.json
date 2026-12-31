@@ -1,0 +1,33 @@
+{
+  "$schema": "./purposes.schema.json",
+  "default": "discuss",
+  "purposes": [
+    {
+      "id": "discuss",
+      "label": "Discuss",
+      "about": "The agent changes nothing and talks about the terms with you.",
+      "words": "to discuss",
+      "text": "Discuss the terms below with me and change no files yet, unless I ask for something else in this message. Say first which of them matter most for our current work and why, then ask me what I want to do with them."
+    },
+    {
+      "id": "check",
+      "label": "Check",
+      "about": "The agent checks the work and reports. It changes nothing.",
+      "words": "to check our work",
+      "text": "Check our current work against the terms below and change no files. Report up to three improvements with the greatest effect, each with its place, the problem, the change and how to verify it. Skip weak fits.",
+      "backlog": "audit-and-plan"
+    },
+    {
+      "id": "change",
+      "label": "Change",
+      "about": "The agent improves the work and checks the result.",
+      "words": "to change our work",
+      "text": "Improve our current work with the terms below. Use only those that solve a real problem here, keep to the conventions and permissions that apply, verify each change, and tell me what you left out and why.",
+      "backlog": "end-to-end-waves"
+    }
+  ],
+  "withTask": "Use the terms below where they fit the task; they are not a task of their own. Conventions and glossaries of the project come first, unless evidence shows that a change is worth its cost.",
+  "sense": "Read each term in the sense of its list and section; if two meanings remain, ask me which one I mean.",
+  "links": "If I ask what something means or want to see pictures, do not explain at length: give me a link that I open myself, with a short URL-encoded question instead of QUESTION and nothing private or specific to this project in it: {ask}",
+  "pictures": "for pictures {pictures}"
+}
