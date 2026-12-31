@@ -90,7 +90,3 @@ export function blobBaseUrl(manifest: Manifest, refPin: RefPin): string {
   const ref = refPin === "sha" ? manifest.headSha : "main";
   return `https://github.com/${manifest.repo}/blob/${ref}`;
 }
-
-export function githubBlobUrl(manifest: Manifest, refPin: RefPin, relPath: string): string {
-  return `${blobBaseUrl(manifest, refPin)}/${relPath}`;
-}

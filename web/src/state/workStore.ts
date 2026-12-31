@@ -31,12 +31,11 @@ const UNDO_KEY = "agent_prompts_undo_v1";
 const MAX_STEPS = 20;
 const TYPING_MS = 800;
 
-export type Saving =
+type Saving =
   | { readonly state: "saved"; readonly at: number | null }
   | { readonly state: "failed"; readonly error: string };
 
-export interface StepOptions {
-  /** The control that was pressed says it itself, so that the page does not say it a second time. */
+interface StepOptions {
   readonly isQuiet?: boolean;
 }
 

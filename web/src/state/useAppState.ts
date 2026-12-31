@@ -26,6 +26,7 @@ import { useAppShortcuts } from "./useAppShortcuts.ts";
 import { useBackup } from "./useBackup.ts";
 import { useCardsState } from "./useCardsState.ts";
 import { useCopies } from "./useCopies.ts";
+import { useDoubleClickGuard } from "./useDoubleClickGuard.ts";
 import { useMessages, useStepMessages } from "./useMessages.ts";
 import { useArrival, useNavigation } from "./useNavigation.ts";
 import { usePrefs } from "./usePrefs.ts";
@@ -150,6 +151,7 @@ export function useAppState(manifest: Manifest) {
     store.dismissUndo();
   }
 
+  useDoubleClickGuard();
   useAppShortcuts({
     onCopy: () => {
       const target = findCopyTarget();

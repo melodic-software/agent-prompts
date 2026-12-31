@@ -171,7 +171,10 @@ const says = (part: CopyPart, short: boolean): boolean =>
 const isContent = ({ kind }: CopyPart): boolean => kind !== "list-format" && kind !== "terms-shape";
 
 function describeSingle(parts: readonly CopyPart[]): string | null {
-  const [only, ...others] = parts.filter((part) => says(part, false) && isContent(part));
+  const isHeld = (part: CopyPart) => part.kind !== "own-rules" || part.included;
+  const [only, ...others] = parts.filter(
+    (part) => says(part, false) && isContent(part) && isHeld(part),
+  );
   if (!only || others.length > 0) return null;
   if (only.kind === "cards" && only.items.length === 1) return `${describePart(only)}, card`;
   const isSingle = ["lists", "terms", "document", "own-rules"].includes(only.kind);

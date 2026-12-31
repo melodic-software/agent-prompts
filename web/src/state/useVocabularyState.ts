@@ -74,10 +74,17 @@ export function useLists({ session, profile, allVocabs }: ListsOptions) {
 /** The vocabulary of the page and of the person. */
 export function useVocabularyState({ manifest, session, say }: Options) {
   const { store, work } = session;
-  const { localVocabs, customVocabPresets, flowModifiers } = work;
+  const { localVocabs, customVocabPresets: savedPresets, flowModifiers } = work;
   const allVocabs = useMemo(
     () => [...manifest.vocabularies, ...localVocabs],
     [manifest.vocabularies, localVocabs],
+  );
+  const customVocabPresets = useMemo(
+    () =>
+      savedPresets
+        .map((preset) => ({ ...preset, slugs: resolveVocabSlugs(allVocabs, preset.slugs) }))
+        .filter(({ slugs }) => slugs.length > 0),
+    [savedPresets, allVocabs],
   );
   const allVocabPresets = useMemo(
     () => [...customVocabPresets, ...manifest.vocabPresets],
@@ -141,7 +148,7 @@ export function useVocabularyState({ manifest, session, say }: Options) {
       say("A preset needs a name and at least one list", "warn");
       return null;
     }
-    const id = `custom-${Date.now().toString(36)}`;
+    const id = `custom-${Date.now()}`;
     const preset: VocabPreset = {
       id,
       name: cleanName,

@@ -74,6 +74,9 @@ const GENERAL_ALIAS = "general";
 
 export const isLocalSlug = (slug: string): boolean => /^local-(.+-\d+|vocab)$/.test(slug);
 
+// Why: the name of a preset of the library may begin alike.
+const isOwnPresetId = (id: string): boolean => /^custom-(.+-)?\d+$/.test(id);
+
 export const canonicalPromptSlug = (slug: string): string =>
   slug === GENERAL_ALIAS ? GENERAL_SLUG : slug;
 
@@ -160,7 +163,7 @@ export function buildShareUrl(
 export function canBeShared(route: AppRoute): boolean {
   if (route.kind === "own-rules") return false;
   if (route.kind === "prompt" || route.kind === "vocab-list") return !isLocalSlug(route.slug);
-  return !(route.kind === "vocab-preset" && route.presetId.startsWith("custom-"));
+  return !(route.kind === "vocab-preset" && isOwnPresetId(route.presetId));
 }
 
 export function defaultPagesBaseUrl(repo: string): string {

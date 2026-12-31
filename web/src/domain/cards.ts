@@ -3,7 +3,7 @@ import type { CardStage, PromptCard } from "./types.ts";
 
 const LIFECYCLE_CARD_STAGES: readonly CardStage[] = CARD_STAGES_LIFECYCLE;
 
-export const ANYTIME_CARD_STAGE: CardStage = CARD_STAGE_ANYTIME;
+const ANYTIME_CARD_STAGE: CardStage = CARD_STAGE_ANYTIME;
 
 export const ALL_CARD_STAGES: readonly CardStage[] = [...LIFECYCLE_CARD_STAGES, ANYTIME_CARD_STAGE];
 

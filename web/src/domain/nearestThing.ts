@@ -1,7 +1,6 @@
 import { type AppRoute, rulePathOf } from "./addresses.ts";
 import { searchWords } from "./filter.ts";
 import { KINDS_OF_MISSING, type MissingThing, type ParsedAddress, type Shelf } from "./routing.ts";
-import { findNearest, search } from "./search.ts";
 import { indexLibrary, indexOwnPages, type SearchItem } from "./searchIndex.ts";
 
 /** A line at the top of a page about the address that led to it. */
@@ -13,14 +12,17 @@ export interface PlaceNotice {
 
 const SAME_BEGINNING = 4;
 
-function sharesWord(asked: readonly string[], item: SearchItem): boolean {
-  const words = searchWords(`${item.name} ${item.id}`);
-  return asked.some((word) =>
-    words.some((other) =>
-      word.length < SAME_BEGINNING
-        ? word === other
-        : other.startsWith(word.slice(0, SAME_BEGINNING)),
-    ),
+function countSameBeginning(a: string, b: string): number {
+  let same = 0;
+  while (same < a.length && a[same] === b[same]) same += 1;
+  return same >= SAME_BEGINNING || a === b ? same : 0;
+}
+
+function rateLikeness(asked: readonly string[], { name, id }: SearchItem): number {
+  const words = searchWords(`${name} ${id}`);
+  return asked.reduce(
+    (sum, word) => sum + Math.max(0, ...words.map((other) => countSameBeginning(word, other))),
+    0,
   );
 }
 
@@ -53,13 +55,12 @@ function findNearestRoute({ what, name }: MissingThing, shelf: Shelf): AppRoute 
   const kinds = KINDS_OF_MISSING[what];
   if (kinds.length === 0) return null;
   const index = [...indexLibrary(shelf.manifest), ...indexOwnPages(shelf, shelf.manifest)];
-  const query = name.replaceAll(/[/_-]+/g, " ");
-  const hits = [
-    ...search(index, query, { kinds, limit: 1 }).hits,
-    ...findNearest(index, query, kinds),
-  ];
-  const asked = searchWords(query);
-  const nearest = hits.find(({ item }) => sharesWord(asked, item));
+  const asked = searchWords(name.replaceAll(/[/_-]+/g, " "));
+  const [nearest] = index
+    .filter(({ kind }) => kinds.includes(kind))
+    .map((item) => ({ item, likeness: rateLikeness(asked, item) }))
+    .filter(({ likeness }) => likeness > 0)
+    .sort((a, b) => b.likeness - a.likeness);
   return nearest ? routeOf(nearest.item, shelf) : null;
 }
 

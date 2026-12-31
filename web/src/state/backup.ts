@@ -115,8 +115,7 @@ export function askToKeepData(): void {
   void globalThis.navigator?.storage?.persist?.().catch(() => false);
 }
 
-/** What a person types for an own prompt or list. */
-export interface OwnTextInput {
+interface OwnTextInput {
   readonly existingSlug: string | null;
   readonly title: string;
   readonly summary: string;
