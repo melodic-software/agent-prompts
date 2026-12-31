@@ -226,20 +226,25 @@ describe("saved profiles", () => {
     }
   });
 
-  test("the save message names the saved delivery mode", () => {
+  test("the save message names the saved permission", () => {
+    const item = findPrompt("drain-repository-backlog");
     assert.equal(
-      describeSavedProfile(findPrompt("drain-repository-backlog"), NEW_PROFILE, {}),
-      'Saved defaults to "Team conventions" (delivery mode: ask-before-merge)',
+      describeSavedProfile(item, NEW_PROFILE, {}),
+      "Saved to profile “Team conventions” (Ask before merge)",
+    );
+    assert.equal(
+      describeSavedProfile(item, createDefaultUniversalProfile(), {}),
+      "Saved to profile “Universal” (As the prompt says)",
     );
   });
 
-  test("the save message says when the task uses its own delivery mode", () => {
+  test("the save message says when this prompt keeps a permission of its own", () => {
     const item = findPrompt("drain-repository-backlog");
-    const expected =
-      'Saved defaults to "Universal" (delivery mode: As the prompt says); this task uses end-to-end';
-    const universal = createDefaultUniversalProfile();
-    assert.equal(resolveFor(item.slug, universal).deliverySource, "task default");
-    assert.equal(describeSavedProfile(item, universal, {}), expected);
+    const values = { [item.slug]: { DELIVERY_MODE: "read-only" } };
+    assert.equal(
+      describeSavedProfile(item, NEW_PROFILE, values),
+      "Saved to profile “Team conventions” (Ask before merge); here it stays Read only",
+    );
   });
 
   test("getOptInOrgProfileUrl accepts https:// URLs and rejects http://, javascript:, data:, and non-https schemes", async () => {
@@ -311,7 +316,7 @@ test("saving is offered only when it would change the profile", () => {
 
 test("a renamed local vocabulary gets its new title as heading", () => {
   const payload = { existingSlug: "local-a-1", cluster: "Custom", summary: "", body: "- term" };
-  const { doc } = buildLocalVocabDoc({ ...payload, title: "Old" });
+  const doc = buildLocalVocabDoc({ ...payload, title: "Old" });
   const renamed = buildLocalVocabDoc({ ...payload, title: "New", body: stripOwnTitle(doc) });
-  assert.match(renamed.doc.content, /^# New\n\n- term$/);
+  assert.match(renamed.content, /^# New\n\n- term$/);
 });

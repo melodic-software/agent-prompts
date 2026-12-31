@@ -4,7 +4,6 @@ import { describe, test } from "node:test";
 import { buildAssembledPrompt } from "../src/domain/assemble.ts";
 import { composeSessionAddendum } from "../src/domain/cards.ts";
 import { EMPTY_SESSION_OVERRIDES } from "../src/domain/effectiveSettings.ts";
-import { serializeRoute } from "../src/domain/routing.ts";
 import { createDefaultUniversalProfile, createGeneralSessionItem } from "../src/domain/sources.ts";
 import { exportBackupJson, parseBackup } from "../src/state/backup.ts";
 import { loadPersistedState, savePersistedState } from "../src/state/storage.ts";
@@ -25,7 +24,7 @@ function assemble(item, outputMode, addendum) {
   }).text;
 }
 
-describe("cards and temporary rules on a prompt", () => {
+describe("cards and own rules on a prompt", () => {
   for (const outputMode of ["compact", "inline", "task-only"]) {
     test(`${outputMode}: nothing on leaves the text unchanged`, () => {
       const off = composeSessionAddendum(manifest.cards, [], "  \n");
@@ -46,25 +45,17 @@ describe("cards and temporary rules on a prompt", () => {
     });
   }
 
-  test("temporary rules are copied last, under their heading", () => {
+  test("the own rules are copied last, under their heading", () => {
     const [card] = manifest.cards;
     const text = assemble(
       items[0],
       "compact",
       composeSessionAddendum(manifest.cards, [card.slug], RULES),
     );
-    assert.ok(text.endsWith(`${card.content.trim()}\n\n## Temporary rules\n\n${RULES}`));
+    assert.ok(text.endsWith(`${card.content.trim()}\n\n## My rules\n\n${RULES}`));
   });
 
-  test("no shared link carries temporary rules", () => {
-    const routes = [
-      { kind: "cards", stage: "all", sel: ["rules-check"] },
-      { kind: "prompt", slug: items[0].slug, sel: [] },
-    ];
-    for (const route of routes) assert.doesNotMatch(serializeRoute(route), /staging/);
-  });
-
-  test("temporary rules survive a reload, an export and an import", async (t) => {
+  test("the own rules survive a reload, an export and an import", async (t) => {
     const store = new Map();
     let exported;
     const saved = {

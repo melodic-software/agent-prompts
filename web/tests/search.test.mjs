@@ -1,7 +1,6 @@
 import assert from "node:assert/strict";
 import { describe, test } from "node:test";
 
-import { filterAndSortPrompts, filterRulesDocs, sortByName } from "../src/domain/filter.ts";
 import { parseMarkdown } from "../src/domain/markdown.ts";
 import { countHitsElsewhere, findNearest, search } from "../src/domain/search.ts";
 import {
@@ -12,7 +11,6 @@ import {
 } from "../src/domain/searchIndex.ts";
 import { createDefaultUniversalProfile, createGeneralSessionItem } from "../src/domain/sources.ts";
 import { parseVocabSections } from "../src/domain/vocabSections.ts";
-import { filterAndSortVocabDocs, filterVocabDocs } from "../src/domain/vocabulary.ts";
 import { findPrompt, findVocab, makeLocalVocab, manifest } from "./support.mjs";
 
 const library = indexLibrary(manifest);
@@ -186,7 +184,7 @@ describe("the ranking", () => {
       ["human error prevention", "section: Human Error Prevention"],
       ["severity rating", "vocabulary: Usability"],
       ["context hygiene", "guide: Working with AI"],
-      ["standing rules", "own-rules: Temporary rules"],
+      ["standing rules", "own-rules: Your rules"],
       ["dark", "setting: Color theme"],
       ["backup", "setting: Export or import data"],
     ];
@@ -345,7 +343,9 @@ describe("own items", () => {
   });
 
   test("offer the place for own rules also while there are none", () => {
-    assert.equal(labels("temporary rules")[0], "own-rules: Temporary rules");
+    for (const query of ["your rules", "my rules", "temporary rules", "own rules"]) {
+      assert.equal(labels(query)[0], "own-rules: Your rules", query);
+    }
   });
 });
 
@@ -402,56 +402,6 @@ describe("a search without a hit", () => {
     assert.ok(nearest.every(({ item }) => item.kind === "vocabulary"));
     assert.deepEqual(findNearest(everything, "usability", ["vocabulary"]), []);
     assert.deepEqual(findNearest(everything, "zzqq", ["vocabulary"]), []);
-  });
-});
-
-describe("the searches of the tabs", () => {
-  const listHits = (query, sort = "tier") =>
-    filterAndSortVocabDocs({
-      docs: manifest.vocabularies,
-      query,
-      domainSlug: "all",
-      subGroup: "all",
-      scope: "all",
-      onlySelected: false,
-      selectedIds: new Set(),
-      sort,
-    });
-
-  test("use the same ranking, so a name typed in full is always first", () => {
-    const prompts = [createGeneralSessionItem(manifest), ...manifest.prompts];
-    const promptHits = (query) =>
-      filterAndSortPrompts({
-        prompts,
-        search: query,
-        category: "All",
-        sort: "pinned",
-        pinned: new Set(["ablate-agent-text"]),
-      });
-    for (const { title } of prompts) assert.equal(promptHits(title)[0]?.title, title);
-    assert.equal(promptHits("audit dep")[0]?.title, "Audit Dependencies");
-    for (const { title } of manifest.rulesDocs) {
-      assert.equal(filterRulesDocs(manifest.rulesDocs, title)[0]?.title, title);
-    }
-    for (const { title } of manifest.vocabularies) {
-      assert.equal(listHits(title)[0]?.title, title);
-      assert.equal(filterVocabDocs(manifest.vocabularies, title)[0]?.title, title);
-    }
-  });
-
-  test("keep the chosen order after the names, and change nothing for an empty field", () => {
-    const names = ["Zebra form", "Forms", "Other", "A form", "Form"];
-    const sorted = (query) => sortByName(names, query, (name) => name);
-    assert.deepEqual(sorted("form"), ["Form", "Forms", "Zebra form", "A form", "Other"]);
-    assert.deepEqual(sorted(" "), names);
-    const termCounts = listHits("game", "terms")
-      .filter(({ title }) => !/game/i.test(title))
-      .map(({ termCount }) => termCount);
-    assert.ok(new Set(termCounts).size > 1);
-    assert.deepEqual(
-      termCounts,
-      termCounts.toSorted((a, b) => b - a),
-    );
   });
 });
 

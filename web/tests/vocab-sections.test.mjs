@@ -1,14 +1,13 @@
 import assert from "node:assert/strict";
 import { describe, test } from "node:test";
 
-import { filterAndSortVocabDocs } from "../src/domain/vocabGraph.ts";
 import {
   buildOrchestrateBacklogPrompt,
   buildSelectedTermsMarkdown,
   parseVocabSections,
-  sortVocabSections,
   splitTermGloss,
 } from "../src/domain/vocabSections.ts";
+import { matchesListFilter } from "../src/domain/vocabulary.ts";
 import { findVocab, makeLocalVocab, manifest } from "./support.mjs";
 
 describe("splitTermGloss", () => {
@@ -48,7 +47,7 @@ describe("splitTermGloss", () => {
   });
 });
 
-describe("parseVocabSections and sortVocabSections", () => {
+describe("parseVocabSections", () => {
   test("parses H2 sections and bullets while ignoring H1 and ## Contents TOC blocks", () => {
     const md = [
       "# Motion Craft",
@@ -89,29 +88,9 @@ describe("parseVocabSections and sortVocabSections", () => {
       ],
     );
     assert.equal(sections[2]?.items[0]?.id, "dynamics-1:0");
-
-    const conceptual = sortVocabSections(sections, "conceptual");
     assert.deepEqual(
-      conceptual.map((s) => s.id),
-      ["dynamics", "choreography", "dynamics-1"],
-    );
-    assert.deepEqual(
-      conceptual[1]?.items.map((i) => i.lead),
+      sections[1]?.items.map((i) => i.lead),
       ["Shared-element transitions", "Stage 10 pacing", "Stage 2 pacing"],
-    );
-
-    const alpha = sortVocabSections(sections, "alpha");
-    assert.deepEqual(
-      alpha.map((s) => s.title),
-      ["Choreography", "Dynamics", "Dynamics"],
-    );
-    assert.deepEqual(
-      alpha[0]?.items.map((i) => ({ id: i.id, lead: i.lead })),
-      [
-        { id: "choreography:0", lead: "Shared-element transitions" },
-        { id: "choreography:2", lead: "Stage 2 pacing" },
-        { id: "choreography:1", lead: "Stage 10 pacing" },
-      ],
     );
   });
 
@@ -333,71 +312,19 @@ describe("buildOrchestrateBacklogPrompt", () => {
   });
 });
 
-describe("filterAndSortVocabDocs familyFilter and universalOnly", () => {
-  const domainOrder = new Map(manifest.vocabDomains.map((d, idx) => [d.slug, idx]));
-  const domainFamilyBySlug = new Map(manifest.vocabDomains.map((d) => [d.slug, d.familySlug]));
-  const localDoc = makeLocalVocab({
-    id: "local-universal",
-    slug: "local-universal",
-    scope: ["Universal", "Local"],
-  });
-  const allDocs = [...manifest.vocabularies, localDoc];
-
-  const runFilter = (overrides) =>
-    filterAndSortVocabDocs({
-      docs: allDocs,
-      query: "",
-      domainSlug: "all",
-      subGroup: "all",
-      scope: "all",
-      onlySelected: false,
-      selectedIds: new Set(),
-      sort: "tier",
-      domainOrder,
-      ...overrides,
-    });
-
-  test("filters by familyFilter with or without domainFamilyBySlug", () => {
-    const productByDoc = runFilter({ familyFilter: "product-experience" });
-    const productByMap = runFilter({ familyFilter: "product-experience", domainFamilyBySlug });
-
-    assert.ok(productByDoc.length > 0);
-    assert.deepEqual(
-      productByDoc.map((d) => d.slug),
-      productByMap.map((d) => d.slug),
-    );
-    assert.ok(productByDoc.every((d) => d.familySlug === "product-experience"));
-
-    const overriddenMap = new Map([...domainFamilyBySlug, ["design", "creative-media"]]);
-    const overridden = runFilter({
-      familyFilter: "creative-media",
-      domainFamilyBySlug: overriddenMap,
-    });
-    assert.ok(overridden.some((d) => d.domainSlug === "design"));
-
-    const localOnly = runFilter({ familyFilter: "local" });
-    assert.deepEqual(
-      localOnly.map((d) => d.slug),
-      ["local-universal"],
-    );
-  });
-
-  test("filters by universalOnly alone and combined with familyFilter", () => {
-    const universal = runFilter({ universalOnly: true });
-    assert.ok(universal.length > 0);
-    assert.ok(universal.every((d) => d.scope.includes("Universal")));
-
-    const productUniversal = runFilter({
-      familyFilter: "product-experience",
-      universalOnly: true,
-      domainFamilyBySlug,
-    });
-    assert.ok(productUniversal.length > 0);
-    assert.ok(productUniversal.length < universal.length);
-    assert.ok(
-      productUniversal.every(
-        (d) => d.familySlug === "product-experience" && d.scope.includes("Universal"),
-      ),
-    );
-  });
+test("an address with filters shows the lists that fit all of them, own ones too", () => {
+  const own = makeLocalVocab({ slug: "local-universal", scope: ["Universal", "Local"] });
+  const docs = [...manifest.vocabularies, own];
+  const shown = (filter) => docs.filter((doc) => matchesListFilter(doc, filter));
+  assert.equal(shown({}).length, docs.length);
+  const family = shown({ family: "product-experience" });
+  assert.ok(family.length > 0 && family.every((doc) => doc.familySlug === "product-experience"));
+  const universal = shown({ universal: true });
+  assert.ok(universal.includes(own));
+  const both = shown({ family: "product-experience", universal: true });
+  assert.ok(both.length > 0 && both.length < universal.length);
+  assert.ok(both.every((doc) => family.includes(doc) && universal.includes(doc)));
+  const web = shown({ domain: "design", scope: "Web" });
+  assert.ok(web.length > 0);
+  assert.ok(web.every((doc) => doc.domainSlug === "design" && doc.scope.includes("Web")));
 });

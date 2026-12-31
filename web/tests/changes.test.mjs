@@ -59,10 +59,7 @@ describe("earlier versions of the own rules", () => {
 
   test("a settled loss is not reported again", () => {
     const versions = addVersion([], text(130), 1);
-    assert.deepEqual(
-      [findRulesLoss(versions, "one").linesBefore, findRulesLoss(versions, "one").linesNow],
-      [130, 1],
-    );
+    assert.equal(findRulesLoss(versions, "one").lines, 130);
     assert.equal(findRulesLoss(settleVersions(versions), "one"), null);
     assert.equal(findRulesLoss(versions, text(129)), null);
   });
@@ -72,6 +69,6 @@ test("a copied link names what it leaves out, and only that", () => {
   assert.equal(describeLinkCopy("Copied link", {}), "Copied link");
   assert.equal(
     describeLinkCopy("Copied link", { cards: 2, values: true, ownRules: true, localLists: 1 }),
-    "Copied link, without: 2 cards, 1 local list, typed values, temporary rules",
+    "Copied link, without: 2 cards, 1 own list, values, your rules",
   );
 });

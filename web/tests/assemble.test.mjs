@@ -1,13 +1,9 @@
 import assert from "node:assert/strict";
 import { describe, test } from "node:test";
 
-import { buildAssembledPrompt, EMPTY_SESSION_OVERRIDES } from "../src/domain/assemble.ts";
-import { resolveActiveRuleDocs, resolveStageRuleDocs } from "../src/domain/lifecycleStages.ts";
-import {
-  buildSourceFilesMap,
-  createDefaultUniversalProfile,
-  createGeneralSessionItem,
-} from "../src/domain/sources.ts";
+import { buildAssembledPrompt } from "../src/domain/assemble.ts";
+import { EMPTY_SESSION_OVERRIDES } from "../src/domain/effectiveSettings.ts";
+import { createDefaultUniversalProfile, createGeneralSessionItem } from "../src/domain/sources.ts";
 import { normalizeProfile } from "../src/state/storage.ts";
 import { findPrompt, manifest } from "./support.mjs";
 
@@ -214,20 +210,6 @@ describe("prompt assembly", () => {
     assert.match(standalone.text, /^## Overrides\n/);
   });
 
-  test("exposes verbatim.md as primary source file on verbatim-only tasks and both files when prompt.md exists", () => {
-    const verbatimOnly = findPrompt("apply-simplified-technical-english");
-    const verbatimFiles = buildSourceFilesMap(manifest, verbatimOnly);
-    assert.equal(verbatimOnly.primaryFile, "verbatim.md");
-    assert.ok(verbatimFiles["verbatim.md"]);
-    assert.equal(verbatimFiles["prompt.md"], undefined);
-
-    const rethink = findPrompt("rethink-project");
-    const rethinkFiles = buildSourceFilesMap(manifest, rethink);
-    assert.equal(rethink.primaryFile, "prompt.md");
-    assert.ok(rethinkFiles["prompt.md"]);
-    assert.ok(rethinkFiles["verbatim.md"]);
-  });
-
   test("preserves general-session brief and effective settings in task-only mode", () => {
     const general = createGeneralSessionItem(manifest);
     const out = assemble(general, {
@@ -404,7 +386,7 @@ describe("prompt assembly", () => {
       profile: profileWithVocab,
       overrides: { vocabs: [] },
     });
-    assert.equal(clearedOverride.effective.isModifiedFromProfile, true);
+    assert.equal(clearedOverride.effective.isModifiedFromProfile, false);
     assert.doesNotMatch(clearedOverride.text, /## Domain Vocabulary/);
 
     const taskOnlyInherited = assemble(item, {
@@ -429,17 +411,7 @@ describe("prompt assembly", () => {
       profile: taskOnlyProfile,
       overrides: { vocabs: ["typography"] },
     });
-    assert.equal(taskOnlyIncludeAnyway.effective.isModifiedFromProfile, true);
     assert.match(taskOnlyIncludeAnyway.text, /## Domain Vocabulary/);
-
-    const sourceFiles = buildSourceFilesMap(manifest, item, [typography, localVocab]);
-    assert.ok(sourceFiles["vocabulary/design/typography.md"]);
-    assert.equal(
-      sourceFiles["vocabulary/design/typography.md"]?.path,
-      "prompts/vocabulary/design/typography.md",
-    );
-    assert.ok(sourceFiles["local-vocab/local-billing.md"]);
-    assert.equal(sourceFiles["local-vocab/local-billing.md"]?.path, null);
   });
 
   test("prints a read-only delivery mode for read-only tasks and keeps the approval mode on editing tasks", () => {
@@ -575,26 +547,6 @@ describe("prompt assembly", () => {
     });
     assert.doesNotMatch(out.text, /- Stage module:/);
     assert.doesNotMatch(out.text, /## Stage Context/);
-  });
-
-  test("exposes active rule docs in Source files except in task-only mode", () => {
-    const general = createGeneralSessionItem(manifest);
-    const stageDocs = resolveStageRuleDocs(manifest, "implement", []);
-    const sourceFiles = buildSourceFilesMap(manifest, general, [], stageDocs);
-    assert.ok(sourceFiles["references/code-craft.md"]);
-
-    const taskOnlyActive = resolveActiveRuleDocs(manifest, {
-      outputMode: "task-only",
-      wrapperOn: true,
-      lifecycleStage: "implement",
-      customRuleRefs: [],
-    });
-    assert.deepEqual(taskOnlyActive, []);
-
-    const taskOnlyOut = assemble(general, {
-      overrides: { outputMode: "task-only", lifecycleStage: "implement" },
-    });
-    assert.match(taskOnlyOut.text, /Stage 3: Implement/);
   });
 
   test("detects session modification across lifecycleStage and customRuleRefs", () => {

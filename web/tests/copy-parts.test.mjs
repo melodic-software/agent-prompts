@@ -3,19 +3,16 @@ import { describe, test } from "node:test";
 
 import { buildCopy } from "../src/domain/buildCopy.ts";
 import { FORMAT_OPTIONS, offerFormats } from "../src/domain/copyFormats.ts";
-import {
-  describePart,
-  describeParts,
-  mayMergeWithoutAsking,
-  selectAdditions,
-} from "../src/domain/copyParts.ts";
+import { describePart, describeParts, mayMergeWithoutAsking } from "../src/domain/copyParts.ts";
 import { EMPTY_PROMPT_SETTINGS } from "../src/domain/effectiveSettings.ts";
+import { describePermission } from "../src/domain/permission.ts";
 import { resolveCopy } from "../src/domain/resolveCopy.ts";
 import {
   createDefaultUniversalProfile,
   createGeneralSessionItem,
   createNewProfile,
 } from "../src/domain/sources.ts";
+import { parseVocabSections } from "../src/domain/vocabSections.ts";
 import { makeLocalVocab, manifest } from "./support.mjs";
 
 const GENERAL = "__general__";
@@ -23,6 +20,7 @@ const RULES = "- own rule one\n- own rule two\n- own rule three";
 const [CARD_A, CARD_B] = manifest.cards;
 const [LIST_A] = manifest.vocabularies;
 const LOCAL = makeLocalVocab({ slug: "local-mine", title: "Mine only" });
+const [TICK_A, TICK_B] = parseVocabSections(LIST_A.content)[0].items;
 const universal = createDefaultUniversalProfile();
 const custom = {
   ...createNewProfile(),
@@ -45,6 +43,7 @@ const CLEAN = {
   overridesOn: true,
   promptSettings: {},
   attachedVocabs: null,
+  tickedTerms: {},
   paramValues: {},
   cardSlugs: [],
   ownRulesOn: true,
@@ -75,6 +74,8 @@ const SETS = [
   { ownRulesOn: false, attachedVocabs: [LOCAL.slug] },
   { activeProfileId: "custom-1", cardSlugs: [CARD_B.slug] },
   { activeProfileId: "custom-1", attachedVocabs: [] },
+  { activeProfileId: "custom-1", tickedTerms: { [LIST_A.slug]: [TICK_A.id, TICK_B.id] } },
+  { attachedVocabs: [LOCAL.slug, LIST_A.slug], tickedTerms: { [LIST_A.slug]: [TICK_B.id] } },
   { activeProfileId: "custom-2" },
   { activeProfileId: "custom-2", overridesOn: false, ownRulesOn: false },
 ];
@@ -96,9 +97,16 @@ function everyState(item) {
 
 function findInText(item, text) {
   const deliveries = [...text.matchAll(/- `DELIVERY_MODE`: `([^`]+)`/g)].map((match) => match[1]);
-  const lists = [LIST_A, LOCAL].filter(
-    ({ title, path }) => text.includes(`### ${title}`) || (path && text.includes(`/${path}`)),
-  );
+  const isWhole = ({ path }) => path !== "" && text.includes(`/${path}`);
+  const bodyOf = ({ title }) => text.split(`### ${title}\n`)[1]?.split(/\n(?:### |## |---)/)[0];
+  const termsOf = (doc) => {
+    if (isWhole(doc)) return null;
+    const terms = bodyOf(doc).match(/^- /gm)?.length ?? 0;
+    return terms === doc.termCount ? null : terms;
+  };
+  const lists = [LIST_A, LOCAL]
+    .filter((doc) => isWhole(doc) || text.includes(`### ${doc.title}\n`))
+    .map((doc) => [doc.title, termsOf(doc)]);
   return {
     permission: deliveries.at(-1) ?? null,
     cards: [CARD_A, CARD_B].filter(({ content }) => text.includes(content.trim())),
@@ -117,8 +125,8 @@ const titles = (docs) => new Set(docs.map(({ title }) => title));
 function findInParts(copy) {
   return {
     permission: partOf(copy, "permission").mode,
-    cards: new Set(partOf(copy, "cards").titles),
-    lists: new Set(partOf(copy, "lists")?.titles ?? []),
+    cards: new Set(partOf(copy, "cards").items.map(({ title }) => title)),
+    lists: new Map(partOf(copy, "lists")?.items.map(({ title, terms }) => [title, terms])),
     rules: partOf(copy, "own-rules").included,
     overrides: partOf(copy, "overrides")?.included ?? false,
     values: (partOf(copy, "values")?.changed ?? []).map(({ name }) => name),
@@ -133,7 +141,7 @@ describe("the parts of a copied prompt", () => {
       for (const state of everyState(item)) {
         const copy = fromPage(item.slug, state);
         const found = findInText(item, copy.text);
-        const expected = { ...found, cards: titles(found.cards), lists: titles(found.lists) };
+        const expected = { ...found, cards: titles(found.cards), lists: new Map(found.lists) };
         assert.deepEqual(findInParts(copy), expected, JSON.stringify(state));
         const sentence = describeParts(copy.parts);
         assert.equal(texts.get(sentence) ?? copy.text, copy.text, `two texts read: ${sentence}`);
@@ -154,31 +162,31 @@ describe("the parts of a copied prompt", () => {
     });
     assert.equal(
       describeParts(copy.parts),
-      `${item.title} · read-only · SCOPE web/ · 1 card: ${CARD_A.title} · 1 vocabulary list: ${LIST_A.title} · context loading exhaustive · profile Team · own rules, 3 lines`,
+      `${item.title}, Read only, Scope: web/, ${CARD_A.title}, ${LIST_A.title} list, All rules read first, Profile Team, Your rules, 3 lines`,
     );
     assert.equal(
       describeParts(copy.parts, true),
-      `${item.title} · read-only · 1 value changed · 1 card · 1 vocabulary list · context loading exhaustive · profile Team · own rules, 3 lines`,
+      `${item.title}, Read only, 1 value, 1 card, 1 list, All rules read first, Profile Team, your rules`,
     );
   });
 
   test("easily forgotten places are named when they are empty", () => {
     const sentence = (copy) => describeParts(copy.parts);
-    assert.match(sentence(fromPage("audit-unbounded-queries")), /values unchanged · no cards/);
-    assert.match(sentence(fromPage("distill-artifact")), /TARGET missing/);
+    assert.match(sentence(fromPage("audit-unbounded-queries")), /values unchanged, no cards/);
+    assert.match(sentence(fromPage("distill-artifact")), /Target is missing/);
     assert.doesNotMatch(sentence(fromPage(GENERAL)), /values/);
     const removed = fromPage(GENERAL, { activeProfileId: "custom-1", attachedVocabs: [] });
-    assert.match(sentence(removed), /no vocabulary lists/);
-    assert.match(sentence(fromPage(GENERAL, { ownRulesOn: false })), /own rules left out$/);
+    assert.match(sentence(removed), /no lists/);
+    assert.match(sentence(fromPage(GENERAL, { ownRulesOn: false })), /Your rules left out$/);
   });
 
   for (const [name, value, words] of [
-    ["contextLoading", "exhaustive", "context loading exhaustive"],
-    ["scope", "zz/", "scope zz/"],
-    ["harness", "codex", "harness codex"],
-    ["wrapperOn", false, "no universal rules"],
-    ["lifecycleStage", "design", "lifecycle stage 2 Design"],
-    ["refPin", "sha", "pinned version"],
+    ["contextLoading", "exhaustive", "All rules read first"],
+    ["scope", "zz/", "Scope: zz/"],
+    ["harness", "codex", "Coding agent Codex"],
+    ["wrapperOn", false, "Operating rules left out"],
+    ["lifecycleStage", "design", "Stage 2 Design"],
+    ["refPin", "sha", "Version as on this page"],
     ["outputMode", "inline", "Full text"],
   ]) {
     const isNamedIn = (part) =>
@@ -200,15 +208,16 @@ describe("the parts of a copied prompt", () => {
     });
   }
 
-  test("a long text shows its start and its length", () => {
-    const task = (end) => `Fix the login ${"and the logout ".repeat(9)}${end}`;
+  test("a long text shows its start in one line", () => {
     const words = (text) =>
       describePart(
         partOf(fromPage(GENERAL, { paramValues: { [GENERAL]: { TASK_BRIEF: text } } }), "task"),
       );
-    assert.match(words(task("page")), /^task: Fix the login.*… \(153 characters\)$/);
-    assert.notEqual(words(task("page")), words(task("pages")));
-    assert.equal(words("one\n two"), "task: one two");
+    assert.equal(
+      words("Fix the login bug on the\nstart page"),
+      "Task: Fix the login bug on the sta…",
+    );
+    assert.equal(words("one\n two"), "Task: one two");
   });
 });
 
@@ -227,7 +236,7 @@ describe("a copy from the list of prompts", () => {
     assert.deepEqual(partOf(copy, "left-on-page").what, ["values", "settings"]);
     assert.match(
       describeParts(copy.parts),
-      /left on its page: values, settings · own rules, 3 lines$/,
+      /left on its page: values, settings, Your rules, 3 lines$/,
     );
     const general = fromRow(GENERAL, state);
     assert.doesNotMatch(general.text, /old task/);
@@ -242,27 +251,13 @@ describe("a copy from the list of prompts", () => {
       const copies = prompts.map(({ slug }) => fromRow(slug, {}, lib));
       for (const { text, parts } of copies) {
         assert.equal(mayMergeWithoutAsking(parts), orders(text));
-        assert.equal(describeParts(parts).includes("may merge without asking"), orders(text));
+        assert.equal(describeParts(parts).includes(describePermission("end-to-end")), orders(text));
       }
       return copies.filter(({ parts }) => mayMergeWithoutAsking(parts)).length;
     };
     assert.equal(count({}), 1);
     assert.equal(count({ deliveryMode: "ask-before-merge" }), 0);
     assert.ok(count({ deliveryMode: "end-to-end" }) > 20);
-  });
-
-  test("additions are empty on a clean page, and are the parts of the text otherwise", () => {
-    const clean = { ...library, ownRules: "", profiles: [universal] };
-    for (const { slug } of prompts) {
-      assert.deepEqual(selectAdditions(fromRow(slug, {}, clean).parts), []);
-    }
-    const state = { cardSlugs: [CARD_A.slug], activeProfileId: "custom-2" };
-    assert.deepEqual(
-      selectAdditions(fromRow(GENERAL, state).parts).map(({ kind }) => kind),
-      ["cards", "lists", "profile", "overrides", "own-rules"],
-    );
-    const [left] = selectAdditions(fromRow(GENERAL, { ownRulesOn: false }).parts);
-    assert.equal(describePart(left), "own rules left out");
   });
 });
 
@@ -288,16 +283,16 @@ describe("a copy without the prompt", () => {
       at.toSorted((a, b) => a - b),
       at,
     );
-    assert.match(describeParts(copy.parts), /^no prompt · task: fix the login · 2 cards/);
+    assert.match(describeParts(copy.parts), /^Without a prompt, Task: fix the login, /);
   });
 
   test("the own rules alone go also while they are left out of the other copies", () => {
     const copy = extras(["own-rules"], { ownRulesOn: false });
-    assert.equal(copy.text, `## Temporary rules\n\n${RULES}`);
-    assert.equal(describeParts(copy.parts), "no prompt · own rules, 3 lines");
+    assert.equal(copy.text, `## My rules\n\n${RULES}`);
+    assert.equal(describeParts(copy.parts), "Your rules, 3 lines, nothing else");
     const cards = extras(["cards", "own-rules"], { ownRulesOn: false });
     assert.doesNotMatch(cards.text, /own rule/);
-    assert.match(describeParts(cards.parts), /own rules left out$/);
+    assert.match(describeParts(cards.parts), /Your rules left out$/);
   });
 
   test("with nothing to take there is no copy", () => {
@@ -309,7 +304,9 @@ describe("a copy without the prompt", () => {
 
   test("one card is its own text and never holds the own rules", () => {
     const choice = { kind: "extras", task: "", lists: [], cards: [CARD_A.slug], ownRules: false };
-    assert.equal(buildCopy(library, choice).text, CARD_A.content.trim());
+    const copy = buildCopy(library, choice);
+    assert.equal(copy.text, CARD_A.content.trim());
+    assert.equal(describeParts(copy.parts), `${CARD_A.title}, card, nothing else`);
   });
 });
 
@@ -318,14 +315,11 @@ describe("copies of lists, terms and documents", () => {
     const choice = { kind: "lists", slugs: [LIST_A.slug, LOCAL.slug], format: "urls" };
     const copy = buildCopy(library, choice);
     assert.match(copy.text, new RegExp(`Vocabulary: https://.*${LIST_A.path}`));
-    assert.equal(
-      describeParts(copy.parts),
-      `2 vocabulary lists: ${LIST_A.title}, Mine only · Links`,
-    );
-    const sentences = ["terms", "diagnostic", "urls"].map((format) =>
+    assert.equal(describeParts(copy.parts), `${LIST_A.title} list, Mine only list, as addresses`);
+    const sentences = ["terms", "plain", "checklist", "diagnostic", "urls"].map((format) =>
       describeParts(buildCopy(library, { ...choice, format }).parts),
     );
-    assert.equal(new Set(sentences).size, 3);
+    assert.equal(new Set(sentences).size, 5);
   });
 
   test("terms are named with their list, their number and their form", () => {
@@ -335,26 +329,31 @@ describe("copies of lists, terms and documents", () => {
       content: "# Words\n\n## Zeta\n\n- beta (second)\n- alpha (first)\n\n## Eta\n\n- gamma",
     });
     const lib = { ...library, vocabs: [doc] };
-    const base = { kind: "terms", slug: doc.slug, order: "conceptual", termsOnly: false };
+    const base = { kind: "terms", slug: doc.slug, termsOnly: false };
     const section = buildCopy(lib, { ...base, shape: "section", ids: ["zeta:0", "zeta:1"] });
     assert.equal(section.text, "## Zeta\n\n- beta (second)\n- alpha (first)");
-    assert.equal(describeParts(section.parts), "Words, Zeta, 2 terms");
+    assert.equal(
+      describeParts(section.parts),
+      "Words, Zeta, 2 terms, with explanations, nothing else",
+    );
     const list = buildCopy(lib, {
       ...base,
       shape: "checklist",
       ids: ["zeta:1", "eta:0"],
       termsOnly: true,
-      order: "alpha",
     });
-    assert.equal(list.text, "# Words\n\n## Eta\n\n- [ ] gamma\n\n## Zeta\n\n- [ ] alpha");
-    assert.equal(describeParts(list.parts), "Words, 2 terms · checklist, terms only, A–Z");
+    assert.equal(list.text, "# Words\n\n## Zeta\n\n- [ ] alpha\n\n## Eta\n\n- [ ] gamma");
+    assert.equal(
+      describeParts(list.parts),
+      "Words, 2 terms, as a checklist, without explanations, nothing else",
+    );
   });
 
   test("a rule and a guide are copied whole", () => {
     for (const doc of [manifest.rulesDocs[0], manifest.guides[0]]) {
       const copy = buildCopy(library, { kind: "document", path: doc.path });
       assert.equal(copy.text, doc.content);
-      assert.equal(describeParts(copy.parts), doc.title);
+      assert.equal(describeParts(copy.parts), `${doc.title}, nothing else`);
     }
   });
 
@@ -370,6 +369,65 @@ describe("copies of lists, terms and documents", () => {
     assert.equal(buildCopy(library, { ...choice, profileId: "gone" }), null);
     assert.equal(buildCopy(library, { kind: "document", path: "gone.md" }), null);
   });
+});
+
+describe("ticked terms", () => {
+  const ticks = { [LIST_A.slug]: [TICK_A.id, TICK_B.id] };
+  const state = { attachedVocabs: [LIST_A.slug, LOCAL.slug], tickedTerms: ticks };
+
+  test("go into every kind of copy instead of the whole list, and are counted", () => {
+    const requests = [
+      { from: "prompt-page", slug: GENERAL },
+      { from: "prompt-page", slug: GENERAL, outputMode: "inline" },
+      { from: "prompt-list", slug: GENERAL },
+      { from: "extras", take: ["lists", "cards"] },
+      { kind: "lists", slugs: [LIST_A.slug, LOCAL.slug], format: "terms", terms: ticks },
+      {
+        kind: "assignment",
+        slugs: [LIST_A.slug],
+        work: "audit-and-plan",
+        tracker: "issue-tracker",
+        design: "align-brownfield",
+        terms: ticks,
+      },
+    ];
+    const [other] = parseVocabSections(LIST_A.content)[1].items;
+    for (const request of requests) {
+      const copy = resolveCopy(library, { ...CLEAN, ...state }, request);
+      const label = JSON.stringify(request);
+      assert.ok(copy.text.includes(TICK_A.raw) && copy.text.includes(TICK_B.raw), label);
+      assert.ok(!copy.text.includes(other.raw), label);
+      assert.match(describeParts(copy.parts), new RegExp(`${LIST_A.title}, 2 terms`), label);
+    }
+  });
+
+  test("of a list that is off, or that no longer exist, change nothing", () => {
+    const plain = fromPage(GENERAL, { attachedVocabs: [LOCAL.slug] });
+    assert.equal(fromPage(GENERAL, { ...state, attachedVocabs: [LOCAL.slug] }).text, plain.text);
+    const whole = fromPage(GENERAL, { attachedVocabs: [LIST_A.slug] });
+    const gone = { attachedVocabs: [LIST_A.slug], tickedTerms: { [LIST_A.slug]: ["gone:7"] } };
+    assert.equal(fromPage(GENERAL, gone).text, whole.text);
+    assert.equal(partOf(fromPage(GENERAL, gone), "lists").items[0].terms, null);
+  });
+
+  test("a copy taken again keeps the terms of its time", () => {
+    const { choice, text } = fromPage(GENERAL, state);
+    assert.equal(buildCopy(library, JSON.parse(JSON.stringify(choice))).text, text);
+  });
+});
+
+test("a stage of a flow is copied with the lists that were added to it", () => {
+  const flow = manifest.vocabFlows.find(({ modifiers }) => modifiers.length > 0);
+  const [modifier] = flow.modifiers;
+  const [order] = modifier.stages;
+  const base = { kind: "stage", flowId: flow.id, stage: order };
+  const plain = buildCopy(library, { ...base, modifiers: [] });
+  const more = buildCopy(library, { ...base, modifiers: [modifier.id] });
+  const count = (copy) => partOf(copy, "lists").items.length;
+  assert.ok(count(more) > count(plain));
+  for (const { title } of partOf(more, "lists").items) assert.ok(more.text.includes(title), title);
+  assert.ok(describeParts(plain.parts).startsWith(`${flow.name}, stage `));
+  assert.equal(buildCopy(library, { ...base, stage: 9, modifiers: [] }), null);
 });
 
 describe("the offered formats", () => {

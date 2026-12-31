@@ -1,188 +1,54 @@
 import assert from "node:assert/strict";
-import { after, describe, test } from "node:test";
+import { beforeEach, describe, test } from "node:test";
 
-import { useState } from "react";
-
-import { ruleDocToRoutePath, serializeRoute } from "../src/domain/routing.ts";
+import { canBeShared } from "../src/domain/addresses.ts";
 import {
   createDefaultUniversalProfile,
   createNewProfile,
   createProfileDefaults,
 } from "../src/domain/sources.ts";
-import {
-  act,
-  FakeElement,
-  installRoutingFakes as installHarnessRoutingFakes,
-  registerViteEnvHook,
-  setupHookHarness,
-} from "./hook-harness.mjs";
+import { act, setupApp } from "./hook-harness.mjs";
 import { manifest } from "./support.mjs";
 
 const [FIRST, SECOND, THIRD] = manifest.vocabularies.map((doc) => doc.slug);
+const GENERAL = "__general__";
+const TASK = "drain-repository-backlog";
+const AUDIT = "audit-dependencies";
+const PAGE = { from: "prompt-page", slug: GENERAL };
+const OWN_LIST = { existingSlug: null, title: "My List", cluster: "", summary: "", body: "- a" };
+const OWN_PROMPT = {
+  existingSlug: null,
+  title: "My Prompt",
+  category: "Local",
+  slot: "Task",
+  summary: "",
+  body: "Do {{THING}}",
+};
 
-class BubblingElement extends FakeElement {
-  parentNode = null;
-  listeners = new Map();
-
-  addEventListener(type, fn) {
-    const set = this.listeners.get(type) ?? new Set();
-    set.add(fn);
-    this.listeners.set(type, set);
-  }
-
-  removeEventListener(type, fn) {
-    this.listeners.get(type)?.delete(fn);
-  }
-
-  dispatchEvent(event) {
-    Object.defineProperty(event, "target", { configurable: true, value: this });
-    for (let node = this; node; node = node.parentNode) {
-      for (const fn of node.listeners?.get(event.type) ?? []) fn(event);
-      if (!event.bubbles) break;
-    }
-    return !event.defaultPrevented;
-  }
-}
-
-describe("state hooks", () => {
-  let viteEnvHook;
+describe("the state of the page", () => {
   let loadPersistedState;
-  let useAppState;
   let useProfilesState;
-  let useToast;
   let useVocabularyState;
   let useWork;
-  let uiHooks;
-
-  const { fakes, renderHook } = setupHookHarness(async () => {
-    viteEnvHook = registerViteEnvHook();
+  const { fakes, browser, renderHook, openTab, reloadTab } = setupApp(manifest, async () => {
     ({ loadPersistedState } = await import("../src/state/storage.ts"));
-    ({ useAppState } = await import("../src/state/useAppState.ts"));
     ({ useProfilesState } = await import("../src/state/useProfilesState.ts"));
-    ({ useToast } = await import("../src/state/useToast.ts"));
     ({ useVocabularyState } = await import("../src/state/useVocabularyState.ts"));
     ({ useWork } = await import("../src/state/useWork.ts"));
-    uiHooks = await import("../src/state/uiHooks.ts");
   });
-
-  after(() => viteEnvHook.deregister());
+  beforeEach(() => fakes.localStorage.clear());
 
   const saveState = (state) =>
     fakes.localStorage.setItem("agent_prompts_state_v1", JSON.stringify(state));
+  const saidBy = (tab) => tab.current.describeStatus(null).text;
 
   async function renderVocabulary(saved = {}) {
     saveState(saved);
-    const toasts = [];
     const hook = await renderHook(() =>
-      useVocabularyState({
-        manifest,
-        session: useWork(),
-        showToast: (message) => toasts.push(message),
-      }),
+      useVocabularyState({ manifest, session: useWork(), say: () => {} }),
     );
-    return { hook, toasts };
+    return { hook };
   }
-
-  function navigationState(vocab) {
-    return {
-      mode: vocab.vocabMode,
-      domain: vocab.activeDomainSlug,
-      subGroup: vocab.activeSubGroup,
-      scope: vocab.vocabScope,
-      search: vocab.vocabSearch,
-      onlySelected: vocab.vocabOnlySelected,
-      page: vocab.vocabPage,
-      inspecting: vocab.inspectingVocabId,
-      context: vocab.inspectContext,
-      allDomainFilter: vocab.allDomainFilter,
-    };
-  }
-
-  async function dirtyFilters(hook) {
-    await act(() => {
-      hook.current.setAllDomainFilter("local");
-      hook.current.setActiveSubGroup("Some group");
-      hook.current.setVocabScope("Web");
-      hook.current.setVocabSearch("term");
-      hook.current.setVocabOnlySelected(true);
-      hook.current.setInspectingVocabId(FIRST, { sourceLabel: "Here", slugs: [FIRST] });
-      hook.current.setVocabPage(4);
-    });
-  }
-
-  const RESET_FILTERS = {
-    mode: "domains",
-    subGroup: "all",
-    scope: "all",
-    search: "",
-    onlySelected: false,
-    page: 1,
-    inspecting: null,
-    context: null,
-    allDomainFilter: "local",
-  };
-
-  test("doc links and card clicks reset the same filters when they open a domain", async () => {
-    const { hook } = await renderVocabulary();
-
-    await dirtyFilters(hook);
-    await act(() => hook.current.openVocabDoc("__index__"));
-    assert.deepEqual(navigationState(hook.current), { ...RESET_FILTERS, domain: null });
-
-    await dirtyFilters(hook);
-    await act(() => hook.current.openVocabDoc("domain:security"));
-    assert.deepEqual(navigationState(hook.current), { ...RESET_FILTERS, domain: "security" });
-
-    await dirtyFilters(hook);
-    await act(() => hook.current.drillIntoDomain("security", "Core"));
-    assert.deepEqual(navigationState(hook.current), {
-      ...RESET_FILTERS,
-      domain: "security",
-      subGroup: "Core",
-    });
-  });
-
-  test("leaving or replacing an inspected list clears its context", async () => {
-    const { hook } = await renderVocabulary();
-    const context = { sourceLabel: "Here", slugs: [FIRST] };
-    const inspectFirst = () => act(() => hook.current.setInspectingVocabId(FIRST, context));
-
-    await inspectFirst();
-    await act(() => hook.current.openVocabDoc(SECOND));
-    assert.equal(hook.current.inspectingVocabId, SECOND);
-    assert.equal(hook.current.inspectContext, null);
-
-    for (const leave of [
-      () => hook.current.openVocabDoc("__flows__", manifest.vocabFlows[1].id),
-      () => hook.current.openVocabDoc(`flow:${manifest.vocabFlows[0].id}`),
-      () => hook.current.openPresetsForDomain("security"),
-      () => hook.current.setVocabMode("all"),
-    ]) {
-      await inspectFirst();
-      assert.equal(hook.current.inspectContext, context);
-      await act(leave);
-      assert.equal(hook.current.inspectingVocabId, null);
-      assert.equal(hook.current.inspectContext, null);
-    }
-    assert.equal(hook.current.activeFlowId, manifest.vocabFlows[0].id);
-  });
-
-  test("selection changes keep known slugs once and in order", async () => {
-    const { hook, toasts } = await renderVocabulary();
-    await act(() => hook.current.addPresetToSelection([SECOND, "missing", SECOND], "Pair"));
-    assert.deepEqual(hook.current.selectedVocabIds, [SECOND]);
-    await act(() => hook.current.addPresetToSelection([FIRST, SECOND]));
-    assert.deepEqual(hook.current.selectedVocabIds, [SECOND, FIRST]);
-    await act(() => hook.current.applyImportedSlugs([THIRD, FIRST], true));
-    assert.deepEqual(hook.current.selectedVocabIds, [SECOND, FIRST, THIRD]);
-    await act(() => hook.current.applyImportedSlugs(["missing"]));
-    assert.deepEqual(hook.current.selectedVocabIds, [SECOND, FIRST, THIRD]);
-    assert.deepEqual(toasts, [
-      'Added "Pair" (1 slice) to selection',
-      "Added 1 slice to selection",
-      "Added 1 imported slice",
-    ]);
-  });
 
   test("a saved preset is offered with the lists that exist", async () => {
     const presets = [
@@ -196,33 +62,28 @@ describe("state hooks", () => {
     );
   });
 
-  test("saved presets and local lists get slugs from their names", async () => {
-    const { hook } = await renderVocabulary();
-    await act(() => hook.current.saveCustomPreset(" My Preset! ", [FIRST, "missing"]));
-    await act(() => hook.current.saveCustomPreset("!!!", [FIRST]));
-    const [named, unnamed] = hook.current.customVocabPresets;
-    assert.match(named.id, /^custom-my-preset-\d+$/);
-    assert.deepEqual(named.slugs, [FIRST]);
-    assert.match(unnamed.id, /^custom-preset-\d+$/);
-
-    const payload = { existingSlug: null, title: "My List", cluster: "", summary: "", body: "- a" };
-    await act(() => hook.current.saveLocalVocab(payload));
-    const localSlug = hook.current.inspectingVocabId;
-    assert.match(localSlug, /^local-my-list-\d+$/);
-    await act(() => hook.current.deleteLocalVocab(localSlug));
-    assert.equal(hook.current.inspectingVocabId, null);
-    assert.deepEqual(hook.current.localVocabs, []);
-  });
-
-  test("two local lists with the same title keep separate slugs", async (t) => {
+  test("own lists and presets with the same name keep apart, and a preset needs a list", async (t) => {
     t.mock.timers.enable({ apis: ["Date"], now: 5000 });
     const { hook } = await renderVocabulary();
-    const payload = { existingSlug: null, title: "Twin", cluster: "", summary: "", body: "- a" };
-    await act(() => hook.current.saveLocalVocab(payload));
-    t.mock.timers.tick(1000);
-    await act(() => hook.current.saveLocalVocab(payload));
-    const [first, second] = hook.current.localVocabs;
-    assert.notEqual(first.slug, second.slug);
+    const ids = [];
+    for (const list of [FIRST, SECOND, "missing"]) {
+      await act(() => ids.push(hook.current.saveCustomPreset(" Twin ", ["missing", list])));
+      await act(() => hook.current.saveLocalVocab(OWN_LIST));
+      t.mock.timers.tick(1000);
+    }
+    const { customVocabPresets, localVocabs } = hook.current;
+    assert.deepEqual(
+      customVocabPresets.map(({ id, name, slugs }) => [id, name, slugs]),
+      [
+        [ids[0], "Twin", [FIRST]],
+        [ids[1], "Twin", [SECOND]],
+      ],
+    );
+    assert.equal(ids[2], null);
+    assert.equal(new Set(ids).size, 3);
+    assert.equal(canBeShared({ kind: "vocab-preset", presetId: ids[0] }), false);
+    assert.equal(new Set(localVocabs.map(({ slug }) => slug)).size, 3);
+    assert.match(localVocabs[0].slug, /^local-my-list-/);
   });
 
   test("unreadable saved data is kept until a real change, then saving resumes", async (t) => {
@@ -230,65 +91,18 @@ describe("state hooks", () => {
     const stored = () => fakes.localStorage.getItem(key);
     t.after(() => fakes.localStorage.setItem(key, ""));
     fakes.localStorage.setItem(key, "{broken");
-    const hook = await renderHook(() => useAppState(manifest));
-    assert.match(hook.current.storageWarning, /could not be read/);
+    const hook = await openTab();
+    assert.equal(hook.current.notice, "unreadable");
 
-    await act(() => hook.current.setSelectedSlug("review-code"));
+    await browser.press("#/prompts/audit-dependencies");
     assert.equal(stored(), "{broken");
 
     await act(() => hook.current.togglePin("review-code"));
-    assert.equal(JSON.parse(stored()).selectedSlug, "review-code");
-    assert.equal(hook.current.storageWarning, null);
+    assert.equal(JSON.parse(stored()).selectedSlug, "audit-dependencies");
+    assert.equal(hook.current.notice, null);
 
-    await act(() => hook.current.setSelectedSlug("drain-repository-backlog"));
+    await browser.press("#/prompts/drain-repository-backlog");
     assert.equal(JSON.parse(stored()).selectedSlug, "drain-repository-backlog");
-  });
-
-  test("a failed copy says so and does not report success", async (t) => {
-    const hook = await renderHook(() => useAppState(manifest));
-    let copied = true;
-    let confirmations = 0;
-    const added = {
-      createElement: () => ({ style: {}, setAttribute() {}, select() {} }),
-      body: { appendChild() {}, removeChild() {} },
-      execCommand: () => copied,
-    };
-    Object.assign(fakes.document, added);
-    t.after(() => {
-      for (const name of Object.keys(added)) delete fakes.document[name];
-    });
-    const copy = () =>
-      act(() => hook.current.copies.copyText("text", "Copied it", () => confirmations++));
-
-    await copy();
-    assert.equal(hook.current.toast.message, "Copied it");
-    assert.equal(confirmations, 1);
-    copied = false;
-    await copy();
-    assert.equal(hook.current.toast.message, "Could not copy to the clipboard");
-    assert.equal(confirmations, 1);
-  });
-
-  test("hiding the tab over a hovered toast does not shorten it", async (t) => {
-    t.mock.timers.enable({ apis: ["setTimeout", "Date"] });
-    const hook = await renderHook(() => useToast());
-    const setHidden = (hidden) => {
-      fakes.document.hidden = hidden;
-      fakes.document.dispatchEvent(new Event("visibilitychange"));
-    };
-    const tick = (ms) => act(() => t.mock.timers.tick(ms));
-
-    await act(() => hook.current.showToast("Saved"));
-    await tick(1000);
-    hook.current.onMouseEnter();
-    await tick(1000);
-    setHidden(true);
-    setHidden(false);
-    hook.current.onMouseLeave();
-    await tick(1199);
-    assert.equal(hook.current.visible, true);
-    await tick(1);
-    assert.equal(hook.current.visible, false);
   });
 
   test("deleting a profile keeps the session's settings", async () => {
@@ -297,7 +111,7 @@ describe("state hooks", () => {
       customProfiles: ["a", "b"].map((id) => ({ ...mine, id })),
       activeProfileId: "a",
     });
-    const hook = await renderHook(() => useAppState(manifest));
+    const hook = await openTab();
     await act(() => hook.current.patchSession({ harness: "codex" }));
     for (const [id, expected] of [
       ["b", "a"],
@@ -309,116 +123,18 @@ describe("state hooks", () => {
     }
   });
 
-  test("new, attached, and bound items open the Composer", async () => {
-    const hook = await renderHook(() => useAppState(manifest));
-    const leaveComposer = () =>
-      act(() => {
-        hook.current.setNav("rules");
-        hook.current.setView("catalog");
-      });
-    const payload = {
-      existingSlug: null,
-      title: "My Prompt",
-      category: "Local",
-      slot: "Task",
-      summary: "",
-      body: "Do {{THING}}",
-    };
-
-    for (const open of [
-      () => hook.current.attachVocabsToComposer([FIRST, "missing", FIRST]),
-      () => hook.current.applyRuleBindAction({ type: "use-adapter", slug: "codex", label: "" }),
-      () => hook.current.applyRuleBindAction({ type: "open-prompt", slug: "x", label: "" }),
-      () => hook.current.saveLocalPrompt(payload),
-    ]) {
-      await leaveComposer();
-      await act(open);
-      assert.equal(hook.current.nav, "prompts");
-      assert.equal(hook.current.view, "composer");
-    }
-    assert.deepEqual(hook.current.sessionOverrides.vocabs, [FIRST]);
-    assert.match(hook.current.selectedSlug, /^local-my-prompt-\d+$/);
-    assert.equal(hook.current.sessionOverrides.harness, null);
-    await act(() =>
-      hook.current.applyRuleBindAction({ type: "use-adapter", slug: "codex", label: "" }),
-    );
-    assert.equal(hook.current.sessionOverrides.harness, "codex");
-
-    await act(() => hook.current.patchSession({ refPin: "sha" }));
-    await act(() => hook.current.saveSessionToProfile());
-    assert.equal(hook.current.sessionOverrides.refPin, "sha");
-    assert.deepEqual(hook.current.universalProfile.defaultVocabs, [FIRST]);
-  });
-
-  test("doc links clear the target search and a new search returns to the first page", async () => {
-    const hook = await renderHook(() => useAppState(manifest));
-    await act(() => {
-      hook.current.setRuleSearch("zzz");
-      hook.current.setGuidesSearch("zzz");
-      hook.current.setPage(2);
-    });
-    await act(() => hook.current.openDoc("rules", manifest.rulesDocs[1].id));
-    assert.equal(hook.current.ruleSearch, "");
-    assert.equal(hook.current.guidesSearch, "zzz");
-    await act(() => hook.current.openDoc("guides", manifest.guides[0].slug));
-    assert.equal(hook.current.guidesSearch, "");
-    await act(() => hook.current.setSearch("a"));
-    assert.equal(hook.current.page, 1);
-  });
-
   test("saved state is serialized only when a saved field changes", async (t) => {
-    const hook = await renderHook(() => useAppState(manifest));
+    const hook = await openTab();
+    await browser.press("#/prompts/audit-dependencies");
     const stringify = t.mock.method(JSON, "stringify");
     const countStateWrites = () =>
       stringify.mock.calls.filter(({ arguments: [value] }) => value?.localVocabs).length;
-    await act(() => hook.current.setSearch("a"));
+    await act(() => hook.current.openWindow({ kind: "search" }));
+    await act(() => hook.current.cards.toggleSelect(manifest.cards[0].slug));
     assert.equal(countStateWrites(), 0);
     await act(() => hook.current.togglePin("review-code"));
     assert.equal(countStateWrites(), 1);
     assert.ok(loadPersistedState().pinned.includes("review-code"));
-  });
-
-  test("copied feedback names the last copied item and clears by itself", async (t) => {
-    t.mock.timers.enable({ apis: ["setTimeout"] });
-    const hook = await renderHook(() => uiHooks.useCopiedKey());
-    const tick = (ms) => act(() => t.mock.timers.tick(ms));
-
-    await act(() => hook.current.markCopied("one"));
-    await tick(1000);
-    await act(() => hook.current.markCopied("two"));
-    await tick(1499);
-    assert.equal(hook.current.copiedKey, "two");
-    await tick(1);
-    assert.equal(hook.current.copiedKey, null);
-  });
-
-  test("popovers close on an outside click or Escape", async () => {
-    const escapes = [];
-    const hook = await renderHook(() => uiHooks.usePopover((event) => escapes.push(event.key)));
-    const show = () => act(() => hook.current.setOpen(true));
-    const send = (type, key) =>
-      act(() => fakes.document.dispatchEvent(Object.assign(new Event(type), { key })));
-    let inside = true;
-    const anchor = { contains: () => inside };
-    hook.current.anchorRef.current = anchor;
-
-    await show();
-    await send("click");
-    await send("keydown", "a");
-    assert.equal(hook.current.open, true);
-    inside = false;
-    await act(() =>
-      fakes.document.dispatchEvent(
-        Object.assign(new Event("click"), { composedPath: () => [anchor, fakes.document] }),
-      ),
-    );
-    assert.equal(hook.current.open, true);
-    await send("click");
-    assert.equal(hook.current.open, false);
-    await show();
-    await send("keydown", "Escape");
-    assert.equal(hook.current.open, false);
-    assert.deepEqual(escapes, ["Escape"]);
   });
 
   test("a new profile starts from the default settings and deleted lists leave every profile", async () => {
@@ -431,7 +147,7 @@ describe("state hooks", () => {
 
     const list = { slug: "local-a-1", title: "A", content: "# A\n\n- term" };
     saveState({ localVocabs: [list] });
-    const hook = await renderHook(() => useAppState(manifest));
+    const hook = await openTab();
     await act(() =>
       hook.current.saveProfile({ ...created, defaultVocabs: [list.slug, SECOND] }, { use: true }),
     );
@@ -444,286 +160,7 @@ describe("state hooks", () => {
     assert.deepEqual(hook.current.customProfiles.at(-1).defaultVocabs, [list.slug, SECOND]);
   });
 
-  const installRoutingFakes = (t, initialHash = "") =>
-    installHarnessRoutingFakes(fakes, t, initialHash);
-
-  test("initial hash hydrates vocabulary slice, prompt with sel, and rule with section", async (t) => {
-    const sliceEnv = installRoutingFakes(t, "#/vocabulary/design/motion");
-    const sliceHook = await renderHook(() => useAppState(manifest));
-    assert.equal(sliceHook.current.nav, "vocabulary");
-    assert.equal(sliceHook.current.vocab.activeDomainSlug, "design");
-    assert.equal(sliceHook.current.vocab.inspectingVocabId, "motion");
-    assert.equal(sliceEnv.calls.length, 0);
-    assert.equal(sliceHook.current.shareBaseHref, "https://example.test/agent-prompts/");
-    assert.equal(
-      sliceHook.current.buildShareUrlForRoute(sliceHook.current.currentRoute),
-      "https://example.test/agent-prompts/#/vocabulary/design/motion",
-    );
-
-    const promptEnv = installRoutingFakes(
-      t,
-      "#/prompts/drain-repository-backlog?sel=motion,interaction",
-    );
-    const promptHook = await renderHook(() => useAppState(manifest));
-    assert.equal(promptHook.current.nav, "prompts");
-    assert.equal(promptHook.current.view, "composer");
-    assert.equal(promptHook.current.selectedSlug, "drain-repository-backlog");
-    assert.deepEqual(
-      promptHook.current.attachedVocabs.map((v) => v.slug),
-      ["motion", "interaction"],
-    );
-    assert.equal(promptEnv.calls.length, 0);
-
-    const ruleEnv = installRoutingFakes(
-      t,
-      "#/rules/references/verification-and-quality.md?section=verification-matrix",
-    );
-    const ruleHook = await renderHook(() => useAppState(manifest));
-    assert.equal(ruleHook.current.nav, "rules");
-    assert.equal(ruleHook.current.activeRuleSection, "verification-matrix");
-    assert.equal(ruleHook.current.pendingHash?.hash, "verification-matrix");
-    assert.ok(ruleEnv.scrolled.some((entry) => entry.target === "#verification-matrix"));
-    await act(() => ruleHook.current.setSelectedRuleId(manifest.rulesDocs[0].id));
-    assert.equal(ruleHook.current.activeRuleSection, null);
-  });
-
-  test("route navigation chooses pushState for path changes and replaceState for query refinements", async (t) => {
-    const env = installRoutingFakes(t, "");
-    const hook = await renderHook(() => useAppState(manifest));
-    assert.equal(env.calls.length, 0);
-
-    await act(() => {
-      hook.current.setSelectedSlug("drain-repository-backlog");
-      hook.current.setView("composer");
-    });
-    assert.deepEqual(env.calls.at(-1), { type: "push", url: "#/prompts/drain-repository-backlog" });
-
-    await act(() => hook.current.attachVocabsToComposer([FIRST]));
-    assert.deepEqual(env.calls.at(-1), {
-      type: "replace",
-      url: `#/prompts/drain-repository-backlog?sel=${FIRST}`,
-    });
-
-    await act(() => {
-      hook.current.setNav("vocabulary");
-      hook.current.vocab.setVocabMode("all");
-    });
-    assert.deepEqual(env.calls.at(-1), { type: "push", url: "#/vocabulary/lists" });
-
-    await act(() => hook.current.vocab.setVocabSearch("motion"));
-    assert.deepEqual(env.calls.at(-1), { type: "replace", url: "#/vocabulary/lists?q=motion" });
-  });
-
-  test("popstate and hashchange handle Back/Forward navigation and ignore skip-link fragments", async (t) => {
-    const env = installRoutingFakes(t, "#/prompts/drain-repository-backlog");
-    const hook = await renderHook(() => useAppState(manifest));
-    assert.equal(hook.current.selectedSlug, "drain-repository-backlog");
-
-    await act(() => hook.current.openDoc("rules", manifest.rulesDocs[0].id));
-    assert.equal(hook.current.nav, "rules");
-    const callsBeforeBack = env.calls.length;
-
-    env.location.hash = "#/prompts/drain-repository-backlog";
-    await act(() => fakes.window.dispatchEvent(new Event("popstate")));
-    await act(() => fakes.window.dispatchEvent(new Event("hashchange")));
-    assert.equal(hook.current.nav, "prompts");
-    assert.equal(hook.current.view, "composer");
-    assert.equal(hook.current.selectedSlug, "drain-repository-backlog");
-    assert.equal(env.calls.length, callsBeforeBack);
-
-    const toastBeforeSkip = hook.current.toast.message;
-    env.location.hash = "#main-content";
-    await act(() => fakes.window.dispatchEvent(new Event("hashchange")));
-    assert.equal(hook.current.nav, "prompts");
-    assert.equal(hook.current.view, "composer");
-    assert.equal(hook.current.selectedSlug, "drain-repository-backlog");
-    assert.equal(hook.current.toast.message, toastBeforeSkip);
-    assert.equal(env.calls.length, callsBeforeBack);
-  });
-
-  test("invalid routes fall back with an info toast and replaceState canonicalization", async (t) => {
-    const env = installRoutingFakes(t, "#/prompts/does-not-exist");
-    const hook = await renderHook(() => useAppState(manifest));
-    assert.equal(hook.current.nav, "prompts");
-    assert.equal(hook.current.view, "catalog");
-    assert.equal(hook.current.toast.tone, "info");
-    assert.match(hook.current.toast.message, /does-not-exist/);
-    assert.deepEqual(env.calls, [{ type: "replace", url: "#/prompts" }]);
-  });
-
-  test("preset deep link highlights activePresetId and scrolls matching card into view", async (t) => {
-    const preset = manifest.vocabPresets[0];
-    const env = installRoutingFakes(t, `#/vocabulary/presets?preset=${preset.id}`);
-    const hook = await renderHook(() => useAppState(manifest));
-    assert.equal(hook.current.nav, "vocabulary");
-    assert.equal(hook.current.vocab.vocabMode, "presets");
-    assert.equal(hook.current.vocab.activePresetId, preset.id);
-    assert.ok(env.scrolled.some((entry) => entry.target === `[data-preset-id="${preset.id}"]`));
-  });
-
-  test("undo toasts restore cleared selection, reset params/session, and deleted local items", async () => {
-    const hook = await renderHook(() => useAppState(manifest));
-
-    await act(() => hook.current.vocab.addPresetToSelection([FIRST, SECOND]));
-    await act(() => hook.current.vocab.clearVocabSelection());
-    assert.deepEqual(hook.current.vocab.selectedVocabIds, []);
-    assert.equal(hook.current.toast.message, "Cleared 2 slices");
-    assert.equal(hook.current.toast.action?.label, "Undo");
-    await act(() => hook.current.toast.action.onAction());
-    assert.deepEqual(hook.current.vocab.selectedVocabIds, [FIRST, SECOND]);
-
-    await act(() => hook.current.setParam("drain-repository-backlog", "SCOPE", "web/"));
-    await act(() => hook.current.resetParams("drain-repository-backlog"));
-    assert.equal(hook.current.paramValues["drain-repository-backlog"], undefined);
-    assert.equal(hook.current.toast.action?.label, "Undo");
-    await act(() => hook.current.toast.action.onAction());
-    assert.equal(hook.current.paramValues["drain-repository-backlog"]?.SCOPE, "web/");
-
-    await act(() => hook.current.patchSession({ harness: "codex" }));
-    await act(() => hook.current.resetSession());
-    assert.equal(hook.current.sessionOverrides.harness, null);
-    await act(() => hook.current.toast.action.onAction());
-    assert.equal(hook.current.sessionOverrides.harness, "codex");
-
-    const task = "drain-repository-backlog";
-    await act(() => hook.current.setSelectedSlug(task));
-    await act(() => hook.current.patchSession({ harness: "codex" }));
-    await act(() => hook.current.setParam(task, "DELIVERY_MODE", "read-only"));
-    await act(() => hook.current.resetSession());
-    assert.equal(hook.current.paramValues[task].DELIVERY_MODE, undefined);
-    assert.equal(hook.current.paramValues[task].SCOPE, "web/");
-    await act(() => hook.current.toast.action.onAction());
-    assert.equal(hook.current.paramValues[task].DELIVERY_MODE, "read-only");
-    assert.equal(hook.current.sessionOverrides.harness, "codex");
-
-    await act(() =>
-      hook.current.saveLocalPrompt({
-        existingSlug: null,
-        title: "Temp Prompt",
-        category: "Local",
-        slot: "Task",
-        summary: "",
-        body: "Run checks",
-      }),
-    );
-    const localSlug = hook.current.selectedSlug;
-    await act(() => hook.current.deleteLocalPrompt(localSlug));
-    assert.equal(
-      hook.current.allPrompts.some((p) => p.slug === localSlug),
-      false,
-    );
-    assert.equal(hook.current.toast.action?.label, "Undo");
-    await act(() => hook.current.toast.action.onAction());
-    assert.equal(
-      hook.current.allPrompts.some((p) => p.slug === localSlug),
-      true,
-    );
-
-    await act(() => hook.current.vocab.saveCustomPreset("Temp Pack", [FIRST]));
-    const presetId = hook.current.vocab.customVocabPresets.at(-1).id;
-    await act(() => hook.current.vocab.deleteCustomPreset(presetId));
-    assert.equal(hook.current.vocab.customVocabPresets.length, 0);
-    await act(() => hook.current.toast.action.onAction());
-    assert.equal(hook.current.vocab.customVocabPresets.length, 1);
-
-    await act(() =>
-      hook.current.vocab.saveLocalVocab({
-        existingSlug: null,
-        title: "Temp Vocab",
-        cluster: "",
-        summary: "",
-        body: "- term",
-      }),
-    );
-    const localVocabSlug = hook.current.vocab.inspectingVocabId;
-    await act(() => hook.current.vocab.deleteLocalVocab(localVocabSlug));
-    assert.equal(hook.current.vocab.localVocabs.length, 0);
-    await act(() => hook.current.toast.action.onAction());
-    assert.equal(hook.current.vocab.localVocabs.length, 1);
-  });
-
-  test("bubbling cancel event from a child input inside a modal dialog does not close or prompt discard", async () => {
-    let closed = 0;
-    const dlg = Object.assign(new BubblingElement(fakes.document), {
-      open: false,
-      showModal() {
-        this.open = true;
-      },
-      close() {
-        this.open = false;
-      },
-    });
-    const input = new BubblingElement(fakes.document);
-    input.parentNode = dlg;
-    const hook = await renderHook(() => {
-      const [open, setOpen] = useState(false);
-      const [isDirty, setIsDirty] = useState(true);
-      const modal = uiHooks.useModalDialog({
-        open,
-        isDirty,
-        onClose: () => {
-          closed += 1;
-          setOpen(false);
-        },
-      });
-      return { ...modal, open, setOpen, setIsDirty };
-    });
-
-    hook.current.dialogRef.current = dlg;
-    await act(() => hook.current.setOpen(true));
-    assert.equal(dlg.open, true);
-
-    const dirtyChildCancel = new Event("cancel", { bubbles: true, cancelable: true });
-    await act(() => input.dispatchEvent(dirtyChildCancel));
-    assert.equal(dirtyChildCancel.defaultPrevented, false);
-    assert.equal(closed, 0);
-    assert.equal(hook.current.confirmingClose, false);
-
-    await act(() => hook.current.setIsDirty(false));
-    const cleanChildCancel = new Event("cancel", { bubbles: true, cancelable: true });
-    await act(() => input.dispatchEvent(cleanChildCancel));
-    assert.equal(cleanChildCancel.defaultPrevented, false);
-    assert.equal(closed, 0);
-    assert.equal(hook.current.open, true);
-
-    await act(() => hook.current.setIsDirty(true));
-    const directCancel = new Event("cancel", { cancelable: true });
-    await act(() => dlg.dispatchEvent(directCancel));
-    assert.equal(directCancel.defaultPrevented, true);
-    assert.equal(closed, 0);
-    assert.equal(hook.current.confirmingClose, true);
-  });
-
-  test("Back to a prompt keeps the lists of this tab and a link brings its own", async (t) => {
-    const env = installRoutingFakes(t, "#/prompts/drain-repository-backlog");
-    const hook = await renderHook(() => useAppState(manifest));
-    const promptEntry = env.currentEntry();
-    await act(() =>
-      hook.current.saveProfile({ ...hook.current.universalProfile, defaultVocabs: [FIRST] }),
-    );
-    await act(() => hook.current.changeAttachedVocabs([SECOND]));
-
-    await act(() => hook.current.openDoc("rules", manifest.rulesDocs[0].id));
-    await env.traverse(promptEntry);
-    assert.equal(hook.current.nav, "prompts");
-    assert.equal(hook.current.view, "composer");
-    assert.deepEqual(hook.current.sessionOverrides.vocabs, [SECOND]);
-    assert.equal(env.location.hash, `#/prompts/drain-repository-backlog?sel=${SECOND}`);
-
-    await env.openLink(`#/prompts/drain-repository-backlog?sel=${THIRD}`);
-    assert.deepEqual(hook.current.sessionOverrides.vocabs, [THIRD]);
-    assert.equal(hook.current.toast.message, "The link attached 1 vocabulary list");
-    await act(() => hook.current.toast.action.onAction());
-    assert.deepEqual(hook.current.sessionOverrides.vocabs, [SECOND]);
-
-    await act(() => hook.current.changeAttachedVocabs([]));
-    assert.deepEqual(hook.current.attachedVocabs, []);
-    await act(() => hook.current.openDoc("rules", manifest.rulesDocs[0].id));
-    await env.traverse(promptEntry);
-    assert.deepEqual(hook.current.sessionOverrides.vocabs, []);
-  });
-
-  test("useProfilesState handles remote overrides lifecycle and per-key storage warnings", async (t) => {
+  test("useProfilesState handles the life of remote overrides", async (t) => {
     const prevFetch = globalThis.fetch;
     let fetchHandler = async () => ({ ok: true, text: async () => "  org rules  " });
     globalThis.fetch = (url, init) => fetchHandler(url, init);
@@ -731,14 +168,14 @@ describe("state hooks", () => {
       globalThis.fetch = prevFetch;
     });
 
-    const toasts = [];
+    const said = [];
     const flush = () => act(() => new Promise((resolve) => setTimeout(resolve, 0)));
     const orgUrl = "https://org.example.test/overrides.md";
     saveState({ orgOptInEnabled: true });
     const hook = await renderHook(() =>
       useProfilesState({
         session: useWork(),
-        showToast: (message, opts) => toasts.push({ message, tone: opts?.tone }),
+        say: (text, tone) => said.push({ text, tone }),
         optInOrgUrl: orgUrl,
         optInOrgName: "Acme",
       }),
@@ -760,7 +197,7 @@ describe("state hooks", () => {
     await flush();
     assert.equal(hook.current.remoteOverridesStatus, "error");
     assert.match(hook.current.remoteOverridesError, /503 Service Unavailable/);
-    assert.ok(toasts.some((item) => item.tone === "error" && /503/.test(item.message)));
+    assert.ok(said.some(({ text, tone }) => tone === "danger" && /503/.test(text)));
 
     fetchHandler = async () => ({ ok: true, text: async () => "recovered org rules" });
     await act(() => hook.current.retryRemoteOverrides());
@@ -788,90 +225,237 @@ describe("state hooks", () => {
     await flush();
     assert.equal(hook.current.remoteOverridesStatus, "idle");
     assert.equal(hook.current.optInOrgProfile?.body, "");
+  });
 
-    let failStateWrite = true;
-    const prevSetItem = fakes.localStorage.setItem;
-    fakes.localStorage.setItem = (key, value) => {
-      if (failStateWrite && key === "agent_prompts_state_v1") {
-        throw Object.assign(new Error("full"), { name: "QuotaExceededError" });
+  describe("lists", () => {
+    test("they are on for every page and every prompt, known ones once and in order", async () => {
+      const tab = await openTab();
+      await act(() => tab.current.lists.setOn([SECOND, "missing", SECOND], true));
+      await act(() => tab.current.lists.setOn([FIRST, SECOND], true));
+      assert.deepEqual(tab.current.lists.on, [SECOND, FIRST]);
+      assert.match(saidBy(tab), /^Switched on “/);
+      await browser.press(`#/prompts/${AUDIT}`);
+      const { parts } = tab.current.copies.page;
+      const { items } = parts.find(({ kind }) => kind === "lists");
+      assert.deepEqual(
+        items.map(({ slug }) => slug),
+        [SECOND, FIRST],
+      );
+    });
+
+    test("one switched off counts from the lists of the profile", async () => {
+      const profile = { ...createNewProfile(), id: "custom-1", defaultVocabs: [FIRST, SECOND] };
+      saveState({ customProfiles: [profile], activeProfileId: "custom-1" });
+      const tab = await openTab();
+      assert.deepEqual(tab.current.lists.on, [FIRST, SECOND]);
+      await act(() => tab.current.lists.setOn([FIRST], false));
+      assert.deepEqual(tab.current.lists.on, [SECOND]);
+      await act(() => tab.current.lists.setOn([SECOND], false));
+      assert.deepEqual(tab.current.lists.on, []);
+      await act(() => tab.current.startOver());
+      assert.deepEqual(tab.current.lists.on, [FIRST, SECOND]);
+    });
+
+    test("ticks change what a copy of the list holds, on every page", async () => {
+      const tab = await openTab();
+      const text = () => tab.current.copies.preview(PAGE).text;
+      await act(() => tab.current.lists.setOn([FIRST], true));
+      const whole = text();
+      const [term] = tab.current.vocab.allVocabs
+        .find(({ slug }) => slug === FIRST)
+        .content.matchAll(/^- (?:\*\*)?([^(*\n]+)/gm);
+      const id = `${tab.current.attachedVocabs[0].headings[0].toLowerCase().replaceAll(" ", "-")}:0`;
+      await act(() => tab.current.lists.setTicks(FIRST, [id]));
+      assert.ok(text().includes(term[1].trim()), term[1]);
+      assert.notEqual(text(), whole);
+      assert.match(saidBy(tab), /^Ticked 1 term in “/);
+      await act(() => tab.current.undoLastStep());
+      assert.equal(text(), whole);
+    });
+
+    test("a deleted own list leaves every choice, and Undo returns it to all of them", async () => {
+      const tab = await openTab();
+      let slug;
+      await act(() => {
+        slug = tab.current.vocab.saveLocalVocab(OWN_LIST);
+      });
+      await act(() => tab.current.lists.setOn([slug, FIRST], true));
+      await act(() => tab.current.lists.setTicks(slug, ["my-list:0"]));
+      await act(() => tab.current.vocab.saveCustomPreset("Pack", [slug]));
+      const read = () => [
+        tab.current.lists.on,
+        Object.keys(tab.current.lists.ticks),
+        tab.current.vocab.customVocabPresets.length,
+      ];
+      const before = read();
+      await act(() => tab.current.vocab.deleteLocalVocab(slug));
+      assert.deepEqual(read(), [[FIRST], [], 0]);
+      await act(() => tab.current.undoLastStep());
+      assert.deepEqual(read(), before);
+    });
+  });
+
+  describe("the parts of the bar", () => {
+    test("each one leaves out alone, says so and comes back", async () => {
+      const [card] = manifest.cards;
+      saveState({ temporaryRules: "- mine" });
+      const tab = await openTab(`#/prompts/${AUDIT}`);
+      const request = { from: "prompt-page", slug: AUDIT };
+      await act(() => tab.current.cards.toggleSelect(card.slug));
+      await act(() => tab.current.lists.setOn([FIRST], true));
+      await act(() => tab.current.setParam(AUDIT, "SCOPE", "web/"));
+      await act(() => tab.current.patchSession({ harness: "codex" }));
+      const text = () => tab.current.copies.preview(request).text;
+      const whole = text();
+      for (const change of [
+        { kind: "card-off", slug: card.slug },
+        { kind: "list-off", slug: FIRST },
+        { kind: "reset-value", name: "SCOPE" },
+        { kind: "reset-setting", name: "harness" },
+        { kind: "rules-off" },
+      ]) {
+        await act(() => tab.current.changePart(change, request));
+        assert.notEqual(text(), whole, change.kind);
+        assert.notEqual(tab.current.announcement.text, "", change.kind);
+        await act(() => tab.current.undoLastStep());
+        assert.equal(text(), whole, change.kind);
       }
-      return prevSetItem(key, value);
+    });
+
+    test("the task is cleared on the prompt that the copy takes", async () => {
+      const tab = await openTab();
+      await act(() => tab.current.setParam(GENERAL, "TASK_BRIEF", "Fix it"));
+      await act(() => tab.current.changePart({ kind: "clear-task" }, PAGE));
+      assert.doesNotMatch(tab.current.copies.page.text, /Fix it/);
+      await act(() => tab.current.undoLastStep());
+      assert.match(tab.current.copies.page.text, /Fix it/);
+    });
+  });
+
+  test("Start over clears everything of the tab and nothing that is saved", async () => {
+    saveState({ temporaryRules: "- mine", pinned: [TASK] });
+    const tab = await openTab();
+    assert.equal(tab.current.canStartOver, false);
+    const fresh = tab.current.copies.page.text;
+    await act(() => tab.current.cards.toggleSelect(manifest.cards[0].slug));
+    await act(() => tab.current.lists.setOn([FIRST], true));
+    await act(() => tab.current.lists.setTicks(FIRST, ["x:0"]));
+    await act(() => tab.current.setParam(GENERAL, "TASK_BRIEF", "Fix it"));
+    await act(() => tab.current.setParam(AUDIT, "SCOPE", "web/"));
+    await act(() => tab.current.setPermission(GENERAL, "read-only"));
+    await act(() => tab.current.cards.ownRules.setIncluded(false));
+    const whole = tab.current.copies.page.text;
+    await act(() => tab.current.startOver());
+    assert.equal(
+      saidBy(tab),
+      "Started over: 1 card, 1 list, the ticked terms, the task, 1 value and the settings of 1 prompt cleared; your rules are on again",
+    );
+    assert.equal(tab.current.copies.page.text, fresh);
+    assert.equal(tab.current.canStartOver, false);
+    assert.deepEqual([...tab.current.pinned], [TASK]);
+    assert.equal(tab.current.cards.temporaryRules, "- mine");
+    await act(() => tab.current.undoLastStep());
+    assert.equal(tab.current.copies.page.text, whole);
+    assert.equal(tab.current.paramValues[AUDIT].SCOPE, "web/");
+  });
+
+  describe("own prompts", () => {
+    test("one is saved, changed, deleted and brought back with its pin", async () => {
+      const tab = await openTab();
+      let slug;
+      await act(() => {
+        slug = tab.current.saveLocalPrompt(OWN_PROMPT);
+      });
+      assert.match(slug, /^local-my-prompt-/);
+      await browser.press(`#/prompts/${slug}`);
+      assert.equal(tab.current.selectedItem.title, "My Prompt");
+      await act(() =>
+        tab.current.saveLocalPrompt({ ...OWN_PROMPT, existingSlug: slug, title: "Renamed" }),
+      );
+      assert.equal(tab.current.selectedItem.title, "Renamed");
+      assert.equal(tab.current.selectedItem.slug, slug);
+      await act(() => tab.current.togglePin(slug));
+      await act(() => {
+        tab.current.deleteLocalPrompt(slug);
+        tab.current.go({ kind: "prompt", slug: GENERAL });
+      });
+      assert.equal(saidBy(tab), "Deleted “Renamed”");
+      assert.equal(tab.current.placeNotice, null);
+      assert.equal(tab.current.pinned.has(slug), false);
+      await act(() => tab.current.undoLastStep());
+      assert.equal(tab.current.pinned.has(slug), true);
+      assert.ok(tab.current.allPrompts.some((item) => item.slug === slug));
+    });
+
+    test("a duplicate keeps the defaults of the fields that it still has", async () => {
+      const tab = await openTab();
+      const source = manifest.prompts.find((item) =>
+        item.params.some(({ name, default: value }) => name === "SCOPE" && value),
+      );
+      let slug;
+      await act(() => {
+        slug = tab.current.saveLocalPrompt({
+          ...OWN_PROMPT,
+          body: "Look at {{SCOPE}} and {{OTHER}}",
+          from: source.slug,
+        });
+      });
+      const { params } = tab.current.allPrompts.find((item) => item.slug === slug);
+      assert.deepEqual(
+        params.map(({ name }) => name),
+        ["SCOPE", "OTHER"],
+      );
+      const [scope] = params;
+      assert.equal(scope.default, source.params.find(({ name }) => name === "SCOPE").default);
+    });
+  });
+
+  test("a button in a rule sets the coding agent of the last prompt and opens it", async () => {
+    const tab = await openTab(`#/prompts/${AUDIT}`);
+    await browser.press("#/rules");
+    await act(() =>
+      tab.current.applyRuleBindAction({ type: "use-adapter", slug: "codex", label: "Codex" }),
+    );
+    assert.equal(tab.current.selectedItem.slug, AUDIT);
+    assert.equal(tab.current.sessionOverrides.harness, "codex");
+  });
+
+  test("the last backup is remembered and says when something changed since", async (t) => {
+    t.mock.method(URL, "createObjectURL", () => "blob:x");
+    t.mock.method(URL, "revokeObjectURL", () => {});
+    fakes.document.createElement = () => ({ click() {} });
+    t.after(() => delete fakes.document.createElement);
+    const tab = await openTab();
+    assert.equal(tab.current.lastBackup, null);
+    await act(() => tab.current.handleExportJson());
+    assert.equal(tab.current.lastBackup.changedSince, false);
+    await act(() => tab.current.cards.toggleSelect(manifest.cards[0].slug));
+    assert.equal(tab.current.lastBackup.changedSince, false);
+    await act(() => tab.current.cards.setTemporaryRules("- new"));
+    const reloaded = await reloadTab();
+    assert.equal(reloaded.current.lastBackup.changedSince, true);
+  });
+
+  test("the look and the search key are kept in this browser", async () => {
+    const tab = await openTab();
+    assert.equal(tab.current.slashOpensSearch, true);
+    await act(() => tab.current.setSlashOpensSearch(false));
+    await act(() => tab.current.setThemeMode("dark"));
+    const { slashOpensSearch, themeMode } = (await openTab()).current;
+    assert.deepEqual([slashOpensSearch, themeMode], [false, "dark"]);
+  });
+
+  test("a double click on a switch counts once on the whole page", async () => {
+    await openTab();
+    const pin = { matches: () => true, closest: () => pin };
+    const click = (timeStamp) => {
+      const event = new Event("click", { cancelable: true });
+      const fields = { target: pin, timeStamp, detail: 1, clientX: 5, clientY: 5 };
+      for (const [name, value] of Object.entries(fields)) {
+        Object.defineProperty(event, name, { value });
+      }
+      return fakes.document.dispatchEvent(event);
     };
-    t.after(() => {
-      fakes.localStorage.setItem = prevSetItem;
-    });
-
-    const appHook = await renderHook(() => useAppState(manifest));
-    assert.equal(appHook.current.storageWarning, null);
-    await act(() => appHook.current.togglePin("review-code"));
-    assert.match(appHook.current.storageWarning, /Browser storage is full/);
-    await act(() => appHook.current.setThemeMode("dark"));
-    assert.match(appHook.current.storageWarning, /Browser storage is full/);
-    await act(() => appHook.current.toggleSessionDefaultsOpen());
-    assert.match(appHook.current.storageWarning, /Browser storage is full/);
-    failStateWrite = false;
-    await act(() => appHook.current.togglePin("ablate-agent-text"));
-    assert.equal(appHook.current.storageWarning, null);
-  });
-
-  test("rules search filtering out selectedRuleId derives the displayed rule route in useUrlSync", async (t) => {
-    const env = installRoutingFakes(t, "");
-    const hook = await renderHook(() => useAppState(manifest));
-    const [firstRule, secondRule] = manifest.rulesDocs;
-
-    await act(() => hook.current.openDoc("rules", firstRule.id, "overview"));
-    assert.deepEqual(hook.current.currentRoute, {
-      kind: "rule",
-      rulePath: ruleDocToRoutePath(firstRule),
-      section: "overview",
-    });
-
-    const callsBeforeSearch = env.calls.length;
-    await act(() => hook.current.setRuleSearch(secondRule.path));
-    assert.deepEqual(hook.current.currentRoute, {
-      kind: "rule",
-      rulePath: ruleDocToRoutePath(secondRule),
-      section: null,
-    });
-    const searchedHash = serializeRoute(hook.current.currentRoute);
-    assert.equal(env.location.hash, searchedHash);
-    assert.deepEqual(env.calls.slice(callsBeforeSearch), [{ type: "replace", url: searchedHash }]);
-
-    const callsBeforeClear = env.calls.length;
-    await act(() => hook.current.setRuleSearch(""));
-    assert.deepEqual(hook.current.currentRoute, {
-      kind: "rule",
-      rulePath: ruleDocToRoutePath(firstRule),
-      section: "overview",
-    });
-    const restoredHash = serializeRoute(hook.current.currentRoute);
-    assert.deepEqual(env.calls.slice(callsBeforeClear), [{ type: "replace", url: restoredHash }]);
-
-    const callsBeforeSelect = env.calls.length;
-    await act(() => {
-      hook.current.setSelectedRuleId(secondRule.id);
-      hook.current.setActiveRuleSection("details");
-    });
-    assert.equal(hook.current.selectedRuleId, secondRule.id);
-    assert.equal(hook.current.activeRuleSection, "details");
-    assert.deepEqual(env.calls.slice(callsBeforeSelect), [
-      { type: "push", url: serializeRoute(hook.current.currentRoute) },
-    ]);
-  });
-
-  test("Back and Forward on Vocabulary keep the selection of this tab", async (t) => {
-    const env = installRoutingFakes(t, "#/vocabulary/domains");
-    const hook = await renderHook(() => useAppState(manifest));
-    const emptyEntry = env.currentEntry();
-    await act(() => hook.current.vocab.addPresetToSelection([FIRST, SECOND]));
-    await act(() => hook.current.vocab.setVocabMode("presets"));
-    await env.traverse(emptyEntry);
-    assert.equal(hook.current.vocab.vocabMode, "domains");
-    assert.deepEqual(hook.current.vocab.selectedVocabIds, [FIRST, SECOND]);
-
-    await env.openLink(`#/vocabulary/flows?sel=${THIRD}`);
-    assert.deepEqual(hook.current.vocab.selectedVocabIds, [THIRD]);
-    await env.openLink("#/vocabulary/domains");
-    assert.deepEqual(hook.current.vocab.selectedVocabIds, [THIRD]);
+    assert.deepEqual([click(1000), click(1120), click(2000)], [true, false, true]);
   });
 });

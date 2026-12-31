@@ -1,17 +1,12 @@
 import assert from "node:assert/strict";
-import { after, beforeEach, describe, test } from "node:test";
+import { beforeEach, describe, test } from "node:test";
 
 import { catchCopies } from "./copies.mjs";
-import {
-  act,
-  installRoutingFakes as installHarnessRoutingFakes,
-  registerViteEnvHook,
-  setupHookHarness,
-} from "./hook-harness.mjs";
+import { act, setupApp } from "./hook-harness.mjs";
 import { manifest } from "./support.mjs";
 
 const STATE_KEY = "agent_prompts_state_v1";
-const [FIRST, SECOND, THIRD] = manifest.vocabularies.map((doc) => doc.slug);
+const [FIRST] = manifest.vocabularies.map((doc) => doc.slug);
 const [CARD_A, CARD_B] = manifest.cards.map((card) => card.slug);
 const TASK = "drain-repository-backlog";
 const lines = (count, word = "rule") =>
@@ -19,17 +14,9 @@ const lines = (count, word = "rule") =>
 const RULES = lines(130);
 
 describe("keeping work", () => {
-  let viteEnvHook;
-  let useAppState;
-  const { fakes, renderHook, reloadHook } = setupHookHarness(async () => {
-    viteEnvHook = registerViteEnvHook();
-    ({ useAppState } = await import("../src/state/useAppState.ts"));
-  });
-  after(() => viteEnvHook.deregister());
+  const { fakes, openTab, reloadTab } = setupApp(manifest);
   beforeEach(() => fakes.localStorage.clear());
 
-  const openTab = () => renderHook(() => useAppState(manifest));
-  const reloadTab = () => reloadHook(() => useAppState(manifest));
   const stored = () => JSON.parse(fakes.localStorage.getItem(STATE_KEY));
   const save = (state) => fakes.localStorage.setItem(STATE_KEY, JSON.stringify(state));
   const tellTabs = (key = STATE_KEY) =>
@@ -68,15 +55,15 @@ describe("keeping work", () => {
       save({ customProfiles: [{ id: "custom-1", name: "Mine" }] });
       const a = await openTab();
       const b = await openTab();
-      await act(() => b.current.setSelectedSlug("review-code"));
+      await act(() => b.current.cards.toggleSelect(CARD_B));
       await act(() => {
         a.current.cards.setTemporaryRules("from A");
-        a.current.setSelectedSlug(TASK);
+        a.current.cards.toggleSelect(CARD_A);
         a.current.selectProfile("custom-1");
       });
       await tellTabs();
       assert.equal(b.current.cards.temporaryRules, "from A");
-      assert.equal(b.current.selectedSlug, "review-code");
+      assert.deepEqual(b.current.cards.selectedSlugs, [CARD_B]);
       assert.equal(b.current.activeProfile.id, "universal");
       assert.equal((await openTab()).current.activeProfile.id, "custom-1");
     });
@@ -107,7 +94,10 @@ describe("keeping work", () => {
       await act(() => a.current.deleteProfile("custom-1"));
       await tellTabs();
       assert.equal(b.current.activeProfile.id, "universal");
-      assert.match(b.current.toast.message, /"Mine" was deleted\. This tab uses "Universal"/);
+      assert.match(
+        b.current.describeStatus(null).text,
+        /“Mine” was deleted\. This tab uses “Universal” now/,
+      );
     });
 
     test("an older build that writes its whole state does not take the own rules away", async (t) => {
@@ -119,7 +109,7 @@ describe("keeping work", () => {
       await tellTabs();
       assert.equal(a.current.cards.temporaryRules, "");
       const { loss, restore } = a.current.cards.ownRules;
-      await act(() => restore(loss.version));
+      await act(() => restore(loss));
       assert.equal(stored().temporaryRules, RULES);
     });
   });
@@ -139,11 +129,11 @@ describe("keeping work", () => {
         assert.deepEqual(copied, ["text"]);
         const b = await reloadTab();
         const { loss, restore } = b.current.cards.ownRules;
-        assert.equal(loss.linesBefore, 130);
-        assert.equal(loss.linesNow, name === "cleared" ? 0 : 1);
-        await act(() => restore(loss.version));
+        assert.equal(b.current.notice, "rules-loss");
+        assert.equal(loss.lines, 130);
+        await act(() => restore(loss));
         assert.equal(b.current.cards.temporaryRules, RULES);
-        assert.equal(b.current.cards.ownRules.loss, null);
+        assert.equal(b.current.notice, null);
         const before = name === "cleared" ? "" : "one line";
         await act(() => b.current.undoLastStep());
         assert.equal(b.current.cards.temporaryRules, before);
@@ -160,10 +150,7 @@ describe("keeping work", () => {
       const { versions } = a.current.cards.ownRules;
       assert.equal(versions[0].text, text);
       assert.equal(versions.length, 1);
-      assert.equal(
-        a.current.undoOffer.label,
-        "Removed most of the temporary rules (6 lines before)",
-      );
+      assert.equal(a.current.undoOffer.label, "Removed most of your rules (6 lines before)");
       await act(() => a.current.undoLastStep());
       assert.equal(a.current.cards.temporaryRules, text);
     });
@@ -216,7 +203,7 @@ describe("keeping work", () => {
       assert.match(await copyFrom(a), /rule 130/);
       await act(() => a.current.cards.ownRules.setIncluded(false));
       assert.doesNotMatch(await copyFrom(a), /rule 130/);
-      assert.equal(a.current.undoOffer.label, "Own rules left out of the copies");
+      assert.equal(a.current.undoOffer.label, "Switched off your rules");
       assert.doesNotMatch(await copyFrom(await reloadTab()), /rule 130/);
       assert.equal(stored().temporaryRules, RULES);
       assert.match(await copyFrom(await openTab()), /rule 130/);
@@ -230,11 +217,12 @@ describe("keeping work", () => {
       const a = await openTab();
       await act(() => a.current.cards.toggleSelect(CARD_A));
       await act(() => a.current.cards.toggleSelect(CARD_B));
-      await act(() => a.current.cards.clearSelection());
+      await act(() => a.current.startOver());
       await act(() => a.current.copies.copyText("text", "Copied"));
-      assert.equal(a.current.undoOffer.label, "Cleared 2 cards");
+      const label = "Started over: 2 cards cleared";
+      assert.equal(a.current.undoOffer.label, label);
       const b = await reloadTab();
-      assert.equal(b.current.undoOffer.label, "Cleared 2 cards");
+      assert.equal(b.current.undoOffer.label, label);
       await act(() => b.current.undoLastStep());
       assert.deepEqual(b.current.cards.selectedSlugs, [CARD_A, CARD_B]);
       assert.equal(b.current.cards.temporaryRules, "my rules");
@@ -246,9 +234,11 @@ describe("keeping work", () => {
       const a = await openTab();
       const prompt = { title: "Mine", category: "C", slot: "Task", summary: "s", body: "b" };
       await act(() => a.current.saveLocalPrompt({ existingSlug: null, ...prompt }));
-      const slug = a.current.selectedSlug;
+      const [{ slug }] = stored().localPrompts;
+      await act(() => a.current.togglePin(slug));
       await act(() => a.current.deleteLocalPrompt(slug));
-      await act(() => a.current.togglePin("review-code"));
+      const b = await openTab();
+      await act(() => b.current.togglePin("review-code"));
       await act(() => a.current.cards.setTemporaryRules("rules and more"));
       await act(() => a.current.undoLastStep());
       assert.deepEqual(
@@ -262,8 +252,9 @@ describe("keeping work", () => {
     test("a step that changes nothing is no step", async () => {
       const a = await openTab();
       await act(() => {
-        a.current.cards.clearSelection();
-        a.current.vocab.clearVocabSelection();
+        a.current.lists.setOn([FIRST], false);
+        a.current.lists.setTicks(FIRST, []);
+        a.current.startOver();
         a.current.resetSession();
         a.current.selectProfile("universal");
       });
@@ -273,8 +264,10 @@ describe("keeping work", () => {
     test("dismissing ends the offer and not the history", async () => {
       const a = await openTab();
       await act(() => a.current.cards.toggleSelect(CARD_A));
-      await act(() => a.current.cards.clearSelection());
+      await act(() => a.current.startOver());
+      assert.match(a.current.describeStatus(null).text, /^Started over/);
       await act(() => a.current.dismissUndo());
+      assert.equal(a.current.describeStatus(null).text, "");
       assert.equal(a.current.undoOffer, null);
       await act(() => a.current.undoLastStep());
       assert.deepEqual(a.current.cards.selectedSlugs, [CARD_A]);
@@ -286,29 +279,33 @@ describe("keeping work", () => {
       const a = await openTab();
       await act(() => {
         a.current.cards.toggleSelect(CARD_A);
-        a.current.vocab.addPresetToSelection([FIRST]);
-        a.current.vocab.setTickedTerms(FIRST, ["x:0"]);
-        a.current.vocab.setVocabCopyMode("urls");
+        a.current.lists.setOn([FIRST], true);
+        a.current.lists.setTicks(FIRST, ["x:0"]);
+        a.current.flowAddons.toggle("web-application", "visual-craft");
+        a.current.textPanel.setOpen(true);
         a.current.setParam(TASK, "SCOPE", "web/");
-        a.current.patchSession({ harness: "codex", vocabs: [SECOND], deliveryMode: "read-only" });
+        a.current.patchSession({ harness: "codex", deliveryMode: "read-only" });
         a.current.drafts.write("prompt:new", { title: "Half" });
       });
       const read = ({ current }) => ({
         cards: current.cards.selectedSlugs,
-        lists: current.vocab.selectedVocabIds,
-        ticked: current.vocab.tickedTerms,
-        mode: current.vocab.vocabCopyMode,
+        lists: current.lists.on,
+        ticked: current.lists.ticks,
+        addons: current.flowAddons.of("web-application"),
+        panel: current.textPanel.isOpen,
         values: current.paramValues,
         settings: current.sessionOverrides,
         drafts: current.drafts.values,
       });
       const expected = read(a);
+      assert.deepEqual(expected.addons, ["visual-craft"]);
+      assert.equal(expected.panel, true);
       const reloaded = await reloadTab();
       assert.deepEqual(read(reloaded), expected);
       assert.equal(reloaded.current.sessionOverrides.deliveryMode, "read-only");
       const fresh = read(await openTab());
       assert.deepEqual([fresh.cards, fresh.lists, fresh.values], [[], [], {}]);
-      assert.deepEqual([fresh.ticked, fresh.drafts, fresh.mode], [{}, {}, "terms"]);
+      assert.deepEqual([fresh.ticked, fresh.drafts, fresh.addons], [{}, {}, []]);
       assert.equal(fresh.settings.deliveryMode, null);
     });
 
@@ -329,41 +326,8 @@ describe("keeping work", () => {
       const late = await reloadTab();
       assert.equal(late.current.sessionOverrides.deliveryMode, null);
       assert.equal(late.current.sessionOverrides.harness, "codex");
-      assert.match(late.current.toast.message, /The reload ended end-to-end/);
+      assert.match(late.current.describeStatus(null).text, /^After the reload: .* again$/);
       assert.equal(late.current.paramValues["review-code"]?.DELIVERY_MODE, undefined);
-    });
-
-    test("Back keeps the cards; a link switches on exactly its own", async (t) => {
-      const env = installHarnessRoutingFakes(fakes, t, "#/cards");
-      const a = await openTab();
-      const entry = env.currentEntry();
-      await act(() => a.current.cards.toggleSelect(CARD_A));
-      await act(() => a.current.setNav("guides"));
-      const { length } = env.scrolled;
-      await env.traverse(entry);
-      assert.equal(a.current.nav, "cards");
-      assert.deepEqual(a.current.cards.selectedSlugs, [CARD_A]);
-      assert.equal(env.scrolled.length, length);
-
-      await env.openLink(`#/cards?sel=${CARD_B}`);
-      assert.deepEqual(a.current.cards.selectedSlugs, [CARD_B]);
-      assert.equal(a.current.toast.message, "The link switched on 1 card");
-      await act(() => a.current.toast.action.onAction());
-      assert.deepEqual(a.current.cards.selectedSlugs, [CARD_A]);
-
-      await env.openLink("#/cards?stage=anytime");
-      assert.deepEqual(a.current.cards.selectedSlugs, [CARD_A]);
-    });
-
-    test("attaching and choosing a preset add to what is there", async () => {
-      const a = await openTab();
-      await act(() => a.current.attachVocabsToComposer([FIRST]));
-      await act(() => a.current.attachVocabsToComposer([SECOND]));
-      assert.deepEqual(a.current.sessionOverrides.vocabs, [FIRST, SECOND]);
-      assert.equal(a.current.toast.message, "Attached 1 vocabulary list to Composer, 2 in all");
-      await act(() => a.current.vocab.addPresetToSelection([FIRST]));
-      await act(() => a.current.vocab.addPresetToSelection([THIRD]));
-      assert.deepEqual(a.current.vocab.selectedVocabIds, [FIRST, THIRD]);
     });
 
     test("another profile says which settings it ends; the same one ends nothing", async () => {
@@ -373,10 +337,7 @@ describe("keeping work", () => {
       await act(() => a.current.selectProfile("universal"));
       assert.equal(a.current.sessionOverrides.deliveryMode, "read-only");
       await act(() => a.current.selectProfile("custom-1"));
-      assert.equal(
-        a.current.toast.message,
-        'Switched profile to "Mine", removed: delivery mode read-only, scope',
-      );
+      assert.match(a.current.describeStatus(null).text, /^Profile “Mine” is in use; cleared: /);
       await act(() => a.current.undoLastStep());
       assert.equal(a.current.activeProfile.id, "universal");
       assert.equal(a.current.sessionOverrides.deliveryMode, "read-only");
@@ -433,12 +394,13 @@ describe("keeping work", () => {
       await act(() => a.current.cards.setTemporaryRules("typed"));
       await act(() => a.current.togglePin(TASK));
       assert.equal(a.current.saving.state, "failed");
-      assert.match(a.current.storageWarning, /Browser storage is full/);
+      assert.match(a.current.saving.error, /full/);
+      assert.equal(a.current.notice, "not-saved");
       assert.equal(leave(), true);
       recover();
       await act(() => a.current.retrySave());
       assert.equal(a.current.saving.state, "saved");
-      assert.equal(a.current.storageWarning, null);
+      assert.equal(a.current.notice, null);
       assert.equal(leave(), false);
       assert.equal(stored().temporaryRules, "typed");
       assert.deepEqual(stored().pinned, [TASK]);
@@ -467,8 +429,7 @@ describe("keeping work", () => {
     test("data that cannot be read is offered as a file, without the name of its storage key", async (t) => {
       fakes.localStorage.setItem(STATE_KEY, "{broken");
       const a = await openTab();
-      assert.match(a.current.unreadable, /could not be read/);
-      assert.doesNotMatch(a.current.unreadable, /agent_prompts/);
+      assert.equal(a.current.notice, "unreadable");
       const blobs = [];
       t.mock.method(URL, "createObjectURL", (blob) => {
         blobs.push(blob);
@@ -477,8 +438,9 @@ describe("keeping work", () => {
       t.mock.method(URL, "revokeObjectURL", () => {});
       fakes.document.createElement = () => ({ click() {} });
       t.after(() => delete fakes.document.createElement);
-      a.current.exportUnreadable();
+      await act(() => a.current.exportUnreadable());
       assert.equal(await blobs[0].text(), "{broken");
+      assert.equal(a.current.notice, null);
     });
   });
 
@@ -493,7 +455,7 @@ describe("keeping work", () => {
       return result;
     };
 
-    test("a file that is not a backup changes nothing and is named", async () => {
+    test("a file that is not a backup is refused and changes nothing", async () => {
       save({ pinned: [TASK] });
       const a = await openTab();
       const before = fakes.localStorage.getItem(STATE_KEY);
@@ -506,15 +468,11 @@ describe("keeping work", () => {
         { version: 1, pinned: "x" },
       ]) {
         assert.equal(await review(a, fileOf(content, "package.json")), null);
-        assert.equal(
-          a.current.toast.message,
-          '"package.json" is not a backup of this page. Nothing was changed.',
-        );
       }
       assert.equal(fakes.localStorage.getItem(STATE_KEY), before);
     });
 
-    test("it says what it replaces and is taken back in one step", async () => {
+    test("it changes nothing before it is applied, and is taken back in one step", async () => {
       const mine = { id: "custom-1", name: "Mine" };
       save({
         temporaryRules: RULES,
@@ -526,10 +484,7 @@ describe("keeping work", () => {
       const [profile] = a.current.customProfiles;
       const backup = { version: 1, temporaryRules: "one line", customProfiles: [], pinned: [] };
       const found = await review(a, fileOf(backup));
-      assert.deepEqual(found.replaces, [
-        "temporary rules (130 lines, then 1 line)",
-        "own profiles (1, then 0)",
-      ]);
+      assert.equal(found.fileName, "backup.json");
       assert.equal(a.current.cards.temporaryRules, RULES);
       await act(() => a.current.applyImport(found));
       assert.equal(a.current.cards.temporaryRules, "one line");
@@ -553,11 +508,11 @@ describe("keeping work", () => {
   });
 
   test("the old saved data opens unchanged", async () => {
-    const old = { selectedSlug: "review-code", pinned: [TASK], temporaryRules: "old" };
+    const old = { selectedSlug: "audit-dependencies", pinned: [TASK], temporaryRules: "old" };
     save(old);
     const before = fakes.localStorage.getItem(STATE_KEY);
-    const a = await openTab();
-    assert.equal(a.current.selectedSlug, "review-code");
+    const a = await openTab("#/cards");
+    assert.equal(a.current.selectedItem.slug, "audit-dependencies");
     assert.deepEqual([...a.current.pinned], [TASK]);
     assert.equal(a.current.cards.temporaryRules, "old");
     assert.equal(fakes.localStorage.getItem(STATE_KEY), before);

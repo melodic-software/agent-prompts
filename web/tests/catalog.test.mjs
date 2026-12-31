@@ -6,8 +6,9 @@ import { describe, test } from "node:test";
 
 import { Ajv2020 } from "ajv/dist/2020.js";
 
+import { href } from "../src/domain/addresses.ts";
 import { buildCatalog } from "../src/domain/catalog.ts";
-import { parseHashRoute } from "../src/domain/routing.ts";
+import { parseAddress } from "../src/domain/routing.ts";
 import { manifest } from "./support.mjs";
 
 const repoDir = path.resolve(import.meta.dirname, "../..");
@@ -87,10 +88,12 @@ describe("agent catalog", () => {
   });
 
   test("links every item to a page view that opens it", () => {
+    const shelf = { manifest, localPrompts: [], localVocabs: [], customVocabPresets: [] };
     for (const item of catalog.items) {
-      const { notice, canonicalized } = parseHashRoute(new URL(item.pageUrl).hash, manifest);
-      assert.equal(notice, null, `${item.id}: ${notice}`);
-      assert.equal(canonicalized, false, `${item.id} has an outdated link: ${item.pageUrl}`);
+      const { hash } = new URL(item.pageUrl);
+      const { route, missing } = parseAddress(hash, shelf);
+      assert.equal(missing, null, item.id);
+      assert.equal(href(route), hash, `${item.id} has an outdated link`);
     }
   });
 });
