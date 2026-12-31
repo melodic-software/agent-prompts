@@ -304,9 +304,7 @@ export function useVocabularyState(options: {
       store.set("customVocabPresets", (prev) => vh.removeSlugFromPresets(prev, slug));
       store.set("universalProfile", (prev) => withoutDefaultVocab(prev, slug));
       store.set("customProfiles", (prev) => prev.map((p) => withoutDefaultVocab(p, slug)));
-      store.set("sessionOverrides", (prev) =>
-        prev.vocabs?.includes(slug) ? { ...prev, vocabs: without(prev.vocabs) } : prev,
-      );
+      store.set("attachedVocabs", (prev) => prev && without(prev));
     });
     if (localVocabs.every((item) => item.slug === slug)) {
       setAllDomainFilterRaw(vh.clearIfLocal);

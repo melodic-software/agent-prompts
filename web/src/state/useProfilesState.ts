@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useEffectEvent, useMemo, useRef, useState } from "react";
 
-import { describeOverrides, EMPTY_SESSION_OVERRIDES } from "../domain/effectiveSettings.ts";
+import { describeOverrides, pluralizeLists } from "../domain/effectiveSettings.ts";
 import type { Profile } from "../domain/types.ts";
 import {
   createOptInOrgProfile,
@@ -141,11 +141,14 @@ export function useProfilesState(options: {
 
   function activate(profile: Pick<Profile, "id">) {
     store.set("activeProfileId", profile.id);
-    store.set("sessionOverrides", EMPTY_SESSION_OVERRIDES);
+    store.set("promptSettings", {});
+    store.set("attachedVocabs", null);
   }
 
   function describeSwitch(name: string): string {
-    const removed = describeOverrides(work.sessionOverrides);
+    const ended = Object.values(work.promptSettings).flatMap(describeOverrides);
+    const lists = work.attachedVocabs?.length ?? 0;
+    const removed = [...new Set(ended), ...(lists > 0 ? [pluralizeLists(lists)] : [])];
     const message = `Switched profile to "${name}"`;
     return removed.length > 0 ? `${message}, removed: ${removed.join(", ")}` : message;
   }

@@ -2,28 +2,22 @@ import { useCallback, useMemo, useState } from "react";
 
 import { buildAssembledPrompt } from "../domain/assemble.ts";
 import { pluralizeCards } from "../domain/cards.ts";
-import {
-  buildSavedProfile,
-  describeSavedProfile,
-  EMPTY_SESSION_OVERRIDES,
-  pluralizeLists,
-} from "../domain/effectiveSettings.ts";
+import { EMPTY_PROMPT_SETTINGS, pluralizeLists } from "../domain/effectiveSettings.ts";
 import { buildDocsByPath } from "../domain/markdown.ts";
+import { stricterOnPage } from "../domain/permission.ts";
 import { sameStringList } from "../domain/promptAssemblyRendering.ts";
 import { type AppRoute, buildShareUrl } from "../domain/routing.ts";
 import { createGeneralSessionItem } from "../domain/sources.ts";
 import type {
   ActiveTab,
   Manifest,
-  Profile,
   PromptItem,
   RenderView,
   RuleBindAction,
-  SessionOverrides,
   SortMode,
   ThemeMode,
 } from "../domain/types.ts";
-import { resolveVocabDocs, resolveVocabSlugs } from "../domain/vocabulary.ts";
+import { resolveVocabSlugs } from "../domain/vocabulary.ts";
 import { buildLocalPromptItem } from "./backup.ts";
 import {
   copyToClipboard,
@@ -36,6 +30,7 @@ import { useAppShortcuts, useShortcutDialogs } from "./useAppShortcuts.ts";
 import { useBackup } from "./useBackup.ts";
 import { useCardsState } from "./useCardsState.ts";
 import { useProfilesState } from "./useProfilesState.ts";
+import { usePromptSettings } from "./usePromptSettings.ts";
 import { useToastStore } from "./useToast.ts";
 import {
   deriveAppRoute,
@@ -58,7 +53,7 @@ export function useAppState(manifest: Manifest) {
   const { showToast } = toast;
   const session = useWork();
   const { store, work, saving, undoOffer, unreadable } = session;
-  const { selectedSlug, sessionOverrides, paramValues, copiedValues, localPrompts } = work;
+  const { selectedSlug, promptSettings, paramValues, copiedValues, localPrompts } = work;
   useWorkMessages(session, showToast);
 
   const [themeMode, setThemeMode] = useState<ThemeMode>(loadThemeMode);
@@ -94,14 +89,14 @@ export function useAppState(manifest: Manifest) {
     () => buildDocsByPath(manifest, vocab.localVocabs),
     [manifest, vocab.localVocabs],
   );
-  const effectiveVocabSlugs = useMemo(
-    () => sessionOverrides.vocabs ?? profiles.activeProfile.defaultVocabs ?? [],
-    [sessionOverrides.vocabs, profiles.activeProfile.defaultVocabs],
-  );
-  const attachedVocabs = useMemo(
-    () => resolveVocabDocs(vocab.allVocabs, effectiveVocabSlugs),
-    [vocab.allVocabs, effectiveVocabSlugs],
-  );
+  const settings = usePromptSettings({
+    session,
+    item: selectedItem,
+    profile: profiles.activeProfile,
+    allVocabs: vocab.allVocabs,
+    onSaveProfile: profiles.applyProfileUpdate,
+  });
+  const { sessionOverrides, effectiveVocabSlugs, attachedVocabs, patchSession } = settings;
 
   useThemeAndTitleSync(themeMode, nav, view, selectedItem.title, profiles.reportStorageResult);
 
@@ -247,17 +242,6 @@ export function useAppState(manifest: Manifest) {
     setView("composer");
   };
 
-  const patchSession = (patch: Partial<SessionOverrides>) =>
-    store.set("sessionOverrides", (prev) => ({ ...prev, ...patch }));
-
-  function changeAttachedVocabs(slugs: readonly string[]) {
-    const removed = attachedVocabs.filter((doc) => !slugs.includes(doc.slug));
-    const [first] = removed;
-    if (!first) return patchSession({ vocabs: slugs });
-    const what = removed.length === 1 ? `"${first.title}"` : pluralizeLists(removed.length);
-    store.step(`Removed ${what} from the prompt`, () => patchSession({ vocabs: slugs }));
-  }
-
   function attachVocabsToComposer(slugs: readonly string[]) {
     const resolved = resolveVocabSlugs(vocab.allVocabs, slugs);
     if (resolved.length === 0) return;
@@ -269,13 +253,20 @@ export function useAppState(manifest: Manifest) {
   }
 
   function quickCopy(item: PromptItem, onCopied?: () => void) {
+    const { activeProfile } = profiles;
+    const { deliveryMode } = promptSettings[item.slug] ?? EMPTY_PROMPT_SETTINGS;
     const { text } = buildAssembledPrompt({
       manifest,
       item,
-      profile: profiles.activeProfile,
+      profile: activeProfile,
       overridesOn: profiles.overridesOn,
-      sessionOverrides,
-      // Why: typed values leave the page only from the page that shows them.
+      // Why: what was set or typed for a prompt leaves the page only from the page that shows it. A stricter permission
+      // goes along, so that no copy lets the agent do more than its own page says.
+      sessionOverrides: {
+        ...EMPTY_PROMPT_SETTINGS,
+        vocabs: work.attachedVocabs,
+        deliveryMode: stricterOnPage(item, activeProfile, deliveryMode, paramValues),
+      },
       paramValues: {},
       vocabDocs: attachedVocabs,
       addendum: cards.addendum,
@@ -287,33 +278,6 @@ export function useAppState(manifest: Manifest) {
     store.set("pinned", (prev) =>
       prev.includes(slug) ? prev.filter((item) => item !== slug) : [...prev, slug],
     );
-
-  function setParam(slug: string, name: string, value: string) {
-    store.set("paramValues", (prev) => ({
-      ...prev,
-      [slug]: { ...(prev[slug] ?? {}), [name]: value },
-    }));
-    if (name === "DELIVERY_MODE") patchSession({ deliveryMode: null });
-  }
-
-  function resetParams(slug: string) {
-    if (Object.keys(paramValues[slug] ?? {}).length === 0) return;
-    store.step("Parameters reset", () =>
-      store.set("paramValues", ({ [slug]: _removed, ...rest }) => rest),
-    );
-  }
-
-  function saveSessionToProfile() {
-    const { activeProfile } = profiles;
-    if (activeProfile.optInDeploy) return;
-    const saved = buildSavedProfile(selectedItem, activeProfile, sessionOverrides, paramValues);
-    const defaultVocabs = resolveVocabSlugs(vocab.allVocabs, saved.defaultVocabs ?? []);
-    const updated: Profile = { ...saved, defaultVocabs };
-    store.step(describeSavedProfile(selectedItem, updated, paramValues), () => {
-      profiles.applyProfileUpdate(updated);
-      patchSession({ ...EMPTY_SESSION_OVERRIDES, refPin: sessionOverrides.refPin });
-    });
-  }
 
   function saveLocalPrompt(payload: LocalPromptPayload) {
     const { item, isNew } = buildLocalPromptItem(payload);
@@ -357,17 +321,6 @@ export function useAppState(manifest: Manifest) {
     setSessionDefaultsOpen(next);
     profiles.reportStorageResult("sessionDefaults", saveSessionDefaultsOpen(next));
   };
-  const resetSession = () => {
-    const { slug } = selectedItem;
-    store.step("Reset to profile defaults", () => {
-      store.set("sessionOverrides", EMPTY_SESSION_OVERRIDES);
-      store.set("paramValues", (prev) => {
-        const { DELIVERY_MODE: savedMode, ...others } = prev[slug] ?? {};
-        return savedMode === undefined ? prev : { ...prev, [slug]: others };
-      });
-    });
-  };
-
   return {
     toast,
     themeMode,
@@ -410,9 +363,7 @@ export function useAppState(manifest: Manifest) {
           draft ? { ...others, [key]: draft } : others,
         ),
     },
-    sessionOverrides,
-    patchSession,
-    resetSession,
+    ...settings,
     paramValues,
     quickCopy,
     noteValuesCopied,
@@ -425,17 +376,12 @@ export function useAppState(manifest: Manifest) {
     shareBaseHref,
     buildShareUrlForRoute,
     docsByPath,
-    attachedVocabs,
     cards,
     vocab,
     openDoc,
-    changeAttachedVocabs,
     attachVocabsToComposer,
     copyText,
     togglePin,
-    setParam,
-    resetParams,
-    saveSessionToProfile,
     saveLocalPrompt,
     deleteLocalPrompt,
     applyRuleBindAction,

@@ -1,14 +1,10 @@
-import {
-  CONTEXT_LOADING_MODES,
-  EMPTY_SESSION_OVERRIDES,
-  OUTPUT_MODES,
-} from "../domain/effectiveSettings.ts";
+import { CONTEXT_LOADING_MODES, OUTPUT_MODES } from "../domain/effectiveSettings.ts";
 import { isLifecycleStage } from "../domain/lifecycleStages.ts";
 import { isDeliveryMode } from "../domain/permission.ts";
 import type {
   ParamValuesMap,
   PersistedState,
-  SessionOverrides,
+  PromptSettings,
   TabChoice,
   TabState,
 } from "../domain/types.ts";
@@ -22,7 +18,8 @@ const CLEAN_TAB: TabState = {
   cardSlugs: [],
   selectedVocabSlugs: [],
   tickedTerms: {},
-  sessionOverrides: EMPTY_SESSION_OVERRIDES,
+  promptSettings: {},
+  attachedVocabs: null,
   paramValues: {},
   copiedValues: {},
   ownRulesOn: true,
@@ -38,40 +35,42 @@ function mapRecord<T>(value: unknown, read: (entry: unknown) => T): Record<strin
 const readValues = (value: unknown): ParamValuesMap =>
   mapRecord(value, (values) => mapRecord(values, (text) => (typeof text === "string" ? text : "")));
 
-function readOverrides(value: unknown): SessionOverrides {
+const readList = (value: unknown) => (Array.isArray(value) ? nonEmptyStringArray(value) : null);
+
+function readSettings(value: unknown): PromptSettings {
   const raw = isRecord(value) ? value : {};
-  const list = (entry: unknown) => (Array.isArray(entry) ? nonEmptyStringArray(entry) : null);
   const text = (entry: unknown) => (typeof entry === "string" ? entry : null);
   return {
     wrapperOn: typeof raw.wrapperOn === "boolean" ? raw.wrapperOn : null,
     lifecycleStage: isLifecycleStage(raw.lifecycleStage) ? raw.lifecycleStage : null,
-    customRuleRefs: list(raw.customRuleRefs),
+    customRuleRefs: readList(raw.customRuleRefs),
     outputMode: OUTPUT_MODES.find((mode) => mode === raw.outputMode) ?? null,
     deliveryMode: isDeliveryMode(raw.deliveryMode) ? raw.deliveryMode : null,
     contextLoading: CONTEXT_LOADING_MODES.find((mode) => mode === raw.contextLoading) ?? null,
     scope: text(raw.scope),
     harness: text(raw.harness),
-    vocabs: list(raw.vocabs),
     refPin: raw.refPin === "sha" ? "sha" : "main",
   };
 }
 
 /** The highest permission holds for the page it was chosen on: it does not come back after a reload. */
 export function withoutEndToEnd<T extends Partial<TabState>>(state: T): T {
-  const { sessionOverrides, paramValues } = state;
-  const asked = Object.entries(paramValues ?? {}).filter(
+  const { promptSettings = {}, paramValues = {} } = state;
+  const chosen = Object.entries(promptSettings).filter(
+    ([, settings]) => settings.deliveryMode === "end-to-end",
+  );
+  const asked = Object.entries(paramValues).filter(
     ([, values]) => values.DELIVERY_MODE === "end-to-end",
   );
-  if (sessionOverrides?.deliveryMode !== "end-to-end" && asked.length === 0) return state;
-  const cleaned = asked.map(([slug, { DELIVERY_MODE: _dropped, ...others }]) => [slug, others]);
+  if (chosen.length === 0 && asked.length === 0) return state;
+  const settings = chosen.map(([slug, others]) => [slug, { ...others, deliveryMode: null }]);
+  const values = asked.map(([slug, { DELIVERY_MODE: _dropped, ...others }]) => [slug, others]);
   return {
     ...state,
-    ...(sessionOverrides?.deliveryMode === "end-to-end"
-      ? { sessionOverrides: { ...sessionOverrides, deliveryMode: null } }
+    ...(chosen.length > 0
+      ? { promptSettings: { ...promptSettings, ...Object.fromEntries(settings) } }
       : {}),
-    ...(asked.length > 0
-      ? { paramValues: { ...paramValues, ...Object.fromEntries(cleaned) } }
-      : {}),
+    ...(asked.length > 0 ? { paramValues: { ...paramValues, ...Object.fromEntries(values) } } : {}),
   };
 }
 
@@ -84,7 +83,8 @@ export function loadTabRecord(saved: PersistedState): TabRecord {
     cardSlugs: nonEmptyStringArray(raw.cardSlugs),
     selectedVocabSlugs: nonEmptyStringArray(raw.selectedVocabSlugs),
     tickedTerms: mapRecord(raw.tickedTerms, nonEmptyStringArray),
-    sessionOverrides: readOverrides(raw.sessionOverrides),
+    promptSettings: mapRecord(raw.promptSettings, readSettings),
+    attachedVocabs: readList(raw.attachedVocabs),
     paramValues: readValues(raw.paramValues),
     copiedValues: readValues(raw.copiedValues),
     ownRulesOn: raw.ownRulesOn !== false,

@@ -50,7 +50,7 @@ function AppMainContent({ app, onOpenLocalPrompt, onOpenLocalVocab }: AppMainCon
         activeRuleSection={app.activeRuleSection}
         search={app.ruleSearch}
         renderView={app.renderView}
-        refPin={app.sessionOverrides.refPin}
+        refPin="main"
         docsByPath={app.docsByPath}
         pendingHash={app.pendingHash}
         buildShareUrl={app.buildShareUrlForRoute}
@@ -71,7 +71,7 @@ function AppMainContent({ app, onOpenLocalPrompt, onOpenLocalVocab }: AppMainCon
         manifest={manifest}
         vocab={app.vocab}
         renderView={app.renderView}
-        refPin={app.sessionOverrides.refPin}
+        refPin="main"
         docsByPath={app.docsByPath}
         pendingHash={app.pendingHash}
         buildShareUrl={app.buildShareUrlForRoute}
@@ -93,7 +93,7 @@ function AppMainContent({ app, onOpenLocalPrompt, onOpenLocalVocab }: AppMainCon
         activeGuideSection={app.activeGuideSection}
         search={app.guidesSearch}
         renderView={app.renderView}
-        refPin={app.sessionOverrides.refPin}
+        refPin="main"
         docsByPath={app.docsByPath}
         pendingHash={app.pendingHash}
         buildShareUrl={app.buildShareUrlForRoute}

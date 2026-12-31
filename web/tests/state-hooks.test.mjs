@@ -336,8 +336,12 @@ describe("state hooks", () => {
       assert.equal(hook.current.view, "composer");
     }
     assert.deepEqual(hook.current.sessionOverrides.vocabs, [FIRST]);
-    assert.equal(hook.current.sessionOverrides.harness, "codex");
     assert.match(hook.current.selectedSlug, /^local-my-prompt-\d+$/);
+    assert.equal(hook.current.sessionOverrides.harness, null);
+    await act(() =>
+      hook.current.applyRuleBindAction({ type: "use-adapter", slug: "codex", label: "" }),
+    );
+    assert.equal(hook.current.sessionOverrides.harness, "codex");
 
     await act(() => hook.current.patchSession({ refPin: "sha" }));
     await act(() => hook.current.saveSessionToProfile());
@@ -582,6 +586,7 @@ describe("state hooks", () => {
 
     const task = "drain-repository-backlog";
     await act(() => hook.current.setSelectedSlug(task));
+    await act(() => hook.current.patchSession({ harness: "codex" }));
     await act(() => hook.current.setParam(task, "DELIVERY_MODE", "read-only"));
     await act(() => hook.current.resetSession());
     assert.equal(hook.current.paramValues[task].DELIVERY_MODE, undefined);

@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import { after, beforeEach, describe, test } from "node:test";
 
+import { catchCopies } from "./copies.mjs";
 import {
   act,
   installRoutingFakes as installHarnessRoutingFakes,
@@ -49,21 +50,6 @@ describe("keeping work", () => {
     return () => {
       failing = false;
     };
-  }
-
-  function catchCopies(t) {
-    const copied = [];
-    const area = { style: {}, setAttribute() {}, select() {} };
-    const added = {
-      createElement: () => area,
-      body: { appendChild() {}, removeChild() {} },
-      execCommand: () => copied.push(area.value) > 0,
-    };
-    Object.assign(fakes.document, added);
-    t.after(() => {
-      for (const name of Object.keys(added)) delete fakes.document[name];
-    });
-    return copied;
   }
 
   describe("several tabs", () => {
@@ -144,7 +130,7 @@ describe("keeping work", () => {
       ["pasted over", (app) => app.cards.setTemporaryRules("one line")],
     ]) {
       test(`rules that were ${name} come back after another change, a copy and a reload`, async (t) => {
-        const copied = catchCopies(t);
+        const copied = catchCopies(t, fakes);
         save({ temporaryRules: RULES });
         const a = await openTab();
         await act(() => lose(a.current));
@@ -233,7 +219,7 @@ describe("keeping work", () => {
 
   describe("undo", () => {
     test("cleared cards come back, also after a copy and a reload", async (t) => {
-      catchCopies(t);
+      catchCopies(t, fakes);
       save({ temporaryRules: "my rules" });
       const a = await openTab();
       await act(() => a.current.cards.toggleSelect(CARD_A));
@@ -405,7 +391,7 @@ describe("keeping work", () => {
     });
 
     test("a copy from the list of prompts has no typed value", async (t) => {
-      const copied = catchCopies(t);
+      const copied = catchCopies(t, fakes);
       const a = await openTab();
       await act(() => a.current.setParam(TASK, "SCOPE", "private-client-scope"));
       const item = a.current.allPrompts.find(({ slug }) => slug === TASK);

@@ -248,7 +248,8 @@ export interface Profile {
   readonly body: string;
 }
 
-export interface SessionOverrides {
+/** What a person sets on the page of one prompt instead of what the profile says. */
+export interface PromptSettings {
   readonly wrapperOn: boolean | null;
   readonly lifecycleStage: LifecycleStage | null;
   readonly customRuleRefs: readonly string[] | null;
@@ -257,8 +258,11 @@ export interface SessionOverrides {
   readonly contextLoading: ContextLoading | null;
   readonly scope: string | null;
   readonly harness: string | null;
-  readonly vocabs: readonly string[] | null;
   readonly refPin: RefPin;
+}
+
+export interface SessionOverrides extends PromptSettings {
+  readonly vocabs: readonly string[] | null;
 }
 
 /** What an agent may do, decided once for the delivery mode and the prompt's own OUTPUT_MODE. */
@@ -327,7 +331,9 @@ export interface TabState {
   readonly cardSlugs: readonly string[];
   readonly selectedVocabSlugs: readonly string[];
   readonly tickedTerms: Readonly<Record<string, readonly string[]>>;
-  readonly sessionOverrides: SessionOverrides;
+  readonly promptSettings: Readonly<Record<string, PromptSettings>>;
+  /** The lists attached for every prompt; null while the profile decides. */
+  readonly attachedVocabs: readonly string[] | null;
   readonly paramValues: ParamValuesMap;
   /** The values as they were when their prompt was last copied. */
   readonly copiedValues: ParamValuesMap;

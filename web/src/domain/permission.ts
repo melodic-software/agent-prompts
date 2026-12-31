@@ -81,3 +81,25 @@ export function resolvePermission(
   }
   return { ...choice, taskOutputMode: asked, heldBackBy: null };
 }
+
+const FREEDOM: Readonly<Record<DeliveryMode, number>> = {
+  "read-only": 0,
+  "ask-before-commit": 1,
+  "ask-before-merge": 2,
+  "end-to-end": 3,
+};
+
+/**
+ * The permission of a prompt's own page, if it is stricter than what the profile gives: a copy from the list of prompts
+ * keeps it and leaves everything else of the page behind.
+ */
+export function stricterOnPage(
+  item: PromptItem,
+  profile: Profile,
+  session: DeliveryMode | null,
+  paramValues: ParamValuesMap,
+): DeliveryMode | null {
+  const onPage = resolvePermission(item, profile, session, paramValues).deliveryMode;
+  const byProfile = resolvePermission(item, profile, null, {}).deliveryMode;
+  return FREEDOM[onPage] < FREEDOM[byProfile] ? onPage : null;
+}

@@ -8,10 +8,11 @@ import type {
   Permission,
   Profile,
   PromptItem,
+  PromptSettings,
   SessionOverrides,
 } from "./types.ts";
 
-export const EMPTY_SESSION_OVERRIDES: SessionOverrides = {
+export const EMPTY_PROMPT_SETTINGS: PromptSettings = {
   wrapperOn: null,
   lifecycleStage: null,
   customRuleRefs: null,
@@ -20,9 +21,10 @@ export const EMPTY_SESSION_OVERRIDES: SessionOverrides = {
   contextLoading: null,
   scope: null,
   harness: null,
-  vocabs: null,
   refPin: "main",
 };
+
+export const EMPTY_SESSION_OVERRIDES: SessionOverrides = { ...EMPTY_PROMPT_SETTINGS, vocabs: null };
 
 export const OUTPUT_MODES: readonly OutputMode[] = ["compact", "inline", "task-only"];
 export const CONTEXT_LOADING_MODES: readonly ContextLoading[] = ["progressive", "exhaustive"];
@@ -142,10 +144,9 @@ export function describeSavedProfile(
     : `${message}; this task uses ${eff.deliveryMode}`;
 }
 
-/** The settings of this session that differ from the profile, in words. */
-export function describeOverrides(overrides: SessionOverrides): readonly string[] {
-  const { vocabs, deliveryMode, outputMode } = overrides;
-  const lists = vocabs?.length ?? 0;
+/** What is set for a prompt instead of what the profile says, in words. */
+export function describeOverrides(overrides: PromptSettings): readonly string[] {
+  const { deliveryMode, outputMode } = overrides;
   return [
     deliveryMode && `delivery mode ${deliveryMode}`,
     outputMode && `output ${outputMode}`,
@@ -156,7 +157,6 @@ export function describeOverrides(overrides: SessionOverrides): readonly string[
     overrides.customRuleRefs && "rule files",
     overrides.wrapperOn !== null && "wrapper",
     overrides.refPin !== "main" && "pinned version",
-    lists > 0 && pluralizeLists(lists),
   ].filter((part): part is string => Boolean(part));
 }
 

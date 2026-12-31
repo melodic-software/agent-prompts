@@ -175,12 +175,11 @@ export function ComposerView(props: ComposerViewProps) {
     [item.isLocal, item.primaryPath, item.slug, attachedNonLocalSlugs, buildShareUrl],
   );
 
-  const { vocabs: _inLink, ...otherSettings } = sessionOverrides;
   const linkOmissions = {
     cards: cardsState.selectedSlugs.length,
     ownRules: cardsState.ownRules.included && cardsState.temporaryRules.trim() !== "",
     values: Object.values(paramValues[item.slug] ?? {}).some((value) => value.trim() !== ""),
-    settings: describeOverrides({ ...otherSettings, vocabs: null }).length > 0,
+    settings: describeOverrides(sessionOverrides).length > 0,
     localLists: attachedVocabs.length - attachedNonLocalSlugs.length,
   };
 
