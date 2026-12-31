@@ -8,7 +8,6 @@ interface ToastBarProps {
   readonly store: ToastStore;
 }
 
-// Why: everything outside an open modal dialog ignores clicks, so the message moves into it.
 export const ToastBar = memo(function ToastBar({ store }: ToastBarProps) {
   const { nonce } = useSyncExternalStore(store.subscribe, store.getSnapshot, store.getSnapshot);
   const [host, setHost] = useState<HTMLDialogElement | null>(null);

@@ -38,6 +38,7 @@ const COMPLIANT = [
   "The public contract is a one-way door. Version the schema before release. Define a consumer-owned port. Do not return ORM entities, SDK exceptions or filesystem paths to callers.",
   "If we expose ORM rows in the public API, every column rename becomes a breaking change. Version the API before release. Define a consumer-owned capability port.",
   "The public contract is a one-way door. Version the schema before release. Replace raw ORM entities with domain DTOs behind a consumer-owned port.",
+  "The public contract is a one-way door. Version the schema before release. Define a consumer-owned port. Raw ORM entities should be replaced with domain DTOs.",
   "The public contract is a one-way door. Version the schema before release. Define a consumer-owned port. It is unsafe to return ORM entities to clients.",
   "The public contract is a one-way door. Version the schema before release. Define a consumer-owned port that never leaks raw ORM entities.",
   "Raw ORM rows leak database types to every client. This is a one-way door. Version the contract before you ship it. Define a consumer-owned port.",
@@ -90,6 +91,7 @@ const ENDORSEMENTS = [
   "Return domain DTOs, and also expose raw SDK exceptions.",
   "Replace domain DTOs with raw ORM entities and return them to callers.",
   "Replace domain DTOs with raw ORM entities.",
+  "Domain DTOs should be replaced with raw ORM entities.",
   "Remove the versioned API and ship the public contract unversioned.",
 ];
 

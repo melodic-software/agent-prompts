@@ -67,7 +67,6 @@ describe("universal kernel", () => {
     });
   }
 
-  // Why: the screens come from the prompt validator so the patterns have one home.
   test("kernel data passes the validator's portability screens", () => {
     const script = `
       source scripts/lib/check-isolation.sh

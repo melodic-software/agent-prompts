@@ -139,6 +139,7 @@ describe("spawnProcessClosedStdin", () => {
   test("keeps one right-sized copy, not the pipe buffers, once the capture limit is passed", async (t) => {
     const maxBuffer = 1_024;
     const concat = t.mock.method(Buffer, "concat");
+    const subarray = t.mock.method(Buffer.prototype, "subarray");
     await assert.rejects(
       base.spawnProcessClosedStdin("sh", ["-c", 'trap "" TERM; yes'], {
         timeoutMs: STDIN_HANG_TIMEOUT_MS,
@@ -150,7 +151,9 @@ describe("spawnProcessClosedStdin", () => {
     const retained = concat.mock.calls.flatMap((call) => call.arguments[0]);
     assert.equal(retained.length, 1);
     assert.equal(retained[0].length, maxBuffer);
-    assert.ok(retained[0].buffer.byteLength <= Buffer.poolSize);
+    const pipeBuffers = subarray.mock.calls.map((call) => call.this.buffer);
+    assert.ok(pipeBuffers.length > 0);
+    assert.ok(!pipeBuffers.includes(retained[0].buffer));
   });
 
   test("reports the exit code and stderr of a failed child without echoing its arguments", async () => {

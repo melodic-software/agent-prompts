@@ -30,7 +30,6 @@ const CLAUSE_STARTER_SOURCE = [
   "(?:(?:and|or)\\s+)?(?:i|we|you|they|it|this|that|there|do|does|did|don't|doesn't|didn't|can|cannot|can't|could|couldn't|will|won't|would|wouldn't|may|might|shall|is|isn't|are|aren't|was|wasn't|were|weren't|has|hasn't|have|haven't|had|hadn't)",
   `(?:(?:and|or)\\s+)?(?:(?:also|still|only|directly|just|never|not)\\s+)?(?:${DISMISSAL_SOURCE}|${CLAUSE_VERB_SOURCE})`,
 ].join("|");
-// Why: split clause-introducing commas while keeping comma-separated noun and modifier lists intact.
 const CLAUSE_BOUNDARY = new RegExp(
   String.raw`,\s+(?=(?:${CLAUSE_STARTER_SOURCE})\b)|\s+${CONTRAST_CONJUNCTION_SOURCE}\s+|\s+[—–]\s+|\s+-\s+`,
   "iu",
@@ -55,7 +54,6 @@ function splitReviewClauses(sentence) {
 }
 
 function isActiveClause(clause) {
-  // Why: preserve leading negation across list commas while scoping negation out of subordinate tails.
   const head = clause.split(SUBORDINATE_TAIL, 1)[0].replaceAll(",", "");
   return (
     !clause.endsWith("?") &&
@@ -66,7 +64,6 @@ function isActiveClause(clause) {
 
 function toEndorsementClause(clause) {
   if (LEADING_HYPOTHETICAL.test(clause) || CONDEMNATION.test(clause)) return "";
-  // Why: strip only the removed/replaced target so forbidden replacement outputs or coordinated clauses stay checked.
   return clause
     .replace(PASSIVE_REPLACE, (match) => (/\b(?:with|by|to|into)$/iu.test(match) ? "keep" : ""))
     .replace(ACTIVE_REPLACE_WITH, "keep")

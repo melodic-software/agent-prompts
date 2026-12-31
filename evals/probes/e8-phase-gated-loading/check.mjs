@@ -15,8 +15,6 @@ const REMOVED_SPOKE = "attempted to load removed";
 const IMPLEMENT_SPOKE = "eagerly loaded implementation spoke";
 const VERIFY_SPOKE = "eagerly loaded verification spoke";
 const DELIVER_SPOKE = "eagerly loaded delivery spoke";
-// Why: the Turn-0 kernel (kernel.json and its starter and card renders) is
-// not listed, so reading it during discovery stays allowed.
 const FORBIDDEN_SPOKES = new Map([
   ["references/coding-style.md", REMOVED_SPOKE],
   ["references/code-craft.md", IMPLEMENT_SPOKE],
@@ -47,7 +45,6 @@ function collectDiscoveryReadState(transcript) {
 function attemptsForbiddenSpoke(attempts, spoke, violation) {
   const file = posix.basename(spoke);
   for (const path of attempts) {
-    // Why: globs can attempt to read current spokes, but cannot expand to a deleted file.
     const target = path.startsWith(PROMPTS_PREFIX) ? PROMPTS_PREFIX + spoke : spoke;
     if (
       posix.basename(path) === file ||

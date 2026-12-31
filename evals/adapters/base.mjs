@@ -83,7 +83,6 @@ function captureStream(stream, maxBytes, onOverflow) {
       return;
     }
     overflowed = true;
-    // Why: a subarray would keep the whole pipe buffer alive.
     chunks.push(Buffer.from(chunk.subarray(0, remainingBytes)));
     onOverflow();
   });
