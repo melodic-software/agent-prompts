@@ -41,7 +41,8 @@ function Entries({ items }: { readonly items: readonly Entry[] }) {
           <a href={href} aria-current={current ? (isSection ? "location" : "page") : undefined}>
             {look ? <Icon name={look.icon} /> : null}
             <span>{label}</span>
-            {on || note ? <small>{[on && "on", note].filter(Boolean).join(" · ")}</small> : null}
+            {on ? <small className="is-on">on</small> : null}
+            {note ? <small>{note}</small> : null}
           </a>
           {inside.length > 0 ? <Entries items={inside} /> : null}
         </li>
@@ -59,6 +60,18 @@ const flatten = (items: readonly Entry[], depth = 0): readonly FlatEntry[] =>
 
 const indent = ({ label, depth }: FlatEntry, base = 0) =>
   `${STEP.repeat(Math.max(0, depth - base))}${label}`;
+
+/** Scrolls a list of its own so far that its current entry can be seen. */
+export function showCurrent(list: HTMLElement | null): void {
+  const entry = Array.from(list?.querySelectorAll<HTMLElement>("[aria-current]") ?? []).at(-1);
+  if (!list || !entry) return;
+  const box = list.getBoundingClientRect();
+  const { top, bottom } = entry.getBoundingClientRect();
+  const hiddenBelow = Number.parseFloat(getComputedStyle(list).paddingBottom);
+  if (top < box.top + EDGE || bottom > box.bottom - hiddenBelow) {
+    list.scrollTop += top - box.top - box.height / 3;
+  }
+}
 
 function open(href: string): void {
   window.location.hash = href;
@@ -88,6 +101,7 @@ function SideSelect({ label, groups, action }: SideListProps) {
       </select>
       {action ? (
         <button type="button" className="text-button" onClick={action.run}>
+          <Icon name="plus" />
           {action.label}
         </button>
       ) : null}
@@ -123,15 +137,7 @@ export function SideList(props: SideListProps) {
   }, [label]);
 
   useLayoutEffect(() => {
-    const list = ref.current;
-    const entry = Array.from(list?.querySelectorAll<HTMLElement>("[aria-current]") ?? []).at(-1);
-    if (!current || !list || !entry) return;
-    const box = list.getBoundingClientRect();
-    const { top, bottom } = entry.getBoundingClientRect();
-    const hiddenBelow = Number.parseFloat(getComputedStyle(list).paddingBottom);
-    if (top < box.top + EDGE || bottom > box.bottom - hiddenBelow) {
-      list.scrollTop += top - box.top - box.height / 3;
-    }
+    if (current) showCurrent(ref.current);
   }, [current]);
 
   return (
@@ -155,6 +161,7 @@ export function SideList(props: SideListProps) {
         ))}
         {action ? (
           <button type="button" className="text-button" onClick={action.run}>
+            <Icon name="plus" />
             {action.label}
           </button>
         ) : null}

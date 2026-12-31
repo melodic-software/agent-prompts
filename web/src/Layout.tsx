@@ -1,9 +1,12 @@
+import { useLayoutEffect } from "react";
+
 import { CardsPage } from "./cards/CardsPage.tsx";
 import type { AppRoute } from "./domain/addresses.ts";
 import { type App, useApp } from "./frame/AppContext.tsx";
 import { focusFirst, MAIN_COPY, PAGE_TITLE } from "./frame/focus.ts";
 import { Header } from "./frame/Header.tsx";
-import { TAB_LOOKS } from "./frame/places.ts";
+import { placeOf, TAB_LOOKS } from "./frame/places.ts";
+import { Icon } from "./look/Icon.tsx";
 import { PromptList } from "./prompts/PromptList.tsx";
 import { PromptPage } from "./prompts/PromptPage.tsx";
 import { ReadingList } from "./reading/ReadingList.tsx";
@@ -64,6 +67,7 @@ function PlaceNote() {
   const { text, search } = placeNotice;
   return (
     <p className="page-note">
+      <Icon name="warn" />
       {text}{" "}
       {search === null ? null : (
         <button
@@ -91,6 +95,10 @@ function Spoken() {
 export function Layout() {
   const { route, tab, window: open } = useApp();
   const List = LISTS[tab];
+  const { hue } = route.kind === "own-rules" ? placeOf(route).look : TAB_LOOKS[tab];
+  useLayoutEffect(() => {
+    document.documentElement.dataset.hue = hue;
+  }, [hue]);
   return (
     <>
       <button type="button" className="skip" onClick={() => focusFirst(PAGE_TITLE)}>
@@ -100,7 +108,7 @@ export function Layout() {
         Skip to Copy
       </button>
       <Header />
-      <div className="page" data-tab={tab} data-hue={TAB_LOOKS[tab].hue}>
+      <div className="page" data-tab={tab}>
         {List ? <List /> : null}
         <main>
           <PlaceNote />

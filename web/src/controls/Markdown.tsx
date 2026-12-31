@@ -16,12 +16,7 @@ function vocabularyRoute(id: string, section: string | null): AppRoute {
     return { kind: "vocab-domain", domainSlug: id.slice("domain:".length) };
   }
   const doc = manifest.vocabularies.find(({ slug }) => slug === id);
-  return {
-    kind: "vocab-list",
-    domainSlug: doc?.domainSlug ?? "local",
-    slug: id,
-    section,
-  };
+  return { kind: "vocab-list", domainSlug: doc?.domainSlug ?? "local", slug: id, section };
 }
 
 function routeOf({ tab, id }: DocLinkTarget, hash: string): AppRoute {
@@ -110,10 +105,11 @@ interface MarkdownProps {
   readonly route?: AppRoute & { readonly section?: string | null };
   readonly headingOffset?: number;
   readonly size?: "page" | "part";
+  readonly skipTitle?: boolean;
 }
 
 export function Markdown(props: MarkdownProps) {
-  const { content, path, route, headingOffset, size = "part" } = props;
+  const { content, path, route, headingOffset, size = "part", skipTitle = false } = props;
   const { docsByPath } = useApp();
   const base = route ? JSON.stringify(route) : "";
   const ownPrefix = `${useId()}-`;
@@ -128,8 +124,10 @@ export function Markdown(props: MarkdownProps) {
       currentDocPath: path,
       githubBaseBlobUrl: blobBaseUrl(manifest, "main"),
       headingOffset,
-    }).map(renderWith(toSection, idPrefix));
-  }, [content, path, base, idPrefix, headingOffset, docsByPath]);
+    })
+      .slice(skipTitle ? 1 : 0)
+      .map(renderWith(toSection, idPrefix));
+  }, [content, path, base, idPrefix, headingOffset, skipTitle, docsByPath]);
   return (
     <div className="reading" data-size={size}>
       {nodes}

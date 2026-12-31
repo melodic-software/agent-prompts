@@ -68,6 +68,9 @@
   text-decoration: underline;
   text-underline-offset: 3px;
 }
+.head :focus-visible {
+  outline-color: currentColor;
+}
 .layers a:focus-visible {
   outline-color: currentColor;
   outline-offset: -4px;
@@ -139,6 +142,19 @@
 .head-actions .mark {
   color: inherit;
 }
+.head-actions .text-button {
+  gap: 6px;
+  min-height: 32px;
+  padding: 0 9px;
+  border-radius: var(--radius-s);
+  color: inherit;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.head-actions .text-button:hover {
+  background: color-mix(in oklab, currentColor 12%, transparent);
+  text-decoration: none;
+}
 .head-actions > .switch {
   margin: 0 8px;
 }
@@ -160,13 +176,16 @@
   color: var(--on-block);
   border-radius: 0;
 }
-.nest .head[data-top] :is(.lead, .head-actions .text-button) {
+.nest .head[data-top] .lead {
   color: inherit;
 }
 .nest .head[data-top] .head-icon {
   background: color-mix(in oklab, var(--on-block) 18%, transparent);
 }
 @media (width < 1180px) {
+  .nest {
+    display: block;
+  }
   .layers {
     background: var(--t1);
   }
@@ -248,6 +267,9 @@
   .head-actions {
     flex-wrap: wrap;
     justify-content: flex-start;
+  }
+  .head-actions .text-button {
+    min-height: 44px;
   }
 }
 

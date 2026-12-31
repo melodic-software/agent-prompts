@@ -44,7 +44,7 @@ export function Header() {
           onClick={() => openWindow({ kind: "search" })}
         >
           <Icon name="search" />
-          Search
+          <span className="search-word">Search</span>
           <span className="keys" aria-hidden="true">
             Ctrl K
           </span>
@@ -65,7 +65,8 @@ export function Header() {
           className="text-button"
           onClick={() => openWindow({ kind: "settings" })}
         >
-          Settings
+          <Icon name="gear" />
+          <span className="settings-word">Settings</span>
         </button>
       </div>
     </header>

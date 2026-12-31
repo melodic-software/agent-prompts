@@ -1,5 +1,6 @@
 import { countLines, pluralizeLines } from "../domain/ownRules.ts";
 import { useApp } from "../frame/AppContext.tsx";
+import { Icon } from "../look/Icon.tsx";
 import { describeMoment } from "../state/clock.ts";
 
 const MENU = "earlier-texts";
@@ -11,6 +12,7 @@ export function EarlierTexts() {
   return (
     <>
       <button type="button" className="text-button" popoverTarget={MENU}>
+        <Icon name="clock" />
         Earlier texts
       </button>
       <div id={MENU} className="menu earlier-texts" popover="auto">

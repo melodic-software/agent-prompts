@@ -1,12 +1,16 @@
-import { useState } from "react";
+import { useRef, useState } from "react";
 
 import { SwitchLine } from "../controls/Switch.tsx";
 import { countLines, pluralizeLines } from "../domain/ownRules.ts";
 import { useApp } from "../frame/AppContext.tsx";
 import { Bar } from "../frame/Bar.tsx";
 import { PageHead } from "../frame/PageHead.tsx";
+import { placeOf } from "../frame/places.ts";
+import { Icon } from "../look/Icon.tsx";
 import { clockTime } from "../state/clock.ts";
 import { EarlierTexts } from "./EarlierTexts.tsx";
+import { RulesRail } from "./RulesRail.tsx";
+import { useSectionsBeside } from "./useSectionsBeside.ts";
 
 const LEAD =
   "Your standing rules. While “Include in prompts” is on, they go into every prompt that you copy. They stay in this browser and are never in a link.";
@@ -21,7 +25,9 @@ function findNewText(before: string, after: string): string | null {
 }
 
 export function YourRulesPage() {
-  const { cards, saving, activeProfile, handleExportJson, openWindow } = useApp();
+  const field = useRef<HTMLTextAreaElement>(null);
+  const isBeside = useSectionsBeside();
+  const { route, cards, saving, activeProfile, handleExportJson, openWindow } = useApp();
   const { temporaryRules: text, setTemporaryRules, ownRules } = cards;
   const [newText, setNewText] = useState<string | null>(null);
   const { lines, included, setIncluded } = ownRules;
@@ -34,54 +40,61 @@ export function YourRulesPage() {
           pluralizeLines(lines),
         ].join(" · ");
   return (
-    <div className="your-rules-page">
-      <PageHead title="Your rules" lead={LEAD} />
-      <div className="your-rules-state small">
-        <span className={saving.state === "failed" ? "danger" : "muted"}>
-          {lines > 0 || saving.state === "failed" ? saved : ""}
-        </span>
-        <EarlierTexts />
-        <button type="button" className="text-button" onClick={handleExportJson}>
-          Save backup
-        </button>
-      </div>
-      {newText ? (
-        <p className="page-note">
-          The field holds the old and the new text.{" "}
-          <button
-            type="button"
-            className="text-button"
-            onClick={() => {
-              ownRules.keepOnly(newText);
-              setNewText(null);
+    <>
+      <div className="reading-page" data-hue={placeOf(route).look.hue}>
+        <div className="reading-sheet your-rules-page">
+          <PageHead title="Your rules" lead={LEAD} />
+          <div className="your-rules-state small">
+            <span className={saving.state === "failed" ? "danger" : "muted"}>
+              {lines > 0 || saving.state === "failed" ? saved : ""}
+            </span>
+            <EarlierTexts />
+            <button type="button" className="text-button" onClick={handleExportJson}>
+              Save backup
+            </button>
+          </div>
+          {newText ? (
+            <p className="page-note">
+              <Icon name="warn" />
+              The field holds the old and the new text.{" "}
+              <button
+                type="button"
+                className="text-button"
+                onClick={() => {
+                  ownRules.keepOnly(newText);
+                  setNewText(null);
+                }}
+              >
+                Keep only the new one
+              </button>
+            </p>
+          ) : null}
+          <textarea
+            ref={field}
+            aria-label="Your rules"
+            spellCheck={false}
+            value={text}
+            placeholder={EXAMPLE}
+            onChange={({ target }) => {
+              setNewText(findNewText(text, target.value));
+              setTemporaryRules(target.value);
             }}
-          >
-            Keep only the new one
-          </button>
-        </p>
-      ) : null}
-      <textarea
-        aria-label="Your rules"
-        spellCheck={false}
-        value={text}
-        placeholder={EXAMPLE}
-        onChange={({ target }) => {
-          setNewText(findNewText(text, target.value));
-          setTemporaryRules(target.value);
-        }}
-      />
-      {profileLines > 0 ? (
-        <p className="muted">
-          The profile {activeProfile.name} adds {pluralizeLines(profileLines)} of its own.{" "}
-          <button
-            type="button"
-            className="text-button"
-            onClick={() => openWindow({ kind: "settings", profileId: activeProfile.id })}
-          >
-            Edit them
-          </button>
-        </p>
-      ) : null}
+          />
+          {profileLines > 0 ? (
+            <p className="your-rules-profile muted">
+              The profile {activeProfile.name} adds {pluralizeLines(profileLines)} of its own.{" "}
+              <button
+                type="button"
+                className="text-button"
+                onClick={() => openWindow({ kind: "settings", profileId: activeProfile.id })}
+              >
+                Edit them
+              </button>
+            </p>
+          ) : null}
+        </div>
+        {isBeside ? <RulesRail text={text} field={field} /> : null}
+      </div>
       <Bar
         name={lines > 0 ? "Your rules" : null}
         hint={pluralizeLines(lines)}
@@ -94,6 +107,6 @@ export function YourRulesPage() {
           onSwitch={() => setIncluded(!included)}
         />
       </Bar>
-    </div>
+    </>
   );
 }
