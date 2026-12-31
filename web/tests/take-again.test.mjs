@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import { beforeEach, describe, test } from "node:test";
 
+import { parseVocabSections } from "../src/domain/vocabSections.ts";
 import { catchCopies } from "./copies.mjs";
 import { act, setupApp } from "./hook-harness.mjs";
 import { manifest } from "./support.mjs";
@@ -108,6 +109,35 @@ describe("one command for every copy", () => {
       assert.equal(new Set(recent.map(({ sentence }) => sentence)).size, requests.length);
       for (const { id } of recent) await again(next, id);
       assert.deepEqual(copied.slice(requests.length + 1), [card, rule, list, rules, prompt]);
+    });
+
+    test("every form and purpose of a copy is still there in a new tab", async () => {
+      const [section] = parseVocabSections(LIST.content);
+      const terms = { kind: "terms", slug: LIST.slug, ids: [section.items[0].id], format: "terms" };
+      const lists = { kind: "lists", slugs: [LIST.slug], format: "terms" };
+      const [{ id: flowId, stages }] = manifest.vocabFlows;
+      const requests = [
+        { ...lists, explained: true, purpose: "change" },
+        { ...lists, format: "checklist", explained: true },
+        { ...terms, purpose: null },
+        { ...terms, format: "checklist" },
+        { kind: "stage", flowId, stage: stages[0].order, modifiers: [], purpose: "check" },
+        {
+          kind: "assignment",
+          slugs: [LIST.slug],
+          purpose: "change",
+          tracker: "local-json",
+          design: "challenge-greenfield",
+          explained: true,
+        },
+        { from: "extras", take: ["lists"], explained: true, purpose: "check" },
+        { ...FROM_PAGE, explained: true },
+      ];
+      save({ attachedVocabs: [LIST.slug] });
+      const tab = await openTab();
+      for (const request of requests) await copyAs(tab, request);
+      const { recent } = (await openTab()).current.copies;
+      assert.deepEqual(recent.map(({ text }) => text).reverse(), copied);
     });
 
     test("the list holds the last eight and can be emptied", async () => {

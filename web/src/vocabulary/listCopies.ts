@@ -46,7 +46,7 @@ export function otherListCopies(
     })),
     {
       label: "Assignment…",
-      about: "The agent works through a list of work, and you choose how.",
+      about: "For a larger project: the agent keeps a list of work, and you choose how.",
       run: () => app.openWindow({ kind: "assignment", ...chosen }),
     },
     {
