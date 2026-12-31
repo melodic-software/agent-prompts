@@ -1,6 +1,6 @@
 import { useId, useState } from "react";
 
-import { composeCombinedCards } from "../domain/cards.ts";
+import { composeCombinedCards, groupCardsByStage } from "../domain/cards.ts";
 import type { PromptCard } from "../domain/types.ts";
 import type { useCardsState } from "../state/useCardsState.ts";
 import { Icon } from "./Icons.tsx";
@@ -13,7 +13,7 @@ interface CardSwitchesProps {
 }
 
 export function CardSwitches({ cards, state }: CardSwitchesProps) {
-  const [open, setOpen] = useState(false);
+  const [open, setOpen] = useState(true);
   const regionId = useId();
   const { ordered } = composeCombinedCards(cards, state.selectedSlugs);
   const summary = [
@@ -40,21 +40,24 @@ export function CardSwitches({ cards, state }: CardSwitchesProps) {
       <div id={regionId} className={`collapse-region ${open ? "open" : ""}`} inert={!open}>
         <div className="collapse-inner">
           <div className="collapse-body">
-            <div className="session-fields-grid">
-              {[...cards]
-                .sort((a, b) => a.stageOrder - b.stageOrder || a.catalogOrder - b.catalogOrder)
-                .map((card) => (
-                  <SwitchRow
-                    key={card.slug}
-                    title={card.title}
-                    hint={card.whenToUse}
-                    testId={`switch-card-${card.slug}`}
-                    checked={state.selectedSlugs.includes(card.slug)}
-                    onToggle={() => state.toggleSelect(card.slug)}
-                  />
-                ))}
-            </div>
             <TemporaryRulesField value={state.temporaryRules} onChange={state.setTemporaryRules} />
+            <div className="card-switch-groups">
+              {groupCardsByStage(cards).map((group) => (
+                <section key={group.stage} aria-label={group.stage}>
+                  <h2>{group.stage}</h2>
+                  {group.cards.map((card) => (
+                    <SwitchRow
+                      key={card.slug}
+                      title={card.title}
+                      hint={card.whenToUse}
+                      testId={`switch-card-${card.slug}`}
+                      checked={state.selectedSlugs.includes(card.slug)}
+                      onToggle={() => state.toggleSelect(card.slug)}
+                    />
+                  ))}
+                </section>
+              ))}
+            </div>
           </div>
         </div>
       </div>

@@ -227,8 +227,6 @@ describe("using the page", { concurrency: true }, () => {
     const shoot = (name) =>
       SCREENSHOT_DIR && page.screenshot({ path: path.join(SCREENSHOT_DIR, `${name}.png`) });
 
-    await panel.getByRole("button", { name: /^Cards/ }).focus();
-    await page.keyboard.press("Enter");
     await page.getByTestId("switch-card-socratic-teaching").focus();
     await page.keyboard.press("Space");
     await panel.getByTestId("temporary-rules").focus();

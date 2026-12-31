@@ -6,6 +6,7 @@ import {
   ANYTIME_CARD_STAGE,
   composeCombinedCards,
   filterCards,
+  groupCardsByStage,
   groupLifecycleCards,
   parseCardsHashRoute,
   resolveCardSlugs,
@@ -27,6 +28,25 @@ describe("injectable prompt cards domain", () => {
     assert.ok(anytime.length >= 4);
     const totalGrouped = groups.reduce((sum, g) => sum + g.cards.length, 0);
     assert.equal(totalGrouped + anytime.length, manifest.cards.length);
+  });
+
+  test("lists the cards of each stage by title, whatever order they come in", () => {
+    const titles = groupCardsByStage([...manifest.cards].reverse()).map((group) => ({
+      stage: group.stage,
+      titles: group.cards.map((card) => card.title),
+    }));
+
+    assert.deepEqual(
+      titles.map((group) => group.stage),
+      ALL_CARD_STAGES,
+    );
+    for (const group of titles) {
+      assert.deepEqual(
+        group.titles,
+        [...group.titles].sort((a, b) => a.localeCompare(b, "en")),
+        group.stage,
+      );
+    }
   });
 
   test("filters cards by stage and search terms across title, slug, trigger, and payload", () => {

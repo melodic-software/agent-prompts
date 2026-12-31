@@ -343,6 +343,24 @@
   align-items: end;
 }
 
+.card-switch-groups {
+  columns: 280px;
+  column-gap: 28px;
+}
+
+.card-switch-groups h2 {
+  margin: 0;
+  padding-bottom: 6px;
+  break-after: avoid;
+  font-size: 0.8125rem;
+  color: var(--ink-muted);
+}
+
+.card-switch-groups .switch-row {
+  padding-bottom: 12px;
+  break-inside: avoid;
+}
+
 .preset-chips {
   display: flex;
   flex-wrap: wrap;

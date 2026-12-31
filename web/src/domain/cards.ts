@@ -75,15 +75,27 @@ interface CardStageGroup {
   readonly cards: readonly PromptCard[];
 }
 
+/** Stages in the order of the work, and the cards of each stage by title. */
+export function groupCardsByStage(
+  cards: readonly PromptCard[],
+  stages: readonly CardStage[] = ALL_CARD_STAGES,
+): readonly CardStageGroup[] {
+  return stages
+    .map((stage) => ({
+      stage,
+      cards: cards
+        .filter((card) => card.stage === stage)
+        .sort((a, b) => a.title.localeCompare(b.title, "en")),
+    }))
+    .filter((group) => group.cards.length > 0);
+}
+
 export function groupLifecycleCards(cards: readonly PromptCard[]): readonly CardStageGroup[] {
-  return LIFECYCLE_CARD_STAGES.map((stage) => ({
-    stage,
-    cards: cards.filter((card) => card.stage === stage),
-  })).filter((group) => group.cards.length > 0);
+  return groupCardsByStage(cards, LIFECYCLE_CARD_STAGES);
 }
 
 export function selectAnytimeCards(cards: readonly PromptCard[]): readonly PromptCard[] {
-  return cards.filter((card) => card.stage === ANYTIME_CARD_STAGE);
+  return groupCardsByStage(cards, [ANYTIME_CARD_STAGE])[0]?.cards ?? [];
 }
 
 export function composeCombinedCards(
