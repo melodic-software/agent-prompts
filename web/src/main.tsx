@@ -11,6 +11,7 @@ import "./styles/markdown.css";
 import "./styles/prompts.css";
 import "./styles/reading.css";
 import "./styles/vocabulary.css";
+import "./styles/learn.css";
 import "./styles/search.css";
 import "./styles/windows.css";
 

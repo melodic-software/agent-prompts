@@ -1,8 +1,10 @@
 import { useMemo } from "react";
 
+import { CopyButton } from "../controls/CopyButton.tsx";
 import { Markdown } from "../controls/Markdown.tsx";
 import { SwitchLine } from "../controls/Switch.tsx";
 import type { AppRoute } from "../domain/addresses.ts";
+import type { TermsChoice } from "../domain/copyChoice.ts";
 import { pluralizeTerms } from "../domain/copyParts.ts";
 import { blobBaseUrl } from "../domain/sources.ts";
 import type { VocabDoc } from "../domain/types.ts";
@@ -11,7 +13,11 @@ import { buildRelatedGraph, getRelatedVocabs } from "../domain/vocabulary.ts";
 import { type App, useApp } from "../frame/AppContext.tsx";
 import { Bar } from "../frame/Bar.tsx";
 import { PageHead } from "../frame/PageHead.tsx";
+import { Learn, LearnHead } from "../learn/Learn.tsx";
+import { type Learner, useLearner } from "../learn/useLearner.ts";
 import { manifest } from "../library.ts";
+import { Icon } from "../look/Icon.tsx";
+import { domainLook } from "../look/look.ts";
 import { ListRows } from "./ListRows.tsx";
 import { chooseLists, otherListCopies } from "./listCopies.ts";
 
@@ -24,49 +30,77 @@ function findRelated(slug: string): readonly VocabDoc[] {
   return [...sameDomain, ...crossDomain];
 }
 
-interface TermsProps {
-  readonly sections: readonly VocabSection[];
+const plain = (words: string): string => words.replaceAll("`", "");
+
+interface SectionProps {
+  readonly section: VocabSection;
   readonly ticked: ReadonlySet<string>;
   readonly onTick: (ids: readonly string[], isTicked: boolean) => void;
+  readonly learner: Learner;
 }
 
-function Terms({ sections, ticked, onTick }: TermsProps) {
-  return sections.map(({ id, title, items }) => {
-    const ids = items.map((item) => item.id);
-    const count = ids.filter((term) => ticked.has(term)).length;
-    const isAll = count > 0 && count === ids.length;
-    return (
-      <section key={id} className="terms">
-        <h2 id={id}>
-          <label className="term">
-            <input
-              type="checkbox"
-              checked={isAll}
-              ref={(box) => {
-                if (box) box.indeterminate = count > 0 && !isAll;
-              }}
-              onChange={() => onTick(ids, !isAll)}
-            />
-            {title}
-          </label>
-        </h2>
-        {items.map((item) => (
-          <label key={item.id} className="term">
-            <input
-              type="checkbox"
-              checked={ticked.has(item.id)}
-              onChange={(event) => onTick([item.id], event.target.checked)}
-            />
-            <span>
-              <strong>{item.lead.replaceAll("`", "")}</strong>{" "}
-              <span className="muted">{item.gloss.replaceAll("`", "")}</span>
-            </span>
-          </label>
-        ))}
-      </section>
-    );
-  });
+function SectionHead({ section, ticked, onTick, learner }: SectionProps) {
+  const { id, title, items } = section;
+  const ids = items.map((item) => item.id);
+  const count = ids.filter((term) => ticked.has(term)).length;
+  const isAll = count === ids.length;
+  return (
+    <header className="term-head">
+      <h2 id={id}>
+        <label>
+          <input
+            type="checkbox"
+            checked={isAll}
+            ref={(box) => {
+              if (box) box.indeterminate = count > 0 && !isAll;
+            }}
+            onChange={() => onTick(ids, !isAll)}
+          />
+          {title}
+        </label>
+      </h2>
+      <CopyButton name={title} request={chooseTerms(learner.doc.slug, ids)} />
+      <small>
+        {items.length}
+        <span className="unseen">{items.length === 1 ? " term" : " terms"}</span>
+      </small>
+      <Learn learner={learner} name={title} ids={ids} />
+    </header>
+  );
 }
+
+function Section(props: SectionProps) {
+  const { section, ticked, onTick, learner } = props;
+  return (
+    <section className="term-panel">
+      <SectionHead {...props} />
+      <div className="term-rows">
+        {section.items.map(({ id, lead, gloss }) => (
+          <div key={id} className="term-row" data-on={ticked.has(id) || undefined}>
+            <label>
+              <input
+                type="checkbox"
+                checked={ticked.has(id)}
+                onChange={(event) => onTick([id], event.target.checked)}
+              />
+              <span>
+                <strong>{plain(lead)}</strong> {plain(gloss)}
+              </span>
+            </label>
+            <Learn learner={learner} name={plain(lead)} ids={[id]} />
+          </div>
+        ))}
+      </div>
+    </section>
+  );
+}
+
+const chooseTerms = (slug: string, ids: readonly string[]): TermsChoice => ({
+  kind: "terms",
+  slug,
+  ids,
+  format: "terms",
+});
 
 interface ListBarProps {
   readonly doc: VocabDoc;
@@ -87,12 +121,7 @@ function takeTerms(app: App, { doc, route, ids, total }: ListBarProps) {
       copyAs: otherListCopies(app, chosen, page),
     };
   }
-  const terms = {
-    kind: "terms",
-    slug,
-    ids,
-    format: "terms",
-  } as const;
+  const terms = chooseTerms(slug, ids);
   return {
     hint: `${ids.length} of ${pluralizeTerms(total)}`,
     explanation: `Copy takes the ${pluralizeTerms(ids.length)} you ticked, not the whole list`,
@@ -130,17 +159,13 @@ function Actions({ doc }: { readonly doc: VocabDoc }) {
   const { openWindow } = useApp();
   const { slug, path, isLocal } = doc;
   return (
-    <>
+    <span className="list-actions">
       <button
         type="button"
         className="text-button"
-        onClick={() =>
-          openWindow({
-            kind: "edit-list",
-            ...(isLocal ? { slug } : { from: slug }),
-          })
-        }
+        onClick={() => openWindow({ kind: "edit-list", ...(isLocal ? { slug } : { from: slug }) })}
       >
+        <Icon name={isLocal ? "pen" : "duplicate"} />
         {isLocal ? "Edit" : "Duplicate"}
       </button>
       {isLocal ? null : (
@@ -150,41 +175,62 @@ function Actions({ doc }: { readonly doc: VocabDoc }) {
           target="_blank"
           rel="noopener noreferrer"
         >
+          <Icon name="external" />
           Source
         </a>
       )}
-    </>
+    </span>
   );
 }
 
-/** One list. With ticks the main Copy takes only what is ticked. */
-export function ListPage({ route }: { readonly route: ListRoute }) {
-  const { vocab, lists } = useApp();
-  const doc = vocab.allVocabs.find(({ slug }) => slug === route.slug);
-  const content = doc?.content ?? "";
+interface OneListProps {
+  readonly doc: VocabDoc;
+  readonly route: ListRoute;
+}
+
+function OneList({ doc, route }: OneListProps) {
+  const { lists } = useApp();
+  const learner = useLearner(doc);
+  const { slug, title, summary, path, content, domainSlug } = doc;
   const sections = useMemo(() => parseVocabSections(content), [content]);
-  if (!doc) return null;
-  const { slug, title, summary, path } = doc;
   const all = sections.flatMap(({ items }) => items.map(({ id }) => id));
   const ticked = new Set(lists.ticks[slug] ?? []);
   const ids = all.filter((id) => ticked.has(id));
   const related = findRelated(slug);
+  const { hue } = domainLook(domainSlug);
+  const tick = (changed: readonly string[], isTicked: boolean) =>
+    lists.setTicks(
+      slug,
+      all.filter((id) => (changed.includes(id) ? isTicked : ticked.has(id))),
+    );
   return (
     <>
-      <PageHead title={title} lead={summary} actions={<Actions doc={doc} />} />
+      <PageHead
+        title={title}
+        lead={summary}
+        actions={
+          <>
+            {sections.length > 0 ? <LearnHead learner={learner} name={title} /> : null}
+            <Actions doc={doc} />
+          </>
+        }
+      />
       {sections.length > 0 ? (
-        <Terms
-          sections={sections}
-          ticked={ticked}
-          onTick={(changed, isTicked) =>
-            lists.setTicks(
-              slug,
-              all.filter((id) => (changed.includes(id) ? isTicked : ticked.has(id))),
-            )
-          }
-        />
+        <div className="term-map" data-hue={hue}>
+          {sections.map((section) => (
+            <Section
+              key={section.id}
+              section={section}
+              ticked={ticked}
+              onTick={tick}
+              learner={learner}
+            />
+          ))}
+        </div>
       ) : (
-        <Markdown content={content} path={path} headingOffset={1} />
+        <div className="term-panel term-text" data-hue={hue}>
+          <Markdown content={content} path={path} headingOffset={1} />
+        </div>
       )}
       {related.length > 0 ? (
         <section className="list-group">
@@ -195,4 +241,11 @@ export function ListPage({ route }: { readonly route: ListRoute }) {
       <ListBar doc={doc} route={route} ids={ids} total={all.length} />
     </>
   );
+}
+
+/** One list. With ticks the main Copy takes only what is ticked. */
+export function ListPage({ route }: { readonly route: ListRoute }) {
+  const { allVocabs } = useApp().vocab;
+  const doc = allVocabs.find(({ slug }) => slug === route.slug);
+  return doc ? <OneList doc={doc} route={route} /> : null;
 }
