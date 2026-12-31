@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 
-const BELOW_HEADER = 120;
+const BELOW_HEADER = 80;
 
 /** The last of these places in the text that was scrolled past. */
 export function useSectionInView(ids: readonly string[]): string {
