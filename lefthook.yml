@@ -12,7 +12,6 @@ remotes:
     refetch_frequency: 24h
     configs:
       - components/lefthook/default.yaml
-  # Default config: https://lefthook.dev/configuration/configs/
   - git_url: https://github.com/melodic-software/ci-workflows
     ref: main
     refetch_frequency: 24h
