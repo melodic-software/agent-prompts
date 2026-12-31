@@ -89,12 +89,12 @@ export function useArrival(options: ArrivalOptions): void {
   const { place, route } = options;
   const arrive = useEffectEvent(() => {
     const { navigation, asked, found, onSwitch, onArrive, valuesToFill } = options;
-    const { isForeign } = place;
+    const { maySwitch } = place;
     navigation.arrive(route, found.notice);
     onArrive();
-    if (isForeign && asked.switchesOn) onSwitch(asked.switchesOn);
+    if (maySwitch && asked.switchesOn) onSwitch(asked.switchesOn);
     showPlace(route, place, valuesToFill);
-    if (isForeign && asked.query) navigation.openWindow({ kind: "search", query: asked.query });
+    if (maySwitch && asked.query) navigation.openWindow({ kind: "search", query: asked.query });
   });
   const arrival = `${place.visit} ${href(route)}`;
   const arrivedRef = useRef("");

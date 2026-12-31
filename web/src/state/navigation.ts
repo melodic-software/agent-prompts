@@ -39,8 +39,8 @@ export interface Place {
   /** Counts the changes of the page, also when the same address is opened again. */
   readonly visit: number;
   readonly cause: "load" | "link" | "press" | "back";
-  /** The address came from outside of the page, so that it may set switches. */
-  readonly isForeign: boolean;
+  /** The address was opened as a link. Back, a reload and the controls of the page never set switches. */
+  readonly maySwitch: boolean;
   readonly isSearchHit: boolean;
   /** Where the page was left; null: at its start or at the place that the address names. */
   readonly scroll: number | null;
@@ -53,6 +53,8 @@ export interface GoOptions {
   readonly replace?: boolean;
   /** The focus goes to the first value to fill in, and the page opens at its start. */
   readonly isSearchHit?: boolean;
+  /** The address was pressed as a link, so that its switches count. */
+  readonly maySwitch?: boolean;
 }
 
 interface Entry {
@@ -108,7 +110,7 @@ export function createNavigation() {
       at,
       visit: 1,
       cause: "load",
-      isForeign: !ownEntry,
+      maySwitch: !ownEntry,
       isSearchHit: false,
       scroll: ownEntry ? (scroll[at] ?? null) : null,
       notice: null,
@@ -123,7 +125,7 @@ export function createNavigation() {
 
   function visit(hash: string, next: Pick<Place, "cause" | "at"> & Partial<Place>): void {
     show({
-      isForeign: false,
+      maySwitch: false,
       isSearchHit: false,
       scroll: null,
       notice: null,
@@ -152,7 +154,7 @@ export function createNavigation() {
   }
 
   function go(target: string, options: GoOptions = {}): void {
-    const { replace = false, isSearchHit = false } = options;
+    const { replace = false, isSearchHit = false, maySwitch = false } = options;
     if (place.window && target === place.hash) closeWindow();
     if (isClosing) {
       waiting.push(() => go(target, options));
@@ -167,6 +169,7 @@ export function createNavigation() {
       at,
       cause: "press",
       isSearchHit,
+      maySwitch,
       scroll: isSearchHit ? null : findScroll(target),
     });
   }
@@ -206,7 +209,7 @@ export function createNavigation() {
       visit(hash, {
         at,
         cause: ownEntry ? "back" : "link",
-        isForeign: !ownEntry,
+        maySwitch: !ownEntry,
         scroll: ownEntry ? (scroll[at] ?? null) : null,
         window: opened,
       });
@@ -229,7 +232,7 @@ export function createNavigation() {
     const address = link?.getAttribute("href") ?? "";
     if (!address || link?.hasAttribute("target")) return;
     event.preventDefault();
-    if (isAddress(address)) go(address);
+    if (isAddress(address)) go(address, { maySwitch: true });
     else focusFragment(address);
   }
 
@@ -259,7 +262,7 @@ export function createNavigation() {
       last[openTab] = withoutSection(hash);
       const { state } = window.history;
       window.history.replaceState({ ...readEntry(state), ...entryOf(place.at) }, "", hash);
-      show({ hash, notice, isForeign: false });
+      show({ hash, notice, maySwitch: false });
     },
     lastPlaceIn: (tab: Tab): string | null => last[tab] || null,
     go,

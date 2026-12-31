@@ -140,6 +140,17 @@ describe("navigation", () => {
       assert.deepEqual(reloaded.current.cards.selectedSlugs, [CARD_A]);
     });
 
+    test("a link that is pressed on the page sets them, and Back does not set them again", async () => {
+      const tab = await openTab("#/cards");
+      await browser.press(`${AUDIT}?sel=${LIST_A.slug}`);
+      assert.deepEqual(tab.current.lists.on, [LIST_A.slug]);
+      assert.equal(saidBy(tab), "The link switched on 1 list");
+      await act(() => tab.current.lists.setOn([LIST_A.slug], false));
+      await browser.press("#/cards");
+      await browser.back();
+      assert.deepEqual(tab.current.lists.on, []);
+    });
+
     test("the first address of a tab sets them, and a reload does not set them again", async () => {
       const tab = await openTab(`${AUDIT}?sel=${LIST_A.slug},${LIST_B.slug}`);
       assert.deepEqual(tab.current.lists.on, [LIST_A.slug, LIST_B.slug]);
