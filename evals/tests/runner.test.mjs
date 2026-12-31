@@ -69,8 +69,9 @@ for (const source of ["GIT_CONFIG_GLOBAL", "GIT_CONFIG_SYSTEM"]) {
       const hook = join(dir, "pre-commit");
       writeFileSync(config, `[core]\n\thooksPath = ${dir}\n`, "utf8");
       writeFileSync(hook, "#!/bin/sh\nexit 1\n", { mode: 0o755 });
-      for (const { id, scaffoldPath } of discoverProbes(PROBES_DIR)) {
-        if (!scaffoldPath) continue;
+      const scaffolded = discoverProbes(PROBES_DIR).filter(({ scaffoldPath }) => scaffoldPath);
+      assert.ok(scaffolded.length > 0);
+      for (const { id, scaffoldPath } of scaffolded) {
         const { status, stderr } = spawnSync("bash", [scaffoldPath, join(dir, id)], {
           encoding: "utf8",
           env: { ...process.env, [source]: config },
