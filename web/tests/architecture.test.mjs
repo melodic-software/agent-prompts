@@ -244,14 +244,13 @@ describe("web architecture invariants", () => {
     );
   });
 
-  test("bans unjustified suppressions and bare TODO/FIXME markers in web/src", () => {
+  test("bans unjustified suppressions and TODO/FIXME markers in web/src", () => {
     const files = walkFiles(srcDir, [".ts", ".tsx", ".css"]);
     assert.ok(files.length > 0);
     const lineRules = [
       {
-        match: (line) =>
-          /\b(?:TODO|FIXME|XXX|HACK)\b/u.test(line) && !/(?:#\d+|https?:\/\/\S+)/u.test(line),
-        message: "bare TODO/FIXME/XXX/HACK must link an issue (#123 or URL)",
+        match: (line) => /\b(?:TODO|FIXME|XXX|HACK)\b/u.test(line),
+        message: "open work belongs in an issue, not in a TODO/FIXME/XXX/HACK marker",
       },
       {
         match: (line) =>
