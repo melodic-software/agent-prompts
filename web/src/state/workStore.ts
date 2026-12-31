@@ -115,7 +115,7 @@ export function createWorkStore(): WorkStore {
   let keptSteps = steps;
   let savedAt: number | null = null;
   let failure = "";
-  let work: Work = compose();
+  let work: Work = { ...stored, ...tab };
   let running = false;
   const rules = createRulesHistory(work.temporaryRules);
   let typedAt = 0;
@@ -136,7 +136,7 @@ export function createWorkStore(): WorkStore {
   }
 
   function compose(): Work {
-    return { ...replay(), ...tab };
+    return keepIdentity(work, { ...replay(), ...tab });
   }
 
   function createSnapshot(): WorkSnapshot {
