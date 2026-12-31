@@ -40,7 +40,8 @@
 - QA state-jump presets (level, checkpoint, loadout, scenario triggers)
 - Pause, single-tick `+1` frame-step, and time-scale scrubbing controls
 - Deterministic PRNG seed selector and scenario pinning
-- State-snapshot save/restore bookmarks for rapid defect isolation
+- Save state vs. saved game (everything the running game holds at one instant, to play on from there vs. the progress that a player keeps)
+- Save state vs. test fixture vs. test scenario (the stored state vs. its use as the known start of a test vs. the steps that check something, which can begin from it)
 - Input replay vs. state replay vs. session replay (re-runs deterministic rules from recorded inputs vs. plays recorded world states vs. rebuilds one user's view from page changes or images)
 - Replay timeline scrubber with per-tick state-hash desync markers
 - Input history display (a running on-screen list of the last inputs)
