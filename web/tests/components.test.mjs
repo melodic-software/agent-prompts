@@ -736,7 +736,7 @@ describe("rendered views", () => {
     assert.match(html, /data-testid="cards-stage-anytime"/);
     assert.match(html, /data-testid="cards-tray"/);
     assert.match(html, /2 cards · own rules, 130 lines · 3w/);
-    assert.match(html, /data-testid="copy-combined-cards"/);
+    assert.match(html, /data-testid="copy-combined-cards" data-main-copy=""/);
     assert.match(html, /Deep ref/);
   });
 });

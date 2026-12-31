@@ -256,16 +256,19 @@ describe("one command for every copy", () => {
 
   describe("the copy key", () => {
     const MARKED = '[data-copy-slug][aria-selected="true"]';
-    const row = (slug) => ({ getAttribute: () => slug, closest: () => row(slug) });
-    const front = ({ marked = null, buttons = [] } = {}) => ({
-      querySelector: (selector) => (selector === MARKED ? marked : null),
-      querySelectorAll: (selector) => (selector === "[data-main-copy]" ? buttons : []),
+    const MAIN = "[data-main-copy]:enabled";
+    const reach = (isHidden) => (isHidden ? {} : null);
+    const row = (slug, { hidden = false } = {}) => ({
+      getAttribute: () => slug,
+      closest: (selector) => (selector === "[data-copy-slug]" ? row(slug) : reach(hidden)),
+    });
+    const front = ({ marked = [], buttons = [] } = {}) => ({
+      querySelectorAll: (selector) => ({ [MARKED]: marked, [MAIN]: buttons })[selector] ?? [],
     });
 
     function showPage(t, { page = front(), dialogs = [], focus = null }) {
       const added = {
         activeElement: focus,
-        querySelector: page.querySelector,
         querySelectorAll: (selector) =>
           selector === "dialog[open]" ? dialogs : page.querySelectorAll(selector),
       };
@@ -275,8 +278,8 @@ describe("one command for every copy", () => {
       });
     }
 
-    function mainCopy(pressed, name, { disabled = false, hidden = false } = {}) {
-      return { disabled, closest: () => (hidden ? {} : null), click: () => pressed.push(name) };
+    function mainCopy(pressed, name, { hidden = false } = {}) {
+      return { closest: () => reach(hidden), click: () => pressed.push(name) };
     }
 
     const pressKey = () => {
@@ -289,11 +292,8 @@ describe("one command for every copy", () => {
       const pressed = [];
       await openTab();
       const page = front({
-        buttons: [
-          mainCopy(pressed, "hidden", { hidden: true }),
-          mainCopy(pressed, "disabled", { disabled: true }),
-          mainCopy(pressed, "page"),
-        ],
+        marked: [row(AUDIT, { hidden: true })],
+        buttons: [mainCopy(pressed, "hidden", { hidden: true }), mainCopy(pressed, "page")],
       });
       showPage(t, { page });
       await pressKey();
@@ -305,7 +305,7 @@ describe("one command for every copy", () => {
 
     test("it copies the row with the mark or the focus as its button does", async (t) => {
       const tab = await openTab();
-      showPage(t, { dialogs: [front({ marked: row(AUDIT) })] });
+      showPage(t, { dialogs: [front({ marked: [row(AUDIT)] })] });
       await pressKey();
       showPage(t, { focus: row(GENERAL) });
       await pressKey();

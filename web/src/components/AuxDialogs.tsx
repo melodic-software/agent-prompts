@@ -219,7 +219,7 @@ export function ShortcutsDialog({ open, modKey, onClose }: ShortcutsDialogProps)
   const rows: readonly (readonly [string, string])[] = [
     ["Focus search", "/"],
     ["Quick jump to any prompt", `${modKey}+K`],
-    ["Copy active prompt", `${modKey}+Shift+C`],
+    ["Press the main Copy of the page", `${modKey}+Shift+C`],
     ["Show keyboard shortcuts", "?"],
     ["Close dialog or menu", "Esc"],
   ];

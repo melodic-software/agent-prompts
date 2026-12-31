@@ -156,6 +156,32 @@ describe("vocabulary copy actions", () => {
     assert.deepEqual(messages, Array(2).fill("Copied brief for Sample · Stage 1: Shape"));
   });
 
+  test("the format of the selection bar changes the copy of the bar only", async () => {
+    const requests = [];
+    const [first, second] = manifest.vocabularies;
+    const vocab = {
+      allVocabs: manifest.vocabularies,
+      allVocabPresets: [],
+      selectedVocabs: [first],
+      selectedVocabSet: new Set([first.slug]),
+      vocabCopyMode: "urls",
+      vocabMode: "flows",
+      activeFlowModifiers: new Set(),
+      activeFlowId: null,
+    };
+    const props = { manifest, vocab, refPin: "main", onCopy: (request) => requests.push(request) };
+    await renderSteps("VocabularyView", props, [
+      (tree) => {
+        findProps(tree, (p) => p.onCopySingle).onCopySingle(second);
+        findProps(tree, (p) => p.onCopySelected).onCopySelected();
+      },
+    ]);
+    assert.deepEqual(requests, [
+      { kind: "lists", slugs: [second.slug], format: "terms" },
+      { kind: "lists", slugs: [first.slug], format: "urls" },
+    ]);
+  });
+
   test("the copy buttons of a list ask for their terms in the shown form, and mark themselves copied", async () => {
     const requests = [];
     const props = {
@@ -233,6 +259,7 @@ describe("vocabulary copy actions", () => {
     });
     const button = buttonMarkup(html, "orch-copy-prompt-btn");
     assert.match(button, /class="btn btn-primary"/);
+    assert.match(button, /data-main-copy/);
     assert.match(button, /Copy Orchestrate Prompt</);
   });
 });
