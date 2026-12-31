@@ -184,7 +184,7 @@
   display: flex;
   align-items: center;
   gap: var(--space-4);
-  height: 36px;
+  min-height: 36px;
   padding-inline: 24px;
   border-top: 1px solid var(--line);
   background: var(--warn-tint);
@@ -404,13 +404,13 @@ main:has(.bar-notice) {
 
   .bar-notice {
     gap: var(--space-3);
-    padding-inline: 12px;
+    padding: var(--space-2) 12px;
     font-size: var(--text-s);
     line-height: var(--line-s);
   }
 
   .bar-notice .text-button {
-    min-height: 36px;
+    white-space: nowrap;
   }
 
   .menu,
