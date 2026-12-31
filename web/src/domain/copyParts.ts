@@ -1,6 +1,5 @@
 import { pluralizeCards } from "./cards.ts";
-import type { ListFormat } from "./copyChoice.ts";
-import { FORMAT_LABELS, LIST_FORMAT_LABELS } from "./copyFormats.ts";
+import { FORMAT_LABELS } from "./copyFormats.ts";
 import { pluralizeLists } from "./effectiveSettings.ts";
 import { getLifecycleStageSpec } from "./lifecycleStages.ts";
 import { pluralizeLines } from "./ownRules.ts";
@@ -36,9 +35,8 @@ export type CopyPart =
   | { readonly kind: "task"; readonly text: string }
   | { readonly kind: "cards"; readonly items: readonly NamedItem[] }
   | { readonly kind: "lists"; readonly items: readonly ListItem[] }
-  | { readonly kind: "list-format"; readonly format: ListFormat }
   | { readonly kind: "terms"; readonly title: string; readonly count: number }
-  | { readonly kind: "terms-shape"; readonly words: readonly string[] }
+  | { readonly kind: "form"; readonly words: readonly string[] }
   | { readonly kind: "stage"; readonly flow: string; readonly stage: string }
   | { readonly kind: "assignment" }
   | { readonly kind: "document"; readonly title: string }
@@ -143,9 +141,8 @@ const WORDS: ForEachPart<string, [short: boolean]> = {
     if (items.length === 0) return "no lists";
     return short ? pluralizeLists(items.length) : items.map(describeList).join(", ");
   },
-  "list-format": ({ format }) => LIST_FORMAT_LABELS[format],
   terms: ({ title, count }) => `${title}, ${pluralizeTerms(count)}`,
-  "terms-shape": ({ words }) => words.join(", "),
+  form: ({ words }) => words.join(", "),
   stage: ({ flow, stage }) => `${flow}, stage ${stage}`,
   assignment: () => "Assignment",
   document: ({ title }) => title,
@@ -168,7 +165,7 @@ const says = (part: CopyPart, short: boolean): boolean =>
   !(short && part.kind === "values" && part.changed.length === 0) &&
   !(part.kind === "prompt" && part.title === null);
 
-const isContent = ({ kind }: CopyPart): boolean => kind !== "list-format" && kind !== "terms-shape";
+const isContent = ({ kind }: CopyPart): boolean => kind !== "form";
 
 function describeSingle(parts: readonly CopyPart[]): string | null {
   const isHeld = (part: CopyPart) => part.kind !== "own-rules" || part.included;

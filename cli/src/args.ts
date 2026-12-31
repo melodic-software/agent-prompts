@@ -1,14 +1,17 @@
-import type { RefPin, VocabCopyMode } from "../../web/src/domain/types.ts";
+import type { RefPin } from "../../web/src/domain/types.ts";
+import type { ListFormat } from "../../web/src/domain/vocabForm.ts";
 import {
   COMMAND_NAMES,
   type CommandName,
   DEFAULT_LIST_KIND,
   DEFAULT_REF_PIN,
   DEFAULT_VOCAB_FORMAT,
+  DEFAULT_VOCAB_PURPOSE,
   FLAGS,
   LIST_KINDS,
   type ListKind,
   VOCAB_FORMATS,
+  VOCAB_PURPOSES,
 } from "./constants.ts";
 import { usageError } from "./errors.ts";
 import { type ComposeCommand, parseComposeArgs } from "./parseCompose.ts";
@@ -20,6 +23,7 @@ import {
   isVocabFormat,
   parseCommaSlugs,
   parseRefPinOption,
+  rejectInlineValue,
   type SharedOptionsState,
   splitOptionToken,
   type TokenCursor,
@@ -51,7 +55,9 @@ export interface CardCommand {
 export interface VocabCommand {
   readonly command: "vocab";
   readonly slugs: readonly string[];
-  readonly format: VocabCopyMode;
+  readonly format: ListFormat;
+  readonly purpose: string;
+  readonly explained: boolean;
   readonly refPin: RefPin;
   readonly json: boolean;
   readonly repoPath: string | null;
@@ -141,7 +147,9 @@ function parseCardArgs(argv: readonly string[], initialShared: SharedOptionsStat
 }
 
 interface MutableVocabState extends SharedOptionsState {
-  format: VocabCopyMode;
+  format: ListFormat;
+  purpose: string;
+  explained: boolean;
   refPin: RefPin;
 }
 
@@ -162,6 +170,21 @@ function applyVocabOption(
     state.format = value;
     return true;
   }
+  if (flag === FLAGS.PURPOSE) {
+    const value = consumeOptionValue(cursor, flag, inlineValue);
+    if (!VOCAB_PURPOSES.includes(value)) {
+      throw usageError(
+        `Invalid ${FLAGS.PURPOSE} value "${value}". Expected one of: ${VOCAB_PURPOSES.join(", ")}.`,
+      );
+    }
+    state.purpose = value;
+    return true;
+  }
+  if (flag === FLAGS.EXPLAINED) {
+    rejectInlineValue(flag, inlineValue);
+    state.explained = true;
+    return true;
+  }
   if (flag === FLAGS.REF) {
     state.refPin = parseRefPinOption(consumeOptionValue(cursor, flag, inlineValue));
     return true;
@@ -172,6 +195,8 @@ function applyVocabOption(
 function parseVocabArgs(argv: readonly string[], initialShared: SharedOptionsState): ParsedCommand {
   const state: MutableVocabState = {
     format: DEFAULT_VOCAB_FORMAT,
+    purpose: DEFAULT_VOCAB_PURPOSE,
+    explained: false,
     refPin: DEFAULT_REF_PIN,
     ...initialShared,
   };

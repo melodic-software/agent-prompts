@@ -12,9 +12,7 @@ import {
   buildFlowStageBrief,
   buildRelatedGraph,
   buildVocabCompactUrls,
-  buildVocabDiagnosticPrompt,
-  buildVocabInlineSection,
-  buildVocabTermSnippet,
+  buildVocabText,
   extractPreviewTerms,
   extractVocabBody,
   extractVocabMetadata,
@@ -77,70 +75,43 @@ describe("vocabulary domain helpers", () => {
     assert.deepEqual(extractPreviewTerms(raw, 3), ["Alpha term", "Beta term", "Gamma term"]);
   });
 
-  test("buildVocabInlineSection wraps 1..N vocabs under ## Domain Vocabulary with one shared framing line", () => {
-    assert.equal(buildVocabInlineSection([]), "");
-
+  test("one list keeps its title; several stand under one heading with one request", () => {
     const typography = findVocab("typography");
-    const colorDesign = findVocab("color-design");
-    const section = buildVocabInlineSection([typography, colorDesign]);
+    assert.equal(buildVocabText([], "Do this."), "");
+    assert.equal(buildVocabText([typography], ""), typography.content.trim());
+    assert.ok(buildVocabText([typography], "Do this.").startsWith("Do this.\n\n# Typography\n"));
 
-    assert.match(section, /^## Domain Vocabulary\n\n/);
-    assert.match(section, /brownfield/i);
-    assert.match(section, /greenfield/i);
-    assert.match(section, /### Typography\n\n#### Letterform Anatomy/);
-    assert.match(section, /### Color Design\n\n#### /);
-    assert.equal((section.match(/^## Domain Vocabulary$/gm) ?? []).length, 1);
-  });
-
-  test("buildVocabTermSnippet returns clean single or multi-doc Markdown", () => {
-    const typography = findVocab("typography");
-    const layout = findVocab("layout");
-
-    assert.equal(buildVocabTermSnippet([]), "");
-    assert.equal(buildVocabTermSnippet([typography]), typography.content.trim());
-
-    const multi = buildVocabTermSnippet([typography, layout]);
-    assert.match(multi, /^## Domain Vocabulary\n\n### Typography/);
-    assert.match(multi, /### Layout\n\n#### /);
-    assert.doesNotMatch(multi, /brownfield/i);
-  });
-
-  test("buildVocabDiagnosticPrompt wraps selected vocabularies with diagnostic evaluation framing", () => {
-    const typography = findVocab("typography");
-    const out = buildVocabDiagnosticPrompt([typography]);
-
-    assert.match(out, /^Evaluate the target project against the domain vocabulary below\./);
-    assert.match(out, /Identify up to three highest-impact improvements/);
-    assert.match(out, /## Domain Vocabulary/);
-    assert.match(out, /### Typography/);
-  });
-
-  test("buildVocabCompactUrls emits nested raw URLs for repo vocabs and inline fallback for local lists", () => {
-    const typography = findVocab("typography");
-    const localDoc = makeLocalVocab({
-      id: "local-billing",
-      slug: "local-billing",
-      title: "Billing Domain",
-      previewTerms: ["Double-entry posting", "Idempotency key"],
-      summary: "Ledger terms",
-      headings: ["Ledger"],
-      termCount: 2,
-      lines: 5,
-      bytes: 64,
-      content: "# Billing Domain\n\n## Ledger\n\n- Double-entry posting\n- Idempotency key",
-    });
-
-    const out = buildVocabCompactUrls(
-      [typography, localDoc],
-      "https://raw.githubusercontent.com/owner/repo/main/",
-    );
+    const several = buildVocabText([typography, findVocab("color-design")], "Do this.");
     assert.match(
-      out,
-      /- Vocabulary: https:\/\/raw\.githubusercontent\.com\/owner\/repo\/main\/prompts\/vocabulary\/design\/typography\.md/,
+      several,
+      /^## Domain Vocabulary\n\nDo this\.\n\n### Typography\n\n#### Letterform/,
     );
-    assert.match(out, /## Domain Vocabulary \(Local\)/);
-    assert.match(out, /### Billing Domain\n\n#### Ledger/);
-    assert.match(out, /- Double-entry posting/);
+    assert.match(several, /### Color Design\n\n#### /);
+    assert.equal(several.match(/Do this\./g).length, 1);
+    assert.equal(several.match(/^## /gm).length, 1);
+  });
+
+  test("the addresses of lists hold own lists in full, because those have none", () => {
+    const own = makeLocalVocab({
+      title: "Billing",
+      content: "# Billing\n\n## Ledger\n\n- Posting",
+    });
+    const out = buildVocabCompactUrls(
+      [findVocab("typography"), own],
+      "https://raw.githubusercontent.com/owner/repo/main/",
+      "Do this.",
+    );
+    assert.equal(
+      out,
+      [
+        "Do this.",
+        "- Vocabulary: https://raw.githubusercontent.com/owner/repo/main/prompts/vocabulary/design/typography.md",
+        "## Domain Vocabulary",
+        "### Billing",
+        "#### Ledger",
+        "- Posting",
+      ].join("\n\n"),
+    );
   });
 
   test("buildRelatedGraph and getRelatedVocabs follow links in both directions", () => {
@@ -491,9 +462,11 @@ describe("vocabulary domain helpers", () => {
       flowName: flow.name,
       stage: flow.stages[1],
       docs: resolveVocabDocs(manifest.vocabularies, stage1Slugs),
+      request: "Do this.",
     });
     assert.match(brief, /## Sample Build — Stage 1: Pre-Vis Gate/);
     assert.match(brief, /\*\*Exit Gate:\*\* Kill or commit/);
+    assert.match(brief, /## Domain Vocabulary\n\nDo this\.\n\n### Color Design/);
     assert.match(brief, /### Typography/);
   });
 

@@ -1,5 +1,13 @@
 import { useCallback, useEffect, useState } from "react";
 
+import { LEARNING, type LearningQuestion } from "../config.ts";
+import {
+  findService,
+  type LearningOffer,
+  type LearningSubject,
+  offerLearning,
+  questionsFor,
+} from "../domain/learning.ts";
 import { applyDocumentTheme, loadPrefs, type Prefs, savePrefs } from "./storage.ts";
 import type { SayFn } from "./useMessages.ts";
 
@@ -27,7 +35,24 @@ export function usePrefs(say: SayFn) {
     [prefs, say],
   );
 
+  const service = findService(LEARNING, prefs.learningService);
+  const learning = {
+    isOn: prefs.learningOn,
+    setOn: (on: boolean) => change({ learningOn: on }),
+    service,
+    services: LEARNING.services,
+    setService: (id: string) => change({ learningService: id }),
+    questionsFor: (subject: LearningSubject): readonly LearningQuestion[] =>
+      prefs.learningOn ? questionsFor(LEARNING, service, subject) : [],
+    offer: (
+      question: LearningQuestion,
+      subject: LearningSubject,
+      mayShareOwn = false,
+    ): LearningOffer => offerLearning({ service, question, subject, mayShareOwn }),
+  };
+
   return {
+    learning,
     themeMode,
     setThemeMode: (mode: Prefs["themeMode"]) => change({ themeMode: mode }),
     slashOpensSearch: prefs.slashOpensSearch,

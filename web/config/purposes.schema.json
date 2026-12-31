@@ -1,0 +1,83 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "What an agent should do with vocabulary that it gets",
+  "description": "A new purpose is a new entry here; no code changes. The tests check this file.",
+  "type": "object",
+  "required": ["default", "purposes", "withTask", "sense", "links", "pictures"],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "default": {
+      "type": "string",
+      "description": "The id of the purpose that the main Copy takes. It must not let the agent change anything."
+    },
+    "purposes": {
+      "type": "array",
+      "minItems": 1,
+      "description": "In the order of the menu.",
+      "items": {
+        "$ref": "#/$defs/purpose"
+      }
+    },
+    "withTask": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Takes the place of a purpose where the text holds a prompt or a task."
+    },
+    "sense": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Always stands after the purpose. The terms go without explanations, so it says what decides between two meanings."
+    },
+    "links": {
+      "type": "string",
+      "pattern": "\\{ask\\}",
+      "description": "Asks for a search link instead of a long explanation; only while the search links are on. {ask}: the address of the chosen service, with QUESTION as the gap."
+    },
+    "pictures": {
+      "type": "string",
+      "pattern": "\\{pictures\\}",
+      "description": "Follows it in parentheses if the service has a search for pictures."
+    }
+  },
+  "$defs": {
+    "purpose": {
+      "type": "object",
+      "required": ["id", "label", "about", "words", "text"],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z]+(-[a-z]+)*$"
+        },
+        "label": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 30
+        },
+        "about": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 90,
+          "description": "The help on hover: what the agent does."
+        },
+        "words": {
+          "type": "string",
+          "pattern": "^to ",
+          "description": "What the page says after a copy: “Typography list, to discuss”."
+        },
+        "text": {
+          "type": "string",
+          "minLength": 1,
+          "description": "The request to the agent. The terms follow it."
+        },
+        "backlog": {
+          "enum": ["audit-and-plan", "end-to-end-waves"],
+          "description": "The EXECUTION_MODE of tasks/execute-vocabulary-backlog. Only a purpose with one is offered for an assignment."
+        }
+      }
+    }
+  }
+}

@@ -100,6 +100,7 @@ export function useAppState(manifest: Manifest) {
     item: selectedItem,
     profile: activeProfile,
     page: place.visit,
+    learning: prefs.learning.isOn ? prefs.learning.service : null,
     say,
     onCopied: clear,
   });

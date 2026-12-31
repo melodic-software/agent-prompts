@@ -1,3 +1,4 @@
+import type { LearningService } from "../config.ts";
 import { EMPTY_SESSION_OVERRIDES, resolveEffectiveSettings } from "./effectiveSettings.ts";
 import {
   buildStageContextBlock,
@@ -23,12 +24,8 @@ import type {
   SessionOverrides,
   VocabDoc,
 } from "./types.ts";
-import {
-  buildVocabInlineSection,
-  buildVocabLocalFallbackSection,
-  isRepoVocab,
-  resolveVocabDocs,
-} from "./vocabulary.ts";
+import { inForm, requestBesideTask } from "./vocabForm.ts";
+import { buildVocabSection, isRepoVocab, resolveVocabDocs } from "./vocabulary.ts";
 
 export { EMPTY_SESSION_OVERRIDES };
 
@@ -43,6 +40,7 @@ interface AssemblyContext {
   readonly stageRuleDocs: readonly RuleDoc[];
   readonly stageContextBlock: string;
   readonly vocabDocs: readonly VocabDoc[];
+  readonly vocabRequest: string;
   readonly explicitVocabs: boolean;
   readonly adapterObj: Manifest["adapters"][string] | null;
   readonly taskOverlay: string | null;
@@ -86,7 +84,7 @@ function buildTaskOnlyPrompt(ctx: AssemblyContext): string {
     if (ctx.stageContextBlock) body = `${ctx.stageContextBlock}\n\n---\n\n${body}`;
   }
   if (ctx.explicitVocabs && ctx.vocabDocs.length > 0) {
-    return `${body}\n\n---\n\n${buildVocabInlineSection(ctx.vocabDocs)}`;
+    return `${body}\n\n---\n\n${buildVocabSection(ctx.vocabDocs, ctx.vocabRequest)}`;
   }
   return body;
 }
@@ -192,9 +190,9 @@ function buildCompactPrompt(ctx: AssemblyContext): string {
   }
 
   appendCompactParamsAndTask(lines, ctx);
-  const localVocabs = ctx.vocabDocs.filter((v) => !isRepoVocab(v));
-  if (localVocabs.length > 0) {
-    lines.push("", "---", "", buildVocabLocalFallbackSection(localVocabs));
+  if (ctx.vocabDocs.length > 0) {
+    const withoutAddress = ctx.vocabDocs.filter((v) => !isRepoVocab(v));
+    lines.push("", "---", "", buildVocabSection(withoutAddress, ctx.vocabRequest));
   }
   return lines.join("\n").trim();
 }
@@ -249,7 +247,7 @@ function buildInlinePrompt(ctx: AssemblyContext): string {
   } else if (!(ctx.isOverrideSlot && effective.wrapperOn)) {
     sections.push(`## Task\n\n${ctx.renderBody()}`);
   }
-  if (ctx.vocabDocs.length > 0) sections.push(buildVocabInlineSection(ctx.vocabDocs));
+  if (ctx.vocabDocs.length > 0) sections.push(buildVocabSection(ctx.vocabDocs, ctx.vocabRequest));
   if (ctx.taskOverlay) {
     sections.push(`## Task harness overlay (${effective.harness})\n\n${ctx.taskOverlay.trim()}`);
   }
@@ -263,7 +261,9 @@ export function buildAssembledPrompt(options: {
   readonly overridesOn: boolean;
   readonly sessionOverrides: SessionOverrides;
   readonly paramValues: ParamValuesMap;
+  /** A list with an address goes as a link in the short form, and a list without one in full. */
   readonly vocabDocs?: readonly VocabDoc[];
+  readonly learning?: LearningService | null;
   readonly addendum?: string;
 }): AssembledPrompt {
   const { manifest, item, profile, overridesOn, sessionOverrides, paramValues } = options;
@@ -275,7 +275,8 @@ export function buildAssembledPrompt(options: {
     ? buildStageContextBlock(effective.lifecycleStage)
     : "";
   const vocabDocs =
-    options.vocabDocs ?? resolveVocabDocs(manifest.vocabularies ?? [], effective.vocabSlugs);
+    options.vocabDocs ??
+    inForm(resolveVocabDocs(manifest.vocabularies ?? [], effective.vocabSlugs), {});
   const param = (name: string) => getEffectiveParamValue(item, name, effective, paramValues);
   const ctx: AssemblyContext = {
     manifest,
@@ -288,6 +289,7 @@ export function buildAssembledPrompt(options: {
     stageRuleDocs,
     stageContextBlock,
     vocabDocs,
+    vocabRequest: requestBesideTask(options.learning),
     explicitVocabs: sessionOverrides.vocabs !== null,
     adapterObj:
       effective.harness === "auto" ? null : (manifest.adapters[effective.harness] ?? null),

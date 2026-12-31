@@ -1,4 +1,6 @@
+import type { LearningService } from "../config.ts";
 import { buildAssembledPrompt, EMPTY_SESSION_OVERRIDES } from "./assemble.ts";
+import { buildAssignmentText } from "./assignment.ts";
 import { composeCombinedCards, composeSessionAddendum } from "./cards.ts";
 import type {
   AssignmentChoice,
@@ -15,6 +17,7 @@ import { type CopyPart, type ListItem, SETTING_WORDS } from "./copyParts.ts";
 import { EMPTY_PROMPT_SETTINGS } from "./effectiveSettings.ts";
 import { countLines } from "./ownRules.ts";
 import { getEffectiveParamValue } from "./promptAssemblyRendering.ts";
+import { findAssignmentPurpose, writeRequest } from "./purposes.ts";
 import { rawBaseUrl } from "./sources.ts";
 import type {
   AssembledPrompt,
@@ -28,18 +31,17 @@ import type {
   VocabDoc,
 } from "./types.ts";
 import {
-  buildOrchestrateBacklogPrompt,
-  buildSelectedTermsMarkdown,
-  formatSectionMarkdown,
-  parseVocabSections,
-  type VocabSection,
-} from "./vocabSections.ts";
+  describeForm,
+  inForm,
+  requestBesideTask,
+  requestFor,
+  type TermsForm,
+  writeLists,
+} from "./vocabForm.ts";
+import { buildSelectedTermsMarkdown, parseVocabSections } from "./vocabSections.ts";
 import {
   buildFlowStageBrief,
-  buildVocabCompactUrls,
-  buildVocabDiagnosticPrompt,
-  buildVocabInlineSection,
-  buildVocabTermSnippet,
+  buildVocabSection,
   resolveFlowStageSlugs,
   resolveVocabDocs,
 } from "./vocabulary.ts";
@@ -51,6 +53,8 @@ export interface CopyLibrary {
   readonly profiles: readonly Profile[];
   readonly vocabs: readonly VocabDoc[];
   readonly ownRules: string;
+  /** The service that agents name instead of long explanations; null: the search links are off. */
+  readonly learning: LearningService | null;
 }
 
 /** A copied text and, in the order in which they are named, the parts it holds. */
@@ -98,6 +102,12 @@ const chooseLists = (
 const docsOf = (lists: readonly ChosenList[]) => lists.map(({ doc }) => doc);
 const itemsOf = (lists: readonly ChosenList[]) => lists.map(({ item }) => item);
 
+const formPart = (words: readonly string[]): CopyPart[] =>
+  words.length > 0 ? [{ kind: "form", words }] : [];
+
+// Why: beside a prompt or a task, the lists have no purpose of their own.
+const besideTask = ({ explained = false }: TermsForm): TermsForm => ({ explained, purpose: null });
+
 function omit<T>(record: Readonly<Record<string, T>>, name: string): Record<string, T> {
   return Object.fromEntries(Object.entries(record).filter(([key]) => key !== name));
 }
@@ -126,9 +136,11 @@ function assembleChoice(context: PromptContext, choice: PromptChoice): Assembled
       vocabs: choice.lists,
     },
     paramValues: { [item.slug]: choice.values },
-    vocabDocs: docsOf(
-      chooseLists(library, choice.lists ?? profile.defaultVocabs ?? [], choice.terms),
+    vocabDocs: inForm(
+      docsOf(chooseLists(library, choice.lists ?? profile.defaultVocabs ?? [], choice.terms)),
+      choice,
     ),
+    learning: library.learning,
   });
 }
 
@@ -187,7 +199,7 @@ function valueParts(
 
 function listsPart(
   { library, profile }: PromptContext,
-  { lists, terms }: PromptChoice,
+  { lists, terms, explained = false }: PromptChoice,
   { effective }: AssembledPrompt,
 ): CopyPart[] {
   const ofProfile = profile.defaultVocabs ?? [];
@@ -195,7 +207,8 @@ function listsPart(
   const slugs = effective.outputMode === "task-only" ? (lists ?? []) : (lists ?? ofProfile);
   const items = itemsOf(chooseLists(library, slugs, terms));
   const leavesOut = resolveVocabDocs(library.vocabs, ofProfile).length > 0;
-  return items.length > 0 || leavesOut ? [{ kind: "lists", items }] : [];
+  if (items.length === 0) return leavesOut ? [{ kind: "lists", items }] : [];
+  return [{ kind: "lists", items }, ...formPart(describeForm(besideTask({ explained })))];
 }
 
 function profileParts({ library, profile }: PromptContext, included: boolean): CopyPart[] {
@@ -246,74 +259,68 @@ export function buildPromptCopy(context: PromptContext, choice: PromptChoice): B
 function buildExtras(library: CopyLibrary, choice: ExtrasChoice): BuiltCopy {
   const { cards } = library.manifest;
   const task = choice.task.trim();
+  const form = task ? besideTask(choice) : choice;
   const lists = chooseLists(library, choice.lists, choice.terms);
   const items = cardItems(library, choice.cards);
   const parts: CopyPart[] = [{ kind: "prompt", title: null }];
   if (task) parts.push({ kind: "task", text: task });
   if (items.length > 0) parts.push({ kind: "cards", items });
-  if (lists.length > 0) parts.push({ kind: "lists", items: itemsOf(lists) });
+  if (lists.length > 0) {
+    parts.push({ kind: "lists", items: itemsOf(lists) }, ...formPart(describeForm(form)));
+  }
   const addendum = composeSessionAddendum(
     cards,
     choice.cards,
     choice.ownRules ? library.ownRules : "",
   );
+  const { learning } = library;
+  const request = task ? requestBesideTask(learning) : requestFor(form, learning);
   return {
-    text: [task && `## Task\n\n${task}`, buildVocabInlineSection(docsOf(lists)), addendum]
+    text: [
+      task && `## Task\n\n${task}`,
+      lists.length > 0 && buildVocabSection(inForm(docsOf(lists), form), request),
+      addendum,
+    ]
       .filter(Boolean)
       .join(SECTION_BREAK),
     parts: [...parts, ...ownRulesParts(library, choice.ownRules)],
   };
 }
 
-function writeTerms(
-  doc: VocabDoc,
-  options: { asChecklist?: boolean; termsOnly?: boolean },
-): string {
-  const sections = parseVocabSections(doc.content);
-  const ids = new Set(sections.flatMap(({ items }) => items.map(({ id }) => id)));
-  return buildSelectedTermsMarkdown(doc.title, sections, ids, options) || doc.content.trim();
-}
-
 function buildLists(library: CopyLibrary, choice: ListsChoice): BuiltCopy {
-  const { slugs, format, terms } = choice;
-  const lists = chooseLists(library, slugs, terms);
-  const docs = docsOf(lists);
-  const eachAs = (options: Parameters<typeof writeTerms>[1]) =>
-    docs.map((doc) => writeTerms(doc, options)).join("\n\n");
-  const build: Record<ListsChoice["format"], () => string> = {
-    terms: () => buildVocabTermSnippet(docs),
-    plain: () => eachAs({ termsOnly: true }),
-    checklist: () => eachAs({ asChecklist: true }),
-    diagnostic: () => buildVocabDiagnosticPrompt(docs),
-    urls: () => buildVocabCompactUrls(docs, rawBaseUrl(library.manifest, "main")),
-  };
+  const lists = chooseLists(library, choice.slugs, choice.terms);
   return {
-    text: build[format](),
+    text: writeLists({
+      ...choice,
+      docs: docsOf(lists),
+      rawBase: rawBaseUrl(library.manifest, "main"),
+      learning: library.learning,
+    }),
     parts: [
       { kind: "lists", items: itemsOf(lists) },
-      { kind: "list-format", format },
+      ...formPart(describeForm(choice, choice.format)),
     ],
   };
 }
 
 function buildAssignment(library: CopyLibrary, choice: AssignmentChoice): BuiltCopy {
-  const { slugs, terms, work, tracker, design } = choice;
+  const { slugs, terms, tracker, design, explained = false } = choice;
   const lists = chooseLists(library, slugs, terms);
-  const hasTicks = lists.some(({ item }) => item.terms !== null);
+  const purpose = findAssignmentPurpose(choice.purpose);
   return {
-    text: buildOrchestrateBacklogPrompt({
-      docs: resolveVocabDocs(library.vocabs, slugs),
+    text: buildAssignmentText({
+      docs: inForm(docsOf(lists), choice),
       rawBase: rawBaseUrl(library.manifest, "main"),
-      trackerMode: tracker,
-      executionMode: work,
-      posture: design,
-      selectedMarkdown: hasTicks
-        ? docsOf(lists)
-            .map(({ content }) => content.trim())
-            .join("\n\n")
-        : "",
+      backlog: purpose.backlog,
+      tracker,
+      design,
+      request: writeRequest("", library.learning),
     }),
-    parts: [{ kind: "assignment" }, { kind: "lists", items: itemsOf(lists) }],
+    parts: [
+      { kind: "assignment" },
+      { kind: "lists", items: itemsOf(lists) },
+      ...formPart(describeForm({ explained, purpose: purpose.id })),
+    ],
   };
 }
 
@@ -326,47 +333,41 @@ function buildStage(library: CopyLibrary, choice: StageChoice): BuiltCopy {
     text: buildFlowStageBrief({
       flowName: flow.name,
       stage,
-      docs: docsOf(lists),
+      docs: inForm(docsOf(lists), choice),
+      request: requestFor(choice, library.learning),
     }),
     parts: [
       { kind: "stage", flow: flow.name, stage: stage.name },
       { kind: "lists", items: itemsOf(lists) },
+      ...formPart(describeForm(choice)),
     ],
   };
 }
 
-function formatTerms(title: string, sections: readonly VocabSection[], choice: TermsChoice) {
-  const { ids, shape, termsOnly } = choice;
-  const chosen = new Set(ids);
-  if (shape !== "section") {
-    const asChecklist = shape === "checklist";
-    return buildSelectedTermsMarkdown(title, sections, chosen, {
-      asChecklist,
-      termsOnly,
-    });
-  }
-  const [section] = sections;
-  return section ? formatSectionMarkdown(section.title, section.items, termsOnly) : "";
-}
-
-function buildTerms({ vocabs }: CopyLibrary, choice: TermsChoice): BuiltCopy {
+function buildTerms({ vocabs, manifest, learning }: CopyLibrary, choice: TermsChoice): BuiltCopy {
   const [doc] = resolveVocabDocs(vocabs, [choice.slug]);
   const chosen = new Set(choice.ids);
   const sections = parseVocabSections(doc?.content ?? "").filter(({ items }) =>
     items.some(({ id }) => chosen.has(id)),
   );
-  const title = doc?.title ?? "";
-  const place = sections.length === 1 ? `${title}, ${sections[0]?.title}` : title;
+  if (!doc || sections.length === 0) return { text: "", parts: [] };
+  const { title } = doc;
+  const content = buildSelectedTermsMarkdown(title, sections, chosen);
   const count = sections.flatMap(({ items }) => items.filter(({ id }) => chosen.has(id))).length;
-  const words = [
-    ...(choice.shape === "checklist" ? ["as a checklist"] : []),
-    choice.termsOnly ? "without explanations" : "with explanations",
-  ];
   return {
-    text: formatTerms(title, sections, choice),
+    text: writeLists({
+      ...choice,
+      docs: [{ ...doc, content, path: "" }],
+      rawBase: rawBaseUrl(manifest, "main"),
+      learning,
+    }),
     parts: [
-      { kind: "terms", title: place, count },
-      { kind: "terms-shape", words },
+      {
+        kind: "terms",
+        title: sections.length === 1 ? `${title}, ${sections[0]?.title}` : title,
+        count,
+      },
+      ...formPart(describeForm(choice, choice.format)),
     ],
   };
 }

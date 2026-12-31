@@ -1,5 +1,6 @@
 import { type CopyChoice, endSession } from "../domain/copyChoice.ts";
 import type { TickedTerms } from "../domain/types.ts";
+import type { TermsForm } from "../domain/vocabForm.ts";
 import { isRecord, nonEmptyStringArray } from "./storage.ts";
 import {
   mapRecord,
@@ -30,6 +31,11 @@ function readTerms(raw: Readonly<Record<string, unknown>>): {
   return Object.keys(terms).length > 0 ? { terms } : {};
 }
 
+const readForm = ({ explained, purpose }: Readonly<Record<string, unknown>>): TermsForm => ({
+  ...(explained === true ? { explained } : {}),
+  ...(purpose === null || typeof purpose === "string" ? { purpose } : {}),
+});
+
 const READERS: {
   readonly [K in CopyChoice["kind"]]: (
     raw: Readonly<Record<string, unknown>>,
@@ -45,9 +51,11 @@ const READERS: {
     lists: readList(raw.lists),
     cards: readList(raw.cards) ?? [],
     ownRules: raw.ownRules === true,
+    ...(raw.explained === true ? { explained: true } : {}),
   }),
   extras: (raw) => ({
     ...readTerms(raw),
+    ...readForm(raw),
     task: text(raw.task),
     lists: readList(raw.lists) ?? [],
     cards: readList(raw.cards) ?? [],
@@ -55,16 +63,18 @@ const READERS: {
   }),
   lists: (raw) => ({
     ...readTerms(raw),
+    ...readForm(raw),
     slugs: nonEmptyStringArray(raw.slugs),
-    format: oneOf(["terms", "plain", "checklist", "diagnostic", "urls"], raw.format),
+    format: oneOf(["terms", "checklist", "urls"], raw.format),
   }),
   terms: (raw) => ({
+    ...readForm(raw),
     slug: text(raw.slug),
     ids: nonEmptyStringArray(raw.ids),
-    shape: oneOf(["section", "terms", "checklist"], raw.shape),
-    termsOnly: raw.termsOnly === true,
+    format: oneOf(["terms", "checklist"], raw.format),
   }),
   stage: (raw) => ({
+    ...readForm(raw),
     flowId: text(raw.flowId),
     stage: typeof raw.stage === "number" ? raw.stage : 0,
     modifiers: nonEmptyStringArray(raw.modifiers),
@@ -72,7 +82,8 @@ const READERS: {
   assignment: (raw) => ({
     ...readTerms(raw),
     slugs: nonEmptyStringArray(raw.slugs),
-    work: oneOf(["audit-and-plan", "end-to-end-waves"], raw.work),
+    ...(raw.explained === true ? { explained: true } : {}),
+    purpose: text(raw.purpose),
     tracker: oneOf(["issue-tracker", "local-json", "chat-checklist"], raw.tracker),
     design: oneOf(["align-brownfield", "challenge-greenfield"], raw.design),
   }),

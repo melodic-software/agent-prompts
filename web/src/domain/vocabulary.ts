@@ -1,5 +1,6 @@
 import type { VocabDoc, VocabFlow, VocabFlowStage } from "./types.ts";
 import { LEGACY_VOCAB_SLUG_ALIASES } from "./vocabGraph.ts";
+import { splitTermGloss } from "./vocabSections.ts";
 
 export {
   buildRelatedGraph,
@@ -12,12 +13,6 @@ export {
   parseSlugListInput,
   presetMatchesDomain,
 } from "./vocabGraph.ts";
-
-const VOCAB_INLINE_FRAMING =
-  "Apply these domain terms as precision hooks—not checklists: align with existing brownfield systems and local glossaries first, apply proactively on greenfield work, and challenge established patterns when evidence proves a better alternative outweighs migration cost.";
-
-const DIAGNOSTIC_PROMPT_LEAD =
-  "Evaluate the target project against the domain vocabulary below. Identify up to three highest-impact improvements where a named concept solves a concrete gap—for each, state the problem, the change to make, and how to verify success; skip weak fits.";
 
 export function extractVocabBody(rawMd: string, headingShift = 2): string {
   const lines = rawMd.replaceAll("\r\n", "\n").split("\n");
@@ -62,45 +57,54 @@ function renderVocabBlocks(docs: readonly VocabDoc[]): string {
     .join("\n\n");
 }
 
-export function buildVocabInlineSection(docs: readonly VocabDoc[]): string {
-  if (docs.length === 0) return "";
-  return `## Domain Vocabulary\n\n${VOCAB_INLINE_FRAMING}\n\n${renderVocabBlocks(docs)}`;
-}
+const mapBullets = (content: string, write: (bullet: string, term: string) => string): string =>
+  content
+    .replaceAll("\r\n", "\n")
+    .replaceAll(/^(\s*[-*]\s+)(.+)$/gm, (_line, bullet: string, term: string) =>
+      write(bullet, term),
+    );
 
-export function buildVocabLocalFallbackSection(localDocs: readonly VocabDoc[]): string {
-  if (localDocs.length === 0) return "";
-  return `## Domain Vocabulary (Local)\n\n${VOCAB_INLINE_FRAMING}\n\n${renderVocabBlocks(localDocs)}`;
-}
+/** Only the terms. The path goes too: the file behind it holds the explanations. */
+export const withoutExplanations = (doc: VocabDoc): VocabDoc => ({
+  ...doc,
+  path: "",
+  content: mapBullets(doc.content, (bullet, term) => bullet + splitTermGloss(term).lead),
+});
 
-export function buildVocabTermSnippet(docs: readonly VocabDoc[]): string {
-  if (docs.length === 0) return "";
-  if (docs.length === 1 && docs[0]) return docs[0].content.trim();
-  return `## Domain Vocabulary\n\n${renderVocabBlocks(docs)}`;
-}
+/** Each term with a box to tick. */
+export const asChecklist = (doc: VocabDoc): VocabDoc => ({
+  ...doc,
+  content: mapBullets(doc.content, (bullet, term) => `${bullet}[ ] ${term}`),
+});
 
-export function buildVocabDiagnosticPrompt(docs: readonly VocabDoc[]): string {
-  if (docs.length === 0) return "";
-  return `${DIAGNOSTIC_PROMPT_LEAD}\n\n${buildVocabInlineSection(docs)}`;
+/** Lists as a part of a longer text. `request` says what they are for. */
+export const buildVocabSection = (docs: readonly VocabDoc[], request: string): string =>
+  ["## Domain Vocabulary", request, renderVocabBlocks(docs)].filter(Boolean).join("\n\n");
+
+/** Lists as a text of their own. */
+export function buildVocabText(docs: readonly VocabDoc[], request: string): string {
+  const [only, ...others] = docs;
+  if (!only || others.length > 0) return only ? buildVocabSection(docs, request) : "";
+  return [request, only.content.trim()].filter(Boolean).join("\n\n");
 }
 
 export function isRepoVocab(doc: VocabDoc): boolean {
   return !doc.isLocal && Boolean(doc.path);
 }
 
-export function buildVocabCompactUrls(docs: readonly VocabDoc[], baseUrl: string): string {
+/** The addresses of the lists. A list without one goes in full. */
+export function buildVocabCompactUrls(
+  docs: readonly VocabDoc[],
+  baseUrl: string,
+  request: string,
+): string {
   if (docs.length === 0) return "";
   const cleanBase = baseUrl.replace(/\/+$/, "");
-  const repoDocs = docs.filter(isRepoVocab);
-  const localDocs = docs.filter((doc) => !isRepoVocab(doc));
-  const parts: string[] = [];
-
-  if (repoDocs.length > 0) {
-    parts.push(repoDocs.map((doc) => `- Vocabulary: ${cleanBase}/${doc.path}`).join("\n"));
-  }
-  if (localDocs.length > 0) {
-    parts.push(buildVocabLocalFallbackSection(localDocs));
-  }
-  return parts.join("\n\n").trim();
+  const urls = docs.filter(isRepoVocab).map(({ path }) => `- Vocabulary: ${cleanBase}/${path}`);
+  const others = docs.filter((doc) => !isRepoVocab(doc));
+  return [request, urls.join("\n"), others.length > 0 ? buildVocabSection(others, "") : ""]
+    .filter(Boolean)
+    .join("\n\n");
 }
 
 export function resolveVocabDocs(
@@ -161,8 +165,9 @@ export function buildFlowStageBrief(options: {
   readonly flowName: string;
   readonly stage: VocabFlowStage;
   readonly docs: readonly VocabDoc[];
+  readonly request: string;
 }): string {
-  const { flowName, stage, docs } = options;
+  const { flowName, stage, docs, request } = options;
   const header = [
     `## ${flowName} — Stage ${stage.order}: ${stage.name}`,
     "",
@@ -170,8 +175,7 @@ export function buildFlowStageBrief(options: {
     `- **Specialist Roles:** ${stage.roles.join(", ")}`,
     `- **Exit Gate:** ${stage.exitGate}`,
   ].join("\n");
-  const vocabBlock = buildVocabInlineSection(docs);
-  return vocabBlock ? `${header}\n\n${vocabBlock}` : header;
+  return docs.length > 0 ? `${header}\n\n${buildVocabSection(docs, request)}` : header;
 }
 
 function countUtf8Bytes(text: string): number {

@@ -1,7 +1,9 @@
+import { PURPOSES } from "../config.ts";
 import type { AppRoute } from "../domain/addresses.ts";
 import { canBeShared } from "../domain/addresses.ts";
-import type { CopyRequest, ListFormat, ListsChoice } from "../domain/copyChoice.ts";
+import type { ListsChoice, TermsChoice } from "../domain/copyChoice.ts";
 import type { TickedTerms } from "../domain/types.ts";
+import type { ListFormat } from "../domain/vocabForm.ts";
 import type { App } from "../frame/AppContext.tsx";
 import type { CopyAs } from "../frame/CopyAsMenu.tsx";
 
@@ -27,45 +29,44 @@ export function listsThatAreOn({ lists }: App): ChosenLists {
   return ticked.length > 0 ? { slugs: lists.on, terms } : { slugs: lists.on };
 }
 
-interface OtherForms {
-  readonly plain: CopyRequest;
-  readonly checklist: CopyRequest;
-}
+const OTHER_PURPOSES = PURPOSES.purposes.filter(({ id }) => id !== PURPOSES.default);
 
-/** The rare forms of one or more lists. The main Copy takes the terms with their explanations. */
+/** The rare forms of one or more lists. The main Copy takes the terms without explanations, to discuss them. */
 export function otherListCopies(
   app: App,
   chosen: ChosenLists,
   route: AppRoute,
-  forms: OtherForms = {
-    plain: chooseLists(chosen, "plain"),
-    checklist: chooseLists(chosen, "checklist"),
-  },
+  main: ListsChoice | TermsChoice = chooseLists(chosen),
 ): readonly CopyAs[] {
   return [
+    ...OTHER_PURPOSES.map(({ id, label, about }) => ({
+      label,
+      about,
+      request: { ...main, purpose: id },
+    })),
     {
       label: "Assignment…",
-      about: "The agent checks your project against these terms, and plans or does the work.",
+      about: "For a larger project: the agent keeps a list of work, and you choose how.",
       run: () => app.openWindow({ kind: "assignment", ...chosen }),
     },
     {
-      label: "Review of the last answer",
-      about: "Asks the agent to check its work with these terms.",
-      request: chooseLists(chosen, "diagnostic"),
+      label: "With explanations",
+      about: "For terms that the agent may not know, such as your own.",
+      request: { ...main, explained: true },
     },
     {
-      label: "Terms without explanations",
-      about: "Only the names.",
-      request: forms.plain,
+      label: "Only the terms",
+      about: "Without words to the agent.",
+      request: { ...main, purpose: null },
     },
     {
       label: "Checklist",
       about: "Each term with a box to tick.",
-      request: forms.checklist,
+      request: { ...main, format: "checklist" },
     },
     {
       label: "Addresses",
-      about: "The agent loads the lists; it needs internet.",
+      about: "The agent loads the lists with their explanations; it needs internet.",
       request: chooseLists(chosen, "urls"),
     },
     ...(canBeShared(route)

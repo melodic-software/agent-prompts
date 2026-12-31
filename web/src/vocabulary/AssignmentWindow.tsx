@@ -1,6 +1,7 @@
 import { useState } from "react";
 
 import type { AssignmentChoice } from "../domain/copyChoice.ts";
+import { ASSIGNMENT_PURPOSES, findAssignmentPurpose } from "../domain/purposes.ts";
 import type { TickedTerms } from "../domain/types.ts";
 import { resolveVocabDocs } from "../domain/vocabulary.ts";
 import { useApp } from "../frame/AppContext.tsx";
@@ -32,8 +33,8 @@ function Question<T extends string>({ question, value, answers, onChange }: Ques
   );
 }
 
-const FIRST: Pick<AssignmentChoice, "work" | "tracker" | "design"> = {
-  work: "audit-and-plan",
+const FIRST: Pick<AssignmentChoice, "purpose" | "tracker" | "design"> = {
+  purpose: findAssignmentPurpose(undefined).id,
   tracker: "issue-tracker",
   design: "align-brownfield",
 };
@@ -71,12 +72,9 @@ export function AssignmentWindow({ slugs, terms }: AssignmentWindowProps) {
         </p>
         <Question
           question="What should the agent do?"
-          value={answers.work}
-          answers={[
-            ["audit-and-plan", "Check the project and make a plan"],
-            ["end-to-end-waves", "Check, plan and do the work"],
-          ]}
-          onChange={(work) => patch({ work })}
+          value={answers.purpose}
+          answers={ASSIGNMENT_PURPOSES.map(({ id, label, about }) => [id, `${label}: ${about}`])}
+          onChange={(purpose) => patch({ purpose })}
         />
         <Question
           question="Where does it keep the list of work?"

@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useMemo, useState, useSyncExternalStore } from "react";
 
+import type { LearningService } from "../config.ts";
 import {
   type BuiltPromptCopy,
   buildCopy,
@@ -25,6 +26,7 @@ interface Options {
   readonly item: PromptItem;
   readonly profile: Profile;
   readonly page: number;
+  readonly learning: LearningService | null;
   readonly say: SayFn;
   readonly onCopied: () => void;
 }
@@ -62,7 +64,7 @@ interface LastCopy extends CopyStatus {
 /** The one way into the clipboard: it builds the text, copies it, says what was taken and remembers it. */
 export function useCopies(options: Options) {
   const { manifest, session, prompts, profiles, vocabs, item, profile, page, say } = options;
-  const { onCopied } = options;
+  const { onCopied, learning } = options;
   const { store, work } = session;
   const [copyStore] = useState(createCopyStore);
   useEffect(() => copyStore.connect(), [copyStore]);
@@ -80,8 +82,9 @@ export function useCopies(options: Options) {
       profiles,
       vocabs,
       ownRules: work.temporaryRules,
+      learning,
     }),
-    [manifest, prompts, profiles, vocabs, work.temporaryRules],
+    [manifest, prompts, profiles, vocabs, work.temporaryRules, learning],
   );
   const { activeProfileId, overridesOn, promptSettings, attachedVocabs, tickedTerms } = work;
   const { paramValues, cardSlugs, ownRulesOn } = work;

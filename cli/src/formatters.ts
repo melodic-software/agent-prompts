@@ -3,9 +3,9 @@ import type {
   AssembledPrompt,
   PromptCard,
   PromptItem,
-  VocabCopyMode,
   VocabDoc,
 } from "../../web/src/domain/types.ts";
+import type { ListFormat } from "../../web/src/domain/vocabForm.ts";
 import { COLUMN_GAP, JSON_INDENT } from "./constants.ts";
 
 function formatJson(payload: unknown): string {
@@ -150,7 +150,7 @@ export function formatCardsOutput(
 }
 
 export function formatVocabOutput(
-  format: VocabCopyMode,
+  format: ListFormat,
   docs: readonly VocabDoc[],
   text: string,
   json: boolean,

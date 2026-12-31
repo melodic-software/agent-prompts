@@ -7,10 +7,12 @@ import {
   DEFAULT_LIST_KIND,
   DEFAULT_REF_PIN,
   DEFAULT_VOCAB_FORMAT,
+  DEFAULT_VOCAB_PURPOSE,
   FLAGS,
   LIST_KINDS,
   REF_PINS,
   VOCAB_FORMATS,
+  VOCAB_PURPOSES,
 } from "./constants.ts";
 
 const LIFECYCLE_STAGES_TEXT = LIFECYCLE_STAGE_SPECS.map((spec) => spec.id).join("|");
@@ -74,6 +76,7 @@ function buildComposeHelp(): string {
     `  ${FLAGS.CONTEXT} <mode>        Context loading (${CONTEXT_LOADING_MODES.join("|")})`,
     `  ${FLAGS.STAGE} <stage>         Lifecycle stage (${LIFECYCLE_STAGES_TEXT})`,
     `  ${FLAGS.VOCAB} <slug1,slug2>   Attach vocabulary slice(s) (repeatable)`,
+    `  ${FLAGS.EXPLAINED}             Add the explanations of the vocabulary terms`,
     `  ${FLAGS.VOICE_STE}             Append the ste-voice card (Simplified Technical English)`,
     `  ${FLAGS.NO_WRAPPER}            Disable operating rules wrapper`,
     `  ${FLAGS.PROFILE_URL} <url>     Attach profile override URL`,
@@ -104,10 +107,12 @@ function buildVocabHelp(): string {
   return [
     `Usage: ${CLI_NAME} vocab <slug...> [options]`,
     "",
-    "Render one or more vocabulary slices as terms, a diagnostic prompt, or raw URLs.",
+    "Render one or more vocabulary slices as terms, a checklist, or raw URLs.",
     "",
     "Options:",
     `  ${FLAGS.FORMAT} <mode>     Output format (${VOCAB_FORMATS.join("|")}; default: ${DEFAULT_VOCAB_FORMAT})`,
+    `  ${FLAGS.PURPOSE} <id>      What the agent should do with the terms (${VOCAB_PURPOSES.join("|")}; default: ${DEFAULT_VOCAB_PURPOSE})`,
+    `  ${FLAGS.EXPLAINED}         Add the explanations of the terms`,
     `  ${FLAGS.REF} <pin>         Raw URL ref pin for urls format (${REF_PINS.join("|")}; default: ${DEFAULT_REF_PIN})`,
     `  ${FLAGS.JSON}              Emit structured JSON output`,
     `  ${FLAGS.REPO} <path>       Path to an agent-prompts repository checkout`,

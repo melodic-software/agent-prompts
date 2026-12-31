@@ -1,4 +1,3 @@
-import type { ListFormat } from "./copyChoice.ts";
 import type { OutputMode } from "./types.ts";
 
 type Option<T extends string> = readonly [value: T, label: string];
@@ -15,14 +14,6 @@ export const FORMAT_OPTIONS: readonly Option<OutputMode>[] = [
   ["inline", FORMAT_LABELS.inline],
   ["task-only", FORMAT_LABELS["task-only"]],
 ];
-
-export const LIST_FORMAT_LABELS: Readonly<Record<ListFormat, string>> = {
-  terms: "with explanations",
-  plain: "without explanations",
-  checklist: "as a checklist",
-  diagnostic: "for a review of the last answer",
-  urls: "as addresses",
-};
 
 /** The formats that give different texts. `chosen` is the one offered whose text the setting gives. */
 export function offerFormats(
