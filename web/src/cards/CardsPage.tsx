@@ -1,0 +1,42 @@
+import { CardGrid } from "../controls/CardGrid.tsx";
+import { YourRulesRow } from "../controls/YourRulesRow.tsx";
+import type { AppRoute } from "../domain/addresses.ts";
+import { useApp } from "../frame/AppContext.tsx";
+import { Bar } from "../frame/Bar.tsx";
+import { PageHead } from "../frame/PageHead.tsx";
+
+type CardsRoute = Extract<AppRoute, { readonly kind: "cards" }>;
+
+export function CardsPage({ route }: { readonly route: CardsRoute }) {
+  const { cards, lists, copyLink } = useApp();
+  const hasCards = cards.selectedSlugs.length > 0;
+  const isOn = hasCards || lists.on.length > 0;
+  return (
+    <>
+      <PageHead
+        title="Cards"
+        lead="Short rules for a session. Copy one into a running session, or switch cards on: they then go with every prompt that you copy."
+      />
+      <div className="cards-rules">
+        <YourRulesRow withCopy={true} />
+      </div>
+      <CardGrid withCopy={true} openCard={route.card ?? null} />
+      <Bar
+        name={isOn ? "Without a prompt" : null}
+        request={isOn ? { from: "extras", take: ["lists", "cards", "own-rules"] } : null}
+        label="Copy without prompt"
+        copyAs={
+          hasCards
+            ? [
+                {
+                  label: "Link to these cards",
+                  about: "Not your rules.",
+                  run: () => copyLink({ kind: "cards" }),
+                },
+              ]
+            : []
+        }
+      />
+    </>
+  );
+}

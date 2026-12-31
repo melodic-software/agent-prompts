@@ -1,0 +1,80 @@
+@media (width >= 1200px) {
+  .page[data-tab="cards"] .page-head {
+    grid-template-columns: auto minmax(0, 1fr);
+  }
+
+  .page[data-tab="cards"] .page-lead {
+    grid-column: 2;
+    max-width: none;
+  }
+}
+
+.cards-rules {
+  margin: var(--space-2) 0 var(--space-3);
+  padding-bottom: var(--space-2);
+  border-bottom: 1px solid var(--line);
+}
+
+.reading-page > .page-actions {
+  float: right;
+  padding-left: var(--space-4);
+}
+
+.your-rules-page {
+  display: flex;
+  flex-direction: column;
+  max-width: 100ch;
+  height: calc(100dvh - var(--header-height) - 20px - var(--bar-height) - var(--space-4));
+}
+
+.your-rules-page > textarea {
+  flex: 1;
+  min-height: 220px;
+  resize: none;
+  field-sizing: fixed;
+  font-family: var(--mono);
+  font-size: var(--text-s);
+  line-height: 1.3125rem;
+}
+
+.your-rules-state {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0 var(--space-4);
+  min-height: 28px;
+  margin: var(--space-2) 0;
+}
+
+.your-rules-state > :first-child {
+  margin-right: auto;
+}
+
+.your-rules-page > .page-note {
+  margin-bottom: var(--space-2);
+}
+
+.menu.earlier-texts {
+  inset: auto;
+  margin: 0;
+  position-area: block-end span-inline-start;
+}
+
+.earlier-texts li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-6);
+  min-height: 36px;
+  padding-inline: var(--space-3);
+}
+
+@media (width < 860px) {
+  .your-rules-page {
+    height: auto;
+  }
+
+  .your-rules-page > textarea {
+    min-height: max(220px, 100dvh - 420px);
+  }
+}
