@@ -19,7 +19,6 @@ export function StatusWords({ request }: BarStatusProps) {
   );
 }
 
-/** The step that can be taken back. It stays behind the message of a later copy, with its own words. */
 export function UndoButton({ isShort = false }: { readonly isShort?: boolean }) {
   const { undoOffer } = useApp();
   return undoOffer ? <Undo offer={undoOffer} isShort={isShort} /> : null;
@@ -64,7 +63,6 @@ function Undo({ offer: { label, isNewest }, isShort }: UndoProps) {
   );
 }
 
-/** The second line of the bar: the newest message and what can be done about it. */
 export function BarStatus({ request }: BarStatusProps) {
   const { copies, describeStatus, openWindow } = useApp();
   const { canCopyAgain } = describeStatus(request);

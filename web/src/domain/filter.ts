@@ -11,21 +11,18 @@ export function foldSearchText(value: string): string {
     .toLowerCase();
 }
 
-/** The words of a text as every search compares them: without case, accents or punctuation. */
 export function searchWords(text: string): string[] {
   return foldSearchText(text)
     .split(/[^\p{L}\p{N}\p{M}]+/u)
     .filter(Boolean);
 }
 
-/** Words with a space before each, so that " aud" is found only where a word begins. */
 export function searchKey(words: readonly string[]): string {
   return words.map((word) => ` ${word}`).join("");
 }
 
 export const NAME_MATCH = { exact: 0, begins: 1, words: 2, contains: 3, none: 4 } as const;
 
-/** How well a name fits what was typed; smaller is better. The one ranking of all searches. */
 export function rankName(nameKey: string, words: readonly string[]): number {
   if (words.length === 0) return NAME_MATCH.none;
   const typed = searchKey(words);

@@ -9,7 +9,6 @@ interface SectionRailProps {
   readonly toHref: (id: string) => string;
 }
 
-/** The sections beside a text. Only the one that is being read shows what is inside it. */
 export function SectionRail({ sections, toHref }: SectionRailProps) {
   const ref = useRef<HTMLElement>(null);
   const inView = useSectionInView(idsOf(sections));

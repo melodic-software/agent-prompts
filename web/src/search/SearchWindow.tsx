@@ -189,7 +189,6 @@ function moveFocus(box: HTMLElement, step: number): void {
   else rows[Math.min(next, rows.length - 1)]?.focus();
 }
 
-/** One window for everything that can be opened or copied. */
 export function SearchWindow({ query: asked = "" }: { readonly query?: string | undefined }) {
   const { closeWindow, copies, announcement } = useApp();
   const [query, setQuery] = useState(asked);

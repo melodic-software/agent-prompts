@@ -11,7 +11,6 @@ interface HitGroupProps {
   readonly children: ReactNode;
 }
 
-/** Results of one kind under the pale head of that kind. */
 export function HitGroup({ look, title, count, tools, children }: HitGroupProps) {
   return (
     <section className="hit-group" data-hue={look.hue}>

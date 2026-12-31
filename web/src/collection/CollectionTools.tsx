@@ -61,7 +61,6 @@ interface CollectionToolsProps<T> {
   readonly countRef: RefObject<HTMLParagraphElement | null>;
 }
 
-/** The line above a collection: search, filters, order, groups, and how much of it is shown. */
 export function CollectionTools<T>({ collection, countRef }: CollectionToolsProps<T>) {
   const { noun, asked, view, result, isNarrowedHere, change } = collection;
   const { offers, filters } = result;

@@ -31,7 +31,6 @@ interface CardGridProps {
   readonly openCard?: string | null;
 }
 
-/** The cards in fixed groups, A to Z in each. Nothing moves when a card is switched on or opened. */
 export function CardGrid({ withCopy, openCard = null }: CardGridProps) {
   const { cards } = useApp();
   const Heading = withCopy ? "h2" : "h3";

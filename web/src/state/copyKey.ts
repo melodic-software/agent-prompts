@@ -16,7 +16,6 @@ function findReachable<T extends Element>(front: ParentNode, selector: string): 
   );
 }
 
-/** What the copy key stands for: the row of a prompt with the focus or the mark, else the main Copy in front. */
 export function findCopyTarget(): CopyTarget | null {
   const front = findFront();
   const slug =

@@ -3,7 +3,6 @@ import { Icon } from "../look/Icon.tsx";
 import { useApp } from "./AppContext.tsx";
 import { changeAndFocus, MAIN_COPY, PAGE_TITLE } from "./focus.ts";
 
-/** A state that needs an answer, directly above the bar until it is settled. */
 export function BarNotice() {
   const app = useApp();
   const { notice, cards, handleExportJson, retrySave, exportUnreadable } = app;

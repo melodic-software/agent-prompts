@@ -1,4 +1,3 @@
-/** One family: 24 grid, round ends, two tones. "fill" gets a light second tone, "line" is only drawn. */
 export const PATHS = {
   prompt: [
     "M4 4h16a1.5 1.5 0 0 1 1.5 1.5v13A1.5 1.5 0 0 1 20 20H4a1.5 1.5 0 0 1-1.5-1.5v-13A1.5 1.5 0 0 1 4 4Z",

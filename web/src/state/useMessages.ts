@@ -8,15 +8,12 @@ export interface Message {
   readonly id: number;
   readonly text: string;
   readonly tone: MessageTone;
-  /** The control that was pressed says it itself. */
   readonly isQuiet: boolean;
-  /** The step that the message tells of. */
   readonly stepId: number | null;
 }
 
 export type SayFn = (text: string, tone?: MessageTone) => void;
 
-/** The newest message of the page. A copy ends it, because the copy is then the newest thing to say. */
 export function useMessages() {
   const [message, setMessage] = useState<Message | null>(null);
   const show = useCallback((next: Omit<Message, "id">) => {
@@ -30,7 +27,6 @@ export function useMessages() {
   return { message, show, say, clear };
 }
 
-/** Says each new step, whoever made it. */
 export function useStepMessages(
   { undoOffer }: Pick<Session, "undoOffer">,
   show: ReturnType<typeof useMessages>["show"],

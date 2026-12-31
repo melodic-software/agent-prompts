@@ -8,7 +8,6 @@ interface CopyButtonProps {
   readonly isMain?: boolean;
 }
 
-/** Copies one thing and nothing else, whatever is switched on. The check mark stays until another copy. */
 export function CopyButton({ name, request, isMain = false }: CopyButtonProps) {
   const { copy, status } = useApp().copies;
   const isLast =

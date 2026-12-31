@@ -3,7 +3,6 @@ import type { CardStage } from "../taxonomy.ts";
 export type { CardStage };
 export type DeliveryMode = "ask-before-merge" | "end-to-end" | "ask-before-commit" | "read-only";
 
-/** "prompt-default" lets each prompt decide, as shipped; a delivery mode holds for all prompts. */
 export type ProfileDelivery = DeliveryMode | "prompt-default";
 export type DeliverySource =
   "session override" | "task parameter" | "task output mode" | "task default" | "profile default";
@@ -216,7 +215,6 @@ export interface Profile {
   readonly builtin?: boolean;
   readonly optInDeploy?: boolean;
   readonly deliveryMode: ProfileDelivery;
-  /** Set by builds that know "prompt-default"; without it, ask-before-merge of Universal was never a choice. */
   readonly deliveryRevision?: 2;
   readonly contextLoading: ContextLoading;
   readonly defaultScope: string;
@@ -230,7 +228,6 @@ export interface Profile {
   readonly body: string;
 }
 
-/** What a person sets on the page of one prompt instead of what the profile says. */
 export interface PromptSettings {
   readonly wrapperOn: boolean | null;
   readonly lifecycleStage: LifecycleStage | null;
@@ -247,13 +244,10 @@ export interface SessionOverrides extends PromptSettings {
   readonly vocabs: readonly string[] | null;
 }
 
-/** What an agent may do, decided once for the delivery mode and the prompt's own OUTPUT_MODE. */
 export interface Permission {
   readonly deliveryMode: DeliveryMode;
   readonly deliverySource: DeliverySource;
-  /** The OUTPUT_MODE in the text; null for a prompt without one. */
   readonly taskOutputMode: string | null;
-  /** The field that holds the other one back because it is stricter. */
   readonly heldBackBy: "OUTPUT_MODE" | "DELIVERY_MODE" | null;
 }
 
@@ -310,25 +304,19 @@ export interface DocLinkTarget {
   readonly id: string;
 }
 
-/** What belongs to one browser tab: it survives a reload there, and a new tab starts without it. */
 export interface TabState {
   readonly cardSlugs: readonly string[];
-  /** The ids of the ticked terms by the slug of their list. */
   readonly tickedTerms: TickedTerms;
   readonly promptSettings: Readonly<Record<string, PromptSettings>>;
-  /** The lists that are on; null while the profile decides. */
   readonly attachedVocabs: readonly string[] | null;
   readonly paramValues: ParamValuesMap;
-  /** The values as they were when their prompt was last copied. */
   readonly copiedValues: ParamValuesMap;
   readonly ownRulesOn: boolean;
-  /** The kinds of project that were chosen for a flow, by the id of the flow. */
   readonly flowModifiers: Readonly<Record<string, readonly string[]>>;
   readonly textPanelOpen: boolean;
   readonly drafts: Readonly<Record<string, Readonly<Record<string, unknown>>>>;
 }
 
-/** Saved for new tabs, but another tab never changes them in this one. */
 export type TabChoice = "selectedSlug" | "activeProfileId" | "overridesOn" | "orgOptInEnabled";
 
 export type Work = PersistedState & TabState;

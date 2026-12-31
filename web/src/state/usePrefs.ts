@@ -11,7 +11,6 @@ import {
 import { applyDocumentTheme, loadPrefs, type Prefs, savePrefs } from "./storage.ts";
 import type { SayFn } from "./useMessages.ts";
 
-/** How the page looks and answers. A choice is applied and saved at once. */
 export function usePrefs(say: SayFn) {
   const [prefs, setPrefs] = useState(loadPrefs);
   const { themeMode } = prefs;

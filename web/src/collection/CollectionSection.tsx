@@ -62,7 +62,6 @@ interface CollectionSectionProps<T> {
   readonly children: ReactNode;
 }
 
-/** A page that shows a collection: its head with the line of tools, its groups, and the way to other pages. */
 export function CollectionSection<T>({ collection, head, children }: CollectionSectionProps<T>) {
   const { noun, view, result, change } = collection;
   const countRef = useRef<HTMLParagraphElement>(null);

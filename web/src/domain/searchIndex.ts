@@ -11,7 +11,6 @@ import type {
 } from "./types.ts";
 import { parseVocabSections } from "./vocabSections.ts";
 
-/** The kinds of results, in the order in which equal matches are listed. */
 export const SEARCH_KINDS = [
   "prompt",
   "card",
@@ -35,14 +34,10 @@ export interface SearchSection {
 
 export interface SearchItem {
   readonly kind: SearchKind;
-  /** The id by which the page opens the item; for a section, the slug of its vocabulary list. */
   readonly id: string;
   readonly name: string;
-  /** Where the item belongs: category, stage, group, domain, or the list of a section. */
   readonly context: string;
-  /** Made by the person and stored in this browser. */
   readonly own: boolean;
-  /** Set only for the kind "section". */
   readonly section: SearchSection | null;
 }
 
@@ -54,9 +49,7 @@ export interface SearchBlock {
 export interface IndexedItem extends SearchItem {
   readonly nameKey: string;
   readonly otherNameKeys: readonly string[];
-  /** The other names, then every paragraph, list item and table cell. */
   readonly blocks: readonly SearchBlock[];
-  /** One line for the name, then one line for each block. */
   readonly textKey: string;
 }
 
@@ -261,7 +254,6 @@ function indexFlow(flow: VocabFlow): IndexedItem {
 const titlesBySlug = (docs: readonly VocabDoc[]): ReadonlyMap<string, string> =>
   new Map(docs.map((doc) => [doc.slug, doc.title]));
 
-/** Everything that comes with the page. Build it once: the manifest does not change. */
 export function indexLibrary(manifest: Manifest): SearchIndex {
   const vocabTitles = titlesBySlug(manifest.vocabularies);
   const domainTitles = new Map(manifest.vocabDomains.map((domain) => [domain.slug, domain.title]));
@@ -306,7 +298,6 @@ export function indexLibrary(manifest: Manifest): SearchIndex {
 
 type OwnPages = Pick<OwnItems, "localPrompts" | "localVocabs" | "customVocabPresets">;
 
-/** What the person made that has a page of its own. */
 export function indexOwnPages(own: OwnPages, manifest: Manifest): SearchIndex {
   const vocabTitles = titlesBySlug([...manifest.vocabularies, ...own.localVocabs]);
   return [
@@ -316,7 +307,6 @@ export function indexOwnPages(own: OwnPages, manifest: Manifest): SearchIndex {
   ];
 }
 
-/** Everything the person made. Cheap to build again after each change. */
 export function indexOwnItems(own: OwnItems, manifest: Manifest): SearchIndex {
   return [
     ...indexOwnPages(own, manifest),
@@ -340,7 +330,6 @@ export function indexOwnItems(own: OwnItems, manifest: Manifest): SearchIndex {
   ];
 }
 
-/** The settings of the page; the interface names them, because it also opens them. */
 export function indexSettings(settings: readonly SearchSetting[]): SearchIndex {
   return settings.map(({ id, name, otherNames }) =>
     indexItem({ kind: "setting", id, name, otherNames }),

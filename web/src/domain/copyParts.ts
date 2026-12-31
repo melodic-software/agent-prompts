@@ -17,16 +17,13 @@ interface NamedItem {
 }
 
 export interface ListItem extends NamedItem {
-  /** How many of its terms go along; null: the whole list. */
   readonly terms: number | null;
 }
 
-/** One thing that a copied text holds, or that it leaves out although a person could expect it. */
 export type CopyPart =
   | { readonly kind: "prompt"; readonly title: string | null }
   | {
       readonly kind: "permission";
-      /** null: the text has no delivery mode, as in the task text of most prompts. */
       readonly mode: DeliveryMode | null;
       readonly outputMode: string | null;
     }
@@ -48,13 +45,11 @@ export type CopyPart =
 
 const capitalize = (word: string): string => word.charAt(0).toUpperCase() + word.slice(1);
 
-/** The name of a value or a code as a person reads it: MAX_PAGE_SIZE is "Max page size". */
 export const readableName = (code: string): string =>
   capitalize(code.toLowerCase().replaceAll(/[_-]+/g, " ").trim());
 
 const readableAgent = (slug: string): string => slug.split("-").map(capitalize).join(" ");
 
-/** A new setting without words here does not compile. null: another part names it. */
 export const SETTING_WORDS: Readonly<
   Record<keyof PromptSettings, ((settings: EffectiveSettings) => string) | null>
 > = {
@@ -111,7 +106,6 @@ function describePermissionPart(mode: DeliveryMode | null, outputMode: string | 
 
 type PartOf<Kind extends CopyPart["kind"]> = Extract<CopyPart, { readonly kind: Kind }>;
 
-/** What there is for each kind of part; a new kind without an entry does not compile. */
 export type ForEachPart<Result, Options extends readonly unknown[] = []> = {
   readonly [Kind in CopyPart["kind"]]: (part: PartOf<Kind>, ...options: Options) => Result;
 };
@@ -149,7 +143,6 @@ const WORDS: ForEachPart<string, [short: boolean]> = {
   },
 };
 
-/** The words of one part. `short` counts what it would otherwise name. */
 export const describePart = (part: CopyPart, short = false): string =>
   (WORDS[part.kind] as (part: CopyPart, short: boolean) => string)(part, short);
 
@@ -171,7 +164,6 @@ function describeSingle(parts: readonly CopyPart[]): string | null {
   return isSingle && !counts ? describePart(only) : null;
 }
 
-/** What a copy holds, in one sentence without its full stop. */
 export function describeParts(parts: readonly CopyPart[], short = false): string {
   const single = describeSingle(parts);
   if (single) {
@@ -184,7 +176,6 @@ export function describeParts(parts: readonly CopyPart[], short = false): string
   return [...(withoutPrompt ? ["Without a prompt"] : []), ...words].join(", ");
 }
 
-/** The missing values of a copy, or null when it holds all of them. */
 export function findMissing(parts: readonly CopyPart[]): string | null {
   const missing = parts.find((part) => part.kind === "missing");
   return missing ? describeMissing(missing.names) : null;

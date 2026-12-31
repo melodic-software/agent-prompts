@@ -14,7 +14,6 @@ interface PageHeadProps {
 
 const at = (name: "--i" | "--n", value: number) => ({ [name]: value }) as CSSProperties;
 
-/** The top of a page with the layers around it. The title takes the focus after each change of the page. */
 export function PageHead({ title, lead, actions }: PageHeadProps) {
   const { look, path } = placeOf(useApp().route);
   return (

@@ -2,7 +2,6 @@ const SOLID_LIGHTNESS = 0.52;
 const TINT_LIGHTNESS = 0.868;
 const TINT_FACTOR = 1.55;
 
-/** OKLCH to linear sRGB (Ottosson 2020). A value outside 0 to 1 cannot be shown. */
 export function toLinear(lightness: number, chroma: number, hue: number): readonly number[] {
   const angle = (hue * Math.PI) / 180;
   const a = chroma * Math.cos(angle);
@@ -30,9 +29,7 @@ function mostChroma(lightness: number, hue: number): number {
 
 export interface Tone {
   readonly hue: number;
-  /** Chroma of tints. */
   readonly tint: number;
-  /** Chroma of strong color. */
   readonly strong: number;
 }
 
@@ -47,13 +44,11 @@ export function toneOf(hue: number): Tone {
 
 const turn = (degrees: number) => ((degrees % 360) + 360) % 360;
 
-/** The hue in the middle of the shorter way between two others. */
 export function between(a: number, b: number): number {
   const way = turn(b - a);
   return turn(a + (way > 180 ? way - 360 : way) / 2);
 }
 
-/** The middle of the widest free space inside the stretch that these hues cover; what they have stays as it is. */
 export function freeHue(taken: readonly number[]): number | undefined {
   const round = [...new Set(taken.map(turn))].sort((a, b) => a - b);
   const gaps = round.map((from, i) => {

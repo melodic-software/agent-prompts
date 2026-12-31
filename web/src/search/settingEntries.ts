@@ -8,7 +8,6 @@ interface SettingEntry extends SearchSetting {
 
 const openSettings = ({ openWindow }: App): void => openWindow({ kind: "settings" });
 
-/** The settings and small acts that Search finds by name. */
 export const SETTING_ENTRIES: readonly SettingEntry[] = [
   { id: "theme", name: "Theme", otherNames: ["dark", "light", "appearance"], open: openSettings },
   {

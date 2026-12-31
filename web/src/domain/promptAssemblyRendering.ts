@@ -15,7 +15,6 @@ export function savedParamValue(
   return saved;
 }
 
-/** The value of a parameter as it stands in the text, where the settings decide some of them. */
 export function getEffectiveParamValue(
   item: PromptItem,
   name: string,

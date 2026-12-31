@@ -17,7 +17,6 @@ interface DialogProps {
 
 const FIRST_FIELD = ".window-body :is(input, textarea, select):enabled";
 
-/** A native window: Esc, Close and a press beside it close it, and the focus goes back to where it was. */
 export function Dialog(props: DialogProps) {
   const { title, main, onClose, onKeyDown, more, hasOwnHead = false, name = "", sign } = props;
   const ref = useRef<HTMLDialogElement>(null);

@@ -60,15 +60,12 @@ export interface WorkStore {
   readonly getSnapshot: () => WorkSnapshot;
   readonly subscribe: (listener: () => void) => () => void;
   readonly set: <Key extends keyof Work>(key: Key, next: Setter<Key>) => void;
-  /** Runs `run` as one step that Undo takes back as a whole. False when it changed nothing. */
   readonly step: (label: string, run: () => void, options?: StepOptions) => boolean;
-  /** Takes the last step back and returns its label. */
   readonly undo: () => string | null;
   readonly dismissUndo: () => void;
   readonly settleRules: () => void;
   readonly retrySave: () => void;
   readonly connect: () => () => void;
-  /** The prompts for which a reload ended the permission to merge without asking. */
   readonly endedEndToEnd: readonly string[];
 }
 
@@ -103,10 +100,6 @@ function pick(work: Work, keys: readonly (keyof Work)[]): Partial<Work> {
 const describeRulesLoss = (before: string): string =>
   `Removed most of your rules (${pluralizeLines(countLines(before))} before)`;
 
-/**
- * The one place for everything the person set up or saved. What is saved is shared by all browser tabs: each write
- * starts from what is stored at that moment and changes only its own part.
- */
 export function createWorkStore(): WorkStore {
   let unreadable = "";
   let stored: PersistedState = loadPersistedState((message) => {

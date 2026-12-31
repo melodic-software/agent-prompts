@@ -8,7 +8,6 @@ import { manifest } from "../library.ts";
 const findList = (lists: readonly VocabDoc[], slug: string): VocabDoc | undefined =>
   lists.find((doc) => doc.slug === slug);
 
-/** The page of a hit, at the passage that was found. Null for what stands in Settings. */
 export function routeOf(
   { item, passages }: SearchHit,
   lists: readonly VocabDoc[],
@@ -75,7 +74,6 @@ interface OwnThings {
   readonly allVocabPresets: readonly { readonly id: string; readonly slugs: readonly string[] }[];
 }
 
-/** What Copy on a hit takes: this one thing. A prompt takes the cards, lists and rules that are on with it. */
 export function copyOf({ item }: SearchHit, own: OwnThings): CopyRequest | null {
   const { kind, id, section } = item;
   switch (kind) {

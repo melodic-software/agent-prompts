@@ -19,7 +19,6 @@ function recognize(text: string): string {
   return shown.map((line) => line.replace(/^(#{1,6}|[-*])\s+/, "")).join(" · ");
 }
 
-/** The person's standing rules in one box: beside the permission of a prompt and in the head of Cards. */
 export function YourRulesRow({ withCopy }: { readonly withCopy: boolean }) {
   const { temporaryRules, ownRules } = useApp().cards;
   const id = useId();

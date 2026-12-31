@@ -28,7 +28,6 @@ type PermissionButtonsProps = {
     }
 );
 
-/** What the agent may do, as one row of segments in the order of freedom. No arrow key and no letter changes it. */
 export function PermissionButtons(props: PermissionButtonsProps) {
   const { value, allowed, note } = props;
   const isAllowed = (mode: DeliveryMode) => !allowed || allowed.includes(mode);

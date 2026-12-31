@@ -1,6 +1,5 @@
 import { type BacklogMode, type LearningService, PURPOSES, type Purpose } from "../config.ts";
 
-/** The purpose with this id. Without an id, or for one that is gone, it is the default: to discuss. */
 export function findPurpose(id: string = PURPOSES.default): Purpose {
   const found =
     PURPOSES.purposes.find((purpose) => purpose.id === id) ??
@@ -13,7 +12,6 @@ interface AssignmentPurpose extends Purpose {
   readonly backlog: BacklogMode;
 }
 
-/** The purposes that an assignment can have. The first one is its default. */
 export const ASSIGNMENT_PURPOSES: readonly AssignmentPurpose[] = PURPOSES.purposes.filter(
   (purpose): purpose is AssignmentPurpose => purpose.backlog !== undefined,
 );
@@ -32,9 +30,5 @@ function askForLinks({ ask, pictures }: LearningService): string {
   return `${request} (${PURPOSES.pictures.replace("{pictures}", () => asPattern(pictures))})`;
 }
 
-/**
- * What stands before the terms: what the agent should do with them, how it should read them, and, with a service for
- * search links, that a person gets explanations from there.
- */
 export const writeRequest = (task: string, learning: LearningService | null = null): string =>
   [task, PURPOSES.sense, ...(learning ? [askForLinks(learning)] : [])].filter(Boolean).join(" ");

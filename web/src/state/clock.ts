@@ -6,6 +6,5 @@ export const clockTime = (at: number): string =>
 export const dayOf = (at: number): string =>
   new Date(at).toLocaleDateString("en-GB", { day: "numeric", month: "short" });
 
-/** "14:32" for today, else "30 Dec 18:02". */
 export const describeMoment = (at: number, now = Date.now()): string =>
   isSameDay(new Date(at), new Date(now)) ? clockTime(at) : `${dayOf(at)} ${clockTime(at)}`;

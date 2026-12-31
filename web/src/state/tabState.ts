@@ -54,7 +54,6 @@ export function readSettings(value: unknown): PromptSettings {
   };
 }
 
-/** The prompts for which a person chose here that the agent may merge without asking. */
 export function listEndToEnd({ promptSettings, paramValues }: TabState): readonly string[] {
   const slugs = [...Object.keys(promptSettings), ...Object.keys(paramValues)];
   return [...new Set(slugs)].filter(
@@ -64,7 +63,6 @@ export function listEndToEnd({ promptSettings, paramValues }: TabState): readonl
   );
 }
 
-/** The highest permission holds for the page it was chosen on: it does not come back after a reload. */
 export function withoutEndToEnd<T extends Partial<TabState>>(state: T): T {
   const { promptSettings = {}, paramValues = {} } = state;
   const chosen = Object.entries(promptSettings).filter(

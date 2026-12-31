@@ -7,12 +7,10 @@ export interface Entry {
   readonly label: string;
   readonly href: string;
   readonly look?: Look;
-  /** At the right: a number. */
   readonly note?: string;
   readonly current?: boolean;
   readonly on?: boolean;
   readonly inside?: readonly Entry[];
-  /** A place inside the open text. Narrow windows list these apart, under "Jump to section". */
   readonly isSection?: boolean;
 }
 
@@ -61,7 +59,6 @@ const flatten = (items: readonly Entry[], depth = 0): readonly FlatEntry[] =>
 const indent = ({ label, depth }: FlatEntry, base = 0) =>
   `${STEP.repeat(Math.max(0, depth - base))}${label}`;
 
-/** Scrolls a list of its own so far that its current entry can be seen. */
 export function showCurrent(list: HTMLElement | null): void {
   const entry = Array.from(list?.querySelectorAll<HTMLElement>("[aria-current]") ?? []).at(-1);
   if (!list || !entry) return;
@@ -124,7 +121,6 @@ function SideSelect({ label, groups, action }: SideListProps) {
   );
 }
 
-/** The list of a tab: beside the page on a wide window, native choices above it on a narrow one. */
 export function SideList(props: SideListProps) {
   const { label, groups, action } = props;
   const ref = useRef<HTMLElement>(null);

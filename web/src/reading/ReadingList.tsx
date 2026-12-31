@@ -12,7 +12,6 @@ import { useSectionsBeside } from "./useSectionsBeside.ts";
 
 type Guide = Manifest["guides"][number];
 
-/** The rule or guide that an address opens. */
 export function findOpenText(route: AppRoute): RuleDoc | Guide | null {
   if (route.kind === "rule") {
     return manifest.rulesDocs.find(({ path }) => rulePathOf(path) === route.rulePath) ?? null;

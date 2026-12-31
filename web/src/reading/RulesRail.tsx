@@ -28,7 +28,6 @@ function jump(field: HTMLTextAreaElement | null, start: number): void {
   field.scrollTop = depthOf(field, start);
 }
 
-/** The sections of the person's own text beside the field. */
 export function RulesRail({ text, field }: RulesRailProps) {
   const sections = rulesSectionsOf(text);
   return (

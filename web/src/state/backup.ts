@@ -39,7 +39,6 @@ export function exportBackupJson(payload: Omit<BackupPayload, "version">): void 
   );
 }
 
-/** The saved parts in the text of a backup file, or null when it is not a backup of this page. */
 export function parseBackup(text: string): BackupContents | null {
   let raw: unknown;
   try {
@@ -79,7 +78,6 @@ const LAST_BACKUP_KEY = "agent_prompts_backup_v1";
 
 export interface LastBackup {
   readonly at: number;
-  /** Tells whether something was changed since, without a second copy of the work. */
   readonly fingerprint: string;
 }
 
@@ -107,7 +105,6 @@ export function writeLastBackup(backup: LastBackup): void {
   saveIfPossible(LAST_BACKUP_KEY, backup);
 }
 
-/** Asks the browser not to clear the data of this page when it runs out of room. */
 export function askToKeepData(): void {
   void globalThis.navigator?.storage?.persist?.().catch(() => false);
 }
@@ -122,7 +119,6 @@ interface OwnTextInput {
 export interface OwnPromptInput extends OwnTextInput {
   readonly category: string;
   readonly slot: string;
-  /** The prompt that this one is a duplicate of: its fields keep their defaults and hints. */
   readonly from: string | null;
 }
 
@@ -150,7 +146,6 @@ function listFields(body: string, known: readonly ParamSpec[]): readonly ParamSp
   ].map((spec) => ({ ...spec, kind: "text", options: [], presets: [] }));
 }
 
-/** An own prompt. `source` is the prompt that it was before, or the one that it is a duplicate of. */
 export function buildLocalPromptItem(input: OwnPromptInput, source: PromptItem | null): PromptItem {
   const { existingSlug, title, body } = input;
   return {

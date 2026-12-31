@@ -15,7 +15,6 @@ function sameValue(a: unknown, b: unknown): boolean {
   return false;
 }
 
-/** `next`, with every entry that did not change taken from `prev`, so that identity means "unchanged". */
 export function keepIdentity<T>(prev: T, next: T): T;
 export function keepIdentity(prev: unknown, next: unknown): unknown {
   if (sameValue(prev, next)) return prev;
@@ -31,7 +30,6 @@ export function keepIdentity(prev: unknown, next: unknown): unknown {
   return next;
 }
 
-/** Makes the change that leads `from` to `to` on `onto`, and leaves everything else in `onto` alone. */
 export function applyChange<T>(from: T, to: T, onto: T): T;
 export function applyChange(from: unknown, to: unknown, onto: unknown): unknown {
   if (sameValue(from, to)) return onto;

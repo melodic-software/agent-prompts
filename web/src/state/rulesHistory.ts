@@ -42,7 +42,6 @@ function readVersions(): Versions {
 
 const writeVersions = (versions: Versions): boolean => saveIfPossible(VERSIONS_KEY, versions);
 
-/** Keeps earlier texts of the own rules. Edits in quick succession count as one, such as holding Backspace. */
 export function createRulesHistory(initial: string): RulesHistory {
   let versions = readVersions();
   let storedCount = versions.length;

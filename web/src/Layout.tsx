@@ -91,7 +91,6 @@ function Spoken() {
   );
 }
 
-/** The page of the address between the header and the bar, and the window over it. */
 export function Layout() {
   const { route, tab, window: open } = useApp();
   const List = LISTS[tab];

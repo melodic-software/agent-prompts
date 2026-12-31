@@ -14,7 +14,6 @@ export function PartIcon({ id, tone }: Pick<BarPart, "id" | "tone">) {
   return icon ? <Icon name={icon} /> : null;
 }
 
-/** The parts of the copy, each with a way to leave it out. The same list stands in the bar and in the sheet above it. */
 export function PartsList({ parts, onChange }: PartsListProps) {
   return (
     <ul className="bar-parts">

@@ -36,7 +36,6 @@ function withoutValue(values: ParamValuesMap, slug: string, name: string): Param
   return removed === undefined ? values : { ...values, [slug]: others };
 }
 
-/** What is set for the prompt on the page. Only the lists are shared by all prompts. */
 export function usePromptSettings(options: Options) {
   const { session, prompts, item, profile, onSaveProfile } = options;
   const { store, work } = session;

@@ -8,7 +8,6 @@ import {
 } from "./copyParts.ts";
 import type { PromptSettings } from "./types.ts";
 
-/** What a press on a part of the bar does. */
 export type PartChange =
   | { readonly kind: "ask-before-merge" }
   | { readonly kind: "focus-value"; readonly name: string }
@@ -21,7 +20,6 @@ export type PartChange =
   | { readonly kind: "rules-on" }
   | { readonly kind: "profile-rules-on" };
 
-/** One thing in the bar, with the way to change it where there is one. */
 export interface BarPart {
   readonly id: string;
   readonly words: string;
@@ -93,7 +91,6 @@ const BAR_PARTS: ForEachPart<readonly BarPart[]> = {
 const toBarParts = (part: CopyPart): readonly BarPart[] =>
   (BAR_PARTS[part.kind] as (part: CopyPart) => readonly BarPart[])(part);
 
-/** Everything that a copy holds, one entry for each thing that can be left out alone. */
 export const listBarParts = (parts: readonly CopyPart[]): readonly BarPart[] =>
   parts.flatMap(toBarParts);
 
@@ -135,16 +132,11 @@ function toShortParts(parts: readonly CopyPart[]): readonly ShortPart[] {
     .map((part) => ({ ...toShortPart(part), ...(part.kind === "setting" ? { words } : {}) }));
 }
 
-/** All parts of a copy in few words, for a line that is too narrow for their names. */
 export const shortenParts = (parts: readonly CopyPart[]): string =>
   toShortParts(parts)
     .map(({ words }) => words)
     .join(SEPARATOR);
 
-/**
- * The same for a phone, with the most important first. `fits` measures a text; what does not fit in is counted at
- * the end. A missing value and the permission always stay.
- */
 export function shortenForPhone(
   parts: readonly CopyPart[],
   fits: (words: string) => boolean,

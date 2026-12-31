@@ -26,7 +26,6 @@ function toBlocks(text: string): readonly Block[] {
   });
 }
 
-/** The exact text that Copy takes. It is no window: the page beside it stays usable. */
 export function TextPanel({ text, note, isMarked, onClose }: TextPanelProps) {
   const ref = useRef<HTMLDivElement>(null);
   const blocks = useMemo(() => toBlocks(text), [text]);

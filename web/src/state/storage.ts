@@ -25,13 +25,10 @@ export const STATE_KEY = "agent_prompts_state_v1";
 const UNREADABLE_STATE_KEY = "agent_prompts_state_v1_unreadable";
 const PREFS_KEY = "agent_prompts_prefs_v1";
 
-/** How the page looks and answers in this browser. */
 export interface Prefs {
   readonly themeMode: ThemeMode;
   readonly slashOpensSearch: boolean;
-  /** Links to a search service that explains terms. */
   readonly learningOn: boolean;
-  /** The id of that service; empty until a person chooses one. */
   readonly learningService: string;
 }
 
@@ -216,7 +213,6 @@ export function readUnreadableCopy(): string {
   }
 }
 
-/** The saved state as it is stored; empty when there is none or the browser refuses to read it. */
 export function readRawState(): string {
   try {
     return localStorage.getItem(STATE_KEY) ?? "";
@@ -313,7 +309,6 @@ function readJson(key: string): unknown {
   }
 }
 
-/** Saves what the page can do without. False: the browser had no room or refused. */
 export function saveIfPossible(key: string, value: unknown): boolean {
   try {
     localStorage.setItem(key, JSON.stringify(value));

@@ -16,7 +16,6 @@ interface ProfileFormProps {
   readonly onBack: () => void;
 }
 
-/** Everything that a profile says. Nothing holds before Save, and editing never switches the profile. */
 export function ProfileForm({ profile, isNew, onBack }: ProfileFormProps) {
   const app = useApp();
   const { drafts, activeProfile, saveProfile, duplicateProfile, deleteProfile, closeWindow } = app;

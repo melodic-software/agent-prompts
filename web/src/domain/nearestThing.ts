@@ -3,10 +3,8 @@ import { searchWords } from "./filter.ts";
 import { KINDS_OF_MISSING, type MissingThing, type ParsedAddress, type Shelf } from "./routing.ts";
 import { indexLibrary, indexOwnPages, type SearchItem } from "./searchIndex.ts";
 
-/** A line at the top of a page about the address that led to it. */
 export interface PlaceNotice {
   readonly text: string;
-  /** The word that a search for it begins with; null where the page is what was asked for. */
   readonly search: string | null;
 }
 
@@ -66,7 +64,6 @@ function findNearestRoute({ what, name }: MissingThing, shelf: Shelf): AppRoute 
 
 const listNames = (names: readonly string[]): string => names.map((name) => `“${name}”`).join(", ");
 
-/** The page to show for an address, and what to say when it is not the one that was asked for. */
 export function choosePlace(
   { route, missing, switchesOn, unknown }: ParsedAddress,
   shelf: Shelf,
@@ -88,7 +85,6 @@ export function choosePlace(
   };
 }
 
-/** The name of a page for the title of the window. */
 export function nameOfPage(route: AppRoute, shelf: Shelf): string {
   const { manifest, localPrompts, localVocabs, customVocabPresets } = shelf;
   switch (route.kind) {

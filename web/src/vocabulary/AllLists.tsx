@@ -121,7 +121,6 @@ function Family({ groups, noteOf }: GroupsProps) {
   );
 }
 
-/** Every list by name: the families, in them their domains, and in these the lists. */
 export function AllLists({ route }: { readonly route: AllListsRoute }) {
   const { vocab, restate } = useApp();
   const asked = useMemo(() => askedIn(route), [route]);

@@ -24,7 +24,6 @@ export interface CollectionFilter {
   readonly label: string;
   readonly values: readonly FilterValue[];
   readonly chosen: readonly FilterValue[];
-  /** The entries that are shown without this filter. */
   readonly countWithout: number;
   readonly isOffered: boolean;
 }
@@ -35,9 +34,7 @@ interface GroupName {
 }
 
 export interface CollectionGroup<T> extends GroupName {
-  /** The wider group around it, for a field that has one. */
   readonly outer: GroupName | null;
-  /** All entries of the group, also those on other pages. */
   readonly count: number;
   readonly entries: readonly T[];
 }
@@ -49,9 +46,7 @@ interface Offer {
 
 export interface CollectionResult<T> {
   readonly groups: readonly CollectionGroup<T>[];
-  /** Entries in the collection. */
   readonly total: number;
-  /** Entries after search and filters. */
   readonly count: number;
   readonly isNarrowed: boolean;
   readonly filters: readonly CollectionFilter[];
@@ -60,10 +55,8 @@ export interface CollectionResult<T> {
   readonly group: string;
   readonly page: number;
   readonly pageCount: number;
-  /** The numbers of the first and the last entry that are shown. */
   readonly first: number;
   readonly last: number;
-  /** Which elements are worth their place for this collection now. */
   readonly offers: {
     readonly search: boolean;
     readonly orders: readonly Offer[];
@@ -115,7 +108,6 @@ function keep<K, V>(known: Map<K, V>, key: K, make: () => V): V {
   return value;
 }
 
-/** Does once what holds for every view of these entries. Each part is done at its first use. */
 export function prepareCollection<T>(
   description: CollectionDescription<T>,
   entries: readonly T[],
@@ -260,7 +252,6 @@ function groupPlaces<T>(
     }));
 }
 
-/** The page numbers to offer, in at most seven places; null stands for pages that are left out. */
 export function listPageNumbers(page: number, pageCount: number): readonly (number | null)[] {
   const range = (from: number, to: number) =>
     Array.from({ length: to - from + 1 }, (_, index) => from + index);
@@ -292,7 +283,6 @@ function listOffers<T>(
   };
 }
 
-/** What a view shows of a collection, and what the interface offers beside it. */
 export function applyCollection<T>(
   prepared: PreparedCollection<T>,
   view: CollectionView,

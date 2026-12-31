@@ -243,7 +243,6 @@ function OneList({ doc, route }: OneListProps) {
   );
 }
 
-/** One list. With ticks the main Copy takes only what is ticked. */
 export function ListPage({ route }: { readonly route: ListRoute }) {
   const { allVocabs } = useApp().vocab;
   const doc = allVocabs.find(({ slug }) => slug === route.slug);

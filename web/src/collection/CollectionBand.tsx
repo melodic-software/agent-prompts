@@ -35,7 +35,6 @@ interface CollectionBandProps {
   readonly children: ReactNode;
 }
 
-/** A group of a collection: its name on the color of its place, and what is in it on white beside it. */
 export function CollectionBand({ group, count, children }: CollectionBandProps) {
   return (
     <section className="collection-band" data-hue={group?.look.hue} aria-label={group?.name}>
@@ -45,7 +44,6 @@ export function CollectionBand({ group, count, children }: CollectionBandProps) 
   );
 }
 
-/** A smaller group in the box of a wider one. */
 export function CollectionBox({
   group,
   count,

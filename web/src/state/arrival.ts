@@ -16,7 +16,6 @@ function findNamedPlace(route: AppRoute): HTMLElement | null {
   return null;
 }
 
-/** Scrolls to where the page was left or to the place that the address names, and gives the focus to it. */
 export function showPlace(
   route: AppRoute,
   { cause, scroll, isSearchHit }: Place,

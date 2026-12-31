@@ -26,7 +26,6 @@ interface CardStageGroup {
   readonly cards: readonly PromptCard[];
 }
 
-/** Stages in the order of the work, and the cards of each stage in the order in which they are copied. */
 export function groupCardsByStage(
   cards: readonly PromptCard[],
   stages: readonly CardStage[] = ALL_CARD_STAGES,
@@ -56,7 +55,6 @@ export function composeCombinedCards(
   return { text, ordered, totalWords };
 }
 
-/** The text a session adds after a prompt: the cards that are on, then the person's own rules. */
 export function composeSessionAddendum(
   cards: readonly PromptCard[],
   selectedSlugs: readonly string[],

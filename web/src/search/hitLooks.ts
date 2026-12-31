@@ -32,7 +32,6 @@ interface Library {
   readonly allVocabPresets: readonly Pick<VocabPreset, "id" | "domainSlug">[];
 }
 
-/** Where a hit belongs: the color and icon of that place, and its name when the group does not say it. */
 export function placeOfHit(
   hit: SearchHit,
   { allVocabs, allVocabPresets }: Library,

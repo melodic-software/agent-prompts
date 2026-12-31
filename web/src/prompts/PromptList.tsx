@@ -12,7 +12,6 @@ const pinnedLook = ({ category, isLocal }: PromptItem): Look => ({
   icon: "pin",
 });
 
-/** General session, what is pinned, the person's own prompts, then the categories. */
 export function PromptList() {
   const { allPrompts, pinned, selectedItem, openWindow } = useApp();
   const toEntry = ({ slug, title }: PromptItem): Entry => ({

@@ -7,11 +7,8 @@ import type { Message } from "./useMessages.ts";
 export interface Status {
   readonly text: string;
   readonly tone: "plain" | "ok" | "warn" | "danger";
-  /** The main Copy would take the text of the last copy again. */
   readonly isTaken: boolean;
-  /** The message is about a copy from before this visit. */
   readonly isEarlier: boolean;
-  /** The last copy is not what the main Copy takes now. */
   readonly canCopyAgain: boolean;
 }
 
@@ -37,7 +34,6 @@ function sayCopy(
   return missing ? { text: `${copied}. ${missing}`, tone: "warn" } : { text: copied, tone: "ok" };
 }
 
-/** The one line under the bar: what it says about the main Copy of a page, which takes `request`. */
 export function describeStatus(
   message: Message | null,
   { status, recent, preview }: Pick<ReturnType<typeof useCopies>, "status" | "recent" | "preview">,
@@ -63,14 +59,11 @@ export function describeStatus(
 }
 
 export interface Announcement {
-  /** Another one for each event. */
   readonly id: string;
   readonly text: string;
-  /** Read out at once, before anything else. */
   readonly isAlert: boolean;
 }
 
-/** What a screen reader hears. It changes with an event only, and a switch that says itself stays silent. */
 export function announce(message: Message | null, status: CopyStatus | null): Announcement {
   if (message) {
     const { id, text, tone, isQuiet } = message;

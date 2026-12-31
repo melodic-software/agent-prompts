@@ -8,7 +8,6 @@ interface LinkOmissions {
   readonly localLists?: number;
 }
 
-/** The message after a link was copied, with everything on the page that the link does not carry. */
 export function describeLinkCopy(message: string, omissions: LinkOmissions): string {
   const { cards = 0, ownRules, values, settings, localLists = 0 } = omissions;
   const missing = [

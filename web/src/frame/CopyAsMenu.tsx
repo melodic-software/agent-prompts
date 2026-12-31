@@ -3,7 +3,6 @@ import { Icon } from "../look/Icon.tsx";
 import { useApp } from "./AppContext.tsx";
 import { BarAction } from "./BarAction.tsx";
 
-/** Another form of what the main Copy takes. */
 export type CopyAs = { readonly label: string; readonly about: string } & (
   | { readonly request: CopyRequest }
   | { readonly run: () => void }
@@ -57,7 +56,6 @@ export function CopyAsItems({ entries, menuId }: CopyAsItemsProps) {
 
 const MENU = "copy-as";
 
-/** Each entry copies at once and changes no setting. */
 export function CopyAsMenu({ entries }: { readonly entries: readonly CopyAs[] }) {
   return (
     <>

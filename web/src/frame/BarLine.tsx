@@ -71,7 +71,6 @@ interface BarLineProps {
   readonly children: ReactNode;
 }
 
-/** The first line on a wide window: all parts by name while they fit, else one button that opens the list of them. */
 export function BarLine(props: BarLineProps) {
   const { name, hint, parts, measureKey, longForm, children } = props;
   const ref = useRef<HTMLDivElement>(null);
@@ -119,7 +118,6 @@ interface PhoneLineProps {
   readonly words: string;
 }
 
-/** The first line on a phone: what matters most first, and the sheet with everything else behind it. */
 export function PhoneLine({ parts, words }: PhoneLineProps) {
   const ref = useRef<HTMLButtonElement>(null);
   const width = useWidth(ref);

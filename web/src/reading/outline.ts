@@ -51,7 +51,6 @@ interface RulesSection {
   readonly title: string;
 }
 
-/** The headings in the person's own text, without the comments in its code. */
 export function rulesSectionsOf(text: string): readonly RulesSection[] {
   const found: RulesSection[] = [];
   let start = 0;

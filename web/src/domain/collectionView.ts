@@ -1,15 +1,11 @@
 import type { CollectionDescription } from "./collectionDescription.ts";
 
-/** The chosen values by the id of their filter. Values of one filter widen, filters narrow. */
 export type ChosenFilters = Readonly<Record<string, readonly string[]>>;
 
-/** What a person has set on one collection. */
 export interface CollectionView {
   readonly query: string;
   readonly filters: ChosenFilters;
-  /** null: the best match while something is typed, otherwise the order the collection starts with. */
   readonly order: string | null;
-  /** null: the groups the collection starts with, as long as its first order holds. */
   readonly group: string | null;
   readonly page: number;
 }
@@ -32,7 +28,6 @@ type Description = Pick<CollectionDescription<never>, "orders" | "filters" | "gr
 export const isSearching = ({ query }: Pick<CollectionView, "query">): boolean =>
   query.trim() !== "";
 
-/** Typing begins with the best match first, and an emptied field brings the first order back. */
 export function searchFor(view: CollectionView, query: string): CollectionView {
   const isSameActivity = isSearching(view) === isSearching({ query });
   return { ...view, query, page: 1, order: isSameActivity ? view.order : null };
@@ -51,7 +46,6 @@ export function chooseValues(
   };
 }
 
-/** Shows the whole collection again; order and groups hide nothing and stay. */
 export const showAll = (view: CollectionView): CollectionView => ({
   ...(isSearching(view) ? searchFor(view, "") : view),
   filters: {},
@@ -72,14 +66,12 @@ export const groupBy = (view: CollectionView, group: string): CollectionView => 
 
 export const showPage = (view: CollectionView, page: number): CollectionView => ({ ...view, page });
 
-/** The order that holds when none was chosen. */
 export const automaticOrder = (description: Description, view: CollectionView): string =>
   isSearching(view) ? BEST_MATCH : description.orders[0].id;
 
 export const currentOrder = (description: Description, view: CollectionView): string =>
   view.order ?? automaticOrder(description, view);
 
-/** Groups belong to the first order: any other one is a ranking that groups would cut into pieces. */
 export function automaticGroup(description: Description, view: CollectionView): string {
   const isFirstOrder = currentOrder(description, view) === description.orders[0].id;
   return (description.isGrouped && isFirstOrder && description.groups[0]?.id) || NO_GROUP;
@@ -100,7 +92,6 @@ const readValues = (raw: string | null): readonly string[] => [
   ),
 ];
 
-/** The view that was written down. Orders and groups that do not exist any more count as not named. */
 export function readView(description: Description, written: string): CollectionView {
   const params = new URLSearchParams(written);
   const oneOf = (known: readonly string[], raw: string | null) =>
@@ -117,7 +108,6 @@ export function readView(description: Description, written: string): CollectionV
   };
 }
 
-/** What differs from the view at the start, in the form of a query of an address. */
 export function formatView(description: Description, view: CollectionView): string {
   const { query, filters, order, group, page } = view;
   const parts: readonly (readonly [string, string | null])[] = [

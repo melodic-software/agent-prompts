@@ -15,7 +15,6 @@ import { resolveVocabSlugs } from "./vocabulary.ts";
 
 export interface ResolvedCopy extends BuiltCopy {
   readonly choice: CopyChoice;
-  /** The agent has to fetch files from the web. */
   readonly hasLinksToFetch: boolean;
 }
 
@@ -36,7 +35,6 @@ function ticksOf({ tickedTerms }: CopySettings, slugs: readonly string[]) {
 const profileLists = (library: CopyLibrary, settings: CopySettings) =>
   resolveVocabSlugs(library.vocabs, findProfile(library, settings)?.defaultVocabs ?? []);
 
-/** The copy that the page of a prompt stands for: everything that is set there. */
 export function choosePromptPage(
   library: CopyLibrary,
   settings: CopySettings,
@@ -123,7 +121,6 @@ function nameWhatStays(
   return left.length > 0 ? [{ kind: "left-on-page", what: [...new Set(left)] }] : [];
 }
 
-/** Turns a request into the choice it stands for now, its text and its parts. null: there is nothing to copy. */
 export function resolveCopy(
   library: CopyLibrary,
   settings: CopySettings,

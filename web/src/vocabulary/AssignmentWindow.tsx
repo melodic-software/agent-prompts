@@ -45,7 +45,6 @@ interface AssignmentWindowProps {
   readonly terms?: TickedTerms | undefined;
 }
 
-/** The order to check a project against the terms of some lists. */
 export function AssignmentWindow({ slugs, terms }: AssignmentWindowProps) {
   const { copies, vocab, closeWindow } = useApp();
   const [answers, setAnswers] = useState(FIRST);

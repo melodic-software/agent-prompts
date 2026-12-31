@@ -7,13 +7,10 @@ import type {
 import type { VocabDoc } from "./types.ts";
 import { parseVocabSections, type VocabSection } from "./vocabSections.ts";
 
-/** What a person wants to learn about. It can only be made of a list, so own rules never reach an address. */
 export interface LearningSubject {
   readonly scope: LearningScope;
   readonly list: Pick<VocabDoc, "slug" | "title" | "domain" | "domainSlug">;
-  /** The sections with only the terms that are meant. */
   readonly sections: readonly VocabSection[];
-  /** The person wrote the list; it is not public. */
   readonly isOwn: boolean;
 }
 
@@ -22,10 +19,6 @@ interface LearningStep {
   readonly href: string;
 }
 
-/**
- * What a press on a question can do now. "ask-first": the person has to agree first that an own list leaves the
- * browser. "too-long": the parts go one after the other, or the question goes by the clipboard.
- */
 export type LearningOffer =
   | { readonly kind: "ask-first"; readonly notice: string }
   | { readonly kind: "link"; readonly question: string; readonly href: string }
@@ -33,7 +26,6 @@ export type LearningOffer =
       readonly kind: "too-long";
       readonly notice: string;
       readonly question: string;
-      /** Empty when a single term is too long already. */
       readonly steps: readonly LearningStep[];
       readonly start: string;
     };
@@ -50,7 +42,6 @@ function findScope(all: readonly VocabSection[], chosen: readonly VocabSection[]
   return others.length === 0 && count === whole?.items.length ? "section" : "choice";
 }
 
-/** The terms with these ids, or the whole list without ids. null: the list has no such terms. */
 export function chooseSubject(doc: VocabDoc, ids?: readonly string[]): LearningSubject | null {
   const all = parseVocabSections(doc.content);
   const wanted = ids && new Set(ids);
@@ -81,7 +72,6 @@ function fitsList(
   return group.domains.includes(list.domainSlug) || group.lists.includes(list.slug);
 }
 
-/** The questions that fit, in the order of the menu. The first one is the main one. */
 export function questionsFor(
   config: LearningConfig,
   service: LearningService,
@@ -101,7 +91,6 @@ export function questionsFor(
 const nameTerms = ({ items }: VocabSection): string =>
   items.map(({ lead }) => lead.replaceAll("`", "")).join("; ");
 
-/** The question in full. The names of domain, list and section say which meaning of a term is meant. */
 export function writeQuestion({ text }: LearningQuestion, subject: LearningSubject): string {
   const { list, sections, isOwn } = subject;
   const [first, ...others] = sections;
@@ -180,7 +169,6 @@ interface OfferOptions {
   readonly mayShareOwn?: boolean;
 }
 
-/** The way to the answer. No address of an own list is made before the person has agreed. */
 export function offerLearning(options: OfferOptions): LearningOffer {
   const { service, question, subject, mayShareOwn = false } = options;
   if (subject.isOwn && !mayShareOwn) {
@@ -201,7 +189,6 @@ export function offerLearning(options: OfferOptions): LearningOffer {
   };
 }
 
-/** The service with this id. An id that is gone gives the default one. */
 export function findService(
   { services, defaultService }: LearningConfig,
   id: string,

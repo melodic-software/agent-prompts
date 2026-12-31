@@ -47,18 +47,15 @@ import {
   resolveVocabDocs,
 } from "./vocabulary.ts";
 
-/** Everything a copy can be made of, as it is now. */
 export interface CopyLibrary {
   readonly manifest: Manifest;
   readonly prompts: readonly PromptItem[];
   readonly profiles: readonly Profile[];
   readonly vocabs: readonly VocabDoc[];
   readonly ownRules: string;
-  /** The service that agents name instead of long explanations; null: the search links are off. */
   readonly learning: LearningService | null;
 }
 
-/** A copied text and, in the order in which they are named, the parts it holds. */
 export interface BuiltCopy {
   readonly text: string;
   readonly parts: readonly CopyPart[];
@@ -377,7 +374,6 @@ function exists(library: CopyLibrary, choice: CopyChoice): boolean {
   return choice.cards.every((slug) => known.has(slug));
 }
 
-/** Builds a copy and names its parts. null: there is nothing to copy, or a part of it no longer exists. */
 export function buildCopy(library: CopyLibrary, choice: CopyChoice): BuiltCopy | null {
   if (!exists(library, choice)) return null;
   if (choice.kind === "prompt") {

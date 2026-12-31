@@ -17,7 +17,6 @@ interface OwnTextFormProps {
   readonly onDelete?: (() => void) | undefined;
 }
 
-/** Title and text of an own prompt or list. What was typed is kept until it is saved or discarded. */
 export function OwnTextForm(props: OwnTextFormProps) {
   const { thing, draftKey, start, hint, onSave, onDelete } = props;
   const { drafts, closeWindow } = useApp();

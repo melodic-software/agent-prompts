@@ -30,7 +30,6 @@ interface PermissionWords {
   readonly meaning: string;
 }
 
-/** What the agent may do, from the least freedom to the most, in the words of the page. */
 export const PERMISSIONS: readonly PermissionWords[] = [
   { mode: "read-only", label: "Read only", meaning: "Looks and reports. Changes nothing." },
   {
@@ -78,7 +77,6 @@ function chooseOnPage(
   return isDeliveryMode(saved) ? { deliveryMode: saved, deliverySource: "task parameter" } : null;
 }
 
-/** Joins the delivery mode and the prompt's own OUTPUT_MODE into one decision: the stricter one holds for both. */
 export function resolvePermission(
   item: PromptItem,
   profile: Profile,
@@ -118,7 +116,6 @@ const outputModesOf = (item: PromptItem) => {
   return spec ? [spec.default, ...spec.options] : [];
 };
 
-/** The permissions that the text of a prompt can carry: a prompt that offers only reading values only reads. */
 export function allowedPermissions(item: PromptItem): readonly DeliveryMode[] {
   const outputModes = outputModesOf(item);
   const onlyReads = outputModes.length > 0 && outputModes.every(isReadingMode);
@@ -126,13 +123,10 @@ export function allowedPermissions(item: PromptItem): readonly DeliveryMode[] {
 }
 
 export interface PermissionChange {
-  /** null: what the profile and the prompt say. */
   readonly deliveryMode: DeliveryMode | null;
-  /** The OUTPUT_MODE to set; null: its default; undefined: the prompt has none. */
   readonly outputMode: string | null | undefined;
 }
 
-/** What to set for a prompt so that its text carries `mode` in both of its fields. */
 export function choosePermission(
   item: PromptItem,
   profile: Profile,
@@ -149,7 +143,6 @@ export function choosePermission(
   return { deliveryMode, outputMode: next === standard ? null : next };
 }
 
-/** The permission to set for a prompt when its OUTPUT_MODE changes to `value`, so that both fields agree. */
 export function permissionForOutputMode(
   item: PromptItem,
   profile: Profile,
@@ -161,10 +154,6 @@ export function permissionForOutputMode(
   return byProfile === "read-only" ? "ask-before-commit" : null;
 }
 
-/**
- * The permission of a prompt's own page, if it is stricter than what the profile gives: a copy from the list of prompts
- * keeps it and leaves everything else of the page behind.
- */
 export function stricterOnPage(
   item: PromptItem,
   profile: Profile,

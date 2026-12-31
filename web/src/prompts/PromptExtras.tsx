@@ -9,7 +9,6 @@ import { domainLook, KIND } from "../look/look.ts";
 import { SettingsForm } from "../windows/SettingsForm.tsx";
 import { PartHead } from "./PartHead.tsx";
 
-/** The lists that go with every prompt, by name. They are switched on the tab Vocabulary. */
 export function ListsThatAreOn() {
   const { attachedVocabs } = useApp();
   return (

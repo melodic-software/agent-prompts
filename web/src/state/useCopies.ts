@@ -31,24 +31,19 @@ interface Options {
   readonly onCopied: () => void;
 }
 
-/** What the page says about the last copy of this tab for as long as it stands. */
 export interface CopyStatus {
   readonly state: "copied" | "failed";
   readonly at: number;
-  /** How often the same text was taken in a row. */
   readonly times: number;
-  /** What a link or another plain text is; null when `request` and `parts` say it. */
   readonly message: string | null;
   readonly request: CopyRequest | null;
   readonly parts: readonly CopyPart[];
   readonly text: string;
 }
 
-/** One of the last copies, ready to be taken again. */
 export interface RecentCopy {
   readonly id: string;
   readonly at: number;
-  /** "14:32", or with its day when that was not today. */
   readonly when: string;
   readonly parts: readonly CopyPart[];
   readonly sentence: string;
@@ -61,7 +56,6 @@ interface LastCopy extends CopyStatus {
   readonly page: number;
 }
 
-/** The one way into the clipboard: it builds the text, copies it, says what was taken and remembers it. */
 export function useCopies(options: Options) {
   const { manifest, session, prompts, profiles, vocabs, item, profile, page, say } = options;
   const { onCopied, learning } = options;

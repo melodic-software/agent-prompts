@@ -31,10 +31,6 @@ function joinWords(words: readonly string[]): string {
   return others.length > 0 ? `${others.reverse().join(", ")} and ${last}` : last;
 }
 
-/**
- * Takes a browser tab back to the state of a new one. null: there is nothing to clear. Own texts, pins and profiles are
- * no part of it.
- */
 export function planStartOver(
   tab: TabState,
   prompts: readonly PromptItem[],

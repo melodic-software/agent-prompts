@@ -11,7 +11,6 @@ interface PanelProps {
   readonly children: ReactNode;
 }
 
-/** One group of settings under a pale head. A folded one opens with a press on its head. */
 export function Panel({ icon, title, note, isFolded = false, children }: PanelProps) {
   const Box = isFolded ? "details" : "section";
   const Head = isFolded ? "summary" : "header";

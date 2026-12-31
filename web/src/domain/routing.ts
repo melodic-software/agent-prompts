@@ -15,7 +15,6 @@ import {
   resolveVocabDocs,
 } from "./vocabulary.ts";
 
-/** Everything that an address can lead to: what comes with the page and what the person made. */
 export interface Shelf {
   readonly manifest: Manifest;
   readonly localPrompts: readonly PromptItem[];
@@ -23,28 +22,22 @@ export interface Shelf {
   readonly customVocabPresets: readonly VocabPreset[];
 }
 
-/** What an address asks for although nothing has this name. */
 export interface MissingThing {
   readonly what: "prompt" | "card" | "rule" | "guide" | "list" | "preset" | "flow" | "page";
   readonly name: string;
 }
 
 export interface ParsedAddress {
-  /** The page to show; with `missing`, the start of its tab. */
   readonly route: AppRoute;
   readonly missing: MissingThing | null;
-  /** What the link switches on. Null when it names nothing, so that it changes nothing. */
   readonly switchesOn: {
     readonly kind: "cards" | "lists";
     readonly slugs: readonly string[];
   } | null;
-  /** Names in `sel` that nothing has. */
   readonly unknown: readonly string[];
-  /** Words to search for. */
   readonly query: string | null;
 }
 
-/** The kinds in which the nearest thing is looked for. Empty: nothing would fit. */
 export const KINDS_OF_MISSING: Readonly<Record<MissingThing["what"], readonly SearchKind[]>> = {
   prompt: ["prompt"],
   card: ["card"],
@@ -280,7 +273,6 @@ function readSwitches({ kind }: AppRoute, { shelf, params }: Context) {
   };
 }
 
-/** What an address opens and switches on. Null for a fragment that is no address of a page. */
 export function parseAddress(rawHash: string, shelf: Shelf): ParsedAddress | null {
   const hash = rawHash.trim();
   const isEmpty = hash === "" || hash === "#";

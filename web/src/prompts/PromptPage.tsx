@@ -104,7 +104,6 @@ function Actions({ item }: { readonly item: PromptItem }) {
   );
 }
 
-/** One prompt with everything that goes along with it. The start page is General session. */
 export function PromptPage() {
   const app = useApp();
   const { selectedItem: item, activeProfile, copies, cards } = app;

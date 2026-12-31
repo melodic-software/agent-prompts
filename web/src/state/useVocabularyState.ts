@@ -23,7 +23,6 @@ interface Options {
   readonly say: SayFn;
 }
 
-/** The lists that are on for this browser tab, and the terms that are ticked in them. */
 export function useLists({ session, profile, allVocabs }: ListsOptions) {
   const { store, work } = session;
   const { attachedVocabs: chosen, tickedTerms } = work;
@@ -71,7 +70,6 @@ export function useLists({ session, profile, allVocabs }: ListsOptions) {
   return { docs, lists: { on, ticks: tickedTerms, setOn, setTicks } };
 }
 
-/** The vocabulary of the page and of the person. */
 export function useVocabularyState({ manifest, session, say }: Options) {
   const { store, work } = session;
   const { localVocabs, customVocabPresets: savedPresets, flowModifiers } = work;

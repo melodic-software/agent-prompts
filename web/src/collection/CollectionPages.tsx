@@ -7,7 +7,6 @@ interface CollectionPagesProps {
   readonly onTurn: (page: number) => void;
 }
 
-/** The way to the entries on other pages. Nothing where everything stands on one. */
 export function CollectionPages({ many, result, onTurn }: CollectionPagesProps) {
   const { page, pageCount } = result;
   if (pageCount === 1) return null;

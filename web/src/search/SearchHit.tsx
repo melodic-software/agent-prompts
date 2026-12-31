@@ -64,7 +64,6 @@ interface SearchHitProps {
   readonly onMark: () => void;
 }
 
-/** One result: a press on its words opens it, Copy takes this one thing. */
 export function SearchHit({ hit, query, isMarked, onMark }: SearchHitProps) {
   const app = useApp();
   const { kind, id, name } = hit.item;

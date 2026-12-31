@@ -28,7 +28,6 @@ export function Switch({ on, onSwitch, name, id, describedBy, isMixed = false }:
   );
 }
 
-/** A switch with visible words, as in the bar of a list and of the rules. */
 export function SwitchLine({ words, ...how }: { readonly words: string } & SwitchProps) {
   const id = useId();
   return (

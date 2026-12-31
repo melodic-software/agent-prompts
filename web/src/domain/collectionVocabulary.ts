@@ -17,7 +17,6 @@ type Domains = readonly VocabDomain[];
 
 const titleOf = ({ title }: VocabDoc): string => title;
 
-/** All lists: the families, in them their domains, and in these the lists. */
 export function describeLists(domains: Domains): CollectionDescription<VocabDoc> {
   const families = new Map(domains.map(({ family, familySlug }) => [familySlug, family]));
   const titles = new Map(domains.map(({ slug, title }) => [slug, title]));
@@ -85,13 +84,11 @@ export function describeLists(domains: Domains): CollectionDescription<VocabDoc>
   };
 }
 
-/** What an address asks for, as filters of the lists. */
 export const filtersOf = (filter: ListFilter | null | undefined): ChosenFilters =>
   Object.fromEntries(
     Object.entries(filter ?? {}).map(([id, value]) => [id, [value === true ? "1" : value]]),
   );
 
-/** The address of the lists that are shown, for a link to them. */
 export function toListFilter(filters: ChosenFilters): ListFilter | null {
   const { domain, scope, family, universal } = filters;
   const filter: ListFilter = {
@@ -103,7 +100,6 @@ export function toListFilter(filters: ChosenFilters): ListFilter | null {
   return Object.keys(filter).length > 0 ? filter : null;
 }
 
-/** A preset with its lists, because the lists say to which domains it belongs. */
 export interface PresetEntry {
   readonly preset: VocabPreset;
   readonly lists: readonly VocabDoc[];

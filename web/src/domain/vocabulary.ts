@@ -63,24 +63,20 @@ const mapBullets = (content: string, write: (bullet: string, term: string) => st
       write(bullet, term),
     );
 
-/** Only the terms. The path goes too: the file behind it holds the explanations. */
 export const withoutExplanations = (doc: VocabDoc): VocabDoc => ({
   ...doc,
   path: "",
   content: mapBullets(doc.content, (bullet, term) => bullet + splitTermGloss(term).lead),
 });
 
-/** Each term with a box to tick. */
 export const asChecklist = (doc: VocabDoc): VocabDoc => ({
   ...doc,
   content: mapBullets(doc.content, (bullet, term) => `${bullet}[ ] ${term}`),
 });
 
-/** Lists as a part of a longer text. `request` says what they are for. */
 export const buildVocabSection = (docs: readonly VocabDoc[], request: string): string =>
   ["## Domain Vocabulary", request, renderVocabBlocks(docs)].filter(Boolean).join("\n\n");
 
-/** Lists as a text of their own. */
 export function buildVocabText(docs: readonly VocabDoc[], request: string): string {
   const [only, ...others] = docs;
   if (!only || others.length > 0) return only ? buildVocabSection(docs, request) : "";
@@ -91,7 +87,6 @@ export function isRepoVocab(doc: VocabDoc): boolean {
   return !doc.isLocal && Boolean(doc.path);
 }
 
-/** The addresses of the lists. A list without one goes in full. */
 export function buildVocabCompactUrls(
   docs: readonly VocabDoc[],
   baseUrl: string,

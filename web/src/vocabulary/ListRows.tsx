@@ -19,7 +19,6 @@ const firstTerms = ({ previewTerms, summary }: VocabDoc): string =>
     .map((term) => term.replace(/\s*\(.*$/, "").replaceAll("`", ""))
     .join(", ") || summary;
 
-/** Lists with a switch, their first terms, their size and a copy of each alone. */
 export function ListRows({ docs }: { readonly docs: readonly VocabDoc[] }) {
   const { lists } = useApp();
   return (
@@ -51,7 +50,6 @@ interface AllOfThemProps {
   readonly copy?: CopyRequest;
 }
 
-/** One switch and one Copy for all lists of a domain, preset or stage. */
 export function AllOfThem({ name, docs, copy }: AllOfThemProps) {
   const { lists } = useApp();
   const slugs = docs.map(({ slug }) => slug);
@@ -101,7 +99,6 @@ interface ListsBarProps {
   readonly page?: { readonly name: string; readonly slugs: readonly string[] };
 }
 
-/** The bar of all pages that show several lists: the lists that are on, else those of the page. */
 export function ListsBar({ route, page }: ListsBarProps) {
   const app = useApp();
   const { lists, openWindow } = app;

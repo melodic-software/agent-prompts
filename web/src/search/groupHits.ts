@@ -23,7 +23,6 @@ function groupNearest(index: SearchIndex, query: string): readonly KindOfHits[] 
   });
 }
 
-/** The hits by kind. The kind of the best hit stands first; a kind that is not open shows its best few. */
 export function groupHits(
   index: SearchIndex,
   query: string,

@@ -124,7 +124,6 @@ export function describeSavedProfile(
     : `${message}; here it stays ${describePermission(eff.deliveryMode)}`;
 }
 
-/** What is set for a prompt instead of what the profile says, in words. */
 export function describeOverrides(overrides: PromptSettings): readonly string[] {
   const { deliveryMode, outputMode } = overrides;
   return [

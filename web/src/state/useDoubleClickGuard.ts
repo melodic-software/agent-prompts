@@ -19,7 +19,6 @@ function isUnwantedRepeat(previous: Click, next: Click): boolean {
   return next.control !== previous.control || next.control.matches(TOGGLES);
 }
 
-/** Ignores the second click of a double click, but not quick clicks on one button such as Next. */
 export function useDoubleClickGuard(): void {
   useEffect(() => {
     let previous: Click | null = null;

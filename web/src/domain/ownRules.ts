@@ -1,11 +1,9 @@
 export interface RulesVersion {
   readonly text: string;
   readonly replacedAt: number;
-  /** The person restored a text or chose to keep the current one after this version was replaced. */
   readonly settled: boolean;
 }
 
-/** The text that most of the own rules went missing from. */
 export interface RulesLoss extends RulesVersion {
   readonly lines: number;
 }
@@ -21,7 +19,6 @@ export function countLines(text: string): number {
 
 export const pluralizeLines = (count: number): string => `${count} line${count === 1 ? "" : "s"}`;
 
-/** True when less than half of the text `before` is left in `after`. */
 export function mostlyGone(before: string, after: string): boolean {
   const old = before.trim();
   if (old.length < MIN_LENGTH) return false;
@@ -48,7 +45,6 @@ function contains(longer: string, text: string): boolean {
   return longer.endsWith(text.slice(start));
 }
 
-/** True when `text` is what a loss left over: deleting it line by line is still the same loss. */
 export function isRestOfLoss(versions: readonly RulesVersion[], text: string): boolean {
   const [version] = versions;
   if (!version || version.settled) return false;

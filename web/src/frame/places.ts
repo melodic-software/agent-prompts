@@ -96,7 +96,6 @@ function vocabularyPlace(route: AppRoute): Place {
   }
 }
 
-/** The color and icon of an address, and the layers around it, the outermost first. */
 export function placeOf(route: AppRoute): Place {
   switch (route.kind) {
     case "prompt": {

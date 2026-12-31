@@ -19,7 +19,6 @@ interface RowProps {
   readonly children?: ReactNode;
 }
 
-/** One thing that can go with every prompt: a switch, its name, what it is for, and a copy of it alone. */
 export function Row(props: RowProps) {
   const { name, purpose, on, onSwitch, href, text, copy, isOpen = false, card, children } = props;
   const switchId = useId();

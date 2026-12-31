@@ -1,23 +1,12 @@
 import { GENERAL_SLUG } from "./sources.ts";
 
-/** Every page of the app and what its address can say about it. */
 export type AppRoute =
   | { readonly kind: "prompt"; readonly slug: string }
-  | {
-      readonly kind: "cards";
-      /** The card that is opened and scrolled into view. */
-      readonly card?: string | null;
-      readonly stage?: string | null;
-    }
+  | { readonly kind: "cards"; readonly card?: string | null; readonly stage?: string | null }
   | { readonly kind: "own-rules" }
   | { readonly kind: "rule"; readonly rulePath: string; readonly section?: string | null }
   | { readonly kind: "guide"; readonly slug: string; readonly section?: string | null }
-  | {
-      readonly kind: "vocab-lists";
-      readonly filter?: ListFilter | null;
-      /** What a person has set on the collection, as `formatView` writes it. */
-      readonly view?: string;
-    }
+  | { readonly kind: "vocab-lists"; readonly filter?: ListFilter | null; readonly view?: string }
   | { readonly kind: "vocab-domain"; readonly domainSlug: string }
   | {
       readonly kind: "vocab-list";
@@ -30,7 +19,6 @@ export type AppRoute =
   | { readonly kind: "vocab-flows" }
   | { readonly kind: "vocab-flow"; readonly flowId: string; readonly stage?: number | null };
 
-/** What an old address with filters asks for. Only the parts that it names are set. */
 export interface ListFilter {
   readonly scope?: string;
   readonly domain?: string;
@@ -40,7 +28,6 @@ export interface ListFilter {
 
 export type Tab = "prompts" | "cards" | "vocabulary" | "reading";
 
-/** Where a tab begins. A press on the tab that is already open leads here. */
 export const TAB_STARTS: Readonly<Record<Tab, AppRoute>> = {
   prompts: { kind: "prompt", slug: GENERAL_SLUG },
   cards: { kind: "cards" },
@@ -72,14 +59,12 @@ const isOwnPresetId = (id: string): boolean => /^custom-(.+-)?\d+$/.test(id);
 export const canonicalPromptSlug = (slug: string): string =>
   slug === GENERAL_ALIAS ? GENERAL_SLUG : slug;
 
-/** The path of a rule in an address: the path of its file without "prompts/". */
 export const rulePathOf = (path: string): string =>
   path.replace(/^\/+/, "").replace(/^prompts\//, "");
 
 const encodePath = (path: string): string =>
   path.split("/").filter(Boolean).map(encodeURIComponent).join("/");
 
-/** The domain of everything that the person made. */
 export const OWN_DOMAIN = "local";
 
 const readQuery = (query = ""): Query => Object.fromEntries(new URLSearchParams(query));
@@ -135,25 +120,18 @@ function pathAndQuery(route: AppRoute): readonly [path: string, query: Query] {
   }
 }
 
-/** The address of a page inside the app. No other place writes addresses. */
 export function href(route: AppRoute): string {
   const [path, query] = pathAndQuery(route);
   return withQuery(path, query, []);
 }
 
-/** The page without what a person has set on it: a change of that is no arrival at another page. */
 export function withoutView(route: AppRoute): AppRoute {
   if (route.kind === "vocab-lists") return TAB_STARTS.vocabulary;
   return route.kind === "vocab-presets" ? { kind: "vocab-presets" } : route;
 }
 
-/** An address without the place on its page: the scroll position is kept under it. */
 export const withoutSection = (address: string): string => address.split("?section=", 1)[0] ?? "";
 
-/**
- * The address to send to somebody else. `switchesOn` names the cards or lists that it switches on; own lists are left
- * out, because only this browser has them.
- */
 export function buildShareUrl(
   baseHref: string,
   route: AppRoute,
@@ -164,7 +142,6 @@ export function buildShareUrl(
   return `${baseHref.split(/[?#]/, 1)[0] ?? ""}${withQuery(path, query, shareable)}`;
 }
 
-/** False for things that only this browser has: a link to them would lead nobody anywhere. */
 export function canBeShared(route: AppRoute): boolean {
   if (route.kind === "own-rules") return false;
   if (route.kind === "vocab-lists") return route.filter?.domain !== OWN_DOMAIN;

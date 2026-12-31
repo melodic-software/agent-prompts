@@ -9,7 +9,6 @@ const LOOKS: Readonly<Record<string, Look>> = {
   "own-rules": KIND.own,
 };
 
-/** The color and icon of a part: its kind of thing, or the warning that stands above the kind. */
 export function signOf(id: string, tone: BarPart["tone"]): Partial<Look> {
   if (tone === "warn") return { icon: "warn" };
   const [kind = ""] = id.split(":");

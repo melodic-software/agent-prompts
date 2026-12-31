@@ -14,7 +14,6 @@ import {
   readView,
 } from "../domain/collectionView.ts";
 
-/** The filters that the address of the page sets. To end one is to go to another address. */
 export interface AskedFilters {
   readonly filters: ChosenFilters;
   readonly hrefWithout: (filter: string) => string;
@@ -36,12 +35,10 @@ export interface Collection<T> {
   readonly asked: AskedFilters;
   readonly view: CollectionView;
   readonly result: CollectionResult<T>;
-  /** Words or filters were set on the page itself, beside those of the address. */
   readonly isNarrowedHere: boolean;
   readonly change: (next: CollectionView) => void;
 }
 
-/** What is shown of a collection, and the one way to change it. */
 export function useCollection<T>(options: Options<T>): Collection<T> {
   const { description, entries, written, onWrite, asked = NOTHING_ASKED } = options;
   const recall = () => ({ written, view: readView(description, written) });

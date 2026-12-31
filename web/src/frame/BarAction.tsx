@@ -9,7 +9,6 @@ interface BarActionProps extends ComponentProps<"button"> {
   readonly className: "menu-item menu-entry" | "quiet-button";
 }
 
-/** A quiet action of the bar: beside the main Copy with its icon, or as an entry of the sheet. */
 export function BarAction({ icon, label, className, ...button }: BarActionProps) {
   return (
     <button

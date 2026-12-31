@@ -24,7 +24,6 @@ const NOTHING_ASKED: ParsedAddress = {
   query: null,
 };
 
-/** The open page, its window and the ways to another one. */
 export function useNavigation(manifest: Manifest, work: Work) {
   const [navigation] = useState(createNavigation);
   useEffect(() => navigation.connect(), [navigation]);
@@ -83,7 +82,6 @@ interface ArrivalOptions
   readonly onArrive: () => void;
 }
 
-/** What an address does once, when its page is there: its switches, its window, the scroll position and the focus. */
 export function useArrival(options: ArrivalOptions): void {
   const { place, route } = options;
   const arrive = useEffectEvent(() => {

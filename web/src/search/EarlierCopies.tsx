@@ -10,7 +10,6 @@ interface EarlierCopiesProps {
   readonly onMark: (at: number) => void;
 }
 
-/** The last copies, newest first. Each is taken again with the rules of now. */
 export function EarlierCopies({ marked, onMark }: EarlierCopiesProps) {
   const { recent, takeAgain, removeRecent } = useApp().copies;
   return (

@@ -260,7 +260,6 @@ export function buildAssembledPrompt(options: {
   readonly overridesOn: boolean;
   readonly sessionOverrides: SessionOverrides;
   readonly paramValues: ParamValuesMap;
-  /** A list with an address goes as a link in the short form, and a list without one in full. */
   readonly vocabDocs?: readonly VocabDoc[];
   readonly learning?: LearningService | null;
   readonly addendum?: string;

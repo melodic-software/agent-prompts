@@ -1,4 +1,3 @@
-/** One small square for each place that is inside. */
 export function Cluster({ hues }: { readonly hues: readonly string[] }) {
   return (
     <span className="cluster" aria-hidden="true">

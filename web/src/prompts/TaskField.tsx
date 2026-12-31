@@ -3,7 +3,6 @@ import { useApp } from "../frame/AppContext.tsx";
 
 const TASK = "TASK_BRIEF";
 
-/** The words for this session only. */
 export function TaskField({ item }: { readonly item: PromptItem }) {
   const { paramValues, setParam, isCopiedValue } = useApp();
   return (

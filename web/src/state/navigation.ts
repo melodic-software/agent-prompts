@@ -11,7 +11,6 @@ import type { TickedTerms } from "../domain/types.ts";
 import { isRecord } from "./storage.ts";
 import { mapRecord, readSessionJson, writeSessionJson } from "./tabState.ts";
 
-/** A window over the page. It is state of the page: Back closes it, and a reload opens the page without it. */
 export type AppWindow =
   | { readonly kind: "search"; readonly query?: string }
   | { readonly kind: "settings"; readonly profileId?: string }
@@ -26,26 +25,19 @@ export type AppWindow =
 
 export interface Place {
   readonly hash: string;
-  /** The place in the history of this tab. A window shares the one of its page. */
   readonly at: number;
-  /** Counts the changes of the page, also when the same address is opened again. */
   readonly visit: number;
   readonly cause: "load" | "link" | "press" | "back";
-  /** The address was opened as a link. Back, a reload and the controls of the page never set switches. */
   readonly maySwitch: boolean;
   readonly isSearchHit: boolean;
-  /** Where the page was left; null: at its start or at the place that the address names. */
   readonly scroll: number | null;
   readonly notice: PlaceNotice | null;
   readonly window: AppWindow | null;
 }
 
 export interface GoOptions {
-  /** Back does not lead to the present page any more. */
   readonly replace?: boolean;
-  /** The focus goes to the first value to fill in, and the page opens at its start. */
   readonly isSearchHit?: boolean;
-  /** The address was pressed as a link, so that its switches count. */
   readonly maySwitch?: boolean;
 }
 
@@ -77,10 +69,6 @@ function readPlaces() {
   };
 }
 
-/**
- * Which page is open. The address is the only thing that says it; the history of the browser keeps the windows, and
- * this tab keeps how far each address and each place in the history was scrolled, and where each part was left.
- */
 export function createNavigation() {
   const { scroll, leftAt, last } = readPlaces();
   const listeners = new Set<() => void>();

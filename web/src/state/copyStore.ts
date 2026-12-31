@@ -111,7 +111,6 @@ function readEntries(): readonly CopyEntry[] {
 
 const writeEntries = (entries: readonly CopyEntry[]) => saveIfPossible(COPIES_KEY, entries);
 
-/** The last copies, newest first. The browser keeps what was chosen, never the text and never words for one task. */
 export function createCopyStore() {
   let entries = readEntries();
   let inTab = new Map<string, CopyChoice>();

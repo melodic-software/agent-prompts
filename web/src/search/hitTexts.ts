@@ -64,7 +64,6 @@ const BODIES: Texts = {
 export const summaryOf = (item: SearchItem, things: Things): string =>
   SUMMARIES[item.kind](item, things) ?? "";
 
-/** The start of what a hit opens, from the section where the words were found. */
 export function previewOf({ item, passages }: SearchHit, things: Things): string {
   const body = (BODIES[item.kind](item, things) ?? "")
     .replaceAll("\r\n", "\n")

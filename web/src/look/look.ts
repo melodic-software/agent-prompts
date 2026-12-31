@@ -4,7 +4,6 @@ import { CARD_STAGE_ANYTIME, CARD_STAGES_LIFECYCLE } from "../taxonomy.ts";
 import { between, freeHue, type Tone, toneOf } from "./hues.ts";
 import { type IconName, PATHS } from "./iconPaths.ts";
 
-/** How a place looks: one hue and one icon. All of them stand in web/config/look.json; what is missing there gets a hue by rule. */
 export interface Look {
   readonly hue: string;
   readonly icon: IconName;
@@ -33,7 +32,6 @@ const looks = (prefix: string, entries: Entries): Readonly<Record<string, Look>>
   );
 const NONE = look("gray", {});
 
-/** Kinds of things. Their color is always a solid fill: tabs, tiles, the head of the page. */
 export const KIND = {
   prompts: look("prompts", config.kinds.prompts),
   cards: look("cards", config.kinds.cards),
@@ -78,14 +76,11 @@ function stageEntries(): Entries {
   return all;
 }
 const STAGES = looks("stage", stageEntries());
-/** "0 Discover" to "5 Deliver", or "Anytime". */
 export const cardStageLook = (stage: string): Look => STAGES[stageName(stage)] ?? NONE;
-/** The stage at this place in the work, for the stages of a flow, which have names of their own. */
 export const stageLook = (order: number): Look => cardStageLook(CARD_STAGES_LIFECYCLE[order] ?? "");
 
 const CATEGORIES: Readonly<Record<string, { readonly domain: string; readonly icon?: string }>> =
   config.categories;
-/** A category of prompts has the hue of the domain that it is about. */
 export function categoryLook(category: string): Look {
   const entry = CATEGORIES[category];
   if (!entry) return NONE;
@@ -96,7 +91,6 @@ export function categoryLook(category: string): Look {
 const TEXTS = looks("text", config.texts);
 export const textLook = (group: string): Look => TEXTS[group] ?? NONE;
 
-/** The rules that give each name its hue; styles/hues.css makes the steps of color from them. */
 export const hueRules = (): string =>
   [...tones]
     .map(

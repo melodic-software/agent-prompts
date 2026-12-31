@@ -6,7 +6,6 @@ export type TrackerMode = "issue-tracker" | "local-json" | "chat-checklist";
 
 export type DesignPosture = "align-brownfield" | "challenge-greenfield";
 
-/** The order to run the task with a list of work for these lists. A list without an address goes in full. */
 export function buildAssignmentText(options: {
   readonly docs: readonly VocabDoc[];
   readonly rawBase: string;

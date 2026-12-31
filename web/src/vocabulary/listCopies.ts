@@ -17,7 +17,6 @@ export const chooseLists = (
   format: ListFormat = "terms",
 ): ListsChoice => ({ kind: "lists", slugs, format, ...(terms ? { terms } : {}) });
 
-/** The lists that are on, with the terms that are ticked in them. */
 export function listsThatAreOn({ lists }: App): ChosenLists {
   const ticked = lists.on.filter((slug) => (lists.ticks[slug] ?? []).length > 0);
   const terms = Object.fromEntries(ticked.map((slug) => [slug, lists.ticks[slug] ?? []]));
@@ -26,7 +25,6 @@ export function listsThatAreOn({ lists }: App): ChosenLists {
 
 const OTHER_PURPOSES = PURPOSES.purposes.filter(({ id }) => id !== PURPOSES.default);
 
-/** The rare forms of one or more lists. The main Copy takes the terms without explanations, to discuss them. */
 export function otherListCopies(
   app: App,
   chosen: ChosenLists,

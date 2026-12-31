@@ -2,7 +2,6 @@ import type { OutputMode } from "./types.ts";
 
 type Option<T extends string> = readonly [value: T, label: string];
 
-/** One name per copy format for the whole page: it says what the person gets. */
 export const FORMAT_LABELS: Readonly<Record<OutputMode, string>> = {
   compact: "Links",
   inline: "Full text",
@@ -15,7 +14,6 @@ export const FORMAT_OPTIONS: readonly Option<OutputMode>[] = [
   ["task-only", FORMAT_LABELS["task-only"]],
 ];
 
-/** The formats that give different texts. `chosen` is the one offered whose text the setting gives. */
 export function offerFormats(
   setting: OutputMode,
   textIn: (format: OutputMode) => string,

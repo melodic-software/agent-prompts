@@ -45,7 +45,6 @@ function RuleAction({ action }: { readonly action: RuleBindAction }) {
   );
 }
 
-/** A rule or a guide to read. */
 export function ReadingPage({ route }: { readonly route: ReadingRoute }) {
   const { copies, copyLink } = useApp();
   const doc = findOpenText(route);

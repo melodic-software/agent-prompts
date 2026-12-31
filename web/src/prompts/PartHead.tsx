@@ -10,7 +10,6 @@ interface PartHeadProps {
   readonly children?: ReactNode;
 }
 
-/** The name of a part of the page: its sign, and how many things in it are on. */
 export function PartHead({ look, title, count, children }: PartHeadProps) {
   return (
     <div className="prompt-part-head">

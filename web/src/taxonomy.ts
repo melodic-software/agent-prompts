@@ -6,7 +6,6 @@ export const CARD_STAGES_LIFECYCLE: readonly CardStage[] = taxonomy.cardStages.l
 
 export const CARD_STAGE_ANYTIME: CardStage = taxonomy.cardStages.anytime;
 
-/** The OUTPUT_MODE values of the prompts, by whether the agent only reads or may change something. */
 export const TASK_OUTPUT_MODES: Readonly<Record<"reading" | "changing", readonly string[]>> =
   taxonomy.outputModes;
 

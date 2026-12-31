@@ -5,7 +5,6 @@ import { describeMoment } from "../state/clock.ts";
 
 const MENU = "earlier-texts";
 
-/** The texts that stood in the field before, newest first. */
 export function EarlierTexts() {
   const { versions, restore } = useApp().cards.ownRules;
   if (versions.length === 0) return null;

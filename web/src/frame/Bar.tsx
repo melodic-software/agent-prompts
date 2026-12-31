@@ -228,7 +228,6 @@ function ShownText({ built }: { readonly built: Built }) {
   );
 }
 
-/** The lower edge of every page: what Copy takes, the one main Copy, and what happened last. */
 export function Bar(props: BarProps) {
   const { name, hint, request } = props;
   const { describeStatus, undoOffer, notice } = useApp();

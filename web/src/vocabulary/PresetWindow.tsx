@@ -9,7 +9,6 @@ import { useDraft } from "../state/uiHooks.ts";
 
 const DRAFT = { name: "" };
 
-/** Keeps the lists that are on under a name. */
 export function PresetWindow() {
   const { lists, vocab, drafts, closeWindow, go } = useApp();
   const { fields, patch, clear } = useDraft(drafts, "save-preset", DRAFT);

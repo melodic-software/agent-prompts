@@ -88,7 +88,6 @@ export function parseVocabSections(content: string): VocabSection[] {
   return sections.filter((section) => section.items.length > 0);
 }
 
-/** A list with only the terms that have one of these ids, under the headings of their sections. */
 export function buildSelectedTermsMarkdown(
   title: string,
   sections: readonly VocabSection[],

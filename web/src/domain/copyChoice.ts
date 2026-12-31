@@ -18,7 +18,6 @@ interface WithTerms {
   readonly terms?: TickedTerms;
 }
 
-/** A prompt as it was copied: enough to build its text again with the own rules of now. */
 export interface PromptChoice extends Extras, WithTerms, Pick<TermsForm, "explained"> {
   readonly kind: "prompt";
   readonly slug: string;
@@ -26,11 +25,9 @@ export interface PromptChoice extends Extras, WithTerms, Pick<TermsForm, "explai
   readonly overridesOn: boolean;
   readonly settings: PromptSettings;
   readonly values: Readonly<Record<string, string>>;
-  /** null: the lists of the profile. */
   readonly lists: readonly string[] | null;
 }
 
-/** What goes along with a prompt, without the prompt. */
 export interface ExtrasChoice extends Extras, WithTerms, TermsForm {
   readonly kind: "extras";
   readonly task: string;
@@ -43,7 +40,6 @@ export interface ListsChoice extends WithTerms, TermsForm {
   readonly format: ListFormat;
 }
 
-/** Some terms of one list, ticked or not: one term, one section or the ones that a search found. */
 export interface TermsChoice extends TermsForm {
   readonly kind: "terms";
   readonly slug: string;
@@ -51,7 +47,6 @@ export interface TermsChoice extends TermsForm {
   readonly format: Exclude<ListFormat, "urls">;
 }
 
-/** One stage of a flow as a brief for an agent. */
 export interface StageChoice extends TermsForm {
   readonly kind: "stage";
   readonly flowId: string;
@@ -59,11 +54,9 @@ export interface StageChoice extends TermsForm {
   readonly modifiers: readonly string[];
 }
 
-/** The order to check a project against the terms of some lists. */
 export interface AssignmentChoice extends WithTerms, Pick<TermsForm, "explained"> {
   readonly kind: "assignment";
   readonly slugs: readonly string[];
-  /** The id of one of the `ASSIGNMENT_PURPOSES`. */
   readonly purpose: string;
   readonly tracker: TrackerMode;
   readonly design: DesignPosture;
@@ -85,14 +78,11 @@ export type CopyChoice =
 
 type ExtraKind = "task" | "lists" | "cards" | "own-rules";
 
-/** A copy button says what it stands for; what is set at the time of the press decides the choice. */
 export type CopyRequest =
   | {
       readonly from: "prompt-page" | "prompt-list";
       readonly slug: string;
-      /** Another form of the text for this copy only. */
       readonly outputMode?: OutputMode;
-      /** With the explanations of the terms, for this copy only. */
       readonly explained?: boolean;
     }
   | ({ readonly from: "extras"; readonly take: readonly ExtraKind[] } & TermsForm)
@@ -111,10 +101,8 @@ export type CopySettings = Pick<
   | "ownRulesOn"
 >;
 
-/** `<…>` stands where a person has to say something. */
 export const isPlaceholder = (value: string): boolean => /^<.+>$/s.test(value.trim());
 
-/** True while a copied text would hold a gap in the place of this value. */
 export function isValueMissing({ isLocal }: PromptItem, value: string): boolean {
   return isPlaceholder(value) || (isLocal === true && value.trim() === "");
 }
@@ -125,7 +113,6 @@ function isTaskWord(item: PromptItem | undefined, name: string): boolean {
   return !spec || isPlaceholder(spec.default);
 }
 
-/** The choice without end-to-end where a person chose it for one session: a reload ends that. */
 export function endSession(choice: CopyChoice): CopyChoice {
   if (choice.kind !== "prompt") return choice;
   const { settings, values } = choice;
@@ -138,7 +125,6 @@ export function endSession(choice: CopyChoice): CopyChoice {
   };
 }
 
-/** What may stay in the browser after the tab is closed: the choice without words for one task. */
 export function withoutTaskWords(choice: CopyChoice, prompts: readonly PromptItem[]): CopyChoice {
   if (choice.kind === "extras") return { ...choice, task: "" };
   if (choice.kind !== "prompt") return choice;

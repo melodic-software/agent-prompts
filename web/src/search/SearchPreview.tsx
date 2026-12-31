@@ -8,7 +8,6 @@ import { Icon } from "../look/Icon.tsx";
 import { KIND_SIGNS, placeOfHit } from "./hitLooks.ts";
 import { previewOf, summaryOf } from "./hitTexts.ts";
 
-/** What the marked hit holds, so that it need not be opened to be judged. */
 export const SearchPreview = memo(function SearchPreview({ hit }: { readonly hit: SearchHit }) {
   const app = useApp();
   const { look, label } = placeOfHit(hit, app.vocab);

@@ -11,7 +11,6 @@ interface ListGroupProps {
   readonly children: ReactNode;
 }
 
-/** A white panel with the name of its group on the pale color of the group. */
 export function ListGroup({ hue, icon, name, tools, children }: ListGroupProps) {
   return (
     <section className="list-group" data-hue={hue}>

@@ -27,19 +27,12 @@ interface SearchPassage {
 
 export interface SearchHit {
   readonly item: SearchItem;
-  /**
-   * Why the item was found; empty when the name itself matches. One passage for each section, the
-   * one with most of the words first. Open the item at `section`: a heading id, the id of a
-   * vocabulary section, or the order of a stage. `text` is the whole paragraph as the page shows it.
-   */
   readonly passages: readonly SearchPassage[];
-  /** The number of sections that match, including those without a passage here. */
   readonly passageCount: number;
 }
 
 export interface SearchResult {
   readonly hits: readonly SearchHit[];
-  /** The number of hits without the limit. */
   readonly total: number;
 }
 
@@ -151,10 +144,6 @@ function toHit(item: IndexedItem, query: TypedQuery): SearchHit {
 const ofKinds = (index: SearchIndex, kinds: readonly SearchKind[] | undefined): SearchIndex =>
   kinds ? index.filter((item) => kinds.includes(item.kind)) : index;
 
-/**
- * Finds items by name first, then by text. Equal matches stand in the order of SEARCH_KINDS and
- * then of the index, so own items win when they come first in it. Nothing typed gives no hits.
- */
 export function search(
   index: SearchIndex,
   query: string,
@@ -183,11 +172,6 @@ export function search(
   };
 }
 
-/**
- * For a phrase without a hit: the items that have most of its words. Rare words count more, and
- * words of the name count twice. They are not exact, and the interface must say so. Empty when the
- * search has a hit.
- */
 export function findNearest(
   index: SearchIndex,
   query: string,
