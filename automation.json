@@ -41,6 +41,13 @@
         "profile": {
           "workType": "security"
         }
+      },
+      "ad-hoc": {
+        "profile": {
+          "capabilityTier": "strong"
+        },
+        "effort": "high",
+        "maxTurns": 200
       }
     }
   },
