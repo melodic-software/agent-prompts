@@ -1,4 +1,4 @@
-import { createElement, type ReactNode, useMemo } from "react";
+import { createElement, type ReactNode, useId, useMemo } from "react";
 
 import { type AppRoute, href } from "../domain/addresses.ts";
 import { type MarkdownNode, parseMarkdown } from "../domain/markdown.ts";
@@ -42,7 +42,7 @@ function routeOf({ tab, id }: DocLinkTarget, hash: string): AppRoute {
 
 type Render = (node: MarkdownNode, key: number) => ReactNode;
 
-function renderWith(toSection: (id: string) => string): Render {
+function renderWith(toSection: (id: string) => string, idPrefix: string): Render {
   const render: Render = (node, key) => {
     const children = "children" in node ? node.children.map(render) : null;
     switch (node.type) {
@@ -62,7 +62,11 @@ function renderWith(toSection: (id: string) => string): Render {
       case "br":
         return createElement(node.type, { key });
       case "heading":
-        return createElement(`h${node.level}`, { key, id: node.id, tabIndex: -1 }, children);
+        return createElement(
+          `h${node.level}`,
+          { key, id: `${idPrefix}${node.id}`, tabIndex: -1 },
+          children,
+        );
       case "ol":
         return (
           <ol key={key} start={node.start}>
@@ -112,17 +116,20 @@ export function Markdown(props: MarkdownProps) {
   const { content, path, route, headingOffset, size = "part" } = props;
   const { docsByPath } = useApp();
   const base = route ? JSON.stringify(route) : "";
+  const ownPrefix = `${useId()}-`;
+  // Why: several parts stand on one page, and their headings must not take the ids of its fields.
+  const idPrefix = size === "page" ? "" : ownPrefix;
   const nodes = useMemo(() => {
     const page = base ? (JSON.parse(base) as AppRoute) : null;
     const toSection = (section: string) =>
-      page ? href({ ...page, section } as AppRoute) : `#${section}`;
+      page ? href({ ...page, section } as AppRoute) : `#${idPrefix}${section}`;
     return parseMarkdown(content, {
       docsByPath,
       currentDocPath: path,
       githubBaseBlobUrl: blobBaseUrl(manifest, "main"),
       headingOffset,
-    }).map(renderWith(toSection));
-  }, [content, path, base, headingOffset, docsByPath]);
+    }).map(renderWith(toSection, idPrefix));
+  }, [content, path, base, idPrefix, headingOffset, docsByPath]);
   return (
     <div className="reading" data-size={size}>
       {nodes}

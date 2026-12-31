@@ -27,10 +27,10 @@ function renderDoc(content, path, options = {}) {
     createElement(
       AppContext,
       { value: { docsByPath } },
-      createElement(Markdown, { content, path, ...options }),
+      createElement(Markdown, { content, path, size: "page", ...options }),
     ),
   );
-  return html.replace(/^<div class="reading" data-size="part">(.*)<\/div>$/s, "$1");
+  return html.replace(/^<div class="reading" data-size="page">(.*)<\/div>$/s, "$1");
 }
 
 describe("markdown heading anchors and cross-doc links", () => {
@@ -235,6 +235,13 @@ describe("links between the texts of the page", () => {
       /href="#\/guides\/working-with-ai\?section=next"/,
     );
   });
+});
+
+test("the headings of a part keep apart from the ids of the page around it", () => {
+  const html = renderDoc("[Task](#task)\n\n## Task", undefined, { size: "part" });
+  const [, id] = /<h2 id="([^"]+)"/.exec(html) ?? [];
+  assert.notEqual(id, "task");
+  assert.ok(html.includes(`href="#${id}"`), html);
 });
 
 describe("markdown headingOffset rendering", () => {
