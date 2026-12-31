@@ -2,16 +2,15 @@ import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
 
 import "./styles/tokens.css";
-import "./styles/base.css";
-import "./styles/views.css";
-import "./styles/cards.css";
+import "./styles/controls.css";
+import "./styles/frame.css";
+import "./styles/bar.css";
 import "./styles/markdown.css";
+import "./styles/prompts.css";
+import "./styles/reading.css";
 import "./styles/vocabulary.css";
-import "./styles/vocab-cards.css";
-import "./styles/vocab-panels.css";
-import "./styles/vocab-flows.css";
-import "./styles/ergonomics.css";
-import "./styles/vocab-ergonomics.css";
+import "./styles/search.css";
+import "./styles/windows.css";
 
 import { App } from "./App.tsx";
 

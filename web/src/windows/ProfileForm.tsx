@@ -1,0 +1,145 @@
+import { useRef, useState } from "react";
+
+import { PermissionButtons } from "../controls/PermissionButtons.tsx";
+import { href } from "../domain/addresses.ts";
+import type { Profile } from "../domain/types.ts";
+import { useApp } from "../frame/AppContext.tsx";
+import { Dialog } from "../frame/Dialog.tsx";
+import { useDraft } from "../state/uiHooks.ts";
+import { Setting, SettingsForm } from "./SettingsForm.tsx";
+
+interface ProfileFormProps {
+  readonly profile: Profile;
+  readonly isNew: boolean;
+  readonly onBack: () => void;
+}
+
+/** Everything that a profile says. Nothing holds before Save, and editing never switches the profile. */
+export function ProfileForm({ profile, isNew, onBack }: ProfileFormProps) {
+  const app = useApp();
+  const { drafts, activeProfile, saveProfile, duplicateProfile, deleteProfile, closeWindow } = app;
+  const draft = useDraft(drafts, `profile:${isNew ? "new" : profile.id}`, profile);
+  const [wasDraft] = useState(draft.isDirty);
+  const [isAsked, setIsAsked] = useState(false);
+  const nameField = useRef<HTMLInputElement>(null);
+  const { fields, patch, clear } = draft;
+  const inUse = profile.id === activeProfile.id;
+  const isMissing = isAsked && !fields.name.trim();
+  const isUniversal = profile.builtin === true;
+  const save = (use: boolean) => {
+    if (!fields.name.trim()) {
+      setIsAsked(true);
+      nameField.current?.focus();
+      return;
+    }
+    saveProfile({ ...fields, name: fields.name.trim() }, { use });
+    clear();
+    onBack();
+  };
+  return (
+    <Dialog
+      title={isNew ? "New profile" : `Profile ${profile.name}`}
+      main={
+        inUse
+          ? { label: "Save", run: () => save(false) }
+          : { label: "Save and use", run: () => save(true) }
+      }
+      more={
+        <>
+          {inUse ? null : (
+            <button type="button" className="button" onClick={() => save(false)}>
+              Save
+            </button>
+          )}
+          {isNew ? null : (
+            <button
+              type="button"
+              className="text-button"
+              onClick={() => {
+                duplicateProfile(profile);
+                onBack();
+              }}
+            >
+              Duplicate
+            </button>
+          )}
+          {isNew || isUniversal ? null : (
+            <button
+              type="button"
+              className="text-button"
+              onClick={() => {
+                deleteProfile(profile.id);
+                clear();
+                onBack();
+              }}
+            >
+              Delete
+            </button>
+          )}
+        </>
+      }
+      onClose={closeWindow}
+    >
+      <div className="window-body settings">
+        <p>
+          <button type="button" className="text-button" onClick={onBack}>
+            Back to settings
+          </button>
+        </p>
+        {wasDraft && draft.isDirty ? (
+          <p className="page-note">
+            This is a draft.{" "}
+            <button type="button" className="text-button" onClick={clear}>
+              Discard
+            </button>
+          </p>
+        ) : null}
+        {isUniversal ? null : (
+          <Setting label={isMissing ? "Name (needed)" : "Name"}>
+            {(id) => (
+              <input
+                ref={nameField}
+                id={id}
+                type="text"
+                autoComplete="off"
+                aria-invalid={isMissing || undefined}
+                value={fields.name}
+                onChange={(event) => patch({ name: event.target.value })}
+              />
+            )}
+          </Setting>
+        )}
+        <PermissionButtons
+          withPromptDefault
+          value={fields.deliveryMode}
+          onChange={(deliveryMode) => patch({ deliveryMode })}
+        />
+        {isUniversal ? (
+          <p>
+            <a href={href({ kind: "own-rules" })}>Your rules apply to every profile</a>
+          </p>
+        ) : (
+          <Setting label="Rules only for this profile">
+            {(id) => (
+              <textarea
+                id={id}
+                rows={6}
+                spellCheck={false}
+                value={fields.body}
+                onChange={(event) => patch({ body: event.target.value })}
+              />
+            )}
+          </Setting>
+        )}
+        <details className="more">
+          <summary>
+            <h3>More about the copies</h3>
+          </summary>
+          <div>
+            <SettingsForm of={fields} onChange={patch} />
+          </div>
+        </details>
+      </div>
+    </Dialog>
+  );
+}

@@ -69,6 +69,25 @@ describe("navigation", () => {
     assert.equal(fakes.window.scrollY, 90);
   });
 
+  test("Back from a section returns to where the page was read, a tab to where it was left", async () => {
+    const page = "#/rules/references/code-craft.md";
+    const tab = await openTab(page);
+    scrollBy(1500);
+    await browser.press(`${page}?section=quality-cleanup`);
+    scrollBy(2424);
+    await browser.press("#/cards");
+    scrollBy(10);
+    await browser.press(tab.current.tabHref("reading"));
+    assert.equal(fakes.window.scrollY, 2424);
+    await browser.back();
+    await browser.back();
+    assert.equal(browser.location.hash, `${page}?section=quality-cleanup`);
+    assert.equal(fakes.window.scrollY, 2424);
+    await browser.back();
+    assert.equal(browser.location.hash, page);
+    assert.equal(fakes.window.scrollY, 1500);
+  });
+
   test("the title gets the focus after a press, and nothing takes it when the page loads", async () => {
     const tab = await openTab(AUDIT);
     assert.deepEqual(browser.focused, []);

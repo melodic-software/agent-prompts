@@ -5,30 +5,32 @@ import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
 
 import { buildDocsByPath, normalizePosixPath, slugifyHeading } from "../src/domain/markdown.ts";
+import { parseAddress } from "../src/domain/routing.ts";
+import { blobBaseUrl } from "../src/domain/sources.ts";
 import { startComponentServer } from "./component-server.mjs";
 import { manifest } from "./support.mjs";
 
-const BLOB_BASE = "https://github.com/owner/repo/blob/main";
+const BLOB_BASE = blobBaseUrl(manifest, "main");
 const docsByPath = buildDocsByPath(manifest);
 
-const loadComponent = startComponentServer();
-let MarkdownView;
-let InlineCodeText;
+const load = startComponentServer();
+let Markdown;
+let AppContext;
 
 before(async () => {
-  ({ MarkdownView, InlineCodeText } = await loadComponent("MarkdownContent"));
+  ({ Markdown } = await load("controls/Markdown.tsx"));
+  ({ AppContext } = await load("frame/AppContext.tsx"));
 });
 
-function renderDoc(content, currentDocPath, headingOffset) {
-  return renderToStaticMarkup(
-    createElement(MarkdownView, {
-      content,
-      docsByPath,
-      currentDocPath,
-      blobBase: BLOB_BASE,
-      headingOffset,
-    }),
+function renderDoc(content, path, options = {}) {
+  const html = renderToStaticMarkup(
+    createElement(
+      AppContext,
+      { value: { docsByPath } },
+      createElement(Markdown, { content, path, ...options }),
+    ),
   );
+  return html.replace(/^<div class="reading" data-size="part">(.*)<\/div>$/s, "$1");
 }
 
 describe("markdown heading anchors and cross-doc links", () => {
@@ -38,7 +40,10 @@ describe("markdown heading anchors and cross-doc links", () => {
     assert.equal(slugifyHeading("`DELIVERY_MODE` & **Options**"), "deliverymode--options");
     assert.equal(slugifyHeading("Keep &amp;lt; as written"), "keep-lt-as-written");
     assert.equal(slugifyHeading("Drop &lt;b&gt;tags&lt;/b&gt; and 1 &lt; 2"), "drop-tags-and-1--2");
-    assert.match(renderDoc("## Escape &lt;b&gt; tags"), /<h2 id="escape-ltbgt-tags">/);
+    assert.match(
+      renderDoc("## Escape &lt;b&gt; tags"),
+      /<h2 id="escape-ltbgt-tags" tabindex="-1">/,
+    );
 
     const md = [
       "# Overview",
@@ -62,12 +67,12 @@ describe("markdown heading anchors and cross-doc links", () => {
 
     const html = renderDoc(md);
 
-    assert.match(html, /<h1 id="overview">Overview<\/h1>/);
-    assert.match(html, /<h2 id="notes">Notes<\/h2>/);
-    assert.match(html, /<h2 id="notes-1">Notes<\/h2>/);
-    assert.match(html, /<h3 id="notes-2">Notes<\/h3>/);
-    assert.match(html, /<a href="#overview" class="md-anchor-link">Overview<\/a>/);
-    assert.match(html, /<a href="#notes-1" class="md-anchor-link">Second Notes<\/a>/);
+    assert.match(html, /<h1 id="overview" tabindex="-1">Overview<\/h1>/);
+    assert.match(html, /<h2 id="notes" tabindex="-1">Notes<\/h2>/);
+    assert.match(html, /<h2 id="notes-1" tabindex="-1">Notes<\/h2>/);
+    assert.match(html, /<h3 id="notes-2" tabindex="-1">Notes<\/h3>/);
+    assert.match(html, /<a href="#overview">Overview<\/a>/);
+    assert.match(html, /<a href="#notes-1">Second Notes<\/a>/);
   });
 
   test("normalizePosixPath resolves same-directory, ./, and ../ relative paths", () => {
@@ -89,23 +94,20 @@ describe("markdown heading anchors and cross-doc links", () => {
     );
   });
 
-  test("resolves subdirectory relative links and cross-tab data-open-doc attributes", () => {
+  test("resolves subdirectory relative links and links to other tabs", () => {
     const rootDoc = manifest.rulesDocs.find((d) => d.id === "prompts/ROOT.md");
     assert.ok(rootDoc);
     const rootHtml = renderDoc(rootDoc.content, rootDoc.path);
-    assert.match(
-      rootHtml,
-      /data-open-doc="rules:prompts\/references\/verification-and-quality\.md"/,
-    );
+    assert.match(rootHtml, /href="#\/rules\/references\/verification-and-quality\.md"/);
 
     const vocabIndexHtml = renderDoc(
       manifest.vocabularyIndex.content,
       manifest.vocabularyIndex.path,
     );
-    assert.match(vocabIndexHtml, /data-open-doc="vocabulary:__flows__"/);
-    assert.match(vocabIndexHtml, /data-open-doc="vocabulary:domain:design"/);
-    assert.match(vocabIndexHtml, /data-open-doc="vocabulary:domain:games"/);
-    assert.match(vocabIndexHtml, /data-open-doc="vocabulary:domain:audio"/);
+    assert.match(vocabIndexHtml, /href="#\/vocabulary\/flows"/);
+    assert.match(vocabIndexHtml, /href="#\/vocabulary\/domains\/design"/);
+    assert.match(vocabIndexHtml, /href="#\/vocabulary\/domains\/games"/);
+    assert.match(vocabIndexHtml, /href="#\/vocabulary\/domains\/audio"/);
 
     const firstFlow = manifest.vocabFlows[0];
     assert.ok(firstFlow);
@@ -113,37 +115,34 @@ describe("markdown heading anchors and cross-doc links", () => {
       `See [${firstFlow.id}.md](${firstFlow.id}.md).`,
       "prompts/vocabulary/flows/README.md",
     );
-    assert.match(flowIndexHtml, new RegExp(`data-open-doc="vocabulary:flow:${firstFlow.id}"`));
+    assert.match(flowIndexHtml, new RegExp(`href="#/vocabulary/flows/${firstFlow.id}"`));
 
     const flowFileHtml = renderDoc("Use [typography](../design/typography.md).", firstFlow.path);
-    assert.match(flowFileHtml, /data-open-doc="vocabulary:typography"/);
+    assert.match(flowFileHtml, /href="#\/vocabulary\/design\/typography"/);
 
     const designDomain = manifest.vocabDomains.find((d) => d.slug === "design");
     assert.ok(designDomain);
     const designHtml = renderDoc(designDomain.content, designDomain.path);
-    assert.match(designHtml, /data-open-doc="vocabulary:typography"/);
+    assert.match(designHtml, /href="#\/vocabulary\/design\/typography"/);
 
     const audioDomain = manifest.vocabDomains.find((d) => d.slug === "audio");
     assert.ok(audioDomain);
     const audioHtml = renderDoc(audioDomain.content, audioDomain.path);
-    assert.match(audioHtml, /data-open-doc="vocabulary:audio-dsp"/);
+    assert.match(audioHtml, /href="#\/vocabulary\/audio\/audio-dsp"/);
 
     const guide = manifest.guides[0];
     assert.ok(guide);
     const guideHtml = renderDoc(guide.content, guide.path);
-    assert.match(guideHtml, /data-open-doc="vocabulary:__index__"/);
+    assert.match(guideHtml, /href="#\/vocabulary"/);
     assert.match(
       guideHtml,
-      /href="https:\/\/github\.com\/owner\/repo\/blob\/main\/tasks\/reframe-problem-vocabulary\/README\.md"/,
+      /href="https:\/\/github\.com\/[^"]+\/blob\/main\/tasks\/reframe-problem-vocabulary\/README\.md"/,
     );
   });
 
-  test("preserves optional #anchor hash on cross-doc .md links", () => {
+  test("a link to the presets of the index opens the page Presets", () => {
     const html = renderDoc("See [**Presets**](vocabulary/README.md#presets).", "prompts/ROOT.md");
-    assert.equal(
-      html,
-      '<div class="md-view"><p>See <button type="button" class="md-rel-link" data-open-doc="vocabulary:__index__" data-open-hash="presets"><strong>Presets</strong></button>.</p></div>',
-    );
+    assert.equal(html, '<p>See <a href="#/vocabulary/presets"><strong>Presets</strong></a>.</p>');
   });
 
   test("renders spaced rules and long dash runs that end in text without delay", () => {
@@ -172,17 +171,17 @@ describe("markdown heading anchors and cross-doc links", () => {
     ].join("\n");
 
     const html = renderDoc(md);
-    assert.match(html, /<pre><code class="language-bash">echo ok<\/code><\/pre>/);
-    assert.match(html, /<pre><code class="language-ts">const x = 1;<\/code><\/pre>/);
+    assert.match(html, /<pre><code>echo ok<\/code><\/pre>/);
+    assert.match(html, /<pre><code>const x = 1;<\/code><\/pre>/);
     assert.match(html, /<pre><code>plain<\/code><\/pre>/);
-    assert.match(html, /<h2 id="section"><\/h2>/);
+    assert.match(html, /<h2 id="section" tabindex="-1"><\/h2>/);
   });
 
   test("avoids double-escaping & in links/hashes and protects link tags from emphasis and nested autolinks", () => {
     const md = [
       "- [Query](https://example.com?a=1&b=2)",
       "- [Local hash](#x&y)",
-      "- [Cross doc](vocabulary/README.md#a&b)",
+      "- [Cross doc](references/code-craft.md#a&b)",
       "- [Fallback doc](missing.md#c&d)",
       "- [**Bold** link](https://example.com/a**b**c/d*e*f)",
       "- Bare starred URL: https://example.com/foo**bar**baz",
@@ -194,10 +193,10 @@ describe("markdown heading anchors and cross-doc links", () => {
     assert.doesNotMatch(html, /&amp;amp;/);
     assert.match(html, /href="https:\/\/example\.com\?a=1&amp;b=2"/);
     assert.match(html, /href="#x&amp;y"/);
-    assert.match(html, /data-open-doc="vocabulary:__index__" data-open-hash="a&amp;b"/);
+    assert.match(html, /href="#\/rules\/references\/code-craft\.md\?section=a%26b"/);
     assert.match(
       html,
-      /href="https:\/\/github\.com\/owner\/repo\/blob\/main\/prompts\/missing\.md#c&amp;d"/,
+      /href="https:\/\/github\.com\/[^"]+\/blob\/main\/prompts\/missing\.md#c&amp;d"/,
     );
     assert.match(
       html,
@@ -212,6 +211,29 @@ describe("markdown heading anchors and cross-doc links", () => {
       /<a href="https:\/\/b\.com" target="_blank" rel="noopener noreferrer">See \(https:\/\/a\.com\)<\/a>/,
     );
     assert.doesNotMatch(html, /<a [^>]*>[^<]*<a /);
+  });
+});
+
+describe("links between the texts of the page", () => {
+  const shelf = { manifest, localPrompts: [], localVocabs: [], customVocabPresets: [] };
+  const texts = [...manifest.rulesDocs, ...manifest.guides, ...manifest.vocabDomains];
+
+  test("every link in a text leads to a page that exists", () => {
+    const lost = texts.flatMap(({ path, content }) =>
+      [...renderDoc(content, path).matchAll(/href="(#\/[^"]*)"/g)]
+        .map(([, address]) => address)
+        .filter((address) => parseAddress(address, shelf)?.missing !== null)
+        .map((address) => `${path}: ${address}`),
+    );
+    assert.deepEqual(lost, []);
+  });
+
+  test("a link to a section keeps the page of the text", () => {
+    const route = { kind: "guide", slug: "working-with-ai" };
+    assert.match(
+      renderDoc("[Next](#next)", undefined, { route }),
+      /href="#\/guides\/working-with-ai\?section=next"/,
+    );
   });
 });
 
@@ -231,18 +253,18 @@ describe("markdown headingOffset rendering", () => {
     ].join("\n");
 
     const defaultHtml = renderDoc(md);
-    assert.match(defaultHtml, /<h1 id="overview">Overview<\/h1>/);
-    assert.match(defaultHtml, /<h2 id="details">Details<\/h2>/);
-    assert.match(defaultHtml, /<h5 id="almost-deep">Almost Deep<\/h5>/);
-    assert.match(defaultHtml, /<h6 id="deep">Deep<\/h6>/);
+    assert.match(defaultHtml, /<h1 id="overview" tabindex="-1">Overview<\/h1>/);
+    assert.match(defaultHtml, /<h2 id="details" tabindex="-1">Details<\/h2>/);
+    assert.match(defaultHtml, /<h5 id="almost-deep" tabindex="-1">Almost Deep<\/h5>/);
+    assert.match(defaultHtml, /<h6 id="deep" tabindex="-1">Deep<\/h6>/);
 
-    const shiftedHtml = renderDoc(md, undefined, 1);
-    assert.match(shiftedHtml, /<a href="#overview" class="md-anchor-link">Overview<\/a>/);
-    assert.match(shiftedHtml, /<a href="#deep" class="md-anchor-link">Deep<\/a>/);
-    assert.match(shiftedHtml, /<h2 id="overview">Overview<\/h2>/);
-    assert.match(shiftedHtml, /<h3 id="details">Details<\/h3>/);
-    assert.match(shiftedHtml, /<h6 id="almost-deep">Almost Deep<\/h6>/);
-    assert.match(shiftedHtml, /<h6 id="deep">Deep<\/h6>/);
+    const shiftedHtml = renderDoc(md, undefined, { headingOffset: 1 });
+    assert.match(shiftedHtml, /<a href="#overview">Overview<\/a>/);
+    assert.match(shiftedHtml, /<a href="#deep">Deep<\/a>/);
+    assert.match(shiftedHtml, /<h2 id="overview" tabindex="-1">Overview<\/h2>/);
+    assert.match(shiftedHtml, /<h3 id="details" tabindex="-1">Details<\/h3>/);
+    assert.match(shiftedHtml, /<h6 id="almost-deep" tabindex="-1">Almost Deep<\/h6>/);
+    assert.match(shiftedHtml, /<h6 id="deep" tabindex="-1">Deep<\/h6>/);
     assert.doesNotMatch(shiftedHtml, /<h1\b/);
     assert.doesNotMatch(shiftedHtml, /<h7\b/);
   });
@@ -261,76 +283,57 @@ describe("markdown rendering", () => {
     assert.match(html, /href="https:\/\/example\.com"/);
   });
 
-  test("renders tables inside scrollable wrapper and converts relative .md links to doc buttons", () => {
+  test("renders tables inside scrollable wrapper and turns relative .md links into links of the page", () => {
     const rootDoc = manifest.rulesDocs.find((d) => d.id === "prompts/ROOT.md");
     assert.ok(rootDoc);
     const html = renderDoc(rootDoc.content);
 
-    assert.match(html, /<div class="md-table-wrap"><table>/);
-    assert.match(html, /data-open-doc="rules:prompts\/references\/verification-and-quality\.md"/);
+    assert.match(html, /<div class="scroll-area reading-table" tabindex="0"><table>/);
+    assert.match(html, /href="#\/rules\/references\/verification-and-quality\.md"/);
   });
 
   test("ends a paragraph at a rule, bullet list, or numbered list", () => {
     const html = renderDoc("one\n***\ntwo\n- a\n- b\n\nthree\n1. c\n2. d");
     assert.equal(
       html,
-      '<div class="md-view"><p>one</p><hr/><p>two</p><ul><li>a</li><li>b</li></ul><p>three</p><ol><li>c</li><li>d</li></ol></div>',
+      "<p>one</p><hr/><p>two</p><ul><li>a</li><li>b</li></ul><p>three</p><ol><li>c</li><li>d</li></ol>",
     );
     assert.match(renderDoc("- a\n* b\nthree"), /<ul><li>a<\/li><\/ul><ul><li>b three<\/li><\/ul>/);
   });
 
   test("formats inline backticks safely without allowing raw HTML", () => {
-    const text = "Paste into `## Overrides` <img src=x>";
-    const html = renderToStaticMarkup(createElement(InlineCodeText, { text }));
-    assert.match(html, /<code class="inline-code">## Overrides<\/code>/);
-    assert.doesNotMatch(html, /<img/);
-    assert.match(renderDoc(text), /<code>## Overrides<\/code> &lt;img src=x&gt;/);
-  });
-
-  test("shows a hint for empty documents", () => {
-    assert.equal(
-      renderDoc(" \n\t"),
-      '<div class="md-view"><p class="field-hint">Empty document.</p></div>',
-    );
+    const html = renderDoc("Paste into `## Overrides` <img src=x>");
+    assert.match(html, /<code>## Overrides<\/code> &lt;img src=x&gt;/);
   });
 
   test("nests bullet lists inside their parent item", () => {
     const html = renderDoc("- parent\n  - one\n  - two\n- sibling");
-    assert.equal(
-      html,
-      '<div class="md-view"><ul><li>parent<ul><li>one</li><li>two</li></ul></li><li>sibling</li></ul></div>',
-    );
+    assert.equal(html, "<ul><li>parent<ul><li>one</li><li>two</li></ul></li><li>sibling</li></ul>");
   });
 
   test("continues the ordered list after a nested list and respects its start", () => {
     const html = renderDoc("3. parent\n   1. nested\n4. next");
-    assert.equal(
-      html,
-      '<div class="md-view"><ol start="3"><li>parent<ol><li>nested</li></ol></li><li>next</li></ol></div>',
-    );
+    assert.equal(html, '<ol start="3"><li>parent<ol><li>nested</li></ol></li><li>next</li></ol>');
   });
 
   test("keeps indented fences inside the list item with literal code", () => {
     const html = renderDoc("1. run\n   ```js\n   if (a < b) {\n     go();\n   }\n   ```\n2. done");
     assert.equal(
       html,
-      '<div class="md-view"><ol><li>run<pre><code class="language-js">if (a &lt; b) {\n  go();\n}</code></pre></li><li>done</li></ol></div>',
+      '<ol><li>run<div class="scroll-area reading-code" tabindex="0"><pre><code>if (a &lt; b) {\n  go();\n}</code></pre></div></li><li>done</li></ol>',
     );
   });
 
   test("preserves paragraphs in loose lists", () => {
     const html = renderDoc("- first\n\n  second\n\n- next");
-    assert.equal(
-      html,
-      '<div class="md-view"><ul><li><p>first</p><p>second</p></li><li><p>next</p></li></ul></div>',
-    );
+    assert.equal(html, "<ul><li><p>first</p><p>second</p></li><li><p>next</p></li></ul>");
   });
 
   test("resolves relative JSON files to GitHub blob links", () => {
     const html = renderDoc("[Kernel](../kernel.json#sections)", "prompts/cards/example.md");
     assert.equal(
       html,
-      `<div class="md-view"><p><a href="${BLOB_BASE}/prompts/kernel.json#sections" target="_blank" rel="noopener noreferrer">Kernel</a></p></div>`,
+      `<p><a href="${BLOB_BASE}/prompts/kernel.json#sections" target="_blank" rel="noopener noreferrer">Kernel</a></p>`,
     );
   });
 
@@ -350,7 +353,7 @@ describe("markdown rendering", () => {
       "//example.com",
     ]) {
       const text = `[label](${href})`;
-      assert.equal(renderDoc(text), `<div class="md-view"><p>${text}</p></div>`);
+      assert.equal(renderDoc(text), `<p>${text}</p>`);
     }
     const html = renderDoc("a@example.com www.example.com http://example.com https://example.com");
     assert.match(html, /a@example.com www.example.com <a href="http:\/\/example.com"/);

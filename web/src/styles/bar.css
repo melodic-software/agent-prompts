@@ -1,0 +1,446 @@
+.bar {
+  position: fixed;
+  inset: auto 0 0;
+  z-index: 12;
+}
+
+.bar-line {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  height: var(--bar-height);
+  padding-inline: 24px;
+  border-top: 1px solid var(--line);
+  background: var(--surface);
+}
+
+.bar-words {
+  display: grid;
+  flex: 1;
+  min-width: 0;
+  align-content: center;
+}
+
+.bar-now {
+  display: flex;
+  align-items: center;
+  gap: 0 var(--space-4);
+  height: 28px;
+  min-width: 0;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+/* Why: the line cuts what is too long, but never the outline of the focus. */
+.bar-now,
+.bar-status {
+  margin: -2px -4px;
+  padding: 2px 4px;
+  box-sizing: content-box;
+}
+
+.bar-now .text-button {
+  min-height: 24px;
+}
+
+.bar-name {
+  min-width: 80px;
+  overflow: hidden;
+  font-weight: 600;
+  text-overflow: ellipsis;
+}
+
+.bar-now[data-long] .bar-name {
+  flex: none;
+  min-width: 0;
+}
+
+.bar-now > :not(.bar-name) {
+  flex: none;
+}
+
+.bar-parts {
+  display: flex;
+  gap: 0 var(--space-4);
+}
+
+.part {
+  display: flex;
+  align-items: center;
+}
+
+.part[data-tone="muted"] {
+  color: var(--ink-muted);
+}
+
+.part[data-tone="warn"] {
+  color: var(--warn);
+}
+
+.part .text-button {
+  color: inherit;
+}
+
+.part .part-act {
+  margin-left: var(--space-2);
+  color: var(--accent);
+}
+
+.part .icon-button {
+  width: 24px;
+  height: 24px;
+}
+
+.part .icon {
+  width: 14px;
+  height: 14px;
+}
+
+.parts-short {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  min-height: 24px;
+  padding: 0;
+  border: 0;
+  background: none;
+  text-align: start;
+}
+
+.parts-short:hover {
+  color: var(--accent);
+}
+
+.bar-status {
+  display: flex;
+  align-items: center;
+  gap: 0 var(--space-3);
+  min-width: 0;
+  overflow: hidden;
+  color: var(--ink-muted);
+  font-size: var(--text-s);
+  line-height: var(--line-s);
+  white-space: nowrap;
+}
+
+.bar-status:not(:has(.bar-message:not(:empty), button)) {
+  display: none;
+}
+
+.bar-message {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.bar-message[data-tone="warn"] {
+  color: var(--warn);
+}
+
+.bar-message[data-tone="danger"] {
+  color: var(--danger);
+}
+
+.bar-undo {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+}
+
+.bar-message .icon {
+  margin-right: var(--space-1);
+  width: 14px;
+  height: 14px;
+  vertical-align: -2px;
+}
+
+.bar-status .text-button {
+  flex: none;
+  min-height: 24px;
+}
+
+.bar-status .icon-button {
+  width: 24px;
+  height: 24px;
+}
+
+.bar-controls {
+  display: flex;
+  flex: none;
+  align-items: center;
+  gap: var(--space-4);
+}
+
+.bar .button-main {
+  min-width: 150px;
+}
+
+.bar .button-main .keys {
+  margin-left: var(--space-1);
+  font-weight: 400;
+}
+
+.bar-notice {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  min-height: 36px;
+  padding-inline: 24px;
+  border-top: 1px solid var(--line);
+  background: var(--warn-tint);
+}
+
+.bar-notice[data-tone="danger"] {
+  background: var(--danger-tint);
+}
+
+main:has(.bar-notice) {
+  padding-bottom: calc(var(--bar-height) + 84px);
+}
+
+.menu {
+  position: fixed;
+  inset: auto 24px calc(var(--bar-height) + var(--space-2)) auto;
+  width: max-content;
+  max-width: min(400px, 100vw - 24px);
+  max-height: calc(100dvh - var(--bar-height) - var(--space-6));
+  margin: 0;
+  padding: 6px;
+  overflow: auto;
+  border: 1px solid var(--line-control);
+  border-radius: var(--radius-l);
+  background: var(--surface);
+  color: var(--ink);
+  box-shadow: var(--shadow-lg);
+}
+
+.menu-item {
+  display: block;
+  width: 100%;
+  padding: var(--space-2) var(--space-3);
+  border: 0;
+  border-radius: var(--radius-s);
+  background: none;
+  color: var(--ink);
+  text-align: start;
+}
+
+.menu-item:hover {
+  background: var(--hover);
+  text-decoration: none;
+}
+
+.menu-item small {
+  display: block;
+  color: var(--ink-muted);
+}
+
+.menu.parts-sheet {
+  inset: auto auto calc(var(--bar-height) + var(--space-2)) 24px;
+  min-width: 320px;
+}
+
+.parts-sheet .bar-parts {
+  display: block;
+}
+
+.parts-sheet .part {
+  justify-content: space-between;
+  min-height: 40px;
+  padding-left: var(--space-3);
+}
+
+.parts-sheet .part .icon-button {
+  width: 40px;
+  height: 40px;
+}
+
+.menu-group {
+  margin-top: 6px;
+  padding-top: 6px;
+  border-top: 1px solid var(--line);
+}
+
+.text-panel {
+  position: fixed;
+  inset: var(--header-height) 0 var(--bar-height) auto;
+  z-index: 11;
+  display: flex;
+  flex-direction: column;
+  width: var(--panel-width);
+  max-width: 100vw;
+  border-left: 1px solid var(--line);
+  background: var(--code);
+  box-shadow: var(--shadow-lg);
+}
+
+.text-panel header {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  padding: var(--space-2) var(--space-2) var(--space-2) var(--space-4);
+  border-bottom: 1px solid var(--line);
+}
+
+.text-panel header p {
+  grid-column: 1 / -1;
+  color: var(--ink-muted);
+  font-size: var(--text-s);
+  line-height: var(--line-s);
+}
+
+.text-panel h2 small {
+  color: var(--ink-muted);
+  font-weight: 400;
+}
+
+.text-panel .scroll-area {
+  flex: 1;
+  padding: var(--space-3) var(--space-4) var(--space-6);
+}
+
+.text-panel pre {
+  margin: 0;
+  font-family: var(--mono);
+  font-size: var(--text-s);
+  line-height: var(--line-m);
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+
+@media (width >= 1200px) {
+  .text-panel {
+    box-shadow: none;
+  }
+
+  .page:has(.text-panel) {
+    margin-right: var(--panel-width);
+  }
+}
+
+@media (width < 1200px) {
+  .bar .button-main .keys {
+    display: none;
+  }
+}
+
+@media (width < 1100px) {
+  .bar-line,
+  .bar-notice {
+    padding-inline: 16px;
+  }
+}
+
+@media (width < 860px) {
+  .bar-line {
+    display: grid;
+    grid-template-rows: 20px 44px;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 5px var(--space-3);
+    align-content: center;
+    padding-inline: 12px;
+  }
+
+  .bar-line .parts-short {
+    grid-column: 1 / -1;
+    width: 100%;
+    min-height: 20px;
+    overflow: hidden;
+    font-size: var(--text-s);
+    line-height: 20px;
+    white-space: nowrap;
+  }
+
+  .parts-short .icon {
+    flex: none;
+    margin-left: auto;
+  }
+
+  .parts-words {
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .bar-line > :last-child {
+    grid-column: 2;
+  }
+
+  .bar-phone-words {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+    min-width: 0;
+    line-height: 1.25rem;
+  }
+
+  .bar-phone-words > :first-child {
+    display: -webkit-box;
+    min-width: 0;
+    overflow: hidden;
+    white-space: normal;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+  }
+
+  .bar-phone-words .bar-undo button {
+    min-width: 40px;
+    min-height: 44px;
+  }
+
+  .sheet-own {
+    display: grid;
+    padding-inline: var(--space-3);
+  }
+
+  .sheet-own > * {
+    min-height: 44px;
+  }
+
+  .bar .button-main {
+    min-width: 0;
+    min-height: 44px;
+  }
+
+  .bar-notice {
+    gap: var(--space-3);
+    padding: var(--space-2) 12px;
+    font-size: var(--text-s);
+    line-height: var(--line-s);
+  }
+
+  .bar-notice .text-button {
+    white-space: nowrap;
+  }
+
+  .menu,
+  .menu.parts-sheet {
+    inset: auto 12px calc(var(--bar-height) + var(--space-2));
+    width: auto;
+    min-width: 0;
+    max-width: none;
+  }
+
+  .menu-item {
+    min-height: 44px;
+  }
+
+  .text-panel {
+    inset: 0 0 var(--bar-height);
+    width: auto;
+    border: 0;
+  }
+
+  /* Why: the keyboard takes half of the screen; one row with Copy is enough while somebody types. */
+  :root:has(main :is(input:not([type="checkbox"]), textarea):focus) {
+    --bar-height: 56px;
+
+    .bar-line {
+      grid-template-rows: 44px;
+    }
+
+    .bar-line .parts-short {
+      display: none;
+    }
+  }
+}

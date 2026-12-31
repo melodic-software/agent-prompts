@@ -1,0 +1,125 @@
+.search-window {
+  max-height: 80dvh;
+  margin-top: 8dvh;
+}
+
+.search.window-body {
+  display: flex;
+  flex-direction: column;
+  padding: 0;
+  overflow: hidden;
+}
+
+.search-field {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-2) var(--space-4);
+  border-bottom: 1px solid var(--line);
+}
+
+.search-field input[type="search"] {
+  flex: 1;
+  min-width: 0;
+  min-height: 40px;
+  padding: 0;
+  border: 0;
+  outline: none;
+  font-size: var(--text-l);
+}
+
+.search-field input::-webkit-search-cancel-button {
+  display: none;
+}
+
+.search-field:has(input:focus-visible) {
+  box-shadow: inset 0 -2px 0 var(--accent);
+}
+
+.search-said,
+.search-keys {
+  padding: var(--space-2) var(--space-4);
+  color: var(--ink-muted);
+  font-size: var(--text-s);
+  line-height: var(--line-s);
+}
+
+.search-keys {
+  border-top: 1px solid var(--line);
+}
+
+.search-results {
+  flex: 1;
+  min-height: 0;
+  padding: 0 var(--space-2) var(--space-2);
+  overflow: auto;
+}
+
+.search-results > .text-button {
+  margin: var(--space-1) var(--space-2);
+}
+
+.hit {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  border-radius: var(--radius-s);
+}
+
+.hit[data-marked] {
+  background: var(--selected);
+}
+
+.hit-words {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 0 var(--space-3);
+  padding: 6px var(--space-2);
+  border: 0;
+  background: none;
+  color: var(--ink);
+  text-align: start;
+}
+
+.hit-words:hover {
+  text-decoration: none;
+}
+
+.hit-name {
+  font-weight: 600;
+}
+
+.hit-kind,
+.hit-purpose {
+  color: var(--ink-muted);
+  font-size: var(--text-s);
+  line-height: 1.25rem;
+}
+
+.hit-purpose {
+  grid-column: 1 / -1;
+  overflow-wrap: anywhere;
+}
+
+.hit mark {
+  background: none;
+  color: inherit;
+  text-decoration: underline 2px var(--accent);
+  text-underline-offset: 3px;
+}
+
+.pasted p {
+  grid-column: 1 / -1;
+  padding: 0 var(--space-2) 6px;
+}
+
+@media (width < 860px) {
+  .search-window {
+    max-height: none;
+    margin: auto;
+  }
+
+  .search-keys {
+    display: none;
+  }
+}
