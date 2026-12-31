@@ -3,6 +3,7 @@ import { Row } from "../controls/Row.tsx";
 import { SwitchLine } from "../controls/Switch.tsx";
 import { type AppRoute, href } from "../domain/addresses.ts";
 import type { CopyRequest } from "../domain/copyChoice.ts";
+import { pluralizeTerms } from "../domain/copyParts.ts";
 import { pluralizeLists } from "../domain/effectiveSettings.ts";
 import type { VocabDoc, VocabPreset } from "../domain/types.ts";
 import { resolveVocabDocs } from "../domain/vocabulary.ts";
@@ -18,13 +19,13 @@ const firstTerms = ({ previewTerms, summary }: VocabDoc): string =>
     .map((term) => term.replace(/\s*\(.*$/, "").replaceAll("`", ""))
     .join(", ") || summary;
 
-/** Lists with a switch, their first terms and a copy of each alone. */
+/** Lists with a switch, their first terms, their size and a copy of each alone. */
 export function ListRows({ docs }: { readonly docs: readonly VocabDoc[] }) {
   const { lists } = useApp();
   return (
     <div className="list-rows">
       {docs.map((doc) => {
-        const { slug, domainSlug, title } = doc;
+        const { slug, domainSlug, title, termCount } = doc;
         const on = lists.on.includes(slug);
         return (
           <Row
@@ -35,7 +36,9 @@ export function ListRows({ docs }: { readonly docs: readonly VocabDoc[] }) {
             on={on}
             onSwitch={() => lists.setOn([slug], !on)}
             copy={chooseLists({ slugs: [slug] })}
-          />
+          >
+            <small className="muted">{pluralizeTerms(termCount)}</small>
+          </Row>
         );
       })}
     </div>
@@ -86,7 +89,7 @@ export function PresetRows({ presets }: { readonly presets: readonly VocabPreset
           on={false}
           copy={chooseLists({ slugs })}
         >
-          <span className="muted small">{pluralizeLists(slugs.length)}</span>
+          <small className="muted">{pluralizeLists(slugs.length)}</small>
         </Row>
       ))}
     </div>
