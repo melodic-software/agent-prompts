@@ -67,6 +67,10 @@ export function getVocabDomainKey(doc: VocabDoc): string {
   return doc.isLocal ? "local" : "custom";
 }
 
+export function getSubGroupLabel(doc: Pick<VocabDoc, "domain" | "subGroup">): string | null {
+  return doc.subGroup === doc.domain ? null : doc.subGroup;
+}
+
 export function getVocabFamilyKey(doc: VocabDoc): string {
   if (doc.isLocal || doc.domainSlug === "local" || doc.domainSlug === "custom") return "local";
   return doc.familySlug;

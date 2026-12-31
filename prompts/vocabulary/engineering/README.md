@@ -23,7 +23,7 @@ Code craftsmanship, defect-focused review, developer interfaces across APIs/SDKs
 | Title | File | Scope | Related | When to Load |
 | :--- | :--- | :--- | :--- | :--- |
 | Developer Experience | [developer-experience.md](developer-experience.md) | Universal | `api-design`, `sdk-design`, `cli-design`, `technical-documentation`, `platform-engineering` | Onboarding speed, diagnostics, local feedback loops, error ergonomics, and discoverability |
-| API Design | [api-design.md](api-design.md) | Backend, Web | `sdk-design`, `software-architecture`, `integration-patterns`, `security`, `networking` | Protocol contracts, pagination, idempotency, versioning, error shapes, and backward compatibility |
+| API Design | [api-design.md](api-design.md) | Backend, Web | `sdk-design`, `software-architecture`, `integration-patterns`, `databases`, `security`, `networking` | Protocol contracts, pagination, idempotency, versioning, error shapes, and backward compatibility |
 | SDK Design | [sdk-design.md](sdk-design.md) | Universal | `api-design`, `developer-experience`, `programming-languages`, `technical-documentation` | Client library ergonomics, strong typing, retries, auth hooks, and idiomatic language surfaces |
 | CLI Design | [cli-design.md](cli-design.md) | Universal | `developer-experience`, `usability`, `ux-writing`, `technical-documentation` | Flags, subcommands, exit codes, piping, machine/human output, help text, and interactivity |
 | Technical Documentation | [technical-documentation.md](technical-documentation.md) | Universal | `developer-experience`, `api-design`, `software-architecture`, `information-architecture`, `ux-writing` | Diataxis structure, RFCs, API references, controlled technical prose, and maintainability |

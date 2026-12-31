@@ -19,6 +19,7 @@ export {
   getAdjacentDomains,
   getRelatedVocabs,
   getSelectionSuggestions,
+  getSubGroupLabel,
   getVocabDomainKey,
   getVocabFamilyKey,
   groupDomainsByFamily,

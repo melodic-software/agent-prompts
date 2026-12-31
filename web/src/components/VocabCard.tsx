@@ -1,7 +1,7 @@
 import { useMemo } from "react";
 
 import type { VocabDoc } from "../domain/types.ts";
-import { estimateVocabTokens, getVocabFamilyKey } from "../domain/vocabulary.ts";
+import { estimateVocabTokens, getSubGroupLabel, getVocabFamilyKey } from "../domain/vocabulary.ts";
 
 export function VocabSelectToggle(props: {
   readonly slug: string;
@@ -35,6 +35,7 @@ export function VocabCard(props: VocabCardProps) {
   const { doc, selected, showDomainBadge, relatedDocs, onToggleSelect, onInspect, onCopySingle } =
     props;
   const familyKey = getVocabFamilyKey(doc);
+  const subGroup = getSubGroupLabel(doc);
   const preview = doc.previewTerms.slice(0, 4);
   const remainingTerms = Math.max(0, doc.termCount - preview.length);
   const estTokens = useMemo(() => estimateVocabTokens([doc]), [doc]);
@@ -65,7 +66,7 @@ export function VocabCard(props: VocabCardProps) {
             {doc.domain}
           </span>
         ) : null}
-        <span className="scope-badge">{doc.subGroup}</span>
+        {subGroup ? <span className="scope-badge">{subGroup}</span> : null}
         {doc.scope.map((sc) => (
           <span key={sc} className="scope-badge">
             {sc}
@@ -139,6 +140,7 @@ interface VocabCompactRowProps {
 export function VocabCompactRow(props: VocabCompactRowProps) {
   const { doc, selected, onToggleSelect, onInspect, onCopySingle } = props;
   const familyKey = getVocabFamilyKey(doc);
+  const subGroup = getSubGroupLabel(doc);
   const previewText = doc.previewTerms.slice(0, 3).join(" · ") || doc.summary;
 
   return (
@@ -158,7 +160,7 @@ export function VocabCompactRow(props: VocabCompactRowProps) {
         >
           {doc.title}
         </button>
-        <div className="vocab-mono-meta">{doc.subGroup}</div>
+        {subGroup ? <div className="vocab-mono-meta">{subGroup}</div> : null}
       </div>
 
       <div>
