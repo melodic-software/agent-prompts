@@ -85,7 +85,7 @@ function Actions({ item }: { readonly item: PromptItem }) {
             }
           >
             <Icon name={isLocal ? "pen" : "duplicate"} />
-            {isLocal ? "Edit" : "Duplicate"}
+            {isLocal ? "Edit" : "Edit a copy"}
           </button>
         </>
       )}

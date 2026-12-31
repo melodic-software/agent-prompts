@@ -166,7 +166,7 @@ function Actions({ doc }: { readonly doc: VocabDoc }) {
         onClick={() => openWindow({ kind: "edit-list", ...(isLocal ? { slug } : { from: slug }) })}
       >
         <Icon name={isLocal ? "pen" : "duplicate"} />
-        {isLocal ? "Edit" : "Duplicate"}
+        {isLocal ? "Edit" : "Edit a copy"}
       </button>
       {isLocal ? null : (
         <a
