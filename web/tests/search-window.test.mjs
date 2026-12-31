@@ -12,16 +12,42 @@ import { manifest } from "./support.mjs";
 const { open } = setupPages();
 const load = startComponentServer();
 let targets;
+let grouping;
+let looks;
+let texts;
 
 before(async () => {
   targets = await load("search/hitTargets.ts");
+  grouping = await load("search/groupHits.ts");
+  looks = await load("search/hitLooks.ts");
+  texts = await load("search/hitTexts.ts");
 });
 
 const index = indexLibrary(manifest);
 const own = { allVocabs: manifest.vocabularies, allVocabPresets: manifest.vocabPresets };
 const shelf = { manifest, localPrompts: [], localVocabs: [], customVocabPresets: [] };
 
+const things = { allPrompts: manifest.prompts, allProfiles: [], cards: {}, vocab: own };
+
 describe("a hit", () => {
+  test("of every kind in the library has the look of its place and a preview", () => {
+    for (const item of index.filter(({ id }) => id !== "general")) {
+      const hit = { item, passages: [] };
+      const { look, label } = looks.placeOfHit(hit, own);
+      assert.ok(look.hue && look.icon, item.name);
+      assert.ok(label || looks.KIND_SIGNS[item.kind].title, item.name);
+      assert.ok(texts.previewOf(hit, things).trim(), item.name);
+    }
+  });
+
+  test("shows the part of the text where the words were found", () => {
+    const [hit] = search(index, "message hierarchy", { kinds: ["vocabulary"] }).hits.filter(
+      ({ passages }) => passages[0]?.section,
+    );
+    const [first] = texts.previewOf(hit, things).split("\n");
+    assert.equal(first, `## ${hit.passages[0].section.title}`);
+  });
+
   test("of every kind in the library opens a page that exists", () => {
     const lost = index
       .map((item) => href(targets.routeOf({ item, passages: [] }, manifest.vocabularies)))
@@ -32,6 +58,31 @@ describe("a hit", () => {
   test("can be copied, unless it is a flow", () => {
     const without = index.filter((item) => targets.copyOf({ item, passages: [] }, own) === null);
     assert.deepEqual([...new Set(without.map(({ kind }) => kind))], ["flow"]);
+  });
+});
+
+describe("hits by kind", () => {
+  test("start with the best hit and leave no kind out", () => {
+    const { groups, total } = grouping.groupHits(index, "test");
+    assert.equal(groups[0].hits[0].item, search(index, "test").hits[0].item);
+    assert.equal(
+      groups.reduce((sum, group) => sum + group.total, 0),
+      total,
+    );
+    assert.ok(groups.every(({ hits }) => hits.length > 0 && hits.length <= 5));
+  });
+
+  test("show all of a kind that is open", () => {
+    const { groups } = grouping.groupHits(index, "test", ["vocabulary"]);
+    const lists = groups.find(({ kind }) => kind === "vocabulary");
+    assert.ok(lists.total > 20);
+    assert.equal(lists.hits.length, lists.total);
+  });
+
+  test("are the nearest ones when nothing has all the words", () => {
+    const { groups, total } = grouping.groupHits(index, "hierarchy zzzz");
+    assert.equal(total, 0);
+    assert.ok(groups.length > 0);
   });
 });
 

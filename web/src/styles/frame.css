@@ -302,55 +302,6 @@ main :is(a, button, input, select, textarea) {
   display: none;
 }
 
-.window {
-  width: min(640px, 100vw - 24px);
-  max-height: min(800px, 100dvh - 48px);
-  padding: 0;
-  overflow: hidden;
-  border: 1px solid var(--control);
-  border-radius: var(--radius-l);
-  background: var(--panel);
-  color: var(--ink);
-  box-shadow: var(--shadow-l);
-}
-
-.window[open] {
-  display: flex;
-  flex-direction: column;
-}
-
-.window::backdrop {
-  background: var(--backdrop);
-}
-
-.window-head {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding: var(--space-3) var(--space-3) var(--space-1) var(--space-6);
-}
-
-.window-head h2 {
-  font-size: var(--text-xl);
-  line-height: var(--line-xl);
-}
-
-.window-body {
-  flex: 1;
-  min-height: 0;
-  padding: var(--space-2) var(--space-6) var(--space-6);
-  overflow: auto;
-}
-
-.window-foot {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: var(--space-2) var(--space-4);
-  padding: var(--space-3) var(--space-6);
-  border-top: 1px solid var(--hair);
-}
-
 @media (width < 1180px) {
   .header {
     gap: 14px;
@@ -495,20 +446,6 @@ main :is(a, button, input, select, textarea) {
     color: var(--deep);
     font-weight: 600;
     white-space: nowrap;
-  }
-
-  .window {
-    height: calc(100dvh - 24px);
-    max-height: none;
-  }
-
-  .window-body,
-  .window-foot {
-    padding-inline: var(--space-4);
-  }
-
-  .window-head {
-    padding-left: var(--space-4);
   }
 }
 

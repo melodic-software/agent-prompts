@@ -5,7 +5,9 @@ import { href } from "../domain/addresses.ts";
 import type { Profile } from "../domain/types.ts";
 import { useApp } from "../frame/AppContext.tsx";
 import { Dialog } from "../frame/Dialog.tsx";
+import { Icon } from "../look/Icon.tsx";
 import { useDraft } from "../state/uiHooks.ts";
+import { Panel } from "./Panel.tsx";
 import { Setting, SettingsForm } from "./SettingsForm.tsx";
 
 interface ProfileFormProps {
@@ -38,6 +40,8 @@ export function ProfileForm({ profile, isNew, onBack }: ProfileFormProps) {
   };
   return (
     <Dialog
+      name="settings-window"
+      sign={{ icon: "person" }}
       title={isNew ? "New profile" : `Profile ${profile.name}`}
       main={
         inUse
@@ -80,12 +84,11 @@ export function ProfileForm({ profile, isNew, onBack }: ProfileFormProps) {
       }
       onClose={closeWindow}
     >
-      <div className="window-body settings">
-        <p>
-          <button type="button" className="text-button" onClick={onBack}>
-            Back to settings
-          </button>
-        </p>
+      <div className="window-body profile-panels">
+        <button type="button" className="quiet-button" onClick={onBack}>
+          <Icon name="left" />
+          Back to settings
+        </button>
         {wasDraft && draft.isDirty ? (
           <p className="page-note">
             This is a draft.{" "}
@@ -94,51 +97,48 @@ export function ProfileForm({ profile, isNew, onBack }: ProfileFormProps) {
             </button>
           </p>
         ) : null}
-        {isUniversal ? null : (
-          <Setting label={isMissing ? "Name (needed)" : "Name"}>
-            {(id) => (
-              <input
-                ref={nameField}
-                id={id}
-                type="text"
-                autoComplete="off"
-                aria-invalid={isMissing || undefined}
-                value={fields.name}
-                onChange={(event) => patch({ name: event.target.value })}
-              />
-            )}
-          </Setting>
-        )}
-        <PermissionButtons
-          withPromptDefault
-          value={fields.deliveryMode}
-          onChange={(deliveryMode) => patch({ deliveryMode })}
-        />
-        {isUniversal ? (
-          <p>
-            <a href={href({ kind: "own-rules" })}>Your rules apply to every profile</a>
-          </p>
-        ) : (
-          <Setting label="Rules only for this profile">
-            {(id) => (
-              <textarea
-                id={id}
-                rows={6}
-                spellCheck={false}
-                value={fields.body}
-                onChange={(event) => patch({ body: event.target.value })}
-              />
-            )}
-          </Setting>
-        )}
-        <details className="more">
-          <summary>
-            <h3>More about the copies</h3>
-          </summary>
-          <div>
-            <SettingsForm of={fields} onChange={patch} />
-          </div>
-        </details>
+        <Panel icon="person" title="This profile">
+          {isUniversal ? null : (
+            <Setting label={isMissing ? "Name (needed)" : "Name"}>
+              {(id) => (
+                <input
+                  ref={nameField}
+                  id={id}
+                  type="text"
+                  autoComplete="off"
+                  aria-invalid={isMissing || undefined}
+                  value={fields.name}
+                  onChange={(event) => patch({ name: event.target.value })}
+                />
+              )}
+            </Setting>
+          )}
+          <PermissionButtons
+            withPromptDefault
+            value={fields.deliveryMode}
+            onChange={(deliveryMode) => patch({ deliveryMode })}
+          />
+          {isUniversal ? (
+            <p>
+              <a href={href({ kind: "own-rules" })}>Your rules apply to every profile</a>
+            </p>
+          ) : (
+            <Setting label="Rules only for this profile">
+              {(id) => (
+                <textarea
+                  id={id}
+                  rows={6}
+                  spellCheck={false}
+                  value={fields.body}
+                  onChange={(event) => patch({ body: event.target.value })}
+                />
+              )}
+            </Setting>
+          )}
+        </Panel>
+        <Panel icon="gear" title="More about the copies" isFolded>
+          <SettingsForm of={fields} onChange={patch} />
+        </Panel>
       </div>
     </Dialog>
   );
