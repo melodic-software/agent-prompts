@@ -6,7 +6,7 @@ import {
   type RulesVersion,
   settleVersions,
 } from "../domain/ownRules.ts";
-import { isRecord } from "./storage.ts";
+import { isRecord, saveIfPossible } from "./storage.ts";
 
 export const VERSIONS_KEY = "agent_prompts_rules_versions_v1";
 const RUN_GAP_MS = 5000;
@@ -40,14 +40,7 @@ function readVersions(): Versions {
   }
 }
 
-function writeVersions(versions: Versions): boolean {
-  try {
-    localStorage.setItem(VERSIONS_KEY, JSON.stringify(versions));
-    return true;
-  } catch {
-    return false;
-  }
-}
+const writeVersions = (versions: Versions): boolean => saveIfPossible(VERSIONS_KEY, versions);
 
 /** Keeps earlier texts of the own rules. Edits in quick succession count as one, such as holding Backspace. */
 export function createRulesHistory(initial: string): RulesHistory {
