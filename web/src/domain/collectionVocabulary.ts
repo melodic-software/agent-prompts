@@ -1,11 +1,9 @@
-import type { ListFilter } from "./addresses.ts";
+import { type ListFilter, OWN_DOMAIN as OWN } from "./addresses.ts";
 import type { CollectionDescription, Field, Order } from "./collectionDescription.ts";
 import type { ChosenFilters } from "./collectionView.ts";
 import type { VocabDoc, VocabDomain, VocabPreset } from "./types.ts";
 import { resolveVocabDocs } from "./vocabulary.ts";
 
-/** The place of everything that the person made, as in the addresses. */
-export const OWN = "local";
 const ACROSS_DOMAINS = "across";
 
 const LIMITS = { glance: 10, window: 25 } as const;
@@ -98,7 +96,7 @@ export function toListFilter(filters: ChosenFilters): ListFilter | null {
   const { domain, scope, family, universal } = filters;
   const filter: ListFilter = {
     ...(scope?.[0] ? { scope: scope[0] } : {}),
-    ...(domain?.[0] && domain[0] !== OWN ? { domain: domain[0] } : {}),
+    ...(domain?.[0] ? { domain: domain[0] } : {}),
     ...(family?.[0] ? { family: family[0] } : {}),
     ...(universal?.[0] ? { universal: true } : {}),
   };
@@ -149,7 +147,7 @@ export function describePresets(domains: Domains): CollectionDescription<PresetE
       ...byName(presetNameOf),
       { id: "-lists", label: "Most lists", by: ({ lists }) => lists.length, isDescending: true },
     ],
-    filters: [domain],
+    filters: [{ ...domain, id: "in" }],
     groups: [domain],
     limits: LIMITS,
     pageSize: 100,

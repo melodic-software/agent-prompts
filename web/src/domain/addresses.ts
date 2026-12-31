@@ -10,17 +10,14 @@ export type AppRoute =
       readonly stage?: string | null;
     }
   | { readonly kind: "own-rules" }
+  | { readonly kind: "rule"; readonly rulePath: string; readonly section?: string | null }
+  | { readonly kind: "guide"; readonly slug: string; readonly section?: string | null }
   | {
-      readonly kind: "rule";
-      readonly rulePath: string;
-      readonly section?: string | null;
+      readonly kind: "vocab-lists";
+      readonly filter?: ListFilter | null;
+      /** What a person has set on the collection, as `formatView` writes it. */
+      readonly view?: string;
     }
-  | {
-      readonly kind: "guide";
-      readonly slug: string;
-      readonly section?: string | null;
-    }
-  | { readonly kind: "vocab-lists"; readonly filter?: ListFilter | null }
   | { readonly kind: "vocab-domain"; readonly domainSlug: string }
   | {
       readonly kind: "vocab-list";
@@ -28,14 +25,10 @@ export type AppRoute =
       readonly slug: string;
       readonly section?: string | null;
     }
-  | { readonly kind: "vocab-presets" }
+  | { readonly kind: "vocab-presets"; readonly view?: string }
   | { readonly kind: "vocab-preset"; readonly presetId: string }
   | { readonly kind: "vocab-flows" }
-  | {
-      readonly kind: "vocab-flow";
-      readonly flowId: string;
-      readonly stage?: number | null;
-    };
+  | { readonly kind: "vocab-flow"; readonly flowId: string; readonly stage?: number | null };
 
 /** What an old address with filters asks for. Only the parts that it names are set. */
 export interface ListFilter {
@@ -87,6 +80,11 @@ export const rulePathOf = (path: string): string =>
 const encodePath = (path: string): string =>
   path.split("/").filter(Boolean).map(encodeURIComponent).join("/");
 
+/** The domain of everything that the person made. */
+export const OWN_DOMAIN = "local";
+
+const readQuery = (query = ""): Query => Object.fromEntries(new URLSearchParams(query));
+
 type Query = Readonly<Record<string, string | number | boolean | null | undefined>>;
 
 function withQuery(path: string, query: Query, sel: readonly string[]): string {
@@ -117,7 +115,9 @@ function pathAndQuery(route: AppRoute): readonly [path: string, query: Query] {
     case "guide":
       return [`#/guides/${encodeURIComponent(route.slug)}`, { section: route.section }];
     case "vocab-lists":
-      return route.filter ? ["#/vocabulary/lists", { ...route.filter }] : ["#/vocabulary", {}];
+      return route.filter || route.view
+        ? ["#/vocabulary/lists", { ...route.filter, ...readQuery(route.view) }]
+        : ["#/vocabulary", {}];
     case "vocab-domain":
       return [`#/vocabulary/domains/${encodeURIComponent(route.domainSlug)}`, {}];
     case "vocab-list":
@@ -126,7 +126,7 @@ function pathAndQuery(route: AppRoute): readonly [path: string, query: Query] {
         { section: route.section },
       ];
     case "vocab-presets":
-      return ["#/vocabulary/presets", {}];
+      return ["#/vocabulary/presets", readQuery(route.view)];
     case "vocab-preset":
       return ["#/vocabulary/presets", { preset: route.presetId }];
     case "vocab-flows":
@@ -140,6 +140,12 @@ function pathAndQuery(route: AppRoute): readonly [path: string, query: Query] {
 export function href(route: AppRoute): string {
   const [path, query] = pathAndQuery(route);
   return withQuery(path, query, []);
+}
+
+/** The page without what a person has set on it: a change of that is no arrival at another page. */
+export function withoutView(route: AppRoute): AppRoute {
+  if (route.kind === "vocab-lists") return TAB_STARTS.vocabulary;
+  return route.kind === "vocab-presets" ? { kind: "vocab-presets" } : route;
 }
 
 /** An address without the place on its page: the scroll position is kept under it. */
@@ -162,6 +168,7 @@ export function buildShareUrl(
 /** False for things that only this browser has: a link to them would lead nobody anywhere. */
 export function canBeShared(route: AppRoute): boolean {
   if (route.kind === "own-rules") return false;
+  if (route.kind === "vocab-lists") return route.filter?.domain !== OWN_DOMAIN;
   if (route.kind === "prompt" || route.kind === "vocab-list") return !isLocalSlug(route.slug);
   return !(route.kind === "vocab-preset" && isOwnPresetId(route.presetId));
 }

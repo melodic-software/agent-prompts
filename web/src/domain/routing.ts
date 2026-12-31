@@ -2,6 +2,7 @@ import {
   type AppRoute,
   canonicalPromptSlug,
   type ListFilter,
+  OWN_DOMAIN,
   rulePathOf,
   TAB_STARTS,
 } from "./addresses.ts";
@@ -54,6 +55,9 @@ export const KINDS_OF_MISSING: Readonly<Record<MissingThing["what"], readonly Se
   flow: ["flow"],
   page: [],
 };
+
+const VIEW_KEYS = ["find", "sort", "group", "page"] as const;
+const PRESET_KEYS = ["in", ...VIEW_KEYS] as const;
 
 interface Found {
   readonly route: AppRoute;
@@ -116,13 +120,7 @@ function findRule(rest: readonly string[], context: Context): Found {
   const { rulesDocs } = context.shelf.manifest;
   const [first] = rulesDocs;
   if (rest.length === 0 && first) {
-    return {
-      route: {
-        kind: "rule",
-        rulePath: rulePathOf(first.path),
-        ...sectionIn(context),
-      },
-    };
+    return { route: { kind: "rule", rulePath: rulePathOf(first.path), ...sectionIn(context) } };
   }
   const name = rest.join("/");
   if (name === "own") return { route: { kind: "own-rules" } };
@@ -130,13 +128,7 @@ function findRule(rest: readonly string[], context: Context): Found {
     ({ id, path }) => id === name || rulePathOf(path) === rulePathOf(name),
   );
   if (!doc) return notFound("rule", rest, TAB_STARTS.reading);
-  return {
-    route: {
-      kind: "rule",
-      rulePath: rulePathOf(doc.path),
-      ...sectionIn(context),
-    },
-  };
+  return { route: { kind: "rule", rulePath: rulePathOf(doc.path), ...sectionIn(context) } };
 }
 
 function findGuide(rest: readonly string[], context: Context): Found {
@@ -151,7 +143,9 @@ function readListFilter({ shelf, params }: Context): ListFilter | null {
   const { vocabDomains } = shelf.manifest;
   const read = (key: string) => params.get(key)?.trim().toLowerCase() ?? "";
   const scope = CANONICAL_VOCAB_SCOPES.find((name) => name.toLowerCase() === read("scope"));
-  const domain = vocabDomains.find(({ slug }) => slug === read("domain"))?.slug;
+  const domain = [OWN_DOMAIN, ...vocabDomains.map(({ slug }) => slug)].find(
+    (slug) => slug === read("domain"),
+  );
   const family = vocabDomains.find(({ familySlug }) => familySlug === read("family"))?.familySlug;
   const filter: ListFilter = {
     ...(scope ? { scope } : {}),
@@ -162,8 +156,17 @@ function readListFilter({ shelf, params }: Context): ListFilter | null {
   return Object.keys(filter).length > 0 ? filter : null;
 }
 
-function findPresets(rest: readonly string[], { shelf, params }: Context): Found {
-  const all: AppRoute = { kind: "vocab-presets" };
+function readViewIn({ params }: Context, keys: readonly string[]) {
+  const set = keys.flatMap((key) => {
+    const value = params.get(key)?.trim();
+    return value ? [[key, value]] : [];
+  });
+  return set.length > 0 ? { view: new URLSearchParams(set).toString() } : {};
+}
+
+function findPresets(rest: readonly string[], context: Context): Found {
+  const { shelf, params } = context;
+  const all: AppRoute = { kind: "vocab-presets", ...readViewIn(context, PRESET_KEYS) };
   const { vocabPresets, vocabDomains } = shelf.manifest;
   const name = rest.join("/") || (params.get("preset")?.trim() ?? "");
   if (name) {
@@ -174,9 +177,7 @@ function findPresets(rest: readonly string[], { shelf, params }: Context): Found
   }
   const domain = vocabDomains.find(({ slug }) => slug === params.get("domain")?.trim());
   // Why: the presets of one domain stand on its page.
-  return {
-    route: domain ? { kind: "vocab-domain", domainSlug: domain.slug } : all,
-  };
+  return { route: domain ? { kind: "vocab-domain", domainSlug: domain.slug } : all };
 }
 
 function findFlow(rest: readonly string[], { shelf, params }: Context): Found {
@@ -186,9 +187,7 @@ function findFlow(rest: readonly string[], { shelf, params }: Context): Found {
   if (!shelf.manifest.vocabFlows.some(({ id }) => id === flowId))
     return notFound("flow", rest, all);
   const stage = readStage(params);
-  return {
-    route: { kind: "vocab-flow", flowId, ...(stage === null ? {} : { stage }) },
-  };
+  return { route: { kind: "vocab-flow", flowId, ...(stage === null ? {} : { stage }) } };
 }
 
 function findDomainOrList(rest: readonly string[], context: Context): Found {
@@ -231,7 +230,11 @@ function findVocabulary(rest: readonly string[], context: Context): Found {
       if (tail.length > 0) return findDomainOrList(tail, context);
       const filter = readListFilter(context);
       return {
-        route: filter ? { kind: "vocab-lists", filter } : TAB_STARTS.vocabulary,
+        route: {
+          kind: "vocab-lists",
+          ...(filter ? { filter } : {}),
+          ...readViewIn(context, VIEW_KEYS),
+        },
       };
     }
     default:

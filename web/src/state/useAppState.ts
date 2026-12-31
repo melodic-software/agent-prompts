@@ -56,17 +56,9 @@ export function useAppState(manifest: Manifest) {
 
   const profiles = useProfilesState({ session, say });
   const { activeProfile, allProfiles } = profiles;
-  const { flowAddons, ...vocab } = useVocabularyState({
-    manifest,
-    session,
-    say,
-  });
+  const { flowAddons, ...vocab } = useVocabularyState({ manifest, session, say });
   const { allVocabs } = vocab;
-  const { docs: attachedVocabs, lists } = useLists({
-    session,
-    allVocabs,
-    profile: activeProfile,
-  });
+  const { docs: attachedVocabs, lists } = useLists({ session, allVocabs, profile: activeProfile });
   const cards = useCardsState(manifest, session);
   const backup = useBackup({ session, activeProfileId: activeProfile.id, say });
 
@@ -296,6 +288,7 @@ export function useAppState(manifest: Manifest) {
     placeNotice: nav.placeNotice,
     window: place.window,
     openWindow: navigation.openWindow,
+    restate: navigation.restate,
     closeWindow: navigation.closeWindow,
     ...prefs,
     ...profiles,
@@ -307,10 +300,7 @@ export function useAppState(manifest: Manifest) {
     say,
     announcement: announce(message, copies.status),
     describeStatus: (request: CopyRequest | null) => describeStatus(message, copies, request),
-    undoOffer: undoOffer && {
-      ...undoOffer,
-      isNewest: message?.stepId === undoOffer.id,
-    },
+    undoOffer: undoOffer && { ...undoOffer, isNewest: message?.stepId === undoOffer.id },
     undoLastStep,
     dismissUndo,
     canStartOver: freshStart !== null,

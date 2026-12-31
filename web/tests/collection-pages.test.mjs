@@ -1,13 +1,12 @@
 import assert from "node:assert/strict";
 import { describe, test } from "node:test";
 
-import { href } from "../src/domain/addresses.ts";
+import { canBeShared, href } from "../src/domain/addresses.ts";
 import { setupPages } from "./page-harness.mjs";
 import { findVocab, manifest } from "./support.mjs";
 
-const { fakes, open } = setupPages();
+const { open } = setupPages();
 
-const VIEWS_KEY = "agent_prompts_collections_v1";
 const [DOMAIN] = manifest.vocabDomains;
 const FAMILY = { kind: "vocab-lists", filter: { family: DOMAIN.familySlug } };
 
@@ -16,8 +15,9 @@ const countIn = (html, pattern) => [...html.matchAll(pattern)].length;
 const linkTo = ({ domainSlug, slug }) => `href="#/vocabulary/${domainSlug}/${slug}"`;
 
 async function openWith(address, view = "") {
-  const page = await open(address);
-  fakes.sessionStorage.setItem(VIEWS_KEY, JSON.stringify({ [address]: view }));
+  const [path, query] = address.split("?");
+  const all = [query, view].filter(Boolean).join("&");
+  const page = await open(all ? `${path.replace(/vocabulary$/, "vocabulary/lists")}?${all}` : path);
   return mainOf(page.html());
 }
 
@@ -84,13 +84,10 @@ describe("the overview of the vocabulary", () => {
   });
 
   test("an empty result says why and how to go on", async () => {
-    const html = await openWith("#/vocabulary", "q=zzzz&domain=ux");
+    const html = await openWith("#/vocabulary", "find=zzzz&domain=ux");
     assert.ok(html.includes("No lists fit “zzzz”."));
     assert.match(html, /<button[^>]*>Show all lists<\/button>/);
     assert.doesNotMatch(html, /Without “/);
-    const filtered = await openWith(href(FAMILY), "domain=nowhere");
-    assert.match(filtered, /<button[^>]*>Without “Domain: nowhere”: \d+ lists<\/button>/);
-    assert.match(filtered, /<a class="button" href="#\/vocabulary">Show all lists<\/a>/);
   });
 
   test("an address whose filters nothing fits still leads to all lists", async () => {
@@ -98,13 +95,51 @@ describe("the overview of the vocabulary", () => {
     const filter = { domain: stranger.slug, family: DOMAIN.familySlug };
     const html = await openWith(href({ kind: "vocab-lists", filter }));
     assert.ok(html.includes("No lists fit these filters."));
-    assert.match(html, /<a class="button" href="[^"]*family=[^"]*">Without “Domain: /);
+    assert.match(html, /<button[^>]*>Without “Domain: [^”]*”: \d+ lists?<\/button>/);
+    assert.match(html, /<a class="button" href="[^"]*domain=[^"]*">Without “Family: /);
     assert.match(html, /<a class="button" href="#\/vocabulary">Show all lists<\/a>/);
-    assert.doesNotMatch(html, /Clear search/);
+    assert.match(html, /Clear search and filters/);
   });
 
   test("no pages while everything stands on one", async () => {
     assert.doesNotMatch(await openWith("#/vocabulary"), /collection-pages/);
+  });
+});
+
+describe("what is set on a collection stands in its address", () => {
+  const addressOf = ({ app }) => href(app.route);
+  const parts = { sort: "-terms", find: "design" };
+
+  test("a link opens the same view again", async () => {
+    const page = await open("#/vocabulary/lists?domain=ux&find=design&sort=-terms");
+    assert.equal(page.app.route.filter.domain, "ux");
+    assert.deepEqual(Object.fromEntries(new URLSearchParams(page.app.route.view)), parts);
+    assert.equal(addressOf(page), "#/vocabulary/lists?domain=ux&find=design&sort=-terms");
+    assert.match(mainOf(page.html()), /<input[^>]*value="design"/);
+  });
+
+  test("a change replaces the address without another visit of the page", async () => {
+    const page = await open("#/vocabulary");
+    await page.change(({ restate }) => restate({ kind: "vocab-lists", view: "find=a" }));
+    assert.equal(addressOf(page), "#/vocabulary/lists?find=a");
+    await page.change(({ restate }) => restate({ kind: "vocab-lists", view: "" }));
+    assert.equal(addressOf(page), "#/vocabulary");
+  });
+
+  test("your own lists can be a filter, but not a link for others", async () => {
+    const page = await open("#/vocabulary/lists?domain=local");
+    assert.equal(page.app.route.filter.domain, "local");
+    assert.equal(canBeShared(page.app.route), false);
+  });
+
+  test("a value that does not exist counts as not set", async () => {
+    const html = await openWith("#/vocabulary", "sort=nonsense&page=-3&group=xyzzy");
+    assert.equal(html, await openWith("#/vocabulary"));
+  });
+
+  test("the presets of one domain have an address of their own", async () => {
+    const page = await open("#/vocabulary/presets?in=ux&sort=-lists");
+    assert.equal(addressOf(page), "#/vocabulary/presets?in=ux&sort=-lists");
   });
 });
 

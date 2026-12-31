@@ -9,7 +9,7 @@ import {
   useSyncExternalStore,
 } from "react";
 
-import { href, TAB_STARTS, type Tab, tabOf } from "../domain/addresses.ts";
+import { href, TAB_STARTS, type Tab, tabOf, withoutView } from "../domain/addresses.ts";
 import { choosePlace, nameOfPage } from "../domain/nearestThing.ts";
 import { type ParsedAddress, parseAddress, type Shelf } from "../domain/routing.ts";
 import type { Manifest, Work } from "../domain/types.ts";
@@ -96,7 +96,7 @@ export function useArrival(options: ArrivalOptions): void {
     showPlace(route, place, valuesToFill);
     if (maySwitch && asked.query) navigation.openWindow({ kind: "search", query: asked.query });
   });
-  const arrival = `${place.visit} ${href(route)}`;
+  const arrival = `${place.visit} ${href(withoutView(route))}`;
   const arrivedRef = useRef("");
   useLayoutEffect(() => {
     if (arrivedRef.current === arrival) return;

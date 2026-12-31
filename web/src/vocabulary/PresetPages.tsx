@@ -53,12 +53,18 @@ function PresetTile({ preset, lists }: PresetEntry) {
 }
 
 export function PresetsPage({ route }: { readonly route: PresetsRoute }) {
-  const { allVocabPresets, allVocabs } = useApp().vocab;
+  const { vocab, restate } = useApp();
+  const { allVocabPresets, allVocabs } = vocab;
   const entries = useMemo(
     () => toPresetEntries(allVocabPresets, allVocabs),
     [allVocabPresets, allVocabs],
   );
-  const collection = useCollection({ description: PRESETS, entries, address: href(route) });
+  const collection = useCollection({
+    description: PRESETS,
+    entries,
+    written: route.view ?? "",
+    onWrite: (view) => restate({ kind: "vocab-presets", view }),
+  });
   return (
     <>
       <CollectionSection

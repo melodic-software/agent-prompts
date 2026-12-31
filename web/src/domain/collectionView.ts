@@ -109,7 +109,7 @@ export function readView(description: Description, written: string): CollectionV
     .map(({ id }) => [id, readValues(params.get(id))] as const)
     .filter(([, values]) => values.length > 0);
   return {
-    query: params.get("q")?.trim() ?? "",
+    query: params.get("find")?.trim() ?? "",
     filters: Object.fromEntries(filters),
     order: oneOf([BEST_MATCH, ...description.orders.map(({ id }) => id)], params.get("sort")),
     group: oneOf([NO_GROUP, ...description.groups.map(({ id }) => id)], params.get("group")),
@@ -121,7 +121,7 @@ export function readView(description: Description, written: string): CollectionV
 export function formatView(description: Description, view: CollectionView): string {
   const { query, filters, order, group, page } = view;
   const parts: readonly (readonly [string, string | null])[] = [
-    ["q", query.trim()],
+    ["find", query.trim()],
     ...description.filters.map(({ id }) => [id, (filters[id] ?? []).join(",")] as const),
     ["sort", order === automaticOrder(description, view) ? null : order],
     ["group", group === automaticGroup(description, view) ? null : group],

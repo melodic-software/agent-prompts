@@ -1,9 +1,3 @@
-.cards-rules {
-  margin: var(--space-2) 0 var(--space-3);
-  padding-bottom: var(--space-2);
-  border-bottom: 1px solid var(--hair);
-}
-
 .reading-page {
   display: grid;
   grid-template-columns: minmax(0, 1fr);

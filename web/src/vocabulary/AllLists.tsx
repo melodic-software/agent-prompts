@@ -3,9 +3,10 @@ import { useMemo } from "react";
 import { CollectionBand, CollectionBox } from "../collection/CollectionBand.tsx";
 import { CollectionSection } from "../collection/CollectionSection.tsx";
 import { type AskedFilters, useCollection } from "../collection/useCollection.ts";
-import { type AppRoute, href, TAB_STARTS } from "../domain/addresses.ts";
+import { type AppRoute, href, OWN_DOMAIN, TAB_STARTS } from "../domain/addresses.ts";
 import type { CollectionGroup } from "../domain/collectionResult.ts";
-import { describeLists, filtersOf, OWN, toListFilter } from "../domain/collectionVocabulary.ts";
+import { formatView, readView } from "../domain/collectionView.ts";
+import { describeLists, filtersOf, toListFilter } from "../domain/collectionVocabulary.ts";
 import type { VocabDoc } from "../domain/types.ts";
 import { useApp } from "../frame/AppContext.tsx";
 import { PageHead } from "../frame/PageHead.tsx";
@@ -19,14 +20,20 @@ type AllListsRoute = Extract<AppRoute, { readonly kind: "vocab-lists" }>;
 const LISTS = describeLists(manifest.vocabDomains);
 const CHOOSE_FOR_ME = href({ kind: "prompt", slug: "select-domain-vocabulary" });
 
-function askedIn({ filter }: AllListsRoute): AskedFilters {
-  const filters = filtersOf(filter);
+function splitFilters({ filter }: AllListsRoute) {
+  const { family, universal, ...own } = filtersOf(filter);
+  const fixed = { ...(family ? { family } : {}), ...(universal ? { universal } : {}) };
+  return { fixed, own };
+}
+
+function askedIn(route: AllListsRoute): AskedFilters {
+  const { fixed: filters, own } = splitFilters(route);
   return {
     filters,
-    hrefToAll: filter ? href(TAB_STARTS.vocabulary) : "",
+    hrefToAll: Object.keys(filters).length > 0 ? href(TAB_STARTS.vocabulary) : "",
     hrefWithout(id) {
-      const { [id]: _removed, ...others } = filters;
-      return href({ kind: "vocab-lists", filter: toListFilter(others) });
+      const others = Object.fromEntries(Object.entries(filters).filter(([name]) => name !== id));
+      return href({ kind: "vocab-lists", filter: toListFilter({ ...own, ...others }) });
     },
   };
 }
@@ -73,7 +80,7 @@ interface GroupsProps {
 function Family({ groups, noteOf }: GroupsProps) {
   const outer = groups[0]?.outer;
   const count = groups.reduce((sum, group) => sum + group.count, 0);
-  if (!outer || outer.id === OWN) {
+  if (!outer || outer.id === OWN_DOMAIN) {
     return (
       <CollectionBand
         group={outer ? { name: outer.name, look: KIND.own } : undefined}
@@ -116,17 +123,27 @@ function Family({ groups, noteOf }: GroupsProps) {
 
 /** Every list by name: the families, in them their domains, and in these the lists. */
 export function AllLists({ route }: { readonly route: AllListsRoute }) {
-  const { allVocabs } = useApp().vocab;
+  const { vocab, restate } = useApp();
   const asked = useMemo(() => askedIn(route), [route]);
   const collection = useCollection({
     description: LISTS,
-    entries: allVocabs,
-    address: href(route),
+    entries: vocab.allVocabs,
+    written: formatView(LISTS, {
+      ...readView(LISTS, route.view ?? ""),
+      filters: splitFilters(route).own,
+    }),
+    onWrite(written) {
+      const { filters, ...view } = readView(LISTS, written);
+      restate({
+        kind: "vocab-lists",
+        filter: toListFilter({ ...filters, ...asked.filters }),
+        view: formatView(LISTS, { ...view, filters: {} }),
+      });
+    },
     asked,
   });
   const { groups, noteOf } = collection.result;
   const families = [...new Set(groups.map(({ outer }) => outer?.id))];
-  const shown = toListFilter({ ...collection.view.filters, ...asked.filters });
   return (
     <>
       <CollectionSection
@@ -152,7 +169,7 @@ export function AllLists({ route }: { readonly route: AllListsRoute }) {
           />
         ))}
       </CollectionSection>
-      <ListsBar route={{ kind: "vocab-lists", filter: shown }} />
+      <ListsBar route={route} />
     </>
   );
 }

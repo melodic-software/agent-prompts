@@ -204,14 +204,6 @@ main :is(a, button, input, select, textarea) {
   vertical-align: -3px;
 }
 
-.section-name {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  gap: 0 var(--space-3);
-  margin-top: var(--space-4);
-}
-
 .side-list {
   position: sticky;
   top: var(--header-height);

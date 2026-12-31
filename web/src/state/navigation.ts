@@ -15,16 +15,8 @@ import { mapRecord, readSessionJson, writeSessionJson } from "./tabState.ts";
 export type AppWindow =
   | { readonly kind: "search"; readonly query?: string }
   | { readonly kind: "settings"; readonly profileId?: string }
-  | {
-      readonly kind: "edit-prompt";
-      readonly slug?: string;
-      readonly from?: string;
-    }
-  | {
-      readonly kind: "edit-list";
-      readonly slug?: string;
-      readonly from?: string;
-    }
+  | { readonly kind: "edit-prompt"; readonly slug?: string; readonly from?: string }
+  | { readonly kind: "edit-list"; readonly slug?: string; readonly from?: string }
   | { readonly kind: "save-preset" }
   | {
       readonly kind: "assignment";
@@ -263,6 +255,12 @@ export function createNavigation() {
       const { state } = window.history;
       window.history.replaceState({ ...readEntry(state), ...entryOf(place.at) }, "", hash);
       show({ hash, notice, maySwitch: false });
+    },
+    restate(route: AppRoute) {
+      const hash = href(route);
+      if (openTab) last[openTab] = hash;
+      window.history.replaceState({ ...readEntry(window.history.state) }, "", hash);
+      show({ hash });
     },
     lastPlaceIn: (tab: Tab): string | null => last[tab] || null,
     go,

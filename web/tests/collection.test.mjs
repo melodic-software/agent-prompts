@@ -234,7 +234,7 @@ describe("filters", () => {
       }
     }
     assert.equal(toListFilter(filtersOf(null)), null);
-    assert.equal(toListFilter({ domain: ["local"] }), null);
+    assert.deepEqual(toListFilter({ domain: ["local"] }), { domain: "local" });
   });
 });
 
