@@ -1,0 +1,1 @@
+Run one independent acceptance test: a fresh session checks the finished result against the agreed decisions and acceptance criteria, by running it where possible. Report only unmet criteria and correctness defects, then stop.
