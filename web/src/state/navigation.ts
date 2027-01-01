@@ -51,12 +51,17 @@ const PLACES_KEY = "agent_prompts_places_v1";
 const START_ADDRESSES = new Map(
   Object.entries(TAB_STARTS).map(([tab, route]) => [href(route), tab as Tab]),
 );
+const FOLLOW = "follow-address";
 const NAMES_A_PLACE = /[?&](section|stage)=|^#\/cards\/./;
 
 const entryOf = (place: number): Entry => ({ ownEntry: true, place });
 const readEntry = (state: unknown): Partial<Entry> => (isRecord(state) ? state : {});
 
 const isAddress = (hash: string): boolean => /^#?$|^#\//.test(hash);
+
+export const followAddress = (address: string): void => {
+  window.dispatchEvent(new CustomEvent(FOLLOW, { detail: address }));
+};
 
 function readPlaces() {
   const raw = readSessionJson(PLACES_KEY);
@@ -210,6 +215,13 @@ export function createNavigation() {
     target?.scrollIntoView({ block: "start" });
   }
 
+  function follow(address: string): void {
+    if (isAddress(address)) go(address, { maySwitch: true });
+    else focusFragment(address);
+  }
+
+  const onFollow = (event: Event): void => follow((event as CustomEvent<string>).detail);
+
   function onClick(event: MouseEvent): void {
     if (event.defaultPrevented || event.button !== 0) return;
     if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
@@ -217,8 +229,7 @@ export function createNavigation() {
     const address = link?.getAttribute("href") ?? "";
     if (!address || link?.hasAttribute("target")) return;
     event.preventDefault();
-    if (isAddress(address)) go(address, { maySwitch: true });
-    else focusFragment(address);
+    follow(address);
   }
 
   return {
@@ -233,10 +244,12 @@ export function createNavigation() {
       window.history.scrollRestoration = "manual";
       window.addEventListener("popstate", onPopState);
       window.addEventListener("pagehide", savePlaces);
+      window.addEventListener(FOLLOW, onFollow);
       document.addEventListener("click", onClick);
       return () => {
         window.removeEventListener("popstate", onPopState);
         window.removeEventListener("pagehide", savePlaces);
+        window.removeEventListener(FOLLOW, onFollow);
         document.removeEventListener("click", onClick);
       };
     },

@@ -1,10 +1,10 @@
-.search-window {
+.window.search-window {
   width: min(1120px, 100vw - 24px);
   height: min(760px, 86dvh);
   margin-top: 6dvh;
 }
 
-.search-window:is(:has(input:placeholder-shown), :not(:has(.hit-group))) {
+.window.search-window:is(:has(input:placeholder-shown), :not(:has(.hit-group))) {
   height: fit-content;
 }
 
@@ -146,6 +146,10 @@
   font-size: var(--text-s);
 }
 
+.hit-group > header > .quiet-button + .quiet-button {
+  margin-left: 0;
+}
+
 .hit {
   display: grid;
   grid-template-columns: minmax(0, 1fr) auto;
@@ -280,12 +284,12 @@
 }
 
 @media (width < 860px) {
-  .search-window {
+  .window.search-window {
     height: calc(100dvh - 24px);
     margin: auto;
   }
 
-  .search-window:is(:has(input:placeholder-shown), :not(:has(.hit-group))) {
+  .window.search-window:is(:has(input:placeholder-shown), :not(:has(.hit-group))) {
     height: fit-content;
     margin-top: 12px;
   }

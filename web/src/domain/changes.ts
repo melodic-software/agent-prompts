@@ -14,7 +14,7 @@ function hasOwnIds(list: readonly unknown[]): boolean {
 const allKeys = (...records: readonly Record<string, unknown>[]): string[] =>
   Array.from(new Set(records.flatMap((record) => Object.keys(record))));
 
-function sameValue(a: unknown, b: unknown): boolean {
+export function sameValue(a: unknown, b: unknown): boolean {
   if (Object.is(a, b)) return true;
   if (Array.isArray(a) && Array.isArray(b)) {
     return a.length === b.length && a.every((entry, index) => sameValue(entry, b[index]));

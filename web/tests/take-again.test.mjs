@@ -178,6 +178,36 @@ describe("one command for every copy", () => {
       assert.equal(copied.at(-1), copied.at(-2));
     });
 
+    test("the same copy after a reload takes its old place in the list", async () => {
+      const [section] = parseVocabSections(LIST.content);
+      const tab = await openTab();
+      await act(() => tab.current.lists.setOn([LIST.slug], true));
+      await act(() => tab.current.lists.setTicks(LIST.slug, [section.items[0].id]));
+      const requests = [FROM_PAGE, { from: "extras", take: ["lists"], purpose: "check" }];
+      for (const request of requests) await copyAs(tab, request);
+      const idsInBrowser = () => JSON.parse(inBrowser()).map(({ id }) => id);
+      const before = idsInBrowser();
+      assert.equal(before.length, requests.length);
+      const reloaded = await reloadTab();
+      for (const request of requests) await copyAs(reloaded, request);
+      assert.deepEqual(copied.slice(2), copied.slice(0, 2));
+      assert.deepEqual(idsInBrowser(), before);
+    });
+
+    test("removed copies come back once, also when one was copied again", async () => {
+      const tab = await openTab();
+      const requests = [FROM_LIST, { kind: "document", path: RULE.path }];
+      for (const request of requests) await copyAs(tab, request);
+      assert.equal(tab.current.copies.canRestore, false);
+      await act(() => tab.current.copies.removeRecent());
+      assert.equal(tab.current.copies.canRestore, true);
+      await copyAs(tab, FROM_LIST);
+      assert.equal(tab.current.copies.canRestore, true);
+      await act(() => tab.current.copies.restoreRecent());
+      assert.equal(tab.current.copies.canRestore, false);
+      assert.equal(JSON.parse(inBrowser()).length, requests.length);
+    });
+
     test("a copy in another tab arrives, and neither tab drops a copy of the other", async () => {
       const a = await openTab();
       const b = await openTab();

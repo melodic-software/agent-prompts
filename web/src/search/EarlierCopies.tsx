@@ -1,27 +1,50 @@
 import { describePart, describeParts } from "../domain/copyParts.ts";
 import { useApp } from "../frame/AppContext.tsx";
+import { changeAndFocus } from "../frame/focus.ts";
 import { Icon } from "../look/Icon.tsx";
 import { HitGroup } from "./HitGroup.tsx";
 
 const SHOWN = 8;
+const UNDO_HERE = ".search-results [data-undo]";
+const FIRST_COPY = ".search-results [data-hit]";
+const FIELD = ".search-field input";
 
 interface EarlierCopiesProps {
   readonly marked: number;
   readonly onMark: (at: number) => void;
 }
 
-export function EarlierCopies({ marked, onMark }: EarlierCopiesProps) {
-  const { recent, takeAgain, removeRecent } = useApp().copies;
+function EarlierTools() {
+  const { recent, canRestore, removeRecent, restoreRecent } = useApp().copies;
   return (
-    <HitGroup
-      look={{ hue: "gray", icon: "copy" }}
-      title="Earlier copies"
-      tools={
-        <button type="button" className="quiet-button" onClick={removeRecent}>
+    <>
+      {canRestore ? (
+        <button
+          type="button"
+          className="quiet-button"
+          data-undo=""
+          onClick={() => changeAndFocus(restoreRecent, FIRST_COPY, FIELD)}
+        >
+          Undo
+        </button>
+      ) : null}
+      {recent.length > 0 ? (
+        <button
+          type="button"
+          className="quiet-button"
+          onClick={() => changeAndFocus(removeRecent, UNDO_HERE, FIELD)}
+        >
           Remove all
         </button>
-      }
-    >
+      ) : null}
+    </>
+  );
+}
+
+export function EarlierCopies({ marked, onMark }: EarlierCopiesProps) {
+  const { recent, takeAgain } = useApp().copies;
+  return (
+    <HitGroup look={{ hue: "gray", icon: "copy" }} title="Earlier copies" tools={<EarlierTools />}>
       {recent.slice(0, SHOWN).map(({ id, when, parts }, place) => {
         const [first, ...others] = parts;
         const name = first ? describePart(first) : "";

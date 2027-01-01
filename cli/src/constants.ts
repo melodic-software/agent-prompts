@@ -33,6 +33,7 @@ export const WORKFLOW_SLUG_PREFIX = "workflow-";
 export const AUTO_ADAPTER = "auto";
 export const TASK_BRIEF_PARAM = "TASK_BRIEF";
 export const HARNESS_OVERLAY_PARAM = "HARNESS_OVERLAY";
+export const OUTPUT_MODE_PARAM = "OUTPUT_MODE";
 export const FALLBACK_REPO_SLUG = "owner/agent-prompts";
 export const REPO_SENTINEL_FILE = "prompts/ROOT.md";
 export const JSON_INDENT = 2;

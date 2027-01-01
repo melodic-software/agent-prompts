@@ -31,6 +31,8 @@ interface Options {
   readonly onCopied: () => void;
 }
 
+const REMOVED = "Removed the earlier copies";
+
 export interface CopyStatus {
   readonly state: "copied" | "failed";
   readonly at: number;
@@ -66,6 +68,11 @@ export function useCopies(options: Options) {
     copyStore.subscribe,
     copyStore.getSnapshot,
     copyStore.getSnapshot,
+  );
+  const canRestore = useSyncExternalStore(
+    copyStore.subscribe,
+    copyStore.canRestore,
+    copyStore.canRestore,
   );
   const [last, setLast] = useState<LastCopy | null>(null);
 
@@ -207,7 +214,14 @@ export function useCopies(options: Options) {
     dismissFailure: () => setLast((now) => (now?.state === "failed" ? null : now)),
     recent,
     takeAgain,
-    removeRecent: copyStore.clear,
-    restoreRecent: copyStore.restore,
+    removeRecent: () => {
+      copyStore.clear();
+      say(REMOVED);
+    },
+    canRestore,
+    restoreRecent: () => {
+      copyStore.restore();
+      say(`Undone: ${REMOVED}`);
+    },
   };
 }

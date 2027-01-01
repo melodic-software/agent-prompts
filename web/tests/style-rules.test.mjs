@@ -45,6 +45,10 @@ test("the copy that measures your rules is as wide as the field, also beside a s
   assert.match(bodyOf(".your-rules-page > .rules-measure"), /overflow: hidden;/);
 });
 
+test("the border of a field that lacks something beats the border of every field", () => {
+  assert.match(bodyOf('.window [aria-invalid="true"]'), /border-color: var\(--danger\);/);
+});
+
 test("every value with a name is used", () => {
   const declared = new Set(rules.flatMap(({ body }) => body.match(/--[\w-]+(?=:)/g) ?? []));
   const css = fs

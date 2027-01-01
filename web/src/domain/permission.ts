@@ -139,21 +139,16 @@ export function resolvePermission(
 ): Permission {
   const choice = choose(item, profile, session, paramValues);
   const [standard] = outputModesOf(item);
-  if (standard === undefined) return { ...choice, taskOutputMode: null, heldBackBy: null };
+  if (standard === undefined) return { ...choice, taskOutputMode: null };
 
   const asked = savedParamValue(item, "OUTPUT_MODE", paramValues) ?? standard;
   const isTooFree = exceedsPermission(asked, choice.deliveryMode);
   const taskOutputMode = isTooFree ? findStandIn(item, choice.deliveryMode) : asked;
   const most = mostOf(taskOutputMode);
   if (most && staysBelow(taskOutputMode, choice.deliveryMode)) {
-    return {
-      deliveryMode: most,
-      deliverySource: "task output mode",
-      taskOutputMode,
-      heldBackBy: "OUTPUT_MODE",
-    };
+    return { deliveryMode: most, deliverySource: "task output mode", taskOutputMode };
   }
-  return { ...choice, taskOutputMode, heldBackBy: isTooFree ? "DELIVERY_MODE" : null };
+  return { ...choice, taskOutputMode };
 }
 
 export function allowedPermissions(item: PromptItem): readonly DeliveryMode[] {

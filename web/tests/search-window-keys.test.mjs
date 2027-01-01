@@ -17,6 +17,26 @@ before(async () => {
   ({ SearchWindow } = await load("search/SearchWindow.tsx"));
 });
 
+const AFTER = 4;
+const BEFORE = 2;
+
+class Place {
+  DOCUMENT_POSITION_FOLLOWING = AFTER;
+  DOCUMENT_POSITION_PRECEDING = BEFORE;
+
+  constructor(at, name, done) {
+    this.at = at;
+    this.focus = () => done.push(name);
+  }
+  closest() {
+    return null;
+  }
+  compareDocumentPosition(other) {
+    if (other.at === this.at) return 0;
+    return other.at > this.at ? AFTER : BEFORE;
+  }
+}
+
 function Probe({ onRender }) {
   onRender(SearchWindow({ query: "unbounded" }));
   return null;
@@ -39,13 +59,20 @@ async function openSearch(t) {
     createElement(AppContext, { value: app }, createElement(Probe, { onRender })),
   );
   const done = [];
-  tree.props.children.props.ref.current = {
-    querySelector: (selector) => {
-      assert.equal(selector, "[data-marked] [data-hit]");
-      return { click: () => done.push("open") };
-    },
-    querySelectorAll: () => [{ closest: () => null, focus: () => done.push("move") }],
+  const found = {
+    "[data-marked] [data-hit]": { click: () => done.push("open") },
+    input: new Place(0, "field", done),
   };
+  const rows = [1, 2, 4, 5].map((at) => new Place(at, `row ${at}`, done));
+  tree.props.children.props.ref.current = {
+    querySelector: (selector) => found[selector],
+    querySelectorAll: () => rows,
+  };
+  const focusOn = (at) => {
+    fakes.document.activeElement = new Place(at, "", done);
+  };
+  focusOn(0);
+  t.after(() => delete fakes.document.activeElement);
   const press = (key, nativeEvent = {}) =>
     tree.props.onKeyDown({
       key,
@@ -53,7 +80,7 @@ async function openSearch(t) {
       target: new Field(fakes.document),
       preventDefault: () => done.push("prevent"),
     });
-  return { done, press };
+  return { done, press, focusOn };
 }
 
 describe("the keys of the window Search", () => {
@@ -61,8 +88,23 @@ describe("the keys of the window Search", () => {
     const { done, press } = await openSearch(t);
     press("Enter");
     press("ArrowDown");
-    assert.deepEqual(done, ["prevent", "open", "prevent", "move"]);
+    assert.deepEqual(done, ["prevent", "open", "prevent", "row 1"]);
   });
+
+  for (const [from, at, down, up] of [
+    ["the field", 0, "row 1", "field"],
+    ["a hit", 2, "row 4", "row 1"],
+    ["a button between two groups", 3, "row 4", "row 2"],
+    ["the last hit", 5, "row 5", "row 4"],
+  ]) {
+    test(`the arrows go from ${from} to its neighbors`, async (t) => {
+      const { done, press, focusOn } = await openSearch(t);
+      focusOn(at);
+      press("ArrowDown");
+      press("ArrowUp");
+      assert.deepEqual(done, ["prevent", down, "prevent", up]);
+    });
+  }
 
   test("a key that belongs to an input method does nothing", async (t) => {
     const { done, press } = await openSearch(t);

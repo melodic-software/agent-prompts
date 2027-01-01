@@ -191,12 +191,19 @@ const STEPS: Readonly<Record<string, number>> = { ArrowDown: 1, ArrowUp: -1 };
 const isInPreview = (target: EventTarget): boolean =>
   target instanceof Element && target.closest(".search-preview") !== null;
 
+const hitAround = (element: Element): Element => element.closest(".hit") ?? element;
+
 function moveFocus(box: HTMLElement, step: number): void {
+  const start = hitAround(document.activeElement ?? box);
+  const { DOCUMENT_POSITION_FOLLOWING: after, DOCUMENT_POSITION_PRECEDING: before } = start;
   const rows = Array.from(box.querySelectorAll<HTMLElement>("[data-hit]"));
-  const at = rows.findIndex((row) => row.closest(".hit")?.contains(document.activeElement));
-  const next = at + step;
-  if (next < 0) box.querySelector("input")?.focus();
-  else rows[Math.min(next, rows.length - 1)]?.focus();
+  const rowsOn = (side: number) =>
+    rows.filter((row) => (start.compareDocumentPosition(hitAround(row)) & side) !== 0);
+  const next =
+    step > 0
+      ? (rowsOn(after)[0] ?? rows.at(-1))
+      : (rowsOn(before).at(-1) ?? box.querySelector("input"));
+  next?.focus();
 }
 
 export function SearchWindow({ query: asked = "" }: { readonly query?: string | undefined }) {
@@ -204,7 +211,7 @@ export function SearchWindow({ query: asked = "" }: { readonly query?: string | 
   const [query, setQuery] = useState(asked);
   const [open, setOpen] = useState<readonly SearchKind[]>([]);
   const [marked, setMarked] = useState(0);
-  const [saidBefore] = useState(announcement.text);
+  const [heard, setHeard] = useState(announcement.id);
   const box = useRef<HTMLDivElement>(null);
   const isWide = useMediaQuery(WIDE);
   const index = useIndex();
@@ -217,6 +224,7 @@ export function SearchWindow({ query: asked = "" }: { readonly query?: string | 
     setQuery(next);
     setOpen([]);
     setMarked(0);
+    setHeard(announcement.id);
   };
 
   const openMarked = () => {
@@ -232,7 +240,7 @@ export function SearchWindow({ query: asked = "" }: { readonly query?: string | 
     else moveFocus(box.current, step);
   };
 
-  const message = announcement.text === saidBefore ? "" : announcement.text;
+  const message = announcement.id === heard ? "" : announcement.text;
   return (
     <Dialog
       title="Search"
@@ -260,7 +268,7 @@ export function SearchWindow({ query: asked = "" }: { readonly query?: string | 
                 onMark={(at) => setMarked(at + firstHit)}
                 onOpen={setOpen}
               />
-            ) : copies.recent.length > 0 ? (
+            ) : copies.recent.length > 0 || copies.canRestore ? (
               <EarlierCopies marked={marked} onMark={setMarked} />
             ) : null}
           </div>

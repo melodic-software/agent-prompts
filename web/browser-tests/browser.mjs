@@ -9,7 +9,7 @@ import { build, preview } from "vite";
 
 import { href } from "../src/domain/addresses.ts";
 
-const { PAGE_URL, BROWSER_ADAPTER } = process.env;
+const { PAGE_URL } = process.env;
 const BASE_PATH = "/agent-prompts/";
 
 const exists = (file) =>
@@ -34,7 +34,6 @@ async function servePage(cleanUp) {
 }
 
 async function launchBrowser(cleanUp) {
-  if (BROWSER_ADAPTER) return (await import(path.resolve(BROWSER_ADAPTER))).open(cleanUp);
   const hasFullBrowser = await exists(chromium.executablePath());
   const launched = await chromium.launch(hasFullBrowser ? { channel: "chromium" } : {});
   cleanUp.defer(() => launched.close());

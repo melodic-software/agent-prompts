@@ -247,7 +247,6 @@ export interface Permission {
   readonly deliveryMode: DeliveryMode;
   readonly deliverySource: DeliverySource;
   readonly taskOutputMode: string | null;
-  readonly heldBackBy: "OUTPUT_MODE" | "DELIVERY_MODE" | null;
 }
 
 export interface EffectiveSettings extends Permission {

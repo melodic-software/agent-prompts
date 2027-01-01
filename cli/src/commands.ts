@@ -9,7 +9,6 @@ import {
   rawBaseUrl,
 } from "../../web/src/domain/sources.ts";
 import type {
-  AssembledPrompt,
   Manifest,
   ParamSpec,
   ParamValuesMap,
@@ -23,6 +22,7 @@ import { LEGACY_VOCAB_SLUG_ALIASES, resolveVocabDocs } from "../../web/src/domai
 import type { CardCommand, ComposeCommand, ListCommand, VocabCommand } from "./args.ts";
 import {
   AUTO_ADAPTER,
+  DEFAULT_REF_PIN,
   FALLBACK_REPO_SLUG,
   FLAGS,
   GENERAL_ALIAS,
@@ -42,6 +42,7 @@ import {
   formatVocabList,
   formatVocabOutput,
 } from "./formatters.ts";
+import { type Copy, rejectOptionsWithoutEffect } from "./optionEffects.ts";
 
 function resolvePromptItem(manifest: Manifest, rawSlug: string | null): PromptItem {
   if (rawSlug === null || rawSlug === GENERAL_ALIAS || rawSlug === GENERAL_SLUG) {
@@ -206,39 +207,13 @@ function warnIfPlaceholderRepo(
 
 const VOICE_STE_CARD = "ste-voice";
 
-function rejectUnusedValues(
-  item: PromptItem,
-  cmd: ComposeCommand,
-  { effective }: AssembledPrompt,
-): void {
-  if (cmd.context !== null && cmd.mode === "task-only" && item.kind !== "general") {
-    throw runtimeError(
-      `${FLAGS.MODE} task-only holds no rules for loading context: leave out ${FLAGS.CONTEXT}.`,
-    );
-  }
-  for (const [key, value] of Object.entries(cmd.params)) {
-    const used = getEffectiveParamValue(item, key, effective, { [item.slug]: cmd.params });
-    if (used !== value) {
-      throw runtimeError(
-        `Parameter ${key}=${value} does not fit the delivery mode ${effective.deliveryMode}.`,
-      );
-    }
-  }
-}
-
-export function executeComposeCommand(
-  manifest: Manifest,
-  cmd: ComposeCommand,
-  warn: (message: string) => void = () => {},
-): string {
-  const item = resolvePromptItem(manifest, cmd.slug);
+function assembleCopy(manifest: Manifest, item: PromptItem, cmd: ComposeCommand): Copy {
   const harness = validateAdapterSlug(manifest, cmd.adapter);
   const vocabDocs = cmd.vocabs ? resolveStrictVocabDocs(manifest, cmd.vocabs) : null;
   const paramValues = validateAndBuildParams(item, cmd.params, cmd.task);
 
   const baseProfile = createDefaultUniversalProfile();
   const profile: Profile = cmd.profileUrl ? { ...baseProfile, url: cmd.profileUrl } : baseProfile;
-  const overridesOn = Boolean(cmd.profileUrl);
 
   const sessionOverrides: SessionOverrides = {
     ...EMPTY_SESSION_OVERRIDES,
@@ -250,14 +225,14 @@ export function executeComposeCommand(
     scope: cmd.scope,
     harness,
     vocabs: vocabDocs ? vocabDocs.map((doc) => doc.slug) : null,
-    refPin: cmd.refPin,
+    refPin: cmd.refPin ?? DEFAULT_REF_PIN,
   };
 
   const assembled = buildAssembledPrompt({
     manifest,
     item,
     profile,
-    overridesOn,
+    overridesOn: Boolean(cmd.profileUrl),
     sessionOverrides,
     paramValues,
     ...(vocabDocs ? { vocabDocs: inForm(vocabDocs, cmd) } : {}),
@@ -267,14 +242,27 @@ export function executeComposeCommand(
       "",
     ),
   });
+  const param = (name: string) =>
+    getEffectiveParamValue(item, name, assembled.effective, paramValues);
+  return { ...assembled, param };
+}
 
-  rejectUnusedValues(item, cmd, assembled);
-  if (assembled.effective.outputMode === "compact") {
-    if (cmd.refPin === "sha") requireCommit(manifest);
-    warnIfPlaceholderRepo(manifest, warn, `${FLAGS.MODE} inline`);
-  }
-
-  return formatComposeOutput(item, assembled, cmd.json);
+export function executeComposeCommand(
+  manifest: Manifest,
+  cmd: ComposeCommand,
+  warn: (message: string) => void = () => {},
+): string {
+  const item = resolvePromptItem(manifest, cmd.slug);
+  const assemble = (asked: ComposeCommand) => assembleCopy(manifest, item, asked);
+  const copy = assemble(cmd);
+  const hasAddresses = copy.effective.outputMode === "compact";
+  if (hasAddresses && cmd.refPin === "sha") requireCommit(manifest);
+  rejectOptionsWithoutEffect(
+    { item, adapters: Object.keys(manifest.adapters), hasCommit: hasCommit(manifest), assemble },
+    cmd,
+  );
+  if (hasAddresses) warnIfPlaceholderRepo(manifest, warn, `${FLAGS.MODE} inline`);
+  return formatComposeOutput(item, copy, cmd.json);
 }
 
 export function executeCardCommand(manifest: Manifest, cmd: CardCommand): string {

@@ -357,6 +357,11 @@ describe("agent-prompts CLI validation and exit codes", () => {
       ["vocab", "api-design", "--format", "checklist", "--purpose", "check"],
       ["vocab", "api-design", "--format", "urls", "--explained"],
       ["vocab", "api-design", "--ref", "sha"],
+      ["compose", "--scope", "a", "--scope", "b"],
+      ["compose", "--param", "TASK_BRIEF=a", "--param", "TASK_BRIEF=b"],
+      ["compose", "--task", " "],
+      ["compose", "--scope= "],
+      ["vocab", "api-design", "--purpose", "check", "--purpose", "none"],
       ["compose", "--explained"],
       ["compose", "--mode", "inline", "--ref", "sha"],
       ["compose", "--ref", "main", "--mode", "task-only"],
@@ -455,25 +460,81 @@ describe("agent-prompts CLI validation and exit codes", () => {
     assert.match(badRepo.stderr, /Invalid prompt repository/);
   });
 
-  test("a value that the copy would not hold is an error", () => {
-    for (const [argv, told] of [
+  test("an option that the copy would not hold is an error with a way out", () => {
+    const cases = [
+      ["audit-dependencies --delivery=end-to-end", "--param OUTPUT_MODE=apply"],
       [
-        ["ablate-agent-text", "--delivery=ask-before-commit", "--param=OUTPUT_MODE=draft-pr"],
-        /OUTPUT_MODE=draft-pr does not fit the delivery mode ask-before-commit/,
+        "ablate-agent-text --delivery=end-to-end --param=OUTPUT_MODE=draft-pr",
+        "--param OUTPUT_MODE=apply",
+      ],
+      ["interrogate-change --delivery=end-to-end", "--delivery read-only"],
+      [
+        "ablate-agent-text --param=OUTPUT_MODE=draft-pr --delivery=ask-before-commit",
+        "--delivery ask-before-commit rules it out",
       ],
       [
-        ["simplify-repository", "--delivery=read-only", "--param=DELIVERY_MODE=end-to-end"],
-        /DELIVERY_MODE=end-to-end does not fit the delivery mode read-only/,
+        "simplify-repository --param=DELIVERY_MODE=end-to-end --delivery=read-only",
+        "--delivery read-only rules it out",
       ],
-      [["audit-dependencies", "--mode=task-only", "--context=exhaustive"], /leave out --context/],
-    ]) {
-      const res = runCli(["compose", ...argv]);
-      assert.equal(res.code, EXIT_ERROR, argv.join(" "));
-      assert.match(res.stderr, told);
+      [
+        "debug-and-recover --mode=task-only --delivery=read-only",
+        "--mode compact or --mode inline",
+      ],
+      [
+        "audit-dependencies --mode=task-only --context=exhaustive",
+        "--mode compact or --mode inline",
+      ],
+      [
+        "audit-dependencies --mode=task-only --context=progressive",
+        "--mode compact or --mode inline",
+      ],
+      ["audit-branch-security --mode=task-only --scope=src", "--mode compact or --mode inline"],
+      ["audit-dependencies --scope=a --param=SCOPE=b", "--param SCOPE=b rules it out"],
+      ["audit-dependencies --param=SCOPE=", "--mode inline or --mode task-only"],
+      ["audit-dependencies --mode=task-only --adapter=cursor", "--mode compact or --mode inline"],
+      ["general --mode=task-only --no-wrapper", "--mode compact or --mode inline"],
+      ["general --stage=custom", "--mode inline"],
+      ["general --stage=verify --no-wrapper", "--no-wrapper rules it out"],
+      ["general --param=EMPTY_TASK_MODE=omit --task=x", "--task rules it out"],
+      ["general --param=TASK_BRIEF=y --task=x", "--task rules it out"],
+      ["general --mode=inline --ref=sha", "--mode compact"],
+      ["general --explained", "name one with --vocab"],
+    ];
+    for (const [line, wayOut] of cases) {
+      const res = runCli(["compose", ...line.split(" ")]);
+      assert.equal(res.code, EXIT_USAGE, line);
+      assert.equal(res.stdout, "", line);
+      assert.match(res.stderr, /would have no effect/, line);
+      assert.ok(res.stderr.includes(wayOut), `${line}: ${res.stderr}`);
     }
-    const fitting = ["--delivery=ask-before-merge", "--param=OUTPUT_MODE=draft-pr"];
-    assert.equal(runCli(["compose", "ablate-agent-text", ...fitting]).code, EXIT_OK);
-    assert.equal(runCli(["compose", "--mode=task-only", "--context=exhaustive"]).code, EXIT_OK);
+  });
+
+  test("an option that the copy holds is taken, also when it names the standard value", () => {
+    for (const line of [
+      "ablate-agent-text --delivery=ask-before-merge --param=OUTPUT_MODE=draft-pr",
+      "ablate-agent-text --delivery=end-to-end --param=OUTPUT_MODE=apply",
+      "general --mode=task-only --context=exhaustive",
+      "general --stage=auto --context=progressive --adapter=auto --ref=main",
+      "general --mode=inline --stage=custom",
+      "simplify-repository --delivery=read-only --param=DELIVERY_MODE=read-only",
+    ]) {
+      assert.equal(runCli(["compose", ...line.split(" ")]).stderr, "", line);
+    }
+    for (const { slug, params } of sharedManifest.prompts) {
+      const named = params
+        .filter(({ name, kind }) => kind !== "harness" && name !== "TASK_BRIEF")
+        .map((param) => `--param=${param.name}=${param.default}`);
+      for (const mode of ["compact", "inline", "task-only"]) {
+        const argv = ["compose", slug, "--mode", mode, "--json"];
+        const plain = runCli(argv);
+        const { deliveryMode } = JSON.parse(plain.stdout).effective;
+        const isPrinted = mode !== "task-only";
+        const delivery = isPrinted ? [`--delivery=${deliveryMode}`] : [];
+        const res = runCli([...argv, ...named, ...delivery]);
+        assert.equal(res.stderr, "", `${slug} ${mode}`);
+        assert.equal(JSON.parse(res.stdout).text, JSON.parse(plain.stdout).text, slug);
+      }
+    }
   });
 
   test("a checkout without the card behind --voice-ste is an error, not a silent omission", () => {

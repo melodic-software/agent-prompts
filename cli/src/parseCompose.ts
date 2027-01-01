@@ -8,10 +8,11 @@ import type {
   OutputMode,
   RefPin,
 } from "../../web/src/domain/types.ts";
-import { DEFAULT_REF_PIN, FLAGS } from "./constants.ts";
+import { FLAGS } from "./constants.ts";
 import { usageError } from "./errors.ts";
 import {
   consumeOptionValue,
+  givenTwice,
   isContextLoading,
   isHelpFlag,
   isOutputMode,
@@ -21,6 +22,7 @@ import {
   rejectInlineValue,
   type SharedOptionsState,
   splitOptionToken,
+  startCursor,
   type TokenCursor,
   tryApplySharedOption,
 } from "./parseTokens.ts";
@@ -40,7 +42,7 @@ export interface ComposeCommand {
   readonly profileUrl: string | null;
   readonly task: string | null;
   readonly scope: string | null;
-  readonly refPin: RefPin;
+  readonly refPin: RefPin | null;
   readonly params: Readonly<Record<string, string>>;
   readonly json: boolean;
   readonly repoPath: string | null;
@@ -151,6 +153,7 @@ function applyComposeValueOption(state: MutableComposeState, flag: string, value
   }
   if (flag === FLAGS.PARAM) {
     const [key, paramValue] = parseParamAssignment(value);
+    if (Object.hasOwn(state.params, key)) throw givenTwice(`${FLAGS.PARAM} ${key}`);
     state.params[key] = paramValue;
     return true;
   }
@@ -209,33 +212,13 @@ function applyComposeOption(
   applyComposeValueOption(state, flag, value);
 }
 
-function rejectOptionsWithoutEffect(state: MutableComposeState): void {
-  const { mode, explained, vocabs, refPin, profileUrl, stage, noWrapper } = state;
-  if (explained && vocabs === null) {
-    throw usageError(`${FLAGS.EXPLAINED} explains the lists of ${FLAGS.VOCAB}: name at least one.`);
-  }
-  if (refPin !== null && mode !== null && mode !== "compact") {
-    throw usageError(`${FLAGS.REF} pins addresses: use it with ${FLAGS.MODE} compact.`);
-  }
-  if (profileUrl !== null && mode === "task-only") {
-    throw usageError(
-      `${FLAGS.MODE} task-only holds no profile overrides: leave out ${FLAGS.PROFILE_URL}.`,
-    );
-  }
-  if (stage !== null && noWrapper) {
-    throw usageError(
-      `${FLAGS.STAGE} chooses operating rules, and ${FLAGS.NO_WRAPPER} leaves them out: use one of them.`,
-    );
-  }
-}
-
 export function parseComposeArgs(
   argv: readonly string[],
   initialShared: SharedOptionsState,
 ): ComposeCommand | { readonly command: "help"; readonly topic: "compose" } {
   const state = createInitialComposeState(initialShared);
   const positionals: string[] = [];
-  const cursor: TokenCursor = { argv, index: 0 };
+  const cursor = startCursor(argv);
 
   for (; cursor.index < argv.length; cursor.index += 1) {
     const token = argv[cursor.index] ?? "";
@@ -251,11 +234,5 @@ export function parseComposeArgs(
   if (positionals.length > 1) {
     throw usageError(`Unexpected extra argument "${positionals[1] ?? ""}" for compose.`);
   }
-  rejectOptionsWithoutEffect(state);
-  return {
-    command: "compose",
-    slug: positionals[0] ?? null,
-    ...state,
-    refPin: state.refPin ?? DEFAULT_REF_PIN,
-  };
+  return { command: "compose", slug: positionals[0] ?? null, ...state };
 }

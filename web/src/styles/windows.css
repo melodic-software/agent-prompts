@@ -316,7 +316,7 @@
   max-height: 60dvh;
 }
 
-[aria-invalid="true"] {
+.window [aria-invalid="true"] {
   border-color: var(--danger);
 }
 

@@ -1,3 +1,4 @@
+import { sameValue } from "../domain/changes.ts";
 import type { CopyRequest } from "../domain/copyChoice.ts";
 import { describeParts, findMissing } from "../domain/copyParts.ts";
 import { clockTime } from "./clock.ts";
@@ -12,7 +13,7 @@ export interface Status {
   readonly canCopyAgain: boolean;
 }
 
-const REFUSED = "Not copied: the browser refused. Press Ctrl+C now.";
+const REFUSED = "Not copied: the browser refused. Press Ctrl+C (Cmd+C on a Mac) now.";
 
 const withTimes = ({ at, times }: CopyStatus): string =>
   times > 1 ? `Copied ${clockTime(at)}, ${times} times` : `Copied ${clockTime(at)}`;
@@ -25,7 +26,7 @@ function sayCopy(
   if (status.state === "failed") return { text: REFUSED, tone: "danger" };
   if (status.message !== null) return { text: status.message, tone: "ok" };
   const missing = findMissing(status.parts);
-  const isOfPage = JSON.stringify(status.request) === JSON.stringify(request);
+  const isOfPage = sameValue(status.request, request);
   if (isOfPage && !isTaken) {
     return { text: `Changed since the copy at ${clockTime(status.at)}`, tone: "plain" };
   }

@@ -1,3 +1,4 @@
+import { sameValue } from "../domain/changes.ts";
 import type { CopyRequest } from "../domain/copyChoice.ts";
 import { useApp } from "../frame/AppContext.tsx";
 import { Icon } from "../look/Icon.tsx";
@@ -12,7 +13,7 @@ export function CopyButton({ name, request, isMain = false }: CopyButtonProps) {
   const { copy, status, preview } = useApp().copies;
   const isLast =
     status?.state === "copied" &&
-    JSON.stringify(status.request) === JSON.stringify(request) &&
+    sameValue(status.request, request) &&
     preview(request)?.text === status.text;
   return (
     <button

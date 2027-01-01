@@ -26,6 +26,7 @@ import {
   rejectInlineValue,
   type SharedOptionsState,
   splitOptionToken,
+  startCursor,
   type TokenCursor,
   tryApplySharedOption,
 } from "./parseTokens.ts";
@@ -88,7 +89,7 @@ function parseHelpArgs(argv: readonly string[]): HelpCommand {
 function parseListArgs(argv: readonly string[], initialShared: SharedOptionsState): ParsedCommand {
   const shared: SharedOptionsState = { ...initialShared };
   const positionals: string[] = [];
-  const cursor: TokenCursor = { argv, index: 0 };
+  const cursor = startCursor(argv);
 
   for (; cursor.index < argv.length; cursor.index += 1) {
     const token = argv[cursor.index] ?? "";
@@ -116,7 +117,7 @@ function parseCatalogArgs(
   initialShared: SharedOptionsState,
 ): ParsedCommand {
   const shared: SharedOptionsState = { ...initialShared };
-  const cursor: TokenCursor = { argv, index: 0 };
+  const cursor = startCursor(argv);
 
   for (; cursor.index < argv.length; cursor.index += 1) {
     const token = argv[cursor.index] ?? "";
@@ -131,7 +132,7 @@ function parseCatalogArgs(
 function parseCardArgs(argv: readonly string[], initialShared: SharedOptionsState): ParsedCommand {
   const shared: SharedOptionsState = { ...initialShared };
   const slugs: string[] = [];
-  const cursor: TokenCursor = { argv, index: 0 };
+  const cursor = startCursor(argv);
 
   for (; cursor.index < argv.length; cursor.index += 1) {
     const token = argv[cursor.index] ?? "";
@@ -216,7 +217,7 @@ function parseVocabArgs(argv: readonly string[], initialShared: SharedOptionsSta
     ...initialShared,
   };
   const slugs: string[] = [];
-  const cursor: TokenCursor = { argv, index: 0 };
+  const cursor = startCursor(argv);
 
   for (; cursor.index < argv.length; cursor.index += 1) {
     const token = argv[cursor.index] ?? "";
@@ -240,7 +241,7 @@ function parseVocabArgs(argv: readonly string[], initialShared: SharedOptionsSta
 
 export function parseCliArgs(argv: readonly string[]): ParsedCommand {
   const shared: SharedOptionsState = { json: false, repoPath: null };
-  const cursor: TokenCursor = { argv, index: 0 };
+  const cursor = startCursor(argv);
 
   while (cursor.index < argv.length) {
     const token = argv[cursor.index] ?? "";

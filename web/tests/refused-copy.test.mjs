@@ -44,6 +44,14 @@ describe("a refused copy", () => {
     }
   });
 
+  test("the message names the keys of every computer, on the page and for a screen reader", async () => {
+    const page = await open(PAGE);
+    await page.change(({ copies }) => copies.copyText("one", "Copied"));
+    for (const { text } of [page.app.describeStatus(null), page.app.announcement]) {
+      assert.match(text, /Ctrl\+C.*Cmd\+C/);
+    }
+  });
+
   test("a refused link has its address and no note", async () => {
     const page = await open(PAGE);
     await page.change(({ copies }) => copies.copyText("https://example.test/x", "Copied"));

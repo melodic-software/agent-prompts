@@ -86,7 +86,7 @@ describe("what an agent may do", () => {
     const modesFor = (deliveryMode, OUTPUT_MODE) => {
       const values = { OUTPUT_MODE };
       const { effective } = assemble(ablate, { values, overrides: { deliveryMode } });
-      return [effective.deliveryMode, effective.taskOutputMode, effective.heldBackBy];
+      return [effective.deliveryMode, effective.taskOutputMode];
     };
 
     test("gets the mode that fits the chosen permission, from every state", () => {
@@ -108,16 +108,8 @@ describe("what an agent may do", () => {
     });
 
     test("holds a saved mode back where the permission allows less, and the reverse", () => {
-      assert.deepEqual(modesFor("ask-before-commit", "draft-pr"), [
-        "ask-before-commit",
-        "apply",
-        "DELIVERY_MODE",
-      ]);
-      assert.deepEqual(modesFor("end-to-end", "draft-pr"), [
-        "ask-before-merge",
-        "draft-pr",
-        "OUTPUT_MODE",
-      ]);
+      assert.deepEqual(modesFor("ask-before-commit", "draft-pr"), ["ask-before-commit", "apply"]);
+      assert.deepEqual(modesFor("end-to-end", "draft-pr"), ["ask-before-merge", "draft-pr"]);
     });
 
     test("does not offer a permission that none of its modes fits", () => {
@@ -141,15 +133,15 @@ describe("what an agent may do", () => {
     const asked = assemble(audit, { overrides: { deliveryMode: "end-to-end" } }).effective;
     assert.equal(asked.deliveryMode, "read-only");
     assert.equal(asked.deliverySource, "task output mode");
-    assert.deepEqual([asked.taskOutputMode, asked.heldBackBy], ["read-only", "OUTPUT_MODE"]);
+    assert.equal(asked.taskOutputMode, "read-only");
 
     const values = { OUTPUT_MODE: "apply" };
     const held = assemble(audit, { values, overrides: { deliveryMode: "read-only" } }).effective;
-    assert.deepEqual([held.taskOutputMode, held.heldBackBy], ["read-only", "DELIVERY_MODE"]);
+    assert.equal(held.taskOutputMode, "read-only");
 
     const agreed = assemble(audit, { values, overrides: { deliveryMode: "end-to-end" } }).effective;
     assert.equal(agreed.deliveryMode, "end-to-end");
-    assert.deepEqual([agreed.taskOutputMode, agreed.heldBackBy], ["apply", null]);
+    assert.equal(agreed.taskOutputMode, "apply");
 
     const program = findPrompt("run-auditable-program");
     const plan = assemble(program, { overrides: { deliveryMode: "read-only" } });

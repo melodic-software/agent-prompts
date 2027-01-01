@@ -2,6 +2,7 @@ import { useLayoutEffect, useRef } from "react";
 
 import { Icon } from "../look/Icon.tsx";
 import type { Look } from "../look/look.ts";
+import { followAddress } from "../state/navigation.ts";
 
 export interface Entry {
   readonly label: string;
@@ -70,10 +71,6 @@ export function showCurrent(list: HTMLElement | null): void {
   }
 }
 
-function open(href: string): void {
-  window.location.hash = href;
-}
-
 function SideSelect({ label, groups, action }: SideListProps) {
   const flat = groups.map(({ title, items }) => ({ title, items: flatten(items) }));
   const all = flat.flatMap(({ items }) => items);
@@ -82,7 +79,11 @@ function SideSelect({ label, groups, action }: SideListProps) {
   const base = Math.min(...sections.map(({ depth }) => depth));
   return (
     <nav className="side-select" aria-label={`${label}, choice`}>
-      <select aria-label={label} value={current} onChange={(event) => open(event.target.value)}>
+      <select
+        aria-label={label}
+        value={current}
+        onChange={(event) => followAddress(event.target.value)}
+      >
         {current ? null : <option value="">{label}</option>}
         {flat.map(({ title, items }) => (
           <optgroup key={title} label={title || label}>
@@ -107,7 +108,7 @@ function SideSelect({ label, groups, action }: SideListProps) {
           className="jump"
           aria-label="Jump to section"
           value=""
-          onChange={(event) => open(event.target.value)}
+          onChange={(event) => followAddress(event.target.value)}
         >
           <option value="">Jump to section</option>
           {sections.map((item) => (

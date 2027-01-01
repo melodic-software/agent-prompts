@@ -1,3 +1,4 @@
+import { sameValue } from "../domain/changes.ts";
 import { type CopyChoice, endSession } from "../domain/copyChoice.ts";
 import type { TickedTerms } from "../domain/types.ts";
 import type { TermsForm } from "../domain/vocabForm.ts";
@@ -19,6 +20,13 @@ export interface CopyEntry {
   readonly id: string;
   readonly at: number;
   readonly choice: CopyChoice;
+}
+
+type Choices = ReadonlyMap<string, CopyChoice>;
+
+interface Removed {
+  readonly entries: readonly CopyEntry[];
+  readonly inTab: Choices;
 }
 
 const text = (value: unknown): string => (typeof value === "string" ? value : "");
@@ -109,11 +117,24 @@ const idsOf = (entries: readonly CopyEntry[]): ReadonlySet<string> =>
   new Set(entries.map(({ id }) => id));
 const without = (entries: readonly CopyEntry[], ids: ReadonlySet<string>) =>
   entries.filter(({ id }) => !ids.has(id));
+const choiceIn = (choices: Choices, { id, choice }: CopyEntry): CopyChoice =>
+  choices.get(id) ?? choice;
+const withChoices = (entries: readonly CopyEntry[], choices: Choices): readonly CopyEntry[] =>
+  entries.map((entry) => ({ ...entry, choice: choiceIn(choices, entry) }));
+const copiesOf = (choice: CopyChoice, entries: readonly CopyEntry[]) =>
+  entries.filter((entry) => sameValue(entry.choice, choice));
+
+function findLost({ entries, inTab }: Removed, present: readonly CopyEntry[]) {
+  return without(entries, idsOf(present))
+    .filter((entry) => copiesOf(choiceIn(inTab, entry), present).length === 0)
+    .slice(0, MAX_COPIES - present.length);
+}
 
 export function createCopyStore() {
   const stored = createStoredValue(COPIES_KEY, readEntries);
   let inTab = new Map<string, CopyChoice>();
-  let restorable: { entries: readonly CopyEntry[]; inTab: Map<string, CopyChoice> } | null = null;
+  let removed: Removed | null = null;
+  let canRestore = false;
   const listeners = new Set<() => void>();
   let snapshot: readonly CopyEntry[] = [];
 
@@ -129,13 +150,15 @@ export function createCopyStore() {
       TAB_KEY,
       Object.fromEntries([...inTab].map(([id, choice]) => [id, endSession(choice)])),
     );
-    snapshot = entries.map((entry) => ({ ...entry, choice: inTab.get(entry.id) ?? entry.choice }));
+    snapshot = withChoices(entries, inTab);
+    canRestore = removed !== null && findLost(removed, snapshot).length > 0;
     for (const listener of listeners) listener();
   }
   publish();
 
   return {
     getSnapshot: () => snapshot,
+    canRestore: () => canRestore,
     subscribe(listener: () => void) {
       listeners.add(listener);
       return () => {
@@ -148,10 +171,7 @@ export function createCopyStore() {
         publish();
       }),
     add(choice: CopyChoice, kept: CopyChoice, at: number) {
-      const same = JSON.stringify(choice);
-      const replaced = stored
-        .refresh()
-        .filter((entry) => JSON.stringify(inTab.get(entry.id) ?? entry.choice) === same);
+      const replaced = copiesOf(choice, withChoices(stored.refresh(), inTab));
       const id = replaced[0]?.id ?? `${at.toString(36)}-${Math.random().toString(36).slice(2, 8)}`;
       const entry = { id, at, choice: endSession(kept) };
       const gone = idsOf([entry, ...replaced]);
@@ -162,17 +182,17 @@ export function createCopyStore() {
     clear() {
       const entries = stored.refresh();
       const gone = idsOf(entries);
-      restorable = { entries, inTab };
+      removed = { entries, inTab };
       stored.change((others) => without(others, gone));
       publish();
     },
     restore() {
-      if (!restorable) return;
-      const { entries: removed, inTab: choices } = restorable;
-      restorable = null;
-      for (const [id, choice] of choices) inTab.set(id, choice);
+      if (!removed) return;
+      const lost = findLost(removed, withChoices(stored.refresh(), inTab));
+      for (const [id, choice] of removed.inTab) inTab.set(id, choice);
+      removed = null;
       stored.change((entries) =>
-        [...entries, ...without(removed, idsOf(entries))].slice(0, MAX_COPIES),
+        [...entries, ...without(lost, idsOf(entries))].slice(0, MAX_COPIES),
       );
       publish();
     },
