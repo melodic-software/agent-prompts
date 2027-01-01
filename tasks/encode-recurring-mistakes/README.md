@@ -25,9 +25,9 @@ Fetch and follow verbatim (complete raw text, no summarization or filtering):
 | `SCOPE` | `current-repository` | `current-repository` or explicit directory/module list |
 | `HISTORY_WINDOW` | `last-50-commits-and-recent-prs` | Commit range, PR window, or review history scope |
 | `MIN_OCCURRENCES` | `2` | Positive integer; minimum repeated occurrences to count as a mistake class |
-| `OUTPUT_MODE` | `read-only` | `read-only` \| `apply` |
+| `OUTPUT_MODE` | `read-only` | `read-only` \| `commit-each-fix` |
 
 ## Execution Notes
 
 - **Pair with top-down prose pruning:** Combine this bottom-up mistake-encoding sweep with [ablate-agent-text](../ablate-agent-text/README.md) during recurring repository gardening—`encode-recurring-mistakes` converts newly observed failure modes into architecture, types, lints, and tests, while `ablate-agent-text` prunes stale or unproven agent prose once checks hold.
-- **Audit first, then commit in isolation:** Run with defaults (`OUTPUT_MODE: read-only`) to inspect evidence and chosen tiers across `HISTORY_WINDOW`, then switch to `OUTPUT_MODE: apply` to land the highest-frequency classes as isolated, failure-proven commits.
+- **Audit first, then commit in isolation:** Run with defaults (`OUTPUT_MODE: read-only`) to inspect evidence and chosen tiers across `HISTORY_WINDOW`, then switch to `OUTPUT_MODE: commit-each-fix` to land the highest-frequency classes as isolated, failure-proven commits.

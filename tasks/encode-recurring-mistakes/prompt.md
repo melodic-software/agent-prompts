@@ -3,7 +3,7 @@
 - `SCOPE`: `current-repository` (or explicit directory/module list)
 - `HISTORY_WINDOW`: `last-50-commits-and-recent-prs` (commit range, PR window, or review history scope)
 - `MIN_OCCURRENCES`: `2` (positive integer; minimum repeated occurrences to count as a mistake class)
-- `OUTPUT_MODE`: `read-only` (`read-only` | `apply`)
+- `OUTPUT_MODE`: `read-only` (`read-only` | `commit-each-fix` — `read-only` reports proposals without modifying tracked files; `commit-each-fix` commits the fix of each mistake class once its check is proven)
 
 ## Prompt
 
@@ -17,6 +17,6 @@ Find the mistakes contributors keep repeating within `SCOPE` across `HISTORY_WIN
    - **Tier 4 — Docs or agent rules (last resort):** Reserve prose strictly for irreducible judgment calls, because nothing fails automatically when a contributor skips a doc.
 3. **Apply, prove, and gate exceptions:**
    - Under `read-only`, report the proposed fixes, check definitions, and rule-table changes without modifying tracked files.
-   - Under `apply`, land the highest-frequency classes in isolated commits (one commit per class). Prove every new check fails on a real past mistake before passing on the fixed tree, and wire the exact same verification command locally and in CI. Any inline exception goes on the offending line with a reason, an expiry date, and explicit human approval.
+   - Under `commit-each-fix`, land the highest-frequency classes in isolated commits (one commit per class). Prove every new check fails on a real past mistake before passing on the fixed tree, and wire the exact same verification command locally and in CI. Any inline exception goes on the offending line with a reason, an expiry date, and explicit human approval.
 4. **Maintain the rule-to-enforcement table:** Keep a mapping table in the repository's agent instruction file pairing each rule with what enforces it. When a human corrects a mistake, fix the mistake and record the rule; if the rule already exists in the table without automated enforcement, treat it as a repeat and escalate it immediately to the highest enforceable tier in the same change. Delete a rule once its mistake class becomes structurally impossible.
 5. **Report every mistake class:** For each class, report its concrete evidence (commit SHAs, PR/review links, or `file:line` citations), the tier chosen, the proof or verification command run (or proposed under `read-only`), and why a higher tier did not work.
