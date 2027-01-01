@@ -15,7 +15,7 @@ SPEC.loader.exec_module(miner)
 
 
 class MinePromptsTest(unittest.TestCase):
-    def test_user_input_formats(self):
+    def test_user_input_formats(self) -> None:
         blocks = [
             {"type": "text", "text": "one"},
             {"type": "tool_result", "text": "ignore"},
@@ -31,7 +31,7 @@ class MinePromptsTest(unittest.TestCase):
             with self.subTest(record=record):
                 self.assertEqual(miner.user_text(record), expected)
 
-    def test_queued_command_formats(self):
+    def test_queued_command_formats(self) -> None:
         for fields in [
             {"prompt": "run", "content": "ignored"},
             {"prompt": [{"type": "text", "text": "run"}]},
@@ -42,7 +42,7 @@ class MinePromptsTest(unittest.TestCase):
                 attachment = {"type": "queued_command", **fields}
                 self.assertEqual(miner.user_text({"attachment": attachment}), "run")
 
-    def test_skips_meta_and_synthetic_commands(self):
+    def test_skips_meta_and_synthetic_commands(self) -> None:
         command = {"type": "queued_command", "prompt": "ignore"}
         for record in [
             {"attachment": command, "isMeta": True},
@@ -53,13 +53,13 @@ class MinePromptsTest(unittest.TestCase):
             with self.subTest(record=record):
                 self.assertEqual(miner.user_text(record), "")
 
-    def test_queued_command_falls_back_to_envelope(self):
+    def test_queued_command_falls_back_to_envelope(self) -> None:
         for field in ("content", "text"):
             record = {"attachment": {"type": "queued_command"}, field: "run"}
             with self.subTest(field=field):
                 self.assertEqual(miner.user_text(record), "run")
 
-    def test_skips_unparsable_line_and_counts_across_formats(self):
+    def test_skips_unparsable_line_and_counts_across_formats(self) -> None:
         lines = [
             json.dumps({"role": "user", "content": "run"}),
             "broken {",
@@ -76,7 +76,7 @@ class MinePromptsTest(unittest.TestCase):
             )
             self.assertEqual(rows, [{"text": "run", "count": 3}])
 
-    def test_removes_identifying_literals(self):
+    def test_removes_identifying_literals(self) -> None:
         private = [
             "/home/" + "someone/repo",
             "someone" + "@" + "example.test",
@@ -89,7 +89,7 @@ class MinePromptsTest(unittest.TestCase):
         for literal in private:
             self.assertNotIn(literal, cleaned)
 
-    def test_redacts_quoted_credential_keys_and_values(self):
+    def test_redacts_quoted_credential_keys_and_values(self) -> None:
         cases = [
             ('{"password": "example-secret-value"}', "example-secret-value"),
             ('password="example secret value"', "secret value"),
@@ -101,10 +101,10 @@ class MinePromptsTest(unittest.TestCase):
                 self.assertIn("<secret>", cleaned)
                 self.assertNotIn(leaked, cleaned)
 
-    def test_keeps_ordinary_text(self):
+    def test_keeps_ordinary_text(self) -> None:
         self.assertEqual(miner.deidentify("run the tests first"), "run the tests first")
 
-    def test_counts_exact_duplicates_and_skips_non_user_records(self):
+    def test_counts_exact_duplicates_and_skips_non_user_records(self) -> None:
         records = [
             {"role": "user", "content": "verify first"},
             {
