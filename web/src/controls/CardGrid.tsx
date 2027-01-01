@@ -34,13 +34,14 @@ interface CardGridProps {
 export function CardGrid({ withCopy, openCard = null }: CardGridProps) {
   const { cards } = useApp();
   const Heading = withCopy ? "h2" : "h3";
-  const row = ({ slug, title, whenToUse, content }: PromptCard) => (
+  const row = ({ slug, title, whenToUse, content, background }: PromptCard) => (
     <Row
       key={slug}
       card={slug}
       name={title}
       purpose={whenToUse}
       text={content}
+      background={background}
       on={cards.selectedSlugs.includes(slug)}
       isOpen={openCard === slug}
       onSwitch={() => cards.toggleSelect(slug)}

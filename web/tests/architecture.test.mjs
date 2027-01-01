@@ -13,6 +13,7 @@ import {
 } from "../scripts/build-manifest.mjs";
 import { ALL_CARD_STAGES } from "../src/domain/cards.ts";
 import { LIFECYCLE_STAGE_SPECS } from "../src/domain/lifecycleStages.ts";
+import { slugifyHeading } from "../src/domain/markdown.ts";
 import { CANONICAL_VOCAB_SCOPES } from "../src/domain/vocabGraph.ts";
 import { manifest } from "./support.mjs";
 
@@ -588,7 +589,9 @@ describe("web architecture invariants", () => {
     assert.ok(cardFiles.length >= 1, "Expected at least one injectable prompt card");
     assert.deepEqual(manifestCardPaths, cardFiles);
 
-    const rulePaths = new Set(manifest.rulesDocs.map((doc) => doc.path));
+    const owners = new Map(
+      [...manifest.rulesDocs, ...manifest.guides].map((doc) => [doc.path, doc.content]),
+    );
     const seenSlugs = new Set();
     for (const card of manifest.cards) {
       assert.ok(!seenSlugs.has(card.slug), `Duplicate card slug "${card.slug}"`);
@@ -603,9 +606,20 @@ describe("web architecture invariants", () => {
       );
       assert.ok(card.whenToUse.length > 0, `Card "${card.slug}" requires whenToUse`);
       assert.ok(
-        rulePaths.has(card.deepOwnerPath),
-        `Card "${card.slug}" deepOwnerPath "${card.deepOwnerPath}" not found in manifest.rulesDocs`,
+        owners.has(card.deepOwnerPath),
+        `Card "${card.slug}" deepOwnerPath "${card.deepOwnerPath}" is neither a rule nor a guide`,
       );
+      const [, entry, section] = /^\[(.+) \(.+\)\]\(.+#(.+)\)$/.exec(card.background) ?? [];
+      if (section) {
+        const text = (owners.get(card.deepOwnerPath) ?? "")
+          .split(/^## /m)
+          .find((part) => slugifyHeading(part.split("\n", 1)[0] ?? "") === section);
+        assert.ok(text, `Card "${card.slug}" links to a missing section "${section}"`);
+        assert.ok(
+          text.startsWith(`${entry}\n`) || text.includes(`- **${entry}:**`),
+          `Card "${card.slug}" names "${entry}", which is not in the section "${section}"`,
+        );
+      }
     }
   });
 });

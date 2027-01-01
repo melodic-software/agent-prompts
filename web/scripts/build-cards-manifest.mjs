@@ -15,9 +15,9 @@ function parseCardRow(line, catalogOrder) {
   const cardMatch = /\[[^\]]+\]\(([^)\s]+\.md)\)/.exec(cols[1] ?? "");
   if (!cardMatch?.[1]) return null;
   const slug = path.basename(cardMatch[1], ".md");
-  const ownerMatch = /\[([^\]]+)\]\(([^)\s]+\.md)\)/.exec(cols[4] ?? "");
-  const deepOwnerLabel = ownerMatch?.[1]?.trim() ?? "";
-  const deepOwnerRel = ownerMatch?.[2]?.trim() ?? "";
+  const ownerMatch = /\[[^\]]+\]\(([^)\s#]+\.md)(?:#[^)\s]+)?\)/.exec(cols[4] ?? "");
+  const background = ownerMatch?.[0] ?? "";
+  const deepOwnerRel = ownerMatch?.[1]?.trim() ?? "";
   const deepOwnerPath = deepOwnerRel
     ? path.posix.normalize(path.posix.join("prompts/cards", deepOwnerRel))
     : "";
@@ -32,7 +32,7 @@ function parseCardRow(line, catalogOrder) {
     title: cols[2].trim(),
     whenToUse: cols[3].trim(),
     deepOwnerPath,
-    deepOwnerLabel,
+    background,
   };
 }
 

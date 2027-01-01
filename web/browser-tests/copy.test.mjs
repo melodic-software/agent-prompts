@@ -36,6 +36,18 @@ describe("Copy", () => {
     assert.equal(copied.trim(), card.content.trim());
   });
 
+  test("an open card leads to the guide that explains it", async (t) => {
+    const withGuide = manifest.cards.find(({ deepOwnerPath }) =>
+      deepOwnerPath.startsWith("guides/"),
+    );
+    const page = await open(t, { kind: "cards", card: withGuide.slug });
+    await page.locator(`[data-card="${withGuide.slug}"] .reading a`).click();
+    await page.waitForURL(/#\/guides\//);
+    const [, section] = /#(.+)\)$/.exec(withGuide.background);
+    const slug = withGuide.deepOwnerPath.replace(/^guides\/|\.md$/g, "");
+    assert.equal(new URL(page.url()).hash, `#/guides/${slug}?section=${section}`);
+  });
+
   test("of a prompt takes the card and the list that are on, also after a reload", async (t) => {
     const page = await open(t, { kind: "cards" });
     await page.getByRole("switch", { name: card.title, exact: true }).click();

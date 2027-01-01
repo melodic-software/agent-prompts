@@ -159,7 +159,7 @@ export interface PromptCard {
   readonly title: string;
   readonly whenToUse: string;
   readonly deepOwnerPath: string;
-  readonly deepOwnerLabel: string;
+  readonly background: string;
   readonly path: string;
   readonly words: number;
   readonly lines: number;

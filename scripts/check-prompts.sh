@@ -601,7 +601,7 @@ validate_cards() {
   local cards_readme="$cards_dir/$CATALOG_FILENAME" f rel line ln=0 col_stage target words
   local -A card_catalog_targets=()
   local text_cell_re="[^|]*[^|[:space:]][^|]*\\|"
-  local card_row_re="^\\|[[:space:]]*\`([^\`]+)\`[[:space:]]*\\|[[:space:]]*\\[[^]]+\\]\\(([^)]+\\.md)\\)[[:space:]]*\\|${text_cell_re}${text_cell_re}[[:space:]]*\\[[^]]+\\]\\(\\.\\./(ROOT|references/[^)]+|workflows/[^)]+)\\.md\\)[[:space:]]*\\|"
+  local card_row_re="^\\|[[:space:]]*\`([^\`]+)\`[[:space:]]*\\|[[:space:]]*\\[[^]]+\\]\\(([^)]+\\.md)\\)[[:space:]]*\\|${text_cell_re}${text_cell_re}[[:space:]]*\\[[^]]+\\]\\((\\.\\./(ROOT|references/[^)]+|workflows/[^)]+)|\\.\\./\\.\\./${GUIDES_DIRNAME}/[^)]+)\\.md(#[^)]+)?\\)[[:space:]]*\\|"
   if [[ ! -f "$cards_readme" ]]; then
     fail "missing cards catalog: $cards_readme (Fix: create $cards_readme listing every card in $cards_dir)"
     return 0
@@ -630,7 +630,7 @@ validate_cards() {
     fi
     normalize_path_var "$f"
     if [[ -z "${card_catalog_targets[$REPLY]:-}" ]]; then
-      fail_orphan "orphan card not cataloged in $cards_readme: $f (Fix: add a row for $rel with a stage, title, trigger, and Deep Owner link to ${ROOT_FILENAME}, references/, or workflows/)"
+      fail_orphan "orphan card not cataloged in $cards_readme: $f (Fix: add a row for $rel with a stage, title, trigger, and Deep Owner link to ${ROOT_FILENAME}, references/, workflows/, or ${GUIDES_DIRNAME}/)"
     fi
     reject_cross_file_links "$f" "cross-file Markdown link in card"
     words="${WORD_COUNT_CACHE[$f]:-0}"
