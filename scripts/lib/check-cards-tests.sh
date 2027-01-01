@@ -25,6 +25,15 @@ test_cards_slice_validation() {
   assert_pass "valid prompts/cards catalog and atomic card pass without a ROOT.md link" \
     --prompts-dir "$dir/prompts"
 
+  dir="$(run_case_dir cards-guide-owner-pass)"
+  add_cards_fixture "$dir"
+  mkdir -p "$dir/guides"
+  printf '# Guides\n\n- [Methods](methods.md)\n' >"$dir/guides/README.md"
+  printf '# Methods\n\n## Research\n\nOpen the source.\n' >"$dir/guides/methods.md"
+  replace_literal_in_file "$dir/prompts/cards/README.md" '[ROOT.md](../ROOT.md)' '[Research (Methods)](../../guides/methods.md#research)'
+  assert_pass "card row whose Deep Owner is a section of a guide passes" \
+    --prompts-dir "$dir/prompts" --guides-dir "$dir/guides"
+
   dir="$(run_case_dir cards-orphan-fail)"
   add_cards_fixture "$dir"
   printf 'Stay focused:\n\n- Keep scope tight.\n' >"$dir/prompts/cards/unlisted.md"

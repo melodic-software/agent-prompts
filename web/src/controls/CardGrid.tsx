@@ -5,7 +5,10 @@ import { manifest } from "../library.ts";
 import { Icon } from "../look/Icon.tsx";
 import { cardStageLook } from "../look/look.ts";
 import { CARD_STAGE_ANYTIME } from "../taxonomy.ts";
+import { Markdown } from "./Markdown.tsx";
 import { Row } from "./Row.tsx";
+
+const CARDS_PATH = "prompts/cards/README.md";
 
 const byTitle = (a: PromptCard, b: PromptCard) => a.title.localeCompare(b.title, "en");
 
@@ -34,13 +37,14 @@ interface CardGridProps {
 export function CardGrid({ withCopy, openCard = null }: CardGridProps) {
   const { cards } = useApp();
   const Heading = withCopy ? "h2" : "h3";
-  const row = ({ slug, title, whenToUse, content }: PromptCard) => (
+  const row = ({ slug, title, whenToUse, content, background }: PromptCard) => (
     <Row
       key={slug}
       card={slug}
       name={title}
       purpose={whenToUse}
       text={content}
+      background={<Markdown content={`Background: ${background}`} path={CARDS_PATH} />}
       on={cards.selectedSlugs.includes(slug)}
       isOpen={openCard === slug}
       onSwitch={() => cards.toggleSelect(slug)}

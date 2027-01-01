@@ -13,6 +13,7 @@ interface RowProps {
   readonly onSwitch?: () => void;
   readonly href?: string;
   readonly text?: string;
+  readonly background?: ReactNode;
   readonly copy?: CopyRequest;
   readonly isOpen?: boolean;
   readonly card?: string;
@@ -20,7 +21,8 @@ interface RowProps {
 }
 
 export function Row(props: RowProps) {
-  const { name, purpose, on, onSwitch, href, text, copy, isOpen = false, card, children } = props;
+  const { name, purpose, on, onSwitch, href, text, background } = props;
+  const { copy, isOpen = false, card, children } = props;
   const switchId = useId();
   const [open, setOpen] = useState(isOpen);
   useEffect(() => {
@@ -72,6 +74,7 @@ export function Row(props: RowProps) {
         ) : null}
       </span>
       {text && open ? <Markdown content={text} headingOffset={2} /> : null}
+      {open ? background : null}
     </div>
   );
 }
