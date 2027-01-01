@@ -16,7 +16,7 @@
 - Ephemeral clean-slate CI runners
 - Monorepo vs. polyrepo CI orchestration
 - CI build-cache warming and cache-key invalidation hygiene
-- Flake root-cause repair over quarantine, bounded retry budgets, and deterministic test isolation
+- Flaky-test quarantine, retry budgets, and test isolation
 - Reproducible container-pinned runner images
 
 ## Pipeline Architecture

@@ -41,5 +41,4 @@
 - Static Analysis Results Interchange Format / SARIF findings exchange
 - Shrinking ratchets (monotonic baseline tightening)
 - Custom AST lint and import-boundary rules
-- Deterministic enforcement ladder (design, static analysis, tests, prose)
 - Suppression and exclusion governance (justification and expiry)

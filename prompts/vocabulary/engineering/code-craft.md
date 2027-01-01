@@ -3,15 +3,13 @@
 ## Clean Code Craft
 
 - Intention-revealing domain naming
-- Explicit over implicit naming (the name states units, scope, and side effects that a reader would otherwise have to guess)
-- Single-responsibility naming
+- Explicit is better than implicit (an aphorism of PEP 20, The Zen of Python)
 - Path stuttering (repeating enclosing directory or module names inside nested file or symbol names)
-- Capability-based naming (naming ports, modules, and files by stable capability rather than transient vendor or implementation detail)
 - Command-Query Separation / CQS
 - Guard clauses and early returns
 - Flat control flow
 - Explaining variables
-- Subject-first predicate functions
+- Booleans that read as assertions about the receiver (`x.isEmpty`)
 - Eliminating magic numbers and strings
 - Pure core, imperative shell
 - Immutability by default
@@ -19,8 +17,7 @@
 - DRY, KISS, and YAGNI (avoiding premature abstraction)
 - Accidental vs. essential duplication (coincidental similarity that should stay decoupled vs. shared authority that must be unified)
 - Rule of three: extract at the third use (popularized by Martin Fowler, credited to Don Roberts; two similar copies may stay; also: three strikes and you refactor)
-- Deletion Test
-- Self-describing code and "why"-only comments
+- Self-describing code; comments that explain why
 
 ## Code Smells Taxonomy
 
@@ -31,10 +28,10 @@
 - Divergent Change and Shotgun Surgery
 - Parallel Inheritance Hierarchies
 - Dead Code and Speculative Generality
-- Wrong abstraction (shared code gains a parameter and a branch for each user; put it back into the callers, then share only what is truly the same)
+- Wrong abstraction (shared code gains a parameter and a branch for each user)
 - Zombie code and commented-out code elimination
 - Cruft, stale shims, and code-to-artifact drift
-- Working against the grain (work that goes against a tool's own way of doing things turns clumsy and slow; learn that way, or choose another tool)
+- Fighting the framework (work that goes against a framework's own way of doing things)
 - Duplicate Code, Lazy Class, and Data Class
 - Feature Envy and Inappropriate Intimacy
 - Message Chains and Middle Man

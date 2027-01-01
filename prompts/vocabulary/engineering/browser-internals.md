@@ -47,7 +47,7 @@
 ## Page Lifecycle
 
 - Page Lifecycle states (active, passive, hidden, frozen, terminated, discarded)
-- `pagehide` and `visibilitychange` persistence over deprecated `unload`
+- `pagehide` and `visibilitychange` vs. `unload`
 - Reliable unload persistence (`navigator.sendBeacon`, `fetch` `keepalive`, `fetchLater`)
 - Back-Forward Cache eligibility, disqualifiers, and restoration (`bfcache`)
 - `NotRestoredReasons` API bfcache blocker diagnostics (`notRestoredReasons`)

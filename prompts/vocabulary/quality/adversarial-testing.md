@@ -31,7 +31,7 @@
 - Mutant killing vs. surviving productive mutants
 - Equivalent mutants and subsuming mutants
 - Diff-scoped mutation testing
-- Mutation score over raw line coverage
+- Mutation score (share of mutants killed)
 
 ## Fault-Injection Simulation
 

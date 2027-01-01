@@ -6,7 +6,6 @@
 - How-To Guides (task-oriented)
 - Reference (information-oriented)
 - Explanation (understanding-oriented)
-- Quadrant isolation
 
 ## Engineering Specifications
 
@@ -14,13 +13,13 @@
 - Technical Design Documents
 - Decision matrix / trade-off matrix (a table scores each option on the same weighted criteria; if slightly different weights change the winner, scores alone cannot decide)
 - Assessable non-functional requirements
-- Epistemic separation (facts, assumptions, inferences, recommendations)
+- Epistemic status (how the author came to know a claim, and how sure the author is)
 - Shared domain glossary
 
 ## Controlled Technical Writing (ASD-STE100)
 
 - ASD-STE100 Simplified Technical English
-- Active voice over passive ambiguity
+- Active vs. passive voice
 - One-word-one-meaning controlled vocabulary
 - Imperative verbs for procedural steps
 - Short single-idea sentences
@@ -34,10 +33,9 @@
 - Single-source generated reference
 - Spec-driven API and event documentation (OpenAPI, AsyncAPI)
 - Executable CI-verified examples (doctests)
-- Reference-not-duplicate authority pointers
-- Current-state documentation over historical clutter
+- Single source of truth / SSoT
+- Timeless documentation
 - Keep a Changelog taxonomy
-- Impact-first changelogs
 - Automated dead-link validation
 - Symbol-existence and CLI help-text parity checks
 - Documentation deprecation, archiving, and sunset lifecycle

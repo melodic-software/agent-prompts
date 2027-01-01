@@ -10,15 +10,14 @@
 - Separating structural tidying from behavioral changes
 - Architecture-vs.-implementation review split (design before code)
 - Interdiff incremental re-review across revisions
-- Structured change explainers (problem, behavior, risk, proof)
+- Change description (CL or pull request description)
 - Secret-scrubbed empirical evidence attachments
 - Ship / Show / Ask review cadence
 
 ## Defect-Focused Critique
 
-- Defect-only adversarial review
+- Adversarial code review
 - Recall-vs.-precision review calibration
-- Re-exposed pre-existing defect elevation
 - Spec and contract conformance verification
 - Boundary and edge-case hunting
 - Off-by-one, null, empty, and timezone checks
@@ -27,9 +26,9 @@
 - Authorization gap and secret-leakage review
 - Downstream blast-radius scanning
 - Backward-compatibility verification
-- Test authenticity verification
+- Tautological tests
 - Lint, type, and test suppression vetting
-- Layer-accurate fault attribution
+- Fault localization
 - Root-cause finding deduplication across repeated locations
 - Prose-vs.-code and metric-vs.-implementation consistency audit
 - Fresh-context independent review
@@ -40,8 +39,8 @@
 
 - Conventional Comments (`issue:`, `suggestion:`, `question:`, `nit:`)
 - Blocking vs. non-blocking comment labels
-- Full-fix-only inline code suggestions
-- Automation-first style enforcement
+- Suggested changes
+- Automated style enforcement (formatters, linters)
 - Rubber-stamping / LGTM anti-pattern
 - Bikeshedding (Law of Triviality)
 - Nitpick fatigue and review bottlenecks

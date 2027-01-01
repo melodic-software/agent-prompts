@@ -13,7 +13,7 @@
 - Verifying traces vs. constructive remote traces (hash-checked up-to-dateness vs. stored outputs fetched without re-running the rule)
 - Demand-driven query memoization and self-adjusting build computation
 - Dynamic dependency discovery (compiler depfiles and header-scan tracking)
-- Action-graph caching vs. artifact-graph caching separation
+- Action cache vs. content-addressable store
 
 ## Hermetic Build Sandboxing
 

@@ -3,7 +3,7 @@
 ## Type-Driven Correctness
 
 - Parse, don't validate
-- Discriminated unions over boolean flags
+- Discriminated unions vs. boolean flags
 - Typestate pattern
 - Phantom types
 - Explicit optionality and result types

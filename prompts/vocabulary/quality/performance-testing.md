@@ -42,8 +42,8 @@
 
 - Interactive Response Time Law (Little's Law with think time: response time is users divided by throughput, minus think time)
 - Saturation knee vs. throughput collapse (latency turns sharply upward vs. completed work falls as load rises)
-- Histogram merging over averaged percentiles (an average of per-host percentiles is not a percentile)
-- Capacity envelope (the tested range of load and data size in which every objective holds)
+- Histogram merging vs. averaged percentiles (an average of per-host percentiles is not a percentile)
+- Operating envelope (the range of load in which a system still meets its performance objectives)
 
 ## Regression Gating
 
