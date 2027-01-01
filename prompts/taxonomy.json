@@ -45,6 +45,7 @@
     "diagnose-only": { "atLeast": "read-only", "atMost": "read-only" },
     "draft-pr": { "atLeast": "ask-before-merge", "atMost": "ask-before-merge" },
     "apply": { "atLeast": "ask-before-commit", "atMost": "end-to-end" },
+    "commit-each-fix": { "atLeast": "ask-before-merge", "atMost": "end-to-end" },
     "add-regression-test": { "atLeast": "ask-before-commit", "atMost": "end-to-end" },
     "report-and-rewrite": { "atLeast": "ask-before-commit", "atMost": "end-to-end" },
     "diagnose-then-apply": { "atLeast": "ask-before-commit", "atMost": "end-to-end" },

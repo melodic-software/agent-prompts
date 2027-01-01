@@ -27,7 +27,7 @@ Fetch and follow verbatim (complete raw text, no summarization or filtering):
 | `TARGET` | `<numeric target + minimum iteration floor>` | Checkable stop predicate pairing target and attempt floor, e.g., `>= 50% faster and >= 10 iterations` |
 | `WORKLOAD` | `<representative workload or fixture>` | Realistic case reproducing the symptom |
 | `REGRESSION_GATE` | `<required test command>` | Tests that remain green on every kept commit |
-| `OUTPUT_MODE` | `apply` | `apply` \| `plan-only` |
+| `OUTPUT_MODE` | `commit-each-fix` | `commit-each-fix` \| `plan-only` |
 | `TIME_BUDGET` | `none` | Optional wall-clock limit, e.g., `60m`, reserving the final 10-15% to serialize accepted winners, clean temporary worktrees, and report cleanly |
 | `HARNESS_OVERLAY` | `auto` | `auto` \| `none` \| explicit overlay path or URL |
 

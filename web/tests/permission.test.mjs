@@ -168,11 +168,13 @@ describe("what an agent may do", () => {
     const writing = deliveries(universal({ deliveryMode: "ask-before-commit" })).filter(
       ([, mode]) => mode !== "read-only",
     );
-    const reading = items.filter(({ params }) =>
-      READING.includes(params.find(({ name }) => name === "OUTPUT_MODE")?.default),
-    );
-    assert.ok(reading.length > 0);
-    assert.equal(writing.length, items.length - reading.length);
+    const isHeld = ({ params }) => {
+      const mode = params.find(({ name }) => name === "OUTPUT_MODE")?.default;
+      return mode !== undefined && taxonomy.outputModes[mode].atLeast !== "ask-before-commit";
+    };
+    const held = items.filter(isHeld);
+    assert.ok(held.length > 1);
+    assert.equal(writing.length, items.length - held.length);
     assert.ok(writing.every(([, mode]) => mode === "ask-before-commit"));
   });
 
