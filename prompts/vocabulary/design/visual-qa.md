@@ -12,7 +12,7 @@
 - Layout-shift filmstrip and load-sequence capture (FOUT/FOIT swap, skeleton-to-content stability, CLS frame deltas)
 - Hybrid geometric-plus-pixel assertions (computed bounding-box, overlap, and contrast checks paired with visual diffs)
 - Baseline approval workflow and visual drift triage
-- Snapshot scope boundary: looks, not behavior (deterministic web visual snapshots verify frozen layout and surface appearance only, not interactive runtime behavior or live backend health)
+- Visual vs. functional testing: looks vs. behavior (a picture of a page proves layout and appearance, not that its controls, data, or services work)
 
 ## Cross-Matrix Surface Coverage
 
