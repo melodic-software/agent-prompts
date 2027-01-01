@@ -630,7 +630,7 @@ validate_cards() {
     fi
     normalize_path_var "$f"
     if [[ -z "${card_catalog_targets[$REPLY]:-}" ]]; then
-      fail_orphan "orphan card not cataloged in $cards_readme: $f (Fix: add a row for $rel with a stage, title, trigger, and Deep Owner link to ${ROOT_FILENAME}, references/, workflows/, or ${GUIDES_DIRNAME}/)"
+      fail_orphan "orphan card not cataloged in $cards_readme: $f (Fix: add a row for $rel with a stage, title, trigger, and Background link to ${ROOT_FILENAME}, references/, workflows/, or ${GUIDES_DIRNAME}/)"
     fi
     reject_cross_file_links "$f" "cross-file Markdown link in card"
     words="${WORD_COUNT_CACHE[$f]:-0}"
@@ -639,7 +639,7 @@ validate_cards() {
       fail "card uses a term only ${ROOT_FILENAME} or the kernel defines: $f (Fix: say what is meant in plain words)"
     fi
     if ((words > CARD_MAX_WORDS)); then
-      fail "card exceeds ${CARD_MAX_WORDS}-word concise cap: $f ($words words; Fix: trim payload to <=${CARD_MAX_WORDS} words and keep detail in its Deep Owner)"
+      fail "card exceeds ${CARD_MAX_WORDS}-word concise cap: $f ($words words; Fix: trim payload to <=${CARD_MAX_WORDS} words and keep detail in its Background)"
     fi
     if [[ -n "${EM_DASH_CACHE[$f]:-}" ]]; then
       fail "em-dash not permitted in card payload: $f (Fix: replace '—' with ':', ';', or ', ')"

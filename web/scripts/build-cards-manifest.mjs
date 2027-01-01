@@ -15,11 +15,11 @@ function parseCardRow(line, catalogOrder) {
   const cardMatch = /\[[^\]]+\]\(([^)\s]+\.md)\)/.exec(cols[1] ?? "");
   if (!cardMatch?.[1]) return null;
   const slug = path.basename(cardMatch[1], ".md");
-  const ownerMatch = /\[[^\]]+\]\(([^)\s#]+\.md)(?:#[^)\s]+)?\)/.exec(cols[4] ?? "");
-  const background = ownerMatch?.[0] ?? "";
-  const deepOwnerRel = ownerMatch?.[1]?.trim() ?? "";
-  const deepOwnerPath = deepOwnerRel
-    ? path.posix.normalize(path.posix.join("prompts/cards", deepOwnerRel))
+  const backgroundMatch = /\[[^\]]+\]\(([^)\s#]+\.md)(?:#[^)\s]+)?\)/.exec(cols[4] ?? "");
+  const background = backgroundMatch?.[0] ?? "";
+  const backgroundRel = backgroundMatch?.[1]?.trim() ?? "";
+  const backgroundPath = backgroundRel
+    ? path.posix.normalize(path.posix.join("prompts/cards", backgroundRel))
     : "";
   const stageOrder = CARD_STAGE_ORDER.indexOf(stage);
   if (stageOrder < 0) throw new Error(`Invalid card stage "${stage}" for ${slug}`);
@@ -31,7 +31,7 @@ function parseCardRow(line, catalogOrder) {
     isAnytime: stage === ANYTIME_STAGE,
     title: cols[2].trim(),
     whenToUse: cols[3].trim(),
-    deepOwnerPath,
+    backgroundPath,
     background,
   };
 }

@@ -606,8 +606,8 @@ describe("web architecture invariants", () => {
       );
       assert.ok(card.whenToUse.length > 0, `Card "${card.slug}" requires whenToUse`);
       assert.ok(
-        owners.has(card.deepOwnerPath),
-        `Card "${card.slug}" deepOwnerPath "${card.deepOwnerPath}" is neither a rule nor a guide`,
+        owners.has(card.backgroundPath),
+        `Card "${card.slug}" backgroundPath "${card.backgroundPath}" is neither a rule nor a guide`,
       );
       const section = /#([^)]+)\)$/.exec(card.background)?.[1];
       if (section) {
@@ -616,7 +616,7 @@ describe("web architecture invariants", () => {
           entry,
           `Card "${card.slug}" links to a section without the label "Entry (Guide)"`,
         );
-        const text = (owners.get(card.deepOwnerPath) ?? "")
+        const text = (owners.get(card.backgroundPath) ?? "")
           .split(/^## /m)
           .find((part) => slugifyHeading(part.split("\n", 1)[0] ?? "") === section);
         assert.ok(text, `Card "${card.slug}" links to a missing section "${section}"`);
