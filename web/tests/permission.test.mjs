@@ -6,7 +6,12 @@ import { checkOutputModes } from "../scripts/output-modes.mjs";
 import { buildAssembledPrompt } from "../src/domain/assemble.ts";
 import { toParamSpec } from "../src/domain/classifyParam.ts";
 import { EMPTY_SESSION_OVERRIDES } from "../src/domain/effectiveSettings.ts";
-import { allowedPermissions, choosePermission } from "../src/domain/permission.ts";
+import {
+  allowedPermissions,
+  choosePermission,
+  isReadingMode,
+  PERMISSIONS,
+} from "../src/domain/permission.ts";
 import { createDefaultUniversalProfile, createGeneralSessionItem } from "../src/domain/sources.ts";
 import { buildLocalPromptItem } from "../src/state/backup.ts";
 import { normalizeLocalPrompts, normalizeUniversalProfile } from "../src/state/storage.ts";
@@ -62,6 +67,73 @@ describe("what an agent may do", () => {
     );
     assert.deepEqual(opposite, []);
     assert.ok(named.length > 700, String(named.length));
+  });
+
+  test("no copy lets a mode do more or less than its permission says", () => {
+    const order = PERMISSIONS.map(({ mode }) => mode);
+    const wrong = everyCase.filter(({ item, ...choice }) => {
+      const { deliveryMode, taskOutputMode } = assemble(item, choice).effective;
+      if (taskOutputMode === null) return false;
+      const { atLeast, atMost } = taxonomy.outputModes[taskOutputMode];
+      const at = order.indexOf(deliveryMode);
+      return at < order.indexOf(atLeast) || at > order.indexOf(atMost);
+    });
+    assert.deepEqual(wrong, []);
+  });
+
+  describe("a prompt with a mode that opens a draft pull request", () => {
+    const ablate = findPrompt("ablate-agent-text");
+    const modesFor = (deliveryMode, OUTPUT_MODE) => {
+      const values = { OUTPUT_MODE };
+      const { effective } = assemble(ablate, { values, overrides: { deliveryMode } });
+      return [effective.deliveryMode, effective.taskOutputMode, effective.heldBackBy];
+    };
+
+    test("gets the mode that fits the chosen permission, from every state", () => {
+      const fitting = {
+        "read-only": ["read-only"],
+        "ask-before-commit": ["apply"],
+        "ask-before-merge": ["draft-pr", "apply"],
+        "end-to-end": ["apply"],
+      };
+      assert.deepEqual(allowedPermissions(ablate), Object.keys(fitting));
+      for (const [mode, modes] of Object.entries(fitting)) {
+        for (const OUTPUT_MODE of ["read-only", "draft-pr", "apply"]) {
+          const values = { [ablate.slug]: { OUTPUT_MODE } };
+          const { outputMode } = choosePermission(ablate, universal(), mode, values);
+          const next = outputMode ?? "read-only";
+          assert.ok(modes.includes(next), `${mode} from ${OUTPUT_MODE}: ${next}`);
+        }
+      }
+    });
+
+    test("holds a saved mode back where the permission allows less, and the reverse", () => {
+      assert.deepEqual(modesFor("ask-before-commit", "draft-pr"), [
+        "ask-before-commit",
+        "apply",
+        "DELIVERY_MODE",
+      ]);
+      assert.deepEqual(modesFor("end-to-end", "draft-pr"), [
+        "ask-before-merge",
+        "draft-pr",
+        "OUTPUT_MODE",
+      ]);
+    });
+
+    test("does not offer a permission that none of its modes fits", () => {
+      const options = ["read-only", "draft-pr"];
+      const params = [{ name: "OUTPUT_MODE", default: "read-only", options }];
+      const item = { ...ablate, params };
+      assert.deepEqual(allowedPermissions(item), ["read-only", "ask-before-merge"]);
+      const { effective } = assemble(item, {
+        values: { OUTPUT_MODE: "draft-pr" },
+        overrides: { deliveryMode: "ask-before-commit" },
+      });
+      assert.deepEqual(
+        [effective.deliveryMode, effective.taskOutputMode],
+        ["read-only", "read-only"],
+      );
+    });
   });
 
   test("the stricter side wins and says that it decided", () => {
@@ -186,8 +258,8 @@ describe("an own copy of a prompt", () => {
 describe("the marks of OUTPUT_MODE values", () => {
   const marks = taxonomy.outputModes;
 
-  test("every value in use is marked as reading or changing", () => {
-    assert.deepEqual(new Set(marks.reading), new Set(READING));
+  test("every value in use has a mark", () => {
+    assert.deepEqual(Object.keys(marks).filter(isReadingMode), READING);
     for (const { slug, params } of manifest.prompts) {
       const own = params.find((param) => param.name === "OUTPUT_MODE");
       if (own) checkOutputModes(own, marks, slug);
@@ -203,15 +275,13 @@ describe("the marks of OUTPUT_MODE values", () => {
     assert.throws(check(["read-only"], "rewrite-all"), /sample.*rewrite-all/);
     assert.throws(check([]), /sample/);
     assert.throws(check(["apply", "draft-pr"]), /sample.*only reads/);
-    assert.throws(
-      () =>
-        checkOutputModes(
-          { options: ["x"], default: "x" },
-          { reading: ["x"], changing: ["x"] },
-          "s",
-        ),
-      /both/,
-    );
+    assert.throws(check(["read-only", "constructor"]), /constructor.*no mark/);
+    const checkMark = (atLeast, atMost) => () =>
+      checkOutputModes({ options: ["x"], default: "x" }, { x: { atLeast, atMost } }, "s");
+    assert.throws(checkMark("read-only", "end-to-end"), /both/);
+    assert.throws(checkMark("end-to-end", "ask-before-merge"), /in this order/);
+    assert.throws(checkMark("ask-before-merge", "always"), /in this order/);
+    assert.throws(checkMark("sometimes", "end-to-end"), /in this order/);
     check(["read-only"])();
   });
 });

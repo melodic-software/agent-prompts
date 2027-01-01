@@ -1,4 +1,5 @@
 import type { CollectionDescription } from "./collectionDescription.ts";
+import { searchWords } from "./filter.ts";
 
 export type ChosenFilters = Readonly<Record<string, readonly string[]>>;
 
@@ -26,7 +27,7 @@ type Description = Pick<CollectionDescription<never>, "orders" | "filters" | "gr
 };
 
 export const isSearching = ({ query }: Pick<CollectionView, "query">): boolean =>
-  query.trim() !== "";
+  searchWords(query).length > 0;
 
 export function searchFor(view: CollectionView, query: string): CollectionView {
   const isSameActivity = isSearching(view) === isSearching({ query });
@@ -47,9 +48,8 @@ export function chooseValues(
 }
 
 export const showAll = (view: CollectionView): CollectionView => ({
-  ...(isSearching(view) ? searchFor(view, "") : view),
+  ...searchFor(view, ""),
   filters: {},
-  page: 1,
 });
 
 export const orderBy = (view: CollectionView, order: string): CollectionView => ({

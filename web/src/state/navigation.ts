@@ -135,7 +135,7 @@ export function createNavigation() {
 
   function go(target: string, options: GoOptions = {}): void {
     const { replace = false, isSearchHit = false, maySwitch = false } = options;
-    if (place.window && target === place.hash) closeWindow();
+    if (place.window && (replace || target === place.hash)) closeWindow();
     if (isClosing) {
       waiting.push(() => go(target, options));
       return;
@@ -170,6 +170,11 @@ export function createNavigation() {
     isClosing = true;
     show({ window: null });
     window.history.back();
+  }
+
+  function whenClosed(run: () => void): void {
+    if (isClosing) waiting.push(run);
+    else run();
   }
 
   function onPopState(): void {
@@ -253,5 +258,6 @@ export function createNavigation() {
     go,
     openWindow,
     closeWindow,
+    whenClosed,
   };
 }

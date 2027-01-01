@@ -1,6 +1,7 @@
 import { buildAssembledPrompt, EMPTY_SESSION_OVERRIDES } from "../../web/src/domain/assemble.ts";
 import { composeCombinedCards, composeSessionAddendum } from "../../web/src/domain/cards.ts";
 import { buildCatalog, hasCommit } from "../../web/src/domain/catalog.ts";
+import { getEffectiveParamValue } from "../../web/src/domain/promptAssemblyRendering.ts";
 import {
   createDefaultUniversalProfile,
   createGeneralSessionItem,
@@ -8,6 +9,7 @@ import {
   rawBaseUrl,
 } from "../../web/src/domain/sources.ts";
 import type {
+  AssembledPrompt,
   Manifest,
   ParamSpec,
   ParamValuesMap,
@@ -204,6 +206,26 @@ function warnIfPlaceholderRepo(
 
 const VOICE_STE_CARD = "ste-voice";
 
+function rejectUnusedValues(
+  item: PromptItem,
+  cmd: ComposeCommand,
+  { effective }: AssembledPrompt,
+): void {
+  if (cmd.context !== null && cmd.mode === "task-only" && item.kind !== "general") {
+    throw runtimeError(
+      `${FLAGS.MODE} task-only holds no rules for loading context: leave out ${FLAGS.CONTEXT}.`,
+    );
+  }
+  for (const [key, value] of Object.entries(cmd.params)) {
+    const used = getEffectiveParamValue(item, key, effective, { [item.slug]: cmd.params });
+    if (used !== value) {
+      throw runtimeError(
+        `Parameter ${key}=${value} does not fit the delivery mode ${effective.deliveryMode}.`,
+      );
+    }
+  }
+}
+
 export function executeComposeCommand(
   manifest: Manifest,
   cmd: ComposeCommand,
@@ -246,6 +268,7 @@ export function executeComposeCommand(
     ),
   });
 
+  rejectUnusedValues(item, cmd, assembled);
   if (assembled.effective.outputMode === "compact") {
     if (cmd.refPin === "sha") requireCommit(manifest);
     warnIfPlaceholderRepo(manifest, warn, `${FLAGS.MODE} inline`);

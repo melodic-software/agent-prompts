@@ -17,6 +17,7 @@ function LongQuestion({
   readonly offer: Extract<LearningOffer, { readonly kind: "too-long" }>;
 }) {
   const { service } = useApp().learning;
+  const steps = new Map(offer.steps.map(({ href, title }) => [href, title]));
   return (
     <details name="learn-question">
       <summary className="menu-item">
@@ -24,16 +25,16 @@ function LongQuestion({
         <small>{question.about}</small>
       </summary>
       <p>
-        {offer.notice} {offer.steps.length > 0 ? "Open one part after the other, or copy" : "Copy"}{" "}
-        the question and paste it into{" "}
+        {offer.notice} {steps.size > 0 ? "Open one part after the other, or copy" : "Copy"} the
+        question and paste it into{" "}
         <a href={offer.start} target="_blank" rel="noopener noreferrer">
           {service.name}
         </a>
         .
       </p>
       <ol>
-        {offer.steps.map(({ title, href }) => (
-          <li key={title}>
+        {Array.from(steps, ([href, title]) => (
+          <li key={href}>
             <a className="menu-item" href={href} target="_blank" rel="noopener noreferrer">
               {title}
             </a>

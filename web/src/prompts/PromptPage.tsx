@@ -1,7 +1,7 @@
 import { CardGrid } from "../controls/CardGrid.tsx";
 import { PermissionButtons } from "../controls/PermissionButtons.tsx";
 import { YourRulesRow } from "../controls/YourRulesRow.tsx";
-import { canBeShared } from "../domain/addresses.ts";
+import { isInLibrary } from "../domain/addresses.ts";
 import { offerFormats } from "../domain/copyFormats.ts";
 import { allowedPermissions, describePermission, resolvePermission } from "../domain/permission.ts";
 import { blobBaseUrl, GENERAL_SLUG, rawBaseUrl } from "../domain/sources.ts";
@@ -45,7 +45,7 @@ function otherCopies(app: App, { slug, primaryPath }: PromptItem): readonly Copy
       about: "Task, cards, lists and your rules, for a session that already runs.",
       request: { from: "extras", take: ["task", "lists", "cards", "own-rules"] },
     },
-    ...(canBeShared(route)
+    ...(isInLibrary(route, manifest)
       ? [
           {
             label: "Link to this page",

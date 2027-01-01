@@ -5,7 +5,9 @@ import {
   buildShareUrl,
   defaultPagesBaseUrl,
   href,
-  isLocalSlug,
+  isInLibrary,
+  switchesInLibrary,
+  TAB_STARTS,
 } from "../domain/addresses.ts";
 import type { PartChange } from "../domain/barParts.ts";
 import { pluralizeCards } from "../domain/cards.ts";
@@ -45,19 +47,18 @@ function getShareBaseHref(repo: string): string {
 
 export function useAppState(manifest: Manifest) {
   const session = useWork();
-  const { store, work, saving, undoOffer, unreadable } = session;
+  const { store, work, saving, isTabSaved, undoOffer, unreadable } = session;
   const { paramValues, copiedValues, localPrompts } = work;
   const { message, show, say, clear } = useMessages();
   useStepMessages(session, show);
   const prefs = usePrefs(say);
 
-  const nav = useNavigation(manifest, work);
-  const { route, navigation, place } = nav;
-
   const profiles = useProfilesState({ session, say });
   const { activeProfile, allProfiles } = profiles;
   const { flowAddons, ...vocab } = useVocabularyState({ manifest, session, say });
-  const { allVocabs } = vocab;
+  const { allVocabs, localVocabs, customVocabPresets } = vocab;
+  const nav = useNavigation({ manifest, localPrompts, localVocabs, customVocabPresets });
+  const { route, navigation, place } = nav;
   const { docs: attachedVocabs, lists } = useLists({ session, allVocabs, profile: activeProfile });
   const cards = useCardsState(manifest, session);
   const backup = useBackup({ session, activeProfileId: activeProfile.id, say });
@@ -72,10 +73,7 @@ export function useAppState(manifest: Manifest) {
     () => allPrompts.find((prompt) => prompt.slug === openSlug) ?? generalItem,
     [allPrompts, openSlug, generalItem],
   );
-  const docsByPath = useMemo(
-    () => buildDocsByPath(manifest, vocab.localVocabs),
-    [manifest, vocab.localVocabs],
-  );
+  const docsByPath = useMemo(() => buildDocsByPath(manifest, localVocabs), [manifest, localVocabs]);
   const { clearParam, clearSetting, ...settings } = usePromptSettings({
     session,
     prompts: allPrompts,
@@ -199,21 +197,26 @@ export function useAppState(manifest: Manifest) {
   }
 
   function copyLink(target: AppRoute, listsToSend: readonly string[] = lists.on) {
+    if (!isInLibrary(target, manifest)) {
+      say("This page is only in this browser, so it has no link", "warn");
+      return;
+    }
     const isCards = target.kind === "cards";
     const isPrompt = target.kind === "prompt";
     const takesLists = isPrompt || target.kind.startsWith("vocab-");
     const sent = isCards ? cards.selectedSlugs : takesLists ? listsToSend : [];
-    const url = buildShareUrl(getShareBaseHref(manifest.repo), target, sent);
+    const switches = { slugs: sent, library: manifest };
+    const url = buildShareUrl(getShareBaseHref(manifest.repo), target, switches);
     const { parts } = copies.page;
     const has = (kind: string) => isPrompt && parts.some((part) => part.kind === kind);
     const left = describeLinkCopy("Copied the link", {
       cards: isPrompt ? cards.selectedSlugs.length : 0,
-      localLists: isCards ? 0 : sent.filter(isLocalSlug).length,
+      localLists: isCards ? 0 : sent.length - switchesInLibrary(target, switches).length,
       values: isPrompt && parts.some((part) => part.kind === "values" && part.changed.length > 0),
       settings: has("setting"),
       ownRules: (isPrompt || isCards) && cards.ownRules.included && cards.ownRules.lines > 0,
     });
-    return copies.copyText(url, left);
+    void copies.copyText(url, left);
   }
 
   const pinned = useMemo(() => new Set(work.pinned), [work.pinned]);
@@ -240,21 +243,32 @@ export function useAppState(manifest: Manifest) {
     return item.slug;
   }
 
+  function leaveAndDelete(isOpen: boolean, start: AppRoute, remove: () => void) {
+    if (isOpen) go(start, { replace: true });
+    else navigation.closeWindow();
+    navigation.whenClosed(remove);
+  }
+
   function deleteLocalPrompt(slug: string) {
     const title = localPrompts.find((item) => item.slug === slug)?.title ?? slug;
-    store.step(`Deleted “${title}”`, () => {
-      store.set("localPrompts", (prev) => prev.filter((item) => item.slug !== slug));
-      store.set("pinned", (prev) =>
-        prev.includes(slug) ? prev.filter((item) => item !== slug) : prev,
-      );
-    });
+    leaveAndDelete(route.kind === "prompt" && route.slug === slug, TAB_STARTS.prompts, () =>
+      store.step(`Deleted “${title}”`, () => {
+        store.set("localPrompts", (prev) => prev.filter((item) => item.slug !== slug));
+        store.set("pinned", (prev) =>
+          prev.includes(slug) ? prev.filter((item) => item !== slug) : prev,
+        );
+      }),
+    );
+  }
+
+  function deleteLocalVocab(slug: string) {
+    const isOpen = route.kind === "vocab-list" && route.slug === slug;
+    leaveAndDelete(isOpen, TAB_STARTS.vocabulary, () => vocab.deleteLocalVocab(slug));
   }
 
   function deleteCustomPreset(id: string) {
-    if (route.kind === "vocab-preset" && route.presetId === id) {
-      go({ kind: "vocab-presets" }, { replace: true });
-    }
-    vocab.deleteCustomPreset(id);
+    const isOpen = route.kind === "vocab-preset" && route.presetId === id;
+    leaveAndDelete(isOpen, { kind: "vocab-presets" }, () => vocab.deleteCustomPreset(id));
   }
 
   function applyRuleBindAction(action: RuleBindAction) {
@@ -267,7 +281,7 @@ export function useAppState(manifest: Manifest) {
   }
 
   const notice =
-    saving.state === "failed"
+    saving.state === "failed" || !isTabSaved
       ? "not-saved"
       : unreadable && !backup.isUnreadableSaved
         ? "unreadable"
@@ -329,6 +343,7 @@ export function useAppState(manifest: Manifest) {
     flowAddons,
     vocab: {
       ...vocab,
+      deleteLocalVocab,
       deleteCustomPreset,
       clearTickedTerms: (slug: string) => lists.setTicks(slug, [], SPOKEN),
     },

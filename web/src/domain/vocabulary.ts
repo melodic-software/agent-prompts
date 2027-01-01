@@ -1,3 +1,4 @@
+import { followFence } from "./fences.ts";
 import { searchKey, searchWords } from "./filter.ts";
 import type { VocabDoc, VocabFlow, VocabFlowStage } from "./types.ts";
 import { LEGACY_VOCAB_SLUG_ALIASES } from "./vocabGraph.ts";
@@ -27,11 +28,11 @@ function placeHeading(marks: string, text: string, title: string): readonly stri
 
 export function extractVocabBody(content: string, title: string): string {
   const out: string[] = [];
-  let isCode = false;
+  let fence: string | null = null;
   let isContents = false;
   for (const line of content.replaceAll("\r\n", "\n").split("\n")) {
-    if (/^\s*(```|~~~)/.test(line)) isCode = !isCode;
-    const [, marks = "", text = ""] = (!isCode && /^(#{1,6})\s+(.+)$/.exec(line)) || [];
+    fence = followFence(fence, line);
+    const [, marks = "", text = ""] = (fence === null && /^(#{1,6})\s+(.+)$/.exec(line)) || [];
     if (marks && marks.length < 3) isContents = /^##\s+Contents\s*$/i.test(line);
     if (!isContents) out.push(...(marks ? placeHeading(marks, text, title) : [line]));
   }

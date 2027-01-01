@@ -36,7 +36,7 @@ export function YourRulesPage() {
   const { temporaryRules: text, setTemporaryRules, ownRules } = cards;
   const [pasted, setPasted] = useState<Pasted | null>(null);
   const { lines, included, setIncluded } = ownRules;
-  const profileLines = activeProfile.builtin ? 0 : countLines(activeProfile.body);
+  const profileLines = countLines(activeProfile.body);
   const saved =
     saving.state === "failed"
       ? "Not saved"

@@ -82,7 +82,7 @@ function buildComposeHelp(): string {
     `  ${FLAGS.PROFILE_URL} <url>     Attach profile override URL`,
     `  ${FLAGS.TASK} <text>           Task brief text for general or workflow prompts`,
     `  ${FLAGS.SCOPE} <text>          Default scope override`,
-    `  ${FLAGS.REF} <pin>             Raw URL ref pin (${REF_PINS.join("|")}; default: ${DEFAULT_REF_PIN})`,
+    `  ${FLAGS.REF} <pin>             Raw URL ref pin for compact mode (${REF_PINS.join("|")}; default: ${DEFAULT_REF_PIN})`,
     `  ${FLAGS.PARAM} <KEY=VALUE>     Override a task parameter (repeatable)`,
     `  ${FLAGS.JSON}                  Emit structured JSON output`,
     `  ${FLAGS.REPO} <path>           Path to an agent-prompts repository checkout`,

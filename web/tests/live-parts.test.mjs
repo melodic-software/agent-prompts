@@ -1,9 +1,12 @@
 import assert from "node:assert/strict";
 import { afterEach, beforeEach, describe, test } from "node:test";
 
+import { LEARNING } from "../src/config.ts";
+import { chooseSubject, findService, questionsFor } from "../src/domain/learning.ts";
 import { createDefaultUniversalProfile, createNewProfile } from "../src/domain/sources.ts";
 import { act } from "./hook-harness.mjs";
 import { setupLiveParts } from "./live-part.mjs";
+import { makeLocalVocab } from "./support.mjs";
 
 const STATE_KEY = "agent_prompts_state_v1";
 const OLD = "- Tell me first what you will do.\n- Give each agent its own worktree.";
@@ -66,6 +69,38 @@ test("earlier texts kept at the same moment are separate rows", async (t) => {
   });
   assert.equal(page.names("li").length, 2);
   assert.equal(said.mock.callCount(), 0);
+});
+
+test("the parts of a long question are separate rows when sections share a title", async (t) => {
+  const said = t.mock.method(console, "error", () => {});
+  const section = (word) =>
+    `## Same\n\n${Array.from({ length: 300 }, (_, at) => `- ${word} number ${at}`).join("\n")}`;
+  const content = ["# Long", section("first"), section("second"), section("first")].join("\n\n");
+  const doc = makeLocalVocab({ title: "Long", content });
+  const subject = chooseSubject(doc);
+  const service = findService(LEARNING, LEARNING.defaultService);
+  const [question] = questionsFor(LEARNING, service, subject);
+  const learner = { doc, mayShareOwn: true, agree() {} };
+  const props = { menuId: "menu", name: "Long", learner, subject, questions: [question] };
+  const page = await open("learn/LearnMenu.tsx", "LearnMenu", { props });
+  const parts = page.names("a").filter((name) => name.startsWith("Same"));
+  assert.ok(parts.length > 2);
+  assert.ok(new Set(parts).size < parts.length);
+  assert.equal(said.mock.callCount(), 0);
+});
+
+test("a message that comes twice is spoken twice", async () => {
+  const words = "There is nothing to copy here";
+  const page = await open("Layout.tsx", "Layout");
+  const spoken = async () => {
+    await page.change(({ say }) => say(words));
+    return [page.nodes("p", words), page.nodes("span", words)].map((nodes) => nodes.at(-1));
+  };
+  const [region, first] = await spoken();
+  const [sameRegion, second] = await spoken();
+  assert.ok(region && first && second);
+  assert.equal(sameRegion, region);
+  assert.notEqual(second, first);
 });
 
 describe("profiles in Settings", () => {
@@ -162,6 +197,40 @@ describe("the form of a profile", () => {
     });
     assert.ok(page.names("p").some((words) => words.includes("Acme adds 1 line")));
     assert.ok(!page.names("button").includes("Edit them"));
+  });
+});
+
+describe("rules in the Universal profile from an older save", () => {
+  const RULES = "Rules only for this profile";
+  const openUniversal = async () => {
+    const page = await openSettings();
+    await page.press("Edit Universal");
+    return page;
+  };
+
+  test("are named under your rules, with the way to them", async () => {
+    saveState({ universalProfile: { body: "- a\n- b" } });
+    const page = await open("reading/YourRulesPage.tsx", "YourRulesPage", { hash: "#/rules/own" });
+    assert.ok(page.names("p").some((words) => words.includes("Universal adds 2 lines")));
+    await page.press("Edit them");
+    assert.deepEqual(page.app.window, { kind: "settings", profileId: "universal" });
+  });
+
+  test("have a field until they are cleared and saved", async () => {
+    saveState({ universalProfile: { body: "- a\n- b" } });
+    const page = await openUniversal();
+    assert.ok(page.names("label").includes(RULES));
+    await page.change(({ drafts }) => drafts.write("profile:universal", { body: "" }));
+    assert.ok(page.names("label").includes(RULES));
+    assert.equal(page.app.activeProfile.body, "- a\n- b");
+    await page.press("Save");
+    assert.equal(page.app.activeProfile.body, "");
+    await page.press("Edit Universal");
+    assert.ok(!page.names("label").includes(RULES));
+  });
+
+  test("have no field while there are none", async () => {
+    assert.ok(!(await openUniversal()).names("label").includes(RULES));
   });
 });
 

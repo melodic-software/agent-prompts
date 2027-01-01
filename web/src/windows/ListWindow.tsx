@@ -1,4 +1,3 @@
-import { TAB_STARTS } from "../domain/addresses.ts";
 import { useApp } from "../frame/AppContext.tsx";
 import { stripOwnTitle } from "../state/backup.ts";
 import { OwnTextForm } from "./OwnTextForm.tsx";
@@ -29,14 +28,7 @@ export function ListWindow({ slug, from }: ListWindowProps) {
         });
         go({ kind: "vocab-list", domainSlug: "local", slug: saved });
       }}
-      onDelete={
-        slug
-          ? () => {
-              vocab.deleteLocalVocab(slug);
-              go(TAB_STARTS.vocabulary);
-            }
-          : undefined
-      }
+      onDelete={slug ? () => vocab.deleteLocalVocab(slug) : undefined}
     />
   );
 }

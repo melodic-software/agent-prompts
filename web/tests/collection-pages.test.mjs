@@ -3,7 +3,7 @@ import { before, describe, test } from "node:test";
 
 import { createElement } from "react";
 
-import { canBeShared, href } from "../src/domain/addresses.ts";
+import { href, isInLibrary } from "../src/domain/addresses.ts";
 import { searchFor } from "../src/domain/collectionView.ts";
 import { startComponentServer } from "./component-server.mjs";
 import { act } from "./hook-harness.mjs";
@@ -152,7 +152,7 @@ describe("what is set on a collection stands in its address", () => {
   test("your own lists can be a filter, but not a link for others", async () => {
     const page = await open("#/vocabulary/lists?domain=local");
     assert.equal(page.app.route.filter.domain, "local");
-    assert.equal(canBeShared(page.app.route), false);
+    assert.equal(isInLibrary(page.app.route, manifest), false);
   });
 
   test("every filter that is offered can be opened by its address", async (t) => {
@@ -188,7 +188,7 @@ describe("what is set on a collection stands in its address", () => {
   });
 
   test("a scope of your own lists is not a link for others", () => {
-    const isShared = (scope) => canBeShared({ kind: "vocab-lists", filter: { scope } });
+    const isShared = (scope) => isInLibrary({ kind: "vocab-lists", filter: { scope } }, manifest);
     assert.deepEqual([isShared("Local"), isShared("Web")], [false, true]);
   });
 
@@ -200,6 +200,18 @@ describe("what is set on a collection stands in its address", () => {
   test("the presets of one domain have an address of their own", async () => {
     const page = await open("#/vocabulary/presets?in=ux&sort=-lists");
     assert.equal(addressOf(page), "#/vocabulary/presets?in=ux&sort=-lists");
+  });
+
+  test("a menu names every value that its address asks for", async () => {
+    const [a, b] = manifest.vocabDomains;
+    const readMenu = (html) => /<select aria-label="Domain".*?<\/select>/s.exec(html)[0];
+    const both = readMenu(await openWith("#/vocabulary/presets", `in=${a.slug},${b.slug}`));
+    const [[, name], ...others] = [...both.matchAll(/selected="">(.*?)<\/option>/g)];
+    assert.deepEqual(others, []);
+    const titles = name.replaceAll("&amp;", "&").split(", ");
+    assert.deepEqual(new Set(titles), new Set([a.title, b.title]));
+    const one = readMenu(await openWith("#/vocabulary/presets", `in=${a.slug}`));
+    assert.equal(countIn(one, /<option /g), countIn(both, /<option /g) - 1);
   });
 });
 
@@ -270,6 +282,29 @@ describe("the search of a collection", () => {
 });
 
 describe("the presets", () => {
+  const savePresets = (t, customVocabPresets) => {
+    fakes.localStorage.setItem("agent_prompts_state_v1", JSON.stringify({ customVocabPresets }));
+    t.after(() => fakes.localStorage.clear());
+  };
+
+  test("an own one without an id of its own offers no link", async (t) => {
+    savePresets(t, [{ name: "Secret client", slugs: ["usability"] }]);
+    const offersLink = (html) => html.includes("Opens this page with the lists that are on.");
+    const own = await open("#/vocabulary/presets?preset=custom-secret%20client");
+    assert.equal(own.title(), "Secret client");
+    assert.equal(offersLink(own.html()), false);
+    const shipped = await open(`#/vocabulary/presets?preset=${manifest.vocabPresets[0].id}`);
+    assert.equal(offersLink(shipped.html()), true);
+  });
+
+  test("one whose lists are all gone counts as missing at its address", async (t) => {
+    savePresets(t, [{ id: "zzz-qqq", name: "Zzz", slugs: ["gone"] }]);
+    const page = await open("#/vocabulary/presets?preset=zzz-qqq");
+    assert.equal(page.app.route.kind, "vocab-presets");
+    assert.equal(page.app.placeNotice.text, "There is no preset “zzz-qqq”.");
+    assert.equal(page.title(), "Presets");
+  });
+
   test("stand from A to Z with their number of lists and a copy of each", async () => {
     const html = await openWith("#/vocabulary/presets");
     const names = [...html.matchAll(/<b>(.*?)<\/b>/g)].map(([, name]) => name);

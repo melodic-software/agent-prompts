@@ -3,7 +3,7 @@ import { beforeEach, describe, test } from "node:test";
 
 import { catchCopies } from "./copies.mjs";
 import { act, setupApp } from "./hook-harness.mjs";
-import { manifest } from "./support.mjs";
+import { makeLocalVocab, manifest } from "./support.mjs";
 
 const [CARD_A, CARD_B] = manifest.cards.map(({ slug }) => slug);
 const [LIST_A, LIST_B] = manifest.vocabularies;
@@ -270,5 +270,24 @@ describe("navigation", () => {
       `${base}#/guides/${manifest.guides[0].slug}`,
     ]);
     assert.equal(saidBy(tab), "Copied the link");
+  });
+
+  test("a link never names a thing that only this browser has", async (t) => {
+    const copied = catchCopies(t, fakes);
+    const list = makeLocalVocab({ id: "team-words", slug: "team-words", title: "Team words" });
+    const prompt = { slug: "team-notes", title: "Team notes", promptMd: "Do it" };
+    fakes.localStorage.setItem(
+      "agent_prompts_state_v1",
+      JSON.stringify({ localVocabs: [list], localPrompts: [prompt] }),
+    );
+    const tab = await openTab();
+    await act(() => tab.current.lists.setOn([list.slug, LIST_A.slug], true));
+    await act(() => tab.current.copyLink({ kind: "prompt", slug: prompt.slug }));
+    assert.deepEqual(copied, []);
+    assert.equal(saidBy(tab), "This page is only in this browser, so it has no link");
+    await act(() => tab.current.copyLink({ kind: "prompt", slug: "audit-dependencies" }));
+    const base = "https://example.test/agent-prompts/";
+    assert.deepEqual(copied, [`${base}#/prompts/audit-dependencies?sel=${LIST_A.slug}`]);
+    assert.equal(saidBy(tab), "Copied the link, without: 1 own list");
   });
 });

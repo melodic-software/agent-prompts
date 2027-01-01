@@ -1,4 +1,4 @@
-import { TASK_OUTPUT_MODES } from "../taxonomy.ts";
+import { OUTPUT_MODE_RANGES } from "../taxonomy.ts";
 import { savedParamValue } from "./promptAssemblyRendering.ts";
 import type {
   DeliveryMode,
@@ -52,6 +52,48 @@ export const PERMISSIONS: readonly PermissionWords[] = [
 export const describePermission = (mode: ProfileDelivery): string =>
   PERMISSIONS.find((permission) => permission.mode === mode)?.label ?? "As the prompt says";
 
+const freedomOf = (mode: string): number =>
+  PERMISSIONS.findIndex((permission) => permission.mode === mode);
+
+const isMarked = (outputMode: string): boolean => OUTPUT_MODE_RANGES.has(outputMode);
+
+const mostOf = (outputMode: string): DeliveryMode | undefined =>
+  PERMISSIONS.find(({ mode }) => mode === OUTPUT_MODE_RANGES.get(outputMode)?.atMost)?.mode;
+
+export const isReadingMode = (outputMode: string): boolean => mostOf(outputMode) === "read-only";
+
+export function exceedsPermission(outputMode: string, mode: DeliveryMode): boolean {
+  const range = OUTPUT_MODE_RANGES.get(outputMode);
+  return range !== undefined && freedomOf(range.atLeast) > freedomOf(mode);
+}
+
+function staysBelow(outputMode: string, mode: DeliveryMode): boolean {
+  const most = mostOf(outputMode);
+  return most !== undefined && freedomOf(most) < freedomOf(mode);
+}
+
+const fitsPermission = (outputMode: string, mode: DeliveryMode): boolean =>
+  !exceedsPermission(outputMode, mode) && !staysBelow(outputMode, mode);
+
+export const isDecidedByPermission = (outputModes: readonly string[]): boolean =>
+  outputModes.length > 0 &&
+  outputModes.every(isMarked) &&
+  PERMISSIONS.every(
+    ({ mode }) => outputModes.filter((value) => fitsPermission(value, mode)).length <= 1,
+  );
+
+const outputModesOf = (item: PromptItem): readonly string[] => {
+  const spec = item.params.find(({ name }) => name === "OUTPUT_MODE");
+  return spec ? [spec.default, ...spec.options] : [];
+};
+
+function findStandIn(item: PromptItem, mode: DeliveryMode): string {
+  const within = outputModesOf(item).filter(
+    (value) => isMarked(value) && !exceedsPermission(value, mode),
+  );
+  return within.find((value) => fitsPermission(value, mode)) ?? within[0] ?? "read-only";
+}
+
 interface Choice {
   readonly deliveryMode: DeliveryMode;
   readonly deliverySource: DeliverySource;
@@ -77,49 +119,49 @@ function chooseOnPage(
   return isDeliveryMode(saved) ? { deliveryMode: saved, deliverySource: "task parameter" } : null;
 }
 
+function choose(
+  item: PromptItem,
+  profile: Profile,
+  session: DeliveryMode | null,
+  paramValues: ParamValuesMap,
+): Choice {
+  return chooseOnPage(item, session, paramValues) ?? chooseByProfile(item, profile);
+}
+
+export const findChosenMode = (...asked: Parameters<typeof choose>): DeliveryMode =>
+  choose(...asked).deliveryMode;
+
 export function resolvePermission(
   item: PromptItem,
   profile: Profile,
   session: DeliveryMode | null,
   paramValues: ParamValuesMap,
 ): Permission {
-  const choice = chooseOnPage(item, session, paramValues) ?? chooseByProfile(item, profile);
-  const { reading, changing } = TASK_OUTPUT_MODES;
-  const spec = item.params.find((param) => param.name === "OUTPUT_MODE");
-  if (!spec) return { ...choice, taskOutputMode: null, heldBackBy: null };
+  const choice = choose(item, profile, session, paramValues);
+  const [standard] = outputModesOf(item);
+  if (standard === undefined) return { ...choice, taskOutputMode: null, heldBackBy: null };
 
-  const asked = savedParamValue(item, "OUTPUT_MODE", paramValues) ?? spec.default;
-  if (reading.includes(asked)) {
+  const asked = savedParamValue(item, "OUTPUT_MODE", paramValues) ?? standard;
+  const isTooFree = exceedsPermission(asked, choice.deliveryMode);
+  const taskOutputMode = isTooFree ? findStandIn(item, choice.deliveryMode) : asked;
+  const most = mostOf(taskOutputMode);
+  if (most && staysBelow(taskOutputMode, choice.deliveryMode)) {
     return {
-      deliveryMode: "read-only",
+      deliveryMode: most,
       deliverySource: "task output mode",
-      taskOutputMode: asked,
-      heldBackBy: choice.deliveryMode === "read-only" ? null : "OUTPUT_MODE",
+      taskOutputMode,
+      heldBackBy: "OUTPUT_MODE",
     };
   }
-  if (choice.deliveryMode === "read-only" && changing.includes(asked)) {
-    const [only = "read-only"] = [spec.default, ...spec.options].filter((value) =>
-      reading.includes(value),
-    );
-    return { ...choice, taskOutputMode: only, heldBackBy: "DELIVERY_MODE" };
-  }
-  return { ...choice, taskOutputMode: asked, heldBackBy: null };
+  return { ...choice, taskOutputMode, heldBackBy: isTooFree ? "DELIVERY_MODE" : null };
 }
-
-const freedomOf = (mode: DeliveryMode): number =>
-  PERMISSIONS.findIndex((permission) => permission.mode === mode);
-
-export const isReadingMode = (value: string): boolean => TASK_OUTPUT_MODES.reading.includes(value);
-
-const outputModesOf = (item: PromptItem) => {
-  const spec = item.params.find(({ name }) => name === "OUTPUT_MODE");
-  return spec ? [spec.default, ...spec.options] : [];
-};
 
 export function allowedPermissions(item: PromptItem): readonly DeliveryMode[] {
   const outputModes = outputModesOf(item);
-  const onlyReads = outputModes.length > 0 && outputModes.every(isReadingMode);
-  return onlyReads ? ["read-only"] : PERMISSIONS.map(({ mode }) => mode);
+  const all = PERMISSIONS.map(({ mode }) => mode);
+  return outputModes.length === 0
+    ? all
+    : all.filter((mode) => outputModes.some((value) => fitsPermission(value, mode)));
 }
 
 export interface PermissionChange {
@@ -137,17 +179,12 @@ export function choosePermission(
   const byProfile = chooseByProfile(item, profile).deliveryMode;
   const deliveryMode = byProfile === mode ? null : mode;
   if (standard === undefined) return { deliveryMode, outputMode: undefined };
-  const fits = (value: string) => isReadingMode(value) === (mode === "read-only");
+  const fits = (value: string) =>
+    isMarked(value) ? fitsPermission(value, mode) : mode !== "read-only";
   const now = savedParamValue(item, "OUTPUT_MODE", paramValues) ?? standard;
   const next = [now, standard, ...others].find(fits) ?? now;
   return { deliveryMode, outputMode: next === standard ? null : next };
 }
-
-export const isReadOnlyChosen = ({
-  deliveryMode,
-  heldBackBy,
-}: Pick<Permission, "deliveryMode" | "heldBackBy">): boolean =>
-  deliveryMode === "read-only" && heldBackBy !== "OUTPUT_MODE";
 
 export function stricterOnPage(
   item: PromptItem,

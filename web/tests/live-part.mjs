@@ -1,19 +1,27 @@
 import assert from "node:assert/strict";
 
-import { cloneElement, createElement, Fragment, isValidElement, useLayoutEffect } from "react";
+import {
+  cloneElement,
+  createElement,
+  Fragment,
+  isValidElement,
+  useLayoutEffect,
+  useState,
+} from "react";
 
 import { startComponentServer } from "./component-server.mjs";
 import { act, setupApp } from "./hook-harness.mjs";
 import { manifest } from "./support.mjs";
 
-const live = new Set();
+const live = new Map();
 const watched = new WeakMap();
 
 function Host({ host, children }) {
+  const [node] = useState(() => ({}));
   useLayoutEffect(() => {
-    live.add(host);
+    live.set(host, node);
     return () => live.delete(host);
-  }, [host]);
+  }, [host, node]);
   return children;
 }
 
@@ -35,8 +43,8 @@ function watch(node) {
   return createElement(watched.get(type), { ...props, key });
 }
 
-function Page({ useApp, AppContext, Part }) {
-  return createElement(AppContext, { value: useApp() }, watch(createElement(Part)));
+function Page({ useApp, AppContext, Part, props }) {
+  return createElement(AppContext, { value: useApp() }, watch(createElement(Part, props)));
 }
 
 function textOf(node) {
@@ -59,7 +67,7 @@ export function setupLiveParts() {
     ({ useAppState } = await import("../src/state/useAppState.ts"));
   });
 
-  async function open(file, name, { hash = "", change = (app) => app } = {}) {
+  async function open(file, name, { hash = "", change = (app) => app, props } = {}) {
     const { [name]: Part } = await load(file);
     const page = {};
     const readApp = () => {
@@ -70,11 +78,13 @@ export function setupLiveParts() {
     harness.browser.openAt(hash);
     const root = createRoot(new harness.fakes.Element(harness.fakes.document));
     roots.push(root);
-    await act(() => root.render(createElement(Page, { useApp: readApp, AppContext, Part })));
+    await act(() => root.render(createElement(Page, { useApp: readApp, AppContext, Part, props })));
 
-    const all = (tag) => [...live].filter(({ type }) => type === tag);
+    const all = (tag) => [...live.keys()].filter(({ type }) => type === tag);
     function find(label, handler) {
-      const found = [...live].filter((host) => host.props[handler] && nameOf(host) === label);
+      const found = [...live.keys()].filter(
+        (host) => host.props[handler] && nameOf(host) === label,
+      );
       assert.equal(found.length, 1, `one "${label}" with ${handler}`);
       return found[0].props[handler];
     }
@@ -83,6 +93,10 @@ export function setupLiveParts() {
         return page.app;
       },
       names: (tag) => all(tag).map(nameOf),
+      nodes: (tag, name) =>
+        all(tag)
+          .filter((host) => nameOf(host) === name)
+          .map((host) => live.get(host)),
       rows: () => all("tr").map(({ props }) => [props.children].flat().map((cell) => textOf(cell))),
       change: (step) => act(() => step(page.app)),
       press: (label) => act(() => find(label, "onClick")({})),

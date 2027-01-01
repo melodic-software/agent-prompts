@@ -203,13 +203,17 @@ describe("agent-prompts CLI compose parity with assemble.ts", () => {
     assert.ok(firstParam);
     const adapter = pickFirstAdapterSlug();
 
-    for (const mode of ["compact", "inline", "task-only"]) {
+    for (const [mode, refPin] of [
+      ["compact", "sha"],
+      ["inline", "main"],
+      ["task-only", "main"],
+    ]) {
       const res = runCli([
         "compose",
         taskItem.slug,
         `--mode=${mode}`,
         `--adapter=${adapter}`,
-        "--ref=sha",
+        ...(refPin === "main" ? [] : [`--ref=${refPin}`]),
         "--param",
         `${firstParam.name}=custom-value`,
         "--json",
@@ -226,7 +230,7 @@ describe("agent-prompts CLI compose parity with assemble.ts", () => {
           ...EMPTY_SESSION_OVERRIDES,
           outputMode: mode,
           harness: adapter,
-          refPin: "sha",
+          refPin,
         },
         paramValues: { [taskItem.slug]: { [firstParam.name]: "custom-value" } },
       });
@@ -354,6 +358,10 @@ describe("agent-prompts CLI validation and exit codes", () => {
       ["vocab", "api-design", "--format", "urls", "--explained"],
       ["vocab", "api-design", "--ref", "sha"],
       ["compose", "--explained"],
+      ["compose", "--mode", "inline", "--ref", "sha"],
+      ["compose", "--ref", "main", "--mode", "task-only"],
+      ["compose", "--mode", "task-only", "--profile-url", "https://example.com/own.md"],
+      ["compose", "--stage", "verify", "--no-wrapper"],
       ["vocab", "api-design", "--explained=yes"],
       ["vocab", "api-design", "--unknown"],
     ];
@@ -445,6 +453,27 @@ describe("agent-prompts CLI validation and exit codes", () => {
     const badRepo = runBin(["--repo", "/nonexistent/path/to/repo", "list"]);
     assert.equal(badRepo.code, EXIT_ERROR);
     assert.match(badRepo.stderr, /Invalid prompt repository/);
+  });
+
+  test("a value that the copy would not hold is an error", () => {
+    for (const [argv, told] of [
+      [
+        ["ablate-agent-text", "--delivery=ask-before-commit", "--param=OUTPUT_MODE=draft-pr"],
+        /OUTPUT_MODE=draft-pr does not fit the delivery mode ask-before-commit/,
+      ],
+      [
+        ["simplify-repository", "--delivery=read-only", "--param=DELIVERY_MODE=end-to-end"],
+        /DELIVERY_MODE=end-to-end does not fit the delivery mode read-only/,
+      ],
+      [["audit-dependencies", "--mode=task-only", "--context=exhaustive"], /leave out --context/],
+    ]) {
+      const res = runCli(["compose", ...argv]);
+      assert.equal(res.code, EXIT_ERROR, argv.join(" "));
+      assert.match(res.stderr, told);
+    }
+    const fitting = ["--delivery=ask-before-merge", "--param=OUTPUT_MODE=draft-pr"];
+    assert.equal(runCli(["compose", "ablate-agent-text", ...fitting]).code, EXIT_OK);
+    assert.equal(runCli(["compose", "--mode=task-only", "--context=exhaustive"]).code, EXIT_OK);
   });
 
   test("a checkout without the card behind --voice-ste is an error, not a silent omission", () => {

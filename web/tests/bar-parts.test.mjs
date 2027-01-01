@@ -1,9 +1,15 @@
 import assert from "node:assert/strict";
 import { describe, test } from "node:test";
 
+import { createElement } from "react";
+import { renderToStaticMarkup } from "react-dom/server";
+
 import { listBarParts, shortenForPhone, shortenParts } from "../src/domain/barParts.ts";
 import { signOf } from "../src/frame/partSigns.ts";
 import { KIND } from "../src/look/look.ts";
+import { startComponentServer } from "./component-server.mjs";
+
+const load = startComponentServer();
 
 const VALUES = [
   { name: "SCOPE", value: "services/orders" },
@@ -52,6 +58,31 @@ describe("the parts of the bar", () => {
     );
     const ids = listBarParts(PARTS).map(({ id }) => id);
     assert.equal(new Set(ids).size, ids.length);
+  });
+
+  test("the button of an entry says what it does", async () => {
+    const { PartsList } = await load("frame/PartsList.tsx");
+    const actsOf = (parts) => {
+      const list = createElement(PartsList, { parts: listBarParts(parts), onChange() {} });
+      const buttons = renderToStaticMarkup(list).matchAll(
+        /<button[^>]*aria-label="([^"]*)"[^>]*>/g,
+      );
+      return Array.from(buttons, ([button, name]) => [name, /title="([^"]*)"/.exec(button)?.[1]]);
+    };
+    assert.deepEqual(actsOf(PARTS), [
+      ["Ask before merge: Merge without asking", "Ask before merge"],
+      ["Set back: Scope: services/orders", "Set back"],
+      ["Set back: Max page size: 50", "Set back"],
+      ["Leave out: Task: Fix the login", "Leave out"],
+      ["Leave out: Empirical grounding", "Leave out"],
+      ["Leave out: Clean cutover", "Leave out"],
+      ["Leave out: Usability, 10 terms", "Leave out"],
+      ["Set back: Coding agent Codex", "Set back"],
+      ["Set back: Version as on this page", "Set back"],
+      ["Include: Your rules", undefined],
+    ]);
+    const wrapper = { kind: "setting", name: "wrapperOn", words: "Operating rules left out" };
+    assert.deepEqual(actsOf([wrapper]), [["Set back: Operating rules left out", "Set back"]]);
   });
 
   test("what is empty is named quietly and has no way out", () => {

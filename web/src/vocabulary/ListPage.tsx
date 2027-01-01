@@ -18,6 +18,7 @@ import { type Learner, useLearner } from "../learn/useLearner.ts";
 import { manifest } from "../library.ts";
 import { Icon } from "../look/Icon.tsx";
 import { domainLook } from "../look/look.ts";
+import { outlineOf } from "../reading/outline.ts";
 import { ListRows } from "./ListRows.tsx";
 import { chooseLists, otherListCopies } from "./listCopies.ts";
 
@@ -112,7 +113,7 @@ interface ListBarProps {
 function takeTerms(app: App, { doc, route, ids, total }: ListBarProps) {
   const { slug } = doc;
   const { section: _place, ...page } = route;
-  if (ids.length === 0) {
+  if (ids.length === 0 || ids.length === total) {
     const chosen = { slugs: [slug] };
     return {
       hint: total > 0 ? `${pluralizeTerms(total)}, without explanations` : "",
@@ -183,6 +184,22 @@ function Actions({ doc }: { readonly doc: VocabDoc }) {
   );
 }
 
+function PlainText({ doc }: { readonly doc: VocabDoc }) {
+  const { title, path, content } = doc;
+  const { headingOffset, repeatsTitle } = useMemo(
+    () => outlineOf(content, title),
+    [content, title],
+  );
+  return (
+    <Markdown
+      content={content}
+      path={path}
+      headingOffset={headingOffset}
+      skipTitle={repeatsTitle}
+    />
+  );
+}
+
 interface OneListProps {
   readonly doc: VocabDoc;
   readonly route: ListRoute;
@@ -191,7 +208,7 @@ interface OneListProps {
 function OneList({ doc, route }: OneListProps) {
   const { lists } = useApp();
   const learner = useLearner(doc);
-  const { slug, title, summary, path, content, domainSlug } = doc;
+  const { slug, title, summary, content, domainSlug } = doc;
   const sections = useMemo(() => parseVocabSections(content), [content]);
   const all = sections.flatMap(({ items }) => items.map(({ id }) => id));
   const ticked = new Set(lists.ticks[slug] ?? []);
@@ -229,7 +246,7 @@ function OneList({ doc, route }: OneListProps) {
         </div>
       ) : (
         <div className="term-panel term-text" data-hue={hue}>
-          <Markdown content={content} path={path} headingOffset={1} />
+          <PlainText doc={doc} />
         </div>
       )}
       {related.length > 0 ? (

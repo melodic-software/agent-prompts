@@ -40,7 +40,10 @@ async function openSearch(t) {
   );
   const done = [];
   tree.props.children.props.ref.current = {
-    querySelector: () => ({ click: () => done.push("open") }),
+    querySelector: (selector) => {
+      assert.equal(selector, "[data-marked] [data-hit]");
+      return { click: () => done.push("open") };
+    },
     querySelectorAll: () => [{ closest: () => null, focus: () => done.push("move") }],
   };
   const press = (key, nativeEvent = {}) =>

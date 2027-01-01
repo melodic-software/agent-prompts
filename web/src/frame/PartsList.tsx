@@ -7,11 +7,58 @@ interface PartsListProps {
   readonly onChange: (change: PartChange) => void;
 }
 
-const PUTS_BACK: readonly PartChange["kind"][] = ["rules-on", "profile-rules-on"];
+const PUT_IN = "Include";
+
+const ACTS: Readonly<Record<PartChange["kind"], string | null>> = {
+  "focus-value": null,
+  "rules-on": PUT_IN,
+  "profile-rules-on": PUT_IN,
+  "rules-off": "Leave out",
+  "card-off": "Leave out",
+  "list-off": "Leave out",
+  "clear-task": "Leave out",
+  "reset-value": "Set back",
+  "reset-setting": "Set back",
+  "ask-before-merge": "Ask before merge",
+};
 
 export function PartIcon({ id, tone }: Pick<BarPart, "id" | "tone">) {
   const { icon } = signOf(id, tone);
   return icon ? <Icon name={icon} /> : null;
+}
+
+interface PartActProps {
+  readonly words: string;
+  readonly change: PartChange;
+  readonly onChange: PartsListProps["onChange"];
+}
+
+function PartAct({ words, change, onChange }: PartActProps) {
+  const act = ACTS[change.kind];
+  if (act === null) return null;
+  if (act === PUT_IN) {
+    return (
+      <button
+        type="button"
+        className="text-button part-act"
+        aria-label={`${act}: ${words.replace(" left out", "")}`}
+        onClick={() => onChange(change)}
+      >
+        {act}
+      </button>
+    );
+  }
+  return (
+    <button
+      type="button"
+      className="icon-button"
+      aria-label={`${act}: ${words}`}
+      title={act}
+      onClick={() => onChange(change)}
+    >
+      <Icon name="close" />
+    </button>
+  );
 }
 
 export function PartsList({ parts, onChange }: PartsListProps) {
@@ -27,27 +74,7 @@ export function PartsList({ parts, onChange }: PartsListProps) {
           ) : (
             <span>{words}</span>
           )}
-          {change && PUTS_BACK.includes(change.kind) ? (
-            <button
-              type="button"
-              className="text-button part-act"
-              aria-label={`Include: ${words.replace(" left out", "")}`}
-              onClick={() => onChange(change)}
-            >
-              Include
-            </button>
-          ) : null}
-          {change && change.kind !== "focus-value" && !PUTS_BACK.includes(change.kind) ? (
-            <button
-              type="button"
-              className="icon-button"
-              aria-label={`Leave out: ${words}`}
-              title="Leave out"
-              onClick={() => onChange(change)}
-            >
-              <Icon name="close" />
-            </button>
-          ) : null}
+          {change ? <PartAct words={words} change={change} onChange={onChange} /> : null}
         </li>
       ))}
     </ul>

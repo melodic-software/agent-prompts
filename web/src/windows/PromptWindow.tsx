@@ -1,4 +1,3 @@
-import { TAB_STARTS } from "../domain/addresses.ts";
 import { useApp } from "../frame/AppContext.tsx";
 import { OwnTextForm } from "./OwnTextForm.tsx";
 import { useLastKnown } from "./useLastKnown.ts";
@@ -33,14 +32,7 @@ export function PromptWindow({ slug, from }: PromptWindowProps) {
         });
         go({ kind: "prompt", slug: saved });
       }}
-      onDelete={
-        slug
-          ? () => {
-              deleteLocalPrompt(slug);
-              go(TAB_STARTS.prompts);
-            }
-          : undefined
-      }
+      onDelete={slug ? () => deleteLocalPrompt(slug) : undefined}
     />
   );
 }

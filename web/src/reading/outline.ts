@@ -1,3 +1,4 @@
+import { followFence } from "../domain/fences.ts";
 import { type MarkdownNode, parseMarkdown } from "../domain/markdown.ts";
 
 export interface Heading {
@@ -54,10 +55,10 @@ interface RulesSection {
 export function rulesSectionsOf(text: string): readonly RulesSection[] {
   const found: RulesSection[] = [];
   let start = 0;
-  let isCode = false;
+  let fence: string | null = null;
   for (const line of text.split("\n")) {
-    if (/^\s*(```|~~~)/.test(line)) isCode = !isCode;
-    const title = isCode ? undefined : /^#{1,3}\s+(\S.*)$/.exec(line)?.[1];
+    fence = followFence(fence, line);
+    const title = fence === null ? /^#{1,3}\s+(\S.*)$/.exec(line)?.[1] : undefined;
     if (title) found.push({ start, title });
     start += line.length + 1;
   }

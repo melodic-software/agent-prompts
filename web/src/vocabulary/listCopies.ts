@@ -1,12 +1,13 @@
 import { PURPOSES } from "../config.ts";
 import type { AppRoute } from "../domain/addresses.ts";
-import { canBeShared } from "../domain/addresses.ts";
+import { isInLibrary } from "../domain/addresses.ts";
 import type { ListsChoice, TermsChoice } from "../domain/copyChoice.ts";
 import type { TickedTerms } from "../domain/types.ts";
 import type { ListFormat } from "../domain/vocabForm.ts";
 import { isRepoVocab, resolveVocabDocs } from "../domain/vocabulary.ts";
 import type { App } from "../frame/AppContext.tsx";
 import type { CopyAs } from "../frame/CopyAsMenu.tsx";
+import { manifest } from "../library.ts";
 
 interface ChosenLists {
   readonly slugs: readonly string[];
@@ -71,7 +72,7 @@ export function otherListCopies(
       request: { ...main, format: "checklist" },
     },
     ...(docs.some(isRepoVocab) ? [offerAddresses(chosen.slugs, isAllLibrary)] : []),
-    ...(canBeShared(route)
+    ...(isInLibrary(route, manifest)
       ? [
           {
             label: "Link",

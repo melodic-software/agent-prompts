@@ -84,4 +84,18 @@ describe("the outline of a text", () => {
     );
     assert.ok(text.slice(sections[1].start).startsWith("## Two"));
   });
+
+  test("closes a code block only with the signs that opened it", () => {
+    const blocks = [
+      "```sh\n~~~\n# comment\n```",
+      "````md\n```\n# comment\n````",
+      "~~~\n```\n# comment\n~~~~",
+      "```md\n```sh\n# comment\n```",
+      "```one line```",
+    ];
+    for (const block of blocks) {
+      const titles = rulesSectionsOf(`# One\n${block}\n## Two`).map(({ title }) => title);
+      assert.deepEqual(titles, ["One", "Two"], block);
+    }
+  });
 });

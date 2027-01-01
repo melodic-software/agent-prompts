@@ -56,25 +56,34 @@ function useIndex(): SearchIndex {
   );
 }
 
+const LIST_MARK = /[,;]/;
+
 function usePastedLists(query: string) {
   const { allVocabs } = useApp().vocab;
   return useMemo(() => {
+    if (!LIST_MARK.test(query)) return null;
     const { matched, unknown } = parseSlugListInput(query, allVocabs);
     return matched.length > 1 && matched.length >= unknown.length ? { matched, unknown } : null;
   }, [query, allVocabs]);
 }
 
-function PastedLists({ query }: { readonly query: string }) {
+interface PastedListsProps {
+  readonly pasted: NonNullable<ReturnType<typeof usePastedLists>>;
+  readonly isMarked: boolean;
+  readonly onMark: () => void;
+}
+
+function PastedLists({ pasted, isMarked, onMark }: PastedListsProps) {
   const { lists, go } = useApp();
-  const pasted = usePastedLists(query);
-  if (!pasted) return null;
   const { matched, unknown } = pasted;
   return (
-    <div className="hit pasted">
+    <div className="hit pasted" data-marked={isMarked || undefined}>
       <button
         type="button"
         className="hit-words"
         data-hit=""
+        onPointerMove={onMark}
+        onFocus={onMark}
         onClick={() => {
           lists.setOn(
             matched.map(({ slug }) => slug),
@@ -201,7 +210,9 @@ export function SearchWindow({ query: asked = "" }: { readonly query?: string | 
   const index = useIndex();
   const typed = query.trim();
   const found = useMemo(() => groupHits(index, typed, open), [index, typed, open]);
-  const previewed = useDeferredValue(found.groups.flatMap(({ hits }) => hits)[marked]);
+  const pasted = usePastedLists(query);
+  const firstHit = pasted ? 1 : 0;
+  const previewed = useDeferredValue(found.groups.flatMap(({ hits }) => hits)[marked - firstHit]);
   const type = (next: string) => {
     setQuery(next);
     setOpen([]);
@@ -237,14 +248,16 @@ export function SearchWindow({ query: asked = "" }: { readonly query?: string | 
         </p>
         <div className="search-columns">
           <div className="search-results">
-            <PastedLists query={query} />
+            {pasted ? (
+              <PastedLists pasted={pasted} isMarked={marked === 0} onMark={() => setMarked(0)} />
+            ) : null}
             {typed ? (
               <Results
                 found={found}
                 query={typed}
-                marked={marked}
+                marked={marked - firstHit}
                 open={open}
-                onMark={setMarked}
+                onMark={(at) => setMarked(at + firstHit)}
                 onOpen={setOpen}
               />
             ) : copies.recent.length > 0 ? (

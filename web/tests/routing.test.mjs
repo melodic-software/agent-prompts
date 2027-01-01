@@ -3,17 +3,20 @@ import { describe, test } from "node:test";
 
 import {
   buildShareUrl,
-  canBeShared,
   defaultPagesBaseUrl,
   href,
-  isLocalSlug,
+  isInLibrary,
   rulePathOf,
   tabOf,
 } from "../src/domain/addresses.ts";
 import { compareLabels, foldSearchText } from "../src/domain/filter.ts";
 import { choosePlace, nameOfPage } from "../src/domain/nearestThing.ts";
 import { parseAddress } from "../src/domain/routing.ts";
-import { buildLocalPromptItem, buildLocalVocabDoc } from "../src/state/backup.ts";
+import {
+  normalizeCustomPreset,
+  normalizeLocalPrompts,
+  normalizeLocalVocabs,
+} from "../src/state/storage.ts";
 import { findPrompt, makeLocalVocab, manifest } from "./support.mjs";
 
 const [CARD_A, CARD_B] = manifest.cards.map(({ slug }) => slug);
@@ -228,16 +231,22 @@ describe("an address that leads nowhere", () => {
 
 describe("a link to send", () => {
   const BASE = "https://example.github.io/agent-prompts/";
+  const canBeShared = (route) => isInLibrary(route, manifest);
+  const withSwitches = (slugs) => ({ slugs, library: manifest });
 
   test("carries the switches, each once, and nothing that only this browser has", () => {
     const route = { kind: "prompt", slug: "audit-dependencies" };
     const switches = [LIST_A.slug, OWN_LIST.slug, LIST_B.slug, LIST_A.slug];
     assert.equal(
-      buildShareUrl(`${BASE}?old=1#old`, route, switches),
+      buildShareUrl(`${BASE}?old=1#old`, route, withSwitches(switches)),
       `${BASE}#/prompts/audit-dependencies?sel=${LIST_A.slug},${LIST_B.slug}`,
     );
     assert.equal(
-      buildShareUrl(BASE, { kind: "vocab-lists", filter: { scope: "Web" } }, [LIST_A.slug]),
+      buildShareUrl(
+        BASE,
+        { kind: "vocab-lists", filter: { scope: "Web" } },
+        withSwitches([LIST_A.slug]),
+      ),
       `${BASE}#/vocabulary/lists?scope=Web&sel=${LIST_A.slug}`,
     );
   });
@@ -246,7 +255,7 @@ describe("a link to send", () => {
     for (const route of everyRoute().filter(canBeShared)) {
       const slugs = route.kind === "cards" ? [CARD_B, CARD_A] : [LIST_B.slug, LIST_A.slug];
       const takes = !["rule", "guide"].includes(route.kind);
-      const { hash } = new URL(buildShareUrl(BASE, route, takes ? slugs : []));
+      const { hash } = new URL(buildShareUrl(BASE, route, withSwitches(takes ? slugs : [])));
       const found = parse(hash);
       assert.deepEqual(found.route, route);
       assert.deepEqual(found.switchesOn?.slugs ?? null, takes ? slugs : null, hash);
@@ -274,13 +283,22 @@ describe("a link to send", () => {
     ]);
   });
 
-  test("no thing of the library is taken for an own one", () => {
-    const slugs = [...manifest.prompts, ...manifest.vocabularies].map((item) => item.slug);
-    assert.deepEqual(slugs.filter(isLocalSlug), []);
-    const input = { existingSlug: null, title: "My notes", summary: "", body: "- a" };
-    const prompt = buildLocalPromptItem({ ...input, category: "Own", slot: "Task" }, null);
-    const list = buildLocalVocabDoc({ ...input, cluster: "Own" });
-    assert.deepEqual([prompt.slug, list.slug].map(isLocalSlug), [true, true]);
+  test("is not offered for restored things, whatever their ids look like", () => {
+    const [prompt] = normalizeLocalPrompts([{ slug: "team-notes", title: "Team notes" }]);
+    const [list] = normalizeLocalVocabs([{ slug: "team-words", title: "Team words" }]);
+    const preset = normalizeCustomPreset({ name: "Secret client", slugs: [LIST_A.slug] });
+    for (const route of [
+      { kind: "prompt", slug: prompt.slug },
+      { kind: "vocab-list", domainSlug: list.domainSlug, slug: list.slug },
+      { kind: "vocab-preset", presetId: preset.id },
+    ]) {
+      assert.equal(canBeShared(route), false, href(route));
+    }
+    const route = { kind: "prompt", slug: "audit-dependencies" };
+    assert.equal(
+      buildShareUrl(BASE, route, withSwitches([list.slug, LIST_A.slug])),
+      `${BASE}#/prompts/audit-dependencies?sel=${LIST_A.slug}`,
+    );
   });
 
   test("without an address of its own the page is where the repository publishes it", () => {

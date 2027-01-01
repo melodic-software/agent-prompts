@@ -1,5 +1,6 @@
 import type { CollectionDescription } from "./collectionDescription.ts";
 import type { CollectionFilter, CollectionResult } from "./collectionResult.ts";
+import { isSearching } from "./collectionView.ts";
 
 type Noun = CollectionDescription<never>["noun"];
 
@@ -22,12 +23,16 @@ export function describeResult(
   return `${found}, ${NUMBERS.format(first)} to ${NUMBERS.format(last)} shown`;
 }
 
+export const nameChosen = ({ chosen }: Pick<CollectionFilter, "chosen">): string =>
+  chosen.map(({ name }) => name).join(", ");
+
 export const describeChosen = ({ label, chosen }: CollectionFilter): string => {
-  const names = chosen.map(({ name }) => name).join(", ");
+  const names = nameChosen({ chosen });
   return label === names ? names : `${label}: ${names}`;
 };
 
 export function describeMiss(query: string, { many }: Noun): string {
-  const typed = query.trim();
-  return typed ? `No ${many} fit “${typed}”.` : `No ${many} fit these filters.`;
+  return isSearching({ query })
+    ? `No ${many} fit “${query.trim()}”.`
+    : `No ${many} fit these filters.`;
 }

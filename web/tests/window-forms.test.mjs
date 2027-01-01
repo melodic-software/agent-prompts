@@ -3,6 +3,7 @@ import { afterEach, beforeEach, describe, test } from "node:test";
 
 import { createElement } from "react";
 
+import { href } from "../src/domain/addresses.ts";
 import { createDefaultUniversalProfile } from "../src/domain/sources.ts";
 import { startComponentServer } from "./component-server.mjs";
 import { act, setupApp } from "./hook-harness.mjs";
@@ -92,6 +93,7 @@ async function openPage(change = (app) => app) {
     show: (request) => act(() => page.app.openWindow(request)),
     type: (id, value) => act(() => field(id).onChange({ target: { value } })),
     save: () => act(() => page.dialog.props.main.run()),
+    remove: () => act(() => page.dialog.props.more.props.onClick()),
     get discard() {
       const button = findProps(
         page.dialog.props.children,
@@ -122,19 +124,23 @@ const OWN = { existingSlug: null, title: "Mine", summary: "", body: "- first" };
 const FORMS = [
   {
     thing: "prompt",
+    start: "#/prompts/general",
+    routeTo: (slug) => ({ kind: "prompt", slug }),
     source: manifest.prompts[0],
     read: (app) => app.allPrompts.filter(({ isLocal }) => isLocal),
     add: (app) => app.saveLocalPrompt({ ...OWN, category: "Own", slot: "Task", from: null }),
   },
   {
     thing: "list",
+    start: "#/vocabulary",
+    routeTo: (slug) => ({ kind: "vocab-list", domainSlug: "local", slug }),
     source: manifest.vocabularies[0],
     read: (app) => app.vocab.localVocabs,
     add: (app) => app.vocab.saveLocalVocab({ ...OWN, cluster: "Custom" }),
   },
 ];
 
-for (const { thing, source, read, add } of FORMS) {
+for (const { thing, start, routeTo, source, read, add } of FORMS) {
   describe(`the form of an own ${thing}`, () => {
     const kind = `edit-${thing}`;
     const namesOf = (page) => read(page.app).map(({ slug, title }) => [slug, title]);
@@ -189,6 +195,36 @@ for (const { thing, source, read, add } of FORMS) {
       const [[slug, title]] = namesOf(page);
       assert.match(slug, /^local-/);
       assert.equal(title, `${source.title} (own)`);
+    });
+
+    test("Delete leaves no address behind that Back could open", async () => {
+      const page = await openPage();
+      let slug;
+      await page.change((app) => {
+        slug = add(app);
+      });
+      await page.change(({ go }) => go({ kind: "cards" }));
+      await page.change(({ go }) => go(routeTo(slug)));
+      await page.show({ kind, slug });
+      await page.remove();
+      assert.deepEqual(read(page.app), []);
+      assert.deepEqual(
+        [page.app.window, page.app.placeNotice, browser.location.hash],
+        [null, null, start],
+      );
+      assert.ok(!browser.entries.slice(0, browser.position + 1).includes(href(routeTo(slug))));
+      await browser.back();
+      assert.deepEqual([page.app.route.kind, page.app.placeNotice], ["cards", null]);
+    });
+
+    test("Delete on another page stays there", async () => {
+      const { page, slug } = await openSaved();
+      await page.change(({ closeWindow }) => closeWindow());
+      await page.change(({ go }) => go({ kind: "cards" }));
+      await page.show({ kind, slug });
+      await page.remove();
+      assert.deepEqual(read(page.app), []);
+      assert.deepEqual([page.app.window, page.app.route.kind], [null, "cards"]);
     });
 
     test("a title typed back to its start leaves no draft", async () => {

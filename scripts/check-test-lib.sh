@@ -40,6 +40,10 @@ assert_fail_match() {
 run_case_dir() {
   local case_name="$1"
   local dir="$TMP_ROOT/$case_name"
+  if [[ -e "$dir" ]]; then
+    printf 'test case name used twice: %s\n' "$case_name" >&2
+    return 1
+  fi
   cp -R "$FIXTURE_TEMPLATE" "$dir"
   printf '%s' "$dir"
 }

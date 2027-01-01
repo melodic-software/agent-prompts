@@ -277,6 +277,16 @@ describe("search in a collection", () => {
     assert.equal(show("lists", { query: "  " }).count, manifest.vocabularies.length);
   });
 
+  test("signs without a word are no search", () => {
+    for (const query of ["++", " & "]) {
+      const { order, groups, isNarrowed } = show("lists", { query });
+      const all = show("lists");
+      assert.deepEqual([order, groups, isNarrowed], [all.order, all.groups, false], query);
+      assert.equal(describeMiss(query, COLLECTIONS.lists.noun), "No lists fit these filters.");
+      assert.equal(showAll({ ...DEFAULT_VIEW, query }).query, "");
+    }
+  });
+
   test("a preset is found by the name of a list in it", () => {
     const [{ preset, lists }] = ENTRIES.presets;
     const shown = shownIn(show("presets", { query: lists[0].title }));

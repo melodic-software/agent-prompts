@@ -2,7 +2,7 @@ import type { ReactNode, RefObject } from "react";
 
 import type { CollectionFilter } from "../domain/collectionResult.ts";
 import { chooseValues, groupBy, orderBy, searchFor, showAll } from "../domain/collectionView.ts";
-import { describeChosen, describeResult } from "../domain/collectionWords.ts";
+import { describeChosen, describeResult, nameChosen } from "../domain/collectionWords.ts";
 import { Icon } from "../look/Icon.tsx";
 import type { Collection } from "./useCollection.ts";
 
@@ -39,14 +39,16 @@ interface FilterProps {
 
 function Filter({ filter, onChoose }: FilterProps) {
   const { label, values, chosen, countWithout } = filter;
+  const together = chosen.map(({ id }) => id).join(",");
   return (
     <Choice
       label={label}
-      value={chosen[0]?.id ?? ""}
+      value={together}
       isOn={chosen.length > 0}
       onChoose={(id) => onChoose(id ? [id] : [])}
     >
       <option value="">All ({countWithout})</option>
+      {chosen.length > 1 ? <option value={together}>{nameChosen(filter)}</option> : null}
       {values.map(({ id, name, count, isOn }) => (
         <option key={id} value={id} disabled={count === 0 && !isOn}>
           {name} ({count})

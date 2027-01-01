@@ -59,7 +59,7 @@ interface MutableComposeState extends SharedOptionsState {
   profileUrl: string | null;
   task: string | null;
   scope: string | null;
-  refPin: RefPin;
+  refPin: RefPin | null;
   params: Record<string, string>;
 }
 
@@ -77,7 +77,7 @@ function createInitialComposeState(initialShared: SharedOptionsState): MutableCo
     profileUrl: null,
     task: null,
     scope: null,
-    refPin: DEFAULT_REF_PIN,
+    refPin: null,
     params: {},
     json: initialShared.json,
     repoPath: initialShared.repoPath,
@@ -209,6 +209,26 @@ function applyComposeOption(
   applyComposeValueOption(state, flag, value);
 }
 
+function rejectOptionsWithoutEffect(state: MutableComposeState): void {
+  const { mode, explained, vocabs, refPin, profileUrl, stage, noWrapper } = state;
+  if (explained && vocabs === null) {
+    throw usageError(`${FLAGS.EXPLAINED} explains the lists of ${FLAGS.VOCAB}: name at least one.`);
+  }
+  if (refPin !== null && mode !== null && mode !== "compact") {
+    throw usageError(`${FLAGS.REF} pins addresses: use it with ${FLAGS.MODE} compact.`);
+  }
+  if (profileUrl !== null && mode === "task-only") {
+    throw usageError(
+      `${FLAGS.MODE} task-only holds no profile overrides: leave out ${FLAGS.PROFILE_URL}.`,
+    );
+  }
+  if (stage !== null && noWrapper) {
+    throw usageError(
+      `${FLAGS.STAGE} chooses operating rules, and ${FLAGS.NO_WRAPPER} leaves them out: use one of them.`,
+    );
+  }
+}
+
 export function parseComposeArgs(
   argv: readonly string[],
   initialShared: SharedOptionsState,
@@ -231,8 +251,11 @@ export function parseComposeArgs(
   if (positionals.length > 1) {
     throw usageError(`Unexpected extra argument "${positionals[1] ?? ""}" for compose.`);
   }
-  if (state.explained && state.vocabs === null) {
-    throw usageError(`${FLAGS.EXPLAINED} explains the lists of ${FLAGS.VOCAB}: name at least one.`);
-  }
-  return { command: "compose", slug: positionals[0] ?? null, ...state };
+  rejectOptionsWithoutEffect(state);
+  return {
+    command: "compose",
+    slug: positionals[0] ?? null,
+    ...state,
+    refPin: state.refPin ?? DEFAULT_REF_PIN,
+  };
 }

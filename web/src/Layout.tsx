@@ -83,10 +83,10 @@ function PlaceNote() {
 }
 
 function Spoken() {
-  const { text, isAlert } = useApp().announcement;
+  const { id, text, isAlert } = useApp().announcement;
   return (
     <p className="unseen" role={isAlert ? "alert" : "status"}>
-      {text}
+      <span key={id}>{text}</span>
     </p>
   );
 }

@@ -39,6 +39,23 @@ describe("keeping work", () => {
     };
   }
 
+  function limitTab(t, isBlocked) {
+    const { setItem } = fakes.sessionStorage;
+    fakes.sessionStorage.setItem = (key, value) => {
+      if (isBlocked(key, value)) throw new Error("full");
+      setItem(key, value);
+    };
+    t.after(() => {
+      fakes.sessionStorage.setItem = setItem;
+    });
+  }
+
+  function asksBeforeLeaving() {
+    const event = new Event("beforeunload", { cancelable: true });
+    fakes.window.dispatchEvent(event);
+    return event.defaultPrevented;
+  }
+
   describe("several tabs", () => {
     test("a tab writes only what it changed", async () => {
       save({ pinned: [] });
@@ -297,17 +314,6 @@ describe("keeping work", () => {
       assert.equal(a.current.undoOffer, null);
     });
 
-    function limitTab(t, isBlocked) {
-      const { setItem } = fakes.sessionStorage;
-      fakes.sessionStorage.setItem = (key, value) => {
-        if (isBlocked(key, value)) throw new Error("full");
-        setItem(key, value);
-      };
-      t.after(() => {
-        fakes.sessionStorage.setItem = setItem;
-      });
-    }
-
     test("it works when the browser cannot keep the steps", async (t) => {
       save({ pinned: [] });
       const a = await openTab();
@@ -460,23 +466,18 @@ describe("keeping work", () => {
       save({ pinned: [] });
       const a = await openTab();
       const recover = failWrites(t, (key) => key === STATE_KEY);
-      const leave = () => {
-        const event = new Event("beforeunload", { cancelable: true });
-        fakes.window.dispatchEvent(event);
-        return event.defaultPrevented;
-      };
-      assert.equal(leave(), false);
+      assert.equal(asksBeforeLeaving(), false);
       await act(() => a.current.cards.setTemporaryRules("typed"));
       await act(() => a.current.togglePin(TASK));
       assert.equal(a.current.saving.state, "failed");
       assert.match(a.current.saving.error, /full/);
       assert.equal(a.current.notice, "not-saved");
-      assert.equal(leave(), true);
+      assert.equal(asksBeforeLeaving(), true);
       recover();
       await act(() => a.current.retrySave());
       assert.equal(a.current.saving.state, "saved");
       assert.equal(a.current.notice, null);
-      assert.equal(leave(), false);
+      assert.equal(asksBeforeLeaving(), false);
       assert.equal(stored().temporaryRules, "typed");
       assert.deepEqual(stored().pinned, [TASK]);
     });
@@ -511,9 +512,28 @@ describe("keeping work", () => {
       await act(() => a.current.undoLastStep());
       assert.equal(a.current.saving.state, "saved");
       assert.equal(a.current.notice, null);
-      const leave = new Event("beforeunload", { cancelable: true });
-      fakes.window.dispatchEvent(leave);
-      assert.equal(leave.defaultPrevented, false);
+      assert.equal(asksBeforeLeaving(), false);
+    });
+
+    test("what the tab cannot keep is told, until it is kept or taken back", async (t) => {
+      let isFull = true;
+      limitTab(t, () => isFull);
+      const a = await openTab();
+      assert.deepEqual([a.current.notice, asksBeforeLeaving()], [null, false]);
+      await act(() => a.current.setParam(TASK, "SCOPE", "web/"));
+      assert.deepEqual([a.current.notice, asksBeforeLeaving()], ["not-saved", true]);
+      assert.equal(a.current.saving.state, "saved", "the rules themselves are saved");
+      isFull = false;
+      await act(() => a.current.retrySave());
+      assert.deepEqual([a.current.notice, asksBeforeLeaving()], [null, false]);
+      assert.equal((await reloadTab()).current.paramValues[TASK].SCOPE, "web/");
+
+      const b = await openTab();
+      isFull = true;
+      await act(() => b.current.cards.toggleSelect(CARD_A));
+      assert.equal(b.current.notice, "not-saved");
+      await act(() => b.current.undoLastStep());
+      assert.deepEqual([b.current.notice, asksBeforeLeaving()], [null, false]);
     });
 
     test("a retry keeps what another tab saved in the meantime", async (t) => {

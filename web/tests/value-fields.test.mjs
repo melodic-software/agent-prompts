@@ -5,14 +5,18 @@ import { setupPages } from "./page-harness.mjs";
 
 const { open, fakes } = setupPages();
 const LETTER = "local-letter";
+const blockedIn = (field) =>
+  [...field.matchAll(/<option([^>]*)>([^<]*)</g)]
+    .filter(([, attributes]) => attributes.includes("disabled"))
+    .map(([, , words]) => words);
 const fieldOf = (page, name) =>
   new RegExp(`<div class="value"[^>]*><label for="value-${name}".*?</div>`, "s").exec(
     page.html(),
   )?.[0] ?? "";
 
-async function openOwnPrompt() {
-  const params = [{ name: "NAME", default: "", allowed: "value" }];
-  const prompt = { slug: LETTER, title: "Letter", promptMd: "Write to {{NAME}}.", params };
+async function openOwnPrompt(name = "NAME") {
+  const params = [{ name, default: "", allowed: "value" }];
+  const prompt = { slug: LETTER, title: "Letter", promptMd: `Write to {{${name}}}.`, params };
   fakes.localStorage.setItem("agent_prompts_state_v1", JSON.stringify({ localPrompts: [prompt] }));
   return open(`#/prompts/${LETTER}`);
 }
@@ -52,10 +56,7 @@ describe("the fields of a prompt", () => {
     const slug = "rethink-project";
     const page = await open(`#/prompts/${slug}`);
     const field = () => fieldOf(page, "OUTPUT_MODE");
-    const blocked = () =>
-      [...field().matchAll(/<option([^>]*)>([^<]*)</g)]
-        .filter(([, attributes]) => attributes.includes("disabled"))
-        .map(([, , words]) => words);
+    const blocked = () => blockedIn(field());
     assert.deepEqual(blocked(), []);
     await page.change((app) => app.setParam(slug, "OUTPUT_MODE", "diagnose-only"));
     assert.deepEqual(blocked(), []);
@@ -65,6 +66,24 @@ describe("the fields of a prompt", () => {
     assert.match(field(), /<small id="value-OUTPUT_MODE-hint">Read only is set above\.</);
     await page.change((app) => app.setPermission(slug, "ask-before-merge"));
     assert.deepEqual(blocked(), []);
+  });
+
+  test("the output mode offers no draft pull request where the agent asks before a commit", async () => {
+    const slug = "ablate-agent-text";
+    const page = await open(`#/prompts/${slug}`);
+    const field = () => fieldOf(page, "OUTPUT_MODE");
+    assert.deepEqual(blockedIn(field()), []);
+    await page.change((app) => app.setPermission(slug, "ask-before-commit"));
+    assert.deepEqual(blockedIn(field()), ["draft-pr"]);
+    assert.match(field(), />Ask before commit is set above\.</);
+    await page.change((app) => app.setPermission(slug, "end-to-end"));
+    assert.deepEqual(blockedIn(field()), []);
+  });
+
+  test("an own prompt shows its output mode when the permission cannot fill it", async () => {
+    const page = await openOwnPrompt("OUTPUT_MODE");
+    assert.match(page.bar(), /Output mode is missing/);
+    assert.match(fieldOf(page, "OUTPUT_MODE"), /data-missing.*needed/s);
   });
 
   test("an empty field of an own prompt is marked where the bar says that it is missing", async () => {

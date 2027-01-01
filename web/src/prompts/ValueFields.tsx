@@ -2,29 +2,37 @@ import type { FocusEvent } from "react";
 
 import { isValueMissing, needsOwnWords } from "../domain/copyChoice.ts";
 import { readableName } from "../domain/copyParts.ts";
-import { isReadingMode, isReadOnlyChosen } from "../domain/permission.ts";
+import {
+  describePermission,
+  exceedsPermission,
+  findChosenMode,
+  isDecidedByPermission,
+} from "../domain/permission.ts";
 import { getEffectiveParamValue } from "../domain/promptAssemblyRendering.ts";
 import type { ParamSpec, PromptItem } from "../domain/types.ts";
 import { useApp } from "../frame/AppContext.tsx";
 import { valueFieldId } from "../frame/focus.ts";
 import { Icon } from "../look/Icon.tsx";
-import { TASK_OUTPUT_MODES } from "../taxonomy.ts";
 
 const LONG_TEXT = 48;
 const SHOWN_ELSEWHERE = new Set(["TASK_BRIEF", "EMPTY_TASK_MODE", "DELIVERY_MODE"]);
 
 function needsField({ name, kind, options }: ParamSpec): boolean {
   if (kind === "harness" || SHOWN_ELSEWHERE.has(name)) return false;
-  if (name !== "OUTPUT_MODE") return true;
-  const { reading, changing } = TASK_OUTPUT_MODES;
-  return [reading, changing].some(
-    (group) => options.filter((option) => group.includes(option)).length > 1,
-  );
+  return name !== "OUTPUT_MODE" || !isDecidedByPermission(options);
 }
 
 function describeAllowed({ allowed, options }: ParamSpec): string {
   const words = allowed.replaceAll("`", "");
   return options.length > 0 || words === "value" ? "" : words;
+}
+
+function useBlockedOptions(item: PromptItem, { name, options }: ParamSpec) {
+  const { activeProfile, sessionOverrides, paramValues } = useApp();
+  const chosen = findChosenMode(item, activeProfile, sessionOverrides.deliveryMode, paramValues);
+  const blocked =
+    name === "OUTPUT_MODE" ? options.filter((option) => exceedsPermission(option, chosen)) : [];
+  return { blocked, reason: `${describePermission(chosen)} is set above.` };
 }
 
 function useValue(item: PromptItem, spec: ParamSpec) {
@@ -34,13 +42,13 @@ function useValue(item: PromptItem, spec: ParamSpec) {
   const { effective } = app.copies.page;
   const inText = getEffectiveParamValue(item, name, effective, app.paramValues);
   const value = isNeeded && inText === preset ? "" : inText;
-  const onlyReads = name === "OUTPUT_MODE" && isReadOnlyChosen(effective);
+  const { blocked, reason } = useBlockedOptions(item, spec);
   return {
     value,
     isNeeded,
     isMissing: isValueMissing(item, inText),
-    onlyReads,
-    hint: onlyReads ? "Read only is set above." : describeAllowed(spec),
+    blocked,
+    hint: blocked.length > 0 ? reason : describeAllowed(spec),
     isReplaced: value === preset || app.isCopiedValue(item.slug, name),
     change: (next: string) =>
       app.setParam(item.slug, name, next.trim() === "" && isNeeded ? preset : next),
@@ -105,7 +113,7 @@ function OptionField({ spec, own }: FieldProps) {
       onChange={(event) => own.change(event.target.value)}
     >
       {spec.options.map((option) => (
-        <option key={option} disabled={own.onlyReads && !isReadingMode(option)}>
+        <option key={option} disabled={own.blocked.includes(option)}>
           {option}
         </option>
       ))}

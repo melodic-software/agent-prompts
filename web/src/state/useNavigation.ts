@@ -12,7 +12,6 @@ import {
 import { href, TAB_STARTS, type Tab, tabOf, withoutView } from "../domain/addresses.ts";
 import { choosePlace, nameOfPage } from "../domain/nearestThing.ts";
 import { type ParsedAddress, parseAddress, type Shelf } from "../domain/routing.ts";
-import type { Manifest, Work } from "../domain/types.ts";
 import { showPlace } from "./arrival.ts";
 import { createNavigation } from "./navigation.ts";
 
@@ -24,7 +23,7 @@ const NOTHING_ASKED: ParsedAddress = {
   query: null,
 };
 
-export function useNavigation(manifest: Manifest, work: Work) {
+export function useNavigation(shown: Shelf) {
   const [navigation] = useState(createNavigation);
   useEffect(() => navigation.connect(), [navigation]);
   const place = useSyncExternalStore(
@@ -32,7 +31,7 @@ export function useNavigation(manifest: Manifest, work: Work) {
     navigation.getSnapshot,
     navigation.getSnapshot,
   );
-  const { localPrompts, localVocabs, customVocabPresets } = work;
+  const { manifest, localPrompts, localVocabs, customVocabPresets } = shown;
   const shelf = useMemo<Shelf>(
     () => ({ manifest, localPrompts, localVocabs, customVocabPresets }),
     [manifest, localPrompts, localVocabs, customVocabPresets],

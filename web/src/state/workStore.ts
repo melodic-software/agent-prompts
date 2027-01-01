@@ -52,6 +52,7 @@ interface WorkSnapshot {
   readonly rulesVersions: readonly RulesVersion[];
   readonly rulesLoss: RulesLoss | null;
   readonly saving: Saving;
+  readonly isTabSaved: boolean;
   readonly unreadable: string;
 }
 
@@ -110,6 +111,8 @@ export function createWorkStore(): WorkStore {
   let pending: readonly PendingWrite[] = [];
   const loadedTab = loadTabRecord(stored);
   let tab: TabRecord = withoutEndToEnd(loadedTab);
+  let savedTab = tab;
+  let isTabRefused = false;
   let { steps, offered } = readSteps();
   let lastStepId = steps.at(-1)?.id ?? 0;
   let keptSteps = steps;
@@ -135,6 +138,10 @@ export function createWorkStore(): WorkStore {
       : { state: "saved", at: savedAt };
   }
 
+  function isTabSaved(): boolean {
+    return !isTabRefused || keepIdentity(savedTab, tab) === savedTab;
+  }
+
   function compose(): Work {
     return keepIdentity(work, { ...replay(), ...tab });
   }
@@ -147,6 +154,7 @@ export function createWorkStore(): WorkStore {
       rulesVersions: rules.getVersions().filter((version) => version.text !== work.temporaryRules),
       rulesLoss: findRulesLoss(rules.getVersions(), work.temporaryRules),
       saving: readSaving(),
+      isTabSaved: isTabSaved(),
       unreadable,
     };
   }
@@ -178,10 +186,13 @@ export function createWorkStore(): WorkStore {
   }
 
   function saveTab(): void {
-    while (!saveTabRecord(tab) && keptSteps.length > 0) {
+    isTabRefused = !saveTabRecord(tab);
+    while (isTabRefused && keptSteps.length > 0) {
       keptSteps = keptSteps.slice(1);
       writeKeptSteps();
+      isTabRefused = !saveTabRecord(tab);
     }
+    if (!isTabRefused) savedTab = tab;
   }
 
   function save(): void {
@@ -267,7 +278,7 @@ export function createWorkStore(): WorkStore {
     if (newRules !== shownRules && newRules !== otherRules) {
       noteRulesEdit(shownRules, newRules, isStep);
     }
-    if (tab !== tabBefore) saveTab();
+    if (tab !== tabBefore || isTabRefused) saveTab();
     save();
     emit();
   }
@@ -342,13 +353,14 @@ export function createWorkStore(): WorkStore {
       rules.restart(now);
       if (mostlyGone(before, now) && !rules.has(before)) rules.keep(before);
     }
+    if (isTabRefused) saveTab();
     save();
     emit();
   }
 
   function connect(): () => void {
     const onLeave = (event: BeforeUnloadEvent) => {
-      if (readSaving().state === "failed") event.preventDefault();
+      if (readSaving().state === "failed" || !isTabSaved()) event.preventDefault();
     };
     saveTab();
     const stopWatching = watchStorage([STATE_KEY, VERSIONS_KEY], refresh);

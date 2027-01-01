@@ -16,6 +16,11 @@ interface ProfileFormProps {
   readonly onBack: () => void;
 }
 
+const holdsRules = ({ body }: Profile): boolean => body.trim() !== "";
+
+const showsRulesOf = (profile: Profile, fields: Profile): boolean =>
+  !profile.builtin || holdsRules(profile) || holdsRules(fields);
+
 export function ProfileForm({ profile, isNew, onBack }: ProfileFormProps) {
   const app = useApp();
   const { drafts, activeProfile, saveProfile, duplicateProfile, deleteProfile, closeWindow } = app;
@@ -27,6 +32,7 @@ export function ProfileForm({ profile, isNew, onBack }: ProfileFormProps) {
   const inUse = profile.id === activeProfile.id;
   const isMissing = isAsked && !fields.name.trim();
   const isUniversal = profile.builtin === true;
+  const showsRules = showsRulesOf(profile, fields);
   const save = (use: boolean) => {
     if (!fields.name.trim()) {
       setIsAsked(true);
@@ -122,7 +128,8 @@ export function ProfileForm({ profile, isNew, onBack }: ProfileFormProps) {
             <p>
               <a href={href({ kind: "own-rules" })}>Your rules apply to every profile</a>
             </p>
-          ) : (
+          ) : null}
+          {showsRules ? (
             <Setting label="Rules only for this profile">
               {(id) => (
                 <textarea
@@ -134,7 +141,7 @@ export function ProfileForm({ profile, isNew, onBack }: ProfileFormProps) {
                 />
               )}
             </Setting>
-          )}
+          ) : null}
         </Panel>
         <Panel icon="gear" title="More about the copies" isFolded>
           <SettingsForm of={fields} onChange={patch} />

@@ -1,4 +1,5 @@
 import { GENERAL_SLUG } from "./sources.ts";
+import type { Manifest } from "./types.ts";
 import { CANONICAL_VOCAB_SCOPES } from "./vocabGraph.ts";
 
 export type AppRoute =
@@ -52,10 +53,6 @@ export function tabOf({ kind }: AppRoute): Tab {
 }
 
 const GENERAL_ALIAS = "general";
-
-export const isLocalSlug = (slug: string): boolean => /^local-(.+-\d+|vocab)$/.test(slug);
-
-const isOwnPresetId = (id: string): boolean => /^custom-(.+-)?\d+$/.test(id);
 
 export const canonicalPromptSlug = (slug: string): string =>
   slug === GENERAL_ALIAS ? GENERAL_SLUG : slug;
@@ -141,22 +138,47 @@ export function withoutView(route: AppRoute): AppRoute {
 
 export const withoutSection = (address: string): string => address.split("?section=", 1)[0] ?? "";
 
-export function buildShareUrl(
-  baseHref: string,
-  route: AppRoute,
-  switchesOn: readonly string[] = [],
-): string {
-  const [path, query] = pathAndQuery(route);
-  const shareable = [...new Set(switchesOn)].filter((slug) => !isLocalSlug(slug));
-  return `${baseHref.split(/[?#]/, 1)[0] ?? ""}${withQuery(path, query, shareable)}`;
+type Library = Pick<Manifest, "prompts" | "cards" | "vocabularies" | "vocabPresets">;
+
+interface Switches {
+  readonly slugs: readonly string[];
+  readonly library: Library;
 }
 
-export function canBeShared(route: AppRoute): boolean {
-  if (route.kind === "own-rules") return false;
-  if (route.kind === "vocab-lists") return !isOwnFilter(route.filter ?? {});
-  if (route.kind === "vocab-presets") return !asksForOwn(route.view);
-  if (route.kind === "prompt" || route.kind === "vocab-list") return !isLocalSlug(route.slug);
-  return !(route.kind === "vocab-preset" && isOwnPresetId(route.presetId));
+export function switchesInLibrary({ kind }: AppRoute, { slugs, library }: Switches): string[] {
+  const shipped = kind === "cards" ? library.cards : library.vocabularies;
+  const known = new Set(shipped.map(({ slug }) => slug));
+  return [...new Set(slugs)].filter((slug) => known.has(slug));
+}
+
+export function buildShareUrl(baseHref: string, route: AppRoute, switches?: Switches): string {
+  const [path, query] = pathAndQuery(route);
+  const sel = switches ? switchesInLibrary(route, switches) : [];
+  return `${baseHref.split(/[?#]/, 1)[0] ?? ""}${withQuery(path, query, sel)}`;
+}
+
+export function isInLibrary(route: AppRoute, library: Library): boolean {
+  switch (route.kind) {
+    case "prompt":
+      return route.slug === GENERAL_SLUG || library.prompts.some(({ slug }) => slug === route.slug);
+    case "vocab-list":
+      return library.vocabularies.some(({ slug }) => slug === route.slug);
+    case "vocab-preset":
+      return library.vocabPresets.some(({ id }) => id === route.presetId);
+    case "vocab-lists":
+      return !isOwnFilter(route.filter ?? {});
+    case "vocab-presets":
+      return !asksForOwn(route.view);
+    case "own-rules":
+      return false;
+    case "cards":
+    case "rule":
+    case "guide":
+    case "vocab-domain":
+    case "vocab-flows":
+    case "vocab-flow":
+      return true;
+  }
 }
 
 export function defaultPagesBaseUrl(repo: string): string {

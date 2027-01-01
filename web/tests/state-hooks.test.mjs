@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { beforeEach, describe, test } from "node:test";
 
-import { canBeShared } from "../src/domain/addresses.ts";
+import { isInLibrary } from "../src/domain/addresses.ts";
 import {
   createDefaultUniversalProfile,
   createNewProfile,
@@ -82,7 +82,7 @@ describe("the state of the page", () => {
     );
     assert.equal(ids[2], null);
     assert.equal(new Set(ids).size, 3);
-    assert.equal(canBeShared({ kind: "vocab-preset", presetId: ids[0] }), false);
+    assert.equal(isInLibrary({ kind: "vocab-preset", presetId: ids[0] }, manifest), false);
     assert.equal(new Set(localVocabs.map(({ slug }) => slug)).size, 3);
     assert.match(localVocabs[0].slug, /^local-my-list-/);
   });

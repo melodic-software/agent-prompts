@@ -125,6 +125,31 @@ describe("the pages of Vocabulary", () => {
     assert.match(page.bar(), /Copy 1 term/);
   });
 
+  test("with every term ticked the bar takes the list and does not deny it", async () => {
+    const { domainSlug, slug, content } = findVocab("usability");
+    const ids = parseVocabSections(content).flatMap(({ items }) => items.map(({ id }) => id));
+    const page = await open(`#/vocabulary/${domainSlug}/${slug}`);
+    await page.change(({ lists }) => lists.setTicks(slug, ids.slice(1)));
+    assert.match(page.html(), /not the whole list/);
+    await page.change(({ lists }) => lists.setTicks(slug, ids));
+    assert.match(page.bar(), /Copy list/);
+    assert.match(page.bar(), /Untick all/);
+    assert.doesNotMatch(page.html(), /not the whole list/);
+  });
+
+  test("an own list without terms shows its title once", async (t) => {
+    const slug = "local-prose-1";
+    const content = "# Plain prose\n\nSome words.\n\n## Part\n\nMore words.";
+    const own = makeLocalVocab({ id: slug, slug, title: "Plain prose", content });
+    fakes.localStorage.setItem("agent_prompts_state_v1", JSON.stringify({ localVocabs: [own] }));
+    t.after(() => fakes.localStorage.clear());
+    const html = (await open(`#/vocabulary/local/${slug}`)).html();
+    assert.match(html, /Some words\./);
+    const headings = partsOf(html, /<h[1-6][^>]*>(.*?)<\/h[1-6]>/gs);
+    assert.equal(headings.filter((words) => words.includes("Plain prose")).length, 1);
+    assert.match(html, /<h2[^>]*>Part<\/h2>/);
+  });
+
   test("a domain shows each list once, A to Z inside its group, with its count of terms", async () => {
     for (const { slug } of manifest.vocabDomains) {
       const docs = manifest.vocabularies.filter(({ domainSlug }) => domainSlug === slug);

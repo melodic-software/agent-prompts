@@ -1,15 +1,18 @@
 import assert from "node:assert/strict";
-import { before, describe, test } from "node:test";
+import { afterEach, before, describe, test } from "node:test";
 
 import { href } from "../src/domain/addresses.ts";
 import { parseAddress } from "../src/domain/routing.ts";
 import { search } from "../src/domain/search.ts";
 import { indexLibrary } from "../src/domain/searchIndex.ts";
 import { startComponentServer } from "./component-server.mjs";
+import { setupLiveParts } from "./live-part.mjs";
 import { setupPages } from "./page-harness.mjs";
-import { manifest } from "./support.mjs";
+import { findVocab, manifest } from "./support.mjs";
 
 const { open } = setupPages();
+const { open: openPart, close } = setupLiveParts();
+afterEach(close);
 const load = startComponentServer();
 let targets;
 let grouping;
@@ -109,5 +112,29 @@ describe("the window Search", () => {
     const { hits, total } = search(index, "unbounded", { limit: 20 });
     assert.match(page.window(), new RegExp(`${total} hits?.*${hits[0].item.name}`));
     assert.equal(page.html().match(/data-marked/g).length, 1);
+  });
+
+  test("marks the pasted lists first, so that Enter switches them on", async () => {
+    const page = await open("#/");
+    const query = "usability, layout";
+    await page.change(({ openWindow }) => openWindow({ kind: "search", query }));
+    const marked = page.html().match(/<[^>]*data-marked[^>]*>/g);
+    assert.equal(marked.length, 1);
+    assert.match(marked[0], /class="hit pasted"/);
+
+    const part = await openPart("search/SearchWindow.tsx", "SearchWindow");
+    await part.type("Search", query);
+    const titles = query.split(", ").map((slug) => findVocab(slug).title);
+    await part.press(`Switch on these 2 lists${titles.join(", ")}`);
+    assert.deepEqual(part.app.lists.on, ["usability", "layout"]);
+    assert.equal(part.app.route.kind, "vocab-lists");
+  });
+
+  test("words without commas stay a search, even when each names a list", async () => {
+    const page = await open("#/");
+    await page.change(({ openWindow }) =>
+      openWindow({ kind: "search", query: "usability layout" }),
+    );
+    assert.doesNotMatch(page.html(), /hit pasted/);
   });
 });
