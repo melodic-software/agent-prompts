@@ -10,7 +10,6 @@ Atomic domain term lists organized into 18 bounded contexts across four macro fa
 - **Precision hooks, not checklists:** Apply only concepts that solve a real constraint at the task's scale and criticality.
 - **Brownfield alignment by default:** Follow established design systems, architectures, and local glossaries first; challenge them only when live evidence proves migration value outweighs cost.
 - **Ambiguous terms:** Where a gloss says to ask, look first in reference images, style guides, and existing assets; ask the user only when they do not settle it.
-- **Terms of the field only (only when maintaining this vocabulary or its web UI):** List a term only when independent sources of its field use it. No coined terms, house rules, or personal preferences. A gloss reports what the field says, including where it disagrees, and recommends nothing of its own.
 - **Canonical ordering (only when maintaining this vocabulary or its web UI):** Order sub-indexes and slices conceptually—Macro → Micro and foundational → applied → guardrails (preserving canonical models such as POUR and lifecycle stages); use alphabetical order only for flat lookup registries and optional UI sort controls.
 - **Path resolution:** Slices live at `prompts/vocabulary/<domain>/<slug>.md` locally or `<PROMPTS_BASE_URL>/vocabulary/<domain>/<slug>.md` when fetching remotely. Preset and `Related` slugs omit the domain; each slug exists in one domain only, so find its folder by filename search locally or in the likeliest sub-index remotely; never guess a URL.
 
