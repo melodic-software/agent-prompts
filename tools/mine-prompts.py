@@ -12,7 +12,7 @@ import json
 import re
 import sys
 from collections import Counter
-from collections.abc import Iterable, Iterator, Sequence
+from collections.abc import Collection, Iterable, Iterator, Sequence
 from pathlib import Path
 from typing import Any
 
@@ -123,7 +123,7 @@ def prompts_in(path: Path) -> Iterator[str]:
 
 
 def mine(
-    paths: Iterable[Path], deny_terms: Iterable[str] = ()
+    paths: Iterable[Path], deny_terms: Collection[str] = ()
 ) -> list[dict[str, str | int]]:
     screens = screen_patterns()
     counts = Counter()
