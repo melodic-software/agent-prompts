@@ -22,6 +22,7 @@ import type { ParsedAddress } from "../domain/routing.ts";
 import { createGeneralSessionItem } from "../domain/sources.ts";
 import { planStartOver } from "../domain/startOver.ts";
 import type { Manifest, PromptItem, RuleBindAction } from "../domain/types.ts";
+import { MERGING_CARDS } from "../taxonomy.ts";
 import { buildLocalPromptItem, type OwnPromptInput } from "./backup.ts";
 import { findMainCopy } from "./copyKey.ts";
 import { useAppShortcuts } from "./useAppShortcuts.ts";
@@ -44,6 +45,11 @@ const SPOKEN = { isQuiet: false };
 function getShareBaseHref(repo: string): string {
   const { origin = "", pathname = "" } = window.location;
   return origin && origin !== "null" ? `${origin}${pathname}` : defaultPagesBaseUrl(repo);
+}
+
+function countCardsLeft({ kind }: AppRoute, slugs: readonly string[]): number {
+  if (kind === "prompt") return slugs.length;
+  return kind === "cards" ? slugs.filter((slug) => MERGING_CARDS.has(slug)).length : 0;
 }
 
 export function useAppState(manifest: Manifest) {
@@ -212,7 +218,7 @@ export function useAppState(manifest: Manifest) {
     const { parts } = copies.page;
     const has = (kind: string) => isPrompt && parts.some((part) => part.kind === kind);
     const left = describeLinkCopy("Copied the link", {
-      cards: isPrompt ? cards.selectedSlugs.length : 0,
+      cards: countCardsLeft(target, cards.selectedSlugs),
       localLists: isCards ? 0 : sent.length - switchesInLibrary(target, switches).length,
       values: isPrompt && parts.some((part) => part.kind === "values" && part.changed.length > 0),
       settings: has("setting"),

@@ -282,6 +282,15 @@ describe("navigation", () => {
     assert.equal(saidBy(tab), "Copied the link");
   });
 
+  test("a link to the cards says that a card that may merge stays off", async (t) => {
+    const copied = catchCopies(t, fakes);
+    const tab = await openTab();
+    await act(() => tab.current.cards.toggleSelect("autonomy-go"));
+    await act(() => tab.current.copyLink({ kind: "cards" }));
+    assert.deepEqual(copied, ["https://example.test/agent-prompts/#/cards?sel=autonomy-go"]);
+    assert.equal(saidBy(tab), "Copied the link, without: 1 card");
+  });
+
   test("a link never names a thing that only this browser has", async (t) => {
     const copied = catchCopies(t, fakes);
     const list = makeLocalVocab({ id: "team-words", slug: "team-words", title: "Team words" });

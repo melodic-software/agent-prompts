@@ -188,7 +188,7 @@ describe("what a link switches on", () => {
 
 describe("a card that lets an agent merge", () => {
   const MERGING = ["autonomy-go", "unattended-run"];
-  const ONLY_MENTION_IT = ["host-resource-triage", "rescan-resume"];
+  const ONLY_MENTION_IT = ["host-resource-triage", "rescan-resume", "zero-leftovers-done"];
   const [FIRST] = MERGING;
   const { title } = manifest.cards.find(({ slug }) => slug === FIRST);
 
@@ -206,7 +206,7 @@ describe("a card that lets an agent merge", () => {
 
   test("is known, so a new card that speaks of merging has to be sorted first", () => {
     const speaking = manifest.cards
-      .filter(({ content }) => /\b(?:merges?|deploys?)\b/i.test(content))
+      .filter(({ content }) => /\b(?:merg(?:e|es|ed|ing)|deploy\w*)\b/i.test(content))
       .map(({ slug }) => slug);
     assert.deepEqual(new Set(speaking), new Set([...MERGING, ...ONLY_MENTION_IT]));
     assert.deepEqual([...MERGING_CARDS], MERGING);
