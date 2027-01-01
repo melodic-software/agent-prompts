@@ -2,6 +2,8 @@ import { useRef, useState } from "react";
 
 import { PermissionButtons } from "../controls/PermissionButtons.tsx";
 import { href } from "../domain/addresses.ts";
+import { sameValue } from "../domain/changes.ts";
+import { createProfileDefaults } from "../domain/sources.ts";
 import type { Profile } from "../domain/types.ts";
 import { useApp } from "../frame/AppContext.tsx";
 import { Dialog } from "../frame/Dialog.tsx";
@@ -16,6 +18,8 @@ interface ProfileFormProps {
   readonly onBack: () => void;
 }
 
+const asSaved = (fields: Profile): Profile => ({ ...fields, name: fields.name.trim() });
+
 const holdsRules = ({ body }: Profile): boolean => body.trim() !== "";
 
 const showsRulesOf = (profile: Profile, fields: Profile): boolean =>
@@ -24,11 +28,13 @@ const showsRulesOf = (profile: Profile, fields: Profile): boolean =>
 export function ProfileForm({ profile, isNew, onBack }: ProfileFormProps) {
   const app = useApp();
   const { drafts, activeProfile, saveProfile, duplicateProfile, deleteProfile, closeWindow } = app;
-  const draft = useDraft(drafts, `profile:${isNew ? "new" : profile.id}`, profile);
-  const [wasDraft] = useState(draft.isDirty);
+  const start: Profile = { ...createProfileDefaults(), ...profile };
+  const draftKey = `profile:${isNew ? "new" : profile.id}`;
+  const { fields, patch, clear } = useDraft(drafts, draftKey, start);
+  const isDraft = !sameValue(asSaved(fields), asSaved(start));
+  const [wasDraft] = useState(isDraft);
   const [isAsked, setIsAsked] = useState(false);
   const nameField = useRef<HTMLInputElement>(null);
-  const { fields, patch, clear } = draft;
   const inUse = profile.id === activeProfile.id;
   const isMissing = isAsked && !fields.name.trim();
   const isUniversal = profile.builtin === true;
@@ -39,7 +45,7 @@ export function ProfileForm({ profile, isNew, onBack }: ProfileFormProps) {
       nameField.current?.focus();
       return;
     }
-    saveProfile({ ...fields, name: fields.name.trim() }, { use });
+    saveProfile(asSaved(fields), { use });
     clear();
     onBack();
   };
@@ -95,7 +101,7 @@ export function ProfileForm({ profile, isNew, onBack }: ProfileFormProps) {
           <Icon name="left" />
           Back to settings
         </button>
-        {wasDraft && draft.isDirty ? (
+        {wasDraft && isDraft ? (
           <p className="page-note">
             This is a draft.{" "}
             <button type="button" className="text-button" onClick={clear}>
