@@ -13,6 +13,7 @@ import {
   isRecord,
   loadPersistedState,
   parsePersistedState,
+  readPersistedState,
   readRawState,
   STATE_KEY,
   savePersistedState,
@@ -22,6 +23,7 @@ import {
   listEndToEnd,
   loadTabRecord,
   readSessionJson,
+  readTabRecord,
   saveTabRecord,
   type TabRecord,
   withoutEndToEnd,
@@ -81,15 +83,27 @@ interface UndoStep extends UndoOffer {
   readonly after: Partial<Work>;
 }
 
+function readPart(raw: Readonly<Record<string, unknown>>): Partial<Work> {
+  const saved = readPersistedState(raw);
+  const work: Work = { ...saved, ...readTabRecord(raw, saved) };
+  const keys = (Object.keys(work) as (keyof Work)[]).filter((key) => Object.hasOwn(raw, key));
+  return withoutEndToEnd(pick(work, keys));
+}
+
+function readStep(raw: unknown): readonly UndoStep[] {
+  if (!isRecord(raw)) return [];
+  const { id, label, isQuiet, before, after } = raw;
+  if (typeof id !== "number" || typeof label !== "string") return [];
+  if (!isRecord(before) || !isRecord(after)) return [];
+  return [
+    { id, label, isQuiet: isQuiet === true, before: readPart(before), after: readPart(after) },
+  ];
+}
+
 function readSteps(): { readonly steps: readonly UndoStep[]; readonly offered: boolean } {
   const raw = readSessionJson(UNDO_KEY);
   if (!isRecord(raw) || !Array.isArray(raw.steps)) return { steps: [], offered: false };
-  const steps = (raw.steps as readonly UndoStep[]).map((step) => ({
-    ...step,
-    before: withoutEndToEnd(step.before),
-    after: withoutEndToEnd(step.after),
-  }));
-  return { steps, offered: raw.offered === true };
+  return { steps: raw.steps.flatMap(readStep), offered: raw.offered === true };
 }
 
 const changedKeys = (before: Work, after: Work): (keyof Work)[] =>

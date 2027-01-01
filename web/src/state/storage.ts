@@ -21,6 +21,7 @@ import {
   extractVocabMetadata,
   migrateVocabSlugs,
 } from "../domain/vocabulary.ts";
+import { manifest } from "../library.ts";
 
 export const STATE_KEY = "agent_prompts_state_v1";
 const UNREADABLE_STATE_KEY = "agent_prompts_state_v1_unreadable";
@@ -36,7 +37,20 @@ export interface Prefs {
 const ORGANIZATION_ID = "deploy-org-opt-in";
 const THEME_MODES: readonly ThemeMode[] = ["system", "light", "dark"];
 
-export function normalizeProfile(raw: Partial<Profile>): Profile {
+const VOICE_PROMPT = "apply-simplified-technical-english";
+
+interface RetiredSettings {
+  readonly voiceSteOn?: unknown;
+}
+
+function readBody({ body, voiceSteOn }: Partial<Profile> & RetiredSettings): string {
+  const own = stringOrEmpty(body);
+  const voice = manifest.prompts.find(({ slug }) => slug === VOICE_PROMPT)?.verbatimMd?.trim();
+  if (voiceSteOn !== true || !voice || own.includes(voice)) return own;
+  return own.trim() ? `${own.trimEnd()}\n\n${voice}` : voice;
+}
+
+export function normalizeProfile(raw: Partial<Profile> & RetiredSettings): Profile {
   const base = createProfileDefaults();
   return {
     id: nonEmptyString(raw.id, "universal"),
@@ -48,7 +62,7 @@ export function normalizeProfile(raw: Partial<Profile>): Profile {
     outputMode: oneOf(OUTPUT_MODES, raw.outputMode, base.outputMode),
     wrapperOn: typeof raw.wrapperOn === "boolean" ? raw.wrapperOn : base.wrapperOn,
     url: stringOrEmpty(raw.url),
-    body: stringOrEmpty(raw.body),
+    body: readBody(raw),
     lifecycleStage: isLifecycleStage(raw.lifecycleStage) ? raw.lifecycleStage : "auto",
     customRuleRefs: nonEmptyStringArray(raw.customRuleRefs),
     defaultVocabs: migrateVocabSlugs(nonEmptyStringArray(raw.defaultVocabs)),
@@ -234,9 +248,8 @@ function createDefaultState(): PersistedState {
   };
 }
 
-export function parsePersistedState(raw: string): PersistedState {
+export function readPersistedState(parsed: Partial<PersistedState>): PersistedState {
   const fallback = createDefaultState();
-  const parsed = JSON.parse(raw) as Partial<PersistedState>;
   const customProfiles = Array.isArray(parsed.customProfiles)
     ? normalizeCustomProfiles(parsed.customProfiles)
     : [];
@@ -258,6 +271,9 @@ export function parsePersistedState(raw: string): PersistedState {
     temporaryRules: stringOrEmpty(parsed.temporaryRules),
   };
 }
+
+export const parsePersistedState = (raw: string): PersistedState =>
+  readPersistedState(JSON.parse(raw) as Partial<PersistedState>);
 
 function parseIfReadable(raw: string): PersistedState | null {
   try {

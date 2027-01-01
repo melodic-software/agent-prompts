@@ -159,6 +159,16 @@ describe("navigation", () => {
       assert.deepEqual((await reloadTab()).current.lists.on, [LIST_B.slug]);
     });
 
+    test("a card that lets an agent merge is opened, and the person switches it on", async () => {
+      const card = "autonomy-go";
+      const tab = await openTab(`#/cards?sel=${card}`);
+      assert.deepEqual(tab.current.cards.selectedSlugs, []);
+      assert.deepEqual(tab.current.route, { kind: "cards", card });
+      assert.match(tab.current.placeNotice.text, /^A link cannot switch on “/);
+      await act(() => tab.current.cards.toggleSelect(card));
+      assert.deepEqual(tab.current.cards.selectedSlugs, [card]);
+    });
+
     test("an address without switches changes none", async () => {
       const tab = await openTab();
       await act(() => tab.current.cards.toggleSelect(CARD_A));

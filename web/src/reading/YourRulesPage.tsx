@@ -7,7 +7,7 @@ import { Bar } from "../frame/Bar.tsx";
 import { PageHead } from "../frame/PageHead.tsx";
 import { placeOf } from "../frame/places.ts";
 import { Icon } from "../look/Icon.tsx";
-import { clockTime } from "../state/clock.ts";
+import { describeMoment } from "../state/clock.ts";
 import { EarlierTexts } from "./EarlierTexts.tsx";
 import { RulesRail } from "./RulesRail.tsx";
 import { useSectionsBeside } from "./useSectionsBeside.ts";
@@ -41,7 +41,7 @@ export function YourRulesPage() {
     saving.state === "failed"
       ? "Not saved"
       : [
-          saving.at === null ? "Saved" : `Saved ${clockTime(saving.at)}`,
+          saving.at === null ? "Saved" : `Saved ${describeMoment(saving.at)}`,
           pluralizeLines(lines),
         ].join(" · ");
   return (

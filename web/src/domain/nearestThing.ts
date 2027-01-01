@@ -64,10 +64,31 @@ function findNearestRoute({ what, name }: MissingThing, shelf: Shelf): AppRoute 
 
 const listNames = (names: readonly string[]): string => names.map((name) => `“${name}”`).join(", ");
 
-export function choosePlace(
+interface ChosenPlace {
+  readonly route: AppRoute;
+  readonly notice: PlaceNotice | null;
+}
+
+function describeLeft(slugs: readonly string[], { manifest }: Shelf): string {
+  const names = manifest.cards.flatMap(({ slug, title }) => (slugs.includes(slug) ? [title] : []));
+  const them = names.length === 1 ? "it" : "them";
+  return `A link cannot switch on ${listNames(names)}, because with ${them} the agent may merge without asking. You can switch ${them} on here.`;
+}
+
+export function choosePlace(asked: ParsedAddress, shelf: Shelf): ChosenPlace {
+  const chosen = chooseNamedPlace(asked, shelf);
+  const [card] = asked.leftToPerson;
+  if (card === undefined) return chosen;
+  const text = [chosen.notice?.text, describeLeft(asked.leftToPerson, shelf)]
+    .filter(Boolean)
+    .join(" ");
+  return { route: { kind: "cards", card }, notice: { text, search: null } };
+}
+
+function chooseNamedPlace(
   { route, missing, switchesOn, unknown }: ParsedAddress,
   shelf: Shelf,
-): { readonly route: AppRoute; readonly notice: PlaceNotice | null } {
+): ChosenPlace {
   if (missing) {
     const nearest = findNearestRoute(missing, shelf);
     const text = `There is no ${missing.what} “${missing.name}”.`;

@@ -11,7 +11,6 @@ import { type CopyRequest, type CopySettings, withoutTaskWords } from "../domain
 import { type CopyPart, describeParts } from "../domain/copyParts.ts";
 import { choosePromptPage, type ResolvedCopy, resolveCopy } from "../domain/resolveCopy.ts";
 import type { Manifest, Profile, PromptItem, VocabDoc } from "../domain/types.ts";
-import { describeMoment } from "./clock.ts";
 import { createCopyStore } from "./copyStore.ts";
 import { copyToClipboard } from "./storage.ts";
 import type { SayFn } from "./useMessages.ts";
@@ -46,7 +45,6 @@ export interface CopyStatus {
 export interface RecentCopy {
   readonly id: string;
   readonly at: number;
-  readonly when: string;
   readonly parts: readonly CopyPart[];
   readonly sentence: string;
   readonly short: string;
@@ -185,7 +183,6 @@ export function useCopies(options: Options) {
         {
           id,
           at,
-          when: describeMoment(at),
           parts,
           sentence,
           short: describeParts(parts, true),

@@ -19,6 +19,7 @@ const NOTHING_ASKED: ParsedAddress = {
   route: TAB_STARTS.prompts,
   missing: null,
   switchesOn: null,
+  leftToPerson: [],
   unknown: [],
   query: null,
 };

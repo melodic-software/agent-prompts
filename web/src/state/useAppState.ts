@@ -35,6 +35,7 @@ import { usePrefs } from "./usePrefs.ts";
 import { useProfilesState } from "./useProfilesState.ts";
 import { usePromptSettings } from "./usePromptSettings.ts";
 import { announce, describeStatus } from "./useStatus.ts";
+import { useToday } from "./useToday.ts";
 import { useLists, useVocabularyState, withSaved } from "./useVocabularyState.ts";
 import { useWork } from "./useWork.ts";
 
@@ -46,6 +47,7 @@ function getShareBaseHref(repo: string): string {
 }
 
 export function useAppState(manifest: Manifest) {
+  useToday();
   const session = useWork();
   const { store, work, saving, isTabSaved, undoOffer, unreadable } = session;
   const { paramValues, copiedValues, localPrompts } = work;

@@ -54,12 +54,9 @@ export function usePromptSettings(options: Options) {
       [target]: { ...(prev[target] ?? {}), [name]: value },
     }));
 
-  function patchSession({ vocabs, ...settings }: Partial<SessionOverrides>) {
-    const change = () => {
-      if (vocabs !== undefined) store.set("attachedVocabs", vocabs);
-      if (Object.keys(settings).length > 0) patchPrompt(slug, settings);
-    };
-    const isTyped = Object.keys(settings).every((name) => name === "scope") && vocabs === undefined;
+  function patchSession(settings: Partial<PromptSettings>) {
+    const change = () => patchPrompt(slug, settings);
+    const isTyped = Object.keys(settings).every((name) => name === "scope");
     if (isTyped) return change();
     const [first = "the settings"] = describeOverrides({ ...EMPTY_PROMPT_SETTINGS, ...settings });
     store.step(`Changed for this prompt: ${first}`, change, QUIET);

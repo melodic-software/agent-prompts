@@ -1,3 +1,4 @@
+import { MERGING_CARDS } from "../taxonomy.ts";
 import {
   type AppRoute,
   canonicalPromptSlug,
@@ -43,6 +44,7 @@ export interface ParsedAddress {
     readonly kind: "cards" | "lists";
     readonly slugs: readonly string[];
   } | null;
+  readonly leftToPerson: readonly string[];
   readonly unknown: readonly string[];
   readonly query: string | null;
 }
@@ -287,16 +289,21 @@ function readSwitches({ kind }: AppRoute, { shelf, params }: Context) {
   const asked = [...new Set(names.filter(Boolean))];
   const isCards = kind === "cards";
   const takesLists = kind === "prompt" || kind.startsWith("vocab-");
-  if (asked.length === 0 || !(isCards || takesLists)) return { switchesOn: null, unknown: [] };
+  if (asked.length === 0 || !(isCards || takesLists)) {
+    return { switchesOn: null, leftToPerson: [], unknown: [] };
+  }
   const docs = [...shelf.manifest.vocabularies, ...shelf.localVocabs];
   const slugOf = (name: string): string | undefined =>
     isCards
       ? shelf.manifest.cards.find(({ slug }) => slug === name)?.slug
       : resolveVocabDocs(docs, [name])[0]?.slug;
-  const slugs = [...new Set(asked.flatMap((name) => slugOf(name) ?? []))];
+  const named = [...new Set(asked.flatMap((name) => slugOf(name) ?? []))];
+  const leftToPerson = named.filter((slug) => isCards && MERGING_CARDS.has(slug));
+  const slugs = named.filter((slug) => !leftToPerson.includes(slug));
   const kindOfSwitch = isCards ? ("cards" as const) : ("lists" as const);
   return {
     switchesOn: slugs.length > 0 ? { kind: kindOfSwitch, slugs } : null,
+    leftToPerson,
     unknown: asked.filter((name) => slugOf(name) === undefined),
   };
 }

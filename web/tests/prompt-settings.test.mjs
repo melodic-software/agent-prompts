@@ -47,7 +47,8 @@ describe("settings of one prompt", () => {
 
   test("each prompt has its own settings, and the lists stay shared", async () => {
     const tab = await openTab();
-    await act(() => tab.current.patchSession({ harness: "codex", vocabs: [LIST] }));
+    await act(() => tab.current.lists.setOn([LIST], true));
+    await act(() => tab.current.patchSession({ harness: "codex" }));
     await openPrompt(AUDIT);
     assert.equal(tab.current.sessionOverrides.harness, null);
     assert.deepEqual(tab.current.sessionOverrides.vocabs, [LIST]);
@@ -58,6 +59,13 @@ describe("settings of one prompt", () => {
     assert.equal(tab.current.sessionOverrides.harness, "codex");
     const reloaded = await reloadTab();
     assert.equal(reloaded.current.sessionOverrides.harness, "codex");
+  });
+
+  test("the settings of a prompt cannot change the lists", async () => {
+    const tab = await openTab();
+    await act(() => tab.current.patchSession({ harness: "codex", vocabs: [LIST] }));
+    assert.deepEqual(tab.current.lists.on, []);
+    assert.equal(tab.current.sessionOverrides.vocabs, null);
   });
 
   test("the list keeps a stricter permission of the prompt's own page and never a freer one", async (t) => {

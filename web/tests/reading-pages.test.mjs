@@ -63,6 +63,15 @@ describe("the outline of a text", () => {
     ]);
   });
 
+  test("keeps smaller headings apart when no section comes before them", () => {
+    const { sections } = outlineOf("### a\n\n### b\n\n## c\n\n### d", "T");
+    assert.deepEqual(sections, [
+      { id: "a", title: "a", inside: [] },
+      { id: "b", title: "b", inside: [] },
+      { id: "c", title: "c", inside: [{ id: "d", title: "d" }] },
+    ]);
+  });
+
   test("leaves out a first heading only when it repeats the title", () => {
     const read = (content) => {
       const { repeatsTitle, headingOffset } = outlineOf(content, "T");

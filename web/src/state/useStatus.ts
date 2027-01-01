@@ -1,7 +1,7 @@
 import { sameValue } from "../domain/changes.ts";
 import type { CopyRequest } from "../domain/copyChoice.ts";
 import { describeParts, findMissing } from "../domain/copyParts.ts";
-import { clockTime } from "./clock.ts";
+import { clockTime, describeMoment } from "./clock.ts";
 import type { CopyStatus, useCopies } from "./useCopies.ts";
 import type { Message } from "./useMessages.ts";
 
@@ -15,8 +15,8 @@ export interface Status {
 
 const REFUSED = "Not copied: the browser refused. Press Ctrl+C (Cmd+C on a Mac) now.";
 
-const withTimes = ({ at, times }: CopyStatus): string =>
-  times > 1 ? `Copied ${clockTime(at)}, ${times} times` : `Copied ${clockTime(at)}`;
+const withTimes = (when: string, times: number): string =>
+  times > 1 ? `Copied ${when}, ${times} times` : `Copied ${when}`;
 
 function sayCopy(
   status: CopyStatus,
@@ -26,12 +26,13 @@ function sayCopy(
   if (status.state === "failed") return { text: REFUSED, tone: "danger" };
   if (status.message !== null) return { text: status.message, tone: "ok" };
   const missing = findMissing(status.parts);
+  const when = describeMoment(status.at);
   const isOfPage = sameValue(status.request, request);
   if (isOfPage && !isTaken) {
-    return { text: `Changed since the copy at ${clockTime(status.at)}`, tone: "plain" };
+    return { text: `Changed since the copy at ${when}`, tone: "plain" };
   }
   const what = isTaken ? "" : `: ${describeParts(status.parts, true)}`;
-  const copied = `${withTimes(status)}${what}`;
+  const copied = `${withTimes(when, status.times)}${what}`;
   return missing ? { text: `${copied}. ${missing}`, tone: "warn" } : { text: copied, tone: "ok" };
 }
 
@@ -54,7 +55,7 @@ export function describeStatus(
   return {
     ...shared,
     isEarlier: true,
-    text: `Last copy ${newest.when}: ${newest.short}`,
+    text: `Last copy ${describeMoment(newest.at)}: ${newest.short}`,
     tone: "plain",
   };
 }
@@ -73,6 +74,8 @@ export function announce(message: Message | null, status: CopyStatus | null): An
   if (!status) return { id: "", text: "", isAlert: false };
   const id = `copy-${status.at}`;
   if (status.state === "failed") return { id, text: REFUSED, isAlert: true };
-  const text = status.message ?? `${withTimes(status)}: ${describeParts(status.parts)}`;
+  const text =
+    status.message ??
+    `${withTimes(clockTime(status.at), status.times)}: ${describeParts(status.parts)}`;
   return { id, text, isAlert: false };
 }

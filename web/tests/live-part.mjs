@@ -100,6 +100,11 @@ export function setupLiveParts() {
       rows: () => all("tr").map(({ props }) => [props.children].flat().map((cell) => textOf(cell))),
       change: (step) => act(() => step(page.app)),
       press: (label) => act(() => find(label, "onClick")({})),
+      focus: (label) => act(() => find(label, "onFocus")({})),
+      mainCopies: () =>
+        all("button")
+          .filter(({ props }) => props["data-main-copy"] !== undefined)
+          .map(nameOf),
       type: (label, value) => act(() => find(label, "onChange")({ target: { value } })),
       chooseFile: (file) =>
         act(async () => {

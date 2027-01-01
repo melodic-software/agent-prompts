@@ -6,6 +6,8 @@ export const CARD_STAGES_LIFECYCLE: readonly CardStage[] = taxonomy.cardStages.l
 
 export const CARD_STAGE_ANYTIME: CardStage = taxonomy.cardStages.anytime;
 
+export const MERGING_CARDS: ReadonlySet<string> = new Set(taxonomy.mergingCards);
+
 interface PermissionRange {
   readonly atLeast: string;
   readonly atMost: string;

@@ -17,6 +17,7 @@ import {
   normalizeLocalPrompts,
   normalizeLocalVocabs,
 } from "../src/state/storage.ts";
+import { MERGING_CARDS } from "../src/taxonomy.ts";
 import { findPrompt, makeLocalVocab, manifest } from "./support.mjs";
 
 const [CARD_A, CARD_B] = manifest.cards.map(({ slug }) => slug);
@@ -182,6 +183,33 @@ describe("what a link switches on", () => {
     }
     const { notice } = choosePlace(parse(`#/cards?sel=${CARD_A},gone,lost`), shelf);
     assert.equal(notice.text, "The link names cards that do not exist: “gone”, “lost”.");
+  });
+});
+
+describe("a card that lets an agent merge", () => {
+  const MERGING = ["autonomy-go", "unattended-run"];
+  const ONLY_MENTION_IT = ["host-resource-triage", "rescan-resume"];
+  const [FIRST] = MERGING;
+  const { title } = manifest.cards.find(({ slug }) => slug === FIRST);
+
+  test("is not switched on by a link, which opens it and says so", () => {
+    const asked = parse(`#/cards?sel=${CARD_A},${MERGING.join(",")}`);
+    assert.deepEqual(asked.switchesOn, { kind: "cards", slugs: [CARD_A] });
+    for (const hash of [`#/cards?sel=${FIRST}`, `#/cards/${CARD_A}?sel=${FIRST},gone`]) {
+      assert.equal(parse(hash).switchesOn, null);
+      const { route, notice } = choosePlace(parse(hash), shelf);
+      assert.deepEqual(route, { kind: "cards", card: FIRST });
+      assert.ok(notice.text.includes(`A link cannot switch on “${title}”`), notice.text);
+      assert.equal(notice.text.includes("“gone”"), hash.includes("gone"));
+    }
+  });
+
+  test("is known, so a new card that speaks of merging has to be sorted first", () => {
+    const speaking = manifest.cards
+      .filter(({ content }) => /\b(?:merges?|deploys?)\b/i.test(content))
+      .map(({ slug }) => slug);
+    assert.deepEqual(new Set(speaking), new Set([...MERGING, ...ONLY_MENTION_IT]));
+    assert.deepEqual([...MERGING_CARDS], MERGING);
   });
 });
 

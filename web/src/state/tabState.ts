@@ -87,7 +87,13 @@ export function loadTabRecord(saved: PersistedState): TabRecord {
   const { selectedSlug, activeProfileId, overridesOn, orgOptInEnabled } = saved;
   const fresh = { ...CLEAN_TAB, selectedSlug, activeProfileId, overridesOn, orgOptInEnabled };
   const raw = readSessionJson(TAB_KEY);
-  if (!isRecord(raw)) return fresh;
+  return isRecord(raw) ? readTabRecord(raw, fresh) : fresh;
+}
+
+export function readTabRecord(
+  raw: Readonly<Record<string, unknown>>,
+  { selectedSlug, activeProfileId, overridesOn, orgOptInEnabled }: Pick<PersistedState, TabChoice>,
+): TabRecord {
   return {
     cardSlugs: nonEmptyStringArray(raw.cardSlugs),
     tickedTerms: mapRecord(raw.tickedTerms, nonEmptyStringArray),

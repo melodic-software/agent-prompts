@@ -267,7 +267,7 @@ function AlwaysOn({
     <div className="setting">
       <span>Lists that are always on</span>
       <div>
-        <p>
+        <p className="setting-text">
           {always.length > 0
             ? resolveVocabDocs(vocab.allVocabs, always)
                 .map(({ title }) => title)

@@ -51,4 +51,33 @@ describe("the window Search", { concurrency: true }, () => {
     const before = later.locator("xpath=preceding-sibling::section[1]");
     assert.equal(await hasFocus(before.locator("[data-hit]").last()), true);
   });
+
+  test("the mark stays on its hit when a group before it changes its size", async (t) => {
+    const { page, dialog } = await openSearch(t);
+    const groups = dialog.locator(".hit-group");
+    const large = groups.filter({ has: page.locator("header button") }).first();
+    const sizeButton = large.locator("header button");
+    const rows = large.locator(".hit");
+    const marked = dialog.locator("[data-marked]");
+    const few = await rows.count();
+    const resize = async (isLarge) => {
+      await sizeButton.press("Enter");
+      await large.locator(`header button[aria-expanded="${isLarge}"]`).waitFor();
+      assert.equal((await rows.count()) > few, isLarge);
+    };
+
+    const later = large.locator("xpath=following-sibling::section[1]").locator("[data-hit]").last();
+    await later.focus();
+    const words = await later.textContent();
+    for (const isLarge of [true, false]) {
+      await resize(isLarge);
+      assert.equal(await marked.locator("[data-hit]").textContent(), words);
+    }
+
+    await resize(true);
+    await rows.last().locator("[data-hit]").focus();
+    await resize(false);
+    const first = await dialog.locator("[data-hit]").first().textContent();
+    assert.equal(await marked.locator("[data-hit]").textContent(), first);
+  });
 });
