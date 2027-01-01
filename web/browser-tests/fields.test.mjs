@@ -19,7 +19,7 @@ const readField = (field, start) =>
     for (const name of ["font", "letterSpacing", "tabSize", "overflowWrap", "wordBreak"]) {
       mirror.style[name] = style[name];
     }
-    const sides = parseFloat(style.paddingLeft) + parseFloat(style.paddingRight);
+    const sides = Number.parseFloat(style.paddingLeft) + Number.parseFloat(style.paddingRight);
     Object.assign(mirror.style, {
       position: "absolute",
       whiteSpace: "pre-wrap",

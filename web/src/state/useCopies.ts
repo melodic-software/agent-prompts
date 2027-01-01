@@ -179,16 +179,7 @@ export function useCopies(options: Options) {
       texts.add(built.text);
       const { parts, text } = built;
       const sentence = describeParts(parts);
-      return [
-        {
-          id,
-          at,
-          parts,
-          sentence,
-          short: describeParts(parts, true),
-          text,
-        },
-      ];
+      return [{ id, at, parts, sentence, short: describeParts(parts, true), text }];
     });
   }, [entries, library]);
 
