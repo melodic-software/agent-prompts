@@ -18,7 +18,7 @@ Run when operating a local session as a thin human-in-the-loop orchestrator acro
 
 ## Invocation Parity and Transport
 
-- **Cross-harness parity:** Use whichever delegation surface the active harness exposes (MCP server, delegation CLI shim, or repo preflight dispatch CLI) with identical contracts. Separate transient capacity refusals from permanent policy refusals: when a concurrency cap or API reserve is reached, wait event-driven on the returned active run IDs or retry-after timestamp and retry rather than falling back to local work; on permanent policy refusals or missing tools, report the refusal verbatim and do not dispatch, continuing locally only with work independently authorized there without widening permissions or working around the refusal.
+- **Cross-harness parity:** Use whichever delegation surface the active harness exposes (MCP server or delegation CLI shim) with identical contracts. Separate transient capacity refusals from permanent policy refusals: when a concurrency cap or API reserve is reached, wait event-driven on the returned active run IDs or retry-after timestamp and retry rather than falling back to local work; on permanent policy refusals or missing tools, report the refusal verbatim and do not dispatch, continuing locally only with work independently authorized there without widening permissions or working around the refusal.
 - **Event-driven fallback:** Prefer a local SSE event console when reachable; degrade transparently to native remote-host event streams and artifact APIs when unreachable without masking HTTP 4xx/5xx validation errors or replaying ambiguous mutating requests.
 
 ## Orchestration Loop
