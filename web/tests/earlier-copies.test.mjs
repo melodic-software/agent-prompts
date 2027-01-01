@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 import { afterEach, beforeEach, describe, test } from "node:test";
 
 import { catchCopies } from "./copies.mjs";
+import { act } from "./hook-harness.mjs";
 import { setupLiveParts } from "./live-part.mjs";
 import { manifest } from "./support.mjs";
 
@@ -36,6 +37,32 @@ describe("the earlier copies in the window Search", () => {
     assert.deepEqual(page.names("li"), before);
     assert.deepEqual(buttons(page), ["Remove all"]);
     assert.equal(said(page), `Undone: ${REMOVED}`);
+  });
+
+  test("keep the mark on the same copy when it moves to the front", async (t) => {
+    t.mock.timers.enable({ apis: ["Date"], now: new Date(2026, 11, 30, 14, 2) });
+    const page = await openWithCopies(t);
+    const [, second] = page.names("li");
+    await page.focus(second);
+    const [marked] = page.mainCopies();
+    await page.press(marked);
+    assert.equal(page.names("li")[0], second);
+    assert.deepEqual(page.mainCopies(), [marked]);
+  });
+
+  test("name their day as soon as somebody comes back on another one", async (t) => {
+    t.mock.timers.enable({ apis: ["Date"], now: new Date(2026, 11, 30, 14, 2) });
+    const page = await openWithCopies(t);
+    const status = () => page.app.describeStatus(null).text;
+    assert.ok(page.names("li").every((name) => name.includes("14:02")));
+    assert.ok(page.names("li").every((name) => !name.includes("30 Dec")));
+    assert.match(status(), /^Copied 14:02/);
+    t.mock.timers.tick(24 * 60 * 60 * 1000);
+    await act(() => fakes.document.dispatchEvent(new Event("visibilitychange")));
+    assert.ok(page.names("li").every((name) => name.includes("30 Dec 14:02")));
+    assert.match(status(), /^Copied 30 Dec 14:02/);
+    await page.change(({ cards }) => cards.setTemporaryRules("- one"));
+    assert.match(status(), /30 Dec 14:02/);
   });
 
   test("keep their Undo beside a newer copy", async (t) => {

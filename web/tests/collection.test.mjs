@@ -446,6 +446,8 @@ describe("a view that is written down", () => {
     assert.equal(formatView(lists, groupBy(DEFAULT_VIEW, "domain")), "");
     assert.equal(formatView(lists, groupBy(DEFAULT_VIEW, "none")), "group=none");
     assert.deepEqual(readView(lists, "sort=x&group=x&page=-1&domain=,,&other=1"), DEFAULT_VIEW);
+    assert.deepEqual(readView(lists, "sort=match"), DEFAULT_VIEW);
+    assert.equal(readView(lists, "find=usability&sort=match").order, "match");
   });
 });
 

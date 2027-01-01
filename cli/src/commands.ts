@@ -255,12 +255,12 @@ export function executeComposeCommand(
   const item = resolvePromptItem(manifest, cmd.slug);
   const assemble = (asked: ComposeCommand) => assembleCopy(manifest, item, asked);
   const copy = assemble(cmd);
-  const hasAddresses = copy.effective.outputMode === "compact";
-  if (hasAddresses && cmd.refPin === "sha") requireCommit(manifest);
+  if (cmd.refPin === "sha") requireCommit(manifest);
   rejectOptionsWithoutEffect(
     { item, adapters: Object.keys(manifest.adapters), hasCommit: hasCommit(manifest), assemble },
     cmd,
   );
+  const hasAddresses = copy.effective.outputMode === "compact";
   if (hasAddresses) warnIfPlaceholderRepo(manifest, warn, `${FLAGS.MODE} inline`);
   return formatComposeOutput(item, copy, cmd.json);
 }

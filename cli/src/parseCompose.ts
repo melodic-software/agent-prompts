@@ -22,7 +22,6 @@ import {
   rejectInlineValue,
   type SharedOptionsState,
   splitOptionToken,
-  startCursor,
   type TokenCursor,
   tryApplySharedOption,
 } from "./parseTokens.ts";
@@ -213,15 +212,14 @@ function applyComposeOption(
 }
 
 export function parseComposeArgs(
-  argv: readonly string[],
+  cursor: TokenCursor,
   initialShared: SharedOptionsState,
 ): ComposeCommand | { readonly command: "help"; readonly topic: "compose" } {
   const state = createInitialComposeState(initialShared);
   const positionals: string[] = [];
-  const cursor = startCursor(argv);
 
-  for (; cursor.index < argv.length; cursor.index += 1) {
-    const token = argv[cursor.index] ?? "";
+  for (; cursor.index < cursor.argv.length; cursor.index += 1) {
+    const token = cursor.argv[cursor.index] ?? "";
     const { flag, inlineValue } = splitOptionToken(token);
     if (isHelpFlag(flag)) return { command: "help", topic: "compose" };
     if (token.startsWith("-")) {

@@ -31,11 +31,15 @@ export function outlineOf(content: string, title: string): Outline {
       ? [{ id: node.id, title: plainText(node.children), level: node.level }]
       : [],
   );
-  const sections: (Heading & { readonly inside: Heading[] })[] = [];
+  const sections: Section[] = [];
+  let insideLast: Heading[] | null = null;
   for (const { id, title: name, level } of headings) {
-    const parent = level === 3 ? sections.at(-1) : undefined;
-    if (parent) parent.inside.push({ id, title: name });
-    else if (level === 2 || level === 3) sections.push({ id, title: name, inside: [] });
+    if (level === 3 && insideLast) insideLast.push({ id, title: name });
+    else if (level === 2 || level === 3) {
+      const inside: Heading[] = [];
+      sections.push({ id, title: name, inside });
+      if (level === 2) insideLast = inside;
+    }
   }
   const [first] = nodes;
   const repeatsTitle =

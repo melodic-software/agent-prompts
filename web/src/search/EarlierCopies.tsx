@@ -2,6 +2,7 @@ import { describePart, describeParts } from "../domain/copyParts.ts";
 import { useApp } from "../frame/AppContext.tsx";
 import { changeAndFocus } from "../frame/focus.ts";
 import { Icon } from "../look/Icon.tsx";
+import { describeMoment } from "../state/clock.ts";
 import { HitGroup } from "./HitGroup.tsx";
 
 const SHOWN = 8;
@@ -10,8 +11,8 @@ const FIRST_COPY = ".search-results [data-hit]";
 const FIELD = ".search-field input";
 
 interface EarlierCopiesProps {
-  readonly marked: number;
-  readonly onMark: (at: number) => void;
+  readonly marked: string | undefined;
+  readonly onMark: (id: string) => void;
 }
 
 function EarlierTools() {
@@ -45,16 +46,18 @@ export function EarlierCopies({ marked, onMark }: EarlierCopiesProps) {
   const { recent, takeAgain } = useApp().copies;
   return (
     <HitGroup look={{ hue: "gray", icon: "copy" }} title="Earlier copies" tools={<EarlierTools />}>
-      {recent.slice(0, SHOWN).map(({ id, when, parts }, place) => {
+      {recent.slice(0, SHOWN).map(({ id, at, parts }) => {
         const [first, ...others] = parts;
         const name = first ? describePart(first) : "";
+        const when = describeMoment(at);
+        const isMarked = id === marked;
         return (
           <li
             key={id}
             className="hit"
-            data-marked={place === marked || undefined}
-            onPointerMove={() => onMark(place)}
-            onFocus={() => onMark(place)}
+            data-marked={isMarked || undefined}
+            onPointerMove={() => onMark(id)}
+            onFocus={() => onMark(id)}
           >
             <span className="hit-words">
               <span className="hit-sign">
@@ -68,7 +71,7 @@ export function EarlierCopies({ marked, onMark }: EarlierCopiesProps) {
               type="button"
               className="copy-button"
               data-hit=""
-              data-main-copy={place === marked ? "" : undefined}
+              data-main-copy={isMarked ? "" : undefined}
               aria-label={`Copy ${name} of ${when} again`}
               onClick={() => takeAgain(id)}
             >

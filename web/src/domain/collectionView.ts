@@ -99,10 +99,12 @@ export function readView(description: Description, written: string): CollectionV
   const filters = description.filters
     .map(({ id }) => [id, readValues(params.get(id))] as const)
     .filter(([, values]) => values.length > 0);
+  const query = params.get("find")?.trim() ?? "";
+  const orders = description.orders.map(({ id }) => id);
   return {
-    query: params.get("find")?.trim() ?? "",
+    query,
     filters: Object.fromEntries(filters),
-    order: oneOf([BEST_MATCH, ...description.orders.map(({ id }) => id)], params.get("sort")),
+    order: oneOf(isSearching({ query }) ? [BEST_MATCH, ...orders] : orders, params.get("sort")),
     group: oneOf([NO_GROUP, ...description.groups.map(({ id }) => id)], params.get("group")),
     page: readPage(params.get("page")),
   };

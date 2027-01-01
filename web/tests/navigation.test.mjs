@@ -159,6 +159,16 @@ describe("navigation", () => {
       assert.deepEqual((await reloadTab()).current.lists.on, [LIST_B.slug]);
     });
 
+    test("a card that lets an agent merge is opened, and the person switches it on", async () => {
+      const card = "autonomy-go";
+      const tab = await openTab(`#/cards?sel=${card}`);
+      assert.deepEqual(tab.current.cards.selectedSlugs, []);
+      assert.deepEqual(tab.current.route, { kind: "cards", card });
+      assert.match(tab.current.placeNotice.text, /^A link cannot switch on “/);
+      await act(() => tab.current.cards.toggleSelect(card));
+      assert.deepEqual(tab.current.cards.selectedSlugs, [card]);
+    });
+
     test("an address without switches changes none", async () => {
       const tab = await openTab();
       await act(() => tab.current.cards.toggleSelect(CARD_A));
@@ -270,6 +280,15 @@ describe("navigation", () => {
       `${base}#/guides/${manifest.guides[0].slug}`,
     ]);
     assert.equal(saidBy(tab), "Copied the link");
+  });
+
+  test("a link to the cards says that a card that may merge stays off", async (t) => {
+    const copied = catchCopies(t, fakes);
+    const tab = await openTab();
+    await act(() => tab.current.cards.toggleSelect("autonomy-go"));
+    await act(() => tab.current.copyLink({ kind: "cards" }));
+    assert.deepEqual(copied, ["https://example.test/agent-prompts/#/cards?sel=autonomy-go"]);
+    assert.equal(saidBy(tab), "Copied the link, without: 1 card");
   });
 
   test("a link never names a thing that only this browser has", async (t) => {

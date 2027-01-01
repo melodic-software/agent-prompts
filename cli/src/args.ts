@@ -86,13 +86,12 @@ function parseHelpArgs(argv: readonly string[]): HelpCommand {
   return { command: "help", topic };
 }
 
-function parseListArgs(argv: readonly string[], initialShared: SharedOptionsState): ParsedCommand {
+function parseListArgs(cursor: TokenCursor, initialShared: SharedOptionsState): ParsedCommand {
   const shared: SharedOptionsState = { ...initialShared };
   const positionals: string[] = [];
-  const cursor = startCursor(argv);
 
-  for (; cursor.index < argv.length; cursor.index += 1) {
-    const token = argv[cursor.index] ?? "";
+  for (; cursor.index < cursor.argv.length; cursor.index += 1) {
+    const token = cursor.argv[cursor.index] ?? "";
     const { flag, inlineValue } = splitOptionToken(token);
     if (isHelpFlag(flag)) return { command: "help", topic: "list" };
     if (tryApplySharedOption(shared, cursor, flag, inlineValue)) continue;
@@ -112,15 +111,11 @@ function parseListArgs(argv: readonly string[], initialShared: SharedOptionsStat
   return { command: "list", kind: rawKind, ...shared };
 }
 
-function parseCatalogArgs(
-  argv: readonly string[],
-  initialShared: SharedOptionsState,
-): ParsedCommand {
+function parseCatalogArgs(cursor: TokenCursor, initialShared: SharedOptionsState): ParsedCommand {
   const shared: SharedOptionsState = { ...initialShared };
-  const cursor = startCursor(argv);
 
-  for (; cursor.index < argv.length; cursor.index += 1) {
-    const token = argv[cursor.index] ?? "";
+  for (; cursor.index < cursor.argv.length; cursor.index += 1) {
+    const token = cursor.argv[cursor.index] ?? "";
     const { flag, inlineValue } = splitOptionToken(token);
     if (isHelpFlag(flag)) return { command: "help", topic: "catalog" };
     if (tryApplySharedOption(shared, cursor, flag, inlineValue)) continue;
@@ -129,13 +124,12 @@ function parseCatalogArgs(
   return { command: "catalog", ...shared };
 }
 
-function parseCardArgs(argv: readonly string[], initialShared: SharedOptionsState): ParsedCommand {
+function parseCardArgs(cursor: TokenCursor, initialShared: SharedOptionsState): ParsedCommand {
   const shared: SharedOptionsState = { ...initialShared };
   const slugs: string[] = [];
-  const cursor = startCursor(argv);
 
-  for (; cursor.index < argv.length; cursor.index += 1) {
-    const token = argv[cursor.index] ?? "";
+  for (; cursor.index < cursor.argv.length; cursor.index += 1) {
+    const token = cursor.argv[cursor.index] ?? "";
     const { flag, inlineValue } = splitOptionToken(token);
     if (isHelpFlag(flag)) return { command: "help", topic: "card" };
     if (tryApplySharedOption(shared, cursor, flag, inlineValue)) continue;
@@ -208,7 +202,7 @@ function rejectOptionsWithoutEffect(state: MutableVocabState): void {
   }
 }
 
-function parseVocabArgs(argv: readonly string[], initialShared: SharedOptionsState): ParsedCommand {
+function parseVocabArgs(cursor: TokenCursor, initialShared: SharedOptionsState): ParsedCommand {
   const state: MutableVocabState = {
     format: DEFAULT_VOCAB_FORMAT,
     purpose: null,
@@ -217,10 +211,9 @@ function parseVocabArgs(argv: readonly string[], initialShared: SharedOptionsSta
     ...initialShared,
   };
   const slugs: string[] = [];
-  const cursor = startCursor(argv);
 
-  for (; cursor.index < argv.length; cursor.index += 1) {
-    const token = argv[cursor.index] ?? "";
+  for (; cursor.index < cursor.argv.length; cursor.index += 1) {
+    const token = cursor.argv[cursor.index] ?? "";
     const { flag, inlineValue } = splitOptionToken(token);
     if (isHelpFlag(flag)) return { command: "help", topic: "vocab" };
     if (applyVocabOption(state, cursor, flag, inlineValue)) continue;
@@ -255,20 +248,20 @@ export function parseCliArgs(argv: readonly string[]): ParsedCommand {
     if (!isCommandName(token)) {
       throw usageError(`Unknown command "${token}". Expected one of: ${COMMAND_NAMES.join(", ")}.`);
     }
-    const rest = argv.slice(cursor.index + 1);
+    cursor.index += 1;
     switch (token) {
       case "help":
-        return parseHelpArgs(rest);
+        return parseHelpArgs(argv.slice(cursor.index));
       case "list":
-        return parseListArgs(rest, shared);
+        return parseListArgs(cursor, shared);
       case "catalog":
-        return parseCatalogArgs(rest, shared);
+        return parseCatalogArgs(cursor, shared);
       case "compose":
-        return parseComposeArgs(rest, shared);
+        return parseComposeArgs(cursor, shared);
       case "card":
-        return parseCardArgs(rest, shared);
+        return parseCardArgs(cursor, shared);
       case "vocab":
-        return parseVocabArgs(rest, shared);
+        return parseVocabArgs(cursor, shared);
     }
   }
 

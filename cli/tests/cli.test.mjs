@@ -331,6 +331,13 @@ describe("agent-prompts CLI validation and exit codes", () => {
       ["unknown-cmd"],
       ["--unknown-global"],
       ["--repo", "", "list"],
+      ["--repo", "a", "--repo", "b", "list"],
+      ["list", "--repo", "a", "--repo", "b"],
+      ["--repo", "a", "list", "--repo", "b"],
+      ["--repo", "a", "catalog", "--repo", "b"],
+      ["--repo", "a", "compose", "--repo=b"],
+      ["--repo=a", "card", "align-first", "--repo", "b"],
+      ["--repo", "a", "vocab", "usability", "--repo", "b"],
       ["help", "nope"],
       ["help", "list", "extra"],
       ["list", "unknown-kind"],
@@ -567,17 +574,20 @@ describe("agent-prompts CLI validation and exit codes", () => {
     assert.equal(catalogRes.code, EXIT_OK);
     assert.match(catalogRes.stderr, /owner\/agent-prompts/);
 
+    const runWithoutCommit = (argv) =>
+      runCli(argv, { loadCatalog: () => ({ ...sharedManifest, headSha: "main" }) });
     for (const argv of [
       ["catalog"],
       ["compose", "--ref", "sha"],
+      ["compose", "--mode", "inline", "--ref", "sha"],
+      ["compose", "--mode", "task-only", "--ref", "sha"],
       ["vocab", vocabSlug, "--format", "urls", "--ref", "sha"],
     ]) {
-      const unpinned = runCli(argv, {
-        loadCatalog: () => ({ ...sharedManifest, headSha: "main" }),
-      });
+      const unpinned = runWithoutCommit(argv);
       assert.notEqual(unpinned.code, EXIT_OK);
       assert.match(unpinned.stderr, /no Git commit/);
     }
+    assert.equal(runWithoutCommit(["compose", "--ref", "main"]).stderr, "");
 
     const bullet = runCli(["compose", "--task", "- fix the parser"]);
     assert.equal(bullet.code, EXIT_OK);

@@ -3,6 +3,7 @@
     "lifecycle": ["0 Discover", "1 Prototype", "2 Design", "3 Implement", "4 Verify", "5 Deliver"],
     "anytime": "Anytime"
   },
+  "mergingCards": ["autonomy-go", "unattended-run"],
   "vocabFamilies": [
     {
       "slug": "product-experience",

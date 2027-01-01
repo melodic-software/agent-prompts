@@ -15,6 +15,9 @@ export interface GroupedHits {
   readonly total: number;
 }
 
+export const keyOfHit = ({ item: { kind, id, section } }: SearchHit): string =>
+  [kind, id, section?.id].join(" ");
+
 function groupNearest(index: SearchIndex, query: string): readonly KindOfHits[] {
   const nearest = findNearest(index, query, SEARCH_KINDS);
   return [...new Set(nearest.map(({ item }) => item.kind))].map((kind) => {

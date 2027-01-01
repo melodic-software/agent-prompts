@@ -6,6 +6,7 @@ import { act, setupApp } from "./hook-harness.mjs";
 import { manifest } from "./support.mjs";
 
 const STATE_KEY = "agent_prompts_state_v1";
+const UNDO_KEY = "agent_prompts_undo_v1";
 const [FIRST] = manifest.vocabularies.map((doc) => doc.slug);
 const [CARD_A, CARD_B] = manifest.cards.map((card) => card.slug);
 const TASK = "drain-repository-backlog";
@@ -409,6 +410,32 @@ describe("keeping work", () => {
       assert.equal(late.current.sessionOverrides.harness, "codex");
       assert.match(late.current.describeStatus(null).text, /^After the reload: .* again$/);
       assert.equal(late.current.paramValues["review-code"]?.DELIVERY_MODE, undefined);
+    });
+
+    test("steps of Undo that cannot be read are left out, and the others still work", async () => {
+      const a = await openTab();
+      await act(() => a.current.cards.toggleSelect(CARD_A));
+      const { steps } = JSON.parse(fakes.sessionStorage.getItem(UNDO_KEY));
+      const [step] = steps;
+      const broken = [
+        null,
+        "step",
+        { ...step, id: "1" },
+        { ...step, label: 5 },
+        { ...step, before: null },
+        { ...step, after: undefined },
+      ];
+      const odd = { promptSettings: [], paramValues: { [TASK]: null }, cardSlugs: 5, other: 1 };
+      const kept = [...broken, { ...step, before: odd, after: odd }, step];
+      fakes.sessionStorage.setItem(UNDO_KEY, JSON.stringify({ steps: kept, offered: true }));
+      const b = await reloadTab();
+      assert.deepEqual(b.current.cards.selectedSlugs, [CARD_A]);
+      await act(() => b.current.undoLastStep());
+      assert.deepEqual(b.current.cards.selectedSlugs, []);
+      await act(() => b.current.undoLastStep());
+      assert.deepEqual(b.current.cards.selectedSlugs, []);
+      const left = JSON.parse(fakes.sessionStorage.getItem(UNDO_KEY)).steps;
+      assert.deepEqual(left, []);
     });
 
     test("another profile says which settings it ends; the same one ends nothing", async () => {

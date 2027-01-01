@@ -18,7 +18,7 @@ import { Icon } from "../look/Icon.tsx";
 import { KIND } from "../look/look.ts";
 import { isComposingEvent } from "../state/useAppShortcuts.ts";
 import { EarlierCopies } from "./EarlierCopies.tsx";
-import { type GroupedHits, groupHits } from "./groupHits.ts";
+import { type GroupedHits, groupHits, keyOfHit } from "./groupHits.ts";
 import { HitGroup } from "./HitGroup.tsx";
 import { KIND_SIGNS } from "./hitLooks.ts";
 import { SearchHit } from "./SearchHit.tsx";
@@ -56,6 +56,7 @@ function useIndex(): SearchIndex {
   );
 }
 
+const PASTED = "pasted";
 const LIST_MARK = /[,;]/;
 
 function usePastedLists(query: string) {
@@ -139,17 +140,14 @@ function describeResult({ total, groups }: GroupedHits): string {
 interface ResultsProps {
   readonly found: GroupedHits;
   readonly query: string;
-  readonly marked: number;
+  readonly marked: string | undefined;
   readonly open: readonly SearchKind[];
-  readonly onMark: (at: number) => void;
+  readonly onMark: (key: string) => void;
   readonly onOpen: (open: readonly SearchKind[]) => void;
 }
 
 function Results({ found, query, marked, open, onMark, onOpen }: ResultsProps) {
-  let before = 0;
   return found.groups.map(({ kind, hits, total }) => {
-    const start = before;
-    before += hits.length;
     const { look, title } = KIND_SIGNS[kind];
     const isOpen = open.includes(kind);
     return (
@@ -172,15 +170,18 @@ function Results({ found, query, marked, open, onMark, onOpen }: ResultsProps) {
           ) : null
         }
       >
-        {hits.map((hit, at) => (
-          <SearchHit
-            key={[hit.item.id, hit.item.section?.id].join(" ")}
-            hit={hit}
-            query={query}
-            isMarked={start + at === marked}
-            onMark={() => onMark(start + at)}
-          />
-        ))}
+        {hits.map((hit) => {
+          const key = keyOfHit(hit);
+          return (
+            <SearchHit
+              key={key}
+              hit={hit}
+              query={query}
+              isMarked={key === marked}
+              onMark={() => onMark(key)}
+            />
+          );
+        })}
       </HitGroup>
     );
   });
@@ -210,7 +211,7 @@ export function SearchWindow({ query: asked = "" }: { readonly query?: string | 
   const { closeWindow, copies, announcement } = useApp();
   const [query, setQuery] = useState(asked);
   const [open, setOpen] = useState<readonly SearchKind[]>([]);
-  const [marked, setMarked] = useState(0);
+  const [chosen, setChosen] = useState<string | null>(null);
   const [heard, setHeard] = useState(announcement.id);
   const box = useRef<HTMLDivElement>(null);
   const isWide = useMediaQuery(WIDE);
@@ -218,12 +219,16 @@ export function SearchWindow({ query: asked = "" }: { readonly query?: string | 
   const typed = query.trim();
   const found = useMemo(() => groupHits(index, typed, open), [index, typed, open]);
   const pasted = usePastedLists(query);
-  const firstHit = pasted ? 1 : 0;
-  const previewed = useDeferredValue(found.groups.flatMap(({ hits }) => hits)[marked - firstHit]);
+  const hits = found.groups.flatMap((group) => group.hits);
+  const shown = typed
+    ? [...(pasted ? [PASTED] : []), ...hits.map(keyOfHit)]
+    : copies.recent.map(({ id }) => id);
+  const marked = shown.find((key) => key === chosen) ?? shown[0];
+  const previewed = useDeferredValue(hits.find((hit) => keyOfHit(hit) === marked));
   const type = (next: string) => {
     setQuery(next);
     setOpen([]);
-    setMarked(0);
+    setChosen(null);
     setHeard(announcement.id);
   };
 
@@ -257,19 +262,23 @@ export function SearchWindow({ query: asked = "" }: { readonly query?: string | 
         <div className="search-columns">
           <div className="search-results">
             {pasted ? (
-              <PastedLists pasted={pasted} isMarked={marked === 0} onMark={() => setMarked(0)} />
+              <PastedLists
+                pasted={pasted}
+                isMarked={marked === PASTED}
+                onMark={() => setChosen(PASTED)}
+              />
             ) : null}
             {typed ? (
               <Results
                 found={found}
                 query={typed}
-                marked={marked - firstHit}
+                marked={marked}
                 open={open}
-                onMark={(at) => setMarked(at + firstHit)}
+                onMark={setChosen}
                 onOpen={setOpen}
               />
             ) : copies.recent.length > 0 || copies.canRestore ? (
-              <EarlierCopies marked={marked} onMark={setMarked} />
+              <EarlierCopies marked={marked} onMark={setChosen} />
             ) : null}
           </div>
           {isWide && typed && previewed ? <SearchPreview hit={previewed} /> : null}

@@ -3,8 +3,9 @@ import { beforeEach, describe, test } from "node:test";
 
 import { catchCopies } from "./copies.mjs";
 import { act, setupApp } from "./hook-harness.mjs";
-import { manifest } from "./support.mjs";
+import { findPrompt, manifest } from "./support.mjs";
 
+const STATE_KEY = "agent_prompts_state_v1";
 const PREFS_KEY = "agent_prompts_prefs_v1";
 const COPIES_KEY = "agent_prompts_copies_v1";
 const BACKUP_KEY = "agent_prompts_backup_v1";
@@ -102,5 +103,39 @@ describe("small things kept in this browser", () => {
     fakes.localStorage.setItem(BACKUP_KEY, JSON.stringify({ at: 5000, fingerprint: "1:1" }));
     await tellTabs(BACKUP_KEY);
     assert.equal(tab.current.lastBackup.at, 5000);
+  });
+});
+
+describe("the retired setting for Simplified Technical English", () => {
+  const { fakes, openTab, reloadTab } = setupApp(manifest);
+  beforeEach(() => fakes.localStorage.clear());
+  const VOICE = findPrompt("apply-simplified-technical-english").verbatimMd.trim();
+  const custom = { id: "custom-1", name: "Mine", body: "- Use tabs.\n", voiceSteOn: true };
+  const profiles = {
+    universalProfile: { voiceSteOn: true },
+    customProfiles: [custom, { ...custom, id: "custom-2", voiceSteOn: false }],
+  };
+  const bodiesOf = ({ universalProfile, customProfiles }) =>
+    [universalProfile, ...customProfiles].map(({ body }) => body);
+  const EXPECTED = [VOICE, `- Use tabs.\n\n${VOICE}`, custom.body];
+
+  test("stays as rules of each profile that had it on, once, and goes into the copy", async (t) => {
+    const copied = catchCopies(t, fakes);
+    fakes.localStorage.setItem(STATE_KEY, JSON.stringify(profiles));
+    const tab = await openTab();
+    assert.deepEqual(bodiesOf(tab.current), EXPECTED);
+    await act(() => tab.current.copies.copy({ from: "prompt-list", slug: ONE }));
+    assert.ok(copied[0].includes(VOICE));
+
+    await act(() => tab.current.togglePin(ONE));
+    const stored = fakes.localStorage.getItem(STATE_KEY);
+    assert.doesNotMatch(stored, /voiceSteOn/);
+    assert.deepEqual(bodiesOf((await reloadTab()).current), EXPECTED);
+  });
+
+  test("comes back from a backup in the same way", async () => {
+    const { parseBackup } = await import("../src/state/backup.ts");
+    const backup = parseBackup(JSON.stringify({ version: 1, ...profiles }));
+    assert.deepEqual(bodiesOf(backup), EXPECTED);
   });
 });
