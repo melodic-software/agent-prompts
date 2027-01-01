@@ -7,6 +7,8 @@ Names of people, organizations, and projects cannot be detected reliably:
 list them in --deny-file and review the output before sharing it.
 """
 
+from __future__ import annotations
+
 import argparse
 import json
 import re
