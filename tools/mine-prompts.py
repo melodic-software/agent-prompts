@@ -12,7 +12,9 @@ import json
 import re
 import sys
 from collections import Counter
+from collections.abc import Collection, Iterable, Iterator, Sequence
 from pathlib import Path
+from typing import Any
 
 SCREENS = (
     Path(__file__).resolve().parent.parent / "scripts" / "lib" / "check-isolation.sh"
@@ -40,7 +42,7 @@ PATTERNS = (
 )
 
 
-def screen_patterns(screens=SCREENS):
+def screen_patterns(screens: Path = SCREENS) -> tuple[tuple[str, str], ...]:
     source = screens.read_text(encoding="utf-8")
     model = re.search(r"^readonly MODEL_TOKENS_RE='(.+)'$", source, re.MULTILINE)
     block = re.search(
@@ -55,7 +57,11 @@ def screen_patterns(screens=SCREENS):
     )
 
 
-def deidentify(text, deny_terms=(), screens=None):
+def deidentify(
+    text: str,
+    deny_terms: Iterable[str] = (),
+    screens: Iterable[tuple[str, str]] | None = None,
+) -> str:
     for term in sorted(deny_terms, key=len, reverse=True):
         text = re.sub(re.escape(term), "<private>", text, flags=re.IGNORECASE)
     for pattern, placeholder in PATTERNS:
@@ -65,7 +71,7 @@ def deidentify(text, deny_terms=(), screens=None):
     return text.strip()
 
 
-def content_text(content):
+def content_text(content: Any) -> str:
     if isinstance(content, str):
         return content
     if isinstance(content, list):
@@ -79,11 +85,11 @@ def content_text(content):
     return ""
 
 
-def message_text(message):
+def message_text(message: dict[str, Any]) -> str:
     return content_text(message.get("content")) or content_text(message.get("text"))
 
 
-def user_text(record):
+def user_text(record: Any) -> str:
     if not isinstance(record, dict) or record.get("isMeta") or record.get("synthetic"):
         return ""
     attachment = record.get("attachment")
@@ -104,7 +110,7 @@ def user_text(record):
     return ""
 
 
-def prompts_in(path):
+def prompts_in(path: Path) -> Iterator[str]:
     raw = path.read_text(encoding="utf-8", errors="replace")
     if path.suffix != ".jsonl":
         yield from re.split(r"\n\s*\n", raw)
@@ -116,7 +122,9 @@ def prompts_in(path):
             print("skipped an unparsable transcript line", file=sys.stderr)
 
 
-def mine(paths, deny_terms=()):
+def mine(
+    paths: Iterable[Path], deny_terms: Collection[str] = ()
+) -> list[dict[str, str | int]]:
     screens = screen_patterns()
     counts = Counter()
     for path in paths:
@@ -127,7 +135,7 @@ def mine(paths, deny_terms=()):
     return [{"text": text, "count": count} for text, count in counts.most_common()]
 
 
-def main(argv=None):
+def main(argv: Sequence[str] | None = None) -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("transcripts", nargs="+", type=Path)
     parser.add_argument("--deny-file", type=Path, help="one private term per line")
