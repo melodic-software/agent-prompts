@@ -18,13 +18,14 @@ const exists = (file) =>
     () => false,
   );
 
-async function servePage(cleanUp) {
+async function servePage(cleanUp, { env = {}, plugins = [] } = {}) {
   const outDir = await fs.mkdtemp(path.join(os.tmpdir(), "prompt-page-"));
   cleanUp.defer(() => fs.rm(outDir, { recursive: true, force: true }));
-  process.env.VITE_BASE_PATH = BASE_PATH;
+  Object.assign(process.env, env, { VITE_BASE_PATH: BASE_PATH });
   const shared = {
     root: path.resolve(import.meta.dirname, ".."),
     logLevel: "error",
+    plugins,
     build: { outDir, emptyOutDir: true },
   };
   await build(shared);
@@ -47,13 +48,21 @@ export const follow = (page, route) =>
     location.hash = address;
   }, href(route));
 
-export function setupBrowser() {
+export async function pressCopy(page, name) {
+  await page.evaluate(() => navigator.clipboard.writeText(""));
+  await page.getByRole("button", { name, exact: true }).click();
+  await page.waitForFunction(async () => (await navigator.clipboard.readText()) !== "");
+  return page.evaluate(() => navigator.clipboard.readText());
+}
+
+export function setupBrowser(changes) {
   const cleanUp = new AsyncDisposableStack();
   let pageUrl;
   let browser;
 
   before(async () => {
-    pageUrl = PAGE_URL?.replace(/\/?$/, "/") ?? (await servePage(cleanUp));
+    const givenUrl = changes ? undefined : PAGE_URL;
+    pageUrl = givenUrl?.replace(/\/?$/, "/") ?? (await servePage(cleanUp, changes));
     browser = await launchBrowser(cleanUp);
   });
   after(() => cleanUp.disposeAsync());

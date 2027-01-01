@@ -4,19 +4,12 @@ import { describe, test } from "node:test";
 import { GENERAL_SLUG } from "../src/domain/sources.ts";
 import { parseVocabSections } from "../src/domain/vocabSections.ts";
 import { manifest } from "../tests/support.mjs";
-import { follow, setupBrowser, titleOf } from "./browser.mjs";
+import { follow, pressCopy, setupBrowser, titleOf } from "./browser.mjs";
 
 const [card] = manifest.cards;
 const [list] = manifest.vocabularies;
 const taskPrompt = manifest.prompts.find(({ kind }) => kind === "task");
 const TASK = "Look at the folder docs only.";
-
-async function pressCopy(page, name) {
-  await page.evaluate(() => navigator.clipboard.writeText(""));
-  await page.getByRole("button", { name, exact: true }).click();
-  await page.waitForFunction(async () => (await navigator.clipboard.readText()) !== "");
-  return page.evaluate(() => navigator.clipboard.readText());
-}
 
 const { open } = setupBrowser();
 
