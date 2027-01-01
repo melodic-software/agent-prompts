@@ -42,7 +42,7 @@
 - In-between check / douga check (finished in-betweens follow the keys and the design, and can be colored)
 - Compositing in anime / satsuei (joins drawings, backgrounds, and 3D, and adds light effects; the word also means photography)
 - Bank / stock animation (finished animation kept for use again in later scenes or episodes)
-- Sakuga (Japanese for drawing the animation; fans abroad mean especially impressive passages, so say what is impressive)
+- Sakuga: drawing the animation vs. especially impressive passages (the Japanese sense vs. that of fans abroad, so say what is impressive)
 
 ## Computer Animation Reviews
 

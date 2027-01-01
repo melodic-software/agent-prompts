@@ -38,7 +38,7 @@
 - Onboarding / FTUE (first-time user experience)
 - Teach by doing / invisible tutorial (the level itself teaches, and most players do not take it for a lesson)
 - Scaffolding and progressive mechanic disclosure
-- Campaign (tabletop multi-session arc for one group; video-game usage varies widely, so state which sense is meant)
+- Campaign: tabletop story arc over many sessions vs. video-game usage (the arc is for one group; video games differ widely, so state which sense is meant)
 
 ## Strategic Dynamics
 

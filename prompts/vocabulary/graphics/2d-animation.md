@@ -22,7 +22,7 @@
 - Pencil mileage (the number of lines in a design; all are redrawn in every new drawing, so each line that is not needed adds work throughout)
 - Silhouette-first rough-pass blocking before cleanup and ink
 - Clean-up line-weight consistency and cel color-fill separation
-- Extreme (the drawing where a movement reaches its farthest point; many call any key pose that, so ask which is meant)
+- Extreme: farthest point of a movement vs. any key pose (strictly the drawing at that point, but many use the wider sense, so ask which is meant)
 - Mixed ones and twos / frame-rate modulation (ones, twos, threes, and holds inside one motion; the second name is a critic's)
 - Apparent motion (the brain sees movement in a row of still pictures; "persistence of vision" is the popular but disproved explanation)
 - Flicker fusion threshold (light flashing faster than about 50 to 60 times a second, more if bright, looks steady; swapping two pictures each frame at 60 fps gives 30)

@@ -13,7 +13,7 @@
 
 - Fitting (costume, wig, or makeup is tried on the performer before filming)
 - Camera test (costume, hair, or makeup is filmed early, to see what the camera does to it; a screen test tries out an actor)
-- Breaking down (a British name for making a costume look worn, dirty, or old; US crews say aging and distressing; not the costume breakdown, which is a list)
+- Breaking down / aging and distressing (making a costume look worn, dirty, or old; British vs. US name; not the costume breakdown, which is a list)
 
 ## Performer Transformation
 

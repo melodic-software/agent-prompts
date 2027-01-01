@@ -18,7 +18,7 @@
 - Confined local mutation
 - DRY, KISS, and YAGNI (avoiding premature abstraction)
 - Accidental vs. essential duplication (coincidental similarity that should stay decoupled vs. shared authority that must be unified)
-- Rule of three / three strikes (common advice: extract at the third copy or manual chore; recommended here: two copies of the same rule are already too many)
+- Rule of three: extract at the third use (popularized by Martin Fowler, credited to Don Roberts; two similar copies may stay; also: three strikes and you refactor)
 - Deletion Test
 - Self-describing code and "why"-only comments
 
