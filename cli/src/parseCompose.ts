@@ -1,10 +1,6 @@
-import {
-  CONTEXT_LOADING_MODES,
-  DELIVERY_MODES,
-  isDeliveryMode,
-  OUTPUT_MODES,
-} from "../../web/src/domain/effectiveSettings.ts";
+import { CONTEXT_LOADING_MODES, OUTPUT_MODES } from "../../web/src/domain/effectiveSettings.ts";
 import { isLifecycleStage, LIFECYCLE_STAGE_SPECS } from "../../web/src/domain/lifecycleStages.ts";
+import { DELIVERY_MODES, isDeliveryMode } from "../../web/src/domain/permission.ts";
 import type {
   ContextLoading,
   DeliveryMode,
@@ -12,10 +8,11 @@ import type {
   OutputMode,
   RefPin,
 } from "../../web/src/domain/types.ts";
-import { DEFAULT_REF_PIN, FLAGS } from "./constants.ts";
+import { FLAGS } from "./constants.ts";
 import { usageError } from "./errors.ts";
 import {
   consumeOptionValue,
+  givenTwice,
   isContextLoading,
   isHelpFlag,
   isOutputMode,
@@ -25,6 +22,7 @@ import {
   rejectInlineValue,
   type SharedOptionsState,
   splitOptionToken,
+  startCursor,
   type TokenCursor,
   tryApplySharedOption,
 } from "./parseTokens.ts";
@@ -38,12 +36,13 @@ export interface ComposeCommand {
   readonly context: ContextLoading | null;
   readonly stage: LifecycleStage | null;
   readonly vocabs: readonly string[] | null;
+  readonly explained: boolean;
   readonly voiceSte: boolean;
   readonly noWrapper: boolean;
   readonly profileUrl: string | null;
   readonly task: string | null;
   readonly scope: string | null;
-  readonly refPin: RefPin;
+  readonly refPin: RefPin | null;
   readonly params: Readonly<Record<string, string>>;
   readonly json: boolean;
   readonly repoPath: string | null;
@@ -56,12 +55,13 @@ interface MutableComposeState extends SharedOptionsState {
   context: ContextLoading | null;
   stage: LifecycleStage | null;
   vocabs: string[] | null;
+  explained: boolean;
   voiceSte: boolean;
   noWrapper: boolean;
   profileUrl: string | null;
   task: string | null;
   scope: string | null;
-  refPin: RefPin;
+  refPin: RefPin | null;
   params: Record<string, string>;
 }
 
@@ -73,12 +73,13 @@ function createInitialComposeState(initialShared: SharedOptionsState): MutableCo
     context: null,
     stage: null,
     vocabs: null,
+    explained: false,
     voiceSte: false,
     noWrapper: false,
     profileUrl: null,
     task: null,
     scope: null,
-    refPin: DEFAULT_REF_PIN,
+    refPin: null,
     params: {},
     json: initialShared.json,
     repoPath: initialShared.repoPath,
@@ -152,6 +153,7 @@ function applyComposeValueOption(state: MutableComposeState, flag: string, value
   }
   if (flag === FLAGS.PARAM) {
     const [key, paramValue] = parseParamAssignment(value);
+    if (Object.hasOwn(state.params, key)) throw givenTwice(`${FLAGS.PARAM} ${key}`);
     state.params[key] = paramValue;
     return true;
   }
@@ -166,6 +168,11 @@ function applyComposeBooleanFlag(
   if (flag === FLAGS.VOICE_STE) {
     rejectInlineValue(flag, inlineValue);
     state.voiceSte = true;
+    return true;
+  }
+  if (flag === FLAGS.EXPLAINED) {
+    rejectInlineValue(flag, inlineValue);
+    state.explained = true;
     return true;
   }
   if (flag === FLAGS.NO_WRAPPER) {
@@ -211,7 +218,7 @@ export function parseComposeArgs(
 ): ComposeCommand | { readonly command: "help"; readonly topic: "compose" } {
   const state = createInitialComposeState(initialShared);
   const positionals: string[] = [];
-  const cursor: TokenCursor = { argv, index: 0 };
+  const cursor = startCursor(argv);
 
   for (; cursor.index < argv.length; cursor.index += 1) {
     const token = argv[cursor.index] ?? "";

@@ -31,6 +31,7 @@ readonly TOC_ANCHOR_MARKER='](#' ADAPTER_FORBIDDEN_LINK='](adapters/<slug>.md)'
 readonly ADAPTER_LOAD_TOKEN="\`adapters/<slug>.md\`"
 readonly SLUG_MD_RE='^[a-z0-9]+(-[a-z0-9]+)*\.md$' TASK_SLUG_RE='^[a-z0-9]+(-[a-z0-9]+)*$'
 readonly RAW_GITHUB_URL_RE='https://raw\.githubusercontent\.com/[^[:space:]`)"'\'']+'
+readonly CARD_UNDEFINED_TERM_RE='Ask First|/Never|Never (boundar|list)|[Cc]lass(es)? [ABC]([^A-Za-z]|$)|(on|before) [ABC]([^A-Za-z]|$)|Turn[- ]0|Alignment Contract|Read When|Pre-Finish Gate|[Kk]ernel'
 readonly BACKTICK_SPOKE_CHAIN_RE='^(prompts/)?(references|workflows|cards|vocabulary)/[^[:space:]]+\.md$'
 
 declare -rA VALID_TASK_CATEGORIES=(['Code Quality']=1 ['Performance']=1 ['Testing']=1 ['UX & Copy']=1 ['Agent Ops']=1 ['Backlog']=1)
@@ -634,6 +635,9 @@ validate_cards() {
     reject_cross_file_links "$f" "cross-file Markdown link in card"
     words="${WORD_COUNT_CACHE[$f]:-0}"
     if ((words == 0)); then fail "empty card: $f"; fi
+    if grep -qE "$CARD_UNDEFINED_TERM_RE" "$f"; then
+      fail "card uses a term only ${ROOT_FILENAME} or the kernel defines: $f (Fix: say what is meant in plain words)"
+    fi
     if ((words > CARD_MAX_WORDS)); then
       fail "card exceeds ${CARD_MAX_WORDS}-word concise cap: $f ($words words; Fix: trim payload to <=${CARD_MAX_WORDS} words and keep detail in its Deep Owner)"
     fi

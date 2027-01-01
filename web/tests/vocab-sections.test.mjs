@@ -1,15 +1,12 @@
 import assert from "node:assert/strict";
 import { describe, test } from "node:test";
 
-import { filterAndSortVocabDocs } from "../src/domain/vocabGraph.ts";
 import {
-  buildOrchestrateBacklogPrompt,
   buildSelectedTermsMarkdown,
   parseVocabSections,
-  sortVocabSections,
   splitTermGloss,
 } from "../src/domain/vocabSections.ts";
-import { findVocab, makeLocalVocab, manifest } from "./support.mjs";
+import { findVocab, manifest } from "./support.mjs";
 
 describe("splitTermGloss", () => {
   test("splits trailing parenthetical gloss while preserving plain terms", () => {
@@ -48,7 +45,7 @@ describe("splitTermGloss", () => {
   });
 });
 
-describe("parseVocabSections and sortVocabSections", () => {
+describe("parseVocabSections", () => {
   test("parses H2 sections and bullets while ignoring H1 and ## Contents TOC blocks", () => {
     const md = [
       "# Motion Craft",
@@ -89,29 +86,9 @@ describe("parseVocabSections and sortVocabSections", () => {
       ],
     );
     assert.equal(sections[2]?.items[0]?.id, "dynamics-1:0");
-
-    const conceptual = sortVocabSections(sections, "conceptual");
     assert.deepEqual(
-      conceptual.map((s) => s.id),
-      ["dynamics", "choreography", "dynamics-1"],
-    );
-    assert.deepEqual(
-      conceptual[1]?.items.map((i) => i.lead),
+      sections[1]?.items.map((i) => i.lead),
       ["Shared-element transitions", "Stage 10 pacing", "Stage 2 pacing"],
-    );
-
-    const alpha = sortVocabSections(sections, "alpha");
-    assert.deepEqual(
-      alpha.map((s) => s.title),
-      ["Choreography", "Dynamics", "Dynamics"],
-    );
-    assert.deepEqual(
-      alpha[0]?.items.map((i) => ({ id: i.id, lead: i.lead })),
-      [
-        { id: "choreography:0", lead: "Shared-element transitions" },
-        { id: "choreography:2", lead: "Stage 2 pacing" },
-        { id: "choreography:1", lead: "Stage 10 pacing" },
-      ],
     );
   });
 
@@ -172,11 +149,9 @@ describe("buildSelectedTermsMarkdown", () => {
     );
   });
 
-  test("formats bullets, checklists, termsOnly, and partial section selections", () => {
-    const picked = new Set(["anatomy:1", "scale:0"]);
-
+  test("keeps the heading of every section that has a chosen term", () => {
     assert.equal(
-      buildSelectedTermsMarkdown("Typography", sampleSections, picked),
+      buildSelectedTermsMarkdown("Typography", sampleSections, new Set(["anatomy:1", "scale:0"])),
       [
         "# Typography",
         "",
@@ -189,37 +164,6 @@ describe("buildSelectedTermsMarkdown", () => {
         "- Measure (45–75 characters)",
       ].join("\n"),
     );
-
-    assert.equal(
-      buildSelectedTermsMarkdown("Typography", sampleSections, picked, { asChecklist: true }),
-      [
-        "# Typography",
-        "",
-        "## Anatomy",
-        "",
-        "- [ ] Ink traps (corner notches)",
-        "",
-        "## Scale",
-        "",
-        "- [ ] Measure (45–75 characters)",
-      ].join("\n"),
-    );
-
-    assert.equal(
-      buildSelectedTermsMarkdown("Typography", sampleSections, picked, { termsOnly: true }),
-      ["# Typography", "", "## Anatomy", "", "- Ink traps", "", "## Scale", "", "- Measure"].join(
-        "\n",
-      ),
-    );
-
-    const singleSection = new Set(["scale:1"]);
-    assert.equal(
-      buildSelectedTermsMarkdown("Typography", sampleSections, singleSection, {
-        asChecklist: true,
-        termsOnly: true,
-      }),
-      ["# Typography", "", "## Scale", "", "- [ ] Kerning"].join("\n"),
-    );
   });
 });
 
@@ -230,174 +174,4 @@ test("parseVocabSections keeps ids unique when a heading matches a numbered dupl
     );
   assert.deepEqual(idsFor(["Foo", "Foo", "Foo 1"]), ["foo", "foo-1", "foo-1-1"]);
   assert.deepEqual(idsFor(["Foo 1", "Foo", "Foo", "Foo"]), ["foo-1", "foo", "foo-2", "foo-3"]);
-});
-
-describe("buildOrchestrateBacklogPrompt", () => {
-  const rawBase = "https://raw.githubusercontent.com/example-org/example-repo/main/";
-  const typography = findVocab("typography");
-  const layout = findVocab("layout");
-  const localDoc = makeLocalVocab({
-    id: "local-brand",
-    slug: "local-brand",
-    title: "Brand Glossary",
-    content: "# Brand Glossary\n\n## Voice\n\n- Crisp cadence (short clauses)",
-  });
-
-  test("leaves the required vocabulary empty when nothing is selected", () => {
-    const prompt = buildOrchestrateBacklogPrompt({
-      docs: [],
-      rawBase,
-      trackerMode: "issue-tracker",
-      executionMode: "audit-and-plan",
-      posture: "align-brownfield",
-    });
-    assert.match(prompt, /- `VOCABULARY_REFS`: `<required>`/);
-  });
-
-  test("emits task prompt URL, repo slice URLs, and embedded local docs when no subset is selected", () => {
-    const prompt = buildOrchestrateBacklogPrompt({
-      docs: [typography, layout, localDoc],
-      rawBase,
-      trackerMode: "issue-tracker",
-      executionMode: "audit-and-plan",
-      posture: "align-brownfield",
-    });
-
-    assert.match(prompt, /Fetch and follow verbatim/);
-    assert.match(
-      prompt,
-      /- Task: https:\/\/raw\.githubusercontent\.com\/example-org\/example-repo\/main\/tasks\/execute-vocabulary-backlog\/prompt\.md/,
-    );
-    assert.match(
-      prompt,
-      /https:\/\/raw\.githubusercontent\.com\/example-org\/example-repo\/main\/prompts\/vocabulary\/design\/typography\.md/,
-    );
-    assert.match(
-      prompt,
-      /https:\/\/raw\.githubusercontent\.com\/example-org\/example-repo\/main\/prompts\/vocabulary\/design\/layout\.md/,
-    );
-    assert.doesNotMatch(prompt, /local-brand\.md/);
-    assert.match(prompt, /## Domain Vocabulary \(Local\)/);
-    assert.match(prompt, /### Brand Glossary/);
-    assert.doesNotMatch(prompt, /## Selected Section & Term Scope/);
-    assert.doesNotMatch(prompt, /## Orchestration Protocol/);
-    assert.doesNotMatch(prompt, /backlog\.json/);
-    assert.match(prompt, /`VOCABULARY_REFS`: the vocabulary slices/);
-    assert.match(prompt, /`TRACKER_MODE`: `issue-tracker`/);
-    assert.match(prompt, /`EXECUTION_MODE`: `audit-and-plan`/);
-    assert.match(prompt, /`DESIGN_SYSTEM_POSTURE`: `align-brownfield`/);
-  });
-
-  test("omits full local fallback and enforces calm lowercase scope constraint when selectedMarkdown is provided", () => {
-    const prompt = buildOrchestrateBacklogPrompt({
-      docs: [typography, localDoc],
-      rawBase,
-      trackerMode: "chat-checklist",
-      executionMode: "audit-and-plan",
-      posture: "align-brownfield",
-      selectedMarkdown: "# Typography\n\n## Anatomy\n\n- Ink traps (corner notches)",
-    });
-
-    assert.doesNotMatch(prompt, /## Domain Vocabulary \(Local\)/);
-    assert.doesNotMatch(prompt, /### Brand Glossary/);
-    assert.match(prompt, /## Selected Section & Term Scope/);
-    assert.match(prompt, /- Ink traps \(corner notches\)/);
-    assert.match(prompt, /Audit and remediate only the sections and terms listed under/);
-    assert.doesNotMatch(prompt, /\bONLY\b/);
-  });
-
-  test("supports every tracker, execution, and posture mode without duplicating protocol prose", () => {
-    const trackerModes = ["issue-tracker", "local-json", "chat-checklist"];
-    const executionModes = ["audit-and-plan", "end-to-end-waves"];
-    const postures = ["align-brownfield", "challenge-greenfield"];
-
-    for (const trackerMode of trackerModes) {
-      for (const executionMode of executionModes) {
-        for (const posture of postures) {
-          const out = buildOrchestrateBacklogPrompt({
-            docs: [typography],
-            rawBase: "https://raw.githubusercontent.com/example-org/example-repo/main",
-            trackerMode,
-            executionMode,
-            posture,
-          });
-          assert.match(out, new RegExp(`\`TRACKER_MODE\`: \`${trackerMode}\``));
-          assert.match(out, new RegExp(`\`EXECUTION_MODE\`: \`${executionMode}\``));
-          assert.match(out, new RegExp(`\`DESIGN_SYSTEM_POSTURE\`: \`${posture}\``));
-          assert.doesNotMatch(out, /## Selected Section & Term Scope/);
-          assert.doesNotMatch(out, /## Orchestration Protocol/);
-          assert.doesNotMatch(out, /backlog\.json/);
-        }
-      }
-    }
-  });
-});
-
-describe("filterAndSortVocabDocs familyFilter and universalOnly", () => {
-  const domainOrder = new Map(manifest.vocabDomains.map((d, idx) => [d.slug, idx]));
-  const domainFamilyBySlug = new Map(manifest.vocabDomains.map((d) => [d.slug, d.familySlug]));
-  const localDoc = makeLocalVocab({
-    id: "local-universal",
-    slug: "local-universal",
-    scope: ["Universal", "Local"],
-  });
-  const allDocs = [...manifest.vocabularies, localDoc];
-
-  const runFilter = (overrides) =>
-    filterAndSortVocabDocs({
-      docs: allDocs,
-      query: "",
-      domainSlug: "all",
-      subGroup: "all",
-      scope: "all",
-      onlySelected: false,
-      selectedIds: new Set(),
-      sort: "tier",
-      domainOrder,
-      ...overrides,
-    });
-
-  test("filters by familyFilter with or without domainFamilyBySlug", () => {
-    const productByDoc = runFilter({ familyFilter: "product-experience" });
-    const productByMap = runFilter({ familyFilter: "product-experience", domainFamilyBySlug });
-
-    assert.ok(productByDoc.length > 0);
-    assert.deepEqual(
-      productByDoc.map((d) => d.slug),
-      productByMap.map((d) => d.slug),
-    );
-    assert.ok(productByDoc.every((d) => d.familySlug === "product-experience"));
-
-    const overriddenMap = new Map([...domainFamilyBySlug, ["design", "creative-media"]]);
-    const overridden = runFilter({
-      familyFilter: "creative-media",
-      domainFamilyBySlug: overriddenMap,
-    });
-    assert.ok(overridden.some((d) => d.domainSlug === "design"));
-
-    const localOnly = runFilter({ familyFilter: "local" });
-    assert.deepEqual(
-      localOnly.map((d) => d.slug),
-      ["local-universal"],
-    );
-  });
-
-  test("filters by universalOnly alone and combined with familyFilter", () => {
-    const universal = runFilter({ universalOnly: true });
-    assert.ok(universal.length > 0);
-    assert.ok(universal.every((d) => d.scope.includes("Universal")));
-
-    const productUniversal = runFilter({
-      familyFilter: "product-experience",
-      universalOnly: true,
-      domainFamilyBySlug,
-    });
-    assert.ok(productUniversal.length > 0);
-    assert.ok(productUniversal.length < universal.length);
-    assert.ok(
-      productUniversal.every(
-        (d) => d.familySlug === "product-experience" && d.scope.includes("Universal"),
-      ),
-    );
-  });
 });

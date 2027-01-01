@@ -1,14 +1,17 @@
-import type { RefPin, VocabCopyMode } from "../../web/src/domain/types.ts";
+import type { RefPin } from "../../web/src/domain/types.ts";
+import type { ListFormat } from "../../web/src/domain/vocabForm.ts";
 import {
   COMMAND_NAMES,
   type CommandName,
   DEFAULT_LIST_KIND,
   DEFAULT_REF_PIN,
   DEFAULT_VOCAB_FORMAT,
+  DEFAULT_VOCAB_PURPOSE,
   FLAGS,
   LIST_KINDS,
   type ListKind,
   VOCAB_FORMATS,
+  VOCAB_PURPOSES,
 } from "./constants.ts";
 import { usageError } from "./errors.ts";
 import { type ComposeCommand, parseComposeArgs } from "./parseCompose.ts";
@@ -20,8 +23,10 @@ import {
   isVocabFormat,
   parseCommaSlugs,
   parseRefPinOption,
+  rejectInlineValue,
   type SharedOptionsState,
   splitOptionToken,
+  startCursor,
   type TokenCursor,
   tryApplySharedOption,
 } from "./parseTokens.ts";
@@ -51,7 +56,9 @@ export interface CardCommand {
 export interface VocabCommand {
   readonly command: "vocab";
   readonly slugs: readonly string[];
-  readonly format: VocabCopyMode;
+  readonly format: ListFormat;
+  readonly purpose: string;
+  readonly explained: boolean;
   readonly refPin: RefPin;
   readonly json: boolean;
   readonly repoPath: string | null;
@@ -82,7 +89,7 @@ function parseHelpArgs(argv: readonly string[]): HelpCommand {
 function parseListArgs(argv: readonly string[], initialShared: SharedOptionsState): ParsedCommand {
   const shared: SharedOptionsState = { ...initialShared };
   const positionals: string[] = [];
-  const cursor: TokenCursor = { argv, index: 0 };
+  const cursor = startCursor(argv);
 
   for (; cursor.index < argv.length; cursor.index += 1) {
     const token = argv[cursor.index] ?? "";
@@ -110,7 +117,7 @@ function parseCatalogArgs(
   initialShared: SharedOptionsState,
 ): ParsedCommand {
   const shared: SharedOptionsState = { ...initialShared };
-  const cursor: TokenCursor = { argv, index: 0 };
+  const cursor = startCursor(argv);
 
   for (; cursor.index < argv.length; cursor.index += 1) {
     const token = argv[cursor.index] ?? "";
@@ -125,7 +132,7 @@ function parseCatalogArgs(
 function parseCardArgs(argv: readonly string[], initialShared: SharedOptionsState): ParsedCommand {
   const shared: SharedOptionsState = { ...initialShared };
   const slugs: string[] = [];
-  const cursor: TokenCursor = { argv, index: 0 };
+  const cursor = startCursor(argv);
 
   for (; cursor.index < argv.length; cursor.index += 1) {
     const token = argv[cursor.index] ?? "";
@@ -141,8 +148,10 @@ function parseCardArgs(argv: readonly string[], initialShared: SharedOptionsStat
 }
 
 interface MutableVocabState extends SharedOptionsState {
-  format: VocabCopyMode;
-  refPin: RefPin;
+  format: ListFormat;
+  purpose: string | null;
+  explained: boolean;
+  refPin: RefPin | null;
 }
 
 function applyVocabOption(
@@ -156,10 +165,25 @@ function applyVocabOption(
     const value = consumeOptionValue(cursor, flag, inlineValue);
     if (!isVocabFormat(value)) {
       throw usageError(
-        `Invalid ${FLAGS.FORMAT} value "${value}". Expected one of: ${VOCAB_FORMATS.join(", ")}.`,
+        `Invalid ${FLAGS.FORMAT} value "${value}". Expected one of: ${VOCAB_FORMATS.join(", ")}. ${FLAGS.PURPOSE} says what the agent should do with the terms.`,
       );
     }
     state.format = value;
+    return true;
+  }
+  if (flag === FLAGS.PURPOSE) {
+    const value = consumeOptionValue(cursor, flag, inlineValue);
+    if (!VOCAB_PURPOSES.includes(value)) {
+      throw usageError(
+        `Invalid ${FLAGS.PURPOSE} value "${value}". Expected one of: ${VOCAB_PURPOSES.join(", ")}.`,
+      );
+    }
+    state.purpose = value;
+    return true;
+  }
+  if (flag === FLAGS.EXPLAINED) {
+    rejectInlineValue(flag, inlineValue);
+    state.explained = true;
     return true;
   }
   if (flag === FLAGS.REF) {
@@ -169,14 +193,31 @@ function applyVocabOption(
   return false;
 }
 
+function rejectOptionsWithoutEffect(state: MutableVocabState): void {
+  const { format, purpose, explained, refPin } = state;
+  if (format === "checklist" && purpose !== null) {
+    throw usageError(`A checklist holds no words to an agent: leave out ${FLAGS.PURPOSE}.`);
+  }
+  if (format === "urls" && explained) {
+    throw usageError(
+      `The files behind the addresses hold the explanations: leave out ${FLAGS.EXPLAINED}.`,
+    );
+  }
+  if (format !== "urls" && refPin !== null) {
+    throw usageError(`${FLAGS.REF} pins addresses: use it with ${FLAGS.FORMAT} urls.`);
+  }
+}
+
 function parseVocabArgs(argv: readonly string[], initialShared: SharedOptionsState): ParsedCommand {
   const state: MutableVocabState = {
     format: DEFAULT_VOCAB_FORMAT,
-    refPin: DEFAULT_REF_PIN,
+    purpose: null,
+    explained: false,
+    refPin: null,
     ...initialShared,
   };
   const slugs: string[] = [];
-  const cursor: TokenCursor = { argv, index: 0 };
+  const cursor = startCursor(argv);
 
   for (; cursor.index < argv.length; cursor.index += 1) {
     const token = argv[cursor.index] ?? "";
@@ -188,12 +229,19 @@ function parseVocabArgs(argv: readonly string[], initialShared: SharedOptionsSta
   }
 
   if (slugs.length === 0) throw usageError("Command vocab requires at least one <slug>.");
-  return { command: "vocab", slugs, ...state };
+  rejectOptionsWithoutEffect(state);
+  return {
+    command: "vocab",
+    slugs,
+    ...state,
+    purpose: state.purpose ?? DEFAULT_VOCAB_PURPOSE,
+    refPin: state.refPin ?? DEFAULT_REF_PIN,
+  };
 }
 
 export function parseCliArgs(argv: readonly string[]): ParsedCommand {
   const shared: SharedOptionsState = { json: false, repoPath: null };
-  const cursor: TokenCursor = { argv, index: 0 };
+  const cursor = startCursor(argv);
 
   while (cursor.index < argv.length) {
     const token = argv[cursor.index] ?? "";

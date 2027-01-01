@@ -2,536 +2,317 @@ import assert from "node:assert/strict";
 import { describe, test } from "node:test";
 
 import {
-  compareLabels,
-  filterAndSortPrompts,
-  foldSearchText,
-  matchesSearchTerms,
-  parseSearchTerms,
-} from "../src/domain/filter.ts";
-import {
   buildShareUrl,
   defaultPagesBaseUrl,
-  findRuleDocByRoutePath,
-  isLocalSlug,
-  parseHashRoute,
-  ruleDocToRoutePath,
-  serializeRoute,
-  shouldReplaceHistory,
-} from "../src/domain/routing.ts";
-import { filterAndSortVocabDocs, filterVocabDocs } from "../src/domain/vocabulary.ts";
-import { makeLocalId } from "../src/state/backup.ts";
-import { manifest } from "./support.mjs";
+  href,
+  isInLibrary,
+  rulePathOf,
+  tabOf,
+} from "../src/domain/addresses.ts";
+import { compareLabels, foldSearchText } from "../src/domain/filter.ts";
+import { choosePlace, nameOfPage } from "../src/domain/nearestThing.ts";
+import { parseAddress } from "../src/domain/routing.ts";
+import {
+  normalizeCustomPreset,
+  normalizeLocalPrompts,
+  normalizeLocalVocabs,
+} from "../src/state/storage.ts";
+import { findPrompt, makeLocalVocab, manifest } from "./support.mjs";
 
-const firstPrompt = manifest.prompts[0];
-const firstCard = manifest.cards[0];
-const secondCard = manifest.cards[1];
-const firstFlow = manifest.vocabFlows[0];
-const secondFlow = manifest.vocabFlows[1];
-const firstDomain = manifest.vocabDomains[0];
-const secondDomain = manifest.vocabDomains[1];
-const firstPreset = manifest.vocabPresets[0];
-const secondPreset = manifest.vocabPresets[1];
-const firstGuide = manifest.guides[0];
-const firstVocab = manifest.vocabularies[0];
-const secondVocab = manifest.vocabularies[1];
+const [CARD_A, CARD_B] = manifest.cards.map(({ slug }) => slug);
+const [LIST_A, LIST_B] = manifest.vocabularies;
+const [FLOW] = manifest.vocabFlows;
+const [DOMAIN] = manifest.vocabDomains;
+const [GUIDE] = manifest.guides;
+const OWN_PROMPT = {
+  ...findPrompt("audit-dependencies"),
+  slug: "local-mine-1",
+  title: "Weekly newsletter",
+  isLocal: true,
+};
+const OWN_LIST = makeLocalVocab({ slug: "local-words-1", title: "Billing words" });
+const OWN_PRESET = {
+  id: "custom-1798745956049",
+  name: "Mine",
+  summary: "",
+  slugs: [],
+  domainSlug: null,
+};
+const shelf = {
+  manifest,
+  localPrompts: [OWN_PROMPT],
+  localVocabs: [OWN_LIST],
+  customVocabPresets: [OWN_PRESET],
+};
+const parse = (hash) => parseAddress(hash, shelf);
+const GENERAL = { kind: "prompt", slug: "__general__" };
+const ALL_LISTS = { kind: "vocab-lists" };
 
-function assertFallback(hash, route, noticePattern) {
-  const parsed = parseHashRoute(hash, manifest);
-  assert.deepEqual(parsed?.route, route);
-  assert.equal(parsed?.canonicalized, true);
-  assert.match(parsed?.notice ?? "", noticePattern);
+function everyRoute() {
+  const { prompts, cards, rulesDocs, guides, vocabularies, vocabDomains } = manifest;
+  return [
+    GENERAL,
+    ...[...prompts, OWN_PROMPT].map(({ slug }) => ({ kind: "prompt", slug })),
+    { kind: "cards" },
+    { kind: "cards", stage: "2 Design" },
+    ...cards.map(({ slug }) => ({ kind: "cards", card: slug })),
+    { kind: "own-rules" },
+    ...rulesDocs.map(({ path }) => ({ kind: "rule", rulePath: rulePathOf(path) })),
+    { kind: "rule", rulePath: "ROOT.md", section: "purpose" },
+    ...guides.map(({ slug }) => ({ kind: "guide", slug })),
+    { kind: "guide", slug: GUIDE.slug, section: "a-b" },
+    ALL_LISTS,
+    { kind: "vocab-lists", filter: { scope: "Web", domain: DOMAIN.slug, universal: true } },
+    { kind: "vocab-lists", filter: { family: DOMAIN.familySlug } },
+    ...vocabDomains.map(({ slug }) => ({ kind: "vocab-domain", domainSlug: slug })),
+    ...[...vocabularies, OWN_LIST].map(({ slug, domainSlug }) => ({
+      kind: "vocab-list",
+      domainSlug,
+      slug,
+    })),
+    { kind: "vocab-list", domainSlug: LIST_A.domainSlug, slug: LIST_A.slug, section: "core" },
+    { kind: "vocab-presets" },
+    ...[...manifest.vocabPresets, OWN_PRESET].map(({ id }) => ({
+      kind: "vocab-preset",
+      presetId: id,
+    })),
+    { kind: "vocab-flows" },
+    ...manifest.vocabFlows.map(({ id }) => ({ kind: "vocab-flow", flowId: id })),
+    { kind: "vocab-flow", flowId: FLOW.id, stage: 0 },
+  ];
 }
 
-describe("routing parse and serialize round-trips", () => {
-  test("ignores non-route DOM fragments and normalizes empty hashes to prompts-catalog", () => {
-    assert.equal(parseHashRoute("#main-content", manifest), null);
-    assert.equal(parseHashRoute("#overview", manifest), null);
-    assert.equal(parseHashRoute("prompts", manifest), null);
-
-    for (const raw of ["", "#", "#/", "  #/  "]) {
-      assert.deepEqual(parseHashRoute(raw, manifest), {
-        route: { kind: "prompts-catalog" },
-        notice: null,
-        canonicalized: false,
-      });
+describe("the address of a page", () => {
+  test("leads back to the same page, for every page, and no two pages share one", () => {
+    const routes = everyRoute();
+    const addresses = routes.map(href);
+    for (const [at, route] of routes.entries()) {
+      const { missing, unknown, ...found } = parse(addresses[at]);
+      assert.deepEqual([found.route, missing, unknown], [route, null, []], addresses[at]);
     }
+    assert.equal(new Set(addresses).size, addresses.length);
   });
 
-  test("round-trips every route kind with query parameters", () => {
-    const cases = [
-      { route: { kind: "prompts-catalog" }, hash: "#/prompts" },
-      { route: { kind: "cards", stage: "all", sel: [] }, hash: "#/cards" },
-      {
-        route: { kind: "cards", stage: "2 Design", sel: [firstCard.slug, secondCard.slug] },
-        hash: `#/cards?stage=2%20Design&sel=${firstCard.slug},${secondCard.slug}`,
-      },
-      {
-        route: { kind: "prompt", slug: "__general__", sel: [firstVocab.slug, secondVocab.slug] },
-        hash: `#/prompts/general?sel=${firstVocab.slug},${secondVocab.slug}`,
-      },
-      {
-        route: { kind: "prompt", slug: firstPrompt.slug, sel: [firstVocab.slug] },
-        hash: `#/prompts/${firstPrompt.slug}?sel=${firstVocab.slug}`,
-      },
-      {
-        route: { kind: "rule", rulePath: "ROOT.md", section: "core-principles" },
-        hash: "#/rules/ROOT.md?section=core-principles",
-      },
-      {
-        route: { kind: "rule", rulePath: "references/code-craft.md", section: null },
-        hash: "#/rules/references/code-craft.md",
-      },
-      {
-        route: { kind: "rule", rulePath: "adapters/codex.md", section: "usage" },
-        hash: "#/rules/adapters/codex.md?section=usage",
-      },
-      {
-        route: { kind: "vocab-flows", flowId: null, stage: null, sel: [] },
-        hash: "#/vocabulary/flows",
-      },
-      {
-        route: { kind: "vocab-flows", flowId: firstFlow.id, stage: null, sel: [firstVocab.slug] },
-        hash: `#/vocabulary/flows/${firstFlow.id}?sel=${firstVocab.slug}`,
-      },
-      {
-        route: { kind: "vocab-flows", flowId: firstFlow.id, stage: 3, sel: [firstVocab.slug] },
-        hash: `#/vocabulary/flows/${firstFlow.id}?stage=3&sel=${firstVocab.slug}`,
-      },
-      { route: { kind: "vocab-domains", domainSlug: null, sel: [] }, hash: "#/vocabulary/domains" },
-      {
-        route: {
-          kind: "vocab-domains",
-          domainSlug: firstDomain.slug,
-          sel: [firstVocab.slug, secondVocab.slug],
-        },
-        hash: `#/vocabulary/domains/${firstDomain.slug}?sel=${firstVocab.slug},${secondVocab.slug}`,
-      },
-      {
-        route: {
-          kind: "vocab-slice",
-          domainSlug: firstVocab.domainSlug,
-          sliceSlug: firstVocab.slug,
-          sel: [secondVocab.slug],
-        },
-        hash: `#/vocabulary/${firstVocab.domainSlug}/${firstVocab.slug}?sel=${secondVocab.slug}`,
-      },
-      {
-        route: {
-          kind: "vocab-lists",
-          q: "bezier curve",
-          scope: "Web",
-          domain: firstDomain.slug,
-          family: "",
-          universal: false,
-          sel: [firstVocab.slug],
-        },
-        hash: `#/vocabulary/lists?q=bezier%20curve&scope=Web&domain=${firstDomain.slug}&sel=${firstVocab.slug}`,
-      },
-      {
-        route: {
-          kind: "vocab-lists",
-          q: "layout",
-          scope: "Web",
-          domain: firstDomain.slug,
-          family: "product-experience",
-          universal: true,
-          sel: [firstVocab.slug],
-        },
-        hash: `#/vocabulary/lists?q=layout&scope=Web&domain=${firstDomain.slug}&family=product-experience&universal=1&sel=${firstVocab.slug}`,
-      },
-      {
-        route: {
-          kind: "vocab-presets",
-          presetId: firstPreset.id,
-          domain: firstDomain.slug,
-          sel: [firstVocab.slug],
-        },
-        hash: `#/vocabulary/presets?domain=${firstDomain.slug}&preset=${firstPreset.id}&sel=${firstVocab.slug}`,
-      },
-      {
-        route: { kind: "guide", slug: firstGuide.slug, section: "getting-started" },
-        hash: `#/guides/${firstGuide.slug}?section=getting-started`,
-      },
-    ];
-
-    for (const item of cases) {
-      assert.equal(serializeRoute(item.route), item.hash);
-      assert.deepEqual(parseHashRoute(item.hash, manifest), {
-        route: item.route,
-        notice: null,
-        canonicalized: false,
-      });
+  test("has a name for the title of the window and a tab", () => {
+    for (const route of everyRoute()) {
+      assert.ok(nameOfPage(route, shelf), href(route));
+      assert.match(tabOf(route), /^(prompts|cards|vocabulary|reading)$/);
     }
-  });
-
-  test("strips prompts/ prefix for rule routes and accepts both stripped and prefixed paths", () => {
-    assert.equal(ruleDocToRoutePath("prompts/ROOT.md"), "ROOT.md");
+    assert.equal(nameOfPage({ kind: "prompt", slug: OWN_PROMPT.slug }, shelf), OWN_PROMPT.title);
     assert.equal(
-      ruleDocToRoutePath("prompts/references/code-craft.md"),
-      "references/code-craft.md",
-    );
-    assert.equal(ruleDocToRoutePath("adapters/codex.md"), "adapters/codex.md");
-
-    const rootFromStripped = findRuleDocByRoutePath(manifest.rulesDocs, "ROOT.md");
-    const rootFromPrefixed = findRuleDocByRoutePath(manifest.rulesDocs, "prompts/ROOT.md");
-    assert.equal(rootFromStripped?.path, "prompts/ROOT.md");
-    assert.equal(rootFromPrefixed?.path, "prompts/ROOT.md");
-
-    const adapterDoc = findRuleDocByRoutePath(manifest.rulesDocs, "adapters/codex.md");
-    assert.equal(adapterDoc?.path, "adapters/codex.md");
-    assert.equal(findRuleDocByRoutePath(manifest.rulesDocs, "does-not-exist.md"), null);
-
-    const parsedPrefixed = parseHashRoute("#/rules/prompts/references/code-craft.md", manifest);
-    assert.deepEqual(parsedPrefixed, {
-      route: { kind: "rule", rulePath: "references/code-craft.md", section: null },
-      notice: null,
-      canonicalized: true,
-    });
-    assert.equal(
-      serializeRoute({ kind: "rule", rulePath: "prompts/ROOT.md", section: null }),
-      "#/rules/ROOT.md",
+      nameOfPage({ kind: "vocab-preset", presetId: "custom-1798745956049" }, shelf),
+      "Mine",
     );
   });
 
-  test("canonicalizes relocated vocabulary slices silently and validates ?sel= via resolveVocabSlugs", () => {
-    const otherDomain = manifest.vocabDomains.find((d) => d.slug !== firstVocab.domainSlug);
-    assert.ok(otherDomain);
-
-    const relocated = parseHashRoute(
-      `#/vocabulary/${otherDomain.slug}/${firstVocab.slug}?sel=card-deckbuilding,unknown-slug,${firstVocab.slug}`,
-      manifest,
-    );
-    assert.deepEqual(relocated, {
-      route: {
-        kind: "vocab-slice",
-        domainSlug: firstVocab.domainSlug,
-        sliceSlug: firstVocab.slug,
-        sel: ["card-mechanics", firstVocab.slug],
-      },
-      notice: null,
-      canonicalized: true,
-    });
+  test("a fragment that is no address of a page is left to the browser", () => {
+    for (const hash of ["#main-content", "#overview", "prompts"]) assert.equal(parse(hash), null);
   });
 
-  test("never takes a built-in item for a local one", () => {
-    const slugs = [...manifest.prompts, ...manifest.vocabularies].map((item) => item.slug);
-    assert.deepEqual(slugs.filter(isLocalSlug), []);
-    assert.ok(isLocalSlug(makeLocalId("local", "My notes", "vocab")));
-  });
-
-  test("never serializes local prompt, local vocab, or custom preset slugs", () => {
-    assert.equal(
-      serializeRoute({ kind: "prompt", slug: "local-custom-123", sel: [firstVocab.slug] }),
-      "#/prompts",
-    );
-    assert.equal(
-      serializeRoute({
-        kind: "prompt",
-        slug: firstPrompt.slug,
-        sel: ["local-vocab-1", firstVocab.slug, firstVocab.slug],
-      }),
-      `#/prompts/${firstPrompt.slug}?sel=${firstVocab.slug}`,
-    );
-    assert.equal(
-      serializeRoute({
-        kind: "vocab-slice",
-        domainSlug: "local",
-        sliceSlug: "local-vocab-1",
-        sel: ["local-vocab-1"],
-      }),
-      "#/vocabulary/domains",
-    );
-    assert.equal(
-      serializeRoute({
-        kind: "vocab-presets",
-        presetId: "custom-mine-1",
-        domain: "local",
-        sel: [],
-      }),
-      "#/vocabulary/presets",
-    );
-    assert.equal(
-      serializeRoute({
-        kind: "vocab-lists",
-        q: "",
-        scope: "all",
-        domain: "all",
-        family: "all",
-        universal: false,
-        sel: [],
-      }),
-      "#/vocabulary/lists",
-    );
-    assert.equal(
-      serializeRoute({ kind: "vocab-flows", flowId: null, stage: 2, sel: [] }),
-      "#/vocabulary/flows",
-    );
-  });
-
-  test("validates and canonicalizes ?family=, ?universal=, and ?stage= query params", () => {
-    for (let s = 0; s <= 5; s++) {
-      const hash = `#/vocabulary/flows/${firstFlow.id}?stage=${s}`;
-      assert.deepEqual(parseHashRoute(hash, manifest), {
-        route: { kind: "vocab-flows", flowId: firstFlow.id, stage: s, sel: [] },
-        notice: null,
-        canonicalized: false,
-      });
-    }
-
-    for (const bad of ["-1", "6", "1.5", "abc", ""]) {
-      const parsed = parseHashRoute(`#/vocabulary/flows/${firstFlow.id}?stage=${bad}`, manifest);
-      assert.deepEqual(parsed, {
-        route: { kind: "vocab-flows", flowId: firstFlow.id, stage: null, sel: [] },
-        notice: null,
-        canonicalized: true,
-      });
-    }
-
-    assert.deepEqual(parseHashRoute("#/vocabulary/flows?stage=2", manifest), {
-      route: { kind: "vocab-flows", flowId: null, stage: null, sel: [] },
-      notice: null,
-      canonicalized: true,
-    });
-
-    assert.deepEqual(
-      parseHashRoute("#/vocabulary/lists?family=SOFTWARE-CRAFT&universal=true", manifest),
+  for (const [hash, route] of [
+    ["", GENERAL],
+    ["#", GENERAL],
+    ["#/", GENERAL],
+    ["#/prompts", GENERAL],
+    ["#/prompts/general", GENERAL],
+    ["#/prompts/__general__", GENERAL],
+    ["#/cards?stage=all", { kind: "cards" }],
+    ["#/cards?stage=anytime", { kind: "cards", stage: "Anytime" }],
+    ["#/cards?stage=bogus", { kind: "cards" }],
+    ["#/rules", { kind: "rule", rulePath: "ROOT.md" }],
+    ["#/rules/prompts/ROOT.md?section=x", { kind: "rule", rulePath: "ROOT.md", section: "x" }],
+    ["#/rules/adapters/codex.md", { kind: "rule", rulePath: "adapters/codex.md" }],
+    ["#/guides", { kind: "guide", slug: GUIDE.slug }],
+    ["#/vocabulary", ALL_LISTS],
+    ["#/vocabulary/domains", ALL_LISTS],
+    ["#/vocabulary/lists?q=motion", ALL_LISTS],
+    ["#/vocabulary/lists?family=unknown&universal=0", ALL_LISTS],
+    ["#/vocabulary/lists?universal=true", { kind: "vocab-lists", filter: { universal: true } }],
+    [`#/vocabulary/domains/${DOMAIN.slug}`, { kind: "vocab-domain", domainSlug: DOMAIN.slug }],
+    [
+      `#/vocabulary/presets?preset=${manifest.vocabPresets[0].id}`,
+      { kind: "vocab-preset", presetId: manifest.vocabPresets[0].id },
+    ],
+    [`#/vocabulary/flows/${FLOW.id}?stage=5`, { kind: "vocab-flow", flowId: FLOW.id, stage: 5 }],
+    [`#/vocabulary/flows/${FLOW.id}?stage=6`, { kind: "vocab-flow", flowId: FLOW.id }],
+    [
+      "#/vocabulary/games/card-deckbuilding",
       {
-        route: {
-          kind: "vocab-lists",
-          q: "",
-          scope: "all",
-          domain: "all",
-          family: "software-craft",
-          universal: true,
-          sel: [],
-        },
-        notice: null,
-        canonicalized: true,
+        kind: "vocab-list",
+        domainSlug: manifest.vocabularies.find(({ slug }) => slug === "card-mechanics").domainSlug,
+        slug: "card-mechanics",
       },
-    );
-
-    assert.deepEqual(
-      parseHashRoute("#/vocabulary/lists?family=unknown-family&universal=0", manifest),
-      {
-        route: {
-          kind: "vocab-lists",
-          q: "",
-          scope: "all",
-          domain: "all",
-          family: "",
-          universal: false,
-          sel: [],
-        },
-        notice: null,
-        canonicalized: true,
-      },
-    );
-  });
-
-  test("falls back invalid routes to nearest valid parent with concise notice", () => {
-    assertFallback("#/prompts/no-such-prompt", { kind: "prompts-catalog" }, /no-such-prompt/);
-    assertFallback(
-      "#/rules/missing.md?section=x",
-      { kind: "rule", rulePath: "ROOT.md", section: null },
-      /missing\.md/,
-    );
-    assertFallback(
-      "#/guides/unknown-guide",
-      { kind: "guide", slug: firstGuide.slug, section: null },
-      /unknown-guide/,
-    );
-    assertFallback(
-      `#/vocabulary/${firstDomain.slug}/missing-slice`,
-      { kind: "vocab-domains", domainSlug: firstDomain.slug, sel: [] },
-      /missing-slice/,
-    );
-    assertFallback(
-      "#/vocabulary/flows/no-such-flow",
-      { kind: "vocab-flows", flowId: null, stage: null, sel: [] },
-      /no-such-flow/,
-    );
-    assertFallback(
-      "#/vocabulary/presets?preset=no-such-preset",
-      { kind: "vocab-presets", presetId: null, domain: "all", sel: [] },
-      /no-such-preset/,
-    );
-    assertFallback("#/nonexistent/path", { kind: "prompts-catalog" }, /nonexistent\/path/);
-    assertFallback(
-      "#/cards/no-such-card",
-      { kind: "cards", stage: "all", sel: [] },
-      /no-such-card/,
-    );
-    const singleCard = parseHashRoute(`#/cards/${firstCard.slug}`, manifest);
-    assert.deepEqual(singleCard, {
-      route: { kind: "cards", stage: "all", sel: [firstCard.slug] },
-      notice: null,
-      canonicalized: true,
+    ],
+    [
+      `#/vocabulary/a-former-domain/${LIST_A.slug}`,
+      { kind: "vocab-list", domainSlug: LIST_A.domainSlug, slug: LIST_A.slug },
+    ],
+  ]) {
+    test(`"${hash}" of an earlier page still opens`, () => {
+      const { missing, ...found } = parse(hash);
+      assert.deepEqual([found.route, missing], [route, null]);
     });
-  });
+  }
 
-  test("supports extraPromptSlugs when parsing prompt routes", () => {
-    const parsed = parseHashRoute("#/prompts/extra-task", manifest, ["extra-task"]);
-    assert.deepEqual(parsed, {
-      route: { kind: "prompt", slug: "extra-task", sel: [] },
-      notice: null,
-      canonicalized: false,
-    });
+  test("the words of an old search go into the search window", () => {
+    assert.equal(parse("#/vocabulary/lists?q=bezier%20curve").query, "bezier curve");
+    assert.equal(parse("#/vocabulary/lists").query, null);
   });
 });
 
-describe("history replacement policy and share URL builders", () => {
-  test("computes defaultPagesBaseUrl and buildShareUrl without hardcoded repo owners", () => {
+describe("what a link switches on", () => {
+  test("cards on Cards, lists on a prompt and on Vocabulary, nothing elsewhere", () => {
+    const sel = (path, ...slugs) => parse(`${path}?sel=${slugs.join(",")}`).switchesOn;
+    assert.deepEqual(sel("#/cards", CARD_B, CARD_A, CARD_B), {
+      kind: "cards",
+      slugs: [CARD_B, CARD_A],
+    });
+    const lists = { kind: "lists", slugs: [LIST_A.slug, "card-mechanics"] };
+    for (const path of ["#/prompts/general", "#/vocabulary", `#/vocabulary/flows/${FLOW.id}`]) {
+      assert.deepEqual(sel(path, LIST_A.slug, "card-deckbuilding"), lists, path);
+    }
+    for (const path of ["#/rules", "#/guides", "#/rules/own"]) {
+      assert.equal(sel(path, LIST_A.slug), null, path);
+    }
+  });
+
+  test("an address that names nothing, or only unknown things, changes nothing", () => {
+    for (const hash of ["#/cards", "#/cards?sel=", "#/prompts/general?sel=gone", "#/cards?sel=,"]) {
+      assert.equal(parse(hash).switchesOn, null, hash);
+    }
+    const { notice } = choosePlace(parse(`#/cards?sel=${CARD_A},gone,lost`), shelf);
+    assert.equal(notice.text, "The link names cards that do not exist: “gone”, “lost”.");
+  });
+});
+
+describe("an address that leads nowhere", () => {
+  const place = (hash) => choosePlace(parse(hash), shelf);
+
+  test("opens the thing with the nearest name", () => {
+    for (const [hash, wanted] of [
+      ["#/prompts/audit-dependancies", "#/prompts/audit-dependencies"],
+      ["#/prompts/newsletter", "#/prompts/local-mine-1"],
+      [`#/cards/${CARD_A}s`, `#/cards/${CARD_A}`],
+      ["#/vocabulary/design/usabilty", "#/vocabulary/ux/usability"],
+      ["#/vocabulary/flows/web-app", "#/vocabulary/flows/web-application"],
+      ["#/rules/codex.md", "#/rules/adapters/codex.md"],
+    ]) {
+      const { route, notice } = place(hash);
+      assert.equal(href(route), wanted, hash);
+      assert.match(notice.text, /^There is no .*“.*”\. This is the nearest one\.$/);
+      assert.equal(notice.search, null);
+    }
+  });
+
+  test("opens the start of its tab when no name is near", () => {
+    for (const [hash, wanted, what] of [
+      ["#/prompts/xyz", "#/prompts/general", "prompt"],
+      ["#/cards/xyz", "#/cards", "card"],
+      ["#/rules/xyz.zz", "#/rules/own", "rule"],
+      ["#/guides/xyz", "#/rules/own", "guide"],
+      ["#/vocabulary/xyz/qqq", "#/vocabulary", "list"],
+      ["#/vocabulary/domains/ux/qqq", "#/vocabulary", "list"],
+      ["#/vocabulary/domains/usabilty", "#/vocabulary", "domain"],
+      ["#/vocabulary/flows/xyz", "#/vocabulary/flows", "flow"],
+      ["#/vocabulary/presets/xyz", "#/vocabulary/presets", "preset"],
+      ["#/no/such", "#/prompts/general", "page"],
+    ]) {
+      const { route, notice } = place(hash);
+      assert.equal(href(route), wanted, hash);
+      assert.ok(notice.text.startsWith(`There is no ${what} “`), notice.text);
+      assert.ok(notice.search, hash);
+    }
+  });
+
+  test("a broken percent sign does not break the page", () => {
+    assert.equal(place("#/prompts/%E0%A4%A").notice.search, "%E0%A4%A");
+  });
+});
+
+describe("a link to send", () => {
+  const BASE = "https://example.github.io/agent-prompts/";
+  const canBeShared = (route) => isInLibrary(route, manifest);
+  const withSwitches = (slugs) => ({ slugs, library: manifest });
+
+  test("carries the switches, each once, and nothing that only this browser has", () => {
+    const route = { kind: "prompt", slug: "audit-dependencies" };
+    const switches = [LIST_A.slug, OWN_LIST.slug, LIST_B.slug, LIST_A.slug];
+    assert.equal(
+      buildShareUrl(`${BASE}?old=1#old`, route, withSwitches(switches)),
+      `${BASE}#/prompts/audit-dependencies?sel=${LIST_A.slug},${LIST_B.slug}`,
+    );
+    assert.equal(
+      buildShareUrl(
+        BASE,
+        { kind: "vocab-lists", filter: { scope: "Web" } },
+        withSwitches([LIST_A.slug]),
+      ),
+      `${BASE}#/vocabulary/lists?scope=Web&sel=${LIST_A.slug}`,
+    );
+  });
+
+  test("what it switches on is what it was made with, for every page that takes switches", () => {
+    for (const route of everyRoute().filter(canBeShared)) {
+      const slugs = route.kind === "cards" ? [CARD_B, CARD_A] : [LIST_B.slug, LIST_A.slug];
+      const takes = !["rule", "guide"].includes(route.kind);
+      const { hash } = new URL(buildShareUrl(BASE, route, withSwitches(takes ? slugs : [])));
+      const found = parse(hash);
+      assert.deepEqual(found.route, route);
+      assert.deepEqual(found.switchesOn?.slugs ?? null, takes ? slugs : null, hash);
+    }
+  });
+
+  test("is not offered for the own presets among all", () => {
+    const isShared = (view) => canBeShared({ kind: "vocab-presets", view });
+    assert.deepEqual(["in=local", "in=ux%2Clocal", "in=ux", "find=local", ""].map(isShared), [
+      false,
+      false,
+      true,
+      true,
+      true,
+    ]);
+  });
+
+  test("is not offered for own things", () => {
+    const refused = everyRoute().filter((route) => !canBeShared(route));
+    assert.deepEqual(refused.map(href), [
+      "#/prompts/local-mine-1",
+      "#/rules/own",
+      "#/vocabulary/local/local-words-1",
+      "#/vocabulary/presets?preset=custom-1798745956049",
+    ]);
+  });
+
+  test("is not offered for restored things, whatever their ids look like", () => {
+    const [prompt] = normalizeLocalPrompts([{ slug: "team-notes", title: "Team notes" }]);
+    const [list] = normalizeLocalVocabs([{ slug: "team-words", title: "Team words" }]);
+    const preset = normalizeCustomPreset({ name: "Secret client", slugs: [LIST_A.slug] });
+    for (const route of [
+      { kind: "prompt", slug: prompt.slug },
+      { kind: "vocab-list", domainSlug: list.domainSlug, slug: list.slug },
+      { kind: "vocab-preset", presetId: preset.id },
+    ]) {
+      assert.equal(canBeShared(route), false, href(route));
+    }
+    const route = { kind: "prompt", slug: "audit-dependencies" };
+    assert.equal(
+      buildShareUrl(BASE, route, withSwitches([list.slug, LIST_A.slug])),
+      `${BASE}#/prompts/audit-dependencies?sel=${LIST_A.slug}`,
+    );
+  });
+
+  test("without an address of its own the page is where the repository publishes it", () => {
     assert.equal(
       defaultPagesBaseUrl("ExampleOrg/agent-prompts"),
       "https://exampleorg.github.io/agent-prompts/",
     );
     assert.equal(defaultPagesBaseUrl("exampleorg"), "https://exampleorg.github.io/");
     assert.equal(defaultPagesBaseUrl(""), "/");
-
-    const route = { kind: "prompt", slug: firstPrompt.slug, sel: [firstVocab.slug] };
-    assert.equal(
-      buildShareUrl("https://example.github.io/agent-prompts/?old=1#old", route),
-      `https://example.github.io/agent-prompts/#/prompts/${firstPrompt.slug}?sel=${firstVocab.slug}`,
-    );
-    assert.equal(
-      buildShareUrl("https://example.github.io/agent-prompts/", { kind: "prompts-catalog" }),
-      "https://example.github.io/agent-prompts/#/prompts",
-    );
-  });
-
-  test("shouldReplaceHistory replaces for query/filter/sel updates and pushes for navigation", () => {
-    const catalog = { kind: "prompts-catalog" };
-    const cardsAll = { kind: "cards", stage: "all", sel: [] };
-    const cardsAllSel = { kind: "cards", stage: "all", sel: [firstCard.slug] };
-    const cardsDesign = { kind: "cards", stage: "2 Design", sel: [] };
-    const promptA = { kind: "prompt", slug: firstPrompt.slug, sel: [] };
-    const promptASel = { ...promptA, sel: [firstVocab.slug] };
-    const promptGeneral = { kind: "prompt", slug: "__general__", sel: [] };
-    const promptGeneralAlias = { kind: "prompt", slug: "general", sel: [firstVocab.slug] };
-    const ruleRoot = { kind: "rule", rulePath: "ROOT.md", section: null };
-    const ruleRootSec = { ...ruleRoot, section: "intro" };
-    const ruleOther = { kind: "rule", rulePath: "adapters/codex.md", section: null };
-    const guideA = { kind: "guide", slug: firstGuide.slug, section: null };
-    const guideASec = { ...guideA, section: "setup" };
-    const listsA = {
-      kind: "vocab-lists",
-      q: "a",
-      scope: "all",
-      domain: "all",
-      family: "",
-      universal: false,
-      sel: [],
-    };
-    const listsB = {
-      kind: "vocab-lists",
-      q: "ab",
-      scope: "Web",
-      domain: firstDomain.slug,
-      family: "product-experience",
-      universal: true,
-      sel: [firstVocab.slug],
-    };
-    const presetsA = { kind: "vocab-presets", presetId: null, domain: "all", sel: [] };
-    const presetsDom = { ...presetsA, domain: firstDomain.slug, sel: [firstVocab.slug] };
-    const presetsFocus = { ...presetsDom, presetId: firstPreset.id };
-    const presetsOther = { ...presetsFocus, presetId: secondPreset.id };
-    const flowA = { kind: "vocab-flows", flowId: firstFlow.id, stage: null, sel: [] };
-    const flowASel = { ...flowA, sel: [firstVocab.slug] };
-    const flowAStage1 = { ...flowA, stage: 1 };
-    const flowAStage2 = { ...flowA, stage: 2 };
-    const flowAStage1Sel = { ...flowAStage1, sel: [firstVocab.slug] };
-    const flowB = { kind: "vocab-flows", flowId: secondFlow.id, stage: null, sel: [] };
-    const domA = { kind: "vocab-domains", domainSlug: firstDomain.slug, sel: [] };
-    const domASel = { ...domA, sel: [firstVocab.slug] };
-    const domB = { kind: "vocab-domains", domainSlug: secondDomain.slug, sel: [] };
-    const sliceA = {
-      kind: "vocab-slice",
-      domainSlug: firstVocab.domainSlug,
-      sliceSlug: firstVocab.slug,
-      sel: [],
-    };
-    const sliceASel = { ...sliceA, sel: [secondVocab.slug] };
-    const sliceB = {
-      kind: "vocab-slice",
-      domainSlug: secondVocab.domainSlug,
-      sliceSlug: secondVocab.slug,
-      sel: [],
-    };
-
-    assert.equal(shouldReplaceHistory(null, catalog), true);
-    assert.equal(shouldReplaceHistory(catalog, cardsAll), false);
-    assert.equal(shouldReplaceHistory(cardsAll, cardsAllSel), true);
-    assert.equal(shouldReplaceHistory(cardsAll, cardsDesign), false);
-    assert.equal(shouldReplaceHistory(catalog, promptA), false);
-    assert.equal(shouldReplaceHistory(promptA, promptASel), true);
-    assert.equal(shouldReplaceHistory(promptA, promptGeneral), false);
-    assert.equal(shouldReplaceHistory(promptGeneral, promptGeneralAlias), true);
-    assert.equal(shouldReplaceHistory(ruleRoot, ruleRootSec), false);
-    assert.equal(shouldReplaceHistory(ruleRoot, ruleOther), false);
-    assert.equal(shouldReplaceHistory(ruleRootSec, ruleRootSec), true);
-    assert.equal(shouldReplaceHistory(guideA, guideASec), false);
-    assert.equal(shouldReplaceHistory(listsA, listsB), true);
-    assert.equal(shouldReplaceHistory(presetsA, presetsDom), true);
-    assert.equal(shouldReplaceHistory(presetsDom, presetsFocus), false);
-    assert.equal(shouldReplaceHistory(presetsFocus, presetsOther), false);
-    assert.equal(shouldReplaceHistory(flowA, flowASel), true);
-    assert.equal(shouldReplaceHistory(flowA, flowAStage1), false);
-    assert.equal(shouldReplaceHistory(flowAStage1, flowAStage2), false);
-    assert.equal(shouldReplaceHistory(flowAStage1, flowAStage1Sel), true);
-    assert.equal(shouldReplaceHistory(flowA, flowB), false);
-    assert.equal(shouldReplaceHistory(domA, domASel), true);
-    assert.equal(shouldReplaceHistory(domA, domB), false);
-    assert.equal(shouldReplaceHistory(sliceA, sliceASel), true);
-    assert.equal(shouldReplaceHistory(sliceA, sliceB), false);
   });
 });
 
-describe("NFKD diacritic-folding search and collator sorting", () => {
-  test("foldSearchText folds diacritics so bezier matches Bézier across prompt and vocab filters", () => {
-    assert.equal(foldSearchText("Bézier"), "bezier");
-    assert.equal(foldSearchText("Naïve Café"), "naive cafe");
-    assert.deepEqual(parseSearchTerms("  Bézier  Curves "), ["bezier", "curves"]);
-    assert.equal(matchesSearchTerms(["Cubic Bézier spline"], parseSearchTerms("bezier")), true);
-    assert.equal(matchesSearchTerms(["Cubic bezier spline"], parseSearchTerms("Bézier")), true);
-
-    const syntheticPrompt = {
-      ...firstPrompt,
-      slug: "bezier-test-prompt",
-      title: "Cubic Bézier Inspector",
-      summary: "Inspects naïve splines",
-    };
-    const promptHits = filterAndSortPrompts({
-      prompts: [syntheticPrompt],
-      search: "bezier naive",
-      category: "All",
-      sort: "az",
-      pinned: new Set(),
-    });
-    assert.equal(promptHits.length, 1);
-    assert.equal(promptHits[0]?.slug, "bezier-test-prompt");
-
-    const syntheticVocab = {
-      ...firstVocab,
-      slug: "bezier-vocab-test",
-      title: "Bézier Motion Curves",
-      content: "# Bézier Motion Curves\n\n- **Cubic Bézier**: easing curve",
-    };
-    assert.equal(filterVocabDocs([syntheticVocab], "bezier").length, 1);
-    const richHits = filterAndSortVocabDocs({
-      docs: [syntheticVocab],
-      query: "bezier",
-      domainSlug: "all",
-      subGroup: "all",
-      scope: "all",
-      onlySelected: false,
-      selectedIds: new Set(),
-      sort: "title",
-    });
-    assert.equal(richHits.length, 1);
-  });
-
-  test("compareLabels sorts with locale-aware numeric sensitivity", () => {
-    const labels = ["Stage 10", "stage 2", "Bézier", "Alpha"];
-    assert.deepEqual([...labels].sort(compareLabels), ["Alpha", "Bézier", "stage 2", "Stage 10"]);
-  });
+test("words are compared without case and accents, and names in the order of a person", () => {
+  assert.equal(foldSearchText("Naïve Bézier"), "naive bezier");
+  const labels = ["Stage 10", "stage 2", "Bézier", "Alpha"];
+  assert.deepEqual([...labels].sort(compareLabels), ["Alpha", "Bézier", "stage 2", "Stage 10"]);
 });

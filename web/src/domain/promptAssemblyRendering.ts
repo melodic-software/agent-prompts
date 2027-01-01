@@ -1,10 +1,4 @@
-import type {
-  EffectiveSettings,
-  ParamValuesMap,
-  Profile,
-  PromptItem,
-  SessionOverrides,
-} from "./types.ts";
+import type { EffectiveSettings, ParamValuesMap, PromptItem } from "./types.ts";
 
 export function sameStringList(a: readonly string[], b: readonly string[]): boolean {
   return a.length === b.length && a.every((v, idx) => v === b[idx]);
@@ -21,49 +15,37 @@ export function savedParamValue(
   return saved;
 }
 
-export function getParamValue(
+export function getEffectiveParamValue(
   item: PromptItem,
   name: string,
-  paramValues: ParamValuesMap,
-  profile: Profile,
-  sessionOverrides: SessionOverrides,
-): string {
-  const saved = savedParamValue(item, name, paramValues);
-  if (saved !== undefined) return saved;
-  if (name === "SCOPE") {
-    const effScope = (sessionOverrides.scope ?? profile.defaultScope).trim();
-    if (effScope) return effScope;
-  }
-  return item.params.find((p) => p.name === name)?.default ?? "";
-}
-
-export function renderParameterizedBody(
-  item: PromptItem,
   effective: EffectiveSettings,
   paramValues: ParamValuesMap,
-  profile: Profile,
-  sessionOverrides: SessionOverrides,
 ): string {
+  if (name === "DELIVERY_MODE") return effective.deliveryMode;
+  if (name === "OUTPUT_MODE" && effective.taskOutputMode !== null) return effective.taskOutputMode;
+  if (name === "HARNESS_OVERLAY") {
+    return effective.harness === "auto" ? "auto" : `harnesses/${effective.harness}.md`;
+  }
+  const saved = savedParamValue(item, name, paramValues);
+  if (saved !== undefined) return saved;
+  const scope = name === "SCOPE" ? effective.scope.trim() : "";
+  return scope || (item.params.find((p) => p.name === name)?.default ?? "");
+}
+
+export function renderParameterizedBody(item: PromptItem, param: (name: string) => string): string {
   const raw = item.promptMd ?? item.verbatimMd ?? "";
   if (!raw) return "";
 
-  if (item.kind === "workflow") {
-    const brief = getParamValue(item, "TASK_BRIEF", paramValues, profile, sessionOverrides).trim();
-    return brief ? `${raw.trim()}\n\n## Task brief\n\n${brief}` : raw.trim();
-  }
+  const brief = param("TASK_BRIEF").trim();
+  const fillWith = (value: (name: string) => string) =>
+    item.kind === "workflow" ? raw.trim() : fillParameters(raw, item, value);
+  const body = fillWith(param);
+  const isPlaced = body !== fillWith((name) => (name === "TASK_BRIEF" ? "" : param(name)));
+  return brief && !isPlaced ? `${body}\n\n## Task brief\n\n${brief}` : body;
+}
 
-  const valueMap = new Map<string, string>();
-  for (const p of item.params) {
-    if (p.name === "DELIVERY_MODE") valueMap.set(p.name, effective.deliveryMode);
-    else if (p.name === "HARNESS_OVERLAY") {
-      valueMap.set(
-        p.name,
-        effective.harness === "auto" ? "auto" : `harnesses/${effective.harness}.md`,
-      );
-    } else {
-      valueMap.set(p.name, getParamValue(item, p.name, paramValues, profile, sessionOverrides));
-    }
-  }
+function fillParameters(raw: string, item: PromptItem, param: (name: string) => string): string {
+  const valueMap = new Map(item.params.map(({ name }) => [name, param(name)]));
 
   const fill = (text: string) =>
     text.replace(/\{\{([A-Z0-9_]+)\}\}/g, (placeholder, key) => valueMap.get(key) ?? placeholder);
@@ -96,17 +78,12 @@ const GENERAL_EMPTY_TASK_DIRECTIVES: Record<string, string> = {
     "Run a read-only, impact-ranked audit of the current repository covering friction, hotspots, overengineering, duplication, weak or tautological tests, embedded scripts or mixed formats, brittle cross-boundary paths, style/template drift, unjustified suppressions, performance/token/hook bottlenecks, dead code, missing determinism, and rule gaps. Make no edits until findings are approved.",
 };
 
-export function resolveGeneralTaskSection(
-  item: PromptItem,
-  paramValues: ParamValuesMap,
-  profile: Profile,
-  sessionOverrides: SessionOverrides,
-): string {
-  const brief = getParamValue(item, "TASK_BRIEF", paramValues, profile, sessionOverrides).trim();
+export function resolveGeneralTaskSection(param: (name: string) => string): string {
+  const brief = param("TASK_BRIEF").trim();
   if (brief) return brief;
-  const mode = getParamValue(item, "EMPTY_TASK_MODE", paramValues, profile, sessionOverrides);
-  if (mode.trim() === "omit") return "";
-  return GENERAL_EMPTY_TASK_DIRECTIVES[mode.trim()] ?? DEFAULT_GENERAL_EMPTY_TASK_DIRECTIVE;
+  const mode = param("EMPTY_TASK_MODE").trim();
+  if (mode === "omit") return "";
+  return GENERAL_EMPTY_TASK_DIRECTIVES[mode] ?? DEFAULT_GENERAL_EMPTY_TASK_DIRECTIVE;
 }
 
 export function stripStandalonePlaceholderFooter(standalone: string): string {

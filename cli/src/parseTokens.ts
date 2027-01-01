@@ -1,10 +1,6 @@
 import { CONTEXT_LOADING_MODES, OUTPUT_MODES } from "../../web/src/domain/effectiveSettings.ts";
-import type {
-  ContextLoading,
-  OutputMode,
-  RefPin,
-  VocabCopyMode,
-} from "../../web/src/domain/types.ts";
+import type { ContextLoading, OutputMode, RefPin } from "../../web/src/domain/types.ts";
+import type { ListFormat } from "../../web/src/domain/vocabForm.ts";
 import {
   COMMAND_NAMES,
   type CommandName,
@@ -14,12 +10,24 @@ import {
   REF_PINS,
   VOCAB_FORMATS,
 } from "./constants.ts";
-import { usageError } from "./errors.ts";
+import { type CliError, usageError } from "./errors.ts";
 
 export interface TokenCursor {
   readonly argv: readonly string[];
   index: number;
+  readonly given: Set<string>;
 }
+
+export const startCursor = (argv: readonly string[]): TokenCursor => ({
+  argv,
+  index: 0,
+  given: new Set(),
+});
+
+const REPEATABLE: ReadonlySet<string> = new Set([FLAGS.VOCAB, FLAGS.PARAM]);
+
+export const givenTwice = (option: string): CliError =>
+  usageError(`${option} is given twice: leave out one of them.`);
 
 export interface OptionToken {
   readonly flag: string;
@@ -65,7 +73,7 @@ export function isContextLoading(value: string): value is ContextLoading {
   return CONTEXT_LOADING_MODES.some((mode) => mode === value);
 }
 
-export function isVocabFormat(value: string): value is VocabCopyMode {
+export function isVocabFormat(value: string): value is ListFormat {
   return VOCAB_FORMATS.some((format) => format === value);
 }
 
@@ -84,8 +92,10 @@ export function consumeOptionValue(
   flag: string,
   inlineValue: string | null,
 ): string {
+  if (cursor.given.has(flag) && !REPEATABLE.has(flag)) throw givenTwice(flag);
+  cursor.given.add(flag);
   if (inlineValue !== null) {
-    if (!inlineValue) throw usageError(`Option ${flag} requires a non-empty value.`);
+    if (!inlineValue.trim()) throw usageError(`Option ${flag} requires a non-empty value.`);
     return inlineValue;
   }
   const next = cursor.argv[cursor.index + 1];
@@ -94,7 +104,7 @@ export function consumeOptionValue(
       `Option ${flag} requires a value. Write ${flag}=<value> if it starts with "-".`,
     );
   }
-  if (!next) {
+  if (!next.trim()) {
     throw usageError(`Option ${flag} requires a non-empty value.`);
   }
   cursor.index += 1;

@@ -1,5 +1,5 @@
 import { CARD_STAGES_LIFECYCLE } from "../taxonomy.ts";
-import type { EffectiveSettings, LifecycleStage, Manifest, RuleDoc } from "./types.ts";
+import type { LifecycleStage, Manifest, RuleDoc } from "./types.ts";
 
 function stageShortLabel(index: number): string {
   return CARD_STAGES_LIFECYCLE[index] ?? `${index}`;
@@ -169,17 +169,6 @@ export function resolveStageRuleDocs(
   return [...new Set(wantedIds)]
     .map((id) => byId.get(id))
     .filter((doc): doc is RuleDoc => Boolean(doc));
-}
-
-export function resolveActiveRuleDocs(
-  manifest: Manifest,
-  effective: Pick<
-    EffectiveSettings,
-    "outputMode" | "wrapperOn" | "lifecycleStage" | "customRuleRefs"
-  >,
-): readonly RuleDoc[] {
-  if (effective.outputMode === "task-only" || !effective.wrapperOn) return [];
-  return resolveStageRuleDocs(manifest, effective.lifecycleStage, effective.customRuleRefs);
 }
 
 export function buildStageContextBlock(stage: LifecycleStage): string {

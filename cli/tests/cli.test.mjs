@@ -14,13 +14,8 @@ import {
   createGeneralSessionItem,
   rawBaseUrl,
 } from "../../web/src/domain/sources.ts";
-import {
-  buildVocabCompactUrls,
-  buildVocabDiagnosticPrompt,
-  buildVocabTermSnippet,
-  LEGACY_VOCAB_SLUG_ALIASES,
-  resolveVocabDocs,
-} from "../../web/src/domain/vocabulary.ts";
+import { inForm, writeLists } from "../../web/src/domain/vocabForm.ts";
+import { LEGACY_VOCAB_SLUG_ALIASES, resolveVocabDocs } from "../../web/src/domain/vocabulary.ts";
 import { EXIT_ERROR, EXIT_OK, EXIT_USAGE } from "../src/constants.ts";
 import { main } from "../src/main.ts";
 
@@ -183,10 +178,20 @@ describe("agent-prompts CLI compose parity with assemble.ts", () => {
         vocabs: [vocabA, vocabB],
       },
       paramValues: { [generalItem.slug]: { TASK_BRIEF: taskText } },
-      vocabDocs: resolveVocabDocs(sharedManifest.vocabularies, [vocabA, vocabB]),
+      vocabDocs: inForm(resolveVocabDocs(sharedManifest.vocabularies, [vocabA, vocabB]), {}),
     });
 
     assert.equal(res.stdout, `${expected.text}\n`);
+  });
+
+  test("attaches vocabulary without its explanations unless they are asked for", () => {
+    const args = ["compose", "--mode", "compact", "--vocab", "composition"];
+    const terms = runCli(args).stdout;
+    assert.match(terms, /^- Counterchange$/m);
+    assert.doesNotMatch(terms, /composition\.md/);
+    const explained = runCli([...args, "--explained"]).stdout;
+    assert.match(explained, /- Vocabulary: \S+\/composition\.md/);
+    assert.doesNotMatch(explained, /^- Counterchange/m);
   });
 
   test("composes task prompt across compact, inline, and task-only modes with exact parity", () => {
@@ -198,13 +203,17 @@ describe("agent-prompts CLI compose parity with assemble.ts", () => {
     assert.ok(firstParam);
     const adapter = pickFirstAdapterSlug();
 
-    for (const mode of ["compact", "inline", "task-only"]) {
+    for (const [mode, refPin] of [
+      ["compact", "sha"],
+      ["inline", "main"],
+      ["task-only", "main"],
+    ]) {
       const res = runCli([
         "compose",
         taskItem.slug,
         `--mode=${mode}`,
         `--adapter=${adapter}`,
-        "--ref=sha",
+        ...(refPin === "main" ? [] : [`--ref=${refPin}`]),
         "--param",
         `${firstParam.name}=custom-value`,
         "--json",
@@ -221,7 +230,7 @@ describe("agent-prompts CLI compose parity with assemble.ts", () => {
           ...EMPTY_SESSION_OVERRIDES,
           outputMode: mode,
           harness: adapter,
-          refPin: "sha",
+          refPin,
         },
         paramValues: { [taskItem.slug]: { [firstParam.name]: "custom-value" } },
       });
@@ -254,12 +263,8 @@ describe("agent-prompts CLI compose parity with assemble.ts", () => {
       item: workflowItem,
       profile: createDefaultUniversalProfile(),
       overridesOn: false,
-      sessionOverrides: {
-        ...EMPTY_SESSION_OVERRIDES,
-        outputMode: "compact",
-        wrapperOn: false,
-        voiceSteOn: true,
-      },
+      sessionOverrides: { ...EMPTY_SESSION_OVERRIDES, outputMode: "compact", wrapperOn: false },
+      addendum: sharedManifest.cards.find((card) => card.slug === "ste-voice").content.trim(),
       paramValues: { [workflowItem.slug]: { TASK_BRIEF: "Investigate intermittent timeout" } },
     });
 
@@ -291,26 +296,25 @@ describe("agent-prompts CLI card and vocab commands", () => {
     assert.equal(parsed.totalWords, discover.words + deliver.words);
   });
 
-  test("renders vocab slices in terms, diagnostic, and urls formats with exact parity", () => {
-    const first = sharedManifest.vocabularies[0];
-    const second = sharedManifest.vocabularies[1];
-    assert.ok(first && second);
-    const docs = [first, second];
-
-    const termsRes = runCli(["vocab", first.slug, second.slug]);
-    assert.equal(termsRes.code, EXIT_OK);
-    assert.equal(termsRes.stdout, `${buildVocabTermSnippet(docs)}\n`);
-
-    const diagRes = runCli(["vocab", first.slug, second.slug, "--format", "diagnostic"]);
-    assert.equal(diagRes.code, EXIT_OK);
-    assert.equal(diagRes.stdout, `${buildVocabDiagnosticPrompt(docs)}\n`);
-
-    const urlsRes = runCli(["vocab", first.slug, second.slug, "--format", "urls", "--ref", "sha"]);
-    assert.equal(urlsRes.code, EXIT_OK);
-    assert.equal(
-      urlsRes.stdout,
-      `${buildVocabCompactUrls(docs, rawBaseUrl(sharedManifest, "sha"))}\n`,
-    );
+  test("renders vocab slices in every format, for every purpose, with exact parity", () => {
+    const slugs = ["composition", "typography"];
+    const docs = resolveVocabDocs(sharedManifest.vocabularies, slugs);
+    const expected = (form, pin = "main") =>
+      `${writeLists({ docs, format: "terms", rawBase: rawBaseUrl(sharedManifest, pin), ...form })}\n`;
+    const cases = [
+      [[], expected({})],
+      [["--explained"], expected({ explained: true })],
+      [["--purpose", "check"], expected({ purpose: "check" })],
+      [["--purpose=none"], expected({ purpose: null })],
+      [["--format", "checklist"], expected({ format: "checklist" })],
+      [["--format", "urls", "--ref", "sha"], expected({ format: "urls" }, "sha")],
+    ];
+    for (const [options, text] of cases) {
+      const res = runCli(["vocab", ...slugs, ...options]);
+      assert.equal(res.code, EXIT_OK, options.join(" "));
+      assert.equal(res.stdout, text, options.join(" "));
+    }
+    assert.equal(new Set(cases.map(([, text]) => text)).size, cases.length);
 
     const legacyEntry = Object.entries(LEGACY_VOCAB_SLUG_ALIASES)[0];
     if (legacyEntry) {
@@ -349,6 +353,21 @@ describe("agent-prompts CLI validation and exit codes", () => {
       ["card", "--unknown"],
       ["vocab"],
       ["vocab", "api-design", "--format", "invalid"],
+      ["vocab", "api-design", "--purpose", "invalid"],
+      ["vocab", "api-design", "--format", "checklist", "--purpose", "check"],
+      ["vocab", "api-design", "--format", "urls", "--explained"],
+      ["vocab", "api-design", "--ref", "sha"],
+      ["compose", "--scope", "a", "--scope", "b"],
+      ["compose", "--param", "TASK_BRIEF=a", "--param", "TASK_BRIEF=b"],
+      ["compose", "--task", " "],
+      ["compose", "--scope= "],
+      ["vocab", "api-design", "--purpose", "check", "--purpose", "none"],
+      ["compose", "--explained"],
+      ["compose", "--mode", "inline", "--ref", "sha"],
+      ["compose", "--ref", "main", "--mode", "task-only"],
+      ["compose", "--mode", "task-only", "--profile-url", "https://example.com/own.md"],
+      ["compose", "--stage", "verify", "--no-wrapper"],
+      ["vocab", "api-design", "--explained=yes"],
       ["vocab", "api-design", "--unknown"],
     ];
 
@@ -441,6 +460,91 @@ describe("agent-prompts CLI validation and exit codes", () => {
     assert.match(badRepo.stderr, /Invalid prompt repository/);
   });
 
+  test("an option that the copy would not hold is an error with a way out", () => {
+    const cases = [
+      ["audit-dependencies --delivery=end-to-end", "--param OUTPUT_MODE=apply"],
+      [
+        "ablate-agent-text --delivery=end-to-end --param=OUTPUT_MODE=draft-pr",
+        "--param OUTPUT_MODE=apply",
+      ],
+      ["interrogate-change --delivery=end-to-end", "--delivery read-only"],
+      [
+        "ablate-agent-text --param=OUTPUT_MODE=draft-pr --delivery=ask-before-commit",
+        "--delivery ask-before-commit rules it out",
+      ],
+      [
+        "simplify-repository --param=DELIVERY_MODE=end-to-end --delivery=read-only",
+        "--delivery read-only rules it out",
+      ],
+      [
+        "debug-and-recover --mode=task-only --delivery=read-only",
+        "--mode compact or --mode inline",
+      ],
+      [
+        "audit-dependencies --mode=task-only --context=exhaustive",
+        "--mode compact or --mode inline",
+      ],
+      [
+        "audit-dependencies --mode=task-only --context=progressive",
+        "--mode compact or --mode inline",
+      ],
+      ["audit-branch-security --mode=task-only --scope=src", "--mode compact or --mode inline"],
+      ["audit-dependencies --scope=a --param=SCOPE=b", "--param SCOPE=b rules it out"],
+      ["audit-dependencies --param=SCOPE=", "--mode inline or --mode task-only"],
+      ["audit-dependencies --mode=task-only --adapter=cursor", "--mode compact or --mode inline"],
+      ["general --mode=task-only --no-wrapper", "--mode compact or --mode inline"],
+      ["general --stage=custom", "--mode inline"],
+      ["general --stage=verify --no-wrapper", "--no-wrapper rules it out"],
+      ["general --param=EMPTY_TASK_MODE=omit --task=x", "--task rules it out"],
+      ["general --param=TASK_BRIEF=y --task=x", "--task rules it out"],
+      ["general --mode=inline --ref=sha", "--mode compact"],
+      ["general --explained", "name one with --vocab"],
+    ];
+    for (const [line, wayOut] of cases) {
+      const res = runCli(["compose", ...line.split(" ")]);
+      assert.equal(res.code, EXIT_USAGE, line);
+      assert.equal(res.stdout, "", line);
+      assert.match(res.stderr, /would have no effect/, line);
+      assert.ok(res.stderr.includes(wayOut), `${line}: ${res.stderr}`);
+    }
+  });
+
+  test("an option that the copy holds is taken, also when it names the standard value", () => {
+    for (const line of [
+      "ablate-agent-text --delivery=ask-before-merge --param=OUTPUT_MODE=draft-pr",
+      "ablate-agent-text --delivery=end-to-end --param=OUTPUT_MODE=apply",
+      "general --mode=task-only --context=exhaustive",
+      "general --stage=auto --context=progressive --adapter=auto --ref=main",
+      "general --mode=inline --stage=custom",
+      "simplify-repository --delivery=read-only --param=DELIVERY_MODE=read-only",
+    ]) {
+      assert.equal(runCli(["compose", ...line.split(" ")]).stderr, "", line);
+    }
+    for (const { slug, params } of sharedManifest.prompts) {
+      const named = params
+        .filter(({ name, kind }) => kind !== "harness" && name !== "TASK_BRIEF")
+        .map((param) => `--param=${param.name}=${param.default}`);
+      for (const mode of ["compact", "inline", "task-only"]) {
+        const argv = ["compose", slug, "--mode", mode, "--json"];
+        const plain = runCli(argv);
+        const { deliveryMode } = JSON.parse(plain.stdout).effective;
+        const isPrinted = mode !== "task-only";
+        const delivery = isPrinted ? [`--delivery=${deliveryMode}`] : [];
+        const res = runCli([...argv, ...named, ...delivery]);
+        assert.equal(res.stderr, "", `${slug} ${mode}`);
+        assert.equal(JSON.parse(res.stdout).text, JSON.parse(plain.stdout).text, slug);
+      }
+    }
+  });
+
+  test("a checkout without the card behind --voice-ste is an error, not a silent omission", () => {
+    const res = runCli(["compose", "--voice-ste"], {
+      loadCatalog: () => ({ ...sharedManifest, cards: [] }),
+    });
+    assert.equal(res.code, EXIT_ERROR);
+    assert.match(res.stderr, /Unknown card slug\(s\): ste-voice/);
+  });
+
   test("warns on stderr when emitting raw URLs from a fallback placeholder repo, and stays silent offline", () => {
     const placeholderManifest = { ...sharedManifest, repo: "owner/agent-prompts" };
     const vocabSlug = sharedManifest.vocabularies[0]?.slug;
@@ -485,7 +589,7 @@ describe("agent-prompts CLI validation and exit codes", () => {
       ["card", cardSlug],
       ["list", "adapters"],
       ["vocab", vocabSlug, "--format", "terms"],
-      ["vocab", vocabSlug, "--format", "diagnostic"],
+      ["vocab", vocabSlug, "--purpose", "check"],
     ]) {
       const offlineRes = runPlaceholder(argv);
       assert.equal(offlineRes.code, EXIT_OK);

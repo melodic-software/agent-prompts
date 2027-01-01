@@ -1,0 +1,255 @@
+.prompt-sheet {
+  border-radius: var(--radius-l);
+  overflow: clip;
+  background: var(--panel);
+  box-shadow: var(--shadow);
+}
+
+.prompt-sheet > .nest {
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.prompt-setup {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: var(--space-2) var(--space-6);
+  padding: var(--space-3) var(--space-4) 0;
+}
+
+.prompt-setup > .permission {
+  flex: 1 1 46rem;
+}
+
+.prompt-setup > .your-rules {
+  flex: 0 1 20rem;
+}
+
+.values {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3) 14px;
+  padding: var(--space-3) var(--space-4) 14px;
+}
+
+.value {
+  flex: 1 1 170px;
+  min-width: 0;
+}
+
+.value:not([data-long], [data-task]) {
+  max-width: 340px;
+}
+
+.value[data-long] {
+  flex: 2 1 330px;
+}
+
+.value[data-task] {
+  flex: 3 1 330px;
+}
+
+.value > label {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  margin-bottom: var(--space-1);
+  font-weight: 600;
+}
+
+.value > small {
+  display: block;
+  margin-top: 3px;
+  color: var(--ink-muted);
+  overflow-wrap: anywhere;
+}
+
+.value > textarea {
+  min-height: 58px;
+  max-height: 40dvh;
+}
+
+.needed {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  padding: 0 7px;
+  border-radius: 9px;
+  background: var(--signal);
+  color: var(--on-signal);
+  font-size: var(--text-s);
+  line-height: var(--line-s);
+}
+
+.needed .icon {
+  width: 13px;
+  height: 13px;
+}
+
+.value[data-missing] > :is(input, textarea) {
+  border: 2px solid var(--ink);
+  background: color-mix(in oklab, var(--signal) 16%, var(--panel));
+}
+
+.prompt-part {
+  margin-top: 14px;
+}
+
+.prompt-part-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px var(--space-2);
+}
+
+.prompt-part-head > h2 + span {
+  font-weight: 600;
+}
+
+.prompt-part-head + .card-grid {
+  margin-top: var(--space-2);
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  min-height: 28px;
+  padding: 0 11px;
+  border-radius: 14px;
+  background: var(--t2);
+  color: var(--deep);
+  font-weight: 600;
+}
+
+.chip:hover {
+  background: var(--t3);
+  text-decoration: none;
+}
+
+.more {
+  margin-top: var(--space-4);
+}
+
+.more > summary {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0 var(--space-3);
+  width: fit-content;
+  min-height: 28px;
+  list-style: none;
+}
+
+.more > summary::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border: solid var(--ink-muted);
+  border-width: 0 1.5px 1.5px 0;
+  transform: translateY(-2px) rotate(-45deg);
+}
+
+.more[open] > summary::before {
+  transform: translateY(-3px) rotate(45deg);
+}
+
+.more > :not(summary) {
+  max-width: 720px;
+  padding: var(--space-2) 0 var(--space-3) 19px;
+}
+
+.prompt-more {
+  margin-top: 10px;
+  border-radius: var(--radius-m);
+  overflow: clip;
+  background: var(--panel);
+  box-shadow: var(--shadow);
+}
+
+.prompt-part + .prompt-more {
+  margin-top: 14px;
+}
+
+.prompt-more > summary {
+  align-items: center;
+  gap: 0 var(--space-2);
+  width: auto;
+  min-height: 38px;
+  padding: var(--space-1) 14px;
+  color: var(--deep);
+}
+
+.prompt-more > summary:hover {
+  background: var(--t1);
+}
+
+.prompt-more[open] > summary {
+  background: var(--pale);
+}
+
+.prompt-more > summary:focus-visible {
+  outline-offset: -2px;
+}
+
+.prompt-more > summary > .icon {
+  color: var(--edge);
+}
+
+.prompt-more > summary > h2 {
+  font-size: var(--text-m);
+  line-height: var(--line-m);
+}
+
+.prompt-more > :not(summary) {
+  max-width: 800px;
+  padding: var(--space-3) var(--space-4) var(--space-4);
+}
+
+.more-acts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2) var(--space-4);
+  padding-top: var(--space-3);
+}
+
+@media (width < 860px) {
+  .more > summary {
+    align-items: center;
+    min-height: 44px;
+  }
+
+  .prompt-setup > * {
+    flex: 1 1 100%;
+  }
+
+  .value,
+  .value[data-long],
+  .value[data-task] {
+    flex: 1 1 100%;
+  }
+
+  .value:not([data-long], [data-task]) {
+    max-width: none;
+  }
+
+  .prompt-setup,
+  .values {
+    padding-inline: var(--space-3);
+  }
+
+  .chip {
+    min-height: 44px;
+    border-radius: 22px;
+  }
+}
+
+@media (forced-colors: active) {
+  .prompt-sheet,
+  .prompt-more,
+  .chip,
+  .needed {
+    border: 1px solid CanvasText;
+  }
+}

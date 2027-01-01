@@ -1,0 +1,151 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Services that explain vocabulary to a person, and the questions for them",
+  "description": "A new service or question is a new entry here; no code changes. The tests check this file.",
+  "type": "object",
+  "required": ["defaultService", "services", "listGroups", "questions"],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "defaultService": {
+      "type": "string",
+      "description": "The id of the service that a new browser starts with."
+    },
+    "services": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/service"
+      }
+    },
+    "listGroups": {
+      "type": "object",
+      "description": "Kinds of lists that a question can be meant for.",
+      "additionalProperties": {
+        "$ref": "#/$defs/listGroup"
+      }
+    },
+    "questions": {
+      "type": "array",
+      "minItems": 1,
+      "description": "In the order of the menu; the first that fits is the main one. Of several with the same label, only the first that fits is shown.",
+      "items": {
+        "$ref": "#/$defs/question"
+      }
+    }
+  },
+  "$defs": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+    },
+    "address": {
+      "type": "string",
+      "pattern": "^https://[^\\s{}]+=\\{question\\}$"
+    },
+    "service": {
+      "type": "object",
+      "required": ["id", "name", "ask", "start", "maxAddressLength"],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "ask": {
+          "$ref": "#/$defs/address",
+          "description": "Opens the service with a question. {question} stands for it."
+        },
+        "pictures": {
+          "$ref": "#/$defs/address",
+          "description": "The same for its search for pictures, if it has one."
+        },
+        "start": {
+          "type": "string",
+          "pattern": "^https://[^\\s{}]+$",
+          "description": "Opens the service without a question."
+        },
+        "maxAddressLength": {
+          "type": "integer",
+          "minimum": 500,
+          "description": "The longest address, in characters, that was seen to arrive whole."
+        }
+      }
+    },
+    "listGroup": {
+      "type": "object",
+      "required": ["domains", "lists", "except"],
+      "additionalProperties": false,
+      "properties": {
+        "domains": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/id"
+          },
+          "description": "All lists of these domains belong to it,"
+        },
+        "lists": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/id"
+          },
+          "description": "and these lists of other domains,"
+        },
+        "except": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/id"
+          },
+          "description": "but not these."
+        }
+      }
+    },
+    "question": {
+      "type": "object",
+      "required": ["id", "label", "about", "text", "for"],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "label": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 30
+        },
+        "about": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 90,
+          "description": "The help on hover: what the person gets."
+        },
+        "text": {
+          "type": "string",
+          "pattern": "\\{terms\\}",
+          "description": "{terms}: the terms; {field}: domain, list and section, which make an ambiguous term clear; {list}: the name of the list."
+        },
+        "for": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "enum": ["term", "section", "choice", "list"]
+          }
+        },
+        "lists": {
+          "type": "string",
+          "description": "The name of a group in listGroups; without it, the question fits every list."
+        },
+        "search": {
+          "const": "pictures",
+          "description": "Uses the address for pictures; a service without one does not offer the question."
+        }
+      }
+    }
+  }
+}

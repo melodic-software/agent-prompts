@@ -1,25 +1,6 @@
-import { useEffect } from "react";
-
-import { buildAssembledPrompt } from "../domain/assemble.ts";
-import type {
-  Manifest,
-  ParamValuesMap,
-  Profile,
-  PromptItem,
-  SessionOverrides,
-  VocabDoc,
-} from "../domain/types.ts";
+import { useEffect, useEffectEvent } from "react";
 
 const FIELD_TAGS = new Set(["INPUT", "TEXTAREA", "SELECT"]);
-const SEARCH_INPUT_IDS = [
-  "catalogSearch",
-  "cardsSearch",
-  "railSearch",
-  "rulesSearch",
-  "vocabSearch",
-  "guidesSearch",
-];
-
 function isEditableNode(node: unknown): boolean {
   if (!node || typeof node !== "object") return false;
   const el = node as { readonly tagName?: string; readonly isContentEditable?: boolean };
@@ -31,21 +12,21 @@ function isEditableContext(event: KeyboardEvent): boolean {
   return isEditableNode(event.target) || isEditableNode(document.activeElement);
 }
 
+const TEXTLESS_INPUTS = new Set(["checkbox", "radio", "button", "submit", "file", "range"]);
+
+function isTextEntry(node: unknown): boolean {
+  if (!isEditableNode(node)) return false;
+  const { tagName, type = "" } = node as { readonly tagName?: string; readonly type?: string };
+  return tagName !== "SELECT" && !(tagName === "INPUT" && TEXTLESS_INPUTS.has(type));
+}
+
 function hasOpenDialog(): boolean {
   return Boolean(
     typeof document.querySelector === "function" && document.querySelector("dialog[open]"),
   );
 }
 
-function focusFirstSearchInput(): boolean {
-  if (typeof document.getElementById !== "function") return false;
-  const target = SEARCH_INPUT_IDS.map((id) => document.getElementById(id)).find(Boolean);
-  if (!target) return false;
-  target.focus();
-  return true;
-}
-
-function isComposingEvent(event: KeyboardEvent): boolean {
+export function isComposingEvent(event: KeyboardEvent): boolean {
   return event.isComposing || event.keyCode === 229;
 }
 
@@ -57,97 +38,53 @@ function isCopyShortcut(event: KeyboardEvent): boolean {
   return isModKey(event) && event.shiftKey && !event.altKey && event.key.toLowerCase() === "c";
 }
 
-function isPickerShortcut(event: KeyboardEvent): boolean {
+function isSearchShortcut(event: KeyboardEvent): boolean {
   return isModKey(event) && !event.shiftKey && !event.altKey && event.key.toLowerCase() === "k";
+}
+
+function isUndoShortcut(event: KeyboardEvent): boolean {
+  return isModKey(event) && !event.shiftKey && !event.altKey && event.key.toLowerCase() === "z";
 }
 
 function canRunPlainShortcut(event: KeyboardEvent): boolean {
   return !isModKey(event) && !event.altKey && !isEditableContext(event) && !hasOpenDialog();
 }
 
-function handlePlainShortcut(event: KeyboardEvent, onOpenShortcuts?: () => void): void {
-  if (!canRunPlainShortcut(event)) return;
-  if (event.key === "/") {
-    if (focusFirstSearchInput()) event.preventDefault();
-    return;
-  }
-  if (event.key === "?" && onOpenShortcuts) {
-    event.preventDefault();
-    onOpenShortcuts();
-  }
+function handleUndoShortcut(event: KeyboardEvent, onUndo: () => void): void {
+  if (isTextEntry(event.target) || isTextEntry(document.activeElement)) return;
+  event.preventDefault();
+  onUndo();
 }
 
-export interface UseAppShortcutsOptions {
-  readonly manifest: Manifest;
-  readonly selectedItem: PromptItem;
-  readonly activeProfile: Profile;
-  readonly overridesOn: boolean;
-  readonly sessionOverrides: SessionOverrides;
-  readonly paramValues: ParamValuesMap;
-  readonly attachedVocabs: readonly VocabDoc[];
-  readonly copyText: (text: string, message?: string) => Promise<void>;
-  readonly onOpenPicker: () => void;
-  readonly onOpenShortcuts?: () => void;
-  readonly canCopyPrompt?: boolean;
+interface AppShortcuts {
+  readonly onCopy: () => void;
+  readonly onUndo: () => void;
+  readonly onSearch: () => void;
+  readonly slashOpensSearch: boolean;
 }
 
-export function useAppShortcuts(options: UseAppShortcutsOptions) {
-  const {
-    manifest,
-    selectedItem,
-    activeProfile,
-    overridesOn,
-    sessionOverrides,
-    paramValues,
-    attachedVocabs,
-    copyText,
-    onOpenPicker,
-    onOpenShortcuts,
-    canCopyPrompt,
-  } = options;
+export function useAppShortcuts(options: AppShortcuts) {
+  const { onCopy, onUndo, onSearch, slashOpensSearch } = options;
+
+  const onKeyDown = useEffectEvent((event: KeyboardEvent) => {
+    if (isComposingEvent(event)) return;
+    if (isCopyShortcut(event)) {
+      event.preventDefault();
+      if (!event.repeat) onCopy();
+    } else if (isUndoShortcut(event)) {
+      handleUndoShortcut(event, onUndo);
+    } else if (
+      isSearchShortcut(event) ||
+      (slashOpensSearch && event.key === "/" && canRunPlainShortcut(event))
+    ) {
+      event.preventDefault();
+      onSearch();
+    }
+  });
 
   useEffect(() => {
-    function triggerCopy(event: KeyboardEvent) {
-      if (hasOpenDialog() || !(canCopyPrompt ?? true)) return;
-      event.preventDefault();
-      const { text } = buildAssembledPrompt({
-        manifest,
-        item: selectedItem,
-        profile: activeProfile,
-        overridesOn,
-        sessionOverrides,
-        paramValues,
-        vocabDocs: attachedVocabs,
-      });
-      void copyText(text, `Copied "${selectedItem.title}"`);
-    }
-
-    function onKeyDown(event: KeyboardEvent) {
-      if (isComposingEvent(event)) return;
-      if (isCopyShortcut(event)) {
-        triggerCopy(event);
-        return;
-      }
-      if (isPickerShortcut(event)) {
-        event.preventDefault();
-        onOpenPicker();
-        return;
-      }
-      handlePlainShortcut(event, onOpenShortcuts);
-    }
-    window.addEventListener("keydown", onKeyDown);
-    return () => window.removeEventListener("keydown", onKeyDown);
-  }, [
-    manifest,
-    selectedItem,
-    activeProfile,
-    overridesOn,
-    sessionOverrides,
-    paramValues,
-    attachedVocabs,
-    copyText,
-    onOpenPicker,
-    onOpenShortcuts,
-    canCopyPrompt,
-  ]);
+    const listen = (event: KeyboardEvent) => onKeyDown(event);
+    window.addEventListener("keydown", listen);
+    return () => window.removeEventListener("keydown", listen);
+  }, []);
 }

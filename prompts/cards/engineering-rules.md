@@ -1,6 +1,6 @@
-Re-anchor on the engineering kernel:
+Re-anchor on the engineering rules:
 
-- Classify first. Act on A, align before B, fail closed on C. Ask only unresolved questions.
+- Do clear work; align before unclear work; fail closed on high risk. Ask only unresolved questions.
 - Read sources verbatim. Cite evidence, flag gaps and challenge assumptions.
 - Reuse org-wide. Share through pinned contracts.
 - Resolve by opaque permanent ID. Renames change only data.

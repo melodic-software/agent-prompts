@@ -1,127 +1,101 @@
 import assert from "node:assert/strict";
 import { describe, test } from "node:test";
 
-import { useState } from "react";
-
-import { EMPTY_SESSION_OVERRIDES } from "../src/domain/effectiveSettings.ts";
-import { createDefaultUniversalProfile } from "../src/domain/sources.ts";
 import { act, setupHookHarness } from "./hook-harness.mjs";
-import { manifest } from "./support.mjs";
 
 describe("useAppShortcuts", () => {
   let useAppShortcuts;
-  const { fakes, renderHook } = setupHookHarness(async () => {
+  const { fakes, browser, renderHook } = setupHookHarness(async () => {
     ({ useAppShortcuts } = await import("../src/state/useAppShortcuts.ts"));
   });
 
-  test("handles Mod+Shift+C, IME composition, editable inputs, and open dialogs", async () => {
-    let openDialog = false;
-    fakes.document.activeElement = null;
-    fakes.document.querySelector = (selector) =>
-      selector === "dialog[open]" && openDialog ? {} : null;
-
-    const copied = [];
-    let pickerOpens = 0;
-    let shortcutOpens = 0;
-    const selectedItem = manifest.prompts[0];
-    const activeProfile = createDefaultUniversalProfile();
-
-    const hook = await renderHook(() => {
-      const [canCopyPrompt, setCanCopyPrompt] = useState(true);
-      useAppShortcuts({
-        manifest,
-        selectedItem,
-        activeProfile,
-        overridesOn: false,
-        sessionOverrides: EMPTY_SESSION_OVERRIDES,
-        paramValues: {},
-        attachedVocabs: [],
-        copyText: async (text, message) => {
-          copied.push({ text, message });
-        },
-        onOpenPicker: () => {
-          pickerOpens += 1;
-        },
-        onOpenShortcuts: () => {
-          shortcutOpens += 1;
-        },
-        canCopyPrompt,
-      });
-      return { setCanCopyPrompt };
+  const press = async (init) => {
+    const event = Object.assign(new Event("keydown", { cancelable: true }), {
+      key: "",
+      ctrlKey: false,
+      metaKey: false,
+      shiftKey: false,
+      altKey: false,
+      isComposing: false,
+      keyCode: 0,
+      ...init,
     });
+    await act(() => fakes.window.dispatchEvent(event));
+    return event.defaultPrevented;
+  };
 
-    const press = async (init) => {
-      const event = Object.assign(new Event("keydown", { cancelable: true }), {
-        key: "",
-        ctrlKey: false,
-        metaKey: false,
-        shiftKey: false,
-        altKey: false,
-        isComposing: false,
-        keyCode: 0,
-        ...init,
-      });
-      await act(() => fakes.window.dispatchEvent(event));
-      return event;
-    };
-
-    const copyKeys = { key: "C", ctrlKey: true, shiftKey: true };
-    const composerCopy = await press(copyKeys);
-    assert.equal(composerCopy.defaultPrevented, true);
-    assert.equal(copied.length, 1);
-    assert.equal(copied[0].message, `Copied "${selectedItem.title}"`);
-
-    fakes.document.activeElement = { tagName: "INPUT" };
-    const inputCopy = await press({ key: "c", metaKey: true, shiftKey: true });
-    assert.equal(inputCopy.defaultPrevented, true);
-    assert.equal(copied.length, 2);
-
-    const helpInInput = await press({ key: "?" });
-    assert.equal(helpInInput.defaultPrevented, false);
-    assert.equal(shortcutOpens, 0);
-
+  async function listen(slashOpensSearch = true) {
+    const done = [];
     fakes.document.activeElement = null;
-    const helpOutside = await press({ key: "?" });
-    assert.equal(helpOutside.defaultPrevented, true);
-    assert.equal(shortcutOpens, 1);
+    await renderHook(() =>
+      useAppShortcuts({
+        onCopy: () => done.push("copy"),
+        onUndo: () => done.push("undo"),
+        onSearch: () => done.push("search"),
+        slashOpensSearch,
+      }),
+    );
+    return done;
+  }
 
-    openDialog = true;
-    const helpWithDialog = await press({ key: "?" });
-    const copyWithDialog = await press(copyKeys);
-    assert.equal(helpWithDialog.defaultPrevented, false);
-    assert.equal(copyWithDialog.defaultPrevented, false);
-    assert.equal(shortcutOpens, 1);
-    assert.equal(copied.length, 2);
-    openDialog = false;
+  const COPY = { key: "C", ctrlKey: true, shiftKey: true };
+  const UNDO = { key: "z", ctrlKey: true };
+  const INPUT = { tagName: "INPUT", type: "text" };
 
-    const composingCopy = await press({ ...copyKeys, isComposing: true });
-    const ime229Copy = await press({ ...copyKeys, keyCode: 229 });
-    const composingPicker = await press({ key: "k", ctrlKey: true, isComposing: true });
-    const ime229Help = await press({ key: "?", keyCode: 229 });
-    assert.equal(composingCopy.defaultPrevented, false);
-    assert.equal(ime229Copy.defaultPrevented, false);
-    assert.equal(composingPicker.defaultPrevented, false);
-    assert.equal(ime229Help.defaultPrevented, false);
-    assert.equal(copied.length, 2);
-    assert.equal(pickerOpens, 0);
-    assert.equal(shortcutOpens, 1);
+  test("the copy key works everywhere, once for each press", async () => {
+    const done = await listen();
+    assert.equal(await press(COPY), true);
+    assert.equal(await press({ ...COPY, repeat: true }), true);
+    fakes.document.activeElement = INPUT;
+    assert.equal(await press({ key: "c", metaKey: true, shiftKey: true }), true);
+    fakes.document.activeElement = null;
+    browser.showElement("dialog[open]");
+    assert.equal(await press(COPY), true);
+    assert.deepEqual(done, ["copy", "copy", "copy"]);
+  });
 
-    await act(() => hook.current.setCanCopyPrompt(false));
-    const catalogCopy = await press(copyKeys);
-    assert.equal(catalogCopy.defaultPrevented, false);
-    assert.equal(copied.length, 2);
+  test("a key that belongs to an input method does nothing", async () => {
+    const done = await listen();
+    for (const keys of [COPY, UNDO, { key: "k", ctrlKey: true }, { key: "/" }]) {
+      assert.equal(await press({ ...keys, isComposing: true }), false);
+      assert.equal(await press({ ...keys, keyCode: 229 }), false);
+    }
+    assert.deepEqual(done, []);
+  });
 
-    let cardsSearchFocused = 0;
-    fakes.document.getElementById = (id) =>
-      id === "cardsSearch"
-        ? {
-            focus() {
-              cardsSearchFocused += 1;
-            },
-          }
-        : null;
-    const slashOnCards = await press({ key: "/" });
-    assert.equal(slashOnCards.defaultPrevented, true);
-    assert.equal(cardsSearchFocused, 1);
+  test("Undo leaves the undo of a text field to the browser", async () => {
+    const done = await listen();
+    for (const [activeElement, runs] of [
+      [null, true],
+      [{ tagName: "INPUT", type: "checkbox" }, true],
+      [{ tagName: "SELECT" }, true],
+      [{ tagName: "TEXTAREA" }, false],
+      [{ tagName: "INPUT", type: "search" }, false],
+    ]) {
+      fakes.document.activeElement = activeElement;
+      assert.equal(await press(UNDO), runs, JSON.stringify(activeElement));
+    }
+    fakes.document.activeElement = null;
+    assert.equal(await press({ ...UNDO, shiftKey: true }), false);
+    assert.deepEqual(done, ["undo", "undo", "undo"]);
+  });
+
+  test("Ctrl+K opens the search also in a field, and a slash only outside of fields and windows", async () => {
+    const done = await listen();
+    fakes.document.activeElement = INPUT;
+    assert.equal(await press({ key: "k", ctrlKey: true }), true);
+    assert.equal(await press({ key: "/" }), false);
+    fakes.document.activeElement = null;
+    assert.equal(await press({ key: "/" }), true);
+    browser.showElement("dialog[open]");
+    assert.equal(await press({ key: "/" }), false);
+    assert.deepEqual(done, ["search", "search"]);
+  });
+
+  test("a slash that is switched off is a slash", async () => {
+    const done = await listen(false);
+    assert.equal(await press({ key: "/" }), false);
+    assert.equal(await press({ key: "k", metaKey: true }), true);
+    assert.deepEqual(done, ["search"]);
   });
 });

@@ -1,6 +1,7 @@
 import { buildAssembledPrompt, EMPTY_SESSION_OVERRIDES } from "../../web/src/domain/assemble.ts";
-import { composeCombinedCards } from "../../web/src/domain/cards.ts";
+import { composeCombinedCards, composeSessionAddendum } from "../../web/src/domain/cards.ts";
 import { buildCatalog, hasCommit } from "../../web/src/domain/catalog.ts";
+import { getEffectiveParamValue } from "../../web/src/domain/promptAssemblyRendering.ts";
 import {
   createDefaultUniversalProfile,
   createGeneralSessionItem,
@@ -16,20 +17,17 @@ import type {
   SessionOverrides,
   VocabDoc,
 } from "../../web/src/domain/types.ts";
-import {
-  buildVocabCompactUrls,
-  buildVocabDiagnosticPrompt,
-  buildVocabTermSnippet,
-  LEGACY_VOCAB_SLUG_ALIASES,
-  resolveVocabDocs,
-} from "../../web/src/domain/vocabulary.ts";
+import { inForm, writeLists } from "../../web/src/domain/vocabForm.ts";
+import { LEGACY_VOCAB_SLUG_ALIASES, resolveVocabDocs } from "../../web/src/domain/vocabulary.ts";
 import type { CardCommand, ComposeCommand, ListCommand, VocabCommand } from "./args.ts";
 import {
   AUTO_ADAPTER,
+  DEFAULT_REF_PIN,
   FALLBACK_REPO_SLUG,
   FLAGS,
   GENERAL_ALIAS,
   HARNESS_OVERLAY_PARAM,
+  NO_PURPOSE,
   TASK_BRIEF_PARAM,
   WORKFLOW_SLUG_PREFIX,
 } from "./constants.ts";
@@ -44,6 +42,7 @@ import {
   formatVocabList,
   formatVocabOutput,
 } from "./formatters.ts";
+import { type Copy, rejectOptionsWithoutEffect } from "./optionEffects.ts";
 
 function resolvePromptItem(manifest: Manifest, rawSlug: string | null): PromptItem {
   if (rawSlug === null || rawSlug === GENERAL_ALIAS || rawSlug === GENERAL_SLUG) {
@@ -206,19 +205,15 @@ function warnIfPlaceholderRepo(
   );
 }
 
-export function executeComposeCommand(
-  manifest: Manifest,
-  cmd: ComposeCommand,
-  warn: (message: string) => void = () => {},
-): string {
-  const item = resolvePromptItem(manifest, cmd.slug);
+const VOICE_STE_CARD = "ste-voice";
+
+function assembleCopy(manifest: Manifest, item: PromptItem, cmd: ComposeCommand): Copy {
   const harness = validateAdapterSlug(manifest, cmd.adapter);
   const vocabDocs = cmd.vocabs ? resolveStrictVocabDocs(manifest, cmd.vocabs) : null;
   const paramValues = validateAndBuildParams(item, cmd.params, cmd.task);
 
   const baseProfile = createDefaultUniversalProfile();
   const profile: Profile = cmd.profileUrl ? { ...baseProfile, url: cmd.profileUrl } : baseProfile;
-  const overridesOn = Boolean(cmd.profileUrl);
 
   const sessionOverrides: SessionOverrides = {
     ...EMPTY_SESSION_OVERRIDES,
@@ -229,27 +224,45 @@ export function executeComposeCommand(
     contextLoading: cmd.context,
     scope: cmd.scope,
     harness,
-    voiceSteOn: cmd.voiceSte ? true : null,
     vocabs: vocabDocs ? vocabDocs.map((doc) => doc.slug) : null,
-    refPin: cmd.refPin,
+    refPin: cmd.refPin ?? DEFAULT_REF_PIN,
   };
 
   const assembled = buildAssembledPrompt({
     manifest,
     item,
     profile,
-    overridesOn,
+    overridesOn: Boolean(cmd.profileUrl),
     sessionOverrides,
     paramValues,
-    ...(vocabDocs ? { vocabDocs } : {}),
+    ...(vocabDocs ? { vocabDocs: inForm(vocabDocs, cmd) } : {}),
+    addendum: composeSessionAddendum(
+      manifest.cards,
+      cmd.voiceSte ? resolveStrictCardSlugs(manifest, [VOICE_STE_CARD]) : [],
+      "",
+    ),
   });
+  const param = (name: string) =>
+    getEffectiveParamValue(item, name, assembled.effective, paramValues);
+  return { ...assembled, param };
+}
 
-  if (assembled.effective.outputMode === "compact") {
-    if (cmd.refPin === "sha") requireCommit(manifest);
-    warnIfPlaceholderRepo(manifest, warn, `${FLAGS.MODE} inline`);
-  }
-
-  return formatComposeOutput(item, assembled, cmd.json);
+export function executeComposeCommand(
+  manifest: Manifest,
+  cmd: ComposeCommand,
+  warn: (message: string) => void = () => {},
+): string {
+  const item = resolvePromptItem(manifest, cmd.slug);
+  const assemble = (asked: ComposeCommand) => assembleCopy(manifest, item, asked);
+  const copy = assemble(cmd);
+  const hasAddresses = copy.effective.outputMode === "compact";
+  if (hasAddresses && cmd.refPin === "sha") requireCommit(manifest);
+  rejectOptionsWithoutEffect(
+    { item, adapters: Object.keys(manifest.adapters), hasCommit: hasCommit(manifest), assemble },
+    cmd,
+  );
+  if (hasAddresses) warnIfPlaceholderRepo(manifest, warn, `${FLAGS.MODE} inline`);
+  return formatComposeOutput(item, copy, cmd.json);
 }
 
 export function executeCardCommand(manifest: Manifest, cmd: CardCommand): string {
@@ -264,19 +277,16 @@ export function executeVocabCommand(
   warn: (message: string) => void = () => {},
 ): string {
   const docs = resolveStrictVocabDocs(manifest, cmd.slugs);
-  let text: string;
-  switch (cmd.format) {
-    case "terms":
-      text = buildVocabTermSnippet(docs);
-      break;
-    case "diagnostic":
-      text = buildVocabDiagnosticPrompt(docs);
-      break;
-    case "urls":
-      if (cmd.refPin === "sha") requireCommit(manifest);
-      warnIfPlaceholderRepo(manifest, warn, `${FLAGS.FORMAT} terms`);
-      text = buildVocabCompactUrls(docs, rawBaseUrl(manifest, cmd.refPin));
-      break;
+  if (cmd.format === "urls") {
+    if (cmd.refPin === "sha") requireCommit(manifest);
+    warnIfPlaceholderRepo(manifest, warn, `${FLAGS.FORMAT} terms`);
   }
+  const text = writeLists({
+    docs,
+    format: cmd.format,
+    explained: cmd.explained,
+    purpose: cmd.purpose === NO_PURPOSE ? null : cmd.purpose,
+    rawBase: rawBaseUrl(manifest, cmd.refPin),
+  });
   return formatVocabOutput(cmd.format, docs, text, cmd.json);
 }

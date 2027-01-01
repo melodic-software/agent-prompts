@@ -1,50 +1,63 @@
-import { useCallback, useMemo, useState } from "react";
+import { useMemo } from "react";
 
-import { resolveCardSlugs, resolveCardStageParam } from "../domain/cards.ts";
-import type { CardsRoute } from "../domain/routing.ts";
+import { resolveCardSlugs } from "../domain/cards.ts";
+import { countLines } from "../domain/ownRules.ts";
 import type { Manifest } from "../domain/types.ts";
+import type { Session } from "./useWork.ts";
 
-export function useCardsState(manifest: Manifest) {
-  const [stageFilter, setStageFilter] = useState("all");
-  const [search, setSearch] = useState("");
-  const [selectedSlugs, setSelectedSlugs] = useState<readonly string[]>([]);
+const QUIET = { isQuiet: true };
 
-  const toggleSelect = useCallback((slug: string) => {
-    setSelectedSlugs((prev) =>
-      prev.includes(slug) ? prev.filter((item) => item !== slug) : [...prev, slug],
-    );
-  }, []);
-
-  const clearSelection = useCallback(() => setSelectedSlugs([]), []);
-
-  const clearFilters = useCallback(() => {
-    setSearch("");
-    setStageFilter("all");
-  }, []);
-
-  const applyCardsRoute = useCallback(
-    (route: CardsRoute) => {
-      setStageFilter(resolveCardStageParam(route.stage));
-      setSelectedSlugs(resolveCardSlugs(manifest.cards, route.sel));
+function useOwnRules({ store, work, rulesVersions, rulesLoss, saving }: Session) {
+  const { temporaryRules: text, ownRulesOn } = work;
+  return {
+    lines: countLines(text),
+    included: ownRulesOn,
+    setIncluded: (on: boolean, options = QUIET) => {
+      const label = on ? "Switched on your rules" : "Switched off your rules";
+      store.step(label, () => store.set("ownRulesOn", on), options);
     },
-    [manifest.cards],
-  );
+    versions: rulesVersions,
+    restore: ({ text: earlier }: { readonly text: string }) => {
+      store.step("Brought back an earlier text of your rules", () =>
+        store.set("temporaryRules", earlier),
+      );
+    },
+    keepOnly: (part: string) => {
+      store.step("Kept only the new text of your rules", () => store.set("temporaryRules", part));
+      store.settleRules();
+    },
+    loss: rulesLoss,
+    keepCurrent: store.settleRules,
+    saving,
+  };
+}
 
-  const currentCardsRoute = useMemo<CardsRoute>(
-    () => ({ kind: "cards", stage: stageFilter, sel: selectedSlugs }),
-    [stageFilter, selectedSlugs],
+export function useCardsState(manifest: Manifest, session: Session) {
+  const { store, work } = session;
+  const selectedSlugs = useMemo(
+    () => resolveCardSlugs(manifest.cards, work.cardSlugs),
+    [manifest.cards, work.cardSlugs],
   );
+  const ownRules = useOwnRules(session);
+
+  function toggleSelect(slug: string, options = QUIET) {
+    const title = manifest.cards.find((card) => card.slug === slug)?.title ?? slug;
+    const isOn = selectedSlugs.includes(slug);
+    store.step(
+      `Switched ${isOn ? "off" : "on"} “${title}”`,
+      () =>
+        store.set("cardSlugs", (prev) =>
+          isOn ? prev.filter((item) => item !== slug) : [...prev, slug],
+        ),
+      options,
+    );
+  }
 
   return {
-    stageFilter,
-    setStageFilter,
-    search,
-    setSearch,
     selectedSlugs,
     toggleSelect,
-    clearSelection,
-    clearFilters,
-    applyCardsRoute,
-    currentCardsRoute,
+    temporaryRules: work.temporaryRules,
+    setTemporaryRules: (text: string) => store.set("temporaryRules", text),
+    ownRules,
   };
 }

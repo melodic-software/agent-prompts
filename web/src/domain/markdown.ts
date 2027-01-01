@@ -25,7 +25,7 @@ const CONTAINERS = [
   "s",
 ] as const;
 
-export type MarkdownLink =
+type MarkdownLink =
   | { readonly type: "link" | "anchor"; readonly href: string }
   | { readonly type: "docLink"; readonly target: DocLinkTarget; readonly hash: string };
 

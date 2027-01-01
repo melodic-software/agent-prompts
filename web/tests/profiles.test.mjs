@@ -8,8 +8,8 @@ import {
   EMPTY_SESSION_OVERRIDES,
   resolveEffectiveSettings,
 } from "../src/domain/effectiveSettings.ts";
-import { createDefaultUniversalProfile } from "../src/domain/sources.ts";
-import { buildLocalVocabDoc, readBackupJsonFile, stripOwnTitle } from "../src/state/backup.ts";
+import { createDefaultUniversalProfile, createProfileDefaults } from "../src/domain/sources.ts";
+import { buildLocalVocabDoc, parseBackup, stripOwnTitle } from "../src/state/backup.ts";
 import {
   createOptInOrgProfile,
   loadPersistedState,
@@ -31,7 +31,6 @@ const NEW_PROFILE = {
   wrapperOn: true,
   lifecycleStage: "auto",
   customRuleRefs: [],
-  voiceSteOn: false,
   defaultVocabs: [],
   url: "https://example.com/overrides.md",
   body: "- Team bullet",
@@ -46,12 +45,7 @@ function reload(state) {
   return loadPersistedState();
 }
 
-function importBackup(payload) {
-  const file = new File([JSON.stringify({ version: 1, ...payload })], "backup.json");
-  return new Promise((resolve, reject) => {
-    readBackupJsonFile(file, resolve, () => reject(new Error("backup was rejected")));
-  });
-}
+const importBackup = (payload) => parseBackup(JSON.stringify({ version: 1, ...payload }));
 
 const RESTORE_PATHS = [
   ["reload", reload],
@@ -67,12 +61,6 @@ describe("saved profiles", () => {
       localStorage: {
         getItem: (key) => store.get(key) ?? null,
         setItem: (key, value) => store.set(key, value),
-      },
-      FileReader: class {
-        async readAsText(file) {
-          this.result = await file.text();
-          this.onload();
-        }
       },
     };
     for (const [name, value] of Object.entries(fakes)) {
@@ -98,23 +86,33 @@ describe("saved profiles", () => {
   });
 
   for (const [label, restore] of RESTORE_PATHS) {
-    test(`${label} keeps a custom profile custom and asking before merge`, async () => {
-      const { customProfiles } = await restore({ customProfiles: [NEW_PROFILE] });
+    test(`${label} keeps a custom profile custom and asking before merge`, () => {
+      const { customProfiles } = restore({ customProfiles: [NEW_PROFILE] });
       const effective = resolveFor("drain-repository-backlog", customProfiles[0]);
       assert.equal(effective.deliveryMode, "ask-before-merge");
       assert.equal(effective.deliverySource, "profile default");
       assert.deepEqual(customProfiles, [{ ...NEW_PROFILE, builtin: false, optInDeploy: false }]);
     });
 
-    test(`${label} repairs a custom profile stored as built-in or opt-in`, async () => {
+    test(`${label} repairs a custom profile stored as built-in or opt-in`, () => {
       const damaged = { ...NEW_PROFILE, builtin: true, optInDeploy: true };
-      const { customProfiles } = await restore({ customProfiles: [damaged] });
+      const { customProfiles } = restore({ customProfiles: [damaged] });
       assert.deepEqual(customProfiles, [{ ...NEW_PROFILE, builtin: false, optInDeploy: false }]);
     });
 
-    test(`${label} keeps every valid saved delivery mode`, async () => {
+    test(`${label} keeps a custom profile apart from the one of the organization`, () => {
+      const { customProfiles } = restore({
+        customProfiles: [{ ...NEW_PROFILE, id: "deploy-org-opt-in", body: "- Mine" }],
+      });
+      assert.deepEqual(
+        customProfiles.map(({ id, body }) => [id, body]),
+        [["custom-organization", "- Mine"]],
+      );
+    });
+
+    test(`${label} keeps every valid saved delivery mode`, () => {
       for (const deliveryMode of DELIVERY_MODES) {
-        const restored = await restore({
+        const restored = restore({
           universalProfile: { ...createDefaultUniversalProfile(), deliveryMode },
           customProfiles: [{ ...NEW_PROFILE, deliveryMode }],
         });
@@ -124,20 +122,20 @@ describe("saved profiles", () => {
       }
     });
 
-    test(`${label} falls back to ask-before-merge for an invalid delivery mode`, async () => {
+    test(`${label} falls back to the shipped delivery mode for an invalid one`, () => {
       for (const deliveryMode of INVALID_DELIVERY_MODES) {
-        const restored = await restore({
+        const restored = restore({
           universalProfile: { ...createDefaultUniversalProfile(), deliveryMode },
           customProfiles: [{ ...NEW_PROFILE, deliveryMode }],
         });
-        assert.equal(restored.universalProfile.deliveryMode, "ask-before-merge");
+        assert.equal(restored.universalProfile.deliveryMode, "prompt-default");
         assert.equal(restored.customProfiles[0].deliveryMode, "ask-before-merge");
       }
     });
 
-    test(`${label} keeps the valid entries beside damaged ones`, async () => {
+    test(`${label} keeps the valid entries beside damaged ones`, () => {
       const slugs = [manifest.vocabularies[0].slug];
-      const restored = await restore({
+      const restored = restore({
         universalProfile: { body: null, url: null, defaultScope: null, outputMode: "loud" },
         customProfiles: [null, NEW_PROFILE, { name: "No ID" }],
         localVocabs: [null, { slug: "local-x-1", title: "X", content: "# X\n\n- term" }],
@@ -153,8 +151,8 @@ describe("saved profiles", () => {
       );
     });
 
-    test(`${label} repairs or drops damaged local prompts`, async () => {
-      const { localPrompts } = await restore({
+    test(`${label} repairs or drops damaged local prompts`, () => {
+      const { localPrompts } = restore({
         localPrompts: [
           { slug: "local-a-1", title: "A", promptMd: "Do it", sourceUrl: "javascript:alert(1)" },
           { title: "No slug" },
@@ -168,9 +166,9 @@ describe("saved profiles", () => {
       assert.equal(prompt.promptMd, "Do it");
     });
 
-    test(`${label} pins the universal profile identity and drops empty presets`, async () => {
+    test(`${label} pins the universal profile identity and drops empty presets`, () => {
       const kept = { id: "a", name: "A", summary: "", slugs: ["typography"], domainSlug: null };
-      const restored = await restore({
+      const restored = restore({
         universalProfile: { id: "other", name: "Other", builtin: false, defaultScope: "src/" },
         customVocabPresets: [kept, { ...kept, id: "b", slugs: [] }],
       });
@@ -183,8 +181,8 @@ describe("saved profiles", () => {
   }
 
   test("the opt-in organization profile uses the default settings", () => {
-    const { builtin, ...defaults } = createDefaultUniversalProfile();
-    assert.equal(builtin, true);
+    const defaults = createProfileDefaults();
+    assert.equal(defaults.deliveryMode, "ask-before-merge");
     assert.deepEqual(createOptInOrgProfile("https://example.com/o.md", " Org ", "- Rule"), {
       ...defaults,
       id: "deploy-org-opt-in",
@@ -203,7 +201,7 @@ describe("saved profiles", () => {
       {},
     );
     assert.equal(saved.defaultScope, "src/");
-    assert.equal(saved.deliveryMode, "ask-before-merge");
+    assert.equal(saved.deliveryMode, "prompt-default");
     assert.equal(resolveFor("tighten-copywriting", saved).deliveryMode, "ask-before-merge");
   });
 
@@ -238,20 +236,25 @@ describe("saved profiles", () => {
     }
   });
 
-  test("the save message names the saved delivery mode", () => {
+  test("the save message names the saved permission", () => {
+    const item = findPrompt("drain-repository-backlog");
     assert.equal(
-      describeSavedProfile(findPrompt("drain-repository-backlog"), NEW_PROFILE, {}),
-      'Saved defaults to "Team conventions" (delivery mode: ask-before-merge)',
+      describeSavedProfile(item, NEW_PROFILE, {}),
+      "Saved to profile “Team conventions” (Ask before merge)",
+    );
+    assert.equal(
+      describeSavedProfile(item, createDefaultUniversalProfile(), {}),
+      "Saved to profile “Universal” (As the prompt says)",
     );
   });
 
-  test("the save message says when the task still uses its own delivery mode", () => {
+  test("the save message says when this prompt keeps a permission of its own", () => {
     const item = findPrompt("drain-repository-backlog");
-    const expected =
-      'Saved defaults to "Universal" (delivery mode: ask-before-merge); this task still uses end-to-end';
-    const universal = createDefaultUniversalProfile();
-    assert.equal(resolveFor(item.slug, universal).deliverySource, "task default");
-    assert.equal(describeSavedProfile(item, universal, {}), expected);
+    const values = { [item.slug]: { DELIVERY_MODE: "read-only" } };
+    assert.equal(
+      describeSavedProfile(item, NEW_PROFILE, values),
+      "Saved to profile “Team conventions” (Ask before merge); here it stays Read only",
+    );
   });
 
   test("getOptInOrgProfileUrl accepts https:// URLs and rejects http://, javascript:, data:, and non-https schemes", async () => {
@@ -315,7 +318,7 @@ test("saving is offered only when it would change the profile", () => {
       { ...EMPTY_SESSION_OVERRIDES, ...overrides },
       paramValues,
     ).canSaveToProfile;
-  assert.equal(canSave({ deliveryMode: "ask-before-merge" }), false);
+  assert.equal(canSave({ deliveryMode: "ask-before-merge" }), true);
   assert.equal(canSave({ refPin: "sha" }), false);
   assert.equal(canSave({}, { [item.slug]: { DELIVERY_MODE: "read-only" } }), false);
   assert.equal(canSave({ deliveryMode: "read-only" }), true);
@@ -323,7 +326,7 @@ test("saving is offered only when it would change the profile", () => {
 
 test("a renamed local vocabulary gets its new title as heading", () => {
   const payload = { existingSlug: "local-a-1", cluster: "Custom", summary: "", body: "- term" };
-  const { doc } = buildLocalVocabDoc({ ...payload, title: "Old" });
+  const doc = buildLocalVocabDoc({ ...payload, title: "Old" });
   const renamed = buildLocalVocabDoc({ ...payload, title: "New", body: stripOwnTitle(doc) });
-  assert.match(renamed.doc.content, /^# New\n\n- term$/);
+  assert.match(renamed.content, /^# New\n\n- term$/);
 });

@@ -1,0 +1,425 @@
+.collection-sheet {
+  background: var(--panel);
+  border-radius: var(--radius-l);
+  overflow: clip;
+  box-shadow: var(--shadow);
+}
+
+.collection-sheet > .nest {
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.head-actions .all-of-them {
+  margin-top: 0;
+}
+
+.collection-tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2) 10px;
+  padding: var(--space-2) 14px;
+}
+
+.collection-search {
+  position: relative;
+  display: flex;
+  flex: 0 1 270px;
+  align-items: center;
+}
+
+.collection-search input[type="search"] {
+  padding-left: 34px;
+}
+
+.collection-choice {
+  display: inline-flex;
+  align-items: center;
+  min-width: 0;
+  min-height: 34px;
+  padding-left: 10px;
+  border: 1px solid var(--control);
+  border-radius: var(--radius-s);
+  background: var(--panel);
+  color: var(--ink-muted);
+}
+
+.collection-choice select {
+  width: auto;
+  min-width: 0;
+  max-width: 190px;
+  min-height: 32px;
+  padding-block: 0;
+  padding-left: 6px;
+  border: 0;
+  background: none;
+  color: var(--ink);
+  font-weight: 600;
+  text-overflow: ellipsis;
+  field-sizing: content;
+}
+
+.collection-choice option {
+  background: var(--panel);
+  color: var(--ink);
+}
+
+.collection-choice[data-on] {
+  border-color: var(--edge);
+  background: var(--t2);
+  color: var(--deep);
+}
+
+.collection-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: 34px;
+  padding: 0 10px;
+  border: 1px solid var(--edge);
+  border-radius: var(--radius-s);
+  background: var(--t2);
+  color: var(--deep);
+  font-weight: 600;
+}
+
+.collection-chip:hover {
+  background: var(--t3);
+  text-decoration: none;
+}
+
+.collection-count {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0 var(--space-3);
+  color: var(--ink-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.collection-count p {
+  scroll-margin-top: calc(var(--header-height) + var(--space-8) * 3);
+}
+
+.collection-bands {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 10px;
+  margin-top: var(--space-3);
+}
+
+.collection-band {
+  display: grid;
+  grid-template-columns: 200px minmax(0, 1fr);
+  overflow: clip;
+  border-radius: var(--radius-m);
+  background: var(--panel);
+  box-shadow: var(--shadow);
+}
+
+.collection-band:is(:not(:has(> header)), :has(.collection-boxes)) {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.collection-band header {
+  display: flex;
+  align-items: center;
+  align-self: stretch;
+  align-content: start;
+  gap: var(--space-2);
+  background: var(--pale);
+  color: var(--deep);
+}
+
+.collection-band > header {
+  align-items: start;
+  padding: var(--space-3) var(--space-3) var(--space-3) 14px;
+}
+
+.collection-band header :is(h2, h3) {
+  flex: 1;
+  min-width: 0;
+  color: inherit;
+  font-size: var(--text-m);
+  font-weight: 700;
+  line-height: var(--line-m);
+}
+
+.collection-tile > a {
+  flex: 1;
+  min-width: 0;
+  padding: 7px 0;
+  color: var(--ink);
+}
+
+:where(.collection-names, .collection-band header, .collection-tile) .icon {
+  color: var(--edge);
+}
+
+:where(.collection-names [data-on]) .icon {
+  color: inherit;
+}
+
+:where(.collection-band header, .collection-tile) > .icon {
+  width: 20px;
+  height: 20px;
+}
+
+.collection-names a {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 28px;
+  padding: 3px var(--space-2);
+  border-radius: var(--radius-s);
+  color: var(--ink);
+  overflow-wrap: anywhere;
+}
+
+.collection-search .icon {
+  position: absolute;
+  left: 10px;
+  color: var(--edge);
+  pointer-events: none;
+}
+
+.collection-band header a {
+  color: inherit;
+}
+
+.collection-names small {
+  color: var(--ink-muted);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.collection-tile > small {
+  color: var(--ink-muted);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.collection-band header small {
+  line-height: var(--line-m);
+  font-variant-numeric: tabular-nums;
+}
+
+.collection-things {
+  min-width: 0;
+  padding: var(--space-2);
+}
+
+.collection-things > .list-rows {
+  padding-inline: var(--space-2);
+}
+
+.collection-boxes {
+  display: grid;
+  gap: var(--space-2);
+}
+
+.collection-box {
+  display: grid;
+  grid-template-columns: 200px minmax(0, 1fr);
+  overflow: clip;
+  border: 1px solid var(--t2);
+  border-radius: var(--radius-s);
+}
+
+.collection-box > header {
+  align-items: start;
+  padding: 7px 10px;
+}
+
+.collection-names {
+  columns: 6 170px;
+  column-gap: 6px;
+}
+
+.collection-box > .collection-names {
+  padding: var(--space-1);
+}
+
+.collection-names li {
+  break-inside: avoid;
+}
+
+.collection-names a > span {
+  flex: 1;
+  min-width: 0;
+}
+
+.collection-names a:hover {
+  background: var(--t1);
+  color: var(--deep);
+  text-decoration: none;
+}
+
+.collection-names a[data-on] {
+  background: var(--t3);
+  color: var(--deep);
+  font-weight: 600;
+}
+
+.collection-tiles {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(420px, 100%), 1fr));
+  gap: 0 var(--space-2);
+}
+
+.collection-tile {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-width: 0;
+  padding: 0 10px;
+  border-radius: var(--radius-s);
+}
+
+.collection-tile:hover {
+  background: var(--t1);
+}
+
+.collection-tile > a:hover {
+  text-decoration: none;
+}
+
+.collection-tile:hover b {
+  color: var(--deep);
+}
+
+.collection-tile a > :is(b, span) {
+  display: block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.collection-tile a > span {
+  color: var(--ink-muted);
+  font-size: var(--text-s);
+  line-height: var(--line-s);
+}
+
+@media (hover: hover) {
+  .collection-tile:not(:hover, :focus-within) > .copy-button:not(:has(.icon-check)) {
+    opacity: 0;
+  }
+}
+
+.collection-miss {
+  padding: var(--space-6);
+  font-size: var(--text-l);
+  line-height: var(--line-l);
+  text-align: center;
+}
+
+.collection-miss > div {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-2);
+  margin-top: var(--space-3);
+}
+
+.collection-miss .button {
+  color: var(--ink);
+  font-size: var(--text-m);
+}
+
+.collection-pages {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: var(--space-1);
+  margin-top: var(--space-3);
+}
+
+.collection-page {
+  display: inline-grid;
+  place-items: center;
+  min-width: 34px;
+  min-height: 34px;
+  padding: 0 var(--space-2);
+  border: 0;
+  border-radius: var(--radius-s);
+  background: none;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.collection-page:disabled {
+  color: var(--ink-muted);
+}
+
+.collection-page:enabled:hover {
+  background: var(--t2);
+}
+
+.collection-page[aria-current] {
+  background: var(--solid);
+  color: var(--on-solid);
+}
+
+.collection-sheet .head[data-top] a {
+  color: inherit;
+}
+
+.collection-sheet .head[data-top] :focus-visible {
+  outline-color: currentColor;
+}
+
+@media (width < 860px) {
+  .collection-tools {
+    padding: var(--space-3);
+  }
+
+  .collection-search {
+    flex: 1 1 100%;
+  }
+
+  .collection-choice {
+    flex: 1 1 calc(50% - 10px);
+    min-height: 44px;
+  }
+
+  .collection-choice select {
+    flex: 1;
+    max-width: none;
+    min-height: 42px;
+  }
+
+  .collection-chip,
+  .collection-page {
+    min-width: 40px;
+    min-height: 44px;
+  }
+
+  .collection-band,
+  .collection-box {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .collection-names a {
+    min-height: 40px;
+  }
+
+  .collection-names {
+    columns: 2;
+    column-gap: var(--space-1);
+  }
+}
+
+@media (forced-colors: active) {
+  .collection-sheet,
+  .collection-band,
+  .collection-box {
+    border: 1px solid CanvasText;
+  }
+
+  .collection-band .cluster span {
+    forced-color-adjust: none;
+  }
+}

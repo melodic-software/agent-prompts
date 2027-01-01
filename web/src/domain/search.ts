@@ -1,0 +1,202 @@
+import { NAME_MATCH, rankName, searchKey, searchWords } from "./filter.ts";
+import {
+  type IndexedItem,
+  SEARCH_KINDS,
+  type SearchBlock,
+  type SearchIndex,
+  type SearchItem,
+  type SearchKind,
+  type SearchSection,
+} from "./searchIndex.ts";
+
+const DEFAULT_LIMIT = 20;
+const PASSAGES_PER_HIT = 2;
+const EXCERPT_BEFORE = 48;
+const EXCERPT_AFTER = 120;
+
+const TEXT_MATCH = { phrase: NAME_MATCH.none, words: NAME_MATCH.none + 1 } as const;
+const NO_MATCH = NAME_MATCH.none + 2;
+
+interface SearchPassage {
+  readonly section: SearchSection | null;
+  readonly text: string;
+  readonly before: string;
+  readonly match: string;
+  readonly after: string;
+}
+
+export interface SearchHit {
+  readonly item: SearchItem;
+  readonly passages: readonly SearchPassage[];
+  readonly passageCount: number;
+}
+
+export interface SearchResult {
+  readonly hits: readonly SearchHit[];
+  readonly total: number;
+}
+
+interface TypedQuery {
+  readonly text: string;
+  readonly words: readonly string[];
+  readonly key: string;
+}
+
+function parseQuery(query: string): TypedQuery {
+  const words = searchWords(query);
+  return { text: query.trim(), words, key: searchKey(words) };
+}
+
+const wordStart = (word: string): string => searchKey([word]);
+
+function rankItem(item: IndexedItem, { words, key }: TypedQuery): number {
+  if (words.length === 0) return NO_MATCH;
+  const byName = rankName(item.nameKey, words);
+  if (item.kind === "section") return byName <= NAME_MATCH.words ? byName : NO_MATCH;
+  if (byName <= NAME_MATCH.words) return byName;
+  if (item.otherNameKeys.some((name) => rankName(name, words) <= NAME_MATCH.words)) {
+    return NAME_MATCH.words;
+  }
+  if (byName !== NAME_MATCH.none) return byName;
+  if (!words.every((word) => item.textKey.includes(wordStart(word)))) return NO_MATCH;
+  return item.textKey.includes(key) ? TEXT_MATCH.phrase : TEXT_MATCH.words;
+}
+
+interface Token {
+  readonly word: string;
+  readonly start: number;
+  readonly end: number;
+}
+
+function tokenize(text: string): readonly Token[] {
+  return Array.from(text.matchAll(/[\p{L}\p{N}\p{M}]+/gu)).flatMap(({ 0: raw, index }) =>
+    searchWords(raw).map((word) => ({ word, start: index, end: index + raw.length })),
+  );
+}
+
+function findMatch(text: string, words: readonly string[]): readonly [start: number, end: number] {
+  const tokens = tokenize(text);
+  const typed = searchKey(words);
+  const following = (at: number): string =>
+    searchKey(tokens.slice(at, at + words.length).map((token) => token.word));
+  let at = tokens.findIndex((_, index) => following(index) === typed);
+  if (at < 0) at = tokens.findIndex((_, index) => following(index).startsWith(typed));
+  const last = tokens[at + words.length - 1];
+  const first =
+    tokens[at] ?? tokens.find((token) => words.some((word) => token.word.startsWith(word)));
+  return first ? [first.start, (at < 0 ? first : (last ?? first)).end] : [0, 0];
+}
+
+function clipStart(text: string): string {
+  if (text.length <= EXCERPT_BEFORE) return text;
+  return `…${text.slice(-EXCERPT_BEFORE).replace(/^\S*\s/, "")}`;
+}
+
+function clipEnd(text: string): string {
+  if (text.length <= EXCERPT_AFTER) return text;
+  return `${text.slice(0, EXCERPT_AFTER).replace(/\s\S*$/, "")}…`;
+}
+
+function toPassage({ text, section }: SearchBlock, words: readonly string[]): SearchPassage {
+  const [start, end] = findMatch(text, words);
+  const line = (part: string) => part.replace(/\s+/g, " ");
+  return {
+    section,
+    text,
+    before: clipStart(line(text.slice(0, start))),
+    match: line(text.slice(start, end)),
+    after: clipEnd(line(text.slice(end))),
+  };
+}
+
+function findPassages(item: IndexedItem, { words, key }: TypedQuery): readonly SearchBlock[] {
+  const blockKeys = item.textKey.split("\n").slice(1);
+  const candidates = item.blocks.map((block, at) => {
+    const blockKey = blockKeys[at] ?? "";
+    const isPhrase = blockKey.includes(key);
+    const found = isPhrase ? [key] : words.map(wordStart).filter((word) => blockKey.includes(word));
+    return {
+      block,
+      fit: isPhrase ? words.length + 1 : found.length,
+      count: found.reduce((sum, word) => sum + blockKey.split(word).length - 1, 0),
+    };
+  });
+  const bestFit = Math.max(1, ...candidates.map(({ fit }) => fit));
+  const bySection = new Map<string, SearchBlock>();
+  const best = candidates.filter(({ fit }) => fit === bestFit).sort((a, b) => b.count - a.count);
+  for (const { block } of best) {
+    const id = block.section?.id ?? "";
+    if (!bySection.has(id)) bySection.set(id, block);
+  }
+  return Array.from(bySection.values());
+}
+
+function toHit(item: IndexedItem, query: TypedQuery): SearchHit {
+  const byName = rankName(item.nameKey, query.words) !== NAME_MATCH.none;
+  const blocks = byName ? [] : findPassages(item, query);
+  return {
+    item,
+    passages: blocks.slice(0, PASSAGES_PER_HIT).map((block) => toPassage(block, query.words)),
+    passageCount: blocks.length,
+  };
+}
+
+const ofKinds = (index: SearchIndex, kinds: readonly SearchKind[] | undefined): SearchIndex =>
+  kinds ? index.filter((item) => kinds.includes(item.kind)) : index;
+
+export function search(
+  index: SearchIndex,
+  query: string,
+  options: { readonly kinds?: readonly SearchKind[]; readonly limit?: number } = {},
+): SearchResult {
+  const typed = parseQuery(query);
+  const ranked = ofKinds(index, options.kinds)
+    .map((item) => ({
+      item,
+      rank: rankItem(item, typed),
+      kind: SEARCH_KINDS.indexOf(item.kind),
+      isSection: Number(item.kind === "section"),
+      otherSpelling: Number(item.name !== typed.text),
+    }))
+    .filter(({ rank }) => rank !== NO_MATCH)
+    .sort(
+      (a, b) =>
+        a.rank - b.rank ||
+        a.isSection - b.isSection ||
+        a.otherSpelling - b.otherSpelling ||
+        a.kind - b.kind,
+    );
+  return {
+    hits: ranked.slice(0, options.limit ?? DEFAULT_LIMIT).map(({ item }) => toHit(item, typed)),
+    total: ranked.length,
+  };
+}
+
+export function findNearest(
+  index: SearchIndex,
+  query: string,
+  kinds: readonly SearchKind[],
+  limit = 5,
+): readonly SearchHit[] {
+  const typed = parseQuery(query);
+  const words = Array.from(new Set(typed.words), wordStart);
+  const items = ofKinds(index, kinds);
+  const found = items.map((item) => words.filter((word) => item.textKey.includes(word)));
+  const isHit = (item: IndexedItem, at: number): boolean =>
+    found[at]?.length === words.length || rankName(item.nameKey, typed.words) !== NAME_MATCH.none;
+  if (items.some(isHit)) return [];
+  const itemsPerWord = new Map<string, number>();
+  for (const word of found.flat()) itemsPerWord.set(word, (itemsPerWord.get(word) ?? 0) + 1);
+  const weigh = (item: IndexedItem, word: string): number =>
+    Math.log(1 + items.length / (itemsPerWord.get(word) ?? 1)) *
+    (item.nameKey.includes(word) ? 2 : 1);
+  return items
+    .map((item, at) => ({
+      item,
+      score: (found[at] ?? []).reduce((sum, word) => sum + weigh(item, word), 0),
+    }))
+    .filter(({ score }) => score > 0)
+    .sort((a, b) => b.score - a.score)
+    .slice(0, limit)
+    .map(({ item }) => toHit(item, typed));
+}

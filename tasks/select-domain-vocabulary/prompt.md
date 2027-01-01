@@ -40,6 +40,6 @@ Deliver a concise, copy-ready selection report with four sections:
 1. **Selected Package(s):** For each package (one for `single-session`, or one per specialist role for `multi-agent-packages`), output a ranked table with columns `Rank | Slug | Domain | Why It Matters Here` grounded in concrete signals from `PROJECT_BRIEF`.
 2. **Top Near-Misses Skipped:** List 3–6 plausible slices considered and skipped, giving a one-line reason tied to `SCOPE_CONSTRAINTS`, overlap, or the `MAX_SLICES_PER_PACKAGE` budget.
 3. **Fetch Paths & Raw URLs:** Provide the exact relative path (`prompts/vocabulary/<domain>/<slug>.md`) and resolved raw URL (`<PROMPTS_BASE_URL>/vocabulary/<domain>/<slug>.md`, substituting the active raw prompts base URL when known) for every selected slice.
-4. **Import Slugs (Paste-Ready):** Provide a single comma-separated list of exact slugs inside a plain code block for each package—formatted for direct paste into the Vocabulary UI's `Import slugs` control (for example, `visual-hierarchy, typography, layout, ui-states, accessibility`).
+4. **Slugs to Paste:** Provide a single comma-separated list of exact slugs inside a plain code block for each package. A person pastes it into **Search** on the Agent Prompts page, which then offers to switch these lists on (for example, `visual-hierarchy, typography, layout, ui-states, accessibility`).
 
 Verify every emitted slug and `<domain>/<slug>.md` path against the domain sub-indexes you read; omit any unverified slug rather than guessing.

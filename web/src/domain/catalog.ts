@@ -1,4 +1,4 @@
-import { type AppRoute, buildShareUrl, defaultPagesBaseUrl } from "./routing.ts";
+import { type AppRoute, buildShareUrl, defaultPagesBaseUrl } from "./addresses.ts";
 import { rawBaseUrl } from "./sources.ts";
 import type { Manifest, ParamSpec, PromptItem, RuleDoc } from "./types.ts";
 
@@ -55,7 +55,7 @@ function promptEntry(prompt: PromptItem): CatalogEntry {
     summary: prompt.summary,
     category: prompt.category,
     path: prompt.primaryPath,
-    route: { kind: "prompt", slug: prompt.slug, sel: [] },
+    route: { kind: "prompt", slug: prompt.slug },
     params: prompt.params,
   };
 }
@@ -72,7 +72,7 @@ function ruleEntry(doc: RuleDoc): CatalogEntry {
         .replace(/\n/g, " ") ?? "",
     category: doc.group,
     path: doc.path,
-    route: { kind: "rule", rulePath: doc.path, section: null },
+    route: { kind: "rule", rulePath: doc.path },
   };
 }
 
@@ -89,7 +89,7 @@ function listEntries(manifest: Manifest): readonly CatalogEntry[] {
       summary: card.whenToUse,
       category: card.stage,
       path: card.path,
-      route: { kind: "cards", stage: "all", sel: [card.slug] } as const,
+      route: { kind: "cards", card: card.slug } as const,
     })),
     ...manifest.vocabularies.map((vocab) => ({
       slug: vocab.slug,
@@ -98,12 +98,7 @@ function listEntries(manifest: Manifest): readonly CatalogEntry[] {
       summary: vocab.summary,
       category: vocab.domain,
       path: vocab.path,
-      route: {
-        kind: "vocab-slice",
-        domainSlug: vocab.domainSlug,
-        sliceSlug: vocab.slug,
-        sel: [],
-      } as const,
+      route: { kind: "vocab-list", domainSlug: vocab.domainSlug, slug: vocab.slug } as const,
     })),
     ...manifest.vocabDomains.map((domain) => ({
       slug: domain.slug,
@@ -112,7 +107,7 @@ function listEntries(manifest: Manifest): readonly CatalogEntry[] {
       summary: domain.summary,
       category: domain.family,
       path: domain.path,
-      route: { kind: "vocab-domains", domainSlug: domain.slug, sel: [] } as const,
+      route: { kind: "vocab-domain", domainSlug: domain.slug } as const,
     })),
     ...manifest.vocabFlows.map((flow) => ({
       slug: flow.id,
@@ -121,7 +116,7 @@ function listEntries(manifest: Manifest): readonly CatalogEntry[] {
       summary: flow.summary,
       category: "Guided flows",
       path: flow.path,
-      route: { kind: "vocab-flows", flowId: flow.id, sel: [] } as const,
+      route: { kind: "vocab-flow", flowId: flow.id } as const,
     })),
     ...manifest.guides.map((guide) => ({
       slug: guide.slug,
@@ -130,7 +125,7 @@ function listEntries(manifest: Manifest): readonly CatalogEntry[] {
       summary: guide.summary,
       category: guide.category,
       path: guide.path,
-      route: { kind: "guide", slug: guide.slug, section: null } as const,
+      route: { kind: "guide", slug: guide.slug } as const,
     })),
   ];
 }

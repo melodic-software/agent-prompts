@@ -1,0 +1,345 @@
+.window.search-window {
+  width: min(1120px, 100vw - 24px);
+  height: min(760px, 86dvh);
+  margin-top: 6dvh;
+}
+
+.window.search-window:is(:has(input:placeholder-shown), :not(:has(.hit-group))) {
+  height: fit-content;
+}
+
+.search.window-body {
+  display: flex;
+  flex-direction: column;
+  padding: 0;
+  overflow: hidden;
+}
+
+.search-field {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-2) var(--space-2) var(--space-2) var(--space-4);
+  background: var(--pale);
+  color: var(--deep);
+}
+
+.search-field > .icon {
+  width: 22px;
+  height: 22px;
+}
+
+.search-field input[type="search"] {
+  flex: 1;
+  min-width: 0;
+  min-height: 40px;
+  padding: 0;
+  border: 0;
+  outline: none;
+  background: none;
+  color: var(--ink);
+  font-size: var(--text-xl);
+  font-weight: 600;
+}
+
+.search-field input::placeholder {
+  font-weight: 400;
+}
+
+.search-field input::-webkit-search-cancel-button {
+  display: none;
+}
+
+.search-field:has(input:focus-visible) {
+  box-shadow: inset 0 -2px 0 var(--solid);
+}
+
+.search-field .icon-button {
+  width: 36px;
+  height: 36px;
+  color: inherit;
+}
+
+.search-field .icon-button:hover {
+  background: var(--t3);
+}
+
+.search-said,
+.search-keys {
+  padding: var(--space-2) var(--space-4);
+  color: var(--ink-muted);
+  font-size: var(--text-s);
+  line-height: var(--line-s);
+}
+
+.search-keys {
+  border-top: 1px solid var(--hair);
+}
+
+.search-columns {
+  display: grid;
+  flex: 1;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: minmax(0, 1fr);
+  min-height: 0;
+}
+
+.search-columns:has(> .search-preview) {
+  grid-template-columns: minmax(0, 6fr) minmax(0, 5fr);
+}
+
+.search-results {
+  padding: 0 var(--space-2) var(--space-2);
+  overflow: auto;
+}
+
+.hit-sign {
+  display: inline-grid;
+  grid-row: span 2;
+  place-items: center;
+  align-self: start;
+  width: 28px;
+  height: 28px;
+  margin-top: 4px;
+  border-radius: 7px;
+  background: var(--t3);
+  color: var(--deep);
+}
+
+.hit-sign .icon {
+  width: 18px;
+  height: 18px;
+}
+
+.hit-group + .hit-group {
+  margin-top: 10px;
+}
+
+.hit-group > header {
+  position: sticky;
+  z-index: 1;
+  top: 0;
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: 34px;
+  padding: 1px var(--space-1) 1px var(--space-3);
+  border-radius: var(--radius-s);
+  background: var(--pale);
+  color: var(--deep);
+}
+
+.hit-group > header > .icon {
+  width: 18px;
+  height: 18px;
+  color: var(--edge);
+}
+
+.hit-group > header > h3 {
+  font-size: var(--text-m);
+  font-weight: 700;
+  line-height: var(--line-m);
+}
+
+.hit-group > header > .quiet-button {
+  margin-left: auto;
+  font-size: var(--text-s);
+}
+
+.hit-group > header > .quiet-button + .quiet-button {
+  margin-left: 0;
+}
+
+.hit {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  margin-top: 2px;
+  border-radius: var(--radius-s);
+}
+
+.hit[data-marked] {
+  background: var(--t2);
+}
+
+.hit-words {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: baseline;
+  gap: 0 10px;
+  padding: 6px var(--space-2);
+  border: 0;
+  border-radius: var(--radius-s);
+  background: none;
+  color: var(--ink);
+  text-align: start;
+}
+
+.hit-words:hover {
+  text-decoration: none;
+}
+
+.hit-words:focus-visible {
+  outline-offset: -2px;
+}
+
+.hit-name {
+  font-weight: 600;
+}
+
+.hit-place,
+.hit-purpose {
+  color: var(--ink-muted);
+  font-size: var(--text-s);
+  line-height: var(--line-m);
+}
+
+.hit-purpose {
+  grid-column: 2 / -1;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.hit mark {
+  background: none;
+  color: inherit;
+  text-decoration: underline 2px var(--edge);
+  text-underline-offset: 3px;
+}
+
+.hit .copy-button {
+  margin-right: var(--space-1);
+  color: var(--deep);
+}
+
+.hit .copy-button:hover {
+  background: var(--t3);
+}
+
+@media (hover: hover) {
+  .hit:not([data-marked], :focus-within) .copy-button:not([data-done]) {
+    opacity: 0;
+  }
+}
+
+.pasted p {
+  grid-column: 1 / -1;
+  padding: 0 var(--space-2) 6px;
+}
+
+.search-preview {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  margin: 0 var(--space-2) var(--space-2) 0;
+  overflow: clip;
+  border-radius: var(--radius-m);
+  background: var(--t1);
+}
+
+.search-preview > header {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 0 10px;
+  padding: 10px 14px;
+  background: var(--pale);
+  color: var(--deep);
+}
+
+.search-preview > header .hit-sign {
+  align-self: center;
+  width: 38px;
+  height: 38px;
+  margin-top: 0;
+}
+
+.search-preview > header .icon {
+  width: 24px;
+  height: 24px;
+}
+
+.search-preview > header h3 {
+  align-self: end;
+  font-size: var(--text-l);
+  font-weight: 700;
+  line-height: var(--line-l);
+}
+
+.search-preview > header p {
+  grid-column: 2;
+  font-size: var(--text-s);
+  line-height: var(--line-s);
+}
+
+.search-preview > .scroll-area {
+  flex: 1;
+  min-height: 0;
+  padding: var(--space-3) 14px;
+}
+
+.search-summary {
+  margin-bottom: var(--space-3);
+  color: var(--deep);
+}
+
+@media (width < 860px) {
+  .window.search-window {
+    height: calc(100dvh - 24px);
+    margin: auto;
+  }
+
+  .window.search-window:is(:has(input:placeholder-shown), :not(:has(.hit-group))) {
+    height: fit-content;
+    margin-top: 12px;
+  }
+
+  .search-field .icon-button {
+    width: 44px;
+    height: 44px;
+  }
+
+  .search-keys {
+    display: none;
+  }
+
+  .hit-group > header {
+    min-height: 44px;
+  }
+
+  .hit-words {
+    grid-template-columns: auto minmax(0, 1fr);
+  }
+
+  .hit-sign {
+    grid-row: span 3;
+  }
+
+  .hit-place {
+    grid-column: 2;
+  }
+
+  .hit-purpose {
+    display: -webkit-box;
+    white-space: normal;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+  }
+
+  .hit .copy-word {
+    display: none;
+  }
+}
+
+@media (forced-colors: active) {
+  .hit-group > header,
+  .search-field,
+  .search-preview {
+    border: 1px solid CanvasText;
+  }
+
+  .hit[data-marked] {
+    outline: 2px solid Highlight;
+    outline-offset: -2px;
+  }
+}

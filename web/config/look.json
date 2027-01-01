@@ -1,0 +1,62 @@
+{
+  "neutral": { "hue": 262, "icon": "circle" },
+  "kinds": {
+    "prompts": { "hue": 258, "icon": "prompt" },
+    "cards": { "hue": 40, "icon": "cards", "block": 0.545 },
+    "vocabulary": { "hue": 156, "icon": "book" },
+    "rules": { "hue": 296, "icon": "rules" },
+    "own": { "hue": 352, "icon": "person" }
+  },
+  "stages": {
+    "Discover": { "hue": 322, "icon": "compass" },
+    "Prototype": { "hue": 290, "icon": "sketch" },
+    "Design": { "hue": 250, "icon": "pen" },
+    "Implement": { "hue": 205, "icon": "wrench" },
+    "Verify": { "hue": 160, "icon": "verify" },
+    "Deliver": { "hue": 125, "icon": "flag" },
+    "Anytime": { "hue": 60, "icon": "clock" }
+  },
+  "families": {
+    "product-experience": { "hue": 346 },
+    "software-craft": { "hue": 268 },
+    "platform-infrastructure": { "hue": 180 },
+    "creative-media": { "hue": 60 }
+  },
+  "domains": {
+    "product": { "hue": 8, "icon": "target" },
+    "ux": { "hue": 346, "icon": "pointer" },
+    "design": { "hue": 322, "icon": "palette" },
+    "ai": { "hue": 300, "icon": "spark" },
+    "architecture": { "hue": 276, "icon": "blocks" },
+    "engineering": { "hue": 256, "icon": "code" },
+    "quality": { "hue": 236, "icon": "flask" },
+    "data": { "hue": 214, "icon": "database" },
+    "systems": { "hue": 192, "icon": "chip" },
+    "operations": { "hue": 168, "icon": "server" },
+    "security": { "hue": 148, "icon": "shield" },
+    "game-mechanics": { "hue": 128, "icon": "die" },
+    "games": { "hue": 108, "icon": "gamepad" },
+    "audio": { "hue": 90, "icon": "wave" },
+    "graphics": { "hue": 74, "icon": "cube" },
+    "video": { "hue": 54, "icon": "camera" },
+    "visual-arts": { "hue": 38, "icon": "picture" },
+    "performing-arts": { "hue": 24, "icon": "mask" }
+  },
+  "categories": {
+    "Agent Ops": { "domain": "ai" },
+    "UX & Copy": { "domain": "ux" },
+    "Code Quality": { "domain": "engineering" },
+    "Performance": { "domain": "systems", "icon": "gauge" },
+    "Testing": { "domain": "quality" },
+    "Backlog": { "domain": "product", "icon": "list" },
+    "Workflows": { "domain": "operations", "icon": "flow" }
+  },
+  "texts": {
+    "Guides": { "hue": 54, "icon": "map" },
+    "Core rules": { "hue": 296, "icon": "rules" },
+    "References": { "hue": 236, "icon": "bookmark" },
+    "Workflows": { "hue": 168, "icon": "flow" },
+    "Adapters": { "hue": 276, "icon": "plug" },
+    "Starters": { "hue": 90, "icon": "play" }
+  }
+}

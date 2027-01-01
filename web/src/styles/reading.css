@@ -1,0 +1,197 @@
+.reading-page {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 14px;
+  align-items: start;
+}
+
+.reading-page:has(> .reading-rail) {
+  grid-template-columns: minmax(0, 1fr) 270px;
+}
+
+.reading-sheet {
+  min-width: 0;
+  border-radius: var(--radius-l);
+  overflow: clip;
+  background: var(--panel);
+  box-shadow: var(--shadow);
+}
+
+.reading-sheet > .nest {
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.reading-rail {
+  position: sticky;
+  top: calc(var(--header-height) + 14px);
+  max-height: calc(100dvh - var(--header-height) - var(--bar-space) - 28px);
+  padding: var(--space-3) 10px 14px;
+  overflow: auto;
+  border-radius: var(--radius-l);
+  background: var(--panel);
+  box-shadow: var(--shadow);
+}
+
+.reading-rail h2 {
+  padding: 0 var(--space-2) 6px;
+  color: var(--deep);
+  font-size: var(--text-m);
+  font-weight: 700;
+  line-height: var(--line-m);
+}
+
+.reading-rail p {
+  padding: var(--space-1) var(--space-2) 0;
+  color: var(--ink-muted);
+  font-size: var(--text-s);
+  line-height: var(--line-s);
+}
+
+.reading-rail ul {
+  margin-left: var(--space-2);
+  border-left: 2px solid var(--line);
+}
+
+.reading-rail ul ul {
+  margin-left: 14px;
+}
+
+.reading-rail li > :is(a, button) {
+  display: block;
+  width: 100%;
+  padding: var(--space-1) 10px;
+  border: 0;
+  border-radius: 0 var(--radius-s) var(--radius-s) 0;
+  background: none;
+  color: var(--ink);
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+  text-align: start;
+}
+
+.reading-rail ul ul a {
+  font-size: var(--text-s);
+}
+
+.reading-rail li > :is(a, button):hover {
+  background: var(--t2);
+  text-decoration: none;
+}
+
+.reading-rail li > :is(a, button):focus-visible {
+  outline-offset: -2px;
+}
+
+.reading-rail li > a[aria-current] {
+  background: var(--t2);
+  box-shadow: inset 3px 0 0 var(--edge);
+  color: var(--deep);
+  font-weight: 700;
+}
+
+.your-rules-page {
+  display: flex;
+  flex-direction: column;
+  height: calc(100dvh - var(--header-height) - var(--bar-space) - 28px);
+}
+
+.your-rules-page > * {
+  flex: none;
+}
+
+.your-rules-page > textarea {
+  flex: 1;
+  min-height: 220px;
+  padding: var(--space-3) 20px;
+  border-width: 1px 0 0;
+  border-color: var(--hair);
+  border-radius: 0;
+  resize: none;
+  field-sizing: fixed;
+  font-family: var(--mono);
+  font-size: var(--text-s);
+  line-height: 1.3125rem;
+}
+
+.your-rules-page > textarea:focus-visible {
+  outline-offset: -2px;
+}
+
+.your-rules-page > .rules-measure {
+  position: absolute;
+  height: 0;
+  min-height: 0;
+  overflow: hidden;
+  visibility: hidden;
+}
+
+.your-rules-state {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0 var(--space-1);
+  min-height: 36px;
+  padding: 2px 11px 2px 20px;
+}
+
+.your-rules-state > :first-child {
+  margin-right: auto;
+}
+
+.your-rules-state .text-button {
+  gap: 6px;
+  min-height: 32px;
+  padding-inline: 9px;
+  border-radius: var(--radius-s);
+  color: var(--deep);
+  font-weight: 600;
+}
+
+.your-rules-state .text-button:hover {
+  background: var(--t2);
+  text-decoration: none;
+}
+
+.your-rules-page > .page-note {
+  margin: 0 20px var(--space-2);
+}
+
+.your-rules-profile {
+  padding: var(--space-1) 20px;
+  border-top: 1px solid var(--hair);
+}
+
+.menu.earlier-texts {
+  inset: auto;
+  margin: 0;
+  position-area: block-end span-inline-start;
+}
+
+.earlier-texts li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-6);
+  min-height: 36px;
+  padding-inline: var(--space-3);
+}
+
+@media (width < 860px) {
+  .your-rules-page {
+    height: auto;
+  }
+
+  .your-rules-page > textarea {
+    min-height: max(220px, 100dvh - 420px);
+    padding-inline: 14px;
+  }
+
+  .your-rules-state {
+    padding-inline: 14px 5px;
+  }
+
+  .your-rules-state .text-button {
+    min-height: 44px;
+  }
+}

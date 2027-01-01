@@ -1,0 +1,107 @@
+{
+  "$schema": "./learning.schema.json",
+  "defaultService": "google-ai-mode",
+  "services": [
+    {
+      "id": "google-ai-mode",
+      "name": "Google AI Mode",
+      "ask": "https://www.google.com/search?udm=50&hl=en&q={question}",
+      "pictures": "https://www.google.com/search?udm=2&hl=en&q={question}",
+      "start": "https://www.google.com/ai",
+      "maxAddressLength": 2000
+    },
+    {
+      "id": "bing-ai-mode",
+      "name": "Bing AI Mode",
+      "ask": "https://www.bing.com/copilotsearch?q={question}",
+      "pictures": "https://www.bing.com/images/search?q={question}",
+      "start": "https://www.bing.com/copilotsearch",
+      "maxAddressLength": 2000
+    },
+    {
+      "id": "perplexity",
+      "name": "Perplexity",
+      "ask": "https://www.perplexity.ai/search?q={question}",
+      "start": "https://www.perplexity.ai/",
+      "maxAddressLength": 2000
+    }
+  ],
+  "listGroups": {
+    "visual": {
+      "domains": ["design", "graphics", "visual-arts"],
+      "lists": [
+        "animation-production",
+        "camera-movement",
+        "choreography",
+        "cinematography",
+        "color-grading",
+        "compositing",
+        "game-ui",
+        "plate-preparation",
+        "practical-effects",
+        "screen-formats",
+        "storyboarding",
+        "stunts",
+        "theater",
+        "video-editing",
+        "virtual-production",
+        "visual-effects"
+      ],
+      "except": ["3d-asset-interchange", "gpu-programming", "graphics-scalability"]
+    }
+  },
+  "questions": [
+    {
+      "id": "explain",
+      "label": "Explain briefly",
+      "about": "A sentence or two and an example for each term.",
+      "text": "Explain briefly in plain words, with one example for each term. Field: {field}. Terms: {terms}.",
+      "for": ["term", "section", "choice", "list"]
+    },
+    {
+      "id": "teach",
+      "label": "Teach me with questions",
+      "about": "One question at a time, in the manner of Socrates; you answer, it corrects.",
+      "text": "Teach me these terms with the Socratic method: ask one question at a time, wait for my answer, correct me, then go on. Field: {field}. Terms: {terms}.",
+      "for": ["term", "section", "choice", "list"]
+    },
+    {
+      "id": "examples",
+      "label": "Show examples",
+      "about": "A good and a bad example from practice for each term.",
+      "text": "Show one good and one bad example from practice for each term, and say what makes the difference. Field: {field}. Terms: {terms}.",
+      "for": ["term", "section", "choice", "list"]
+    },
+    {
+      "id": "find-pictures",
+      "label": "Show pictures",
+      "about": "Opens the search for pictures.",
+      "text": "{terms} {list}",
+      "for": ["term"],
+      "lists": "visual",
+      "search": "pictures"
+    },
+    {
+      "id": "pictures",
+      "label": "Show pictures",
+      "about": "Example pictures for each term, with what to look at.",
+      "text": "Show example pictures for each term, with one sentence on what to look at. Field: {field}. Terms: {terms}.",
+      "for": ["term", "section", "choice", "list"],
+      "lists": "visual"
+    },
+    {
+      "id": "go-through",
+      "label": "Go through all with me",
+      "about": "One term after the other; you say when to go on.",
+      "text": "Go through all these terms with me, one after the other: explain one with an example, ask whether I have questions, and go on when I say so. Field: {field}. Terms: {terms}.",
+      "for": ["section", "choice", "list"]
+    },
+    {
+      "id": "missing",
+      "label": "What is missing here?",
+      "about": "Terms that experts use and that are not in the list.",
+      "text": "What is missing in this group of terms? Name up to ten that experts in this field use and that are not in it, each with one sentence on why it matters. Field: {field}. Terms: {terms}.",
+      "for": ["section", "list"]
+    }
+  ]
+}

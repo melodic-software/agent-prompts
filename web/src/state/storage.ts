@@ -1,10 +1,12 @@
-import {
-  CONTEXT_LOADING_MODES,
-  isDeliveryMode,
-  OUTPUT_MODES,
-} from "../domain/effectiveSettings.ts";
+import { toParamSpec } from "../domain/classifyParam.ts";
+import { CONTEXT_LOADING_MODES, OUTPUT_MODES } from "../domain/effectiveSettings.ts";
 import { isLifecycleStage } from "../domain/lifecycleStages.ts";
-import { createDefaultUniversalProfile, createProfileDefaults } from "../domain/sources.ts";
+import { isProfileDelivery } from "../domain/permission.ts";
+import {
+  createDefaultUniversalProfile,
+  createProfileDefaults,
+  GENERAL_SLUG,
+} from "../domain/sources.ts";
 import type {
   ParamSpec,
   PersistedState,
@@ -20,27 +22,31 @@ import {
   migrateVocabSlugs,
 } from "../domain/vocabulary.ts";
 
-const STATE_KEY = "agent_prompts_state_v1";
+export const STATE_KEY = "agent_prompts_state_v1";
 const UNREADABLE_STATE_KEY = "agent_prompts_state_v1_unreadable";
-const PREFS_KEY = "agent_prompts_prefs_v1";
-const SESSION_DEFAULTS_OPEN_KEY = "agent_prompts_session_defaults_open_v1";
+export const PREFS_KEY = "agent_prompts_prefs_v1";
 
-interface PersistedPrefs {
+export interface Prefs {
   readonly themeMode: ThemeMode;
+  readonly slashOpensSearch: boolean;
+  readonly learningOn: boolean;
+  readonly learningService: string;
 }
 
+const ORGANIZATION_ID = "deploy-org-opt-in";
+const THEME_MODES: readonly ThemeMode[] = ["system", "light", "dark"];
+
 export function normalizeProfile(raw: Partial<Profile>): Profile {
-  const base = createDefaultUniversalProfile();
+  const base = createProfileDefaults();
   return {
-    id: nonEmptyString(raw.id, base.id),
-    name: nonEmptyString(raw.name, base.name),
-    deliveryMode: isDeliveryMode(raw.deliveryMode) ? raw.deliveryMode : base.deliveryMode,
+    id: nonEmptyString(raw.id, "universal"),
+    name: nonEmptyString(raw.name, "Universal"),
+    deliveryMode: isProfileDelivery(raw.deliveryMode) ? raw.deliveryMode : base.deliveryMode,
     contextLoading: oneOf(CONTEXT_LOADING_MODES, raw.contextLoading, base.contextLoading),
     defaultScope: stringOrEmpty(raw.defaultScope),
     harness: nonEmptyString(raw.harness, base.harness),
     outputMode: oneOf(OUTPUT_MODES, raw.outputMode, base.outputMode),
     wrapperOn: typeof raw.wrapperOn === "boolean" ? raw.wrapperOn : base.wrapperOn,
-    voiceSteOn: typeof raw.voiceSteOn === "boolean" ? raw.voiceSteOn : base.voiceSteOn,
     url: stringOrEmpty(raw.url),
     body: stringOrEmpty(raw.body),
     lifecycleStage: isLifecycleStage(raw.lifecycleStage) ? raw.lifecycleStage : "auto",
@@ -50,13 +56,27 @@ export function normalizeProfile(raw: Partial<Profile>): Profile {
 }
 
 export function normalizeUniversalProfile(raw: Partial<Profile>): Profile {
-  return { ...normalizeProfile(raw), id: "universal", name: "Universal", builtin: true };
+  const shipped = createDefaultUniversalProfile();
+  const isChoice =
+    isProfileDelivery(raw.deliveryMode) &&
+    (raw.deliveryRevision === 2 || raw.deliveryMode !== "ask-before-merge");
+  const profile = normalizeProfile(raw);
+  return {
+    ...profile,
+    id: shipped.id,
+    name: shipped.name,
+    builtin: true,
+    deliveryMode: isChoice ? profile.deliveryMode : shipped.deliveryMode,
+    deliveryRevision: 2,
+  };
 }
 
 export function normalizeCustomProfiles(raws: readonly unknown[]): Profile[] {
   return raws.filter(isRecord).flatMap((raw) => {
     const profile = normalizeProfile(raw);
-    return profile.id === "universal" ? [] : { ...profile, builtin: false, optInDeploy: false };
+    if (profile.id === "universal") return [];
+    const id = profile.id === ORGANIZATION_ID ? "custom-organization" : profile.id;
+    return { ...profile, id, builtin: false, optInDeploy: false };
   });
 }
 
@@ -64,7 +84,7 @@ function nonEmptyString(value: unknown, fallback: string): string {
   return typeof value === "string" && value ? value : fallback;
 }
 
-function stringOrEmpty(value: unknown): string {
+export function stringOrEmpty(value: unknown): string {
   return typeof value === "string" ? value : "";
 }
 
@@ -76,23 +96,20 @@ function numberOr(value: unknown, fallback: number): number {
   return typeof value === "number" ? value : fallback;
 }
 
-function nonEmptyStringArray(value: unknown): string[] {
+export function nonEmptyStringArray(value: unknown): string[] {
   if (!Array.isArray(value)) return [];
   return value.filter((item): item is string => typeof item === "string" && item.length > 0);
 }
 
-const isRecord = (value: unknown): value is Record<string, unknown> =>
+export const isRecord = (value: unknown): value is Record<string, unknown> =>
   typeof value === "object" && value !== null && !Array.isArray(value);
 
 function normalizeParam(raw: Record<string, unknown>): ParamSpec {
-  return {
+  return toParamSpec({
     name: stringOrEmpty(raw.name),
     default: stringOrEmpty(raw.default),
     allowed: nonEmptyString(raw.allowed, "value"),
-    kind: "text",
-    options: [],
-    presets: [],
-  };
+  });
 }
 
 export function normalizeLocalPrompts(raws: readonly unknown[]): PromptItem[] {
@@ -181,19 +198,29 @@ export function normalizeCustomPresets(raws: readonly unknown[]): VocabPreset[] 
 }
 
 function keepUnreadableState(raw: string): string {
+  return writeText(UNREADABLE_STATE_KEY, raw).ok
+    ? "Your saved data could not be read. A copy of it is kept."
+    : "Your saved data could not be read or copied. Your next change replaces it.";
+}
+
+export function readText(key: string): string {
   try {
-    localStorage.setItem(UNREADABLE_STATE_KEY, raw);
-    return `Your saved data could not be read. A copy is in browser storage under "${UNREADABLE_STATE_KEY}".`;
+    return localStorage.getItem(key) ?? "";
   } catch {
-    return "Your saved data could not be read or copied. Your next change replaces it.";
+    return "";
   }
 }
 
-export function loadPersistedState(
-  onUnreadable: (message: string) => void = () => {},
-): PersistedState {
-  const fallback: PersistedState = {
-    selectedSlug: "ablate-agent-text",
+export const readRawState = (): string => readText(STATE_KEY);
+
+export function readUnreadableState(): string {
+  const raw = readRawState();
+  return raw && !parseIfReadable(raw) ? raw : readText(UNREADABLE_STATE_KEY);
+}
+
+function createDefaultState(): PersistedState {
+  return {
+    selectedSlug: GENERAL_SLUG,
     pinned: ["ablate-agent-text", "drain-repository-backlog"],
     universalProfile: createDefaultUniversalProfile(),
     customProfiles: [],
@@ -203,38 +230,52 @@ export function loadPersistedState(
     localPrompts: [],
     localVocabs: [],
     customVocabPresets: [],
+    temporaryRules: "",
   };
+}
 
-  let raw: string | null = null;
+export function parsePersistedState(raw: string): PersistedState {
+  const fallback = createDefaultState();
+  const parsed = JSON.parse(raw) as Partial<PersistedState>;
+  const customProfiles = Array.isArray(parsed.customProfiles)
+    ? normalizeCustomProfiles(parsed.customProfiles)
+    : [];
+  return {
+    selectedSlug: nonEmptyString(parsed.selectedSlug, fallback.selectedSlug),
+    pinned: Array.isArray(parsed.pinned) ? nonEmptyStringArray(parsed.pinned) : fallback.pinned,
+    universalProfile: normalizeUniversalProfile(parsed.universalProfile ?? {}),
+    customProfiles,
+    orgOptInEnabled: Boolean(parsed.orgOptInEnabled),
+    activeProfileId: nonEmptyString(parsed.activeProfileId, fallback.activeProfileId),
+    overridesOn: parsed.overridesOn === undefined ? true : Boolean(parsed.overridesOn),
+    localPrompts: Array.isArray(parsed.localPrompts)
+      ? normalizeLocalPrompts(parsed.localPrompts)
+      : [],
+    localVocabs: Array.isArray(parsed.localVocabs) ? normalizeLocalVocabs(parsed.localVocabs) : [],
+    customVocabPresets: Array.isArray(parsed.customVocabPresets)
+      ? normalizeCustomPresets(parsed.customVocabPresets)
+      : [],
+    temporaryRules: stringOrEmpty(parsed.temporaryRules),
+  };
+}
+
+function parseIfReadable(raw: string): PersistedState | null {
   try {
-    raw = localStorage.getItem(STATE_KEY);
-    if (!raw) return fallback;
-    const parsed = JSON.parse(raw) as Partial<PersistedState>;
-    const customProfiles = Array.isArray(parsed.customProfiles)
-      ? normalizeCustomProfiles(parsed.customProfiles)
-      : [];
-    return {
-      selectedSlug: nonEmptyString(parsed.selectedSlug, fallback.selectedSlug),
-      pinned: Array.isArray(parsed.pinned) ? nonEmptyStringArray(parsed.pinned) : fallback.pinned,
-      universalProfile: normalizeUniversalProfile(parsed.universalProfile ?? {}),
-      customProfiles,
-      orgOptInEnabled: Boolean(parsed.orgOptInEnabled),
-      activeProfileId: nonEmptyString(parsed.activeProfileId, fallback.activeProfileId),
-      overridesOn: parsed.overridesOn === undefined ? true : Boolean(parsed.overridesOn),
-      localPrompts: Array.isArray(parsed.localPrompts)
-        ? normalizeLocalPrompts(parsed.localPrompts)
-        : [],
-      localVocabs: Array.isArray(parsed.localVocabs)
-        ? normalizeLocalVocabs(parsed.localVocabs)
-        : [],
-      customVocabPresets: Array.isArray(parsed.customVocabPresets)
-        ? normalizeCustomPresets(parsed.customVocabPresets)
-        : [],
-    };
+    return parsePersistedState(raw);
   } catch {
-    if (raw) onUnreadable(keepUnreadableState(raw));
-    return fallback;
+    return null;
   }
+}
+
+export function loadPersistedState(
+  onUnreadable: (message: string) => void = () => {},
+): PersistedState {
+  const raw = readRawState();
+  if (!raw) return createDefaultState();
+  const state = parseIfReadable(raw);
+  if (state) return state;
+  onUnreadable(keepUnreadableState(raw));
+  return createDefaultState();
 }
 
 export type StorageWriteResult =
@@ -246,7 +287,7 @@ export type RemoteOverridesResult =
 
 function describeStorageError(error: unknown): string {
   if (error instanceof Error && error.name === "QuotaExceededError") {
-    return "Browser storage is full. Export a JSON backup to avoid losing changes.";
+    return "The storage of this browser is full. Save a backup, so that no change is lost.";
   }
   if (error instanceof Error && error.message) {
     return `Could not save to browser storage (${error.message}).`;
@@ -254,57 +295,26 @@ function describeStorageError(error: unknown): string {
   return "Could not save to browser storage (storage unavailable or quota exceeded).";
 }
 
-export function savePersistedState(state: PersistedState): StorageWriteResult {
+export function writeText(key: string, text: string): StorageWriteResult {
   try {
-    localStorage.setItem(STATE_KEY, JSON.stringify(state));
+    localStorage.setItem(key, text);
     return { ok: true };
   } catch (error) {
     return { ok: false, error: describeStorageError(error) };
   }
 }
 
-export function loadThemeMode(): ThemeMode {
-  try {
-    const raw = localStorage.getItem(PREFS_KEY);
-    if (!raw) return "system";
-    const parsed = JSON.parse(raw) as Partial<PersistedPrefs>;
-    if (
-      parsed.themeMode === "system" ||
-      parsed.themeMode === "light" ||
-      parsed.themeMode === "dark"
-    ) {
-      return parsed.themeMode;
-    }
-    return "system";
-  } catch {
-    return "system";
-  }
-}
+export const savePersistedState = (state: PersistedState): StorageWriteResult =>
+  writeText(STATE_KEY, JSON.stringify(state));
 
-export function saveThemeMode(themeMode: ThemeMode): StorageWriteResult {
-  try {
-    localStorage.setItem(PREFS_KEY, JSON.stringify({ themeMode }));
-    return { ok: true };
-  } catch (error) {
-    return { ok: false, error: describeStorageError(error) };
-  }
-}
-
-export function loadSessionDefaultsOpen(): boolean {
-  try {
-    return localStorage.getItem(SESSION_DEFAULTS_OPEN_KEY) === "1";
-  } catch {
-    return false;
-  }
-}
-
-export function saveSessionDefaultsOpen(open: boolean): StorageWriteResult {
-  try {
-    localStorage.setItem(SESSION_DEFAULTS_OPEN_KEY, open ? "1" : "0");
-    return { ok: true };
-  } catch (error) {
-    return { ok: false, error: describeStorageError(error) };
-  }
+export function readPrefs(raw: unknown): Prefs {
+  const saved = isRecord(raw) ? raw : {};
+  return {
+    themeMode: oneOf(THEME_MODES, saved.themeMode, "system"),
+    slashOpensSearch: saved.slashOpensSearch !== false,
+    learningOn: saved.learningOn !== false,
+    learningService: stringOrEmpty(saved.learningService),
+  };
 }
 
 export function applyDocumentTheme(themeMode: ThemeMode): void {
@@ -312,9 +322,7 @@ export function applyDocumentTheme(themeMode: ThemeMode): void {
     typeof window !== "undefined" &&
     Boolean(window.matchMedia?.("(prefers-color-scheme: dark)").matches);
   const dark = themeMode === "dark" || (themeMode === "system" && prefersDark);
-  document.documentElement.classList.add("no-transitions");
   Object.assign(document.documentElement.dataset, { theme: dark ? "dark" : "light", themeMode });
-  requestAnimationFrame(() => document.documentElement.classList.remove("no-transitions"));
 }
 
 export async function copyToClipboard(text: string): Promise<boolean> {
@@ -368,7 +376,7 @@ export async function fetchRemoteOverrides(
 export function createOptInOrgProfile(url: string, name: string, body: string): Profile {
   const cleanName = name.trim();
   return {
-    id: "deploy-org-opt-in",
+    id: ORGANIZATION_ID,
     name: cleanName ? `${cleanName} (opt-in)` : "Organization default (opt-in)",
     optInDeploy: true,
     ...createProfileDefaults(),

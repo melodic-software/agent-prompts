@@ -3,7 +3,9 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
+import taxonomy from "../../prompts/taxonomy.json" with { type: "json" };
 import { buildCatalog, hasCommit } from "../src/domain/catalog.ts";
+import { toParamSpec } from "../src/domain/classifyParam.ts";
 import { splitTableRow } from "../src/domain/tableRow.ts";
 import { buildCards } from "./build-cards-manifest.mjs";
 import { buildGuides } from "./build-guides-manifest.mjs";
@@ -19,6 +21,7 @@ import {
   RESERVED_VOCAB_DIRS,
   validateVocabFlows,
 } from "./build-vocab-manifest.mjs";
+import { checkOutputModes } from "./output-modes.mjs";
 
 export {
   buildVocabFlows,
@@ -137,42 +140,6 @@ function firstLineTitle(lines) {
   return lines[0].replace(/^#\s*/, "").trim();
 }
 
-function classifyParam(name, defaultValue, allowed) {
-  if (name === "HARNESS_OVERLAY") {
-    return { kind: "harness", options: [], presets: [] };
-  }
-
-  const pipeSegments = allowed.split("|").map((s) => s.trim());
-  const isEnum = pipeSegments.every((seg) => /^`[^`]+`$/.test(seg));
-
-  if (isEnum) {
-    const opts = pipeSegments.map((seg) => seg.slice(1, -1));
-    const hasCustomPlaceholder = opts.some((o) => o.includes("<") || o === "custom");
-    if (hasCustomPlaceholder) {
-      return {
-        kind: "hybrid",
-        options: [],
-        presets: opts.filter((o) => o !== "custom" && !/<[^>]+>/.test(o)),
-      };
-    }
-    return { kind: opts.length <= 3 ? "segmented" : "select", options: opts, presets: [] };
-  }
-
-  if (name === "VIEWPORTS") {
-    return { kind: "hybrid", options: [], presets: ["mobile,desktop", "375,1440", "375,768,1440"] };
-  }
-
-  if (/^\d+$/.test(defaultValue)) {
-    return { kind: "number", options: [], presets: [] };
-  }
-
-  if (defaultValue.length > 40 || defaultValue.includes("|")) {
-    return { kind: "textarea", options: [], presets: [] };
-  }
-
-  return { kind: "text", options: [], presets: [] };
-}
-
 function parseSourceField(rawSrc) {
   const linkMatch = /\[([^\]]+)\]\((https?:\/\/[^)]+)\)/.exec(rawSrc);
   if (linkMatch?.[1] && linkMatch[2]) {
@@ -255,7 +222,7 @@ function parseParamRow(ln) {
   const name = cols[0].replaceAll("`", "");
   const defaultValue = cols[1].replace(/^`|`$/g, "");
   const allowed = cols[2];
-  return { name, default: defaultValue, allowed, ...classifyParam(name, defaultValue, allowed) };
+  return toParamSpec({ name, default: defaultValue, allowed });
 }
 
 function parseReadmeParams(readmeLines) {
@@ -297,6 +264,7 @@ function buildTaskPrompt(ctx, tasksRoot, slug, catMap) {
   const primaryFile = promptMd === null ? "verbatim.md" : "prompt.md";
   const { sourceLabel, sourceUrl } = parseAttribution(readme);
   const catInfo = catMap.get(slug) ?? { category: "Other", slot: "Task" };
+  const params = parseReadmeParams(readmeLines);
 
   return {
     slug,
@@ -314,7 +282,7 @@ function buildTaskPrompt(ctx, tasksRoot, slug, catMap) {
     promptMd,
     verbatimMd,
     harnesses: readTaskHarnesses(ctx, slug),
-    params: parseReadmeParams(readmeLines),
+    params,
   };
 }
 
@@ -479,6 +447,10 @@ function buildManifest() {
     includeGitDates: true,
     preferEnvRepo: true,
   });
+  for (const { slug, params } of manifest.prompts) {
+    const outputMode = params.find(({ name }) => name === "OUTPUT_MODE");
+    if (outputMode) checkOutputModes(outputMode, taxonomy.outputModes, slug);
+  }
   const adapterCount = Object.keys(manifest.adapters).length;
 
   fs.mkdirSync(outDir, { recursive: true });

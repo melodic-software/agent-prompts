@@ -1,21 +1,17 @@
 import type { CardStage } from "../taxonomy.ts";
 
 export type { CardStage };
-export type ActiveTab = "prompts" | "cards" | "rules" | "vocabulary" | "guides";
 export type DeliveryMode = "ask-before-merge" | "end-to-end" | "ask-before-commit" | "read-only";
+
+export type ProfileDelivery = DeliveryMode | "prompt-default";
+export type DeliverySource =
+  "session override" | "task parameter" | "task output mode" | "task default" | "profile default";
 
 export type ContextLoading = "progressive" | "exhaustive";
 export type OutputMode = "inline" | "compact" | "task-only";
 export type LifecycleStage =
   "auto" | "discover" | "prototype" | "design" | "implement" | "verify" | "deliver" | "custom";
-export type VocabCopyMode = "terms" | "diagnostic" | "urls";
-export type VocabViewMode = "flows" | "domains" | "all" | "presets";
-export type VocabPresetType = "all" | "saved" | "cross" | "domain";
-export type VocabSortMode = "tier" | "title" | "terms" | "selected";
-export type VocabDensity = "cards" | "compact";
 export type ThemeMode = "system" | "light" | "dark";
-export type RenderView = "rendered" | "raw";
-export type SortMode = "pinned" | "az" | "updated";
 export type RefPin = "main" | "sha";
 
 type ParamKind = "segmented" | "select" | "hybrid" | "number" | "textarea" | "text" | "harness";
@@ -139,7 +135,6 @@ interface VocabFlowModifier {
 export interface VocabFlowStage {
   readonly order: number;
   readonly name: string;
-  readonly isPrevis: boolean;
   readonly goal: string;
   readonly roles: readonly string[];
   readonly slugs: readonly string[];
@@ -153,11 +148,6 @@ export interface VocabFlow {
   readonly summary: string;
   readonly modifiers: readonly VocabFlowModifier[];
   readonly stages: readonly VocabFlowStage[];
-}
-
-export interface VocabInspectContext {
-  readonly sourceLabel: string;
-  readonly slugs: readonly string[];
 }
 
 export interface PromptCard {
@@ -189,11 +179,6 @@ interface GuideDoc {
   readonly bytes: number;
   readonly updatedAt: string;
   readonly content: string;
-}
-
-export interface DocLinkTarget {
-  readonly tab: ActiveTab;
-  readonly id: string;
 }
 
 interface StarterDoc {
@@ -228,7 +213,8 @@ export interface Profile {
   readonly name: string;
   readonly builtin?: boolean;
   readonly optInDeploy?: boolean;
-  readonly deliveryMode: DeliveryMode;
+  readonly deliveryMode: ProfileDelivery;
+  readonly deliveryRevision?: 2;
   readonly contextLoading: ContextLoading;
   readonly defaultScope: string;
   readonly harness: string;
@@ -236,13 +222,12 @@ export interface Profile {
   readonly wrapperOn: boolean;
   readonly lifecycleStage?: LifecycleStage;
   readonly customRuleRefs?: readonly string[];
-  readonly voiceSteOn: boolean;
   readonly defaultVocabs?: readonly string[];
   readonly url: string;
   readonly body: string;
 }
 
-export interface SessionOverrides {
+export interface PromptSettings {
   readonly wrapperOn: boolean | null;
   readonly lifecycleStage: LifecycleStage | null;
   readonly customRuleRefs: readonly string[] | null;
@@ -251,22 +236,27 @@ export interface SessionOverrides {
   readonly contextLoading: ContextLoading | null;
   readonly scope: string | null;
   readonly harness: string | null;
-  readonly voiceSteOn: boolean | null;
-  readonly vocabs: readonly string[] | null;
   readonly refPin: RefPin;
 }
 
-export interface EffectiveSettings {
+export interface SessionOverrides extends PromptSettings {
+  readonly vocabs: readonly string[] | null;
+}
+
+export interface Permission {
+  readonly deliveryMode: DeliveryMode;
+  readonly deliverySource: DeliverySource;
+  readonly taskOutputMode: string | null;
+}
+
+export interface EffectiveSettings extends Permission {
   readonly wrapperOn: boolean;
   readonly lifecycleStage: LifecycleStage;
   readonly customRuleRefs: readonly string[];
   readonly outputMode: OutputMode;
-  readonly deliveryMode: DeliveryMode;
-  readonly deliverySource: string;
   readonly contextLoading: ContextLoading;
   readonly scope: string;
   readonly harness: string;
-  readonly voiceSteOn: boolean;
   readonly vocabSlugs: readonly string[];
   readonly refPin: RefPin;
   readonly isModifiedFromProfile: boolean;
@@ -280,11 +270,6 @@ export interface AssembledPrompt {
 
 export type ParamValuesMap = Readonly<Record<string, Readonly<Record<string, string>>>>;
 
-export interface SourceFileEntry {
-  readonly path: string | null;
-  readonly content: string;
-}
-
 export interface PersistedState {
   readonly selectedSlug: string;
   readonly pinned: readonly string[];
@@ -296,6 +281,7 @@ export interface PersistedState {
   readonly localPrompts: readonly PromptItem[];
   readonly localVocabs: readonly VocabDoc[];
   readonly customVocabPresets: readonly VocabPreset[];
+  readonly temporaryRules: string;
 }
 
 export interface BackupPayload {
@@ -306,4 +292,29 @@ export interface BackupPayload {
   readonly localVocabs: readonly VocabDoc[];
   readonly customVocabPresets: readonly VocabPreset[];
   readonly pinned: readonly string[];
+  readonly temporaryRules: string;
 }
+
+export type TickedTerms = Readonly<Record<string, readonly string[]>>;
+
+export interface DocLinkTarget {
+  readonly tab: "prompts" | "cards" | "rules" | "vocabulary" | "guides";
+  readonly id: string;
+}
+
+export interface TabState {
+  readonly cardSlugs: readonly string[];
+  readonly tickedTerms: TickedTerms;
+  readonly promptSettings: Readonly<Record<string, PromptSettings>>;
+  readonly attachedVocabs: readonly string[] | null;
+  readonly paramValues: ParamValuesMap;
+  readonly copiedValues: ParamValuesMap;
+  readonly ownRulesOn: boolean;
+  readonly flowModifiers: Readonly<Record<string, readonly string[]>>;
+  readonly textPanelOpen: boolean;
+  readonly drafts: Readonly<Record<string, Readonly<Record<string, unknown>>>>;
+}
+
+export type TabChoice = "selectedSlug" | "activeProfileId" | "overridesOn" | "orgOptInEnabled";
+
+export type Work = PersistedState & TabState;

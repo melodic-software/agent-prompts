@@ -1,446 +1,353 @@
-import { useCallback, useMemo, useState } from "react";
+import { useCallback, useMemo } from "react";
 
 import {
-  buildSavedProfile,
-  describeSavedProfile,
-  EMPTY_SESSION_OVERRIDES,
-} from "../domain/effectiveSettings.ts";
+  type AppRoute,
+  buildShareUrl,
+  defaultPagesBaseUrl,
+  href,
+  isInLibrary,
+  switchesInLibrary,
+  TAB_STARTS,
+} from "../domain/addresses.ts";
+import type { PartChange } from "../domain/barParts.ts";
+import { pluralizeCards } from "../domain/cards.ts";
+import { type CopyRequest, isValueMissing } from "../domain/copyChoice.ts";
+import { readableName } from "../domain/copyParts.ts";
+import { pluralizeLists } from "../domain/effectiveSettings.ts";
+import { describeLinkCopy } from "../domain/linkContents.ts";
 import { buildDocsByPath } from "../domain/markdown.ts";
-import { type AppRoute, buildShareUrl } from "../domain/routing.ts";
+import { describePermission, resolvePermission } from "../domain/permission.ts";
+import { sameStringList } from "../domain/promptAssemblyRendering.ts";
+import type { ParsedAddress } from "../domain/routing.ts";
 import { createGeneralSessionItem } from "../domain/sources.ts";
-import type {
-  ActiveTab,
-  Manifest,
-  ParamValuesMap,
-  Profile,
-  PromptItem,
-  RenderView,
-  RuleBindAction,
-  SessionOverrides,
-  SortMode,
-  ThemeMode,
-} from "../domain/types.ts";
-import { resolveVocabDocs, resolveVocabSlugs } from "../domain/vocabulary.ts";
-import { buildLocalPromptItem, exportBackupJson, readBackupJsonFile } from "./backup.ts";
-import {
-  copyToClipboard,
-  loadPersistedState,
-  loadSessionDefaultsOpen,
-  loadThemeMode,
-  saveSessionDefaultsOpen,
-} from "./storage.ts";
-import { restoreMissingItem, scrollWindowToTop, toggleInSet, undoToast } from "./uiHooks.ts";
+import { planStartOver } from "../domain/startOver.ts";
+import type { Manifest, PromptItem, RuleBindAction } from "../domain/types.ts";
+import { buildLocalPromptItem, type OwnPromptInput } from "./backup.ts";
+import { findMainCopy } from "./copyKey.ts";
 import { useAppShortcuts } from "./useAppShortcuts.ts";
+import { useBackup } from "./useBackup.ts";
 import { useCardsState } from "./useCardsState.ts";
+import { useCopies } from "./useCopies.ts";
+import { useDoubleClickGuard } from "./useDoubleClickGuard.ts";
+import { useMessages, useStepMessages } from "./useMessages.ts";
+import { useArrival, useNavigation } from "./useNavigation.ts";
+import { usePrefs } from "./usePrefs.ts";
 import { useProfilesState } from "./useProfilesState.ts";
-import { useToastStore } from "./useToast.ts";
-import {
-  deriveAppRoute,
-  dispatchAppRoute,
-  getShareBaseHref,
-  type PendingDocHash,
-  useDocPaneState,
-  usePersistAppState,
-  useThemeAndTitleSync,
-  useUrlSync,
-} from "./useUrlSync.ts";
-import { useVocabularyState } from "./useVocabularyState.ts";
+import { usePromptSettings } from "./usePromptSettings.ts";
+import { announce, describeStatus } from "./useStatus.ts";
+import { useLists, useVocabularyState, withSaved } from "./useVocabularyState.ts";
+import { useWork } from "./useWork.ts";
 
-export type { PendingDocHash };
+const SPOKEN = { isQuiet: false };
 
-type LocalPromptPayload = Parameters<typeof buildLocalPromptItem>[0];
+function getShareBaseHref(repo: string): string {
+  const { origin = "", pathname = "" } = window.location;
+  return origin && origin !== "null" ? `${origin}${pathname}` : defaultPagesBaseUrl(repo);
+}
 
 export function useAppState(manifest: Manifest) {
-  const toast = useToastStore();
-  const { showToast } = toast;
-  const [{ initial, unreadable }] = useState(() => {
-    let message = "";
-    const loaded = loadPersistedState((text) => {
-      message = text;
-    });
-    return { initial: loaded, unreadable: message };
-  });
+  const session = useWork();
+  const { store, work, saving, isTabSaved, undoOffer, unreadable } = session;
+  const { paramValues, copiedValues, localPrompts } = work;
+  const { message, show, say, clear } = useMessages();
+  useStepMessages(session, show);
+  const prefs = usePrefs(say);
 
-  const [themeMode, setThemeMode] = useState<ThemeMode>(loadThemeMode);
-  const [sessionDefaultsOpen, setSessionDefaultsOpen] = useState(loadSessionDefaultsOpen);
-  const [nav, setNav] = useState<ActiveTab>("prompts");
-  const [view, setView] = useState<"catalog" | "composer">("catalog");
-  const [railOpen, setRailOpen] = useState(false);
-  const [selectedSlug, setSelectedSlug] = useState(initial.selectedSlug);
-  const [renderView, setRenderView] = useState<RenderView>("rendered");
-  const [search, setSearchRaw] = useState("");
-  const [category, setCategory] = useState("All");
-  const [sort, setSort] = useState<SortMode>("pinned");
-  const [page, setPage] = useState(1);
-  const [pinned, setPinned] = useState<Set<string>>(() => new Set(initial.pinned));
-  const pinnedSlugs = useMemo(() => Array.from(pinned), [pinned]);
-  const [sessionOverrides, setSessionOverrides] = useState(EMPTY_SESSION_OVERRIDES);
-  const [paramValues, setParamValues] = useState<ParamValuesMap>({});
-  const [localPrompts, setLocalPrompts] = useState<readonly PromptItem[]>(initial.localPrompts);
-  const docs = useDocPaneState(manifest);
-  const cards = useCardsState(manifest);
-  const [pickerOpen, setPickerOpen] = useState(false);
-  const [shortcutsOpen, setShortcutsOpen] = useState(false);
-
-  const profiles = useProfilesState({
-    initial,
-    onResetSession: () => setSessionOverrides(EMPTY_SESSION_OVERRIDES),
-    showToast,
-  });
-
-  const vocab = useVocabularyState({
-    manifest,
-    initialLocalVocabs: initial.localVocabs,
-    initialCustomPresets: initial.customVocabPresets,
-    onDeleteVocabSlug: (slug) => {
-      const prevVocabs = sessionOverrides.vocabs?.includes(slug) ? sessionOverrides.vocabs : null;
-      const affected = [profiles.universalProfile, ...profiles.customProfiles].filter((p) =>
-        p.defaultVocabs?.includes(slug),
-      );
-      if (prevVocabs) {
-        setSessionOverrides((prev) =>
-          prev.vocabs?.includes(slug)
-            ? { ...prev, vocabs: prev.vocabs.filter((s) => s !== slug) }
-            : prev,
-        );
-      }
-      profiles.pruneVocabSlug(slug);
-      return () => {
-        if (prevVocabs) {
-          setSessionOverrides((prev) => ({
-            ...prev,
-            vocabs: prev.vocabs
-              ? restoreMissingItem(prev.vocabs, slug, (s) => s === slug)
-              : prevVocabs,
-          }));
-        }
-        for (const profile of affected) profiles.applyProfileUpdate(profile);
-      };
-    },
-    showToast,
-  });
+  const profiles = useProfilesState({ session, say });
+  const { activeProfile, allProfiles } = profiles;
+  const { flowAddons, ...vocab } = useVocabularyState({ manifest, session, say });
+  const { allVocabs, localVocabs, customVocabPresets } = vocab;
+  const nav = useNavigation({ manifest, localPrompts, localVocabs, customVocabPresets });
+  const { route, navigation, place } = nav;
+  const { docs: attachedVocabs, lists } = useLists({ session, allVocabs, profile: activeProfile });
+  const cards = useCardsState(manifest, session);
+  const backup = useBackup({ session, activeProfileId: activeProfile.id, say });
 
   const generalItem = useMemo(() => createGeneralSessionItem(manifest), [manifest]);
   const allPrompts = useMemo<readonly PromptItem[]>(
     () => [generalItem, ...manifest.prompts, ...localPrompts],
     [generalItem, manifest.prompts, localPrompts],
   );
+  const openSlug = route.kind === "prompt" ? route.slug : work.selectedSlug;
   const selectedItem = useMemo(
-    () => allPrompts.find((p) => p.slug === selectedSlug) ?? generalItem,
-    [allPrompts, selectedSlug, generalItem],
+    () => allPrompts.find((prompt) => prompt.slug === openSlug) ?? generalItem,
+    [allPrompts, openSlug, generalItem],
   );
-  const docsByPath = useMemo(
-    () => buildDocsByPath(manifest, vocab.localVocabs),
-    [manifest, vocab.localVocabs],
-  );
-  const effectiveVocabSlugs = useMemo(
-    () => sessionOverrides.vocabs ?? profiles.activeProfile.defaultVocabs ?? [],
-    [sessionOverrides.vocabs, profiles.activeProfile.defaultVocabs],
-  );
-  const attachedVocabs = useMemo(
-    () => resolveVocabDocs(vocab.allVocabs, effectiveVocabSlugs),
-    [vocab.allVocabs, effectiveVocabSlugs],
-  );
-
-  usePersistAppState(
-    {
-      selectedSlug,
-      pinned: pinnedSlugs,
-      universalProfile: profiles.universalProfile,
-      customProfiles: profiles.customProfiles,
-      orgOptInEnabled: profiles.orgOptInEnabled,
-      activeProfileId: profiles.activeProfileId,
-      overridesOn: profiles.overridesOn,
-      localPrompts,
-      localVocabs: vocab.localVocabs,
-      customVocabPresets: vocab.customVocabPresets,
-    },
-    profiles.reportStorageResult,
-    unreadable,
-  );
-  useThemeAndTitleSync(themeMode, nav, view, selectedItem.title, profiles.reportStorageResult);
-
-  const copyText = useCallback(
-    async (text: string, message?: string, onCopied?: () => void) => {
-      if (!(await copyToClipboard(text))) return showToast("Could not copy to the clipboard");
-      if (message) showToast(message);
-      onCopied?.();
-    },
-    [showToast],
-  );
-
-  const openPicker = useCallback(() => setPickerOpen(true), []);
-  const openShortcuts = useCallback(() => setShortcutsOpen(true), []);
-
-  const currentRoute = deriveAppRoute({
-    nav,
-    view,
-    selectedSlug: selectedItem.slug,
-    selectedRuleId: docs.selectedRuleId,
-    activeRuleSection: docs.activeRuleSection,
-    activeGuideId: docs.activeGuideId,
-    activeGuideSection: docs.activeGuideSection,
-    effectiveRuleDoc: docs.effectiveRuleDoc,
-    effectiveGuideDoc: docs.effectiveGuideDoc,
-    vocabRoute: vocab.currentVocabRoute,
-    cardsRoute: cards.currentCardsRoute,
-    composerVocabSlugs: effectiveVocabSlugs,
+  const docsByPath = useMemo(() => buildDocsByPath(manifest, localVocabs), [manifest, localVocabs]);
+  const { clearParam, clearSetting, ...settings } = usePromptSettings({
+    session,
+    prompts: allPrompts,
+    item: selectedItem,
+    profile: activeProfile,
+    onSaveProfile: profiles.applyProfileUpdate,
   });
-
-  useUrlSync({
+  const copies = useCopies({
     manifest,
-    route: currentRoute,
-    applyRoute: (next) =>
-      dispatchAppRoute(next, {
-        manifest,
-        setNav,
-        setView,
-        setSelectedSlug,
-        setSessionOverrides,
-        setRuleDoc: docs.setRuleDoc,
-        setGuideDoc: docs.setGuideDoc,
-        setPendingSection: docs.setPendingSection,
-        applyVocabRoute: vocab.applyVocabRoute,
-        applyCardsRoute: cards.applyCardsRoute,
-      }),
-    showToast,
-    searchTextKey: nav === "rules" ? docs.ruleSearch : nav === "guides" ? docs.guidesSearch : "",
-    extraPromptSlugs: localPrompts.map((p) => p.slug),
+    session,
+    prompts: allPrompts,
+    profiles: allProfiles,
+    vocabs: allVocabs,
+    item: selectedItem,
+    profile: activeProfile,
+    page: place.visit,
+    learning: prefs.learning.isOn ? prefs.learning.service : null,
+    say,
+    onCopied: clear,
   });
 
-  const shareBaseHref = useMemo(() => getShareBaseHref(manifest.repo), [manifest.repo]);
-  const buildShareUrlForRoute = useCallback(
-    (route: AppRoute) => buildShareUrl(shareBaseHref, route),
-    [shareBaseHref],
-  );
+  function switchFromLink({ kind, slugs }: NonNullable<ParsedAddress["switchesOn"]>) {
+    const isCards = kind === "cards";
+    if (sameStringList(isCards ? cards.selectedSlugs : lists.on, slugs)) return;
+    const what = isCards ? pluralizeCards(slugs.length) : pluralizeLists(slugs.length);
+    store.step(`The link switched on ${what}`, () =>
+      store.set(isCards ? "cardSlugs" : "attachedVocabs", slugs),
+    );
+  }
+  function sayWhatTheReloadEnded() {
+    const [first] = store.endedEndToEnd;
+    const slug = store.endedEndToEnd.find((ended) => ended === selectedItem.slug) ?? first;
+    const item = allPrompts.find((prompt) => prompt.slug === slug);
+    if (place.cause !== "load" || !item) return;
+    const chosen = work.promptSettings[item.slug]?.deliveryMode ?? null;
+    const { deliveryMode } = resolvePermission(item, activeProfile, chosen, paramValues);
+    const where = item === selectedItem ? "" : ` for “${item.title}”`;
+    say(`After the reload: ${describePermission(deliveryMode)} again${where}`);
+  }
+  useArrival({
+    ...nav,
+    valuesToFill: selectedItem.params
+      .filter(({ name, default: standard }) => {
+        const value = paramValues[selectedItem.slug]?.[name] ?? standard;
+        return value === standard || isValueMissing(selectedItem, value);
+      })
+      .map(({ name }) => name),
+    onSwitch: switchFromLink,
+    onArrive: () => {
+      if (route.kind === "prompt") store.set("selectedSlug", route.slug);
+      sayWhatTheReloadEnded();
+    },
+  });
 
+  const isCopiedValue = (slug: string, name: string): boolean => {
+    const value = paramValues[slug]?.[name];
+    return Boolean(value?.trim()) && copiedValues[slug]?.[name] === value;
+  };
+
+  const undoLastStep = useCallback(() => {
+    const label = store.undo();
+    if (label) say(`Undone: ${label}`);
+  }, [say, store]);
+  function dismissUndo() {
+    if (message?.stepId === undoOffer?.id) clear();
+    store.dismissUndo();
+  }
+
+  useDoubleClickGuard();
   useAppShortcuts({
-    manifest,
-    selectedItem,
-    activeProfile: profiles.activeProfile,
-    overridesOn: profiles.overridesOn,
-    sessionOverrides,
-    paramValues,
-    attachedVocabs,
-    copyText,
-    onOpenPicker: openPicker,
-    onOpenShortcuts: openShortcuts,
-    canCopyPrompt: nav === "prompts" && view === "composer",
+    onCopy: () => {
+      const main = findMainCopy();
+      if (main) main.click();
+      else say("There is nothing to copy here");
+    },
+    onUndo: undoLastStep,
+    onSearch: () => navigation.openWindow({ kind: "search" }),
+    slashOpensSearch: prefs.slashOpensSearch,
   });
 
-  const openDoc = useCallback(
-    (tab: ActiveTab, id: string, hash?: string) => {
-      setNav(tab);
-      if (tab === "rules") docs.setRuleDoc(id, hash ?? null);
-      else if (tab === "vocabulary") vocab.openVocabDoc(id, hash);
-      else if (tab === "guides") docs.setGuideDoc(id, hash ?? null);
-      else if (tab === "prompts") {
-        setSelectedSlug(id);
-        setView("composer");
+  function changePart(change: PartChange, request: CopyRequest) {
+    const slug = "slug" in request && "from" in request ? request.slug : selectedItem.slug;
+    switch (change.kind) {
+      case "ask-before-merge":
+        return settings.setPermission(slug, "ask-before-merge", SPOKEN);
+      case "clear-task":
+        return void store.step("Cleared the task", () => clearParam(slug, "TASK_BRIEF"));
+      case "reset-value":
+        return void store.step(`Set back “${readableName(change.name)}”`, () => {
+          clearParam(slug, change.name);
+          if (change.name === "SCOPE") clearSetting(slug, "scope");
+        });
+      case "reset-setting":
+        return void store.step("Set back to the profile", () => clearSetting(slug, change.name));
+      case "card-off":
+        return cards.toggleSelect(change.slug, SPOKEN);
+      case "list-off":
+        return lists.setOn([change.slug], false, SPOKEN);
+      case "rules-off":
+      case "rules-on":
+        return cards.ownRules.setIncluded(change.kind === "rules-on", SPOKEN);
+      case "profile-rules-on":
+        return void store.step(
+          "Switched on the rules of the profile",
+          profiles.includeProfileRules,
+        );
+      case "focus-value":
+        return undefined;
+    }
+  }
+
+  const freshStart = planStartOver(work, allPrompts);
+  function startOver() {
+    if (!freshStart) return;
+    const { label, cleared } = freshStart;
+    store.step(label, () => {
+      for (const key of Object.keys(cleared) as (keyof typeof cleared)[]) {
+        store.set(key, cleared[key]);
       }
-      docs.setPendingSection(tab, id, hash ?? null);
-      if (!hash) scrollWindowToTop();
-    },
-    [docs.setGuideDoc, docs.setPendingSection, docs.setRuleDoc, vocab.openVocabDoc],
-  );
-
-  const setSearch = (value: string) => {
-    setSearchRaw(value);
-    setPage(1);
-  };
-  const showComposer = () => {
-    setNav("prompts");
-    setView("composer");
-  };
-
-  function attachVocabsToComposer(slugs: readonly string[]) {
-    const resolved = resolveVocabSlugs(vocab.allVocabs, slugs);
-    setSessionOverrides((prev) => ({ ...prev, vocabs: resolved }));
-    showComposer();
-    const n = resolved.length;
-    showToast(
-      n > 0
-        ? `Attached ${n} vocabulary list${n === 1 ? "" : "s"} to Composer`
-        : "Cleared Composer vocabularies",
-    );
-  }
-
-  const togglePin = (slug: string) => setPinned((prev) => toggleInSet(prev, slug));
-
-  function setParam(slug: string, name: string, value: string) {
-    setParamValues((prev) => ({ ...prev, [slug]: { ...(prev[slug] ?? {}), [name]: value } }));
-    if (name === "DELIVERY_MODE") setSessionOverrides((prev) => ({ ...prev, deliveryMode: null }));
-  }
-
-  function resetParams(slug: string) {
-    const prev = paramValues[slug];
-    setParamValues(({ [slug]: _removed, ...rest }) => rest);
-    const undo =
-      prev && Object.keys(prev).length > 0
-        ? undoToast(() => setParamValues((p) => ({ ...p, [slug]: prev })))
-        : undefined;
-    showToast("Parameters reset", undo);
-  }
-
-  function saveSessionToProfile() {
-    if (profiles.activeProfile.optInDeploy) return;
-    const saved = buildSavedProfile(
-      selectedItem,
-      profiles.activeProfile,
-      sessionOverrides,
-      paramValues,
-    );
-    const defaultVocabs = resolveVocabSlugs(vocab.allVocabs, saved.defaultVocabs ?? []);
-    const updated: Profile = { ...saved, defaultVocabs };
-    profiles.applyProfileUpdate(updated);
-    setSessionOverrides((prev) => ({ ...EMPTY_SESSION_OVERRIDES, refPin: prev.refPin }));
-    showToast(describeSavedProfile(selectedItem, updated, paramValues));
-  }
-
-  function handleExportJson() {
-    exportBackupJson({
-      universalProfile: profiles.universalProfile,
-      customProfiles: profiles.customProfiles,
-      localPrompts,
-      localVocabs: vocab.localVocabs,
-      customVocabPresets: vocab.customVocabPresets,
-      pinned: pinnedSlugs,
     });
-    showToast("Exported local backup JSON");
   }
 
-  function handleImportJson(file: File) {
-    readBackupJsonFile(
-      file,
-      (parsed) => {
-        profiles.importProfiles(parsed.universalProfile, parsed.customProfiles);
-        if (Array.isArray(parsed.localPrompts)) setLocalPrompts(parsed.localPrompts);
-        vocab.importVocabBackup(parsed.localVocabs, parsed.customVocabPresets);
-        if (Array.isArray(parsed.pinned)) setPinned(new Set(parsed.pinned));
-        showToast("Imported local backup JSON");
-      },
-      () => showToast("Could not read JSON file"),
+  function copyLink(target: AppRoute, listsToSend: readonly string[] = lists.on) {
+    if (!isInLibrary(target, manifest)) {
+      say("This page is only in this browser, so it has no link", "warn");
+      return;
+    }
+    const isCards = target.kind === "cards";
+    const isPrompt = target.kind === "prompt";
+    const takesLists = isPrompt || target.kind.startsWith("vocab-");
+    const sent = isCards ? cards.selectedSlugs : takesLists ? listsToSend : [];
+    const switches = { slugs: sent, library: manifest };
+    const url = buildShareUrl(getShareBaseHref(manifest.repo), target, switches);
+    const { parts } = copies.page;
+    const has = (kind: string) => isPrompt && parts.some((part) => part.kind === kind);
+    const left = describeLinkCopy("Copied the link", {
+      cards: isPrompt ? cards.selectedSlugs.length : 0,
+      localLists: isCards ? 0 : sent.length - switchesInLibrary(target, switches).length,
+      values: isPrompt && parts.some((part) => part.kind === "values" && part.changed.length > 0),
+      settings: has("setting"),
+      ownRules: (isPrompt || isCards) && cards.ownRules.included && cards.ownRules.lines > 0,
+    });
+    void copies.copyText(url, left);
+  }
+
+  const pinned = useMemo(() => new Set(work.pinned), [work.pinned]);
+  const go = (target: AppRoute, options?: Parameters<typeof navigation.go>[1]) =>
+    navigation.go(href(target), options);
+
+  const togglePin = (slug: string) => {
+    const title = allPrompts.find((item) => item.slug === slug)?.title ?? slug;
+    const isPinned = pinned.has(slug);
+    store.step(`${isPinned ? "Unpinned" : "Pinned"} “${title}”`, () =>
+      store.set("pinned", (prev) =>
+        isPinned ? prev.filter((item) => item !== slug) : [...prev, slug],
+      ),
     );
+  };
+
+  function saveLocalPrompt(input: OwnPromptInput): string {
+    const { existingSlug, from } = input;
+    const source = allPrompts.find(({ slug }) => slug === (existingSlug ?? from)) ?? null;
+    const item = buildLocalPromptItem(input, source);
+    store.step(`Saved “${item.title}”`, () =>
+      store.set("localPrompts", (prev) => withSaved(prev, item)),
+    );
+    return item.slug;
   }
 
-  function saveLocalPrompt(payload: LocalPromptPayload) {
-    const { item, isNew } = buildLocalPromptItem(payload);
-    if (isNew) {
-      setLocalPrompts((prev) => [...prev, item]);
-      setSelectedSlug(item.slug);
-      setPinned((prev) => new Set([...prev, item.slug]));
-    } else setLocalPrompts((prev) => prev.map((p) => (p.slug === item.slug ? item : p)));
-    showComposer();
-    showToast(`Saved "${item.title}"`);
+  function leaveAndDelete(isOpen: boolean, start: AppRoute, remove: () => void) {
+    if (isOpen) go(start, { replace: true });
+    else navigation.closeWindow();
+    navigation.whenClosed(remove);
   }
 
   function deleteLocalPrompt(slug: string) {
-    const deleted = localPrompts.find((item) => item.slug === slug);
-    const wasPinned = pinned.has(slug);
-    const prevSelected = selectedSlug;
-    const prevView = view;
-    setLocalPrompts((prev) => prev.filter((item) => item.slug !== slug));
-    setPinned((prev) => new Set([...prev].filter((s) => s !== slug)));
-    setSelectedSlug("ablate-agent-text");
-    setView("catalog");
-    const undo = deleted
-      ? undoToast(() => {
-          setLocalPrompts((prev) =>
-            restoreMissingItem(prev, deleted, (i) => i.slug === deleted.slug),
-          );
-          if (wasPinned) setPinned((prev) => new Set([...prev, deleted.slug]));
-          setSelectedSlug(prevSelected);
-          setView(prevView);
-        })
-      : undefined;
-    showToast(deleted ? `Deleted "${deleted.title}"` : "Local prompt deleted", undo);
+    const title = localPrompts.find((item) => item.slug === slug)?.title ?? slug;
+    leaveAndDelete(route.kind === "prompt" && route.slug === slug, TAB_STARTS.prompts, () =>
+      store.step(`Deleted “${title}”`, () => {
+        store.set("localPrompts", (prev) => prev.filter((item) => item.slug !== slug));
+        store.set("pinned", (prev) =>
+          prev.includes(slug) ? prev.filter((item) => item !== slug) : prev,
+        );
+      }),
+    );
+  }
+
+  function deleteLocalVocab(slug: string) {
+    const isOpen = route.kind === "vocab-list" && route.slug === slug;
+    leaveAndDelete(isOpen, TAB_STARTS.vocabulary, () => vocab.deleteLocalVocab(slug));
+  }
+
+  function deleteCustomPreset(id: string) {
+    const isOpen = route.kind === "vocab-preset" && route.presetId === id;
+    leaveAndDelete(isOpen, { kind: "vocab-presets" }, () => vocab.deleteCustomPreset(id));
   }
 
   function applyRuleBindAction(action: RuleBindAction) {
     if (action.type === "use-adapter") {
-      setSessionOverrides((prev) => ({ ...prev, harness: action.slug }));
-      showToast(`Harness adapter set to ${action.slug}`);
-    } else setSelectedSlug(action.slug);
-    showComposer();
+      store.step(`Coding agent for this prompt: ${action.label}`, () =>
+        settings.patchSession({ harness: action.slug }),
+      );
+      go({ kind: "prompt", slug: selectedItem.slug });
+    } else go({ kind: "prompt", slug: action.slug });
   }
 
-  const toggleSessionDefaultsOpen = () => {
-    const next = !sessionDefaultsOpen;
-    setSessionDefaultsOpen(next);
-    profiles.reportStorageResult("sessionDefaults", saveSessionDefaultsOpen(next));
-  };
-  const patchSession = (patch: Partial<SessionOverrides>) =>
-    setSessionOverrides((prev) => ({ ...prev, ...patch }));
-  const resetSession = () => {
-    const prev = sessionOverrides;
-    const { slug } = selectedItem;
-    const { DELIVERY_MODE: savedMode, ...otherParams } = paramValues[slug] ?? {};
-    setSessionOverrides(EMPTY_SESSION_OVERRIDES);
-    if (savedMode !== undefined) setParamValues((p) => ({ ...p, [slug]: otherParams }));
-    showToast(
-      "Reset to profile defaults",
-      undoToast(() => {
-        if (savedMode !== undefined) setParam(slug, "DELIVERY_MODE", savedMode);
-        setSessionOverrides(prev);
-      }),
-    );
-  };
+  const notice =
+    saving.state === "failed" || !isTabSaved
+      ? "not-saved"
+      : unreadable && !backup.isUnreadableSaved
+        ? "unreadable"
+        : cards.ownRules.loss
+          ? "rules-loss"
+          : null;
 
   return {
-    toast,
-    themeMode,
-    setThemeMode,
-    sessionDefaultsOpen,
-    toggleSessionDefaultsOpen,
-    nav,
-    setNav,
-    view,
-    setView,
-    railOpen,
-    setRailOpen,
-    selectedSlug,
-    setSelectedSlug,
-    renderView,
-    setRenderView,
-    search,
-    setSearch,
-    category,
-    setCategory,
-    sort,
-    setSort,
-    page,
-    setPage,
-    pinned,
+    route,
+    tab: nav.tab,
+    tabHref: nav.tabHref,
+    go,
+    placeNotice: nav.placeNotice,
+    window: place.window,
+    openWindow: navigation.openWindow,
+    restate: navigation.restate,
+    closeWindow: navigation.closeWindow,
+    ...prefs,
     ...profiles,
-    sessionOverrides,
-    patchSession,
-    resetSession,
+    ...backup,
+    ...settings,
+    saving,
+    retrySave: store.retrySave,
+    unreadable,
+    notice: notice as "not-saved" | "unreadable" | "rules-loss" | null,
+    say,
+    announcement: announce(message, copies.status),
+    describeStatus: (request: CopyRequest | null) => describeStatus(message, copies, request),
+    undoOffer: undoOffer && { ...undoOffer, isNewest: message?.stepId === undoOffer.id },
+    undoLastStep,
+    dismissUndo,
+    canStartOver: freshStart !== null,
+    startOver,
+    changePart,
+    copyLink,
+    textPanel: {
+      isOpen: work.textPanelOpen,
+      setOpen: (isOpen: boolean) => store.set("textPanelOpen", isOpen),
+    },
+    drafts: {
+      values: work.drafts,
+      write: (key: string, draft: Readonly<Record<string, unknown>> | null) =>
+        store.set("drafts", ({ [key]: _previous, ...others }) =>
+          draft ? { ...others, [key]: draft } : others,
+        ),
+    },
     paramValues,
+    isCopiedValue,
     allPrompts,
     selectedItem,
-    ...docs,
-    pickerOpen,
-    setPickerOpen,
-    shortcutsOpen,
-    setShortcutsOpen,
-    currentRoute,
-    shareBaseHref,
-    buildShareUrlForRoute,
-    docsByPath,
-    attachedVocabs,
-    cards,
-    vocab,
-    openDoc,
-    attachVocabsToComposer,
-    copyText,
+    pinned,
     togglePin,
-    setParam,
-    resetParams,
-    saveSessionToProfile,
-    handleExportJson,
-    handleImportJson,
     saveLocalPrompt,
     deleteLocalPrompt,
+    docsByPath,
+    cards,
+    lists,
+    attachedVocabs,
+    flowAddons,
+    vocab: {
+      ...vocab,
+      deleteLocalVocab,
+      deleteCustomPreset,
+      clearTickedTerms: (slug: string) => lists.setTicks(slug, [], SPOKEN),
+    },
+    copies,
     applyRuleBindAction,
   };
 }

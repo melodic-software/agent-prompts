@@ -37,6 +37,19 @@
     "XR",
     "Media"
   ],
+  "outputModes": {
+    "read-only": { "atLeast": "read-only", "atMost": "read-only" },
+    "report-only": { "atLeast": "read-only", "atMost": "read-only" },
+    "plan-only": { "atLeast": "read-only", "atMost": "read-only" },
+    "diagnose-only": { "atLeast": "read-only", "atMost": "read-only" },
+    "draft-pr": { "atLeast": "ask-before-merge", "atMost": "ask-before-merge" },
+    "apply": { "atLeast": "ask-before-commit", "atMost": "end-to-end" },
+    "add-regression-test": { "atLeast": "ask-before-commit", "atMost": "end-to-end" },
+    "report-and-rewrite": { "atLeast": "ask-before-commit", "atMost": "end-to-end" },
+    "diagnose-then-apply": { "atLeast": "ask-before-commit", "atMost": "end-to-end" },
+    "plan-then-execute": { "atLeast": "ask-before-commit", "atMost": "end-to-end" },
+    "execute": { "atLeast": "ask-before-commit", "atMost": "end-to-end" }
+  },
   "composerStarters": {
     "standalone": "standalone-universal",
     "selfContained": "self-contained",

@@ -1,76 +1,81 @@
-import { parseCardsHashRoute, serializeCardsHashRoute } from "./cards.ts";
-import { GENERAL_SLUG } from "./sources.ts";
-import type { Manifest, RuleDoc } from "./types.ts";
+import {
+  type AppRoute,
+  canonicalPromptSlug,
+  type ListFilter,
+  OWN_DOMAIN,
+  rulePathOf,
+  TAB_STARTS,
+} from "./addresses.ts";
+import { resolveCardStageParam } from "./cards.ts";
+import type { SearchKind } from "./searchIndex.ts";
+import type { Manifest, PromptItem, VocabDoc, VocabPreset } from "./types.ts";
 import {
   CANONICAL_VOCAB_SCOPES,
   LEGACY_VOCAB_SLUG_ALIASES,
-  resolveVocabSlugs,
+  resolveVocabDocs,
 } from "./vocabulary.ts";
 
-export type AppRoute =
-  | { readonly kind: "prompts-catalog" }
-  | { readonly kind: "cards"; readonly stage: string; readonly sel: readonly string[] }
-  | { readonly kind: "prompt"; readonly slug: string; readonly sel: readonly string[] }
-  | { readonly kind: "rule"; readonly rulePath: string; readonly section: string | null }
-  | {
-      readonly kind: "vocab-flows";
-      readonly flowId: string | null;
-      readonly stage?: number | null | undefined;
-      readonly sel: readonly string[];
-    }
-  | {
-      readonly kind: "vocab-domains";
-      readonly domainSlug: string | null;
-      readonly sel: readonly string[];
-    }
-  | {
-      readonly kind: "vocab-slice";
-      readonly domainSlug: string;
-      readonly sliceSlug: string;
-      readonly sel: readonly string[];
-    }
-  | {
-      readonly kind: "vocab-lists";
-      readonly q: string;
-      readonly scope: string;
-      readonly domain: string;
-      readonly family?: string | undefined;
-      readonly universal?: boolean | undefined;
-      readonly sel: readonly string[];
-    }
-  | {
-      readonly kind: "vocab-presets";
-      readonly presetId: string | null;
-      readonly domain: string;
-      readonly sel: readonly string[];
-    }
-  | { readonly kind: "guide"; readonly slug: string; readonly section: string | null };
-
-export type VocabRoute = Extract<AppRoute, { readonly kind: `vocab-${string}` }>;
-export type CardsRoute = Extract<AppRoute, { readonly kind: "cards" }>;
-
-export interface ParsedRouteResult {
-  readonly route: AppRoute;
-  readonly notice: string | null;
-  readonly canonicalized: boolean;
-}
-
-type PartialRoute = { readonly route: AppRoute; readonly notice: string | null };
-interface ParseCtx {
-  readonly params: URLSearchParams;
+export interface Shelf {
   readonly manifest: Manifest;
-}
-interface VocabCtx extends ParseCtx {
-  readonly sel: readonly string[];
+  readonly localPrompts: readonly PromptItem[];
+  readonly localVocabs: readonly VocabDoc[];
+  readonly customVocabPresets: readonly VocabPreset[];
 }
 
-const GENERAL_ALIAS = "general";
+export interface MissingThing {
+  readonly what:
+    | "prompt"
+    | "card"
+    | "rule"
+    | "guide"
+    | "domain"
+    | "list"
+    | "preset"
+    | "flow"
+    | "page";
+  readonly name: string;
+}
 
-const ok = (route: AppRoute): PartialRoute => ({ route, notice: null });
-const miss = (route: AppRoute, notice: string): PartialRoute => ({ route, notice });
-export const isLocalSlug = (slug: string): boolean => /^local-(.+-\d+|vocab)$/.test(slug);
-const canonicalPromptSlug = (slug: string): string =>
-  slug === GENERAL_ALIAS ? GENERAL_SLUG : slug;
+export interface ParsedAddress {
+  readonly route: AppRoute;
+  readonly missing: MissingThing | null;
+  readonly switchesOn: {
+    readonly kind: "cards" | "lists";
+    readonly slugs: readonly string[];
+  } | null;
+  readonly unknown: readonly string[];
+  readonly query: string | null;
+}
+
+export const KINDS_OF_MISSING: Readonly<Record<MissingThing["what"], readonly SearchKind[]>> = {
+  prompt: ["prompt"],
+  card: ["card"],
+  rule: ["rule"],
+  guide: ["guide"],
+  domain: [],
+  list: ["vocabulary"],
+  preset: ["preset"],
+  flow: ["flow"],
+  page: [],
+};
+
+const VIEW_KEYS = ["find", "sort", "group", "page"] as const;
+const PRESET_KEYS = ["in", ...VIEW_KEYS] as const;
+
+interface Found {
+  readonly route: AppRoute;
+  readonly missing?: MissingThing;
+}
+
+interface Context {
+  readonly shelf: Shelf;
+  readonly params: URLSearchParams;
+}
+
+const notFound = (what: MissingThing["what"], rest: readonly string[], route: AppRoute): Found => ({
+  route,
+  missing: { what, name: rest.join("/") },
+});
 
 function safeDecode(segment: string): string {
   try {
@@ -80,370 +85,236 @@ function safeDecode(segment: string): string {
   }
 }
 
-const filterShareableSel = (sel: readonly string[]): string[] =>
-  Array.from(new Set(sel.map((s) => s.trim()).filter((s) => Boolean(s) && !isLocalSlug(s))));
+const sectionIn = ({ params }: Context) => {
+  const section = params.get("section")?.trim();
+  return section ? { section } : {};
+};
 
-function pushParam(
-  parts: string[],
-  key: string,
-  raw: string | null | undefined,
-  excluded: readonly string[] = [],
-): void {
-  const value = raw?.trim() ?? "";
-  if (value && !excluded.includes(value)) parts.push(`${key}=${encodeURIComponent(value)}`);
+function readStage(params: URLSearchParams): number | null {
+  const raw = params.get("stage")?.trim() ?? "";
+  return /^[0-5]$/.test(raw) ? Number(raw) : null;
 }
 
-export const normalizeFlowStage = (stage: number | null | undefined): number | null =>
-  typeof stage === "number" && Number.isInteger(stage) && stage >= 0 && stage <= 5 ? stage : null;
-
-function formatRouteQuery(params: {
-  readonly q?: string;
-  readonly scope?: string;
-  readonly domain?: string;
-  readonly family?: string | undefined;
-  readonly universal?: boolean | undefined;
-  readonly stage?: number | null | undefined;
-  readonly preset?: string | null;
-  readonly section?: string | null;
-  readonly sel?: readonly string[];
-}): string {
-  const parts: string[] = [];
-  pushParam(parts, "q", params.q);
-  pushParam(parts, "scope", params.scope, ["all"]);
-  pushParam(parts, "domain", params.domain, ["all", "local"]);
-  pushParam(parts, "family", params.family, ["all", "local"]);
-  if (params.universal) parts.push("universal=1");
-  const normalizedStage = normalizeFlowStage(params.stage);
-  if (normalizedStage !== null) parts.push(`stage=${normalizedStage}`);
-  const preset = params.preset?.trim() ?? "";
-  if (!preset.startsWith("custom-")) pushParam(parts, "preset", preset);
-  pushParam(parts, "section", params.section);
-  const sel = params.sel ? filterShareableSel(params.sel) : [];
-  if (sel.length > 0) parts.push(`sel=${sel.map(encodeURIComponent).join(",")}`);
-  return parts.length > 0 ? `?${parts.join("&")}` : "";
+function findPrompt(rest: readonly string[], { shelf }: Context): Found {
+  const [name] = rest;
+  if (name === undefined) return { route: TAB_STARTS.prompts };
+  const slug = canonicalPromptSlug(name);
+  const known = [...shelf.manifest.prompts, ...shelf.localPrompts].some(
+    (item) => item.slug === slug,
+  );
+  const start = TAB_STARTS.prompts;
+  const isStart = start.kind === "prompt" && start.slug === slug;
+  if (rest.length > 1 || !(known || isStart)) return notFound("prompt", rest, start);
+  return { route: { kind: "prompt", slug } };
 }
 
-export function ruleDocToRoutePath(docOrPath: Pick<RuleDoc, "path"> | string): string {
-  return (typeof docOrPath === "string" ? docOrPath : docOrPath.path)
-    .replace(/^\/+/, "")
-    .replace(/^prompts\//, "");
-}
-
-export function findRuleDocByRoutePath(
-  rulesDocs: readonly RuleDoc[],
-  routePath: string,
-): RuleDoc | null {
-  const cleaned = routePath.replace(/^\/+|\/+$/g, "");
-  if (!cleaned) return null;
-  const stripped = ruleDocToRoutePath(cleaned);
-  return rulesDocs.find((d) => d.id === cleaned || ruleDocToRoutePath(d) === stripped) ?? null;
-}
-
-export function findGuideBySlug(
-  guides: Manifest["guides"],
-  slugOrId: string,
-): Manifest["guides"][number] | null {
-  return guides.find((g) => g.slug === slugOrId || g.id === slugOrId) ?? null;
-}
-
-function parseSelParam(params: URLSearchParams, manifest: Manifest): string[] {
-  const rawSel = params.get("sel");
-  if (!rawSel) return [];
-  const tokens = rawSel.split(",").map((s) => s.trim());
-  return resolveVocabSlugs(manifest.vocabularies, tokens.filter(Boolean));
-}
-
-function resolveCanonicalScope(raw: string | null): string {
-  const value = raw?.trim().toLowerCase() ?? "";
-  if (!value || value === "all") return "all";
-  return CANONICAL_VOCAB_SCOPES.find((s) => s.toLowerCase() === value) ?? "all";
-}
-
-function resolveCanonicalDomain(raw: string | null, manifest: Manifest): string {
-  const v = raw?.trim() ?? "";
-  return v && v !== "all" && manifest.vocabDomains.some((d) => d.slug === v) ? v : "all";
-}
-
-function resolveCanonicalFamily(raw: string | null, manifest: Manifest): string {
-  const v = raw?.trim().toLowerCase() ?? "";
-  return v && v !== "all" && manifest.vocabDomains.some((d) => d.familySlug === v) ? v : "";
-}
-
-const parseBoolFlag = (raw: string | null): boolean =>
-  ["1", "true"].includes(raw?.trim().toLowerCase() ?? "");
-
-function parseStageParam(raw: string | null): number | null {
-  const v = raw?.trim() ?? "";
-  return /^\d+$/.test(v) ? normalizeFlowStage(Number(v)) : null;
-}
-
-function parsePromptRoute(
-  rest: readonly string[],
-  ctx: ParseCtx,
-  extraSlugs?: ReadonlySet<string> | readonly string[],
-): PartialRoute {
-  if (rest.length === 0) return ok({ kind: "prompts-catalog" });
-  const rawSlug = rest[0] ?? "";
-  const slug = canonicalPromptSlug(rawSlug);
-  const valid = new Set([
-    GENERAL_SLUG,
-    ...ctx.manifest.prompts.map((p) => p.slug),
-    ...(extraSlugs ?? []),
-  ]);
-  if (rest.length > 1 || !valid.has(slug)) {
-    const label = rest.length > 1 ? `Prompt path "${rest.join("/")}"` : `Prompt "${rawSlug}"`;
-    return miss({ kind: "prompts-catalog" }, `${label} was not found. Showing all prompts.`);
+function findCard(rest: readonly string[], { shelf, params }: Context): Found {
+  const [slug] = rest;
+  if (slug === undefined) {
+    const stage = resolveCardStageParam(params.get("stage"));
+    return { route: { kind: "cards", ...(stage === "all" ? {} : { stage }) } };
   }
-  return ok({ kind: "prompt", slug, sel: parseSelParam(ctx.params, ctx.manifest) });
+  const known = rest.length === 1 && shelf.manifest.cards.some((card) => card.slug === slug);
+  if (!known) return notFound("card", rest, TAB_STARTS.cards);
+  return { route: { kind: "cards", card: slug } };
 }
 
-function parseRuleRoute(rest: readonly string[], { params, manifest }: ParseCtx): PartialRoute {
-  const first = manifest.rulesDocs[0];
-  const fallback = first ? ruleDocToRoutePath(first) : "ROOT.md";
-  const section = params.get("section")?.trim() || null;
-  if (rest.length === 0) return ok({ kind: "rule", rulePath: fallback, section });
-  const candidate = rest.join("/");
-  const found = findRuleDocByRoutePath(manifest.rulesDocs, candidate);
-  if (!found) {
-    const msg = `Rule "${candidate}" was not found. Showing ${first?.title ?? "Rules"}.`;
-    return miss({ kind: "rule", rulePath: fallback, section: null }, msg);
+function findRule(rest: readonly string[], context: Context): Found {
+  const { rulesDocs } = context.shelf.manifest;
+  const [first] = rulesDocs;
+  if (rest.length === 0 && first) {
+    return { route: { kind: "rule", rulePath: rulePathOf(first.path), ...sectionIn(context) } };
   }
-  return ok({ kind: "rule", rulePath: ruleDocToRoutePath(found), section });
+  const name = rest.join("/");
+  if (name === "own") return { route: { kind: "own-rules" } };
+  const doc = rulesDocs.find(
+    ({ id, path }) => id === name || rulePathOf(path) === rulePathOf(name),
+  );
+  if (!doc) return notFound("rule", rest, TAB_STARTS.reading);
+  return { route: { kind: "rule", rulePath: rulePathOf(doc.path), ...sectionIn(context) } };
 }
 
-function parseGuideRoute(rest: readonly string[], { params, manifest }: ParseCtx): PartialRoute {
-  const first = manifest.guides[0];
-  const fallback = first?.slug ?? "";
-  const section = params.get("section")?.trim() || null;
-  if (rest.length === 0) return ok({ kind: "guide", slug: fallback, section });
-  const found = rest.length === 1 ? findGuideBySlug(manifest.guides, rest[0] ?? "") : null;
-  if (!found) {
-    const msg = `Guide "${rest.join("/")}" was not found. Showing ${first?.title ?? "guides"}.`;
-    return miss({ kind: "guide", slug: fallback, section: null }, msg);
-  }
-  return ok({ kind: "guide", slug: found.slug, section });
+function findGuide(rest: readonly string[], context: Context): Found {
+  const { guides } = context.shelf.manifest;
+  const name = rest.join("/");
+  const guide = name ? guides.find(({ slug, id }) => slug === name || id === name) : guides[0];
+  if (!guide) return notFound("guide", rest, TAB_STARTS.reading);
+  return { route: { kind: "guide", slug: guide.slug, ...sectionIn(context) } };
 }
 
-function parseVocabListsRoute(tail: readonly string[], ctx: VocabCtx): PartialRoute {
-  const { params, manifest, sel } = ctx;
-  const defaults = {
-    kind: "vocab-lists" as const,
-    q: "",
-    scope: "all",
-    domain: "all",
-    family: "",
-    universal: false,
-    sel,
+function findScope({ shelf, params }: Context): string | undefined {
+  const known = [...CANONICAL_VOCAB_SCOPES, ...shelf.localVocabs.flatMap(({ scope }) => scope)];
+  const asked = params.get("scope") ?? "";
+  const lowered = asked.trim().toLowerCase();
+  return (
+    known.find((name) => name === asked) ?? known.find((name) => name.toLowerCase() === lowered)
+  );
+}
+
+function readListFilter(context: Context): ListFilter | null {
+  const { shelf, params } = context;
+  const { vocabDomains } = shelf.manifest;
+  const read = (key: string) => params.get(key)?.trim().toLowerCase() ?? "";
+  const scope = findScope(context);
+  const domain = [OWN_DOMAIN, ...vocabDomains.map(({ slug }) => slug)].find(
+    (slug) => slug === read("domain"),
+  );
+  const family = vocabDomains.find(({ familySlug }) => familySlug === read("family"))?.familySlug;
+  const filter: ListFilter = {
+    ...(scope ? { scope } : {}),
+    ...(domain ? { domain } : {}),
+    ...(family ? { family } : {}),
+    ...(["1", "true"].includes(read("universal")) ? { universal: true } : {}),
   };
-  if (tail.length > 0) {
-    return miss(
-      defaults,
-      `Vocabulary list path "${tail.join("/")}" was not found. Showing all lists.`,
-    );
-  }
-  return ok({
-    ...defaults,
-    q: params.get("q")?.trim() ?? "",
-    scope: resolveCanonicalScope(params.get("scope")),
-    domain: resolveCanonicalDomain(params.get("domain"), manifest),
-    family: resolveCanonicalFamily(params.get("family"), manifest),
-    universal: parseBoolFlag(params.get("universal")),
+  return Object.keys(filter).length > 0 ? filter : null;
+}
+
+function readViewIn({ params }: Context, keys: readonly string[]) {
+  const set = keys.flatMap((key) => {
+    const value = params.get(key)?.trim();
+    return value ? [[key, value]] : [];
   });
+  return set.length > 0 ? { view: new URLSearchParams(set).toString() } : {};
 }
 
-function parseVocabPresetsRoute(tail: readonly string[], ctx: VocabCtx): PartialRoute {
-  const { params, manifest, sel } = ctx;
-  if (tail.length > 0) {
-    const msg = `Preset path "${tail.join("/")}" was not found. Showing all presets.`;
-    return miss({ kind: "vocab-presets", presetId: null, domain: "all", sel }, msg);
+function findPresets(rest: readonly string[], context: Context): Found {
+  const { shelf, params } = context;
+  const all: AppRoute = { kind: "vocab-presets", ...readViewIn(context, PRESET_KEYS) };
+  const { vocabPresets, vocabDomains } = shelf.manifest;
+  const name = rest.join("/") || (params.get("preset")?.trim() ?? "");
+  if (name) {
+    const known = [...vocabPresets, ...shelf.customVocabPresets].some(({ id }) => id === name);
+    return known
+      ? { route: { kind: "vocab-preset", presetId: name } }
+      : notFound("preset", [name], all);
   }
-  const domain = resolveCanonicalDomain(params.get("domain"), manifest);
-  const preset = params.get("preset")?.trim() ?? "";
-  if (!preset) return ok({ kind: "vocab-presets", presetId: null, domain, sel });
-  if (!manifest.vocabPresets.some((p) => p.id === preset)) {
-    const msg = `Preset "${preset}" was not found. Showing all presets.`;
-    return miss({ kind: "vocab-presets", presetId: null, domain, sel }, msg);
-  }
-  return ok({ kind: "vocab-presets", presetId: preset, domain, sel });
+  const domain = vocabDomains.find(({ slug }) => slug === params.get("domain")?.trim());
+  return { route: domain ? { kind: "vocab-domain", domainSlug: domain.slug } : all };
 }
 
-function findVocabDocBySlug(manifest: Manifest, rawSlug: string) {
-  const mapped = LEGACY_VOCAB_SLUG_ALIASES[rawSlug] ?? rawSlug;
-  return manifest.vocabularies.find((doc) => doc.slug === mapped || doc.id === mapped) ?? null;
+function findFlow(rest: readonly string[], { shelf, params }: Context): Found {
+  const all: AppRoute = { kind: "vocab-flows" };
+  if (rest.length === 0) return { route: all };
+  const flowId = rest.join("/");
+  if (!shelf.manifest.vocabFlows.some(({ id }) => id === flowId))
+    return notFound("flow", rest, all);
+  const stage = readStage(params);
+  return { route: { kind: "vocab-flow", flowId, ...(stage === null ? {} : { stage }) } };
 }
 
-function parseVocabSliceRoute(rest: readonly string[], ctx: VocabCtx): PartialRoute {
-  const { manifest, sel } = ctx;
-  const rawDomain = rest[0] ?? "";
-  const knownDomain = manifest.vocabDomains.some((d) => d.slug === rawDomain);
-  if (rest.length === 1 && knownDomain) {
-    return ok({ kind: "vocab-domains", domainSlug: rawDomain, sel });
+function findDomainOrList(rest: readonly string[], context: Context): Found {
+  const { manifest, localVocabs } = context.shelf;
+  const [first = ""] = rest;
+  if (rest.length === 1 && manifest.vocabDomains.some(({ slug }) => slug === first)) {
+    return { route: { kind: "vocab-domain", domainSlug: first } };
   }
-  const doc = rest.length <= 2 ? findVocabDocBySlug(manifest, rest.at(-1) ?? "") : null;
-  if (doc) return ok({ kind: "vocab-slice", domainSlug: doc.domainSlug, sliceSlug: doc.slug, sel });
-  if (knownDomain) {
-    const msg = `Vocabulary "${rest.slice(1).join("/")}" was not found in ${rawDomain}. Showing domain.`;
-    return miss({ kind: "vocab-domains", domainSlug: rawDomain, sel }, msg);
-  }
-  const msg = `Vocabulary "${rest.join("/")}" was not found. Showing all domains.`;
-  return miss({ kind: "vocab-domains", domainSlug: null, sel }, msg);
-}
-
-function parseVocabFlowsRoute(tail: readonly string[], ctx: VocabCtx): PartialRoute {
-  const { params, manifest, sel } = ctx;
-  const base: AppRoute = { kind: "vocab-flows", flowId: null, stage: null, sel };
-  if (tail.length === 0) return ok(base);
-  const flowId = tail[0] ?? "";
-  if (tail.length === 1 && manifest.vocabFlows.some((f) => f.id === flowId)) {
-    return ok({ kind: "vocab-flows", flowId, stage: parseStageParam(params.get("stage")), sel });
-  }
-  return miss(base, `Flow "${tail.join("/")}" was not found. Showing guided flows.`);
-}
-
-function parseVocabDomainsRoute(tail: readonly string[], ctx: VocabCtx): PartialRoute {
-  const { manifest, sel } = ctx;
-  const base: AppRoute = { kind: "vocab-domains", domainSlug: null, sel };
-  if (tail.length === 0) return ok(base);
-  const domainSlug = tail[0] ?? "";
-  if (tail.length === 1 && manifest.vocabDomains.some((d) => d.slug === domainSlug)) {
-    return ok({ kind: "vocab-domains", domainSlug, sel });
-  }
-  return miss(base, `Domain "${tail.join("/")}" was not found. Showing all domains.`);
-}
-
-function parseVocabRoute(rest: readonly string[], baseCtx: ParseCtx): PartialRoute {
-  const sel = parseSelParam(baseCtx.params, baseCtx.manifest);
-  const ctx: VocabCtx = { ...baseCtx, sel };
-  const sub = rest[0];
-  if (!sub) return ok({ kind: "vocab-flows", flowId: null, stage: null, sel });
-  const tail = rest.slice(1);
-  if (sub === "flows") return parseVocabFlowsRoute(tail, ctx);
-  if (sub === "domains") return parseVocabDomainsRoute(tail, ctx);
-  if (sub === "lists") return parseVocabListsRoute(tail, ctx);
-  if (sub === "presets") return parseVocabPresetsRoute(tail, ctx);
-  return parseVocabSliceRoute(rest, ctx);
-}
-
-const optSegment = (value: string | null | undefined): string =>
-  value ? `/${encodeURIComponent(value)}` : "";
-
-export function serializeRoute(route: AppRoute): string {
-  switch (route.kind) {
-    case "prompts-catalog":
-      return "#/prompts";
-    case "cards":
-      return serializeCardsHashRoute(route.stage, filterShareableSel(route.sel));
-    case "prompt": {
-      if (!route.slug || isLocalSlug(route.slug)) return "#/prompts";
-      const slug = route.slug === GENERAL_SLUG ? GENERAL_ALIAS : route.slug;
-      return `#/prompts/${encodeURIComponent(slug)}${formatRouteQuery({ sel: route.sel })}`;
-    }
-    case "rule": {
-      const encoded = ruleDocToRoutePath(route.rulePath)
-        .split("/")
-        .filter(Boolean)
-        .map(encodeURIComponent)
-        .join("/");
-      return `${encoded ? `#/rules/${encoded}` : "#/rules"}${formatRouteQuery({ section: route.section })}`;
-    }
-    case "vocab-flows": {
-      const stage = route.flowId === null ? null : normalizeFlowStage(route.stage);
-      return `#/vocabulary/flows${optSegment(route.flowId)}${formatRouteQuery({ stage, sel: route.sel })}`;
-    }
-    case "vocab-domains":
-      return `#/vocabulary/domains${optSegment(route.domainSlug)}${formatRouteQuery({ sel: route.sel })}`;
-    case "vocab-slice": {
-      if (!route.sliceSlug || isLocalSlug(route.sliceSlug) || route.domainSlug === "local") {
-        return `#/vocabulary/domains${formatRouteQuery({ sel: route.sel })}`;
-      }
-      return `#/vocabulary/${encodeURIComponent(route.domainSlug)}/${encodeURIComponent(route.sliceSlug)}${formatRouteQuery({ sel: route.sel })}`;
-    }
-    case "vocab-lists":
-      return `#/vocabulary/lists${formatRouteQuery(route)}`;
-    case "vocab-presets":
-      return `#/vocabulary/presets${formatRouteQuery({ domain: route.domain, preset: route.presetId, sel: route.sel })}`;
-    case "guide":
-      return `#/guides${optSegment(route.slug)}${formatRouteQuery({ section: route.section })}`;
-  }
-}
-
-export const isDefaultEmptyHash = (rawHash: string): boolean =>
-  ["", "#", "#/"].includes(rawHash.trim());
-
-export function parseHashRoute(
-  rawHash: string,
-  manifest: Manifest,
-  extraPromptSlugs?: ReadonlySet<string> | readonly string[],
-): ParsedRouteResult | null {
-  if (isDefaultEmptyHash(rawHash)) {
-    return { route: { kind: "prompts-catalog" }, notice: null, canonicalized: false };
-  }
-  const trimmed = rawHash.trim();
-  if (!trimmed.startsWith("#/")) return null;
-
-  const body = trimmed.slice(2);
-  const qIdx = body.indexOf("?");
-  const rawPath = qIdx >= 0 ? body.slice(0, qIdx) : body;
-  const params = new URLSearchParams(qIdx >= 0 ? body.slice(qIdx + 1) : "");
-  const segments = rawPath.split("/").filter(Boolean).map(safeDecode);
-  const [root, ...rest] = segments;
-
-  const ctx: ParseCtx = { params, manifest };
-  let parsed: PartialRoute;
-  if (!root) parsed = ok({ kind: "prompts-catalog" });
-  else if (root === "prompts") parsed = parsePromptRoute(rest, ctx, extraPromptSlugs);
-  else if (root === "cards") {
-    const { stage, sel, notice } = parseCardsHashRoute(rest, params, manifest.cards);
-    parsed = { route: { kind: "cards", stage, sel }, notice };
-  } else if (root === "rules") parsed = parseRuleRoute(rest, ctx);
-  else if (root === "vocabulary") parsed = parseVocabRoute(rest, ctx);
-  else if (root === "guides") parsed = parseGuideRoute(rest, ctx);
-  else {
-    const msg = `Route "#/${segments.join("/")}" was not found. Showing all prompts.`;
-    parsed = miss({ kind: "prompts-catalog" }, msg);
-  }
-
+  const name = rest.at(-1) ?? "";
+  const slug = LEGACY_VOCAB_SLUG_ALIASES[name] ?? name;
+  const doc =
+    rest.length <= 2
+      ? [...manifest.vocabularies, ...localVocabs].find(
+          (item) => item.slug === slug || item.id === slug,
+        )
+      : undefined;
+  if (!doc) return notFound("list", [name], TAB_STARTS.vocabulary);
   return {
-    route: parsed.route,
-    notice: parsed.notice,
-    canonicalized: serializeRoute(parsed.route) !== trimmed || parsed.notice !== null,
+    route: {
+      kind: "vocab-list",
+      domainSlug: doc.domainSlug,
+      slug: doc.slug,
+      ...sectionIn(context),
+    },
   };
 }
 
-export function defaultPagesBaseUrl(repo: string): string {
-  const [rawOwner = "", rawName = ""] = repo.trim().split("/");
-  const owner = rawOwner.trim().toLowerCase();
-  if (!owner) return "/";
-  const name = rawName.trim();
-  return name ? `https://${owner}.github.io/${name}/` : `https://${owner}.github.io/`;
+function findDomain(rest: readonly string[], context: Context): Found {
+  if (rest.length === 0) return { route: TAB_STARTS.vocabulary };
+  const found = findDomainOrList(rest, context);
+  return found.missing && rest.length === 1
+    ? notFound("domain", rest, TAB_STARTS.vocabulary)
+    : found;
 }
 
-export const buildShareUrl = (baseHref: string, route: AppRoute): string =>
-  `${baseHref.split(/[?#]/, 1)[0] ?? ""}${serializeRoute(route)}`;
-
-function routeHistoryKey(route: AppRoute): string {
-  switch (route.kind) {
-    case "prompts-catalog":
-    case "vocab-lists":
-      return route.kind;
-    case "cards":
-      return `cards\0${route.stage}`;
-    case "prompt":
-      return `prompt\0${canonicalPromptSlug(route.slug)}`;
-    case "rule":
-      return `rule\0${ruleDocToRoutePath(route.rulePath)}\0${route.section ?? ""}`;
-    case "guide":
-      return `guide\0${route.slug}\0${route.section ?? ""}`;
-    case "vocab-flows":
-      return `vocab-flows\0${route.flowId ?? ""}\0${route.stage ?? ""}`;
-    case "vocab-domains":
-      return `vocab-domains\0${route.domainSlug ?? ""}`;
-    case "vocab-slice":
-      return `vocab-slice\0${route.domainSlug}\0${route.sliceSlug}`;
-    case "vocab-presets":
-      return `vocab-presets\0${route.presetId ?? ""}`;
+function findVocabulary(rest: readonly string[], context: Context): Found {
+  const [sub, ...tail] = rest;
+  switch (sub) {
+    case undefined:
+      return { route: TAB_STARTS.vocabulary };
+    case "flows":
+      return findFlow(tail, context);
+    case "presets":
+      return findPresets(tail, context);
+    case "domains":
+      return findDomain(tail, context);
+    case "lists": {
+      if (tail.length > 0) return findDomainOrList(tail, context);
+      const filter = readListFilter(context);
+      return {
+        route: {
+          kind: "vocab-lists",
+          ...(filter ? { filter } : {}),
+          ...readViewIn(context, VIEW_KEYS),
+        },
+      };
+    }
+    default:
+      return findDomainOrList(rest, context);
   }
 }
 
-export const shouldReplaceHistory = (prev: AppRoute | null, next: AppRoute): boolean =>
-  prev === null || routeHistoryKey(prev) === routeHistoryKey(next);
+function findThing(segments: readonly string[], context: Context): Found {
+  const [root, ...rest] = segments;
+  switch (root) {
+    case undefined:
+      return { route: TAB_STARTS.prompts };
+    case "prompts":
+      return findPrompt(rest, context);
+    case "cards":
+      return findCard(rest, context);
+    case "rules":
+      return findRule(rest, context);
+    case "guides":
+      return findGuide(rest, context);
+    case "vocabulary":
+      return findVocabulary(rest, context);
+    default:
+      return notFound("page", segments, TAB_STARTS.prompts);
+  }
+}
+
+function readSwitches({ kind }: AppRoute, { shelf, params }: Context) {
+  const names = (params.get("sel") ?? "").split(",").map((name) => name.trim());
+  const asked = [...new Set(names.filter(Boolean))];
+  const isCards = kind === "cards";
+  const takesLists = kind === "prompt" || kind.startsWith("vocab-");
+  if (asked.length === 0 || !(isCards || takesLists)) return { switchesOn: null, unknown: [] };
+  const docs = [...shelf.manifest.vocabularies, ...shelf.localVocabs];
+  const slugOf = (name: string): string | undefined =>
+    isCards
+      ? shelf.manifest.cards.find(({ slug }) => slug === name)?.slug
+      : resolveVocabDocs(docs, [name])[0]?.slug;
+  const slugs = [...new Set(asked.flatMap((name) => slugOf(name) ?? []))];
+  const kindOfSwitch = isCards ? ("cards" as const) : ("lists" as const);
+  return {
+    switchesOn: slugs.length > 0 ? { kind: kindOfSwitch, slugs } : null,
+    unknown: asked.filter((name) => slugOf(name) === undefined),
+  };
+}
+
+export function parseAddress(rawHash: string, shelf: Shelf): ParsedAddress | null {
+  const hash = rawHash.trim();
+  const isEmpty = hash === "" || hash === "#";
+  if (!isEmpty && !hash.startsWith("#/")) return null;
+  const [path = "", query = ""] = hash.slice(2).split(/\?(.*)/s, 2);
+  const context: Context = { shelf, params: new URLSearchParams(query) };
+  const { route, missing = null } = findThing(
+    path.split("/").filter(Boolean).map(safeDecode),
+    context,
+  );
+  return {
+    route,
+    missing,
+    ...readSwitches(route, context),
+    query: route.kind === "vocab-lists" ? context.params.get("q")?.trim() || null : null,
+  };
+}
