@@ -609,8 +609,13 @@ describe("web architecture invariants", () => {
         owners.has(card.deepOwnerPath),
         `Card "${card.slug}" deepOwnerPath "${card.deepOwnerPath}" is neither a rule nor a guide`,
       );
-      const [, entry, section] = /^\[(.+) \(.+\)\]\(.+#(.+)\)$/.exec(card.background) ?? [];
+      const section = /#([^)]+)\)$/.exec(card.background)?.[1];
       if (section) {
+        const entry = /^\[(.+) \(.+\)\]/.exec(card.background)?.[1];
+        assert.ok(
+          entry,
+          `Card "${card.slug}" links to a section without the label "Entry (Guide)"`,
+        );
         const text = (owners.get(card.deepOwnerPath) ?? "")
           .split(/^## /m)
           .find((part) => slugifyHeading(part.split("\n", 1)[0] ?? "") === section);

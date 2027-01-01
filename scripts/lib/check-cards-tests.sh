@@ -30,7 +30,7 @@ test_cards_slice_validation() {
   mkdir -p "$dir/guides"
   printf '# Guides\n\n- [Methods](methods.md)\n' >"$dir/guides/README.md"
   printf '# Methods\n\n## Research\n\nOpen the source.\n' >"$dir/guides/methods.md"
-  replace_literal_in_file "$dir/prompts/cards/README.md" '[ROOT.md](../ROOT.md)' '[Methods: Research](../../guides/methods.md#research)'
+  replace_literal_in_file "$dir/prompts/cards/README.md" '[ROOT.md](../ROOT.md)' '[Research (Methods)](../../guides/methods.md#research)'
   assert_pass "card row whose Deep Owner is a section of a guide passes" \
     --prompts-dir "$dir/prompts" --guides-dir "$dir/guides"
 

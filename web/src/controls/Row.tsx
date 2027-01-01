@@ -6,8 +6,6 @@ import { CopyButton } from "./CopyButton.tsx";
 import { Markdown } from "./Markdown.tsx";
 import { Switch } from "./Switch.tsx";
 
-const CARDS_PATH = "prompts/cards/README.md";
-
 interface RowProps {
   readonly name: string;
   readonly purpose: string;
@@ -15,7 +13,7 @@ interface RowProps {
   readonly onSwitch?: () => void;
   readonly href?: string;
   readonly text?: string;
-  readonly background?: string;
+  readonly background?: ReactNode;
   readonly copy?: CopyRequest;
   readonly isOpen?: boolean;
   readonly card?: string;
@@ -76,9 +74,7 @@ export function Row(props: RowProps) {
         ) : null}
       </span>
       {text && open ? <Markdown content={text} headingOffset={2} /> : null}
-      {background && open ? (
-        <Markdown content={`Background: ${background}`} path={CARDS_PATH} />
-      ) : null}
+      {open ? background : null}
     </div>
   );
 }
