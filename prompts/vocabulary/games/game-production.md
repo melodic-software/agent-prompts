@@ -9,7 +9,7 @@
 - Throwaway vs. evolutionary prototype and promotion checks (isolating exploratory code; promoting an experiment requires explicit test, architecture, budget, maintainability, and ownership checks)
 - Prototype, two meanings (early disposable viability trial vs. one European fund's sense: any first playable, vertical slice, alpha, or demo)
 - Greybox / blockout playability milestone (plain shapes test layout, scale, and flow; a game carried by art or story may need a finished sample instead)
-- First-playable (rough build that proves the core loop from start to end, which some call the prototype; for others, shippable opening levels; state which)
+- First-playable: rough core loop vs. shippable opening levels (the first proves the loop from start to end, and some call it the prototype; state which)
 - Pre-production greenlight gate (playtest proof for target experience and audience plus art target, feasibility, scope, and residual risk before full production)
 - Gameplay vertical slice vs. production vertical slice (representative playable systems and loop vs. integrated ship-quality slice via the target pipeline; state which)
 - Vertical-slice end-to-end pipeline proof (takes authoring, builds, and budgets through every department; shows method and cost, not that a part is reusable)
@@ -20,7 +20,7 @@
 
 ## Production Milestones
 
-- Alpha milestone and feature-complete vs. content-complete gates (all features work vs. all content is in too; contracts use both, some call any early build alpha, so state which)
+- Alpha milestone: feature-complete vs. content-complete vs. any early build (all features work vs. all content is in too; contracts use both of these and some people the third, so state which)
 - Beta milestone (inside: content complete, faults and perhaps tuning left; outside: closed technical or public load test; state criteria and audience)
 - Closing gate (one studio's name for a last phase before release that allows repairs and polish but no new content or features)
 - Release candidate / RC and Gold Master / GM submission

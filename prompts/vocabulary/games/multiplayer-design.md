@@ -29,7 +29,7 @@
 - Match-length budgeting and surrender / mercy-rule thresholds
 - PvPvE extraction tension and third-party engagement pacing
 - Custom-match mutators and tournament rulesets
-- Round, game, set, match (levels of one contest, smallest first; rule books order and name them differently, so write down which is meant)
+- Round, game, set, match: levels of one contest, order varies by sport (listed smallest first; rule books also name them differently, so write down which is meant)
 
 ## Matchmaking Systems
 

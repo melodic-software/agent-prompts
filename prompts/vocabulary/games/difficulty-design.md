@@ -9,7 +9,7 @@
 - Perceived risk vs. actual risk (how dangerous it feels vs. how likely harm is; the two can differ, so aim for a strong feeling at low real risk)
 - Barrier vs. challenge (something that keeps a person from playing at all vs. the test the game means to set)
 - Learning by failing (each failure shows what to change; works when the player feels responsible and the way back is short)
-- Skill floor vs. skill ceiling (least skill needed to take part vs. how far skill can still grow; usage varies, so state the meaning)
+- Skill floor vs. skill ceiling: least skill to take part vs. room to grow (usage varies, so state the meaning)
 
 ## Difficulty Scaling
 

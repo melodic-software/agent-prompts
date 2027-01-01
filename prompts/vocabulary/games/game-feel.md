@@ -27,7 +27,7 @@
 - Input responsiveness / input sanitization
 - Sub-100ms control-loop responsiveness threshold (a rule of thumb from office software; how much delay harms play depends on the game and the action)
 - Input lag vs. input jitter (the time from a press to the visible answer vs. that time changing from moment to moment)
-- Jank (dropped or late frames in web and app work; in games, also rough or clumsy behavior, sometimes part of the charm; ask which is meant)
+- Jank: dropped frames vs. rough behavior (late frames count too; web and app work means the first, games use both; clumsiness can be part of the charm; ask which is meant)
 - Oil (one maker's word for quiet help that takes needless effort out of an action; juice adds, oil removes)
 
 ## Combat Feel
