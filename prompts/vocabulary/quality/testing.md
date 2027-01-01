@@ -54,18 +54,18 @@
 
 ## QA Test Design
 
-- Test as you fly (test the thing the way it will really be used; each difference from real use is a risk to list and to check another way)
+- Test as you fly (test the thing the way it will really be used)
 - Envelope expansion / build-up approach (start at a proven condition, then add speed, load, or freedom in small steps; check each result before the next)
 - Session-Based Test Management / SBTM exploratory charters
 - Equivalence partitioning and boundary-value analysis
 - Challenge set (a few hard cases, each made to probe one known difficulty, show what breaks; a random sample is still needed to predict normal results)
 - Pairwise and t-wise combinatorial covering arrays (test every pair or triple of options, not every mix; pairs alone miss faults that need three or more)
 - State-transition and decision-table test design
-- Branch and MC/DC coverage over raw line coverage
+- Branch coverage, MC/DC, and line coverage
 - Meszaros test smells (Mystery Guest, Fragile Test, Assertion Roulette)
 - Defect escape rate and release-quality telemetry
 - Bug-bar triage (severity vs. priority classification)
-- Remote-control driver (a program outside the one under test that presses its keys and reads its state)
+- Automation driver (software that simulates a user's input to the program under test)
 
 ## Suite Flake Hygiene
 
@@ -81,9 +81,7 @@
 
 ## Agent-Driven Verification
 
-- Repo-local Feature Maps (per-flow materialized memory of entry paths, controls, and expected outcomes)
 - Thin app-control and drive-and-capture verification harnesses
 - Observable end-state and side-effect proof artifacts
-- Live Feature Map drift maintenance without regression-masking
-- Visual liveness invariants (non-blank rendered frame, zero console, network, or GPU errors)
+- Smoke test (a short first check that the program runs and its interface opens)
 - Static screenshot vs. runtime execution proof (a still frame shows appearance only and does not prove live execution, state transitions, or zero console, network, or GPU errors)

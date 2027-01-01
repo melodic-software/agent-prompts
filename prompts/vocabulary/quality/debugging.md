@@ -6,7 +6,7 @@
 - Steps to reproduce, expected result, and actual result (the core of a useful fault report)
 - Minimal reproducible example / MRE / MCVE (the smallest setup that still shows the fault; remove parts one by one; if the fault leaves and returns with a part, that part is involved)
 - Single-hypothesis testing
-- Diagnostic value of evidence / diagnosticity (a finding that fits every explanation favors none, so choose the test whose result would differ from one explanation to the next)
+- Diagnostic value of evidence / diagnosticity (a finding that fits every explanation favors none)
 - Binary search fault isolation
 - Wolf Fence algorithm
 - Automated commit-history regression bisection
@@ -43,7 +43,7 @@
 - 5 Whys causal inquiry
 - Fault Tree Analysis / FTA
 - Ishikawa / fishbone diagrams
-- Differential diagnosis / process of elimination (list possible causes, rate how likely each is, then test to support or rule out; do not stop at the first good fit)
+- Differential diagnosis / process of elimination (list possible causes, rate how likely each is, then test to support or rule out)
 - Environment health verification before bug classification
 - Baseline regression comparison
 - Failing-first regression test pinning
@@ -52,6 +52,6 @@
 ## Debugging Anti-Patterns
 
 - Shotgun debugging anti-pattern
-- Blind retry-loop grinding
+- Doom loop (an agent repeats the same failing action)
 - Cargo-cult fixes
 - Masking races with arbitrary sleeps

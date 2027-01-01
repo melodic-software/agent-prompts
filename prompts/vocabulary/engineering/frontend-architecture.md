@@ -41,7 +41,7 @@
 ## Client State Management
 
 - Server-owned async state vs. ephemeral UI state vs. URL state
-- Derived selector-memoized state over redundant mirrored client state
+- Derived state vs. redundant state
 - Client query caches with request deduplication and background refetch
 - Client query-cache freshness (`stale-time` vs. eviction retention, focus and reconnect revalidation)
 - Normalized entity stores vs. document-keyed cache invalidation
@@ -65,7 +65,7 @@
 - ES module static analysis, side-effect flags, and dead-code tree shaking
 - Native browser Import Maps for runtime module resolution (`<script type="importmap">`)
 - Feature-Sliced Design / FSD (frontend architecture partitioning code by business feature slices with unidirectional layer import boundaries)
-- Target-environment layering (sorting feature code by runtime target—shared, browser, or server—so each layer imports only itself and the shared layer)
+- Module boundaries by runtime (server, client, isomorphic)
 - Server/edge-side fragment composition (Edge-Side Includes, streaming micro-frontend assembly)
 - Micro-frontend composition (build packages, runtime federation, Web Components, iframes)
 - Cross-micro-frontend contract seams (shell routing, custom events, tokens)

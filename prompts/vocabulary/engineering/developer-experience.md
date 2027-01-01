@@ -2,11 +2,11 @@
 
 ## Actionable Diagnostics
 
-- Four-part error messages (what, where, why, remediation)
+- Actionable error messages (what, why, how to fix)
 - Stable searchable error codes
 - Diagnostic catalog links
 - Source-span highlighting
-- Multi-label causal traces
+- Diagnostic labels on primary and secondary spans
 - Fail-fast startup validation
 - Aggregated configuration schema errors
 - High signal-to-noise build and test output
@@ -14,7 +14,7 @@
 ## Inner-Loop Feedback
 
 - Time to First Hello World / TTFHW
-- Iteration time / inner-loop latency (the wait to see a change's result, through build, test, and reload; when it is long, people try fewer ideas and lose focus, so cut it early)
+- Iteration time / inner-loop latency (the wait to see a change's result, through build, test, and reload; when it is long, people try fewer ideas and lose focus)
 - Hot reload and watch-mode incrementalism
 - Fast local verification hooks
 - Seconds-scale commit-time budget
@@ -23,7 +23,7 @@
 - Inline spatial markup and directional arrows replacing external screenshot-paste loops
 - Live token, typography, layout, and variant tweak drawers inside one composable prototype surface
 - Structured agent-readable feedback and parameter-diff export
-- Versioned decision-rationale lineage across prototype iterations
+- Design rationale (the recorded reasons behind design decisions)
 - Compile-time or role-gated overlay stripping from shipping builds
 
 ## Environment Onboarding

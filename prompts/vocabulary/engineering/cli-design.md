@@ -8,7 +8,7 @@
 - TTY detection (`isatty`)
 - Strict stream separation (`stdout` data vs. `stderr` diagnostics)
 - Pipe composability / do one thing well (a tool's output feeds the next, even one not known yet; a new job gets a new tool, not another feature)
-- Stream-filter ergonomics
+- Filter (reads standard input, writes standard output)
 
 ## Command Interface Contract
 
@@ -30,7 +30,7 @@
 - Non-interactive and CI safety
 - Interactive prompt timeout and non-TTY fallbacks
 - Explicit confirmation flags (`--yes`, `--force`)
-- Safe mutability (`--dry-run`, preview diffs)
+- Dry run (`--dry-run`)
 - Idempotent command re-execution
 - Graceful `SIGINT` and `SIGTERM` cleanup
 - Secret redaction from `argv`, logs, and shell history
