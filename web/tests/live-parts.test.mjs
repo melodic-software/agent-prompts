@@ -6,7 +6,7 @@ import { chooseSubject, findService, questionsFor } from "../src/domain/learning
 import { createDefaultUniversalProfile, createNewProfile } from "../src/domain/sources.ts";
 import { act } from "./hook-harness.mjs";
 import { setupLiveParts } from "./live-part.mjs";
-import { makeLocalVocab } from "./support.mjs";
+import { makeLocalVocab, manifest } from "./support.mjs";
 
 const STATE_KEY = "agent_prompts_state_v1";
 const OLD = "- Tell me first what you will do.\n- Give each agent its own worktree.";
@@ -197,6 +197,141 @@ describe("the form of a profile", () => {
     });
     assert.ok(page.names("p").some((words) => words.includes("Acme adds 1 line")));
     assert.ok(!page.names("button").includes("Edit them"));
+  });
+});
+
+describe("the draft of a profile", () => {
+  const SAVED = {
+    id: "custom-1",
+    name: "Mine",
+    body: "- Saved",
+    defaultScope: "docs/",
+    url: "https://example.test/rules.md",
+  };
+  const [LIST_A, LIST_B] = manifest.vocabularies.map(({ slug }) => slug);
+  const BODY = "Rules only for this profile";
+  const isMarked = (page) => page.names("button").includes("Discard");
+  const draftsOf = (page) => page.app.drafts.values;
+
+  async function openMine({ saved = {}, ...options } = {}) {
+    if (!options.isReload) saveState({ customProfiles: [{ ...SAVED, ...saved }] });
+    const page = await open("windows/SettingsWindow.tsx", "SettingsWindow", options);
+    await page.press("Edit Mine");
+    return page;
+  }
+
+  async function reopen(page) {
+    await page.press("Back to settings");
+    await page.press("Edit Mine");
+  }
+
+  async function reload(options) {
+    await close();
+    return openMine({ ...options, isReload: true });
+  }
+
+  for (const [label, before, typed] of [
+    ["Name", "Mine", "Other"],
+    [BODY, "- Saved", "- Typed"],
+    ["Scope", "docs/", ""],
+    ["Address of more rules", SAVED.url, ""],
+    ["Form of the text", "compact", "inline"],
+    ["Operating rules", "on", "off"],
+  ]) {
+    test(`ends when "${label}" is back at its saved value`, async () => {
+      const page = await openMine();
+      await page.type(label, typed);
+      await reopen(page);
+      assert.ok(isMarked(page));
+      await page.type(label, before);
+      assert.ok(!isMarked(page));
+      assert.deepEqual(draftsOf(page), {});
+    });
+
+    test(`holds a change of "${label}", also after a reload`, async () => {
+      await (await openMine()).type(label, typed);
+      const page = await reload();
+      assert.ok(isMarked(page));
+      assert.equal(page.valueOf(label), typed);
+    });
+  }
+
+  test("keeps the other changes when one field is back at its saved value", async () => {
+    const page = await openMine();
+    await page.type("Name", "Other");
+    await page.type(BODY, "- Typed");
+    await page.type("Name", "Mine");
+    assert.deepEqual(draftsOf(page), { "profile:custom-1": { body: "- Typed" } });
+  });
+
+  test("does not bring an old value back after the profile changes elsewhere", async () => {
+    const page = await openMine();
+    await page.type(BODY, "- Typed");
+    await page.type(BODY, "- Saved");
+    saveState({ customProfiles: [{ ...SAVED, body: "- Newer" }] });
+    await act(() =>
+      fakes.window.dispatchEvent(Object.assign(new Event("storage"), { key: STATE_KEY })),
+    );
+    await reopen(page);
+    assert.equal(page.valueOf(BODY), "- Newer");
+    assert.ok(!isMarked(page));
+  });
+
+  test("leaves out white space around the name, as Save does, and keeps it in the field", async () => {
+    const page = await openMine();
+    await page.type("Name", "Mine ");
+    assert.equal(page.valueOf("Name"), "Mine ");
+    await reopen(page);
+    assert.ok(!isMarked(page));
+    await page.type("Name", "Mine too");
+    assert.ok(isMarked(await reload()));
+  });
+
+  for (const [label, typed, field] of [
+    [BODY, "- Saved\n", "body"],
+    ["Scope", "docs/ ", "defaultScope"],
+    ["Address of more rules", `${SAVED.url} `, "url"],
+  ]) {
+    test(`holds white space at the end of "${label}", as Save does`, async () => {
+      const page = await openMine();
+      await page.type(label, typed);
+      await reopen(page);
+      assert.ok(isMarked(page));
+      await page.press("Save");
+      assert.equal(page.app.customProfiles[0][field], typed);
+      assert.deepEqual(draftsOf(page), {});
+    });
+  }
+
+  test("takes lists as the same only with the same entries in the same order", async () => {
+    const page = await openMine({ saved: { defaultVocabs: [LIST_A, LIST_B] } });
+    const take = async (slugs) => {
+      await page.change(({ lists }) => lists.setOn(lists.on, false));
+      for (const slug of slugs) await page.change(({ lists }) => lists.setOn([slug], true));
+      await page.press(`Take the ${slugs.length} ${slugs.length === 1 ? "list" : "lists"} on now`);
+      await reopen(page);
+    };
+    await take([LIST_B, LIST_A]);
+    assert.ok(isMarked(page));
+    await take([LIST_A]);
+    assert.ok(isMarked(page));
+    await take([LIST_A, LIST_B]);
+    assert.ok(!isMarked(page));
+    assert.deepEqual(draftsOf(page), {});
+  });
+
+  test("takes an empty list and a missing one as the same", async () => {
+    const withoutLists = ({ defaultVocabs: _missing, ...profile }) => profile;
+    const page = await openMine({
+      change: (app) => ({ ...app, allProfiles: app.allProfiles.map(withoutLists) }),
+    });
+    await page.change(({ lists }) => lists.setOn([LIST_A], true));
+    await page.press("Take the 1 list on now");
+    await reopen(page);
+    assert.ok(isMarked(page));
+    await page.press("None");
+    assert.ok(!isMarked(page));
+    assert.deepEqual(draftsOf(page), {});
   });
 });
 

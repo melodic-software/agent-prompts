@@ -53,6 +53,13 @@ function textOf(node) {
   return typeof node === "string" || typeof node === "number" ? String(node) : "";
 }
 
+function labelOf({ id }) {
+  const label = [...live.keys()].find(
+    ({ type, props }) => type === "label" && props.htmlFor === id,
+  );
+  return id && label ? textOf(label.props.children).trim() : undefined;
+}
+
 const nameOf = ({ props }) => props["aria-label"] ?? textOf(props.children).trim();
 
 export function setupLiveParts() {
@@ -67,32 +74,35 @@ export function setupLiveParts() {
     ({ useAppState } = await import("../src/state/useAppState.ts"));
   });
 
-  async function open(file, name, { hash = "", change = (app) => app, props } = {}) {
+  async function open(file, name, options = {}) {
+    const { hash = "", change = (app) => app, props, isReload = false } = options;
     const { [name]: Part } = await load(file);
     const page = {};
     const readApp = () => {
       page.app = change(useAppState(manifest));
       return page.app;
     };
-    harness.fakes.sessionStorage.clear();
+    if (!isReload) harness.fakes.sessionStorage.clear();
     harness.browser.openAt(hash);
     const root = createRoot(new harness.fakes.Element(harness.fakes.document));
     roots.push(root);
     await act(() => root.render(createElement(Page, { useApp: readApp, AppContext, Part, props })));
 
     const all = (tag) => [...live.keys()].filter(({ type }) => type === tag);
-    function find(label, handler) {
+    function findHost(label, handler) {
       const found = [...live.keys()].filter(
-        (host) => host.props[handler] && nameOf(host) === label,
+        (host) => host.props[handler] && [nameOf(host), labelOf(host.props)].includes(label),
       );
       assert.equal(found.length, 1, `one "${label}" with ${handler}`);
-      return found[0].props[handler];
+      return found[0];
     }
+    const find = (label, handler) => findHost(label, handler).props[handler];
     return {
       get app() {
         return page.app;
       },
       names: (tag) => all(tag).map(nameOf),
+      valueOf: (label) => findHost(label, "onChange").props.value,
       nodes: (tag, name) =>
         all(tag)
           .filter((host) => nameOf(host) === name)
