@@ -20,6 +20,7 @@
 
 ## Production Milestones
 
+- Production vs. live (the phase that builds most of the game vs. the released game that players use; web teams call the second one production, so state which)
 - Alpha milestone: feature-complete vs. content-complete vs. any early build (all features work vs. all content is in too; contracts use both of these and some people the third, so state which)
 - Beta milestone (inside: content complete, faults and perhaps tuning left; outside: closed technical or public load test; state criteria and audience)
 - Closing gate (one studio's name for a last phase before release that allows repairs and polish but no new content or features)
