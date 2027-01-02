@@ -37,6 +37,22 @@ assert_fail_match() {
   fi
 }
 
+assert_listing_failure_stops() {
+  local name="$1" failing_command="$2" bin_dir real_find
+  shift 2
+  bin_dir="$TMP_ROOT/.failing-find"
+  real_find="$(command -v find)"
+  mkdir -p "$bin_dir"
+  cat >"$bin_dir/find" <<'EOF'
+#!/usr/bin/env bash
+if [[ "find $*" == "$FAILING_COMMAND" ]]; then exit 1; fi
+exec "$REAL_FIND" "$@"
+EOF
+  chmod +x "$bin_dir/find"
+  PATH="$bin_dir:$PATH" REAL_FIND="$real_find" FAILING_COMMAND="$failing_command" \
+    assert_fail_match "$name" "^FAIL: cannot list paths \(exit status 1\): ${failing_command//\*/\\*} \| sort$" "$@"
+}
+
 run_case_dir() {
   local case_name="$1"
   local dir="$TMP_ROOT/$case_name"

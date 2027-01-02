@@ -8,9 +8,7 @@ REPO_ROOT="$(cd -- "$SCRIPT_DIR/.." && pwd)"
 readonly REPO_ROOT
 readonly VALIDATOR="$SCRIPT_DIR/check-vocabulary.sh"
 
-# shellcheck source=check-test-lib.sh disable=SC1091  # outside-limit: standalone shellcheck runs without -x and cannot follow SCRIPT_DIR sources: https://www.shellcheck.net/wiki/SC1091
 source "$SCRIPT_DIR/check-test-lib.sh"
-# shellcheck source=lib/check-vocabulary-fixture.sh disable=SC1091  # outside-limit: standalone shellcheck runs without -x and cannot follow SCRIPT_DIR sources: https://www.shellcheck.net/wiki/SC1091
 source "$SCRIPT_DIR/lib/check-vocabulary-fixture.sh"
 
 test_real_repository() {
@@ -31,6 +29,16 @@ test_runs_through_symlink() {
   ln -s "$VALIDATOR" "$dir/check-vocabulary"
   VALIDATOR_LINK="$dir/check-vocabulary" assert_pass "validator started through a symlink finds its helpers" \
     --prompts-dir "$dir/prompts"
+}
+
+test_failed_listing_stops() {
+  local dir vocab
+  dir="$(run_case_dir failed-listing)"
+  vocab="$dir/prompts/vocabulary"
+  assert_listing_failure_stops "failed listing of vocabulary files stops" \
+    "find $vocab -mindepth 1 -maxdepth 2 -type f -name *.md" --prompts-dir "$dir/prompts"
+  assert_listing_failure_stops "failed listing of vocabulary directories stops" \
+    "find $vocab -mindepth 1 -type d" --prompts-dir "$dir/prompts"
 }
 
 test_root_index_rules() {
@@ -851,6 +859,7 @@ main() {
   test_real_repository
   test_clean_three_hop_baseline
   test_runs_through_symlink
+  test_failed_listing_stops
   test_root_index_rules
   test_conjunction_and_scope_rules
   test_guided_flows_rules

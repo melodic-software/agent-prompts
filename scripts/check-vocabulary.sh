@@ -5,7 +5,6 @@ shopt -s inherit_errexit
 readonly EXIT_OK=0 EXIT_FAIL=1 EXIT_USAGE=2
 SCRIPT_DIR="$(dirname -- "$(readlink -f -- "${BASH_SOURCE[0]}")")"
 readonly SCRIPT_DIR
-# shellcheck source=lib/check-common.sh disable=SC1091  # outside-limit: standalone shellcheck runs without -x and cannot follow SCRIPT_DIR sources: https://www.shellcheck.net/wiki/SC1091
 source "$SCRIPT_DIR/lib/check-common.sh"
 
 readonly DEFAULT_PROMPTS_DIR="prompts" VOCAB_DIRNAME="vocabulary" CATALOG_FILENAME="README.md" FLOWS_DIRNAME="flows"
@@ -125,8 +124,9 @@ preload_vocab_md_links() {
 
 validate_vocab_root_files() {
   local f rel domain base
-  while IFS= read -r f; do
-    [[ -z "$f" ]] && continue
+  local -a markdown_files=() nested_dirs=()
+  list_paths markdown_files find "$VOCAB_DIR" -mindepth 1 -maxdepth 2 -type f -name '*.md'
+  for f in "${markdown_files[@]}"; do
     rel="${f#"$VOCAB_DIR"/}"
     if [[ "$rel" == */* ]]; then
       domain="${rel%%/*}"
@@ -136,9 +136,9 @@ validate_vocab_root_files() {
       [[ "$base" == "$CATALOG_FILENAME" ]] && continue
       fail "stray markdown file in ${VOCAB_DIRNAME}/ root (expected ${VOCAB_DIRNAME}/<domain>/<slug>.md or ${VOCAB_DIRNAME}/${FLOWS_DIRNAME}/<slug>.md): $f"
     fi
-  done < <(find "$VOCAB_DIR" -mindepth 1 -maxdepth 2 -type f -name '*.md' | LC_ALL=C sort)
-  while IFS= read -r f; do
-    [[ -z "$f" ]] && continue
+  done
+  list_paths nested_dirs find "$VOCAB_DIR" -mindepth 1 -type d
+  for f in "${nested_dirs[@]}"; do
     rel="${f#"$VOCAB_DIR"/}"
     if [[ "$rel" == */* ]]; then
       domain="${rel%%/*}"
@@ -147,7 +147,7 @@ validate_vocab_root_files() {
       [[ "$rel" == "$FLOWS_DIRNAME" ]] && continue
       DOMAIN_DIRS+=("$f")
     fi
-  done < <(find "$VOCAB_DIR" -mindepth 1 -type d | LC_ALL=C sort)
+  done
 }
 
 scan_flows_dir() {
@@ -813,7 +813,6 @@ validate_graph_and_reachability() {
 }
 
 print_summary() {
-  # shellcheck disable=SC2154  # outside-limit: counters are initialized in sourced lib/check-common.sh, which standalone shellcheck cannot follow: https://www.shellcheck.net/wiki/SC2154
   printf 'vocab-summary\tdomains=%s\tslices=%s\tflows=%s\tpresets=%s\torphans=%s\tchains=%s\tfailures=%s\n' \
     "$domains" "$slices" "$flows" "$presets" "$orphans" "$chains" "$failures"
 }
