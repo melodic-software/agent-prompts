@@ -1,6 +1,6 @@
 # Review policy
 
-Repository-specific review policy for `melodic-software/agent-prompts` (public vendor-agnostic prompt library, decoupled harness adapters, starters, saved task prompts, operator guides, and static Prompt Composer web app). Inherits the organization four-axis baseline and owner stop contract in [`standards/review/policy-defaults.md`](https://github.com/melodic-software/standards/blob/main/standards/review/policy-defaults.md).
+Repository-specific review policy for `melodic-software/agent-prompts` (public vendor-agnostic prompt library, decoupled harness adapters, starters, saved task prompts, operator guides, and static Prompt Composer web app). Inherits the organization baseline and owner stop contract in [`standards/review/policy-defaults.md`](https://github.com/melodic-software/standards/blob/main/standards/review/policy-defaults.md).
 
 ## Risk
 
@@ -18,8 +18,3 @@ Repository-specific review policy for `melodic-software/agent-prompts` (public v
 - Escalate changes to core operating principles in `prompts/ROOT.md`, public Prompt Composer product scope, opt-in org-profile behavior, or starter composition contracts.
 - Escalate any removal of `web/`, `cli/` or the Pages deploy. GitHub Pages gives no visit data, so confirm usage with the owner and state that visit data is missing; that no program calls the static composer does not show that it is unused.
 - Routine adapter refreshes, new cataloged tasks with passing `check-prompts.sh` validation, guide edits, and `web/` bug fixes proceed autonomously.
-
-## Break-glass
-
-- Red-`main` recovery reverts and urgent GitHub Pages or XSS/security hotfixes labeled `break-glass` may bypass non-security ceremony once `scripts/check-prompts.sh` and `web/` checks pass.
-- Break-glass never relaxes XSS/Pages deployment guards, verbatim isolation, or `docs/review/policy.md` self-edit review.
