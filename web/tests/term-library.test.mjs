@@ -101,23 +101,24 @@ describe("the files with terms", () => {
     kind: "official",
     checked: "2027-01-01",
   };
-  const build = (t, file, fields) => {
+  const build = (t, files, fields) => {
     const dir = fs.mkdtempSync(path.join(os.tmpdir(), "terms-"));
     t.after(() => fs.rmSync(dir, { recursive: true, force: true }));
-    const target = path.join(dir, "terms", file);
-    fs.mkdirSync(path.dirname(target), { recursive: true });
     const { section, ...stored } = record("Stray", { sources: [source], ...fields });
-    fs.writeFileSync(target, JSON.stringify(stored));
+    for (const file of [files].flat()) {
+      const target = path.join(dir, "terms", file);
+      fs.mkdirSync(path.dirname(target), { recursive: true });
+      fs.writeFileSync(target, JSON.stringify(stored));
+    }
     return () => buildTerms(dir, manifest.vocabularies);
   };
   const ownDir = `${doc.domainSlug}/${doc.slug}`;
 
   test("give a term the list and the section of its folder", (t) => {
     const { library: found } = build(t, `${ownDir}/group-tactics/stray.term.json`)();
-    assert.deepEqual(
-      found.terms.map(({ term, list, section }) => [term, list, section]),
-      [["Stray", "game-ai", "group-tactics"]],
-    );
+    assert.deepEqual(found.terms, [
+      { term: "Stray", aka: [], section: "group-tactics", meaning: "", list: "game-ai" },
+    ]);
   });
 
   test("belong to a list and to one of its sections", (t) => {
@@ -135,6 +136,15 @@ describe("the files with terms", () => {
     assert.deepEqual(JSON.parse(JSON.stringify([...found])), [
       ["game-ai", { Stray: { ...fields, sources: [source] } }],
     ]);
+  });
+
+  test("hold each term of a list once", (t) => {
+    const files = ["stray.term.json", "group-tactics/stray.term.json"];
+    const again = build(
+      t,
+      files.map((file) => `${ownDir}/${file}`),
+    );
+    assert.throws(again, /game-ai has more than one file for: Stray/);
   });
 
   test("have a source that confirms the term", (t) => {

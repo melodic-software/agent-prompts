@@ -4,6 +4,7 @@ import type { Term, TermDetails, TermLibrary } from "../domain/termLibrary.ts";
 
 type Loaded<T> = T | "loading" | "failed";
 
+const loaded = new Map<string, unknown>();
 const requests = new Map<string, Promise<unknown>>();
 
 async function fetchJson(file: string): Promise<unknown> {
@@ -12,34 +13,37 @@ async function fetchJson(file: string): Promise<unknown> {
   return response.json();
 }
 
-async function load<T>(file: string): Promise<Loaded<T>> {
+async function load(file: string): Promise<unknown> {
+  if (loaded.has(file)) return loaded.get(file);
   const request = requests.get(file) ?? fetchJson(file);
   requests.set(file, request);
   try {
-    return (await request) as T;
+    loaded.set(file, await request);
+    return loaded.get(file);
   } catch {
-    requests.delete(file);
     return "failed";
+  } finally {
+    requests.delete(file);
   }
 }
 
-function useTermFile<T>(file: string): Loaded<T> {
-  const [answer, setAnswer] = useState<{ readonly file: string; readonly value: Loaded<T> }>();
+function useLoaded<T>(file: string): Loaded<T> {
+  const [value, setValue] = useState(() => (loaded.get(file) ?? "loading") as Loaded<T>);
   useEffect(() => {
     let isOpen = true;
-    void load<T>(file).then((value) => {
-      if (isOpen) setAnswer({ file, value });
+    void load(file).then((answer) => {
+      if (isOpen) setValue(answer as Loaded<T>);
     });
     return () => {
       isOpen = false;
     };
   }, [file]);
-  return answer?.file === file ? answer.value : "loading";
+  return value;
 }
 
-export const useTermLibrary = (): Loaded<TermLibrary> => useTermFile<TermLibrary>("terms.json");
+export const useTermLibrary = (): Loaded<TermLibrary> => useLoaded<TermLibrary>("terms.json");
 
 export function useTermDetails({ term, list }: Term): Loaded<TermDetails> {
-  const details = useTermFile<Readonly<Record<string, TermDetails>>>(`terms/${list}.json`);
+  const details = useLoaded<Readonly<Record<string, TermDetails>>>(`terms/${list}.json`);
   return typeof details === "string" ? details : (details[term] ?? "failed");
 }

@@ -6,7 +6,7 @@ import { useApp } from "../frame/AppContext.tsx";
 import { Icon } from "../look/Icon.tsx";
 import { domainLook } from "../look/look.ts";
 import { HitRow, type MarkProps } from "./HitRow.tsx";
-import { useTermDetails } from "./useTermFile.ts";
+import { useTermDetails } from "./useTermLibrary.ts";
 
 export const keyOfTerm = ({ term, list, section }: Term): string =>
   ["term", list, section, term].join(" ");
@@ -35,11 +35,16 @@ export function TermHit({ term, ...mark }: MarkProps & { readonly term: Term }) 
   );
 }
 
-function TermEvidence({ term }: { readonly term: Term }) {
+function Details({ term }: { readonly term: Term }) {
   const details = useTermDetails(term);
-  if (details === "loading") return null;
+  if (details === "loading")
+    return <p className="muted">Loading the definition and the sources…</p>;
   if (details === "failed") {
-    return <p role="alert">The definition and the sources could not be loaded.</p>;
+    return (
+      <p className="muted">
+        The definition and the sources could not be loaded. Reload the page to try again.
+      </p>
+    );
   }
   const { definition, sources, credit } = details;
   return (
@@ -84,7 +89,7 @@ export function TermPreview({ term }: { readonly term: Term }) {
       <ScrollArea key={keyOfTerm(term)}>
         <p className="search-summary">{term.meaning}</p>
         {term.aka.length > 0 ? <p>Also called: {term.aka.join(", ")}</p> : null}
-        <TermEvidence term={term} />
+        <Details term={term} />
       </ScrollArea>
     </aside>
   );

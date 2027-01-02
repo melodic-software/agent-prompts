@@ -1,4 +1,5 @@
 import assert from "node:assert/strict";
+import fs from "node:fs";
 import { describe, test } from "node:test";
 
 import { GENERAL_SLUG } from "../src/domain/sources.ts";
@@ -7,6 +8,15 @@ import { pressCopy, setupBrowser } from "./browser.mjs";
 const START = { kind: "prompt", slug: GENERAL_SLUG };
 const DESCRIPTION = "gray shapes that show where the text will be while the page loads";
 const NAME = "Skeleton screen";
+const RECORD = JSON.parse(
+  fs.readFileSync(
+    new URL(
+      "../../terms/design/motion/small-animations/skeleton-screen.term.json",
+      import.meta.url,
+    ),
+    "utf8",
+  ),
+);
 
 const { open, openContext, openAddress } = setupBrowser();
 
@@ -25,7 +35,8 @@ describe("terms in the window Search", { concurrency: true }, () => {
     await first.getByText(NAME).waitFor();
     const preview = dialog.getByRole("complementary", { name: "Preview" });
     await preview.getByRole("heading", { name: NAME }).waitFor();
-    await preview.getByRole("link").first().waitFor();
+    await preview.getByText(RECORD.definition).waitFor();
+    await preview.getByRole("link", { name: RECORD.sources[0].title }).first().waitFor();
     assert.equal(await pressCopy(page, `Copy ${NAME}`), NAME);
   });
 

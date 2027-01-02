@@ -44,6 +44,7 @@ jobs:
               adapters/**
               starters/**
               tasks/**
+              terms/**
               guides/**
               package.json
               package-lock.json

@@ -23,13 +23,14 @@ function readRecords(repoDir, { domainSlug, slug, content }) {
 }
 
 function detailsOf(list, records) {
-  const details = Object.fromEntries(
+  const names = records.map(({ term }) => term);
+  const repeated = names.filter((name, at) => names.indexOf(name) < at);
+  if (repeated.length > 0) {
+    throw new Error(`The list ${list} has more than one file for: ${repeated.join(", ")}`);
+  }
+  return Object.fromEntries(
     records.map(({ term, definition, sources, credit }) => [term, { definition, sources, credit }]),
   );
-  if (Object.keys(details).length < records.length) {
-    throw new Error(`The list ${list} has two files for one term.`);
-  }
-  return details;
 }
 
 /**
