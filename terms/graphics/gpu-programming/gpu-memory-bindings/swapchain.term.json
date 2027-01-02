@@ -13,20 +13,7 @@
     "window images take turns display",
     "two easels behind a curtain: show one, paint the other, then trade"
   ],
-  "examples": [
-    {
-      "work": "Vulkan",
-      "kind": "standard",
-      "year": 2016,
-      "how": "An extension lets programs create and present these window images."
-    },
-    {
-      "work": "DirectX Graphics Infrastructure",
-      "kind": "software",
-      "year": null,
-      "how": "Windows programs create one to show Direct3D frames in a window."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Swap chain",

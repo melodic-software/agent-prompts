@@ -1,0 +1,31 @@
+{
+  "term": "Space switching",
+  "aka": ["Parent switching"],
+  "meaning": "An animator chooses, in the middle of a move, whether a character's hand follows the body, the world or a held object, without a visible jump.",
+  "definition": "Rig feature that changes a control's parent space while keeping its world position.",
+  "phrases": [
+    "hand should stick to the table, then follow the body",
+    "pass a sword from hand to hand without a jump",
+    "character's hand leaves the steering wheel when the car moves",
+    "as soon as the hero sits in the car, his hands should belong to the wheel",
+    "animating a cyclist who lets go of the handlebar to wave and then grabs it again",
+    "i turn the chest and the hand goes along, but later it should stay where it is",
+    "hand attached to body, then prop",
+    "my puppet's hand is glued to its belly, can i glue it to the cup for a while"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Control Rig in Unreal Engine",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/control-rig-in-unreal-engine",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "studio.blender.org",
+      "url": "https://studio.blender.org/tools/addons/cloudrig/rig-ui",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

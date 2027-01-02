@@ -15,22 +15,10 @@
   ],
   "examples": [
     {
-      "work": "Black Mirror: Bandersnatch",
-      "kind": "film",
-      "year": 2018,
-      "how": "Viewers choose for a hero who doubts his own free will."
-    },
-    {
       "work": "The Stanley Parable",
       "kind": "game",
       "year": 2013,
       "how": "Obeying or defying the narrator questions how free players are."
-    },
-    {
-      "work": "Dishonored",
-      "kind": "game",
-      "year": 2012,
-      "how": "Players choose their methods, and the city responds to the killing."
     },
     {
       "work": "Deus Ex",
@@ -50,12 +38,6 @@
       "title": "gamedeveloper.com",
       "url": "https://gamedeveloper.com/design/game-design-vs-story-playing-referee",
       "kind": "trade",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>",
-      "url": "https://dev.to/feed/nickkeepkind",
-      "kind": "community",
       "checked": "2027-01-01"
     }
   ]

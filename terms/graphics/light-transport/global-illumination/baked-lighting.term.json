@@ -15,18 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Mirror's Edge",
-      "kind": "game",
-      "year": 2008,
-      "how": "City rooms and rooftops show soft, colored bounced light computed in advance."
-    },
-    {
-      "work": "Half-Life 2",
-      "kind": "game",
-      "year": 2004,
-      "how": "Level surfaces carry light and shadows computed before the game runs."
-    },
-    {
       "work": "Quake",
       "kind": "game",
       "year": 1996,
@@ -41,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Lightmap - Wikipedia",
+      "title": "Lightmap",
       "url": "https://en.wikipedia.org/wiki/Lightmap",
       "kind": "reference",
       "checked": "2027-01-01"

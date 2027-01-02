@@ -25,12 +25,6 @@
       "kind": "software",
       "year": null,
       "how": "Offers Curves as an adjustment with a draggable line on a graph."
-    },
-    {
-      "work": "GIMP",
-      "kind": "software",
-      "year": null,
-      "how": "Its Curves tool changes brightness, color channels or transparency with a graph."
     }
   ],
   "sources": [
@@ -41,7 +35,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Curve (tonality)",
+      "title": "Curves (tonality)",
       "url": "https://en.wikipedia.org/wiki/Curves_(tonality)",
       "kind": "reference",
       "checked": "2027-01-01"

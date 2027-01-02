@@ -1,0 +1,31 @@
+{
+  "term": "Low-frequency component",
+  "aka": ["Low frequencies"],
+  "meaning": "The broad, slow changes of light and color in a picture, the part that is left when you squint or blur it and the fine detail vanishes.",
+  "definition": "Image content with low spatial frequencies: broad shapes, smooth shading and overall color.",
+  "phrases": [
+    "what remains of a face when I squint",
+    "even out blotchy skin color without touching the pores",
+    "large soft shadows and color, separate from the fine texture",
+    "fix the red patches on her cheeks without touching the skin texture, which part is that",
+    "einstein and marilyn monroe picture, the face you see from far away",
+    "blurred it a lot and only big soft blobs of color are left",
+    "broad soft color and shading layer",
+    "the bass part of a picture, without the tinkling"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "sidefx.com",
+      "url": "https://www.sidefx.com/docs/houdini/nodes/cop/filterfrequencies.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Frequency Filter - HIPR2, University of Edinburgh",
+      "url": "https://homepages.inf.ed.ac.uk/rbf/HIPR2/freqfilt.htm",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

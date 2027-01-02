@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Metaphor: ReFantazio",
-      "kind": "game",
-      "year": 2024,
-      "how": "A party travels a fantasy kingdom during a contest for the throne."
-    },
-    {
       "work": "Persona 5",
       "kind": "game",
       "year": 2016,
@@ -31,15 +25,15 @@
       "kind": "game",
       "year": 1997,
       "how": "Cloud and his party fight a power company and Sephiroth."
-    },
-    {
-      "work": "Dragon Quest",
-      "kind": "game",
-      "year": 1986,
-      "how": "Helped set the pattern with menu battles and simple levels."
     }
   ],
   "sources": [
+    {
+      "title": "journals.suub.uni-bremen.de",
+      "url": "https://journals.suub.uni-bremen.de/index.php/gamevironments/article/download/62/48/58",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
     {
       "title": "JRPG",
       "url": "https://en.wikipedia.org/wiki/JRPG",
@@ -47,9 +41,9 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "en.wikipedia.com",
-      "url": "https://en.wikipedia.com/wiki/Pixel_art",
-      "kind": "reference",
+      "title": "Sponsored By",
+      "url": "https://gamedeveloper.com/design/a-better-classification-system-for-rpgs",
+      "kind": "trade",
       "checked": "2027-01-01"
     }
   ]

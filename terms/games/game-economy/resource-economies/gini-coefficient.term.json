@@ -1,0 +1,38 @@
+{
+  "term": "Gini coefficient",
+  "aka": ["Gini index"],
+  "meaning": "One number between zero and one that tells how unevenly money is spread among all players: zero means equal, one means a single person owns everything.",
+  "definition": "Inequality measure of a distribution, from 0 (perfect equality) to 1 (one holder has everything).",
+  "phrases": [
+    "How do I measure whether a few players own all the gold?",
+    "I want one figure for the gap between rich and poor players",
+    "Is wealth in our online world more unequal than in a real country?",
+    "our server feels unfair and i need proof in a single number",
+    "the world bank figure for how unequal a country is, but for our players",
+    "the report says 0.85, and that means almost everything belongs to a few people",
+    "inequality score from 0 to 1",
+    "my geography teacher drew a sagging line under a diagonal and measured the gap between rich and poor"
+  ],
+  "examples": [
+    {
+      "work": "Variabilità e mutabilità",
+      "kind": "book",
+      "year": 1912,
+      "how": "Corrado Gini's work in which he introduced his measure of inequality."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Gini coefficient",
+      "url": "https://en.wikipedia.org/wiki/Gini_coefficient",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "mathworld.wolfram.com",
+      "url": "https://mathworld.wolfram.com/GiniCoefficient.html",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

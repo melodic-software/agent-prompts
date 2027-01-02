@@ -1,0 +1,55 @@
+{
+  "term": "Local space",
+  "aka": ["model space", "object space"],
+  "meaning": "Positions measured from the object itself, so its parts keep their numbers even when the whole thing moves or turns.",
+  "definition": "Coordinate space defined relative to an object's own origin and axes.",
+  "phrases": [
+    "sword position measured from the hand, not the world",
+    "move forward in the direction the object faces",
+    "model's points stay the same when I move it",
+    "the gun drifts away when my character turns around",
+    "in blender the gizmo that tilts along with the object",
+    "the child keeps saying zero zero even though the parent moved",
+    "coordinates relative to object own origin",
+    "pilot thinking of left wing and right wing no matter which way north is"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary of computer graphics",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_graphics",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary - Blender 5.3 Manual",
+      "url": "https://docs.blender.org/manual/en/latest/glossary/index.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "LearnOpenGL - Coordinate Systems",
+      "url": "https://learnopengl.com/Getting-started/Coordinate-Systems",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "DirectX Raytracing (DXR) Functional Spec | DirectX-Specs",
+      "url": "https://microsoft.github.io/DirectX-Specs/d3d/Raytracing.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Multiple Coordinate Spaces - 3D Math Primer for Graphics and Game Development",
+      "url": "https://gamemath.com/book/multiplespaces.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Crystal Shader Breakdown | Cyanilux Shader Tutorials",
+      "url": "https://www.cyanilux.com/tutorials/crystal-shader-breakdown/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

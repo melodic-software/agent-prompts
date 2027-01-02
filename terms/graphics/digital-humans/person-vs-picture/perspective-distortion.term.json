@@ -13,20 +13,7 @@
     "too close camera big nose face",
     "i sculpt heads from photos and the proportions never match the real person"
   ],
-  "examples": [
-    {
-      "work": "Fear and Loathing in Las Vegas",
-      "kind": "film",
-      "year": 1998,
-      "how": "Wide lenses close to faces make people look stretched and unsettling."
-    },
-    {
-      "work": "Perspective of Nudes",
-      "kind": "book",
-      "year": 1961,
-      "how": "Bill Brandt's close wide-angle pictures make limbs look enormous."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "View, Android API reference",
@@ -37,12 +24,6 @@
     {
       "title": "Perspective distortion",
       "url": "https://en.wikipedia.org/wiki/Perspective_distortion",
-      "kind": "reference",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "wikipedia.com",
-      "url": "https://Wikipedia.com/wiki/Framing_(visual_arts)",
       "kind": "reference",
       "checked": "2027-01-01"
     }

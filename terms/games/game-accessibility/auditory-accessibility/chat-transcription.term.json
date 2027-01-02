@@ -13,26 +13,7 @@
     "voice to text team game",
     "like a court stenographer for my squad's microphones"
   ],
-  "examples": [
-    {
-      "work": "Halo Infinite",
-      "kind": "game",
-      "year": 2021,
-      "how": "Spoken team talk can be shown as text."
-    },
-    {
-      "work": "Apex Legends",
-      "kind": "game",
-      "year": 2019,
-      "how": "An option converts incoming voice talk to text."
-    },
-    {
-      "work": "Xbox party chat",
-      "kind": "software",
-      "year": null,
-      "how": "A party can show what its members say as text."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Xbox Accessibility Guideline 119: Speech-to-text and text-to-speech chat",
@@ -41,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Video game accessibility",
+      "title": "Game accessibility",
       "url": "https://en.wikipedia.org/wiki/Game_accessibility",
       "kind": "reference",
       "checked": "2027-01-01"

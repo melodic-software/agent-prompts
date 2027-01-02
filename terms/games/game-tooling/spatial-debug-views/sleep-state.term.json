@@ -13,14 +13,7 @@
     "awake flag of physics object",
     "is my block napping or up, can i ask it"
   ],
-  "examples": [
-    {
-      "work": "Box2D",
-      "kind": "software",
-      "year": null,
-      "how": "Its debug drawing colors sleeping bodies differently from awake ones."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Rigid Body Dynamics (NVIDIA PhysX documentation)",

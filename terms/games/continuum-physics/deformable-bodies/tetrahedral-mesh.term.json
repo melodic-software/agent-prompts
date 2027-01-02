@@ -1,0 +1,44 @@
+{
+  "term": "Tetrahedral mesh",
+  "aka": ["tet mesh"],
+  "meaning": "A solid 3D shape filled inside with many small four-cornered pyramids, so that its inside can be squashed, bent or torn too.",
+  "definition": "Volume mesh of tetrahedra filling a solid's interior.",
+  "phrases": [
+    "fill the inside of my model with little pyramids for squishing",
+    "surface-only model collapses because there is nothing inside",
+    "turn a hollow 3D shape into solid cells for a simulation",
+    "i want my gummy bear model to tear open with stuff in there",
+    "in houdini, before flesh gets simulated, it stuffs the model with little pointy blocks",
+    "cut the 3d bunny in half and it was full of triangle lumps",
+    "triangle blocks packed inside 3d model",
+    "like those old pointy milk cartons, packed until the whole statue is full"
+  ],
+  "examples": [
+    {
+      "work": "TetGen",
+      "kind": "software",
+      "year": null,
+      "how": "Fills closed 3D shapes with four-cornered cells."
+    }
+  ],
+  "sources": [
+    {
+      "title": "CGAL: 3D Mesh Generation",
+      "url": "https://doc.cgal.org/latest/Mesh_3/index.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "sidefx.com",
+      "url": "https://www.sidefx.com/docs/houdini/nodes/sop/femdeform.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "phys-sim-book.github.io",
+      "url": "https://phys-sim-book.github.io/print.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

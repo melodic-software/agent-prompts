@@ -13,26 +13,7 @@
     "maximum calls per minute per user",
     "bouncer lets ten people in per minute, i want one for my website"
   ],
-  "examples": [
-    {
-      "work": "Cloudflare",
-      "kind": "software",
-      "year": null,
-      "how": "Offers site owners rules that block visitors who send too many requests."
-    },
-    {
-      "work": "GitHub REST API",
-      "kind": "software",
-      "year": null,
-      "how": "Allows each user a limited number of requests per hour."
-    },
-    {
-      "work": "NGINX",
-      "kind": "software",
-      "year": null,
-      "how": "Has a module that limits how fast each client may send requests."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "GraphQL: Security",

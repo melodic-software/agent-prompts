@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Game Programming Patterns",
-      "kind": "book",
-      "year": 2014,
-      "how": "Explains it with the trees of a forest."
-    },
-    {
       "work": "Design Patterns",
       "kind": "book",
       "year": 1994,
@@ -29,7 +23,7 @@
   ],
   "sources": [
     {
-      "title": "Flyweight pattern - Wikipedia",
+      "title": "Flyweight pattern",
       "url": "https://en.wikipedia.org/wiki/Flyweight_pattern",
       "kind": "reference",
       "checked": "2027-01-01"

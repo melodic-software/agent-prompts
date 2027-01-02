@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "QUIC (RFC 9000)",
-      "kind": "standard",
-      "year": 2021,
-      "how": "Allows several packets to share one datagram."
-    },
-    {
       "work": "IEEE 802.11n",
       "kind": "standard",
       "year": 2009,

@@ -1,0 +1,25 @@
+{
+  "term": "Crowd level of detail",
+  "aka": ["crowd LOD"],
+  "meaning": "In a packed stadium or street, near people are full 3D figures, farther ones are simpler or flat pictures, and the farthest are just dots.",
+  "definition": "Level of detail scheme that simplifies each crowd agent's representation as camera distance grows.",
+  "phrases": [
+    "stadium fans far away look like flat cardboard pictures",
+    "show thousands of people at once without the game slowing down",
+    "distant people in a city game turn into simpler figures",
+    "i want a full arena in my football game but my graphics card melts",
+    "total war battles, soldiers far off turn into flat little cards",
+    "as i walk up to the protest march the people suddenly get faces and fingers",
+    "cheap distant people, detailed near people",
+    "film extras in front, dummies behind them, painted specks at the back"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "sidefx.com",
+      "url": "https://www.sidefx.com/docs/houdini/solaris/houdini_crowd_procedural.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

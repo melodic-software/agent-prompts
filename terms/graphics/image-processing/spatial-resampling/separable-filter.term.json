@@ -13,14 +13,7 @@
     "row pass column pass same blur",
     "butter the toast crosswise first and then lengthwise, it ends up just as even"
   ],
-  "examples": [
-    {
-      "work": "OpenCV",
-      "kind": "software",
-      "year": null,
-      "how": "Has a function that takes row and column weights separately."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Vulkan specification: Image operations",

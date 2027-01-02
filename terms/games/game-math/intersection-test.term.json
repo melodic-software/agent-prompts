@@ -1,0 +1,49 @@
+{
+  "term": "Intersection test",
+  "aka": ["intersection testing"],
+  "meaning": "The math that answers whether two shapes touch or cross each other, and at what spot.",
+  "definition": "Geometric computation that determines whether, and often where, two shapes overlap or meet.",
+  "phrases": [
+    "how to calculate if a line hits a circle",
+    "check whether two boxes overlap in code",
+    "find the exact point where a laser meets a wall",
+    "my bullets pass through the target and i need the maths",
+    "like raycasting in doom, working out which wall the ray strikes",
+    "two circles drawn on screen turn red when they cross",
+    "geometry formula do shapes overlap where",
+    "carpenter asking how to work out where two curves meet on paper"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary of computer graphics",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_graphics",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Geometric Tests - 3D Math Primer for Graphics and Game Development",
+      "url": "https://gamemath.com/book/geomtests.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Bounding Volume Hierarchies",
+      "url": "https://www.pbr-book.org/4ed/Primitives_and_Intersection_Acceleration/Bounding_Volume_Hierarchies",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Rigid Body Collision — physx 5.4.1 documentation",
+      "url": "https://nvidia-omniverse.github.io/PhysX/physx/5.4.1/docs/RigidBodyCollision.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Ray-Plane and Ray-Disk Intersection",
+      "url": "https://www.scratchapixel.com/lessons/3d-basic-rendering/minimal-ray-tracer-rendering-simple-shapes/ray-plane-and-ray-disk-intersection.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

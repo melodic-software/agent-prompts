@@ -1,0 +1,37 @@
+{
+  "term": "Catmull-Rom spline",
+  "aka": [],
+  "meaning": "A smooth curve that passes exactly through every point you place, with no extra handles to set; the bends follow from the neighboring points.",
+  "definition": "Interpolating cubic spline whose tangent at each control point comes from the neighboring control points.",
+  "phrases": [
+    "draw a smooth path that goes through all my points",
+    "camera should glide through each marker instead of cutting corners",
+    "connect recorded mouse positions into a smooth stroke, not a jagged one",
+    "drone should fly rounded through my spots, but i do not want to adjust levers",
+    "like connect the dots books, but rounded instead of with corners",
+    "i click some dots and the round line runs through each one by itself",
+    "automatic round path through clicked dots",
+    "my finger goes over all the stickers without stopping or making corners"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "renpy.org",
+      "url": "https://www.renpy.org/doc/html/matrixcolor.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Centripetal Catmull-Rom spline",
+      "url": "https://en.wikipedia.org/wiki/Centripetal_Catmull-Rom_spline",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "mathworld.wolfram.com",
+      "url": "https://mathworld.wolfram.com/Catmull-RomSpline.html",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

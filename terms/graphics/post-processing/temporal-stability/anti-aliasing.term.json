@@ -13,17 +13,10 @@
     "smooth pixel edges graphics setting",
     "how do screens hide the little steps that my cross-stitch circles always have"
   ],
-  "examples": [
-    {
-      "work": "The Aliasing Problem in Computer-Generated Shaded Images",
-      "kind": "paper",
-      "year": 1977,
-      "how": "Early analysis of jagged edges in computer pictures and their cure"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "Anti-aliasing (Wikipedia)",
+      "title": "Anti-aliasing",
       "url": "https://en.wikipedia.org/wiki/Anti-aliasing",
       "kind": "reference",
       "checked": "2027-01-01"

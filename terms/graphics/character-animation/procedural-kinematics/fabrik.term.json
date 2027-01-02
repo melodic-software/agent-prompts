@@ -1,0 +1,31 @@
+{
+  "term": "FABRIK",
+  "aka": ["Forward and backward reaching inverse kinematics"],
+  "meaning": "A quick way to make a chain of joints reach a point: place the joints from the tip back, then from the root forward, again and again.",
+  "definition": "Heuristic inverse kinematics solver that repositions joints in alternating backward and forward passes.",
+  "phrases": [
+    "make a long robot arm reach a target without heavy matrix math",
+    "solver that drags the chain from the hand, then back from the shoulder",
+    "the chain solver node in Unreal that is not the two-bone one",
+    "my tentacle with twenty joints should touch a point and still run fast",
+    "godot 3 arm helper that drags all the bones to a target, back and forth",
+    "puts the last link on the target, pulls the others along, pins the first back",
+    "chain reach solver, back and forth",
+    "like pulling a bead necklace to a nail, then fixing the first bead again"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "sidefx.com",
+      "url": "https://www.sidefx.com/docs/houdini/nodes/sop/kinefx--fullbodyik.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Inverse kinematics",
+      "url": "https://en.wikipedia.org/wiki/Inverse_kinematics",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

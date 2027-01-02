@@ -13,14 +13,7 @@
     "split squares into three-sided pieces",
     "like cutting all sandwiches corner to corner, but on a 3d model"
   ],
-  "examples": [
-    {
-      "work": "Blender",
-      "kind": "software",
-      "year": null,
-      "how": "Has a command and a modifier that do this."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Blender Manual: Triangulate Modifier",

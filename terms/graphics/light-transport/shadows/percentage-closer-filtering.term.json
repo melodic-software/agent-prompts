@@ -13,20 +13,7 @@
     "average neighbor shadow tests soft edge",
     "ask nine neighbours if they stand in the shade and color the spot by how many say yes"
   ],
-  "examples": [
-    {
-      "work": "Rendering Antialiased Shadows with Depth Maps",
-      "kind": "paper",
-      "year": 1987,
-      "how": "Pixar researchers introduced the technique here."
-    },
-    {
-      "work": "Unity",
-      "kind": "software",
-      "year": null,
-      "how": "Its soft shadows average several tests per point."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Texture filtering",

@@ -1,0 +1,32 @@
+{
+  "term": "Stage gate",
+  "aka": ["Phase gate", "Go/no-go gate"],
+  "meaning": "A planned checkpoint between two phases of a project, where decision makers look at the evidence and decide whether the next, costlier phase may start.",
+  "definition": "Decision point between project phases where evidence is reviewed to approve or stop further work.",
+  "phrases": [
+    "meeting where bosses decide if our prototype gets full funding",
+    "need a checkpoint before we spend the big money",
+    "publisher must approve our demo before full production starts",
+    "we slid into the expensive part and nobody ever asked whether we should",
+    "nasa's key decision point between phase a and phase b",
+    "we show the test results on monday, until then no one may order tooling",
+    "approval checkpoint between project phases",
+    "door at the end of a level that only opens if you have the key"
+  ],
+  "examples": [
+    {
+      "work": "PRINCE2",
+      "kind": "standard",
+      "year": 1996,
+      "how": "Requires a decision by the project board before each next stage."
+    }
+  ],
+  "sources": [
+    {
+      "title": "apm.org.uk",
+      "url": "https://www.apm.org.uk/resources/glossary/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

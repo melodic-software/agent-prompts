@@ -13,26 +13,7 @@
     "run app without visible window",
     "chrome running like a chicken with its head off, no window to see"
   ],
-  "examples": [
-    {
-      "work": "Blender",
-      "kind": "software",
-      "year": null,
-      "how": "Can render scenes from the command line without its interface."
-    },
-    {
-      "work": "Godot",
-      "kind": "software",
-      "year": null,
-      "how": "Can run without a display, for example for exports and servers."
-    },
-    {
-      "work": "Google Chrome",
-      "kind": "software",
-      "year": null,
-      "how": "Can load and capture web pages without opening a window."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Chrome Headless mode",

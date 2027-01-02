@@ -1,0 +1,31 @@
+{
+  "term": "Coordinate system handedness",
+  "aka": ["Handedness", "Coordinate handedness"],
+  "meaning": "Two 3D programs agree on right and up but not on whether forward goes into or out of the screen, so moved models come out mirrored.",
+  "definition": "Orientation convention of three coordinate axes: left-handed or right-handed, mirror images of each other.",
+  "phrases": [
+    "my model is mirrored after I import it into another engine",
+    "which way does the third axis point, toward or away from me",
+    "text on my imported 3D sign reads backward",
+    "every level i bring over has left and right swapped, up is fine",
+    "maya and unity disagree about which way depth goes",
+    "i copy thumb and two fingers from the manual and need my other hand for this engine",
+    "mirrored axes between 3d programs",
+    "one program is like a left glove and the other like a right glove"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "gamemath.com",
+      "url": "https://gamemath.com/book/cartesianspace.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cartesian coordinate system",
+      "url": "https://en.wikipedia.org/wiki/Cartesian_coordinate_system",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "ABZÛ",
-      "kind": "game",
-      "year": 2016,
-      "how": "Large schools of fish swirl around the diver."
-    },
-    {
       "work": "Batman Returns",
       "kind": "film",
       "year": 1992,
@@ -29,15 +23,15 @@
   ],
   "sources": [
     {
-      "title": "Flocking (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Flocking",
-      "kind": "reference",
+      "title": "Boids (Craig Reynolds)",
+      "url": "https://www.red3d.com/cwr/boids/",
+      "kind": "academic",
       "checked": "2027-01-01"
     },
     {
-      "title": "Boids (Craig Reynolds)",
-      "url": "https://www.red3d.com/cwr/boids/",
-      "kind": "trade",
+      "title": "Flocking",
+      "url": "https://en.wikipedia.org/wiki/Flocking",
+      "kind": "reference",
       "checked": "2027-01-01"
     }
   ],

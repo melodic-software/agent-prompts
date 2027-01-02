@@ -1,0 +1,38 @@
+{
+  "term": "Digital elevation model",
+  "aka": ["DEM"],
+  "meaning": "Measured heights of a real landscape, stored as a grid of numbers, which I can load to rebuild an actual mountain or valley in a game.",
+  "definition": "Raster of terrain elevations measured by survey or remote sensing, sometimes including surface objects.",
+  "phrases": [
+    "download real mountain heights for my game map",
+    "my invented mountains look fake, I want the shape of the real Alps",
+    "height data behind the 3D landscape in Microsoft Flight Simulator",
+    "i want to drive through my own home valley in my game",
+    "nasa shuttle mission that measured the heights of nearly the whole earth",
+    "i downloaded a file and it is a grid of meters above the sea",
+    "real world terrain heights download",
+    "a hiking map as numbers instead of brown lines"
+  ],
+  "examples": [
+    {
+      "work": "Google Earth",
+      "kind": "software",
+      "year": null,
+      "how": "Drapes satellite pictures over measured heights to show 3D mountains."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Digital elevation model",
+      "url": "https://en.wikipedia.org/wiki/Digital_elevation_model",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "support.esri.com",
+      "url": "https://support.esri.com/en-us/gis-dictionary/digital-elevation-model",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

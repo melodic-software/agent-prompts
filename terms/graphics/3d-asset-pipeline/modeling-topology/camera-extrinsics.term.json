@@ -13,20 +13,7 @@
     "camera location and tilt numbers",
     "surveyor's notebook entry, where i stood and which way i was facing, for photos"
   ],
-  "examples": [
-    {
-      "work": "COLMAP",
-      "kind": "software",
-      "year": null,
-      "how": "Works out the position and rotation of every photo in a set."
-    },
-    {
-      "work": "OpenCV",
-      "kind": "software",
-      "year": null,
-      "how": "Its calibration returns a rotation and a translation for each view."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Camera Calibration, OpenCV documentation",

@@ -13,20 +13,7 @@
     "image for lit up car dials",
     "where do i color in so my robot's eyes shine but his tummy does not"
   ],
-  "examples": [
-    {
-      "work": "Cities: Skylines",
-      "kind": "game",
-      "year": 2015,
-      "how": "Windows of buildings light up at night."
-    },
-    {
-      "work": "Unity",
-      "kind": "software",
-      "year": null,
-      "how": "Its standard materials accept an image that controls emission."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Unity Manual: Emission",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Texture mapping (Wikipedia)",
+      "title": "Texture map",
       "url": "https://en.wikipedia.org/wiki/Texture_map",
       "kind": "reference",
       "checked": "2027-01-01"

@@ -13,33 +13,26 @@
     "leader gets stronger, keeps winning",
     "a microphone too near the speaker howls louder and louder, my game does that with gold"
   ],
-  "examples": [
-    {
-      "work": "League of Legends",
-      "kind": "game",
-      "year": 2009,
-      "how": "Gold from kills buys items that make further kills easier."
-    },
-    {
-      "work": "Catan",
-      "kind": "game",
-      "year": 1995,
-      "how": "More settlements yield more resources for building further settlements."
-    },
-    {
-      "work": "Civilization",
-      "kind": "game",
-      "year": 1991,
-      "how": "More cities produce more, which allows even more cities."
-    },
-    {
-      "work": "Monopoly",
-      "kind": "game",
-      "year": 1935,
-      "how": "Rent pays for houses, which bring in higher rent."
-    }
-  ],
+  "examples": [],
   "sources": [
+    {
+      "title": "text stringlengths 2 333 |",
+      "url": "https://huggingface.co/datasets/taesiri/GMTK-Transcripts/viewer/default/train?p=38",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "5.6. Feedback Loops¶",
+      "url": "https://computerscience.chemeketa.edu/cis125greader/MechanicsDynamics/FeedbackLoops.html",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "feedback loop",
+      "url": "https://kurzy.kpi.fei.tuke.sk/gamedev/en/lectures/feedback-loop.html",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
     {
       "title": "Positive feedback",
       "url": "https://en.wikipedia.org/wiki/Positive_feedback",
@@ -47,10 +40,10 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "en.wikipedia.com",
-      "url": "https://en.wikipedia.com/wiki/Nerfed",
-      "kind": "reference",
-      "checked": "2027-01-01"
+      "title": "Sponsored By",
+      "url": "https://gamedeveloper.com/design/designer-s-notebook-positive-feedback",
+      "kind": "trade",
+      "checked": "2027-01-02"
     }
   ]
 }

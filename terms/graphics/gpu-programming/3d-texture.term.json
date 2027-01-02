@@ -1,0 +1,43 @@
+{
+  "term": "3D texture",
+  "aka": ["volume texture"],
+  "meaning": "A block of stacked picture slices that can be read at any point inside, for example to store fog or smoke.",
+  "definition": "Texture with width, height and depth, sampled with three coordinates.",
+  "phrases": [
+    "store fog density for every point inside a box",
+    "stack of image slices that I can read in between",
+    "image with depth as well as width and height for clouds",
+    "my smoke effect needs values that change in every direction inside a volume",
+    "colour grading lut cube in unreal, what kind of image is that",
+    "i scrub through slices of a cloud and the shader blends between them",
+    "picture block sampled with xyz",
+    "a loaf of sliced pictures that you can poke anywhere inside"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary of computer graphics",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_graphics",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "WebGPU",
+      "url": "https://www.w3.org/TR/webgpu/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Chapter 39. Volume Rendering Techniques | NVIDIA Developer",
+      "url": "https://developer.nvidia.com/gpugems/gpugems/part-vi-beyond-triangles/chapter-39-volume-rendering-techniques",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "IsoSurface",
+      "url": "https://www.sidefx.com/docs/houdini/nodes/sop/iso.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

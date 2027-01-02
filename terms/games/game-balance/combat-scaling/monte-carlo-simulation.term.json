@@ -13,14 +13,7 @@
     "many random runs, count outcomes",
     "project boss, try my schedule a thousand times with random delays, when do we finish"
   ],
-  "examples": [
-    {
-      "work": "The Monte Carlo Method",
-      "kind": "paper",
-      "year": 1949,
-      "how": "Metropolis and Ulam introduced the method under this name."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Large-Scale Validation and Analysis of Interleaved Search Evaluation",
@@ -35,7 +28,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Wikipedia: Monte Carlo method",
+      "title": "Monte Carlo method",
       "url": "https://en.wikipedia.org/wiki/Monte_Carlo_method",
       "kind": "reference",
       "checked": "2027-01-01"

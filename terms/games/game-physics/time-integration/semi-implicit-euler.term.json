@@ -13,17 +13,10 @@
     "velocity first then position update",
     "bookkeeper: book the income, then count with the new balance, same trick for moving objects"
   ],
-  "examples": [
-    {
-      "work": "Box2D",
-      "kind": "software",
-      "year": null,
-      "how": "This physics engine advances its moving bodies with this method."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "Semi-implicit Euler method (Wikipedia)",
+      "title": "Semi-implicit Euler",
       "url": "https://en.wikipedia.org/wiki/Semi-implicit_Euler",
       "kind": "reference",
       "checked": "2027-01-01"

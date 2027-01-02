@@ -13,20 +13,7 @@
     "mist limited to one area",
     "put the cloud in a shoebox so it doesn't get on the carpet"
   ],
-  "examples": [
-    {
-      "work": "Godot",
-      "kind": "software",
-      "year": null,
-      "how": "Has a scene object that adds fog to a chosen region."
-    },
-    {
-      "work": "Unity",
-      "kind": "software",
-      "year": null,
-      "how": "Its high-definition pipeline lets creators place fog in bounded boxes."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "FogVolume, Godot Engine documentation",

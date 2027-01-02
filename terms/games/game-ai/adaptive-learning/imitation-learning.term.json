@@ -13,26 +13,7 @@
     "learn from watching people",
     "monkey see, monkey do, but for machines"
   ],
-  "examples": [
-    {
-      "work": "Forza Motorsport",
-      "kind": "game",
-      "year": 2023,
-      "how": "Its Drivatar learns to drive from the player's own driving."
-    },
-    {
-      "work": "Grandmaster level in StarCraft II using multi-agent reinforcement learning",
-      "kind": "paper",
-      "year": 2019,
-      "how": "AlphaStar first learned from human replays, then from playing itself."
-    },
-    {
-      "work": "A Reduction of Imitation Learning and Structured Prediction to No-Regret Online Learning",
-      "kind": "paper",
-      "year": 2011,
-      "how": "It introduces DAgger, which asks the expert for corrections."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "arxiv.org",

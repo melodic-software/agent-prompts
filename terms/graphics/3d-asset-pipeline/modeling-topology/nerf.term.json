@@ -13,20 +13,7 @@
     "neural network remembers place from photos",
     "i sell flats, ai that studied the pictures and shows me every corner"
   ],
-  "examples": [
-    {
-      "work": "NeRF: Representing Scenes as Neural Radiance Fields for View Synthesis",
-      "kind": "paper",
-      "year": 2020,
-      "how": "Introduced the method and showed new views of photographed scenes."
-    },
-    {
-      "work": "Nerfstudio",
-      "kind": "software",
-      "year": null,
-      "how": "Open-source toolkit for training such scenes from photos."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "NeRF: Representing Scenes as Neural Radiance Fields for View Synthesis",

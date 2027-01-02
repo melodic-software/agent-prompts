@@ -13,20 +13,7 @@
     "design system palette, equal lightness dials",
     "tailor here, ten thread colors for my website, none lighter than the others"
   ],
-  "examples": [
-    {
-      "work": "Google Chrome",
-      "kind": "software",
-      "year": null,
-      "how": "Understands colors written this way in web pages."
-    },
-    {
-      "work": "Tailwind CSS",
-      "kind": "software",
-      "year": null,
-      "how": "Defines its default color palette with it."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "CSS Color Module Level 4",

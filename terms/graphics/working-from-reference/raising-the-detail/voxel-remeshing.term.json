@@ -1,0 +1,25 @@
+{
+  "term": "Voxel remeshing",
+  "aka": ["voxel remesh"],
+  "meaning": "While sculpting, I stuck several overlapping shapes together or pulled the clay too far. I want it rebuilt as one joined skin with evenly sized faces.",
+  "definition": "Remeshing that converts a shape to voxels and generates a new, evenly divided surface.",
+  "phrases": [
+    "fuse overlapping digital clay pieces into one even skin",
+    "my sculpture has stretched faces after pulling out a horn",
+    "join head, arms and body balls into one clay figure",
+    "added horns to my sculpt and there is still a gap at the head",
+    "blender sculpting: i press ctrl r and the separate blobs melt together",
+    "i pulled the nose out long and now my brush leaves jagged bits there",
+    "merge sculpt blobs even small faces",
+    "squish all the play-doh balls together so that no cracks are left"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Blender Manual: Retopology",
+      "url": "https://docs.blender.org/manual/en/latest/modeling/meshes/retopology.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

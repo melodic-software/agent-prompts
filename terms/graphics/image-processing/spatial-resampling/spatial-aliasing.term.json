@@ -13,14 +13,7 @@
     "blocky edges too few pixels",
     "my lego slope has steps, and the slope in this picture has them too"
   ],
-  "examples": [
-    {
-      "work": "Quake",
-      "kind": "game",
-      "year": 1996,
-      "how": "Edges of walls and monsters show visible steps on low-resolution screens."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Image Texture, Physically Based Rendering",

@@ -1,0 +1,38 @@
+{
+  "term": "Save slot",
+  "aka": ["save file slot"],
+  "meaning": "One of several separate places where a game keeps a playthrough, so that a second one does not overwrite the first.",
+  "definition": "Separate storage position for one saved game, often one of a fixed number.",
+  "phrases": [
+    "keep two playthroughs without one overwriting the other",
+    "game has room for only three playthroughs, how do I add more",
+    "my sister started a new game and erased mine",
+    "want to try the evil ending and still keep my good character's game",
+    "pokemon only lets me have one adventure, other games give me three",
+    "it says one, two, three, and two of them are empty",
+    "several adventures stored side by side",
+    "like drawers, one for me and one for my brother, so nothing gets mixed up"
+  ],
+  "examples": [
+    {
+      "work": "Hollow Knight",
+      "kind": "game",
+      "year": 2017,
+      "how": "Four separate places each hold one playthrough."
+    }
+  ],
+  "sources": [
+    {
+      "title": "renpy.org",
+      "url": "https://www.renpy.org/doc/html/changelog.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "pixelcrushers.com",
+      "url": "https://www.pixelcrushers.com/dialogue_system/manual2x/html/class_pixel_crushers_1_1_save_system.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

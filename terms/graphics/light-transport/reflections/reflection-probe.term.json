@@ -13,26 +13,7 @@
     "saved surroundings picture for shiny objects",
     "hang a camera in the middle of the room, snap all sides, stick it on the teapot"
   ],
-  "examples": [
-    {
-      "work": "Half-Life 2",
-      "kind": "game",
-      "year": 2004,
-      "how": "Shiny surfaces show cubemaps recorded at points placed in the map."
-    },
-    {
-      "work": "Unity",
-      "kind": "software",
-      "year": null,
-      "how": "Offers it as a component that is placed in a scene."
-    },
-    {
-      "work": "Unreal Engine",
-      "kind": "software",
-      "year": null,
-      "how": "Has sphere and box versions, called reflection captures."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Unity Manual: Reflection Probe",

@@ -13,20 +13,7 @@
     "two rounds, stored light dots",
     "like paintball from the lamp, count the splats on the wall, more splats means brighter"
   ],
-  "examples": [
-    {
-      "work": "Realistic Image Synthesis Using Photon Mapping",
-      "kind": "book",
-      "year": 2001,
-      "how": "Henrik Wann Jensen's textbook on the method."
-    },
-    {
-      "work": "Global Illumination Using Photon Maps",
-      "kind": "paper",
-      "year": 1996,
-      "how": "Jensen presents the two-round method."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Stochastic Progressive Photon Mapping, Physically Based Rendering",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Photon mapping - Wikipedia",
+      "title": "Photon mapping",
       "url": "https://en.wikipedia.org/wiki/Photon_mapping",
       "kind": "reference",
       "checked": "2027-01-01"

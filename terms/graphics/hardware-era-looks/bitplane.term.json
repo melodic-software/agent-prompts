@@ -1,0 +1,31 @@
+{
+  "term": "Bitplane",
+  "aka": ["bit plane"],
+  "meaning": "Old computers stored a picture as stacked on-off layers; together, the layers decide the color of each dot.",
+  "definition": "Memory plane holding one bit of every pixel; stacked planes combine into color indices.",
+  "phrases": [
+    "how did the Amiga store its colors in memory",
+    "picture split into layers of ones and zeros",
+    "old graphics where each added layer doubles the colors",
+    "i am writing an amiga demo and need to set colours bit by bit",
+    "planar graphics on the atari st, what is each of those layers called",
+    "i turn off one memory layer and half the colours in the picture change",
+    "one bit per pixel stacked layer",
+    "like several stencils of yes and no dots laid over each other"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary of computer graphics",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_graphics",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The polygons of Another World: Amiga 500",
+      "url": "https://fabiensanglard.net/another_world_polygons_amiga500/index.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

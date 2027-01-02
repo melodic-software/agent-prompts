@@ -13,20 +13,7 @@
     "randomly kill weak rays, boost survivors",
     "send some couriers home by lottery and let the rest carry their parcels too"
   ],
-  "examples": [
-    {
-      "work": "Physically Based Rendering",
-      "kind": "book",
-      "year": 2004,
-      "how": "Uses it to end paths without bias."
-    },
-    {
-      "work": "Particle Transport and Image Synthesis",
-      "kind": "paper",
-      "year": 1990,
-      "how": "Brought the technique from particle physics to rendering."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Blender Manual: Sampling",

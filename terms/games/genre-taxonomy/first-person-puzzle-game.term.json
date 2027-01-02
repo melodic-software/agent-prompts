@@ -1,0 +1,57 @@
+{
+  "term": "First-person puzzle game",
+  "aka": ["first-person puzzler"],
+  "meaning": "I walk through test chambers or strange buildings, seeing through my own eyes, and think my way past each room with one unusual tool or rule.",
+  "definition": "Puzzle game in first-person 3D, usually spatial and built around one core mechanic.",
+  "phrases": [
+    "brain teasers in 3D rooms you walk around in, no shooting enemies",
+    "game where you make portals to get to the exit",
+    "like Portal, The Witness or The Talos Principle",
+    "walking around in 3d is lovely, but shooting makes me nervous, i'd rather think",
+    "superliminal, where a chess piece grows huge depending on how i look at it",
+    "i carry a cube to the button, the door opens, but then i can't get through",
+    "3d rooms, switches, lasers, no enemies",
+    "a lab rat that has to find the cheese, seen through the rat's eyes"
+  ],
+  "examples": [
+    {
+      "work": "Superliminal",
+      "kind": "game",
+      "year": 2019,
+      "how": "Objects change size depending on how the player looks at them."
+    },
+    {
+      "work": "The Witness",
+      "kind": "game",
+      "year": 2016,
+      "how": "Line puzzles cover an island that players explore freely."
+    },
+    {
+      "work": "The Talos Principle",
+      "kind": "game",
+      "year": 2014,
+      "how": "A robot redirects beams and blocks fields among ruins."
+    },
+    {
+      "work": "Portal",
+      "kind": "game",
+      "year": 2007,
+      "how": "A device links two surfaces so players can step through."
+    }
+  ],
+  "sources": [
+    {
+      "title": "gamedeveloper.com",
+      "url": "https://gamedeveloper.com/design/combining-the-unusual-with-the-familiar-the-recursive-dollhouse-post-mortem",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "derek-lieu.com",
+      "url": "https://www.derek-lieu.com/blog/2020/1/12/game-trailer-establishing-shots-dont-establish-much",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

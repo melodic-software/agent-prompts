@@ -1,0 +1,37 @@
+{
+  "term": "Draw order",
+  "aka": ["drawing order", "z-order"],
+  "meaning": "Decides which flat picture is painted first and which later, and so which one covers the other, such as an arm in front of or behind the body.",
+  "definition": "Sequence in which overlapping elements are painted; later ones cover earlier ones.",
+  "phrases": [
+    "arm appears behind the body when it should be in front",
+    "which picture ends up on top when two overlap",
+    "paper-doll character whose arms swap front and back while walking",
+    "hat sits under the hair, how do i get it above",
+    "powerpoint has bring to front and send to back, where is that in my game",
+    "i added the tree last and now it hides everybody",
+    "what covers what on screen",
+    "on my table the last playing card covers the others, who decides that for game pictures"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "docs.godotengine.org",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/3d/particles/properties.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Z-order",
+      "url": "https://en.wikipedia.org/wiki/Z-order",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "fabiensanglard.net",
+      "url": "https://fabiensanglard.net/sc_podcast/index.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

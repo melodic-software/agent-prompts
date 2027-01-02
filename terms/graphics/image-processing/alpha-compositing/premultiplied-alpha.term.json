@@ -13,20 +13,7 @@
     "colors stored already times opacity",
     "juice sold already mixed with water instead of syrup, but for picture colors"
   ],
-  "examples": [
-    {
-      "work": "Compositing Digital Images",
-      "kind": "paper",
-      "year": 1984,
-      "how": "Porter and Duff propose storing colors already multiplied by opacity."
-    },
-    {
-      "work": "OpenEXR",
-      "kind": "software",
-      "year": null,
-      "how": "Its images store colors already multiplied by opacity by convention."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "W3C: Portable Network Graphics (PNG) Specification",
@@ -41,7 +28,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Alpha compositing (Wikipedia)",
+      "title": "Alpha compositing",
       "url": "https://en.wikipedia.org/wiki/Alpha_compositing",
       "kind": "reference",
       "checked": "2027-01-01"

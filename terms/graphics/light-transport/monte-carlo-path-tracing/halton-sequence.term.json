@@ -13,20 +13,7 @@
     "even dot pattern from prime numbers",
     "i plant seeds one by one and the field must look evenly filled whenever i stop"
   ],
-  "examples": [
-    {
-      "work": "Physically Based Rendering",
-      "kind": "book",
-      "year": 2004,
-      "how": "Explains it as a way to choose samples in a renderer."
-    },
-    {
-      "work": "Unreal Engine",
-      "kind": "software",
-      "year": null,
-      "how": "Shifts the camera by tiny Halton steps for temporal anti-aliasing."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Halton Sampler, Physically Based Rendering",

@@ -13,26 +13,7 @@
     "named verb instead of fixed key",
     "stage manager: i call lights off, no matter which switch does it, but for games"
   ],
-  "examples": [
-    {
-      "work": "Godot",
-      "kind": "software",
-      "year": null,
-      "how": "The project settings hold a map of named actions and their keys."
-    },
-    {
-      "work": "Unity",
-      "kind": "software",
-      "year": null,
-      "how": "The Input System package lets developers define named actions with bindings."
-    },
-    {
-      "work": "Unreal Engine",
-      "kind": "software",
-      "year": null,
-      "how": "Developers create assets for player deeds and map keys to them."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Enhanced Input in Unreal Engine",

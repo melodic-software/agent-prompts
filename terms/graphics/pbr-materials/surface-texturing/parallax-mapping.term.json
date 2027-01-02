@@ -15,27 +15,15 @@
   ],
   "examples": [
     {
-      "work": "The Elder Scrolls IV: Oblivion",
-      "kind": "game",
-      "year": 2006,
-      "how": "Some stone walls and floors seem to have depth."
-    },
-    {
       "work": "F.E.A.R.",
       "kind": "game",
       "year": 2005,
       "how": "Bullet holes in walls seem to have depth."
-    },
-    {
-      "work": "Detailed Shape Representation with Parallax Mapping",
-      "kind": "paper",
-      "year": 2001,
-      "how": "Introduces the technique."
     }
   ],
   "sources": [
     {
-      "title": "Parallax mapping (Wikipedia)",
+      "title": "Parallax mapping",
       "url": "https://en.wikipedia.org/wiki/Parallax_mapping",
       "kind": "reference",
       "checked": "2027-01-01"

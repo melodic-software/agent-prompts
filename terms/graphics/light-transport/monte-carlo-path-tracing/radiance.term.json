@@ -13,20 +13,7 @@
     "light per area per angle",
     "how much flows through one thin straw pointed in one direction, but with light"
   ],
-  "examples": [
-    {
-      "work": "Physically Based Rendering",
-      "kind": "book",
-      "year": 2004,
-      "how": "The textbook treats it as the central quantity of rendering."
-    },
-    {
-      "work": "Radiance",
-      "kind": "software",
-      "year": null,
-      "how": "A lighting simulation suite for buildings, named after the quantity."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Radiometry - Physically Based Rendering, 4th edition",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Radiance - Wikipedia",
+      "title": "Radiance",
       "url": "https://en.wikipedia.org/wiki/Radiance",
       "kind": "reference",
       "checked": "2027-01-01"

@@ -13,20 +13,7 @@
     "one number mixes walk and run",
     "light technician wants a dimmer for legs, low is strolling, high is sprinting"
   ],
-  "examples": [
-    {
-      "work": "Godot",
-      "kind": "software",
-      "year": null,
-      "how": "Its animation tree has a node that mixes clips along one axis."
-    },
-    {
-      "work": "Unreal Engine",
-      "kind": "software",
-      "year": null,
-      "how": "Its animation editor offers blend spaces with a single axis."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Blend Spaces in Unreal Engine",

@@ -1,0 +1,44 @@
+{
+  "term": "UV unwrapping",
+  "aka": ["UV unwrap", "unwrapping"],
+  "meaning": "I want to cut a 3D model open along lines and lay its skin out flat, like an unfolded cardboard box, so that I can paint a picture for it.",
+  "definition": "Cutting a mesh along seams and flattening it into a 2D layout of UV coordinates.",
+  "phrases": [
+    "lay my 3D character flat so I can paint its skin",
+    "like unfolding a cardboard box, but for a 3D model",
+    "why do game skin files look like a flattened body",
+    "i want to draw clothes on my model but there is nowhere to paint",
+    "minecraft skin editors show the body folded open, can my model do that",
+    "i marked red lines on my cube and it opened into a cross",
+    "cut open model flatten for painting",
+    "peel an orange in one go and press it flat, but a 3d figure"
+  ],
+  "examples": [
+    {
+      "work": "Blender",
+      "kind": "software",
+      "year": null,
+      "how": "Flattens models along marked cuts with an unwrap command"
+    }
+  ],
+  "sources": [
+    {
+      "title": "unity.com",
+      "url": "https://unity.com/glossary/uv-unwrapping-texture-baking",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "learn.foundry.com",
+      "url": "https://learn.foundry.com/nuke/17.1/content/comp_environment/modelbuilder/uv_unwrapping.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "UV unwrapping",
+      "url": "https://en.wikipedia.org/wiki/UV_unwrapping",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

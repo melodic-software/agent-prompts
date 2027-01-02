@@ -1,0 +1,50 @@
+{
+  "term": "UI designer",
+  "aka": ["user interface designer"],
+  "meaning": "The person who designs how a game's menus, buttons, icons and health bars look and are arranged on the screen, so that they are readable and match its style.",
+  "definition": "Designer of on-screen interface elements: menus, icons, text, bars and layout.",
+  "phrases": [
+    "who draws the menus, icons and health bars in a game",
+    "our menus look ugly and do not match the game's style",
+    "the bold red and black menus in Persona 5",
+    "nobody can read the ammo count on our screen and the icons all look alike",
+    "who designed the green wrist computer screen in fallout",
+    "i arrange hearts, maps and buttons around the edge of the picture",
+    "looks of buttons and game menus",
+    "somebody draws the dashboard of a car, who does that for games"
+  ],
+  "examples": [
+    {
+      "work": "Dead Space",
+      "kind": "game",
+      "year": 2008,
+      "how": "Shows health on the hero's suit instead of in a corner."
+    },
+    {
+      "work": "Persona 5",
+      "kind": "game",
+      "year": 2016,
+      "how": "Its bold, animated menus are widely praised for their style."
+    }
+  ],
+  "sources": [
+    {
+      "title": "publications.lib.chalmers.se",
+      "url": "https://publications.lib.chalmers.se/records/fulltext/111921.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "gamedeveloper.com",
+      "url": "https://gamedeveloper.com/design/book-excerpt-keeping-the-player-at-the-heart-of-the-story",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "intogames.org",
+      "url": "https://intogames.org/careers/role/ui-designer",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

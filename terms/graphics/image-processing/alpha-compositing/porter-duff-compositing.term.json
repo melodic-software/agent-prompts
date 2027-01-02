@@ -13,26 +13,7 @@
     "complete set of cut-out merging modes",
     "venn diagrams from math class, but with soft-edged pictures instead of sets"
   ],
-  "examples": [
-    {
-      "work": "Compositing Digital Images",
-      "kind": "paper",
-      "year": 1984,
-      "how": "The paper by Porter and Duff that defined the system."
-    },
-    {
-      "work": "Android",
-      "kind": "software",
-      "year": null,
-      "how": "Its graphics library names a class after the two authors."
-    },
-    {
-      "work": "HTML Canvas",
-      "kind": "software",
-      "year": null,
-      "how": "Its globalCompositeOperation setting offers these rules by name."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Compositing and Blending Level 1",

@@ -13,20 +13,7 @@
     "read only settings block for shaders",
     "the order board in a kitchen: every cook reads it, nobody may scribble on it"
   ],
-  "examples": [
-    {
-      "work": "WebGPU",
-      "kind": "standard",
-      "year": 2021,
-      "how": "Shaders read shared settings through this kind of buffer."
-    },
-    {
-      "work": "Vulkan",
-      "kind": "standard",
-      "year": 2016,
-      "how": "Offers it as one of the basic resources for shaders."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "The OpenGL Shading Language 4.60 Specification",

@@ -13,14 +13,7 @@
     "group triangles into box tree beforehand",
     "before the post can deliver quickly, somebody has to sort the letters into bags and sacks"
   ],
-  "examples": [
-    {
-      "work": "Fast BVH Construction on GPUs",
-      "kind": "paper",
-      "year": 2009,
-      "how": "Researchers show how to build the tree in parallel."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Physically Based Rendering: Bounding Volume Hierarchies",

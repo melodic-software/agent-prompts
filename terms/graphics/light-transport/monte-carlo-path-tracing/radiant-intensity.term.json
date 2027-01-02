@@ -13,14 +13,7 @@
     "watts per cone one direction",
     "not how much water the hose gives but how hard it shoots that way, for invisible light"
   ],
-  "examples": [
-    {
-      "work": "Infrared LED",
-      "kind": "device",
-      "year": null,
-      "how": "Data sheets state the power per steradian along the axis."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Light Sampling - Physically Based Rendering, 4th edition",

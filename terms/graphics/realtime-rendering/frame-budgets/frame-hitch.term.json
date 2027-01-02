@@ -13,20 +13,7 @@
     "brief freeze loading shader compile spike",
     "my game has hiccups whenever something new comes along"
   ],
-  "examples": [
-    {
-      "work": "Star Wars Jedi: Survivor",
-      "kind": "game",
-      "year": 2023,
-      "how": "The PC version was criticized for brief freezes at launch."
-    },
-    {
-      "work": "Elden Ring",
-      "kind": "game",
-      "year": 2022,
-      "how": "The PC version was known for brief freezes at launch."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Ubershaders: A Ridiculous Solution to an Impossible Problem",
@@ -41,7 +28,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Wikipedia: Micro stuttering",
+      "title": "Micro stuttering",
       "url": "https://en.wikipedia.org/wiki/Micro_stuttering",
       "kind": "reference",
       "checked": "2027-01-01"

@@ -13,20 +13,7 @@
     "shader input slots declared list",
     "like the socket plan of a house, drawn before anybody plugs in a lamp"
   ],
-  "examples": [
-    {
-      "work": "Vulkan",
-      "kind": "standard",
-      "year": 2016,
-      "how": "Every pipeline is created with such an object."
-    },
-    {
-      "work": "Direct3D 12",
-      "kind": "standard",
-      "year": 2015,
-      "how": "Has the same concept under the name root signature."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Vulkan Specification: Resource Descriptors",

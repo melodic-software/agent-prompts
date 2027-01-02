@@ -1,0 +1,44 @@
+{
+  "term": "Force feedback wheel",
+  "aka": ["FFB wheel", "force feedback steering wheel"],
+  "meaning": "A steering wheel for racing games with a motor inside, so it pulls, jerks and gets heavy like in a real car.",
+  "definition": "Racing wheel whose motor applies force feedback based on the simulated car.",
+  "phrases": [
+    "which steering wheel for racing games pulls back like a real car",
+    "want to feel the tires slip through my hands at home",
+    "desk steering wheel that turns by itself when the car slides",
+    "want to practise drifting at home on something that tugs like my real car",
+    "friend's logitech that yanks at your arms in gran turismo",
+    "my cheap one just springs back to the middle, i want the one that fights",
+    "racing wheel with motor inside",
+    "is there power steering for the playstation, one that pulls back"
+  ],
+  "examples": [
+    {
+      "work": "Logitech G29",
+      "kind": "device",
+      "year": null,
+      "how": "Uses geared motors to turn and resist the steering wheel."
+    }
+  ],
+  "sources": [
+    {
+      "title": "1. Trouble with the game?",
+      "url": "https://www.beamng.com/posts/1092402",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "kom.tu-darmstadt.de",
+      "url": "https://www.kom.tu-darmstadt.de/papers/HGG+11-4.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Racing wheel",
+      "url": "https://en.wikipedia.org/wiki/Racing_wheel",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

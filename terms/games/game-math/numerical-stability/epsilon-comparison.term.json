@@ -13,20 +13,7 @@
     "nearly same decimals count as same",
     "cashier, when the till is off by a hair, may i call it correct"
   ],
-  "examples": [
-    {
-      "work": "NumPy",
-      "kind": "software",
-      "year": null,
-      "how": "Has functions that test whether values are close."
-    },
-    {
-      "work": "Unity",
-      "kind": "software",
-      "year": null,
-      "how": "Offers a ready-made function for approximate equality."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "PEP 485 - A Function for testing approximate equality",

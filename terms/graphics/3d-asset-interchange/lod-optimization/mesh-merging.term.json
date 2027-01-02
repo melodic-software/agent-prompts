@@ -1,0 +1,31 @@
+{
+  "term": "Mesh merging",
+  "aka": ["mesh combining"],
+  "meaning": "Many separate 3D objects, such as the bricks and beams of a house, are joined into one single object so that the computer draws them in one go.",
+  "definition": "Joining of separate meshes into one mesh, usually to reduce draw calls.",
+  "phrases": [
+    "hundreds of small static props slow my game down, can I join them",
+    "turn all the parts of a building into one object",
+    "scene has few triangles but still runs slowly with many pieces",
+    "five hundred planks each cost a draw call, and they never move anyway",
+    "pressed ctrl j in blender and my chair legs and seat became one",
+    "i click one brick and now the entire wall gets selected",
+    "glue static pieces together for speed",
+    "gluing all the lego of the house so i can carry it at once, in 3d"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary term",
+      "url": "https://unity.com/glossary/mesh-merging",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mesh merge tool#",
+      "url": "https://docs.isaacsim.omniverse.nvidia.com/6.3.0/robot_setup/ext_isaacsim_util_merge_mesh.html",
+      "kind": "official",
+      "checked": "2027-01-02"
+    }
+  ]
+}

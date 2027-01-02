@@ -1,0 +1,56 @@
+{
+  "term": "Unsharp masking",
+  "aka": ["Unsharp mask", "USM"],
+  "meaning": "Make a photo look crisper by comparing it with a blurred copy of itself and boosting the difference along edges.",
+  "definition": "Sharpening that adds back the difference between an image and its blurred copy.",
+  "phrases": [
+    "make a slightly soft photo crisper with amount, radius and threshold",
+    "why does the tool that makes photos crisp have a blurry name",
+    "crisp up a picture before printing without making it grainy",
+    "scanned slide is a bit mushy, want clear edges but no extra grain",
+    "darkroom trick, negative sandwiched with a blurry copy to get a clearer print",
+    "took the fuzzy copy away from my photo and suddenly every hair stood out",
+    "subtract blur boost edges",
+    "the button for clear pictures says not sharp, is that a translation mistake"
+  ],
+  "examples": [
+    {
+      "work": "Adobe Photoshop",
+      "kind": "software",
+      "year": null,
+      "how": "A classic filter with sliders for amount, radius and threshold."
+    },
+    {
+      "work": "GIMP",
+      "kind": "software",
+      "year": null,
+      "how": "Its sharpening filter carries this name in brackets."
+    }
+  ],
+  "sources": [
+    {
+      "title": "adobe.com",
+      "url": "https://www.adobe.com/creativecloud/photography/discover/unsharp-masking.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "rawpedia.pixls.us",
+      "url": "https://rawpedia.pixls.us/sharpening/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "borisfx.com",
+      "url": "https://borisfx.com/blog/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Unsharp masking",
+      "url": "https://en.wikipedia.org/wiki/Unsharp_masking",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

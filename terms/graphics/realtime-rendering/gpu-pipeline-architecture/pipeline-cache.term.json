@@ -13,20 +13,7 @@
     "keep finished gpu programs between launches",
     "cook once, freeze the portions and only warm them up next time"
   ],
-  "examples": [
-    {
-      "work": "Vulkan",
-      "kind": "standard",
-      "year": 2016,
-      "how": "Defines an object that stores and reuses compiled pipelines."
-    },
-    {
-      "work": "Steam",
-      "kind": "software",
-      "year": null,
-      "how": "Can download ready-made graphics pipelines for some games before they start."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Pipelines (Vulkan Specification)",

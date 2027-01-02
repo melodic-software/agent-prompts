@@ -13,20 +13,7 @@
     "graphics memory meter while gaming",
     "how do i see if the picture card's tummy is full"
   ],
-  "examples": [
-    {
-      "work": "Resident Evil 2",
-      "kind": "game",
-      "year": 2019,
-      "how": "The graphics menu estimates the memory needed for the chosen quality."
-    },
-    {
-      "work": "Windows Task Manager",
-      "kind": "software",
-      "year": null,
-      "how": "Shows how much graphics memory is in use."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "DXGI_QUERY_VIDEO_MEMORY_INFO (Microsoft Learn)",

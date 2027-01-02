@@ -1,0 +1,81 @@
+{
+  "term": "Voice command",
+  "aka": ["speech command", "spoken command"],
+  "meaning": "You say a word or short order into the microphone, and the game does it, without a button.",
+  "definition": "Spoken word or phrase that speech recognition maps to a game or device command.",
+  "phrases": [
+    "order my soldiers around by talking into the microphone",
+    "cast a spell by saying its name out loud",
+    "let players who cannot hold a controller say what to do",
+    "my hands are busy with the wheel, i want to tell the game to reload",
+    "hey you, pikachu on the nintendo 64, where i talked to him",
+    "i say open door, and the door opens",
+    "speak orders instead of pressing",
+    "grandpa wants to shout at the game and have it obey for once"
+  ],
+  "examples": [
+    {
+      "work": "Mage Arena",
+      "kind": "game",
+      "year": 2025,
+      "how": "Players cast spells by saying their names aloud."
+    },
+    {
+      "work": "Phasmophobia",
+      "kind": "game",
+      "year": 2020,
+      "how": "The ghost can react to spoken questions and phrases."
+    },
+    {
+      "work": "Tom Clancy's EndWar",
+      "kind": "game",
+      "year": 2008,
+      "how": "Players direct whole units by speaking orders."
+    },
+    {
+      "work": "Hey You, Pikachu!",
+      "kind": "game",
+      "year": 1998,
+      "how": "Players talk to Pikachu through a microphone."
+    }
+  ],
+  "sources": [
+    {
+      "title": "developers.meta.com",
+      "url": "https://developers.meta.com/vr/design/accessibility",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "minerva-access.unimelb.edu.au",
+      "url": "https://minerva-access.unimelb.edu.au/server/api/core/bitstreams/ec0a989c-f586-5d01-b847-8f10fbd3cde8/content",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "www.cs.usfca.edu",
+      "url": "https://www.cs.usfca.edu/~byuksel/affectivecomputing/2018_examples/chai.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Voice Interactive Games",
+      "url": "https://digitalscholarship.unlv.edu/compsci_fac_articles/271",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Voice command",
+      "url": "https://en.wikipedia.org/wiki/Voice_command",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Sponsored By",
+      "url": "https://gamedeveloper.com/design/speech-recognition-and-storytelling-in-plan-be",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

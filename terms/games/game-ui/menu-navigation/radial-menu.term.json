@@ -1,0 +1,63 @@
+{
+  "term": "Radial menu",
+  "aka": ["Pie menu", "Command wheel", "Selection wheel", "Wheel menu"],
+  "meaning": "Hold a button and the choices appear in a circle around the center; you push the stick toward the one you want.",
+  "definition": "Menu arranging options in a circle, each selected by pointing in its direction.",
+  "phrases": [
+    "choices arranged in a circle instead of a list",
+    "fast way to pick one of eight actions with a controller stick",
+    "the ring of item icons around the hero in Secret of Mana",
+    "scrolling through a long list with a thumbstick takes forever",
+    "mass effect, the answers arranged around a ring when you talk",
+    "a round thing opens, i push up left and let go, done",
+    "pie shaped choice ring controller",
+    "a cake cut in slices, and each slice is a command"
+  ],
+  "examples": [
+    {
+      "work": "Grand Theft Auto V",
+      "kind": "game",
+      "year": 2013,
+      "how": "Weapons are chosen from a circle with the stick."
+    },
+    {
+      "work": "Mass Effect",
+      "kind": "game",
+      "year": 2007,
+      "how": "Answers in conversations are arranged around a circle."
+    },
+    {
+      "work": "The Sims",
+      "kind": "game",
+      "year": 2000,
+      "how": "Clicking an object shows possible actions in a circle."
+    },
+    {
+      "work": "Secret of Mana",
+      "kind": "game",
+      "year": 1993,
+      "how": "Items and spells appear in a ring around the hero."
+    }
+  ],
+  "sources": [
+    {
+      "title": "radial menus",
+      "url": "https://partner.steamgames.com/doc/features/steam_controller/radial_menus?l=dutch",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Pie menu",
+      "url": "https://en.wikipedia.org/wiki/Pie_menu",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "wiki.eveuniversity.org",
+      "url": "https://wiki.eveuniversity.org/Combat_Primer_for_Complete_Beginners",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

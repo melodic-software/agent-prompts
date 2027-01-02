@@ -1,0 +1,25 @@
+{
+  "term": "Texture baking",
+  "aka": ["map baking"],
+  "meaning": "I have a very detailed model and a light version of it. I want the detail, shadows or lighting calculated once and saved as images for the light one.",
+  "definition": "Precomputation of surface detail, shading or lighting into textures that a model reuses at render time.",
+  "phrases": [
+    "copy detail from my heavy sculpture onto a simple model as images",
+    "save calculated shadows into a picture so my game runs faster",
+    "how do game characters look detailed with so few faces",
+    "my sculpture has millions of faces, the game chokes, how do i keep the look",
+    "mirror's edge has lovely soft shadows that were worked out beforehand",
+    "i pressed a button and my fancy model's bumps appeared on the plain one",
+    "transfer bumps detailed to simple model",
+    "can you print the statue's wrinkles onto a cheap cardboard copy, in the computer"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "unity.com",
+      "url": "https://unity.com/glossary/uv-unwrapping-texture-baking",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

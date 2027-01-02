@@ -13,20 +13,7 @@
     "squishy object goes back to original",
     "tell the computer how the sleeve looks when nobody is wearing it"
   ],
-  "examples": [
-    {
-      "work": "Meshless Deformations Based on Shape Matching",
-      "kind": "paper",
-      "year": 2005,
-      "how": "Pulls points back toward the object's original form."
-    },
-    {
-      "work": "Blender",
-      "kind": "software",
-      "year": null,
-      "how": "Lets artists choose what form simulated cloth returns to."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Cloth: Shape - Blender Manual",

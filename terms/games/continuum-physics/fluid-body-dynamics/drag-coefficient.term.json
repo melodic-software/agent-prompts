@@ -1,0 +1,37 @@
+{
+  "term": "Drag coefficient",
+  "aka": ["C_D"],
+  "meaning": "One number for how badly a shape slips through the air, whatever its size or speed: low for a teardrop, high for a flat plate or parachute.",
+  "definition": "Dimensionless measure of a shape's drag, normalized by fluid density, speed squared and reference area.",
+  "phrases": [
+    "number that says how streamlined a car is",
+    "which value makes a parachute fall slower than a dart",
+    "compare air resistance of two shapes of the same size",
+    "i need one value per vehicle for how slippery its body is in my racing game",
+    "mercedes eqs brochure brags about 0.20, what does that figure mean",
+    "i drop a flat sheet and a crumpled one and want a value for each",
+    "slippery shape value for cars",
+    "does the pointy bike helmet get a better wind score than the round one"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "www1.grc.nasa.gov",
+      "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/drop-simulator/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Drag coefficient",
+      "url": "https://en.wikipedia.org/wiki/Drag_coefficient",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "simscale.com",
+      "url": "https://www.simscale.com/docs/simwiki/lift-drag-pitch/what-is-drag-coefficient/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

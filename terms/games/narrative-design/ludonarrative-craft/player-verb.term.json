@@ -1,0 +1,44 @@
+{
+  "term": "Player verb",
+  "aka": ["verb", "game verb"],
+  "meaning": "The basic things you can do in a game, each said in one word: run, jump, grab, shoot, talk.",
+  "definition": "Action the player can perform, named as a verb, such as jump, push or talk.",
+  "phrases": [
+    "list everything the character can do as simple action words",
+    "what can I actually do in this game besides shoot",
+    "honk, grab, run: a goose with just a few actions",
+    "i have a hero and a world but which single action is my game about",
+    "mario is all about jump, what do you call that one word",
+    "i push this button and he hops, the other button and he hits",
+    "one word basic game action",
+    "doing words from english class, climb, hide, throw, how do game makers use them"
+  ],
+  "examples": [
+    {
+      "work": "The Secret of Monkey Island",
+      "kind": "game",
+      "year": 1990,
+      "how": "The screen lists actions such as open, push and talk to."
+    },
+    {
+      "work": "Super Mario Bros.",
+      "kind": "game",
+      "year": 1985,
+      "how": "Running and jumping cover almost everything the player does."
+    }
+  ],
+  "sources": [
+    {
+      "title": "dev.epicgames.com",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/designer-01-project-setup-and-level-blockout-in-unreal-engine",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "derek-lieu.com",
+      "url": "https://www.derek-lieu.com/blog/2023/7/16/how-to-decide-what-to-show-in-a-game-trailer-and-in-what-order-to-put-it",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

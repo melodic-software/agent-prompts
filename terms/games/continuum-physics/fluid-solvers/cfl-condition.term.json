@@ -13,17 +13,10 @@
     "largest safe step for box size",
     "weather man says wind must not hop over a whole square in one tick"
   ],
-  "examples": [
-    {
-      "work": "Blender",
-      "kind": "software",
-      "year": null,
-      "how": "Fluid settings limit the time step through a CFL number."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "CFL condition (Wikipedia)",
+      "title": "CFL condition",
       "url": "https://en.wikipedia.org/wiki/CFL_condition",
       "kind": "reference",
       "checked": "2027-01-01"

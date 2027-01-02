@@ -13,26 +13,7 @@
     "free lab gloss data paints cloth",
     "free archive for a librarian where each drawer holds how one real paint shines"
   ],
-  "examples": [
-    {
-      "work": "Physically-Based Shading at Disney",
-      "kind": "paper",
-      "year": 2012,
-      "how": "Examines the whole collection to design a new reflection formula."
-    },
-    {
-      "work": "A Data-Driven Reflectance Model",
-      "kind": "paper",
-      "year": 2003,
-      "how": "Introduces the recordings and builds a model from them."
-    },
-    {
-      "work": "BRDF Explorer",
-      "kind": "software",
-      "year": null,
-      "how": "Opens the recordings and plots them beside formulas."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Physically Based Rendering: Reflection Models, Further Reading",

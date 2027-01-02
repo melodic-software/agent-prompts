@@ -1,0 +1,44 @@
+{
+  "term": "Asynchronous timewarp",
+  "aka": ["ATW", "async timewarp"],
+  "meaning": "Just before the picture is shown, the headset nudges the last finished one to match my newest head turn, even if the game is late.",
+  "definition": "Reprojection on a separate thread that warps the latest frame to the newest head rotation before scan-out.",
+  "phrases": [
+    "world stays steady when I turn my head although the game stutters",
+    "fix the lag between turning my head and the picture following",
+    "black edges slide in when a headset app freezes and I look around",
+    "game hangs for a moment but i can still look around without the picture sticking to my face",
+    "gear vr trick john carmack pushed, old image is re-aimed right before showing",
+    "loading freezes everything, yet the frozen room remains in place when i look left",
+    "separate thread re-aims old frame",
+    "the painter is late, so somebody swings his last painting to where i look"
+  ],
+  "examples": [
+    {
+      "work": "Oculus Rift",
+      "kind": "device",
+      "year": null,
+      "how": "Its system software corrects each frame for the latest head rotation."
+    }
+  ],
+  "sources": [
+    {
+      "title": "mobile timewarp overview",
+      "url": "https://developers.meta.com/vr/documentation/native/android/mobile-timewarp-overview/",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Predictability-Aware Motion Prediction for Edge XR via High-Order Error-State Kalman Filtering",
+      "url": "https://arxiv.org/pdf/2507.13179",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Asynchronous Timewarp",
+      "url": "https://en.wikipedia.org/wiki/Asynchronous_Timewarp",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -13,14 +13,7 @@
     "stretch frame but keep corners",
     "picture framers keep four corners and make the strips longer, how does software do it"
   ],
-  "examples": [
-    {
-      "work": "Android",
-      "kind": "software",
-      "year": null,
-      "how": "Apps can use stretchable bitmap backgrounds for buttons and bubbles."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "NinePatchRect - Godot Engine documentation",

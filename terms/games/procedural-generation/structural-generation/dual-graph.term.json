@@ -1,0 +1,31 @@
+{
+  "term": "Dual graph",
+  "aka": [],
+  "meaning": "Put a dot in every region of a map and draw a line between two dots wherever their regions share a border.",
+  "definition": "Graph with a vertex for each face of a planar graph and an edge across each shared edge.",
+  "phrases": [
+    "turn map regions into dots linked wherever they touch",
+    "I need to know which regions of my generated map are neighbors",
+    "network of points and lines behind a map divided into cells",
+    "i colored my countries and need to know which ones touch each other",
+    "red blob games page where map polygons also have dots joined across their borders",
+    "i draw a star in every country and connect the stars of neighbors",
+    "points for regions, lines for borders",
+    "swap areas and dots, like the map turned inside out"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Dual graph",
+      "url": "https://en.wikipedia.org/wiki/Dual_graph",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "redblobgames.com",
+      "url": "https://www.redblobgames.com/blog/2025-05-08-mapgen4-trade-routes/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

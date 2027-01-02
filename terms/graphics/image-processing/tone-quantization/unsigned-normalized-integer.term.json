@@ -13,20 +13,7 @@
     "byte read as zero to one",
     "a measuring cup with 255 lines, never below empty, never over the rim"
   ],
-  "examples": [
-    {
-      "work": "Vulkan",
-      "kind": "standard",
-      "year": 2016,
-      "how": "Many image formats carry the short form in their names."
-    },
-    {
-      "work": "Direct3D",
-      "kind": "software",
-      "year": null,
-      "how": "Common color formats carry the short form in their names."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Data Conversion Rules (Direct3D)",

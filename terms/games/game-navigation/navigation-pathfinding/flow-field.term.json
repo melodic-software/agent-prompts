@@ -13,20 +13,7 @@
     "direction arrows per tile for crowds",
     "leaves in a stream, the water tells each one where to go, but with soldiers"
   ],
-  "examples": [
-    {
-      "work": "Planetary Annihilation",
-      "kind": "game",
-      "year": 2014,
-      "how": "Large groups of units stream across the planets toward their goals."
-    },
-    {
-      "work": "Supreme Commander 2",
-      "kind": "game",
-      "year": 2010,
-      "how": "Large armies flow around obstacles and through each other."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Crowd Pathfinding and Steering Using Flow Field Tiles (Game AI Pro)",

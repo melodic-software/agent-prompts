@@ -13,20 +13,7 @@
     "motion stored as difference only",
     "cook's question: can i sprinkle a bit of shivering over any walk, same as salt"
   ],
-  "examples": [
-    {
-      "work": "Unity",
-      "kind": "software",
-      "year": null,
-      "how": "Animation layers can add their movement to the layers below."
-    },
-    {
-      "work": "Unreal Engine",
-      "kind": "software",
-      "year": null,
-      "how": "Clips can be marked as additive and applied over a base pose."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Aim Offset in Unreal Engine",

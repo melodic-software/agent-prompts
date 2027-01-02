@@ -1,0 +1,37 @@
+{
+  "term": "Color rendering index",
+  "aka": ["CRI"],
+  "meaning": "Number up to 100 on a lamp that tells how natural things look under it compared with daylight or a classic bulb.",
+  "definition": "Score of how faithfully a light source renders object colors compared with a reference illuminant.",
+  "phrases": [
+    "number on a bulb that says how natural things look",
+    "skin looks sickly under my cheap LED lamp",
+    "which lamps show clothes in their true colors",
+    "the paint i picked looks wrong at home under my new bulbs",
+    "the ra number printed on the philips lamp box, what is it",
+    "i read ninety plus on a light package and strawberries look redder under it",
+    "lamp colour accuracy score out of 100",
+    "as a baker i want my bread to not look grey under the shop lights"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Color Rendering Index | What CRI Means in Film Lighting | FilmDaft",
+      "url": "https://filmdaft.com/what-is-color-rendering-index-cri-film-lighting-definition-guide/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is Color Rendering Index — Light & Color in Film & Photo",
+      "url": "https://www.studiobinder.com/blog/what-is-color-rendering-index/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "RawPedia - Color Management addon",
+      "url": "https://rawpedia.pixls.us/color_management_addon/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -13,20 +13,7 @@
     "spin profile into round object",
     "i turn table legs from wood, can i do that on a computer with one profile"
   ],
-  "examples": [
-    {
-      "work": "Blender",
-      "kind": "software",
-      "year": null,
-      "how": "Its Spin tool turns an outline around a point into a round form."
-    },
-    {
-      "work": "OpenSCAD",
-      "kind": "software",
-      "year": null,
-      "how": "Spins a flat outline around an axis to make a solid."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Attribute Transfer geometry node",

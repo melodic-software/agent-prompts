@@ -1,0 +1,31 @@
+{
+  "term": "Object picking",
+  "aka": ["entity picking", "mouse picking"],
+  "meaning": "I click on something in a three-dimensional scene, and the program must work out which thing is under my cursor and select it.",
+  "definition": "Determining which scene object lies under the cursor, typically by raycast or ID buffer.",
+  "phrases": [
+    "how does the game know which character I clicked on",
+    "click a thing in the 3D view to select it",
+    "clicking selects the wall behind instead of the chair in front",
+    "i tap a soldier in my 3d game and nothing happens, how does the tap find him",
+    "how blender finds the exact cup i clicked among all the dishes",
+    "i click the vase and the vase gets an orange edge, not the table behind it",
+    "find what is under cursor 3d",
+    "like a fishing line through the screen that hooks the first thing it hits"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "docs.godotengine.org",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/inputs/inputevent.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mouse Picking with Ray Casting",
+      "url": "https://antongerdelan.net/opengl/raycasting.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "term": "Game composer",
+  "aka": ["composer"],
+  "meaning": "The person who writes the music for a game, often in pieces that can repeat or change with what the player is doing.",
+  "definition": "Composer of original game music, written to loop, layer and transition adaptively.",
+  "phrases": [
+    "who wrote the soundtrack I hear while exploring this world",
+    "we need original music that gets tense when enemies appear",
+    "orchestra concert of game music, who is the person who wrote it",
+    "our boss fight is silent and needs a tune that grows wilder as the enemy weakens",
+    "what koji kondo did for mario and zelda",
+    "i write a melody that can loop for an hour without getting annoying",
+    "writes background tunes for games",
+    "mozart, only his songs play while you are fighting dragons"
+  ],
+  "examples": [
+    {
+      "work": "A Composer's Guide to Game Music",
+      "kind": "book",
+      "year": 2014,
+      "how": "Winifred Phillips explains the work from her own experience."
+    },
+    {
+      "work": "The Last of Us",
+      "kind": "game",
+      "year": 2013,
+      "how": "Gustavo Santaolalla wrote its sparse, guitar-led music."
+    },
+    {
+      "work": "Journey",
+      "kind": "game",
+      "year": 2012,
+      "how": "Austin Wintory wrote music that follows the traveler's progress."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Video game music",
+      "url": "https://en.wikipedia.org/wiki/Video_game_music",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "gamedeveloper.com",
+      "url": "https://www.gamedeveloper.com/audio/the-game-show-interview-what-game-music-means-to-gamers",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "winifredphillips.wpcomstaging.com",
+      "url": "https://winifredphillips.wpcomstaging.com/2015/09/17/power-to-the-players-music-for-user-created-levels/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

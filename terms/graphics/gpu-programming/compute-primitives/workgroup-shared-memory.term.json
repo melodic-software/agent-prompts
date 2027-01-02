@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Vulkan",
-      "kind": "standard",
-      "year": 2016,
-      "how": "Compute shaders can declare variables that a whole workgroup shares."
-    },
-    {
       "work": "CUDA",
       "kind": "software",
       "year": null,
@@ -31,12 +25,6 @@
     {
       "title": "HLSL: Variable Syntax",
       "url": "https://learn.microsoft.com/en-us/windows/win32/direct3dhlsl/dx-graphics-hlsl-variable-syntax",
-      "kind": "official",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "DirectX specifications: D3D12 work graphs",
-      "url": "https://microsoft.github.io/DirectX-Specs/d3d/WorkGraphs.html",
       "kind": "official",
       "checked": "2027-01-01"
     },

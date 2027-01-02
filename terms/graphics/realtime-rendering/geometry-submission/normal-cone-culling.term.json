@@ -13,25 +13,12 @@
     "reject backfacing triangle patch at once",
     "if the whole choir has its back to you, you need not check each singer's face"
   ],
-  "examples": [
-    {
-      "work": "meshoptimizer",
-      "kind": "software",
-      "year": null,
-      "how": "Calculates a cone for each triangle cluster for this test."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "meshoptimizer",
       "url": "https://meshoptimizer.org/",
       "kind": "official",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "meshoptimizer documentation",
-      "url": "https://github.com/zeux/meshoptimizer",
-      "kind": "community",
       "checked": "2027-01-01"
     }
   ]

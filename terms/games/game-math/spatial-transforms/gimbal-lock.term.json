@@ -1,0 +1,31 @@
+{
+  "term": "Gimbal lock",
+  "aka": [],
+  "meaning": "When an object is turned by three angles and two of the turning axes line up, one direction of turning is lost and movements suddenly flip.",
+  "definition": "Loss of one rotational degree of freedom in Euler angles when two rotation axes align.",
+  "phrases": [
+    "camera spins wildly when I look straight up",
+    "two of my three turn sliders suddenly do the same thing",
+    "which problem with the spacecraft's guidance worried the crew in Apollo 13",
+    "my telescope mount jerks around when it follows something right overhead",
+    "red and blue rings of maya's turn tool end up on top of each other",
+    "i tilt the plane nose up by 90 and then turning and rolling do the same",
+    "lost turning direction at 90 degrees",
+    "cameraman, my stabilizer goes crazy when i point it straight down"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "gamemath.com",
+      "url": "https://gamemath.com/book/orient.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Gimbal lock",
+      "url": "https://en.wikipedia.org/wiki/Gimbal_lock",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

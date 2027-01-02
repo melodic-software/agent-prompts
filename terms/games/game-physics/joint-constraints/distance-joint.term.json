@@ -1,0 +1,37 @@
+{
+  "term": "Distance joint",
+  "aka": ["distance constraint"],
+  "meaning": "A connection that keeps two points on two simulated objects a set length apart, like an invisible rod, while both can still swing and turn freely.",
+  "definition": "Joint that keeps anchor points on two bodies at a fixed distance or within distance limits.",
+  "phrases": [
+    "I want two objects to stay the same length apart, like a rod",
+    "My chain of balls should not stretch or bunch up",
+    "How to link two things in Box2D with an invisible stick",
+    "my two balloons should always be one metre from each other but may dance around",
+    "box2d demo where boxes hang in a web of thin straight lines",
+    "one ball moves and the other follows, the space between never changes",
+    "stiff unseen stick between bodies",
+    "dumbbell with a bar you cannot see, how do i make that in a game"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Box2D documentation: Simulation",
+      "url": "https://box2d.org/documentation/md_simulation.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "doc.photonengine.com",
+      "url": "https://doc.photonengine.com/quantum/v2/manual/physics/joints",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "PhysX: Articulations",
+      "url": "https://nvidia-omniverse.github.io/PhysX/physx/5.4.1/docs/Articulations.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Premultiplied alpha blending",
+  "aka": [],
+  "meaning": "See-through pictures are stored with their colors already dimmed by how solid they are, which prevents dark or light fringes and lets one picture both glow and cover.",
+  "definition": "Alpha representation in which color is already multiplied by alpha, allowing correct filtering and compositing.",
+  "phrases": [
+    "dark outline around my cut-out picture when it is scaled",
+    "fire that glows and smoke that covers, in one single picture",
+    "white fringe around a soft-edged logo on a dark background",
+    "my sprites get an ugly rim whenever the engine smooths or shrinks them",
+    "after effects asks if my clip is straight or matted with black, which one do i have",
+    "half-clear red is saved as dark red, and then the edge looks right",
+    "color already multiplied by opacity",
+    "thin the paint before it goes in the tube, not when you put it on the wall"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Godot Docs: Standard Material 3D",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/3d/standard_material_3d.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Premultiplied alpha",
+      "url": "https://en.wikipedia.org/wiki/Premultiplied_alpha",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

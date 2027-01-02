@@ -13,14 +13,7 @@
     "vulkan wait finish writing then read",
     "plasterer first, painter second, and the painter has to see that the wall is really dry"
   ],
-  "examples": [
-    {
-      "work": "Vulkan",
-      "kind": "standard",
-      "year": 2016,
-      "how": "Requires programs to order GPU work with such commands."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Vulkan Specification: Synchronization and Cache Control",

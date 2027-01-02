@@ -13,20 +13,7 @@
     "shrink then grow removes specks",
     "raking the lawn so that twigs vanish but the big stones lie as before"
   ],
-  "examples": [
-    {
-      "work": "ImageJ",
-      "kind": "software",
-      "year": null,
-      "how": "Cleans black-and-white microscope images with its Open command."
-    },
-    {
-      "work": "OpenCV",
-      "kind": "software",
-      "year": null,
-      "how": "Offers it as a ready-made operation for cleaning masks."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "OpenCV: Morphological Transformations",

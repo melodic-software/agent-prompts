@@ -13,20 +13,7 @@
     "fastest possible falling, air drag",
     "if an ant jumps off a skyscraper why doesn't it get quicker and quicker"
   ],
-  "examples": [
-    {
-      "work": "Celeste",
-      "kind": "game",
-      "year": 2018,
-      "how": "Madeline's fall has a top speed; holding down makes her drop faster."
-    },
-    {
-      "work": "Portal",
-      "kind": "game",
-      "year": 2007,
-      "how": "Falling endlessly between two portals, the player reaches a speed limit."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "arxiv.org",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Terminal velocity (Wikipedia)",
+      "title": "Terminal velocity",
       "url": "https://en.wikipedia.org/wiki/Terminal_velocity",
       "kind": "reference",
       "checked": "2027-01-01"

@@ -1,0 +1,37 @@
+{
+  "term": "Game telemetry",
+  "aka": ["Gameplay telemetry", "telemetry"],
+  "meaning": "The stream of raw records that a game sends back to its makers about what players do, such as every shot, death and purchase.",
+  "definition": "Gameplay and technical data that a game records and transmits remotely to its developers.",
+  "phrases": [
+    "how do studios know where millions of players die or quit",
+    "game asks whether it may send data about how I play",
+    "see what players do at home without watching them",
+    "our players are all over the world, i want their copies to report home what happens",
+    "how did bioware know how many people played mass effect as a soldier",
+    "the game keeps sending stuff out while i play, what is it telling them",
+    "raw play data sent to developer",
+    "like the black box in a plane, but it radios everything home all the time"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "learn.microsoft.com",
+      "url": "https://learn.microsoft.com/en-us/xbox/playfab/data-analytics/ingest-data/telemetry-overview",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "personalizing players experiences recommendation systems",
+      "url": "https://www.databricks.com/it/blog/personalizing-players-experiences-recommendation-systems",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "book.leveldesignbook.com",
+      "url": "https://book.leveldesignbook.com/process/blockout/playtesting",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

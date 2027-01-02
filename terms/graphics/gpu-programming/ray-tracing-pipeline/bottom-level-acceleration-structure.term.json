@@ -13,14 +13,7 @@
     "per model triangle index for rays",
     "like the blueprint of one house type that every house on the estate refers to"
   ],
-  "examples": [
-    {
-      "work": "DirectX Raytracing",
-      "kind": "software",
-      "year": null,
-      "how": "Programs build these before they place objects in the scene."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "DirectX Raytracing (DXR) Functional Spec",

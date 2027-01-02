@@ -1,0 +1,37 @@
+{
+  "term": "Draw call batching",
+  "aka": ["batching"],
+  "meaning": "Merging many small objects that share the same look into one larger package, so the processor gives the graphics chip one order instead of hundreds.",
+  "definition": "Draw call reduction that merges geometry sharing render state into fewer draw calls.",
+  "phrases": [
+    "combine hundreds of crates into fewer orders for the graphics card",
+    "processor is overloaded because every small prop is sent separately",
+    "merge objects with the same material so my level runs faster",
+    "my shelf of books is thousands of tiny meshes with one material, bundle them",
+    "unity's stats window says some work was saved by joining objects",
+    "i put all the fences into one mesh and suddenly the game ran smoothly",
+    "join meshes sharing material one submission",
+    "like mailing fifty letters in one parcel instead of fifty trips to the post office"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Best practices for profiling game performance, Unity",
+      "url": "https://unity.com/how-to/best-practices-for-profiling-game-performance",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "docs.godotengine.org",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/performance/gpu_optimization.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "cyanilux.com",
+      "url": "https://www.cyanilux.com/tutorials/intro-to-the-shader-pipeline",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -15,18 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Ad Click Prediction: a View from the Trenches",
-      "kind": "paper",
-      "year": 2013,
-      "how": "Describes ad models that update from a stream of clicks."
-    },
-    {
-      "work": "Black & White",
-      "kind": "game",
-      "year": 2001,
-      "how": "The creature learns from rewards and punishment during play."
-    },
-    {
       "work": "Vowpal Wabbit",
       "kind": "software",
       "year": null,
@@ -41,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Online machine learning - Wikipedia",
+      "title": "Online machine learning",
       "url": "https://en.wikipedia.org/wiki/Online_machine_learning",
       "kind": "reference",
       "checked": "2027-01-01"

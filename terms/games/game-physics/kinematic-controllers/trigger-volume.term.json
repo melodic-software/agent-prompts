@@ -13,20 +13,7 @@
     "unseen zone starts event on entering",
     "shop door goes ding when a customer walks through the beam, same for my castle"
   ],
-  "examples": [
-    {
-      "work": "Unity",
-      "kind": "software",
-      "year": null,
-      "how": "Colliders can be set to detect overlaps without blocking anything."
-    },
-    {
-      "work": "Unreal Engine",
-      "kind": "software",
-      "year": null,
-      "how": "Designers place box, sphere or capsule shapes that react to overlaps."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Introduction to colliders, Unity Manual",

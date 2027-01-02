@@ -1,0 +1,38 @@
+{
+  "term": "Spectator camera",
+  "aka": ["spectator cam"],
+  "meaning": "You are not playing yourself but watching others play inside the game, and can hop between players or look down on the whole match.",
+  "definition": "Camera for non-participants watching a match, switching between players or moving freely.",
+  "phrases": [
+    "watch my teammates after I am out of the round",
+    "let viewers follow any player during a live match",
+    "how do tournament streams show the match from above and through players' eyes",
+    "i got eliminated early and want to see how my friends finish",
+    "counter-strike, after dying you jump between the others and see what they see",
+    "i am dead but i can still fly round and see who wins",
+    "watch live match, switch players",
+    "sports commentator needs a seat inside the video game"
+  ],
+  "examples": [
+    {
+      "work": "Dota 2",
+      "kind": "game",
+      "year": 2013,
+      "how": "Viewers watch matches inside the game and choose what to see."
+    }
+  ],
+  "sources": [
+    {
+      "title": "doc.photonengine.com",
+      "url": "https://doc.photonengine.com/fusion/v2/game-samples/razor-madness/architecture",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "gamesradar.com",
+      "url": "https://www.gamesradar.com/uk/how-fortnites-spectator-cam-messes-with-your-brain-to-make-you-like-your-enemies",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

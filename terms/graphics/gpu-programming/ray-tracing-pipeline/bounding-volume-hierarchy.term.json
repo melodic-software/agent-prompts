@@ -13,20 +13,7 @@
     "nested boxes tree skip misses",
     "mover here: cartons inside crates inside containers, and i only open the right container"
   ],
-  "examples": [
-    {
-      "work": "Physically Based Rendering",
-      "kind": "book",
-      "year": 2004,
-      "how": "The textbook explains the structure together with working code."
-    },
-    {
-      "work": "Box2D",
-      "kind": "software",
-      "year": null,
-      "how": "Its collision detection keeps moving objects in such a tree."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Physically Based Rendering: Bounding Volume Hierarchies",

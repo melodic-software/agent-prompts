@@ -19,12 +19,6 @@
       "kind": "software",
       "year": null,
       "how": "Writes down nearby speech live on an Android phone."
-    },
-    {
-      "work": "YouTube",
-      "kind": "website",
-      "year": null,
-      "how": "Creates automatic captions for many videos."
     }
   ],
   "sources": [
@@ -35,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Speech recognition",
+      "title": "Speech-to-text",
       "url": "https://en.wikipedia.org/wiki/Speech-to-text",
       "kind": "reference",
       "checked": "2027-01-01"

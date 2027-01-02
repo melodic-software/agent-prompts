@@ -15,22 +15,10 @@
   ],
   "examples": [
     {
-      "work": "Diablo IV",
-      "kind": "game",
-      "year": 2023,
-      "how": "A built-in voice can read menus and interface text aloud."
-    },
-    {
       "work": "The Last of Us Part II",
       "kind": "game",
       "year": 2020,
       "how": "Menus and on-screen text can be spoken aloud."
-    },
-    {
-      "work": "Minecraft",
-      "kind": "game",
-      "year": 2009,
-      "how": "A narrator can read buttons and menu text aloud."
     }
   ],
   "sources": [
@@ -41,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Video game accessibility",
+      "title": "Game accessibility",
       "url": "https://en.wikipedia.org/wiki/Game_accessibility",
       "kind": "reference",
       "checked": "2027-01-01"

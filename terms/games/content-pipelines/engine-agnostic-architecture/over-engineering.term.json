@@ -13,26 +13,31 @@
     "too complex for simple need",
     "a crane to hang up one picture frame"
   ],
-  "examples": [
-    {
-      "work": "FizzBuzz Enterprise Edition",
-      "kind": "software",
-      "year": null,
-      "how": "A parody that solves a tiny exercise with a mass of classes."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "Overengineering (Wikipedia)",
+      "title": "Overengineering",
       "url": "https://en.wikipedia.org/wiki/Overengineering",
       "kind": "reference",
       "checked": "2027-01-01"
     },
     {
-      "title": "dev.to",
-      "url": "https://dev.to/denlava/ensuring-policy-compliance-scalable-efficient-solutions-beyond-traditional-enforcement-mechanisms-5e8p",
-      "kind": "community",
-      "checked": "2027-01-01"
+      "title": "How to Avoid Over-Engineering",
+      "url": "https://www.wearedevelopers.com/magazine/546-how-to-avoid-over-engineering",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "keeping code simple",
+      "url": "https://graphite.com/blog/keeping-code-simple",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "what is overengineering",
+      "url": "https://www.codesimplicity.com/post/what-is-overengineering/",
+      "kind": "trade",
+      "checked": "2027-01-02"
     }
   ]
 }

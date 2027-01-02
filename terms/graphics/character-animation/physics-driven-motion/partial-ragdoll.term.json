@@ -1,0 +1,31 @@
+{
+  "term": "Partial ragdoll",
+  "aka": ["Partial-body ragdoll"],
+  "meaning": "Someone keeps walking normally, but the injured arm just dangles limp and swings on its own, while the rest of the body moves as planned.",
+  "definition": "Ragdoll simulation applied to only some of a character's joints while animation drives the rest.",
+  "phrases": [
+    "only the shot arm goes limp while the character keeps running",
+    "make just the upper body flop when hit but keep the legs walking",
+    "unconscious person carried over a shoulder with freely dangling arms and head",
+    "his broken arm should swing uselessly while he limps on as i drew it",
+    "weekend at bernie's, legs get walked along but head and one arm flop about",
+    "legs go on as before, but from the shoulder down it is a wet noodle",
+    "just one limb goes floppy",
+    "after a stroke my patient walks but one arm hangs down lifeless"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "sidefx.com",
+      "url": "https://www.sidefx.com/docs/houdini/nodes/dop/crowdstate.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "docs.godotengine.org",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/physics/ragdoll_system.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

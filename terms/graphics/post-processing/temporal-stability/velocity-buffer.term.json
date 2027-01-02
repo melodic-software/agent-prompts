@@ -13,20 +13,7 @@
     "per pixel movement since last frame",
     "a weather map with a little wind arrow for every dot of the game"
   ],
-  "examples": [
-    {
-      "work": "Unity",
-      "kind": "software",
-      "year": null,
-      "how": "Can provide per-pixel movement as a texture for effects."
-    },
-    {
-      "work": "Unreal Engine",
-      "kind": "software",
-      "year": null,
-      "how": "Writes one for its frame-reusing effects and movement blur."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Per-Object Motion Blur, John Chapman",

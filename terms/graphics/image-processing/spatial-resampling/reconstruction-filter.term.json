@@ -1,0 +1,31 @@
+{
+  "term": "Reconstruction filter",
+  "aka": ["Reconstruction kernel"],
+  "meaning": "The weighting curve that decides how much each nearby sample counts when a smooth picture is rebuilt from separate dots. Its shape makes the result soft, crisp or rippled.",
+  "definition": "Filter kernel that rebuilds a continuous signal from discrete samples by distance-weighted summation.",
+  "phrases": [
+    "which weighting curve makes an enlarged photo crisp but without ripples",
+    "how a renderer blends nearby samples into one final pixel",
+    "setting in my renderer that changes how soft the whole image looks",
+    "one choice makes my render mushy, another makes edges wavy, which one balances both",
+    "blender's film setting with box, gaussian and blackman-harris and a width in pixels",
+    "changed triangle to mitchell in the menu and the whole render got crisper",
+    "sample weighting shape between pixels",
+    "connect the dots with soft hills instead of straight lines until a picture appears"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Image Texture, Physically Based Rendering",
+      "url": "https://www.pbr-book.org/3ed-2018/Texture/Image_Texture",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "diglib.eg.org",
+      "url": "https://diglib.eg.org/server/api/core/bitstreams/53732e70-b64d-46f4-bbae-865eb7673a35/content",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

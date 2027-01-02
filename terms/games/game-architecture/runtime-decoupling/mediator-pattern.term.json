@@ -1,0 +1,38 @@
+{
+  "term": "Mediator pattern",
+  "aka": [],
+  "meaning": "Many parts of a program should work together without knowing each other, so each talks only to one central coordinator that decides who does what.",
+  "definition": "Behavioral design pattern in which objects interact through a mediator object instead of referencing each other.",
+  "phrases": [
+    "every part of my window talks to every other part, total tangle",
+    "let parts cooperate without them calling each other directly",
+    "like a control tower that planes talk to instead of each other",
+    "my checkbox enables a field that hides a button that changes a list, help",
+    "a chat room server: users never message each other directly",
+    "all my buttons tell one boss object, and it tells the others",
+    "central coordinator components don't reference",
+    "the school secretary who passes on every note between teachers"
+  ],
+  "examples": [
+    {
+      "work": "Design Patterns",
+      "kind": "book",
+      "year": 1994,
+      "how": "Explains it with a dialog box that coordinates its controls."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Mediator pattern",
+      "url": "https://en.wikipedia.org/wiki/Mediator_pattern",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "gameprogrammingpatterns.com",
+      "url": "https://gameprogrammingpatterns.com/component.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

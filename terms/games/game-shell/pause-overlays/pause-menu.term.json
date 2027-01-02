@@ -1,0 +1,43 @@
+{
+  "term": "Pause menu",
+  "aka": ["pause screen"],
+  "meaning": "Pressing one button in the middle of play brings up a list over the game: carry on, start again, change options or leave.",
+  "definition": "In-game menu opened during play, offering resume, restart, settings and quit.",
+  "phrases": [
+    "list that pops up when I press Start during a level",
+    "I want players to resume, restart or quit mid-game",
+    "pressing Escape while playing shows resume and options",
+    "players need a way to stop for a moment and choose to go on or leave",
+    "the box in super mario 64 offering continue or exit course",
+    "i hit the middle button and the level goes dim with some choices on top",
+    "resume retry options quit list",
+    "like hitting stop on the tv remote, and then it asks me what next"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "unity.com",
+      "url": "https://unity.com/blog/video-game-ui-ux-basics",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "cci.drexel.edu",
+      "url": "https://cci.drexel.edu/SeniorDesign/2016_2017/HighWater/HighwaterGDD.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "ssbwiki.com",
+      "url": "https://www.ssbwiki.com/Start_button",
+      "kind": "community",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "mariowiki.com",
+      "url": "https://www.mariowiki.com/Super_Mario_Galaxy_%2B_Super_Mario_Galaxy_2",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

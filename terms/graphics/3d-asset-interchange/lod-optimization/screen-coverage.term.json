@@ -1,0 +1,31 @@
+{
+  "term": "Screen coverage",
+  "aka": ["screen size", "screen-space size"],
+  "meaning": "How big a share of the picture a 3D thing takes up at a given moment, used to decide how much detail it needs.",
+  "definition": "Fraction of the screen's height or area that an object occupies.",
+  "phrases": [
+    "how much of the picture does my model fill at most",
+    "choose model detail by how large it looks, not its distance",
+    "model switches to a simpler version when it looks tiny",
+    "texture size should depend on how much of the monitor the object fills",
+    "number between 0 and 1 in unreal that shrinks as i back away from a model",
+    "with the sniper scope the distant house fills the view and needs more triangles",
+    "object's portion of the view",
+    "photographer asking how to measure that the subject fills half the frame, in 3d"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "LOD Group, Unity Manual",
+      "url": "https://docs.unity3d.com/Manual/class-LODGroup.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "cs.brown.edu",
+      "url": "https://cs.brown.edu/~jhughes/papers/Kowalski-ARO-1999/paper.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

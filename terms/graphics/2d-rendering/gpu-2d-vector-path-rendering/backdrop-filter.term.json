@@ -1,0 +1,31 @@
+{
+  "term": "Backdrop filter",
+  "aka": [],
+  "meaning": "A see-through panel blurs or recolors whatever lies behind it, like frosted glass, while its own text and icons stay sharp.",
+  "definition": "Graphical effect, such as blur, applied to the backdrop behind a partly transparent element.",
+  "phrases": [
+    "panel that looks like frosted glass over the page",
+    "blur only what is behind my menu, not the menu text",
+    "phone control panel where the wallpaper shows through softly blurred",
+    "white text over a busy photo is unreadable, make it hazy just under the box",
+    "windows 7 had window borders like milky glass",
+    "i scroll and the colors swim behind the bar, all fuzzy",
+    "milky glass panel, sharp text",
+    "bathroom window for my website, colors come through but you cannot see details"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "figma.com",
+      "url": "https://www.figma.com/resource-library/glassmorphism/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "backdrop-filter - MDN Web Docs",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/backdrop-filter",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

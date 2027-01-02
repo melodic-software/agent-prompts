@@ -35,16 +35,22 @@
   ],
   "sources": [
     {
-      "title": "en.wikipedia.org",
+      "title": "dev.epicgames.com",
+      "url": "https://dev.epicgames.com/documentation/fortnite/freeforall?lang=en-US",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Quake III Arena",
       "url": "https://en.wikipedia.org/wiki/Quake_III_Arena",
       "kind": "reference",
       "checked": "2027-01-01"
     },
     {
-      "title": "Magic: The Gathering Comprehensive Rules, hyperlinked",
-      "url": "https://yawgatog.com/resources/magic-rules/",
-      "kind": "trade",
-      "checked": "2027-01-01"
+      "title": "Free For All",
+      "url": "https://www.halopedia.org/Free-For-All",
+      "kind": "community",
+      "checked": "2027-01-02"
     }
   ],
   "credit": "Mechanics Atlas"

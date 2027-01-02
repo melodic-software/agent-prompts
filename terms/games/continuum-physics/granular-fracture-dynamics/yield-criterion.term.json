@@ -1,0 +1,31 @@
+{
+  "term": "Yield criterion",
+  "aka": [],
+  "meaning": "The formula that decides, for loads from several directions at once, whether a material still springs back or starts to deform for good.",
+  "definition": "Condition on combined stresses marking where elastic behavior ends and plastic deformation begins.",
+  "phrases": [
+    "rule for when a sand pile holds and when it slides",
+    "pushed from several sides, when does the metal permanently give way",
+    "formula that tells my snow simulation when to stop springing back",
+    "my clay is squeezed and dragged at once, when is it squished for good",
+    "solidworks picture goes red when one number mixed from all directions gets too high",
+    "pulling alone is fine, pressing alone is fine, both together and it stays crooked",
+    "combined loads permanent bend check",
+    "gardener asks why pressed soil holds a steeper bank than loose, any formula"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Yield criterion",
+      "url": "https://en.wikipedia.org/wiki/Yield_criterion",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "simscale.com",
+      "url": "https://www.simscale.com/docs/simwiki/fea-finite-element-analysis/what-is-von-mises-stress/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -13,14 +13,7 @@
     "task order diagram keys locks boss",
     "the recipe steps of the adventure, without a floor plan"
   ],
-  "examples": [
-    {
-      "work": "Adventures in Level Design",
-      "kind": "paper",
-      "year": 2010,
-      "how": "Joris Dormans generates missions as graphs, then builds spaces for them."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Procedural Content Generation in Games, Chapter 5: Grammars and L-systems",

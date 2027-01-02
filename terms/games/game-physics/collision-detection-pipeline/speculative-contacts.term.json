@@ -13,20 +13,7 @@
     "predict touch, limit approach speed",
     "train driver brakes ahead of the buffer, not after, can an engine do that with a puck"
   ],
-  "examples": [
-    {
-      "work": "Box2D",
-      "kind": "software",
-      "year": null,
-      "how": "The engine uses such contacts to keep bodies from passing through each other."
-    },
-    {
-      "work": "Unity",
-      "kind": "software",
-      "year": null,
-      "how": "Offers it as one of the collision detection modes for bodies."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Speculative CCD (Unity Manual)",

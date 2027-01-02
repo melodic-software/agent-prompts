@@ -1,0 +1,31 @@
+{
+  "term": "Height fog",
+  "aka": [],
+  "meaning": "Mist that lies thick in the valleys and gets thinner the higher you go, so hilltops and towers stick out of it.",
+  "definition": "Fog whose density falls off with altitude, computed analytically across the scene.",
+  "phrases": [
+    "mist should fill the valley but leave the mountain tops clear",
+    "haze thick near the ground and fading out upward in my scene",
+    "castle towers rising out of a white sea of morning mist",
+    "ground haze in my scene reaches the rooftops, it should stay low and thin out",
+    "only the tops of the golden gate bridge poke out of the white",
+    "my feet are in the white stuff but my head is clear",
+    "low lying mist thinner above",
+    "milk poured into a bowl of mountains and only the tips look out"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Exponential Height Fog in Unreal Engine",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/exponential-height-fog-in-unreal-engine",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "gamasutra.com",
+      "url": "https://gamasutra.com/programming/volumetric-lighting-explained-",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

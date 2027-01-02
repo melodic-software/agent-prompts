@@ -13,26 +13,7 @@
     "graphics card is the limit frames",
     "the painter is too slow and the guy handing him sketches stands around, inside my pc"
   ],
-  "examples": [
-    {
-      "work": "Cyberpunk 2077",
-      "kind": "game",
-      "year": 2020,
-      "how": "With heavy ray tracing at high resolution, the graphics card usually sets the pace."
-    },
-    {
-      "work": "Gears 5",
-      "kind": "game",
-      "year": 2019,
-      "how": "Its built-in benchmark reports how often the graphics card was the limit."
-    },
-    {
-      "work": "Crysis",
-      "kind": "game",
-      "year": 2007,
-      "how": "Became famous for overwhelming the graphics cards of its time."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Best practices for profiling game performance, Unity",

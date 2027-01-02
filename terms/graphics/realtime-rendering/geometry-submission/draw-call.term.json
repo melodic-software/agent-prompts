@@ -13,14 +13,7 @@
     "single gpu paint instruction per mesh",
     "like one phone order to the pizzeria, whether for one pizza or fifty"
   ],
-  "examples": [
-    {
-      "work": "RenderDoc",
-      "kind": "software",
-      "year": null,
-      "how": "Lists a captured frame's drawing commands one by one."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Unity Manual: Optimizing draw calls",

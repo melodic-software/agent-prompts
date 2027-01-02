@@ -1,0 +1,37 @@
+{
+  "term": "Stencil-then-cover",
+  "aka": ["stencil and cover", "StC"],
+  "meaning": "Filling a complicated curved shape on the graphics chip in two passes: first invisibly marking which pixels lie inside, then painting a simple area that colors only the marked ones.",
+  "definition": "Two-pass GPU path filling: mark the interior in the stencil buffer, then shade marked pixels.",
+  "phrases": [
+    "fill a shape with holes without cutting it into clean triangles",
+    "two-pass way to color the inside of curved outlines on a graphics card",
+    "draw large letters with curves directly on the graphics chip",
+    "self-crossing outline breaks my triangle maker, can the gpu color it anyway",
+    "nvidia once had an extension for drawing svg shapes straight on the gpu",
+    "i draw a fan of triangles into a hidden buffer, then paint one rectangle on top",
+    "hidden counting pass, then paint",
+    "lay a cut-out template on the wall first, then roll paint over everything"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "NV_path_rendering - OpenGL Registry",
+      "url": "https://registry.khronos.org/OpenGL/extensions/NV/NV_path_rendering.txt",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GPU Accelerated Path Rendering",
+      "url": "https://developer.nvidia.com/game/gpu-accelerated-path-rendering",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "github.com",
+      "url": "https://github.com/flutter/flutter/issues/123671",
+      "kind": "community",
+      "checked": "2027-01-02"
+    }
+  ]
+}

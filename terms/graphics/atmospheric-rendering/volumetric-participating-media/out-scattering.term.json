@@ -1,0 +1,31 @@
+{
+  "term": "Out-scattering",
+  "aka": [],
+  "meaning": "A beam gets weaker on its way through mist because droplets knock part of its light sideways, out of the beam, although nothing swallows that light.",
+  "definition": "Loss of light from a beam because particles deflect part of it into other directions.",
+  "phrases": [
+    "light beam gets weaker in mist because droplets knock light sideways",
+    "want a beam to lose light to the sides inside fog",
+    "why do car headlights reach less far on a foggy road",
+    "my beam stays equally bright in pure white mist, it should bleed away",
+    "the laser at jean-michel jarre shows is visible from the side, so light must escape it",
+    "the torch beam gets fainter ahead while the mist beside it brightens",
+    "light leaves beam sideways droplets",
+    "a crowd losing people at every side street, only it's a beam in mist"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Volume Scattering Processes - Physically Based Rendering",
+      "url": "https://pbr-book.org/4ed/Volume_Scattering/Volume_Scattering_Processes",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "zaguan.unizar.es",
+      "url": "https://zaguan.unizar.es/record/128657/files/TAZ-TFM-2022-1369.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

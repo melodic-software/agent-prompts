@@ -13,26 +13,7 @@
     "same button, two fast presses",
     "knock knock with one finger on the glass and the bunny does a trick"
   ],
-  "examples": [
-    {
-      "work": "Guilty Gear Strive",
-      "kind": "game",
-      "year": 2021,
-      "how": "Pressing a direction twice quickly makes the fighter dash."
-    },
-    {
-      "work": "Minecraft",
-      "kind": "game",
-      "year": 2009,
-      "how": "Pressing jump twice quickly starts flying in creative mode."
-    },
-    {
-      "work": "Unreal Tournament",
-      "kind": "game",
-      "year": 1999,
-      "how": "Pressing a direction twice quickly makes the character dodge."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "GestureDetector.OnDoubleTapListener, Android Developers",

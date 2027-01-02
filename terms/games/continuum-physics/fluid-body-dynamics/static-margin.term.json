@@ -1,0 +1,31 @@
+{
+  "term": "Static margin",
+  "aka": ["longitudinal stability margin", "stability margin"],
+  "meaning": "How far a plane's balance point lies ahead of the spot where extra lift acts, which decides whether it steadies itself or flips.",
+  "definition": "Distance from center of gravity to neutral point, as a fraction of mean aerodynamic chord.",
+  "phrases": [
+    "my homemade plane flips backward unless I add weight to the nose",
+    "how far forward should the weight be so my plane steadies itself",
+    "plane in Kerbal swaps ends when the fuel tanks run empty",
+    "my rc glider rears up and stalls, is the battery too far back",
+    "kerbal hangar, how far should the yellow ball sit in front of the blue one",
+    "coin on the nose of my paper plane and now it flies straight",
+    "distance balance point to lift point",
+    "like a dart, heavy in front and feathers behind, how much is enough"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "FLIGHT MODEL PHYSICS",
+      "url": "https://docs.flightsimulator.com/html/Samples_And_Tutorials/Primers/Flight_Model_Physics.htm",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Static margin",
+      "url": "https://en.wikipedia.org/wiki/Static_margin",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

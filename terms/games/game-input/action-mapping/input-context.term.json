@@ -13,26 +13,7 @@
     "separate controls for swimming, driving, menus",
     "why does x jump at first and honk when i sit in the tractor"
   ],
-  "examples": [
-    {
-      "work": "Grand Theft Auto V",
-      "kind": "game",
-      "year": 2013,
-      "how": "Buttons change their function between walking, driving and flying."
-    },
-    {
-      "work": "Steam Input",
-      "kind": "software",
-      "year": null,
-      "how": "Games define sets of actions for situations such as menus and driving."
-    },
-    {
-      "work": "Unreal Engine",
-      "kind": "software",
-      "year": null,
-      "how": "Mapping contexts can be added and removed while the game runs."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Enhanced Input in Unreal Engine",

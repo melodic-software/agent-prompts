@@ -13,14 +13,7 @@
     "hazy view through etched pane",
     "i sandblast panes so everything behind goes soft, how do i simulate that"
   ],
-  "examples": [
-    {
-      "work": "Microfacet Models for Refraction through Rough Surfaces",
-      "kind": "paper",
-      "year": 2007,
-      "how": "Gives the model for light passing through etched or ground glass"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Physically Based Rendering: Rough Dielectric BSDF",

@@ -13,24 +13,17 @@
     "find unfair players from statistics",
     "exam supervisor here, somebody has every answer right in two minutes, how do games notice that"
   ],
-  "examples": [
-    {
-      "work": "Counter-Strike: Global Offensive",
-      "kind": "game",
-      "year": 2012,
-      "how": "Valve trained a model on match data to find players with automatic aim."
-    }
-  ],
+  "examples": [],
   "sources": [
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/html/2512.21377",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
     {
       "title": "Cheating in online games",
       "url": "https://en.wikipedia.org/wiki/Cheating_in_online_games",
-      "kind": "reference",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "en.wikipedia.com",
-      "url": "https://en.wikipedia.com/wiki/Any%25",
       "kind": "reference",
       "checked": "2027-01-01"
     }

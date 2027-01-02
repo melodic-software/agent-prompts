@@ -13,20 +13,7 @@
     "neutral screen white, kelvin setting",
     "tuning fork for colors, the note all others are measured from"
   ],
-  "examples": [
-    {
-      "work": "IEC 61966-2-1",
-      "kind": "standard",
-      "year": 1999,
-      "how": "Sets D65 for the sRGB color space."
-    },
-    {
-      "work": "Night Shift",
-      "kind": "software",
-      "year": null,
-      "how": "Apple feature that makes the whole screen warmer in the evening."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Glossary - Blender Manual",
@@ -41,7 +28,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "White point (Wikipedia)",
+      "title": "White point",
       "url": "https://en.wikipedia.org/wiki/White_point",
       "kind": "reference",
       "checked": "2027-01-01"

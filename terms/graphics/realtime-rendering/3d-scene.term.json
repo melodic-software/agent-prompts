@@ -1,0 +1,37 @@
+{
+  "term": "3D scene",
+  "aka": [],
+  "meaning": "A digital stage where objects, lamps and a viewpoint are placed together before the computer makes a picture of it.",
+  "definition": "Arrangement of models, lights and cameras in a shared world space for rendering.",
+  "phrases": [
+    "place models, lamps and a viewpoint together in one world",
+    "digital stage set for my render",
+    "everything the computer needs before making the picture",
+    "i pressed render and got black because i forgot the camera and light",
+    "the default blender startup with a cube, a lamp and a camera",
+    "the outliner lists every object, light and viewpoint placed in my world",
+    "objects lights camera arranged together",
+    "like setting up a dollhouse with torch and phone before taking the photo"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary of computer graphics",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_graphics",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "ScanlineRender",
+      "url": "https://learn.foundry.com/nuke/content/reference_guide/3d_nodes/scanlinerender.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "2D vs 3D Animation: Which Is Right for Your Game?",
+      "url": "https://rocketbrush.com/blog/2d-vs-3d-animation-for-games-how-to-choose-the-right-approach",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -13,20 +13,7 @@
     "standard screen white 6500 kelvin",
     "painter looking for the shade of an overcast midday sky, as monitors use it"
   ],
-  "examples": [
-    {
-      "work": "sRGB (IEC 61966-2-1)",
-      "kind": "standard",
-      "year": 1999,
-      "how": "Uses it as the white of ordinary computer screens."
-    },
-    {
-      "work": "Rec. ITU-R BT.709",
-      "kind": "standard",
-      "year": 1990,
-      "how": "Sets this white for HD television."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "docs.blender.org",

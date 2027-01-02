@@ -13,14 +13,7 @@
     "exact collision moment within one step",
     "i investigate accidents, at what fraction of a second did the cars make contact"
   ],
-  "examples": [
-    {
-      "work": "Box2D",
-      "kind": "software",
-      "year": null,
-      "how": "The engine has a function that computes this moment for two shapes."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Box2D documentation: Collision",

@@ -13,20 +13,7 @@
     "attach button to screen edge",
     "like a boat tied to the dock, the button shouldn't drift when the screen grows"
   ],
-  "examples": [
-    {
-      "work": "Godot",
-      "kind": "software",
-      "year": null,
-      "how": "Interface controls have anchors relative to their parent."
-    },
-    {
-      "work": "Unity",
-      "kind": "software",
-      "year": null,
-      "how": "Interface elements have anchors that tie them to their parent."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Size and anchors - Godot documentation",

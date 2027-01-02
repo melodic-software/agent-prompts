@@ -1,0 +1,47 @@
+{
+  "term": "Mixed-initiative generation",
+  "aka": [
+    "Mixed-initiative procedural content generation",
+    "Mixed-initiative PCG",
+    "Mixed-initiative content creation"
+  ],
+  "meaning": "A designer and a program build a level together by turns: you sketch or change a part, and the program fills in, suggests or fixes the rest.",
+  "definition": "Procedural generation in which a human designer and the generator both propose and revise content.",
+  "phrases": [
+    "level editor that suggests ideas while I am drawing the map",
+    "I want to keep control but let the computer fill in the rest",
+    "tool that repairs my level after every change so it stays playable",
+    "full random is too wild and all by hand is too slow, can we share the work",
+    "tanagra, the editor that fills in platforms around the ones i place",
+    "i move one platform and the software rearranges the others to fit",
+    "human and computer design level together",
+    "like drawing with a friend, i do a bit, then you do a bit"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "bura.brunel.ac.uk",
+      "url": "https://bura.brunel.ac.uk/bitstream/2438/30775/1/FulltextThesis.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "um.edu.mt",
+      "url": "https://www.um.edu.mt/library/oar/bitstream/123456789/29774/1/A_panorama_of_artificial_and_computational_intelligence_in_games_2015.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "web.stanford.edu",
+      "url": "https://web.stanford.edu/class/cs231a/prev_projects_2022/Sketch_2_Graybox_Final_Paper.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Chapter 11: Mixed-initiative content creation",
+      "url": "https://pcgbook.com/wp-content/uploads/chapter11.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

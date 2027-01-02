@@ -13,31 +13,18 @@
     "curve around tree ahead without replanning",
     "skier sees a pole coming up and leans to the left in time"
   ],
-  "examples": [
-    {
-      "work": "Steering Behaviors For Autonomous Characters",
-      "kind": "paper",
-      "year": 1999,
-      "how": "Describes steering around obstacles with a virtual cylinder ahead of the character."
-    },
-    {
-      "work": "Real-Time Obstacle Avoidance for Manipulators and Mobile Robots",
-      "kind": "paper",
-      "year": 1986,
-      "how": "Lets robots avoid objects by means of artificial forces."
-    }
-  ],
+  "examples": [],
   "sources": [
-    {
-      "title": "Obstacle avoidance (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Obstacle_avoidance",
-      "kind": "reference",
-      "checked": "2027-01-01"
-    },
     {
       "title": "Steering Behaviors For Autonomous Characters (Craig Reynolds)",
       "url": "https://www.red3d.com/cwr/steer/gdc99/",
-      "kind": "trade",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Obstacle avoidance",
+      "url": "https://en.wikipedia.org/wiki/Obstacle_avoidance",
+      "kind": "reference",
       "checked": "2027-01-01"
     }
   ]

@@ -13,20 +13,7 @@
     "many simple hit shapes one object",
     "cabinet maker asking how to give a shelf real gaps that marbles can roll through"
   ],
-  "examples": [
-    {
-      "work": "Bullet",
-      "kind": "software",
-      "year": null,
-      "how": "Offers a compound shape that holds several child shapes."
-    },
-    {
-      "work": "Unity",
-      "kind": "software",
-      "year": null,
-      "how": "Colliders on child objects act together for one parent Rigidbody."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Introduction to colliders, Unity Manual",

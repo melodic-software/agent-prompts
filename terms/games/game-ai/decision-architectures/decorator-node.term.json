@@ -13,14 +13,7 @@
     "wrapper that inverts or repeats branch",
     "somebody scribbled 'twice' above one line of my recipe, can enemy charts do that"
   ],
-  "examples": [
-    {
-      "work": "Unreal Engine",
-      "kind": "software",
-      "year": null,
-      "how": "Its behavior tree editor attaches them to nodes, often as conditions."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Decorators - BehaviorTree.CPP",

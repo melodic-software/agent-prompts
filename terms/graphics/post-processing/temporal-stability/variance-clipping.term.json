@@ -1,0 +1,31 @@
+{
+  "term": "Variance clipping",
+  "aka": [],
+  "meaning": "Old color from earlier frames is pulled back toward the current one if it lies outside a range built from the average and spread of the surrounding pixels.",
+  "definition": "History clipping that confines color to a box built from neighborhood mean and standard deviation.",
+  "phrases": [
+    "one odd bright neighbor lets ghost trails through, want a tighter limit",
+    "limit old frame color by mean and standard deviation of neighbors",
+    "fewer trails in frame blending than with lowest and highest neighbor colors",
+    "the box around nearby colors is too roomy, leftovers of old frames survive",
+    "nvidia talk from gdc 2016, fewer trails with the help of average and spread",
+    "i take the mean of nine dots, how much they differ, and pull old color closer",
+    "average plus minus deviation color box",
+    "grading on a curve, old colors too far from class average get pulled in"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "An Excursion in Temporal Supersampling, Marco Salvi",
+      "url": "https://developer.download.nvidia.com/gameworks/events/GDC2016/msalvi_temporal_supersampling.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "diglib.eg.org",
+      "url": "https://diglib.eg.org/server/api/core/bitstreams/53732e70-b64d-46f4-bbae-865eb7673a35/content",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

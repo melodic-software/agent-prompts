@@ -13,14 +13,7 @@
     "gpu programs for traced light family",
     "a play with several roles: one throws the light, one catches it, one speaks when nobody does"
   ],
-  "examples": [
-    {
-      "work": "Quake II RTX",
-      "kind": "game",
-      "year": 2019,
-      "how": "Traces its light and reflections with these programs."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Vulkan Specification: Ray Tracing",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Shader: Ray tracing shaders (Wikipedia)",
+      "title": "Ray tracing shader",
       "url": "https://en.wikipedia.org/wiki/Ray_tracing_shader",
       "kind": "reference",
       "checked": "2027-01-01"

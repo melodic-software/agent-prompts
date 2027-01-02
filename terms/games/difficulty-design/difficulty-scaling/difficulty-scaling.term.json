@@ -1,0 +1,50 @@
+{
+  "term": "Difficulty scaling",
+  "aka": ["challenge scaling"],
+  "meaning": "Enemies or tasks automatically get stronger or weaker to follow something, such as your level, the number of players or the chosen setting.",
+  "definition": "Adjustment of challenge by a factor such as difficulty level, player level or party size.",
+  "phrases": [
+    "enemies get stronger whenever I gain a level",
+    "keep fights hard when more friends join the game",
+    "Skyrim bandits seem to grow along with my character",
+    "our game is trivial with four friends and impossible alone",
+    "in oblivion even the bandits suddenly wore glass armor because i had leveled up",
+    "back in the first forest at level thirty the wolves were still a match",
+    "monsters grow with player level",
+    "more guests, more soup, and with more players tougher monsters, who calculates that"
+  ],
+  "examples": [
+    {
+      "work": "Diablo III",
+      "kind": "game",
+      "year": 2012,
+      "how": "Monsters gain health as more players join a game."
+    },
+    {
+      "work": "The Elder Scrolls IV: Oblivion",
+      "kind": "game",
+      "year": 2006,
+      "how": "Enemies grow with the character, which many players criticized."
+    }
+  ],
+  "sources": [
+    {
+      "title": "doc.photonengine.com",
+      "url": "https://doc.photonengine.com/fusion/v2/game-samples/casual-mmo/architecture",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Beyond the Kung-Fu Circle - Game AI Pro",
+      "url": "https://www.gameaipro.com/GameAIPro/GameAIPro_Chapter28_Beyond_the_Kung-Fu_Circle_A_Flexible_System_for_Managing_NPC_Attacks.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "warcraft.wiki.gg",
+      "url": "https://warcraft.wiki.gg/wiki/Mythic",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

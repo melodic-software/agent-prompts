@@ -13,26 +13,7 @@
     "invisible laser first thing touched",
     "like a blind man's cane, poke straight ahead and learn what is there"
   ],
-  "examples": [
-    {
-      "work": "Box2D",
-      "kind": "software",
-      "year": null,
-      "how": "The world can be asked what a line hits."
-    },
-    {
-      "work": "Unity",
-      "kind": "software",
-      "year": null,
-      "how": "Its physics functions include this query."
-    },
-    {
-      "work": "Unreal Engine",
-      "kind": "software",
-      "year": null,
-      "how": "Offers the same query under the name line trace."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "PhysX: Scene Queries",

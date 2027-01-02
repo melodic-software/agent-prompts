@@ -13,20 +13,7 @@
     "dots take averaged box speed",
     "choir where all sing the average note until it is one hum, same with my water"
   ],
-  "examples": [
-    {
-      "work": "The Affine Particle-In-Cell Method",
-      "kind": "paper",
-      "year": 2015,
-      "how": "Improves the method so that it keeps rotation and stays stable."
-    },
-    {
-      "work": "Animating Sand as a Fluid",
-      "kind": "paper",
-      "year": 2005,
-      "how": "Compares the method with FLIP for sand and water."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Particle-in-cell",

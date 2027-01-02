@@ -13,20 +13,7 @@
     "imprecise float speed compiler option",
     "accountant here, why does the quicker setting change my cents"
   ],
-  "examples": [
-    {
-      "work": "Clang",
-      "kind": "software",
-      "year": null,
-      "how": "Offers the option as a bundle of separate floating-point relaxations."
-    },
-    {
-      "work": "GCC",
-      "kind": "software",
-      "year": null,
-      "how": "Offers a compiler option that relaxes floating-point rules for speed."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Options That Control Optimization (GCC)",

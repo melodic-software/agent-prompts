@@ -13,20 +13,7 @@
     "grains shade one another, dimmer gleam",
     "short people behind tall ones at a concert, same with the grains on a surface"
   ],
-  "examples": [
-    {
-      "work": "Microfacet Models for Refraction through Rough Surfaces",
-      "kind": "paper",
-      "year": 2007,
-      "how": "Derives such a factor for rough reflection and refraction."
-    },
-    {
-      "work": "A Reflectance Model for Computer Graphics",
-      "kind": "paper",
-      "year": 1982,
-      "how": "Includes a factor for small grooves that block light."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "glTF 2.0 Specification",

@@ -13,14 +13,7 @@
     "weave two numbers into one",
     "librarian, one shelf number per map square, so nearby places stand side by side"
   ],
-  "examples": [
-    {
-      "work": "Maximizing Parallelism in the Construction of BVHs, Octrees, and k-d Trees",
-      "kind": "paper",
-      "year": 2012,
-      "how": "Sorts objects by such codes to build trees on the graphics processor."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Physically Based Rendering: Bounding Volume Hierarchies",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Wikipedia: Z-order curve",
+      "title": "Z-order curve",
       "url": "https://en.wikipedia.org/wiki/Z-order_curve",
       "kind": "reference",
       "checked": "2027-01-01"

@@ -13,23 +13,10 @@
     "modes inside modes diagram",
     "russian dolls, but the dolls are moods of a monster"
   ],
-  "examples": [
-    {
-      "work": "Unity",
-      "kind": "software",
-      "year": null,
-      "how": "Its animation editor can nest state machines inside one another."
-    },
-    {
-      "work": "Unreal Engine",
-      "kind": "software",
-      "year": null,
-      "how": "Its StateTree tool arranges states in a hierarchy."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "Hierarchical finite-state machine - Wikipedia",
+      "title": "Hierarchical finite-state machine",
       "url": "https://en.wikipedia.org/wiki/Hierarchical_finite-state_machine",
       "kind": "reference",
       "checked": "2027-01-01"

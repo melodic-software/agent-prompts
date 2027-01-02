@@ -1,0 +1,50 @@
+{
+  "term": "ASCII graphics",
+  "aka": [],
+  "meaning": "A game or picture built only from keyboard characters: a hash sign is a wall, a letter is a monster, an at sign is you.",
+  "definition": "Graphics composed of text characters on a grid in place of drawn images.",
+  "phrases": [
+    "game where the hero is an at sign and monsters are letters",
+    "show a map using only letters and symbols instead of images",
+    "the dungeon made of typed characters in NetHack",
+    "i can't draw, can i make a dungeon game with just my keyboard's signs",
+    "dwarf fortress before the version with pictures, everything was letters and symbols",
+    "a capital d just breathed fire on me, i guess that was the dragon",
+    "pictures made from typewriter signs",
+    "my mother typed portraits out of x's and commas, now i want a game"
+  ],
+  "examples": [
+    {
+      "work": "Dwarf Fortress",
+      "kind": "game",
+      "year": 2006,
+      "how": "The classic version shows a whole fortress in character symbols"
+    },
+    {
+      "work": "NetHack",
+      "kind": "game",
+      "year": 1987,
+      "how": "Letters stand for monsters, and lines form the rooms"
+    },
+    {
+      "work": "Rogue",
+      "kind": "game",
+      "year": 1980,
+      "how": "The dungeon, its treasure and the hero are typed characters"
+    }
+  ],
+  "sources": [
+    {
+      "title": "gamestudies.org",
+      "url": "https://gamestudies.org/2403/articles/cartlidge",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "webthesis.biblio.polito.it",
+      "url": "https://webthesis.biblio.polito.it/secure/38944/1/tesi.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

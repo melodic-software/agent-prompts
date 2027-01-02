@@ -13,20 +13,7 @@
     "global lookup for logger and audio",
     "like a hotel reception, you ask for a plumber and they send one, but in code"
   ],
-  "examples": [
-    {
-      "work": "Game Programming Patterns",
-      "kind": "book",
-      "year": 2014,
-      "how": "A chapter shows it with a game's audio system."
-    },
-    {
-      "work": "Inversion of Control Containers and the Dependency Injection pattern",
-      "kind": "paper",
-      "year": 2004,
-      "how": "Martin Fowler compares it with handing in dependencies."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Service locator pattern",

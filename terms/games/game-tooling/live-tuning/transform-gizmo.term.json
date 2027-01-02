@@ -13,32 +13,7 @@
     "arrows rings boxes drag selected thing",
     "where are the handles on this 3d thing, like on a suitcase"
   ],
-  "examples": [
-    {
-      "work": "Autodesk Maya",
-      "kind": "software",
-      "year": null,
-      "how": "Move, rotate and scale tools show manipulators on the object."
-    },
-    {
-      "work": "Blender",
-      "kind": "software",
-      "year": null,
-      "how": "Handles for moving, rotating and scaling can appear on the selection."
-    },
-    {
-      "work": "Unity",
-      "kind": "software",
-      "year": null,
-      "how": "Move, rotate and scale tools draw colored handles on the object."
-    },
-    {
-      "work": "Unreal Engine",
-      "kind": "software",
-      "year": null,
-      "how": "The selected object shows handles for its current transform tool."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Position GameObjects, Unity Manual",

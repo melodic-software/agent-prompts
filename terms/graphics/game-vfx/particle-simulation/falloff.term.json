@@ -13,20 +13,7 @@
     "strong in middle, weak outside",
     "like warming your hands at a campfire, three steps back and it's nothing"
   ],
-  "examples": [
-    {
-      "work": "Blender",
-      "kind": "software",
-      "year": null,
-      "how": "Force fields have settings for how their strength drops with distance."
-    },
-    {
-      "work": "Cinema 4D",
-      "kind": "software",
-      "year": null,
-      "how": "Effectors change copies less and less toward the edge of a field."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Blender Manual: Force fields",

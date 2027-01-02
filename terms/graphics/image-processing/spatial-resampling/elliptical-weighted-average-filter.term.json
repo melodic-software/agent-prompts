@@ -13,32 +13,7 @@
     "egg shaped footprint texture sampling",
     "flashlight held at a slant makes a stretched spot, now average the paint inside it"
   ],
-  "examples": [
-    {
-      "work": "Physically Based Rendering",
-      "kind": "book",
-      "year": 2004,
-      "how": "Explains EWA as a texture filter, with working code."
-    },
-    {
-      "work": "Fundamentals of Texture Mapping and Image Warping",
-      "kind": "paper",
-      "year": 1989,
-      "how": "Paul Heckbert's thesis develops the theory of elliptical filters."
-    },
-    {
-      "work": "ImageMagick",
-      "kind": "software",
-      "year": null,
-      "how": "Uses elliptical resampling for its distort operations."
-    },
-    {
-      "work": "mpv",
-      "kind": "software",
-      "year": null,
-      "how": "The video player offers EWA scalers for resizing video."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Image Texture, Physically Based Rendering",

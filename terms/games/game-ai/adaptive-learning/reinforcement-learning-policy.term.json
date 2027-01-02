@@ -13,20 +13,7 @@
     "situation in, action out",
     "is that the same as an insurance paper, this thing a trained robot follows"
   ],
-  "examples": [
-    {
-      "work": "Human-level control through deep reinforcement learning",
-      "kind": "paper",
-      "year": 2015,
-      "how": "A network's action estimates decide each joystick move in Atari games."
-    },
-    {
-      "work": "Unity ML-Agents",
-      "kind": "software",
-      "year": null,
-      "how": "Trains behaviors for game characters and saves them as networks to run."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Reinforcement learning",

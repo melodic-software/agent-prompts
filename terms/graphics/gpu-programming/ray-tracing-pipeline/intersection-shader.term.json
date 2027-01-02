@@ -13,14 +13,7 @@
     "custom formula ray hit test code",
     "math teacher: where can i put my quadratic equation so that the card uses it for light"
   ],
-  "examples": [
-    {
-      "work": "DirectX Raytracing",
-      "kind": "standard",
-      "year": 2018,
-      "how": "Defines this shader type for procedural shapes inside bounding boxes."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "DirectX Raytracing (DXR) Functional Spec",

@@ -13,26 +13,7 @@
     "thin white outlines, two thresholds",
     "make my holiday photo into a colouring page with really skinny lines"
   ],
-  "examples": [
-    {
-      "work": "A Computational Approach to Edge Detection",
-      "kind": "paper",
-      "year": 1986,
-      "how": "John Canny's article that presents the method"
-    },
-    {
-      "work": "ControlNet",
-      "kind": "software",
-      "year": null,
-      "how": "Can steer AI image generation with such outlines"
-    },
-    {
-      "work": "OpenCV",
-      "kind": "software",
-      "year": null,
-      "how": "Provides it as a ready-made function"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "FFmpeg filters documentation",

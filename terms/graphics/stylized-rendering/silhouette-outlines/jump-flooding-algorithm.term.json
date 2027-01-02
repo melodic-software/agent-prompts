@@ -13,14 +13,7 @@
     "nearest seed pixel halving steps",
     "gossip game: shout across the field first, then to nearer kids, until all know the closest teacher"
   ],
-  "examples": [
-    {
-      "work": "Jump Flooding in GPU with Applications to Voronoi Diagram and Distance Transform",
-      "kind": "paper",
-      "year": 2006,
-      "how": "Introduces the algorithm and uses it for Voronoi diagrams."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Jump flooding algorithm",

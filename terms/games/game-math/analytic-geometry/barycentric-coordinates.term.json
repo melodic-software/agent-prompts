@@ -13,14 +13,7 @@
     "three corner weights in a triangle",
     "three friends hold a cloth by its corners, how much does each carry if i sit here"
   ],
-  "examples": [
-    {
-      "work": "DirectX Raytracing",
-      "kind": "software",
-      "year": null,
-      "how": "Triangle hits report the hit spot as corner weights."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "cg.tuwien.ac.at",

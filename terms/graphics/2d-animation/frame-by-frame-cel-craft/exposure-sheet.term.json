@@ -13,30 +13,17 @@
     "tall form listing drawings and sounds",
     "is there an orchestra score for cartoons, with voice, picture and camera side by side"
   ],
-  "examples": [
-    {
-      "work": "The Animator's Survival Kit",
-      "kind": "book",
-      "year": 2001,
-      "how": "Explains how animators plan scenes on these sheets."
-    },
-    {
-      "work": "OpenToonz",
-      "kind": "software",
-      "year": null,
-      "how": "Arranges drawings in a table with one row per frame."
-    }
-  ],
+  "examples": [],
   "sources": [
+    {
+      "title": "About Exposure",
+      "url": "https://docs.toonboom.com/help/harmony-20/essentials/timing/about-exposure.html",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
     {
       "title": "Exposure sheet",
       "url": "https://en.wikipedia.org/wiki/Exposure_sheet",
-      "kind": "reference",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "wikipedia.com",
-      "url": "https://wikipedia.com/wiki/2D_Animation",
       "kind": "reference",
       "checked": "2027-01-01"
     }

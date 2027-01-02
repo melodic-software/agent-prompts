@@ -13,21 +13,20 @@
     "one filler sheet halfway there",
     "stairs between two floors, what is one single step called in a cartoon"
   ],
-  "examples": [
+  "examples": [],
+  "sources": [
     {
-      "work": "The Animator's Survival Kit",
-      "kind": "book",
-      "year": 2001,
-      "how": "Explains how these drawings are placed between the main ones."
+      "title": "data.epo.org",
+      "url": "https://data.epo.org/publication-server/rest/v1.2/patents/EP2315179NWA2/document.pdf",
+      "kind": "official",
+      "checked": "2027-01-02"
     },
     {
-      "work": "Snow White and the Seven Dwarfs",
-      "kind": "film",
-      "year": 1937,
-      "how": "Assistants drew the steps between the animators' main drawings."
-    }
-  ],
-  "sources": [
+      "title": "EUROGRAPHICS 2010 / T. Akenine-Möller and M. Zwicker",
+      "url": "https://media.disneyanimation.com/uploads/production/publication_asset/120/asset/Whi10.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
     {
       "title": "Inbetweening",
       "url": "https://en.wikipedia.org/wiki/Inbetweening",
@@ -35,10 +34,10 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "wikipedia.com",
-      "url": "https://wikipedia.com/wiki/2D_Animation",
-      "kind": "reference",
-      "checked": "2027-01-01"
+      "title": "la.disneyresearch.com",
+      "url": "https://la.disneyresearch.com/?p=14628",
+      "kind": "trade",
+      "checked": "2027-01-02"
     }
   ]
 }

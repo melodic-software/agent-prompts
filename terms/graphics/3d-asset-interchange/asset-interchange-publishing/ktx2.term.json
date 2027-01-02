@@ -13,20 +13,7 @@
     "gpu ready texture container file",
     "crate of nested picture sizes, big to tiny, sealed for shipping to the video card"
   ],
-  "examples": [
-    {
-      "work": "Babylon.js",
-      "kind": "software",
-      "year": null,
-      "how": "Loads textures from these files in the browser."
-    },
-    {
-      "work": "three.js",
-      "kind": "software",
-      "year": null,
-      "how": "Has a loader for textures stored in these files."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "KTX File Format Specification 2.0",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "glTF",
+      "title": "GlTF",
       "url": "https://en.wikipedia.org/wiki/GlTF",
       "kind": "reference",
       "checked": "2027-01-01"

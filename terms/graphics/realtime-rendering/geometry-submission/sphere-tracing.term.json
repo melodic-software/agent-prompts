@@ -13,20 +13,7 @@
     "distance guided steps along ray",
     "blind man asks how far the nearest thing is, walks exactly that far, and asks again"
   ],
-  "examples": [
-    {
-      "work": "Sphere Tracing: A Geometric Method for the Antialiased Ray Tracing of Implicit Surfaces",
-      "kind": "paper",
-      "year": 1996,
-      "how": "John C. Hart's paper that gave the method its name."
-    },
-    {
-      "work": "Shadertoy",
-      "kind": "website",
-      "year": null,
-      "how": "Many scenes without triangles are drawn this way."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Sphere tracing",

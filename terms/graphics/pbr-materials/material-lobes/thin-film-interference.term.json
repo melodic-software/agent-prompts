@@ -13,14 +13,7 @@
     "swirly color sheen oily layer",
     "does somebody put paint in bubbles or why are they pink and green"
   ],
-  "examples": [
-    {
-      "work": "A Practical Extension to Microfacet Theory for the Modeling of Varying Iridescence",
-      "kind": "paper",
-      "year": 2017,
-      "how": "Paper by Belcour and Barla that adds thin films to rendered materials"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "OpenPBR Surface specification",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Thin-film interference - Wikipedia",
+      "title": "Thin-film interference",
       "url": "https://en.wikipedia.org/wiki/Thin-film_interference",
       "kind": "reference",
       "checked": "2027-01-01"

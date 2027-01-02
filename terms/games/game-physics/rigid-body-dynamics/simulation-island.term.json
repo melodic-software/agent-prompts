@@ -13,14 +13,7 @@
     "connected clumps solved alone",
     "like households in quarantine: whoever touches whom counts as one bunch"
   ],
-  "examples": [
-    {
-      "work": "Box2D",
-      "kind": "software",
-      "year": null,
-      "how": "The engine groups touching bodies and puts whole groups to sleep."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Box2D documentation: Simulation",

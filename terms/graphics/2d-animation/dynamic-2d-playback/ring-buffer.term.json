@@ -19,12 +19,6 @@
       "kind": "software",
       "year": null,
       "how": "Keeps its log messages in a fixed buffer that overwrites the oldest."
-    },
-    {
-      "work": "LMAX Disruptor",
-      "kind": "software",
-      "year": null,
-      "how": "Passes messages between threads through a preallocated circle of slots."
     }
   ],
   "sources": [
@@ -35,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Circular buffer (Wikipedia)",
+      "title": "Circular buffer",
       "url": "https://en.wikipedia.org/wiki/Circular_buffer",
       "kind": "reference",
       "checked": "2027-01-01"

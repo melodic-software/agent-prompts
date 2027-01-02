@@ -1,0 +1,31 @@
+{
+  "term": "Joint limit",
+  "aka": ["Joint rotation limit"],
+  "meaning": "A setting that stops a figure's knee from folding forward or its head from spinning all the way round, by saying how far each part may turn.",
+  "definition": "Constraint on the minimum and maximum rotation that a skeleton or ragdoll joint may reach.",
+  "phrases": [
+    "knee of my character bends the wrong way",
+    "stop an elbow from turning further than a real one can",
+    "falling body in a game folds into impossible shapes",
+    "when i drag the hand the elbow snaps backwards, how do i forbid that",
+    "the girl's neck in the exorcist goes right round, my character's must not",
+    "i turn the head and it just keeps going, further than an owl's",
+    "stop knee bending backwards",
+    "like a doorstop, but for a computer man's knee"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "MuJoCo documentation: Computation",
+      "url": "https://mujoco.readthedocs.io/en/stable/computation/index.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "sidefx.com",
+      "url": "https://www.sidefx.com/docs/houdini/crowds/ragdoll.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

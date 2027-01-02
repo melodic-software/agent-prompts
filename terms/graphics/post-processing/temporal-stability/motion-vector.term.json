@@ -13,20 +13,7 @@
     "per pixel movement direction and distance",
     "little arrows on a weather map for wind, but for everything that moves on screen"
   ],
-  "examples": [
-    {
-      "work": "AMD FidelityFX Super Resolution",
-      "kind": "software",
-      "year": null,
-      "how": "Its temporal versions use them to reuse detail from earlier frames."
-    },
-    {
-      "work": "NVIDIA DLSS",
-      "kind": "software",
-      "year": null,
-      "how": "Takes them from the game to line up earlier frames."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Motion vectors in HDRP",

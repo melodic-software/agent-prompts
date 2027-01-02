@@ -1,0 +1,38 @@
+{
+  "term": "Frame duration",
+  "aka": ["per-frame duration", "frame delay"],
+  "meaning": "How long one single picture of a moving character stays on screen before the next one appears, set separately for each picture.",
+  "definition": "Time an animation frame stays on screen, in milliseconds, ticks or film frames.",
+  "phrases": [
+    "one picture of my sprite should stay on screen longer than the others",
+    "make the wind-up of a punch linger and the strike flash by",
+    "my animated GIF plays every picture for the same length of time",
+    "blink should be super short but the open eyes should stay for seconds",
+    "aseprite shows a number of milliseconds for every picture",
+    "i typed 100 under one picture and 500 under the next, now that one stays",
+    "milliseconds for each single picture",
+    "beach photo stays up longer in my slideshow, can my little gif man do that"
+  ],
+  "examples": [
+    {
+      "work": "GIF89a",
+      "kind": "standard",
+      "year": 1989,
+      "how": "The file can store a delay for each picture."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Frame duration, Aseprite documentation",
+      "url": "https://www.aseprite.org/docs/frame-duration/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "slynyrd.com",
+      "url": "https://www.slynyrd.com/blog/2019/11/12/pixelblog-23-parallax-scrolling",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

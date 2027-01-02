@@ -1,0 +1,25 @@
+{
+  "term": "Angular distortion",
+  "aka": ["angle distortion"],
+  "meaning": "Square corners turn into slanted ones when the skin of a 3D model is laid flat, so a checkerboard on it looks skewed, even where the squares keep their size.",
+  "definition": "UV distortion in which angles on the 3D surface change in the flattened 2D layout.",
+  "phrases": [
+    "checker squares on my model turn into slanted diamonds",
+    "keep right angles square when I flatten a 3D model",
+    "brick pattern leans sideways on a curved vase",
+    "logo on my model leans over like italics although its size is right",
+    "blender overlay that colors my flattened model from blue to red, set to angle",
+    "the tartan on the sleeve no longer has right angles",
+    "skewed checks after flattening",
+    "tailor here, the grain of the fabric runs crooked across the shoulder of my 3d figure"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Triangulated Surface Mesh Parameterization",
+      "url": "https://doc.cgal.org/latest/Surface_mesh_parameterization/index.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

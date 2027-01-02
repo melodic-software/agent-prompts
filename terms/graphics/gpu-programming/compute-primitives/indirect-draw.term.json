@@ -13,14 +13,7 @@
     "draw arguments read from gpu memory",
     "waiter writes the order on a slip in the kitchen, and the cook cooks whatever the slip says"
   ],
-  "examples": [
-    {
-      "work": "GPU-Driven Rendering Pipelines",
-      "kind": "paper",
-      "year": 2015,
-      "how": "A conference talk that builds the rendering of large scenes on it."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Microsoft Learn: Indirect drawing",

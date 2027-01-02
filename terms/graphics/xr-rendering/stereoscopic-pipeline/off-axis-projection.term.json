@@ -1,0 +1,49 @@
+{
+  "term": "Off-axis projection",
+  "aka": ["off-center projection", "asymmetric frustum", "off-axis perspective projection"],
+  "meaning": "The picture is calculated for an eye that is not in front of the screen's middle, so the view is skewed, like looking through a window from one side.",
+  "definition": "Perspective projection with an asymmetric frustum, its principal axis missing the image center.",
+  "phrases": [
+    "make my monitor look like a window when I move sideways",
+    "3D camera where the view is wider on one side",
+    "why do left and right eye cameras have lopsided views",
+    "projector wall is to my left, the scene must be skewed for where i stand",
+    "mandalorian led wall, background looks right only from the camera's spot",
+    "i tip the viewing pyramid to one side instead of turning the camera",
+    "lopsided camera pyramid, fixed screen",
+    "architecture photographer's shift lens keeps towers straight, i need that for a 3d camera"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Canted Displays and Asymmetric Frustums",
+      "url": "https://docs.vulkan.org/tutorial/latest/OpenXR_Vulkan_Spatial_Computing/11_Canted_Displays/01_introduction.html",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Tech Note: Asymmetric Field of View FAQ",
+      "url": "https://developers.meta.com/vr/blog/tech-note-asymmetric-field-of-view-faq/",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "A Practical Guide to Implementing Off-Axis Stereo Projection Using Existing Ray Tracing Libraries",
+      "url": "https://arxiv.org/pdf/2311.05887",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Calculating Stereo Pairs",
+      "url": "https://paulbourke.net/stereographics/stereorender/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Off-axis projection system for virtual production (nDisplay) #1406",
+      "url": "https://www.github.com/UPBGE/upbge/discussions/1406",
+      "kind": "community",
+      "checked": "2027-01-02"
+    }
+  ]
+}

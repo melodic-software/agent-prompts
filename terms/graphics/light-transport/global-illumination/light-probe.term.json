@@ -13,14 +13,7 @@
     "stored light spot for moving characters",
     "a little nose in the air that smells how bright it is here and tells the characters"
   ],
-  "examples": [
-    {
-      "work": "Unity",
-      "kind": "software",
-      "year": null,
-      "how": "Developers place groups of them around levels for moving objects."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Light Probes, Unity Manual",
@@ -35,7 +28,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Wikipedia: Fixed-function pipeline",
+      "title": "Fixed-function pipeline",
       "url": "https://en.wikipedia.org/wiki/Fixed-function_pipeline",
       "kind": "reference",
       "checked": "2027-01-01"

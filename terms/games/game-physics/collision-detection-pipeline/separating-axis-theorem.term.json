@@ -13,14 +13,7 @@
     "project polygons look for gap",
     "can i push a sheet of cardboard between the two crates, then they are not touching"
   ],
-  "examples": [
-    {
-      "work": "Box2D",
-      "kind": "software",
-      "year": null,
-      "how": "This physics engine tests polygons against each other with it."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "SAT (Separating Axis Theorem)",
@@ -35,7 +28,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Hyperplane separation theorem (Wikipedia)",
+      "title": "Separating axis theorem",
       "url": "https://en.wikipedia.org/wiki/Separating_axis_theorem",
       "kind": "reference",
       "checked": "2027-01-01"

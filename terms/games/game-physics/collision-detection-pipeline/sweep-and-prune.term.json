@@ -13,14 +13,7 @@
     "sorted intervals give candidate pairs",
     "hotel clerk: order the stays by arrival and you see at once which guests overlap"
   ],
-  "examples": [
-    {
-      "work": "PhysX",
-      "kind": "software",
-      "year": null,
-      "how": "Offers it as one of its methods for finding candidate pairs."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "MuJoCo documentation: Computation",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Sweep and prune (Wikipedia)",
+      "title": "Sweep and prune",
       "url": "https://en.wikipedia.org/wiki/Sweep_and_prune",
       "kind": "reference",
       "checked": "2027-01-01"

@@ -13,26 +13,7 @@
     "coded planks and rust, no photo",
     "a knitting pattern is instructions, not a photo of the sweater, same for surfaces"
   ],
-  "examples": [
-    {
-      "work": ".kkrieger",
-      "kind": "game",
-      "year": 2004,
-      "how": "Creates its surfaces from rules to fit in a tiny file"
-    },
-    {
-      "work": "An Image Synthesizer",
-      "kind": "paper",
-      "year": 1985,
-      "how": "Ken Perlin makes marble, fire and water from noise functions"
-    },
-    {
-      "work": "Substance 3D Designer",
-      "kind": "software",
-      "year": null,
-      "how": "Artists connect nodes that generate surface patterns"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "bydlinski 2015 gapaot Thesis",
@@ -41,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Wikipedia: Procedural texture",
+      "title": "Procedural texture",
       "url": "https://en.wikipedia.org/wiki/Procedural_texture",
       "kind": "reference",
       "checked": "2027-01-01"

@@ -13,20 +13,7 @@
     "directional sound leads to goal",
     "like the ticking at the crosswalk, it tells me which way to walk, but in games"
   ],
-  "examples": [
-    {
-      "work": "The Last of Us Part II",
-      "kind": "game",
-      "year": 2020,
-      "how": "A scan plays tones from the direction of nearby items and enemies."
-    },
-    {
-      "work": "Microsoft Soundscape",
-      "kind": "software",
-      "year": null,
-      "how": "Headphones played a sound from the direction of a chosen place."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Microsoft Soundscape",
@@ -37,12 +24,6 @@
     {
       "title": "ar5iv.labs.arxiv.org",
       "url": "https://ar5iv.labs.arxiv.org/html/2208.14573",
-      "kind": "academic",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "par.nsf.gov",
-      "url": "https://par.nsf.gov/servlets/purl/10433847",
       "kind": "academic",
       "checked": "2027-01-01"
     }

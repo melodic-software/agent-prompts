@@ -13,26 +13,7 @@
     "merged proxy mesh for distant clusters",
     "on my map a town is one dot until i zoom in, same for 3d houses"
   ],
-  "examples": [
-    {
-      "work": "Fortnite",
-      "kind": "game",
-      "year": 2017,
-      "how": "From the air, distant places appear as simplified merged models."
-    },
-    {
-      "work": "Cesium",
-      "kind": "software",
-      "year": null,
-      "how": "Maps load coarse city tiles first and refine them when near."
-    },
-    {
-      "work": "Unreal Engine",
-      "kind": "software",
-      "year": null,
-      "how": "Can build merged stand-ins for distant parts of a level."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "3D Tiles Specification, Open Geospatial Consortium",
@@ -41,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Level of detail (computer graphics), Wikipedia",
+      "title": "Level of detail (computer graphics)",
       "url": "https://en.wikipedia.org/wiki/Level_of_detail_(computer_graphics)",
       "kind": "reference",
       "checked": "2027-01-01"

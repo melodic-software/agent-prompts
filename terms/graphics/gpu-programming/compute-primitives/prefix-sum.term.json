@@ -13,14 +13,7 @@
     "add up everything before each entry",
     "bank statement: every line shows what was in the account before that line"
   ],
-  "examples": [
-    {
-      "work": "GPU Gems 3",
-      "kind": "book",
-      "year": 2007,
-      "how": "Has a chapter on computing it in parallel with CUDA."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Prefix sum",

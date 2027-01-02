@@ -13,14 +13,7 @@
     "resistance while already sliding",
     "hands burn when i slide down the gym rope, what is that rubbing called"
   ],
-  "examples": [
-    {
-      "work": "Unity",
-      "kind": "software",
-      "year": null,
-      "how": "Physics materials have separate static and dynamic friction values."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "PhysX: Rigid Body Dynamics",
@@ -35,7 +28,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Wikipedia: Friction",
+      "title": "Kinetic friction",
       "url": "https://en.wikipedia.org/wiki/Kinetic_friction",
       "kind": "reference",
       "checked": "2027-01-01"

@@ -13,14 +13,7 @@
     "one table row handle plus parameters",
     "one index card in the file box: which worker to call, and his notes on the back"
   ],
-  "examples": [
-    {
-      "work": "DirectX Raytracing",
-      "kind": "standard",
-      "year": 2018,
-      "how": "Defines it as a shader identifier followed by local root arguments."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "DirectX Raytracing (DXR) Functional Spec",

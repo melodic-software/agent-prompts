@@ -13,26 +13,7 @@
     "reusable grip and bounce preset",
     "shoe maker: where do i say this sole is leather and that one gum, for grip and spring"
   ],
-  "examples": [
-    {
-      "work": "PhysX",
-      "kind": "software",
-      "year": null,
-      "how": "Each shape refers to one or more of them."
-    },
-    {
-      "work": "Unity",
-      "kind": "software",
-      "year": null,
-      "how": "An asset that stores friction and bounciness for colliders."
-    },
-    {
-      "work": "Unreal Engine",
-      "kind": "software",
-      "year": null,
-      "how": "An asset with friction, restitution, density and surface type."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Unity Manual: Physics Material",

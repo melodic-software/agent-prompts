@@ -13,14 +13,7 @@
     "red yellow pigment hair",
     "which ink does nature use for carrot-tops, and why don't i have any"
   ],
-  "examples": [
-    {
-      "work": "Blender",
-      "kind": "software",
-      "year": null,
-      "how": "Its hair shader has settings for the amount and redness of melanin."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Scattering from Hair - Physically Based Rendering, 4th edition",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Melanin - Wikipedia",
+      "title": "Melanin",
       "url": "https://en.wikipedia.org/wiki/Melanin",
       "kind": "reference",
       "checked": "2027-01-01"

@@ -13,20 +13,7 @@
     "light gray mirrors, dark gray chalky",
     "i shine shoes, mark white where i rubbed and black where i did not"
   ],
-  "examples": [
-    {
-      "work": "Marmoset Toolbag",
-      "kind": "software",
-      "year": null,
-      "how": "Its materials accept gloss as an alternative to roughness."
-    },
-    {
-      "work": "Unity",
-      "kind": "software",
-      "year": null,
-      "how": "Its standard materials describe surfaces by smoothness instead of roughness."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Marmoset: Physically Based Rendering, and You Can Too",

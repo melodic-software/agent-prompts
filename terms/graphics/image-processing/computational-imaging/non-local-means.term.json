@@ -13,20 +13,7 @@
     "average similar patches denoise",
     "comparing many bricks of one dirty wall to learn what a clean brick looks like"
   ],
-  "examples": [
-    {
-      "work": "A non-local algorithm for image denoising",
-      "kind": "paper",
-      "year": 2005,
-      "how": "Introduced the method, by Buades, Coll and Morel."
-    },
-    {
-      "work": "OpenCV",
-      "kind": "software",
-      "year": null,
-      "how": "Includes ready-made denoising functions based on it."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "OpenCV: Image Denoising",

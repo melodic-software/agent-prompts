@@ -13,14 +13,7 @@
     "light bounces repeatedly inside cloud",
     "light is a pinball in there and hits a hundred bumpers before it gets out"
   ],
-  "examples": [
-    {
-      "work": "Deep Scattering: Rendering Atmospheric Clouds with Radiance-Predicting Neural Networks",
-      "kind": "paper",
-      "year": 2017,
-      "how": "Predicts the many bounces inside clouds with a neural network."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Scattering from Hair - Physically Based Rendering, 4th edition",

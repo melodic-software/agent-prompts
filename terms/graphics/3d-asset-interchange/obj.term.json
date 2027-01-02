@@ -1,0 +1,43 @@
+{
+  "term": "OBJ",
+  "aka": ["Wavefront OBJ"],
+  "meaning": "A simple, readable file for passing a still digital model between programs, with its points and faces listed line by line.",
+  "definition": "Plain-text 3D geometry format storing vertex positions, texture coordinates, normals and faces.",
+  "phrases": [
+    "3D model file that I can open in a text editor",
+    "file with lines starting with v and f",
+    "simple way to move a still model between programs",
+    "i need to send my static model to a program that cannot read blender files",
+    "that old wavefront thing almost every modelling program can import and export",
+    "i opened the model in notepad and saw rows of numbers after letters",
+    "text model export with mtl companion",
+    "the printing shop lady asked for the shape file you can read like a list"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary of computer graphics",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_graphics",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What Are Interchange Formats? FBX, OBJ, STL and 3MF",
+      "url": "https://unity.com/glossary/interchange-formats",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GitHub - InteractiveComputerGraphics/splashsurf: Surface reconstruction library and CLI for particle data from SPH simulations, written in Rust. · GitHub",
+      "url": "https://github.com/InteractiveComputerGraphics/splashsurf",
+      "kind": "community",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Fortnite Glossary | Fortnite Documentation | Epic Developer Community",
+      "url": "https://dev.epicgames.com/documentation/en-us/fortnite/fortnite-glossary",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

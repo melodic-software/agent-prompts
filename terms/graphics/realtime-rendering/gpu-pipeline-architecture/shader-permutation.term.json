@@ -13,20 +13,7 @@
     "precompiled gpu program per feature switch",
     "same cake recipe baked once with nuts and once without, you grab the right one"
   ],
-  "examples": [
-    {
-      "work": "Unity",
-      "kind": "software",
-      "year": null,
-      "how": "Keywords in a shader create separately compiled variants."
-    },
-    {
-      "work": "Unreal Engine",
-      "kind": "software",
-      "year": null,
-      "how": "Static switches in materials create separately compiled versions."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Shader variants (Unity Manual)",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Wikipedia: Micro stuttering",
+      "title": "Micro stuttering",
       "url": "https://en.wikipedia.org/wiki/Micro_stuttering",
       "kind": "reference",
       "checked": "2027-01-01"

@@ -1,0 +1,31 @@
+{
+  "term": "Packet loss concealment",
+  "aka": ["PLC"],
+  "meaning": "When bits of a voice call get lost on the internet, the gaps are filled with a plausible guess of the missing sound, so you hardly notice.",
+  "definition": "Receiver processing that substitutes plausible audio for lost or late packets.",
+  "phrases": [
+    "voice chat turns robotic for a moment when the Wi-Fi is weak",
+    "fill tiny gaps in a call so that speech does not chop",
+    "teammates' voices stretch and fade strangely during lag",
+    "calls from the train break up, can the app make up the missing bits",
+    "my friend on discord sounds like a robot for a second when his internet dies",
+    "her last syllable drags on for a moment, then she sounds normal again",
+    "guess missing bits of call",
+    "i restore paintings and fill in the holes, who does that for a phone talk"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Packet loss concealment",
+      "url": "https://en.wikipedia.org/wiki/Packet_loss_concealment",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "bloggeek.me",
+      "url": "https://bloggeek.me/webrtcglossary/neteq/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -13,26 +13,7 @@
     "visitor clicks scrolling recording playback",
     "shopkeeper: can i see the security camera footage for my online store"
   ],
-  "examples": [
-    {
-      "work": "Hotjar",
-      "kind": "software",
-      "year": null,
-      "how": "Plays back recordings of website visitors."
-    },
-    {
-      "work": "Microsoft Clarity",
-      "kind": "software",
-      "year": null,
-      "how": "Offers recordings of visits together with heatmaps."
-    },
-    {
-      "work": "Sentry",
-      "kind": "software",
-      "year": null,
-      "how": "Shows a replay of the visit next to an error."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Frustration Signals (Datadog documentation)",
@@ -41,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Session replay | Wikipedia",
+      "title": "Session replay",
       "url": "https://en.wikipedia.org/wiki/Session_replay",
       "kind": "reference",
       "checked": "2027-01-01"

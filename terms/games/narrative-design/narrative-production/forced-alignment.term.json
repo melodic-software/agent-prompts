@@ -13,20 +13,7 @@
     "match text to audio timing",
     "i have the sentence and the tape and need the exact moment each s begins"
   ],
-  "examples": [
-    {
-      "work": "Montreal Forced Aligner",
-      "kind": "software",
-      "year": null,
-      "how": "Aligns recordings with transcripts at the level of words and speech sounds"
-    },
-    {
-      "work": "WhisperX",
-      "kind": "software",
-      "year": null,
-      "how": "Aligns transcribed speech to get timestamps for each word"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "arxiv.org",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Forced alignment - Wikipedia",
+      "title": "Forced alignment",
       "url": "https://en.wikipedia.org/wiki/Forced_alignment",
       "kind": "reference",
       "checked": "2027-01-01"

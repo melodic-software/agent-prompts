@@ -13,20 +13,7 @@
     "general math program on graphics card",
     "can the picture chip in my pc also do sums, like for my physics homework"
   ],
-  "examples": [
-    {
-      "work": "Claybook",
-      "kind": "game",
-      "year": 2018,
-      "how": "The GPU simulates and shapes its clay world."
-    },
-    {
-      "work": "Unity",
-      "kind": "software",
-      "year": null,
-      "how": "Projects can contain such programs as their own asset type."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Direct3D 11: Compute Shader Overview",

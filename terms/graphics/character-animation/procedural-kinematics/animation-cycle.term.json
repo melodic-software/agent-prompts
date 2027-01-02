@@ -1,0 +1,38 @@
+{
+  "term": "Animation cycle",
+  "aka": ["Looping animation"],
+  "meaning": "A short movement whose end meets its beginning, so it can repeat forever without a visible seam, like steps, wing beats or a spinning wheel.",
+  "definition": "Animation whose last pose matches its first, so that it loops seamlessly.",
+  "phrases": [
+    "short movement that repeats forever without a visible jump",
+    "there is a hiccup each time my flying bird starts over",
+    "old cartoons where someone runs past the same background again and again",
+    "i want to draw eight steps and let him walk forever",
+    "the nyan cat video, cat flies on and on with the same few pictures",
+    "last picture fits the first one, so the bird flaps without end",
+    "endless repeating walk drawings",
+    "a merry-go-round of drawings, you never see where it starts again"
+  ],
+  "examples": [
+    {
+      "work": "Gertie the Dinosaur",
+      "kind": "film",
+      "year": 1914,
+      "how": "Some of the dinosaur's movements reuse the same drawings in a loop."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Spine User Guide: Keys",
+      "url": "https://esotericsoftware.com/spine-keys",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "slynyrd.com",
+      "url": "https://www.slynyrd.com/blog/2018/8/19/pixelblog-8-intro-to-animation",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

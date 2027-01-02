@@ -1,0 +1,57 @@
+{
+  "term": "Auto-runner",
+  "aka": ["auto-scrolling runner", "autorunner"],
+  "meaning": "Your character keeps running and cannot be stopped; all you do is jump, slide or change sides at the right moment.",
+  "definition": "Action game where the character moves forward automatically and the player times jumps, slides or lane changes.",
+  "phrases": [
+    "the figure runs all the time and I only tap to jump",
+    "Mario game for one thumb where he keeps running",
+    "I want a phone game that needs only one button",
+    "one hand holds the baby, so moving forward should happen for me and i only hop",
+    "geometry dash, the cube slides along and i just hop over the spikes",
+    "i reached the flag at the end of the level although i never once pressed right",
+    "constant movement, tap jump, short levels",
+    "mommy the little man has no brakes and i must make him hop"
+  ],
+  "examples": [
+    {
+      "work": "Super Mario Run",
+      "kind": "game",
+      "year": 2016,
+      "how": "Mario runs by himself and you tap to jump"
+    },
+    {
+      "work": "Geometry Dash",
+      "kind": "game",
+      "year": 2013,
+      "how": "A cube rushes through spikes in time with the music"
+    },
+    {
+      "work": "Canabalt",
+      "kind": "game",
+      "year": 2009,
+      "how": "Flee over rooftops with a single button"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Puzzle platformer",
+      "url": "https://en.wikipedia.org/wiki/Puzzle_platformer",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Auto-runner Games",
+      "url": "https://www.gamepressure.com/games/auto-runner/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "mariowiki.com",
+      "url": "https://www.mariowiki.com/Crouch",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

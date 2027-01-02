@@ -13,20 +13,7 @@
     "common color setup during editing",
     "a meeting where all speak english though nobody is english, for clips from many cameras"
   ],
-  "examples": [
-    {
-      "work": "Adobe Photoshop",
-      "kind": "software",
-      "year": null,
-      "how": "Its color settings let users choose one for RGB and CMYK."
-    },
-    {
-      "work": "DaVinci Resolve",
-      "kind": "software",
-      "year": null,
-      "how": "Its color management has a timeline color space setting."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "DaVinci Resolve 17 Reference Manual",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Rendering intent (Wikipedia)",
+      "title": "Rendering intent",
       "url": "https://en.wikipedia.org/wiki/Rendering_intent",
       "kind": "reference",
       "checked": "2027-01-01"

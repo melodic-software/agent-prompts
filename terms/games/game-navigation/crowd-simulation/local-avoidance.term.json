@@ -1,0 +1,31 @@
+{
+  "term": "Local avoidance",
+  "aka": ["Local collision avoidance"],
+  "meaning": "Walkers who already know their route sidestep other moving people at the last moment, so that they pass each other without bumping or getting stuck.",
+  "definition": "Short-range navigation that adjusts velocity moment to moment to avoid nearby agents and obstacles.",
+  "phrases": [
+    "characters walk into each other in the corridor and get stuck",
+    "two guards meeting in a hallway should step around each other",
+    "people with a planned route should dodge others who are also walking",
+    "shoppers block each other in the aisle, each has a route but nobody gives way",
+    "shibuya crossing, everybody streams through everybody and nobody crashes",
+    "two men come toward each other, at the last second one goes aside a bit",
+    "dodge moving people nearby while walking",
+    "waiter with a full tray weaves between the dancing guests to table five"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "doc.photonengine.com",
+      "url": "https://doc.photonengine.com/quantum/v3/addons/navigation-sdk/overview",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Local Avoidance (A* Pathfinding Project)",
+      "url": "https://arongranberg.com/astar/docs/localavoidance.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

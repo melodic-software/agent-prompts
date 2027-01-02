@@ -13,14 +13,7 @@
     "shrink white shape by pixels",
     "licking a lollipop evenly from all sides until the small ones are gone"
   ],
-  "examples": [
-    {
-      "work": "OpenCV",
-      "kind": "software",
-      "year": null,
-      "how": "Provides it as a function named erode."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "OpenCV: Morphological Transformations",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Erosion (morphology) - Wikipedia",
+      "title": "Erosion (morphology)",
       "url": "https://en.wikipedia.org/wiki/Erosion_(morphology)",
       "kind": "reference",
       "checked": "2027-01-01"

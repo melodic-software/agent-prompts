@@ -13,26 +13,7 @@
     "draw order by feet position",
     "class photo rule for little game people, the lower row stands in front"
   ],
-  "examples": [
-    {
-      "work": "Stardew Valley",
-      "kind": "game",
-      "year": 2016,
-      "how": "The farmer can walk behind and in front of trees."
-    },
-    {
-      "work": "Undertale",
-      "kind": "game",
-      "year": 2015,
-      "how": "Characters pass behind or in front of objects in the rooms."
-    },
-    {
-      "work": "Godot",
-      "kind": "software",
-      "year": null,
-      "how": "Can sort 2D objects by their vertical position."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "CanvasItem - Godot Engine documentation",

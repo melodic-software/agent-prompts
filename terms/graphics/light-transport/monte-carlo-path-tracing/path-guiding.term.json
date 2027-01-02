@@ -13,20 +13,7 @@
     "rays learn bright directions while rendering",
     "like ants that find sugar, and then more and more walk the same trail"
   ],
-  "examples": [
-    {
-      "work": "Practical Path Guiding for Efficient Light-Transport Simulation",
-      "kind": "paper",
-      "year": 2017,
-      "how": "Made the idea simple enough for wide use."
-    },
-    {
-      "work": "Blender",
-      "kind": "software",
-      "year": null,
-      "how": "The Cycles renderer offers it for hard-to-light scenes."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Blender Manual: Sampling",

@@ -13,23 +13,10 @@
     "cubic b c one third",
     "they asked people which picture looks best and built the scaling recipe from the votes"
   ],
-  "examples": [
-    {
-      "work": "Reconstruction Filters in Computer Graphics",
-      "kind": "paper",
-      "year": 1988,
-      "how": "Mitchell and Netravali introduce the filter family."
-    },
-    {
-      "work": "ImageMagick",
-      "kind": "software",
-      "year": null,
-      "how": "Offers it as the Mitchell filter for resizing."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "Mitchell-Netravali filters - Wikipedia",
+      "title": "Mitchell–Netravali filters",
       "url": "https://en.wikipedia.org/wiki/Mitchell%E2%80%93Netravali_filters",
       "kind": "reference",
       "checked": "2027-01-01"

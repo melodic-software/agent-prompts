@@ -13,14 +13,7 @@
     "picture from unphotographed angle",
     "show the crime scene as seen from the window, we only shot from the door"
   ],
-  "examples": [
-    {
-      "work": "NeRF: Representing Scenes as Neural Radiance Fields for View Synthesis",
-      "kind": "paper",
-      "year": 2020,
-      "how": "Computes new views of scenes from a set of photos."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "NeRF: Representing Scenes as Neural Radiance Fields for View Synthesis",

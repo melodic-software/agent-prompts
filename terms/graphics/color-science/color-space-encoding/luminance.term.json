@@ -13,20 +13,7 @@
     "light given off per area",
     "road sign engineer, how much light comes back from the white surface to the driver"
   ],
-  "examples": [
-    {
-      "work": "VESA DisplayHDR",
-      "kind": "standard",
-      "year": 2017,
-      "how": "Grades monitors partly by how many nits they reach."
-    },
-    {
-      "work": "Web Content Accessibility Guidelines 2.0",
-      "kind": "standard",
-      "year": 2008,
-      "how": "Calculates text contrast from its relative form."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "CSS Color Module Level 4",

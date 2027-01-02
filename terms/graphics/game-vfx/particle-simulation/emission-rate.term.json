@@ -13,14 +13,7 @@
     "sparks per second setting",
     "how often does the volcano burp out a new spark"
   ],
-  "examples": [
-    {
-      "work": "Unity",
-      "kind": "software",
-      "year": null,
-      "how": "Its Particle System sets how many particles appear per second."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Particle System Emission module - Unity Manual",

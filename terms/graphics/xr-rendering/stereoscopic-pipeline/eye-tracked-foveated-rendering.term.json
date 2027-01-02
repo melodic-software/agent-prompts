@@ -1,0 +1,38 @@
+{
+  "term": "Eye-tracked foveated rendering",
+  "aka": ["ETFR", "dynamic foveated rendering"],
+  "meaning": "The headset follows my gaze and draws only the spot I am looking at in full detail, moving that sharp spot along whenever my gaze moves.",
+  "definition": "Foveated rendering in which eye tracking moves the full-detail region to follow the user's gaze.",
+  "phrases": [
+    "Recording of my headset shows one sharp spot that jumps around with my gaze",
+    "Save graphics power by sharpening only where the player is looking",
+    "Racing game in a headset stays crisp wherever I look",
+    "my pc is too slow for two sharp pictures, but i only ever look at one point",
+    "playstation vr2 watches my pupils so the horizon game can skip the rest",
+    "on the tv my friend sees a clear circle wandering about, i see everything clear",
+    "pupil camera steers sharp picture area",
+    "my pupils are a flashlight and only the lit bit gets painted properly"
+  ],
+  "examples": [
+    {
+      "work": "PlayStation VR2",
+      "kind": "device",
+      "year": null,
+      "how": "Follows the eyes so games can concentrate detail where the player looks."
+    }
+  ],
+  "sources": [
+    {
+      "title": "unity.com",
+      "url": "https://unity.com/glossary/foveated-rendering",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "unreal eye tracked foveated rendering",
+      "url": "https://developers.meta.com/vr/documentation/unreal/unreal-eye-tracked-foveated-rendering/",
+      "kind": "official",
+      "checked": "2027-01-02"
+    }
+  ]
+}

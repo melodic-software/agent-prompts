@@ -13,20 +13,7 @@
     "8 bit or 10 bit monitor",
     "how many crayons may each little dot on my screen choose from"
   ],
-  "examples": [
-    {
-      "work": "HDR10",
-      "kind": "standard",
-      "year": 2015,
-      "how": "Uses ten bits per channel for high dynamic range video"
-    },
-    {
-      "work": "Microsoft Windows",
-      "kind": "software",
-      "year": null,
-      "how": "Older versions let users choose the number of screen colors"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "RFC 9639: Free Lossless Audio Codec (FLAC)",

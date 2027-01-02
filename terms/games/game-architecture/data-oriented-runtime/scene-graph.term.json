@@ -15,22 +15,10 @@
   ],
   "examples": [
     {
-      "work": "Godot",
-      "kind": "software",
-      "year": null,
-      "how": "Scenes are trees of nodes, and children follow their parents."
-    },
-    {
       "work": "OpenSceneGraph",
       "kind": "software",
       "year": null,
       "how": "A graphics toolkit built around this structure and named after it."
-    },
-    {
-      "work": "three.js",
-      "kind": "software",
-      "year": null,
-      "how": "Objects are added to a scene or to other objects."
     }
   ],
   "sources": [

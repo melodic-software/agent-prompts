@@ -1,0 +1,38 @@
+{
+  "term": "Region of interest",
+  "aka": ["ROI"],
+  "meaning": "The part of a picture that you mark, often with a box, so that only this part is measured, processed or kept in high quality.",
+  "definition": "Selected part of an image or data set to which processing is confined.",
+  "phrases": [
+    "measure only the part inside the box I drew on the scan",
+    "make the program look at one corner of the camera picture only",
+    "keep the face sharp and compress the rest of the video more",
+    "only the license plate matters, my program wastes its time on sky and trees",
+    "in imagej i draw a yellow outline and only the inside is counted",
+    "i drag a rectangle onto the barcode and the scanner ignores everything else",
+    "selected area only for analysis",
+    "a paper window on the page so pupils look at one bit, for photos"
+  ],
+  "examples": [
+    {
+      "work": "JPEG 2000",
+      "kind": "standard",
+      "year": 2000,
+      "how": "Lets a chosen part of the picture be stored at higher quality."
+    }
+  ],
+  "sources": [
+    {
+      "title": "borisfx.com",
+      "url": "https://borisfx.com/documentation/continuum/bcc-linear-luma-key/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Region of interest",
+      "url": "https://en.wikipedia.org/wiki/Region_of_interest",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

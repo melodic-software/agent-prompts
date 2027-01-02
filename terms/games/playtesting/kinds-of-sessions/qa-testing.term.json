@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Mythic Quest",
-      "kind": "series",
-      "year": 2020,
-      "how": "Two of the characters test the studio's game for a living."
-    },
-    {
       "work": "Grandma's Boy",
       "kind": "film",
       "year": 2006,
@@ -38,12 +32,6 @@
       "title": "Game testing",
       "url": "https://en.wikipedia.org/wiki/Game_testing",
       "kind": "reference",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "dev.to",
-      "url": "https://dev.to/natasha_ramzan/bug-reporting-and-documentation-in-game-testing-4g97",
-      "kind": "community",
       "checked": "2027-01-01"
     }
   ]

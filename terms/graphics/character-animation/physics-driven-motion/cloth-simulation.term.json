@@ -1,0 +1,50 @@
+{
+  "term": "Cloth simulation",
+  "aka": [],
+  "meaning": "Capes, flags and dresses in a game or animated film swing, fold and drape by themselves, calculated as the character moves, rather than being posed by an animator.",
+  "definition": "Physically based simulation of fabric, usually as a mesh of particles resisting stretching, shear and bending.",
+  "phrases": [
+    "cape that flutters and folds by itself when the hero runs",
+    "make a dress drape naturally without animating every fold",
+    "how do animated films get shirts to wrinkle so realistically",
+    "i do not want to pose the wizard's robe by hand in every shot",
+    "boo's big shirt in monsters inc moves by itself, how was that done",
+    "i drop a blanket over a ball on the screen and it falls into folds",
+    "computer fabric that hangs and swings",
+    "tailor wants to see how a skirt falls on a screen figure before cutting"
+  ],
+  "examples": [
+    {
+      "work": "Monsters, Inc.",
+      "kind": "film",
+      "year": 2001,
+      "how": "The girl Boo wears a loose T-shirt whose folds were simulated."
+    }
+  ],
+  "sources": [
+    {
+      "title": "sidefx.com",
+      "url": "https://www.sidefx.com/docs/houdini/vellum/clothsimulation.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "phys-sim-book.github.io",
+      "url": "https://phys-sim-book.github.io/print.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cloth simulation",
+      "url": "https://en.wikipedia.org/wiki/Cloth_simulation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "blenderartists.org",
+      "url": "https://blenderartists.org/t/rigging-long-dress-help/621731",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

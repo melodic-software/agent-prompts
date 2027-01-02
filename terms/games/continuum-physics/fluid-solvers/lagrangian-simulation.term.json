@@ -1,0 +1,31 @@
+{
+  "term": "Lagrangian simulation",
+  "aka": [],
+  "meaning": "Computing a moving material by following many little pieces of it as they travel, not by watching fixed boxes in space.",
+  "definition": "Simulation that tracks material points as they move, each carrying its own position, velocity and mass.",
+  "phrases": [
+    "compute water as moving blobs instead of a fixed grid",
+    "my grid water loses its small drops, they should travel freely",
+    "splashes that fly anywhere without a box around the scene",
+    "boxes smear away my fine spray, i would rather chase the water itself",
+    "thousands of bath ducks lost at sea that showed where currents go",
+    "i ride along with one bit of water and write down where it goes",
+    "follow the traveling bits, no boxes",
+    "the passenger tells the trip, not the person at the bus stop, but for rivers"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "sidefx.com",
+      "url": "https://www.sidefx.com/docs/houdini/vellum/fluidsetups.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "phys-sim-book.github.io",
+      "url": "https://phys-sim-book.github.io/print.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

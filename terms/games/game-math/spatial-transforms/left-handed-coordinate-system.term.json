@@ -13,20 +13,7 @@
     "depth positive away from viewer",
     "thumb right, pointer up, middle finger away from me, only one of my hands can"
   ],
-  "examples": [
-    {
-      "work": "Unity",
-      "kind": "software",
-      "year": null,
-      "how": "Scenes use x to the right, y up and z forward."
-    },
-    {
-      "work": "Unreal Engine",
-      "kind": "software",
-      "year": null,
-      "how": "Worlds use a left-handed layout with z pointing up."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Microsoft Learn: Coordinate Systems (Direct3D 9)",

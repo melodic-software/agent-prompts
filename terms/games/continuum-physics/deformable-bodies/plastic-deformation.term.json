@@ -13,20 +13,7 @@
     "keeps new shape after letting go",
     "blacksmith says iron remembers each blow, rubber does not"
   ],
-  "examples": [
-    {
-      "work": "Wreckfest",
-      "kind": "game",
-      "year": 2014,
-      "how": "Car bodies crumple in collisions and stay crumpled."
-    },
-    {
-      "work": "BeamNG.drive",
-      "kind": "game",
-      "year": 2013,
-      "how": "Vehicle frames and panels bend permanently in crashes."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Vellum Constraints - Houdini documentation",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Plasticity (physics) - Wikipedia",
+      "title": "Plasticity (physics)",
       "url": "https://en.wikipedia.org/wiki/Plasticity_(physics)",
       "kind": "reference",
       "checked": "2027-01-01"

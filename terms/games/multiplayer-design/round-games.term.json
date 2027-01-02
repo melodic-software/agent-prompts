@@ -1,0 +1,37 @@
+{
+  "term": "Round (games)",
+  "aka": ["round"],
+  "meaning": "One part of a match; someone wins it, everyone goes back to the start, and the next part begins.",
+  "definition": "Segment of a match that ends with a result, after which play resets.",
+  "phrases": [
+    "first to win three parts takes the whole match",
+    "everyone returns to the start after one side wins",
+    "split a match into several short fights",
+    "one bad start shouldn't decide the whole match, give more chances",
+    "counter-strike where you buy guns again after each side wins",
+    "the screen says ko, both go back to full health and start over",
+    "short segment of match then reset",
+    "like sets in tennis but in my fighting game"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary - Dustloop Wiki",
+      "url": "https://www.dustloop.com/w/Glossary",
+      "kind": "community",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "glossary.infil.net",
+      "url": "https://glossary.infil.net/json/glossary.json",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Photon Fusion 2 | Project Architecture - Host Mode",
+      "url": "https://doc.photonengine.com/fusion/v2/game-samples/tanknarok/project-architecture-host",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

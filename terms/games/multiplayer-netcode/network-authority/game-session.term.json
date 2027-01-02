@@ -1,0 +1,37 @@
+{
+  "term": "Game session",
+  "aka": [],
+  "meaning": "One running online match or world that players can join and leave, from the moment it opens until it closes.",
+  "definition": "Running instance of a multiplayer game with its own state, settings and player slots.",
+  "phrases": [
+    "friend's match is already running, can I still join it",
+    "what to call one running match on our game servers",
+    "list all matches now running, with free places for players",
+    "i need a word for one round from open to close, so we can count them",
+    "gta online, my friends are in another one with thirty people, how do i get over there",
+    "it says 12 of 16 inside, going for 8 minutes, join?",
+    "currently open match others can enter",
+    "bowling alley owner, one lane from the first ball until they hand back the shoes, in games"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "GameSession (Amazon GameLift API Reference)",
+      "url": "https://docs.aws.amazon.com/gamelift/latest/apireference/API_GameSession.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "doc.photonengine.com",
+      "url": "https://doc.photonengine.com/quantum/v3/game-samples/platform-shooter-2d/getting-started",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "learn.microsoft.com",
+      "url": "https://learn.microsoft.com/en-us/gaming/gdk/docs/store/policies/console/console-certification-requirements-and-tests?view=gdk-2610",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -13,20 +13,7 @@
     "mirror only from the side",
     "i fish, beside the boat i see the bottom, further out only sky"
   ],
-  "examples": [
-    {
-      "work": "Sea of Thieves",
-      "kind": "game",
-      "year": 2018,
-      "how": "The sea is see-through below you and mirrors the sky farther away."
-    },
-    {
-      "work": "Blender",
-      "kind": "software",
-      "year": null,
-      "how": "A dedicated node gives the share of reflection by viewing angle."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Unity Manual: The Fresnel effect",

@@ -1,0 +1,25 @@
+{
+  "term": "Secondary texture",
+  "aka": ["secondary sprite texture"],
+  "meaning": "An extra picture attached to a flat game image, with the same layout, that gives effects more information, such as surface bumps or glowing spots.",
+  "definition": "Additional texture bound to a sprite and sampled at the same coordinates by shaders.",
+  "phrases": [
+    "attach a bump picture and a glow picture to my game character",
+    "second image must follow every animation frame of the first",
+    "where do I add extra maps for a flat character in Unity",
+    "my lit character needs a matching bump image loaded along with it",
+    "unity sprite editor has a place where i add _NormalMap and _MaskTex",
+    "i have hero.png and hero_glow.png, how do i tie them together",
+    "companion image for same character",
+    "like a tracing paper sheet under the drawing, same outline, but with notes for the lamp"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Secondary Textures",
+      "url": "https://docs.unity3d.com/2022.3/Documentation/Manual/SpriteEditor-SecondaryTextures.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -13,14 +13,7 @@
     "store happenings in order, handle later",
     "take a number at the bakery, but for things that happen in my game"
   ],
-  "examples": [
-    {
-      "work": "Simple DirectMedia Layer",
-      "kind": "software",
-      "year": null,
-      "how": "Programs fetch key, mouse and window events one by one."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "UML state machine",

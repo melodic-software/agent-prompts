@@ -1,0 +1,32 @@
+{
+  "term": "General-purpose game engine",
+  "aka": ["general-purpose engine"],
+  "meaning": "Ready-made software for building any kind of game, from racing to puzzle to role-playing, instead of being made for just one kind.",
+  "definition": "Game engine providing broad core systems and tools for many genres and platforms, not one game type.",
+  "phrases": [
+    "one program that can make both a racing game and a puzzle game",
+    "software for making games that isn't limited to one type",
+    "studio wants to make different kinds of games with the same technology",
+    "our studio does puzzles now and racing next year, we want to learn only one tool",
+    "hearthstone and cuphead both come from unity, what is a tool that does everything",
+    "at the start i can choose shooter, racing or puzzle in the same program",
+    "one tool for every game type",
+    "swiss army knife for making games, not a tool with a single blade"
+  ],
+  "examples": [
+    {
+      "work": "Unreal Engine",
+      "kind": "software",
+      "year": null,
+      "how": "Began with shooters and now carries many genres."
+    }
+  ],
+  "sources": [
+    {
+      "title": "docs.godotengine.org",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/scripting/c_sharp/index.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

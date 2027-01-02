@@ -1,0 +1,43 @@
+{
+  "term": "Angle of attack",
+  "aka": ["AoA", "alpha"],
+  "meaning": "How steeply a wing is tilted against the air rushing toward it, not against the ground; a little more lifts better, too much fails.",
+  "definition": "Angle between a body's reference line, usually the chord line, and the relative flow.",
+  "phrases": [
+    "how steeply does the wing meet the oncoming air",
+    "limit how far my game plane can tilt its wing into the wind",
+    "gauge in a fighter cockpit showing wing tilt relative to the airflow",
+    "my rc plane needs its nose a bit up to stay level, how many degrees",
+    "dcs hornet has three small lights by the front glass for my landing tilt",
+    "hand out of the car window, tilted a bit it lifts, tilted more it slaps back",
+    "wing tilt versus oncoming air degrees",
+    "sailor here, i trim the sail to the wind, what is that called for plane wings"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Suggested Searches",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/fluid-dynamics/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "faa.gov",
+      "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/20_afh_glossary.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Angle of attack",
+      "url": "https://en.wikipedia.org/wiki/Angle_of_attack",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "simscale.com",
+      "url": "https://www.simscale.com/docs/simwiki/lift-drag-pitch/what-is-lift-coefficient/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

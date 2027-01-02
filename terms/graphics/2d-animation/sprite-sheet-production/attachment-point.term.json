@@ -1,0 +1,31 @@
+{
+  "term": "Attachment point",
+  "aka": ["Attachment socket", "socket", "attach point"],
+  "meaning": "A named spot on a figure, such as the palm or back, where a sword, hat or bag is fixed so that it moves along with the body.",
+  "definition": "Named transform, usually parented to a bone, where props or effects attach.",
+  "phrases": [
+    "fix a sword to the hand so it moves with it",
+    "the hat floats beside the head when my character runs",
+    "hero puts the weapon on the back and it stays there",
+    "my knight's shield stays hanging in the air when he walks away",
+    "roblox hats always sit right on the head no matter who wears them",
+    "i give him a lantern and it sticks to his palm",
+    "where to hang weapon on body",
+    "trucker calls it a hitch, i need one on a hero's hand for swords"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Skeletal Mesh Sockets in Unreal Engine",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/skeletal-mesh-sockets-in-unreal-engine",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "create.roblox.com",
+      "url": "https://create.roblox.com/docs/avatar/character-bodies/specifications",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

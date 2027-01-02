@@ -1,0 +1,31 @@
+{
+  "term": "Burley diffuse",
+  "aka": ["Disney diffuse"],
+  "meaning": "A film studio's formula for matte surfaces: seen at a shallow angle, rough ones get a brighter rim and smooth ones a darker rim, instead of plain even shading.",
+  "definition": "Disney's empirical diffuse BRDF, brightening rough and darkening smooth surfaces at grazing angles.",
+  "phrases": [
+    "matte formula from the animation studio with brighter edges when rough",
+    "my dull surfaces look too flat and even at the edges",
+    "matte shading that reacts to the roughness slider",
+    "rough cloth in my renderer should lighten at the border, smooth cloth should not",
+    "the dull surface math disney came up with around wreck-it ralph",
+    "i turn roughness up and the border of the matte ball gets lighter",
+    "disney formula dull cloth",
+    "is it barley or burly, that matte thing from the mickey mouse company"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Physically Based Rendering in Filament",
+      "url": "https://google.github.io/filament/Filament.md.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "sidefx.com",
+      "url": "https://www.sidefx.com/docs/houdini/nodes/vop/fuzzyor.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

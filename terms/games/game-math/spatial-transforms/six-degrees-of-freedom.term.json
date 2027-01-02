@@ -1,0 +1,38 @@
+{
+  "term": "Six degrees of freedom",
+  "aka": ["6DoF"],
+  "meaning": "Being able to move forward, sideways and up, and also to turn, tilt and roll, independently, like a spaceship in open space or a headset that follows your head.",
+  "definition": "Six degrees of freedom of a rigid body: three of translation and three of rotation.",
+  "phrases": [
+    "game where you can fly and roll in every direction with no floor",
+    "headset that notices when I lean or crouch, not only when I look around",
+    "want my spaceship to slide and turn freely on every axis",
+    "headset lets me turn my head but when i step closer nothing happens",
+    "descent, the old shooter in mine tunnels where up and down did not matter",
+    "i can slide left, rise and go ahead, and also roll over like a barrel",
+    "move and rotate freely all axes",
+    "salesman says the robot arm reaches every spot from every side, what's the word"
+  ],
+  "examples": [
+    {
+      "work": "Meta Quest",
+      "kind": "device",
+      "year": null,
+      "how": "The headset follows leaning and walking as well as looking around."
+    }
+  ],
+  "sources": [
+    {
+      "title": "unity.com",
+      "url": "https://unity.com/glossary/positional-tracking",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Six degrees of freedom",
+      "url": "https://en.wikipedia.org/wiki/Six_degrees_of_freedom",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

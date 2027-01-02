@@ -1,0 +1,37 @@
+{
+  "term": "Phong reflection model",
+  "aka": ["Phong lighting", "Phong illumination model"],
+  "meaning": "A simple recipe for how bright a surface point looks: a little constant base light, plus soft light by angle, plus a shiny spot.",
+  "definition": "Empirical local illumination model summing ambient, diffuse and specular terms at a surface point.",
+  "phrases": [
+    "simple formula for base light plus soft light plus shiny spot",
+    "make a 3D ball look lit without heavy calculation",
+    "first lighting formula taught in beginner 3D graphics lessons",
+    "i must code shiny plastic for a homework renderer with simple maths",
+    "the ambient diffuse specular sliders in old opengl and 3ds max materials",
+    "my teapot has a dark base, soft shading and a round white dot",
+    "ambient plus diffuse plus specular formula",
+    "the three ingredient cake for making a ball look shiny"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary of computer graphics",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_graphics",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "LearnOpenGL - Basic Lighting",
+      "url": "https://learnopengl.com/Lighting/Basic-Lighting",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mathematical Topics",
+      "url": "https://gamemath.com/book/graphics.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

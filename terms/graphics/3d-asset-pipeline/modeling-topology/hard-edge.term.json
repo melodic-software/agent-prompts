@@ -1,0 +1,31 @@
+{
+  "term": "Hard edge",
+  "aka": ["sharp edge"],
+  "meaning": "A line on a 3D model where the light changes abruptly between two sides, instead of blending softly across them.",
+  "definition": "Mesh edge with split vertex normals, so shading breaks across it instead of blending.",
+  "phrases": [
+    "my box looks puffy, the corners should look crisp",
+    "stop the shading from blending across the corner of a model",
+    "cylinder lid and side blend together strangely in the light",
+    "my crate looks like a bar of soap, the light runs round the corners",
+    "shade smooth in blender made my box look like a balloon, corners need a break",
+    "i see a clear line where the bright side stops and the dark side starts",
+    "crisp light break between two sides",
+    "fold in paper versus bend in rubber, my model should look folded"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "sidefx.com",
+      "url": "https://www.sidefx.com/docs/houdini/nodes/cop/bakegeometrytextures-2.0.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "3D Edit Settings Guide",
+      "url": "https://docs.rapidpipeline.com/docs/componentDocs/3dProcessor/03settingsGuide/3d-processor-3dedit-settings",
+      "kind": "official",
+      "checked": "2027-01-02"
+    }
+  ]
+}

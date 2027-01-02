@@ -13,20 +13,7 @@
     "soft fleshy look for digital skin",
     "cheese in my picture looks like plastic, real cheese drinks the light a little"
   ],
-  "examples": [
-    {
-      "work": "The Lord of the Rings: The Two Towers",
-      "kind": "film",
-      "year": 2002,
-      "how": "Gollum's digital skin lets light spread beneath its surface"
-    },
-    {
-      "work": "A Practical Model for Subsurface Light Transport",
-      "kind": "paper",
-      "year": 2001,
-      "how": "Paper by Jensen and others that made the effect practical to render"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Blender Manual: Subsurface Scattering",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Subsurface scattering - Wikipedia",
+      "title": "Subsurface scattering",
       "url": "https://en.wikipedia.org/wiki/Subsurface_scattering",
       "kind": "reference",
       "checked": "2027-01-01"

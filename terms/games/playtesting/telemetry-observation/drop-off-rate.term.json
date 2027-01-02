@@ -1,0 +1,37 @@
+{
+  "term": "Drop-off rate",
+  "aka": ["drop-off"],
+  "meaning": "The share of people who give up at one particular step and never reach the next one, such as 30 of 100 stopping at level two.",
+  "definition": "Funnel metric: percentage of people who reach one step but not the next.",
+  "phrases": [
+    "how many players give up between level one and level two",
+    "a third of our new players never get past the second step",
+    "number for how many people abandon a sign-up form at each page",
+    "people vanish between one stage and the next, i need a percentage for each stage",
+    "google analytics shows how many shoppers leave between the cart and paying",
+    "a hundred start, seventy are there at the second door, thirty are gone",
+    "percent who leave at each step",
+    "like guests going home after each course of a long dinner, how many per course"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Funnel analysis",
+      "url": "https://en.wikipedia.org/wiki/Funnel_analysis",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "adapty.io",
+      "url": "https://adapty.io/glossary/funnel-analysis/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "kromatic.com",
+      "url": "https://kromatic.com/real-startup-book/2-evaluative-market-experiments/value-proposition-test/pre-sales-smoke-test/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

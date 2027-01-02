@@ -13,27 +13,20 @@
     "too much gold, rising market prices",
     "grandpa says bread used to cost pennies, and swords on our server are going the same way"
   ],
-  "examples": [
-    {
-      "work": "Diablo III",
-      "kind": "game",
-      "year": 2012,
-      "how": "Gold in its auction houses lost much of its value."
-    },
-    {
-      "work": "Diablo II",
-      "kind": "game",
-      "year": 2000,
-      "how": "Gold became so worthless that players traded in rings and runes."
-    },
-    {
-      "work": "Ultima Online",
-      "kind": "game",
-      "year": 1997,
-      "how": "An early online world whose gold piled up and lost value."
-    }
-  ],
+  "examples": [],
   "sources": [
+    {
+      "title": "aaltodoc.aalto.fi",
+      "url": "https://aaltodoc.aalto.fi/server/api/core/bitstreams/d7f6a081-0abb-4b5c-af61-c85340bc8eef/content",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Market Interventions in a Large-Scale Virtual Economy",
+      "url": "https://arxiv.org/pdf/2210.07970",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
     {
       "title": "Gold sink",
       "url": "https://en.wikipedia.org/wiki/Gold_sink",
@@ -41,9 +34,9 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "en.wikipedia.com",
-      "url": "https://en.Wikipedia.com/wiki/Gold_sink",
-      "kind": "reference",
+      "title": "Managing Virtual Economies: Inflation Domination",
+      "url": "https://www.gamedeveloper.com/business/managing-virtual-economies-inflation-domination",
+      "kind": "trade",
       "checked": "2027-01-01"
     }
   ],

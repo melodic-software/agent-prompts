@@ -13,26 +13,7 @@
     "constant simulation steps per second",
     "a metronome that keeps its beat however slowly the pages are turned, for a game world"
   ],
-  "examples": [
-    {
-      "work": "Doom",
-      "kind": "game",
-      "year": 1993,
-      "how": "Game logic advances in 35 equal tics per second."
-    },
-    {
-      "work": "Factorio",
-      "kind": "game",
-      "year": 2013,
-      "how": "The factory aims for sixty equal updates per second."
-    },
-    {
-      "work": "Minecraft",
-      "kind": "game",
-      "year": 2009,
-      "how": "The world advances in ticks, normally twenty per second."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Character Controllers (NVIDIA PhysX documentation)",

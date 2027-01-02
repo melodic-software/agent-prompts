@@ -13,14 +13,7 @@
     "wrap straight picture into ring",
     "a radar man says 30 degrees, 5 miles, not two left and three up"
   ],
-  "examples": [
-    {
-      "work": "Unity Shader Graph",
-      "kind": "software",
-      "year": null,
-      "how": "A node converts texture coordinates to angle and distance."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Polar Coordinates node - Unity Shader Graph",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Polar coordinate system - Wikipedia",
+      "title": "Polar coordinate system",
       "url": "https://en.wikipedia.org/wiki/Polar_coordinate_system",
       "kind": "reference",
       "checked": "2027-01-01"

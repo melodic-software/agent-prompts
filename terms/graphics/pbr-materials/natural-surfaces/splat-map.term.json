@@ -13,20 +13,7 @@
     "rgb image for ground types",
     "gardener making a game, is there a color plan that tells where lawn and gravel go"
   ],
-  "examples": [
-    {
-      "work": "World of Warcraft",
-      "kind": "game",
-      "year": 2004,
-      "how": "Grass, dirt and paths fade into each other across the land"
-    },
-    {
-      "work": "Unity",
-      "kind": "software",
-      "year": null,
-      "how": "Its terrain tool saves painted ground in such images"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "unity.com",
@@ -41,7 +28,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Texture splatting - Wikipedia",
+      "title": "Texture splatting",
       "url": "https://en.wikipedia.org/wiki/Texture_splatting",
       "kind": "reference",
       "checked": "2027-01-01"

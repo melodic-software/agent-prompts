@@ -1,0 +1,38 @@
+{
+  "term": "Chargeback",
+  "aka": ["payment chargeback"],
+  "meaning": "A customer disputes a card payment with their bank, and the bank takes the money back from the shop, often with a penalty for the shop.",
+  "definition": "Card payment reversal forced through the buyer's bank after a dispute, often costing the merchant a fee.",
+  "phrases": [
+    "buyer went to their bank and our shop lost the money",
+    "how to stop customers reversing card payments after they got the item",
+    "game account locked after I disputed the payment with my bank",
+    "someone bought 500 coins with a stolen card, now the bank wants it from me",
+    "hotel refused to pay me back so visa fetched the money for me",
+    "minus 20 dollars plus a 15 dollar fee on my seller statement, cardholder dispute",
+    "card payment pulled back by bank",
+    "nice man at the bank got my money out of that shop again"
+  ],
+  "examples": [
+    {
+      "work": "PayPal",
+      "kind": "website",
+      "year": null,
+      "how": "Tells sellers when a buyer's card company has taken a payment back."
+    }
+  ],
+  "sources": [
+    {
+      "title": "create.roblox.com",
+      "url": "https://create.roblox.com/docs/production/creator-store",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Chargeback",
+      "url": "https://en.wikipedia.org/wiki/Chargeback",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

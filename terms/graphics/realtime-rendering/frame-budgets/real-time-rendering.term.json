@@ -19,18 +19,6 @@
       "kind": "series",
       "year": 2019,
       "how": "Actors stand before screens with landscapes that follow the camera live."
-    },
-    {
-      "work": "Real-Time Rendering",
-      "kind": "book",
-      "year": 1999,
-      "how": "The standard textbook of the field."
-    },
-    {
-      "work": "Quake",
-      "kind": "game",
-      "year": 1996,
-      "how": "Draws its 3D world anew for every movement of the player."
     }
   ],
   "sources": [
@@ -41,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Real-time computer graphics",
+      "title": "Real-time rendering",
       "url": "https://en.wikipedia.org/wiki/Real-time_rendering",
       "kind": "reference",
       "checked": "2027-01-01"

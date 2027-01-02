@@ -1,0 +1,43 @@
+{
+  "term": "Screen space",
+  "aka": ["screen coordinates"],
+  "meaning": "Positions counted on the flat picture you see, from its corner, instead of in the 3D scene behind it.",
+  "definition": "Two-dimensional coordinate space of the rendered image on the output.",
+  "phrases": [
+    "position on the flat picture instead of in the 3D world",
+    "keep a label at the same spot on the monitor",
+    "find where a 3D character ends up on my monitor",
+    "i want a health bar floating over an enemy's head in the hud",
+    "the worldtoscreenpoint function in unity gives what kind of position",
+    "my mouse click gives x and y from the top left corner",
+    "2d position on rendered image",
+    "where it sits on the glass of the telly, not inside the game world"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary of computer graphics",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_graphics",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/pdf/2403.13327",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "developer.download.nvidia.com",
+      "url": "https://developer.download.nvidia.com/presentations/2010/gdc/Direct3D_Effects.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mathematical Topics",
+      "url": "https://gamemath.com/book/graphics.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

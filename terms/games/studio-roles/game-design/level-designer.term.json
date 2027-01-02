@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Doom",
-      "kind": "game",
-      "year": 1993,
-      "how": "John Romero and Sandy Petersen built most of its maps."
-    },
-    {
       "work": "Super Mario Maker",
       "kind": "game",
       "year": 2015,
@@ -29,7 +23,7 @@
   ],
   "sources": [
     {
-      "title": "Level design",
+      "title": "Level designer",
       "url": "https://en.wikipedia.org/wiki/Level_designer",
       "kind": "reference",
       "checked": "2027-01-01"
@@ -38,12 +32,6 @@
       "title": "Skyrim's Modular Approach to Level Design",
       "url": "https://www.gamedeveloper.com/design/skyrim-s-modular-approach-to-level-design",
       "kind": "trade",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>",
-      "url": "https://dev.to/feed/nickkeepkind",
-      "kind": "community",
       "checked": "2027-01-01"
     }
   ]

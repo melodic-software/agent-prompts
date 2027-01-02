@@ -13,20 +13,7 @@
     "change app values without new download",
     "caretaker turning down all the flats' heating from the basement, but with phones"
   ],
-  "examples": [
-    {
-      "work": "Firebase Remote Config",
-      "kind": "software",
-      "year": null,
-      "how": "Lets developers change app settings online without publishing an app update."
-    },
-    {
-      "work": "Unity Remote Config",
-      "kind": "software",
-      "year": null,
-      "how": "Lets game teams change settings of a released game from a dashboard."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Firebase Remote Config",

@@ -13,29 +13,10 @@
     "list of open games ping slots",
     "airport departure board, except every line is a game i can hop into"
   ],
-  "examples": [
-    {
-      "work": "Rust",
-      "kind": "game",
-      "year": 2013,
-      "how": "Players choose an official or community server from a list."
-    },
-    {
-      "work": "Team Fortress 2",
-      "kind": "game",
-      "year": 2007,
-      "how": "Community servers can be found in a sortable list."
-    },
-    {
-      "work": "Counter-Strike",
-      "kind": "game",
-      "year": 1999,
-      "how": "Players joined servers from a list with map and ping."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "Server browser, Wikipedia",
+      "title": "Server browser",
       "url": "https://en.wikipedia.org/wiki/Server_browser",
       "kind": "reference",
       "checked": "2027-01-01"

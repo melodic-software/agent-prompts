@@ -1,0 +1,25 @@
+{
+  "term": "N-gon",
+  "aka": [],
+  "meaning": "A face in my 3D model has five or more corners, and the surface there looks dented or pinched when it is smoothed or bent.",
+  "definition": "Mesh face with more than four vertices.",
+  "phrases": [
+    "my model has a face with seven corners, is that bad",
+    "find faces with more than four sides in my model",
+    "strange dent on a flat area after smoothing my 3D model",
+    "sculpting program refuses my file because some faces have too many corners",
+    "top of a blender cylinder is one single face with 32 corners",
+    "i deleted a line and now one face has six sides",
+    "five or more sided surface piece",
+    "stop sign shaped face among all the squares, allowed or not"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary - Blender Manual",
+      "url": "https://docs.blender.org/manual/en/latest/glossary/index.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

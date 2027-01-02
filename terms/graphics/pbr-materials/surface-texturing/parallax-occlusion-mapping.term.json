@@ -13,23 +13,10 @@
     "flat cobbles with believable gaps",
     "front ridge hides the valley behind it, but on a flat cobble picture"
   ],
-  "examples": [
-    {
-      "work": "Crysis",
-      "kind": "game",
-      "year": 2007,
-      "how": "Rocky ground seems deep although its surface is flat."
-    },
-    {
-      "work": "Dynamic Parallax Occlusion Mapping with Approximate Soft Shadows",
-      "kind": "paper",
-      "year": 2006,
-      "how": "Describes the technique for real-time graphics."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "Parallax occlusion mapping (Wikipedia)",
+      "title": "Parallax occlusion mapping",
       "url": "https://en.wikipedia.org/wiki/Parallax_occlusion_mapping",
       "kind": "reference",
       "checked": "2027-01-01"

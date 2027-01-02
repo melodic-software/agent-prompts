@@ -13,20 +13,7 @@
     "camera spots from unordered photos",
     "work out where each witness stood from their snapshots"
   ],
-  "examples": [
-    {
-      "work": "Photo Tourism: Exploring Photo Collections in 3D",
-      "kind": "paper",
-      "year": 2006,
-      "how": "Arranges internet photos of landmarks in 3D by finding their camera positions."
-    },
-    {
-      "work": "COLMAP",
-      "kind": "software",
-      "year": null,
-      "how": "Computes camera positions and sparse points from sets of photos."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Tutorial - COLMAP",

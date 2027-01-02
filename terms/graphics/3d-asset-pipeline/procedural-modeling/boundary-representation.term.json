@@ -1,0 +1,38 @@
+{
+  "term": "Boundary representation",
+  "aka": ["B-rep"],
+  "meaning": "Describing a solid object by its exact outer skin: smooth faces, the edges where they meet and the corners, as engineering programs do, instead of many tiny triangles.",
+  "definition": "Solid representation by bounding faces, edges and vertices, together with their topology.",
+  "phrases": [
+    "engineering file keeps circles perfectly round but my game model has facets",
+    "store a machine part as exact faces and edges",
+    "what is inside a STEP file from a CAD program",
+    "the milling shop wants my part with true curves, not a net of triangles",
+    "why does fusion 360 treat an imported stl differently from its own bodies",
+    "i click the round side of the cylinder and it is all one single surface",
+    "mathematically exact solid file format",
+    "like a sewing pattern that lists every panel and every seam of an object"
+  ],
+  "examples": [
+    {
+      "work": "STEP (ISO 10303)",
+      "kind": "standard",
+      "year": 1994,
+      "how": "Exchanges solids between CAD programs as faces, edges and vertices."
+    }
+  ],
+  "sources": [
+    {
+      "title": "unity.com",
+      "url": "https://unity.com/glossary/brep-nurbs",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Boundary representation",
+      "url": "https://en.wikipedia.org/wiki/Boundary_representation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

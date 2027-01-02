@@ -13,23 +13,10 @@
     "several shots different brightness same view",
     "archers shoot one short and one long to be sure, can a camera do that"
   ],
-  "examples": [
-    {
-      "work": "Recovering High Dynamic Range Radiance Maps from Photographs",
-      "kind": "paper",
-      "year": 1997,
-      "how": "Debevec and Malik combine pictures of one scene taken at different exposures."
-    },
-    {
-      "work": "Photomatix",
-      "kind": "software",
-      "year": null,
-      "how": "Merges differently exposed photos of one view."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "Exposure bracketing - Wikipedia",
+      "title": "Exposure bracketing",
       "url": "https://en.wikipedia.org/wiki/Exposure_bracketing",
       "kind": "reference",
       "checked": "2027-01-01"

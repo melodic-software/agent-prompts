@@ -13,20 +13,7 @@
     "thin dark rim under object",
     "my dinosaur looks like a sticker, not like he is standing there"
   ],
-  "examples": [
-    {
-      "work": "Unity",
-      "kind": "software",
-      "year": null,
-      "how": "The High Definition Render Pipeline offers it as a shadow setting."
-    },
-    {
-      "work": "Unreal Engine",
-      "kind": "software",
-      "year": null,
-      "how": "Lights can add a short screen-space shadow where objects meet surfaces."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Contact Shadows, Unity HDRP",

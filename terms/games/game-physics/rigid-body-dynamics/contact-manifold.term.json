@@ -13,20 +13,7 @@
     "touch points plus push direction",
     "dentist's colored paper shows all the spots where teeth meet, same thing for game objects"
   ],
-  "examples": [
-    {
-      "work": "Box2D",
-      "kind": "software",
-      "year": null,
-      "how": "Collision functions return manifolds with up to two points."
-    },
-    {
-      "work": "Bullet",
-      "kind": "software",
-      "year": null,
-      "how": "Stores touching points of an object pair in a persistent manifold."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Box2D documentation: Collision",

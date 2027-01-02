@@ -13,23 +13,10 @@
     "cheapest route plus guessed remaining distance",
     "taxi driver tries the streets that lead roughly to the airport first"
   ],
-  "examples": [
-    {
-      "work": "F.E.A.R.",
-      "kind": "game",
-      "year": 2005,
-      "how": "Enemies use it to find routes and also to plan their actions."
-    },
-    {
-      "work": "A Formal Basis for the Heuristic Determination of Minimum Cost Paths",
-      "kind": "paper",
-      "year": 1968,
-      "how": "The paper that introduced the method."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "A* search algorithm (Wikipedia)",
+      "title": "A* search algorithm",
       "url": "https://en.wikipedia.org/wiki/A*_search_algorithm",
       "kind": "reference",
       "checked": "2027-01-01"

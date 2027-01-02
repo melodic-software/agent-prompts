@@ -13,23 +13,10 @@
     "multicolored bump file, rigid props",
     "directions by compass, not by your own left and right, saved as colors"
   ],
-  "examples": [
-    {
-      "work": "The Elder Scrolls V: Skyrim",
-      "kind": "game",
-      "year": 2011,
-      "how": "Character bodies use this kind of image for their relief."
-    },
-    {
-      "work": "Blender",
-      "kind": "software",
-      "year": null,
-      "how": "Can create and read this kind of image."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "Normal mapping - Wikipedia",
+      "title": "Normal mapping",
       "url": "https://en.wikipedia.org/wiki/Normal_mapping",
       "kind": "reference",
       "checked": "2027-01-01"

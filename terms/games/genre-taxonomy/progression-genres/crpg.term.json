@@ -1,0 +1,50 @@
+{
+  "term": "CRPG",
+  "aka": ["computer role-playing game"],
+  "meaning": "You create a hero, gather companions and talk, sneak or fight through a big story, with dice-like rules borrowed from tabletop fantasy evenings.",
+  "definition": "Computer role-playing game in the tabletop tradition, with deep character rules, often a party and consequential choices.",
+  "phrases": [
+    "computer game that feels like playing Dungeons & Dragons with a party",
+    "I want talking, skill checks and companions, with pausing to plan fights",
+    "what kind of game is Baldur's Gate",
+    "our pen and paper group fell apart, i need something solo with dice and talkative companions",
+    "disco elysium, the hungover cop whose own skills talk to him and roll dice",
+    "i spend an hour on strength and charisma points before i even leave the first room",
+    "companions, dialogue choices, skill checks, stats",
+    "the wizard and the thief in my party argue, and i may talk the dragon out of it"
+  ],
+  "examples": [
+    {
+      "work": "Disco Elysium",
+      "kind": "game",
+      "year": 2019,
+      "how": "A detective's skills argue with him, and talk replaces combat."
+    },
+    {
+      "work": "Planescape: Torment",
+      "kind": "game",
+      "year": 1999,
+      "how": "An immortal seeks his past, mostly through conversation."
+    },
+    {
+      "work": "Baldur's Gate",
+      "kind": "game",
+      "year": 1998,
+      "how": "A party explores a fantasy region with pausable combat."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Card game video game",
+      "url": "https://en.wikipedia.org/wiki/Card_game_video_game",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "gamedesignskills.com",
+      "url": "https://gamedesignskills.com/game-design/rpg/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

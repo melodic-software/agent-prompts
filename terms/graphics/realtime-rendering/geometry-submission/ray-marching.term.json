@@ -13,20 +13,7 @@
     "fixed steps through fog volume",
     "poking a stick into the snow every few centimeters to find out how dense it is"
   ],
-  "examples": [
-    {
-      "work": "Horizon Zero Dawn",
-      "kind": "game",
-      "year": 2017,
-      "how": "Its drifting clouds are sampled step by step along each view ray."
-    },
-    {
-      "work": "Shadertoy",
-      "kind": "website",
-      "year": null,
-      "how": "Many works build whole worlds from formulas in this way."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Ray marching",

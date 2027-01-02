@@ -1,0 +1,55 @@
+{
+  "term": "Procedural noise",
+  "aka": ["noise function"],
+  "meaning": "Controlled randomness made by a formula that looks like clouds, hills or marble instead of TV static.",
+  "definition": "Structured pseudorandom function used to generate natural-looking variation.",
+  "phrases": [
+    "random hills that look natural instead of spiky",
+    "make clouds or marble with a formula",
+    "randomness where nearby spots have similar values",
+    "my generated terrain is jagged garbage and i want smooth variation",
+    "how minecraft gets rolling hills that never repeat the same way",
+    "i see soft grey blobs that i turn into mountains",
+    "smooth random formula for textures terrain",
+    "as a painter, computer code that fakes marble veins and wood grain"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "World generation – Minecraft Wiki",
+      "url": "https://minecraft.wiki/w/World_generation",
+      "kind": "community",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Making maps with noise functions",
+      "url": "https://www.redblobgames.com/maps/terrain-from-noise/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "(Perlin) Noise as AI coordinator",
+      "url": "https://arxiv.org/html/2602.18947v1",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Complete Guide To Procedural Level Generation In Unity - Part 2 - GameDev Academy",
+      "url": "https://gamedevacademy.org/?p=5787",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cloud Wispy Noise",
+      "url": "https://www.sidefx.com/docs/houdini/nodes/sop/cloudwispynoise.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What Is Perlin Noise? Algorithm and Procedural Uses | RebusFarm",
+      "url": "https://rebusfarm.net/blog/perlin-noise",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

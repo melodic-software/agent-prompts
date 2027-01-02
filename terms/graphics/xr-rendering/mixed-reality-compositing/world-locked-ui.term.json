@@ -1,0 +1,38 @@
+{
+  "term": "World-locked UI",
+  "aka": ["world-locked content", "world-fixed UI"],
+  "meaning": "Menus or labels that stay at one place in the surroundings, like a sign on a wall: walk away and they stay behind.",
+  "definition": "Interface fixed at a position in world space, independent of head and body movement.",
+  "phrases": [
+    "menu in VR that stays put when I turn my head",
+    "put a virtual screen on my wall and leave it there",
+    "windows in Apple Vision Pro that stay in the kitchen when I leave",
+    "instructions should hang beside the machine, not chase the worker around",
+    "beat saber menu hangs in the hall and does not come along when i look aside",
+    "i walked past the panel and saw it from behind",
+    "panel fixed in room, not following",
+    "museum label next to the painting: visitors come to it, never the other way round"
+  ],
+  "examples": [
+    {
+      "work": "Microsoft HoloLens",
+      "kind": "device",
+      "year": null,
+      "how": "Windows can be placed on real walls and stay there."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Coordinate systems",
+      "url": "https://learn.microsoft.com/en-us/windows/mixed-reality/design/coordinate-systems",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "developers.meta.com",
+      "url": "https://developers.meta.com/vr/design/mr-design-guideline",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "term": "Floating-point infinity",
+  "aka": [],
+  "meaning": "A special value that a computer gives for a decimal result too large to store, or for dividing by zero, and that stays larger than every normal number.",
+  "definition": "Signed special floating-point value for overflow or division of nonzero by zero, beyond every finite number.",
+  "phrases": [
+    "my decimal calculation shows inf instead of a number",
+    "need a starting value larger than any possible distance",
+    "dividing by zero does not crash but gives a strange endless value",
+    "score multiplied too often and now no more digits come, just a sideways eight",
+    "antimatter dimensions hits 1.8e308 and then the number has no end",
+    "i typed 1.0 / 0 and the program did not complain",
+    "decimal too big for computer",
+    "what is the biggest thing in the computer that beats every other number"
+  ],
+  "examples": [
+    {
+      "work": "IEEE 754",
+      "kind": "standard",
+      "year": 1985,
+      "how": "Defines positive and negative versions of this value."
+    }
+  ],
+  "sources": [
+    {
+      "title": "docs.godotengine.org",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/shaders/shader_reference/shader_functions.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Equation of Transfer, Physically Based Rendering",
+      "url": "https://pbr-book.org/4ed/Light_Transport_II_Volume_Rendering/The_Equation_of_Transfer",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

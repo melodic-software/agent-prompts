@@ -16,16 +16,28 @@
   "examples": [],
   "sources": [
     {
+      "title": "Shadow Terminators",
+      "url": "https://docs.openmoonray.org/user-reference/how-to-guides/shadow-terminators",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
       "title": "mitchell team fortress",
       "url": "https://www.cs.princeton.edu/courses/archive/fall07/cos597B/papers/mitchell-team-fortress.pdf",
       "kind": "academic",
       "checked": "2027-01-01"
     },
     {
-      "title": "Illustrative Rendering in Team Fortress 2",
-      "url": "https://steamcdn-a.akamaihd.net/apps/valve/2007/NPAR07_IllustrativeRenderingInTeamFortress2.pdf",
+      "title": "“Taming the Shadow Terminator”",
+      "url": "https://history.siggraph.org/learning/taming-the-shadow-terminator",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "DISNEY ANIMATION",
+      "url": "https://disneyanimation.com/publications/taming-the-shadow-terminator",
       "kind": "trade",
-      "checked": "2027-01-01"
+      "checked": "2027-01-02"
     }
   ]
 }

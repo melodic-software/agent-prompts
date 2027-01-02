@@ -13,14 +13,7 @@
     "unrotated box min and max corner",
     "smallest carton for a tilted vase, its sides always parallel to the shelf"
   ],
-  "examples": [
-    {
-      "work": "Minecraft",
-      "kind": "game",
-      "year": 2009,
-      "how": "Players, mobs and blocks touch each other as upright boxes."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Character Controllers (NVIDIA PhysX documentation)",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Minimum bounding box",
+      "title": "Axis-aligned bounding box",
       "url": "https://en.wikipedia.org/wiki/Axis-aligned_bounding_box",
       "kind": "reference",
       "checked": "2027-01-01"

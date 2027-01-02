@@ -13,20 +13,7 @@
     "change image state before reading vulkan",
     "turning the stage from rehearsal setup to audience setup before the doors open"
   ],
-  "examples": [
-    {
-      "work": "Vulkan",
-      "kind": "standard",
-      "year": 2016,
-      "how": "Makes applications state the layout of each image."
-    },
-    {
-      "work": "Direct3D 12",
-      "kind": "software",
-      "year": null,
-      "how": "Resource barriers change the state of a texture."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Vulkan Specification: Synchronization and Cache Control",

@@ -13,20 +13,7 @@
     "highlight width curve, tilt statistics",
     "i study statistics, is there a bell curve for the tilts of microscopic slopes"
   ],
-  "examples": [
-    {
-      "work": "Microfacet Models for Refraction through Rough Surfaces",
-      "kind": "paper",
-      "year": 2007,
-      "how": "Introduces the GGX function to match rough glass."
-    },
-    {
-      "work": "Average irregularity representation of a rough surface for ray reflection",
-      "kind": "paper",
-      "year": 1975,
-      "how": "Presents the curve later known in graphics as GGX."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Physically Based Rendering: Roughness Using Microfacet Theory",

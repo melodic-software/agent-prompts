@@ -13,20 +13,7 @@
     "path points with own arrows",
     "bobsled track builder, i fix the gates and how steeply the run leaves each one"
   ],
-  "examples": [
-    {
-      "work": "glTF 2.0",
-      "kind": "standard",
-      "year": 2017,
-      "how": "Its cubic spline animation stores a value and tangents for each key."
-    },
-    {
-      "work": "Unity",
-      "kind": "software",
-      "year": null,
-      "how": "Animation curves have keys with adjustable slopes."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Cubic Hermite spline",

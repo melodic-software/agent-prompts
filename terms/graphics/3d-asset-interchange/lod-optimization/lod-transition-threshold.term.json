@@ -13,20 +13,7 @@
     "when to switch to simpler model",
     "eye doctor wondering from which size nobody can tell the fancy one from the plain one"
   ],
-  "examples": [
-    {
-      "work": "Unity",
-      "kind": "software",
-      "year": null,
-      "how": "Sliders set the apparent size at which each model takes over."
-    },
-    {
-      "work": "Unreal Engine",
-      "kind": "software",
-      "year": null,
-      "how": "Each simpler model has a size at which it appears."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Mesh level of detail (LOD), Godot documentation",

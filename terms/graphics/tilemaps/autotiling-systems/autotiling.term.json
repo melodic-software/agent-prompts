@@ -13,26 +13,7 @@
     "smart brush for map borders",
     "like wallpaper that knows where the wall ends and adds the trim"
   ],
-  "examples": [
-    {
-      "work": "Godot",
-      "kind": "software",
-      "year": null,
-      "how": "Its terrain painting picks matching edge and corner tiles."
-    },
-    {
-      "work": "RPG Maker",
-      "kind": "software",
-      "year": null,
-      "how": "Painted water, ground and walls get their borders automatically."
-    },
-    {
-      "work": "Tiled",
-      "kind": "software",
-      "year": null,
-      "how": "Its terrain brush places fitting transitions while you paint."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "How to Use Tile Bitmasking to Auto-Tile Your Level Layouts",

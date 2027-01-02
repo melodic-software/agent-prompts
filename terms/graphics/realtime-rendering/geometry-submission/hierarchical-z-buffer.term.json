@@ -13,20 +13,7 @@
     "mip chain max distance occlusion test",
     "ask each block of seats only for its farthest chair instead of checking every one"
   ],
-  "examples": [
-    {
-      "work": "Hierarchical Z-Buffer Visibility",
-      "kind": "paper",
-      "year": 1993,
-      "how": "Introduced the idea, by Ned Greene, Michael Kass and Gavin Miller."
-    },
-    {
-      "work": "Unreal Engine",
-      "kind": "software",
-      "year": null,
-      "how": "Uses it to skip hidden objects and speed up screen-space effects."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Hierarchical-Z map based occlusion culling, RasterGrid",

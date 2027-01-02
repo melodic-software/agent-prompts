@@ -13,23 +13,10 @@
     "fixed plane directions trimmed hull",
     "like a gem cutter grinding faces until the stone only just fits inside"
   ],
-  "examples": [
-    {
-      "work": "Real-Time Collision Detection",
-      "kind": "book",
-      "year": 2004,
-      "how": "Explains these volumes and how to test them."
-    },
-    {
-      "work": "Unreal Engine",
-      "kind": "software",
-      "year": null,
-      "how": "The mesh editor can generate simplified collision of this kind."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "Bounding volume (Wikipedia)",
+      "title": "Bounding volume",
       "url": "https://en.wikipedia.org/wiki/Bounding_volume",
       "kind": "reference",
       "checked": "2027-01-01"

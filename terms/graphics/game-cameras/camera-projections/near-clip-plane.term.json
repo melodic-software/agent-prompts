@@ -13,20 +13,7 @@
     "objects too close get cut away",
     "doctor here, it looks like a scan slice, the front of things is missing up close"
   ],
-  "examples": [
-    {
-      "work": "Blender",
-      "kind": "software",
-      "year": null,
-      "how": "Cameras have a start distance that cuts off close objects."
-    },
-    {
-      "work": "Unity",
-      "kind": "software",
-      "year": null,
-      "how": "Every camera has a distance below which nothing is drawn."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Understanding the view frustum",

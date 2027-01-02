@@ -13,26 +13,7 @@
     "blend two ray choosing strategies",
     "two witnesses, one sees well up close and one far away, trust each where he is good"
   ],
-  "examples": [
-    {
-      "work": "Physically Based Rendering",
-      "kind": "book",
-      "year": 2004,
-      "how": "Uses it for direct light and full light paths."
-    },
-    {
-      "work": "Optimally Combining Sampling Techniques for Monte Carlo Rendering",
-      "kind": "paper",
-      "year": 1995,
-      "how": "Veach and Guibas introduced the method here."
-    },
-    {
-      "work": "Blender",
-      "kind": "software",
-      "year": null,
-      "how": "The Cycles renderer uses it for lamps and glossy surfaces."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Improving Efficiency - Physically Based Rendering, 4th edition",
@@ -41,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Path tracing - Wikipedia",
+      "title": "Path tracing",
       "url": "https://en.wikipedia.org/wiki/Path_tracing",
       "kind": "reference",
       "checked": "2027-01-01"

@@ -13,20 +13,7 @@
     "shader function sum across lanes",
     "everyone in the rowing boat calls a number and all know the biggest at once"
   ],
-  "examples": [
-    {
-      "work": "Vulkan",
-      "kind": "standard",
-      "year": 2016,
-      "how": "Shaders can use these operations within a subgroup."
-    },
-    {
-      "work": "HLSL",
-      "kind": "software",
-      "year": null,
-      "how": "Functions beginning with Wave combine values across the lanes of a group."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "HLSL Shader Model 6.0 Features",

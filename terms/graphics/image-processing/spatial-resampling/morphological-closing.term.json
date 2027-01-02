@@ -13,14 +13,7 @@
     "grow then shrink fills holes",
     "spackling nail holes in a white wall without making the wall bigger"
   ],
-  "examples": [
-    {
-      "work": "OpenCV",
-      "kind": "software",
-      "year": null,
-      "how": "Provides it as one of its morphological operations."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "OpenCV: Morphological Transformations",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Closing (morphology) - Wikipedia",
+      "title": "Closing (morphology)",
       "url": "https://en.wikipedia.org/wiki/Closing_(morphology)",
       "kind": "reference",
       "checked": "2027-01-01"

@@ -13,17 +13,10 @@
     "skip empty tiles shortest route faster",
     "on the highway i only look at the exits, never at each meter of road"
   ],
-  "examples": [
-    {
-      "work": "Online Graph Pruning for Pathfinding on Grid Maps",
-      "kind": "paper",
-      "year": 2011,
-      "how": "The paper that introduced the method."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "Jump point search (Wikipedia)",
+      "title": "Jump point search",
       "url": "https://en.wikipedia.org/wiki/Jump_point_search",
       "kind": "reference",
       "checked": "2027-01-01"

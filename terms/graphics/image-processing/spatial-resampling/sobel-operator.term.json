@@ -13,20 +13,7 @@
     "3x3 edge grid horizontal vertical",
     "treat gray as hills and tell me how steep and which way is down"
   ],
-  "examples": [
-    {
-      "work": "GIMP",
-      "kind": "software",
-      "year": null,
-      "how": "Offers it among the edge detection filters."
-    },
-    {
-      "work": "OpenCV",
-      "kind": "software",
-      "year": null,
-      "how": "Has a ready-made function for it, used in many tutorials."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Sobel operator",

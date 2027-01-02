@@ -1,0 +1,55 @@
+{
+  "term": "Whitted-style ray tracing",
+  "aka": ["Whitted ray tracing", "Recursive ray tracing"],
+  "meaning": "The look of early computer pictures with mirror balls and glass spheres over a checkerboard: perfect reflections, razor-sharp shadows, and no soft light bouncing between matte things.",
+  "definition": "Recursive ray tracing of specular reflection and refraction with shadow rays toward lights.",
+  "phrases": [
+    "1980s computer picture with shiny balls on a checkered floor",
+    "simple renderer with perfect mirrors, glass and hard shadows",
+    "sharp reflections within reflections but no soft bounced light",
+    "where do beginners start with rays before all that grainy random bouncing stuff",
+    "amiga demo from 1986 with a robot juggling mirror balls",
+    "shiny balls show each other again and again, but the shade is flat and hard",
+    "old school rays mirror glass sharp",
+    "grandma's screensaver with silver balls over a chessboard floor"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "example 30",
+      "url": "https://opencourse.inf.ed.ac.uk/sites/default/files/https/opencourse.inf.ed.ac.uk/irr/2024/example-30.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Test Scene Design for Physically Based Rendering",
+      "url": "https://arxiv.org/pdf/2008.11657",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "www.cs.ubc.ca",
+      "url": "https://www.cs.ubc.ca/~lsigal/teaching/BasicRayTracing.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Shirley Physically%20based%20lighting%20calculations%20for%20computer%20graphics",
+      "url": "https://rose-hulman.edu/Class/csse/csse451/Papers-basic%20ray%20techniques/Shirley-Physically%20based%20lighting%20calculations%20for%20computer%20graphics.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Ray tracing (graphics)",
+      "url": "https://en.wikipedia.org/wiki/Ray_tracing_(graphics)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Light Transport Algorithms and Ray-Tracing: Whitted Ray-Tracing",
+      "url": "https://scratchapixel.com/lessons/3d-basic-rendering/ray-tracing-overview/light-transport-ray-tracing-whitted.html",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

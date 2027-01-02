@@ -13,14 +13,7 @@
     "planned route for flying view",
     "as if the picture sits on my model train and rides the tracks"
   ],
-  "examples": [
-    {
-      "work": "Blender",
-      "kind": "software",
-      "year": null,
-      "how": "A camera can be attached to a curve and travel along it."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "MotionCanvas: Cinematic Shot Design with Controllable Image-to-Video Generation",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Wikipedia: Catmull-Rom spline",
+      "title": "Catmull–Rom spline",
       "url": "https://en.wikipedia.org/wiki/Catmull%E2%80%93Rom_spline",
       "kind": "reference",
       "checked": "2027-01-01"

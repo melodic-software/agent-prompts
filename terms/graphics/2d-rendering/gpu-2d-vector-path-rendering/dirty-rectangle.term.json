@@ -1,0 +1,31 @@
+{
+  "term": "Dirty rectangle",
+  "aka": ["dirty rect", "damage region"],
+  "meaning": "Only the small box of the screen where something changed is redrawn, for example around a blinking cursor, while everything else stays as it was.",
+  "definition": "Bounding box of a changed screen region, the only part that must be redrawn.",
+  "phrases": [
+    "redraw only the part of the window that changed",
+    "my app repaints the whole screen just for a blinking cursor",
+    "developer tool flashes colored boxes around parts of a page that update",
+    "battery drains because a tiny clock makes the whole display repaint",
+    "old windows solitaire, dragging a card repainted just that patch of the table",
+    "only a small square around my mouse gets painted new",
+    "repaint just the changed area",
+    "painters fix the scratch, not the whole wall, does software do that too"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "DXGI 1.2 presentation improvements",
+      "url": "https://learn.microsoft.com/en-us/windows/win32/direct3ddxgi/dxgi-1-2-presentation-improvements",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "gridsagegames.com",
+      "url": "https://www.gridsagegames.com/blog/2023/11/adventures-in-map-zooming-part-1-realtime-image-scaling/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

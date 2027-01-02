@@ -1,0 +1,49 @@
+{
+  "term": "RGBA",
+  "aka": ["RGBA color model"],
+  "meaning": "Describing a color by four numbers: how much red, green and blue, and how solid or see-through it is.",
+  "definition": "Color representation with red, green, blue and alpha channels.",
+  "phrases": [
+    "color code with a fourth number for see-through",
+    "save a red that is half transparent as numbers",
+    "what does the fourth value in a web color mean",
+    "i want my overlay colour to let the background shine through",
+    "the colour picker in unity that has a fourth a slider",
+    "my css colour has four numbers and the last one is 0.5",
+    "red green blue plus opacity",
+    "the paint colour with a ghostliness number added at the end"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary of computer graphics",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_graphics",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "WebGPU",
+      "url": "https://www.w3.org/TR/webgpu/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "KTX File Format Specification",
+      "url": "https://registry.khronos.org/KTX/specs/2.0/ktxspec.v2.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Color Correct",
+      "url": "https://www.sidefx.com/docs/houdini/nodes/cop/colorcorrect.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Shuffling Channels",
+      "url": "https://learn.foundry.com/nuke/17.1/content/comp_environment/channels/swapping_channels.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

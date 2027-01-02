@@ -13,26 +13,7 @@
     "computer only hosting nobody playing",
     "we rent a hall so the party isn't in anyone's living room, what's the hall for games"
   ],
-  "examples": [
-    {
-      "work": "Valheim",
-      "kind": "game",
-      "year": 2021,
-      "how": "Groups can run a separate server so that their world stays available."
-    },
-    {
-      "work": "Minecraft",
-      "kind": "game",
-      "year": 2009,
-      "how": "Server software hosts a shared world without a player on that machine."
-    },
-    {
-      "work": "Team Fortress 2",
-      "kind": "game",
-      "year": 2007,
-      "how": "Communities run their own servers with their own maps and rules."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Using the Replay System in Unreal Engine - Epic Games",
@@ -41,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Game server (Wikipedia)",
+      "title": "Game server",
       "url": "https://en.wikipedia.org/wiki/Game_server",
       "kind": "reference",
       "checked": "2027-01-01"

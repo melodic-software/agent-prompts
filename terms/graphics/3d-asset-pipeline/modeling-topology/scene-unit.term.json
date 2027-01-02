@@ -1,0 +1,25 @@
+{
+  "term": "Scene unit",
+  "aka": ["unit scale", "system unit"],
+  "meaning": "The agreement about what the number one means in a 3D program, a meter or a centimeter, which makes models come in a hundred times too big if programs disagree.",
+  "definition": "Real-world length represented by one unit in a 3D scene, with application-specific defaults.",
+  "phrases": [
+    "my model arrives a hundred times too small in the game program",
+    "is one in my 3D program a meter or a centimeter",
+    "set my 3D program to centimeters before modeling furniture",
+    "my colleague's door is 200 high and mine is 2, who is right",
+    "unreal counts in centimeters and blender in meters, so my house arrived tiny",
+    "i type 5 and do not know five of what",
+    "meter or centimeter program setting",
+    "like the mars probe lost over mixed-up measurements, but between 3d programs"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "sidefx.com",
+      "url": "https://www.sidefx.com/docs/houdini/fluid/liquids.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

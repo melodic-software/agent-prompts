@@ -1,0 +1,25 @@
+{
+  "term": "Attachment swapping",
+  "aka": ["slot attachment swapping"],
+  "meaning": "A jointed flat character changes its sword, hand shape or mouth in an instant: another picture appears in the same place on the body while the movement continues.",
+  "definition": "Runtime exchange of one sprite for another on a 2D character, leaving bones and animation unchanged.",
+  "phrases": [
+    "change the weapon in my flat character's hand without animating it again",
+    "open hand suddenly becomes a fist on a jointed cartoon figure",
+    "show new armor on a side-view hero while he keeps walking",
+    "one jointed hero, fifty swords, how do i change what he grips while running",
+    "castle crashers knights pick up any weapon and swing it the same way",
+    "i click on the hand spot and pick another picture, the arm keeps swinging",
+    "exchange held item on jointed figure",
+    "screwdriver with changeable bits, i need that on the wrist of my game figure"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Introduction to Sprite Swap",
+      "url": "https://docs.unity3d.com/Packages/com.unity.2d.animation@9.0/manual/SpriteSwapIntro.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

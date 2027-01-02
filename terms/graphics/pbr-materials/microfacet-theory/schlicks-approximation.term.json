@@ -13,20 +13,7 @@
     "shortcut for mirror edges, power five",
     "rule of thumb instead of exact optics, how a window mirrors at a slant"
   ],
-  "examples": [
-    {
-      "work": "Real Shading in Unreal Engine 4",
-      "kind": "paper",
-      "year": 2013,
-      "how": "Uses a variant of it for game materials"
-    },
-    {
-      "work": "An Inexpensive BRDF Model for Physically-based Rendering",
-      "kind": "paper",
-      "year": 1994,
-      "how": "Christophe Schlick introduces the formula"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "OpenPBR Surface specification",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Wikipedia: Schlick's approximation",
+      "title": "Schlick's approximation",
       "url": "https://en.wikipedia.org/wiki/Schlick's_approximation",
       "kind": "reference",
       "checked": "2027-01-01"

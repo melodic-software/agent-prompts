@@ -13,14 +13,7 @@
     "precomputed answers stored in image",
     "like the multiplication table on the classroom wall, but painted as colored dots"
   ],
-  "examples": [
-    {
-      "work": "Unreal Engine",
-      "kind": "software",
-      "year": null,
-      "how": "Color grading can be applied through a small lookup image."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Using Lookup Tables to Accelerate Color Transformations - GPU Gems 2, NVIDIA",

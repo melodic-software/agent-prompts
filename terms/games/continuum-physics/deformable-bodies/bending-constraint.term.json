@@ -13,14 +13,7 @@
     "cloth rule fold limit neighbor triangles",
     "door hinge with a spring between every two patches of a digital blanket"
   ],
-  "examples": [
-    {
-      "work": "Position Based Dynamics",
-      "kind": "paper",
-      "year": 2007,
-      "how": "Describes cloth with stretching and bending constraints."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Vellum Constraints - Houdini documentation",

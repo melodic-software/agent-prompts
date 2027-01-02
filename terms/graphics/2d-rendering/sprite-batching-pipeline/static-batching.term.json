@@ -13,24 +13,11 @@
     "merge immovable objects one mesh",
     "glue all the furniture of the doll's house to one board and carry it in one go"
   ],
-  "examples": [
-    {
-      "work": "Unity",
-      "kind": "software",
-      "year": null,
-      "how": "Objects marked as static can be combined when the game is built."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Static batching (Unity Manual)",
       "url": "https://docs.unity3d.com/Manual/static-batching.html",
-      "kind": "official",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "Best practices for profiling game performance, Unity",
-      "url": "https://unity.com/how-to/best-practices-for-profiling-game-performance",
       "kind": "official",
       "checked": "2027-01-01"
     }

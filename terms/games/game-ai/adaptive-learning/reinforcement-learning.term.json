@@ -15,28 +15,10 @@
   ],
   "examples": [
     {
-      "work": "AlphaGo",
-      "kind": "film",
-      "year": 2017,
-      "how": "Documentary about a Go program that improved by playing against itself."
-    },
-    {
-      "work": "Human-level control through deep reinforcement learning",
-      "kind": "paper",
-      "year": 2015,
-      "how": "One program learns dozens of Atari games from pixels and score."
-    },
-    {
       "work": "Black & White",
       "kind": "game",
       "year": 2001,
       "how": "The player's pet creature learns habits from stroking and slapping."
-    },
-    {
-      "work": "Creatures",
-      "kind": "game",
-      "year": 1996,
-      "how": "Small beings with simple brains learn from rewards and punishment."
     }
   ],
   "sources": [

@@ -1,0 +1,25 @@
+{
+  "term": "Shadow caster",
+  "aka": ["light occluder", "shadow occluder"],
+  "meaning": "The object that stands in the way of a lamp, so that a dark area falls on whatever lies behind it.",
+  "definition": "Object or simplified outline that blocks light and so produces shadow.",
+  "phrases": [
+    "which object is making the dark patch behind it",
+    "I want my crate to block the lantern light in my game",
+    "light shines straight through the walls in my top-down dungeon",
+    "pillars in my dark cave should throw a black shape when the torch passes",
+    "godot node i put on walls so that lamps do not shine through",
+    "my hand before the projector makes a dark hand on the wall, what is the hand called",
+    "thing that blocks the lamp",
+    "puppet theater behind a sheet, name for the puppet itself and not the dark picture"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "2D lights and shadows - Godot Engine documentation",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/2d/2d_lights_and_shadows.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

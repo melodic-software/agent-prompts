@@ -1,0 +1,43 @@
+{
+  "term": "Chord line",
+  "aka": ["chord"],
+  "meaning": "The straight line from the front edge of a wing's cross-section to its back edge, used to measure its width and tilt.",
+  "definition": "Straight line joining the leading and trailing edges of an airfoil.",
+  "phrases": [
+    "straight line from the front of a wing to its back edge",
+    "which line do I measure a wing's tilt from",
+    "dashed line through the middle of a wing drawing in a flying textbook",
+    "how do i measure how wide my rc wing is from nose to tail, side view",
+    "old naca profile drawings have a ruler stroke from nose to tail",
+    "i slice a foam wing and connect the round tip to the sharp tip with a ruler",
+    "wing slice straight nose tail stroke",
+    "sail maker stretching a string from one edge of the sail to the other to see its belly"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "www1.grc.nasa.gov",
+      "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/wing-geometry-interactive/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "faa.gov",
+      "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/20_afh_glossary.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Chord (aeronautics)",
+      "url": "https://en.wikipedia.org/wiki/Chord_(aeronautics)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "simscale.com",
+      "url": "https://www.simscale.com/docs/simwiki/lift-drag-pitch/what-is-lift-coefficient/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

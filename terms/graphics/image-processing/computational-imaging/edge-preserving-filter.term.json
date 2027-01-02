@@ -13,20 +13,7 @@
     "smoothing that respects outlines",
     "ironing a shirt but keeping the creases you want, for pictures"
   ],
-  "examples": [
-    {
-      "work": "Bilateral Filtering for Gray and Color Images",
-      "kind": "paper",
-      "year": 1998,
-      "how": "Tomasi and Manduchi present a smoothing filter that keeps edges."
-    },
-    {
-      "work": "Adobe Photoshop",
-      "kind": "software",
-      "year": null,
-      "how": "Its Surface Blur filter smooths areas and keeps edges."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "FFmpeg filters documentation",

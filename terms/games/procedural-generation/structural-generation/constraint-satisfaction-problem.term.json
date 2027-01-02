@@ -13,14 +13,7 @@
     "variables, allowed values and rules",
     "wedding table plan, aunt not beside uncle, everyone gets a chair"
   ],
-  "examples": [
-    {
-      "work": "WaveFunctionCollapse",
-      "kind": "software",
-      "year": null,
-      "how": "Every grid cell needs a tile that fits all its neighbors."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "CS 188 textbook: Ordering",
@@ -32,12 +25,6 @@
       "title": "Constraint satisfaction problem",
       "url": "https://en.wikipedia.org/wiki/Constraint_satisfaction_problem",
       "kind": "reference",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "dev.to",
-      "url": "https://dev.to/_a80b26c075279295b18e9/griductive-vs-sudoku-two-different-theories-of-what-a-logic-puzzle-is-2g3m",
-      "kind": "community",
       "checked": "2027-01-01"
     }
   ]

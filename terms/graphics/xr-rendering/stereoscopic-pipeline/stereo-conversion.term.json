@@ -1,0 +1,50 @@
+{
+  "term": "Stereo conversion",
+  "aka": ["2D-to-3D conversion", "stereoscopic conversion"],
+  "meaning": "A film shot with one ordinary lens is turned into one for 3D glasses afterwards, by working out how near everything is and making a second eye's picture.",
+  "definition": "Post-production creation of stereoscopic left and right views from single-camera footage using depth.",
+  "phrases": [
+    "old movie came back in cinemas with 3D glasses, how",
+    "turn my normal flat video into one for 3D glasses",
+    "people in this 3D film look like cardboard cutouts",
+    "we filmed with one camera only but the distributor wants it for 3d screens too",
+    "titanic came back in 2012 with 3d glasses although it was shot flat",
+    "they cut people out, push them nearer or farther, and paint what was hidden behind them",
+    "flat film made 3d afterwards",
+    "grandpa's cowboy movie has depth now, did they film it again with two eyes"
+  ],
+  "examples": [
+    {
+      "work": "Mad Max: Fury Road",
+      "kind": "film",
+      "year": 2015,
+      "how": "Filmed with ordinary cameras and given its 3D depth afterwards."
+    },
+    {
+      "work": "Clash of the Titans",
+      "kind": "film",
+      "year": 2010,
+      "how": "Its hurried 3D release was widely criticized for poor depth."
+    }
+  ],
+  "sources": [
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/html/2410.00262v1",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "zenodo.org",
+      "url": "https://zenodo.org/records/1333388/files/7213.pdf",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "2D to 3D conversion",
+      "url": "https://en.wikipedia.org/wiki/2D_to_3D_conversion",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

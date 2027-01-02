@@ -1,0 +1,37 @@
+{
+  "term": "Face extrusion",
+  "aka": ["Polygon extrusion"],
+  "meaning": "Selecting part of a model's surface and pulling it out or pushing it in, so that new side walls grow, as when drawing a chimney out of a roof.",
+  "definition": "Mesh editing operation moving selected faces outward or inward and bridging the gap with connected side faces.",
+  "phrases": [
+    "pull an arm out of a box model",
+    "push a window into the wall of my 3D house",
+    "build a whole character out of one cube by pulling bits out",
+    "my house model needs a balcony growing out of the front wall",
+    "sketchup push pull tool, you drag a wall and it grows",
+    "i pick one square on the box, drag it, and a little tower comes out",
+    "pull out part of existing model",
+    "squeezing a nose out of a lump of clay, but on a box with squares"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Extrude Faces - Blender Manual",
+      "url": "https://docs.blender.org/manual/en/latest/modeling/meshes/editing/face/extrude_faces.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Face Extrude",
+      "url": "https://docs.unity3d.com/Packages/com.unity.probuilder@5.0/manual/Face_Extrude.html",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/pdf/2601.22858",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    }
+  ]
+}

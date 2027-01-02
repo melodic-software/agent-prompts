@@ -13,20 +13,7 @@
     "see-through stuff smoke water rendering",
     "one word for soup, steam and dirty bathwater when light goes through them"
   ],
-  "examples": [
-    {
-      "work": "Physically Based Rendering, 4th edition",
-      "kind": "book",
-      "year": 2023,
-      "how": "Describes how to render smoke, clouds and other light-changing volumes."
-    },
-    {
-      "work": "Blade Runner 2049",
-      "kind": "film",
-      "year": 2017,
-      "how": "Thick orange haze swallows the ruined buildings of Las Vegas."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Volume Scattering Processes - Physically Based Rendering",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Path tracing - Wikipedia",
+      "title": "Path tracing",
       "url": "https://en.wikipedia.org/wiki/Path_tracing",
       "kind": "reference",
       "checked": "2027-01-01"

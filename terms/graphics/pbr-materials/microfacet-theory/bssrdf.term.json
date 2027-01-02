@@ -13,14 +13,7 @@
     "entry point exit point skin math",
     "letter goes in at my door and comes out next door, but with light in soap"
   ],
-  "examples": [
-    {
-      "work": "A Practical Model for Subsurface Light Transport",
-      "kind": "paper",
-      "year": 2001,
-      "how": "Gives a fast model of it for materials such as marble and skin."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Surface Reflection, Physically Based Rendering, 4th edition",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Bidirectional scattering distribution function (Wikipedia)",
+      "title": "Bidirectional scattering distribution function",
       "url": "https://en.wikipedia.org/wiki/Bidirectional_scattering_distribution_function",
       "kind": "reference",
       "checked": "2027-01-01"

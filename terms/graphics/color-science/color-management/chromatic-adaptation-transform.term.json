@@ -13,14 +13,7 @@
     "recalculate colors for other lamp",
     "tailor, what would this blue cloth be in numbers if the window light were a bulb"
   ],
-  "examples": [
-    {
-      "work": "ICC profile specification, version 4",
-      "kind": "standard",
-      "year": 2001,
-      "how": "Colors measured under other whites are adapted to D50."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "CSS Color Module Level 4",

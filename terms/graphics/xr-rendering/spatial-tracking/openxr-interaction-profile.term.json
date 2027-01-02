@@ -1,0 +1,31 @@
+{
+  "term": "OpenXR interaction profile",
+  "aka": ["interaction profile"],
+  "meaning": "A standard description of one type of VR controller, listing its buttons, sticks and sensors, so an app can suggest which button does what on it.",
+  "definition": "OpenXR description of a controller's input and haptic paths, against which applications suggest bindings.",
+  "phrases": [
+    "support controllers from different headset brands in one app",
+    "list of buttons a certain VR controller has",
+    "my game doesn't react to a new brand of controller",
+    "on my friend's index controllers the grab button does nothing, on mine it works",
+    "unity list where i add oculus touch, valve index and htc vive one by one",
+    "a path with the maker and the gadget's name, then trigger, grip, menu",
+    "controller model sheet of inputs",
+    "every country has its own plug, every vr controller its own what"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "The OpenXR Specification",
+      "url": "https://registry.khronos.org/OpenXR/specs/1.1/html/xrspec.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "docs.godotengine.org",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/xr/xr_action_map.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -13,20 +13,7 @@
     "arrow keys move between menu buttons",
     "hopping from square to square like a chess piece, but on menu buttons"
   ],
-  "examples": [
-    {
-      "work": "Final Fantasy VII",
-      "kind": "game",
-      "year": 1997,
-      "how": "A hand pointer jumps between menu entries."
-    },
-    {
-      "work": "Android TV",
-      "kind": "software",
-      "year": null,
-      "how": "Remote arrows move the highlight between apps and films."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "CSS Spatial Navigation Level 1",

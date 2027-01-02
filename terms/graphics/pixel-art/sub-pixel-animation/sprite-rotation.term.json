@@ -1,0 +1,25 @@
+{
+  "term": "Sprite rotation",
+  "aka": [],
+  "meaning": "Turning a flat game picture to any angle while the game runs, which can leave small pixel drawings jagged or with crooked pixels.",
+  "definition": "Sprite transformation that draws at an angle computed at runtime, replacing separately drawn directional art.",
+  "phrases": [
+    "pixel gun looks jagged when it points at the mouse",
+    "turn a 2D picture to any angle without drawing each direction",
+    "small pixel character looks distorted when it tilts",
+    "my spaceship picture gets chewed up edges whenever it turns",
+    "how did yoshi's island spin big pixel enemies on the super nintendo",
+    "arrow should point where i shoot, but i only drew it facing right",
+    "spin small picture ugly pixels",
+    "i tipped the little knight over and now his straight sword looks like stairs"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "sidefx.com",
+      "url": "https://www.sidefx.com/docs/houdini/model/attributes.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -13,14 +13,7 @@
     "extra number steps for dark tones",
     "like piano loudness, quiet notes need finer steps, but for saving pictures"
   ],
-  "examples": [
-    {
-      "work": "sRGB (IEC 61966-2-1)",
-      "kind": "standard",
-      "year": 1999,
-      "how": "Defines such a curve for the usual web colors."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "CSS Color Module Level 4",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Gamma correction (Wikipedia)",
+      "title": "Gamma correction",
       "url": "https://en.wikipedia.org/wiki/Gamma_correction",
       "kind": "reference",
       "checked": "2027-01-01"

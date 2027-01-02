@@ -13,14 +13,7 @@
     "attract goal repel obstacles forces",
     "toward the smell of bread, away from barking dogs, and in between i stand still"
   ],
-  "examples": [
-    {
-      "work": "Real-Time Obstacle Avoidance for Manipulators and Mobile Robots",
-      "kind": "paper",
-      "year": 1986,
-      "how": "Introduces attracting goals and repelling obstacles for robots."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Generic Guard AI in Stealth Game with Composite Potential Fields",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Motion planning (Wikipedia)",
+      "title": "Motion planning",
       "url": "https://en.wikipedia.org/wiki/Motion_planning",
       "kind": "reference",
       "checked": "2027-01-01"

@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Overwatch",
-      "kind": "game",
-      "year": 2016,
-      "how": "Your own movement and abilities start before the server confirms them."
-    },
-    {
       "work": "QuakeWorld",
       "kind": "game",
       "year": 1996,
@@ -29,7 +23,7 @@
   ],
   "sources": [
     {
-      "title": "Client-side prediction (Wikipedia)",
+      "title": "Client-side prediction",
       "url": "https://en.wikipedia.org/wiki/Client-side_prediction",
       "kind": "reference",
       "checked": "2027-01-01"

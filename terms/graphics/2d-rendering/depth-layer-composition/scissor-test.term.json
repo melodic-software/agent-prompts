@@ -1,0 +1,31 @@
+{
+  "term": "Scissor test",
+  "aka": ["scissoring"],
+  "meaning": "Anything drawn outside a chosen upright rectangle on the screen is simply cut off, as with the lines of a scrolling list that vanish at its edge.",
+  "definition": "Per-fragment test that discards pixels outside a screen-aligned rectangle.",
+  "phrases": [
+    "cut off list items at the edge of the scroll window",
+    "only draw inside a rectangle on the screen",
+    "text runs out of my game menu box, how to clip it",
+    "chat messages spill over the frame of my game window, they should stop at the border",
+    "mario kart split screen keeps my half from spilling into my brother's",
+    "i gave it x, y, width and height and everything outside is gone",
+    "restrict drawing to rectangular area",
+    "css overflow hidden, but for my own graphics code"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Scissor Test (Direct3D 9)",
+      "url": "https://learn.microsoft.com/en-us/windows/win32/direct3d9/scissor-test",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "gamemath.com",
+      "url": "https://gamemath.com/book/graphics.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -13,14 +13,7 @@
     "one shared block start position per object",
     "one long scroll with everybody's measurements, and i just tell the tailor which line to start at"
   ],
-  "examples": [
-    {
-      "work": "Vulkan",
-      "kind": "standard",
-      "year": 2016,
-      "how": "Offsets are passed along when descriptor sets are bound."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "WebGPU",

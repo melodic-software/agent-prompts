@@ -1,0 +1,25 @@
+{
+  "term": "2D spline terrain",
+  "aka": ["sprite shape"],
+  "meaning": "Ground in a flat side-view game drawn along a smooth curve: you bend the line, and grass, soil and edges follow it by themselves, without square blocks.",
+  "definition": "Terrain for 2D games built along a spline, with sprites tiled on its edge and textured fill.",
+  "phrases": [
+    "draw smooth rolling hills for a side-view game without square blocks",
+    "bend a line and have grass and dirt artwork follow it",
+    "side-scrolling game with curvy organic ground instead of a grid",
+    "my blocks make stairs everywhere, i want slopes like a real meadow",
+    "tiny wings has such round hills, how do i draw ground like that",
+    "i pull a point and the ground swells up, the grass comes along",
+    "curvy ground drawn with line",
+    "road builders bend the route and the asphalt edge follows, i need that for game soil"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "2D Sprite Shape",
+      "url": "https://docs.unity3d.com/Packages/com.unity.2d.spriteshape@10.0/manual/index.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

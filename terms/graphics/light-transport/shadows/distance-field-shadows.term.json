@@ -13,20 +13,7 @@
     "melting shade from nearest-surface distances",
     "with a cane i feel how far the wall is, step, feel again, until the lamp"
   ],
-  "examples": [
-    {
-      "work": "Shadertoy",
-      "kind": "website",
-      "year": null,
-      "how": "Many shaders with formula-based shapes use this kind of soft shadow."
-    },
-    {
-      "work": "Unreal Engine",
-      "kind": "software",
-      "year": null,
-      "how": "Lights can use mesh distance fields for distant or soft shadows."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Distance Field Soft Shadows, Unreal Engine",

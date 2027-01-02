@@ -13,14 +13,7 @@
     "sunlight through closed walls glitch",
     "my 3d house is watertight but not daylight-tight where roof and wall meet"
   ],
-  "examples": [
-    {
-      "work": "Dynamic Diffuse Global Illumination with Ray-Traced Irradiance Fields",
-      "kind": "paper",
-      "year": 2019,
-      "how": "Uses stored distances so light does not pass through walls."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Lumen Technical Details in Unreal Engine",

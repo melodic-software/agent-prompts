@@ -13,14 +13,7 @@
     "recorded painting steps for graphics chip",
     "waiter writes all orders on one slip before the kitchen starts, same for the screen"
   ],
-  "examples": [
-    {
-      "work": "Dear ImGui",
-      "kind": "software",
-      "year": null,
-      "how": "Hands its interface to the host program as recorded drawing commands."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Inspect GPU rendering speed and overdraw",

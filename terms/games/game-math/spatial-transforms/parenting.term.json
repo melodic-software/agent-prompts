@@ -13,20 +13,7 @@
     "attach object to another, moves together",
     "how do i glue the rider to the horse so he doesn't stay behind"
   ],
-  "examples": [
-    {
-      "work": "Blender",
-      "kind": "software",
-      "year": null,
-      "how": "Objects can be attached to a parent object and follow it."
-    },
-    {
-      "work": "Unity",
-      "kind": "software",
-      "year": null,
-      "how": "Dragging an object onto another in the hierarchy attaches it."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Transforms - Unity Manual",

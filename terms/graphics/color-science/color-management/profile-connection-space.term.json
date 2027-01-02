@@ -13,14 +13,7 @@
     "neutral hub between device colors",
     "like flights that all change planes in frankfurt, but for color conversion"
   ],
-  "examples": [
-    {
-      "work": "ICC profile specification (ISO 15076-1)",
-      "kind": "standard",
-      "year": 2005,
-      "how": "Defines the shared space and bases it on D50 light."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "CSS Color Module Level 4",
@@ -29,14 +22,8 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "ICC profile (Wikipedia)",
+      "title": "Profile connection space",
       "url": "https://en.wikipedia.org/wiki/Profile_connection_space",
-      "kind": "reference",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "wikipedia.com",
-      "url": "https://Wikipedia.com/wiki/Color_calibration",
       "kind": "reference",
       "checked": "2027-01-01"
     }

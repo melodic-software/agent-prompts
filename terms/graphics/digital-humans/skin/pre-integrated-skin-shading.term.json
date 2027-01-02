@@ -13,20 +13,7 @@
     "cheap fleshy shadows, gradient texture lookup",
     "multiplication table on the wall instead of calculating each time, but for soft cheeks"
   ],
-  "examples": [
-    {
-      "work": "Pre-Integrated Skin Shading",
-      "kind": "paper",
-      "year": 2011,
-      "how": "Eric Penner's SIGGRAPH talk that introduced the method."
-    },
-    {
-      "work": "Unreal Engine",
-      "kind": "software",
-      "year": null,
-      "how": "Offers it as one of the shading models for materials."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Advances in Real-Time Rendering, SIGGRAPH 2011",

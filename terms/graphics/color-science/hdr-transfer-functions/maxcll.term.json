@@ -13,20 +13,7 @@
     "brightest single dot whole movie",
     "record holder, the one lightest speck in the entire film, as a number"
   ],
-  "examples": [
-    {
-      "work": "PNG Specification, Third Edition",
-      "kind": "standard",
-      "year": 2025,
-      "how": "Adds a chunk for content light levels."
-    },
-    {
-      "work": "Ultra HD Blu-ray",
-      "kind": "standard",
-      "year": 2016,
-      "how": "HDR10 discs can carry this value."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "W3C: Portable Network Graphics (PNG) Specification",

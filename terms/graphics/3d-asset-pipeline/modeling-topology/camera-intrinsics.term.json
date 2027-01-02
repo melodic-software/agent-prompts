@@ -13,20 +13,7 @@
     "focal length center distortion values",
     "the eyeglass prescription of a camera, the same wherever it goes"
   ],
-  "examples": [
-    {
-      "work": "COLMAP",
-      "kind": "software",
-      "year": null,
-      "how": "Stores focal length, image center and distortion for each camera."
-    },
-    {
-      "work": "OpenCV",
-      "kind": "software",
-      "year": null,
-      "how": "Estimates them from photos of a printed chessboard."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Camera Calibration, OpenCV documentation",

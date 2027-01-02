@@ -15,18 +15,6 @@
   ],
   "examples": [
     {
-      "work": "SVG",
-      "kind": "standard",
-      "year": 2001,
-      "how": "The fill-rule property offers evenodd beside nonzero."
-    },
-    {
-      "work": "HTML Canvas",
-      "kind": "software",
-      "year": null,
-      "how": "Its fill command accepts evenodd as an alternative rule."
-    },
-    {
       "work": "PostScript",
       "kind": "software",
       "year": null,

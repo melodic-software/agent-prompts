@@ -13,20 +13,7 @@
     "64 bit positions for huge maps",
     "my ruler loses its millimeters far from home, i want them everywhere on the planet"
   ],
-  "examples": [
-    {
-      "work": "Godot",
-      "kind": "software",
-      "year": null,
-      "how": "Can be compiled with double precision for large worlds."
-    },
-    {
-      "work": "Unreal Engine",
-      "kind": "software",
-      "year": null,
-      "how": "Version 5 introduced 64-bit positions for very large worlds."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Large world coordinates, Godot documentation",

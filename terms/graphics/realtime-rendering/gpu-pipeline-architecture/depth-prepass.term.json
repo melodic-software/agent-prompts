@@ -13,20 +13,7 @@
     "position only first pass reduce overdraw",
     "like marking in pencil who stands in front before using the expensive paint"
   ],
-  "examples": [
-    {
-      "work": "Doom",
-      "kind": "game",
-      "year": 1993,
-      "how": "Lays down depth first, then shades the visible surfaces."
-    },
-    {
-      "work": "Doom 3",
-      "kind": "game",
-      "year": 2004,
-      "how": "Fills the depth buffer before adding light after light."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Bevy: DepthPrepass",

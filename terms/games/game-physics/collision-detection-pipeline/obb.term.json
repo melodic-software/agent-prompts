@@ -13,20 +13,7 @@
     "tilted tight box around model",
     "picture framer: the frame should hang crooked when the painting does, not get bigger"
   ],
-  "examples": [
-    {
-      "work": "Real-Time Collision Detection",
-      "kind": "book",
-      "year": 2004,
-      "how": "Explains how to build and test such boxes."
-    },
-    {
-      "work": "OBBTree: A Hierarchical Structure for Rapid Interference Detection",
-      "kind": "paper",
-      "year": 1996,
-      "how": "Builds trees of such boxes for fast collision tests."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "3D Tiles Specification, Open Geospatial Consortium",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Bounding volume (Wikipedia)",
+      "title": "Bounding volume",
       "url": "https://en.wikipedia.org/wiki/Bounding_volume",
       "kind": "reference",
       "checked": "2027-01-01"

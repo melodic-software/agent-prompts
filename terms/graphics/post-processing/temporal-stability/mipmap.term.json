@@ -13,20 +13,7 @@
     "shrinking texture copies for distance",
     "russian nesting dolls, but with the same wallpaper picture getting smaller each time"
   ],
-  "examples": [
-    {
-      "work": "Quake",
-      "kind": "game",
-      "year": 1996,
-      "how": "Wall and floor textures are stored in several sizes for distance."
-    },
-    {
-      "work": "Pyramidal Parametrics",
-      "kind": "paper",
-      "year": 1983,
-      "how": "Lance Williams introduces the technique and its name."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "CanvasItem - Godot Engine documentation",

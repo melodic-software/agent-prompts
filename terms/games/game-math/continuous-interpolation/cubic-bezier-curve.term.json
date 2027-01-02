@@ -13,29 +13,10 @@
     "curve, two ends, two levers",
     "like a rope held at both ends while two magnets tug at it"
   ],
-  "examples": [
-    {
-      "work": "Scalable Vector Graphics",
-      "kind": "standard",
-      "year": 2001,
-      "how": "Its path data has a command for this curve."
-    },
-    {
-      "work": "Adobe Illustrator",
-      "kind": "software",
-      "year": null,
-      "how": "The pen tool draws segments with a handle at each end."
-    },
-    {
-      "work": "Blender",
-      "kind": "software",
-      "year": null,
-      "how": "Curve objects can be shaped by points with two handles."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "Bézier curve",
+      "title": "Cubic Bézier curve",
       "url": "https://en.wikipedia.org/wiki/Cubic_B%C3%A9zier_curve",
       "kind": "reference",
       "checked": "2027-01-01"

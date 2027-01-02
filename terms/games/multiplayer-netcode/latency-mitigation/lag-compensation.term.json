@@ -13,20 +13,7 @@
     "rewind enemies check late shot",
     "video referee runs the tape back to the moment of the kick before he judges, for shooters"
   ],
-  "examples": [
-    {
-      "work": "Overwatch",
-      "kind": "game",
-      "year": 2016,
-      "how": "The server checks shots against the earlier positions that the shooter saw."
-    },
-    {
-      "work": "Counter-Strike: Source",
-      "kind": "game",
-      "year": 2004,
-      "how": "The server moves players back in time to judge a shot."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Lag Compensation (Gabriel Gambetta)",

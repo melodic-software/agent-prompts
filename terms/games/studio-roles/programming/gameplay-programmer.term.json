@@ -13,14 +13,7 @@
     "codes player actions, weapons and pickups",
     "the computer man who makes the hero do something when i push the buttons"
   ],
-  "examples": [
-    {
-      "work": "Game Programming Patterns",
-      "kind": "book",
-      "year": 2014,
-      "how": "Robert Nystrom shows ways to structure the code of actions and characters."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "arxiv.org",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Video game programmer",
+      "title": "Game programmer",
       "url": "https://en.wikipedia.org/wiki/Game_programmer",
       "kind": "reference",
       "checked": "2027-01-01"

@@ -1,0 +1,43 @@
+{
+  "term": "Sensor noise",
+  "aka": ["digital noise"],
+  "meaning": "Random specks of wrong brightness and color all over a picture, like fine colored sand, mostly when a phone or camera shoots in the dark.",
+  "definition": "Random pixel-to-pixel variation in brightness and color, from photon arrival and camera electronics.",
+  "phrases": [
+    "why are my phone pictures grainy at night",
+    "get rid of colored specks in a dark concert picture",
+    "smooth gray wall looks speckled when I brighten the picture",
+    "my bar photos look like someone sprinkled pepper over them",
+    "security camera pictures at night that crawl with tiny dots",
+    "when i zoom into the dark sky i see red and green dots",
+    "speckled dark phone pictures",
+    "grandpa says my phone has the same snow as his old television"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "figma.com",
+      "url": "https://www.figma.com/resource-library/film-grain/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Image noise",
+      "url": "https://en.wikipedia.org/wiki/Image_noise",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "studiobinder.com",
+      "url": "https://www.studiobinder.com/blog/what-is-the-exposure-triangle-explained/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "filmdaft.com",
+      "url": "https://filmdaft.com/what-is-film-grain-definition/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

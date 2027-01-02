@@ -1,0 +1,44 @@
+{
+  "term": "Real-time global illumination",
+  "aka": ["Real-time GI", "Dynamic GI"],
+  "meaning": "In a game, light bounces off walls and floors and tints the room, and it changes at once when a door opens, a lamp moves or a wall breaks.",
+  "definition": "Global illumination computed at interactive rates, responding to moving lights and geometry.",
+  "phrases": [
+    "open a door and daylight should spread through the whole room at once",
+    "bounced light that follows a moving sun without preparing it in advance",
+    "how does Metro Exodus light dark rooms from one small window",
+    "players tear down walls, so light prepared beforehand is always wrong",
+    "knock a hole in a wall in the finals and the room gets brighter",
+    "i swing the flashlight at a red curtain and the whole room turns reddish right away",
+    "live bouncing light no preparation",
+    "as an architect i want to slide the sun and watch every room brighten as i go"
+  ],
+  "examples": [
+    {
+      "work": "Indiana Jones and the Great Circle",
+      "kind": "game",
+      "year": 2024,
+      "how": "Requires ray-tracing hardware and uses it for bounced light."
+    },
+    {
+      "work": "Alan Wake 2",
+      "kind": "game",
+      "year": 2023,
+      "how": "Ray tracing adds bounced light in forest and town."
+    }
+  ],
+  "sources": [
+    {
+      "title": "docs.godotengine.org",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/3d/global_illumination/introduction_to_global_illumination.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GI-1.0: A Fast and Scalable Two-level Radiance Caching Scheme for Real-time Global Illumination",
+      "url": "https://arxiv.org/abs/2310.19855",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

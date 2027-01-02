@@ -1,0 +1,69 @@
+{
+  "term": "Save point",
+  "aka": [],
+  "meaning": "A special place in the game world, such as a bench or glowing object, that you must reach before you can store your progress.",
+  "definition": "Fixed location in the game world where the player can save progress, often also restoring health.",
+  "phrases": [
+    "I can only store my progress at certain places in the world",
+    "glowing spot where you heal and keep your progress",
+    "the typewriters in Resident Evil where you record progress",
+    "storing the game anywhere kills the tension, allow it only at a few spots",
+    "sitting down on benches in hollow knight so my progress is kept",
+    "i touched a shiny thing and it asked if i want to save",
+    "safe room bench crystal store progress",
+    "mom says bed now but i first have to reach the next glowing thing"
+  ],
+  "examples": [
+    {
+      "work": "Resident Evil",
+      "kind": "game",
+      "year": 1996,
+      "how": "Typewriters record progress and use up ink ribbons."
+    },
+    {
+      "work": "Final Fantasy VII",
+      "kind": "game",
+      "year": 1997,
+      "how": "Glowing markers in dungeons allow storing progress."
+    },
+    {
+      "work": "Super Metroid",
+      "kind": "game",
+      "year": 1994,
+      "how": "Special rooms on the map store progress."
+    }
+  ],
+  "sources": [
+    {
+      "title": "topical media & game development",
+      "url": "https://math.vu.nl/~eliens/demo/pattern-savepoints.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Save point",
+      "url": "https://en.wikipedia.org/wiki/Save_point",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "book.leveldesignbook.com",
+      "url": "https://book.leveldesignbook.com/process/blockout/massing/prospect-refuge",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Saving the Day: Save Systems in Games",
+      "url": "https://www.gamedeveloper.com/design/saving-the-day-save-systems-in-games",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "mariowiki.com",
+      "url": "https://www.mariowiki.com/Donkey_Kong_Country",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

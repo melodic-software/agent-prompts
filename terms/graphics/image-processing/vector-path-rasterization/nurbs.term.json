@@ -1,0 +1,44 @@
+{
+  "term": "NURBS",
+  "aka": ["Non-uniform rational B-spline"],
+  "meaning": "I want perfectly smooth curves and surfaces, such as car bodies, steered by a few weighted handles and exact at any zoom, even true circles, instead of many flat faces.",
+  "definition": "Curve and surface representation using weighted control points and a knot vector, able to express exact circles.",
+  "phrases": [
+    "draw a car body that stays smooth however far I zoom",
+    "which curves can make an exact circle with control points",
+    "surfaces in industrial design software that never show flat faces",
+    "my boat hull shows little flat steps on the milling machine, i need real curves",
+    "rhino program, those smooth surfaces you pull with a net of dots",
+    "i tug a dot beside the curve and the line follows without touching it",
+    "exact smooth curves with weights",
+    "shipbuilders bent a wooden strip between lead weights, now as math"
+  ],
+  "examples": [
+    {
+      "work": "Autodesk Alias",
+      "kind": "software",
+      "year": null,
+      "how": "Used in car design to shape smooth body surfaces."
+    },
+    {
+      "work": "Rhinoceros 3D",
+      "kind": "software",
+      "year": null,
+      "how": "A modeling program built around these curves and surfaces."
+    }
+  ],
+  "sources": [
+    {
+      "title": "unity.com",
+      "url": "https://unity.com/glossary",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Non-uniform rational B-spline",
+      "url": "https://en.wikipedia.org/wiki/Non-uniform_rational_B-spline",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

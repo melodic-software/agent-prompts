@@ -1,0 +1,57 @@
+{
+  "term": "Drop rate",
+  "aka": ["drop chance"],
+  "meaning": "How often a beaten enemy or opened chest gives you one particular item, written as a percentage or as one in so many tries.",
+  "definition": "Probability that an enemy, chest or activity yields a given item per attempt.",
+  "phrases": [
+    "I killed this boss fifty times and the sword never showed up",
+    "How do I set how often monsters leave behind a rare item?",
+    "Why does everyone in Old School RuneScape say one in five thousand?",
+    "my rare sword shows up far too often, which number do i have to change",
+    "monster hunter, how likely is it that a rathalos leaves a plate",
+    "i open chest after chest and count how many had the hat",
+    "item odds per kill",
+    "statistician here, likelihood of getting the bow per kill, what do gamers call that figure"
+  ],
+  "examples": [
+    {
+      "work": "Monster Hunter: World",
+      "kind": "game",
+      "year": 2018,
+      "how": "Monsters yield rare materials only on a small share of hunts."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Drop rate",
+      "url": "https://en.wikipedia.org/wiki/Drop_rate",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "emotions and randomness loot drops",
+      "url": "https://www.gamedeveloper.com/design/emotions-and-randomness-loot-drops",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "warcraft.wiki.gg",
+      "url": "https://warcraft.wiki.gg/wiki/Personal_loot",
+      "kind": "community",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "mariowiki.com",
+      "url": "https://www.mariowiki.com/Quake_Hammer",
+      "kind": "community",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "ffxiv.consolegameswiki.com",
+      "url": "https://ffxiv.consolegameswiki.com/wiki/Glossary",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

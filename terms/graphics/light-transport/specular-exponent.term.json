@@ -1,0 +1,55 @@
+{
+  "term": "Specular exponent",
+  "aka": ["shininess", "Phong exponent"],
+  "meaning": "A number that decides whether the bright spot on a shiny object is small and sharp or wide and soft.",
+  "definition": "Parameter of Phong-type reflection models that controls how tight a specular highlight is.",
+  "phrases": [
+    "number that makes the bright spot on a ball smaller",
+    "make a surface look polished instead of dull in old-style lighting",
+    "bright spot on my 3D object is too wide and blurry",
+    "my rubber ball looks like wet plastic and i want the glint broader",
+    "the ns value in an mtl file, what does it do",
+    "i drag the slider up and the white dot shrinks to a pinpoint",
+    "highlight tightness number for shiny spot",
+    "the knob for how tiny the sparkle on the marble is"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary of computer graphics",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_graphics",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "cs.princeton.edu",
+      "url": "https://www.cs.princeton.edu/courses/archive/fall07/cos597B/papers/mitchell-team-fortress.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "LearnOpenGL - Basic Lighting",
+      "url": "https://learnopengl.com/Lighting/Basic-Lighting",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "steamcdn-a.akamaihd.net",
+      "url": "https://steamcdn-a.akamaihd.net/apps/valve/2007/NPAR07_IllustrativeRenderingInTeamFortress2.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mathematical Topics",
+      "url": "https://gamemath.com/book/graphics.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cameras, lights, and points of interest in After Effects | After Effects",
+      "url": "https://helpx.adobe.com/after-effects/desktop/work-with-layers/camera-layer/cameras-lights-points-interest.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

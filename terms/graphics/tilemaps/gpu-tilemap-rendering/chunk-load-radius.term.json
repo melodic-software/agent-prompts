@@ -1,0 +1,25 @@
+{
+  "term": "Chunk load radius",
+  "aka": ["chunk loading radius", "streaming radius"],
+  "meaning": "How far around the player the world is kept ready in memory. Beyond that distance, its pieces are dropped again.",
+  "definition": "Distance around the player, usually in chunks, within which chunks are loaded and retained.",
+  "phrases": [
+    "how many pieces of the world around the player to keep in memory",
+    "world ends in empty space when I run too fast",
+    "game runs out of memory as more of the map appears ahead",
+    "my laptop gets slow because too much land around the hero is ready at once",
+    "that slider in minecraft that decides how far around me the land exists",
+    "i walk off and the village is gone, i come back and it's there, how far",
+    "loaded distance around hero, setting",
+    "like a flashlight circle, only what's inside is real, how big should it be"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "dev.epicgames.com",
+      "url": "https://dev.epicgames.com/documentation/fortnite/spatial-profiler-in-unreal-editor-for-fortnite",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "term": "Incompressibility constraint",
+  "aka": ["density constraint"],
+  "meaning": "A rule in computed water that pushes crowded dots apart until everywhere is equally packed, so the liquid cannot be squeezed into less space.",
+  "definition": "Solver constraint keeping a fluid's density constant, so that it neither compresses nor spreads.",
+  "phrases": [
+    "my water squashes down to half its height at the bottom",
+    "liquid dots clump together instead of keeping their spacing",
+    "water in the glass seems to shrink when I shake it",
+    "the lower dots in my tank get crushed by those on top and the level sinks",
+    "syringe full of water with a thumb on the tip, you cannot push it in",
+    "i add more water balls and the level does not go up, they overlap",
+    "liquid must keep its volume rule",
+    "you cannot sit on water and make it less, tell that to my program"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "sidefx.com",
+      "url": "https://www.sidefx.com/docs/houdini/nodes/dop/whitewatersolver.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "phys-sim-book.github.io",
+      "url": "https://phys-sim-book.github.io/print.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Position Based Fluids",
+      "url": "https://mmacklin.com/pbf_sig_preprint.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Kerbal Space Program",
-      "kind": "game",
-      "year": 2011,
-      "how": "Rockets meet air resistance while they climb through the atmosphere."
-    },
-    {
       "work": "Parachute",
       "kind": "device",
       "year": null,
@@ -41,7 +35,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Wikipedia: Drag (physics)",
+      "title": "Drag force",
       "url": "https://en.wikipedia.org/wiki/Drag_force",
       "kind": "reference",
       "checked": "2027-01-01"

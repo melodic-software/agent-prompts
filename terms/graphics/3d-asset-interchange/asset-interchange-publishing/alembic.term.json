@@ -13,26 +13,7 @@
     "baked vfx animation handoff file",
     "like a music recording without the sheet notes, but for 3d monsters"
   ],
-  "examples": [
-    {
-      "work": "Autodesk Maya",
-      "kind": "software",
-      "year": null,
-      "how": "Saves animated characters for other departments in this format."
-    },
-    {
-      "work": "Blender",
-      "kind": "software",
-      "year": null,
-      "how": "Imports and exports animated scenes in this format."
-    },
-    {
-      "work": "Houdini",
-      "kind": "software",
-      "year": null,
-      "how": "Passes simulation results to other programs in this format."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Alembic",

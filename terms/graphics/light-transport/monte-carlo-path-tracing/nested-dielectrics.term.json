@@ -13,20 +13,7 @@
     "overlapping glass and liquid priority",
     "i am a bartender and my drawn gin and tonic has ice floating in a bubble of air"
   ],
-  "examples": [
-    {
-      "work": "Simple Nested Dielectrics in Ray Traced Images",
-      "kind": "paper",
-      "year": 2002,
-      "how": "Schmidt and Budge describe the priority method."
-    },
-    {
-      "work": "Arnold",
-      "kind": "software",
-      "year": null,
-      "how": "See-through materials carry a priority number for overlaps."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Nested dielectrics - Houdini documentation",

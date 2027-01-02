@@ -1,0 +1,31 @@
+{
+  "term": "Extrusion",
+  "aka": ["extrude"],
+  "meaning": "Giving a flat outline depth by pulling it straight out, as when flat letters become thick block letters.",
+  "definition": "Modeling operation sweeping a 2D profile along a straight line, forming side walls and a 3D shape.",
+  "phrases": [
+    "turn flat letters into thick 3D letters",
+    "make a solid wall from a floor plan drawing",
+    "logo with depth like the block titles of old movies",
+    "i have my logo as a flat drawing and need it thick enough to print",
+    "give my name thick sides like the letters in the 20th century fox logo",
+    "i pulled the square upwards and it became a block",
+    "flat shape into thick shape",
+    "like pushing dough through a star-shaped press, same outline all along"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "sidefx.com",
+      "url": "https://www.sidefx.com/docs/houdini/nodes/sop/extrude.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "bydlinski 2015 gapaot Thesis",
+      "url": "https://www.cg.tuwien.ac.at/research/publications/2015/bydlinski-2015-gapaot/bydlinski-2015-gapaot-Thesis.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

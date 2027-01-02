@@ -1,0 +1,25 @@
+{
+  "term": "UV stretching",
+  "aka": ["texture stretching"],
+  "meaning": "The picture on my model looks smeared or squashed in places, like a print on pulled rubber, because the surface was not flattened evenly.",
+  "definition": "UV distortion that smears or squashes textures where flattened faces differ in proportion from the surface.",
+  "phrases": [
+    "picture on my model looks smeared on the steep sides",
+    "squares on my test pattern turn into long rectangles",
+    "cliffs in an old game have streaky, pulled-out rock pictures",
+    "the logo on my t-shirt model gets far too wide over the belly",
+    "greenland looks huge on the flat world map, same thing on my model",
+    "bricks are long and thin on my tower's side but normal in front",
+    "image pulled out of shape",
+    "his tattoo looks like chewing gum on the shoulder, why"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Attribute Transfer geometry node",
+      "url": "https://www.sidefx.com/docs/houdini/nodes/sop/attribtransfer.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

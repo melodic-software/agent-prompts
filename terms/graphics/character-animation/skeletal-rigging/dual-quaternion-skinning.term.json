@@ -13,26 +13,7 @@
     "twist without shrinking the arm",
     "when i wring a towel it gets thin, a computer arm should not do that"
   ],
-  "examples": [
-    {
-      "work": "Geometric Skinning with Approximate Dual Quaternion Blending",
-      "kind": "paper",
-      "year": 2008,
-      "how": "Describes the method and compares it with the usual skinning."
-    },
-    {
-      "work": "Autodesk Maya",
-      "kind": "software",
-      "year": null,
-      "how": "Offers it as a skinning method beside the classic linear one."
-    },
-    {
-      "work": "Blender",
-      "kind": "software",
-      "year": null,
-      "how": "The armature modifier offers it under the name Preserve Volume."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Geometric Skinning with Approximate Dual Quaternion Blending",

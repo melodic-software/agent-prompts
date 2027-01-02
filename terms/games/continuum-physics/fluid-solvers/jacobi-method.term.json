@@ -13,14 +13,7 @@
     "two buffers, swap, repeat",
     "whole class writes a new guess at once, looking only at last round's notes"
   ],
-  "examples": [
-    {
-      "work": "GPU Gems",
-      "kind": "book",
-      "year": 2004,
-      "how": "Its chapter on fast fluids solves pressure this way on graphics cards."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "projekter.aau.dk",

@@ -1,0 +1,37 @@
+{
+  "term": "A-pose",
+  "aka": [],
+  "meaning": "A 3D person's neutral starting stance with straight arms slanting down and away from the body at about 45 degrees, so the shoulders look relaxed.",
+  "definition": "Reference pose for modeling and rigging: upright, arms angled down from the shoulders.",
+  "phrases": [
+    "3D person standing with arms slanting down and outward",
+    "neutral stance for my figure that keeps the shoulders natural",
+    "default mannequin in Unreal Engine with arms half lowered",
+    "armpits look crumpled when my figure lowers its arms, is there a better start position",
+    "metahumans from epic stand with their arms half down, why",
+    "3d lady stands like a penguin, hands a bit off the hips",
+    "arms diagonal down character stance",
+    "doll stands like the first letter of the alphabet"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "dev.epicgames.com",
+      "url": "https://dev.epicgames.com/documentation/en-us/fortnite/fortnite-glossary",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "A-pose",
+      "url": "https://en.wikipedia.org/wiki/A-pose",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "rebusfarm.net",
+      "url": "https://rebusfarm.net/blog/what-is-a-t-pose-in-3d-animation-and-why-it-s-still-used",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

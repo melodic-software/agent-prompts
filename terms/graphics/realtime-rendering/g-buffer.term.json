@@ -1,0 +1,55 @@
+{
+  "term": "G-buffer",
+  "aka": ["geometry buffer"],
+  "meaning": "Several hidden pictures of the same view that store color, surface direction and distance, so light can be added afterward.",
+  "definition": "Set of screen-sized textures storing surface attributes for deferred rendering.",
+  "phrases": [
+    "store color and surface direction per pixel before adding lights",
+    "many lights in a scene without drawing objects again",
+    "hidden images of normals and depth in a frame debugger",
+    "my night city has hundreds of lamps and rendering each object per lamp is too slow",
+    "the buffer visualisation views in unreal showing base colour and normals",
+    "pausing the frame i find rainbow coloured and grey copies of the scene",
+    "deferred rendering surface data textures",
+    "like prep trays holding colour, slope and depth before the lights cook"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary of computer graphics",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_graphics",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "LearnOpenGL - Deferred Shading",
+      "url": "https://learnopengl.com/Advanced-Lighting/Deferred-Shading",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "cse.chalmers.se",
+      "url": "https://www.cse.chalmers.se/~uffe/tiled_shading_preprint.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mathematical Topics",
+      "url": "https://gamemath.com/book/graphics.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Intro to the Shader Pipeline | Cyanilux Shader Tutorials",
+      "url": "https://www.cyanilux.com/tutorials/intro-to-the-shader-pipeline",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "zaguan.unizar.es",
+      "url": "https://zaguan.unizar.es/record/128657/files/TAZ-TFM-2022-1369.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

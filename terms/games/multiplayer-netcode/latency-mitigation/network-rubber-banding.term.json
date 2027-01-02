@@ -1,0 +1,31 @@
+{
+  "term": "Network rubber-banding",
+  "aka": [],
+  "meaning": "On a bad connection, you run forward and are suddenly yanked back to where you were a moment ago, again and again.",
+  "definition": "Netcode artifact in which a character snaps back to the authoritative server position.",
+  "phrases": [
+    "I keep running forward and get pulled back to the same spot",
+    "stop players from jerking backward when the connection is poor",
+    "in a big online role-playing world my character jumps back while running",
+    "can't get through the door, it keeps dragging me back, is it my wifi",
+    "minecraft server is lagging, i walk ten blocks and stand at the start again",
+    "i run, hop, i'm back, i run, hop, i'm back",
+    "character snaps back walking lag",
+    "dad, my man is tied to an elastic, our internet is broken"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "dev.epicgames.com",
+      "url": "https://dev.epicgames.com/documentation/en-us/fortnite/fortnite-glossary",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Crowd control (video games)",
+      "url": "https://en.wikipedia.org/wiki/Crowd_control_(video_games)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

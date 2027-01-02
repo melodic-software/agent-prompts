@@ -1,0 +1,37 @@
+{
+  "term": "Game AI",
+  "aka": ["video game AI"],
+  "meaning": "The part of the program that makes guards, monsters and rivals seem to think, react and choose what to do.",
+  "definition": "AI techniques that control the decisions and behavior of computer-controlled characters and systems in games.",
+  "phrases": [
+    "how do enemies decide when to chase or hide",
+    "make the guards in my game act smarter",
+    "ghosts in Pac-Man each follow me differently, what controls that",
+    "my monsters just walk into walls and i want them to think",
+    "like the aliens in alien isolation hunting you and learning your habits",
+    "a guard hears my footsteps, looks around, then calls his friends",
+    "computer characters decisions behaviour programming",
+    "a child asking how the baddies know where i'm hiding"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary of video game terms",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_video_game_terms",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "gameaipro.com",
+      "url": "https://www.gameaipro.com/GameAIProOnlineEdition2021/GameAIProOnlineEdition2021_Chapter04_Knowledge_is_Power_an_Overview_of_AI_Knowledge_Representation_in_Games.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/pdf/1709.00084",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

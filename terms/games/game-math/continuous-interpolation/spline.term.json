@@ -13,20 +13,7 @@
     "smooth line through several points",
     "boat builders bent a thin wooden strip around weights to draw the hull"
   ],
-  "examples": [
-    {
-      "work": "Blender",
-      "kind": "software",
-      "year": null,
-      "how": "Curve objects are shaped with a few control points."
-    },
-    {
-      "work": "Unreal Engine",
-      "kind": "software",
-      "year": null,
-      "how": "Designers lay roads, fences and paths along such curves."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Curve Geometry - Blender Manual",

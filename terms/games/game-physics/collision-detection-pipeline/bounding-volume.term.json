@@ -13,14 +13,7 @@
     "rough enclosing shape for culling",
     "like looking at the parcel instead of unpacking the vase each time"
   ],
-  "examples": [
-    {
-      "work": "3D Tiles",
-      "kind": "standard",
-      "year": 2019,
-      "how": "Every tile of a 3D map carries one to decide what to load."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "3D Tiles Specification, Open Geospatial Consortium",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Bounding volume (Wikipedia)",
+      "title": "Bounding volume",
       "url": "https://en.wikipedia.org/wiki/Bounding_volume",
       "kind": "reference",
       "checked": "2027-01-01"

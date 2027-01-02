@@ -13,20 +13,7 @@
     "separate mask per object",
     "cookies baked together on the tray, which crumbs belong to which cookie"
   ],
-  "examples": [
-    {
-      "work": "Mask R-CNN",
-      "kind": "paper",
-      "year": 2017,
-      "how": "Presents a widely used neural network for this task."
-    },
-    {
-      "work": "Microsoft COCO: Common Objects in Context",
-      "kind": "paper",
-      "year": 2014,
-      "how": "Presents a dataset with a separate outline for each object."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Mask R-CNN - arXiv",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Image segmentation - Wikipedia",
+      "title": "Image segmentation",
       "url": "https://en.wikipedia.org/wiki/Image_segmentation",
       "kind": "reference",
       "checked": "2027-01-01"

@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Ray Tracing in One Weekend",
-      "kind": "book",
-      "year": 2016,
-      "how": "Its small renderer stops each ray after a maximum number of bounces."
-    },
-    {
       "work": "Blender",
       "kind": "software",
       "year": null,

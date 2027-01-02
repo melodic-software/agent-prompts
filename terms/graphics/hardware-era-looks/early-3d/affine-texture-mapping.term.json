@@ -1,0 +1,38 @@
+{
+  "term": "Affine texture mapping",
+  "aka": ["affine mapping"],
+  "meaning": "In older games with depth, straight patterns on floors and walls bend, zigzag and swim as you move, worst on large surfaces close to you.",
+  "definition": "Texture mapping that interpolates texture coordinates linearly in screen space, ignoring depth, so slanted surfaces warp.",
+  "phrases": [
+    "floor tiles bend and swim when I walk in old 3D games",
+    "make wall patterns wobble and zigzag like a mid-nineties console",
+    "why do straight lines on the ground look crooked in PlayStation Tomb Raider",
+    "wrote my own simple 3d renderer and the checkerboard ground comes out creased",
+    "tiled floors in metal gear solid on the first playstation buckle as i crawl",
+    "bricks get a kink along the diagonal when i stand close",
+    "warped wall pattern near camera retro",
+    "as a tiler i wonder why the joints in this old game are never straight"
+  ],
+  "examples": [
+    {
+      "work": "PlayStation",
+      "kind": "device",
+      "year": null,
+      "how": "Its graphics chip draws textures without perspective correction"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Texture mapping",
+      "url": "https://en.wikipedia.org/wiki/Texture_mapping",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "fabiensanglard.net",
+      "url": "https://fabiensanglard.net/doom_psx/index.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

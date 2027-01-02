@@ -1,0 +1,45 @@
+{
+  "term": "Optimal stopping",
+  "aka": ["optimal stopping problem"],
+  "meaning": "You must decide when to quit: take what you have now, or go on for something better and risk losing it or missing the best moment.",
+  "definition": "Problem of choosing when to act or stop to maximize expected reward or minimize expected cost.",
+  "phrases": [
+    "when should I cash out instead of pushing for one more round",
+    "math for deciding the best moment to quit while ahead",
+    "met the loot target, should we leave now or risk another trip",
+    "i keep viewing flats and cannot tell when to take one",
+    "deal or no deal, take the banker's offer or open another case",
+    "i roll again and again, and one bad roll takes all my points",
+    "stop now or risk more",
+    "fisherman, is it better to go home with this catch or wait for a bigger fish"
+  ],
+  "examples": [
+    {
+      "work": "Can't Stop",
+      "kind": "game",
+      "year": 1980,
+      "how": "Players keep rolling or bank their progress before a bad roll."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Nash Equilibria in the Showcase Showdown game with unlimited spins",
+      "url": "https://arxiv.org/html/2504.08822v1",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "miami.edu",
+      "url": "https://www.math.miami.edu/~igrigore/pp/mpv.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Optimal stopping",
+      "url": "https://en.wikipedia.org/wiki/Optimal_stopping",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

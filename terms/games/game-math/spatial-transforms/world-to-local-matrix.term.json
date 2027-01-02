@@ -1,0 +1,31 @@
+{
+  "term": "World-to-local matrix",
+  "aka": ["Inverse model matrix", "World-to-object matrix"],
+  "meaning": "The grid of numbers that turns a position in the whole scene into a position as seen from one object, such as two meters in front of this car.",
+  "definition": "Inverse of the local-to-world matrix, converting world space points into an object's local space.",
+  "phrases": [
+    "find where a point in the level is relative to my car",
+    "is the enemy in front of or behind me, seen from my character",
+    "turn a hit point in the scene into a spot on the turned object",
+    "wind blows from the north, but my sail needs it in the boat's own directions",
+    "minimap in gta turns with me, so everything is shown from my point of view",
+    "map says the tree is at 120 and 45, i want three steps left of me",
+    "scene position into object's own space",
+    "chart gives degrees north and east, the lookout needs ahead and to the right"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "gamemath.com",
+      "url": "https://gamemath.com/book/graphics.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "cyanilux.com",
+      "url": "https://www.cyanilux.com/tutorials/urp-shader-code/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

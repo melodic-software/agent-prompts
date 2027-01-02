@@ -1,0 +1,37 @@
+{
+  "term": "Server-side validation",
+  "aka": ["server validation"],
+  "meaning": "The game's central machine never simply believes what a player's computer claims, such as a hit, a purchase or a score, but checks each claim against the rules first.",
+  "definition": "Server check of every client request against rules and server data before it takes effect.",
+  "phrases": [
+    "players give themselves money by changing messages to our game",
+    "check every purchase and hit before it counts",
+    "hackers fire without ammunition in my online game",
+    "someone bought a sword for minus 500 coins and now has more than before",
+    "gta online modders just tell the game they have millions, how do i prevent that in mine",
+    "i send i hit him for 9999 and get back your weapon does only 40",
+    "check everything player's computer says",
+    "cashier scans the goods herself instead of believing the price i tell her, for my game"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "network ownership",
+      "url": "https://create.roblox.com/docs/en-us/scripting/security/network-ownership.md",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "learn.microsoft.com",
+      "url": "https://learn.microsoft.com/en-us/xbox/playfab/live-service-management/service-gateway/automation/cloudscript/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "trophy.so",
+      "url": "https://trophy.so/blog/best-leaderboard-apis-platforms",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

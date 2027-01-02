@@ -13,23 +13,10 @@
     "continuous push measured in newtons",
     "tug of war, what do you call how hard each team yanks"
   ],
-  "examples": [
-    {
-      "work": "Kerbal Space Program",
-      "kind": "game",
-      "year": 2011,
-      "how": "Engines push rockets against gravity for as long as they burn."
-    },
-    {
-      "work": "Unity",
-      "kind": "software",
-      "year": null,
-      "how": "Scripts can add a force to a Rigidbody in each physics step."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "Wikipedia: Force",
+      "title": "Force",
       "url": "https://en.wikipedia.org/wiki/Force",
       "kind": "reference",
       "checked": "2027-01-01"

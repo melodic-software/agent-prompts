@@ -13,20 +13,7 @@
     "there and back time milliseconds network",
     "shout into the canyon and count until the echo comes back, for internet"
   ],
-  "examples": [
-    {
-      "work": "Counter-Strike",
-      "kind": "game",
-      "year": 1999,
-      "how": "The scoreboard lists a value in milliseconds for each player."
-    },
-    {
-      "work": "Speedtest by Ookla",
-      "kind": "website",
-      "year": null,
-      "how": "Shows the delay next to download and upload speed."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "RFC 8289: Controlled Delay Active Queue Management",

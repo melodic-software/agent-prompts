@@ -1,0 +1,57 @@
+{
+  "term": "Asset marketplace",
+  "aka": ["asset store"],
+  "meaning": "An online shop where game makers buy, sell or give away ready-made models, sounds and code for use in other people's games.",
+  "definition": "Online store where creators license reusable assets, tools and code to other developers.",
+  "phrases": [
+    "where can I buy ready-made characters for my game",
+    "sell the 3D models I made to other game developers",
+    "many cheap games seem to use the same bought zombie model",
+    "i can't draw and need finished art for my game for little money",
+    "unity has a web shop with packs of monsters and scripts",
+    "i clicked free this month and got a whole castle to use in my project",
+    "buy sell game models sounds online",
+    "i write music, where can i put tunes up for sale for people who make games"
+  ],
+  "examples": [
+    {
+      "work": "Fab",
+      "kind": "website",
+      "year": null,
+      "how": "Epic Games' store offers assets from many creators."
+    }
+  ],
+  "sources": [
+    {
+      "title": "docs.godotengine.org",
+      "url": "https://docs.godotengine.org/en/stable/community/asset_library/what_is_assetlib.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "A marketplace for creativity",
+      "url": "https://unity.com/pages/introduction-to-asset-store",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "where to find assets for your game",
+      "url": "https://xsolla.com/blog/where-to-find-assets-for-your-game",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GAME ASSETS",
+      "url": "https://www.autodesk.com/solutions/game-assets",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Picture of Alexander Brazie",
+      "url": "https://gamedesignskills.com/game-design/moba/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

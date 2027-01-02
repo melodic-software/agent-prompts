@@ -13,26 +13,7 @@
     "middle coordinate is height 3d",
     "like the graph at school, sideways and upward, the new letter comes out of the paper"
   ],
-  "examples": [
-    {
-      "work": "glTF 2.0",
-      "kind": "standard",
-      "year": 2017,
-      "how": "The format defines the positive Y axis as up."
-    },
-    {
-      "work": "Godot",
-      "kind": "software",
-      "year": null,
-      "how": "Height in a 3D scene is the Y value."
-    },
-    {
-      "work": "Unity",
-      "kind": "software",
-      "year": null,
-      "how": "Height in a scene is the Y value."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "OpenUSD: stage up axis",

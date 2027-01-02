@@ -19,23 +19,11 @@
       "kind": "game",
       "year": 1990,
       "how": "Opening an empty square reveals the whole connected empty area."
-    },
-    {
-      "work": "King's Quest",
-      "kind": "game",
-      "year": 1984,
-      "how": "Backgrounds are stored as lines and fill commands."
-    },
-    {
-      "work": "Microsoft Paint",
-      "kind": "software",
-      "year": null,
-      "how": "The paint bucket colors a connected area."
     }
   ],
   "sources": [
     {
-      "title": "Flood fill - Wikipedia",
+      "title": "Flood fill",
       "url": "https://en.wikipedia.org/wiki/Flood_fill",
       "kind": "reference",
       "checked": "2027-01-01"

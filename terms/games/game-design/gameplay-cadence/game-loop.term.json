@@ -13,14 +13,7 @@
     "repeat input update draw until quit",
     "heart of the program, beats sixty times a second and does everything once per beat"
   ],
-  "examples": [
-    {
-      "work": "Pac-Man",
-      "kind": "game",
-      "year": 1980,
-      "how": "The ghosts keep moving while the joystick is untouched."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Video game programming",

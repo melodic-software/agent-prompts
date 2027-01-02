@@ -1,0 +1,25 @@
+{
+  "term": "Texture atlasing",
+  "aka": ["texture atlas packing"],
+  "meaning": "My game slows down because every small object has its own image file. I want to put many of those images together on one large shared picture.",
+  "definition": "Packing of several textures into one texture atlas, with UV coordinates remapped to each region.",
+  "phrases": [
+    "combine many small pictures into one big image for my game",
+    "lots of props with separate images make my game slow",
+    "how do block games keep all block pictures in one file",
+    "my phone game stutters because it loads hundreds of tiny picture files",
+    "old minecraft had a single terrain.png with dirt, stone and wood together",
+    "game folder has one picture with chairs, lamps and cups all jumbled up",
+    "merge prop images into single sheet",
+    "all my stickers on one sticker sheet so the computer only fetches one page"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "wiki.secondlife.com",
+      "url": "https://wiki.secondlife.com/wiki/Culling",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

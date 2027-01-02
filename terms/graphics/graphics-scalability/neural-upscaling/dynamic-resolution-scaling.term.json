@@ -15,28 +15,10 @@
   ],
   "examples": [
     {
-      "work": "Doom Eternal",
-      "kind": "game",
-      "year": 2020,
-      "how": "Its renderer lowers the pixel count under load to stay smooth."
-    },
-    {
-      "work": "Doom",
-      "kind": "game",
-      "year": 1993,
-      "how": "The console versions adapt their pixel count to the load."
-    },
-    {
       "work": "Halo 5: Guardians",
       "kind": "game",
       "year": 2015,
       "how": "It varies its pixel count to hold 60 images per second."
-    },
-    {
-      "work": "Wipeout HD",
-      "kind": "game",
-      "year": 2008,
-      "how": "An early console example that varies its pixel count under load."
     }
   ],
   "sources": [

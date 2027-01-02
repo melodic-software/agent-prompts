@@ -13,20 +13,7 @@
     "copy vertex colors between models",
     "iron-on print, but from one 3d body to another that stands inside it"
   ],
-  "examples": [
-    {
-      "work": "Blender",
-      "kind": "software",
-      "year": null,
-      "how": "Its Data Transfer modifier copies normals, colors, weights and UVs between meshes."
-    },
-    {
-      "work": "Houdini",
-      "kind": "software",
-      "year": null,
-      "how": "Has a node of this name that copies values between nearby geometry."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Attribute Transfer geometry node",

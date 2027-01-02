@@ -13,14 +13,7 @@
     "block reflections inside crevices",
     "inside of a boot should not gleam, no window can reach down there"
   ],
-  "examples": [
-    {
-      "work": "Filament",
-      "kind": "software",
-      "year": null,
-      "how": "Its documentation describes how reflections are dimmed by occlusion."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Physically Based Rendering in Filament",

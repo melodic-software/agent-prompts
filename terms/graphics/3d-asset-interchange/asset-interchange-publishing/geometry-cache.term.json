@@ -1,0 +1,43 @@
+{
+  "term": "Geometry cache",
+  "aka": ["point cache", "geo cache"],
+  "meaning": "The finished shape of a moving 3D object is saved for every frame, so that it simply plays back instead of being calculated again.",
+  "definition": "Baked animation data storing a mesh's shape per frame, replayed without rig or simulation.",
+  "phrases": [
+    "cloth simulation is recalculated every time I press play",
+    "save a melting object's shape for each frame and replay it",
+    "animation plays too slowly because the character's controls are so heavy",
+    "flag physics turns out different at each playback, i want to freeze the good take",
+    "jelly and cloth recording that unreal plays back without any physics",
+    "after i store it, the water splash plays instantly without thinking",
+    "record moving points, play back later",
+    "flip book of clay figures, every page one ready sculpture"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "learn.foundry.com",
+      "url": "https://learn.foundry.com/nuke/17.1/content/comp_environment/3d_compositing/exporting_objects.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Geom Cache (Alembic)",
+      "url": "https://www.cryengine.com/docs/static/engines/cryengine-5/categories/23756816/pages/25534123",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Geometry Caching",
+      "url": "https://help.autodesk.com/cloudhelp/2025/ENU/Maya-Animation/files/GUID-AA97DF16-D11F-41E0-A9B8-FAE7A7E5B50F.htm",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "# Geometry cache with USD",
+      "url": "https://forums.unrealengine.com/t/geometry-cache-with-usd/2858150.md",
+      "kind": "community",
+      "checked": "2027-01-02"
+    }
+  ]
+}

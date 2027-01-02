@@ -13,14 +13,7 @@
     "shader word change to next pixel",
     "fwith or fwitdh or something, the one that makes lines nice when zooming"
   ],
-  "examples": [
-    {
-      "work": "Shadertoy",
-      "kind": "website",
-      "year": null,
-      "how": "Many shaders use it to smooth the edges of computed shapes."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "OpenGL reference: fwidth",

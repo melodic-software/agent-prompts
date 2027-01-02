@@ -1,0 +1,31 @@
+{
+  "term": "Guide hair",
+  "aka": ["guide curve", "hair guide", "guide strand"],
+  "meaning": "One of the few strands that an artist combs, or the computer moves, so that thousands of neighboring strands copy its shape.",
+  "definition": "Sparse, directly styled or simulated strand that drives the shape and motion of surrounding render strands.",
+  "phrases": [
+    "comb a few strands and let thousands of others follow",
+    "moving every single strand of hair is too slow for my computer",
+    "the sparse control curves on a character's bald scalp in hair software",
+    "i cannot style a hundred thousand strands by hand, a hundred should do",
+    "Blender hair particles: i comb the few parents and the children come along",
+    "i pull one thick line on the scalp and the thin ones around it follow",
+    "few leader strands control many",
+    "like the first goose in the flock, the others just fly along"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Blender Manual: Create Guide Index Map",
+      "url": "https://docs.blender.org/manual/en/latest/modeling/geometry_nodes/hair/guides/create_guide_index_map.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "sidefx.com",
+      "url": "https://www.sidefx.com/docs/houdini/nodes/obj/blend.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

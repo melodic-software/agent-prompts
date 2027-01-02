@@ -1,0 +1,37 @@
+{
+  "term": "State space",
+  "aka": ["game state space"],
+  "meaning": "All the situations that a game or puzzle could ever be in, taken together, with every possible arrangement of its pieces counted once.",
+  "definition": "Set of all possible configurations of a game or problem, often modeled as a graph.",
+  "phrases": [
+    "how many different positions can this sliding puzzle have in total",
+    "want a map of every situation my puzzle can get into",
+    "small puzzle with few rules but an enormous number of possible arrangements",
+    "i want to know how big my puzzle really is before i program it",
+    "rubik's cube has some quintillion arrangements, what's the word for all of them",
+    "i draw a dot for each arrangement and the paper is full",
+    "every possible position of a game",
+    "locksmith, a lock has so many combinations, how is that called for a board game"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "uni-bamberg.de",
+      "url": "https://www.uni-bamberg.de/fileadmin/kinf/Publikationen/schlieder_etal_2005_geogames.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "mcrl2.org",
+      "url": "https://www.mcrl2.org/web/user_manual/tutorial/hanoi/index.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "State space (computer science)",
+      "url": "https://en.wikipedia.org/wiki/State_space_(computer_science)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

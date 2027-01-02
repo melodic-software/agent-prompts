@@ -13,26 +13,7 @@
     "speed number per background layer",
     "from the train the fence whizzes and the church barely moves, how much slower exactly"
   ],
-  "examples": [
-    {
-      "work": "Hollow Knight",
-      "kind": "game",
-      "year": 2017,
-      "how": "Foreground and background layers slide past at different speeds."
-    },
-    {
-      "work": "Moon Patrol",
-      "kind": "game",
-      "year": 1982,
-      "how": "Distant scenery slides more slowly than the ground under the buggy."
-    },
-    {
-      "work": "Tiled",
-      "kind": "software",
-      "year": null,
-      "how": "Each map layer can be given its own scrolling rate."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Working with Layers, Tiled documentation",

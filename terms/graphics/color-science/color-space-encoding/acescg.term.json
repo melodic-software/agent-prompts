@@ -13,20 +13,7 @@
     "wide color setting for 3d rendering",
     "i build toy models on the computer, which academy color box is for us, not camera folk"
   ],
-  "examples": [
-    {
-      "work": "Autodesk Maya",
-      "kind": "software",
-      "year": null,
-      "how": "Uses it as a rendering space for 3D scenes."
-    },
-    {
-      "work": "Nuke",
-      "kind": "software",
-      "year": null,
-      "how": "Can use it as the working space for combining layers."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Academy Color Encoding System",
@@ -37,12 +24,6 @@
     {
       "title": "OCIO, Display Transforms and Misconceptions",
       "url": "https://chrisbrejon.com/articles/ocio-display-transforms-and-misconceptions/",
-      "kind": "trade",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "cloudinary.com",
-      "url": "https://cloudinary.com/glossary/color-grading",
       "kind": "trade",
       "checked": "2027-01-01"
     }

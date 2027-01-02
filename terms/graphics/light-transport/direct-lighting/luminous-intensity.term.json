@@ -13,20 +13,7 @@
     "candela beam strength one direction",
     "grandpa says lamps were once counted in candles, what is that number"
   ],
-  "examples": [
-    {
-      "work": "SI Brochure",
-      "kind": "standard",
-      "year": 1970,
-      "how": "Defines the candela, the base unit for this quantity."
-    },
-    {
-      "work": "Unreal Engine",
-      "kind": "software",
-      "year": null,
-      "how": "The brightness of lamps can be entered in candela."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Physical Light Units - Unity HDRP",
@@ -41,7 +28,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Luminous intensity - Wikipedia",
+      "title": "Luminous intensity",
       "url": "https://en.wikipedia.org/wiki/Luminous_intensity",
       "kind": "reference",
       "checked": "2027-01-01"

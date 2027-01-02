@@ -13,26 +13,7 @@
     "xyz three finger rule not left",
     "physics teacher's thumb trick for magnets, but for x, y and z"
   ],
-  "examples": [
-    {
-      "work": "glTF",
-      "kind": "standard",
-      "year": 2015,
-      "how": "The file format for 3D models prescribes this axis arrangement."
-    },
-    {
-      "work": "Blender",
-      "kind": "software",
-      "year": null,
-      "how": "Its world axes are arranged this way, with z pointing up."
-    },
-    {
-      "work": "Godot",
-      "kind": "software",
-      "year": null,
-      "how": "Its 3D space is arranged this way, with y pointing up."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "dyn4j: GJK (Gilbert-Johnson-Keerthi)",

@@ -13,26 +13,7 @@
     "self crossing outline inside or outside",
     "kid colors in a scribbled loop, who says which bits are in and which are out"
   ],
-  "examples": [
-    {
-      "work": "SVG",
-      "kind": "standard",
-      "year": 2001,
-      "how": "Its fill-rule property offers nonzero and evenodd."
-    },
-    {
-      "work": "Adobe Illustrator",
-      "kind": "software",
-      "year": null,
-      "how": "Compound paths can use the nonzero or even-odd setting."
-    },
-    {
-      "work": "HTML Canvas",
-      "kind": "software",
-      "year": null,
-      "how": "The fill call accepts nonzero or evenodd."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "HTML Standard: The canvas element",

@@ -13,14 +13,7 @@
     "second-hand light from walls and ceiling",
     "my aunt wants a lamp you cannot look into, the brightness should come off the ceiling"
   ],
-  "examples": [
-    {
-      "work": "Mirror's Edge",
-      "kind": "game",
-      "year": 2008,
-      "how": "Colored walls spread soft, tinted light over white rooms."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Godot documentation: Signed distance field global illumination (SDFGI)",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Global illumination",
+      "title": "Indirect illumination",
       "url": "https://en.wikipedia.org/wiki/Indirect_illumination",
       "kind": "reference",
       "checked": "2027-01-01"

@@ -13,20 +13,7 @@
     "random slopes grid corners blended",
     "every fence post leans some random way and the cloth between them follows"
   ],
-  "examples": [
-    {
-      "work": "Minecraft",
-      "kind": "game",
-      "year": 2009,
-      "how": "Shapes its terrain with noise of this family."
-    },
-    {
-      "work": "An Image Synthesizer",
-      "kind": "paper",
-      "year": 1985,
-      "how": "Ken Perlin's paper introduced the approach for natural-looking textures."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Gradient noise",

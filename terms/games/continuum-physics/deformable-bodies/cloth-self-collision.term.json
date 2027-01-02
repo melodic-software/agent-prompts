@@ -13,14 +13,7 @@
     "fabric goes through its own folds",
     "my napkin is a ghost, it walks through its own corner"
   ],
-  "examples": [
-    {
-      "work": "Robust Treatment of Collisions, Contact and Friction for Cloth Animation",
-      "kind": "paper",
-      "year": 2002,
-      "how": "Describes how to keep folding simulated cloth from passing through itself."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Cloth collisions, Blender Manual",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Soft-body dynamics - Wikipedia",
+      "title": "Soft-body dynamics",
       "url": "https://en.wikipedia.org/wiki/Soft-body_dynamics",
       "kind": "reference",
       "checked": "2027-01-01"

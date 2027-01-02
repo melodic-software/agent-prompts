@@ -13,26 +13,7 @@
     "walkable floor polygons for characters",
     "museum robot gets a plan of where there is floor and where glass cases stand"
   ],
-  "examples": [
-    {
-      "work": "Left 4 Dead",
-      "kind": "game",
-      "year": 2008,
-      "how": "The infected use it to find their way to the survivors."
-    },
-    {
-      "work": "Counter-Strike: Source",
-      "kind": "game",
-      "year": 2004,
-      "how": "Computer-controlled players use it to move through the maps."
-    },
-    {
-      "work": "Unity",
-      "kind": "software",
-      "year": null,
-      "how": "Developers bake one from a level, and agents walk on it."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Recast Navigation",
@@ -41,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Navigation mesh (Wikipedia)",
+      "title": "Navigation mesh",
       "url": "https://en.wikipedia.org/wiki/Navigation_mesh",
       "kind": "reference",
       "checked": "2027-01-01"

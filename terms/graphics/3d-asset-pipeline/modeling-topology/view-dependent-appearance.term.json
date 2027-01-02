@@ -1,0 +1,44 @@
+{
+  "term": "View-dependent appearance",
+  "aka": ["view-dependent effects"],
+  "meaning": "The same spot on a captured object changes color as I walk around it: reflections slide and highlights move, as on a car or a glossy vase.",
+  "definition": "Change in a surface point's look with viewing direction, as with highlights, reflections and glass.",
+  "phrases": [
+    "highlights should slide over my scanned car as I walk around it",
+    "same point has a different color in each photo, scan fails",
+    "3D captures where reflections in the glass move with the camera",
+    "my scanned guitar looks dead because the shine does not move with me",
+    "shiny pokemon card that shimmers when you tilt it, but as a 3d capture",
+    "i step to the left and the bright spot on the bowl steps along",
+    "shine changes with viewing angle capture",
+    "why is the beetle green from here and blue from there"
+  ],
+  "examples": [
+    {
+      "work": "3D Gaussian Splatting for Real-Time Radiance Field Rendering",
+      "kind": "paper",
+      "year": 2023,
+      "how": "Stores color per blob that varies with viewing direction"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Ref-NeRF: Structured View-Dependent Appearance for Neural Radiance Fields",
+      "url": "https://arxiv.org/abs/2112.03907",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "cdfg.csail.mit.edu",
+      "url": "https://cdfg.csail.mit.edu/pdf/conference/2006-green-view-dependent-precomputed-light-transport-using.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "cs.purdue.edu",
+      "url": "https://www.cs.purdue.edu/cgvlab/papers/aliaga/tog12.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

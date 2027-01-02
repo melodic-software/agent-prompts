@@ -1,0 +1,50 @@
+{
+  "term": "Time scale",
+  "aka": ["time dilation", "simulation speed"],
+  "meaning": "One number makes the whole game run slower, faster or not at all: half for slow motion, double for fast-forward, zero for a standstill.",
+  "definition": "Multiplier on game time relative to real time, with one as normal speed.",
+  "phrases": [
+    "make everything in the game run at half speed for slow motion",
+    "fast-forward button for my city builder",
+    "setting game speed to zero also freezes my menu animations",
+    "when the last enemy falls, everything should crawl for two seconds",
+    "max payne slows everything while he dives, is that just one number",
+    "i set the value to 0.2 and people walk as if through honey",
+    "one number game speed slow fast",
+    "the speed knob on grandpa's record player, but for the whole game"
+  ],
+  "examples": [
+    {
+      "work": "Max Payne",
+      "kind": "game",
+      "year": 2001,
+      "how": "The player slows the world down during gunfights."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Time.timeScale - Unity Scripting API",
+      "url": "https://docs.unity3d.com/ScriptReference/Time-timeScale.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "sidefx.com",
+      "url": "https://www.sidefx.com/docs/houdini/nodes/sop/flipsolver.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "derek-lieu.com",
+      "url": "https://www.derek-lieu.com/blog/2018/5/1/the-best-debug-tools-for-game-trailer-capture",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "wiki.eveuniversity.org",
+      "url": "https://wiki.eveuniversity.org/Time_dilation",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

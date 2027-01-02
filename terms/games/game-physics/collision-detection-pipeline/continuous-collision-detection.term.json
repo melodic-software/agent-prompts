@@ -19,12 +19,6 @@
       "kind": "software",
       "year": null,
       "how": "Prevents fast bodies from passing through static shapes."
-    },
-    {
-      "work": "Unity",
-      "kind": "software",
-      "year": null,
-      "how": "Rigidbodies offer continuous modes for fast objects."
     }
   ],
   "sources": [
@@ -35,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Wikipedia: Collision detection",
+      "title": "Continuous collision detection",
       "url": "https://en.wikipedia.org/wiki/Continuous_collision_detection",
       "kind": "reference",
       "checked": "2027-01-01"

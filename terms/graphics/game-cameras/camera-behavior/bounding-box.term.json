@@ -13,14 +13,7 @@
     "tightest straight frame around sprite",
     "parcel packer, which carton just fits around this odd lamp"
   ],
-  "examples": [
-    {
-      "work": "Figma",
-      "kind": "software",
-      "year": null,
-      "how": "A selected object shows a rectangular frame with resize handles."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Web Content Accessibility Guidelines (WCAG) 2.2",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "en.wikipedia.org",
+      "title": "Minimum bounding rectangle",
       "url": "https://en.wikipedia.org/wiki/Minimum_bounding_rectangle",
       "kind": "reference",
       "checked": "2027-01-01"

@@ -15,22 +15,10 @@
   ],
   "examples": [
     {
-      "work": "Democracy 4",
-      "kind": "game",
-      "year": 2020,
-      "how": "Players set policies and watch how groups of voters react."
-    },
-    {
       "work": "Suzerain",
       "kind": "game",
       "year": 2020,
       "how": "A new president decides on reforms, allies and money in an invented country."
-    },
-    {
-      "work": "Democracy 3",
-      "kind": "game",
-      "year": 2013,
-      "how": "Policies and voter groups are linked in a web of effects."
     },
     {
       "work": "Tropico",
@@ -41,14 +29,14 @@
   ],
   "sources": [
     {
-      "title": "Political simulation game - Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Political_simulation_game",
-      "kind": "reference",
-      "checked": "2027-01-01"
+      "title": "E-polis: A serious game for the gamification of sociological surveys",
+      "url": "https://arxiv.org/pdf/2311.14680",
+      "kind": "academic",
+      "checked": "2027-01-02"
     },
     {
-      "title": "en.wikipedia.com",
-      "url": "https://en.wikipedia.com/wiki/Card_game_video_game",
+      "title": "Political simulation game",
+      "url": "https://en.wikipedia.org/wiki/Political_simulation_game",
       "kind": "reference",
       "checked": "2027-01-01"
     }

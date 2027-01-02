@@ -13,20 +13,7 @@
     "one storage for enemy's knowledge",
     "a cook pins every order on the rail, where does a single goblin pin his"
   ],
-  "examples": [
-    {
-      "work": "Hearsay-II",
-      "kind": "software",
-      "year": null,
-      "how": "Separate experts of this speech recognizer cooperated through one shared store of guesses."
-    },
-    {
-      "work": "Unreal Engine",
-      "kind": "software",
-      "year": null,
-      "how": "Its behavior trees read named keys from a blackboard asset."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "docs.unity3d.com",

@@ -13,20 +13,7 @@
     "canvas drawing mode that erases",
     "cookie cutter that leaves a hole in the dough, and the cookie gets thrown away"
   ],
-  "examples": [
-    {
-      "work": "Compositing Digital Images",
-      "kind": "paper",
-      "year": 1984,
-      "how": "Porter and Duff define the out operator among their compositing operators."
-    },
-    {
-      "work": "HTML Canvas",
-      "kind": "software",
-      "year": null,
-      "how": "Accepts destination-out as a compositing mode, often used for erasers."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Compositing and Blending Level 1",

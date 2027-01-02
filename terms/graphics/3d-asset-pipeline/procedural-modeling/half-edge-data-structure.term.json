@@ -13,20 +13,7 @@
     "linked arrows around each triangle",
     "every street has two lanes going opposite ways, i follow one round the block"
   ],
-  "examples": [
-    {
-      "work": "CGAL",
-      "kind": "software",
-      "year": null,
-      "how": "Geometry library that offers this structure for surfaces."
-    },
-    {
-      "work": "OpenMesh",
-      "kind": "software",
-      "year": null,
-      "how": "Mesh library built on this structure."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Halfedge Data Structures - CGAL",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Doubly connected edge list - Wikipedia",
+      "title": "Doubly connected edge list",
       "url": "https://en.wikipedia.org/wiki/Doubly_connected_edge_list",
       "kind": "reference",
       "checked": "2027-01-01"

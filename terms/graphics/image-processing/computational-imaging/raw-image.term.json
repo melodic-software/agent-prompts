@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Digital Negative (DNG) Specification",
-      "kind": "standard",
-      "year": 2004,
-      "how": "Adobe's openly published file format for sensor data."
-    },
-    {
       "work": "Adobe Lightroom Classic",
       "kind": "software",
       "year": null,
@@ -41,7 +35,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Raw image format",
+      "title": "Raw image",
       "url": "https://en.wikipedia.org/wiki/Raw_image",
       "kind": "reference",
       "checked": "2027-01-01"

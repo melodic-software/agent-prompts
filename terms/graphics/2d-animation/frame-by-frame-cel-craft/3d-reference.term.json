@@ -1,0 +1,31 @@
+{
+  "term": "3D reference",
+  "aka": ["3D guide", "3D layout reference"],
+  "meaning": "Someone first builds a simple computer model of a car, turns it, and then traces it picture by picture, so that the hand-drawn car keeps its shape.",
+  "definition": "3D model, posed or animated, that an artist draws over to keep perspective and proportions consistent.",
+  "phrases": [
+    "my drawn car changes shape whenever it turns",
+    "trace a computer model so my hand-drawn machine stays correct",
+    "how artists draw a spinning motorcycle from every side by hand",
+    "perspective on my drawn airplane goes wrong in each picture, i need something to copy from",
+    "clock gears in the great mouse detective, computer plotted them and artists worked over it",
+    "he spins a plain gray box car on screen and puts pencil lines over it",
+    "rough computer model to draw over",
+    "architect sketching over simple block models, do cartoon people work that way too"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "clipstudio.net",
+      "url": "https://www.clipstudio.net/how-to-draw/archives/176894",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Using Blender as a 2D Reference",
+      "url": "https://www.blendernation.com/2016/10/13/using-blender-2d-reference/",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

@@ -13,20 +13,7 @@
     "extra squeeze for packed textures",
     "vacuum bag around clothes that are already folded, for the trip only, but with game images"
   ],
-  "examples": [
-    {
-      "work": "KTX 2.0",
-      "kind": "standard",
-      "year": 2021,
-      "how": "Defines a texture file whose contents can be compressed a second time."
-    },
-    {
-      "work": "Basis Universal",
-      "kind": "software",
-      "year": null,
-      "how": "Stores textures very compactly and converts them for many graphics chips."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "KTX File Format Specification 2.0",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Texture supercompression - Wikipedia",
+      "title": "Texture supercompression",
       "url": "https://en.wikipedia.org/wiki/Texture_supercompression",
       "kind": "reference",
       "checked": "2027-01-01"

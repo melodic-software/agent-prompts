@@ -13,14 +13,7 @@
     "puffy rounded lumps random texture",
     "make the ground look like a quilt or a pile of pillows"
   ],
-  "examples": [
-    {
-      "work": "libnoise",
-      "kind": "software",
-      "year": null,
-      "how": "Offers a ready-made billow module for clouds and rocks."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "libnoise: noise::module::Billow",

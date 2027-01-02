@@ -13,14 +13,7 @@
     "difference to neighboring pixel in shader",
     "hiker's view: how steep is it here, one step to the right and one step down"
   ],
-  "examples": [
-    {
-      "work": "OpenGL 2.0",
-      "kind": "standard",
-      "year": 2004,
-      "how": "Its shading language has functions for change across neighboring pixels."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "WebGPU Shading Language",

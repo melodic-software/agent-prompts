@@ -13,23 +13,10 @@
     "overwrite in place, sweep, repeat",
     "news passed down a queue, everybody knows what the person before just heard"
   ],
-  "examples": [
-    {
-      "work": "Position Based Dynamics",
-      "kind": "paper",
-      "year": 2007,
-      "how": "Corrects linked points one constraint after another in this manner."
-    },
-    {
-      "work": "Real-Time Fluid Dynamics for Games",
-      "kind": "paper",
-      "year": 2003,
-      "how": "Uses it as the simple solver for spreading and pressure."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "Gauss–Seidel method",
+      "title": "Gauss-Seidel method",
       "url": "https://en.wikipedia.org/wiki/Gauss-Seidel_method",
       "kind": "reference",
       "checked": "2027-01-01"

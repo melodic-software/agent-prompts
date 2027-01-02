@@ -13,14 +13,7 @@
     "arrow square to two others",
     "carpenter, two beams lie flat, which way does the post stand straight off both"
   ],
-  "examples": [
-    {
-      "work": "Unity",
-      "kind": "software",
-      "year": null,
-      "how": "Its vector type has a built-in function for it."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "dyn4j: GJK (Gilbert-Johnson-Keerthi)",

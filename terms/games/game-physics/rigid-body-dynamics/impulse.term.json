@@ -13,20 +13,7 @@
     "instant kick speed change",
     "golf teacher: the club touches the ball for a blink, what is that quick thump called"
   ],
-  "examples": [
-    {
-      "work": "Box2D",
-      "kind": "software",
-      "year": null,
-      "how": "Functions apply linear or angular impulses to a body."
-    },
-    {
-      "work": "Unity",
-      "kind": "software",
-      "year": null,
-      "how": "Scripts can add a force in impulse mode for sudden hits."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Box2D documentation: Simulation",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Wikipedia: Impulse (physics)",
+      "title": "Impulse (physics)",
       "url": "https://en.wikipedia.org/wiki/Impulse_(physics)",
       "kind": "reference",
       "checked": "2027-01-01"

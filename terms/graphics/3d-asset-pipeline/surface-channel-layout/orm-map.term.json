@@ -1,0 +1,25 @@
+{
+  "term": "ORM map",
+  "aka": ["ORM texture", "occlusion-roughness-metallic map"],
+  "meaning": "One image file carries three hidden gray pictures: how shadowed the crevices are, how rough the surface is, and which parts are metal, one each in red, green and blue.",
+  "definition": "Channel-packed texture holding ambient occlusion in red, roughness in green and metalness in blue.",
+  "phrases": [
+    "strange green and yellow texture that came with my 3D model",
+    "combine shadow, roughness and metal images into one file",
+    "what does the three-letter ending on this material texture mean",
+    "want crevice shade in red, roughness in green and metal in blue",
+    "gltf model for the web puts roughness in green and metal in blue",
+    "the file is yellow on the cloth and pink on the metal parts of my robot",
+    "crevices roughness metal three-in-one texture",
+    "like three in one shampoo, but for how dark, rough and metallic something is"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Godot Docs: ORMMaterial3D",
+      "url": "https://docs.godotengine.org/en/stable/classes/class_ormmaterial3d.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

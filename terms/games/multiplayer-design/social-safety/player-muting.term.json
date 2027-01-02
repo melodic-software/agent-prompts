@@ -1,0 +1,56 @@
+{
+  "term": "Player muting",
+  "aka": ["mute"],
+  "meaning": "You silence one annoying person so that you no longer hear their microphone or see their messages, although they stay in the match.",
+  "definition": "Safety feature silencing another player's voice or text chat for yourself only.",
+  "phrases": [
+    "turn off one guy's microphone just for me",
+    "I want to stop reading insults but keep playing the match",
+    "someone plays loud music through their mic in the lobby",
+    "he chews into his headset, i want quiet but need him in the team",
+    "clicking the speaker next to a screaming teammate in counter-strike",
+    "i press the button by his name, his icon still blinks and i hear nothing",
+    "silence one teammate's voice",
+    "fingers in my ears, but only for one loud person"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "XR-015: Managing player communication",
+      "url": "https://learn.microsoft.com/en-us/gaming/gdk/_content/gc/policies/xr/xr015",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "> ## Documentation Index",
+      "url": "https://docs.discord.com/developers/discord-social-sdk/how-to/voice-muting-for-blocked-players.md",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "how to mute and block players",
+      "url": "https://support.riotgames.com/id-id/league-of-legends/gameplay/how-to-mute-and-block-players",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "105878 suggestions for handling offensive players",
+      "url": "https://wildfiregames.com/forum/topic/105878-suggestions-for-handling-offensive-players/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "how blizzard is taking aim at toxic players in heroes o 1689647697",
+      "url": "https://kotaku.com/how-blizzard-is-taking-aim-at-toxic-players-in-heroes-o-1689647697",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "warcraft.wiki.gg",
+      "url": "https://warcraft.wiki.gg/wiki/Patch_2.2.0",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

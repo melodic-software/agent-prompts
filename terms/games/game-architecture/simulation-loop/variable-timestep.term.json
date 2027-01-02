@@ -13,14 +13,7 @@
     "update step length follows frame duration",
     "long strides when i'm late, short ones when i'm early, a game that walks like that"
   ],
-  "examples": [
-    {
-      "work": "Quake III Arena",
-      "kind": "game",
-      "year": 1999,
-      "how": "Known for jump heights that depend slightly on the frame rate."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Fix Your Timestep! - Gaffer On Games",

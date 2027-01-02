@@ -13,20 +13,7 @@
     "haze amount along line of sight",
     "count how many veils hang between me and the bride"
   ],
-  "examples": [
-    {
-      "work": "Physically Based Rendering, 4th edition",
-      "kind": "book",
-      "year": 2023,
-      "how": "The chapter on transmittance uses it to compute how light fades."
-    },
-    {
-      "work": "Precomputed Atmospheric Scattering",
-      "kind": "paper",
-      "year": 2008,
-      "how": "Sky colors depend on how much air the light has crossed."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Transmittance - Physically Based Rendering",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Optical depth, Wikipedia",
+      "title": "Optical depth",
       "url": "https://en.wikipedia.org/wiki/Optical_depth",
       "kind": "reference",
       "checked": "2027-01-01"

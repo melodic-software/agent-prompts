@@ -13,25 +13,18 @@
     "match neighbors heading and speed",
     "on a busy sidewalk i fall into the direction and pace of people beside me"
   ],
-  "examples": [
-    {
-      "work": "Steering Behaviors For Autonomous Characters",
-      "kind": "paper",
-      "year": 1999,
-      "how": "Describes it as one of the three rules that make a flock."
-    }
-  ],
+  "examples": [],
   "sources": [
-    {
-      "title": "Flocking (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Flocking",
-      "kind": "reference",
-      "checked": "2027-01-01"
-    },
     {
       "title": "Steering Behaviors For Autonomous Characters (Craig Reynolds)",
       "url": "https://www.red3d.com/cwr/steer/gdc99/",
-      "kind": "trade",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Flocking",
+      "url": "https://en.wikipedia.org/wiki/Flocking",
+      "kind": "reference",
       "checked": "2027-01-01"
     }
   ]

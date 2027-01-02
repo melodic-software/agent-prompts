@@ -13,20 +13,7 @@
     "average travel before light gets deflected",
     "walking blindfolded through a crowd, how many steps until i bump into someone"
   ],
-  "examples": [
-    {
-      "work": "RenderMan",
-      "kind": "software",
-      "year": null,
-      "how": "Its skin and wax settings include this distance for each color."
-    },
-    {
-      "work": "Unreal Engine",
-      "kind": "software",
-      "year": null,
-      "how": "Its subsurface profiles for skin describe scattering with this distance."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "OpenPBR Surface specification",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Mean free path - Wikipedia",
+      "title": "Mean free path",
       "url": "https://en.wikipedia.org/wiki/Mean_free_path",
       "kind": "reference",
       "checked": "2027-01-01"

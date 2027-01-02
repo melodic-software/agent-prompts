@@ -13,20 +13,7 @@
     "track neighboring lines spread, choose blur",
     "two fishing lines cast side by side, how fast do they drift apart after the curved mirror"
   ],
-  "examples": [
-    {
-      "work": "Physically Based Rendering",
-      "kind": "book",
-      "year": 2004,
-      "how": "Its renderer carries them with camera rays to filter textures."
-    },
-    {
-      "work": "Tracing Ray Differentials",
-      "kind": "paper",
-      "year": 1999,
-      "how": "Introduced the method."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Tracing Ray Differentials",

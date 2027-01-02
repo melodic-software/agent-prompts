@@ -1,0 +1,49 @@
+{
+  "term": "MaxRects",
+  "aka": ["maximal rectangles algorithm"],
+  "meaning": "To fit many small pictures onto one sheet, the computer keeps a list of the largest empty boxes left, even overlapping ones, and fills the best.",
+  "definition": "Rectangle packing algorithm that tracks all maximal free rectangles and places each item in the best.",
+  "phrases": [
+    "fit hundreds of small images on one sheet with little wasted space",
+    "packing method that remembers every biggest free area, even overlapping ones",
+    "what does the setting for tight layout in my image sheet tool do",
+    "my image sheets leave ugly holes, i need the smartest filling method",
+    "texturepacker has one algorithm option that squeezes the most in, how does it work",
+    "after placing each picture it splits the leftover room into free boxes that may overlap",
+    "best short side fit, free rectangles",
+    "loading a moving van while keeping track of every biggest gap still left"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Texture settings - TexturePacker",
+      "url": "https://www.codeandweb.com/texturepacker/documentation/texture-settings",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "binpack2d 1.0.1",
+      "url": "https://docs.rs/crate/binpack2d/latest/source/src/binpack/maxrects.rs",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "go.dev",
+      "url": "https://pkg.go.dev/github.com/adinfinit/texpack/pack",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "gf-framework.readthedocs.io",
+      "url": "https://gf-framework.readthedocs.io/zh-cn/latest/reference/api/classes/GFRectPacking2D/",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Table of Contents",
+      "url": "https://docs.monogame.net/api/Microsoft.Xna.Framework.Content.Pipeline.Graphics.MaxRectsBin.html",
+      "kind": "official",
+      "checked": "2027-01-02"
+    }
+  ]
+}

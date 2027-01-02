@@ -1,0 +1,31 @@
+{
+  "term": "Flipped normals",
+  "aka": ["inverted normals", "reversed normals", "flipped faces"],
+  "meaning": "Parts of a 3D model look see-through, black or inside out, because their surfaces face inward instead of outward.",
+  "definition": "Mesh fault in which face normals point inward, so renderers treat the outside as the inside.",
+  "phrases": [
+    "I can see through one side of my model but not the other",
+    "some surfaces turn black or vanish after import",
+    "house model looks inside out when I open it in a game engine",
+    "exported my house and half the walls are gone when i stand outside",
+    "blender paints parts of my model red instead of blue in the checking view",
+    "i look at the box and see its back wall instead of the front",
+    "wall only visible from behind",
+    "my teddy has his jumper on inside out, but he is a 3d teddy"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary - Blender Manual",
+      "url": "https://docs.blender.org/manual/en/latest/glossary/index.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "# Imported mesh flipped normals",
+      "url": "https://forums.unrealengine.com/t/imported-mesh-flipped-normals/1911840.md",
+      "kind": "community",
+      "checked": "2027-01-02"
+    }
+  ]
+}

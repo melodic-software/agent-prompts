@@ -13,26 +13,7 @@
     "text strip below standing characters",
     "like subtitles in a foreign film, but with drawn people standing still"
   ],
-  "examples": [
-    {
-      "work": "Doki Doki Literature Club!",
-      "kind": "game",
-      "year": 2017,
-      "how": "Classmates stand above a box that shows each line."
-    },
-    {
-      "work": "Steins;Gate",
-      "kind": "game",
-      "year": 2009,
-      "how": "Conversations run in a box below the character art."
-    },
-    {
-      "work": "Phoenix Wright: Ace Attorney",
-      "kind": "game",
-      "year": 2001,
-      "how": "Testimony appears line by line below the witness."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "NVL Mode - Ren'Py Documentation",
@@ -41,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Visual novel - Wikipedia",
+      "title": "Visual novel",
       "url": "https://en.wikipedia.org/wiki/Visual_novel",
       "kind": "reference",
       "checked": "2027-01-01"

@@ -13,17 +13,10 @@
     "evenly spaced random dots texture",
     "gardener: scatter the seeds so none touch, but don't plant rows"
   ],
-  "examples": [
-    {
-      "work": "Return of the Obra Dinn",
-      "kind": "game",
-      "year": 2018,
-      "how": "Uses it as one dot pattern of its black-and-white shading"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "Colors of noise",
+      "title": "Blue noise",
       "url": "https://en.wikipedia.org/wiki/Blue_noise",
       "kind": "reference",
       "checked": "2027-01-01"

@@ -1,0 +1,31 @@
+{
+  "term": "CSG tree",
+  "aka": [],
+  "meaning": "A branching diagram of how a solid was made: simple shapes at the ends, and join, cut or overlap at each fork, up to the finished object.",
+  "definition": "Tree of a constructive solid geometry model: primitive solids at the leaves, Boolean operations at inner nodes.",
+  "phrases": [
+    "branching chart with a cube and ball below and a cut above",
+    "go back and change one shape inside a combined solid",
+    "how a program remembers the order of joining and cutting shapes",
+    "i forgot which shape was cut from which in my part, show the order as a diagram",
+    "openscad menu entry that prints the nested list of cuts and joins",
+    "i open the little plus signs and find a cylinder, and under it another cut",
+    "nested order of shape cuts",
+    "family chart where the grandparents are cubes and the child is a machine part"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "docs.godotengine.org",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/3d/csg_tools.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Constructive solid geometry",
+      "url": "https://en.wikipedia.org/wiki/Constructive_solid_geometry",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

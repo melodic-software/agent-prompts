@@ -1,0 +1,37 @@
+{
+  "term": "Animation spacing",
+  "aka": ["Spacing"],
+  "meaning": "How far something moves from one picture to the next: small gaps look slow, wide gaps look fast, even over the same number of pictures.",
+  "definition": "Distance a subject moves between successive frames; close positions read as slow, distant ones as fast.",
+  "phrases": [
+    "how far apart should the drawings be to make it look fast",
+    "my ball takes the right time but floats instead of falling",
+    "row of ball drawings close together at the top of a bounce",
+    "same number of drawings but my car should feel like it speeds up",
+    "flipaclip shows my last pictures faintly, the gaps get bigger as the ball falls",
+    "i draw the ball close to the last one and it looks slow, far away and it shoots",
+    "gap between drawings controls speed",
+    "tracker reads footprints, far apart means somebody ran, same with my drawings"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "clipstudio.net",
+      "url": "https://www.clipstudio.net/how-to-draw/archives/172581",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "filmdaft.com",
+      "url": "https://filmdaft.com/what-are-keyframes-in-animation-definition/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "rebusfarm.net",
+      "url": "https://rebusfarm.net/blog/onion-skinning-in-animation-what-it-is-how-it-works-and-why-animators-use-it",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

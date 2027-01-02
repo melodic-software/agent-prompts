@@ -13,14 +13,7 @@
     "one draw, several output images",
     "like writing on carbon paper, one stroke and the note is on three different sheets"
   ],
-  "examples": [
-    {
-      "work": "Killzone 2",
-      "kind": "game",
-      "year": 2009,
-      "how": "Fills several images with surface data before it calculates the lights."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Multiple Render Targets",

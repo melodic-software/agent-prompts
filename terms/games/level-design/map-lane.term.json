@@ -1,0 +1,45 @@
+{
+  "term": "Map lane",
+  "aka": ["Lane"],
+  "meaning": "One of the main routes that link the two teams' sides, along which they meet, fight and push each other back.",
+  "definition": "Main route connecting opposing sides of a multiplayer map, channeling combat along a predictable line.",
+  "phrases": [
+    "the route in the middle where both teams always fight",
+    "give two teams clear routes to attack each other",
+    "top, middle and bottom in League of Legends",
+    "teams never meet on my map, i want a fixed road where they clash",
+    "long a on dust 2, where both sides keep running into each other",
+    "i walk down one road and always bump into the enemies coming towards me",
+    "main attack road between enemy bases",
+    "the left wing in football, where you run up and down against one opponent"
+  ],
+  "examples": [
+    {
+      "work": "Dota 2",
+      "kind": "game",
+      "year": 2013,
+      "how": "Computer-controlled troops march along three routes between the bases."
+    },
+    {
+      "work": "League of Legends",
+      "kind": "game",
+      "year": 2009,
+      "how": "Players divide among top, middle and bottom on the main map."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Multiplayer online battle arena",
+      "url": "https://en.wikipedia.org/wiki/Multiplayer_online_battle_arena",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "book.leveldesignbook.com",
+      "url": "https://book.leveldesignbook.com/process/layout/flow/circulation",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

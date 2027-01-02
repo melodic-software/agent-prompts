@@ -13,26 +13,31 @@
     "save button presses and replay them",
     "like the paper roll in a player piano, but with joystick moves"
   ],
-  "examples": [
-    {
-      "work": "Doom",
-      "kind": "game",
-      "year": 1993,
-      "how": "Its demo files store the player's inputs rather than images."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "Tool-assisted speedrun",
-      "url": "https://wikipedia.com/wiki/Rerecord",
+      "title": "docs.unity3d.com",
+      "url": "https://docs.unity3d.com/Packages/com.unity.inputsystem@1.1/api/UnityEngine.InputSystem.InputRecorder.html",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "input recording",
+      "url": "https://oldwiki.frictionalgames.com/_export/raw/hpl3/game/input_recording",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Rerecord",
+      "url": "https://en.wikipedia.org/wiki/Rerecord",
       "kind": "reference",
       "checked": "2027-01-01"
     },
     {
-      "title": "Tool-assisted speedrun",
-      "url": "https://en.wikipedia.org/wiki/Tool-assisted_speedrun",
-      "kind": "reference",
-      "checked": "2027-01-01"
+      "title": "github.com",
+      "url": "https://github.com/eddiecameron/inputvcr",
+      "kind": "community",
+      "checked": "2027-01-02"
     }
   ]
 }

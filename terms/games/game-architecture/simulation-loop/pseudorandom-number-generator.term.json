@@ -13,20 +13,7 @@
     "calculated dice numbers from start value",
     "is the computer really throwing dice or only doing sums that look like it"
   ],
-  "examples": [
-    {
-      "work": "Slay the Spire",
-      "kind": "game",
-      "year": 2017,
-      "how": "A seed determines the run, so it can be played again."
-    },
-    {
-      "work": "Minecraft",
-      "kind": "game",
-      "year": 2009,
-      "how": "A world seed determines the terrain that is generated."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "RFC 9380: Hashing to Elliptic Curves",

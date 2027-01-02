@@ -13,20 +13,7 @@
     "maximum distance still shown",
     "somebody cut off the back of the mountain with scissors"
   ],
-  "examples": [
-    {
-      "work": "Blender",
-      "kind": "software",
-      "year": null,
-      "how": "Cameras have an end distance that cuts off faraway objects."
-    },
-    {
-      "work": "Unity",
-      "kind": "software",
-      "year": null,
-      "how": "Every camera has a distance beyond which nothing is drawn."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Camera.farClipPlane",

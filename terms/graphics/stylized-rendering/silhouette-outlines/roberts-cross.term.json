@@ -13,20 +13,7 @@
     "2x2 diagonal subtraction edges",
     "a window with four panes, compare the opposite corners to find borders"
   ],
-  "examples": [
-    {
-      "work": "Machine Perception of Three-Dimensional Solids",
-      "kind": "paper",
-      "year": 1963,
-      "how": "Lawrence Roberts's thesis finds the edges of blocks in photographs."
-    },
-    {
-      "work": "scikit-image",
-      "kind": "software",
-      "year": null,
-      "how": "Offers it as one of its ready-made edge filters."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Laplacian/Laplacian of Gaussian - HIPR2, University of Edinburgh",

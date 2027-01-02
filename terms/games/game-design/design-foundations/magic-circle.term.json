@@ -15,22 +15,10 @@
   ],
   "examples": [
     {
-      "work": "Pokémon GO",
-      "kind": "game",
-      "year": 2016,
-      "how": "Play takes place in real streets and blurs the boundary."
-    },
-    {
       "work": "Rules of Play",
       "kind": "book",
       "year": 2003,
       "how": "Salen and Zimmerman establish the term in game design."
-    },
-    {
-      "work": "Diplomacy",
-      "kind": "game",
-      "year": 1959,
-      "how": "Breaking promises to friends is an accepted part of play."
     },
     {
       "work": "Homo Ludens",
@@ -47,15 +35,9 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Magic circle",
+      "title": "Magic circle (virtual worlds)",
       "url": "https://en.wikipedia.org/wiki/Magic_circle_(virtual_worlds)",
       "kind": "reference",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "dev.to",
-      "url": "https://dev.to/lazerwalker/using-game-design-to-make-virtual-events-more-social-24o",
-      "kind": "community",
       "checked": "2027-01-01"
     }
   ]

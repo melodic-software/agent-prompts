@@ -1,0 +1,49 @@
+{
+  "term": "Sprite",
+  "aka": [],
+  "meaning": "A flat picture of a character or item that the game moves around the screen as one piece.",
+  "definition": "2D image or animation drawn and moved as a single object within a scene.",
+  "phrases": [
+    "flat character picture that moves over the background",
+    "how do old games move Mario around the screen",
+    "put a small image in my game and move it",
+    "my hero drawing needs to walk around over the background in my game",
+    "the little plumber and mushrooms in super mario bros, what are those pictures",
+    "i see a small drawing of a ship sliding across without its square box",
+    "movable cutout character image game",
+    "the sticker guy that you can drive around on the screen"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary of video game terms",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_video_game_terms",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "2DGI #1 - Global Illumination in Godot | sam.bigos",
+      "url": "https://samuelbigos.github.io/posts/2dgi1-2d-global-illumination-in-godot.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "SpriteBatch, TextureRegions, and Sprites - libGDX",
+      "url": "https://libgdx.com/wiki/graphics/2d/spritebatch-textureregions-and-sprites",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "SpriteBatch · microsoft/DirectXTK Wiki · GitHub",
+      "url": "https://github.com/microsoft/DirectXTK/wiki/SpriteBatch",
+      "kind": "community",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What Are Sprites In Video Games | RocketBrush",
+      "url": "https://rocketbrush.com/blog/sprites-in-game-design",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

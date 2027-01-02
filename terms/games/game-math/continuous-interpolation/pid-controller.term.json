@@ -13,20 +13,7 @@
     "hold target value, correct error, overshoot",
     "little box on my espresso machine that keeps the water at exactly 93 degrees"
   ],
-  "examples": [
-    {
-      "work": "Stormworks: Build and Rescue",
-      "kind": "game",
-      "year": 2018,
-      "how": "Players place such controllers in vehicle logic to steady their machines."
-    },
-    {
-      "work": "ArduPilot",
-      "kind": "software",
-      "year": null,
-      "how": "This autopilot software uses them to steady drones and other vehicles."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "unity.com",

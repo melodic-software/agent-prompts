@@ -1,0 +1,37 @@
+{
+  "term": "Light linking",
+  "aka": ["Lighting channels", "Light layers"],
+  "meaning": "Choose which objects a digital lamp shines on, so it brightens the hero but leaves the wall right behind untouched, which no real lamp can do.",
+  "definition": "Restriction of each light to illuminating only chosen objects.",
+  "phrases": [
+    "bright edge lamp on my character also lights the wall behind",
+    "make a lamp affect only one object in my 3D scene",
+    "eyes of an animated character lit without lighting the face",
+    "i want an extra gleam on the hero's hair without touching the background",
+    "the maya window where you pick which things each lamp touches",
+    "i untick the table in the lamp's list and it goes dark while the cup stays lit",
+    "lamp ignores chosen objects",
+    "a spotlight that hits only the singer and skips the drummer right beside her"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Blender 4.0 release notes: Cycles",
+      "url": "https://developer.blender.org/docs/release_notes/4.0/cycles/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "chrisbrejon.com",
+      "url": "https://chrisbrejon.com/cg-cinematography/chapter-8-shot-lighting/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "cyanilux.com",
+      "url": "https://www.cyanilux.com/tutorials/ultraviolet-lights-invisible-ink/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

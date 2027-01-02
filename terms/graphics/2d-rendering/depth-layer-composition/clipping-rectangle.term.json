@@ -1,0 +1,37 @@
+{
+  "term": "Clipping rectangle",
+  "aka": ["clip rectangle", "clip rect"],
+  "meaning": "A plain upright box that limits drawing: list items scrolling past its edge are cut off there, and nothing outside the box is changed.",
+  "definition": "Axis-aligned rectangle outside which the renderer draws nothing.",
+  "phrases": [
+    "list items spill out of my scrolling box onto the rest",
+    "only allow drawing inside one box of the screen",
+    "items in a game inventory get cut off cleanly at the panel edge",
+    "long chat text runs out of its window and covers the score",
+    "contact list on my phone, names vanish half cut at the straight top edge",
+    "half a letter is visible at the bottom, the rest is chopped off straight",
+    "draw only inside upright box",
+    "looking through a letter slot, i see only what passes behind the opening, on screen"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "SDL_SetRenderClipRect - SDL Wiki",
+      "url": "https://wiki.libsdl.org/SDL3/SDL_SetRenderClipRect",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "how to clip with axis aligned rects",
+      "url": "https://learn.microsoft.com/en-us/Windows/Win32/direct2d/how-to-clip-with-axis-aligned-rects",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Next: , Previous: Buffering of Graphics Output, Up: Graphics",
+      "url": "https://web.mit.edu/scheme_v9.2/doc/mit-scheme-ref/Clipping-of-Graphics-Output.html",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    }
+  ]
+}

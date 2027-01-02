@@ -17,20 +17,7 @@
     "picture likeness value brightness contrast pattern",
     "how well does a forged painting resemble the real one, judged square by square"
   ],
-  "examples": [
-    {
-      "work": "Image Quality Assessment: From Error Visibility to Structural Similarity",
-      "kind": "paper",
-      "year": 2004,
-      "how": "The paper that introduced the score in its known form."
-    },
-    {
-      "work": "FFmpeg",
-      "kind": "software",
-      "year": null,
-      "how": "A built-in filter reports the score between two videos."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "What is Image-to-Image?",
@@ -45,7 +32,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "en.wikipedia.org",
+      "title": "Structural similarity",
       "url": "https://en.wikipedia.org/wiki/Structural_similarity",
       "kind": "reference",
       "checked": "2027-01-01"

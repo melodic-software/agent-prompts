@@ -1,0 +1,31 @@
+{
+  "term": "Seeded random number generator",
+  "aka": ["Seeded PRNG", "Seeded RNG", "Deterministic random number generator"],
+  "meaning": "A source of chance that replays exactly the same sequence whenever it gets the same starting value, so a surprising world or run can be repeated.",
+  "definition": "Deterministic algorithm producing a random-looking sequence fully reproducible from its random seed.",
+  "phrases": [
+    "same code gives my friend exactly the same random world",
+    "make random results repeatable so I can reproduce a bug",
+    "sharing a run in Balatro by typing in a code",
+    "the crash only happens with certain dice rolls and i need the same rolls again",
+    "how does everybody in the spelunky daily challenge get the same level",
+    "i restart my program and the 'random' numbers come out in the same order",
+    "repeatable dice rolls in code",
+    "a card deck that always shuffles the same way if you whisper it the same word"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "doc.photonengine.com",
+      "url": "https://doc.photonengine.com/quantum/v3/video-tutorials/rng-sessions",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Pseudorandom number generator",
+      "url": "https://en.wikipedia.org/wiki/Pseudorandom_number_generator",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

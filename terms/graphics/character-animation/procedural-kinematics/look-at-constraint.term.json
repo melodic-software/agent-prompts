@@ -1,0 +1,31 @@
+{
+  "term": "Look-at constraint",
+  "aka": ["Aim constraint"],
+  "meaning": "A rule that keeps a head, eye or camera automatically turned toward a chosen object, wherever that object moves.",
+  "definition": "Rig constraint that keeps a chosen axis of an object pointed at a target.",
+  "phrases": [
+    "keep a character's head turned to the player all the time",
+    "make both eyes follow a ball without animating them by hand",
+    "people in a game watch me as I walk past",
+    "my security camera should swing after the player without me doing it by hand",
+    "like the portrait in scooby-doo whose eyes follow people through the room",
+    "i drag a ball around and his face always points at it",
+    "head always points at object",
+    "sunflowers keep facing the sun, my stage lamp should do that with the singer"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Look At Constraint (Unity Manual)",
+      "url": "https://docs.unity3d.com/Manual/class-LookAtConstraint.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "sidefx.com",
+      "url": "https://www.sidefx.com/docs/houdini/shelf/constraintlookat.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

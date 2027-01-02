@@ -1,0 +1,31 @@
+{
+  "term": "Cohesion",
+  "aka": [],
+  "meaning": "Damp sand holds together and can stand as a steep castle wall, while dry sand just runs apart: the stickiness between the grains themselves.",
+  "definition": "Strength binding a material's particles to one another, independent of internal friction.",
+  "phrases": [
+    "why does wet sand keep its shape but dry sand collapses",
+    "make simulated soil clump together instead of pouring like dry grains",
+    "sandcastle in my simulation crumbles immediately",
+    "dirt runs off my digital shovel like sugar, it should stay in lumps",
+    "kinetic sand toy that stays together when you squeeze it",
+    "at the beach my tower only holds with a splash of sea water in the bucket",
+    "grains sticking to each other setting",
+    "baker asking why brown sugar stays in a lump and white sugar runs"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "sidefx.com",
+      "url": "https://www.sidefx.com/docs/houdini/nodes/sop/mpmsource.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cohesion (geology)",
+      "url": "https://en.wikipedia.org/wiki/Cohesion_(geology)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

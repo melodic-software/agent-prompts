@@ -1,0 +1,43 @@
+{
+  "term": "Airfoil",
+  "aka": ["aerofoil"],
+  "meaning": "The teardrop-like outline you would see if you sliced straight through a wing, rounded in front and thin at the back.",
+  "definition": "Cross-sectional shape of a wing, blade or sail, designed to produce lift with little drag.",
+  "phrases": [
+    "shape of a wing when you cut through it",
+    "what outline should my game plane's wing have to lift well",
+    "propeller and wind turbine blades seem to share one teardrop shape",
+    "what curve do i cut for the ribs of my model plane's wing",
+    "formula 1 rear wing is a plane wing upside down, what is the cut outline called",
+    "round at the front, sharp at the back, more belly on top, seen from the side",
+    "wing cross section curve",
+    "boat builder here, my keel has the same fat nose and thin tail as planes"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "www1.grc.nasa.gov",
+      "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/wing-geometry-interactive/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "faa.gov",
+      "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/20_afh_glossary.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Airfoil",
+      "url": "https://en.wikipedia.org/wiki/Airfoil",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "simscale.com",
+      "url": "https://www.simscale.com/docs/simwiki/lift-drag-pitch/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -13,17 +13,10 @@
     "per pixel color gpu program",
     "like giving every mosaic tile its own tiny worker who picks the color"
   ],
-  "examples": [
-    {
-      "work": "Shadertoy",
-      "kind": "website",
-      "year": null,
-      "how": "People share pictures calculated pixel by pixel."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "Wikipedia: Fragment shader",
+      "title": "Fragment shader",
       "url": "https://en.wikipedia.org/wiki/Fragment_shader",
       "kind": "reference",
       "checked": "2027-01-01"

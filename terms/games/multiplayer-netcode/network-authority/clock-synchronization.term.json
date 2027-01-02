@@ -13,21 +13,14 @@
     "automatic network time correction",
     "like agents in old films saying 'set your watches', but for machines"
   ],
-  "examples": [
-    {
-      "work": "Network Time Protocol Version 4",
-      "kind": "standard",
-      "year": 2010,
-      "how": "Sets computer clocks over the Internet."
-    },
-    {
-      "work": "IEEE 1588 Precision Time Protocol",
-      "kind": "standard",
-      "year": 2002,
-      "how": "Aligns clocks very precisely within local networks."
-    }
-  ],
+  "examples": [],
   "sources": [
+    {
+      "title": "The Writings of Leslie Lamport",
+      "url": "https://lamport.azurewebsites.net/pubs/pubs.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
     {
       "title": "Paxos Quorum Leases: Fast Reads Without Sacrificing Writes",
       "url": "https://www.cs.cmu.edu/~dga/papers/leases-socc2014.pdf",
@@ -35,15 +28,9 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Clock synchronization (Wikipedia)",
+      "title": "Clock synchronization",
       "url": "https://en.wikipedia.org/wiki/Clock_synchronization",
       "kind": "reference",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "The Writings of Leslie Lamport",
-      "url": "https://lamport.azurewebsites.net/pubs/pubs.html",
-      "kind": "trade",
       "checked": "2027-01-01"
     }
   ]

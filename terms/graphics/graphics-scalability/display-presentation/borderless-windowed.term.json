@@ -13,20 +13,7 @@
     "frameless full-size game window",
     "game is as big as the screen, but dad can open his mail on top right away"
   ],
-  "examples": [
-    {
-      "work": "Cyberpunk 2077",
-      "kind": "game",
-      "year": 2020,
-      "how": "Its video settings offer this beside ordinary window and fullscreen modes."
-    },
-    {
-      "work": "Overwatch",
-      "kind": "game",
-      "year": 2016,
-      "how": "Its video settings offer this as one of the display modes."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Demystifying Fullscreen Optimizations",

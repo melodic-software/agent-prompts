@@ -1,0 +1,38 @@
+{
+  "term": "Matchmaking queue",
+  "aka": ["matchmaker queue"],
+  "meaning": "I press Play and then wait in an invisible line until the game has gathered enough suitable people to start.",
+  "definition": "Waiting line of players, usually per mode, from which matchmaking forms matches.",
+  "phrases": [
+    "I press play and it only says searching for players",
+    "put players in line until enough suitable ones are there",
+    "choosing between ranked and casual before the search begins",
+    "can I keep browsing my outfits while it looks for a game",
+    "in League of Legends I choose solo or flex, click find, and get put in line",
+    "a little circle spins and says finding players, and I can press cancel",
+    "waiting line before match starts",
+    "at the bakery you take a number, here the computer calls ten of us together"
+  ],
+  "examples": [
+    {
+      "work": "League of Legends",
+      "kind": "game",
+      "year": 2009,
+      "how": "Ranked and normal modes each have their own line."
+    }
+  ],
+  "sources": [
+    {
+      "title": "learn.microsoft.com",
+      "url": "https://learn.microsoft.com/en-us/gaming/playfab/multiplayer/matchmaking",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "zero-k.info",
+      "url": "https://zero-k.info/mediawiki/Matchmaking",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -13,14 +13,7 @@
     "reduce image resolution cleanly",
     "turning a big mosaic into a small one by melting four tiles into one"
   ],
-  "examples": [
-    {
-      "work": "Adobe Acrobat",
-      "kind": "software",
-      "year": null,
-      "how": "Can downsample images to make PDF files smaller."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Image scaling",

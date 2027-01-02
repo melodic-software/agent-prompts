@@ -1,0 +1,63 @@
+{
+  "term": "Isometric camera",
+  "aka": ["isometric view", "isometric perspective"],
+  "meaning": "You look down on the world at a slant from a high corner, like on a model town, and the angle always stays the same.",
+  "definition": "Game camera at a fixed diagonal downward angle, showing the ground and two sides.",
+  "phrases": [
+    "game where I look down on the town from a corner like a model",
+    "show tops and two sides of buildings in a city builder",
+    "the slanted view from above in Diablo and Hades",
+    "i want my farm to look like a little diorama seen from above one corner",
+    "age of empires 2, looking down at a slant on diamond-shaped ground",
+    "everything is made of diamonds and i never get to turn the view",
+    "fixed slanted view, diamond tiles",
+    "when i look at my lego town from the top of the stairs"
+  ],
+  "examples": [
+    {
+      "work": "Monument Valley",
+      "kind": "game",
+      "year": 2014,
+      "how": "Impossible buildings are seen from a high corner."
+    },
+    {
+      "work": "Diablo II",
+      "kind": "game",
+      "year": 2000,
+      "how": "The hero is seen from above at a constant slant."
+    },
+    {
+      "work": "SimCity 2000",
+      "kind": "game",
+      "year": 1993,
+      "how": "The city appears as a slanted model seen from above."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Isometric video game graphics",
+      "url": "https://en.wikipedia.org/wiki/Isometric_video_game_graphics",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "gamasutra.com",
+      "url": "https://gamasutra.com/programming/volumetric-lighting-explained-",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "simonschreibt.de",
+      "url": "https://simonschreibt.de/gat/lego-studs/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "wiki.leagueoflegends.com",
+      "url": "https://wiki.leagueoflegends.com/en-us/Unit_selection",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

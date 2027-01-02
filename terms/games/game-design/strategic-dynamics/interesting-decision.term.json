@@ -15,18 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Slay the Spire",
-      "kind": "game",
-      "year": 2017,
-      "how": "After most fights you choose one card or none."
-    },
-    {
-      "work": "FTL: Faster Than Light",
-      "kind": "game",
-      "year": 2012,
-      "how": "Scarce scrap forces you to choose between upgrades and repairs."
-    },
-    {
       "work": "Sid Meier's Civilization",
       "kind": "game",
       "year": 1991,
@@ -44,12 +32,6 @@
       "title": "Level 3: Transitive Mechanics and Cost Curves (Game Balance Concepts)",
       "url": "https://gamebalanceconcepts.wordpress.com/2010/07/21/level-3-transitive-mechanics-and-cost-curves/",
       "kind": "trade",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>",
-      "url": "https://dev.to/feed/nickkeepkind",
-      "kind": "community",
       "checked": "2027-01-01"
     }
   ]

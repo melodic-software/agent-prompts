@@ -1,0 +1,31 @@
+{
+  "term": "Bone mask",
+  "aka": ["animation mask", "avatar mask"],
+  "meaning": "A selection of body parts that lets a movement affect only those, so a game character can wave or reload with its arms while its legs keep running.",
+  "definition": "Per-bone weighting that limits which parts of a skeleton an animation affects.",
+  "phrases": [
+    "play a reload on the arms while the legs keep running",
+    "limit a movement clip to the upper body only",
+    "shooter character waves without stopping its walk",
+    "the drinking clip also stops the legs, i only want the arms from it",
+    "unity picture of a green body where i click the legs and they turn red",
+    "i tick arms and head, leave out the legs, and only those move",
+    "move only chosen body parts",
+    "house painter tapes off what should stay clean, can i tape off legs from a movement"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Avatar Mask, Unity Manual",
+      "url": "https://docs.unity3d.com/Manual/class-AvatarMask.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Animation Mask",
+      "url": "https://docs.cocos.com/creator/manual/en/animation/marionette/animation-mask.html",
+      "kind": "official",
+      "checked": "2027-01-02"
+    }
+  ]
+}

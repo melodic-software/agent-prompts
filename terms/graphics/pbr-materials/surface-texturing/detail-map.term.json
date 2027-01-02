@@ -13,14 +13,7 @@
     "extra fine texture for close range",
     "from afar the suit is just blue, a tailor's nose on it sees threads"
   ],
-  "examples": [
-    {
-      "work": "Unity",
-      "kind": "software",
-      "year": null,
-      "how": "Its standard material has slots for secondary maps with fine grain."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Secondary Maps (Detail Maps) & Detail Mask (Unity Manual)",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Wikipedia: Fixed-function pipeline",
+      "title": "Fixed-function pipeline",
       "url": "https://en.wikipedia.org/wiki/Fixed-function_pipeline",
       "kind": "reference",
       "checked": "2027-01-01"

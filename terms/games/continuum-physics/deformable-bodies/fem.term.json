@@ -13,20 +13,7 @@
     "mesh part load test computer",
     "dentist wants to see in rainbow colors where a crown would crack"
   ],
-  "examples": [
-    {
-      "work": "Star Wars: The Force Unleashed",
-      "kind": "game",
-      "year": 2008,
-      "how": "Wood and metal bend and break through a finite element system."
-    },
-    {
-      "work": "Interactive Virtual Materials",
-      "kind": "paper",
-      "year": 2004,
-      "how": "Animates soft and breaking objects with finite elements in real time."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Soft Bodies - PhysX documentation",
@@ -41,7 +28,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Finite element method, Wikipedia",
+      "title": "Finite element method",
       "url": "https://en.wikipedia.org/wiki/Finite_element_method",
       "kind": "reference",
       "checked": "2027-01-01"

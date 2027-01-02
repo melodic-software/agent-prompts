@@ -13,30 +13,23 @@
     "reset player to zero, shift everything",
     "like the futurama ship that stays put while its engines move the universe"
   ],
-  "examples": [
+  "examples": [],
+  "sources": [
     {
-      "work": "Outer Wilds",
-      "kind": "game",
-      "year": 2019,
-      "how": "The solar system moves around the player, who stays near the coordinate center."
+      "title": "dotstrafficcity.readthedocs.io",
+      "url": "https://dotstrafficcity.readthedocs.io/en/latest/_sources/floatingOrigin.rst.txt",
+      "kind": "official",
+      "checked": "2027-01-02"
     },
     {
-      "work": "Kerbal Space Program",
-      "kind": "game",
-      "year": 2011,
-      "how": "Keeps the active spacecraft near the coordinate center on long flights."
-    }
-  ],
-  "sources": [
+      "title": "floating origin",
+      "url": "https://docs.coherence.io/0.10/coherence-sdk-for-unity/floating-origin",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
     {
       "title": "Floating origin",
       "url": "https://en.wikipedia.org/wiki/Floating_origin",
-      "kind": "reference",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "en.wikipedia.com",
-      "url": "https://en.Wikipedia.com/wiki/Random_dungeon",
       "kind": "reference",
       "checked": "2027-01-01"
     }

@@ -13,20 +13,7 @@
     "only bug fixes until release",
     "the house is planned, no more extra rooms, just paint and repair until moving in"
   ],
-  "examples": [
-    {
-      "work": "Python",
-      "kind": "software",
-      "year": null,
-      "how": "New functions stop when the first beta of a version arrives."
-    },
-    {
-      "work": "Ubuntu",
-      "kind": "software",
-      "year": null,
-      "how": "Each release schedule contains a date for it."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Django's release process",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Freeze (software engineering)",
+      "title": "Feature freeze",
       "url": "https://en.wikipedia.org/wiki/Feature_freeze",
       "kind": "reference",
       "checked": "2027-01-01"

@@ -13,20 +13,7 @@
     "top layer hides bottom by opacity",
     "tinted glass laid on a drawing: the thicker it is, the less shows below"
   ],
-  "examples": [
-    {
-      "work": "Compositing Digital Images",
-      "kind": "paper",
-      "year": 1984,
-      "how": "Porter and Duff define it with its formula."
-    },
-    {
-      "work": "Nuke",
-      "kind": "software",
-      "year": null,
-      "how": "It is the default operation of the Merge node."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Compositing and Blending Level 1",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Alpha compositing (Wikipedia)",
+      "title": "Alpha compositing",
       "url": "https://en.wikipedia.org/wiki/Alpha_compositing",
       "kind": "reference",
       "checked": "2027-01-01"

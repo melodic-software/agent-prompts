@@ -1,0 +1,56 @@
+{
+  "term": "Live-service season",
+  "aka": ["Season", "content season"],
+  "meaning": "The running game is divided into chapters of some weeks or months. Each brings a new theme, fresh things to do and new rewards to earn.",
+  "definition": "Fixed period in a live-service game with its own theme, content and rewards.",
+  "phrases": [
+    "game starts a new chapter every few months with a fresh reward list",
+    "want to split a year of updates into themed blocks players can follow",
+    "Fortnite map and theme changed again and my reward progress started over",
+    "players lose interest after two months, we need a new theme to pull them in",
+    "apex legends, every few months a new legend and another list of rewards",
+    "new loading picture, new theme, my reward list is empty again",
+    "three month game chapter new theme",
+    "tv shows come back in autumn with a new storyline, my game does that too"
+  ],
+  "examples": [
+    {
+      "work": "Diablo IV",
+      "kind": "game",
+      "year": 2023,
+      "how": "Players start new characters to explore a temporary theme and its powers."
+    },
+    {
+      "work": "Apex Legends",
+      "kind": "game",
+      "year": 2019,
+      "how": "Each new period brings content and a new reward track."
+    },
+    {
+      "work": "Fortnite",
+      "kind": "game",
+      "year": 2017,
+      "how": "Themed periods change the island and bring new rewards."
+    }
+  ],
+  "sources": [
+    {
+      "title": "create.roblox.com",
+      "url": "https://create.roblox.com/docs/production/game-design/monetization-foundations",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Battle pass",
+      "url": "https://en.wikipedia.org/wiki/Battle_pass",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "warcraft.wiki.gg",
+      "url": "https://warcraft.wiki.gg/wiki/Season",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "term": "Polygon mesh",
+  "aka": ["mesh", "polygonal mesh"],
+  "meaning": "The net of flat little faces, joined at corners and edges, that forms the surface of a 3D object.",
+  "definition": "Surface representation made of vertices, edges and polygonal faces.",
+  "phrases": [
+    "the web of triangles that makes up a 3D character",
+    "3D shape built from flat faces joined at their edges",
+    "what is the net I see when viewing a model as lines",
+    "i want to edit the surface of my character by pulling its corners",
+    "the wire cage you see when you press tab on a model in blender",
+    "when i turn on wireframe the dragon is covered in little triangles and squares",
+    "vertices edges faces model surface",
+    "the fishing net skin that the computer puppet is made of"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary of computer graphics",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_graphics",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CGAL 6.2.1 - Polygon Mesh Processing: User Manual",
+      "url": "https://doc.cgal.org/latest/Polygon_mesh_processing/index.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Glossary - Blender 5.3 Manual",
+      "url": "https://docs.blender.org/manual/en/latest/glossary/index.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mathematical Topics",
+      "url": "https://gamemath.com/book/graphics.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "3D Modeling - VR & AR Wiki - Virtual Reality & Augmented Reality Wiki",
+      "url": "https://vrarwiki.com/wiki/3D_Modeling",
+      "kind": "community",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "[2101.05356] Practical Face Reconstruction via Differentiable Ray Tracing",
+      "url": "https://ar5iv.arxiv.org/html/2101.05356",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

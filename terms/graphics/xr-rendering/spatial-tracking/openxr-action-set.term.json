@@ -1,0 +1,31 @@
+{
+  "term": "OpenXR action set",
+  "aka": ["action set"],
+  "meaning": "A named group of things the player can do, such as everything for driving or everything for menus, which the headset program switches on or off as a whole.",
+  "definition": "OpenXR grouping of input and haptic actions that an application activates together for one context.",
+  "phrases": [
+    "switch VR controls when the player gets into a car",
+    "group headset controls for menu and for gameplay",
+    "same trigger should shoot in play but click in menus",
+    "thumbstick should steer the ship now and scroll the list later, how to group that",
+    "steam input changes the whole controller layout when i open the map, same for vr",
+    "i turned on the swimming bundle and turned off the walking bundle, now the buttons work",
+    "bundle of inputs, on off together",
+    "organist pulls one stop and all keys do another job, for vr buttons"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "The OpenXR Specification",
+      "url": "https://registry.khronos.org/OpenXR/specs/1.1/html/xrspec.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "docs.godotengine.org",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/xr/xr_action_map.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

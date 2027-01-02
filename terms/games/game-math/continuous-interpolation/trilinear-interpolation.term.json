@@ -13,14 +13,7 @@
     "blend eight corner values 3d grid",
     "thermometers in all eight corners of the greenhouse, how warm is it at my tomatoes"
   ],
-  "examples": [
-    {
-      "work": "DaVinci Resolve",
-      "kind": "software",
-      "year": null,
-      "how": "It can use this method to read 3D color tables."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Trilinear interpolation",

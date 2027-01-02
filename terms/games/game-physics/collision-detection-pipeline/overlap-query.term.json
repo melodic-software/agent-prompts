@@ -13,26 +13,7 @@
     "what is in this zone now",
     "like dropping a hula hoop on the lawn and counting the ants in it"
   ],
-  "examples": [
-    {
-      "work": "Box2D",
-      "kind": "software",
-      "year": null,
-      "how": "The world can be asked for shapes in an area."
-    },
-    {
-      "work": "PhysX",
-      "kind": "software",
-      "year": null,
-      "how": "Offers this beside raycasts and sweeps."
-    },
-    {
-      "work": "Unity",
-      "kind": "software",
-      "year": null,
-      "how": "Functions return all colliders in a sphere, box or capsule."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Box2D documentation: Simulation",

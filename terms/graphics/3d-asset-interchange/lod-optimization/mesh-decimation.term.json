@@ -15,22 +15,10 @@
   ],
   "examples": [
     {
-      "work": "Blender",
-      "kind": "software",
-      "year": null,
-      "how": "Has a modifier that lowers the face count by a chosen ratio."
-    },
-    {
       "work": "MeshLab",
       "kind": "software",
       "year": null,
       "how": "Widely used to lighten scanned models."
-    },
-    {
-      "work": "ZBrush",
-      "kind": "software",
-      "year": null,
-      "how": "Includes a plugin that lightens heavy sculpts before export."
     }
   ],
   "sources": [

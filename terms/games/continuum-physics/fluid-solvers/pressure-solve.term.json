@@ -1,0 +1,31 @@
+{
+  "term": "Pressure solve",
+  "aka": ["pressure Poisson solve"],
+  "meaning": "The slow number-crunching part of each simulated water or smoke frame, where the computer repeats its guesses until every cell's inner push agrees with its neighbors.",
+  "definition": "Iterative computation of the pressure in every grid cell from the pressure Poisson equation.",
+  "phrases": [
+    "which part of my smoke simulation eats most of the frame time",
+    "how many iterations until the water stops looking squishy",
+    "profiler shows one fluid step taking longer than all the others",
+    "everything takes 2 ms, this one loop with 80 passes takes 15",
+    "the 20 rounds per frame in that webgl ink toy, what are they for",
+    "numbers in the cells creep until they stop changing, then the picture goes on",
+    "slowest fluid part, many iterations",
+    "bookkeeper going over the columns until they all agree, that holds up my water"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "sidefx.com",
+      "url": "https://www.sidefx.com/docs/houdini/nodes/dop/flipsolver.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "GPU Gems 3, Chapter 30: Real-Time Simulation and Rendering of 3D Fluids",
+      "url": "https://developer.nvidia.com/gpugems/gpugems3/part-v-physics-simulation/chapter-30-real-time-simulation-and-rendering-3d-fluids",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

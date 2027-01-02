@@ -13,14 +13,7 @@
     "clip only unprintables, paper as white",
     "hairdresser, trim only the ends that stick out, leave the rest, for photo printing"
   ],
-  "examples": [
-    {
-      "work": "Adobe Photoshop",
-      "kind": "software",
-      "year": null,
-      "how": "Offered as a choice when converting or printing an image."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "CSS Color Module Level 4",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Rendering intent (Wikipedia)",
+      "title": "Relative colorimetric",
       "url": "https://en.wikipedia.org/wiki/Relative_colorimetric",
       "kind": "reference",
       "checked": "2027-01-01"

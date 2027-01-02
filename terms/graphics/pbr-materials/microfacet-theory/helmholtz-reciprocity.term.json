@@ -13,17 +13,10 @@
     "reverse the ray, equal result",
     "a good sending path in radio is a good receiving path, same for light"
   ],
-  "examples": [
-    {
-      "work": "Physically Based Rendering: From Theory to Implementation",
-      "kind": "book",
-      "year": 2004,
-      "how": "The textbook names it as a property of physically based reflection."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "Helmholtz reciprocity (Wikipedia)",
+      "title": "Helmholtz reciprocity",
       "url": "https://en.wikipedia.org/wiki/Helmholtz_reciprocity",
       "kind": "reference",
       "checked": "2027-01-01"

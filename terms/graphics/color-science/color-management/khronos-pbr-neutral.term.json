@@ -13,20 +13,7 @@
     "true product colors, web 3d viewer",
     "furniture seller, the computer chair must be the same blue as the one in my store"
   ],
-  "examples": [
-    {
-      "work": "model-viewer",
-      "kind": "software",
-      "year": null,
-      "how": "Uses it to show products in web pages."
-    },
-    {
-      "work": "three.js",
-      "kind": "software",
-      "year": null,
-      "how": "Offers it as the neutral tone mapping option."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "docs.blender.org",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "glTF",
+      "title": "GlTF",
       "url": "https://en.wikipedia.org/wiki/GlTF",
       "kind": "reference",
       "checked": "2027-01-01"

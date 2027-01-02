@@ -13,14 +13,7 @@
     "glass rainbow splitting strength value",
     "i sell jewelry, which figure tells me how much colorful fire a stone has"
   ],
-  "examples": [
-    {
-      "work": "Eyeglass lenses",
-      "kind": "device",
-      "year": null,
-      "how": "Lens materials are compared by it; low values can show color fringes."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "OpenPBR Surface specification",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Abbe number (Wikipedia)",
+      "title": "Abbe number",
       "url": "https://en.wikipedia.org/wiki/Abbe_number",
       "kind": "reference",
       "checked": "2027-01-01"

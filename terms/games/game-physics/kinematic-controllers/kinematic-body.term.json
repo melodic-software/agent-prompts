@@ -13,26 +13,7 @@
     "scripted mover pushes, never pushed",
     "like an escalator: it takes people along and nobody can hold it up"
   ],
-  "examples": [
-    {
-      "work": "Box2D",
-      "kind": "software",
-      "year": null,
-      "how": "One of its three body types."
-    },
-    {
-      "work": "PhysX",
-      "kind": "software",
-      "year": null,
-      "how": "Actors can be flagged this way and moved by targets."
-    },
-    {
-      "work": "Unity",
-      "kind": "software",
-      "year": null,
-      "how": "A rigid body can be switched to this mode."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Box2D documentation: Simulation",

@@ -13,20 +13,7 @@
     "model from recorded input and output",
     "mechanic here, i bounce the car and know its shock absorber, can software do that"
   ],
-  "examples": [
-    {
-      "work": "System Identification: Theory for the User",
-      "kind": "book",
-      "year": 1987,
-      "how": "Lennart Ljung's standard textbook on the subject."
-    },
-    {
-      "work": "System Identification Toolbox",
-      "kind": "software",
-      "year": null,
-      "how": "Builds models of dynamic systems from measured data in MATLAB."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "MuJoCo documentation: Computation",

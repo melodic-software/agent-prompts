@@ -13,14 +13,7 @@
     "image difference score zero identical",
     "golf scoring for photo copies, lower is better and it looks at shapes, not dots"
   ],
-  "examples": [
-    {
-      "work": "dssim",
-      "kind": "software",
-      "year": null,
-      "how": "Kornel Lesiński's command-line tool compares images and prints the distance."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "WaterSplatting: Fast Underwater 3D Scene Reconstruction Using Gaussian Splatting",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "en.wikipedia.org",
+      "title": "Structural similarity",
       "url": "https://en.wikipedia.org/wiki/Structural_similarity",
       "kind": "reference",
       "checked": "2027-01-01"

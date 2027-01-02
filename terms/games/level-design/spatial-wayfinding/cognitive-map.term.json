@@ -15,22 +15,10 @@
   ],
   "examples": [
     {
-      "work": "Dark Souls",
-      "kind": "game",
-      "year": 2011,
-      "how": "Without an in-game map, players learn how its linked areas connect."
-    },
-    {
       "work": "The Image of the City",
       "kind": "book",
       "year": 1960,
       "how": "Kevin Lynch studies how residents picture their cities."
-    },
-    {
-      "work": "Cognitive Maps in Rats and Men",
-      "kind": "paper",
-      "year": 1948,
-      "how": "Edward Tolman argues that rats learn the layout of mazes."
     }
   ],
   "sources": [
@@ -41,13 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "par.nsf.gov",
-      "url": "https://par.nsf.gov/servlets/purl/10433847",
-      "kind": "academic",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "Wikipedia: Cognitive map",
+      "title": "Cognitive map",
       "url": "https://en.wikipedia.org/wiki/Cognitive_map",
       "kind": "reference",
       "checked": "2027-01-01"

@@ -13,20 +13,7 @@
     "speed with direction without rotation",
     "pilot: ground speed plus heading in one arrow, what do programmers say"
   ],
-  "examples": [
-    {
-      "work": "Box2D",
-      "kind": "software",
-      "year": null,
-      "how": "Each moving body has this value, which code can read and set."
-    },
-    {
-      "work": "Godot",
-      "kind": "software",
-      "year": null,
-      "how": "Rigid bodies expose it as a property."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Box2D documentation: Simulation",

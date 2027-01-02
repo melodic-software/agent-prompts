@@ -19,25 +19,25 @@
       "kind": "game",
       "year": 2022,
       "how": "Critics objected that paid upgrades make characters stronger against other players."
-    },
-    {
-      "work": "Star Wars Battlefront II",
-      "kind": "game",
-      "year": 2017,
-      "how": "Random crates with power upgrades caused an outcry around launch."
     }
   ],
   "sources": [
     {
-      "title": "Pay to win - Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Pay-to-win",
-      "kind": "reference",
+      "title": "How to design a game economy that supports IAP, hybrid, and D2C transactions",
+      "url": "https://unity.com/en/resources/game-economy-design-guide",
+      "kind": "official",
       "checked": "2027-01-01"
     },
     {
-      "title": "dev.to",
-      "url": "https://dev.to/hiroshi_takamura_c851fe71/how-to-design-a-game-economy-sources-sinks-loops-and-balance-j05",
-      "kind": "community",
+      "title": "pmc.ncbi.nlm.nih.gov",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9872537",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Pay-to-win",
+      "url": "https://en.wikipedia.org/wiki/Pay-to-win",
+      "kind": "reference",
       "checked": "2027-01-01"
     }
   ],

@@ -13,20 +13,7 @@
     "clean up binary mask tools",
     "trimming or growing a hedge, but on white blobs, what is the general word"
   ],
-  "examples": [
-    {
-      "work": "ImageJ",
-      "kind": "software",
-      "year": null,
-      "how": "Cleans and separates shapes in scientific images."
-    },
-    {
-      "work": "OpenCV",
-      "kind": "software",
-      "year": null,
-      "how": "Provides functions that grow, shrink and clean shapes."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "OpenCV: Morphological Transformations",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "1-bit art (Wikipedia)",
+      "title": "1 bit art",
       "url": "https://en.wikipedia.org/wiki/1_bit_art",
       "kind": "reference",
       "checked": "2027-01-01"

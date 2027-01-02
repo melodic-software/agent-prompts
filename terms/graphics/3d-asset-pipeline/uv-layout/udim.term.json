@@ -1,0 +1,25 @@
+{
+  "term": "UDIM",
+  "aka": [],
+  "meaning": "One film creature needs more image detail than a single picture can hold. I want to spread its skin over several numbered picture squares in a grid.",
+  "definition": "UV tiling convention spreading a model's texture over numbered image tiles, starting at 1001.",
+  "phrases": [
+    "one picture is too small for all the skin of my creature",
+    "image files of one model numbered 1001, 1002, 1003",
+    "how do film monsters stay sharp when the camera is very close",
+    "even the biggest picture size is blurry on my dragon's face in close-up",
+    "mari opens the character with a whole grid of pictures instead of one",
+    "my model came with twelve skin files with four-digit numbers, one just for the head",
+    "several numbered picture tiles one model",
+    "quilt with numbered patches, and each patch is a bit of the monster's skin"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Blender Manual: UDIMs",
+      "url": "https://docs.blender.org/manual/en/latest/modeling/meshes/uv/workflows/udims.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

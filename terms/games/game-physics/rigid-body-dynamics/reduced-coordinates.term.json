@@ -13,20 +13,7 @@
     "one number per joint freedom",
     "clock maker: two hand angles say everything, no need to list each gear's place"
   ],
-  "examples": [
-    {
-      "work": "MuJoCo",
-      "kind": "software",
-      "year": null,
-      "how": "Simulates robots and bodies in joint coordinates."
-    },
-    {
-      "work": "PhysX",
-      "kind": "software",
-      "year": null,
-      "how": "Its articulations for robots use this description."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "PhysX: Articulations",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Generalized coordinates (Wikipedia)",
+      "title": "Generalized coordinates",
       "url": "https://en.wikipedia.org/wiki/Generalized_coordinates",
       "kind": "reference",
       "checked": "2027-01-01"

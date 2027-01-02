@@ -13,20 +13,7 @@
     "fill shader value at pipeline creation",
     "pre-printed form with two gaps that the office fills in before copying it"
   ],
-  "examples": [
-    {
-      "work": "Vulkan",
-      "kind": "standard",
-      "year": 2016,
-      "how": "Lets applications set shader constants when they create a pipeline."
-    },
-    {
-      "work": "Metal",
-      "kind": "software",
-      "year": null,
-      "how": "Offers this under the name function constants."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "WebGPU Shading Language",

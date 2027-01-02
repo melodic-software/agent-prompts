@@ -13,14 +13,7 @@
     "rounded min of two numbers formula",
     "always charge the cheaper of two prices, but without a sudden bend where they swap"
   ],
-  "examples": [
-    {
-      "work": "Shadertoy",
-      "kind": "website",
-      "year": null,
-      "how": "Many shaders there blend shapes described by distances with this function."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Smooth maximum",

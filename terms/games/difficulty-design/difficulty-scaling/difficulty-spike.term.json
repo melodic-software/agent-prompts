@@ -13,23 +13,10 @@
     "suddenly too hard, players quit there",
     "staircase where one step is suddenly a meter high, what's that in a game"
   ],
-  "examples": [
-    {
-      "work": "Candy Crush Saga",
-      "kind": "game",
-      "year": 2012,
-      "how": "Some levels are far tougher than their neighbors and hold players up."
-    },
-    {
-      "work": "Ninja Gaiden",
-      "kind": "game",
-      "year": 1988,
-      "how": "The last stages are notorious for becoming drastically tougher."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "unity.com",
+      "title": "How to design a game economy that supports IAP, hybrid, and D2C transactions",
       "url": "https://unity.com/en/resources/game-economy-design-guide",
       "kind": "official",
       "checked": "2027-01-01"

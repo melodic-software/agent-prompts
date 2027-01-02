@@ -13,14 +13,7 @@
     "parent and child body parts",
     "crane operator swings the big arm and the hook comes too, how to link that in a figure"
   ],
-  "examples": [
-    {
-      "work": "Blender",
-      "kind": "software",
-      "year": null,
-      "how": "Bones can be parented, so that moving one carries those below."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "UsdSkel Schemas In-Depth",

@@ -13,14 +13,7 @@
     "physical key place number, not letter",
     "like a seat number in the theatre: it stays, whoever sits there, for keys"
   ],
-  "examples": [
-    {
-      "work": "Simple DirectMedia Layer",
-      "kind": "software",
-      "year": null,
-      "how": "Reports key position and key meaning as two separate values."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Keyboard Input Overview - Microsoft Learn",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Scancode - Wikipedia",
+      "title": "Scancode",
       "url": "https://en.wikipedia.org/wiki/Scancode",
       "kind": "reference",
       "checked": "2027-01-01"

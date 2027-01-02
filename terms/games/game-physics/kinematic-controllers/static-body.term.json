@@ -13,20 +13,7 @@
     "immovable scenery type in physics",
     "like a table bolted down in a prison, people knock into it and it stays"
   ],
-  "examples": [
-    {
-      "work": "Angry Birds",
-      "kind": "game",
-      "year": 2009,
-      "how": "The ground stays fixed while birds, blocks and pigs tumble on it."
-    },
-    {
-      "work": "Box2D",
-      "kind": "software",
-      "year": null,
-      "how": "One of the three body types that a developer can choose."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Box2D documentation: Simulation",

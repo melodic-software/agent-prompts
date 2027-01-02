@@ -1,0 +1,25 @@
+{
+  "term": "Animation state machine",
+  "aka": [],
+  "meaning": "A chart of boxes such as standing, running and jumping, with arrows for the allowed changes, decides which movement a game figure plays now.",
+  "definition": "State machine whose states play animation and whose transitions fire on parameter conditions.",
+  "phrases": [
+    "boxes and arrows that decide when a character runs, jumps or stands",
+    "my character plays the run while in the air, how to organize this",
+    "diagram window in a game engine with idle, walk and jump boxes",
+    "my code has fifty ifs to choose between standing, falling and swimming moves",
+    "unity window with one orange box, gray boxes and arrows in between",
+    "he stands, i press jump, the arrow lights up and he changes to the next box",
+    "flowchart for character moves",
+    "subway map of moves, you can only change lines at certain stations"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Animation State Machines, Unity Manual",
+      "url": "https://docs.unity3d.com/Manual/AnimationStateMachines.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

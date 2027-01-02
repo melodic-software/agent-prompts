@@ -13,23 +13,10 @@
     "constant speed rotation between two poses",
     "ant walks on the skin of an orange, dot to dot, never hurrying"
   ],
-  "examples": [
-    {
-      "work": "Animating Rotation with Quaternion Curves",
-      "kind": "paper",
-      "year": 1985,
-      "how": "Ken Shoemake introduced the method to computer animation."
-    },
-    {
-      "work": "Unity",
-      "kind": "software",
-      "year": null,
-      "how": "It is a built-in function for blending rotations and directions."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "Slerp, Wikipedia",
+      "title": "Slerp",
       "url": "https://en.wikipedia.org/wiki/Slerp",
       "kind": "reference",
       "checked": "2027-01-01"

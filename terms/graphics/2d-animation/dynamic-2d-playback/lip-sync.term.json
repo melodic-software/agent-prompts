@@ -1,0 +1,50 @@
+{
+  "term": "Lip sync",
+  "aka": ["lip synchronization"],
+  "meaning": "The mouth of a cartoon or game character moves so that it fits the words that we hear.",
+  "definition": "Synchronization of mouth movements with recorded speech or song.",
+  "phrases": [
+    "the mouth of my character does not fit the words",
+    "make a drawn face talk along with a voice recording",
+    "characters in Cyberpunk 2077 move their mouths properly in several languages",
+    "i recorded my grandma's voice and the cartoon granny should say it",
+    "people in half-life 2 really move their lips to what they say",
+    "he is done speaking but his jaw is still going",
+    "cartoon mouth matches voice",
+    "i am a ventriloquist, how does a drawn dummy open its trap at the right moment"
+  ],
+  "examples": [
+    {
+      "work": "Cyberpunk 2077",
+      "kind": "game",
+      "year": 2020,
+      "how": "Mouth movement was generated to suit several spoken languages."
+    },
+    {
+      "work": "Chicken Run",
+      "kind": "film",
+      "year": 2000,
+      "how": "Puppets speak through exchangeable mouth shapes."
+    },
+    {
+      "work": "Adobe Character Animator",
+      "kind": "software",
+      "year": null,
+      "how": "It moves a drawn mouth from microphone sound."
+    }
+  ],
+  "sources": [
+    {
+      "title": "layer.ai",
+      "url": "https://layer.ai/use-cases/environment-art",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Lip sync",
+      "url": "https://en.wikipedia.org/wiki/Lip_sync",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

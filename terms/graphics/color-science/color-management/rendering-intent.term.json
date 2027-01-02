@@ -13,20 +13,7 @@
     "printing conversion priority, four kinds",
     "poem translator, keep the words, the rhyme or the punch, same question with printed colors"
   ],
-  "examples": [
-    {
-      "work": "PDF (ISO 32000-1)",
-      "kind": "standard",
-      "year": 2008,
-      "how": "Lets a document state it for its graphics."
-    },
-    {
-      "work": "Adobe Photoshop",
-      "kind": "software",
-      "year": null,
-      "how": "Asks for it when converting to a profile or printing."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "CSS Color Module Level 4",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Rendering intent (Wikipedia)",
+      "title": "Rendering intent",
       "url": "https://en.wikipedia.org/wiki/Rendering_intent",
       "kind": "reference",
       "checked": "2027-01-01"

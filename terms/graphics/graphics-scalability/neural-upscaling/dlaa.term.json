@@ -1,0 +1,44 @@
+{
+  "term": "DLAA",
+  "aka": ["deep learning anti-aliasing"],
+  "meaning": "NVIDIA's trained software smooths jagged, flickering edges while the game still draws every pixel at full size, so it improves the picture rather than the speed.",
+  "definition": "NVIDIA's neural network anti-aliasing applied at native resolution, without upscaling.",
+  "phrases": [
+    "smooth edges with AI without lowering the resolution",
+    "I have power to spare and want cleaner edges, not more speed",
+    "Baldur's Gate 3 NVIDIA option for best edges at full resolution",
+    "my rtx card is bored in this old game, use it to calm down fences",
+    "The Elder Scrolls Online was the first game with this NVIDIA option for cleaner edges",
+    "it sits beside dlss in the menu, but my fps go down instead of up",
+    "nvidia ai edges full size picture",
+    "the dls thing but without the shrinking, it only irons out the crinkly edges"
+  ],
+  "examples": [
+    {
+      "work": "Cyberpunk 2077",
+      "kind": "game",
+      "year": 2020,
+      "how": "The PC version offers it for suitable NVIDIA cards."
+    },
+    {
+      "work": "The Elder Scrolls Online",
+      "kind": "game",
+      "year": 2014,
+      "how": "It was the first game announced with this technique."
+    }
+  ],
+  "sources": [
+    {
+      "title": "developer.unigine.com",
+      "url": "https://developer.unigine.com/docs/latest/editor2/settings/render_settings/upscalers/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Deep Learning Anti-Aliasing",
+      "url": "https://en.wikipedia.org/wiki/Deep_Learning_Anti-Aliasing",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

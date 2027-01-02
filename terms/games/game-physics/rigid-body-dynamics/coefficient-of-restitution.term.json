@@ -13,20 +13,7 @@
     "speed after versus before impact",
     "court builder asking how lively a tennis ball comes off the ground, as a decimal"
   ],
-  "examples": [
-    {
-      "work": "Peggle",
-      "kind": "game",
-      "year": 2007,
-      "how": "A lively ball springs from peg to peg."
-    },
-    {
-      "work": "Pinball",
-      "kind": "device",
-      "year": null,
-      "how": "The steel ball springs back from rubber rings and posts."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "PhysX: Rigid Body Dynamics",

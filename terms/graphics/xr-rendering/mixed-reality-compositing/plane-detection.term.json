@@ -13,26 +13,7 @@
     "find even spot through camera",
     "mason with a spirit level asks if a phone can spot an even surface"
   ],
-  "examples": [
-    {
-      "work": "Angry Birds AR: Isle of Pigs",
-      "kind": "game",
-      "year": 2019,
-      "how": "Places its towers on a real floor or table."
-    },
-    {
-      "work": "Minecraft Earth",
-      "kind": "game",
-      "year": 2019,
-      "how": "Players set small block worlds down on real surfaces."
-    },
-    {
-      "work": "IKEA Place",
-      "kind": "software",
-      "year": null,
-      "how": "Finds the floor so that virtual furniture can stand on it."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Plane detection - AR Foundation",

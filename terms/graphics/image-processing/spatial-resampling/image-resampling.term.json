@@ -13,20 +13,7 @@
     "recalculate pixels for new size",
     "copying a knitting chart onto paper with other boxes, which color goes in which box"
   ],
-  "examples": [
-    {
-      "work": "Adobe Photoshop",
-      "kind": "software",
-      "year": null,
-      "how": "The Image Size dialog offers several resample methods."
-    },
-    {
-      "work": "GIMP",
-      "kind": "software",
-      "year": null,
-      "how": "Scaling an image offers a choice of interpolation methods."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Image forgery detection: a survey, Hany Farid",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Image scaling - Wikipedia",
+      "title": "Image resampling",
       "url": "https://en.wikipedia.org/wiki/Image_resampling",
       "kind": "reference",
       "checked": "2027-01-01"

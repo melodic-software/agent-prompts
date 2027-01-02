@@ -13,20 +13,7 @@
     "vulkan resources bundle slots material",
     "like a packed tool tray: the nurse hands over one tray, not each instrument"
   ],
-  "examples": [
-    {
-      "work": "Vulkan",
-      "kind": "standard",
-      "year": 2016,
-      "how": "Shaders reach their resources by set and binding number."
-    },
-    {
-      "work": "WebGPU",
-      "kind": "software",
-      "year": null,
-      "how": "The same idea is called a bind group."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Vulkan Specification: Resource Descriptors",
@@ -37,12 +24,6 @@
     {
       "title": "WebGPU",
       "url": "https://www.w3.org/TR/webgpu/",
-      "kind": "official",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "The OpenGL Shading Language 4.60 Specification",
-      "url": "https://registry.khronos.org/OpenGL/specs/gl/GLSLangSpec.4.60.html",
       "kind": "official",
       "checked": "2027-01-01"
     }

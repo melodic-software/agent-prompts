@@ -13,14 +13,7 @@
     "lamp output by wavelength chart",
     "aquarium keeper, how much blue and red does this tube really give my corals"
   ],
-  "examples": [
-    {
-      "work": "Physically Based Rendering",
-      "kind": "book",
-      "year": 2004,
-      "how": "Textbook that represents light in rendering with such distributions."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Physically Based Rendering: Radiometry",
@@ -29,14 +22,8 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Spectral power distribution (Wikipedia)",
+      "title": "Spectral power distribution",
       "url": "https://en.wikipedia.org/wiki/Spectral_power_distribution",
-      "kind": "reference",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "wikipedia.com",
-      "url": "https://Wikipedia.com/wiki/White",
       "kind": "reference",
       "checked": "2027-01-01"
     }

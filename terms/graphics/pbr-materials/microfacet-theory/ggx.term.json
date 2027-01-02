@@ -13,26 +13,7 @@
     "highlight with misty halo formula",
     "three letters, something like xxg or gxg, for the haze around a bright spot"
   ],
-  "examples": [
-    {
-      "work": "Real Shading in Unreal Engine 4",
-      "kind": "paper",
-      "year": 2013,
-      "how": "The engine chose this formula for its highlights."
-    },
-    {
-      "work": "Physically-Based Shading at Disney",
-      "kind": "paper",
-      "year": 2012,
-      "how": "Uses a generalized form of the distribution for its principled model."
-    },
-    {
-      "work": "Microfacet Models for Refraction through Rough Surfaces",
-      "kind": "paper",
-      "year": 2007,
-      "how": "The paper that introduced the name."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Physically Based Rendering in Filament",

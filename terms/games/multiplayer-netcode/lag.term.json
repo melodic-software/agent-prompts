@@ -1,0 +1,43 @@
+{
+  "term": "Lag",
+  "aka": ["network lag"],
+  "meaning": "You press a button in an online match and the result comes late; others jump around or hit you after you took cover.",
+  "definition": "Noticeable delay between action and response in an online game, caused mainly by network latency.",
+  "phrases": [
+    "online game reacts late to my buttons",
+    "other players jump around because of my connection",
+    "shot behind a wall because my internet is slow",
+    "my shots land seconds late and it's costing me matches",
+    "characters rubberbanding around in an online race when the wifi is bad",
+    "everyone freezes, then zooms forward, and suddenly i'm dead",
+    "online delay slow connection response",
+    "the internet is sleepy so my guy moves after i tell him"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/pdf/2311.16645.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What Is Latency? Causes and How to Reduce It",
+      "url": "https://unity.com/glossary/latency",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What Every Programmer Needs To Know About Game Networking | Gaffer On Games",
+      "url": "https://gafferongames.com/post/what_every_programmer_needs_to_know_about_game_networking/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "people.cs.umass.edu",
+      "url": "https://people.cs.umass.edu/~silee/pub/C4.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

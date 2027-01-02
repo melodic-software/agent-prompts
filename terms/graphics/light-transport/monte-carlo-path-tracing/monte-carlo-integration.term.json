@@ -13,20 +13,7 @@
     "random spots average area estimate",
     "pollsters ask a few random people and guess the country, can i do that with curves"
   ],
-  "examples": [
-    {
-      "work": "Physically Based Rendering",
-      "kind": "book",
-      "year": 2004,
-      "how": "The textbook builds its light calculations on this method."
-    },
-    {
-      "work": "The Rendering Equation",
-      "kind": "paper",
-      "year": 1986,
-      "how": "Kajiya solves light transport with random sampling."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Monte Carlo Integration - Physically Based Rendering, 4th edition",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Monte Carlo integration - Wikipedia",
+      "title": "Monte Carlo integration",
       "url": "https://en.wikipedia.org/wiki/Monte_Carlo_integration",
       "kind": "reference",
       "checked": "2027-01-01"

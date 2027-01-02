@@ -13,29 +13,10 @@
     "legacy opengl built in lighting fog",
     "like a washing machine with five preset programs and no way to write your own"
   ],
-  "examples": [
-    {
-      "work": "Quake III Arena",
-      "kind": "game",
-      "year": 1999,
-      "how": "Layers textures and light maps with built-in hardware blending."
-    },
-    {
-      "work": "GLQuake",
-      "kind": "game",
-      "year": 1997,
-      "how": "Runs Quake on early 3D cards with smoothed textures."
-    },
-    {
-      "work": "3dfx Voodoo",
-      "kind": "device",
-      "year": null,
-      "how": "Early 3D cards with built-in texturing, blending and fog."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "Wikipedia: Fixed-function pipeline",
+      "title": "Fixed-function pipeline",
       "url": "https://en.wikipedia.org/wiki/Fixed-function_pipeline",
       "kind": "reference",
       "checked": "2027-01-01"

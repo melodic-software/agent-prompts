@@ -13,20 +13,7 @@
     "image marking bare iron parts",
     "i deal in scrap, color white what i could melt down, black the rest"
   ],
-  "examples": [
-    {
-      "work": "Adobe Substance 3D Painter",
-      "kind": "software",
-      "year": null,
-      "how": "Exports this image together with color and roughness."
-    },
-    {
-      "work": "Unity",
-      "kind": "software",
-      "year": null,
-      "how": "Its standard materials accept such an image."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Unity Manual: Metallic mode",

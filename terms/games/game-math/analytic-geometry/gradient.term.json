@@ -1,0 +1,31 @@
+{
+  "term": "Gradient",
+  "aka": ["Gradient vector"],
+  "meaning": "The arrow at each spot that points in the direction of steepest climb and is longer where the climb is steeper.",
+  "definition": "Vector of partial derivatives, pointing in the direction of steepest increase with magnitude equal to that rate.",
+  "phrases": [
+    "which direction goes uphill fastest from this spot",
+    "make enemies walk toward higher values on a map of numbers",
+    "find the steepest direction on a height map",
+    "my water should run off the terrain, which way is steepest at each tile",
+    "like on a hiking map, straight across the height lines is the hardest way up",
+    "i stand on the slope and turn until the climb is hardest",
+    "uphill arrow on height map",
+    "blind goat wants to the top quickly, which way must it step now"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Gradient",
+      "url": "https://en.wikipedia.org/wiki/Gradient",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "pcgbook.com",
+      "url": "https://www.pcgbook.com/chapter04.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

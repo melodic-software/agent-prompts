@@ -13,14 +13,7 @@
     "swap impossible colors for nearest possible",
     "the translator has no word for it and takes the closest one, but with colors"
   ],
-  "examples": [
-    {
-      "work": "Adobe Photoshop",
-      "kind": "software",
-      "year": null,
-      "how": "Replaces colors that the printer cannot show when it converts a picture."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "CSS Color Module Level 4",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Gamut",
+      "title": "Gamut mapping",
       "url": "https://en.wikipedia.org/wiki/Gamut_mapping",
       "kind": "reference",
       "checked": "2027-01-01"

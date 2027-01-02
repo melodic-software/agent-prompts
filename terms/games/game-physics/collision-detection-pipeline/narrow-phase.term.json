@@ -13,20 +13,7 @@
     "precise second stage touching test",
     "triage nurse picks a few, then the doctor looks closely, what is the second part in games"
   ],
-  "examples": [
-    {
-      "work": "Real-Time Collision Detection",
-      "kind": "book",
-      "year": 2004,
-      "how": "Treats the exact stage and its shape tests at length."
-    },
-    {
-      "work": "Bullet",
-      "kind": "software",
-      "year": null,
-      "how": "Its collision pipeline has separate rough and exact stages."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Simulation Islands (Box2D blog)",
@@ -41,7 +28,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Collision detection (Wikipedia)",
+      "title": "Collision detection",
       "url": "https://en.wikipedia.org/wiki/Collision_detection",
       "kind": "reference",
       "checked": "2027-01-01"

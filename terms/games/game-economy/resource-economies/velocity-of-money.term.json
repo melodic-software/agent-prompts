@@ -13,29 +13,16 @@
     "how fast cash changes hands",
     "how many people hold one banknote before it ends up under a mattress?"
   ],
-  "examples": [
-    {
-      "work": "EVE Online",
-      "kind": "game",
-      "year": 2003,
-      "how": "Its published economic reports track how quickly the currency circulates."
-    },
-    {
-      "work": "The Purchasing Power of Money",
-      "kind": "book",
-      "year": 1911,
-      "how": "Irving Fisher ties prices to money and how fast it circulates."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "unity.com",
+      "title": "How to design a game economy that supports IAP, hybrid, and D2C transactions",
       "url": "https://unity.com/en/resources/game-economy-design-guide",
       "kind": "official",
       "checked": "2027-01-01"
     },
     {
-      "title": "Velocity of money, Wikipedia",
+      "title": "Velocity of money",
       "url": "https://en.wikipedia.org/wiki/Velocity_of_money",
       "kind": "reference",
       "checked": "2027-01-01"

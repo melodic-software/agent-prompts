@@ -13,20 +13,7 @@
     "one random dot per cell",
     "one raisin somewhere in every slice, never three in one and none in the next"
   ],
-  "examples": [
-    {
-      "work": "Physically Based Rendering",
-      "kind": "book",
-      "year": 2004,
-      "how": "The textbook explains it and supplies code for it."
-    },
-    {
-      "work": "Stochastic Sampling in Computer Graphics",
-      "kind": "paper",
-      "year": 1986,
-      "how": "Robert Cook describes jittered samples for rendering."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Improving Efficiency, Physically Based Rendering",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Path tracing - Wikipedia",
+      "title": "Path tracing",
       "url": "https://en.wikipedia.org/wiki/Path_tracing",
       "kind": "reference",
       "checked": "2027-01-01"

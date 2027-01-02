@@ -1,0 +1,44 @@
+{
+  "term": "Distance fog",
+  "aka": ["Depth fog"],
+  "meaning": "In a game, things farther from you fade more and more into one plain color, so you cannot see where the world stops being drawn.",
+  "definition": "Fog that blends objects toward a fog color as their distance from the camera increases.",
+  "phrases": [
+    "far buildings in old games vanish into a gray haze",
+    "hide objects suddenly popping up at the edge of the view",
+    "everything beyond a few meters is white in Silent Hill",
+    "my engine draws only 300 meters, how can i cover up the edge of the world",
+    "you could barely see twenty steps ahead in turok on the nintendo 64",
+    "trees ahead get paler and paler until they are just sky color",
+    "far things fade into gray",
+    "the game forgot to paint the background and poured milk over it"
+  ],
+  "examples": [
+    {
+      "work": "Silent Hill",
+      "kind": "game",
+      "year": 1999,
+      "how": "Dense fog hides the short view distance and builds dread."
+    },
+    {
+      "work": "Turok: Dinosaur Hunter",
+      "kind": "game",
+      "year": 1997,
+      "how": "The jungle disappears into fog a short way ahead."
+    }
+  ],
+  "sources": [
+    {
+      "title": "docs.godotengine.org",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/3d/environment_and_post_processing.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Distance fog",
+      "url": "https://en.wikipedia.org/wiki/Distance_fog",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

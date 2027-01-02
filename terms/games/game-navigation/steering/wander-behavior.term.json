@@ -13,14 +13,7 @@
     "aimless idle walking gentle turns",
     "grandpa strolls through the garden after lunch, no plan, no hurry"
   ],
-  "examples": [
-    {
-      "work": "Steering Behaviors For Autonomous Characters",
-      "kind": "paper",
-      "year": 1999,
-      "how": "Describes it with a random target on a circle ahead."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Glue Constraint Relationship, Houdini documentation",
@@ -31,7 +24,7 @@
     {
       "title": "Steering Behaviors For Autonomous Characters (Craig Reynolds)",
       "url": "https://www.red3d.com/cwr/steer/gdc99/",
-      "kind": "trade",
+      "kind": "academic",
       "checked": "2027-01-01"
     }
   ]

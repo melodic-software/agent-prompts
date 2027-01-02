@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "RFC 8900",
-      "kind": "standard",
-      "year": 2020,
-      "how": "Explains why splitting packets on the internet is fragile."
-    },
-    {
       "work": "RFC 791",
       "kind": "standard",
       "year": 1981,

@@ -1,0 +1,38 @@
+{
+  "term": "Assist mode",
+  "aka": ["Assist options", "Assist settings"],
+  "meaning": "You switch on a gentler way to play that bends the rules in your favor, such as slower action, extra jumps or never dying, and still see the whole story.",
+  "definition": "Optional difficulty setting that relaxes game rules, such as slower speed or invincibility, to aid completion.",
+  "phrases": [
+    "platformer too hard, want to turn off dying",
+    "let my kid finish the game with extra help switched on",
+    "Celeste menu with infinite stamina and slower play",
+    "i only want the story, my reflexes are gone, make me unbeatable",
+    "mario odyssey for my little one with arrows on the ground and extra hearts",
+    "i switched it on and now the enemies move in slow motion and i can't lose",
+    "make whole game forgiving, never fail",
+    "training wheels for a jump and run"
+  ],
+  "examples": [
+    {
+      "work": "Celeste",
+      "kind": "game",
+      "year": 2018,
+      "how": "Lets players slow the game, add dashes or become invincible."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Celeste (video game)",
+      "url": "https://en.wikipedia.org/wiki/Celeste_(video_game)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "gameaccessibilityguidelines.com",
+      "url": "https://gameaccessibilityguidelines.com/include-assist-modes-such-as-auto-aim-and-assisted-steering/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

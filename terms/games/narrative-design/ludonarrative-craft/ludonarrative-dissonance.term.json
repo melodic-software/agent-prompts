@@ -15,18 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Uncharted 4: A Thief's End",
-      "kind": "game",
-      "year": 2016,
-      "how": "An achievement for defeating many enemies jokingly bears this name"
-    },
-    {
-      "work": "Tomb Raider",
-      "kind": "game",
-      "year": 1996,
-      "how": "Critics contrasted a shaken young Lara with her many kills"
-    },
-    {
       "work": "BioShock",
       "kind": "game",
       "year": 2007,
@@ -35,16 +23,22 @@
   ],
   "sources": [
     {
-      "title": "Ludonarrative dissonance - Wikipedia",
+      "title": "pressto.amu.edu.pl",
+      "url": "https://pressto.amu.edu.pl/index.php/i/article/download/51255/41537/126923",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Ludonarrative dissonance",
       "url": "https://en.wikipedia.org/wiki/Ludonarrative_dissonance",
       "kind": "reference",
       "checked": "2027-01-01"
     },
     {
-      "title": "wikipedia.com",
-      "url": "https://wikipedia.com/wiki/Gamemode",
-      "kind": "reference",
-      "checked": "2027-01-01"
+      "title": "Opinion: How will Project 2025 impact game developers?",
+      "url": "https://gamedeveloper.com/design/story-design-pt-8",
+      "kind": "trade",
+      "checked": "2027-01-02"
     }
   ]
 }

@@ -1,0 +1,57 @@
+{
+  "term": "Enemy reinforcements",
+  "aka": ["Reinforcements"],
+  "meaning": "In the middle of a fight, fresh opponents arrive to help the ones you are already fighting, for example because a guard called for help.",
+  "definition": "Additional enemies entering an ongoing fight, triggered by alarms, timers or losses.",
+  "phrases": [
+    "more guards keep arriving after someone hits the alarm",
+    "make extra opponents join halfway through a fight",
+    "Metal Gear Solid guards call others when they spot me",
+    "my fights end once the first few are dead, can more come running in",
+    "gta, i fight two cops and soon there are helicopters and more cars",
+    "i almost had them and then a truck pulls up with six more",
+    "more bad guys join mid-fight",
+    "we were winning the snowball fight, then their big brothers came out"
+  ],
+  "examples": [
+    {
+      "work": "Payday 2",
+      "kind": "game",
+      "year": 2013,
+      "how": "Police keep arriving in assaults once the alarm is raised."
+    },
+    {
+      "work": "Metal Gear Solid",
+      "kind": "game",
+      "year": 1998,
+      "how": "Being spotted brings more guards to hunt the player."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Boss (video games)",
+      "url": "https://en.wikipedia.org/wiki/Boss_(video_games)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "gridsagegames.com",
+      "url": "https://www.gridsagegames.com/blog/2021/09/spicing-up-primary-maps-2-area-denial/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Picture of Alexander Brazie",
+      "url": "https://gamedesignskills.com/game-design/encounter-design/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Designing for Destruction - Part 2: Know thy Enemy",
+      "url": "https://www.gamedeveloper.com/design/designing-for-destruction-part-2-know-thy-enemy",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

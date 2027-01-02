@@ -13,14 +13,7 @@
     "keep related data near each other",
     "salt, oil and pan within arm's reach, a cook's rule for data in a computer"
   ],
-  "examples": [
-    {
-      "work": "Game Programming Patterns",
-      "kind": "book",
-      "year": 2014,
-      "how": "Has a chapter on arranging game data for the cache."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Data Locality, Game Programming Patterns",

@@ -1,0 +1,31 @@
+{
+  "term": "Inverse lerp",
+  "aka": ["Inverse linear interpolation"],
+  "meaning": "Finding how far along a value is between a start and an end, as a share from zero to one.",
+  "definition": "Inverse of lerp: the fraction at which a value lies between a start and an end.",
+  "phrases": [
+    "health is 30 between 20 and 60, what fraction is that",
+    "turn a temperature reading into a 0 to 1 slider position",
+    "how full should the experience bar be between two levels",
+    "my battery goes from 3.2 to 4.2 volts, how full is it at 3.9",
+    "youtube's red bar, minute 3 of 12 shown as a quarter",
+    "i take off the start, divide by the whole stretch, and get something under one",
+    "value to percent between two limits",
+    "we drive from km 80 to km 200, now km 110, how much is done, dad"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Ronja's Tutorials: Inverse Lerp and Remap",
+      "url": "https://www.ronja-tutorials.com/post/047-invlerp_remap/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "cyanilux.com",
+      "url": "https://www.cyanilux.com/tutorials/god-rays-shader-breakdown/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

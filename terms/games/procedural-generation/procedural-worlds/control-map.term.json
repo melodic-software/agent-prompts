@@ -13,14 +13,7 @@
     "image channels choose ground materials",
     "color by numbers sheet for the floor, red is grass and blue is rock"
   ],
-  "examples": [
-    {
-      "work": "Terrain3D",
-      "kind": "software",
-      "year": null,
-      "how": "Stores which ground textures each spot of the landscape uses."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Terrain3D: Control map format",

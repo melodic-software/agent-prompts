@@ -13,20 +13,7 @@
     "wobble dies out over time",
     "piano tuner here, felt makes strings go quiet, is there the same for wobbling objects"
   ],
-  "examples": [
-    {
-      "work": "Car shock absorber",
-      "kind": "device",
-      "year": null,
-      "how": "Calms the bouncing of the suspension after a bump."
-    },
-    {
-      "work": "Unity",
-      "kind": "software",
-      "year": null,
-      "how": "Rigidbodies and spring joints have damping settings."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "motion.dev",
@@ -41,7 +28,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Damping, Wikipedia",
+      "title": "Damping",
       "url": "https://en.wikipedia.org/wiki/Damping",
       "kind": "reference",
       "checked": "2027-01-01"

@@ -13,20 +13,7 @@
     "move only up down nothing else",
     "put it on rails like my toy train, so it can't go sideways"
   ],
-  "examples": [
-    {
-      "work": "Blender",
-      "kind": "software",
-      "year": null,
-      "how": "A key press while moving an object limits it to one direction."
-    },
-    {
-      "work": "Unity",
-      "kind": "software",
-      "year": null,
-      "how": "Dragging one colored arrow moves the object in that direction only."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Axis Locking - Blender Manual",

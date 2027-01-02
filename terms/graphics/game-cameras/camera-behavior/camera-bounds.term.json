@@ -13,26 +13,7 @@
     "limit for how far view scrolls",
     "like a fence for the picture, it may follow me only that far"
   ],
-  "examples": [
-    {
-      "work": "Hollow Knight",
-      "kind": "game",
-      "year": 2017,
-      "how": "The view stops at the edges of rooms."
-    },
-    {
-      "work": "Super Metroid",
-      "kind": "game",
-      "year": 1994,
-      "how": "The view stays inside the current room."
-    },
-    {
-      "work": "Super Mario World",
-      "kind": "game",
-      "year": 1990,
-      "how": "The screen stops scrolling at both ends of a level."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Camera2D, Godot Engine documentation",

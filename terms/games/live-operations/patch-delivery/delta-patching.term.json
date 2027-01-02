@@ -1,0 +1,38 @@
+{
+  "term": "Delta patching",
+  "aka": ["binary delta patching", "delta update", "binary diff patching"],
+  "meaning": "An update downloads only the small pieces that differ from the files I already have, instead of sending whole files again.",
+  "definition": "Patching that sends only differences between old and new files, rebuilding files on the device.",
+  "phrases": [
+    "why is the update tiny when the game is a hundred gigabytes",
+    "send players only the changed bytes, not the entire file",
+    "one changed texture makes everybody download a huge archive again",
+    "my internet is slow, please only send me the bits that are new",
+    "google play downloads 12 mb although the app is 200 mb",
+    "download was tiny, then my disk worked for ages putting files together",
+    "download only differences between two versions",
+    "send me the corrected page, don't print the whole book again, for games"
+  ],
+  "examples": [
+    {
+      "work": "Windows Update",
+      "kind": "software",
+      "year": null,
+      "how": "Updates can send only the differences from files already installed."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Delta update",
+      "url": "https://en.wikipedia.org/wiki/Delta_update",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "adapty.io",
+      "url": "https://adapty.io/glossary/app-size/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

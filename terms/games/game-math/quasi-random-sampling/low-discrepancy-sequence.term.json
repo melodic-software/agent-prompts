@@ -13,17 +13,10 @@
     "evenly spread fake random points",
     "farmer, soil samples all over the field, not in rows but no corner missed"
   ],
-  "examples": [
-    {
-      "work": "Physically Based Rendering",
-      "kind": "book",
-      "year": 2004,
-      "how": "Explains such point series for sampling in ray tracing."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "Wikipedia: Low-discrepancy sequence",
+      "title": "Low-discrepancy sequence",
       "url": "https://en.wikipedia.org/wiki/Low-discrepancy_sequence",
       "kind": "reference",
       "checked": "2027-01-01"

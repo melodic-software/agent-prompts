@@ -1,0 +1,25 @@
+{
+  "term": "Pole",
+  "aka": ["extraordinary vertex", "mesh pole"],
+  "meaning": "A spot on a 3D model's wire grid where three, five or more lines meet instead of the usual four, often causing a small pinch or bump on smooth surfaces.",
+  "definition": "Mesh vertex where other than four edges meet, redirecting edge flow but risking smoothing artifacts.",
+  "phrases": [
+    "small pinch on my smooth 3D model where five lines meet",
+    "where should the star-shaped spots in a face's wire grid go",
+    "why does the cheek of my 3D character pucker at one point",
+    "shine on my car hood swirls where the lines do not meet in fours",
+    "top of blender's standard ball where all lines run into one dot, name for that",
+    "at this dot the grid is not a plus sign but a star",
+    "odd number of lines meeting",
+    "junction that is not a normal four-way crossing, on a wireframe"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary - Blender Manual",
+      "url": "https://docs.blender.org/manual/en/latest/glossary/index.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -13,20 +13,7 @@
     "startup logo while program loads",
     "the poster my tablet holds up before the game lets me in"
   ],
-  "examples": [
-    {
-      "work": "Adobe Photoshop",
-      "kind": "software",
-      "year": null,
-      "how": "An artwork with the program's name appears while it opens."
-    },
-    {
-      "work": "Unity",
-      "kind": "software",
-      "year": null,
-      "how": "Games made with it can open with the engine's logo."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Unity - Manual: Splash Screen Player settings",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Splash screen - Wikipedia",
+      "title": "Splash screen",
       "url": "https://en.wikipedia.org/wiki/Splash_screen",
       "kind": "reference",
       "checked": "2027-01-01"

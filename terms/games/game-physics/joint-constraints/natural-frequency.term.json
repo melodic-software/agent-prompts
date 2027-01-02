@@ -1,0 +1,37 @@
+{
+  "term": "Natural frequency",
+  "aka": ["eigenfrequency"],
+  "meaning": "The rate at which something swings or shakes by itself after one nudge: faster if it is stiff, slower if it is heavy.",
+  "definition": "Frequency at which a system oscillates after a disturbance, without continued forcing.",
+  "phrases": [
+    "how fast does a weight on a spring bounce by itself",
+    "heavier weight on the same spring bobs more slowly, why",
+    "set how quickly my suspension wobbles after one bump",
+    "i want to tune my spring by wobbles per second rather than by stiffness",
+    "box2d joints ask for hertz and a ratio, what does the hertz mean",
+    "i flick the ruler on the table edge and it hums at its own pace",
+    "own wobble rate when plucked",
+    "bell maker: every bell has one pitch of its own, same for a car on its springs"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "nvidia-omniverse.github.io",
+      "url": "https://nvidia-omniverse.github.io/PhysX/physx/5.4.1/docs/Vehicles.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Natural frequency",
+      "url": "https://en.wikipedia.org/wiki/Natural_frequency",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "simscale.com",
+      "url": "https://www.simscale.com/docs/simwiki/fea-finite-element-analysis/what-is-natural-frequency/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

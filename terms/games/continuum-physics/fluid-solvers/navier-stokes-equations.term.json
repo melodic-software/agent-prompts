@@ -25,12 +25,6 @@
       "kind": "event",
       "year": 2000,
       "how": "One of the seven prize problems asks about their solutions."
-    },
-    {
-      "work": "Stable Fluids",
-      "kind": "paper",
-      "year": 1999,
-      "how": "Jos Stam solves them quickly and stably for computer graphics."
     }
   ],
   "sources": [
@@ -41,7 +35,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Navier-Stokes equations",
+      "title": "Navier–Stokes equations",
       "url": "https://en.wikipedia.org/wiki/Navier%E2%80%93Stokes_equations",
       "kind": "reference",
       "checked": "2027-01-01"

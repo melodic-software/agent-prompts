@@ -19,20 +19,7 @@
     "take closest pixel no mixing",
     "asking only the house next door which color to paint, never the whole street"
   ],
-  "examples": [
-    {
-      "work": "Minecraft",
-      "kind": "game",
-      "year": 2009,
-      "how": "Block surfaces show crisp square pixels up close."
-    },
-    {
-      "work": "Quake",
-      "kind": "game",
-      "year": 1996,
-      "how": "Its original software renderer shows unsmoothed square texels."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Nearest-neighbor interpolation",

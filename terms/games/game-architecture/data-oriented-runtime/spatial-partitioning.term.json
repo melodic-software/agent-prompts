@@ -13,14 +13,7 @@
     "divide world to find nearby objects",
     "post codes for things in a game, so you only search in the right district"
   ],
-  "examples": [
-    {
-      "work": "Doom",
-      "kind": "game",
-      "year": 1993,
-      "how": "Each level is divided in advance into a tree of small areas."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Spatial Partition - Game Programming Patterns",

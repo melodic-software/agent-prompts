@@ -13,26 +13,7 @@
     "path direction clockwise counterclockwise fill",
     "i cut signs, which way round must i trace the inside of a ring"
   ],
-  "examples": [
-    {
-      "work": "SVG",
-      "kind": "standard",
-      "year": 2001,
-      "how": "It is the default way to fill paths."
-    },
-    {
-      "work": "TrueType",
-      "kind": "standard",
-      "year": 1991,
-      "how": "Glyph outlines rely on contour direction to form holes."
-    },
-    {
-      "work": "PostScript",
-      "kind": "standard",
-      "year": 1984,
-      "how": "Its ordinary fill command uses this rule."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "W3C: SVG 2, Painting",

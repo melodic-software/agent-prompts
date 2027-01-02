@@ -13,14 +13,7 @@
     "from model corner to scene position",
     "seat 3 in row 2 of the bus, but where in town is that"
   ],
-  "examples": [
-    {
-      "work": "Unity",
-      "kind": "software",
-      "year": null,
-      "how": "Every object's transform offers this matrix to scripts."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "cg.tuwien.ac.at",

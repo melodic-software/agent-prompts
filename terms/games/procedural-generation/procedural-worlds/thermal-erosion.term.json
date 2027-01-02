@@ -13,20 +13,7 @@
     "loose rock sliding down steep sides",
     "when i pour dry sand it slides until the heap is flat enough, same for my mountain"
   ],
-  "examples": [
-    {
-      "work": "Realtime Procedural Terrain Generation",
-      "kind": "paper",
-      "year": 2004,
-      "how": "Jacob Olsen compares it with water-based methods for games."
-    },
-    {
-      "work": "The Synthesis and Rendering of Eroded Fractal Terrains",
-      "kind": "paper",
-      "year": 1989,
-      "how": "Musgrave and colleagues simulate material crumbling down slopes."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "HeightField Erode (Houdini documentation)",

@@ -13,20 +13,7 @@
     "find and count items in pictures",
     "i spy with my little eye, but the computer points at everything in there"
   ],
-  "examples": [
-    {
-      "work": "You Only Look Once: Unified, Real-Time Object Detection",
-      "kind": "paper",
-      "year": 2015,
-      "how": "Introduced YOLO, which finds all boxes in one pass."
-    },
-    {
-      "work": "Microsoft COCO: Common Objects in Context",
-      "kind": "paper",
-      "year": 2014,
-      "how": "Presents a widely used dataset of labeled everyday objects."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "arxiv.org",

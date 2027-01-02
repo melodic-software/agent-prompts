@@ -1,0 +1,25 @@
+{
+  "term": "Prefab variant",
+  "aka": [],
+  "meaning": "A saved version of a master object, such as a red, stronger guard, that keeps only its differences and still follows later changes to the original.",
+  "definition": "Prefab that inherits from a base prefab and stores only its overrides.",
+  "phrases": [
+    "make a stronger version of an enemy that still follows the basic one",
+    "ten kinds of doors sharing one original, each with small differences",
+    "changed the basic robot in Unity, its armored version should change too",
+    "a normal chest and a golden chest, and i don't want to fix the hinge twice",
+    "unity blue cube icon with little arrows on it, not the plain one",
+    "i made a green zombie that still gets all updates of the normal zombie",
+    "child of master object with differences",
+    "margherita with extra ham, new dough recipe and both pizzas change, how for game things"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Unity Manual: Prefab Variants",
+      "url": "https://docs.unity3d.com/Manual/PrefabVariants.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

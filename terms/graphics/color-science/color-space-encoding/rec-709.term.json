@@ -19,12 +19,6 @@
       "kind": "standard",
       "year": 1990,
       "how": "The document that defines it."
-    },
-    {
-      "work": "DaVinci Resolve",
-      "kind": "software",
-      "year": null,
-      "how": "Offers it as an output color space for standard video."
     }
   ],
   "sources": [
@@ -41,7 +35,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Rec. 709 (Wikipedia)",
+      "title": "Rec. 709",
       "url": "https://en.wikipedia.org/wiki/Rec._709",
       "kind": "reference",
       "checked": "2027-01-01"

@@ -13,23 +13,16 @@
     "slow start, steep middle, flat end",
     "yeast dough barely moves, then shoots up, then stops rising"
   ],
-  "examples": [
-    {
-      "work": "Diffusion of Innovations",
-      "kind": "book",
-      "year": 1962,
-      "how": "Shows new ideas spreading slowly, then quickly, then leveling off."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "unity.com",
+      "title": "How to design a game economy that supports IAP, hybrid, and D2C transactions",
       "url": "https://unity.com/en/resources/game-economy-design-guide",
       "kind": "official",
       "checked": "2027-01-01"
     },
     {
-      "title": "Logistic function, Wikipedia",
+      "title": "Logistic function",
       "url": "https://en.wikipedia.org/wiki/Logistic_function",
       "kind": "reference",
       "checked": "2027-01-01"

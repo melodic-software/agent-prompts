@@ -13,24 +13,11 @@
     "cloud pattern with triangles, not squares",
     "that simple-something noise, the faster little brother of the perlin one"
   ],
-  "examples": [
-    {
-      "work": "Simplex noise demystified",
-      "kind": "paper",
-      "year": 2005,
-      "how": "Stefan Gustavson explains the method with pictures and code."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Simplex noise",
       "url": "https://en.wikipedia.org/wiki/Simplex_noise",
-      "kind": "reference",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "en.wikipedia.com",
-      "url": "https://en.Wikipedia.com/wiki/Random_dungeon",
       "kind": "reference",
       "checked": "2027-01-01"
     },

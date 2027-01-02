@@ -13,20 +13,7 @@
     "delete lonely scan points",
     "throw out measurements far from the rest, as in statistics, but in space"
   ],
-  "examples": [
-    {
-      "work": "CloudCompare",
-      "kind": "software",
-      "year": null,
-      "how": "Has filters that delete isolated points from scans."
-    },
-    {
-      "work": "Open3D",
-      "kind": "software",
-      "year": null,
-      "how": "Programming library with functions that find isolated scan points."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Open3D: Point cloud outlier removal",

@@ -13,17 +13,10 @@
     "swap colors by prepared list",
     "paint shop chart: old number in, new number out, no math"
   ],
-  "examples": [
-    {
-      "work": "DaVinci Resolve",
-      "kind": "software",
-      "year": null,
-      "how": "Applies and exports such tables for color grading."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "Lookup table - Wikipedia",
+      "title": "Lookup table",
       "url": "https://en.wikipedia.org/wiki/Lookup_table",
       "kind": "reference",
       "checked": "2027-01-01"

@@ -13,23 +13,10 @@
     "fast settle without bounce",
     "mechanic, shock absorbers set so the car comes level at once, no rocking"
   ],
-  "examples": [
-    {
-      "work": "Door closer",
-      "kind": "device",
-      "year": null,
-      "how": "A well-adjusted one shuts a door quickly without slamming."
-    },
-    {
-      "work": "Unity",
-      "kind": "software",
-      "year": null,
-      "how": "Its smooth-damp functions move values to a target without overshoot."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "Damping, Wikipedia",
+      "title": "Damping",
       "url": "https://en.wikipedia.org/wiki/Damping",
       "kind": "reference",
       "checked": "2027-01-01"

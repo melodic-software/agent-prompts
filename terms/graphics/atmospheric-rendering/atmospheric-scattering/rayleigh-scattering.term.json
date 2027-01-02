@@ -13,23 +13,10 @@
     "air molecules blue light sky",
     "mom, who paints the sky blue and why not green"
   ],
-  "examples": [
-    {
-      "work": "Microsoft Flight Simulator",
-      "kind": "game",
-      "year": 2020,
-      "how": "Blue skies and reddish sunsets seen from different altitudes."
-    },
-    {
-      "work": "Precomputed Atmospheric Scattering",
-      "kind": "paper",
-      "year": 2008,
-      "how": "Computes the color of the sky from ground to space."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "Rayleigh scattering, Wikipedia",
+      "title": "Rayleigh scattering",
       "url": "https://en.wikipedia.org/wiki/Rayleigh_scattering",
       "kind": "reference",
       "checked": "2027-01-01"

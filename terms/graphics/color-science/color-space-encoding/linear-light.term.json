@@ -13,14 +13,7 @@
     "pixels counting real light amounts",
     "physics teacher, picture numbers in proportion to energy, not to what eyes feel"
   ],
-  "examples": [
-    {
-      "work": "OpenEXR",
-      "kind": "software",
-      "year": null,
-      "how": "Its image files normally store values proportional to light."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "CSS Color Module Level 4",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Gamma correction (Wikipedia)",
+      "title": "Gamma correction",
       "url": "https://en.wikipedia.org/wiki/Gamma_correction",
       "kind": "reference",
       "checked": "2027-01-01"

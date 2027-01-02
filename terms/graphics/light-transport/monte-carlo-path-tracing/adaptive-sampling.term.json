@@ -13,14 +13,7 @@
     "more rays only where grainy",
     "when i iron i only press longer on the wrinkles, can rendering do that"
   ],
-  "examples": [
-    {
-      "work": "Blender",
-      "kind": "software",
-      "year": null,
-      "how": "The Cycles renderer can stop sampling pixels that fall below a noise threshold."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Blender Manual: Sampling",

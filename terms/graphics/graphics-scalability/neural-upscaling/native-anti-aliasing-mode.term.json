@@ -1,0 +1,37 @@
+{
+  "term": "Native anti-aliasing mode",
+  "aka": ["Native AA"],
+  "meaning": "The smart picture enhancer that normally enlarges a smaller image is run on a full-size one instead, only to smooth jagged edges and calm flicker, not to gain speed.",
+  "definition": "Temporal upscaler mode with input at output resolution, used purely for anti-aliasing.",
+  "phrases": [
+    "fences and wires shimmer even though I play at full resolution",
+    "use the upscaler only to clean up edges, without lowering resolution",
+    "FSR menu entry above Quality that makes the game slower but cleaner",
+    "my radeon is strong enough, i only want the power lines to stop crawling",
+    "Forspoken had an fsr choice that does not shrink the picture, just cleans the edges",
+    "i pick the fsr entry at 100 percent, leaves stop flickering, but fps fall",
+    "fsr without enlarging, edges only",
+    "i run the blow-up machine at one to one, because it irons out the zigzag"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "AMD FidelityFX Super Resolution 3 (AMD GPUOpen)",
+      "url": "https://gpuopen.com/fidelityfx-super-resolution-3/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "developer.unigine.com",
+      "url": "https://developer.unigine.com/docs/latest/editor2/settings/render_settings/upscalers/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "documentation.beamng.com",
+      "url": "https://documentation.beamng.com/support/troubleshooting/antialiasing_upscaling/temporal_upscaling/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

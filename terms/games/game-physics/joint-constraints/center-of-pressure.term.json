@@ -1,0 +1,44 @@
+{
+  "term": "Center of pressure",
+  "aka": ["CoP"],
+  "meaning": "The one spot under the feet, or on a wing or rocket, where all the spread-out pushing of ground or air can be thought to act.",
+  "definition": "Point at which the resultant force of a pressure field acts on a body.",
+  "phrases": [
+    "spot under the feet where the ground pushes back",
+    "my rocket flips around in flight, where does the air push",
+    "board that shows how weight shifts between the feet",
+    "my walking robot falls, i need to know where under the sole the load acts",
+    "the red dot in openrocket that has to sit behind the blue one",
+    "i lean forward and the dot below my shoes wanders to the toes",
+    "where wind push acts on fins",
+    "sailor asking for the point on the sail where all the wind seems to shove"
+  ],
+  "examples": [
+    {
+      "work": "Wii Balance Board",
+      "kind": "device",
+      "year": null,
+      "how": "Shows a dot that moves as the player shifts weight."
+    }
+  ],
+  "sources": [
+    {
+      "title": "www1.grc.nasa.gov",
+      "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/center-of-pressure/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Center of pressure (fluid mechanics)",
+      "url": "https://en.wikipedia.org/wiki/Center_of_pressure_(fluid_mechanics)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "simscale.com",
+      "url": "https://www.simscale.com/docs/simwiki/cfd-computational-fluid-dynamics/what-is-aerodynamics/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

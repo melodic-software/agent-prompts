@@ -13,20 +13,7 @@
     "several shadow pictures by distance",
     "town plan for here, country map for over there, same with the sun's shade"
   ],
-  "examples": [
-    {
-      "work": "Unity",
-      "kind": "software",
-      "year": null,
-      "how": "The sun can use several shadow zones, set by distance."
-    },
-    {
-      "work": "Unreal Engine",
-      "kind": "software",
-      "year": null,
-      "how": "Directional lights can split their shadows into distance zones."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Cascaded Shadow Maps, Microsoft Learn",

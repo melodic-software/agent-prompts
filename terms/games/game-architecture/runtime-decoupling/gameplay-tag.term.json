@@ -1,0 +1,31 @@
+{
+  "term": "Gameplay tag",
+  "aka": [],
+  "meaning": "Labels from one shared, branching list, such as State – Stunned – Frozen, stuck on characters and items so that rules can check them instead of countless yes-or-no switches.",
+  "definition": "Hierarchical label from a central registry, attached to objects and queried by game logic.",
+  "phrases": [
+    "I have dozens of true/false switches for stunned, burning, swimming, and it's chaos",
+    "attach labels like fire or ice to things and let rules check them",
+    "block an ability while the character carries a label such as silenced",
+    "spell should not work while the target is frozen or asleep, without twenty checkboxes",
+    "unreal has those names with dots like damage.fire.burning that you put on characters",
+    "i pick burning from a tree of words and stick it on the enemy",
+    "hierarchical labels on characters, rule checks",
+    "stickers on a suitcase, fragile or heavy, and staff act accordingly, but on game heroes"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Using Gameplay Tags in Unreal Engine",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/using-gameplay-tags-in-unreal-engine",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "aaltodoc.aalto.fi",
+      "url": "https://aaltodoc.aalto.fi/server/api/core/bitstreams/9eb57411-982e-4e64-ad57-377a5eb78f19/content",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

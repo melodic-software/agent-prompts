@@ -13,14 +13,7 @@
     "wrong side of model invisible",
     "does the game paint only the outside of the box and not the inside"
   ],
-  "examples": [
-    {
-      "work": "Blender",
-      "kind": "software",
-      "year": null,
-      "how": "The viewport can hide or color the sides that face away."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Face culling",

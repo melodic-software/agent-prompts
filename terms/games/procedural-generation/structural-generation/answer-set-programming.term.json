@@ -13,14 +13,7 @@
     "logic facts solver lists every layout",
     "something like prolog, but it spits out every possible world at once"
   ],
-  "examples": [
-    {
-      "work": "Answer Set Programming for Procedural Content Generation: A Design Space Approach",
-      "kind": "paper",
-      "year": 2011,
-      "how": "Shows how logic rules can describe and generate game content."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Answer set programming",

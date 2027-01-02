@@ -13,14 +13,7 @@
     "clockwise or counterclockwise triangle corners",
     "knitting question, left round or right round decides which side is the outside"
   ],
-  "examples": [
-    {
-      "work": "OpenGL",
-      "kind": "standard",
-      "year": 1992,
-      "how": "Tells front from back by the direction of a polygon's corners."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "DirectX Raytracing (DXR) Functional Spec",

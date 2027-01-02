@@ -1,0 +1,33 @@
+{
+  "term": "Stream drops",
+  "aka": ["Drops", "Twitch Drops"],
+  "meaning": "You watch somebody play the game live online for an hour or two, and then you get a free item in your own game.",
+  "definition": "In-game items granted for watching a game's livestream for a set time.",
+  "phrases": [
+    "got a free weapon skin just for watching somebody play live",
+    "get more people to watch live broadcasts of our game by giving items",
+    "people leave Rust broadcasts running on Twitch to get free items, what is that",
+    "want more viewers for streamers who show our game, with a present as bait",
+    "tarkov around christmas, leave somebody's broadcast open and cases land in my stash",
+    "bar under the video says 60 percent watched, then i can claim a hat",
+    "watch streamer get free skin",
+    "why does my son's tablet play a stranger's video all night, he says for a sword"
+  ],
+  "examples": [
+    {
+      "work": "Valorant",
+      "kind": "game",
+      "year": 2020,
+      "how": "Viewers of streams could receive access to the closed beta."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Drops, Twitch Developers",
+      "url": "https://dev.twitch.tv/docs/drops/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

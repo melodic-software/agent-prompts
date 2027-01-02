@@ -13,20 +13,7 @@
     "same photo colors on every device",
     "interpreters between camera, screen and printer so all of them mean the same red"
   ],
-  "examples": [
-    {
-      "work": "Adobe Photoshop",
-      "kind": "software",
-      "year": null,
-      "how": "Converts between the profiles of image, screen and printer."
-    },
-    {
-      "work": "Blender",
-      "kind": "software",
-      "year": null,
-      "how": "Has settings that turn rendered light into screen colors."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "A Standard Default Color Space for the Internet: sRGB (W3C)",

@@ -13,26 +13,7 @@
     "cache blended terrain layers in tiles",
     "mix the salad once in a big bowl and serve from it, not per guest"
   ],
-  "examples": [
-    {
-      "work": "Far Cry 4",
-      "kind": "game",
-      "year": 2014,
-      "how": "Terrain is composed into cached virtual texture tiles around the player."
-    },
-    {
-      "work": "Battlefield 3",
-      "kind": "game",
-      "year": 2011,
-      "how": "Large terrains are composed into a virtual texture while playing."
-    },
-    {
-      "work": "Unreal Engine",
-      "kind": "software",
-      "year": null,
-      "how": "Offers it for landscapes with many material layers and for blending objects."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Runtime Virtual Texturing in Unreal Engine",

@@ -13,14 +13,7 @@
     "ball disappears even light shader check",
     "bookkeeper's view, does all the light that goes into this material come back out"
   ],
-  "examples": [
-    {
-      "work": "Understanding the Masking-Shadowing Function in Microfacet-Based BRDFs",
-      "kind": "paper",
-      "year": 2014,
-      "how": "Eric Heitz uses a version of the test to check formulas"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "OpenPBR Surface specification",

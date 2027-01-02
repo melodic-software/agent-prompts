@@ -13,14 +13,7 @@
     "gpu code subdivides surface patches",
     "origami paper that folds itself into smaller bits when you look closely"
   ],
-  "examples": [
-    {
-      "work": "Unigine Heaven",
-      "kind": "software",
-      "year": null,
-      "how": "The benchmark splits stones, roofs and stairs into finer, raised geometry."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Shader",

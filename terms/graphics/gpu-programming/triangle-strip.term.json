@@ -1,0 +1,43 @@
+{
+  "term": "Triangle strip",
+  "aka": ["tristrip"],
+  "meaning": "A ribbon of three-sided pieces where each new corner adds another piece by reusing the last two corners.",
+  "definition": "Primitive topology in which each new vertex forms a triangle with the previous two.",
+  "phrases": [
+    "draw a ribbon of connected faces with fewer corner points",
+    "each new point makes another face with the last two",
+    "save memory by sharing corners between neighboring faces",
+    "my terrain rows repeat the same corners and i want to send less",
+    "the zigzag drawing mode next to fan and list in opengl",
+    "four points give me two faces, five give three, in a zigzag",
+    "zigzag chain of connected triangles",
+    "like folding a paper band where every new dot adds one more piece"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary of computer graphics",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_graphics",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "WebGPU",
+      "url": "https://www.w3.org/TR/webgpu/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "glTF™ 2.0 Specification",
+      "url": "https://registry.khronos.org/glTF/specs/2.0/glTF-2.0.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Chapter 2. Terrain Rendering Using GPU-Based Geometry Clipmaps | NVIDIA Developer",
+      "url": "https://developer.nvidia.com/gpugems/gpugems2/part-i-geometric-complexity/chapter-2-terrain-rendering-using-gpu-based-geometry",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

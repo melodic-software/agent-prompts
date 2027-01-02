@@ -13,26 +13,7 @@
     "straight line sliding connection",
     "kitchen fitter: how do i mount a tray on rails in a physics engine"
   ],
-  "examples": [
-    {
-      "work": "Besiege",
-      "kind": "game",
-      "year": 2015,
-      "how": "Pistons push blocks straight out and back."
-    },
-    {
-      "work": "Box2D",
-      "kind": "software",
-      "year": null,
-      "how": "One of the built-in joints, with limits and a motor."
-    },
-    {
-      "work": "PhysX",
-      "kind": "software",
-      "year": null,
-      "how": "Included as a built-in joint type."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Box2D documentation: Simulation",
@@ -41,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Prismatic joint (Wikipedia)",
+      "title": "Prismatic joint",
       "url": "https://en.wikipedia.org/wiki/Prismatic_joint",
       "kind": "reference",
       "checked": "2027-01-01"

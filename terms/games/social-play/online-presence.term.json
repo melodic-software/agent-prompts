@@ -13,26 +13,7 @@
     "available away busy offline sign",
     "a light in the window tells me grandma is home, i want that for my contacts"
   ],
-  "examples": [
-    {
-      "work": "RFC 6121 (XMPP)",
-      "kind": "standard",
-      "year": 2011,
-      "how": "Defines how contacts exchange availability in instant messaging"
-    },
-    {
-      "work": "Discord",
-      "kind": "software",
-      "year": null,
-      "how": "Colored marks show whether contacts are online, idle or busy"
-    },
-    {
-      "work": "Steam",
-      "kind": "software",
-      "year": null,
-      "how": "The friends list shows who is online, away or playing"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Tales from the Dark Side: Privacy Dark Strategies and Privacy Dark Patterns",
@@ -41,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Presence information (Wikipedia)",
+      "title": "Presence information",
       "url": "https://en.wikipedia.org/wiki/Presence_information",
       "kind": "reference",
       "checked": "2027-01-01"

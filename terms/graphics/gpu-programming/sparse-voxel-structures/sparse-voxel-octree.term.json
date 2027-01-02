@@ -1,0 +1,31 @@
+{
+  "term": "Sparse voxel octree",
+  "aka": ["SVO"],
+  "meaning": "A 3D scene of tiny cubes is stored by splitting space into eight smaller boxes again and again, but only where something is, so emptiness costs nearly nothing.",
+  "definition": "Octree over voxel space that stores only occupied octants, omitting empty ones.",
+  "phrases": [
+    "store a detailed cube scene without saving all the empty air",
+    "split 3D space into eight parts only where there is detail",
+    "zoom from a whole landscape to pebbles made of tiny cubes",
+    "my grid of 1000 x 1000 x 1000 is mostly nothing and still fills all my memory",
+    "what john carmack wanted for id tech 6, worlds of tiny cubes split in eights",
+    "a cube breaks into eight little cubes, and only the full ones break up again",
+    "cube split eight only where filled",
+    "cutting a cheese into eight, throwing the holes away, and cutting the rest again"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "cs.mcgill.ca",
+      "url": "https://cs.mcgill.ca/~kry/pubs/i3d2019/NonUniformProbes-paper.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Sparse voxel octree",
+      "url": "https://en.wikipedia.org/wiki/Sparse_voxel_octree",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

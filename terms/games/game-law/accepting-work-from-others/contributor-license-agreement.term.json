@@ -13,20 +13,7 @@
     "sign once before sending code",
     "like signing the sports club's form once before i may help out, but for software"
   ],
-  "examples": [
-    {
-      "work": "Apache HTTP Server",
-      "kind": "software",
-      "year": null,
-      "how": "Its foundation asks committers to sign an agreement."
-    },
-    {
-      "work": "Kubernetes",
-      "kind": "software",
-      "year": null,
-      "how": "Contributors must sign before their changes can be merged."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "ASF Contributor Agreements",

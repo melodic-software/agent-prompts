@@ -1,0 +1,55 @@
+{
+  "term": "Voxel",
+  "aka": ["volume element"],
+  "meaning": "One small cube in a 3D grid, like a building block, used to store or show what is at that place.",
+  "definition": "Element of a regular three-dimensional grid holding a value; the volumetric counterpart of a pixel.",
+  "phrases": [
+    "tiny cubes that a blocky 3D world is built from",
+    "3D version of the small squares in a picture",
+    "medical scan stored as a grid of little cubes",
+    "i want players to dig anywhere into the ground and remove chunks",
+    "the little destructible blocks that make up worlds in teardown",
+    "everything is built from stacked boxes, even inside the hills",
+    "tiny cube in volume grid",
+    "like lego dots filling up the whole space, not flat squares"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary of computer graphics",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_graphics",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "OpenVDB: OpenVDB Overview",
+      "url": "https://www.openvdb.org/documentation/doxygen/overview.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Collision module reference • Particle System module component reference • 6000.7 • Unity Editor",
+      "url": "https://docs.unity3d.com/Manual/PartSysCollisionModule.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Free blue noise textures",
+      "url": "https://momentsingraphics.de/BlueNoise.html",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Voxel Definition | GIS Dictionary",
+      "url": "https://support.esri.com/en-us/gis-dictionary/voxel",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Fortnite Glossary | Fortnite Documentation | Epic Developer Community",
+      "url": "https://dev.epicgames.com/documentation/en-us/fortnite/fortnite-glossary",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

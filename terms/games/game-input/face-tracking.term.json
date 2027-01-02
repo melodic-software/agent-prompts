@@ -1,0 +1,63 @@
+{
+  "term": "Face tracking",
+  "aka": ["facial tracking", "face tracking input"],
+  "meaning": "A camera watches your eyes, brows and mouth, so blinking or raising your eyebrows does something in the game.",
+  "definition": "Camera or sensor tracking of facial position and expressions, used as real-time input.",
+  "phrases": [
+    "game that reacts when I blink at the webcam",
+    "make a character copy my smile through the camera",
+    "raise my eyebrows to move, played with the phone camera",
+    "my daughter can't move her arms, can she play with her eyebrows",
+    "the cartoon head on my iphone that copies my grin and tongue",
+    "i open my mouth and the frog on the screen opens his",
+    "play with eyebrows and mouth",
+    "puppeteer: my own grimaces should move the puppet, no strings"
+  ],
+  "examples": [
+    {
+      "work": "Before Your Eyes",
+      "kind": "game",
+      "year": 2021,
+      "how": "The player's blinks, seen by a webcam, move the story forward."
+    },
+    {
+      "work": "Meta Quest Pro",
+      "kind": "device",
+      "year": null,
+      "how": "Sensors in the headset transfer expressions to an avatar."
+    }
+  ],
+  "sources": [
+    {
+      "title": "High definition face tracking",
+      "url": "https://msdn.microsoft.com/en-us/library/dn785525(v=ieb.10)",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "unity.com",
+      "url": "https://unity.com/glossary/face-tracking",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "www.yorku.ca",
+      "url": "https://www.yorku.ca/mack/ieeegem2014b.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "nih.gov",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4801630",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Face tracking",
+      "url": "https://en.wikipedia.org/wiki/Face_tracking",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

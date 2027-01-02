@@ -13,20 +13,7 @@
     "final screen filters glow grain blur",
     "the sauce a cook pours on at the end, for a game picture"
   ],
-  "examples": [
-    {
-      "work": "Return of the Obra Dinn",
-      "kind": "game",
-      "year": 2018,
-      "how": "Turns its 3D scenes into dotted two-color images."
-    },
-    {
-      "work": "Limbo",
-      "kind": "game",
-      "year": 2010,
-      "how": "Grain, blur and dark edges give it an old-film mood."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Custom post-processing, Godot documentation",

@@ -1,0 +1,31 @@
+{
+  "term": "Single-view reconstruction",
+  "aka": ["single-image 3D reconstruction"],
+  "meaning": "I have only one photo of an object and want a full 3D shape from it, although the back and the true depth cannot be seen.",
+  "definition": "3D reconstruction from one image, inferring depth and hidden surfaces from perspective, shading and shape priors.",
+  "phrases": [
+    "turn one picture into a 3D model I can rotate",
+    "the back of my model is wrong because I only had one photo",
+    "website that makes a 3D figure from a single uploaded picture",
+    "the old toy is lost, only one snapshot is left, i want to print it again",
+    "enemy of the state, they spin the shopping bag from one security camera picture",
+    "i have just the front, the computer makes up the rest and i can spin it",
+    "one photo to 3d shape",
+    "like guessing the back of a house when you only stand at the front door"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "One-2-3-45: Any Single Image to 3D Mesh in 45 Seconds without Per-Shape Optimization",
+      "url": "https://arxiv.org/abs/2306.16928",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "bura.brunel.ac.uk",
+      "url": "https://bura.brunel.ac.uk/bitstream/2438/30775/1/FulltextThesis.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

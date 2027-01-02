@@ -1,0 +1,56 @@
+{
+  "term": "Point-and-click adventure",
+  "aka": ["point-and-click adventure game"],
+  "meaning": "You explore painted scenes with the mouse, pick up odd objects, combine them, talk to funny characters and solve puzzles to move the story on.",
+  "definition": "Adventure game driven by a pointer interface: exploring, dialogue, inventory combination and puzzles.",
+  "phrases": [
+    "old PC game where you combine objects from your bag to solve things",
+    "I want a story with puzzles and no fast reactions, only the mouse",
+    "pirate comedy where you choose Use, Pick up and Talk to",
+    "i want to sit back with a coffee and click through a funny mystery",
+    "day of the tentacle, trying the hamster on everything until something works",
+    "i rubbed the fish on the door, he made a joke, and nothing opened",
+    "mouse inventory riddles dialogue hand-drawn scenes",
+    "mum's old computer game where you click the cupboard and he says 'i can't do that'"
+  ],
+  "examples": [
+    {
+      "work": "Return to Monkey Island",
+      "kind": "game",
+      "year": 2022,
+      "how": "A would-be pirate returns to old places with odd objects."
+    },
+    {
+      "work": "Machinarium",
+      "kind": "game",
+      "year": 2009,
+      "how": "A small robot solves puzzles in a hand-drawn metal city."
+    },
+    {
+      "work": "The Secret of Monkey Island",
+      "kind": "game",
+      "year": 1990,
+      "how": "A young man solves comic puzzles to become a pirate."
+    }
+  ],
+  "sources": [
+    {
+      "title": "dlg.tlu.ee",
+      "url": "https://dlg.tlu.ee/methodyca/docs/MethodycaDev.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Point-and-click adventure",
+      "url": "https://en.wikipedia.org/wiki/Point-and-click_adventure",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Picture of Alexander Brazie",
+      "url": "https://gamedesignskills.com/game-design/adventure/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

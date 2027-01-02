@@ -1,0 +1,31 @@
+{
+  "term": "Capsule collider",
+  "aka": ["collision capsule"],
+  "meaning": "The invisible pill-shaped body, upright with a round top and bottom, that a game uses in place of a person when they bump into walls.",
+  "definition": "Primitive collider formed by a cylinder with hemispherical ends, commonly used for characters and limbs.",
+  "phrases": [
+    "pill-shaped outline around my character in the editor",
+    "my player catches on small bumps, would a rounded bottom help",
+    "simple shape for arms and legs so that cloth does not pass through",
+    "the box around my hero hooks on door frames, what body do people give a walking figure",
+    "the green tic tac outline you add to a person in unity",
+    "my person is really a standing tube with round ends that gets stopped by fences",
+    "rounded upright tube hit shape",
+    "why does my game guy wear an invisible vitamin tablet"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Capsule Collider, Unity Manual",
+      "url": "https://docs.unity3d.com/Manual/class-CapsuleCollider.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "doc.photonengine.com",
+      "url": "https://doc.photonengine.com/fusion/v2/addons/simple-kcc",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

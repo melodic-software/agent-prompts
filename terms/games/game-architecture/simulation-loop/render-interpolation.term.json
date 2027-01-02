@@ -1,0 +1,31 @@
+{
+  "term": "Render interpolation",
+  "aka": ["fixed timestep interpolation"],
+  "meaning": "Movement looks jerky although the picture refreshes often, because positions are calculated less often; so each picture shows objects partway between their last two calculated positions.",
+  "definition": "Rendering objects blended between their last two fixed-timestep simulation states, for smooth motion at any frame rate.",
+  "phrases": [
+    "movement stutters on a 144 Hz screen but physics runs at 60",
+    "how to draw smooth motion when the game calculates only 20 times a second",
+    "character jitters slightly while the camera follows, although the frame rate is high",
+    "my fast monitor shows the ball hopping in tiny jumps although the fps is high",
+    "minecraft counts only 20 steps a second but the pigs glide smoothly, how",
+    "i changed a setting on the unity rigidbody and the trembling was gone",
+    "smooth drawing between two physics steps",
+    "flip book with too few pages, someone should fill in the ones between while showing it"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "doc.photonengine.com",
+      "url": "https://doc.photonengine.com/fusion/v2/addons/advanced-kcc/render-behavior",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "docs.godotengine.org",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/performance/cpu_optimization.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

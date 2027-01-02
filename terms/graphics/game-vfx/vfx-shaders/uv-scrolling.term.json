@@ -1,0 +1,31 @@
+{
+  "term": "UV scrolling",
+  "aka": ["texture scrolling", "UV panning", "scrolling texture", "texture panning", "panner"],
+  "meaning": "A picture slides steadily across a shape that stands still, so a waterfall, lava stream or conveyor belt seems to move.",
+  "definition": "Offsetting texture coordinates over time so a texture slides across a static surface.",
+  "phrases": [
+    "make a waterfall flow without moving the model",
+    "conveyor belt surface should move while the belt object stays still",
+    "cloud shadows drifting over the ground as a moving picture",
+    "tank tracks should run around without animating every single link",
+    "the booster arrows on mario kart tracks that keep running forward",
+    "the texture glides downward forever and never ends",
+    "endless moving texture on still object",
+    "like the rolling painted paper behind a puppet theater"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Unity Shader Graph: Tiling And Offset node",
+      "url": "https://docs.unity3d.com/Packages/com.unity.shadergraph@14.0/manual/Tiling-And-Offset-Node.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "simonschreibt.de",
+      "url": "https://simonschreibt.de/gat/battlefield-bad-company-2-smoke-column/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

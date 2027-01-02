@@ -13,20 +13,7 @@
     "project file index editor query tags",
     "librarian asking, who keeps the card catalog of all the files in a game editor"
   ],
-  "examples": [
-    {
-      "work": "Unity",
-      "kind": "software",
-      "year": null,
-      "how": "The Asset Database tracks the files in a project."
-    },
-    {
-      "work": "Unreal Engine",
-      "kind": "software",
-      "year": null,
-      "how": "The Asset Registry supplies the editor's Content Browser with asset information."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Asset Registry in Unreal Engine",

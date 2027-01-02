@@ -13,20 +13,7 @@
     "underwater air particles rising wake",
     "the fizzy pearls in the fish tank, how do i make them in 3d"
   ],
-  "examples": [
-    {
-      "work": "Subnautica",
-      "kind": "game",
-      "year": 2014,
-      "how": "Bubbles rise around the diver under water."
-    },
-    {
-      "work": "Finding Nemo",
-      "kind": "film",
-      "year": 2003,
-      "how": "Bubbles rise in the ocean and in the dentist's fish tank."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Liquid Particles - Blender Manual",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Bubble (physics) (Wikipedia)",
+      "title": "Bubble (physics)",
       "url": "https://en.wikipedia.org/wiki/Bubble_(physics)",
       "kind": "reference",
       "checked": "2027-01-01"

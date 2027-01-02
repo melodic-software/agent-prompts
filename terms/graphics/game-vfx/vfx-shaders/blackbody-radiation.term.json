@@ -13,14 +13,7 @@
     "heat glow color by degrees",
     "smiths read the heat from the color of the iron, is there a table"
   ],
-  "examples": [
-    {
-      "work": "Blender",
-      "kind": "software",
-      "year": null,
-      "how": "A Blackbody node turns a temperature into a light color."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Light Emission, Physically Based Rendering",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Black-body radiation, Wikipedia",
+      "title": "Black-body radiation",
       "url": "https://en.wikipedia.org/wiki/Black-body_radiation",
       "kind": "reference",
       "checked": "2027-01-01"

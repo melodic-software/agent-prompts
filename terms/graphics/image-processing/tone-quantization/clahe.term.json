@@ -13,20 +13,7 @@
     "local contrast tiles with limit",
     "vet here, the dog's lung scan should be clearer in every corner, without more speckle"
   ],
-  "examples": [
-    {
-      "work": "Graphics Gems IV",
-      "kind": "book",
-      "year": 1994,
-      "how": "Contains Karel Zuiderveld's chapter and code for the method"
-    },
-    {
-      "work": "OpenCV",
-      "kind": "software",
-      "year": null,
-      "how": "Provides it as a ready-made contrast function"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Histograms - 2: Histogram Equalization - OpenCV",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Adaptive histogram equalization",
+      "title": "CLAHE",
       "url": "https://en.wikipedia.org/wiki/CLAHE",
       "kind": "reference",
       "checked": "2027-01-01"

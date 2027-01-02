@@ -13,14 +13,7 @@
     "2d square split in four repeatedly",
     "fold the sheet in quarters, then fold again only the quarter with many ants"
   ],
-  "examples": [
-    {
-      "work": "H.265/HEVC",
-      "kind": "standard",
-      "year": 2013,
-      "how": "Splits picture blocks into four again and again where there is fine detail."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Quadtree",

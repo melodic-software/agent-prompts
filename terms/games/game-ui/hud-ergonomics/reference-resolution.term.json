@@ -13,26 +13,7 @@
     "base screen size menu design",
     "like a sewing pattern in one size that gets enlarged for everybody else"
   ],
-  "examples": [
-    {
-      "work": "Celeste",
-      "kind": "game",
-      "year": 2018,
-      "how": "Its pixel art is drawn small and enlarged to the screen."
-    },
-    {
-      "work": "Godot Engine",
-      "kind": "software",
-      "year": null,
-      "how": "Projects set a base window size that is stretched to the screen."
-    },
-    {
-      "work": "Unity",
-      "kind": "software",
-      "year": null,
-      "how": "Its interface system scales layouts from a size that developers choose."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Canvas Scaler - Unity UI",

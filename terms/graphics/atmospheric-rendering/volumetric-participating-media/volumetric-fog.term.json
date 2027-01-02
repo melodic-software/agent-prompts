@@ -13,26 +13,7 @@
     "real 3d mist lit drifting",
     "in this game you could almost catch the mist in a jar, how is that done"
   ],
-  "examples": [
-    {
-      "work": "Alan Wake 2",
-      "kind": "game",
-      "year": 2023,
-      "how": "Dense forest mist catches the beam of the flashlight."
-    },
-    {
-      "work": "Red Dead Redemption 2",
-      "kind": "game",
-      "year": 2018,
-      "how": "Morning mist lies over swamps and valleys and catches light."
-    },
-    {
-      "work": "Assassin's Creed IV: Black Flag",
-      "kind": "game",
-      "year": 2013,
-      "how": "Hazy jungle air shows sunlight and shadows within it."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Volumetric fog and fog volumes, Godot documentation",

@@ -1,0 +1,37 @@
+{
+  "term": "Equirectangular projection",
+  "aka": ["equirectangular image", "lat-long", "latitude-longitude map"],
+  "meaning": "One flat picture, twice as wide as high, that holds the view in every direction around you, laid out like a world map and badly stretched at top and bottom.",
+  "definition": "Mapping of a full sphere onto a 2:1 image, with longitude horizontal and latitude vertical.",
+  "phrases": [
+    "360 photo looks stretched along the top and bottom edges",
+    "which picture layout do I need for a full surrounding sky",
+    "upload a video for headsets where viewers can look all around",
+    "my panorama camera gives me a weird 2:1 picture, what is that layout called",
+    "the flat bent-looking jpeg that a ricoh theta saves",
+    "straight buildings look curved and the floor is smeared over the whole bottom",
+    "panorama flat format two to one",
+    "peel an orange and iron the skin into a rectangle, but for photos"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "support.apple.com",
+      "url": "https://support.apple.com/guide/final-cut-pro/ver90ba496f/10.6/mac/11.5.1",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "borisfx.com",
+      "url": "https://borisfx.com/blog/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Equirectangular projection",
+      "url": "https://en.wikipedia.org/wiki/Equirectangular_projection",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

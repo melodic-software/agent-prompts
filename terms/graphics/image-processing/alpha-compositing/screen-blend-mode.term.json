@@ -13,20 +13,7 @@
     "lightening layer mode drops black",
     "mom wants the fireworks on the family photo without the dark sky around them"
   ],
-  "examples": [
-    {
-      "work": "Adobe After Effects",
-      "kind": "software",
-      "year": null,
-      "how": "Editors lay sparks and flames filmed on black over footage."
-    },
-    {
-      "work": "Adobe Photoshop",
-      "kind": "software",
-      "year": null,
-      "how": "A layer setting that makes black in the layer vanish."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Roto, Nuke documentation",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Blend modes (Wikipedia)",
+      "title": "Blend modes",
       "url": "https://en.wikipedia.org/wiki/Blend_modes",
       "kind": "reference",
       "checked": "2027-01-01"

@@ -13,14 +13,7 @@
     "no half saved data ever",
     "a contract counts when both have signed, half a signature is no contract"
   ],
-  "examples": [
-    {
-      "work": "SQLite",
-      "kind": "software",
-      "year": null,
-      "how": "Commits changes so that a crash leaves all or none of them."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Atomic Block Writes, Linux kernel documentation",

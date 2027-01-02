@@ -1,0 +1,44 @@
+{
+  "term": "Render farm",
+  "aka": [],
+  "meaning": "Hundreds of computers in racks share the work of calculating an animated film: each takes different frames, so the pictures are finished in days instead of years.",
+  "definition": "Computer cluster that renders frames of a film or animation in parallel.",
+  "phrases": [
+    "room full of computers calculating the frames of an animated movie",
+    "my animation would take months to calculate on one computer",
+    "can I rent many machines to finish my 3D film",
+    "deadline next week and my laptop manages ten frames a night, can many machines help",
+    "pixar's room with 117 sun computers that worked day and night on toy story",
+    "rows of humming black boxes and each one is busy with a different picture of the cartoon",
+    "many computers finishing animation frames together",
+    "do cartoon studios really have a barn with computers instead of cows"
+  ],
+  "examples": [
+    {
+      "work": "Toy Story",
+      "kind": "film",
+      "year": 1995,
+      "how": "Pixar calculated its frames on more than a hundred networked computers."
+    }
+  ],
+  "sources": [
+    {
+      "title": "opentoonz.readthedocs.io",
+      "url": "https://opentoonz.readthedocs.io/en/latest/production_workflow.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Render farm",
+      "url": "https://en.wikipedia.org/wiki/Render_farm",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "rebusfarm.net",
+      "url": "https://rebusfarm.net/blog/what-is-cgi-animation",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

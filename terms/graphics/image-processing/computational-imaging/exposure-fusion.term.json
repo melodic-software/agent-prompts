@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Exposure Fusion (Mertens, Kautz and Van Reeth)",
-      "kind": "paper",
-      "year": 2007,
-      "how": "Introduced the method with contrast, saturation and exposedness weights."
-    },
-    {
       "work": "Enfuse",
       "kind": "software",
       "year": null,
@@ -29,7 +23,7 @@
   ],
   "sources": [
     {
-      "title": "Exposure fusion - Wikipedia",
+      "title": "Exposure fusion",
       "url": "https://en.wikipedia.org/wiki/Exposure_fusion",
       "kind": "reference",
       "checked": "2027-01-01"

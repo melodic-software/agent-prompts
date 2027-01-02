@@ -1,0 +1,38 @@
+{
+  "term": "Lobby owner",
+  "aka": ["lobby host"],
+  "meaning": "Of the friends gathered in the waiting room before a match, the one person who may change the settings, remove people and press start.",
+  "definition": "Lobby member with authority over its settings, invitations, kicks and match start.",
+  "phrases": [
+    "why can only one of us press start in the waiting room",
+    "let one person in the group pick the map and kick others",
+    "the person who made our party game room left, who is in charge now",
+    "i can't change the map in our room, it's greyed out, only jonas can",
+    "among us, the one who made the room sets the number of impostors and starts",
+    "there's a little crown next to my name and only i have the start button",
+    "room leader settings kick start",
+    "who is the boss of the waiting room when we all want to play"
+  ],
+  "examples": [
+    {
+      "work": "Among Us",
+      "kind": "game",
+      "year": 2018,
+      "how": "The host of a room changes the rules and starts the round."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Steam Matchmaking & Lobbies - Steamworks Documentation",
+      "url": "https://partner.steamgames.com/doc/features/multiplayer/matchmaking",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "learn.microsoft.com",
+      "url": "https://learn.microsoft.com/en-us/xbox/playfab/multiplayer/lobby/lobby-and-matchmaking",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

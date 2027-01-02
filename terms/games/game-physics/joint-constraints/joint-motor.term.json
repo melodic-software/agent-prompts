@@ -13,20 +13,7 @@
     "self-turning hinge target speed",
     "puppet with little engines in elbows and knees instead of strings"
   ],
-  "examples": [
-    {
-      "work": "Besiege",
-      "kind": "game",
-      "year": 2015,
-      "how": "Powered wheels and hinges drive machines that players build."
-    },
-    {
-      "work": "Box2D",
-      "kind": "software",
-      "year": null,
-      "how": "Several joint types offer a motor with a target speed."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Box2D documentation: Simulation",

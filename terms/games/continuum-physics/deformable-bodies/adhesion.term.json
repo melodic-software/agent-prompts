@@ -13,14 +13,7 @@
     "surfaces stick together pull apart slowly",
     "why does snow hold on to my wool gloves, asks my daughter"
   ],
-  "examples": [
-    {
-      "work": "World of Goo",
-      "kind": "game",
-      "year": 2008,
-      "how": "Some goo balls stick to surfaces and hold a structure there."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "MuJoCo documentation: Computation",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Adhesion (Wikipedia)",
+      "title": "Adhesion",
       "url": "https://en.wikipedia.org/wiki/Adhesion",
       "kind": "reference",
       "checked": "2027-01-01"

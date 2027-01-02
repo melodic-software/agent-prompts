@@ -19,24 +19,6 @@
       "kind": "game",
       "year": 2023,
       "how": "An optional mode lights its forest and town with it."
-    },
-    {
-      "work": "Cyberpunk 2077",
-      "kind": "game",
-      "year": 2020,
-      "how": "An optional mode lights the whole city with it."
-    },
-    {
-      "work": "Quake II RTX",
-      "kind": "game",
-      "year": 2019,
-      "how": "Relights the 1997 shooter entirely with followed light paths."
-    },
-    {
-      "work": "Big Hero 6",
-      "kind": "film",
-      "year": 2014,
-      "how": "The first Disney feature rendered with the studio's Hyperion path tracer."
     }
   ],
   "sources": [
@@ -47,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Path tracing - Wikipedia",
+      "title": "Path tracing",
       "url": "https://en.wikipedia.org/wiki/Path_tracing",
       "kind": "reference",
       "checked": "2027-01-01"

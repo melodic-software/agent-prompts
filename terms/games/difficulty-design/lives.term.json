@@ -1,0 +1,57 @@
+{
+  "term": "Lives",
+  "aka": ["Lives system"],
+  "meaning": "You have a small number of chances, often shown as little hearts or figures. Each mistake takes one away, and when none are left, it is over.",
+  "definition": "Limited stock of attempts, one lost per death, whose exhaustion means game over.",
+  "phrases": [
+    "three little ships in the corner, one disappears when I die",
+    "allow a few mistakes before the player loses everything",
+    "Pac-Man icons at the bottom that show my remaining tries",
+    "one mistake and it's all over is too cruel, give players a few goes",
+    "donkey kong starts me with three marios and shows the spare ones at the top",
+    "i fall, one of my three little men vanishes and i start the stage again",
+    "three chances then game over",
+    "three strikes and you're out, like baseball, but with little men on the screen"
+  ],
+  "examples": [
+    {
+      "work": "Bloons TD 6",
+      "kind": "game",
+      "year": 2018,
+      "how": "Balloons that slip through the defenses reduce the player's remaining stock."
+    },
+    {
+      "work": "Candy Crush Saga",
+      "kind": "game",
+      "year": 2012,
+      "how": "Failing a level costs one; they refill over time."
+    },
+    {
+      "work": "Super Mario Bros.",
+      "kind": "game",
+      "year": 1985,
+      "how": "Mario starts with three and can earn more."
+    },
+    {
+      "work": "Pac-Man",
+      "kind": "game",
+      "year": 1980,
+      "how": "Icons at the screen's edge show how many remain."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Life (video games)",
+      "url": "https://en.wikipedia.org/wiki/Life_(video_games)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "how punishment systems hurt gameplay",
+      "url": "https://www.gamedeveloper.com/design/how-punishment-systems-hurt-gameplay",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

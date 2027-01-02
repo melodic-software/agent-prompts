@@ -13,20 +13,7 @@
     "live camera view on object surface",
     "magic picture on the wall where you see the other room moving"
   ],
-  "examples": [
-    {
-      "work": "Half-Life 2",
-      "kind": "game",
-      "year": 2004,
-      "how": "Monitors in the world show live views of characters elsewhere."
-    },
-    {
-      "work": "Duke Nukem 3D",
-      "kind": "game",
-      "year": 1996,
-      "how": "Security screens show what cameras in other rooms see."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Render to texture",

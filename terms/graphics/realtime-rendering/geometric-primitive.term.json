@@ -1,0 +1,31 @@
+{
+  "term": "Geometric primitive",
+  "aka": ["graphics primitive", "primitive"],
+  "meaning": "One of the simplest building blocks, such as a point, line, triangle or ball, from which bigger shapes are made.",
+  "definition": "Basic shape from which more complex geometry is built or rendered.",
+  "phrases": [
+    "simplest shapes that models are built from",
+    "start a model from a cube or ball",
+    "what basic pieces does the graphics chip draw",
+    "i want to block out my level with simple ready made shapes first",
+    "the add mesh menu with cube, sphere and cylinder, or gl_lines and gl_points",
+    "the card only ever seems to draw dots, lines and three sided things",
+    "basic building shape point line triangle",
+    "the alphabet blocks that every fancy model is spelled with"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary of computer graphics",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_graphics",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mechanics 2: Linear and Rotational Dynamics - 3D Math Primer for Graphics and Game Development",
+      "url": "https://gamemath.com/book/dynamics.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "term": "Eye buffer",
+  "aka": ["eye texture"],
+  "meaning": "The off-screen picture that a headset app draws separately for the left and right view, before the system bends it for the lenses; its size decides how sharp everything looks.",
+  "definition": "Per-eye render target that the compositor distorts for the lenses before display.",
+  "phrases": [
+    "Small text in my VR app is blurry, which picture size do I raise?",
+    "Draw each side's image at higher resolution before the headset warps it",
+    "Headset performance tool lists a width and height smaller than the panel",
+    "raise the hidden image resolution so signs in my vr game are legible",
+    "quest 2 tool says 1440 by 1584 per side, what is that",
+    "capture tool shows two plain pictures side by side before they get bent round",
+    "per eye picture size before warping",
+    "photographer asks where the two raw shots are kept before the lens correction"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "XRSettings.eyeTextureResolutionScale, Unity Scripting API",
+      "url": "https://docs.unity3d.com/ScriptReference/XR.XRSettings-eyeTextureResolutionScale.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "A VR Frame’s Life",
+      "url": "https://developers.meta.com/vr/blog/a-vr-frames-life/",
+      "kind": "official",
+      "checked": "2027-01-02"
+    }
+  ]
+}

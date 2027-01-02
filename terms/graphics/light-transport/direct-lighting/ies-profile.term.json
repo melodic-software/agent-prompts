@@ -13,20 +13,7 @@
     "lamp beam shape file download",
     "as an electrician i know the maker's egg-shaped curve, how do i get it into a 3d program"
   ],
-  "examples": [
-    {
-      "work": "Blender",
-      "kind": "software",
-      "year": null,
-      "how": "Its Cycles renderer reads such files through a texture node."
-    },
-    {
-      "work": "Unreal Engine",
-      "kind": "software",
-      "year": null,
-      "how": "Lets point, spot and rectangular lights load such files."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "IES Profiles, Unity HDRP",

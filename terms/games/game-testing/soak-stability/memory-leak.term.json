@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Amazon Web Services outage of October 2012",
-      "kind": "event",
-      "year": 2012,
-      "how": "A leak in a monitoring agent on storage servers set off the outage."
-    },
-    {
       "work": "Valgrind",
       "kind": "software",
       "year": null,

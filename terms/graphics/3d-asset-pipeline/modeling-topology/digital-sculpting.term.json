@@ -1,0 +1,44 @@
+{
+  "term": "Digital sculpting",
+  "aka": ["3D sculpting"],
+  "meaning": "Shaping a figure on the computer as if it were clay, by pushing, pulling, pinching and smoothing its surface with a brush.",
+  "definition": "3D modeling by brushes that push, pull, smooth and pinch a very dense mesh like clay.",
+  "phrases": [
+    "model a monster like clay instead of moving single points",
+    "add wrinkles and muscles with a pen on a 3D body",
+    "which technique artists use for detailed creature heads in films",
+    "moving single points is too slow for my dragon, i want to smear it into shape",
+    "zbrush timelapse where a plain ball turns into a monster head",
+    "i press the pen on a grey ball and it bulges like dough",
+    "virtual clay brush for figures",
+    "i am a potter, can i shape busts on a tablet without the mess"
+  ],
+  "examples": [
+    {
+      "work": "Blender",
+      "kind": "software",
+      "year": null,
+      "how": "Has its own mode with clay, crease and smooth brushes."
+    },
+    {
+      "work": "ZBrush",
+      "kind": "software",
+      "year": null,
+      "how": "Built around brushes that shape very dense models."
+    }
+  ],
+  "sources": [
+    {
+      "title": "unity.com",
+      "url": "https://unity.com/glossary/3d-modeling",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Digital sculpting",
+      "url": "https://en.wikipedia.org/wiki/Digital_sculpting",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -13,20 +13,7 @@
     "image storing how far to edge",
     "like a map that says at every spot how many steps it is to the coast"
   ],
-  "examples": [
-    {
-      "work": "Dreams",
-      "kind": "game",
-      "year": 2019,
-      "how": "Sculptures that players make are based on this kind of data."
-    },
-    {
-      "work": "Improved Alpha-Tested Magnification for Vector Textures and Special Effects",
-      "kind": "paper",
-      "year": 2007,
-      "how": "Valve's method for sharp signs and letters in games."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Distance Field Soft Shadows, Unreal Engine",

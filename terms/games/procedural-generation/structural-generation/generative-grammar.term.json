@@ -1,0 +1,37 @@
+{
+  "term": "Generative grammar",
+  "aka": ["Replacement grammar"],
+  "meaning": "A set of rules that swaps each placeholder for one of several options, which may hold further placeholders, until a complete sentence, quest or level comes out.",
+  "definition": "Set of replacement rules that expands a start symbol step by step into finished content.",
+  "phrases": [
+    "make endless tavern names by filling blanks with random word lists",
+    "write rules once and get many different quests or stories",
+    "Twitter bot that fills a sentence template with random parts inside parts",
+    "my villagers all say the same line, i want variety from a few templates",
+    "mad libs, but the blanks can contain more blanks",
+    "a word between hash signs gets replaced by an animal, a color or another line",
+    "text rules nested random replacements",
+    "chomsky did something like it for languages, now i want it for game stories"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "wi.uni-muenster.de",
+      "url": "https://www.wi.uni-muenster.de/sites/wi/files/users/mpreu_02/games-material/ba-vm-ss2015/marco_niemann_-_constructive_generation_methods_for_dungeons_-_thesis.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "repository.tudelft.nl",
+      "url": "https://repository.tudelft.nl/file/File_4d2961c4-b974-4ad2-b63a-75a4f25d2881",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "pcgbook.com",
+      "url": "https://www.pcgbook.com/chapter03.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

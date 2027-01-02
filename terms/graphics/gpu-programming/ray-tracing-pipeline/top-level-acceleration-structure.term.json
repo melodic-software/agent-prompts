@@ -13,20 +13,7 @@
     "scene level list of objects for rays",
     "stage plan for light rays: which prop stands where, and the props themselves are described elsewhere"
   ],
-  "examples": [
-    {
-      "work": "DirectX Raytracing",
-      "kind": "standard",
-      "year": 2018,
-      "how": "Requires one for the scene when rays are traced."
-    },
-    {
-      "work": "Vulkan",
-      "kind": "standard",
-      "year": 2016,
-      "how": "Its ray tracing extensions divide the search structure into two levels."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "DirectX Raytracing (DXR) Functional Spec",

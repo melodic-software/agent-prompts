@@ -13,14 +13,7 @@
     "allowed push directions without slipping",
     "ladder against a wall, how slanted may it stand before its feet shoot away"
   ],
-  "examples": [
-    {
-      "work": "MuJoCo",
-      "kind": "software",
-      "year": null,
-      "how": "Lets users choose elliptic or pyramidal friction cones."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "MuJoCo documentation: Computation",

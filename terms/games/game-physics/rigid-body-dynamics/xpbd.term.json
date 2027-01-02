@@ -13,14 +13,7 @@
     "cloth softness independent of solver passes",
     "i sew, and silk must stay silk in the simulator whatever accuracy i pick"
   ],
-  "examples": [
-    {
-      "work": "XPBD: Position-Based Simulation of Compliant Constrained Dynamics",
-      "kind": "paper",
-      "year": 2016,
-      "how": "Macklin, Müller and Chentanez introduce the method in this paper."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Solver2D (Box2D blog)",

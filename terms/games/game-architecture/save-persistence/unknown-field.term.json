@@ -13,14 +13,7 @@
     "unrecognized data from newer version",
     "form has a box i have never seen, ignore it or pass it on"
   ],
-  "examples": [
-    {
-      "work": "Protocol Buffers",
-      "kind": "software",
-      "year": null,
-      "how": "Parsers keep fields that they do not recognize when reading binary messages."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Protocol Buffers: Language Guide (proto 3)",

@@ -1,0 +1,45 @@
+{
+  "term": "Bullet hell",
+  "aka": ["Danmaku", "danmaku shooter", "bullet hell shooter", "bullet curtain"],
+  "meaning": "You fly a tiny ship while hundreds of glowing shots fill the screen in spirals and fans, and you squeeze through the narrow gaps.",
+  "definition": "Shoot 'em up with dense, patterned enemy fire and a tiny player hitbox.",
+  "phrases": [
+    "screen full of pretty shot patterns and my ship barely fits between them",
+    "I want a spaceship game where dodging matters more than aiming",
+    "what kind of game is Touhou",
+    "training my reactions until i can slip between shots with one pixel to spare",
+    "ikaruga, the ship that flips between black and white under a rain of shots",
+    "purple and pink dots come in flower shapes and only the middle of my ship counts",
+    "dodge dense shot patterns, tiny ship",
+    "running through a sprinkler without getting wet, but with spaceships"
+  ],
+  "examples": [
+    {
+      "work": "Mushihimesama",
+      "kind": "game",
+      "year": 2004,
+      "how": "Giant insects cover the screen with dense shot patterns."
+    },
+    {
+      "work": "DoDonPachi",
+      "kind": "game",
+      "year": 1997,
+      "how": "Small planes weave through heavy enemy fire while chaining kills."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Bullet hell",
+      "url": "https://en.wikipedia.org/wiki/Bullet_hell",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "the 1 pixel collision box",
+      "url": "https://gamedeveloper.com/design/the-1-pixel-collision-box",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

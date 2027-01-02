@@ -13,14 +13,7 @@
     "remember previous impulses, stable stacking",
     "when i estimate i begin from yesterday's answer, can stacked crates do that too"
   ],
-  "examples": [
-    {
-      "work": "Box2D",
-      "kind": "software",
-      "year": null,
-      "how": "The engine reuses stored contact impulses to keep stacks stable."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Solver2D (Box2D blog)",

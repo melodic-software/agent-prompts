@@ -13,14 +13,7 @@
     "arrow leaning toward open sky",
     "my corner plant leans to the window, points on a 3d model can too"
   ],
-  "examples": [
-    {
-      "work": "Unreal Engine",
-      "kind": "software",
-      "year": null,
-      "how": "Materials accept such a texture to improve indirect light and reflections."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Godot Docs: Standard Material 3D",
@@ -35,7 +28,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Ambient occlusion, Wikipedia",
+      "title": "Ambient occlusion",
       "url": "https://en.wikipedia.org/wiki/Ambient_occlusion",
       "kind": "reference",
       "checked": "2027-01-01"

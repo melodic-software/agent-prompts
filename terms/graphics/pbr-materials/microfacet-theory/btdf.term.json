@@ -13,14 +13,7 @@
     "back side glow math, no mirror",
     "i grow tomatoes, how does milky greenhouse film scatter sun onto my plants"
   ],
-  "examples": [
-    {
-      "work": "Microfacet Models for Refraction through Rough Surfaces",
-      "kind": "paper",
-      "year": 2007,
-      "how": "Models light passing through rough glass, and names GGX."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Surface Reflection, Physically Based Rendering, 4th edition",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Bidirectional scattering distribution function (Wikipedia)",
+      "title": "Bidirectional scattering distribution function",
       "url": "https://en.wikipedia.org/wiki/Bidirectional_scattering_distribution_function",
       "kind": "reference",
       "checked": "2027-01-01"

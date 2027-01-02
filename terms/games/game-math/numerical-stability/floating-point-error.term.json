@@ -13,20 +13,7 @@
     "wrong last digits in decimals",
     "is my computer bad at maths, it gets simple change wrong by a tiny bit"
   ],
-  "examples": [
-    {
-      "work": "Outer Wilds",
-      "kind": "game",
-      "year": 2019,
-      "how": "Keeps the player at the world's center to avoid these errors."
-    },
-    {
-      "work": "Kerbal Space Program",
-      "kind": "game",
-      "year": 2011,
-      "how": "Huge distances made ships shake until the world was recentered."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "DirectX Raytracing (DXR) Functional Spec",

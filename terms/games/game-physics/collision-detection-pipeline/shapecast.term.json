@@ -13,14 +13,7 @@
     "wide probe first obstacle ahead",
     "mover: push a cardboard copy of the sofa through the hallway first and see where it jams"
   ],
-  "examples": [
-    {
-      "work": "Godot Engine",
-      "kind": "software",
-      "year": null,
-      "how": "Offers ready-made nodes that sweep a shape and report hits."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "ShapeCast3D (Godot Engine documentation)",

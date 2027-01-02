@@ -1,0 +1,31 @@
+{
+  "term": "Specular aliasing",
+  "aka": ["specular shimmer"],
+  "meaning": "Tiny bright glints on wet, metallic or bumpy surfaces flash on and off from frame to frame as the camera or object moves.",
+  "definition": "Flickering or jagged specular highlights from reflective detail smaller than the pixel sampling rate.",
+  "phrases": [
+    "wet road sparkles with flickering white dots when I move",
+    "shiny bumpy metal flickers in the distance",
+    "bright dots flash on and off on armor",
+    "rain level looks awful, every puddle edge blinks white as i walk",
+    "bloodborne wet cobbles twinkle like mad whenever i walk",
+    "knight's armor has white specks that come and go every frame",
+    "flickering highlights on shiny bumps",
+    "daddy, the road has christmas lights that go on and off"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "3D antialiasing (Godot documentation)",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/3d/3d_antialiasing.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "akaplanyan specular aa",
+      "url": "https://developer.download.nvidia.com/gameworks/events/GDC2016/akaplanyan_specular_aa.pdf",
+      "kind": "official",
+      "checked": "2027-01-02"
+    }
+  ]
+}

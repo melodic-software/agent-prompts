@@ -1,0 +1,31 @@
+{
+  "term": "Particle system",
+  "aka": [],
+  "meaning": "Smoke, sparks, rain or dust in a game made from hundreds of tiny pieces that appear, drift around and fade away.",
+  "definition": "Method that emits, simulates and renders many short-lived particles to form one effect.",
+  "phrases": [
+    "how do games make fire and sparks from lots of little dots",
+    "make a cloud of tiny bits burst out and fade",
+    "snow falling on a game menu as many small moving flakes",
+    "my campfire looks like a still picture and i want it to crackle",
+    "niagara or shuriken in unreal and unity, what is that kind of thing",
+    "lots of little glowing dots shoot out of the wand and vanish",
+    "emitter sparks smoke effect tiny pieces",
+    "the confetti maker that keeps spitting bits and they disappear"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary of computer graphics",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_graphics",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Chapter 23. High-Speed, Off-Screen Particles | NVIDIA Developer",
+      "url": "https://developer.nvidia.com/gpugems/gpugems3/part-iv-image-effects/chapter-23-high-speed-screen-particles",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

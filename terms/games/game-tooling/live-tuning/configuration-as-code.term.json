@@ -1,0 +1,37 @@
+{
+  "term": "Configuration as code",
+  "aka": ["config as code"],
+  "meaning": "Keeping a program's settings in text files with a full change history, so people can review, compare and undo them, instead of clicking through menus.",
+  "definition": "Managing system configuration as version-controlled, declarative files that automation applies.",
+  "phrases": [
+    "someone changed a setting in the menu and nobody knows who",
+    "undo a settings change the same way we undo program changes",
+    "build server settings should live in files beside our program",
+    "i want our limits and switches to go through a pull request like everything else",
+    "jenkins plugin that reads its whole setup from a yaml rather than the admin pages",
+    "no more ticking boxes, i edit a file and commit it",
+    "app settings in version control",
+    "sound engineer: note every knob on the mixing desk so i can go back to tuesday's"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Jenkins Configuration as Code",
+      "url": "https://www.jenkins.io/projects/jcasc/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "sre.google",
+      "url": "https://sre.google/workbook/monitoring/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "octopus.com",
+      "url": "https://octopus.com/devops/glossary/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -13,23 +13,10 @@
     "lift shadows only, keep sky detail",
     "every corner of the photo gets its own sunglasses or its own flashlight"
   ],
-  "examples": [
-    {
-      "work": "Photomatix",
-      "kind": "software",
-      "year": null,
-      "how": "Turns bracketed photos into one picture with detail in every area."
-    },
-    {
-      "work": "Unreal Engine",
-      "kind": "software",
-      "year": null,
-      "how": "Its Local Exposure settings recover shadows and highlights separately."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "Local tone mapping, Wikipedia",
+      "title": "Local tone mapping",
       "url": "https://en.wikipedia.org/wiki/Local_tone_mapping",
       "kind": "reference",
       "checked": "2027-01-01"

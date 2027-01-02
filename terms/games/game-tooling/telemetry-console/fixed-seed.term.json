@@ -13,26 +13,7 @@
     "random but same every time",
     "magician's prepared deck: looks shuffled, always in the same order"
   ],
-  "examples": [
-    {
-      "work": "Balatro",
-      "kind": "game",
-      "year": 2024,
-      "how": "Players can enter a seed to repeat the same run."
-    },
-    {
-      "work": "Slay the Spire",
-      "kind": "game",
-      "year": 2017,
-      "how": "Players can enter a seed to repeat the same run."
-    },
-    {
-      "work": "Minecraft",
-      "kind": "game",
-      "year": 2009,
-      "how": "The same seed creates the same world again."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Godot: random number generation",

@@ -1,0 +1,43 @@
+{
+  "term": "Rest length",
+  "aka": [],
+  "meaning": "How long a spring or a thread in simulated cloth is when nothing pulls or squeezes it, and the size it always tries to return to.",
+  "definition": "Length at which a spring or distance constraint exerts no force.",
+  "phrases": [
+    "how long should each spring be when nothing pulls on it",
+    "my simulated cloth is too tight, give it some extra slack",
+    "game rope keeps shrinking back to a set size after stretching",
+    "my bungee cord pulls while it hangs loose, which length do i set",
+    "sticks in world of goo stretch and then go back to how long they were",
+    "i pull the coil, let go, and it is exactly as long as before",
+    "normal length of an unpulled spring",
+    "seamstress here, how short must the digital elastic be set so it grips"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Vellum Constraints - Houdini documentation",
+      "url": "https://www.sidefx.com/docs/houdini/nodes/sop/vellumconstraints.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "phys-sim-book.github.io",
+      "url": "https://phys-sim-book.github.io/print.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "www-ui.is.s.u-tokyo.ac.jp",
+      "url": "https://www-ui.is.s.u-tokyo.ac.jp/~takeo/papers/cloth.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "gamemath.com",
+      "url": "https://gamemath.com/book/dynamics.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

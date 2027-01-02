@@ -1,0 +1,56 @@
+{
+  "term": "Lanczos resampling",
+  "aka": ["Lanczos filter", "Lanczos kernel"],
+  "meaning": "A way to enlarge or shrink a picture that stays very crisp, but can leave faint light or dark ripples beside hard edges.",
+  "definition": "Image resampling with a sinc kernel windowed by a wider sinc.",
+  "phrases": [
+    "sharpest usual choice when I shrink a photo",
+    "faint ghost lines beside edges after making my picture bigger",
+    "video converter setting for crisp scaling, slower than the default",
+    "shrinking photos for my blog, bicubic is too soft, what is the sharper one",
+    "irfanview resize list, the entry marked slowest",
+    "after scaling there is a thin ghost line next to the black bar",
+    "sharp resize filter slight ringing",
+    "resize setting that sounds like lancelot, makes small pictures crisp"
+  ],
+  "examples": [
+    {
+      "work": "FFmpeg",
+      "kind": "software",
+      "year": null,
+      "how": "Its video scaler offers the method as an option."
+    }
+  ],
+  "sources": [
+    {
+      "title": "oximedia-scaling 0.1.8",
+      "url": "https://docs.rs/crate/oximedia-scaling/latest/source/src/lanczos.rs",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Intel® Integrated Performance Primitives (Intel® IPP) Developer Guide and Reference",
+      "url": "https://www.intel.com/content/www/us/en/docs/ipp/developer-guide-reference/2022-2/resizelanczos.html",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Numerical Analysis of Diagonal-Preserving, Ripple-Minimizing and Low-Pass Image Resampling Methods",
+      "url": "https://arxiv.org/pdf/1204.4734",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Lanczos resampling",
+      "url": "https://en.wikipedia.org/wiki/Lanczos_resampling",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "github.com",
+      "url": "https://github.com/rgba-image/lanczos",
+      "kind": "community",
+      "checked": "2027-01-02"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "term": "Texture sampling",
+  "aka": ["texture lookup"],
+  "meaning": "Looking up the color at a certain spot of a picture that is wrapped on a 3D object.",
+  "definition": "Shader operation that reads a texture value at given coordinates, usually with filtering.",
+  "phrases": [
+    "get the color from an image at one spot in a shader",
+    "how does a 3D object know which part of its picture to show",
+    "read a value from an image while drawing each dot",
+    "my wall picture looks blurry or shimmering and i want to control how it is read",
+    "the texture2d function inside a shadertoy shader",
+    "i give two numbers between 0 and 1 and get back a colour",
+    "read picture colour at uv in shader",
+    "how the computer peeks at the wallpaper to colour one spot on the teapot"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary of computer graphics",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_graphics",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Chapter 25. Fast Filter-Width Estimates with Texture Maps | NVIDIA Developer",
+      "url": "https://developer.nvidia.com/gpugems/gpugems/part-iv-image-processing/chapter-25-fast-filter-width-estimates-texture-maps",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Image Texture",
+      "url": "https://www.pbr-book.org/3ed-2018/Texture/Image_Texture",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "WebGPU Shading Language",
+      "url": "https://www.w3.org/TR/WGSL/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "people.engr.tamu.edu",
+      "url": "https://people.engr.tamu.edu/schaefer/research/ParamAwareMIP.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

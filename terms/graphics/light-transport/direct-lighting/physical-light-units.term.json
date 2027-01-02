@@ -13,26 +13,7 @@
     "lux lumen candela in 3d engine",
     "can i set your computer lamps like my real studio ones, with my meter"
   ],
-  "examples": [
-    {
-      "work": "Moving Frostbite to Physically Based Rendering",
-      "kind": "paper",
-      "year": 2014,
-      "how": "Explains why and how a game engine adopted real light measures."
-    },
-    {
-      "work": "Godot",
-      "kind": "software",
-      "year": null,
-      "how": "Offers real measures for lights and camera as a project option."
-    },
-    {
-      "work": "Unity High Definition Render Pipeline",
-      "kind": "software",
-      "year": null,
-      "how": "Lights are set in lumens, candela, lux or nits."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Physical light and camera units - Godot documentation",

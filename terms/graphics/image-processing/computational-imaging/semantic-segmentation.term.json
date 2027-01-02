@@ -1,0 +1,43 @@
+{
+  "term": "Semantic segmentation",
+  "aka": [],
+  "meaning": "Software colors in every pixel of a photo by what it shows, such as road, sky or person, without telling one person from the next.",
+  "definition": "Segmentation that assigns every pixel a class, without separating instances of that class.",
+  "phrases": [
+    "label every pixel as road, sky, tree or person",
+    "computer view where all cars are blue and all people red",
+    "separate hair from skin everywhere in a portrait automatically",
+    "mowing robot must know exactly where the grass ends and the path begins",
+    "nvidia's gaugan turns painted blobs into a photo, i need the way back",
+    "photo filled in like a coloring book, one shade for sky, one for grass",
+    "pixel by pixel scene categories",
+    "paint all weeds in my drone picture one color and all wheat another"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Image Processing and Computer Vision",
+      "url": "https://www.mathworks.com/solutions/deep-learning/semantic-segmentation.html?s_tid=srchtitle",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "semantic segmentation",
+      "url": "https://docs.aws.amazon.com/sagemaker/latest/dg/semantic-segmentation.md",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Semantic segmentation",
+      "url": "https://en.wikipedia.org/wiki/Semantic_segmentation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is semantic segmentation?",
+      "url": "https://www.ibm.com/think/topics/semantic-segmentation",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    }
+  ]
+}

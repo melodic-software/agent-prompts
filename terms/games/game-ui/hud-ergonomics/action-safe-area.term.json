@@ -1,0 +1,37 @@
+{
+  "term": "Action-safe area",
+  "aka": ["Action safe", "Safe action area"],
+  "meaning": "A boundary just inside the edges of a television picture: important movement stays within it because some sets hide the outer rim. Lettering needs a still smaller boundary.",
+  "definition": "Safe area, larger than the title-safe area, that should contain all significant action.",
+  "phrases": [
+    "things near the edge of my video are hidden on some TVs",
+    "how close to the edge may a moving person get on television",
+    "outer of the two rectangles drawn over the preview in Premiere Pro",
+    "runner's feet get lost at the rim on some sets, how much margin for movement",
+    "final cut puts two boxes over the viewer, what is the bigger one for",
+    "a large rectangle near the border and a smaller one inside, i mean the large one",
+    "margin for moving people tv rim",
+    "i do choreography, how far out can dancers go before home viewers lose them"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "support.apple.com",
+      "url": "https://support.apple.com/guide/final-cut-pro/use-overlays-in-the-viewer-verded6d49d7/mac",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "helpx.adobe.com",
+      "url": "https://helpx.adobe.com/premiere/desktop/organize-media/edit-metadata/display-metadata-as-overlays.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Safe area (television)",
+      "url": "https://en.wikipedia.org/wiki/Safe_area_(television)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

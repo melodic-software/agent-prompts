@@ -13,20 +13,7 @@
     "shimmering hue changes with viewpoint",
     "the peacock feather is not blue or green, it keeps changing its mind"
   ],
-  "examples": [
-    {
-      "work": "A Practical Extension to Microfacet Theory for the Modeling of Varying Iridescence",
-      "kind": "paper",
-      "year": 2017,
-      "how": "Adds thin-film colors to the usual shading of rough surfaces."
-    },
-    {
-      "work": "Compact Disc",
-      "kind": "device",
-      "year": null,
-      "how": "The fine tracks on its underside split light into shifting colors."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Unity HDRP: StackLit master stack",
@@ -41,7 +28,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Iridescence (Wikipedia)",
+      "title": "Iridescence",
       "url": "https://en.wikipedia.org/wiki/Iridescence",
       "kind": "reference",
       "checked": "2027-01-01"

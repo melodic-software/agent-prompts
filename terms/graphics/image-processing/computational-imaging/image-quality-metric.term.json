@@ -13,14 +13,7 @@
     "automatic picture grade formula",
     "teacher that grades photos like homework, without human taste tests"
   ],
-  "examples": [
-    {
-      "work": "Image Quality Assessment: From Error Visibility to Structural Similarity",
-      "kind": "paper",
-      "year": 2004,
-      "how": "Introduced SSIM, which compares structure instead of only pixel errors."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "arxiv.org",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Image quality - Wikipedia",
+      "title": "Image quality assessment",
       "url": "https://en.wikipedia.org/wiki/Image_quality_assessment",
       "kind": "reference",
       "checked": "2027-01-01"

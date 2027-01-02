@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "SVG",
-      "kind": "standard",
-      "year": 2001,
-      "how": "Path data has commands for curves with one control point."
-    },
-    {
       "work": "TrueType",
       "kind": "standard",
       "year": 1991,
@@ -35,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Bézier curve",
+      "title": "Cubic Bézier curve",
       "url": "https://en.wikipedia.org/wiki/Cubic_B%C3%A9zier_curve",
       "kind": "reference",
       "checked": "2027-01-01"

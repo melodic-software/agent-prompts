@@ -1,0 +1,43 @@
+{
+  "term": "Gamepad",
+  "aka": ["control pad", "joypad"],
+  "meaning": "Thing you hold in both hands, with sticks and buttons under your thumbs, to play.",
+  "definition": "Handheld game controller with directional controls and buttons.",
+  "phrases": [
+    "thing with buttons I hold in both hands to play",
+    "want to play my PC game without keyboard and mouse",
+    "the handheld device that comes in the box with an Xbox",
+    "my wrists hurt on keyboard and i want to play from the couch",
+    "the dualsense thing that buzzes in your palms on playstation",
+    "two little sticks for thumbs and four coloured buttons on the right",
+    "handheld controller for playing games",
+    "grandma calls it the nintendo remote with two handles"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Input Bindings | Input System | 1.7.0",
+      "url": "https://docs.unity3d.com/Packages/com.unity.inputsystem@1.7/manual/ActionBindings.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "developer.apple.com",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/game-controls.md",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Nintendo Switch - Super Mario Wiki, the Mario encyclopedia",
+      "url": "https://www.mariowiki.com/Nintendo_Switch",
+      "kind": "community",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Joy-Con - SmashWiki, the Super Smash Bros. wiki",
+      "url": "https://www.ssbwiki.com/Joy-Con",
+      "kind": "community",
+      "checked": "2027-01-01"
+    }
+  ]
+}

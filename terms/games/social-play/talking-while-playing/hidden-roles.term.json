@@ -15,35 +15,35 @@
   ],
   "examples": [
     {
-      "work": "Among Us",
-      "kind": "game",
-      "year": 2018,
-      "how": "Crew members do not know which of them are impostors."
-    },
-    {
       "work": "Secret Hitler",
       "kind": "game",
       "year": 2016,
       "how": "Players are dealt secret parties, and the minority knows its members."
-    },
-    {
-      "work": "The Resistance: Avalon",
-      "kind": "game",
-      "year": 2012,
-      "how": "Loyal servants and evil minions are dealt in secret."
     }
   ],
   "sources": [
     {
-      "title": "Social deduction game, Wikipedia",
+      "title": "press-start.gla.ac.uk",
+      "url": "https://press-start.gla.ac.uk/press-start/article/download/6/24/232",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Social deduction game",
       "url": "https://en.wikipedia.org/wiki/Social_deduction_game",
       "kind": "reference",
       "checked": "2027-01-01"
     },
     {
-      "title": "en.wikipedia.com",
-      "url": "https://en.wikipedia.com/wiki/Card_game_video_game",
-      "kind": "reference",
+      "title": "A Field Guide to Hidden Role Games for Any Occasion",
+      "url": "https://nerdist.com/?p=868036",
+      "kind": "trade",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "hidden traitor",
+      "url": "https://www.skeletoncodemachine.com/p/hidden-traitor",
+      "kind": "trade",
       "checked": "2027-01-01"
     }
   ],

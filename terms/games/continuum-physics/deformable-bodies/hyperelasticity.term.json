@@ -1,0 +1,31 @@
+{
+  "term": "Hyperelasticity",
+  "aka": ["hyperelastic material"],
+  "meaning": "Describing how rubber or flesh can stretch to several times its length and spring back, by the energy stored in it rather than a fixed stiffness.",
+  "definition": "Elasticity model for large reversible strains, deriving stress from a strain energy function.",
+  "phrases": [
+    "computed rubber explodes or looks wrong when stretched very far",
+    "need a stretch formula for skin that works at huge deformations",
+    "cartoon belly that squashes flat and bounces back to shape",
+    "spring formulas go mad when my balloon skin is pulled to five times its size",
+    "party balloon that gets easier to blow up after the first puffs",
+    "i pull a washing-up glove really long and it snaps back",
+    "huge stretch rubber energy math",
+    "surgeon says skin pulls soft at first, then tight, which math does that"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "phys-sim-book.github.io",
+      "url": "https://phys-sim-book.github.io/print.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Hyperelastic material",
+      "url": "https://en.wikipedia.org/wiki/Hyperelastic_material",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

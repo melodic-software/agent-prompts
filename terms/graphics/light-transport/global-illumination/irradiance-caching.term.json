@@ -1,0 +1,31 @@
+{
+  "term": "Irradiance caching",
+  "aka": [],
+  "meaning": "Calculate the soft bounced light on matte surfaces at only a few spots, remember it, and blend between those spots for all points nearby.",
+  "definition": "Global illumination method computing diffuse indirect lighting at sparse points and interpolating between them.",
+  "phrases": [
+    "soft blotchy patches on white walls in my rendered room",
+    "avoid recalculating bounced light for every dot of a plain wall",
+    "old room renderings that first show scattered calculation dots",
+    "my plain walls take forever although the light hardly changes across them",
+    "old v-ray room setting that runs a few coarse passes before the real picture",
+    "i see dots gather in the corners and only a few in the middle of the wall",
+    "few wall spots, blend soft light between",
+    "like measuring at a few weather stations and guessing the towns between, but for wall brightness"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Practical Global Illumination with Irradiance Caching",
+      "url": "https://cgg.mff.cuni.cz/~jaroslav/papers/2008-irradiance_caching_class/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "www2.eecs.berkeley.edu",
+      "url": "https://www2.eecs.berkeley.edu/Pubs/TechRpts/2010/EECS-2010-79.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

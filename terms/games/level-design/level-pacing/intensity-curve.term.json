@@ -1,0 +1,32 @@
+{
+  "term": "Intensity curve",
+  "aka": ["Tension curve", "Interest curve", "intensity graph", "pacing graph"],
+  "meaning": "A line on a chart shows how exciting or stressful each part of a level is, so the team can plan peaks and calm stretches.",
+  "definition": "Graph of intended or observed intensity over a level or game, used to plan pacing.",
+  "phrases": [
+    "graph that shows when a level is exciting and when calm",
+    "my level feels equally stressful from start to finish",
+    "plan where the big fights and quiet moments go over time",
+    "players are worn out halfway through my level, show me the ups and downs",
+    "left 4 dead builds up the attack, then a quiet minute, drawn as a line",
+    "the line goes up at the boss and down when you just walk around",
+    "excitement line over level time",
+    "like the heartbeat line in the hospital, but for how thrilling a level is"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Pacing, The Level Design Book",
+      "url": "https://book.leveldesignbook.com/process/preproduction/pacing",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Sponsored By",
+      "url": "https://gamedeveloper.com/design/the-player-s-progress-designing-levels-for-mobile-puzzle-games",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

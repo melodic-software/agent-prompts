@@ -13,14 +13,7 @@
     "watch fixed cells, not moving bits",
     "counting cars at each corner versus tailing every car, but for smoke"
   ],
-  "examples": [
-    {
-      "work": "Stable Fluids",
-      "kind": "paper",
-      "year": 1999,
-      "how": "Jos Stam simulates swirling smoke on a grid that stays stable."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "developer.download.nvidia.com",

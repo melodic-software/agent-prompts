@@ -1,0 +1,43 @@
+{
+  "term": "RGB",
+  "aka": ["RGB color model"],
+  "meaning": "Making every color on a screen by mixing different amounts of red, green and blue light.",
+  "definition": "Additive color model that forms colors by mixing red, green and blue primaries.",
+  "phrases": [
+    "three numbers from 0 to 255 that describe a color",
+    "how do screens make all colors from only three lights",
+    "red, green and blue light mixed together gives white",
+    "i need to pick an exact colour for my website text by numbers",
+    "the three sliders in the ms paint custom colour window",
+    "looking very close at my telly i see tiny coloured stripes lighting up",
+    "light primaries mixing screen colour",
+    "my son says yellow is made from green and red on screens, how"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary of computer graphics",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_graphics",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Chapter 2: Color Theory - Chris Brejon",
+      "url": "https://chrisbrejon.com/cg-cinematography/chapter-2-color-theory/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What is RGB color model | Video Glossary | Mux",
+      "url": "https://www.mux.com/video-glossary/rgb-color-model",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "After Effects color basics | After Effects",
+      "url": "https://helpx.adobe.com/after-effects/desktop/adjust-colors/color-basics/color-basics.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

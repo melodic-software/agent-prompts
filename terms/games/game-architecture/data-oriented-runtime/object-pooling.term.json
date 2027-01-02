@@ -13,14 +13,7 @@
     "recycle bullets, not spawn and destroy",
     "bowling alley lends out shoes and takes them back, want that for my sparks"
   ],
-  "examples": [
-    {
-      "work": "Unity",
-      "kind": "software",
-      "year": null,
-      "how": "Includes ready-made pool classes for reusing objects."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Object pool pattern",

@@ -13,17 +13,10 @@
     "draw hidden, then swap the pictures",
     "a theater with two stages, one is rebuilt behind the curtain while the other one plays"
   ],
-  "examples": [
-    {
-      "work": "Conway's Game of Life",
-      "kind": "game",
-      "year": 1970,
-      "how": "Every cell's next state is worked out from the unchanged current generation."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "Multiple buffering, Wikipedia",
+      "title": "Double buffering",
       "url": "https://en.wikipedia.org/wiki/Double_buffering",
       "kind": "reference",
       "checked": "2027-01-01"

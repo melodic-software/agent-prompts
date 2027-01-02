@@ -13,14 +13,7 @@
     "camera rays start program",
     "the pitcher of the game: who throws the first ball for every dot of the picture"
   ],
-  "examples": [
-    {
-      "work": "Quake II RTX",
-      "kind": "game",
-      "year": 2019,
-      "how": "Its path-traced picture begins with rays launched by such shaders."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "DirectX Raytracing (DXR) Functional Spec",

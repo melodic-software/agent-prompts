@@ -13,20 +13,7 @@
     "shading layer white becomes invisible",
     "stacking colored cellophane in front of a window, each sheet makes it dimmer"
   ],
-  "examples": [
-    {
-      "work": "Adobe Photoshop",
-      "kind": "software",
-      "year": null,
-      "how": "Offers it in the blend mode menu of the layers panel."
-    },
-    {
-      "work": "Krita",
-      "kind": "software",
-      "year": null,
-      "how": "Painters use it for shadow layers and line art."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Compositing and Blending Level 1",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Blend modes (Wikipedia)",
+      "title": "Blend modes",
       "url": "https://en.wikipedia.org/wiki/Blend_modes",
       "kind": "reference",
       "checked": "2027-01-01"

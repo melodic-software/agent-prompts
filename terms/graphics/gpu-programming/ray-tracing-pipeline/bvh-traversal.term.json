@@ -13,14 +13,7 @@
     "ray walks down box tree nearest",
     "opening russian dolls one after another to find where the needle went in"
   ],
-  "examples": [
-    {
-      "work": "Understanding the Efficiency of Ray Traversal on GPUs",
-      "kind": "paper",
-      "year": 2009,
-      "how": "Aila and Laine compare ways to search the tree."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Physically Based Rendering: Bounding Volume Hierarchies",

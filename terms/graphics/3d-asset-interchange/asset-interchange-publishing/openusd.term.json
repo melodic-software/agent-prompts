@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Finding Dory",
-      "kind": "film",
-      "year": 2016,
-      "how": "Pixar used this scene description in making the film."
-    },
-    {
       "work": "Houdini",
       "kind": "software",
       "year": null,
@@ -41,7 +35,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "OpenUSD - Wikipedia",
+      "title": "OpenUSD",
       "url": "https://en.wikipedia.org/wiki/OpenUSD",
       "kind": "reference",
       "checked": "2027-01-01"

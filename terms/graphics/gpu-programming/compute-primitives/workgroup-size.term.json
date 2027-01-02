@@ -13,20 +13,7 @@
     "threads per team x y z",
     "how many kids should sit at one table when the class paints a giant poster"
   ],
-  "examples": [
-    {
-      "work": "WebGPU",
-      "kind": "standard",
-      "year": 2021,
-      "how": "Compute shaders state this size beside their entry point."
-    },
-    {
-      "work": "Unity",
-      "kind": "software",
-      "year": null,
-      "how": "Compute shaders state three thread numbers above their main function."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "WebGPU Shading Language",

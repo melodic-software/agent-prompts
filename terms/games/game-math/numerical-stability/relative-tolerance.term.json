@@ -13,20 +13,7 @@
     "allowed difference as percentage of value",
     "five grams matter on a letter, not on a truck, how do i program that"
   ],
-  "examples": [
-    {
-      "work": "NumPy",
-      "kind": "software",
-      "year": null,
-      "how": "Its function isclose combines a relative and an absolute limit."
-    },
-    {
-      "work": "Python",
-      "kind": "software",
-      "year": null,
-      "how": "Its function math.isclose accepts an allowed difference relative to the values."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "PEP 485 - A Function for testing approximate equality",

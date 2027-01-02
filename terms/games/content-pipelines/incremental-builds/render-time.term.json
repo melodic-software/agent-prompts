@@ -13,20 +13,7 @@
     "hours per frame 3d animation",
     "how long must a cartoon cook in the computer before it's ready"
   ],
-  "examples": [
-    {
-      "work": "Monsters University",
-      "kind": "film",
-      "year": 2013,
-      "how": "Pixar reported that a single frame took many hours to calculate."
-    },
-    {
-      "work": "Toy Story",
-      "kind": "film",
-      "year": 1995,
-      "how": "Single frames took from under an hour to many hours."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Rendering Animations (Blender Manual)",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Low-poly (Wikipedia)",
+      "title": "Low poly",
       "url": "https://en.wikipedia.org/wiki/Low_poly",
       "kind": "reference",
       "checked": "2027-01-01"

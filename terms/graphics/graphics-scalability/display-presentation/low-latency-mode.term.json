@@ -1,0 +1,31 @@
+{
+  "term": "Low-latency mode",
+  "aka": [],
+  "meaning": "An option that shortens the time between my mouse click and the reaction on screen by not letting finished work wait in line for the graphics card.",
+  "definition": "Setting that shortens the render queue to reduce input latency.",
+  "phrases": [
+    "mouse feels delayed although the game runs smoothly",
+    "make my clicks show up on screen sooner",
+    "NVIDIA Control Panel setting against delayed aiming in shooters",
+    "i lose duels because my shot comes out a blink too late",
+    "Valorant NVIDIA option with on plus boost that makes my clicks land sooner",
+    "i move the mouse and the view follows as if on a rubber band",
+    "less delay between click and picture",
+    "the kitchen should not cook ten plates ahead, only the one the guest orders now"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "docs.godotengine.org",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/rendering/jitter_stutter.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "System Latency Optimization Guide, NVIDIA",
+      "url": "https://www.nvidia.com/en-us/geforce/guides/gfecnt/202010/system-latency-optimization-guide/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

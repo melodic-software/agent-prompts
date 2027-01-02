@@ -1,0 +1,31 @@
+{
+  "term": "Transform hierarchy",
+  "aka": [],
+  "meaning": "Things are attached to other things: when the tank moves, its turret, gun and flag move along, yet each can still turn by itself.",
+  "definition": "Parent-child tree of objects in which each child's position, rotation and scale are relative to its parent.",
+  "phrases": [
+    "sword should move with the hand that holds it",
+    "attach objects so that they follow when I move the main one",
+    "when I turn the arm, the hand and fingers should turn too",
+    "the hat stays floating in the air when my character walks away",
+    "in blender i press ctrl p so the wheels go along with the car",
+    "i dragged the lamp onto the table in the list and now they move together",
+    "attached objects follow their parent",
+    "moon goes round the earth, earth round the sun, and i only push the sun"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "unity.com",
+      "url": "https://unity.com/glossary/scene-graph",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "doc.photonengine.com",
+      "url": "https://doc.photonengine.com/quantum/v3/video-tutorials/entity-prototypes",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -13,20 +13,7 @@
     "all in one web model file",
     "lunch box version, form, paint and movement packed together, not in loose bags"
   ],
-  "examples": [
-    {
-      "work": "Blender",
-      "kind": "software",
-      "year": null,
-      "how": "Exports a model with its textures as one such file."
-    },
-    {
-      "work": "Windows 3D Viewer",
-      "kind": "software",
-      "year": null,
-      "how": "Opens such files and lets people turn the model."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "glTF 2.0 Specification",

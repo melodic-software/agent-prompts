@@ -1,0 +1,44 @@
+{
+  "term": "Procedural modeling",
+  "aka": [],
+  "meaning": "Instead of shaping each building or tree by hand, you write rules, and the computer builds the 3D shapes, as many different ones as you need.",
+  "definition": "3D modeling by rules, algorithms or node networks, with parameters and random seeds yielding variations.",
+  "phrases": [
+    "make a whole city of different 3D buildings without building each one",
+    "let code build the 3D trees and rocks for me",
+    "game with endless planets whose shapes no artist made by hand",
+    "need a thousand houses, no two alike, and there are only two of us",
+    "the city in the matrix awakens demo, put up by rules rather than by hand",
+    "i change the seed number and get a different tree every time",
+    "rules that build 3d shapes",
+    "write the building code once and the streets fill themselves with houses"
+  ],
+  "examples": [
+    {
+      "work": "No Man's Sky",
+      "kind": "game",
+      "year": 2016,
+      "how": "Rules generate the planets, plants and creatures."
+    },
+    {
+      "work": "Houdini",
+      "kind": "software",
+      "year": null,
+      "how": "Artists connect nodes that generate and change geometry."
+    }
+  ],
+  "sources": [
+    {
+      "title": "unity.com",
+      "url": "https://unity.com/glossary/3d-modeling",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Procedural modeling",
+      "url": "https://en.wikipedia.org/wiki/Procedural_modeling",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

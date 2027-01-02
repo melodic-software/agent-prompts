@@ -1,0 +1,39 @@
+{
+  "term": "Grid-based dungeon crawler",
+  "aka": ["Grid-based dungeon crawling"],
+  "meaning": "My group moves through a maze one square at a time, turning only in quarter turns, and I see the corridors through the heroes' eyes.",
+  "definition": "Dungeon crawler, usually first-person and party-based, with tile-by-tile movement and 90-degree turns.",
+  "phrases": [
+    "old role-playing game with step by step walking in corridors",
+    "draw your own map while exploring square tunnels",
+    "like Legend of Grimrock or Etrian Odyssey",
+    "free movement makes me dizzy, i prefer going exactly one tile and turning ninety degrees",
+    "eye of the beholder on the amiga, sidestepping around spiders tile by tile",
+    "click, one field forward, click, turn left, brick wall, click, there's a pressure plate",
+    "tile steps, ninety degree turns, maze",
+    "a chess rook in a cellar, and i see the walls from inside"
+  ],
+  "examples": [
+    {
+      "work": "Legend of Grimrock",
+      "kind": "game",
+      "year": 2012,
+      "how": "Four prisoners descend through a mountain of traps and puzzles."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Dungeon crawl",
+      "url": "https://en.wikipedia.org/wiki/Dungeon_crawl",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "www.filfre.net",
+      "url": "https://www.filfre.net/?p=3803",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

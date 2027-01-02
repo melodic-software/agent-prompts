@@ -1,0 +1,31 @@
+{
+  "term": "Shadow linking",
+  "aka": [],
+  "meaning": "For each lamp, choose which things may block its light, so that a pole no longer throws a dark shape on the actor although it stands in the way.",
+  "definition": "Per-light selection of which objects cast shadows from that light.",
+  "phrases": [
+    "stop one object from blocking a certain lamp in my 3D scene",
+    "lamp should ignore the window frame but still light the room",
+    "remove a distracting shadow on the face in an animated shot",
+    "the lamp stand blocks my main lamp, but i need the stand in the picture",
+    "blender 4.0 novelty where a lamp skips the blocker i choose",
+    "i take the hat off the list and the face is bright although the hat is still on",
+    "choose what blocks each lamp",
+    "the pillar stays on stage but this one spotlight should go right through it"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Blender 4.0 release notes: Cycles",
+      "url": "https://developer.blender.org/docs/release_notes/4.0/cycles/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "chrisbrejon.com",
+      "url": "https://chrisbrejon.com/cg-cinematography/chapter-7-lighting-techniques/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

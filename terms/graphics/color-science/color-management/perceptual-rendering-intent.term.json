@@ -13,14 +13,7 @@
     "scale all colors down for print",
     "song too high for the choir, so transpose all of it, but for photo printing"
   ],
-  "examples": [
-    {
-      "work": "Adobe Photoshop",
-      "kind": "software",
-      "year": null,
-      "how": "Offered as a choice when converting or printing an image."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "CSS Color Module Level 4",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Rendering intent (Wikipedia)",
+      "title": "Perceptual intent",
       "url": "https://en.wikipedia.org/wiki/Perceptual_intent",
       "kind": "reference",
       "checked": "2027-01-01"

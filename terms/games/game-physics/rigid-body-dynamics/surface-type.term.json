@@ -1,0 +1,31 @@
+{
+  "term": "Surface type",
+  "aka": [],
+  "meaning": "A label on each floor or wall, such as wood, metal or grass, by which the game picks the right footstep sound, bullet mark and dust.",
+  "definition": "Category on a physics material that lets other systems choose effects such as footstep sounds.",
+  "phrases": [
+    "footsteps should sound different on gravel, wood and metal",
+    "bullets make sparks on steel but splinters on planks",
+    "tell the game which floor the player is standing on",
+    "i want puddles to splash and sand to crunch depending on where you walk",
+    "in counter-strike you hear whether someone walks on a grate or on dirt",
+    "i shoot the door and chips fly, i shoot the pipe and it clangs",
+    "floor tag picks step noise",
+    "sound man: each ground needs its own shoe noise, how does the engine know"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "dev.epicgames.com",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/artist-11-add-footstep-sounds-to-a-character",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "docs.flightsimulator.com",
+      "url": "https://docs.flightsimulator.com/msfs2024/retail/content-configuration/visualeffects/visual-effects/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -13,20 +13,7 @@
     "long list of if then lines",
     "the babysitter gets a note, if he cries do this, can a robot have one"
   ],
-  "examples": [
-    {
-      "work": "Final Fantasy XII",
-      "kind": "game",
-      "year": 2006,
-      "how": "Players order condition-and-action rules for each party member."
-    },
-    {
-      "work": "Age of Empires II: The Age of Kings",
-      "kind": "game",
-      "year": 1999,
-      "how": "Computer opponents run on scripts made of condition-and-action rules."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Cognitive Architectures for Language Agents",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Rule-based system (Wikipedia)",
+      "title": "Rule-based system",
       "url": "https://en.wikipedia.org/wiki/Rule-based_system",
       "kind": "reference",
       "checked": "2027-01-01"

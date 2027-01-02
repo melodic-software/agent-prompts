@@ -13,14 +13,7 @@
     "dot within outline yes or no",
     "count how often a line crosses the fence, odd means the sheep is in"
   ],
-  "examples": [
-    {
-      "work": "PostGIS",
-      "kind": "software",
-      "year": null,
-      "how": "Queries can ask whether a point lies within a region."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Box2D: Ghost Collisions",

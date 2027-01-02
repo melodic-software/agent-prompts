@@ -13,20 +13,7 @@
     "pass rounding leftovers to neighbors",
     "paying only in whole coins and carrying the missing cents over to the next shop"
   ],
-  "examples": [
-    {
-      "work": "An Adaptive Algorithm for Spatial Greyscale",
-      "kind": "paper",
-      "year": 1976,
-      "how": "Floyd and Steinberg present their well-known version of the method."
-    },
-    {
-      "work": "Adobe Photoshop",
-      "kind": "software",
-      "year": null,
-      "how": "Offers diffusion as a dither option for images with few colors."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "FFmpeg filters documentation",

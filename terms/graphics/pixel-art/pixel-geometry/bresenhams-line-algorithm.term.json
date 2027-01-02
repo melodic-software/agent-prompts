@@ -1,0 +1,31 @@
+{
+  "term": "Bresenham's line algorithm",
+  "aka": ["Bresenham line", "Bresenham algorithm"],
+  "meaning": "Draws a slanted straight line on a grid of pixels by stepping one square at a time and choosing the nearest one, using only whole numbers.",
+  "definition": "Line rasterization algorithm that picks the pixels nearest a straight line using only integer arithmetic.",
+  "phrases": [
+    "draw a straight slanted line on a pixel grid without decimals",
+    "which grid squares lie on a straight path between two tiles",
+    "classic method old computers used for drawing slanted lines dot by dot",
+    "no fractions on my little microcontroller, still want a diagonal from corner to corner",
+    "ms paint makes slanted lines out of little stairs, how does it pick the squares",
+    "go right, go right, then one up, and it looks like a slope",
+    "slanted pixel line, whole numbers only",
+    "cross-stitch pattern, which squares do i fill for a slanted line"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Bresenham's line algorithm",
+      "url": "https://en.wikipedia.org/wiki/Bresenham's_line_algorithm",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "coding destructible pixel terrain how to make everything explode gamedev 45t",
+      "url": "https://code.tutsplus.com/coding-destructible-pixel-terrain-how-to-make-everything-explode--gamedev-45t",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

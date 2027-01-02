@@ -1,0 +1,38 @@
+{
+  "term": "Optical see-through display",
+  "aka": ["OST", "optical see-through"],
+  "meaning": "Glasses with clear lenses through which I see the real room directly with my own eyes, while glowing digital images are reflected in on top.",
+  "definition": "See-through display whose partially transparent combiner lets real light through and adds virtual imagery.",
+  "phrases": [
+    "smart glasses with clear lenses that show floating images",
+    "why do holograms in AR glasses look ghostly and transparent",
+    "glasses that can't show black over the real world",
+    "i want digital notes before my eyes without ever looking at a camera picture",
+    "hololens and magic leap: if the battery dies i still see where i walk",
+    "switched off, they are just slightly dark glasses",
+    "transparent lens glasses, images reflected in",
+    "stage ghost trick with a tilted pane of glass, but worn on the nose"
+  ],
+  "examples": [
+    {
+      "work": "Microsoft HoloLens",
+      "kind": "device",
+      "year": null,
+      "how": "Wearers look through a clear visor at holograms in the room."
+    }
+  ],
+  "sources": [
+    {
+      "title": "unity.com",
+      "url": "https://unity.com/glossary/motion-to-photon-latency",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Augmented reality",
+      "url": "https://en.wikipedia.org/wiki/Augmented_reality",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

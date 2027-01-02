@@ -13,26 +13,7 @@
     "replace missing player during running match",
     "who finds a substitute when a shooter team loses a man in the middle"
   ],
-  "examples": [
-    {
-      "work": "Halo Infinite",
-      "kind": "game",
-      "year": 2021,
-      "how": "Social matches can receive new players after someone leaves."
-    },
-    {
-      "work": "Overwatch",
-      "kind": "game",
-      "year": 2016,
-      "how": "Quick play replaces players who leave a running match."
-    },
-    {
-      "work": "Team Fortress 2",
-      "kind": "game",
-      "year": 2007,
-      "how": "Casual matches take in new players while running."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Amazon GameLift FlexMatch: backfill existing games",
@@ -41,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Wikipedia: Gib (video gaming)",
+      "title": "Gib (video gaming)",
       "url": "https://en.wikipedia.org/wiki/Gib_(video_gaming)",
       "kind": "reference",
       "checked": "2027-01-01"

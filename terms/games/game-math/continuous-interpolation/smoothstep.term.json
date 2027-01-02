@@ -13,14 +13,7 @@
     "shader soft threshold with two edges",
     "dimmer stays dark up to one mark, brightens gently, is full at the second"
   ],
-  "examples": [
-    {
-      "work": "Shadertoy",
-      "kind": "website",
-      "year": null,
-      "how": "Shaders there often use it for soft edges and fades."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "smoothstep, OpenGL reference",

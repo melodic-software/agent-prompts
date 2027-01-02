@@ -13,20 +13,7 @@
     "line through ball two hits",
     "is the satellite's view of the other satellite blocked by the earth"
   ],
-  "examples": [
-    {
-      "work": "Ray Tracing in One Weekend",
-      "kind": "book",
-      "year": 2016,
-      "how": "Its first rendered object is a ball found with this calculation."
-    },
-    {
-      "work": "An Improved Illumination Model for Shaded Display",
-      "kind": "paper",
-      "year": 1980,
-      "how": "Its example pictures show shiny and transparent balls."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Line-sphere intersection",

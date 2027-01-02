@@ -13,20 +13,7 @@
     "wind force against speed car shape",
     "why does a feather come down slower than a stone, my kid wants to know"
   ],
-  "examples": [
-    {
-      "work": "Gran Turismo 7",
-      "kind": "game",
-      "year": 2022,
-      "how": "Driving close behind another car reduces it and brings more speed."
-    },
-    {
-      "work": "Kerbal Space Program",
-      "kind": "game",
-      "year": 2011,
-      "how": "Blunt rockets lose speed in the atmosphere; parachutes slow landings."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "help.figma.com",
@@ -41,7 +28,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Drag (physics) - Wikipedia",
+      "title": "Drag (physics)",
       "url": "https://en.wikipedia.org/wiki/Drag_(physics)",
       "kind": "reference",
       "checked": "2027-01-01"

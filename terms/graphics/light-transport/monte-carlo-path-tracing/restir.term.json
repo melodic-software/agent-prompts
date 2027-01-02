@@ -15,22 +15,10 @@
   ],
   "examples": [
     {
-      "work": "Portal with RTX",
-      "kind": "game",
-      "year": 2022,
-      "how": "Uses it for direct and bounced light in full ray tracing."
-    },
-    {
       "work": "Cyberpunk 2077",
       "kind": "game",
       "year": 2020,
       "how": "Its path-traced mode, added later, relies on it."
-    },
-    {
-      "work": "Spatiotemporal Reservoir Resampling for Real-Time Ray Tracing with Dynamic Direct Lighting",
-      "kind": "paper",
-      "year": 2020,
-      "how": "Introduced the method."
     }
   ],
   "sources": [

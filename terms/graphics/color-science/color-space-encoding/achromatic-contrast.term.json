@@ -13,20 +13,7 @@
     "light versus dark difference ignoring hue",
     "my colorblind uncle sees the sign only if one part is much darker"
   ],
-  "examples": [
-    {
-      "work": "WCAG 2.0",
-      "kind": "standard",
-      "year": 2008,
-      "how": "Requires a minimum light-dark difference between text and its background."
-    },
-    {
-      "work": "The Third Man",
-      "kind": "film",
-      "year": 1949,
-      "how": "Black-and-white night streets are built from strong light and deep shadow."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Understanding Success Criterion 1.4.3: Contrast (Minimum) - W3C",

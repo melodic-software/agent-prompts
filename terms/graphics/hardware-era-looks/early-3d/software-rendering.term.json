@@ -1,0 +1,38 @@
+{
+  "term": "Software rendering",
+  "aka": [],
+  "meaning": "The computer's main processor draws the whole 3D picture by itself, without help from a graphics card, as in early PC shooters.",
+  "definition": "Rendering performed entirely on the CPU, without graphics hardware.",
+  "phrases": [
+    "how did Doom draw 3D without a graphics card",
+    "run a 3D game on a computer that has no graphics chip",
+    "old PC shooter with big square pixels and few colors",
+    "graphics card died, can the main processor draw my game alone for now",
+    "half-life video menu offered opengl, direct3d and a third slow option",
+    "fan of the processor screams, the graphics card is at zero, and it looks pixelly",
+    "cpu draws 3d without gpu",
+    "doing the sums in your head because the calculator is at the shop, but for 3d pictures"
+  ],
+  "examples": [
+    {
+      "work": "Quake",
+      "kind": "game",
+      "year": 1996,
+      "how": "The original version drew its full 3D world on the main processor."
+    }
+  ],
+  "sources": [
+    {
+      "title": "unity.com",
+      "url": "https://unity.com/glossary/graphics-processing-unit-gpu",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Software rendering",
+      "url": "https://en.wikipedia.org/wiki/Software_rendering",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -13,14 +13,7 @@
     "dark pigment in hair",
     "grandpa went white, which ink ran out in his once black hair"
   ],
-  "examples": [
-    {
-      "work": "Physically Based Rendering",
-      "kind": "book",
-      "year": 2004,
-      "how": "This textbook computes hair color from pigment concentrations in its later editions."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Scattering from Hair - Physically Based Rendering, 4th edition",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Wikipedia: Eumelanin",
+      "title": "Eumelanin",
       "url": "https://en.wikipedia.org/wiki/Eumelanin",
       "kind": "reference",
       "checked": "2027-01-01"

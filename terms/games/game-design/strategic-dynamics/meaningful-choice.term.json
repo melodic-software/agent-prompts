@@ -15,22 +15,10 @@
   ],
   "examples": [
     {
-      "work": "Slay the Spire",
-      "kind": "game",
-      "year": 2017,
-      "how": "Each card reward can strengthen or dilute the deck."
-    },
-    {
       "work": "The Witcher 3: Wild Hunt",
       "kind": "game",
       "year": 2015,
       "how": "Quest decisions have consequences that may appear much later."
-    },
-    {
-      "work": "Papers, Please",
-      "kind": "game",
-      "year": 2013,
-      "how": "Helping a stranger can cost your family its income."
     }
   ],
   "sources": [
@@ -44,12 +32,6 @@
       "title": "Balancing Multiplayer Games, Part 1: Definitions (Sirlin.net)",
       "url": "https://www.sirlin.net/articles/balancing-multiplayer-games-part-1-definitions",
       "kind": "trade",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>",
-      "url": "https://dev.to/feed/nickkeepkind",
-      "kind": "community",
       "checked": "2027-01-01"
     }
   ]

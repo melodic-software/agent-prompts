@@ -1,0 +1,57 @@
+{
+  "term": "Clicker game",
+  "aka": ["clicker"],
+  "meaning": "You tap the same thing again and again to earn points, then spend them on helpers and upgrades so that each tap brings ever bigger numbers.",
+  "definition": "Incremental game driven by repeated clicking or tapping to earn currency for multiplying upgrades.",
+  "phrases": [
+    "silly game where I keep tapping a cookie and the numbers explode",
+    "I want a simple game about tapping to make huge numbers",
+    "browser game with a giant cookie and grandmas that bake",
+    "hands need something mindless during phone calls, just tapping and getting richer",
+    "tap titans, hammering on the glass so my hero hits the monster faster",
+    "each press gives one coin, then i buy a hand that presses for me",
+    "tap tap coins upgrades bigger numbers",
+    "my brother broke the mouse because he pressed it ten thousand times for gold"
+  ],
+  "examples": [
+    {
+      "work": "Clicker Heroes",
+      "kind": "game",
+      "year": 2014,
+      "how": "Pressing on monsters damages them, and gold hires heroes."
+    },
+    {
+      "work": "Cookie Clicker",
+      "kind": "game",
+      "year": 2013,
+      "how": "Pressing a giant cookie bakes cookies that buy bakers and factories."
+    },
+    {
+      "work": "Cow Clicker",
+      "kind": "game",
+      "year": 2010,
+      "how": "A satire of social games: press a cow every six hours."
+    }
+  ],
+  "sources": [
+    {
+      "title": "par.nsf.gov",
+      "url": "https://par.nsf.gov/servlets/purl/10061230",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Incremental game",
+      "url": "https://en.wikipedia.org/wiki/Incremental_game",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Opinion: How will Project 2025 impact game developers?",
+      "url": "https://gamedeveloper.com/design/the-clicker-phenomenon-and-pure-progression-models",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

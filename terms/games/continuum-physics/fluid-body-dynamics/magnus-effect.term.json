@@ -13,27 +13,14 @@
     "spin makes ball swerve",
     "ship with tall turning tubes instead of sails"
   ],
-  "examples": [
-    {
-      "work": "Mario Tennis Aces",
-      "kind": "game",
-      "year": 2018,
-      "how": "Topspin and slice shots follow different paths through the air."
-    },
-    {
-      "work": "Eleven Table Tennis",
-      "kind": "game",
-      "year": 2016,
-      "how": "The spin that the player gives the ball bends its flight."
-    },
-    {
-      "work": "Roberto Carlos free kick, Tournoi de France",
-      "kind": "event",
-      "year": 1997,
-      "how": "The ball swings around the wall and curves into the goal."
-    }
-  ],
+  "examples": [],
   "sources": [
+    {
+      "title": "Inverse Magnus effect in a rarefied gas",
+      "url": "https://arxiv.org/pdf/2211.01649",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
     {
       "title": "Magnus effect",
       "url": "https://en.wikipedia.org/wiki/Magnus_effect",
@@ -41,10 +28,10 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "www.wikipedia.com",
-      "url": "https://www.Wikipedia.com/wiki/Topspin",
+      "title": "Magnus effect",
+      "url": "https://ebsco.com/research-starters/science/magnus-effect",
       "kind": "reference",
-      "checked": "2027-01-01"
+      "checked": "2027-01-02"
     }
   ],
   "credit": "Mechanics Atlas"

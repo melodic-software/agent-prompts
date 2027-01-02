@@ -13,20 +13,7 @@
     "skip objects hidden behind walls",
     "why paint the back of the stage set when a big curtain stands in front of it"
   ],
-  "examples": [
-    {
-      "work": "Minecraft",
-      "kind": "game",
-      "year": 2009,
-      "how": "Leaves out caves that cannot be seen from where the player stands."
-    },
-    {
-      "work": "Quake",
-      "kind": "game",
-      "year": 1996,
-      "how": "Stores in advance which rooms can be seen from which."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Occlusion culling",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Hidden-surface determination",
+      "title": "Occlusion culling",
       "url": "https://en.wikipedia.org/wiki/Occlusion_culling",
       "kind": "reference",
       "checked": "2027-01-01"

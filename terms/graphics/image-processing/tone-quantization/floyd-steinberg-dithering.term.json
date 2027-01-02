@@ -13,26 +13,7 @@
     "7 3 5 1 sixteenths speckles",
     "something like lloyd and steinway dots for black and white photos"
   ],
-  "examples": [
-    {
-      "work": "An Adaptive Algorithm for Spatial Greyscale",
-      "kind": "paper",
-      "year": 1976,
-      "how": "Floyd and Steinberg's paper introduced the method."
-    },
-    {
-      "work": "GIMP",
-      "kind": "software",
-      "year": null,
-      "how": "Offers it when an image is converted to indexed color."
-    },
-    {
-      "work": "ImageMagick",
-      "kind": "software",
-      "year": null,
-      "how": "Offers it as a dither method when colors are reduced."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "FFmpeg filters documentation",
@@ -41,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Floyd–Steinberg dithering - Wikipedia",
+      "title": "Floyd-Steinberg dithering",
       "url": "https://en.wikipedia.org/wiki/Floyd-Steinberg_dithering",
       "kind": "reference",
       "checked": "2027-01-01"

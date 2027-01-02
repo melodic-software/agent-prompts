@@ -1,0 +1,31 @@
+{
+  "term": "Render mesh",
+  "aka": ["render geometry", "visual mesh", "display mesh"],
+  "meaning": "The detailed version of a 3D thing that you actually see, as opposed to the simple hidden shape that the computer uses for bumping, falling or bending.",
+  "definition": "Mesh drawn in the final image, as opposed to collision, physics or proxy geometry.",
+  "phrases": [
+    "detailed model you see while a simple hidden shape handles collisions",
+    "want pretty cloth on screen but cheap physics underneath",
+    "bullet hits air because visible shape and hit shape differ",
+    "my crate has a fine model for show and a plain box for physics, name of the first",
+    "half-life 2 barrels have a crude hidden hull, and the pretty one is called what",
+    "i turned off the collision box and only the nice looking model is left",
+    "visible model, not collision shape",
+    "i mean the car body people look at, not the chassis, but in a game"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "USD Terms and Concepts - OpenUSD documentation",
+      "url": "https://openusd.org/release/glossary.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "docs.godotengine.org",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/navigation/navigation_optimizing_performance.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

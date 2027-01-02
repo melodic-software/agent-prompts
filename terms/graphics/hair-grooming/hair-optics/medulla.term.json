@@ -13,14 +13,7 @@
     "innermost layer of a hair",
     "like the lead in a pencil, the thing in the very center of a hair"
   ],
-  "examples": [
-    {
-      "work": "Physically-Accurate Fur Reflectance: Modeling, Measurement and Rendering",
-      "kind": "paper",
-      "year": 2015,
-      "how": "Models fur fibers with an inner core that scatters light."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Scattering from Hair - Physically Based Rendering, 4th edition",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Medulla (hair) - Wikipedia",
+      "title": "Medulla (hair)",
       "url": "https://en.wikipedia.org/wiki/Medulla_(hair)",
       "kind": "reference",
       "checked": "2027-01-01"

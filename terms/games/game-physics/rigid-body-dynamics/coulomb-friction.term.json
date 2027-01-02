@@ -13,14 +13,7 @@
     "grip limit proportional to load",
     "that french electricity man also had a law about rubbing things, which one"
   ],
-  "examples": [
-    {
-      "work": "Box2D",
-      "kind": "software",
-      "year": null,
-      "how": "Approximates this model when shapes slide over each other."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "MuJoCo documentation: Computation",
@@ -35,7 +28,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Wikipedia: Friction",
+      "title": "Coulomb friction",
       "url": "https://en.wikipedia.org/wiki/Coulomb_friction",
       "kind": "reference",
       "checked": "2027-01-01"

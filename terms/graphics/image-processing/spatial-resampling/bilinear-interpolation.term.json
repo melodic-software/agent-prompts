@@ -13,14 +13,7 @@
     "mix four nearest pixels when scaling",
     "watercolor running between four dabs until you can't see the squares"
   ],
-  "examples": [
-    {
-      "work": "GLQuake",
-      "kind": "game",
-      "year": 1997,
-      "how": "Smooths wall textures that the original version showed as blocks"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "HTML Standard: The canvas element",

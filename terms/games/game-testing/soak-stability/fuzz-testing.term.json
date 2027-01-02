@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "An Empirical Study of the Reliability of UNIX Utilities",
-      "kind": "paper",
-      "year": 1990,
-      "how": "Random characters crash many common command-line programs."
-    },
-    {
       "work": "OSS-Fuzz",
       "kind": "software",
       "year": null,
@@ -35,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Fuzzing, Wikipedia",
+      "title": "Fuzzing",
       "url": "https://en.wikipedia.org/wiki/Fuzzing",
       "kind": "reference",
       "checked": "2027-01-01"

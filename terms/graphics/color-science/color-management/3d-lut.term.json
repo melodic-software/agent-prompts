@@ -13,26 +13,7 @@
     "color look file cube table",
     "a rubik's cube full of colors that tells my video which ones to swap"
   ],
-  "examples": [
-    {
-      "work": "Adobe Photoshop",
-      "kind": "software",
-      "year": null,
-      "how": "The Color Lookup adjustment layer recolors a picture from a table."
-    },
-    {
-      "work": "DaVinci Resolve",
-      "kind": "software",
-      "year": null,
-      "how": "Applies and exports looks as cube files."
-    },
-    {
-      "work": "Unreal Engine",
-      "kind": "software",
-      "year": null,
-      "how": "Color grading can be applied through a lookup texture."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "DaVinci Resolve 17 Reference Manual",

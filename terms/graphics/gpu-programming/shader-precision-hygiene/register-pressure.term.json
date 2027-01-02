@@ -13,20 +13,7 @@
     "cpu slots nearly all occupied",
     "juggling too many balls when the processor only has sixteen hands"
   ],
-  "examples": [
-    {
-      "work": "LLVM",
-      "kind": "software",
-      "year": null,
-      "how": "Its instruction scheduler tracks the demand for registers."
-    },
-    {
-      "work": "Radeon GPU Analyzer",
-      "kind": "software",
-      "year": null,
-      "how": "Shows how many registers a shader needs at each instruction."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "AMD GPUOpen: Occupancy explained",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Register allocation",
+      "title": "Register pressure",
       "url": "https://en.wikipedia.org/wiki/Register_pressure",
       "kind": "reference",
       "checked": "2027-01-01"

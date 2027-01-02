@@ -13,17 +13,10 @@
     "make in equal out per box",
     "as many people off the bus as on at each stop, correct until it fits"
   ],
-  "examples": [
-    {
-      "work": "Stable Fluids",
-      "kind": "paper",
-      "year": 1999,
-      "how": "Uses this step to make the flow conserve mass."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "Projection method (fluid dynamics) - Wikipedia",
+      "title": "Projection method (fluid dynamics)",
       "url": "https://en.wikipedia.org/wiki/Projection_method_(fluid_dynamics)",
       "kind": "reference",
       "checked": "2027-01-01"

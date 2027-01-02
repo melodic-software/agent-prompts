@@ -1,0 +1,31 @@
+{
+  "term": "Dynamic batching",
+  "aka": [],
+  "meaning": "Many small moving objects with the same look are merged afresh for every picture, so that the graphics chip gets one order for all of them.",
+  "definition": "Draw call batching that merges small moving meshes sharing a material on the CPU every frame.",
+  "phrases": [
+    "merge small moving objects on the fly into one paint order",
+    "hundreds of moving coins each cost a separate order",
+    "2D game joins all its moving pictures again every frame",
+    "my bullets share one material but keep moving, join them anew each time",
+    "old unity checkbox that joins small moving meshes, next to the static one",
+    "my coins get drawn together while they have few corners, bigger ones don't",
+    "runtime merging small moving meshes",
+    "like a waiter who loads the tray afresh for every trip because the dishes keep changing"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Universal Render Pipeline Asset (Unity)",
+      "url": "https://docs.unity3d.com/Packages/com.unity.render-pipelines.universal@17.0/manual/universalrp-asset.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "cyanilux.com",
+      "url": "https://www.cyanilux.com/tutorials/intro-to-the-shader-pipeline",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

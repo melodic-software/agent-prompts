@@ -1,0 +1,38 @@
+{
+  "term": "CIELUV",
+  "aka": ["CIE L*u*v*", "Luv color space"],
+  "meaning": "A 1976 way to number colors by lightness and two color directions, suited to lamps and screens: mixtures of two lights lie on a straight line in its map.",
+  "definition": "CIE 1976 color space with lightness L* and u*, v* chromaticity axes, suited to displays and lighting.",
+  "phrases": [
+    "1976 color numbers meant for lamps and screens, not paint and fabric",
+    "I want evenly stepped chart colors, using numbers called L, u and v",
+    "color picker with even lightness and axes called u and v",
+    "mixing led strips, want numbers where the blend lies straight between both lamps",
+    "the hcl palettes for charts in r are built on these color numbers",
+    "one number for lightness, two for direction, and it is for lamps, not cloth",
+    "1976 lightness u v for light",
+    "stage lighting guy, what is the sister system of the fabric one, made for beams"
+  ],
+  "examples": [
+    {
+      "work": "HSLuv",
+      "kind": "website",
+      "year": null,
+      "how": "Its color picker is built on this space."
+    }
+  ],
+  "sources": [
+    {
+      "title": "CIELUV",
+      "url": "https://en.wikipedia.org/wiki/CIELUV",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "colorandcontrast.com",
+      "url": "https://colorandcontrast.com/cieluv/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

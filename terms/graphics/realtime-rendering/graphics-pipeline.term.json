@@ -1,0 +1,43 @@
+{
+  "term": "Graphics pipeline",
+  "aka": ["rendering pipeline"],
+  "meaning": "The fixed order of steps in which a graphics chip turns corner points of shapes into the finished picture.",
+  "definition": "Sequence of GPU stages that turns vertex data into rendered pixels.",
+  "phrases": [
+    "steps from model points to dots on the screen",
+    "what happens inside the graphics chip when drawing a triangle",
+    "order of vertex work, filling and coloring",
+    "my shader does nothing and i do not know which step happens when",
+    "the big diagram of vertex shader, rasterizer and fragment shader in every tutorial",
+    "data goes in as points and comes out as coloured dots after several stations",
+    "gpu drawing stages in order",
+    "the assembly line in the video card from corners to picture"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary of computer graphics",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_graphics",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Understanding Performance for Mixed Reality - Mixed Reality | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/windows/mixed-reality/develop/advanced-concepts/understanding-performance-for-mixed-reality",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "What Is a GPU? How It Works, Types & Uses",
+      "url": "https://unity.com/glossary/graphics-processing-unit-gpu",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Mathematical Topics",
+      "url": "https://gamemath.com/book/graphics.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -13,20 +13,7 @@
     "trigger sound at exact frame",
     "stage manager gives the thunder cue on the dancer's third step, how does a game do that"
   ],
-  "examples": [
-    {
-      "work": "Unity",
-      "kind": "software",
-      "year": null,
-      "how": "Events on a clip's timeline call functions in scripts."
-    },
-    {
-      "work": "Unreal Engine",
-      "kind": "software",
-      "year": null,
-      "how": "Markers called notifies trigger sounds, effects and game logic."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Use Animation Events, Unity Manual",

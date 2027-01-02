@@ -1,0 +1,31 @@
+{
+  "term": "Separation behavior",
+  "aka": ["Separation"],
+  "meaning": "Members of a group keep a little distance from their nearest neighbors, so they do not bunch up or walk inside each other.",
+  "definition": "Steering behavior repelling a mover from too-close neighbors, more strongly the nearer they are.",
+  "phrases": [
+    "my zombies all pile up in one spot and overlap",
+    "keep some space between soldiers who walk together",
+    "birds in a swarm that never bump into each other",
+    "ten knights chase me and melt into what looks like a single knight",
+    "vampire survivors monsters push one another so they don't stack up",
+    "as soon as one gets too near the next, it moves off a little",
+    "keep personal space between units",
+    "people in an elevator spread out so that nobody touches"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "sidefx.com",
+      "url": "https://www.sidefx.com/docs/houdini/nodes/dop/popsteerseparate.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Steering Behaviors For Autonomous Characters (Craig Reynolds)",
+      "url": "https://www.red3d.com/cwr/steer/gdc99/",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

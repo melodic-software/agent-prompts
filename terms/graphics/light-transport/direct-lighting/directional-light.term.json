@@ -13,20 +13,7 @@
     "sun lamp same angle everywhere",
     "the rain falls slanted, every drop the same way, i want that with sunshine"
   ],
-  "examples": [
-    {
-      "work": "Unity",
-      "kind": "software",
-      "year": null,
-      "how": "New 3D scenes usually start with one that acts as the sun."
-    },
-    {
-      "work": "Unreal Engine",
-      "kind": "software",
-      "year": null,
-      "how": "Serves as the sun or moon in outdoor levels."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "3D lights and shadows - Godot documentation",

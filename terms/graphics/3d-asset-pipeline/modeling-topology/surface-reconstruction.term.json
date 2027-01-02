@@ -13,14 +13,7 @@
     "scan points to solid model",
     "drone measured a million points of our quarry, we surveyors need continuous ground"
   ],
-  "examples": [
-    {
-      "work": "Poisson Surface Reconstruction",
-      "kind": "paper",
-      "year": 2006,
-      "how": "Presents a widely used method that fits a surface to points with normals"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "CGAL: Poisson Surface Reconstruction",

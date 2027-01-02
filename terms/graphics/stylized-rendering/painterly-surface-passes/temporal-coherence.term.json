@@ -13,20 +13,7 @@
     "steady strokes across video frames",
     "why does the crayon bear shiver when he walks, can he stop that"
   ],
-  "examples": [
-    {
-      "work": "Real-Time Hatching",
-      "kind": "paper",
-      "year": 2001,
-      "how": "Blends stroke images so that they do not jump while objects move."
-    },
-    {
-      "work": "Painterly Rendering for Animation",
-      "kind": "paper",
-      "year": 1996,
-      "how": "Attaches strokes to surfaces so that they stay steady between frames."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "cs.princeton.edu",

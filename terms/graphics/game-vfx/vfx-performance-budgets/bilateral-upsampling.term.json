@@ -13,14 +13,7 @@
     "depth aware half resolution upscale",
     "blowing up a stencil, but the paint must stop exactly at each figure's edge"
   ],
-  "examples": [
-    {
-      "work": "Joint Bilateral Upsampling",
-      "kind": "paper",
-      "year": 2007,
-      "how": "Enlarges small results with the full-size photo as a guide"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Edge-preserving smoothing",

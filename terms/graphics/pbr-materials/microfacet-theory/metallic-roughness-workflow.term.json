@@ -13,26 +13,7 @@
     "standard unreal texture trio",
     "two recipes for one dish, mine goes color, steel yes or no, dullness"
   ],
-  "examples": [
-    {
-      "work": "glTF 2.0",
-      "kind": "standard",
-      "year": 2017,
-      "how": "Its core material is described with these inputs."
-    },
-    {
-      "work": "Physically-Based Shading at Disney",
-      "kind": "paper",
-      "year": 2012,
-      "how": "Describes artist settings that include metallic and roughness."
-    },
-    {
-      "work": "Adobe Substance 3D Painter",
-      "kind": "software",
-      "year": null,
-      "how": "Artists paint these inputs directly on the model."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Unity Manual: Metallic mode",

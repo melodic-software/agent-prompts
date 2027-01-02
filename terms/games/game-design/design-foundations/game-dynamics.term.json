@@ -13,26 +13,7 @@
     "player behavior arising from rules",
     "traffic planner knows it, paint one line and people drive differently"
   ],
-  "examples": [
-    {
-      "work": "Among Us",
-      "kind": "game",
-      "year": 2018,
-      "how": "Secret roles and votes lead to accusations, alliances and lies."
-    },
-    {
-      "work": "MDA: A Formal Approach to Game Design and Game Research",
-      "kind": "paper",
-      "year": 2004,
-      "how": "Defines dynamics as the run-time behavior of the rules."
-    },
-    {
-      "work": "Monopoly",
-      "kind": "game",
-      "year": 1935,
-      "how": "Rent makes the rich richer and squeezes the others out."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "MDA: A Formal Approach to Game Design and Game Research",

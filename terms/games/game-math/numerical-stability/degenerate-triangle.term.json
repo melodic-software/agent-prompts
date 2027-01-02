@@ -13,14 +13,7 @@
     "flat collapsed face, no area",
     "i folded my paper triangle to a line, is it still a triangle"
   ],
-  "examples": [
-    {
-      "work": "Blender",
-      "kind": "software",
-      "year": null,
-      "how": "Offers a cleanup command that removes faces without area."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "CGAL: Polygon Mesh Processing",
@@ -35,7 +28,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Degeneracy (mathematics)",
+      "title": "Degenerate triangle",
       "url": "https://en.wikipedia.org/wiki/Degenerate_triangle",
       "kind": "reference",
       "checked": "2027-01-01"

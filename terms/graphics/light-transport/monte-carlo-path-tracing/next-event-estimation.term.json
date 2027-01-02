@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Quake II RTX",
-      "kind": "game",
-      "year": 2019,
-      "how": "Rays are aimed at lights from the surfaces that the player sees."
-    },
-    {
       "work": "Blender",
       "kind": "software",
       "year": null,
@@ -29,7 +23,7 @@
   ],
   "sources": [
     {
-      "title": "Path tracing - Wikipedia",
+      "title": "Path tracing",
       "url": "https://en.wikipedia.org/wiki/Path_tracing",
       "kind": "reference",
       "checked": "2027-01-01"

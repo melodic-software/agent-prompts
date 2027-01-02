@@ -15,22 +15,10 @@
   ],
   "examples": [
     {
-      "work": "Apple Photos",
-      "kind": "software",
-      "year": null,
-      "how": "Shows camera, exposure and location stored with a photo."
-    },
-    {
       "work": "ExifTool",
       "kind": "software",
       "year": null,
       "how": "Reads and edits the tags inside image files."
-    },
-    {
-      "work": "Flickr",
-      "kind": "website",
-      "year": null,
-      "how": "Can show the camera and exposure settings of uploaded photos."
     }
   ],
   "sources": [

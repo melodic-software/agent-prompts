@@ -1,0 +1,50 @@
+{
+  "term": "Foveated rendering",
+  "aka": [],
+  "meaning": "Spend drawing effort where human sight is sharp and save it toward the corners of the eye, where nobody notices coarser detail.",
+  "definition": "Rendering that keeps full resolution at the fovea's focus and lowers shading detail in the periphery.",
+  "phrases": [
+    "Picture is detailed in one area and coarse around it to save power",
+    "Make headset graphics faster by using the weakness of side vision",
+    "New headset demo draws only part of the view in full quality",
+    "can a game draw less where my eyes are weak anyway",
+    "the thing both playstation vr2 and vision pro do, fewer pixels at the outside",
+    "i stare at one word and the rest of the page is unreadable, computers use that",
+    "less detail outside central vision",
+    "portrait painter does the face finely and the background roughly, do computers copy that"
+  ],
+  "examples": [
+    {
+      "work": "Meta Quest",
+      "kind": "device",
+      "year": null,
+      "how": "Lets apps lower detail toward the edges of the lens view."
+    },
+    {
+      "work": "PlayStation VR2",
+      "kind": "device",
+      "year": null,
+      "how": "Concentrates drawing detail where the player looks."
+    }
+  ],
+  "sources": [
+    {
+      "title": "unity.com",
+      "url": "https://unity.com/glossary/foveated-rendering",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "docs.godotengine.org",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/3d/variable_rate_shading.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Foveated rendering",
+      "url": "https://en.wikipedia.org/wiki/Foveated_rendering",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

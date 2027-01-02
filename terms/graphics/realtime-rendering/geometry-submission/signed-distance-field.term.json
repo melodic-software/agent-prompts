@@ -13,32 +13,7 @@
     "blob shapes merge by distance formula",
     "every spot on the map knows how far the coast is, minus if you stand in water"
   ],
-  "examples": [
-    {
-      "work": "Dreams",
-      "kind": "game",
-      "year": 2019,
-      "how": "Players sculpt soft shapes that the engine combines as distance fields."
-    },
-    {
-      "work": "Claybook",
-      "kind": "game",
-      "year": 2018,
-      "how": "The clay world is stored as distances and reshaped while playing."
-    },
-    {
-      "work": "Improved Alpha-Tested Magnification for Vector Textures and Special Effects",
-      "kind": "paper",
-      "year": 2007,
-      "how": "Shows how small distance images keep enlarged decals and text sharp."
-    },
-    {
-      "work": "Shadertoy",
-      "kind": "website",
-      "year": null,
-      "how": "Many scenes are built entirely from distance formulas."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Signed distance function",

@@ -13,14 +13,7 @@
     "how different from the neighborhood average",
     "is my house dearer than the ones around it, one number per house please"
   ],
-  "examples": [
-    {
-      "work": "Stable Fluids",
-      "kind": "paper",
-      "year": 1999,
-      "how": "Uses it to spread motion through a simulated fluid."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "projekter.aau.dk",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Wikipedia: Laplace operator",
+      "title": "Laplace operator",
       "url": "https://en.wikipedia.org/wiki/Laplace_operator",
       "kind": "reference",
       "checked": "2027-01-01"

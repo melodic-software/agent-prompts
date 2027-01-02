@@ -13,20 +13,7 @@
     "colorist screen limits stored in movie",
     "label on the film saying which studio tv the director sat in front of"
   ],
-  "examples": [
-    {
-      "work": "PNG Specification, Third Edition",
-      "kind": "standard",
-      "year": 2025,
-      "how": "Adds a chunk for this data to still images."
-    },
-    {
-      "work": "SMPTE ST 2086",
-      "kind": "standard",
-      "year": 2014,
-      "how": "Defines this metadata."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "W3C: Portable Network Graphics (PNG) Specification",

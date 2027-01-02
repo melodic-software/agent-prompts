@@ -13,20 +13,7 @@
     "light in, light bounced out, function",
     "billiard balls leave the cushion predictably, what describes that for light on walls"
   ],
-  "examples": [
-    {
-      "work": "A Data-Driven Reflectance Model",
-      "kind": "paper",
-      "year": 2003,
-      "how": "Builds a model from measurements of many real materials."
-    },
-    {
-      "work": "Geometrical Considerations and Nomenclature for Reflectance",
-      "kind": "paper",
-      "year": 1977,
-      "how": "Defines the quantity and its name."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Surface Reflection, Physically Based Rendering, 4th edition",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Bidirectional reflectance distribution function (Wikipedia)",
+      "title": "Bidirectional reflectance distribution function",
       "url": "https://en.wikipedia.org/wiki/Bidirectional_reflectance_distribution_function",
       "kind": "reference",
       "checked": "2027-01-01"

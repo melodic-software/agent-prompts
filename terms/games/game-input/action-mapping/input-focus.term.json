@@ -13,20 +13,7 @@
     "active window receives typing",
     "grandpa types but nothing shows because he did not click the box first"
   ],
-  "examples": [
-    {
-      "work": "macOS",
-      "kind": "software",
-      "year": null,
-      "how": "The chosen text field is outlined and receives the typing."
-    },
-    {
-      "work": "Windows",
-      "kind": "software",
-      "year": null,
-      "how": "Typed text goes only to the window that is currently active."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Keyboard Input Overview - Microsoft Learn",

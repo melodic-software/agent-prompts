@@ -13,14 +13,7 @@
     "light left after filter percent",
     "how much sun still reaches my tomatoes through this greenhouse plastic, as a figure"
   ],
-  "examples": [
-    {
-      "work": "Physically Based Rendering: From Theory to Implementation",
-      "kind": "book",
-      "year": 2004,
-      "how": "Textbook that uses it to calculate light in fog and smoke"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Transmittance - Physically Based Rendering",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Transmittance - Wikipedia",
+      "title": "Transmittance",
       "url": "https://en.wikipedia.org/wiki/Transmittance",
       "kind": "reference",
       "checked": "2027-01-01"

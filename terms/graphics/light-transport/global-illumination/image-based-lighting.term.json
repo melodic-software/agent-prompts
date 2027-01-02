@@ -13,20 +13,7 @@
     "panorama as only lamp for model",
     "a ring needs the whole room around it to sparkle, not just one bulb"
   ],
-  "examples": [
-    {
-      "work": "Fiat Lux",
-      "kind": "film",
-      "year": 1999,
-      "how": "Places digital objects in a basilica lit from photographs."
-    },
-    {
-      "work": "Rendering Synthetic Objects into Real Scenes",
-      "kind": "paper",
-      "year": 1998,
-      "how": "Lights digital objects with a captured image of a real place."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Physically Based Rendering in Filament",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Image-based lighting (Wikipedia)",
+      "title": "Image-based lighting",
       "url": "https://en.wikipedia.org/wiki/Image-based_lighting",
       "kind": "reference",
       "checked": "2027-01-01"

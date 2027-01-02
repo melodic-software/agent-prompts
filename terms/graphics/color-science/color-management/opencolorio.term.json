@@ -13,20 +13,7 @@
     "shared color engine nuke blender krita",
     "one interpreter sitting in every drawing program, so all speak the same colors"
   ],
-  "examples": [
-    {
-      "work": "Blender",
-      "kind": "software",
-      "year": null,
-      "how": "Uses it for color management."
-    },
-    {
-      "work": "Nuke",
-      "kind": "software",
-      "year": null,
-      "how": "Offers it for color conversion and viewing."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "OpenColorIO",
@@ -35,10 +22,22 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "OpenColorIO documentation",
-      "url": "https://opencolorio.readthedocs.io/en/latest/",
+      "title": "OpenColorIO (OCIO) Documentation",
+      "url": "https://docsearch.algolia.com/mcp/docs/repo/academysoftwarefoundation/opencolorio",
       "kind": "official",
-      "checked": "2027-01-01"
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "docs.blender.org",
+      "url": "https://docs.blender.org/manual/en/dev/render/color_management/opencolorio.html",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "github.com",
+      "url": "https://github.com/jay3d/OpenColorIO",
+      "kind": "community",
+      "checked": "2027-01-02"
     }
   ]
 }

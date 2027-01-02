@@ -13,14 +13,7 @@
     "apparatus scans shine all angles",
     "physios have a tool for joint angles, is there one for how surfaces throw light"
   ],
-  "examples": [
-    {
-      "work": "Measuring and Modeling Anisotropic Reflection",
-      "kind": "paper",
-      "year": 1992,
-      "how": "Presents a simpler, camera-based version of the device."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Physically Based Rendering, 4th ed.: Measured BSDFs",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Gonioreflectometer (Wikipedia)",
+      "title": "Gonioreflectometer",
       "url": "https://en.wikipedia.org/wiki/Gonioreflectometer",
       "kind": "reference",
       "checked": "2027-01-01"

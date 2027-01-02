@@ -1,0 +1,44 @@
+{
+  "term": "Frame-by-frame animation",
+  "aka": ["frame animation"],
+  "meaning": "Movement made by drawing a complete new picture for every small moment, instead of letting software move or bend the same pieces.",
+  "definition": "Animation technique in which each frame is a separately drawn image.",
+  "phrases": [
+    "every moment of the movement is a new drawing, not moved pieces",
+    "I want to draw each picture of the movement myself",
+    "how were the characters in Cuphead made to move",
+    "moving the same cut pieces looks cheap, i would rather redraw my dragon each time",
+    "did somebody draw every little step in hollow knight separately",
+    "i draw, add a new page, draw it a bit different, add a new page",
+    "redraw whole character every picture",
+    "stick man in the corner of my maths book, a new one on every page"
+  ],
+  "examples": [
+    {
+      "work": "Klaus",
+      "kind": "film",
+      "year": 2019,
+      "how": "Characters are hand-drawn, with added light and texture."
+    },
+    {
+      "work": "Cuphead",
+      "kind": "game",
+      "year": 2017,
+      "how": "Characters and bosses move through hand-drawn pictures."
+    },
+    {
+      "work": "Skullgirls",
+      "kind": "game",
+      "year": 2012,
+      "how": "Fighters move through many hand-drawn pictures."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Frame-by-frame animation in Adobe Animate",
+      "url": "https://helpx.adobe.com/animate/using/frame-by-frame-animation.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

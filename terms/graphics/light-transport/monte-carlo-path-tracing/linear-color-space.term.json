@@ -1,0 +1,37 @@
+{
+  "term": "Linear color space",
+  "aka": [],
+  "meaning": "The setting in a game engine or 3D program that makes light add up as in reality, so that two equal lamps give exactly twice the value.",
+  "definition": "Color space with a linear transfer function, so values are proportional to light intensity.",
+  "phrases": [
+    "two overlapping lights look blown out and fake in my game",
+    "make lighting math in my engine match real light",
+    "Unity project setting gamma or the other one",
+    "lamps in my game fade out too quickly with distance, the falloff looks wrong",
+    "unity's hdrp refuses to work until i change this one player setting",
+    "i flipped one project option and all my lamps and see-through glass looked different",
+    "game project correct light adding option",
+    "stage electrician, two equal spots should give double, my game shows far more"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary - Blender Manual",
+      "url": "https://docs.blender.org/manual/en/latest/glossary/index.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "developers.google.com",
+      "url": "https://developers.google.com/ar/develop/java/lighting-estimation/developer-guide",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Color depth",
+      "url": "https://en.wikipedia.org/wiki/Color_depth",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

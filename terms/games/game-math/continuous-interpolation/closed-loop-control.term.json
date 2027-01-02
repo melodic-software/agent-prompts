@@ -1,0 +1,44 @@
+{
+  "term": "Closed-loop control",
+  "aka": ["Feedback control"],
+  "meaning": "A machine keeps measuring how far off it is from what you asked for and corrects itself, so wind, hills or extra load do not throw it off.",
+  "definition": "Control that feeds the measured output back and corrects its error against the setpoint.",
+  "phrases": [
+    "cruise control holds my speed uphill, how does that work",
+    "make my hovering drone correct itself when wind pushes it",
+    "heater that checks the room and switches itself on and off",
+    "my robot arm droops under weight and does not notice",
+    "like a segway that keeps noticing it tips and rolls to stay upright",
+    "i hold the shower tap and keep turning until it feels right",
+    "measure, compare, correct, repeat",
+    "nurse, a pump that reads the blood sugar and adjusts the dose itself"
+  ],
+  "examples": [
+    {
+      "work": "Cruise control",
+      "kind": "device",
+      "year": null,
+      "how": "It measures the car's speed and adjusts power to hold it."
+    },
+    {
+      "work": "Thermostat",
+      "kind": "device",
+      "year": null,
+      "how": "It senses room temperature and switches heating to keep it."
+    }
+  ],
+  "sources": [
+    {
+      "title": "users.aalto.fi",
+      "url": "https://users.aalto.fi/~hamalap5/publications/p497-hamalainen.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Closed-loop controller",
+      "url": "https://en.wikipedia.org/wiki/Closed-loop_controller",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

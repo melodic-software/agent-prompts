@@ -13,20 +13,7 @@
     "short fine shadows from depth picture",
     "on my scale models every rivet has a little shadow, in the game they look glued on"
   ],
-  "examples": [
-    {
-      "work": "Unity",
-      "kind": "software",
-      "year": null,
-      "how": "Its high-definition pipeline offers them as contact shadows."
-    },
-    {
-      "work": "Unreal Engine",
-      "kind": "software",
-      "year": null,
-      "how": "Lights have an option for them, called contact shadows."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "3D lights and shadows - Godot documentation",

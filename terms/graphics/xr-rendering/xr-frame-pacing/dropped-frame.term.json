@@ -1,0 +1,31 @@
+{
+  "term": "Dropped frame",
+  "aka": ["missed frame", "frame drop"],
+  "meaning": "A picture was not ready in time, so the screen showed the old one again and the motion made one tiny jump.",
+  "definition": "Frame not ready or shown by its scheduled refresh, so the previous one stays on screen.",
+  "phrases": [
+    "moving things make one tiny jump now and then",
+    "keep every picture ready in time for the screen",
+    "the world judders in my headset when the scene gets busy",
+    "my video playback skips once every few seconds, one picture is missing",
+    "the counter in youtube's stats for nerds that goes up when playback skips",
+    "the ball rolls smoothly and then hops once",
+    "picture shown twice, missed refresh",
+    "like a flipbook with two pages stuck together"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "unity.com",
+      "url": "https://unity.com/glossary/render-loop",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "os missed frames",
+      "url": "https://developers.meta.com/vr/documentation/unreal/os-missed-frames/",
+      "kind": "official",
+      "checked": "2027-01-02"
+    }
+  ]
+}

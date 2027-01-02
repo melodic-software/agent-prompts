@@ -13,26 +13,7 @@
     "hardness over whole game graph",
     "hiking map shows flat, hilly, then steep, is there such a drawing for a game"
   ],
-  "examples": [
-    {
-      "work": "Portal",
-      "kind": "game",
-      "year": 2007,
-      "how": "Each test chamber builds on ideas taught in earlier ones."
-    },
-    {
-      "work": "Tetris",
-      "kind": "game",
-      "year": 1989,
-      "how": "Pieces fall faster as the player advances."
-    },
-    {
-      "work": "Super Mario Bros.",
-      "kind": "game",
-      "year": 1985,
-      "how": "Later worlds bring longer jumps and more dangerous enemies."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "arxiv.org",
@@ -41,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Learning curve - Wikipedia",
+      "title": "Learning curve",
       "url": "https://en.wikipedia.org/wiki/Learning_curve",
       "kind": "reference",
       "checked": "2027-01-01"

@@ -13,14 +13,7 @@
     "1d before 3d table, squeeze range",
     "like folding a big poster so it fits the envelope, for brightness tables"
   ],
-  "examples": [
-    {
-      "work": "OpenColorIO",
-      "kind": "software",
-      "year": null,
-      "how": "Can include one when it bakes a color transform into a table."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Baking LUTs (OpenColorIO documentation)",

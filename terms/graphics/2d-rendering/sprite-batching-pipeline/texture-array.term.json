@@ -1,0 +1,31 @@
+{
+  "term": "Texture array",
+  "aka": ["2D texture array", "array texture"],
+  "meaning": "A stack of equally sized pictures handed to the graphics card as one thing, where each drawn object picks its picture by number, without colors bleeding in from a neighbor.",
+  "definition": "Texture with multiple same-size, same-format layers that shaders select by index.",
+  "phrases": [
+    "use hundreds of block pictures without switching between draws",
+    "neighboring tiles bleed into each other on my combined picture sheet",
+    "pick a picture by layer number for each tile in my map",
+    "my 200 floor tiles all have the same size and i want to hand them over at once",
+    "the microsplat terrain tool for unity packs all ground pictures into one stack like this",
+    "the third number of my texture coordinate picks the picture: 0 is grass, 1 is stone",
+    "stack of same size textures layer",
+    "a pad of wallpaper samples: same size, and i just say page twelve"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "docs.godotengine.org",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/assets_pipeline/importing_images.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Cascaded Shadow Mapping, LearnOpenGL",
+      "url": "https://learnopengl.com/Guest-Articles/2021/CSM",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

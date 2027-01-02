@@ -13,20 +13,7 @@
     "how dark can screen get",
     "my daughter asks why night on tv is not as dark as real night"
   ],
-  "examples": [
-    {
-      "work": "OLED television",
-      "kind": "device",
-      "year": null,
-      "how": "Pixels can switch off, so dark areas emit practically no light."
-    },
-    {
-      "work": "PlayStation 5",
-      "kind": "device",
-      "year": null,
-      "how": "HDR setup asks when a symbol on dark ground becomes barely visible."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "CSS Color HDR Module Level 1",

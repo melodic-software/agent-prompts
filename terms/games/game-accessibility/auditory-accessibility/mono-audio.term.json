@@ -13,20 +13,7 @@
     "same sound in both ears",
     "i share earphones with my sister and she always gets only the drums"
   ],
-  "examples": [
-    {
-      "work": "iPhone",
-      "kind": "device",
-      "year": null,
-      "how": "An accessibility setting plays the same sound in both ears."
-    },
-    {
-      "work": "Microsoft Windows",
-      "kind": "software",
-      "year": null,
-      "how": "An accessibility setting combines left and right channels into one."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Web Audio API (W3C)",
@@ -41,7 +28,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Monaural sound",
+      "title": "Mono audio",
       "url": "https://en.wikipedia.org/wiki/Mono_audio",
       "kind": "reference",
       "checked": "2027-01-01"

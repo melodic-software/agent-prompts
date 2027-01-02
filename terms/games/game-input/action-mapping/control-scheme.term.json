@@ -13,20 +13,7 @@
     "which button does what overview",
     "digger driver: there's a card showing what every lever does, is there one for games"
   ],
-  "examples": [
-    {
-      "work": "Halo: Combat Evolved",
-      "kind": "game",
-      "year": 2001,
-      "how": "One stick moves and the other aims, with several layouts."
-    },
-    {
-      "work": "GoldenEye 007",
-      "kind": "game",
-      "year": 1997,
-      "how": "Players choose among several named control styles."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Input Bindings, Unity Input System",
@@ -35,13 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "unity.com",
-      "url": "https://unity.com/en/blog/input-system-event-driven-architecture-for-scalable-controls",
-      "kind": "official",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "en.wikipedia.org",
+      "title": "Virtual reality game",
       "url": "https://en.wikipedia.org/wiki/Virtual_reality_game",
       "kind": "reference",
       "checked": "2027-01-01"

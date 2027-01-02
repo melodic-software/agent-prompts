@@ -13,14 +13,7 @@
     "rainbow edge of color map",
     "school kid, why is pink not on the round edge where all rainbow colors are"
   ],
-  "examples": [
-    {
-      "work": "CIE 1931 color spaces",
-      "kind": "standard",
-      "year": 1931,
-      "how": "Its chromaticity diagram is bounded by this curve."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "CSS Color Module Level 4",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Spectral locus (Wikipedia)",
+      "title": "Spectral locus",
       "url": "https://en.wikipedia.org/wiki/Spectral_locus",
       "kind": "reference",
       "checked": "2027-01-01"

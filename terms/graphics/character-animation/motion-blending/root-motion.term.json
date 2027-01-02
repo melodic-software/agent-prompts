@@ -13,20 +13,7 @@
     "clip itself moves the character",
     "like an inchworm: it gets only as far as its body takes it"
   ],
-  "examples": [
-    {
-      "work": "Unity",
-      "kind": "software",
-      "year": null,
-      "how": "An animator setting lets clips move the character."
-    },
-    {
-      "work": "Unreal Engine",
-      "kind": "software",
-      "year": null,
-      "how": "Clips can move the character through their root bone."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Unity Manual: How Root Motion works",

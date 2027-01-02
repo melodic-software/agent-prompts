@@ -1,0 +1,57 @@
+{
+  "term": "Destructible terrain",
+  "aka": ["deformable terrain", "diggable terrain", "Terrain destruction"],
+  "meaning": "In a game, the ground itself can be dug up or blown away anywhere, leaving craters, holes and tunnels that stay and change where you can go.",
+  "definition": "Destructible environment in which the ground itself can be dug, blasted or deformed during play.",
+  "phrases": [
+    "Game where explosions leave real craters in the ground",
+    "I want players to dig tunnels anywhere they like",
+    "What is it called in Worms when bombs eat away the landscape",
+    "bombs in my tank game should reshape the hill, not just leave a black mark",
+    "deep rock galactic, dwarfs drill through the cave in any direction",
+    "i shoot the hill and a bite is missing from it",
+    "diggable ground where holes stay",
+    "gardener asking for a game where a spade really takes away earth wherever i stick it in"
+  ],
+  "examples": [
+    {
+      "work": "Donkey Kong Bananza",
+      "kind": "game",
+      "year": 2025,
+      "how": "Donkey Kong punches through rock and soil to open new ways."
+    },
+    {
+      "work": "Red Faction",
+      "kind": "game",
+      "year": 2001,
+      "how": "Explosives blast holes and tunnels into rock."
+    },
+    {
+      "work": "Worms Armageddon",
+      "kind": "game",
+      "year": 1999,
+      "how": "Weapons bite round holes out of the island."
+    }
+  ],
+  "sources": [
+    {
+      "title": "File dfc0dc14 d586 4c25 add6 a2a0fb36fb13",
+      "url": "https://repository.tudelft.nl/file/File_dfc0dc14-d586-4c25-add6-a2a0fb36fb13",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Deformable terrain",
+      "url": "https://en.wikipedia.org/wiki/Deformable_terrain",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "coding destructible pixel terrain how to make everything explode gamedev 45t",
+      "url": "https://code.tutsplus.com/coding-destructible-pixel-terrain-how-to-make-everything-explode--gamedev-45t",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Tetris 99",
-      "kind": "game",
-      "year": 2019,
-      "how": "Ninety-nine players stack blocks until a single one is left."
-    },
-    {
       "work": "Exploding Kittens",
       "kind": "game",
       "year": 2015,
@@ -41,16 +35,22 @@
   ],
   "sources": [
     {
+      "title": "topical media & game development",
+      "url": "https://math.vu.nl/~eliens/demo/pattern-playerelimination.html",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
       "title": "Eurogame",
       "url": "https://en.wikipedia.org/wiki/Eurogame",
       "kind": "reference",
       "checked": "2027-01-01"
     },
     {
-      "title": "en.wikipedia.com",
-      "url": "https://EN.wikipedia.com/wiki/Party_game",
-      "kind": "reference",
-      "checked": "2027-01-01"
+      "title": "game elements elimination",
+      "url": "https://leagueofgamemakers.com/game-elements-elimination",
+      "kind": "trade",
+      "checked": "2027-01-02"
     }
   ],
   "credit": "Mechanics Atlas"

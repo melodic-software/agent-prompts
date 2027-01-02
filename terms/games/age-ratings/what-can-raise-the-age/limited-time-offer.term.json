@@ -1,0 +1,39 @@
+{
+  "term": "Limited-time offer",
+  "aka": ["LTO", "time-limited offer"],
+  "meaning": "A shop sells something special or cheaper for only a few hours or days, often with a clock counting down, so that you decide quickly.",
+  "definition": "Product, bundle or price available only until a set date, creating urgency to buy.",
+  "phrases": [
+    "shop shows a countdown and says the deal ends tonight",
+    "make people buy now instead of waiting",
+    "special burger that is sold for only a few weeks each year",
+    "i have too much stock and want to sell it cheap, but this weekend only",
+    "amazon lightning deals with the clock ticking down next to the lower price",
+    "clock on the page says 02:14:33 and then the low price is gone",
+    "discount only for a few days",
+    "the flyer says only until saturday, does grandma have to hurry"
+  ],
+  "examples": [
+    {
+      "work": "Steam",
+      "kind": "software",
+      "year": null,
+      "how": "Holds seasonal sales with discounts that end on a set date."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Limited time offer",
+      "url": "https://en.wikipedia.org/wiki/Limited_time_offer",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "kromatic.com",
+      "url": "https://kromatic.com/real-startup-book/2-evaluative-market-experiments/value-proposition-test/pre-sales-smoke-test/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

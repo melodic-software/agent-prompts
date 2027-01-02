@@ -13,14 +13,7 @@
     "sealed model no gaps for printing",
     "would this bottle drip if it were real, my printer seems to care"
   ],
-  "examples": [
-    {
-      "work": "3D Manufacturing Format (3MF)",
-      "kind": "standard",
-      "year": 2015,
-      "how": "The printing format expects solid objects to be closed meshes"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Glossary - Blender Manual",

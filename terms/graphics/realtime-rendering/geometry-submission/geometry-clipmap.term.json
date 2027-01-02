@@ -13,20 +13,7 @@
     "nested grid rings terrain follows viewer",
     "like square ripples that stay centered on me wherever i walk"
   ],
-  "examples": [
-    {
-      "work": "Geometry Clipmaps: Terrain Rendering Using Nested Regular Grids",
-      "kind": "paper",
-      "year": 2004,
-      "how": "Introduced the technique, by Frank Losasso and Hugues Hoppe."
-    },
-    {
-      "work": "Terrain3D",
-      "kind": "software",
-      "year": null,
-      "how": "This terrain plugin for Godot draws land with nested grids around the camera."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Geometry clipmaps, Hugues Hoppe",

@@ -13,20 +13,7 @@
     "processor waits for graphics card finished",
     "like the pager at the burger place that buzzes when my order is done"
   ],
-  "examples": [
-    {
-      "work": "Vulkan",
-      "kind": "standard",
-      "year": 2016,
-      "how": "Defines fences for waiting on the host until submitted work completes."
-    },
-    {
-      "work": "Direct3D 12",
-      "kind": "software",
-      "year": null,
-      "how": "Uses a fence with a rising number to track GPU progress."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Vulkan Specification: Synchronization and Cache Control",

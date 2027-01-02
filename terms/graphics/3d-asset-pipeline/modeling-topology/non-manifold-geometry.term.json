@@ -1,0 +1,25 @@
+{
+  "term": "Non-manifold geometry",
+  "aka": ["non-manifold mesh"],
+  "meaning": "My 3D model has places that could not exist as a real object, such as three walls growing from one edge, and printing or combining it fails.",
+  "definition": "Mesh connectivity that leaves inside and outside undefined, such as one edge shared by three faces.",
+  "phrases": [
+    "3D printing program says my model has bad edges",
+    "find edges in my model shared by three faces",
+    "combining two shapes fails because of hidden inner walls",
+    "slicer repairs my file every time because some walls meet in a t",
+    "bambu studio warns about weird edges before i can print",
+    "two boxes touch along just one line and the program goes crazy",
+    "impossible edges in 3d print file",
+    "origami no real sheet could make, three flaps hanging on one fold"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary - Blender Manual",
+      "url": "https://docs.blender.org/manual/en/latest/glossary/index.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

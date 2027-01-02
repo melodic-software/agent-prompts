@@ -1,0 +1,37 @@
+{
+  "term": "Enemy",
+  "aka": ["foe", "hostile"],
+  "meaning": "Any creature or soldier run by the computer that attacks you or gets in your way.",
+  "definition": "Computer-controlled opponent that tries to harm or obstruct the player.",
+  "phrases": [
+    "the bad guys that attack me in a level",
+    "need creatures that chase and hurt the hero",
+    "Goombas walking toward Mario, what are they in general",
+    "i need something on screen that fights back against my hero",
+    "like the koopas and goombas you stomp on",
+    "a little red guy runs at me and my health goes down",
+    "computer controlled attackers hurting the player",
+    "the baddies, said my four year old"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary of video game terms",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_video_game_terms",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Map balance | The Level Design Book",
+      "url": "https://book.leveldesignbook.com/process/combat/balance",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/pdf/2101.06220",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

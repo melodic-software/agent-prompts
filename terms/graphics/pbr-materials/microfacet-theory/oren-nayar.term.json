@@ -13,20 +13,7 @@
     "dusty pottery shading from 1994",
     "unglazed pots look flatter than glazed ones, can a potter calculate that"
   ],
-  "examples": [
-    {
-      "work": "Generalization of Lambert's Reflectance Model",
-      "kind": "paper",
-      "year": 1994,
-      "how": "Introduces the model and compares it with real rough objects."
-    },
-    {
-      "work": "Blender",
-      "kind": "software",
-      "year": null,
-      "how": "Its matte material uses this model when roughness is raised."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "cseweb.ucsd.edu",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Oren-Nayar reflectance model (Wikipedia)",
+      "title": "Oren–Nayar reflectance model",
       "url": "https://en.wikipedia.org/wiki/Oren%E2%80%93Nayar_reflectance_model",
       "kind": "reference",
       "checked": "2027-01-01"

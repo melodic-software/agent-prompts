@@ -13,26 +13,7 @@
     "one compressed texture, every gpu",
     "travel plug adapter, but for picture files on graphics cards"
   ],
-  "examples": [
-    {
-      "work": "Babylon.js",
-      "kind": "software",
-      "year": null,
-      "how": "Loads these textures for 3D scenes in the browser."
-    },
-    {
-      "work": "Godot",
-      "kind": "software",
-      "year": null,
-      "how": "Offers it as a compression choice when importing textures."
-    },
-    {
-      "work": "three.js",
-      "kind": "software",
-      "year": null,
-      "how": "Loads these textures and converts them for the visitor's graphics chip."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "KTX File Format Specification 2.0",

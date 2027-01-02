@@ -1,0 +1,38 @@
+{
+  "term": "Fixed foveated rendering",
+  "aka": ["FFR", "fixed foveation"],
+  "meaning": "In a headset, the middle of the view is always sharp and the edges are always coarser, no matter where I look, so the device has less to draw.",
+  "definition": "Foveated rendering with static low-resolution periphery around the lens center, without eye tracking.",
+  "phrases": [
+    "Edges of my headset picture look blocky when I glance sideways",
+    "Draw less detail near the lens edges to gain speed, without gaze sensors",
+    "Wireless headset game with pixelated corners but a sharp middle",
+    "budget headset without pupil cameras, where can i save drawing work",
+    "on quest 2 writing gets pixelly if i only move my eyes to the side",
+    "when i turn my whole head the text is clear, when i just peek it is blocky",
+    "crisp center, coarse border, never moves",
+    "lazy painter always does the middle carefully and rushes the corners"
+  ],
+  "examples": [
+    {
+      "work": "Meta Quest",
+      "kind": "device",
+      "year": null,
+      "how": "Lets apps lower detail toward the lens edges to gain speed."
+    }
+  ],
+  "sources": [
+    {
+      "title": "unity.com",
+      "url": "https://unity.com/glossary/foveated-rendering",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Foveated rendering",
+      "url": "https://en.wikipedia.org/wiki/Foveated_rendering",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "term": "PBR material",
+  "aka": ["physically based material"],
+  "meaning": "Surface settings for a 3D object, such as color, metal or not, and smoothness, that look right in any light.",
+  "definition": "Material described by physically meaningful parameters for physically based rendering.",
+  "phrases": [
+    "3D metal and wood that look right in sunlight and indoors",
+    "set of images for color, roughness and metal from a download site",
+    "my object looks fine in one scene but wrong in another",
+    "my chest asset changes look every time i move it to new lighting",
+    "the standard material in unreal with base colour, roughness and metallic",
+    "i plug albedo, roughness and metalness pictures into one sphere and it shines",
+    "realistic surface settings metal roughness",
+    "a recipe that says what stuff a thing is made of so light behaves"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Filament - Filament",
+      "url": "https://google.github.io/filament/main/filament.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Physically-Based Materials in Twinmotion. | Twinmotion Documentation | Epic Developer Community",
+      "url": "https://dev.epicgames.com/documentation/twinmotion/physically-based-materials-in-twinmotion?lang=en-US",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "LearnOpenGL - Theory",
+      "url": "https://learnopengl.com/PBR/Theory",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

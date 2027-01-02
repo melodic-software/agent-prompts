@@ -13,20 +13,7 @@
     "same fixed allowance for all sizes",
     "baker, five grams too much or too little is fine, for a bun or a cake"
   ],
-  "examples": [
-    {
-      "work": "NumPy",
-      "kind": "software",
-      "year": null,
-      "how": "Its closeness tests take a fixed limit beside a proportional one."
-    },
-    {
-      "work": "Python",
-      "kind": "software",
-      "year": null,
-      "how": "Its isclose function accepts a fixed smallest allowed difference."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "math: Mathematical functions",

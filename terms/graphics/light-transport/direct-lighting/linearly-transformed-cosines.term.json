@@ -13,26 +13,7 @@
     "fast rectangle lamp shine math",
     "squash the rough shine into a simple dome, squash the panel the same way, then measure"
   ],
-  "examples": [
-    {
-      "work": "Real-Time Polygonal-Light Shading with Linearly Transformed Cosines",
-      "kind": "paper",
-      "year": 2016,
-      "how": "The paper that introduced the method."
-    },
-    {
-      "work": "three.js",
-      "kind": "software",
-      "year": null,
-      "how": "Its rectangular area light is shaded with this method."
-    },
-    {
-      "work": "Unity High Definition Render Pipeline",
-      "kind": "software",
-      "year": null,
-      "how": "Its real-time area lights use this method."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "arxiv.org",

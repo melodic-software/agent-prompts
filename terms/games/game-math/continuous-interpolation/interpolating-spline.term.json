@@ -1,0 +1,31 @@
+{
+  "term": "Interpolating spline",
+  "aka": [],
+  "meaning": "A smooth curved path that runs exactly through every one of the given points instead of only passing near them.",
+  "definition": "Spline that passes through all its control points.",
+  "phrases": [
+    "camera path should touch every marker I placed, without corners",
+    "my curve only comes near the points instead of going through them",
+    "smooth sword trail from a few blade positions per swing",
+    "my boat route may not miss any buoy and must not have kinks",
+    "powerpoint's curve tool, i click spots and the round line hits all of them",
+    "i pin down five dots and the round line goes right over every one",
+    "round line hitting every dot",
+    "shipwright, a bendy wooden strip held by pins, i want that line on screen"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "web.cs.ucdavis.edu",
+      "url": "https://web.cs.ucdavis.edu/~ma/SIGGRAPH02/course23/notes/papers/Salisbury94.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Spline (mathematics)",
+      "url": "https://en.wikipedia.org/wiki/Spline_(mathematics)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

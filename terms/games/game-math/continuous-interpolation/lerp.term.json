@@ -13,20 +13,7 @@
     "percentage between two values",
     "paint shop, one part white to three parts blue, what shade exactly comes out"
   ],
-  "examples": [
-    {
-      "work": "Unity",
-      "kind": "software",
-      "year": null,
-      "how": "Offers it for numbers, positions and colors as ready-made functions."
-    },
-    {
-      "work": "Unreal Engine",
-      "kind": "software",
-      "year": null,
-      "how": "Offers it as a node in Blueprints and materials."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "FFmpeg filters documentation",
@@ -41,7 +28,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Wikipedia: Linear interpolation",
+      "title": "Linear interpolation",
       "url": "https://en.wikipedia.org/wiki/Linear_interpolation",
       "kind": "reference",
       "checked": "2027-01-01"

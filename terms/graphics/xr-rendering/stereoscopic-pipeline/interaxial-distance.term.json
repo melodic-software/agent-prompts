@@ -1,0 +1,50 @@
+{
+  "term": "Interaxial distance",
+  "aka": ["interaxial separation", "stereo camera separation", "interaxial"],
+  "meaning": "How far apart the two cameras sit when shooting a 3D film, which decides how deep or how miniature the scene looks.",
+  "definition": "Separation between the optical centers of the two cameras, real or virtual, in stereoscopic capture.",
+  "phrases": [
+    "My 3D footage makes people look like tiny dolls",
+    "Set the gap between left and right cameras for stronger depth",
+    "3D animated film where one world looks flat and another deep",
+    "mountains look flat in my two-camera shot, should i move the cameras apart",
+    "coraline: how much the puppet camera slid sideways between the two shots",
+    "i took two photos, one step to the side, and the house looks like a toy",
+    "gap between paired camera lenses",
+    "giving the movie the eyes of a giant or of a mouse"
+  ],
+  "examples": [
+    {
+      "work": "Coraline",
+      "kind": "film",
+      "year": 2009,
+      "how": "Varied the camera gap to give its two worlds different depth."
+    }
+  ],
+  "sources": [
+    {
+      "title": "support.apple.com",
+      "url": "https://support.apple.com/guide/final-cut-pro/share-stereo-or-spatial-video-ver569bfa0b2/mac",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "learn.foundry.com",
+      "url": "https://learn.foundry.com/nuke/17.1/content/reference_guide/3d_nodes/cameratracker.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "helpx.adobe.com",
+      "url": "https://helpx.adobe.com/after-effects/desktop/work-with-layers/camera-layer/cameras-lights-points-interest.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Stereo photography techniques",
+      "url": "https://en.wikipedia.org/wiki/Stereo_photography_techniques",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

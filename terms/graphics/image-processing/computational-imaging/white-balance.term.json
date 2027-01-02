@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "The dress",
-      "kind": "photo",
-      "year": 2015,
-      "how": "Viewers assumed different light and saw different colors."
-    },
-    {
       "work": "Adobe Lightroom Classic",
       "kind": "software",
       "year": null,
@@ -29,13 +23,13 @@
   ],
   "sources": [
     {
-      "title": "figma.com",
+      "title": "color grading",
       "url": "https://www.figma.com/resource-library/color-grading/",
       "kind": "official",
       "checked": "2027-01-01"
     },
     {
-      "title": "Color balance",
+      "title": "White balance",
       "url": "https://en.wikipedia.org/wiki/White_balance",
       "kind": "reference",
       "checked": "2027-01-01"

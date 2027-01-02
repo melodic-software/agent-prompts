@@ -13,20 +13,7 @@
     "modern shade mismatch formula blue fix",
     "car body painter, which tolerance number for door against wing is today's strict one"
   ],
-  "examples": [
-    {
-      "work": "The CIEDE2000 color-difference formula: Implementation notes, supplementary test data, and mathematical observations",
-      "kind": "paper",
-      "year": 2005,
-      "how": "Gives programmers test data to check their calculation."
-    },
-    {
-      "work": "scikit-image",
-      "kind": "software",
-      "year": null,
-      "how": "Offers a function that compares two colors with this formula."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "CSS Color Module Level 4",

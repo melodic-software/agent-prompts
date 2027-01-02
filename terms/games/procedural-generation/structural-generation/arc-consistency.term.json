@@ -13,14 +13,7 @@
     "remove unsupported options between two cells",
     "seating plan, drop every guest who could not sit beside anyone left for the next chair"
   ],
-  "examples": [
-    {
-      "work": "Consistency in Networks of Relations",
-      "kind": "paper",
-      "year": 1977,
-      "how": "Alan Mackworth compares algorithms that make constraint networks consistent."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "CS 188 textbook: Ordering",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Local consistency",
+      "title": "Arc consistency",
       "url": "https://en.wikipedia.org/wiki/Arc_consistency",
       "kind": "reference",
       "checked": "2027-01-01"

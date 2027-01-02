@@ -1,0 +1,43 @@
+{
+  "term": "Geometry",
+  "aka": ["3D geometry"],
+  "meaning": "The pure shape of digital objects, their points, edges and faces, without colors or surface pictures.",
+  "definition": "Shape data of a scene: vertices and the geometric primitives connecting them.",
+  "phrases": [
+    "only the shape of the model, without colors",
+    "points and triangles that make up a game level",
+    "scene has too many triangles and runs slowly",
+    "i need just the form of the building so i can 3d print it",
+    "the wireframe data nanite in unreal can handle by the millions",
+    "with textures off my level is a grey clay version of itself",
+    "shape data vertices edges faces",
+    "the skeleton of how things are built, like a carpenter's measurements"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary of computer graphics",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_graphics",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Introduction to Houdini",
+      "url": "https://www.sidefx.com/docs/houdini/basics/intro.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Meshing in a Minecraft Game – 0 FPS",
+      "url": "https://0fps.net/2012/06/30/meshing-in-a-minecraft-game/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Creating Shapes",
+      "url": "https://learn.foundry.com/nuke/17.1/content/comp_environment/modelbuilder/creating_shapes.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

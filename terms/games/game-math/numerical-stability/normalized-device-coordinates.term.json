@@ -13,20 +13,7 @@
     "screen position minus one to one",
     "like percentages for a poster layout, only the middle counts as zero"
   ],
-  "examples": [
-    {
-      "work": "Vulkan",
-      "kind": "standard",
-      "year": 2016,
-      "how": "Defines a depth range from zero to one for this space."
-    },
-    {
-      "work": "OpenGL",
-      "kind": "standard",
-      "year": 1992,
-      "how": "Defines this space as a cube from minus one to one."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "WebGPU",

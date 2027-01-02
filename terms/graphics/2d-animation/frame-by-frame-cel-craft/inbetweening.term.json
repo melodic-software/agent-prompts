@@ -13,20 +13,7 @@
     "draw the missing steps, job",
     "knitting pattern gives row 1 and row 20, who knits the rest in a cartoon"
   ],
-  "examples": [
-    {
-      "work": "Hunger",
-      "kind": "film",
-      "year": 1974,
-      "how": "Peter Foldès's short let a computer calculate steps between drawings."
-    },
-    {
-      "work": "Adobe Animate",
-      "kind": "software",
-      "year": null,
-      "how": "It calculates the steps between two set states."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "cs.cornell.edu",
@@ -37,12 +24,6 @@
     {
       "title": "Inbetweening",
       "url": "https://en.wikipedia.org/wiki/Inbetweening",
-      "kind": "reference",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "wikipedia.com",
-      "url": "https://wikipedia.com/wiki/2D_Animation",
       "kind": "reference",
       "checked": "2027-01-01"
     }

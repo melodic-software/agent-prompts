@@ -13,14 +13,7 @@
     "kernel with minus four in middle",
     "compare each kid with the four kids around him and see who sticks out, for dots"
   ],
-  "examples": [
-    {
-      "work": "OpenCV",
-      "kind": "software",
-      "year": null,
-      "how": "Provides it as a ready-made function."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Laplacian/Laplacian of Gaussian - HIPR2, University of Edinburgh",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Discrete Laplace operator - Wikipedia",
+      "title": "Discrete Laplace operator",
       "url": "https://en.wikipedia.org/wiki/Discrete_Laplace_operator",
       "kind": "reference",
       "checked": "2027-01-01"

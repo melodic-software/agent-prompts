@@ -1,0 +1,44 @@
+{
+  "term": "Video game preservation",
+  "aka": ["game preservation"],
+  "meaning": "Old games disappear because discs decay, machines break and online services close, so people collect, copy and repair them to keep them playable for the future.",
+  "definition": "Safeguarding of games, their hardware and history for future access and study.",
+  "phrases": [
+    "my childhood game cannot be bought or started anywhere today",
+    "keep our game playable for people fifty years from now",
+    "the Internet Archive lets me try very old computer games, what is this called",
+    "my father's game cassettes are rotting, who rescues such things",
+    "gog makes sure old pc games still run on today's computers",
+    "shelves of old consoles in a museum, and people solder them until they start",
+    "saving old games from disappearing",
+    "librarian: we keep old books safe, who does that for nintendo cartridges"
+  ],
+  "examples": [
+    {
+      "work": "Internet Archive",
+      "kind": "website",
+      "year": null,
+      "how": "It keeps old software, and some games run in the browser."
+    },
+    {
+      "work": "MAME",
+      "kind": "software",
+      "year": null,
+      "how": "It documents and imitates old arcade machines so that their games survive."
+    }
+  ],
+  "sources": [
+    {
+      "title": "aaltodoc.aalto.fi",
+      "url": "https://aaltodoc.aalto.fi/server/api/core/bitstreams/783d7d7c-8168-451b-a7e9-8de5a67db5a4/content",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Video game preservation",
+      "url": "https://en.wikipedia.org/wiki/Video_game_preservation",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

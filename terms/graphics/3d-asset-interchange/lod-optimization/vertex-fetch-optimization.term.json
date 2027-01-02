@@ -13,14 +13,7 @@
     "point data in first use order",
     "librarian puts books on the shelf as i will read them, so nobody runs back and forth"
   ],
-  "examples": [
-    {
-      "work": "meshoptimizer",
-      "kind": "software",
-      "year": null,
-      "how": "Reorders stored points to match their first use by the triangles."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "meshoptimizer",
@@ -29,10 +22,10 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "meshoptimizer documentation",
-      "url": "https://github.com/zeux/meshoptimizer",
+      "title": "github.com",
+      "url": "https://GitHub.Com/zeux/meshoptimizer",
       "kind": "community",
-      "checked": "2027-01-01"
+      "checked": "2027-01-02"
     }
   ]
 }

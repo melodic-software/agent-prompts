@@ -13,20 +13,7 @@
     "box split cost area times count",
     "gift wrapper's rule: pack things so that the least paper is needed and no parcel gets too full"
   ],
-  "examples": [
-    {
-      "work": "Physically Based Rendering",
-      "kind": "book",
-      "year": 2004,
-      "how": "Explains the cost estimate and uses it to build ray tracing trees."
-    },
-    {
-      "work": "Embree",
-      "kind": "software",
-      "year": null,
-      "how": "Intel's ray tracing library uses it to build high-quality trees."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Physically Based Rendering: Bounding Volume Hierarchies",

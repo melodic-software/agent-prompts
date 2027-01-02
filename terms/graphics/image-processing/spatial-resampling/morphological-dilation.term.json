@@ -13,14 +13,7 @@
     "grow white pixels outward",
     "snowman gets another coat of snow all around"
   ],
-  "examples": [
-    {
-      "work": "OpenCV",
-      "kind": "software",
-      "year": null,
-      "how": "Provides it as a function named dilate."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "OpenCV: Morphological Transformations",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Dilation (morphology) - Wikipedia",
+      "title": "Dilation (morphology)",
       "url": "https://en.wikipedia.org/wiki/Dilation_(morphology)",
       "kind": "reference",
       "checked": "2027-01-01"

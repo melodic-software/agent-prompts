@@ -13,14 +13,7 @@
     "neutral three number color system 1931",
     "all currencies were once priced in gold, what is the gold for color systems"
   ],
-  "examples": [
-    {
-      "work": "sRGB (IEC 61966-2-1)",
-      "kind": "standard",
-      "year": 1999,
-      "how": "Defines its colors by a conversion to these three numbers."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "CSS Color Module Level 4",

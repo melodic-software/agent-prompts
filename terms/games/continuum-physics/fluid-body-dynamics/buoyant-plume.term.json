@@ -1,0 +1,38 @@
+{
+  "term": "Buoyant plume",
+  "aka": ["Plume"],
+  "meaning": "Hot smoke rises in a widening column by itself because it is lighter than the air around it, not because something blows it out.",
+  "definition": "Rising, widening column of fluid driven by buoyancy, usually because it is hotter than its surroundings.",
+  "phrases": [
+    "smoke column rises from a fire and gets wider with height",
+    "make chimney smoke climb by its own warmth",
+    "blobs in a lava lamp rise when they get warm",
+    "my campfire smoke just hangs there, it should climb because it is hot",
+    "cigarette smoke in old black and white films goes up straight, then spreads",
+    "air over the radiator flickers and wanders up in a wobbling column",
+    "hot gas rising column widening warmth",
+    "steam from grandma's soup pot gets fatter on the way up and nobody blows"
+  ],
+  "examples": [
+    {
+      "work": "Lava lamp",
+      "kind": "device",
+      "year": null,
+      "how": "Warmed wax becomes lighter and rises through the liquid."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Plume (fluid dynamics)",
+      "url": "https://en.wikipedia.org/wiki/Plume_(fluid_dynamics)",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "simscale.com",
+      "url": "https://www.simscale.com/docs/simwiki/heat-transfer-thermal-analysis/what-is-heat-transfer/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

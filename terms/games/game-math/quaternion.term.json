@@ -1,0 +1,61 @@
+{
+  "term": "Quaternion",
+  "aka": [],
+  "meaning": "Four numbers that store how an object is turned in space, so it can spin smoothly any way without getting stuck.",
+  "definition": "Four-component extension of complex numbers whose unit form represents 3D rotation without gimbal lock.",
+  "phrases": [
+    "object flips or gets stuck when I rotate it straight up",
+    "what are the x y z w numbers in my rotation",
+    "turn smoothly from one orientation to another in 3D",
+    "my camera freaks out when looking straight down",
+    "the rotation type in unity with four numbers instead of three angles",
+    "inspector debug shows values like 0.707 0 0.707 0",
+    "smooth 3d rotation four numbers no lock",
+    "animator who says the four part spinny thing instead of angles"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary of computer graphics",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_computer_graphics",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Snapshot Compression | Gaffer On Games",
+      "url": "https://gafferongames.com/post/snapshot_compression/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "The Inner Product",
+      "url": "https://number-none.com/product/Understanding%20Slerp,%20Then%20Not%20Using%20It/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Game Math: Swing-Twist Interpolation (…Sterp?) | Ming-Lun \"Allen\" Chou | 周明倫",
+      "url": "https://allenchou.net/2018/05/game-math-swing-twist-interpolation-sterp/",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Fuzzy Or",
+      "url": "https://www.sidefx.com/docs/houdini/nodes/vop/fuzzyor.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Euler angles - VR & AR Wiki - Virtual Reality & Augmented Reality Wiki",
+      "url": "https://vrarwiki.com/wiki/Euler_angles",
+      "kind": "community",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Rotation in Three Dimensions - 3D Math Primer for Graphics and Game Development",
+      "url": "https://gamemath.com/book/orient.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

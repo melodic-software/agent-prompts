@@ -13,17 +13,10 @@
     "equation linking neighbor cells push",
     "crowded lift as math, how hard does each person lean so nobody is crushed"
   ],
-  "examples": [
-    {
-      "work": "Fluid Simulation for Computer Graphics",
-      "kind": "book",
-      "year": 2008,
-      "how": "Derives the equation and shows how to solve it on a grid."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "Discrete Poisson equation - Wikipedia",
+      "title": "Discrete Poisson equation",
       "url": "https://en.wikipedia.org/wiki/Discrete_Poisson_equation",
       "kind": "reference",
       "checked": "2027-01-01"

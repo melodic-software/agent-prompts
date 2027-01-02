@@ -13,17 +13,10 @@
     "softness value for cloth link",
     "tailor asking which setting says how much a fabric yields when you tug it"
   ],
-  "examples": [
-    {
-      "work": "XPBD: Position-Based Simulation of Compliant Constrained Dynamics",
-      "kind": "paper",
-      "year": 2016,
-      "how": "Uses compliance to make constraint stiffness independent of iteration count."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "en.wikipedia.org",
+      "title": "Stiffness",
       "url": "https://en.wikipedia.org/wiki/Stiffness",
       "kind": "reference",
       "checked": "2027-01-01"

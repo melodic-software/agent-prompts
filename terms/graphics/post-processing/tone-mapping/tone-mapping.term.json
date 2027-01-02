@@ -13,23 +13,10 @@
     "squeeze huge brightness range into monitor",
     "sound engineers have a compressor for loud and quiet, what does that for brightness"
   ],
-  "examples": [
-    {
-      "work": "Uncharted 2: Among Thieves",
-      "kind": "game",
-      "year": 2009,
-      "how": "Its film-like brightness curve became a model for other games."
-    },
-    {
-      "work": "Half-Life 2: Lost Coast",
-      "kind": "game",
-      "year": 2005,
-      "how": "A playable showcase of high dynamic range lighting."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "Tone mapping, Wikipedia",
+      "title": "Tone mapping",
       "url": "https://en.wikipedia.org/wiki/Tone_mapping",
       "kind": "reference",
       "checked": "2027-01-01"

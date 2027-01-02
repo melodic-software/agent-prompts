@@ -1,0 +1,43 @@
+{
+  "term": "Room (level design)",
+  "aka": ["room"],
+  "meaning": "One closed-off space in a game world that you enter through a door and leave through another.",
+  "definition": "Enclosed space within a level, connected to others by doors or transitions.",
+  "phrases": [
+    "closed space with doors in a dungeon",
+    "split my dungeon into separate closed spaces",
+    "screen changes each time I walk through a door",
+    "i need to break my big map into smaller boxed areas",
+    "each chamber in the binding of isaac with doors that lock",
+    "the view slides over when i go through a doorway",
+    "enclosed area connected by doors",
+    "how do i make another inside bit of the house in my level"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary of video game terms",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_video_game_terms",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Designer 01 Project Setup and Level Blockout in Unreal Engine | Unreal Engine 5.9 Documentation | Epic Developer Community",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/designer-01-project-setup-and-level-blockout-in-unreal-engine",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "repository.tudelft.nl",
+      "url": "https://repository.tudelft.nl/file/File_e084f3c7-cedf-4fe5-93b7-8e1b20232fab",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "pcgbook.com",
+      "url": "https://www.pcgbook.com/chapter03.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

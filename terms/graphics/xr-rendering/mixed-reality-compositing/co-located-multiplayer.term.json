@@ -1,0 +1,32 @@
+{
+  "term": "Co-located multiplayer",
+  "aka": ["colocation"],
+  "meaning": "Friends in the same real room each wear a headset and see the same game objects in the same real spots.",
+  "definition": "Multiplayer in which users share one physical space and an aligned coordinate system for virtual content.",
+  "phrases": [
+    "play a headset board game with friends around my real table",
+    "two people in one room should see the virtual castle together",
+    "my friend's virtual ball appears in the wrong place in our room",
+    "my brother and i bump into each other because his figure is somewhere else",
+    "spatial ops, we shoot at each other in our own garage with goggles on",
+    "we sit side by side on the couch and both hit the same floating ball",
+    "same room, several headsets, shared game",
+    "laser tag at home where everybody sees the same ghosts, does that exist"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Colocation Discovery",
+      "url": "https://developers.meta.com/horizon/documentation/unity/unity-colocation-discovery/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "doc.photonengine.com",
+      "url": "https://doc.photonengine.com/arvr/current/meta-quest/quest-intro",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

@@ -13,20 +13,7 @@
     "small copies speed up big solve",
     "painter blocks in large shapes with a wide brush first, same for number crunching"
   ],
-  "examples": [
-    {
-      "work": "A Parallel Multigrid Poisson Solver for Fluids Simulation on Large Grids",
-      "kind": "paper",
-      "year": 2010,
-      "how": "Uses the method to compute pressure in very large smoke simulations."
-    },
-    {
-      "work": "A Multigrid Tutorial",
-      "kind": "book",
-      "year": 1987,
-      "how": "A well-known introduction to the method."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Multigrid method",

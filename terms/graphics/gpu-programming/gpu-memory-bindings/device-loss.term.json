@@ -13,14 +13,7 @@
     "graphics driver reset app broken",
     "the picture machine in my computer fainted and forgot everything"
   ],
-  "examples": [
-    {
-      "work": "WebGL",
-      "kind": "software",
-      "year": null,
-      "how": "Web pages receive a context lost event."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "WebGPU",

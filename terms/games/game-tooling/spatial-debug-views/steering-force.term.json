@@ -13,14 +13,7 @@
     "desired minus current velocity, capped",
     "tugboat nudges the big ship, how strongly and which way at this moment"
   ],
-  "examples": [
-    {
-      "work": "Steering Behaviors For Autonomous Characters",
-      "kind": "paper",
-      "year": 1999,
-      "how": "Applies a limited force to a simple vehicle model."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Glue Constraint Relationship, Houdini documentation",
@@ -31,7 +24,7 @@
     {
       "title": "Steering Behaviors For Autonomous Characters (Craig Reynolds)",
       "url": "https://www.red3d.com/cwr/steer/gdc99/",
-      "kind": "trade",
+      "kind": "academic",
       "checked": "2027-01-01"
     }
   ]

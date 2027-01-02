@@ -13,14 +13,7 @@
     "voxel mesh preserve sharp corners",
     "clay model where the knife edges stay crisp after smoothing"
   ],
-  "examples": [
-    {
-      "work": "Dual Contouring of Hermite Data",
-      "kind": "paper",
-      "year": 2002,
-      "how": "Introduces the method and shows that it keeps sharp features."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Isosurface",

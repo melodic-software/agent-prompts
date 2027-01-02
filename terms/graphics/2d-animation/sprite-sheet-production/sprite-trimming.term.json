@@ -1,0 +1,25 @@
+{
+  "term": "Sprite trimming",
+  "aka": ["trimming", "whitespace trimming"],
+  "meaning": "Cutting away the empty see-through border around each small game picture to save space, while noting how much was removed so that it still appears in the right place.",
+  "definition": "Removal of a sprite's transparent border before texture packing, storing the offset for correct placement.",
+  "phrases": [
+    "remove the empty transparent space around my animation frames",
+    "character jitters after I cropped the empty edges of each frame",
+    "fit more pictures on one sheet by cutting off blank edges",
+    "each frame has loads of blank room around it and my image file is huge",
+    "texturepacker crops the blank area but my animation still lines up, how",
+    "after removing the blank edges my walking man hops around",
+    "crop blank edges, remember offset",
+    "i cut the paper close around each doll but marked where its feet were"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Texture settings - TexturePacker",
+      "url": "https://www.codeandweb.com/texturepacker/documentation/texture-settings",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

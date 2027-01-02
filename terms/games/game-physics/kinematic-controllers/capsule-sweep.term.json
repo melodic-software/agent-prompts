@@ -1,0 +1,31 @@
+{
+  "term": "Capsule sweep",
+  "aka": ["capsule cast", "capsule trace"],
+  "meaning": "Pushing an imaginary pill shape along a path to learn what it would bump into first, so that fast swords or running characters do not pass through things.",
+  "definition": "Shape cast that moves a capsule along a path and reports what it would hit.",
+  "phrases": [
+    "fast sword swings pass through enemies without hitting",
+    "check whether a walking character would bump into something before moving",
+    "thick ray with the size of a person",
+    "my dash attack jumps over enemies between frames, i need a check with body width along the way",
+    "unreal's walking code slides the player's pill ahead to see what stops it",
+    "an invisible sausage is pushed ahead of me and tells me what it touches first",
+    "pill moved along path first hit",
+    "like shoving a rolled-up sleeping bag down a hallway to learn where it gets stuck"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Physics.CapsuleCast, Unity Scripting API",
+      "url": "https://docs.unity3d.com/ScriptReference/Physics.CapsuleCast.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "docs.o3de.org",
+      "url": "https://docs.o3de.org/docs/user-guide/interactivity/physics/nvidia-physx/scene-queries/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

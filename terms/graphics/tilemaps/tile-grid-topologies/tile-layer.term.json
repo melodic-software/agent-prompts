@@ -13,20 +13,7 @@
     "stacked transparent map sheets",
     "like the clear foils on my old school projector, one map on top of another"
   ],
-  "examples": [
-    {
-      "work": "Stardew Valley",
-      "kind": "game",
-      "year": 2016,
-      "how": "Maps stack ground, buildings and parts in front of the player."
-    },
-    {
-      "work": "Tiled",
-      "kind": "software",
-      "year": null,
-      "how": "Maps are built from a list of stacked layers."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Working with Layers, Tiled documentation",

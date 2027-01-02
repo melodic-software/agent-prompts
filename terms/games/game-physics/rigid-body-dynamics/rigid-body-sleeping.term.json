@@ -13,26 +13,7 @@
     "pause physics for resting things",
     "like a screen going dark when nobody touches the mouse, but for bricks"
   ],
-  "examples": [
-    {
-      "work": "Box2D",
-      "kind": "software",
-      "year": null,
-      "how": "Groups of resting bodies are skipped until touched."
-    },
-    {
-      "work": "PhysX",
-      "kind": "software",
-      "year": null,
-      "how": "Actors at rest for a while are no longer simulated."
-    },
-    {
-      "work": "Unity",
-      "kind": "software",
-      "year": null,
-      "how": "Code can check, stop or wake a resting rigid body."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Box2D documentation: Simulation",

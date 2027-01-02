@@ -1,0 +1,37 @@
+{
+  "term": "1D LUT",
+  "aka": ["One-dimensional lookup table"],
+  "meaning": "A prepared list of numbers that changes red, green and blue each on its own. It can fix brightness and contrast, but cannot change just one hue.",
+  "definition": "Lookup table that maps each input value of one channel to an output value, independently of other channels.",
+  "phrases": [
+    "table that changes each color channel separately",
+    "I want to store a brightness curve as a list of values",
+    "what kind of file corrects only the gray balance of my monitor",
+    "want to save only my brightness tweak as a table, no mixing between colors",
+    "small correction table windows loads at startup after i set up my monitor with a sensor",
+    "the file is just one long list, old value on the left, new on the right",
+    "single column brightness table file",
+    "a price list, old number in, new number out, and red never asks blue"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "kodak.com",
+      "url": "https://www.kodak.com/en/motion/page/glossary-of-motion-picture-terms/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Using Lookup Tables to Accelerate Color Transformations - GPU Gems 2, NVIDIA",
+      "url": "https://developer.nvidia.com/gpugems/gpugems2/part-iii-high-quality-rendering/chapter-24-using-lookup-tables-accelerate-color",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "redsharknews.com",
+      "url": "https://www.redsharknews.com/post-vfx/item/7057-how-to-do-basic-color-correction-grading-suite-terminology",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

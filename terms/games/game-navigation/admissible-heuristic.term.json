@@ -1,0 +1,37 @@
+{
+  "term": "Admissible heuristic",
+  "aka": [],
+  "meaning": "A guess of how far is still left to go that may be too low but never too high.",
+  "definition": "Heuristic that never overestimates the remaining cost to the goal.",
+  "phrases": [
+    "my route finder returns a path that is not the shortest",
+    "what guess of remaining distance is safe for A*",
+    "estimate that is never more than the real distance left",
+    "my a star cuts corners on optimality because the guess is too big",
+    "like a gps using straight line distance as the crow flies",
+    "the estimate on each tile is always equal or below the true cost",
+    "never overestimate remaining cost guess",
+    "optimistic child who always says we are nearly there, never further"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Glossary of artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "gameaipro.com",
+      "url": "https://www.gameaipro.com/GameAIPro/GameAIPro_Chapter14_Phenomenal_AI_Level-of-Detail_Control_with_the_LOD_Trader.pdf",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "webdocs.cs.ualberta.ca",
+      "url": "https://webdocs.cs.ualberta.ca/~santanad/papers/2016/marinoL16.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

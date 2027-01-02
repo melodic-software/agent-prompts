@@ -1,0 +1,38 @@
+{
+  "term": "VR boundary system",
+  "aka": ["guardian system", "chaperone", "play-area boundary"],
+  "meaning": "While you wear goggles, a glowing grid appears when you get too near your real walls or furniture, so you do not run into them.",
+  "definition": "Headset safety system that tracks the play area and shows a grid near its edges.",
+  "phrases": [
+    "glowing grid wall that appears when I walk too far in VR",
+    "stop people from punching the TV while wearing a headset",
+    "blue grid that shows up at the edge of my Quest area",
+    "i hit the lamp again while boxing in vr, i need a warning",
+    "htc vive shows a cage of lines when i step near my bookcase",
+    "i draw a line on the carpet with my controller before playing",
+    "play area warning near furniture",
+    "invisible fence for dogs, but for dad in his goggles"
+  ],
+  "examples": [
+    {
+      "work": "HTC Vive",
+      "kind": "device",
+      "year": null,
+      "how": "Shows the edges of the cleared area as the wearer approaches."
+    }
+  ],
+  "sources": [
+    {
+      "title": "dg guardian system",
+      "url": "https://developers.meta.com/horizon/llmstxt/documentation/native/pc/dg-guardian-system.md",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "HTC Vive",
+      "url": "https://en.wikipedia.org/wiki/HTC_Vive",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

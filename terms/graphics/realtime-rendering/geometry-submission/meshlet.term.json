@@ -13,26 +13,7 @@
     "small bundle of neighboring triangles",
     "like a football made of many little leather patches, but for a computer figure"
   ],
-  "examples": [
-    {
-      "work": "Alan Wake 2",
-      "kind": "game",
-      "year": 2023,
-      "how": "Models are split into small pieces, and hidden pieces are skipped."
-    },
-    {
-      "work": "meshoptimizer",
-      "kind": "software",
-      "year": null,
-      "how": "Includes functions that split a mesh into such pieces."
-    },
-    {
-      "work": "Unreal Engine",
-      "kind": "software",
-      "year": null,
-      "how": "Its Nanite system divides models into clusters of up to 128 triangles."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Mesh Shader, DirectX Specs",

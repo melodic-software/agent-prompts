@@ -13,14 +13,7 @@
     "skip everything the camera misses",
     "does the room behind me still exist in the game when nobody looks"
   ],
-  "examples": [
-    {
-      "work": "Quake",
-      "kind": "game",
-      "year": 1996,
-      "how": "Knows in advance which rooms can be seen from each place."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "dev.epicgames.com",

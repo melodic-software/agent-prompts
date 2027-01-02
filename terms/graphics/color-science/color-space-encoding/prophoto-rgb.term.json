@@ -13,14 +13,7 @@
     "giant kodak range 16 bit editing",
     "a crayon box so big that some crayons are invisible"
   ],
-  "examples": [
-    {
-      "work": "Adobe Photoshop Lightroom",
-      "kind": "software",
-      "year": null,
-      "how": "Offers it as a color space when exporting photos."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "CSS Color Module Level 4",
@@ -35,7 +28,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "ProPhoto RGB color space (Wikipedia)",
+      "title": "ProPhoto RGB",
       "url": "https://en.wikipedia.org/wiki/ProPhoto_RGB",
       "kind": "reference",
       "checked": "2027-01-01"

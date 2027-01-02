@@ -13,20 +13,7 @@
     "grayscale picture into terrain",
     "a moon photo for the 3d printer, bright parts come out tall"
   ],
-  "examples": [
-    {
-      "work": "Cities: Skylines",
-      "kind": "game",
-      "year": 2015,
-      "how": "Its map editor can import a gray image as terrain."
-    },
-    {
-      "work": "Comanche: Maximum Overkill",
-      "kind": "game",
-      "year": 1992,
-      "how": "Draws its hills and valleys from a grid of heights."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "unity.com",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Heightmap, Wikipedia",
+      "title": "Heightmap",
       "url": "https://en.wikipedia.org/wiki/Heightmap",
       "kind": "reference",
       "checked": "2027-01-01"

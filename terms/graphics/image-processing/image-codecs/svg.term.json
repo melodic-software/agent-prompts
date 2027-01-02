@@ -15,22 +15,10 @@
   ],
   "examples": [
     {
-      "work": "Scalable Vector Graphics (SVG) 1.0",
-      "kind": "standard",
-      "year": 2001,
-      "how": "The W3C recommendation that first defined the format."
-    },
-    {
       "work": "Inkscape",
       "kind": "software",
       "year": null,
       "how": "The free drawing program uses it as its own file format."
-    },
-    {
-      "work": "Wikipedia",
-      "kind": "website",
-      "year": null,
-      "how": "Many of its flags, maps and diagrams are such files."
     }
   ],
   "sources": [

@@ -1,0 +1,44 @@
+{
+  "term": "HEIF",
+  "aka": ["High Efficiency Image File Format"],
+  "meaning": "Phone pictures arrive in an unfamiliar, space-saving container file that can also hold bursts or extra layers, and that some computers or websites refuse to open.",
+  "definition": "ISO container format for images and image sequences, with various codecs, auxiliary images and metadata.",
+  "phrases": [
+    "iPhone photos will not open on my older Windows computer",
+    "save phone pictures at half the size of a JPEG",
+    "website refuses the .heic photo I want to upload",
+    "mom sends pictures from her iphone and my laptop just says unsupported",
+    "iphone camera setting high efficiency or most compatible, what is the first one",
+    "file ends in .heic and double clicking does nothing",
+    "heic file open convert",
+    "a suitcase for photos that holds several shots at once, but not every hotel takes it"
+  ],
+  "examples": [
+    {
+      "work": "ISO/IEC 23008-12",
+      "kind": "standard",
+      "year": 2017,
+      "how": "The MPEG standard that defines the format."
+    },
+    {
+      "work": "iPhone",
+      "kind": "device",
+      "year": null,
+      "how": "The high-efficiency camera setting saves photos this way."
+    }
+  ],
+  "sources": [
+    {
+      "title": "support.apple.com",
+      "url": "https://support.apple.com/guide/final-cut-pro/ver90ba496f/10.6/mac/11.5.1",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "High Efficiency Image File Format",
+      "url": "https://en.wikipedia.org/wiki/High_Efficiency_Image_File_Format",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

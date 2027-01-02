@@ -13,14 +13,7 @@
     "position fix kept out of velocity",
     "accountant: book the overlap fix separately so it never shows up in the real speed"
   ],
-  "examples": [
-    {
-      "work": "Bullet Physics",
-      "kind": "software",
-      "year": null,
-      "how": "Provides it as a solver option for contacts that overlap."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "PhysX: Rigid Body Dynamics",

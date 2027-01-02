@@ -13,23 +13,10 @@
     "colored sides squares no rotating",
     "math teacher asked if a computer can tell whether some colored squares fill everything"
   ],
-  "examples": [
-    {
-      "work": "Wang Tiles for Image and Texture Generation",
-      "kind": "paper",
-      "year": 2003,
-      "how": "Uses small sets of edge-matched squares to create large textures."
-    },
-    {
-      "work": "Proving Theorems by Pattern Recognition II",
-      "kind": "paper",
-      "year": 1961,
-      "how": "Hao Wang introduces squares with colored edges."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "Wang tile, Wikipedia",
+      "title": "Wang tile",
       "url": "https://en.wikipedia.org/wiki/Wang_tile",
       "kind": "reference",
       "checked": "2027-01-01"

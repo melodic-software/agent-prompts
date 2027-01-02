@@ -13,20 +13,7 @@
     "overlap score for two boxes",
     "two cookie cutters pressed into the same dough, how well do the shapes agree"
   ],
-  "examples": [
-    {
-      "work": "Microsoft COCO: Common Objects in Context",
-      "kind": "paper",
-      "year": 2014,
-      "how": "Results on this image collection are scored by overlap."
-    },
-    {
-      "work": "The PASCAL Visual Object Classes (VOC) Challenge",
-      "kind": "paper",
-      "year": 2010,
-      "how": "A detection counts only if its box overlaps the true box enough."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "arxiv.org",

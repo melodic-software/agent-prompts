@@ -13,20 +13,7 @@
     "many small images, one file",
     "like a sticker album page from which the game cuts what it needs"
   ],
-  "examples": [
-    {
-      "work": "Minecraft",
-      "kind": "game",
-      "year": 2009,
-      "how": "The pictures of the blocks are drawn from one shared image."
-    },
-    {
-      "work": "Godot",
-      "kind": "software",
-      "year": null,
-      "how": "Can use parts of one large image as separate textures."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "docs.unity3d.com",

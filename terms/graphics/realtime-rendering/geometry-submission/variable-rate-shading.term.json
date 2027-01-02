@@ -1,0 +1,37 @@
+{
+  "term": "Variable rate shading",
+  "aka": ["VRS"],
+  "meaning": "The graphics card calculates color carefully where it matters, and elsewhere uses one result for a small block of dots, while the outlines stay sharp.",
+  "definition": "Hardware feature that shades blocks of pixels once in chosen regions while preserving edge coverage.",
+  "phrases": [
+    "dark corners look slightly blocky, but object outlines stay sharp",
+    "save graphics power in areas of the picture nobody looks at closely",
+    "headset game looks coarser at the edge of my view",
+    "i would trade color accuracy in fast blurred corners for more speed, but keep edges crisp",
+    "wolfenstein 2 rtx option that colors dull patches in bigger chunks for extra frames",
+    "black wall is made of little 2x2 blocks when i lean in, text stays sharp",
+    "coarser coloring in unimportant areas",
+    "paint the sky with a broad brush and the face with a thin one"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Variable-rate shading (VRS)",
+      "url": "https://learn.microsoft.com/en-us/windows/win32/direct3d12/vrs",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "docs.godotengine.org",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/3d/variable_rate_shading.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "diglib.eg.org",
+      "url": "https://diglib.eg.org/server/api/core/bitstreams/53732e70-b64d-46f4-bbae-865eb7673a35/content",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

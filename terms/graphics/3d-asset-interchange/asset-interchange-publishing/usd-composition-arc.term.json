@@ -1,0 +1,31 @@
+{
+  "term": "USD composition arc",
+  "aka": [],
+  "meaning": "In Pixar's 3D scene files, any of the several ways one file pulls in, stacks, swaps or overrides content from another, each with a fixed rank when they disagree.",
+  "definition": "OpenUSD operator that combines scene description, such as a reference, payload or inherit, by strength order.",
+  "phrases": [
+    "how one Pixar scene file pulls in and overrides another",
+    "reuse one chair file many times and change only some copies",
+    "which change wins when two 3D scene files disagree",
+    "my edit on a borrowed chair is ignored, what are the rules of who beats whom",
+    "what do the letters livrps mean in pixar scene files",
+    "one line in the scene says fetch that other file, another line says choose red",
+    "references payloads inherits variants order",
+    "recipe that borrows pages from other books and crosses out lines, but for 3d scenes"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "USD Terms and Concepts - OpenUSD documentation",
+      "url": "https://openusd.org/release/glossary.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "learn.foundry.com",
+      "url": "https://learn.foundry.com/nuke/17.1/content/reference_guide/3dnew_nodes/geoexport.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

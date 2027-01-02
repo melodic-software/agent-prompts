@@ -1,0 +1,38 @@
+{
+  "term": "APIC",
+  "aka": ["affine particle-in-cell"],
+  "meaning": "Calculate splashing liquid with both moving dots and a grid, where each dot also remembers how the flow around it turns and stretches, so swirls survive without noise.",
+  "definition": "Hybrid particle-grid method, refining particle-in-cell, whose particles also carry an affine velocity field.",
+  "phrases": [
+    "my liquid simulation either loses its swirls or gets noisy",
+    "calmer alternative to the noisy splashy liquid method, for thick or small flows",
+    "second choice beside the splashy method in a 3D program's liquid settings",
+    "thick honey in my particle liquid looks as if it boils, but it should still swirl",
+    "houdini liquid setting says swirly kernel instead of splashy kernel",
+    "i switched the liquid method, the spray calmed down but the whirlpool kept turning",
+    "particles grid liquid keep rotation low noise",
+    "each water drop also remembers how its neighbors were dancing round it"
+  ],
+  "examples": [
+    {
+      "work": "Blender",
+      "kind": "software",
+      "year": null,
+      "how": "Its liquid simulation offers APIC beside FLIP."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Fluid domain settings, Blender Manual",
+      "url": "https://docs.blender.org/manual/en/latest/physics/fluid/type/domain/settings.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "phys-sim-book.github.io",
+      "url": "https://phys-sim-book.github.io/print.html",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

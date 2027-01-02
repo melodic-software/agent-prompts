@@ -13,20 +13,7 @@
     "sparks start area ring line box",
     "like swapping the nozzle on a garden hose or an icing bag"
   ],
-  "examples": [
-    {
-      "work": "Godot",
-      "kind": "software",
-      "year": null,
-      "how": "Particles can start at a point, or in a sphere, box or ring."
-    },
-    {
-      "work": "Unity",
-      "kind": "software",
-      "year": null,
-      "how": "Its particle system offers shapes such as sphere, cone, box and edge."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Unity Manual: Shape module",

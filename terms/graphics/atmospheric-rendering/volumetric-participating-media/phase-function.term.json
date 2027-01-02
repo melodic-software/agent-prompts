@@ -13,20 +13,7 @@
     "light direction odds after particle hit",
     "when a light ball hits a dust ball, what are the odds it goes left or straight on"
   ],
-  "examples": [
-    {
-      "work": "Physically Based Rendering, 4th edition",
-      "kind": "book",
-      "year": 2023,
-      "how": "Has a section on it, with the widely used one-parameter model."
-    },
-    {
-      "work": "Horizon Zero Dawn",
-      "kind": "game",
-      "year": 2017,
-      "how": "Clouds glow brightly around the sun as light scatters forward."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Phase Functions, Physically Based Rendering",

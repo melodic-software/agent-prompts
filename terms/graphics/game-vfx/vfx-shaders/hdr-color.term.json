@@ -1,0 +1,31 @@
+{
+  "term": "HDR color",
+  "aka": [],
+  "meaning": "Give a neon sign a color with a brightness far above the screen's normal white, so that the computer treats it as truly shining, not just as painted pink.",
+  "definition": "Color with components above 1.0, representing intensities brighter than reference white.",
+  "phrases": [
+    "neon sign looks like flat paint instead of a shining light",
+    "set a color brighter than pure white in my game engine",
+    "only this one object should shine, not every white wall",
+    "my sign has the same pink as a wall, so the shine filter ignores it",
+    "unity color picker with the extra intensity slider that goes past white",
+    "i pulled the number above 1 and now the sword really shines",
+    "color value above white intensity",
+    "as a painter my brightest paint is white, how do i paint something brighter than that"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "CSS Color HDR Module Level 1",
+      "url": "https://www.w3.org/TR/css-color-hdr-1/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "helpx.adobe.com",
+      "url": "https://helpx.adobe.com/after-effects/desktop/adjust-colors/color-basics/color-basics.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

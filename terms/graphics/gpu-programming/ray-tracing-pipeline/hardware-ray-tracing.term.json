@@ -25,18 +25,6 @@
       "kind": "game",
       "year": 2019,
       "how": "Offers ray-traced reflections on glass and polished floors."
-    },
-    {
-      "work": "Quake II RTX",
-      "kind": "game",
-      "year": 2019,
-      "how": "Renders the classic shooter with path-traced light."
-    },
-    {
-      "work": "Battlefield V",
-      "kind": "game",
-      "year": 2018,
-      "how": "Offers ray-traced reflections on water, metal and glass."
     }
   ],
   "sources": [
@@ -47,7 +35,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Wikipedia: Ray-tracing hardware",
+      "title": "Ray-tracing hardware",
       "url": "https://en.wikipedia.org/wiki/Ray-tracing_hardware",
       "kind": "reference",
       "checked": "2027-01-01"

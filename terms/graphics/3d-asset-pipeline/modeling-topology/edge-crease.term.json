@@ -13,20 +13,7 @@
     "keep one line sharp while smoothing",
     "like ironing a fold into trousers so it does not go soft, for 3d"
   ],
-  "examples": [
-    {
-      "work": "Geri's Game",
-      "kind": "film",
-      "year": 1997,
-      "how": "Short film whose smooth character surfaces have semi-sharp edges."
-    },
-    {
-      "work": "Blender",
-      "kind": "software",
-      "year": null,
-      "how": "Edges carry a weight that the subdivision modifier respects."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Subdivision Surface Modifier - Blender Manual",

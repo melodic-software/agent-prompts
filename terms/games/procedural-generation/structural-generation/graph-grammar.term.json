@@ -13,20 +13,7 @@
     "replacement rules for nodes and links",
     "like chemistry, this little molecule reacts and becomes a bigger one"
   ],
-  "examples": [
-    {
-      "work": "Unexplored",
-      "kind": "game",
-      "year": 2017,
-      "how": "Builds dungeons by applying replacement rules to a graph of rooms."
-    },
-    {
-      "work": "Adventures in Level Design",
-      "kind": "paper",
-      "year": 2010,
-      "how": "Joris Dormans generates missions with graph grammars, then builds spaces for them."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Graph rewriting",

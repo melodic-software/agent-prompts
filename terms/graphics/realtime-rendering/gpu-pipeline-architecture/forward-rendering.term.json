@@ -13,20 +13,7 @@
     "one pass lighting no gbuffer msaa",
     "like a painter who finishes each figure completely, light and all, before the next"
   ],
-  "examples": [
-    {
-      "work": "Half-Life: Alyx",
-      "kind": "game",
-      "year": 2020,
-      "how": "Lights objects as they are drawn, with MSAA for headsets."
-    },
-    {
-      "work": "Doom",
-      "kind": "game",
-      "year": 1993,
-      "how": "Lights most surfaces directly, with lights sorted into clusters."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "LearnOpenGL: Deferred shading",

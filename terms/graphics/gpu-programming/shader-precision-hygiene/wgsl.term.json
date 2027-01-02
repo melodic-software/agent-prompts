@@ -13,26 +13,7 @@
     "webgpu shader code language",
     "is that rust in my browser that tells the graphics chip what to do"
   ],
-  "examples": [
-    {
-      "work": "Bevy",
-      "kind": "software",
-      "year": null,
-      "how": "Shaders for this game engine are usually written in it."
-    },
-    {
-      "work": "Google Chrome",
-      "kind": "software",
-      "year": null,
-      "how": "Runs shaders in this language on pages that use WebGPU."
-    },
-    {
-      "work": "three.js",
-      "kind": "software",
-      "year": null,
-      "how": "Its WebGPU renderer generates shader code in this language."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "WebGPU Shading Language",
@@ -41,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "en.wikipedia.org",
+      "title": "WebGPU Shading Language",
       "url": "https://en.wikipedia.org/wiki/WebGPU_Shading_Language",
       "kind": "reference",
       "checked": "2027-01-01"

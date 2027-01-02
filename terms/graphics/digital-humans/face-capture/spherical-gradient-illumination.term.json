@@ -13,14 +13,7 @@
     "brightness ramps around head, surface direction",
     "shade from above, left and front, and you know how each leaf is tilted"
   ],
-  "examples": [
-    {
-      "work": "Rapid Acquisition of Specular and Diffuse Normal Maps from Polarized Spherical Gradient Illumination",
-      "kind": "paper",
-      "year": 2007,
-      "how": "Introduces the method and scans faces with fine skin detail."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Rapid Acquisition of Specular and Diffuse Normal Maps",

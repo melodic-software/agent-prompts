@@ -13,17 +13,10 @@
     "reapply unconfirmed moves after correction",
     "bank statement is days old, so i add the payments it doesn't show yet, for walking"
   ],
-  "examples": [
-    {
-      "work": "Overwatch",
-      "kind": "game",
-      "year": 2016,
-      "how": "The client corrects its prediction by replaying recent inputs on the server's state."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "Client-side prediction (Wikipedia)",
+      "title": "Client-side prediction",
       "url": "https://en.wikipedia.org/wiki/Client-side_prediction",
       "kind": "reference",
       "checked": "2027-01-01"

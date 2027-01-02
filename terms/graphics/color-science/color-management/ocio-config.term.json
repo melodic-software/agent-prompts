@@ -13,20 +13,7 @@
     "shared studio color rules file",
     "house rules for color, pinned on the door for every program"
   ],
-  "examples": [
-    {
-      "work": "Blender",
-      "kind": "software",
-      "year": null,
-      "how": "Ships with its own config and can load another."
-    },
-    {
-      "work": "Nuke",
-      "kind": "software",
-      "year": null,
-      "how": "Loads a config for its color spaces and viewer."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "OpenColorIO documentation: Overview",

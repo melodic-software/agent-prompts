@@ -13,14 +13,7 @@
     "uniform block padding sixteen bytes rule",
     "parking lot rule: every motorbike takes up a whole car space"
   ],
-  "examples": [
-    {
-      "work": "OpenGL 3.1",
-      "kind": "standard",
-      "year": 2009,
-      "how": "Introduced this fixed arrangement together with uniform blocks."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "The OpenGL Shading Language 4.60 Specification",

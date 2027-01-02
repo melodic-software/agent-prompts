@@ -19,12 +19,6 @@
       "kind": "software",
       "year": null,
       "how": "Artists shape paths by pulling handles at anchor points."
-    },
-    {
-      "work": "Figma",
-      "kind": "software",
-      "year": null,
-      "how": "The pen tool draws shapes with draggable curve handles."
     }
   ],
   "sources": [
@@ -35,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Bézier curve, Wikipedia",
+      "title": "Bézier curve",
       "url": "https://en.wikipedia.org/wiki/B%C3%A9zier_curve",
       "kind": "reference",
       "checked": "2027-01-01"

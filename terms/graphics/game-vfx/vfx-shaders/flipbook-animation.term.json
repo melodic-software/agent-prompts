@@ -19,26 +19,7 @@
     "fire picture grid played fast",
     "like doodles in the corner of my schoolbook when i flick the pages, but fire"
   ],
-  "examples": [
-    {
-      "work": "Doom",
-      "kind": "game",
-      "year": 1993,
-      "how": "Fireballs and explosions are short series of flat pictures."
-    },
-    {
-      "work": "Unity",
-      "kind": "software",
-      "year": null,
-      "how": "The Texture Sheet Animation module plays a grid of frames on particles."
-    },
-    {
-      "work": "Unreal Engine",
-      "kind": "software",
-      "year": null,
-      "how": "Particles can play the cells of a SubUV texture."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Unity Manual: Texture Sheet Animation module",

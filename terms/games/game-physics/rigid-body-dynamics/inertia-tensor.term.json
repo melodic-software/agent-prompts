@@ -13,20 +13,7 @@
     "spin resistance per direction 3x3 numbers",
     "baton twirler asking why it turns easily one way and sluggishly the other"
   ],
-  "examples": [
-    {
-      "work": "MuJoCo",
-      "kind": "software",
-      "year": null,
-      "how": "Model files can state the inertia of each body."
-    },
-    {
-      "work": "PhysX",
-      "kind": "software",
-      "year": null,
-      "how": "Each dynamic body stores mass and inertia values."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "PhysX: Rigid Body Dynamics",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Moment of inertia (Wikipedia)",
+      "title": "Inertia tensor",
       "url": "https://en.wikipedia.org/wiki/Inertia_tensor",
       "kind": "reference",
       "checked": "2027-01-01"

@@ -13,37 +13,18 @@
     "winner table kills rematch button",
     "like the results page in the sports paper, but right after our game"
   ],
-  "examples": [
-    {
-      "work": "Overwatch",
-      "kind": "game",
-      "year": 2016,
-      "how": "After a match, players see the result and their performance."
-    },
-    {
-      "work": "Rocket League",
-      "kind": "game",
-      "year": 2015,
-      "how": "A final table lists goals, assists, saves and points."
-    },
-    {
-      "work": "League of Legends",
-      "kind": "game",
-      "year": 2009,
-      "how": "Tables and charts compare all players after each game."
-    }
-  ],
+  "examples": [],
   "sources": [
+    {
+      "title": "osu! client interface",
+      "url": "https://osu.ppy.sh/wiki/en/Client/Interface",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
     {
       "title": "Dance Dance Revolution",
       "url": "https://en.wikipedia.org/wiki/Dance_Dance_Revolution",
       "kind": "reference",
-      "checked": "2027-01-01"
-    },
-    {
-      "title": "osu! client interface",
-      "url": "https://osu.ppy.sh/wiki/en/Client/Interface",
-      "kind": "community",
       "checked": "2027-01-01"
     }
   ]

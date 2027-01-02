@@ -13,20 +13,7 @@
     "read files in background without freezing",
     "the washing machine runs while i cook, can my game fetch files like that too"
   ],
-  "examples": [
-    {
-      "work": "Metroid Prime",
-      "kind": "game",
-      "year": 2002,
-      "how": "The next room loads while the player moves; doors wait until it is ready."
-    },
-    {
-      "work": "Godot Engine",
-      "kind": "software",
-      "year": null,
-      "how": "Resources can be requested on a thread and collected later."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Background loading, Godot documentation",

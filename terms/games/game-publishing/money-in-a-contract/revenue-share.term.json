@@ -1,0 +1,44 @@
+{
+  "term": "Revenue share",
+  "aka": ["rev share", "revenue split"],
+  "meaning": "An agreement about who gets which part of the money from every sale, for example thirty parts for the shop and the rest for the others.",
+  "definition": "Contractual split of sales income by fixed percentages among parties such as store, publisher and developer.",
+  "phrases": [
+    "how much of each sold copy goes to the store and us",
+    "pay our partners a percentage of sales instead of a fixed fee",
+    "Epic's store takes less from each sale than other stores",
+    "three friends made a game, composer wants a part of each sale instead of wages",
+    "apple's app store keeps thirty cents of every dollar, name of that deal",
+    "contract says 70/30 next to our names",
+    "who gets what percent per sale",
+    "salon keeps forty percent of each haircut, how do game partners divide things"
+  ],
+  "examples": [
+    {
+      "work": "Epic Games Store",
+      "kind": "software",
+      "year": null,
+      "how": "Keeps a smaller part of most sales than many rival stores."
+    },
+    {
+      "work": "Steam",
+      "kind": "software",
+      "year": null,
+      "how": "Keeps a part of each sale and pays the rest to the seller."
+    }
+  ],
+  "sources": [
+    {
+      "title": "create.roblox.com",
+      "url": "https://create.roblox.com/docs/production/monetization/paid-access-local-currency",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Revenue share",
+      "url": "https://en.wikipedia.org/wiki/Revenue_share",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "term": "Dome light",
+  "aka": ["Skydome light"],
+  "meaning": "A lamp shaped like a huge ball around the whole 3D scene that shines inward from every side, often with a sky picture on it.",
+  "definition": "Light source surrounding the whole scene, emitting inward, typically textured with an HDRI.",
+  "phrases": [
+    "light object that surrounds my scene and shines from all sides",
+    "put a sky photo on a big sphere to light everything",
+    "lamp for an overcast sky look in film rendering software",
+    "my 360 sky photo should shine on the car from everywhere",
+    "the v-ray lamp that arches over everything like a planetarium",
+    "i add one lamp and it's a giant shell around everything",
+    "big sky ball shining inward",
+    "i want to sit inside a snow globe whose glass glows all over"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "UsdLuxDomeLight, OpenUSD",
+      "url": "https://openusd.org/release/api/class_usd_lux_dome_light.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "sidefx.com",
+      "url": "https://www.sidefx.com/docs/houdini/nodes/lop/index.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "learn.foundry.com",
+      "url": "https://learn.foundry.com/nuke/17.1/content/reference_guide/3dnew_nodes/geodomelight.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "rebusfarm.net",
+      "url": "https://rebusfarm.net/blog/what-is-hdri-how-image-based-lighting-works-in-3d-rendering",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

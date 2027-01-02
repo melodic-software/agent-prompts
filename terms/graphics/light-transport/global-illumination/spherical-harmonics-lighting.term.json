@@ -13,20 +13,7 @@
     "nine numbers soft surrounding light",
     "keep only the lowest notes of the light around me and drop the fine high ones"
   ],
-  "examples": [
-    {
-      "work": "Halo 3",
-      "kind": "game",
-      "year": 2007,
-      "how": "Its baked lighting stores the direction of light in this form."
-    },
-    {
-      "work": "An Efficient Representation for Irradiance Environment Maps",
-      "kind": "paper",
-      "year": 2001,
-      "how": "Shows that nine coefficients nearly suffice for matte surfaces."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "arxiv.org",

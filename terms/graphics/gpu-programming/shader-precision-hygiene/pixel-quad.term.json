@@ -13,14 +13,7 @@
     "two by two pixels shaded together",
     "like eggs sold only in packs of four, even if the recipe needs one"
   ],
-  "examples": [
-    {
-      "work": "RenderDoc",
-      "kind": "software",
-      "year": null,
-      "how": "Has an overlay that shows overdraw per two by two block."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "HLSL Shader Model 6.0 Features",

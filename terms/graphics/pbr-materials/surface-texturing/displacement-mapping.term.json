@@ -1,0 +1,56 @@
+{
+  "term": "Displacement mapping",
+  "aka": ["displacement"],
+  "meaning": "A gray height picture really pushes the surface of a 3D object in and out, so bumps change its outline and can cast shadows.",
+  "definition": "Texture mapping that offsets surface geometry by a height map, changing silhouettes and shadows.",
+  "phrases": [
+    "cobblestones that really stick out at the edge, not just painted",
+    "turn a black and white picture into real bumps",
+    "bricks should cast shadows on each other and break the outline",
+    "the border of my coin model should have real relief, not a smooth outline",
+    "crysis 2 with the directx 11 patch, where brick walls became truly bumpy",
+    "i subdivided a plane, plugged in the gray image, and mountains rose",
+    "image lifts real geometry",
+    "carved rolling pin pressed into dough so the pattern stands out, but with an image"
+  ],
+  "examples": [
+    {
+      "work": "Blender",
+      "kind": "software",
+      "year": null,
+      "how": "Can move a mesh by an image, through a modifier or a material."
+    }
+  ],
+  "sources": [
+    {
+      "title": "extreme-pbr-docs.readthedocs.io",
+      "url": "https://extreme-pbr-docs.readthedocs.io/en/latest/displacement.html",
+      "kind": "official",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Physically Based Rendering (PBR)#",
+      "url": "https://gp-ds.tohoku.ac.jp/media/curriculum/course/visual-computing/markdown/material/PBR.html",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Displacement mapping",
+      "url": "https://en.wikipedia.org/wiki/Displacement_mapping",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Displacement and PBR maps setup",
+      "url": "https://forums.unrealengine.com/t/displacement-and-pbr-maps-setup/5408",
+      "kind": "community",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "discourse.mcneel.com",
+      "url": "https://discourse.mcneel.com/t/extract-pbr-displacement/136879",
+      "kind": "community",
+      "checked": "2027-01-02"
+    }
+  ]
+}

@@ -13,20 +13,7 @@
     "total lumens bulb packaging number",
     "like how much water a garden sprinkler throws out in all, no matter where it lands"
   ],
-  "examples": [
-    {
-      "work": "Blender",
-      "kind": "software",
-      "year": null,
-      "how": "Its manual compares lamp power in watts with lumens of real bulbs."
-    },
-    {
-      "work": "Unreal Engine",
-      "kind": "software",
-      "year": null,
-      "how": "The brightness of lamps can be entered in lumens."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Physical Light Units - Unity HDRP",
@@ -41,7 +28,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Luminous flux - Wikipedia",
+      "title": "Luminous flux",
       "url": "https://en.wikipedia.org/wiki/Luminous_flux",
       "kind": "reference",
       "checked": "2027-01-01"

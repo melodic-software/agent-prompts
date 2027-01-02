@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Crashpad",
-      "kind": "software",
-      "year": null,
-      "how": "Google's crash reporter captures and uploads such files."
-    },
-    {
       "work": "Windows",
       "kind": "software",
       "year": null,
@@ -35,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Core dump, Wikipedia",
+      "title": "Core dump",
       "url": "https://en.wikipedia.org/wiki/Core_dump",
       "kind": "reference",
       "checked": "2027-01-01"

@@ -1,0 +1,31 @@
+{
+  "term": "Dynamic time warping",
+  "aka": ["DTW"],
+  "meaning": "Two recordings show the same movement, but one is faster in places. I want each moment paired with its counterpart by stretching some parts more than others, then compared.",
+  "definition": "Sequence alignment algorithm that warps time to match two series and measures their remaining distance.",
+  "phrases": [
+    "compare two dancers who do the same steps at different speeds",
+    "line up two recordings when one person slows down halfway",
+    "match my golf swing to a pro's video moment by moment",
+    "two clips of the same dance drift apart, comparing them second by second is useless",
+    "how did old phones recognize a spoken name no matter how fast i said it",
+    "i stretch one clip here and squeeze it there until both claps fall together",
+    "align sequences with different speed",
+    "two kids sing the same song, one drags, still compare them note by note"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "2025 Fall G8 SD2 Design Doc",
+      "url": "https://creol.ucf.edu/wp-content/uploads/sites/2/2025/12/2025_Fall_G8_SD2_Design_Doc.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Dynamic time warping",
+      "url": "https://en.wikipedia.org/wiki/Dynamic_time_warping",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

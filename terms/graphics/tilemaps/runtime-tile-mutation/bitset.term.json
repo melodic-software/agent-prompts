@@ -13,20 +13,7 @@
     "compact true false flags storage",
     "a row of light switches, one per pupil, on means here, squashed into a computer"
   ],
-  "examples": [
-    {
-      "work": "Redis",
-      "kind": "software",
-      "year": null,
-      "how": "Offers commands that set and count single bits in a string."
-    },
-    {
-      "work": "Stockfish",
-      "kind": "software",
-      "year": null,
-      "how": "Represents sets of chess squares as 64-bit numbers."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Decoding billions of integers per second through vectorization",

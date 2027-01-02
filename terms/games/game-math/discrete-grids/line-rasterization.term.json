@@ -13,14 +13,7 @@
     "squares that form a slanted stroke",
     "cross stitch, which holes do i fill to get a slanted line"
   ],
-  "examples": [
-    {
-      "work": "Algorithm for computer control of a digital plotter",
-      "kind": "paper",
-      "year": 1965,
-      "how": "Bresenham's classic paper on steps that approximate a straight line."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "WebGPU",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Wikipedia: Line drawing algorithm",
+      "title": "Line drawing algorithm",
       "url": "https://en.wikipedia.org/wiki/Line_drawing_algorithm",
       "kind": "reference",
       "checked": "2027-01-01"

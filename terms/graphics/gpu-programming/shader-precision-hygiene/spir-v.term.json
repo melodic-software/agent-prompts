@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "OpenGL 4.6",
-      "kind": "standard",
-      "year": 2017,
-      "how": "Accepts shaders in this binary format."
-    },
-    {
       "work": "Vulkan",
       "kind": "standard",
       "year": 2016,
@@ -35,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "SPIR-V (Wikipedia)",
+      "title": "SPIR-V",
       "url": "https://en.wikipedia.org/wiki/SPIR-V",
       "kind": "reference",
       "checked": "2027-01-01"

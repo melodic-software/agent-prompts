@@ -1,0 +1,31 @@
+{
+  "term": "Feature matching",
+  "aka": ["keypoint matching"],
+  "meaning": "Software finds the same small spots, such as a window corner, in several photos and links them, to work out how the pictures fit together.",
+  "definition": "Computer vision step pairing keypoints across images that show the same scene point.",
+  "phrases": [
+    "find the same spot in two different photos automatically",
+    "link photos of a building by details they share",
+    "why do my photos of a blank white wall not line up",
+    "software cannot tell that these two pictures show the same door",
+    "hugin putting dots on the same chimney in both panorama photos",
+    "thin lines run from one picture to the other and join the same corners",
+    "same spot in several pictures",
+    "like the memory card game, find the pair, but with bits of two photos"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Tutorial - COLMAP",
+      "url": "https://colmap.github.io/tutorial.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Do We Need Binary Features for 3D Reconstruction?",
+      "url": "https://arxiv.org/pdf/1602.04502",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    }
+  ]
+}

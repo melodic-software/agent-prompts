@@ -13,14 +13,7 @@
     "camera's visible space, chopped pyramid",
     "the beam of a flashlight, only with square edges and a start and an end"
   ],
-  "examples": [
-    {
-      "work": "Unity",
-      "kind": "software",
-      "year": null,
-      "how": "The editor draws the selected camera's visible region as lines."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Understanding the view frustum",

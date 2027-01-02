@@ -1,0 +1,57 @@
+{
+  "term": "Dynamic weather",
+  "aka": ["Dynamic weather system", "Weather system"],
+  "meaning": "In the game, sunshine can turn to rain, fog or storm while you play, and roads get slippery or fires go out.",
+  "definition": "Game system that changes weather during play, cosmetically or with gameplay effects.",
+  "phrases": [
+    "it started raining in the middle of my race",
+    "clear skies should slowly turn into a thunderstorm while people play",
+    "rain makes the cliffs too slippery to climb in Breath of the Wild",
+    "every day in my open world looks equally sunny and it feels dead",
+    "red dead redemption 2, mist in the morning and then thunder rolls over the plains",
+    "a minute ago it was bright, now i hear thunder and my torch went out",
+    "rain snow wind changes during gameplay",
+    "can the sky in the game be moody like my little brother"
+  ],
+  "examples": [
+    {
+      "work": "Gran Turismo 7",
+      "kind": "game",
+      "year": 2022,
+      "how": "Rain can begin during a race and change the grip."
+    },
+    {
+      "work": "Sea of Thieves",
+      "kind": "game",
+      "year": 2018,
+      "how": "Storms throw ships around and fill them with water."
+    },
+    {
+      "work": "The Legend of Zelda: Breath of the Wild",
+      "kind": "game",
+      "year": 2017,
+      "how": "Rain makes climbing slippery, and lightning strikes metal."
+    }
+  ],
+  "sources": [
+    {
+      "title": "cci.drexel.edu",
+      "url": "https://cci.drexel.edu/SeniorDesign/2016_2017/HighWater/HighwaterGDD.pdf",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "X-ray engine",
+      "url": "https://en.wikipedia.org/wiki/X-ray_engine",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "gamedeveloper.com",
+      "url": "https://www.gamedeveloper.com/programming/the-art-and-science-of-creating-weather-in-slime-rancher-2",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

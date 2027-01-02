@@ -1,0 +1,31 @@
+{
+  "term": "2D axis",
+  "aka": ["Axis2D", "2D vector input", "2D axis input"],
+  "meaning": "One control reports left-right and up-down together as a pair of numbers, so a character can head in any direction at any strength.",
+  "definition": "Input value with separate X and Y components, giving direction and magnitude.",
+  "phrases": [
+    "thumbstick gives two numbers, what is that kind of input called",
+    "combine WASD keys into one direction for walking",
+    "read sideways and forward movement from a gamepad stick together",
+    "i want one reading that tells me both where and how far the stick is pushed",
+    "in super mario 64 a gentle push in any direction makes him tiptoe there",
+    "it prints x and y when i wiggle the little mushroom on the pad",
+    "x and y from one stick",
+    "treasure map talk: so far east and so far north, but from my thumb"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Enhanced Input in Unreal Engine",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/enhanced-input-in-unreal-engine",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "docs.unity3d.com",
+      "url": "https://docs.unity3d.com/Packages/com.unity.xr.interaction.toolkit@3.0/manual/xr-device-simulator.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

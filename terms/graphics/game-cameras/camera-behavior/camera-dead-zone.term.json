@@ -13,20 +13,7 @@
     "small free area before scrolling",
     "steering wheel has a bit of slack before the car reacts, same for the following picture"
   ],
-  "examples": [
-    {
-      "work": "Sonic the Hedgehog",
-      "kind": "game",
-      "year": 1991,
-      "how": "Small movements near the middle leave the picture still."
-    },
-    {
-      "work": "Unity Cinemachine",
-      "kind": "software",
-      "year": null,
-      "how": "An area on the screen can be set where nothing moves the camera."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Cinemachine Position Composer",

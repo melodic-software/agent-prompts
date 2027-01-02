@@ -13,14 +13,7 @@
     "ray hit program list with materials",
     "telephone switchboard: object rings, the board knows which office picks up and with which file"
   ],
-  "examples": [
-    {
-      "work": "DirectX Raytracing",
-      "kind": "standard",
-      "year": 2018,
-      "how": "Calls it a shader table and defines how hits index it."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Vulkan Specification: Ray Tracing",

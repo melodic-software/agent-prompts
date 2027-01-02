@@ -13,14 +13,7 @@
     "vulkan tiny values in command list",
     "like a sticky note on the work order, no need to open a folder for it"
   ],
-  "examples": [
-    {
-      "work": "Vulkan",
-      "kind": "standard",
-      "year": 2016,
-      "how": "Has commands that write small shader values straight into a command buffer."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Vulkan Guide: Push Constants",
@@ -29,10 +22,22 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "SPIR-V Specification",
-      "url": "https://registry.khronos.org/SPIR-V/specs/unified1/SPIRV.html",
+      "title": "push constants",
+      "url": "https://developer.blender.org/docs/features/gpu/vulkan/push_constants/",
       "kind": "official",
-      "checked": "2027-01-01"
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "classes.cs.uchicago.edu",
+      "url": "https://classes.cs.uchicago.edu/archive/2022/fall/23700-1/group-project/push-constants/index.html",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "The Vulkan spec defines Push Constants",
+      "url": "https://github.com/KhronosGroup/Vulkan-Guide/blob/main/chapters/push_constants.adoc",
+      "kind": "community",
+      "checked": "2027-01-02"
     }
   ]
 }

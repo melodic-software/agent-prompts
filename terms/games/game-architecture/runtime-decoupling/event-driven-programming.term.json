@@ -13,23 +13,10 @@
     "code reacts to clicks and timers",
     "a waiter who only moves when a table calls, can code work like that"
   ],
-  "examples": [
-    {
-      "work": "Scratch",
-      "kind": "software",
-      "year": null,
-      "how": "Scripts start with blocks such as a click or a key press."
-    },
-    {
-      "work": "Unreal Engine",
-      "kind": "software",
-      "year": null,
-      "how": "Its visual scripts begin at event nodes."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "Event-driven programming, Wikipedia",
+      "title": "Event-driven programming",
       "url": "https://en.wikipedia.org/wiki/Event-driven_programming",
       "kind": "reference",
       "checked": "2027-01-01"

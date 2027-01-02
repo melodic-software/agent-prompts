@@ -13,17 +13,10 @@
     "update position without velocity variable",
     "next place of a planet from its last two places, no speed written down"
   ],
-  "examples": [
-    {
-      "work": "Hitman: Codename 47",
-      "kind": "game",
-      "year": 2000,
-      "how": "Its limp bodies, cloth and plants were simulated with it."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "Verlet integration (Wikipedia)",
+      "title": "Verlet integration",
       "url": "https://en.wikipedia.org/wiki/Verlet_integration",
       "kind": "reference",
       "checked": "2027-01-01"

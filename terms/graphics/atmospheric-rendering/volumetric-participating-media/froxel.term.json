@@ -13,20 +13,7 @@
     "camera shaped 3d grid cells",
     "ice cubes stacked into a pyramid lying on its side in front of your eye"
   ],
-  "examples": [
-    {
-      "work": "Assassin's Creed IV: Black Flag",
-      "kind": "game",
-      "year": 2013,
-      "how": "Its fog is computed in a 3D grid fitted to the view."
-    },
-    {
-      "work": "Godot",
-      "kind": "software",
-      "year": null,
-      "how": "Its volumetric fog is stored in such a grid."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Physically Based Rendering in Filament",

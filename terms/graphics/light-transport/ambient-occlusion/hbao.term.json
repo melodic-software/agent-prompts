@@ -13,20 +13,7 @@
     "nvidia crease shading skyline angle",
     "like standing in a valley where tall hills hide most of the sky, but for pixels"
   ],
-  "examples": [
-    {
-      "work": "Battlefield 3",
-      "kind": "game",
-      "year": 2011,
-      "how": "Offers it as an ambient occlusion choice in the video options."
-    },
-    {
-      "work": "Image-Space Horizon-Based Ambient Occlusion",
-      "kind": "paper",
-      "year": 2008,
-      "how": "The talk that introduced the method."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Physically Based Rendering in Filament",

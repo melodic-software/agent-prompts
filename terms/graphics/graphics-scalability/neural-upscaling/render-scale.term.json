@@ -13,20 +13,7 @@
     "percent slider 3d world pixels",
     "paint the landscape on a small canvas, stretch it, add the labels afterwards"
   ],
-  "examples": [
-    {
-      "work": "Overwatch 2",
-      "kind": "game",
-      "year": 2022,
-      "how": "Players can set the 3D image to a percentage of the screen's resolution."
-    },
-    {
-      "work": "Unity",
-      "kind": "software",
-      "year": null,
-      "how": "Lets developers scale the 3D image separately from the interface."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Universal Render Pipeline Asset (Unity)",

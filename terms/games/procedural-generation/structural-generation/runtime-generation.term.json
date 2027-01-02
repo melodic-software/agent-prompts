@@ -1,0 +1,31 @@
+{
+  "term": "Runtime generation",
+  "aka": ["Online generation", "Online PCG"],
+  "meaning": "The game makes new places or things while you are playing, instead of the makers preparing and checking them before release.",
+  "definition": "Procedural generation on the player's machine during loading or play.",
+  "phrases": [
+    "the world keeps being built ahead of me as I walk",
+    "make levels on the player's device, not before release",
+    "the endless landscape in Minecraft appears while I explore",
+    "a million levels won't fit on the disc, they have to be made while people play",
+    "no man's sky planets that only get created when i fly close",
+    "i keep running right and fresh ground pops up just before i get there",
+    "levels made live during play",
+    "like a cook who only starts the dish once you order it, but for game maps"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "arxiv.org",
+      "url": "https://arxiv.org/html/2503.02703v1",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "repository.tudelft.nl",
+      "url": "https://repository.tudelft.nl/file/File_4d2961c4-b974-4ad2-b63a-75a4f25d2881",
+      "kind": "academic",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -13,20 +13,7 @@
     "number showing how good i am",
     "like a school grade that changes after every match"
   ],
-  "examples": [
-    {
-      "work": "Overwatch",
-      "kind": "game",
-      "year": 2016,
-      "how": "Ranked play estimates each player's ability from match results."
-    },
-    {
-      "work": "Chess.com",
-      "kind": "website",
-      "year": null,
-      "how": "Each player's number goes up and down with results."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "TrueSkill Ranking System (Microsoft Research)",

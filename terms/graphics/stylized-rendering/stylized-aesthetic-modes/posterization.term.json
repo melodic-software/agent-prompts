@@ -13,20 +13,7 @@
     "photo reduced to few tones",
     "my portrait should look like a paint-by-numbers sheet"
   ],
-  "examples": [
-    {
-      "work": "Adobe Photoshop",
-      "kind": "software",
-      "year": null,
-      "how": "Offers it as an adjustment with a chosen number of levels."
-    },
-    {
-      "work": "GIMP",
-      "kind": "software",
-      "year": null,
-      "how": "Has a Posterize command that limits the number of tones."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "helpx.adobe.com",

@@ -1,0 +1,38 @@
+{
+  "term": "Binocular depth cue",
+  "aka": ["binocular cue"],
+  "meaning": "A hint about how far away something is that I get only with both eyes open, and lose when I close one.",
+  "definition": "Depth cue that requires both eyes, such as binocular disparity or vergence.",
+  "phrases": [
+    "why threading a needle is harder with one eye closed",
+    "painted bumps look flat in a headset but fine on my monitor",
+    "which distance hints need two eyes to work",
+    "lost sight on one side, which sense of distance is gone now",
+    "avatar in 3d looks flat as soon as i shut an eye behind the glasses",
+    "i cover one eye and suddenly cannot make two pencil tips meet",
+    "depth needing both eyes open",
+    "do pirates with an eye patch miss the ladder more often, and why"
+  ],
+  "examples": [
+    {
+      "work": "View-Master",
+      "kind": "device",
+      "year": null,
+      "how": "Paired photographs give each eye its own view."
+    }
+  ],
+  "sources": [
+    {
+      "title": "MetaSapiens v2: Advancing Real-Time Foveated Neural Rendering via Foveation-Aware Pruning and Stereo Warping",
+      "url": "https://arxiv.org/pdf/2608.17969",
+      "kind": "academic",
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Depth perception",
+      "url": "https://en.wikipedia.org/wiki/Depth_perception",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

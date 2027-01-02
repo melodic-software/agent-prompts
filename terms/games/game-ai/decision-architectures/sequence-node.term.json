@@ -13,14 +13,7 @@
     "all steps in order or abort",
     "pilot, one item on my checklist fails and we don't fly, same for a robot"
   ],
-  "examples": [
-    {
-      "work": "Unreal Engine",
-      "kind": "software",
-      "year": null,
-      "how": "Its behavior tree editor offers this node as a basic building block."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Composites (py_trees documentation)",
@@ -29,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Behavior tree (Wikipedia)",
+      "title": "Behavior tree (artificial intelligence, robotics and control)",
       "url": "https://en.wikipedia.org/wiki/Behavior_tree_(artificial_intelligence,_robotics_and_control)",
       "kind": "reference",
       "checked": "2027-01-01"

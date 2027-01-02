@@ -13,14 +13,7 @@
     "predict future image from motion vectors",
     "like a goalkeeper who already jumps to where the ball will be"
   ],
-  "examples": [
-    {
-      "work": "Oculus Rift",
-      "kind": "device",
-      "year": null,
-      "how": "Can show predicted frames when a game runs too slowly."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "The OpenXR Specification",

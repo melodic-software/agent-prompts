@@ -15,22 +15,10 @@
   ],
   "examples": [
     {
-      "work": "GPU Gems 2",
-      "kind": "book",
-      "year": 2005,
-      "how": "One chapter explains the technique and its implementation."
-    },
-    {
       "work": "three.js",
       "kind": "software",
       "year": null,
       "how": "Its instanced mesh class draws many copies with one call."
-    },
-    {
-      "work": "Unity",
-      "kind": "software",
-      "year": null,
-      "how": "Materials can offer it for objects that share a mesh."
     }
   ],
   "sources": [
@@ -41,7 +29,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Geometry instancing, Wikipedia",
+      "title": "Geometry instancing",
       "url": "https://en.wikipedia.org/wiki/Geometry_instancing",
       "kind": "reference",
       "checked": "2027-01-01"

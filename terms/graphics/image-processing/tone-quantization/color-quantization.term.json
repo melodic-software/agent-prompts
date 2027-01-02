@@ -15,22 +15,10 @@
   ],
   "examples": [
     {
-      "work": "GIF",
-      "kind": "standard",
-      "year": 1987,
-      "how": "Each color table holds at most 256 colors, so photos must be reduced."
-    },
-    {
       "work": "Color Image Quantization for Frame Buffer Display",
       "kind": "paper",
       "year": 1982,
       "how": "Paul Heckbert's paper describes choosing palettes, including the median cut method."
-    },
-    {
-      "work": "pngquant",
-      "kind": "software",
-      "year": null,
-      "how": "Converts full-color PNG images to small palettes to shrink the files."
     }
   ],
   "sources": [

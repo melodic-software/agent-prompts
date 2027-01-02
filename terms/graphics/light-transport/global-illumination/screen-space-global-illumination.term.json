@@ -13,20 +13,7 @@
     "bounced color from visible picture only",
     "a painter who may tint shadows only with colors already on the canvas"
   ],
-  "examples": [
-    {
-      "work": "Unity",
-      "kind": "software",
-      "year": null,
-      "how": "Its high-definition pipeline offers it as an effect."
-    },
-    {
-      "work": "Unreal Engine",
-      "kind": "software",
-      "year": null,
-      "how": "Offers it as one of its methods for bounced light."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Unity HDRP: Screen Space Global Illumination",

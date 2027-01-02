@@ -13,17 +13,10 @@
     "six sided environment texture reflection",
     "like sitting in a cardboard box with a landscape painted on every inside wall"
   ],
-  "examples": [
-    {
-      "work": "Half-Life 2",
-      "kind": "game",
-      "year": 2004,
-      "how": "Shiny surfaces reflect prepared pictures of their surroundings"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "Cube mapping (Wikipedia)",
+      "title": "Cube mapping",
       "url": "https://en.wikipedia.org/wiki/Cube_mapping",
       "kind": "reference",
       "checked": "2027-01-01"

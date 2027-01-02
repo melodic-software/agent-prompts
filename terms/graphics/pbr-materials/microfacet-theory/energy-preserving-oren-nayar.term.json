@@ -13,20 +13,7 @@
     "fixed chalk math, borders stay light",
     "raw lime wall goes gray the rougher i make it, real plaster stays white"
   ],
-  "examples": [
-    {
-      "work": "EON: A practical energy-preserving rough diffuse BRDF",
-      "kind": "paper",
-      "year": 2024,
-      "how": "The paper that introduced the model."
-    },
-    {
-      "work": "OpenPBR Surface",
-      "kind": "standard",
-      "year": 2024,
-      "how": "It uses this model for its rough diffuse base."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "OpenPBR Surface specification",

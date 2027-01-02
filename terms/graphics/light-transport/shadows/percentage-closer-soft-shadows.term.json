@@ -13,20 +13,7 @@
     "shadow blur grows with blocker distance",
     "shadow theatre puppet near the screen sharp, back by the lamp blurry, without rays in my game"
   ],
-  "examples": [
-    {
-      "work": "Grand Theft Auto V",
-      "kind": "game",
-      "year": 2013,
-      "how": "Its PC version offers shadows that soften with distance."
-    },
-    {
-      "work": "Percentage-Closer Soft Shadows",
-      "kind": "paper",
-      "year": 2005,
-      "how": "Randima Fernando of NVIDIA introduced the technique."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Percentage-Closer Soft Shadows - NVIDIA",

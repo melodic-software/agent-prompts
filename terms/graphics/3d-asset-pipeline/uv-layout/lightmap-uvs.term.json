@@ -13,20 +13,7 @@
     "second unwrap for stored shadows",
     "every wall needs its own parking spot for its shadow, no double parking"
   ],
-  "examples": [
-    {
-      "work": "Unity",
-      "kind": "software",
-      "year": null,
-      "how": "Can generate this second layout when a model is imported."
-    },
-    {
-      "work": "Unreal Engine",
-      "kind": "software",
-      "year": null,
-      "how": "Can generate this second layout for static models."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Lightmap UVs - Unity Manual",

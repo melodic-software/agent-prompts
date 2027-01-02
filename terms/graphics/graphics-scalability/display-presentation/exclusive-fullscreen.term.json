@@ -1,0 +1,31 @@
+{
+  "term": "Exclusive fullscreen",
+  "aka": ["fullscreen exclusive", "FSE"],
+  "meaning": "The game takes over the whole screen for itself; switching to another program makes the screen go black briefly and the game disappears.",
+  "definition": "Display mode giving one application sole control of screen output, resolution and refresh rate.",
+  "phrases": [
+    "screen flashes black whenever I switch out of the game",
+    "let the game control the monitor alone for less delay",
+    "older PC game changes my desktop resolution when it starts",
+    "i get more fps when nothing else on the computer may use the monitor",
+    "Counter-Strike goes dark for two seconds every time i alt-tab out of it",
+    "i press alt tab, the monitor clicks, all is black, then my desktop comes back",
+    "game owns whole monitor alone",
+    "a kid who will not share the telly and turns it off when you ask"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Demystifying Fullscreen Optimizations",
+      "url": "https://devblogs.microsoft.com/directx/demystifying-full-screen-optimizations/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "docs.godotengine.org",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/ui/creating_applications.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

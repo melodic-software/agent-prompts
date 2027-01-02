@@ -13,20 +13,7 @@
     "screen color measuring gadget",
     "a doctor's stethoscope for monitors, sits on the glass and listens to colors"
   ],
-  "examples": [
-    {
-      "work": "Datacolor Spyder",
-      "kind": "device",
-      "year": null,
-      "how": "Hangs on a monitor and measures its colors."
-    },
-    {
-      "work": "DisplayCAL",
-      "kind": "software",
-      "year": null,
-      "how": "Uses such a device to adjust and profile screens."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Tristimulus colorimeter",
@@ -35,10 +22,10 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "wikipedia.com",
-      "url": "https://Wikipedia.com/wiki/Color_calibration",
-      "kind": "reference",
-      "checked": "2027-01-01"
+      "title": "< back to all Color Science Essentials",
+      "url": "https://www.datacolor.com/whats-the-difference-between-a-colorimeter-and-a-spectrophotometer/",
+      "kind": "trade",
+      "checked": "2027-01-02"
     }
   ]
 }

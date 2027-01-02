@@ -15,12 +15,6 @@
   ],
   "examples": [
     {
-      "work": "Genshin Impact",
-      "kind": "game",
-      "year": 2020,
-      "how": "Mora is earned through play and pays for most upgrades."
-    },
-    {
       "work": "Clash of Clans",
       "kind": "game",
       "year": 2012,
@@ -35,7 +29,7 @@
   ],
   "sources": [
     {
-      "title": "unity.com",
+      "title": "How to design a game economy that supports IAP, hybrid, and D2C transactions",
       "url": "https://unity.com/en/resources/game-economy-design-guide",
       "kind": "official",
       "checked": "2027-01-01"

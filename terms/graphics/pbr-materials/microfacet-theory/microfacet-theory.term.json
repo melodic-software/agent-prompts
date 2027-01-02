@@ -13,26 +13,7 @@
     "microscopic slopes cause blurry gleam",
     "finer sandpaper makes my varnish gleam, which idea in physics explains that"
   ],
-  "examples": [
-    {
-      "work": "Microfacet Models for Refraction through Rough Surfaces",
-      "kind": "paper",
-      "year": 2007,
-      "how": "Extends the theory to rough glass."
-    },
-    {
-      "work": "A Reflectance Model for Computer Graphics",
-      "kind": "paper",
-      "year": 1982,
-      "how": "Brings the theory to computer images of metals and plastics."
-    },
-    {
-      "work": "pbrt",
-      "kind": "software",
-      "year": null,
-      "how": "Computes rough metal and glass with this theory."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Physically Based Rendering: Roughness Using Microfacet Theory",

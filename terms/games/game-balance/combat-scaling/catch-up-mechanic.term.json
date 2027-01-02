@@ -1,0 +1,45 @@
+{
+  "term": "Catch-up mechanic",
+  "aka": ["Catch-up mechanism", "catch-up system", "catch the leader"],
+  "meaning": "Help for players who have fallen behind or started late, such as faster progress or cheaper upgrades, so that they can reach the others again.",
+  "definition": "Rule giving players who are behind faster progress or better rewards, so that gaps shrink.",
+  "phrases": [
+    "I started months late, how can I reach my friends' level",
+    "give players in last place some extra income each round",
+    "returning after a long break, the game showers me with better gear",
+    "my buddy joined our campaign late and is hopelessly weak next to us",
+    "in power grid the one in last place gets to buy fuel first and cheaper",
+    "ten levels below my friends and i get double experience until i'm even with them",
+    "extra experience for late joiners",
+    "pupil was ill for months and gets extra lessons to rejoin the class, as a game rule"
+  ],
+  "examples": [
+    {
+      "work": "World of Warcraft",
+      "kind": "game",
+      "year": 2004,
+      "how": "Newer, easily earned gear lets late players join current content."
+    }
+  ],
+  "sources": [
+    {
+      "title": "create.roblox.com",
+      "url": "https://create.roblox.com/docs/production/game-design/season-pass-design",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Quick Gameplay Thoughts 2/25: Comeback Mechanics",
+      "url": "https://www.leagueoflegends.com/en-us/news/dev/quick-gameplay-thoughts-2-25-comeback-mechanics/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "skeletoncodemachine.com",
+      "url": "https://www.skeletoncodemachine.com/p/analysis-paralysis",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ],
+  "credit": "Mechanics Atlas"
+}

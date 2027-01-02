@@ -13,20 +13,7 @@
     "several coverage points per pixel edges",
     "ask four people at the border which side they are on, then mix the colors"
   ],
-  "examples": [
-    {
-      "work": "Half-Life: Alyx",
-      "kind": "game",
-      "year": 2020,
-      "how": "Uses it with forward rendering for clear edges in the headset."
-    },
-    {
-      "work": "Half-Life 2",
-      "kind": "game",
-      "year": 2004,
-      "how": "Offers it to smooth the edges of its 3D world."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "docs.unity3d.com",

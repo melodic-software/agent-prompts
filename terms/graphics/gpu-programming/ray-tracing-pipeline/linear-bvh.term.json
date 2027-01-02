@@ -13,14 +13,7 @@
     "quick box tree from sorted codes",
     "postman numbers the houses along one winding walk and then bundles neighbors together"
   ],
-  "examples": [
-    {
-      "work": "Fast BVH Construction on GPUs",
-      "kind": "paper",
-      "year": 2009,
-      "how": "Introduces the construction by sorting Morton codes on the GPU."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Physically Based Rendering: Bounding Volume Hierarchies",

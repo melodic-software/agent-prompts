@@ -13,20 +13,7 @@
     "auto spread brightness values whole image",
     "everybody squeezed in one end of the bus, please use all the seats, for gray tones"
   ],
-  "examples": [
-    {
-      "work": "Adobe Photoshop",
-      "kind": "software",
-      "year": null,
-      "how": "The Equalize command spreads brightness values evenly."
-    },
-    {
-      "work": "OpenCV",
-      "kind": "software",
-      "year": null,
-      "how": "equalizeHist applies it to gray images."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Histograms - 2: Histogram Equalization - OpenCV",
@@ -41,7 +28,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Histogram equalization - Wikipedia",
+      "title": "Histogram equalization",
       "url": "https://en.wikipedia.org/wiki/Histogram_equalization",
       "kind": "reference",
       "checked": "2027-01-01"

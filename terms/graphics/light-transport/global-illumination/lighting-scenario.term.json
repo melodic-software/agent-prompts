@@ -13,20 +13,7 @@
     "swap stored light day night",
     "two finished light setups for one stage, and i only flip between them"
   ],
-  "examples": [
-    {
-      "work": "Unity",
-      "kind": "software",
-      "year": null,
-      "how": "Can switch or blend saved light sets in its probe volumes."
-    },
-    {
-      "work": "Unreal Engine",
-      "kind": "software",
-      "year": null,
-      "how": "Lets one level keep several sets of precalculated light."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Bake different lighting setups with Lighting Scenarios, Unity",

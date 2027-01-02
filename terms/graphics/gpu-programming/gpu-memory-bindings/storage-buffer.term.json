@@ -13,14 +13,7 @@
     "big read write list for shaders",
     "a huge shared notebook for all the little workers, where they may also scribble"
   ],
-  "examples": [
-    {
-      "work": "OpenGL 4.3",
-      "kind": "standard",
-      "year": 2012,
-      "how": "Introduced shader storage buffer objects."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "WebGPU",

@@ -13,23 +13,10 @@
     "fighter online waits for both inputs",
     "two people carry a wardrobe, i can only step when he has stepped, my fights feel like that"
   ],
-  "examples": [
-    {
-      "work": "The King of Fighters XIV",
-      "kind": "game",
-      "year": 2016,
-      "how": "Online matches wait for both players' inputs, so poor connections feel slow."
-    },
-    {
-      "work": "Guilty Gear Xrd -SIGN-",
-      "kind": "game",
-      "year": 2014,
-      "how": "Online fights become sluggish when the connection between players is poor."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "Netcode - Wikipedia",
+      "title": "Netcode",
       "url": "https://en.wikipedia.org/wiki/Netcode",
       "kind": "reference",
       "checked": "2027-01-01"

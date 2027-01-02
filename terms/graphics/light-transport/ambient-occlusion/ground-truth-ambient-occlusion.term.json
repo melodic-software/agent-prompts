@@ -13,20 +13,7 @@
     "most exact screen corner shading",
     "quick estimate that ends up nearly equal to the full sum, for dim creases"
   ],
-  "examples": [
-    {
-      "work": "Practical Realtime Strategies for Accurate Indirect Occlusion",
-      "kind": "paper",
-      "year": 2016,
-      "how": "Introduces the method for console games."
-    },
-    {
-      "work": "XeGTAO",
-      "kind": "software",
-      "year": null,
-      "how": "Intel's open-source implementation for games."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Signed Distance Fields Dynamic Diffuse Global Illumination",

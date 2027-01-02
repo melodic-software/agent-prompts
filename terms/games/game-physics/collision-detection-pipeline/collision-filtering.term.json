@@ -1,0 +1,37 @@
+{
+  "term": "Collision filtering",
+  "aka": [],
+  "meaning": "Rules for which kinds of things may bump into each other and which pass straight through, so that teammates do not block each other but walls still do.",
+  "definition": "Rules that decide which pairs of colliders are tested for collision and which are ignored.",
+  "phrases": [
+    "let teammates walk through each other but not through walls",
+    "my own bullets hit me when I shoot",
+    "choose which groups of objects ignore each other",
+    "ghosts of dead players should not block the living, but floors must hold both",
+    "unity's triangle of checkboxes where you say who touches whom",
+    "my sword should touch monsters, not me and not my friends",
+    "choose who bumps into whom",
+    "like a doorman's list at a club, who gets stopped and who walks in"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Rigid Body Collision, PhysX SDK guide",
+      "url": "https://docs.nvidia.com/gameworks/content/gameworkslibrary/physx/guide/Manual/RigidBodyCollision.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "doc.photonengine.com",
+      "url": "https://doc.photonengine.com/fusion/v2/addons/advanced-kcc/movement",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "sidefx.com",
+      "url": "https://www.sidefx.com/docs/houdini/nodes/sop/crowdmotionpathevaluate.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

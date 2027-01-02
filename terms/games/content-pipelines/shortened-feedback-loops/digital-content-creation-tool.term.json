@@ -1,0 +1,50 @@
+{
+  "term": "Digital content creation tool",
+  "aka": ["DCC tool", "DCC"],
+  "meaning": "The separate programs where artists sculpt, paint and animate the characters and objects before these are brought into the program that runs the game.",
+  "definition": "Application for authoring art assets that a game, film or website then uses.",
+  "phrases": [
+    "what do you call programs like Blender, Maya and Photoshop as a group",
+    "software artists use to make models and pictures before the game engine",
+    "job advert wants experience with art software for 3D models and animation",
+    "need one word in my budget for the zbrush, maya and substance licenses together",
+    "substance painter comes before unreal, what kind of program is that",
+    "where do people make the monsters before they drag them into unity",
+    "software for modeling sculpting animating art",
+    "i carve wood, which computer programs are the workshop for game figures"
+  ],
+  "examples": [
+    {
+      "work": "Autodesk Maya",
+      "kind": "software",
+      "year": null,
+      "how": "Studios model, rig and animate characters for games and films."
+    },
+    {
+      "work": "Blender",
+      "kind": "software",
+      "year": null,
+      "how": "Artists model, animate and render, then export the results to engines."
+    },
+    {
+      "work": "ZBrush",
+      "kind": "software",
+      "year": null,
+      "how": "Artists sculpt detailed characters like digital clay."
+    }
+  ],
+  "sources": [
+    {
+      "title": "docs.godotengine.org",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/3d/introduction_to_3d.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "COLLADA",
+      "url": "https://en.wikipedia.org/wiki/COLLADA",
+      "kind": "reference",
+      "checked": "2027-01-01"
+    }
+  ]
+}

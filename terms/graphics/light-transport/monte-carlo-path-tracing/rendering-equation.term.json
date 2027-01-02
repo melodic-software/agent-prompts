@@ -13,20 +13,7 @@
     "one formula for all light",
     "what leaves a spot equals what it makes itself plus its share of what comes in"
   ],
-  "examples": [
-    {
-      "work": "Physically Based Rendering",
-      "kind": "book",
-      "year": 2004,
-      "how": "Builds its renderers as ways to solve it."
-    },
-    {
-      "work": "The Rendering Equation",
-      "kind": "paper",
-      "year": 1986,
-      "how": "James Kajiya introduced it together with path tracing."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Rendering equation",

@@ -1,0 +1,31 @@
+{
+  "term": "Projection cage",
+  "aka": ["cage", "baking cage", "cage mesh"],
+  "meaning": "A slightly swollen copy of a simple 3D model that wraps both it and the detailed version, and tells the computer where to start when copying fine detail across.",
+  "definition": "Inflated copy of the low-poly model from which baking rays travel inward to the high-poly model.",
+  "phrases": [
+    "copying detail to my simple model leaves gaps at the corners",
+    "stop parts of the detailed model being missed when transferring bumps",
+    "what is the see-through inflated shell around my model before baking",
+    "relief is missing at the corners, can i blow up the simple model a bit",
+    "marmoset toolbag slider that puffs up a shell around my model",
+    "i push the outer hull further until it swallows every bolt",
+    "puffed-up hull for copying detail",
+    "winter coat big enough to go over both the rough and the fine figure"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Render Baking - Blender Manual",
+      "url": "https://docs.blender.org/manual/en/latest/render/cycles/baking.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "sidefx.com",
+      "url": "https://www.sidefx.com/docs/houdini/nodes/cop/bakegeometrytextures-2.0.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

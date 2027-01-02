@@ -13,20 +13,7 @@
     "accurate corner darkening with rtx card",
     "reach out from the corner with many short sticks and feel how close the walls are"
   ],
-  "examples": [
-    {
-      "work": "Hogwarts Legacy",
-      "kind": "game",
-      "year": 2023,
-      "how": "Offers it as a graphics option."
-    },
-    {
-      "work": "Cyberpunk 2077",
-      "kind": "game",
-      "year": 2020,
-      "how": "Uses it as part of its ray-traced lighting."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Unity HDRP: Ray-Traced Ambient Occlusion",
@@ -35,7 +22,7 @@
       "checked": "2027-01-01"
     },
     {
-      "title": "Ambient occlusion",
+      "title": "Ray-traced ambient occlusion",
       "url": "https://en.wikipedia.org/wiki/Ray-traced_ambient_occlusion",
       "kind": "reference",
       "checked": "2027-01-01"

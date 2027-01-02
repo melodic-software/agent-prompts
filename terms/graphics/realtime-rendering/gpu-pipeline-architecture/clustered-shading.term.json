@@ -13,20 +13,7 @@
     "fast shading many lights view cells",
     "every seat in the theatre only reacts to the spotlights that reach its section"
   ],
-  "examples": [
-    {
-      "work": "Doom",
-      "kind": "game",
-      "year": 1993,
-      "how": "Lights, decals and probes are sorted into 3D cells"
-    },
-    {
-      "work": "Clustered Deferred and Forward Shading",
-      "kind": "paper",
-      "year": 2012,
-      "how": "Introduced lighting by 3D groups of pixels"
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "A Primer On Efficient Rendering Algorithms & Clustered Shading",

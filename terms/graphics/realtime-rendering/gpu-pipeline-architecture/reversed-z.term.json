@@ -13,20 +13,7 @@
     "depth one near zero far",
     "ruler with the fine marks at the far end, because that is where i mix things up"
   ],
-  "examples": [
-    {
-      "work": "Unity",
-      "kind": "software",
-      "year": null,
-      "how": "Uses a reversed depth direction on most modern graphics interfaces."
-    },
-    {
-      "work": "Unreal Engine",
-      "kind": "software",
-      "year": null,
-      "how": "Stores near surfaces as high and distant ones as low depth values."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Visualizing Depth Precision",

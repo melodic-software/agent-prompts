@@ -13,23 +13,10 @@
     "seconds since last frame variable",
     "how long ago was the last page of the flip book turned, as a number"
   ],
-  "examples": [
-    {
-      "work": "Godot Engine",
-      "kind": "software",
-      "year": null,
-      "how": "Passes the elapsed time to each node's process function."
-    },
-    {
-      "work": "Unity",
-      "kind": "software",
-      "year": null,
-      "how": "Scripts read the time since the last frame to scale movement."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
-      "title": "Delta timing, Wikipedia",
+      "title": "Delta time",
       "url": "https://en.wikipedia.org/wiki/Delta_time",
       "kind": "reference",
       "checked": "2027-01-01"

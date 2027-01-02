@@ -1,0 +1,37 @@
+{
+  "term": "Gamut compression",
+  "aka": ["gamut compress"],
+  "meaning": "Gently pulling in colors that are too intense for the picture format, such as blue stage lights or neon signs, so they keep shading instead of becoming flat, ugly patches.",
+  "definition": "Gamut mapping that smoothly compresses highly saturated colors into gamut, leaving less saturated colors nearly unchanged.",
+  "phrases": [
+    "blue stage lights turn into flat patches with ugly edges in my video",
+    "I want neon signs in my footage to keep detail without changing skin colors",
+    "fix for police lights that break up into strange colored blotches",
+    "the singer's face under purple led spots becomes one solid blob in my edit",
+    "that new step in aces 1.3 that rescues concert shots with blue leds",
+    "car tail lights in my clip look like cut-out red stickers",
+    "ease extreme colors inward, keep shading",
+    "sound engineer, squash only the loudest colors a bit, like a limiter does with singing"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "DaVinci Resolve 17 Reference Manual",
+      "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_17_Reference_Manual.pdf",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "helpx.adobe.com",
+      "url": "https://helpx.adobe.com/premiere/desktop/correct-color/set-up-color-management/how-color-management-works.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "docs.darktable.org",
+      "url": "https://docs.darktable.org/usermanual/5.8/en/module-reference/processing-modules/color-calibration/",
+      "kind": "official",
+      "checked": "2027-01-01"
+    }
+  ]
+}

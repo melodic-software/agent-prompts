@@ -27,12 +27,6 @@
       "how": "V-Bucks pay for outfits and the battle pass."
     },
     {
-      "work": "Clash of Clans",
-      "kind": "game",
-      "year": 2012,
-      "how": "Gems shorten waiting times and can be bought."
-    },
-    {
       "work": "League of Legends",
       "kind": "game",
       "year": 2009,
@@ -41,7 +35,7 @@
   ],
   "sources": [
     {
-      "title": "unity.com",
+      "title": "How to design a game economy that supports IAP, hybrid, and D2C transactions",
       "url": "https://unity.com/en/resources/game-economy-design-guide",
       "kind": "official",
       "checked": "2027-01-01"

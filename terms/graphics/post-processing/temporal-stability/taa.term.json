@@ -13,14 +13,7 @@
     "smooth edges using previous frames",
     "draw a line ten times with a shaky hand and from afar it looks even"
   ],
-  "examples": [
-    {
-      "work": "Unreal Engine",
-      "kind": "software",
-      "year": null,
-      "how": "Has it as one of its built-in edge-smoothing methods."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "Temporal anti-aliasing",

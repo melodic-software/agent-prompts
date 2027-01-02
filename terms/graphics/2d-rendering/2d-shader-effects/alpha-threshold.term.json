@@ -1,0 +1,31 @@
+{
+  "term": "Alpha threshold",
+  "aka": ["alpha clip threshold"],
+  "meaning": "The one number that decides how solid a dot of a cut-out picture must be to stay; raise it and leaves get thinner, lower it and they grow fatter.",
+  "definition": "Alpha value below which alpha testing discards a fragment.",
+  "phrases": [
+    "leaves get thinner and vanish when I raise this slider",
+    "which setting makes my character burn away along a noise pattern",
+    "fence wires in my engine look too fat, where do I trim them",
+    "my grass disappears in the distance, what value should i set for the cutout",
+    "unity's cutout material has a slider that starts at 0.5, what does it do",
+    "i drag the slider and my fern gets eaten away from the edges",
+    "minimum opacity number keep or discard",
+    "like choosing how fine a sieve is, it decides which pixels fall through"
+  ],
+  "examples": [],
+  "sources": [
+    {
+      "title": "Unity HDRP: StackLit master stack",
+      "url": "https://docs.unity3d.com/Packages/com.unity.render-pipelines.high-definition@14.0/manual/master-stack-stacklit.html",
+      "kind": "official",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "cyanilux.com",
+      "url": "https://www.cyanilux.com/tutorials/intro-to-shader-graph",
+      "kind": "trade",
+      "checked": "2027-01-01"
+    }
+  ]
+}

@@ -13,14 +13,7 @@
     "constant density haze rendering",
     "well stirred soup without a single lump, but for light"
   ],
-  "examples": [
-    {
-      "work": "Physically Based Rendering: From Theory to Implementation",
-      "kind": "book",
-      "year": 2004,
-      "how": "Treats the evenly dense case with a direct formula."
-    }
-  ],
+  "examples": [],
   "sources": [
     {
       "title": "OpenPBR Surface specification",
