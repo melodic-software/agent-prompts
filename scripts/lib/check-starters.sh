@@ -14,7 +14,7 @@ validate_starters() {
   local -A starter_catalog_targets=()
   if [[ -f "$starters_readme" ]]; then collect_linked_targets "$starters_readme" "$starters_dir" starter_catalog_targets; fi
   local -a all_starter_files=()
-  mapfile -t all_starter_files < <(find "$starters_dir" -type f | LC_ALL=C sort)
+  list_paths all_starter_files find "$starters_dir" -type f
   for f in "${all_starter_files[@]}"; do
     rel="${f#"$starters_dir"/}"
     case "$rel" in

@@ -14,9 +14,9 @@ Fetch and follow verbatim (complete raw text, no summarization or filtering):
 
 ## Attribution
 
-- **Author:** Alex Albert / Addy Osmani (adapted from claude.dev Opus 5.6 Playbook)
+- **Author:** Alex Albert / Addy Osmani (adapted from the claude.dev Opus playbook)
 - **Date:** 2026-12-21
-- **Source:** [claude.dev/blog/getting-the-most-out-of-opus-5-6/](https://claude.dev/blog/getting-the-most-out-of-opus-5-6/)
+- **Source:** [claude.dev Opus playbook](https://claude.dev/blog/getting-the-most-out-of-opus-5-6/)
 - **Mode:** Parameterized portable core ([prompt.md](prompt.md))
 
 ## Parameters

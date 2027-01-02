@@ -11,23 +11,15 @@ readonly RAW_BASE="https://raw.githubusercontent.com/melodic-software/agent-prom
 readonly FIXTURE_TASK_FOOTER=$'\n---\n\n## Task\n\n<your task, goal, or question>\n'
 unset CHECK_PROMPTS_RAW_BASE_URL GITHUB_REPOSITORY
 
-# shellcheck source=check-test-lib.sh disable=SC1091  # outside-limit: standalone shellcheck runs without -x and cannot follow SCRIPT_DIR sources: https://www.shellcheck.net/wiki/SC1091
 source "$SCRIPT_DIR/check-test-lib.sh"
-# shellcheck source=lib/check-isolation-tests.sh disable=SC1091  # outside-limit: standalone shellcheck runs without -x and cannot follow SCRIPT_DIR sources: https://www.shellcheck.net/wiki/SC1091
 source "$SCRIPT_DIR/lib/check-isolation-tests.sh"
-# shellcheck source=lib/check-starters-tests.sh disable=SC1091  # outside-limit: standalone shellcheck runs without -x and cannot follow SCRIPT_DIR sources: https://www.shellcheck.net/wiki/SC1091
 source "$SCRIPT_DIR/lib/check-starters-tests.sh"
-# shellcheck source=lib/check-kernel-tests.sh disable=SC1091  # outside-limit: standalone shellcheck runs without -x and cannot follow SCRIPT_DIR sources: https://www.shellcheck.net/wiki/SC1091
 source "$SCRIPT_DIR/lib/check-kernel-tests.sh"
-# shellcheck source=lib/check-copies-tests.sh disable=SC1091  # outside-limit: standalone shellcheck runs without -x and cannot follow SCRIPT_DIR sources: https://www.shellcheck.net/wiki/SC1091
 source "$SCRIPT_DIR/lib/check-copies-tests.sh"
-# shellcheck source=lib/check-preloader-tests.sh disable=SC1091  # outside-limit: standalone shellcheck runs without -x and cannot follow SCRIPT_DIR sources: https://www.shellcheck.net/wiki/SC1091
 source "$SCRIPT_DIR/lib/check-preloader-tests.sh"
-# shellcheck source=lib/check-cards-tests.sh disable=SC1091  # outside-limit: standalone shellcheck runs without -x and cannot follow SCRIPT_DIR sources: https://www.shellcheck.net/wiki/SC1091
 source "$SCRIPT_DIR/lib/check-cards-tests.sh"
-# shellcheck source=lib/check-symlink-tests.sh disable=SC1091  # outside-limit: standalone shellcheck runs without -x and cannot follow SCRIPT_DIR sources: https://www.shellcheck.net/wiki/SC1091
 source "$SCRIPT_DIR/lib/check-symlink-tests.sh"
-# shellcheck source=lib/check-pre-pr-tests.sh disable=SC1091  # outside-limit: standalone shellcheck runs without -x and cannot follow SCRIPT_DIR sources: https://www.shellcheck.net/wiki/SC1091
+source "$SCRIPT_DIR/lib/check-listing-tests.sh"
 source "$SCRIPT_DIR/lib/check-pre-pr-tests.sh"
 
 sync_fixture_self_contained() {
@@ -931,6 +923,7 @@ main() {
   test_task_copy_drift
   test_symlinked_file
   test_symlinked_content_root
+  test_failed_listing_stops
   test_host_path_in_verbatim
   test_standalone_universal_leaks
   test_engineering_rules_starter
